@@ -1,6 +1,6 @@
-import { defineTopic, svg } from "../define.ts";
+import { defineCoreTopic, svg } from "../define.ts";
 
-export const whyTheSkyIsBlue = defineTopic({
+export const whyTheSkyIsBlue = defineCoreTopic({
   slug: "why-the-sky-is-blue",
   category: "science",
   illustrationSvg: svg(

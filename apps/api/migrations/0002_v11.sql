@@ -1,0 +1,2 @@
+ALTER TABLE topics ADD COLUMN extras_json TEXT NOT NULL DEFAULT '{}';
+ALTER TABLE topic_levels ADD COLUMN extras_json TEXT NOT NULL DEFAULT '{}';

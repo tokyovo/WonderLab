@@ -39,7 +39,7 @@ describe("WonderLab UI", () => {
     expect(localStorage.getItem("wonderlab.locale")).toBe("vi");
   });
 
-  it("switches all four depth levels on the feed", async () => {
+  it("switches all four depth levels on the feed and persists the last level", async () => {
     const user = userEvent.setup();
     renderApp();
     await screen.findByText("Today's Wonder");
@@ -54,6 +54,7 @@ describe("WonderLab UI", () => {
       "aria-selected",
       "true",
     );
+    expect(localStorage.getItem("wonderlab.level")).toBe("deep_dive");
   });
 
   it("filters by category and search", async () => {
@@ -83,11 +84,67 @@ describe("WonderLab UI", () => {
     renderApp("/topics/why-the-sky-is-blue");
     expect(await screen.findByText("Why the sky is blue and sunsets turn red")).toBeInTheDocument();
     await user.click(screen.getByRole("tab", { name: "Kids 6–9" }));
-    expect(await screen.findByText("Why is the sky blue?")).toBeInTheDocument();
+    expect(
+      await screen.findByRole("heading", { level: 1, name: "Why is the sky blue?" }),
+    ).toBeInTheDocument();
     await user.click(
       screen.getByRole("button", { name: "Air scatters blue light toward our eyes" }),
     );
     await user.click(screen.getByRole("button", { name: "Check answer" }));
     expect(await screen.findByText(/Yes. That's it./)).toBeInTheDocument();
+  });
+
+  it("asks a guess-first prediction on Today's Wonder", async () => {
+    renderApp();
+    expect(await screen.findByText("Guess first")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Skip and read now" })).toBeInTheDocument();
+  });
+
+  it("saves a bilingual science word from a chip", async () => {
+    const user = userEvent.setup();
+    renderApp("/topics/why-is-the-sky-blue");
+    expect(await screen.findByRole("heading", { name: "Science words" })).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Rayleigh scattering" }));
+    await user.click(screen.getByRole("button", { name: "Save word" }));
+    await user.click(screen.getByRole("link", { name: "Saved" }));
+    expect(await screen.findByText("My Science Words")).toBeInTheDocument();
+    expect(screen.getByText(/Rayleigh scattering/)).toBeInTheDocument();
+  });
+
+  it("shows parallel English and Vietnamese reading", async () => {
+    const user = userEvent.setup();
+    renderApp("/topics/pho-broth-chemistry");
+    await screen.findByRole("heading", { name: /Phở broth/i });
+    await user.click(screen.getByRole("button", { name: "EN + VI" }));
+    expect(document.querySelector("[data-reading-mode='parallel']")).toBeTruthy();
+    expect(
+      screen.getByRole("heading", { name: "Nước phở: collagen, gia vị, và hương Maillard" }),
+    ).toBeInTheDocument();
+  });
+
+  it("opens co-read mode with independent language toggles", async () => {
+    const user = userEvent.setup();
+    renderApp("/topics/tet-lunar-calendar");
+    await screen.findByRole("heading", { name: /Tết lunisolar|How the Tết/i });
+    await user.click(screen.getByRole("button", { name: "Co-read mode" }));
+    expect(document.querySelector("[data-coread='on']")).toBeTruthy();
+    expect(screen.getByText("Talk together")).toBeInTheDocument();
+  });
+
+  it("renders the matching SVG widget on a topic", async () => {
+    renderApp("/topics/how-do-rockets-launch");
+    expect(await screen.findByText("Thrust versus mass")).toBeInTheDocument();
+    expect(document.querySelector("[data-widget='rocket-thrust']")).toBeTruthy();
+  });
+
+  it("opens reading comfort controls for font size and contrast", async () => {
+    const user = userEvent.setup();
+    renderApp();
+    await screen.findByText("Today's Wonder");
+    await user.click(screen.getByRole("button", { name: "Reading comfort" }));
+    await user.click(screen.getByRole("button", { name: "A++" }));
+    expect(document.documentElement.dataset.font).toBe("aplusplus");
+    await user.click(screen.getByRole("button", { name: "Calm high contrast" }));
+    expect(document.documentElement.dataset.contrast).toBe("high");
   });
 });

@@ -5,22 +5,41 @@ import {
   CATEGORY_LABELS,
   DEPTH_LABELS,
   DEPTH_LEVELS,
+  FONT_SCALE_VALUES,
+  nextDepthLevel,
+  relatedTopics,
   type Category,
   type DepthLevel,
+  type FontScale,
   type Locale,
+  type ReadingMode,
   type Topic,
   type TopicSummary,
+  type TryAtHome,
 } from "@wonderlab/shared";
 import { fetchDaily, fetchTopic, fetchTopics } from "./api.ts";
 import { UI } from "./copy.ts";
+import { renderShareCard, shareOrDownload, type ShareSize } from "./share.ts";
 import {
+  readFontScale,
+  readHighContrast,
   readLevel,
   readLocale,
+  readOfflineSlugs,
+  readReadingMode,
   readSaved,
+  readSavedWords,
+  writeFontScale,
+  writeHighContrast,
   writeLevel,
   writeLocale,
+  writeOfflineSlugs,
+  writeReadingMode,
   writeSaved,
+  writeSavedWords,
+  type SavedWord,
 } from "./storage.ts";
+import { TopicWidget } from "./widgets.tsx";
 
 type LoadState<T> =
   | { kind: "loading" }
@@ -38,7 +57,7 @@ function Illustration({ svg, title }: { svg: string; title: string }) {
   );
 }
 
-function DepthSwitcher({
+function DepthLadder({
   locale,
   level,
   onChange,
@@ -47,28 +66,52 @@ function DepthSwitcher({
   level: DepthLevel;
   onChange: (level: DepthLevel) => void;
 }) {
+  const index = DEPTH_LEVELS.indexOf(level);
   return (
-    <div className="depth-switcher" role="tablist" aria-label={UI[locale].depth}>
-      {DEPTH_LEVELS.map((item) => (
-        <button
-          key={item}
-          type="button"
-          role="tab"
-          aria-selected={item === level}
-          className={`depth-pill depth-${item}${item === level ? " is-active" : ""}`}
-          onClick={() => onChange(item)}
-        >
-          {DEPTH_LABELS[locale][item]}
-        </button>
-      ))}
+    <div className="depth-ladder">
+      <label className="depth-slider">
+        <span>{UI[locale].depth}</span>
+        <input
+          type="range"
+          min={0}
+          max={3}
+          step={1}
+          value={index}
+          aria-valuetext={DEPTH_LABELS[locale][level]}
+          onChange={(event) => {
+            const next = DEPTH_LEVELS[Number(event.target.value)];
+            if (next) onChange(next);
+          }}
+        />
+      </label>
+      <div className="depth-switcher" role="tablist" aria-label={UI[locale].depth}>
+        {DEPTH_LEVELS.map((item) => (
+          <button
+            key={item}
+            type="button"
+            role="tab"
+            aria-selected={item === level}
+            className={`depth-pill depth-${item}${item === level ? " is-active" : ""}`}
+            onClick={() => onChange(item)}
+          >
+            {DEPTH_LABELS[locale][item]}
+          </button>
+        ))}
+      </div>
     </div>
   );
 }
 
 export function App() {
   const [locale, setLocale] = useState<Locale>(() => readLocale());
+  const [readingMode, setReadingMode] = useState<ReadingMode>(() => readReadingMode());
   const [level, setLevel] = useState<DepthLevel>(() => readLevel());
   const [saved, setSaved] = useState<string[]>(() => readSaved());
+  const [words, setWords] = useState<SavedWord[]>(() => readSavedWords());
+  const [fontScale, setFontScale] = useState<FontScale>(() => readFontScale());
+  const [highContrast, setHighContrast] = useState(() => readHighContrast());
+  const [comfortOpen, setComfortOpen] = useState(false);
+  const [offline, setOffline] = useState<string[]>(() => readOfflineSlugs());
 
   useEffect(() => {
     document.documentElement.lang = locale;
@@ -76,8 +119,30 @@ export function App() {
   }, [locale]);
 
   useEffect(() => {
+    writeReadingMode(readingMode);
+  }, [readingMode]);
+
+  function changeReadingMode(mode: ReadingMode) {
+    setReadingMode(mode);
+    if (mode !== "parallel") {
+      setLocale(mode);
+    }
+  }
+
+  useEffect(() => {
     writeLevel(level);
   }, [level]);
+
+  useEffect(() => {
+    document.documentElement.style.setProperty("--font-scale", String(FONT_SCALE_VALUES[fontScale]));
+    document.documentElement.dataset.font = fontScale;
+    writeFontScale(fontScale);
+  }, [fontScale]);
+
+  useEffect(() => {
+    document.documentElement.dataset.contrast = highContrast ? "high" : "calm";
+    writeHighContrast(highContrast);
+  }, [highContrast]);
 
   function toggleSaved(slug: string) {
     setSaved((current) => {
@@ -89,8 +154,27 @@ export function App() {
     });
   }
 
+  function saveWord(word: SavedWord) {
+    setWords((current) => {
+      if (current.some((item) => item.id === word.id && item.slug === word.slug)) {
+        return current;
+      }
+      const next = [...current, word];
+      writeSavedWords(next);
+      return next;
+    });
+  }
+
+  function saveOffline(slug: string) {
+    setOffline((current) => {
+      const next = current.includes(slug) ? current : [...current, slug];
+      writeOfflineSlugs(next);
+      return next;
+    });
+  }
+
   return (
-    <div className={`app level-${level}`}>
+    <div className={`app level-${level}${highContrast ? " high-contrast" : ""}`}>
       <header className="topbar">
         <Link to="/" className="brand">
           <span className="brand-mark">W</span>
@@ -105,21 +189,70 @@ export function App() {
           </NavLink>
           <NavLink to="/saved">{UI[locale].saved}</NavLink>
         </nav>
-        <div className="lang-toggle" role="group" aria-label={UI[locale].language}>
-          <button
-            type="button"
-            className={locale === "en" ? "is-active" : ""}
-            onClick={() => setLocale("en")}
-          >
-            EN
-          </button>
-          <button
-            type="button"
-            className={locale === "vi" ? "is-active" : ""}
-            onClick={() => setLocale("vi")}
-          >
-            VI
-          </button>
+        <div className="header-tools">
+          <div className="lang-toggle" role="group" aria-label={UI[locale].language}>
+            <button
+              type="button"
+              className={readingMode === "en" ? "is-active" : ""}
+              onClick={() => changeReadingMode("en")}
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              className={readingMode === "vi" ? "is-active" : ""}
+              onClick={() => changeReadingMode("vi")}
+            >
+              VI
+            </button>
+            <button
+              type="button"
+              className={readingMode === "parallel" ? "is-active" : ""}
+              onClick={() => changeReadingMode("parallel")}
+            >
+              {UI[locale].parallel}
+            </button>
+          </div>
+          <div className="comfort">
+            <button
+              type="button"
+              className="comfort-toggle"
+              aria-expanded={comfortOpen}
+              onClick={() => setComfortOpen((open) => !open)}
+            >
+              {UI[locale].comfort}
+            </button>
+            {comfortOpen ? (
+              <div className="comfort-panel" role="dialog" aria-label={UI[locale].comfort}>
+                <p>{UI[locale].fontSize}</p>
+                <div className="font-toggle" role="group" aria-label={UI[locale].fontSize}>
+                  {(
+                    [
+                      ["a", "A"],
+                      ["aplus", "A+"],
+                      ["aplusplus", "A++"],
+                    ] as const
+                  ).map(([value, label]) => (
+                    <button
+                      key={value}
+                      type="button"
+                      className={fontScale === value ? "is-active" : ""}
+                      onClick={() => setFontScale(value)}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  className={highContrast ? "is-active" : ""}
+                  onClick={() => setHighContrast((value) => !value)}
+                >
+                  {UI[locale].highContrast}
+                </button>
+              </div>
+            ) : null}
+          </div>
         </div>
       </header>
 
@@ -139,7 +272,13 @@ export function App() {
         <Route
           path="/saved"
           element={
-            <SavedPage locale={locale} level={level} saved={saved} onLevel={setLevel} />
+            <SavedPage
+              locale={locale}
+              level={level}
+              saved={saved}
+              words={words}
+              onLevel={setLevel}
+            />
           }
         />
         <Route
@@ -147,10 +286,15 @@ export function App() {
           element={
             <ReaderPage
               locale={locale}
+              readingMode={readingMode}
               level={level}
               saved={saved}
+              words={words}
+              offline={offline}
               onLevel={setLevel}
               onToggleSaved={toggleSaved}
+              onSaveWord={saveWord}
+              onSaveOffline={saveOffline}
             />
           }
         />
@@ -176,9 +320,17 @@ function DiscoverPage({
   const [category, setCategory] = useState<Category | "all">("all");
   const requestKey = `${locale}:${level}:${category}:${query}`;
   const [state, setState] = useState<
-    LoadState<{ topics: TopicSummary[]; daily: TopicSummary }> & { key: string }
+    LoadState<{
+      topics: TopicSummary[];
+      daily: TopicSummary;
+      prediction: Topic["prediction"];
+    }> & { key: string }
   >({ kind: "loading", key: requestKey });
   const view = state.key === requestKey ? state : { kind: "loading" as const, key: requestKey };
+  const [guess, setGuess] = useState<{ choice: number | null; revealed: boolean }>({
+    choice: null,
+    revealed: false,
+  });
 
   useEffect(() => {
     let cancelled = false;
@@ -197,7 +349,7 @@ function DiscoverPage({
           kind: "ready",
           key: requestKey,
           fallback: list.source === "fallback" || daily.source === "fallback",
-          value: { topics: list.topics, daily: daily.topic },
+          value: { topics: list.topics, daily: daily.topic, prediction: daily.prediction },
         });
       })
       .catch((cause: unknown) => {
@@ -215,13 +367,13 @@ function DiscoverPage({
 
   return (
     <main className="page">
-      <DepthSwitcher locale={locale} level={level} onChange={onLevel} />
+      <DepthLadder locale={locale} level={level} onChange={onLevel} />
       {view.kind === "loading" ? <p className="status">{UI[locale].loading}</p> : null}
       {view.kind === "error" ? <p className="status">{UI[locale].error}</p> : null}
       {view.kind === "ready" ? (
         <>
           {view.fallback ? <p className="banner">{UI[locale].fallback}</p> : null}
-          <Link to={`/topics/${view.value.daily.slug}`} className="hero">
+          <section className="hero">
             <p className="eyebrow">{UI[locale].today}</p>
             <Illustration
               svg={view.value.daily.illustrationSvg}
@@ -229,8 +381,14 @@ function DiscoverPage({
             />
             <h1>{view.value.daily.title}</h1>
             <p>{view.value.daily.dek}</p>
-            <span className="hero-cta">{UI[locale].read}</span>
-          </Link>
+            <GuessFirst
+              locale={locale}
+              slug={view.value.daily.slug}
+              prediction={view.value.prediction[locale]}
+              guess={guess}
+              onGuess={setGuess}
+            />
+          </section>
 
           <label className="search">
             <span className="sr-only">{UI[locale].search}</span>
@@ -282,15 +440,64 @@ function DiscoverPage({
   );
 }
 
+function GuessFirst({
+  locale,
+  slug,
+  prediction,
+  guess,
+  onGuess,
+}: {
+  locale: Locale;
+  slug: string;
+  prediction: Topic["prediction"]["en"];
+  guess: { choice: number | null; revealed: boolean };
+  onGuess: (guess: { choice: number | null; revealed: boolean }) => void;
+}) {
+  return (
+    <div className="guess-first">
+      <h2>{UI[locale].guessFirst}</h2>
+      <p>{prediction.question}</p>
+      <div className="choices">
+        {prediction.choices.map((choice, index) => (
+          <button
+            key={choice}
+            type="button"
+            className={guess.choice === index ? "is-active" : ""}
+            onClick={() => onGuess({ choice: index, revealed: true })}
+          >
+            {choice}
+          </button>
+        ))}
+      </div>
+      {guess.revealed && guess.choice !== null ? (
+        <p className={guess.choice === prediction.correctIndex ? "ok" : "bad"}>
+          {guess.choice === prediction.correctIndex ? UI[locale].correct : UI[locale].incorrect}{" "}
+          {prediction.explanation}
+        </p>
+      ) : null}
+      <div className="guess-actions">
+        <Link className="hero-cta" to={`/topics/${slug}`}>
+          {guess.revealed ? UI[locale].diveIn : UI[locale].read}
+        </Link>
+        {!guess.revealed ? (
+          <Link to={`/topics/${slug}`}>{UI[locale].skipGuess}</Link>
+        ) : null}
+      </div>
+    </div>
+  );
+}
+
 function SavedPage({
   locale,
   level,
   saved,
+  words,
   onLevel,
 }: {
   locale: Locale;
   level: DepthLevel;
   saved: readonly string[];
+  words: readonly SavedWord[];
   onLevel: (level: DepthLevel) => void;
 }) {
   const [state, setState] = useState<LoadState<TopicSummary[]>>({ kind: "loading" });
@@ -312,7 +519,7 @@ function SavedPage({
 
   return (
     <main className="page">
-      <DepthSwitcher locale={locale} level={level} onChange={onLevel} />
+      <DepthLadder locale={locale} level={level} onChange={onLevel} />
       <h1>{UI[locale].saved}</h1>
       {state.kind === "ready" && state.value.length === 0 ? (
         <p className="status">{UI[locale].emptySaved}</p>
@@ -330,22 +537,43 @@ function SavedPage({
           ))}
         </section>
       ) : null}
+      <section className="science-words">
+        <h2>{UI[locale].myWords}</h2>
+        {words.length === 0 ? <p className="status">{UI[locale].emptyWords}</p> : null}
+        <ul>
+          {words.map((word) => (
+            <li key={`${word.slug}:${word.id}`}>
+              <strong>{word.termEn}</strong> / {word.termVi}
+            </li>
+          ))}
+        </ul>
+      </section>
     </main>
   );
 }
 
 function ReaderPage({
   locale,
+  readingMode,
   level,
   saved,
+  words,
+  offline,
   onLevel,
   onToggleSaved,
+  onSaveWord,
+  onSaveOffline,
 }: {
   locale: Locale;
+  readingMode: ReadingMode;
   level: DepthLevel;
   saved: readonly string[];
+  words: readonly SavedWord[];
+  offline: readonly string[];
   onLevel: (level: DepthLevel) => void;
   onToggleSaved: (slug: string) => void;
+  onSaveWord: (word: SavedWord) => void;
+  onSaveOffline: (slug: string) => void;
 }) {
   const { slug = "" } = useParams();
   const navigate = useNavigate();
@@ -355,11 +583,21 @@ function ReaderPage({
     key: requestKey,
   });
   const view = state.key === requestKey ? state : { kind: "loading" as const, key: requestKey };
-  const [quiz, setQuiz] = useState({ key: `${requestKey}:${level}`, choice: null as number | null, checked: false });
+  const [quiz, setQuiz] = useState({
+    key: `${requestKey}:${level}`,
+    choice: null as number | null,
+    checked: false,
+  });
   const quizView =
     quiz.key === `${requestKey}:${level}`
       ? quiz
       : { key: `${requestKey}:${level}`, choice: null, checked: false };
+  const [flipped, setFlipped] = useState(false);
+  const [openTerm, setOpenTerm] = useState<string | null>(null);
+  const [coRead, setCoRead] = useState(false);
+  const [childLocale, setChildLocale] = useState<Locale>(locale);
+  const [adultLocale, setAdultLocale] = useState<Locale>(locale === "en" ? "vi" : "en");
+  const [shareSize, setShareSize] = useState<ShareSize>("story");
 
   useEffect(() => {
     let cancelled = false;
@@ -384,10 +622,7 @@ function ReaderPage({
   }, [slug, locale, requestKey]);
 
   const variant = view.kind === "ready" ? view.value.content[locale][level] : null;
-  const paragraphs = useMemo(
-    () => (variant ? variant.body.split("\n\n") : []),
-    [variant],
-  );
+  const paragraphs = useMemo(() => (variant ? variant.body.split("\n\n") : []), [variant]);
 
   if (view.kind === "loading") {
     return (
@@ -406,6 +641,11 @@ function ReaderPage({
 
   const topic = view.value;
   const isSaved = saved.includes(topic.slug);
+  const next = nextDepthLevel(level);
+  const related = relatedTopics(topic);
+  const tryAtHome =
+    level === "kids" || level === "explorer" ? topic.content[locale][level].tryAtHome : null;
+  const openQuestions = level === "deep_dive" ? topic.content[locale].deep_dive.openQuestions : null;
 
   return (
     <main className="page reader">
@@ -416,18 +656,89 @@ function ReaderPage({
         <button type="button" onClick={() => onToggleSaved(topic.slug)}>
           {isSaved ? UI[locale].savedLabel : UI[locale].save}
         </button>
+        <button type="button" onClick={() => onSaveOffline(topic.slug)}>
+          {offline.includes(topic.slug) ? UI[locale].savedOffline : UI[locale].saveOffline}
+        </button>
+        <button type="button" className={coRead ? "is-active" : ""} onClick={() => setCoRead((v) => !v)}>
+          {UI[locale].coread}
+        </button>
       </div>
       <div className="sticky-depth">
-        <DepthSwitcher locale={locale} level={level} onChange={onLevel} />
+        <DepthLadder locale={locale} level={level} onChange={onLevel} />
       </div>
       {view.fallback ? <p className="banner">{UI[locale].fallback}</p> : null}
       <Illustration svg={topic.illustrationSvg} title={variant.title} />
       <p className="eyebrow">{CATEGORY_LABELS[locale][topic.category]}</p>
-      <h1>{variant.title}</h1>
-      <p className="dek">{variant.dek}</p>
-      {paragraphs.map((paragraph) => (
-        <p key={paragraph}>{paragraph}</p>
-      ))}
+      {coRead ? (
+        <CoReadPanel
+          topic={topic}
+          uiLocale={locale}
+          childLocale={childLocale}
+          adultLocale={adultLocale}
+          onChildLocale={setChildLocale}
+          onAdultLocale={setAdultLocale}
+        />
+      ) : readingMode === "parallel" ? (
+        <ParallelBody topic={topic} level={level} />
+      ) : (
+        <>
+          <h1>{variant.title}</h1>
+          <p className="preview">
+            <strong>{UI[locale].preview}:</strong> {variant.previewQuestion}
+          </p>
+          <p className="dek">{variant.dek}</p>
+          {paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </>
+      )}
+
+      {topic.widgetId ? <TopicWidget widgetId={topic.widgetId} locale={locale} /> : null}
+
+      <section className="vocab">
+        <h2>{UI[locale].vocab}</h2>
+        <div className="chips">
+          {topic.vocabulary.map((term) => {
+            const savedWord = words.some((word) => word.slug === topic.slug && word.id === term.id);
+            const open = openTerm === term.id;
+            return (
+              <div key={term.id} className="chip-wrap">
+                <button
+                  type="button"
+                  className="chip"
+                  onClick={() => setOpenTerm(open ? null : term.id)}
+                >
+                  {term.term[locale]}
+                </button>
+                {open ? (
+                  <div className="chip-peek">
+                    <p>
+                      <strong>{term.term.en}</strong> / {term.term.vi}
+                    </p>
+                    <p>{term.explanation[locale]}</p>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        onSaveWord({
+                          id: term.id,
+                          slug: topic.slug,
+                          termEn: term.term.en,
+                          termVi: term.term.vi,
+                        })
+                      }
+                    >
+                      {savedWord ? UI[locale].savedWord : UI[locale].saveWord}
+                    </button>
+                  </div>
+                ) : null}
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {tryAtHome ? <TryAtHomeCard locale={locale} value={tryAtHome} /> : null}
+
       <section className="takeaways">
         <h2>{UI[locale].takeaways}</h2>
         <ul>
@@ -435,11 +746,33 @@ function ReaderPage({
             <li key={item}>{item}</li>
           ))}
         </ul>
+        {next ? (
+          <button type="button" className="climb" onClick={() => onLevel(next)}>
+            {UI[locale].climb}
+          </button>
+        ) : null}
       </section>
       <aside className="callout">
         <h2>{UI[locale].didYouKnow}</h2>
         <p>{variant.didYouKnow}</p>
+        <div className={`myth-card${flipped ? " is-flipped" : ""}`}>
+          <p className="eyebrow">{flipped ? UI[locale].reality : UI[locale].myth}</p>
+          <p>{flipped ? topic.mythReality[locale].reality : topic.mythReality[locale].myth}</p>
+          <button type="button" onClick={() => setFlipped((value) => !value)}>
+            {flipped ? UI[locale].flipBack : UI[locale].flipMyth}
+          </button>
+        </div>
       </aside>
+      {openQuestions ? (
+        <section className="open-questions">
+          <h2>{UI[locale].openQuestions}</h2>
+          <ul>
+            {openQuestions.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
       <section className="quiz">
         <h2>{UI[locale].quiz}</h2>
         <p>{variant.quiz.question}</p>
@@ -476,6 +809,160 @@ function ReaderPage({
           </p>
         ) : null}
       </section>
+      <section className="share-card">
+        <h2>{UI[locale].share}</h2>
+        <div className="choices">
+          <button
+            type="button"
+            className={shareSize === "story" ? "is-active" : ""}
+            onClick={() => setShareSize("story")}
+          >
+            {UI[locale].shareStory}
+          </button>
+          <button
+            type="button"
+            className={shareSize === "square" ? "is-active" : ""}
+            onClick={() => setShareSize("square")}
+          >
+            {UI[locale].shareSquare}
+          </button>
+        </div>
+        <button
+          type="button"
+          onClick={() => {
+            void renderShareCard(topic, shareSize).then((blob) =>
+              shareOrDownload(blob, `${topic.slug}-${shareSize}.png`),
+            );
+          }}
+        >
+          {UI[locale].download}
+        </button>
+      </section>
+      <section className="related">
+        <h2>{UI[locale].nextWonder}</h2>
+        <div className="grid">
+          {related.map((item) => (
+            <article key={item.slug} className="card">
+              <Link to={`/topics/${item.slug}`}>
+                <Illustration
+                  svg={item.illustrationSvg}
+                  title={item.content[locale][level].title}
+                />
+                <h3>{item.content[locale][level].title}</h3>
+                <p>{item.content[locale][level].dek}</p>
+              </Link>
+            </article>
+          ))}
+        </div>
+      </section>
     </main>
+  );
+}
+
+function ParallelBody({ topic, level }: { topic: Topic; level: DepthLevel }) {
+  const en = topic.content.en[level];
+  const vi = topic.content.vi[level];
+  const enParas = en.body.split("\n\n");
+  const viParas = vi.body.split("\n\n");
+  const count = Math.max(enParas.length, viParas.length);
+  return (
+    <div className="parallel" data-reading-mode="parallel">
+      <div>
+        <h1>{en.title}</h1>
+        <p className="preview">{en.previewQuestion}</p>
+        <p className="dek">{en.dek}</p>
+      </div>
+      <div>
+        <h1>{vi.title}</h1>
+        <p className="preview">{vi.previewQuestion}</p>
+        <p className="dek">{vi.dek}</p>
+      </div>
+      {Array.from({ length: count }, (_, index) => (
+        <div key={index} className="parallel-row">
+          <p>{enParas[index] ?? ""}</p>
+          <p>{viParas[index] ?? ""}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function CoReadPanel({
+  topic,
+  uiLocale,
+  childLocale,
+  adultLocale,
+  onChildLocale,
+  onAdultLocale,
+}: {
+  topic: Topic;
+  uiLocale: Locale;
+  childLocale: Locale;
+  adultLocale: Locale;
+  onChildLocale: (locale: Locale) => void;
+  onAdultLocale: (locale: Locale) => void;
+}) {
+  const kids = topic.content[childLocale].kids;
+  const adult = topic.content[adultLocale].adult;
+  return (
+    <section className="coread" data-coread="on">
+      <div className="coread-col">
+        <div className="lang-toggle">
+          <span>{UI[uiLocale].childRead}</span>
+          <button type="button" className={childLocale === "en" ? "is-active" : ""} onClick={() => onChildLocale("en")}>
+            EN
+          </button>
+          <button type="button" className={childLocale === "vi" ? "is-active" : ""} onClick={() => onChildLocale("vi")}>
+            VI
+          </button>
+        </div>
+        <h1>{kids.title}</h1>
+        {kids.body.split("\n\n").map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
+      </div>
+      <div className="coread-col">
+        <div className="lang-toggle">
+          <span>{UI[uiLocale].adultRead}</span>
+          <button type="button" className={adultLocale === "en" ? "is-active" : ""} onClick={() => onAdultLocale("en")}>
+            EN
+          </button>
+          <button type="button" className={adultLocale === "vi" ? "is-active" : ""} onClick={() => onAdultLocale("vi")}>
+            VI
+          </button>
+        </div>
+        <h2>{adult.title}</h2>
+        {adult.body.split("\n\n").map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
+        <h3>{UI[uiLocale].prompts}</h3>
+        <ul>
+          {topic.coReadPrompts[adultLocale].map((prompt) => (
+            <li key={prompt}>{prompt}</li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+function TryAtHomeCard({ locale, value }: { locale: Locale; value: TryAtHome }) {
+  return (
+    <section className="try-home">
+      <h2>{UI[locale].tryAtHome}</h2>
+      <h3>{value.title}</h3>
+      <p>{UI[locale].materials}</p>
+      <ul>
+        {value.materials.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+      <p>{UI[locale].steps}</p>
+      <ol>
+        {value.steps.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ol>
+    </section>
   );
 }

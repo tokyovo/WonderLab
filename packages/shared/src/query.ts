@@ -28,7 +28,10 @@ export function topicMatchesQuery(topic: Topic, locale: Locale, q: string): bool
   if (needle === "") return true;
   const haystacks: string[] = [topic.slug, topic.category];
   for (const level of Object.values(topic.content[locale])) {
-    haystacks.push(level.title, level.dek, level.body, level.didYouKnow);
+    haystacks.push(level.title, level.dek, level.body, level.didYouKnow, level.previewQuestion);
+  }
+  for (const term of topic.vocabulary) {
+    haystacks.push(term.term.en, term.term.vi, term.explanation[locale]);
   }
   return haystacks.some((text) => text.toLowerCase().includes(needle));
 }

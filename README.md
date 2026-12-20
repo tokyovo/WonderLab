@@ -26,7 +26,7 @@ pnpm exec playwright install chromium
 
 ## Run locally
 
-Apply the D1 schema and seed the 12 topics, then start both apps:
+Apply the D1 schema and seed the 20 topics, then start both apps:
 
 ```bash
 pnpm db:migrate
@@ -51,7 +51,8 @@ pnpm build
 ## Verification
 
 `pnpm verify` runs typecheck, lint, tests, and builds, then starts the real
-API and web app, drives the UI, and writes screenshots to `artifacts/verify/`.
+API and web app, drives the UI, and writes screenshots to `artifacts/verify/`
+and `/opt/cursor/artifacts/`.
 
 ```bash
 pnpm verify

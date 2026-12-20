@@ -4,3 +4,8 @@ ts	phase	decision	why	evidence	result
 2026-12-20T02:45:00Z	architect	keep SVG illustrations in the topic record	R2 is unused until binary assets exist	packages/shared/src/domain.ts	open
 2026-12-20T02:45:00Z	architect	pure API handler over a TopicStore	tests hit observable HTTP behavior without D1	apps/api/src/handler.ts	open
 2026-12-20T02:53:00Z	verify	ran pnpm verify against local D1, API, and web	prove the real app, not only unit tests	scripts/verify.mjs	all checks passed
+2026-12-20T03:20:00Z	start	V1.1 run begins after Phase 1 merge 35eed27	branch from main that includes PR 2	git log	open
+2026-12-20T03:20:00Z	architect	require V1.1 fields on every Topic, keep Phase 1 copy in the original 12 files	optional bags would let kids levels ship without Try It At Home	packages/shared/src/domain.ts	open
+2026-12-20T03:20:00Z	architect	attach enrichments in catalog.ts instead of rewriting original topic bodies	user asked to keep the 12 existing topics intact	packages/shared/src/enrichments.ts	open
+2026-12-20T03:20:00Z	architect	keep GET /api/* paths and add fields rather than new breaking routes	existing clients still read title, dek, body, quiz	apps/api/src/handler.ts	open
+2026-12-20T03:17:00Z	verify	ran pnpm verify against 20-topic D1 seed and Playwright	prove the running app, including A++ and widgets	scripts/verify.mjs	all checks passed

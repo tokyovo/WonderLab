@@ -1,6 +1,6 @@
-import { defineTopic, svg } from "../define.ts";
+import { defineCoreTopic, svg } from "../define.ts";
 
-export const timeNearBlackHoles = defineTopic({
+export const timeNearBlackHoles = defineCoreTopic({
   slug: "time-near-black-holes",
   category: "space",
   illustrationSvg: svg(

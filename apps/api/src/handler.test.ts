@@ -13,7 +13,7 @@ describe("API", () => {
   it("reports health with the catalog size", async () => {
     const response = await get("/api/health");
     expect(response.status).toBe(200);
-    await expect(response.json()).resolves.toEqual({ ok: true, topics: 12 });
+    await expect(response.json()).resolves.toEqual({ ok: true, topics: 20 });
   });
 
   it("lists bilingual categories", async () => {
@@ -43,6 +43,10 @@ describe("API", () => {
     const body = (await response.json()) as { date: string; topic: { slug: string } };
     expect(body.date).toBe("2026-12-20");
     expect(body.topic.slug).toBeTruthy();
+    const daily = (await get("/api/daily?locale=en&level=adult").then((res) => res.json())) as {
+      prediction: { en: { choices: string[] } };
+    };
+    expect(daily.prediction.en.choices).toHaveLength(3);
   });
 
   it("returns a full topic by slug", async () => {
@@ -53,6 +57,27 @@ describe("API", () => {
     };
     expect(body.content.en.deep_dive.title).toBeTruthy();
     expect(body.content.vi.kids.title).toBeTruthy();
+  });
+
+  it("returns all 20 topics including the new slugs", async () => {
+    const response = await get("/api/topics?locale=en&level=adult");
+    const body = (await response.json()) as { topics: Array<{ slug: string }> };
+    expect(body.topics).toHaveLength(20);
+    expect(body.topics.some((topic) => topic.slug === "pho-broth-chemistry")).toBe(true);
+    expect(body.topics.some((topic) => topic.slug === "why-the-sky-is-blue")).toBe(true);
+  });
+
+  it("keeps Phase 1 topic fields and adds V1.1 enrichments", async () => {
+    const response = await get("/api/topics/why-is-the-sky-blue");
+    const body = (await response.json()) as {
+      vocabulary: unknown[];
+      widgetId: string;
+      content: { en: { kids: { tryAtHome: { title: string }; previewQuestion: string } } };
+    };
+    expect(body.vocabulary.length).toBeGreaterThanOrEqual(3);
+    expect(body.widgetId).toBe("sky-scattering");
+    expect(body.content.en.kids.previewQuestion).toBeTruthy();
+    expect(body.content.en.kids.tryAtHome.title).toBeTruthy();
   });
 
   it("returns one locale and level when requested", async () => {

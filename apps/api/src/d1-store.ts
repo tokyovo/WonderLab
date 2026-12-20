@@ -11,6 +11,7 @@ type TopicRow = {
   category: string;
   illustration_svg: string;
   sort_order: number;
+  extras_json: string;
 };
 
 type LevelRow = {
@@ -23,9 +24,19 @@ type LevelRow = {
   key_takeaways: string;
   did_you_know: string;
   quiz_json: string;
+  extras_json: string;
 };
 
+function parseJson(value: string): unknown {
+  return JSON.parse(value) as unknown;
+}
+
 function assembleTopic(topicRow: TopicRow, levelRows: readonly LevelRow[]): Topic {
+  const extras = parseJson(topicRow.extras_json);
+  const extrasRecord =
+    typeof extras === "object" && extras !== null && !Array.isArray(extras)
+      ? (extras as Record<string, unknown>)
+      : {};
   const content: Record<string, Record<string, unknown>> = {};
   for (const locale of LOCALES) {
     content[locale] = {};
@@ -35,13 +46,19 @@ function assembleTopic(topicRow: TopicRow, levelRows: readonly LevelRow[]): Topi
     if (!localeBucket) {
       throw new Error(`Unexpected locale in D1: ${row.locale}`);
     }
+    const levelExtras = parseJson(row.extras_json);
+    const levelRecord =
+      typeof levelExtras === "object" && levelExtras !== null && !Array.isArray(levelExtras)
+        ? (levelExtras as Record<string, unknown>)
+        : {};
     localeBucket[row.level] = {
       title: row.title,
       dek: row.dek,
       body: row.body,
-      keyTakeaways: JSON.parse(row.key_takeaways) as unknown,
+      keyTakeaways: parseJson(row.key_takeaways),
       didYouKnow: row.did_you_know,
-      quiz: JSON.parse(row.quiz_json) as unknown,
+      quiz: parseJson(row.quiz_json),
+      ...levelRecord,
     };
   }
   for (const locale of LOCALES) {
@@ -56,6 +73,12 @@ function assembleTopic(topicRow: TopicRow, levelRows: readonly LevelRow[]): Topi
     category: topicRow.category,
     illustrationSvg: topicRow.illustration_svg,
     content,
+    vocabulary: extrasRecord.vocabulary,
+    mythReality: extrasRecord.mythReality,
+    prediction: extrasRecord.prediction,
+    relatedSlugs: extrasRecord.relatedSlugs,
+    coReadPrompts: extrasRecord.coReadPrompts,
+    widgetId: extrasRecord.widgetId ?? null,
   });
   if (!parsed.ok) {
     const first = parsed.errors[0];
@@ -70,12 +93,12 @@ export function d1Store(db: D1Database): TopicStore {
   async function loadAll(): Promise<Topic[]> {
     const topicResult = await db
       .prepare(
-        "SELECT slug, category, illustration_svg, sort_order FROM topics ORDER BY sort_order ASC",
+        "SELECT slug, category, illustration_svg, sort_order, extras_json FROM topics ORDER BY sort_order ASC",
       )
       .all<TopicRow>();
     const levelResult = await db
       .prepare(
-        "SELECT slug, locale, level, title, dek, body, key_takeaways, did_you_know, quiz_json FROM topic_levels",
+        "SELECT slug, locale, level, title, dek, body, key_takeaways, did_you_know, quiz_json, extras_json FROM topic_levels",
       )
       .all<LevelRow>();
     const levelsBySlug = new Map<string, LevelRow[]>();

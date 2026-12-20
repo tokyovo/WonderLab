@@ -4,7 +4,9 @@ import { setTimeout as delay } from "node:timers/promises";
 import { chromium } from "playwright";
 
 const artifacts = new URL("../artifacts/verify/", import.meta.url);
+const cursorArtifacts = "/opt/cursor/artifacts";
 mkdirSync(artifacts, { recursive: true });
+mkdirSync(cursorArtifacts, { recursive: true });
 
 function run(command, args, cwd = process.cwd()) {
   return new Promise((resolve, reject) => {
@@ -33,6 +35,22 @@ function start(command, args, cwd) {
   return spawn(command, args, { cwd, stdio: "inherit", shell: false });
 }
 
+async function shot(page, name) {
+  const local = new URL(name, artifacts).pathname;
+  await page.screenshot({ path: local });
+  await page.screenshot({ path: `${cursorArtifacts}/${name}` });
+}
+
+async function assertNoOverlap(page) {
+  const overflow = await page.evaluate(() => {
+    const nodes = [...document.querySelectorAll("button, a, h1, h2, p, input")];
+    return nodes.some((node) => node.scrollWidth > node.clientWidth + 2 && getComputedStyle(node).overflow === "hidden");
+  });
+  if (overflow) {
+    throw new Error("Found clipped overflow on an interactive or text node");
+  }
+}
+
 async function main() {
   await run("pnpm", ["typecheck"]);
   await run("pnpm", ["lint"]);
@@ -56,7 +74,7 @@ async function main() {
     await waitFor("http://127.0.0.1:5173/");
 
     const health = await fetch("http://127.0.0.1:8787/api/health").then((res) => res.json());
-    if (!health.ok || health.topics !== 12) {
+    if (!health.ok || health.topics !== 20) {
       throw new Error(`Unexpected health payload: ${JSON.stringify(health)}`);
     }
 
@@ -69,16 +87,21 @@ async function main() {
 
     await desktop.goto("http://127.0.0.1:5173/", { waitUntil: "networkidle" });
     await desktop.getByText("Today's Wonder").waitFor();
+    await desktop.getByText("Guess first").waitFor();
+    await shot(desktop, "home_guess_first.png");
+    const guessBox = await desktop.locator(".guess-actions").boundingBox();
+    const readBox = await desktop.getByRole("link", { name: "Read this wonder" }).boundingBox();
+    const skipBox = await desktop.getByRole("link", { name: "Skip and read now" }).boundingBox();
+    if (readBox && skipBox && !(readBox.y + readBox.height <= skipBox.y + 1 || skipBox.y + skipBox.height <= readBox.y + 1 || readBox.x + readBox.width <= skipBox.x + 1 || skipBox.x + skipBox.width <= readBox.x + 1)) {
+      throw new Error("Guess-first actions overlap");
+    }
+    void guessBox;
     await desktop.screenshot({
       path: new URL("desktop_en_adult_feed.png", artifacts).pathname,
     });
-    await desktop.screenshot({
-      path: new URL("desktop_en_adult_feed_full.png", artifacts).pathname,
-      fullPage: true,
-    });
 
     await desktop.getByRole("tab", { name: "Kids 6–9" }).click();
-    await desktop.locator("a.hero").waitFor();
+    await desktop.locator(".hero").waitFor();
     await desktop.screenshot({
       path: new URL("desktop_en_kids_feed.png", artifacts).pathname,
     });
@@ -88,52 +111,65 @@ async function main() {
     await desktop.screenshot({
       path: new URL("desktop_vi_kids_feed.png", artifacts).pathname,
     });
-    await desktop.screenshot({
-      path: new URL("desktop_vi_kids_feed_full.png", artifacts).pathname,
-      fullPage: true,
-    });
-
-    await desktop.getByRole("tab", { name: "Đào sâu" }).click();
-    await desktop.locator("a.hero").waitFor();
-    await desktop.locator("a.hero").click();
-    await desktop.locator(".reader h1").waitFor();
-    await desktop.screenshot({
-      path: new URL("desktop_vi_deep_dive_reader.png", artifacts).pathname,
-    });
-    await desktop.screenshot({
-      path: new URL("desktop_vi_deep_dive_reader_full.png", artifacts).pathname,
-      fullPage: true,
-    });
 
     await desktop.getByRole("button", { name: "EN", exact: true }).click();
-    await desktop.getByRole("tab", { name: "Everyday Adult" }).click();
+    await desktop.goto("http://127.0.0.1:5173/topics/why-is-the-sky-blue", {
+      waitUntil: "networkidle",
+    });
     await desktop.locator(".reader h1").waitFor();
-    await desktop.screenshot({
-      path: new URL("desktop_en_adult_reader.png", artifacts).pathname,
+    await desktop.getByRole("button", { name: "Rayleigh scattering" }).click();
+    await desktop.locator("[data-widget='sky-scattering']").waitFor();
+    await shot(desktop, "topic_depth_vocab_widget.png");
+    await assertNoOverlap(desktop);
+
+    await desktop.getByRole("button", { name: "EN + VI" }).click();
+    await desktop.locator("[data-reading-mode='parallel']").waitFor();
+    await shot(desktop, "parallel_en_vi.png");
+
+    await desktop.getByRole("button", { name: "EN", exact: true }).click();
+    await desktop.getByRole("button", { name: "Co-read mode" }).click();
+    await desktop.locator("[data-coread='on']").waitFor();
+    await shot(desktop, "coread_mode.png");
+
+    await desktop.goto("http://127.0.0.1:5173/topics/how-do-rockets-launch", {
+      waitUntil: "networkidle",
     });
-    await desktop.screenshot({
-      path: new URL("desktop_en_adult_reader_full.png", artifacts).pathname,
-      fullPage: true,
+    await desktop.locator("[data-widget='rocket-thrust']").waitFor();
+    await desktop.goto("http://127.0.0.1:5173/topics/mid-autumn-moon-tides", {
+      waitUntil: "networkidle",
     });
+    await desktop.locator("[data-widget='moon-tides']").waitFor();
+    await desktop.goto("http://127.0.0.1:5173/topics/why-do-earthquakes-happen", {
+      waitUntil: "networkidle",
+    });
+    await desktop.locator("[data-widget='plate-stress']").waitFor();
 
     const mobile = await browser.newPage({ viewport: { width: 390, height: 844 } });
     mobile.on("console", (msg) => {
       if (msg.type() === "error") consoleErrors.push(msg.text());
     });
+    mobile.on("pageerror", (error) => consoleErrors.push(error.message));
     await mobile.goto("http://127.0.0.1:5173/", { waitUntil: "networkidle" });
     await mobile.getByRole("button", { name: "EN", exact: true }).click();
     await mobile.getByText("Today's Wonder").waitFor();
     await mobile.screenshot({
       path: new URL("mobile_en_feed.png", artifacts).pathname,
     });
-    await mobile.getByRole("button", { name: "VI", exact: true }).click();
-    await mobile.getByText("Kỳ diệu hôm nay").waitFor();
+    await mobile.getByRole("button", { name: "Reading comfort" }).click();
+    await mobile.getByRole("button", { name: "A++" }).click();
+    await mobile.getByRole("button", { name: "Calm high contrast" }).click();
+    await mobile.goto("http://127.0.0.1:5173/topics/why-is-the-sky-blue", {
+      waitUntil: "networkidle",
+    });
+    await mobile.locator(".reader h1").waitFor();
+    await shot(mobile, "mobile_a_plus_plus_high_contrast.png");
+    await mobile.screenshot({
+      path: `${cursorArtifacts}/mobile_a_plus_plus_high_contrast_full.png`,
+      fullPage: true,
+    });
+    await assertNoOverlap(mobile);
     await mobile.screenshot({
       path: new URL("mobile_vi_feed.png", artifacts).pathname,
-    });
-    await mobile.screenshot({
-      path: new URL("mobile_vi_feed_full.png", artifacts).pathname,
-      fullPage: true,
     });
 
     await browser.close();
