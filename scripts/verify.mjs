@@ -70,20 +70,27 @@ async function main() {
     await desktop.goto("http://127.0.0.1:5173/", { waitUntil: "networkidle" });
     await desktop.getByText("Today's Wonder").waitFor();
     await desktop.screenshot({
-      path: new URL("desktop-en-adult.png", artifacts).pathname,
+      path: new URL("desktop_en_adult_feed.png", artifacts).pathname,
+    });
+    await desktop.screenshot({
+      path: new URL("desktop_en_adult_feed_full.png", artifacts).pathname,
+      fullPage: true,
     });
 
     await desktop.getByRole("tab", { name: "Kids 6–9" }).click();
+    await desktop.locator("a.hero").waitFor();
     await desktop.screenshot({
-      path: new URL("desktop-en-kids.png", artifacts).pathname,
-      fullPage: false,
+      path: new URL("desktop_en_kids_feed.png", artifacts).pathname,
     });
 
     await desktop.getByRole("button", { name: "VI", exact: true }).click();
     await desktop.getByText("Kỳ diệu hôm nay").waitFor();
     await desktop.screenshot({
-      path: new URL("desktop-vi-kids.png", artifacts).pathname,
-      fullPage: false,
+      path: new URL("desktop_vi_kids_feed.png", artifacts).pathname,
+    });
+    await desktop.screenshot({
+      path: new URL("desktop_vi_kids_feed_full.png", artifacts).pathname,
+      fullPage: true,
     });
 
     await desktop.getByRole("tab", { name: "Đào sâu" }).click();
@@ -91,8 +98,22 @@ async function main() {
     await desktop.locator("a.hero").click();
     await desktop.locator(".reader h1").waitFor();
     await desktop.screenshot({
-      path: new URL("desktop-vi-reader.png", artifacts).pathname,
-      fullPage: false,
+      path: new URL("desktop_vi_deep_dive_reader.png", artifacts).pathname,
+    });
+    await desktop.screenshot({
+      path: new URL("desktop_vi_deep_dive_reader_full.png", artifacts).pathname,
+      fullPage: true,
+    });
+
+    await desktop.getByRole("button", { name: "EN", exact: true }).click();
+    await desktop.getByRole("tab", { name: "Everyday Adult" }).click();
+    await desktop.locator(".reader h1").waitFor();
+    await desktop.screenshot({
+      path: new URL("desktop_en_adult_reader.png", artifacts).pathname,
+    });
+    await desktop.screenshot({
+      path: new URL("desktop_en_adult_reader_full.png", artifacts).pathname,
+      fullPage: true,
     });
 
     const mobile = await browser.newPage({ viewport: { width: 390, height: 844 } });
@@ -103,14 +124,16 @@ async function main() {
     await mobile.getByRole("button", { name: "EN", exact: true }).click();
     await mobile.getByText("Today's Wonder").waitFor();
     await mobile.screenshot({
-      path: new URL("mobile-en-feed.png", artifacts).pathname,
-      fullPage: false,
+      path: new URL("mobile_en_feed.png", artifacts).pathname,
     });
     await mobile.getByRole("button", { name: "VI", exact: true }).click();
     await mobile.getByText("Kỳ diệu hôm nay").waitFor();
     await mobile.screenshot({
-      path: new URL("mobile-vi-feed.png", artifacts).pathname,
-      fullPage: false,
+      path: new URL("mobile_vi_feed.png", artifacts).pathname,
+    });
+    await mobile.screenshot({
+      path: new URL("mobile_vi_feed_full.png", artifacts).pathname,
+      fullPage: true,
     });
 
     await browser.close();

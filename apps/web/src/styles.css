@@ -20,18 +20,36 @@ a { color: inherit; text-decoration: none; }
 button, input { font: inherit; }
 h1, h2, .brand strong { font-family: "Fraunces", serif; }
 
-.app { min-height: 100vh; padding-bottom: 148px; }
+.app { min-height: 100vh; }
 .level-kids { --accent: var(--kids); }
 .level-explorer { --accent: var(--explorer); }
 .level-adult { --accent: var(--adult); }
 .level-deep_dive { --accent: var(--deep); }
 
-.topbar, .page, .bottom-nav { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
+.topbar, .page { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
 .topbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
   padding: 18px 0 8px;
+}
+.site-nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.site-nav a {
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 999px;
+  padding: 8px 12px;
+}
+.site-nav a.active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
 }
 .brand { display: flex; gap: 12px; align-items: center; }
 .brand small { display: block; color: var(--muted); }
@@ -95,41 +113,20 @@ h1, h2, .brand strong { font-family: "Fraunces", serif; }
 .callout { background: #fff4df; }
 .ok { color: #1b7f4e; font-weight: 700; }
 .bad { color: #b42318; font-weight: 700; }
-.bottom-nav {
-  position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%);
-  display: flex; justify-content: space-around; gap: 24px;
-  background: #241c15; color: white; border-radius: 999px; padding: 12px 22px;
-  z-index: 5;
-}
-.bottom-nav a { padding: 4px 10px; }
 .sr-only {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);
 }
 
 @media (max-width: 799px) {
+  .topbar { align-items: flex-start; }
+  .site-nav { order: 3; width: 100%; }
   .pills, .depth-switcher {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    padding-bottom: 4px;
+    flex-wrap: wrap;
+    gap: 8px;
   }
 }
 
 @media (min-width: 800px) {
-  .app { padding-bottom: 32px; }
   .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; align-items: center; }
   .hero .illustration { grid-row: span 4; }
-  .bottom-nav {
-    position: static;
-    transform: none;
-    width: min(1080px, calc(100% - 32px));
-    margin: 0 auto 24px;
-    background: transparent;
-    color: var(--ink);
-    padding: 0;
-  }
-  .bottom-nav a {
-    border: 1px solid var(--line);
-    background: var(--card);
-    border-radius: 999px;
-  }
 }

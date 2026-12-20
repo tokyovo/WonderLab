@@ -23,6 +23,13 @@ describe("WonderLab UI", () => {
     );
   });
 
+  it("keeps Discover and Saved in the header", async () => {
+    renderApp();
+    expect(await screen.findByRole("link", { name: "Discover" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Saved" })).toBeInTheDocument();
+    expect(document.querySelector(".bottom-nav")).toBeNull();
+  });
+
   it("switches the interface and articles between English and Vietnamese", async () => {
     const user = userEvent.setup();
     renderApp();

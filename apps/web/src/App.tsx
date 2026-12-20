@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, Route, Routes, useNavigate, useParams } from "react-router-dom";
+import { Link, NavLink, Route, Routes, useNavigate, useParams } from "react-router-dom";
 import {
   CATEGORIES,
   CATEGORY_LABELS,
@@ -99,6 +99,12 @@ export function App() {
             <small>{UI[locale].tagline}</small>
           </span>
         </Link>
+        <nav className="site-nav" aria-label={UI[locale].discover}>
+          <NavLink to="/" end>
+            {UI[locale].discover}
+          </NavLink>
+          <NavLink to="/saved">{UI[locale].saved}</NavLink>
+        </nav>
         <div className="lang-toggle" role="group" aria-label={UI[locale].language}>
           <button
             type="button"
@@ -149,11 +155,6 @@ export function App() {
           }
         />
       </Routes>
-
-      <nav className="bottom-nav">
-        <Link to="/">{UI[locale].discover}</Link>
-        <Link to="/saved">{UI[locale].saved}</Link>
-      </nav>
     </div>
   );
 }
