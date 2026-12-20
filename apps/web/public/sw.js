@@ -1,4 +1,4 @@
-const CACHE = "wonderlab-v12";
+const CACHE = "wonderlab-v13";
 const SHELL = ["/", "/index.html", "/manifest.webmanifest", "/favicon.svg", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", (event) => {
@@ -18,6 +18,10 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
+  // The privacy policy is a standalone page, never the SPA shell; let the
+  // browser fetch it directly.
+  const { pathname } = new URL(request.url);
+  if (pathname === "/privacy" || pathname === "/privacy/" || pathname === "/privacy.html") return;
   event.respondWith(
     fetch(request)
       .then((response) => {

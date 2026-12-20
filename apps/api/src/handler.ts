@@ -12,6 +12,7 @@ import {
   type Locale,
   type Topic,
 } from "@wonderlab/shared";
+import { PRIVACY_HTML } from "./privacy-page.ts";
 import type { TopicStore } from "./store.ts";
 
 const CORS_HEADERS = {
@@ -32,6 +33,28 @@ function json(data: unknown, status = 200): Response {
 
 function error(status: number, code: string, message: string): Response {
   return json({ error: { code, message } }, status);
+}
+
+const PRIVACY_HEADERS = {
+  "Content-Type": "text/html; charset=utf-8",
+  "Cache-Control": "public, max-age=3600",
+  "X-Content-Type-Options": "nosniff",
+  "Content-Security-Policy":
+    "default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+};
+
+// HEAD carries the GET headers with no body, so `curl -sI /privacy` sees 200.
+function privacyPage(method: string): Response {
+  if (method === "GET") {
+    return new Response(PRIVACY_HTML, { status: 200, headers: PRIVACY_HEADERS });
+  }
+  if (method === "HEAD") {
+    return new Response(null, { status: 200, headers: PRIVACY_HEADERS });
+  }
+  return new Response(null, {
+    status: 405,
+    headers: { Allow: "GET, HEAD" },
+  });
 }
 
 function projectDetail(
@@ -78,15 +101,18 @@ export async function handleRequest(
   store: TopicStore,
   now: Date = new Date(),
 ): Promise<Response> {
+  const url = new URL(request.url);
+  const path = url.pathname.replace(/\/+$/, "") || "/";
+
+  if (path === "/privacy") {
+    return privacyPage(request.method);
+  }
   if (request.method === "OPTIONS") {
     return new Response(null, { status: 204, headers: CORS_HEADERS });
   }
   if (request.method !== "GET") {
     return error(405, "method_not_allowed", "Only GET is supported");
   }
-
-  const url = new URL(request.url);
-  const path = url.pathname.replace(/\/+$/, "") || "/";
 
   try {
     if (path === "/api/health") {
