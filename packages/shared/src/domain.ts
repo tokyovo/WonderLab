@@ -10,6 +10,14 @@ export type DepthLevel = (typeof DEPTH_LEVELS)[number];
 export const FONT_SCALES = ["a", "aplus", "aplusplus"] as const;
 export type FontScale = (typeof FONT_SCALES)[number];
 
+// Read-aloud speeds offered on web and mobile.
+export const NARRATION_RATES = [0.75, 1, 1.25] as const;
+export type NarrationRate = (typeof NARRATION_RATES)[number];
+
+export function isNarrationRate(value: unknown): value is NarrationRate {
+  return typeof value === "number" && (NARRATION_RATES as readonly number[]).includes(value);
+}
+
 export const WIDGET_IDS = [
   "sky-scattering",
   "rocket-thrust",

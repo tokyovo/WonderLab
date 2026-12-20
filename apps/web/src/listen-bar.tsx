@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import type { Locale } from "@wonderlab/shared";
-import { NO_VOICE, UI } from "./copy.ts";
 import {
   NARRATION_RATES,
-  createSpeechNarrator,
   isNarrationRate,
-  readSpeechEnv,
+  type Locale,
   type NarrationRate,
+} from "@wonderlab/shared";
+import { NO_VOICE, UI } from "./copy.ts";
+import {
+  createSpeechNarrator,
+  readSpeechEnv,
   type NarrationScript,
   type NarrationState,
   type Narrator,

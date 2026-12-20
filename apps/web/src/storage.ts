@@ -2,15 +2,16 @@ import {
   isDepthLevel,
   isFontScale,
   isLocale,
+  isNarrationRate,
   isReadingMode,
   isSavedWord,
   type DepthLevel,
   type FontScale,
   type Locale,
+  type NarrationRate,
   type ReadingMode,
   type SavedWord,
 } from "@wonderlab/shared";
-import { isNarrationRate, type NarrationRate } from "./narration.ts";
 
 const LOCALE_KEY = "wonderlab.locale";
 const LEVEL_KEY = "wonderlab.level";
