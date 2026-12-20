@@ -3,7 +3,7 @@
 
     python3 docs/play-store/make-screenshots.py [SOURCE_DIR]
 
-SOURCE_DIR defaults to tmp/pr9-e2e/screenshots, the Pixel 6 captures that the
+SOURCE_DIR defaults to tmp/pr11-e2e/android-e2e-artifacts/screenshots, the Pixel 6 captures (PR #11, 30 topics) that the
 Maestro E2E run uploads (1080x2400). Play rejects phone screenshots longer than
 2:1, so each capture is scaled down whole (status bar and nav bar included)
 and placed in a 9:16 slide under a bilingual headline.
