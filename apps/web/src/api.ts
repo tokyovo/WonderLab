@@ -2,7 +2,9 @@ import {
   TOPICS,
   filterTopics,
   getTopicBySlug,
+  parsePrediction,
   parseTopic,
+  parseTopicSummary,
   pickDailyTopic,
   summarizeTopic,
   type Category,
@@ -46,13 +48,16 @@ export async function fetchTopics(options: {
   if (options.category) params.set("category", options.category);
   if (options.q) params.set("q", options.q);
   try {
-    const body = (await readJson(await fetch(`/api/topics?${params}`))) as {
-      topics?: TopicSummary[];
-    };
+    const body = (await readJson(await fetch(`/api/topics?${params}`))) as { topics?: unknown };
     if (!Array.isArray(body.topics)) {
       throw new Error("Malformed topics payload");
     }
-    return { source: "api", topics: body.topics };
+    const topics = body.topics.map((item: unknown) => {
+      const parsed = parseTopicSummary(item);
+      if (!parsed.ok) throw new Error("Malformed topic summary");
+      return parsed.value;
+    });
+    return { source: "api", topics };
   } catch {
     return {
       source: "fallback",
@@ -67,15 +72,18 @@ export async function fetchDaily(
 ): Promise<{ source: CatalogSource; topic: TopicSummary; prediction: Prediction }> {
   try {
     const body = (await readJson(await fetch(`/api/daily?locale=${locale}&level=${level}`))) as {
-      topic?: TopicSummary;
-      prediction?: Prediction;
+      topic?: unknown;
+      prediction?: unknown;
     };
-    if (!body.topic) throw new Error("Malformed daily payload");
-    const fallbackTopic = getTopicBySlug(body.topic.slug);
+    const topic = parseTopicSummary(body.topic);
+    if (!topic.ok) throw new Error("Malformed daily payload");
+    const prediction = parsePrediction(body.prediction);
     return {
       source: "api",
-      topic: body.topic,
-      prediction: body.prediction ?? fallbackTopic?.prediction ?? pickDailyTopic(TOPICS, new Date()).prediction,
+      topic: topic.value,
+      prediction: prediction.ok
+        ? prediction.value
+        : (getTopicBySlug(topic.value.slug)?.prediction ?? pickDailyTopic(TOPICS, new Date()).prediction),
     };
   } catch {
     const topic = pickDailyTopic(TOPICS, new Date());

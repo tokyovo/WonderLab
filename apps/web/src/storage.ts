@@ -3,10 +3,12 @@ import {
   isFontScale,
   isLocale,
   isReadingMode,
+  isSavedWord,
   type DepthLevel,
   type FontScale,
   type Locale,
   type ReadingMode,
+  type SavedWord,
 } from "@wonderlab/shared";
 import { isNarrationRate, type NarrationRate } from "./narration.ts";
 
@@ -19,13 +21,6 @@ const FONT_KEY = "wonderlab.fontScale";
 const CONTRAST_KEY = "wonderlab.highContrast";
 const OFFLINE_KEY = "wonderlab.offline";
 const NARRATION_RATE_KEY = "wonderlab.narrationRate";
-
-export type SavedWord = {
-  readonly id: string;
-  readonly slug: string;
-  readonly termEn: string;
-  readonly termVi: string;
-};
 
 export function readLocale(): Locale {
   const value = localStorage.getItem(LOCALE_KEY);
@@ -123,15 +118,4 @@ function readStringList(key: string): string[] {
   } catch {
     return [];
   }
-}
-
-function isSavedWord(value: unknown): value is SavedWord {
-  if (typeof value !== "object" || value === null) return false;
-  const record = value as Record<string, unknown>;
-  return (
-    typeof record.id === "string" &&
-    typeof record.slug === "string" &&
-    typeof record.termEn === "string" &&
-    typeof record.termVi === "string"
-  );
 }

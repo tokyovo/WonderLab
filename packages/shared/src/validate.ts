@@ -21,6 +21,7 @@ import {
   type Quiz,
   type Topic,
   type TopicLevels,
+  type TopicSummary,
   type TryAtHome,
   type VocabTerm,
 } from "./domain.ts";
@@ -361,7 +362,7 @@ function parseMythReality(value: unknown, path: string): ParseResult<MythReality
   return { ok: true, value: { en: parsed.en, vi: parsed.vi } };
 }
 
-function parsePrediction(value: unknown, path: string): ParseResult<Prediction> {
+export function parsePrediction(value: unknown, path = "prediction"): ParseResult<Prediction> {
   if (!isRecord(value)) {
     return fail(path, "expected a localized prediction");
   }
@@ -411,11 +412,8 @@ export function parseTopic(value: unknown, path = "topic"): ParseResult<Topic> {
   if (!isCategory(value.category)) {
     return fail(`${path}.category`, "expected a known category");
   }
-  const illustration = readString(value, "illustrationSvg", path);
+  const illustration = readIllustration(value, path);
   if (!illustration.ok) return illustration;
-  if (!illustration.value.includes("<svg")) {
-    return fail(`${path}.illustrationSvg`, "expected SVG markup");
-  }
   if (!isRecord(value.content)) {
     return fail(`${path}.content`, "expected localized content");
   }
@@ -490,6 +488,51 @@ export function parseTopic(value: unknown, path = "topic"): ParseResult<Topic> {
       widgetId: value.widgetId,
     },
   };
+}
+
+export function parseTopicSummary(value: unknown, path = "topic"): ParseResult<TopicSummary> {
+  if (!isRecord(value)) {
+    return fail(path, "expected a topic summary object");
+  }
+  if (!isTopicSlug(value.slug)) {
+    return fail(`${path}.slug`, "expected a kebab-case slug");
+  }
+  if (!isCategory(value.category)) {
+    return fail(`${path}.category`, "expected a known category");
+  }
+  if (!isLocale(value.locale)) {
+    return fail(`${path}.locale`, "expected en or vi");
+  }
+  if (!isDepthLevel(value.level)) {
+    return fail(`${path}.level`, "expected kids, explorer, adult, or deep_dive");
+  }
+  const illustration = readIllustration(value, path);
+  if (!illustration.ok) return illustration;
+  const title = readString(value, "title", path);
+  if (!title.ok) return title;
+  const dek = readString(value, "dek", path);
+  if (!dek.ok) return dek;
+  return {
+    ok: true,
+    value: {
+      slug: value.slug,
+      category: value.category,
+      illustrationSvg: illustration.value,
+      locale: value.locale,
+      level: value.level,
+      title: title.value,
+      dek: dek.value,
+    },
+  };
+}
+
+function readIllustration(record: Record<string, unknown>, path: string): ParseResult<string> {
+  const illustration = readString(record, "illustrationSvg", path);
+  if (!illustration.ok) return illustration;
+  if (!illustration.value.includes("<svg")) {
+    return fail(`${path}.illustrationSvg`, "expected SVG markup");
+  }
+  return illustration;
 }
 
 export type TopicQuery = {

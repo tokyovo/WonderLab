@@ -7,12 +7,15 @@ import {
   DEPTH_LEVELS,
   FONT_SCALE_VALUES,
   nextDepthLevel,
+  recordVisit,
   relatedTopics,
   type Category,
   type DepthLevel,
   type FontScale,
   type Locale,
+  type Passport,
   type ReadingMode,
+  type SavedWord,
   type Topic,
   type TopicSummary,
   type TryAtHome,
@@ -21,7 +24,7 @@ import { fetchDaily, fetchTopic, fetchTopics } from "./api.ts";
 import { UI } from "./copy.ts";
 import { ListenBar, useNarration } from "./listen-bar.tsx";
 import { spokenIndex, type NarrationScript } from "./narration.ts";
-import { readPassport, recordVisit, writePassport, type Passport } from "./passport.ts";
+import { readPassport, writePassport } from "./passport.ts";
 import { CuriosityPassport, ExploredBadge } from "./passport-view.tsx";
 import { renderShareCard, shareOrDownload, type ShareSize } from "./share.ts";
 import {
@@ -41,7 +44,6 @@ import {
   writeReadingMode,
   writeSaved,
   writeSavedWords,
-  type SavedWord,
 } from "./storage.ts";
 import { TopicWidget } from "./widgets.tsx";
 

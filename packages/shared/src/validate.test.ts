@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { parseTopic, parseTopicQuery } from "./validate.ts";
+import { parsePrediction, parseTopic, parseTopicQuery, parseTopicSummary } from "./validate.ts";
+import { summarizeTopic } from "./query.ts";
 import { isDepthLevel, isLocale, isReadingMode, isTopicSlug } from "./domain.ts";
 import { TOPICS } from "./catalog.ts";
 
@@ -73,6 +74,49 @@ describe("parseTopic", () => {
     const topic = TOPICS[0]!;
     const result = parseTopic({ ...topic, vocabulary: topic.vocabulary.slice(0, 2) });
     expect(result.ok).toBe(false);
+  });
+});
+
+describe("parseTopicSummary", () => {
+  const summary = summarizeTopic(TOPICS[0]!, "vi", "deep_dive");
+
+  it("accepts a summary built from the catalog", () => {
+    expect(parseTopicSummary(summary)).toEqual({ ok: true, value: summary });
+  });
+
+  it("accepts a summary that went through JSON", () => {
+    expect(parseTopicSummary(JSON.parse(JSON.stringify(summary)))).toEqual({
+      ok: true,
+      value: summary,
+    });
+  });
+
+  it.each([
+    ["slug", { slug: "Not A Slug" }],
+    ["category", { category: "cooking" }],
+    ["locale", { locale: "fr" }],
+    ["level", { level: "teen" }],
+    ["illustrationSvg", { illustrationSvg: "<img>" }],
+    ["title", { title: "" }],
+    ["dek", { dek: 4 }],
+  ])("rejects a bad %s with its path", (field, patch) => {
+    const result = parseTopicSummary({ ...summary, ...patch }, "topics[2]");
+    expect(result.ok).toBe(false);
+    if (!result.ok) expect(result.errors[0]?.path).toBe(`topics[2].${field}`);
+  });
+
+  it("rejects non-objects", () => {
+    for (const value of [null, [], "topic", 3]) {
+      expect(parseTopicSummary(value).ok).toBe(false);
+    }
+  });
+});
+
+describe("parsePrediction", () => {
+  it("accepts a catalog prediction and rejects one missing Vietnamese", () => {
+    const prediction = TOPICS[0]!.prediction;
+    expect(parsePrediction(prediction)).toEqual({ ok: true, value: prediction });
+    expect(parsePrediction({ en: prediction.en }).ok).toBe(false);
   });
 });
 
