@@ -1,0 +1,93 @@
+import { render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { MemoryRouter } from "react-router-dom";
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { App } from "./App.tsx";
+
+function renderApp(path = "/") {
+  return render(
+    <MemoryRouter initialEntries={[path]}>
+      <App />
+    </MemoryRouter>,
+  );
+}
+
+describe("WonderLab UI", () => {
+  beforeEach(() => {
+    localStorage.clear();
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => {
+        throw new Error("offline");
+      }),
+    );
+  });
+
+  it("keeps Discover and Saved in the header", async () => {
+    renderApp();
+    expect(await screen.findByRole("link", { name: "Discover" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Saved" })).toBeInTheDocument();
+    expect(document.querySelector(".bottom-nav")).toBeNull();
+  });
+
+  it("switches the interface and articles between English and Vietnamese", async () => {
+    const user = userEvent.setup();
+    renderApp();
+    expect(await screen.findByText("Today's Wonder")).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "VI" }));
+    expect(await screen.findByText("Kỳ diệu hôm nay")).toBeInTheDocument();
+    expect(localStorage.getItem("wonderlab.locale")).toBe("vi");
+  });
+
+  it("switches all four depth levels on the feed", async () => {
+    const user = userEvent.setup();
+    renderApp();
+    await screen.findByText("Today's Wonder");
+    await user.click(screen.getByRole("tab", { name: "Kids 6–9" }));
+    expect(screen.getByRole("tab", { name: "Kids 6–9" })).toHaveAttribute(
+      "aria-selected",
+      "true",
+    );
+    await user.click(screen.getByRole("tab", { name: "Explorer 10–14" }));
+    await user.click(screen.getByRole("tab", { name: "Deep Dive" }));
+    expect(screen.getByRole("tab", { name: "Deep Dive" })).toHaveAttribute(
+      "aria-selected",
+      "true",
+    );
+  });
+
+  it("filters by category and search", async () => {
+    const user = userEvent.setup();
+    renderApp();
+    await screen.findByText("Today's Wonder");
+    await user.click(screen.getByRole("button", { name: "History" }));
+    expect(await screen.findByText("How the Great Pyramid was built")).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "All" }));
+    await user.type(screen.getByPlaceholderText("Search wonders"), "octopus");
+    expect(await screen.findByText("Octopus color change and RNA recoding")).toBeInTheDocument();
+  });
+
+  it("bookmarks a topic into Saved", async () => {
+    const user = userEvent.setup();
+    renderApp();
+    await screen.findByText("Today's Wonder");
+    const saveButtons = await screen.findAllByRole("button", { name: "Save" });
+    await user.click(saveButtons[0]!);
+    await user.click(screen.getByRole("link", { name: "Saved" }));
+    expect(await screen.findByRole("heading", { name: "Saved" })).toBeInTheDocument();
+    expect(screen.queryByText("No saved wonders yet. Bookmark a topic to keep it here.")).toBeNull();
+  });
+
+  it("runs the quick check quiz on a topic", async () => {
+    const user = userEvent.setup();
+    renderApp("/topics/why-the-sky-is-blue");
+    expect(await screen.findByText("Why the sky is blue and sunsets turn red")).toBeInTheDocument();
+    await user.click(screen.getByRole("tab", { name: "Kids 6–9" }));
+    expect(await screen.findByText("Why is the sky blue?")).toBeInTheDocument();
+    await user.click(
+      screen.getByRole("button", { name: "Air scatters blue light toward our eyes" }),
+    );
+    await user.click(screen.getByRole("button", { name: "Check answer" }));
+    expect(await screen.findByText(/Yes. That's it./)).toBeInTheDocument();
+  });
+});

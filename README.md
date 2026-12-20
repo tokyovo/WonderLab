@@ -1,84 +1,78 @@
 # WonderLab
 
-WonderLab is a bilingual mobile app. It explains science, strange or
-fascinating phenomena, nature, space, history, and world topics in English
-and Vietnamese.
+WonderLab is a bilingual curiosity app. It explains science, space, nature,
+strange phenomena, history, and the human body in English and Vietnamese.
+Each topic is written at four depths: Kids (6 to 9), Explorer (10 to 14),
+Everyday Adult, and Deep Dive.
 
-The same topic is written at four depth levels:
+This repository contains the MVP web client and the Cloudflare Workers + D1
+API. Audio narration stays out of scope. The content model can accept
+narration later without a breaking change.
 
-- Kids, ages 6 to 9
-- Explorer, ages 10 to 14
-- Everyday Adult
-- Deep Dive
+## Packages
 
-Articles include illustrations. Phase 2 adds audio narration.
-
-## Planned stack
-
-The project uses TypeScript throughout.
-
-| Part | Technology |
+| Path | Role |
 | --- | --- |
-| Mobile client | React Native with Expo |
-| Android store build | `.aab` for Google Play |
-| Android device test build | `.apk` |
-| Backend | Cloudflare Workers |
-| Relational data | Cloudflare D1 |
-| Object storage | Cloudflare R2 |
+| `packages/shared` | Domain types, validators, catalog, and query helpers |
+| `apps/api` | Workers API and D1 schema |
+| `apps/web` | React + Vite web app |
 
-App architecture and package names are still being finalized. This
-repository does not yet contain the Expo or Cloudflare application code.
+## Install
 
-## AI coding workflow (`pstack`)
+```bash
+pnpm install
+pnpm exec playwright install chromium
+```
 
-Coding agents in this repository follow Lauren Tan's
-[`pstack`](https://github.com/cursor/plugins/tree/main/pstack) skill set.
-Project rules live in
+## Run locally
+
+Apply the D1 schema and seed the 12 topics, then start both apps:
+
+```bash
+pnpm db:migrate
+pnpm db:seed
+pnpm dev
+```
+
+The API listens on `http://127.0.0.1:8787`. The web app listens on
+`http://127.0.0.1:5173` and proxies `/api` to the Worker.
+
+If the API is down, the web app falls back to the built-in catalog.
+
+## Tests and builds
+
+```bash
+pnpm typecheck
+pnpm lint
+pnpm test
+pnpm build
+```
+
+## Verification
+
+`pnpm verify` runs typecheck, lint, tests, and builds, then starts the real
+API and web app, drives the UI, and writes screenshots to `artifacts/verify/`.
+
+```bash
+pnpm verify
+```
+
+## API
+
+| Method | Path | Notes |
+| --- | --- | --- |
+| GET | `/api/health` | `{ ok, topics }` |
+| GET | `/api/categories` | Bilingual category labels |
+| GET | `/api/daily` | `locale`, `level` |
+| GET | `/api/topics` | `locale`, `level`, `category`, `q` |
+| GET | `/api/topics/:slug` | Full topic, or one `locale` / `level` |
+
+Invalid `locale`, `level`, `category`, or slug values return 400. Unknown
+slugs return 404.
+
+## Agent workflow
+
+Coding agents follow
 [`.cursor/rules/pstack-wonderlab.mdc`](.cursor/rules/pstack-wonderlab.mdc).
-Claude Code sessions read [`CLAUDE.md`](CLAUDE.md).
-
-### Cursor
-
-1. Install the plugin:
-
-   ```text
-   /add-plugin pstack
-   ```
-
-2. Choose models and a reasoning budget:
-
-   ```text
-   /setup-pstack
-   ```
-
-3. Start rigorous work with:
-
-   ```text
-   /poteto-mode
-   ```
-
-Pick `/poteto-mode` from the `/` menu before you type the task. To keep it
-on for the whole chat, confirm with Option+Enter on macOS or Alt+Enter on
-Windows.
-
-### Claude Code
-
-1. Add the marketplace and install the plugin:
-
-   ```text
-   /plugin marketplace add cursor/plugins
-   /plugin install pstack@cursor-plugins
-   ```
-
-2. Configure models with `/pstack:setup-pstack`.
-3. Start rigorous work with `/pstack:poteto-mode`.
-
-Claude Code prefixes plugin commands, so `/poteto-mode` is
-`/pstack:poteto-mode` there.
-
-### Grok Build and cloud agents
-
-Grok Build and Cursor cloud agents load
-[`.cursor/rules/pstack-wonderlab.mdc`](.cursor/rules/pstack-wonderlab.mdc)
-on every turn. That rule tells the agent to apply `pstack` and to keep
-WonderLab locale, level, and stack boundaries intact.
+Install [`pstack`](https://github.com/cursor/plugins/tree/main/pstack) with
+`/add-plugin pstack` in Cursor.

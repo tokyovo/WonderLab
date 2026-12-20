@@ -1,0 +1,74 @@
+import { describe, expect, it } from "vitest";
+import { TOPICS } from "@wonderlab/shared";
+import { handleRequest } from "./handler.ts";
+import { memoryStore } from "./store.ts";
+
+const store = memoryStore(TOPICS);
+
+async function get(path: string): Promise<Response> {
+  return handleRequest(new Request(`http://wonderlab.test${path}`), store, new Date("2026-12-20T12:00:00Z"));
+}
+
+describe("API", () => {
+  it("reports health with the catalog size", async () => {
+    const response = await get("/api/health");
+    expect(response.status).toBe(200);
+    await expect(response.json()).resolves.toEqual({ ok: true, topics: 12 });
+  });
+
+  it("lists bilingual categories", async () => {
+    const response = await get("/api/categories");
+    const body = (await response.json()) as {
+      categories: Array<{ id: string; labels: { en: string; vi: string } }>;
+    };
+    expect(body.categories).toHaveLength(6);
+    expect(body.categories[0]?.labels.vi).toBeTruthy();
+  });
+
+  it("filters topics by locale, level, category, and search", async () => {
+    const response = await get("/api/topics?locale=vi&level=kids&category=science&q=trời");
+    expect(response.status).toBe(200);
+    const body = (await response.json()) as {
+      topics: Array<{ slug: string; locale: string; level: string; title: string }>;
+    };
+    expect(body.topics.length).toBeGreaterThan(0);
+    expect(body.topics.every((topic) => topic.locale === "vi" && topic.level === "kids")).toBe(
+      true,
+    );
+    expect(body.topics.some((topic) => topic.slug === "why-the-sky-is-blue")).toBe(true);
+  });
+
+  it("returns a daily topic", async () => {
+    const response = await get("/api/daily?locale=en&level=adult");
+    const body = (await response.json()) as { date: string; topic: { slug: string } };
+    expect(body.date).toBe("2026-12-20");
+    expect(body.topic.slug).toBeTruthy();
+  });
+
+  it("returns a full topic by slug", async () => {
+    const response = await get("/api/topics/why-the-sky-is-blue");
+    expect(response.status).toBe(200);
+    const body = (await response.json()) as {
+      content: { en: { deep_dive: { title: string } }; vi: { kids: { title: string } } };
+    };
+    expect(body.content.en.deep_dive.title).toBeTruthy();
+    expect(body.content.vi.kids.title).toBeTruthy();
+  });
+
+  it("returns one locale and level when requested", async () => {
+    const response = await get("/api/topics/why-the-sky-is-blue?locale=vi&level=explorer");
+    const body = (await response.json()) as { variant: { title: string }; locale: string };
+    expect(body.locale).toBe("vi");
+    expect(body.variant.title).toContain("Rayleigh");
+  });
+
+  it("rejects invalid query params", async () => {
+    const response = await get("/api/topics?locale=fr");
+    expect(response.status).toBe(400);
+  });
+
+  it("returns 404 for a missing topic", async () => {
+    const response = await get("/api/topics/not-a-real-topic");
+    expect(response.status).toBe(404);
+  });
+});

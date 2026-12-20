@@ -1,0 +1,99 @@
+import {
+  DEPTH_LEVELS,
+  LOCALES,
+  parseTopic,
+  type Topic,
+} from "@wonderlab/shared";
+import type { TopicStore } from "./store.ts";
+
+type TopicRow = {
+  slug: string;
+  category: string;
+  illustration_svg: string;
+  sort_order: number;
+};
+
+type LevelRow = {
+  slug: string;
+  locale: string;
+  level: string;
+  title: string;
+  dek: string;
+  body: string;
+  key_takeaways: string;
+  did_you_know: string;
+  quiz_json: string;
+};
+
+function assembleTopic(topicRow: TopicRow, levelRows: readonly LevelRow[]): Topic {
+  const content: Record<string, Record<string, unknown>> = {};
+  for (const locale of LOCALES) {
+    content[locale] = {};
+  }
+  for (const row of levelRows) {
+    const localeBucket = content[row.locale];
+    if (!localeBucket) {
+      throw new Error(`Unexpected locale in D1: ${row.locale}`);
+    }
+    localeBucket[row.level] = {
+      title: row.title,
+      dek: row.dek,
+      body: row.body,
+      keyTakeaways: JSON.parse(row.key_takeaways) as unknown,
+      didYouKnow: row.did_you_know,
+      quiz: JSON.parse(row.quiz_json) as unknown,
+    };
+  }
+  for (const locale of LOCALES) {
+    for (const level of DEPTH_LEVELS) {
+      if (!content[locale]?.[level]) {
+        throw new Error(`Missing ${topicRow.slug} ${locale} ${level} in D1`);
+      }
+    }
+  }
+  const parsed = parseTopic({
+    slug: topicRow.slug,
+    category: topicRow.category,
+    illustrationSvg: topicRow.illustration_svg,
+    content,
+  });
+  if (!parsed.ok) {
+    const first = parsed.errors[0];
+    throw new Error(
+      `Invalid D1 topic ${topicRow.slug}: ${first?.path ?? ""} ${first?.message ?? ""}`,
+    );
+  }
+  return parsed.value;
+}
+
+export function d1Store(db: D1Database): TopicStore {
+  async function loadAll(): Promise<Topic[]> {
+    const topicResult = await db
+      .prepare(
+        "SELECT slug, category, illustration_svg, sort_order FROM topics ORDER BY sort_order ASC",
+      )
+      .all<TopicRow>();
+    const levelResult = await db
+      .prepare(
+        "SELECT slug, locale, level, title, dek, body, key_takeaways, did_you_know, quiz_json FROM topic_levels",
+      )
+      .all<LevelRow>();
+    const levelsBySlug = new Map<string, LevelRow[]>();
+    for (const row of levelResult.results) {
+      const list = levelsBySlug.get(row.slug) ?? [];
+      list.push(row);
+      levelsBySlug.set(row.slug, list);
+    }
+    return topicResult.results.map((topicRow) =>
+      assembleTopic(topicRow, levelsBySlug.get(topicRow.slug) ?? []),
+    );
+  }
+
+  return {
+    list: loadAll,
+    async get(slug) {
+      const topics = await loadAll();
+      return topics.find((topic) => topic.slug === slug);
+    },
+  };
+}

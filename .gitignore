@@ -1,0 +1,17 @@
+node_modules
+dist
+coverage
+.wrangler
+.dev.vars
+.env
+.env.*
+!.env.example
+*.local
+playwright-report
+test-results
+.DS_Store
+apps/web/dist
+apps/api/dist
+packages/shared/dist
+artifacts
+apps/api/worker-configuration.d.ts
