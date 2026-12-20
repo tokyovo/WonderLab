@@ -11,9 +11,11 @@ import {
 } from "@wonderlab/shared";
 import { router, useLocalSearchParams } from "expo-router";
 import { Stack } from "expo-router/stack";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { Share, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
+import { ListenBar, useNarration } from "../../listen-bar.tsx";
+import { speakingIndex } from "../../narration.ts";
 import { topicDeepLink } from "../../config.ts";
 import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.tsx";
 import { UI } from "../../copy.ts";
@@ -65,6 +67,14 @@ function Reader({ topic }: { topic: Topic }) {
   const variant = topic.content[locale][level];
   const saved = state.savedSlugs.includes(topic.slug);
   const next = nextDepthLevel(level);
+  const paragraphs = useMemo(() => variant.body.split("\n\n"), [variant.body]);
+  const narration = useNarration(
+    `${topic.slug}:${locale}:${level}:${readingMode}`,
+    locale,
+    paragraphs,
+    state.prefs.narrationRate,
+  );
+  const speaking = speakingIndex(narration.state);
 
   useEffect(() => {
     dispatch({ type: "recordVisit", slug: topic.slug, level });
@@ -114,10 +124,12 @@ function Reader({ topic }: { topic: Topic }) {
       <ReadingModeToggle />
       <DepthSwitcher />
 
+      <ListenBar narration={narration} />
+
       {readingMode === "parallel" ? (
-        <ParallelBody topic={topic} level={level} />
+        <ParallelBody topic={topic} level={level} speaking={{ locale, index: speaking }} />
       ) : (
-        <Body text={variant.body} />
+        <Body paragraphs={paragraphs} speaking={speaking} />
       )}
 
       <Card testID="reader-takeaways">
@@ -151,13 +163,50 @@ function Reader({ topic }: { topic: Topic }) {
   );
 }
 
-function Body({ text }: { text: string }) {
+// One body paragraph. The paragraph being read aloud gets a brand rule and a
+// card background; high contrast uses a heavier ink rule instead of tint.
+function Paragraph({
+  testID,
+  text,
+  speaking,
+  tone = "ink",
+}: {
+  testID: string;
+  text: string;
+  speaking: boolean;
+  tone?: "ink" | "brand";
+}) {
+  const { theme } = useApp();
+  const { palette } = theme;
+  return (
+    <View
+      testID={testID}
+      style={{
+        borderLeftWidth: speaking ? (theme.highContrast ? 6 : 4) : 0,
+        borderLeftColor: theme.highContrast ? palette.ink : palette.brand,
+        backgroundColor: speaking ? palette.card : "transparent",
+        paddingLeft: speaking ? SPACE.md : 0,
+        paddingVertical: speaking ? SPACE.xs : 0,
+        borderRadius: speaking ? RADIUS.sm : 0,
+      }}
+    >
+      <Txt size={18} tone={tone} bold={speaking && theme.highContrast}>
+        {text}
+      </Txt>
+    </View>
+  );
+}
+
+function Body({ paragraphs, speaking }: { paragraphs: readonly string[]; speaking: number | null }) {
   return (
     <View testID="reader-body" style={{ gap: SPACE.md }}>
-      {text.split("\n\n").map((paragraph) => (
-        <Txt key={paragraph} size={18}>
-          {paragraph}
-        </Txt>
+      {paragraphs.map((paragraph, index) => (
+        <Paragraph
+          key={paragraph}
+          testID={`reader-paragraph-${index}`}
+          text={paragraph}
+          speaking={speaking === index}
+        />
       ))}
     </View>
   );
@@ -165,7 +214,16 @@ function Body({ text }: { text: string }) {
 
 // EN and VI paragraphs paired in reading order. Bodies can differ in paragraph
 // count, so the longer side keeps its tail instead of being dropped.
-function ParallelBody({ topic, level }: { topic: Topic; level: DepthLevel }) {
+// Narration reads the interface language, so only that side highlights.
+function ParallelBody({
+  topic,
+  level,
+  speaking,
+}: {
+  topic: Topic;
+  level: DepthLevel;
+  speaking: { readonly locale: Locale; readonly index: number | null };
+}) {
   const en = topic.content.en[level].body.split("\n\n");
   const vi = topic.content.vi[level].body.split("\n\n");
   const rows = Array.from({ length: Math.max(en.length, vi.length) }, (_, index) => ({
@@ -178,16 +236,19 @@ function ParallelBody({ topic, level }: { topic: Topic; level: DepthLevel }) {
       {rows.map((row, index) => (
         <View key={index} style={{ gap: SPACE.xs }}>
           {row.en ? (
-            <View testID={`reader-paragraph-en-${index}`}>
-              <Txt size={18}>{row.en}</Txt>
-            </View>
+            <Paragraph
+              testID={`reader-paragraph-en-${index}`}
+              text={row.en}
+              speaking={speaking.locale === "en" && speaking.index === index}
+            />
           ) : null}
           {row.vi ? (
-            <View testID={`reader-paragraph-vi-${index}`}>
-              <Txt size={18} tone="brand">
-                {row.vi}
-              </Txt>
-            </View>
+            <Paragraph
+              testID={`reader-paragraph-vi-${index}`}
+              text={row.vi}
+              tone="brand"
+              speaking={speaking.locale === "vi" && speaking.index === index}
+            />
           ) : null}
         </View>
       ))}

@@ -4,6 +4,7 @@ import {
   categoryStamps,
   getTopicBySlug,
   milestones,
+  type Stamp,
   type Topic,
 } from "@wonderlab/shared";
 import { router } from "expo-router";
@@ -124,6 +125,8 @@ function Passport() {
         ))}
       </View>
 
+      <CuriosityMap stamps={stamps} />
+
       <Txt size={13} tone="muted" bold>
         {t.stamps}
       </Txt>
@@ -169,5 +172,60 @@ function Passport() {
         );
       })}
     </Card>
+  );
+}
+
+// A compact progress view of all six categories: one dot per wonder, filled
+// for each one opened. Filled vs hollow carries the meaning, not color alone,
+// and dot size follows the font scale so A++ stays legible.
+function CuriosityMap({ stamps }: { stamps: readonly Stamp[] }) {
+  const { locale, theme } = useApp();
+  const { palette } = theme;
+  const t = UI[locale];
+  const dot = Math.max(14, theme.size(14));
+  const ring = theme.highContrast ? palette.ink : palette.brand;
+  return (
+    <View testID="curiosity-map" style={{ gap: SPACE.sm }}>
+      <Txt size={13} tone="muted" bold>
+        {t.map}
+      </Txt>
+      <Txt size={13} tone="muted">
+        {t.mapIntro}
+      </Txt>
+      {stamps.map((stamp) => {
+        const name = CATEGORY_LABELS[locale][stamp.category];
+        return (
+          <View
+            key={stamp.category}
+            testID={`map-row-${stamp.category}`}
+            accessible
+            accessibilityLabel={`${name}: ${stamp.explored}/${stamp.total} ${t.mapExplored}`}
+            style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: SPACE.sm }}
+          >
+            <Txt size={14} bold style={{ minWidth: theme.size(110) }}>
+              {name}
+            </Txt>
+            <View style={{ flexDirection: "row", gap: SPACE.xs, flexWrap: "wrap" }}>
+              {Array.from({ length: stamp.total }, (_, index) => (
+                <View
+                  key={index}
+                  style={{
+                    width: dot,
+                    height: dot,
+                    borderRadius: dot / 2,
+                    borderWidth: 2,
+                    borderColor: ring,
+                    backgroundColor: index < stamp.explored ? ring : "transparent",
+                  }}
+                />
+              ))}
+            </View>
+            <Txt size={13} tone="muted">
+              {stamp.explored}/{stamp.total}
+            </Txt>
+          </View>
+        );
+      })}
+    </View>
   );
 }

@@ -3,6 +3,7 @@ import {
   isDepthLevel,
   isFontScale,
   isLocale,
+  isNarrationRate,
   isReadingMode,
   isSavedWord,
   isTopicSlug,
@@ -12,6 +13,7 @@ import {
   type DepthLevel,
   type FontScale,
   type Locale,
+  type NarrationRate,
   type Passport,
   type ReadingMode,
   type SavedWord,
@@ -26,6 +28,7 @@ export type Prefs = {
   readonly level: DepthLevel;
   readonly fontScale: FontScale;
   readonly highContrast: boolean;
+  readonly narrationRate: NarrationRate;
 };
 
 export type AppState = {
@@ -40,6 +43,7 @@ export type Action =
   | { readonly type: "setLevel"; readonly level: DepthLevel }
   | { readonly type: "setFontScale"; readonly fontScale: FontScale }
   | { readonly type: "setHighContrast"; readonly on: boolean }
+  | { readonly type: "setNarrationRate"; readonly rate: NarrationRate }
   | { readonly type: "toggleSaved"; readonly slug: TopicSlug }
   | { readonly type: "saveWord"; readonly word: SavedWord }
   | { readonly type: "removeWord"; readonly word: SavedWord }
@@ -54,6 +58,7 @@ export const DEFAULT_PREFS: Prefs = {
   level: "adult",
   fontScale: "a",
   highContrast: false,
+  narrationRate: 1,
 };
 
 export const DEFAULT_STATE: AppState = {
@@ -84,6 +89,8 @@ export function reducer(state: AppState, action: Action): AppState {
       return withPrefs(state, { fontScale: action.fontScale });
     case "setHighContrast":
       return withPrefs(state, { highContrast: action.on });
+    case "setNarrationRate":
+      return withPrefs(state, { narrationRate: action.rate });
     case "toggleSaved":
       return {
         ...state,
@@ -137,6 +144,9 @@ export function parseState(raw: string | null): AppState {
       fontScale: isFontScale(prefs.fontScale) ? prefs.fontScale : DEFAULT_PREFS.fontScale,
       highContrast:
         typeof prefs.highContrast === "boolean" ? prefs.highContrast : DEFAULT_PREFS.highContrast,
+      narrationRate: isNarrationRate(prefs.narrationRate)
+        ? prefs.narrationRate
+        : DEFAULT_PREFS.narrationRate,
     },
     savedSlugs: Array.isArray(record.savedSlugs)
       ? [...new Set(record.savedSlugs.filter(isTopicSlug))]

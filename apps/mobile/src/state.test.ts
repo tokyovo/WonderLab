@@ -60,8 +60,14 @@ describe("reducer", () => {
       { type: "setFontScale", fontScale: "aplusplus" },
       { type: "setHighContrast", on: true },
       { type: "setLevel", level: "explorer" },
+      { type: "setNarrationRate", rate: 1.25 },
     );
-    expect(state.prefs).toMatchObject({ fontScale: "aplusplus", highContrast: true, level: "explorer" });
+    expect(state.prefs).toMatchObject({
+      fontScale: "aplusplus",
+      highContrast: true,
+      level: "explorer",
+      narrationRate: 1.25,
+    });
   });
 });
 
@@ -87,7 +93,7 @@ describe("persistence", () => {
   it("drops invalid fields one at a time", () => {
     const parsed = parseState(
       JSON.stringify({
-        prefs: { readingMode: "fr", level: "phd", fontScale: "aplus", highContrast: "yes" },
+        prefs: { readingMode: "fr", level: "phd", fontScale: "aplus", highContrast: "yes", narrationRate: 3 },
         savedSlugs: [cats, cats, "Not A Slug", 7],
         savedWords: [purr, purr, { id: 1 }],
         passport: { explored: [cats, 3], climbed: [`${cats}:kids`, `${cats}:phd`] },
