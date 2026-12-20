@@ -21,13 +21,17 @@ export default function SavedScreen() {
     return topic ? [topic] : [];
   });
   return (
-    <Screen>
+    <Screen testID="screen-saved">
       <Heading size={28}>{t.saved}</Heading>
       <Passport />
 
-      <View style={{ gap: SPACE.sm }}>
+      <View testID="saved-bookmarks" style={{ gap: SPACE.sm }}>
         <Heading size={20}>{t.bookmarks}</Heading>
-        {bookmarks.length === 0 ? <Txt tone="muted">{t.emptySaved}</Txt> : null}
+        {bookmarks.length === 0 ? (
+          <View testID="saved-bookmarks-empty">
+            <Txt tone="muted">{t.emptySaved}</Txt>
+          </View>
+        ) : null}
         {bookmarks.map((topic) => (
           <Bookmark key={topic.slug} topic={topic} />
         ))}
@@ -43,6 +47,7 @@ function Bookmark({ topic }: { topic: Topic }) {
   const variant = topic.content[locale][state.prefs.level];
   return (
     <Button
+      testID={`saved-bookmark-${topic.slug}`}
       role="link"
       label={variant.title}
       accessibilityLabel={`${variant.title}, ${CATEGORY_LABELS[locale][topic.category]}`}
@@ -55,16 +60,17 @@ function Words() {
   const { state, dispatch, locale } = useApp();
   const t = UI[locale];
   return (
-    <View style={{ gap: SPACE.sm }}>
+    <View testID="saved-words" style={{ gap: SPACE.sm }}>
       <Heading size={20}>{t.myWords}</Heading>
       {state.savedWords.length === 0 ? <Txt tone="muted">{t.emptyWords}</Txt> : null}
       {state.savedWords.map((word) => (
-        <Card key={`${word.slug}:${word.id}`} style={{ flexDirection: "row", alignItems: "center" }}>
+        <Card key={`${word.slug}:${word.id}`} testID={`saved-word-${word.slug}-${word.id}`} style={{ flexDirection: "row", alignItems: "center" }}>
           <View style={{ flex: 1, gap: 2 }}>
             <Txt bold>{word.termEn}</Txt>
             <Txt tone="muted">{word.termVi}</Txt>
           </View>
           <Button
+            testID={`saved-word-remove-${word.slug}-${word.id}`}
             label={t.removeWord}
             accessibilityLabel={`${t.removeWord} ${locale === "vi" ? word.termVi : word.termEn}`}
             onPress={() => dispatch({ type: "removeWord", word })}
@@ -84,18 +90,19 @@ function Passport() {
   const stamps = categoryStamps(state.passport, TOPICS);
   const earnedMilestones = milestones(state.passport, state.savedWords.length);
   const stats = [
-    { label: t.statExplored, value: state.passport.explored.length },
-    { label: t.statClimbed, value: state.passport.climbed.length },
-    { label: t.statWords, value: state.savedWords.length },
+    { id: "explored", label: t.statExplored, value: state.passport.explored.length },
+    { id: "climbed", label: t.statClimbed, value: state.passport.climbed.length },
+    { id: "words", label: t.statWords, value: state.savedWords.length },
   ];
   return (
-    <Card>
+    <Card testID="passport-card">
       <Heading size={22}>{t.passport}</Heading>
       <Txt tone="muted">{t.passportIntro}</Txt>
       <View style={{ flexDirection: "row", gap: SPACE.sm }}>
         {stats.map((stat) => (
           <View
             key={stat.label}
+            testID={`passport-stat-${stat.id}`}
             accessible
             accessibilityLabel={`${stat.label}: ${stat.value}`}
             style={{
@@ -120,13 +127,14 @@ function Passport() {
       <Txt size={13} tone="muted" bold>
         {t.stamps}
       </Txt>
-      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
+      <View testID="passport-stamps" style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
         {stamps.map((stamp) => {
           const name = CATEGORY_LABELS[locale][stamp.category];
           const status = stamp.earned ? t.stampEarned : t.stampWaiting;
           return (
             <View
               key={stamp.category}
+              testID={`passport-stamp-${stamp.category}${stamp.earned ? "-earned" : ""}`}
               accessible
               accessibilityLabel={`${name}: ${status}, ${stamp.explored}/${stamp.total}`}
               style={{

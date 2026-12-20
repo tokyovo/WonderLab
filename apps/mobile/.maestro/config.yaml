@@ -1,0 +1,10 @@
+# `maestro test apps/mobile/.maestro/` runs only the numbered flows, in order.
+# subflows/ holds shared steps that flows call with runFlow.
+flows:
+  - "0*.yaml"
+executionOrder:
+  continueOnFailure: false
+  flowsOrder:
+    - 01-discover-and-levels
+    - 02-topic-reader-and-comfort
+    - 03-saved-and-passport

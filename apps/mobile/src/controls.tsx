@@ -25,6 +25,7 @@ export function ReadingModeToggle() {
   return (
     <ChoiceGroup
       label={UI[locale].language}
+      testIDPrefix="lang"
       value={state.prefs.readingMode}
       options={READING_MODES.map((mode) => ({
         value: mode,
@@ -46,6 +47,7 @@ export function DepthSwitcher() {
       <ChoiceGroup
         role="tab"
         label={UI[locale].depth}
+        testIDPrefix="depth"
         value={state.prefs.level}
         options={DEPTH_LEVELS.map((level) => ({ value: level, label: DEPTH_LABELS[locale][level] }))}
         accentFor={(level) => theme.palette.depth[level]}
@@ -59,18 +61,20 @@ export function ComfortPanel() {
   const { state, dispatch, locale } = useApp();
   const t = UI[locale];
   return (
-    <View style={{ gap: SPACE.sm }}>
+    <View testID="comfort-panel" style={{ gap: SPACE.sm }}>
       <Txt size={13} tone="muted" bold>
         {t.fontSize}
       </Txt>
       <ChoiceGroup
         label={t.fontSize}
+        testIDPrefix="font"
         value={state.prefs.fontScale}
         options={FONT_SCALES.map((scale) => ({ value: scale, label: FONT_LABELS[scale] }))}
         onChange={(fontScale) => dispatch({ type: "setFontScale", fontScale })}
       />
       <Button
         role="switch"
+        testID="high-contrast-toggle"
         label={t.highContrast}
         active={state.prefs.highContrast}
         onPress={() => dispatch({ type: "setHighContrast", on: !state.prefs.highContrast })}

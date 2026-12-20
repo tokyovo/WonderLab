@@ -25,6 +25,7 @@ export default function TabsLayout() {
         name="index"
         options={{
           title: UI[locale].discover,
+          tabBarButtonTestID: "tab-discover",
           tabBarIcon: ({ color }) => <Text style={{ color, fontSize: 20 }}>✦</Text>,
         }}
       />
@@ -32,6 +33,7 @@ export default function TabsLayout() {
         name="saved"
         options={{
           title: UI[locale].saved,
+          tabBarButtonTestID: "tab-saved",
           tabBarIcon: ({ color }) => <Text style={{ color, fontSize: 20 }}>★</Text>,
         }}
       />

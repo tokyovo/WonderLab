@@ -1,0 +1,164 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - discover
+---
+# Fresh install state: English, Everyday Adult, default comfort settings.
+# Discover layout, top to bottom: header, language, depth, Today's Wonder
+# (with Guess first), search, categories, topic list. Controls near the top
+# are reached by scrolling UP to discover-header, then DOWN to the control.
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "screen-discover"
+    timeout: 30000
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 30000
+- scrollUntilVisible:
+    element: "Today's Wonder"
+    direction: DOWN
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "guess-option-0"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- assertVisible:
+    id: "guess-option-0"
+
+# Climb the depth ladder from Kids to Deep Dive. Each switch reloads
+# Today's Wonder, so wait for the card after every tap.
+- scrollUntilVisible:
+    element:
+      id: "discover-header"
+    direction: UP
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "depth-kids"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "depth-kids"
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- assertVisible:
+    id: "depth-kids"
+    selected: true
+- scrollUntilVisible:
+    element:
+      id: "depth-explorer"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "depth-explorer"
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "depth-adult"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "depth-adult"
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "depth-deep_dive"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "depth-deep_dive"
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- assertVisible:
+    id: "depth-deep_dive"
+    selected: true
+
+# Screenshot from the top: header, language, depth (Deep Dive), and the start
+# of Today's Wonder.
+- scrollUntilVisible:
+    element:
+      id: "discover-header"
+    direction: UP
+    timeout: 20000
+- takeScreenshot: "01-discover-en"
+
+# Language: EN -> VI -> EN + VI, then back to EN.
+- scrollUntilVisible:
+    element:
+      id: "lang-vi"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "lang-vi"
+- assertVisible:
+    id: "lang-vi"
+    checked: true
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- scrollUntilVisible:
+    element: "Kỳ diệu hôm nay"
+    direction: DOWN
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "discover-header"
+    direction: UP
+    timeout: 20000
+- takeScreenshot: "02-discover-vi"
+- scrollUntilVisible:
+    element:
+      id: "lang-parallel"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "lang-parallel"
+- assertVisible:
+    id: "lang-parallel"
+    checked: true
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "lang-en"
+    direction: UP
+    timeout: 20000
+- tapOn:
+    id: "lang-en"
+- assertVisible:
+    id: "lang-en"
+    checked: true
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- scrollUntilVisible:
+    element: "Today's Wonder"
+    direction: DOWN
+    timeout: 20000
+
+# The topic list renders below the fold. The sky topic is first in the catalog.
+- scrollUntilVisible:
+    element:
+      id: "topic-card-why-the-sky-is-blue"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 50
+    centerElement: true

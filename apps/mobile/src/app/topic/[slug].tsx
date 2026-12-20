@@ -31,7 +31,7 @@ export default function TopicScreen() {
 function NotFound() {
   const { locale } = useApp();
   return (
-    <Screen edges={["bottom"]}>
+    <Screen testID="screen-reader-not-found" edges={["bottom"]}>
       <Txt>{UI[locale].notFound}</Txt>
     </Screen>
   );
@@ -43,14 +43,14 @@ function TopicLoader({ slug }: { slug: TopicSlug }) {
   const result = useLoad(load);
   if (result.kind === "loading") {
     return (
-      <Screen edges={["bottom"]}>
+      <Screen testID="screen-reader-loading" edges={["bottom"]}>
         <Txt tone="muted">{UI[locale].loading}</Txt>
       </Screen>
     );
   }
   if (result.kind === "error" || result.value === null) return <NotFound />;
   return (
-    <Screen edges={["bottom"]}>
+    <Screen testID="screen-reader" edges={["bottom"]}>
       <OfflineBanner source={result.value.source} />
       <Reader topic={result.value.value} />
     </Screen>
@@ -81,7 +81,7 @@ function Reader({ topic }: { topic: Topic }) {
     <View style={{ gap: SPACE.lg }}>
       <Stack.Screen options={{ title: variant.title }} />
       <Illustration svg={topic.illustrationSvg} />
-      <View style={{ gap: SPACE.sm }}>
+      <View testID="reader-header" style={{ gap: SPACE.sm }}>
         <Heading size={26}>{variant.title}</Heading>
         <Txt size={18} tone="muted">
           {variant.dek}
@@ -90,13 +90,15 @@ function Reader({ topic }: { topic: Topic }) {
 
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
         <Button
+          testID="bookmark-toggle"
           role="switch"
           label={saved ? t.savedLabel : t.save}
           active={saved}
           onPress={() => dispatch({ type: "toggleSaved", slug: topic.slug })}
         />
-        <Button label={t.share} onPress={share} />
+        <Button testID="share-button" label={t.share} onPress={share} />
         <Button
+          testID="comfort-toggle"
           label={t.comfort}
           active={comfortOpen}
           role="switch"
@@ -118,14 +120,14 @@ function Reader({ topic }: { topic: Topic }) {
         <Body text={variant.body} />
       )}
 
-      <Card>
+      <Card testID="reader-takeaways">
         <Heading size={18}>{t.takeaways}</Heading>
         {variant.keyTakeaways.map((item) => (
           <Txt key={item}>• {item}</Txt>
         ))}
       </Card>
 
-      <Card>
+      <Card testID="reader-did-you-know">
         <Heading size={18}>{t.didYouKnow}</Heading>
         <Txt>{variant.didYouKnow}</Txt>
       </Card>
@@ -137,6 +139,7 @@ function Reader({ topic }: { topic: Topic }) {
 
       {next ? (
         <Button
+          testID="climb-next-level"
           variant="primary"
           label={t.climb}
           onPress={() => dispatch({ type: "setLevel", level: next })}
@@ -150,7 +153,7 @@ function Reader({ topic }: { topic: Topic }) {
 
 function Body({ text }: { text: string }) {
   return (
-    <View style={{ gap: SPACE.md }}>
+    <View testID="reader-body" style={{ gap: SPACE.md }}>
       {text.split("\n\n").map((paragraph) => (
         <Txt key={paragraph} size={18}>
           {paragraph}
@@ -170,15 +173,21 @@ function ParallelBody({ topic, level }: { topic: Topic; level: DepthLevel }) {
     vi: vi[index],
   }));
   return (
-    <View style={{ gap: SPACE.lg }}>
+    <View testID="reader-body-parallel" style={{ gap: SPACE.lg }}>
       <Heading size={18}>{topic.content.vi[level].title}</Heading>
       {rows.map((row, index) => (
         <View key={index} style={{ gap: SPACE.xs }}>
-          {row.en ? <Txt size={18}>{row.en}</Txt> : null}
+          {row.en ? (
+            <View testID={`reader-paragraph-en-${index}`}>
+              <Txt size={18}>{row.en}</Txt>
+            </View>
+          ) : null}
           {row.vi ? (
-            <Txt size={18} tone="brand">
-              {row.vi}
-            </Txt>
+            <View testID={`reader-paragraph-vi-${index}`}>
+              <Txt size={18} tone="brand">
+                {row.vi}
+              </Txt>
+            </View>
           ) : null}
         </View>
       ))}
@@ -192,12 +201,13 @@ function Vocabulary({ topic }: { topic: Topic }) {
   const t = UI[locale];
   const open = topic.vocabulary.find((term) => term.id === peek);
   return (
-    <Card>
+    <Card testID="reader-vocab">
       <Heading size={18}>{t.vocab}</Heading>
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
         {topic.vocabulary.map((term) => (
           <Button
             key={term.id}
+            testID={`vocab-chip-${term.id}`}
             variant="pill"
             role="button"
             label={term.term[locale]}
@@ -209,6 +219,7 @@ function Vocabulary({ topic }: { topic: Topic }) {
       </View>
       {open ? (
         <View
+          testID="vocab-peek"
           accessibilityLiveRegion="polite"
           style={{
             gap: SPACE.sm,
@@ -223,11 +234,14 @@ function Vocabulary({ topic }: { topic: Topic }) {
           </Txt>
           <Txt>{open.explanation[locale]}</Txt>
           {isWordSaved(state.savedWords, { id: open.id, slug: topic.slug }) ? (
-            <Txt tone="ok" bold>
-              ✓ {t.savedWord}
-            </Txt>
+            <View testID="vocab-saved">
+              <Txt tone="ok" bold>
+                ✓ {t.savedWord}
+              </Txt>
+            </View>
           ) : (
             <Button
+              testID="vocab-save"
               label={t.saveWord}
               onPress={() =>
                 dispatch({
@@ -248,14 +262,15 @@ function MythCard({ topic, locale }: { topic: Topic; locale: Locale }) {
   const t = UI[locale];
   const copy = topic.mythReality[locale];
   return (
-    <Card>
+    <Card testID="reader-myth">
       <Txt size={13} tone={side === "myth" ? "bad" : "ok"} bold>
         {side === "myth" ? t.myth : t.reality}
       </Txt>
-      <View accessibilityLiveRegion="polite">
+      <View testID={`myth-side-${side}`} accessibilityLiveRegion="polite">
         <Txt size={18}>{side === "myth" ? copy.myth : copy.reality}</Txt>
       </View>
       <Button
+        testID="myth-flip"
         label={side === "myth" ? t.flipMyth : t.flipBack}
         accessibilityLabel={`${side === "myth" ? t.myth : t.reality}. ${side === "myth" ? t.flipMyth : t.flipBack}`}
         onPress={() => setSide((current) => (current === "myth" ? "reality" : "myth"))}
@@ -283,7 +298,7 @@ function LevelExtras({ topic, locale, level }: { topic: Topic; locale: Locale; l
 function TryAtHomeCard({ locale, value }: { locale: Locale; value: TryAtHome }) {
   const t = UI[locale];
   return (
-    <Card>
+    <Card testID="reader-try-at-home">
       <Txt size={13} tone="brand" bold>
         {t.tryAtHome}
       </Txt>
@@ -304,7 +319,7 @@ function TryAtHomeCard({ locale, value }: { locale: Locale; value: TryAtHome }) 
 
 function OpenQuestions({ locale, questions }: { locale: Locale; questions: readonly string[] }) {
   return (
-    <Card>
+    <Card testID="reader-open-questions">
       <Heading size={18}>{UI[locale].openQuestions}</Heading>
       {questions.map((question) => (
         <Txt key={question}>? {question}</Txt>
@@ -325,13 +340,14 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
   const t = UI[locale];
   const choice = quizState.step === "open" ? null : quizState.choice;
   return (
-    <Card>
+    <Card testID="reader-quiz">
       <Heading size={18}>{t.quiz}</Heading>
       <Txt bold>{quiz.question}</Txt>
       <View accessibilityRole="radiogroup" accessibilityLabel={quiz.question} style={{ gap: SPACE.sm }}>
         {quiz.choices.map((label, index) => (
           <Button
             key={label}
+            testID={`quiz-option-${index}`}
             role="radio"
             label={label}
             active={choice === index}
@@ -342,13 +358,14 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
       </View>
       {quizState.step === "picked" ? (
         <Button
+          testID="quiz-check"
           variant="primary"
           label={t.check}
           onPress={() => setQuizState({ step: "checked", choice: quizState.choice })}
         />
       ) : null}
       {quizState.step === "checked" ? (
-        <View accessibilityLiveRegion="polite" style={{ gap: SPACE.xs }}>
+        <View testID="quiz-result" accessibilityLiveRegion="polite" style={{ gap: SPACE.xs }}>
           <Txt bold tone={quizState.choice === quiz.correctIndex ? "ok" : "bad"}>
             {quizState.choice === quiz.correctIndex ? t.correct : t.incorrect}
           </Txt>
@@ -367,11 +384,12 @@ function Related({ topic }: { topic: Topic }) {
   });
   if (related.length === 0) return null;
   return (
-    <View style={{ gap: SPACE.sm }}>
+    <View testID="reader-related" style={{ gap: SPACE.sm }}>
       <Heading size={18}>{UI[locale].nextWonder}</Heading>
       {related.map((item) => (
         <Button
           key={item.slug}
+          testID={`related-${item.slug}`}
           role="link"
           label={item.content[locale][state.prefs.level].title}
           onPress={() => router.push({ pathname: "/topic/[slug]", params: { slug: item.slug } })}

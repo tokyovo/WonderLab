@@ -1,0 +1,45 @@
+# From the Discover tab, search for the cat topic and open its reader.
+# Works from any scroll position: it returns to the top first, then scrolls
+# down to the search box, which sits below Today's Wonder on small screens.
+# Ends with the reader header on screen.
+appId: com.tokyovo.wonderlab
+---
+- extendedWaitUntil:
+    visible:
+      id: "screen-discover"
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "discover-header"
+    direction: UP
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "search-input"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "search-input"
+- eraseText
+- inputText: "cats"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "topic-card-why-do-cats-purr"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 50
+    centerElement: true
+- tapOn:
+    id: "topic-card-why-do-cats-purr"
+- extendedWaitUntil:
+    visible:
+      id: "screen-reader"
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "reader-header"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 50

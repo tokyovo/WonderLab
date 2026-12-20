@@ -1,0 +1,115 @@
+name: Mobile E2E (Android + Maestro)
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "apps/mobile/**"
+      - "packages/shared/**"
+      - ".github/workflows/mobile-e2e.yml"
+  push:
+    branches: [main]
+    paths:
+      - "apps/mobile/**"
+      - "packages/shared/**"
+      - ".github/workflows/mobile-e2e.yml"
+
+concurrency:
+  group: mobile-e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android-e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      ARTIFACTS_DIR: ${{ github.workspace }}/e2e-artifacts
+      APK_PATH: apps/mobile/android/app/build/outputs/apk/release/app-release.apk
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Generate native Android project
+        working-directory: apps/mobile
+        run: npx expo prebuild --platform android --non-interactive --no-install
+
+      - name: Check release builds sign with the debug key
+        working-directory: apps/mobile/android
+        run: |
+          # The E2E APK needs no secrets: Expo's template signs release with
+          # signingConfigs.debug. Fail loudly if a template change drops that.
+          awk '/buildTypes[[:space:]]*\{/,0' app/build.gradle | awk '/release[[:space:]]*\{/,/\}/' | tee /dev/stderr \
+            | grep -q 'signingConfig signingConfigs.debug'
+
+      - name: Build standalone release APK (JS bundle embedded)
+        working-directory: apps/mobile/android
+        env:
+          NODE_ENV: production
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=x86_64
+
+      - name: Check the APK embeds the JS bundle
+        run: |
+          ls -la "$APK_PATH"
+          unzip -l "$APK_PATH" | grep -E 'assets/index\.android\.bundle'
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -la /dev/kvm
+
+      - name: Install Maestro CLI
+        run: |
+          curl -fsSL "https://get.maestro.mobile.dev" | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+
+      - name: Run Maestro flows on the emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: default
+          # Without a profile the runner boots a 320x640 dp screen. pixel_6
+          # gives a realistic phone viewport; the flows still scroll to every
+          # control so smaller screens keep passing.
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: bash apps/mobile/scripts/run-e2e.sh "$APK_PATH" "$ARTIFACTS_DIR"
+
+      - name: Capture logcat on failure
+        if: failure()
+        run: |
+          mkdir -p "$ARTIFACTS_DIR"
+          if [ ! -s "$ARTIFACTS_DIR/logcat.txt" ]; then
+            adb logcat -d > "$ARTIFACTS_DIR/logcat.txt" 2>&1 || echo "emulator already stopped" > "$ARTIFACTS_DIR/logcat.txt"
+          fi
+
+      - name: Upload E2E artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-e2e-artifacts
+          path: |
+            ${{ env.ARTIFACTS_DIR }}/screenshots/
+            ${{ env.ARTIFACTS_DIR }}/maestro-report.xml
+            ${{ env.ARTIFACTS_DIR }}/logcat.txt
+            ${{ env.ARTIFACTS_DIR }}/maestro/
+          if-no-files-found: warn
