@@ -47,7 +47,7 @@ export default function DiscoverScreen() {
   const topics = useLoad(loadTopics);
 
   return (
-    <Screen>
+    <Screen testID="screen-discover">
       <View style={{ gap: SPACE.xs }}>
         <Heading size={28}>{t.brand}</Heading>
         <Txt tone="muted">{t.tagline}</Txt>
@@ -62,12 +62,15 @@ export default function DiscoverScreen() {
           prediction={daily.value.value.prediction}
         />
       ) : (
-        <Txt tone="muted">{daily.kind === "loading" ? t.loading : t.error}</Txt>
+        <View testID={daily.kind === "loading" ? "today-loading" : "today-error"}>
+          <Txt tone="muted">{daily.kind === "loading" ? t.loading : t.error}</Txt>
+        </View>
       )}
 
       <SearchBox value={query} onChange={setQuery} />
       <ChoiceGroup
         label={t.categories}
+        testIDPrefix="category"
         value={category}
         options={[
           { value: "all" as const, label: t.all },
@@ -79,9 +82,13 @@ export default function DiscoverScreen() {
       {topics.kind === "loading" ? <Txt tone="muted">{t.loading}</Txt> : null}
       {topics.kind === "error" ? <Txt tone="bad">{t.error}</Txt> : null}
       {topics.kind === "ready" ? (
-        <View style={{ gap: SPACE.md }}>
+        <View testID="topic-list" style={{ gap: SPACE.md }}>
           <OfflineBanner source={topics.value.source} />
-          {topics.value.value.length === 0 ? <Txt tone="muted">{t.noResults}</Txt> : null}
+          {topics.value.value.length === 0 ? (
+            <View testID="topic-list-empty">
+              <Txt tone="muted">{t.noResults}</Txt>
+            </View>
+          ) : null}
           {topics.value.value.map((topic) => (
             <TopicCard key={topic.slug} topic={topic} />
           ))}
@@ -96,6 +103,7 @@ function SearchBox({ value, onChange }: { value: string; onChange: (value: strin
   const { palette } = theme;
   return (
     <TextInput
+      testID="search-input"
       value={value}
       onChangeText={onChange}
       placeholder={UI[locale].search}
@@ -123,7 +131,7 @@ function TodayCard({ topic, prediction }: { topic: TopicSummary; prediction: Pre
   const t = UI[locale];
   const quiz = prediction[locale];
   return (
-    <Card>
+    <Card testID="today-card">
       <Txt size={13} tone="brand" bold>
         {t.today}
       </Txt>
@@ -139,6 +147,7 @@ function TodayCard({ topic, prediction }: { topic: TopicSummary; prediction: Pre
         {quiz.choices.map((choice, index) => (
           <Button
             key={choice}
+            testID={`guess-option-${index}`}
             role="radio"
             label={choice}
             active={guess?.choice === index}
@@ -148,7 +157,7 @@ function TodayCard({ topic, prediction }: { topic: TopicSummary; prediction: Pre
         ))}
       </View>
       {guess ? (
-        <View accessibilityLiveRegion="polite" style={{ gap: SPACE.xs }}>
+        <View testID="guess-result" accessibilityLiveRegion="polite" style={{ gap: SPACE.xs }}>
           <Txt bold tone={guess.choice === quiz.correctIndex ? "ok" : "bad"}>
             {guess.choice === quiz.correctIndex ? t.correct : t.incorrect}
           </Txt>
@@ -157,12 +166,13 @@ function TodayCard({ topic, prediction }: { topic: TopicSummary; prediction: Pre
       ) : null}
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
         <Button
+          testID="today-read"
           variant="primary"
           role="link"
           label={guess ? t.diveIn : t.read}
           onPress={() => openTopic(topic.slug)}
         />
-        {guess ? null : <Button role="link" label={t.skipGuess} onPress={() => openTopic(topic.slug)} />}
+        {guess ? null : <Button testID="today-skip" role="link" label={t.skipGuess} onPress={() => openTopic(topic.slug)} />}
       </View>
     </Card>
   );
@@ -178,6 +188,7 @@ function TopicCard({ topic }: { topic: TopicSummary }) {
   );
   return (
     <Pressable
+      testID={`topic-card-${topic.slug}`}
       accessibilityRole="link"
       accessibilityLabel={[topic.title, CATEGORY_LABELS[locale][topic.category], ...marks].join(", ")}
       onPress={() => openTopic(topic.slug)}
@@ -195,6 +206,7 @@ function TopicCard({ topic }: { topic: TopicSummary }) {
         <Txt tone="muted">{topic.dek}</Txt>
         {explored ? (
           <View
+            testID={`topic-card-explored-${topic.slug}`}
             style={{
               alignSelf: "flex-start",
               borderRadius: RADIUS.pill,

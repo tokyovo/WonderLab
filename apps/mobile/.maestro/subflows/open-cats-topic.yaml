@@ -1,0 +1,28 @@
+# From the Discover tab, search for the cat topic and open its reader.
+# Ends with the reader on screen.
+appId: com.tokyovo.wonderlab
+---
+- extendedWaitUntil:
+    visible:
+      id: "search-input"
+    timeout: 30000
+- tapOn:
+    id: "search-input"
+- inputText: "cats"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "topic-card-why-do-cats-purr"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "topic-card-why-do-cats-purr"
+- extendedWaitUntil:
+    visible:
+      id: "screen-reader"
+    timeout: 30000
+- extendedWaitUntil:
+    visible:
+      id: "reader-header"
+    timeout: 30000

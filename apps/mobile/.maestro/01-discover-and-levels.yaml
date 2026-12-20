@@ -1,0 +1,87 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - discover
+---
+# Fresh install state: English, Everyday Adult, default comfort settings.
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "screen-discover"
+    timeout: 30000
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 30000
+- assertVisible: "Today's Wonder"
+- assertVisible:
+    id: "guess-option-0"
+
+# Climb the depth ladder from Kids to Deep Dive. Each switch reloads
+# Today's Wonder, so wait for the card after every tap.
+- tapOn:
+    id: "depth-kids"
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- assertVisible:
+    id: "depth-kids"
+    selected: true
+- tapOn:
+    id: "depth-explorer"
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- tapOn:
+    id: "depth-adult"
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- tapOn:
+    id: "depth-deep_dive"
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- assertVisible:
+    id: "depth-deep_dive"
+    selected: true
+- takeScreenshot: "01-discover-en"
+
+# Language: EN -> VI -> EN + VI.
+- tapOn:
+    id: "lang-vi"
+- extendedWaitUntil:
+    visible: "Kỳ diệu hôm nay"
+    timeout: 20000
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- takeScreenshot: "02-discover-vi"
+- tapOn:
+    id: "lang-parallel"
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 20000
+- tapOn:
+    id: "lang-en"
+- extendedWaitUntil:
+    visible: "Today's Wonder"
+    timeout: 20000
+
+# The topic list renders below the fold.
+- scrollUntilVisible:
+    element:
+      id: "topic-list"
+    direction: DOWN
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "topic-card-why-the-sky-is-blue"
+    direction: DOWN
+    timeout: 30000

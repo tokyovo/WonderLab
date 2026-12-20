@@ -75,6 +75,7 @@ export function Button({
   disabled = false,
   accent,
   style,
+  testID,
 }: {
   label: string;
   onPress: () => void;
@@ -86,6 +87,7 @@ export function Button({
   disabled?: boolean;
   accent?: string | undefined;
   style?: StyleProp<ViewStyle>;
+  testID?: string | undefined;
 }) {
   const { theme } = useApp();
   const { palette } = theme;
@@ -93,6 +95,7 @@ export function Button({
   const filled = variant === "primary" || active;
   return (
     <Pressable
+      testID={testID}
       onPress={onPress}
       disabled={disabled}
       accessibilityRole={role}
@@ -144,6 +147,7 @@ export function ChoiceGroup<T extends string>({
   onChange,
   role = "radio",
   accentFor,
+  testIDPrefix,
 }: {
   label: string;
   options: readonly ChoiceOption<T>[];
@@ -151,16 +155,20 @@ export function ChoiceGroup<T extends string>({
   onChange: (value: T) => void;
   role?: "radio" | "tab";
   accentFor?: (value: T) => string;
+  // Each option gets `${testIDPrefix}-${value}`, which Android exposes as resource-id.
+  testIDPrefix?: string;
 }) {
   return (
     <View
       accessibilityRole={role === "radio" ? "radiogroup" : "tablist"}
       accessibilityLabel={label}
+      testID={testIDPrefix ? `${testIDPrefix}-group` : undefined}
       style={styles.row}
     >
       {options.map((option) => (
         <Button
           key={option.value}
+          testID={testIDPrefix ? `${testIDPrefix}-${option.value}` : undefined}
           label={option.label}
           accessibilityLabel={option.accessibilityLabel ?? option.label}
           role={role}
@@ -194,10 +202,19 @@ export function Illustration({ svg, aspect = 1.6 }: { svg: string; aspect?: numb
   );
 }
 
-export function Card({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {
+export function Card({
+  children,
+  style,
+  testID,
+}: {
+  children: ReactNode;
+  style?: StyleProp<ViewStyle>;
+  testID?: string;
+}) {
   const { theme } = useApp();
   return (
     <View
+      testID={testID}
       style={[
         styles.card,
         {
@@ -220,6 +237,7 @@ export function OfflineBanner({ source }: { source: Loaded<unknown>["source"] })
   return (
     <View
       accessibilityLiveRegion="polite"
+      testID="offline-banner"
       style={[styles.banner, { backgroundColor: theme.palette.card, borderColor: theme.palette.brand }]}
     >
       <Txt size={14}>{message}</Txt>
@@ -230,14 +248,16 @@ export function OfflineBanner({ source }: { source: Loaded<unknown>["source"] })
 export function Screen({
   children,
   edges = ["top"],
+  testID,
 }: {
   children: ReactNode;
   edges?: readonly ("top" | "bottom")[];
+  testID: string;
 }) {
   const { theme } = useApp();
   return (
     <SafeAreaView edges={edges} style={{ flex: 1, backgroundColor: theme.palette.paper }}>
-      <ScrollView contentContainerStyle={styles.screen} keyboardShouldPersistTaps="handled">
+      <ScrollView testID={testID} contentContainerStyle={styles.screen} keyboardShouldPersistTaps="handled">
         {children}
       </ScrollView>
     </SafeAreaView>

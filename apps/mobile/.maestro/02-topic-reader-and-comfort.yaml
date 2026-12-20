@@ -1,0 +1,142 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - reader
+---
+# Start clean so the bookmark and comfort assertions do not depend on flow 01.
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "screen-discover"
+    timeout: 30000
+- tapOn:
+    id: "depth-kids"
+- runFlow: subflows/open-cats-topic.yaml
+- assertVisible: "Why do cats purr?"
+- assertVisible:
+    id: "reader-body"
+- takeScreenshot: "03-reader-default"
+
+# Bilingual: EN + VI pairs each English paragraph with its Vietnamese one.
+- scrollUntilVisible:
+    element:
+      id: "lang-parallel"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "lang-parallel"
+- scrollUntilVisible:
+    element:
+      id: "reader-paragraph-vi-0"
+    direction: DOWN
+    timeout: 20000
+- assertVisible: "Tại sao mèo gừ gừ?"
+- assertVisible:
+    id: "reader-paragraph-en-0"
+- tapOn:
+    id: "lang-en"
+- extendedWaitUntil:
+    visible:
+      id: "reader-body"
+    timeout: 20000
+
+# Reading comfort: A++ and calm high contrast.
+- scrollUntilVisible:
+    element:
+      id: "comfort-toggle"
+    direction: UP
+    timeout: 20000
+- tapOn:
+    id: "comfort-toggle"
+- extendedWaitUntil:
+    visible:
+      id: "comfort-panel"
+    timeout: 20000
+- tapOn:
+    id: "font-aplusplus"
+- tapOn:
+    id: "high-contrast-toggle"
+- assertVisible:
+    id: "high-contrast-toggle"
+    checked: true
+- takeScreenshot: "04-reader-a2-high-contrast"
+
+# Bookmark while the action row is on screen.
+- scrollUntilVisible:
+    element:
+      id: "bookmark-toggle"
+    direction: UP
+    timeout: 20000
+- tapOn:
+    id: "bookmark-toggle"
+- assertVisible:
+    id: "bookmark-toggle"
+    text: "Saved"
+
+# Science vocabulary: peek a word and save it.
+- scrollUntilVisible:
+    element:
+      id: "vocab-chip-purr"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "vocab-chip-purr"
+- scrollUntilVisible:
+    element:
+      id: "vocab-save"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "vocab-save"
+- extendedWaitUntil:
+    visible:
+      id: "vocab-saved"
+    timeout: 20000
+
+# Myth vs Reality flip card.
+- scrollUntilVisible:
+    element:
+      id: "myth-flip"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- assertVisible:
+    id: "myth-side-myth"
+- tapOn:
+    id: "myth-flip"
+- extendedWaitUntil:
+    visible:
+      id: "myth-side-reality"
+    timeout: 20000
+
+# Kids level shows Try it at home before the quiz.
+- scrollUntilVisible:
+    element:
+      id: "reader-try-at-home"
+    direction: DOWN
+    timeout: 30000
+
+# Quick check: pick an answer, check it, see feedback.
+- scrollUntilVisible:
+    element:
+      id: "quiz-option-1"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "quiz-option-1"
+- scrollUntilVisible:
+    element:
+      id: "quiz-check"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "quiz-check"
+- scrollUntilVisible:
+    element:
+      id: "quiz-result"
+    direction: DOWN
+    timeout: 20000
