@@ -1,0 +1,131 @@
+---
+description: Apply Lauren Tan's pstack workflow and WonderLab domain boundaries in every session
+alwaysApply: true
+---
+
+# WonderLab agent rules
+
+You are working in WonderLab. Follow Lauren Tan's `pstack` skill set on
+every non-trivial task. Source:
+[pstack](https://github.com/cursor/plugins/tree/main/pstack).
+
+These rules apply to Cursor, Claude Code, Grok Build, and cloud agents in
+this repository.
+
+## pstack workflow
+
+1. If `pstack` is installed, start non-trivial work with `/poteto-mode`.
+   In Claude Code the same skill is `/pstack:poteto-mode`.
+2. If the plugin is missing, still follow the skills and principles below.
+   Tell the user how to install `pstack` from `README.md`.
+3. Read the matching `pstack` skill before you apply it. Do not invent a
+   parallel workflow.
+4. Keep replies short, factual, and free of AI filler. Apply `/unslop` to
+   prose and `/technical-writing` to docs, commit messages, and PR
+   descriptions.
+
+### Skills to apply
+
+| Skill | Use it when |
+| --- | --- |
+| `/poteto-mode` | Default entry point for any non-trivial task. It picks a playbook and routes to the other skills. |
+| `/architect` | The change crosses a function, module, or service boundary. Settle types, signatures, and module shape before code. |
+| `/tdd` | You are fixing a bug and a cheap local test can capture the broken behavior. Write the failing test first. |
+| `/typescript-best-practices` | You read or edit TypeScript. |
+| `/interrogate` | A diff or design needs adversarial review. Keep only findings a run proves. |
+| `/blast-radius` | A small change may break callers, locales, levels, or the other runtime. Prove the safety fact by running code. |
+| `/create-verification-skill` | The repo has a runnable app and no scripted way to drive it the way a user does. |
+| `/unslop` | You write or edit prose. |
+| `/technical-writing` | You write or edit docs, RFCs, README text, PR descriptions, or commit messages. |
+
+`/setup-pstack` configures per-role models. Run it when the user asks, or
+when a session has no model rule yet.
+
+### Core principles
+
+- **Foundational thinking.** Get the data shape right before you write
+  logic. Scaffold shared types, tests, and CI before feature work.
+- **Type system discipline.** Make illegal states unrepresentable. Parse
+  external data at the boundary. Exhaust unions. Derive types from the
+  schema that owns the shape.
+- **Boundary discipline.** Validate at CLI, config, network, and storage
+  edges. Keep domain logic in pure TypeScript. Keep transport and
+  framework types out of the public surface.
+- **Prove it works.** Check the real artifact: the running app, the actual
+  API response, the stored row, the built package. Compilation is not
+  proof.
+- **Minimize reader load.** Cut pass-through layers and hidden mutable
+  state. A new reader should find where a value comes from, and what can
+  change it, quickly.
+
+Also apply **model the domain**: encode locale, depth level, and content
+identity in types and tables, not in scattered conditionals.
+
+## WonderLab domain
+
+WonderLab is a bilingual mobile app. It explains science, strange or
+fascinating phenomena, nature, space, history, and world topics.
+
+### Locales
+
+Every user-facing string, content record, and narration asset has an
+English (`en`) form and a Vietnamese (`vi`) form. Do not ship a screen,
+API field, or content object that exists in only one locale unless the
+user asked for a one-locale experiment.
+
+### Depth levels
+
+The same topic is explained at four levels. Treat the level as a closed
+set:
+
+| Level | Audience |
+| --- | --- |
+| Kids | Ages 6 to 9 |
+| Explorer | Ages 10 to 14 |
+| Everyday Adult | Adult readers who want a clear everyday explanation |
+| Deep Dive | Readers who want the fuller mechanism, history, or evidence |
+
+A content item is identified by topic, locale, and level. Do not reuse
+Kids copy for Deep Dive, or English copy as a stand-in for Vietnamese.
+
+Illustrations belong with the content they explain. Phase 2 adds audio
+narration. Keep narration as a later boundary. Do not mix audio pipeline
+code into the first content model unless the task is about narration.
+
+### Stack
+
+Use TypeScript throughout.
+
+| Part | Planned technology |
+| --- | --- |
+| Mobile client | React Native with Expo |
+| Android store build | `.aab` for Google Play |
+| Android device test build | `.apk` |
+| Backend | Cloudflare Workers |
+| Relational data | Cloudflare D1 |
+| Object storage | Cloudflare R2 |
+
+Keep these boundaries:
+
+- The Expo app owns UI, navigation, locale selection, and level selection.
+- Workers own HTTP APIs, auth checks, and orchestration.
+- D1 owns structured records.
+- R2 owns binary assets such as illustrations and, later, audio.
+- Shared domain types live in TypeScript that both the app and the
+  Workers can import. Do not duplicate the locale or level unions.
+
+App architecture and package names are still being finalized. Do not
+scaffold a full Expo or Cloudflare project unless the user asks for that
+work.
+
+## Engineering discipline
+
+- Name the data shape first. Then write the code that uses it.
+- Change the smallest surface that meets the request.
+- Do not add a dependency, service, or abstraction until a current task
+  needs it.
+- Verify against the real artifact for the change: Markdown and rules by
+  reading the files, app behavior by running the app, API behavior by
+  calling the Worker.
+- When a task is done, report what you checked and what you could not
+  check.
