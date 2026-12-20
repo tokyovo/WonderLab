@@ -16,7 +16,7 @@ describe("filterTopics", () => {
 
   it("searches localized titles and vocabulary", () => {
     const result = filterTopics(TOPICS, { locale: "vi", q: "Rayleigh" });
-    expect(result.some((item) => item.slug === "why-is-the-sky-blue")).toBe(true);
+    expect(result.some((item) => item.slug === "why-the-sky-is-blue")).toBe(true);
   });
 });
 

@@ -46,13 +46,20 @@ type LoadState<T> =
   | { kind: "error"; message: string }
   | { kind: "ready"; value: T; fallback: boolean };
 
+function fillIllustration(svg: string): string {
+  if (svg.includes("preserveAspectRatio=")) {
+    return svg;
+  }
+  return svg.replace("<svg", '<svg preserveAspectRatio="xMidYMid slice"');
+}
+
 function Illustration({ svg, title }: { svg: string; title: string }) {
   return (
     <div
       className="illustration"
       role="img"
       aria-label={title}
-      dangerouslySetInnerHTML={{ __html: svg }}
+      dangerouslySetInnerHTML={{ __html: fillIllustration(svg) }}
     />
   );
 }
@@ -476,11 +483,13 @@ function GuessFirst({
         </p>
       ) : null}
       <div className="guess-actions">
-        <Link className="hero-cta" to={`/topics/${slug}`}>
+        <Link className="guess-primary" to={`/topics/${slug}`}>
           {guess.revealed ? UI[locale].diveIn : UI[locale].read}
         </Link>
         {!guess.revealed ? (
-          <Link to={`/topics/${slug}`}>{UI[locale].skipGuess}</Link>
+          <Link className="guess-secondary" to={`/topics/${slug}`}>
+            {UI[locale].skipGuess}
+          </Link>
         ) : null}
       </div>
     </div>

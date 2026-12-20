@@ -1,5 +1,5 @@
-const CACHE = "wonderlab-v11";
-const SHELL = ["/", "/index.html", "/manifest.webmanifest"];
+const CACHE = "wonderlab-v12";
+const SHELL = ["/", "/index.html", "/manifest.webmanifest", "/favicon.svg", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)));

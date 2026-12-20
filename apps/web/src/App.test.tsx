@@ -97,12 +97,20 @@ describe("WonderLab UI", () => {
   it("asks a guess-first prediction on Today's Wonder", async () => {
     renderApp();
     expect(await screen.findByText("Guess first")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Skip and read now" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Read this wonder" })).toHaveClass("guess-primary");
+    expect(screen.getByRole("link", { name: "Skip and read now" })).toHaveClass("guess-secondary");
+  });
+
+  it("does not list the retired duplicate sky topic", async () => {
+    renderApp();
+    await screen.findByText("Today's Wonder");
+    expect(screen.queryByRole("link", { name: /why-is-the-sky-blue/i })).toBeNull();
+    expect(document.querySelector('a[href="/topics/why-is-the-sky-blue"]')).toBeNull();
   });
 
   it("saves a bilingual science word from a chip", async () => {
     const user = userEvent.setup();
-    renderApp("/topics/why-is-the-sky-blue");
+    renderApp("/topics/why-the-sky-is-blue");
     expect(await screen.findByRole("heading", { name: "Science words" })).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "Rayleigh scattering" }));
     await user.click(screen.getByRole("button", { name: "Save word" }));

@@ -5,6 +5,7 @@ import { parseTopic } from "./validate.ts";
 import { auroraLights } from "./topics/aurora-lights.ts";
 import { glowingOceans } from "./topics/glowing-oceans.ts";
 import { greatPyramid } from "./topics/great-pyramid.ts";
+import { howAirplanesFly } from "./topics/how-airplanes-fly.ts";
 import { howAirplanesStayUp } from "./topics/how-airplanes-stay-up.ts";
 import { howDoRocketsLaunch } from "./topics/how-do-rockets-launch.ts";
 import { mekongDeltaFloods } from "./topics/mekong-delta-floods.ts";
@@ -19,7 +20,6 @@ import { timeNearBlackHoles } from "./topics/time-near-black-holes.ts";
 import { vaccinesTrainImmunity } from "./topics/vaccines-train-immunity.ts";
 import { whyDoEarthquakesHappen } from "./topics/why-do-earthquakes-happen.ts";
 import { whyIsTheOceanBlue } from "./topics/why-is-the-ocean-blue.ts";
-import { whyIsTheSkyBlue } from "./topics/why-is-the-sky-blue.ts";
 import { whyTheSkyIsBlue } from "./topics/why-the-sky-is-blue.ts";
 import { whyWeDream } from "./topics/why-we-dream.ts";
 
@@ -41,7 +41,7 @@ const PHASE1_CORES = [
 export const PHASE1_SLUGS = PHASE1_CORES.map((topic) => topic.slug);
 
 const NEW_TOPICS: readonly Topic[] = [
-  whyIsTheSkyBlue,
+  howAirplanesFly,
   whyIsTheOceanBlue,
   whyDoEarthquakesHappen,
   howDoRocketsLaunch,

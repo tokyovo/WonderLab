@@ -65,5 +65,5 @@ export function defineTopic(input: {
 }
 
 export function svg(inner: string, background: string): string {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-hidden="true"><rect width="320" height="200" fill="${background}"/>${inner}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true"><rect width="320" height="200" fill="${background}"/>${inner}</svg>`;
 }

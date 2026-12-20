@@ -6,7 +6,7 @@ export const whyIsTheOceanBlue = defineTopic({
   widgetId: null,
   illustrationSvg: "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" role=\"img\" aria-hidden=\"true\"><rect width=\"320\" height=\"200\" fill=\"#8FCBEF\"/><ellipse cx=\"160\" cy=\"130\" rx=\"150\" ry=\"50\" fill=\"#1B6CA8\"/><path d=\"M0 120 C60 100 100 140 160 120 C220 100 260 140 320 118 L320 200 L0 200 Z\" fill=\"#0E4D7A\"/><circle cx=\"250\" cy=\"48\" r=\"22\" fill=\"#F6C453\"/></svg>",
   relatedSlugs: [
-    "why-is-the-sky-blue",
+    "why-the-sky-is-blue",
     "glowing-oceans",
     "mekong-delta-floods",
   ],

@@ -41,6 +41,28 @@ async function shot(page, name) {
   await page.screenshot({ path: `${cursorArtifacts}/${name}` });
 }
 
+async function assertHeroFillsFrame(page) {
+  const metrics = await page.evaluate(() => {
+    const frame = document.querySelector(".reader .illustration");
+    const svg = frame?.querySelector("svg");
+    if (!frame || !svg) return null;
+    const frameBox = frame.getBoundingClientRect();
+    const svgBox = svg.getBoundingClientRect();
+    return {
+      frameWidth: frameBox.width,
+      svgWidth: svgBox.width,
+      leftGap: svgBox.left - frameBox.left,
+      rightGap: frameBox.right - svgBox.right,
+    };
+  });
+  if (!metrics) {
+    throw new Error("Topic hero illustration is missing");
+  }
+  if (metrics.leftGap > 2 || metrics.rightGap > 2 || metrics.svgWidth < metrics.frameWidth - 4) {
+    throw new Error(`Topic hero illustration is letterboxed: ${JSON.stringify(metrics)}`);
+  }
+}
+
 async function assertNoOverlap(page) {
   const overflow = await page.evaluate(() => {
     const nodes = [...document.querySelectorAll("button, a, h1, h2, p, input")];
@@ -89,13 +111,24 @@ async function main() {
     await desktop.getByText("Today's Wonder").waitFor();
     await desktop.getByText("Guess first").waitFor();
     await shot(desktop, "home_guess_first.png");
-    const guessBox = await desktop.locator(".guess-actions").boundingBox();
     const readBox = await desktop.getByRole("link", { name: "Read this wonder" }).boundingBox();
     const skipBox = await desktop.getByRole("link", { name: "Skip and read now" }).boundingBox();
-    if (readBox && skipBox && !(readBox.y + readBox.height <= skipBox.y + 1 || skipBox.y + skipBox.height <= readBox.y + 1 || readBox.x + readBox.width <= skipBox.x + 1 || skipBox.x + skipBox.width <= readBox.x + 1)) {
+    if (!readBox || !skipBox) {
+      throw new Error("Guess-first actions are missing");
+    }
+    if (Math.abs(readBox.y - skipBox.y) > 8) {
+      throw new Error("Guess-first actions are not on one horizontal row");
+    }
+    if (!(readBox.x + readBox.width <= skipBox.x + 1 || skipBox.x + skipBox.width <= readBox.x + 1)) {
       throw new Error("Guess-first actions overlap");
     }
-    void guessBox;
+    const primaryFill = await desktop.getByRole("link", { name: "Read this wonder" }).evaluate((node) => {
+      const style = getComputedStyle(node);
+      return { color: style.color, background: style.backgroundColor };
+    });
+    if (primaryFill.color === primaryFill.background) {
+      throw new Error(`Guess-first primary button has no contrast: ${JSON.stringify(primaryFill)}`);
+    }
     await desktop.screenshot({
       path: new URL("desktop_en_adult_feed.png", artifacts).pathname,
     });
@@ -113,7 +146,7 @@ async function main() {
     });
 
     await desktop.getByRole("button", { name: "EN", exact: true }).click();
-    await desktop.goto("http://127.0.0.1:5173/topics/why-is-the-sky-blue", {
+    await desktop.goto("http://127.0.0.1:5173/topics/why-the-sky-is-blue", {
       waitUntil: "networkidle",
     });
     await desktop.locator(".reader h1").waitFor();
@@ -121,6 +154,20 @@ async function main() {
     await desktop.locator("[data-widget='sky-scattering']").waitFor();
     await shot(desktop, "topic_depth_vocab_widget.png");
     await assertNoOverlap(desktop);
+    await assertHeroFillsFrame(desktop);
+
+    await desktop.goto("http://127.0.0.1:5173/topics/pho-broth-chemistry", {
+      waitUntil: "networkidle",
+    });
+    await desktop.locator(".reader h1").waitFor();
+    await shot(desktop, "topic_pho_hero.png");
+    await assertHeroFillsFrame(desktop);
+
+    await desktop.goto("http://127.0.0.1:5173/topics/how-airplanes-fly", {
+      waitUntil: "networkidle",
+    });
+    await desktop.getByRole("tab", { name: "Everyday Adult" }).click();
+    await desktop.getByRole("heading", { name: "How do airplanes stay in the air?" }).waitFor();
 
     await desktop.getByRole("button", { name: "EN + VI" }).click();
     await desktop.locator("[data-reading-mode='parallel']").waitFor();
@@ -158,7 +205,18 @@ async function main() {
     await mobile.getByRole("button", { name: "Reading comfort" }).click();
     await mobile.getByRole("button", { name: "A++" }).click();
     await mobile.getByRole("button", { name: "Calm high contrast" }).click();
-    await mobile.goto("http://127.0.0.1:5173/topics/why-is-the-sky-blue", {
+    await mobile.getByRole("button", { name: "Reading comfort" }).click();
+    const todayTop = await mobile.getByText("Today's Wonder").evaluate((node) => node.getBoundingClientRect().top);
+    if (todayTop > 520) {
+      throw new Error(`Today's Wonder starts too low on mobile: ${todayTop}`);
+    }
+    const pageOverflow = await mobile.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1,
+    );
+    if (pageOverflow) {
+      throw new Error("Mobile home page has horizontal overflow");
+    }
+    await mobile.goto("http://127.0.0.1:5173/topics/why-the-sky-is-blue", {
       waitUntil: "networkidle",
     });
     await mobile.locator(".reader h1").waitFor();
