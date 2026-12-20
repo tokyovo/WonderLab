@@ -1,0 +1,51 @@
+# WonderLab mobile
+
+The Android app for WonderLab, built with Expo SDK 58, React Native, and
+expo-router. The Android package is `com.tokyovo.wonderlab`. It is not
+`com.bullb.wonderlab`, which another Play Store listing already uses.
+
+## Run it
+
+```sh
+pnpm install
+pnpm --filter @wonderlab/mobile start       # Expo dev server
+pnpm --filter @wonderlab/mobile export      # Android JS bundle in dist/
+pnpm --filter @wonderlab/mobile test        # API client, cache, state tests
+```
+
+The app reads `https://wonderlab.mr-nhatvo.workers.dev/api` by default. To
+point it at a local Worker from the Android emulator, set:
+
+```sh
+EXPO_PUBLIC_API_BASE_URL=http://10.0.2.2:8787/api pnpm --filter @wonderlab/mobile start
+```
+
+## Offline
+
+Each API response is parsed with the `@wonderlab/shared` parsers and cached in
+AsyncStorage. When the network fails or returns a malformed payload, the app
+shows the cached copy. With no cache, it falls back to the catalog bundled
+from `@wonderlab/shared`. A banner tells the reader which copy they see.
+
+## Assets
+
+`assets/icon.png`, `assets/adaptive-icon.png`, and `assets/splash-icon.png` are
+generated from the WonderLab mark. To regenerate them, run
+`pnpm --filter @wonderlab/mobile assets`. The script uses the root Playwright
+install.
+
+## Google Play
+
+`eas.json` defines three profiles:
+
+| Profile | Output | Use |
+| --- | --- | --- |
+| `development` | APK with dev client | Local debugging. Needs `expo-dev-client` installed first. |
+| `preview` | APK, internal distribution | Device testing |
+| `production` | AAB, auto-incremented version code | Upload to Play Console |
+
+Publish under the Tokyovo Play Console account. Run
+`eas build -p android --profile production` to build the AAB. Then run
+`eas submit -p android --profile production` to upload it to the internal
+track as a draft. Both commands need an Expo account and a Play service
+account key. Neither is stored in this repo.

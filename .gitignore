@@ -15,3 +15,7 @@ apps/api/dist
 packages/shared/dist
 artifacts
 apps/api/worker-configuration.d.ts
+apps/mobile/.expo
+apps/mobile/android
+apps/mobile/ios
+apps/mobile/dist
