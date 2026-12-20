@@ -19,14 +19,30 @@ const NEW_SLUGS = [
   "pho-broth-chemistry",
 ] as const;
 
+const VIETNAMESE_LETTERS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
+
+// The ten topics that took the catalog from 20 to 30.
+const EXPANSION_SLUGS = [
+  "ha-long-bay-karst-towers",
+  "son-doong-cave-jungle",
+  "why-ice-floats",
+  "how-soap-works",
+  "why-mars-is-red",
+  "blood-falls-antarctica",
+  "singing-sand-dunes",
+  "dong-son-bronze-drums",
+  "why-we-get-goosebumps",
+  "how-cuts-heal",
+] as const;
+
 describe("catalog", () => {
-  it("ships 20 complete bilingual topics and keeps the original 12", () => {
-    expect(TOPICS).toHaveLength(20);
+  it("ships 30 complete bilingual topics and keeps the original 12", () => {
+    expect(TOPICS).toHaveLength(30);
     expect(PHASE1_SLUGS).toHaveLength(12);
     for (const slug of PHASE1_SLUGS) {
       expect(getTopicBySlug(slug)?.content.en.adult.title).toBeTruthy();
     }
-    for (const slug of NEW_SLUGS) {
+    for (const slug of [...NEW_SLUGS, ...EXPANSION_SLUGS]) {
       expect(getTopicBySlug(slug)).toBeTruthy();
     }
     expect(() => assertCatalogComplete()).not.toThrow();
@@ -35,6 +51,23 @@ describe("catalog", () => {
   it("covers every category", () => {
     const present = new Set(TOPICS.map((topic) => topic.category));
     expect([...present].sort()).toEqual([...CATEGORIES].sort());
+  });
+
+  it("balances the 30 topics across categories", () => {
+    const counts = Object.fromEntries(
+      CATEGORIES.map((category) => [
+        category,
+        TOPICS.filter((topic) => topic.category === category).length,
+      ]),
+    );
+    expect(counts).toEqual({
+      science: 5,
+      space: 5,
+      nature: 8,
+      strange: 4,
+      history: 4,
+      human_body: 4,
+    });
   });
 
   it("gives every topic distinct copy across locales and levels", () => {
@@ -73,10 +106,10 @@ describe("catalog", () => {
     expect(getTopicBySlug("how-airplanes-fly")).toBeUndefined();
   });
 
-  it("ships 20 distinct slugs with related links that stay inside the catalog", () => {
+  it("ships 30 distinct slugs with related links that stay inside the catalog", () => {
     const slugs = TOPICS.map((topic) => topic.slug);
-    expect(slugs).toHaveLength(20);
-    expect(new Set(slugs).size).toBe(20);
+    expect(slugs).toHaveLength(30);
+    expect(new Set(slugs).size).toBe(30);
     expect(slugs).toContain("why-the-sky-is-blue");
     expect(slugs).toContain("how-airplanes-stay-up");
     expect(slugs).toContain("why-do-cats-purr");
@@ -84,7 +117,7 @@ describe("catalog", () => {
     expect(slugs).not.toContain("why-is-the-sky-blue");
 
     const titles = TOPICS.map((topic) => topic.content.en.adult.title.toLowerCase());
-    expect(new Set(titles).size).toBe(20);
+    expect(new Set(titles).size).toBe(30);
 
     for (const topic of TOPICS) {
       expect(topic.relatedSlugs).toHaveLength(3);
@@ -98,16 +131,25 @@ describe("catalog", () => {
     }
   });
 
-  it("ships why-do-cats-purr as a complete bilingual nature topic", () => {
+  it("ships why-do-cats-purr as a nature topic with its kids titles", () => {
     const topic = getTopicBySlug("why-do-cats-purr");
+    expect(topic?.category).toBe("nature");
+    expect(topic?.content.en.kids.title).toBe("Why do cats purr?");
+    expect(topic?.content.vi.kids.title).toBe("Tại sao mèo gừ gừ?");
+  });
+
+  it.each(["why-do-cats-purr", ...EXPANSION_SLUGS])("ships %s as a complete bilingual topic", (slug) => {
+    const topic = getTopicBySlug(slug);
     expect(topic).toBeDefined();
     if (!topic) return;
 
-    expect(topic.category).toBe("nature");
     expect(topic.widgetId).toBeNull();
-    expect(topic.content.en.kids.title).toBe("Why do cats purr?");
-    expect(topic.content.vi.kids.title).toBe("Tại sao mèo gừ gừ?");
     expect(topic.content.en.adult.title).not.toBe(topic.content.vi.adult.title);
+    for (const level of DEPTH_LEVELS) {
+      // Vietnamese copy is written in Vietnamese, not English left in place.
+      expect(topic.content.vi[level].body).toMatch(VIETNAMESE_LETTERS);
+      expect(topic.content.vi[level].title).toMatch(VIETNAMESE_LETTERS);
+    }
 
     for (const level of DEPTH_LEVELS) {
       expect(topic.content.en[level].body).not.toBe(topic.content.vi[level].body);

@@ -108,8 +108,20 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
 - [ ] Add translations for **en-AU** (same text) and **vi**.
 - [ ] Upload the app icon `docs/play-store/app-icon-512.png` and the
       feature graphic `docs/play-store/feature-graphic-1024x500.png`.
-- [ ] Upload 2 to 8 phone screenshots taken from the preview APK.
-      They are not in the repo yet.
+- [ ] Upload the five phone screenshots from `docs/play-store/screenshots/`,
+      in this order:
+      1. `01-discover-en.png`: Discover, English
+      2. `02-discover-vi.png`: Discover, Vietnamese
+      3. `03-reader-listen.png`: Reader with the Listen bar
+      4. `04-reader-a2-high-contrast.png`: Reader at A++ with calm high contrast
+      5. `05-saved-curiosity-map.png`: Saved, Curiosity Passport and Map
+
+      Each file is 1080×1920 (9:16, ratio 1.78), inside Play's limits for
+      phone screenshots: each side 320–3840 px and the long side at most 2×
+      the short side. The raw 1080×2400 emulator captures (2.22:1) would be
+      rejected. `python3 docs/play-store/make-screenshots.py` rebuilds them
+      from the E2E captures. `python3 docs/play-store/check-listing.py`
+      checks their sizes along with the listing text.
 - [ ] **Store settings**: category **Education**, contact email
       `mr.nhatvo@gmail.com`, website optional.
 
