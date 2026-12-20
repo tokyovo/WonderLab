@@ -200,12 +200,33 @@ function CuriosityMap({ stamps }: { stamps: readonly Stamp[] }) {
             testID={`map-row-${stamp.category}`}
             accessible
             accessibilityLabel={`${name}: ${stamp.explored}/${stamp.total} ${t.mapExplored}`}
-            style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: SPACE.sm }}
+            style={{ gap: SPACE.xs }}
           >
-            <Txt size={14} bold style={{ minWidth: theme.size(110) }}>
-              {name}
-            </Txt>
-            <View style={{ flexDirection: "row", gap: SPACE.xs, flexWrap: "wrap" }}>
+            {/* Name and count share the top line: the name takes the free
+                width (and wraps by word at A++), the count never shrinks. */}
+            <View
+              style={{
+                flexDirection: "row",
+                justifyContent: "space-between",
+                alignItems: "flex-start",
+                gap: SPACE.sm,
+              }}
+            >
+              <Txt size={14} bold style={{ flex: 1 }}>
+                {name}
+              </Txt>
+              <Txt size={13} tone="muted" style={{ flexShrink: 0 }}>
+                {stamp.explored}/{stamp.total}
+              </Txt>
+            </View>
+            <View
+              style={{
+                flexDirection: "row",
+                flexWrap: "wrap",
+                justifyContent: "flex-start",
+                gap: SPACE.xs,
+              }}
+            >
               {Array.from({ length: stamp.total }, (_, index) => (
                 <View
                   key={index}
@@ -220,9 +241,6 @@ function CuriosityMap({ stamps }: { stamps: readonly Stamp[] }) {
                 />
               ))}
             </View>
-            <Txt size={13} tone="muted">
-              {stamp.explored}/{stamp.total}
-            </Txt>
           </View>
         );
       })}
