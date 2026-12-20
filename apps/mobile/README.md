@@ -36,6 +36,10 @@ install.
 
 ## Google Play
 
+Without EAS, the **Mobile Android Build (APK/AAB)** GitHub Actions workflow
+builds a preview APK for phones or a signed release AAB for Play Console. See
+[docs/android-builds.md](../../docs/android-builds.md).
+
 `eas.json` defines three profiles:
 
 | Profile | Output | Use |

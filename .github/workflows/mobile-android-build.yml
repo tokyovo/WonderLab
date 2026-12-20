@@ -1,0 +1,235 @@
+name: Mobile Android Build (APK/AAB)
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_type:
+        description: "preview-apk: installable APK signed with the debug key. release-aab: Play upload bundle signed with the upload key."
+        type: choice
+        options:
+          - preview-apk
+          - release-aab
+        default: preview-apk
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mobile-android-build-${{ github.ref }}-${{ github.event.inputs.build_type || 'preview-apk' }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # The app defaults to this API; set explicitly so a build never picks up
+      # a stray override.
+      EXPO_PUBLIC_API_BASE_URL: https://wonderlab.mr-nhatvo.workers.dev/api
+    steps:
+      - name: Determine build type
+        id: type
+        env:
+          INPUT_BUILD_TYPE: ${{ github.event.inputs.build_type }}
+        run: |
+          # Tag pushes have no inputs and build the preview APK.
+          build_type="${INPUT_BUILD_TYPE:-preview-apk}"
+          case "$build_type" in
+            preview-apk|release-aab) ;;
+            *) echo "::error::Unknown build_type '$build_type'"; exit 1 ;;
+          esac
+          echo "build_type=$build_type" >> "$GITHUB_OUTPUT"
+          echo "Building $build_type"
+
+      - name: Check release signing secrets
+        if: steps.type.outputs.build_type == 'release-aab'
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          missing=()
+          for name in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+            if [ -z "${!name}" ]; then missing+=("$name"); fi
+          done
+          if [ "${#missing[@]}" -gt 0 ]; then
+            echo "::error title=Missing Android signing secrets::release-aab needs these repository secrets (Settings > Secrets and variables > Actions): ${missing[*]}. ANDROID_KEYSTORE_BASE64 is the upload keystore file encoded with 'base64 -w0 upload.jks'. See docs/android-builds.md."
+            exit 1
+          fi
+
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Generate native Android project
+        working-directory: apps/mobile
+        run: npx expo prebuild --platform android --non-interactive --no-install
+
+      - name: Read app version
+        id: version
+        run: |
+          version="$(node -p "require('./apps/mobile/app.json').expo.version")"
+          if [ -z "$version" ] || [ "$version" = "undefined" ]; then
+            echo "::error::apps/mobile/app.json has no expo.version"
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "App version $version"
+
+      # ---------- preview-apk ----------
+
+      - name: Check release builds sign with the debug key
+        if: steps.type.outputs.build_type == 'preview-apk'
+        working-directory: apps/mobile/android
+        run: |
+          # The preview APK needs no secrets: Expo's template signs release
+          # with signingConfigs.debug. Fail loudly if a template change drops that.
+          awk '/buildTypes[[:space:]]*\{/,0' app/build.gradle | awk '/release[[:space:]]*\{/,/\}/' | tee /dev/stderr \
+            | grep -q 'signingConfig signingConfigs.debug'
+
+      - name: Build preview APK (arm64-v8a, armeabi-v7a)
+        if: steps.type.outputs.build_type == 'preview-apk'
+        working-directory: apps/mobile/android
+        env:
+          NODE_ENV: production
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a
+
+      - name: Check and stage preview APK
+        if: steps.type.outputs.build_type == 'preview-apk'
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          apk=apps/mobile/android/app/build/outputs/apk/release/app-release.apk
+          ls -la "$apk"
+          listing="$(unzip -l "$apk")"
+          echo "$listing" | grep -E 'assets/index\.android\.bundle$' \
+            || { echo "::error::APK does not embed assets/index.android.bundle"; exit 1; }
+          echo "$listing" | grep -E 'lib/arm64-v8a/' > /dev/null \
+            || { echo "::error::APK has no lib/arm64-v8a/ native libraries"; exit 1; }
+          mkdir -p dist-android
+          cp "$apk" "dist-android/wonderlab-v${VERSION}-preview.apk"
+          ls -la dist-android
+
+      - name: Upload preview APK
+        if: steps.type.outputs.build_type == 'preview-apk'
+        uses: actions/upload-artifact@v4
+        with:
+          name: wonderlab-android-preview-apk
+          path: dist-android/wonderlab-v${{ steps.version.outputs.version }}-preview.apk
+          retention-days: 30
+          if-no-files-found: error
+
+      # ---------- release-aab ----------
+
+      - name: Configure upload-key signing
+        if: steps.type.outputs.build_type == 'release-aab'
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          keystore="$RUNNER_TEMP/upload-keystore.jks"
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$keystore"
+          chmod 600 "$keystore"
+          # Fail here, with a clear message, if the password or alias is wrong.
+          keytool -list -keystore "$keystore" -storepass "$ANDROID_KEYSTORE_PASSWORD" -alias "$ANDROID_KEY_ALIAS" > /dev/null \
+            || { echo "::error::Could not open alias ANDROID_KEY_ALIAS in the keystore with ANDROID_KEYSTORE_PASSWORD"; exit 1; }
+          # The Android Gradle plugin's injected signing properties (what Android
+          # Studio uses for signed bundles) override signingConfigs.debug for
+          # every release output. They go into the prebuild-generated
+          # android/gradle.properties on this runner only: not the command
+          # line, not the cached Gradle home, never the repo.
+          python3 - "$keystore" apps/mobile/android/gradle.properties <<'PY'
+          import os, sys
+
+          def escape(value):
+              out = []
+              for ch in value:
+                  if ch in "\\=:#!":
+                      out.append("\\" + ch)
+                  elif ord(ch) > 0x7E or ord(ch) < 0x20:
+                      out.append("\\u%04x" % ord(ch))
+                  else:
+                      out.append(ch)
+              text = "".join(out)
+              return "\\ " + text[1:] if text.startswith(" ") else text
+
+          keystore, path = sys.argv[1], sys.argv[2]
+          props = {
+              "android.injected.signing.store.file": keystore,
+              "android.injected.signing.store.password": os.environ["ANDROID_KEYSTORE_PASSWORD"],
+              "android.injected.signing.key.alias": os.environ["ANDROID_KEY_ALIAS"],
+              "android.injected.signing.key.password": os.environ["ANDROID_KEY_PASSWORD"],
+          }
+          with open(path, "a", encoding="ascii") as f:
+              f.write("\n# Added by mobile-android-build.yml on the runner only\n")
+              for key, value in props.items():
+                  f.write(f"{key}={escape(value)}\n")
+          PY
+          echo "KEYSTORE_PATH=$keystore" >> "$GITHUB_ENV"
+
+      - name: Build release AAB
+        if: steps.type.outputs.build_type == 'release-aab'
+        working-directory: apps/mobile/android
+        env:
+          NODE_ENV: production
+        run: ./gradlew bundleRelease --no-daemon
+
+      - name: Verify AAB is signed with the upload key
+        if: steps.type.outputs.build_type == 'release-aab'
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          aab=apps/mobile/android/app/build/outputs/bundle/release/app-release.aab
+          ls -la "$aab"
+          unzip -l "$aab" | grep -E 'base/assets/index\.android\.bundle$' \
+            || { echo "::error::AAB does not embed the JS bundle"; exit 1; }
+          jarsigner -verify "$aab" | tee /dev/stderr | grep -q "jar verified" \
+            || { echo "::error::jarsigner could not verify the AAB signature"; exit 1; }
+          expected="$(keytool -list -v -keystore "$KEYSTORE_PATH" -storepass "$ANDROID_KEYSTORE_PASSWORD" -alias "$ANDROID_KEY_ALIAS" \
+            | sed -n 's/^[[:space:]]*SHA256: //p' | head -1)"
+          actual="$(keytool -printcert -jarfile "$aab" | sed -n 's/^[[:space:]]*SHA256: //p' | head -1)"
+          echo "Upload key SHA-256: $expected"
+          echo "AAB signer SHA-256: $actual"
+          if [ -z "$expected" ] || [ "$expected" != "$actual" ]; then
+            echo "::error::AAB is not signed with the upload key (expected $expected, got ${actual:-none})"
+            exit 1
+          fi
+          mkdir -p dist-android
+          cp "$aab" "dist-android/wonderlab-v${VERSION}-release.aab"
+          ls -la dist-android
+
+      - name: Upload release AAB
+        if: steps.type.outputs.build_type == 'release-aab'
+        uses: actions/upload-artifact@v4
+        with:
+          name: wonderlab-android-release-aab
+          path: dist-android/wonderlab-v${{ steps.version.outputs.version }}-release.aab
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Remove keystore
+        if: always() && steps.type.outputs.build_type == 'release-aab'
+        run: rm -f "$RUNNER_TEMP/upload-keystore.jks"
