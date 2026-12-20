@@ -1,8 +1,10 @@
-import { render, screen } from "@testing-library/react";
+import { act, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { TOPICS } from "@wonderlab/shared";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { App } from "./App.tsx";
+import { FakeUtterance, createFakeSpeech, fakeVoice } from "./test-speech.ts";
 
 function renderApp(path = "/") {
   return render(
@@ -154,5 +156,113 @@ describe("WonderLab UI", () => {
     expect(document.documentElement.dataset.font).toBe("aplusplus");
     await user.click(screen.getByRole("button", { name: "Calm high contrast" }));
     expect(document.documentElement.dataset.contrast).toBe("high");
+  });
+
+  it("shows the bilingual Listen bar with a fallback when the browser cannot speak", async () => {
+    const user = userEvent.setup();
+    renderApp("/topics/why-the-sky-is-blue");
+    const bar = await screen.findByRole("region", { name: "Listen" });
+    expect(within(bar).getByRole("button", { name: "Play" })).toBeDisabled();
+    expect(within(bar).getByRole("button", { name: "Pause" })).toBeDisabled();
+    expect(within(bar).getByRole("button", { name: "Stop" })).toBeDisabled();
+    expect(within(bar).getByRole("combobox", { name: "Speed" })).toBeInTheDocument();
+    expect(within(bar).getByRole("status")).toHaveTextContent(
+      "Read-aloud isn't available in this browser.",
+    );
+    await user.click(screen.getByRole("button", { name: "VI" }));
+    const viBar = await screen.findByRole("region", { name: "Nghe đọc" });
+    expect(within(viBar).getByRole("button", { name: "Phát" })).toBeInTheDocument();
+    expect(within(viBar).getByRole("button", { name: "Tạm dừng" })).toBeInTheDocument();
+    expect(within(viBar).getByRole("button", { name: "Dừng" })).toBeInTheDocument();
+    expect(within(viBar).getByRole("combobox", { name: "Tốc độ" })).toBeInTheDocument();
+  });
+
+  it("reads a topic aloud paragraph by paragraph and stops when the depth changes", async () => {
+    const speech = createFakeSpeech([fakeVoice("en-US")]);
+    vi.stubGlobal("speechSynthesis", speech.synth);
+    vi.stubGlobal("SpeechSynthesisUtterance", FakeUtterance);
+    const scrollIntoView = vi.fn();
+    Element.prototype.scrollIntoView = scrollIntoView;
+    try {
+      const user = userEvent.setup();
+      renderApp("/topics/why-the-sky-is-blue");
+      const bar = await screen.findByRole("region", { name: "Listen" });
+      await user.click(within(bar).getByRole("button", { name: "Play" }));
+      const first = speech.spoken[0]!.text;
+      expect(screen.getByText(first)).toHaveAttribute("data-speaking", "true");
+      expect(within(bar).getByRole("status")).toHaveTextContent(/^Reading paragraph 1\//);
+      expect(scrollIntoView).toHaveBeenCalled();
+
+      act(() => speech.spoken[0]!.onend?.());
+      expect(screen.getByText(speech.spoken[1]!.text)).toHaveAttribute("data-speaking", "true");
+      expect(screen.getByText(first)).not.toHaveAttribute("data-speaking");
+
+      await user.selectOptions(within(bar).getByRole("combobox", { name: "Speed" }), "1.25");
+      expect(speech.spoken.at(-1)?.rate).toBe(1.25);
+      expect(localStorage.getItem("wonderlab.narrationRate")).toBe("1.25");
+
+      await user.click(within(bar).getByRole("button", { name: "Pause" }));
+      expect(within(bar).getByRole("button", { name: "Pause" })).toHaveAttribute(
+        "aria-pressed",
+        "true",
+      );
+      await user.click(within(bar).getByRole("button", { name: "Play" }));
+
+      const cancels = speech.synth.cancel.mock.calls.length;
+      await user.click(screen.getByRole("tab", { name: "Kids 6–9" }));
+      expect(speech.synth.cancel.mock.calls.length).toBeGreaterThan(cancels);
+      expect(document.querySelector("[data-speaking='true']")).toBeNull();
+      const utterances = speech.spoken.length;
+      act(() => speech.spoken.at(-1)!.onend?.());
+      expect(speech.spoken).toHaveLength(utterances);
+      expect(document.querySelector("[data-speaking='true']")).toBeNull();
+
+      await user.click(screen.getByRole("button", { name: "Play" }));
+      expect(document.querySelector("[data-speaking='true']")).not.toBeNull();
+      await user.click(screen.getByRole("button", { name: "EN + VI" }));
+      expect(document.querySelector("[data-reading-mode='parallel']")).not.toBeNull();
+      expect(document.querySelector("[data-speaking='true']")).toBeNull();
+    } finally {
+      vi.unstubAllGlobals();
+      delete (Element.prototype as Partial<Element>).scrollIntoView;
+    }
+  });
+
+  it("shows the Curiosity Passport and map on Saved, marking explored topics", async () => {
+    const user = userEvent.setup();
+    renderApp("/topics/why-the-sky-is-blue");
+    await screen.findByRole("region", { name: "Listen" });
+    await user.click(screen.getByRole("link", { name: "Saved" }));
+    expect(await screen.findByRole("heading", { name: "Curiosity Passport" })).toBeInTheDocument();
+    expect(screen.getByText("Wonders explored").nextElementSibling).toHaveTextContent("1");
+    expect(screen.getByText("Levels climbed").nextElementSibling).toHaveTextContent("1");
+
+    const map = screen.getByRole("region", { name: "Curiosity Map" });
+    const pins = within(map).getAllByRole("link");
+    expect(pins).toHaveLength(TOPICS.length);
+    const explored = pins.filter((pin) => pin.getAttribute("aria-label")?.endsWith(", Explored"));
+    expect(explored).toHaveLength(1);
+    expect(explored[0]).toHaveAttribute("href", "/topics/why-the-sky-is-blue");
+    expect(explored[0]).toHaveAccessibleName("Why the sky is blue and sunsets turn red, Explored");
+
+    await user.click(screen.getByRole("button", { name: "VI" }));
+    expect(await screen.findByRole("heading", { name: "Hộ chiếu Khám phá" })).toBeInTheDocument();
+    const viMap = screen.getByRole("region", { name: "Bản đồ Tò mò" });
+    expect(
+      within(viMap)
+        .getAllByRole("link")
+        .filter((pin) => pin.getAttribute("aria-label")?.endsWith(", Đã khám phá")),
+    ).toHaveLength(1);
+  });
+
+  it("marks explored topics on Discover cards", async () => {
+    const user = userEvent.setup();
+    renderApp("/topics/why-the-sky-is-blue");
+    await screen.findByRole("region", { name: "Listen" });
+    await user.click(screen.getByRole("link", { name: "Discover" }));
+    await screen.findByText("Today's Wonder");
+    const badges = await screen.findAllByText("Explored");
+    expect(badges).toHaveLength(1);
+    expect(badges[0]!.closest("a")).toHaveAttribute("href", "/topics/why-the-sky-is-blue");
   });
 });

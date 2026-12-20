@@ -88,7 +88,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       en: { question: "Guess first: why is the sky blue?", choices: ["Clouds dye the air", "Air scatters blue light", "The sun is blue"], correctIndex: 1, explanation: "Air molecules scatter short blue wavelengths toward your eyes." },
       vi: { question: "Đoán trước: vì sao trời xanh?", choices: ["Mây nhuộm không khí", "Không khí tán xạ ánh xanh", "Mặt trời màu xanh"], correctIndex: 1, explanation: "Phân tử không khí tán xạ bước sóng xanh ngắn về phía mắt." },
     },
-    relatedSlugs: ["why-is-the-ocean-blue", "aurora-lights", "how-airplanes-fly"],
+    relatedSlugs: ["why-is-the-ocean-blue", "aurora-lights", "how-airplanes-stay-up"],
     widgetId: "sky-scattering",
     prompts: {
       en: ["What color is the sky right now, and what color is the sun?", "Where do you think the blue light is coming from?", "What might change at sunset?"],
@@ -127,7 +127,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       en: { question: "What mainly keeps a plane in the air?", choices: ["Hot air inside the cabin", "Wings turning airflow to make lift", "Engines pushing straight up"], correctIndex: 1, explanation: "Wings redirect air and create a pressure difference that lifts the plane." },
       vi: { question: "Điều gì chủ yếu giữ máy bay trên không?", choices: ["Khí nóng trong cabin", "Cánh đổi dòng khí để tạo lực nâng", "Động cơ đẩy thẳng lên"], correctIndex: 1, explanation: "Cánh đổi hướng không khí và tạo chênh áp nâng máy bay." },
     },
-    relatedSlugs: ["how-do-rockets-launch", "how-airplanes-fly", "tardigrades-in-space"],
+    relatedSlugs: ["how-do-rockets-launch", "why-the-sky-is-blue", "tardigrades-in-space"],
     prompts: {
       en: ["What happens if you tilt a paper plane's nose up?", "Where does the air go when a wing moves?", "Why do birds change wing shape?"],
       vi: ["Nếu ngẩng mũi máy bay giấy thì chuyện gì xảy ra?", "Khi cánh chuyển động, không khí đi đâu?", "Vì sao chim đổi hình cánh?"],

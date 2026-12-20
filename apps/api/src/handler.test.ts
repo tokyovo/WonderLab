@@ -65,7 +65,8 @@ describe("API", () => {
     expect(body.topics).toHaveLength(20);
     expect(body.topics.some((topic) => topic.slug === "pho-broth-chemistry")).toBe(true);
     expect(body.topics.some((topic) => topic.slug === "why-the-sky-is-blue")).toBe(true);
-    expect(body.topics.some((topic) => topic.slug === "how-airplanes-fly")).toBe(true);
+    expect(body.topics.some((topic) => topic.slug === "why-do-cats-purr")).toBe(true);
+    expect(body.topics.some((topic) => topic.slug === "how-airplanes-fly")).toBe(false);
     expect(body.topics.some((topic) => topic.slug === "why-is-the-sky-blue")).toBe(false);
   });
 
