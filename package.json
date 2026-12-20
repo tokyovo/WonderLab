@@ -1,0 +1,33 @@
+{
+  "name": "wonderlab",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.4",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @wonderlab/api --filter @wonderlab/web dev",
+    "dev:api": "pnpm --filter @wonderlab/api dev",
+    "dev:web": "pnpm --filter @wonderlab/web dev",
+    "db:migrate": "pnpm --filter @wonderlab/api db:migrate",
+    "db:seed": "pnpm --filter @wonderlab/api db:seed",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint packages/shared/src apps/api/src apps/api/scripts apps/web/src scripts",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "playwright": "^1.66.1",
+    "tsx": "^4.23.16",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "workerd"]
+  }
+}

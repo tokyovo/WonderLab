@@ -1,0 +1,6 @@
+ts	phase	decision	why	evidence	result
+2026-12-20T02:45:00Z	architect	web app plus Workers/D1, not Expo	the user asked for a React Vite web app and a Workers API	user query	open
+2026-12-20T02:45:00Z	architect	store full bilingual 4-level content on each Topic	illegal states stay unrepresentable	packages/shared/src/domain.ts	open
+2026-12-20T02:45:00Z	architect	keep SVG illustrations in the topic record	R2 is unused until binary assets exist	packages/shared/src/domain.ts	open
+2026-12-20T02:45:00Z	architect	pure API handler over a TopicStore	tests hit observable HTTP behavior without D1	apps/api/src/handler.ts	open
+2026-12-20T02:53:00Z	verify	ran pnpm verify against local D1, API, and web	prove the real app, not only unit tests	scripts/verify.mjs	all checks passed

@@ -1,0 +1,8 @@
+import { d1Store } from "./d1-store.ts";
+import { handleRequest } from "./handler.ts";
+
+export default {
+  async fetch(request, env): Promise<Response> {
+    return handleRequest(request, d1Store(env.DB));
+  },
+} satisfies ExportedHandler<Env>;
