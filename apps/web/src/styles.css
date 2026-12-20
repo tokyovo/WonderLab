@@ -9,18 +9,33 @@
   --adult: #3d5a80;
   --deep: #6d597a;
   --accent: var(--adult);
+  --font-scale: 1;
   font-family: "Nunito", sans-serif;
   color: var(--ink);
   background: var(--paper);
+  font-size: calc(16px * var(--font-scale));
+}
+
+html[data-contrast="high"] {
+  --paper: #ffffff;
+  --ink: #000000;
+  --muted: #1a1a1a;
+  --card: #ffffff;
+  --line: #000000;
+  --kids: #8a1c00;
+  --explorer: #004d40;
+  --adult: #00264d;
+  --deep: #3b2454;
 }
 
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); }
+body { margin: 0; background: var(--paper); color: var(--ink); }
 a { color: inherit; text-decoration: none; }
 button, input { font: inherit; }
-h1, h2, .brand strong { font-family: "Fraunces", serif; }
+h1, h2, h3, .brand strong { font-family: "Fraunces", serif; }
+img, svg { max-width: 100%; height: auto; }
 
-.app { min-height: 100vh; }
+.app { min-height: 100vh; overflow-x: hidden; }
 .level-kids { --accent: var(--kids); }
 .level-explorer { --accent: var(--explorer); }
 .level-adult { --accent: var(--adult); }
@@ -30,23 +45,30 @@ h1, h2, .brand strong { font-family: "Fraunces", serif; }
 .topbar {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   gap: 12px;
   flex-wrap: wrap;
   padding: 18px 0 8px;
 }
-.site-nav {
+.site-nav, .header-tools, .lang-toggle, .pills, .depth-switcher, .choices, .chips, .guess-actions, .font-toggle {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
 }
-.site-nav a {
+.site-nav a, .lang-toggle button, .pills button, .depth-pill, .card button, .reader-toolbar button, .check, .choices button, .comfort-toggle, .comfort-panel button, .chip, .chip-peek button, .climb, .guess-first button, .guess-actions a, .share-card button, .myth-card button, .widget button {
+  min-height: 48px;
+  min-width: 48px;
   border: 1px solid var(--line);
   background: var(--card);
   border-radius: 999px;
-  padding: 8px 12px;
+  padding: 10px 14px;
+  cursor: pointer;
 }
-.site-nav a.active {
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+}
+.site-nav a.active, .lang-toggle .is-active, .pills .is-active, .depth-pill.is-active, .choices .is-active, .check, .font-toggle .is-active, .comfort-panel .is-active, .reader-toolbar .is-active {
   background: var(--accent);
   color: white;
   border-color: var(--accent);
@@ -54,79 +76,103 @@ h1, h2, .brand strong { font-family: "Fraunces", serif; }
 .brand { display: flex; gap: 12px; align-items: center; }
 .brand small { display: block; color: var(--muted); }
 .brand-mark {
-  width: 42px; height: 42px; border-radius: 14px;
+  width: 48px; height: 48px; border-radius: 14px;
   display: grid; place-items: center;
   background: var(--accent); color: white; font-weight: 800;
 }
-.lang-toggle, .pills, .depth-switcher, .choices { display: flex; gap: 8px; flex-wrap: wrap; }
-.lang-toggle button, .pills button, .depth-pill, .card button, .reader-toolbar button, .check, .choices button {
-  border: 1px solid var(--line);
+.comfort { position: relative; }
+.comfort-panel {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 5;
+  width: min(280px, 90vw);
   background: var(--card);
-  border-radius: 999px;
-  padding: 8px 12px;
-  cursor: pointer;
-}
-.lang-toggle .is-active, .pills .is-active, .depth-pill.is-active, .choices .is-active, .check {
-  background: var(--accent);
-  color: white;
-  border-color: var(--accent);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px;
+  display: grid;
+  gap: 8px;
 }
 
-.page { padding: 8px 0 24px; }
-.depth-switcher { margin: 8px 0 16px; }
-.hero, .card, .callout, .quiz, .takeaways {
+.page { padding: 8px 0 48px; }
+.depth-ladder { margin: 8px 0 16px; display: grid; gap: 8px; }
+.depth-slider { display: grid; gap: 6px; }
+.depth-slider input, .widget input[type="range"] { width: 100%; min-height: 48px; }
+.hero, .card, .callout, .quiz, .takeaways, .guess-first, .widget, .vocab, .try-home, .open-questions, .share-card, .related, .science-words, .coread-col {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 24px;
   padding: 16px;
 }
-.hero { display: block; margin-bottom: 16px; }
-.hero h1, .reader h1 { font-size: clamp(1.8rem, 4vw, 3rem); margin: 8px 0; }
+.hero { display: grid; gap: 12px; margin-bottom: 16px; }
+.hero h1, .reader h1 { font-size: clamp(1.8rem, 4vw, 3rem); margin: 8px 0; overflow-wrap: anywhere; }
 .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.75rem; color: var(--accent); font-weight: 800; }
-.hero-cta { color: var(--accent); font-weight: 800; }
+.hero-cta { color: var(--accent); font-weight: 800; display: inline-flex; align-items: center; min-height: 48px; }
+.guess-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin-top: 8px; }
+.guess-actions a { min-height: 48px; display: inline-flex; align-items: center; }
 .illustration { border-radius: 18px; overflow: hidden; }
 .illustration svg { display: block; width: 100%; height: auto; }
 .search input {
   width: 100%;
+  min-height: 48px;
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 12px 14px;
   background: white;
   margin: 8px 0 12px;
 }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 16px; }
 .card { display: flex; flex-direction: column; gap: 8px; }
-.card h2 { margin: 0; font-size: 1.2rem; }
+.card h2, .card h3 { margin: 0; font-size: 1.2rem; overflow-wrap: anywhere; }
 .status, .banner { color: var(--muted); }
 .banner { background: #fff3d6; padding: 10px 12px; border-radius: 12px; }
+html[data-contrast="high"] .banner { background: #fff; border: 2px solid #000; color: #000; }
 .reader .illustration {
   display: flex;
   justify-content: center;
   background: #1b4332;
 }
 .reader .illustration svg { max-height: 320px; width: auto; max-width: 100%; }
-.reader p { line-height: 1.65; font-size: 1.05rem; }
+.reader p, .hero p, .card p { line-height: 1.65; font-size: 1.05rem; overflow-wrap: anywhere; }
 .dek { color: var(--muted); font-size: 1.15rem; }
 .sticky-depth { position: sticky; top: 0; background: color-mix(in srgb, var(--paper) 92%, white); padding: 8px 0; z-index: 2; }
-.reader-toolbar { display: flex; justify-content: space-between; margin-bottom: 8px; }
-.takeaways, .callout, .quiz { margin-top: 16px; }
+.reader-toolbar { display: flex; justify-content: flex-start; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.takeaways, .callout, .quiz, .widget, .vocab, .try-home, .open-questions, .share-card, .related, .science-words { margin-top: 16px; }
 .callout { background: #fff4df; }
+html[data-contrast="high"] .callout { background: #fff; }
 .ok { color: #1b7f4e; font-weight: 700; }
 .bad { color: #b42318; font-weight: 700; }
+html[data-contrast="high"] .ok { color: #004d1a; }
+html[data-contrast="high"] .bad { color: #7a0000; }
 .sr-only {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);
 }
+.parallel, .coread {
+  display: grid;
+  gap: 16px;
+}
+.parallel-row { display: contents; }
+.chip-wrap { position: relative; }
+.chip-peek {
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+}
+.myth-card { margin-top: 12px; }
+.widget svg { width: 100%; height: auto; display: block; border-radius: 16px; }
 
 @media (max-width: 799px) {
-  .topbar { align-items: flex-start; }
-  .site-nav { order: 3; width: 100%; }
-  .pills, .depth-switcher {
-    flex-wrap: wrap;
-    gap: 8px;
-  }
+  .topbar { align-items: stretch; }
+  .site-nav, .header-tools { width: 100%; }
+  .comfort-panel { left: 0; right: auto; }
 }
 
 @media (min-width: 800px) {
-  .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; align-items: center; }
-  .hero .illustration { grid-row: span 4; }
+  .hero { grid-template-columns: 1.1fr 1fr; align-items: start; }
+  .hero .illustration { grid-row: span 5; }
+  .parallel, .coread { grid-template-columns: 1fr 1fr; }
+  .parallel-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; grid-column: 1 / -1; }
 }

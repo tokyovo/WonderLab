@@ -8,6 +8,7 @@ import {
   type Category,
   type DepthLevel,
   type Locale,
+  type Prediction,
   type Topic,
   type TopicSummary,
 } from "@wonderlab/shared";
@@ -63,17 +64,25 @@ export async function fetchTopics(options: {
 export async function fetchDaily(
   locale: Locale,
   level: DepthLevel,
-): Promise<{ source: CatalogSource; topic: TopicSummary }> {
+): Promise<{ source: CatalogSource; topic: TopicSummary; prediction: Prediction }> {
   try {
     const body = (await readJson(await fetch(`/api/daily?locale=${locale}&level=${level}`))) as {
       topic?: TopicSummary;
+      prediction?: Prediction;
     };
     if (!body.topic) throw new Error("Malformed daily payload");
-    return { source: "api", topic: body.topic };
+    const fallbackTopic = getTopicBySlug(body.topic.slug);
+    return {
+      source: "api",
+      topic: body.topic,
+      prediction: body.prediction ?? fallbackTopic?.prediction ?? pickDailyTopic(TOPICS, new Date()).prediction,
+    };
   } catch {
+    const topic = pickDailyTopic(TOPICS, new Date());
     return {
       source: "fallback",
-      topic: summarizeTopic(pickDailyTopic(TOPICS, new Date()), locale, level),
+      topic: summarizeTopic(topic, locale, level),
+      prediction: topic.prediction,
     };
   }
 }

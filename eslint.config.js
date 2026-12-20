@@ -15,6 +15,8 @@ export default tseslint.config(
         fetch: "readonly",
         process: "readonly",
         URL: "readonly",
+        document: "readonly",
+        getComputedStyle: "readonly",
       },
     },
   },
