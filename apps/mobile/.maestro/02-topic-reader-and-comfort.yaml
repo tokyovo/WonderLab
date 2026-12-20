@@ -3,21 +3,65 @@ tags:
   - reader
 ---
 # Start clean so the bookmark and comfort assertions do not depend on flow 01.
+# Reader layout, top to bottom: illustration, header, actions (bookmark,
+# share, comfort), comfort panel, language, depth, body, takeaways, did you
+# know, vocabulary, myth card, Try it at home, quick check, related.
+# Text selectors are regexes, so a literal "?" is escaped.
 - launchApp:
     clearState: true
 - extendedWaitUntil:
     visible:
       id: "screen-discover"
     timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "discover-header"
+    direction: UP
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "depth-kids"
+    direction: DOWN
+    timeout: 20000
 - tapOn:
     id: "depth-kids"
-- runFlow: subflows/open-cats-topic.yaml
-- assertVisible: "Why do cats purr?"
 - assertVisible:
-    id: "reader-body"
+    id: "depth-kids"
+    selected: true
+- runFlow: subflows/open-cats-topic.yaml
+- scrollUntilVisible:
+    element:
+      id: "reader-header"
+    direction: UP
+    timeout: 20000
+    visibilityPercentage: 50
+- scrollUntilVisible:
+    element: "Why do cats purr\\?"
+    direction: DOWN
+    timeout: 20000
+- assertVisible: "Why do cats purr\\?"
+- scrollUntilVisible:
+    element:
+      id: "reader-header"
+    direction: UP
+    timeout: 20000
+    visibilityPercentage: 50
 - takeScreenshot: "03-reader-default"
+- scrollUntilVisible:
+    element:
+      id: "reader-body"
+    direction: DOWN
+    timeout: 20000
+    visibilityPercentage: 10
 
-# Bilingual: EN + VI pairs each English paragraph with its Vietnamese one.
+# Bilingual: EN + VI shows the Vietnamese title, then each English paragraph
+# paired with its Vietnamese one.
+- scrollUntilVisible:
+    element:
+      id: "reader-header"
+    direction: UP
+    timeout: 20000
+    visibilityPercentage: 50
 - scrollUntilVisible:
     element:
       id: "lang-parallel"
@@ -26,47 +70,87 @@ tags:
 - tapOn:
     id: "lang-parallel"
 - scrollUntilVisible:
+    element: "Tại sao mèo gừ gừ\\?"
+    direction: DOWN
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "reader-paragraph-en-0"
+    direction: DOWN
+    timeout: 20000
+    visibilityPercentage: 50
+- scrollUntilVisible:
     element:
       id: "reader-paragraph-vi-0"
     direction: DOWN
     timeout: 20000
-- assertVisible: "Tại sao mèo gừ gừ?"
-- assertVisible:
-    id: "reader-paragraph-en-0"
+    visibilityPercentage: 50
+- scrollUntilVisible:
+    element:
+      id: "lang-en"
+    direction: UP
+    timeout: 20000
 - tapOn:
     id: "lang-en"
-- extendedWaitUntil:
-    visible:
+- scrollUntilVisible:
+    element:
       id: "reader-body"
+    direction: DOWN
     timeout: 20000
+    visibilityPercentage: 10
 
 # Reading comfort: A++ and calm high contrast.
 - scrollUntilVisible:
     element:
-      id: "comfort-toggle"
+      id: "reader-header"
     direction: UP
+    timeout: 20000
+    visibilityPercentage: 50
+- scrollUntilVisible:
+    element:
+      id: "comfort-toggle"
+    direction: DOWN
     timeout: 20000
 - tapOn:
     id: "comfort-toggle"
-- extendedWaitUntil:
-    visible:
-      id: "comfort-panel"
+- scrollUntilVisible:
+    element:
+      id: "font-aplusplus"
+    direction: DOWN
     timeout: 20000
+    centerElement: true
 - tapOn:
     id: "font-aplusplus"
+- assertVisible:
+    id: "font-aplusplus"
+    checked: true
+- scrollUntilVisible:
+    element:
+      id: "high-contrast-toggle"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
 - tapOn:
     id: "high-contrast-toggle"
 - assertVisible:
     id: "high-contrast-toggle"
     checked: true
+# Screenshot from the top so the larger title reads first.
+- scrollUntilVisible:
+    element:
+      id: "reader-header"
+    direction: UP
+    timeout: 20000
+    visibilityPercentage: 50
 - takeScreenshot: "04-reader-a2-high-contrast"
 
-# Bookmark while the action row is on screen.
+# Bookmark: the action row sits just below the header.
 - scrollUntilVisible:
     element:
       id: "bookmark-toggle"
-    direction: UP
+    direction: DOWN
     timeout: 20000
+    centerElement: true
 - tapOn:
     id: "bookmark-toggle"
 - assertVisible:
@@ -90,33 +174,42 @@ tags:
     centerElement: true
 - tapOn:
     id: "vocab-save"
-- extendedWaitUntil:
-    visible:
+- scrollUntilVisible:
+    element:
       id: "vocab-saved"
+    direction: DOWN
     timeout: 20000
 
 # Myth vs Reality flip card.
 - scrollUntilVisible:
     element:
-      id: "myth-flip"
+      id: "myth-side-myth"
     direction: DOWN
     timeout: 30000
+    visibilityPercentage: 50
+- scrollUntilVisible:
+    element:
+      id: "myth-flip"
+    direction: DOWN
+    timeout: 20000
     centerElement: true
-- assertVisible:
-    id: "myth-side-myth"
 - tapOn:
     id: "myth-flip"
-- extendedWaitUntil:
-    visible:
+- scrollUntilVisible:
+    element:
       id: "myth-side-reality"
+    direction: UP
     timeout: 20000
+    visibilityPercentage: 50
 
-# Kids level shows Try it at home before the quiz.
+# Kids level shows Try it at home before the quiz. At A++ the card can be
+# taller than the screen, so a partial view counts.
 - scrollUntilVisible:
     element:
       id: "reader-try-at-home"
     direction: DOWN
     timeout: 30000
+    visibilityPercentage: 10
 
 # Quick check: pick an answer, check it, see feedback.
 - scrollUntilVisible:
@@ -140,3 +233,4 @@ tags:
       id: "quiz-result"
     direction: DOWN
     timeout: 20000
+    visibilityPercentage: 50

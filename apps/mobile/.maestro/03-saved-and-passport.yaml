@@ -2,8 +2,10 @@ appId: com.tokyovo.wonderlab
 tags:
   - saved
 ---
-# Keep state from flow 02 when run in sequence. Run alone, the bookmark step
-# below saves the cat topic first, so the flow passes either way.
+# Keeps state from flow 02 when run in sequence, and passes alone too: it
+# opens the cat topic (which also earns the Nature stamp) and bookmarks it
+# only if the on-screen toggle still reads "Save". Checking the toggle on
+# screen avoids guessing from below-the-fold Saved content.
 - launchApp:
     clearState: false
 - extendedWaitUntil:
@@ -12,11 +14,36 @@ tags:
     timeout: 30000
 - scrollUntilVisible:
     element:
-      id: "lang-en"
+      id: "discover-header"
     direction: UP
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "lang-en"
+    direction: DOWN
     timeout: 20000
 - tapOn:
     id: "lang-en"
+- runFlow: subflows/open-cats-topic.yaml
+- scrollUntilVisible:
+    element:
+      id: "bookmark-toggle"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- runFlow:
+    when:
+      visible:
+        id: "bookmark-toggle"
+        text: "Save"
+    commands:
+      - tapOn:
+          id: "bookmark-toggle"
+- assertVisible:
+    id: "bookmark-toggle"
+    text: "Saved"
+- back
+
 - tapOn:
     id: "tab-saved"
 - extendedWaitUntil:
@@ -24,33 +51,21 @@ tags:
       id: "screen-saved"
     timeout: 30000
 
-- runFlow:
-    when:
-      visible:
-        id: "saved-bookmarks-empty"
-    commands:
-      - tapOn:
-          id: "tab-discover"
-      - runFlow: subflows/open-cats-topic.yaml
-      - tapOn:
-          id: "bookmark-toggle"
-      - assertVisible:
-          id: "bookmark-toggle"
-          text: "Saved"
-      - back
-      - tapOn:
-          id: "tab-saved"
-      - extendedWaitUntil:
-          visible:
-            id: "screen-saved"
-          timeout: 30000
-
 # Curiosity Passport and its stamps sit above the bookmark list.
 - extendedWaitUntil:
     visible:
       id: "passport-card"
     timeout: 20000
-- assertVisible: "Curiosity Passport"
+- scrollUntilVisible:
+    element: "Curiosity Passport"
+    direction: UP
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "passport-stamps"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 10
 - scrollUntilVisible:
     element:
       id: "passport-stamp-nature-earned"
@@ -63,3 +78,4 @@ tags:
       id: "saved-bookmark-why-do-cats-purr"
     direction: DOWN
     timeout: 30000
+    centerElement: true

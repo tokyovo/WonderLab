@@ -48,7 +48,7 @@ export default function DiscoverScreen() {
 
   return (
     <Screen testID="screen-discover">
-      <View style={{ gap: SPACE.xs }}>
+      <View testID="discover-header" style={{ gap: SPACE.xs }}>
         <Heading size={28}>{t.brand}</Heading>
         <Txt tone="muted">{t.tagline}</Txt>
       </View>

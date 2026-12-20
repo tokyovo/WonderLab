@@ -86,6 +86,10 @@ jobs:
           api-level: 34
           arch: x86_64
           target: default
+          # Without a profile the runner boots a 320x640 dp screen. pixel_6
+          # gives a realistic phone viewport; the flows still scroll to every
+          # control so smaller screens keep passing.
+          profile: pixel_6
           disable-animations: true
           emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
           script: bash apps/mobile/scripts/run-e2e.sh "$APK_PATH" "$ARTIFACTS_DIR"
