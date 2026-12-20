@@ -140,7 +140,7 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 | --- | --- | --- |
 | App icon, 512×512 PNG | `docs/play-store/app-icon-512.png`, downscaled from `apps/mobile/assets/icon.png` (1024×1024) | Ready |
 | Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py` |
-| Phone screenshots, 2 to 8 | Not in the repo | To do: take them from the preview APK |
+| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready; rebuild with `make-screenshots.py` |
 
 ## Data safety answers
 
@@ -230,7 +230,7 @@ section with the choice.
 <!-- field: notes-en max=500 -->
 ```text
 First closed test of WonderLab!
-• 20 topics in English and Vietnamese, each at four depth levels: Kids, Explorer, Everyday Adult and Deep Dive
+• 30 topics in English and Vietnamese, each at four depth levels: Kids, Explorer, Everyday Adult and Deep Dive
 • Read-aloud in both languages with adjustable speed
 • Curiosity Passport and Curiosity Map to track what you have explored
 • Save topics and science words; opened topics work offline
@@ -240,7 +240,7 @@ Please report bugs, confusing wording or translation issues to mr.nhatvo@gmail.c
 <!-- field: notes-vi max=500 -->
 ```text
 Bản thử nghiệm kín đầu tiên của WonderLab!
-• 20 chủ đề bằng tiếng Anh và tiếng Việt, mỗi chủ đề có bốn mức: Thiếu nhi, Khám phá, Người lớn và Đào sâu
+• 30 chủ đề bằng tiếng Anh và tiếng Việt, mỗi chủ đề có bốn mức: Thiếu nhi, Khám phá, Người lớn và Đào sâu
 • Nghe đọc bằng cả hai ngôn ngữ, chỉnh được tốc độ
 • Hộ chiếu Khám phá và Bản đồ Tò mò để theo dõi những gì bạn đã khám phá
 • Lưu chủ đề và từ khoa học; chủ đề đã mở đọc được khi không có mạng

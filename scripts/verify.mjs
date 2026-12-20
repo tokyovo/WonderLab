@@ -108,7 +108,7 @@ async function main() {
     await waitFor("http://127.0.0.1:5173/");
 
     const health = await fetch("http://127.0.0.1:8787/api/health").then((res) => res.json());
-    if (!health.ok || health.topics !== 20) {
+    if (!health.ok || health.topics !== 30) {
       throw new Error(`Unexpected health payload: ${JSON.stringify(health)}`);
     }
 
@@ -121,7 +121,7 @@ async function main() {
 
     await desktop.goto("http://127.0.0.1:5173/", { waitUntil: "networkidle" });
     await desktop.getByText("Today's Wonder").waitFor();
-    await desktop.getByText("Guess first").waitFor();
+    await desktop.getByRole("heading", { name: "Guess first", exact: true }).waitFor();
     await shot(desktop, "home_guess_first.png");
     const readBox = await desktop.getByRole("link", { name: "Read this wonder" }).boundingBox();
     const skipBox = await desktop.getByRole("link", { name: "Skip and read now" }).boundingBox();
