@@ -9,7 +9,7 @@ import {
 } from "./catalog.ts";
 
 const NEW_SLUGS = [
-  "why-is-the-sky-blue",
+  "how-airplanes-fly",
   "why-is-the-ocean-blue",
   "why-do-earthquakes-happen",
   "how-do-rockets-launch",
@@ -57,17 +57,45 @@ describe("catalog", () => {
     }
   });
 
-  it("wires interactive widgets to the matching new topics", () => {
-    expect(getTopicBySlug("why-is-the-sky-blue")?.widgetId).toBe("sky-scattering");
+  it("wires interactive widgets to the matching topics", () => {
+    expect(getTopicBySlug("why-the-sky-is-blue")?.widgetId).toBe("sky-scattering");
     expect(getTopicBySlug("how-do-rockets-launch")?.widgetId).toBe("rocket-thrust");
     expect(getTopicBySlug("mid-autumn-moon-tides")?.widgetId).toBe("moon-tides");
     expect(getTopicBySlug("why-do-earthquakes-happen")?.widgetId).toBe("plate-stress");
   });
 
-  it("keeps the original sky topic intact beside the new kids why topic", () => {
+  it("keeps one canonical sky topic and the new airplane wonder", () => {
     expect(getTopicBySlug("why-the-sky-is-blue")?.content.en.kids.title).toBe(
       "Why is the sky blue?",
     );
-    expect(getTopicBySlug("why-is-the-sky-blue")?.slug).toBe("why-is-the-sky-blue");
+    expect(getTopicBySlug("why-is-the-sky-blue")).toBeUndefined();
+    expect(getTopicBySlug("how-airplanes-fly")?.content.en.adult.title).toBe(
+      "How do airplanes stay in the air?",
+    );
+    expect(getTopicBySlug("how-airplanes-fly")?.content.vi.adult.title).toBe(
+      "Tại sao máy bay nặng hàng trăm tấn vẫn bay được?",
+    );
+  });
+
+  it("ships 20 distinct slugs with related links that stay inside the catalog", () => {
+    const slugs = TOPICS.map((topic) => topic.slug);
+    expect(slugs).toHaveLength(20);
+    expect(new Set(slugs).size).toBe(20);
+    expect(slugs).toContain("why-the-sky-is-blue");
+    expect(slugs).toContain("how-airplanes-fly");
+    expect(slugs).not.toContain("why-is-the-sky-blue");
+
+    const titles = TOPICS.map((topic) => topic.content.en.adult.title.toLowerCase());
+    expect(new Set(titles).size).toBe(20);
+
+    for (const topic of TOPICS) {
+      expect(topic.relatedSlugs).toHaveLength(3);
+      expect(new Set(topic.relatedSlugs).size).toBe(3);
+      for (const related of topic.relatedSlugs) {
+        expect(related).not.toBe(topic.slug);
+        expect(getTopicBySlug(related)?.slug).toBe(related);
+        expect(related).not.toBe("why-is-the-sky-blue");
+      }
+    }
   });
 });

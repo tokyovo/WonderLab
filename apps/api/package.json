@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev --local --port 8787 --ip 127.0.0.1",
-    "db:migrate": "wrangler d1 migrations apply wonderlab --local --force",
-    "db:seed": "tsx scripts/seed.ts && wrangler d1 execute wonderlab --local --file=.wrangler/seed.sql --yes",
+    "db:migrate": "wrangler d1 migrations apply wonderlab-db --local --force",
+    "db:seed": "tsx scripts/seed.ts && wrangler d1 execute wonderlab-db --local --file=.wrangler/seed.sql --yes",
     "cf-typegen": "wrangler types",
     "typecheck": "wrangler types && tsc --noEmit && tsc --noEmit -p tsconfig.scripts.json",
     "lint": "eslint src scripts",

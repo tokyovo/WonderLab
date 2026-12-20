@@ -75,19 +75,21 @@ function pack(input: {
 export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
   "why-the-sky-is-blue": pack({
     vocabulary: [
-      vocab("rayleigh", "Rayleigh scattering", "tán xạ Rayleigh", "Air molecules bounce short blue wavelengths more than long red ones.", "Phân tử không khí hắt bước sóng xanh ngắn mạnh hơn bước sóng đỏ dài."),
-      vocab("wavelength", "wavelength", "bước sóng", "The distance between wave crests. Blue light is shorter than red light.", "Khoảng cách giữa hai đỉnh sóng. Ánh xanh ngắn hơn ánh đỏ."),
-      vocab("atmosphere", "atmosphere", "khí quyển", "The blanket of air around Earth that scatters sunlight.", "Lớp không khí bao quanh Trái Đất, nơi ánh nắng bị tán xạ."),
+      vocab("rayleigh", "Rayleigh scattering", "tán xạ Rayleigh", "Air molecules scatter short blue wavelengths more than long red ones.", "Phân tử không khí tán xạ bước sóng xanh ngắn mạnh hơn bước sóng đỏ dài."),
+      vocab("scatter", "scattering", "tán xạ", "Light changing direction when it meets tiny particles or molecules.", "Ánh sáng đổi hướng khi gặp hạt hoặc phân tử nhỏ."),
+      vocab("sunset", "sunset path", "đường đi hoàng hôn", "The long route sunlight takes through air when the sun is low.", "Đường dài ánh nắng xuyên không khí khi mặt trời thấp."),
+      vocab("wavelength", "wavelength", "bước sóng", "Blue light has a shorter wavelength than red light.", "Ánh xanh có bước sóng ngắn hơn ánh đỏ."),
     ],
     myth: {
-      en: { myth: "The sky is blue because it reflects the ocean.", reality: "Air scatters blue sunlight toward your eyes. The ocean looks blue for a related scattering reason, plus some reflected sky." },
-      vi: { myth: "Trời xanh vì phản chiếu đại dương.", reality: "Không khí tán xạ ánh nắng xanh về phía mắt. Biển xanh chủ yếu cũng vì tán xạ, cộng thêm một phần phản chiếu bầu trời." },
+      en: { myth: "The sky is blue because it mirrors the ocean.", reality: "Air scatters blue sunlight. The ocean looks blue mostly because water absorbs red light and scatters blue, not because the sky paints it." },
+      vi: { myth: "Trời xanh vì soi gương đại dương.", reality: "Không khí tán xạ ánh nắng xanh. Biển xanh chủ yếu vì nước hấp thụ ánh đỏ và tán xạ ánh xanh, không phải vì trời sơn màu lên biển." },
     },
     prediction: {
-      en: { question: "Why does the daytime sky look blue?", choices: ["The ocean paints the air", "Air scatters blue light", "The sun is blue"], correctIndex: 1, explanation: "Air molecules scatter short blue wavelengths toward you from every direction." },
-      vi: { question: "Vì sao ban ngày trời màu xanh?", choices: ["Đại dương nhuộm không khí", "Không khí tán xạ ánh xanh", "Mặt trời màu xanh"], correctIndex: 1, explanation: "Phân tử không khí tán xạ bước sóng xanh ngắn về phía bạn từ mọi hướng." },
+      en: { question: "Guess first: why is the sky blue?", choices: ["Clouds dye the air", "Air scatters blue light", "The sun is blue"], correctIndex: 1, explanation: "Air molecules scatter short blue wavelengths toward your eyes." },
+      vi: { question: "Đoán trước: vì sao trời xanh?", choices: ["Mây nhuộm không khí", "Không khí tán xạ ánh xanh", "Mặt trời màu xanh"], correctIndex: 1, explanation: "Phân tử không khí tán xạ bước sóng xanh ngắn về phía mắt." },
     },
-    relatedSlugs: ["why-is-the-sky-blue", "why-is-the-ocean-blue", "aurora-lights"],
+    relatedSlugs: ["why-is-the-ocean-blue", "aurora-lights", "how-airplanes-fly"],
+    widgetId: "sky-scattering",
     prompts: {
       en: ["What color is the sky right now, and what color is the sun?", "Where do you think the blue light is coming from?", "What might change at sunset?"],
       vi: ["Bây giờ trời màu gì, còn mặt trời màu gì?", "Con nghĩ ánh xanh đang đến từ đâu?", "Lúc hoàng hôn điều gì có thể đổi?"],
@@ -125,7 +127,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       en: { question: "What mainly keeps a plane in the air?", choices: ["Hot air inside the cabin", "Wings turning airflow to make lift", "Engines pushing straight up"], correctIndex: 1, explanation: "Wings redirect air and create a pressure difference that lifts the plane." },
       vi: { question: "Điều gì chủ yếu giữ máy bay trên không?", choices: ["Khí nóng trong cabin", "Cánh đổi dòng khí để tạo lực nâng", "Động cơ đẩy thẳng lên"], correctIndex: 1, explanation: "Cánh đổi hướng không khí và tạo chênh áp nâng máy bay." },
     },
-    relatedSlugs: ["how-do-rockets-launch", "why-is-the-sky-blue", "tardigrades-in-space"],
+    relatedSlugs: ["how-do-rockets-launch", "how-airplanes-fly", "tardigrades-in-space"],
     prompts: {
       en: ["What happens if you tilt a paper plane's nose up?", "Where does the air go when a wing moves?", "Why do birds change wing shape?"],
       vi: ["Nếu ngẩng mũi máy bay giấy thì chuyện gì xảy ra?", "Khi cánh chuyển động, không khí đi đâu?", "Vì sao chim đổi hình cánh?"],
@@ -353,7 +355,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       en: { question: "What starts the northern lights?", choices: ["Ice mirrors", "Particles from the Sun hitting air", "City lights"], correctIndex: 1, explanation: "Solar particles guided by Earth's magnetic field make atmospheric gases glow." },
       vi: { question: "Điều gì khởi đầu cực quang phương Bắc?", choices: ["Gương băng", "Hạt từ Mặt Trời va vào không khí", "Đèn thành phố"], correctIndex: 1, explanation: "Hạt mặt trời được từ trường Trái Đất dẫn lối làm khí quyển phát sáng." },
     },
-    relatedSlugs: ["why-is-the-sky-blue", "how-do-rockets-launch", "time-near-black-holes"],
+    relatedSlugs: ["why-the-sky-is-blue", "how-do-rockets-launch", "time-near-black-holes"],
     prompts: {
       en: ["What colors have you seen in photos of auroras?", "Why would lights gather near the poles?", "How is a neon sign a little like glowing air?"],
       vi: ["Con đã thấy màu gì trong ảnh cực quang?", "Vì sao ánh sáng tụ gần hai cực?", "Đèn neon giống không khí phát sáng ở điểm nào?"],

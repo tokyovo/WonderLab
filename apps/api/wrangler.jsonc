@@ -13,8 +13,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "wonderlab",
-      "database_id": "00000000-0000-4000-8000-000000000001",
+      "database_name": "wonderlab-db",
+      "database_id": "caada167-023e-43de-a16a-f41a11163cce",
       "migrations_dir": "migrations"
     }
   ]

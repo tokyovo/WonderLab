@@ -65,10 +65,12 @@ describe("API", () => {
     expect(body.topics).toHaveLength(20);
     expect(body.topics.some((topic) => topic.slug === "pho-broth-chemistry")).toBe(true);
     expect(body.topics.some((topic) => topic.slug === "why-the-sky-is-blue")).toBe(true);
+    expect(body.topics.some((topic) => topic.slug === "how-airplanes-fly")).toBe(true);
+    expect(body.topics.some((topic) => topic.slug === "why-is-the-sky-blue")).toBe(false);
   });
 
   it("keeps Phase 1 topic fields and adds V1.1 enrichments", async () => {
-    const response = await get("/api/topics/why-is-the-sky-blue");
+    const response = await get("/api/topics/why-the-sky-is-blue");
     const body = (await response.json()) as {
       vocabulary: unknown[];
       widgetId: string;
@@ -78,6 +80,11 @@ describe("API", () => {
     expect(body.widgetId).toBe("sky-scattering");
     expect(body.content.en.kids.previewQuestion).toBeTruthy();
     expect(body.content.en.kids.tryAtHome.title).toBeTruthy();
+  });
+
+  it("returns 404 for the retired duplicate sky slug", async () => {
+    const response = await get("/api/topics/why-is-the-sky-blue");
+    expect(response.status).toBe(404);
   });
 
   it("returns one locale and level when requested", async () => {
