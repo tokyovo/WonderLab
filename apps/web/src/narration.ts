@@ -1,11 +1,4 @@
-import type { Locale } from "@wonderlab/shared";
-
-export const NARRATION_RATES = [0.75, 1, 1.25] as const;
-export type NarrationRate = (typeof NARRATION_RATES)[number];
-
-export function isNarrationRate(value: unknown): value is NarrationRate {
-  return typeof value === "number" && (NARRATION_RATES as readonly number[]).includes(value);
-}
+import type { Locale, NarrationRate } from "@wonderlab/shared";
 
 export type NarrationState =
   | { readonly status: "unsupported" }

@@ -60,6 +60,29 @@ tags:
     element: "Curiosity Passport"
     direction: UP
     timeout: 20000
+# Curiosity Map: six category rows inside the passport. Bring the last row
+# fully on screen, then capture the map with the tab bar (A++ from flow 02,
+# so the screenshot also shows the labels unclipped).
+- scrollUntilVisible:
+    element:
+      id: "map-row-science"
+    direction: DOWN
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "map-row-human_body"
+    direction: DOWN
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "map-row-nature"
+    direction: UP
+    timeout: 20000
+- assertVisible:
+    id: "tab-saved"
+- assertVisible:
+    id: "tab-discover"
+- takeScreenshot: "05-saved-passport"
 - scrollUntilVisible:
     element:
       id: "passport-stamps"
@@ -72,7 +95,6 @@ tags:
     direction: DOWN
     timeout: 30000
     centerElement: true
-- takeScreenshot: "05-saved-passport"
 - scrollUntilVisible:
     element:
       id: "saved-bookmark-why-do-cats-purr"

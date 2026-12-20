@@ -31,8 +31,20 @@ async function waitFor(url, attempts = 40) {
   throw new Error(`Timed out waiting for ${url}`);
 }
 
+// Dev servers run in their own process group. `pnpm dev:*` forks vite and
+// wrangler/workerd as children, and signalling only the pnpm wrapper left them
+// listening on 5173/8787, where the next run reused a stale server.
 function start(command, args, cwd) {
-  return spawn(command, args, { cwd, stdio: "inherit", shell: false });
+  return spawn(command, args, { cwd, stdio: "inherit", shell: false, detached: true });
+}
+
+function stop(child) {
+  if (!child?.pid) return;
+  try {
+    process.kill(-child.pid, "SIGTERM");
+  } catch {
+    // already exited
+  }
 }
 
 async function shot(page, name) {
@@ -237,8 +249,8 @@ async function main() {
     }
     console.log("verify: all checks passed");
   } finally {
-    api?.kill("SIGTERM");
-    web?.kill("SIGTERM");
+    stop(api);
+    stop(web);
   }
 }
 

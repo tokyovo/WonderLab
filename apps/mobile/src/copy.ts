@@ -62,6 +62,15 @@ const EN = {
   stampEarned: "Stamped",
   stampWaiting: "Ready when you are",
   bookmarks: "Saved wonders",
+  listenTitle: "Listen",
+  listen: "Listen",
+  stop: "Stop",
+  speed: "Speed",
+  listening: "Reading paragraph",
+  noVoice: "No English voice is installed. Add one in Android Settings → Text-to-speech.",
+  map: "Curiosity Map",
+  mapIntro: "Filled dots are wonders you have opened.",
+  mapExplored: "explored",
 } as const;
 
 export type UiKey = keyof typeof EN;
@@ -129,6 +138,16 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     stampEarned: "Đã đóng dấu",
     stampWaiting: "Sẵn sàng chờ bạn",
     bookmarks: "Điều kỳ diệu đã lưu",
+    listenTitle: "Nghe đọc",
+    listen: "Nghe đọc",
+    stop: "Dừng",
+    speed: "Tốc độ",
+    listening: "Đang đọc đoạn",
+    noVoice:
+      "Máy chưa có giọng đọc tiếng Việt. Hãy thêm trong Cài đặt Android → Chuyển văn bản thành giọng nói.",
+    map: "Bản đồ Tò mò",
+    mapIntro: "Chấm tô đầy là những điều kỳ diệu bạn đã mở.",
+    mapExplored: "đã khám phá",
   },
 };
 

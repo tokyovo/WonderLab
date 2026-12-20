@@ -1,5 +1,8 @@
 # `maestro test apps/mobile/.maestro/` runs only the numbered flows, in order.
 # subflows/ holds shared steps that flows call with runFlow.
+# CI runs each flow separately through scripts/run-e2e.sh, which stops the
+# app and waits for Android to remove its task before the next flow. Back-to-
+# back launchApp + clearState otherwise races the old task's destroy timeout.
 flows:
   - "0*.yaml"
 executionOrder:

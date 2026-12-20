@@ -47,6 +47,61 @@ tags:
     timeout: 20000
     visibilityPercentage: 50
 - takeScreenshot: "03-reader-default"
+
+# Listen bar: speed pills and Listen / Stop. The emulator may have no
+# text-to-speech engine, so the checks cover the controls and their state,
+# not audio. Stop is disabled while idle; tapping it then is a no-op.
+- scrollUntilVisible:
+    element:
+      id: "listen-bar"
+    direction: DOWN
+    timeout: 20000
+    visibilityPercentage: 50
+- scrollUntilVisible:
+    element:
+      id: "listen-rate-125"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "listen-rate-125"
+- assertVisible:
+    id: "listen-rate-125"
+    checked: true
+- scrollUntilVisible:
+    element:
+      id: "listen-play"
+    direction: UP
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "listen-play"
+- scrollUntilVisible:
+    element:
+      id: "listen-stop"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "listen-stop"
+- scrollUntilVisible:
+    element:
+      id: "listen-rate-100"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "listen-rate-100"
+- assertVisible:
+    id: "listen-rate-100"
+    checked: true
+- scrollUntilVisible:
+    element:
+      id: "listen-play"
+    direction: UP
+    timeout: 20000
+- assertVisible:
+    id: "listen-play"
 - scrollUntilVisible:
     element:
       id: "reader-body"
