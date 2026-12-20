@@ -1,0 +1,165 @@
+import {
+  CATEGORY_LABELS,
+  TOPICS,
+  categoryStamps,
+  getTopicBySlug,
+  milestones,
+  type Topic,
+} from "@wonderlab/shared";
+import { router } from "expo-router";
+import { View } from "react-native";
+import { useApp } from "../../app-provider.tsx";
+import { MILESTONE_COPY, UI } from "../../copy.ts";
+import { RADIUS, SPACE } from "../../theme.ts";
+import { Button, Card, Heading, Screen, Txt } from "../../ui.tsx";
+
+export default function SavedScreen() {
+  const { state, locale } = useApp();
+  const t = UI[locale];
+  const bookmarks = state.savedSlugs.flatMap((slug) => {
+    const topic = getTopicBySlug(slug);
+    return topic ? [topic] : [];
+  });
+  return (
+    <Screen>
+      <Heading size={28}>{t.saved}</Heading>
+      <Passport />
+
+      <View style={{ gap: SPACE.sm }}>
+        <Heading size={20}>{t.bookmarks}</Heading>
+        {bookmarks.length === 0 ? <Txt tone="muted">{t.emptySaved}</Txt> : null}
+        {bookmarks.map((topic) => (
+          <Bookmark key={topic.slug} topic={topic} />
+        ))}
+      </View>
+
+      <Words />
+    </Screen>
+  );
+}
+
+function Bookmark({ topic }: { topic: Topic }) {
+  const { state, locale } = useApp();
+  const variant = topic.content[locale][state.prefs.level];
+  return (
+    <Button
+      role="link"
+      label={variant.title}
+      accessibilityLabel={`${variant.title}, ${CATEGORY_LABELS[locale][topic.category]}`}
+      onPress={() => router.push({ pathname: "/topic/[slug]", params: { slug: topic.slug } })}
+    />
+  );
+}
+
+function Words() {
+  const { state, dispatch, locale } = useApp();
+  const t = UI[locale];
+  return (
+    <View style={{ gap: SPACE.sm }}>
+      <Heading size={20}>{t.myWords}</Heading>
+      {state.savedWords.length === 0 ? <Txt tone="muted">{t.emptyWords}</Txt> : null}
+      {state.savedWords.map((word) => (
+        <Card key={`${word.slug}:${word.id}`} style={{ flexDirection: "row", alignItems: "center" }}>
+          <View style={{ flex: 1, gap: 2 }}>
+            <Txt bold>{word.termEn}</Txt>
+            <Txt tone="muted">{word.termVi}</Txt>
+          </View>
+          <Button
+            label={t.removeWord}
+            accessibilityLabel={`${t.removeWord} ${locale === "vi" ? word.termVi : word.termEn}`}
+            onPress={() => dispatch({ type: "removeWord", word })}
+          />
+        </Card>
+      ))}
+    </View>
+  );
+}
+
+// Counts only grow and unearned stamps read as "ready when you are": nothing
+// here can be lost, broken, or missed.
+function Passport() {
+  const { state, locale, theme } = useApp();
+  const { palette } = theme;
+  const t = UI[locale];
+  const stamps = categoryStamps(state.passport, TOPICS);
+  const earnedMilestones = milestones(state.passport, state.savedWords.length);
+  const stats = [
+    { label: t.statExplored, value: state.passport.explored.length },
+    { label: t.statClimbed, value: state.passport.climbed.length },
+    { label: t.statWords, value: state.savedWords.length },
+  ];
+  return (
+    <Card>
+      <Heading size={22}>{t.passport}</Heading>
+      <Txt tone="muted">{t.passportIntro}</Txt>
+      <View style={{ flexDirection: "row", gap: SPACE.sm }}>
+        {stats.map((stat) => (
+          <View
+            key={stat.label}
+            accessible
+            accessibilityLabel={`${stat.label}: ${stat.value}`}
+            style={{
+              flex: 1,
+              padding: SPACE.sm,
+              borderRadius: RADIUS.sm,
+              borderWidth: theme.highContrast ? 2 : 1,
+              borderColor: palette.line,
+              alignItems: "center",
+            }}
+          >
+            <Txt size={24} bold tone="brand">
+              {String(stat.value)}
+            </Txt>
+            <Txt size={12} tone="muted" style={{ textAlign: "center" }}>
+              {stat.label}
+            </Txt>
+          </View>
+        ))}
+      </View>
+
+      <Txt size={13} tone="muted" bold>
+        {t.stamps}
+      </Txt>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
+        {stamps.map((stamp) => {
+          const name = CATEGORY_LABELS[locale][stamp.category];
+          const status = stamp.earned ? t.stampEarned : t.stampWaiting;
+          return (
+            <View
+              key={stamp.category}
+              accessible
+              accessibilityLabel={`${name}: ${status}, ${stamp.explored}/${stamp.total}`}
+              style={{
+                minWidth: 140,
+                flexGrow: 1,
+                minHeight: 48,
+                padding: SPACE.sm,
+                borderRadius: RADIUS.md,
+                borderWidth: 2,
+                borderStyle: stamp.earned ? "solid" : "dashed",
+                borderColor: stamp.earned ? palette.ok : palette.line,
+              }}
+            >
+              <Txt bold tone={stamp.earned ? "ok" : "muted"}>
+                {stamp.earned ? "✓ " : "○ "}
+                {name}
+              </Txt>
+              <Txt size={13} tone="muted">
+                {status} · {stamp.explored}/{stamp.total}
+              </Txt>
+            </View>
+          );
+        })}
+      </View>
+      {earnedMilestones.map((milestone) => {
+        const copy = MILESTONE_COPY[locale][milestone.id];
+        return (
+          <Txt key={milestone.id} tone={milestone.earned ? "ok" : "muted"}>
+            {milestone.earned ? "★ " : "☆ "}
+            {copy.name} · {copy.hint}
+          </Txt>
+        );
+      })}
+    </Card>
+  );
+}

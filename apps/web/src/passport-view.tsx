@@ -2,12 +2,15 @@ import { Link } from "react-router-dom";
 import {
   CATEGORIES,
   CATEGORY_LABELS,
+  categoryStamps,
+  milestones,
   type Category,
   type Locale,
+  type MilestoneId,
+  type Passport,
   type TopicSummary,
 } from "@wonderlab/shared";
 import { MILESTONE_COPY, UI } from "./copy.ts";
-import { categoryStamps, milestones, type MilestoneId, type Passport } from "./passport.ts";
 
 const ICONS: Record<Category | MilestoneId, string> = {
   science: "M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3",

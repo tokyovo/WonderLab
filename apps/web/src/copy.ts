@@ -1,5 +1,4 @@
-import type { Locale } from "@wonderlab/shared";
-import type { MilestoneId } from "./passport.ts";
+import type { Locale, MilestoneId } from "@wonderlab/shared";
 
 export const UI = {
   en: {
