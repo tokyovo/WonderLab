@@ -1,19 +1,29 @@
 import { CATEGORIES, DEPTH_LEVELS, LOCALES, type Category, type Topic } from "./domain.ts";
+import { enrichTopic } from "./enrich.ts";
+import { enrichmentFor } from "./enrichments.ts";
 import { parseTopic } from "./validate.ts";
 import { auroraLights } from "./topics/aurora-lights.ts";
 import { glowingOceans } from "./topics/glowing-oceans.ts";
 import { greatPyramid } from "./topics/great-pyramid.ts";
 import { howAirplanesStayUp } from "./topics/how-airplanes-stay-up.ts";
+import { howDoRocketsLaunch } from "./topics/how-do-rockets-launch.ts";
+import { mekongDeltaFloods } from "./topics/mekong-delta-floods.ts";
+import { midAutumnMoonTides } from "./topics/mid-autumn-moon-tides.ts";
 import { octopusRnaAndColor } from "./topics/octopus-rna-and-color.ts";
+import { phoBrothChemistry } from "./topics/pho-broth-chemistry.ts";
 import { romanConcrete } from "./topics/roman-concrete.ts";
 import { tardigradesInSpace } from "./topics/tardigrades-in-space.ts";
+import { tetLunarCalendar } from "./topics/tet-lunar-calendar.ts";
 import { theMoonKeepsOneFace } from "./topics/the-moon-keeps-one-face.ts";
 import { timeNearBlackHoles } from "./topics/time-near-black-holes.ts";
 import { vaccinesTrainImmunity } from "./topics/vaccines-train-immunity.ts";
+import { whyDoEarthquakesHappen } from "./topics/why-do-earthquakes-happen.ts";
+import { whyIsTheOceanBlue } from "./topics/why-is-the-ocean-blue.ts";
+import { whyIsTheSkyBlue } from "./topics/why-is-the-sky-blue.ts";
 import { whyTheSkyIsBlue } from "./topics/why-the-sky-is-blue.ts";
 import { whyWeDream } from "./topics/why-we-dream.ts";
 
-const RAW_TOPICS: readonly Topic[] = [
+const PHASE1_CORES = [
   whyTheSkyIsBlue,
   howAirplanesStayUp,
   timeNearBlackHoles,
@@ -26,6 +36,24 @@ const RAW_TOPICS: readonly Topic[] = [
   romanConcrete,
   whyWeDream,
   vaccinesTrainImmunity,
+] as const;
+
+export const PHASE1_SLUGS = PHASE1_CORES.map((topic) => topic.slug);
+
+const NEW_TOPICS: readonly Topic[] = [
+  whyIsTheSkyBlue,
+  whyIsTheOceanBlue,
+  whyDoEarthquakesHappen,
+  howDoRocketsLaunch,
+  tetLunarCalendar,
+  midAutumnMoonTides,
+  mekongDeltaFloods,
+  phoBrothChemistry,
+];
+
+const RAW_TOPICS: readonly Topic[] = [
+  ...PHASE1_CORES.map((core) => enrichTopic(core, enrichmentFor(core.slug))),
+  ...NEW_TOPICS,
 ];
 
 export const TOPICS: readonly Topic[] = RAW_TOPICS.map((topic) => {
@@ -44,28 +72,64 @@ export function catalogCategories(): readonly Category[] {
   return CATEGORIES;
 }
 
+export function relatedTopics(topic: Topic, catalog: readonly Topic[] = TOPICS): Topic[] {
+  return topic.relatedSlugs.map((slug) => {
+    const related = catalog.find((item) => item.slug === slug);
+    if (!related) {
+      throw new Error(`Missing related topic ${slug} for ${topic.slug}`);
+    }
+    return related;
+  });
+}
+
 export function assertCatalogComplete(topics: readonly Topic[] = TOPICS): void {
-  if (topics.length < 12) {
-    throw new Error(`Expected at least 12 topics, found ${topics.length}`);
+  if (topics.length !== 20) {
+    throw new Error(`Expected 20 topics, found ${topics.length}`);
   }
   const slugs = new Set<string>();
   const categories = new Set<Category>();
+  for (const slug of PHASE1_SLUGS) {
+    if (!topics.some((topic) => topic.slug === slug)) {
+      throw new Error(`Missing Phase 1 topic ${slug}`);
+    }
+  }
   for (const topic of topics) {
     if (slugs.has(topic.slug)) {
       throw new Error(`Duplicate slug ${topic.slug}`);
     }
     slugs.add(topic.slug);
     categories.add(topic.category);
+    if (topic.vocabulary.length < 3 || topic.vocabulary.length > 6) {
+      throw new Error(`${topic.slug} needs 3 to 6 vocabulary terms`);
+    }
+    for (const related of topic.relatedSlugs) {
+      if (!topics.some((item) => item.slug === related)) {
+        throw new Error(`${topic.slug} related slug ${related} is missing`);
+      }
+      if (related === topic.slug) {
+        throw new Error(`${topic.slug} cannot relate to itself`);
+      }
+    }
     for (const locale of LOCALES) {
       for (const level of DEPTH_LEVELS) {
         const variant = topic.content[locale][level];
         if (variant.body.length < 80) {
           throw new Error(`${topic.slug} ${locale} ${level} body is too short`);
         }
+        if (!variant.previewQuestion) {
+          throw new Error(`${topic.slug} ${locale} ${level} missing preview question`);
+        }
       }
-      const kids = topic.content[locale].kids.body;
-      const deep = topic.content[locale].deep_dive.body;
-      if (kids === deep) {
+      const kids = topic.content[locale].kids;
+      const explorer = topic.content[locale].explorer;
+      const deep = topic.content[locale].deep_dive;
+      if (!kids.tryAtHome || !explorer.tryAtHome) {
+        throw new Error(`${topic.slug} ${locale} missing try-at-home`);
+      }
+      if (deep.openQuestions.length !== 3) {
+        throw new Error(`${topic.slug} ${locale} needs three open questions`);
+      }
+      if (kids.body === deep.body) {
         throw new Error(`${topic.slug} ${locale} reuses kids copy for deep dive`);
       }
     }

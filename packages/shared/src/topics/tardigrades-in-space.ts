@@ -1,6 +1,6 @@
-import { defineTopic, svg } from "../define.ts";
+import { defineCoreTopic, svg } from "../define.ts";
 
-export const tardigradesInSpace = defineTopic({
+export const tardigradesInSpace = defineCoreTopic({
   slug: "tardigrades-in-space",
   category: "nature",
   illustrationSvg: svg(

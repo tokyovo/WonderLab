@@ -1,6 +1,6 @@
-import { defineTopic, svg } from "../define.ts";
+import { defineCoreTopic, svg } from "../define.ts";
 
-export const theMoonKeepsOneFace = defineTopic({
+export const theMoonKeepsOneFace = defineCoreTopic({
   slug: "the-moon-keeps-one-face",
   category: "space",
   illustrationSvg: svg(

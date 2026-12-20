@@ -1,8 +1,22 @@
 export const LOCALES = ["en", "vi"] as const;
 export type Locale = (typeof LOCALES)[number];
 
+export const READING_MODES = ["en", "vi", "parallel"] as const;
+export type ReadingMode = (typeof READING_MODES)[number];
+
 export const DEPTH_LEVELS = ["kids", "explorer", "adult", "deep_dive"] as const;
 export type DepthLevel = (typeof DEPTH_LEVELS)[number];
+
+export const FONT_SCALES = ["a", "aplus", "aplusplus"] as const;
+export type FontScale = (typeof FONT_SCALES)[number];
+
+export const WIDGET_IDS = [
+  "sky-scattering",
+  "rocket-thrust",
+  "moon-tides",
+  "plate-stress",
+] as const;
+export type WidgetId = (typeof WIDGET_IDS)[number];
 
 export const CATEGORIES = [
   "science",
@@ -25,7 +39,65 @@ export type Quiz = {
   readonly explanation: string;
 };
 
-export type TopicLevelContent = {
+export type TryAtHome = {
+  readonly title: string;
+  readonly materials: readonly [string, ...string[]];
+  readonly steps: readonly [string, string, ...string[]];
+};
+
+export type TopicLevelBase = {
+  readonly title: string;
+  readonly dek: string;
+  readonly body: string;
+  readonly keyTakeaways: readonly [string, string, string];
+  readonly didYouKnow: string;
+  readonly quiz: Quiz;
+  readonly previewQuestion: string;
+};
+
+export type KidsLevelContent = TopicLevelBase & {
+  readonly tryAtHome: TryAtHome;
+};
+
+export type ExplorerLevelContent = TopicLevelBase & {
+  readonly tryAtHome: TryAtHome;
+};
+
+export type AdultLevelContent = TopicLevelBase;
+
+export type DeepDiveLevelContent = TopicLevelBase & {
+  readonly openQuestions: readonly [string, string, string];
+};
+
+export type TopicLevelContent =
+  | KidsLevelContent
+  | ExplorerLevelContent
+  | AdultLevelContent
+  | DeepDiveLevelContent;
+
+export type TopicLevels = {
+  readonly kids: KidsLevelContent;
+  readonly explorer: ExplorerLevelContent;
+  readonly adult: AdultLevelContent;
+  readonly deep_dive: DeepDiveLevelContent;
+};
+
+export type TopicContent = Localized<TopicLevels>;
+
+export type VocabTerm = {
+  readonly id: string;
+  readonly term: Localized<string>;
+  readonly explanation: Localized<string>;
+};
+
+export type MythReality = Localized<{
+  readonly myth: string;
+  readonly reality: string;
+}>;
+
+export type Prediction = Localized<Quiz>;
+
+export type CoreTopicLevelContent = {
   readonly title: string;
   readonly dek: string;
   readonly body: string;
@@ -34,13 +106,26 @@ export type TopicLevelContent = {
   readonly quiz: Quiz;
 };
 
-export type TopicContent = Localized<Record<DepthLevel, TopicLevelContent>>;
+export type CoreTopicContent = Localized<Record<DepthLevel, CoreTopicLevelContent>>;
+
+export type CoreTopic = {
+  readonly slug: TopicSlug;
+  readonly category: Category;
+  readonly illustrationSvg: string;
+  readonly content: CoreTopicContent;
+};
 
 export type Topic = {
   readonly slug: TopicSlug;
   readonly category: Category;
   readonly illustrationSvg: string;
   readonly content: TopicContent;
+  readonly vocabulary: readonly [VocabTerm, VocabTerm, VocabTerm, ...VocabTerm[]];
+  readonly mythReality: MythReality;
+  readonly prediction: Prediction;
+  readonly relatedSlugs: readonly [TopicSlug, TopicSlug, TopicSlug];
+  readonly coReadPrompts: Localized<readonly [string, string, ...string[]]>;
+  readonly widgetId: WidgetId | null;
 };
 
 export type TopicSummary = {
@@ -53,12 +138,7 @@ export type TopicSummary = {
   readonly dek: string;
 };
 
-export type TopicDetail = {
-  readonly slug: TopicSlug;
-  readonly category: Category;
-  readonly illustrationSvg: string;
-  readonly content: TopicContent;
-};
+export type TopicDetail = Topic;
 
 export type CategoryInfo = {
   readonly id: Category;
@@ -99,14 +179,32 @@ export const DEPTH_LABELS: Localized<Record<DepthLevel, string>> = {
   },
 };
 
+export const FONT_SCALE_VALUES: Record<FontScale, number> = {
+  a: 1,
+  aplus: 1.3,
+  aplusplus: 1.75,
+};
+
 export function isLocale(value: unknown): value is Locale {
   return typeof value === "string" && (LOCALES as readonly string[]).includes(value);
+}
+
+export function isReadingMode(value: unknown): value is ReadingMode {
+  return typeof value === "string" && (READING_MODES as readonly string[]).includes(value);
 }
 
 export function isDepthLevel(value: unknown): value is DepthLevel {
   return (
     typeof value === "string" && (DEPTH_LEVELS as readonly string[]).includes(value)
   );
+}
+
+export function isFontScale(value: unknown): value is FontScale {
+  return typeof value === "string" && (FONT_SCALES as readonly string[]).includes(value);
+}
+
+export function isWidgetId(value: unknown): value is WidgetId {
+  return typeof value === "string" && (WIDGET_IDS as readonly string[]).includes(value);
 }
 
 export function isCategory(value: unknown): value is Category {
@@ -124,4 +222,13 @@ export function parseTopicSlug(value: string): TopicSlug {
     throw new Error(`Invalid topic slug: ${value}`);
   }
   return value;
+}
+
+export function nextDepthLevel(level: DepthLevel): DepthLevel | null {
+  const index = DEPTH_LEVELS.indexOf(level);
+  return DEPTH_LEVELS[index + 1] ?? null;
+}
+
+export function localeFromReadingMode(mode: ReadingMode, fallback: Locale): Locale {
+  return mode === "parallel" ? fallback : mode;
 }

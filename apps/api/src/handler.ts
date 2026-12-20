@@ -119,6 +119,7 @@ export async function handleRequest(
       return json({
         date: now.toISOString().slice(0, 10),
         topic: summarizeTopic(topic, query.value.locale, query.value.level),
+        prediction: topic.prediction,
       });
     }
 

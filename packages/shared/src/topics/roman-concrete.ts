@@ -1,6 +1,6 @@
-import { defineTopic, svg } from "../define.ts";
+import { defineCoreTopic, svg } from "../define.ts";
 
-export const romanConcrete = defineTopic({
+export const romanConcrete = defineCoreTopic({
   slug: "roman-concrete",
   category: "history",
   illustrationSvg: svg(

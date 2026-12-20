@@ -1,6 +1,6 @@
-import { defineTopic, svg } from "../define.ts";
+import { defineCoreTopic, svg } from "../define.ts";
 
-export const octopusRnaAndColor = defineTopic({
+export const octopusRnaAndColor = defineCoreTopic({
   slug: "octopus-rna-and-color",
   category: "nature",
   illustrationSvg: svg(

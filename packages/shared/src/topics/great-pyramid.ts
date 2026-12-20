@@ -1,6 +1,6 @@
-import { defineTopic, svg } from "../define.ts";
+import { defineCoreTopic, svg } from "../define.ts";
 
-export const greatPyramid = defineTopic({
+export const greatPyramid = defineCoreTopic({
   slug: "great-pyramid",
   category: "history",
   illustrationSvg: svg(

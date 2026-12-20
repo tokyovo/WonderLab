@@ -5,12 +5,24 @@ import {
   isDepthLevel,
   isLocale,
   isTopicSlug,
+  isWidgetId,
+  type AdultLevelContent,
   type Category,
+  type CoreTopic,
+  type CoreTopicLevelContent,
+  type DeepDiveLevelContent,
   type DepthLevel,
+  type ExplorerLevelContent,
+  type KidsLevelContent,
   type Locale,
+  type Localized,
+  type MythReality,
+  type Prediction,
   type Quiz,
   type Topic,
-  type TopicLevelContent,
+  type TopicLevels,
+  type TryAtHome,
+  type VocabTerm,
 } from "./domain.ts";
 
 export type ParseError = {
@@ -73,10 +85,68 @@ function parseQuiz(value: unknown, path: string): ParseResult<Quiz> {
   };
 }
 
-export function parseTopicLevelContent(
+function parseStringTuple3(
   value: unknown,
-  path = "content",
-): ParseResult<TopicLevelContent> {
+  path: string,
+  label: string,
+): ParseResult<readonly [string, string, string]> {
+  if (
+    !Array.isArray(value) ||
+    value.length !== 3 ||
+    value.some((item) => typeof item !== "string" || item.trim() === "")
+  ) {
+    return fail(path, `expected exactly three ${label}`);
+  }
+  return { ok: true, value: [value[0] as string, value[1] as string, value[2] as string] };
+}
+
+function parseNonEmptyStrings(
+  value: unknown,
+  path: string,
+  min: number,
+): ParseResult<readonly string[]> {
+  if (
+    !Array.isArray(value) ||
+    value.length < min ||
+    value.some((item) => typeof item !== "string" || item.trim() === "")
+  ) {
+    return fail(path, `expected at least ${min} non-empty strings`);
+  }
+  return { ok: true, value: value as string[] };
+}
+
+function parseTryAtHome(value: unknown, path: string): ParseResult<TryAtHome> {
+  if (!isRecord(value)) {
+    return fail(path, "expected a try-at-home object");
+  }
+  const title = readString(value, "title", path);
+  if (!title.ok) return title;
+  const materials = parseNonEmptyStrings(value.materials, `${path}.materials`, 1);
+  if (!materials.ok) return materials;
+  const steps = parseNonEmptyStrings(value.steps, `${path}.steps`, 2);
+  if (!steps.ok) return steps;
+  return {
+    ok: true,
+    value: {
+      title: title.value,
+      materials: materials.value as [string, ...string[]],
+      steps: steps.value as [string, string, ...string[]],
+    },
+  };
+}
+
+function parseLevelBase(
+  value: unknown,
+  path: string,
+): ParseResult<{
+  title: string;
+  dek: string;
+  body: string;
+  keyTakeaways: readonly [string, string, string];
+  didYouKnow: string;
+  quiz: Quiz;
+  previewQuestion: string;
+}> {
   if (!isRecord(value)) {
     return fail(path, "expected a topic level object");
   }
@@ -88,14 +158,10 @@ export function parseTopicLevelContent(
   if (!body.ok) return body;
   const didYouKnow = readString(value, "didYouKnow", path);
   if (!didYouKnow.ok) return didYouKnow;
-  const takeaways = value.keyTakeaways;
-  if (
-    !Array.isArray(takeaways) ||
-    takeaways.length !== 3 ||
-    takeaways.some((item) => typeof item !== "string" || item.trim() === "")
-  ) {
-    return fail(`${path}.keyTakeaways`, "expected exactly three takeaways");
-  }
+  const previewQuestion = readString(value, "previewQuestion", path);
+  if (!previewQuestion.ok) return previewQuestion;
+  const takeaways = parseStringTuple3(value.keyTakeaways, `${path}.keyTakeaways`, "takeaways");
+  if (!takeaways.ok) return takeaways;
   const quiz = parseQuiz(value.quiz, `${path}.quiz`);
   if (!quiz.ok) return quiz;
   return {
@@ -104,15 +170,235 @@ export function parseTopicLevelContent(
       title: title.value,
       dek: dek.value,
       body: body.value,
-      keyTakeaways: [
-        takeaways[0] as string,
-        takeaways[1] as string,
-        takeaways[2] as string,
-      ],
+      keyTakeaways: takeaways.value,
+      didYouKnow: didYouKnow.value,
+      quiz: quiz.value,
+      previewQuestion: previewQuestion.value,
+    },
+  };
+}
+
+export function parseTopicLevelContent(
+  value: unknown,
+  path = "content",
+  level: DepthLevel = "adult",
+): ParseResult<KidsLevelContent | ExplorerLevelContent | AdultLevelContent | DeepDiveLevelContent> {
+  const base = parseLevelBase(value, path);
+  if (!base.ok) return base;
+  if (!isRecord(value)) {
+    return fail(path, "expected a topic level object");
+  }
+  switch (level) {
+    case "kids":
+    case "explorer": {
+      const tryAtHome = parseTryAtHome(value.tryAtHome, `${path}.tryAtHome`);
+      if (!tryAtHome.ok) return tryAtHome;
+      return { ok: true, value: { ...base.value, tryAtHome: tryAtHome.value } };
+    }
+    case "adult":
+      return { ok: true, value: base.value };
+    case "deep_dive": {
+      const openQuestions = parseStringTuple3(
+        value.openQuestions,
+        `${path}.openQuestions`,
+        "open questions",
+      );
+      if (!openQuestions.ok) return openQuestions;
+      return { ok: true, value: { ...base.value, openQuestions: openQuestions.value } };
+    }
+    default: {
+      const exhaustive: never = level;
+      return fail(path, `unhandled level ${String(exhaustive)}`);
+    }
+  }
+}
+
+function parseCoreLevel(value: unknown, path: string): ParseResult<CoreTopicLevelContent> {
+  if (!isRecord(value)) {
+    return fail(path, "expected a topic level object");
+  }
+  const title = readString(value, "title", path);
+  if (!title.ok) return title;
+  const dek = readString(value, "dek", path);
+  if (!dek.ok) return dek;
+  const body = readString(value, "body", path);
+  if (!body.ok) return body;
+  const didYouKnow = readString(value, "didYouKnow", path);
+  if (!didYouKnow.ok) return didYouKnow;
+  const takeaways = parseStringTuple3(value.keyTakeaways, `${path}.keyTakeaways`, "takeaways");
+  if (!takeaways.ok) return takeaways;
+  const quiz = parseQuiz(value.quiz, `${path}.quiz`);
+  if (!quiz.ok) return quiz;
+  return {
+    ok: true,
+    value: {
+      title: title.value,
+      dek: dek.value,
+      body: body.value,
+      keyTakeaways: takeaways.value,
       didYouKnow: didYouKnow.value,
       quiz: quiz.value,
     },
   };
+}
+
+function parseLocalizedLevels<T>(
+  value: unknown,
+  path: string,
+  parseLevel: (levelValue: unknown, levelPath: string, level: DepthLevel) => ParseResult<T>,
+): ParseResult<Localized<Record<DepthLevel, T>>> {
+  if (!isRecord(value)) {
+    return fail(path, "expected localized content");
+  }
+  const content = {
+    en: {} as Record<DepthLevel, T>,
+    vi: {} as Record<DepthLevel, T>,
+  };
+  for (const locale of LOCALES) {
+    const localeBlock = value[locale];
+    if (!isRecord(localeBlock)) {
+      return fail(`${path}.${locale}`, "missing locale content");
+    }
+    for (const level of DEPTH_LEVELS) {
+      const parsed = parseLevel(localeBlock[level], `${path}.${locale}.${level}`, level);
+      if (!parsed.ok) return parsed;
+      content[locale][level] = parsed.value;
+    }
+  }
+  return { ok: true, value: content };
+}
+
+export function parseCoreTopic(value: unknown, path = "topic"): ParseResult<CoreTopic> {
+  if (!isRecord(value)) {
+    return fail(path, "expected a topic object");
+  }
+  if (!isTopicSlug(value.slug)) {
+    return fail(`${path}.slug`, "expected a kebab-case slug");
+  }
+  if (!isCategory(value.category)) {
+    return fail(`${path}.category`, "expected a known category");
+  }
+  const illustration = readString(value, "illustrationSvg", path);
+  if (!illustration.ok) return illustration;
+  if (!illustration.value.includes("<svg")) {
+    return fail(`${path}.illustrationSvg`, "expected SVG markup");
+  }
+  const content = parseLocalizedLevels(value.content, `${path}.content`, (levelValue, levelPath) =>
+    parseCoreLevel(levelValue, levelPath),
+  );
+  if (!content.ok) return content;
+  return {
+    ok: true,
+    value: {
+      slug: value.slug,
+      category: value.category,
+      illustrationSvg: illustration.value,
+      content: content.value,
+    },
+  };
+}
+
+function parseLocalizedString(value: unknown, path: string): ParseResult<Localized<string>> {
+  if (!isRecord(value)) {
+    return fail(path, "expected a localized string");
+  }
+  const en = readString(value, "en", path);
+  if (!en.ok) return en;
+  const vi = readString(value, "vi", path);
+  if (!vi.ok) return vi;
+  return { ok: true, value: { en: en.value, vi: vi.value } };
+}
+
+function parseVocabulary(value: unknown, path: string): ParseResult<Topic["vocabulary"]> {
+  if (!Array.isArray(value) || value.length < 3 || value.length > 6) {
+    return fail(path, "expected 3 to 6 vocabulary terms");
+  }
+  const terms: VocabTerm[] = [];
+  const ids = new Set<string>();
+  for (const [index, item] of value.entries()) {
+    const itemPath = `${path}[${index}]`;
+    if (!isRecord(item)) {
+      return fail(itemPath, "expected a vocabulary term");
+    }
+    const id = readString(item, "id", itemPath);
+    if (!id.ok) return id;
+    if (ids.has(id.value)) {
+      return fail(`${itemPath}.id`, "duplicate vocabulary id");
+    }
+    ids.add(id.value);
+    const term = parseLocalizedString(item.term, `${itemPath}.term`);
+    if (!term.ok) return term;
+    const explanation = parseLocalizedString(item.explanation, `${itemPath}.explanation`);
+    if (!explanation.ok) return explanation;
+    terms.push({ id: id.value, term: term.value, explanation: explanation.value });
+  }
+  const [first, second, third, ...rest] = terms;
+  if (!first || !second || !third) {
+    return fail(path, "expected 3 to 6 vocabulary terms");
+  }
+  return { ok: true, value: [first, second, third, ...rest] };
+}
+
+function parseMythReality(value: unknown, path: string): ParseResult<MythReality> {
+  if (!isRecord(value)) {
+    return fail(path, "expected localized myth and reality");
+  }
+  const parsed: { en?: MythReality["en"]; vi?: MythReality["vi"] } = {};
+  for (const locale of LOCALES) {
+    const block = value[locale];
+    if (!isRecord(block)) {
+      return fail(`${path}.${locale}`, "missing myth and reality");
+    }
+    const myth = readString(block, "myth", `${path}.${locale}`);
+    if (!myth.ok) return myth;
+    const reality = readString(block, "reality", `${path}.${locale}`);
+    if (!reality.ok) return reality;
+    parsed[locale] = { myth: myth.value, reality: reality.value };
+  }
+  if (!parsed.en || !parsed.vi) {
+    return fail(path, "expected localized myth and reality");
+  }
+  return { ok: true, value: { en: parsed.en, vi: parsed.vi } };
+}
+
+function parsePrediction(value: unknown, path: string): ParseResult<Prediction> {
+  if (!isRecord(value)) {
+    return fail(path, "expected a localized prediction");
+  }
+  const en = parseQuiz(value.en, `${path}.en`);
+  if (!en.ok) return en;
+  const vi = parseQuiz(value.vi, `${path}.vi`);
+  if (!vi.ok) return vi;
+  return { ok: true, value: { en: en.value, vi: vi.value } };
+}
+
+function parseRelatedSlugs(value: unknown, path: string): ParseResult<Topic["relatedSlugs"]> {
+  if (!Array.isArray(value) || value.length !== 3 || value.some((item) => !isTopicSlug(item))) {
+    return fail(path, "expected exactly three related slugs");
+  }
+  return {
+    ok: true,
+    value: [value[0] as Topic["slug"], value[1] as Topic["slug"], value[2] as Topic["slug"]],
+  };
+}
+
+function parseCoReadPrompts(value: unknown, path: string): ParseResult<Topic["coReadPrompts"]> {
+  if (!isRecord(value)) {
+    return fail(path, "expected localized co-read prompts");
+  }
+  const parsed: { en?: Topic["coReadPrompts"]["en"]; vi?: Topic["coReadPrompts"]["vi"] } = {};
+  for (const locale of LOCALES) {
+    const prompts = parseNonEmptyStrings(value[locale], `${path}.${locale}`, 2);
+    if (!prompts.ok) return prompts;
+    if (prompts.value.length > 3) {
+      return fail(`${path}.${locale}`, "expected 2 or 3 co-read prompts");
+    }
+    parsed[locale] = prompts.value as [string, string, ...string[]];
+  }
+  if (!parsed.en || !parsed.vi) {
+    return fail(path, "expected localized co-read prompts");
+  }
+  return { ok: true, value: { en: parsed.en, vi: parsed.vi } };
 }
 
 export function parseTopic(value: unknown, path = "topic"): ParseResult<Topic> {
@@ -134,26 +420,59 @@ export function parseTopic(value: unknown, path = "topic"): ParseResult<Topic> {
     return fail(`${path}.content`, "expected localized content");
   }
 
-  const content: {
-    en: Record<DepthLevel, TopicLevelContent>;
-    vi: Record<DepthLevel, TopicLevelContent>;
-  } = {
-    en: {} as Record<DepthLevel, TopicLevelContent>,
-    vi: {} as Record<DepthLevel, TopicLevelContent>,
+  const content: { en: TopicLevels; vi: TopicLevels } = {
+    en: {} as TopicLevels,
+    vi: {} as TopicLevels,
   };
   for (const locale of LOCALES) {
     const localeBlock = value.content[locale];
     if (!isRecord(localeBlock)) {
       return fail(`${path}.content.${locale}`, "missing locale content");
     }
-    for (const level of DEPTH_LEVELS) {
-      const parsed = parseTopicLevelContent(
-        localeBlock[level],
-        `${path}.content.${locale}.${level}`,
-      );
-      if (!parsed.ok) return parsed;
-      content[locale][level] = parsed.value;
-    }
+    const kids = parseTopicLevelContent(
+      localeBlock.kids,
+      `${path}.content.${locale}.kids`,
+      "kids",
+    );
+    if (!kids.ok) return kids;
+    const explorer = parseTopicLevelContent(
+      localeBlock.explorer,
+      `${path}.content.${locale}.explorer`,
+      "explorer",
+    );
+    if (!explorer.ok) return explorer;
+    const adult = parseTopicLevelContent(
+      localeBlock.adult,
+      `${path}.content.${locale}.adult`,
+      "adult",
+    );
+    if (!adult.ok) return adult;
+    const deep = parseTopicLevelContent(
+      localeBlock.deep_dive,
+      `${path}.content.${locale}.deep_dive`,
+      "deep_dive",
+    );
+    if (!deep.ok) return deep;
+    content[locale] = {
+      kids: kids.value as KidsLevelContent,
+      explorer: explorer.value as ExplorerLevelContent,
+      adult: adult.value as AdultLevelContent,
+      deep_dive: deep.value as DeepDiveLevelContent,
+    };
+  }
+
+  const vocabulary = parseVocabulary(value.vocabulary, `${path}.vocabulary`);
+  if (!vocabulary.ok) return vocabulary;
+  const mythReality = parseMythReality(value.mythReality, `${path}.mythReality`);
+  if (!mythReality.ok) return mythReality;
+  const prediction = parsePrediction(value.prediction, `${path}.prediction`);
+  if (!prediction.ok) return prediction;
+  const relatedSlugs = parseRelatedSlugs(value.relatedSlugs, `${path}.relatedSlugs`);
+  if (!relatedSlugs.ok) return relatedSlugs;
+  const coReadPrompts = parseCoReadPrompts(value.coReadPrompts, `${path}.coReadPrompts`);
+  if (!coReadPrompts.ok) return coReadPrompts;
+  if (value.widgetId !== null && !isWidgetId(value.widgetId)) {
+    return fail(`${path}.widgetId`, "expected a known widget id or null");
   }
 
   return {
@@ -163,6 +482,12 @@ export function parseTopic(value: unknown, path = "topic"): ParseResult<Topic> {
       category: value.category,
       illustrationSvg: illustration.value,
       content,
+      vocabulary: vocabulary.value,
+      mythReality: mythReality.value,
+      prediction: prediction.value,
+      relatedSlugs: relatedSlugs.value,
+      coReadPrompts: coReadPrompts.value,
+      widgetId: value.widgetId,
     },
   };
 }
