@@ -31,7 +31,7 @@ html[data-contrast="high"] {
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); }
 a { color: inherit; text-decoration: none; }
-button, input { font: inherit; }
+button, input, select { font: inherit; }
 h1, h2, h3, .brand strong { font-family: "Fraunces", serif; }
 img, svg { max-width: 100%; height: auto; }
 
@@ -55,7 +55,7 @@ img, svg { max-width: 100%; height: auto; }
   gap: 8px;
   flex-wrap: wrap;
 }
-.site-nav a, .lang-toggle button, .pills button, .depth-pill, .card button, .reader-toolbar button, .check, .choices button, .comfort-toggle, .comfort-panel button, .chip, .chip-peek button, .climb, .guess-first button, .guess-actions a, .guess-primary, .guess-secondary, .share-card button, .myth-card button, .widget button {
+.site-nav a, .lang-toggle button, .pills button, .depth-pill, .card button, .reader-toolbar button, .check, .choices button, .comfort-toggle, .comfort-panel button, .chip, .chip-peek button, .climb, .guess-first button, .guess-actions a, .guess-primary, .guess-secondary, .share-card button, .myth-card button, .widget button, .listen-controls button, .listen-rate select {
   min-height: 48px;
   min-width: 48px;
   border: 1px solid var(--line);
@@ -291,6 +291,10 @@ html[data-contrast="high"] .bad { color: #7a0000; }
     flex: 0 0 auto;
     white-space: nowrap;
   }
+  .depth-switcher[data-more="end"] {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 48px), transparent);
+  }
   .header-tools, .lang-toggle, .site-nav { gap: 6px; }
 }
 
@@ -299,4 +303,167 @@ html[data-contrast="high"] .bad { color: #7a0000; }
   .hero .illustration { grid-row: span 5; }
   .parallel, .coread { grid-template-columns: 1fr 1fr; }
   .parallel-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; grid-column: 1 / -1; }
+  .parallel-listen { grid-column: 1 / -1; }
 }
+
+/* Listen bar (Web Speech narration) */
+.listen-bar {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 16px;
+  padding: 12px 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+}
+.reader .listen-bar p { margin: 0; font-size: 1rem; line-height: 1.4; }
+.listen-title { display: flex; align-items: center; gap: 8px; font-weight: 800; }
+.listen-title svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.listen-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.listen-controls button { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--ink); }
+.listen-controls button svg { fill: currentColor; flex: none; }
+.listen-controls button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.listen-controls button:disabled, .listen-rate select:disabled { opacity: 0.55; cursor: not-allowed; }
+.listen-rate { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+.listen-rate select { color: var(--ink); }
+.reader .listen-bar .listen-status { color: var(--muted); font-size: 0.95rem; }
+.listen-bar[data-narration="no-voice"] .listen-status,
+.listen-bar[data-narration="unsupported"] .listen-status {
+  color: var(--ink);
+  background: #fff3d6;
+  padding: 8px 10px;
+  border-radius: 12px;
+}
+[data-speaking="true"] {
+  --speak-bg: color-mix(in srgb, var(--accent) 12%, var(--card));
+  background: var(--speak-bg);
+  box-shadow: 0 0 0 6px var(--speak-bg);
+  outline: 2px solid var(--accent);
+  outline-offset: 6px;
+  border-radius: 4px;
+  scroll-margin-block: 10rem 2rem;
+}
+html[data-contrast="high"] [data-speaking="true"] { --speak-bg: #fff4a3; outline: 3px solid #000; }
+html[data-contrast="high"] .listen-controls button:disabled,
+html[data-contrast="high"] .listen-rate select:disabled { opacity: 1; border: 2px dashed #000; color: #333; }
+html[data-contrast="high"] .listen-controls button[aria-pressed="true"] { background: #000; border-color: #000; }
+html[data-contrast="high"] .listen-bar[data-narration="no-voice"] .listen-status,
+html[data-contrast="high"] .listen-bar[data-narration="unsupported"] .listen-status { background: #fff; border: 2px solid #000; color: #000; }
+
+/* Explored badge on topic cards */
+.card-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 10px; }
+.explored-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--explorer) 45%, var(--line));
+  background: color-mix(in srgb, var(--explorer) 12%, var(--card));
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.card-meta .explored-badge { margin-top: 0; }
+.check-glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+html[data-contrast="high"] .explored-badge { background: #fff; border: 2px solid #000; color: #000; }
+
+/* Curiosity Passport */
+.passport {
+  --stamp-fill: color-mix(in srgb, var(--accent) 80%, black);
+  margin-top: 16px;
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+}
+.passport h2, .passport h3 { margin: 4px 0 8px; overflow-wrap: anywhere; }
+.passport-intro { color: var(--muted); margin: 0 0 12px; }
+.passport-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr)); gap: 8px; margin: 0 0 16px; }
+.passport-stats div { padding: 10px 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); }
+.passport-stats dt { color: var(--muted); font-size: 0.85rem; font-weight: 700; }
+.passport-stats dd { margin: 2px 0 0; font-family: "Fraunces", serif; font-size: 1.8rem; font-weight: 700; }
+.stamps { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); gap: 10px; }
+.stamp {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 4px;
+  padding: 12px 8px;
+  text-align: center;
+  border: 1px dashed var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+}
+.stamp[data-earned="true"] { border-style: solid; background: var(--card); }
+.stamp-name { font-weight: 800; overflow-wrap: anywhere; }
+.stamp-note { color: var(--muted); font-size: 0.85rem; overflow-wrap: anywhere; }
+.stamp-ring { fill: var(--card); stroke: var(--muted); stroke-width: 2; stroke-dasharray: 4 3; }
+.stamp-icon { fill: none; stroke: var(--muted); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.stamp[data-earned="true"] .stamp-ring { fill: var(--stamp-fill); stroke: var(--ink); stroke-dasharray: none; }
+.stamp[data-earned="true"] .stamp-icon { stroke: #fff; }
+.stamp-badge { fill: var(--ink); stroke: var(--card); stroke-width: 2; }
+.stamp-check { fill: none; stroke: #fff; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Curiosity Map: wrapping category regions of 56px pin links */
+.curiosity-map {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background-color: #eef4e6;
+  background-image: radial-gradient(color-mix(in srgb, var(--ink) 12%, transparent) 1px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+.map-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 10px; font-size: 0.9rem; }
+.map-legend span { display: inline-flex; align-items: center; gap: 4px; }
+.map-legend .pin-glyph { width: 28px; height: 28px; }
+.map-regions { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap: 12px; }
+.map-region {
+  padding: 8px 10px 10px;
+  border: 2px dashed color-mix(in srgb, var(--ink) 25%, transparent);
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--card) 85%, transparent);
+}
+.map-region h4 { display: flex; justify-content: space-between; gap: 8px; margin: 0 0 4px; font-family: "Fraunces", serif; font-size: 1rem; overflow-wrap: anywhere; }
+.map-count { color: var(--muted); font-family: "Nunito", sans-serif; white-space: nowrap; }
+.map-pins { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.map-pin { position: relative; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; }
+.map-pin:hover, .map-pin:focus-visible { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.map-pin:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.pin-shadow { fill: var(--ink); opacity: 0.18; }
+.pin-body { fill: var(--card); stroke: var(--muted); stroke-width: 2.5; stroke-dasharray: 5 4; }
+.pin-glyph[data-explored="true"] .pin-body { fill: var(--stamp-fill); stroke: var(--ink); stroke-width: 2; stroke-dasharray: none; }
+.pin-check { fill: none; stroke: #fff; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.pin-dot { fill: var(--muted); }
+.map-tip {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  width: max-content;
+  max-width: 200px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.85rem;
+  line-height: 1.3;
+  pointer-events: none;
+}
+.map-pin:hover .map-tip, .map-pin:focus-visible .map-tip { display: block; }
+html[data-contrast="high"] .passport { --stamp-fill: #000; }
+html[data-contrast="high"] .passport-stats div,
+html[data-contrast="high"] .stamp { background: #fff; border: 2px solid #000; }
+html[data-contrast="high"] .stamp:not([data-earned="true"]) { border-style: dashed; }
+html[data-contrast="high"] .stamp-ring,
+html[data-contrast="high"] .stamp-icon,
+html[data-contrast="high"] .pin-body { stroke: #000; }
+html[data-contrast="high"] .stamp[data-earned="true"] .stamp-icon { stroke: #fff; }
+html[data-contrast="high"] .stamp-badge { fill: #000; stroke: #fff; }
+html[data-contrast="high"] .curiosity-map { background: #fff; border: 2px solid #000; }
+html[data-contrast="high"] .map-region { background: #fff; border: 2px solid #000; }
+html[data-contrast="high"] .pin-dot { fill: #000; }
+html[data-contrast="high"] .pin-shadow { opacity: 0.35; }

@@ -8,6 +8,7 @@ import {
   type Locale,
   type ReadingMode,
 } from "@wonderlab/shared";
+import { isNarrationRate, type NarrationRate } from "./narration.ts";
 
 const LOCALE_KEY = "wonderlab.locale";
 const LEVEL_KEY = "wonderlab.level";
@@ -17,6 +18,7 @@ const MODE_KEY = "wonderlab.readingMode";
 const FONT_KEY = "wonderlab.fontScale";
 const CONTRAST_KEY = "wonderlab.highContrast";
 const OFFLINE_KEY = "wonderlab.offline";
+const NARRATION_RATE_KEY = "wonderlab.narrationRate";
 
 export type SavedWord = {
   readonly id: string;
@@ -100,6 +102,15 @@ export function readOfflineSlugs(): string[] {
 
 export function writeOfflineSlugs(slugs: readonly string[]): void {
   localStorage.setItem(OFFLINE_KEY, JSON.stringify(slugs));
+}
+
+export function readNarrationRate(): NarrationRate {
+  const value = Number(localStorage.getItem(NARRATION_RATE_KEY));
+  return isNarrationRate(value) ? value : 1;
+}
+
+export function writeNarrationRate(rate: NarrationRate): void {
+  localStorage.setItem(NARRATION_RATE_KEY, String(rate));
 }
 
 function readStringList(key: string): string[] {

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, NavLink, Route, Routes, useNavigate, useParams } from "react-router-dom";
 import {
   CATEGORIES,
@@ -19,6 +19,10 @@ import {
 } from "@wonderlab/shared";
 import { fetchDaily, fetchTopic, fetchTopics } from "./api.ts";
 import { UI } from "./copy.ts";
+import { ListenBar, useNarration } from "./listen-bar.tsx";
+import { spokenIndex, type NarrationScript } from "./narration.ts";
+import { readPassport, recordVisit, writePassport, type Passport } from "./passport.ts";
+import { CuriosityPassport, ExploredBadge } from "./passport-view.tsx";
 import { renderShareCard, shareOrDownload, type ShareSize } from "./share.ts";
 import {
   readFontScale,
@@ -64,6 +68,10 @@ function Illustration({ svg, title }: { svg: string; title: string }) {
   );
 }
 
+function hasMoreToRight(strip: HTMLElement): boolean {
+  return strip.scrollWidth - strip.clientWidth - strip.scrollLeft > 2;
+}
+
 function DepthLadder({
   locale,
   level,
@@ -74,6 +82,18 @@ function DepthLadder({
   onChange: (level: DepthLevel) => void;
 }) {
   const index = DEPTH_LEVELS.indexOf(level);
+  const stripRef = useRef<HTMLDivElement>(null);
+  const [moreToRight, setMoreToRight] = useState(false);
+
+  useEffect(() => {
+    const strip = stripRef.current;
+    if (!strip) return;
+    const observer = new ResizeObserver(() => setMoreToRight(hasMoreToRight(strip)));
+    observer.observe(strip);
+    for (const pill of strip.children) observer.observe(pill);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <div className="depth-ladder">
       <label className="depth-slider">
@@ -91,7 +111,14 @@ function DepthLadder({
           }}
         />
       </label>
-      <div className="depth-switcher" role="tablist" aria-label={UI[locale].depth}>
+      <div
+        ref={stripRef}
+        className="depth-switcher"
+        role="tablist"
+        aria-label={UI[locale].depth}
+        data-more={moreToRight ? "end" : undefined}
+        onScroll={(event) => setMoreToRight(hasMoreToRight(event.currentTarget))}
+      >
         {DEPTH_LEVELS.map((item) => (
           <button
             key={item}
@@ -119,6 +146,15 @@ export function App() {
   const [highContrast, setHighContrast] = useState(() => readHighContrast());
   const [comfortOpen, setComfortOpen] = useState(false);
   const [offline, setOffline] = useState<string[]>(() => readOfflineSlugs());
+  const [passport, setPassport] = useState<Passport>(readPassport);
+
+  useEffect(() => {
+    writePassport(passport);
+  }, [passport]);
+
+  const recordTopicVisit = useCallback((slug: string, visitedLevel: DepthLevel) => {
+    setPassport((current) => recordVisit(current, slug, visitedLevel));
+  }, []);
 
   useEffect(() => {
     document.documentElement.lang = locale;
@@ -271,6 +307,7 @@ export function App() {
               locale={locale}
               level={level}
               saved={saved}
+              explored={passport.explored}
               onLevel={setLevel}
               onToggleSaved={toggleSaved}
             />
@@ -284,6 +321,7 @@ export function App() {
               level={level}
               saved={saved}
               words={words}
+              passport={passport}
               onLevel={setLevel}
             />
           }
@@ -302,6 +340,7 @@ export function App() {
               onToggleSaved={toggleSaved}
               onSaveWord={saveWord}
               onSaveOffline={saveOffline}
+              onVisit={recordTopicVisit}
             />
           }
         />
@@ -314,12 +353,14 @@ function DiscoverPage({
   locale,
   level,
   saved,
+  explored,
   onLevel,
   onToggleSaved,
 }: {
   locale: Locale;
   level: DepthLevel;
   saved: readonly string[];
+  explored: readonly string[];
   onLevel: (level: DepthLevel) => void;
   onToggleSaved: (slug: string) => void;
 }) {
@@ -431,7 +472,10 @@ function DiscoverPage({
               <article key={topic.slug} className="card">
                 <Link to={`/topics/${topic.slug}`}>
                   <Illustration svg={topic.illustrationSvg} title={topic.title} />
-                  <p className="eyebrow">{CATEGORY_LABELS[locale][topic.category]}</p>
+                  <div className="card-meta">
+                    <p className="eyebrow">{CATEGORY_LABELS[locale][topic.category]}</p>
+                    {explored.includes(topic.slug) ? <ExploredBadge locale={locale} /> : null}
+                  </div>
                   <h2>{topic.title}</h2>
                   <p>{topic.dek}</p>
                 </Link>
@@ -501,12 +545,14 @@ function SavedPage({
   level,
   saved,
   words,
+  passport,
   onLevel,
 }: {
   locale: Locale;
   level: DepthLevel;
   saved: readonly string[];
   words: readonly SavedWord[];
+  passport: Passport;
   onLevel: (level: DepthLevel) => void;
 }) {
   const [state, setState] = useState<LoadState<TopicSummary[]>>({ kind: "loading" });
@@ -515,30 +561,30 @@ function SavedPage({
     let cancelled = false;
     fetchTopics({ locale, level }).then((result) => {
       if (cancelled) return;
-      setState({
-        kind: "ready",
-        fallback: result.source === "fallback",
-        value: result.topics.filter((topic) => saved.includes(topic.slug)),
-      });
+      setState({ kind: "ready", fallback: result.source === "fallback", value: result.topics });
     });
     return () => {
       cancelled = true;
     };
-  }, [locale, level, saved]);
+  }, [locale, level]);
+
+  const savedTopics =
+    state.kind === "ready" ? state.value.filter((topic) => saved.includes(topic.slug)) : [];
 
   return (
     <main className="page">
       <DepthLadder locale={locale} level={level} onChange={onLevel} />
       <h1>{UI[locale].saved}</h1>
-      {state.kind === "ready" && state.value.length === 0 ? (
+      {state.kind === "ready" && savedTopics.length === 0 ? (
         <p className="status">{UI[locale].emptySaved}</p>
       ) : null}
       {state.kind === "ready" ? (
         <section className="grid">
-          {state.value.map((topic) => (
+          {savedTopics.map((topic) => (
             <article key={topic.slug} className="card">
               <Link to={`/topics/${topic.slug}`}>
                 <Illustration svg={topic.illustrationSvg} title={topic.title} />
+                {passport.explored.includes(topic.slug) ? <ExploredBadge locale={locale} /> : null}
                 <h2>{topic.title}</h2>
                 <p>{topic.dek}</p>
               </Link>
@@ -557,6 +603,14 @@ function SavedPage({
           ))}
         </ul>
       </section>
+      {state.kind === "ready" ? (
+        <CuriosityPassport
+          locale={locale}
+          passport={passport}
+          topics={state.value}
+          wordsSaved={words.length}
+        />
+      ) : null}
     </main>
   );
 }
@@ -572,6 +626,7 @@ function ReaderPage({
   onToggleSaved,
   onSaveWord,
   onSaveOffline,
+  onVisit,
 }: {
   locale: Locale;
   readingMode: ReadingMode;
@@ -583,6 +638,7 @@ function ReaderPage({
   onToggleSaved: (slug: string) => void;
   onSaveWord: (word: SavedWord) => void;
   onSaveOffline: (slug: string) => void;
+  onVisit: (slug: string, level: DepthLevel) => void;
 }) {
   const { slug = "" } = useParams();
   const navigate = useNavigate();
@@ -631,7 +687,11 @@ function ReaderPage({
   }, [slug, locale, requestKey]);
 
   const variant = view.kind === "ready" ? view.value.content[locale][level] : null;
-  const paragraphs = useMemo(() => (variant ? variant.body.split("\n\n") : []), [variant]);
+  const visitedSlug = view.kind === "ready" ? view.value.slug : null;
+
+  useEffect(() => {
+    if (visitedSlug) onVisit(visitedSlug, level);
+  }, [visitedSlug, level, onVisit]);
 
   if (view.kind === "loading") {
     return (
@@ -678,29 +738,17 @@ function ReaderPage({
       {view.fallback ? <p className="banner">{UI[locale].fallback}</p> : null}
       <Illustration svg={topic.illustrationSvg} title={variant.title} />
       <p className="eyebrow">{CATEGORY_LABELS[locale][topic.category]}</p>
-      {coRead ? (
-        <CoReadPanel
-          topic={topic}
-          uiLocale={locale}
-          childLocale={childLocale}
-          adultLocale={adultLocale}
-          onChildLocale={setChildLocale}
-          onAdultLocale={setAdultLocale}
-        />
-      ) : readingMode === "parallel" ? (
-        <ParallelBody topic={topic} level={level} />
-      ) : (
-        <>
-          <h1>{variant.title}</h1>
-          <p className="preview">
-            <strong>{UI[locale].preview}:</strong> {variant.previewQuestion}
-          </p>
-          <p className="dek">{variant.dek}</p>
-          {paragraphs.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
-          ))}
-        </>
-      )}
+      <NarratedBody
+        key={`${topic.slug}:${locale}:${level}:${readingMode}:${coRead ? childLocale : "solo"}`}
+        topic={topic}
+        locale={locale}
+        level={level}
+        view={coRead ? "coread" : readingMode === "parallel" ? "parallel" : "single"}
+        childLocale={childLocale}
+        adultLocale={adultLocale}
+        onChildLocale={setChildLocale}
+        onAdultLocale={setAdultLocale}
+      />
 
       {topic.widgetId ? <TopicWidget widgetId={topic.widgetId} locale={locale} /> : null}
 
@@ -868,12 +916,115 @@ function ReaderPage({
   );
 }
 
-function ParallelBody({ topic, level }: { topic: Topic; level: DepthLevel }) {
+type BodyView = "single" | "parallel" | "coread";
+
+function speakingAttr(index: number, spoken: number | null): "true" | undefined {
+  return index === spoken ? "true" : undefined;
+}
+
+// Keyed by ReaderPage on slug, locale, level, and view, so any of those
+// changing unmounts this body and its cleanup cancels speech.
+function NarratedBody({
+  topic,
+  locale,
+  level,
+  view,
+  childLocale,
+  adultLocale,
+  onChildLocale,
+  onAdultLocale,
+}: {
+  topic: Topic;
+  locale: Locale;
+  level: DepthLevel;
+  view: BodyView;
+  childLocale: Locale;
+  adultLocale: Locale;
+  onChildLocale: (locale: Locale) => void;
+  onAdultLocale: (locale: Locale) => void;
+}) {
+  const scriptLocale = view === "coread" ? childLocale : locale;
+  const body = topic.content[scriptLocale][view === "coread" ? "kids" : level].body;
+  const script = useMemo<NarrationScript>(
+    () => ({ locale: scriptLocale, paragraphs: body.split("\n\n") }),
+    [scriptLocale, body],
+  );
+  const narration = useNarration(script);
+  const spoken = spokenIndex(narration.state);
+  const playingIndex = narration.state.status === "playing" ? narration.state.index : null;
+
+  useEffect(() => {
+    if (playingIndex === null) return;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    document
+      .querySelector("[data-speaking='true']")
+      ?.scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
+  }, [playingIndex]);
+
+  const listenBar = <ListenBar locale={locale} narration={narration} />;
+
+  if (view === "coread") {
+    return (
+      <>
+        {listenBar}
+        <CoReadPanel
+          topic={topic}
+          uiLocale={locale}
+          childLocale={childLocale}
+          adultLocale={adultLocale}
+          onChildLocale={onChildLocale}
+          onAdultLocale={onAdultLocale}
+          spoken={spoken}
+        />
+      </>
+    );
+  }
+  if (view === "parallel") {
+    return (
+      <ParallelBody
+        topic={topic}
+        level={level}
+        listenBar={listenBar}
+        spoken={{ locale, index: spoken }}
+      />
+    );
+  }
+  const variant = topic.content[locale][level];
+  return (
+    <>
+      <h1>{variant.title}</h1>
+      <p className="preview">
+        <strong>{UI[locale].preview}:</strong> {variant.previewQuestion}
+      </p>
+      <p className="dek">{variant.dek}</p>
+      {listenBar}
+      {script.paragraphs.map((paragraph, index) => (
+        <p key={index} data-speaking={speakingAttr(index, spoken)}>
+          {paragraph}
+        </p>
+      ))}
+    </>
+  );
+}
+
+function ParallelBody({
+  topic,
+  level,
+  listenBar,
+  spoken,
+}: {
+  topic: Topic;
+  level: DepthLevel;
+  listenBar: ReactNode;
+  spoken: { locale: Locale; index: number | null };
+}) {
   const en = topic.content.en[level];
   const vi = topic.content.vi[level];
   const enParas = en.body.split("\n\n");
   const viParas = vi.body.split("\n\n");
   const count = Math.max(enParas.length, viParas.length);
+  const enSpoken = spoken.locale === "en" ? spoken.index : null;
+  const viSpoken = spoken.locale === "vi" ? spoken.index : null;
   return (
     <div className="parallel" data-reading-mode="parallel">
       <div>
@@ -886,10 +1037,11 @@ function ParallelBody({ topic, level }: { topic: Topic; level: DepthLevel }) {
         <p className="preview">{vi.previewQuestion}</p>
         <p className="dek">{vi.dek}</p>
       </div>
+      <div className="parallel-listen">{listenBar}</div>
       {Array.from({ length: count }, (_, index) => (
         <div key={index} className="parallel-row">
-          <p>{enParas[index] ?? ""}</p>
-          <p>{viParas[index] ?? ""}</p>
+          <p data-speaking={speakingAttr(index, enSpoken)}>{enParas[index] ?? ""}</p>
+          <p data-speaking={speakingAttr(index, viSpoken)}>{viParas[index] ?? ""}</p>
         </div>
       ))}
     </div>
@@ -903,6 +1055,7 @@ function CoReadPanel({
   adultLocale,
   onChildLocale,
   onAdultLocale,
+  spoken,
 }: {
   topic: Topic;
   uiLocale: Locale;
@@ -910,6 +1063,7 @@ function CoReadPanel({
   adultLocale: Locale;
   onChildLocale: (locale: Locale) => void;
   onAdultLocale: (locale: Locale) => void;
+  spoken: number | null;
 }) {
   const kids = topic.content[childLocale].kids;
   const adult = topic.content[adultLocale].adult;
@@ -926,8 +1080,10 @@ function CoReadPanel({
           </button>
         </div>
         <h1>{kids.title}</h1>
-        {kids.body.split("\n\n").map((paragraph) => (
-          <p key={paragraph}>{paragraph}</p>
+        {kids.body.split("\n\n").map((paragraph, index) => (
+          <p key={index} data-speaking={speakingAttr(index, spoken)}>
+            {paragraph}
+          </p>
         ))}
       </div>
       <div className="coread-col">

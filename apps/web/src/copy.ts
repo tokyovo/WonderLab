@@ -1,4 +1,5 @@
 import type { Locale } from "@wonderlab/shared";
+import type { MilestoneId } from "./passport.ts";
 
 export const UI = {
   en: {
@@ -59,6 +60,27 @@ export const UI = {
     download: "Download card",
     materials: "You need",
     steps: "Steps",
+    explored: "Explored",
+    notExplored: "Not explored yet",
+    passport: "Curiosity Passport",
+    passportIntro: "Every wonder you open adds a mark to your passport.",
+    statExplored: "Wonders explored",
+    statClimbed: "Levels climbed",
+    statWords: "Words saved",
+    stamps: "Stamps",
+    stampEarned: "Stamped",
+    stampWaiting: "Ready when you are",
+    curiosityMap: "Curiosity Map",
+    listen: "Listen",
+    listenPlay: "Play",
+    listenPause: "Pause",
+    listenStop: "Stop",
+    listenSpeed: "Speed",
+    listenHint: "Hear this wonder read aloud.",
+    listenReading: "Reading paragraph",
+    listenPaused: "Paused at paragraph",
+    listenUnsupported:
+      "Read-aloud isn't available in this browser. Try a recent Chrome, Edge, or Safari.",
   },
   vi: {
     brand: "WonderLab",
@@ -118,5 +140,52 @@ export const UI = {
     download: "Tải thẻ",
     materials: "Cần có",
     steps: "Các bước",
+    explored: "Đã khám phá",
+    notExplored: "Chưa khám phá",
+    passport: "Hộ chiếu Khám phá",
+    passportIntro: "Mỗi điều kỳ diệu bạn mở sẽ thêm một dấu vào hộ chiếu.",
+    statExplored: "Điều kỳ diệu đã khám phá",
+    statClimbed: "Mức đã leo",
+    statWords: "Từ đã lưu",
+    stamps: "Con dấu",
+    stampEarned: "Đã đóng dấu",
+    stampWaiting: "Sẵn sàng chờ bạn",
+    curiosityMap: "Bản đồ Tò mò",
+    listen: "Nghe đọc",
+    listenPlay: "Phát",
+    listenPause: "Tạm dừng",
+    listenStop: "Dừng",
+    listenSpeed: "Tốc độ",
+    listenHint: "Nghe đọc to điều kỳ diệu này.",
+    listenReading: "Đang đọc đoạn",
+    listenPaused: "Tạm dừng ở đoạn",
+    listenUnsupported:
+      "Trình duyệt này chưa hỗ trợ đọc to. Hãy thử Chrome, Edge hoặc Safari bản mới.",
   },
 } as const satisfies Record<Locale, Record<string, string>>;
+
+// Keyed by interface locale, then by the locale that has no voice.
+export const NO_VOICE: Record<Locale, Record<Locale, string>> = {
+  en: {
+    en: "This device has no English voice for read-aloud yet. You can add one in your system's text-to-speech settings, then reload this page.",
+    vi: "This device has no Vietnamese voice for read-aloud yet. You can add one in your system's text-to-speech settings, then reload this page.",
+  },
+  vi: {
+    en: "Thiết bị này chưa có giọng đọc tiếng Anh. Bạn có thể cài thêm trong phần cài đặt chuyển văn bản thành giọng nói, rồi tải lại trang.",
+    vi: "Thiết bị này chưa có giọng đọc tiếng Việt. Bạn có thể cài thêm trong phần cài đặt chuyển văn bản thành giọng nói, rồi tải lại trang.",
+  },
+};
+
+export const MILESTONE_COPY: Record<
+  Locale,
+  Record<MilestoneId, { readonly name: string; readonly hint: string }>
+> = {
+  en: {
+    summit: { name: "Summit climber", hint: "Climb all four depths of one wonder." },
+    "first-word": { name: "First science word", hint: "Save a science word from any wonder." },
+  },
+  vi: {
+    summit: { name: "Nhà leo đỉnh", hint: "Leo đủ bốn độ sâu của một điều kỳ diệu." },
+    "first-word": { name: "Từ khoa học đầu tiên", hint: "Lưu một từ khoa học từ bất kỳ bài nào." },
+  },
+};

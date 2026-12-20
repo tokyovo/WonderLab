@@ -163,11 +163,11 @@ async function main() {
     await shot(desktop, "topic_pho_hero.png");
     await assertHeroFillsFrame(desktop);
 
-    await desktop.goto("http://127.0.0.1:5173/topics/how-airplanes-fly", {
+    await desktop.goto("http://127.0.0.1:5173/topics/how-airplanes-stay-up", {
       waitUntil: "networkidle",
     });
     await desktop.getByRole("tab", { name: "Everyday Adult" }).click();
-    await desktop.getByRole("heading", { name: "How do airplanes stay in the air?" }).waitFor();
+    await desktop.getByRole("heading", { name: "Why airplanes stay in the air" }).waitFor();
 
     await desktop.getByRole("button", { name: "EN + VI" }).click();
     await desktop.locator("[data-reading-mode='parallel']").waitFor();
