@@ -1,5 +1,7 @@
 import {
-  getTopicBySlug,
+  CATEGORY_LABELS,
+  TOPICS,
+  getRelatedTopics,
   isTopicSlug,
   nextDepthLevel,
   type DepthLevel,
@@ -12,7 +14,7 @@ import {
 import { router, useLocalSearchParams } from "expo-router";
 import { Stack } from "expo-router/stack";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Share, View } from "react-native";
+import { Pressable, Share, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { ListenBar, useNarration } from "../../listen-bar.tsx";
 import { speakingIndex } from "../../narration.ts";
@@ -20,7 +22,7 @@ import { topicDeepLink } from "../../config.ts";
 import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.tsx";
 import { UI } from "../../copy.ts";
 import { isWordSaved } from "../../state.ts";
-import { RADIUS, SPACE } from "../../theme.ts";
+import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Button, Card, Heading, Illustration, OfflineBanner, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
 
@@ -158,7 +160,7 @@ function Reader({ topic }: { topic: Topic }) {
         />
       ) : null}
 
-      <Related topic={topic} />
+      <Related topic={topic} onOpen={narration.stop} />
     </View>
   );
 }
@@ -437,25 +439,59 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
   );
 }
 
-function Related({ topic }: { topic: Topic }) {
-  const { state, locale } = useApp();
-  const related = topic.relatedSlugs.flatMap((slug) => {
-    const found = getTopicBySlug(slug);
-    return found ? [found] : [];
-  });
+// "Keep Exploring": three next reads, unexplored same-category first (see
+// getRelatedTopics). Narration is stopped before the push so speech never
+// carries over to the next topic, even if focus events arrive late.
+function Related({ topic, onOpen }: { topic: Topic; onOpen: () => void }) {
+  const { state, locale, theme } = useApp();
+  const t = UI[locale];
+  const explored = state.passport.explored;
+  const related = getRelatedTopics(topic.slug, TOPICS, explored);
   if (related.length === 0) return null;
   return (
-    <View testID="reader-related" style={{ gap: SPACE.sm }}>
-      <Heading size={18}>{UI[locale].nextWonder}</Heading>
-      {related.map((item) => (
-        <Button
-          key={item.slug}
-          testID={`related-${item.slug}`}
-          role="link"
-          label={item.content[locale][state.prefs.level].title}
-          onPress={() => router.push({ pathname: "/topic/[slug]", params: { slug: item.slug } })}
-        />
-      ))}
+    <View testID="related-wonders-section" style={{ gap: SPACE.sm }}>
+      <Heading size={20}>{t.keepExploring}</Heading>
+      {related.map((item) => {
+        const copy = item.content[locale][state.prefs.level];
+        const seen = explored.includes(item.slug);
+        const category = CATEGORY_LABELS[locale][item.category];
+        return (
+          <Pressable
+            key={item.slug}
+            testID={`related-wonder-card-${item.slug}`}
+            accessibilityRole="link"
+            accessibilityLabel={[copy.title, category, ...(seen ? [t.explored] : [])].join(", ")}
+            onPress={() => {
+              onOpen();
+              router.push({ pathname: "/topic/[slug]", params: { slug: item.slug } });
+            }}
+            style={({ pressed }) => ({ opacity: pressed ? 0.85 : 1, minHeight: MIN_TOUCH })}
+          >
+            <Card
+              style={{
+                flexDirection: "row",
+                flexWrap: "wrap",
+                alignItems: "center",
+                gap: SPACE.md,
+                minHeight: MIN_TOUCH,
+              }}
+            >
+              <View style={{ width: theme.size(104), maxWidth: "100%" }}>
+                <Illustration svg={item.illustrationSvg} />
+              </View>
+              <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: theme.size(160), gap: SPACE.xs }}>
+                <Txt size={13} tone="muted" bold>
+                  {category}
+                  {seen ? `  ·  ✓ ${t.explored}` : ""}
+                </Txt>
+                <Txt size={18} bold>
+                  {copy.title}
+                </Txt>
+              </View>
+            </Card>
+          </Pressable>
+        );
+      })}
     </View>
   );
 }

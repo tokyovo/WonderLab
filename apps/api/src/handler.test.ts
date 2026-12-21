@@ -13,7 +13,7 @@ describe("API", () => {
   it("reports health with the catalog size", async () => {
     const response = await get("/api/health");
     expect(response.status).toBe(200);
-    await expect(response.json()).resolves.toEqual({ ok: true, topics: 30 });
+    await expect(response.json()).resolves.toEqual({ ok: true, topics: 40 });
   });
 
   it("lists bilingual categories", async () => {
@@ -59,13 +59,15 @@ describe("API", () => {
     expect(body.content.vi.kids.title).toBeTruthy();
   });
 
-  it("returns all 30 topics including the new slugs", async () => {
+  it("returns all 40 topics including the new slugs", async () => {
     const response = await get("/api/topics?locale=en&level=adult");
     const body = (await response.json()) as { topics: Array<{ slug: string }> };
-    expect(body.topics).toHaveLength(30);
+    expect(body.topics).toHaveLength(40);
     expect(body.topics.some((topic) => topic.slug === "pho-broth-chemistry")).toBe(true);
     expect(body.topics.some((topic) => topic.slug === "why-the-sky-is-blue")).toBe(true);
     expect(body.topics.some((topic) => topic.slug === "why-do-cats-purr")).toBe(true);
+    expect(body.topics.some((topic) => topic.slug === "vietnamese-water-puppetry")).toBe(true);
+    expect(body.topics.some((topic) => topic.slug === "mu-cang-chai-rice-terraces")).toBe(true);
     expect(body.topics.some((topic) => topic.slug === "how-airplanes-fly")).toBe(false);
     expect(body.topics.some((topic) => topic.slug === "why-is-the-sky-blue")).toBe(false);
   });
