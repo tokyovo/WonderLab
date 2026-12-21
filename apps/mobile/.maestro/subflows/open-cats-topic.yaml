@@ -15,12 +15,20 @@ appId: com.tokyovo.wonderlab
     timeout: 20000
 - scrollUntilVisible:
     element:
-      id: "search-input"
+      id: "discover-search-input"
     direction: DOWN
     timeout: 30000
     centerElement: true
+# A category pill left on from an earlier step would hide the cat topic.
+- runFlow:
+    when:
+      visible:
+        id: "category-pill-all"
+    commands:
+      - tapOn:
+          id: "category-pill-all"
 - tapOn:
-    id: "search-input"
+    id: "discover-search-input"
 - eraseText
 - inputText: "cats"
 - hideKeyboard

@@ -1,0 +1,160 @@
+import { TOPICS, summarizeTopic, type Locale, type TopicSummary } from "@wonderlab/shared";
+import { describe, expect, it } from "vitest";
+import {
+  applyDiscoverFilters,
+  countResults,
+  countTopicsByCategory,
+  hasActiveFilters,
+  normalizeForSearch,
+  pickSurpriseTopic,
+  type DiscoverFilters,
+} from "./discover-filters.ts";
+
+function summaries(locale: Locale): TopicSummary[] {
+  return TOPICS.map((topic) => summarizeTopic(topic, locale, "kids"));
+}
+
+const EN = summaries("en");
+const VI = summaries("vi");
+
+function slugs(list: readonly TopicSummary[]): string[] {
+  return list.map((topic) => topic.slug);
+}
+
+function search(query: string, overrides: Partial<DiscoverFilters> = {}, list = EN): string[] {
+  return slugs(applyDiscoverFilters(list, { query, category: "all", locale: "en", ...overrides }));
+}
+
+describe("normalizeForSearch", () => {
+  it("lowercases, strips Vietnamese diacritics, and folds đ to d", () => {
+    expect(normalizeForSearch("Sơn Đoòng")).toBe("son doong");
+    expect(normalizeForSearch("Hạ Long")).toBe("ha long");
+    expect(normalizeForSearch("Trống đồng Đông Sơn")).toBe("trong dong dong son");
+    expect(normalizeForSearch("Tại sao mèo gừ gừ?")).toBe("tai sao meo gu gu?");
+  });
+
+  it("trims and collapses whitespace", () => {
+    expect(normalizeForSearch("  cats \n\t purr  ")).toBe("cats purr");
+    expect(normalizeForSearch("   ")).toBe("");
+  });
+});
+
+describe("applyDiscoverFilters search", () => {
+  it("matches Vietnamese titles without diacritics from either UI language", () => {
+    expect(search("ha long")[0]).toBe("ha-long-bay-karst-towers");
+    expect(search("ha long", { locale: "vi" }, VI)[0]).toBe("ha-long-bay-karst-towers");
+    expect(search("son doong")[0]).toBe("son-doong-cave-jungle");
+    expect(search("son doong", { locale: "vi" }, VI)[0]).toBe("son-doong-cave-jungle");
+  });
+
+  it("still matches when the query is typed with diacritics", () => {
+    expect(search("Hạ Long")[0]).toBe("ha-long-bay-karst-towers");
+    expect(search("SƠN ĐOÒNG")[0]).toBe("son-doong-cave-jungle");
+  });
+
+  it("treats đ and d as the same letter in both directions", () => {
+    expect(search("trong dong")).toContain("dong-son-bronze-drums");
+    expect(search("trống đồng")).toContain("dong-son-bronze-drums");
+    expect(search("Đong Son")).toContain("dong-son-bronze-drums");
+  });
+
+  it("finds topics by the other locale's title", () => {
+    expect(search("meo gu gu")).toContain("why-do-cats-purr");
+    expect(search("cats", { locale: "vi" }, VI)).toContain("why-do-cats-purr");
+  });
+
+  it("is case-insensitive and ignores extra whitespace", () => {
+    expect(search("  CATS   ")).toContain("why-do-cats-purr");
+  });
+
+  it("requires every token, in any order", () => {
+    expect(search("cats purr")).toEqual(["why-do-cats-purr"]);
+    expect(search("purr cats")).toEqual(["why-do-cats-purr"]);
+    expect(search("cats zzqx")).toEqual([]);
+  });
+
+  it("matches word starts, so half-typed words work but word middles do not", () => {
+    expect(search("son doo")[0]).toBe("son-doong-cave-jungle");
+    expect(search("urr")).toEqual([]);
+  });
+
+  it("ranks title matches ahead of body matches", () => {
+    const results = search("moon");
+    const titled = results.slice(0, 2);
+    expect(titled).toEqual(expect.arrayContaining(["the-moon-keeps-one-face", "mid-autumn-moon-tides"]));
+  });
+
+  it("finds topics through body text and vocabulary", () => {
+    expect(search("larynx")).toContain("why-do-cats-purr");
+  });
+
+  it("returns every topic for an empty or blank query", () => {
+    expect(search("")).toHaveLength(TOPICS.length);
+    expect(search("   ")).toEqual(slugs(EN));
+  });
+
+  it("matches a summary the bundled catalog does not know by its own text", () => {
+    const stranger: TopicSummary = { ...EN[0]!, slug: EN[0]!.slug, title: "Mực ống phát sáng", dek: "" };
+    const list = [{ ...stranger, slug: "glowing-squid" as TopicSummary["slug"] }];
+    expect(search("muc ong", {}, list)).toEqual(["glowing-squid"]);
+  });
+});
+
+describe("category filters", () => {
+  it("keeps only the chosen category", () => {
+    const nature = search("", { category: "nature" });
+    expect(nature).toHaveLength(8);
+    expect(nature).toContain("son-doong-cave-jungle");
+  });
+
+  it("combines a query with a category", () => {
+    expect(search("ha long", { category: "nature" })[0]).toBe("ha-long-bay-karst-towers");
+    expect(search("ha long", { category: "space" })).not.toContain("ha-long-bay-karst-towers");
+    expect(search("cats", { category: "history" })).toEqual([]);
+  });
+
+  it("counts topics per category and in total", () => {
+    expect(countTopicsByCategory(EN)).toEqual({
+      all: 30,
+      science: 5,
+      space: 5,
+      nature: 8,
+      strange: 4,
+      history: 4,
+      human_body: 4,
+    });
+    expect(countResults(EN, { query: "", category: "strange", locale: "en" })).toBe(4);
+    expect(countResults(EN, { query: "cats purr", category: "all", locale: "en" })).toBe(1);
+  });
+
+  it("knows when any filter is active", () => {
+    expect(hasActiveFilters({ query: "", category: "all" })).toBe(false);
+    expect(hasActiveFilters({ query: "  ", category: "all" })).toBe(false);
+    expect(hasActiveFilters({ query: "moon", category: "all" })).toBe(true);
+    expect(hasActiveFilters({ query: "", category: "space" })).toBe(true);
+  });
+});
+
+describe("pickSurpriseTopic", () => {
+  const list = [{ slug: "a" }, { slug: "b" }, { slug: "c" }];
+
+  it("prefers topics the reader has not explored", () => {
+    expect(pickSurpriseTopic(list, ["a", "c"], () => 0)).toEqual({ slug: "b" });
+    expect(pickSurpriseTopic(list, ["a", "c"], () => 0.99)).toEqual({ slug: "b" });
+    expect(pickSurpriseTopic(list, ["a"], () => 0)).toEqual({ slug: "b" });
+    expect(pickSurpriseTopic(list, ["a"], () => 0.75)).toEqual({ slug: "c" });
+  });
+
+  it("falls back to any topic once everything is explored", () => {
+    expect(pickSurpriseTopic(list, ["a", "b", "c"], () => 0.5)).toEqual({ slug: "b" });
+  });
+
+  it("stays in range for edge random values", () => {
+    expect(pickSurpriseTopic(list, [], () => 0.999999)).toEqual({ slug: "c" });
+    expect(pickSurpriseTopic(list, [], () => 1)).toEqual({ slug: "c" });
+  });
+
+  it("returns null for an empty list", () => {
+    expect(pickSurpriseTopic([], ["a"], () => 0.5)).toBeNull();
+  });
+});
