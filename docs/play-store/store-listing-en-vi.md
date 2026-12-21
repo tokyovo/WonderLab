@@ -65,7 +65,7 @@ Khoa học và điều kỳ thú song ngữ Anh – Việt, từ Thiếu nhi đ�
 ```text
 Why do cats purr? Why is the ocean blue? What makes the ground shake in an earthquake?
 
-WonderLab answers big questions about science, space, nature, the human body, history, and strange phenomena. Every topic is written in English and Vietnamese, and at four depth levels, so the whole family can read about the same idea together.
+WonderLab answers 30 big questions about science, space, nature, the human body, history, and strange phenomena. Every topic is written in English and Vietnamese, and at four depth levels, so the whole family can read about the same idea together.
 
 FOUR DEPTH LEVELS
 • Kids 6–9: short, warm explanations with simple words and a try-at-home activity
@@ -81,6 +81,8 @@ Read English and Vietnamese together, or pick one. It works well for bilingual f
 MADE FOR CURIOUS MINDS
 • A daily topic, with a "guess first" question before you read
 • Illustrations for every topic
+• Search in English or Vietnamese, with or without accents: "ha long" finds "Hạ Long"
+• Filter by subject with one tap, or let Surprise me pick a wonder you haven't read yet
 • Save topics and science words to come back to
 • A short quiz at every level
 • Curiosity Passport: earn a stamp for each subject you explore, and climb all four levels of a topic
@@ -99,7 +101,7 @@ WonderLab is published by Tokyovo. Questions or ideas for new topics? Email mr.n
 ```text
 Vì sao mèo kêu rừ rừ? Vì sao biển có màu xanh? Điều gì khiến mặt đất rung chuyển khi động đất?
 
-WonderLab trả lời những câu hỏi lớn về khoa học, vũ trụ, thiên nhiên, cơ thể người, lịch sử và những hiện tượng kỳ lạ. Mỗi chủ đề được viết bằng tiếng Anh và tiếng Việt, ở bốn mức độ sâu, để cả gia đình cùng đọc về một điều thú vị.
+WonderLab trả lời 30 câu hỏi lớn về khoa học, vũ trụ, thiên nhiên, cơ thể người, lịch sử và những hiện tượng kỳ lạ. Mỗi chủ đề được viết bằng tiếng Anh và tiếng Việt, ở bốn mức độ sâu, để cả gia đình cùng đọc về một điều thú vị.
 
 BỐN MỨC ĐỘ SÂU
 • Thiếu nhi 6–9: giải thích ngắn gọn, ấm áp, dùng từ đơn giản, kèm một hoạt động thử ở nhà
@@ -115,6 +117,8 @@ HAI NGÔN NGỮ, ĐẶT CẠNH NHAU
 DÀNH CHO NHỮNG TÂM HỒN TÒ MÒ
 • Chủ đề mỗi ngày, kèm câu hỏi "đoán trước" trước khi đọc
 • Hình minh họa cho mọi chủ đề
+• Tìm kiếm bằng tiếng Việt hoặc tiếng Anh, có dấu hay không dấu đều được: "ha long" vẫn ra "Hạ Long"
+• Lọc theo lĩnh vực chỉ với một chạm, hoặc để nút Bất ngờ cho tôi chọn giúp một chủ đề bạn chưa đọc
 • Lưu chủ đề và từ khoa học để xem lại
 • Câu đố ngắn ở mọi mức độ
 • Hộ chiếu Khám phá: nhận con dấu cho mỗi lĩnh vực bạn khám phá, và leo đủ bốn mức của một chủ đề
@@ -131,8 +135,8 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| full-en | 1673 | 4000 |
-| full-vi | 1750 | 4000 |
+| full-en | 1850 | 4000 |
+| full-vi | 1948 | 4000 |
 
 ## Graphics
 
@@ -230,27 +234,29 @@ section with the choice.
 <!-- field: notes-en max=500 -->
 ```text
 First closed test of WonderLab!
-• 30 topics in English and Vietnamese, each at four depth levels: Kids, Explorer, Everyday Adult and Deep Dive
-• Read-aloud in both languages with adjustable speed
-• Curiosity Passport and Curiosity Map to track what you have explored
-• Save topics and science words; opened topics work offline
+• 30 bilingual topics, each at four depths: Kids, Explorer, Everyday Adult and Deep Dive
+• Search in English or Vietnamese, with or without accents: "ha long" finds "Hạ Long"
+• Category filter pills, plus Surprise me for a wonder you haven't read yet
+• Read-aloud in English and Vietnamese, at the speed you choose
+• Curiosity Passport and Curiosity Map show what you've explored
 Please report bugs, confusing wording or translation issues to mr.nhatvo@gmail.com.
 ```
 
 <!-- field: notes-vi max=500 -->
 ```text
 Bản thử nghiệm kín đầu tiên của WonderLab!
-• 30 chủ đề bằng tiếng Anh và tiếng Việt, mỗi chủ đề có bốn mức: Thiếu nhi, Khám phá, Người lớn và Đào sâu
-• Nghe đọc bằng cả hai ngôn ngữ, chỉnh được tốc độ
-• Hộ chiếu Khám phá và Bản đồ Tò mò để theo dõi những gì bạn đã khám phá
-• Lưu chủ đề và từ khoa học; chủ đề đã mở đọc được khi không có mạng
+• 30 chủ đề song ngữ, mỗi chủ đề có bốn mức: Thiếu nhi, Khám phá, Người lớn và Đào sâu
+• Tìm kiếm bằng tiếng Việt hoặc tiếng Anh, có dấu hay không dấu đều được: "ha long" vẫn ra "Hạ Long"
+• Lọc theo lĩnh vực, và nút Bất ngờ cho tôi mở chủ đề bạn chưa đọc
+• Nghe đọc bằng tiếng Anh và tiếng Việt, theo tốc độ bạn chọn
+• Hộ chiếu Khám phá và Bản đồ Tò mò ghi lại những gì bạn đã khám phá
 Hãy báo lỗi, câu chữ khó hiểu hoặc lỗi dịch tới mr.nhatvo@gmail.com.
 ```
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| notes-en | 410 | 500 |
-| notes-vi | 411 | 500 |
+| notes-en | 495 | 500 |
+| notes-vi | 497 | 500 |
 
 In the Play Console release notes box, wrap each block in language
 tags, then paste:

@@ -28,6 +28,13 @@ tags:
 - assertVisible:
     id: "depth-kids"
     selected: true
+# The depth switch reloads Today's Wonder, which changes the height of
+# everything above the search box. Wait for the card, as flow 01 does after
+# every switch, before the subflow locates the search box.
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 30000
 - runFlow: subflows/open-cats-topic.yaml
 - scrollUntilVisible:
     element:
