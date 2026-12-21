@@ -65,7 +65,7 @@ Khoa học và điều kỳ thú song ngữ Anh – Việt, từ Thiếu nhi đ�
 ```text
 Why do cats purr? Why is the ocean blue? What makes the ground shake in an earthquake?
 
-WonderLab answers 30 big questions about science, space, nature, the human body, history, and strange phenomena. Every topic is written in English and Vietnamese, and at four depth levels, so the whole family can read about the same idea together.
+WonderLab answers 40 big questions about science, space, nature, the human body, history, and strange phenomena. Every topic is written in English and Vietnamese, and at four depth levels, so the whole family can read about the same idea together.
 
 FOUR DEPTH LEVELS
 • Kids 6–9: short, warm explanations with simple words and a try-at-home activity
@@ -87,6 +87,7 @@ MADE FOR CURIOUS MINDS
 • A short quiz at every level
 • Curiosity Passport: earn a stamp for each subject you explore, and climb all four levels of a topic
 • Curiosity Map: see which categories you have explored
+• Keep Exploring: three next wonders at the end of every topic, starting with ones you haven't read
 • Read-aloud in English and Vietnamese with your device's voice, at the speed you choose
 • Larger text and a high-contrast mode for comfortable reading
 • Topics you have opened stay readable offline
@@ -101,7 +102,7 @@ WonderLab is published by Tokyovo. Questions or ideas for new topics? Email mr.n
 ```text
 Vì sao mèo kêu rừ rừ? Vì sao biển có màu xanh? Điều gì khiến mặt đất rung chuyển khi động đất?
 
-WonderLab trả lời 30 câu hỏi lớn về khoa học, vũ trụ, thiên nhiên, cơ thể người, lịch sử và những hiện tượng kỳ lạ. Mỗi chủ đề được viết bằng tiếng Anh và tiếng Việt, ở bốn mức độ sâu, để cả gia đình cùng đọc về một điều thú vị.
+WonderLab trả lời 40 câu hỏi lớn về khoa học, vũ trụ, thiên nhiên, cơ thể người, lịch sử và những hiện tượng kỳ lạ. Mỗi chủ đề được viết bằng tiếng Anh và tiếng Việt, ở bốn mức độ sâu, để cả gia đình cùng đọc về một điều thú vị.
 
 BỐN MỨC ĐỘ SÂU
 • Thiếu nhi 6–9: giải thích ngắn gọn, ấm áp, dùng từ đơn giản, kèm một hoạt động thử ở nhà
@@ -123,6 +124,7 @@ DÀNH CHO NHỮNG TÂM HỒN TÒ MÒ
 • Câu đố ngắn ở mọi mức độ
 • Hộ chiếu Khám phá: nhận con dấu cho mỗi lĩnh vực bạn khám phá, và leo đủ bốn mức của một chủ đề
 • Bản đồ Tò mò: xem bạn đã khám phá những lĩnh vực nào
+• Khám phá tiếp: ba điều kỳ diệu tiếp theo ở cuối mỗi chủ đề, ưu tiên những gì bạn chưa đọc
 • Nghe đọc bằng tiếng Anh và tiếng Việt với giọng đọc của thiết bị, theo tốc độ bạn chọn
 • Chữ lớn hơn và chế độ tương phản cao để đọc thoải mái
 • Các chủ đề đã mở vẫn đọc được khi không có mạng
@@ -135,8 +137,8 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| full-en | 1850 | 4000 |
-| full-vi | 1948 | 4000 |
+| full-en | 1950 | 4000 |
+| full-vi | 2040 | 4000 |
 
 ## Graphics
 
@@ -144,7 +146,7 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 | --- | --- | --- |
 | App icon, 512×512 PNG | `docs/play-store/app-icon-512.png`, downscaled from `apps/mobile/assets/icon.png` (1024×1024) | Ready |
 | Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py` |
-| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready; rebuild with `make-screenshots.py` |
+| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready; rebuild with `make-screenshots.py`. `05` still shows the 30-topic map counts: recapture from the Android E2E artifacts of the 40-topic build and rebuild before the next listing update |
 
 ## Data safety answers
 
@@ -234,7 +236,7 @@ section with the choice.
 <!-- field: notes-en max=500 -->
 ```text
 First closed test of WonderLab!
-• 30 bilingual topics, each at four depths: Kids, Explorer, Everyday Adult and Deep Dive
+• 40 bilingual topics, each at four depths: Kids, Explorer, Everyday Adult and Deep Dive
 • Search in English or Vietnamese, with or without accents: "ha long" finds "Hạ Long"
 • Category filter pills, plus Surprise me for a wonder you haven't read yet
 • Read-aloud in English and Vietnamese, at the speed you choose
@@ -245,7 +247,7 @@ Please report bugs, confusing wording or translation issues to mr.nhatvo@gmail.c
 <!-- field: notes-vi max=500 -->
 ```text
 Bản thử nghiệm kín đầu tiên của WonderLab!
-• 30 chủ đề song ngữ, mỗi chủ đề có bốn mức: Thiếu nhi, Khám phá, Người lớn và Đào sâu
+• 40 chủ đề song ngữ, mỗi chủ đề có bốn mức: Thiếu nhi, Khám phá, Người lớn và Đào sâu
 • Tìm kiếm bằng tiếng Việt hoặc tiếng Anh, có dấu hay không dấu đều được: "ha long" vẫn ra "Hạ Long"
 • Lọc theo lĩnh vực, và nút Bất ngờ cho tôi mở chủ đề bạn chưa đọc
 • Nghe đọc bằng tiếng Anh và tiếng Việt, theo tốc độ bạn chọn

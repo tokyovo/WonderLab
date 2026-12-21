@@ -64,10 +64,15 @@ describe("WonderLab UI", () => {
     renderApp();
     await screen.findByText("Today's Wonder");
     await user.click(screen.getByRole("button", { name: "History" }));
-    expect(await screen.findByText("How the Great Pyramid was built")).toBeInTheDocument();
+    // Today's Wonder can be the same topic, so match the card heading only.
+    expect(
+      await screen.findByRole("heading", { level: 2, name: "How the Great Pyramid was built" }),
+    ).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: "All" }));
     await user.type(screen.getByPlaceholderText("Search wonders"), "octopus");
-    expect(await screen.findByText("Octopus color change and RNA recoding")).toBeInTheDocument();
+    expect(
+      await screen.findByRole("heading", { level: 2, name: "Octopus color change and RNA recoding" }),
+    ).toBeInTheDocument();
   });
 
   it("bookmarks a topic into Saved", async () => {
@@ -222,6 +227,46 @@ describe("WonderLab UI", () => {
       await user.click(screen.getByRole("button", { name: "EN + VI" }));
       expect(document.querySelector("[data-reading-mode='parallel']")).not.toBeNull();
       expect(document.querySelector("[data-speaking='true']")).toBeNull();
+    } finally {
+      vi.unstubAllGlobals();
+      delete (Element.prototype as Partial<Element>).scrollIntoView;
+    }
+  });
+
+  it("offers Keep Exploring cards that open the next topic and stop narration", async () => {
+    const speech = createFakeSpeech([fakeVoice("en-US")]);
+    vi.stubGlobal("speechSynthesis", speech.synth);
+    vi.stubGlobal("SpeechSynthesisUtterance", FakeUtterance);
+    vi.stubGlobal("scrollTo", vi.fn());
+    Element.prototype.scrollIntoView = vi.fn();
+    try {
+      const user = userEvent.setup();
+      renderApp("/topics/why-do-cats-purr");
+      const section = await screen.findByTestId("related-wonders-section");
+      expect(within(section).getByRole("heading", { name: "Keep Exploring" })).toBeInTheDocument();
+      const cards = within(section).getAllByRole("link");
+      expect(cards).toHaveLength(3);
+      // Cats is Nature; unexplored Nature topics come first, curated order wins.
+      expect(cards[0]).toHaveAttribute("data-testid", "related-wonder-card-octopus-rna-and-color");
+      expect(section.querySelector("[data-testid='related-wonder-card-why-do-cats-purr']")).toBeNull();
+
+      const bar = screen.getByRole("region", { name: "Listen" });
+      await user.click(within(bar).getByRole("button", { name: "Play" }));
+      expect(document.querySelector("[data-speaking='true']")).not.toBeNull();
+      const cancels = speech.synth.cancel.mock.calls.length;
+
+      await user.click(cards[0]!);
+      expect(
+        await screen.findByRole("heading", { level: 1, name: "Octopus color change and RNA recoding" }),
+      ).toBeInTheDocument();
+      expect(speech.synth.cancel.mock.calls.length).toBeGreaterThan(cancels);
+      expect(document.querySelector("[data-speaking='true']")).toBeNull();
+      // The cat topic is now explored, so it is not first among Nature picks.
+      const next = await screen.findByTestId("related-wonders-section");
+      expect(within(next).getAllByRole("link")[0]).not.toHaveAttribute(
+        "data-testid",
+        "related-wonder-card-why-do-cats-purr",
+      );
     } finally {
       vi.unstubAllGlobals();
       delete (Element.prototype as Partial<Element>).scrollIntoView;

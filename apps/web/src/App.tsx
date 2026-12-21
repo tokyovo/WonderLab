@@ -7,8 +7,9 @@ import {
   DEPTH_LEVELS,
   FONT_SCALE_VALUES,
   nextDepthLevel,
+  getRelatedTopics,
   recordVisit,
-  relatedTopics,
+  TOPICS,
   type Category,
   type DepthLevel,
   type FontScale,
@@ -343,6 +344,7 @@ export function App() {
               onSaveWord={saveWord}
               onSaveOffline={saveOffline}
               onVisit={recordTopicVisit}
+              explored={passport.explored}
             />
           }
         />
@@ -629,6 +631,7 @@ function ReaderPage({
   onSaveWord,
   onSaveOffline,
   onVisit,
+  explored,
 }: {
   locale: Locale;
   readingMode: ReadingMode;
@@ -641,6 +644,7 @@ function ReaderPage({
   onSaveWord: (word: SavedWord) => void;
   onSaveOffline: (slug: string) => void;
   onVisit: (slug: string, level: DepthLevel) => void;
+  explored: readonly string[];
 }) {
   const { slug = "" } = useParams();
   const navigate = useNavigate();
@@ -713,7 +717,7 @@ function ReaderPage({
   const topic = view.value;
   const isSaved = saved.includes(topic.slug);
   const next = nextDepthLevel(level);
-  const related = relatedTopics(topic);
+  const related = getRelatedTopics(topic.slug, TOPICS, explored);
   const tryAtHome =
     level === "kids" || level === "explorer" ? topic.content[locale][level].tryAtHome : null;
   const openQuestions = level === "deep_dive" ? topic.content[locale].deep_dive.openQuestions : null;
@@ -897,22 +901,35 @@ function ReaderPage({
           {UI[locale].download}
         </button>
       </section>
-      <section className="related">
-        <h2>{UI[locale].nextWonder}</h2>
-        <div className="grid">
-          {related.map((item) => (
-            <article key={item.slug} className="card">
-              <Link to={`/topics/${item.slug}`}>
-                <Illustration
-                  svg={item.illustrationSvg}
-                  title={item.content[locale][level].title}
-                />
-                <h3>{item.content[locale][level].title}</h3>
-                <p>{item.content[locale][level].dek}</p>
-              </Link>
-            </article>
-          ))}
-        </div>
+      <section className="related" data-testid="related-wonders-section" aria-labelledby="related-wonders-title">
+        <h2 id="related-wonders-title">{UI[locale].keepExploring}</h2>
+        <ul className="related-list">
+          {related.map((item) => {
+            const copy = item.content[locale][level];
+            return (
+              <li key={item.slug}>
+                {/* Changing the slug unmounts NarratedBody, which cancels any speech. */}
+                <Link
+                  className="related-card"
+                  to={`/topics/${item.slug}`}
+                  data-testid={`related-wonder-card-${item.slug}`}
+                  onClick={() => window.scrollTo({ top: 0 })}
+                >
+                  <span
+                    className="illustration"
+                    aria-hidden="true"
+                    dangerouslySetInnerHTML={{ __html: fillIllustration(item.illustrationSvg) }}
+                  />
+                  <span className="related-text">
+                    <span className="eyebrow">{CATEGORY_LABELS[locale][item.category]}</span>
+                    <span className="related-title">{copy.title}</span>
+                    {explored.includes(item.slug) ? <ExploredBadge locale={locale} /> : null}
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
       </section>
     </main>
   );

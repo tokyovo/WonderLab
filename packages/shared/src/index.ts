@@ -79,6 +79,10 @@ export {
   relatedTopics,
 } from "./catalog.ts";
 export {
+  getRelatedTopics,
+  type RelatableTopic,
+} from "./related.ts";
+export {
   EMPTY_PASSPORT,
   MILESTONE_IDS,
   categoryStamps,

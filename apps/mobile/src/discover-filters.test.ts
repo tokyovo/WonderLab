@@ -115,15 +115,15 @@ describe("category filters", () => {
 
   it("counts topics per category and in total", () => {
     expect(countTopicsByCategory(EN)).toEqual({
-      all: 30,
-      science: 5,
-      space: 5,
+      all: 40,
+      science: 6,
+      space: 7,
       nature: 8,
-      strange: 4,
-      history: 4,
-      human_body: 4,
+      strange: 6,
+      history: 7,
+      human_body: 6,
     });
-    expect(countResults(EN, { query: "", category: "strange", locale: "en" })).toBe(4);
+    expect(countResults(EN, { query: "", category: "strange", locale: "en" })).toBe(6);
     expect(countResults(EN, { query: "cats purr", category: "all", locale: "en" })).toBe(1);
   });
 

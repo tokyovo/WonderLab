@@ -5,7 +5,7 @@ tags:
 # Start clean so the bookmark and comfort assertions do not depend on flow 01.
 # Reader layout, top to bottom: illustration, header, actions (bookmark,
 # share, comfort), comfort panel, language, depth, body, takeaways, did you
-# know, vocabulary, myth card, Try it at home, quick check, related.
+# know, vocabulary, myth card, Try it at home, quick check, Keep Exploring.
 # Text selectors are regexes, so a literal "?" is escaped.
 - launchApp:
     clearState: true
@@ -296,3 +296,34 @@ tags:
     direction: DOWN
     timeout: 20000
     visibilityPercentage: 50
+
+# Keep Exploring, still at A++ and high contrast. With a clean state the cat
+# topic is the only one explored, so the first card is the first unexplored
+# Nature topic from its curated list. Tapping it opens that topic.
+- scrollUntilVisible:
+    element:
+      id: "related-wonders-section"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 10
+- scrollUntilVisible:
+    element:
+      id: "related-wonder-card-octopus-rna-and-color"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- takeScreenshot: "05-reader-keep-exploring"
+- tapOn:
+    id: "related-wonder-card-octopus-rna-and-color"
+- extendedWaitUntil:
+    visible:
+      id: "screen-reader"
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "reader-header"
+    direction: UP
+    timeout: 20000
+    visibilityPercentage: 50
+- assertVisible: "How can an octopus change color.*"
+- back

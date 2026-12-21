@@ -108,7 +108,7 @@ async function main() {
     await waitFor("http://127.0.0.1:5173/");
 
     const health = await fetch("http://127.0.0.1:8787/api/health").then((res) => res.json());
-    if (!health.ok || health.topics !== 30) {
+    if (!health.ok || health.topics !== 40) {
       throw new Error(`Unexpected health payload: ${JSON.stringify(health)}`);
     }
 
