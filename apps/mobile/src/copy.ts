@@ -24,6 +24,13 @@ const EN = {
   error: "Could not load wonders.",
   notFound: "We couldn't find that wonder.",
   noResults: "No wonders match that search yet.",
+  noMatch: "No wonders match that search.",
+  clearFilters: "Clear filters",
+  clearSearch: "Clear search",
+  surprise: "Surprise me",
+  surpriseHint: "Opens a wonder you have not explored yet",
+  resultOne: "1 wonder",
+  resultMany: "{n} wonders",
   offlineCache: "You're offline. Showing a saved copy.",
   offlineBundled: "You're offline. Showing the wonders built into the app.",
   language: "Language",
@@ -100,6 +107,13 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     error: "Không tải được nội dung.",
     notFound: "Không tìm thấy điều kỳ diệu này.",
     noResults: "Chưa có điều kỳ diệu nào khớp với từ khóa.",
+    noMatch: "Chưa tìm thấy chủ đề phù hợp.",
+    clearFilters: "Xóa bộ lọc",
+    clearSearch: "Xóa tìm kiếm",
+    surprise: "Bất ngờ cho tôi",
+    surpriseHint: "Mở một chủ đề bạn chưa khám phá",
+    resultOne: "1 chủ đề",
+    resultMany: "{n} chủ đề",
     offlineCache: "Bạn đang ngoại tuyến. Đang hiển thị bản đã lưu.",
     offlineBundled: "Bạn đang ngoại tuyến. Đang hiển thị các bài có sẵn trong ứng dụng.",
     language: "Ngôn ngữ",
@@ -150,6 +164,12 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     mapExplored: "đã khám phá",
   },
 };
+
+// "12 wonders" / "12 chủ đề" for the live Discover result count.
+export function wonderCount(locale: Locale, count: number): string {
+  const copy = UI[locale];
+  return count === 1 ? copy.resultOne : copy.resultMany.replace("{n}", String(count));
+}
 
 export const MILESTONE_COPY: Record<
   Locale,

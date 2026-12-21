@@ -1,21 +1,20 @@
-import {
-  CATEGORIES,
-  CATEGORY_LABELS,
-  type Category,
-  type Prediction,
-  type TopicSummary,
-} from "@wonderlab/shared";
+import { CATEGORIES, CATEGORY_LABELS, type Prediction, type TopicSummary } from "@wonderlab/shared";
 import { router } from "expo-router";
-import { useCallback, useState } from "react";
-import { Pressable, TextInput, View } from "react-native";
+import { useCallback, useMemo, useState } from "react";
+import { Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { DepthSwitcher, ReadingModeToggle } from "../../controls.tsx";
-import { UI } from "../../copy.ts";
+import { UI, wonderCount } from "../../copy.ts";
+import {
+  applyDiscoverFilters,
+  countTopicsByCategory,
+  pickSurpriseTopic,
+  type CategoryCounts,
+  type CategoryFilter,
+} from "../../discover-filters.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, ChoiceGroup, Heading, Illustration, OfflineBanner, Screen, Txt } from "../../ui.tsx";
+import { Button, Card, Heading, Illustration, OfflineBanner, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
-
-type CategoryFilter = Category | "all";
 
 // Predict -> Observe -> Explain. Explain is the reader itself, so the guess
 // only tracks the pick; null means the reader has not guessed yet.
@@ -33,18 +32,25 @@ export default function DiscoverScreen() {
   const t = UI[locale];
 
   const loadDaily = useCallback(() => api.fetchDaily({ locale, level }), [api, locale, level]);
-  const loadTopics = useCallback(
-    () =>
-      api.fetchTopics({
-        locale,
-        level,
-        category: category === "all" ? undefined : category,
-        q: query,
-      }),
-    [api, locale, level, category, query],
-  );
+  // The full list loads once per locale and level; search and category filter
+  // it locally, so typing is instant and works the same online and offline.
+  const loadTopics = useCallback(() => api.fetchTopics({ locale, level }), [api, locale, level]);
   const daily = useLoad(loadDaily);
   const topics = useLoad(loadTopics);
+  const all = topics.kind === "ready" ? topics.value.value : null;
+  const visible = useMemo(
+    () => (all ? applyDiscoverFilters(all, { query, category, locale }) : []),
+    [all, query, category, locale],
+  );
+  const counts = useMemo(() => (all ? countTopicsByCategory(all) : null), [all]);
+  const clearFilters = () => {
+    setQuery("");
+    setCategory("all");
+  };
+  const surprise = () => {
+    const pick = pickSurpriseTopic(visible.length > 0 ? visible : (all ?? []), state.passport.explored);
+    if (pick) openTopic(pick.slug);
+  };
 
   return (
     <Screen testID="screen-discover">
@@ -68,28 +74,47 @@ export default function DiscoverScreen() {
       )}
 
       <SearchBox value={query} onChange={setQuery} />
-      <ChoiceGroup
-        label={t.categories}
-        testIDPrefix="category"
-        value={category}
-        options={[
-          { value: "all" as const, label: t.all },
-          ...CATEGORIES.map((id) => ({ value: id, label: CATEGORY_LABELS[locale][id] })),
-        ]}
-        onChange={setCategory}
-      />
+      <CategoryPills value={category} counts={counts} onChange={setCategory} />
 
       {topics.kind === "loading" ? <Txt tone="muted">{t.loading}</Txt> : null}
       {topics.kind === "error" ? <Txt tone="bad">{t.error}</Txt> : null}
       {topics.kind === "ready" ? (
         <View testID="topic-list" style={{ gap: SPACE.md }}>
           <OfflineBanner source={topics.value.source} />
-          {topics.value.value.length === 0 ? (
-            <View testID="topic-list-empty">
-              <Txt tone="muted">{t.noResults}</Txt>
+          <View
+            style={{
+              flexDirection: "row",
+              flexWrap: "wrap",
+              alignItems: "center",
+              justifyContent: "space-between",
+              gap: SPACE.sm,
+            }}
+          >
+            <View testID="discover-result-count" accessibilityLiveRegion="polite" style={{ flexShrink: 1 }}>
+              <Txt bold tone="muted">
+                {wonderCount(locale, visible.length)}
+              </Txt>
             </View>
+            <Button
+              testID="surprise-me-button"
+              variant="primary"
+              role="link"
+              label={`✦ ${t.surprise}`}
+              accessibilityLabel={t.surprise}
+              accessibilityHint={t.surpriseHint}
+              disabled={(all ?? []).length === 0}
+              onPress={surprise}
+            />
+          </View>
+          {visible.length === 0 ? (
+            <Card testID="topic-list-empty">
+              <Txt bold>{t.noMatch}</Txt>
+              <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
+                <Button testID="discover-clear-filters" label={t.clearFilters} onPress={clearFilters} />
+              </View>
+            </Card>
           ) : null}
-          {topics.value.value.map((topic) => (
+          {visible.map((topic) => (
             <TopicCard key={topic.slug} topic={topic} />
           ))}
         </View>
@@ -101,27 +126,103 @@ export default function DiscoverScreen() {
 function SearchBox({ value, onChange }: { value: string; onChange: (value: string) => void }) {
   const { locale, theme } = useApp();
   const { palette } = theme;
+  const t = UI[locale];
   return (
-    <TextInput
-      testID="search-input"
-      value={value}
-      onChangeText={onChange}
-      placeholder={UI[locale].search}
-      placeholderTextColor={palette.muted}
-      accessibilityLabel={UI[locale].search}
-      returnKeyType="search"
-      autoCorrect={false}
+    <View
+      testID="discover-search"
       style={{
+        flexDirection: "row",
+        alignItems: "center",
         minHeight: MIN_TOUCH,
         borderRadius: RADIUS.pill,
         borderWidth: theme.highContrast ? 2 : 1,
         borderColor: theme.highContrast ? palette.ink : palette.line,
         backgroundColor: palette.card,
-        color: palette.ink,
-        paddingHorizontal: SPACE.lg,
-        fontSize: theme.size(16),
       }}
-    />
+    >
+      <TextInput
+        testID="discover-search-input"
+        value={value}
+        onChangeText={onChange}
+        placeholder={t.search}
+        placeholderTextColor={palette.muted}
+        accessibilityLabel={t.search}
+        returnKeyType="search"
+        autoCorrect={false}
+        autoCapitalize="none"
+        style={{
+          flex: 1,
+          minHeight: MIN_TOUCH,
+          color: palette.ink,
+          paddingLeft: SPACE.lg,
+          paddingRight: value ? 0 : SPACE.lg,
+          fontSize: theme.size(16),
+        }}
+      />
+      {value ? (
+        <Pressable
+          testID="discover-search-clear"
+          accessibilityRole="button"
+          accessibilityLabel={t.clearSearch}
+          onPress={() => onChange("")}
+          hitSlop={4}
+          style={({ pressed }) => ({
+            minWidth: MIN_TOUCH,
+            minHeight: MIN_TOUCH,
+            alignItems: "center",
+            justifyContent: "center",
+            opacity: pressed ? 0.6 : 1,
+          })}
+        >
+          <Text style={{ color: palette.ink, fontSize: theme.size(24), fontWeight: "600" }} importantForAccessibility="no">
+            ×
+          </Text>
+        </Pressable>
+      ) : null}
+    </View>
+  );
+}
+
+// One row of tabs that scrolls sideways, so pills keep their natural width at
+// any font scale instead of squeezing or truncating.
+function CategoryPills({
+  value,
+  counts,
+  onChange,
+}: {
+  value: CategoryFilter;
+  counts: CategoryCounts | null;
+  onChange: (value: CategoryFilter) => void;
+}) {
+  const { locale } = useApp();
+  const t = UI[locale];
+  const options: readonly CategoryFilter[] = ["all", ...CATEGORIES];
+  return (
+    <View accessibilityRole="tablist" accessibilityLabel={t.categories} testID="category-pills">
+      <ScrollView
+        horizontal
+        showsHorizontalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={{ gap: SPACE.sm, paddingVertical: 2, alignItems: "center" }}
+      >
+        {options.map((option) => {
+          const name = option === "all" ? t.all : CATEGORY_LABELS[locale][option];
+          const count = counts?.[option];
+          return (
+            <Button
+              key={option}
+              testID={`category-pill-${option}`}
+              role="tab"
+              variant="pill"
+              active={option === value}
+              label={count === undefined ? name : `${name} · ${count}`}
+              accessibilityLabel={count === undefined ? name : `${name}, ${wonderCount(locale, count)}`}
+              onPress={() => onChange(option)}
+            />
+          );
+        })}
+      </ScrollView>
+    </View>
   );
 }
 

@@ -162,3 +162,106 @@ tags:
     timeout: 30000
     visibilityPercentage: 50
     centerElement: true
+
+# V2.2 search and filters. The pill strip scrolls sideways, so centre it on
+# screen first; the horizontal swipes then land on the strip.
+- scrollUntilVisible:
+    element:
+      id: "discover-search-input"
+    direction: UP
+    timeout: 30000
+    centerElement: true
+- scrollUntilVisible:
+    element:
+      id: "category-pill-all"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- scrollUntilVisible:
+    element:
+      id: "category-pill-nature"
+    direction: RIGHT
+    timeout: 20000
+- tapOn:
+    id: "category-pill-nature"
+- assertVisible:
+    id: "category-pill-nature"
+    selected: true
+- tapOn:
+    id: "discover-search-input"
+- eraseText
+# Typed without diacritics; the title is "Hạ Long".
+- inputText: "Ha Long"
+- hideKeyboard
+- assertVisible:
+    id: "discover-search-clear"
+- assertVisible:
+    id: "discover-result-count"
+- scrollUntilVisible:
+    element:
+      id: "topic-card-ha-long-bay-karst-towers"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 50
+    centerElement: true
+- takeScreenshot: "06-discover-search"
+
+# Clear the search, then the category: the full list comes back.
+- scrollUntilVisible:
+    element:
+      id: "discover-search-clear"
+    direction: UP
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "discover-search-clear"
+- assertNotVisible:
+    id: "discover-search-clear"
+- scrollUntilVisible:
+    element:
+      id: "category-pill-all"
+    direction: LEFT
+    timeout: 20000
+- tapOn:
+    id: "category-pill-all"
+- assertVisible:
+    id: "category-pill-all"
+    selected: true
+- scrollUntilVisible:
+    element:
+      id: "topic-card-why-the-sky-is-blue"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 50
+    centerElement: true
+
+# Empty state: a search with no matches offers Clear filters.
+- scrollUntilVisible:
+    element:
+      id: "discover-search-input"
+    direction: UP
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "discover-search-input"
+- inputText: "zzqx"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "discover-clear-filters"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "topic-list-empty"
+- tapOn:
+    id: "discover-clear-filters"
+- assertNotVisible:
+    id: "topic-list-empty"
+- scrollUntilVisible:
+    element:
+      id: "topic-card-why-the-sky-is-blue"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 50
+    centerElement: true

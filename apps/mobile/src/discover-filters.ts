@@ -1,0 +1,149 @@
+// Discover search and filters, as pure functions over the loaded topic list.
+// No React here: the screen keeps the state, these decide what it shows.
+//
+// Search is bilingual and diacritic-insensitive. A summary only carries the
+// current locale's title and dek, so each slug is matched against an index
+// built from the bundled catalog in BOTH locales. "ha long" finds "Hạ Long"
+// from the English UI, and "cats" finds "mèo" topics from the Vietnamese UI.
+import {
+  CATEGORY_LABELS,
+  LOCALES,
+  TOPICS,
+  type Category,
+  type Locale,
+  type Topic,
+  type TopicSummary,
+} from "@wonderlab/shared";
+
+export type CategoryFilter = Category | "all";
+
+export type DiscoverFilters = {
+  readonly query: string;
+  readonly category: CategoryFilter;
+  readonly locale: Locale;
+};
+
+// Lowercase, strip combining marks (NFD), fold đ to d, collapse whitespace.
+// "  Sơn  Đoòng " -> "son doong".
+export function normalizeForSearch(text: string): string {
+  return text
+    .normalize("NFD")
+    .replace(/\p{M}+/gu, "")
+    .replace(/[đĐ]/g, "d")
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Normalized words separated by single spaces, punctuation dropped, padded
+// so " " + token finds a token at the start of any word.
+function wordText(text: string): string {
+  const words = normalizeForSearch(text).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  return words === "" ? "" : ` ${words} `;
+}
+
+export function searchTokens(query: string): string[] {
+  const words = wordText(query).trim();
+  return words === "" ? [] : words.split(" ");
+}
+
+type SearchIndex = {
+  // Titles and slug in both locales: a hit here ranks first.
+  readonly headline: string;
+  // Everything searchable: titles, deks, bodies, vocabulary, category names.
+  readonly full: string;
+};
+
+function indexTopic(topic: Topic): SearchIndex {
+  const headline: string[] = [topic.slug.replace(/-/g, " ")];
+  const full: string[] = [];
+  for (const locale of LOCALES) {
+    full.push(CATEGORY_LABELS[locale][topic.category]);
+    for (const level of Object.values(topic.content[locale])) {
+      headline.push(level.title);
+      full.push(level.dek, level.body, level.didYouKnow, level.previewQuestion);
+    }
+  }
+  for (const term of topic.vocabulary) {
+    full.push(term.term.en, term.term.vi, term.explanation.en, term.explanation.vi);
+  }
+  const head = wordText(headline.join("\n"));
+  return { headline: head, full: head + wordText(full.join("\n")) };
+}
+
+let catalogIndex: ReadonlyMap<string, SearchIndex> | null = null;
+
+function indexFor(topic: TopicSummary): SearchIndex {
+  catalogIndex ??= new Map(TOPICS.map((item) => [item.slug, indexTopic(item)]));
+  const known = catalogIndex.get(topic.slug);
+  if (known) return known;
+  // A topic the bundled catalog does not have yet (newer server): match what
+  // the summary itself carries.
+  const head = wordText(`${topic.slug.replace(/-/g, " ")}\n${topic.title}`);
+  return { headline: head, full: head + wordText(topic.dek) };
+}
+
+// Every token must start a word somewhere in the haystack, so "ha" matches
+// "Hạ Long" but not "that", and a half-typed "doo" still finds "Đoòng".
+const containsAll = (haystack: string, tokens: readonly string[]) =>
+  tokens.every((token) => haystack.includes(` ${token}`));
+
+// Returns the topics that match the category and every query token, best
+// first: the whole phrase in a title, then every token in a title, then every
+// token anywhere. Within a tier the loaded order is kept.
+export function applyDiscoverFilters(
+  topics: readonly TopicSummary[],
+  filters: DiscoverFilters,
+): TopicSummary[] {
+  const inCategory =
+    filters.category === "all" ? [...topics] : topics.filter((topic) => topic.category === filters.category);
+  const tokens = searchTokens(filters.query);
+  if (tokens.length === 0) return inCategory;
+  const phrase = ` ${tokens.join(" ")}`;
+  const tiers: [TopicSummary[], TopicSummary[], TopicSummary[]] = [[], [], []];
+  for (const topic of inCategory) {
+    const index = indexFor(topic);
+    if (index.headline.includes(phrase)) tiers[0].push(topic);
+    else if (containsAll(index.headline, tokens)) tiers[1].push(topic);
+    else if (containsAll(index.full, tokens)) tiers[2].push(topic);
+  }
+  return tiers.flat();
+}
+
+export type CategoryCounts = Readonly<Record<CategoryFilter, number>>;
+
+export function countTopicsByCategory(topics: readonly TopicSummary[]): CategoryCounts {
+  const count = (category: Category) => topics.filter((topic) => topic.category === category).length;
+  return {
+    all: topics.length,
+    science: count("science"),
+    space: count("space"),
+    nature: count("nature"),
+    strange: count("strange"),
+    history: count("history"),
+    human_body: count("human_body"),
+  };
+}
+
+export function countResults(topics: readonly TopicSummary[], filters: DiscoverFilters): number {
+  return applyDiscoverFilters(topics, filters).length;
+}
+
+export function hasActiveFilters(filters: Pick<DiscoverFilters, "query" | "category">): boolean {
+  return filters.category !== "all" || searchTokens(filters.query).length > 0;
+}
+
+// Prefers a topic the reader has not opened yet; once everything is explored,
+// any topic will do. `random` returns [0, 1) like Math.random.
+export function pickSurpriseTopic<T extends { readonly slug: string }>(
+  topics: readonly T[],
+  exploredSlugs: readonly string[],
+  random: () => number = Math.random,
+): T | null {
+  if (topics.length === 0) return null;
+  const explored = new Set(exploredSlugs);
+  const fresh = topics.filter((topic) => !explored.has(topic.slug));
+  const pool = fresh.length > 0 ? fresh : topics;
+  const index = Math.min(pool.length - 1, Math.max(0, Math.floor(random() * pool.length)));
+  return pool[index] ?? null;
+}

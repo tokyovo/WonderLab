@@ -1,7 +1,7 @@
 # WonderLab Google Play store listing (EN and VI)
 
 Copy for the Tokyovo Play Console listing of `com.tokyovo.wonderlab`
-v0.1.0 (versionCode 1). Every limited field sits in a fenced block
+v0.2.0 (versionCode 1). Every limited field sits in a fenced block
 under a `<!-- field: … -->` marker. To check lengths, run this:
 
 ```bash
@@ -225,7 +225,7 @@ path. Choosing 13+ avoids the Families obligations but conflicts with
 the "Kids 6–9" wording in the listing. **Nhat decides.** Update this
 section with the choice.
 
-## Release notes for v0.1.0, Closed testing (max 500)
+## Release notes for v0.2.0, Closed testing (max 500)
 
 <!-- field: notes-en max=500 -->
 ```text
