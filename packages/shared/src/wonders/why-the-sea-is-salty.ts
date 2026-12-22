@@ -1,0 +1,82 @@
+import { defineWonder, t } from "../wonder.ts";
+
+export const whyTheSeaIsSalty = defineWonder({
+  slug: "why-the-sea-is-salty",
+  color: "ocean",
+  icon: "🧂",
+  title: t("Who Salted the Sea?", "Ai bỏ muối vào biển?"),
+  hook: t("Rain isn't salty. Rivers don't taste salty. So why is the sea?", "Mưa không mặn. Sông không mặn. Vậy sao biển lại mặn?"),
+  guess: {
+    question: t("Most of the sea's salt started out somewhere else. Where?", "Phần lớn muối trong biển vốn đến từ nơi khác. Từ đâu nhỉ?"),
+    choices: [t("Fish made it", "Do cá tạo ra"), t("Rocks on land", "Từ đá trên đất liền"), t("It fell with the rain", "Rơi xuống cùng nước mưa")],
+    correct: 1,
+    why: t("Rain wears rocks down and picks up tiny bits of salt. Rivers carry them to the sea.", "Mưa bào mòn đá và mang theo chút muối tí xíu. Sông đưa chúng ra biển."),
+  },
+  lab: {
+    engine: "mix",
+    config: {
+      vessel: "pond",
+      baseColor: "#CDE7F0",
+      ingredients: [
+        { icon: "🌧️", name: t("Rain", "Mưa") },
+        { icon: "🪨", name: t("Rocks", "Đá núi") },
+        { icon: "☀️", name: t("Hot sun", "Nắng nóng") },
+        { icon: "⏳", name: t("Millions of years", "Hàng triệu năm") },
+        { icon: "🌊", name: t("A pool of sea water", "Một ruộng nước biển") },
+      ],
+      results: [
+        { needs: [0], name: t("Fresh rain water. No salt here.", "Nước mưa ngọt. Không có muối."), effect: "calm", color: "#CDE7F0" },
+        { needs: [0, 1], name: t("A river! It hides a pinch of salt, too little to taste.", "Một dòng sông! Có chút muối, ít đến mức không thấy mặn."), effect: "swirl", color: "#9CCBD6" },
+        { needs: [0, 2], name: t("The sun dries up the rain. Nothing is left.", "Nắng làm khô nước mưa. Chẳng còn lại gì."), effect: "calm", color: "#F1E3C2" },
+        { needs: [0, 1, 2], name: t("The water flies off. A faint trace of salt stays.", "Nước bay đi. Một vệt muối mờ ở lại."), effect: "calm", color: "#D9DCCB" },
+        { needs: [0, 1, 3], name: t("Rivers bring salt for ages. The water keeps piling up too!", "Sông mang muối đến mãi. Nhưng nước cũng đầy lên mãi!"), effect: "swirl", color: "#7FB7C9" },
+        { needs: [0, 1, 2, 3], name: t("A salty sea! Water leaves, salt stays, again and again.", "Biển mặn! Nước bay đi, muối ở lại, lặp lại mãi."), effect: "swirl", color: "#277DA1" },
+        { needs: [4], name: t("Salty water. You can't see the salt, but it is there.", "Nước mặn. Không nhìn thấy muối, nhưng muối có ở đó."), effect: "calm", color: "#4F9DB8" },
+        { needs: [2, 4], name: t("Sparkling salt crystals, like in a salt field!", "Hạt muối lấp lánh, như ngoài ruộng muối!"), effect: "glow", color: "#F7F7F2" },
+        { needs: [0, 4], name: t("Rain makes the sea water a little less salty.", "Mưa làm nước biển bớt mặn một chút."), effect: "calm", color: "#79B9CC" },
+      ],
+      otherwise: t("Nothing new here. Try another mix.", "Chưa có gì mới. Thử cách khác nhé."),
+    },
+    missions: [
+      { text: t("Make a river that hides a pinch of salt", "Tạo một dòng sông giấu chút muối"), goal: { kind: "result", index: 1 } },
+      { text: t("Make salt crystals you could sprinkle on food", "Làm ra hạt muối có thể rắc lên đồ ăn"), goal: { kind: "result", index: 7 } },
+      { text: t("Start with rain and build a whole salty sea", "Bắt đầu từ mưa, tạo ra cả một biển mặn"), goal: { kind: "result", index: 5 } },
+    ],
+  },
+  story: [
+    { icon: "🪨", title: t("Rain nibbles rocks", "Mưa gặm đá"), body: t("Rain is a tiny bit sour. Very slowly it breaks rocks down and washes out tiny bits of salt. The amount is so small that river water doesn't taste salty.", "Nước mưa hơi chua một tẹo. Nó bào mòn đá rất chậm và cuốn theo những phần muối tí xíu. Lượng muối ít đến mức nước sông không có vị mặn.") },
+    { icon: "☀️", title: t("The sun takes only water", "Mặt Trời chỉ lấy nước"), body: t("Sunshine turns sea water into vapor, but the salt can't fly. It stays behind. The vapor makes clouds, rain falls on the rocks, and the trip begins again.", "Nắng làm nước biển bốc hơi, nhưng muối không bay được. Muối ở lại. Hơi nước thành mây, mưa rơi xuống đá, và chuyến đi lại bắt đầu.") },
+    { icon: "🌋", title: t("Salt from below", "Muối từ dưới đáy"), body: t("Hot springs and volcanoes on the sea floor add minerals too. Meanwhile some salt settles into the bottom. Today about as much leaves as arrives, so the sea stays about equally salty.", "Suối nóng và núi lửa dưới đáy biển cũng thêm chất khoáng. Trong khi đó, một phần muối lắng xuống đáy. Ngày nay muối vào và ra gần bằng nhau, nên độ mặn của biển gần như không đổi.") },
+    { icon: "🧂", title: t("Salt fields in Vietnam", "Ruộng muối Việt Nam"), body: t("In Sa Huỳnh and Ninh Thuận, salt farmers let sea water into flat fields. The hot sun dries it until white crystals appear. It is hard work, and it seasons our food.", "Ở Sa Huỳnh và Ninh Thuận, diêm dân dẫn nước biển vào ruộng phẳng. Nắng gắt làm nước cạn dần đến khi hạt muối trắng hiện ra. Công việc rất vất vả, nhờ đó ta có muối ăn.") },
+  ],
+  prove: [
+    {
+      question: t("You leave a dish of sea water in the sun for days. What is left?", "Bạn phơi một đĩa nước biển ngoài nắng nhiều ngày. Còn lại gì?"),
+      choices: [t("Fresh water", "Nước ngọt"), t("Nothing at all", "Không còn gì"), t("White salt", "Muối trắng")],
+      correct: 2,
+      why: t("The water goes into the air as vapor. The salt stays in the dish.", "Nước bay vào không khí thành hơi. Muối ở lại trong đĩa."),
+    },
+    {
+      question: t("Clouds are made from sea water. Why isn't rain salty?", "Mây có từ nước biển. Vì sao mưa không mặn?"),
+      choices: [t("Salt stays behind when water turns to vapor", "Muối ở lại khi nước bốc hơi"), t("Clouds eat the salt", "Mây ăn hết muối"), t("Birds carry the salt away", "Chim mang muối đi mất")],
+      correct: 0,
+      why: t("Only the water rises. That is why rain is fresh.", "Chỉ có nước bay lên. Vì thế nước mưa không mặn."),
+    },
+  ],
+  badge: t("Salt Finder", "Người tìm ra muối"),
+  together: t("Stir a spoon of salt into half a cup of warm water until it vanishes. Pour a thin layer onto a dark plate and leave it in the sun. Check each day. What comes back?", "Khuấy một thìa muối vào nửa cốc nước ấm đến khi tan hết. Đổ một lớp mỏng ra đĩa sẫm màu rồi đem phơi nắng. Mỗi ngày xem một lần. Thứ gì hiện ra trở lại?"),
+  sources: [
+    { title: "NOAA Ocean Service: Why is the ocean salty?", url: "https://oceanservice.noaa.gov/facts/whysalty.html" },
+    { title: "NOAA Ocean Service: Why is the ocean salty, but rivers are not?", url: "https://oceanservice.noaa.gov/facts/riversnotsalty.html" },
+    { title: "USGS Water Science School: Why is the Ocean Salty?", url: "https://www.usgs.gov/water-science-school/science/why-ocean-salty" },
+    { title: "NOAA JetStream: Sea Water", url: "https://www.noaa.gov/jetstream/ocean/sea-water" },
+    { title: "Nhân Dân: Mùa “vàng trắng” ở Ninh Thuận", url: "https://nhandan.vn/mua-vang-trang-o-ninh-thuan-post809506.html" },
+    { title: "Nhân Dân: Nậu nại đất Sa Huỳnh", url: "https://nhandan.vn/nau-nai-dat-sa-huynh-post779673.html" },
+    { title: "Saigoneer: Ninh Thuận's salt fields", url: "https://saigoneer.com/saigon-culture/28243-under-the-sky,-above-the-water-into-the-heat-at-ninh-thuận-s-salt-fields" },
+    { title: "Our World Ocean (LibreTexts): Residence Time", url: "https://geo.libretexts.org/Bookshelves/Oceanography/Our_World_Ocean%3A_Understanding_the_Most_Important_Ecosystem_on_Earth_Essentials_Edition_(Chamberlin_Shaw_and_Rich)/03%3A_New_Page/08%3A_The_Water_Cycle_and_Ocean_Salinity/8.09%3A_Residence_Time" },
+    { title: "Introduction to Oceanography (Webb): Salinity Patterns", url: "https://rwu.pressbooks.pub/webboceanography/chapter/5-3-salinity-patterns/" },
+    { title: "Wikipedia: Aragonite sea", url: "https://en.wikipedia.org/wiki/Aragonite_sea" },
+    { title: "Wikipedia: Evaporite", url: "https://en.wikipedia.org/wiki/Evaporite" },
+    { title: "Wikipedia: Messinian salinity crisis", url: "https://en.wikipedia.org/wiki/Messinian_salinity_crisis" },
+  ],
+});
