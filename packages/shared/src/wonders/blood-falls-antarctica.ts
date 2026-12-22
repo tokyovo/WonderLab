@@ -44,7 +44,7 @@ export const bloodFallsAntarctica = defineWonder({
   story: [
     { icon: "🧊", title: t("A trapped sea", "Mảnh biển bị nhốt"), body: t("Under Taylor Glacier in Antarctica lies very salty water. Scientists think it was once part of the sea, trapped by ice perhaps more than a million years ago.", "Dưới sông băng Taylor ở Nam Cực có một vùng nước rất mặn. Các nhà khoa học cho rằng nó từng là nước biển, bị băng nhốt lại có lẽ hơn một triệu năm trước.") },
     { icon: "🧂", title: t("Too salty to freeze", "Mặn quá nên khó đóng băng"), body: t("Salt gets in the way when water tries to turn into ice. So this water can still flow when plain water would be frozen hard.", "Muối cản trở nước biến thành băng. Vì vậy nước này vẫn chảy được trong khi nước thường đã đông cứng.") },
-    { icon: "🚲", title: t("Red like an old bike", "Đỏ như chiếc xe đạp cũ"), body: t("The water picks up iron from the rocks. Under the ice there is almost no oxygen. When the water leaks out, the iron meets oxygen in the air and rusts.", "Nước lấy sắt từ đá. Dưới lớp băng gần như không có oxy. Khi nước rỉ ra ngoài, sắt gặp oxy trong không khí và bị gỉ.") },
+    { icon: "🚲", title: t("Red like an old bike", "Đỏ như chiếc xe đạp cũ"), body: t("The water picks up iron from the rocks. Under the ice there is almost no oxygen. When the water leaks out, the iron meets oxygen in the air and rusts.", "Nước lấy sắt từ đá. Dưới lớp băng gần như không có khí oxygen (khí oxy). Khi nước rỉ ra ngoài, sắt gặp oxygen trong không khí và bị gỉ.") },
     { icon: "👽", title: t("Life in the dark", "Sự sống trong bóng tối"), body: t("Tiny microbes live in that dark, salty water with no sunlight. They help us imagine life on icy worlds far away.", "Những vi sinh vật tí hon sống trong làn nước tối và mặn ấy mà không cần ánh nắng. Nhờ chúng, ta hình dung được sự sống ở những thế giới băng giá xa xôi.") },
   ],
   prove: [
@@ -52,7 +52,7 @@ export const bloodFallsAntarctica = defineWonder({
       question: t("You could keep all air away from the water of Blood Falls. What color would it be?", "Nếu giữ nước của Thác Máu không gặp chút không khí nào, nó sẽ có màu gì?"),
       choices: [t("Even redder", "Đỏ hơn nữa"), t("Green", "Xanh lục"), t("It would stay clear", "Nó vẫn trong")],
       correct: 2,
-      why: t("Iron needs oxygen to rust. No air, no red.", "Sắt cần oxy mới gỉ. Không có không khí thì không có màu đỏ."),
+      why: t("Iron needs oxygen to rust. No air, no red.", "Sắt cần oxygen mới gỉ. Không có không khí thì không có màu đỏ."),
     },
     {
       question: t("Two cups go in the freezer: one plain water, one very salty. Which freezes first?", "Đặt hai cốc vào ngăn đá: một cốc nước thường, một cốc rất mặn. Cốc nào đông trước?"),

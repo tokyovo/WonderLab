@@ -269,7 +269,7 @@ export const dongSonBronzeDrums = defineTopic({
         },
         previewQuestion: "Đoán xem: trên một chiếc trống làm từ 2.000 năm trước sẽ có những hình gì?",
         tryAtHome: {
-          title: "Tự thiết kế mặt trống của con",
+          title: "Tự thiết kế mặt trống của bạn",
           materials: [
             "Một cái đĩa giấy",
             "Bút sáp hoặc bút chì màu",
@@ -277,9 +277,9 @@ export const dongSonBronzeDrums = defineTopic({
           ],
           steps: [
             "Vẽ một ngôi sao nhiều cánh nhọn ở chính giữa đĩa.",
-            "Vẽ những vòng tròn bao quanh ngôi sao, vòng nhỏ nằm trong vòng lớn. Con có thể úp cốc lên đĩa rồi vẽ theo viền.",
-            "Vẽ vào mỗi vòng những hình ảnh trong cuộc sống của con: gia đình, ngôi nhà, con vật con yêu, hay chiếc xe con hay đi.",
-            "Thử nghĩ xem: nếu 2.000 năm nữa có người tìm thấy chiếc đĩa này, họ sẽ biết được gì về con?",
+            "Vẽ những vòng tròn bao quanh ngôi sao, vòng nhỏ nằm trong vòng lớn. Bạn có thể úp cốc lên đĩa rồi vẽ theo viền.",
+            "Vẽ vào mỗi vòng những hình ảnh trong cuộc sống của bạn: gia đình, ngôi nhà, con vật bạn yêu, hay chiếc xe bạn hay đi.",
+            "Thử nghĩ xem: nếu 2.000 năm nữa có người tìm thấy chiếc đĩa này, họ sẽ biết được gì về bạn?",
           ],
         },
       },

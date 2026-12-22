@@ -42,7 +42,7 @@ export const couldWeLiveOnMars = defineWonder({
   story: [
     { icon: "🎈", title: t("The missing push", "Thiếu một sức ép"), body: t("Earth's air presses on you all day, and your body is used to it. On Mars that push is over 100 times weaker, so you need a suit or a sealed home.", "Không khí Trái Đất ép lên bạn suốt ngày và cơ thể đã quen. Trên Sao Hỏa, sức ép đó yếu hơn trên 100 lần, nên bạn cần bộ đồ kín hoặc ngôi nhà kín.") },
     { icon: "🏜️", title: t("Not enough gas", "Không đủ khí"), body: t("Could we give all of Mars new air? A study paid for by NASA added it up. Gas from ice and soil gives about 5 percent of Earth's pressure, as in the lab. Adding rocks makes only about 7.", "Ta có thể tạo khí quyển mới cho cả Sao Hỏa không? Một nghiên cứu do NASA tài trợ đã tính thử. Khí từ băng và đất cho khoảng 5% áp suất Trái Đất, như trong trò chơi. Thêm cả đá cũng chỉ được khoảng 7%.") },
-    { icon: "🫁", title: t("Making oxygen works!", "Tạo oxy thì được!"), body: t("Mars air is mostly carbon dioxide, which we can't live on. A box called MOXIE, riding on a rover, turned some of it into oxygen. In total it made about what a small dog breathes in 10 hours.", "Khí trên Sao Hỏa phần lớn là carbon dioxide, thở vào không sống được. Chiếc hộp MOXIE trên xe tự hành đã biến một ít thành oxy. Tổng cộng, nó tạo ra lượng oxy một chú chó nhỏ thở trong 10 giờ.") },
+    { icon: "🫁", title: t("Making oxygen works!", "Tạo oxygen thì được!"), body: t("Mars air is mostly carbon dioxide, which we can't live on. A box called MOXIE, riding on a rover, turned some of it into oxygen. In total it made about what a small dog breathes in 10 hours.", "Khí trên Sao Hỏa phần lớn là carbon dioxide, thở vào không sống được. Chiếc hộp MOXIE trên xe tự hành đã biến một ít thành khí oxygen (khí oxy). Tổng cộng, nó tạo ra lượng oxygen một chú chó nhỏ thở trong 10 giờ.") },
     { icon: "🛖", title: t("Small homes first", "Bắt đầu từ nhà nhỏ"), body: t("So the first people would live in small sealed homes, maybe covered with soil or ice to block harmful rays. Nobody has gone yet. The whole trip would take about three years.", "Vì vậy những người đầu tiên sẽ ở trong nhà kín nhỏ, có thể phủ đất hoặc băng để chắn tia có hại. Chưa ai tới đó cả. Cả chuyến đi về mất khoảng ba năm.") },
   ],
   prove: [
@@ -53,10 +53,10 @@ export const couldWeLiveOnMars = defineWonder({
       why: t("Outside there is almost no air pressure, so the air inside would escape fast.", "Bên ngoài hầu như không có áp suất, nên không khí trong nhà sẽ thoát ra rất nhanh."),
     },
     {
-      question: t("Where could people on Mars get oxygen to breathe?", "Con người trên Sao Hỏa có thể lấy oxy để thở từ đâu?"),
+      question: t("Where could people on Mars get oxygen to breathe?", "Con người trên Sao Hỏa có thể lấy oxygen để thở từ đâu?"),
       choices: [t("From the wind, just as it is", "Hít thẳng từ gió"), t("From a machine that splits Mars air", "Từ máy tách khí Sao Hỏa"), t("From red dust in a bag", "Từ bụi đỏ trong túi")],
       correct: 1,
-      why: t("MOXIE showed that a machine can pull oxygen out of carbon dioxide on Mars.", "MOXIE đã chứng minh máy móc có thể tách oxy từ carbon dioxide trên Sao Hỏa."),
+      why: t("MOXIE showed that a machine can pull oxygen out of carbon dioxide on Mars.", "MOXIE đã chứng minh máy móc có thể tách oxygen từ carbon dioxide trên Sao Hỏa."),
     },
   ],
   badge: t("Mars Home Builder", "Kỹ sư nhà Sao Hỏa"),
