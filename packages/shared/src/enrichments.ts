@@ -121,11 +121,11 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     ],
     myth: {
       en: { myth: "Planes fly only because the wing top is longer, so air must meet at the back.", reality: "Lift comes from the wing turning air downward and creating a pressure difference. Equal transit time is not required." },
-      vi: { myth: "Máy bay bay chỉ vì mặt trên cánh dài hơn nên không khí phải gặp nhau ở mép sau.", reality: "Lực nâng đến từ cánh đổi hướng không khí xuống dưới và tạo chênh áp. Không khí không cần gặp lại cùng lúc." },
+      vi: { myth: "Máy bay bay được chỉ vì mặt trên cánh dài hơn, nên hai luồng khí phải gặp lại nhau ở mép sau.", reality: "Lực nâng sinh ra khi cánh hướng không khí xuống dưới và tạo chênh lệch áp suất. Hai luồng khí không cần gặp lại nhau cùng lúc." },
     },
     prediction: {
       en: { question: "What mainly keeps a plane in the air?", choices: ["Hot air inside the cabin", "Wings turning airflow to make lift", "Engines pushing straight up"], correctIndex: 1, explanation: "Wings redirect air and create a pressure difference that lifts the plane." },
-      vi: { question: "Điều gì chủ yếu giữ máy bay trên không?", choices: ["Khí nóng trong cabin", "Cánh đổi dòng khí để tạo lực nâng", "Động cơ đẩy thẳng lên"], correctIndex: 1, explanation: "Cánh đổi hướng không khí và tạo chênh áp nâng máy bay." },
+      vi: { question: "Điều gì chủ yếu giữ máy bay trên không?", choices: ["Khí nóng trong cabin", "Cánh đổi hướng dòng khí để tạo lực nâng", "Động cơ đẩy thẳng lên"], correctIndex: 1, explanation: "Cánh đổi hướng không khí và tạo chênh lệch áp suất, nhờ đó nâng được máy bay." },
     },
     relatedSlugs: ["how-do-rockets-launch", "why-the-sky-is-blue", "tardigrades-in-space"],
     prompts: {
@@ -143,10 +143,10 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     },
     vi: {
       kidsQ: "Máy bay nặng như thế, làm sao ở được trên trời?",
-      explorerQ: "Cánh tạo chênh áp bằng cách nào?",
+      explorerQ: "Cánh tạo ra chênh lệch áp suất bằng cách nào?",
       adultQ: "Vì sao nói không khí trên và dưới cánh phải gặp lại cùng lúc là sai?",
       deepQ: "Hoàn lưu và dòng khí dạt xuống giải thích lực nâng thế nào?",
-      open: ["Sách giáo khoa nên dạy lực nâng thế nào để tránh hiểu lầm về hai luồng khí gặp lại cùng lúc?", "Cánh chim mềm điều khiển lực nâng không ổn định trong gió giật ra sao?", "Pin hiện nay hạn chế khả năng bay lên cao của máy bay điện thế nào?"],
+      open: ["Sách giáo khoa nên dạy lực nâng thế nào để tránh hiểu lầm về hai luồng khí gặp lại cùng lúc?", "Khi gặp gió giật, lực nâng thay đổi liên tục. Đôi cánh mềm của chim điều khiển nó ra sao?", "Pin hiện nay hạn chế khả năng bay lên cao của máy bay điện thế nào?"],
       kidsTry: tryAtHome("Cánh giấy trước gió", ["Một dải giấy", "Hơi thở của bạn"], ["Cầm một đầu ngắn ngay dưới môi, để dải giấy cong và rủ xuống.", "Thổi nhẹ qua mặt trên. Đầu giấy đang rủ sẽ nâng lên."]),
       explorerTry: tryAtHome("Thìa bị kéo dưới vòi nước", ["Một thìa kim loại", "Dòng nước vòi nhẹ"], ["Cầm lỏng đầu thìa.", "Đưa mặt cong vào dòng nước và cảm nhận thìa bị kéo về phía nước."]),
     },
