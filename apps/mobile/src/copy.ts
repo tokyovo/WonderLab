@@ -222,7 +222,7 @@ const EN = {
   removeYes: "Yes, remove",
   cancel: "Cancel",
   settingsFor: "Reading settings for {name}",
-  privacyNote: "Names, badges and answers stay on this phone.",
+  privacyNote: "Names, badges and answers are saved on this phone. We never receive them.",
   version: "Version",
   plusPlay: "Play, badges and stories for every wonder.",
 } as const;
@@ -452,7 +452,7 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     removeYes: "Có, xóa",
     cancel: "Không xóa",
     settingsFor: "Cách đọc của {name}",
-    privacyNote: "Tên, huy hiệu và câu trả lời chỉ lưu trên máy này.",
+    privacyNote: "Tên, huy hiệu và câu trả lời được lưu trên máy này. Chúng tôi không bao giờ nhận được.",
     version: "Phiên bản",
     plusPlay: "Chơi, nhận huy hiệu và đọc chuyện ở mọi bài.",
   },
