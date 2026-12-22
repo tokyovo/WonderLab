@@ -133,7 +133,7 @@ describe("WonderLab UI", () => {
     await user.click(screen.getByRole("button", { name: "EN + VI" }));
     expect(document.querySelector("[data-reading-mode='parallel']")).toBeTruthy();
     expect(
-      screen.getByRole("heading", { name: getTopicBySlug("pho-broth-chemistry")?.title.vi ?? "missing title" }),
+      screen.getByRole("heading", { name: getTopicBySlug("pho-broth-chemistry")?.content.vi.adult.title ?? "missing title" }),
     ).toBeInTheDocument();
   });
 
