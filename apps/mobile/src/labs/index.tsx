@@ -8,7 +8,7 @@
 //   waves       lab-wave, lab-finder (drag), lab-rate (slider), lab-strength-minus, lab-strength-plus
 //   particles   lab-gauge (drag), lab-less, lab-more, lab-value (slider)
 //   mix         lab-item-N (drag), lab-vessel, lab-add-N
-//   tune        lab-slider-N (slider)
+//   tune        lab-slider-N (slider), lab-reading (words above the picture)
 //   grow        lab-meadow, lab-timeline (drag), lab-next, lab-place-N, lab-share-N
 //   arrange     lab-card-N (drag), lab-spot-N, lab-tray, lab-check
 //   scale       lab-zoom (drag), lab-smaller, lab-bigger (a quarter power each)

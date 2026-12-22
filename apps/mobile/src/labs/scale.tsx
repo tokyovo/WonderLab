@@ -2,6 +2,7 @@ import { SCALE_STEP, scaleEngine, scaleRange, type LabOf, type Locale, type Scal
 import { memo, useEffect, useMemo, useRef } from "react";
 import { Animated, Easing, Text } from "react-native";
 import { Circle, Defs, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
+import { useApp } from "../app-provider.tsx";
 import { Art, brighten, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, Row, say, Scene, scatter, snap, Tag, useScale, W, type Point } from "./kit.tsx";
 import { buzz, interpolate, mapTo, NATIVE, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -17,6 +18,7 @@ const DUST = scatter(40, W, RULER, 3);
 export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"scale">>) {
   const { input, setInput, reading, reset } = useLab(scaleEngine, lab, onMission);
   const { config } = lab;
+  const { theme } = useApp();
   const reduced = useReducedMotion();
   const { min, max } = scaleRange(config);
   const zoom = useValue(input.power);
@@ -87,7 +89,7 @@ export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"sca
           <Art x={CENTER.x - 90} y={CENTER.y - 90} w={180} h={180} origin={[-90, -90]}>
             <Circle r={86} fill="none" stroke={reading.close ? "#FFD166" : "#fff"} strokeWidth={reading.close ? 6 : 3} strokeDasharray={reading.close ? "1 0" : "8 9"} opacity={reading.close ? 1 : 0.55} />
           </Art>
-          {reading.close && object ? <Tag x={CENTER.x} y={CENTER.y + 94} w={300} size={14}>{object.name[locale]}</Tag> : null}
+          {reading.close && object ? <Tag x={CENTER.x} y={CENTER.y + 94 - (theme.size(14) - 14) * 2.2} w={300} size={14}>{object.name[locale]}</Tag> : null}
           <Tag x={12} y={10} w={260} align="left" tone="dark" size={17}>{size}</Tag>
           <Ruler config={config} locale={locale} zoom={zoom} min={min} max={max} />
           <Art x={CENTER.x - 14} y={RULER - 2} w={28} h={74} origin={[-14, 0]}>

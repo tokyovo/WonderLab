@@ -1,8 +1,8 @@
-import { ORBIT_STEP, orbitEngine, type LabOf, type Locale, type OrbitView } from "@wonderlab/shared";
+import { ORBIT_STEP, orbitEngine, type LabOf, type OrbitView } from "@wonderlab/shared";
 import { useEffect, useRef, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, ClipPath, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
-import { Art, blend, brighten, clamp, DragPad, LabButton, LabFrame, Layer, Row, say, scatter, Scene, Tag, W, type Point } from "./kit.tsx";
+import { Art, blend, brighten, clamp, DragPad, LabButton, LabFrame, Layer, Reading, Row, say, scatter, Scene, W, type Point } from "./kit.tsx";
 import { buzz, interpolate, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -70,65 +70,72 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
   const mover = sunInside
     ? view === "season" ? say(locale, "Drag the Earth", "Kéo Trái Đất") : say(locale, "Drag Saturn", "Kéo Sao Thổ")
     : say(locale, "Drag the Moon", "Kéo Mặt Trăng");
+  const boxes =
+    view === "eclipse"
+      ? say(locale, "Top box: seen from Earth. Bottom box: most months the Moon misses.", "Ô trên: nhìn từ Trái Đất. Ô dưới: đa số tháng, Mặt Trăng đi lệch.")
+      : view === "season" ? say(locale, "In the box: the north.", "Trong ô: bán cầu Bắc.")
+      : view === "tilt" ? say(locale, "In the box: through a telescope.", "Trong ô: nhìn qua kính thiên văn.")
+      : view === "tide" ? say(locale, "In the box: the beach.", "Trong ô: bãi biển.")
+      : say(locale, "In the box: seen from Earth.", "Trong ô: nhìn từ Trái Đất.");
   const glow = <Halo x={sunInside ? C.x : 394} y={C.y} loop={twinkle} small={sunInside} />;
 
   return (
     <LabFrame
       locale={locale} status={status} onReset={reset}
       scene={
-        <Scene
-          height={H} background={back}
-          label={`${status}. ${mover}. ${deg}°${view === "eclipse" ? say(locale, ". A side view shows the Moon's real path is tilted, so most months it misses the shadow", ". Hình nhìn ngang cho thấy đường đi thật của Mặt Trăng bị nghiêng, nên đa số các tháng nó đi lệch khỏi bóng") : ""}`}
-          overlay={
-            <DragPad
-              testID="lab-body" h={H} onMove={follow} onEnd={letGo}
-              claims={(p) => Math.abs(Math.hypot(p.x - C.x, p.y - C.y) - R) < 38}
-              spoken={{ label: mover, value: status }} onAdjust={(d) => step(d * 3)()}
-            />
-          }
-        >
-          <Art h={H}>
-            {STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.7 + r} fill={i % 6 ? "#fff" : "#FFE8A3"} opacity={0.75} />)}
-          </Art>
-          {glow}
-          <Art h={H}>
-            {sunInside ? null : <Path d={`M330 ${C.y - 40} H130 M322 ${C.y} H120 M330 ${C.y + 40} H130`} stroke="#FFD166" strokeWidth={2} strokeDasharray="2 12" strokeLinecap="round" opacity={0.6} />}
-            <Circle cx={C.x} cy={C.y} r={R} fill="none" stroke="#fff" strokeWidth={2} strokeDasharray="5 8" opacity={0.55} />
-          </Art>
-          {view === "tide" ? <Water deg={deg} turn={clockwise} /> : null}
-          {view === "eclipse" ? <Shadow x={C.x} r={25} length={210} /> : null}
-          {sunInside ? null : <Earth x={C.x} y={C.y} />}
-          <Layer x={C.x} y={C.y} w={0.01} h={0.01} rotate={clockwise}>
-            <Layer x={R} y={0} w={0.01} h={0.01} rotate={sunInside ? 0 : turn}>
-              {view === "eclipse" ? <Shadow x={0} r={12} length={70} /> : null}
-              <Art x={-30} y={-30} w={60} h={60} origin={[-30, -30]} scale={Animated.add(1, sway(twinkle, 0.05))}>
-                <Circle r={27} fill="#fff" opacity={0.12} />
-                <Circle r={27} fill="none" stroke={brighten(accent)} strokeWidth={2.5} strokeDasharray="4 5" />
-              </Art>
-              {sunInside ? null : <MoonBall r={14} />}
-            </Layer>
-            {sunInside ? (
-              <>
-                <Layer x={R} y={0} w={0.01} h={0.01} rotate={turn}>
-                  {view === "season" ? <LeaningEarth /> : <SmallSaturn />}
-                </Layer>
-                {/* Night is always on the side away from the Sun. */}
-                <Art x={R - 20} y={-20} w={40} h={40} origin={[-20, -20]}>
-                  <Path d={view === "season" ? "M0 -17 A17 17 0 0 1 0 17 Z" : "M0 -13 A13 13 0 0 1 0 13 Z"} fill="#080B20" opacity={0.6} />
+        <>
+          <Reading>{`👆 ${mover}. ${boxes}`}</Reading>
+          <Scene
+            height={H} background={back}
+            label={`${status}. ${mover}. ${boxes} ${deg}°${view === "eclipse" ? say(locale, ". A side view shows the Moon's real path is tilted, so most months it misses the shadow", ". Hình nhìn ngang cho thấy đường đi thật của Mặt Trăng bị nghiêng, nên đa số các tháng nó đi lệch khỏi bóng") : ""}`}
+            overlay={
+              <DragPad
+                testID="lab-body" h={H} onMove={follow} onEnd={letGo}
+                claims={(p) => Math.abs(Math.hypot(p.x - C.x, p.y - C.y) - R) < 38}
+                spoken={{ label: mover, value: status }} onAdjust={(d) => step(d * 3)()}
+              />
+            }
+          >
+            <Art h={H}>
+              {STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.7 + r} fill={i % 6 ? "#fff" : "#FFE8A3"} opacity={0.75} />)}
+            </Art>
+            {glow}
+            <Art h={H}>
+              {sunInside ? null : <Path d={`M330 ${C.y - 40} H130 M322 ${C.y} H120 M330 ${C.y + 40} H130`} stroke="#FFD166" strokeWidth={2} strokeDasharray="2 12" strokeLinecap="round" opacity={0.6} />}
+              <Circle cx={C.x} cy={C.y} r={R} fill="none" stroke="#fff" strokeWidth={2} strokeDasharray="5 8" opacity={0.55} />
+            </Art>
+            {view === "tide" ? <Water deg={deg} turn={clockwise} /> : null}
+            {view === "eclipse" ? <Shadow x={C.x} r={25} length={210} /> : null}
+            {sunInside ? null : <Earth x={C.x} y={C.y} />}
+            <Layer x={C.x} y={C.y} w={0.01} h={0.01} rotate={clockwise}>
+              <Layer x={R} y={0} w={0.01} h={0.01} rotate={sunInside ? 0 : turn}>
+                {view === "eclipse" ? <Shadow x={0} r={12} length={70} /> : null}
+                <Art x={-30} y={-30} w={60} h={60} origin={[-30, -30]} scale={Animated.add(1, sway(twinkle, 0.05))}>
+                  <Circle r={27} fill="#fff" opacity={0.12} />
+                  <Circle r={27} fill="none" stroke={brighten(accent)} strokeWidth={2.5} strokeDasharray="4 5" />
                 </Art>
-              </>
+                {sunInside ? null : <MoonBall r={14} />}
+              </Layer>
+              {sunInside ? (
+                <>
+                  <Layer x={R} y={0} w={0.01} h={0.01} rotate={turn}>
+                    {view === "season" ? <LeaningEarth /> : <SmallSaturn />}
+                  </Layer>
+                  {/* Night is always on the side away from the Sun. */}
+                  <Art x={R - 20} y={-20} w={40} h={40} origin={[-20, -20]}>
+                    <Path d={view === "season" ? "M0 -17 A17 17 0 0 1 0 17 Z" : "M0 -13 A13 13 0 0 1 0 13 Z"} fill="#080B20" opacity={0.6} />
+                  </Art>
+        
+        </>
             ) : (
               // A dot marks the one side that always faces Earth.
               <Layer x={R - 13.5} y={-2.5} w={5} h={5} style={{ borderRadius: 9, backgroundColor: "#EF476F" }} />
             )}
           </Layer>
-          <Tag x={12} y={8} w={150} align="left" tone="plain" size={12}>
-            {view === "season" ? say(locale, "In the north", "Ở bán cầu Bắc") : view === "tilt" ? say(locale, "In a telescope", "Qua kính thiên văn") : view === "tide" ? say(locale, "At the beach", "Ở bãi biển") : say(locale, "Seen from Earth", "Nhìn từ Trái Đất")}
-          </Tag>
-          {view === "eclipse" ? <TiltedPath deg={deg} locale={locale} /> : null}
+          {view === "eclipse" ? <TiltedPath deg={deg} /> : null}
           <Inset view={view} deg={deg} lit={reading.lit} />
-          <Tag x={350} y={8} w={170} align="right" tone="plain" size={12}>{`👆 ${mover}`}</Tag>
         </Scene>
+        </>
       }
     >
       <Row>
@@ -209,22 +216,19 @@ function Water({ deg, turn }: { deg: number; turn: Animated.AnimatedInterpolatio
 
 // Seen from the side, the Moon's real path leans. In most months it passes over
 // or under the shadows (the pale Moon). The scene itself shows a month when it lines up.
-function TiltedPath({ deg, locale }: { deg: number; locale: Locale }) {
+function TiltedPath({ deg }: { deg: number }) {
   const along = Math.cos(deg * RAD) * 40;
   const lean = Math.cos(deg * RAD) * 17;
   return (
-    <>
-      <Tag x={6} y={168} w={118} align="left" tone="plain" size={12}>{say(locale, "Most months the Moon misses", "Đa số tháng, Trăng đi lệch")}</Tag>
-      <Art x={10} y={222} w={108} h={76} origin={[-54, -38]}>
-        <Rect x={-52} y={-36} width={104} height={72} rx={16} fill="#1B1B45" stroke="#fff" strokeWidth={2.5} />
-        <Path d="M0 -7 L-50 -4 V4 L0 7 Z" fill="#000" opacity={0.7} />
-        <Path d="M-46 0 H50" stroke="#FFD166" strokeWidth={1.5} strokeDasharray="2 5" />
-        <Path d="M-43 18 L43 -18" stroke="#C8B6FF" strokeWidth={2.5} strokeLinecap="round" />
-        <Path d="M50 -9 A9 9 0 0 0 50 9 Z" fill="#FFB703" />
-        <Circle r={8} fill="#2E86DE" stroke="#9BD7FF" strokeWidth={1.5} />
-        <Circle cx={along} cy={-lean} r={5} fill="#FFF8DC" stroke="#454B6B" strokeWidth={1.5} />
-      </Art>
-    </>
+    <Art x={10} y={222} w={108} h={76} origin={[-54, -38]}>
+      <Rect x={-52} y={-36} width={104} height={72} rx={16} fill="#1B1B45" stroke="#fff" strokeWidth={2.5} />
+      <Path d="M0 -7 L-50 -4 V4 L0 7 Z" fill="#000" opacity={0.7} />
+      <Path d="M-46 0 H50" stroke="#FFD166" strokeWidth={1.5} strokeDasharray="2 5" />
+      <Path d="M-43 18 L43 -18" stroke="#C8B6FF" strokeWidth={2.5} strokeLinecap="round" />
+      <Path d="M50 -9 A9 9 0 0 0 50 9 Z" fill="#FFB703" />
+      <Circle r={8} fill="#2E86DE" stroke="#9BD7FF" strokeWidth={1.5} />
+      <Circle cx={along} cy={-lean} r={5} fill="#FFF8DC" stroke="#454B6B" strokeWidth={1.5} />
+    </Art>
   );
 }
 

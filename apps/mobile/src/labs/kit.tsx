@@ -20,6 +20,7 @@ import { formatNumber, formatStep, say, withUnit } from "./words.ts";
 export { formatNumber, formatStep, say, withUnit };
 export const W = 360;
 export const INK = "#1D2338";
+export const NIGHT = "#12162F";
 const ScaleContext = createContext(1);
 export const useScale = () => useContext(ScaleContext);
 
@@ -97,6 +98,17 @@ export function LabFrame({ scene, status, onReset, locale, children }: { scene: 
         </View>
         {children}
       </View>
+    </View>
+  );
+}
+
+// A reading above the picture, so long words never cover the art. The scene's
+// spoken label already has it.
+export function Reading({ children }: { children: string }) {
+  const { theme } = useApp();
+  return (
+    <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ backgroundColor: NIGHT, paddingHorizontal: 16, paddingTop: 9, paddingBottom: 8 }}>
+      <Text testID="lab-reading" style={{ color: "#fff", fontSize: theme.size(15), lineHeight: theme.size(20), fontWeight: "700" }}>{children}</Text>
     </View>
   );
 }

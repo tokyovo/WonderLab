@@ -1,7 +1,7 @@
 import { tuneEngine, type LabOf, type TuneConfig, type TuneReading } from "@wonderlab/shared";
 import { memo, useMemo } from "react";
 import { Path, Rect } from "react-native-svg";
-import { Art, clamp, formatNumber, formatStep, LabFrame, Layer, Scene, Slider, Tag, visibleColor, W, withUnit } from "./kit.tsx";
+import { Art, clamp, formatNumber, formatStep, LabFrame, Layer, NIGHT, Reading, Scene, Slider, visibleColor, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, useReducedMotion, useSpring } from "./motion.ts";
 import { SCENES } from "./scenes/index.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -52,18 +52,20 @@ export function TuneLab({ lab, locale, accent, onMission }: LabProps<LabOf<"tune
     <LabFrame
       locale={locale} status={status} onReset={reset}
       scene={
-        <Scene height={H} background="#12162F" label={`${status}. ${output.name[locale]}: ${shown}`}>
-          <Layer x={0} y={0} w={W} h={300} style={{ overflow: "hidden" }}>
-            {Picture ? (
-              <Picture values={input.values} fractions={fractions} level={level} band={reading.band} bandCount={bands.length} mood={band?.mood ?? "low"} icon={config.icon} accent={accent} reducedMotion={reduced} />
-            ) : null}
-          </Layer>
-          <Tag x={10} y={8} w={300} align="left" tone="dark" size={14}>{`${output.name[locale]}: ${shown}`}</Tag>
-          <Bands config={config} />
-          <Art x={BAR.x - 13} y={BAR.y - 16} w={26} h={24} origin={[-13, 0]} dx={mapTo(pointer, [0, 1], [0, BAR.w])}>
-            <Path d="M-10 2 H10 L0 19 Z" fill="#fff" stroke="#12162F" strokeWidth={2.5} strokeLinejoin="round" />
-          </Art>
-        </Scene>
+        <>
+          <Reading>{`${output.name[locale]}: ${shown}`}</Reading>
+          <Scene height={H} background={NIGHT} label={`${status}. ${output.name[locale]}: ${shown}`}>
+            <Layer x={0} y={0} w={W} h={300} style={{ overflow: "hidden" }}>
+              {Picture ? (
+                <Picture values={input.values} fractions={fractions} level={level} band={reading.band} bandCount={bands.length} mood={band?.mood ?? "low"} icon={config.icon} accent={accent} reducedMotion={reduced} />
+              ) : null}
+            </Layer>
+            <Bands config={config} />
+            <Art x={BAR.x - 13} y={BAR.y - 16} w={26} h={24} origin={[-13, 0]} dx={mapTo(pointer, [0, 1], [0, BAR.w])}>
+              <Path d="M-10 2 H10 L0 19 Z" fill="#fff" stroke={NIGHT} strokeWidth={2.5} strokeLinejoin="round" />
+            </Art>
+          </Scene>
+        </>
       }
     >
       {sliders.map((s, i) => (
