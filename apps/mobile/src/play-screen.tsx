@@ -1,6 +1,6 @@
 // The player: Guess, Play, Discover, Prove, then a reward. player.ts decides
 // what each tap does. This file draws it.
-import { dayNumber, type Wonder } from "@wonderlab/shared";
+import { dayNumber, getTopicBySlug, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { type ComponentRef, useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
 import { Animated, PanResponder, Pressable, ScrollView, View } from "react-native";
@@ -14,7 +14,8 @@ import { advance, guessResult, missionsOf, starsFor, type Attempt, type Choice, 
 import { openWonder, starsOf } from "./progress.ts";
 import { Question } from "./question.tsx";
 import { MIN_TOUCH, RADIUS, SPACE, type World } from "./theme.ts";
-import { BigButton, Button, Emoji, Stars, Txt } from "./ui.tsx";
+import { StoryStage, useStageAspect } from "./story-stage.tsx";
+import { BigButton, Button, Emoji, Illustration, Stars, Txt } from "./ui.tsx";
 import { useNextStep } from "./use-next-step.ts";
 import { WonderIcon, openArticle } from "./wonder-card.tsx";
 
@@ -313,6 +314,8 @@ function StoryStep({
   const { locale } = useApp();
   const t = UI[locale];
   const story = wonder.story[card - 1];
+  const topic = getTopicBySlug(wonder.slug);
+  const aspect = useStageAspect();
   const last = card === wonder.story.length;
   return (
     <View style={{ gap: SPACE.lg, flexGrow: 1 }}>
@@ -328,16 +331,22 @@ function StoryStep({
         <StoryCard testID={`story-${card}`}>
           {story ? (
             <>
-              <Emoji size={92}>{story.icon}</Emoji>
-              <Txt size={25} bold role="header" style={{ textAlign: "center" }}>
-                {story.title[locale]}
-              </Txt>
-              <Txt size={19} style={{ textAlign: "center" }}>
-                {story.body[locale]}
-              </Txt>
+              {card === 1 && topic ? (
+                <Illustration svg={topic.illustrationSvg} aspect={aspect} />
+              ) : (
+                <StoryStage icon={story.icon} card={card} world={world} />
+              )}
+              <CardText>
+                <Txt size={25} bold role="header" style={{ textAlign: "center" }}>
+                  {story.title[locale]}
+                </Txt>
+                <Txt size={19} style={{ textAlign: "center" }}>
+                  {story.body[locale]}
+                </Txt>
+              </CardText>
             </>
           ) : (
-            <GuessCard wonder={wonder} guess={guess} />
+            <GuessCard wonder={wonder} guess={guess} world={world} />
           )}
         </StoryCard>
       </Swipe>
@@ -362,9 +371,7 @@ function StoryCard({ children, testID }: { children: ReactNode; testID: string }
       style={{
         flexGrow: 1,
         minHeight: 360,
-        justifyContent: "center",
-        gap: SPACE.lg,
-        padding: SPACE.xl,
+        padding: SPACE.sm,
         borderRadius: 32,
         borderWidth: theme.highContrast ? 2 : 0,
         borderColor: theme.palette.ink,
@@ -376,22 +383,28 @@ function StoryCard({ children, testID }: { children: ReactNode; testID: string }
   );
 }
 
+function CardText({ children }: { children: ReactNode }) {
+  return <View style={{ flexGrow: 1, justifyContent: "center", gap: SPACE.lg, padding: SPACE.lg }}>{children}</View>;
+}
+
 // Says only what the app knows: the choice, and the true answer.
-function GuessCard({ wonder, guess }: { wonder: Wonder; guess: Choice }) {
+function GuessCard({ wonder, guess, world }: { wonder: Wonder; guess: Choice; world: World }) {
   const { locale } = useApp();
   const t = UI[locale];
   const result = guessResult(wonder.guess, guess);
   return (
-    <View testID={result.right ? "guess-was-right" : "guess-was-wrong"} style={{ gap: SPACE.lg }}>
-      <Emoji size={80}>{result.right ? "🎯" : "😮"}</Emoji>
-      <Txt size={25} bold role="header" style={{ textAlign: "center" }}>
-        {result.right ? t.guessTitleRight : t.guessTitleWrong}
-      </Txt>
-      {result.right ? null : <Fact label={t.youGuessed} text={result.guessed[locale]} />}
-      <Fact label={t.theAnswer} text={result.answer[locale]} strong />
-      <Txt size={19} style={{ textAlign: "center" }}>
-        {wonder.guess.why[locale]}
-      </Txt>
+    <View testID={result.right ? "guess-was-right" : "guess-was-wrong"} style={{ flexGrow: 1 }}>
+      <StoryStage icon={result.right ? "🎯" : "😮"} card={0} world={world} />
+      <CardText>
+        <Txt size={25} bold role="header" style={{ textAlign: "center" }}>
+          {result.right ? t.guessTitleRight : t.guessTitleWrong}
+        </Txt>
+        {result.right ? null : <Fact label={t.youGuessed} text={result.guessed[locale]} />}
+        <Fact label={t.theAnswer} text={result.answer[locale]} strong />
+        <Txt size={19} style={{ textAlign: "center" }}>
+          {wonder.guess.why[locale]}
+        </Txt>
+      </CardText>
     </View>
   );
 }
