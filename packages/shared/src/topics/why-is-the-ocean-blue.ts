@@ -29,7 +29,7 @@ export const whyIsTheOceanBlue = defineTopic({
       },
       explanation: {
         en: "Water takes in red light more than blue light.",
-        vi: "Nước nhận ánh đỏ nhiều hơn ánh xanh.",
+        vi: "Nước hút ánh sáng đỏ nhiều hơn ánh sáng xanh lam.",
       },
     },
     {
@@ -40,7 +40,7 @@ export const whyIsTheOceanBlue = defineTopic({
       },
       explanation: {
         en: "Water molecules and tiny particles redirect some blue light.",
-        vi: "Phân tử nước và hạt nhỏ đổi hướng một phần ánh xanh.",
+        vi: "Phân tử nước và các hạt li ti làm một phần ánh sáng xanh lam đổi hướng.",
       },
     },
     {
@@ -51,7 +51,7 @@ export const whyIsTheOceanBlue = defineTopic({
       },
       explanation: {
         en: "Deep clear water looks bluer because red light is gone.",
-        vi: "Nước sâu trong trông xanh hơn vì ánh đỏ đã mất.",
+        vi: "Nước sâu và trong thì trông xanh hơn, vì ánh đỏ đã mất.",
       },
     },
   ],
@@ -61,8 +61,8 @@ export const whyIsTheOceanBlue = defineTopic({
       reality: "Reflection adds some blue, but clear water itself absorbs red light and returns more blue. Seen through a tube of pure water 3 meters long, plain light looks faintly blue, with no sky in sight.",
     },
     vi: {
-      myth: "Đại dương xanh vì phản chiếu bầu trời.",
-      reality: "Phản chiếu thêm một phần xanh, nhưng nước trong tự hấp thụ ánh đỏ và trả lại nhiều xanh hơn. Nhìn ánh sáng qua một ống nước tinh khiết dài 3 mét vẫn thấy hơi xanh, dù chẳng có bầu trời nào.",
+      myth: "Đại dương xanh vì phản chiếu màu bầu trời.",
+      reality: "Bầu trời phản chiếu góp thêm chút màu xanh, nhưng chính nước trong hút ánh đỏ và trả lại nhiều ánh xanh lam hơn. Nhìn ánh sáng qua một ống nước tinh khiết dài 3 mét vẫn thấy hơi xanh, dù chẳng có bầu trời nào.",
     },
   },
   prediction: {
@@ -79,12 +79,12 @@ export const whyIsTheOceanBlue = defineTopic({
     vi: {
       question: "Đoán trước: vì sao biển xanh?",
       choices: [
-        "Chỉ phản chiếu trời",
-        "Nước hấp thụ đỏ và trả lại nhiều xanh",
-        "Muối là sơn xanh",
+        "Biển chỉ phản chiếu bầu trời",
+        "Nước hút ánh đỏ và trả lại nhiều ánh xanh",
+        "Muối là sơn màu xanh",
       ],
       correctIndex: 1,
-      explanation: "Nước hấp thụ bước sóng đỏ mạnh hơn, nên nhiều ánh xanh trở lại mắt hơn.",
+      explanation: "Nước hút ánh sáng đỏ mạnh hơn, nên nhiều ánh xanh lam quay lại mắt ta hơn.",
     },
   },
   coReadPrompts: {
@@ -95,8 +95,8 @@ export const whyIsTheOceanBlue = defineTopic({
     ],
     vi: [
       "Hôm nay biển có cùng màu xanh với trời không?",
-      "Hồ bơi sâu màu gì?",
-      "Điều gì làm nước ven bờ xanh lục hoặc nâu?",
+      "Hồ bơi sâu trông có màu gì?",
+      "Điều gì làm nước ven bờ có màu xanh lục hoặc nâu?",
     ],
   },
   content: {
@@ -192,7 +192,7 @@ export const whyIsTheOceanBlue = defineTopic({
       deep_dive: {
         title: "Inherent optical properties of seawater",
         dek: "Absorption and backscatter spectra set ocean color.",
-        body: "Ocean color is an inverse problem: from the light that leaves the water, scientists work out what is in it. That light depends on absorption a(λ) and backscattering bb(λ).\n\nPure water already has a strong bias. Laboratory measurements put its lowest absorption near 420 nanometers. There, light could cross about 220 meters of pure water before fading to roughly a third of its strength. At 700 nanometers the distance is only about 1.6 meters. A red sponge seen through five extra meters of clear water looks drained of red. The cause is molecular. Water molecules vibrate in the infrared, and faint overtones of those vibrations reach into the red. Heavy water is the test. Its heavier hydrogen shifts the overtones out of the visible range, and it is colorless.\n\nEverything else in the sea edits that blue. Scattering by water molecules favors shorter waves, while scattering by particles changes less with wavelength. Chlorophyll absorbs near 440 and 675 nanometers. Colored dissolved organic matter and non-living particles absorb most strongly in the blue. Algorithms use these fingerprints to estimate what the water holds from satellite spectra. In the first six years of NASA's SeaWiFS record, the least chlorophyll was found west of Easter Island: about 0.019 milligrams in a cubic meter of seawater.\n\nColor may also be an early climate signal. Over 20 years of data from the Aqua satellite, 40% of the ocean surface shows a significant color trend, and low-latitude oceans have become greener. Chlorophyll alone shows a clear trend in a much smaller area. The cause is not settled. More drifting debris, more zooplankton, or more dissolved matter could each play a part.\n\nUncertainties are larger in optically complex coastal water, including the monsoon-fed shelves off Vietnam. There, mud, plankton, and dissolved matter overlap, and one spectrum can have more than one explanation.",
+        body: "Ocean color is an inverse problem: from the light that leaves the water, scientists work out what is in it. That light depends on absorption a(λ) and backscattering bb(λ).\n\nPure water already has a strong bias. In a widely used 1997 laboratory measurement, pure water absorbed visible light least near 420 nanometers. By those numbers, such light could cross about 220 meters of pure water before fading to roughly a third of its strength. At 700 nanometers the distance is only about 1.6 meters. A red sponge seen through five extra meters of clear water looks drained of red. The cause is molecular. Water molecules vibrate in the infrared, and faint overtones of those vibrations reach into the red. Heavy water is the test. Its heavier hydrogen shifts the overtones out of the visible range, and it is colorless.\n\nEverything else in the sea edits that blue. Scattering by water molecules favors shorter waves, while scattering by particles changes less with wavelength. Chlorophyll absorbs near 440 and 675 nanometers. Colored dissolved organic matter and non-living particles absorb most strongly in the blue. Algorithms use these fingerprints to estimate what the water holds from satellite spectra. In the first six years of NASA's SeaWiFS record, the least chlorophyll was found west of Easter Island: about 0.019 milligrams in a cubic meter of seawater.\n\nColor may also be an early climate signal. Over 20 years of data from the Aqua satellite, 40% of the ocean surface shows a significant color trend, and low-latitude oceans have become greener. Chlorophyll alone shows a clear trend in a much smaller area. The cause is not settled. More drifting bits of dead matter, more zooplankton, or more dissolved matter could each play a part.\n\nUncertainties are larger in optically complex coastal water, including the monsoon-fed shelves off Vietnam. There, mud, plankton, and dissolved matter overlap, and one spectrum can have more than one explanation.",
         keyTakeaways: [
           "Ocean color depends on absorption and backscatter spectra.",
           "Pure water already prefers to return blue.",
@@ -220,25 +220,25 @@ export const whyIsTheOceanBlue = defineTopic({
     vi: {
       kids: {
         title: "Vì sao đại dương màu xanh?",
-        dek: "Nước nuốt ánh đỏ và gửi nhiều ánh xanh trở lại.",
-        body: "Nếu nhìn biển sâu hoặc hồ sâu, nước thường màu xanh. Đó không chỉ là gương của bầu trời. Bản thân nước hút ánh đỏ nhiều hơn ánh xanh.\n\nÁnh xanh đi xa hơn và có thể nảy về mắt. Gần bờ, cát, cây và bùn có thể làm nước xanh lục hoặc nâu. Ngoài khơi nước trong và sâu, màu xanh thắng. Các nhà khoa học còn đọc màu biển từ vệ tinh, vì những sinh vật phù du tí hon chứa diệp lục làm nước xanh lục hơn.",
+        dek: "Nước hút mất ánh đỏ và gửi nhiều ánh xanh lam trở lại mắt bạn.",
+        body: "Khi nhìn biển sâu hay hồ bơi sâu, ta thường thấy nước màu xanh. Đó không chỉ vì mặt nước soi bóng bầu trời. Bản thân nước hút ánh sáng đỏ nhiều hơn ánh sáng xanh lam.\n\nÁnh xanh lam đi được xa hơn và có thể dội trở lại mắt bạn. Gần bờ, cát, cây cỏ và bùn có thể làm nước ngả xanh lục hoặc nâu. Ngoài khơi, nơi nước trong và sâu, màu xanh lam chiếm ưu thế. Các nhà khoa học còn xem màu biển từ vệ tinh, vì những thực vật phù du tí hon trôi nổi làm nước xanh lục hơn.",
         keyTakeaways: [
           "Nước hấp thụ ánh đỏ nhiều hơn ánh xanh.",
-          "Nước sâu trong trông xanh.",
-          "Bùn và cây có thể đổi màu nước ven bờ.",
+          "Nước sâu và trong thì có màu xanh lam.",
+          "Bùn và cây cỏ có thể làm nước ven bờ đổi màu.",
         ],
         didYouKnow: "Nhìn qua một ống nước tinh khiết dài 3 mét, ta thấy màu hơi xanh.",
         quiz: {
-          question: "Vì sao nước biển sâu trong trông xanh?",
+          question: "Vì sao nước biển sâu và trong lại có màu xanh?",
           choices: [
-            "Cá sơn màu",
-            "Nước hấp thụ đỏ và trả lại nhiều xanh",
+            "Cá sơn màu cho biển",
+            "Nước hút ánh đỏ và trả lại nhiều ánh xanh",
             "Muối màu xanh",
           ],
           correctIndex: 1,
           explanation: "Nước hấp thụ ánh đỏ mạnh hơn ánh xanh.",
         },
-        previewQuestion: "Màu xanh biển có chỉ là phản chiếu trời không?",
+        previewQuestion: "Có phải biển xanh chỉ vì phản chiếu bầu trời không?",
         tryAtHome: {
           title: "Cốc nước trong, biển xanh",
           materials: [
@@ -253,25 +253,25 @@ export const whyIsTheOceanBlue = defineTopic({
       },
       explorer: {
         title: "Nước, hấp thụ, và màu đại dương",
-        dek: "Nước trong là bộ lọc chọn lọc, không chỉ là gương trời.",
-        body: "Nước tinh khiết hấp thụ ánh sáng nhìn thấy yếu, nhưng không đều. Hấp thụ tăng về phía đỏ. Trong nước sâu trong, photon đỏ biến mất trước, rồi cam và vàng. Ánh xanh dễ tán xạ trở ra hơn.\n\nBầu trời vẫn góp phần. Ngày nhiều mây, biển có thể xám vì ít ánh sáng mạnh tới. Gần bờ, diệp lục trong phù du làm nước xanh lục, còn trầm tích làm nâu. Bản đồ màu biển từ vệ tinh dùng các sắc ấy để theo dõi tảo nở. Nước ven bờ Biển Đông của Việt Nam đổi màu theo dòng chảy mùa gió và phù du.",
+        dek: "Nước trong là một bộ lọc màu, không chỉ là tấm gương soi bầu trời.",
+        body: "Nước tinh khiết hấp thụ ánh sáng nhìn thấy rất yếu, nhưng không đều nhau. Càng về phía đỏ, nước hấp thụ càng mạnh. Trong nước sâu và trong, ánh đỏ biến mất trước, rồi đến cam và vàng. Ánh xanh lam dễ bị tán xạ và quay trở ra hơn.\n\nBầu trời vẫn góp phần. Vào ngày nhiều mây, biển có thể trông xám vì ít ánh sáng chiếu tới. Gần bờ, diệp lục trong thực vật phù du làm nước xanh lục, còn bùn cát làm nước ngả nâu. Các bản đồ màu biển từ vệ tinh dựa vào những sắc màu ấy để theo dõi tảo nở hoa. Vùng biển ven bờ Việt Nam đổi màu theo nước sông đổ ra vào mùa mưa và theo lượng phù du.",
         keyTakeaways: [
           "Nước hấp thụ mạnh hơn ở phía đỏ.",
-          "Phản chiếu trời có thật nhưng chưa đủ.",
-          "Phù du và trầm tích đổi màu nước ven bờ.",
+          "Bầu trời có phản chiếu thật, nhưng đó chưa phải toàn bộ câu chuyện.",
+          "Phù du và bùn cát làm nước ven bờ đổi màu.",
         ],
-        didYouKnow: "Đại dương mở thường xanh thẫm nhất nơi nước trong và sâu.",
+        didYouKnow: "Giữa đại dương, nước xanh thẫm nhất ở nơi vừa trong vừa sâu.",
         quiz: {
-          question: "Điều gì chủ yếu làm nước sâu trong hóa xanh?",
+          question: "Nguyên nhân chính nào làm nước sâu và trong có màu xanh?",
           choices: [
             "Tinh thể muối xanh",
-            "Hấp thụ ưu tiên ánh đỏ",
+            "Nước hấp thụ ánh đỏ mạnh hơn",
             "Sơn từ tàu",
           ],
           correctIndex: 1,
-          explanation: "Bước sóng đỏ bị hấp thụ trước, còn lại ánh trả về màu xanh.",
+          explanation: "Ánh đỏ bị hấp thụ trước, nên ánh sáng quay trở lại nghiêng về xanh lam.",
         },
-        previewQuestion: "Ngoài bầu trời, điều gì nhuộm màu biển?",
+        previewQuestion: "Ngoài bầu trời, điều gì còn tạo nên màu biển?",
         tryAtHome: {
           title: "Trà như bộ lọc màu",
           materials: [
@@ -280,57 +280,57 @@ export const whyIsTheOceanBlue = defineTopic({
           ],
           steps: [
             "Nhìn giấy trắng qua nước thường.",
-            "Nhìn qua trà. Màu ấm cho thấy chất lỏng có thể lọc một số bước sóng hơn bước sóng khác.",
+            "Nhìn qua trà. Màu nâu vàng cho thấy chất lỏng có thể giữ lại màu này nhiều hơn màu khác.",
           ],
         },
       },
       adult: {
         title: "Vì sao nước biển trông xanh",
-        dek: "Hấp thụ, tán xạ, và những gì hòa tan hoặc lơ lửng trong nước.",
-        body: "Hỏi vì sao đại dương xanh thì câu trả lời gương trời là chưa đủ. Phân tử nước hấp thụ ánh đỏ nhiều hơn ánh xanh. Qua vài mét nước trong, phía đỏ của ánh nắng bị lấy đi, nên ánh trở lại nghiêng về xanh. Tán xạ kiểu Rayleigh của phân tử nước thêm một phần xanh nhỏ hơn.\n\nPhản chiếu ánh trời có thể nhuộm mặt nước, nhất là góc nhìn sượt, nhưng người lặn nhìn xuống vẫn thấy xanh vì cột nước. Diệp lục, chất hữu cơ hòa tan có màu, và trầm tích đẩy nước ven bờ sang lục hoặc nâu. Nhà khoa học viễn thám, trong đó nhiều nhà hải dương học nữ, đảo phổ ấy để ước lượng phù du. Lũ Mekong có thể nhuộm bờ nam, nhắc rằng xanh là màu nền của nước trong, không phải lớp sơn phổ quát.",
+        dek: "Hấp thụ, tán xạ, và những gì hòa tan hay lơ lửng trong nước.",
+        body: "Nếu chỉ nói đại dương xanh vì soi bóng bầu trời thì chưa đủ. Phân tử nước hấp thụ ánh đỏ nhiều hơn ánh xanh lam. Qua vài mét nước trong, phần đỏ của ánh nắng đã bị lấy đi, nên ánh sáng quay lại nghiêng về xanh lam. Tán xạ kiểu Rayleigh ở phân tử nước góp thêm một phần nhỏ hơn.\n\nÁnh sáng bầu trời phản chiếu có thể nhuộm màu mặt nước, nhất là khi nhìn xiên, nhưng thợ lặn nhìn xuống dưới vẫn thấy màu xanh, vì đó là màu của chính khối nước. Diệp lục, chất hữu cơ hòa tan có màu và bùn cát làm nước ven bờ ngả xanh lục hoặc nâu. Các nhà khoa học viễn thám, trong đó có nhiều nhà hải dương học nữ, dựa vào phổ màu ấy để ước tính lượng phù du. Sau mùa lũ, nước sông Mê Công có thể nhuộm màu vùng biển phía nam. Điều đó nhắc ta rằng xanh lam là màu nền của nước trong, chứ không phải lớp sơn phủ khắp mọi vùng biển.",
         keyTakeaways: [
-          "Nước hấp thụ lấy ánh đỏ trước.",
-          "Phản chiếu trời là phần phụ với cột nước.",
-          "Sinh học và trầm tích điều khiển nhiều màu ven bờ.",
+          "Nước hấp thụ ánh đỏ trước tiên.",
+          "Với màu của khối nước, bầu trời phản chiếu chỉ là phần phụ.",
+          "Sinh vật và bùn cát quyết định phần lớn màu nước ven bờ.",
         ],
-        didYouKnow: "Băng tinh khiết có thể xanh vì lý do hấp thụ liên quan.",
+        didYouKnow: "Băng tinh khiết cũng có thể có màu xanh, vì một lý do hấp thụ tương tự.",
         quiz: {
-          question: "Vì sao phản chiếu trời chưa đủ để giải thích biển xanh?",
+          question: "Vì sao bầu trời phản chiếu chưa đủ để giải thích màu biển?",
           choices: [
-            "Trời không bao giờ xanh",
-            "Nước vẫn xanh khi nhìn xuống cột nước",
+            "Bầu trời không bao giờ xanh",
+            "Nhìn thẳng xuống lòng nước, ta vẫn thấy màu xanh",
             "Muối chặn mọi phản chiếu",
           ],
           correctIndex: 1,
-          explanation: "Cột nước tự lọc và trả lại ánh nghiêng về xanh.",
+          explanation: "Chính khối nước lọc ánh sáng và trả lại phần nghiêng về xanh lam.",
         },
-        previewQuestion: "Hấp thụ và phản chiếu chia việc thế nào?",
+        previewQuestion: "Hấp thụ và phản chiếu, mỗi bên góp phần thế nào?",
       },
       deep_dive: {
         title: "Tính chất quang học nội tại của nước biển",
-        dek: "Phổ hấp thụ và tán xạ ngược đặt màu đại dương.",
-        body: "Màu đại dương là một bài toán ngược: từ ánh sáng đi ra khỏi mặt nước, nhà khoa học suy ra trong nước có gì. Ánh sáng ấy phụ thuộc vào độ hấp thụ a(λ) và độ tán xạ ngược bb(λ).\n\nBản thân nước tinh khiết đã thiên hẳn về màu xanh. Đo trong phòng thí nghiệm, nước hấp thụ ít nhất ở bước sóng gần 420 nanomét. Ở đó, ánh sáng có thể đi khoảng 220 mét trong nước tinh khiết rồi mới yếu còn chừng một phần ba. Ở 700 nanomét, quãng đường ấy chỉ khoảng 1,6 mét. Một miếng bọt biển đỏ nhìn qua thêm năm mét nước trong trông như mất hết sắc đỏ. Nguyên nhân nằm ở phân tử. Phân tử nước dao động ở vùng hồng ngoại, và những họa âm yếu của dao động ấy lan sang vùng đỏ. Nước nặng là phép thử. Hydro nặng hơn đẩy các họa âm ra khỏi vùng nhìn thấy, nên nước nặng không có màu.\n\nMọi thứ khác trong biển đều chỉnh lại màu xanh ấy. Phân tử nước tán xạ mạnh hơn ở sóng ngắn, còn tán xạ của các hạt ít thay đổi theo bước sóng. Diệp lục hấp thụ gần 440 và 675 nanomét. Chất hữu cơ hòa tan có màu và các hạt không sống hấp thụ mạnh nhất ở vùng xanh lam. Thuật toán dựa vào những dấu vết này để ước tính các chất trong nước từ phổ vệ tinh. Trong sáu năm đầu của bộ số liệu SeaWiFS của NASA, nơi ít diệp lục nhất nằm ở phía tây đảo Phục Sinh: khoảng 0,019 miligam trong mỗi mét khối nước biển.\n\nMàu biển còn có thể là tín hiệu sớm của biến đổi khí hậu. Trong 20 năm dữ liệu từ vệ tinh Aqua, 40% mặt đại dương có xu hướng đổi màu rõ rệt, và các vùng biển vĩ độ thấp đã xanh lục hơn. Nếu chỉ xét diệp lục, vùng có xu hướng rõ nhỏ hơn nhiều. Nguyên nhân vẫn chưa ngã ngũ. Có thể do nhiều mảnh vụn trôi nổi hơn, nhiều động vật phù du hơn, hoặc nhiều chất hòa tan hơn.\n\nỞ vùng nước ven bờ phức tạp về quang học, độ bất định lớn hơn, kể cả trên thềm lục địa Việt Nam, nơi nhận nước sông theo mùa mưa. Ở đó, bùn, phù du và chất hòa tan chồng lên nhau, và một phổ có thể có nhiều cách giải thích.",
+        dek: "Phổ hấp thụ và phổ tán xạ ngược quyết định màu đại dương.",
+        body: "Màu đại dương là một bài toán ngược: từ ánh sáng đi ra khỏi mặt nước, nhà khoa học suy ra trong nước có gì. Ánh sáng ấy phụ thuộc vào độ hấp thụ a(λ) và độ tán xạ ngược bb(λ).\n\nBản thân nước tinh khiết đã thiên hẳn về màu xanh. Theo một phép đo năm 1997 vẫn được dùng rộng rãi, trong vùng nhìn thấy, nước tinh khiết hấp thụ ít nhất ở bước sóng gần 420 nanomét. Tính theo số liệu ấy, ánh sáng này có thể đi khoảng 220 mét trong nước tinh khiết rồi mới yếu còn chừng một phần ba. Ở 700 nanomét, quãng đường ấy chỉ khoảng 1,6 mét. Một miếng bọt biển đỏ nhìn qua thêm năm mét nước trong trông như mất hết sắc đỏ. Nguyên nhân nằm ở phân tử. Phân tử nước dao động ở vùng hồng ngoại, và những họa âm yếu của dao động ấy lan sang vùng đỏ. Nước nặng là phép thử. Hydro nặng hơn đẩy các họa âm ra khỏi vùng nhìn thấy, nên nước nặng không có màu.\n\nMọi thứ khác trong biển đều chỉnh lại màu xanh ấy. Phân tử nước tán xạ mạnh hơn ở sóng ngắn, còn tán xạ của các hạt ít thay đổi theo bước sóng. Diệp lục hấp thụ gần 440 và 675 nanomét. Chất hữu cơ hòa tan có màu và các hạt không sống hấp thụ mạnh nhất ở vùng xanh lam. Thuật toán dựa vào những dấu vết này để ước tính các chất trong nước từ phổ vệ tinh. Trong sáu năm đầu của bộ số liệu SeaWiFS của NASA, nơi ít diệp lục nhất nằm ở phía tây đảo Phục Sinh: khoảng 0,019 miligam trong mỗi mét khối nước biển.\n\nMàu biển còn có thể là tín hiệu sớm của biến đổi khí hậu. Trong 20 năm dữ liệu từ vệ tinh Aqua, 40% mặt đại dương có xu hướng đổi màu rõ rệt, và các vùng biển vĩ độ thấp đã xanh lục hơn. Nếu chỉ xét diệp lục, vùng có xu hướng rõ nhỏ hơn nhiều. Nguyên nhân vẫn chưa ngã ngũ. Có thể do nhiều vụn hữu cơ trôi nổi hơn, nhiều động vật phù du hơn, hoặc nhiều chất hòa tan hơn.\n\nỞ vùng nước ven bờ phức tạp về quang học, độ bất định lớn hơn, kể cả trên thềm lục địa Việt Nam, nơi nhận nước sông theo mùa mưa. Ở đó, bùn, phù du và chất hòa tan chồng lên nhau, và một phổ có thể có nhiều cách giải thích.",
         keyTakeaways: [
-          "Màu biển phụ thuộc phổ hấp thụ và tán xạ ngược.",
-          "Nước tinh khiết đã ưu tiên trả lại màu xanh.",
-          "Truy hồi ven bờ khó khi nhiều chất hấp thụ chồng nhau.",
+          "Màu biển phụ thuộc vào phổ hấp thụ và phổ tán xạ ngược.",
+          "Bản thân nước tinh khiết đã trả lại nhiều ánh xanh lam hơn.",
+          "Ở ven bờ rất khó tính ngược từ màu nước, vì nhiều chất hấp thụ chồng lên nhau.",
         ],
         didYouKnow: "Vùng biển xanh thẫm nhất thường là sa mạc sinh học, ít phù du.",
         quiz: {
-          question: "Hai tính chất nội tại nào đặt màu rời mặt nước trực tiếp nhất?",
+          question: "Hai tính chất nào của nước quyết định trực tiếp nhất màu ánh sáng đi ra khỏi mặt biển?",
           choices: [
             "Độ mặn và độ cao thủy triều",
             "Hấp thụ và tán xạ ngược",
             "Gió và sóng tàu",
           ],
           correctIndex: 1,
-          explanation: "Truyền bức xạ trong nước do hấp thụ và tán xạ ngược chi phối.",
+          explanation: "Đường đi của ánh sáng trong nước do hấp thụ và tán xạ ngược chi phối.",
         },
         previewQuestion: "Phổ nào khiến màu ven bờ thành bài toán ngược?",
         openQuestions: [
-          "Vệ tinh tách trầm tích khỏi chất hữu cơ có màu trên thềm Mekong thế nào?",
-          "Ấm lên và phân tầng sẽ đổi màu xanh đại dương mở ra sao?",
-          "Cảm biến tại chỗ nào khép ngân sách màu ven bờ tốt nhất?",
+          "Làm sao vệ tinh phân biệt được bùn cát với chất hữu cơ hòa tan có màu ở vùng biển cửa sông Mê Công?",
+          "Nước ấm lên và phân tầng sẽ làm màu xanh của đại dương thay đổi ra sao?",
+          "Loại cảm biến nào đặt ngay dưới nước giúp giải thích màu nước ven bờ tốt nhất?",
         ],
       },
     },
