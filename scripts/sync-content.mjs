@@ -1,7 +1,8 @@
-// Rebuilds the two content indexes from the files on disk, so authors add a
+// Rebuilds the two content indexes from the files git tracks, so authors add a
 // topic or wonder by adding one file. Run: node scripts/sync-content.mjs
 // With --check it writes nothing and fails if an index is out of date.
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -9,7 +10,8 @@ const src = resolve(fileURLToPath(import.meta.url), "../../packages/shared/src")
 const camel = (slug) => slug.replace(/-(.)/g, (_, c) => c.toUpperCase());
 
 function indexFor(dir, name, type, from) {
-  const slugs = readdirSync(join(src, dir))
+  const slugs = execFileSync("git", ["ls-files", "."], { cwd: join(src, dir), encoding: "utf8" })
+    .split("\n")
     .filter((file) => file.endsWith(".ts") && file !== "index.ts")
     .map((file) => file.slice(0, -3))
     .sort();

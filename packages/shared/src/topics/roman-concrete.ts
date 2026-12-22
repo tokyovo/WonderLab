@@ -18,7 +18,7 @@ export const romanConcrete = defineCoreTopic({
       kids: {
         title: "Why does Roman concrete last so long?",
         dek: "Roman builders mixed ash, lime, and rock into a stone that heals.",
-        body: "The Romans built harbors, domes, and walls that still stand after 2,000 years. Their concrete used volcanic ash, lime, water, and chunks of rock.\n\nWhen cracks let in water, the mix can grow new minerals that fill the gaps. Modern concrete often rusts and crumbles faster, especially near the sea. Roman recipes were different, and that difference is why some ruins refuse to fall down.",
+        body: "The Romans built harbors, domes, and walls that still stand after 2,000 years. Their concrete used volcanic ash, lime, water, and chunks of rock.\n\nWhen cracks let in water, the mix can grow new minerals that fill the gaps. Many modern walls hide steel bars inside. Near the sea the bars can rust, swell, and crack the concrete. Roman recipes were different, and that difference is why some ruins refuse to fall down.",
         keyTakeaways: [
           "Roman concrete used volcanic ash and lime.",
           "Water can help some Roman mixes heal cracks.",
@@ -100,7 +100,7 @@ export const romanConcrete = defineCoreTopic({
       kids: {
         title: "Vì sao bê tông La Mã bền lâu đến vậy?",
         dek: "Thợ La Mã trộn tro, vôi và đá thành một loại đá biết tự lành.",
-        body: "Người La Mã xây cảng, mái vòm và tường vẫn đứng sau 2.000 năm. Bê tông của họ dùng tro núi lửa, vôi, nước và những cục đá.\n\nKhi vết nứt để nước vào, hỗn hợp có thể mọc khoáng mới lấp khe. Bê tông hiện đại thường gỉ và vỡ nhanh hơn, nhất là gần biển. Công thức La Mã khác, và khác biệt ấy khiến một số tàn tích không chịu đổ.",
+        body: "Người La Mã xây cảng, mái vòm và tường vẫn đứng sau 2.000 năm. Bê tông của họ dùng tro núi lửa, vôi, nước và những cục đá.\n\nKhi vết nứt để nước vào, hỗn hợp có thể mọc khoáng mới lấp khe. Nhiều bức tường ngày nay có cốt thép bên trong. Gần biển, thép dễ gỉ, phồng lên và làm nứt bê tông. Công thức La Mã khác, và khác biệt ấy khiến một số tàn tích không chịu đổ.",
         keyTakeaways: [
           "Bê tông La Mã dùng tro núi lửa và vôi.",
           "Nước có thể giúp một số hỗn hợp La Mã lành vết nứt.",
