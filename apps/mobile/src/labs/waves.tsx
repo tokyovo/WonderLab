@@ -2,7 +2,7 @@ import { WAVE_STRENGTH, wavesEngine, type LabOf, type WavesConfig } from "@wonde
 import { memo, useEffect, useMemo, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, W, withUnit, type Point } from "./kit.tsx";
+import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, lightColor, Row, say, Scene, Slider, snap, Tag, visibleColor, W, withUnit, type Point } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue, type Num } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -23,19 +23,6 @@ function unplace(rate: WavesConfig["rate"], share: number): number {
 
 // Lengths and periods run the other way from "times per second".
 const isLength = (unit: string) => /^(nm|µm|mm|cm|m|km|s|ms|min|h)$/.test(unit);
-
-// Rough screen colour of visible light, by wavelength in nanometres.
-export function lightColor(nm: number): string {
-  const stops: readonly [number, readonly [number, number, number]][] = [
-    [380, [98, 0, 160]], [420, [120, 30, 230]], [460, [45, 90, 255]], [490, [0, 200, 240]], [520, [40, 210, 70]],
-    [570, [215, 225, 30]], [590, [255, 200, 0]], [620, [255, 120, 20]], [660, [240, 40, 30]], [720, [170, 0, 10]],
-  ];
-  const x = clamp(nm, 380, 720);
-  const i = Math.max(1, stops.findIndex(([at]) => at >= x));
-  const [a, b] = [stops[i - 1], stops[i]] as [(typeof stops)[number], (typeof stops)[number]];
-  const mix = (x - a[0]) / (b[0] - a[0]);
-  return `#${[0, 1, 2].map((c) => Math.round((a[1][c] ?? 0) + ((b[1][c] ?? 0) - (a[1][c] ?? 0)) * mix).toString(16).padStart(2, "0")).join("")}`;
-}
 
 function sinePath(length: number, amplitude: number, close = 0): string {
   let d = `M0 0`;
@@ -73,7 +60,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
   };
   const setStrength = (value: number) => value !== input.strength && setInput({ ...input, strength: value });
   const onTrack = (p: Point) => setRate(unplace(rate, clamp((p.x - TRACK.x) / TRACK.w, 0, 1)));
-  const color = medium === "light" ? lightColor(rate.unit === "nm" ? input.rate : rate.unit === "THz" ? 299_792 / input.rate : 700 - quick * 300) : brighten(accent);
+  const color = medium === "light" ? (visibleColor(rate.unit)?.(input.rate) ?? lightColor(700 - quick * 300)) : brighten(accent);
   const view: View = { length, amplitude, period, color, loop, icon: mark?.icon ?? "❔", accent };
   const Medium = MEDIA[medium];
   return (
@@ -104,7 +91,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
         </Scene>
       }
     >
-      <Slider id="lab-rate" locale={locale} accent={accent} name={rate.name[locale]} text={shown} value={input.rate} min={rate.min} max={rate.max} step={rate.step} onChange={setRate} />
+      <Slider id="lab-rate" colorAt={medium === "light" ? visibleColor(rate.unit) : undefined} locale={locale} accent={accent} name={rate.name[locale]} text={shown} value={input.rate} min={rate.min} max={rate.max} step={rate.step} onChange={setRate} />
       <Row>
         <LabButton testID="lab-strength-minus" icon="➖" label={say(locale, "Weaker", "Yếu hơn")} spoken={`${strength.name[locale]}: −`} disabled={input.strength <= WAVE_STRENGTH.min} onPress={() => setStrength(input.strength - 1)} />
         <LabButton testID="lab-strength-plus" icon="➕" label={say(locale, "Stronger", "Mạnh hơn")} spoken={`${strength.name[locale]}: +`} disabled={input.strength >= WAVE_STRENGTH.max} onPress={() => setStrength(input.strength + 1)} />

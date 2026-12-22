@@ -1,4 +1,4 @@
-import { ORBIT_STEP, orbitEngine, type LabOf, type OrbitView } from "@wonderlab/shared";
+import { ORBIT_STEP, orbitEngine, type LabOf, type Locale, type OrbitView } from "@wonderlab/shared";
 import { useEffect, useRef, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, ClipPath, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
@@ -78,7 +78,7 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
       scene={
         <Scene
           height={H} background={back}
-          label={`${status}. ${mover}. ${deg}°`}
+          label={`${status}. ${mover}. ${deg}°${view === "eclipse" ? say(locale, ". A side view shows the Moon's real path is tilted, so most months it misses the shadow", ". Hình nhìn ngang cho thấy đường đi thật của Mặt Trăng bị nghiêng, nên đa số các tháng nó đi lệch khỏi bóng") : ""}`}
           overlay={
             <DragPad
               testID="lab-body" h={H} onMove={follow} onEnd={letGo}
@@ -125,8 +125,9 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
           <Tag x={12} y={8} w={150} align="left" tone="plain" size={12}>
             {view === "season" ? say(locale, "In the north", "Ở bán cầu Bắc") : view === "tilt" ? say(locale, "In a telescope", "Qua kính thiên văn") : view === "tide" ? say(locale, "At the beach", "Ở bãi biển") : say(locale, "Seen from Earth", "Nhìn từ Trái Đất")}
           </Tag>
+          {view === "eclipse" ? <TiltedPath deg={deg} locale={locale} /> : null}
           <Inset view={view} deg={deg} lit={reading.lit} />
-          <Tag x={12} y={166} w={108} align="left" tone="plain" size={12}>{`👆 ${mover}`}</Tag>
+          <Tag x={350} y={8} w={170} align="right" tone="plain" size={12}>{`👆 ${mover}`}</Tag>
         </Scene>
       }
     >
@@ -203,6 +204,27 @@ function Water({ deg, turn }: { deg: number; turn: Animated.AnimatedInterpolatio
       <Ellipse rx={27 + stretch} ry={29 - stretch * 0.12} fill="#48CAE4" opacity={0.85} />
       <Ellipse rx={27 + stretch} ry={29 - stretch * 0.12} fill="none" stroke="#CAF0F8" strokeWidth={2} />
     </Art>
+  );
+}
+
+// Seen from the side, the Moon's real path leans. In most months it passes over
+// or under the shadows (the pale Moon). The scene itself shows a month when it lines up.
+function TiltedPath({ deg, locale }: { deg: number; locale: Locale }) {
+  const along = Math.cos(deg * RAD) * 40;
+  const lean = Math.cos(deg * RAD) * 17;
+  return (
+    <>
+      <Tag x={6} y={168} w={118} align="left" tone="plain" size={12}>{say(locale, "Most months the Moon misses", "Đa số tháng, Trăng đi lệch")}</Tag>
+      <Art x={10} y={222} w={108} h={76} origin={[-54, -38]}>
+        <Rect x={-52} y={-36} width={104} height={72} rx={16} fill="#1B1B45" stroke="#fff" strokeWidth={2.5} />
+        <Path d="M0 -7 L-50 -4 V4 L0 7 Z" fill="#000" opacity={0.7} />
+        <Path d="M-46 0 H50" stroke="#FFD166" strokeWidth={1.5} strokeDasharray="2 5" />
+        <Path d="M-43 18 L43 -18" stroke="#C8B6FF" strokeWidth={2.5} strokeLinecap="round" />
+        <Path d="M50 -9 A9 9 0 0 0 50 9 Z" fill="#FFB703" />
+        <Circle r={8} fill="#2E86DE" stroke="#9BD7FF" strokeWidth={1.5} />
+        <Circle cx={along} cy={-lean} r={5} fill="#FFF8DC" stroke="#454B6B" strokeWidth={1.5} />
+      </Art>
+    </>
   );
 }
 

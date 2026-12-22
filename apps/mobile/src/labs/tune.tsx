@@ -1,7 +1,7 @@
 import { tuneEngine, type LabOf, type TuneConfig, type TuneReading } from "@wonderlab/shared";
 import { memo, useMemo } from "react";
 import { Path, Rect } from "react-native-svg";
-import { Art, clamp, formatNumber, formatStep, LabFrame, Layer, Scene, Slider, Tag, W, withUnit } from "./kit.tsx";
+import { Art, clamp, formatNumber, formatStep, LabFrame, Layer, Scene, Slider, Tag, visibleColor, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, useReducedMotion, useSpring } from "./motion.ts";
 import { SCENES } from "./scenes/index.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -68,7 +68,7 @@ export function TuneLab({ lab, locale, accent, onMission }: LabProps<LabOf<"tune
     >
       {sliders.map((s, i) => (
         <Slider
-          key={i} id={`lab-slider-${i}`} locale={locale} accent={accent} name={s.name[locale]} icon={s.icon}
+          key={i} id={`lab-slider-${i}`} colorAt={visibleColor(s.unit)} locale={locale} accent={accent} name={s.name[locale]} icon={s.icon}
           text={withUnit(formatStep(input.values[i] ?? s.min, s.step, locale), s.unit)}
           value={input.values[i] ?? s.min} min={s.min} max={s.max} step={s.step} onChange={set(i)}
         />

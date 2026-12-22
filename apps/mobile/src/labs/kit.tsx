@@ -62,6 +62,23 @@ export function blend(a: string, b: string, amount: number): string {
 // The accent as it should look on a dark scene.
 export const brighten = (accent: string) => (inkOn(accent) === INK ? accent : blend(accent, "#ffffff", 0.45));
 
+// Rough screen colour of visible light, by wavelength in nanometres.
+export function lightColor(nm: number): string {
+  const stops: readonly [number, readonly [number, number, number]][] = [
+    [380, [98, 0, 160]], [420, [120, 30, 230]], [460, [45, 90, 255]], [490, [0, 200, 240]], [520, [40, 210, 70]],
+    [570, [215, 225, 30]], [590, [255, 200, 0]], [620, [255, 120, 20]], [660, [240, 40, 30]], [720, [170, 0, 10]],
+  ];
+  const x = clamp(nm, 380, 720);
+  const i = Math.max(1, stops.findIndex(([at]) => at >= x));
+  const [a, b] = [stops[i - 1], stops[i]] as [(typeof stops)[number], (typeof stops)[number]];
+  const mix = (x - a[0]) / (b[0] - a[0]);
+  return `#${[0, 1, 2].map((c) => Math.round((a[1][c] ?? 0) + ((b[1][c] ?? 0) - (a[1][c] ?? 0)) * mix).toString(16).padStart(2, "0")).join("")}`;
+}
+
+// A slider over visible light shows the colours themselves.
+export const visibleColor = (unit: string): ((value: number) => string) | undefined =>
+  unit === "nm" ? lightColor : unit === "THz" ? (value) => lightColor(299_792 / value) : undefined;
+
 // Card with the scene on top and the controls below.
 export function LabFrame({ scene, status, onReset, locale, children }: { scene: ReactNode; status: string; onReset: () => void; locale: Locale; children?: ReactNode }) {
   const { theme } = useApp();
@@ -309,7 +326,8 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
   const { theme } = useApp();
   const { palette, highContrast } = theme;
   const hold = useHold(onHold ?? onPress);
-  const colour = fill ?? palette.paper;
+  // Fading a button makes its words unreadable, so a disabled one goes plain and dashed.
+  const colour = disabled ? palette.paper : (fill ?? palette.paper);
   const { stop } = hold;
   useEffect(() => {
     if (disabled) stop();
@@ -328,13 +346,13 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
         flexDirection: "row", alignItems: "center", justifyContent: "center",
         backgroundColor: colour,
         borderWidth: selected || highContrast ? 3 : 1,
-        borderColor: selected ? palette.ink : palette.line,
-        opacity: disabled ? 0.4 : 1,
+        borderStyle: disabled ? "dashed" : "solid",
+        borderColor: selected ? palette.ink : disabled ? palette.muted : palette.line,
         transform: [{ scale: pressed ? 0.93 : 1 }],
       })}
     >
-      {icon ? <Text allowFontScaling={false} style={{ fontSize: 24, lineHeight: 30 }}>{icon}</Text> : null}
-      {label ? <Text style={{ flexShrink: 1, color: inkOn(colour), fontWeight: "800", fontSize: theme.size(16), textAlign: "center" }}>{label}</Text> : null}
+      {icon ? <Text allowFontScaling={false} style={{ fontSize: 24, lineHeight: 30, opacity: disabled ? 0.45 : 1 }}>{icon}</Text> : null}
+      {label ? <Text style={{ flexShrink: 1, color: disabled ? palette.muted : inkOn(colour), fontWeight: "800", fontSize: theme.size(16), textAlign: "center" }}>{label}</Text> : null}
     </Pressable>
   );
 }
@@ -344,9 +362,10 @@ export function Row({ children }: { children: ReactNode }) {
 }
 
 // Drag the knob, tap the track, or use the two buttons.
-export function Slider({ id, name, icon, value, text, min, max, step, onChange, accent, locale, disabled = false }: {
+export function Slider({ id, name, icon, value, text, min, max, step, onChange, accent, locale, disabled = false, colorAt }: {
   id: string; name: string; icon?: string; value: number; text: string; min: number; max: number; step: number;
   onChange: (value: number) => void; accent: string; locale: Locale; disabled?: boolean;
+  colorAt?: ((value: number) => string) | undefined;
 }) {
   const { theme } = useApp();
   const { palette, highContrast } = theme;
@@ -374,7 +393,7 @@ export function Slider({ id, name, icon, value, text, min, max, step, onChange, 
   };
   const x = mapTo(knob, [0, 1], [0, travel]);
   return (
-    <View style={{ gap: 2, opacity: disabled ? 0.45 : 1 }}>
+    <View style={{ gap: 2 }}>
       <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: 12 }}>
         <Text style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "700", flexShrink: 1 }}>{icon ? `${icon} ${name}` : name}</Text>
         <Text testID={`${id}-value`} style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "800" }}>{text}</Text>
@@ -401,12 +420,16 @@ export function Slider({ id, name, icon, value, text, min, max, step, onChange, 
           onResponderMove={(e) => move(e.nativeEvent.pageX)}
           onResponderRelease={release}
           onResponderTerminate={release}
-          style={{ flex: 1, height: MIN_TOUCH, justifyContent: "center" }}
+          style={{ flex: 1, height: MIN_TOUCH, justifyContent: "center", opacity: disabled ? 0.45 : 1 }}
         >
           <View pointerEvents="none" style={{ height: 14, marginHorizontal: 10, borderRadius: 7, backgroundColor: highContrast ? palette.card : palette.line, overflow: "hidden", borderWidth: highContrast ? 2 : 0, borderColor: palette.line }}>
-            <Animated.View style={{ position: "absolute", left: -width, width, top: 0, bottom: 0, backgroundColor: highContrast ? "#000" : accent, transform: [{ translateX: Animated.add(x, 14) }] }} />
+            {colorAt ? (
+              <View style={{ flex: 1, flexDirection: "row" }}>
+                {Array.from({ length: 24 }, (_, i) => <View key={i} style={{ flex: 1, backgroundColor: colorAt(min + ((i + 0.5) / 24) * (max - min)) }} />)}
+              </View>
+            ) : <Animated.View style={{ position: "absolute", left: -width, width, top: 0, bottom: 0, backgroundColor: highContrast ? "#000" : accent, transform: [{ translateX: Animated.add(x, 14) }] }} />}
           </View>
-          <Animated.View pointerEvents="none" style={{ position: "absolute", left: 4, top: 4, width: 40, height: 40, borderRadius: 20, backgroundColor: "#fff", borderWidth: 5, borderColor: highContrast ? "#000" : accent, elevation: 3, transform: [{ translateX: x }] }} />
+          <Animated.View pointerEvents="none" style={{ position: "absolute", left: 4, top: 4, width: 40, height: 40, borderRadius: 20, backgroundColor: colorAt ? colorAt(value) : "#fff", borderWidth: 5, borderColor: highContrast ? "#000" : accent, elevation: 3, transform: [{ translateX: x }] }} />
         </View>
         <Nudge id={`${id}-plus`} sign="+" spoken={`${name}: ${say(locale, "more", "tăng")}`} disabled={disabled || value >= max} onPress={() => nudge(1)} />
       </View>
@@ -432,9 +455,9 @@ export function Nudge({ id, sign, spoken, disabled, onPress }: { id: string; sig
       onPress={onPress}
       onPressIn={hold.start}
       onPressOut={hold.stop}
-      style={({ pressed }) => ({ width: MIN_TOUCH, height: MIN_TOUCH, borderRadius: 16, alignItems: "center", justifyContent: "center", backgroundColor: palette.paper, borderWidth: highContrast ? 2 : 1, borderColor: palette.line, opacity: disabled ? 0.35 : 1, transform: [{ scale: pressed ? 0.9 : 1 }] })}
+      style={({ pressed }) => ({ width: MIN_TOUCH, height: MIN_TOUCH, borderRadius: 16, alignItems: "center", justifyContent: "center", backgroundColor: palette.paper, borderWidth: highContrast ? 2 : 1, borderStyle: disabled ? "dashed" : "solid", borderColor: disabled ? palette.muted : palette.line, transform: [{ scale: pressed ? 0.9 : 1 }] })}
     >
-      <Text allowFontScaling={false} style={{ color: palette.ink, fontSize: 26, lineHeight: 30, fontWeight: "800" }}>{sign}</Text>
+      <Text allowFontScaling={false} style={{ color: disabled ? palette.muted : palette.ink, fontSize: 26, lineHeight: 30, fontWeight: "800" }}>{sign}</Text>
     </Pressable>
   );
 }
