@@ -1,4 +1,4 @@
-# Tokyovo release checklist: WonderLab v0.2.0 to Closed testing
+# Tokyovo release checklist: WonderLab v0.3.0 to Closed testing
 
 This takes `com.tokyovo.wonderlab` from the repo to a Closed testing
 release in the Tokyovo Play Console. Secret names, the workflow file and
@@ -67,7 +67,7 @@ value from the table.
 ## 3. Build the signed AAB and download it
 
 - [ ] Raise `expo.android.versionCode` in `apps/mobile/app.json` for
-      every upload after the first. v0.2.0 ships with versionCode `1`.
+      every upload after the first. v0.3.0 ships with versionCode `1`.
       Play rejects a version code it has already seen.
 - [ ] Merge the release changes to the branch you build from. These
       commands use `main`.
@@ -82,12 +82,12 @@ gh run watch <run-id> --repo tokyovo/WonderLab --exit-status
 
 gh run download <run-id> --repo tokyovo/WonderLab \
   -n wonderlab-android-release-aab -D dist-android
-ls dist-android   # wonderlab-v0.2.0-release.aab
+ls dist-android   # wonderlab-v0.3.0-release.aab
 ```
 
 - [ ] The run passed. It verifies with `jarsigner` that the bundle is
       signed by the upload key whose SHA-256 matches the keystore.
-- [ ] `dist-android/wonderlab-v0.2.0-release.aab` exists. GitHub keeps the
+- [ ] `dist-android/wonderlab-v0.3.0-release.aab` exists. GitHub keeps the
       artifact for 30 days.
 
 ## 4. Play Console: Closed testing
@@ -156,8 +156,8 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
       must accept through the link with the Google account on their phone.
 - [ ] **Create new release**: on the first upload, accept **Play App
       Signing** so that Google manages the app signing key. Upload
-      `wonderlab-v0.2.0-release.aab`.
-- [ ] Release name `0.2.0 (1)`. Paste the `<en-US>`, `<en-AU>` and `<vi>`
+      `wonderlab-v0.3.0-release.aab`.
+- [ ] Release name `0.3.0 (1)`. Paste the `<en-US>`, `<en-AU>` and `<vi>`
       release notes from the listing doc.
 - [ ] **Review release**, fix any errors, then **Start rollout to Closed
       testing**. The first review can take several days.
@@ -180,7 +180,9 @@ a row**.
 
 ## After the release
 
-- [ ] Install from the Play opt-in link on a real phone. Check reading in
-      EN and VI, read-aloud, saving, the passport and offline reading.
+- [ ] Install from the Play opt-in link on a real phone. Check that
+      Discover lists 40 topics, then check reading in EN and VI,
+      read-aloud, the Keep Exploring strip at the end of a topic, saving,
+      the passport and offline reading.
 - [ ] Keep `upload.jks`, its passwords and the SHA-256 fingerprint
       together in your password manager.

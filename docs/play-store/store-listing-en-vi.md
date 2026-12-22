@@ -1,7 +1,7 @@
 # WonderLab Google Play store listing (EN and VI)
 
 Copy for the Tokyovo Play Console listing of `com.tokyovo.wonderlab`
-v0.2.0 (versionCode 1). Every limited field sits in a fenced block
+v0.3.0 (versionCode 1). Every limited field sits in a fenced block
 under a `<!-- field: … -->` marker. To check lengths, run this:
 
 ```bash
@@ -146,7 +146,7 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 | --- | --- | --- |
 | App icon, 512×512 PNG | `docs/play-store/app-icon-512.png`, downscaled from `apps/mobile/assets/icon.png` (1024×1024) | Ready |
 | Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py` |
-| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready; rebuild with `make-screenshots.py`. `05` still shows the 30-topic map counts: recapture from the Android E2E artifacts of the 40-topic build and rebuild before the next listing update |
+| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready; rebuild with `make-screenshots.py`. `05` still shows the 30-topic map counts: recapture it from the v0.3.0 (40-topic) Android E2E artifacts and rebuild |
 
 ## Data safety answers
 
@@ -231,34 +231,28 @@ path. Choosing 13+ avoids the Families obligations but conflicts with
 the "Kids 6–9" wording in the listing. **Nhat decides.** Update this
 section with the choice.
 
-## Release notes for v0.2.0, Closed testing (max 500)
+## Release notes for v0.3.0, Closed testing (max 500)
 
 <!-- field: notes-en max=500 -->
 ```text
-First closed test of WonderLab!
-• 40 bilingual topics, each at four depths: Kids, Explorer, Everyday Adult and Deep Dive
-• Search in English or Vietnamese, with or without accents: "ha long" finds "Hạ Long"
-• Category filter pills, plus Surprise me for a wonder you haven't read yet
-• Read-aloud in English and Vietnamese, at the speed you choose
-• Curiosity Passport and Curiosity Map show what you've explored
+New in WonderLab 0.3.0:
+• 40 bilingual topics, 10 of them new: Mù Cang Chải rice terraces, Vietnamese water puppetry, Polynesian wayfinding, Saturn's rings, shooting stars, why coffee wakes you up, Lake Nyos, why knuckles crack, why popcorn pops and déjà vu
+• Keep Exploring: three next wonders at the end of every topic, starting with ones you haven't read
 Please report bugs, confusing wording or translation issues to mr.nhatvo@gmail.com.
 ```
 
 <!-- field: notes-vi max=500 -->
 ```text
-Bản thử nghiệm kín đầu tiên của WonderLab!
-• 40 chủ đề song ngữ, mỗi chủ đề có bốn mức: Thiếu nhi, Khám phá, Người lớn và Đào sâu
-• Tìm kiếm bằng tiếng Việt hoặc tiếng Anh, có dấu hay không dấu đều được: "ha long" vẫn ra "Hạ Long"
-• Lọc theo lĩnh vực, và nút Bất ngờ cho tôi mở chủ đề bạn chưa đọc
-• Nghe đọc bằng tiếng Anh và tiếng Việt, theo tốc độ bạn chọn
-• Hộ chiếu Khám phá và Bản đồ Tò mò ghi lại những gì bạn đã khám phá
+Có gì mới trong WonderLab 0.3.0:
+• 40 chủ đề song ngữ, trong đó có 10 chủ đề mới: ruộng bậc thang Mù Cang Chải, múa rối nước, cách người Polynesia tìm đường trên biển, vành đai sao Thổ, sao băng, vì sao cà phê giúp tỉnh táo, hồ Nyos, vì sao bẻ khớp ngón tay kêu, vì sao bỏng ngô nổ và déjà vu
+• Khám phá tiếp: ba điều kỳ diệu tiếp theo ở cuối mỗi chủ đề, ưu tiên những gì bạn chưa đọc
 Hãy báo lỗi, câu chữ khó hiểu hoặc lỗi dịch tới mr.nhatvo@gmail.com.
 ```
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| notes-en | 495 | 500 |
-| notes-vi | 497 | 500 |
+| notes-en | 441 | 500 |
+| notes-vi | 453 | 500 |
 
 In the Play Console release notes box, wrap each block in language
 tags, then paste:
