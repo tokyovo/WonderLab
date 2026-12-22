@@ -345,15 +345,15 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     vocabulary: [
       vocab("aurora", "aurora", "cực quang", "Glowing curtains of light near Earth's magnetic poles.", "Những tấm màn sáng gần cực từ của Trái Đất."),
       vocab("solar-wind", "solar wind", "gió mặt trời", "A stream of charged particles flowing out from the Sun.", "Dòng hạt mang điện thổi ra từ Mặt Trời."),
-      vocab("magnetic-field", "magnetic field", "từ trường", "Earth's magnetic shield that steers solar particles toward the poles.", "Lá chắn từ của Trái Đất, lái hạt mặt trời về phía hai cực."),
+      vocab("magnetic-field", "magnetic field", "từ trường", "Earth's magnetic shield that steers solar particles toward the poles.", "Vùng có lực từ quanh Trái Đất, như một lá chắn dẫn các hạt từ Mặt Trời về phía hai cực."),
     ],
     myth: {
       en: { myth: "Auroras are reflections of polar ice.", reality: "Solar particles hit oxygen and nitrogen high in the air and make those gases glow." },
-      vi: { myth: "Cực quang là băng cực phản chiếu.", reality: "Hạt mặt trời va vào oxy và nitơ trên cao và làm các khí đó phát sáng." },
+      vi: { myth: "Cực quang là ánh sáng phản chiếu từ băng ở hai cực.", reality: "Các hạt từ Mặt Trời va vào oxy và nitơ trên cao, làm những khí đó phát sáng." },
     },
     prediction: {
       en: { question: "What starts the northern lights?", choices: ["Ice mirrors", "Particles from the Sun hitting air", "City lights"], correctIndex: 1, explanation: "Solar particles guided by Earth's magnetic field make atmospheric gases glow." },
-      vi: { question: "Điều gì khởi đầu cực quang phương Bắc?", choices: ["Gương băng", "Hạt từ Mặt Trời va vào không khí", "Đèn thành phố"], correctIndex: 1, explanation: "Hạt mặt trời được từ trường Trái Đất dẫn lối làm khí quyển phát sáng." },
+      vi: { question: "Cực quang phương Bắc bắt đầu từ đâu?", choices: ["Những tấm gương băng", "Hạt từ Mặt Trời va vào không khí", "Đèn thành phố"], correctIndex: 1, explanation: "Từ trường Trái Đất dẫn các hạt từ Mặt Trời tới, và chúng làm không khí phát sáng." },
     },
     relatedSlugs: ["why-the-sky-is-blue", "how-do-rockets-launch", "time-near-black-holes"],
     prompts: {
@@ -370,13 +370,13 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       explorerTry: tryAtHome("Static balloon and hair", ["A balloon", "Clean dry hair"], ["Rub the balloon on hair.", "Bring it close and see hair lift, a household hint of electric forces."]),
     },
     vi: {
-      kidsQ: "Bầu trời đêm khoác màn xanh bằng cách nào?",
-      explorerQ: "Gió mặt trời và từ tính Trái Đất vẽ cực quang ra sao?",
-      adultQ: "Vì sao cực quang thích trời cực và một số màu nhất định?",
-      deepQ: "Ghép nối từ quyển đặt phổ cực quang thế nào?",
-      open: ["Ta dự báo độ mạnh cực quang từ bão mặt trời tốt đến đâu?", "Vì sao một số cơn bão làm cực quang đỏ hiện xa cực?", "Hành tinh khác có từ trường tạo cực quang riêng thế nào?"],
-      kidsTry: tryAtHome("Mạt sắt và nam châm", ["Một nam châm", "Mạt sắt hoặc la bàn"], ["Cùng người lớn đặt nam châm dưới một tờ giấy. Đừng để nam châm và mạt sắt dính vào miệng hay mắt.", "Rắc mạt sắt hoặc đưa la bàn lại gần để thấy đường sức vô hình."]),
-      explorerTry: tryAtHome("Bóng bay tĩnh điện và tóc", ["Một quả bóng bay", "Tóc khô sạch"], ["Cọ bóng lên tóc.", "Đưa lại gần và thấy tóc dựng, gợi ý lực điện trong nhà."]),
+      kidsQ: "Vì sao bầu trời đêm khoác được tấm rèm xanh lục?",
+      explorerQ: "Gió mặt trời và từ trường Trái Đất vẽ nên cực quang ra sao?",
+      adultQ: "Vì sao cực quang hay xuất hiện ở vùng cực và chỉ có một số màu nhất định?",
+      deepQ: "Tương tác giữa từ quyển và tầng điện ly quyết định quang phổ cực quang thế nào?",
+      open: ["Từ bão mặt trời, ta dự báo độ mạnh của cực quang chính xác đến đâu?", "Vì sao có những cơn bão làm cực quang đỏ xuất hiện ở nơi xa hai cực?", "Các hành tinh khác có từ trường tạo ra cực quang của riêng mình thế nào?"],
+      kidsTry: tryAtHome("Mạt sắt và nam châm", ["Một nam châm", "Mạt sắt hoặc la bàn"], ["Cùng người lớn đặt nam châm dưới một tờ giấy. Đừng để nam châm và mạt sắt dính vào miệng hay mắt.", "Rắc mạt sắt lên giấy hoặc đưa la bàn lại gần để thấy những đường sức từ vô hình."]),
+      explorerTry: tryAtHome("Bóng bay tĩnh điện và tóc", ["Một quả bóng bay", "Tóc khô sạch"], ["Cọ quả bóng lên tóc.", "Đưa bóng lại gần và xem tóc dựng lên. Đó là lực điện ngay trong nhà bạn."]),
     },
   }),
   "great-pyramid": pack({
