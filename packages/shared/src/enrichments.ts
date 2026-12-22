@@ -305,22 +305,22 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
   }),
   "glowing-oceans": pack({
     vocabulary: [
-      vocab("bioluminescence", "bioluminescence", "phát quang sinh học", "Living light made by a chemical reaction inside an organism.", "Ánh sáng sống do phản ứng hóa học bên trong sinh vật."),
-      vocab("plankton", "plankton", "sinh vật phù du", "Tiny drifters in water, some of which flash when disturbed.", "Sinh vật nhỏ trôi trong nước, một số lóe sáng khi bị khuấy."),
-      vocab("luciferin", "luciferin", "luciferin", "A light-making molecule used in many glowing creatures.", "Phân tử tạo sáng mà nhiều sinh vật phát quang dùng."),
+      vocab("bioluminescence", "bioluminescence", "phát quang sinh học", "Living light made by a chemical reaction inside an organism.", "Ánh sáng do phản ứng hóa học bên trong cơ thể sinh vật tạo ra."),
+      vocab("plankton", "plankton", "sinh vật phù du", "Tiny drifters in water, some of which flash when disturbed.", "Những sinh vật nhỏ trôi theo dòng nước. Một số loài lóe sáng khi nước bị khuấy động."),
+      vocab("luciferin", "luciferin", "luciferin", "A light-making molecule used in many glowing creatures.", "Phân tử giúp nhiều loài sinh vật phát ra ánh sáng."),
     ],
     myth: {
       en: { myth: "Glowing waves are moonlight trapped in the water.", reality: "The flash is chemical light from living plankton or other organisms, not stored moonlight." },
-      vi: { myth: "Sóng phát sáng là ánh trăng bị giữ trong nước.", reality: "Tia lóe là ánh sáng hóa học từ phù du hoặc sinh vật khác, không phải ánh trăng được giữ lại." },
+      vi: { myth: "Sóng phát sáng vì ánh trăng bị giữ lại trong nước.", reality: "Tia lóe là ánh sáng do sinh vật phù du hoặc sinh vật khác tạo ra bằng phản ứng hóa học, không phải ánh trăng giữ lại." },
     },
     prediction: {
       en: { question: "What often makes night waves sparkle?", choices: ["Moon dust", "Glowing plankton", "Hot sand"], correctIndex: 1, explanation: "Disturbed dinoflagellates and other plankton can flash with bioluminescence." },
-      vi: { question: "Điều gì thường làm sóng đêm lấp lánh?", choices: ["Bụi mặt trăng", "Phù du phát sáng", "Cát nóng"], correctIndex: 1, explanation: "Tảo hai roi và phù du khác có thể lóe sáng khi bị khuấy." },
+      vi: { question: "Điều gì thường làm sóng biển lấp lánh ban đêm?", choices: ["Bụi mặt trăng", "Sinh vật phù du phát sáng", "Cát nóng"], correctIndex: 1, explanation: "Tảo hai roi và những sinh vật phù du khác có thể lóe sáng khi nước bị khuấy động." },
     },
     relatedSlugs: ["why-is-the-ocean-blue", "octopus-rna-and-color", "mekong-delta-floods"],
     prompts: {
       en: ["Have you seen a firefly? How is ocean glow similar?", "Why might a flash scare a tiny predator?", "Where in Vietnam could plankton bloom?"],
-      vi: ["Con đã thấy đom đóm chưa? Ánh biển giống chỗ nào?", "Vì sao tia lóe có thể làm kẻ săn mồi nhỏ giật mình?", "Ở Việt Nam, phù du có thể nở hoa ở đâu?"],
+      vi: ["Con đã thấy đom đóm chưa? Biển phát sáng giống đom đóm ở điểm nào?", "Vì sao tia lóe có thể làm kẻ săn mồi nhỏ giật mình?", "Ở Việt Nam, sinh vật phù du có thể sinh sôi dày đặc ở đâu?"],
     },
     en: {
       kidsQ: "Why can a night wave sparkle blue?",
@@ -332,13 +332,13 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       explorerTry: tryAtHome("Make tonic water glow", ["A clear glass of tonic water", "A UV flashlight (blacklight)", "An adult helper"], ["With an adult, shine the UV light on the tonic water in a dim room. Never point it at anyone's eyes.", "Quinine can glow blue. It is not plankton, but it shows light from molecules."]),
     },
     vi: {
-      kidsQ: "Vì sao sóng đêm có thể lấp lánh xanh?",
-      explorerQ: "Tế bào sống tạo sáng mà không cần lửa thế nào?",
-      adultQ: "Hóa học và sinh thái nào đứng sau vịnh phát sáng?",
-      deepQ: "Phản ứng luciferin và hiện tượng nở hoa phù du tương tác ra sao?",
-      open: ["Điều gì kích hoạt một số đợt nở hoa mà không phải đợt khác?", "Ô nhiễm ánh sáng ven bờ đổi màn phát sáng thế nào?", "Luciferase biển có thể thành cảm biến lớp học an toàn hơn không?"],
-      kidsTry: tryAtHome("Que phát sáng, không phải lửa", ["Một que phát sáng"], ["Bẻ cong que để trộn chất lỏng. Đừng cắt hay cắn que nhé.", "Thấy ánh sáng mà không nóng. Phát quang sống cũng là ánh sáng hóa học."]),
-      explorerTry: tryAtHome("Làm nước tonic phát sáng", ["Một ly trong đựng nước tonic", "Một đèn pin tia cực tím (UV)", "Một người lớn giúp đỡ"], ["Cùng người lớn chiếu đèn UV vào nước tonic trong phòng tối. Đừng bao giờ chiếu đèn vào mắt ai.", "Quinine có thể phát xanh. Đó không phải phù du, nhưng cho thấy phân tử có thể phát sáng."]),
+      kidsQ: "Vì sao sóng biển ban đêm có thể lấp lánh ánh xanh?",
+      explorerQ: "Làm sao tế bào sống phát sáng được mà không cần lửa?",
+      adultQ: "Phản ứng hóa học và quan hệ sinh thái nào đứng sau những vịnh phát sáng?",
+      deepQ: "Phản ứng luciferin và các đợt tảo nở hoa liên quan với nhau ra sao?",
+      open: ["Vì sao có lúc tảo nở hoa, có lúc thì không?", "Ô nhiễm ánh sáng ven bờ làm thay đổi cảnh biển phát sáng thế nào?", "Luciferase từ sinh vật biển có thể dùng làm cảm biến an toàn hơn cho lớp học không?"],
+      kidsTry: tryAtHome("Que phát sáng, không phải lửa", ["Một que phát sáng"], ["Bẻ cong que để các chất lỏng bên trong trộn vào nhau. Đừng cắt hay cắn que nhé.", "Que sáng lên mà không nóng. Sinh vật phát sáng cũng nhờ phản ứng hóa học."]),
+      explorerTry: tryAtHome("Làm nước tonic phát sáng", ["Một ly trong đựng nước tonic", "Một đèn pin tia cực tím (UV)", "Một người lớn giúp đỡ"], ["Cùng người lớn chiếu đèn UV vào nước tonic trong phòng tối. Đừng bao giờ chiếu đèn vào mắt ai.", "Chất quinine trong nước tonic có thể phát sáng xanh lam. Đó không phải sinh vật phù du, nhưng cho thấy các phân tử có thể phát sáng."]),
     },
   }),
   "aurora-lights": pack({
