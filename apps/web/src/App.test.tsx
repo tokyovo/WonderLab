@@ -133,7 +133,7 @@ describe("WonderLab UI", () => {
     await user.click(screen.getByRole("button", { name: "EN + VI" }));
     expect(document.querySelector("[data-reading-mode='parallel']")).toBeTruthy();
     expect(
-      screen.getByRole("heading", { name: "Nước phở: collagen, gia vị, và hương Maillard" }),
+      screen.getByRole("heading", { name: getTopicBySlug("pho-broth-chemistry")?.title.vi ?? "missing title" }),
     ).toBeInTheDocument();
   });
 
