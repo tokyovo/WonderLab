@@ -36,8 +36,8 @@ export const whyTheTitanicSank = defineTopic({
     { id: "solas", term: { en: "SOLAS", vi: "Công ước SOLAS" }, explanation: { en: "The international agreement on safety of life at sea. The first version was made in 1914.", vi: "Công ước quốc tế về an toàn sinh mạng trên biển. Bản đầu tiên ra đời năm 1914." } },
   ],
   mythReality: {
-    en: { myth: "The iceberg tore one giant hole along the side of the Titanic.", reality: "Surveys of the wreck found six narrow openings with a total area of only about 1.2 square meters. They mattered so much because they were spread over six compartments." },
-    vi: { myth: "Tảng băng xé một lỗ khổng lồ dọc thân tàu Titanic.", reality: "Khảo sát xác tàu cho thấy có sáu khe hẹp, tổng diện tích chỉ khoảng 1,2 mét vuông. Chúng nguy hiểm vì trải dài qua tới sáu khoang." },
+    en: { myth: "The iceberg tore one giant hole along the side of the Titanic.", reality: "Surveys of the wreck found six narrow openings with a total area of only about 1.1 square meters. They mattered so much because they were spread over six compartments." },
+    vi: { myth: "Tảng băng xé một lỗ khổng lồ dọc thân tàu Titanic.", reality: "Khảo sát xác tàu cho thấy có sáu khe hẹp, tổng diện tích chỉ khoảng 1,1 mét vuông. Chúng nguy hiểm vì trải dài qua tới sáu khoang." },
   },
   prediction: {
     en: { question: "Guess first: how big were all the openings in the Titanic's side, added together?", choices: ["As big as a football pitch", "As big as a bus", "About as big as a door"], correctIndex: 2, explanation: "The total was only a little over 1 square meter, but it let water into six compartments." },
