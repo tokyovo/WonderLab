@@ -57,6 +57,7 @@ export const howFloatingMarketsWork = defineWonder({
     { title: "VnExpress: Mekong Delta at risk of losing largest floating market", url: "https://e.vnexpress.net/news/news/mekong-delta-at-risk-of-losing-largest-floating-market-4577978.html" },
     { title: "Tuổi Trẻ News: Sellers abandon boats at Cái Răng", url: "https://news.tuoitre.vn/mekong-deltas-iconic-floating-market-goes-lifeless-as-sellers-abandon-boats-10369300.htm" },
     { title: "NASA Glenn: Buoyancy and Archimedes' principle", url: "https://www.grc.nasa.gov/www/k-12/WindTunnel/Activities/buoy_Archimedes.html" },
+    { title: "VnExpress: Nhộn nhịp chợ nổi Cái Răng (cây bẹo)", url: "https://vnexpress.net/nhon-nhip-cho-noi-cai-rang-2955908.html" },
     { title: "Wikipedia: Cái Răng Floating Market", url: "https://en.wikipedia.org/wiki/C%C3%A1i_R%C4%83ng_Floating_Market" },
     { title: "Wikipedia tiếng Việt: Chợ nổi Cái Răng", url: "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_R%C4%83ng" },
   ],
