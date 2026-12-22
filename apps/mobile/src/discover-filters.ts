@@ -58,33 +58,37 @@ export function searchTokens(query: string): string[] {
   return words === "" ? [] : words.split(" ");
 }
 
-type SearchIndex = {
-  // Titles with their accents.
-  readonly accented: string;
-  // Article and wonder titles in both locales, and the slug.
-  readonly headline: string;
-  // Everything searchable: titles, deks, bodies, vocabulary, category names.
+// One language's text about a topic, in the padded form above.
+type SearchText = {
+  readonly title: string;
+  // Everything searchable: titles, deks, bodies, vocabulary, category name.
   readonly full: string;
 };
+type LocaleIndex = { readonly locale: Locale | null; readonly folded: SearchText; readonly accented: SearchText };
+// Languages stay apart, so "ha" in one and "long" in the other is no match.
+type SearchIndex = readonly LocaleIndex[];
+
+function indexText(locale: Locale | null, titles: readonly string[], rest: readonly string[]): LocaleIndex {
+  const text = (form: (text: string) => string): SearchText => {
+    const title = form(titles.join("\n"));
+    return { title, full: title + form(rest.join("\n")) };
+  };
+  return { locale, folded: text(wordText), accented: text(accentedText) };
+}
 
 function indexTopic(topic: Topic): SearchIndex {
-  const headline: string[] = [topic.slug.replace(/-/g, " ")];
-  const full: string[] = [];
-  for (const locale of LOCALES) {
-    full.push(CATEGORY_LABELS[locale][topic.category]);
-    const wonder = wonderTitles.get(topic.slug);
-    if (wonder) headline.push(wonder[locale]);
-    for (const level of Object.values(topic.content[locale])) {
-      headline.push(level.title);
-      full.push(level.dek, level.body, level.didYouKnow, level.previewQuestion);
-    }
-  }
-  for (const term of topic.vocabulary) {
-    full.push(term.term.en, term.term.vi, term.explanation.en, term.explanation.vi);
-  }
-  const titles = headline.join("\n");
-  const head = wordText(titles);
-  return { accented: accentedText(titles), headline: head, full: head + wordText(full.join("\n")) };
+  const wonder = wonderTitles.get(topic.slug);
+  return LOCALES.map((locale) => {
+    const levels = Object.values(topic.content[locale]);
+    const titles = levels.map((level) => level.title);
+    if (wonder) titles.push(wonder[locale]);
+    if (locale === "en") titles.push(topic.slug.replace(/-/g, " "));
+    return indexText(locale, titles, [
+      CATEGORY_LABELS[locale][topic.category],
+      ...levels.flatMap((level) => [level.dek, level.body, level.didYouKnow, level.previewQuestion]),
+      ...topic.vocabulary.flatMap((term) => [term.term[locale], term.explanation[locale]]),
+    ]);
+  });
 }
 
 const wonderTitles = new Map<string, Wonder["title"]>(WONDERS.map((wonder) => [wonder.slug, wonder.title]));
@@ -102,9 +106,7 @@ function indexFor(topic: Pick<TopicSummary, "slug" | "title" | "dek">): SearchIn
   }
   // A topic the bundled catalog does not have yet (newer server): match what
   // the summary itself carries.
-  const titles = `${topic.slug.replace(/-/g, " ")}\n${topic.title}`;
-  const head = wordText(titles);
-  return { accented: accentedText(titles), headline: head, full: head + wordText(topic.dek) };
+  return [indexText(null, [topic.slug.replace(/-/g, " "), topic.title], [topic.dek])];
 }
 
 // Indexing every article at once makes the first search stutter. A screen calls
@@ -113,34 +115,75 @@ export function prepareSearch(topic: TopicSummary): void {
   indexFor(topic);
 }
 
-// Every token must start a word somewhere in the haystack, so "ha" matches
-// "Hạ Long" but not "that", and a half-typed "doo" still finds "Đoòng".
-const containsAll = (haystack: string, tokens: readonly string[]) =>
-  tokens.every((token) => haystack.includes(` ${token}`));
+// A word matches the start of a longer one, so "cat" finds "cats" and a
+// half-typed "doo" finds "Đoòng". One or two letters must be the whole word
+// unless still being typed, or "ha" would find every "has" and "have".
+const MIN_WORD_START = 3;
 
-// Returns the topics that match the category and every query token, best
-// first: the phrase as typed in a title, then without accents, then as the
-// start of words, then every token in a title, then every token anywhere. Within a tier the loaded order is kept.
+function containsAll(text: string, words: readonly string[]): boolean {
+  return words.every((word, i) =>
+    text.includes(i === words.length - 1 || word.length >= MIN_WORD_START ? ` ${word}` : ` ${word} `),
+  );
+}
+
+// How well one language's text matches, 0 best, or null for no match.
+// `scattered` also accepts words that are far apart in the article.
+function rankText({ title, full }: SearchText, words: readonly string[], scattered: boolean): number | null {
+  const phrase = ` ${words.join(" ")}`;
+  if (title.includes(`${phrase} `)) return 1;
+  if (title.includes(phrase)) return 2;
+  if (containsAll(title, words)) return 3;
+  if (full.includes(phrase)) return 4;
+  return scattered && containsAll(full, words) ? 5 : null;
+}
+
+type Match = (index: SearchIndex) => number | null;
+
+function bestRank(index: SearchIndex, rank: (text: LocaleIndex) => number | null): number | null {
+  const ranks = index.map(rank).filter((found) => found !== null);
+  return ranks.length > 0 ? Math.min(...ranks) : null;
+}
+
+// The ways to read a query, strictest first. The first that finds anything wins.
+function readings(query: string): readonly Match[] {
+  const words = searchTokens(query);
+  const typed = accentedText(query);
+  const typedWords = typed.trim().split(" ");
+  const loose: Match = (index) => bestRank(index, (text) => rankText(text.folded, words, true));
+  // Without accents a Vietnamese syllable looks like many others, so in an
+  // article the syllables must stand together. English words may be apart.
+  const plain: Match = (index) =>
+    bestRank(index, (text) =>
+      text.accented.title.includes(typed) ? 0 : rankText(text.folded, words, text.locale !== "vi"),
+    );
+  if (typed.trim() === words.join(" ")) return [plain, loose];
+  // Accents were typed, so "cá voi" (whale) is not "cả với" (all, with).
+  return [(index) => bestRank(index, (text) => rankText(text.accented, typedWords, true)), plain, loose];
+}
+
+// Returns the topics that match the category and every word, best first:
+// the words together in a title, then apart in a title, then together in the
+// article, then anywhere in it. Equal matches keep the loaded order.
 export function applyDiscoverFilters(
   topics: readonly TopicSummary[],
   filters: DiscoverFilters,
 ): TopicSummary[] {
-  const inCategory =
-    filters.category === "all" ? [...topics] : topics.filter((topic) => topic.category === filters.category);
-  const tokens = searchTokens(filters.query);
-  if (tokens.length === 0) return inCategory;
-  const phrase = ` ${tokens.join(" ")}`;
-  const typed = accentedText(filters.query);
-  const tiers: [TopicSummary[], TopicSummary[], TopicSummary[], TopicSummary[], TopicSummary[]] = [[], [], [], [], []];
-  for (const topic of inCategory) {
-    const index = indexFor(topic);
-    if (index.accented.includes(typed)) tiers[0].push(topic);
-    else if (index.headline.includes(`${phrase} `)) tiers[1].push(topic);
-    else if (index.headline.includes(phrase)) tiers[2].push(topic);
-    else if (containsAll(index.headline, tokens)) tiers[3].push(topic);
-    else if (containsAll(index.full, tokens)) tiers[4].push(topic);
+  const inCategory = (topic: TopicSummary) => filters.category === "all" || topic.category === filters.category;
+  if (searchTokens(filters.query).length === 0) return topics.filter(inCategory);
+  for (const match of readings(filters.query)) {
+    const found = topics.flatMap((topic) => {
+      const rank = match(indexFor(topic));
+      return rank === null ? [] : [{ topic, rank }];
+    });
+    // Chosen before the category, so an empty category never loosens the search.
+    if (found.length > 0) {
+      return found
+        .sort((a, b) => a.rank - b.rank)
+        .map(({ topic }) => topic)
+        .filter(inCategory);
+    }
   }
-  return tiers.flat();
+  return [];
 }
 
 export type CategoryCounts = Readonly<Record<CategoryFilter, number>>;

@@ -56,7 +56,8 @@ describe("applyDiscoverFilters search", () => {
   it("treats đ and d as the same letter in both directions", () => {
     expect(search("trong dong")).toContain("dong-son-bronze-drums");
     expect(search("trống đồng")).toContain("dong-son-bronze-drums");
-    expect(search("Đong Son")).toContain("dong-son-bronze-drums");
+    expect(search("Đong Son")[0]).toBe("dong-son-bronze-drums");
+    expect(search("Đong Son").length).toBeLessThanOrEqual(20);
   });
 
   it("finds topics by the other locale's title", () => {
@@ -72,6 +73,33 @@ describe("applyDiscoverFilters search", () => {
     expect(search("cats purr")).toEqual(["why-do-cats-purr"]);
     expect(search("purr cats")).toEqual(["why-do-cats-purr"]);
     expect(search("cats zzqx")).toEqual([]);
+  });
+
+  it("lists only wonders about all the words, not ones that hold letters of each", () => {
+    // "ha" must not match "has", and Vietnamese syllables must stand together.
+    for (const query of ["Ha Long", "Hạ Long", "ha long bay", "vịnh hạ long"]) {
+      for (const [locale, list] of [["en", EN], ["vi", VI]] as const) {
+        const found = search(query, { locale }, list);
+        expect(found[0]).toBe("ha-long-bay-karst-towers");
+        expect(found.length, `${query}: ${found.join(" ")}`).toBeLessThanOrEqual(10);
+      }
+    }
+  });
+
+  it("tells whales from the common words that look like them", () => {
+    // "cá voi" is whale. "cả" and "với" are "all" and "with", in every article.
+    for (const query of ["cá voi", "ca voi"]) {
+      const found = search(query, { locale: "vi" }, VI);
+      expect(found[0]).toBe("how-whales-talk");
+      expect(found.length, `${query}: ${found.join(" ")}`).toBeLessThanOrEqual(20);
+    }
+    expect(search("ho den", { locale: "vi" }, VI)[0]).toBe("time-near-black-holes");
+    expect(search("ho den", { locale: "vi" }, VI).length).toBeLessThanOrEqual(20);
+  });
+
+  it("matches a word without its ending, before another word", () => {
+    expect(search("cat purr")[0]).toBe("why-do-cats-purr");
+    expect(search("rocket launch")[0]).toBe("how-do-rockets-launch");
   });
 
   it("matches word starts, so half-typed words work but word middles do not", () => {
@@ -123,6 +151,7 @@ describe("category filters", () => {
     expect(search("ha long", { category: "nature" })[0]).toBe("ha-long-bay-karst-towers");
     expect(search("ha long", { category: "space" })).not.toContain("ha-long-bay-karst-towers");
     expect(search("cats", { category: "history" })).toEqual([]);
+    expect(search("son doong", { category: "human_body" })).toEqual([]);
   });
 
   it("counts topics per category and in total", () => {
