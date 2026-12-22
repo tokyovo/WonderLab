@@ -4,11 +4,22 @@ export const howAirplanesStayUp = defineCoreTopic({
   slug: "how-airplanes-stay-up",
   category: "science",
   illustrationSvg: svg(
-    `<ellipse cx="160" cy="150" rx="120" ry="18" fill="#D9E8F5"/>
-     <path d="M40 110 L250 95 L270 108 L250 118 L90 128 Z" fill="#F4F1EA"/>
-     <path d="M150 100 L175 55 L190 58 L175 102 Z" fill="#E07A5F"/>
-     <circle cx="78" cy="118" r="7" fill="#2B2D42"/>
-     <path d="M250 100 L290 88 L292 96 L255 112 Z" fill="#3D5A80"/>`,
+    `<defs><linearGradient id="how-airplanes-stay-up-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FA3DB"/><stop offset="1" stop-color="#D3EDFA"/></linearGradient></defs>
+     <rect width="320" height="200" fill="url(#how-airplanes-stay-up-sky)"/><circle cx="276" cy="30" r="24" fill="#FFE9A8" opacity=".5"/><circle cx="276" cy="30" r="15" fill="#FFD43B"/><path transform="translate(52 34) scale(0.8)" d="M-30 8 Q-40 -4 -24 -8 Q-20 -22 -4 -18 Q8 -28 20 -14 Q36 -12 32 8 Z" fill="#fff" opacity="0.8"/><path transform="translate(228 160) scale(0.9)" d="M-30 8 Q-40 -4 -24 -8 Q-20 -22 -4 -18 Q8 -28 20 -14 Q36 -12 32 8 Z" fill="#fff" opacity="0.75"/>
+     <path d="M0 172 Q70 146 150 170 T320 162 V200 H0 Z" fill="#6DB36A"/><path d="M0 186 Q90 164 180 186 T320 182 V200 H0 Z" fill="#4E9A4B"/>
+     <g transform="rotate(-7 160 92)">
+     <path d="M236 82 L268 40 H286 L272 84 Z" fill="#E07A5F"/><path d="M258 52 L264 44 H284 L281 52 Z" fill="#F6C453"/>
+     <path d="M150 80 L186 52 H198 L184 82 Z" fill="#B9CBD9"/>
+     <path d="M34 92 Q40 70 82 68 H240 Q276 70 290 78 Q270 96 220 108 H84 Q42 110 34 92 Z" fill="#F9F7F3"/><path d="M36 97 Q120 104 262 92 Q240 104 220 108 H84 Q46 110 36 97 Z" fill="#E07A5F"/>
+     <path d="M44 82 Q50 72 66 71 L68 82 Z" fill="#355070"/><path d="M47 80 L52 75" stroke="#BDE8F2" stroke-width="2" stroke-linecap="round"/>
+     <g fill="#4FA3DB"><rect x="84" y="76" width="8" height="10" rx="3.500"/><rect x="99" y="76" width="8" height="10" rx="3.500"/><rect x="114" y="76" width="8" height="10" rx="3.500"/><rect x="129" y="76" width="8" height="10" rx="3.500"/><rect x="144" y="76" width="8" height="10" rx="3.500"/><rect x="159" y="76" width="8" height="10" rx="3.500"/><rect x="174" y="76" width="8" height="10" rx="3.500"/><rect x="189" y="76" width="8" height="10" rx="3.500"/><rect x="204" y="76" width="8" height="10" rx="3.500"/><rect x="219" y="76" width="8" height="10" rx="3.500"/></g><g fill="#E8B58C"><circle cx="103" cy="82" r="3"/><circle cx="163" cy="82" r="3"/><circle cx="208" cy="82" r="3"/></g><g fill="#2B1B17"><path d="M100 81 a3 3 0 0 1 6 0 Z M160 81 a3 3 0 0 1 6 0 Z M205 81 a3 3 0 0 1 6 0 Z"/></g>
+     <path d="M248 84 L296 74 L302 80 L262 92 Z" fill="#B9CBD9"/>
+     <path d="M122 96 Q126 90 140 92 L222 134 Q226 140 214 140 Q172 128 122 100 Z" fill="#8FA9BC"/><path d="M122 96 Q126 90 140 92 L222 134 Q174 120 122 96 Z" fill="#DCE7EE"/>
+     <path d="M130 112 h26 q8 6 0 13 h-26 Z" fill="#355070"/><ellipse cx="130" cy="118.500" rx="4.500" ry="7.500" fill="#F6C453"/></g>
+     <g stroke="#fff" stroke-width="3.500" fill="none" stroke-linecap="round"><path d="M14 134 Q80 128 122 136 Q178 146 226 184" stroke-dasharray="14 7"/><path d="M22 148 Q80 142 112 148 Q160 156 198 188" stroke-dasharray="14 7"/><path d="M30 60 Q90 34 154 52 T250 58" stroke-dasharray="14 7"/></g>
+     <path d="M238.9 194.8 L223 189.4 L230.8 180.1ZM210.7 199 L195 193.1 L203.1 184Z" fill="#fff"/>
+     <path d="M166 62 V32 H156 L173 10 L190 32 H180 V62 Z" fill="#FFD43B" stroke="#fff" stroke-width="2.500" stroke-linejoin="round"/>
+     <g transform="translate(74 190) scale(1.1)"><path d="M-3 -8 V0 M3 -8 V0" stroke="#355070" stroke-width="4" stroke-linecap="round"/><path d="M-7 -6 Q-8 -23 0 -23 Q8 -23 7 -6 Z" fill="#EF476F"/><path d="M5 -18 L15 -27 M-5 -18 L-11 -10" stroke="#E8B58C" stroke-width="3.600" stroke-linecap="round" fill="none"/><circle cy="-30" r="7.500" fill="#E8B58C"/><path d="M-7.500 -28 Q-10 -39 0 -39 Q10 -39 7.500 -28 Q4 -35 -2 -34 Q-6 -34 -7.500 -28 Z" fill="#2B1B17"/><circle cx="-2.5" cy="-29" r="1.200" fill="#1D2338"/><circle cx="2.5" cy="-29" r="1.200" fill="#1D2338"/><path d="M-2 -25.500 q2 2.500 4 0" stroke="#1D2338" stroke-width="1.200" fill="none" stroke-linecap="round"/></g><path d="M88 160 L108 148 L99 163 L96 159 Z" fill="#fff"/><path d="M96 159 L108 148 L97 165 Z" fill="#C9D9E4"/>`,
     "#8ECAE6",
   ),
   content: {
