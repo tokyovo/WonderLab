@@ -1,8 +1,8 @@
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
-import { Burst, Layer, W } from "../kit.tsx";
+import { Layer, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
 import { Cat, CatHead } from "./cast.tsx";
-import { Backdrop, Cloud, Face, feel, Glow, hop, lerp, part, Piece, pulse, SCENE_H, Shade, Stars, Stream, type Expression } from "./paint.tsx";
+import { Backdrop, Cloud, Face, feel, Glow, hop, lerp, part, Piece, pulse, SCENE_H, Splash, Shade, Stars, Stream, type Expression } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 // The chemical that says "go to sleep".
@@ -159,7 +159,7 @@ export function Memory(props: SceneProps) {
         {Array.from({ length: times }, (_, i) => <Star key={i} x={30 + i * gap} y={264} r={11} fill="#FFD23F" />)}
         <CatHead x={today} y={262} s={0.66} look={band === 0 ? "worried" : got ? "happy" : "calm"} />
       </Piece>
-      <Burst x={256} y={110} on={got && !still} colors={["#FFD166", "#E5383B", "#8FD6F5"]} reach={110} />
+      {got && !still ? <Splash x={256} y={110} colors={["#FFD166", "#E5383B", "#8FD6F5"]} reach={110} /> : null}
     </>
   );
 }

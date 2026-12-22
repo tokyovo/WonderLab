@@ -1,8 +1,8 @@
 import { Animated } from "react-native";
 import { Circle, Ellipse, G, Path } from "react-native-svg";
-import { Burst, Layer, scatter, W } from "../kit.tsx";
+import { Layer, scatter, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring } from "../motion.ts";
-import { Backdrop, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Stream, type Expression } from "./paint.tsx";
+import { Backdrop, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Splash, Stream, type Expression } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 const COMB = Array.from({ length: 77 }, (_, i) => ({ x: (i % 11) * 38 + (Math.floor(i / 11) % 2 ? 19 : 0) - 10, y: Math.floor(i / 11) * 48 + 6, full: (i * 7) % 5 }));
@@ -91,7 +91,7 @@ export function Joint(props: SceneProps) {
       </Backdrop>
       <Piece x={70} y={56} w={220} h={200} scaleX={still ? undefined : pulse(loop, 0.01)}><Path d="M92 104 Q120 62 180 66 Q240 62 268 104 Q286 152 268 200 Q240 244 180 240 Q120 244 92 200 Q74 152 92 104 Z" fill="#FFE59A" stroke="#D9A03B" strokeWidth={5} /></Piece>
       {/* Gas slowly gets ready in the fluid between the bones. */}
-      {scatter(Math.round(ready * 22), 1, 1, 19).map(({ x, y, r }, i) => <Piece key={i} x={150} y={70} w={60} h={164} dy={sway(loop, 4, r)}><Circle cx={164 + x * 32} cy={80 + y * 144} r={2 + r * 1.5} fill="#fff" stroke="#6FB4DC" strokeWidth={1.2} /></Piece>)}
+      {[0, 1, 2].map((sheet) => <Piece key={sheet} x={158} y={72} w={44} h={160} dy={sway(loop, 4, sheet / 3)}>{scatter(Math.round(ready * 22), 1, 1, 19).map(({ x, y, r }, i) => (i % 3 === sheet ? <Circle key={i} cx={164 + x * 32} cy={80 + y * 144} r={2 + r * 1.5} fill="#fff" stroke="#6FB4DC" strokeWidth={1.2} /> : null))}</Piece>)}
       <Layer x={0} y={0} w={W} h={SCENE_H} dx={Animated.add(apart, shiver)}><Piece y={80} w={190} h={144}><Bone side={-1} /><Face x={124} y={148} s={20} look={look} /></Piece></Layer>
       <Layer x={0} y={0} w={W} h={SCENE_H} dx={Animated.add(gap, shiver)}><Piece x={170} y={80} w={190} h={144}><Bone side={1} /><Face x={236} y={148} s={20} look={look} /></Piece></Layer>
       <Piece x={8} y={250} w={344} h={44} opacity={lerp(0.35, 1, pull)}>
@@ -103,7 +103,7 @@ export function Joint(props: SceneProps) {
           <Circle cx={180} cy={152} r={34} fill="#D8F3FF" stroke="#4FA8D0" strokeWidth={4} /><Path d="M158 144 Q162 128 178 126" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" /><Face x={182} y={156} s={16} look="happy" />
         </Piece>
       </Layer>
-      <Burst x={180} y={150} on={popped && !still} colors={["#FFF3A8", "#fff", "#8FD3F4"]} reach={120} count={14} />
+      {popped && !still ? <Splash x={180} y={150} colors={["#FFF3A8", "#fff", "#8FD3F4"]} reach={120} /> : null}
     </>
   );
 }
@@ -150,7 +150,7 @@ export function Hair(props: SceneProps) {
           <Face x={cx} y={cy - 2} s={34} look={cosy ? "happy" : band === 0 ? "worried" : "calm"} blush={band === 0 ? "#8FB9F0" : "#FF8FA3"} />
         </Piece>
       </Layer>
-      <Stream loop={snow} count={16} show={cosy ? 7 : 16} w={14} h={14} drift={9} from={(i) => [(i * 67) % 360, 30]} to={(i) => [((i * 67) % 360) - 24, 290]}>{(i) => <Circle r={2.5 + (i % 3)} fill="#fff" />}</Stream>
+      <Stream loop={snow} count={16} show={cosy ? 6 : 16} clump={4} spread={[150, 60]} w={14} h={14} drift={9} from={(i) => [90 + ((i * 180) % 300), 40]} to={(i) => [66 + ((i * 180) % 300), 280]}>{(i) => <Circle r={2.5 + (i % 3)} fill="#fff" />}</Stream>
       {band === 0 ? <Piece x={70} y={120} w={220} h={80} dx={sway(shiver, 2, 0.5)}><Path d="M92 132 q-8 10 0 20 t0 20 M78 138 q-6 8 0 16 t0 14 M268 132 q8 10 0 20 t0 20 M282 138 q6 8 0 16 t0 14" stroke="#fff" strokeWidth={4} fill="none" strokeLinecap="round" /></Piece> : null}
     </>
   );

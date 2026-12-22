@@ -1,8 +1,8 @@
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
-import { blend, Burst } from "../kit.tsx";
+import { blend } from "../kit.tsx";
 import { interpolate, useLoop, useSpring } from "../motion.ts";
 import { Cat, CatHead, House } from "./cast.tsx";
-import { Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, Stream, Tuft, Waves } from "./paint.tsx";
+import { Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, Stream, Tuft, Waves, Splash } from "./paint.tsx";
 import { hue } from "./space.tsx";
 import type { SceneProps } from "./types.ts";
 
@@ -50,11 +50,11 @@ export function Pressure(props: SceneProps) {
         <Path d="M86 178 Q136 166 186 178 V250 Q186 268 168 268 H104 Q86 268 86 250 Z" fill={blend("#59C3E8", "#FF7B54", part(props, 0))} /><Path d="M96 176 V240" stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={0.7} />
         <Face x={136} y={214} s={24} look={feel(mood, "sleepy", "happy", "shock")} />
       </Piece>
-      <Stream loop={fizz} count={14} show={lerp(2, 14, level)} w={16} h={16} from={(i) => [96 + ((i * 37) % 80), 262]} to={(i) => [104 + ((i * 23) % 64), mood === "high" ? 40 : 176]}>{(i) => <Circle r={3 + (i % 4)} fill="#fff" fillOpacity={0.65} stroke="#fff" />}</Stream>
+      <Stream loop={fizz} count={14} show={lerp(2, 14, level)} clump={3} spread={[40, 30]} w={16} h={16} from={(i) => [118 + ((i * 37) % 40), 250]} to={(i) => [122 + ((i * 23) % 28), mood === "high" ? 40 : 184]}>{(i) => <Circle r={3 + (i % 4)} fill="#fff" fillOpacity={0.65} stroke="#fff" />}</Stream>
       <Piece x={104} y={64} w={64} h={36} dy={cap} rotate={mood === "high" ? 28 : 0}><Rect x={112} y={72} width={48} height={22} rx={6} fill="#E5383B" stroke="#7D1A22" strokeWidth={3} /></Piece>
       <Piece x={232} y={112} w={112} h={112}><Circle cx={288} cy={168} r={48} fill="#fff" stroke="#51607A" strokeWidth={6} /><Path d="M255 188 A38 38 0 0 1 262 141" stroke="#8ECAE6" strokeWidth={9} fill="none" /><Path d="M269 135 A38 38 0 0 1 307 135" stroke="#5CCB5F" strokeWidth={9} fill="none" /><Path d="M314 141 A38 38 0 0 1 321 188" stroke="#FF8A4C" strokeWidth={9} fill="none" /></Piece>
       <Piece x={248} y={128} w={80} h={80} rotate={needle}><Path d="M284 172 L288 136 L292 172 Z" fill="#E5383B" /><Circle cx={288} cy={168} r={7} fill="#1D2338" /></Piece>
-      <Burst x={136} y={84} on={mood === "high" && !still} colors={["#fff", "#59C3E8", "#FFD166"]} reach={110} />
+      {mood === "high" && !still ? <Splash x={136} y={84} colors={["#fff", "#59C3E8", "#FFD166"]} reach={110} /> : null}
     </>
   );
 }

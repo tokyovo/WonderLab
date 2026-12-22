@@ -1,8 +1,8 @@
 import { Circle, ClipPath, Defs, Ellipse, G, Path, Rect } from "react-native-svg";
-import { blend, Burst, INK, Layer, W } from "../kit.tsx";
+import { blend, INK, Layer, W } from "../kit.tsx";
 import { mapTo, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
 import { Cat, CatHead, House } from "./cast.tsx";
-import { Backdrop, Cloud, Face, feel, hill, lerp, part, Piece, pulse, SCENE_H, Shade, Stream, Waves, type Expression } from "./paint.tsx";
+import { Backdrop, Cloud, Face, feel, hill, lerp, part, Piece, pulse, SCENE_H, Splash, Shade, Stream, Waves, type Expression } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 function Fish({ x, y, s = 1, fill, look = "happy" }: { x: number; y: number; s?: number; fill: string; look?: Expression }) {
@@ -18,7 +18,7 @@ function Fish({ x, y, s = 1, fill, look = "happy" }: { x: number; y: number; s?:
 }
 
 const Rain = ({ loop, x, y, w, drop, amount, color = "#4C8FD0" }: { loop: Num; x: number; y: number; w: number; drop: number; amount: number; color?: string }) => (
-  <Stream loop={loop} count={14} show={Math.round(amount * 14)} w={8} h={18} from={(i) => [x + ((i * 0.618) % 1) * w, y]} to={(i) => [x - 8 + ((i * 0.618) % 1) * w, y + drop]}>
+  <Stream loop={loop} count={15} show={amount * 15} clump={5} spread={[w * 0.8, 30]} w={8} h={18} from={(i) => [x + w * (0.45 + 0.1 * (i % 2)), y + 10]} to={(i) => [x - 8 + w * (0.45 + 0.1 * (i % 2)), y + drop - 10]}>
     {() => <Path d="M1 -7 L-1 5" stroke={color} strokeWidth={3} strokeLinecap="round" />}
   </Stream>
 );
@@ -143,7 +143,7 @@ export function River(props: SceneProps) {
           <Path d="M122 206 l22 -14 l8 12 l-22 12 Z" fill="#8A5A3C" /><Circle cx={308} cy={198} r={12} fill="#E94F37" /><Path d="M297 194 q11 6 22 0" stroke="#fff" strokeWidth={4} fill="none" />
         </Piece>
       ) : null}
-      <Burst x={230} y={200} on={mood === "high" && !still} colors={["#E8C48D", "#B07E48", "#fff"]} reach={90} />
+      {mood === "high" && !still ? <Splash x={230} y={200} colors={["#E8C48D", "#B07E48", "#fff"]} reach={90} /> : null}
     </>
   );
 }
@@ -177,7 +177,7 @@ export function Islands(props: SceneProps) {
         <Path d="M0 300 V170 Q10 126 26 128 Q42 130 46 176 Q60 180 66 150 Q80 110 96 118 Q112 128 114 180 Q140 186 152 156 Q164 128 178 134 Q196 142 196 190 L236 196 Q246 150 262 152 Q280 156 280 202 H360 V300 Z" fill="#A7C9CC" />
       </Backdrop>
       <Waves y={230} loop={loop} fill="#1F9BA6" crest="#D9FBF5" dy={sea} />
-      <Piece>
+      <Piece y={64} w={300} h={236}>
         <Path d={karst(floor, carved)} fill="#8E9A93" stroke="#55635F" strokeWidth={2.5} strokeLinejoin="round" />
         {PEAKS.map(([x, top, half], i) => (
           <G key={x}>
@@ -237,7 +237,7 @@ export function Lake(props: SceneProps) {
       </Piece>
       <Piece x={88} y={140} w={80} h={60} scale={pulse(fizz, mood === "high" ? 0.08 : 0.02)}><Face x={126} y={166} s={17} ink="#062347" look={feel(mood, "worried", "asleep", "shock")} /></Piece>
       {mood === "high" ? (
-        <Stream loop={fizz} count={14} w={18} h={18} from={(i) => [164 + ((i * 17) % 44), 244]} to={(i) => [164 + ((i * 23) % 40), 136]}>{(i) => <Circle r={4 + (i % 4)} fill="#fff" fillOpacity={0.6} stroke="#fff" strokeWidth={1.5} />}</Stream>
+        <Stream loop={fizz} count={14} clump={3} spread={[34, 30]} w={18} h={18} from={(i) => [180 + (i % 3) * 6, 240]} to={(i) => [178 + ((i * 3) % 4) * 4, 140]}>{(i) => <Circle r={4 + (i % 4)} fill="#fff" fillOpacity={0.6} stroke="#fff" strokeWidth={1.5} />}</Stream>
       ) : null}
       {/* A close look at the water at this depth. The deeper, the harder the squeeze. */}
       <Layer x={0} y={0} w={W} h={SCENE_H} dy={lens}>
@@ -258,7 +258,7 @@ export function Lake(props: SceneProps) {
           <Cloud x={20} y={132} s={1.1} fill="#F4F8FA" /><Cloud x={92} y={122} s={1.2} fill="#fff" /><Cloud x={272} y={122} s={1.25} fill="#fff" /><Cloud x={342} y={132} s={1.1} fill="#F4F8FA" />
         </Piece>
       </Layer>
-      <Burst x={180} y={130} on={mood === "high" && !still} colors={["#fff", "#BFE8F7", "#7CCBE8"]} reach={140} size={13} count={16} />
+      {mood === "high" && !still ? <Splash x={180} y={130} colors={["#fff", "#BFE8F7", "#7CCBE8"]} reach={140} size={13} /> : null}
     </>
   );
 }
@@ -309,7 +309,7 @@ export function Terraces(props: SceneProps) {
       {mood === "high" ? (
         <>
           <Piece x={284} y={200} w={76} h={100} dx={sway(run, 1.5, 0, 2)}><Path d="M288 206 Q330 196 350 226 L358 302 H336 Q336 236 288 224 Z" fill={mud} /><Path d="M300 208 Q334 208 346 250 M316 216 Q334 230 340 290" stroke="#fff" strokeWidth={4} fill="none" strokeLinecap="round" /><Path d="M318 262 l10 12 l-6 12 l12 12" stroke="#4A2B18" strokeWidth={3} fill="none" /></Piece>
-          <Stream loop={run} count={8} w={12} h={12} from={(i) => [312 + (i % 4) * 7, 212]} to={(i) => [322 + ((i * 11) % 34), 292]}>{(i) => <Circle r={3 + (i % 3)} fill={i % 2 ? "#fff" : mud} />}</Stream>
+          <Stream loop={run} count={8} clump={2} spread={[14, 16]} w={12} h={12} from={(i) => [318 + (i % 3) * 7, 212]} to={(i) => [328 + ((i * 11) % 24), 290]}>{(i) => <Circle r={3 + (i % 3)} fill={i % 2 ? "#fff" : mud} />}</Stream>
         </>
       ) : null}
     </>

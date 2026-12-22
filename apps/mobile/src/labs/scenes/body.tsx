@@ -1,9 +1,9 @@
 import { Animated } from "react-native";
 import { Circle, ClipPath, Defs, Ellipse, G, Path, Rect } from "react-native-svg";
-import { blend, Burst, Layer, W } from "../kit.tsx";
+import { blend, Layer, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
 import { Cat, CatHead } from "./cast.tsx";
-import { appear, Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Stream } from "./paint.tsx";
+import { appear, Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Splash, Stream } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 // The way blood takes from the heart to the cat: over an arch, then down.
@@ -57,7 +57,7 @@ export function Heart(props: SceneProps) {
           <Face x={128} y={168} s={30} look={feel(mood, "sleepy", "happy", "shock")} blush="#FFB0B8" />
         </Piece>
       </Layer>
-      {speed > 0 ? <Stream loop={step} count={6} w={40} h={6} from={(i) => [380, 206 + i * 13]} to={(i) => [214, 206 + i * 13]} opacity={speed}>{() => <Path d="M-14 0 H14" stroke="#fff" strokeWidth={4} strokeLinecap="round" />}</Stream> : null}
+      {speed > 0 ? <Stream loop={step} count={4} w={40} h={6} from={(i) => [380, 206 + i * 19]} to={(i) => [214, 206 + i * 19]} opacity={speed}>{() => <Path d="M-14 0 H14" stroke="#fff" strokeWidth={4} strokeLinecap="round" />}</Stream> : null}
       <Layer x={0} y={0} w={W} h={SCENE_H} dy={sway(step, speed * 6, 0, 2)} rotate={0}>
         <Piece x={236} y={176} w={118} h={104} pivot={[292, 268]} rotate={run ? 12 : walk ? 4 : 0}>
           {run || walk ? <Path d={run ? "M282 252 L256 262 M300 252 L326 244 M284 236 L262 226 M302 234 L324 222" : "M284 252 L276 270 M300 252 L308 270"} stroke="#C97B2F" strokeWidth={10} strokeLinecap="round" /> : null}
@@ -113,7 +113,7 @@ export function Muscle(props: SceneProps) {
       </Piece>
       <Piece x={196} y={44} w={100} h={74}><Path d="M226 58 Q256 54 262 92" stroke="#F2A516" strokeWidth={4} strokeDasharray="3 8" strokeLinecap="round" fill="none" /><Path transform="translate(212 62) scale(0.17) translate(-180 -130)" d="M100 156 Q80 142 92 120 Q88 96 114 90 Q124 66 152 74 Q172 58 194 72 Q224 62 236 86 Q264 92 262 118 Q280 138 260 158 Q256 184 226 182 Q206 200 180 190 Q152 202 134 184 Q104 184 100 156 Z" fill="#FF9FB0" stroke="#B84A68" strokeWidth={12} /></Piece>
       <Stream loop={spark} count={4} show={Math.ceil(teams * 4)} w={20} h={20} from={() => [226, 60]} to={(i) => [252 + i * 9, 104]}>{() => <Path d="M2 -9 L-5 1 H0 L-2 9 L6 -2 H1 Z" fill="#FFD23F" stroke="#9C6B12" />}</Stream>
-      <Burst x={102} y={80} on={mood === "high" && !still} colors={["#FFD166", "#FF5A5F", "#fff"]} reach={110} />
+      {mood === "high" && !still ? <Splash x={102} y={80} colors={["#FFD166", "#FF5A5F", "#fff"]} reach={110} /> : null}
     </>
   );
 }
@@ -142,7 +142,7 @@ export function Eye(props: SceneProps) {
       {/* The lids close in when the light dazzles. */}
       {mood === "high" ? <Piece x={42} y={98} w={256} h={150}><Path d="M50 174 Q104 104 170 104 Q236 104 290 174 Q236 146 170 146 Q104 146 50 174 Z M50 174 Q104 240 170 240 Q236 240 290 174 Q236 208 170 208 Q104 208 50 174 Z" fill="#F3B98B" stroke="#8C4F2E" strokeWidth={4} strokeLinejoin="round" /></Piece> : null}
       <Piece x={30} y={72} w={284} h={186}><Path d={LIDS} fill="none" stroke="#6B3A22" strokeWidth={7} strokeLinejoin="round" /><Path d="M74 144 l-14 -13 M102 122 l-10 -17 M136 108 l-4 -20 M206 108 l5 -20 M238 122 l11 -16 M266 144 l14 -12" stroke="#6B3A22" strokeWidth={6} strokeLinecap="round" /></Piece>
-      <Stream loop={loop} count={10} show={Math.max(1, Math.round(light * 10))} w={16} h={16} from={(i) => [290 - (i % 3) * 6, 74]} to={(i) => [176 + (i % 4) * 9, 158]}>{() => <><Circle r={6} fill="#fff" /><Circle r={4} fill="#FFD23F" /></>}</Stream>
+      <Stream loop={loop} count={6} show={Math.max(1, light * 6)} w={16} h={16} from={(i) => [290 - (i % 3) * 6, 74]} to={(i) => [176 + (i % 4) * 9, 158]}>{() => <><Circle r={6} fill="#fff" /><Circle r={4} fill="#FFD23F" /></>}</Stream>
       {/* What this eye sees. */}
       <Piece x={4} y={196} w={104} h={102}>
         <Defs><ClipPath id="eye-view"><Rect x={10} y={204} width={90} height={88} rx={16} /></ClipPath></Defs>

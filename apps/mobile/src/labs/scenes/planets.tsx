@@ -1,9 +1,9 @@
 import { Animated } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
-import { blend, Burst, Layer, scatter, W } from "../kit.tsx";
+import { blend, Layer, scatter, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring, useValue } from "../motion.ts";
 import { Cat, CatHead, House } from "./cast.tsx";
-import { appear, Backdrop, Cloud, Face, feel, Glow, hill, hop, lerp, part, Piece, pulse, SCENE_H, Stars, Stream, travel } from "./paint.tsx";
+import { appear, Backdrop, Cloud, Face, feel, Glow, hill, hop, lerp, part, Piece, pulse, SCENE_H, Splash, Stars, Stream, travel } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 // Sliders: stuff inside the planet, width of the planet.
@@ -78,13 +78,13 @@ export function Mars(props: SceneProps) {
       <Piece x={0} y={128} w={150} h={70} pivot={[70, 182]} scale={ice}>
         <Path d="M12 184 Q20 146 46 150 Q62 126 86 146 Q116 142 130 184 Q70 196 12 184 Z" fill="#F4FBFF" /><Path d="M12 184 Q70 196 130 184 Q124 168 112 172 Q92 184 70 174 Q40 186 24 166 Z" fill="#BFDDF0" />
       </Piece>
-      {melted > 0 ? <Stream loop={loop} count={7} show={Math.ceil(melted * 7)} w={40} h={28} drift={6} from={(i) => [36 + ((i * 29) % 78), 162]} to={(i) => [24 + ((i * 41) % 110), 62]} opacity={0.8}>{(i) => <Cloud x={0} y={2} s={0.3 + (i % 3) * 0.07} fill="#fff" />}</Stream> : null}
+      {melted > 0 ? <Stream loop={loop} count={6} show={Math.ceil(melted * 6)} clump={2} spread={[40, 22]} w={40} h={28} drift={6} from={(i) => [58 + ((i * 29) % 46), 162]} to={(i) => [50 + ((i * 41) % 66), 62]} opacity={0.8}>{(i) => <Cloud x={0} y={2} s={0.3 + (i % 3) * 0.07} fill="#fff" />}</Stream> : null}
       <Piece y={190} h={110}>
         <Path d={hill(214, 206, 216, 204, 212)} fill="#C9623C" /><Path d={hill(262, 250, 268, 256, 264)} fill="#A84A2D" />
         <Ellipse cx={44} cy={238} rx={24} ry={7} fill="#9A4228" /><Ellipse cx={330} cy={284} rx={26} ry={7} fill="#83371F" />
         <G opacity={baked}><Path d="M20 278 l20 -8 l16 10 l24 -10 M66 252 l16 8 l18 -8 M94 288 l18 -6 l16 8 M292 252 l16 -6 l20 8" stroke="#FFD166" strokeWidth={6} strokeLinecap="round" fill="none" /><Path d="M20 278 l20 -8 l16 10 l24 -10 M66 252 l16 8 l18 -8 M94 288 l18 -6 l16 8 M292 252 l16 -6 l20 8" stroke="#FF6B35" strokeWidth={2.5} strokeLinecap="round" fill="none" /></G>
       </Piece>
-      {baked > 0 ? <Stream loop={loop} count={8} show={Math.ceil(baked * 8)} w={40} h={26} drift={5} from={(i) => [24 + ((i * 53) % 84), 270]} to={(i) => [20 + ((i * 31) % 100), 176]} opacity={0.7}>{() => <Cloud x={0} y={2} s={0.32} fill="#FFE2C2" />}</Stream> : null}
+      {baked > 0 ? <Stream loop={loop} count={6} show={Math.ceil(baked * 6)} clump={2} spread={[40, 20]} w={40} h={26} drift={5} from={(i) => [48 + ((i * 53) % 50), 270]} to={(i) => [46 + ((i * 31) % 56), 176]} opacity={0.7}>{() => <Cloud x={0} y={2} s={0.32} fill="#FFE2C2" />}</Stream> : null}
       <Layer x={0} y={0} w={W} h={SCENE_H} opacity={blue}><Piece x={108} y={96} w={224} h={180} pivot={[220, 266]} scale={dome}><Path d="M126 266 A94 150 0 0 1 314 266 Z" fill="#7FD0F2" /></Piece></Layer>
       <Piece x={112} y={150} w={220} h={124}>
         {home ? <G><Path d="M268 266 V214 M268 238 q-20 -2 -22 -18 q18 0 22 14 M268 228 q18 -4 20 -20 q-18 2 -20 16" stroke="#2F8A55" strokeWidth={4} fill="#58B56A" /><Circle cx={268} cy={210} r={9} fill="#FFD166" /><Path d="M252 266 h32 l-4 -14 h-24 Z" fill="#D9603B" /><Path d="M146 266 q-6 -22 4 -34 q10 12 4 34 Z M156 266 q2 -16 14 -22 q0 16 -8 22 Z" fill="#58B56A" /></G> : null}
@@ -100,8 +100,8 @@ export function Mars(props: SceneProps) {
         <Path d="M126 266 A94 150 0 0 1 314 266" fill="#fff" fillOpacity={0.07} stroke="#F4FBFF" strokeWidth={4} /><Path d="M172 266 Q174 160 220 117 Q266 160 268 266 M136 208 Q220 224 304 208" stroke="#F4FBFF" strokeWidth={2} fill="none" opacity={0.55} />
         <Path d="M146 200 Q154 160 178 138" stroke="#fff" strokeWidth={7} strokeLinecap="round" fill="none" opacity={0.75} /><Rect x={118} y={262} width={204} height={11} rx={5} fill="#E8E4F5" stroke="#8B84B0" strokeWidth={2} />
       </Piece>
-      {air > 0 ? <Stream loop={loop} count={8} show={Math.ceil(air * 8)} w={12} h={12} drift={5} from={(i) => [150 + ((i * 47) % 136), 256]} to={(i) => [172 + ((i * 29) % 92), 160]} opacity={0.9}>{() => <Circle r={4} fill="#fff" fillOpacity={0.6} stroke="#fff" />}</Stream> : null}
-      <Burst x={220} y={180} on={home && !still} colors={["#58B56A", "#FFD166", "#7FD0F2"]} reach={100} />
+      {air > 0 ? <Stream loop={loop} count={9} show={Math.ceil(air * 9)} clump={3} spread={[70, 20]} w={12} h={12} drift={5} from={(i) => [190 + i * 28, 250]} to={(i) => [204 + i * 14, 168]} opacity={0.9}>{() => <Circle r={4} fill="#fff" fillOpacity={0.6} stroke="#fff" />}</Stream> : null}
+      {home && !still ? <Splash x={220} y={180} colors={["#58B56A", "#FFD166", "#7FD0F2"]} reach={100} /> : null}
     </>
   );
 }
@@ -175,10 +175,10 @@ export function Storm(props: SceneProps) {
         <Path d={"M0 236 " + "q30 12 60 0 t60 0 ".repeat(3) + "V262 " + "q-30 -10 -60 0 t-60 0 ".repeat(3) + "Z"} fill="#A9623E" opacity={0.7} />
       </Backdrop>
       {/* The belts blow opposite ways, and roll the storm like a ball between two hands. */}
-      <Stream loop={belt} count={7} w={lerp(50, 110, wind)} h={14} from={(i) => [-70, 222 + (i % 3) * 15]} to={(i) => [430, 222 + (i % 3) * 15]} opacity={lerp(0.45, 1, wind)}>
+      <Stream loop={belt} count={5} w={lerp(50, 110, wind)} h={14} from={(i) => [-70, 222 + (i % 3) * 15]} to={(i) => [430, 222 + (i % 3) * 15]} opacity={lerp(0.45, 1, wind)}>
         {() => <Path d={`M${-lerp(20, 48, wind)} 0 H${lerp(16, 44, wind)} m-9 -5 l9 5 l-9 5`} stroke="#FFF8E8" strokeWidth={4} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
       </Stream>
-      <Stream loop={belt} count={7} w={lerp(50, 110, wind)} h={14} from={(i) => [430, 58 + (i % 3) * 17]} to={(i) => [-70, 58 + (i % 3) * 17]} opacity={lerp(0.45, 1, wind)}>
+      <Stream loop={belt} count={5} w={lerp(50, 110, wind)} h={14} from={(i) => [430, 58 + (i % 3) * 17]} to={(i) => [-70, 58 + (i % 3) * 17]} opacity={lerp(0.45, 1, wind)}>
         {() => <Path d={`M${lerp(20, 48, wind)} 0 H${-lerp(16, 44, wind)} m9 -5 l-9 5 l9 5`} stroke="#FFF8E8" strokeWidth={4} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
       </Stream>
       <Layer x={0} y={0} w={W} h={SCENE_H} style={{ transformOrigin: "50% 50%" }} scale={size}>
@@ -206,7 +206,7 @@ export function Storm(props: SceneProps) {
   );
 }
 
-const POPS = scatter(9, 1, 1, 3);
+const POPS = scatter(6, 1, 1, 3);
 // Sliders: gas in the magma, how sticky it is.
 export function Volcano(props: SceneProps) {
   const { mood, level, reducedMotion: still } = props;
@@ -232,9 +232,9 @@ export function Volcano(props: SceneProps) {
           <Path d="M172 118 Q180 84 172 58 Q184 48 190 60 Q184 88 189 118 Z" fill="#FF8A3D" /><Path d="M118 20 l12 14 l-9 4 l14 16 M252 16 l-12 14 l9 4 l-12 16" stroke="#FFF3B0" strokeWidth={4} fill="none" strokeLinejoin="round" strokeLinecap="round" />
         </Piece>
       </Layer>
-      {mood === "high" ? <Stream loop={pop} count={10} w={26} h={22} from={(i) => [150 + (i % 4) * 20, 108]} to={(i) => [40 + ((i * 61) % 280), -20]}>{(i) => <Cloud x={0} y={2} s={0.24 + (i % 3) * 0.05} fill="#8E839B" />}</Stream> : null}
+      {mood === "high" ? <Stream loop={pop} count={8} clump={2} spread={[34, 18]} w={26} h={22} from={(i) => [150 + i * 20, 104]} to={(i) => [60 + ((i * 110) % 270), -24]}>{(i) => <Cloud x={0} y={2} s={0.24 + (i % 3) * 0.05} fill="#8E839B" />}</Stream> : null}
       {mood === "low" ? POPS.map(({ x, r }, i) => (
-        <Layer key={i} x={171} y={106} w={18} h={18} style={{ borderRadius: 9, backgroundColor: i % 2 ? lava : hot }} dx={travel(pop, i / 9, 0, (i % 2 ? 1 : -1) * (24 + x * 70))} dy={hop(pop, 44 + r * 46, i / 9)} scale={0.6 + r * 0.7} opacity={appear(pop, i / 9)} />
+        <Layer key={i} x={171} y={106} w={18} h={18} style={{ borderRadius: 9, backgroundColor: i % 2 ? lava : hot }} dx={travel(pop, i / 6, 0, (i % 2 ? 1 : -1) * (24 + x * 70))} dy={hop(pop, 44 + r * 46, i / 6)} scale={0.6 + r * 0.7} opacity={appear(pop, i / 6)} />
       )) : null}
       <Piece y={96} h={204}>
         <Path d={hill(262, 254, 258, 250, 262)} fill="#6FAE67" />
@@ -243,7 +243,7 @@ export function Volcano(props: SceneProps) {
         <House x={332} y={264} s={0.62} /><House x={28} y={266} s={0.55} roof="#3D7EA6" />
       </Piece>
       <Layer x={0} y={0} w={W} h={SCENE_H} opacity={river}>
-        <Piece y={108}>
+        <Piece x={44} y={112} w={276} h={188}>
           <Path d="M150 122 Q136 168 112 196 Q96 232 60 262 Q44 280 52 302 H92 Q92 268 118 244 Q138 212 146 188 Q160 150 168 124 Z M194 124 Q202 162 222 190 Q234 226 262 250 Q286 272 280 302 H318 Q314 262 286 238 Q258 204 248 176 Q226 146 212 120 Z" fill={lava} />
           <Path d="M158 130 Q148 176 126 210 Q104 246 74 284 M204 130 Q216 172 238 204 Q264 240 298 284" stroke={hot} strokeWidth={7} strokeLinecap="round" strokeDasharray="26 14" fill="none" />
         </Piece>
@@ -255,9 +255,9 @@ export function Volcano(props: SceneProps) {
         {/* Sticky magma has slow, heavy folds. */}
         {thick > 0.3 ? <Path d="M128 268 q12 -8 24 0 t24 0 t24 0 t24 0 M146 280 q10 -6 20 0 t20 0 t20 0" stroke="#6E0F1C" strokeWidth={lerp(1, 5, thick)} strokeLinecap="round" fill="none" opacity={0.7} /> : null}
       </Piece>
-      <Stream loop={rise} count={12} show={Math.max(1, Math.round(gas * 12))} w={18} h={18} from={(i) => [138 + ((i * 37) % 84), 276]} to={(i) => [174 + (i % 3) * 6, mood === "high" ? 218 : 126]}>{(i) => <Circle r={3.5 + (i % 3) * 1.6} fill="#FFF3D0" fillOpacity={0.65} stroke="#fff" strokeWidth={1.5} />}</Stream>
+      <Stream loop={rise} count={12} show={Math.max(1, gas * 12)} clump={3} spread={[10, 38]} w={18} h={18} from={(i) => [140 + ((i * 37) % 80), 262]} to={(i) => [178 + (i % 2) * 4, mood === "high" ? 226 : 134]}>{(i) => <Circle r={3.5 + (i % 3) * 1.6} fill="#FFF3D0" fillOpacity={0.65} stroke="#fff" strokeWidth={1.5} />}</Stream>
       <Piece x={130} y={216} w={100} h={68}><Face x={180} y={248} s={25} look={feel(mood, "happy", "calm", "shock")} ink="#24130F" /></Piece>
-      <Burst x={180} y={116} on={mood === "high" && !still} colors={["#FFB52E", "#E4572E", "#5D5468"]} reach={170} size={14} count={16} />
+      {mood === "high" && !still ? <Splash x={180} y={116} colors={["#FFB52E", "#E4572E", "#5D5468"]} reach={170} size={14} /> : null}
       <Glow id="volcano-glow" x={180} y={118} r={60} color="#FF9F45" opacity={mood === "good" ? 0.45 : 0.75} scale={pulse(loop, 0.08, 0, 2)} />
     </>
   );

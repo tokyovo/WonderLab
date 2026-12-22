@@ -1,10 +1,10 @@
 import { useEffect } from "react";
 import { Animated } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
-import { blend, Burst, Layer, W } from "../kit.tsx";
+import { blend, Layer, W } from "../kit.tsx";
 import { interpolate, NATIVE, sway, useGlide, useLoop, useSpring, useValue } from "../motion.ts";
 import { Cat, CatHead, House } from "./cast.tsx";
-import { Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Stream, Waves } from "./paint.tsx";
+import { Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Splash, Stream, Waves } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 // Both sides of the cloud's face, so the ice never hides it.
@@ -37,7 +37,7 @@ export function Lightning(props: SceneProps) {
         })}
         </G>
       </Piece>
-      <Stream loop={lift} count={7} show={Math.round(wind * 7)} w={22} h={40} from={(i) => [66 + ((i * 97) % 230), 252]} to={(i) => [72 + ((i * 97) % 220), 72]} opacity={0.85}>
+      <Stream loop={lift} count={5} show={wind * 5} w={22} h={40} from={(i) => [66 + ((i * 97) % 230), 252]} to={(i) => [72 + ((i * 97) % 220), 72]} opacity={0.85}>
         {() => <Path d="M0 17 V-14 M-8 -5 L0 -15 L8 -5" stroke="#E9FBFF" strokeWidth={4.5} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
       </Stream>
       {ICE_BITS.slice(0, Math.round(ice * 12)).map(([x, y], i) => (
@@ -58,7 +58,7 @@ export function Lightning(props: SceneProps) {
           <Path d="M172 138 L214 138 L202 162 L228 160 L212 184 L232 182 L222 220 L198 190 L212 192 L176 172 L196 168 Z" fill="#FFE14D" stroke="#fff" strokeWidth={3.5} strokeLinejoin="round" /><Path d="M184 170 L152 180 L160 190 L122 206 L128 214 L98 220 M226 162 L252 170 L246 182 L274 192 L270 204" stroke="#FFF3A8" strokeWidth={4.5} fill="none" strokeLinecap="round" strokeLinejoin="round" />
         </Piece>
       </Layer>
-      <Burst x={222} y={218} on={mood === "high" && !still} colors={["#FFE14D", "#fff", "#9AD4FF"]} reach={80} />
+      {mood === "high" && !still ? <Splash x={222} y={218} colors={["#FFE14D", "#fff", "#9AD4FF"]} reach={80} /> : null}
     </>
   );
 }
@@ -194,7 +194,7 @@ export function Pyramid(props: SceneProps) {
             <Cat x={50} y={-61} s={0.72} fill="#F4D9B0" look={feel(mood, "calm", "happy", "worried")} />
             <G transform={`translate(80 -80) rotate(${lerp(0, 62, wet)})`}><Path d="M-11 -12 Q-15 14 0 16 Q15 14 11 -12 L8 -16 H-8 Z" fill="#D9603B" stroke="#8E2A1C" strokeWidth={2} /><Path d="M-12 -4 H12" stroke="#FFE0A8" strokeWidth={3.5} /></G>
           </Piece>
-          {wet > 0 ? <Stream loop={heave} count={8} show={Math.ceil(wet * 8)} w={8} h={14} from={(i) => [96 + (i % 3) * 3, -80]} to={(i) => [104 + ((i * 7) % 18), -4]}>{() => <Path d="M0 -6 Q5 2 0 5 Q-5 2 0 -6 Z" fill="#4FB0E0" />}</Stream> : null}
+          {wet > 0 ? <Stream loop={heave} count={8} show={Math.ceil(wet * 8)} clump={2} spread={[8, 16]} w={8} h={14} from={(i) => [98 + (i % 3) * 3, -76]} to={(i) => [106 + ((i * 7) % 14), -8]}>{() => <Path d="M0 -6 Q5 2 0 5 Q-5 2 0 -6 Z" fill="#4FB0E0" />}</Stream> : null}
           <Piece x={88} y={-42} w={60} h={46} pivot={[108, 1]} scale={pile}><Path d="M92 1 Q100 -34 114 -32 Q126 -26 144 1 Z" fill={blend("#E0B566", "#A8763F", wet)} stroke="#B98242" strokeWidth={2} /></Piece>
           <Piece x={100} y={-30} w={250} h={16}><Path d={`M104 -14 L${142 + (team - 1) * 24 + 10} -22`} stroke="#8A5A3C" strokeWidth={3.5} /></Piece>
           {Array.from({ length: team }, (_, i) => (
@@ -247,8 +247,8 @@ export function Puppet(props: SceneProps) {
       </Layer>
       <Waves y={214} loop={loop} fill="#1F6F6B" crest="#8FDCC8" phase={0.4} opacity={0.62} />
       {mood === "high" ? <Piece x={rear + reach - 84} y={150} w={168} h={66} pivot={[rear + reach, 212]} scaleY={pulse(splash, 0.22)}><Path transform={`translate(${rear + reach} 212)`} d="M-74 0 Q-72 -34 -58 -52 Q-54 -26 -40 -20 Q-40 -44 -28 -60 Q-22 -34 0 -22 Q20 -34 28 -60 Q40 -44 40 -20 Q56 -26 58 -52 Q72 -34 74 0 Z" fill="#BFF0F5" stroke="#fff" strokeWidth={3} strokeLinejoin="round" opacity={0.88} /></Piece> : null}
-      {mood === "low" ? null : <Stream loop={splash} count={14} show={mood === "high" ? 14 : 4} w={16} h={20} from={(i) => [rear + reach + ((i * 13) % 30) - 15, 206]} to={(i) => [rear + reach + (i % 2 ? 1 : -1) * (20 + ((i * 29) % 70)), mood === "high" ? 74 + ((i * 23) % 70) : 170]}>{(i) => <Path d="M0 -8 Q7 2 0 7 Q-7 2 0 -8 Z" fill={i % 3 ? "#BFF0F5" : "#fff"} />}</Stream>}
-      <Burst x={rear + reach} y={202} on={mood === "high" && !still} colors={["#fff", "#BFF0F5", "#5FC9B8"]} reach={120} size={13} count={16} />
+      {mood === "low" ? null : <Stream loop={splash} count={8} show={mood === "high" ? 8 : 3} w={16} h={20} from={(i) => [rear + reach + ((i * 13) % 30) - 15, 206]} to={(i) => [rear + reach + (i % 2 ? 1 : -1) * (20 + ((i * 29) % 70)), mood === "high" ? 74 + ((i * 23) % 70) : 170]}>{(i) => <Path d="M0 -8 Q7 2 0 7 Q-7 2 0 -8 Z" fill={i % 3 ? "#BFF0F5" : "#fff"} />}</Stream>}
+      {mood === "high" && !still ? <Splash x={rear + reach} y={202} colors={["#fff", "#BFF0F5", "#5FC9B8"]} reach={120} size={13} /> : null}
       <Piece x={104} y={92} w={30} h={112}>{[108, 114, 120, 126].map((x) => <Path key={x} d={`M${x} 94 V200`} stroke="#C9B458" strokeWidth={4.5} strokeLinecap="round" />)}<Path d="M104 116 h27 M104 170 h27" stroke="#8A7A2E" strokeWidth={3} /></Piece>
       {/* The arrow grows with the push of the front hand. */}
       <Piece x={rear + hands - 16} y={228} w={32} h={64} pivot={[rear + hands, 260]} scaleY={shove}><Path d={`M${rear + hands} 232 l10 13 h-6 v30 h6 l-10 13 l-10 -13 h6 v-30 h-6 Z`} fill="#FFD166" stroke="#7D4A12" strokeWidth={2} strokeLinejoin="round" /></Piece>

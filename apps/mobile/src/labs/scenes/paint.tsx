@@ -1,8 +1,8 @@
-import { memo, type ReactNode } from "react";
-import { Animated } from "react-native";
+import { memo, useEffect, type ReactNode } from "react";
+import { Animated, View } from "react-native";
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, RadialGradient, Rect, Stop } from "react-native-svg";
-import { INK, Layer, scatter, W, type Motion } from "../kit.tsx";
-import { interpolate, sway, type Num } from "../motion.ts";
+import { INK, Layer, scatter, useScale, W, type Motion } from "../kit.tsx";
+import { interpolate, mapTo, NATIVE, sway, useValue, type Num } from "../motion.ts";
 import type { SceneProps } from "./types.ts";
 
 // Every scene fills a box of W by SCENE_H scene units.
@@ -40,13 +40,19 @@ export function hill(...heights: readonly number[]): string {
 }
 
 // Water with a wavy top at `y`. It slides sideways and rises or falls with `dy`.
+// Only the crest is a picture. The water below it is a plain coloured view.
 export function Waves({ y, loop, fill, crest = "#fff", swing = 14, phase = 0, dy, opacity }: { y: number; loop: Num; fill: string; crest?: string; swing?: number; phase?: number; dy?: Num; opacity?: number }) {
   const top = `M-40 ${y} ${"q15 -7 30 0 t30 0 ".repeat(8)}`;
   return (
-    <Piece x={-30} y={y - 8} w={W + 60} h={SCENE_H + 8} dx={sway(loop, swing, phase)} dy={dy} opacity={opacity}>
-      <Path d={`${top} V${y + SCENE_H} H-40 Z`} fill={fill} />
-      <Path d={top} stroke={crest} strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.8} />
-    </Piece>
+    <Layer x={-30} y={y - 8} w={W + 60} h={SCENE_H + 8} dx={sway(loop, swing, phase)} dy={dy} opacity={opacity}>
+      <Layer x={0} y={0} w={W + 60} h={16}>
+        <Svg width="100%" height="100%" viewBox={`-30 ${y - 8} ${W + 60} 16`} preserveAspectRatio="none">
+          <Path d={`${top} V${y + 12} H-40 Z`} fill={fill} />
+          <Path d={top} stroke={crest} strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.8} />
+        </Svg>
+      </Layer>
+      <Layer x={0} y={16} w={W + 60} h={SCENE_H - 8} style={{ backgroundColor: fill }} />
+    </Layer>
   );
 }
 
@@ -61,8 +67,21 @@ export function Shade({ id, stops, across = false }: { id: string; stops: readon
   );
 }
 
-// The furthest layer: a colour wash and whatever never moves.
+// The furthest layer: a colour wash and whatever never moves. A bare wash is
+// painted as a thin strip and stretched, so it costs almost no image memory.
 export const Backdrop = memo(function Backdrop({ id, stops, children, opacity }: { id: string; stops: readonly string[]; children?: ReactNode; opacity?: Num | number }) {
+  const k = useScale();
+  if (!children)
+    return (
+      <Layer x={0} y={0} w={W} h={SCENE_H} opacity={opacity}>
+        <View style={{ position: "absolute", left: ((W - STRIP) / 2) * k, top: 0, width: STRIP * k, height: SCENE_H * k, transform: [{ scaleX: (W + 20) / STRIP }] }}>
+          <Svg width="100%" height="100%" viewBox={`0 0 ${STRIP} ${SCENE_H}`} preserveAspectRatio="none">
+            <Shade id={id} stops={stops} />
+            <Rect width={STRIP} height={SCENE_H} fill={`url(#${id})`} />
+          </Svg>
+        </View>
+      </Layer>
+    );
   return (
     <Piece opacity={opacity}>
       <Shade id={id} stops={stops} />
@@ -71,6 +90,7 @@ export const Backdrop = memo(function Backdrop({ id, stops, children, opacity }:
     </Piece>
   );
 });
+const STRIP = 10;
 
 // Runs from one place to another again and again, `phase` laps ahead.
 export function travel(loop: Num, phase: number, from: number, to: number): Num {
@@ -141,23 +161,33 @@ export function Face({ x, y, s = 12, look, ink = INK, blush = "#FF8FA3" }: { x: 
   );
 }
 
-// Small things that keep moving from one place to another: rain, bubbles, streaks.
-export function Stream({ loop, count, show = count, w, h, from, to, opacity = 1, drift = 0, children }: {
+// Small things that keep moving from one place to another: rain, bubbles,
+// streaks. `clump` of them share a layer, scattered over `spread`.
+export function Stream({ loop, count, show = count, w, h, from, to, opacity = 1, drift = 0, clump = 1, spread = [0, 0], children }: {
   loop: Num; count: number; show?: number; w: number; h: number;
   from: (i: number) => readonly [number, number]; to: (i: number) => readonly [number, number];
-  opacity?: number; drift?: number; children: (i: number) => ReactNode;
+  opacity?: number; drift?: number; clump?: number; spread?: readonly [number, number]; children: (i: number) => ReactNode;
 }) {
+  const shown = Math.round(show);
+  const layers = Math.ceil(shown / clump);
+  const [sx, sy] = clump > 1 ? spread : [0, 0];
+  const [bw, bh] = [w + sx, h + sy];
   return (
     <>
-      {Array.from({ length: Math.round(show) }, (_, i) => {
+      {Array.from({ length: layers }, (_, i) => {
         // The golden ratio spreads the starts evenly for any count.
         const phase = (i * 0.618 + 0.13) % 1;
         const [x0, y0] = from(i);
         const [x1, y1] = to(i);
         const dx = travel(loop, phase, 0, x1 - x0);
+        const members = Math.min(clump, shown - i * clump);
         return (
-          <Layer key={i} x={x0 - w / 2} y={y0 - h / 2} w={w} h={h} dx={drift ? Animated.add(dx, sway(loop, drift, phase, 2)) : dx} dy={travel(loop, phase, 0, y1 - y0)} opacity={appear(loop, phase, opacity)}>
-            <Svg width="100%" height="100%" viewBox={`${-w / 2} ${-h / 2} ${w} ${h}`}>{children(i)}</Svg>
+          <Layer key={i} x={x0 - bw / 2} y={y0 - bh / 2} w={bw} h={bh} dx={drift ? Animated.add(dx, sway(loop, drift, phase, 2)) : dx} dy={travel(loop, phase, 0, y1 - y0)} opacity={appear(loop, phase, opacity)}>
+            <Svg width="100%" height="100%" viewBox={`${-bw / 2} ${-bh / 2} ${bw} ${bh}`}>
+              {Array.from({ length: members }, (_, m) => (
+                <G key={m} transform={`translate(${clump > 1 ? (m / (clump - 1) - 0.5) * sx : 0} ${clump > 1 ? (((m * 0.618 + i * 0.37) % 1) - 0.5) * sy : 0})`}>{children(i * clump + m)}</G>
+              ))}
+            </Svg>
           </Layer>
         );
       })}
@@ -174,17 +204,57 @@ export const Stars = memo(function Stars() {
   );
 });
 
+// Soft light has no detail, so it is painted at a quarter of its size.
 export function Glow({ id, x, y, r, color, ...motion }: { id: string; x: number; y: number; r: number; color: string } & Motion) {
+  const k = useScale();
+  const small = (r * k) / 2;
   return (
-    <Piece x={x - r} y={y - r} w={r * 2} h={r * 2} {...motion}>
-      <Defs>
-        <RadialGradient id={id} cx="50%" cy="50%" r="50%">
-          <Stop offset="0" stopColor={color} stopOpacity={0.95} />
-          <Stop offset="0.35" stopColor={color} stopOpacity={0.45} />
-          <Stop offset="1" stopColor={color} stopOpacity={0} />
-        </RadialGradient>
-      </Defs>
-      <Circle cx={x} cy={y} r={r} fill={`url(#${id})`} />
-    </Piece>
+    <Layer x={x - r} y={y - r} w={r * 2} h={r * 2} {...motion}>
+      <View style={{ position: "absolute", left: small * 1.5, top: small * 1.5, width: small, height: small, transform: [{ scale: 4 }] }}>
+        <Svg width="100%" height="100%" viewBox="0 0 100 100">
+          <Defs>
+            <RadialGradient id={id} cx="50%" cy="50%" r="50%">
+              <Stop offset="0" stopColor={color} stopOpacity={0.95} />
+              <Stop offset="0.35" stopColor={color} stopOpacity={0.45} />
+              <Stop offset="1" stopColor={color} stopOpacity={0} />
+            </RadialGradient>
+          </Defs>
+          <Circle cx={50} cy={50} r={50} fill={`url(#${id})`} />
+        </Svg>
+      </View>
+    </Layer>
+  );
+}
+
+// Drops or sparks that fly out once when this appears. They share two layers.
+export function Splash({ x, y, colors, reach = 60, size = 9 }: { x: number; y: number; colors: readonly string[]; reach?: number; size?: number }) {
+  const k = useScale();
+  const fly = useValue(0);
+  useEffect(() => {
+    const run = Animated.timing(fly, { toValue: 1, duration: 800, useNativeDriver: NATIVE });
+    run.start();
+    return () => run.stop();
+  }, [fly]);
+  const box = reach + size;
+  return (
+    <>
+      {[0, 1].map((sheet) => (
+        <Layer
+          key={sheet} x={x - box} y={y - box} w={box * 2} h={box}
+          style={{ transformOrigin: "50% 100%" }}
+          scale={mapTo(fly, [0, 0.55, 1], [0.08, 0.8, sheet ? 1.05 : 0.92])} dy={mapTo(fly, [0, 0.5, 1], [0, 0, sheet ? 46 : 30])} opacity={mapTo(fly, [0, 0.06, 0.6, 1], [0, 1, 1, 0])}
+        >
+          <View style={{ position: "absolute", left: (box * k) / 2, top: (box * k) / 4, width: box * k, height: (box * k) / 2, transform: [{ scale: 2 }] }}>
+            <Svg width="100%" height="100%" viewBox={`${-box} ${-box} ${box * 2} ${box}`}>
+              {Array.from({ length: 7 }, (_, i) => {
+                const angle = Math.PI * (0.08 + (0.84 * (i * 2 + sheet)) / 13);
+                const far = reach * (0.55 + ((i * 7 + sheet * 3) % 5) / 10);
+                return <Circle key={i} cx={Math.cos(angle) * far} cy={-Math.sin(angle) * far} r={size * (0.42 + ((i * 3 + sheet) % 4) / 10)} fill={colors[(i + sheet) % colors.length] ?? "#fff"} />;
+              })}
+            </Svg>
+          </View>
+        </Layer>
+      ))}
+    </>
   );
 }

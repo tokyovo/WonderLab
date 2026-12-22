@@ -1,9 +1,9 @@
 import { Animated } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
-import { blend, Burst, INK, Layer, scatter, W } from "../kit.tsx";
+import { blend, INK, Layer, scatter, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring } from "../motion.ts";
 import { Cat, CatHead, Clock, House } from "./cast.tsx";
-import { Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Stars, Stream, travel, Tuft } from "./paint.tsx";
+import { Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Splash, Stars, Stream, travel, Tuft } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 // Sliders: speed, wing tilt, wing size.
@@ -34,7 +34,7 @@ export function Wing(props: SceneProps) {
           <Cloud x={W + 54} y={y} s={s} />
         </Piece>
       ))}
-      <Stream loop={air} count={8} w={60} h={6} from={(i) => [420, 74 + i * 22]} to={(i) => [-60, 74 + i * 22]} opacity={lerp(0.15, 0.95, speed)}>
+      <Stream loop={air} count={8} clump={2} spread={[60, 70]} w={60} h={6} from={(i) => [450, 100 + i * 34]} to={(i) => [-90, 100 + i * 34]} opacity={lerp(0.15, 0.95, speed)}>
         {() => <Path d={`M${-lerp(6, 28, speed)} 0 H${lerp(6, 28, speed)}`} stroke="#fff" strokeWidth={3.5} strokeLinecap="round" />}
       </Stream>
       <Layer x={0} y={0} w={W} h={SCENE_H} dy={Animated.add(height, sway(bob, 4))}>
@@ -93,7 +93,7 @@ export function Sky(props: SceneProps) {
     <>
       <Backdrop id="sky-noon" stops={["#2F86D6", "#8CCBF2", "#E4F5FC"]} />
       <Backdrop id="sky-dusk" stops={["#4A3A78", "#E0704F", "#FFC36B"]} opacity={dusk} />
-      <Piece>{scatter(46, W, 230, 5).map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={2 + r * 1.5} fill="#fff" opacity={0.28} />)}</Piece>
+      <Piece h={214}>{scatter(46, W, 210, 5).map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={2 + r * 1.5} fill="#fff" opacity={0.28} />)}</Piece>
       <Layer x={ex} y={ey} w={0.01} h={0.01} rotate={turn}>
         <Piece x={-60} y={-250} w={120} h={250}>
           <Circle cy={-202} r={42} fill="#FFF3B0" opacity={0.35} />
@@ -109,11 +109,11 @@ export function Sky(props: SceneProps) {
             );
           })}
         </Piece>
-        <Stream loop={loop} count={5} w={18} h={18} from={() => [0, -176]} to={() => [0, lerp(-10, -90, lost)]}>
+        <Stream loop={loop} count={3} w={18} h={18} from={() => [0, -176]} to={() => [0, lerp(-10, -90, lost)]}>
           {() => <><Circle r={8} fill="#fff" /><Circle r={5.5} fill={color} /></>}
         </Stream>
         {lost > 0.2 ? (
-          <Stream loop={loop} count={mood === "high" ? 14 : 6} w={26} h={26} from={(i) => [0, -160 + ((i * 47) % 100)]} to={(i) => [(i % 2 ? 1 : -1) * (74 + ((i * 31) % 40)), -190 + ((i * 53) % 150)]}>
+          <Stream loop={loop} count={mood === "high" ? 9 : 4} w={26} h={26} from={(i) => [0, -160 + ((i * 47) % 100)]} to={(i) => [(i % 2 ? 1 : -1) * (74 + ((i * 31) % 40)), -190 + ((i * 53) % 150)]}>
             {(i) => <><Path d={`M${i % 2 ? -12 : 12} 0 H0`} stroke={color} strokeWidth={4} strokeLinecap="round" /><Circle r={7.5} fill="#fff" /><Circle r={5} fill={color} /></>}
           </Stream>
         ) : null}
@@ -167,7 +167,7 @@ export function Meteor(props: SceneProps) {
             <Path d="M-18 0 Q-10 -20 16 -19 Q70 -12 128 0 Q70 12 16 19 Q-10 20 -18 0 Z" fill="#FFFBE0" />
           </Piece>
         </Layer>
-        <Stream loop={flicker} count={9} show={mood === "low" ? 3 : 9} w={12} h={12} from={(i) => [10, (i % 5) * 9 - 18]} to={(i) => [lerp(70, 230, speed), ((i * 37) % 80) - 40]}>
+        <Stream loop={flicker} count={6} show={mood === "low" ? 3 : 6} w={12} h={12} from={(i) => [10, (i % 5) * 9 - 18]} to={(i) => [lerp(70, 230, speed), ((i * 37) % 80) - 40]}>
           {(i) => <Circle r={2 + (i % 3)} fill={i % 2 ? "#FFE8A3" : "#FF9F45"} />}
         </Stream>
       </Layer>
@@ -183,7 +183,7 @@ export function Meteor(props: SceneProps) {
         <Path d="M252 270 L280 230 L312 270 Z" fill="#E4572E" /><Path d="M280 230 L273 270 L291 270 Z" fill="#FFD98A" />
         <Cat x={222} y={272} s={0.7} look={feel(mood, "asleep", "happy", "shock")} />
       </Piece>
-      <Burst x={x} y={y} on={mood === "high" && !still} colors={["#FFF6C9", "#FFB52E", "#FF6B35"]} reach={130} size={11} count={14} />
+      {mood === "high" && !still ? <Splash x={x} y={y} colors={["#FFF6C9", "#FFB52E", "#FF6B35"]} reach={130} size={11} /> : null}
     </>
   );
 }
