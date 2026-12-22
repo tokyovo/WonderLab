@@ -15,20 +15,21 @@ type Unit = readonly [from: number, divide: number, en: string, vi: string];
 const YEAR = 31_557_600;
 const YEARS: readonly Unit[] = [
   [1e9, 1e9, "billion years", "tỉ năm"], [1e6, 1e6, "million years", "triệu năm"], [1, 1, "years", "năm"],
-  [30 / 365.25, 1 / 12, "months", "tháng"], [0, 1 / 365.25, "days", "ngày"],
+  [30 / 365.25, 1 / 12, "months", "tháng"],
 ];
+const SHORT: readonly Unit[] = [
+  [86_400, 86_400, "days", "ngày"], [3600, 3600, "hours", "giờ"], [60, 60, "minutes", "phút"], [1, 1, "seconds", "giây"],
+  [1e-3, 1e-3, "ms", "ms"], [1e-6, 1e-6, "µs", "µs"], [0, 1e-9, "ns", "ns"],
+];
+const convert = (units: readonly Unit[], by: number) => units.map(([from, divide, en, vi]): Unit => [from * by, divide * by, en, vi]);
 const UNITS: Record<ScaleConfig["measure"], readonly Unit[]> = {
   metres: [
     [9.46e24, 9.46e24, "billion light-years", "tỉ năm ánh sáng"], [9.46e21, 9.46e21, "million light-years", "triệu năm ánh sáng"],
     [9e15, 9.46e15, "light-years", "năm ánh sáng"], [1e12, 1e12, "billion km", "tỉ km"], [1e9, 1e9, "million km", "triệu km"],
-    [1e3, 1e3, "km", "km"], [1, 1, "m", "m"], [1e-2, 1e-2, "cm", "cm"], [1e-3, 1e-3, "mm", "mm"], [1e-6, 1e-6, "µm", "µm"], [1e-10, 1e-9, "nm", "nm"], [0, 1e-12, "pm", "pm"],
+    [1e3, 1e3, "km", "km"], [1, 1, "m", "m"], [1e-2, 1e-2, "cm", "cm"], [1e-3, 1e-3, "mm", "mm"], [1e-6, 1e-6, "µm", "µm"], [1e-10, 1e-9, "nm", "nm"], [1e-12, 1e-12, "pm", "pm"], [0, 1e-15, "fm", "fm"],
   ],
-  years: YEARS,
-  seconds: [
-    ...YEARS.slice(0, 3).map(([from, divide, en, vi]): Unit => [from * YEAR, divide * YEAR, en, vi]),
-    [86_400, 86_400, "days", "ngày"], [3600, 3600, "hours", "giờ"], [60, 60, "minutes", "phút"], [1, 1, "s", "giây"],
-    [1e-3, 1e-3, "ms", "ms"], [1e-6, 1e-6, "µs", "µs"], [0, 1e-9, "ns", "ns"],
-  ],
+  years: [...YEARS, ...convert(SHORT, 1 / YEAR)],
+  seconds: [...convert(YEARS, YEAR), ...SHORT],
 };
 
 // 10 to `power`, in units a child can picture, to about two figures.
@@ -55,7 +56,7 @@ export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"sca
   const grip = useRef({ x: 0, from: 0, lastX: 0, lastTime: 0, speed: 0 });
   const held = useRef(false);
   const object = config.objects[reading.nearest];
-  const size = describePower(config.measure, input.power, locale);
+  const size = describePower(config.measure, reading.close && object ? object.power : input.power, locale);
   const status = reading.close && object ? `${object.icon} ${object.name[locale]}. ${object.note[locale]}` : say(locale, `${size}. Nothing here. Keep zooming!`, `${size}. Chưa có gì. Cứ zoom tiếp nhé!`);
 
   useEffect(() => {

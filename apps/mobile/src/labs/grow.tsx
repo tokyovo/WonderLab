@@ -61,8 +61,10 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   const status =
     input.round === 0
       ? say(locale, "Pick a place, then let time pass.", "Chọn một nơi rồi cho thời gian trôi.")
-      : gone.length
-        ? `${roundLabel}. ${gone.map((k) => `${k.icon} ${k.name[locale]}`).join(", ")}: ${say(locale, "all gone!", "không còn ai!")}`
+      : gone.length === config.kinds.length
+        ? `${roundLabel}. ${say(locale, "Oh no, nobody is left!", "Ôi, không còn ai cả!")}`
+        : gone.length
+        ? `${roundLabel}. ${gone.map((k) => `${k.icon} ${k.name[locale]}`).join(", ")}: ${say(locale, "all gone!", "đã biến mất hết!")}`
         : `${roundLabel}. ${config.kinds[leader]?.icon} ${config.kinds[leader]?.name[locale]}: ${percent(leader)}%`;
   const go = (round: number) => {
     const next = clamp(round, 0, config.rounds);
