@@ -87,12 +87,12 @@ export const howFloatingMarketsWork = defineTopic({
       kids: {
         title: "Phiên chợ trên sông",
         dek: "Những chiếc ghe đầy trái cây gặp nhau khi mặt trời còn chưa mọc.",
-        body: "Suỵt, trời còn tối. Vậy mà dòng sông đã thức dậy rồi! Ở Cần Thơ, những chiếc ghe chở đầy dứa, bí đỏ và bắp cải tụ về chợ nổi Cái Răng.\n\nLàm sao biết ghe nào bán gì? Con hãy nhìn lên cao! Một quả bí treo trên cây sào dài. Ghe ấy bán bí đấy. Cây sào đó gọi là cây bẹo.\n\nGhe chở nặng mà vẫn nổi. Đó là nhờ lòng ghe rỗng, chứa đầy không khí rất nhẹ, và nước đẩy ghe lên. Nhưng nếu chất nhiều hàng quá, nước sông sẽ tràn vào ghe mất!",
+        body: "Suỵt, trời còn tối. Vậy mà dòng sông đã thức dậy rồi! Ở Cần Thơ, những chiếc ghe chở đầy dứa, bí đỏ và bắp cải tụ về chợ nổi Cái Răng.\n\nLàm sao biết ghe nào bán gì? Bạn hãy nhìn lên cao! Một quả bí treo trên cây sào dài. Ghe ấy bán bí đấy. Cây sào đó gọi là cây bẹo.\n\nGhe chở nặng mà vẫn nổi. Đó là nhờ lòng ghe rỗng, chứa đầy không khí rất nhẹ, và nước đẩy ghe lên. Nhưng nếu chất nhiều hàng quá, nước sông sẽ tràn vào ghe mất!",
         keyTakeaways: ["Người ta mua bán ngay trên ghe.", "Cây bẹo cho biết ghe bán gì.", "Ghe rỗng lòng chở được rất nhiều."],
         didYouKnow: "Có gia đình sống luôn trên ghe, có cả chậu hoa, thú nuôi và xe máy nữa!",
         quiz: { question: "Trên cây bẹo treo một cái bắp cải. Ghe đó bán gì?", choices: ["Xe máy", "Bắp cải", "Ô che mưa"], correctIndex: 1, explanation: "Cây bẹo treo món hàng mà ghe đang bán." },
         previewQuestion: "Vì sao ghe chở đầy dứa mà vẫn nổi?",
-        tryAtHome: { title: "Thuyền giấy bạc", materials: ["Hai miếng giấy bạc bằng nhau", "Một chậu nước", "Đồng xu hoặc cúc áo"], steps: ["Rủ người lớn ngồi cạnh chậu nước cùng con.", "Vo chặt một miếng thành viên tròn. Nặn miếng kia thành chiếc thuyền.", "Thả thuyền rồi đặt từng đồng xu lên. Thuyền chở được mấy đồng?"] },
+        tryAtHome: { title: "Thuyền giấy bạc", materials: ["Hai miếng giấy bạc bằng nhau", "Một chậu nước", "Đồng xu hoặc cúc áo"], steps: ["Rủ người lớn ngồi cạnh chậu nước cùng bạn.", "Vo chặt một miếng thành viên tròn. Nặn miếng kia thành chiếc thuyền.", "Thả thuyền rồi đặt từng đồng xu lên. Thuyền chở được mấy đồng?"] },
       },
       explorer: {
         title: "Khi dòng sông thành cái chợ",
@@ -109,7 +109,7 @@ export const howFloatingMarketsWork = defineTopic({
         dek: "Vì sao việc mua bán xuống sông, và vì sao nay lại lên bờ.",
         body: "Khi Đồng bằng sông Cửu Long chưa có mạng lưới đường bộ dày đặc, ghe xuồng là phương tiện chở hàng chính. Việc mua bán tụ lại ở những ngã sông. Chợ nổi Cái Răng nằm trên sông Cần Thơ, cách trung tâm thành phố khoảng 7 km, hình thành từ đầu thế kỷ 20 và trở thành chợ nổi lớn nhất vùng.\n\nTrước hết, đây là chợ đầu mối. Ghe lớn chở dứa, khoai, hành tỏi hay bí đỏ, nhiều khi đi mấy ngày đường mới tới, rồi neo lại cho đến khi bán hết. Ghe nhỏ mua sỉ để cung cấp cho các chợ trên bờ. Chợ họp từ hai, ba giờ sáng, đông nhất lúc tờ mờ sáng rồi vãn dần. Cây bẹo treo hàng mẫu làm nhiệm vụ của tấm biển hiệu mà từ xa ai cũng đọc được. Với nhiều người thương hồ, chiếc ghe cũng là nhà.\n\nVật lý ở đây cũng thiết thực như tập quán. Thân ghe gỗ rộng đẩy ra nhiều nước so với trọng lượng của chính nó, nên chở được hàng tấn ngay cả trong kênh nông.\n\nChợ đang thưa dần. Một người bán kể với VnExpress rằng trước đây mỗi sáng có 500 đến 600 ghe. Năm 2025, Al Jazeera ghi nhận khoảng 200 chiếc, còn có nơi đưa ra con số mỗi ngày thấp hơn nhiều. Xe tải đi nhanh hơn, bờ kè chống ngập khiến việc đưa hàng lên bờ khó hơn, và nhiều người trẻ chọn nghề khác. Cái Răng trở thành di sản phi vật thể quốc gia năm 2016, nhưng muốn sống được, chợ cần người mua kẻ bán chứ không chỉ cần danh hiệu.",
         keyTakeaways: ["Chợ nổi là lời giải hợp lý cho một vùng đất đầy sông rạch.", "Cái Răng là chợ bán sỉ, có cách treo biển và giờ họp riêng.", "Đường bộ, bờ kè và việc làm mới đang kéo người bán lên bờ."],
-        didYouKnow: "Một cặp vợ chồng kể với phóng viên rằng suốt 25 năm, tuần nào họ cũng chạy ghe lên Long An lấy khoai. Mỗi chuyến đi về mất mấy ngày.",
+        didYouKnow: "Một cặp vợ chồng kể với phóng viên rằng suốt 25 năm, tuần nào họ cũng chạy ghe lên Long An (nay thuộc tỉnh Tây Ninh) lấy khoai. Mỗi chuyến đi về mất mấy ngày.",
         quiz: { question: "Lý do chính khiến chợ nổi thu hẹp là gì?", choices: ["Người ta không còn ăn trái cây", "Đường sá tốt hơn nên xe tải nhanh và rẻ hơn", "Con sông đã cạn"], correctIndex: 1, explanation: "Khi có thêm đường và cầu, chở hàng bằng đường bộ nhanh hơn." },
         previewQuestion: "Chợ nổi có tồn tại được không khi lý do phải họp trên sông đã mất?",
       },

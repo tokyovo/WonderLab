@@ -40,7 +40,7 @@ export const howFireworksGetColors = defineTopic({
     {
       id: "metal-salt",
       term: { en: "metal salt", vi: "muối kim loại" },
-      explanation: { en: "A compound of a metal with something else. Table salt, with sodium in it, is one example.", vi: "Hợp chất của kim loại với chất khác. Muối ăn, có chứa natri, là một ví dụ." },
+      explanation: { en: "A compound of a metal with something else. Table salt, with sodium in it, is one example.", vi: "Hợp chất của kim loại với chất khác. Muối ăn, có chứa sodium, là một ví dụ." },
     },
     {
       id: "electron",
@@ -70,7 +70,7 @@ export const howFireworksGetColors = defineTopic({
     },
     vi: {
       myth: "Màu pháo hoa là do sơn hoặc phẩm màu.",
-      reality: "Phẩm màu sẽ cháy mất. Màu pháo hoa là ánh sáng do hợp chất kim loại nóng phát ra: stronti cho màu đỏ, bari cho xanh lục, natri cho vàng, đồng cho xanh lam.",
+      reality: "Phẩm màu sẽ cháy mất. Màu pháo hoa là ánh sáng do hợp chất kim loại nóng phát ra: strontium cho màu đỏ, barium cho xanh lục, sodium cho vàng, đồng cho xanh lam.",
     },
   },
   prediction: {
@@ -203,18 +203,18 @@ export const howFireworksGetColors = defineTopic({
       kids: {
         title: "Pháo hoa lấy màu từ đâu?",
         dek: "Kim loại nóng thì phát sáng, và mỗi loại có một màu riêng.",
-        body: "Vút! Đỏ, xanh, vàng tỏa sáng khắp bầu trời. Có phải là sơn không nhỉ? Không đâu, là kim loại đấy!\n\nBên trong quả pháo hoa có những viên nhỏ gọi là viên sao. Mỗi viên chứa một thứ kim loại. Khi nóng lên thật nóng, mỗi kim loại phát sáng một màu riêng. Stronti sáng màu đỏ. Bari sáng xanh lục. Natri sáng màu vàng. Đồng thì sáng xanh lam.\n\nMuốn có màu tím? Trộn kim loại cho màu đỏ với kim loại cho màu xanh lam.\n\nPháo hoa rất nóng, có thể làm người ta bị thương. Vì vậy chỉ đội chuyên nghiệp mới bắn, còn mình đứng xa để ngắm.",
+        body: "Vút! Đỏ, xanh, vàng tỏa sáng khắp bầu trời. Có phải là sơn không nhỉ? Không đâu, là kim loại đấy!\n\nBên trong quả pháo hoa có những viên nhỏ gọi là viên sao. Mỗi viên chứa một thứ kim loại. Khi nóng lên thật nóng, mỗi kim loại phát sáng một màu riêng. Strontium (stronti) sáng màu đỏ. Barium (bari) sáng xanh lục. Sodium (natri) sáng màu vàng. Đồng thì sáng xanh lam.\n\nMuốn có màu tím? Trộn kim loại cho màu đỏ với kim loại cho màu xanh lam.\n\nPháo hoa rất nóng, có thể làm người ta bị thương. Vì vậy chỉ đội chuyên nghiệp mới bắn, còn mình đứng xa để ngắm.",
         keyTakeaways: [
           "Kim loại rất nóng tạo ra màu pháo hoa.",
           "Mỗi kim loại có một màu riêng.",
           "Bắn pháo hoa là việc của đội chuyên nghiệp. Mình đứng xa ngắm thôi.",
         ],
-        didYouKnow: "Muối ăn có chứa natri, đúng thứ kim loại làm pháo hoa có màu vàng.",
+        didYouKnow: "Muối ăn có chứa sodium (natri), đúng thứ kim loại làm pháo hoa có màu vàng.",
         quiz: {
           question: "Thứ gì làm pháo hoa có màu xanh lục?",
-          choices: ["Một kim loại tên là bari", "Sơn xanh", "Lá cây"],
+          choices: ["Một kim loại tên là barium", "Sơn xanh", "Lá cây"],
           correctIndex: 0,
-          explanation: "Bari phát sáng xanh lục khi rất nóng.",
+          explanation: "Barium phát sáng xanh lục khi rất nóng.",
         },
         previewQuestion: "Trong quả pháo hoa có gì mà nó sáng màu đỏ?",
         tryAtHome: {
@@ -231,7 +231,7 @@ export const howFireworksGetColors = defineTopic({
       explorer: {
         title: "Mỗi kim loại ký tên bằng ánh sáng",
         dek: "Electron nhảy lên, rơi xuống và để lại một màu sắc.",
-        body: "Một quả pháo hoa chứa hàng chục viên nhỏ gọi là viên sao. Mỗi viên có chất cháy, chất cung cấp oxy và một hợp chất kim loại để tạo màu. Khi quả pháo bung ra, các viên sao bắt lửa và bay tỏa ra bốn phía. Mỗi chấm sáng em thấy là một viên sao đang cháy.\n\nMàu sắc từ đâu ra? Nhiệt tiếp thêm năng lượng cho electron trong kim loại, và chúng nhảy lên mức cao hơn. Chúng không ở đó lâu được. Khi rơi về chỗ cũ, chúng nhả năng lượng ra thành ánh sáng. Bước rơi dài hay ngắn quyết định màu, mà mỗi kim loại có những bước rơi riêng. Vì thế stronti cho màu đỏ, bari cho xanh lục, natri cho vàng, còn đồng cho xanh lam.\n\nTia vàng óng thì khác. Đó là những mẩu sắt hoặc than sáng lên chỉ vì chúng nóng, giống như than hồng.\n\nXanh lam là màu khó nhất. Hợp chất của đồng tạo ra màu này bị phá vỡ khi lửa quá nóng, nên người làm pháo hoa phải giữ nhiệt độ thật vừa.",
+        body: "Một quả pháo hoa chứa hàng chục viên nhỏ gọi là viên sao. Mỗi viên có chất cháy, chất cung cấp oxygen và một hợp chất kim loại để tạo màu. Khi quả pháo bung ra, các viên sao bắt lửa và bay tỏa ra bốn phía. Mỗi chấm sáng bạn thấy là một viên sao đang cháy.\n\nMàu sắc từ đâu ra? Nhiệt tiếp thêm năng lượng cho electron trong kim loại, và chúng nhảy lên mức cao hơn. Chúng không ở đó lâu được. Khi rơi về chỗ cũ, chúng nhả năng lượng ra thành ánh sáng. Bước rơi dài hay ngắn quyết định màu, mà mỗi kim loại có những bước rơi riêng. Vì thế strontium cho màu đỏ, barium cho xanh lục, sodium cho vàng, còn đồng cho xanh lam.\n\nTia vàng óng thì khác. Đó là những mẩu sắt hoặc than sáng lên chỉ vì chúng nóng, giống như than hồng.\n\nXanh lam là màu khó nhất. Hợp chất của đồng tạo ra màu này bị phá vỡ khi lửa quá nóng, nên người làm pháo hoa phải giữ nhiệt độ thật vừa.",
         keyTakeaways: [
           "Mỗi chấm sáng của pháo hoa là một viên sao đang cháy.",
           "Electron rơi về mức thấp hơn thì phát ra ánh sáng.",
@@ -239,8 +239,8 @@ export const howFireworksGetColors = defineTopic({
         ],
         didYouKnow: "Pháo hoa ra đời ở Trung Quốc hơn một nghìn năm trước, khi ấy chưa có màu đỏ, xanh lục hay xanh lam. Màu rực rỡ chỉ xuất hiện vào những năm 1830, khi người thợ Ý đổi công thức.",
         quiz: {
-          question: "Vì sao stronti luôn sáng đỏ còn bari luôn sáng xanh lục?",
-          choices: ["Vì stronti nóng hơn", "Vì electron của chúng có những bước rơi khác nhau", "Vì chúng được sơn như thế"],
+          question: "Vì sao strontium luôn sáng đỏ còn barium luôn sáng xanh lục?",
+          choices: ["Vì strontium nóng hơn", "Vì electron của chúng có những bước rơi khác nhau", "Vì chúng được sơn như thế"],
           correctIndex: 1,
           explanation: "Bước rơi năng lượng quyết định màu ánh sáng, và mỗi kim loại một khác.",
         },
@@ -252,14 +252,14 @@ export const howFireworksGetColors = defineTopic({
             "Không bao giờ dùng Mặt Trời để thử. Bật một ngọn đèn trong phòng tối.",
             "Nghiêng mặt bóng của đĩa đến khi thấy các dải màu từ ngọn đèn.",
             "Thử loại đèn khác, rồi thử màn hình trắng của điện thoại. Có màu nào bị thiếu hoặc sáng hơn không?",
-            "Vẽ lại những gì em thấy. Các nhà khoa học cũng tách ánh sáng gần giống như vậy để biết nguyên tố nào đã phát ra nó.",
+            "Vẽ lại những gì bạn thấy. Các nhà khoa học cũng tách ánh sáng gần giống như vậy để biết nguyên tố nào đã phát ra nó.",
           ],
         },
       },
       adult: {
         title: "Hóa học của bầu trời rực rỡ",
         dek: "Màu pháo hoa là ánh sáng do nguyên tử và phân tử nhả năng lượng, và màu đẹp nhất đòi hỏi kiểm soát nhiệt thật khéo.",
-        body: "Quả pháo hoa bắn lên trời nhờ thuốc nổ đen, hỗn hợp có thành phần cơ bản được các nhà giả kim Trung Hoa tìm ra hơn một nghìn năm trước. Ngòi hẹn giờ sau đó kích hoạt vụ bung, đốt cháy các viên sao và ném chúng ra xung quanh. Cách xếp viên sao quyết định hình bông hoa bạn nhìn thấy.\n\nMàu sắc sinh ra theo hai cách. Cách thứ nhất là nóng sáng: các hạt rắn phát sáng vì chúng rất nóng. Nhờ đó có tia vàng óng từ sắt và than, có ánh trắng chói từ những kim loại như magie. Cách thứ hai là phát quang. Nhiệt đưa electron trong nguyên tử hay phân tử lên mức năng lượng cao, rồi chúng trở về và phát ra ánh sáng có bước sóng nhất định. Hợp chất stronti sáng đỏ, bari xanh lục, natri vàng, đồng xanh lam. Stronti kết hợp với đồng cho màu tím.\n\nNhiệt độ phải được giữ vừa phải. Hợp chất của đồng phát ánh xanh lam không bền khi quá nóng. Nóng quá thì mất màu xanh, nguội quá thì ánh sáng mờ. Vì thế người trong nghề hay nhìn màu xanh lam để chấm điểm một màn pháo hoa.\n\nVẻ đẹp ấy có cái giá của nó. Khói pháo hoa có thể chứa những hợp chất kim loại có hại, và các nhà hóa học đang tìm công thức sạch hơn. Nguy cơ bỏng và nổ cũng rất thật. Ở Việt Nam, người dân bị cấm sử dụng pháo nổ và pháo hoa nổ. Người lớn chỉ được dùng loại pháo hoa không gây tiếng nổ đã được cho phép, trong một số dịp nhất định, và phải mua ở nơi được cấp phép. Màn pháo hoa lớn hãy để đội chuyên nghiệp lo, còn mình thưởng thức.",
+        body: "Quả pháo hoa bắn lên trời nhờ thuốc nổ đen, hỗn hợp có thành phần cơ bản được các nhà giả kim Trung Hoa tìm ra hơn một nghìn năm trước. Ngòi hẹn giờ sau đó kích hoạt vụ bung, đốt cháy các viên sao và ném chúng ra xung quanh. Cách xếp viên sao quyết định hình bông hoa bạn nhìn thấy.\n\nMàu sắc sinh ra theo hai cách. Cách thứ nhất là nóng sáng: các hạt rắn phát sáng vì chúng rất nóng. Nhờ đó có tia vàng óng từ sắt và than, có ánh trắng chói từ những kim loại như magnesium. Cách thứ hai là phát quang. Nhiệt đưa electron trong nguyên tử hay phân tử lên mức năng lượng cao, rồi chúng trở về và phát ra ánh sáng có bước sóng nhất định. Hợp chất strontium sáng đỏ, barium xanh lục, sodium vàng, đồng xanh lam. Strontium kết hợp với đồng cho màu tím.\n\nNhiệt độ phải được giữ vừa phải. Hợp chất của đồng phát ánh xanh lam không bền khi quá nóng. Nóng quá thì mất màu xanh, nguội quá thì ánh sáng mờ. Vì thế người trong nghề hay nhìn màu xanh lam để chấm điểm một màn pháo hoa.\n\nVẻ đẹp ấy có cái giá của nó. Khói pháo hoa có thể chứa những hợp chất kim loại có hại, và các nhà hóa học đang tìm công thức sạch hơn. Nguy cơ bỏng và nổ cũng rất thật. Ở Việt Nam, người dân bị cấm sử dụng pháo nổ và pháo hoa nổ. Người lớn chỉ được dùng loại pháo hoa không gây tiếng nổ đã được cho phép, trong một số dịp nhất định, và phải mua ở nơi được cấp phép. Màn pháo hoa lớn hãy để đội chuyên nghiệp lo, còn mình thưởng thức.",
         keyTakeaways: [
           "Tia vàng và trắng sáng vì nóng, các màu khác do electron đổi mức năng lượng.",
           "Muốn có màu xanh lam đẹp, ngọn lửa không được quá nóng hay quá nguội.",
@@ -276,23 +276,23 @@ export const howFireworksGetColors = defineTopic({
       },
       deep_dive: {
         title: "Quang phổ ngọn lửa trong tích tắc: vật lý của màu pháo hoa",
-        dek: "Phân tử phát sáng, nguồn clo và khoảng nhiệt độ hẹp quyết định viên sao có màu đỏ, xanh lục, xanh lam hay chỉ trắng nhợt.",
-        body: "Một viên sao pháo hoa phải vừa là nhiên liệu, vừa là nguồn oxy, vừa là ngọn đèn. Chất oxy hóa, thường là nitrat, clorat hoặc peclorat, nuôi phản ứng cháy của nhiên liệu. Nhiệt làm một lượng nhỏ hợp chất kim loại bay hơi vào ngọn lửa, và chính hơi ấy phát ra màu. Khoảng những năm 1830, thợ pháo hoa Ý bắt đầu dùng kali clorat. Chất này cháy nóng hơn nitrat, khoảng 2.000 °C so với 1.700 °C, và mở đường cho các màu kim loại rực rỡ.\n\nThứ phát sáng thường là phân tử chứ không phải nguyên tử đơn lẻ. Natri là trường hợp đơn giản: nguyên tử của nó cho một vạch vàng rất mạnh ở 589 nanomét. Vạch này mạnh đến mức chỉ lẫn một chút natri cũng có thể làm hỏng màu khác. Màu xanh lục chủ yếu đến từ bari monoclorua, BaCl, trong khoảng 511 đến 533 nanomét. Phân tử này không đủ bền để nhồi sẵn vào viên sao, nên nó phải hình thành ngay trong ngọn lửa từ muối bari và một nguồn clo. Màu đỏ đến từ hợp chất stronti ở khoảng 600 đến 646 nanomét. Màu xanh lam đến từ đồng kết hợp với clo, trải rộng trong khoảng 460 đến 530 nanomét.\n\nNhiệt độ đặt ra một bài toán khó. Càng nóng thì càng sáng, nhưng đồng clorua bị phá vỡ ở nhiệt độ cao và màu xanh lam biến mất. Các hạt rắn nóng lại gây thêm rắc rối: chúng phát sáng ở dải bước sóng rộng, làm màu nhạt dần về phía trắng. Vì vậy, muốn có màu xanh lam đẹp cần một ngọn lửa tương đối nguội mà vẫn đủ sáng để nổi bật trên nền trời tối.\n\nMàu pha trộn thì dựa vào mắt người. Ở đây không có chất nào tự phát ra màu tím. Màu tím là ánh đỏ của stronti cộng với ánh xanh lam của đồng, và sự cân bằng ấy rất dễ lệch.\n\nHóa học sạch hơn đang là mục tiêu. Hỗn hợp nhiều clo có thể để lại sản phẩm có hại, còn hợp chất bari thì độc. Các nhà nghiên cứu đã công bố ngọn lửa đỏ không cần clo và dùng bo cacbua thay bari để tạo màu xanh lục. Màu xanh lá đậm như rừng già và màu xanh đại dương đến nay vẫn rất khó đạt được.",
+        dek: "Phân tử phát sáng, nguồn chlorine và khoảng nhiệt độ hẹp quyết định viên sao có màu đỏ, xanh lục, xanh lam hay chỉ trắng nhợt.",
+        body: "Một viên sao pháo hoa phải vừa là nhiên liệu, vừa là nguồn oxygen, vừa là ngọn đèn. Chất oxy hóa, thường là nitrate, chlorate hoặc perchlorate, nuôi phản ứng cháy của nhiên liệu. Nhiệt làm một lượng nhỏ hợp chất kim loại bay hơi vào ngọn lửa, và chính hơi ấy phát ra màu. Khoảng những năm 1830, thợ pháo hoa Ý bắt đầu dùng potassium chlorate. Chất này cháy nóng hơn nitrate, khoảng 2.000 °C so với 1.700 °C, và mở đường cho các màu kim loại rực rỡ.\n\nThứ phát sáng thường là phân tử chứ không phải nguyên tử đơn lẻ. Sodium là trường hợp đơn giản: nguyên tử của nó cho một vạch vàng rất mạnh ở 589 nanomét. Vạch này mạnh đến mức chỉ lẫn một chút sodium cũng có thể làm hỏng màu khác. Màu xanh lục chủ yếu đến từ barium monochloride, BaCl, trong khoảng 511 đến 533 nanomét. Phân tử này không đủ bền để nhồi sẵn vào viên sao, nên nó phải hình thành ngay trong ngọn lửa từ muối barium và một nguồn chlorine. Màu đỏ đến từ hợp chất strontium ở khoảng 600 đến 646 nanomét. Màu xanh lam đến từ đồng kết hợp với chlorine, trải rộng trong khoảng 460 đến 530 nanomét.\n\nNhiệt độ đặt ra một bài toán khó. Càng nóng thì càng sáng, nhưng copper chloride, hợp chất của đồng với chlorine, bị phá vỡ ở nhiệt độ cao và màu xanh lam biến mất. Các hạt rắn nóng lại gây thêm rắc rối: chúng phát sáng ở dải bước sóng rộng, làm màu nhạt dần về phía trắng. Vì vậy, muốn có màu xanh lam đẹp cần một ngọn lửa tương đối nguội mà vẫn đủ sáng để nổi bật trên nền trời tối.\n\nMàu pha trộn thì dựa vào mắt người. Ở đây không có chất nào tự phát ra màu tím. Màu tím là ánh đỏ của strontium cộng với ánh xanh lam của đồng, và sự cân bằng ấy rất dễ lệch.\n\nHóa học sạch hơn đang là mục tiêu. Hỗn hợp nhiều chlorine có thể để lại sản phẩm có hại, còn hợp chất barium thì độc. Các nhà nghiên cứu đã công bố ngọn lửa đỏ không cần chlorine và dùng boron carbide thay barium để tạo màu xanh lục. Màu xanh lá đậm như rừng già và màu xanh đại dương đến nay vẫn rất khó đạt được.",
         keyTakeaways: [
           "Nhiều màu pháo hoa đến từ những phân tử tồn tại rất ngắn, như BaCl, hình thành ngay trong ngọn lửa.",
           "Muốn sáng thì cần nóng, nhưng chất phát ánh xanh lam của đồng lại bị phá vỡ khi nóng.",
-          "Công thức sạch hơn tìm cách tránh dùng clo và bari.",
+          "Công thức sạch hơn tìm cách tránh dùng chlorine và barium.",
         ],
-        didYouKnow: "Bo cacbua từng bị coi là chất trơ, chẳng để làm gì. Năm 2011, một nhóm của Lục quân Mỹ phát hiện nó có thể góp phần thay bari trong ngọn lửa xanh lục.",
+        didYouKnow: "Boron carbide từng bị coi là chất trơ, chẳng để làm gì. Năm 2011, một nhóm của Lục quân Mỹ phát hiện nó có thể góp phần thay barium trong ngọn lửa xanh lục.",
         quiz: {
-          question: "Vì sao chỉ một chút natri cũng gây rắc rối cho các màu khác?",
+          question: "Vì sao chỉ một chút sodium cũng gây rắc rối cho các màu khác?",
           choices: ["Ánh vàng của nó quá mạnh nên lấn át màu khác", "Nó làm lửa lạnh như băng", "Nó biến đồng thành sắt"],
           correctIndex: 0,
-          explanation: "Vạch vàng của natri rất mạnh, nên một lượng nhỏ cũng làm lệch màu mà ta nhìn thấy.",
+          explanation: "Vạch vàng của sodium rất mạnh, nên một lượng nhỏ cũng làm lệch màu mà ta nhìn thấy.",
         },
         previewQuestion: "Một phân tử không thể cất trên giá thì làm sao thắp sáng bầu trời?",
         openQuestions: [
-          "Có thể tạo màu xanh lam đậm mà không cần clo, lại vẫn đủ sáng không?",
+          "Có thể tạo màu xanh lam đậm mà không cần chlorine, lại vẫn đủ sáng không?",
           "Các hạt kim loại từ những màn pháo hoa lớn lan đi thế nào và ảnh hưởng sức khỏe ra sao?",
           "Màn trình diễn ánh sáng bằng thiết bị bay có thay được pháo hoa không, hay người ta vẫn thích hơi nóng và tiếng nổ?",
         ],

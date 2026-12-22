@@ -19,17 +19,17 @@ export const howFireworksGetColors = defineWonder({
       baseColor: "#0B1030",
       ingredients: [
         { icon: "🔥", name: t("Great heat", "Nhiệt thật nóng") },
-        { icon: "🍓", name: t("Strontium", "Stronti") },
-        { icon: "🧂", name: t("Sodium", "Natri") },
-        { icon: "🪨", name: t("Barium", "Bari") },
+        { icon: "🍓", name: t("Strontium", "Strontium (stronti)") },
+        { icon: "🧂", name: t("Sodium", "Sodium (natri)") },
+        { icon: "🪨", name: t("Barium", "Barium (bari)") },
         { icon: "🪙", name: t("Copper", "Đồng") },
         { icon: "🔩", name: t("Iron bits", "Vụn sắt") },
       ],
       results: [
         { needs: [0], name: t("Hot, but no metal to paint with", "Nóng rồi, nhưng chưa có kim loại để tô màu"), effect: "swirl", color: "#4A3B4F" },
-        { needs: [0, 1], name: t("Strontium: deep red!", "Stronti: đỏ thắm!"), effect: "burst", color: "#E5283A" },
-        { needs: [0, 2], name: t("Sodium: bright yellow!", "Natri: vàng rực!"), effect: "burst", color: "#FFD23F" },
-        { needs: [0, 3], name: t("Barium: green!", "Bari: xanh lục!"), effect: "burst", color: "#3DDC84" },
+        { needs: [0, 1], name: t("Strontium: deep red!", "Strontium: đỏ thắm!"), effect: "burst", color: "#E5283A" },
+        { needs: [0, 2], name: t("Sodium: bright yellow!", "Sodium: vàng rực!"), effect: "burst", color: "#FFD23F" },
+        { needs: [0, 3], name: t("Barium: green!", "Barium: xanh lục!"), effect: "burst", color: "#3DDC84" },
         { needs: [0, 4], name: t("Copper: blue, the tricky one!", "Đồng: xanh lam, màu khó nhất!"), effect: "burst", color: "#3A86FF" },
         { needs: [0, 5], name: t("Iron: glowing gold sparks!", "Sắt: những tia vàng óng!"), effect: "burst", color: "#E9A93B" },
         { needs: [0, 1, 2], name: t("Red and yellow make orange!", "Đỏ và vàng thành cam!"), effect: "burst", color: "#FF8C32" },
@@ -52,9 +52,9 @@ export const howFireworksGetColors = defineWonder({
   prove: [
     {
       question: t("A firework bursts bright yellow. Which metal is likely inside?", "Một chùm pháo hoa vàng rực. Bên trong có thể có kim loại nào?"),
-      choices: [t("Sodium", "Natri"), t("Copper", "Đồng"), t("Barium", "Bari")],
+      choices: [t("Sodium", "Sodium (natri)"), t("Copper", "Đồng"), t("Barium", "Barium (bari)")],
       correct: 0,
-      why: t("Sodium glows yellow. It is also one of the two parts of table salt.", "Natri phát sáng màu vàng. Nó cũng là một trong hai thành phần của muối ăn."),
+      why: t("Sodium glows yellow. It is also one of the two parts of table salt.", "Sodium phát sáng màu vàng. Nó cũng là một trong hai thành phần của muối ăn."),
     },
     {
       question: t("Where does the colored light come from?", "Ánh sáng màu từ đâu mà có?"),

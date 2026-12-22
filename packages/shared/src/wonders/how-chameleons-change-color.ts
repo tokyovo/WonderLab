@@ -7,7 +7,7 @@ export const howChameleonsChangeColor = defineWonder({
   color: "forest",
   icon: "🦎",
   title: t("The Crystal Skin", "Làn da pha lê"),
-  hook: t("Slide tiny crystals apart and turn a calm lizard into a show-off.", "Giãn những tinh thể tí hon để chú tắc kè hoa đang hiền thành kẻ phô trương."),
+  hook: t("Slide tiny crystals apart and turn a calm lizard into a show-off.", "Giãn các tinh thể tí hon để chú tắc kè hoa hiền lành rực lên khoe màu."),
   guess: {
     question: t("You put a chameleon on a red cloth with white dots. What does it do?", "Bạn đặt tắc kè hoa lên tấm vải đỏ chấm trắng. Nó sẽ làm gì?"),
     choices: [t("It does not copy the cloth", "Nó không bắt chước tấm vải"), t("It turns red with white dots", "Nó thành màu đỏ chấm trắng"), t("It turns see-through", "Nó trở nên trong suốt")],
@@ -33,8 +33,8 @@ export const howChameleonsChangeColor = defineWonder({
     ],
   },
   story: [
-    { icon: "💎", title: t("Crystals, not paint", "Tinh thể, không phải sơn"), body: t("Under the skin sit cells full of crystals far too small to see. When they are close together, they bounce back blue light. Pull them apart, and they bounce back yellow or red.", "Dưới da có những tế bào chứa đầy tinh thể nhỏ đến mức không nhìn thấy. Khi ở sát nhau, chúng dội lại ánh sáng lam. Khi giãn ra, chúng dội lại ánh vàng hoặc đỏ.") },
-    { icon: "💚", title: t("Why calm is green", "Vì sao lúc bình tĩnh lại xanh"), body: t("The crystals send up blue light. It passes through a yellow layer of skin. Blue and yellow together look green, a good color for sitting quietly among leaves.", "Tinh thể dội lên ánh lam. Ánh sáng ấy đi qua một lớp da màu vàng. Lam và vàng gặp nhau trông thành xanh lá, rất hợp để ngồi yên giữa tán lá.") },
+    { icon: "💎", title: t("Crystals, not paint", "Tinh thể, không phải sơn"), body: t("Under the skin sit cells full of crystals far too small to see. When they are close together, they bounce back blue light. Pull them apart, and they bounce back yellow or red.", "Dưới da có những tế bào chứa đầy tinh thể nhỏ đến mức không nhìn thấy. Khi ở sát nhau, chúng dội lại ánh sáng xanh lam. Khi giãn ra, chúng dội lại ánh vàng hoặc đỏ.") },
+    { icon: "💚", title: t("Why calm is green", "Vì sao lúc bình tĩnh lại xanh"), body: t("The crystals send up blue light. It passes through a yellow layer of skin. Blue and yellow together look green, a good color for sitting quietly among leaves.", "Tinh thể dội lại ánh xanh lam. Ánh sáng ấy đi qua một lớp da màu vàng. Xanh lam và vàng gặp nhau trông thành xanh lá, rất hợp để ngồi yên giữa tán lá.") },
     { icon: "💬", title: t("Color is talk", "Màu sắc là lời nói"), body: t("A bright male says “Look at me!” or “Go away!” A male that loses often turns dull and dark. Chameleons also darken to soak up warm sunshine.", "Con đực rực rỡ muốn nói “Nhìn tôi đây!” hoặc “Tránh ra!” Con thua cuộc thường xỉn và tối màu. Tắc kè hoa còn sẫm màu lại để hứng hơi ấm của nắng.") },
     { icon: "🧥", title: t("A built-in sunshade", "Tấm che nắng có sẵn"), body: t("A deeper layer has bigger crystals. It does not change color. It bounces back a lot of the Sun's heat rays, which may help keep the animal cool.", "Lớp sâu hơn có những tinh thể to hơn. Lớp này không đổi màu. Nó dội lại nhiều tia nhiệt của Mặt Trời, có lẽ giúp con vật đỡ nóng.") },
   ],
@@ -43,7 +43,7 @@ export const howChameleonsChangeColor = defineWonder({
       question: t("Scientists make the crystals in a piece of skin move closer. Which way does its color go?", "Nhà khoa học làm các tinh thể trong mẩu da xích lại gần nhau. Màu da đổi về phía nào?"),
       choices: [t("Toward red", "Về phía đỏ"), t("Toward blue", "Về phía xanh lam"), t("It stays the same", "Vẫn như cũ")],
       correct: 1,
-      why: t("Smaller gaps send back shorter waves, and blue waves are short.", "Khe hẹp hơn thì dội lại sóng ngắn hơn, mà ánh lam có sóng ngắn."),
+      why: t("Smaller gaps send back shorter waves, and blue waves are short.", "Khe hẹp hơn thì dội lại sóng ngắn hơn, mà ánh xanh lam có sóng ngắn."),
     },
     {
       question: t("Two males meet. One is bright yellow, the other turns dark. What is likely?", "Hai con đực gặp nhau. Một con vàng rực, con kia sẫm lại. Điều gì dễ xảy ra?"),
