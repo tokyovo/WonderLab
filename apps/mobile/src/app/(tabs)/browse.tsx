@@ -5,7 +5,7 @@ import {
   summarizeTopic,
   type TopicSummary,
 } from "@wonderlab/shared";
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { FlatList, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
@@ -14,6 +14,7 @@ import {
   applyDiscoverFilters,
   countTopicsByCategory,
   pickSurpriseTopic,
+  prepareSearch,
   surprisePool,
   withBundled,
   type CategoryCounts,
@@ -47,6 +48,17 @@ export default function BrowseScreen() {
         : null,
     [topics, locale, level],
   );
+  useEffect(() => {
+    if (!all) return;
+    let next = 0;
+    let timer = setTimeout(function prepare() {
+      const topic = all[next++];
+      if (!topic) return;
+      prepareSearch(topic);
+      timer = setTimeout(prepare, 0);
+    }, 300);
+    return () => clearTimeout(timer);
+  }, [all]);
   const visible = useMemo(() => (all ? applyDiscoverFilters(all, { query, category, locale }) : []), [all, query, category, locale]);
   const counts = useMemo(() => (all ? countTopicsByCategory(all) : null), [all]);
   const clearFilters = () => {

@@ -9,10 +9,12 @@ import {
   CATEGORY_LABELS,
   LOCALES,
   TOPICS,
+  WONDERS,
   type Category,
   type Locale,
   type Topic,
   type TopicSummary,
+  type Wonder,
 } from "@wonderlab/shared";
 
 export type CategoryFilter = Category | "all";
@@ -38,7 +40,16 @@ export function normalizeForSearch(text: string): string {
 // Normalized words separated by single spaces, punctuation dropped, padded
 // so " " + token finds a token at the start of any word.
 function wordText(text: string): string {
-  const words = normalizeForSearch(text).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  return padded(normalizeForSearch(text));
+}
+
+// The same with accents kept, so "tim" (heart) is not "tìm" (find).
+function accentedText(text: string): string {
+  return padded(text.normalize("NFC").toLowerCase());
+}
+
+function padded(text: string): string {
+  const words = text.replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   return words === "" ? "" : ` ${words} `;
 }
 
@@ -48,7 +59,9 @@ export function searchTokens(query: string): string[] {
 }
 
 type SearchIndex = {
-  // Titles and slug in both locales: a hit here ranks first.
+  // Titles with their accents.
+  readonly accented: string;
+  // Article and wonder titles in both locales, and the slug.
   readonly headline: string;
   // Everything searchable: titles, deks, bodies, vocabulary, category names.
   readonly full: string;
@@ -59,6 +72,8 @@ function indexTopic(topic: Topic): SearchIndex {
   const full: string[] = [];
   for (const locale of LOCALES) {
     full.push(CATEGORY_LABELS[locale][topic.category]);
+    const wonder = wonderTitles.get(topic.slug);
+    if (wonder) headline.push(wonder[locale]);
     for (const level of Object.values(topic.content[locale])) {
       headline.push(level.title);
       full.push(level.dek, level.body, level.didYouKnow, level.previewQuestion);
@@ -67,20 +82,35 @@ function indexTopic(topic: Topic): SearchIndex {
   for (const term of topic.vocabulary) {
     full.push(term.term.en, term.term.vi, term.explanation.en, term.explanation.vi);
   }
-  const head = wordText(headline.join("\n"));
-  return { headline: head, full: head + wordText(full.join("\n")) };
+  const titles = headline.join("\n");
+  const head = wordText(titles);
+  return { accented: accentedText(titles), headline: head, full: head + wordText(full.join("\n")) };
 }
 
-let catalogIndex: ReadonlyMap<string, SearchIndex> | null = null;
+const wonderTitles = new Map<string, Wonder["title"]>(WONDERS.map((wonder) => [wonder.slug, wonder.title]));
+const catalog = new Map<string, Topic>(TOPICS.map((topic) => [topic.slug, topic]));
+const catalogIndex = new Map<string, SearchIndex>();
 
-function indexFor(topic: TopicSummary): SearchIndex {
-  catalogIndex ??= new Map(TOPICS.map((item) => [item.slug, indexTopic(item)]));
-  const known = catalogIndex.get(topic.slug);
-  if (known) return known;
+function indexFor(topic: Pick<TopicSummary, "slug" | "title" | "dek">): SearchIndex {
+  const indexed = catalogIndex.get(topic.slug);
+  if (indexed) return indexed;
+  const known = catalog.get(topic.slug);
+  if (known) {
+    const index = indexTopic(known);
+    catalogIndex.set(topic.slug, index);
+    return index;
+  }
   // A topic the bundled catalog does not have yet (newer server): match what
   // the summary itself carries.
-  const head = wordText(`${topic.slug.replace(/-/g, " ")}\n${topic.title}`);
-  return { headline: head, full: head + wordText(topic.dek) };
+  const titles = `${topic.slug.replace(/-/g, " ")}\n${topic.title}`;
+  const head = wordText(titles);
+  return { accented: accentedText(titles), headline: head, full: head + wordText(topic.dek) };
+}
+
+// Indexing every article at once makes the first search stutter. A screen calls
+// this with one topic at a time while nobody is typing.
+export function prepareSearch(topic: TopicSummary): void {
+  indexFor(topic);
 }
 
 // Every token must start a word somewhere in the haystack, so "ha" matches
@@ -89,8 +119,8 @@ const containsAll = (haystack: string, tokens: readonly string[]) =>
   tokens.every((token) => haystack.includes(` ${token}`));
 
 // Returns the topics that match the category and every query token, best
-// first: the whole phrase in a title, then every token in a title, then every
-// token anywhere. Within a tier the loaded order is kept.
+// first: the phrase as typed in a title, then without accents, then as the
+// start of words, then every token in a title, then every token anywhere. Within a tier the loaded order is kept.
 export function applyDiscoverFilters(
   topics: readonly TopicSummary[],
   filters: DiscoverFilters,
@@ -100,12 +130,15 @@ export function applyDiscoverFilters(
   const tokens = searchTokens(filters.query);
   if (tokens.length === 0) return inCategory;
   const phrase = ` ${tokens.join(" ")}`;
-  const tiers: [TopicSummary[], TopicSummary[], TopicSummary[]] = [[], [], []];
+  const typed = accentedText(filters.query);
+  const tiers: [TopicSummary[], TopicSummary[], TopicSummary[], TopicSummary[], TopicSummary[]] = [[], [], [], [], []];
   for (const topic of inCategory) {
     const index = indexFor(topic);
-    if (index.headline.includes(phrase)) tiers[0].push(topic);
-    else if (containsAll(index.headline, tokens)) tiers[1].push(topic);
-    else if (containsAll(index.full, tokens)) tiers[2].push(topic);
+    if (index.accented.includes(typed)) tiers[0].push(topic);
+    else if (index.headline.includes(`${phrase} `)) tiers[1].push(topic);
+    else if (index.headline.includes(phrase)) tiers[2].push(topic);
+    else if (containsAll(index.headline, tokens)) tiers[3].push(topic);
+    else if (containsAll(index.full, tokens)) tiers[4].push(topic);
   }
   return tiers.flat();
 }

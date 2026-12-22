@@ -1,4 +1,5 @@
 import { CATEGORY_LABELS, getTopicBySlug, type Topic, type Wonder } from "@wonderlab/shared";
+import { useState } from "react";
 import { Pressable, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { UI, fill } from "../../copy.ts";
@@ -10,6 +11,9 @@ import { WonderIcon, openArticle, openPlay, useIsOpen } from "../../wonder-card.
 import { ORDERED_WONDERS, getWonder } from "../../wonders.ts";
 
 const TO_FIND = 6;
+// The newest badges. The rest wait behind a button, so 100 of them do not bury
+// the saved wonders below.
+const NEWEST = 6;
 
 export default function CollectionScreen() {
   const { state, locale } = useApp();
@@ -18,6 +22,7 @@ export default function CollectionScreen() {
   const isOpen = useIsOpen();
   // Newest badge first.
   const earned = progress.finished.flatMap(({ slug }) => getWonder(slug) ?? []).reverse();
+  const [showAll, setShowAll] = useState(false);
   const missing = ORDERED_WONDERS.filter((wonder) => starsOf(progress, wonder.slug) === 0);
   const toFind = [...missing.filter((wonder) => isOpen(wonder.slug)), ...missing.filter((wonder) => !isOpen(wonder.slug))];
   const bookmarks = state.savedSlugs.flatMap((slug) => getTopicBySlug(slug) ?? []);
@@ -34,10 +39,17 @@ export default function CollectionScreen() {
         <Heading size={20}>{t.badges}</Heading>
         {earned.length === 0 ? <Txt tone="muted">{t.badgesNone}</Txt> : null}
         <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.md }}>
-          {earned.map((wonder) => (
+          {(showAll ? earned : earned.slice(0, NEWEST)).map((wonder) => (
             <Badge key={wonder.slug} wonder={wonder} stars={starsOf(progress, wonder.slug)} />
           ))}
         </View>
+        {earned.length > NEWEST ? (
+          <Button
+            testID="badges-toggle"
+            label={showAll ? t.badgesFewer : fill(t.badgesAll, { n: earned.length })}
+            onPress={() => setShowAll(!showAll)}
+          />
+        ) : null}
       </View>
 
       {toFind.length > 0 ? (

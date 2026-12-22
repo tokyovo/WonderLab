@@ -86,6 +86,17 @@ describe("applyDiscoverFilters search", () => {
     expect(titled).toEqual(expect.arrayContaining(["the-moon-keeps-one-face", "mid-autumn-moon-tides"]));
   });
 
+  it("ranks the word as typed ahead of words that only look like it", () => {
+    // "tim" is heart. "tìm" is find, and "time" only starts the same way.
+    expect(search("tim", { locale: "vi" }, VI)[0]).toBe("how-your-heart-works");
+    expect(search("ong", { locale: "vi" }, VI)[0]).toBe("why-bees-dance");
+  });
+
+  it("finds a topic by its wonder's name", () => {
+    expect(search("the wall that heals")[0]).toBe("roman-concrete");
+    expect(search("buc tuong tu lanh", { locale: "vi" }, VI)[0]).toBe("roman-concrete");
+  });
+
   it("finds topics through body text and vocabulary", () => {
     expect(search("larynx")).toContain("why-do-cats-purr");
   });
