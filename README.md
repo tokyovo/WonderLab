@@ -1,21 +1,36 @@
 # WonderLab
 
-WonderLab is a bilingual curiosity app. It explains science, space, nature,
-strange phenomena, history, and the human body in English and Vietnamese.
-Each topic is written at four depths: Kids (6 to 9), Explorer (10 to 14),
-Everyday Adult, and Deep Dive.
+WonderLab is a bilingual science app for children aged 6 to 14 and the
+adults who play with them. It covers science, space, nature, strange
+phenomena, history, and the human body in English and Vietnamese.
 
-This repository contains the MVP web client and the Cloudflare Workers + D1
-API. Audio narration stays out of scope. The content model can accept
-narration later without a breaking change.
+Each of the 100 wonders has two parts:
+
+- **A lab to play.** Guess, play three missions, discover why, prove it, and
+  come back later to remember it. Ten small simulation engines run all the
+  labs.
+- **An article to read** at four depths: Kids (6 to 9), Explorer (10 to 14),
+  Everyday Adult, and Deep Dive.
+
+The Android app is the main product. The website shows the articles only.
 
 ## Packages
 
 | Path | Role |
 | --- | --- |
-| `packages/shared` | Domain types, validators, catalog, and query helpers |
+| `packages/shared` | Domain types, the 100 articles and labs, engines, validators, and query helpers |
+| `apps/mobile` | The Android app. See [its README](apps/mobile/README.md) |
 | `apps/api` | Workers API and D1 schema |
-| `apps/web` | React + Vite web app |
+| `apps/web` | React + Vite website |
+
+## Add a wonder
+
+1. Write the article in `packages/shared/src/topics/more/<slug>.ts` and the
+   lab in `packages/shared/src/wonders/<slug>.ts`, in both languages.
+2. Stage both files, then run `node scripts/sync-content.mjs`. It rebuilds
+   the indexes from the files git tracks.
+3. From `packages/shared`, run `npx tsx ../../scripts/check-content.mts <slug>`.
+   It proves that every mission can be won and that both languages are there.
 
 ## Install
 
