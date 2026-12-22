@@ -37,6 +37,13 @@ export default function BrowseScreen() {
   const t = UI[locale];
 
   const all = useMemo(() => TOPICS.map((topic) => summarizeTopic(topic, locale, level)), [locale, level]);
+  // The tab opens first and the cards follow. Drawing both in one step makes
+  // the tap wait, and a moving picture on Home can hold that step up for good.
+  const [opened, setOpened] = useState(false);
+  useEffect(() => {
+    const timer = setTimeout(() => setOpened(true), 0);
+    return () => clearTimeout(timer);
+  }, []);
   useEffect(() => {
     let next = 0;
     let timer = setTimeout(function prepare() {
@@ -65,7 +72,7 @@ export default function BrowseScreen() {
     <SafeAreaView edges={["top"]} style={{ flex: 1, backgroundColor: theme.palette.paper }}>
       <FlatList
         testID="screen-browse"
-        data={visible}
+        data={opened ? visible : []}
         keyExtractor={(topic) => topic.slug}
         initialNumToRender={6}
         windowSize={7}
@@ -98,12 +105,14 @@ export default function BrowseScreen() {
           </View>
         }
         ListEmptyComponent={
-          <Card testID="topic-list-empty">
-            <Txt bold>{t.noMatch}</Txt>
-            <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
-              <Button testID="discover-clear-filters" label={t.clearFilters} onPress={clearFilters} />
-            </View>
-          </Card>
+          opened ? (
+            <Card testID="topic-list-empty">
+              <Txt bold>{t.noMatch}</Txt>
+              <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
+                <Button testID="discover-clear-filters" label={t.clearFilters} onPress={clearFilters} />
+              </View>
+            </Card>
+          ) : undefined
         }
       />
     </SafeAreaView>
