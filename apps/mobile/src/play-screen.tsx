@@ -1,6 +1,6 @@
 // The player: Guess, Play, Discover, Prove, then a reward. player.ts decides
 // what each tap does. This file draws it.
-import { dayNumber, getTopicBySlug, type Wonder } from "@wonderlab/shared";
+import { dayNumber, getTopicBySlug, type PlayQuestion, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { type ComponentRef, useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
 import { Animated, PanResponder, Pressable, ScrollView, View } from "react-native";
@@ -12,6 +12,7 @@ import { useNarration, type Narration } from "./listen-bar.tsx";
 import { Bob, Confetti, PopIn, useReducedMotion } from "./motion.tsx";
 import { advance, guessResult, missionsOf, starsFor, type Attempt, type Choice, type Missions } from "./player.ts";
 import { openWonder, starsOf } from "./progress.ts";
+import { proveQuestions } from "./prove.ts";
 import { Question } from "./question.tsx";
 import { MIN_TOUCH, RADIUS, SPACE, type World } from "./theme.ts";
 import { StoryStage, useStageAspect } from "./story-stage.tsx";
@@ -38,6 +39,10 @@ export function Player({ wonder }: { wonder: Wonder }) {
   const { state, dispatch, locale, theme, play } = useApp();
   const [attempt, move] = useReducer(advance, state.progress, (progress) => openWonder(progress, wonder.slug));
   const world = theme.world(wonder.color);
+  const { level } = state.prefs;
+  const questions = useMemo(() => proveQuestions(wonder, level), [wonder, level]);
+  // A saved third question is gone if the player has moved to Kids since.
+  const question = questions[attempt.step === "prove" ? attempt.question : 0] ?? questions[1];
   const step = STEP_INDEX[attempt.step];
 
   // Every change is saved, so closing the app half way loses nothing.
@@ -57,11 +62,11 @@ export function Player({ wonder }: { wonder: Wonder }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [celebrate, won]);
 
-  const script = useMemo(() => scriptFor(wonder, attempt, locale), [wonder, attempt, locale]);
+  const script = useMemo(() => scriptFor(wonder, attempt, question, locale), [wonder, attempt, question, locale]);
   const narration = useNarration(script.join("|"), locale, script, state.prefs.narrationRate);
   const onMission = useCallback((index: Choice) => move({ type: "mission", index }), []);
   const toLab = () => move({ type: "lab" });
-  const next = () => move({ type: "next", storyCards: wonder.story.length });
+  const next = () => move({ type: "next", storyCards: wonder.story.length, questions: questions.length });
 
   return (
     <SafeAreaView testID={`play-step-${step}`} style={{ flex: 1, backgroundColor: world.soft }}>
@@ -87,7 +92,7 @@ export function Player({ wonder }: { wonder: Wonder }) {
         {attempt.step === "prove" ? (
           <Question
             testID="prove"
-            question={wonder.prove[attempt.question]}
+            question={question}
             answer={attempt.answer}
             onPick={(choice) => move({ type: "pick", choice })}
             reveal
@@ -98,14 +103,14 @@ export function Player({ wonder }: { wonder: Wonder }) {
           <Reward wonder={wonder} world={world} attempt={attempt} onLab={toLab} />
         ) : null}
       </Body>
-      <Footer wonder={wonder} attempt={attempt} onNext={next} onLab={toLab} />
+      <Footer wonder={wonder} attempt={attempt} questions={questions.length} onNext={next} onLab={toLab} />
       {celebrate ? <Confetti /> : null}
     </SafeAreaView>
   );
 }
 
 // What "Read to me" says on each step.
-function scriptFor(wonder: Wonder, attempt: Attempt, locale: "en" | "vi"): readonly string[] {
+function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, locale: "en" | "vi"): readonly string[] {
   switch (attempt.step) {
     case "guess":
       return [wonder.guess.question[locale], ...wonder.guess.choices.map((choice) => choice[locale])];
@@ -116,12 +121,10 @@ function scriptFor(wonder: Wonder, attempt: Attempt, locale: "en" | "vi"): reado
       const card = wonder.story[Math.min(attempt.card, wonder.story.length) - 1];
       return card ? [card.title[locale], card.body[locale]] : [];
     }
-    case "prove": {
-      const question = wonder.prove[attempt.question];
+    case "prove":
       return attempt.answer === null
         ? [question.question[locale], ...question.choices.map((choice) => choice[locale])]
         : [question.why[locale]];
-    }
     case "reward":
       return [starsFor(attempt.missions) ? wonder.badge[locale] : UI[locale].rewardNoneBody, wonder.together[locale]];
     default: {
@@ -532,7 +535,7 @@ function Reward({
   );
 }
 
-function Footer({ wonder, attempt, onNext, onLab }: { wonder: Wonder; attempt: Attempt; onNext: () => void; onLab: () => void }) {
+function Footer({ wonder, attempt, questions, onNext, onLab }: { wonder: Wonder; attempt: Attempt; questions: number; onNext: () => void; onLab: () => void }) {
   const { locale } = useApp();
   const t = UI[locale];
   switch (attempt.step) {
@@ -545,7 +548,7 @@ function Footer({ wonder, attempt, onNext, onLab }: { wonder: Wonder; attempt: A
     case "prove":
       return (
         <FooterButton
-          label={attempt.answer === null ? t.pickAnswer : attempt.question === 0 ? t.next : t.finish}
+          label={attempt.answer === null ? t.pickAnswer : attempt.question + 1 < questions ? t.next : t.finish}
           disabled={attempt.answer === null}
           onPress={onNext}
         />

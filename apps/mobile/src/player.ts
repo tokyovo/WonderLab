@@ -16,7 +16,8 @@ export type Attempt =
       readonly step: "prove";
       readonly guess: Choice;
       readonly missions: Missions;
-      readonly question: 0 | 1;
+      // prove.ts decides how many there are.
+      readonly question: 0 | 1 | 2;
       readonly answer: Choice | null;
     }
   | { readonly step: "reward"; readonly guess: Choice; readonly missions: Missions };
@@ -24,7 +25,7 @@ export type Attempt =
 export type Move =
   | { readonly type: "pick"; readonly choice: Choice }
   | { readonly type: "mission"; readonly index: Choice }
-  | { readonly type: "next"; readonly storyCards: number }
+  | { readonly type: "next"; readonly storyCards: number; readonly questions: number }
   | { readonly type: "back" }
   // From the reward straight back to the lab, for the missing stars or for fun.
   | { readonly type: "lab" };
@@ -69,8 +70,8 @@ export function advance(attempt: Attempt, move: Move): Attempt {
     case "prove":
       if (move.type === "pick" && attempt.answer === null) return { ...attempt, answer: move.choice };
       if (move.type === "next" && attempt.answer !== null)
-        return attempt.question === 0
-          ? { ...attempt, question: 1, answer: null }
+        return attempt.question < 2 && attempt.question + 1 < move.questions
+          ? { ...attempt, question: attempt.question === 0 ? 1 : 2, answer: null }
           : { step: "reward", guess: attempt.guess, missions: attempt.missions };
       return attempt;
     case "reward":
@@ -111,7 +112,7 @@ export function parseAttempt(value: unknown): Attempt | null {
     case "discover":
       return { step, guess, missions: done, card: typeof card === "number" && Number.isInteger(card) && card > 0 ? card : 0 };
     case "prove":
-      return { step, guess, missions: done, question: question === 1 ? 1 : 0, answer: isChoice(answer) ? answer : null };
+      return { step, guess, missions: done, question: isChoice(question) ? question : 0, answer: isChoice(answer) ? answer : null };
     default:
       return null;
   }

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { START, advance, guessResult, parseAttempt, starsFor, type Attempt, type Move } from "./player.ts";
 import { getWonder } from "./wonders.ts";
 
-const next: Move = { type: "next", storyCards: 4 };
+const next: Move = { type: "next", storyCards: 4, questions: 2 };
 const play = (moves: readonly Move[], from: Attempt = START) => moves.reduce(advance, from);
 
 describe("player", () => {
@@ -16,6 +16,14 @@ describe("player", () => {
     const reward = play([{ type: "pick", choice: 0 }, next, { type: "pick", choice: 2 }, next], prove);
     expect(reward).toEqual({ step: "reward", guess: 1, missions: [true, false, true] });
     expect(advance(reward, { type: "lab" })).toEqual({ step: "play", guess: 1, missions: [true, false, true] });
+  });
+
+  it("asks a third question when there is one", () => {
+    const more: Move = { ...next, questions: 3 };
+    const pick: Move = { type: "pick", choice: 0 };
+    const second: Attempt = { step: "prove", guess: 0, missions: [true, false, false], question: 1, answer: null };
+    expect(play([pick, more], second)).toMatchObject({ step: "prove", question: 2, answer: null });
+    expect(play([pick, more, pick, more], second).step).toBe("reward");
   });
 
   it("waits for a guess, and for each answer", () => {
