@@ -26,7 +26,7 @@ export const whyStarsTwinkle = defineWonder({
         { name: t("Width of the dot: star 1, Jupiter 41", "Bề rộng đốm sáng: sao 1, Sao Mộc 41"), icon: "🪐", unit: "", min: 1, max: 41, step: 2, start: 1 },
       ],
       formula: { kind: "product", base: 1, factors: [1, 1, -1] },
-      output: { name: t("Twinkle score", "Điểm nhấp nháy"), unit: "", digits: 1 },
+      output: { name: t("Made-up twinkle score", "Điểm nhấp nháy tự đặt ra"), unit: "", digits: 1 },
       bands: [
         { below: 1, name: t("Calm and steady light", "Ánh sáng đều và yên"), mood: "good" },
         { below: 15, name: t("Twinkle, twinkle", "Lấp la lấp lánh"), mood: "low" },
@@ -40,7 +40,7 @@ export const whyStarsTwinkle = defineWonder({
     ],
   },
   story: [
-    { icon: "🌊", title: t("Under a sea of air", "Dưới biển không khí"), body: t("We live at the bottom of a deep sea of air. Warm and cool bits swirl around in it, and each one bends light a tiny bit.", "Ta sống dưới đáy một biển không khí thật dày. Những luồng ấm và lạnh cuộn quanh nhau, và mỗi luồng bẻ cong ánh sáng một chút xíu.") },
+    { icon: "🌊", title: t("Under a sea of air", "Dưới biển không khí"), body: t("We live at the bottom of a deep sea of air. Warm and cool bits swirl around in it, and each one bends light a tiny bit. We made up the score in the lab for this game. The idea is real: more wobbly air, more twinkle.", "Ta sống dưới đáy một biển không khí thật dày. Những luồng ấm và lạnh cuộn quanh nhau, và mỗi luồng bẻ cong ánh sáng một chút xíu. Điểm trong trò chơi là do chúng tôi tự đặt ra. Nhưng ý thì đúng: không khí càng xáo động, sao càng nhấp nháy.") },
     { icon: "📍", title: t("A star is a tiny dot", "Ngôi sao chỉ là một chấm nhỏ"), body: t("Stars are so far away that each looks like a single point. When the air bends that thin beam away from your eye, the star dims. Then it pops back. Twinkle!", "Sao ở xa đến mức chỉ còn là một chấm. Khi không khí bẻ tia sáng mảnh ấy lệch khỏi mắt bạn, ngôi sao mờ đi. Rồi nó lại sáng lên. Thế là lấp lánh!") },
     { icon: "🪐", title: t("Planets stay calm", "Hành tinh thì sáng đều"), body: t("Planets are much closer, so we see tiny disks, not points. When one bit of the disk dims, another brightens. So a light that doesn't twinkle may be a planet!", "Hành tinh gần hơn nhiều nên trông như chiếc đĩa tí hon chứ không phải một chấm. Chỗ này mờ thì chỗ khác sáng lên. Vì thế đốm nào không nhấp nháy có thể là hành tinh!") },
     { icon: "🛰️", title: t("Above the wobble", "Bay lên trên lớp khí"), body: t("Twinkling blurs photos of space. So the Hubble telescope flies above the air. On the ground, some telescopes use bendy mirrors that undo the wobble.", "Sự nhấp nháy làm ảnh chụp vũ trụ bị nhòe. Vì vậy kính Hubble bay ở phía trên lớp không khí. Dưới mặt đất, một số kính có gương uốn được để khử rung.") },

@@ -20,8 +20,8 @@ export const howRainbowsForm = defineTopic({
      <circle cx="150" cy="116" r="33" fill="#CDEFFF" stroke="#F8F9FA" stroke-width="2.500"/><circle cx="150" cy="116" r="33" fill="#90DBF4" opacity="0.45"/>
      <path d="M130 94 Q138 87 148 87" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none"/>
      <path d="M34 91 L127 93" stroke="#FFFDF2" stroke-width="5"/><path d="M104 87.500 L116 92.800 L104 98 Z" fill="#FFFDF2"/>
-     <path d="M127 93 L181.500 107 L134 145" stroke="#7B2CBF" stroke-width="2" fill="none"/><path d="M127 93 L181 111 L130 142" stroke="#2DC653" stroke-width="2" fill="none"/><path d="M127 93 L180 115 L126.500 139" stroke="#E63946" stroke-width="2" fill="none"/>
-     <path d="M126.500 139 L72 174" stroke="#E63946" stroke-width="3"/><path d="M130 142 L66 168" stroke="#2DC653" stroke-width="3"/><path d="M134 145 L60 161" stroke="#7B2CBF" stroke-width="3"/>
+     <path d="M127 93 L180 115 L126.500 139" stroke="#7B2CBF" stroke-width="2" fill="none"/><path d="M127 93 L181 111 L130 142" stroke="#2DC653" stroke-width="2" fill="none"/><path d="M127 93 L181.500 107 L134 145" stroke="#E63946" stroke-width="2" fill="none"/>
+     <path d="M134 145 L82 178" stroke="#E63946" stroke-width="3"/><path d="M130 142 L68 167" stroke="#2DC653" stroke-width="3"/><path d="M126.500 139 L60 154" stroke="#7B2CBF" stroke-width="3"/>
      <g transform="translate(46 166)"><path d="M-9 28 Q-10 7 0 5 Q10 7 9 28 Z" fill="#F72585"/><circle cy="-3" r="9" fill="#F1C27D"/><path d="M-10 -2 Q-11 -14 0 -14 Q10 -13 8 -6 Q0 -10 -10 -2 Z" fill="#2B2D42"/><circle cx="5" cy="-3" r="1.400" fill="#2B2D42"/><path d="M3 2 Q6 3 7 1" stroke="#9C4A3C" stroke-width="1.300" fill="none"/><path d="M-6 28 V33 M6 28 V33" stroke="#FFD60A" stroke-width="5" stroke-linecap="round"/></g>`,
     "#8FB8DE",
   ),

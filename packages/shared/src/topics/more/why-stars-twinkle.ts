@@ -100,9 +100,9 @@ export const whyStarsTwinkle = defineTopic({
         previewQuestion: "Is it the star that dances, or something else?",
         tryAtHome: {
           title: "Make a coin twinkle",
-          materials: ["A clear bowl of water", "A shiny coin", "A lamp"],
+          materials: ["A clear bowl of water", "A shiny coin", "A flashlight"],
           steps: [
-            "Put the coin in the bowl of water under the lamp. Let the water get calm and look at the coin.",
+            "Put the coin in the bowl of water. Shine the flashlight on it from above, and keep the flashlight dry. Let the water get calm and look at the coin.",
             "Tap the side of the bowl gently. The coin seems to wobble and flash!",
             "The coin did not move. The moving water bent its light, just as air bends starlight.",
           ],
@@ -178,9 +178,9 @@ export const whyStarsTwinkle = defineTopic({
         previewQuestion: "Ngôi sao đang nhảy múa, hay là thứ gì khác?",
         tryAtHome: {
           title: "Làm đồng xu lấp lánh",
-          materials: ["Một bát nước trong suốt", "Một đồng xu sáng bóng", "Một chiếc đèn"],
+          materials: ["Một bát nước trong suốt", "Một đồng xu sáng bóng", "Một chiếc đèn pin"],
           steps: [
-            "Đặt đồng xu vào bát nước dưới ánh đèn. Chờ mặt nước phẳng lặng rồi nhìn đồng xu.",
+            "Đặt đồng xu vào bát nước. Soi đèn pin từ trên xuống, đừng để đèn dính nước. Chờ mặt nước phẳng lặng rồi nhìn đồng xu.",
             "Gõ nhẹ vào thành bát. Đồng xu như rung rinh và lóe sáng!",
             "Đồng xu có động đậy đâu. Nước chuyển động đã bẻ cong ánh sáng, giống như không khí bẻ cong ánh sao.",
           ],
