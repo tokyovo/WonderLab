@@ -192,21 +192,21 @@ export const whatIsASolarEclipse = defineTopic({
       kids: {
         title: "Nhật thực là gì?",
         dek: "Thỉnh thoảng Mặt Trăng đi ngang trước Mặt Trời, và ban ngày bỗng tối đi vài phút.",
-        body: "Mặt Trăng đi vòng quanh Trái Đất. Lâu lâu, nó đi qua ngay trước Mặt Trời. Bóng của nó phủ xuống chỗ ta, và trời đang sáng bỗng tối đi! Đó là nhật thực.\n\nMặt Trăng nhỏ hơn Mặt Trời rất nhiều, nhưng lại ở gần ta hơn rất nhiều. Vì thế nó che được cả Mặt Trời, giống như ngón tay cái của em che được cả ngôi nhà ở xa.\n\nEm hãy nhớ kỹ: tuyệt đối không nhìn Mặt Trời nếu không có kính xem nhật thực đạt chuẩn. Kính râm không bảo vệ được mắt. Lúc nào cũng phải xem cùng người lớn.",
+        body: "Mặt Trăng đi vòng quanh Trái Đất. Lâu lâu, nó đi qua ngay trước Mặt Trời. Bóng của nó phủ xuống chỗ ta, và trời đang sáng bỗng tối đi! Đó là nhật thực.\n\nMặt Trăng nhỏ hơn Mặt Trời rất nhiều, nhưng lại ở gần ta hơn rất nhiều. Vì thế nó che được cả Mặt Trời, giống như ngón tay cái của bạn che được cả ngôi nhà ở xa.\n\nBạn hãy nhớ kỹ: tuyệt đối không nhìn Mặt Trời nếu không có kính xem nhật thực đạt chuẩn. Kính râm không bảo vệ được mắt. Lúc nào cũng phải xem cùng người lớn.",
         keyTakeaways: ["Khi có nhật thực, Mặt Trăng che mất Mặt Trời.", "Mặt Trăng nhỏ che được Mặt Trời vì ở gần ta hơn nhiều.", "Tuyệt đối không nhìn Mặt Trời nếu không có kính xem nhật thực đạt chuẩn."],
         didYouKnow: "Lúc có nhật thực, nắng lọt qua cái rổ nhiều lỗ sẽ in xuống đất rất nhiều Mặt Trời tí hon hình lưỡi liềm.",
         quiz: {
-          question: "Muốn xem nhật thực, em phải dùng gì?",
+          question: "Muốn xem nhật thực, bạn phải dùng gì?",
           choices: ["Kính râm thật đen", "Kính xem nhật thực đạt chuẩn", "Lấy ngón tay che mắt"],
           correctIndex: 1,
-          explanation: "Chỉ kính xem nhật thực đạt chuẩn mới bảo vệ được mắt em. Hãy nhờ người lớn kiểm tra kính.",
+          explanation: "Chỉ kính xem nhật thực đạt chuẩn mới bảo vệ được mắt bạn. Hãy nhờ người lớn kiểm tra kính.",
         },
         previewQuestion: "Đoán xem: Mặt Trăng bé xíu làm sao che được Mặt Trời khổng lồ?",
         tryAtHome: {
           title: "Làm nhật thực bằng đèn",
           materials: ["Một chiếc đèn", "Một quả bóng nhỏ hoặc đồng xu", "Một quả bóng to làm Trái Đất"],
           steps: [
-            "Nhờ người lớn bật đèn. Đèn là Mặt Trời của em. Không bao giờ chơi trò này với Mặt Trời thật.",
+            "Nhờ người lớn bật đèn. Đèn là Mặt Trời của bạn. Không bao giờ chơi trò này với Mặt Trời thật.",
             "Giơ quả bóng to ra trước ánh đèn.",
             "Đưa quả bóng nhỏ vào giữa, đến khi bóng của nó in lên quả bóng to.",
             "Ai sống trong vùng bóng ấy sẽ được thấy nhật thực đấy!",
@@ -216,14 +216,14 @@ export const whatIsASolarEclipse = defineTopic({
       explorer: {
         title: "Khi bóng Mặt Trăng chạm vào Trái Đất",
         dek: "Hai kích thước khớp nhau may mắn, ba thiên thể thẳng hàng, và một chiếc bóng chạy vun vút trên mặt đất.",
-        body: "Nhật thực chỉ xảy ra vào ngày trăng mới, khi Mặt Trăng ở giữa Mặt Trời và Trái Đất. Mặt Trời rộng gấp khoảng 400 lần Mặt Trăng, nhưng cũng ở xa hơn khoảng 400 lần. Vì vậy trên bầu trời, trông chúng gần như to bằng nhau.\n\nBóng của Mặt Trăng có hai phần. Ở vùng bóng tối nhỏ chính giữa, Mặt Trời bị che kín. Ở vùng nửa tối rộng và nhạt bên ngoài, em thấy Mặt Trời như bị cắn mất một miếng. Đốm tối quét qua Trái Đất thành một dải hẹp, và mỗi nơi chỉ tối vài phút là cùng.\n\nSao không phải tháng nào cũng có? Vì đường đi của Mặt Trăng nghiêng khoảng 5 độ, nên bóng của nó thường trượt ra ngoài Trái Đất.\n\nQuy tắc quan trọng nhất: không ai được nhìn Mặt Trời khi không có kính xem nhật thực đạt chuẩn. Chỉ một vệt nắng mỏng cũng có thể làm hỏng mắt vĩnh viễn. Kính râm không đủ an toàn. Cũng không được đeo kính xem nhật thực rồi nhìn qua kính thiên văn, ống nhòm hay máy ảnh.",
+        body: "Nhật thực chỉ xảy ra vào ngày trăng mới, khi Mặt Trăng ở giữa Mặt Trời và Trái Đất. Mặt Trời rộng gấp khoảng 400 lần Mặt Trăng, nhưng cũng ở xa hơn khoảng 400 lần. Vì vậy trên bầu trời, trông chúng gần như to bằng nhau.\n\nBóng của Mặt Trăng có hai phần. Ở vùng bóng tối nhỏ chính giữa, Mặt Trời bị che kín. Ở vùng nửa tối rộng và nhạt bên ngoài, bạn thấy Mặt Trời như bị cắn mất một miếng. Đốm tối quét qua Trái Đất thành một dải hẹp, và mỗi nơi chỉ tối vài phút là cùng.\n\nSao không phải tháng nào cũng có? Vì đường đi của Mặt Trăng nghiêng khoảng 5 độ, nên bóng của nó thường trượt ra ngoài Trái Đất.\n\nQuy tắc quan trọng nhất: không ai được nhìn Mặt Trời khi không có kính xem nhật thực đạt chuẩn. Chỉ một vệt nắng mỏng cũng có thể làm hỏng mắt vĩnh viễn. Kính râm không đủ an toàn. Cũng không được đeo kính xem nhật thực rồi nhìn qua kính thiên văn, ống nhòm hay máy ảnh.",
         keyTakeaways: ["Nhật thực chỉ xảy ra vào ngày trăng mới.", "Ở vùng bóng tối, ta thấy nhật thực toàn phần; ở vùng nửa tối, ta thấy nhật thực một phần.", "Không nhìn Mặt Trời nếu thiếu kính xem nhật thực đạt chuẩn, kể cả khi chỉ còn một vệt sáng."],
         didYouKnow: "Tính trung bình, một nơi trên Trái Đất phải đợi khoảng 375 năm mới lại có nhật thực toàn phần.",
         quiz: {
-          question: "Em đang ở vùng nửa tối. Mặt Trời sẽ thế nào?",
+          question: "Bạn đang ở vùng nửa tối. Mặt Trời sẽ thế nào?",
           choices: ["Bị che một phần", "Bị che kín hoàn toàn", "Không có gì thay đổi"],
           correctIndex: 0,
-          explanation: "Ở vùng nửa tối, Mặt Trăng chỉ che một phần Mặt Trời. Muốn nhìn, em vẫn phải có kính xem nhật thực.",
+          explanation: "Ở vùng nửa tối, Mặt Trăng chỉ che một phần Mặt Trời. Muốn nhìn, bạn vẫn phải có kính xem nhật thực.",
         },
         previewQuestion: "Vì sao cùng một ngày mà người ở hai thành phố lại thấy nhật thực khác nhau?",
         tryAtHome: {
@@ -232,7 +232,7 @@ export const whatIsASolarEclipse = defineTopic({
           steps: [
             "Cùng người lớn chọc một lỗ nhỏ, tròn và gọn trên tấm bìa thứ nhất.",
             "Quay lưng về phía Mặt Trời. Không nhìn Mặt Trời, cũng không ghé mắt nhìn qua lỗ.",
-            "Giơ tấm bìa thứ nhất lên sao cho nắng đi qua vai em rồi lọt qua lỗ.",
+            "Giơ tấm bìa thứ nhất lên sao cho nắng đi qua vai bạn rồi lọt qua lỗ.",
             "Hứng đốm sáng tròn nhỏ trên tấm bìa thứ hai. Đó là hình của Mặt Trời! Khi có nhật thực, đốm sáng sẽ khuyết một miếng.",
           ],
         },

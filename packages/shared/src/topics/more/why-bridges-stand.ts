@@ -190,8 +190,8 @@ export const whyBridgesStand = defineTopic({
     vi: {
       kids: {
         title: "Vì sao cầu không bị sập?",
-        dek: "Cây cầu tốt chuyền sức nặng của con đi, cho đến khi mặt đất đỡ lấy.",
-        body: "Thình thịch, thình thịch! Con chạy qua cầu, và cây cầu vẫn đỡ được con. Bằng cách nào nhỉ?\n\nCon thử bắc cây thước qua hai chồng sách rồi ấn vào giữa. Thước cong xuống. Thước dài thì cong nhiều, thước ngắn thì gần như không cong. Vì thế cầu dài thường có nhiều chân, gọi là trụ cầu. Trụ biến một khoảng rộng thành nhiều khoảng nhỏ.\n\nNgười xây cầu còn dùng những hình dáng rất hay. Vòm cong đẩy sức nặng sang hai bên. Dây cáp to khỏe thì treo mặt cầu từ phía trên. Cuối cùng, mặt đất đỡ tất cả.",
+        dek: "Cây cầu tốt chuyền sức nặng của bạn đi, cho đến khi mặt đất đỡ lấy.",
+        body: "Thình thịch, thình thịch! Bạn chạy qua cầu, và cây cầu vẫn đỡ được bạn. Bằng cách nào nhỉ?\n\nBạn thử bắc cây thước qua hai chồng sách rồi ấn vào giữa. Thước cong xuống. Thước dài thì cong nhiều, thước ngắn thì gần như không cong. Vì thế cầu dài thường có nhiều chân, gọi là trụ cầu. Trụ biến một khoảng rộng thành nhiều khoảng nhỏ.\n\nNgười xây cầu còn dùng những hình dáng rất hay. Vòm cong đẩy sức nặng sang hai bên. Dây cáp to khỏe thì treo mặt cầu từ phía trên. Cuối cùng, mặt đất đỡ tất cả.",
         keyTakeaways: [
           "Khoảng trống càng rộng, cầu càng dễ cong.",
           "Trụ cầu chia khoảng rộng thành các khoảng nhỏ.",
@@ -218,7 +218,7 @@ export const whyBridgesStand = defineTopic({
       explorer: {
         title: "Nén, kéo và đứng vững",
         dek: "Cây cầu nào cũng phải chống lại hai lực, và mỗi loại cầu có một cách riêng.",
-        body: "Đặt vật nặng lên một thanh dầm, dầm cong xuống. Mặt trên bị ép lại, gọi là chịu nén. Mặt dưới bị căng ra, gọi là chịu kéo. Khoảng cách giữa hai trụ càng dài thì càng gay go. Với cùng vật nặng đặt ở giữa, khoảng cách tăng gấp đôi khiến dầm võng gấp tám lần. Còn làm dầm dày gấp đôi thì độ võng chỉ còn một phần tám.\n\nNhờ đó em hiểu được hình dáng của các cây cầu. Giàn cầu thay thanh dầm đặc bằng nhiều hình tam giác, vì tam giác không thể bị đẩy méo nếu độ dài các cạnh giữ nguyên. Cầu vòm biến gần hết sức nặng thành lực nén, rất hợp với đá. Cầu treo thì treo mặt cầu vào những sợi cáp thép lớn bị kéo căng, còn hai tháp cầu chịu nén.\n\nCầu dầm đơn giản và rẻ nên hay dùng cho khoảng ngắn. Cầu vòm vươn được xa hơn. Với những khoảng rộng nhất, kỹ sư dùng dây cáp để treo mặt cầu.",
+        body: "Đặt vật nặng lên một thanh dầm, dầm cong xuống. Mặt trên bị ép lại, gọi là chịu nén. Mặt dưới bị căng ra, gọi là chịu kéo. Khoảng cách giữa hai trụ càng dài thì càng gay go. Với cùng vật nặng đặt ở giữa, khoảng cách tăng gấp đôi khiến dầm võng gấp tám lần. Còn làm dầm dày gấp đôi thì độ võng chỉ còn một phần tám.\n\nNhờ đó bạn hiểu vì sao các cây cầu có hình dáng như vậy. Giàn cầu thay thanh dầm đặc bằng nhiều hình tam giác, vì tam giác không thể bị đẩy méo nếu độ dài các cạnh giữ nguyên. Cầu vòm biến gần hết sức nặng thành lực nén, rất hợp với đá. Cầu treo thì treo mặt cầu vào những sợi cáp thép lớn bị kéo căng, còn hai tháp cầu chịu nén.\n\nCầu dầm đơn giản và rẻ nên hay dùng cho khoảng ngắn. Cầu vòm vươn được xa hơn. Với những khoảng rộng nhất, kỹ sư dùng dây cáp để treo mặt cầu.",
         keyTakeaways: [
           "Dầm cầu khi chịu tải bị nén ở trên và bị kéo ở dưới.",
           "Với cùng vật nặng ở giữa, nhịp dài gấp đôi thì võng gấp tám.",
@@ -252,7 +252,7 @@ export const whyBridgesStand = defineTopic({
           "Độ võng tăng theo lập phương chiều dài nhịp và giảm theo lập phương chiều cao dầm.",
           "Cầu dùng dây cáp có nhịp dài nhất vì thép chịu kéo rất tốt.",
         ],
-        didYouKnow: "Cầu Mỹ Thuận bắc qua sông Tiền, một nhánh lớn của sông Mê Công. Đây là cây cầu đầu tiên nối Tiền Giang với Vĩnh Long.",
+        didYouKnow: "Cầu Mỹ Thuận bắc qua sông Tiền, một nhánh lớn của sông Mê Công. Đây là cây cầu đầu tiên nối Tiền Giang (nay thuộc Đồng Tháp) với Vĩnh Long.",
         quiz: {
           question: "Vì sao cốt thép được đặt gần đáy dầm bê tông?",
           choices: ["Để dầm nặng hơn", "Để chịu lực kéo, chỗ bê tông yếu", "Để bê tông luôn khô"],

@@ -10,7 +10,7 @@ export const whatIsASolarEclipse = defineWonder({
     question: t("The Sun is about 400 times wider than the Moon. How can the Moon hide it?", "Mặt Trời rộng gấp khoảng 400 lần Mặt Trăng. Sao Mặt Trăng che được nó?"),
     choices: [t("The Moon is also much closer to us", "Mặt Trăng ở gần ta hơn rất nhiều"), t("The Moon swells up", "Mặt Trăng phồng to ra"), t("The Sun shrinks for a while", "Mặt Trời co lại một lúc")],
     correct: 0,
-    why: t("The Sun is 400 times wider, but also about 400 times farther away. In the sky they look the same size!", "Mặt Trời rộng gấp 400 lần, nhưng cũng ở xa hơn khoảng 400 lần. Nhìn từ đây, hai bên to bằng nhau!"),
+    why: t("The Sun is 400 times wider, but also about 400 times farther away. In the sky they look the same size!", "Mặt Trời rộng gấp 400 lần, nhưng cũng ở xa hơn khoảng 400 lần. Nhìn từ đây, trông hai bên to bằng nhau!"),
   },
   lab: {
     engine: "orbit",

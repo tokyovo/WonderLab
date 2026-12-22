@@ -55,7 +55,7 @@ export const whatIsGravity = defineWonder({
       question: t("An astronaut drops a hammer and a feather on the Moon, where there is no air. Which lands first?", "Trên Mặt Trăng không có không khí, phi hành gia thả một cái búa và một chiếc lông chim. Cái nào chạm đất trước?"),
       choices: [t("The hammer", "Cái búa"), t("The feather", "Chiếc lông chim"), t("Both land together", "Cả hai cùng lúc")],
       correct: 2,
-      why: t("Gravity speeds everything up equally. On Earth, only air slows the feather. Apollo 15 really tried it!", "Lực hấp dẫn làm mọi vật rơi nhanh dần như nhau. Ở Trái Đất, không khí mới cản chiếc lông. Phi hành đoàn Apollo 15 đã thử thật!"),
+      why: t("Gravity speeds everything up equally. On Earth, only air slows the feather. Apollo 15 really tried it!", "Lực hấp dẫn làm mọi vật rơi nhanh dần như nhau. Trên Trái Đất, chiếc lông rơi chậm là do không khí cản lại. Phi hành đoàn Apollo 15 đã thử thật!"),
     },
   ],
   badge: t("Gravity Master", "Bậc thầy lực hấp dẫn"),

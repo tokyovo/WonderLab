@@ -36,12 +36,12 @@ export const whyBreadRises = defineTopic({
     {
       id: "fermentation",
       term: { en: "fermentation", vi: "lên men" },
-      explanation: { en: "The way yeast gets energy from sugar without oxygen, making carbon dioxide and alcohol.", vi: "Cách men lấy năng lượng từ đường khi không có oxy, đồng thời tạo ra khí cacbonic và rượu." },
+      explanation: { en: "The way yeast gets energy from sugar without oxygen, making carbon dioxide and alcohol.", vi: "Cách men lấy năng lượng từ đường khi không có oxygen, đồng thời tạo ra khí carbon dioxide và rượu." },
     },
     {
       id: "carbon-dioxide",
-      term: { en: "carbon dioxide", vi: "khí cacbonic" },
-      explanation: { en: "The gas that puffs up dough. You breathe it out too.", vi: "Khí làm bột phồng lên. Khi thở ra, con cũng thở ra khí này." },
+      term: { en: "carbon dioxide", vi: "khí carbon dioxide" },
+      explanation: { en: "The gas that puffs up dough. You breathe it out too.", vi: "Khí làm bột phồng lên. Bạn cũng thở ra khí này. Nhiều người còn gọi nó là khí cacbonic." },
     },
     {
       id: "gluten",
@@ -194,7 +194,7 @@ export const whyBreadRises = defineTopic({
       kids: {
         title: "Vì sao bánh mì phồng lên?",
         dek: "Những người thợ tí hon còn sống làm bột đầy khí.",
-        body: "Con bóp thử lát bánh mì xem. Mềm ơi là mềm, lại đầy lỗ nhỏ. Ai đã tạo ra những lỗ ấy?\n\nĐó là men nở! Men là sinh vật sống, bé đến mức con không nhìn thấy được từng con một. Người thợ trộn men với bột mì và nước. Men ăn đường ở trong bột rồi nhả ra khí, giống như ợ hơi những cái tí xíu.\n\nCục bột rất dẻo nên giữ khí lại, như có vô số quả bóng nhỏ bên trong. Phồng! Bột to dần lên.\n\nVào lò nóng, bột cứng lại. Khí bay đi mất, còn các lỗ nhỏ thì ở lại.",
+        body: "Bạn bóp thử lát bánh mì xem. Mềm ơi là mềm, lại đầy lỗ nhỏ. Ai đã tạo ra những lỗ ấy?\n\nĐó là men nở! Men là sinh vật sống, bé đến mức bạn không nhìn thấy được từng con một. Người thợ trộn men với bột mì và nước. Men ăn đường ở trong bột rồi nhả ra khí, giống như ợ hơi những cái tí xíu.\n\nCục bột rất dẻo nên giữ khí lại, như có vô số quả bóng nhỏ bên trong. Phồng! Bột to dần lên.\n\nVào lò nóng, bột cứng lại. Khí bay đi mất, còn các lỗ nhỏ thì ở lại.",
         keyTakeaways: [
           "Men nở là một sinh vật sống tí hon.",
           "Men ăn đường và nhả ra khí.",
@@ -222,9 +222,9 @@ export const whyBreadRises = defineTopic({
       explorer: {
         title: "Tấm lưới đầy khí",
         dek: "Bánh mì cần cùng lúc hai thứ: một thứ tạo khí và một thứ giữ khí.",
-        body: "Men nở là loại nấm chỉ gồm một tế bào. Men khô đang ngủ. Có nước ấm và thức ăn, nó tỉnh dậy. Nó hấp thụ đường rồi biến thành khí cacbonic và một chút rượu. Quá trình này gọi là lên men.\n\nChỉ có khí thôi thì khí sẽ bay mất. Lúc này bột mì vào cuộc. Khi bột mì gặp nước, hai loại protein trong bột kết lại thành gluten, một mạng lưới vừa co giãn vừa chắc. Nhào bột giúp các sợi xếp ngay ngắn, nhờ vậy lưới giữ được bọt khí đang lớn dần.\n\nNhiệt độ quyết định nhanh hay chậm. Trong tủ lạnh men gần như không làm gì, ở khoảng 30 đến 35 °C men khỏe nhất, còn khoảng 60 °C thì men chết. Thợ làm bánh thường giữ bột mát hơn mức nhanh nhất một chút, vì bột nở chậm thì bánh thơm ngon hơn.\n\nVào lò, bột vọt lên một lần cuối. Người ta gọi đó là độ nở trong lò. Sau đó, sức nóng làm các vách quanh bọt khí cứng lại.",
+        body: "Men nở là loại nấm chỉ gồm một tế bào. Men khô đang ngủ. Có nước ấm và thức ăn, nó tỉnh dậy. Nó hấp thụ đường rồi biến thành khí carbon dioxide và một chút rượu. Quá trình này gọi là lên men.\n\nChỉ có khí thôi thì khí sẽ bay mất. Lúc này bột mì vào cuộc. Khi bột mì gặp nước, hai loại protein trong bột kết lại thành gluten, một mạng lưới vừa co giãn vừa chắc. Nhào bột giúp các sợi xếp ngay ngắn, nhờ vậy lưới giữ được bọt khí đang lớn dần.\n\nNhiệt độ quyết định nhanh hay chậm. Trong tủ lạnh men gần như không làm gì, ở khoảng 30 đến 35 °C men khỏe nhất, còn khoảng 60 °C thì men chết. Thợ làm bánh thường giữ bột mát hơn mức nhanh nhất một chút, vì bột nở chậm thì bánh thơm ngon hơn.\n\nVào lò, bột vọt lên một lần cuối. Người ta gọi đó là độ nở trong lò. Sau đó, sức nóng làm các vách quanh bọt khí cứng lại.",
         keyTakeaways: [
-          "Lên men biến đường thành khí cacbonic và rượu.",
+          "Lên men biến đường thành khí carbon dioxide và rượu.",
           "Gluten là mạng lưới dẻo dai giữ khí lại.",
           "Men làm việc tốt nhất khi ấm và chết ở khoảng 60 °C.",
         ],
@@ -248,9 +248,9 @@ export const whyBreadRises = defineTopic({
         },
       },
       adult: {
-        title: "Bánh mì: khối bọt sống được làm đông lại",
+        title: "Bánh mì: một khối bọt sống đông cứng lại",
         dek: "Men tạo khí, gluten giữ khí, còn lò nướng biến khối bọt thành ổ bánh.",
-        body: "Bột bánh mì là một khối bọt mà bạn giúp nó lớn lên. Men cung cấp khí. Nó phân giải đường, nhả ra khí cacbonic và rượu. Một phần đường có sẵn trong công thức, phần khác do các enzym tách ra từ tinh bột trong bột mì. Trong mẻ bột thông thường, men không có đủ thời gian để sinh sôi. Bột nở gần như hoàn toàn nhờ khí do chính lượng men bạn cho vào tạo ra.\n\nGluten làm nên các vách ngăn. Nước giúp hai loại protein của lúa mì là glutenin và gliadin kết thành mạng lưới đàn hồi, còn nhào hoặc gấp bột làm mạng lưới chắc hơn. Nếu ủ quá lâu, vách căng đến vỡ và ổ bánh xẹp xuống.\n\nNhiệt độ là tay lái chính của thợ làm bánh. Men lên men nhanh nhất ở khoảng 30 đến 35 °C, nhưng hương vị lại phát triển tốt hơn khi bột mát. Ủ qua đêm trong tủ lạnh làm men chậm lại và cho hương vị phong phú hơn.\n\nTrong lò, nhiều việc nối tiếp nhau xảy ra. Men tăng tốc rồi chết ở khoảng 60 °C. Khí nở ra, một phần nước hóa hơi, tạo nên cú phồng nhanh trong lò. Tinh bột trương lên, protein đông lại nên ruột bánh giữ được hình dạng. Vỏ bánh khô đi và ngả vàng nâu. Ổ bánh mì đơn giản chín khi tâm bánh đạt khoảng 91 đến 97 °C.\n\nỞ Việt Nam, ổ bánh mì dài kiểu Pháp theo chân người Pháp vào từ thế kỷ 19. Đến những năm 1950, Sài Gòn đã biến nó thành món bánh mì kẹp của riêng mình.",
+        body: "Bột bánh mì là một khối bọt mà bạn giúp nó lớn lên. Men cung cấp khí. Nó phân giải đường, nhả ra khí carbon dioxide và rượu. Một phần đường có sẵn trong công thức, phần khác do các enzyme tách ra từ tinh bột trong bột mì. Trong mẻ bột thông thường, men không có đủ thời gian để sinh sôi. Bột nở gần như hoàn toàn nhờ khí do chính lượng men bạn cho vào tạo ra.\n\nGluten làm nên các vách ngăn. Nước giúp hai loại protein của lúa mì là glutenin và gliadin kết thành mạng lưới đàn hồi, còn nhào hoặc gấp bột làm mạng lưới chắc hơn. Nếu ủ quá lâu, vách căng đến vỡ và ổ bánh xẹp xuống.\n\nNhiệt độ là công cụ chính của thợ làm bánh. Men lên men nhanh nhất ở khoảng 30 đến 35 °C, nhưng hương vị lại phát triển tốt hơn khi bột mát. Ủ qua đêm trong tủ lạnh làm men chậm lại và cho hương vị phong phú hơn.\n\nTrong lò, nhiều việc nối tiếp nhau xảy ra. Men tăng tốc rồi chết ở khoảng 60 °C. Khí nở ra, một phần nước hóa hơi, tạo nên cú phồng nhanh trong lò. Tinh bột trương lên, protein đông lại nên ruột bánh giữ được hình dạng. Vỏ bánh khô đi và ngả vàng nâu. Ổ bánh mì đơn giản chín khi tâm bánh đạt khoảng 91 đến 97 °C.\n\nỞ Việt Nam, ổ bánh mì dài kiểu Pháp theo chân người Pháp vào từ thế kỷ 19. Đến những năm 1950, Sài Gòn đã biến nó thành món bánh mì kẹp của riêng mình.",
         keyTakeaways: [
           "Bột là một khối bọt: men tạo khí, gluten dựng vách.",
           "Bột nở chậm ở chỗ mát thì bánh nhiều hương vị hơn.",
@@ -267,10 +267,10 @@ export const whyBreadRises = defineTopic({
       },
       deep_dive: {
         title: "Từ lên men đến ruột bánh: vật lý và sinh học của một ổ bánh mì",
-        dek: "Chuyển hóa không cần oxy, mạng lưới vừa nhớt vừa đàn hồi, và khối bọt hóa thành miếng xốp đúng lúc.",
-        body: "Men bánh mì, tên khoa học là Saccharomyces cerevisiae, dùng hết oxy trong bột chỉ vài phút sau khi trộn. Từ đó nó chuyển sang lên men: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Men chỉ hấp thụ được những phân tử đường nhỏ, nên enzym của bột mì và của men phải cắt nhỏ tinh bột và các loại đường lớn trước. Muối làm chậm quá trình này vì hút nước ra khỏi tế bào men theo cơ chế thẩm thấu.\n\nBọt khí mới hiếm khi tự nhiên xuất hiện. Khi trộn, những túi không khí tí hon bị cuốn vào bột. Khí cacbonic ban đầu tan trong nước của khối bột, sau đó đi vào các túi khí ấy và làm chúng lớn lên. Đấm hoặc gấp bột sẽ chia nhỏ các bọt lớn, đồng thời phân bố lại men và thức ăn của men.\n\nVách của bọt có tính nhớt đàn hồi, nghĩa là vừa chảy được vừa co lại được. Glutenin tạo thành mạng lưới lớn nhờ các cầu nối đisunfua và cho tính đàn hồi. Gliadin giúp bột chảy và giãn. Mạng quá yếu thì khí thoát ra. Mạng quá chắc thì bột khó nở.\n\nKhi nướng, nhiều biến đổi diễn ra chồng lên nhau. Lúc đầu men hoạt động nhanh hơn, đến khoảng 47 đến 55 °C thì rất chậm, và khoảng 60 °C thì ngừng hẳn. Khí nở ra, khí cacbonic hòa tan thoát khỏi nước, rượu và nước bay hơi. Một tính toán đã công bố cho rằng hơi nước đóng góp chừng 60 phần trăm độ nở trong lò. Hạt tinh bột bắt đầu trương từ khoảng 55 °C trở lên, tùy loại cây và lượng nước, còn protein thì đông lại. Sau đó vách giữa các bọt vỡ ra, khối bọt kín trở thành miếng xốp thông nhau. Nếu điều này xảy ra khi vách chưa đủ cứng, ổ bánh sẽ xẹp.\n\nBề mặt bánh đi theo con đường riêng. Khi đã khô, nó nóng hơn ruột bánh ẩm rất nhiều, và phản ứng Maillard giữa axit amin với đường tạo ra màu nâu cùng vô số mùi thơm. Ruột bánh vẫn trắng vì nước giữ nhiệt độ ở đó không vượt quá khoảng 100 °C.\n\nTrò chơi trong ứng dụng cho thấy từng giai đoạn ngay tức thì. Trong lò thật, nhiệt đi dần từ ngoài vào trong, nên vỏ bánh có thể đã vàng mà tâm bánh vẫn chưa chín.",
+        dek: "Chuyển hóa không cần oxygen, mạng lưới vừa nhớt vừa đàn hồi, và khối bọt hóa thành miếng xốp đúng lúc.",
+        body: "Men bánh mì, tên khoa học là Saccharomyces cerevisiae, dùng hết oxygen trong bột chỉ vài phút sau khi trộn. Từ đó nó chuyển sang lên men: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Men chỉ hấp thụ được những phân tử đường nhỏ, nên enzyme của bột mì và của men phải cắt nhỏ tinh bột và các loại đường lớn trước. Muối làm chậm quá trình này vì hút nước ra khỏi tế bào men theo cơ chế thẩm thấu.\n\nBọt khí mới hiếm khi tự nhiên xuất hiện. Khi trộn, những túi không khí tí hon bị cuốn vào bột. Khí carbon dioxide ban đầu tan trong nước của khối bột, sau đó đi vào các túi khí ấy và làm chúng lớn lên. Đấm hoặc gấp bột sẽ chia nhỏ các bọt lớn, đồng thời phân bố lại men và thức ăn của men.\n\nVách của bọt có tính nhớt đàn hồi, nghĩa là vừa chảy được vừa co lại được. Glutenin tạo thành mạng lưới lớn nhờ các cầu nối disulfide và cho tính đàn hồi. Gliadin giúp bột chảy và giãn. Mạng quá yếu thì khí thoát ra. Mạng quá chắc thì bột khó nở.\n\nKhi nướng, nhiều biến đổi diễn ra chồng lên nhau. Lúc đầu men hoạt động nhanh hơn, đến khoảng 47 đến 55 °C thì rất chậm, và khoảng 60 °C thì ngừng hẳn. Khí nở ra, khí carbon dioxide hòa tan thoát khỏi nước, rượu và nước bay hơi. Một tính toán đã công bố cho rằng hơi nước đóng góp chừng 60 phần trăm độ nở trong lò. Hạt tinh bột bắt đầu trương từ khoảng 55 °C trở lên, tùy loại cây và lượng nước, còn protein thì đông lại. Sau đó vách giữa các bọt vỡ ra, khối bọt kín trở thành miếng xốp thông nhau. Nếu điều này xảy ra khi vách chưa đủ cứng, ổ bánh sẽ xẹp.\n\nBề mặt bánh đi theo con đường riêng. Khi đã khô, nó nóng hơn ruột bánh ẩm rất nhiều, và phản ứng Maillard giữa amino acid với đường tạo ra màu nâu cùng vô số mùi thơm. Ruột bánh vẫn trắng vì nước giữ nhiệt độ ở đó không vượt quá khoảng 100 °C.\n\nTrò chơi trong ứng dụng cho thấy từng giai đoạn ngay tức thì. Trong lò thật, nhiệt đi dần từ ngoài vào trong, nên vỏ bánh có thể đã vàng mà tâm bánh vẫn chưa chín.",
         keyTakeaways: [
-          "Trong bột, men chủ yếu lên men không cần oxy và hầu như không sinh sôi.",
+          "Trong bột, men chủ yếu lên men không cần oxygen và hầu như không sinh sôi.",
           "Bọt khí lớn lên từ những túi không khí bị cuốn vào khi trộn.",
           "Bánh ngon khi khối bọt kín hóa thành miếng xốp đúng lúc vách bọt cứng lại.",
         ],

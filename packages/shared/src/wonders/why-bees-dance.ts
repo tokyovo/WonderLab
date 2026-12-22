@@ -9,7 +9,7 @@ export const whyBeesDance = defineWonder({
   color: "ember",
   icon: "🐝",
   title: t("Dance Me a Map", "Điệu nhảy chỉ đường"),
-  hook: t("Be a bee. Tell your sisters where the flowers are, without a word.", "Hãy làm ong và chỉ cho chị em chỗ có hoa mà không nói lời nào."),
+  hook: t("Be a bee. Tell your sisters where the flowers are, without a word.", "Hãy làm một cô ong và chỉ cho chị em chỗ có hoa mà không nói lời nào."),
   guess: {
     question: t("It is dark inside the hive. A bee dances straight up the wall of honeycomb. What is she saying?", "Trong tổ tối om. Một cô ong nhảy thẳng lên trên vách tổ. Cô đang nói gì?"),
     choices: [t("“The flowers are up in a tree”", "“Hoa ở trên cây cao”"), t("“I'm happy to be home”", "“Về nhà vui quá”"), t("“Fly toward the Sun”", "“Hãy bay về phía Mặt Trời”")],
@@ -42,7 +42,7 @@ export const whyBeesDance = defineWonder({
   story: [
     { icon: "8️⃣", title: t("A dance shaped like an 8", "Điệu nhảy hình số 8"), body: t("The bee runs forward, shaking her tail and buzzing. She circles back and runs again. The shaking part is the message. Longer shaking means farther flowers.", "Cô ong chạy tới, vừa lắc bụng vừa vo ve. Rồi cô vòng lại và chạy tiếp. Đoạn lắc chính là lời nhắn. Lắc càng lâu, hoa càng xa.") },
     { icon: "⏱️", title: t("One second, one kilometer", "Một giây, một ki-lô-mét"), body: t("For the western honey bee, one second of waggling means about one kilometer. For flowers very near the hive, the bee just runs in little circles: “Look close to home!”", "Với ong mật phương Tây, lắc một giây nghĩa là khoảng một ki-lô-mét. Nếu hoa ở ngay gần tổ, ong chỉ chạy thành vòng tròn nhỏ: “Tìm quanh nhà nhé!”") },
-    { icon: "👃", title: t("Smell finishes the job", "Mùi hương dẫn nốt đường"), body: t("The dance brings bees to the right area, not to one flower. The dancer carries the flower's smell, and she shares a taste. Then noses do the rest.", "Điệu nhảy đưa ong đến đúng khu vực, chứ không đến tận từng bông. Cô ong nhảy mang theo mùi hoa và cho bạn nếm thử mật. Đến nơi, ong tìm theo mùi.") },
+    { icon: "👃", title: t("Smell finishes the job", "Mùi hương dẫn nốt đường"), body: t("The dance brings bees to the right area, not to one flower. The dancer carries the flower's smell, and she shares a taste. Then noses do the rest.", "Điệu nhảy đưa ong đến đúng khu vực, chứ không đến tận từng bông. Cô ong nhảy mang theo mùi hoa và cho chị em nếm thử mật. Đến nơi, ong tìm theo mùi.") },
     { icon: "🎓", title: t("Dance school", "Trường dạy nhảy"), body: t("Young bees follow older dancers before they try. Scientists raised bees with no teacher. Those bees still danced, but they made more mistakes.", "Ong trẻ đi theo các cô ong lớn trước khi tự nhảy. Các nhà khoa học thử nuôi ong không có cô giáo. Chúng vẫn nhảy, nhưng sai nhiều hơn.") },
   ],
   prove: [

@@ -5,7 +5,7 @@ export const whatDnaDoes = defineWonder({
   color: "ocean",
   icon: "🧬",
   title: t("The Recipe Messenger", "Người đưa công thức"),
-  hook: t("Your cells cook from a secret recipe book. Get the order right!", "Tế bào của bạn nấu theo cuốn sách bí mật. Hãy xếp đúng thứ tự!"),
+  hook: t("Your cells cook from a secret recipe book. Get the order right!", "Tế bào của bạn nấu theo sách công thức bí mật. Hãy xếp đúng thứ tự!"),
   guess: {
     question: t("DNA is kept in the middle of the cell. The builders work outside. How do they get the recipe?", "DNA nằm giữa tế bào, còn thợ xây làm việc bên ngoài. Thợ lấy công thức bằng cách nào?"),
     choices: [t("A small copy is sent out", "Một bản chép nhỏ được gửi ra"), t("The DNA travels out to them", "DNA tự đi ra gặp thợ"), t("They know it by heart", "Thợ đã thuộc lòng")],

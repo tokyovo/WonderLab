@@ -53,10 +53,10 @@ export const whyDidLakeNyosExplode = defineTopic({
     },
     {
       id: "carbon-dioxide",
-      term: { en: "carbon dioxide (CO₂)", vi: "khí cacbonic (CO₂)" },
+      term: { en: "carbon dioxide (CO₂)", vi: "khí carbon dioxide (CO₂)" },
       explanation: {
         en: "A colorless gas that we breathe out and that makes drinks fizzy. It is about one and a half times as heavy as air, so it can pool in low places.",
-        vi: "Chất khí không màu mà mình thở ra, cũng là khí làm nước ngọt sủi bọt. Nó nặng hơn không khí khoảng một lần rưỡi, nên có thể đọng lại ở chỗ trũng.",
+        vi: "Còn gọi là khí cacbonic. Đây là chất khí không màu mà ta thở ra, cũng là khí làm nước ngọt sủi bọt. Nó nặng hơn không khí khoảng một lần rưỡi, nên có thể đọng lại ở chỗ trũng.",
       },
     },
     {
@@ -72,7 +72,7 @@ export const whyDidLakeNyosExplode = defineTopic({
       term: { en: "stratification", vi: "sự phân tầng" },
       explanation: {
         en: "When a lake's water settles into layers of different density or temperature that rarely mix with each other.",
-        vi: "Hiện tượng nước hồ chia thành các tầng có tỷ trọng hoặc nhiệt độ khác nhau, hiếm khi trộn lẫn vào nhau.",
+        vi: "Hiện tượng nước hồ chia thành các tầng có tỉ trọng hoặc nhiệt độ khác nhau, hiếm khi trộn lẫn vào nhau.",
       },
     },
     {
@@ -93,7 +93,7 @@ export const whyDidLakeNyosExplode = defineTopic({
     vi: {
       myth: "Hồ Nyos phát nổ vì ngọn núi lửa bên dưới phun ra lửa và dung nham.",
       reality:
-        "Không hề có dung nham hay ngọn lửa nào. Phần lớn các nhà khoa học cho rằng khí cacbonic từ sâu dưới lòng đất đã âm thầm tích tụ trong tầng nước đáy hồ suốt nhiều năm, rồi thoát ra khỏi nước cùng một lúc, giống như mở bật nắp một chai nước ngọt vừa bị lắc.",
+        "Không hề có dung nham hay ngọn lửa nào. Phần lớn các nhà khoa học cho rằng khí carbon dioxide từ sâu dưới lòng đất đã âm thầm tích tụ trong tầng nước đáy hồ suốt nhiều năm, rồi thoát ra khỏi nước cùng một lúc, giống như mở bật nắp một chai nước ngọt vừa bị lắc.",
     },
   },
   prediction: {
@@ -117,7 +117,7 @@ export const whyDidLakeNyosExplode = defineTopic({
       ],
       correctIndex: 1,
       explanation:
-        "Áp suất càng cao, nước càng giữ được nhiều khí hòa tan, nên tầng nước sâu của hồ Nyos có thể chứa một lượng khí cacbonic khổng lồ.",
+        "Áp suất càng cao, nước càng giữ được nhiều khí hòa tan, nên tầng nước sâu của hồ Nyos có thể chứa một lượng khí carbon dioxide khổng lồ.",
     },
   },
   coReadPrompts: {
@@ -267,9 +267,9 @@ export const whyDidLakeNyosExplode = defineTopic({
       kids: {
         title: "Làm sao một cái hồ lại có thể phát nổ?",
         dek: "Sâu dưới một cái hồ ở Cameroon, rất nhiều khí bị nhốt trong nước, giống bọt ga trong chai nước ngọt còn đóng nắp.",
-        body: "Hồ Nyos là một hồ nước xanh yên ả ở Cameroon, một đất nước ở châu Phi. Hồ nằm gọn trong miệng hình cái bát của một ngọn núi lửa cũ. Sâu dưới lòng đất, núi lửa vẫn nhả ra một loại khí tên là khí cacbonic. Đó chính là khí làm nước ngọt có ga sủi bọt, và cũng là khí mà con thở ra mỗi ngày.\n\nKhí ấy rỉ lên đáy hồ. Ở dưới đó, cả khối nước phía trên đè xuống rất mạnh, nên khí cứ thế tan lẫn trong nước, như bọt ga trốn trong chai nước ngọt chưa mở nắp. Tầng nước sâu này gần như chẳng bao giờ trộn với lớp nước bên trên. Vậy là năm này qua năm khác, khí bị nhốt lại ngày một nhiều.\n\nNăm 1986, có điều gì đó đã khuấy động lòng hồ, và khí ùa ra cùng một lúc, giống như mở một chai nước ngọt vừa bị lắc mạnh. Khí này nặng hơn không khí nên tràn xuống các thung lũng. Thật buồn là nhiều người và con vật sống quanh đó đã qua đời. Ngày nay, các nhà khoa học đã đặt những đường ống dài xuống lòng hồ. Nhờ chúng, khí được thoát ra từ từ và an toàn, thành một vòi nước sủi bọt phun cao.",
+        body: "Hồ Nyos là một hồ nước xanh yên ả ở Cameroon, một đất nước ở châu Phi. Hồ nằm gọn trong miệng hình cái bát của một ngọn núi lửa cũ. Sâu dưới lòng đất, núi lửa vẫn nhả ra một loại khí tên là carbon dioxide (khí cacbonic). Đó chính là khí làm nước ngọt có ga sủi bọt, và cũng là khí mà bạn thở ra mỗi ngày.\n\nKhí ấy rỉ lên đáy hồ. Ở dưới đó, cả khối nước phía trên đè xuống rất mạnh, nên khí cứ thế tan lẫn trong nước, như bọt ga trốn trong chai nước ngọt chưa mở nắp. Tầng nước sâu này gần như chẳng bao giờ trộn với lớp nước bên trên. Vậy là năm này qua năm khác, khí bị nhốt lại ngày một nhiều.\n\nNăm 1986, có điều gì đó đã khuấy động lòng hồ, và khí ùa ra cùng một lúc, giống như mở một chai nước ngọt vừa bị lắc mạnh. Khí này nặng hơn không khí nên tràn xuống các thung lũng. Thật buồn là nhiều người và con vật sống quanh đó đã qua đời. Ngày nay, các nhà khoa học đã đặt những đường ống dài xuống lòng hồ. Nhờ chúng, khí được thoát ra từ từ và an toàn, thành một vòi nước sủi bọt phun cao.",
         keyTakeaways: [
-          "Khí cacbonic từ sâu dưới lòng đất rỉ lên đáy hồ Nyos.",
+          "Khí carbon dioxide từ sâu dưới lòng đất rỉ lên đáy hồ Nyos.",
           "Nước sâu bị lớp nước bên trên đè xuống nên giữ được rất nhiều khí, giống chai nước ngọt còn đóng nắp.",
           "Ngày nay, những đường ống giúp khí thoát ra từ từ để giữ an toàn cho mọi người.",
         ],
@@ -277,10 +277,10 @@ export const whyDidLakeNyosExplode = defineTopic({
           "Đường ống ở hồ Nyos gần như tự chạy. Chỉ cần nước bắt đầu dâng lên trong ống, bọt khí sủi ra sẽ tiếp tục đẩy nước lên cao, tạo thành vòi phun mà không cần máy bơm.",
         quiz: {
           question: "Thứ gì đã bị nhốt trong tầng nước sâu của hồ Nyos?",
-          choices: ["Dung nham nóng chảy", "Rất nhiều cá nhỏ", "Một loại khí tên là khí cacbonic"],
+          choices: ["Dung nham nóng chảy", "Rất nhiều cá nhỏ", "Một loại khí tên là carbon dioxide"],
           correctIndex: 2,
           explanation:
-            "Khí cacbonic từ sâu dưới lòng đất hòa tan trong tầng nước đáy, giống bọt ga trong chai còn đóng nắp.",
+            "Khí carbon dioxide từ sâu dưới lòng đất hòa tan trong tầng nước đáy, giống bọt ga trong chai còn đóng nắp.",
         },
         previewQuestion: "Đoán xem: điều gì có thể khiến một cái hồ đang yên ả bỗng bùng lên?",
         tryAtHome: {
@@ -301,15 +301,15 @@ export const whyDidLakeNyosExplode = defineTopic({
       },
       explorer: {
         title: "Cái hồ nín thở",
-        dek: "Các tầng nước ở hồ Nyos đã giữ chặt khí cacbonic từ núi lửa suốt nhiều năm, cho đến khi tất cả thoát ra cùng một lúc.",
-        body: "Hồ Nyos nằm trong một miệng núi lửa kiểu maar ở vùng tây bắc Cameroon. Hồ sâu khoảng 200 mét, và tầng nước đáy liên tục nhận khí cacbonic (CO₂) từ magma nằm sâu bên dưới, có lẽ theo các mạch nước rỉ lên từ đáy hồ. Ở nhiều hồ khác, khí như vậy hẳn đã sủi lên rồi bay đi. Ở Nyos thì không, vì hai điều trong vật lý.\n\nĐiều thứ nhất là độ hòa tan. Chất khí hòa tan tốt hơn khi áp suất cao, và trong nước mát tốt hơn trong nước ấm. Ở đáy hồ Nyos, sức nặng của 200 mét nước phía trên ép khí tan vào nước, giống như nắp chai giữ ga bên trong. Điều thứ hai là sự phân tầng. Tầng nước sâu chứa đầy khí và khoáng chất hòa tan nên đặc hơn lớp nước bên trên. Ở vùng nhiệt đới không có mùa đông lạnh giá làm nguội mặt hồ và khơi lên sự xáo trộn, các tầng nước gần như không bao giờ đảo lộn vào nhau. Vậy là năm này qua năm khác, CO₂ cứ tích tụ ở tầng đáy.\n\nTối ngày 21 tháng 8 năm 1986, có điều gì đó đã phá vỡ thế cân bằng ấy. Khi một phần nước sâu bị đẩy lên, áp suất đè lên nó giảm, bọt khí hình thành, và dòng nước sủi bọt lại càng dâng nhanh hơn, kéo theo thêm nước giàu khí từ bên dưới. Một đám mây CO₂ khổng lồ bùng ra từ mặt hồ. Vì nặng hơn không khí, nó tràn xuống những thung lũng gần đó và phủ lên các ngôi làng, khiến khoảng 1.700 người cùng hàng nghìn gia súc thiệt mạng. Các nhà khoa học vẫn tranh luận về nguyên nhân khơi mào: một vụ sạt lở đất, nước mưa lạnh chìm xuống, hay một xáo trộn nào khác.\n\nTừ năm 2001, những đường ống thả sâu xuống tầng nước đáy đã giúp khí thoát ra nhẹ nhàng thành một vòi phun, và đã rút bớt được nhiều khí tích trữ.",
+        dek: "Các tầng nước ở hồ Nyos đã giữ chặt khí carbon dioxide từ núi lửa suốt nhiều năm, cho đến khi tất cả thoát ra cùng một lúc.",
+        body: "Hồ Nyos nằm trong một miệng núi lửa kiểu maar ở vùng tây bắc Cameroon. Hồ sâu khoảng 200 mét, và tầng nước đáy liên tục nhận khí carbon dioxide (CO₂) từ magma nằm sâu bên dưới, có lẽ theo các mạch nước rỉ lên từ đáy hồ. Ở nhiều hồ khác, khí như vậy hẳn đã sủi lên rồi bay đi. Ở Nyos thì không, vì hai điều trong vật lý.\n\nĐiều thứ nhất là độ hòa tan. Chất khí hòa tan tốt hơn khi áp suất cao, và trong nước mát tốt hơn trong nước ấm. Ở đáy hồ Nyos, sức nặng của 200 mét nước phía trên ép khí tan vào nước, giống như nắp chai giữ ga bên trong. Điều thứ hai là sự phân tầng. Tầng nước sâu chứa đầy khí và khoáng chất hòa tan nên đặc hơn lớp nước bên trên. Ở vùng nhiệt đới không có mùa đông lạnh giá làm nguội mặt hồ và khơi lên sự xáo trộn, các tầng nước gần như không bao giờ đảo lộn vào nhau. Vậy là năm này qua năm khác, CO₂ cứ tích tụ ở tầng đáy.\n\nTối ngày 21 tháng 8 năm 1986, có điều gì đó đã phá vỡ thế cân bằng ấy. Khi một phần nước sâu bị đẩy lên, áp suất đè lên nó giảm, bọt khí hình thành, và dòng nước sủi bọt lại càng dâng nhanh hơn, kéo theo thêm nước giàu khí từ bên dưới. Một đám mây CO₂ khổng lồ bùng ra từ mặt hồ. Vì nặng hơn không khí, nó tràn xuống những thung lũng gần đó và phủ lên các ngôi làng, khiến khoảng 1.700 người cùng hàng nghìn gia súc thiệt mạng. Các nhà khoa học vẫn tranh luận về nguyên nhân khơi mào: một vụ sạt lở đất, nước mưa lạnh chìm xuống, hay một xáo trộn nào khác.\n\nTừ năm 2001, những đường ống thả sâu xuống tầng nước đáy đã giúp khí thoát ra nhẹ nhàng thành một vòi phun, và đã rút bớt được nhiều khí tích trữ.",
         keyTakeaways: [
           "CO₂ từ núi lửa rỉ vào tầng nước sâu của hồ Nyos, nơi áp suất giữ cho khí tan trong nước.",
           "Các tầng nước của hồ hiếm khi trộn lẫn, nên khí tích tụ ở tầng đáy suốt nhiều năm.",
           "Năm 1986, khí bùng ra và tràn xuống dốc thành một đám mây nặng; nay đường ống giúp xả khí an toàn.",
         ],
         didYouKnow:
-          "Sau vụ phun trào năm 1986, nước hồ chuyển sang màu nâu đỏ như gỉ sắt. Nước giàu sắt từ đáy hồ bị cuốn lên mặt, và sắt phản ứng với oxy trong không khí.",
+          "Sau vụ phun trào năm 1986, nước hồ chuyển sang màu nâu đỏ như gỉ sắt. Nước giàu sắt từ đáy hồ bị cuốn lên mặt, và sắt phản ứng với oxygen trong không khí.",
         quiz: {
           question: "Vì sao khí bị giữ lại trong tầng nước sâu của hồ Nyos suốt nhiều năm?",
           choices: [
@@ -332,17 +332,17 @@ export const whyDidLakeNyosExplode = defineTopic({
             "Một người lớn giúp đỡ",
           ],
           steps: [
-            "Ở một căn phòng thoáng gió, cho baking soda vào đáy thùng. Cùng người lớn rót giấm vào. Hỗn hợp sẽ sủi bọt và sinh ra khí cacbonic.",
+            "Ở một căn phòng thoáng gió, cho baking soda vào đáy thùng. Cùng người lớn rót giấm vào. Hỗn hợp sẽ sủi bọt và sinh ra khí carbon dioxide.",
             "Đợi khoảng một phút cho bọt lắng bớt. Đừng đậy thùng, và đừng chúi mặt vào trong.",
             "Thổi bong bóng xà phòng thật nhẹ để chúng trôi xuống thùng. Quan sát kỹ nhé. Nhiều quả sẽ dừng lại lơ lửng giữa chừng, như đang đậu trên một thứ gì vô hình.",
-            "Chúng đang nổi trên một lớp khí cacbonic, loại khí nặng hơn không khí nên lắng xuống đáy. Ở hồ Nyos, một đám mây nặng của chính loại khí này đã tràn xuống dốc và lấp đầy những thung lũng thấp.",
+            "Chúng đang nổi trên một lớp khí carbon dioxide, loại khí nặng hơn không khí nên lắng xuống đáy. Ở hồ Nyos, một đám mây nặng của chính loại khí này đã tràn xuống dốc và lấp đầy những thung lũng thấp.",
           ],
         },
       },
       adult: {
         title: "Hồ Nyos và mối hiểm họa ẩn mình trong những hồ đầy khí",
-        dek: "Năm 1986, một hồ miệng núi lửa ở Cameroon giải phóng một đám mây khí cacbonic khổng lồ. Vật lý đằng sau thảm họa ấy, và cách khắc phục, đơn giản đến bất ngờ.",
-        body: "Tối ngày 21 tháng 8 năm 1986, hồ Nyos, một hồ miệng núi lửa ở vùng Tây Bắc Cameroon, giải phóng một đám mây khí cacbonic khổng lồ. CO₂ đặc hơn không khí khoảng một lần rưỡi, nên đám mây là là sát mặt đất và tràn xuống các thung lũng bên dưới hồ, tới cả những ngôi làng cách xa chừng 25 cây số. Khoảng 1.700 người cùng hàng nghìn con gia súc đã thiệt mạng, phần lớn không hề nhận được chút cảnh báo nào. Hai năm trước đó, một đợt xả khí nhỏ hơn ở hồ Monoun, cũng là một hồ miệng núi lửa của Cameroon, đã cướp đi sinh mạng của 37 người. Đây là hai sự kiện như vậy duy nhất từng được ghi nhận.\n\nKhí đến từ bên dưới. Hồ Nyos nằm trong một maar, tức miệng núi lửa hình thành sau những vụ nổ, thuộc dải núi lửa có tên Đường núi lửa Cameroon. CO₂ từ magma sâu trong lòng đất len qua các lớp đá và đi vào tầng nước đáy hồ, nhiều khả năng qua những mạch nước dưới đáy. Ở độ sâu khoảng 200 mét, áp suất lớn gấp chừng 20 lần trên mặt hồ, nên nước giữ được lượng khí hòa tan nhiều hơn hẳn nước bề mặt. Hồ cũng phân tầng rất rõ. Tầng nước sâu, đặc hơn nhờ khí và khoáng chất hòa tan, nằm yên bên dưới lớp nước mặt nhẹ hơn, và ở xứ nhiệt đới không có mùa lạnh để khuấy đảo, các tầng nước hiếm khi trộn lẫn. Năm này qua năm khác, tầng đáy cứ thế đầy dần khí.\n\nMột khi một phần nước ấy dâng lên, quá trình sẽ tự tăng tốc. Áp suất giảm khiến bọt khí hình thành, dòng nước sủi bọt nhẹ đi và dâng nhanh hơn, kéo theo thêm nước giàu khí từ bên dưới, chẳng khác gì mở nắp một chai nước ngọt vừa bị lắc. Điều gì khơi mào sự kiện năm 1986 đến nay vẫn còn tranh cãi. Các giả thuyết gồm đá lở rơi xuống hồ, nước mưa mát chìm xuống, gió khuấy động các tầng nước, hoặc một xáo trộn nhỏ của núi lửa bên dưới.\n\nCách khắc phục dùng chính thứ vật lý ấy. Từ năm 2001, một nhóm chuyên gia phối hợp với chính phủ Cameroon đã lắp những đường ống nối từ tầng nước sâu lên một chiếc bè trên mặt hồ. Chỉ cần bơm mồi cho dòng chảy bắt đầu, khí sủi ra trong ống sẽ tự duy trì dòng nước, tạo thành một vòi phun và xả CO₂ đủ chậm để khí tản đi an toàn. Sau đó có thêm ống ở hồ Nyos và ở hồ Monoun, và chúng đã rút bớt nhiều khí tích trữ, dù CO₂ vẫn tiếp tục rỉ vào từ bên dưới nên việc theo dõi chưa thể dừng. Hồ Kivu, trên biên giới giữa Rwanda và Cộng hòa Dân chủ Congo, chứa lượng CO₂ và khí mêtan hòa tan lớn hơn nhiều, với hàng triệu người sống quanh hồ. Ở đó, mêtan đang được hút lên từ đáy hồ để phát điện.",
+        dek: "Năm 1986, một hồ miệng núi lửa ở Cameroon giải phóng một đám mây khí carbon dioxide khổng lồ. Vật lý đằng sau thảm họa ấy, và cách khắc phục, đơn giản đến bất ngờ.",
+        body: "Tối ngày 21 tháng 8 năm 1986, hồ Nyos, một hồ miệng núi lửa ở vùng Tây Bắc Cameroon, giải phóng một đám mây khí carbon dioxide khổng lồ. CO₂ đặc hơn không khí khoảng một lần rưỡi, nên đám mây là là sát mặt đất và tràn xuống các thung lũng bên dưới hồ, tới cả những ngôi làng cách xa chừng 25 cây số. Khoảng 1.700 người cùng hàng nghìn con gia súc đã thiệt mạng, phần lớn không hề nhận được chút cảnh báo nào. Hai năm trước đó, một đợt xả khí nhỏ hơn ở hồ Monoun, cũng là một hồ miệng núi lửa của Cameroon, đã cướp đi sinh mạng của 37 người. Đây là hai sự kiện như vậy duy nhất từng được ghi nhận.\n\nKhí đến từ bên dưới. Hồ Nyos nằm trong một maar, tức miệng núi lửa hình thành sau những vụ nổ, thuộc dải núi lửa có tên Đường núi lửa Cameroon. CO₂ từ magma sâu trong lòng đất len qua các lớp đá và đi vào tầng nước đáy hồ, nhiều khả năng qua những mạch nước dưới đáy. Ở độ sâu khoảng 200 mét, áp suất lớn gấp chừng 20 lần trên mặt hồ, nên nước giữ được lượng khí hòa tan nhiều hơn hẳn nước bề mặt. Hồ cũng phân tầng rất rõ. Tầng nước sâu, đặc hơn nhờ khí và khoáng chất hòa tan, nằm yên bên dưới lớp nước mặt nhẹ hơn, và ở xứ nhiệt đới không có mùa lạnh để khuấy đảo, các tầng nước hiếm khi trộn lẫn. Năm này qua năm khác, tầng đáy cứ thế đầy dần khí.\n\nMột khi một phần nước ấy dâng lên, quá trình sẽ tự tăng tốc. Áp suất giảm khiến bọt khí hình thành, dòng nước sủi bọt nhẹ đi và dâng nhanh hơn, kéo theo thêm nước giàu khí từ bên dưới, chẳng khác gì mở nắp một chai nước ngọt vừa bị lắc. Điều gì khơi mào sự kiện năm 1986 đến nay vẫn còn tranh cãi. Các giả thuyết gồm đá lở rơi xuống hồ, nước mưa mát chìm xuống, gió khuấy động các tầng nước, hoặc một xáo trộn nhỏ của núi lửa bên dưới.\n\nCách khắc phục dùng chính thứ vật lý ấy. Từ năm 2001, một nhóm chuyên gia phối hợp với chính phủ Cameroon đã lắp những đường ống nối từ tầng nước sâu lên một chiếc bè trên mặt hồ. Chỉ cần bơm mồi cho dòng chảy bắt đầu, khí sủi ra trong ống sẽ tự duy trì dòng nước, tạo thành một vòi phun và xả CO₂ đủ chậm để khí tản đi an toàn. Sau đó có thêm ống ở hồ Nyos và ở hồ Monoun, và chúng đã rút bớt nhiều khí tích trữ, dù CO₂ vẫn tiếp tục rỉ vào từ bên dưới nên việc theo dõi chưa thể dừng. Hồ Kivu, trên biên giới giữa Rwanda và Cộng hòa Dân chủ Congo, chứa lượng CO₂ và khí methane hòa tan lớn hơn nhiều, với hàng triệu người sống quanh hồ. Ở đó, methane đang được hút lên từ đáy hồ để phát điện.",
         keyTakeaways: [
           "CO₂ từ núi lửa hòa tan dưới áp suất cao trong tầng nước sâu phân tầng của hồ Nyos.",
           "Năm 1986, khí bùng ra và vì đặc hơn không khí nên tràn xuống các thung lũng, nơi khoảng 1.700 người thiệt mạng.",
@@ -365,15 +365,15 @@ export const whyDidLakeNyosExplode = defineTopic({
       },
       deep_dive: {
         title: "Phun trào hồ: bão hòa khí, vòng dâng tự tăng tốc và xả khí có kiểm soát",
-        dek: "Hồ Nyos cho thấy CO₂ từ magma, sự phân tầng tỷ trọng và một xáo trộn nhỏ có thể kết hợp thành một đợt xả khí tự duy trì, và cách các kỹ sư biến chính thứ vật lý ấy thành van an toàn.",
-        body: "Phun trào hồ là hiện tượng khí hòa tan trong tầng nước sâu của một hồ đột ngột tách ra khỏi nước. Mới chỉ có hai trường hợp được ghi nhận: ở hồ Monoun vào tháng 8 năm 1984, làm 37 người thiệt mạng, và ở hồ Nyos ngày 21 tháng 8 năm 1986, làm khoảng 1.700 người cùng hàng nghìn gia súc thiệt mạng. Cả hai đều là hồ miệng núi lửa trên Đường núi lửa Cameroon, và ở cả hai nơi, khí thoát ra gần như toàn bộ là CO₂. Đồng vị cacbon và heli chỉ về nguồn gốc magma, với khí được mang vào tầng nước đáy qua nước ngầm giàu CO₂.\n\nKhả năng tích trữ phụ thuộc vào độ hòa tan và độ ổn định của các tầng nước. Theo định luật Henry, lượng CO₂ mà nước giữ được ở trạng thái cân bằng tăng gần như tỷ lệ thuận với áp suất, và độ hòa tan còn tăng khi nhiệt độ giảm. Ở đáy hồ Nyos, sâu khoảng 200 mét, áp suất tuyệt đối vào khoảng 20 atm, nên tầng nước sâu có thể mang lượng khí hòa tan gấp nhiều lần nước bề mặt. Độ ổn định đến từ tỷ trọng. CO₂ và bicacbonat hòa tan làm tầng nước sâu đặc hơn một chút, và một tầng chuyển tiếp hóa học (chemocline) ngăn nó với lớp nước mặt vốn được xáo trộn theo mùa. Không có mùa lạnh làm nguội và làm mất ổn định lớp mặt, hiện tượng đảo trộn toàn hồ rất hiếm. Hồ thuộc loại phân tầng vĩnh viễn (meromictic), nên khí có thể tích tụ qua nhiều năm.\n\nMối nguy nằm ở chuyện xảy ra khi nước giàu khí bị đẩy lên. Khi một khối nước dâng lên, áp suất thủy tĩnh giảm. Lúc áp suất khí hòa tan vượt quá áp suất tại chỗ, bọt khí bắt đầu hình thành, tỷ trọng chung của khối nước giảm, và lực nổi đẩy nó lên nhanh hơn, khiến áp suất càng giảm thêm. Vòng phản hồi dương này có thể biến một xáo trộn nhỏ thành một cột nước dâng, cuốn theo nước xung quanh và rút khí khỏi một phần lớn tầng sâu. Ở Nyos, các lời kể mô tả một đợt nước dâng tràn lên bờ, và mặt hồ chuyển màu đỏ gỉ khi nước đáy giàu sắt trào lên và bị oxy hóa. Các ước tính đã công bố về thể tích khí thoát ra chênh nhau nhiều lần, nên cần thận trọng với bất kỳ con số đơn lẻ nào.\n\nĐiều gì đã đẩy khối nước đầu tiên lên vẫn chưa có lời giải. Các nguyên nhân được đề xuất gồm đá lở từ vách miệng núi lửa, nước mưa mát hoặc sóng ngầm do gió làm xáo trộn tầng chemocline, và một sự kiện núi lửa nhỏ bên dưới lòng hồ. Vào thời điểm đó, một số nhà khoa học, trong đó có nhà núi lửa học Haroun Tazieff, cho rằng khí đến thẳng từ một vụ phun trào núi lửa. Phần đông giới nghiên cứu về sau nghiêng về cách giải thích phun trào hồ, một phần nhờ các phép đo cho thấy CO₂ lại tích tụ trong tầng nước sâu trong những năm sau 1986. Cũng chưa rõ trước sự kiện, tầng nước sâu đã gần bão hòa đến mức nào, điều quyết định cần một xáo trộn lớn cỡ nào để khơi mào.\n\nBiện pháp giảm thiểu cố ý tận dụng chính vòng phản hồi ấy. Từ năm 2001, một nhóm do Michel Halbwachs dẫn đầu, phối hợp với chính phủ Cameroon và các đối tác quốc tế, đã lắp một đường ống thẳng đứng từ tầng nước sâu lên một chiếc bè trên mặt hồ. Bơm chỉ dùng để mồi cho ống. Khi khí bắt đầu tách ra bên trong, hỗn hợp hai pha nhẹ bẫng tự dâng lên mà không cần thêm năng lượng, tạo thành vòi phun và xả CO₂ đủ chậm để khí tản đi. Sau đó có thêm ống ở hồ Nyos và hồ Monoun, và số liệu quan trắc cho thấy một phần lớn khí tích trữ đã được rút bớt. Dù vậy, khí vẫn tiếp tục được nạp lại từ bên dưới, còn con đập tự nhiên yếu ở bờ bắc hồ Nyos là một rủi ro riêng.\n\nHồ Kivu, nằm giữa Rwanda và Cộng hòa Dân chủ Congo, là một trường hợp lớn hơn nhiều. Hồ chứa hàng trăm kilômét khối CO₂ và hàng chục kilômét khối mêtan hòa tan, bên dưới một vùng bờ hồ đông dân. Rwanda hiện khai thác mêtan từ tầng nước sâu để phát điện. Việc khai thác có làm giảm mối nguy chung hay không còn tùy vào cách đưa phần nước đã tách khí trở lại hồ, một bài toán kỹ thuật vẫn đang được nghiên cứu.",
+        dek: "Hồ Nyos cho thấy CO₂ từ magma, sự phân tầng tỉ trọng và một xáo trộn nhỏ có thể kết hợp thành một đợt xả khí tự duy trì, và cách các kỹ sư biến chính thứ vật lý ấy thành van an toàn.",
+        body: "Phun trào hồ là hiện tượng khí hòa tan trong tầng nước sâu của một hồ đột ngột tách ra khỏi nước. Mới chỉ có hai trường hợp được ghi nhận: ở hồ Monoun vào tháng 8 năm 1984, làm 37 người thiệt mạng, và ở hồ Nyos ngày 21 tháng 8 năm 1986, làm khoảng 1.700 người cùng hàng nghìn gia súc thiệt mạng. Cả hai đều là hồ miệng núi lửa trên Đường núi lửa Cameroon, và ở cả hai nơi, khí thoát ra gần như toàn bộ là CO₂. Đồng vị carbon và helium chỉ về nguồn gốc magma, với khí được mang vào tầng nước đáy qua nước ngầm giàu CO₂.\n\nKhả năng tích trữ phụ thuộc vào độ hòa tan và độ ổn định của các tầng nước. Theo định luật Henry, lượng CO₂ mà nước giữ được ở trạng thái cân bằng tăng gần như tỉ lệ thuận với áp suất, và độ hòa tan còn tăng khi nhiệt độ giảm. Ở đáy hồ Nyos, sâu khoảng 200 mét, áp suất tuyệt đối vào khoảng 20 atm, nên tầng nước sâu có thể mang lượng khí hòa tan gấp nhiều lần nước bề mặt. Độ ổn định đến từ tỉ trọng. CO₂ và bicarbonate hòa tan làm tầng nước sâu đặc hơn một chút, và một tầng chuyển tiếp hóa học (chemocline) ngăn nó với lớp nước mặt vốn được xáo trộn theo mùa. Không có mùa lạnh làm nguội và làm mất ổn định lớp mặt, hiện tượng đảo trộn toàn hồ rất hiếm. Hồ thuộc loại phân tầng vĩnh viễn (meromictic), nên khí có thể tích tụ qua nhiều năm.\n\nMối nguy nằm ở chuyện xảy ra khi nước giàu khí bị đẩy lên. Khi một khối nước dâng lên, áp suất thủy tĩnh giảm. Lúc áp suất khí hòa tan vượt quá áp suất tại chỗ, bọt khí bắt đầu hình thành, tỉ trọng chung của khối nước giảm, và lực nổi đẩy nó lên nhanh hơn, khiến áp suất càng giảm thêm. Vòng phản hồi dương này có thể biến một xáo trộn nhỏ thành một cột nước dâng, cuốn theo nước xung quanh và rút khí khỏi một phần lớn tầng sâu. Ở Nyos, các lời kể mô tả một đợt nước dâng tràn lên bờ, và mặt hồ chuyển màu đỏ gỉ khi nước đáy giàu sắt trào lên và bị oxy hóa. Các ước tính đã công bố về thể tích khí thoát ra chênh nhau nhiều lần, nên cần thận trọng với bất kỳ con số đơn lẻ nào.\n\nĐiều gì đã đẩy khối nước đầu tiên lên vẫn chưa có lời giải. Các nguyên nhân được đề xuất gồm đá lở từ vách miệng núi lửa, nước mưa mát hoặc sóng ngầm do gió làm xáo trộn tầng chemocline, và một sự kiện núi lửa nhỏ bên dưới lòng hồ. Vào thời điểm đó, một số nhà khoa học, trong đó có nhà núi lửa học Haroun Tazieff, cho rằng khí đến thẳng từ một vụ phun trào núi lửa. Phần đông giới nghiên cứu về sau nghiêng về cách giải thích phun trào hồ, một phần nhờ các phép đo cho thấy CO₂ lại tích tụ trong tầng nước sâu trong những năm sau 1986. Cũng chưa rõ trước sự kiện, tầng nước sâu đã gần bão hòa đến mức nào, điều quyết định cần một xáo trộn lớn cỡ nào để khơi mào.\n\nBiện pháp giảm thiểu cố ý tận dụng chính vòng phản hồi ấy. Từ năm 2001, một nhóm do Michel Halbwachs dẫn đầu, phối hợp với chính phủ Cameroon và các đối tác quốc tế, đã lắp một đường ống thẳng đứng từ tầng nước sâu lên một chiếc bè trên mặt hồ. Bơm chỉ dùng để mồi cho ống. Khi khí bắt đầu tách ra bên trong, hỗn hợp hai pha nhẹ bẫng tự dâng lên mà không cần thêm năng lượng, tạo thành vòi phun và xả CO₂ đủ chậm để khí tản đi. Sau đó có thêm ống ở hồ Nyos và hồ Monoun, và số liệu quan trắc cho thấy một phần lớn khí tích trữ đã được rút bớt. Dù vậy, khí vẫn tiếp tục được nạp lại từ bên dưới, còn con đập tự nhiên yếu ở bờ bắc hồ Nyos là một rủi ro riêng.\n\nHồ Kivu, nằm giữa Rwanda và Cộng hòa Dân chủ Congo, là một trường hợp lớn hơn nhiều. Hồ chứa hàng trăm kilômét khối CO₂ và hàng chục kilômét khối methane hòa tan, bên dưới một vùng bờ hồ đông dân. Rwanda hiện khai thác methane từ tầng nước sâu để phát điện. Việc khai thác có làm giảm mối nguy chung hay không còn tùy vào cách đưa phần nước đã tách khí trở lại hồ, một bài toán kỹ thuật vẫn đang được nghiên cứu.",
         keyTakeaways: [
           "CO₂ từ magma tích tụ trong tầng nước sâu của hồ Nyos vì áp suất làm tăng độ hòa tan, còn khí hòa tan giữ cho tầng ấy đặc và ổn định.",
           "Khi nước giàu khí bị nâng lên, một vòng tự tăng tốc gồm sủi bọt, lực nổi và dâng cao hơn bắt đầu.",
-          "Ống xả khí tận dụng vòng ấy một cách an toàn; nguyên nhân năm 1986 và rủi ro lâu dài ở hồ Kivu vẫn còn bỏ ngỏ.",
+          "Ống xả khí tận dụng an toàn chính vòng ấy; nguyên nhân năm 1986 và rủi ro lâu dài ở hồ Kivu vẫn còn bỏ ngỏ.",
         ],
         didYouKnow:
-          "Khí cacbonic hòa tan làm nước đặc hơn một chút, nên nước giàu khí cứ nằm yên dưới đáy hồ cho tới khi có thứ gì đó nâng nó lên đủ cao để bọt khí hình thành.",
+          "Khí carbon dioxide hòa tan làm nước đặc hơn một chút, nên nước giàu khí cứ nằm yên dưới đáy hồ cho tới khi có thứ gì đó nâng nó lên đủ cao để bọt khí hình thành.",
         quiz: {
           question: "Điều gì khiến một vụ phun trào hồ tự duy trì sau khi đã bắt đầu?",
           choices: [
@@ -389,7 +389,7 @@ export const whyDidLakeNyosExplode = defineTopic({
         openQuestions: [
           "Điều gì đã khơi mào đợt xả khí năm 1986 ở hồ Nyos, và trước đó tầng nước sâu đã gần bão hòa đến mức nào?",
           "CO₂ từ magma nạp lại vào hồ Nyos và hồ Monoun nhanh đến đâu, và việc xả khí cần kéo dài bao lâu?",
-          "Có thể quản lý việc khai thác mêtan ở hồ Kivu sao cho nó làm giảm, chứ không chỉ dịch chuyển, nguy cơ xả khí không?",
+          "Có thể quản lý việc khai thác methane ở hồ Kivu sao cho nó làm giảm, chứ không chỉ dịch chuyển, nguy cơ xả khí không?",
         ],
       },
     },
