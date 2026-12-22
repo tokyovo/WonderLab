@@ -104,7 +104,7 @@ jobs:
           # The preview APK needs no secrets: Expo's template signs release
           # with signingConfigs.debug. Fail loudly if a template change drops that.
           awk '/buildTypes[[:space:]]*\{/,0' app/build.gradle | awk '/release[[:space:]]*\{/,/\}/' | tee /dev/stderr \
-            | grep -q 'signingConfig signingConfigs.debug'
+            | grep -qE 'signingConfig( =)? signingConfigs\.debug'
 
       - name: Build preview APK (arm64-v8a, armeabi-v7a)
         if: steps.type.outputs.build_type == 'preview-apk'

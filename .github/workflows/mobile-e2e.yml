@@ -55,7 +55,7 @@ jobs:
           # The E2E APK needs no secrets: Expo's template signs release with
           # signingConfigs.debug. Fail loudly if a template change drops that.
           awk '/buildTypes[[:space:]]*\{/,0' app/build.gradle | awk '/release[[:space:]]*\{/,/\}/' | tee /dev/stderr \
-            | grep -q 'signingConfig signingConfigs.debug'
+            | grep -qE 'signingConfig( =)? signingConfigs\.debug'
 
       - name: Build standalone release APK (JS bundle embedded)
         working-directory: apps/mobile/android
