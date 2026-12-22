@@ -185,18 +185,30 @@ export function BigButton({
   );
 }
 
+// Text above this size is drawn small, as one layer, and then enlarged. Several
+// emojis of 78 or more overflow Android's sheet of colored glyphs, and that took
+// down the emulator each time a child reached the fourth story card.
+const EMOJI_DRAWN = 48;
+
 // Pictures that repeat what the text says, so screen readers skip them.
 export function Emoji({ children, size }: { children: string; size: number }) {
-  return (
+  const drawn = Math.min(size, EMOJI_DRAWN);
+  const text = (
     <Text
       allowFontScaling={false}
       accessibilityElementsHidden
       importantForAccessibility="no-hide-descendants"
       aria-hidden
-      style={{ fontSize: size, lineHeight: Math.round(size * 1.25), textAlign: "center" }}
+      style={{ fontSize: drawn, lineHeight: Math.round(drawn * 1.25), textAlign: "center" }}
     >
       {children}
     </Text>
+  );
+  if (size === drawn) return text;
+  return (
+    <View style={{ width: Math.round(size * 1.3), height: Math.round(size * 1.25), alignSelf: "center", alignItems: "center", justifyContent: "center" }}>
+      <View renderToHardwareTextureAndroid style={{ transform: [{ scale: size / drawn }] }}>{text}</View>
+    </View>
   );
 }
 

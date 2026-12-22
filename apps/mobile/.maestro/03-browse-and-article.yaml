@@ -311,24 +311,25 @@ tags:
     timeout: 40000
     visibilityPercentage: 10
 
-# Back to the usual size, so the next flow's screenshots show it.
-- scrollUntilVisible:
-    element:
-      id: "font-a"
-    direction: UP
-    timeout: 60000
-    centerElement: true
-- tapOn:
-    id: "font-a"
+# Back to the usual look, so the next flow's screenshots show it. The text size
+# goes last: changing it moves every control on the page.
 - scrollUntilVisible:
     element:
       id: "high-contrast-toggle"
-    direction: DOWN
-    timeout: 20000
+    direction: UP
+    timeout: 60000
     centerElement: true
 - tapOn:
     id: "high-contrast-toggle"
 - assertVisible:
     id: "high-contrast-toggle"
     checked: false
+- scrollUntilVisible:
+    element:
+      id: "font-a"
+    direction: UP
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "font-a"
 - back
