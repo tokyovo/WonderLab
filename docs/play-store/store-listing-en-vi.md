@@ -71,7 +71,7 @@ HOW A WONDER WORKS
 • Guess: what do you think will happen?
 • Play: drag, mix, launch, tune and test in a hands-on lab with three missions
 • Discover: short picture cards explain what you just saw
-• Prove it: two quick questions, then a badge for your collection
+• Prove it: a few quick questions, then a badge for your collection
 • Try it together: something to do away from the screen with your family
 
 100 WONDERS TO PLAY
@@ -94,7 +94,7 @@ FREE, WITH ONE OPTIONAL PURCHASE
 20 wonders are free to play and read, and Today's Wonder is free every day. WonderLab Plus opens all 100 with a single payment. It is not a subscription.
 
 PRIVATE BY DESIGN
-No accounts. No ads. No analytics or tracking. Names, badges and progress stay on your device.
+No accounts. No ads. No analytics or tracking. Names, badges and progress are saved on your device, and we never receive them.
 
 WonderLab is published by Tokyovo. Questions or ideas for new topics? Email mr.nhatvo@gmail.com.
 ```
@@ -109,7 +109,7 @@ MỖI ĐIỀU KỲ DIỆU CHƠI THẾ NÀO?
 • Đoán: bạn nghĩ chuyện gì sẽ xảy ra?
 • Chơi: kéo, trộn, phóng, chỉnh và thử trong phòng thí nghiệm với ba nhiệm vụ
 • Khám phá: những thẻ hình ngắn giải thích điều bạn vừa thấy
-• Thử tài: hai câu hỏi nhanh, rồi nhận huy hiệu cho bộ sưu tập
+• Thử tài: vài câu hỏi nhanh, rồi nhận huy hiệu cho bộ sưu tập
 • Cùng làm: một hoạt động rời màn hình dành cho cả nhà
 
 100 ĐIỀU KỲ DIỆU ĐỂ CHƠI
@@ -132,15 +132,15 @@ MIỄN PHÍ, KÈM MỘT LỰA CHỌN MUA THÊM
 20 điều kỳ diệu được chơi và đọc miễn phí, và Kỳ diệu hôm nay miễn phí mỗi ngày. WonderLab Plus mở cả 100 chỉ với một lần thanh toán, không phải gói thuê bao.
 
 TÔN TRỌNG QUYỀN RIÊNG TƯ
-Không tài khoản. Không quảng cáo. Không phân tích hay theo dõi. Tên, huy hiệu và tiến trình chỉ nằm trên thiết bị của bạn.
+Không tài khoản. Không quảng cáo. Không phân tích hay theo dõi. Tên, huy hiệu và tiến trình được lưu trên thiết bị của bạn, chúng tôi không bao giờ nhận được.
 
 WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đề mới? Hãy gửi email tới mr.nhatvo@gmail.com.
 ```
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| full-en | 1932 | 4000 |
-| full-vi | 2006 | 4000 |
+| full-en | 1966 | 4000 |
+| full-vi | 2042 | 4000 |
 
 ## Graphics
 
@@ -166,11 +166,13 @@ These answers match the policy at `/privacy`
 
 Why "No" is accurate:
 
-- Settings, saved topics, saved words, passport progress and the
-  offline cache live only in AsyncStorage on the device. Nothing is sent
-  off the device.
-- The app requests topic text from the WonderLab Worker. Those requests
-  carry no user data, only the topic slug, locale and level.
+- Player names, badges, answers, settings and saved topics live in
+  AsyncStorage on the device. The app never sends them to us or to anyone
+  else. If the family has Android backup on, Android copies app data to
+  their own Google account. We keep that on, because it saves a child's
+  progress when the phone changes, and the policy says so.
+- Every topic is built into the app. The app contacts the WonderLab Worker
+  only for a topic link that this version does not contain.
 - Read-aloud uses the on-device Android text-to-speech engine through
   expo-speech. The app does not record or upload audio. `app.json`
   requests no extra permissions and blocks the overlay and shared-storage
@@ -217,30 +219,25 @@ rest through Google Play.
 - Expected outcome: Everyone, PEGI 3, or the local equivalent. IARC
   assigns the final rating, not us.
 
-## Target audience: a decision for Nhat
+## Target audience
 
-Facts first:
+Declare **6–8, 9–12 and 13–15**, and say yes to the Families policy
+questions. WonderLab 1.0 is made for children aged 6 to 14 and says so in
+its listing, so 13+ alone would be untrue and Play would likely reject it.
+Nhat makes the declaration in Play Console.
 
-- WonderLab is a general family and education app. **Kids 6–9** is one
-  of four reading levels. The app is not a children's app, and its
-  audience is all ages.
-- The app collects no data, has no ads, has no accounts and links
-  out to nothing except the email address.
+What the Families policy asks, and where the app stands:
 
-Play Console asks for target age groups (5 and under, 6–8, 9–12, 13–15,
-16–17, 18+). The choice has consequences:
-
-| Option | What follows |
+| Requirement | WonderLab 1.0 |
 | --- | --- |
-| **Include an under-13 group (6–8 and/or 9–12)** | The app falls under the **Families policy** (Designed for Families). You must meet its requirements: content suitable for children, a privacy policy, no ads unless from Families-certified SDKs, compliance with COPPA and similar laws, no precise location, and no account creation without a parent. WonderLab already meets these by design, but expect extra policy review on each release, and future features (ads, sign-in, analytics) must stay Families-compliant. |
-| **13+ only (for example 13–15, 16–17, 18+)** | The Families policy requirements do not apply. However, Play asks whether the store listing could **unintentionally appeal to children**. The listing names a "Kids 6–9" level, so a reviewer may decide it does. If so, Play can require changes or treat the app as child-directed. |
+| Content suitable for children | 100 science topics. War and disaster topics use a calm, factual tone. |
+| No unsuitable ads | No ads and no ad SDKs |
+| Children's data | No accounts, no data sent to us, no advertising ID, no location |
+| Privacy policy | Linked in the listing and in the app |
+| Purchases | One non-consumable, behind a grown-up check, with no prompts aimed at the child |
 
-Recommendation from the code's point of view: the app already meets the
-Families requirements. Choosing **all ages, including 6–8 and 9–12**,
-is the honest description of the audience and the lower-risk review
-path. Choosing 13+ avoids the Families obligations but conflicts with
-the "Kids 6–9" wording in the listing. **Nhat decides.** Update this
-section with the choice.
+Expect a longer review than for a general app. Any later ad, sign-in or
+analytics tool must also meet the Families policy.
 
 ## Release notes for v1.0.0, Closed testing (max 500)
 

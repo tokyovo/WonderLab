@@ -139,10 +139,9 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
 - [ ] **Content rating**: complete the IARC questionnaire as described
       in the listing doc. Category Reference, News, or Educational, with
       "No" to every content question and "Yes" to digital purchases.
-- [ ] **Target audience and content**: **Nhat decides.** Including
-      6–8 or 9–12 puts the app under the Families policy. 13+ only avoids
-      it but may trigger "appeals to children" review because of the
-      Kids 6–9 level. The trade-offs are in the listing doc.
+- [ ] **Target audience and content**: choose 6–8, 9–12 and 13–15, and
+      answer the Families policy questions. The reasons are in the listing
+      doc.
 - [ ] **Data safety**: "No" to collecting or sharing any user data. The
       answers and the caveat about server logs are in the listing doc.
 - [ ] Government apps, financial features, health, news: **No**.
