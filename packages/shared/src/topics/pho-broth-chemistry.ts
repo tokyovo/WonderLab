@@ -138,7 +138,7 @@ export const phoBrothChemistry = defineTopic({
       explorer: {
         title: "Collagen, gelatin, and spice aromatics",
         dek: "Hydrolysis, extraction, and Maillard browning in one pot.",
-        body: "Collagen is a triple-helix protein. Simmering hydrolyzes it into gelatin, which dissolves and thickens the liquid as it cools. Bones and connective tissue are rich sources. A rolling boil can emulsify fat and cloud the broth; a gentle simmer keeps it clearer.\n\nSpices contribute volatile oils: anethole from star anise, cinnamaldehyde from cinnamon, and gingerols from ginger. Charring onion and ginger creates Maillard products and smoky notes. Fish sauce adds amino acids and salt, which boost savory taste. Phở chemistry is extraction plus browning, not a single secret powder.",
+        body: "Collagen is a triple-helix protein. Simmering hydrolyzes it into gelatin, which dissolves and thickens the liquid as it cools. Bones and connective tissue are rich sources. A rolling boil can emulsify fat and cloud the broth; a gentle simmer keeps it clearer.\n\nSpices contribute volatile oils, such as anethole from star anise and cinnamaldehyde from cinnamon. Ginger also adds gingerols, which bring heat rather than smell. Charring onion and ginger creates Maillard products and smoky notes. Fish sauce adds amino acids and salt, which boost savory taste. Phở chemistry is extraction plus browning, not a single secret powder.",
         keyTakeaways: [
           "Simmering hydrolyzes collagen to gelatin.",
           "Spice oils carry much of the aroma.",
@@ -170,7 +170,7 @@ export const phoBrothChemistry = defineTopic({
       adult: {
         title: "Phở broth: collagen, spices, and Maillard aromatics",
         dek: "A kitchen reaction network of extraction, hydrolysis, and browning.",
-        body: "Phở broth is a controlled extraction. Water, held just below a boil, pulls minerals, proteins, and gelatin from bones while spices release hydrophobic aroma compounds into fat and steam. Collagen hydrolysis is slow; time matters more than violent boiling. Skimming removes coagulated proteins that would otherwise cloud the pot.\n\nMaillard chemistry begins when onion and ginger are charred: reducing sugars and amino acids form brown polymers and hundreds of aroma molecules. Star anise and cinnamon add terpenes and aldehydes that survive simmering better than delicate herbs. Umami comes from amino acids and nucleotides in meat and fish sauce. Regional styles differ in clarity and spice balance, but the core chemistry is shared. Food scientist Harold McGee and Vietnamese cooks alike describe broth as technique plus molecules.",
+        body: "Phở broth is a controlled extraction. Water, held just below a boil, pulls minerals, proteins, and gelatin from bones while spices release hydrophobic aroma compounds into fat and steam. Collagen hydrolysis is slow; time matters more than violent boiling. Skimming removes coagulated proteins that would otherwise cloud the pot.\n\nMaillard chemistry begins when onion and ginger are charred: reducing sugars and amino acids form brown polymers and hundreds of aroma molecules. Star anise and cinnamon add terpenes and aldehydes that survive simmering better than delicate herbs. Umami comes from amino acids and nucleotides in meat and fish sauce. Regional styles differ in clarity and spice balance, but the core chemistry is shared. A good broth is technique plus molecules.",
         keyTakeaways: [
           "Gentle heat extracts gelatin without excessive emulsification.",
           "Charring builds Maillard aromatics.",
@@ -192,7 +192,7 @@ export const phoBrothChemistry = defineTopic({
       deep_dive: {
         title: "Broth as colloid, hydrolysate, and aroma headspace",
         dek: "Gelatin networks, emulsions, and volatile partitioning.",
-        body: "Hot broth is a dilute colloid: gelatin chains, emulsified fat droplets, and dissolved minerals. As it cools, gelatin forms a thermoreversible network, which is why a rich broth can set. Clarity depends on droplet size and protein aggregates; violent boiling shrinks droplets and stabilizes a cloudy emulsion.\n\nAroma is a partitioning problem. Hydrophobic volatiles sit in fat and headspace; simmering strips some and transforms others. Maillard and caramelization on charred aromatics create pyrazines, furans, and aldehydes. Measuring a bowl means chromatography of volatiles plus rheology of gelatin, not taste notes alone. Open kitchen-science questions include how pressure cooking changes collagen yield versus aroma loss.",
+        body: "Hot broth is a dilute colloid: gelatin chains, emulsified fat droplets, and dissolved minerals. The gelatin starts as collagen, a rod of three protein chains wound together. Heat breaks the bonds that hold the rod, and the loosened chains dissolve. As broth cools, stretches of chain wind up again and link into a network. That is why a rich broth can set, and why warming undoes it. Gels made from mammal gelatin melt at roughly 22 to 34 °C, below body temperature.\n\nMore time is not always better. One study cooked beef bones under pressure at 105 to 120 °C. Collagen in the broth rose for four hours, then slipped back by the sixth, probably because long heating cut the chains into small pieces. An open phở pot is cooler, so those hours do not transfer directly. Laboratories track this through hydroxyproline, an amino acid that serves as a marker for collagen.\n\nClarity depends on droplet size and protein clumps. Hard boiling breaks fat into small droplets, and proteins coat them, which holds the milky emulsion together. In a chicken-bone broth, the most stable emulsion came after 180 minutes of cooking. By 210 minutes the particles were growing again.\n\nAroma is a partitioning problem. Fat is a reservoir for many aroma molecules, while others escape with the steam. Maillard reactions make pyrazines and furans, which smell roasted and nutty. The breakdown of fat makes aldehydes and ketones. Spices add their own molecules, such as anethole, the anise note of star anise. Chemists separate these by gas chromatography, but a list of molecules is not yet a flavor.\n\nMuch is still open. The beef-bone researchers name spices as a subject for future work, and phở depends on them. Pressure cooking is unsettled too. It is often blamed for dull aroma, yet one fish-bone soup study found the widest range of flavor compounds after frying and pressure cooking. Whether that holds for star anise and charred ginger needs its own test.",
         keyTakeaways: [
           "Broth texture is gelatin chemistry plus emulsion physics.",
           "Aroma depends on volatility and fat partitioning.",
@@ -209,7 +209,7 @@ export const phoBrothChemistry = defineTopic({
           correctIndex: 1,
           explanation: "Gelatin forms a thermoreversible gel as broth cools.",
         },
-        previewQuestion: "Why can pressure cooking extract gelatin faster yet flatten some aromas?",
+        previewQuestion: "Does a pressure cooker dull the aroma of a broth, or save it?",
         openQuestions: [
           "How do pressure and time trade gelatin yield against volatile loss?",
           "Which char temperatures maximize desirable Maillard notes without bitterness?",
@@ -221,7 +221,7 @@ export const phoBrothChemistry = defineTopic({
       kids: {
         title: "Hóa học nước dùng phở",
         dek: "Xương, thời gian, và gia vị rang biến nước thành phở.",
-        body: "Nước phở bắt đầu từ xương, thịt, nước, và gia vị như hoa hồi, quế, hành với gừng nướng. Nồi ninh nhiều giờ.\n\nXương giữ một protein gọi là collagen. Nhiệt và thời gian biến collagen thành gelatin, làm nước dùng sánh. Rang gia vị đánh thức mùi. Nướng hành và gừng thêm hương rang. Một tô ngon là hóa học có thể nếm. Người nấu nhà, trong đó nhiều bà nội trợ Việt, đã chỉnh hóa học ấy bằng mũi và sự kiên nhẫn.",
+        body: "Nước phở bắt đầu từ xương, thịt, nước, và gia vị như hoa hồi, quế, hành với gừng nướng. Nồi ninh nhiều giờ.\n\nXương giữ một protein gọi là collagen. Nhiệt và thời gian biến collagen thành gelatin, làm nước dùng sánh. Rang gia vị đánh thức mùi. Nướng hành và gừng thêm hương rang. Một tô ngon là hóa học có thể nếm. Người nấu nhà, trong đó có nhiều người bà Việt Nam, đã chỉnh hóa học ấy bằng mũi và sự kiên nhẫn.",
         keyTakeaways: [
           "Xương cho collagen rồi thành gelatin.",
           "Gia vị rang và hành nướng tạo hương.",
@@ -254,7 +254,7 @@ export const phoBrothChemistry = defineTopic({
       explorer: {
         title: "Collagen, gelatin, và hương gia vị",
         dek: "Thủy phân, chiết, và nâu hóa Maillard trong một nồi.",
-        body: "Collagen là protein xoắn ba. Ninh thủy phân nó thành gelatin, tan ra và làm đặc chất lỏng khi nguội. Xương và mô liên kết là nguồn giàu. Sôi bùng có thể nhũ hóa mỡ và làm đục; lửa lim dim giữ trong hơn.\n\nGia vị góp tinh dầu bay hơi: anethole từ hoa hồi, cinnamaldehyde từ quế, và gingerol từ gừng. Nướng hành gừng tạo sản phẩm Maillard và nốt khói. Nước mắm thêm amino acid và muối, đẩy vị umami. Hóa học phở là chiết cộng nâu hóa, không phải một bột bí mật.",
+        body: "Collagen là protein xoắn ba. Ninh thủy phân nó thành gelatin, tan ra và làm đặc chất lỏng khi nguội. Xương và mô liên kết là nguồn giàu. Sôi bùng có thể nhũ hóa mỡ và làm đục; lửa lim dim giữ trong hơn.\n\nGia vị góp tinh dầu bay hơi, như anethole từ hoa hồi và cinnamaldehyde từ quế. Gừng còn có gingerol, chất tạo vị cay nồng chứ không tạo mùi. Nướng hành gừng tạo sản phẩm Maillard và nốt khói. Nước mắm thêm amino acid và muối, đẩy vị umami. Hóa học phở là chiết cộng nâu hóa, không phải một bột bí mật.",
         keyTakeaways: [
           "Ninh thủy phân collagen thành gelatin.",
           "Tinh dầu gia vị mang phần lớn hương.",
@@ -286,7 +286,7 @@ export const phoBrothChemistry = defineTopic({
       adult: {
         title: "Nước phở: collagen, gia vị, và hương Maillard",
         dek: "Mạng phản ứng bếp của chiết, thủy phân, và nâu hóa.",
-        body: "Nước phở là phép chiết có kiểm soát. Nước giữ dưới sôi kéo khoáng, protein và gelatin từ xương trong khi gia vị nhả hợp chất thơm kỵ nước vào mỡ và hơi. Thủy phân collagen chậm; thời gian quan trọng hơn sôi dữ. Hớt bọt lấy protein đông tụ vốn làm đục nồi.\n\nHóa học Maillard bắt đầu khi hành và gừng được nướng: đường khử và amino acid tạo polymer nâu và hàng trăm phân tử hương. Hoa hồi và quế thêm terpene và aldehyde chịu ninh tốt hơn rau thơm mỏng. Umami đến từ amino acid và nucleotide trong thịt và nước mắm. Phong cách vùng khác nhau về độ trong và cân gia vị, nhưng hóa học lõi thì chung. Nhà khoa học thực phẩm Harold McGee và người nấu Việt đều mô tả nước dùng là kỹ thuật cộng phân tử.",
+        body: "Nước phở là phép chiết có kiểm soát. Nước giữ dưới sôi kéo khoáng, protein và gelatin từ xương trong khi gia vị nhả hợp chất thơm kỵ nước vào mỡ và hơi. Thủy phân collagen chậm; thời gian quan trọng hơn sôi dữ. Hớt bọt lấy protein đông tụ vốn làm đục nồi.\n\nHóa học Maillard bắt đầu khi hành và gừng được nướng: đường khử và amino acid tạo polymer nâu và hàng trăm phân tử hương. Hoa hồi và quế thêm terpene và aldehyde chịu ninh tốt hơn rau thơm mỏng. Umami đến từ amino acid và nucleotide trong thịt và nước mắm. Phong cách vùng khác nhau về độ trong và cân gia vị, nhưng hóa học lõi thì chung. Nồi nước dùng ngon là kỹ thuật cộng với phân tử.",
         keyTakeaways: [
           "Lửa dịu chiết gelatin mà không nhũ hóa quá mức.",
           "Nướng dựng hương Maillard.",
@@ -308,7 +308,7 @@ export const phoBrothChemistry = defineTopic({
       deep_dive: {
         title: "Nước dùng như hệ keo, dịch thủy phân, và không gian hương",
         dek: "Mạng gelatin, nhũ tương, và phân bố chất bay hơi.",
-        body: "Nước dùng nóng là hệ keo loãng: chuỗi gelatin, giọt mỡ nhũ hóa, và khoáng hòa tan. Khi nguội, gelatin tạo mạng thuận nghịch nhiệt, nên nước dùng đậm có thể đông. Độ trong phụ thuộc cỡ giọt và cụm protein; sôi dữ làm nhỏ giọt và giữ nhũ tương đục.\n\nHương là bài toán phân bố. Chất bay hơi kỵ nước nằm trong mỡ và không gian hơi; ninh lấy đi một phần và biến đổi phần khác. Maillard và caramel hóa trên gia vị nướng tạo pyrazine, furan và aldehyde. Đo một tô nghĩa là sắc ký chất bay hơi cộng lưu biến gelatin, không chỉ ghi chú vị. Câu hỏi khoa học bếp mở gồm nồi áp suất đổi hiệu suất collagen so với mất hương thế nào.",
+        body: "Nước dùng nóng là một hệ keo loãng, gồm các chuỗi gelatin, giọt mỡ li ti và khoáng hòa tan. Gelatin vốn là collagen, một sợi gồm ba chuỗi protein xoắn vào nhau. Nhiệt phá các liên kết giữ sợi xoắn, và những chuỗi rời ra tan vào nước. Khi nước dùng nguội, từng đoạn chuỗi xoắn lại và nối thành mạng lưới. Vì thế nước dùng đậm có thể đông lại, và chỉ cần hâm nóng là tan ra. Gel từ gelatin động vật có vú tan ở khoảng 22 đến 34 °C, thấp hơn thân nhiệt.\n\nNinh lâu hơn chưa chắc đã tốt hơn. Trong một nghiên cứu, xương bò được nấu bằng nồi áp suất ở 105 đến 120 °C. Lượng collagen trong nước tăng suốt bốn giờ đầu, rồi đến giờ thứ sáu lại giảm, có lẽ vì đun quá lâu cắt chuỗi thành những mẩu nhỏ. Nồi phở để hở không nóng đến thế, nên không thể áp dụng y nguyên số giờ này. Phòng thí nghiệm theo dõi quá trình ấy qua hydroxyproline, một amino acid dùng làm dấu hiệu của collagen.\n\nNước trong hay đục tùy vào cỡ giọt mỡ và các cụm protein. Sôi bùng đánh mỡ thành những giọt nhỏ, protein bọc quanh chúng và giữ cho nước đục như sữa. Với nước dùng xương gà, nhũ tương bền nhất sau 180 phút nấu. Đến phút 210, các hạt lại to dần lên.\n\nMùi thơm là chuyện các phân tử nằm ở đâu. Mỡ là kho chứa nhiều phân tử thơm, còn những phân tử khác bay theo hơi nước. Phản ứng Maillard tạo ra pyrazine và furan, có mùi rang và mùi hạt bùi. Mỡ phân hủy tạo ra aldehyde và ketone. Gia vị góp phần của mình, chẳng hạn anethole, mùi đặc trưng của hoa hồi. Nhà hóa học tách chúng bằng sắc ký khí, nhưng một danh sách phân tử thì chưa phải là hương vị.\n\nCòn nhiều điều chưa rõ. Chính nhóm nghiên cứu xương bò cho rằng gia vị là việc cần làm tiếp, mà phở thì không thể thiếu gia vị. Nồi áp suất cũng chưa có lời kết. Nó hay bị chê là làm mất mùi, nhưng một nghiên cứu về nước xương cá lại thấy hợp chất tạo hương phong phú nhất khi chiên xương trước rồi nấu áp suất. Điều đó có đúng với hoa hồi và gừng nướng hay không thì phải thử riêng.",
         keyTakeaways: [
           "Kết cấu nước dùng là hóa học gelatin cộng vật lý nhũ tương.",
           "Hương phụ thuộc độ bay hơi và phân bố vào mỡ.",
@@ -325,7 +325,7 @@ export const phoBrothChemistry = defineTopic({
           correctIndex: 1,
           explanation: "Gelatin tạo gel thuận nghịch nhiệt khi nước dùng nguội.",
         },
-        previewQuestion: "Vì sao nồi áp suất chiết gelatin nhanh hơn nhưng có thể làm hương phẳng?",
+        previewQuestion: "Nồi áp suất làm nhạt mùi nước dùng, hay giữ được mùi?",
         openQuestions: [
           "Áp suất và thời gian đánh đổi hiệu suất gelatin với mất chất bay hơi thế nào?",
           "Nhiệt nướng nào tối đa nốt Maillard mong muốn mà không đắng?",

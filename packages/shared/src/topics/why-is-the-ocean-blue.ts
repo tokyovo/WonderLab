@@ -48,11 +48,11 @@ export const whyIsTheOceanBlue = defineTopic({
   mythReality: {
     en: {
       myth: "The ocean is blue because it reflects the sky.",
-      reality: "Reflection adds some blue, but clear water itself absorbs red light and returns more blue. A white cup of deep water still looks bluish indoors.",
+      reality: "Reflection adds some blue, but clear water itself absorbs red light and returns more blue. Seen through a tube of pure water 3 meters long, plain light looks faintly blue, with no sky in sight.",
     },
     vi: {
       myth: "Đại dương xanh vì phản chiếu bầu trời.",
-      reality: "Phản chiếu thêm một phần xanh, nhưng nước trong tự hấp thụ ánh đỏ và trả lại nhiều xanh hơn. Một cốc nước sâu vẫn hơi xanh trong nhà.",
+      reality: "Phản chiếu thêm một phần xanh, nhưng nước trong tự hấp thụ ánh đỏ và trả lại nhiều xanh hơn. Nhìn ánh sáng qua một ống nước tinh khiết dài 3 mét vẫn thấy hơi xanh, dù chẳng có bầu trời nào.",
     },
   },
   prediction: {
@@ -100,7 +100,7 @@ export const whyIsTheOceanBlue = defineTopic({
           "Deep clear water looks blue.",
           "Mud and plants can change coastal color.",
         ],
-        didYouKnow: "A white cup of water can look slightly blue if the water is deep enough.",
+        didYouKnow: "Look through a tube of pure water 3 meters long, and it looks faintly blue.",
         quiz: {
           question: "Why does deep clear ocean water look blue?",
           choices: [
@@ -113,14 +113,14 @@ export const whyIsTheOceanBlue = defineTopic({
         },
         previewQuestion: "Is ocean blue only a reflection of the sky?",
         tryAtHome: {
-          title: "White cup, deep water",
+          title: "Clear cup, blue sea",
           materials: [
             "A white cup or bowl",
             "Water",
           ],
           steps: [
             "Fill the cup with water.",
-            "Look down. Deep water over white can look faintly blue even indoors.",
+            "Look down. The water looks clear, because a cup is too shallow to soak up much red light. The sea is deep enough.",
           ],
         },
       },
@@ -146,7 +146,7 @@ export const whyIsTheOceanBlue = defineTopic({
         },
         previewQuestion: "What besides the sky colors the sea?",
         tryAtHome: {
-          title: "Tea as a red-light filter",
+          title: "Tea as a color filter",
           materials: [
             "A glass of weak tea",
             "White paper",
@@ -182,7 +182,7 @@ export const whyIsTheOceanBlue = defineTopic({
       deep_dive: {
         title: "Inherent optical properties of seawater",
         dek: "Absorption and backscatter spectra set ocean color.",
-        body: "Ocean color is an inverse problem. The water-leaving radiance depends on absorption a(λ) and backscattering bb(λ). Pure seawater absorption is lowest in the blue and rises into the red, with vibrational overtones shaping the near infrared. Particle backscattering is often weakly wavelength dependent, while molecular scattering favors shorter waves.\n\nChlorophyll absorption near 440 and 675 nm, colored dissolved organic matter with an exponential blue-UV rise, and mineral sediment each leave fingerprints. Algorithms retrieve those constituents from satellite spectra. Uncertainties remain in optically complex coastal water, including monsoon-fed shelves off Vietnam, where several absorbers overlap.",
+        body: "Ocean color is an inverse problem: from the light that leaves the water, scientists work out what is in it. That light depends on absorption a(λ) and backscattering bb(λ).\n\nPure water already has a strong bias. Laboratory measurements put its lowest absorption near 420 nanometers. There, light could cross about 220 meters of pure water before fading to roughly a third of its strength. At 700 nanometers the distance is only about 1.6 meters. A red sponge seen through five extra meters of clear water looks drained of red. The cause is molecular. Water molecules vibrate in the infrared, and faint overtones of those vibrations reach into the red. Heavy water is the test. Its heavier hydrogen shifts the overtones out of the visible range, and it is colorless.\n\nEverything else in the sea edits that blue. Scattering by water molecules favors shorter waves, while scattering by particles changes less with wavelength. Chlorophyll absorbs near 440 and 675 nanometers. Colored dissolved organic matter and non-living particles absorb most strongly in the blue. Algorithms use these fingerprints to estimate what the water holds from satellite spectra. In the first six years of NASA's SeaWiFS record, the least chlorophyll was found west of Easter Island: about 0.019 milligrams in a cubic meter of seawater.\n\nColor may also be an early climate signal. Over 20 years of data from the Aqua satellite, 40% of the ocean surface shows a significant color trend, and low-latitude oceans have become greener. Chlorophyll alone shows a clear trend in a much smaller area. The cause is not settled. More drifting debris, more zooplankton, or more dissolved matter could each play a part.\n\nUncertainties are larger in optically complex coastal water, including the monsoon-fed shelves off Vietnam. There, mud, plankton, and dissolved matter overlap, and one spectrum can have more than one explanation.",
         keyTakeaways: [
           "Ocean color depends on absorption and backscatter spectra.",
           "Pure water already prefers to return blue.",
@@ -217,7 +217,7 @@ export const whyIsTheOceanBlue = defineTopic({
           "Nước sâu trong trông xanh.",
           "Bùn và cây có thể đổi màu nước ven bờ.",
         ],
-        didYouKnow: "Một cốc nước trắng có thể hơi xanh nếu nước đủ sâu.",
+        didYouKnow: "Nhìn qua một ống nước tinh khiết dài 3 mét, ta thấy màu hơi xanh.",
         quiz: {
           question: "Vì sao nước biển sâu trong trông xanh?",
           choices: [
@@ -230,14 +230,14 @@ export const whyIsTheOceanBlue = defineTopic({
         },
         previewQuestion: "Màu xanh biển có chỉ là phản chiếu trời không?",
         tryAtHome: {
-          title: "Cốc trắng, nước sâu",
+          title: "Cốc nước trong, biển xanh",
           materials: [
             "Một cốc hoặc bát trắng",
             "Nước",
           ],
           steps: [
             "Đổ đầy nước vào cốc.",
-            "Nhìn xuống. Nước sâu trên nền trắng có thể hơi xanh ngay trong nhà.",
+            "Nhìn xuống. Nước trông trong suốt, vì cốc quá nông nên chỉ hút được rất ít ánh đỏ. Biển thì đủ sâu.",
           ],
         },
       },
@@ -263,7 +263,7 @@ export const whyIsTheOceanBlue = defineTopic({
         },
         previewQuestion: "Ngoài bầu trời, điều gì nhuộm màu biển?",
         tryAtHome: {
-          title: "Trà như bộ lọc ánh đỏ",
+          title: "Trà như bộ lọc màu",
           materials: [
             "Một ly trà loãng",
             "Giấy trắng",
@@ -299,7 +299,7 @@ export const whyIsTheOceanBlue = defineTopic({
       deep_dive: {
         title: "Tính chất quang học nội tại của nước biển",
         dek: "Phổ hấp thụ và tán xạ ngược đặt màu đại dương.",
-        body: "Màu đại dương là bài toán ngược. Bức xạ rời mặt nước phụ thuộc hấp thụ a(λ) và tán xạ ngược bb(λ). Hấp thụ nước biển tinh khiết thấp nhất ở xanh và tăng về đỏ, với các họa âm dao động định hình cận hồng ngoại. Tán xạ ngược của hạt thường phụ thuộc bước sóng yếu, còn tán xạ phân tử ưu tiên sóng ngắn.\n\nHấp thụ diệp lục gần 440 và 675 nm, chất hữu cơ hòa tan có màu tăng theo hàm mũ về xanh-UV, và trầm tích khoáng mỗi thứ để lại dấu. Thuật toán lấy các thành phần ấy từ phổ vệ tinh. Bất định còn lớn ở nước ven bờ phức tạp quang học, kể cả thềm lục địa Việt Nam nhận nước mùa gió, nơi nhiều chất hấp thụ chồng lên nhau.",
+        body: "Màu đại dương là một bài toán ngược: từ ánh sáng đi ra khỏi mặt nước, nhà khoa học suy ra trong nước có gì. Ánh sáng ấy phụ thuộc vào độ hấp thụ a(λ) và độ tán xạ ngược bb(λ).\n\nBản thân nước tinh khiết đã thiên hẳn về màu xanh. Đo trong phòng thí nghiệm, nước hấp thụ ít nhất ở bước sóng gần 420 nanomét. Ở đó, ánh sáng có thể đi khoảng 220 mét trong nước tinh khiết rồi mới yếu còn chừng một phần ba. Ở 700 nanomét, quãng đường ấy chỉ khoảng 1,6 mét. Một miếng bọt biển đỏ nhìn qua thêm năm mét nước trong trông như mất hết sắc đỏ. Nguyên nhân nằm ở phân tử. Phân tử nước dao động ở vùng hồng ngoại, và những họa âm yếu của dao động ấy lan sang vùng đỏ. Nước nặng là phép thử. Hydro nặng hơn đẩy các họa âm ra khỏi vùng nhìn thấy, nên nước nặng không có màu.\n\nMọi thứ khác trong biển đều chỉnh lại màu xanh ấy. Phân tử nước tán xạ mạnh hơn ở sóng ngắn, còn tán xạ của các hạt ít thay đổi theo bước sóng. Diệp lục hấp thụ gần 440 và 675 nanomét. Chất hữu cơ hòa tan có màu và các hạt không sống hấp thụ mạnh nhất ở vùng xanh lam. Thuật toán dựa vào những dấu vết này để ước tính các chất trong nước từ phổ vệ tinh. Trong sáu năm đầu của bộ số liệu SeaWiFS của NASA, nơi ít diệp lục nhất nằm ở phía tây đảo Phục Sinh: khoảng 0,019 miligam trong mỗi mét khối nước biển.\n\nMàu biển còn có thể là tín hiệu sớm của biến đổi khí hậu. Trong 20 năm dữ liệu từ vệ tinh Aqua, 40% mặt đại dương có xu hướng đổi màu rõ rệt, và các vùng biển vĩ độ thấp đã xanh lục hơn. Nếu chỉ xét diệp lục, vùng có xu hướng rõ nhỏ hơn nhiều. Nguyên nhân vẫn chưa ngã ngũ. Có thể do nhiều mảnh vụn trôi nổi hơn, nhiều động vật phù du hơn, hoặc nhiều chất hòa tan hơn.\n\nỞ vùng nước ven bờ phức tạp về quang học, độ bất định lớn hơn, kể cả trên thềm lục địa Việt Nam, nơi nhận nước sông theo mùa mưa. Ở đó, bùn, phù du và chất hòa tan chồng lên nhau, và một phổ có thể có nhiều cách giải thích.",
         keyTakeaways: [
           "Màu biển phụ thuộc phổ hấp thụ và tán xạ ngược.",
           "Nước tinh khiết đã ưu tiên trả lại màu xanh.",
