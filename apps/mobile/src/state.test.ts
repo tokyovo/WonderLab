@@ -6,7 +6,6 @@ import {
   STATE_KEY,
   parseState,
   reducer,
-  serializeState,
   uiLocale,
   type Action,
   type AppState,
@@ -80,7 +79,7 @@ describe("persistence", () => {
       { type: "saveWord", word: purr },
       { type: "recordVisit", slug: cats, level: "adult" },
     );
-    await store.setItem(STATE_KEY, serializeState(state));
+    await store.setItem(STATE_KEY, JSON.stringify(state));
     expect(parseState(await store.getItem(STATE_KEY))).toEqual(state);
   });
 

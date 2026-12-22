@@ -4,6 +4,7 @@ import { Linking, View } from "react-native";
 import { useApp } from "../app-provider.tsx";
 import { PRIVACY_POLICY_URL } from "../config.ts";
 import { UI } from "../copy.ts";
+import { GrownUpScreen } from "../grown-up-gate.tsx";
 import type { RestoreResult } from "../plus.ts";
 import { SPACE } from "../theme.ts";
 import { Button, Card, Heading, Screen, Txt } from "../ui.tsx";
@@ -12,6 +13,14 @@ const TOTAL = TOPICS.length;
 const FREE = FREE_TOPIC_SLUGS.length;
 
 export default function PlusScreen() {
+  return (
+    <GrownUpScreen>
+      <Plus />
+    </GrownUpScreen>
+  );
+}
+
+function Plus() {
   const { locale, plus } = useApp();
   const t = UI[locale];
   return (
@@ -38,6 +47,7 @@ function Benefits() {
   const t = UI[locale];
   const benefits = [
     t.plusMore.replace("{more}", String(TOTAL - FREE)).replace("{total}", String(TOTAL)),
+    t.plusPlay,
     t.plusDepths,
     t.plusFree.replace("{free}", String(FREE)),
   ];

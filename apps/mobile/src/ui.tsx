@@ -13,10 +13,11 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { SvgXml } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
 import type { Loaded } from "./api.ts";
-import { UI } from "./copy.ts";
+import { ANIMAL_COPY, UI, fill } from "./copy.ts";
+import type { Animal } from "./family.ts";
 import { MIN_TOUCH, RADIUS, SPACE, type Palette } from "./theme.ts";
 
-type Tone = keyof Pick<Palette, "ink" | "muted" | "brand" | "ok" | "bad" | "onBrand">;
+type Tone = keyof Pick<Palette, "ink" | "muted" | "brand" | "ok" | "bad" | "onBrand" | "sunInk">;
 
 export function Txt({
   size = 16,
@@ -43,7 +44,7 @@ export function Txt({
           color: theme.palette[tone],
           fontSize,
           lineHeight: Math.round(fontSize * 1.45),
-          fontWeight: bold ? "700" : "400",
+          fontWeight: bold ? "800" : "400",
         },
         style,
       ]}
@@ -129,6 +130,103 @@ export function Button({
         {label}
       </Text>
     </Pressable>
+  );
+}
+
+// The chunky button for the one main action on a screen. It sinks when pressed.
+export function BigButton({
+  label,
+  onPress,
+  disabled = false,
+  role = "button",
+  accessibilityLabel,
+  style,
+  testID,
+}: {
+  label: string;
+  onPress: () => void;
+  disabled?: boolean;
+  role?: "button" | "link";
+  accessibilityLabel?: string | undefined;
+  style?: StyleProp<ViewStyle>;
+  testID: string;
+}) {
+  const { theme, play } = useApp();
+  const { palette } = theme;
+  return (
+    <Pressable
+      testID={testID}
+      accessibilityRole={role}
+      accessibilityLabel={accessibilityLabel ?? label}
+      accessibilityState={{ disabled }}
+      disabled={disabled}
+      onPress={() => {
+        play("tap");
+        onPress();
+      }}
+      style={({ pressed }) => [
+        styles.big,
+        {
+          backgroundColor: disabled ? palette.line : palette.sun,
+          borderColor: palette.sunInk,
+          borderBottomColor: disabled ? palette.line : theme.highContrast ? palette.sunInk : "#D99A0B",
+          borderWidth: theme.highContrast ? 2 : 0,
+          borderBottomWidth: 5,
+          transform: [{ translateY: pressed ? 3 : 0 }],
+        },
+        style,
+      ]}
+    >
+      <Txt size={19} bold tone={disabled ? "ink" : "sunInk"} style={{ textAlign: "center" }}>
+        {label}
+      </Txt>
+    </Pressable>
+  );
+}
+
+// Pictures that repeat what the text says, so screen readers skip them.
+export function Emoji({ children, size }: { children: string; size: number }) {
+  return (
+    <Text
+      allowFontScaling={false}
+      accessibilityElementsHidden
+      importantForAccessibility="no-hide-descendants"
+      aria-hidden
+      style={{ fontSize: size, lineHeight: Math.round(size * 1.25), textAlign: "center" }}
+    >
+      {children}
+    </Text>
+  );
+}
+
+export function Avatar({ animal, size = 40 }: { animal: Animal; size?: number }) {
+  const { theme } = useApp();
+  return (
+    <View
+      style={{
+        width: size,
+        height: size,
+        borderRadius: size / 2,
+        alignItems: "center",
+        justifyContent: "center",
+        backgroundColor: theme.palette.sun,
+      }}
+    >
+      <Emoji size={Math.round(size * 0.6)}>{ANIMAL_COPY[animal].icon}</Emoji>
+    </View>
+  );
+}
+
+export function Stars({ stars, size = 18 }: { stars: number; size?: number }) {
+  const { locale } = useApp();
+  return (
+    <View accessible accessibilityLabel={fill(UI[locale].starsLabel, { n: stars })} style={{ flexDirection: "row", gap: 2 }}>
+      {[1, 2, 3].map((n) => (
+        <View key={n} style={{ opacity: n <= stars ? 1 : 0.28 }}>
+          <Emoji size={size}>{n <= stars ? "⭐" : "☆"}</Emoji>
+        </View>
+      ))}
+    </View>
   );
 }
 
@@ -295,6 +393,15 @@ export const styles = StyleSheet.create({
   pill: { borderRadius: RADIUS.pill },
   illustration: { width: "100%", borderRadius: RADIUS.md, overflow: "hidden" },
   card: { borderRadius: RADIUS.md, padding: SPACE.lg, gap: SPACE.md },
+  big: {
+    minHeight: 60,
+    borderRadius: RADIUS.md,
+    borderBottomWidth: 5,
+    paddingHorizontal: SPACE.lg,
+    paddingVertical: SPACE.sm,
+    alignItems: "center",
+    justifyContent: "center",
+  },
   badge: {
     alignSelf: "flex-start",
     borderRadius: RADIUS.pill,

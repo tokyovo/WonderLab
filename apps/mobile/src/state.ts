@@ -19,6 +19,9 @@ import {
   type SavedWord,
   type TopicSlug,
 } from "@wonderlab/shared";
+import { asRecord, parseJson } from "./json.ts";
+import type { Attempt } from "./player.ts";
+import { EMPTY_PROGRESS, parseProgress, recordReview, saveAttempt, type Progress } from "./progress.ts";
 
 export type Prefs = {
   readonly readingMode: ReadingMode;
@@ -36,6 +39,7 @@ export type AppState = {
   readonly savedSlugs: readonly TopicSlug[];
   readonly savedWords: readonly SavedWord[];
   readonly passport: Passport;
+  readonly progress: Progress;
 };
 
 export type Action =
@@ -48,8 +52,11 @@ export type Action =
   | { readonly type: "saveWord"; readonly word: SavedWord }
   | { readonly type: "removeWord"; readonly word: SavedWord }
   | { readonly type: "recordVisit"; readonly slug: TopicSlug; readonly level: DepthLevel }
-  | { readonly type: "hydrate"; readonly state: AppState };
+  // day is dayNumber() on the player's own calendar.
+  | { readonly type: "saveAttempt"; readonly slug: TopicSlug; readonly attempt: Attempt; readonly day: number }
+  | { readonly type: "answerReview"; readonly slug: string; readonly right: boolean; readonly day: number };
 
+// Where versions up to 0.4.0 kept their one state. family.ts migrates it.
 export const STATE_KEY = "wonderlab.state.v1";
 
 export const DEFAULT_PREFS: Prefs = {
@@ -66,6 +73,7 @@ export const DEFAULT_STATE: AppState = {
   savedSlugs: [],
   savedWords: [],
   passport: EMPTY_PASSPORT,
+  progress: EMPTY_PROGRESS,
 };
 
 export function uiLocale(prefs: Prefs): Locale {
@@ -111,8 +119,10 @@ export function reducer(state: AppState, action: Action): AppState {
       const passport = recordVisit(state.passport, action.slug, action.level);
       return passport === state.passport ? state : { ...state, passport };
     }
-    case "hydrate":
-      return action.state;
+    case "saveAttempt":
+      return { ...state, progress: saveAttempt(state.progress, action.slug, action.attempt, action.day) };
+    case "answerReview":
+      return { ...state, progress: recordReview(state.progress, action.slug, action.right, action.day) };
     default: {
       const exhaustive: never = action;
       return exhaustive;
@@ -120,19 +130,13 @@ export function reducer(state: AppState, action: Action): AppState {
   }
 }
 
-export function serializeState(state: AppState): string {
-  return JSON.stringify(state);
-}
-
 // Stored state is external data. Each field parses on its own, so one corrupt
 // or retired value falls back to its default without wiping the rest.
 export function parseState(raw: string | null): AppState {
-  let value: unknown;
-  try {
-    value = raw === null ? null : JSON.parse(raw);
-  } catch {
-    return DEFAULT_STATE;
-  }
+  return parseAppState(parseJson(raw));
+}
+
+export function parseAppState(value: unknown): AppState {
   const record = asRecord(value);
   const prefs = asRecord(record.prefs);
   const readingMode = isReadingMode(prefs.readingMode) ? prefs.readingMode : DEFAULT_PREFS.readingMode;
@@ -157,6 +161,7 @@ export function parseState(raw: string | null): AppState {
           .filter((word, index, all) => all.findIndex((item) => sameWord(item, word)) === index)
       : [],
     passport: parsePassportValue(record.passport),
+    progress: parseProgress(record.progress),
   };
 }
 
@@ -166,10 +171,4 @@ function withPrefs(state: AppState, patch: Partial<Prefs>): AppState {
 
 function sameWord(a: Pick<SavedWord, "id" | "slug">, b: Pick<SavedWord, "id" | "slug">): boolean {
   return a.id === b.id && a.slug === b.slug;
-}
-
-function asRecord(value: unknown): Readonly<Record<string, unknown>> {
-  return typeof value === "object" && value !== null && !Array.isArray(value)
-    ? (value as Record<string, unknown>)
-    : {};
 }

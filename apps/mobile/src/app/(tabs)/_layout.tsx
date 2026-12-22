@@ -1,24 +1,14 @@
 import { Tabs } from "expo-router/js-tabs";
-import { PixelRatio, Text, type ColorValue } from "react-native";
+import { PixelRatio } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
 import { UI } from "../../copy.ts";
 import { SPACE } from "../../theme.ts";
+import { Emoji } from "../../ui.tsx";
 
 const ICON_SIZE = 22;
 const ICON_LINE = 28;
 const LABEL_GAP = 4;
-
-function TabIcon({ glyph, color }: { glyph: string; color: ColorValue }) {
-  return (
-    <Text
-      allowFontScaling={false}
-      style={{ color, fontSize: ICON_SIZE, lineHeight: ICON_LINE, textAlign: "center" }}
-    >
-      {glyph}
-    </Text>
-  );
-}
 
 export default function TabsLayout() {
   const { locale, theme } = useApp();
@@ -26,7 +16,7 @@ export default function TabsLayout() {
   const insets = useSafeAreaInsets();
   // The bar's height follows the label's real line height: the app's A / A+ /
   // A++ scale times Android's system font scale, plus the gesture/nav inset.
-  // A fixed height clipped "Discover" / "Khám phá" at A++.
+  // A fixed height clipped the labels at A++.
   // React Native scales fontSize and lineHeight by the system font scale when
   // rendering, so only the bar height multiplies by it here.
   const labelSize = theme.size(13);
@@ -62,17 +52,25 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: UI[locale].discover,
-          tabBarButtonTestID: "tab-discover",
-          tabBarIcon: ({ color }) => <TabIcon glyph="✦" color={color} />,
+          title: UI[locale].home,
+          tabBarButtonTestID: "tab-home",
+          tabBarIcon: () => <Emoji size={ICON_SIZE}>🚀</Emoji>,
+        }}
+      />
+      <Tabs.Screen
+        name="browse"
+        options={{
+          title: UI[locale].browse,
+          tabBarButtonTestID: "tab-browse",
+          tabBarIcon: () => <Emoji size={ICON_SIZE}>🔎</Emoji>,
         }}
       />
       <Tabs.Screen
         name="saved"
         options={{
-          title: UI[locale].saved,
-          tabBarButtonTestID: "tab-saved",
-          tabBarIcon: ({ color }) => <TabIcon glyph="★" color={color} />,
+          title: UI[locale].collection,
+          tabBarButtonTestID: "tab-collection",
+          tabBarIcon: () => <Emoji size={ICON_SIZE}>🏅</Emoji>,
         }}
       />
     </Tabs>

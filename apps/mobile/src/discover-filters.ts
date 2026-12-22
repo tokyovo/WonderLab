@@ -110,6 +110,13 @@ export function applyDiscoverFilters(
   return tiers.flat();
 }
 
+// The app can hold topics that the server does not know yet. They follow the
+// server's own, whose copy may be newer.
+export function withBundled(served: readonly TopicSummary[], bundled: readonly TopicSummary[]): readonly TopicSummary[] {
+  const known = new Set(served.map((topic) => topic.slug));
+  return [...served, ...bundled.filter((topic) => !known.has(topic.slug))];
+}
+
 export type CategoryCounts = Readonly<Record<CategoryFilter, number>>;
 
 export function countTopicsByCategory(topics: readonly TopicSummary[]): CategoryCounts {

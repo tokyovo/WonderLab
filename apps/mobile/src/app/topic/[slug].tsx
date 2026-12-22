@@ -4,10 +4,10 @@ import {
   getRelatedTopics,
   isTopicSlug,
   nextDepthLevel,
-  topicAccess,
   type DepthLevel,
   type Locale,
   type Quiz,
+  type Source,
   type Topic,
   type TopicSlug,
   type TryAtHome,
@@ -15,17 +15,21 @@ import {
 import { router, useLocalSearchParams } from "expo-router";
 import { Stack } from "expo-router/stack";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Pressable, Share, View } from "react-native";
-import { useApp } from "../../app-provider.tsx";
+import { Linking, Pressable, Share, View } from "react-native";
+import { useAccess, useApp } from "../../app-provider.tsx";
 import { ListenBar, useNarration } from "../../listen-bar.tsx";
 import { speakingIndex } from "../../narration.ts";
 import { topicDeepLink } from "../../config.ts";
 import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.tsx";
 import { UI } from "../../copy.ts";
+import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "../../grown-up-gate.tsx";
+import { LockedWonder } from "../../locked.tsx";
 import { isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, Heading, Illustration, OfflineBanner, PlusBadge, Screen, Txt } from "../../ui.tsx";
+import { BigButton, Button, Card, Heading, Illustration, OfflineBanner, PlusBadge, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
+import { openPlay, useIsOpen } from "../../wonder-card.tsx";
+import { getWonder } from "../../wonders.ts";
 
 export default function TopicScreen() {
   const params = useLocalSearchParams<{ slug?: string }>();
@@ -43,23 +47,11 @@ function NotFound() {
 }
 
 function TopicLoader({ slug }: { slug: TopicSlug }) {
-  const { api, locale, state, plus } = useApp();
-  const hasPlus = plus.kind === "owned";
+  const { api, locale } = useApp();
   const load = useCallback(() => api.fetchTopic(slug), [api, slug]);
   const result = useLoad(load);
-  // Today's Wonder is the same topic in every language and level, so the ones
-  // this screen opened with will do. Asking again on a depth switch would
-  // unmount the reader while it loads.
-  const [dailyRequest] = useState({ locale, level: state.prefs.level });
-  const loadDailySlug = useCallback(
-    async () => (hasPlus ? null : (await api.fetchDaily(dailyRequest)).value.topic.slug),
-    [api, hasPlus, dailyRequest],
-  );
-  const daily = useLoad(loadDailySlug);
-  const dailySlug = daily.kind === "ready" ? daily.value : null;
-  const locked = topicAccess(slug, hasPlus, dailySlug) === "locked";
-  // A topic that looks locked may turn out to be Today's Wonder.
-  if (result.kind === "loading" || (locked && daily.kind === "loading")) {
+  const access = useAccess(slug);
+  if (result.kind === "loading" || access === "loading") {
     return (
       <Screen testID="screen-reader-loading" edges={["bottom"]}>
         <Txt tone="muted">{UI[locale].loading}</Txt>
@@ -67,7 +59,7 @@ function TopicLoader({ slug }: { slug: TopicSlug }) {
     );
   }
   if (result.kind === "error" || result.value === null) return <NotFound />;
-  if (locked) {
+  if (access === "locked") {
     return (
       <Screen testID="screen-reader-locked" edges={["bottom"]}>
         <LockedTopic topic={result.value.value} />
@@ -77,49 +69,34 @@ function TopicLoader({ slug }: { slug: TopicSlug }) {
   return (
     <Screen testID="screen-reader" edges={["bottom"]}>
       <OfflineBanner source={result.value.source} />
-      <Reader topic={result.value.value} dailySlug={dailySlug} />
+      <Reader topic={result.value.value} />
     </Screen>
   );
 }
 
 function LockedTopic({ topic }: { topic: Topic }) {
   const { state, locale } = useApp();
-  const t = UI[locale];
   const variant = topic.content[locale][state.prefs.level];
   return (
-    <View style={{ gap: SPACE.lg }}>
+    <>
       <Stack.Screen options={{ title: variant.title }} />
-      <Illustration svg={topic.illustrationSvg} />
-      <View testID="reader-header" style={{ gap: SPACE.sm }}>
-        <Heading size={26}>{variant.title}</Heading>
-        <Txt size={18} tone="muted">
-          {variant.dek}
-        </Txt>
-      </View>
-      <Card testID="locked-teaser">
-        <PlusBadge />
-        <Txt size={18} bold>
-          {variant.previewQuestion}
-        </Txt>
-        <Txt>{t.lockedBody}</Txt>
-        <Button
-          testID="locked-open-plus"
-          variant="primary"
-          role="link"
-          label={t.plusCardOpen}
-          onPress={() => router.push("/plus")}
-        />
-      </Card>
-    </View>
+      <LockedWonder
+        picture={<Illustration svg={topic.illustrationSvg} />}
+        title={variant.title}
+        dek={variant.dek}
+        question={variant.previewQuestion}
+      />
+    </>
   );
 }
 
-function Reader({ topic, dailySlug }: { topic: Topic; dailySlug: string | null }) {
+function Reader({ topic }: { topic: Topic }) {
   const { state, dispatch, locale } = useApp();
   const { level, readingMode } = state.prefs;
   const [comfortOpen, setComfortOpen] = useState(false);
   const t = UI[locale];
   const variant = topic.content[locale][level];
+  const wonder = getWonder(topic.slug);
   const saved = state.savedSlugs.includes(topic.slug);
   const next = nextDepthLevel(level);
   const paragraphs = useMemo(() => variant.body.split("\n\n"), [variant.body]);
@@ -152,6 +129,16 @@ function Reader({ topic, dailySlug }: { topic: Topic; dailySlug: string | null }
           {variant.dek}
         </Txt>
       </View>
+
+      {wonder ? (
+        <BigButton
+          testID="reader-play"
+          role="link"
+          label={`${wonder.icon} ${t.playThis}`}
+          accessibilityLabel={t.playThis}
+          onPress={() => openPlay(wonder.slug)}
+        />
+      ) : null}
 
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
         <Button
@@ -213,7 +200,9 @@ function Reader({ topic, dailySlug }: { topic: Topic; dailySlug: string | null }
         />
       ) : null}
 
-      <Related topic={topic} dailySlug={dailySlug} onOpen={narration.stop} />
+      {wonder ? <Sources sources={wonder.sources} /> : null}
+
+      <Related topic={topic} onOpen={narration.stop} />
     </View>
   );
 }
@@ -492,19 +481,55 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
   );
 }
 
+// Where the facts were checked. The pages are on the open web, so a grown-up
+// has to pass the check before one opens.
+function Sources({ sources }: { sources: readonly Source[] }) {
+  const { locale } = useApp();
+  const [asked, setAsked] = useState<string | null>(null);
+  const t = UI[locale];
+  const open = (url: string) => void Linking.openURL(url).catch(() => undefined);
+  return (
+    <Card testID="reader-sources">
+      <Heading size={18}>{t.sources}</Heading>
+      <Txt size={14} tone="muted">
+        {t.sourcesHint}
+      </Txt>
+      {sources.map((source, index) => (
+        <Button
+          key={source.url}
+          testID={`source-${index}`}
+          role="link"
+          label={`${source.title} ↗`}
+          accessibilityLabel={source.title}
+          style={{ alignItems: "flex-start" }}
+          onPress={() => (hasGrownUpPass() ? open(source.url) : setAsked(source.url))}
+        />
+      ))}
+      {asked !== null ? (
+        <GrownUpCheck
+          onPass={() => {
+            giveGrownUpPass();
+            setAsked(null);
+            open(asked);
+          }}
+        />
+      ) : null}
+    </Card>
+  );
+}
+
 // "Keep Exploring": three next reads, unexplored same-category first (see
 // getRelatedTopics). Narration is stopped before the push so speech never
 // carries over to the next topic, even if focus events arrive late.
 function Related({
   topic,
-  dailySlug,
   onOpen,
 }: {
   topic: Topic;
-  dailySlug: string | null;
   onOpen: () => void;
 }) {
-  const { state, locale, theme, plus } = useApp();
+  const { state, locale, theme } = useApp();
+  const isOpen = useIsOpen();
   const t = UI[locale];
   const explored = state.passport.explored;
   const related = getRelatedTopics(topic.slug, TOPICS, explored);
@@ -515,7 +540,7 @@ function Related({
       {related.map((item) => {
         const copy = item.content[locale][state.prefs.level];
         const seen = explored.includes(item.slug);
-        const locked = topicAccess(item.slug, plus.kind === "owned", dailySlug) === "locked";
+        const locked = !isOpen(item.slug);
         const category = CATEGORY_LABELS[locale][item.category];
         const marks = [...(locked ? [t.plusBadge] : []), ...(seen ? [t.explored] : [])];
         return (

@@ -1,46 +1,56 @@
-import {
-  CATEGORY_LABELS,
-  TOPICS,
-  categoryStamps,
-  getTopicBySlug,
-  milestones,
-  type Stamp,
-  type Topic,
-} from "@wonderlab/shared";
-import { router } from "expo-router";
-import { View } from "react-native";
+import { CATEGORY_LABELS, getTopicBySlug, type Topic, type Wonder } from "@wonderlab/shared";
+import { Pressable, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
-import { MILESTONE_COPY, UI, type UiKey } from "../../copy.ts";
-import type { PlusState } from "../../plus.ts";
+import { UI, fill } from "../../copy.ts";
+import { Passport } from "../../passport-card.tsx";
+import { starsOf, totalStars } from "../../progress.ts";
 import { RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, Heading, Screen, Txt } from "../../ui.tsx";
+import { Button, Card, Emoji, Heading, Screen, Stars, Txt } from "../../ui.tsx";
+import { WonderIcon, openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
+import { ORDERED_WONDERS, getWonder } from "../../wonders.ts";
 
-const PLUS_STATUS: Record<PlusState["kind"], UiKey> = {
-  owned: "plusStatusOwned",
-  pending: "plusStatusPending",
-  loading: "plusStatusNone",
-  unavailable: "plusStatusNone",
-  offer: "plusStatusNone",
-};
+const TO_FIND = 6;
 
-export default function SavedScreen() {
-  const { state, locale, plus } = useApp();
+export default function CollectionScreen() {
+  const { state, locale } = useApp();
+  const { progress } = state;
   const t = UI[locale];
-  const bookmarks = state.savedSlugs.flatMap((slug) => {
-    const topic = getTopicBySlug(slug);
-    return topic ? [topic] : [];
-  });
+  const isOpen = useIsOpen();
+  // Newest badge first.
+  const earned = progress.finished.flatMap(({ slug }) => getWonder(slug) ?? []).reverse();
+  const missing = ORDERED_WONDERS.filter((wonder) => starsOf(progress, wonder.slug) === 0);
+  const toFind = [...missing.filter((wonder) => isOpen(wonder.slug)), ...missing.filter((wonder) => !isOpen(wonder.slug))];
+  const bookmarks = state.savedSlugs.flatMap((slug) => getTopicBySlug(slug) ?? []);
   return (
-    <Screen testID="screen-saved">
-      <Heading size={28}>{t.saved}</Heading>
-      <Button
-        testID="saved-plus"
-        role="link"
-        label={`${t.plus} · ${t[PLUS_STATUS[plus.kind]]}`}
-        accessibilityLabel={`${t.plus}, ${t[PLUS_STATUS[plus.kind]]}`}
-        onPress={() => router.push("/plus")}
-      />
-      <Passport />
+    <Screen testID="screen-collection">
+      <Heading size={28}>{t.collection}</Heading>
+      <View testID="collection-stats" style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
+        <Stat id="badges" icon="🏅" value={earned.length} label={t.statBadges} />
+        <Stat id="stars" icon="⭐" value={totalStars(progress)} label={t.statStars} />
+        <Stat id="days" icon="🌞" value={progress.days.count} label={t.statDays} />
+      </View>
+
+      <View testID="collection-badges" style={{ gap: SPACE.md }}>
+        <Heading size={20}>{t.badges}</Heading>
+        {earned.length === 0 ? <Txt tone="muted">{t.badgesNone}</Txt> : null}
+        <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.md }}>
+          {earned.map((wonder) => (
+            <Badge key={wonder.slug} wonder={wonder} stars={starsOf(progress, wonder.slug)} />
+          ))}
+        </View>
+      </View>
+
+      {toFind.length > 0 ? (
+        <View testID="collection-to-find" style={{ gap: SPACE.md }}>
+          <Heading size={20}>{t.badgesToFind}</Heading>
+          <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.md }}>
+            {toFind.slice(0, TO_FIND).map((wonder) => (
+              <Badge key={wonder.slug} wonder={wonder} stars={0} />
+            ))}
+          </View>
+          {toFind.length > TO_FIND ? <Txt tone="muted">{fill(t.moreToFind, { n: toFind.length - TO_FIND })}</Txt> : null}
+        </View>
+      ) : null}
 
       <View testID="saved-bookmarks" style={{ gap: SPACE.sm }}>
         <Heading size={20}>{t.bookmarks}</Heading>
@@ -55,7 +65,74 @@ export default function SavedScreen() {
       </View>
 
       <Words />
+      <Passport />
     </Screen>
+  );
+}
+
+function Stat({ id, icon, value, label }: { id: string; icon: string; value: number; label: string }) {
+  const { theme } = useApp();
+  return (
+    <Card
+      testID={`stat-${id}`}
+      style={{ flexGrow: 1, flexBasis: theme.size(96), padding: SPACE.md, gap: 0, alignItems: "center" }}
+    >
+      <View accessible accessibilityLabel={`${label}: ${value}`} style={{ alignItems: "center" }}>
+        <Emoji size={28}>{icon}</Emoji>
+        <Txt size={24} bold>
+          {String(value)}
+        </Txt>
+        <Txt size={13} tone="muted" style={{ textAlign: "center" }}>
+          {label}
+        </Txt>
+      </View>
+    </Card>
+  );
+}
+
+// An earned badge shows its name and stars. One still to find shows the
+// wonder's title and a question mark, so it reads as an invitation.
+function Badge({ wonder, stars }: { wonder: Wonder; stars: number }) {
+  const { locale, theme } = useApp();
+  const { palette } = theme;
+  const t = UI[locale];
+  const earned = stars > 0;
+  const name = earned ? wonder.badge[locale] : wonder.title[locale];
+  return (
+    <Pressable
+      testID={earned ? `badge-${wonder.slug}` : `badge-to-find-${wonder.slug}`}
+      accessibilityRole="link"
+      accessibilityLabel={earned ? `${name}, ${fill(t.starsLabel, { n: stars })}` : `${t.play}: ${name}`}
+      onPress={() => openPlay(wonder.slug)}
+      style={({ pressed }) => ({
+        flexGrow: 1,
+        flexBasis: theme.size(140),
+        maxWidth: theme.size(200),
+        alignItems: "center",
+        gap: SPACE.xs,
+        padding: SPACE.md,
+        borderRadius: RADIUS.md,
+        borderWidth: 2,
+        borderStyle: earned ? "solid" : "dashed",
+        borderColor: palette.line,
+        backgroundColor: earned ? palette.card : "transparent",
+        transform: [{ scale: pressed ? 0.97 : 1 }],
+      })}
+    >
+      {earned ? (
+        <WonderIcon icon={wonder.icon} world={theme.world(wonder.color)} size={76} />
+      ) : (
+        <View style={{ width: 76, height: 76, borderRadius: 38, borderWidth: 3, borderColor: palette.line, alignItems: "center", justifyContent: "center" }}>
+          <Txt size={30} bold tone="muted" style={{ fontSize: 30, lineHeight: 38 }}>
+            ?
+          </Txt>
+        </View>
+      )}
+      <Txt size={15} bold style={{ textAlign: "center" }}>
+        {name}
+      </Txt>
+      {earned ? <Stars stars={stars} /> : null}
+    </Pressable>
   );
 }
 
@@ -68,7 +145,7 @@ function Bookmark({ topic }: { topic: Topic }) {
       role="link"
       label={variant.title}
       accessibilityLabel={`${variant.title}, ${CATEGORY_LABELS[locale][topic.category]}`}
-      onPress={() => router.push({ pathname: "/topic/[slug]", params: { slug: topic.slug } })}
+      onPress={() => openArticle(topic.slug)}
     />
   );
 }
@@ -94,172 +171,6 @@ function Words() {
           />
         </Card>
       ))}
-    </View>
-  );
-}
-
-// Counts only grow and unearned stamps read as "ready when you are": nothing
-// here can be lost, broken, or missed.
-function Passport() {
-  const { state, locale, theme } = useApp();
-  const { palette } = theme;
-  const t = UI[locale];
-  const stamps = categoryStamps(state.passport, TOPICS);
-  const earnedMilestones = milestones(state.passport, state.savedWords.length);
-  const stats = [
-    { id: "explored", label: t.statExplored, value: state.passport.explored.length },
-    { id: "climbed", label: t.statClimbed, value: state.passport.climbed.length },
-    { id: "words", label: t.statWords, value: state.savedWords.length },
-  ];
-  return (
-    <Card testID="passport-card">
-      <Heading size={22}>{t.passport}</Heading>
-      <Txt tone="muted">{t.passportIntro}</Txt>
-      <View style={{ flexDirection: "row", gap: SPACE.sm }}>
-        {stats.map((stat) => (
-          <View
-            key={stat.label}
-            testID={`passport-stat-${stat.id}`}
-            accessible
-            accessibilityLabel={`${stat.label}: ${stat.value}`}
-            style={{
-              flex: 1,
-              padding: SPACE.sm,
-              borderRadius: RADIUS.sm,
-              borderWidth: theme.highContrast ? 2 : 1,
-              borderColor: palette.line,
-              alignItems: "center",
-            }}
-          >
-            <Txt size={24} bold tone="brand">
-              {String(stat.value)}
-            </Txt>
-            <Txt size={12} tone="muted" style={{ textAlign: "center" }}>
-              {stat.label}
-            </Txt>
-          </View>
-        ))}
-      </View>
-
-      <CuriosityMap stamps={stamps} />
-
-      <Txt size={13} tone="muted" bold>
-        {t.stamps}
-      </Txt>
-      <View testID="passport-stamps" style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
-        {stamps.map((stamp) => {
-          const name = CATEGORY_LABELS[locale][stamp.category];
-          const status = stamp.earned ? t.stampEarned : t.stampWaiting;
-          return (
-            <View
-              key={stamp.category}
-              testID={`passport-stamp-${stamp.category}${stamp.earned ? "-earned" : ""}`}
-              accessible
-              accessibilityLabel={`${name}: ${status}, ${stamp.explored}/${stamp.total}`}
-              style={{
-                minWidth: 140,
-                flexGrow: 1,
-                minHeight: 48,
-                padding: SPACE.sm,
-                borderRadius: RADIUS.md,
-                borderWidth: 2,
-                borderStyle: stamp.earned ? "solid" : "dashed",
-                borderColor: stamp.earned ? palette.ok : palette.line,
-              }}
-            >
-              <Txt bold tone={stamp.earned ? "ok" : "muted"}>
-                {stamp.earned ? "✓ " : "○ "}
-                {name}
-              </Txt>
-              <Txt size={13} tone="muted">
-                {status} · {stamp.explored}/{stamp.total}
-              </Txt>
-            </View>
-          );
-        })}
-      </View>
-      {earnedMilestones.map((milestone) => {
-        const copy = MILESTONE_COPY[locale][milestone.id];
-        return (
-          <Txt key={milestone.id} tone={milestone.earned ? "ok" : "muted"}>
-            {milestone.earned ? "★ " : "☆ "}
-            {copy.name} · {copy.hint}
-          </Txt>
-        );
-      })}
-    </Card>
-  );
-}
-
-// A compact progress view of all six categories: one dot per wonder, filled
-// for each one opened. Filled vs hollow carries the meaning, not color alone,
-// and dot size follows the font scale so A++ stays legible.
-function CuriosityMap({ stamps }: { stamps: readonly Stamp[] }) {
-  const { locale, theme } = useApp();
-  const { palette } = theme;
-  const t = UI[locale];
-  const dot = Math.max(14, theme.size(14));
-  const ring = theme.highContrast ? palette.ink : palette.brand;
-  return (
-    <View testID="curiosity-map" style={{ gap: SPACE.sm }}>
-      <Txt size={13} tone="muted" bold>
-        {t.map}
-      </Txt>
-      <Txt size={13} tone="muted">
-        {t.mapIntro}
-      </Txt>
-      {stamps.map((stamp) => {
-        const name = CATEGORY_LABELS[locale][stamp.category];
-        return (
-          <View
-            key={stamp.category}
-            testID={`map-row-${stamp.category}`}
-            accessible
-            accessibilityLabel={`${name}: ${stamp.explored}/${stamp.total} ${t.mapExplored}`}
-            style={{ gap: SPACE.xs }}
-          >
-            {/* Name and count share the top line: the name takes the free
-                width (and wraps by word at A++), the count never shrinks. */}
-            <View
-              style={{
-                flexDirection: "row",
-                justifyContent: "space-between",
-                alignItems: "flex-start",
-                gap: SPACE.sm,
-              }}
-            >
-              <Txt size={14} bold style={{ flex: 1 }}>
-                {name}
-              </Txt>
-              <Txt size={13} tone="muted" style={{ flexShrink: 0 }}>
-                {stamp.explored}/{stamp.total}
-              </Txt>
-            </View>
-            <View
-              style={{
-                flexDirection: "row",
-                flexWrap: "wrap",
-                justifyContent: "flex-start",
-                gap: SPACE.xs,
-              }}
-            >
-              {Array.from({ length: stamp.total }, (_, index) => (
-                <View
-                  key={index}
-                  style={{
-                    width: dot,
-                    height: dot,
-                    borderRadius: dot / 2,
-                    borderWidth: 2,
-                    borderColor: ring,
-                    backgroundColor: index < stamp.explored ? ring : "transparent",
-                  }}
-                />
-              ))}
-            </View>
-          </View>
-        );
-      })}
     </View>
   );
 }
