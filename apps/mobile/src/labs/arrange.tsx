@@ -1,0 +1,283 @@
+import { arrangeEngine, type ArrangeInput, type LabOf } from "@wonderlab/shared";
+import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from "react";
+import { Animated, Pressable, Text, View } from "react-native";
+import Svg, { Circle, Ellipse, Path, Rect } from "react-native-svg";
+import { useApp } from "../app-provider.tsx";
+import { MIN_TOUCH } from "../theme.ts";
+import { INK, LabButton, LabFrame, say, scatter } from "./kit.tsx";
+import { buzz, NATIVE, useReducedMotion, useValue } from "./motion.ts";
+import { useLab, type LabProps } from "./use-lab.ts";
+
+const BINS = [
+  { fill: "#FFE1A8", edge: "#D98E04" }, { fill: "#BDE7FF", edge: "#1D78A8" }, { fill: "#FFC9DB", edge: "#C2356B" }, { fill: "#CDEFC4", edge: "#3E8E3A" },
+] as const;
+
+// Mixed up, the same way every time, and never already in order.
+function shuffled(count: number): number[] {
+  const keys = scatter(count, 1, 1, 41);
+  const order = Array.from({ length: count }, (_, i) => i).sort((a, b) => (keys[a]?.x ?? 0) - (keys[b]?.x ?? 0));
+  return order.every((item, i) => item === i) ? order.reverse() : order;
+}
+
+type Box = ComponentRef<typeof View>;
+type Phase = "sorting" | "judged";
+
+export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"arrange">>) {
+  const { config } = lab;
+  const { input, setInput, reading, finish, reset } = useLab(arrangeEngine, lab, onMission, { settle: false });
+  const { theme } = useApp();
+  const reduced = useReducedMotion();
+  const [phase, setPhase] = useState<Phase>("sorting");
+  const [picked, setPicked] = useState<number | null>(null);
+  const [lifted, setLifted] = useState<number | null>(null);
+  const targets = useRef(new Map<number, Box>());
+  const boxes = useRef(new Map<number, { x: number; y: number; w: number; h: number }>());
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => void (timer.current && clearTimeout(timer.current)), []);
+
+  const order = config.mode === "order";
+  const { slots, checks } = input;
+  // The engine says whether one slot on its own is right.
+  const correct = (slot: number) => arrangeEngine.read(config, { slots: slots.map((s, i) => (i === slot ? s : null)), checks }).right === 1;
+  const [locked, setLocked] = useState<readonly number[]>([]);
+  // `spot` is a place in the row, or a bin.
+  const spotOf = (item: number) => (order ? slots.indexOf(item) : (slots[item] ?? -1));
+  const slotOf = (item: number) => (order ? slots.indexOf(item) : item);
+  const isLocked = (item: number) => slotOf(item) >= 0 && locked.includes(slotOf(item));
+  const waiting = shuffled(config.items.length).filter((item) => spotOf(item) === -1);
+  const spots = order ? config.items.length : config.bins.length;
+  const ready = waiting.length === 0 && phase === "sorting" && locked.length < slots.length;
+  const solved = locked.length === slots.length;
+
+  const put = (item: number, spot: number | null) => {
+    if (phase !== "sorting" || isLocked(item)) return false;
+    const next = [...slots];
+    if (order) {
+      const from = slots.indexOf(item);
+      if (spot !== null && locked.includes(spot)) return false;
+      if (from >= 0) next[from] = spot === null ? null : (slots[spot] ?? null);
+      if (spot !== null) next[spot] = item;
+    } else next[item] = spot;
+    buzz(12);
+    setPicked(null);
+    setInput({ slots: next, checks });
+    return true;
+  };
+  const tapItem = (item: number) => {
+    if (phase !== "sorting" || isLocked(item)) return;
+    if (spotOf(item) >= 0) put(item, null);
+    else if (order) put(item, slots.indexOf(null));
+    else setPicked(picked === item ? null : item);
+  };
+  const tapSpot = (spot: number) => picked !== null && put(picked, spot);
+  const check = () => {
+    const final: ArrangeInput = { slots, checks: checks + 1 };
+    const right = slots.map((_, i) => i).filter(correct);
+    setInput(final);
+    setPhase("judged");
+    buzz(right.length === slots.length ? 60 : 25);
+    timer.current = setTimeout(() => {
+      setLocked(right);
+      setInput({ slots: slots.map((s, i) => (right.includes(i) ? s : null)), checks: checks + 1 });
+      setPhase("sorting");
+      finish(final);
+    }, 1100);
+  };
+  const startAgain = () => {
+    if (timer.current) clearTimeout(timer.current);
+    setPhase("sorting");
+    setLocked([]);
+    setPicked(null);
+    reset();
+  };
+  const measure = () => {
+    for (const [spot, view] of targets.current) view.measure((_x, _y, w, h, x, y) => boxes.current.set(spot, { x, y, w, h }));
+  };
+  const drop = (item: number, x: number, y: number) => {
+    for (const [spot, b] of boxes.current)
+      if (x >= b.x && x <= b.x + b.w && y >= b.y - 6 && y <= b.y + b.h + 6) return put(item, spot);
+    return spotOf(item) >= 0 && put(item, null);
+  };
+
+  const status = solved
+    ? say(locale, `All ${reading.total} right! Checks used: ${checks}`, `Đúng cả ${reading.total}! Số lần kiểm tra: ${checks}`)
+    : phase === "judged" || (checks > 0 && locked.length > 0 && waiting.length === slots.length - locked.length)
+      ? say(locale, `${phase === "judged" ? reading.right : locked.length} of ${reading.total} right. The rest hop back out!`, `Đúng ${phase === "judged" ? reading.right : locked.length} trên ${reading.total}. Số còn lại nhảy ra ngoài!`)
+      : checks > 0 && locked.length === 0 && waiting.length === slots.length
+        ? say(locale, "Oops, none right yet. Mix it up!", "Ôi, chưa đúng cái nào. Đổi thử nhé!")
+        : picked !== null
+          ? say(locale, "Now tap where it goes.", "Giờ hãy chạm vào nơi cần đặt.")
+          : ready
+            ? say(locale, "Ready? Press Check.", "Xong chưa? Bấm Kiểm tra nhé.")
+            : order
+              ? say(locale, "Drag or tap each card into its place.", "Kéo hoặc chạm để đưa từng thẻ vào chỗ.")
+              : say(locale, "Drag each card into a basket.", "Kéo từng thẻ vào một chiếc giỏ.");
+
+  const card = (item: number, compact = false) => {
+    const thing = config.items[item];
+    if (!thing) return null;
+    const slot = slotOf(item);
+    const verdict = isLocked(item) ? "right" : phase === "judged" ? (correct(slot) ? "right" : "wrong") : null;
+    const spot = spotOf(item);
+    const where = spot < 0 ? "" : order ? `, ${spot + 1}` : `, ${config.bins[spot]?.[locale]}`;
+    return (
+      <Card
+        key={item} testID={`lab-card-${item}`} label={`${thing.name[locale]}${where}${verdict === "right" ? " ✓" : ""}`}
+        frozen={phase !== "sorting" || isLocked(item)} verdict={verdict} picked={picked === item} reduced={reduced}
+        onTap={() => tapItem(item)} onDrop={(x, y) => drop(item, x, y)}
+        onLift={(up) => {
+          if (up) measure();
+          setLifted(up ? item : null);
+        }}
+      >
+        <Text allowFontScaling={false} style={{ fontSize: compact ? 26 : 28, lineHeight: 36 }}>{thing.icon}</Text>
+        <View style={{ flexShrink: 1 }}>
+          <Text style={{ color: INK, fontSize: theme.size(15), fontWeight: "800" }}>{thing.name[locale]}</Text>
+          {isLocked(item) ? <Text style={{ color: "#3A4163", fontSize: theme.size(13) }}>{thing.note[locale]}</Text> : null}
+        </View>
+        {verdict ? <Text style={{ fontSize: 18, fontWeight: "900", color: verdict === "right" ? "#17683C" : "#A32A12" }}>{verdict === "right" ? "✓" : "✗"}</Text> : null}
+      </Card>
+    );
+  };
+  const target = (spot: number) => (view: Box | null) => {
+    if (view) targets.current.set(spot, view);
+    else targets.current.delete(spot);
+  };
+
+  return (
+    <LabFrame
+      locale={locale} status={status} onReset={startAgain}
+      scene={
+        <View testID="lab-scene" style={{ backgroundColor: order ? "#CFEAF5" : "#E8DDF5" }}>
+          {order ? <Meadow /> : <Shelf />}
+          <View style={{ padding: 12, gap: 8 }}>
+            {order ? <End text={`⬆ ${config.first[locale]}`} /> : null}
+            {Array.from({ length: spots }, (_, spot) => {
+              const look = BINS[spot % BINS.length] ?? BINS[0];
+              const inside = config.items.map((_, i) => i).filter((item) => spotOf(item) === spot);
+              const raised = lifted !== null && inside.includes(lifted);
+              return order ? (
+                <View key={spot} style={{ flexDirection: "row", alignItems: "center", gap: 8, zIndex: raised ? 5 : 0 }}>
+                  <View style={{ width: 34, height: 34, borderRadius: 17, backgroundColor: locked.includes(spot) ? "#1E8449" : "#1D2F57", alignItems: "center", justifyContent: "center", borderWidth: 3, borderColor: "#fff" }}>
+                    <Text allowFontScaling={false} style={{ color: "#fff", fontWeight: "900", fontSize: 15 }}>{spot + 1}</Text>
+                  </View>
+                  <View ref={target(spot)} collapsable={false} testID={`lab-spot-${spot}`} style={{ flex: 1, minHeight: 56, borderRadius: 18, borderWidth: 2.5, borderStyle: "dashed", borderColor: inside.length ? "transparent" : "#1D2F57", backgroundColor: inside.length ? "transparent" : "rgba(255,255,255,0.5)", justifyContent: "center" }}>
+                    {inside.map((item) => card(item))}
+                  </View>
+                </View>
+              ) : (
+                <Pressable
+                  key={spot} ref={target(spot)} testID={`lab-spot-${spot}`} accessible={picked !== null} accessibilityRole="button" accessibilityLabel={config.bins[spot]?.[locale]}
+                  onPress={() => tapSpot(spot)}
+                  style={{ minHeight: 92, borderRadius: 22, borderWidth: picked === null ? 3 : 5, borderColor: look.edge, backgroundColor: look.fill, padding: 8, gap: 6, zIndex: raised ? 5 : 0 }}
+                >
+                  <View style={{ alignSelf: "flex-start", backgroundColor: look.edge, borderRadius: 12, paddingHorizontal: 12, paddingVertical: 3 }}>
+                    <Text style={{ color: theme.highContrast ? "#000" : "#fff", backgroundColor: theme.highContrast ? "#fff" : "transparent", fontSize: theme.size(15), fontWeight: "800" }}>{`🧺 ${config.bins[spot]?.[locale]}`}</Text>
+                  </View>
+                  <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>{inside.map((item) => card(item, true))}</View>
+                </Pressable>
+              );
+            })}
+            {order ? <End text={`⬇ ${config.last[locale]}`} /> : null}
+          </View>
+        </View>
+      }
+    >
+      {waiting.length ? (
+        <View testID="lab-tray" style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>{waiting.map((item) => card(item))}</View>
+      ) : null}
+      {solved ? null : <LabButton testID="lab-check" icon="🔎" label={say(locale, "Check", "Kiểm tra")} fill={accent} disabled={!ready} onPress={check} />}
+    </LabFrame>
+  );
+}
+
+function End({ text }: { text: string }) {
+  const { theme } = useApp();
+  return (
+    <View style={{ alignSelf: "flex-start", backgroundColor: "#1D2F57", borderRadius: 12, paddingHorizontal: 12, paddingVertical: 4 }}>
+      <Text style={{ color: "#fff", fontSize: theme.size(14), fontWeight: "800" }}>{text}</Text>
+    </View>
+  );
+}
+
+function Card({ testID, label, frozen, verdict, picked, reduced, onTap, onDrop, onLift, children }: {
+  testID: string; label: string; frozen: boolean; verdict: "right" | "wrong" | null; picked: boolean; reduced: boolean;
+  onTap: () => void; onDrop: (x: number, y: number) => boolean; onLift: (up: boolean) => void; children: ReactNode;
+}) {
+  const [pan] = useState(() => new Animated.ValueXY());
+  const grow = useValue(1);
+  const shake = useValue(0);
+  const start = useRef({ x: 0, y: 0, far: false });
+  useEffect(() => {
+    if (verdict === null || reduced) return;
+    shake.setValue(1);
+    const run = Animated.spring(shake, { toValue: 0, friction: 2.5, tension: 160, useNativeDriver: NATIVE });
+    run.start();
+    return () => run.stop();
+  }, [verdict, reduced, shake]);
+  const back = () => {
+    onLift(false);
+    Animated.spring(grow, { toValue: 1, useNativeDriver: NATIVE }).start();
+    Animated.spring(pan, { toValue: { x: 0, y: 0 }, friction: 6, useNativeDriver: NATIVE }).start();
+  };
+  return (
+    <Animated.View
+      testID={testID} accessible accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ selected: picked, disabled: frozen }}
+      accessibilityActions={[{ name: "activate" }]} onAccessibilityAction={onTap}
+      onStartShouldSetResponder={() => !frozen}
+      onResponderTerminationRequest={() => false}
+      onResponderGrant={(e) => {
+        start.current = { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY, far: false };
+        onLift(true);
+        Animated.spring(grow, { toValue: 1.06, useNativeDriver: NATIVE }).start();
+        return true;
+      }}
+      onResponderMove={(e) => {
+        const x = e.nativeEvent.pageX - start.current.x;
+        const y = e.nativeEvent.pageY - start.current.y;
+        if (Math.hypot(x, y) > 8) start.current.far = true;
+        pan.setValue({ x, y });
+      }}
+      onResponderRelease={(e) => {
+        const { far } = start.current;
+        if (far && onDrop(e.nativeEvent.pageX, e.nativeEvent.pageY)) pan.setValue({ x: 0, y: 0 });
+        back();
+        if (!far) onTap();
+      }}
+      onResponderTerminate={back}
+      style={{
+        flexDirection: "row", alignItems: "center", gap: 8, minHeight: MIN_TOUCH + 4, minWidth: MIN_TOUCH, maxWidth: "100%", paddingHorizontal: 12, paddingVertical: 5, borderRadius: 16,
+        backgroundColor: verdict === "right" ? "#D8F5DF" : verdict === "wrong" ? "#FFDDD2" : "#FFFFFF",
+        borderWidth: picked ? 4 : 2, borderColor: verdict === "right" ? "#1E8449" : verdict === "wrong" ? "#C0391B" : INK, elevation: 2,
+        transform: [{ translateX: pan.x }, { translateY: pan.y }, { scale: grow }, { rotate: shake.interpolate({ inputRange: [-1, 1], outputRange: ["-7deg", "7deg"] }) }],
+      }}
+    >
+      {children}
+    </Animated.View>
+  );
+}
+
+function Meadow() {
+  return (
+    <View pointerEvents="none" style={{ position: "absolute", left: 0, right: 0, top: 0, bottom: 0 }}>
+      <Svg width="100%" height="100%" viewBox="0 0 360 420" preserveAspectRatio="none">
+        <Circle cx={312} cy={48} r={26} fill="#FFD97D" />
+        <Ellipse cx={210} cy={36} rx={34} ry={9} fill="#fff" /><Ellipse cx={226} cy={28} rx={18} ry={10} fill="#fff" />
+        <Path d="M0 170 Q90 110 190 158 T360 140 V420 H0 Z" fill="#A9DDB2" />
+        <Path d="M0 280 Q120 230 230 276 T360 262 V420 H0 Z" fill="#86C993" />
+        <Path d="M29 30 C40 110 18 190 30 260 S24 380 29 410" stroke="#FFF1C9" strokeWidth={16} fill="none" strokeLinecap="round" />
+        <Path d="M29 30 C40 110 18 190 30 260 S24 380 29 410" stroke="#D9B26A" strokeWidth={3} strokeDasharray="7 9" fill="none" />
+      </Svg>
+    </View>
+  );
+}
+
+function Shelf() {
+  return (
+    <View pointerEvents="none" style={{ position: "absolute", left: 0, right: 0, top: 0, bottom: 0 }}>
+      <Svg width="100%" height="100%" viewBox="0 0 360 320" preserveAspectRatio="none">
+        {Array.from({ length: 8 }, (_, i) => <Rect key={i} x={i * 48} y={0} width={24} height={320} fill="#DDCDF0" />)}
+      </Svg>
+    </View>
+  );
+}

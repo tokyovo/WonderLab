@@ -1,0 +1,188 @@
+import { growEngine, type GrowConfig, type GrowReading, type LabOf } from "@wonderlab/shared";
+import { memo, useEffect, useMemo } from "react";
+import { Animated, Text, View } from "react-native";
+import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
+import { useApp } from "../app-provider.tsx";
+import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Row, say, Scene, scatter, Tag, W } from "./kit.tsx";
+import { buzz, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
+import { useLab, type LabProps } from "./use-lab.ts";
+
+const H = 320;
+const ROOM = 36;
+const CHART = { x: 20, y: 244, w: W - 40, h: 58 };
+
+// Four rows of nine places, visited in a mixed-up order.
+const jitter = scatter(ROOM, 1, 1, 77);
+const PLACES = jitter
+  .map(({ x, y, r }, i) => ({ x: 22 + (i % 9) * 39.5 + (x - 0.5) * 16, y: 92 + Math.floor(i / 9) * 38 + (y - 0.5) * 12, order: r }))
+  .sort((a, b) => a.order - b.order);
+
+type Critter = { readonly place: number; readonly kind: number };
+// How many pictures to draw for each kind. Small groups keep at least one.
+function crowd(config: GrowConfig, counts: readonly number[]): Critter[] {
+  const start = config.kinds.reduce((sum, kind) => sum + kind.start, 0);
+  const total = counts.reduce((a, b) => a + b, 0);
+  const perPicture = Math.max(start / 16, total / (ROOM - config.kinds.length));
+  const shown = counts.map((count) => (count === 0 ? 0 : Math.max(1, Math.round(count / perPicture))));
+  const last = shown.length - 1;
+  let next = 0;
+  const critters: Critter[] = [];
+  shown.forEach((n, kind) => {
+    for (let i = 0; i < n; i++) critters.push({ kind, place: kind === last ? ROOM - 1 - i : next++ });
+  });
+  return critters;
+}
+
+const LANDS = [
+  { sky: "#BFE9FF", far: "#8CCB9B", near: "#6BB36F", dark: "#4C9156" },
+  { sky: "#FFE0C2", far: "#D9A679", near: "#C48B5A", dark: "#A06A3E" },
+  { sky: "#DDE3FF", far: "#A7B4E0", near: "#8796CF", dark: "#6475B3" },
+  { sky: "#FCE0EC", far: "#E5A3BF", near: "#CF7FA2", dark: "#AD5C81" },
+  { sky: "#FFF3BF", far: "#DCC76B", near: "#BFA545", dark: "#97802E" },
+] as const;
+
+export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow">>) {
+  const { input, setInput, reading, reset } = useLab(growEngine, lab, onMission);
+  const { config } = lab;
+  const { theme } = useApp();
+  const reduced = useReducedMotion();
+  const loop = useLoop(!reduced, 2200);
+  const history = useMemo(
+    () => Array.from({ length: config.rounds + 1 }, (_, round) => growEngine.read(config, { environment: input.environment, round })),
+    [config, input.environment],
+  );
+  const critters = useMemo(() => crowd(config, reading.counts), [config, reading]);
+  const land = LANDS[input.environment % LANDS.length] ?? LANDS[0];
+  const here = config.environments[input.environment];
+  const percent = (i: number) => Math.round((reading.shares[i] ?? 0) * 100);
+  const leader = reading.shares.indexOf(Math.max(...reading.shares));
+  const gone = config.kinds.filter((_, i) => reading.counts[i] === 0);
+  const roundLabel = `${config.roundName[locale]} ${input.round}`;
+  const status =
+    input.round === 0
+      ? say(locale, "Pick a place, then let time pass.", "Chọn một nơi rồi cho thời gian trôi.")
+      : gone.length
+        ? `${roundLabel}. ${gone.map((k) => `${k.icon} ${k.name[locale]}`).join(", ")}: ${say(locale, "all gone!", "không còn ai!")}`
+        : `${roundLabel}. ${config.kinds[leader]?.icon} ${config.kinds[leader]?.name[locale]}: ${percent(leader)}%`;
+  const go = (round: number) => {
+    const next = clamp(round, 0, config.rounds);
+    if (next === input.round) return;
+    buzz(8);
+    setInput({ ...input, round: next });
+  };
+  const scrub = (x: number) => go(Math.floor(((x - CHART.x) / CHART.w) * (config.rounds + 1)));
+  return (
+    <LabFrame
+      locale={locale} status={status} onReset={reset}
+      scene={
+        <Scene
+          height={H} background={land.sky}
+          label={`${here?.name[locale]}. ${roundLabel}. ${config.kinds.map((k, i) => `${k.name[locale]} ${percent(i)}%`).join(", ")}`}
+          overlay={
+            <>
+              <DragPad testID="lab-meadow" y={70} h={160} onStart={() => go(input.round + 1)} onMove={() => undefined} />
+              <DragPad
+                testID="lab-timeline" y={CHART.y - 12} h={H - CHART.y + 12} onMove={(p) => scrub(p.x)}
+                spoken={{ label: config.roundName[locale], value: String(input.round) }} onAdjust={(d) => go(input.round + d)}
+              />
+            </>
+          }
+        >
+          <Land index={input.environment} />
+          <Emoji x={318} y={42} size={48} dy={sway(loop, 2)}>{here?.icon ?? ""}</Emoji>
+          <Tag x={12} y={10} w={250} align="left" tone="dark" size={15}>{roundLabel}</Tag>
+          {critters.map(({ place, kind }) => (
+            <Creature key={`${kind}-${place}`} place={place} icon={config.kinds[kind]?.icon ?? ""} loop={loop} reduced={reduced} />
+          ))}
+          <Chart config={config} history={history} round={input.round} />
+        </Scene>
+      }
+    >
+      <LabButton
+        testID="lab-next" icon="⏩" fill={accent} disabled={input.round >= config.rounds}
+        label={say(locale, `Next ${config.roundName.en.toLowerCase()}`, `Sang ${config.roundName.vi.toLowerCase()} tiếp theo`)}
+        onPress={() => go(input.round + 1)} onHold={() => go(input.round + 1)}
+      />
+      <View style={{ gap: 6 }}>
+        {config.kinds.map((kind, i) => (
+          <View key={i} style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
+            <Text allowFontScaling={false} style={{ fontSize: 20, width: 30, textAlign: "center" }}>{kind.icon}</Text>
+            <View style={{ flex: 1, gap: 2 }}>
+              <Text style={{ color: theme.palette.ink, fontSize: theme.size(14), fontWeight: "700" }}>{kind.name[locale]}</Text>
+              <View style={{ height: 9, borderRadius: 5, backgroundColor: theme.palette.line, overflow: "hidden" }}>
+                <View style={{ width: `${percent(i)}%`, height: 9, borderRadius: 5, backgroundColor: kind.color }} />
+              </View>
+            </View>
+            <Text testID={`lab-share-${i}`} style={{ color: theme.palette.ink, fontSize: theme.size(15), fontWeight: "800", minWidth: theme.size(44), textAlign: "right" }}>{percent(i)}%</Text>
+          </View>
+        ))}
+      </View>
+      <Row>
+        {config.environments.map((place, i) => (
+          <LabButton
+            key={i} testID={`lab-place-${i}`} icon={place.icon} label={place.name[locale]} selected={i === input.environment}
+            fill={theme.highContrast ? theme.palette.card : blend((LANDS[i % LANDS.length] ?? LANDS[0]).sky, "#ffffff", 0.2)}
+            onPress={() => {
+              buzz(14);
+              setInput({ environment: i, round: 0 });
+            }}
+          />
+        ))}
+      </Row>
+    </LabFrame>
+  );
+}
+
+function Creature({ place, icon, loop, reduced }: { place: number; icon: string; loop: Animated.Value; reduced: boolean }) {
+  const pop = useValue(reduced ? 1 : 0);
+  useEffect(() => {
+    Animated.spring(pop, { toValue: 1, friction: 4, tension: 80, useNativeDriver: NATIVE }).start();
+  }, [pop]);
+  const spot = PLACES[place] ?? { x: 0, y: 0 };
+  const lively = useMemo(() => ({ dy: sway(loop, 2.5, place * 0.29), rotate: sway(loop, 7, place * 0.17) }), [loop, place]);
+  return <Emoji x={spot.x} y={spot.y} size={25} scale={pop} {...lively}>{icon}</Emoji>;
+}
+
+const Land = memo(function Land({ index }: { index: number }) {
+  const land = LANDS[index % LANDS.length] ?? LANDS[0];
+  return (
+    <Art h={H}>
+      <Rect width={W} height={H} fill={land.sky} />
+      <G fill="#fff" opacity={0.85}>
+        <Ellipse cx={190} cy={34} rx={26} ry={8} /><Ellipse cx={202} cy={27} rx={15} ry={9} /><Ellipse cx={120} cy={56} rx={18} ry={5} />
+      </G>
+      <Path d="M0 96 Q60 52 126 86 T260 76 T360 88 V320 H0 Z" fill={land.far} />
+      <Path d="M0 118 Q90 92 190 112 T360 106 V320 H0 Z" fill={land.near} />
+      <G stroke={land.dark} strokeWidth={3} strokeLinecap="round">
+        {jitter.slice(0, 16).map(({ x, y }, i) => <Path key={i} d={`M${10 + x * 340} ${122 + y * 104} l-3 -7 m3 7 l3 -8`} />)}
+      </G>
+      <G fill={land.dark} opacity={0.5}><Circle cx={8} cy={226} r={18} /><Circle cx={350} cy={222} r={22} /></G>
+      <Rect y={232} width={W} height={H - 232} fill="#12162F" opacity={0.88} />
+    </Art>
+  );
+});
+
+// One column per round. Rounds still to come are only outlines.
+const Chart = memo(function Chart({ config, history, round }: { config: GrowConfig; history: readonly GrowReading[]; round: number }) {
+  const step = CHART.w / history.length;
+  return (
+    <Art y={232} h={H - 232} origin={[0, 232]}>
+      {history.map((reading, i) => {
+        let y = CHART.y;
+        return (
+          <G key={i}>
+            <Rect x={CHART.x + i * step + 1.5} y={CHART.y} width={step - 3} height={CHART.h} rx={3} fill="#fff" opacity={0.12} />
+            {i <= round
+              ? reading.shares.map((share, kind) => {
+                  const top = y;
+                  y += share * CHART.h;
+                  return <Rect key={kind} x={CHART.x + i * step + 1.5} y={top} width={step - 3} height={share * CHART.h} fill={config.kinds[kind]?.color ?? "#fff"} />;
+                })
+              : null}
+            {i === round ? <Rect x={CHART.x + i * step} y={CHART.y - 2} width={step} height={CHART.h + 4} rx={4} fill="none" stroke="#fff" strokeWidth={3} /> : null}
+          </G>
+        );
+      })}
+    </Art>
+  );
+});
