@@ -248,7 +248,7 @@ export const singingSandDunes = defineTopic({
       kids: {
         title: "Vì sao có những cồn cát biết hát?",
         dek: "Khi cát khô trượt xuống sườn dốc, có những cồn cát ngân lên một tiếng trầm và vang.",
-        body: "Con thử tưởng tượng mình leo lên một đồi cát khổng lồ giữa sa mạc. Con ngồi trên đỉnh rồi trượt xuống sườn dốc. Cát ào ào chảy xuống theo con, và cả cồn cát bỗng ngân lên một tiếng trầm và to, nghe như tiếng một cây đàn khổng lồ hay tiếng máy bay vọng lại từ xa. Các nhà khoa học gọi đó là những cồn cát biết hát.\n\nTiếng hát ấy đến từ chính những hạt cát. Hàng triệu hạt cát tí hon cùng lăn xuống dốc, va vào nhau và cọ vào nhau. Khi các hạt cát chuyển động cùng một nhịp, những cú va chạm nhỏ xíu gộp lại thành một tiếng ngân lớn, lớn đến mức con thấy bụng mình rung rung. Cả Trái Đất chỉ có vài chục nơi có cồn cát như vậy, ở các sa mạc của Trung Quốc, châu Phi, bán đảo Ả Rập và nước Mỹ.\n\nKhông phải cát nào cũng hát được. Cát phải thật khô, hạt cát phải tròn, nhẵn và gần như to bằng nhau. Nếu mưa làm cát ẩm, cồn cát sẽ im lặng cho tới khi nắng hong khô trở lại.",
+        body: "Bạn thử tưởng tượng mình leo lên một đồi cát khổng lồ giữa sa mạc. Bạn ngồi trên đỉnh rồi trượt xuống sườn dốc. Cát ào ào chảy xuống theo bạn, và cả cồn cát bỗng ngân lên một tiếng trầm và to, nghe như tiếng một cây đàn khổng lồ hay tiếng máy bay vọng lại từ xa. Các nhà khoa học gọi đó là những cồn cát biết hát.\n\nTiếng hát ấy đến từ chính những hạt cát. Hàng triệu hạt cát tí hon cùng lăn xuống dốc, va vào nhau và cọ vào nhau. Khi các hạt cát chuyển động cùng một nhịp, những cú va chạm nhỏ xíu gộp lại thành một tiếng ngân lớn, lớn đến mức bạn thấy bụng mình rung rung. Cả Trái Đất chỉ có vài chục nơi có cồn cát như vậy, ở các sa mạc của Trung Quốc, châu Phi, bán đảo Ả Rập và nước Mỹ.\n\nKhông phải cát nào cũng hát được. Cát phải thật khô, hạt cát phải tròn, nhẵn và gần như to bằng nhau. Nếu mưa làm cát ẩm, cồn cát sẽ im lặng cho tới khi nắng hong khô trở lại.",
         keyTakeaways: [
           "Có những cồn cát ngân lên khi cát khô trượt xuống sườn dốc.",
           "Tiếng ngân đến từ hàng triệu hạt cát cùng chuyển động.",
@@ -281,7 +281,7 @@ export const singingSandDunes = defineTopic({
             "Dồn cát khô về một đầu khay thành một cồn cát nhỏ.",
             "Từ từ nâng đầu khay đó lên cho tới khi cát bắt đầu trượt. Quan sát cát đổ xuống như thác và lắng tai nghe nhé.",
             "Trộn một thìa nước vào một ít cát rồi thử lại. Cát ẩm vón lại và dính chặt chứ không chảy nữa.",
-            "Cồn cát thật cần những sườn dốc khổng lồ phủ loại cát sa mạc đặc biệt mới hát được, nhưng con vừa tạo ra đúng kiểu lở cát giống như vậy đấy.",
+            "Cồn cát thật cần những sườn dốc khổng lồ phủ loại cát sa mạc đặc biệt mới hát được, nhưng bạn vừa tạo ra đúng kiểu lở cát giống như vậy đấy.",
           ],
         },
       },
@@ -352,7 +352,7 @@ export const singingSandDunes = defineTopic({
           "Mô hình ống dẫn sóng gắn cao độ với lớp cát khô bề mặt giữ âm lại, và cuộc tranh luận vẫn chưa ngã ngũ.",
         ],
         didYouKnow:
-          "Nếu mô hình đồng bộ đúng, cùng một loại cát đổ lở ở nơi trọng lực yếu hơn, như trên sao Hỏa, sẽ ngân ở cao độ thấp hơn.",
+          "Nếu mô hình đồng bộ đúng, cùng một loại cát đổ lở ở nơi trọng lực yếu hơn, như trên Sao Hỏa, sẽ ngân ở cao độ thấp hơn.",
         quiz: {
           question: "Theo mô hình đồng bộ, điều gì chủ yếu quyết định cao độ tiếng ngân?",
           choices: [
@@ -362,7 +362,7 @@ export const singingSandDunes = defineTopic({
           ],
           correctIndex: 2,
           explanation:
-            "Tốc độ cắt trong dòng hạt chảy nhờ trọng lực tỉ lệ với căn bậc hai của trọng trường chia cho đường kính hạt, cho ra nhịp va chạm gần với cao độ đo được.",
+            "Tốc độ cắt trong dòng hạt chảy nhờ trọng lực tỉ lệ với căn bậc hai của gia tốc trọng trường chia cho đường kính hạt, cho ra nhịp va chạm gần với cao độ đo được.",
         },
         previewQuestion: "Hạt cát chọn ra nốt nhạc, hay chính cồn cát chọn?",
         openQuestions: [

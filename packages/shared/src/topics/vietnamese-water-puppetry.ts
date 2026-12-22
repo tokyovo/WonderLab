@@ -267,7 +267,7 @@ export const vietnameseWaterPuppetry = defineTopic({
       kids: {
         title: "Múa rối nước giấu bộ máy điều khiển dưới nước bằng cách nào?",
         dek: "Nghệ nhân nấp sau tấm mành tre, dùng sào và dây luồn dưới làn nước ao đục để điều khiển con rối.",
-        body: "Ở nhiều làng quê miền Bắc, có những buổi múa rối diễn ngay trên mặt ao. Chú nông dân bằng gỗ cày ruộng, đàn vịt bơi lội, cá nhảy lên khỏi mặt nước, còn rồng thì phun nước lên trời. Trống, sáo rộn ràng, và con rối nào cũng như tự mình cử động. Đó là múa rối nước, môn nghệ thuật mà ông bà ta đã yêu thích từ hàng trăm năm nay.\n\nBí mật nằm sau tấm mành tre treo trước một ngôi nhà nhỏ giữa ao, gọi là thủy đình. Sau tấm mành, các nghệ nhân đứng ngâm mình trong nước tới thắt lưng. Họ cầm những cây sào dài và những sợi dây luồn dưới mặt nước, nối tới từng con rối. Nước ao đục ngầu, nên người ngồi trên bờ chẳng thấy cây sào nào cả. Mình chỉ thấy con rối lướt đi, quẫy nước tung tóe.\n\nCon rối được tạc từ gỗ cây sung, một loại gỗ nhẹ, thả xuống nước là nổi. Sau đó người ta phủ lên một lớp sơn bóng để nước không ngấm vào. Nhân vật được các bạn nhỏ yêu nhất là chú Tễu, bụng tròn, miệng cười toe, hay pha trò và giới thiệu từng tiết mục. Lần tới xem múa rối nước, con hãy để ý những gợn sóng nhé. Đó là manh mối của những cây sào giấu kín đấy!",
+        body: "Ở nhiều làng quê miền Bắc, có những buổi múa rối diễn ngay trên mặt ao. Chú nông dân bằng gỗ cày ruộng, đàn vịt bơi lội, cá nhảy lên khỏi mặt nước, còn rồng thì phun nước lên trời. Trống, sáo rộn ràng, và con rối nào cũng như tự mình cử động. Đó là múa rối nước, môn nghệ thuật mà ông bà ta đã yêu thích từ hàng trăm năm nay.\n\nBí mật nằm sau tấm mành tre treo trước một ngôi nhà nhỏ giữa ao, gọi là thủy đình. Sau tấm mành, các nghệ nhân đứng ngâm mình trong nước tới thắt lưng. Họ cầm những cây sào dài và những sợi dây luồn dưới mặt nước, nối tới từng con rối. Nước ao đục ngầu, nên người ngồi trên bờ chẳng thấy cây sào nào cả. Mình chỉ thấy con rối lướt đi, quẫy nước tung tóe.\n\nCon rối được tạc từ gỗ cây sung, một loại gỗ nhẹ, thả xuống nước là nổi. Sau đó người ta phủ lên một lớp sơn bóng để nước không ngấm vào. Nhân vật được các bạn nhỏ yêu nhất là chú Tễu, bụng tròn, miệng cười toe, hay pha trò và giới thiệu từng tiết mục. Lần tới xem múa rối nước, bạn hãy để ý những gợn sóng nhé. Đó là manh mối của những cây sào giấu kín đấy!",
         keyTakeaways: [
           "Múa rối nước diễn trên mặt ao, lấy mặt nước làm sân khấu.",
           "Nghệ nhân nấp sau mành tre, điều khiển con rối bằng sào và dây giấu dưới nước.",
@@ -336,7 +336,7 @@ export const vietnameseWaterPuppetry = defineTopic({
           ],
           steps: [
             "Đặt khay lên bàn, cho chiếc thìa vào đáy khay rồi đổ nước đục vào cho ngập thìa.",
-            "Nhìn thẳng từ trên xuống. Con có thể vẫn thấy lờ mờ hình chiếc thìa.",
+            "Nhìn thẳng từ trên xuống. Bạn có thể vẫn thấy lờ mờ hình chiếc thìa.",
             "Từ từ hạ thấp đầu cho tới khi mắt chỉ cao hơn mặt khay một chút, rồi nhìn xiên qua mặt nước. Mặt nước sáng lên như gương, chiếc thìa mờ hẳn đi.",
             "Khán giả xem rối nước cũng nhìn từ bờ ao ở góc thấp như thế, nên càng khó thấy sào và dây.",
           ],

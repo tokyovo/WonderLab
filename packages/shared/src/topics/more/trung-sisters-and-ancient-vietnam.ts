@@ -87,7 +87,7 @@ export const trungSistersAndAncientVietnam = defineTopic({
         didYouKnow: "Tranh thường vẽ Hai Bà cưỡi voi. Tranh được vẽ sau đó rất lâu nên họa sĩ phải tự tưởng tượng.",
         quiz: { question: "Năm 40, hai chị em đã làm gì?", choices: ["Xây kim tự tháp", "Đi thuyền vòng quanh thế giới", "Dẫn dắt người dân chống lại viên quan tàn ác"], correctIndex: 2, explanation: "Hai Bà lãnh đạo cuộc khởi nghĩa, rồi Trưng Trắc lên làm vua." },
         previewQuestion: "Hai chị em cưỡi voi trong tranh là ai?",
-        tryAtHome: { title: "Mỗi người kể một kiểu", materials: ["Giấy", "Bút màu", "Một người để trò chuyện"], steps: ["Vẽ một chuyện xảy ra với con hôm nay.", "Nhờ một người khác kể lại đúng chuyện đó.", "So sánh nhé. Chỗ nào giống, chỗ nào khác?"] },
+        tryAtHome: { title: "Mỗi người kể một kiểu", materials: ["Giấy", "Bút màu", "Một người để trò chuyện"], steps: ["Vẽ một chuyện xảy ra với bạn hôm nay.", "Nhờ một người khác kể lại đúng chuyện đó.", "So sánh nhé. Chỗ nào giống, chỗ nào khác?"] },
       },
       explorer: {
         title: "Cuộc khởi nghĩa năm 40",
@@ -97,7 +97,7 @@ export const trungSistersAndAncientVietnam = defineTopic({
         didYouKnow: "Trong lễ hội ở đền Hát Môn, ngoại thành Hà Nội, người dân dâng bánh trôi lên Hai Bà.",
         quiz: { question: "Chi tiết nào có trong sử cũ nhất?", choices: ["65 thành trì theo Hai Bà", "Lời hịch viết trên da hổ", "Tượng đá trôi trên sông"], correctIndex: 0, explanation: "Hậu Hán thư ghi con số này. Hai chi tiết còn lại là truyền thuyết." },
         previewQuestion: "Làm sao các nhà sử học biết chuyện của 2.000 năm trước?",
-        tryAtHome: { title: "Thám tử sử liệu", materials: ["Giấy", "Bút", "Hai cuốn sách hoặc trang web viết về cùng một sự kiện"], steps: ["Chọn một sự kiện lịch sử.", "Đọc ở hai nơi, ghi lại ai viết và viết khi nào.", "Đánh dấu tích vào những điều cả hai nơi cùng nói.", "Đánh dấu hỏi vào điều chỉ một nơi nói. Em có thể kiểm tra bằng cách nào?"] },
+        tryAtHome: { title: "Thám tử sử liệu", materials: ["Giấy", "Bút", "Hai cuốn sách hoặc trang web viết về cùng một sự kiện"], steps: ["Chọn một sự kiện lịch sử.", "Đọc ở hai nơi, ghi lại ai viết và viết khi nào.", "Đánh dấu tích vào những điều cả hai nơi cùng nói.", "Đánh dấu hỏi vào điều chỉ một nơi nói. Bạn có thể kiểm tra bằng cách nào?"] },
       },
       adult: {
         title: "Hai Bà Trưng giữa sử sách và ký ức",
