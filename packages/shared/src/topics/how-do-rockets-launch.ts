@@ -31,7 +31,7 @@ export const howDoRocketsLaunch = defineTopic({
       },
       explanation: {
         en: "The forward force from throwing mass backward.",
-        vi: "Lực đẩy tên lửa tới trước khi nó phụt khí ra phía sau.",
+        vi: "Khi tên lửa phụt khí ra phía sau, lực này đẩy nó về phía trước.",
       },
     },
     {
@@ -94,7 +94,7 @@ export const howDoRocketsLaunch = defineTopic({
       choices: [
         "Có cánh nâng như máy bay",
         "Phụt khí ra phía sau và được đẩy tới trước",
-        "Nổi lên nhờ khí heli",
+        "Nổi lên nhờ khí helium",
       ],
       correctIndex: 1,
       explanation: "Lực đẩy sinh ra khi động cơ phụt khí ra phía sau thật nhanh.",
@@ -269,7 +269,7 @@ export const howDoRocketsLaunch = defineTopic({
         },
       },
       explorer: {
-        title: "Lực đẩy, khối lượng, và đường lên quỹ đạo",
+        title: "Lực đẩy, khối lượng và đường lên quỹ đạo",
         dek: "Định luật III Newton và phương trình tên lửa.",
         body: "Động cơ tên lửa phụt chất đẩy ra phía sau với tốc độ rất lớn. Theo định luật bảo toàn động lượng, tên lửa nhận được động lượng hướng về phía trước. Lực đẩy xấp xỉ bằng tốc độ khí phụt nhân với khối lượng khí phụt ra mỗi giây. Trọng lượng bằng khối lượng nhân với g. Khi lực đẩy lớn hơn trọng lượng, tên lửa bay lên được.\n\nChất đẩy vơi dần làm khối lượng giảm, nên cùng một lực đẩy lại cho gia tốc lớn hơn. Lên quỹ đạo không chỉ là bay lên cao. Tên lửa còn phải đạt tốc độ ngang đủ lớn để cứ rơi vòng quanh Trái Đất. Tách tầng là bỏ lại những thùng chứa đã cạn, để khỏi mang theo khối lượng vô ích.",
         keyTakeaways: [
@@ -303,7 +303,7 @@ export const howDoRocketsLaunch = defineTopic({
       },
       adult: {
         title: "Tên lửa lên vũ trụ thế nào",
-        dek: "Tỉ số lực đẩy trên trọng lượng, phương trình tên lửa, và vận tốc quỹ đạo.",
+        dek: "Tỉ số lực đẩy trên trọng lượng, phương trình tên lửa và vận tốc quỹ đạo.",
         body: "Mỗi lần phóng là một cuộc giằng co giữa lực đẩy, trọng lượng, lực cản không khí và tổn hao trọng lực. Động cơ tạo lực đẩy bằng cách cho khí nóng giãn nở qua loa phụt. Trong chân không, nguyên lý động lượng vẫn đúng, nên tên lửa không cần đẩy vào không khí.\n\nPhương trình Tsiolkovsky cho thấy vì sao tỉ số khối lượng quan trọng: thêm mỗi kilôgam hàng hay kết cấu là phải thêm nhiều chất đẩy. Bay lên quá chậm thì tổn hao trọng lực lớn, còn bay quá nhanh trong lớp không khí dày thì lực cản lớn, nên tên lửa nghiêng dần đường bay. Để ở lại quỹ đạo thấp, tàu cần tốc độ khoảng 7,8 km/s theo phương ngang, chưa kể các tổn hao. Trước chuyến bay quỹ đạo năm 1962 của John Glenn, nhà toán học Katherine Johnson đã tự tay kiểm tra lại các con số quỹ đạo do máy tính đưa ra.",
         keyTakeaways: [
           "Tên lửa bay nhờ động lượng, kể cả trong chân không.",
@@ -319,14 +319,14 @@ export const howDoRocketsLaunch = defineTopic({
             "Chỉ tốc độ âm thanh",
           ],
           correctIndex: 1,
-          explanation: "Vận tốc quỹ đạo thấp khoảng 7,8 km/s.",
+          explanation: "Ở quỹ đạo thấp, vận tốc cần khoảng 7,8 km/s.",
         },
         previewQuestion: "Vì sao lên quỹ đạo không chỉ là bay cao?",
       },
       deep_dive: {
-        title: "Động cơ đẩy, tổn hao, và cửa sổ phóng",
-        dek: "Xung riêng, ngân sách delta-v, và vì sao tên lửa tách tầng.",
-        body: "Xung riêng cho biết động cơ biến chất đẩy thành động lượng hiệu quả đến đâu. Nó bằng tốc độ khí phụt chia cho g, nên có đơn vị là giây. Động cơ RS-25 đốt hydro với oxy. Trong chân không nó đạt 452 giây, nhưng ở mực nước biển chỉ còn 366, vì áp suất không khí bên ngoài làm mất một phần lực đẩy. Con số trong chân không ứng với tốc độ khí phụt khoảng 4,4 kilômét mỗi giây, gần mức tốt nhất mà phản ứng hóa học cho phép.\n\nQuỹ đạo thấp quanh Trái Đất đòi hỏi nhiều hơn hẳn, khoảng 7,8 kilômét mỗi giây. Phương trình tên lửa cho thấy cái giá phải trả. Tốc độ tăng thêm bằng tốc độ khí phụt nhân với logarit tự nhiên của tỉ số giữa khối lượng đầy và khối lượng rỗng. Logarit tăng chậm, nên càng muốn nhanh thêm một chút càng tốn nhiều chất đẩy. Để tăng tốc 8 kilômét mỗi giây, một tên lửa hydro lý tưởng phải có khoảng 83% khối lượng là chất đẩy. Ngân sách delta-v thực tế còn phải trả cho tổn hao trọng lực, lực cản và việc lái. Lúc rời bệ, Saturn V có 85% khối lượng là chất đẩy, còn phần hàng lên tới quỹ đạo Trái Đất chỉ khoảng 4%.\n\nTách tầng cải thiện tỉ số khối lượng theo từng nấc, bằng cách bỏ lại thùng chứa và động cơ đã xong việc. Tái sử dụng thì đổi hiệu năng lấy chi phí. Tàu con thoi đưa khoảng 120 tấn lên quỹ đạo, nhưng 100 tấn trong đó là phần tàu dùng lại được.\n\nCửa sổ phóng tới hành tinh khác phụ thuộc vào hình học quỹ đạo, không chỉ vào thời tiết. Khoảng 26 tháng mới có một dịp bay tới sao Hỏa với ít năng lượng nhất, vì tàu phải đến quỹ đạo sao Hỏa đúng lúc sao Hỏa ở đó.\n\nHóa học đặt ra một mức trần, nên các kỹ sư tìm cách vượt qua. Đến đầu thập niên 1970, người ta đã thử trên mặt đất những động cơ dùng lò phản ứng hạt nhân để nung nóng hydro. Tốc độ khí phụt của chúng đạt khoảng 8 kilômét mỗi giây, gần gấp đôi động cơ hóa học tốt nhất. Chưa động cơ nào như vậy từng bay. Phóng thường xuyên lại gặp một giới hạn khác. Cơ quan Vũ trụ châu Âu cảnh báo rằng dù không phóng thêm gì, rác vũ trụ vẫn sẽ tăng, vì các vụ vỡ sinh ra mảnh vụn nhanh hơn khí quyển kịp dọn. Các kỹ sư còn đang phát triển động cơ methane dùng lại được, chất đẩy làm lạnh sâu cho đặc hơn để bình chứa được nhiều hơn, và cách phóng thường xuyên mà không làm rác vũ trụ tăng thêm.",
+        title: "Động cơ đẩy, tổn hao và cửa sổ phóng",
+        dek: "Xung riêng, ngân sách delta-v và vì sao tên lửa tách tầng.",
+        body: "Xung riêng cho biết động cơ biến chất đẩy thành động lượng hiệu quả đến đâu. Nó bằng tốc độ khí phụt chia cho g, nên có đơn vị là giây. Động cơ RS-25 đốt hydrogen với oxygen. Trong chân không nó đạt 452 giây, nhưng ở mực nước biển chỉ còn 366, vì áp suất không khí bên ngoài làm mất một phần lực đẩy. Con số trong chân không ứng với tốc độ khí phụt khoảng 4,4 kilômét mỗi giây, gần mức tốt nhất mà phản ứng hóa học cho phép.\n\nQuỹ đạo thấp quanh Trái Đất đòi hỏi nhiều hơn hẳn, khoảng 7,8 kilômét mỗi giây. Phương trình tên lửa cho thấy cái giá phải trả. Tốc độ tăng thêm bằng tốc độ khí phụt nhân với logarit tự nhiên của tỉ số giữa khối lượng đầy và khối lượng rỗng. Logarit tăng chậm, nên càng muốn nhanh thêm một chút càng tốn nhiều chất đẩy. Để tăng tốc 8 kilômét mỗi giây, một tên lửa hydrogen lý tưởng phải có khoảng 83% khối lượng là chất đẩy. Ngân sách delta-v thực tế còn phải trả cho tổn hao trọng lực, lực cản và việc lái. Lúc rời bệ, Saturn V có 85% khối lượng là chất đẩy, còn phần hàng lên tới quỹ đạo Trái Đất chỉ khoảng 4%.\n\nTách tầng cải thiện tỉ số khối lượng theo từng nấc, bằng cách bỏ lại thùng chứa và động cơ đã xong việc. Tái sử dụng thì đổi hiệu năng lấy chi phí. Tàu con thoi đưa khoảng 120 tấn lên quỹ đạo, nhưng 100 tấn trong đó là phần tàu dùng lại được.\n\nCửa sổ phóng tới hành tinh khác phụ thuộc vào hình học quỹ đạo, không chỉ vào thời tiết. Khoảng 26 tháng mới có một dịp bay tới Sao Hỏa với ít năng lượng nhất, vì tàu phải đến quỹ đạo Sao Hỏa đúng lúc Sao Hỏa ở đó.\n\nHóa học đặt ra một mức trần, nên các kỹ sư tìm cách vượt qua. Đến đầu thập niên 1970, người ta đã thử trên mặt đất những động cơ dùng lò phản ứng hạt nhân để nung nóng hydrogen. Tốc độ khí phụt của chúng đạt khoảng 8 kilômét mỗi giây, gần gấp đôi động cơ hóa học tốt nhất. Chưa động cơ nào như vậy từng bay. Phóng thường xuyên lại gặp một giới hạn khác. Cơ quan Vũ trụ châu Âu cảnh báo rằng dù không phóng thêm gì, rác vũ trụ vẫn sẽ tăng, vì các vụ vỡ sinh ra mảnh vụn nhanh hơn khí quyển kịp dọn. Các kỹ sư còn đang phát triển động cơ methane dùng lại được, chất đẩy làm lạnh sâu cho đặc hơn để bình chứa được nhiều hơn, và cách phóng thường xuyên mà không làm rác vũ trụ tăng thêm.",
         keyTakeaways: [
           "Xung riêng và tỉ số khối lượng quyết định hiệu năng của tên lửa hóa học.",
           "Ngân sách delta-v gồm tổn hao, không chỉ vận tốc quỹ đạo.",
@@ -347,7 +347,7 @@ export const howDoRocketsLaunch = defineTopic({
         openQuestions: [
           "Tái sử dụng toàn bộ tên lửa có lợi đến đâu trước khi chi phí tân trang làm mất hết phần lợi?",
           "Quy định nào về rác vũ trụ giúp ta phóng thường xuyên mà vẫn bền vững?",
-          "Động cơ nhiệt hạt nhân hoặc công nghệ mới khác có vượt được động cơ hóa học cho chuyến bay chở người tới sao Hỏa không?",
+          "Động cơ nhiệt hạt nhân hoặc công nghệ mới khác có vượt được động cơ hóa học cho chuyến bay chở người tới Sao Hỏa không?",
         ],
       },
     },

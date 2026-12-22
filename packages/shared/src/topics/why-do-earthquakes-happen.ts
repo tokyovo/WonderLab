@@ -42,7 +42,7 @@ export const whyDoEarthquakesHappen = defineTopic({
       },
       explanation: {
         en: "A crack where rocks can slip past each other.",
-        vi: "Vết nứt mà đá ở hai bên có thể trượt lên nhau.",
+        vi: "Vết nứt mà đá ở hai bên có thể trượt qua nhau.",
       },
     },
     {
@@ -232,11 +232,11 @@ export const whyDoEarthquakesHappen = defineTopic({
     vi: {
       kids: {
         title: "Vì sao có động đất?",
-        dek: "Lớp vỏ ngoài Trái Đất nứt thành các mảng, đôi khi trượt lên nhau.",
+        dek: "Lớp vỏ ngoài Trái Đất nứt thành các mảng, và đôi khi các mảng bất ngờ trượt đi.",
         body: "Lớp ngoài của Trái Đất vỡ thành những mảnh khổng lồ gọi là mảng kiến tạo. Các mảng di chuyển rất chậm, chỉ nhanh cỡ móng tay bạn mọc.\n\nỞ nơi các mảng gặp nhau, đá có thể bị kẹt lại. Sức ép cứ dồn lên. Rồi đá bất ngờ trượt dọc theo một đứt gãy, và mặt đất rung chuyển. Việt Nam không nằm trên rìa của một mảng lớn, nhưng vẫn có những đứt gãy có thể trượt. Nhà địa chấn học Inge Lehmann đã cho thấy: lắng nghe thật kỹ sóng động đất, ta có thể khám phá những lớp ẩn sâu trong lòng Trái Đất.",
         keyTakeaways: [
           "Vỏ Trái Đất gồm các mảng chuyển động.",
-          "Đá bị kẹt dồn nén sức ép.",
+          "Đá bị kẹt thì sức ép cứ dồn lên.",
           "Đá bất ngờ trượt làm mặt đất rung.",
         ],
         didYouKnow: "Chính những đợt sóng làm rung nhà cửa cũng giúp nhà khoa học vẽ bản đồ bên trong Trái Đất.",
@@ -263,7 +263,7 @@ export const whyDoEarthquakesHappen = defineTopic({
         },
       },
       explorer: {
-        title: "Mảng, đứt gãy, và chuyện kẹt rồi trượt",
+        title: "Mảng, đứt gãy và chuyện kẹt rồi trượt",
         dek: "Ma sát giữ đứt gãy đứng yên cho đến khi ứng suất thắng.",
         body: "Các mảng thạch quyển di chuyển nhờ dòng đối lưu trong lớp manti và lực kéo của những mảng đang chìm xuống. Ở ranh giới, các mảng xô vào nhau, tách xa nhau hoặc trượt ngang qua nhau. Đứt gãy bị khóa lại vì ma sát và vì mặt đá gồ ghề.\n\nĐá xung quanh bị biến dạng đàn hồi ngày càng nhiều. Khi ứng suất cắt vượt quá sức giữ của ma sát, đứt gãy trượt trong vài giây đến vài phút. Sóng địa chấn tỏa ra từ chỗ vỡ. Diện tích trượt và quãng trượt trung bình càng lớn thì độ lớn của động đất càng cao. Dư chấn là những cú trượt nhỏ hơn, giúp phần ứng suất còn lại được sắp xếp lại.",
         keyTakeaways: [
@@ -291,7 +291,7 @@ export const whyDoEarthquakesHappen = defineTopic({
           ],
           steps: [
             "Quàng dây thun quanh viên gạch rồi kéo chậm trên bàn.",
-            "Viên gạch đứng yên, rồi giật tới khi lực kéo thắng ma sát.",
+            "Viên gạch đứng yên. Khi lực kéo thắng ma sát, nó giật mạnh về phía trước.",
           ],
         },
       },
@@ -318,9 +318,9 @@ export const whyDoEarthquakesHappen = defineTopic({
         previewQuestion: "Vì sao mảng di chuyển đều đều lại gây ra rung chuyển bất ngờ?",
       },
       deep_dive: {
-        title: "Ma sát đứt gãy, động lực vỡ, và hiểm họa địa chấn",
+        title: "Ma sát đứt gãy, động lực vỡ và hiểm họa địa chấn",
         dek: "Ma sát rate-and-state (theo tốc độ và trạng thái) và động lực vỡ quyết định diễn biến của một trận động đất.",
-        body: "Cơ học đứt gãy hiện đại dựa trên định luật ma sát rate-and-state: sức bền của đứt gãy phụ thuộc vào tốc độ trượt và vào lịch sử tiếp xúc giữa hai mặt đá. Có những mảng càng trượt nhanh càng yếu đi, nên cú trượt dễ bùng lên thành động đất. Có những mảng càng trượt nhanh càng bền hơn, nên đứt gãy thường chỉ bò chậm. Trong phòng thí nghiệm, khi dùng lò xo kéo một khối trượt trên đá, người ta thấy cả hai kiểu này.\n\nQuy tắc đơn giản ấy có giới hạn. Năm 2011, trận động đất Tohoku có độ lớn 9,1 làm vỡ cả phần nông nhất của đứt gãy ở rãnh Nhật Bản. So sánh bản đồ đáy biển trước và sau động đất, các nhà khoa học tính ra khoảng 62 mét trượt trên đoạn đứt gãy dài 40 kilômét sát rãnh. Các mô hình gần đây còn cho thấy một đứt gãy vốn ổn định có thể \"lành\" lại qua hàng nghìn đến hàng triệu năm, bền dần lên, rồi vỡ thành động đất.\n\nTốc độ vỡ, hướng vỡ và độ sụt ứng suất định hình những đợt sóng truyền tới chúng ta. Mỗi khi độ lớn tăng một đơn vị, năng lượng tăng khoảng 32 lần. Có những cú trượt gần như im lặng. Ở vùng Tây Bắc Thái Bình Dương của Bắc Mỹ, trượt chậm kéo dài nhiều ngày chứ không phải vài giây, và cảm biến GPS ghi lại được.\n\nCon người cũng có thể kích hoạt đứt gãy, vì nước tích sau đập hoặc bơm xuống lòng đất làm thay đổi ứng suất. Ở Việt Nam, Viện Vật lý Địa cầu cho rằng chuỗi động đất ở Kon Plông, Tây Nguyên, có liên quan đến hồ chứa thủy điện. Trận có độ lớn 5,0 vào tháng 7 năm 2024 là trận lớn nhất từng ghi nhận ở khu vực này tính đến lúc đó.\n\nChưa nhà khoa học nào từng dự báo đúng trước một trận động đất lớn. Ở Parkfield, bang California, những trận giống nhau từng lặp lại khoảng 22 năm một lần, nên người ta chờ trận kế tiếp vào khoảng năm 1988, và phải trước năm 1993. Mãi đến năm 2004 nó mới xảy ra. Vì vậy, các mô hình hiểm họa chỉ đưa ra xác suất trong nhiều năm, dựa trên danh mục động đất, số liệu trắc địa và phương trình rung động nền. Cảnh báo sớm lại là chuyện khác. Hệ thống phát hiện trận động đất đã bắt đầu và có thể báo trước vài giây đến vài chục giây, trước khi rung mạnh ập tới. Điều còn bỏ ngỏ là vì sao một cú trượt nhỏ lớn thành vết vỡ khổng lồ, và vết vỡ sẽ chạy bao xa qua một mạng đứt gãy phức tạp.",
+        body: "Cơ học đứt gãy hiện đại dựa trên định luật ma sát rate-and-state: sức bền của đứt gãy phụ thuộc vào tốc độ trượt và vào lịch sử tiếp xúc giữa hai mặt đá. Có những mảng càng trượt nhanh càng yếu đi, nên cú trượt dễ bùng lên thành động đất. Có những mảng càng trượt nhanh càng bền hơn, nên đứt gãy thường chỉ bò chậm. Trong phòng thí nghiệm, khi dùng lò xo kéo một khối trượt trên đá, người ta thấy cả hai kiểu này.\n\nQuy tắc đơn giản ấy có giới hạn. Năm 2011, trận động đất Tohoku có độ lớn 9,1 làm vỡ cả phần nông nhất của đứt gãy ở rãnh Nhật Bản. So sánh bản đồ đáy biển trước và sau động đất, các nhà khoa học tính ra đứt gãy đã trượt khoảng 62 mét trên đoạn dài 40 kilômét sát rãnh. Các mô hình gần đây còn cho thấy một đứt gãy vốn ổn định có thể \"lành\" lại qua hàng nghìn đến hàng triệu năm, bền dần lên, rồi vỡ thành động đất.\n\nTốc độ vỡ, hướng vỡ và độ sụt ứng suất định hình những đợt sóng truyền tới chúng ta. Mỗi khi độ lớn tăng một đơn vị, năng lượng tăng khoảng 32 lần. Có những cú trượt gần như im lặng. Ở vùng Tây Bắc Thái Bình Dương của Bắc Mỹ, trượt chậm kéo dài nhiều ngày chứ không phải vài giây, và cảm biến GPS ghi lại được.\n\nCon người cũng có thể kích hoạt đứt gãy, vì nước tích sau đập hoặc bơm xuống lòng đất làm thay đổi ứng suất. Ở Việt Nam, Viện Vật lý Địa cầu cho rằng chuỗi động đất ở Kon Plông, Tây Nguyên, có liên quan đến hồ chứa thủy điện. Trận có độ lớn 5,0 vào tháng 7 năm 2024 là trận lớn nhất từng ghi nhận ở khu vực này tính đến lúc đó.\n\nChưa nhà khoa học nào từng dự báo đúng trước một trận động đất lớn. Ở Parkfield, bang California, những trận giống nhau từng lặp lại khoảng 22 năm một lần, nên người ta chờ trận kế tiếp vào khoảng năm 1988, và phải trước năm 1993. Mãi đến năm 2004 nó mới xảy ra. Vì vậy, các mô hình hiểm họa chỉ đưa ra xác suất trong nhiều năm, dựa trên danh mục động đất, số liệu trắc địa và phương trình rung động nền. Cảnh báo sớm lại là chuyện khác. Hệ thống phát hiện trận động đất đã bắt đầu và có thể báo trước vài giây đến vài chục giây, trước khi rung mạnh ập tới. Điều còn bỏ ngỏ là vì sao một cú trượt nhỏ lớn thành vết vỡ khổng lồ, và vết vỡ sẽ chạy bao xa qua một mạng đứt gãy phức tạp.",
         keyTakeaways: [
           "Định luật ma sát giải thích vì sao đứt gãy bị khóa, bò chậm hay bắt đầu vỡ.",
           "Cách đứt gãy vỡ, chứ không chỉ độ lớn, quyết định mặt đất rung ra sao.",

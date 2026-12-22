@@ -89,10 +89,10 @@ export const howShipsOfSteelFloat = defineTopic({
     vi: {
       kids: {
         title: "Vì sao tàu thép không chìm?",
-        dek: "Bí mật nằm ở hình dạng, và ở không khí bên trong.",
+        dek: "Bí mật nằm ở hình dạng và ở không khí bên trong.",
         body: "Thả cây đinh thép xuống nước, nó chìm ngay. Vậy sao con tàu thép khổng lồ lại nổi được?\n\nCon tàu không đặc ruột. Nó là lớp vỏ thép mỏng, bên trong có rất nhiều không khí, hơi giống một cái bát. Khi nằm trên biển, tàu đẩy nước ra chỗ khác. Nước đẩy ngược lên và nâng con tàu.\n\nCòn khối thép đặc thì nhỏ xíu. Nó không đẩy được bao nhiêu nước nên chìm nghỉm. Vẫn là thép ấy thôi, chỉ khác hình dạng!",
         keyTakeaways: ["Tàu là lớp vỏ thép chứa đầy không khí.", "Nước đẩy lên những vật chiếm chỗ của nó.", "Có hình dạng phù hợp thì thép cũng nổi."],
-        didYouKnow: "Người con cũng vậy đấy. Ở bể bơi, hít một hơi thật sâu là con nổi cao hơn một chút.",
+        didYouKnow: "Cơ thể bạn cũng vậy đấy. Ở bể bơi, hít một hơi thật sâu là bạn nổi cao hơn một chút.",
         quiz: { question: "Trong tàu có gì giúp tàu nổi?", choices: ["Rất nhiều thép", "Rất nhiều không khí", "Rất nhiều nước"], correctIndex: 1, explanation: "Không khí rất nhẹ, nên cả con tàu nhẹ so với độ to của nó." },
         previewQuestion: "Đoán xem: vì sao cây đinh chìm mà con tàu lại không?",
         tryAtHome: { title: "Thuyền đất nặn", materials: ["Đất nặn không tan trong nước", "Một chậu nước", "Vài đồng xu"], steps: ["Vo đất nặn thành viên tròn rồi thả vào nước. Nó chìm.", "Vớt lên, nặn thành cái bát có thành mỏng.", "Đặt nhẹ lên mặt nước.", "Thêm từng đồng xu. Thuyền chở được mấy đồng?"] },

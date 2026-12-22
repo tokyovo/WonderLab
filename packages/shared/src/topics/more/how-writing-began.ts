@@ -118,10 +118,10 @@ export const howWritingBegan = defineTopic({
         dek: "Chữ viết đầu tiên không phải là truyện. Đó là một danh sách!",
         body: "Ngày xửa ngày xưa, ở vùng đất nay là Iraq, người ta giữ những mẩu đất sét nhỏ để đếm đồ. Có lẽ một mẩu nghĩa là một vò dầu. Về sau, họ ấn dấu lên đất sét ướt cho tiện. Nhiều nhà nghiên cứu cho rằng chữ viết bắt đầu từ đó!\n\nRồi người ta học cách ghi âm thanh. Nhờ vậy họ viết được tên người và cả truyện kể. Ở Việt Nam, ban đầu ông bà mình viết bằng chữ Hán. Sau đó người Việt tạo ra chữ riêng, gọi là chữ Nôm. Ngày nay chúng mình dùng chữ Quốc ngữ, có chữ cái và các dấu nhỏ xinh.",
         keyTakeaways: ["Chữ viết đầu tiên dùng để đếm đồ vật.", "Ghi được âm thanh thì nói gì cũng viết ra được.", "Trước chữ Quốc ngữ, người Việt từng dùng chữ Nôm."],
-        didYouKnow: "Chữ A bắt đầu từ hình một cái đầu bò. Lật ngược chữ A lại, con sẽ thấy hai cái sừng!",
+        didYouKnow: "Chữ A bắt đầu từ hình một cái đầu bò. Lật ngược chữ A lại, bạn sẽ thấy hai cái sừng!",
         quiz: { question: "Người xưa ấn những chữ đầu tiên lên thứ gì?", choices: ["Đất sét ướt", "Giấy", "Nước đá"], correctIndex: 0, explanation: "Đất sét ướt dễ in dấu, khi khô thì dấu vẫn còn nguyên." },
         previewQuestion: "Đoán xem: những chữ viết đầu tiên nói về chuyện gì?",
-        tryAtHome: { title: "Viết chữ lên đất nặn", materials: ["Đất nặn", "Một ống hút", "Vài món đồ chơi để đếm"], steps: ["Ấn đất nặn thành một miếng phẳng.", "Chọn một kiểu dấu cho mỗi loại đồ chơi.", "Đếm đồ chơi, mỗi món ấn một dấu.", "Nhờ người khác đọc danh sách. Họ có biết con có mấy món không?"] },
+        tryAtHome: { title: "Viết chữ lên đất nặn", materials: ["Đất nặn", "Một ống hút", "Vài món đồ chơi để đếm"], steps: ["Ấn đất nặn thành một miếng phẳng.", "Chọn một kiểu dấu cho mỗi loại đồ chơi.", "Đếm đồ chơi, mỗi món ấn một dấu.", "Nhờ người khác đọc danh sách. Họ có biết bạn có mấy món không?"] },
       },
       explorer: {
         title: "Từ mẩu đất sét đến bảng chữ cái",

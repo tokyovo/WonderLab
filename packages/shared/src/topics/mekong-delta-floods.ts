@@ -97,7 +97,7 @@ export const mekongDeltaFloods = defineTopic({
       choices: [
         "Biển đóng băng",
         "Mưa mùa làm nước sông dâng, tràn ra đồng bằng phẳng",
-        "Động đất nâng ruộng",
+        "Động đất nâng ruộng đồng lên",
       ],
       correctIndex: 1,
       explanation: "Mùa mưa, nước sông Mê Công dâng lên và tràn ra vùng đồng bằng thấp, phẳng.",
@@ -239,7 +239,7 @@ export const mekongDeltaFloods = defineTopic({
       kids: {
         title: "Vì sao đồng bằng sông Cửu Long năm nào cũng có lũ?",
         dek: "Mưa mùa làm đầy một con sông khổng lồ, rồi nước tràn ra vùng đất phẳng.",
-        body: "Mê Công là một trong những con sông lớn của châu Á. Vào mùa mưa, mưa lớn làm nước sông đầy lên. Đồng bằng sông Cửu Long ở miền Nam Việt Nam thấp và phẳng, nên nước tràn ra khắp ruộng đồng.\n\nMùa lũ, bà con còn gọi là mùa nước nổi, có thể mang cá và phù sa mới giúp lúa tốt. Bao đời nay, người dân sống chung với lũ, dựng nhà sàn và làm ăn theo con nước. Lũ trở nên nguy hiểm khi nước lên quá nhanh, khi những vùng đất ngập nước từng giữ nước không còn, hoặc khi nước biển dâng cao làm nước sông khó thoát. Các nhà thủy văn, trong đó có những nhà khoa học nữ Việt Nam nghiên cứu đồng bằng này, đo mưa, mực nước sông và thủy triều để báo trước cho người dân.",
+        body: "Mê Công là một trong những con sông lớn của châu Á. Vào mùa mưa, mưa lớn làm nước sông đầy lên. Đồng bằng sông Cửu Long ở miền Nam Việt Nam thấp và phẳng, nên nước tràn ra khắp ruộng đồng.\n\nMùa lũ, bà con còn gọi là mùa nước nổi, có thể mang cá và phù sa mới giúp lúa tốt. Bao đời nay, người dân sống chung với lũ, dựng nhà sàn và làm ăn theo con nước. Lũ trở nên nguy hiểm khi nước lên quá nhanh, khi mất đi những vùng đất ngập nước vốn giữ bớt nước, hoặc khi nước biển dâng cao làm nước sông khó thoát. Các nhà thủy văn, trong đó có những nhà khoa học nữ Việt Nam nghiên cứu đồng bằng này, đo mưa, mực nước sông và thủy triều để báo trước cho người dân.",
         keyTakeaways: [
           "Mưa mùa làm nước sông Mê Công dâng lên.",
           "Đồng bằng thấp và phẳng nên nước tràn ra rất rộng.",
@@ -272,7 +272,7 @@ export const mekongDeltaFloods = defineTopic({
       },
       explorer: {
         title: "Mùa lũ trên vùng châu thổ thấp",
-        dek: "Mưa, lưu lượng sông, thủy triều, và địa hình phẳng.",
+        dek: "Mưa, lưu lượng sông, thủy triều và địa hình phẳng.",
         body: "Lượng nước sông Mê Công lên xuống rất rõ theo mùa. Gió mùa tây nam mang mưa xuống khắp lưu vực, và vài tháng sau nước ở đồng bằng dâng cao. Vì đất chỉ cao hơn mực nước biển một chút và dốc rất thoải, nước sông lên cao là tràn vào vùng ngập lũ.\n\nMùa lũ nối sông với ruộng đồng, mang theo phù sa và cá. Đập ở thượng nguồn có thể giữ lại phù sa và làm nước về sớm hay muộn hơn. Thủy triều và nước dâng do bão từ Biển Đông có thể làm nước thoát chậm. Biến đổi khí hậu khiến mưa cực đoan nhiều hơn và nước biển cao hơn. Vì thế, quản lý lũ là học cách sống chung với lũ, không chỉ là đắp đê cao hơn.",
         keyTakeaways: [
           "Gió mùa tạo ra mùa lũ hằng năm.",

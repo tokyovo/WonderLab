@@ -271,7 +271,7 @@ export const phoBrothChemistry = defineTopic({
         },
       },
       explorer: {
-        title: "Collagen, gelatin, và hương gia vị",
+        title: "Collagen, gelatin và hương gia vị",
         dek: "Thủy phân, chiết và phản ứng Maillard trong cùng một nồi.",
         body: "Collagen là loại protein gồm ba chuỗi xoắn vào nhau. Ninh lâu làm collagen thủy phân thành gelatin. Gelatin tan vào nước và làm nước dùng đặc lại khi nguội. Xương, gân và da có rất nhiều collagen. Đun sôi sùng sục có thể đánh mỡ tan thành hạt li ti và làm nước đục; để lửa liu riu thì nước trong hơn.\n\nGia vị góp tinh dầu dễ bay hơi, như anethole trong hoa hồi và cinnamaldehyde trong quế. Gừng còn có gingerol, chất tạo vị cay nồng chứ không tạo mùi. Nướng hành và gừng sinh ra các chất thơm của phản ứng Maillard và chút mùi khói. Nước mắm thêm amino acid và muối, làm vị đậm đà hơn. Bí quyết hóa học của phở là chiết và nướng, chứ không phải một loại bột bí mật nào.",
         keyTakeaways: [
@@ -284,7 +284,7 @@ export const phoBrothChemistry = defineTopic({
           question: "Ninh lâu làm gì với collagen?",
           choices: [
             "Biến thành muối",
-            "Thủy phân nó thành gelatin",
+            "Thủy phân collagen thành gelatin",
             "Làm nó đông đá",
           ],
           correctIndex: 1,
@@ -303,7 +303,7 @@ export const phoBrothChemistry = defineTopic({
         },
       },
       adult: {
-        title: "Nước phở: collagen, gia vị, và hương Maillard",
+        title: "Nước phở: collagen, gia vị và hương Maillard",
         dek: "Chiết, thủy phân và phản ứng Maillard cùng diễn ra trong bếp.",
         body: "Nấu nước phở là một phép chiết có kiểm soát. Nhiều người chần xương trước rồi đổ nước ấy đi. Sau đó, nước sạch được giữ ngay dưới điểm sôi để lấy khoáng, protein và gelatin từ xương, trong khi gia vị nhả các chất thơm kỵ nước vào mỡ và hơi nước. Collagen thủy phân chậm, nên thời gian quan trọng hơn lửa lớn. Hớt bọt là lấy đi phần protein đông lại, vốn sẽ làm nước đục.\n\nPhản ứng Maillard bắt đầu khi nướng hành và gừng: đường khử và amino acid tạo thành những polymer màu nâu và hàng trăm phân tử thơm. Hoa hồi và quế thêm những chất thơm chịu được ninh lâu hơn các loại rau thơm. Vị ngọt đậm đà (umami) đến từ amino acid và nucleotide trong thịt và nước mắm. Mỗi vùng miền có cách nêm gia vị và độ trong khác nhau, nhưng phần hóa học cốt lõi thì giống nhau. Nồi nước dùng ngon là nhờ cả tay nghề lẫn các phân tử.",
         keyTakeaways: [
@@ -339,7 +339,7 @@ export const phoBrothChemistry = defineTopic({
           choices: [
             "Chỉ tinh thể muối",
             "Mạng gelatin",
-            "Chỉ tinh bột bánh",
+            "Chỉ tinh bột từ bánh phở",
           ],
           correctIndex: 1,
           explanation: "Khi nước dùng nguội, gelatin tạo thành gel; hâm nóng thì gel lại tan ra.",

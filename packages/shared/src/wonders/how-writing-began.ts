@@ -5,7 +5,7 @@ export const howWritingBegan = defineWonder({
   color: "earth",
   icon: "✍️",
   title: t("The First Writing", "Chữ viết đầu tiên"),
-  hook: t("Follow a lump of clay on its long trip to the letters in your name.", "Theo một cục đất sét đi đến tận những chữ cái trong tên bạn."),
+  hook: t("Follow a lump of clay on its long trip to the letters in your name.", "Theo chân một cục đất sét đến tận những chữ cái trong tên bạn."),
   guess: {
     question: t("In Iraq, people pressed the oldest writing we know into clay. What was it for?", "Ở Iraq, người xưa ấn những chữ viết cổ nhất ta biết lên đất sét. Để làm gì nhỉ?"),
     choices: [t("Telling bedtime stories", "Kể chuyện trước khi ngủ"), t("Keeping count of things like grain", "Ghi số lượng những thứ như thóc lúa"), t("Sending secret messages", "Gửi tin nhắn bí mật")],

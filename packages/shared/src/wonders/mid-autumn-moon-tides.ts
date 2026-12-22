@@ -37,8 +37,8 @@ export const midAutumnMoonTides = defineWonder({
   story: [
     { icon: "☀️", title: t("Always half lit", "Luôn sáng một nửa"), body: t("The Moon makes no light of its own. Sunlight falls on one half of it, all the time.", "Mặt Trăng không tự phát sáng. Ánh nắng luôn chiếu vào một nửa của nó.") },
     { icon: "🌕", title: t("Full Moon", "Trăng tròn"), body: t("When Earth is between the Sun and the Moon, we see the whole sunny half.", "Khi Trái Đất ở giữa Mặt Trời và Mặt Trăng, ta thấy trọn nửa được chiếu sáng.") },
-    { icon: "🌑", title: t("New Moon", "Trăng mới"), body: t("When the Moon is on the Sun's side, its sunny half faces away from us. The Moon is still there!", "Khi Mặt Trăng ở phía Mặt Trời, nửa sáng quay đi khỏi ta. Mặt Trăng vẫn còn đó!") },
-    { icon: "🏮", title: t("The Moon is a calendar", "Mặt Trăng là cuốn lịch"), body: t("The shapes repeat about every 29 and a half days. Mid-Autumn Festival is on day 15 of a lunar month, close to the full Moon.", "Các hình dạng lặp lại sau khoảng 29 ngày rưỡi. Tết Trung Thu vào ngày 15 âm lịch, gần đúng lúc trăng tròn.") },
+    { icon: "🌑", title: t("New Moon", "Trăng mới"), body: t("When the Moon is on the Sun's side, its sunny half faces away from us. The Moon is still there!", "Khi Mặt Trăng ở phía Mặt Trời, nửa sáng của nó quay về phía khác. Mặt Trăng vẫn còn đó!") },
+    { icon: "🏮", title: t("The Moon is a calendar", "Mặt Trăng là cuốn lịch"), body: t("The shapes repeat about every 29 and a half days. Mid-Autumn Festival is on day 15 of a lunar month, close to the full Moon.", "Các hình dạng lặp lại sau khoảng 29 ngày rưỡi. Tết Trung thu vào ngày 15 âm lịch, gần đúng lúc trăng tròn.") },
   ],
   prove: [
     {

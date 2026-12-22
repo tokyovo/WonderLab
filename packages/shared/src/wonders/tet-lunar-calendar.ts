@@ -10,7 +10,7 @@ export const tetLunarCalendar = defineWonder({
     question: t("It is the first night of Tết and the sky is clear. What does the Moon look like?", "Đêm mùng Một Tết, trời quang mây. Mặt Trăng trông thế nào?"),
     choices: [t("Big and round", "Tròn vành vạnh"), t("Exactly half", "Đúng một nửa"), t("You can't see it", "Không nhìn thấy")],
     correct: 2,
-    why: t("Every lunar month begins at the new Moon, when the sunny side faces away from us. Tết begins the first month.", "Tháng âm nào cũng bắt đầu lúc trăng mới, khi nửa sáng quay đi khỏi ta. Tết là ngày đầu của tháng Giêng."),
+    why: t("Every lunar month begins at the new Moon, when the sunny side faces away from us. Tết begins the first month.", "Tháng âm nào cũng bắt đầu lúc trăng mới, khi nửa sáng của Mặt Trăng quay về phía khác. Tết là ngày đầu của tháng Giêng."),
   },
   lab: {
     engine: "orbit",
