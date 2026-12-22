@@ -10,7 +10,7 @@ export const howYourEyesSee = defineWonder({
     question: t("In the dark, your pupil can open 4 times as wide. How much more light gets in?", "Trong tối, đồng tử có thể mở rộng gấp 4 lần. Ánh sáng lọt vào nhiều hơn bao nhiêu?"),
     choices: [t("4 times as much", "Gấp 4 lần"), t("16 times as much", "Gấp 16 lần"), t("Twice as much", "Gấp 2 lần")],
     correct: 1,
-    why: t("The hole gets 4 times as wide and 4 times as tall. 4 × 4 = 16!", "Lỗ này rộng gấp 4 theo chiều ngang và cả chiều dọc. 4 × 4 = 16!"),
+    why: t("The hole gets 4 times as wide and 4 times as tall. 4 × 4 = 16!", "Lỗ này rộng gấp 4 theo cả chiều ngang lẫn chiều dọc. 4 × 4 = 16!"),
   },
   lab: {
     engine: "tune",

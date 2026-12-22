@@ -54,7 +54,7 @@ export const howWhalesTalk = defineWonder({
       why: t("With less rumble in the way, their calls can be heard farther off.", "Bớt tiếng ầm ì thì tiếng gọi của chúng được nghe thấy từ xa hơn."),
     },
   ],
-  badge: t("Whale Whisperer", "Bạn tâm giao của cá voi"),
+  badge: t("Whale Whisperer", "Bạn thân của cá voi"),
   together: t("Put an ear flat on a wooden table. Ask someone to tap the far end softly. Then lift your head and listen again. Which way is louder?", "Áp một tai xuống mặt bàn gỗ. Nhờ ai đó gõ thật khẽ ở đầu bàn bên kia. Rồi ngẩng đầu lên và nghe lại. Lần nào to hơn?"),
   sources: [
     { title: "NOAA Fisheries: Blue Whale", url: "https://www.fisheries.noaa.gov/species/blue-whale" },

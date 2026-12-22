@@ -5,7 +5,7 @@ export const howYouTasteFood = defineWonder({
   color: "ember",
   icon: "👅",
   title: t("The Flavor Team", "Biệt đội hương vị"),
-  hook: t("Your tongue gets all the credit. Find its secret helpers.", "Lưỡi được khen hết phần. Hãy tìm những trợ thủ bí mật của nó."),
+  hook: t("Your tongue gets all the credit. Find its secret helpers.", "Ai cũng khen lưỡi nếm giỏi. Hãy tìm những trợ thủ bí mật của nó."),
   guess: {
     question: t("You pinch your nose and chew a piece of orange. What can you still taste?", "Bạn bịt mũi rồi nhai một múi cam. Bạn còn nếm được gì?"),
     choices: [t("Sweet and sour, but not much “orange”", "Ngọt và chua, nhưng khó nhận ra “vị cam”"), t("Nothing at all", "Không thấy gì cả"), t("The same orange as always", "Vẫn y như múi cam mọi khi")],

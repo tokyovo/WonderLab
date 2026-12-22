@@ -146,18 +146,18 @@ export const howYourEyesSee = defineTopic({
     },
     vi: {
       kids: {
-        title: "Mắt con nhìn thấy bằng cách nào?",
-        dek: "Ánh sáng chui qua một cái lỗ nhỏ, rồi não nói cho con biết đó là gì.",
-        body: "Con soi gương đi. Thấy chấm đen trong mắt không? Đó là một cái lỗ đấy! Nó tên là đồng tử, còn gọi là con ngươi. Ánh sáng đi vào mắt qua lỗ này.\n\nChỗ sáng, lỗ thu nhỏ lại. Chỗ tối, lỗ mở thật to để đón thêm ánh sáng.\n\nBên trong mắt có một thấu kính trong suốt, giúp tạo ra bức hình tí hon ở đáy mắt. Bức hình ấy lộn ngược! Mắt gửi nó lên não, và não bảo: “Cái cây đấy!”",
-        keyTakeaways: ["Đồng tử là cái lỗ cho ánh sáng đi vào mắt.", "Chỗ sáng nó nhỏ lại, chỗ tối nó to ra.", "Mắt và não cùng làm việc để con nhìn thấy."],
-        didYouKnow: "Khi trời gần tối hẳn, con vẫn thấy hình dáng đồ vật, nhưng màu sắc nhạt dần thành xám.",
+        title: "Mắt bạn nhìn thấy bằng cách nào?",
+        dek: "Ánh sáng chui qua một cái lỗ nhỏ, rồi não nói cho bạn biết đó là gì.",
+        body: "Bạn soi gương đi. Thấy chấm đen trong mắt không? Đó là một cái lỗ đấy! Nó tên là đồng tử, còn gọi là con ngươi. Ánh sáng đi vào mắt qua lỗ này.\n\nChỗ sáng, lỗ thu nhỏ lại. Chỗ tối, lỗ mở thật to để đón thêm ánh sáng.\n\nBên trong mắt có một thấu kính trong suốt, giúp tạo ra bức hình tí hon ở đáy mắt. Bức hình ấy lộn ngược! Mắt gửi nó lên não, và não bảo: “Cái cây đấy!”",
+        keyTakeaways: ["Đồng tử là cái lỗ cho ánh sáng đi vào mắt.", "Chỗ sáng nó nhỏ lại, chỗ tối nó to ra.", "Mắt và não cùng làm việc để bạn nhìn thấy."],
+        didYouKnow: "Khi trời gần tối hẳn, bạn vẫn thấy hình dáng đồ vật, nhưng màu sắc nhạt dần thành xám.",
         quiz: {
-          question: "Trong phòng tối, đồng tử của con làm gì?",
+          question: "Trong phòng tối, đồng tử của bạn làm gì?",
           choices: ["Chuyển sang màu xanh", "Đóng kín lại", "Mở thật to"],
           correctIndex: 2,
           explanation: "Đồng tử mở to thì đón được nhiều hơn chút ánh sáng ít ỏi trong phòng.",
         },
-        previewQuestion: "Đoán xem: chấm đen trong mắt con là gì?",
+        previewQuestion: "Đoán xem: chấm đen trong mắt bạn là gì?",
         tryAtHome: {
           title: "Xem ô cửa sổ chuyển động",
           materials: ["Một chiếc gương", "Căn phòng có đèn", "Một người lớn"],
@@ -200,12 +200,12 @@ export const howYourEyesSee = defineTopic({
       deep_dive: {
         title: "Từ hạt ánh sáng đến tri giác",
         dek: "Phần quang học của mắt khá đơn giản. Dải ánh sáng mà mắt xử lý, và những gì võng mạc làm sau đó, thì không.",
-        body: "Hãy coi giác mạc và thủy tinh thể là một thấu kính mỏng nằm trước võng mạc khoảng 2 centimét. Khi đó, để nhìn rõ vật ở xa cần độ tụ khoảng 50 điốp, còn để nhìn rõ vật cách 25 centimét cần khoảng 54. Mắt làm việc này mà không đẩy thấu kính tới lui như máy ảnh. Nó thay đổi độ cong của thủy tinh thể. Mức tăng cần thiết, khoảng 8%, nằm trong tầm tay của người trẻ, nhưng khả năng ấy giảm dần theo tuổi.\n\nĐồng tử điều chỉnh diện tích, nên lượng ánh sáng đi vào tăng theo bình phương đường kính. Từ 2 lên 8 milimét là tăng 16 lần. Toàn bộ dải nhìn của con người trải rộng khoảng mười tỉ lần. Vậy kích thước đồng tử chỉ có thể đóng góp một phần nhỏ. Phần còn lại đến từ việc mắt có hai hệ tế bào cảm quang và từ sự thích nghi hóa học bên trong chúng.\n\nCác tế bào ấy có chuyên môn riêng. Tế bào que chứa rhodopsin, nhạy nhất ở gần 498 nanomét, và chỉ một photon cũng có thể làm thay đổi tín hiệu của tế bào nối với nó. Mỗi tế bào nón chứa một trong ba sắc tố, với đỉnh nhạy ở gần 420, 534 và 564 nanomét. Không tế bào nón nào tự nó báo được màu. Màu sắc có được nhờ so sánh hoạt động của cả ba loại, nên những hỗn hợp ánh sáng khác nhau vẫn có thể trông giống hệt nếu chúng kích thích các tế bào nón như nhau. Màn hình hoạt động chính nhờ điều này.\n\nViệc xử lý bắt đầu trước khi tín hiệu rời mắt. Tế bào cảm quang chuyển thông tin cho tế bào lưỡng cực rồi đến tế bào hạch, trong khi những tế bào khác so sánh các điểm lân cận. Ở hố trung tâm, một tế bào nón gần như có đường dây riêng tới một tế bào hạch, nhờ đó giữ được chi tiết. Càng ra rìa, càng nhiều tế bào cảm quang dùng chung một đường, nhạy hơn nhưng kém nét hơn. Sợi của các tế bào hạch chạy trên mặt trong võng mạc rồi cùng đi ra thành dây thần kinh thị giác. Chỗ chúng đi ra không có tế bào cảm quang, vì thế sinh ra điểm mù.\n\nTrong phòng thí nghiệm ở đây, độ sáng được nhân với bình phương độ rộng đồng tử. Mối quan hệ ấy là thật. Còn điểm số cùng các mức “quá tối” và “chói” là do trò chơi đặt ra.",
+        body: "Hãy coi giác mạc và thủy tinh thể là một thấu kính mỏng nằm trước võng mạc khoảng 2 centimét. Khi đó, để nhìn rõ vật ở xa cần độ tụ khoảng 50 điốp, còn để nhìn rõ vật cách 25 centimét cần khoảng 54. Mắt làm việc này mà không đẩy thấu kính tới lui như máy ảnh. Nó thay đổi độ cong của thủy tinh thể. Mức tăng cần thiết, khoảng 8%, nằm trong tầm tay của người trẻ, nhưng khả năng ấy giảm dần theo tuổi.\n\nĐồng tử điều chỉnh diện tích, nên lượng ánh sáng đi vào tăng theo bình phương đường kính. Từ 2 lên 8 milimét là tăng 16 lần. Toàn bộ dải nhìn của con người trải rộng khoảng mười tỉ lần. Vậy kích thước đồng tử chỉ có thể đóng góp một phần nhỏ. Phần còn lại đến từ việc mắt có hai hệ tế bào cảm quang và từ sự thích nghi hóa học bên trong chúng.\n\nCác tế bào ấy có chuyên môn riêng. Tế bào que chứa rhodopsin, nhạy nhất ở gần 498 nanômét, và chỉ một photon cũng có thể làm thay đổi tín hiệu của tế bào nối với nó. Mỗi tế bào nón chứa một trong ba sắc tố, với đỉnh nhạy ở gần 420, 534 và 564 nanômét. Không tế bào nón nào tự nó báo được màu. Màu sắc có được nhờ so sánh hoạt động của cả ba loại, nên những hỗn hợp ánh sáng khác nhau vẫn có thể trông giống hệt nếu chúng kích thích các tế bào nón như nhau. Màn hình hoạt động chính nhờ điều này.\n\nViệc xử lý bắt đầu trước khi tín hiệu rời mắt. Tế bào cảm quang chuyển thông tin cho tế bào lưỡng cực rồi đến tế bào hạch, trong khi những tế bào khác so sánh các điểm lân cận. Ở hố trung tâm, một tế bào nón gần như có đường dây riêng tới một tế bào hạch, nhờ đó giữ được chi tiết. Càng ra rìa, càng nhiều tế bào cảm quang dùng chung một đường, nhạy hơn nhưng kém nét hơn. Sợi của các tế bào hạch chạy trên mặt trong võng mạc rồi cùng đi ra thành dây thần kinh thị giác. Chỗ chúng đi ra không có tế bào cảm quang, vì thế sinh ra điểm mù.\n\nTrong phòng thí nghiệm ở đây, độ sáng được nhân với bình phương độ rộng đồng tử. Mối quan hệ ấy là thật. Còn điểm số cùng các mức “quá tối” và “chói” là do trò chơi đặt ra.",
         keyTakeaways: ["Lượng ánh sáng đi vào tăng theo bình phương độ rộng đồng tử.", "Màu sắc có được nhờ so sánh ba loại tế bào nón.", "Hố trung tâm ưu tiên độ nét, còn vùng rìa ưu tiên độ nhạy."],
         didYouKnow: "Trong mắt người, ánh sáng phải đi qua vài lớp tế bào thần kinh rồi mới tới tế bào que và tế bào nón.",
         quiz: {
           question: "Vì sao hai hỗn hợp ánh sáng khác nhau có thể trông cùng một màu?",
-          choices: ["Vì chúng kích thích ba loại tế bào nón ở mức như nhau", "Vì não chọn màu một cách ngẫu nhiên", "Vì tế bào que trộn các màu lại"],
+          choices: ["Vì chúng kích thích ba loại tế bào nón ở mức như nhau", "Vì não chọn màu ngẫu nhiên", "Vì tế bào que trộn các màu lại"],
           correctIndex: 0,
           explanation: "Não chỉ có ba tín hiệu từ tế bào nón để so sánh. Nếu chúng khớp nhau, hai màu trông giống hệt.",
         },

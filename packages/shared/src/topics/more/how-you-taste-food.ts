@@ -37,7 +37,7 @@ export const howYouTasteFood = defineTopic({
     {
       id: "papilla",
       term: { en: "papilla", vi: "nhú lưỡi" },
-      explanation: { en: "One of the bumps you can see on your tongue. Many of them hold taste buds.", vi: "Một trong những nốt nhỏ con nhìn thấy trên lưỡi. Nhiều nhú lưỡi chứa nụ vị giác." },
+      explanation: { en: "One of the bumps you can see on your tongue. Many of them hold taste buds.", vi: "Một trong những nốt nhỏ bạn nhìn thấy trên lưỡi. Nhiều nhú lưỡi chứa nụ vị giác." },
     },
     {
       id: "umami",
@@ -145,21 +145,21 @@ export const howYouTasteFood = defineTopic({
     vi: {
       kids: {
         title: "Ai giúp lưỡi nếm món ăn?",
-        dek: "Lưỡi bắt đầu công việc, còn mũi thì giúp nhiều hơn con tưởng.",
-        body: "Con thè lưỡi ra soi gương nhé. Thấy những nốt nhỏ li ti không? Nhiều nốt trong đó có nụ vị giác. Nụ vị giác nhận ra năm vị: ngọt, chua, mặn, đắng và vị ngọt thịt của nước dùng.\n\nNhưng làm sao con phân biệt được cam với xoài? Nhờ có mũi đấy! Khi con nhai, mùi thơm bay từ miệng lên mũi.\n\nVì thế lúc bị cảm, con ăn gì cũng thấy nhạt. Lưỡi vẫn làm việc, nhưng chiếc mũi nghẹt đã bỏ lỡ mùi thơm mất rồi.",
-        keyTakeaways: ["Nụ vị giác nhận ra năm vị cơ bản.", "Mùi thơm bay từ miệng lên mũi khi con nhai.", "Mũi nghẹt làm món ăn có vẻ nhạt đi."],
+        dek: "Lưỡi bắt đầu công việc, còn mũi thì giúp nhiều hơn bạn tưởng.",
+        body: "Bạn thè lưỡi ra soi gương nhé. Thấy những nốt nhỏ li ti không? Nhiều nốt trong đó có nụ vị giác. Nụ vị giác nhận ra năm vị: ngọt, chua, mặn, đắng và vị ngọt thịt của nước dùng.\n\nNhưng làm sao bạn phân biệt được cam với xoài? Nhờ có mũi đấy! Khi bạn nhai, mùi thơm bay từ miệng lên mũi.\n\nVì thế lúc bị cảm, bạn ăn gì cũng thấy nhạt. Lưỡi vẫn làm việc, nhưng chiếc mũi nghẹt đã bỏ lỡ mùi thơm mất rồi.",
+        keyTakeaways: ["Nụ vị giác nhận ra năm vị cơ bản.", "Mùi thơm bay từ miệng lên mũi khi bạn nhai.", "Mũi nghẹt làm món ăn có vẻ nhạt đi."],
         didYouKnow: "Cay không phải là vị đâu! Ớt đánh thức những dây thần kinh chuyên báo nóng.",
         quiz: {
-          question: "Vì sao khi nghẹt mũi, con thấy món ăn nhạt đi?",
+          question: "Vì sao khi nghẹt mũi, bạn thấy món ăn nhạt đi?",
           choices: ["Lưỡi đi ngủ mất", "Mùi thơm không lên tới mũi được", "Món ăn bị mất muối"],
           correctIndex: 1,
           explanation: "Mùi từ miệng không bay lên được chiếc mũi đang nghẹt.",
         },
-        previewQuestion: "Đoán xem: bịt mũi lại thì con có nếm ra quả cam không?",
+        previewQuestion: "Đoán xem: bịt mũi lại thì bạn có nếm ra quả cam không?",
         tryAtHome: {
           title: "Thử tài bịt mũi",
           materials: ["Hai loại quả mềm nhà mình hay ăn", "Một chiếc thìa", "Một người lớn để cắt quả"],
-          steps: ["Nhờ người lớn cắt quả thành miếng nhỏ, mềm. Con ngồi xuống ghế.", "Nhắm mắt, bịt nhẹ mũi rồi nhai chậm một miếng.", "Con nếm thấy gì? Con có biết đó là quả gì không?", "Vẫn đang nhai, con thả tay khỏi mũi. Điều gì xảy ra?"],
+          steps: ["Nhờ người lớn cắt quả thành miếng nhỏ, mềm. Bạn ngồi xuống ghế.", "Nhắm mắt, bịt nhẹ mũi rồi nhai chậm một miếng.", "Bạn nếm thấy gì? Bạn có biết đó là quả gì không?", "Vẫn đang nhai, bạn thả tay khỏi mũi. Điều gì xảy ra?"],
         },
       },
       explorer: {
@@ -198,7 +198,7 @@ export const howYouTasteFood = defineTopic({
       deep_dive: {
         title: "Từ ion và thụ thể đến hương vị",
         dek: "Năm vị dùng hai kiểu bộ máy phân tử. Sau đó não dựng nên hương vị từ những tín hiệu đi theo các con đường rất khác nhau.",
-        body: "Tế bào vị giác dịch hóa học thành tín hiệu thần kinh theo hai cách chính. Vị mặn và vị chua dựa vào các hạt mang điện. Ion natri từ muối đã tan đi vào tế bào và làm thay đổi điện thế của nó. Ion hydro do axit nhả ra làm điều tương tự với vị chua. Còn vị ngọt, đắng và umami dùng các protein thụ thể trên bề mặt tế bào, gọi là thụ thể bắt cặp với protein G, để khởi động một chuỗi phản ứng bên trong.\n\nVị đắng đa dạng nhất, vì những phân tử rất khác nhau đều có thể gây ra nó. Nhiều chất trong số đó là alkaloid do thực vật tạo ra, và một số có độc. Một cách hiểu phổ biến là vị đắng đóng vai trò cảnh báo. Umami được kích hoạt bởi glutamate, một axit amin có trong nước dùng, thịt và vài loại phô mai. Mãi đến thập niên 1980 nó mới được công nhận là vị cơ bản, còn chất béo có đáng được thêm vào danh sách hay không thì vẫn đang được nghiên cứu.\n\nTín hiệu rời khoang miệng theo vài dây thần kinh sọ. Mùi thì đi đường khác. Phân tử mùi đến tế bào khứu giác qua lỗ mũi, hoặc khi ta nhai thì qua lối thông phía sau vòm miệng. Não thường gán luồng thứ hai này cho khoang miệng, nên ta cứ ngỡ hương vị nằm trên lưỡi. Cảm giác chạm có lẽ góp phần xác định vị trí ấy, vì ta thấy thức ăn đang ở đó.\n\nỚt và bạc hà bổ sung luồng thứ ba. Capsaicin, chất gây cay trong ớt, gắn vào một kênh ion vốn cũng phản ứng với nhiệt. Cảm giác bỏng rát là một tín hiệu nóng thật sự, chỉ có điều chẳng có gì nóng ở đó.\n\nBản đồ lưỡi cho thấy dữ liệu có thể bị bóp méo ra sao. Các phép đo của David Hänig năm 1901 nói về ngưỡng, tức dung dịch loãng nhất mà một người còn nhận ra. Ông thấy các vị trí chênh nhau chút ít. Giáo trình năm 1942 của Edwin Boring vẽ lại mà không nói rõ mức chênh nhỏ đến đâu, khiến người đọc hiểu những điểm thấp là không có cảm giác. Năm 1974, Virginia Collings xem xét lại vấn đề. Bà xác nhận có khác biệt nhỏ giữa các vùng, đồng thời thấy rằng vùng nào cũng nhận ra được mọi vị. Các bài tổng quan gần đây giữ lại cả hai nửa của kết quả ấy: tấm bản đồ đã bị bác bỏ, nhưng độ nhạy trong miệng cũng không hoàn toàn đồng đều. Những khác biệt nhỏ đó có ý nghĩa gì hay không thì chưa ai biết.",
+        body: "Tế bào vị giác dịch hóa học thành tín hiệu thần kinh theo hai cách chính. Vị mặn và vị chua dựa vào các hạt mang điện. Ion sodium từ muối đã tan đi vào tế bào và làm thay đổi điện thế của nó. Ion hydrogen do acid nhả ra làm điều tương tự với vị chua. Còn vị ngọt, đắng và umami dùng các protein thụ thể trên bề mặt tế bào, gọi là thụ thể bắt cặp với protein G, để khởi động một chuỗi phản ứng bên trong.\n\nVị đắng đa dạng nhất, vì những phân tử rất khác nhau đều có thể gây ra nó. Nhiều chất trong số đó là alkaloid do thực vật tạo ra, và một số có độc. Một cách hiểu phổ biến là vị đắng đóng vai trò cảnh báo. Vị umami đến từ glutamate, một amino acid có trong nước dùng, thịt và vài loại phô mai. Mãi đến thập niên 1980 nó mới được công nhận là vị cơ bản, còn chất béo có đáng được thêm vào danh sách hay không thì vẫn đang được nghiên cứu.\n\nTín hiệu rời khoang miệng theo vài dây thần kinh sọ. Mùi thì đi đường khác. Phân tử mùi đến tế bào khứu giác qua lỗ mũi, hoặc khi ta nhai thì qua lối thông phía sau vòm miệng. Não thường gán luồng thứ hai này cho khoang miệng, nên ta cứ ngỡ hương vị nằm trên lưỡi. Cảm giác chạm có lẽ góp phần xác định vị trí ấy, vì ta thấy thức ăn đang ở đó.\n\nỚt và bạc hà bổ sung luồng thứ ba. Capsaicin, chất gây cay trong ớt, gắn vào một kênh ion vốn cũng phản ứng với nhiệt. Cảm giác bỏng rát là một tín hiệu nóng thật sự, chỉ có điều chẳng có gì nóng ở đó.\n\nBản đồ lưỡi cho thấy dữ liệu có thể bị bóp méo ra sao. Các phép đo của David Hänig năm 1901 nói về ngưỡng, tức dung dịch loãng nhất mà một người còn nhận ra. Ông thấy các vị trí chênh nhau chút ít. Giáo trình năm 1942 của Edwin Boring vẽ lại mà không nói rõ mức chênh nhỏ đến đâu, khiến người đọc hiểu những điểm thấp là không có cảm giác. Năm 1974, Virginia Collings xem xét lại vấn đề. Bà xác nhận có khác biệt nhỏ giữa các vùng, đồng thời thấy rằng vùng nào cũng nhận ra được mọi vị. Các bài tổng quan gần đây giữ lại cả hai nửa của kết quả ấy: tấm bản đồ đã bị bác bỏ, nhưng độ nhạy trong miệng cũng không hoàn toàn đồng đều. Những khác biệt nhỏ đó có ý nghĩa gì hay không thì chưa ai biết.",
         keyTakeaways: ["Vị mặn và chua dựa vào ion; vị ngọt, đắng và umami dựa vào thụ thể bắt cặp với protein G.", "Mùi tỏa ra khi nhai được cảm nhận như thể đến từ miệng.", "Độ nhạy có chênh nhau chút ít, nhưng không có vùng nào chỉ dành riêng cho một vị."],
         didYouKnow: "Thụ thể vị ngọt cũng làm việc trong ruột, giúp ruột nhận biết và hấp thu đường.",
         quiz: {

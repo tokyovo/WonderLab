@@ -59,7 +59,7 @@ export const howYourHeartWorks = defineTopic({
   ],
   mythReality: {
     en: { myth: "Blood in your veins is blue.", reality: "Blood is always red. It is bright red with plenty of oxygen and dark red with less. Pictures paint the low-oxygen side blue only to help you tell the two sides apart." },
-    vi: { myth: "Máu trong tĩnh mạch có màu xanh.", reality: "Máu luôn có màu đỏ. Nhiều oxy thì đỏ tươi, ít oxy thì đỏ sẫm. Hình vẽ tô xanh phần máu ít oxy chỉ để ta dễ phân biệt hai bên." },
+    vi: { myth: "Máu trong tĩnh mạch có màu xanh.", reality: "Máu luôn có màu đỏ. Nhiều oxygen thì đỏ tươi, ít oxygen thì đỏ sẫm. Hình vẽ tô xanh phần máu ít oxygen chỉ để ta dễ phân biệt hai bên." },
   },
   prediction: {
     en: {
@@ -153,8 +153,8 @@ export const howYourHeartWorks = defineTopic({
       kids: {
         title: "Tim làm gì suốt cả ngày?",
         dek: "Tim là chiếc máy bơm nhỏ mà khỏe, chẳng nghỉ ngày nào.",
-        body: "Con nắm tay lại xem. Tim của con to cỡ đó đấy! Tim là một khối cơ, và việc của nó là đẩy máu đi khắp cơ thể.\n\nTim bóp lại, máu phun ra. Tim giãn ra, máu chảy vào. Trong tim có những cánh cửa nhỏ gọi là van, giúp máu đi đúng chiều. Khi van đóng lại, con nghe tiếng “thình thịch”.\n\nMáu chở oxy từ không khí con hít vào. Khi con chạy, đôi chân đòi thêm oxy. Thế là tim đập nhanh hơn, và bóp cũng mạnh hơn nữa.",
-        keyTakeaways: ["Tim là một khối cơ to cỡ nắm tay của con.", "Van tim là những cánh cửa một chiều cho máu.", "Khi con chạy, tim đập nhanh hơn và bóp mạnh hơn."],
+        body: "Bạn nắm tay lại xem. Tim của bạn to cỡ đó đấy! Tim là một khối cơ, và việc của nó là đẩy máu đi khắp cơ thể.\n\nTim bóp lại, máu phun ra. Tim giãn ra, máu chảy vào. Trong tim có những cánh cửa nhỏ gọi là van, giúp máu đi đúng chiều. Khi van đóng lại, bạn nghe tiếng “thình thịch”.\n\nMáu chở oxygen (khí oxi) từ không khí bạn hít vào. Khi bạn chạy, đôi chân đòi thêm oxygen. Thế là tim đập nhanh hơn, và bóp cũng mạnh hơn nữa.",
+        keyTakeaways: ["Tim là một khối cơ to cỡ nắm tay của bạn.", "Van tim là những cánh cửa một chiều cho máu.", "Khi bạn chạy, tim đập nhanh hơn và bóp mạnh hơn."],
         didYouKnow: "Tiếng “thình thịch” chính là tiếng các van tim đóng lại, mỗi lần hai van.",
         quiz: {
           question: "Van tim làm việc gì?",
@@ -166,13 +166,13 @@ export const howYourHeartWorks = defineTopic({
         tryAtHome: {
           title: "Đếm nhịp đập",
           materials: ["Hai ngón tay", "Đồng hồ có kim giây"],
-          steps: ["Ngồi yên vài phút. Đặt nhẹ hai ngón tay lên mặt trong cổ tay, phía dưới ngón cái.", "Con thấy những nhịp gõ nhè nhẹ chứ? Nhờ người lớn canh 30 giây để con đếm.", "Nhảy hết một bài hát rồi đếm lại. Con số có đổi không?", "So với cả nhà nhé. Tim trẻ em thường đập nhanh hơn tim người lớn."],
+          steps: ["Ngồi yên vài phút. Đặt nhẹ hai ngón tay lên mặt trong cổ tay, phía dưới ngón cái.", "Bạn thấy những nhịp gõ nhè nhẹ chứ? Nhờ người lớn canh 30 giây để bạn đếm.", "Nhảy hết một bài hát rồi đếm lại. Con số có đổi không?", "So với cả nhà nhé. Tim trẻ em thường đập nhanh hơn tim người lớn."],
         },
       },
       explorer: {
         title: "Hai máy bơm trong một trái tim",
         dek: "Cùng một lúc, tim đưa máu đi hai chuyến khác nhau, và có hai cách để giao hàng nhanh hơn.",
-        body: "Tim thật ra là hai máy bơm nằm cạnh nhau. Nửa phải đón máu đã giao hết oxy rồi đẩy lên phổi. Nửa trái nhận máu vừa lấy đầy oxy ở phổi về, rồi đẩy đi khắp cơ thể.\n\nMỗi nửa có hai ngăn. Tâm nhĩ ở trên đón máu, tâm thất ở dưới đẩy máu đi. Các van nằm giữa mở ra rồi đóng lại, để máu chỉ chảy tới chứ không chảy lui.\n\nKhi bạn chạy, tim xoay xở thế nào? Nó có hai nút điều khiển. Một là tốc độ, tức số nhịp mỗi phút. Hai là lượng máu đẩy ra ở mỗi nhịp. Nhân hai số ấy với nhau, ta có lượng máu bơm trong một phút. Lúc nghỉ, tim người lớn bơm khoảng 5 lít mỗi phút. Khi vận động thật mạnh, cả hai nút cùng tăng, và con số có thể lên gần 20 lít.",
+        body: "Tim thật ra là hai máy bơm nằm cạnh nhau. Nửa phải đón máu đã giao hết oxygen rồi đẩy lên phổi. Nửa trái nhận máu vừa lấy đầy oxygen ở phổi về, rồi đẩy đi khắp cơ thể.\n\nMỗi nửa có hai ngăn. Tâm nhĩ ở trên đón máu, tâm thất ở dưới đẩy máu đi. Các van nằm giữa mở ra rồi đóng lại, để máu chỉ chảy tới chứ không chảy ngược.\n\nKhi bạn chạy, tim xoay xở thế nào? Nó có hai nút điều khiển. Một là tốc độ, tức số nhịp mỗi phút. Hai là lượng máu đẩy ra ở mỗi nhịp. Nhân hai số ấy với nhau, ta có lượng máu bơm trong một phút. Lúc nghỉ, tim người lớn bơm khoảng 5 lít mỗi phút. Khi vận động thật mạnh, cả hai nút cùng tăng, và con số có thể lên gần 20 lít.",
         keyTakeaways: ["Nửa phải bơm máu lên phổi, nửa trái bơm máu đi khắp cơ thể.", "Lượng máu mỗi phút bằng số nhịp mỗi phút nhân với lượng máu mỗi nhịp.", "Khi vận động mạnh, tim người trẻ khỏe có thể bơm gấp bốn đến năm lần lúc nghỉ."],
         didYouKnow: "Lúc nghỉ, tim em bé sơ sinh đập nhanh hơn tim người lớn nhiều, thường khoảng 120 nhịp mỗi phút.",
         quiz: {
@@ -191,7 +191,7 @@ export const howYourHeartWorks = defineTopic({
       adult: {
         title: "Tim cân đối cung và cầu ra sao",
         dek: "Lúc nghỉ, tim luân chuyển khoảng năm lít máu mỗi phút. Khi vận động, cả nhịp tim lẫn lượng máu mỗi nhịp đều tăng.",
-        body: "Tim là hai máy bơm chung một vách ngăn. Máu nghèo oxy vào tâm nhĩ phải, xuống tâm thất phải rồi được đẩy lên phổi. Máu giàu oxy từ phổi về tâm nhĩ trái, xuống tâm thất trái rồi qua động mạch chủ đi khắp cơ thể. Tâm thất trái tạo áp lực cao hơn vì quãng đường nó phải đẩy máu đi xa hơn nhiều.\n\nBốn van giữ cho dòng máu chỉ đi một chiều. Tiếng “thình” là lúc các van giữa tâm nhĩ và tâm thất đóng lại khi tâm thất co. Tiếng “thịch” là lúc van động mạch chủ và van động mạch phổi đóng ngay sau đó.\n\nLượng máu bơm trong một phút gọi là cung lượng tim, bằng nhịp tim nhân với thể tích mỗi nhịp bóp. Ở một người lớn đang nghỉ, 75 nhịp, mỗi nhịp khoảng 70 mililít, cho ra chừng 5,25 lít mỗi phút, tức khoảng 14.000 lít mỗi ngày. Khi một người trẻ khỏe vận động mạnh, nhịp tim có thể lên 150 và mỗi nhịp đẩy khoảng 130 mililít, tổng cộng gần 20 lít.\n\nVì thế vận động viên sức bền thường có mạch lúc nghỉ khá chậm. Tim đẩy được nhiều máu hơn mỗi nhịp thì cần ít nhịp hơn cho cùng một việc. Cũng vì thế, chỉ một con số mạch đơn lẻ không nói lên nhiều điều. Nhịp tim lúc nghỉ thay đổi theo tuổi, giấc ngủ, căng thẳng và nhiệt độ, và ở trẻ em thường nhanh hơn người lớn.",
+        body: "Tim là hai máy bơm chung một vách ngăn. Máu nghèo oxygen vào tâm nhĩ phải, xuống tâm thất phải rồi được đẩy lên phổi. Máu giàu oxygen từ phổi về tâm nhĩ trái, xuống tâm thất trái rồi qua động mạch chủ đi khắp cơ thể. Tâm thất trái tạo áp lực cao hơn vì quãng đường nó phải đẩy máu đi xa hơn nhiều.\n\nBốn van giữ cho dòng máu chỉ đi một chiều. Tiếng “thình” là lúc các van giữa tâm nhĩ và tâm thất đóng lại khi tâm thất co. Tiếng “thịch” là lúc van động mạch chủ và van động mạch phổi đóng ngay sau đó.\n\nLượng máu bơm trong một phút gọi là cung lượng tim, bằng nhịp tim nhân với thể tích mỗi nhịp bóp. Ở một người lớn đang nghỉ, 75 nhịp, mỗi nhịp khoảng 70 mililít, cho ra chừng 5,25 lít mỗi phút, tức khoảng 14.000 lít mỗi ngày. Khi một người trẻ khỏe vận động mạnh, nhịp tim có thể lên 150 và mỗi nhịp đẩy khoảng 130 mililít, tổng cộng gần 20 lít.\n\nVì thế vận động viên sức bền thường có mạch lúc nghỉ khá chậm. Tim đẩy được nhiều máu hơn mỗi nhịp thì cần ít nhịp hơn cho cùng một việc. Cũng vì thế, chỉ một con số mạch đơn lẻ không nói lên nhiều điều. Nhịp tim lúc nghỉ thay đổi theo tuổi, giấc ngủ, căng thẳng và nhiệt độ, và ở trẻ em thường nhanh hơn người lớn.",
         keyTakeaways: ["Cung lượng tim bằng nhịp tim nhân thể tích mỗi nhịp, khoảng 5 lít mỗi phút lúc nghỉ.", "Vận động làm tăng cả nhịp tim lẫn lượng máu mỗi nhịp.", "Tiếng tim là tiếng các van đóng lại."],
         didYouKnow: "Tim tự nuôi mình trước tiên. Các động mạch vành tách ra từ động mạch chủ ngay chỗ nó rời tim.",
         quiz: {
@@ -215,7 +215,7 @@ export const howYourHeartWorks = defineTopic({
           explanation: "Nhịp nhanh làm kỳ tâm trương ngắn lại, nên mỗi nhịp bắt đầu với ít máu hơn trong tâm thất.",
         },
         previewQuestion: "Nếu nhịp tim tăng gấp đôi mà thời gian đổ đầy giảm một nửa, cung lượng sẽ ra sao?",
-        openQuestions: ["Tập luyện lành mạnh có thể làm tim thay đổi đến mức nào, và bao nhiêu phần khác biệt giữa các vận động viên là do di truyền?", "Ở những ca khó phân định, làm sao phân biệt tốt nhất tim to do tập luyện với tim to do bệnh?", "Vì sao tế bào cơ tim đổi mới chậm đến thế, và có thể thay đổi điều đó một cách an toàn không?"],
+        openQuestions: ["Tập luyện lành mạnh có thể làm tim thay đổi đến mức nào, và bao nhiêu phần khác biệt giữa các vận động viên là do di truyền?", "Ở những ca khó phân định, làm sao phân biệt tốt nhất tim to do tập luyện với tim to do bệnh?", "Vì sao tế bào cơ tim đổi mới chậm đến thế, và có cách nào an toàn để thay đổi điều đó không?"],
       },
     },
   },
