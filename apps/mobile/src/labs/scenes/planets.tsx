@@ -1,7 +1,7 @@
 import { Animated } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { blend, Burst, Layer, scatter, W } from "../kit.tsx";
-import { interpolate, sway, useGlide, useLoop, useSpring } from "../motion.ts";
+import { interpolate, sway, useGlide, useLoop, useSpring, useValue } from "../motion.ts";
 import { Cat, CatHead, House } from "./cast.tsx";
 import { appear, Backdrop, Cloud, Face, feel, Glow, hill, hop, lerp, part, Piece, pulse, SCENE_H, Stars, Stream, travel } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
@@ -165,6 +165,7 @@ export function Storm(props: SceneProps) {
   const belt = useLoop(!still, lerp(9000, 2400, wind));
   const spin = useLoop(!still, lerp(8000, 2600, wind));
   const size = useSpring(lerp(0.36, 1.2, level), still, { tension: 30, friction: 6 });
+  const flat = useValue(0.61);
   const rock = useSpring(lerp(104, 0, rough), still);
   const red = blend("#E9B48C", "#D3402B", level);
   return (
@@ -182,7 +183,7 @@ export function Storm(props: SceneProps) {
       </Stream>
       <Layer x={0} y={0} w={W} h={SCENE_H} style={{ transformOrigin: "50% 50%" }} scale={size}>
         <Piece x={50} y={60} w={260} h={180} opacity={mood === "low" ? 0.55 : 1}><Ellipse cx={180} cy={150} rx={122} ry={76} fill="#FFF1D8" opacity={0.9} /><Ellipse cx={180} cy={150} rx={110} ry={67} fill={red} /></Piece>
-        <Layer x={0} y={0} w={W} h={SCENE_H} scaleY={useSpring(0.61, true)}>
+        <Layer x={0} y={0} w={W} h={SCENE_H} scaleY={flat}>
           {/* Winds go anticlockwise around this southern storm. */}
           <Piece x={70} y={40} w={220} h={220} rotate={interpolate(spin, [0, 1], [360, 0])}>
             <G fill="none" strokeLinecap="round" stroke={blend(red, "#5A1410", 0.4)} strokeWidth={7}>
