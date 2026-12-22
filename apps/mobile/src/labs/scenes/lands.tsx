@@ -85,3 +85,4 @@ const Playroom = memo(function Playroom() {
 
 // Where a grow lab happens. Each covers the picture above the chart.
 export const GROW_PLACES = { bark: Bark, barrel: Barrel, body: Vessel, playroom: Playroom } as const;
+export type GrowPlace = keyof typeof GROW_PLACES;

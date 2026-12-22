@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { memo, type ReactNode } from "react";
 import { View } from "react-native";
 import Svg, { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { Layer, type Motion } from "../kit.tsx";
@@ -30,12 +30,14 @@ const ART: Record<KindName, ReactNode> = {
   "germ-cube": <><Rect x={-19} y={-19} width={38} height={38} rx={7} fill="#FF9D4D" stroke="#A9500F" strokeWidth={3} /><Path d="M-12 -12 H-3" stroke="#FFE0BD" strokeWidth={4} strokeLinecap="round" /><Face x={0} y={2} s={12} look="happy" /></>,
 };
 
-const Picture = ({ name }: { name: KindName }) => <Svg width="100%" height="100%" viewBox="-32 -32 64 64">{ART[name]}</Svg>;
+const Picture = memo(function Picture({ name }: { name: KindName }) {
+  return <Svg width="100%" height="100%" viewBox="-32 -32 64 64">{ART[name]}</Svg>;
+});
 
 // One creature in the scene, centred on (x, y) in scene units.
-export function KindArt({ name, x, y, size, ...motion }: { name: KindName; x: number; y: number; size: number } & Motion) {
+export const KindArt = memo(function KindArt({ name, x, y, size, ...motion }: { name: KindName; x: number; y: number; size: number } & Motion) {
   return <Layer x={x - size / 2} y={y - size / 2} w={size} h={size} {...motion}><Picture name={name} /></Layer>;
-}
+});
 
 // The same creature beside its name, in plain points.
 export const KindIcon = ({ name, size }: { name: KindName; size: number }) => <View style={{ width: size, height: size }}><Picture name={name} /></View>;
