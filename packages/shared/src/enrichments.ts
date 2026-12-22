@@ -349,7 +349,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     ],
     myth: {
       en: { myth: "Auroras are reflections of polar ice.", reality: "Solar particles hit oxygen and nitrogen high in the air and make those gases glow." },
-      vi: { myth: "Cực quang là ánh sáng phản chiếu từ băng ở hai cực.", reality: "Các hạt từ Mặt Trời va vào oxy và nitơ trên cao, làm những khí đó phát sáng." },
+      vi: { myth: "Cực quang là ánh sáng phản chiếu từ băng ở hai cực.", reality: "Các hạt từ Mặt Trời va vào oxygen và nitrogen trên cao, làm những khí đó phát sáng." },
     },
     prediction: {
       en: { question: "What starts the northern lights?", choices: ["Ice mirrors", "Particles from the Sun hitting air", "City lights"], correctIndex: 1, explanation: "Solar particles guided by Earth's magnetic field make atmospheric gases glow." },
