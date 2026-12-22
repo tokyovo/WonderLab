@@ -77,22 +77,22 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     vocabulary: [
       vocab("rayleigh", "Rayleigh scattering", "tán xạ Rayleigh", "Air molecules scatter short blue wavelengths more than long red ones.", "Phân tử không khí tán xạ bước sóng xanh ngắn mạnh hơn bước sóng đỏ dài."),
       vocab("scatter", "scattering", "tán xạ", "Light changing direction when it meets tiny particles or molecules.", "Ánh sáng đổi hướng khi gặp hạt hoặc phân tử nhỏ."),
-      vocab("sunset", "sunset path", "đường đi hoàng hôn", "The long route sunlight takes through air when the sun is low.", "Đường dài ánh nắng xuyên không khí khi mặt trời thấp."),
+      vocab("sunset", "sunset path", "đường đi của nắng lúc hoàng hôn", "The long route sunlight takes through air when the sun is low.", "Đoạn đường dài mà ánh nắng phải đi qua không khí khi Mặt Trời xuống thấp."),
       vocab("wavelength", "wavelength", "bước sóng", "Blue light has a shorter wavelength than red light.", "Ánh xanh có bước sóng ngắn hơn ánh đỏ."),
     ],
     myth: {
       en: { myth: "The sky is blue because it mirrors the ocean.", reality: "Air scatters blue sunlight. The ocean looks blue mostly because water absorbs red light and scatters blue, not because the sky paints it." },
-      vi: { myth: "Trời xanh vì soi gương đại dương.", reality: "Không khí tán xạ ánh nắng xanh. Biển xanh chủ yếu vì nước hấp thụ ánh đỏ và tán xạ ánh xanh, không phải vì trời sơn màu lên biển." },
+      vi: { myth: "Trời xanh vì phản chiếu màu của đại dương.", reality: "Không khí tán xạ ánh nắng xanh. Biển xanh chủ yếu vì nước hấp thụ ánh đỏ và tán xạ ánh xanh, chứ không phải vì trời nhuộm màu cho biển." },
     },
     prediction: {
       en: { question: "Guess first: why is the sky blue?", choices: ["Clouds dye the air", "Air scatters blue light", "The sun is blue"], correctIndex: 1, explanation: "Air molecules scatter short blue wavelengths toward your eyes." },
-      vi: { question: "Đoán trước: vì sao trời xanh?", choices: ["Mây nhuộm không khí", "Không khí tán xạ ánh xanh", "Mặt trời màu xanh"], correctIndex: 1, explanation: "Phân tử không khí tán xạ bước sóng xanh ngắn về phía mắt." },
+      vi: { question: "Đoán trước: vì sao trời xanh?", choices: ["Mây nhuộm không khí", "Không khí tán xạ ánh xanh", "Mặt Trời màu xanh"], correctIndex: 1, explanation: "Phân tử không khí tán xạ ánh sáng xanh, loại có bước sóng ngắn, về phía mắt bạn." },
     },
     relatedSlugs: ["why-is-the-ocean-blue", "aurora-lights", "how-airplanes-stay-up"],
     widgetId: "sky-scattering",
     prompts: {
       en: ["What color is the sky right now, and what color is the sun?", "Where do you think the blue light is coming from?", "What might change at sunset?"],
-      vi: ["Bây giờ trời màu gì, còn mặt trời màu gì?", "Con nghĩ ánh xanh đang đến từ đâu?", "Lúc hoàng hôn điều gì có thể đổi?"],
+      vi: ["Bây giờ trời màu gì, còn Mặt Trời màu gì?", "Con nghĩ ánh xanh đang đến từ đâu?", "Đến lúc hoàng hôn, điều gì có thể thay đổi?"],
     },
     en: {
       kidsQ: "If sunlight is white, why does the sky look blue?",
@@ -104,13 +104,13 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       explorerTry: tryAtHome("Compare short and long light paths", ["A flashlight", "A glass of milky water"], ["Shine straight through a short path of milky water.", "Shine along a longer path and notice the transmitted light warming toward orange."]),
     },
     vi: {
-      kidsQ: "Nếu ánh nắng trắng, vì sao trời lại xanh?",
+      kidsQ: "Ánh nắng màu trắng, vậy sao trời lại xanh?",
       explorerQ: "Không khí tán xạ bước sóng nào mạnh nhất?",
       adultQ: "Vì sao hoàng hôn đỏ trong khi buổi trưa trời xanh?",
-      deepQ: "Vì sao phổ trời thật không phải đường 1/λ^4 thuần túy?",
-      open: ["Sol khí hỗn hợp làm màu trời đô thị đổi theo ngày ra sao?", "Bao nhiêu phần màu xanh chạng vạng đến từ ozone, bao nhiêu từ tán xạ?", "Khí quyển ngoại hành tinh với khí khác sẽ nhuộm trời thế nào?"],
-      kidsTry: tryAtHome("Bầu trời trong ly nước", ["Một ly nước trong", "Một đèn pin", "Một giọt sữa"], ["Chiếu đèn pin xuyên ly nước và nhìn từ bên cạnh.", "Nhỏ một giọt sữa, khuấy đều, rồi chiếu lại. Chùm sáng nhìn nghiêng hơi xanh, nhìn thẳng thì ấm hơn."]),
-      explorerTry: tryAtHome("So đường đi ngắn và dài", ["Một đèn pin", "Một ly nước pha sữa"], ["Chiếu thẳng qua đoạn nước sữa ngắn.", "Chiếu dọc đoạn dài hơn và thấy ánh truyền qua ấm dần về phía cam."]),
+      deepQ: "Vì sao quang phổ của bầu trời thật không theo đúng đường cong 1/λ^4?",
+      open: ["Nhiều loại sol khí trộn lẫn làm màu trời thành phố thay đổi từng ngày ra sao?", "Bao nhiêu phần màu xanh chạng vạng đến từ ozone, bao nhiêu từ tán xạ?", "Ở những ngoại hành tinh có khí quyển khác ta, bầu trời sẽ mang màu gì?"],
+      kidsTry: tryAtHome("Bầu trời trong ly nước", ["Một ly nước trong", "Một đèn pin", "Một giọt sữa"], ["Chiếu đèn pin xuyên qua ly nước và nhìn từ bên cạnh.", "Nhỏ một giọt sữa, khuấy đều, rồi chiếu lại. Nhìn từ bên cạnh, chùm sáng hơi xanh. Nhìn từ đầu bên kia, nó ngả vàng cam hơn."]),
+      explorerTry: tryAtHome("So sánh đường đi ngắn và dài", ["Một đèn pin", "Một ly nước pha sữa"], ["Chiếu thẳng qua đoạn nước sữa ngắn.", "Chiếu qua đoạn dài hơn và để ý ánh sáng lọt qua ngả dần sang màu cam."]),
     },
   }),
   "how-airplanes-stay-up": pack({
@@ -457,8 +457,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
   }),
   "why-we-dream": pack({
     vocabulary: [
-      vocab("rem", "REM sleep", "giấc ngủ REM", "A sleep stage with rapid eye movements, when vivid dreams are common.", "Giai đoạn ngủ mắt chuyển động nhanh, lúc giấc mơ sống động thường tới."),
-      vocab("memory", "memory", "ký ức", "Dreams may help the brain sort and store the day's experiences.", "Giấc mơ có thể giúp não sắp xếp và lưu trải nghiệm trong ngày."),
+      vocab("rem", "REM sleep", "giấc ngủ REM", "A sleep stage with rapid eye movements, when vivid dreams are common.", "Giai đoạn ngủ mà mắt chuyển động nhanh, cũng là lúc hay có những giấc mơ sống động."),
+      vocab("memory", "memory", "ký ức", "Dreams may help the brain sort and store the day's experiences.", "Giấc mơ có thể giúp não sắp xếp và lưu lại những trải nghiệm trong ngày."),
       vocab("neuron", "neuron", "nơ-ron", "A nerve cell that carries signals in the brain.", "Tế bào thần kinh mang tín hiệu trong não."),
     ],
     myth: {
@@ -467,12 +467,12 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     },
     prediction: {
       en: { question: "When are vivid dreams most common?", choices: ["Only at breakfast", "During REM sleep", "Only when you skip sleep"], correctIndex: 1, explanation: "REM sleep is strongly linked with vivid dreaming." },
-      vi: { question: "Giấc mơ sống động thường tới lúc nào?", choices: ["Chỉ lúc ăn sáng", "Trong giấc ngủ REM", "Chỉ khi bỏ ngủ"], correctIndex: 1, explanation: "Ngủ REM gắn chặt với mơ sống động." },
+      vi: { question: "Giấc mơ sống động thường đến lúc nào?", choices: ["Chỉ lúc ăn sáng", "Trong giấc ngủ REM", "Chỉ khi thức trắng đêm"], correctIndex: 1, explanation: "Giấc ngủ REM gắn chặt với những giấc mơ sống động." },
     },
     relatedSlugs: ["vaccines-train-immunity", "octopus-rna-and-color", "tardigrades-in-space"],
     prompts: {
       en: ["What did you dream last, if you remember?", "Why might the brain practice feelings at night?", "How does sleep help you learn?"],
-      vi: ["Nếu nhớ, giấc mơ gần nhất của con là gì?", "Vì sao não có thể luyện cảm xúc ban đêm?", "Giấc ngủ giúp học thế nào?"],
+      vi: ["Con có nhớ giấc mơ gần đây nhất không? Con mơ thấy gì?", "Vì sao ban đêm não lại có thể luyện tập cảm xúc?", "Giấc ngủ giúp ta học thế nào?"],
     },
     en: {
       kidsQ: "What is the brain doing while you sleep?",
@@ -484,13 +484,13 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       explorerTry: tryAtHome("Sleep and memory cards", ["Two different lists of ten words"], ["Learn the first list in the morning and see how many words you recall that evening.", "Learn the second list at bedtime, sleep, and test yourself in the morning. Compare. One try is not proof, so repeat it with new lists."]),
     },
     vi: {
-      kidsQ: "Não đang làm gì khi con ngủ?",
-      explorerQ: "Ngủ REM, giấc mơ và ký ức liên quan thế nào?",
-      adultQ: "Vì sao vẫn chưa có một thuyết giấc mơ thắng cuộc?",
-      deepQ: "Khoa học thần kinh nói được gì mà không phóng đại mục đích giấc mơ?",
-      open: ["Giấc mơ chủ yếu mô phỏng đe dọa, dọn ký ức, hay không phải cả hai?", "Người mơ tỉnh chuyển mạng não thế nào?", "Vì sao có người nhớ mơ thường xuyên, người khác thì hiếm?"],
-      kidsTry: tryAtHome("Sổ mơ cạnh giường", ["Giấy", "Bút chì"], ["Để giấy cạnh giường.", "Nếu nhớ giấc mơ, vẽ một hình trước khi chi tiết tan."]),
-      explorerTry: tryAtHome("Giấc ngủ và trò nhớ từ", ["Hai danh sách khác nhau, mỗi danh sách mười từ"], ["Buổi sáng học danh sách thứ nhất, đến tối xem con nhớ được mấy từ.", "Trước khi ngủ học danh sách thứ hai, sáng dậy tự kiểm tra rồi so sánh. Thử một lần chưa đủ để kết luận, nên con hãy làm lại với từ mới."]),
+      kidsQ: "Não làm gì khi bạn đang ngủ?",
+      explorerQ: "Giấc ngủ REM, giấc mơ và ký ức liên quan với nhau thế nào?",
+      adultQ: "Vì sao đến nay vẫn chưa giả thuyết nào về giấc mơ thắng thế?",
+      deepQ: "Khoa học thần kinh nói được gì về mục đích của giấc mơ mà không phóng đại?",
+      open: ["Giấc mơ chủ yếu để tập đối phó nguy hiểm, để dọn dẹp ký ức, hay không phải cả hai?", "Não của người mơ tỉnh chuyển từ mạng này sang mạng khác thế nào?", "Vì sao có người hay nhớ giấc mơ, có người lại hiếm khi nhớ?"],
+      kidsTry: tryAtHome("Sổ mơ cạnh giường", ["Giấy", "Bút chì"], ["Để giấy cạnh giường.", "Nếu nhớ được giấc mơ, hãy vẽ ngay một hình trước khi quên mất chi tiết."]),
+      explorerTry: tryAtHome("Giấc ngủ và trò nhớ từ", ["Hai danh sách khác nhau, mỗi danh sách mười từ"], ["Buổi sáng học danh sách thứ nhất, đến tối xem bạn nhớ được mấy từ.", "Trước khi ngủ học danh sách thứ hai, sáng dậy tự kiểm tra rồi so sánh. Thử một lần chưa đủ để kết luận, nên bạn hãy làm lại với từ mới."]),
     },
   }),
   "vaccines-train-immunity": pack({
