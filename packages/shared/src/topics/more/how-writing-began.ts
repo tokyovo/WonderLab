@@ -90,7 +90,7 @@ export const howWritingBegan = defineTopic({
         didYouKnow: "The word “trứng” (egg) had two spellings in the 1651 dictionary by Alexandre de Rhodes. One began with “tr” and the other with “tl”.",
         quiz: { question: "Why did scribes start to use signs for sounds?", choices: ["They ran out of clay", "They wanted prettier tablets", "They needed to write people's names"], correctIndex: 2, explanation: "A name is not a thing you can draw. Signs for sounds solved that." },
         previewQuestion: "How would you write a name with pictures only?",
-        tryAtHome: { title: "Make a picture puzzle", materials: ["Paper", "Coloured pencils"], steps: ["Pick a word that sounds like two smaller words, such as “sunflower”.", "Draw one picture for each part.", "Try a harder one: use a picture only for its sound, like a bee for “be”.", "Swap puzzles with a friend and read them aloud."] },
+        tryAtHome: { title: "Make a picture puzzle", materials: ["Paper", "Colored pencils"], steps: ["Pick a word that sounds like two smaller words, such as “sunflower”.", "Draw one picture for each part.", "Try a harder one: use a picture only for its sound, like a bee for “be”.", "Swap puzzles with a friend and read them aloud."] },
       },
       adult: {
         title: "How accounts became literature",
