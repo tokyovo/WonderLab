@@ -56,28 +56,57 @@ tags:
     visible:
       id: "passport-card"
     timeout: 20000
-- scrollUntilVisible:
-    element: "Curiosity Passport"
-    direction: UP
-    timeout: 20000
-# Curiosity Map: six category rows inside the passport. Bring the last row
-# fully on screen, then capture the map with the tab bar (A++ from flow 02,
-# so the screenshot also shows the labels unclipped).
-- scrollUntilVisible:
-    element:
-      id: "map-row-science"
-    direction: DOWN
-    timeout: 30000
-- scrollUntilVisible:
-    element:
-      id: "map-row-human_body"
-    direction: DOWN
-    timeout: 30000
-- scrollUntilVisible:
-    element:
-      id: "map-row-nature"
-    direction: UP
-    timeout: 20000
+# Play screenshot 05: the three passport stats and all six Curiosity Map
+# rows, ending after Human Body with no stamp card under the tab bar. The
+# numbers assume the CI pixel_6 profile (1080x2400 px, 2.625 px/dp) and A++
+# from flow 02; elsewhere the frame differs but the checks still hold.
+#
+# Start from the top of Saved. Two quick downward swipes are no-ops if the
+# screen is already there (it opens at the top), then let any overscroll
+# stretch settle so the next drag starts clean.
+- swipe:
+    start: 50%, 40%
+    end: 50%, 80%
+    duration: 300
+- swipe:
+    start: 50%, 40%
+    end: 50%, 80%
+    duration: 300
+- waitForAnimationToEnd:
+    timeout: 5000
+- assertVisible: "Curiosity Passport"
+- assertVisible:
+    id: "map-row-science"
+# Positions in screen px at the top of Saved, measured from run 50936459206
+# (Maestro element bounds plus the raw captures): stat boxes 983-1355, the
+# intro text above them ends at 937, Human Body dots end at 2822, "Stamps"
+# text starts at 2874, first stamp card at 2972. Content shows between 128
+# (below the status bar) and 2062 (the tab bar).
+# Scrolling 811 px puts the stat boxes at 172-544 with the intro text just
+# out of view, the Human Body dots end at 2011, "Stamps" stays behind the
+# tab bar and the stamp cards are off screen. The clean range is only about
+# 4 px wide at A++, so use a slow drag rather than scrollUntilVisible: 832 px
+# is 811 px of scroll plus Android's 8 dp (21 px) touch slop, and 10 s keeps
+# the release speed (about 83 px/s) under the 50 dp/s (131 px/s) fling
+# threshold, so the list stops where the finger stops.
+- swipe:
+    start: 540, 1980
+    end: 540, 1148
+    duration: 10000
+- waitForAnimationToEnd:
+    timeout: 5000
+- assertVisible:
+    id: "passport-stat-explored"
+- assertVisible:
+    id: "passport-stat-climbed"
+- assertVisible:
+    id: "passport-stat-words"
+- assertVisible:
+    id: "map-row-science"
+- assertVisible:
+    id: "map-row-human_body"
+- assertNotVisible:
+    id: "passport-stamps"
 - assertVisible:
     id: "tab-saved"
 - assertVisible:

@@ -146,7 +146,7 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 | --- | --- | --- |
 | App icon, 512×512 PNG | `docs/play-store/app-icon-512.png`, downscaled from `apps/mobile/assets/icon.png` (1024×1024) | Ready |
 | Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py` |
-| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready. `05` rebuilt with `make-screenshots.py` from the v0.3.0 (40-topic) Android E2E capture on main and shows the 40-topic Curiosity Map; `01`–`04` unchanged from the PR #11 captures and still accurate. To rebuild one slide, pass its name, for example `make-screenshots.py tmp/e2e-main/screenshots 05-saved-curiosity-map.png` |
+| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready. `05` rebuilt with `make-screenshots.py` from the reshoot in Mobile E2E run 51182154279 (PR #17): the 40-topic Curiosity Map with all three stat boxes fully visible and no stamp card behind the tab bar. `01`–`04` unchanged from the PR #11 captures and still accurate. To rebuild one slide, pass its name, for example `make-screenshots.py tmp/e2e-main/screenshots 05-saved-curiosity-map.png` |
 
 ## Data safety answers
 
