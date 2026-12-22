@@ -381,9 +381,9 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
   }),
   "great-pyramid": pack({
     vocabulary: [
-      vocab("limestone", "limestone", "đá vôi", "A building stone cut near Giza for most of the pyramid.", "Đá xây cắt gần Giza cho phần lớn kim tự tháp."),
+      vocab("limestone", "limestone", "đá vôi", "A building stone cut near Giza for most of the pyramid.", "Loại đá được khai thác gần Giza để xây phần lớn kim tự tháp."),
       vocab("ramp", "ramp", "đường dốc", "A sloping path that helped workers raise heavy blocks.", "Lối nghiêng giúp thợ đưa khối đá nặng lên cao."),
-      vocab("sledge", "sledge", "ván trượt kéo", "A wooden sled used to drag stone, perhaps over wet sand.", "Ván gỗ dùng để kéo đá, có thể trên cát ướt."),
+      vocab("sledge", "sledge", "xe trượt", "A wooden sled used to drag stone, perhaps over wet sand.", "Tấm trượt bằng gỗ dùng để kéo đá, có thể trên cát ướt."),
     ],
     myth: {
       en: { myth: "The Great Pyramid was built by magic or visitors from space.", reality: "Archaeology shows quarries, tools, worker villages, ramps, and Nile transport. It was a huge human project." },
@@ -391,7 +391,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     },
     prediction: {
       en: { question: "How were pyramid stones most likely moved?", choices: ["Anti-gravity machines", "Sledges, boats, and ramps", "They grew from seeds"], correctIndex: 1, explanation: "Evidence points to organized labor, sledges, river transport, and ramps." },
-      vi: { question: "Đá kim tự tháp nhiều khả năng được chuyển thế nào?", choices: ["Máy phản trọng lực", "Ván trượt, thuyền và đường dốc", "Đá mọc từ hạt"], correctIndex: 1, explanation: "Bằng chứng chỉ tới lao động có tổ chức, ván kéo, thuyền sông và đường dốc." },
+      vi: { question: "Đá kim tự tháp nhiều khả năng được chuyển thế nào?", choices: ["Máy phản trọng lực", "Xe trượt, thuyền và đường dốc", "Đá mọc từ hạt"], correctIndex: 1, explanation: "Bằng chứng chỉ tới lao động có tổ chức, xe trượt, thuyền trên sông và đường dốc." },
     },
     relatedSlugs: ["roman-concrete", "tet-lunar-calendar", "pho-broth-chemistry"],
     prompts: {
@@ -404,7 +404,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       adultQ: "What logistics made Giza possible?",
       deepQ: "Which ramp ideas fit the survey and quarry evidence?",
       open: ["Which ramp layout best matches remaining archaeology?", "How many workers were seasonal versus permanent?", "How precise were the surveying methods, and how do we know?"],
-      kidsTry: tryAtHome("Slide a book on dry vs wet cloth", ["A book", "A cloth", "A little water"], ["Slide the book on dry cloth.", "Dampen the cloth and try again. Wet sand may have helped sledges too."]),
+      kidsTry: tryAtHome("Drag a box over dry and damp sand", ["A small flat box with a few stones inside", "String", "A tray of dry sand", "A little water"], ["Tie the string to the box and pull it over the dry sand. Watch the sand pile up in front.", "Mix in a little water until the sand is damp and firm, press it flat, and pull again. Too much water makes it hard again."]),
       explorerTry: tryAtHome("Ramp versus lift", ["A toy car or block", "A board"], ["Lift the block straight up.", "Roll or slide it up a board ramp and compare the effort."]),
     },
     vi: {
@@ -413,7 +413,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       adultQ: "Hậu cần nào làm Giza khả thi?",
       deepQ: "Ý tưởng đường dốc nào khớp bằng chứng đo đạc và mỏ đá?",
       open: ["Bố trí đường dốc nào khớp khảo cổ còn lại nhất?", "Bao nhiêu thợ theo mùa, bao nhiêu thợ thường trực?", "Phương pháp đo đạc chính xác đến đâu, và ta biết bằng cách nào?"],
-      kidsTry: tryAtHome("Trượt sách trên vải khô và ướt", ["Một cuốn sách", "Một tấm vải", "Một ít nước"], ["Trượt sách trên vải khô.", "Làm ẩm vải rồi thử lại. Cát ướt cũng có thể đã giúp ván kéo."]),
+      kidsTry: tryAtHome("Kéo hộp trên cát khô và cát ẩm", ["Một hộp nhỏ đáy phẳng, bên trong có vài viên đá", "Sợi dây", "Một khay cát khô", "Một ít nước"], ["Buộc dây vào hộp rồi kéo trên cát khô. Xem cát dồn đống phía trước.", "Trộn một ít nước cho cát ẩm và chắc, ấn phẳng rồi kéo lại. Nhiều nước quá thì kéo lại nặng."]),
       explorerTry: tryAtHome("Đường dốc so với nhấc thẳng", ["Một xe đồ chơi hoặc khối gỗ", "Một tấm ván"], ["Nhấc khối thẳng lên.", "Lăn hoặc trượt nó lên ván dốc và so sức."]),
     },
   }),
@@ -425,7 +425,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     ],
     myth: {
       en: { myth: "Roman concrete lasts because it is harder than any modern mix.", reality: "Some modern concretes are stronger at first. Roman harbor concrete endures because seawater and ash minerals can heal cracks." },
-      vi: { myth: "Bê tông La Mã bền vì cứng hơn mọi hỗn hợp hiện đại.", reality: "Một số bê tông hiện đại lúc đầu khỏe hơn. Bê tông cảng La Mã bền vì nước biển và khoáng tro có thể lành vết nứt." },
+      vi: { myth: "Bê tông La Mã bền vì cứng hơn mọi hỗn hợp hiện đại.", reality: "Một số bê tông hiện đại lúc đầu chắc hơn. Bê tông cảng La Mã bền vì nước biển và khoáng từ tro có thể lấp vết nứt." },
     },
     prediction: {
       en: { question: "What helped some Roman concrete last?", choices: ["Plastic fibers", "Volcanic ash and lime", "Steel bars"], correctIndex: 1, explanation: "Pozzolanic ash and lime made a binder that can keep reacting, even in seawater." },
@@ -442,17 +442,17 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       adultQ: "Why is durability not the same as early strength?",
       deepQ: "Which minerals grow inside Roman marine concrete?",
       open: ["Can modern mixes copy Roman self-healing without losing early strength?", "How do lime clasts start crack filling after centuries?", "Which ancient recipes used local ash outside Italy?"],
-      kidsTry: tryAtHome("Sugar crystal cracks", ["Sugar", "Warm water", "A dish"], ["Dissolve sugar in warm water and let it sit.", "Watch crystals grow. Minerals in concrete can also grow into gaps."]),
-      explorerTry: tryAtHome("Plaster of Paris crack watch", ["A little plaster of Paris", "Water"], ["Mix a small pat of plaster and let it set.", "Dampen a hairline crack and see if the surface firms again. Ask an adult before mixing."]),
+      kidsTry: tryAtHome("Grow crystals in a dish", ["Salt", "Warm tap water", "A wide dish"], ["With a grown-up, stir salt into warm water until no more will dissolve. Pour a thin layer into the dish.", "Leave it for a few days and watch crystals grow as the water dries. Minerals in concrete can also grow into gaps."]),
+      explorerTry: tryAtHome("Can crystals glue sand together?", ["Clean sand", "Salt", "Water", "Two small paper cups"], ["Dampen one cup of sand with plain water and the other with very salty water. Press both down, then tip them out like sandcastles.", "Let them dry for a few days, then press each one gently. Salt crystals should hold the salty one together better. Concrete uses other minerals, but they also lock grains together."]),
     },
     vi: {
       kidsQ: "Vì sao một số cảng La Mã vẫn đứng vững?",
       explorerQ: "Nước giúp bê tông La Mã lành vết nứt thế nào?",
-      adultQ: "Vì sao độ bền không giống độ khỏe lúc mới đổ?",
+      adultQ: "Vì sao bền lâu không giống với chắc sớm lúc mới đổ?",
       deepQ: "Khoáng nào mọc bên trong bê tông biển La Mã?",
-      open: ["Hỗn hợp hiện đại có bắt chước tự lành La Mã mà vẫn khỏe lúc đầu không?", "Hạt vôi khởi động lấp nứt sau hàng thế kỷ thế nào?", "Công thức cổ nào dùng tro địa phương ngoài Italy?"],
-      kidsTry: tryAtHome("Tinh thể đường lấp khe", ["Đường", "Nước ấm", "Một cái đĩa"], ["Hòa đường trong nước ấm rồi để yên.", "Xem tinh thể mọc. Khoáng trong bê tông cũng có thể mọc vào khe."]),
-      explorerTry: tryAtHome("Theo dõi vết nứt thạch cao", ["Một ít thạch cao", "Nước"], ["Trộn một miếng thạch cao nhỏ và để đông.", "Làm ẩm vết nứt chân tóc và xem mặt có chắc lại không. Nhờ người lớn khi trộn."]),
+      open: ["Bê tông hiện đại có thể tự lành như bê tông La Mã mà vẫn chắc sớm không?", "Hạt vôi khởi động lấp nứt sau hàng thế kỷ thế nào?", "Công thức cổ nào dùng tro địa phương ngoài Italy?"],
+      kidsTry: tryAtHome("Nuôi tinh thể trong đĩa", ["Muối", "Nước ấm từ vòi", "Một cái đĩa rộng"], ["Cùng người lớn khuấy muối vào nước ấm đến khi muối không tan thêm nữa. Rót một lớp mỏng ra đĩa.", "Để vài ngày và xem tinh thể mọc khi nước cạn dần. Khoáng trong bê tông cũng có thể mọc vào khe nứt."]),
+      explorerTry: tryAtHome("Tinh thể có dán được cát không?", ["Cát sạch", "Muối", "Nước", "Hai cốc giấy nhỏ"], ["Làm ẩm một cốc cát bằng nước thường, cốc kia bằng nước thật mặn. Nén chặt rồi úp ra như lâu đài cát.", "Để khô vài ngày rồi ấn nhẹ từng khối. Khối cát mặn thường chắc hơn vì tinh thể muối giữ các hạt cát lại. Bê tông dùng khoáng khác, nhưng chúng cũng gắn các hạt với nhau."]),
     },
   }),
   "why-we-dream": pack({
@@ -481,7 +481,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       deepQ: "What can neuroscience say without overclaiming dream purpose?",
       open: ["Do dreams mainly simulate threats, clean memories, or neither?", "How do lucid dreamers switch brain networks?", "Why do some people recall dreams often and others rarely?"],
       kidsTry: tryAtHome("Dream notebook by the bed", ["Paper", "A pencil"], ["Keep paper by the bed.", "If you remember a dream, draw one picture before the details fade."]),
-      explorerTry: tryAtHome("Sleep and memory cards", ["Two short word lists"], ["Learn five words in the evening and recall them at night.", "Sleep, then recall again in the morning and compare."]),
+      explorerTry: tryAtHome("Sleep and memory cards", ["Two different lists of ten words"], ["Learn the first list in the morning and see how many words you recall that evening.", "Learn the second list at bedtime, sleep, and test yourself in the morning. Compare. One try is not proof, so repeat it with new lists."]),
     },
     vi: {
       kidsQ: "Não đang làm gì khi con ngủ?",
@@ -490,7 +490,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       deepQ: "Khoa học thần kinh nói được gì mà không phóng đại mục đích giấc mơ?",
       open: ["Giấc mơ chủ yếu mô phỏng đe dọa, dọn ký ức, hay không phải cả hai?", "Người mơ tỉnh chuyển mạng não thế nào?", "Vì sao có người nhớ mơ thường xuyên, người khác thì hiếm?"],
       kidsTry: tryAtHome("Sổ mơ cạnh giường", ["Giấy", "Bút chì"], ["Để giấy cạnh giường.", "Nếu nhớ giấc mơ, vẽ một hình trước khi chi tiết tan."]),
-      explorerTry: tryAtHome("Ngủ và thẻ nhớ từ", ["Hai danh sách từ ngắn"], ["Học năm từ buổi tối và nhớ lại trong đêm.", "Ngủ rồi nhớ lại buổi sáng và so sánh."]),
+      explorerTry: tryAtHome("Giấc ngủ và trò nhớ từ", ["Hai danh sách khác nhau, mỗi danh sách mười từ"], ["Buổi sáng học danh sách thứ nhất, đến tối xem con nhớ được mấy từ.", "Trước khi ngủ học danh sách thứ hai, sáng dậy tự kiểm tra rồi so sánh. Thử một lần chưa đủ để kết luận, nên con hãy làm lại với từ mới."]),
     },
   }),
   "vaccines-train-immunity": pack({
@@ -501,7 +501,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     ],
     myth: {
       en: { myth: "A vaccine gives you the full disease so you can fight it.", reality: "Vaccines use a harmless piece, a weakened germ, or instructions for a harmless piece. They train memory without causing the full illness." },
-      vi: { myth: "Vắc xin trao cả bệnh để cơ thể tự chống.", reality: "Vắc xin dùng mảnh vô hại, mầm bệnh làm yếu, hoặc chỉ dẫn tạo mảnh vô hại. Chúng luyện trí nhớ mà không gây bệnh đầy đủ." },
+      vi: { myth: "Vắc xin làm con mắc bệnh thật để cơ thể tự chống lại.", reality: "Vắc xin dùng mảnh vô hại, mầm bệnh làm yếu, hoặc chỉ dẫn tạo mảnh vô hại. Chúng luyện trí nhớ mà không gây bệnh đầy đủ." },
     },
     prediction: {
       en: { question: "What does a vaccine show the immune system?", choices: ["A safe preview of a germ", "A bag of sugar", "Only vitamins"], correctIndex: 0, explanation: "The preview lets the body build memory before a real infection." },
@@ -518,17 +518,17 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       adultQ: "Why can vaccines prevent severe illness without causing the disease?",
       deepQ: "How do different vaccine platforms present antigens?",
       open: ["How long does memory last for each vaccine type?", "How can vaccines be updated faster for changing viruses?", "What delivery methods could avoid needles for more people?"],
-      kidsTry: tryAtHome("Practice drill with a recipe card", ["A recipe card", "Ingredients you already have"], ["Read a simple recipe once.", "Make it a second time and notice you remember the steps faster."]),
-      explorerTry: tryAtHome("Lock and key with paper shapes", ["Paper", "Scissors"], ["Cut a key shape and a matching lock hole.", "Try a wrong key. Antibodies work a bit like matching shapes."]),
+      kidsTry: tryAtHome("Practice drill with a recipe card", ["A simple recipe that needs no cooking", "A grown-up helper"], ["Make the recipe once with a grown-up.", "Make it again another day and notice you remember the steps faster."]),
+      explorerTry: tryAtHome("Lock and key with paper shapes", ["Paper", "Child-safe scissors"], ["Cut a key shape and a matching lock hole.", "Try a wrong key. Antibodies work a bit like matching shapes."]),
     },
     vi: {
       kidsQ: "Một buổi diễn tập bảo vệ con sau này thế nào?",
       explorerQ: "Kháng thể và tế bào nhớ làm việc sau vắc xin ra sao?",
       adultQ: "Vì sao vắc xin ngừa bệnh nặng mà không gây bệnh?",
       deepQ: "Các nền tảng vắc xin trình kháng nguyên khác nhau thế nào?",
-      open: ["Trí nhớ kéo dài bao lâu với từng loại vắc xin?", "Làm sao cập nhật vắc xin nhanh hơn khi virus đổi?", "Cách đưa thuốc nào có thể tránh kim tiêm cho nhiều người hơn?"],
-      kidsTry: tryAtHome("Diễn tập với thẻ công thức", ["Một thẻ công thức", "Nguyên liệu sẵn có"], ["Đọc một công thức đơn giản một lần.", "Làm lần hai và thấy mình nhớ bước nhanh hơn."]),
-      explorerTry: tryAtHome("Ổ khóa và chìa bằng giấy", ["Giấy", "Kéo"], ["Cắt hình chìa và lỗ khóa khớp nhau.", "Thử chìa sai. Kháng thể hơi giống hình khớp nhau."]),
+      open: ["Trí nhớ kéo dài bao lâu với từng loại vắc xin?", "Làm sao cập nhật vắc xin nhanh hơn khi virus đổi?", "Cách đưa vắc xin nào có thể tránh kim tiêm cho nhiều người hơn?"],
+      kidsTry: tryAtHome("Diễn tập với thẻ công thức", ["Một công thức đơn giản, không cần nấu", "Một người lớn cùng làm"], ["Cùng người lớn làm món đó một lần.", "Hôm khác làm lại và xem con nhớ các bước nhanh hơn thế nào."]),
+      explorerTry: tryAtHome("Ổ khóa và chìa bằng giấy", ["Giấy", "Kéo an toàn cho trẻ em"], ["Cắt hình chìa và lỗ khóa khớp nhau.", "Thử chìa sai. Kháng thể hơi giống hình khớp nhau."]),
     },
   }),
 };

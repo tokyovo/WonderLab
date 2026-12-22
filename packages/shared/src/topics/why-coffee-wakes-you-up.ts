@@ -191,7 +191,7 @@ export const whyCoffeeWakesYouUp = defineTopic({
         tryAtHome: {
           title: "A key that fits but will not turn",
           materials: [
-            "A door lock or padlock with its key",
+            "A padlock with its key",
             "A similar key that slides in but does not turn (ask an adult to find one)",
           ],
           steps: [
@@ -317,7 +317,7 @@ export const whyCoffeeWakesYouUp = defineTopic({
         tryAtHome: {
           title: "Chiếc chìa tra vừa mà không vặn được",
           materials: [
-            "Một ổ khóa cửa hoặc ổ khóa móc cùng chìa của nó",
+            "Một ổ khóa móc cùng chìa của nó",
             "Một chiếc chìa na ná, tra vào được nhưng không vặn được (nhờ người lớn tìm giúp)",
           ],
           steps: [
