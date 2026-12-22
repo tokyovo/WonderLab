@@ -1,0 +1,35 @@
+import { ENGINES, WONDERS } from "@wonderlab/shared";
+import { useMemo, useState } from "react";
+import { ScrollView, Text } from "react-native";
+import { useApp } from "../app-provider.tsx";
+import { LabView } from "../labs/index.tsx";
+
+// How far an input is from the start, so the script takes a short way there.
+const distance = (a: any, b: any): number =>
+  typeof a === "number" ? Math.abs(a - (b ?? 0)) : a && typeof a === "object" ? Object.keys(a).reduce((sum, key) => sum + distance(a[key], b?.[key]), 0) : 0;
+
+const page = globalThis as any;
+page.slugs = WONDERS.map(({ slug, lab }) => ({ slug, engine: lab.engine }));
+
+export default function Preview() {
+  const slug = new URLSearchParams(page.location.search).get("s");
+  const wonder = WONDERS.find((one) => one.slug === slug);
+  const { locale, theme } = useApp();
+  const [won, setWon] = useState<number[]>([]);
+  useMemo(() => {
+    if (!wonder) return;
+    const { config, missions } = wonder.lab as any;
+    const engine = (ENGINES as any)[wonder.lab.engine];
+    const start = engine.start(config);
+    const inputs = [...engine.inputs(config)].map((input) => ({ input, far: distance(input, start) })).sort((a, b) => a.far - b.far);
+    const wins = missions.map((m: any) => inputs.find(({ input }) => engine.met(m.goal, engine.read(config, input)))?.input);
+    page.lab = { engine: wonder.lab.engine, config, start, wins };
+  }, [wonder]);
+  if (!wonder) return <Text testID="ready">ready</Text>;
+  return (
+    <ScrollView style={{ backgroundColor: theme.palette.paper }} contentContainerStyle={{ padding: 16 }}>
+      <LabView lab={wonder.lab} locale={locale} accent={theme.world(wonder.color).deep} onMission={(i) => setWon((all) => [...all, i])} />
+      <Text testID="won">{won.join(",")}</Text>
+    </ScrollView>
+  );
+}
