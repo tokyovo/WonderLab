@@ -23,7 +23,7 @@ describe("/privacy", () => {
     expect(body).toContain("Chính sách quyền riêng tư");
     expect(body).toContain("mr.nhatvo@gmail.com");
     expect(body).toContain("Tokyovo");
-    expect(body).toContain("20 December 2026");
+    expect(body).toContain("22 December 2026");
     expect(body).toContain('href="/"');
   });
 

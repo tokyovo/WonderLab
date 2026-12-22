@@ -9,3 +9,8 @@ ts	phase	decision	why	evidence	result
 2026-12-20T03:20:00Z	architect	attach enrichments in catalog.ts instead of rewriting original topic bodies	user asked to keep the 12 existing topics intact	packages/shared/src/enrichments.ts	open
 2026-12-20T03:20:00Z	architect	keep GET /api/* paths and add fields rather than new breaking routes	existing clients still read title, dek, body, quiz	apps/api/src/handler.ts	open
 2026-12-20T03:17:00Z	verify	ran pnpm verify against 20-topic D1 seed and Playwright	prove the running app, including A++ and widgets	scripts/verify.mjs	all checks passed
+2026-12-22T03:14:27Z	frame	sell one permanent unlock instead of a subscription or ads	children use the app, it promises no tracking, and there is no steady flow of new topics to justify a subscription	docs/play-store/store-listing-en-vi.md	open, owner can change it
+2026-12-22T03:14:27Z	architect	one purchase controller behind a store interface instead of the library hook in each screen	refund, pending and offline rules can be tested without a phone	apps/mobile/src/plus.ts	purchase rules covered in plus.test.ts
+2026-12-22T03:14:27Z	content	put the 7 topics whose Deep Dive is shorter than the Adult text in the free set	charging for the thinnest topics invites refunds	packages/shared/src/access.ts	14 free, 26 Plus
+2026-12-22T03:14:27Z	verify	rendered the real screens in a browser with a fake store	no Android emulator can run on this machine	11 states checked by eye, screenshots not committed	layout looks right, real purchase NOT VERIFIED
+2026-12-22T03:14:27Z	scope	left the website and API fully open	web readers have nowhere to buy yet	README.md	open

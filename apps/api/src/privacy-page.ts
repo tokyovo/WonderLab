@@ -85,7 +85,7 @@ export const PRIVACY_HTML = `<!doctype html>
 <header>
   <a class="brand" href="/">WonderLab</a>
   <h1>Privacy Policy <span lang="vi">· Chính sách quyền riêng tư</span></h1>
-  <p class="meta">Last updated: 20 December 2026 · <span lang="vi">Cập nhật lần cuối: 20 tháng 12 năm 2026</span></p>
+  <p class="meta">Last updated: 22 December 2026 · <span lang="vi">Cập nhật lần cuối: 22 tháng 12 năm 2026</span></p>
   <nav class="lang" aria-label="Language / Ngôn ngữ">
     <a href="#en" hreflang="en">English</a>
     <a href="#vi" hreflang="vi" lang="vi">Tiếng Việt</a>
@@ -94,7 +94,7 @@ export const PRIVACY_HTML = `<!doctype html>
 <main>
 <section class="policy" id="en" lang="en" aria-labelledby="en-title">
   <h2 id="en-title">English</h2>
-  <p class="meta">Last updated: 20 December 2026</p>
+  <p class="meta">Last updated: 22 December 2026</p>
   <div class="summary">
     <p><strong>In short:</strong> WonderLab has no accounts, no ads, and no analytics or tracking. We do not collect personal information. Your settings, bookmarks, and progress stay on your device.</p>
   </div>
@@ -118,11 +118,15 @@ export const PRIVACY_HTML = `<!doctype html>
     <li>Bookmarked topics and saved science words.</li>
     <li>Curiosity Passport progress: which topics and levels you have explored.</li>
     <li>Copies of topic content kept for offline reading.</li>
+    <li>On Android, whether WonderLab Plus is unlocked on this device.</li>
   </ul>
   <p>This information is never sent to us. Uninstalling the Android app, clearing the app's storage, or clearing your browser's site data removes it.</p>
 
   <h3>Topic content and our server</h3>
   <p>The app downloads topic content over HTTPS from <code>wonderlab.mr-nhatvo.workers.dev</code>, which runs on Cloudflare. Like any website or content network, Cloudflare processes standard technical request data, such as your IP address, browser or device type (user agent), and the page requested, to deliver and protect the service. Our server logs may keep these request details for a limited time so we can keep the service running and fix problems. WonderLab does not use this data to identify you or build a profile of you. Requests for content do not include your settings, bookmarks, or progress.</p>
+
+  <h3>Purchases</h3>
+  <p>The Android app offers one optional purchase, WonderLab Plus. Google Play handles the payment under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. We never see your card or bank details. The app asks Google Play on your device whether Plus has been bought, and it does not send the answer to our server. As the seller, Tokyovo can see order records in Google Play Console, such as the order number, date, country, and amount. We use them only for refunds, support, and accounting.</p>
 
   <h3>Read-aloud</h3>
   <p>The Listen feature uses the text-to-speech engine built into your device or browser: Android's speech engine through expo-speech, or the Web Speech API on the web. WonderLab does not record, store, or upload audio, and it never uses the microphone. The speech engine itself is provided by your device or browser vendor and follows their privacy terms. Some voices may process the text being read online.</p>
@@ -134,7 +138,7 @@ export const PRIVACY_HTML = `<!doctype html>
   <p>When you choose to share a topic, WonderLab hands it to your device's share menu, or downloads an image in the browser. The content goes only where you send it. WonderLab does not see or keep a copy.</p>
 
   <h3>Children</h3>
-  <p>WonderLab includes reading levels written for children. Because the app has no accounts and collects no personal information from anyone, it collects no personal information from children.</p>
+  <p>WonderLab includes reading levels written for children. Because the app has no accounts and collects no personal information from anyone, it collects no personal information from children. Purchases go through Google Play, where a parent can require approval or a password.</p>
 
   <h3>Changes to this policy</h3>
   <p>If WonderLab's data practices change, we will update this page and the "Last updated" date before the change takes effect.</p>
@@ -145,7 +149,7 @@ export const PRIVACY_HTML = `<!doctype html>
 
 <section class="policy" id="vi" lang="vi" aria-labelledby="vi-title">
   <h2 id="vi-title">Tiếng Việt</h2>
-  <p class="meta">Cập nhật lần cuối: 20 tháng 12 năm 2026</p>
+  <p class="meta">Cập nhật lần cuối: 22 tháng 12 năm 2026</p>
   <div class="summary">
     <p><strong>Tóm tắt:</strong> WonderLab không có tài khoản, không quảng cáo và không dùng công cụ phân tích hay theo dõi. Chúng tôi không thu thập thông tin cá nhân. Cài đặt, bài đã lưu và tiến trình của bạn chỉ nằm trên thiết bị của bạn.</p>
   </div>
@@ -169,11 +173,15 @@ export const PRIVACY_HTML = `<!doctype html>
     <li>Các chủ đề đã đánh dấu và từ khoa học đã lưu.</li>
     <li>Tiến trình Hộ chiếu Khám phá: những chủ đề và mức độ bạn đã khám phá.</li>
     <li>Bản sao nội dung để đọc khi không có mạng.</li>
+    <li>Trên Android, trạng thái mở khóa WonderLab Plus trên thiết bị này.</li>
   </ul>
   <p>Những thông tin này không bao giờ được gửi cho chúng tôi. Gỡ cài đặt ứng dụng Android, xóa dữ liệu của ứng dụng, hoặc xóa dữ liệu trang web trong trình duyệt sẽ xóa chúng.</p>
 
   <h3>Nội dung bài đọc và máy chủ của chúng tôi</h3>
   <p>Ứng dụng tải nội dung bài đọc qua HTTPS từ <code>wonderlab.mr-nhatvo.workers.dev</code>, chạy trên Cloudflare. Giống như mọi trang web hay mạng phân phối nội dung, Cloudflare xử lý dữ liệu kỹ thuật thông thường của mỗi yêu cầu, như địa chỉ IP, loại trình duyệt hoặc thiết bị (user agent) và trang được yêu cầu, để cung cấp và bảo vệ dịch vụ. Nhật ký máy chủ của chúng tôi có thể lưu các thông tin này trong một thời gian giới hạn để duy trì dịch vụ và khắc phục sự cố. WonderLab không dùng dữ liệu này để nhận diện hay lập hồ sơ về bạn. Yêu cầu tải nội dung không kèm theo cài đặt, bài đã lưu hay tiến trình của bạn.</p>
+
+  <h3>Mua hàng</h3>
+  <p>Ứng dụng Android có một lựa chọn mua không bắt buộc là WonderLab Plus. Google Play xử lý thanh toán theo <a href="https://policies.google.com/privacy?hl=vi" rel="noopener" hreflang="vi">Chính sách quyền riêng tư của Google</a>. Chúng tôi không bao giờ thấy thông tin thẻ hay tài khoản ngân hàng của bạn. Ứng dụng hỏi Google Play ngay trên thiết bị xem Plus đã được mua chưa và không gửi kết quả về máy chủ của chúng tôi. Với vai trò người bán, Tokyovo có thể xem hồ sơ đơn hàng trong Google Play Console, như mã đơn, ngày mua, quốc gia và số tiền. Chúng tôi chỉ dùng các thông tin này để hoàn tiền, hỗ trợ và làm kế toán.</p>
 
   <h3>Nghe đọc</h3>
   <p>Tính năng Nghe đọc dùng bộ chuyển văn bản thành giọng nói có sẵn trên thiết bị hoặc trình duyệt: bộ đọc của Android thông qua expo-speech, hoặc Web Speech API trên web. WonderLab không ghi âm, không lưu và không tải âm thanh lên, và không bao giờ dùng micrô. Bộ đọc do nhà cung cấp thiết bị hoặc trình duyệt cung cấp và tuân theo điều khoản quyền riêng tư của họ. Một số giọng đọc có thể xử lý văn bản qua mạng.</p>
@@ -185,7 +193,7 @@ export const PRIVACY_HTML = `<!doctype html>
   <p>Khi bạn chọn chia sẻ một chủ đề, WonderLab chuyển nội dung đó cho menu chia sẻ của thiết bị, hoặc tải một hình ảnh xuống trong trình duyệt. Nội dung chỉ đến nơi bạn gửi. WonderLab không xem và không giữ bản sao.</p>
 
   <h3>Trẻ em</h3>
-  <p>WonderLab có các mức đọc viết riêng cho trẻ em. Vì ứng dụng không có tài khoản và không thu thập thông tin cá nhân của bất kỳ ai, ứng dụng không thu thập thông tin cá nhân của trẻ em.</p>
+  <p>WonderLab có các mức đọc viết riêng cho trẻ em. Vì ứng dụng không có tài khoản và không thu thập thông tin cá nhân của bất kỳ ai, ứng dụng không thu thập thông tin cá nhân của trẻ em. Việc mua hàng đi qua Google Play, nơi phụ huynh có thể đặt yêu cầu phê duyệt hoặc mật khẩu.</p>
 
   <h3>Thay đổi chính sách</h3>
   <p>Nếu cách WonderLab xử lý dữ liệu thay đổi, chúng tôi sẽ cập nhật trang này và ngày "Cập nhật lần cuối" trước khi thay đổi có hiệu lực.</p>

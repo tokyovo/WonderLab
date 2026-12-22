@@ -58,6 +58,16 @@ and `/opt/cursor/artifacts/`.
 pnpm verify
 ```
 
+## Free topics and WonderLab Plus
+
+The Android app is free to install. `packages/shared/src/access.ts` lists
+the 14 free topics. Today's Wonder is also open for the day. Every other
+topic needs WonderLab Plus, a one-time Google Play purchase with the
+product ID `wonderlab_plus`.
+
+The gate is in the Android app only. The API and the web app still serve
+every topic to anyone.
+
 ## API
 
 | Method | Path | Notes |

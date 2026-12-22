@@ -1,4 +1,4 @@
-# Tokyovo release checklist: WonderLab v0.3.0 to Closed testing
+# Tokyovo release checklist: WonderLab v0.4.0 to Closed testing
 
 This takes `com.tokyovo.wonderlab` from the repo to a Closed testing
 release in the Tokyovo Play Console. Secret names, the workflow file and
@@ -67,7 +67,7 @@ value from the table.
 ## 3. Build the signed AAB and download it
 
 - [ ] Raise `expo.android.versionCode` in `apps/mobile/app.json` for
-      every upload after the first. v0.3.0 ships with versionCode `1`.
+      every upload after the first. v0.4.0 ships with versionCode `2`.
       Play rejects a version code it has already seen.
 - [ ] Merge the release changes to the branch you build from. These
       commands use `main`.
@@ -82,12 +82,12 @@ gh run watch <run-id> --repo tokyovo/WonderLab --exit-status
 
 gh run download <run-id> --repo tokyovo/WonderLab \
   -n wonderlab-android-release-aab -D dist-android
-ls dist-android   # wonderlab-v0.3.0-release.aab
+ls dist-android   # wonderlab-v0.4.0-release.aab
 ```
 
 - [ ] The run passed. It verifies with `jarsigner` that the bundle is
       signed by the upload key whose SHA-256 matches the keystore.
-- [ ] `dist-android/wonderlab-v0.3.0-release.aab` exists. GitHub keeps the
+- [ ] `dist-android/wonderlab-v0.4.0-release.aab` exists. GitHub keeps the
       artifact for 30 days.
 
 ## 4. Play Console: Closed testing
@@ -131,12 +131,13 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
       Check that it is live first with
       `curl -sI https://wonderlab.mr-nhatvo.workers.dev/privacy`, which
       should return `200` and `content-type: text/html`.
-- [ ] **App access**: All functionality is available without special
-      access.
+- [ ] **App access**: part of the app is restricted. No login exists, but
+      some topics need the `wonderlab_plus` purchase. The wording is in the
+      listing doc.
 - [ ] **Ads**: No ads.
 - [ ] **Content rating**: complete the IARC questionnaire as described
       in the listing doc. Category Reference, News, or Educational, with
-      "No" to every content question.
+      "No" to every content question and "Yes" to digital purchases.
 - [ ] **Target audience and content**: **Nhat decides.** Including
       6–8 or 9–12 puts the app under the Families policy. 13+ only avoids
       it but may trigger "appeals to children" review because of the
@@ -156,13 +157,36 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
       must accept through the link with the Google account on their phone.
 - [ ] **Create new release**: on the first upload, accept **Play App
       Signing** so that Google manages the app signing key. Upload
-      `wonderlab-v0.3.0-release.aab`.
-- [ ] Release name `0.3.0 (1)`. Paste the `<en-US>`, `<en-AU>` and `<vi>`
+      `wonderlab-v0.4.0-release.aab`.
+- [ ] Release name `0.4.0 (2)`. Paste the `<en-US>`, `<en-AU>` and `<vi>`
       release notes from the listing doc.
 - [ ] **Review release**, fix any errors, then **Start rollout to Closed
       testing**. The first review can take several days.
 
-### 4e. The 12 testers for 14 days rule
+### 4e. Set up WonderLab Plus
+
+The app cannot sell anything until this section is done. Without it, the
+Plus screen says the purchase is unavailable.
+
+- [ ] **Set up a payments profile** (merchant account) for Tokyovo, with
+      the bank account and tax details. Google pays out through it.
+- [ ] Upload the v0.4.0 bundle first. Play only offers the product setup
+      once a build with the billing permission exists.
+- [ ] **Monetize with Play > Products > One-time products > Create**.
+      Product ID `wonderlab_plus`, exactly. It cannot be renamed or reused.
+- [ ] Name it `WonderLab Plus` in en-US, en-AU and vi. Set the price for
+      each country, then **Activate** it. The app shows the price that Play
+      returns, so a later price change needs no app update.
+- [ ] **Settings > License testing**: add the tester Google accounts, so
+      test purchases are not charged.
+- [ ] On a phone that installed from the Play test link, check each case:
+      buy with the approving test card, buy with the slow test card (Plus
+      stays locked while the payment is pending), cancel, reinstall and
+      restore, then refund the order in Console and reopen the app.
+- [ ] Deploy the Worker so `/privacy` shows the Purchases section before
+      the release reaches testers.
+
+### 4f. The 12 testers for 14 days rule
 
 Personal developer accounts created after 13 November 2023 must run a
 closed test before they can apply for production. It needs **at least
@@ -181,7 +205,8 @@ a row**.
 ## After the release
 
 - [ ] Install from the Play opt-in link on a real phone. Check that
-      Discover lists 40 topics, then check reading in EN and VI,
+      Discover lists 40 topics with a Plus badge on 26 of them, then
+      check reading in EN and VI,
       read-aloud, the Keep Exploring strip at the end of a topic, saving,
       the passport and offline reading.
 - [ ] Keep `upload.jks`, its passwords and the SHA-256 fingerprint

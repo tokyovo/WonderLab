@@ -1,7 +1,7 @@
 # WonderLab Google Play store listing (EN and VI)
 
 Copy for the Tokyovo Play Console listing of `com.tokyovo.wonderlab`
-v0.3.0 (versionCode 1). Every limited field sits in a fenced block
+v0.4.0 (versionCode 2). Every limited field sits in a fenced block
 under a `<!-- field: … -->` marker. To check lengths, run this:
 
 ```bash
@@ -20,7 +20,7 @@ from the last edit.
 | Default language | English (United States), en-US |
 | Translations | English (Australia), en-AU; Vietnamese, vi |
 | App or game | App |
-| Free or paid | Free |
+| Free or paid | Free, with one in-app purchase (`wonderlab_plus`) |
 | Category | Education |
 | Tags (pick up to 5 in Console) | Education, Science, Reference, Kids, Learning |
 | Contact email | mr.nhatvo@gmail.com |
@@ -92,6 +92,9 @@ MADE FOR CURIOUS MINDS
 • Larger text and a high-contrast mode for comfortable reading
 • Topics you have opened stay readable offline
 
+FREE, WITH ONE OPTIONAL PURCHASE
+14 topics are free at all four levels and in both languages, and Today's Wonder is free to read every day. WonderLab Plus opens the whole library with a single payment. It is not a subscription.
+
 PRIVATE BY DESIGN
 No accounts. No ads. No analytics or tracking. Your settings, saved topics, and passport stay on your device.
 
@@ -129,6 +132,9 @@ DÀNH CHO NHỮNG TÂM HỒN TÒ MÒ
 • Chữ lớn hơn và chế độ tương phản cao để đọc thoải mái
 • Các chủ đề đã mở vẫn đọc được khi không có mạng
 
+MIỄN PHÍ, KÈM MỘT LỰA CHỌN MUA THÊM
+14 chủ đề miễn phí ở cả bốn mức độ và hai ngôn ngữ, và Kỳ diệu hôm nay luôn đọc miễn phí mỗi ngày. WonderLab Plus mở toàn bộ thư viện chỉ với một lần thanh toán, không phải gói thuê bao.
+
 TÔN TRỌNG QUYỀN RIÊNG TƯ
 Không tài khoản. Không quảng cáo. Không phân tích hay theo dõi. Cài đặt, chủ đề đã lưu và hộ chiếu của bạn chỉ nằm trên thiết bị.
 
@@ -137,8 +143,8 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| full-en | 1950 | 4000 |
-| full-vi | 2040 | 4000 |
+| full-en | 2179 | 4000 |
+| full-vi | 2264 | 4000 |
 
 ## Graphics
 
@@ -173,6 +179,10 @@ Why "No" is accurate:
   expo-speech. The app does not record or upload audio. The manifest
   declares `"permissions": []`.
 - The app has no ads, analytics, crash-reporting or attribution SDKs.
+- WonderLab Plus uses Google Play Billing through `expo-iap`. The app
+  reads the purchase on the device and sends it nowhere. It does not use
+  the library's optional hosted receipt check, which would share data
+  with a third party.
 
 One caveat for Nhat to know: Cloudflare sees the IP address and user
 agent of each request, and `apps/api/wrangler.jsonc` enables Workers
@@ -190,8 +200,10 @@ disable `observability` in `wrangler.jsonc` before you submit.
 
 ## App access
 
-"All functionality is available without special access." There is no
-login.
+There is no login. Some topics need the WonderLab Plus purchase, so
+choose the option that says part of the app is restricted. Tell the
+reviewer that 14 topics are free and that `wonderlab_plus` unlocks the
+rest through Google Play.
 
 ## Content rating (IARC questionnaire)
 
@@ -200,8 +212,10 @@ login.
   alcohol, tobacco, gambling and simulated gambling. The history and
   natural-disaster topics are factual and written for children at the
   Kids level.
-- User interaction: **No** to user-to-user communication, sharing
-  location, and digital purchases. The share button only opens the
+- Digital purchases: **Yes**. The app sells one non-consumable unlock
+  with no random items.
+- User interaction: **No** to user-to-user communication and sharing
+  location. The share button only opens the
   Android share sheet, and the app has no chat or user-generated content.
 - Expected outcome: Everyone, PEGI 3, or the local equivalent. IARC
   assigns the final rating, not us.
@@ -231,28 +245,30 @@ path. Choosing 13+ avoids the Families obligations but conflicts with
 the "Kids 6–9" wording in the listing. **Nhat decides.** Update this
 section with the choice.
 
-## Release notes for v0.3.0, Closed testing (max 500)
+## Release notes for v0.4.0, Closed testing (max 500)
 
 <!-- field: notes-en max=500 -->
 ```text
-New in WonderLab 0.3.0:
-• 40 bilingual topics, 10 of them new: Mù Cang Chải rice terraces, Vietnamese water puppetry, Polynesian wayfinding, Saturn's rings, shooting stars, why coffee wakes you up, Lake Nyos, why knuckles crack, why popcorn pops and déjà vu
-• Keep Exploring: three next wonders at the end of every topic, starting with ones you haven't read
-Please report bugs, confusing wording or translation issues to mr.nhatvo@gmail.com.
+New in WonderLab 0.4.0:
+• WonderLab Plus: one payment opens the whole library of 40 topics. No subscription, no ads.
+• 14 topics stay free at every level in both languages, and Today's Wonder is free every day
+• Restore your purchase from the Saved tab
+Please report bugs, purchase problems or translation issues to mr.nhatvo@gmail.com.
 ```
 
 <!-- field: notes-vi max=500 -->
 ```text
-Có gì mới trong WonderLab 0.3.0:
-• 40 chủ đề song ngữ, trong đó có 10 chủ đề mới: ruộng bậc thang Mù Cang Chải, múa rối nước, cách người Polynesia tìm đường trên biển, vành đai sao Thổ, sao băng, vì sao cà phê giúp tỉnh táo, hồ Nyos, vì sao bẻ khớp ngón tay kêu, vì sao bỏng ngô nổ và déjà vu
-• Khám phá tiếp: ba điều kỳ diệu tiếp theo ở cuối mỗi chủ đề, ưu tiên những gì bạn chưa đọc
-Hãy báo lỗi, câu chữ khó hiểu hoặc lỗi dịch tới mr.nhatvo@gmail.com.
+Có gì mới trong WonderLab 0.4.0:
+• WonderLab Plus: một lần thanh toán mở toàn bộ thư viện 40 chủ đề. Không thuê bao, không quảng cáo.
+• 14 chủ đề vẫn miễn phí ở mọi mức độ và cả hai ngôn ngữ, Kỳ diệu hôm nay miễn phí mỗi ngày
+• Khôi phục giao dịch mua trong thẻ Đã lưu
+Hãy báo lỗi, sự cố mua hàng hoặc lỗi dịch tới mr.nhatvo@gmail.com.
 ```
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| notes-en | 441 | 500 |
-| notes-vi | 453 | 500 |
+| notes-en | 336 | 500 |
+| notes-vi | 335 | 500 |
 
 In the Play Console release notes box, wrap each block in language
 tags, then paste:
