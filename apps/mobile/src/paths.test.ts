@@ -13,10 +13,7 @@ describe("learning paths", () => {
   });
 
   it("point at real topics", () => {
-    const missing = listed.filter((slug) => !getTopicBySlug(slug));
-    // The content team is still writing. Once all 100 exist, this must be [].
-    if (missing.length > 0) console.warn(`${missing.length} path topics have no content yet:\n${missing.join("\n")}`);
-    expect(missing.length).toBeLessThanOrEqual(60);
+    expect(listed.filter((slug) => !getTopicBySlug(slug))).toEqual([]);
   });
 
   it("include every wonder and every free topic", () => {

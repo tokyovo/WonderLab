@@ -125,8 +125,8 @@ export function relatedTopics(topic: Topic, catalog: readonly Topic[] = TOPICS):
 }
 
 export function assertCatalogComplete(topics: readonly Topic[] = TOPICS): void {
-  if (topics.length < 40) {
-    throw new Error(`Expected at least 40 topics, found ${topics.length}`);
+  if (topics.length < 100) {
+    throw new Error(`Expected at least 100 topics, found ${topics.length}`);
   }
   const slugs = new Set<string>();
   const categories = new Set<Category>();

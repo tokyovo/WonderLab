@@ -16,6 +16,11 @@ export const FREE_TOPIC_SLUGS: readonly string[] = [
   "why-we-get-deja-vu",
   "why-we-get-goosebumps",
   "vietnamese-water-puppetry",
+  "what-is-gravity",
+  "how-volcanoes-erupt",
+  "why-bees-dance",
+  "how-your-heart-works",
+  "how-fish-sauce-is-made",
 ];
 
 export type TopicAccess = "open" | "locked";

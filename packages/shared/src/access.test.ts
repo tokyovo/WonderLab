@@ -7,9 +7,9 @@ const FREE = "why-do-cats-purr";
 const PLUS = "octopus-rna-and-color";
 
 describe("FREE_TOPIC_SLUGS", () => {
-  it("lists 15 different topics that all exist in the catalog", () => {
+  it("lists 20 different topics that all exist in the catalog", () => {
     const catalog = new Set<string>(TOPICS.map((topic) => topic.slug));
-    expect(new Set(FREE_TOPIC_SLUGS).size).toBe(15);
+    expect(new Set(FREE_TOPIC_SLUGS).size).toBe(20);
     expect(FREE_TOPIC_SLUGS.filter((slug) => !catalog.has(slug))).toEqual([]);
   });
 
