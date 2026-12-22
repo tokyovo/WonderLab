@@ -36,7 +36,8 @@ import { useLoad, type LoadState } from "./use-load.ts";
 
 const store: KeyValueStore = AsyncStorage;
 
-const api = createApiClient({ baseUrl: API_BASE_URL, fetch: globalThis.fetch, store });
+// Browsers reject a fetch that is called as a method of another object.
+const api = createApiClient({ baseUrl: API_BASE_URL, fetch: (input, init) => fetch(input, init), store });
 
 const plusController = createPlusController({ client: playStoreClient, storage: store });
 
