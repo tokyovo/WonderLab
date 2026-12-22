@@ -1,0 +1,49 @@
+import type { Engine, Locale, Mission, Triple } from "@wonderlab/shared";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+
+export type OnMission = (index: 0 | 1 | 2) => void;
+export type LabProps<L> = {
+  readonly lab: L;
+  readonly locale: Locale;
+  readonly accent: string;
+  readonly onMission: OnMission;
+};
+
+const SETTLE_MS = 800;
+
+// Holds the reader's input and reports each mission once. By default a mission
+// counts after the input has been still for a moment. With settle: false the
+// lab calls finish(input) itself, at the end of a flight or a check.
+export function useLab<C, I, R, G>(
+  engine: Engine<C, I, R, G>,
+  lab: { readonly config: C; readonly missions: Triple<Mission<G>> },
+  onMission: OnMission,
+  { settle = true }: { settle?: boolean } = {},
+) {
+  const { config, missions } = lab;
+  const [input, setInput] = useState(() => engine.start(config));
+  const reading = useMemo(() => engine.read(config, input), [engine, config, input]);
+  const fired = useRef(new Set<number>());
+  const report = useRef(onMission);
+  useEffect(() => {
+    report.current = onMission;
+  });
+  const finish = useCallback(
+    (final: I) => {
+      const result = engine.read(config, final);
+      ([0, 1, 2] as const).forEach((i) => {
+        if (fired.current.has(i) || !engine.met(missions[i].goal, result)) return;
+        fired.current.add(i);
+        report.current(i);
+      });
+    },
+    [engine, config, missions],
+  );
+  useEffect(() => {
+    if (!settle) return;
+    const id = setTimeout(() => finish(input), SETTLE_MS);
+    return () => clearTimeout(id);
+  }, [settle, finish, input]);
+  const reset = useCallback(() => setInput(engine.start(config)), [engine, config]);
+  return { input, setInput, reading, finish, reset };
+}

@@ -1,0 +1,464 @@
+import type { Locale } from "@wonderlab/shared";
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  Animated,
+  Pressable,
+  Text,
+  View,
+  type GestureResponderEvent,
+  type StyleProp,
+  type TextStyle,
+  type ViewStyle,
+} from "react-native";
+import Svg from "react-native-svg";
+import { useApp } from "../app-provider.tsx";
+import { MIN_TOUCH } from "../theme.ts";
+import { buzz, interpolate, mapTo, NATIVE, useHold, useValue, type Num } from "./motion.ts";
+
+// Scenes are drawn in units of 360 by `height`, then scaled to the screen.
+export const W = 360;
+export const INK = "#1D2338";
+const ScaleContext = createContext(1);
+export const useScale = () => useContext(ScaleContext);
+
+export const say = (locale: Locale, en: string, vi: string) => (locale === "vi" ? vi : en);
+export const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
+export const snap = (value: number, min: number, max: number, step: number) =>
+  Number((min + clamp(Math.round((value - min) / step), 0, Math.floor((max - min) / step + 1e-9)) * step).toFixed(6));
+export const formatNumber = (value: number, locale: Locale, digits = 0) => {
+  const [whole = "", part] = Math.abs(value).toFixed(digits).split(".");
+  const grouped = whole.replace(/\B(?=(\d{3})+$)/g, locale === "vi" ? "." : ",");
+  const sign = value < 0 && Number(value.toFixed(digits)) !== 0 ? "−" : "";
+  return sign + grouped + (part ? (locale === "vi" ? "," : ".") + part : "");
+};
+export const withUnit = (value: string, unit: string) => (unit === "" ? value : /^[%°]$/.test(unit) ? value + unit : `${value} ${unit}`);
+
+// Scattered points that look random and are the same every time.
+export function scatter(count: number, width: number, height: number, seed = 7): readonly { readonly x: number; readonly y: number; readonly r: number }[] {
+  let state = seed;
+  const next = () => (state = (state * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 5; i++) next();
+  return Array.from({ length: count }, () => ({ x: next() * width, y: next() * height, r: next() }));
+}
+
+// Dark or white text, whichever reads better on `fill`.
+export function inkOn(fill: string): string {
+  const n = parseInt(fill.slice(1, 7), 16);
+  const lum = [16, 8, 0].map((shift) => {
+    const c = ((n >> shift) & 255) / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * (lum[0] ?? 0) + 0.7152 * (lum[1] ?? 0) + 0.0722 * (lum[2] ?? 0) > 0.2 ? INK : "#FFFFFF";
+}
+export function blend(a: string, b: string, amount: number): string {
+  const [x, y] = [a, b].map((hex) => parseInt(hex.slice(1, 7), 16)) as [number, number];
+  const mix = [16, 8, 0].map((s) => Math.round(((x >> s) & 255) * (1 - amount) + ((y >> s) & 255) * amount));
+  return `#${mix.map((c) => c.toString(16).padStart(2, "0")).join("")}`;
+}
+
+// Card with the scene on top and the controls below.
+export function LabFrame({ scene, status, onReset, locale, children }: { scene: ReactNode; status: string; onReset: () => void; locale: Locale; children?: ReactNode }) {
+  const { theme } = useApp();
+  const { palette, highContrast } = theme;
+  return (
+    <View style={{ width: "100%", maxWidth: 560, alignSelf: "center", backgroundColor: palette.card, borderRadius: 28, borderWidth: highContrast ? 2 : 0, borderColor: palette.line, overflow: "hidden" }}>
+      {scene}
+      <View style={{ padding: 14, gap: 12 }}>
+        <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
+          <Text
+            testID="lab-status"
+            accessibilityLiveRegion="polite"
+            style={{ flex: 1, color: palette.ink, fontSize: theme.size(17), lineHeight: theme.size(23), fontWeight: "700", minHeight: theme.size(46), textAlignVertical: "center" }}
+          >
+            {status}
+          </Text>
+          <Pressable
+            testID="lab-reset"
+            accessibilityRole="button"
+            accessibilityLabel={say(locale, "Start again", "Làm lại từ đầu")}
+            onPress={onReset}
+            style={({ pressed }) => ({ width: MIN_TOUCH, height: MIN_TOUCH, borderRadius: 24, alignItems: "center", justifyContent: "center", backgroundColor: palette.paper, borderWidth: highContrast ? 2 : 1, borderColor: palette.line, transform: [{ rotate: pressed ? "-60deg" : "0deg" }] })}
+          >
+            <Text allowFontScaling={false} style={{ color: palette.ink, fontSize: 24, lineHeight: 28, fontWeight: "700" }}>↺</Text>
+          </Pressable>
+        </View>
+        {children}
+      </View>
+    </View>
+  );
+}
+
+// `children` is the picture, read aloud as one label. `overlay` holds things to touch.
+export function Scene({ label, height = 300, background, children, overlay }: { label: string; height?: number; background: string; children: ReactNode; overlay?: ReactNode }) {
+  const [width, setWidth] = useState(0);
+  const k = width / W;
+  return (
+    <View testID="lab-scene" onLayout={(e) => setWidth(e.nativeEvent.layout.width)} style={{ width: "100%", aspectRatio: W / height, backgroundColor: background, overflow: "hidden" }}>
+      {k > 0 ? (
+        <ScaleContext.Provider value={k}>
+          <View accessible accessibilityRole="image" accessibilityLabel={label} pointerEvents="none" style={{ position: "absolute", left: 0, top: 0, right: 0, bottom: 0 }}>
+            {children}
+          </View>
+          {overlay}
+        </ScaleContext.Provider>
+      ) : null}
+    </View>
+  );
+}
+
+export type Motion = { dx?: Num | undefined; dy?: Num | undefined; scale?: Num | number | undefined; scaleX?: Num | undefined; scaleY?: Num | undefined; rotate?: Num | number | undefined; opacity?: Num | number | undefined };
+
+// Scene units in, screen units out.
+const scaled = (value: Num, k: number) => interpolate(value, [0, 1], [0, k]);
+const degrees = (value: Num) => interpolate(value, [0, 360], ["0deg", "360deg"]);
+
+function motionStyle({ dx, dy, scale, scaleX, scaleY, rotate, opacity }: Motion, k: number) {
+  return {
+    ...(opacity === undefined ? {} : { opacity }),
+    transform: [
+      ...(dx ? [{ translateX: scaled(dx, k) }] : []),
+      ...(dy ? [{ translateY: scaled(dy, k) }] : []),
+      ...(rotate === undefined ? [] : [{ rotate: typeof rotate === "number" ? `${rotate}deg` : degrees(rotate) }]),
+      ...(scale === undefined ? [] : [{ scale }]),
+      ...(scaleX ? [{ scaleX }] : []),
+      ...(scaleY ? [{ scaleY }] : []),
+    ],
+  };
+}
+
+type Box = { x: number; y: number; w: number; h: number };
+
+// A piece of the scene that moves as a whole. Its picture is drawn once.
+export function Layer({ x, y, w, h, children, style, ...motion }: Box & Motion & { children?: ReactNode; style?: StyleProp<ViewStyle> }) {
+  const k = useScale();
+  return (
+    <Animated.View pointerEvents="none" style={[{ position: "absolute", left: x * k, top: y * k, width: w * k, height: h * k }, style, motionStyle(motion, k)]}>
+      {children}
+    </Animated.View>
+  );
+}
+
+// A drawn layer. `origin` moves the SVG's own zero, so art can be drawn around (0, 0).
+export function Art({ x = 0, y = 0, w = W, h = 300, origin = [0, 0], children, ...motion }: Partial<Box> & Motion & { origin?: readonly [number, number]; children: ReactNode }) {
+  return (
+    <Layer x={x} y={y} w={w} h={h} {...motion}>
+      <Svg width="100%" height="100%" viewBox={`${origin[0]} ${origin[1]} ${w} ${h}`}>
+        {children}
+      </Svg>
+    </Layer>
+  );
+}
+
+// An emoji centred on (x, y).
+export function Emoji({ x, y, size, children, ...motion }: { x: number; y: number; size: number; children: string } & Motion) {
+  const k = useScale();
+  const box = size * 1.5;
+  return (
+    <Layer x={x - box / 2} y={y - box / 2} w={box} h={box} style={{ alignItems: "center", justifyContent: "center" }} {...motion}>
+      <Text allowFontScaling={false} style={{ fontSize: size * k, lineHeight: size * 1.3 * k, textAlign: "center", color: INK }}>
+        {children}
+      </Text>
+    </Layer>
+  );
+}
+
+// Short words inside the picture. The status line carries the full text.
+export function Tag({ x, y, w = 120, align = "center", tone = "light", size = 13, children, ...motion }: { x: number; y: number; w?: number; align?: "left" | "center" | "right"; tone?: "light" | "dark" | "plain"; size?: number; children: string } & Motion) {
+  const k = useScale();
+  const { theme } = useApp();
+  const text: TextStyle = { fontSize: Math.min(theme.size(size), size * 1.35) * Math.max(1, k), fontWeight: "700", color: tone === "light" ? INK : "#fff", textAlign: align };
+  const items = align === "left" ? "flex-start" : align === "right" ? "flex-end" : "center";
+  return (
+    <Layer x={align === "left" ? x : align === "right" ? x - w : x - w / 2} y={y} w={w} h={0} style={{ height: undefined, alignItems: items }} {...motion}>
+      <View style={tone === "plain" ? null : { backgroundColor: tone === "light" ? "rgba(255,255,255,0.92)" : "rgba(20,24,48,0.82)", borderRadius: 12, paddingHorizontal: 9, paddingVertical: 3, borderWidth: theme.highContrast ? 1.5 : 0, borderColor: tone === "light" ? "#000" : "#fff" }}>
+        <Text maxFontSizeMultiplier={1.2} style={text}>{children}</Text>
+      </View>
+    </Layer>
+  );
+}
+
+export type Point = { readonly x: number; readonly y: number };
+
+// A see-through area that follows one finger, in scene units. `claims` lets a
+// touch that misses the object fall through, so the page can still scroll.
+export function DragPad({ x = 0, y = 0, w = W, h, claims, onStart, onMove, onEnd, testID, spoken, onAdjust }: {
+  x?: number; y?: number; w?: number; h: number;
+  claims?: (p: Point) => boolean;
+  onStart?: (p: Point) => void;
+  onMove: (p: Point) => void;
+  onEnd?: (p: Point) => void;
+  testID?: string;
+  spoken?: { readonly label: string; readonly value: string };
+  onAdjust?: (direction: 1 | -1) => void;
+}) {
+  const k = useScale();
+  const grip = useRef({ local: { x: 0, y: 0 }, page: { x: 0, y: 0 } });
+  const last = useRef<Point>({ x: 0, y: 0 });
+  const at = (e: GestureResponderEvent): Point => {
+    const { pageX, pageY } = e.nativeEvent;
+    const { local, page } = grip.current;
+    return { x: x + (local.x + pageX - page.x) / k, y: y + (local.y + pageY - page.y) / k };
+  };
+  const grab = (e: GestureResponderEvent) => {
+    const { locationX, locationY, pageX, pageY } = e.nativeEvent;
+    grip.current = { local: { x: locationX, y: locationY }, page: { x: pageX, y: pageY } };
+    return at(e);
+  };
+  return (
+    <View
+      testID={testID}
+      {...(spoken
+        ? {
+            accessible: true,
+            accessibilityRole: "adjustable" as const,
+            accessibilityLabel: spoken.label,
+            accessibilityValue: { text: spoken.value },
+            accessibilityActions: [{ name: "increment" }, { name: "decrement" }],
+            onAccessibilityAction: (e: { nativeEvent: { actionName: string } }) => onAdjust?.(e.nativeEvent.actionName === "increment" ? 1 : -1),
+          }
+        : { importantForAccessibility: "no" as const })}
+      onStartShouldSetResponder={(e) => (claims ? claims(grab(e)) : true)}
+      onResponderTerminationRequest={() => false}
+      onResponderGrant={(e) => {
+        last.current = grab(e);
+        (onStart ?? onMove)(last.current);
+        return true;
+      }}
+      onResponderMove={(e) => {
+        last.current = at(e);
+        onMove(last.current);
+      }}
+      onResponderRelease={() => onEnd?.(last.current)}
+      onResponderTerminate={() => onEnd?.(last.current)}
+      style={{ position: "absolute", left: x * k, top: y * k, width: w * k, height: h * k }}
+    />
+  );
+}
+
+// Something to pick up. A tap also counts, so nobody has to drag.
+export function Draggable({ x, y, w, h, testID, label, onDrop, onTap, onLift, children, disabled = false }: Box & {
+  testID: string; label: string; children: ReactNode; disabled?: boolean;
+  onDrop: (p: Point) => boolean;
+  onTap: () => void;
+  onLift?: (lifted: boolean) => void;
+}) {
+  const k = useScale();
+  const [pan] = useState(() => new Animated.ValueXY());
+  const grow = useValue(1);
+  const start = useRef({ x: 0, y: 0, far: false });
+  const settle = (dropped: boolean) => {
+    onLift?.(false);
+    Animated.spring(grow, { toValue: 1, useNativeDriver: NATIVE }).start();
+    if (dropped) pan.setValue({ x: 0, y: 0 });
+    else Animated.spring(pan, { toValue: { x: 0, y: 0 }, friction: 5, useNativeDriver: NATIVE }).start();
+  };
+  return (
+    <Animated.View
+      testID={testID}
+      accessible
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ disabled }}
+      accessibilityActions={[{ name: "activate" }]}
+      onAccessibilityAction={() => !disabled && onTap()}
+      onStartShouldSetResponder={() => !disabled}
+      onResponderTerminationRequest={() => false}
+      onResponderGrant={(e) => {
+        start.current = { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY, far: false };
+        onLift?.(true);
+        Animated.spring(grow, { toValue: 1.2, useNativeDriver: NATIVE }).start();
+        return true;
+      }}
+      onResponderMove={(e) => {
+        const dx = e.nativeEvent.pageX - start.current.x;
+        const dy = e.nativeEvent.pageY - start.current.y;
+        if (Math.hypot(dx, dy) > 8) start.current.far = true;
+        pan.setValue({ x: dx, y: dy });
+      }}
+      onResponderRelease={(e) => {
+        if (!start.current.far) {
+          settle(true);
+          onTap();
+          return;
+        }
+        const dropped = onDrop({
+          x: x + w / 2 + (e.nativeEvent.pageX - start.current.x) / k,
+          y: y + h / 2 + (e.nativeEvent.pageY - start.current.y) / k,
+        });
+        settle(dropped);
+      }}
+      onResponderTerminate={() => settle(false)}
+      style={{ position: "absolute", left: x * k, top: y * k, width: w * k, height: h * k, minWidth: MIN_TOUCH, minHeight: MIN_TOUCH, alignItems: "center", justifyContent: "center", opacity: disabled ? 0.35 : 1, transform: [{ translateX: pan.x }, { translateY: pan.y }, { scale: grow }] }}
+    >
+      {children}
+    </Animated.View>
+  );
+}
+
+export function LabButton({ label, icon, onPress, onHold, testID, fill, selected, disabled = false, spoken }: {
+  label: string; onPress: () => void; testID: string; icon?: string; fill?: string; selected?: boolean; disabled?: boolean; spoken?: string;
+  // Repeats while the finger stays down.
+  onHold?: () => void;
+}) {
+  const { theme } = useApp();
+  const { palette, highContrast } = theme;
+  const hold = useHold(onHold ?? onPress);
+  const colour = fill ?? palette.paper;
+  const { stop } = hold;
+  useEffect(() => {
+    if (disabled) stop();
+  }, [disabled, stop]);
+  return (
+    <Pressable
+      testID={testID}
+      accessibilityRole="button"
+      accessibilityLabel={spoken ?? label}
+      accessibilityState={{ disabled, ...(selected === undefined ? {} : { selected }) }}
+      disabled={disabled}
+      onPress={onPress}
+      {...(onHold ? { onPressIn: hold.start, onPressOut: hold.stop } : {})}
+      style={({ pressed }) => ({
+        flexGrow: 1, minHeight: 52, minWidth: 52, paddingHorizontal: 12, paddingVertical: 8, borderRadius: 18, gap: 8,
+        flexDirection: "row", alignItems: "center", justifyContent: "center",
+        backgroundColor: colour,
+        borderWidth: selected || highContrast ? 3 : 1,
+        borderColor: selected ? palette.ink : palette.line,
+        opacity: disabled ? 0.4 : 1,
+        transform: [{ scale: pressed ? 0.93 : 1 }],
+      })}
+    >
+      {icon ? <Text allowFontScaling={false} style={{ fontSize: 24, lineHeight: 30 }}>{icon}</Text> : null}
+      {label ? <Text style={{ flexShrink: 1, color: inkOn(colour), fontWeight: "800", fontSize: theme.size(16), textAlign: "center" }}>{label}</Text> : null}
+    </Pressable>
+  );
+}
+
+export function Row({ children }: { children: ReactNode }) {
+  return <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>{children}</View>;
+}
+
+// Drag the knob, tap the track, or use the two buttons.
+export function Slider({ id, name, icon, value, text, min, max, step, onChange, accent, locale, disabled = false }: {
+  id: string; name: string; icon?: string; value: number; text: string; min: number; max: number; step: number;
+  onChange: (value: number) => void; accent: string; locale: Locale; disabled?: boolean;
+}) {
+  const { theme } = useApp();
+  const { palette, highContrast } = theme;
+  const [width, setWidth] = useState(0);
+  const knob = useValue(0);
+  const dragging = useRef(false);
+  const grip = useRef({ local: 0, page: 0 });
+  const travel = Math.max(1, width - MIN_TOUCH);
+  const share = (value - min) / (max - min);
+  useEffect(() => {
+    if (!dragging.current) Animated.spring(knob, { toValue: share, friction: 8, tension: 90, useNativeDriver: NATIVE }).start();
+  }, [share, knob]);
+  const move = (page: number) => {
+    const part = clamp((grip.current.local + page - grip.current.page - MIN_TOUCH / 2) / travel, 0, 1);
+    knob.setValue(part);
+    const next = snap(min + part * (max - min), min, max, step);
+    if (next === value) return;
+    buzz(6);
+    onChange(next);
+  };
+  const nudge = (direction: 1 | -1) => onChange(snap(value + direction * step, min, max, step));
+  const release = () => {
+    dragging.current = false;
+    Animated.spring(knob, { toValue: share, friction: 8, useNativeDriver: NATIVE }).start();
+  };
+  const x = mapTo(knob, [0, 1], [0, travel]);
+  return (
+    <View style={{ gap: 2, opacity: disabled ? 0.45 : 1 }}>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: 12 }}>
+        <Text style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "700", flexShrink: 1 }}>{icon ? `${icon} ${name}` : name}</Text>
+        <Text testID={`${id}-value`} style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "800" }}>{text}</Text>
+      </View>
+      <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
+        <Nudge id={`${id}-minus`} sign="−" spoken={`${name}: ${say(locale, "less", "giảm")}`} disabled={disabled || value <= min} onPress={() => nudge(-1)} />
+        <View
+          testID={id}
+          accessible
+          accessibilityRole="adjustable"
+          accessibilityLabel={name}
+          accessibilityValue={{ text }}
+          accessibilityActions={[{ name: "increment" }, { name: "decrement" }]}
+          onAccessibilityAction={(e) => nudge(e.nativeEvent.actionName === "increment" ? 1 : -1)}
+          onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
+          onStartShouldSetResponder={() => !disabled}
+          onResponderTerminationRequest={() => false}
+          onResponderGrant={(e) => {
+            dragging.current = true;
+            grip.current = { local: e.nativeEvent.locationX, page: e.nativeEvent.pageX };
+            move(e.nativeEvent.pageX);
+            return true;
+          }}
+          onResponderMove={(e) => move(e.nativeEvent.pageX)}
+          onResponderRelease={release}
+          onResponderTerminate={release}
+          style={{ flex: 1, height: MIN_TOUCH, justifyContent: "center" }}
+        >
+          <View pointerEvents="none" style={{ height: 14, marginHorizontal: 10, borderRadius: 7, backgroundColor: palette.line, overflow: "hidden", borderWidth: highContrast ? 2 : 0, borderColor: palette.line }}>
+            <Animated.View style={{ position: "absolute", left: -width, width, top: 0, bottom: 0, backgroundColor: highContrast ? "#fff" : accent, transform: [{ translateX: Animated.add(x, 14) }] }} />
+          </View>
+          <Animated.View pointerEvents="none" style={{ position: "absolute", left: 4, top: 4, width: 40, height: 40, borderRadius: 20, backgroundColor: "#fff", borderWidth: 5, borderColor: highContrast ? "#000" : accent, elevation: 3, transform: [{ translateX: x }] }} />
+        </View>
+        <Nudge id={`${id}-plus`} sign="+" spoken={`${name}: ${say(locale, "more", "tăng")}`} disabled={disabled || value >= max} onPress={() => nudge(1)} />
+      </View>
+    </View>
+  );
+}
+
+export function Nudge({ id, sign, spoken, disabled, onPress }: { id: string; sign: string; spoken: string; disabled: boolean; onPress: () => void }) {
+  const { theme } = useApp();
+  const { palette, highContrast } = theme;
+  const hold = useHold(onPress);
+  const { stop } = hold;
+  useEffect(() => {
+    if (disabled) stop();
+  }, [disabled, stop]);
+  return (
+    <Pressable
+      testID={id}
+      accessibilityRole="button"
+      accessibilityLabel={spoken}
+      accessibilityState={{ disabled }}
+      disabled={disabled}
+      onPress={onPress}
+      onPressIn={hold.start}
+      onPressOut={hold.stop}
+      style={({ pressed }) => ({ width: MIN_TOUCH, height: MIN_TOUCH, borderRadius: 16, alignItems: "center", justifyContent: "center", backgroundColor: palette.paper, borderWidth: highContrast ? 2 : 1, borderColor: palette.line, opacity: disabled ? 0.35 : 1, transform: [{ scale: pressed ? 0.9 : 1 }] })}
+    >
+      <Text allowFontScaling={false} style={{ color: palette.ink, fontSize: 26, lineHeight: 30, fontWeight: "800" }}>{sign}</Text>
+    </Pressable>
+  );
+}
+
+// Bursts once each time `on` turns true: droplets, dust or sparks.
+export function Burst({ x, y, on, colors, reach = 60, size = 9, count = 10 }: { x: number; y: number; on: boolean; colors: readonly string[]; reach?: number; size?: number; count?: number }) {
+  const fly = useValue(1);
+  useEffect(() => {
+    if (!on) return;
+    fly.setValue(0);
+    const run = Animated.timing(fly, { toValue: 1, duration: 750, useNativeDriver: NATIVE });
+    run.start();
+    return () => run.stop();
+  }, [on, fly]);
+  return (
+    <>
+      {Array.from({ length: count }, (_, i) => {
+        const angle = Math.PI * (0.08 + (0.84 * i) / (count - 1));
+        const far = reach * (0.6 + ((i * 7) % 5) / 10);
+        const s = size * (0.7 + ((i * 3) % 4) / 6);
+        return (
+          <Layer
+            key={i} x={x - s / 2} y={y - s / 2} w={s} h={s}
+            style={{ borderRadius: 99, backgroundColor: colors[i % colors.length] }}
+            dx={mapTo(fly, [0, 1], [0, Math.cos(angle) * far])}
+            dy={mapTo(fly, [0, 0.45, 1], [0, -Math.sin(angle) * far, 24])}
+            opacity={mapTo(fly, [0, 0.05, 0.7, 1], [0, 1, 1, 0])}
+          />
+        );
+      })}
+    </>
+  );
+}

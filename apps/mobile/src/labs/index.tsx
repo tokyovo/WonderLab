@@ -1,21 +1,20 @@
-import type { Lab, Locale } from "@wonderlab/shared";
-import { Text, View } from "react-native";
-import { useApp } from "../app-provider.tsx";
+import type { Lab } from "@wonderlab/shared";
+import { FloatLab } from "./float.tsx";
+import { LaunchLab } from "./launch.tsx";
+import { OrbitLab } from "./orbit.tsx";
+import type { LabProps } from "./use-lab.ts";
 
-export type LabViewProps = {
-  readonly lab: Lab;
-  readonly locale: Locale;
-  readonly accent: string;
-  readonly onMission: (index: 0 | 1 | 2) => void;
-};
+export type LabViewProps = LabProps<Lab>;
 
-export function LabView({ lab }: LabViewProps) {
-  const { theme } = useApp();
-  return (
-    <View>
-      <Text testID="lab-status" style={{ color: theme.palette.ink, fontSize: theme.size(18) }}>
-        {lab.engine}
-      </Text>
-    </View>
-  );
+export function LabView({ lab, ...rest }: LabViewProps) {
+  switch (lab.engine) {
+    case "float":
+      return <FloatLab lab={lab} {...rest} />;
+    case "launch":
+      return <LaunchLab lab={lab} {...rest} />;
+    case "orbit":
+      return <OrbitLab lab={lab} {...rest} />;
+    default:
+      return null;
+  }
 }
