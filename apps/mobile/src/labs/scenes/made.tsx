@@ -73,9 +73,10 @@ export function Magnet(props: SceneProps) {
   const strong = part(props, 0);
   const loop = useLoop(!still, 3200);
   const tremble = useLoop(!still, 700);
-  const lift = lerp(-4, -118, part(props, 1));
+  const lift = lerp(-4, -86, part(props, 1));
   const height = useSpring(lift, still, { friction: 7 });
-  const size = useSpring(lerp(0.78, 1.12, strong), still);
+  const grown = lerp(0.78, 1.12, strong);
+  const size = useSpring(grown, still);
   const held = { low: 0, good: 6, high: 18 }[mood];
   return (
     <>
@@ -85,7 +86,7 @@ export function Magnet(props: SceneProps) {
         <Cat x={316} y={264} s={1.05} look={feel(mood, "sleepy", "happy", "shock")} />
       </Backdrop>
       <Layer x={0} y={0} w={W} h={SCENE_H} dy={height}>
-        <Piece x={174} y={-60} w={12} h={200}><Path d="M180 -60 V122" stroke="#8C6A52" strokeWidth={5} /></Piece>
+        <Piece x={174} y={-60} w={12} h={210}><Path d={`M180 -60 V${245 - 128 * grown}`} stroke="#8C6A52" strokeWidth={5} /></Piece>
         <Piece x={84} y={96} w={192} h={156} pivot={[180, 240]} scale={size}>
           {Array.from({ length: 1 + Math.round(strong * 3) }, (_, i) => <Path key={i} d={`M${150 - i * 14} ${236 - i * 6} Q180 ${252 + i * 3} ${210 + i * 14} ${236 - i * 6}`} stroke="#8B5CC7" strokeWidth={2.5} strokeDasharray="3 7" strokeLinecap="round" fill="none" opacity={0.75} />)}
           <Path d="M126 232 V166 A54 54 0 0 1 234 166 V232 H202 V168 A22 22 0 0 0 158 168 V232 Z" fill="#E5383B" stroke="#7D1A22" strokeWidth={3} strokeLinejoin="round" />

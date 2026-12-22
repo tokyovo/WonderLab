@@ -1,7 +1,7 @@
 import { memo, type ComponentType } from "react";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { Art, blend, clamp, Layer, scatter, W } from "../kit.tsx";
-import { sway, useGlide, useSpring, type Num } from "../motion.ts";
+import { sway, useGlide, useReducedMotion, useSpring, type Num } from "../motion.ts";
 import { House } from "./cast.tsx";
 import { Cloud, Face, Glow, Piece, pulse, Shade } from "./paint.tsx";
 
@@ -157,12 +157,16 @@ export const PARTICLE_PLACES: Record<"star" | "loaf" | "leaf" | "waterbear", Par
   waterbear: { Back: WaterBear, Front: BearFront, shake: 5, count: (stage) => [2, 6, 14, 22][stage] ?? 22, grain: "#8FE0FF", home: (_, i, stage) => { const s = [0.5, 0.68, 0.88, 1][stage] ?? 1; return seed(i, 70 * s, 48 * s, 155 - 22 * s, 167 - 11 * s); } },
 };
 
-export type MixPlace = { readonly Backdrop: ComponentType; readonly Contents: ComponentType<{ readonly color: string }>; readonly surface: { readonly y: number; readonly half: number } };
+// `icons` are the ingredients dropped in so far.
+export type MixPlace = { readonly Backdrop: ComponentType<{ readonly icons?: readonly string[] }>; readonly Contents: ComponentType<{ readonly color: string }>; readonly surface: { readonly y: number; readonly half: number } };
 const FLOOR = 250;
 const HILLS = "M0 214 Q50 178 104 204 T214 198 T360 206 V250 H0 Z";
+// The contents rock when something drops in. What spans the whole picture is
+// drawn this much wider on both sides, so no edge ever shows.
+const OVER = 30;
 
 const PolarNight = memo(function PolarNight() {
-  return <Art h={FLOOR}><Shade id="mix-polar" stops={["#070B26", "#16245A", "#2E4A86"]} /><Rect width={W} height={FLOOR} fill="url(#mix-polar)" /><G fill="#fff">{STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y * 0.6} r={0.7 + r * 1.2} opacity={0.4 + r * 0.5} />)}</G></Art>;
+  return <Art h={FLOOR}><Shade id="mix-polar" stops={["#070B26", "#16245A", "#2E4A86"]} /><Rect width={W} height={FLOOR} fill="url(#mix-polar)" /><G fill="#fff">{STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y * 0.6} r={0.7 + r * 1.2} opacity={0.4 + r * 0.5} />)}</G><Path d={HILLS} fill="#DCE9F7" /><Path d="M0 232 Q90 212 180 228 T360 222 V250 H0 Z" fill="#B7CBE6" /><Path d="M296 214 l12 -30 l12 30 Z M314 220 l14 -38 l14 38 Z" fill="#1D3B4F" /><House x={54} y={216} s={0.8} /></Art>;
 });
 // The aurora takes the colour of the mix. With no mix it is as dark as the sky.
 const Aurora = memo(function Aurora({ color }: { color: string }) {
@@ -170,11 +174,10 @@ const Aurora = memo(function Aurora({ color }: { color: string }) {
   const dark = [1, 3, 5].every((at) => parseInt(color.slice(at, at + 2), 16) < 90);
   const glow = dark ? color : blend(color, "#ffffff", 0.3);
   return (
-    <Art h={FLOOR}>
-      <Path d="M-4 72 Q44 34 92 66 T186 62 T280 54 T364 60 V158 Q320 126 280 152 T186 166 T92 160 T-4 172 Z" fill={color} opacity={0.55} /><Path d="M-4 104 Q44 70 92 100 T186 96 T280 88 T364 96 V160 Q320 130 280 156 T186 168 T92 162 T-4 174 Z" fill={color} opacity={0.75} />
+    <Art x={-OVER} y={20} w={W + OVER * 2} h={166} origin={[-OVER, 20]}>
+      <Path d="M-30 58 L-4 72 Q44 34 92 66 T186 62 T280 54 T364 60 L392 48 V146 L364 158 Q320 126 280 152 T186 166 T92 160 T-4 172 L-30 160 Z" fill={color} opacity={0.55} /><Path d="M-30 92 L-4 104 Q44 70 92 100 T186 96 T280 88 T364 96 L392 84 V148 L364 160 Q320 130 280 156 T186 168 T92 162 T-4 174 L-30 162 Z" fill={color} opacity={0.75} />
       <Path d="M20 72 V164 M50 58 V158 M80 66 V160 M112 74 V166 M146 74 V168 M178 66 V168 M210 54 V164 M244 52 V160 M278 56 V152 M310 66 V146 M340 66 V150" stroke={glow} strokeWidth={5} strokeLinecap="round" opacity={0.35} />
-      <Path d="M-4 172 Q44 144 92 160 T186 166 T280 152 T364 158" stroke={glow} strokeWidth={5} fill="none" opacity={0.8} />
-      <Path d={HILLS} fill="#DCE9F7" /><Path d="M0 232 Q90 212 180 228 T360 222 V250 H0 Z" fill="#B7CBE6" /><Path d="M296 214 l12 -30 l12 30 Z M314 220 l14 -38 l14 38 Z" fill="#1D3B4F" /><House x={54} y={216} s={0.8} />
+      <Path d="M-30 160 L-4 172 Q44 144 92 160 T186 166 T280 152 T364 158 L392 146" stroke={glow} strokeWidth={5} fill="none" opacity={0.8} />
     </Art>
   );
 });
@@ -206,12 +209,12 @@ const Antarctica = memo(function Antarctica() {
 // A glacier. The hidden pool inside it leaks out at the front.
 const Glacier = memo(function Glacier({ color }: { color: string }) {
   return (
-    <Art h={FLOOR}>
-      <Path d="M0 104 Q60 88 130 98 T262 96 Q296 100 300 130 L312 214 H360 V250 H0 Z" fill="#EAF6FC" /><Path d="M0 104 Q60 88 130 98 T262 96 Q296 100 300 130 L304 158 Q240 128 160 130 T0 134 Z" fill="#fff" />
+    <Art x={-OVER} y={86} w={W + OVER * 2} h={FLOOR - 86} origin={[-OVER, 86]}>
+      <Path d="M-30 108 L0 104 Q60 88 130 98 T262 96 Q296 100 300 130 L312 214 H390 V250 H-30 Z" fill="#EAF6FC" /><Path d="M-30 108 L0 104 Q60 88 130 98 T262 96 Q296 100 300 130 L304 158 Q240 128 160 130 T0 134 L-30 136 Z" fill="#fff" />
       <Path d="M40 142 V228 M286 140 L292 200 M92 226 L84 244 M250 214 L258 240" stroke="#A9D0E4" strokeWidth={5} strokeLinecap="round" />
-      <Path d="M62 178 Q72 140 160 138 Q246 136 262 168 Q272 186 300 180 Q312 196 316 218 Q340 222 360 220 V240 Q300 244 294 214 Q256 224 180 222 Q70 220 62 178 Z" fill={color} stroke={blend(color, "#23465C", 0.35)} strokeWidth={4} strokeLinejoin="round" />
+      <Path d="M62 178 Q72 140 160 138 Q246 136 262 168 Q272 186 300 180 Q312 196 316 218 Q340 222 360 220 H390 V240 H360 Q300 244 294 214 Q256 224 180 222 Q70 220 62 178 Z" fill={color} stroke={blend(color, "#23465C", 0.35)} strokeWidth={4} strokeLinejoin="round" />
       <Path d="M94 172 Q118 152 164 152 M306 194 Q312 214 330 226" stroke="#fff" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.6} />
-      <Path d="M0 238 Q120 226 220 236 T360 238 V250 H0 Z" fill="#C6DCE8" />
+      <Path d="M-30 238 H0 Q120 226 220 236 T360 238 H390 V250 H-30 Z" fill="#C6DCE8" />
     </Art>
   );
 });
@@ -223,10 +226,51 @@ const LeafCell = memo(function LeafCell({ color }: { color: string }) {
   return <Art x={56} y={52} w={248} h={188} origin={[56, 52]}><Rect x={64} y={60} width={232} height={172} rx={34} fill={color} stroke="#E4F4C2" strokeWidth={11} /><Rect x={70} y={66} width={220} height={160} rx={29} fill="none" stroke={blend(color, "#1E4D1E", 0.4)} strokeWidth={3} /><G fill="#3E9A3B" stroke="#23672A" strokeWidth={3}>{[[104, 92], [150, 84], [248, 90], [94, 196], [146, 210], [214, 210], [264, 186]].map(([x, y], i) => <G key={i}><Ellipse cx={x} cy={y} rx={18} ry={10} /><Path d={`M${(x ?? 0) - 9} ${y} h18`} stroke="#A9DB7C" /></G>)}</G></Art>;
 });
 
-export const MIX_PLACES: Record<"sky" | "shell" | "brain" | "ice" | "leafcell", MixPlace> = {
+// The sea under an open sky. Night falls when the moon is dropped in.
+const SeaSky = memo(function SeaSky({ icons }: { icons?: readonly string[] }) {
+  const still = useReducedMotion();
+  const night = useGlide(!icons || icons.includes("🌙") ? 1 : 0, still, 900);
+  return (
+    <>
+      <Art h={FLOOR}><Shade id="mix-sea-day" stops={["#5FB8E8", "#BFE6F2", "#FFF0CC"]} /><Rect width={W} height={FLOOR} fill="url(#mix-sea-day)" /><Circle cx={296} cy={42} r={22} fill="#FFD75E" /><Cloud x={84} y={46} s={0.8} /><Cloud x={206} y={64} s={0.6} /></Art>
+      <Art h={FLOOR} opacity={night}><Shade id="mix-sea-night" stops={["#050A22", "#101C4A", "#24386E"]} /><Rect width={W} height={FLOOR} fill="url(#mix-sea-night)" /><G fill="#fff">{STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y * 0.36} r={0.7 + r * 1.2} opacity={0.4 + r * 0.5} />)}</G><Path d="M302 22 A24 24 0 1 0 316 62 A20 20 0 0 1 302 22 Z" fill="#FFF3CF" /></Art>
+    </>
+  );
+});
+const Sea = memo(function Sea({ color }: { color: string }) {
+  const crest = blend(color, "#ffffff", 0.45);
+  const deep = blend(color, "#050A22", 0.45);
+  return (
+    <Art x={-OVER} y={92} w={W + OVER * 2} h={FLOOR - 92} origin={[-OVER, 92]}>
+      <Path d="M-30 112 q26 -10 52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t56 0 V250 H-30 Z" fill={color} /><Path d="M-30 112 q26 -10 52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t52 0 t56 0" stroke={crest} strokeWidth={4} fill="none" />
+      <Path d="M-30 200 Q60 178 150 200 T330 196 T390 200 V250 H-30 Z" fill={deep} opacity={0.75} />
+      <Path d="M20 148 q16 -8 32 0 M300 142 q18 -8 36 0 M44 184 q14 -7 28 0 M282 180 q16 -8 32 0 M150 226 q18 -8 36 0" stroke={crest} strokeWidth={3.5} fill="none" strokeLinecap="round" opacity={0.7} />
+    </Art>
+  );
+});
+
+const Belly = memo(function Belly() {
+  return <Art h={FLOOR}><Shade id="mix-belly" stops={["#FFD9C7", "#FBB9A6", "#F09A8C"]} /><Rect width={W} height={FLOOR} fill="url(#mix-belly)" /><Path d="M-10 60 Q40 74 44 126 T-10 214 Z M370 40 Q318 66 322 126 T370 220 Z" fill="#E7877E" opacity={0.6} /><Path d="M30 250 q0 -20 24 -20 h40 q18 0 18 20 M250 250 q0 -16 20 -16 h46 q18 0 18 16" stroke="#D9736C" strokeWidth={14} fill="none" strokeLinecap="round" /></Art>;
+});
+// The stomach, cut open. Food comes in at the top and leaves at the lower left.
+const Stomach = memo(function Stomach({ color }: { color: string }) {
+  const juice = blend(color, "#7A3A20", 0.18);
+  return (
+    <Art x={12} y={0} w={264} h={250} origin={[48, 0]}>
+      <Path d="M190 -10 V34 Q192 58 214 52 Q286 34 296 108 Q302 190 236 222 Q176 246 124 214 Q98 200 86 216 L82 256 H54 V214 Q58 178 96 172 Q132 166 144 128 Q158 90 154 40 V-10 Z" fill="#F0768A" stroke="#A8324C" strokeWidth={5} strokeLinejoin="round" />
+      <Path d="M172 60 Q188 74 214 68 Q270 52 280 110 Q284 180 230 206 Q178 228 134 200 Q112 186 96 192 Q144 178 158 134 Q170 98 172 60 Z" fill="#FFD3D0" />
+      <Path d="M160 116 Q220 104 280 114 Q282 180 230 206 Q178 228 134 200 Q118 190 104 190 Q146 174 160 116 Z" fill={color} /><Path d="M160 116 Q220 104 280 114" stroke={juice} strokeWidth={5} fill="none" strokeLinecap="round" />
+      <Path d="M196 84 q12 8 24 0 t24 0 M170 12 V44" stroke="#F0A3A8" strokeWidth={6} fill="none" strokeLinecap="round" />
+    </Art>
+  );
+});
+
+export const MIX_PLACES: Record<"sky" | "shell" | "brain" | "ice" | "leafcell" | "nightsea" | "stomach", MixPlace> = {
   sky: { Backdrop: PolarNight, Contents: Aurora, surface: { y: 92, half: 130 } },
   shell: { Backdrop: City, Contents: Shell, surface: { y: 112, half: 58 } },
   brain: { Backdrop: Daydream, Contents: Mind, surface: { y: 106, half: 84 } },
   ice: { Backdrop: Antarctica, Contents: Glacier, surface: { y: 144, half: 88 } },
   leafcell: { Backdrop: LeafInside, Contents: LeafCell, surface: { y: 108, half: 92 } },
+  nightsea: { Backdrop: SeaSky, Contents: Sea, surface: { y: 114, half: 130 } },
+  stomach: { Backdrop: Belly, Contents: Stomach, surface: { y: 116, half: 56 } },
 };
