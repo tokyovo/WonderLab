@@ -104,7 +104,7 @@ export const auroraLights = defineCoreTopic({
       kids: {
         title: "Điều gì tạo ra cực quang phương Bắc?",
         dek: "Hạt từ Mặt Trời đập vào không khí cao phía trên Trái Đất và làm nó sáng.",
-        body: "Cực quang phương Bắc là những tấm rèm xanh, hồng hoặc tím trên trời đêm. Chúng xuất hiện khi các hạt tí hon từ Mặt Trời lao về phía Trái Đất.\n\nTừ trường Trái Đất lái nhiều hạt ấy về phía hai cực. Cao trên không, chúng va vào oxy và nitơ. Các khí ấy phát sáng, như một biển neon khổng lồ vẽ ngang trời.",
+        body: "Cực quang phương Bắc là những tấm rèm xanh, hồng hoặc tím trên trời đêm. Chúng xuất hiện khi các hạt tí hon từ Mặt Trời lao về phía Trái Đất.\n\nTừ trường Trái Đất lái nhiều hạt ấy về phía hai cực. Cao trên không, chúng va vào oxy và nitơ. Các khí ấy phát sáng, như một tấm biển đèn neon khổng lồ vẽ ngang trời.",
         keyTakeaways: [
           "Cực quang bắt đầu từ hạt đến từ Mặt Trời.",
           "Từ trường Trái Đất dẫn chúng về phía hai cực.",

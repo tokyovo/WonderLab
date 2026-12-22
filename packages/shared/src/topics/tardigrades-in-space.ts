@@ -107,7 +107,7 @@ export const tardigradesInSpace = defineCoreTopic({
       kids: {
         title: "Vì sao gấu nước sống sót được trong vũ trụ?",
         dek: "Gấu nước khô lại thành một hạt nhỏ gọi là tun rồi chờ.",
-        body: "Tardigrade là động vật cực nhỏ, đôi khi gọi là gấu nước. Khi đám rêu khô đi, chúng rút chân và ép gần hết nước ra khỏi cơ thể. Chúng thành một hạt teo gọi là tun.\n\nỞ trạng thái đứng yên ấy, chúng chịu được đóng băng, nóng như luộc, áp suất khổng lồ, và cả chân không vũ trụ trong một thời gian. Khi nước trở lại, nhiều con phồng lên và bước đi.",
+        body: "Tardigrade là động vật cực nhỏ, đôi khi gọi là gấu nước. Khi đám rêu khô đi, chúng rút chân và ép gần hết nước ra khỏi cơ thể. Chúng co lại thành một hạt nhỏ nhăn nheo gọi là tun.\n\nỞ trạng thái đứng yên ấy, chúng chịu được đóng băng, nóng như nước sôi, áp suất khổng lồ, và cả chân không vũ trụ trong một thời gian. Khi nước trở lại, nhiều con phồng lên và bước đi.",
         keyTakeaways: [
           "Gấu nước là động vật tí hon sống trong màng nước.",
           "Chúng sống sót khi khô bằng cách thành tun.",
@@ -127,10 +127,10 @@ export const tardigradesInSpace = defineCoreTopic({
       },
       explorer: {
         title: "Gấu nước, tun, và sống sót cực hạn",
-        dek: "Cryptobiosis cho gấu nước tạm dừng sự sống đến khi điều kiện khá hơn.",
-        body: "Gấu nước sống trong màng nước trên rêu, đất và địa y. Nếu nước biến mất, nhiều loài vào cryptobiosis. Trao đổi chất giảm gần về không. Cơ thể co thành tun, và phân tử bảo vệ thay chỗ nước.\n\nNăm 2007 sứ mệnh FOTON-M3 đưa gấu nước khô ra chân không vũ trụ và bức xạ mặt trời. Một số sống sót với chân không đơn thuần. Tỉ lệ sống giảm khi chúng còn nhận tia tử ngoại không lọc. Tun rất bền, nhưng không phải áo giáp phép thuật.\n\nNhà khoa học nghiên cứu protein của gấu nước bảo vệ DNA và phần khác của tế bào khi khô. Hiểu các mẹo ấy có thể giúp giữ vaccine hoặc tế bào mà không cần tủ đông.",
+        dek: "Trạng thái tiềm sinh cho gấu nước tạm dừng sự sống đến khi điều kiện khá hơn.",
+        body: "Gấu nước sống trong màng nước trên rêu, đất và địa y. Nếu nước biến mất, nhiều loài chuyển sang trạng thái tiềm sinh (cryptobiosis). Trao đổi chất giảm gần về không. Cơ thể co thành tun, và phân tử bảo vệ thay chỗ nước.\n\nNăm 2007 sứ mệnh FOTON-M3 đưa gấu nước khô ra chân không vũ trụ và bức xạ mặt trời. Một số sống sót với chân không đơn thuần. Tỉ lệ sống giảm khi chúng còn nhận tia tử ngoại không lọc. Tun rất bền, nhưng không phải áo giáp phép thuật.\n\nNhà khoa học nghiên cứu protein của gấu nước bảo vệ DNA và phần khác của tế bào khi khô. Hiểu các mẹo ấy có thể giúp giữ vaccine hoặc tế bào mà không cần tủ đông.",
         keyTakeaways: [
-          "Cryptobiosis là sự tắt có thể đảo ngược của đời sống chủ động.",
+          "Tiềm sinh là trạng thái sự sống tạm ngừng rồi có thể hoạt động trở lại.",
           "Thí nghiệm vũ trụ cho thấy sống sót trong chân không, còn UV là sát thủ lớn.",
           "Chất bảo vệ của gấu nước là mô hình cho bảo quản khô.",
         ],

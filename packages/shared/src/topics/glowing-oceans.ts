@@ -126,7 +126,7 @@ export const glowingOceans = defineCoreTopic({
       explorer: {
         title: "Vịnh phát sáng và ánh sáng sống",
         dek: "Hóa học luciferin biến một cú té nước thành tia lóe xanh.",
-        body: "Phát quang sinh học là ánh sáng do phản ứng hóa học sống tạo ra. Ở nhiều tảo hai roi, phân tử luciferin phản ứng với oxy, nhờ enzyme luciferase. Tia lóe kéo dài một phần giây và thường xanh lục, màu đi tốt trong nước biển.\n\nÁnh sáng là cách tự vệ. Tia lóe có thể làm giáp xác chân chèo đang ăn phù du giật mình, hoặc thu hút kẻ săn mồi lớn hơn rồi ăn luôn con giáp xác. Một số loài sáng hơn khi dinh dưỡng và nước lặng cho chúng nở hoa.\n\nĐộng vật biển sâu dùng ánh sáng khác đi. Cá cần câu treo mồi phát sáng. Một số mực phun mây sáng. Mực đom đóm lóe theo mẫu. Đại dương đầy những buổi trình diễn ánh sáng riêng.",
+        body: "Phát quang sinh học là ánh sáng do phản ứng hóa học sống tạo ra. Ở nhiều tảo hai roi, phân tử luciferin phản ứng với oxy, nhờ enzyme luciferase. Tia lóe kéo dài một phần giây và thường có màu xanh lam pha lục, màu truyền đi xa trong nước biển.\n\nÁnh sáng là cách tự vệ. Tia lóe có thể làm giáp xác chân chèo đang ăn phù du giật mình, hoặc gọi kẻ săn mồi lớn hơn đến ăn luôn con giáp xác. Một số loài sáng hơn khi dinh dưỡng và nước lặng cho chúng nở hoa.\n\nĐộng vật biển sâu dùng ánh sáng khác đi. Cá cần câu treo mồi phát sáng. Một số mực phun mây sáng. Mực đom đóm lóe theo mẫu. Đại dương đầy những buổi trình diễn ánh sáng riêng.",
         keyTakeaways: [
           "Luciferin cộng luciferase tạo ánh sáng sinh học.",
           "Tia lóe của phù du có thể chống kẻ ăn.",

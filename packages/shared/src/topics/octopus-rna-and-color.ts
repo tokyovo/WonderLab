@@ -62,13 +62,13 @@ export const octopusRnaAndColor = defineCoreTopic({
       adult: {
         title: "Octopus color change and RNA recoding",
         dek: "A neurally controlled skin organ system, plus transcriptome plasticity.",
-        body: "Cephalopod camouflage is a motor act. Each chromatophore is a pigment sac ringed by radial muscles. Motor neurons expand or retract those muscles, revealing or hiding color. Below them, structural reflectors produce iridescence and broadband reflectance. Patterning circuits in the optic lobes and skin generate disruptive, mottled, or uniform displays matched to the background.\n\nSeparately, octopuses, squid, and cuttlefish recode proteins through extensive A-to-I RNA editing. Unlike the sparse editing typical of mammals, cephalopods edit thousands of sites, especially in the nervous system. Edited channels and synapses can shift kinetics without waiting for DNA mutation.\n\nThe tradeoff is evolutionary: heavy RNA editing can constrain genomic change because a DNA mutation might break a carefully tuned editing site. Octopuses appear to have chosen transcript flexibility over rapid DNA evolution in many neural genes.",
+        body: "Cephalopod camouflage is a motor act. Each chromatophore is a pigment sac ringed by radial muscles. Motor neurons make those muscles contract, which stretches the sac and reveals its color. When the muscles relax, the color hides. Below them, structural reflectors produce iridescence and broadband reflectance. Patterning circuits in the optic lobes and skin generate disruptive, mottled, or uniform displays matched to the background.\n\nSeparately, octopuses, squid, and cuttlefish recode proteins through extensive A-to-I RNA editing. Unlike the sparse editing typical of mammals, cephalopods edit thousands of sites, especially in the nervous system. Edited channels and synapses can shift kinetics without waiting for DNA mutation.\n\nThe tradeoff is evolutionary: heavy RNA editing can constrain genomic change because a DNA mutation might break a carefully tuned editing site. Octopuses appear to have chosen transcript flexibility over rapid DNA evolution in many neural genes.",
         keyTakeaways: [
           "Color change is muscular control of chromatophores plus reflectors.",
           "Cephalopods recode neural proteins through abundant A-to-I editing.",
           "Heavy editing can slow DNA evolution at the same sites.",
         ],
-        didYouKnow: "Octopus vulgaris can solve puzzles and open jars, a sign of distributed intelligence.",
+        didYouKnow: "Octopus vulgaris can solve puzzles and learn to open jars.",
         quiz: {
           question: "Why might heavy RNA editing slow DNA evolution?",
           choices: [
@@ -83,13 +83,13 @@ export const octopusRnaAndColor = defineCoreTopic({
       deep_dive: {
         title: "Chromatophore circuits and ADAR recoding",
         dek: "Skin photonics, connectomes in the arm, and transcriptome plasticity.",
-        body: "A chromatophore organ couples a pigment cytoelastic sac to radial muscle fibers innervated by motor neurons. Expansion is active. Retraction uses the sac's elasticity. Below, iridophore platelets create angle-dependent structural color, while leucophores scatter light diffusely. Pattern generation is hierarchical, from mantle and lobe circuits down to local skin reflexes. Extraocular photoreception in the skin adds a sensory loop that does not require the eyes.\n\nA-to-I editing is catalyzed by ADAR acting on double-stranded RNA. Inosine pairs like guanosine, so codons can change, splice sites can shift, and RNA structure can be tuned. Cephalopod editing is enriched in neural transcripts, including channels whose temperature sensitivity matters in polar water. Comparative work shows editing rates far above those in nautilus or mammals.\n\nThe genomic signature is reduced substitution near edited sites, consistent with selection to preserve editing. The octopus therefore adapts in two tempos: milliseconds in the skin, and transcript-level retuning across a lifetime, while the DNA sequence stays relatively conserved.",
+        body: "A chromatophore organ couples a pigment cytoelastic sac to radial muscle fibers innervated by motor neurons. Expansion is active. Retraction uses the sac's elasticity. Below, iridophore platelets create angle-dependent structural color, while leucophores scatter light diffusely. Pattern generation is hierarchical, from mantle and lobe circuits down to local skin reflexes. Extraocular photoreception in the skin adds a sensory loop that does not require the eyes.\n\nA-to-I editing is catalyzed by ADAR acting on double-stranded RNA. Inosine pairs like guanosine, so codons can change, splice sites can shift, and RNA structure can be tuned. Cephalopod editing is enriched in neural transcripts, including channels whose temperature sensitivity matters in polar water. Comparative work shows editing rates far above those in nautilus or mammals.\n\nThe genomic signature is reduced substitution near edited sites, consistent with selection to preserve editing. The octopus therefore adapts in two tempos: fractions of a second in the skin, and transcript-level retuning across a lifetime, while the DNA sequence stays relatively conserved.",
         keyTakeaways: [
           "Chromatophores are neuromuscular organs stacked above structural reflectors.",
           "ADAR editing recodes neural proteins at rates unusual among animals.",
           "Selection to keep editing sites helps explain slower DNA change in those genes.",
         ],
-        didYouKnow: "Some squid edit nearly all of their potassium-channel transcripts in the cold.",
+        didYouKnow: "One potassium-channel site is edited in almost every RNA copy in an Antarctic octopus, but in few copies in a tropical one.",
         quiz: {
           question: "Inosine in edited RNA is usually read as which base?",
           choices: ["Adenosine", "Guanosine", "Thymidine"],
@@ -144,13 +144,13 @@ export const octopusRnaAndColor = defineCoreTopic({
       adult: {
         title: "Đổi màu bạch tuộc và mã hóa lại RNA",
         dek: "Hệ cơ quan da do thần kinh điều khiển, cộng tính dẻo của transcriptome.",
-        body: "Ngụy trang của chân đầu là một hành động vận động. Mỗi chromatophore là túi sắc tố được cơ tỏa tia bao quanh. Nơ-ron vận động giãn hoặc rút các cơ ấy, để lộ hoặc che màu. Bên dưới, bộ phản xạ cấu trúc tạo ánh kim và phản xạ dải rộng. Mạch tạo mẫu ở thùy thị và da sinh ra kiểu phá vỡ hình, đốm, hoặc đồng nhất khớp nền.\n\nRiêng biệt, bạch tuộc, mực và mực nang mã hóa lại protein nhờ sửa RNA A-sang-I rất nhiều. Khác với sửa thưa ở thú, chân đầu sửa hàng nghìn vị trí, nhất là trong hệ thần kinh. Kênh và synapse đã sửa có thể đổi động học mà không chờ đột biến DNA.\n\nĐánh đổi là tiến hóa: sửa RNA mạnh có thể kìm biến đổi bộ gen vì một đột biến DNA có thể phá vị trí sửa đã được chỉnh kỹ. Bạch tuộc dường như chọn sự linh hoạt của bản phiên mã hơn tiến hóa DNA nhanh ở nhiều gen thần kinh.",
+        body: "Ngụy trang của chân đầu là một hành động vận động. Mỗi chromatophore là túi sắc tố được cơ tỏa tia bao quanh. Nơ-ron vận động làm các cơ ấy co lại, kéo túi căng rộng và màu lộ ra. Khi cơ thả lỏng, màu ẩn đi. Bên dưới, bộ phản xạ cấu trúc tạo ánh kim và phản xạ dải rộng. Mạch tạo mẫu ở thùy thị và da sinh ra kiểu phá vỡ hình, đốm, hoặc đồng nhất khớp nền.\n\nRiêng biệt, bạch tuộc, mực và mực nang mã hóa lại protein nhờ sửa RNA A-sang-I rất nhiều. Khác với sửa thưa ở thú, chân đầu sửa hàng nghìn vị trí, nhất là trong hệ thần kinh. Kênh và synapse đã sửa có thể đổi động học mà không chờ đột biến DNA.\n\nĐánh đổi là tiến hóa: sửa RNA mạnh có thể kìm biến đổi bộ gen vì một đột biến DNA có thể phá vị trí sửa đã được chỉnh kỹ. Bạch tuộc dường như chọn sự linh hoạt của bản phiên mã hơn tiến hóa DNA nhanh ở nhiều gen thần kinh.",
         keyTakeaways: [
           "Đổi màu là điều khiển cơ của chromatophore cộng bộ phản xạ.",
           "Chân đầu mã hóa lại protein thần kinh nhờ sửa A-sang-I dồi dào.",
           "Sửa nhiều có thể làm chậm tiến hóa DNA tại cùng vị trí.",
         ],
-        didYouKnow: "Octopus vulgaris giải được câu đố và mở được lọ, dấu hiệu của trí tuệ phân tán.",
+        didYouKnow: "Octopus vulgaris giải được câu đố và học được cách mở lọ.",
         quiz: {
           question: "Vì sao sửa RNA mạnh có thể làm chậm tiến hóa DNA?",
           choices: [
@@ -165,13 +165,13 @@ export const octopusRnaAndColor = defineCoreTopic({
       deep_dive: {
         title: "Mạch chromatophore và mã hóa lại nhờ ADAR",
         dek: "Quang học da, mạng thần kinh ở tay, và tính dẻo transcriptome.",
-        body: "Một cơ quan chromatophore gắn túi sắc tố đàn hồi với sợi cơ tỏa tia do nơ-ron vận động chi phối. Giãn là chủ động. Co lại nhờ tính đàn hồi của túi. Bên dưới, tiểu cầu iridophore tạo màu cấu trúc phụ thuộc góc, còn leucophore tán xạ ánh sáng khuếch tán. Tạo mẫu phân cấp, từ mạch áo và thùy xuống phản xạ da tại chỗ. Cảm nhận ánh sáng ngoài mắt trên da thêm một vòng cảm giác không cần mắt.\n\nSửa A-sang-I do ADAR xúc tác trên RNA mạch kép. Inosine bắt cặp như guanosine, nên codon có thể đổi, vị trí cắt nối có thể dịch, và cấu trúc RNA có thể được chỉnh. Sửa ở chân đầu giàu trên phiên mã thần kinh, gồm các kênh mà độ nhạy nhiệt quan trọng ở nước cực. So sánh cho thấy tốc độ sửa cao hơn nhiều so với ốc anh vũ hay thú.\n\nDấu bộ gen là giảm thay thế gần vị trí sửa, khớp với chọn lọc để giữ việc sửa. Bạch tuộc vì thế thích nghi ở hai nhịp: mili giây trên da, và chỉnh bản phiên mã suốt đời, trong khi trình tự DNA tương đối bảo thủ.",
+        body: "Một cơ quan chromatophore gắn túi sắc tố đàn hồi với sợi cơ tỏa tia do nơ-ron vận động chi phối. Giãn là chủ động. Co lại nhờ tính đàn hồi của túi. Bên dưới, các phiến phản quang trong iridophore tạo màu cấu trúc phụ thuộc góc nhìn, còn leucophore tán xạ ánh sáng khuếch tán. Tạo mẫu phân cấp, từ mạch áo và thùy xuống phản xạ da tại chỗ. Cảm nhận ánh sáng ngoài mắt trên da thêm một vòng cảm giác không cần mắt.\n\nSửa A-sang-I do ADAR xúc tác trên RNA mạch kép. Inosine bắt cặp như guanosine, nên codon có thể đổi, vị trí cắt nối có thể dịch, và cấu trúc RNA có thể được chỉnh. Sửa ở chân đầu giàu trên phiên mã thần kinh, gồm các kênh mà độ nhạy nhiệt quan trọng ở nước cực. So sánh cho thấy tốc độ sửa cao hơn nhiều so với ốc anh vũ hay thú.\n\nDấu bộ gen là giảm thay thế gần vị trí sửa, khớp với chọn lọc để giữ việc sửa. Bạch tuộc vì thế thích nghi ở hai nhịp: chưa đầy một giây trên da, và chỉnh bản phiên mã suốt đời, trong khi trình tự DNA tương đối bảo thủ.",
         keyTakeaways: [
           "Chromatophore là cơ quan thần kinh-cơ xếp trên bộ phản xạ cấu trúc.",
           "Sửa nhờ ADAR mã hóa lại protein thần kinh với tốc độ hiếm ở động vật.",
           "Chọn lọc giữ vị trí sửa giúp giải thích DNA đổi chậm hơn ở các gen ấy.",
         ],
-        didYouKnow: "Một số loài mực sửa gần như toàn bộ phiên mã kênh kali khi trời lạnh.",
+        didYouKnow: "Ở một loài bạch tuộc Nam Cực, một vị trí trên RNA của kênh kali được sửa ở gần như mọi bản sao, còn ở một loài nhiệt đới thì rất ít bản sao được sửa.",
         quiz: {
           question: "Inosine trên RNA đã sửa thường được đọc như base nào?",
           choices: ["Adenosine", "Guanosine", "Thymidine"],

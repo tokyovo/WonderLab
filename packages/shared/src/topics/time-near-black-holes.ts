@@ -17,7 +17,7 @@ export const timeNearBlackHoles = defineCoreTopic({
     en: {
       kids: {
         title: "Why does time slow near a black hole?",
-        dek: "A black hole squeezes space so hard that clocks tick slower.",
+        dek: "A black hole bends space and time so much that clocks near it tick slower.",
         body: "A black hole is a place where gravity is extremely strong. Gravity does not only pull on things. It also changes how time flows.\n\nIf you could hover near a black hole, your clock would tick more slowly than a clock far away. To a friend waiting far from the black hole, you would seem to move in slow motion. You would not feel slow yourself. Your clock would just disagree with theirs.",
         keyTakeaways: [
           "Black holes have extremely strong gravity.",
@@ -60,13 +60,13 @@ export const timeNearBlackHoles = defineCoreTopic({
       adult: {
         title: "Time slows near black holes",
         dek: "Gravitational time dilation is a measured effect of curved spacetime.",
-        body: "In general relativity, gravity is geometry. Mass and energy curve spacetime, and the rate of clocks depends on that curvature. Near Earth the effect is tiny but real. Atomic clocks at different altitudes tick at different rates, and satellite navigation must correct for it.\n\nNear a black hole the same rule becomes dramatic. For a non-rotating black hole, the Schwarzschild time dilation factor depends on how close you are to the horizon. As the radial coordinate approaches the horizon, a hovering clock appears to freeze from far away. Crossing the horizon is uneventful for a freely falling observer in their own proper time, yet no signal from inside reaches the outside.\n\nRotation and charge change the metric, but the core idea remains. Strong gravity redshifts light and slows clocks relative to infinity.",
+        body: "In general relativity, gravity is geometry. Mass and energy curve spacetime, and how fast a clock runs depends on where it sits in that curved spacetime. Near Earth the effect is tiny but real. Atomic clocks at different altitudes tick at different rates, and satellite navigation must correct for it.\n\nNear a black hole the same rule becomes dramatic. For a non-rotating black hole, the Schwarzschild time dilation factor depends on how close you are to the horizon. As the radial coordinate approaches the horizon, a hovering clock appears to freeze from far away. Crossing the horizon is uneventful for a freely falling observer in their own proper time, yet no signal from inside reaches the outside.\n\nRotation and charge change the metric, but the core idea remains. Strong gravity redshifts light and slows clocks relative to infinity.",
         keyTakeaways: [
           "Clock rates depend on gravitational potential.",
           "Horizon physics makes distant observers see infalling clocks freeze and redshift.",
           "Proper time for a free-falling observer stays finite through the horizon.",
         ],
-        didYouKnow: "Pound and Rebka measured gravitational redshift in a Harvard tower in 1959.",
+        didYouKnow: "In 1960 Pound and Rebka published a measurement of gravitational redshift made in a Harvard tower.",
         quiz: {
           question: "Why must GPS correct satellite clocks?",
           choices: [
@@ -103,7 +103,7 @@ export const timeNearBlackHoles = defineCoreTopic({
     vi: {
       kids: {
         title: "Vì sao thời gian chậm lại gần hố đen?",
-        dek: "Hố đen bóp không gian mạnh đến mức đồng hồ chạy chậm hơn.",
+        dek: "Hố đen bẻ cong không gian và thời gian mạnh đến mức đồng hồ ở gần nó chạy chậm hơn.",
         body: "Hố đen là nơi lực hấp dẫn cực mạnh. Hấp dẫn không chỉ kéo đồ vật. Nó còn đổi cách thời gian trôi.\n\nNếu bạn lơ lửng gần một hố đen, đồng hồ của bạn sẽ chạy chậm hơn đồng hồ ở xa. Với người bạn đứng xa hố đen, bạn trông như đang chuyển động chậm. Bản thân bạn không thấy mình chậm. Chỉ là đồng hồ hai bên không còn khớp nhau.",
         keyTakeaways: [
           "Hố đen có lực hấp dẫn cực mạnh.",
@@ -146,13 +146,13 @@ export const timeNearBlackHoles = defineCoreTopic({
       adult: {
         title: "Thời gian chậm lại gần hố đen",
         dek: "Giãn thời gian do hấp dẫn là hiệu ứng đã đo được của không-thời gian cong.",
-        body: "Trong tương đối rộng, hấp dẫn là hình học. Khối lượng và năng lượng làm cong không-thời gian, và nhịp đồng hồ phụ thuộc độ cong ấy. Gần Trái Đất hiệu ứng rất nhỏ nhưng có thật. Đồng hồ nguyên tử ở độ cao khác nhau chạy khác nhịp, và định vị vệ tinh phải hiệu chỉnh.\n\nGần hố đen cùng quy tắc ấy trở nên dữ dội. Với hố đen không quay, hệ số giãn thời gian Schwarzschild phụ thuộc khoảng cách tới chân trời. Khi tọa độ bán kính tiến tới chân trời, đồng hồ đứng yên trông như đóng băng với người ở xa. Việc cắt chân trời lại êm với người rơi tự do theo thời gian riêng của họ, nhưng không tín hiệu nào từ bên trong ra được bên ngoài.\n\nQuay và điện tích đổi metric, nhưng ý cốt lõi vẫn vậy. Hấp dẫn mạnh dịch đỏ ánh sáng và làm chậm đồng hồ so với vô cực.",
+        body: "Trong tương đối rộng, hấp dẫn là hình học. Khối lượng và năng lượng làm cong không-thời gian, và nhịp đồng hồ phụ thuộc vị trí của nó trong không-thời gian cong ấy. Gần Trái Đất hiệu ứng rất nhỏ nhưng có thật. Đồng hồ nguyên tử ở độ cao khác nhau chạy khác nhịp, và định vị vệ tinh phải hiệu chỉnh.\n\nGần hố đen cùng quy tắc ấy trở nên dữ dội. Với hố đen không quay, hệ số giãn thời gian Schwarzschild phụ thuộc khoảng cách tới chân trời. Khi tọa độ bán kính tiến tới chân trời, đồng hồ đứng yên trông như đóng băng với người ở xa. Việc cắt chân trời lại êm với người rơi tự do theo thời gian riêng của họ, nhưng không tín hiệu nào từ bên trong ra được bên ngoài.\n\nQuay và điện tích đổi metric, nhưng ý cốt lõi vẫn vậy. Hấp dẫn mạnh dịch đỏ ánh sáng và làm chậm đồng hồ so với vô cực.",
         keyTakeaways: [
           "Nhịp đồng hồ phụ thuộc thế hấp dẫn.",
           "Vật lý chân trời khiến người ở xa thấy đồng hồ đang rơi như đóng băng và dịch đỏ.",
           "Thời gian riêng của người rơi tự do vẫn hữu hạn khi qua chân trời.",
         ],
-        didYouKnow: "Pound và Rebka đo dịch đỏ hấp dẫn trong một tòa tháp Harvard năm 1959.",
+        didYouKnow: "Năm 1960, Pound và Rebka công bố phép đo dịch đỏ hấp dẫn thực hiện trong một tòa tháp ở Đại học Harvard.",
         quiz: {
           question: "Vì sao GPS phải chỉnh đồng hồ vệ tinh?",
           choices: [
