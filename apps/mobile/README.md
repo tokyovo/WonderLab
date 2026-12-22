@@ -10,11 +10,12 @@ expo-router. The Android package is `com.tokyovo.wonderlab`. It is not
 pnpm install
 pnpm --filter @wonderlab/mobile start       # Expo dev server
 pnpm --filter @wonderlab/mobile export      # Android JS bundle in dist/
-pnpm --filter @wonderlab/mobile test        # pure logic: player, progress, profiles, API
+pnpm --filter @wonderlab/mobile test        # pure logic: player, progress, profiles, storage
 ```
 
-The app reads `https://wonderlab.mr-nhatvo.workers.dev/api` by default. To
-point it at a local Worker from the Android emulator, set:
+The app looks up topics it does not have, and finds the privacy policy, at
+`https://wonderlab.mr-nhatvo.workers.dev` by default. To point
+it at a local Worker from the Android emulator, set:
 
 ```sh
 EXPO_PUBLIC_API_BASE_URL=http://10.0.2.2:8787/api pnpm --filter @wonderlab/mobile start
@@ -22,10 +23,10 @@ EXPO_PUBLIC_API_BASE_URL=http://10.0.2.2:8787/api pnpm --filter @wonderlab/mobil
 
 ## Offline
 
-Each API response is parsed with the `@wonderlab/shared` parsers and cached in
-AsyncStorage. When the network fails or returns a malformed payload, the app
-shows the cached copy. With no cache, it falls back to the catalog bundled
-from `@wonderlab/shared`. A banner tells the reader which copy they see.
+Lists, search, Today's Wonder, wonders and articles all come from the catalog
+bundled from `@wonderlab/shared`, so the app plays without a network. It asks
+the server for one thing: a topic that a link names and this version does not
+have. `src/api.ts` parses that answer with the `@wonderlab/shared` parsers.
 
 ## WonderLab Plus
 

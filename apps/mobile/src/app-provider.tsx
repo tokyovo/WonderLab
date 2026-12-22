@@ -1,5 +1,5 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { dayNumber, topicAccess, type Locale, type TopicSummary } from "@wonderlab/shared";
+import { TOPICS, dayNumber, pickDailyTopic, topicAccess, type Locale, type TopicAccess } from "@wonderlab/shared";
 import * as SplashScreen from "expo-splash-screen";
 import {
   createContext,
@@ -13,8 +13,6 @@ import {
   type ReactNode,
 } from "react";
 import { AppState as NativeAppState } from "react-native";
-import { createApiClient, type ApiClient } from "./api.ts";
-import { API_BASE_URL } from "./config.ts";
 import {
   FAMILY_KEY,
   activeProfile,
@@ -30,30 +28,20 @@ import { playStoreClient } from "./plus-store.ts";
 import { createPlusController, type PlusController, type PlusState } from "./plus.ts";
 import { playSound, type SoundName } from "./sound.ts";
 import { STATE_KEY, uiLocale, type AppState } from "./state.ts";
-import type { KeyValueStore } from "./storage.ts";
+import { removeOldCache, type KeyValueStore } from "./storage.ts";
 import { createTheme, type Theme } from "./theme.ts";
-import { useLoad, type LoadState } from "./use-load.ts";
 
 const store: KeyValueStore = AsyncStorage;
 
-// Browsers reject a fetch that is called as a method of another object.
-const api = createApiClient({ baseUrl: API_BASE_URL, fetch: (input, init) => fetch(input, init), store });
-
 const plusController = createPlusController({ client: playStoreClient, storage: store });
 
-// Today's Wonder changes at midnight UTC, like dailyTopicIndex.
-const utcDay = () => new Date().toISOString().slice(0, 10);
+// Today's Wonder changes at midnight UTC.
+const todaysSlug = (): string => pickDailyTopic(TOPICS, new Date()).slug;
 
 // Reviews and curiosity days follow the player's own calendar.
 const localDay = () => dayNumber(new Date());
 
 const deviceLocale: Locale = Intl.DateTimeFormat().resolvedOptions().locale.startsWith("vi") ? "vi" : "en";
-
-type DailyWonder = { readonly day: string; readonly topic: TopicSummary };
-const dailyLoader = (day: string) => async (): Promise<DailyWonder> => ({
-  day,
-  topic: (await api.fetchDaily({ locale: "en", level: "kids" })).value.topic,
-});
 
 type AppContextValue = {
   readonly family: Family;
@@ -63,12 +51,9 @@ type AppContextValue = {
   readonly dispatch: Dispatch<FamilyAction>;
   readonly locale: Locale;
   readonly theme: Theme;
-  readonly api: ApiClient;
   readonly plus: PlusState;
   readonly plusController: PlusController;
-  // Today's Wonder is the same topic in every language and level, so its
-  // title here is only a fallback for a topic the app does not have.
-  readonly daily: LoadState<DailyWonder>;
+  readonly dailySlug: string;
   readonly day: number;
   readonly play: (sound: SoundName) => void;
 };
@@ -80,15 +65,16 @@ void SplashScreen.preventAutoHideAsync();
 export function AppProvider({ children }: { children: ReactNode }) {
   const [family, dispatch] = useReducer(familyReducer, deviceLocale, newFamily);
   const [hydrated, setHydrated] = useState(false);
-  const [today, setToday] = useState(utcDay);
+  const [dailySlug, setDailySlug] = useState(todaysSlug);
   const [day, setDay] = useState(localDay);
-  const daily = useLoad(useMemo(() => dailyLoader(today), [today]));
   const plus = useSyncExternalStore(plusController.subscribe, plusController.getState);
 
   // The splash waits for the saved Plus entitlement too, so a payer never sees
   // locks flash. It does not wait for Google Play.
   useEffect(() => {
     let cancelled = false;
+    // Only frees space, so a failure can wait for the next start.
+    removeOldCache(AsyncStorage).catch(() => undefined);
     const read = (key: string) => store.getItem(key).catch(() => null);
     void Promise.all([read(FAMILY_KEY), read(STATE_KEY), plusController.start()]).then(([raw, legacy]) => {
       if (cancelled) return;
@@ -99,7 +85,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     // A cash payment can clear, or a refund land, while the app is in the background.
     const foreground = NativeAppState.addEventListener("change", (status) => {
       if (status !== "active") return;
-      setToday(utcDay());
+      setDailySlug(todaysSlug());
       setDay(localDay());
       void plusController.sync();
     });
@@ -126,16 +112,15 @@ export function AppProvider({ children }: { children: ReactNode }) {
       dispatch,
       locale: uiLocale(state.prefs),
       theme: createTheme(state.prefs),
-      api,
       plus,
       plusController,
-      daily,
+      dailySlug,
       day,
       play: (sound) => {
         if (family.sound) playSound(sound);
       },
     };
-  }, [family, plus, daily, day]);
+  }, [family, plus, dailySlug, day]);
 
   if (!hydrated) return null;
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
@@ -147,21 +132,12 @@ export function useApp(): AppContextValue {
   return value;
 }
 
-export type Access = "loading" | "open" | "locked";
-
-export function useDailySlug(): string | null {
-  const { daily } = useApp();
-  return daily.kind === "ready" ? daily.value.topic.slug : null;
-}
-
 // Whether this topic can be read and played. Once open it stays open while the
 // screen is up, so midnight never takes a wonder away half way through.
-export function useAccess(slug: string): Access {
-  const { plus, daily } = useApp();
-  const open = topicAccess(slug, plus.kind === "owned", useDailySlug()) === "open";
+export function useAccess(slug: string): TopicAccess {
+  const { plus, dailySlug } = useApp();
+  const open = topicAccess(slug, plus.kind === "owned", dailySlug) === "open";
   const [opened, setOpened] = useState(open);
   if (open && !opened) setOpened(true);
-  if (open || opened) return "open";
-  // A topic that looks locked may turn out to be Today's Wonder.
-  return daily.kind === "loading" ? "loading" : "locked";
+  return open || opened ? "open" : "locked";
 }

@@ -12,7 +12,6 @@ import {
 import { SafeAreaView } from "react-native-safe-area-context";
 import { SvgXml } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
-import type { Loaded } from "./api.ts";
 import { ANIMAL_COPY, UI, fill } from "./copy.ts";
 import type { Animal } from "./family.ts";
 import { MIN_TOUCH, RADIUS, SPACE, type Palette } from "./theme.ts";
@@ -346,21 +345,6 @@ export function PlusBadge({ testID }: { testID?: string }) {
   );
 }
 
-export function OfflineBanner({ source }: { source: Loaded<unknown>["source"] }) {
-  const { locale, theme } = useApp();
-  if (source === "network") return null;
-  const message = source === "cache" ? UI[locale].offlineCache : UI[locale].offlineBundled;
-  return (
-    <View
-      accessibilityLiveRegion="polite"
-      testID="offline-banner"
-      style={[styles.banner, { backgroundColor: theme.palette.card, borderColor: theme.palette.brand }]}
-    >
-      <Txt size={14}>{message}</Txt>
-    </View>
-  );
-}
-
 export function Screen({
   children,
   edges = ["top"],
@@ -410,5 +394,4 @@ export const styles = StyleSheet.create({
     paddingHorizontal: SPACE.sm,
     paddingVertical: 2,
   },
-  banner: { borderWidth: 1, borderRadius: RADIUS.sm, padding: SPACE.md },
 });

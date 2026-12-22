@@ -1,7 +1,7 @@
 import { topicAccess, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { Pressable, View } from "react-native";
-import { useApp, useDailySlug } from "./app-provider.tsx";
+import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
 import { starsOf } from "./progress.ts";
 import { RADIUS, SPACE, type World } from "./theme.ts";
@@ -16,8 +16,7 @@ export function openArticle(slug: string) {
 }
 
 export function useIsOpen(): (slug: string) => boolean {
-  const { plus } = useApp();
-  const dailySlug = useDailySlug();
+  const { plus, dailySlug } = useApp();
   return (slug) => topicAccess(slug, plus.kind === "owned", dailySlug) === "open";
 }
 

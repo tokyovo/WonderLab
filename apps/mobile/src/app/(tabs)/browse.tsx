@@ -5,7 +5,7 @@ import {
   summarizeTopic,
   type TopicSummary,
 } from "@wonderlab/shared";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { FlatList, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
@@ -16,40 +16,27 @@ import {
   pickSurpriseTopic,
   prepareSearch,
   surprisePool,
-  withBundled,
   type CategoryCounts,
   type CategoryFilter,
 } from "../../discover-filters.ts";
 import { starsOf } from "../../progress.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, Heading, Illustration, OfflineBanner, PlusBadge, Stars, Txt, styles } from "../../ui.tsx";
-import { useLoad } from "../../use-load.ts";
+import { Button, Card, Heading, Illustration, PlusBadge, Stars, Txt, styles } from "../../ui.tsx";
 import { openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
 
 // Every topic, to search or browse. A topic with a wonder opens the player
 // and offers its article beside it. The rest open their article.
 export default function BrowseScreen() {
-  const { state, locale, theme, api } = useApp();
+  const { state, locale, theme } = useApp();
   const { level } = state.prefs;
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<CategoryFilter>("all");
   const isOpen = useIsOpen();
   const t = UI[locale];
 
-  // The full list loads once per locale and level; search and category filter
-  // it locally, so typing is instant and works the same online and offline.
-  const load = useCallback(() => api.fetchTopics({ locale, level }), [api, locale, level]);
-  const topics = useLoad(load);
-  const all = useMemo(
-    () =>
-      topics.kind === "ready"
-        ? withBundled(topics.value.value, TOPICS.map((topic) => summarizeTopic(topic, locale, level)))
-        : null,
-    [topics, locale, level],
-  );
+  const all = useMemo(() => TOPICS.map((topic) => summarizeTopic(topic, locale, level)), [locale, level]);
   useEffect(() => {
-    if (!all) return;
     let next = 0;
     let timer = setTimeout(function prepare() {
       const topic = all[next++];
@@ -59,15 +46,15 @@ export default function BrowseScreen() {
     }, 300);
     return () => clearTimeout(timer);
   }, [all]);
-  const visible = useMemo(() => (all ? applyDiscoverFilters(all, { query, category, locale }) : []), [all, query, category, locale]);
-  const counts = useMemo(() => (all ? countTopicsByCategory(all) : null), [all]);
+  const visible = useMemo(() => applyDiscoverFilters(all, { query, category, locale }), [all, query, category, locale]);
+  const counts = useMemo(() => countTopicsByCategory(all), [all]);
   const clearFilters = () => {
     setQuery("");
     setCategory("all");
   };
   const surprise = () => {
     const pick = pickSurpriseTopic(
-      surprisePool(visible, all ?? [], (topic) => isOpen(topic.slug)),
+      surprisePool(visible, all, (topic) => isOpen(topic.slug)),
       [...state.passport.explored, ...state.progress.finished.map((item) => item.slug)],
     );
     if (pick) openTopic(pick.slug);
@@ -91,40 +78,31 @@ export default function BrowseScreen() {
             </View>
             <SearchBox value={query} onChange={setQuery} />
             <CategoryPills value={category} counts={counts} onChange={setCategory} />
-            {topics.kind === "loading" ? <Txt tone="muted">{t.loading}</Txt> : null}
-            {topics.kind === "error" ? <Txt tone="bad">{t.error}</Txt> : null}
-            {topics.kind === "ready" ? (
-              <>
-                <OfflineBanner source={topics.value.source} />
-                <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: SPACE.sm }}>
-                  <View testID="discover-result-count" accessibilityLiveRegion="polite" style={{ flexShrink: 1 }}>
-                    <Txt bold tone="muted">
-                      {wonderCount(locale, visible.length)}
-                    </Txt>
-                  </View>
-                  <Button
-                    testID="surprise-me-button"
-                    variant="pill"
-                    role="link"
-                    label={`🎲 ${t.surprise}`}
-                    accessibilityLabel={t.surprise}
-                    accessibilityHint={t.surpriseHint}
-                    onPress={surprise}
-                  />
-                </View>
-              </>
-            ) : null}
+            <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: SPACE.sm }}>
+              <View testID="discover-result-count" accessibilityLiveRegion="polite" style={{ flexShrink: 1 }}>
+                <Txt bold tone="muted">
+                  {wonderCount(locale, visible.length)}
+                </Txt>
+              </View>
+              <Button
+                testID="surprise-me-button"
+                variant="pill"
+                role="link"
+                label={`🎲 ${t.surprise}`}
+                accessibilityLabel={t.surprise}
+                accessibilityHint={t.surpriseHint}
+                onPress={surprise}
+              />
+            </View>
           </View>
         }
         ListEmptyComponent={
-          topics.kind === "ready" ? (
-            <Card testID="topic-list-empty">
-              <Txt bold>{t.noMatch}</Txt>
-              <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
-                <Button testID="discover-clear-filters" label={t.clearFilters} onPress={clearFilters} />
-              </View>
-            </Card>
-          ) : undefined
+          <Card testID="topic-list-empty">
+            <Txt bold>{t.noMatch}</Txt>
+            <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
+              <Button testID="discover-clear-filters" label={t.clearFilters} onPress={clearFilters} />
+            </View>
+          </Card>
         }
       />
     </SafeAreaView>
@@ -205,7 +183,7 @@ function CategoryPills({
   onChange,
 }: {
   value: CategoryFilter;
-  counts: CategoryCounts | null;
+  counts: CategoryCounts;
   onChange: (value: CategoryFilter) => void;
 }) {
   const { locale } = useApp();
@@ -221,7 +199,7 @@ function CategoryPills({
       >
         {options.map((option) => {
           const name = option === "all" ? t.all : CATEGORY_LABELS[locale][option];
-          const count = counts?.[option];
+          const count = counts[option];
           return (
             <Button
               key={option}
@@ -229,8 +207,8 @@ function CategoryPills({
               role="tab"
               variant="pill"
               active={option === value}
-              label={count === undefined ? name : `${name} · ${count}`}
-              accessibilityLabel={count === undefined ? name : `${name}, ${wonderCount(locale, count)}`}
+              label={`${name} · ${count}`}
+              accessibilityLabel={`${name}, ${wonderCount(locale, count)}`}
               onPress={() => onChange(option)}
             />
           );

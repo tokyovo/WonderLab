@@ -35,22 +35,18 @@ function Gate({ wonder }: { wonder: Wonder }) {
     );
   }
   return (
-    <Screen testID={access === "loading" ? "screen-play-loading" : "screen-play-locked"} edges={["bottom"]}>
+    <Screen testID="screen-play-locked" edges={["bottom"]}>
       <Stack.Screen options={{ headerShown: true, title: "" }} />
-      {access === "loading" ? (
-        <Txt tone="muted">{UI[locale].loading}</Txt>
-      ) : (
-        <LockedWonder
-          picture={
-            <View style={{ alignItems: "center" }}>
-              <WonderIcon icon={wonder.icon} world={theme.world(wonder.color)} size={140} />
-            </View>
-          }
-          title={wonder.title[locale]}
-          dek={wonder.hook[locale]}
-          question={wonder.guess.question[locale]}
-        />
-      )}
+      <LockedWonder
+        picture={
+          <View style={{ alignItems: "center" }}>
+            <WonderIcon icon={wonder.icon} world={theme.world(wonder.color)} size={140} />
+          </View>
+        }
+        title={wonder.title[locale]}
+        dek={wonder.hook[locale]}
+        question={wonder.guess.question[locale]}
+      />
     </Screen>
   );
 }

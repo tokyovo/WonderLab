@@ -2,6 +2,7 @@ import {
   CATEGORY_LABELS,
   TOPICS,
   getRelatedTopics,
+  getTopicBySlug,
   isTopicSlug,
   nextDepthLevel,
   type DepthLevel,
@@ -16,25 +17,31 @@ import { router, useLocalSearchParams } from "expo-router";
 import { Stack } from "expo-router/stack";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Linking, Pressable, Share, View } from "react-native";
+import { createTopicLookup } from "../../api.ts";
 import { useAccess, useApp } from "../../app-provider.tsx";
 import { ListenBar, useNarration } from "../../listen-bar.tsx";
 import { speakingIndex } from "../../narration.ts";
-import { topicDeepLink } from "../../config.ts";
+import { API_BASE_URL, topicDeepLink } from "../../config.ts";
 import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.tsx";
 import { UI } from "../../copy.ts";
 import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "../../grown-up-gate.tsx";
 import { LockedWonder } from "../../locked.tsx";
 import { isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { BigButton, Button, Card, Heading, Illustration, OfflineBanner, PlusBadge, Screen, Txt } from "../../ui.tsx";
+import { BigButton, Button, Card, Heading, Illustration, PlusBadge, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
 import { openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
 
+// Browsers reject a fetch that is called as a method of another object.
+const lookUp = createTopicLookup({ baseUrl: API_BASE_URL, fetch: (input, init) => fetch(input, init) });
+
 export default function TopicScreen() {
   const params = useLocalSearchParams<{ slug?: string }>();
   const slug = typeof params.slug === "string" && isTopicSlug(params.slug) ? params.slug : null;
-  return slug ? <TopicLoader slug={slug} /> : <NotFound />;
+  if (slug === null) return <NotFound />;
+  const topic = getTopicBySlug(slug);
+  return topic ? <TopicPage key={slug} topic={topic} /> : <RemoteTopic key={slug} slug={slug} />;
 }
 
 function NotFound() {
@@ -46,30 +53,42 @@ function NotFound() {
   );
 }
 
-function TopicLoader({ slug }: { slug: TopicSlug }) {
-  const { api, locale } = useApp();
-  const load = useCallback(() => api.fetchTopic(slug), [api, slug]);
-  const result = useLoad(load);
-  const access = useAccess(slug);
-  if (result.kind === "loading" || access === "loading") {
-    return (
-      <Screen testID="screen-reader-loading" edges={["bottom"]}>
-        <Txt tone="muted">{UI[locale].loading}</Txt>
-      </Screen>
-    );
+// A link to a topic this version does not have. Only this asks the server.
+function RemoteTopic({ slug }: { slug: TopicSlug }) {
+  const { locale } = useApp();
+  const t = UI[locale];
+  const [attempt, setAttempt] = useState(0);
+  // attempt gives the loader a new identity, which asks again.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const result = useLoad(useCallback(() => lookUp(slug), [slug, attempt]));
+  switch (result.kind) {
+    case "loading":
+      return (
+        <Screen testID="screen-reader-loading" edges={["bottom"]}>
+          <Txt tone="muted">{t.loading}</Txt>
+        </Screen>
+      );
+    case "error":
+      return (
+        <Screen testID="screen-reader-unreachable" edges={["bottom"]}>
+          <Txt>{t.notInApp}</Txt>
+          <Button testID="reader-retry" label={t.retry} onPress={() => setAttempt((count) => count + 1)} />
+        </Screen>
+      );
+    case "ready":
+      return result.value ? <TopicPage topic={result.value} /> : <NotFound />;
+    default: {
+      const exhaustive: never = result;
+      return exhaustive;
+    }
   }
-  if (result.kind === "error" || result.value === null) return <NotFound />;
-  if (access === "locked") {
-    return (
-      <Screen testID="screen-reader-locked" edges={["bottom"]}>
-        <LockedTopic topic={result.value.value} />
-      </Screen>
-    );
-  }
+}
+
+function TopicPage({ topic }: { topic: Topic }) {
+  const access = useAccess(topic.slug);
   return (
-    <Screen testID="screen-reader" edges={["bottom"]}>
-      <OfflineBanner source={result.value.source} />
-      <Reader topic={result.value.value} />
+    <Screen testID={access === "locked" ? "screen-reader-locked" : "screen-reader"} edges={["bottom"]}>
+      {access === "locked" ? <LockedTopic topic={topic} /> : <Reader topic={topic} />}
     </Screen>
   );
 }

@@ -18,3 +18,14 @@ export function createMemoryStore(initial: Readonly<Record<string, string>> = {}
     },
   };
 }
+
+const OLD_CACHE = "wonderlab.cache.v1:";
+
+// Versions up to 0.4.0 kept copies of server answers. Nothing reads them now.
+export async function removeOldCache(store: {
+  getAllKeys(): Promise<readonly string[]>;
+  removeItem(key: string): Promise<void>;
+}): Promise<void> {
+  const keys = await store.getAllKeys();
+  await Promise.all(keys.filter((key) => key.startsWith(OLD_CACHE)).map((key) => store.removeItem(key)));
+}

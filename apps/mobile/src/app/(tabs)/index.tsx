@@ -1,7 +1,7 @@
 import { getTopicBySlug } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { Pressable, View } from "react-native";
-import { useApp, useDailySlug } from "../../app-provider.tsx";
+import { useApp } from "../../app-provider.tsx";
 import { ANIMAL_COPY, UI, fill } from "../../copy.ts";
 import { Bob } from "../../motion.tsx";
 import type { NextStep } from "../../next-step.ts";
@@ -16,14 +16,13 @@ import { WonderCard, openArticle, openPlay } from "../../wonder-card.tsx";
 import { READY_PATHS, getWonder } from "../../wonders.ts";
 
 export default function HomeScreen() {
-  const { state, locale, day } = useApp();
+  const { state, locale, day, dailySlug } = useApp();
   const t = UI[locale];
   const next = useNextStep();
-  const dailySlug = useDailySlug();
   const due = rememberRound(state.progress.reviews, day, getWonder).length;
   // Today's Wonder is free for a day, so show it even when it is not first.
-  const heroSlug = next === null ? null : next.kind === "read" ? next.slug : next.wonder.slug;
-  const today = dailySlug !== null && dailySlug !== heroSlug ? dailySlug : null;
+  const heroSlug = next.kind === "read" ? next.slug : next.wonder.slug;
+  const today = dailySlug !== heroSlug ? dailySlug : null;
   return (
     <Screen testID="screen-home">
       <TopBar />
@@ -133,18 +132,9 @@ function TopBar() {
 const HERO_LABEL = { continue: "stepContinue", today: "stepToday", new: "stepNew", stars: "stepStars" } as const;
 
 // The one clear thing to do next.
-function Hero({ next }: { next: NextStep | null }) {
+function Hero({ next }: { next: NextStep }) {
   const { locale, theme } = useApp();
   const t = UI[locale];
-  if (next === null) {
-    return (
-      <Card testID="hero-loading" style={{ minHeight: 280, justifyContent: "center" }}>
-        <Txt tone="muted" style={{ textAlign: "center" }}>
-          {t.loading}
-        </Txt>
-      </Card>
-    );
-  }
   if (next.kind === "read") return <StoryHero slug={next.slug} />;
   const { wonder } = next;
   const world = theme.world(wonder.color);
@@ -180,11 +170,11 @@ function Hero({ next }: { next: NextStep | null }) {
 }
 
 function useStory(slug: string): { readonly title: string; readonly svg: string | null } {
-  const { state, locale, daily } = useApp();
+  const { state, locale } = useApp();
   const topic = getTopicBySlug(slug);
-  if (topic) return { title: topic.content[locale][state.prefs.level].title, svg: topic.illustrationSvg };
-  // A newer server can pick a topic this version does not have.
-  return daily.kind === "ready" ? { title: daily.value.topic.title, svg: daily.value.topic.illustrationSvg } : { title: "", svg: null };
+  return topic
+    ? { title: topic.content[locale][state.prefs.level].title, svg: topic.illustrationSvg }
+    : { title: "", svg: null };
 }
 
 function StoryHero({ slug }: { slug: string }) {
