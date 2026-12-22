@@ -9,6 +9,7 @@ export const FREE_TOPIC_SLUGS: readonly string[] = [
   "pho-broth-chemistry",
   "tet-lunar-calendar",
   "why-the-sky-is-blue",
+  "how-airplanes-stay-up",
   "why-do-cats-purr",
   "why-popcorn-pops",
   "why-saturn-has-flat-rings",

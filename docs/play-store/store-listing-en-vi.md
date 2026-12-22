@@ -93,7 +93,7 @@ MADE FOR CURIOUS MINDS
 • Topics you have opened stay readable offline
 
 FREE, WITH ONE OPTIONAL PURCHASE
-14 topics are free at all four levels and in both languages, and Today's Wonder is free to read every day. WonderLab Plus opens the whole library with a single payment. It is not a subscription.
+15 topics are free at all four levels and in both languages, and Today's Wonder is free to read every day. WonderLab Plus opens the whole library with a single payment. It is not a subscription.
 
 PRIVATE BY DESIGN
 No accounts. No ads. No analytics or tracking. Your settings, saved topics, and passport stay on your device.
@@ -133,7 +133,7 @@ DÀNH CHO NHỮNG TÂM HỒN TÒ MÒ
 • Các chủ đề đã mở vẫn đọc được khi không có mạng
 
 MIỄN PHÍ, KÈM MỘT LỰA CHỌN MUA THÊM
-14 chủ đề miễn phí ở cả bốn mức độ và hai ngôn ngữ, và Kỳ diệu hôm nay luôn đọc miễn phí mỗi ngày. WonderLab Plus mở toàn bộ thư viện chỉ với một lần thanh toán, không phải gói thuê bao.
+15 chủ đề miễn phí ở cả bốn mức độ và hai ngôn ngữ, và Kỳ diệu hôm nay luôn đọc miễn phí mỗi ngày. WonderLab Plus mở toàn bộ thư viện chỉ với một lần thanh toán, không phải gói thuê bao.
 
 TÔN TRỌNG QUYỀN RIÊNG TƯ
 Không tài khoản. Không quảng cáo. Không phân tích hay theo dõi. Cài đặt, chủ đề đã lưu và hộ chiếu của bạn chỉ nằm trên thiết bị.
@@ -202,7 +202,7 @@ disable `observability` in `wrangler.jsonc` before you submit.
 
 There is no login. Some topics need the WonderLab Plus purchase, so
 choose the option that says part of the app is restricted. Tell the
-reviewer that 14 topics are free and that `wonderlab_plus` unlocks the
+reviewer that 15 topics are free and that `wonderlab_plus` unlocks the
 rest through Google Play.
 
 ## Content rating (IARC questionnaire)
@@ -251,7 +251,7 @@ section with the choice.
 ```text
 New in WonderLab 0.4.0:
 • WonderLab Plus: one payment opens the whole library of 40 topics. No subscription, no ads.
-• 14 topics stay free at every level in both languages, and Today's Wonder is free every day
+• 15 topics stay free at every level in both languages, and Today's Wonder is free every day
 • Restore your purchase from the Saved tab
 Please report bugs, purchase problems or translation issues to mr.nhatvo@gmail.com.
 ```
@@ -260,7 +260,7 @@ Please report bugs, purchase problems or translation issues to mr.nhatvo@gmail.c
 ```text
 Có gì mới trong WonderLab 0.4.0:
 • WonderLab Plus: một lần thanh toán mở toàn bộ thư viện 40 chủ đề. Không thuê bao, không quảng cáo.
-• 14 chủ đề vẫn miễn phí ở mọi mức độ và cả hai ngôn ngữ, Kỳ diệu hôm nay miễn phí mỗi ngày
+• 15 chủ đề vẫn miễn phí ở mọi mức độ và cả hai ngôn ngữ, Kỳ diệu hôm nay miễn phí mỗi ngày
 • Khôi phục giao dịch mua trong thẻ Đã lưu
 Hãy báo lỗi, sự cố mua hàng hoặc lỗi dịch tới mr.nhatvo@gmail.com.
 ```

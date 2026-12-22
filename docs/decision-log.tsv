@@ -14,3 +14,4 @@ ts	phase	decision	why	evidence	result
 2026-12-22T03:14:27Z	content	put the 7 topics whose Deep Dive is shorter than the Adult text in the free set	charging for the thinnest topics invites refunds	packages/shared/src/access.ts	14 free, 26 Plus
 2026-12-22T03:14:27Z	verify	rendered the real screens in a browser with a fake store	no Android emulator can run on this machine	11 states checked by eye, screenshots not committed	layout looks right, real purchase NOT VERIFIED
 2026-12-22T03:14:27Z	scope	left the website and API fully open	web readers have nowhere to buy yet	README.md	open
+2026-12-22T03:14:52Z	content	supersedes the 7-topic row: 8 topics have a short Deep Dive, so how-airplanes-stay-up is free too	the first count missed one, and a test now blocks selling such a topic	packages/shared/src/access.test.ts	15 free, 25 Plus

@@ -205,7 +205,7 @@ a row**.
 ## After the release
 
 - [ ] Install from the Play opt-in link on a real phone. Check that
-      Discover lists 40 topics with a Plus badge on 26 of them, then
+      Discover lists 40 topics with a Plus badge on up to 25 of them, then
       check reading in EN and VI,
       read-aloud, the Keep Exploring strip at the end of a topic, saving,
       the passport and offline reading.
