@@ -4,7 +4,7 @@ import { range, type Engine, type Text } from "./types.ts";
 // Each scene is one drawing in apps/mobile/src/labs/scenes.
 export const TUNE_SCENES = [
   // Sky and space
-  "wing", "sky", "meteor", "blackhole", "rings", "storm", "mars", "twinkle", "lightning",
+  "wing", "sky", "meteor", "blackhole", "rings", "storm", "mars", "twinkle", "lightning", "planet",
   // Land and water
   "ocean", "river", "islands", "lake", "terraces", "canal", "volcano", "mountain", "tunnel",
   // Made by people
