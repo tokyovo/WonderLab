@@ -148,7 +148,7 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 | --- | --- | --- |
 | App icon, 512×512 PNG | `docs/play-store/app-icon-512.png`, downscaled from `apps/mobile/assets/icon.png` (1024×1024) | Ready |
 | Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py` |
-| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready; rebuild with `make-screenshots.py`. `05` still shows the 30-topic map counts: recapture it from the v0.3.0 (40-topic) Android E2E artifacts and rebuild |
+| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/02-home-en.png` … `11-collection.png` (5 files, 1080×1920, 9:16) | To rebuild from the 1.0 Android run with `make-screenshots.py <captures folder>` |
 
 ## Data safety answers
 
