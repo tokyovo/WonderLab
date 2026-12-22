@@ -67,5 +67,6 @@ export const howLightningForms = defineWonder({
     { title: "Sài Gòn Giải Phóng: Việt Nam ứng phó thế nào với 2 triệu cú sét?", url: "https://www.sggp.org.vn/viet-nam-ung-pho-the-nao-voi-2-trieu-cu-set-post743327.html" },
     { title: "Physics Today: Runaway breakdown and the mysteries of lightning", url: "https://physicstoday.aip.org/features/runaway-breakdown-and-the-mysteries-of-lightning" },
     { title: "WMO: Megaflash lightning record", url: "https://wmo.int/media/news/wmo-certifies-megaflash-lightning-record-usa" },
+    { title: "VietnamPlus: Quy định mới về tiếp nhận thông tin cấp cứu ngoại viện (113)", url: "https://www.vietnamplus.vn/quy-dinh-moi-nhat-ve-tiep-nhan-thong-tin-va-quy-trinh-cap-cuu-ngoai-vien-post1145542.vnp" },
   ],
 });

@@ -78,5 +78,6 @@ export const whyTheSeaIsSalty = defineWonder({
     { title: "Wikipedia: Aragonite sea", url: "https://en.wikipedia.org/wiki/Aragonite_sea" },
     { title: "Wikipedia: Evaporite", url: "https://en.wikipedia.org/wiki/Evaporite" },
     { title: "Wikipedia: Messinian salinity crisis", url: "https://en.wikipedia.org/wiki/Messinian_salinity_crisis" },
+    { title: "NOAA: Is there gold in the ocean?", url: "https://oceanservice.noaa.gov/facts/gold.html" },
   ],
 });

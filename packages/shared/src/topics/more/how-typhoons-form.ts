@@ -194,7 +194,7 @@ export const howTyphoonsForm = defineTopic({
           "Shear, ocean cooling and eyewall replacement all limit intensity.",
           "Warming is projected to bring stronger, wetter storms, not clearly more of them.",
         ],
-        didYouKnow: "In 2001, Typhoon Vamei formed near Singapore at just 1.5 degrees north, unusually close to the equator.",
+        didYouKnow: "In 2001, Typhoon Vamei formed near Singapore only about 1.5 degrees north of the equator, which is very rare.",
         quiz: {
           question: "What is most confidently expected of tropical cyclones in a warmer world?",
           choices: [
@@ -303,7 +303,7 @@ export const howTyphoonsForm = defineTopic({
           "Độ đứt gió, nước biển nguội đi và sự thay thế thành mắt bão đều giới hạn cường độ.",
           "Khí hậu ấm lên được dự tính làm bão mạnh hơn, mưa nhiều hơn, nhưng chưa chắc nhiều cơn hơn.",
         ],
-        didYouKnow: "Năm 2001, bão Vamei hình thành gần Singapore, chỉ cách xích đạo 1,5 vĩ độ về phía bắc, một trường hợp rất hiếm.",
+        didYouKnow: "Năm 2001, bão Vamei hình thành gần Singapore, chỉ cách xích đạo khoảng 1,5 vĩ độ về phía bắc, một trường hợp rất hiếm.",
         quiz: {
           question: "Điều gì được dự tính chắc chắn hơn cả về bão khi khí hậu ấm lên?",
           choices: [

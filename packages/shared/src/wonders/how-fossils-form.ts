@@ -65,5 +65,6 @@ export const howFossilsForm = defineWonder({
     { title: "Wikipedia: Fossil", url: "https://en.wikipedia.org/wiki/Fossil" },
     { title: "Wikipedia: Đồng Văn Karst Plateau Geopark", url: "https://en.wikipedia.org/wiki/Dong_Van_Karst_Plateau_Geopark" },
     { title: "Tiền Phong: Phát hiện hóa thạch sinh vật biển trên Cao nguyên đá Đồng Văn", url: "https://tienphong.vn/phat-hien-hoa-thach-sinh-vat-bien-co-dai-tren-cao-nguyen-da-dong-van-post1900347.tpo" },
+    { title: "Tạp chí Địa chất: Trầm tích Cambri vùng Đồng Văn, Hà Giang", url: "https://vjol.info.vn/tapchidiachat/article/download/135085/111000" },
   ],
 });

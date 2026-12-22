@@ -132,7 +132,7 @@ export const whyTheSeaIsSalty = defineTopic({
       explorer: {
         title: "A pinch at a time: how the ocean got its salt",
         dek: "Rivers deliver salts, evaporation keeps them there, and the sea floor joins in.",
-        body: "Rain picks up carbon dioxide from the air, which makes it slightly acidic. When it runs over rock, it slowly breaks the rock down and carries off charged particles called ions. Rivers take them to the ocean.\n\nWhy don't rivers taste salty? Fresh rain keeps refilling them, so their salt stays spread thin. The ocean is the end of the line. Water leaves it by evaporation, but the salt remains.\n\nLiving things use up many ions, such as the calcium in shells. Sodium and chloride, the parts of table salt, are used much less, so they build up. Together they make up around 85 percent of the ocean's dissolved ions.\n\nThe sea floor helps as well. Water seeps into cracks, gets heated, reacts with rock and comes back through hot vents.\n\nOn average, one kilogram of sea water holds about 35 grams of salt.",
+        body: "Rain picks up carbon dioxide from the air, which makes it slightly acidic. When it runs over rock, it slowly breaks the rock down and carries off charged particles called ions. Rivers take them to the ocean.\n\nWhy don't rivers taste salty? Fresh rain keeps refilling them, so their salt stays spread thin. The ocean is the end of the line. Water leaves it by evaporation, but the salt remains.\n\nLiving things use up many ions, such as the calcium in shells. Sodium and chloride, the parts of table salt, are used much less, so they build up. Together they make up around 85 percent of the ocean's dissolved ions by weight.\n\nThe sea floor helps as well. Water seeps into cracks, gets heated, reacts with rock and comes back through hot vents.\n\nOn average, one kilogram of sea water holds about 35 grams of salt.",
         keyTakeaways: [
           "Slightly acidic rain frees ions from rock.",
           "Evaporation removes water but leaves salt.",
@@ -192,7 +192,7 @@ export const whyTheSeaIsSalty = defineTopic({
           "Fast mixing keeps the major ions in nearly constant proportions.",
           "Isolated basins can turn sea water into thick beds of gypsum and halite.",
         ],
-        didYouKnow: "Sea water contains gold, but so thinly spread that a cubic mile holds at most about 25 pounds.",
+        didYouKnow: "Sea water contains gold, but one study found only about 1 gram in every 100 million tonnes of Atlantic and North Pacific water.",
         quiz: {
           question: "In what order do minerals appear as sea water evaporates?",
           choices: [
@@ -242,7 +242,7 @@ export const whyTheSeaIsSalty = defineTopic({
       explorer: {
         title: "Mỗi lần một nhúm: biển đã mặn lên như thế nào?",
         dek: "Sông mang muối đến, sự bay hơi giữ muối lại, và đáy biển cũng góp phần.",
-        body: "Nước mưa hòa tan khí cacbonic trong không khí nên hơi có tính axit. Khi chảy qua đá, nước mưa phá hủy đá rất chậm và mang theo những hạt mang điện gọi là ion. Các dòng sông đưa chúng ra biển.\n\nVì sao nước sông không mặn? Vì mưa liên tục bổ sung nước ngọt, nên muối trong sông luôn loãng. Còn biển là trạm cuối cùng. Nước rời biển bằng cách bay hơi, nhưng muối thì ở lại.\n\nSinh vật dùng nhiều loại ion, chẳng hạn canxi để làm vỏ. Natri và clorua, hai thành phần của muối ăn, được dùng ít hơn nhiều nên tích tụ dần. Hai loại này chiếm khoảng 85 phần trăm lượng ion hòa tan trong biển.\n\nĐáy biển cũng góp sức. Nước ngấm vào các khe nứt, bị đun nóng, phản ứng với đá rồi phun trở lại qua các miệng phun nóng.\n\nTrung bình, một kilôgam nước biển có khoảng 35 gam muối.",
+        body: "Nước mưa hòa tan khí cacbonic trong không khí nên hơi có tính axit. Khi chảy qua đá, nước mưa phá hủy đá rất chậm và mang theo những hạt mang điện gọi là ion. Các dòng sông đưa chúng ra biển.\n\nVì sao nước sông không mặn? Vì mưa liên tục bổ sung nước ngọt, nên muối trong sông luôn loãng. Còn biển là trạm cuối cùng. Nước rời biển bằng cách bay hơi, nhưng muối thì ở lại.\n\nSinh vật dùng nhiều loại ion, chẳng hạn canxi để làm vỏ. Natri và clorua, hai thành phần của muối ăn, được dùng ít hơn nhiều nên tích tụ dần. Hai loại này chiếm khoảng 85 phần trăm khối lượng ion hòa tan trong biển.\n\nĐáy biển cũng góp sức. Nước ngấm vào các khe nứt, bị đun nóng, phản ứng với đá rồi phun trở lại qua các miệng phun nóng.\n\nTrung bình, một kilôgam nước biển có khoảng 35 gam muối.",
         keyTakeaways: [
           "Nước mưa hơi có tính axit nên tách được ion ra khỏi đá.",
           "Bay hơi lấy nước đi nhưng để muối lại.",
@@ -302,7 +302,7 @@ export const whyTheSeaIsSalty = defineTopic({
           "Đại dương trộn nhanh nên tỉ lệ các ion chính gần như không đổi.",
           "Những vùng biển bị cô lập có thể biến nước biển thành các lớp thạch cao và halit dày.",
         ],
-        didYouKnow: "Trong nước biển có vàng, nhưng loãng đến mức một dặm khối nước (khoảng 4,2 kilômét khối) chỉ chứa tối đa chừng 11 kilôgam.",
+        didYouKnow: "Trong nước biển có vàng, nhưng một nghiên cứu ở Đại Tây Dương và Bắc Thái Bình Dương cho thấy cứ 100 triệu tấn nước chỉ có khoảng 1 gam.",
         quiz: {
           question: "Khi nước biển bay hơi, các khoáng vật xuất hiện theo thứ tự nào?",
           choices: [
