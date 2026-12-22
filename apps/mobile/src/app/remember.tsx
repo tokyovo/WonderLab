@@ -28,7 +28,7 @@ export default function RememberScreen() {
           <Emoji size={96}>{round.length ? "🧠" : "🌱"}</Emoji>
           {round.length ? (
             <View accessibilityLiveRegion="polite" style={{ gap: SPACE.sm, alignItems: "center" }}>
-              <Heading size={26}>{t.rememberDone}</Heading>
+              <Heading size={26} center>{turn.right > 0 ? t.rememberDone : t.rememberTry}</Heading>
               <Txt size={18} style={{ textAlign: "center" }}>
                 {fill(t.rememberScore, { n: turn.right, total: round.length })}
               </Txt>
@@ -43,7 +43,7 @@ export default function RememberScreen() {
           )}
           <BigButton testID="remember-home" role="link" label={t.goHome} onPress={goHome} />
         </Screen>
-        {round.length ? <Confetti /> : null}
+        {turn.right > 0 ? <Confetti /> : null}
       </>
     );
   }

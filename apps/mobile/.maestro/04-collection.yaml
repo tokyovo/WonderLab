@@ -1,0 +1,73 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - collection
+---
+# Keeps the badge from flow 02 and the bookmark and word from flow 03.
+- launchApp:
+    clearState: false
+- runFlow: subflows/start.yaml
+- tapOn:
+    id: "tab-collection"
+- extendedWaitUntil:
+    visible:
+      id: "screen-collection"
+    timeout: 30000
+- assertVisible:
+    id: "collection-stats"
+- scrollUntilVisible:
+    element:
+      id: "badge-how-do-rockets-launch"
+    direction: DOWN
+    timeout: 20000
+- takeScreenshot: "11-collection"
+- scrollUntilVisible:
+    element:
+      id: "saved-bookmark-why-do-cats-purr"
+    direction: DOWN
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "saved-word-why-do-cats-purr-purr"
+    direction: DOWN
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "passport-stamp-nature-earned"
+    direction: DOWN
+    timeout: 30000
+
+# The family quiz uses the finished wonder's two questions.
+- tapOn:
+    id: "tab-home"
+- scrollUntilVisible:
+    element:
+      id: "quiz-open"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "quiz-open"
+- repeat:
+    times: 2
+    commands:
+      - extendedWaitUntil:
+          visible:
+            id: "quiz-ready"
+          timeout: 20000
+      - tapOn:
+          id: "quiz-ready"
+      - tapOn:
+          id: "prove-0"
+      - scrollUntilVisible:
+          element:
+            id: "quiz-next"
+          direction: DOWN
+          timeout: 20000
+      - tapOn:
+          id: "quiz-next"
+          retryTapIfNoChange: false
+- extendedWaitUntil:
+    visible:
+      id: "quiz-done"
+    timeout: 20000
+- takeScreenshot: "12-family-quiz"

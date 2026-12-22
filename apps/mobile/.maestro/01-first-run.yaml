@@ -1,0 +1,87 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - first-run
+---
+# A new phone: language, animal, age, then Home with one thing to do.
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "welcome-language"
+    timeout: 60000
+- takeScreenshot: "01-welcome"
+- tapOn:
+    id: "welcome-en"
+- extendedWaitUntil:
+    visible:
+      id: "new-player-animal"
+    timeout: 20000
+- tapOn:
+    id: "animal-buffalo"
+- assertVisible:
+    id: "animal-buffalo"
+    checked: true
+- tapOn:
+    id: "new-player-next"
+- tapOn:
+    id: "age-kids"
+- extendedWaitUntil:
+    visible:
+      id: "hero-play"
+    timeout: 30000
+- assertVisible: "Hi, Buffalo!"
+- takeScreenshot: "02-home-en"
+
+# Language is one tap away.
+- tapOn:
+    id: "lang-switch"
+- extendedWaitUntil:
+    visible: "Chào Trâu!"
+    timeout: 20000
+- takeScreenshot: "03-home-vi"
+- tapOn:
+    id: "lang-switch"
+- extendedWaitUntil:
+    visible: "Hi, Buffalo!"
+    timeout: 20000
+
+# Learning paths sit below today's suggestion.
+- scrollUntilVisible:
+    element:
+      id: "path-planets"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "path-planets"
+- extendedWaitUntil:
+    visible:
+      id: "screen-path"
+    timeout: 20000
+- assertVisible:
+    id: "wonder-card-how-do-rockets-launch"
+- back
+
+# A second player starts fresh.
+- scrollUntilVisible:
+    element:
+      id: "player-switch"
+    direction: UP
+    timeout: 20000
+- tapOn:
+    id: "player-switch"
+- extendedWaitUntil:
+    visible:
+      id: "screen-players"
+    timeout: 20000
+- tapOn:
+    id: "add-player"
+- tapOn:
+    id: "animal-owl"
+- tapOn:
+    id: "new-player-next"
+- tapOn:
+    id: "age-adult"
+- extendedWaitUntil:
+    visible: "Hi, Owl!"
+    timeout: 20000

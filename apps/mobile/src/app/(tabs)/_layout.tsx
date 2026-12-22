@@ -52,7 +52,7 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: UI[locale].home,
+          title: UI[locale].tabHome,
           tabBarButtonTestID: "tab-home",
           tabBarIcon: () => <Emoji size={ICON_SIZE}>🚀</Emoji>,
         }}
@@ -60,7 +60,7 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="browse"
         options={{
-          title: UI[locale].browse,
+          title: UI[locale].tabBrowse,
           tabBarButtonTestID: "tab-browse",
           tabBarIcon: () => <Emoji size={ICON_SIZE}>🔎</Emoji>,
         }}
@@ -68,7 +68,7 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="saved"
         options={{
-          title: UI[locale].collection,
+          title: UI[locale].tabBadges,
           tabBarButtonTestID: "tab-collection",
           tabBarIcon: () => <Emoji size={ICON_SIZE}>🏅</Emoji>,
         }}

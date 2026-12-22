@@ -1,59 +1,65 @@
 appId: com.tokyovo.wonderlab
 tags:
-  - reader
+  - browse
 ---
-# Start clean so the bookmark and comfort assertions do not depend on flow 01.
-# Reader layout, top to bottom: illustration, header, actions (bookmark,
-# share, comfort), comfort panel, language, depth, body, takeaways, did you
-# know, vocabulary, myth card, Try it at home, quick check, Keep Exploring.
+# Search, the empty state, then an article from top to bottom.
 # Text selectors are regexes, so a literal "?" is escaped.
 - launchApp:
-    clearState: true
-- extendedWaitUntil:
-    visible:
-      id: "screen-discover"
-    timeout: 30000
+    clearState: false
+- runFlow: subflows/start.yaml
+
+# Typed without diacritics; the title is "Hạ Long".
+- runFlow:
+    file: subflows/search.yaml
+    env:
+      QUERY: "Ha Long"
+      SLUG: "ha-long-bay-karst-towers"
+- takeScreenshot: "08-browse"
 - scrollUntilVisible:
     element:
-      id: "discover-header"
+      id: "browse-header"
     direction: UP
-    timeout: 20000
-- scrollUntilVisible:
-    element:
-      id: "depth-kids"
-    direction: DOWN
     timeout: 20000
 - tapOn:
-    id: "depth-kids"
-- assertVisible:
-    id: "depth-kids"
-    selected: true
-# The depth switch reloads Today's Wonder, which changes the height of
-# everything above the search box. Wait for the card, as flow 01 does after
-# every switch, before the subflow locates the search box.
+    id: "discover-search-input"
+- eraseText
+- inputText: "zzqx"
+- hideKeyboard
 - extendedWaitUntil:
     visible:
-      id: "today-card"
+      id: "topic-list-empty"
+    timeout: 20000
+- tapOn:
+    id: "discover-clear-filters"
+- assertNotVisible:
+    id: "topic-list-empty"
+
+# A topic with a wonder has a Read button. One without opens its article.
+- runFlow:
+    file: subflows/search.yaml
+    env:
+      QUERY: "cats"
+      SLUG: "why-do-cats-purr"
+- runFlow:
+    when:
+      notVisible:
+        id: "topic-read-why-do-cats-purr"
+    commands:
+      - tapOn:
+          id: "topic-card-why-do-cats-purr"
+- runFlow:
+    when:
+      visible:
+        id: "topic-read-why-do-cats-purr"
+    commands:
+      - tapOn:
+          id: "topic-read-why-do-cats-purr"
+- extendedWaitUntil:
+    visible:
+      id: "screen-reader"
     timeout: 30000
-- runFlow: subflows/open-cats-topic.yaml
-- scrollUntilVisible:
-    element:
-      id: "reader-header"
-    direction: UP
-    timeout: 20000
-    visibilityPercentage: 50
-- scrollUntilVisible:
-    element: "Why do cats purr\\?"
-    direction: DOWN
-    timeout: 20000
 - assertVisible: "Why do cats purr\\?"
-- scrollUntilVisible:
-    element:
-      id: "reader-header"
-    direction: UP
-    timeout: 20000
-    visibilityPercentage: 50
-- takeScreenshot: "03-reader-default"
+- takeScreenshot: "09-article"
 
 # Listen bar: speed pills and Listen / Stop. The emulator may have no
 # text-to-speech engine, so the checks cover the controls and their state,
@@ -204,7 +210,7 @@ tags:
     direction: UP
     timeout: 20000
     visibilityPercentage: 50
-- takeScreenshot: "04-reader-a2-high-contrast"
+- takeScreenshot: "10-article-large-high-contrast"
 
 # Bookmark: the action row sits just below the header.
 - scrollUntilVisible:
@@ -297,40 +303,32 @@ tags:
     timeout: 20000
     visibilityPercentage: 50
 
-# Keep Exploring, still at A++ and high contrast. With a clean state the cat
-# topic is the only one explored, so the cards are unexplored Nature topics,
-# hand-picked ones first. The octopus card comes first but needs Plus, so tap
-# the free ocean card. Flow 04 covers locked topics.
+# Keep Exploring sits at the end, below the sources.
 - scrollUntilVisible:
     element:
       id: "related-wonders-section"
     direction: DOWN
-    timeout: 30000
+    timeout: 40000
     visibilityPercentage: 10
+
+# Back to the usual size, so the next flow's screenshots show it.
 - scrollUntilVisible:
     element:
-      id: "related-wonder-card-octopus-rna-and-color"
-    direction: DOWN
-    timeout: 20000
+      id: "font-a"
+    direction: UP
+    timeout: 60000
     centerElement: true
-- takeScreenshot: "05-reader-keep-exploring"
+- tapOn:
+    id: "font-a"
 - scrollUntilVisible:
     element:
-      id: "related-wonder-card-why-is-the-ocean-blue"
+      id: "high-contrast-toggle"
     direction: DOWN
     timeout: 20000
     centerElement: true
 - tapOn:
-    id: "related-wonder-card-why-is-the-ocean-blue"
-- extendedWaitUntil:
-    visible:
-      id: "screen-reader"
-    timeout: 30000
-- scrollUntilVisible:
-    element:
-      id: "reader-header"
-    direction: UP
-    timeout: 20000
-    visibilityPercentage: 50
-- assertVisible: "Why is the ocean blue\\?"
+    id: "high-contrast-toggle"
+- assertVisible:
+    id: "high-contrast-toggle"
+    checked: false
 - back

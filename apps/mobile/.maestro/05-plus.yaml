@@ -1,0 +1,79 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - plus
+---
+# WonderLab Plus for a family that has not bought it. The CI emulator has no
+# Play purchase, so this flow never asserts a price or buys anything.
+- launchApp:
+    clearState: true
+- runFlow: subflows/start.yaml
+
+# A locked topic opens its teaser, as a wonder or as an article. Today's
+# Wonder is open to everyone, so on the day it is the octopus, use Mars.
+- runFlow:
+    file: subflows/search.yaml
+    env:
+      QUERY: "octopus"
+      SLUG: "octopus-rna-and-color"
+- tapOn:
+    id: "topic-card-octopus-rna-and-color"
+- extendedWaitUntil:
+    visible:
+      id: "locked-teaser|play-step-0|screen-reader"
+    timeout: 30000
+- runFlow:
+    when:
+      notVisible:
+        id: "locked-teaser"
+    commands:
+      - back
+      - runFlow:
+          file: subflows/search.yaml
+          env:
+            QUERY: "mars"
+            SLUG: "why-mars-is-red"
+      - tapOn:
+          id: "topic-card-why-mars-is-red"
+- extendedWaitUntil:
+    visible:
+      id: "locked-teaser"
+    timeout: 30000
+- assertNotVisible:
+    id: "play-next"
+- assertNotVisible:
+    id: "reader-body"
+- takeScreenshot: "13-locked"
+
+# Plus is behind the grown-up check.
+- scrollUntilVisible:
+    element:
+      id: "locked-open-plus"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "locked-open-plus"
+- extendedWaitUntil:
+    visible:
+      id: "grown-up-check"
+    timeout: 20000
+- assertNotVisible:
+    id: "plus-benefits"
+- takeScreenshot: "14-grown-up-check"
+- runFlow: subflows/grown-up.yaml
+- extendedWaitUntil:
+    visible:
+      id: "screen-plus"
+    timeout: 30000
+- assertVisible:
+    id: "plus-benefits"
+- scrollUntilVisible:
+    element:
+      id: "plus-restore"
+    direction: DOWN
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "plus-privacy"
+    direction: DOWN
+    timeout: 20000
+- takeScreenshot: "15-plus"

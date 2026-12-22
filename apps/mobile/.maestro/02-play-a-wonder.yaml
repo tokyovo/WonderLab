@@ -1,0 +1,158 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - play
+---
+# One wonder from guess to badge, leaving half way through and coming back.
+- launchApp:
+    clearState: true
+- runFlow: subflows/start.yaml
+- runFlow:
+    file: subflows/search.yaml
+    env:
+      QUERY: "rockets"
+      SLUG: "how-do-rockets-launch"
+- tapOn:
+    id: "topic-play-how-do-rockets-launch"
+
+# Guess
+- extendedWaitUntil:
+    visible:
+      id: "play-step-0"
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "guess-0"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "guess-0"
+- takeScreenshot: "04-guess"
+- tapOn:
+    id: "play-next"
+
+# Play: two engines and two tanks win all three missions.
+- extendedWaitUntil:
+    visible:
+      id: "play-step-1"
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "lab-tanks-plus"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "lab-tanks-plus"
+- tapOn:
+    id: "lab-engines-plus"
+- scrollUntilVisible:
+    element:
+      id: "lab-launch"
+    direction: UP
+    timeout: 20000
+- tapOn:
+    id: "lab-launch"
+- scrollUntilVisible:
+    element:
+      id: "missions"
+    direction: UP
+    timeout: 20000
+- extendedWaitUntil:
+    visible:
+      id: "mission-2-done"
+    timeout: 60000
+- takeScreenshot: "05-lab"
+
+# Leaving is safe: Home offers to go on, and the stars are still there.
+- tapOn:
+    id: "play-close"
+- tapOn:
+    id: "tab-home"
+- extendedWaitUntil:
+    visible:
+      id: "hero-continue"
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "hero-play"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "hero-play"
+- extendedWaitUntil:
+    visible:
+      id: "mission-2-done"
+    timeout: 20000
+
+# Discover: how the guess turned out, then the story. Swipe once, tap the rest.
+- tapOn:
+    id: "play-next"
+- extendedWaitUntil:
+    visible:
+      id: "guess-was-wrong"
+    timeout: 20000
+- takeScreenshot: "06-discover"
+- swipe:
+    from:
+      id: "story-0"
+    direction: LEFT
+- extendedWaitUntil:
+    visible:
+      id: "story-1"
+    timeout: 20000
+- repeat:
+    times: 6
+    while:
+      visible:
+        id: "play-step-2"
+    commands:
+      - tapOn:
+          id: "play-next"
+          retryTapIfNoChange: false
+
+# Prove: every answer explains itself, right or wrong.
+- repeat:
+    times: 2
+    commands:
+      - extendedWaitUntil:
+          visible:
+            id: "play-step-3"
+          timeout: 20000
+      - scrollUntilVisible:
+          element:
+            id: "prove-0"
+          direction: DOWN
+          timeout: 20000
+      - tapOn:
+          id: "prove-0"
+      - scrollUntilVisible:
+          element:
+            id: "prove-why"
+          direction: DOWN
+          timeout: 20000
+      - tapOn:
+          id: "play-next"
+          retryTapIfNoChange: false
+
+# Reward
+- extendedWaitUntil:
+    visible:
+      id: "reward"
+    timeout: 20000
+- assertVisible: "Space Engineer"
+- takeScreenshot: "07-reward"
+- scrollUntilVisible:
+    element:
+      id: "reward-together"
+    direction: DOWN
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "reward-home"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "reward-home"
+- extendedWaitUntil:
+    visible:
+      id: "screen-home"
+    timeout: 20000

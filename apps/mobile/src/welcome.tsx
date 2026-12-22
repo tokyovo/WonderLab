@@ -22,11 +22,11 @@ export function Welcome() {
   if (picked) return <Screen testID="welcome-player" edges={["top", "bottom"]}><NewPlayerForm onDone={(player) => dispatch({ type: "welcome", player })} /></Screen>;
   return (
     <Screen testID="welcome-language" edges={["top", "bottom"]}>
-      <View style={{ alignItems: "center", gap: SPACE.lg, paddingTop: SPACE.xl * 2 }}>
+      <View style={{ alignItems: "center", gap: SPACE.lg, paddingTop: 96, paddingBottom: SPACE.xl }}>
         <Bob>
           <Emoji size={110}>🔭</Emoji>
         </Bob>
-        <Heading size={30}>{t.welcome}</Heading>
+        <Heading size={30} center>{t.welcome}</Heading>
         <Txt size={18} tone="muted" style={{ textAlign: "center" }}>
           {t.tagline}
         </Txt>

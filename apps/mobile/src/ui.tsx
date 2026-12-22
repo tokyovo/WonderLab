@@ -54,9 +54,9 @@ export function Txt({
   );
 }
 
-export function Heading({ children, size = 20 }: { children: ReactNode; size?: number }) {
+export function Heading({ children, size = 20, center = false }: { children: ReactNode; size?: number; center?: boolean }) {
   return (
-    <Txt size={size} bold role="header">
+    <Txt size={size} bold role="header" style={{ textAlign: center ? "center" : "auto" }}>
       {children}
     </Txt>
   );
@@ -153,6 +153,8 @@ export function BigButton({
 }) {
   const { theme, play } = useApp();
   const { palette } = theme;
+  // The line color is black in high contrast, which would hide the label.
+  const off = theme.highContrast ? palette.card : palette.line;
   return (
     <Pressable
       testID={testID}
@@ -167,9 +169,9 @@ export function BigButton({
       style={({ pressed }) => [
         styles.big,
         {
-          backgroundColor: disabled ? palette.line : palette.sun,
+          backgroundColor: disabled ? off : palette.sun,
           borderColor: palette.sunInk,
-          borderBottomColor: disabled ? palette.line : theme.highContrast ? palette.sunInk : "#D99A0B",
+          borderBottomColor: disabled ? off : theme.highContrast ? palette.sunInk : "#D99A0B",
           borderWidth: theme.highContrast ? 2 : 0,
           borderBottomWidth: 5,
           transform: [{ translateY: pressed ? 3 : 0 }],
@@ -218,12 +220,12 @@ export function Avatar({ animal, size = 40 }: { animal: Animal; size?: number })
 }
 
 export function Stars({ stars, size = 18 }: { stars: number; size?: number }) {
-  const { locale } = useApp();
+  const { locale, theme } = useApp();
   return (
     <View accessible accessibilityLabel={fill(UI[locale].starsLabel, { n: stars })} style={{ flexDirection: "row", gap: 2 }}>
       {[1, 2, 3].map((n) => (
         <View key={n} style={{ opacity: n <= stars ? 1 : 0.28 }}>
-          <Emoji size={size}>{n <= stars ? "⭐" : "☆"}</Emoji>
+          <Emoji size={size < 30 ? theme.size(size) : size}>{n <= stars ? "⭐" : "☆"}</Emoji>
         </View>
       ))}
     </View>

@@ -46,8 +46,8 @@ export function GrownUpCheck({ onPass }: { onPass: () => void }) {
   return (
     <Card testID="grown-up-check">
       <Emoji size={48}>🦉</Emoji>
-      <Heading size={22}>{t.gateTitle}</Heading>
-      <Txt>{t.gateBody}</Txt>
+      <Heading size={22} center>{t.gateTitle}</Heading>
+      <Txt style={{ textAlign: "center" }}>{t.gateBody}</Txt>
       {wrong ? (
         <View accessibilityLiveRegion="polite" testID="grown-up-wrong">
           <Txt tone="bad">{t.gateWrong}</Txt>

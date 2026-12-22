@@ -27,7 +27,7 @@ export default function PathScreen() {
       <Stack.Screen options={{ title: "" }} />
       <View style={{ alignItems: "center", gap: SPACE.xs }}>
         <Emoji size={72}>{path.icon}</Emoji>
-        <Heading size={26}>{path.name[locale]}</Heading>
+        <Heading size={26} center>{path.name[locale]}</Heading>
         <Txt tone="muted">{fill(t.pathProgress, { n: found, total: path.wonders.length })}</Txt>
       </View>
       {path.wonders.map((wonder) => (

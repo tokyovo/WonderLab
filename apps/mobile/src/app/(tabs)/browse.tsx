@@ -153,6 +153,7 @@ function SearchBox({ value, onChange }: { value: string; onChange: (value: strin
         autoCapitalize="none"
         style={{
           flex: 1,
+          minWidth: 0,
           minHeight: MIN_TOUCH,
           color: palette.ink,
           paddingLeft: SPACE.lg,
@@ -251,7 +252,7 @@ function TopicCard({ topic, locked }: { topic: TopicSummary; locked: boolean }) 
           opacity: pressed ? 0.85 : 1,
         })}
       >
-        <View style={{ width: 104 }}>
+        <View style={{ width: theme.size(104) }}>
           <Illustration svg={topic.illustrationSvg} aspect={1.3} />
         </View>
         <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: theme.size(150), gap: 2 }}>

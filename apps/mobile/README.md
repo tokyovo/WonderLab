@@ -10,7 +10,7 @@ expo-router. The Android package is `com.tokyovo.wonderlab`. It is not
 pnpm install
 pnpm --filter @wonderlab/mobile start       # Expo dev server
 pnpm --filter @wonderlab/mobile export      # Android JS bundle in dist/
-pnpm --filter @wonderlab/mobile test        # API client, cache, state tests
+pnpm --filter @wonderlab/mobile test        # pure logic: player, progress, profiles, API
 ```
 
 The app reads `https://wonderlab.mr-nhatvo.workers.dev/api` by default. To
@@ -39,7 +39,24 @@ Purchases work only in a build installed from a Play test or production
 track. In a sideloaded APK or an emulator without Play, the Plus screen
 says the purchase is unavailable.
 
+## Players and progress
+
+Up to four players share a phone. `src/family.ts` stores them in AsyncStorage
+under `wonderlab.family.v1`, and nothing is sent anywhere. The first launch
+after 0.4.0 turns the old single state into the first player and leaves the
+old key in place.
+
+`src/player.ts` holds the five steps of a wonder, `src/progress.ts` holds
+stars, reviews and curiosity days, and `src/paths.ts` lists the learning
+paths. Settings, Plus and web links open only after the sum in
+`src/grown-up.ts`.
+
 ## Assets
+
+`assets/sounds/*.wav` come from `pnpm --filter @wonderlab/mobile sounds`, which
+builds them from sine waves. `expo-audio` plays them. `app.json` blocks every
+permission it would add, because the app never records or plays in the
+background.
 
 `assets/icon.png`, `assets/adaptive-icon.png`, and `assets/splash-icon.png` are
 generated from the WonderLab mark. To regenerate them, run

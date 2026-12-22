@@ -1,0 +1,21 @@
+# Solves the grown-up check. The sum reads "7 × 14 = ?".
+appId: com.tokyovo.wonderlab
+---
+- extendedWaitUntil:
+    visible:
+      id: "grown-up-check"
+    timeout: 20000
+- copyTextFrom:
+    text: "[0-9]+ × [0-9]+ = .*"
+- evalScript: "${output.sum = maestro.copiedText.match(/[0-9]+/g)}"
+- tapOn:
+    id: "grown-up-answer"
+- inputText: "${String(Number(output.sum[0]) * Number(output.sum[1]))}"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "grown-up-go"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "grown-up-go"

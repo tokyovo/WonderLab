@@ -1,0 +1,31 @@
+# Opens Browse and searches for QUERY. Ends with the card for SLUG on screen.
+appId: com.tokyovo.wonderlab
+---
+- tapOn:
+    id: "tab-browse"
+- extendedWaitUntil:
+    visible:
+      id: "screen-browse"
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "browse-header"
+    direction: UP
+    timeout: 30000
+# The list arrives after the header. Wait for it, so nothing moves mid-tap.
+- extendedWaitUntil:
+    visible:
+      id: "discover-result-count"
+    timeout: 30000
+- tapOn:
+    id: "discover-search-input"
+- eraseText
+- inputText: "${QUERY}"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "topic-card-${SLUG}"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 50
+    centerElement: true

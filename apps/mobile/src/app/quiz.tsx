@@ -45,7 +45,7 @@ function Game({ round, onAgain }: { round: readonly RoundQuestion[]; onAgain: ()
         <Screen testID="quiz-done" edges={["bottom"]}>
           <Emoji size={96}>🏆</Emoji>
           <View accessibilityLiveRegion="polite" style={{ alignItems: "center", gap: SPACE.sm }}>
-            <Heading size={28}>{t.quizDone}</Heading>
+            <Heading size={28} center>{t.quizDone}</Heading>
             <Txt size={20} bold style={{ textAlign: "center" }}>
               {fill(t.quizTeam, { n: turn.score.child + turn.score.grownUp, total: round.length })}
             </Txt>
@@ -71,7 +71,7 @@ function Game({ round, onAgain }: { round: readonly RoundQuestion[]; onAgain: ()
             <Txt size={18} tone="muted">
               {t.quizPass}
             </Txt>
-            <Heading size={28}>{isChild ? child : t.quizGrownUp}</Heading>
+            <Heading size={28} center>{isChild ? child : t.quizGrownUp}</Heading>
           </Card>
         </PopIn>
         <BigButton testID="quiz-ready" label={t.quizReady} onPress={() => move({ type: "ready" })} />

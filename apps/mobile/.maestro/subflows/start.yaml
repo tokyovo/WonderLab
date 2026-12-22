@@ -1,0 +1,29 @@
+# Gets to Home from a cold start. A cleared app asks who is playing first.
+appId: com.tokyovo.wonderlab
+---
+- extendedWaitUntil:
+    visible:
+      id: "welcome-language|screen-home"
+    timeout: 60000
+- runFlow:
+    when:
+      visible:
+        id: "welcome-language"
+    commands:
+      - tapOn:
+          id: "welcome-en"
+      - tapOn:
+          id: "animal-buffalo"
+      - scrollUntilVisible:
+          element:
+            id: "new-player-next"
+          direction: DOWN
+          timeout: 20000
+      - tapOn:
+          id: "new-player-next"
+      - tapOn:
+          id: "age-kids"
+- extendedWaitUntil:
+    visible:
+      id: "screen-home"
+    timeout: 30000

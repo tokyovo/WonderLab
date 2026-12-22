@@ -232,7 +232,7 @@ function GuessStep({ wonder, world, guess, onPick }: { wonder: Wonder; world: Wo
     <View style={{ gap: SPACE.lg }}>
       <View style={{ alignItems: "center", gap: SPACE.sm }}>
         <Bob>
-          <WonderIcon icon={wonder.icon} world={world} size={120} />
+          <WonderIcon icon={wonder.icon} world={world} size={104} />
         </Bob>
         <Txt size={16} bold style={{ color: world.deep, textAlign: "center" }}>
           {wonder.title[locale]}
@@ -271,7 +271,7 @@ function LabStep({
               style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}
             >
               <PopIn key={done ? "done" : "open"}>
-                <Emoji size={22}>{done ? "⭐" : "☆"}</Emoji>
+                <Emoji size={theme.size(20)}>{done ? "⭐" : "☆"}</Emoji>
               </PopIn>
               <Txt size={16} bold={!done} tone={done ? "ok" : "ink"} style={{ flex: 1 }}>
                 {mission.text[locale]}
