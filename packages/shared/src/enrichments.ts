@@ -382,21 +382,21 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
   "great-pyramid": pack({
     vocabulary: [
       vocab("limestone", "limestone", "đá vôi", "A building stone cut near Giza for most of the pyramid.", "Loại đá được khai thác gần Giza để xây phần lớn kim tự tháp."),
-      vocab("ramp", "ramp", "đường dốc", "A sloping path that helped workers raise heavy blocks.", "Lối nghiêng giúp thợ đưa khối đá nặng lên cao."),
+      vocab("ramp", "ramp", "đường dốc", "A sloping path that helped workers raise heavy blocks.", "Lối đi nghiêng giúp thợ đưa các khối đá nặng lên cao."),
       vocab("sledge", "sledge", "xe trượt", "A wooden sled used to drag stone, perhaps over wet sand.", "Tấm trượt bằng gỗ dùng để kéo đá, có thể trên cát ướt."),
     ],
     myth: {
       en: { myth: "The Great Pyramid was built by magic or visitors from space.", reality: "Archaeology shows quarries, tools, worker villages, ramps, and Nile transport. It was a huge human project." },
-      vi: { myth: "Kim tự tháp lớn được xây bằng phép thuật hoặc người ngoài hành tinh.", reality: "Khảo cổ cho thấy mỏ đá, dụng cụ, làng thợ, đường dốc và vận tải sông Nile. Đó là công trình lớn của con người." },
+      vi: { myth: "Kim tự tháp lớn được xây bằng phép thuật hoặc người ngoài hành tinh.", reality: "Các nhà khảo cổ đã tìm thấy mỏ đá, dụng cụ, làng thợ, dấu vết đường dốc và bằng chứng chở đá trên sông Nile. Đó là công trình khổng lồ do con người làm nên." },
     },
     prediction: {
       en: { question: "How were pyramid stones most likely moved?", choices: ["Anti-gravity machines", "Sledges, boats, and ramps", "They grew from seeds"], correctIndex: 1, explanation: "Evidence points to organized labor, sledges, river transport, and ramps." },
-      vi: { question: "Đá kim tự tháp nhiều khả năng được chuyển thế nào?", choices: ["Máy phản trọng lực", "Xe trượt, thuyền và đường dốc", "Đá mọc từ hạt"], correctIndex: 1, explanation: "Bằng chứng chỉ tới lao động có tổ chức, xe trượt, thuyền trên sông và đường dốc." },
+      vi: { question: "Người xưa nhiều khả năng đã chuyển đá xây kim tự tháp bằng gì?", choices: ["Máy phản trọng lực", "Xe trượt, thuyền và đường dốc", "Đá mọc từ hạt"], correctIndex: 1, explanation: "Bằng chứng cho thấy người xưa làm việc có tổ chức, dùng xe trượt, thuyền trên sông và đường dốc." },
     },
     relatedSlugs: ["roman-concrete", "tet-lunar-calendar", "pho-broth-chemistry"],
     prompts: {
       en: ["How would you move a heavy box without a crane?", "Why would a river help a building site?", "What jobs besides lifting stone would workers need?"],
-      vi: ["Không cần cần cẩu, con sẽ chuyển hộp nặng thế nào?", "Vì sao dòng sông giúp công trường?", "Ngoài kéo đá, thợ còn cần những việc gì?"],
+      vi: ["Nếu không có cần cẩu, con sẽ chuyển một chiếc hộp nặng bằng cách nào?", "Vì sao có dòng sông ở gần lại tiện cho công trường?", "Ngoài kéo đá, thợ còn cần những việc gì?"],
     },
     en: {
       kidsQ: "How did people raise millions of stone blocks?",
@@ -408,13 +408,13 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       explorerTry: tryAtHome("Ramp versus lift", ["A toy car or block", "A board"], ["Lift the block straight up.", "Roll or slide it up a board ramp and compare the effort."]),
     },
     vi: {
-      kidsQ: "Người xưa nâng hàng triệu khối đá thế nào?",
-      explorerQ: "Dụng cụ và tuyến đường nào xây kim tự tháp Khufu?",
-      adultQ: "Hậu cần nào làm Giza khả thi?",
-      deepQ: "Ý tưởng đường dốc nào khớp bằng chứng đo đạc và mỏ đá?",
-      open: ["Bố trí đường dốc nào khớp khảo cổ còn lại nhất?", "Bao nhiêu thợ theo mùa, bao nhiêu thợ thường trực?", "Phương pháp đo đạc chính xác đến đâu, và ta biết bằng cách nào?"],
+      kidsQ: "Người xưa nâng hàng triệu khối đá lên cao bằng cách nào?",
+      explorerQ: "Thợ đã dùng dụng cụ nào và đường nào để xây kim tự tháp Khufu?",
+      adultQ: "Cách tổ chức và tiếp tế nào đã giúp xây được kim tự tháp Giza?",
+      deepQ: "Ý tưởng đường dốc nào khớp với bằng chứng từ đo đạc và mỏ đá?",
+      open: ["Kiểu đường dốc nào khớp nhất với những dấu tích còn lại?", "Có bao nhiêu thợ làm theo mùa, bao nhiêu thợ làm quanh năm?", "Người xưa đo đạc chính xác đến đâu, và nhờ đâu ta biết điều đó?"],
       kidsTry: tryAtHome("Kéo hộp trên cát khô và cát ẩm", ["Một hộp nhỏ đáy phẳng, bên trong có vài viên đá", "Sợi dây", "Một khay cát khô", "Một ít nước"], ["Buộc dây vào hộp rồi kéo trên cát khô. Xem cát dồn đống phía trước.", "Trộn một ít nước cho cát ẩm và chắc, ấn phẳng rồi kéo lại. Nhiều nước quá thì kéo lại nặng."]),
-      explorerTry: tryAtHome("Đường dốc so với nhấc thẳng", ["Một xe đồ chơi hoặc khối gỗ", "Một tấm ván"], ["Nhấc khối thẳng lên.", "Lăn hoặc trượt nó lên ván dốc và so sức."]),
+      explorerTry: tryAtHome("Kéo lên dốc hay nhấc thẳng?", ["Một xe đồ chơi hoặc khối gỗ", "Một tấm ván"], ["Nhấc khối thẳng lên.", "Lăn hoặc đẩy nó lên tấm ván dốc. Cách nào nhẹ tay hơn?"]),
     },
   }),
   "roman-concrete": pack({
