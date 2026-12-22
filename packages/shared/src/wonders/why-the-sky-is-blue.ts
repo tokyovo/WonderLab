@@ -21,7 +21,7 @@ export const whyTheSkyIsBlue = defineWonder({
       scene: "sky",
       icon: "☀️",
       sliders: [
-        { name: t("Colour: 400 violet, 460 blue, 700 red", "Màu: 400 tím, 460 xanh lam, 700 đỏ"), icon: "🌈", unit: "nm", min: 400, max: 700, step: 10, start: 680 },
+        { name: t("Color: 400 violet, 460 blue, 700 red", "Màu: 400 tím, 460 xanh lam, 700 đỏ"), icon: "🌈", unit: "nm", min: 400, max: 700, step: 10, start: 680 },
         { name: t("Air to cross: 1 at noon, 38 at sunset", "Không khí phải xuyên qua: trưa 1, hoàng hôn 38"), icon: "🌅", unit: "×", min: 1, max: 38, step: 1, start: 1 },
       ],
       formula: { kind: "product", base: 8_894_400_000, factors: [-4, 1] },
@@ -39,14 +39,14 @@ export const whyTheSkyIsBlue = defineWonder({
     ],
   },
   story: [
-    { icon: "🌈", title: t("White light is a mix", "Ánh sáng trắng là hỗn hợp"), body: t("Sunlight looks white, but every colour of the rainbow is inside it. Each colour is a wave. Blue waves are short and red waves are long.", "Ánh nắng trông trắng, nhưng chứa đủ các màu cầu vồng. Mỗi màu là một loại sóng. Sóng ánh sáng xanh thì ngắn, sóng ánh sáng đỏ thì dài.") },
+    { icon: "🌈", title: t("White light is a mix", "Ánh sáng trắng là hỗn hợp"), body: t("Sunlight looks white, but every color of the rainbow is inside it. Each color is a wave. Blue waves are short and red waves are long.", "Ánh nắng trông trắng, nhưng chứa đủ các màu cầu vồng. Mỗi màu là một loại sóng. Sóng ánh sáng xanh thì ngắn, sóng ánh sáng đỏ thì dài.") },
     { icon: "🏓", title: t("Blue bounces more", "Màu xanh nảy nhiều hơn"), body: t("Air bounces short waves much more than long ones. So blue light comes to your eyes from all over the sky.", "Không khí làm sóng ngắn nảy nhiều hơn hẳn sóng dài. Vì thế ánh sáng xanh đi tới mắt bạn từ khắp bầu trời.") },
     { icon: "🌅", title: t("The long way at sunset", "Đường dài lúc hoàng hôn"), body: t("When the Sun is low, its light crosses up to 38 times more air. Blue bounces away on the long trip. Orange and red reach you.", "Khi Mặt Trời xuống thấp, ánh nắng phải xuyên qua lượng không khí nhiều gấp tới 38 lần. Màu xanh nảy đi mất dọc đường. Màu cam và đỏ thì tới được mắt bạn.") },
     { icon: "💜", title: t("Why not violet?", "Sao trời không tím?"), body: t("Violet bounces even more than blue! But sunlight has less violet in it, and our eyes see violet poorly. So we see a blue sky.", "Ánh sáng tím còn nảy nhiều hơn cả xanh! Nhưng trong ánh nắng có ít tím hơn, và mắt ta nhìn màu tím kém. Vì thế ta thấy trời xanh.") },
   ],
   prove: [
     {
-      question: t("The Moon has no air. What colour is its sky in the daytime?", "Mặt Trăng không có không khí. Ban ngày, bầu trời ở đó màu gì?"),
+      question: t("The Moon has no air. What color is its sky in the daytime?", "Mặt Trăng không có không khí. Ban ngày, bầu trời ở đó màu gì?"),
       choices: [t("Blue", "Xanh"), t("Black", "Đen"), t("White", "Trắng")],
       correct: 1,
       why: t("With no air, nothing bounces the light around the sky.", "Không có không khí thì chẳng có gì làm ánh sáng nảy khắp bầu trời."),

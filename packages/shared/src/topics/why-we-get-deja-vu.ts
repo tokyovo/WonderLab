@@ -59,7 +59,7 @@ export const whyWeGetDejaVu = defineTopic({
       id: "temporal-lobe",
       term: { en: "temporal lobe", vi: "thùy thái dương" },
       explanation: {
-        en: "The part of the brain on each side of the head, near the ears. It helps with memory, hearing, and recognising things.",
+        en: "The part of the brain on each side of the head, near the ears. It helps with memory, hearing, and recognizing things.",
         vi: "Phần não nằm ở hai bên đầu, gần tai. Nó tham gia vào trí nhớ, việc nghe và việc nhận ra sự vật.",
       },
     },
@@ -159,7 +159,7 @@ export const whyWeGetDejaVu = defineTopic({
       explorer: {
         title: "When memory says “familiar” but cannot say why",
         dek: "Déjà vu may happen when the brain's sense of familiarity fires without a matching memory to back it up.",
-        body: "Déjà vu is the uncanny sense that a new moment has happened before, together with the knowledge that it cannot have. Surveys suggest that roughly two-thirds of people, maybe more, have felt it at least once. It is most common in teenagers and young adults, becomes less frequent with age, and tends to show up more when people are tired or stressed.\n\nTo understand it, psychologists split remembering into two parts. Recollection is pulling up details: where you were, who was there, what happened. Familiarity is the quick gut feeling that something is not new, like recognising a face before you remember the name. Usually the two agree. Déjà vu may be what happens when familiarity switches on strongly but recollection finds nothing. Different parts of the temporal lobe seem to handle each job, so they can occasionally fall out of step.\n\nWhy would familiarity fire for something new? Psychologist Anne Cleary tested one idea with virtual reality. People toured computer-made scenes. Later they saw new scenes that looked different but had the same layout, with objects in the same positions. When people could not recall the earlier scene, they were more likely to report déjà vu. In a later study, people in the middle of déjà vu often felt sure they knew which way a path would turn next. Their guesses were no better than chance. Other researchers think déjà vu may be the brain's checking system noticing that a familiar feeling does not fit the facts.",
+        body: "Déjà vu is the uncanny sense that a new moment has happened before, together with the knowledge that it cannot have. Surveys suggest that roughly two-thirds of people, maybe more, have felt it at least once. It is most common in teenagers and young adults, becomes less frequent with age, and tends to show up more when people are tired or stressed.\n\nTo understand it, psychologists split remembering into two parts. Recollection is pulling up details: where you were, who was there, what happened. Familiarity is the quick gut feeling that something is not new, like recognizing a face before you remember the name. Usually the two agree. Déjà vu may be what happens when familiarity switches on strongly but recollection finds nothing. Different parts of the temporal lobe seem to handle each job, so they can occasionally fall out of step.\n\nWhy would familiarity fire for something new? Psychologist Anne Cleary tested one idea with virtual reality. People toured computer-made scenes. Later they saw new scenes that looked different but had the same layout, with objects in the same positions. When people could not recall the earlier scene, they were more likely to report déjà vu. In a later study, people in the middle of déjà vu often felt sure they knew which way a path would turn next. Their guesses were no better than chance. Other researchers think déjà vu may be the brain's checking system noticing that a familiar feeling does not fit the facts.",
         keyTakeaways: [
           "Déjà vu is common, peaks in teens and young adults, and is more likely when tired or stressed.",
           "It may happen when the feeling of familiarity fires without a matching memory.",
@@ -204,7 +204,7 @@ export const whyWeGetDejaVu = defineTopic({
         quiz: {
           question: "In Anne Cleary's virtual reality studies, what made déjà vu more likely?",
           choices: [
-            "Seeing a scene in very bright colours",
+            "Seeing a scene in very bright colors",
             "A new scene whose layout matched one people could not recall",
             "Being told the scene was famous",
           ],
@@ -224,7 +224,7 @@ export const whyWeGetDejaVu = defineTopic({
           "A frontal-monitoring account treats déjà vu as an error being caught, and the accounts may be complementary.",
         ],
         didYouKnow:
-          "Some people with memory disorders have described persistent “déjà vécu,” a sense of having already lived through almost everything. One reportedly stopped watching television because every programme seemed like a repeat.",
+          "Some people with memory disorders have described persistent “déjà vécu,” a sense of having already lived through almost everything. One reportedly stopped watching television because every program seemed like a repeat.",
         quiz: {
           question: "What did the 2018 prediction study find about déjà vu?",
           choices: [

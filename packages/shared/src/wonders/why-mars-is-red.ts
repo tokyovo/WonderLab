@@ -7,7 +7,7 @@ export const whyMarsIsRed = defineWonder({
   title: t("Paint a Planet Red", "Nhuộm đỏ một hành tinh"),
   hook: t("Start with gray rock. Can you turn it into Mars?", "Bắt đầu từ đá xám. Bạn có biến nó thành sao Hỏa được không?"),
   guess: {
-    question: t("A rover drills into a rock on red Mars. What colour is the powder that comes out?", "Xe tự hành khoan vào một tảng đá trên sao Hỏa đỏ rực. Bột đá chui ra có màu gì?"),
+    question: t("A rover drills into a rock on red Mars. What color is the powder that comes out?", "Xe tự hành khoan vào một tảng đá trên sao Hỏa đỏ rực. Bột đá chui ra có màu gì?"),
     choices: [t("Bright red", "Đỏ tươi"), t("Rusty orange", "Cam như gỉ sắt"), t("Gray", "Xám")],
     correct: 2,
     why: t("Many Mars rocks are gray inside. The red is mostly a thin coat of dust on top.", "Nhiều tảng đá sao Hỏa có ruột màu xám. Màu đỏ phần lớn chỉ là lớp bụi mỏng bên ngoài."),
@@ -40,7 +40,7 @@ export const whyMarsIsRed = defineWonder({
     missions: [
       { text: t("Make the gray rock rust", "Làm cho đá xám bị gỉ đỏ"), goal: { kind: "result", index: 2 } },
       { text: t("Spread red dust over the whole planet", "Phủ bụi đỏ khắp hành tinh"), goal: { kind: "result", index: 3 } },
-      { text: t("Keep the planet red, but find the colour hiding below", "Giữ hành tinh màu đỏ, nhưng tìm ra màu nấp bên dưới"), goal: { kind: "result", index: 7 } },
+      { text: t("Keep the planet red, but find the color hiding below", "Giữ hành tinh màu đỏ, nhưng tìm ra màu nấp bên dưới"), goal: { kind: "result", index: 7 } },
     ],
   },
   story: [
@@ -60,7 +60,7 @@ export const whyMarsIsRed = defineWonder({
       question: t("The rocks are gray inside. So why does all of Mars look red?", "Đá bên trong màu xám. Vậy sao cả sao Hỏa trông đỏ?"),
       choices: [t("Red light shines from the Sun", "Mặt Trời chiếu ánh sáng đỏ"), t("Wind spread red dust on top", "Gió rải bụi đỏ lên trên"), t("Its ground is burning hot", "Mặt đất nóng như lửa")],
       correct: 1,
-      why: t("A thin coat of dust is enough to colour a planet. Mars is really very cold.", "Chỉ một lớp bụi mỏng là đủ đổi màu cả hành tinh. Thật ra sao Hỏa rất lạnh."),
+      why: t("A thin coat of dust is enough to color a planet. Mars is really very cold.", "Chỉ một lớp bụi mỏng là đủ đổi màu cả hành tinh. Thật ra sao Hỏa rất lạnh."),
     },
   ],
   badge: t("Red Planet Painter", "Họa sĩ hành tinh đỏ"),

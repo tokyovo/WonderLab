@@ -32,7 +32,7 @@ export const whyBridgesStand = defineWonder({
     },
     missions: [
       { text: t("Make a firm bridge", "Làm một cây cầu vững chắc"), goal: { kind: "band", index: 0 } },
-      { text: t("Keep it firm over a gap of 5 metres or more", "Giữ cầu vững khi hai trụ cách nhau từ 5 mét"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 5 }] } },
+      { text: t("Keep it firm over a gap of 5 meters or more", "Giữ cầu vững khi hai trụ cách nhau từ 5 mét"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 5 }] } },
       { text: t("Hold 4 children on a plank of 4 cm or thinner", "Đỡ 4 bạn trên tấm ván dày không quá 4 cm"), goal: { kind: "band", index: 0, where: [{ slider: 1, max: 4 }, { slider: 2, min: 4 }] } },
     ],
   },

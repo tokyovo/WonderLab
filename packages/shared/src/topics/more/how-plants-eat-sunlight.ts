@@ -144,7 +144,7 @@ export const howPlantsEatSunlight = defineTopic({
         tryAtHome: {
           title: "Cover part of a leaf",
           materials: ["A potted plant with big leaves", "A strip of dark paper", "Two paper clips", "A sunny window"],
-          steps: ["Clip the dark paper over part of one leaf, on both sides.", "Leave the plant in the window and water it as usual for one to two weeks.", "Take off the paper and compare the colours. The covered part often looks paler, because a leaf needs light to keep its chlorophyll."],
+          steps: ["Clip the dark paper over part of one leaf, on both sides.", "Leave the plant in the window and water it as usual for one to two weeks.", "Take off the paper and compare the colors. The covered part often looks paler, because a leaf needs light to keep its chlorophyll."],
         },
       },
       adult: {

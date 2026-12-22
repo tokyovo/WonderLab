@@ -50,12 +50,12 @@ export const howFireworksGetColors = defineTopic({
     {
       id: "wavelength",
       term: { en: "wavelength", vi: "bước sóng" },
-      explanation: { en: "The distance from one wave crest to the next. For light, it decides the colour.", vi: "Khoảng cách giữa hai đỉnh sóng liền nhau. Với ánh sáng, bước sóng quyết định màu sắc." },
+      explanation: { en: "The distance from one wave crest to the next. For light, it decides the color.", vi: "Khoảng cách giữa hai đỉnh sóng liền nhau. Với ánh sáng, bước sóng quyết định màu sắc." },
     },
     {
       id: "firework-star",
       term: { en: "firework star", vi: "viên sao pháo hoa" },
-      explanation: { en: "A small pellet inside a firework. Each one burns as a single dot of colour in the sky.", vi: "Viên nhỏ bên trong quả pháo hoa. Mỗi viên cháy thành một chấm màu trên trời." },
+      explanation: { en: "A small pellet inside a firework. Each one burns as a single dot of color in the sky.", vi: "Viên nhỏ bên trong quả pháo hoa. Mỗi viên cháy thành một chấm màu trên trời." },
     },
     {
       id: "incandescence",
@@ -65,8 +65,8 @@ export const howFireworksGetColors = defineTopic({
   ],
   mythReality: {
     en: {
-      myth: "Firework colours come from paint or dye.",
-      reality: "Dye would simply burn. The colours are light given off by hot metal compounds: strontium for red, barium for green, sodium for yellow and copper for blue.",
+      myth: "Firework colors come from paint or dye.",
+      reality: "Dye would simply burn. The colors are light given off by hot metal compounds: strontium for red, barium for green, sodium for yellow and copper for blue.",
     },
     vi: {
       myth: "Màu pháo hoa là do sơn hoặc phẩm màu.",
@@ -75,7 +75,7 @@ export const howFireworksGetColors = defineTopic({
   },
   prediction: {
     en: {
-      question: "Guess first: which firework colour is the hardest to make well?",
+      question: "Guess first: which firework color is the hardest to make well?",
       choices: ["Yellow", "Red", "Blue"],
       correctIndex: 2,
       explanation: "The copper compound that shines blue breaks apart if the flame gets too hot.",
@@ -89,7 +89,7 @@ export const howFireworksGetColors = defineTopic({
   },
   coReadPrompts: {
     en: [
-      "Which firework colour do you like best? Which metal makes it?",
+      "Which firework color do you like best? Which metal makes it?",
       "Why do we see the flash first and hear the bang later?",
       "Why should fireworks be left to trained people?",
     ],
@@ -102,12 +102,12 @@ export const howFireworksGetColors = defineTopic({
   content: {
     en: {
       kids: {
-        title: "How do fireworks get their colours?",
-        dek: "Hot metals glow, and each one has its own colour.",
-        body: "Whoosh! Red, green and gold fill the sky. Is it paint? No. It's metal!\n\nInside a firework are little pellets called stars. They have different metals in them. When they get super hot, each metal glows in its own colour. Strontium glows red. Barium glows green. Sodium glows yellow. Copper glows blue.\n\nWant purple? Mix the metals for red and blue.\n\nFireworks are very hot and can hurt people. So trained teams set them off, and we watch from far away.",
+        title: "How do fireworks get their colors?",
+        dek: "Hot metals glow, and each one has its own color.",
+        body: "Whoosh! Red, green and gold fill the sky. Is it paint? No. It's metal!\n\nInside a firework are little pellets called stars. They have different metals in them. When they get super hot, each metal glows in its own color. Strontium glows red. Barium glows green. Sodium glows yellow. Copper glows blue.\n\nWant purple? Mix the metals for red and blue.\n\nFireworks are very hot and can hurt people. So trained teams set them off, and we watch from far away.",
         keyTakeaways: [
-          "Hot metals make firework colours.",
-          "Each metal has its own colour.",
+          "Hot metals make firework colors.",
+          "Each metal has its own color.",
           "Fireworks are for trained people. We watch from far away.",
         ],
         didYouKnow: "Table salt has sodium in it, the same metal that makes fireworks yellow.",
@@ -120,30 +120,30 @@ export const howFireworksGetColors = defineTopic({
         previewQuestion: "What's hiding inside a firework to make it red?",
         tryAtHome: {
           title: "Fireworks in a glass",
-          materials: ["A tall glass of water", "Two spoons of cooking oil", "Food colouring", "A small bowl", "A fork"],
+          materials: ["A tall glass of water", "Two spoons of cooking oil", "Food coloring", "A small bowl", "A fork"],
           steps: [
-            "Put the oil in the bowl. Add a few drops of two or three colours.",
+            "Put the oil in the bowl. Add a few drops of two or three colors.",
             "Stir gently with the fork to break the drops into tiny beads.",
             "Pour the oil slowly onto the water. Wait and watch.",
-            "The colour beads sink out of the oil and burst into streamers in the water. No fire needed!",
+            "The color beads sink out of the oil and burst into streamers in the water. No fire needed!",
           ],
         },
       },
       explorer: {
         title: "Every metal signs its name in light",
-        dek: "Electrons jump up, fall back, and leave a colour behind.",
-        body: "A firework shell carries dozens of small pellets called stars. Each star holds fuel, something that supplies oxygen, and a metal compound that makes the colour. When the shell bursts, the stars light and fly outwards. Every dot you see is one burning star.\n\nWhere does the colour come from? Heat gives extra energy to electrons in the metal, and they jump to a higher level. They can't stay there. As they drop back, they let the energy go as light. The size of the drop sets the colour, and each metal has its own set of drops. So strontium gives red, barium green, sodium yellow and copper blue.\n\nGold sparks are different. They are bits of iron or charcoal that shine simply because they are hot, like glowing coals.\n\nBlue is the hardest. The copper compound that makes it falls apart in a flame that is too hot, so the makers have to get the heat just right.",
+        dek: "Electrons jump up, fall back, and leave a color behind.",
+        body: "A firework shell carries dozens of small pellets called stars. Each star holds fuel, something that supplies oxygen, and a metal compound that makes the color. When the shell bursts, the stars light and fly outwards. Every dot you see is one burning star.\n\nWhere does the color come from? Heat gives extra energy to electrons in the metal, and they jump to a higher level. They can't stay there. As they drop back, they let the energy go as light. The size of the drop sets the color, and each metal has its own set of drops. So strontium gives red, barium green, sodium yellow and copper blue.\n\nGold sparks are different. They are bits of iron or charcoal that shine simply because they are hot, like glowing coals.\n\nBlue is the hardest. The copper compound that makes it falls apart in a flame that is too hot, so the makers have to get the heat just right.",
         keyTakeaways: [
           "Each dot in a firework is one burning star.",
           "Electrons that fall back to a lower level give off light.",
           "Blue is hard because its copper compound breaks up when too hot.",
         ],
-        didYouKnow: "Early fireworks came from China more than a thousand years ago. They had no reds, greens or blues. Bright colours arrived in the 1830s, when Italian makers changed the recipe.",
+        didYouKnow: "Early fireworks came from China more than a thousand years ago. They had no reds, greens or blues. Bright colors arrived in the 1830s, when Italian makers changed the recipe.",
         quiz: {
           question: "Why does strontium always glow red and barium green?",
           choices: ["Strontium is hotter", "Their electrons make drops of different sizes", "They are painted that way"],
           correctIndex: 1,
-          explanation: "The size of the energy drop sets the colour of the light, and it differs from metal to metal.",
+          explanation: "The size of the energy drop sets the color of the light, and it differs from metal to metal.",
         },
         previewQuestion: "How can light tell you which metal is burning?",
         tryAtHome: {
@@ -151,22 +151,22 @@ export const howFireworksGetColors = defineTopic({
           materials: ["An old CD or DVD", "A dark room", "Different lamps and a phone screen"],
           steps: [
             "Never use the Sun for this. Turn on one lamp in the dark room.",
-            "Tilt the shiny side of the disc until you see bands of colour from the lamp.",
-            "Try another kind of lamp, then the white screen of a phone. Are any colours missing or brighter?",
+            "Tilt the shiny side of the disc until you see bands of color from the lamp.",
+            "Try another kind of lamp, then the white screen of a phone. Are any colors missing or brighter?",
             "Draw what you see. Scientists split light in a similar way to find out which elements made it.",
           ],
         },
       },
       adult: {
-        title: "The chemistry of a coloured sky",
-        dek: "Firework colours are atoms and molecules giving energy back as light, and the best of them depend on careful control of heat.",
+        title: "The chemistry of a colored sky",
+        dek: "Firework colors are atoms and molecules giving energy back as light, and the best of them depend on careful control of heat.",
         body: "An aerial shell is lifted by black powder, a mixture whose basic ingredients go back to Chinese alchemists more than a thousand years ago. A timed fuse then sets off the burst, which lights the stars and throws them outwards. How the stars are packed shapes the pattern you see.\n\nColour comes in two ways. The first is incandescence: solid particles glow because they are hot. That gives golds from iron and charcoal, and bright whites from metals such as magnesium. The second is luminescence. Heat lifts electrons in atoms or molecules to higher energy levels, and they return by giving off light of particular wavelengths. Strontium compounds shine red, barium green, sodium yellow and copper blue. Strontium and copper together give purple.\n\nHeat has to be controlled. The copper compound that glows blue is unstable at high temperatures. Too hot and the blue is lost, too cool and it is dim. That is why people in the trade judge a display by its blues.\n\nThe beauty has costs. Smoke from displays can contain harmful metal compounds, and chemists are working on cleaner recipes. The danger of burns and blasts is real too. In Vietnam, exploding fireworks are banned for private use. Adults may use only approved fireworks that make no bang, on certain occasions, and must buy them from licensed sellers. Leave the big ones to the professionals and enjoy the view.",
         keyTakeaways: [
-          "Gold and white sparks glow from heat, while other colours come from electrons changing level.",
+          "Gold and white sparks glow from heat, while other colors come from electrons changing level.",
           "A good blue needs a flame that is neither too hot nor too cool.",
           "In Vietnam, exploding fireworks are banned for private use.",
         ],
-        didYouKnow: "The same idea works far beyond fireworks. The colours of a flame can tell a chemist which metals are in a sample.",
+        didYouKnow: "The same idea works far beyond fireworks. The colors of a flame can tell a chemist which metals are in a sample.",
         quiz: {
           question: "Which effect gives gold sparks from iron?",
           choices: ["A yellow dye", "Light bouncing off smoke", "Incandescence, glowing from heat"],
@@ -176,20 +176,20 @@ export const howFireworksGetColors = defineTopic({
         previewQuestion: "Why do experts judge a fireworks show by its blues?",
       },
       deep_dive: {
-        title: "Flame spectra under time pressure: the physics of pyrotechnic colour",
+        title: "Flame spectra under time pressure: the physics of pyrotechnic color",
         dek: "Molecular emitters, chlorine donors and a narrow temperature window decide whether a star looks red, green, blue or washed-out white.",
-        body: "A pyrotechnic star has to be a fuel, an oxygen supply and a lamp all at once. Its oxidizer, usually a nitrate, chlorate or perchlorate, feeds the combustion of a fuel. The heat evaporates a small amount of a metal compound into the flame, and that vapour emits the colour. Around the 1830s, Italian makers began to use potassium chlorate. It burned hotter than nitrate, at about 2,000 °C against 1,700 °C, and it opened the way to bright metal colours.\n\nThe emitters are often molecules, not bare atoms. Sodium is the simple case: its atoms give an intense yellow line at 589 nanometres. It is so strong that slight sodium contamination can spoil other colours. Green comes mainly from barium monochloride, BaCl, in a range of about 511 to 533 nanometres. That species isn't stable enough to pack into a star, so it has to form in the flame from a barium salt and a source of chlorine. Red comes from strontium compounds at about 600 to 646 nanometres. Blue comes from copper with chlorine, in a broad region of about 460 to 530 nanometres.\n\nTemperature creates a dilemma. Brightness rises steeply with heat, but copper chloride breaks up at high temperatures and its blue disappears. Hot solid particles add another problem: they radiate over a wide range and wash the colour out towards white. A good blue therefore needs a fairly cool flame that is still bright enough to stand out against a dark sky.\n\nMixed colours rely on the eye. Purple has no single emitter here. It combines red light from strontium and blue from copper, and the balance is easy to upset.\n\nCleaner chemistry is now a goal. Chlorine-rich mixtures can leave harmful products, and barium compounds are toxic. Researchers have reported chlorine-free red flames and have used boron carbide in place of barium for green. Deep forest green and ocean colours remain hard to reach.",
+        body: "A pyrotechnic star has to be a fuel, an oxygen supply and a lamp all at once. Its oxidizer, usually a nitrate, chlorate or perchlorate, feeds the combustion of a fuel. The heat evaporates a small amount of a metal compound into the flame, and that vapor emits the color. Around the 1830s, Italian makers began to use potassium chlorate. It burned hotter than nitrate, at about 2,000 °C against 1,700 °C, and it opened the way to bright metal colors.\n\nThe emitters are often molecules, not bare atoms. Sodium is the simple case: its atoms give an intense yellow line at 589 nanometers. It is so strong that slight sodium contamination can spoil other colors. Green comes mainly from barium monochloride, BaCl, in a range of about 511 to 533 nanometers. That species isn't stable enough to pack into a star, so it has to form in the flame from a barium salt and a source of chlorine. Red comes from strontium compounds at about 600 to 646 nanometers. Blue comes from copper with chlorine, in a broad region of about 460 to 530 nanometers.\n\nTemperature creates a dilemma. Brightness rises steeply with heat, but copper chloride breaks up at high temperatures and its blue disappears. Hot solid particles add another problem: they radiate over a wide range and wash the color out towards white. A good blue therefore needs a fairly cool flame that is still bright enough to stand out against a dark sky.\n\nMixed colors rely on the eye. Purple has no single emitter here. It combines red light from strontium and blue from copper, and the balance is easy to upset.\n\nCleaner chemistry is now a goal. Chlorine-rich mixtures can leave harmful products, and barium compounds are toxic. Researchers have reported chlorine-free red flames and have used boron carbide in place of barium for green. Deep forest green and ocean colors remain hard to reach.",
         keyTakeaways: [
-          "Many firework colours come from short-lived molecules such as BaCl that form in the flame.",
+          "Many firework colors come from short-lived molecules such as BaCl that form in the flame.",
           "Brightness wants heat, but copper's blue emitter breaks up when it is hot.",
           "Cleaner recipes aim to avoid chlorine and barium.",
         ],
         didYouKnow: "Boron carbide was long dismissed as inert. In 2011, a US Army team found that it could help to replace barium in green flames.",
         quiz: {
-          question: "Why does a trace of sodium trouble makers of other colours?",
+          question: "Why does a trace of sodium trouble makers of other colors?",
           choices: ["Its yellow light is so strong that it can swamp them", "It cools the flame to ice", "It turns copper into iron"],
           correctIndex: 0,
-          explanation: "Sodium's yellow line is very intense, so even small amounts can shift the colour we see.",
+          explanation: "Sodium's yellow line is very intense, so even small amounts can shift the color we see.",
         },
         previewQuestion: "How can a molecule that doesn't survive on a shelf light up the sky?",
         openQuestions: [

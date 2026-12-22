@@ -44,7 +44,7 @@ export const auroraLights = defineWonder({
   story: [
     { icon: "☀️", title: t("A wind from the Sun", "Cơn gió từ Mặt Trời"), body: t("The Sun blows out tiny particles all the time. Some of them reach Earth and crash into the air high above us.", "Mặt Trời lúc nào cũng thổi ra những hạt tí hon. Một số hạt tới Trái Đất và va vào không khí ở rất cao phía trên ta.") },
     { icon: "💡", title: t("The air lights up", "Không khí bừng sáng"), body: t("Each hit gives the gas some extra energy. The gas lets it go again as a tiny flash of light. Billions of flashes make a curtain.", "Mỗi cú va cho khí thêm chút năng lượng. Khí nhả năng lượng ấy ra thành một đốm sáng nhỏ. Hàng tỉ đốm sáng tạo nên tấm rèm.") },
-    { icon: "🎨", title: t("Height changes the colour", "Độ cao đổi màu"), body: t("The same oxygen glows green lower down and red above about 200 kilometres. Nitrogen can add blue, and a pink edge at the bottom.", "Cùng là oxy, nhưng ở thấp thì sáng xanh lục, còn trên khoảng 200 kilômét thì sáng đỏ. Nitơ góp thêm màu xanh lam và viền hồng ở dưới cùng.") },
+    { icon: "🎨", title: t("Height changes the color", "Độ cao đổi màu"), body: t("The same oxygen glows green lower down and red above about 200 kilometers. Nitrogen can add blue, and a pink edge at the bottom.", "Cùng là oxy, nhưng ở thấp thì sáng xanh lục, còn trên khoảng 200 kilômét thì sáng đỏ. Nitơ góp thêm màu xanh lam và viền hồng ở dưới cùng.") },
     { icon: "🧲", title: t("Earth steers them", "Trái Đất lái chúng đi"), body: t("Earth is like a giant magnet. It guides many particles toward the far north and the far south. So that is where the lights dance most.", "Trái Đất giống như một nam châm khổng lồ. Nó dẫn nhiều hạt về phía hai cực. Vì thế cực quang hay xuất hiện nhất ở đó.") },
   ],
   prove: [
@@ -62,7 +62,7 @@ export const auroraLights = defineWonder({
     },
   ],
   badge: t("Aurora Artist", "Họa sĩ cực quang"),
-  together: t("Look up photos of auroras with a grown-up. Find green, red and pink. Then draw your own curtain and put each colour at its right height.", "Cùng người lớn tìm ảnh cực quang. Hãy tìm màu xanh lục, đỏ và hồng. Rồi vẽ tấm rèm của bạn, đặt mỗi màu đúng độ cao."),
+  together: t("Look up photos of auroras with a grown-up. Find green, red and pink. Then draw your own curtain and put each color at its right height.", "Cùng người lớn tìm ảnh cực quang. Hãy tìm màu xanh lục, đỏ và hồng. Rồi vẽ tấm rèm của bạn, đặt mỗi màu đúng độ cao."),
   sources: [
     { title: "NASA: Auroras", url: "https://science.nasa.gov/sun/auroras/" },
     { title: "NOAA Space Weather Prediction Center: Aurora Tutorial", url: "https://www.spaceweather.gov/content/aurora-tutorial" },

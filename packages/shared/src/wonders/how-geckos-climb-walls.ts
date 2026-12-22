@@ -53,7 +53,7 @@ export const howGeckosClimbWalls = defineWonder({
     },
     {
       question: t("Engineers want gecko tape. What should they copy?", "Kỹ sư muốn làm băng dính kiểu tắc kè. Họ nên bắt chước điều gì?"),
-      choices: [t("The gecko's green colour", "Màu da của tắc kè"), t("A thick layer of slime", "Một lớp nhớt dày"), t("Lots of tiny split hairs", "Rất nhiều sợi lông nhỏ chẻ ngọn")],
+      choices: [t("The gecko's green color", "Màu da của tắc kè"), t("A thick layer of slime", "Một lớp nhớt dày"), t("Lots of tiny split hairs", "Rất nhiều sợi lông nhỏ chẻ ngọn")],
       correct: 2,
       why: t("The size and shape of the tips do the work, not a sticky liquid.", "Kích thước và hình dạng đầu lông tạo nên độ bám, chứ không phải chất lỏng dính."),
     },

@@ -18,7 +18,7 @@ export const howAngkorManagedWater = defineWonder({
       scene: "canal",
       icon: "🛕",
       sliders: [
-        { name: t("Drop for every kilometre", "Độ dốc: mỗi km thấp xuống"), icon: "📐", unit: "cm", min: 2, max: 40, step: 2, start: 4 },
+        { name: t("Drop for every kilometer", "Độ dốc: mỗi km thấp xuống"), icon: "📐", unit: "cm", min: 2, max: 40, step: 2, start: 4 },
         { name: t("How deep the water is", "Mực nước trong kênh"), icon: "🌧️", unit: "m", min: 0.5, max: 4, step: 0.5, start: 1 },
       ],
       formula: { kind: "product", base: 0.1265, factors: [0.5, 0.667] },

@@ -7,7 +7,7 @@ export const bloodFallsAntarctica = defineWonder({
   title: t("Make Blood Falls", "Bí mật Thác Máu"),
   hook: t("A glacier drips red, but it isn't blood. Find the recipe!", "Sông băng nhỏ giọt đỏ mà không phải máu. Hãy tìm công thức!"),
   guess: {
-    question: t("Deep under the ice, before it comes out, what colour is the water of Blood Falls?", "Khi còn nằm sâu dưới lớp băng, nước của Thác Máu có màu gì?"),
+    question: t("Deep under the ice, before it comes out, what color is the water of Blood Falls?", "Khi còn nằm sâu dưới lớp băng, nước của Thác Máu có màu gì?"),
     choices: [t("Red as blood", "Đỏ như máu"), t("Clear", "Trong suốt"), t("Black", "Đen")],
     correct: 1,
     why: t("The iron in it is hidden while there is no air. It only turns red outside.", "Khi không có không khí, sắt trong nước không lộ màu. Ra ngoài nước mới hóa đỏ."),
@@ -49,7 +49,7 @@ export const bloodFallsAntarctica = defineWonder({
   ],
   prove: [
     {
-      question: t("You could keep all air away from the water of Blood Falls. What colour would it be?", "Nếu giữ nước của Thác Máu không gặp chút không khí nào, nó sẽ có màu gì?"),
+      question: t("You could keep all air away from the water of Blood Falls. What color would it be?", "Nếu giữ nước của Thác Máu không gặp chút không khí nào, nó sẽ có màu gì?"),
       choices: [t("Even redder", "Đỏ hơn nữa"), t("Green", "Xanh lục"), t("It would stay clear", "Nó vẫn trong")],
       correct: 2,
       why: t("Iron needs oxygen to rust. No air, no red.", "Sắt cần oxy mới gỉ. Không có không khí thì không có màu đỏ."),

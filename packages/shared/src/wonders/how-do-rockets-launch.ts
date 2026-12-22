@@ -23,7 +23,7 @@ export const howDoRocketsLaunch = defineWonder({
   },
   story: [
     { icon: "🔥", title: t("Push down, go up", "Đẩy xuống, bay lên"), body: t("The engine throws hot gas down very fast. The gas pushes back and the rocket goes up.", "Động cơ phụt khí nóng xuống rất nhanh. Khí đẩy ngược lại và tên lửa bay lên.") },
-    { icon: "🛢️", title: t("Fuel is heavy", "Nhiên liệu rất nặng"), body: t("More fuel burns for longer, but the engines must lift it first. Rocket builders look for the right balance.", "Nhiều nhiên liệu thì cháy lâu hơn, nhưng động cơ phải nhấc được nó trước đã. Người chế tạo phải tìm sự cân bằng.") },
+    { icon: "🛢️", title: t("Fuel is heavy", "Nhiên liệu rất nặng"), body: t("More fuel burns for longer, but the engines must lift it first. Rocket builders look for the right balance. (Our lab leaves out the drag of the air.)", "Nhiều nhiên liệu thì cháy lâu hơn, nhưng động cơ phải nhấc được nó trước đã. Người chế tạo phải tìm sự cân bằng. (Trò chơi này bỏ qua sức cản của không khí.)") },
     { icon: "🪶", title: t("Lighter every second", "Nhẹ dần từng giây"), body: t("As fuel burns away, the rocket gets lighter and speeds up. Big rockets drop their empty parts too.", "Nhiên liệu cháy dần, tên lửa nhẹ đi và tăng tốc. Tên lửa lớn còn thả bỏ những phần đã cạn.") },
     { icon: "🛰️", title: t("Up is not enough", "Bay lên thôi chưa đủ"), body: t("To stay in space, a rocket must also race sideways at about 28,000 km an hour. Then it keeps falling around the Earth.", "Muốn ở lại vũ trụ, tên lửa còn phải lao ngang khoảng 28.000 km mỗi giờ. Khi đó nó cứ rơi vòng quanh Trái Đất.") },
   ],
@@ -42,7 +42,7 @@ export const howDoRocketsLaunch = defineWonder({
     },
   ],
   badge: t("Space Engineer", "Kỹ sư vũ trụ"),
-  together: t("Blow up a balloon and let it go. Which way does the air go, and which way does the balloon go?", "Thổi một quả bóng bay rồi thả ra. Không khí bay về phía nào, còn quả bóng bay về phía nào?"),
+  together: t("Ask a grown-up to blow up a balloon, then let it go. Which way does the air go, and which way does the balloon go?", "Nhờ người lớn thổi một quả bóng bay rồi bạn thả ra. Không khí bay về phía nào, còn quả bóng bay về phía nào?"),
   sources: [
     { title: "NASA Glenn: Rocket Principles", url: "https://www.grc.nasa.gov/www/k-12/rocket/TRCRocket/rocket_principles.html" },
     { title: "NASA Glenn: Ideal Rocket Equation", url: "https://www.grc.nasa.gov/www/k-12/rocket/rktpow.html" },

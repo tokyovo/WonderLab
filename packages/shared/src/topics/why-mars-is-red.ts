@@ -82,7 +82,7 @@ export const whyMarsIsRed = defineTopic({
     en: {
       myth: "Mars is red because it is a hot, fiery planet.",
       reality:
-        "Mars is a cold desert, with an average temperature far below freezing. Its colour comes from rust-like iron minerals in a coat of fine dust. Rovers that drill a few centimetres down usually find gray rock.",
+        "Mars is a cold desert, with an average temperature far below freezing. Its color comes from rust-like iron minerals in a coat of fine dust. Rovers that drill a few centimeters down usually find gray rock.",
     },
     vi: {
       myth: "Sao Hỏa màu đỏ vì nó nóng rực như lửa.",
@@ -92,7 +92,7 @@ export const whyMarsIsRed = defineTopic({
   },
   prediction: {
     en: {
-      question: "Guess first: what gives Mars its red colour?",
+      question: "Guess first: what gives Mars its red color?",
       choices: [
         "Hot lava glowing on the surface",
         "Red plants covering the ground",
@@ -117,7 +117,7 @@ export const whyMarsIsRed = defineTopic({
   coReadPrompts: {
     en: [
       "Have you seen something rusty, like an old nail or gate? How is it like Mars?",
-      "If you stood on Mars at sunset, what colours would you see in the sky?",
+      "If you stood on Mars at sunset, what colors would you see in the sky?",
       "Why might scientists want to bring a scoop of Martian dust back to Earth?",
     ],
     vi: [
@@ -130,7 +130,7 @@ export const whyMarsIsRed = defineTopic({
     en: {
       kids: {
         title: "Why is Mars red?",
-        dek: "Mars is covered in fine, rusty dust, the same colour you see on an old iron nail.",
+        dek: "Mars is covered in fine, rusty dust, the same color you see on an old iron nail.",
         body: "On a clear night you might spot Mars as a small orange-red dot. In Vietnamese its name, sao Hỏa, means the fire star. But Mars is really a cold, dry desert. Its rocks have lots of iron in them, and some of that iron has rusted. Rust is what turns an old nail or gate red-brown.\n\nThe rusty part is mostly dust. Mars dust is finer than flour, and it covers almost everything like a blanket. Strong winds lift it high into the air. Sometimes a dust storm grows so big that it wraps around the whole planet!\n\nUnder the dust, many rocks are dark gray. When a rover drilled into a Martian rock, the powder that came out was gray, not red. So Mars is red on the outside, like a cake with a thin layer of red icing. The floating dust even changes the sky. On Mars, the daytime sky is a soft yellowy brown.",
         keyTakeaways: [
           "Mars dust has rusty iron in it, which makes it look red.",
@@ -151,7 +151,7 @@ export const whyMarsIsRed = defineTopic({
             "The iron in Mars dust has joined with oxygen, a lot like the rust on an old nail.",
         },
         previewQuestion:
-          "Guess: if you brushed away the red dust on Mars, what colour would the rock underneath be?",
+          "Guess: if you brushed away the red dust on Mars, what color would the rock underneath be?",
         tryAtHome: {
           title: "Make a Mars tray",
           materials: [
@@ -162,7 +162,7 @@ export const whyMarsIsRed = defineTopic({
           ],
           steps: [
             "Put the tray on some old newspaper. With a grown-up, shake a very thin layer of cinnamon through the sieve until the whole tray looks red-brown.",
-            "Roll the toy car across the tray. Look at the tracks. What colour peeks through?",
+            "Roll the toy car across the tray. Look at the tracks. What color peeks through?",
             "The wheels push the thin dust aside and show the dark tray underneath. Rover tracks on Mars do the same thing.",
             "Do not blow on the cinnamon or sniff it, because it stings eyes and noses.",
           ],
@@ -170,17 +170,17 @@ export const whyMarsIsRed = defineTopic({
       },
       explorer: {
         title: "Rusty dust and a butterscotch sky",
-        dek: "A thin coat of iron-rich dust, carried by Martian winds, colours both the ground and the sky.",
-        body: "Mars is built mostly from basalt, a dark gray volcanic rock rich in iron. Over billions of years, some of that iron reacted and became iron oxides, the same family of chemicals as rust. Meteorite impacts, wind, and big swings between day and night temperatures broke the rusty material into dust finer than flour. That dust now covers much of the planet, but in many places it is only a thin layer. Rovers that scrape or drill a few centimetres down often find darker rock.\n\nWind carries the dust everywhere. Small whirlwinds called dust devils spin across the plains, and every few Mars years a storm can grow until dust hides almost the whole planet. In 2018, one of these storms blocked so much sunlight that the solar-powered rover Opportunity ran out of energy and never woke up again.\n\nBecause the thin Martian air always holds some dust, the daytime sky looks butterscotch, a pale yellow-brown. The dust soaks up blue light and scatters reddish light around. At sunset something surprising happens: the glow around the Sun turns blue. The dust grains are just the right size to send blue light forward, close to the direction the sunlight is already travelling. So when you look toward the setting Sun, you see a blue halo. Earth's sky works differently, because there tiny gas molecules do most of the scattering.",
+        dek: "A thin coat of iron-rich dust, carried by Martian winds, colors both the ground and the sky.",
+        body: "Mars is built mostly from basalt, a dark gray volcanic rock rich in iron. Over billions of years, some of that iron reacted and became iron oxides, the same family of chemicals as rust. Meteorite impacts, wind, and big swings between day and night temperatures broke the rusty material into dust finer than flour. That dust now covers much of the planet, but in many places it is only a thin layer. Rovers that scrape or drill a few centimeters down often find darker rock.\n\nWind carries the dust everywhere. Small whirlwinds called dust devils spin across the plains, and every few Mars years a storm can grow until dust hides almost the whole planet. In 2018, one of these storms blocked so much sunlight that the solar-powered rover Opportunity ran out of energy and never woke up again.\n\nBecause the thin Martian air always holds some dust, the daytime sky looks butterscotch, a pale yellow-brown. The dust soaks up blue light and scatters reddish light around. At sunset something surprising happens: the glow around the Sun turns blue. The dust grains are just the right size to send blue light forward, close to the direction the sunlight is already traveling. So when you look toward the setting Sun, you see a blue halo. Earth's sky works differently, because there tiny gas molecules do most of the scattering.",
         keyTakeaways: [
-          "Mars's red colour comes from iron oxides in a thin layer of very fine dust.",
+          "Mars's red color comes from iron oxides in a thin layer of very fine dust.",
           "Under the dust, much of Mars is dark gray basalt.",
           "Dust in the air makes Martian days butterscotch and Martian sunsets blue.",
         ],
         didYouKnow:
-          "The red basalt soil of Vietnam's Central Highlands gets its colour from iron too. Volcanic basalt weathered for ages in a warm, wet climate, and its iron turned into red iron oxides.",
+          "The red basalt soil of Vietnam's Central Highlands gets its color from iron too. Volcanic basalt weathered for ages in a warm, wet climate, and its iron turned into red iron oxides.",
         quiz: {
-          question: "What colour is the glow around the setting Sun on Mars?",
+          question: "What color is the glow around the setting Sun on Mars?",
           choices: ["Blue", "Bright green", "Deep red"],
           correctIndex: 0,
           explanation:
@@ -207,9 +207,9 @@ export const whyMarsIsRed = defineTopic({
       adult: {
         title: "What turned Mars red, and when?",
         dek: "A thin coat of iron-oxide dust paints the planet. A 2025 study reopened the question of how that iron rusted.",
-        body: "Mars looks red because much of its surface is coated in fine dust rich in oxidised iron. The planet's volcanic crust is iron-rich basalt, and over time some of that iron combined with oxygen to form iron oxides, the same broad family as rust. Impacts, wind, and large daily temperature swings broke the material down into grains a few thousandths of a millimetre across, and wind has mixed it so thoroughly that the dust looks much the same at every landing site. The coat is often thin. Rover wheel tracks, dust-devil trails, and drill holes expose darker, grayer ground, and the dark markings seen through telescopes are mostly places where less bright dust has settled.\n\nThe dust never fully settles. Mars's air is thin, under 1 percent of Earth's surface pressure, but winds and dust devils keep lifting fine particles. Regional storms are common, and every few Mars years one can spread until it veils the whole planet. Mariner 9 arrived in 1971 to find the surface almost completely hidden, and a 2018 storm ended the solar-powered Opportunity rover's mission. Airborne dust also sets the colour of the sky. It absorbs blue light and scatters warmer colours, so the daytime sky looks butterscotch. Near sunset the effect flips. Grains this size scatter blue light mostly forward, in a narrow cone around the Sun, so the setting Sun sits in a blue glow.\n\nFor decades the standard explanation held that the red pigment was largely hematite, an iron oxide with no water in its structure, present as extremely fine grains. Spacecraft measurements showed little sign of water in the dust's iron minerals, which supported a dry story. In that view, the iron rusted slowly through reactions with the thin atmosphere over billions of years, mostly after Mars had lost its rivers and lakes.\n\nIn 2025, Adomas Valantinas and colleagues argued in Nature Communications that the colour fits ferrihydrite better. Ferrihydrite is a poorly crystalline iron oxide that holds water in its structure, and on Earth it forms quickly where iron meets cool water. The team ground mixtures of iron minerals and basalt to dust-like fineness and compared them with measurements from orbiters and rovers. A ferrihydrite-basalt mix matched best. If they are right, much of Mars's rust formed while liquid water was still around, and it has survived because the planet then stayed cold and dry. Other researchers point out that more than one mixture can match the same light signature, and the dust probably holds several iron minerals. Soil samples measured in laboratories on Earth would test the idea, if they are ever brought back.",
+        body: "Mars looks red because much of its surface is coated in fine dust rich in oxidised iron. The planet's volcanic crust is iron-rich basalt, and over time some of that iron combined with oxygen to form iron oxides, the same broad family as rust. Impacts, wind, and large daily temperature swings broke the material down into grains a few thousandths of a millimeter across, and wind has mixed it so thoroughly that the dust looks much the same at every landing site. The coat is often thin. Rover wheel tracks, dust-devil trails, and drill holes expose darker, grayer ground, and the dark markings seen through telescopes are mostly places where less bright dust has settled.\n\nThe dust never fully settles. Mars's air is thin, under 1 percent of Earth's surface pressure, but winds and dust devils keep lifting fine particles. Regional storms are common, and every few Mars years one can spread until it veils the whole planet. Mariner 9 arrived in 1971 to find the surface almost completely hidden, and a 2018 storm ended the solar-powered Opportunity rover's mission. Airborne dust also sets the color of the sky. It absorbs blue light and scatters warmer colors, so the daytime sky looks butterscotch. Near sunset the effect flips. Grains this size scatter blue light mostly forward, in a narrow cone around the Sun, so the setting Sun sits in a blue glow.\n\nFor decades the standard explanation held that the red pigment was largely hematite, an iron oxide with no water in its structure, present as extremely fine grains. Spacecraft measurements showed little sign of water in the dust's iron minerals, which supported a dry story. In that view, the iron rusted slowly through reactions with the thin atmosphere over billions of years, mostly after Mars had lost its rivers and lakes.\n\nIn 2025, Adomas Valantinas and colleagues argued in Nature Communications that the color fits ferrihydrite better. Ferrihydrite is a poorly crystalline iron oxide that holds water in its structure, and on Earth it forms quickly where iron meets cool water. The team ground mixtures of iron minerals and basalt to dust-like fineness and compared them with measurements from orbiters and rovers. A ferrihydrite-basalt mix matched best. If they are right, much of Mars's rust formed while liquid water was still around, and it has survived because the planet then stayed cold and dry. Other researchers point out that more than one mixture can match the same light signature, and the dust probably holds several iron minerals. Soil samples measured in laboratories on Earth would test the idea, if they are ever brought back.",
         keyTakeaways: [
-          "A thin, planet-wide coat of iron-oxide dust gives Mars its colour, with darker basalt often underneath.",
+          "A thin, planet-wide coat of iron-oxide dust gives Mars its color, with darker basalt often underneath.",
           "Airborne dust makes the daytime sky butterscotch and gives sunsets a blue glow.",
           "Whether the rust is mostly dry-formed hematite or water-formed ferrihydrite is still debated.",
         ],
@@ -230,10 +230,10 @@ export const whyMarsIsRed = defineTopic({
       },
       deep_dive: {
         title: "Hematite or ferrihydrite: reading the rust on Mars",
-        dek: "The colour of Martian dust is a record of how and when the planet's iron oxidised, and scientists disagree on how to read it.",
-        body: "Mars's bright regions are blanketed by dust a few micrometres across, a fine, globally mixed product of the planet's basaltic crust. Its colour comes from ferric iron (Fe³⁺). Ferric iron oxides absorb strongly at ultraviolet and blue wavelengths and reflect far more red light, which produces the steep rise from blue to red that characterises spectra of Martian dust. Grain size matters as much as chemistry. Fine-grained hematite is red, while coarse crystalline hematite is dark gray, which is why the hematite spherules Opportunity found at Meridiani Planum, nicknamed blueberries, are not red at all. Beneath the dust lie basalts rich in ferrous (Fe²⁺) minerals such as pyroxene and olivine, and rover drill powder from those rocks is usually gray.\n\nDust is also a permanent part of the atmosphere, and it controls the sky's optics. The grains are comparable in size to the wavelength of visible light, so they scatter strongly in the forward direction rather than in the gentler pattern of the gas molecules that colour Earth's sky. Because the dust absorbs blue light, the daytime sky is butterscotch. The forward-scattering peak is narrower at blue wavelengths than at red ones, so scattered blue light stays concentrated near the Sun. When the Sun is low and its light crosses a long path of dusty air, that concentration shows as a blue glow, photographed by landers and rovers since Mars Pathfinder in 1997. Planet-encircling storms, which have struck every few Mars years at irregular intervals, can lift dust tens of kilometres high and dim the surface for weeks to months.\n\nThe long-standing interpretation identified the pigment mainly as nanophase or poorly crystalline ferric oxide, with hematite the leading candidate. Orbital spectra appeared to show little water bound in the dust's iron phases, which fit a model of slow, dry oxidation. Iron would have reacted with the thin atmosphere, perhaps helped by ultraviolet light and oxidants such as peroxides, over billions of years after the planet's lakes and rivers had vanished. In that reading, the colour of Mars records a long, late, mostly dry rusting.\n\nIn 2025, Adomas Valantinas and colleagues offered another reading in Nature Communications. They synthesised ferrihydrite, a poorly ordered, water-bearing ferric oxyhydroxide, mixed it with basalt, ground the mixtures to Martian dust sizes, and compared their spectra with data from several orbiters and rovers. A ferrihydrite-basalt mixture reproduced the dust's visible and near-infrared spectrum better than the other iron oxides they tested. Ferrihydrite forms quickly in cool water and, given warmth or lasting moisture, tends to convert into goethite or hematite. The authors argued that its survival records an episode of cold, wet conditions, followed by an environment cold and dry enough to preserve it. The claim is debated. Spectral fits are not unique, ferrihydrite's properties vary with how it forms, and the pigment may be a mixture of phases. The timing is also open, since ferrihydrite could form in brief, local wet episodes rather than only in an early, wetter era. Laboratory analysis of returned regolith, such as the samples Perseverance has sealed in tubes, would be the most direct test.",
+        dek: "The color of Martian dust is a record of how and when the planet's iron oxidised, and scientists disagree on how to read it.",
+        body: "Mars's bright regions are blanketed by dust a few micrometers across, a fine, globally mixed product of the planet's basaltic crust. Its color comes from ferric iron (Fe³⁺). Ferric iron oxides absorb strongly at ultraviolet and blue wavelengths and reflect far more red light, which produces the steep rise from blue to red that characterises spectra of Martian dust. Grain size matters as much as chemistry. Fine-grained hematite is red, while coarse crystalline hematite is dark gray, which is why the hematite spherules Opportunity found at Meridiani Planum, nicknamed blueberries, are not red at all. Beneath the dust lie basalts rich in ferrous (Fe²⁺) minerals such as pyroxene and olivine, and rover drill powder from those rocks is usually gray.\n\nDust is also a permanent part of the atmosphere, and it controls the sky's optics. The grains are comparable in size to the wavelength of visible light, so they scatter strongly in the forward direction rather than in the gentler pattern of the gas molecules that color Earth's sky. Because the dust absorbs blue light, the daytime sky is butterscotch. The forward-scattering peak is narrower at blue wavelengths than at red ones, so scattered blue light stays concentrated near the Sun. When the Sun is low and its light crosses a long path of dusty air, that concentration shows as a blue glow, photographed by landers and rovers since Mars Pathfinder in 1997. Planet-encircling storms, which have struck every few Mars years at irregular intervals, can lift dust tens of kilometers high and dim the surface for weeks to months.\n\nThe long-standing interpretation identified the pigment mainly as nanophase or poorly crystalline ferric oxide, with hematite the leading candidate. Orbital spectra appeared to show little water bound in the dust's iron phases, which fit a model of slow, dry oxidation. Iron would have reacted with the thin atmosphere, perhaps helped by ultraviolet light and oxidants such as peroxides, over billions of years after the planet's lakes and rivers had vanished. In that reading, the color of Mars records a long, late, mostly dry rusting.\n\nIn 2025, Adomas Valantinas and colleagues offered another reading in Nature Communications. They synthesised ferrihydrite, a poorly ordered, water-bearing ferric oxyhydroxide, mixed it with basalt, ground the mixtures to Martian dust sizes, and compared their spectra with data from several orbiters and rovers. A ferrihydrite-basalt mixture reproduced the dust's visible and near-infrared spectrum better than the other iron oxides they tested. Ferrihydrite forms quickly in cool water and, given warmth or lasting moisture, tends to convert into goethite or hematite. The authors argued that its survival records an episode of cold, wet conditions, followed by an environment cold and dry enough to preserve it. The claim is debated. Spectral fits are not unique, ferrihydrite's properties vary with how it forms, and the pigment may be a mixture of phases. The timing is also open, since ferrihydrite could form in brief, local wet episodes rather than only in an early, wetter era. Laboratory analysis of returned regolith, such as the samples Perseverance has sealed in tubes, would be the most direct test.",
         keyTakeaways: [
-          "Ferric iron in micrometre-scale dust absorbs blue light, and grain size decides whether an iron oxide looks red or gray.",
+          "Ferric iron in micrometer-scale dust absorbs blue light, and grain size decides whether an iron oxide looks red or gray.",
           "Dust grains of this size scatter blue light forward, giving Mars butterscotch days and blue-glowing sunsets.",
           "A 2025 study argued the pigment fits water-bearing ferrihydrite rather than dry-formed hematite, and the claim remains debated.",
         ],
@@ -250,7 +250,7 @@ export const whyMarsIsRed = defineTopic({
           explanation:
             "Ferrihydrite forms quickly in cool water and tends to change into other minerals over long warm or wet spells, so its survival would point to wet conditions followed by lasting cold and dryness.",
         },
-        previewQuestion: "Can the colour of dust tell us when Mars had water?",
+        previewQuestion: "Can the color of dust tell us when Mars had water?",
         openQuestions: [
           "Is the red pigment in Martian dust mainly ferrihydrite, hematite, or a mixture, and how much does each contribute?",
           "When and where did the iron in Martian dust oxidise: in an early wet era, in brief later wet episodes, or slowly in dry air?",

@@ -34,7 +34,7 @@ export const howAngkorManagedWater = defineTopic({
     vi: { myth: "Angkor là thành phố thất lạc mà mọi người bỗng dưng bỏ đi.", reality: "Người dân rời đi dần dần, vì nhiều lý do. Một số ngôi đền vẫn quan trọng với người Khmer, và vùng này lúc nào cũng có người sinh sống." },
   },
   prediction: {
-    en: { question: "Guess first: how long is the West Baray, the biggest reservoir at Angkor?", choices: ["About 80 metres", "About 800 metres", "Almost 8 kilometres"], correctIndex: 2, explanation: "It measures about 7.8 by 2.1 kilometres." },
+    en: { question: "Guess first: how long is the West Baray, the biggest reservoir at Angkor?", choices: ["About 80 meters", "About 800 meters", "Almost 8 kilometers"], correctIndex: 2, explanation: "It measures about 7.8 by 2.1 kilometers." },
     vi: { question: "Đoán trước nhé: Tây Baray, hồ chứa lớn nhất ở Angkor, dài bao nhiêu?", choices: ["Khoảng 80 mét", "Khoảng 800 mét", "Gần 8 kilômét"], correctIndex: 2, explanation: "Hồ dài khoảng 7,8 km và rộng khoảng 2,1 km." },
   },
   coReadPrompts: {
@@ -46,7 +46,7 @@ export const howAngkorManagedWater = defineTopic({
       kids: {
         title: "The city that saved the rain",
         dek: "Long ago, builders at Angkor made giant lakes by hand.",
-        body: "Splash! In Cambodia, it rains and rains for half the year. Then the rain stops, and the ground turns dry.\n\nLong ago, the Khmer people built a great city there called Angkor. They had a clever idea: save the rain! They piled up long walls of earth and let water fill the middle. One of these lakes is almost 8 kilometres long.\n\nThey dug canals too. Canals carried water from the hills to the lakes, and on toward the fields. A good canal slopes down just a tiny bit.",
+        body: "Splash! In Cambodia, it rains and rains for half the year. Then the rain stops, and the ground turns dry.\n\nLong ago, the Khmer people built a great city there called Angkor. They had a clever idea: save the rain! They piled up long walls of earth and let water fill the middle. One of these lakes is almost 8 kilometers long.\n\nThey dug canals too. Canals carried water from the hills to the lakes, and on toward the fields. A good canal slopes down just a tiny bit.",
         keyTakeaways: ["Angkor has a wet season and a dry season.", "The Khmer people built giant lakes to save water.", "Canals carried the water from place to place."],
         didYouKnow: "The famous temple of Angkor Wat has a wide moat of water all the way around it.",
         quiz: { question: "Why did people at Angkor build big lakes?", choices: ["To save rain for the dry season", "To keep whales", "To make ice"], correctIndex: 0, explanation: "The lakes held water from the rainy months." },

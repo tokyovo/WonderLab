@@ -85,7 +85,7 @@ export const howMagnetsWork = defineTopic({
     en: {
       myth: "Magnets stick to every kind of metal.",
       reality:
-        "Only a few metals are strongly attracted at room temperature: iron, nickel, cobalt and many mixtures that contain them. A magnet ignores aluminium, copper and gold.",
+        "Only a few metals are strongly attracted at room temperature: iron, nickel, cobalt and many mixtures that contain them. A magnet ignores aluminum, copper and gold.",
     },
     vi: {
       myth: "Nam châm hút được mọi kim loại.",
@@ -96,9 +96,9 @@ export const howMagnetsWork = defineTopic({
   prediction: {
     en: {
       question: "Guess first: which of these will a magnet pull?",
-      choices: ["An iron nail", "An aluminium drink can", "A copper wire"],
+      choices: ["An iron nail", "An aluminum drink can", "A copper wire"],
       correctIndex: 0,
-      explanation: "Iron has magnetic domains that can turn to line up with the magnet. Aluminium and copper don't.",
+      explanation: "Iron has magnetic domains that can turn to line up with the magnet. Aluminum and copper don't.",
     },
     vi: {
       question: "Đoán trước nhé: nam châm sẽ hút vật nào?",
@@ -128,7 +128,7 @@ export const howMagnetsWork = defineTopic({
         keyTakeaways: [
           "Tiny teams inside a magnet point the same way.",
           "Different poles pull together, and same poles push apart.",
-          "Magnets pull iron, but not wood, plastic or aluminium.",
+          "Magnets pull iron, but not wood, plastic or aluminum.",
         ],
         didYouKnow: "Earth is a giant magnet. That's why the needle of a compass turns to point north.",
         quiz: {
@@ -151,7 +151,7 @@ export const howMagnetsWork = defineTopic({
       explorer: {
         title: "The teams hiding inside iron",
         dek: "Every electron is a tiny magnet. In iron they can team up, and that changes everything.",
-        body: "Every atom holds electrons, and each electron acts like a tiny magnet. In most materials they come in pairs that point opposite ways, so they cancel. Wood, plastic and copper show no pull you would notice.\n\nIron, nickel and cobalt are different. In these metals, neighbouring atoms line up in groups called domains. In an ordinary nail the domains point in all directions, so the nail is not a magnet. Bring a magnet close and the domains begin to line up with it. The nail becomes a magnet for a while, with the opposite pole facing yours, and it gets pulled in.\n\nThe area where a magnet can act is its magnetic field. The field weakens quickly with distance, so a small magnet up close can beat a big one far away. Heat or hard knocks can jumble the domains and ruin a magnet.",
+        body: "Every atom holds electrons, and each electron acts like a tiny magnet. In most materials they come in pairs that point opposite ways, so they cancel. Wood, plastic and copper show no pull you would notice.\n\nIron, nickel and cobalt are different. In these metals, neighboring atoms line up in groups called domains. In an ordinary nail the domains point in all directions, so the nail is not a magnet. Bring a magnet close and the domains begin to line up with it. The nail becomes a magnet for a while, with the opposite pole facing yours, and it gets pulled in.\n\nThe area where a magnet can act is its magnetic field. The field weakens quickly with distance, so a small magnet up close can beat a big one far away. Heat or hard knocks can jumble the domains and ruin a magnet.",
         keyTakeaways: [
           "Electrons act like tiny magnets, and in most materials they cancel out.",
           "In iron, atoms line up in groups called domains.",
@@ -183,7 +183,7 @@ export const howMagnetsWork = defineTopic({
       adult: {
         title: "Magnetism: a crowd of electrons agreeing",
         dek: "Permanent magnets, compasses and scrapyard cranes all trace back to moving charges and electron spin.",
-        body: "Magnetism begins with electrons. Each one behaves like a minute bar magnet. In most materials these moments pair up and cancel. In iron, nickel and cobalt, the best-known ferromagnetic elements, neighbouring moments line up instead.\n\nThey do so in patches called domains. In unmagnetized iron the domains point in random directions, so the whole piece shows no pull. An outside field makes well-aligned domains grow and turns others around. If the alignment remains after the field is gone, you have a permanent magnet. Heating or hard blows can shake that order apart. Above the Curie temperature, about 770 °C for iron, the strong magnetism disappears.\n\nAn electric current makes a magnetic field too. Wind a wire into a coil, add an iron core, and you have an electromagnet that can be switched off. Scrapyard cranes use them, and hospital MRI scanners use superconducting coils.\n\nPoles always come in pairs. Cut a bar magnet and each half has its own north and south.\n\nOne safety note for families: small high-powered magnets are dangerous if a child swallows more than one, because they can pull together through the walls of the gut. Keep them locked away. If you suspect a child has swallowed any, go to an emergency department at once.",
+        body: "Magnetism begins with electrons. Each one behaves like a minute bar magnet. In most materials these moments pair up and cancel. In iron, nickel and cobalt, the best-known ferromagnetic elements, neighboring moments line up instead.\n\nThey do so in patches called domains. In unmagnetized iron the domains point in random directions, so the whole piece shows no pull. An outside field makes well-aligned domains grow and turns others around. If the alignment remains after the field is gone, you have a permanent magnet. Heating or hard blows can shake that order apart. Above the Curie temperature, about 770 °C for iron, the strong magnetism disappears.\n\nAn electric current makes a magnetic field too. Wind a wire into a coil, add an iron core, and you have an electromagnet that can be switched off. Scrapyard cranes use them, and hospital MRI scanners use superconducting coils.\n\nPoles always come in pairs. Cut a bar magnet and each half has its own north and south.\n\nOne safety note for families: small high-powered magnets are dangerous if a child swallows more than one, because they can pull together through the walls of the gut. Keep them locked away. If you suspect a child has swallowed any, go to an emergency department at once.",
         keyTakeaways: [
           "Ferromagnetism comes from electron moments that line up in domains.",
           "Heat and hard blows can destroy a magnet's alignment.",
@@ -201,7 +201,7 @@ export const howMagnetsWork = defineTopic({
       deep_dive: {
         title: "Ferromagnetism: spin, domains and the missing monopole",
         dek: "How electron spins align, why the force between small magnets falls as the fourth power of distance, and what nobody has found.",
-        body: "An electron carries a magnetic moment from its spin, and it can add another from its orbital motion. In most solids the moments cancel. Ferromagnetism needs cooperation: a quantum effect called the exchange interaction, which comes from the Pauli principle and electric repulsion, makes parallel spins on neighbouring atoms the lower-energy choice. The direct magnetic force between neighbouring atoms is far too weak to keep iron ordered at room temperature.\n\nA fully aligned lump of iron would store a lot of energy in its outside field. Splitting into domains that point different ways cuts that energy, at the price of the walls between them. In an applied field, walls move so that favourable domains grow, and moments then rotate. Defects can pin the walls. This is why magnetization depends on history, an effect called hysteresis. Good permanent magnets resist reversal. Neodymium magnets, developed in 1984 from neodymium, iron and boron, are the strongest type sold commercially.\n\nTemperature works against order. At the Curie temperature, 1043 K for iron, the spontaneous magnetization vanishes and the metal becomes paramagnetic.\n\nDistance matters as well. Far from a small magnet, its field falls as the inverse cube of distance. The force on a second small magnet depends on how the field changes from place to place, so it falls as the inverse fourth power: double the gap and the force drops sixteenfold. Close up, where the magnets' sizes matter, this rule fails. The game in this app uses a gentler inverse-square rule to keep the numbers readable.\n\nElectric charges can be separated into plus and minus. Magnetic poles, as far as anyone has seen, cannot. A current loop always makes a north and a south together. No known law forbids an isolated pole, or monopole, but searches have not found one.",
+        body: "An electron carries a magnetic moment from its spin, and it can add another from its orbital motion. In most solids the moments cancel. Ferromagnetism needs cooperation: a quantum effect called the exchange interaction, which comes from the Pauli principle and electric repulsion, makes parallel spins on neighboring atoms the lower-energy choice. The direct magnetic force between neighboring atoms is far too weak to keep iron ordered at room temperature.\n\nA fully aligned lump of iron would store a lot of energy in its outside field. Splitting into domains that point different ways cuts that energy, at the price of the walls between them. In an applied field, walls move so that favorable domains grow, and moments then rotate. Defects can pin the walls. This is why magnetization depends on history, an effect called hysteresis. Good permanent magnets resist reversal. Neodymium magnets, developed in 1984 from neodymium, iron and boron, are the strongest type sold commercially.\n\nTemperature works against order. At the Curie temperature, 1043 K for iron, the spontaneous magnetization vanishes and the metal becomes paramagnetic.\n\nDistance matters as well. Far from a small magnet, its field falls as the inverse cube of distance. The force on a second small magnet depends on how the field changes from place to place, so it falls as the inverse fourth power: double the gap and the force drops sixteenfold. Close up, where the magnets' sizes matter, this rule fails. The game in this app uses a gentler inverse-square rule to keep the numbers readable.\n\nElectric charges can be separated into plus and minus. Magnetic poles, as far as anyone has seen, cannot. A current loop always makes a north and a south together. No known law forbids an isolated pole, or monopole, but searches have not found one.",
         keyTakeaways: [
           "The exchange interaction, not ordinary magnetic force, aligns spins in iron.",
           "Domains lower the energy of the outside field, and pinned walls lead to hysteresis.",

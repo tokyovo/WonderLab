@@ -42,7 +42,7 @@ export const whatAreShootingStars = defineTopic({
       id: "meteoroid",
       term: { en: "meteoroid", vi: "thiên thạch" },
       explanation: {
-        en: "A small piece of rock, metal, or dust travelling through space. Most are smaller than a pebble.",
+        en: "A small piece of rock, metal, or dust traveling through space. Most are smaller than a pebble.",
         vi: "Một mẩu đá, kim loại hay bụi nhỏ đang bay trong không gian. Phần lớn còn nhỏ hơn một viên sỏi.",
       },
     },
@@ -83,7 +83,7 @@ export const whatAreShootingStars = defineTopic({
     en: {
       myth: "A shooting star is a star falling out of the sky.",
       reality:
-        "A shooting star is a meteor: a speck of space dust or rock, often no bigger than a grain of sand, burning up about 100 kilometres above the ground. Real stars are suns, so far away that their light takes years to reach us, and none of them can fall to Earth.",
+        "A shooting star is a meteor: a speck of space dust or rock, often no bigger than a grain of sand, burning up about 100 kilometers above the ground. Real stars are suns, so far away that their light takes years to reach us, and none of them can fall to Earth.",
     },
     vi: {
       myth: "Sao băng là một ngôi sao rơi khỏi bầu trời.",
@@ -101,7 +101,7 @@ export const whatAreShootingStars = defineTopic({
       ],
       correctIndex: 2,
       explanation:
-        "Most shooting stars come from grains of sand or small pebbles. They glow so brightly because they hit the air at tens of kilometres per second.",
+        "Most shooting stars come from grains of sand or small pebbles. They glow so brightly because they hit the air at tens of kilometers per second.",
     },
     vi: {
       question: "Đoán trước: mẩu vật từ vũ trụ tạo nên một vệt sao băng thông thường to cỡ nào?",
@@ -135,7 +135,7 @@ export const whatAreShootingStars = defineTopic({
           "Most shooting stars burn up completely high in the sky.",
         ],
         didYouKnow:
-          "Shooting stars usually light up about 100 kilometres above the ground. That is about ten times higher than big airplanes fly.",
+          "Shooting stars usually light up about 100 kilometers above the ground. That is about ten times higher than big airplanes fly.",
         quiz: {
           question: "What is a shooting star really?",
           choices: [
@@ -160,12 +160,12 @@ export const whatAreShootingStars = defineTopic({
       },
       explorer: {
         title: "Meteoroid, meteor, meteorite: one speck, three names",
-        dek: "A grain of space dust hits the air at up to 72 kilometres per second, and the crash makes a streak of light.",
-        body: "Space is full of small bits of rock, metal, and dust. While one is drifting through space, it is called a meteoroid. Most are smaller than a pebble, and many are as small as grains of sand. When Earth sweeps into one, it enters the air at somewhere between about 11 and 72 kilometres per second. Even the slowest is far faster than a rifle bullet.\n\nAt that speed, the meteoroid rams into air molecules again and again, and bigger ones squash a cushion of air in front of them. Its surface heats to thousands of degrees, and its atoms boil off. The hot atoms crash into the air and knock electrons loose, and both the air and the meteoroid's atoms give off light. That glowing streak, usually between about 80 and 120 kilometres up, is a meteor. Friction is part of the story, but the main heating comes from these violent collisions.\n\nNearly all meteoroids burn up completely. A rare large, strong one may survive, slow down, and land. The piece on the ground is a meteorite. Unusually bright meteors are called fireballs, and very bright ones, especially those that explode, are often called bolides.\n\nMeteor colours can hint at what the speck is made of. Sodium tends to glow yellow-orange and magnesium blue-green, while glowing air adds red. Colour is only a clue, because speed and height change it too.",
+        dek: "A grain of space dust hits the air at up to 72 kilometers per second, and the crash makes a streak of light.",
+        body: "Space is full of small bits of rock, metal, and dust. While one is drifting through space, it is called a meteoroid. Most are smaller than a pebble, and many are as small as grains of sand. When Earth sweeps into one, it enters the air at somewhere between about 11 and 72 kilometers per second. Even the slowest is far faster than a rifle bullet.\n\nAt that speed, the meteoroid rams into air molecules again and again, and bigger ones squash a cushion of air in front of them. Its surface heats to thousands of degrees, and its atoms boil off. The hot atoms crash into the air and knock electrons loose, and both the air and the meteoroid's atoms give off light. That glowing streak, usually between about 80 and 120 kilometers up, is a meteor. Friction is part of the story, but the main heating comes from these violent collisions.\n\nNearly all meteoroids burn up completely. A rare large, strong one may survive, slow down, and land. The piece on the ground is a meteorite. Unusually bright meteors are called fireballs, and very bright ones, especially those that explode, are often called bolides.\n\nMeteor colors can hint at what the speck is made of. Sodium tends to glow yellow-orange and magnesium blue-green, while glowing air adds red. Color is only a clue, because speed and height change it too.",
         keyTakeaways: [
           "A meteoroid is the speck in space, a meteor is the streak of light, and a meteorite is a piece that lands.",
-          "Meteoroids hit the air at about 11 to 72 kilometres per second and glow mostly from violent collisions with air.",
-          "Nearly all meteoroids burn up completely between about 80 and 120 kilometres up.",
+          "Meteoroids hit the air at about 11 to 72 kilometers per second and glow mostly from violent collisions with air.",
+          "Nearly all meteoroids burn up completely between about 80 and 120 kilometers up.",
         ],
         didYouKnow:
           "A bright meteor can leave a faint glowing trail, called a train, that hangs in the sky for seconds or even minutes and twists in the high winds.",
@@ -179,10 +179,10 @@ export const whatAreShootingStars = defineTopic({
         previewQuestion: "If a meteor is not a star, where does its light come from?",
         tryAtHome: {
           title: "Squash air and feel it warm up",
-          materials: ["A bicycle pump", "A bike tyre or ball that needs air", "Your hands"],
+          materials: ["A bicycle pump", "A bike tire or ball that needs air", "Your hands"],
           steps: [
             "Rub your palms together fast for ten seconds. That warmth comes from friction.",
-            "Pump the tyre or ball with about 20 quick strokes, then gently touch the bottom of the pump. It feels warm.",
+            "Pump the tire or ball with about 20 quick strokes, then gently touch the bottom of the pump. It feels warm.",
             "Much of that warmth comes from squashing air, not rubbing. A meteoroid squashes air thousands of times harder, enough to make it glow.",
           ],
         },
@@ -190,14 +190,14 @@ export const whatAreShootingStars = defineTopic({
       adult: {
         title: "Shooting stars, meteor showers, and how to watch them",
         dek: "A meteor is a grain of comet or asteroid debris burning up high overhead, and showers return on the same dates every year.",
-        body: "A shooting star is a meteor, the light made when a meteoroid, usually somewhere between a sand grain and a pebble in size, enters the atmosphere at roughly 11 to 72 kilometres per second. At those speeds each kilogram carries many times the energy of a kilogram of explosive. The grain slams into air molecules, its surface vaporises, and the stripped-off atoms and the air around them are excited and ionised. They glow as they settle back, mostly between about 80 and 120 kilometres up. Almost every meteoroid is gone within a second or two. Rarely, a larger and stronger body survives as a meteorite. Very bright meteors are called fireballs, and the brightest, especially those that explode, are often called bolides. In 2013 a rock around 20 metres across burst over Chelyabinsk in Russia, and its shock wave shattered windows across the city.\n\nOn any dark night you may see a few random meteors an hour. Meteor showers are different. A comet sheds dust each time it passes the Sun, and the dust spreads along its orbit. Where that orbit crosses Earth's, Earth ploughs through the debris on the same dates every year. The Perseids peak around 12 to 13 August and come from comet Swift–Tuttle. The Geminids peak around 13 to 14 December and come from 3200 Phaethon, an object that looks more like an asteroid than a comet. Because the grains in a shower travel on parallel paths, perspective makes them seem to fly out from one point, the radiant, the same way railway tracks seem to meet in the distance.\n\nHow much material arrives overall is uncertain. Most of it is dust too fine to see, and published estimates range from a few tonnes to more than a hundred tonnes a day, with tens of tonnes a common middle figure.\n\nWatching needs no telescope, which would only shrink your view. Find a dark place, lie back, and give your eyes about 20 minutes to adapt, away from phone screens. After midnight is often better, because your side of Earth then faces forward along its orbit and meets more debris head-on, like the front windscreen of a moving car catching more raindrops than the rear one. In Vietnam, many people still make a wish on a sao băng. A dark countryside or highland sky, far from city lights, gives you the best chance to see one.",
+        body: "A shooting star is a meteor, the light made when a meteoroid, usually somewhere between a sand grain and a pebble in size, enters the atmosphere at roughly 11 to 72 kilometers per second. At those speeds each kilogram carries many times the energy of a kilogram of explosive. The grain slams into air molecules, its surface vaporises, and the stripped-off atoms and the air around them are excited and ionised. They glow as they settle back, mostly between about 80 and 120 kilometers up. Almost every meteoroid is gone within a second or two. Rarely, a larger and stronger body survives as a meteorite. Very bright meteors are called fireballs, and the brightest, especially those that explode, are often called bolides. In 2013 a rock around 20 meters across burst over Chelyabinsk in Russia, and its shock wave shattered windows across the city.\n\nOn any dark night you may see a few random meteors an hour. Meteor showers are different. A comet sheds dust each time it passes the Sun, and the dust spreads along its orbit. Where that orbit crosses Earth's, Earth plows through the debris on the same dates every year. The Perseids peak around 12 to 13 August and come from comet Swift–Tuttle. The Geminids peak around 13 to 14 December and come from 3200 Phaethon, an object that looks more like an asteroid than a comet. Because the grains in a shower travel on parallel paths, perspective makes them seem to fly out from one point, the radiant, the same way railway tracks seem to meet in the distance.\n\nHow much material arrives overall is uncertain. Most of it is dust too fine to see, and published estimates range from a few tonnes to more than a hundred tonnes a day, with tens of tonnes a common middle figure.\n\nWatching needs no telescope, which would only shrink your view. Find a dark place, lie back, and give your eyes about 20 minutes to adapt, away from phone screens. After midnight is often better, because your side of Earth then faces forward along its orbit and meets more debris head-on, like the front windscreen of a moving car catching more raindrops than the rear one. In Vietnam, many people still make a wish on a sao băng. A dark countryside or highland sky, far from city lights, gives you the best chance to see one.",
         keyTakeaways: [
-          "Meteors are sand- to pebble-sized debris glowing as it vaporises about 80 to 120 kilometres up.",
+          "Meteors are sand- to pebble-sized debris glowing as it vaporises about 80 to 120 kilometers up.",
           "Showers return on fixed dates because Earth crosses a comet's debris trail, and perspective creates the radiant.",
           "Watch from a dark place with no telescope, let your eyes adapt, and try after midnight.",
         ],
         didYouKnow:
-          "Comet Swift–Tuttle, the source of the Perseids, has a nucleus about 26 kilometres across and returns roughly every 133 years. It last passed the Sun in 1992.",
+          "Comet Swift–Tuttle, the source of the Perseids, has a nucleus about 26 kilometers across and returns roughly every 133 years. It last passed the Sun in 1992.",
         quiz: {
           question: "Why do meteor showers return on about the same dates each year?",
           choices: [
@@ -214,14 +214,14 @@ export const whatAreShootingStars = defineTopic({
       deep_dive: {
         title: "Ablation, ionisation, and the dust Earth sweeps up",
         dek: "Meteor physics turns a grain's kinetic energy into light and plasma, but how much matter Earth collects is still argued.",
-        body: "A meteoroid arrives at 11 to 72 kilometres per second, between Earth's escape speed and the sum of Earth's orbital speed and the solar escape speed at our distance. Kinetic energy per kilogram therefore runs from about 60 megajoules to over 2,500, roughly 15 to 600 times the energy in a kilogram of TNT. High in the atmosphere, a millimetre-sized grain is smaller than the distance air molecules travel between collisions, so molecules strike its surface one by one with no shock wave. Lower down, or for larger bodies, a compressed shock layer forms in front of the object. Either way, the surface heats to around 2,000 °C or more within a fraction of a second and material is removed by ablation: melting, boiling, and sputtering of atoms.\n\nThe ablated atoms still move at nearly the meteoroid's speed, and their collisions with air excite and ionise both themselves and the air. Most visible light is line emission as electrons fall back, from metals such as iron, magnesium, sodium, and calcium, plus nitrogen and oxygen. Spectra can therefore hint at composition, though temperature and speed shape them too. Only a small fraction of the lost kinetic energy becomes visible light. This luminous efficiency is poorly constrained and depends on speed, so masses inferred from brightness carry large uncertainties. The ionised trail reflects radio waves, which lets radar count meteors by day. Radar revealed daytime showers such as the June Arietids, which are hard to see by eye.\n\nShowers trace debris streams. Comets release dust at low speed relative to the nucleus, so each return lays down a narrow trail that planets then nudge and spread. Modelling individual trails has made it possible to forecast many outbursts, including the Leonid storms around the turn of the millennium, with impressive timing. The Geminids are an awkward case. Their parent, 3200 Phaethon, is a rocky object a few kilometres across that passes very close to the Sun and shows only weak activity there. Recent analyses of spacecraft images suggest its small tail near the Sun is mainly glowing sodium rather than dust, which makes the massive Geminid stream harder to explain. A past breakup or an earlier phase as an active comet are leading ideas.\n\nThe total influx is the biggest open number. Radar counts, spacecraft dust detectors, micrometeorites collected from Antarctic snow, and the metal layers that meteors leave about 80 to 105 kilometres up all constrain it, but they yield estimates from a few tonnes to hundreds of tonnes per day. The methods sample different sizes, and each leans on uncertain conversions such as luminous efficiency, so the disagreement has not been settled.",
+        body: "A meteoroid arrives at 11 to 72 kilometers per second, between Earth's escape speed and the sum of Earth's orbital speed and the solar escape speed at our distance. Kinetic energy per kilogram therefore runs from about 60 megajoules to over 2,500, roughly 15 to 600 times the energy in a kilogram of TNT. High in the atmosphere, a millimeter-sized grain is smaller than the distance air molecules travel between collisions, so molecules strike its surface one by one with no shock wave. Lower down, or for larger bodies, a compressed shock layer forms in front of the object. Either way, the surface heats to around 2,000 °C or more within a fraction of a second and material is removed by ablation: melting, boiling, and sputtering of atoms.\n\nThe ablated atoms still move at nearly the meteoroid's speed, and their collisions with air excite and ionise both themselves and the air. Most visible light is line emission as electrons fall back, from metals such as iron, magnesium, sodium, and calcium, plus nitrogen and oxygen. Spectra can therefore hint at composition, though temperature and speed shape them too. Only a small fraction of the lost kinetic energy becomes visible light. This luminous efficiency is poorly constrained and depends on speed, so masses inferred from brightness carry large uncertainties. The ionised trail reflects radio waves, which lets radar count meteors by day. Radar revealed daytime showers such as the June Arietids, which are hard to see by eye.\n\nShowers trace debris streams. Comets release dust at low speed relative to the nucleus, so each return lays down a narrow trail that planets then nudge and spread. Modelling individual trails has made it possible to forecast many outbursts, including the Leonid storms around the turn of the millennium, with impressive timing. The Geminids are an awkward case. Their parent, 3200 Phaethon, is a rocky object a few kilometers across that passes very close to the Sun and shows only weak activity there. Recent analyses of spacecraft images suggest its small tail near the Sun is mainly glowing sodium rather than dust, which makes the massive Geminid stream harder to explain. A past breakup or an earlier phase as an active comet are leading ideas.\n\nThe total influx is the biggest open number. Radar counts, spacecraft dust detectors, micrometeorites collected from Antarctic snow, and the metal layers that meteors leave about 80 to 105 kilometers up all constrain it, but they yield estimates from a few tonnes to hundreds of tonnes per day. The methods sample different sizes, and each leans on uncertain conversions such as luminous efficiency, so the disagreement has not been settled.",
         keyTakeaways: [
-          "Entry speeds of 11 to 72 kilometres per second give each kilogram 15 to 600 times the energy of TNT, driving rapid ablation.",
+          "Entry speeds of 11 to 72 kilometers per second give each kilogram 15 to 600 times the energy of TNT, driving rapid ablation.",
           "Meteor light comes mostly from excited metal and air atoms, but low, uncertain luminous efficiency makes mass estimates rough.",
           "Trail models forecast shower outbursts, yet Phaethon's stream and Earth's total dust influx remain unresolved.",
         ],
         didYouKnow:
-          "Large telescopes shine lasers at a layer of sodium atoms about 90 kilometres up, left behind by burning meteors, to make artificial guide stars that help them correct for air turbulence.",
+          "Large telescopes shine lasers at a layer of sodium atoms about 90 kilometers up, left behind by burning meteors, to make artificial guide stars that help them correct for air turbulence.",
         quiz: {
           question: "Why are meteoroid masses estimated from brightness so uncertain?",
           choices: [

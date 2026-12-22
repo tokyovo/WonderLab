@@ -7,7 +7,7 @@ export const howMemoryWorks = defineWonder({
   title: t("The Memory Garden", "Khu vườn ký ức"),
   hook: t("Memories fade. Can you make one last for a whole week?", "Ký ức phai dần. Bạn giữ được một ký ức suốt cả tuần không?"),
   guess: {
-    question: t("You will practise a poem four times. Which plan helps you know it next week?", "Bạn sẽ ôn một bài thơ bốn lần. Cách nào giúp tuần sau vẫn thuộc?"),
+    question: t("You will practice a poem four times. Which plan helps you know it next week?", "Bạn sẽ ôn một bài thơ bốn lần. Cách nào giúp tuần sau vẫn thuộc?"),
     choices: [t("Four times in a row tonight", "Ôn liền bốn lần tối nay"), t("Both plans work the same", "Hai cách như nhau"), t("Once a day for four days", "Mỗi ngày một lần, trong bốn ngày")],
     correct: 2,
     why: t("Practice with gaps makes memories last longer than practice all at once.", "Ôn cách quãng giúp nhớ lâu hơn ôn dồn một lúc."),
@@ -18,8 +18,8 @@ export const howMemoryWorks = defineWonder({
       scene: "memory",
       icon: "🧠",
       sliders: [
-        { name: t("Days since you last practised", "Số ngày từ lần ôn cuối"), icon: "📅", unit: "", min: 1, max: 30, step: 1, start: 7 },
-        { name: t("Times you practised again", "Số lần ôn lại"), icon: "🔁", unit: "×", min: 1, max: 6, step: 1, start: 2 },
+        { name: t("Days since you last practiced", "Số ngày từ lần ôn cuối"), icon: "📅", unit: "", min: 1, max: 30, step: 1, start: 7 },
+        { name: t("Times you practiced again", "Số lần ôn lại"), icon: "🔁", unit: "×", min: 1, max: 6, step: 1, start: 2 },
         { name: t("Gap between practices", "Khoảng cách giữa các lần ôn"), icon: "⏳", unit: "h", min: 1, max: 24, step: 1, start: 1 },
       ],
       formula: { kind: "product", base: 32, factors: [-0.4, 0.6, 0.25] },

@@ -31,7 +31,7 @@ export const howDoRocketsLaunch = defineTopic({
       },
       explanation: {
         en: "The forward force from throwing mass backward.",
-        vi: "Lực tới trước nhờ ném khối lượng ra phía sau.",
+        vi: "Lực đẩy tên lửa tới trước khi nó phụt khí ra phía sau.",
       },
     },
     {
@@ -64,7 +64,7 @@ export const howDoRocketsLaunch = defineTopic({
       },
       explanation: {
         en: "A falling path that keeps missing Earth because of sideways speed.",
-        vi: "Đường rơi cứ trượt khỏi Trái Đất nhờ tốc độ ngang.",
+        vi: "Đường bay vòng quanh Trái Đất. Vật cứ rơi mãi mà không chạm đất vì bay ngang rất nhanh.",
       },
     },
   ],
@@ -74,8 +74,8 @@ export const howDoRocketsLaunch = defineTopic({
       reality: "A rocket pushes on its own exhaust. It works in vacuum because action and reaction do not need outside air.",
     },
     vi: {
-      myth: "Tên lửa cần không khí để đẩy vào.",
-      reality: "Tên lửa đẩy vào chính khí xả của nó. Trong chân không vẫn chạy vì phản lực không cần không khí bên ngoài.",
+      myth: "Tên lửa cần không khí để đẩy vào thì mới bay được.",
+      reality: "Tên lửa đẩy vào chính luồng khí nó phụt ra. Trong chân không nó vẫn bay được, vì phản lực không cần không khí bên ngoài.",
     },
   },
   prediction: {
@@ -90,14 +90,14 @@ export const howDoRocketsLaunch = defineTopic({
       explanation: "Thrust comes from accelerating exhaust backward.",
     },
     vi: {
-      question: "Đoán trước: tên lửa leo lên thế nào?",
+      question: "Đoán trước: tên lửa bay lên bằng cách nào?",
       choices: [
-        "Cánh nâng như máy bay",
-        "Ném khối lượng ra sau và bị đẩy tới",
-        "Nổi nhờ helium",
+        "Có cánh nâng như máy bay",
+        "Phụt khí ra phía sau và được đẩy tới trước",
+        "Nổi lên nhờ khí heli",
       ],
       correctIndex: 1,
-      explanation: "Lực đẩy đến từ việc gia tốc khí xả ra phía sau.",
+      explanation: "Lực đẩy sinh ra khi động cơ phụt khí ra phía sau thật nhanh.",
     },
   },
   coReadPrompts: {
@@ -107,7 +107,7 @@ export const howDoRocketsLaunch = defineTopic({
       "What is different about flying in air and flying in space?",
     ],
     vi: [
-      "Nếu nhảy khỏi ván trượt, ván sẽ sao?",
+      "Nếu con nhảy khỏi ván trượt, tấm ván sẽ thế nào?",
       "Vì sao tên lửa nhẹ dần khi đốt nhiên liệu?",
       "Bay trong không khí khác bay trong vũ trụ chỗ nào?",
     ],
@@ -144,8 +144,8 @@ export const howDoRocketsLaunch = defineTopic({
             "String",
           ],
           steps: [
-            "Thread string through a straw and tape the straw to an inflated balloon.",
-            "Let go. Air rushing one way sends the balloon the other way.",
+            "Ask a grown-up to blow up the balloon and hold it shut. Thread string through a straw and tape the straw to the balloon.",
+            "Pull the string tight and let go. Air rushing one way sends the balloon the other way. Throw away any broken balloon pieces at once.",
           ],
         },
       },
@@ -207,7 +207,7 @@ export const howDoRocketsLaunch = defineTopic({
       deep_dive: {
         title: "Propulsion, losses, and launch windows",
         dek: "Specific impulse, delta-v budgets, and why rockets stage.",
-        body: "Specific impulse measures how efficiently propellant becomes momentum. It is exhaust speed divided by g, so its unit is the second. The RS-25 engine burns hydrogen with oxygen. It reaches 452 seconds in vacuum but only 366 at sea level, where outside air pressure takes away some thrust. In vacuum that means an exhaust speed of about 4.4 kilometers per second, close to the best that chemistry offers.\n\nLow Earth orbit needs far more, about 7.8 kilometers per second. The rocket equation shows the price. The speed gained equals exhaust speed times the natural logarithm of full mass over empty mass. A logarithm grows slowly, so each extra bit of speed costs ever more propellant. To gain 8 kilometers per second, an ideal hydrogen rocket must be about 83% propellant. A real delta-v budget also pays for gravity losses, drag, and steering. Saturn V was 85% propellant at liftoff, and its payload to Earth orbit was about 4% of its mass.\n\nStaging improves the mass ratio in steps, by dropping tanks and engines that have done their work. Reuse trades performance for cost. The Space Shuttle put about 120 tonnes into orbit, but 100 of those were the reusable part of the vehicle itself.\n\nLaunch windows for other planets depend on orbital geometry, not weather alone. A lowest-energy trip to Mars is possible about every 25 months, because the craft must reach the orbit of Mars when Mars is there.\n\nChemistry sets a ceiling, so engineers look past it. In the 1970s an experimental engine used a nuclear reactor to heat hydrogen. It reached the equivalent of 8.3 kilometers per second, nearly double the best chemical engines. Frequent launches raise a different limit. The European Space Agency warns that debris would keep growing even with no new launches, because break-ups add fragments faster than the atmosphere removes them. Open engineering problems include methane engines, densified propellants, and launching often without making that worse.",
+        body: "Specific impulse measures how efficiently propellant becomes momentum. It is exhaust speed divided by g, so its unit is the second. The RS-25 engine burns hydrogen with oxygen. It reaches 452 seconds in vacuum but only 366 at sea level, where outside air pressure takes away some thrust. In vacuum that means an exhaust speed of about 4.4 kilometers per second, close to the best that chemistry offers.\n\nLow Earth orbit needs far more, about 7.8 kilometers per second. The rocket equation shows the price. The speed gained equals exhaust speed times the natural logarithm of full mass over empty mass. A logarithm grows slowly, so each extra bit of speed costs ever more propellant. To gain 8 kilometers per second, an ideal hydrogen rocket must be about 83% propellant. A real delta-v budget also pays for gravity losses, drag, and steering. Saturn V was 85% propellant at liftoff, and its payload to Earth orbit was about 4% of its mass.\n\nStaging improves the mass ratio in steps, by dropping tanks and engines that have done their work. Reuse trades performance for cost. The Space Shuttle put about 120 tonnes into orbit, but 100 of those were the reusable part of the vehicle itself.\n\nLaunch windows for other planets depend on orbital geometry, not weather alone. A lowest-energy trip to Mars is possible about every 26 months, because the craft must reach the orbit of Mars when Mars is there.\n\nChemistry sets a ceiling, so engineers look past it. By the early 1970s, engineers had tested engines on the ground that used a nuclear reactor to heat hydrogen. Their exhaust speed was about 8 kilometers per second, nearly double the best chemical engines. None has flown. Frequent launches raise a different limit. The European Space Agency warns that debris would keep growing even with no new launches, because break-ups add fragments faster than the atmosphere removes them. Engineers are also working on reusable methane engines, on propellants chilled until they are denser so that a tank holds more, and on launching often without making the debris worse.",
         keyTakeaways: [
           "Specific impulse and mass ratio set chemical rocket performance.",
           "Delta-v budgets include losses, not just orbital speed.",
@@ -234,26 +234,26 @@ export const howDoRocketsLaunch = defineTopic({
     },
     vi: {
       kids: {
-        title: "Tên lửa phóng vào vũ trụ thế nào?",
-        dek: "Chúng ném khí nóng xuống, nên tên lửa bị đẩy lên.",
-        body: "Phóng tên lửa là một cú đẩy khổng lồ. Động cơ ném khí nóng xuống rất nhanh. Tên lửa bị đẩy theo chiều ngược lại, tức là lên.\n\nĐiều này vẫn đúng trong vũ trụ, nơi gần như không có không khí. Tên lửa không cần đẩy vào bầu trời. Nó cần đủ lực đẩy để thắng trọng lượng. Khi nhiên liệu cháy, tên lửa nhẹ dần và có thể tăng tốc. Các nhà toán học như Katherine Johnson tính đường bay giúp con người tới quỹ đạo và Mặt Trăng.",
+        title: "Tên lửa bay vào vũ trụ thế nào?",
+        dek: "Tên lửa phụt khí nóng xuống, nên được đẩy lên.",
+        body: "Phóng tên lửa là một cú đẩy khổng lồ. Động cơ phụt khí nóng xuống dưới rất nhanh. Tên lửa được đẩy theo chiều ngược lại, tức là bay lên.\n\nNgoài vũ trụ gần như không có không khí, nhưng cách này vẫn hiệu quả. Tên lửa không cần đẩy vào bầu trời. Nó chỉ cần lực đẩy lớn hơn trọng lượng của mình. Nhiên liệu cháy dần, tên lửa nhẹ đi và bay nhanh hơn. Những nhà toán học như Katherine Johnson đã tính đường bay, giúp con người lên quỹ đạo và tới Mặt Trăng.",
         keyTakeaways: [
-          "Tên lửa ném khí một phía và chuyển động phía kia.",
-          "Chúng chạy trong vũ trụ mà không cần đẩy vào không khí.",
+          "Tên lửa phụt khí về một phía và bay về phía ngược lại.",
+          "Trong vũ trụ, tên lửa vẫn bay được mà không cần đẩy vào không khí.",
           "Đốt nhiên liệu làm tên lửa nhẹ hơn.",
         ],
-        didYouKnow: "Quả bóng bay vụt đi khi buông tay là một tên lửa đồ chơi.",
+        didYouKnow: "Quả bóng bay vụt đi khi bạn buông tay chính là một tên lửa đồ chơi.",
         quiz: {
           question: "Cái gì đẩy tên lửa lên?",
           choices: [
-            "Không khí giữ như diều",
-            "Khí nóng bị ném xuống",
+            "Không khí nâng nó như nâng diều",
+            "Khí nóng phụt xuống dưới",
             "Ánh sáng Mặt Trăng",
           ],
           correctIndex: 1,
-          explanation: "Khí xả đi xuống nghĩa là tên lửa bị đẩy lên.",
+          explanation: "Khí phụt xuống dưới thì tên lửa được đẩy lên trên.",
         },
-        previewQuestion: "Nếu khí phụt xuống, tên lửa đi hướng nào?",
+        previewQuestion: "Nếu khí phụt xuống, tên lửa sẽ đi về hướng nào?",
         tryAtHome: {
           title: "Tên lửa bóng bay",
           materials: [
@@ -263,54 +263,54 @@ export const howDoRocketsLaunch = defineTopic({
             "Dây",
           ],
           steps: [
-            "Xỏ dây qua ống hút và dán ống vào bóng đã thổi.",
-            "Buông tay. Khí phụt một phía làm bóng đi phía kia.",
+            "Nhờ người lớn thổi bóng và giữ chặt miệng bóng. Xỏ dây qua ống hút rồi dán ống hút vào quả bóng.",
+            "Căng dây ra rồi buông tay. Không khí phụt về một phía, quả bóng lao về phía kia. Nếu bóng vỡ, nhặt bỏ ngay các mảnh vụn.",
           ],
         },
       },
       explorer: {
-        title: "Lực đẩy, khối lượng, và lên quỹ đạo",
-        dek: "Định luật ba Newton cộng phương trình tên lửa.",
-        body: "Động cơ tên lửa gia tốc chất đẩy ra sau. Theo bảo toàn động lượng, tàu nhận động lượng tới. Lực đẩy gần bằng tốc độ xả nhân lưu lượng khối. Trọng lượng bằng khối lượng nhân g. Nếu lực đẩy vượt trọng lượng, tên lửa leo được.\n\nKhi chất đẩy rời đi, khối lượng giảm, nên cùng lực đẩy cho gia tốc lớn hơn. Lên quỹ đạo không chỉ là đi lên. Tên lửa còn phải đạt tốc độ ngang để cứ rơi vòng quanh Trái Đất. Tách tầng bỏ thùng rỗng để vứt khối lượng chết.",
+        title: "Lực đẩy, khối lượng, và đường lên quỹ đạo",
+        dek: "Định luật III Newton và phương trình tên lửa.",
+        body: "Động cơ tên lửa phụt chất đẩy ra phía sau với tốc độ rất lớn. Theo định luật bảo toàn động lượng, tên lửa nhận được động lượng hướng về phía trước. Lực đẩy xấp xỉ bằng tốc độ khí phụt nhân với khối lượng khí phụt ra mỗi giây. Trọng lượng bằng khối lượng nhân với g. Khi lực đẩy lớn hơn trọng lượng, tên lửa bay lên được.\n\nChất đẩy vơi dần làm khối lượng giảm, nên cùng một lực đẩy lại cho gia tốc lớn hơn. Lên quỹ đạo không chỉ là bay lên cao. Tên lửa còn phải đạt tốc độ ngang đủ lớn để cứ rơi vòng quanh Trái Đất. Tách tầng là bỏ lại những thùng chứa đã cạn, để khỏi mang theo khối lượng vô ích.",
         keyTakeaways: [
-          "Lực đẩy đến từ động lượng khí xả.",
-          "Lực đẩy phải thắng trọng lượng để leo.",
+          "Lực đẩy đến từ động lượng của luồng khí phụt.",
+          "Lực đẩy phải lớn hơn trọng lượng thì tên lửa mới bay lên.",
           "Quỹ đạo cần tốc độ ngang lớn, không chỉ độ cao.",
         ],
         didYouKnow: "Phần lớn khối lượng tên lửa lúc phóng là chất đẩy.",
         quiz: {
-          question: "Vì sao tên lửa bỏ tầng rỗng?",
+          question: "Vì sao tên lửa thả bỏ các tầng đã cạn?",
           choices: [
             "Để trông nhỏ hơn",
-            "Để vứt khối lượng không còn giúp ích",
+            "Để bớt phần khối lượng không còn ích gì",
             "Để làm mát động cơ",
           ],
           correctIndex: 1,
-          explanation: "Thùng rỗng là khối lượng chết; bỏ đi thì gia tốc tốt hơn.",
+          explanation: "Thùng rỗng chỉ làm nặng thêm; bỏ đi thì tên lửa tăng tốc tốt hơn.",
         },
         previewQuestion: "Vì sao lúc phóng lực đẩy phải lớn hơn trọng lượng?",
         tryAtHome: {
           title: "Khối lượng và lực đẩy với xe đồ chơi",
           materials: [
             "Một xe đồ chơi",
-            "Đồng xu làm hàng",
+            "Vài đồng xu làm hàng hóa",
           ],
           steps: [
             "Đẩy xe rỗng và xem nó lăn.",
-            "Thêm xu rồi đẩy cùng sức. Khối lượng lớn hơn, gia tốc nhỏ hơn.",
+            "Đặt thêm đồng xu rồi đẩy mạnh như cũ. Khối lượng lớn hơn thì gia tốc nhỏ hơn.",
           ],
         },
       },
       adult: {
         title: "Tên lửa lên vũ trụ thế nào",
         dek: "Tỉ số lực đẩy trên trọng lượng, phương trình tên lửa, và vận tốc quỹ đạo.",
-        body: "Một lần phóng là cuộc đấu giữa lực đẩy, trọng lượng, lực cản và tổn hao hấp dẫn. Động cơ tạo lực đẩy bằng cách giãn khí nóng qua loa phụt. Trong chân không cùng nguyên lý động lượng vẫn đúng; không cần đẩy vào không khí.\n\nPhương trình Tsiolkovsky cho thấy tỉ số khối lượng quan trọng: mỗi kilogram hàng hoặc kết cấu thêm đòi hỏi thêm chất đẩy. Tổn hao hấp dẫn phạt cú leo chậm, còn lực cản phạt cú leo nhanh trong không khí dày, nên quỹ đạo nghiêng dần. Bay quỹ đạo cần khoảng 7,8 km/s theo phương ngang ở quỹ đạo thấp, cộng tổn hao. Trước chuyến bay quỹ đạo năm 1962 của John Glenn, nhà toán học Katherine Johnson đã tự tay kiểm tra lại các con số quỹ đạo do máy tính đưa ra.",
+        body: "Mỗi lần phóng là một cuộc giằng co giữa lực đẩy, trọng lượng, lực cản không khí và tổn hao trọng lực. Động cơ tạo lực đẩy bằng cách cho khí nóng giãn nở qua loa phụt. Trong chân không, nguyên lý động lượng vẫn đúng, nên tên lửa không cần đẩy vào không khí.\n\nPhương trình Tsiolkovsky cho thấy vì sao tỉ số khối lượng quan trọng: thêm mỗi kilôgam hàng hay kết cấu là phải thêm nhiều chất đẩy. Bay lên quá chậm thì tổn hao trọng lực lớn, còn bay quá nhanh trong lớp không khí dày thì lực cản lớn, nên tên lửa nghiêng dần đường bay. Để ở lại quỹ đạo thấp, tàu cần tốc độ khoảng 7,8 km/s theo phương ngang, chưa kể các tổn hao. Trước chuyến bay quỹ đạo năm 1962 của John Glenn, nhà toán học Katherine Johnson đã tự tay kiểm tra lại các con số quỹ đạo do máy tính đưa ra.",
         keyTakeaways: [
-          "Tên lửa chạy nhờ động lượng, kể cả trong chân không.",
+          "Tên lửa bay nhờ động lượng, kể cả trong chân không.",
           "Tỉ số khối lượng chi phối phương trình tên lửa.",
-          "Quỹ đạo là cú rơi tốc độ cao quanh Trái Đất.",
+          "Bay trên quỹ đạo là rơi rất nhanh vòng quanh Trái Đất.",
         ],
-        didYouKnow: "Tên lửa có thể chỉnh lực, xoay động cơ và tách tầng để lái và vứt khối lượng.",
+        didYouKnow: "Tên lửa có thể tăng giảm lực đẩy, xoay động cơ để lái và tách tầng để nhẹ bớt.",
         quiz: {
           question: "Quỹ đạo thấp cần thêm tốc độ gì ngoài việc leo cao?",
           choices: [
@@ -326,28 +326,28 @@ export const howDoRocketsLaunch = defineTopic({
       deep_dive: {
         title: "Động cơ đẩy, tổn hao, và cửa sổ phóng",
         dek: "Xung riêng, ngân sách delta-v, và vì sao tên lửa tách tầng.",
-        body: "Xung riêng cho biết động cơ biến chất đẩy thành động lượng hiệu quả đến đâu. Nó bằng tốc độ khí phụt chia cho g, nên có đơn vị là giây. Động cơ RS-25 đốt hydro với oxy. Trong chân không nó đạt 452 giây, nhưng ở mực nước biển chỉ còn 366, vì áp suất không khí bên ngoài làm mất một phần lực đẩy. Con số trong chân không ứng với tốc độ khí phụt khoảng 4,4 kilômét mỗi giây, gần mức tốt nhất mà phản ứng hóa học cho phép.\n\nQuỹ đạo thấp quanh Trái Đất đòi hỏi nhiều hơn hẳn, khoảng 7,8 kilômét mỗi giây. Phương trình tên lửa cho thấy cái giá phải trả. Tốc độ tăng thêm bằng tốc độ khí phụt nhân với logarit tự nhiên của tỉ số giữa khối lượng đầy và khối lượng rỗng. Logarit tăng chậm, nên càng muốn nhanh thêm một chút càng tốn nhiều chất đẩy. Để tăng tốc 8 kilômét mỗi giây, một tên lửa hydro lý tưởng phải có khoảng 83% khối lượng là chất đẩy. Ngân sách delta-v thực tế còn phải trả cho tổn hao trọng lực, lực cản và việc lái. Lúc rời bệ, Saturn V có 85% khối lượng là chất đẩy, còn phần hàng lên tới quỹ đạo Trái Đất chỉ khoảng 4%.\n\nTách tầng cải thiện tỉ số khối lượng theo từng nấc, bằng cách bỏ lại thùng chứa và động cơ đã xong việc. Tái sử dụng thì đổi hiệu năng lấy chi phí. Tàu con thoi đưa khoảng 120 tấn lên quỹ đạo, nhưng 100 tấn trong đó là phần tàu dùng lại được.\n\nCửa sổ phóng tới hành tinh khác phụ thuộc vào hình học quỹ đạo, không chỉ vào thời tiết. Khoảng 25 tháng mới có một dịp bay tới sao Hỏa với ít năng lượng nhất, vì tàu phải đến quỹ đạo sao Hỏa đúng lúc sao Hỏa ở đó.\n\nHóa học đặt ra một mức trần, nên các kỹ sư tìm cách vượt qua. Vào thập niên 1970, một động cơ thử nghiệm dùng lò phản ứng hạt nhân để nung nóng hydro. Nó đạt mức tương đương 8,3 kilômét mỗi giây, gần gấp đôi động cơ hóa học tốt nhất. Phóng thường xuyên lại gặp một giới hạn khác. Cơ quan Vũ trụ châu Âu cảnh báo rằng dù không phóng thêm gì, rác vũ trụ vẫn sẽ tăng, vì các vụ vỡ sinh ra mảnh vụn nhanh hơn khí quyển kịp dọn. Những bài toán kỹ thuật còn mở gồm động cơ methane, chất đẩy làm lạnh cho đặc hơn, và cách phóng nhiều mà không làm chuyện đó tệ thêm.",
+        body: "Xung riêng cho biết động cơ biến chất đẩy thành động lượng hiệu quả đến đâu. Nó bằng tốc độ khí phụt chia cho g, nên có đơn vị là giây. Động cơ RS-25 đốt hydro với oxy. Trong chân không nó đạt 452 giây, nhưng ở mực nước biển chỉ còn 366, vì áp suất không khí bên ngoài làm mất một phần lực đẩy. Con số trong chân không ứng với tốc độ khí phụt khoảng 4,4 kilômét mỗi giây, gần mức tốt nhất mà phản ứng hóa học cho phép.\n\nQuỹ đạo thấp quanh Trái Đất đòi hỏi nhiều hơn hẳn, khoảng 7,8 kilômét mỗi giây. Phương trình tên lửa cho thấy cái giá phải trả. Tốc độ tăng thêm bằng tốc độ khí phụt nhân với logarit tự nhiên của tỉ số giữa khối lượng đầy và khối lượng rỗng. Logarit tăng chậm, nên càng muốn nhanh thêm một chút càng tốn nhiều chất đẩy. Để tăng tốc 8 kilômét mỗi giây, một tên lửa hydro lý tưởng phải có khoảng 83% khối lượng là chất đẩy. Ngân sách delta-v thực tế còn phải trả cho tổn hao trọng lực, lực cản và việc lái. Lúc rời bệ, Saturn V có 85% khối lượng là chất đẩy, còn phần hàng lên tới quỹ đạo Trái Đất chỉ khoảng 4%.\n\nTách tầng cải thiện tỉ số khối lượng theo từng nấc, bằng cách bỏ lại thùng chứa và động cơ đã xong việc. Tái sử dụng thì đổi hiệu năng lấy chi phí. Tàu con thoi đưa khoảng 120 tấn lên quỹ đạo, nhưng 100 tấn trong đó là phần tàu dùng lại được.\n\nCửa sổ phóng tới hành tinh khác phụ thuộc vào hình học quỹ đạo, không chỉ vào thời tiết. Khoảng 26 tháng mới có một dịp bay tới sao Hỏa với ít năng lượng nhất, vì tàu phải đến quỹ đạo sao Hỏa đúng lúc sao Hỏa ở đó.\n\nHóa học đặt ra một mức trần, nên các kỹ sư tìm cách vượt qua. Đến đầu thập niên 1970, người ta đã thử trên mặt đất những động cơ dùng lò phản ứng hạt nhân để nung nóng hydro. Tốc độ khí phụt của chúng đạt khoảng 8 kilômét mỗi giây, gần gấp đôi động cơ hóa học tốt nhất. Chưa động cơ nào như vậy từng bay. Phóng thường xuyên lại gặp một giới hạn khác. Cơ quan Vũ trụ châu Âu cảnh báo rằng dù không phóng thêm gì, rác vũ trụ vẫn sẽ tăng, vì các vụ vỡ sinh ra mảnh vụn nhanh hơn khí quyển kịp dọn. Các kỹ sư còn đang phát triển động cơ methane dùng lại được, chất đẩy làm lạnh sâu cho đặc hơn để bình chứa được nhiều hơn, và cách phóng thường xuyên mà không làm rác vũ trụ tăng thêm.",
         keyTakeaways: [
-          "Xung riêng và tỉ số khối lượng đặt hiệu năng tên lửa hóa học.",
+          "Xung riêng và tỉ số khối lượng quyết định hiệu năng của tên lửa hóa học.",
           "Ngân sách delta-v gồm tổn hao, không chỉ vận tốc quỹ đạo.",
-          "Tách tầng và tái sử dụng là đánh đổi khối lượng và chi phí.",
+          "Tách tầng và tái sử dụng là những cách đánh đổi giữa khối lượng và chi phí.",
         ],
-        didYouKnow: "Phương trình tên lửa là hàm mũ: tăng hiệu suất nhỏ có thể tiết kiệm nhiều chất đẩy.",
+        didYouKnow: "Phương trình tên lửa có dạng hàm mũ: hiệu suất tăng một chút cũng có thể tiết kiệm rất nhiều chất đẩy.",
         quiz: {
           question: "Xung riêng đo gì?",
           choices: [
             "Chất lượng sơn",
-            "Hiệu quả chất đẩy tạo xung",
+            "Chất đẩy tạo ra xung lượng hiệu quả đến đâu",
             "Chỉ tiếng ồn động cơ",
           ],
           correctIndex: 1,
-          explanation: "Isp là xung trên đơn vị trọng lượng chất đẩy, gần với tốc độ xả.",
+          explanation: "Xung riêng là xung lượng trên mỗi đơn vị trọng lượng chất đẩy, cho biết khí phụt nhanh đến đâu.",
         },
-        previewQuestion: "Vì sao phương trình tên lửa phạt khối lượng khô thêm rất nặng?",
+        previewQuestion: "Vì sao chỉ thêm một ít khối lượng khô mà tên lửa phải trả giá rất đắt?",
         openQuestions: [
-          "Tái sử dụng toàn phần đi được bao xa trước khi chi phí tân trang xóa lợi ích?",
-          "Luật rác nào giữ tần suất phóng cao bền vững?",
-          "Đẩy nhiệt hạt nhân hoặc động cơ tiên tiến khác có vượt Isp hóa học cho chuyến sao Hỏa có người không?",
+          "Tái sử dụng toàn bộ tên lửa có lợi đến đâu trước khi chi phí tân trang làm mất hết phần lợi?",
+          "Quy định nào về rác vũ trụ giúp ta phóng thường xuyên mà vẫn bền vững?",
+          "Động cơ nhiệt hạt nhân hoặc công nghệ mới khác có vượt được động cơ hóa học cho chuyến bay chở người tới sao Hỏa không?",
         ],
       },
     },

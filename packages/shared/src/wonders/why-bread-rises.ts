@@ -28,7 +28,7 @@ export const whyBreadRises = defineWonder({
     missions: [
       { text: t("Wake the yeast and puff up the dough", "Đánh thức men cho bột phồng lên"), goal: { kind: "stage", index: 2 } },
       { text: t("Bake it all the way through", "Nướng cho bánh chín hẳn bên trong"), goal: { kind: "stage", index: 5 } },
-      { text: t("Find the yeast's favourite: just cooler than your body", "Tìm độ ấm men thích nhất: mát hơn cơ thể bạn một chút"), goal: { kind: "between", from: 30, to: 35 } },
+      { text: t("Find the yeast's favorite: just cooler than your body", "Tìm độ ấm men thích nhất: mát hơn cơ thể bạn một chút"), goal: { kind: "between", from: 30, to: 35 } },
     ],
   },
   story: [
