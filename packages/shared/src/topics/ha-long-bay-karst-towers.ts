@@ -37,7 +37,7 @@ export const haLongBayKarstTowers = defineTopic({
       term: { en: "limestone", vi: "đá vôi" },
       explanation: {
         en: "Rock made mostly of calcium carbonate, often from the shells and skeletons of sea creatures that piled up on ancient seafloors.",
-        vi: "Loại đá chủ yếu gồm canxi cacbonat, thường hình thành từ vỏ và xương của sinh vật biển tích tụ dưới đáy những vùng biển xưa.",
+        vi: "Loại đá chủ yếu gồm calcium carbonate, thường hình thành từ vỏ và xương của sinh vật biển tích tụ dưới đáy những vùng biển xưa.",
       },
     },
     {
@@ -53,7 +53,7 @@ export const haLongBayKarstTowers = defineTopic({
       term: { en: "carbonic acid", vi: "axit cacbonic" },
       explanation: {
         en: "A weak acid made when carbon dioxide dissolves in water. It slowly eats away at limestone.",
-        vi: "Một loại axit yếu tạo thành khi khí cacbonic hòa vào nước. Nó gặm mòn đá vôi từng chút một.",
+        vi: "Một loại acid yếu tạo thành khi khí carbon dioxide hòa vào nước. Nó gặm mòn đá vôi từng chút một.",
       },
     },
     {
@@ -256,7 +256,7 @@ export const haLongBayKarstTowers = defineTopic({
       kids: {
         title: "Vì sao vịnh Hạ Long có hàng nghìn cột đá vôi?",
         dek: "Nước mưa chậm rãi tạc nên những ngọn núi từ đá của đáy biển xưa, rồi biển dâng lên bao quanh chúng.",
-        body: "Ở vịnh Hạ Long, miền Bắc nước mình, có khoảng 1.600 hòn đảo đá nhô lên giữa làn nước xanh êm. Nhiều đảo cao và dựng đứng, trông như những cột đá khổng lồ đội mũ rừng xanh. Các đảo ấy từ đâu mà có nhỉ?\n\nĐảo được làm từ đá vôi. Đá vôi hình thành dưới đáy những vùng biển rất xưa, cách đây hàng trăm triệu năm, từ vỏ sò ốc và các sinh vật biển nhỏ xíu chồng lên nhau từng lớp. Rất chậm rãi, Trái Đất đẩy đáy biển cũ ấy lên thành đất liền. Rồi nước mưa bắt tay vào việc. Nước mưa hòa với một chất khí tên là khí cacbonic và trở nên hơi chua một chút xíu, giống như nước có ga thật nhạt. Năm này qua năm khác, nước mưa hòa tan đá vôi dọc theo các khe nứt, khoét thành những thung lũng sâu và để lại những ngọn núi cao.\n\nTừ rất lâu rồi, vào thời kỳ băng hà cuối cùng, mực nước biển thấp hơn bây giờ rất nhiều và vịnh còn là đất liền. Khi băng tan, biển dâng lên và tràn vào các thung lũng. Chỉ còn đỉnh núi nhô khỏi mặt nước. Đó chính là những hòn đảo mà mình thấy hôm nay.",
+        body: "Ở vịnh Hạ Long, miền Bắc nước mình, có khoảng 1.600 hòn đảo đá nhô lên giữa làn nước xanh êm. Nhiều đảo cao và dựng đứng, trông như những cột đá khổng lồ đội mũ rừng xanh. Các đảo ấy từ đâu mà có nhỉ?\n\nĐảo được làm từ đá vôi. Đá vôi hình thành dưới đáy những vùng biển rất xưa, cách đây hàng trăm triệu năm, từ vỏ sò ốc và các sinh vật biển nhỏ xíu chồng lên nhau từng lớp. Rất chậm rãi, Trái Đất đẩy đáy biển cũ ấy lên thành đất liền. Rồi nước mưa bắt tay vào việc. Nước mưa hòa với một chất khí tên là carbon dioxide (khí cacbonic) và trở nên hơi chua một chút xíu, giống như nước có ga thật nhạt. Năm này qua năm khác, nước mưa hòa tan đá vôi dọc theo các khe nứt, khoét thành những thung lũng sâu và để lại những ngọn núi cao.\n\nTừ rất lâu rồi, vào thời kỳ băng hà cuối cùng, mực nước biển thấp hơn bây giờ rất nhiều và vịnh còn là đất liền. Khi băng tan, biển dâng lên và tràn vào các thung lũng. Chỉ còn đỉnh núi nhô khỏi mặt nước. Đó chính là những hòn đảo mà mình thấy hôm nay.",
         keyTakeaways: [
           "Các đảo được làm từ đá vôi, hình thành dưới đáy biển xưa.",
           "Nước mưa hơi chua đã hòa tan đá và tạc nên những ngọn núi cao.",
@@ -277,11 +277,11 @@ export const haLongBayKarstTowers = defineTopic({
         },
         previewQuestion: "Đoán xem: các đảo ở Hạ Long có phải lúc nào cũng nằm giữa biển không?",
         tryAtHome: {
-          title: "Làm một vịnh biển của riêng con",
+          title: "Làm một vịnh biển của riêng bạn",
           materials: ["Một khay nướng bánh hoặc hộp nhựa", "Đất nặn", "Một ca nước"],
           steps: [
             "Nặn năm, sáu ngọn núi lồi lõm, có ngọn cao ngọn thấp. Ấn chúng xuống khay, đặt sát nhau.",
-            "Từ từ rót nước vào khay. Con để ý xem nước tràn vào những chỗ trũng giữa các ngọn núi trước.",
+            "Từ từ rót nước vào khay. Bạn để ý xem nước tràn vào những chỗ trũng giữa các ngọn núi trước.",
             "Rót thêm nữa. Núi thấp chìm mất, núi cao biến thành đảo. Biển dâng cũng đã làm nên vịnh Hạ Long như thế đấy.",
           ],
         },
@@ -289,10 +289,10 @@ export const haLongBayKarstTowers = defineTopic({
       explorer: {
         title: "Từ đáy biển thành rừng đá, rồi lại về với biển",
         dek: "Tháp đá Hạ Long trải qua ba chặng: đá vôi hình thành trong biển cổ, nước mưa tạc núi trên đất liền, và biển dâng sau thời kỳ băng hà.",
-        body: "Câu chuyện của vịnh Hạ Long có ba hồi. Hồi thứ nhất, biển cổ phủ kín vùng đất này. Vỏ sò, san hô và vô số sinh vật nhỏ có vỏ bằng canxi cacbonat lắng xuống đáy biển, rồi đông cứng thành những lớp đá vôi dày, phần lớn từ hàng trăm triệu năm trước. Hồi thứ hai, vỏ Trái Đất chuyển động chậm chạp, nâng các lớp đá lên khỏi mặt biển, uốn cong và làm chúng nứt nẻ.\n\nĐến lượt nước mưa ra tay. Khi rơi qua không khí và thấm qua đất, nước mưa hòa thêm khí cacbonic và tạo thành axit cacbonic, chính là loại axit yếu làm nên vị the the của nước có ga. Axit cacbonic hòa tan đá vôi. Nó làm việc nhanh nhất ở các khe nứt, nới rộng chúng thành rãnh, rồi thành thung lũng. Ở vùng khí hậu nóng ẩm như miền Bắc nước ta, mưa mùa hè nhiều, cây cối rậm rạp thải khí cacbonic vào đất, nên đá vôi bị hòa tan khá nhanh. Qua hàng triệu năm, cả vùng biến thành một rừng đá với những ngọn núi hình nón và tháp đá dựng đứng, bên trong rỗng thành hang.\n\nHồi thứ ba diễn ra nhanh hơn nhiều. Khoảng 20.000 năm trước, giữa thời kỳ băng hà cuối cùng, nước bị khóa trong các khối băng khổng lồ nhiều đến mức mực nước biển thấp hơn bây giờ chừng 120 mét. Phần lớn vịnh Bắc Bộ khi ấy là đất liền. Băng tan, biển dâng trở lại và tràn vào vùng trũng giữa các tháp đá. Ngày nay vịnh Hạ Long có khoảng 1.600 hòn đảo, gần 2.000 nếu tính cả vịnh Bái Tử Long bên cạnh. Ở mép nước, biển vẫn miệt mài khoét vào chân mỗi hòn đảo một đường rãnh gọi là ngấn biển.",
+        body: "Câu chuyện của vịnh Hạ Long có ba hồi. Hồi thứ nhất, biển cổ phủ kín vùng đất này. Vỏ sò, san hô và vô số sinh vật nhỏ có vỏ bằng calcium carbonate lắng xuống đáy biển, rồi đông cứng thành những lớp đá vôi dày, phần lớn từ hàng trăm triệu năm trước. Hồi thứ hai, vỏ Trái Đất chuyển động chậm chạp, nâng các lớp đá lên khỏi mặt biển, uốn cong và làm chúng nứt nẻ.\n\nĐến lượt nước mưa ra tay. Khi rơi qua không khí và thấm qua đất, nước mưa hòa thêm khí carbon dioxide và tạo thành carbonic acid, chính là loại acid yếu làm nên vị the the của nước có ga. Carbonic acid hòa tan đá vôi. Nó làm việc nhanh nhất ở các khe nứt, nới rộng chúng thành rãnh, rồi thành thung lũng. Ở vùng khí hậu nóng ẩm như miền Bắc nước ta, mưa mùa hè nhiều, cây cối rậm rạp thải khí carbon dioxide vào đất, nên đá vôi bị hòa tan khá nhanh. Qua hàng triệu năm, cả vùng biến thành một rừng đá với những ngọn núi hình nón và tháp đá dựng đứng, bên trong rỗng thành hang.\n\nHồi thứ ba diễn ra nhanh hơn nhiều. Khoảng 20.000 năm trước, giữa thời kỳ băng hà cuối cùng, nước bị khóa trong các khối băng khổng lồ nhiều đến mức mực nước biển thấp hơn bây giờ chừng 120 mét. Phần lớn vịnh Bắc Bộ khi ấy là đất liền. Băng tan, biển dâng trở lại và tràn vào vùng trũng giữa các tháp đá. Ngày nay vịnh Hạ Long có khoảng 1.600 hòn đảo, gần 2.000 nếu tính cả vịnh Bái Tử Long bên cạnh. Ở mép nước, biển vẫn miệt mài khoét vào chân mỗi hòn đảo một đường rãnh gọi là ngấn biển.",
         keyTakeaways: [
           "Đá vôi ở Hạ Long hình thành từ sinh vật biển dưới đáy biển cổ.",
-          "Axit cacbonic trong nước mưa và trong đất đã hòa tan đá dọc theo khe nứt, tạc nên tháp đá qua hàng triệu năm.",
+          "Carbonic acid trong nước mưa và trong đất đã hòa tan đá dọc theo khe nứt, tạc nên tháp đá qua hàng triệu năm.",
           "Khi thời kỳ băng hà cuối cùng kết thúc, biển dâng khoảng 120 mét và nhấn chìm cả vùng.",
         ],
         didYouKnow:
@@ -302,15 +302,15 @@ export const haLongBayKarstTowers = defineTopic({
           choices: [
             "Vì nước mưa mặn",
             "Vì nước mưa ấm",
-            "Vì nước mưa hòa khí cacbonic và trở thành axit yếu",
+            "Vì nước mưa hòa khí carbon dioxide và trở thành acid yếu",
           ],
           correctIndex: 2,
           explanation:
-            "Khí cacbonic từ không khí và từ đất hòa vào nước mưa tạo thành axit cacbonic. Axit này biến đá vôi thành chất tan được trong nước, rồi dòng nước cuốn đi.",
+            "Khí carbon dioxide từ không khí và từ đất hòa vào nước mưa tạo thành carbonic acid. Acid này biến đá vôi thành chất tan được trong nước, rồi dòng nước cuốn đi.",
         },
         previewQuestion: "Làm sao nước mưa có thể tạc một ngọn núi thành tháp đá?",
         tryAtHome: {
-          title: "Axit gặm đá",
+          title: "Acid gặm đá",
           materials: [
             "Một mẩu vỏ trứng sạch hoặc vỏ sò",
             "Giấm trắng",
@@ -321,18 +321,18 @@ export const haLongBayKarstTowers = defineTopic({
           steps: [
             "Nhờ người lớn rót một ít giấm vào một cốc, và lượng nước lọc tương tự vào cốc còn lại.",
             "Thả vào mỗi cốc một mẩu vỏ trứng. Quan sát thật kỹ những bọt khí li ti.",
-            "Bọt khí trong cốc giấm là khí cacbonic thoát ra khi axit hòa tan vỏ trứng. Vỏ trứng và đá vôi đều được làm từ canxi cacbonat.",
-            "Nước mưa là axit yếu hơn giấm rất nhiều nên làm việc chậm hơn hẳn, nhưng ở Hạ Long nó đã có hàng triệu năm. Nhớ giữ giấm tránh xa mắt và rửa tay sau khi làm xong.",
+            "Bọt khí trong cốc giấm là khí carbon dioxide thoát ra khi acid hòa tan vỏ trứng. Vỏ trứng và đá vôi đều được làm từ calcium carbonate.",
+            "Nước mưa là acid yếu hơn giấm rất nhiều nên làm việc chậm hơn hẳn, nhưng ở Hạ Long nó đã có hàng triệu năm. Nhớ giữ giấm tránh xa mắt và rửa tay sau khi làm xong.",
           ],
         },
       },
       adult: {
         title: "Nước mưa và biển dâng đã tạc nên vịnh Hạ Long ra sao?",
         dek: "Vịnh Hạ Long là một vùng karst bị biển nhấn chìm: núi đá vôi được tạc trên đất liền, rồi ngập nước khi thời kỳ băng hà cuối cùng kết thúc.",
-        body: "Vịnh Hạ Long, nằm ở bờ biển đông bắc Việt Nam trong vịnh Bắc Bộ, có khoảng 1.600 đảo và đảo nhỏ bằng đá vôi, gần 2.000 nếu tính cả vịnh Bái Tử Long liền kề. Các con số không thống nhất, một phần vì khó định ra khi nào một mỏm đá được coi là đảo. UNESCO công nhận vịnh là Di sản Thiên nhiên Thế giới năm 1994 nhờ giá trị cảnh quan, lần nữa năm 2000 nhờ giá trị địa chất, và năm 2023 mở rộng di sản sang quần đảo Cát Bà.\n\nĐá ở đây vốn là đáy biển. Phần lớn là đá vôi lắng đọng trong những vùng biển nông và ấm từ hàng trăm triệu năm trước, cấu tạo từ vỏ và xương bằng canxi cacbonat của sinh vật biển. Về sau, chuyển động của vỏ Trái Đất nâng các lớp đá này lên khỏi mặt biển và làm chúng vỡ ra theo các khe nứt và đứt gãy. Chính những vết nứt ấy vạch sẵn đường cho mọi thứ diễn ra sau đó.\n\nĐá vôi chịu mài mòn khá tốt nhưng lại yếu trước axit. Nước mưa hấp thụ khí cacbonic từ không khí, và còn hấp thụ nhiều hơn khi thấm qua đất, nơi rễ cây và xác thực vật phân hủy thải ra khí này. Kết quả là axit cacbonic, biến canxi cacbonat thành canxi bicacbonat hòa tan để dòng nước mang đi. Với khí hậu gió mùa nóng ẩm và thảm thực vật dày của miền Bắc, quá trình này diễn ra nhanh. Nước len theo khe nứt, khoét rộng chúng thành thung lũng và hố sụt, chừa lại những ngọn núi vách dựng đứng. Giới địa chất mô tả cảnh quan này bằng hai thuật ngữ gốc Trung Quốc: phong tùng (fengcong), những cụm đỉnh hình nón nối nhau ở chân, và phong linh (fenglin), những tháp đá đứng riêng lẻ trên nền phẳng. Hạ Long có cả hai kiểu.\n\nRồi biển tràn vào. Khoảng 20.000 năm trước, ở đỉnh điểm của thời kỳ băng hà cuối cùng, mực nước biển toàn cầu thấp hơn hiện nay chừng 120 mét, và đáy vịnh Bắc Bộ là đất liền. Khi các khối băng tan, biển dần phủ lên thềm lục địa, rồi trong khoảng mười nghìn năm trở lại đây tràn vào các thung lũng của vùng karst Hạ Long. Những gì du khách thấy hôm nay chỉ là nửa trên của một miền đồi núi, còn nửa dưới đã chìm trong nước. Ở mép nước, biển vẫn tiếp tục làm việc. Sự hòa tan, những con sóng nhỏ và các sinh vật đục đá khoét vào chân mỗi hòn đảo thành ngấn biển, mà sách địa lý quen gọi là hàm ếch sóng vỗ, khiến vách đá bị hẫng chân và đôi khi sụp xuống. Bên trong các đảo, những hang động như hang Sửng Sốt trên đảo Bồ Hòn đã được dòng nước ngầm khoét ra từ trước đó rất lâu.",
+        body: "Vịnh Hạ Long, nằm ở bờ biển đông bắc Việt Nam trong vịnh Bắc Bộ, có khoảng 1.600 đảo và đảo nhỏ bằng đá vôi, gần 2.000 nếu tính cả vịnh Bái Tử Long liền kề. Các con số không thống nhất, một phần vì khó định ra khi nào một mỏm đá được coi là đảo. UNESCO công nhận vịnh là Di sản Thiên nhiên Thế giới năm 1994 nhờ giá trị cảnh quan, lần nữa năm 2000 nhờ giá trị địa chất, và năm 2023 mở rộng di sản sang quần đảo Cát Bà.\n\nĐá ở đây vốn là đáy biển. Phần lớn là đá vôi lắng đọng trong những vùng biển nông và ấm từ hàng trăm triệu năm trước, cấu tạo từ vỏ và xương bằng calcium carbonate của sinh vật biển. Về sau, chuyển động của vỏ Trái Đất nâng các lớp đá này lên khỏi mặt biển và làm chúng vỡ ra theo các khe nứt và đứt gãy. Chính những vết nứt ấy vạch sẵn đường cho mọi thứ diễn ra sau đó.\n\nĐá vôi chịu mài mòn khá tốt nhưng lại yếu trước acid. Nước mưa hấp thụ khí carbon dioxide từ không khí, và còn hấp thụ nhiều hơn khi thấm qua đất, nơi rễ cây và xác thực vật phân hủy thải ra khí này. Kết quả là carbonic acid, biến calcium carbonate thành calcium bicarbonate hòa tan để dòng nước mang đi. Với khí hậu gió mùa nóng ẩm và thảm thực vật dày của miền Bắc, quá trình này diễn ra nhanh. Nước len theo khe nứt, khoét rộng chúng thành thung lũng và hố sụt, chừa lại những ngọn núi vách dựng đứng. Giới địa chất mô tả cảnh quan này bằng hai thuật ngữ gốc Trung Quốc: phong tùng (fengcong), những cụm đỉnh hình nón nối nhau ở chân, và phong linh (fenglin), những tháp đá đứng riêng lẻ trên nền phẳng. Hạ Long có cả hai kiểu.\n\nRồi biển tràn vào. Khoảng 20.000 năm trước, ở đỉnh điểm của thời kỳ băng hà cuối cùng, mực nước biển toàn cầu thấp hơn hiện nay chừng 120 mét, và đáy vịnh Bắc Bộ là đất liền. Khi các khối băng tan, biển dần phủ lên thềm lục địa, rồi trong khoảng mười nghìn năm trở lại đây tràn vào các thung lũng của vùng karst Hạ Long. Những gì du khách thấy hôm nay chỉ là nửa trên của một miền đồi núi, còn nửa dưới đã chìm trong nước. Ở mép nước, biển vẫn tiếp tục làm việc. Sự hòa tan, những con sóng nhỏ và các sinh vật đục đá khoét vào chân mỗi hòn đảo thành ngấn biển, mà sách địa lý quen gọi là hàm ếch sóng vỗ, khiến vách đá bị hẫng chân và đôi khi sụp xuống. Bên trong các đảo, những hang động như hang Sửng Sốt trên đảo Bồ Hòn đã được dòng nước ngầm khoét ra từ trước đó rất lâu.",
         keyTakeaways: [
           "Hạ Long là vùng karst bị biển nhấn chìm, với khoảng 1.600 đảo tùy cách đếm.",
-          "Axit cacbonic từ nước mưa và từ đất đã hòa tan đá vôi nứt nẻ thành núi nón và tháp đá.",
+          "Carbonic acid từ nước mưa và từ đất đã hòa tan đá vôi nứt nẻ thành núi nón và tháp đá.",
           "Biển dâng sau thời kỳ băng hà tràn ngập các thung lũng, và ngấn biển vẫn đang khoét chân đảo đến hôm nay.",
         ],
         didYouKnow:
@@ -353,28 +353,28 @@ export const haLongBayKarstTowers = defineTopic({
       deep_dive: {
         title: "Karst tháp bị nhấn chìm: hòa tan, mực xâm thực cơ sở và biển",
         dek: "Hạ Long ghi lại cùng lúc ba quá trình: sự hòa tan karst nhiệt đới, mực xâm thực cơ sở lên xuống theo các kỳ băng hà, và ngấn biển khoét vào đường bờ hiện tại.",
-        body: "Vịnh Hạ Long thường được mô tả là một vùng karst phong tùng (fengcong) và phong linh (fenglin) bị biển nhấn chìm. Phần lớn đá vôi của các đảo thường được xếp vào kỷ Carbon và kỷ Permi, khoảng 350 đến 250 triệu năm trước, lắng đọng thành các thềm cacbonat trong biển nông nhiệt đới. Về sau, chuyển động kiến tạo nâng khối đá lên, làm nó biến dạng và nứt vỡ. Bản thân địa hình karst thì trẻ hơn đá rất nhiều. Quá trình karst hóa ở đây thường được ước tính kéo dài khoảng 20 triệu năm trong khí hậu nhiệt đới ẩm, nhưng xác định thời điểm khởi đầu của một vùng karst rất khó, nên con số này là ước lượng chứ không phải số đo.\n\nPhản ứng hóa học thì đơn giản, tốc độ mới là chuyện phức tạp. Khí cacbonic hòa vào nước tạo thành axit cacbonic, và axit này biến canxit rắn thành ion canxi và ion bicacbonat tan trong nước. Chỉ riêng khí cacbonic trong khí quyển thì nước mưa chỉ hơi chua nhẹ. Động lực lớn hơn nằm trong đất, nơi hô hấp của rễ cây và sự phân hủy đẩy nồng độ khí cacbonic lên gấp nhiều lần ngoài trời. Nước ấm thực ra giữ được ít khí hòa tan hơn nước lạnh, nhưng mưa lớn và hoạt động sinh học mạnh mẽ trong đất nhiệt đới bù lại dư thừa, và đó là một lý do khiến karst nhiệt đới ngoạn mục đến vậy. Sự hòa tan tập trung ở nơi nước tập trung: dọc khe nứt và đứt gãy, trong các vùng trũng kín, và ở chân sườn núi. Các vùng trũng sâu dần rồi nối vào nhau, các ngọn núi nón tách rời, và ở nơi mặt đất bị hạ thấp gần mực nước ngầm, những tháp đá riêng lẻ có thể đứng trên một đồng bằng phẳng. Fengcong chuyển thành fenglin chính xác ra sao, và vách tháp dựng đứng có bao nhiêu phần nhờ đầm lầy, sông suối khoét vào chân núi, vẫn còn được giới nghiên cứu karst bàn cãi.\n\nMực xâm thực cơ sở là chìa khóa để hiểu Hạ Long. Trong các thời kỳ băng hà, mực nước biển hạ xuống tới khoảng 120 mét, để lộ đáy vịnh Bắc Bộ. Khi đó vùng karst nằm sâu trong đất liền, được sông suối và nước ngầm tiêu thoát về một bờ biển ở rất xa. Các chu kỳ băng hà lặp lại khiến mực xâm thực cơ sở lên xuống nhiều lần, và những tầng hang ở các độ cao khác nhau trong đảo có thể ghi lại một phần những mốc ấy. Sau cực đại băng hà cuối cùng, khoảng 20.000 năm trước, biển dâng lên và tràn tới vịnh trong thế Holocen. Những hồ nước kín giữa lòng một số đảo, nơi thuyền nhỏ phải luồn qua hang thấp mới vào được, chính là các vùng trũng kín bị biển nhấn chìm.\n\nỞ đường bờ hiện tại, nhà điêu khắc chính là ngấn biển. Bờ đá vôi nhiệt đới hình thành ngấn ở vùng triều nhờ tổng hợp của sự hòa tan do nước biển, tác động của sóng, và sự xói mòn sinh học do các sinh vật gặm hoặc đục vào đá như ốc, song kinh, các loài hai mảnh vỏ đục đá và bọt biển. Trong một vịnh kín gió như Hạ Long, nơi sóng thường nhỏ, tác động hóa học và sinh học đóng vai trò rất lớn. Ngấn biển khoét sâu vào chân vách cho đến khi từng mảng đá sụp xuống, nhờ vậy vách đảo luôn dựng đứng. Những ngấn ở các độ cao khác cho thấy mực nước biển tương đối không hề cố định, nhưng việc xác định tuổi và nguyên nhân của từng ngấn, là mực biển cổ, biên độ thủy triều hay chuyển động vỏ đất cục bộ, vẫn là câu hỏi mở. Các tháp đá đang dần bị tiêu hao với tốc độ mới chỉ được đo đạc một phần, và hình dạng tương lai của chúng còn tùy vào tốc độ biển dâng trong thế kỷ này.",
+        body: "Vịnh Hạ Long thường được mô tả là một vùng karst phong tùng (fengcong) và phong linh (fenglin) bị biển nhấn chìm. Phần lớn đá vôi của các đảo thường được xếp vào kỷ Carbon và kỷ Permi, khoảng 350 đến 250 triệu năm trước, lắng đọng thành các thềm carbonate trong biển nông nhiệt đới. Về sau, chuyển động kiến tạo nâng khối đá lên, làm nó biến dạng và nứt vỡ. Bản thân địa hình karst thì trẻ hơn đá rất nhiều. Quá trình karst hóa ở đây thường được ước tính kéo dài khoảng 20 triệu năm trong khí hậu nhiệt đới ẩm, nhưng xác định thời điểm khởi đầu của một vùng karst rất khó, nên con số này là ước lượng chứ không phải số đo.\n\nPhản ứng hóa học thì đơn giản, tốc độ mới là chuyện phức tạp. Khí carbon dioxide hòa vào nước tạo thành carbonic acid, và acid này biến calcite rắn thành ion calcium và ion bicarbonate tan trong nước. Chỉ riêng khí carbon dioxide trong khí quyển thì nước mưa chỉ hơi chua nhẹ. Động lực lớn hơn nằm trong đất, nơi hô hấp của rễ cây và sự phân hủy đẩy nồng độ khí carbon dioxide lên gấp nhiều lần ngoài trời. Nước ấm thực ra giữ được ít khí hòa tan hơn nước lạnh, nhưng mưa lớn và hoạt động sinh học mạnh mẽ trong đất nhiệt đới bù lại còn dư, và đó là một lý do khiến karst nhiệt đới ngoạn mục đến vậy. Sự hòa tan tập trung ở nơi nước tập trung: dọc khe nứt và đứt gãy, trong các vùng trũng kín, và ở chân sườn núi. Các vùng trũng sâu dần rồi nối vào nhau, các ngọn núi nón tách rời, và ở nơi mặt đất bị hạ thấp gần mực nước ngầm, những tháp đá riêng lẻ có thể đứng trên một đồng bằng phẳng. Fengcong chuyển thành fenglin chính xác ra sao, và vách tháp dựng đứng có bao nhiêu phần nhờ đầm lầy, sông suối khoét vào chân núi, vẫn còn được giới nghiên cứu karst bàn cãi.\n\nMực xâm thực cơ sở là chìa khóa để hiểu Hạ Long. Trong các thời kỳ băng hà, mực nước biển hạ xuống tới khoảng 120 mét, để lộ đáy vịnh Bắc Bộ. Khi đó vùng karst nằm sâu trong đất liền, được sông suối và nước ngầm tiêu thoát về một bờ biển ở rất xa. Các chu kỳ băng hà lặp lại khiến mực xâm thực cơ sở lên xuống nhiều lần, và những tầng hang ở các độ cao khác nhau trong đảo có thể ghi lại một phần những mốc ấy. Sau cực đại băng hà cuối cùng, khoảng 20.000 năm trước, biển dâng lên và tràn tới vịnh trong thế Holocen. Những hồ nước kín giữa lòng một số đảo, nơi thuyền nhỏ phải luồn qua hang thấp mới vào được, chính là các vùng trũng kín bị biển nhấn chìm.\n\nỞ đường bờ hiện tại, nhà điêu khắc chính là ngấn biển. Bờ đá vôi nhiệt đới hình thành ngấn ở vùng triều nhờ tổng hợp của sự hòa tan do nước biển, tác động của sóng, và sự xói mòn sinh học do các sinh vật gặm hoặc đục vào đá như ốc, song kinh, các loài hai mảnh vỏ đục đá và bọt biển. Trong một vịnh kín gió như Hạ Long, nơi sóng thường nhỏ, tác động hóa học và sinh học đóng vai trò rất lớn. Ngấn biển khoét sâu vào chân vách cho đến khi từng mảng đá sụp xuống, nhờ vậy vách đảo luôn dựng đứng. Những ngấn ở các độ cao khác cho thấy mực nước biển tương đối không hề cố định, nhưng việc xác định tuổi và nguyên nhân của từng ngấn, là mực biển cổ, biên độ thủy triều hay chuyển động vỏ đất cục bộ, vẫn là câu hỏi mở. Các tháp đá đang dần bị tiêu hao với tốc độ mới chỉ được đo đạc một phần, và hình dạng tương lai của chúng còn tùy vào tốc độ biển dâng trong thế kỷ này.",
         keyTakeaways: [
           "Đá vôi có tuổi hàng trăm triệu năm, nhưng địa hình karst trẻ hơn rất nhiều.",
-          "Khí cacbonic trong đất thúc đẩy sự hòa tan nhanh ở vùng nhiệt đới, tập trung dọc khe nứt và đứt gãy.",
+          "Khí carbon dioxide trong đất thúc đẩy sự hòa tan nhanh ở vùng nhiệt đới, tập trung dọc khe nứt và đứt gãy.",
           "Mực xâm thực cơ sở thay đổi đã nhấn chìm vùng karst, và ngấn biển vẫn tiếp tục tạc lại nó.",
         ],
         didYouKnow:
           "Một số hang trong các đảo nằm cao hơn hẳn mực nước biển hiện nay. Nước đã khoét chúng khi chảy qua khối đá ở những mực khác, từ rất lâu trước khi biển tràn vào vịnh.",
         quiz: {
           question:
-            "Nước ấm giữ được ít khí cacbonic hơn nước lạnh. Vậy vì sao karst nhiệt đới vẫn có thể bị hòa tan nhanh hơn?",
+            "Nước ấm giữ được ít khí carbon dioxide hơn nước lạnh. Vậy vì sao karst nhiệt đới vẫn có thể bị hòa tan nhanh hơn?",
           choices: [
-            "Mưa lớn và đất giàu hoạt động sinh học cung cấp nhiều khí cacbonic và nước hơn hẳn",
-            "Đá vôi nhiệt đới không chứa canxi cacbonat",
+            "Mưa lớn và đất giàu hoạt động sinh học cung cấp nhiều khí carbon dioxide và nước hơn hẳn",
+            "Đá vôi nhiệt đới không chứa calcium carbonate",
             "Nước biển nhiệt đới chua hơn nước mưa",
           ],
           correctIndex: 0,
           explanation:
-            "Hô hấp của rễ cây và sự phân hủy làm tăng khí cacbonic trong đất, còn mưa gió mùa đưa một lượng nước rất lớn đi qua khối đá.",
+            "Hô hấp của rễ cây và sự phân hủy làm tăng khí carbon dioxide trong đất, còn mưa gió mùa đưa một lượng nước rất lớn đi qua khối đá.",
         },
         previewQuestion:
-          "Nếu nước ấm giữ ít khí cacbonic hơn, vì sao địa hình karst nhiệt đới lại ngoạn mục đến thế?",
+          "Nếu nước ấm giữ ít khí carbon dioxide hơn, vì sao địa hình karst nhiệt đới lại ngoạn mục đến thế?",
         openQuestions: [
           "Karst dạng nón (fengcong) chuyển thành tháp đá riêng lẻ (fenglin) chính xác ra sao, và sự khoét chân núi ở các mực xâm thực cơ sở cũ đã góp bao nhiêu phần vào vách dựng đứng của Hạ Long?",
           "Những ngấn nào trong vịnh ghi lại mực biển cổ, và ngấn nào phản ánh thủy triều, chuyển động vỏ đất cục bộ hay sự xói mòn không đều?",

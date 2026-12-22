@@ -49,7 +49,7 @@ export const howAngkorManagedWater = defineWonder({
       why: t("In deep water, less of the flow rubs against the bottom and sides, so it runs faster.", "Nước càng sâu thì phần bị đáy và bờ kênh cản lại càng ít, nên chảy nhanh hơn."),
     },
     {
-      question: t("A slow canal is filling up with sand. What could help?", "Con kênh chảy chậm đang đầy dần cát. Cách nào giúp được?"),
+      question: t("A slow canal is filling up with sand. What could help?", "Con kênh nước chảy chậm đang đầy dần cát. Cách nào giúp được?"),
       choices: [t("Make it perfectly flat", "Làm cho kênh phẳng hẳn"), t("Pour in more sand", "Đổ thêm cát vào"), t("Give it a little more slope", "Cho kênh dốc thêm một chút")],
       correct: 2,
       why: t("A little more slope makes the water faster, so it can carry the sand along.", "Dốc thêm một chút thì nước chảy nhanh hơn và cuốn cát đi theo."),

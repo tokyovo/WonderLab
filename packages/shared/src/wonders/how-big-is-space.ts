@@ -48,7 +48,7 @@ export const howBigIsSpace = defineWonder({
       why: t("It is the distance light travels in one year.", "Đó là quãng đường ánh sáng đi được trong một năm."),
     },
     {
-      question: t("Someone near Andromeda has a super telescope and sees Earth today. What could they see?", "Ai đó ở gần thiên hà Tiên Nữ có kính siêu mạnh và đang nhìn Trái Đất. Họ thấy gì?"),
+      question: t("Someone near Andromeda has a super telescope and sees Earth today. What could they see?", "Ai đó ở gần thiên hà Tiên Nữ có kính thiên văn siêu mạnh và đang nhìn Trái Đất. Họ thấy gì?"),
       choices: [t("You, waving", "Bạn đang vẫy tay"), t("Earth 2.5 million years ago", "Trái Đất 2,5 triệu năm trước"), t("Earth far in the future", "Trái Đất ở tương lai xa")],
       correct: 1,
       why: t("Light from Earth also needs 2.5 million years to get there. They would see our past.", "Ánh sáng từ Trái Đất cũng mất 2,5 triệu năm mới tới đó. Họ sẽ thấy quá khứ của ta."),

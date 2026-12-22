@@ -212,7 +212,7 @@ export const howBatteriesWork = defineTopic({
       kids: {
         title: "Bên trong cục pin có gì?",
         dek: "Một đầu muốn cho đi những hạt tí hon, đầu kia muốn nhận, và sợi dây nối hai đầu lại.",
-        body: "Con nhìn cục pin nhé. Một đầu có dấu cộng (+), đầu kia có dấu trừ (−).\n\nPhía dấu trừ có rất nhiều hạt tí hon tên là electron, và nó muốn cho chúng đi. Phía dấu cộng thì muốn nhận. Nhưng ở giữa có một chất chặn lại, không cho chúng đi tắt!\n\nThế là chúng đành chờ. Khi con bật đèn pin, con đường qua sợi dây được nối liền. Các hạt chạy ùa đi, và bóng đèn trên đường sáng lên.\n\nDần dần, các chất bên trong bị dùng hết. Lúc đó pin cạn.",
+        body: "Bạn nhìn cục pin nhé. Một đầu có dấu cộng (+), đầu kia có dấu trừ (−).\n\nPhía dấu trừ có rất nhiều hạt tí hon tên là electron, và nó muốn cho chúng đi. Phía dấu cộng thì muốn nhận. Nhưng ở giữa có một chất chặn lại, không cho chúng đi tắt!\n\nThế là chúng đành chờ. Khi bạn bật đèn pin, con đường qua sợi dây được nối liền. Các hạt chạy ùa đi, và bóng đèn trên đường sáng lên.\n\nDần dần, các chất bên trong bị dùng hết. Lúc đó pin cạn.",
         keyTakeaways: [
           "Pin có một đầu cộng và một đầu trừ.",
           "Electron chạy trong dây từ đầu trừ sang đầu cộng.",
@@ -239,8 +239,8 @@ export const howBatteriesWork = defineTopic({
       },
       explorer: {
         title: "Hai kim loại, một vòng kín",
-        dek: "Pin là một phản ứng hóa học bị tách làm đôi, còn đồ chơi của em nằm ở giữa.",
-        body: "Cục pin nào cũng có ba phần chính. Cực âm, có dấu trừ, làm từ chất dễ nhường electron. Ở pin tiểu thông thường, đó là kẽm. Cực dương, có dấu cộng, nhận electron vào. Giữa hai cực là chất điện li, một chất lỏng hoặc dạng hồ chứa nhiều hạt mang điện gọi là ion.\n\nChất điện li có một mẹo rất hay. Nó cho ion đi qua nhưng chặn electron lại. Muốn sang cực dương, electron phải đi đường vòng: ra khỏi pin, chạy theo dây dẫn, qua bóng đèn hay đồ chơi rồi vào đầu bên kia. Cùng lúc ấy, ion di chuyển bên trong để điện tích không bị dồn lại một chỗ. Chỉ cần vòng bị hở ở bất cứ đâu, cả hai đường đều dừng.\n\nKhi kẽm và chất ở cực dương đã phản ứng gần hết, pin cạn. Pin sạc dùng những phản ứng có thể chạy ngược lại. Khi em cắm sạc điện thoại, các ion bị đẩy về chỗ ban đầu.",
+        dek: "Pin là một phản ứng hóa học bị tách làm đôi, còn đồ chơi của bạn nằm ở giữa.",
+        body: "Cục pin nào cũng có ba phần chính. Cực âm, có dấu trừ, làm từ chất dễ nhường electron. Ở pin tiểu thông thường, đó là kẽm. Cực dương, có dấu cộng, nhận electron vào. Giữa hai cực là chất điện li, một chất lỏng hoặc dạng hồ chứa nhiều hạt mang điện gọi là ion.\n\nChất điện li có một mẹo rất hay. Nó cho ion đi qua nhưng chặn electron lại. Muốn sang cực dương, electron phải đi đường vòng: ra khỏi pin, chạy theo dây dẫn, qua bóng đèn hay đồ chơi rồi vào đầu bên kia. Cùng lúc ấy, ion di chuyển bên trong để điện tích không bị dồn lại một chỗ. Chỉ cần vòng bị hở ở bất cứ đâu, cả hai đường đều dừng.\n\nKhi kẽm và chất ở cực dương đã phản ứng gần hết, pin cạn. Pin sạc dùng những phản ứng có thể chạy ngược lại. Khi bạn cắm sạc điện thoại, các ion bị đẩy về chỗ ban đầu.",
         keyTakeaways: [
           "Cực âm cho electron, cực dương nhận electron.",
           "Chất điện li cho ion đi qua nhưng chặn electron.",
@@ -268,13 +268,13 @@ export const howBatteriesWork = defineTopic({
       adult: {
         title: "Pin: phản ứng hóa học phải đi đường vòng",
         dek: "Tách hai chất ra, buộc electron đi đường dài, và biến đổi hóa học trở thành dòng điện hữu ích.",
-        body: "Cho hai chất thích hợp tiếp xúc với nhau, có khi chúng chỉ phản ứng rồi tỏa nhiệt. Pin khiến loại phản ứng ấy sinh công có ích bằng cách tách nó làm hai nửa. Ở cực âm, một chất như kẽm nhường electron, gọi là sự oxy hóa. Ở cực dương, chất khác nhận electron, gọi là sự khử. Chất điện li ở giữa chỉ cho ion đi qua chứ không cho electron, nên electron buộc phải chạy qua thiết bị của bạn.\n\nTrong pin kiềm cỡ AA, cực âm là kẽm, cực dương là mangan dioxit và chất điện li là kali hydroxit. Cặp chất này quyết định điện áp, khoảng 1,5 vôn. Pin to hơn cùng loại dùng được lâu hơn nhưng điện áp vẫn thế. Muốn điện áp cao hơn, ta mắc nối tiếp nhiều viên, đúng như Alessandro Volta đã xếp chồng các đĩa kim loại năm 1800.\n\nPin lithi-ion hoạt động hơi khác. Các ion lithi chui vào những khoảng trống trong cả hai điện cực và chạy qua chạy lại giữa chúng, nên vật liệu ít bị biến đổi hơn sau mỗi lần dùng. Nhờ vậy pin chịu được hàng trăm lần sạc.\n\nPin cúc áo cần được để ý trong nhà. Nếu mắc lại trong thực quản của trẻ, nó có thể gây bỏng nặng chỉ trong hai giờ. Hãy kiểm tra nắp pin đã bắt vít chặt và cất pin dự trữ ngoài tầm với. Nếu nghi trẻ đã nuốt pin, cần đưa đi cấp cứu ngay lập tức.",
+        body: "Cho hai chất thích hợp tiếp xúc với nhau, có khi chúng chỉ phản ứng rồi tỏa nhiệt. Pin khiến loại phản ứng ấy sinh công có ích bằng cách tách nó làm hai nửa. Ở cực âm, một chất như kẽm nhường electron, gọi là sự oxy hóa. Ở cực dương, chất khác nhận electron, gọi là sự khử. Chất điện li ở giữa chỉ cho ion đi qua chứ không cho electron, nên electron buộc phải chạy qua thiết bị của bạn.\n\nTrong pin kiềm cỡ AA, cực âm là kẽm, cực dương là manganese dioxide và chất điện li là potassium hydroxide. Cặp chất này quyết định điện áp, khoảng 1,5 vôn. Pin to hơn cùng loại dùng được lâu hơn nhưng điện áp vẫn thế. Muốn điện áp cao hơn, ta mắc nối tiếp nhiều viên, đúng như Alessandro Volta đã xếp chồng các đĩa kim loại năm 1800.\n\nPin lithium-ion hoạt động hơi khác. Các ion lithium chui vào những khoảng trống trong cả hai điện cực và chạy qua chạy lại giữa chúng, nên vật liệu ít bị biến đổi hơn sau mỗi lần dùng. Nhờ vậy pin chịu được hàng trăm lần sạc.\n\nPin cúc áo cần được để ý trong nhà. Nếu mắc lại trong thực quản của trẻ, nó có thể gây bỏng nặng chỉ trong hai giờ. Hãy kiểm tra nắp pin đã bắt vít chặt và cất pin dự trữ ngoài tầm với. Nếu nghi trẻ đã nuốt pin, cần đưa đi cấp cứu ngay lập tức.",
         keyTakeaways: [
           "Pin tách phản ứng thành hai nửa và nối chúng bằng mạch điện.",
           "Vật liệu quyết định điện áp, còn kích thước ảnh hưởng đến thời gian dùng.",
           "Trẻ nuốt pin cúc áo là trường hợp cấp cứu.",
         ],
-        didYouKnow: "Giải Nobel Hóa học năm 2019 được trao cho John B. Goodenough, M. Stanley Whittingham và Akira Yoshino vì các công trình về pin lithi-ion.",
+        didYouKnow: "Giải Nobel Hóa học năm 2019 được trao cho John B. Goodenough, M. Stanley Whittingham và Akira Yoshino vì các công trình về pin lithium-ion.",
         quiz: {
           question: "So với viên nhỏ, viên pin kiềm to hơn cho ta điều gì?",
           choices: ["Điện áp cao hơn nhiều", "Cùng điện áp nhưng dùng được lâu hơn", "Dòng điện không cần mạch kín"],
@@ -285,24 +285,24 @@ export const howBatteriesWork = defineTopic({
       },
       deep_dive: {
         title: "Pin điện hóa: điện thế, ion và sự xen cài",
-        dek: "Từ chồng đĩa thấm nước muối của Volta đến pin lithi-ion: điện áp từ đâu ra và vì sao pin chai dần.",
-        body: "Pin biến năng lượng của một phản ứng oxy hóa khử tự diễn biến thành công của dòng điện. Điện áp lý tưởng bằng năng lượng tự do giải phóng trên mỗi đơn vị điện tích dịch chuyển: E = −ΔG/nF. Nó phụ thuộc vào vật liệu điện cực, nồng độ và nhiệt độ, chứ không phụ thuộc vào kích thước pin.\n\nHãy xét hai tấm kẽm và đồng trong nước muối hoặc nước có tính axit. Kẽm bị oxy hóa: Zn → Zn²⁺ + 2e⁻. Electron theo mạch ngoài sang tấm đồng, tại đó ion hydro trong chất điện li nhận chúng: 2H⁺ + 2e⁻ → H₂. Bản thân đồng hầu như không phản ứng. Nó chỉ dẫn điện và làm bề mặt cho phản ứng, vì thế có thể thấy bọt khí ở đó. Với nước muối, mỗi lớp trong chồng pin của Volta cho khoảng 0,76 vôn, và điện áp các lớp cộng lại với nhau. Volta từng cho rằng nguồn điện là chỗ tiếp xúc giữa hai kim loại. Sau này Humphry Davy cho thấy chính phản ứng hóa học mới tạo ra dòng điện.\n\nPin kiềm hoạt động nhờ phản ứng Zn + 2MnO₂ + H₂O → ZnO + 2MnO(OH), điện áp danh định 1,5 vôn. Lượng hydroxit dùng ở cực này được tạo lại ở cực kia nên tính chung chất điện li không bị hao. Khi có tải, điện áp tụt xuống vì pin có điện trở trong, và vì phản ứng cùng sự di chuyển của ion cần thời gian.\n\nPin lithi-ion dựa vào sự xen cài. Ion chui vào các khoảng trống của vật liệu chủ, như coban oxit ở cực dương hay cacbon ở cực âm, mà không phá hỏng cấu trúc. Pin ban đầu của Whittingham dùng titan đisunfua và kim loại lithi, cho hơn 2 vôn. Coban oxit của Goodenough nâng lên khoảng 4 vôn. Yoshino thay kim loại lithi bằng vật liệu cacbon, nhờ đó loại bỏ một nguy cơ cháy nghiêm trọng: khi sạc nhiều lần, kim loại lithi mọc ra những sợi nhỏ có thể làm chập pin. Pin lithi-ion được bán ra thị trường từ năm 1991.\n\nDù vậy, pin vẫn già đi. Các phản ứng phụ làm hao dần lithi và làm dày lớp màng trên bề mặt điện cực, nhiệt độ cao khiến quá trình này nhanh hơn. Các nhà nghiên cứu đang tìm những điện cực và chất điện li chứa được nhiều năng lượng hơn, bền hơn và dùng nguyên tố phổ biến hơn.",
+        dek: "Từ chồng đĩa thấm nước muối của Volta đến pin lithium-ion: điện áp từ đâu ra và vì sao pin chai dần.",
+        body: "Pin biến năng lượng của một phản ứng oxy hóa khử tự diễn biến thành công của dòng điện. Điện áp lý tưởng bằng năng lượng tự do giải phóng trên mỗi đơn vị điện tích dịch chuyển: E = −ΔG/nF. Nó phụ thuộc vào vật liệu điện cực, nồng độ và nhiệt độ, chứ không phụ thuộc vào kích thước pin.\n\nHãy xét hai tấm kẽm và đồng trong nước muối hoặc nước có tính acid. Kẽm bị oxy hóa: Zn → Zn²⁺ + 2e⁻. Electron theo mạch ngoài sang tấm đồng, tại đó ion hydrogen trong chất điện li nhận chúng: 2H⁺ + 2e⁻ → H₂. Bản thân đồng hầu như không phản ứng. Nó chỉ dẫn điện và làm bề mặt cho phản ứng, vì thế có thể thấy bọt khí ở đó. Với nước muối, mỗi lớp trong chồng pin của Volta cho khoảng 0,76 vôn, và điện áp các lớp cộng lại với nhau. Volta từng cho rằng nguồn điện là chỗ tiếp xúc giữa hai kim loại. Sau này Humphry Davy cho thấy chính phản ứng hóa học mới tạo ra dòng điện.\n\nPin kiềm hoạt động nhờ phản ứng Zn + 2MnO₂ + H₂O → ZnO + 2MnO(OH), điện áp danh định 1,5 vôn. Lượng hydroxide dùng ở cực này được tạo lại ở cực kia nên tính chung chất điện li không bị hao. Khi có tải, điện áp tụt xuống vì pin có điện trở trong, và vì phản ứng cùng sự di chuyển của ion cần thời gian.\n\nPin lithium-ion dựa vào sự xen cài. Ion chui vào các khoảng trống của vật liệu chủ, như cobalt oxide ở cực dương hay carbon ở cực âm, mà không phá hỏng cấu trúc. Pin ban đầu của Whittingham dùng titanium disulfide và kim loại lithium, cho hơn 2 vôn. Cobalt oxide của Goodenough nâng lên khoảng 4 vôn. Yoshino thay kim loại lithium bằng vật liệu carbon, nhờ đó loại bỏ một nguy cơ cháy nghiêm trọng: khi sạc nhiều lần, kim loại lithium mọc ra những sợi nhỏ có thể làm chập pin. Pin lithium-ion được bán ra thị trường từ năm 1991.\n\nDù vậy, pin vẫn già đi. Các phản ứng phụ làm hao dần lithium và làm dày lớp màng trên bề mặt điện cực, nhiệt độ cao khiến quá trình này nhanh hơn. Các nhà nghiên cứu đang tìm những điện cực và chất điện li chứa được nhiều năng lượng hơn, bền hơn và dùng nguyên tố phổ biến hơn.",
         keyTakeaways: [
           "Điện áp của pin phản ánh năng lượng tự do trên mỗi điện tích, nên phụ thuộc hóa học chứ không phụ thuộc kích thước.",
-          "Trong pin kẽm và đồng với nước muối, đồng chủ yếu là bề mặt để tạo khí hydro.",
-          "Nhờ xen cài, điện cực lithi-ion chịu được hàng trăm lần sạc.",
+          "Trong pin kẽm và đồng với nước muối, đồng chủ yếu là bề mặt để tạo khí hydrogen.",
+          "Nhờ xen cài, điện cực lithium-ion chịu được hàng trăm lần sạc.",
         ],
         didYouKnow: "Ngày 20 tháng 3 năm 1800, Volta viết thư cho Hội Hoàng gia Luân Đôn để mô tả chồng pin của mình. Biết tin, William Nicholson và Anthony Carlisle liền dùng nó để tách nước thành khí.",
         quiz: {
           question: "Trong pin kẽm và đồng với nước muối, điều gì xảy ra ở tấm đồng?",
-          choices: ["Đồng tan rất nhanh", "Kẽm nóng chảy", "Ion hydro nhận electron và tạo thành khí"],
+          choices: ["Đồng tan rất nhanh", "Kẽm nóng chảy", "Ion hydrogen nhận electron và tạo thành khí"],
           correctIndex: 2,
-          explanation: "Đồng chuyển electron cho ion hydro, rồi chúng ghép đôi thành khí hydro.",
+          explanation: "Đồng chuyển electron cho ion hydrogen, rồi chúng ghép đôi thành khí hydrogen.",
         },
-        previewQuestion: "Vì sao thay kim loại lithi bằng cacbon lại giúp pin an toàn hơn?",
+        previewQuestion: "Vì sao thay kim loại lithium bằng carbon lại giúp pin an toàn hơn?",
         openQuestions: [
-          "Chất điện li rắn có thể giúp pin kim loại lithi vừa an toàn vừa bền không?",
-          "Natri, nguyên tố rẻ và phổ biến, có thể thay lithi đến mức nào?",
+          "Chất điện li rắn có thể giúp pin kim loại lithium vừa an toàn vừa bền không?",
+          "Sodium, nguyên tố rẻ và phổ biến, có thể thay lithium đến mức nào?",
           "Đâu là cách tốt nhất để thu hồi vật liệu từ hàng tỉ viên pin đã dùng?",
         ],
       },

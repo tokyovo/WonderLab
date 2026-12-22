@@ -203,34 +203,34 @@ export const howBigIsSpace = defineTopic({
       kids: {
         title: "Vũ trụ rộng đến mức nào?",
         dek: "Rộng đến nỗi ánh sáng, thứ nhanh nhất trên đời, cũng phải đi rất nhiều năm.",
-        body: "Trái Đất to thật đấy. Vậy mà giữa ta và Mặt Trăng còn xếp vừa 30 Trái Đất! Mặt Trời thì ở xa hơn nhiều. Ánh nắng phải đi khoảng 8 phút mới chạm tới má em.\n\nCòn ngôi sao gần nhất tiếp theo thì sao? Ánh sáng của nó phải đi hơn 4 năm mới đến đây. Trên quãng đường ấy, hầu hết chỉ là khoảng không trống rỗng.\n\nNhững ngôi sao em thấy ban đêm đều thuộc về thiên hà của chúng ta, tên là Ngân Hà. Ngân Hà có nhiều sao đến mức không ai đếm xuể. Và ngoài kia còn hàng tỉ thiên hà khác nữa!",
+        body: "Trái Đất to thật đấy. Vậy mà giữa ta và Mặt Trăng còn xếp vừa 30 Trái Đất! Mặt Trời thì ở xa hơn nhiều. Ánh nắng phải đi khoảng 8 phút mới chạm tới má bạn.\n\nCòn ngôi sao gần nhất tiếp theo thì sao? Ánh sáng của nó phải đi hơn 4 năm mới đến đây. Trên quãng đường ấy, hầu hết chỉ là khoảng không trống rỗng.\n\nNhững ngôi sao bạn thấy ban đêm đều thuộc về thiên hà của chúng ta, tên là Ngân Hà. Ngân Hà có nhiều sao đến mức không ai đếm xuể. Và ngoài kia còn hàng tỉ thiên hà khác nữa!",
         keyTakeaways: [
           "Vũ trụ gần như trống rỗng, mọi thứ ở rất xa nhau.",
           "Ánh sáng Mặt Trời mất khoảng 8 phút để tới Trái Đất.",
           "Ngân Hà của chúng ta chỉ là một trong hàng tỉ thiên hà.",
         ],
-        didYouKnow: "Vệt nắng trên sàn nhà em đã rời Mặt Trời từ khoảng 8 phút trước.",
+        didYouKnow: "Vệt nắng trên sàn nhà bạn đã rời Mặt Trời từ khoảng 8 phút trước.",
         quiz: {
           question: "Giữa Mặt Trời và ngôi sao kế tiếp có gì?",
           choices: ["Hầu hết là khoảng không", "Một bức tường sao", "Rất nhiều không khí"],
           correctIndex: 0,
           explanation: "Các ngôi sao ở rất xa nhau. Khoảng giữa chúng gần như trống rỗng.",
         },
-        previewQuestion: "Đoán xem: ánh nắng đi mất bao lâu mới tới chỗ em?",
+        previewQuestion: "Đoán xem: ánh nắng đi mất bao lâu mới tới chỗ bạn?",
         tryAtHome: {
           title: "Đi bộ lên Mặt Trăng",
           materials: ["Một quả bóng làm Trái Đất", "Một quả bóng nhỏ, rộng bằng khoảng một phần tư, làm Mặt Trăng"],
           steps: [
             "Đặt quả bóng to xuống sàn. Đây là Trái Đất.",
             "Đoán xem Mặt Trăng ở đâu rồi đặt quả bóng nhỏ vào đó.",
-            "Giờ hãy đo 30 lần bề rộng quả bóng to và dời Mặt Trăng ra đó. Em có bất ngờ không?",
+            "Giờ hãy đo 30 lần bề rộng quả bóng to và dời Mặt Trăng ra đó. Bạn có bất ngờ không?",
           ],
         },
       },
       explorer: {
         title: "Đo vũ trụ bằng ánh sáng",
         dek: "Tính bằng kilômét thì con số dài lê thê, nên các nhà thiên văn lấy ánh sáng làm thước đo.",
-        body: "Mỗi giây ánh sáng đi được khoảng 300.000 kilômét. Không gì nhanh hơn thế. Vì vậy ánh sáng là cây thước rất tiện để đo vũ trụ.\n\nÁnh sáng từ Mặt Trăng tới ta trong hơn một giây. Ánh sáng Mặt Trời mất khoảng 8 phút. Còn từ Cận Tinh, ngôi sao gần nhất sau Mặt Trời, ánh sáng phải đi khoảng 4,2 năm. Ta nói ngôi sao ấy cách ta 4,2 năm ánh sáng. Một năm ánh sáng dài khoảng 9,5 nghìn tỉ kilômét.\n\nNgân Hà, thiên hà của chúng ta, rộng hơn 100.000 năm ánh sáng. Thiên hà lớn gần nhất là Tiên Nữ, cách ta 2,5 triệu năm ánh sáng. Vào đêm thật tối, em có thể thấy nó bằng mắt thường, mờ mờ như một vệt khói.\n\nChuyện lạ là thế này: ánh sáng mang theo hình ảnh của lúc nó lên đường. Ta đang thấy Cận Tinh của khoảng bốn năm trước, và thiên hà Tiên Nữ của 2,5 triệu năm trước. Nhìn càng xa, ta càng nhìn sâu vào quá khứ.",
+        body: "Mỗi giây ánh sáng đi được khoảng 300.000 kilômét. Không gì nhanh hơn thế. Vì vậy ánh sáng là cây thước rất tiện để đo vũ trụ.\n\nÁnh sáng từ Mặt Trăng tới ta trong hơn một giây. Ánh sáng Mặt Trời mất khoảng 8 phút. Còn từ Cận Tinh, ngôi sao gần nhất sau Mặt Trời, ánh sáng phải đi khoảng 4,2 năm. Ta nói ngôi sao ấy cách ta 4,2 năm ánh sáng. Một năm ánh sáng dài khoảng 9,5 nghìn tỉ kilômét.\n\nNgân Hà, thiên hà của chúng ta, rộng hơn 100.000 năm ánh sáng. Thiên hà lớn gần nhất là Tiên Nữ, cách ta 2,5 triệu năm ánh sáng. Vào đêm thật tối, bạn có thể thấy nó bằng mắt thường, mờ mờ như một vệt khói.\n\nChuyện lạ là thế này: ánh sáng mang theo hình ảnh của lúc nó lên đường. Ta đang thấy Cận Tinh của khoảng bốn năm trước, và thiên hà Tiên Nữ của 2,5 triệu năm trước. Nhìn càng xa, ta càng nhìn sâu vào quá khứ.",
         keyTakeaways: [
           "Năm ánh sáng là quãng đường ánh sáng đi trong một năm, khoảng 9,5 nghìn tỉ km.",
           "Ngôi sao gần nhất sau Mặt Trời cách ta khoảng 4,2 năm ánh sáng.",
@@ -248,8 +248,8 @@ export const howBigIsSpace = defineTopic({
           title: "Hệ Mặt Trời thu nhỏ trong khu phố",
           materials: ["Một viên phấn hoặc hòn sỏi nhỏ", "Thước dây, hoặc đếm bước chân", "Giấy và bút chì"],
           steps: [
-            "Quy ước 1 xentimét là quãng đường từ Trái Đất đến Mặt Trời, tức 150 triệu km.",
-            "Chấm một chấm thật nhỏ trên mặt đất làm Mặt Trời, rồi đánh dấu Trái Đất cách đó 1 xentimét.",
+            "Quy ước 1 xăng-ti-mét là quãng đường từ Trái Đất đến Mặt Trời, tức 150 triệu km.",
+            "Chấm một chấm thật nhỏ trên mặt đất làm Mặt Trời, rồi đánh dấu Trái Đất cách đó 1 xăng-ti-mét.",
             "Theo tỉ lệ này, ngôi sao kế tiếp ở xa khoảng 2,7 kilômét. Cùng người lớn mở bản đồ, tìm một nơi cách nhà chừng ấy.",
           ],
         },

@@ -36,14 +36,14 @@ export const haLongBayKarstTowers = defineWonder({
   },
   story: [
     { icon: "🐚", title: t("Rock made of shells", "Đá làm từ vỏ sò"), body: t("Hạ Long's limestone formed under ancient seas from shells and tiny sea creatures. That was hundreds of millions of years ago. Later the Earth pushed it up into land.", "Đá vôi Hạ Long hình thành dưới đáy biển xưa, từ vỏ sò ốc và sinh vật biển tí hon. Chuyện đó cách đây hàng trăm triệu năm. Về sau, Trái Đất đẩy lớp đá ấy lên thành đất liền.") },
-    { icon: "🌧️", title: t("Rain is a slow carver", "Mưa là thợ chạm khắc chậm rãi"), body: t("Rain takes in a little carbon dioxide and becomes a very weak acid. Drop by drop it dissolves limestone along the cracks. Cracks grow into valleys, and tall hills are left standing.", "Nước mưa hòa thêm chút khí cacbonic nên có tính axit rất nhẹ. Từng giọt một, nó hòa tan đá vôi theo các khe nứt. Khe nứt rộng dần thành thung lũng, còn lại những ngọn núi cao.") },
+    { icon: "🌧️", title: t("Rain is a slow carver", "Mưa là thợ chạm khắc chậm rãi"), body: t("Rain takes in a little carbon dioxide and becomes a very weak acid. Drop by drop it dissolves limestone along the cracks. Cracks grow into valleys, and tall hills are left standing.", "Nước mưa hòa thêm chút khí carbon dioxide nên có tính acid rất nhẹ. Từng giọt một, nó hòa tan đá vôi theo các khe nứt. Khe nứt rộng dần thành thung lũng, còn lại những ngọn núi cao.") },
     { icon: "🧊", title: t("The sea came last", "Biển đến sau cùng"), body: t("When the ice age ended, huge sheets of ice melted and the sea rose. It filled the valleys. Only the hilltops stayed dry.", "Khi kỷ băng hà kết thúc, những lớp băng khổng lồ tan ra và biển dâng lên. Nước tràn vào các thung lũng. Chỉ còn đỉnh núi là không bị ngập.") },
     { icon: "🏝️", title: t("Both jobs were needed", "Thiếu một việc cũng không thành"), body: t("Sea without valleys covers nothing here. Valleys without sea are just hills. In our lab, islands appear when the two add up to more than 220 m. That is a round number: real islands all differ.", "Có biển mà không có thung lũng thì không có vịnh. Có thung lũng mà không có biển thì chỉ là núi. Trong trò chơi, đảo hiện ra khi cộng hai số được hơn 220 m. Đó là số tròn, còn đảo thật cao thấp khác nhau.") },
   ],
   prove: [
     {
       question: t("What carved the valleys between the towers?", "Điều gì đã tạo nên thung lũng giữa các ngọn núi đá?"),
-      choices: [t("Slightly acidic rainwater", "Nước mưa có tính axit nhẹ"), t("People with hammers", "Con người dùng búa"), t("Big waves on the beach", "Sóng lớn vỗ vào bãi biển")],
+      choices: [t("Slightly acidic rainwater", "Nước mưa có tính acid nhẹ"), t("People with hammers", "Con người dùng búa"), t("Big waves on the beach", "Sóng lớn vỗ vào bãi biển")],
       correct: 0,
       why: t("Rain dissolved the limestone on land, long before the sea arrived.", "Nước mưa hòa tan đá vôi khi nơi đây còn là đất liền, rất lâu trước khi biển tràn tới."),
     },
