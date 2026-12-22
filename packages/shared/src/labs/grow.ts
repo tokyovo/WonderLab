@@ -1,7 +1,7 @@
 import { range, type Engine, type Text } from "./types.ts";
 
 // Choose an environment and let generations pass. The best suited kinds take over.
-export type GrowArt = "moth-pale" | "moth-dark" | "moth-bright" | "germ-round" | "germ-spiky" | "germ-rod" | "germ-cube";
+export type GrowArt = "moth-pale" | "moth-dark" | "moth-bright" | "germ-green" | "germ-round" | "germ-spiky" | "germ-rod" | "germ-cube";
 export type GrowConfig = {
   // The drawing behind the lab. Without one the lab keeps its plain picture.
   readonly place?: "bark" | "barrel" | "body" | "playroom";
