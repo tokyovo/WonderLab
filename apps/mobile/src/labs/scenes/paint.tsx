@@ -10,6 +10,7 @@ export const SCENE_H = 300;
 export type Mood = SceneProps["mood"];
 export type Expression = "happy" | "calm" | "sleepy" | "asleep" | "worried" | "shock" | "dizzy";
 
+export const feel = (mood: Mood, low: Expression, good: Expression, high: Expression) => ({ low, good, high })[mood];
 export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 // The share of one slider. A scene still draws well when its topic has fewer sliders.
 export const part = (props: SceneProps, slider: number, missing = 0.5) => props.fractions[slider] ?? missing;
@@ -24,6 +25,28 @@ export function Piece({ x = 0, y = 0, w = W, h = SCENE_H, pivot, children, ...mo
         {children}
       </Svg>
     </Layer>
+  );
+}
+
+// Rolling ground: a smooth line through evenly spaced heights, closed below.
+export function hill(...heights: readonly number[]): string {
+  const step = W / (heights.length - 1);
+  let d = `M-2 ${SCENE_H + 2} V${heights[0]}`;
+  for (let i = 1; i < heights.length; i++) {
+    const [a = 0, b = 0] = [heights[i - 1], heights[i]];
+    d += ` C${(i - 0.6) * step} ${a} ${(i - 0.4) * step} ${b} ${i * step + (i === heights.length - 1 ? 2 : 0)} ${b}`;
+  }
+  return `${d} V${SCENE_H + 2} Z`;
+}
+
+// Water with a wavy top at `y`. It slides sideways and rises or falls with `dy`.
+export function Waves({ y, loop, fill, crest = "#fff", swing = 14, phase = 0, dy, opacity }: { y: number; loop: Num; fill: string; crest?: string; swing?: number; phase?: number; dy?: Num; opacity?: number }) {
+  const top = `M-40 ${y} ${"q15 -7 30 0 t30 0 ".repeat(8)}`;
+  return (
+    <Piece x={-30} y={y - 8} w={W + 60} h={SCENE_H + 8} dx={sway(loop, swing, phase)} dy={dy} opacity={opacity}>
+      <Path d={`${top} V${y + SCENE_H} H-40 Z`} fill={fill} />
+      <Path d={top} stroke={crest} strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.8} />
+    </Piece>
   );
 }
 

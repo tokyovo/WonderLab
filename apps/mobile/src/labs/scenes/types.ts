@@ -6,7 +6,7 @@ export type SceneProps = {
   readonly values: readonly number[];
   // The same values as 0 to 1 of each slider's range.
   readonly fractions: readonly number[];
-  // The result as 0 to 1 across the reachable outputs.
+  // The result as 0 to 1, with the same room for each band.
   readonly level: number;
   readonly band: number;
   readonly bandCount: number;
