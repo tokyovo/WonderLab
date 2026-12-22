@@ -81,6 +81,9 @@ jobs:
           echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
 
       - name: Run Maestro flows on the emulator
+        # The emulator can hang while it shuts down after a failure. Stop it here
+        # so the artifacts still upload long before the job limit.
+        timeout-minutes: 35
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
