@@ -133,7 +133,7 @@ export const vaccinesTrainImmunity = defineCoreTopic({
           "Tế bào nhớ B và T tăng tốc phòng thủ lần sau.",
           "Các nền tảng vaccine khác nhau dạy cùng một bài miễn dịch.",
         ],
-        didYouKnow: "Edward Jenner thử bảo vệ bằng đậu bò chống đậu mùa năm 1796.",
+        didYouKnow: "Năm 1796, Edward Jenner thử dùng đậu bò để phòng bệnh đậu mùa.",
         quiz: {
           question: "Kháng nguyên là gì?",
           choices: [
@@ -147,14 +147,14 @@ export const vaccinesTrainImmunity = defineCoreTopic({
       },
       adult: {
         title: "Vaccine huấn luyện miễn dịch thế nào",
-        dek: "Phơi kháng nguyên có kiểm soát xây trí nhớ mà không trả đủ giá của bệnh.",
-        body: "Vaccine hiệu quả vì miễn dịch thích ứng biết nhớ. Sau khi gặp kháng nguyên, tế bào lympho ngây thơ tăng sinh thành tế bào hiệu ứng và tế bào nhớ. Kháng thể có thể trung hòa mầm bệnh. Tế bào T độc có thể giết tế bào nhiễm. Tế bào nhớ tồn tại và đáp ứng nhanh hơn khi gặp lại.\n\nChất bổ trợ trong một số vaccine khuếch đại báo động bẩm sinh bảo hệ thích ứng rằng kháng nguyên này quan trọng. Vaccine mRNA đưa hướng dẫn, không đưa virus sống. Tế bào tạo protein virus, trình bày mảnh, rồi mRNA bị phân hủy. Vaccine vector virus và tiểu đơn vị protein tới cùng đích bằng lối khác.\n\nKhông vaccine nào hoàn hảo. Bảo vệ có thể giảm, biến thể có thể thoát một số kháng thể, và tác dụng phụ hiếm vẫn có. Ở quy mô dân số, tiêm chủng còn giảm lây với nhiều bệnh, bảo vệ người không tiêm được. Lợi ích cá nhân cốt lõi vẫn là trí nhớ miễn dịch.",
+        dek: "Cho cơ thể gặp kháng nguyên một cách có kiểm soát để tạo trí nhớ mà không phải chịu cả trận bệnh.",
+        body: "Vaccine hiệu quả vì miễn dịch thích ứng biết nhớ. Sau khi gặp kháng nguyên, các tế bào lympho chưa từng gặp kháng nguyên tăng sinh thành tế bào hiệu ứng và tế bào nhớ. Kháng thể có thể trung hòa mầm bệnh. Tế bào T gây độc có thể diệt tế bào bị nhiễm. Tế bào nhớ tồn tại và đáp ứng nhanh hơn khi gặp lại.\n\nChất bổ trợ trong một số vaccine khuếch đại tín hiệu báo động của miễn dịch bẩm sinh, báo cho hệ thích ứng biết kháng nguyên này quan trọng. Vaccine mRNA đưa hướng dẫn, không đưa virus sống. Tế bào tạo protein virus, trình bày mảnh, rồi mRNA bị phân hủy. Vaccine vector virus và tiểu đơn vị protein tới cùng đích bằng lối khác.\n\nKhông vaccine nào hoàn hảo. Bảo vệ có thể giảm, biến thể có thể thoát một số kháng thể, và tác dụng phụ hiếm vẫn có. Ở quy mô dân số, tiêm chủng còn giảm lây với nhiều bệnh, bảo vệ người không tiêm được. Lợi ích cá nhân cốt lõi vẫn là trí nhớ miễn dịch.",
         keyTakeaways: [
           "Vaccine tạo tế bào lympho nhớ và kháng thể.",
           "Nền tảng khác nhau, nhưng mục tiêu huấn luyện chung.",
           "Miễn dịch giảm và biến thể là lý do đôi khi cần mũi nhắc.",
         ],
-        didYouKnow: "Đậu mùa là bệnh người đầu tiên bị xóa sổ, phần lớn nhờ tiêm chủng.",
+        didYouKnow: "Đậu mùa là bệnh ở người đầu tiên bị xóa sổ, phần lớn nhờ tiêm chủng.",
         quiz: {
           question: "Vaccine mRNA đưa vào cơ thể thứ gì?",
           choices: [
@@ -168,14 +168,14 @@ export const vaccinesTrainImmunity = defineCoreTopic({
       },
       deep_dive: {
         title: "Miễn dịch học vaccine từ kháng nguyên đến trí nhớ",
-        dek: "Trung tâm mầm, trưởng thành ái lực, hỗ trợ tế bào T, và tương quan bảo vệ.",
-        body: "Sau tiêm, tế bào tua mang kháng nguyên tới hạch. Tế bào T hỗ trợ nang CD4 và tế bào B gặp nhau trong trung tâm mầm. Đột biến siêu soma và chọn lọc nâng ái lực kháng thể. Tương bào tiết kháng thể. Tế bào B nhớ và tương bào sống lâu tạo dự trữ dịch thể. Tế bào T CD8 góp phần khi kháng nguyên được trình bày trên MHC I, điều đặc biệt liên quan mầm bệnh nội bào và một số vaccine virus.\n\nCảm nhận bẩm sinh đặt tông. Thụ thể nhận dạng mẫu phát hiện chất bổ trợ hoặc tín hiệu nguy hiểm gắn vaccine, cấp phép đồng kích thích. Không có ngữ cảnh ấy, kháng nguyên đơn độc có thể bị bỏ qua hoặc thậm chí gây dung nạp. Hạt nano lipid-mRNA vừa đưa thông điệp vừa cung cấp kích thích bẩm sinh.\n\nTương quan bảo vệ khác nhau theo bệnh. Hiệu giá kháng thể trung hòa dự đoán bảo vệ với một số virus. Đáp ứng tế bào T quan trọng với bệnh khác. Tội nguyên gốc kháng nguyên và in dấu miễn dịch định hình đáp ứng mũi nhắc. Vaccinology hiện đại vì thế đo không chỉ mũi tiêm có an toàn, mà còn nhánh miễn dịch nào được huấn luyện và trí nhớ ấy sống bao lâu.",
+        dek: "Trung tâm mầm, trưởng thành ái lực, tế bào T hỗ trợ, và các chỉ số bảo vệ.",
+        body: "Sau tiêm, tế bào tua mang kháng nguyên tới hạch. Tế bào T hỗ trợ nang CD4 và tế bào B gặp nhau trong trung tâm mầm. Siêu đột biến soma và chọn lọc giúp kháng thể gắn chặt hơn. Tương bào tiết kháng thể. Tế bào B nhớ và tương bào sống lâu tạo dự trữ dịch thể. Tế bào T CD8 góp phần khi kháng nguyên được trình bày trên MHC I, điều đặc biệt liên quan mầm bệnh nội bào và một số vaccine virus.\n\nMiễn dịch bẩm sinh quyết định mức độ của phản ứng. Các thụ thể nhận dạng mẫu phát hiện chất bổ trợ hoặc tín hiệu nguy hiểm đi kèm vaccine, rồi bật tín hiệu đồng kích thích. Thiếu bối cảnh ấy, kháng nguyên đứng một mình có thể bị bỏ qua hoặc thậm chí gây dung nạp. Hạt nano lipid-mRNA vừa đưa thông điệp vừa cung cấp kích thích bẩm sinh.\n\nCác chỉ số cho biết cơ thể đã được bảo vệ khác nhau tùy bệnh. Hiệu giá kháng thể trung hòa dự đoán bảo vệ với một số virus. Đáp ứng tế bào T quan trọng với bệnh khác. Lần gặp kháng nguyên đầu tiên để lại dấu ấn miễn dịch, đôi khi gọi là “original antigenic sin”, và dấu ấn ấy ảnh hưởng đến đáp ứng với mũi nhắc. Vì thế, ngành vaccine học hiện đại không chỉ xem mũi tiêm có an toàn không, mà còn đo nhánh miễn dịch nào được huấn luyện và trí nhớ ấy kéo dài bao lâu.",
         keyTakeaways: [
           "Trung tâm mầm làm trưởng thành đáp ứng kháng thể sau tiêm.",
-          "Cảm nhận bẩm sinh và chất bổ trợ cấp phép đáp ứng thích ứng mạnh.",
+          "Miễn dịch bẩm sinh và chất bổ trợ giúp khởi động đáp ứng thích ứng mạnh.",
           "Bảo vệ có thể phụ thuộc kháng thể, tế bào T, hoặc cả hai.",
         ],
-        didYouKnow: "Trưởng thành ái lực có thể cải thiện gắn kháng thể hàng bậc độ lớn sau lần gặp kháng nguyên đầu.",
+        didYouKnow: "Nhờ quá trình trưởng thành ái lực, kháng thể có thể gắn chặt hơn gấp hàng chục đến hàng trăm lần so với lúc mới gặp kháng nguyên.",
         quiz: {
           question: "Tế bào B thường cải thiện ái lực kháng thể sau tiêm ở đâu?",
           choices: [

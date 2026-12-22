@@ -125,7 +125,7 @@ export const whyWeDream = defineCoreTopic({
       explorer: {
         title: "Giấc mơ, ngủ REM, và ký ức",
         dek: "Não đang ngủ vẫn hoạt động, nhất là trong REM.",
-        body: "Ngủ không phải công tắc tắt. Trong ngủ REM, não rất hoạt động, cơ gần như bị liệt, và mơ sống động là chuyện thường. Người ta cũng mơ trong ngủ không REM, nhưng những giấc ấy thường đơn giản hơn.\n\nMột ý tưởng là củng cố ký ức. Khi ngủ, não phát lại và sắp xếp trải nghiệm trong ngày. Nội dung mơ đôi khi trộn sự kiện gần với ký ức cũ.\n\nÝ khác là cảm xúc. Giấc mơ có thể mô phỏng mối đe dọa hoặc cảnh xã hội ở nơi an toàn. Ý thứ ba là mơ chỉ là tác dụng phụ của bộ não không bao giờ im hẳn. Bằng chứng ủng hộ từng mảnh của mỗi ý, nên câu hỏi vẫn mở.",
+        body: "Ngủ không có nghĩa là não tắt hẳn. Trong giấc ngủ REM, não hoạt động rất mạnh, cơ bắp gần như bị liệt, và ta hay có những giấc mơ sống động. Người ta cũng mơ trong ngủ không REM, nhưng những giấc ấy thường đơn giản hơn.\n\nMột ý tưởng là củng cố ký ức. Khi ngủ, não phát lại và sắp xếp trải nghiệm trong ngày. Nội dung mơ đôi khi trộn sự kiện gần với ký ức cũ.\n\nÝ khác là cảm xúc. Giấc mơ có thể mô phỏng mối đe dọa hoặc cảnh xã hội ở nơi an toàn. Ý thứ ba là mơ chỉ là tác dụng phụ của bộ não không bao giờ im hẳn. Ý nào cũng có một phần bằng chứng ủng hộ, nên câu hỏi vẫn còn bỏ ngỏ.",
         keyTakeaways: [
           "Ngủ REM kết hợp não hoạt động với liệt cơ.",
           "Giấc ngủ giúp ổn định và định hình lại ký ức.",
@@ -146,32 +146,32 @@ export const whyWeDream = defineCoreTopic({
       adult: {
         title: "Vì sao chúng ta nằm mơ",
         dek: "Sinh học REM, phát lại ký ức, và các thuyết vẫn cạnh tranh.",
-        body: "Mơ là trải nghiệm ý thức do não đang ngủ tạo ra. Ngủ REM do mạch thân não điều khiển, kích hoạt vỏ não trong khi ức chế đầu ra vận động tủy sống. Vì thế bạn có thể mơ đang chạy mà cơ thể vẫn nằm yên. Mơ không chỉ thuộc REM, nhưng lời kể trong REM phong phú hơn.\n\nNghiên cứu ký ức cho thấy ngủ hỗ trợ củng cố. Phát lại ở hồi hải mã và tích hợp vỏ não có thể ổn định sự kiện và kỹ năng. Cốt truyện giấc mơ có thể là dấu ý thức của việc xử lý qua đêm ấy, dù mối liên hệ là gián tiếp.\n\nThuyết khác nhấn điều hòa cảm xúc, mô phỏng đe dọa, hoặc xử lý dự đoán. Activation-synthesis từng cho rằng mơ là vỏ não diễn giải tín hiệu thân não ngẫu nhiên. Quan điểm hiện đại tinh hơn: giấc mơ bị ký ức, cảm xúc và mối bận tâm hiện tại ràng buộc, không phải nhiễu thuần. Chưa thuyết nào giải thích mọi đặc điểm của việc mơ.",
+        body: "Mơ là trải nghiệm ý thức do não đang ngủ tạo ra. Ngủ REM do mạch thân não điều khiển, vừa kích hoạt vỏ não vừa chặn các lệnh vận động đi qua tủy sống. Vì thế bạn có thể mơ đang chạy mà cơ thể vẫn nằm yên. Mơ không chỉ thuộc REM, nhưng lời kể trong REM phong phú hơn.\n\nNghiên cứu ký ức cho thấy ngủ hỗ trợ củng cố. Hồi hải mã phát lại trải nghiệm rồi vỏ não sắp xếp chúng, nhờ đó sự kiện và kỹ năng có thể được nhớ chắc hơn. Cốt truyện giấc mơ có thể là phần ta nhận biết được của việc xử lý ban đêm ấy, dù mối liên hệ chỉ là gián tiếp.\n\nCác thuyết khác nhấn mạnh việc điều hòa cảm xúc, tập dượt trước mối đe dọa, hoặc xử lý dự đoán. Thuyết kích hoạt-tổng hợp (activation-synthesis) từng cho rằng mơ là do vỏ não tìm cách diễn giải những tín hiệu ngẫu nhiên từ thân não. Cách nhìn ngày nay tinh tế hơn: giấc mơ chịu ảnh hưởng của ký ức, cảm xúc và những điều ta đang bận tâm, chứ không chỉ là tín hiệu nhiễu. Chưa thuyết nào giải thích mọi đặc điểm của việc mơ.",
         keyTakeaways: [
           "Mạch REM kích hoạt vỏ não trong khi liệt hầu hết cơ.",
           "Ngủ củng cố ký ức. Giấc mơ có thể phản ánh việc ấy.",
           "Các thuyết cạnh tranh vẫn cùng tồn tại.",
         ],
-        didYouKnow: "Người rối loạn hành vi giấc ngủ REM có thể diễn giấc mơ vì cơ chế liệt thất bại.",
+        didYouKnow: "Người rối loạn hành vi giấc ngủ REM có thể cử động theo giấc mơ vì cơ chế làm liệt cơ không hoạt động đúng.",
         quiz: {
-          question: "Vì sao người ta thường không diễn giấc mơ?",
+          question: "Vì sao người ta thường không cử động theo giấc mơ?",
           choices: [
             "Giấc mơ chỉ xảy ra ở chân",
             "Ngủ REM gồm liệt cơ",
             "Mắt mở và nhìn phòng",
           ],
           correctIndex: 1,
-          explanation: "Trong REM, đầu ra vận động bị ức chế, nên cơ thể không theo giấc mơ.",
+          explanation: "Trong giấc ngủ REM, các lệnh vận động bị chặn lại, nên cơ thể không làm theo giấc mơ.",
         },
       },
       deep_dive: {
         title: "Khoa học thần kinh giấc mơ khi chưa có người thắng",
         dek: "Bộ sinh REM, mạng mặc định, và nghiên cứu tổn thương cùng ảnh não cho thấy gì.",
-        body: "Sinh REM liên quan mạch cholinergic và glutamatergic ở cầu não, với nơ-ron aminergic im lặng. Đường xuống tạo mất trương lực. EEG vỏ não giống lúc thức, nhưng đầu vào cảm giác bị cổng. Mơ tương quan với hoạt động vỏ liên hợp, vùng limbic, và mạng mặc định được cấu hình lại một phần. Vỏ trước trán giảm hoạt động giúp giải thích logic kỳ quặc và tự theo dõi yếu.\n\nNghiên cứu tổn thương cho thấy mơ có thể mất khi một số đường chất trắng bị hỏng, dù ngủ REM vẫn còn. Sự tách ấy nghĩa là mơ không đồng nhất với REM. Mơ tỉnh, được xác minh bằng tín hiệu mắt đã hẹn, cho thấy siêu nhận thức có thể trở lại một phần trong REM.\n\nChức năng vẫn còn tranh. Bài kiểm tra ký ức qua đêm, nghiên cứu dập tắt sợ hãi, và phân tích nội dung mơ mỗi bên ủng hộ một phần. Một thuyết đầy đủ phải giải thích vì sao mơ có cốt truyện, vì sao thường bị quên, vì sao theo cảm xúc, và vì sao xảy ra ở nhiều giai đoạn ngủ. Đến lúc đó, lập trường khoa học trung thực là số nhiều.",
+        body: "Giấc ngủ REM được tạo ra nhờ các mạch cholinergic và glutamatergic ở cầu não, trong lúc các nơ-ron aminergic ngừng phát tín hiệu. Những đường dẫn truyền đi xuống làm cơ mất trương lực. Điện não đồ của vỏ não giống lúc thức, nhưng phần lớn tín hiệu từ giác quan bị chặn lại. Việc mơ đi cùng hoạt động của vỏ não liên hợp, hệ viền và một phần mạng mặc định được tổ chức lại. Vỏ não trước trán giảm hoạt động, điều này giúp giải thích logic kỳ quặc và khả năng tự nhận xét kém trong mơ.\n\nNghiên cứu tổn thương cho thấy mơ có thể mất khi một số đường chất trắng bị hỏng, dù ngủ REM vẫn còn. Sự tách ấy nghĩa là mơ không đồng nhất với REM. Mơ tỉnh, được xác minh bằng tín hiệu mắt đã hẹn, cho thấy siêu nhận thức có thể trở lại một phần trong REM.\n\nChức năng của giấc mơ vẫn còn tranh luận. Các bài kiểm tra trí nhớ qua đêm, nghiên cứu về dập tắt nỗi sợ và phân tích nội dung giấc mơ đều chỉ ủng hộ một phần. Một thuyết đầy đủ phải giải thích vì sao mơ có cốt truyện, vì sao thường bị quên, vì sao theo cảm xúc, và vì sao xảy ra ở nhiều giai đoạn ngủ. Cho tới lúc đó, khoa học trung thực phải để ngỏ nhiều cách giải thích cùng lúc.",
         keyTakeaways: [
           "Mạch thân não sinh REM, mất trương lực, và kích hoạt vỏ.",
           "Mơ có thể tách khỏi REM sau một số tổn thương não.",
-          "Chưa thuyết chức năng nào phủ hết kiểu hình giấc mơ.",
+          "Chưa thuyết nào về chức năng giải thích được mọi đặc điểm của giấc mơ.",
         ],
         didYouKnow: "Người mơ tỉnh có thể ra hiệu từ trong giấc mơ bằng chuyển động mắt trái-phải đã thống nhất.",
         quiz: {
