@@ -1,12 +1,24 @@
 #!/usr/bin/env python3
 """Frame raw Android captures as 1080x1920 Google Play phone screenshots.
 
-    python3 docs/play-store/make-screenshots.py [SOURCE_DIR]
+    python3 docs/play-store/make-screenshots.py [SOURCE_DIR] [SLIDE ...]
 
-SOURCE_DIR defaults to tmp/pr11-e2e/android-e2e-artifacts/screenshots, the Pixel 6 captures (PR #11, 30 topics) that the
-Maestro E2E run uploads (1080x2400). Play rejects phone screenshots longer than
-2:1, so each capture is scaled down whole (status bar and nav bar included)
-and placed in a 9:16 slide under a bilingual headline.
+SOURCE_DIR holds the raw 1080x2400 Pixel 6 captures that the Maestro E2E
+job uploads in its android-e2e-artifacts artifact. The committed
+05-saved-curiosity-map.png comes from the v0.3.0 (40-topic) Mobile E2E run on
+main (run 50936459206); slides 01-04 come from the earlier PR #11 captures and
+are still accurate for v0.3.0. Download a run's captures to the default
+location with:
+
+    gh run download <run-id> --repo tokyovo/WonderLab \
+      -n android-e2e-artifacts -D tmp/e2e-main
+
+SOURCE_DIR defaults to tmp/e2e-main/screenshots. With no SLIDE names, every
+slide is rebuilt. Name one or more outputs (for example
+05-saved-curiosity-map.png) to rebuild only those and leave the rest as they
+are. Play rejects phone screenshots longer than 2:1, so each capture is
+scaled down whole (status bar and nav bar included) and placed in a 9:16
+slide under a bilingual headline.
 
 Needs Pillow and the Fraunces and Nunito fonts (the WonderLab web fonts, both
 with full Vietnamese coverage). Every glyph and text box is checked; the
@@ -24,7 +36,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT_DIR = Path(__file__).with_name("screenshots")
-DEFAULT_SOURCE = ROOT / "tmp" / "pr9-e2e" / "screenshots"
+DEFAULT_SOURCE = ROOT / "tmp" / "e2e-main" / "screenshots"
 
 WIDTH, HEIGHT = 1080, 1920
 MARGIN = 72
@@ -180,11 +192,17 @@ def main() -> None:
     source_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_SOURCE
     if not source_dir.is_dir():
         sys.exit(f"Source captures not found: {source_dir}")
+    wanted = sys.argv[2:]
+    known = {slide.output for slide in SLIDES}
+    unknown = [name for name in wanted if name not in known]
+    if unknown:
+        sys.exit(f"Unknown slide(s): {', '.join(unknown)}. Choose from: {', '.join(sorted(known))}")
+    slides = [slide for slide in SLIDES if not wanted or slide.output in wanted]
     OUT_DIR.mkdir(exist_ok=True)
-    for slide in SLIDES:
+    for slide in slides:
         image = render(slide, source_dir)
         image.save(OUT_DIR / slide.output, "PNG", optimize=True)
-    print(f"Wrote {len(SLIDES)} screenshots to {OUT_DIR}")
+    print(f"Wrote {len(slides)} screenshot(s) to {OUT_DIR}")
 
 
 if __name__ == "__main__":
