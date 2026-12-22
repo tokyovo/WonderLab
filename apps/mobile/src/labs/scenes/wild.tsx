@@ -140,3 +140,41 @@ function Spiral({ r, fill, edge, eye }: { r: number; fill: string; edge: string;
     </Piece>
   );
 }
+
+// Sliders: land pushed up each year, rock worn away each year.
+export function Mountain(props: SceneProps) {
+  const { mood, band, level, reducedMotion: still } = props;
+  const push = part(props, 0);
+  const wear = part(props, 1);
+  const loop = useLoop(!still, 3600);
+  const shove = useLoop(!still, lerp(2600, 900, push));
+  const fall = useLoop(!still, lerp(1500, 700, wear));
+  const tumble = useLoop(!still, lerp(3600, 1400, wear));
+  const tall = useSpring(lerp(0.42, 1, level), still, { tension: 22, friction: 6 });
+  const cloud = useSpring(lerp(0.4, 1.2, wear), still);
+  const arrow = useSpring(lerp(0.25, 1.05, push), still);
+  const wide = useSpring(lerp(0.86, 1.05, level), still);
+  const big = level > 0.5;
+  return (
+    <>
+      <Backdrop id="mountain-day" stops={["#6CBDEB", "#C6E8F4", "#FFEBC2"]}><Path d="M-10 214 L40 150 L84 196 L130 140 L190 214 Z M196 214 L262 138 L306 190 L336 158 L380 214 Z" fill="#A9C7D3" /></Backdrop>
+      <Piece x={40} y={28} w={280} h={212} pivot={[180, 232]} scaleY={tall} scaleX={wide}>
+        <Path d="M46 236 L108 148 L128 160 L178 46 L206 92 L222 84 L268 168 L282 162 L318 236 Z" fill="#8E7D8C" stroke="#564A5C" strokeWidth={3} strokeLinejoin="round" />
+        <Path d="M178 46 L206 92 L222 84 L268 168 L282 162 L318 236 H214 Q226 160 178 46 Z" fill="#6F6072" />
+        <Path d="M74 214 Q120 176 168 206 T262 196 T304 224 M96 186 Q132 152 172 176 T250 164" stroke="#C9A98F" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.7} />
+        {big ? <Path d="M178 46 L206 92 L222 84 L236 110 L218 122 L202 108 L188 128 L172 108 L156 122 L148 114 Z" fill="#fff" stroke="#C6D8E6" strokeWidth={2} /> : <Path d="M108 148 L128 160 L178 46 L206 92 L222 84 L250 134 Q220 120 196 138 Q170 116 146 142 Q124 140 108 148 Z" fill="#7DB56A" />}
+      </Piece>
+      <Piece x={130} y={150} w={100} h={74}><Face x={178} y={188} s={25} look={band === 0 ? "worried" : feel(mood, "worried", "happy", "shock")} ink="#241A2B" /></Piece>
+      <Piece x={50} y={20} w={120} h={80} scale={cloud} dx={sway(loop, 6)}><Cloud x={106} y={66} s={1.1} fill={blend("#FFFFFF", "#7A88A8", wear)} /></Piece>
+      <Stream loop={fall} count={14} show={Math.round(wear * 14)} w={8} h={18} from={(i) => [74 + ((i * 61) % 80), 84]} to={(i) => [66 + ((i * 61) % 80), 200]}>{() => <Path d="M1 -7 L-1 6" stroke="#3E86C8" strokeWidth={3} strokeLinecap="round" />}</Stream>
+      <Stream loop={tumble} count={7} show={Math.round(wear * 7)} w={20} h={20} from={(i) => [i % 2 ? 214 : 146, 146]} to={(i) => [i % 2 ? 300 + (i % 3) * 8 : 52 - (i % 3) * 8, 236]}>{(i) => <Path d="M-6 3 L-3 -6 L5 -5 L7 3 L0 7 Z" fill={i % 2 ? "#6F6072" : "#8E7D8C"} stroke="#3F3445" strokeWidth={1.5} />}</Stream>
+      {/* Two lands push together. Shells show the rock was once sea floor. */}
+      <Piece x={-20} y={222} w={208} h={78} dx={sway(shove, lerp(0, 4, push))}><Path d="M-20 230 Q90 220 182 238 L172 262 L184 302 H-20 Z" fill="#B97A4E" stroke="#6B4226" strokeWidth={3} /><Path d="M-20 252 Q90 242 174 258 M-20 276 Q90 268 176 280" stroke="#8E5C40" strokeWidth={5} fill="none" /><Path d="M26 268 a8 8 0 0 1 16 0 Z M112 252 a7 7 0 0 1 14 0 Z" fill="#FFF1D6" stroke="#8E5C40" strokeWidth={1.5} /></Piece>
+      <Piece x={172} y={222} w={208} h={78} dx={sway(shove, -lerp(0, 4, push))}><Path d="M380 230 Q270 220 182 238 L172 262 L184 302 H380 Z" fill="#D19A5C" stroke="#6B4226" strokeWidth={3} /><Path d="M380 252 Q270 242 176 258 M380 276 Q270 268 180 280" stroke="#A9703D" strokeWidth={5} fill="none" /><Path d="M306 268 a8 8 0 0 1 16 0 Z M226 254 a7 7 0 0 1 14 0 Z" fill="#FFF1D6" stroke="#8E5C40" strokeWidth={1.5} /></Piece>
+      <Piece x={20} y={244} w={140} h={48} pivot={[20, 268]} scale={arrow}><Path d="M24 260 H110 V248 L148 268 L110 288 V276 H24 Z" fill="#FFD166" stroke="#7D4A12" strokeWidth={3} strokeLinejoin="round" /></Piece>
+      <Piece x={200} y={244} w={140} h={48} pivot={[340, 268]} scale={arrow}><Path d="M336 260 H250 V248 L212 268 L250 288 V276 H336 Z" fill="#FFD166" stroke="#7D4A12" strokeWidth={3} strokeLinejoin="round" /></Piece>
+      {mood === "high" ? <Piece x={200} y={40} w={150} h={50} dx={sway(loop, 7, 0.3)}><Cloud x={266} y={72} s={0.9} /></Piece> : null}
+      <Burst x={180} y={90} on={mood === "high" && !still} colors={["#fff", "#C6D8E6", "#8E7D8C"]} reach={140} />
+    </>
+  );
+}

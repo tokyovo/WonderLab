@@ -43,7 +43,7 @@ export function Planet(props: SceneProps) {
       {height > 40 ? <Piece x={130} y={70} w={100} h={150} opacity={0.6}><Path d="M150 206 V96 M210 206 V96" stroke="#fff" strokeWidth={2.5} strokeDasharray="3 9" strokeLinecap="round" /></Piece> : null}
       <Layer x={0} y={0} w={W} h={SCENE_H} dy={hop(leap, height, still ? 0.5 : 0)}>
         <Piece x={120} y={118} w={120} h={104} pivot={[180, 219]} rotate={height > 40 ? sway(drift, 9) : 0}>
-          <G transform={squash ? `translate(180 219) scale(1.4 0.52) translate(-180 -219)` : ""}>
+          <G transform={squash ? `translate(180 219) scale(1.4 0.52) translate(-180 -219)` : "translate(0 0)"}>
             <Path d="M160 200 q-8 20 2 20 h36 q10 0 2 -20 Z" fill="#EDEBFA" stroke="#8B84B0" strokeWidth={2} />
             <Path d="M161 186 Q152 206 162 214 H198 Q208 206 199 186 Z" fill="#F7F5FF" stroke="#8B84B0" strokeWidth={2} />
             <Path d={squash ? "M160 192 L140 212 M200 192 L220 212" : height > 40 ? "M160 190 L142 172 M200 190 L218 172" : "M160 192 L148 206 M200 192 L212 206"} stroke="#F7F5FF" strokeWidth={9} strokeLinecap="round" />

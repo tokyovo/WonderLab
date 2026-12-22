@@ -1,8 +1,8 @@
 import { Animated } from "react-native";
-import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
+import { Circle, Ellipse, G, Path } from "react-native-svg";
 import { Burst, Layer, scatter, W } from "../kit.tsx";
-import { interpolate, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
-import { Backdrop, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Stars, Stream, type Expression } from "./paint.tsx";
+import { interpolate, sway, useGlide, useLoop, useSpring } from "../motion.ts";
+import { Backdrop, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Stream, type Expression } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 const COMB = Array.from({ length: 77 }, (_, i) => ({ x: (i % 11) * 38 + (Math.floor(i / 11) % 2 ? 19 : 0) - 10, y: Math.floor(i / 11) * 48 + 6, full: (i * 7) % 5 }));
@@ -64,7 +64,7 @@ export function BeeDance(props: SceneProps) {
 }
 
 const Bone = ({ side }: { side: 1 | -1 }) => (
-    <G transform={side === 1 ? "translate(360 0) scale(-1 1)" : ""}>
+    <G transform={side === 1 ? "translate(360 0) scale(-1 1)" : "translate(0 0)"}>
       <Path d="M-6 118 H84 Q104 116 112 100 Q138 84 158 106 Q174 128 172 152 Q174 176 158 196 Q138 218 112 202 Q104 188 84 186 H-6 Z" fill="#FFF6E3" stroke="#B59E78" strokeWidth={3} />
       <Path d="M150 100 Q176 120 173 152 Q176 184 150 202 Q164 178 163 152 Q164 124 150 100 Z" fill="#9FD8EC" stroke="#5FA3BF" strokeWidth={2} /><Path d="M4 130 H78 Q96 128 108 114" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" />
     </G>
@@ -155,56 +155,3 @@ export function Hair(props: SceneProps) {
     </>
   );
 }
-
-const SLOTS = 8;
-// Sliders: hours since waking up, spots that caffeine leaves open.
-export function Brain(props: SceneProps) {
-  const { mood, reducedMotion: still } = props;
-  const awake = part(props, 0);
-  const open = part(props, 1, 1);
-  const loop = useLoop(!still, 4200);
-  const night = useGlide(awake ** 1.6, still);
-  const sun = useSpring(awake ** 1.3, still, { friction: 9 });
-  const plugs = Math.round((1 - open) * SLOTS * 0.5);
-  const drops = Math.round(awake * 14);
-  const filled = Math.min(SLOTS - plugs, Math.round(awake * (SLOTS - plugs)));
-  const nod: Num | number = mood === "high" ? 11 : sway(loop, mood === "low" ? 4 : 2);
-  return (
-    <>
-      <Backdrop id="brain-day" stops={["#8FD8F2", "#D9F2F3", "#FFEFC2"]} />
-      <Backdrop id="brain-night" stops={["#191B4B", "#3D3580", "#7A5AA6"]} opacity={night}><Stars /></Backdrop>
-      <Layer x={0} y={0} w={W} h={SCENE_H} dy={interpolate(sun, [0, 1], [0, 270])}><Piece x={270} y={36} w={76} h={76}><Circle cx={308} cy={74} r={33} fill="#FFF3C4" opacity={0.7} /><Circle cx={308} cy={74} r={22} fill="#FFD23F" /></Piece></Layer>
-      <Layer x={0} y={0} w={W} h={SCENE_H} dy={interpolate(sun, [0, 1], [-120, 0])}><Piece x={276} y={36} w={66} h={66}><Path d="M318 44 A28 28 0 1 0 334 84 A24 24 0 0 1 318 44 Z" fill="#FFF3CF" /></Piece></Layer>
-      <Piece x={76} y={52} w={208} h={176} rotate={nod} dy={sway(loop, 3, 0.2)}>
-        <Path d="M100 156 Q80 142 92 120 Q88 96 114 90 Q124 66 152 74 Q172 58 194 72 Q224 62 236 86 Q264 92 262 118 Q280 138 260 158 Q256 184 226 182 Q206 200 180 190 Q152 202 134 184 Q104 184 100 156 Z" fill="#FF9FB0" stroke="#B84A68" strokeWidth={3.5} />
-        <Path d="M180 74 Q174 88 182 100 M114 92 Q128 92 130 106 Q144 100 150 110 M236 88 Q222 92 222 106 Q208 100 202 112 M96 124 Q108 122 112 132 M262 122 Q250 122 246 132 M136 182 Q138 170 150 170 M224 180 Q220 168 208 170" stroke="#D8627F" strokeWidth={4.5} fill="none" strokeLinecap="round" />
-        <Face x={180} y={138} s={31} look={feel(mood, "sleepy", "happy", "asleep")} />
-        {mood === "high" ? <G><Path d="M118 98 Q146 44 214 62 Q256 62 262 104 Q250 92 232 84 Q180 62 118 98 Z" fill="#5C6BD6" stroke="#333E94" strokeWidth={3} /><Path d="M112 104 Q178 66 240 92" stroke="#fff" strokeWidth={10} strokeLinecap="round" fill="none" /><Circle cx={264} cy={108} r={9} fill="#fff" /></G> : null}
-      </Piece>
-      {/* The sleepy stuff piles up. It only counts once it lands in a spot. */}
-      <Piece x={30} y={226} w={300} h={64}>
-        <Rect x={38} y={246} width={284} height={38} rx={19} fill="#FFD9E0" stroke="#B84A68" strokeWidth={3} />
-        {Array.from({ length: SLOTS }, (_, i) => {
-          const x = 60 + i * 34.3;
-          const plug = i >= SLOTS - plugs;
-          return (
-            <G key={i}>
-              <Circle cx={x} cy={265} r={12} fill="#8E3B58" />
-              {plug ? <G transform={`translate(${x} 265) rotate(24)`}><Ellipse rx={11} ry={14} fill="#7A4A2E" stroke="#4A2B18" strokeWidth={2} /><Path d="M0 -12 Q5 -4 0 0 T0 12" stroke="#4A2B18" strokeWidth={2.5} fill="none" /></G> : i < filled ? <Drop x={x} y={265} s={1} /> : null}
-            </G>
-          );
-        })}
-      </Piece>
-      {Array.from({ length: drops }, (_, i) => {
-        const x = 26 + ((i * 89) % 308);
-        const y = 60 + ((i * 47) % 160);
-        return Math.abs(x - 180) < 92 && y < 200 ? null : <Piece key={i} x={x - 16} y={y - 16} w={32} h={32} dx={sway(loop, 9, i * 0.23)} dy={sway(loop, 7, i * 0.37)}><Drop x={x} y={y} s={0.8} /></Piece>;
-      })}
-      {mood === "high" ? <Stream loop={loop} count={3} w={34} h={34} from={() => [232, 120]} to={(i) => [280 + i * 14, 30]}>{(i) => <Path transform={`scale(${0.7 + i * 0.25})`} d="M-8 -9 H8 L-8 9 H8" stroke="#fff" strokeWidth={4.5} fill="none" strokeLinecap="round" strokeLinejoin="round" />}</Stream> : null}
-      {mood === "good" ? <Piece x={60} y={50} w={240} h={150} opacity={pulse(loop, 0.3, 0, 2)}><Path d="M82 92 l-14 -8 M76 118 h-14 M272 92 l12 -8 M282 122 h12 M112 70 l-7 -12" stroke="#FFB52E" strokeWidth={5} strokeLinecap="round" /></Piece> : null}
-    </>
-  );
-}
-const Drop = ({ x, y, s }: { x: number; y: number; s: number }) => (
-  <G transform={`translate(${x} ${y}) scale(${s})`}><Circle r={11} fill="#9B7BE8" stroke="#5B3FA8" strokeWidth={2} /><Path d="M-4 -4 H4 L-4 4 H4" stroke="#fff" strokeWidth={2.4} fill="none" strokeLinecap="round" strokeLinejoin="round" /></G>
-);
