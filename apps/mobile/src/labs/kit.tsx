@@ -72,11 +72,12 @@ export const visibleColor = (unit: string): ((value: number) => string) | undefi
 
 // Words that change while a child drags. The box is always as tall as the
 // longest of `options` needs, so nothing below it moves under the finger.
+// The negative margin lays the hidden texts over each other.
 function Steady({ testID, options, style, live = false, children }: { testID: string; options: readonly string[]; style: TextStyle; live?: boolean; children: string }) {
   return (
     <View>
       <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ flexDirection: "row", overflow: "hidden", opacity: 0 }}>
-        {[...options, children].map((text, i) => <Text key={i} style={[style, { width: "100%", flexShrink: 0 }]}>{text}</Text>)}
+        {[...options, children].map((text, i) => <Text key={i} style={[style, { width: "100%", marginRight: "-100%", flexShrink: 0 }]}>{text}</Text>)}
       </View>
       <View style={{ position: "absolute", left: 0, right: 0, top: 0, bottom: 0, justifyContent: "center" }}>
         <Text testID={testID} {...(live ? { accessibilityLiveRegion: "polite" as const } : {})} style={style}>{children}</Text>
