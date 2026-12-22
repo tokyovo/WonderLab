@@ -38,9 +38,9 @@ export const howGermsSpread = defineTopic({
         quiz: { question: "Where is a good place to sneeze if you have no tissue?", choices: ["Into your hands", "Into the air", "Into your elbow"], correctIndex: 2, explanation: "Your elbow doesn't touch doors, toys or food, so the germs don't get a ride." },
         previewQuestion: "How does a germ travel if it has no legs?",
         tryAtHome: {
-          title: "Glitter germs",
-          materials: ["A little cooking oil", "A pinch of ground cinnamon", "Soap", "A sink"],
-          steps: ["Rub a little oil and cinnamon on your hands. These are your pretend germs.", "Shake hands with someone. Did your “germs” travel?", "Rinse with water only and look. Then wash with soap for 20 seconds. Which works better?"],
+          title: "Cinnamon germs",
+          materials: ["A few drops of cooking oil", "A pinch of ground cinnamon", "Soap", "A sink", "A grown-up"],
+          steps: ["Ask a grown-up first: skip the cinnamon if anyone is allergic to it or has sore skin.", "Rub the oil and cinnamon on your hands. These are your pretend germs. Keep them away from your eyes and mouth.", "Shake hands with someone. Did your “germs” travel?", "Rinse with water only and look. Then wash with soap for 20 seconds. Which works better?", "Wipe up any drips together, because oil makes floors slippery."],
         },
       },
       explorer: {
@@ -88,8 +88,8 @@ export const howGermsSpread = defineTopic({
         previewQuestion: "Không có chân thì vi trùng đi bằng cách nào?",
         tryAtHome: {
           title: "Vi trùng bột quế",
-          materials: ["Một chút dầu ăn", "Một nhúm bột quế", "Xà phòng", "Bồn rửa tay"],
-          steps: ["Xoa một chút dầu và bột quế lên tay. Đây là vi trùng giả.", "Bắt tay một người khác. “Vi trùng” có đi theo không?", "Tráng tay bằng nước rồi nhìn xem. Sau đó rửa bằng xà phòng trong 20 giây. Cách nào sạch hơn?"],
+          materials: ["Vài giọt dầu ăn", "Một nhúm bột quế", "Xà phòng", "Bồn rửa tay", "Một người lớn"],
+          steps: ["Hỏi người lớn trước: nếu có ai dị ứng với quế hoặc đang đau rát da thì đừng dùng quế.", "Xoa dầu và bột quế lên tay. Đây là vi trùng giả. Đừng đưa tay lên mắt, lên miệng nhé.", "Bắt tay một người khác. “Vi trùng” có đi theo không?", "Tráng tay bằng nước rồi nhìn xem. Sau đó rửa bằng xà phòng trong 20 giây. Cách nào sạch hơn?", "Cùng nhau lau sạch những giọt dầu rơi, vì dầu làm sàn rất trơn."],
         },
       },
       explorer: {

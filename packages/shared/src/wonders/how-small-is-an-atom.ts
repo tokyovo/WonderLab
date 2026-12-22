@@ -64,6 +64,7 @@ export const howSmallIsAnAtom = defineWonder({
     { title: "OpenStax Anatomy and Physiology: Erythrocytes", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes" },
     { title: "OpenStax Chemistry: Formula Mass and the Mole Concept", url: "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept" },
     { title: "NIST: Scanning Tunneling Microscope", url: "https://www.nist.gov/pml/scanning-tunneling-microscope" },
+    { title: "OpenStax College Physics: Substructure of the Nucleus", url: "https://openstax.org/books/college-physics-2e/pages/31-3-substructure-of-the-nucleus" },
     { title: "Wikipedia: Atomic nucleus", url: "https://en.wikipedia.org/wiki/Atomic_nucleus" },
   ],
 });

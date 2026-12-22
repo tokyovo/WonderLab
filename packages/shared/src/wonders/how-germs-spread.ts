@@ -56,7 +56,7 @@ export const howGermsSpread = defineWonder({
     },
   ],
   badge: t("Handwashing Hero", "Siêu nhân rửa tay"),
-  together: t("Rub a little cooking oil and cinnamon on your hands. Rinse with water, then wash with soap for two songs. Which one gets the “germs” off?", "Cả nhà xoa một chút dầu ăn và bột quế lên tay. Thử tráng nước trước, rồi rửa bằng xà phòng trong hai lần hát. Cách nào làm “vi trùng” trôi hết?"),
+  together: t("With a grown-up, rub a few drops of cooking oil and a pinch of cinnamon on your hands. Skip the cinnamon if anyone is allergic or has sore skin, and keep hands away from eyes. Rinse with water, then wash with soap for two songs. Which one gets the “germs” off? Wipe up drips, because oil is slippery.", "Cùng người lớn xoa vài giọt dầu ăn và một nhúm bột quế lên tay. Ai dị ứng hoặc đang đau rát da thì đừng dùng quế, và đừng đưa tay lên mắt. Thử tráng nước trước, rồi rửa bằng xà phòng trong hai lần hát. Cách nào làm “vi trùng” trôi hết? Nhớ lau giọt dầu rơi kẻo trơn."),
   sources: [
     { title: "Burton et al. 2011: The Effect of Handwashing with Water or Soap", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037063/" },
     { title: "NHS: How to wash your hands", url: "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/" },
