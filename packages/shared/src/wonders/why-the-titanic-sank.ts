@@ -9,9 +9,9 @@ export const whyTheTitanicSank = defineWonder({
   color: "night",
   icon: "🚢",
   title: t("Keep the Model Afloat", "Giữ tàu mô hình nổi"),
-  hook: t("Test an empty model ship. How much water can it take in and still float?", "Thử một tàu mô hình không người. Nước vào bao nhiêu thì nó vẫn còn nổi?"),
+  hook: t("Test an empty, make-believe model ship. How much water can it take and still float?", "Thử một tàu mô hình tưởng tượng, không có người. Nước vào bao nhiêu thì vẫn nổi?"),
   guess: {
-    question: t("The Titanic was split by walls into 16 parts. If the front parts filled with water, how many could fill before she could no longer float?", "Tàu Titanic có các vách chia thành 16 khoang. Nếu các khoang phía trước ngập nước, tàu chịu được mấy khoang mà vẫn nổi?"),
+    question: t("The Titanic was split by walls into 16 parts. If the front parts filled with water, how many could fill with the ship still floating?", "Tàu Titanic có các vách chia thành 16 khoang. Nếu các khoang phía trước ngập nước, tàu chịu được mấy khoang mà vẫn nổi?"),
     choices: [t("None at all", "Không khoang nào"), t("The first 4", "4 khoang đầu"), t("Any 12 of them", "12 khoang bất kỳ")],
     correct: 1,
     why: t("She was designed to stay up with the first 4 flooded. The iceberg let water into 6.", "Tàu được thiết kế để vẫn nổi khi 4 khoang đầu ngập. Tảng băng làm nước tràn vào 6 khoang."),
@@ -39,7 +39,7 @@ export const whyTheTitanicSank = defineWonder({
     { icon: "🌊", title: t("Too many at once", "Quá nhiều khoang cùng lúc"), body: t("On 14 April 1912 the Titanic scraped an iceberg. Six parts began to fill. The front dipped, and water spilled over the tops of the walls into the next part, and the next.", "Ngày 14 tháng 4 năm 1912, tàu Titanic quệt vào một tảng băng trôi. Sáu khoang bắt đầu ngập. Mũi tàu chúi xuống, nước tràn qua đỉnh vách sang khoang kế tiếp, rồi kế tiếp nữa.") },
     { icon: "🕯️", title: t("We remember them", "Chúng ta tưởng nhớ họ"), body: t("About 1,500 people lost their lives. There were lifeboat places for only about half of those on board. A ship named Carpathia came and saved about 700 people.", "Khoảng 1.500 người đã mất. Xuồng cứu sinh chỉ đủ chỗ cho khoảng một nửa số người trên tàu. Con tàu Carpathia đến và cứu được khoảng 700 người.") },
     { icon: "🛟", title: t("Safer seas after", "Biển an toàn hơn"), body: t("Countries met and agreed on new safety rules in 1914. There had to be more lifeboats, and practice in using them. A patrol began to watch for icebergs. It still does.", "Năm 1914, các nước họp lại và thống nhất luật an toàn mới. Tàu phải có thêm xuồng cứu sinh và phải tập dùng chúng. Một đội tuần tra băng trôi ra đời và nay vẫn làm việc.") },
-    { icon: "🔬", title: t("Our model is simple", "Mô hình của ta đơn giản"), body: t("Our model sinks down flat. The real ship tipped at the front, and that made the flooding worse. The numbers here are made to match: four parts are fine, five are too many.", "Mô hình của ta chìm xuống đều. Tàu thật thì chúi mũi, làm nước tràn vào thêm. Các con số ở đây được chọn cho khớp: bốn khoang còn nổi, năm khoang là quá nhiều.") },
+    { icon: "🔬", title: t("Our model is simple", "Mô hình của ta đơn giản"), body: t("We made up the numbers. Each flooded room holds 190 kg of water, so that four are fine and five are too many, as on the real ship. Our model sinks down flat. The real ship tipped at the front, and that made the flooding worse.", "Các con số ở đây do chúng tôi tự đặt. Mỗi khoang ngập chứa 190 kg nước, để bốn khoang thì còn nổi, năm khoang là quá nhiều, giống tàu thật. Mô hình chìm xuống đều. Tàu thật thì chúi mũi, làm nước tràn vào thêm.") },
   ],
   prove: [
     {

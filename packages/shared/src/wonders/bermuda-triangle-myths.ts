@@ -5,7 +5,7 @@ export const bermudaTriangleMyths = defineWonder({
   color: "berry",
   icon: "🔍",
   title: t("Mystery Detective", "Thám tử phá bí ẩn"),
-  hook: t("People say ships vanish here by magic. Let's test that like a scientist.", "Người ta đồn tàu biến mất ở đây vì phép lạ. Hãy kiểm tra như nhà khoa học!"),
+  hook: t("People say ships vanish here by magic. Let's test that like a scientist.", "Người ta đồn tàu biến mất ở đây vì phép thuật. Hãy kiểm tra như nhà khoa học!"),
   guess: {
     question: t("The Bermuda Triangle is a busy patch of the Atlantic Ocean. Do more ships get lost there than in other busy seas?", "Tam giác Bermuda là một vùng biển đông tàu ở Đại Tây Dương. Ở đó có nhiều tàu gặp nạn hơn những vùng biển đông tàu khác không?"),
     choices: [t("Yes, many more", "Có, nhiều hơn hẳn"), t("Yes, but only at night", "Có, nhưng chỉ vào ban đêm"), t("No, about the same", "Không, cũng như nơi khác")],
@@ -35,7 +35,7 @@ export const bermudaTriangleMyths = defineWonder({
   story: [
     { icon: "✍️", title: t("The name came from a magazine", "Cái tên đến từ một tờ tạp chí"), body: t("A writer used the name “Bermuda Triangle” in a magazine in 1964. Books and films followed. The place is on no official map, and writers draw its edges in different spots.", "Năm 1964, một tác giả dùng tên “Tam giác Bermuda” trên tạp chí. Rồi sách và phim ăn theo. Không có bản đồ chính thức nào ghi nơi này, và mỗi người vẽ ranh giới một kiểu.") },
     { icon: "🌦️", title: t("Things that really happen there", "Những chuyện có thật ở đó"), body: t("Hurricanes pass through. A strong ocean river called the Gulf Stream can change the weather fast. Many islands mean shallow water. And lots of ships and planes go by.", "Bão lớn hay đi qua. Dòng biển mạnh tên là Gulf Stream có thể làm thời tiết đổi rất nhanh. Nhiều đảo nên có nhiều chỗ nước nông. Và tàu, máy bay qua lại rất đông.") },
-    { icon: "🚢", title: t("The ship that was not magic", "Con tàu chẳng có phép lạ nào"), body: t("Tellers of the tale said the ship Cotopaxi vanished in 1925. But she had radioed for help in a storm. Divers knew her wreck off Florida for years. In 2020 they worked out her name.", "Người ta đồn tàu Cotopaxi biến mất năm 1925. Nhưng tàu đã gọi cầu cứu trong bão. Thợ lặn từng thấy xác tàu gần Florida từ lâu. Năm 2020, họ xác định được đó chính là Cotopaxi.") },
+    { icon: "🚢", title: t("The ship that was not magic", "Con tàu chẳng có phép thuật nào"), body: t("Tellers of the tale said the ship Cotopaxi vanished in 1925. But she had radioed for help in a storm. Divers knew her wreck off Florida for years. In 2020 they worked out her name.", "Người ta đồn tàu Cotopaxi biến mất năm 1925. Nhưng tàu đã gọi cầu cứu trong bão. Thợ lặn từng thấy xác tàu gần Florida từ lâu. Năm 2020, họ xác định được đó chính là Cotopaxi.") },
     { icon: "🧠", title: t("Three questions for any mystery", "Ba câu hỏi cho mọi bí ẩn"), body: t("How do we know? Compared with what? Is there a simpler reason? Ask these three and most spooky stories turn into something you can check.", "Sao ta biết điều đó? So với cái gì? Có lý do nào đơn giản hơn không? Hỏi ba câu này, hầu hết chuyện ly kỳ sẽ thành điều ta kiểm tra được.") },
   ],
   prove: [
@@ -47,9 +47,9 @@ export const bermudaTriangleMyths = defineWonder({
     },
     {
       question: t("We don't know why one old ship was lost. What is the best thing to say?", "Ta chưa biết vì sao một con tàu cổ gặp nạn. Nói thế nào là đúng nhất?"),
-      choices: [t("“We don't know yet”", "“Chúng ta chưa biết”"), t("“So it must be magic”", "“Vậy chắc chắn là phép lạ”"), t("“So it never happened”", "“Vậy là chuyện đó không có thật”")],
+      choices: [t("“We don't know yet”", "“Chúng ta chưa biết”"), t("“So it must be magic”", "“Vậy chắc chắn là phép thuật”"), t("“So it never happened”", "“Vậy là chuyện đó không có thật”")],
       correct: 0,
-      why: t("Good detectives can say “not yet”. A gap in what we know does not prove magic.", "Thám tử giỏi dám nói “chưa biết”. Chỗ còn thiếu không chứng minh có phép lạ."),
+      why: t("Good detectives can say “not yet”. A gap in what we know does not prove magic.", "Thám tử giỏi dám nói “chưa biết”. Chỗ còn thiếu không chứng minh có phép thuật."),
     },
   ],
   badge: t("Evidence Detective", "Thám tử bằng chứng"),
@@ -57,6 +57,9 @@ export const bermudaTriangleMyths = defineWonder({
   sources: [
     { title: "NOAA: What is the Bermuda Triangle?", url: "https://oceanservice.noaa.gov/facts/bermudatri.html" },
     { title: "US National Archives: The Official Record and the Loss of Flight 19", url: "https://prologue.blogs.archives.gov/?p=26903" },
+    { title: "EBSCO Research Starters: Bermuda Triangle", url: "https://www.ebsco.com/research-starters/social-sciences-and-humanities/bermuda-triangle" },
+    { title: "University of North Carolina physics: The Bermuda Triangle", url: "https://users.physics.unc.edu/~gcsloan/science/bermuda.html" },
+    { title: "NPR and KPBS: the wreck of the Cotopaxi identified", url: "https://www.kpbs.org/news/2020/02/09/wrecks-identification-95-years-after-ships" },
     { title: "Wikipedia: Bermuda Triangle", url: "https://en.wikipedia.org/wiki/Bermuda_Triangle" },
   ],
 });
