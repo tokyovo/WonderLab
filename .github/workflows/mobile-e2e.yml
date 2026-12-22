@@ -89,6 +89,10 @@ jobs:
           api-level: 34
           arch: x86_64
           target: default
+          # With the default 2 cores and 2 GB the emulator itself dies part way
+          # through flow 02, on every emulator version tried. This size passes.
+          cores: 4
+          ram-size: 4096M
           # Without a profile the runner boots a 320x640 dp screen. pixel_6
           # gives a realistic phone viewport; the flows still scroll to every
           # control so smaller screens keep passing.
