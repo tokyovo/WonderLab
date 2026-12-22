@@ -176,8 +176,9 @@ Why "No" is accurate:
 - The app requests topic text from the WonderLab Worker. Those requests
   carry no user data, only the topic slug, locale and level.
 - Read-aloud uses the on-device Android text-to-speech engine through
-  expo-speech. The app does not record or upload audio. The manifest
-  declares `"permissions": []`.
+  expo-speech. The app does not record or upload audio. `app.json`
+  requests no extra permissions and blocks the overlay and shared-storage
+  permissions that the Expo template adds.
 - The app has no ads, analytics, crash-reporting or attribution SDKs.
 - WonderLab Plus uses Google Play Billing through `expo-iap`. The app
   reads the purchase on the device and sends it nowhere. It does not use
