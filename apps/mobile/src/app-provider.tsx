@@ -3,6 +3,7 @@ import { TOPICS, dayNumber, pickDailyTopic, topicAccess, type Locale, type Topic
 import * as SplashScreen from "expo-splash-screen";
 import {
   createContext,
+  useCallback,
   useContext,
   useEffect,
   useMemo,
@@ -13,13 +14,11 @@ import {
   type ReactNode,
 } from "react";
 import { AppState as NativeAppState } from "react-native";
+import { createFamilyStore } from "./family-store.ts";
 import {
-  FAMILY_KEY,
   activeProfile,
   familyReducer,
   newFamily,
-  parseFamily,
-  serializeFamily,
   type Family,
   type FamilyAction,
   type Profile,
@@ -27,7 +26,7 @@ import {
 import { playStoreClient } from "./plus-store.ts";
 import { createPlusController, type PlusController, type PlusState } from "./plus.ts";
 import { playSound, type SoundName } from "./sound.ts";
-import { STATE_KEY, uiLocale, type AppState } from "./state.ts";
+import { uiLocale, type AppState } from "./state.ts";
 import { removeOldCache, type KeyValueStore } from "./storage.ts";
 import { createTheme, type Theme } from "./theme.ts";
 
@@ -43,7 +42,12 @@ const localDay = () => dayNumber(new Date());
 
 const deviceLocale: Locale = Intl.DateTimeFormat().resolvedOptions().locale.startsWith("vi") ? "vi" : "en";
 
+const familyStore = createFamilyStore(store, deviceLocale);
+
 type AppContextValue = {
+  // Set when the phone would not give back what it saved. The family shown is
+  // then a blank one that is never written, and this asks the phone again.
+  readonly retryLoad: (() => void) | null;
   readonly family: Family;
   // Whoever is playing now. state is this player's.
   readonly profile: Profile;
@@ -64,7 +68,7 @@ void SplashScreen.preventAutoHideAsync();
 
 export function AppProvider({ children }: { children: ReactNode }) {
   const [family, dispatch] = useReducer(familyReducer, deviceLocale, newFamily);
-  const [hydrated, setHydrated] = useState(false);
+  const [saved, setSaved] = useState<"loading" | "ready" | "failed">("loading");
   const [dailySlug, setDailySlug] = useState(todaysSlug);
   const [day, setDay] = useState(localDay);
   const plus = useSyncExternalStore(plusController.subscribe, plusController.getState);
@@ -75,11 +79,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
     let cancelled = false;
     // Only frees space, so a failure can wait for the next start.
     removeOldCache(AsyncStorage).catch(() => undefined);
-    const read = (key: string) => store.getItem(key).catch(() => null);
-    void Promise.all([read(FAMILY_KEY), read(STATE_KEY), plusController.start()]).then(([raw, legacy]) => {
+    void Promise.all([familyStore.load(), plusController.start()]).then(([loaded]) => {
       if (cancelled) return;
-      dispatch({ type: "hydrate", family: parseFamily(raw, legacy, deviceLocale) });
-      setHydrated(true);
+      if (loaded) dispatch({ type: "hydrate", family: loaded });
+      setSaved(loaded ? "ready" : "failed");
       void SplashScreen.hideAsync();
     });
     // A cash payment can clear, or a refund land, while the app is in the background.
@@ -96,16 +99,23 @@ export function AppProvider({ children }: { children: ReactNode }) {
     };
   }, []);
 
-  // Persist only after hydration, so the defaults never overwrite saved state.
   useEffect(() => {
-    if (!hydrated) return;
-    store.setItem(FAMILY_KEY, serializeFamily(family)).catch(() => undefined);
-  }, [hydrated, family]);
+    if (saved === "ready") familyStore.save(family).catch(() => undefined);
+  }, [saved, family]);
+
+  const retryLoad = useCallback(() => {
+    void familyStore.load().then((loaded) => {
+      if (!loaded) return;
+      dispatch({ type: "hydrate", family: loaded });
+      setSaved("ready");
+    });
+  }, []);
 
   const value = useMemo<AppContextValue>(() => {
     const profile = activeProfile(family);
     const { state } = profile;
     return {
+      retryLoad: saved === "failed" ? retryLoad : null,
       family,
       profile,
       state,
@@ -120,9 +130,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
         if (family.sound) playSound(sound);
       },
     };
-  }, [family, plus, dailySlug, day]);
+  }, [saved, retryLoad, family, plus, dailySlug, day]);
 
-  if (!hydrated) return null;
+  if (saved === "loading") return null;
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
 }
 

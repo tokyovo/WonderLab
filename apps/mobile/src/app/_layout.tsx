@@ -3,11 +3,13 @@ import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { AppProvider, useApp } from "../app-provider.tsx";
 import { UI } from "../copy.ts";
+import { BigButton, Emoji, Heading, Screen, Txt } from "../ui.tsx";
 import { Welcome } from "../welcome.tsx";
 
 function RootStack() {
-  const { family, theme, locale } = useApp();
+  const { family, theme, locale, retryLoad } = useApp();
   const { palette } = theme;
+  if (retryLoad) return <CannotRead onRetry={retryLoad} />;
   if (!family.welcomed) return <Welcome />;
   return (
     <Stack
@@ -29,6 +31,21 @@ function RootStack() {
       <Stack.Screen name="settings" options={{ title: UI[locale].settings }} />
       <Stack.Screen name="plus" options={{ title: UI[locale].plus }} />
     </Stack>
+  );
+}
+
+function CannotRead({ onRetry }: { onRetry: () => void }) {
+  const { locale } = useApp();
+  const t = UI[locale];
+  return (
+    <Screen testID="screen-cannot-read" edges={["top", "bottom"]}>
+      <Emoji size={80}>🦉</Emoji>
+      <Heading size={24} center>
+        {t.cannotRead}
+      </Heading>
+      <Txt style={{ textAlign: "center" }}>{t.cannotReadBody}</Txt>
+      <BigButton testID="cannot-read-retry" label={t.retry} onPress={onRetry} />
+    </Screen>
   );
 }
 
