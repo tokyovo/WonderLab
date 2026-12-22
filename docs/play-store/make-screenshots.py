@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Frame raw Android captures as 1080x1920 Google Play phone screenshots.
 
-    python3 docs/play-store/make-screenshots.py [SOURCE_DIR]
+    python3 docs/play-store/make-screenshots.py SOURCE_DIR
 
-SOURCE_DIR defaults to tmp/pr11-e2e/android-e2e-artifacts/screenshots, the Pixel 6 captures (PR #11, 30 topics) that the
-Maestro E2E run uploads (1080x2400). Play rejects phone screenshots longer than
+SOURCE_DIR is the screenshots folder of the artifact that the Maestro E2E run
+uploads (Pixel 6 captures, 1080x2400). Each slide keeps its capture's file
+name, set in apps/mobile/.maestro. Play rejects phone screenshots longer than
 2:1, so each capture is scaled down whole (status bar and nav bar included)
 and placed in a 9:16 slide under a bilingual headline.
 
@@ -22,9 +23,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-ROOT = Path(__file__).resolve().parents[2]
 OUT_DIR = Path(__file__).with_name("screenshots")
-DEFAULT_SOURCE = ROOT / "tmp" / "pr9-e2e" / "screenshots"
 
 WIDTH, HEIGHT = 1080, 1920
 MARGIN = 72
@@ -39,24 +38,23 @@ FRAME = (30, 36, 48)
 
 @dataclass(frozen=True)
 class Slide:
-    output: str
-    source: str
+    name: str
     headline: str
     subline: str
     headline_lang: str  # "en" or "vi": which language leads
 
 
 SLIDES = (
-    Slide("01-discover-en.png", "01-discover-en.png",
-          "One wonder, four depths", "Một điều kỳ diệu, bốn độ sâu", "en"),
-    Slide("02-discover-vi.png", "02-discover-vi.png",
-          "Đọc song ngữ Việt – Anh", "Read in Vietnamese, English, or both", "vi"),
-    Slide("03-reader-listen.png", "03-reader-default.png",
-          "Hear every wonder aloud", "Nghe đọc bằng tiếng Anh và tiếng Việt", "en"),
-    Slide("04-reader-a2-high-contrast.png", "04-reader-a2-high-contrast.png",
+    Slide("02-home-en.png",
+          "A new wonder every day", "Mỗi ngày một điều kỳ diệu mới", "en"),
+    Slide("03-home-vi.png",
+          "Chơi bằng tiếng Việt", "Play in Vietnamese or English", "vi"),
+    Slide("05-lab.png",
+          "Play it, then find out why", "Chơi trước, rồi hiểu vì sao", "en"),
+    Slide("10-article-large-high-contrast.png",
           "Big text, easy on the eyes", "Chữ lớn, tương phản cao dịu mắt", "en"),
-    Slide("05-saved-curiosity-map.png", "05-saved-passport.png",
-          "Map your curiosity", "Hộ chiếu Khám phá và Bản đồ Tò mò", "en"),
+    Slide("11-collection.png",
+          "Collect badges and stars", "Sưu tầm huy hiệu và ngôi sao", "en"),
 )
 
 
@@ -118,9 +116,9 @@ def rounded_mask(size: tuple[int, int], radius: int) -> Image.Image:
 
 
 def render(slide: Slide, source_dir: Path) -> Image.Image:
-    capture = Image.open(source_dir / slide.source).convert("RGB")
+    capture = Image.open(source_dir / slide.name).convert("RGB")
     if capture.size != (1080, 2400):
-        sys.exit(f"{slide.source}: expected 1080x2400, got {capture.size}")
+        sys.exit(f"{slide.name}: expected 1080x2400, got {capture.size}")
 
     canvas = Image.new("RGB", (WIDTH, HEIGHT), CREAM)
     draw = ImageDraw.Draw(canvas)
@@ -151,7 +149,7 @@ def render(slide: Slide, source_dir: Path) -> Image.Image:
     bezel, radius = 14, 54
     top = PHONE_TOP
     if text_bottom > top - 28:
-        sys.exit(f"{slide.output}: headline block runs into the phone ({text_bottom}px)")
+        sys.exit(f"{slide.name}: headline block runs into the phone ({text_bottom}px)")
     bottom_gap = 64
     screen_h = HEIGHT - top - bottom_gap - 2 * bezel
     screen_w = round(screen_h * capture.width / capture.height)
@@ -170,20 +168,22 @@ def render(slide: Slide, source_dir: Path) -> Image.Image:
     canvas.paste(screen, (left + bezel, top + bezel), rounded_mask(screen.size, radius - bezel))
 
     if top + phone_h > HEIGHT - 24 or left < MARGIN // 2:
-        sys.exit(f"{slide.output}: phone does not fit ({left}, {top}, {phone_w}x{phone_h})")
-    print(f"{slide.output}: headline {len(head_lines)} line(s) @ {head_font.size}px, text ends {text_bottom}px, "
+        sys.exit(f"{slide.name}: phone does not fit ({left}, {top}, {phone_w}x{phone_h})")
+    print(f"{slide.name}: headline {len(head_lines)} line(s) @ {head_font.size}px, text ends {text_bottom}px, "
           f"screen {screen_w}x{screen_h} at ({left + bezel}, {top + bezel})")
     return canvas
 
 
 def main() -> None:
-    source_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_SOURCE
+    if len(sys.argv) != 2:
+        sys.exit("Usage: make-screenshots.py SOURCE_DIR")
+    source_dir = Path(sys.argv[1])
     if not source_dir.is_dir():
         sys.exit(f"Source captures not found: {source_dir}")
     OUT_DIR.mkdir(exist_ok=True)
     for slide in SLIDES:
         image = render(slide, source_dir)
-        image.save(OUT_DIR / slide.output, "PNG", optimize=True)
+        image.save(OUT_DIR / slide.name, "PNG", optimize=True)
     print(f"Wrote {len(SLIDES)} screenshots to {OUT_DIR}")
 
 

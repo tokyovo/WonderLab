@@ -110,18 +110,19 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
       feature graphic `docs/play-store/feature-graphic-1024x500.png`.
 - [ ] Upload the five phone screenshots from `docs/play-store/screenshots/`,
       in this order:
-      1. `01-discover-en.png`: Discover, English
-      2. `02-discover-vi.png`: Discover, Vietnamese
-      3. `03-reader-listen.png`: Reader with the Listen bar
-      4. `04-reader-a2-high-contrast.png`: Reader at A++ with calm high contrast
-      5. `05-saved-curiosity-map.png`: Saved, Curiosity Passport and Map
+      1. `02-home-en.png`: Home, English
+      2. `03-home-vi.png`: Home, Vietnamese
+      3. `05-lab.png`: Rocket lab with its missions won
+      4. `10-article-large-high-contrast.png`: Article at A++ with high contrast
+      5. `11-collection.png`: Collection with a badge and stars
 
       Each file is 1080×1920 (9:16, ratio 1.78), inside Play's limits for
       phone screenshots: each side 320–3840 px and the long side at most 2×
       the short side. The raw 1080×2400 emulator captures (2.22:1) would be
-      rejected. `python3 docs/play-store/make-screenshots.py` rebuilds them
-      from the E2E captures. `python3 docs/play-store/check-listing.py`
-      checks their sizes along with the listing text.
+      rejected. `python3 docs/play-store/make-screenshots.py SOURCE_DIR`
+      rebuilds them from the `screenshots` folder of an E2E artifact.
+      `python3 docs/play-store/check-listing.py` checks their sizes along
+      with the listing text.
 - [ ] **Store settings**: category **Education**, contact email
       `mr.nhatvo@gmail.com`, website optional.
 
