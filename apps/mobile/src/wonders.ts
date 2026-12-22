@@ -13,3 +13,15 @@ export const READY_PATHS = readyPaths(WONDERS);
 export const ORDERED_WONDERS: readonly Wonder[] = [
   ...new Set([...READY_PATHS.flatMap((path) => path.wonders), ...WONDERS]),
 ];
+
+// What the Plus page shows: six Plus wonders that look and play differently.
+// Their labs have no words above the scene, which would hide it at this size.
+const PLUS_LAB_SLUGS = [
+  "how-floating-markets-work",
+  "dong-son-bronze-drums",
+  "how-big-is-space",
+  "how-evolution-works",
+  "tardigrades-in-space",
+  "how-chameleons-change-color",
+] as const;
+export const PLUS_LABS: readonly Wonder[] = PLUS_LAB_SLUGS.flatMap((slug) => getWonder(slug) ?? []);

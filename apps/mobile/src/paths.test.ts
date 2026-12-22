@@ -1,7 +1,7 @@
 import { FREE_TOPIC_SLUGS, WONDERS, getTopicBySlug } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
 import { PATHS, readyPaths } from "./paths.ts";
-import { ORDERED_WONDERS } from "./wonders.ts";
+import { ORDERED_WONDERS, PLUS_LABS } from "./wonders.ts";
 
 const listed = PATHS.flatMap((path) => path.slugs);
 
@@ -26,4 +26,10 @@ describe("learning paths", () => {
     expect(ready.map((path) => [path.id, path.wonders.map((wonder) => wonder.slug)])).toEqual([["water", ["why-ice-floats"]]]);
     expect(readyPaths([])).toEqual([]);
   });
+});
+
+it("shows only Plus wonders on the Plus page, each a different kind of lab", () => {
+  expect(PLUS_LABS).toHaveLength(6);
+  expect(PLUS_LABS.filter((wonder) => FREE_TOPIC_SLUGS.includes(wonder.slug))).toEqual([]);
+  expect(new Set(PLUS_LABS.map((wonder) => wonder.lab.engine)).size).toBe(6);
 });

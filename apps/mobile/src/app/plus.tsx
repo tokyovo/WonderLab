@@ -3,11 +3,13 @@ import { useState } from "react";
 import { Linking, View } from "react-native";
 import { useApp } from "../app-provider.tsx";
 import { PRIVACY_POLICY_URL } from "../config.ts";
-import { UI } from "../copy.ts";
+import { UI, fill } from "../copy.ts";
 import { GrownUpScreen } from "../grown-up-gate.tsx";
+import { LabPicture } from "../lab-picture.tsx";
 import type { RestoreResult } from "../plus.ts";
 import { SPACE } from "../theme.ts";
-import { Button, Card, Heading, Screen, Txt } from "../ui.tsx";
+import { Button, Card, Emoji, Heading, Screen, Txt } from "../ui.tsx";
+import { PLUS_LABS } from "../wonders.ts";
 
 const TOTAL = TOPICS.length;
 const FREE = FREE_TOPIC_SLUGS.length;
@@ -45,21 +47,34 @@ function Plus() {
 function Benefits() {
   const { locale } = useApp();
   const t = UI[locale];
-  const benefits = [
-    t.plusMore.replace("{more}", String(TOTAL - FREE)).replace("{total}", String(TOTAL)),
-    t.plusPlay,
-    t.plusDepths,
-    t.plusFree.replace("{free}", String(FREE)),
-  ];
+  const facts = [
+    ["1️⃣", t.plusOnce],
+    ["👨‍👩‍👧‍👦", t.plusFamily],
+    ["✈️", t.plusOffline],
+    ["🚫", t.plusNoAds],
+  ] as const;
   return (
-    <View testID="plus-benefits" style={{ gap: SPACE.sm }}>
-      <Heading size={26}>{t.plusTitle}</Heading>
-      <Heading size={18}>{t.plusWhat}</Heading>
-      {benefits.map((benefit) => (
-        <Txt key={benefit}>• {benefit}</Txt>
-      ))}
-      <Txt bold>{t.plusTerms}</Txt>
-      <Txt>{t.plusGrownUp}</Txt>
+    <View testID="plus-benefits" style={{ gap: SPACE.lg }}>
+      <View style={{ gap: SPACE.sm }}>
+        <Heading size={26}>{t.plusTitle}</Heading>
+        <Txt>{fill(t.plusMore, { more: TOTAL - FREE, total: TOTAL })}</Txt>
+      </View>
+      <View testID="plus-labs" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", rowGap: SPACE.md }}>
+        {PLUS_LABS.map((wonder) => (
+          <LabPicture key={wonder.slug} wonder={wonder} />
+        ))}
+      </View>
+      <View testID="plus-facts" style={{ gap: SPACE.sm }}>
+        {facts.map(([icon, text]) => (
+          <View key={text} style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
+            <Emoji size={26}>{icon}</Emoji>
+            <Txt size={17} bold style={{ flex: 1 }}>
+              {text}
+            </Txt>
+          </View>
+        ))}
+      </View>
+      <Txt tone="muted">{fill(t.plusFree, { free: FREE })}</Txt>
     </View>
   );
 }
