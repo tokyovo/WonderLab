@@ -185,7 +185,7 @@ export const howPlantsEatSunlight = defineTopic({
       kids: {
         title: "Cây ăn ánh nắng như thế nào?",
         dek: "Mỗi chiếc lá là một căn bếp tí hon. Lá làm ra đường từ nước và không khí, còn ánh nắng là bếp lửa.",
-        body: "Cây không có miệng, cũng chẳng có hộp cơm trưa. Vậy mà cây tự làm được thức ăn đấy!\n\nMỗi chiếc lá xanh giống như một căn bếp. Nước đi từ rễ lên. Một chất khí tên là carbon dioxide chui vào qua những lỗ bé xíu trên lá. Rồi ánh nắng cho năng lượng để biến chúng thành đường.\n\nCây dùng đường để mọc thêm lá, thân và quả. Nấu xong, lá còn dư khí oxygen nên thả ra ngoài, và con hít vào để thở. Cảm ơn lá nhé!",
+        body: "Cây không có miệng, cũng chẳng có hộp cơm trưa. Vậy mà cây tự làm được thức ăn đấy!\n\nMỗi chiếc lá xanh giống như một căn bếp. Nước đi từ rễ lên. Một chất khí tên là carbon dioxide (khí cacbonic) chui vào qua những lỗ bé xíu trên lá. Rồi ánh nắng cho năng lượng để biến chúng thành đường.\n\nCây dùng đường để mọc thêm lá, thân và quả. Nấu xong, lá còn dư khí oxygen (khí oxy) nên thả ra ngoài, và bạn hít vào để thở. Cảm ơn lá nhé!",
         keyTakeaways: ["Lá xanh làm ra đường để nuôi cây.", "Lá cần ánh nắng, nước và khí carbon dioxide.", "Lá thả ra khí oxygen cho chúng mình thở."],
         didYouKnow: "Vị ngọt của quả chuối bắt đầu từ nắng, nước và không khí.",
         quiz: {

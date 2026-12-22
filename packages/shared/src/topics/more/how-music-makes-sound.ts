@@ -190,12 +190,12 @@ export const howMusicMakesSound = defineTopic({
     vi: {
       kids: {
         title: "Tiếng nhạc từ đâu ra?",
-        dek: "Có thứ gì đó rung lên, không khí rung theo, và tai con bắt được.",
-        body: "Tưng! Con gảy sợi dây chun rồi nhìn thật kỹ. Sợi dây nhòe đi vì nó đang rung rất nhanh.\n\nSợi dây rung đẩy không khí ở cạnh nó. Chỗ không khí ấy lại đẩy chỗ không khí bên cạnh, cứ thế truyền mãi đến tai con. Thế là con nghe thấy tiếng!\n\nTrống thì rung mặt da. Sáo thì rung không khí ở trong ống. Giọng nói của con phát ra từ hai nếp nhỏ rung lên trong cổ họng.\n\nRung nhanh thì nốt cao, trong trẻo. Rung chậm thì nốt trầm, ồm ồm.",
+        dek: "Có thứ gì đó rung lên, không khí rung theo, và tai bạn bắt được.",
+        body: "Tưng! Bạn gảy sợi dây chun rồi nhìn thật kỹ. Sợi dây nhòe đi vì nó đang rung rất nhanh.\n\nSợi dây rung đẩy không khí ở cạnh nó. Chỗ không khí ấy lại đẩy chỗ không khí bên cạnh, cứ thế truyền mãi đến tai bạn. Thế là bạn nghe thấy tiếng!\n\nTrống thì rung mặt da. Sáo thì rung không khí ở trong ống. Giọng nói của bạn phát ra từ hai nếp nhỏ rung lên trong cổ họng.\n\nRung nhanh thì nốt cao, trong trẻo. Rung chậm thì nốt trầm, ồm ồm.",
         keyTakeaways: [
           "Âm thanh nào cũng bắt đầu từ một vật đang rung.",
           "Rung nhanh cho nốt cao, rung chậm cho nốt trầm.",
-          "Không khí mang sự rung đến tai con.",
+          "Không khí mang rung động đến tai bạn.",
         ],
         didYouKnow: "Đàn bầu của Việt Nam chỉ có một sợi dây mà chơi được mọi nốt nhạc của bài hát.",
         quiz: {
@@ -204,10 +204,10 @@ export const howMusicMakesSound = defineTopic({
           correctIndex: 1,
           explanation: "Mỗi giây rung càng nhiều lần thì nốt càng cao.",
         },
-        previewQuestion: "Cái trống, cây sáo và giọng nói của con có gì giống nhau?",
+        previewQuestion: "Cái trống, cây sáo và giọng nói của bạn có gì giống nhau?",
         tryAtHome: {
           title: "Hạt gạo nhảy múa",
-          materials: ["Một cái bát", "Màng bọc thực phẩm", "Một nhúm gạo khô", "Giọng của con"],
+          materials: ["Một cái bát", "Màng bọc thực phẩm", "Một nhúm gạo khô", "Giọng của bạn"],
           steps: [
             "Nhờ người lớn căng thật phẳng màng bọc trên miệng bát.",
             "Rắc vài hạt gạo lên trên.",
@@ -218,7 +218,7 @@ export const howMusicMakesSound = defineTopic({
       explorer: {
         title: "Cao, thấp, to, nhỏ và một điều nữa",
         dek: "Ba đặc điểm làm nên một nốt nhạc: độ cao, độ to và âm sắc.",
-        body: "Nhạc cụ nào cũng cần một thứ rung đều đặn: dây đàn, mặt trống hay cột không khí trong ống sáo. Số lần rung trong một giây gọi là tần số, đo bằng héc. Tần số quyết định độ cao của âm. Nhiều dàn nhạc lên dây theo nốt La có tần số 440 héc.\n\nCó ba cách làm dây đàn phát ra nốt cao hơn: làm dây ngắn lại, căng dây hơn, hoặc thay bằng dây nhẹ hơn. Chiều dài giảm một nửa thì tần số tăng gấp đôi. Nhạc sĩ gọi bước nhảy ấy là một quãng tám, và hai nốt nghe giống nhau đến mức mang cùng một tên.\n\nĐộ to lại là chuyện khác. Nó phụ thuộc vào dây rung rộng hay hẹp.\n\nThế vì sao tiếng sáo không giống tiếng vĩ cầm? Sợi dây rung cả sợi, đồng thời rung theo từng nửa, từng phần ba, từng phần tư. Mỗi kiểu rung góp thêm một âm cao hơn, gọi là họa âm. Mỗi nhạc cụ pha trộn họa âm theo cách riêng, và não em nghe ra sự pha trộn ấy, gọi là âm sắc.",
+        body: "Nhạc cụ nào cũng cần một thứ rung đều đặn: dây đàn, mặt trống hay cột không khí trong ống sáo. Số lần rung trong một giây gọi là tần số, đo bằng héc. Tần số quyết định độ cao của âm. Nhiều dàn nhạc lên dây theo nốt La có tần số 440 héc.\n\nCó ba cách làm dây đàn phát ra nốt cao hơn: làm dây ngắn lại, căng dây hơn, hoặc thay bằng dây nhẹ hơn. Chiều dài giảm một nửa thì tần số tăng gấp đôi. Nhạc sĩ gọi bước nhảy ấy là một quãng tám, và hai nốt nghe giống nhau đến mức mang cùng một tên.\n\nĐộ to lại là chuyện khác. Nó phụ thuộc vào dây rung rộng hay hẹp.\n\nThế vì sao tiếng sáo không giống tiếng vĩ cầm? Sợi dây rung cả sợi, đồng thời rung theo từng nửa, từng phần ba, từng phần tư. Mỗi kiểu rung góp thêm một âm cao hơn, gọi là họa âm. Mỗi nhạc cụ pha trộn họa âm theo cách riêng, và não bạn nghe ra sự pha trộn ấy, gọi là âm sắc.",
         keyTakeaways: [
           "Tần số quyết định độ cao, độ rộng của dao động quyết định độ to.",
           "Dây ngắn còn một nửa thì tần số gấp đôi, cao hơn một quãng tám.",
@@ -231,7 +231,7 @@ export const howMusicMakesSound = defineTopic({
           correctIndex: 2,
           explanation: "Tần số chính giống nhau, nhưng lượng âm cao đi kèm khác nhau. Đó là âm sắc.",
         },
-        previewQuestion: "Nhắm mắt lại, làm sao em phân biệt được tiếng sáo với tiếng vĩ cầm?",
+        previewQuestion: "Nhắm mắt lại, làm sao bạn phân biệt được tiếng sáo với tiếng vĩ cầm?",
         tryAtHome: {
           title: "Dàn nhạc cốc nước",
           materials: ["Bốn chiếc cốc thủy tinh giống nhau", "Nước", "Một cây bút chì", "Một người lớn"],
@@ -239,7 +239,7 @@ export const howMusicMakesSound = defineTopic({
             "Để một cốc không. Đổ nước vào các cốc còn lại: một phần tư, một nửa và ba phần tư cốc.",
             "Dùng bút chì gõ nhẹ gần miệng từng cốc.",
             "Xếp các cốc từ trầm đến cao. Cốc nhiều nước rung chậm hơn nên tiếng gõ trầm hơn.",
-            "Thêm hoặc bớt chút nước để chỉnh nốt. Em chơi được một giai điệu không?",
+            "Thêm hoặc bớt chút nước để chỉnh nốt. Bạn chơi được một giai điệu không?",
           ],
         },
       },
