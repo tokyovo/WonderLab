@@ -321,14 +321,14 @@ export const whyMarsIsRed = defineTopic({
         tryAtHome: {
           title: "Sắt có cần nước mới gỉ không?",
           materials: [
-            "Hai miếng len thép nhỏ loại thường (không phải inox, không có xà phòng)",
+            "Hai miếng bùi nhùi thép nhỏ loại thường (không phải inox, không có xà phòng)",
             "Hai cốc nhựa trong",
             "Vài thìa nước muối",
             "Găng tay cao su",
             "Một người lớn giúp đỡ",
           ],
           steps: [
-            "Cùng người lớn đeo găng tay, rồi đặt mỗi miếng len thép vào một cốc.",
+            "Cùng người lớn đeo găng tay, rồi đặt mỗi miếng bùi nhùi thép vào một cốc.",
             "Để một miếng khô. Rưới vài thìa nước muối lên miếng còn lại.",
             "Mỗi ngày xem hai cốc một lần, trong ba ngày. Miếng nào ngả màu nâu cam trước?",
             "Nước làm sắt gỉ nhanh hơn rất nhiều. Một số nhà khoa học cho rằng bụi sao Hỏa đã gỉ khi nơi đó còn nước lỏng, nhưng ý tưởng này vẫn đang được kiểm chứng. Nhớ rửa tay sau khi làm xong.",
