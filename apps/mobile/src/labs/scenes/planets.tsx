@@ -256,7 +256,7 @@ export function Volcano(props: SceneProps) {
         {thick > 0.3 ? <Path d="M128 268 q12 -8 24 0 t24 0 t24 0 t24 0 M146 280 q10 -6 20 0 t20 0 t20 0" stroke="#6E0F1C" strokeWidth={lerp(1, 5, thick)} strokeLinecap="round" fill="none" opacity={0.7} /> : null}
       </Piece>
       <Stream loop={rise} count={12} show={Math.max(1, gas * 12)} clump={3} spread={[10, 38]} w={18} h={18} from={(i) => [140 + ((i * 37) % 80), 262]} to={(i) => [178 + (i % 2) * 4, mood === "high" ? 226 : 134]}>{(i) => <Circle r={3.5 + (i % 3) * 1.6} fill="#FFF3D0" fillOpacity={0.65} stroke="#fff" strokeWidth={1.5} />}</Stream>
-      <Piece x={130} y={216} w={100} h={68}><Face x={180} y={248} s={25} look={feel(mood, "happy", "calm", "shock")} ink="#24130F" /></Piece>
+      {mood === "high" ? null : <Piece x={130} y={216} w={100} h={68}><Face x={180} y={248} s={25} look={mood === "good" ? "calm" : "happy"} ink="#24130F" /></Piece>}
       {mood === "high" && !still ? <Splash x={180} y={116} colors={["#FFB52E", "#E4572E", "#5D5468"]} reach={170} size={14} /> : null}
       <Glow id="volcano-glow" x={180} y={118} r={60} color="#FF9F45" opacity={mood === "good" ? 0.45 : 0.75} scale={pulse(loop, 0.08, 0, 2)} />
     </>

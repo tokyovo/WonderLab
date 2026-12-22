@@ -130,7 +130,7 @@ export function River(props: SceneProps) {
         <Rect x={186} y={146} width={86} height={46} fill="#F2D6A2" /><Path d="M186 158 h86 M186 170 h86" stroke="#D3AE72" strokeWidth={2} />
         <Rect x={216} y={158} width={24} height={34} fill="#6B4226" /><Rect x={193} y={158} width={16} height={14} fill="#FFD166" /><Rect x={248} y={158} width={16} height={14} fill="#FFD166" />
         <Path d="M172 148 Q200 112 229 106 Q258 112 288 148 Z" fill="#C98E3B" /><Path d="M184 144 l10 -14 M204 144 l8 -26 M229 144 v-34 M254 144 l-8 -26 M274 144 l-10 -14" stroke="#9C6B2B" strokeWidth={2} />
-        {mood === "high" ? <Cat x={229} y={110} s={0.75} look="shock" /> : <Cat x={260} y={192} s={0.62} look={feel(mood, "sleepy", "happy", "shock")} />}
+        {mood === "high" ? <Cat x={229} y={110} s={0.75} look="worried" /> : <Cat x={260} y={192} s={0.62} look={feel(mood, "sleepy", "happy", "shock")} />}
       </Piece>
       <Waves y={230} loop={loop} fill={mood === "low" ? "#C49A5F" : "#B07E48"} crest="#F0D3A0" dy={water} opacity={0.9} />
       {mood === "good" ? [70, 150, 316].map((x, i) => (
@@ -139,8 +139,7 @@ export function River(props: SceneProps) {
       {mood === "low" ? <Piece x={110} y={250} w={66} h={44}><Ellipse cx={142} cy={284} rx={30} ry={7} fill="#7FB7C9" /><Fish x={140} y={274} s={0.42} fill="#FF8A3D" look="worried" /></Piece> : null}
       {mood === "high" ? (
         <Piece x={20} y={174} w={330} h={50} dx={sway(loop, 16)} dy={sway(loop, 5, 0.3, 2)}>
-          <Path d="M50 196 q18 22 40 0 Z" fill="#D9603B" /><Path d="M46 196 h48" stroke="#8E2A1C" strokeWidth={4} strokeLinecap="round" />
-          <Path d="M122 206 l22 -14 l8 12 l-22 12 Z" fill="#8A5A3C" /><Circle cx={308} cy={198} r={12} fill="#E94F37" /><Path d="M297 194 q11 6 22 0" stroke="#fff" strokeWidth={4} fill="none" />
+          <Path d="M122 206 l22 -14 l8 12 l-22 12 Z" fill="#8A5A3C" /><Path d="M44 204 L92 198 M66 201 l10 -10 M80 199 l12 6" stroke="#6B4226" strokeWidth={6} strokeLinecap="round" fill="none" />
         </Piece>
       ) : null}
       {mood === "high" && !still ? <Splash x={230} y={200} colors={["#E8C48D", "#B07E48", "#fff"]} reach={90} /> : null}

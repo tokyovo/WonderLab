@@ -80,7 +80,6 @@ export function Typhoon(props: SceneProps) {
   const place = useSpring(lerp(112, 0, sea), still, { friction: 9 });
   const size = useSpring({ good: 0.62, low: 0.86, high: 1.12 }[mood], still, { tension: 26, friction: 6 });
   const bend = useSpring(lerp(2, 30, level), still);
-  const top = useSpring(shear * 54, still);
   const gloom = useGlide(level, still);
   const cloud = blend("#FFFFFF", "#B9C3DA", level);
   const typhoon = mood === "high";
@@ -92,20 +91,21 @@ export function Typhoon(props: SceneProps) {
       <Layer x={0} y={214} w={W} h={3} style={{ backgroundColor: "#fff", opacity: 0.6 }} /><Waves y={236} loop={loop} fill={blend("#1A5FA0", "#12A596", warm)} crest="#D9F1FA" phase={0.4} opacity={0.75} />
       {/* Warm, damp air rises from the sea and feeds the storm. */}
       <Stream loop={steam} count={9} show={lerp(1, 9, warm)} clump={3} spread={[84, 26]} w={24} h={44} drift={6} from={(i) => [104 + i * 36, 256]} to={(i) => [106 + i * 32, 166]} opacity={0.9}>{() => <Path d="M0 19 Q-9 9 0 0 T0 -16 M-6 -9 L0 -18 L7 -10" stroke="#FFE3B8" strokeWidth={4} fill="none" strokeLinecap="round" strokeLinejoin="round" />}</Stream>
-      <Piece x={232} y={176} w={128} h={124}><Path d="M362 206 Q304 202 280 226 Q256 250 238 302 H362 Z" fill="#7FBE6C" stroke="#E8D3A0" strokeWidth={6} /><House x={326} y={258} s={1.15} /><CatHead x={320} y={248} s={0.24} look={typhoon ? "shock" : "calm"} /></Piece>
+      <Piece x={232} y={176} w={128} h={124}><Path d="M362 206 Q304 202 280 226 Q256 250 238 302 H362 Z" fill="#7FBE6C" stroke="#E8D3A0" strokeWidth={6} /><House x={326} y={258} s={1.15} /><CatHead x={320} y={248} s={0.24} look={typhoon ? "worried" : "calm"} /></Piece>
       <Piece x={236} y={176} w={96} h={110} pivot={[280, 272]} rotate={bend}><Path d="M280 272 Q276 240 282 212" stroke="#8A5A3C" strokeWidth={7} fill="none" strokeLinecap="round" /><Path d="M282 212 q-26 -14 -36 8 q18 -8 36 -8 q-12 -26 6 -28 q-4 14 -6 28 q18 -22 34 -6 q-18 0 -34 6 q22 0 24 18 q-14 -12 -24 -18 Z" fill="#2F8A55" /></Piece>
       <Layer x={0} y={0} w={W} h={SCENE_H} dx={place}>
         <Stream loop={rain} count={15} show={lerp(5, 15, level)} clump={5} spread={[104, 30]} w={8} h={18} from={(i) => [126 + (i % 2) * 14, 160]} to={(i) => [112 + (i % 2) * 14, 244]}>{() => <Path d="M1 -7 L-2 6" stroke="#E3F4FF" strokeWidth={3} strokeLinecap="round" />}</Stream>
         <Layer x={0} y={0} w={W} h={SCENE_H} scale={size} style={{ transformOrigin: "36% 45%" }}>
           {/* Three decks of cloud. High winds push the upper ones off the lower. */}
           {[0, 1, 2].map((deck) => <Deck key={deck} y={162 - deck * 27} r={78 + deck * 22} shift={deck * shear * 27} spin={spin} still={still} fill={blend(cloud, "#7382A8", (2 - deck) * 0.24)} eye={typhoon && deck === 2} whole={mood !== "good"} />)}
-          <Layer x={0} y={0} w={W} h={SCENE_H} dx={top}><Piece x={78} y={82} w={104} h={90}><Face x={130} y={typhoon ? 137 : 116} s={typhoon ? 19 : 22} look={feel(mood, "calm", "sleepy", "happy")} /></Piece></Layer>
         </Layer>
       </Layer>
       <Piece x={6} y={184} w={34} h={112}>
         <Rect x={14} y={190} width={18} height={82} rx={9} fill="#fff" stroke="#33415E" strokeWidth={3} /><Circle cx={23} cy={276} r={14} fill="#E5383B" stroke="#33415E" strokeWidth={3} />
         <Path d={`M23 274 V${lerp(262, 200, warm)}`} stroke="#E5383B" strokeWidth={8} strokeLinecap="round" />
       </Piece>
+      {/* On the near side the wind blows left to right: anticlockwise, seen from above. */}
+      {typhoon ? <Stream loop={rain} count={6} clump={3} spread={[90, 46]} w={64} h={10} from={(i) => [-90, 196 + i * 40]} to={(i) => [450, 206 + i * 40]} opacity={0.75}>{() => <Path d="M-28 -2 L26 3" stroke="#fff" strokeWidth={3} strokeLinecap="round" />}</Stream> : null}
       <Stream loop={jet} count={2} show={lerp(1, 2, shear)} w={lerp(44, 92, shear)} h={16} from={(i) => [-60, 44 + (i % 3) * 14]} to={(i) => [430, 44 + (i % 3) * 14]}>{() => <Path d={`M${-lerp(16, 40, shear)} 0 H${lerp(14, 38, shear)} m-8 -5 l8 5 l-8 5`} stroke="#fff" strokeWidth={4} fill="none" strokeLinecap="round" strokeLinejoin="round" />}</Stream>
     </>
   );
