@@ -64,6 +64,7 @@ for flow in "${FLOW_ORDER[@]}"; do
   # takeScreenshot writes relative to the working directory, so run from the
   # screenshot folder. --test-output-dir keeps Maestro's own debug output.
   # Every flow runs even if an earlier one failed, so one report shows them all.
+  # Without a device there is nothing left to learn, so stop at once.
   (
     cd "$OUT_DIR/screenshots"
     maestro test "$FLOWS/$flow.yaml" \
@@ -75,8 +76,12 @@ for flow in "${FLOW_ORDER[@]}"; do
     status=1
   }
   echo "::endgroup::"
+  if [ "$(adb get-state 2>/dev/null)" != "device" ]; then
+    echo "The emulator is gone after flow $flow; skipping the other flows" >&2
+    status=1
+    break
+  fi
 done
-settle_app
 
 # One JUnit file for the artifact: every flow's <testsuite> under one root.
 python3 - "$OUT_DIR/junit" "$OUT_DIR/maestro-report.xml" <<'PY'
@@ -96,7 +101,8 @@ find "$OUT_DIR/maestro" -name '[01][0-9]-*.png' -exec cp -n {} "$OUT_DIR/screens
 if [ "$status" -ne 0 ]; then
   echo "Maestro failed; capturing logcat" >&2
 fi
-adb logcat -d > "$OUT_DIR/logcat.txt" || true
+# adb waits forever for a device that is gone.
+timeout 60 adb logcat -d > "$OUT_DIR/logcat.txt" || true
 
 ls -la "$OUT_DIR/screenshots"
 if [ "$status" -eq 0 ]; then
