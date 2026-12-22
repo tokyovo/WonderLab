@@ -16,10 +16,10 @@ export const FREE_TOPIC_SLUGS: readonly string[] = [
   "why-we-get-deja-vu",
   "why-we-get-goosebumps",
   "vietnamese-water-puppetry",
-  "what-is-gravity",
+  "why-ice-floats",
   "how-volcanoes-erupt",
   "why-bees-dance",
-  "how-your-heart-works",
+  "why-dinosaurs-disappeared",
   "how-fish-sauce-is-made",
 ];
 
