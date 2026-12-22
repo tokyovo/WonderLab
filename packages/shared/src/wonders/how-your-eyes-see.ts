@@ -62,6 +62,6 @@ export const howYourEyesSee = defineWonder({
     { title: "National Eye Institute (NIH): How the Eyes Work", url: "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work" },
     { title: "OpenStax College Physics: Physics of the Eye", url: "https://openstax.org/books/college-physics-2e/pages/26-1-physics-of-the-eye" },
     { title: "OpenStax Anatomy and Physiology: Sensory Perception", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception" },
-    { title: "Wikipedia: Pupil", url: "https://en.wikipedia.org/wiki/Pupil" },
+    { title: "American Academy of Ophthalmology: Why are my pupils so naturally large?", url: "https://www.aao.org/eye-health/ask-ophthalmologist-q/why-are-my-pupils-large" },
   ],
 });

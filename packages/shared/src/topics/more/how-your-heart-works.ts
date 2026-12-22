@@ -26,7 +26,7 @@ export const howYourHeartWorks = defineTopic({
      <path d="M135 120 L143 142 M186 142 L189 120" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
      <circle cx="126" cy="80" r="4" fill="#FFD166"/>
      <path d="M126 80 L146 100 L161 122 L164 160 M161 122 L176 158" fill="none" stroke="#FFD166" stroke-width="1.8" stroke-dasharray="3 3"/>
-     <path d="M0 188 L56 188 L64 180 L72 188 L84 188 L92 164 L101 198 L108 188 L212 188 L220 180 L228 188 L240 188 L248 164 L257 198 L264 188 L320 188" fill="none" stroke="#B3243A" stroke-width="3" stroke-linejoin="round"/>`,
+     <path d="M0 188 L56 188 L64 180 L72 188 L84 188 L92 164 L101 198 L108 188 L124 188 Q134 172 144 188 L212 188 L220 180 L228 188 L240 188 L248 164 L257 198 L264 188 L280 188 Q290 172 300 188 L320 188" fill="none" stroke="#B3243A" stroke-width="3" stroke-linejoin="round"/>`,
     "#FFF4EE",
   ),
   relatedSlugs: ["how-muscles-get-strong", "how-cuts-heal", "how-your-stomach-digests"],
@@ -116,7 +116,7 @@ export const howYourHeartWorks = defineTopic({
         tryAtHome: {
           title: "Build a one-way valve",
           materials: ["A plastic bottle", "A piece of thin plastic bag", "Tape", "A bowl of water"],
-          steps: ["Ask a grown-up to make a coin-sized hole in the bottle cap.", "Tape one edge of a small plastic flap over the hole, on the outside of the cap.", "Fill the bottle with water, screw on the cap and hold it upside down over the bowl. Squeeze: the flap opens and water shoots out.", "Let go. The flap closes against the hole, much like a heart valve stopping blood from flowing back."],
+          steps: ["Ask a grown-up to make a pea-sized hole in the bottle cap.", "Tape one edge of a small plastic flap over the hole, on the outside of the cap.", "Fill the bottle with water, screw on the cap and hold it upside down over the bowl. Squeeze: the flap opens and water shoots out.", "Let go. The flap closes against the hole, much like a heart valve stopping blood from flowing back."],
         },
       },
       adult: {
@@ -185,7 +185,7 @@ export const howYourHeartWorks = defineTopic({
         tryAtHome: {
           title: "Làm một chiếc van một chiều",
           materials: ["Một chai nhựa", "Một mẩu túi ni lông mỏng", "Băng dính", "Một bát nước"],
-          steps: ["Nhờ người lớn khoét một lỗ cỡ đồng xu trên nắp chai.", "Cắt một miếng ni lông nhỏ che kín lỗ, dán một cạnh của nó vào mặt ngoài nắp chai.", "Đổ đầy nước, vặn nắp rồi dốc ngược chai trên bát. Bóp chai: miếng ni lông mở ra và nước phun xuống.", "Thả tay ra. Miếng ni lông áp vào lỗ, gần giống van tim chặn không cho máu chảy ngược."],
+          steps: ["Nhờ người lớn khoét một lỗ cỡ hạt đậu trên nắp chai.", "Cắt một miếng ni lông nhỏ che kín lỗ, dán một cạnh của nó vào mặt ngoài nắp chai.", "Đổ đầy nước, vặn nắp rồi dốc ngược chai trên bát. Bóp chai: miếng ni lông mở ra và nước phun xuống.", "Thả tay ra. Miếng ni lông áp vào lỗ, gần giống van tim chặn không cho máu chảy ngược."],
         },
       },
       adult: {

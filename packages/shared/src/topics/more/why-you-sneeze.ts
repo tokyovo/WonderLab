@@ -110,7 +110,7 @@ export const whyYouSneeze = defineTopic({
         tryAtHome: {
           title: "Big drops, small drops",
           materials: ["A clean spray bottle with water", "A sheet of dark paper", "A place that can get wet"],
-          steps: ["Lay the paper on the floor. Stand back and spray once, straight ahead, above it.", "Look at the paper. Where did the big drops land?", "Spray again and watch the mist in the light from a window. How long does it float?", "Never spray at faces. What does this tell you about where the drops of a sneeze go?"],
+          steps: ["Lay the paper on the floor. Stand back and spray once, straight ahead, above it.", "Look at the paper. Where did the big drops land?", "Spray again and watch the mist in the light from a window. How long does it float?", "Never spray at faces, and wipe the floor dry so nobody slips. What does this tell you about where the drops of a sneeze go?"],
         },
       },
       adult: {
@@ -179,7 +179,7 @@ export const whyYouSneeze = defineTopic({
         tryAtHome: {
           title: "Giọt to, giọt nhỏ",
           materials: ["Một bình xịt sạch chứa nước", "Một tờ giấy sẫm màu", "Một chỗ có thể để ướt"],
-          steps: ["Trải tờ giấy lên sàn. Đứng lùi lại và xịt một cái thẳng về phía trước, bên trên tờ giấy.", "Nhìn tờ giấy. Những giọt to rơi ở đâu?", "Xịt lần nữa và nhìn làn sương dưới ánh sáng từ cửa sổ. Nó lơ lửng bao lâu?", "Đừng bao giờ xịt vào mặt ai. Điều này cho bạn biết gì về đường đi của các giọt khi hắt xì?"],
+          steps: ["Trải tờ giấy lên sàn. Đứng lùi lại và xịt một cái thẳng về phía trước, bên trên tờ giấy.", "Nhìn tờ giấy. Những giọt to rơi ở đâu?", "Xịt lần nữa và nhìn làn sương dưới ánh sáng từ cửa sổ. Nó lơ lửng bao lâu?", "Đừng bao giờ xịt vào mặt ai, và nhớ lau khô sàn kẻo trơn. Điều này cho bạn biết gì về đường đi của các giọt khi hắt xì?"],
         },
       },
       adult: {

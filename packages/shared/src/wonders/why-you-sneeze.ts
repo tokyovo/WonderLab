@@ -61,6 +61,7 @@ export const whyYouSneeze = defineWonder({
     { title: "Washington University: What makes us sneeze?", url: "https://source.washu.edu/2021/06/what-makes-us-sneeze/" },
     { title: "MIT News: How coughs and sneezes float farther than you think", url: "https://news.mit.edu/2014/coughs-and-sneezes-float-farther-you-think" },
     { title: "Scientific American: Looking at the Sun Can Trigger a Sneeze", url: "https://www.scientificamerican.com/article/looking-at-the-sun-can-trigger-a-sneeze/" },
-    { title: "Wikipedia: Sneeze", url: "https://en.wikipedia.org/wiki/Sneeze" },
+    { title: "Cleveland Clinic: Sneezing", url: "https://my.clevelandclinic.org/health/body/sneezing" },
+    { title: "Frontiers in Neuroscience 2025: The sneeze reflex, a mini review", url: "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1598027/full" },
   ],
 });
