@@ -26,7 +26,7 @@ export const howFloatingMarketsWork = defineTopic({
     { id: "delta", term: { en: "delta", vi: "đồng bằng châu thổ" }, explanation: { en: "Low, flat land that a river builds from mud where it meets the sea.", vi: "Vùng đất thấp và phẳng do phù sa sông bồi lên ở gần biển." } },
     { id: "beo-pole", term: { en: "bẹo pole", vi: "cây bẹo" }, explanation: { en: "A tall pole on a boat that holds up samples of what is for sale.", vi: "Cây sào cao trên ghe, treo món hàng mà ghe đang bán." } },
     { id: "wholesale", term: { en: "wholesale", vi: "bán sỉ" }, explanation: { en: "Selling large amounts to people who will sell them again.", vi: "Bán số lượng lớn cho người mua về bán lại." } },
-    { id: "buoyancy", term: { en: "buoyancy", vi: "lực đẩy của nước (lực đẩy Ác-si-mét)" }, explanation: { en: "The upward push that water gives to things in it.", vi: "Lực nước đẩy lên những vật ở trong nước." } },
+    { id: "buoyancy", term: { en: "buoyancy", vi: "lực đẩy của nước (lực đẩy Archimedes)" }, explanation: { en: "The upward push that water gives to things in it.", vi: "Lực nước đẩy lên những vật ở trong nước." } },
     { id: "draft", term: { en: "draft", vi: "mớn nước" }, explanation: { en: "How deep the bottom of a boat sits below the surface.", vi: "Độ sâu của phần ghe chìm dưới mặt nước." } },
   ],
   mythReality: {
@@ -115,12 +115,12 @@ export const howFloatingMarketsWork = defineTopic({
       },
       deep_dive: {
         title: "Thân ghe, ngã sông và tương lai của việc buôn bán trên nước",
-        dek: "Ác-si-mét giải thích chiếc ghe. Chi phí vận chuyển giải thích cái chợ.",
+        dek: "Archimedes giải thích chiếc ghe. Chi phí vận chuyển giải thích cái chợ.",
         body: "Hãy bắt đầu từ chiếc ghe. Vật nổi đẩy ra lượng nước nặng đúng bằng nó. Vì vậy, sức chở bằng trọng lượng lượng nước mà thân ghe đẩy ra được trước khi nước chạm mép, trừ đi trọng lượng của chính chiếc ghe. Trong trò chơi của ứng dụng, chiếc ghe rỗng 2 mét khối có khối lượng riêng trung bình 150 kg trên mét khối. Nó nặng 300 kg và chở được 1.700 kg trước khi chìm. Khúc gỗ đặc cùng kích thước, 750 kg trên mét khối, chỉ còn dư 500 kg. Đổ đầy nước vào chiếc ghe rỗng thì gần như chẳng còn sức chở. Người lái ghe thật luôn chừa một khoảng an toàn, vì sóng, hàng bị xô lệch hay một chiếc tàu máy chạy ngang có thể làm nước tràn vào từ rất lâu trước giới hạn đó. Độ ổn định cũng quan trọng, và trò chơi đã bỏ qua yếu tố này.\n\nGiờ đến cái chợ. Ở vùng đất có hàng nghìn kênh rạch, chở một tấn hàng bằng đường nước từng đỡ tốn sức hơn rất nhiều so với đi qua nền đất mềm và ngập. Ngã sông giúp người mua, người bán dễ tìm thấy nhau, nên việc buôn bán dồn về đó. Người bán sỉ giữ hàng ngay trên ghe, thành ra chiếc ghe vừa là xe chở, vừa là kho, là quầy và là nhà, lại không mất tiền thuê sạp. Cây bẹo treo hàng mẫu càng giúp đỡ mất công tìm.\n\nChỉ cần một yếu tố thay đổi là cả hệ thống chuyển dịch. Đường, cầu và điện thoại cho phép xe tải đến tận vườn gom hàng. Bờ kè xây để giảm ngập và sạt lở ở Cần Thơ cũng khiến việc chuyển hàng giữa ghe và bờ khó hơn. Theo Al Jazeera, trong mười chợ nổi lớn của vùng, chỉ còn hai chợ hoạt động đáng kể, còn chợ Cái Bè đã đóng hẳn từ năm 2021.\n\nSố ghe trong các bài báo chênh nhau nhiều vì có nơi đếm ghe đang neo, có nơi đếm người bán mỗi ngày, có nơi tính cả ghe du lịch. Nhưng tất cả đều cho thấy chợ đang nhỏ đi. Danh hiệu di sản và du lịch có thể nâng đỡ một ngôi chợ, song cũng làm nó đổi khác. Một nơi tồn tại chủ yếu để chụp ảnh thì không còn làm công việc của cái chợ ngày xưa nữa.",
         keyTakeaways: ["Sức chở bằng trọng lượng nước bị đẩy ra trừ trọng lượng thân ghe.", "Ngã sông giảm công chở và công tìm người mua bán, nên chợ mọc lên ở đó.", "Mỗi nơi đếm ghe một cách, nhưng đều cho thấy số ghe giảm."],
         didYouKnow: "Trong trò chơi, thân ghe gồm 80 phần trăm không khí và 20 phần trăm gỗ chở được gấp hơn ba lần khúc gỗ đặc cùng cỡ.",
         quiz: { question: "Thân ghe nặng 300 kg, đẩy ra được tối đa 2.000 kg nước. Khi nước lặng, ghe chở được nhiều nhất bao nhiêu?", choices: ["2.300 kg", "300 kg", "1.700 kg"], correctIndex: 2, explanation: "Lấy lượng nước đẩy ra trừ đi trọng lượng của chính thân ghe." },
-        previewQuestion: "Ác-si-mét thì liên quan gì đến giá quả dứa?",
+        previewQuestion: "Archimedes thì liên quan gì đến giá quả dứa?",
         openQuestions: ["Du lịch có thể nâng đỡ chợ nổi mà không biến nó thành sân khấu không?", "Vận tải đường sông ít khí thải có giúp ghe cạnh tranh trở lại không?", "Những kỹ năng nào của người thương hồ cần được ghi lại trước khi mai một?"],
       },
     },

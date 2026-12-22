@@ -77,7 +77,7 @@ export const vietnameseWaterPuppetry = defineTopic({
       term: { en: "buoyancy", vi: "lực nổi" },
       explanation: {
         en: "The upward push of water on anything placed in it. It keeps wood afloat and carries much of a water puppet's weight.",
-        vi: "Lực nước đẩy ngược lên mọi vật nằm trong nước, còn gọi là lực đẩy Ác-si-mét. Nó giữ cho gỗ nổi và đỡ phần lớn sức nặng của con rối nước.",
+        vi: "Lực nước đẩy ngược lên mọi vật nằm trong nước, còn gọi là lực đẩy Archimedes. Nó giữ cho gỗ nổi và đỡ phần lớn sức nặng của con rối nước.",
       },
     },
   ],
