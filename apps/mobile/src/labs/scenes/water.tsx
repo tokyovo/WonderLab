@@ -2,7 +2,7 @@ import { Circle, ClipPath, Defs, Ellipse, G, Path, Rect } from "react-native-svg
 import { blend, Burst, INK, Layer, W } from "../kit.tsx";
 import { mapTo, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
 import { Cat, CatHead, House } from "./cast.tsx";
-import { Backdrop, Cloud, Face, feel, hill, lerp, part, Piece, pulse, SCENE_H, Shade, Stream, Tuft, Waves, type Expression } from "./paint.tsx";
+import { Backdrop, Cloud, Face, feel, hill, lerp, part, Piece, pulse, SCENE_H, Shade, Stream, Waves, type Expression } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 function Fish({ x, y, s = 1, fill, look = "happy" }: { x: number; y: number; s?: number; fill: string; look?: Expression }) {
@@ -169,6 +169,7 @@ export function Islands(props: SceneProps) {
   const sea = useSpring(291 - 85 * risen - 230, still, { friction: 9 });
   const floor = 135 + 85 * carved;
   const flooded = mood !== "low";
+  const walker = useSpring(floor - 112, still, { friction: 9 });
   return (
     <>
       <Backdrop id={`islands-${mood}`} stops={flooded ? ["#6CC5E8", "#C8EDF2", "#FFE9BF"] : ["#8FB6D8", "#DCE7E4", "#F6E3BB"]}>
@@ -188,7 +189,7 @@ export function Islands(props: SceneProps) {
       </Piece>
       <Rain loop={fall} x={24} y={36} w={210} drop={lerp(70, 150, carved)} amount={0.25 + carved * 0.75} />
       <Piece h={60} dx={sway(loop, 6)}><Cloud x={70} y={28} s={0.9 + carved * 0.3} fill="#EAF1F6" /><Cloud x={176} y={24} s={0.8 + carved * 0.4} fill="#D3DEE8" /></Piece>
-      {flooded ? null : <Piece x={52} y={40} w={46} h={74} dy={useDrop(floor - 112, still)}><Cat x={74} y={112} s={0.62} look="happy" /><Path d="M56 84 L74 68 L92 84 Q74 91 56 84 Z" fill="#E8C77A" stroke="#A98336" strokeWidth={1.5} /></Piece>}
+      {flooded ? null : <Piece x={52} y={40} w={46} h={74} dy={walker}><Cat x={74} y={112} s={0.62} look="happy" /><Path d="M56 84 L74 68 L92 84 Q74 91 56 84 Z" fill="#E8C77A" stroke="#A98336" strokeWidth={1.5} /></Piece>}
       <Layer x={0} y={0} w={W} h={SCENE_H} dy={sea}>
         <Piece x={262} y={142} w={98} h={104} dy={sway(loop, 3, 0, 2)} rotate={sway(loop, 3, 0.2)}>
           <Path d="M312 224 V150" stroke="#6B4226" strokeWidth={4} />
@@ -202,7 +203,6 @@ export function Islands(props: SceneProps) {
     </>
   );
 }
-const useDrop = (to: number, still: boolean) => useSpring(to, still, { friction: 9 });
 
 // Sliders: how deep the water sample is, gas in each litre.
 export function Lake(props: SceneProps) {

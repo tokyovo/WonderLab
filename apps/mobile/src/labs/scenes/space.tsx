@@ -145,7 +145,6 @@ export function Meteor(props: SceneProps) {
   const size = part(props, 0);
   const speed = part(props, 1);
   const flicker = useLoop(!still, lerp(900, 380, speed));
-  const drift = useLoop(!still, 2600);
   const rock = useSpring(lerp(0.34, 1.25, size), still);
   const length = useSpring(lerp(0.3, 1.05, speed), still);
   const width = useSpring(lerp(0.3, 1.15, size), still);
