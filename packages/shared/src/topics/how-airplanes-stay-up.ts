@@ -111,9 +111,9 @@ export const howAirplanesStayUp = defineCoreTopic({
     },
     vi: {
       kids: {
-        title: "Vì sao máy bay ở lại trên trời?",
+        title: "Vì sao máy bay bay được trên trời?",
         dek: "Cánh đẩy không khí xuống, và không khí đẩy máy bay lên.",
-        body: "Máy bay rất nặng, nhưng đôi cánh có hình để nắm lấy không khí. Khi máy bay lao về phía trước, cánh đẩy không khí xuống dưới. Không khí đẩy ngược lại, và lực đẩy ấy giữ máy bay trên trời.\n\nĐộng cơ giữ máy bay chạy đủ nhanh để cánh tiếp tục làm việc. Nếu máy bay chậm quá, cánh không đẩy đủ không khí, và máy bay bắt đầu hạ xuống.",
+        body: "Máy bay rất nặng, nhưng đôi cánh có hình dáng giúp tác động lên không khí. Khi máy bay lao về phía trước, cánh đẩy không khí xuống dưới. Không khí đẩy ngược lại, và lực đẩy ấy giữ máy bay trên trời.\n\nĐộng cơ giữ máy bay chạy đủ nhanh để cánh tiếp tục làm việc. Nếu máy bay chậm quá, cánh không đẩy đủ không khí, và máy bay bắt đầu hạ xuống.",
         keyTakeaways: [
           "Cánh đẩy không khí xuống.",
           "Không khí đẩy máy bay lên.",
@@ -134,13 +134,13 @@ export const howAirplanesStayUp = defineCoreTopic({
       explorer: {
         title: "Lực nâng, cánh, và không khí chuyển động",
         dek: "Cánh là cỗ máy biến tốc độ tiến thành lực hướng lên.",
-        body: "Lực nâng là lực hướng lên tác dụng lên cánh. Nó xuất hiện khi không khí chảy quanh một cánh nghiêng hoặc cong. Cánh làm lệch không khí xuống dưới. Theo định luật III Newton, không khí tác dụng lực hướng lên bằng độ lớn lên cánh.\n\nCâu chuyện Bernoulli cũng hữu ích. Không khí thường chảy nhanh hơn phía trên cánh so với phía dưới, và không khí chảy nhanh hơn thì áp suất thấp hơn. Chênh áp góp vào lực nâng. Cánh thật dùng cả việc đẩy không khí xuống lẫn mẫu áp suất quanh cánh.\n\nPhi công đổi lực nâng bằng tốc độ và góc tấn, tức độ nghiêng của cánh so với luồng khí tới. Góc quá lớn làm cánh thất tốc: dòng chảy êm bị tách và lực nâng sụp.",
+        body: "Lực nâng là lực hướng lên tác dụng lên cánh. Nó xuất hiện khi không khí chảy quanh một cánh nghiêng hoặc cong. Cánh làm lệch không khí xuống dưới. Theo định luật III Newton, không khí tác dụng lên cánh một lực hướng lên có cùng độ lớn.\n\nCâu chuyện Bernoulli cũng hữu ích. Không khí thường chảy nhanh hơn phía trên cánh so với phía dưới, và không khí chảy nhanh hơn thì áp suất thấp hơn. Chênh áp góp vào lực nâng. Cánh thật dùng cả việc đẩy không khí xuống lẫn sự phân bố áp suất quanh cánh.\n\nPhi công đổi lực nâng bằng tốc độ và góc tấn, tức độ nghiêng của cánh so với luồng khí tới. Góc quá lớn làm cánh thất tốc: dòng chảy êm bị tách và lực nâng sụp.",
         keyTakeaways: [
           "Lực nâng đến từ việc làm lệch không khí và từ chênh áp.",
           "Tốc độ và góc tấn quyết định cánh tạo bao nhiêu lực nâng.",
           "Thất tốc xảy ra khi dòng khí tách khỏi cánh.",
         ],
-        didYouKnow: "Cánh nhỏ ở đầu mút giảm xoáy lãng phí năng lượng.",
+        didYouKnow: "Cánh nhỏ dựng ở đầu mút làm giảm các xoáy khí gây lãng phí năng lượng.",
         quiz: {
           question: "Thất tốc là gì?",
           choices: [
@@ -153,9 +153,9 @@ export const howAirplanesStayUp = defineCoreTopic({
         },
       },
       adult: {
-        title: "Vì sao máy bay ở lại trên không",
+        title: "Vì sao máy bay bay được trên không",
         dek: "Cánh tạo lực nâng bằng cách gia tốc không khí xuống và định hình áp suất.",
-        body: "Máy bay ở lại trên cao khi lực nâng cân bằng trọng lượng. Cánh tạo lực nâng bằng cách bẻ dòng khí. Không khí rời mép sau với vận tốc hướng xuống, nên cánh nhận xung lượng hướng lên. Áp suất thấp hơn phía trên cánh và cao hơn phía dưới, đó cùng một vật lý nhìn từ phía lực thay vì phía xung lượng.\n\nCách kể phổ biến rằng không khí phải gặp lại ở mép sau, hoặc đường dài hơn phía trên buộc chảy nhanh hơn, là sai. Tốc độ dòng do hình cánh, góc tấn và hoàn lưu quyết định, không phải một cuộc đua để gặp lại nhau.\n\nĐộng cơ tạo lực đẩy để thắng lực cản. Cánh tà tăng độ cong và lực nâng ở tốc độ thấp khi cất hạ cánh. Phi công quản bốn lực nâng, trọng lượng, đẩy và cản để máy bay lên, bay bằng, hoặc hạ có kiểm soát.",
+        body: "Máy bay giữ được độ cao khi lực nâng cân bằng trọng lượng. Cánh tạo lực nâng bằng cách bẻ dòng khí. Không khí rời mép sau với vận tốc hướng xuống, nên cánh nhận động lượng hướng lên. Áp suất thấp hơn phía trên cánh và cao hơn phía dưới, đó vẫn là một hiện tượng vật lý, chỉ là nhìn từ phía lực thay vì phía động lượng.\n\nCách kể phổ biến rằng không khí phải gặp lại ở mép sau, hoặc đường dài hơn phía trên buộc chảy nhanh hơn, là sai. Tốc độ dòng do hình cánh, góc tấn và hoàn lưu quyết định, không phải một cuộc đua để gặp lại nhau.\n\nĐộng cơ tạo lực đẩy để thắng lực cản. Cánh tà tăng độ cong và lực nâng ở tốc độ thấp khi cất hạ cánh. Phi công điều khiển bốn lực, gồm lực nâng, trọng lượng, lực đẩy và lực cản, để máy bay lên cao, bay bằng hoặc hạ xuống an toàn.",
         keyTakeaways: [
           "Bay ổn định khi lực nâng cân bằng trọng lượng.",
           "Dòng khí bị đẩy xuống và chênh áp là hai cách nhìn cùng một lực nâng.",
@@ -175,14 +175,14 @@ export const howAirplanesStayUp = defineCoreTopic({
       },
       deep_dive: {
         title: "Hoàn lưu, điều kiện Kutta, và cánh thật",
-        dek: "Độ nhớt, xoáy khởi động, và hình học cánh đặt lực nâng thế nào.",
+        dek: "Độ nhớt, xoáy khởi động và hình dạng cánh quyết định lực nâng thế nào.",
         body: "Trong lý thuyết bỏ qua độ nhớt, quanh cánh hình thành hoàn lưu, tức một dòng xoáy cộng thêm vào dòng khí thổi thẳng qua cánh. Điều kiện Kutta đòi hỏi dòng khí rời mép sau sắc một cách êm, từ đó xác định hoàn lưu và lực nâng. Với cánh hai chiều, lực nâng trên mỗi đơn vị sải cánh là ρVΓ, tức mật độ không khí nhân tốc độ nhân hoàn lưu. Đó là kết quả Kutta-Joukowski. Trong không khí thật, phải có độ nhớt thì hoàn lưu mới hình thành, và một xoáy khởi động bị bỏ lại lúc cất cánh.\n\nLý thuyết này không phủ nhận những cách giải thích quen thuộc. NASA chỉ ra rằng tính theo chênh lệch áp suất hay theo việc dòng khí bị bẻ hướng đều đúng, vì cùng cho ra một lực. Cái sai là chuyện không khí phải chạy vội qua mặt trên dài hơn để kịp gặp phần không khí bên dưới. Máy bay giấy có hai mặt cánh phẳng dài bằng nhau mà vẫn bay.\n\nCánh thật có hai đầu mút, và ở đó khí áp suất cao bên dưới luồn lên trên, tạo thành xoáy đầu cánh. Dòng khí dạt xuống làm nghiêng luồng khí quanh cánh và sinh ra lực cản cảm ứng. Lực cản này tăng theo bình phương hệ số lực nâng và giảm khi cánh dài và hẹp hơn: độ dãn dài của cánh tăng gấp đôi thì hệ số lực cản này giảm một nửa. Cánh nhỏ dựng ở đầu mút làm yếu xoáy. Khi NASA bay thử trên một máy bay cỡ Boeing 707, chúng giúp giảm 6,5% nhiên liệu.\n\nLớp biên, lớp không khí mỏng bị chậm lại sát mặt cánh, đặt ra các giới hạn. Nó có thể chảy tầng hoặc chảy rối. Không khí trong lớp này ít năng lượng, nên áp suất thay đổi có thể đẩy nó rời khỏi cánh. Khi dòng khí tách ra như vậy, lực nâng không tăng thêm được nữa và cánh thất tốc. Gần tốc độ âm thanh, sóng xung kích làm tăng lực cản, và cánh cụp về phía sau giúp đẩy lùi hiện tượng này đến tốc độ cao hơn.\n\nNgười thiết kế phải cân nhắc giữa lực nâng, lực cản, khối lượng kết cấu và khả năng điều khiển, nhờ ống khí động và mô phỏng dòng khí trên máy tính. Máy tính vẫn vướng ở một chỗ. Một nghiên cứu làm cho NASA năm 2014 nhận định rằng việc sử dụng mô phỏng bị hạn chế nhiều, vì nó dự đoán kém dòng chảy rối có những vùng tách lớn. Mô phỏng chi tiết hơn từng xoáy sẽ có ích, nhưng được cho là còn lâu mới dùng được trong nhiều trường hợp quan trọng. Vì vậy, sát ngưỡng thất tốc, nơi an toàn quan trọng nhất, cũng là nơi khó tính toán nhất.",
         keyTakeaways: [
-          "Hoàn lưu cộng điều kiện Kutta đặt lực nâng cánh trong lý thuyết cổ điển.",
+          "Trong lý thuyết cổ điển, hoàn lưu cùng điều kiện Kutta quyết định lực nâng của cánh.",
           "Xoáy đầu mút làm dòng khí dạt xuống và gây lực cản cảm ứng trên cánh hữu hạn.",
           "Lớp biên nhớt quyết định thất tốc, lực cản và lực nâng cực đại.",
         ],
-        didYouKnow: "Xoáy khởi động cân với hoàn lưu của cánh có thể thấy được bằng khói trong ống khí động.",
+        didYouKnow: "Trong ống khí động, có thể dùng khói để nhìn thấy xoáy khởi động, xoáy cân bằng với hoàn lưu quanh cánh.",
         quiz: {
           question: "Điều kiện Kutta đòi hỏi điều gì?",
           choices: [

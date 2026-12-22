@@ -34,7 +34,7 @@ export const tetLunarCalendar = defineTopic({
       },
       explanation: {
         en: "A month counted by the Moon's cycle, about 29.5 days.",
-        vi: "Tháng đếm theo chu kỳ Mặt Trăng, khoảng 29,5 ngày.",
+        vi: "Tháng tính theo một vòng thay đổi của Mặt Trăng, khoảng 29,5 ngày.",
       },
     },
     {
@@ -45,7 +45,7 @@ export const tetLunarCalendar = defineTopic({
       },
       explanation: {
         en: "The year of seasons, about 365.24 days.",
-        vi: "Năm của mùa, khoảng 365,24 ngày.",
+        vi: "Một năm đủ bốn mùa, khoảng 365,24 ngày.",
       },
     },
     {
@@ -56,18 +56,18 @@ export const tetLunarCalendar = defineTopic({
       },
       explanation: {
         en: "An extra month added so lunar months stay in step with seasons.",
-        vi: "Tháng thêm vào để tháng âm vẫn khớp mùa.",
+        vi: "Tháng được thêm vào để lịch âm vẫn khớp với các mùa.",
       },
     },
     {
       id: "new-moon",
       term: {
         en: "new moon",
-        vi: "trăng non / sóc",
+        vi: "trăng mới (sóc)",
       },
       explanation: {
         en: "The dark Moon that starts a lunar month.",
-        vi: "Mặt Trăng tối bắt đầu một tháng âm.",
+        vi: "Lúc không nhìn thấy trăng, mở đầu một tháng âm.",
       },
     },
   ],
@@ -77,8 +77,8 @@ export const tetLunarCalendar = defineTopic({
       reality: "Tết follows the lunisolar calendar. It usually falls between late January and mid-February because leap months keep lunar New Year near the start of spring.",
     },
     vi: {
-      myth: "Tết luôn rơi đúng một ngày dương lịch, giống 1 tháng 1.",
-      reality: "Tết theo lịch âm dương. Thường rơi từ cuối tháng 1 đến giữa tháng 2 vì tháng nhuận giữ năm mới âm gần đầu xuân.",
+      myth: "Tết luôn rơi vào một ngày cố định trên lịch dương, giống ngày 1 tháng 1.",
+      reality: "Tết theo lịch âm dương. Tết thường rơi vào khoảng cuối tháng 1 đến giữa tháng 2, vì tháng nhuận giữ cho năm mới âm lịch luôn ở gần đầu xuân.",
     },
   },
   prediction: {
@@ -93,14 +93,14 @@ export const tetLunarCalendar = defineTopic({
       explanation: "Tết starts on a new moon near the beginning of spring, so the solar date shifts.",
     },
     vi: {
-      question: "Đoán trước: vì sao Tết đổi ngày trên lịch dương?",
+      question: "Đoán trước: vì sao mỗi năm Tết rơi vào một ngày dương lịch khác nhau?",
       choices: [
-        "Nhà nước chọn ngày ngẫu nhiên",
+        "Nhà nước chọn một ngày ngẫu nhiên",
         "Tết theo lịch âm dương",
         "Chỉ theo Mặt Trăng, không theo mùa",
       ],
       correctIndex: 1,
-      explanation: "Tết bắt đầu vào sóc gần đầu xuân, nên ngày dương dịch chuyển.",
+      explanation: "Tết bắt đầu vào ngày trăng mới gần đầu xuân, nên ngày dương lịch thay đổi theo từng năm.",
     },
   },
   coReadPrompts: {
@@ -110,9 +110,9 @@ export const tetLunarCalendar = defineTopic({
       "How many days are in a Moon cycle?",
     ],
     vi: [
-      "Nhìn lịch. Mặt Trăng được nhắc ở đâu?",
-      "Vì sao nhà nông cần cả trăng lẫn mùa?",
-      "Một vòng trăng khoảng bao nhiêu ngày?",
+      "Con nhìn tờ lịch xem: ngày âm được ghi ở đâu?",
+      "Vì sao nhà nông cần để ý cả Mặt Trăng lẫn các mùa?",
+      "Từ trăng tròn này đến trăng tròn sau là bao nhiêu ngày?",
     ],
   },
   content: {
@@ -120,7 +120,7 @@ export const tetLunarCalendar = defineTopic({
       kids: {
         title: "How does the Tết calendar work?",
         dek: "Tết follows the Moon and still stays near spring.",
-        body: "Tết is Vietnamese New Year. It does not always land on the same day of the January calendar. Families watch the Moon.\n\nA lunar month starts when the Moon looks dark, the new moon. Twelve lunar months are shorter than a season year. So the calendar sometimes adds a leap month. That keeps Tết near the start of spring, when peach blossoms and bánh chưng fill the house. Grandparents often keep both calendars on the wall.",
+        body: "Tết is Vietnamese New Year. It does not always land on the same day of the January calendar. It follows the Moon.\n\nA lunar month starts when the Moon looks dark, the new moon. Twelve lunar months are shorter than a season year. So the calendar sometimes adds a leap month. That keeps Tết near the start of spring, when blossoms and bánh chưng fill the house. Grandparents' wall calendars often show both dates.",
         keyTakeaways: [
           "Tết starts with a new moon.",
           "Lunar months are shorter than solar months.",
@@ -207,7 +207,7 @@ export const tetLunarCalendar = defineTopic({
       deep_dive: {
         title: "Computing a lunisolar New Year",
         dek: "Synodic months, solar terms, and the leap-month rule.",
-        body: "A modern Vietnamese lunisolar calendar is an astronomical computation, not a lookup of folklore alone. Each month begins on the day of a new moon, when Moon and Sun share the same ecliptic longitude. The average cycle is 29.5306 days, so twelve months last about 354.37 days. That is almost eleven days short of the 365.2422-day solar year.\n\nThe Sun supplies the rest of the rule. Twelve principal terms, including the equinoxes and solstices, divide its yearly path. The month that contains the December solstice is always month 11. Now count from one month 11 to the next. If there are twelve months, nothing is added. If there are thirteen, one is a leap month: the first after the solstice with no principal term. It takes the number of the month before it. Seven leap months in 19 years nearly close the gap, because 235 lunar months almost equal 19 solar years. That cycle is only an approximation, so modern calendars compute each new moon and term directly.\n\nThe civil date also depends on the time zone. Vietnam uses UTC+7 and China uses UTC+8. A new moon at 23:24 in Hanoi falls at 00:24 the next day in Beijing. So Tết in 2007 was on 17 February, and Chinese New Year was on the 18th. The same one-day gap returns in 2030 and 2053.\n\nIn 1985 the gap was a whole month. The solstice of December 1984 came at 23:22 on the 21st in Hanoi, which was 00:22 on the 22nd in Beijing. A new moon also fell on the 22nd. In China, then, the solstice belonged to the month starting that day. In Vietnam it belonged to the month just ending. Tết came on 21 January, and Chinese New Year on 20 February. The calendars agreed again after Vietnam added a leap month that spring.\n\nNobody disagreed about the Moon. Close calls like these show why calendar makers need accurate tables: a few minutes near midnight can move a whole month.",
+        body: "A modern Vietnamese lunisolar calendar is an astronomical computation, not a lookup of folklore alone. Each month begins on the day of a new moon, when Moon and Sun share the same ecliptic longitude. The average cycle is 29.5306 days, so twelve months last about 354.37 days. That is almost eleven days short of the 365.2422-day solar year.\n\nThe Sun supplies the rest of the rule. Twelve principal terms, including the equinoxes and solstices, divide its yearly path. The month that contains the December solstice is always month 11. Now count from one month 11 to the next. If there are twelve months, nothing is added. If there are thirteen, one is a leap month: the first after the solstice with no principal term. It takes the number of the month before it. Seven leap months in 19 years nearly close the gap, because 235 lunar months almost equal 19 solar years. That cycle is only an approximation, so modern calendars compute each new moon and term directly.\n\nThe civil date also depends on the time zone. Vietnam uses UTC+7 and China uses UTC+8. The new moon that opened the 2007 lunar year came at 23:14 in Hanoi, which was 00:14 the next day in Beijing. So Tết in 2007 was on 17 February, and Chinese New Year was on the 18th. The same one-day gap returns in 2030 and 2053.\n\nIn 1985 the gap was a whole month. The solstice of December 1984 came at 23:22 on the 21st in Hanoi, which was 00:22 on the 22nd in Beijing. A new moon also fell on the 22nd. In China, then, the solstice belonged to the month starting that day. In Vietnam it belonged to the month just ending. Tết came on 21 January, and Chinese New Year on 20 February. The calendars agreed again after Vietnam added a leap month that spring.\n\nNobody disagreed about the Moon. Close calls like these show why calendar makers need accurate tables: a few minutes near midnight can move a whole month.",
         keyTakeaways: [
           "New moon dates are conjunctions converted to a civil time zone.",
           "Leap months are placed with solar-term rules.",
@@ -234,26 +234,26 @@ export const tetLunarCalendar = defineTopic({
     },
     vi: {
       kids: {
-        title: "Lịch Tết hoạt động thế nào?",
-        dek: "Tết theo Mặt Trăng và vẫn ở gần mùa xuân.",
-        body: "Tết là năm mới của Việt Nam. Tết không luôn rơi cùng một ngày trên lịch tháng 1. Các gia đình nhìn Mặt Trăng.\n\nTháng âm bắt đầu khi trăng tối, tức sóc. Mười hai tháng âm ngắn hơn năm mùa. Vì thế lịch đôi khi thêm tháng nhuận. Việc đó giữ Tết gần đầu xuân, lúc hoa đào và bánh chưng đầy nhà. Ông bà thường treo cả hai cuốn lịch trên tường.",
+        title: "Ngày Tết được tính thế nào?",
+        dek: "Tết đi theo Mặt Trăng mà vẫn luôn ở gần mùa xuân.",
+        body: "Tết là dịp đón năm mới của người Việt Nam. Mỗi năm, Tết lại rơi vào một ngày khác nhau trên lịch dương, vì Tết đi theo Mặt Trăng.\n\nMỗi tháng âm bắt đầu vào ngày không nhìn thấy trăng, gọi là ngày trăng mới. Mười hai tháng âm cộng lại ngắn hơn một năm đủ bốn mùa. Vì thế, thỉnh thoảng lịch lại thêm một tháng nhuận. Nhờ vậy Tết luôn ở gần đầu xuân, khi trong nhà có hoa đào, hoa mai và bánh chưng. Tờ lịch của ông bà thường ghi cả ngày dương lẫn ngày âm.",
         keyTakeaways: [
-          "Tết bắt đầu vào ngày sóc.",
-          "Tháng âm ngắn hơn tháng dương.",
-          "Tháng nhuận giữ Tết gần mùa xuân.",
+          "Tết bắt đầu vào ngày trăng mới.",
+          "Tháng âm thường ngắn hơn tháng dương.",
+          "Tháng nhuận giữ Tết ở gần mùa xuân.",
         ],
         didYouKnow: "Tết Trung thu cũng theo lịch âm, vào đêm rằm tháng tám.",
         quiz: {
-          question: "Điều gì mở đầu tháng âm?",
+          question: "Tháng âm bắt đầu vào lúc nào?",
           choices: [
             "Trăng rằm",
-            "Trăng sóc",
+            "Trăng mới",
             "Thứ Hai đầu tiên",
           ],
           correctIndex: 1,
-          explanation: "Tháng âm bắt đầu lúc sóc.",
+          explanation: "Tháng âm bắt đầu vào ngày trăng mới.",
         },
-        previewQuestion: "Vì sao Tết không đứng yên một ngày tháng 1?",
+        previewQuestion: "Vì sao Tết không rơi vào một ngày cố định trong tháng 1?",
         tryAtHome: {
           title: "Nhật ký trăng một tuần",
           materials: [
@@ -262,89 +262,89 @@ export const tetLunarCalendar = defineTopic({
           ],
           steps: [
             "Mỗi tối, vẽ hình Mặt Trăng.",
-            "Thấy hình đổi. Tháng trên lịch Tết đi theo vòng đó.",
+            "Bạn sẽ thấy hình trăng thay đổi. Tháng âm lịch đi theo vòng thay đổi ấy.",
           ],
         },
       },
       explorer: {
         title: "Lịch âm dương cho ngày Tết",
-        dek: "Tháng theo trăng; năm vẫn gắn với mặt trời.",
-        body: "Lịch Việt dùng cho Tết là lịch âm dương. Tháng theo tuần trăng khoảng 29,53 ngày. Mười hai tháng như vậy khoảng 354 ngày, ngắn hơn năm chí tuyến chừng 11 ngày.\n\nĐể năm mới không trôi qua các mùa, lịch xen tháng nhuận vào một số năm. Quy tắc cũng giữ tiết khí, kể cả lập xuân. Tết bắt đầu vào sóc mở tháng giêng. Nhà thiên văn tính sóc theo múi giờ Việt Nam, nên ngày chính thức được công bố trước.",
+        dek: "Tháng tính theo Mặt Trăng, còn năm vẫn gắn với Mặt Trời.",
+        body: "Lịch dùng để tính Tết ở Việt Nam là lịch âm dương. Mỗi tháng đi theo một tuần trăng, dài khoảng 29,53 ngày. Mười hai tháng như vậy dài khoảng 354 ngày, ngắn hơn năm mặt trời chừng 11 ngày.\n\nĐể năm mới không trôi dần qua các mùa, một số năm được thêm tháng nhuận. Cách tính lịch còn dựa vào các tiết khí, trong đó có lập xuân. Tết là ngày trăng mới (ngày sóc) mở đầu tháng Giêng. Các nhà làm lịch tính ngày sóc theo múi giờ Việt Nam, nên ngày Tết được biết trước từ lâu.",
         keyTakeaways: [
           "Một tuần trăng khoảng 29,5 ngày.",
           "Mười hai tháng âm ngắn hơn năm mặt trời.",
-          "Tháng nhuận kéo lịch khớp lại với mùa.",
+          "Tháng nhuận giúp lịch khớp lại với các mùa.",
         ],
-        didYouKnow: "Ngày âm chính thức của Việt Nam dùng múi giờ UTC+7, nên có thể khác lịch tính cho Trung Quốc.",
+        didYouKnow: "Lịch âm chính thức của Việt Nam tính theo múi giờ UTC+7, nên có thể khác lịch của Trung Quốc.",
         quiz: {
-          question: "Vì sao thêm tháng nhuận?",
+          question: "Vì sao phải thêm tháng nhuận?",
           choices: [
             "Để năm nào cũng 400 ngày",
-            "Để năm mới âm gần cùng một mùa",
+            "Để năm mới âm lịch luôn ở gần cùng một mùa",
             "Để bỏ mùa đông",
           ],
           correctIndex: 1,
-          explanation: "Không có tháng nhuận, Tết sẽ trôi qua các mùa.",
+          explanation: "Không có tháng nhuận, Tết sẽ trôi dần qua các mùa.",
         },
-        previewQuestion: "Vì sao lịch trăng phải thêm tháng nhuận?",
+        previewQuestion: "Vì sao lịch theo Mặt Trăng phải thêm tháng nhuận?",
         tryAtHome: {
           title: "Đếm tháng 29 và 30 ngày",
           materials: [
             "Giấy",
           ],
           steps: [
-            "Viết mười hai tháng xen 29 và 30 ngày rồi cộng.",
-            "So với 365. Khoảng lệch là lý do có tháng nhuận.",
+            "Viết mười hai tháng, xen kẽ 29 và 30 ngày, rồi cộng lại.",
+            "So với 365. Khoảng chênh lệch ấy là lý do có tháng nhuận.",
           ],
         },
       },
       adult: {
-        title: "Lịch âm dương Tết hoạt động thế nào",
+        title: "Lịch âm dương tính ngày Tết thế nào",
         dek: "Sóc, tiết khí, tháng nhuận, và quy tắc múi giờ.",
-        body: "Tết Nguyên Đán bắt đầu vào sóc đầu năm âm. Vì Việt Nam dùng hệ âm dương, sóc ấy được chọn sao cho năm vẫn khóa với mùa. Năm chí tuyến khoảng 365,242 ngày; mười hai tháng giao hội khoảng 354,37 ngày. Khoảng lệch 11 ngày được khép bằng cách xen bảy tháng nhuận trong chu kỳ gần 19 năm kiểu Meton, với quy tắc địa phương về tháng nào lặp.\n\nTiết khí chia đường năm của Mặt Trời và giúp đặt tháng nhuận. Phép tính dùng giờ Việt Nam. Sóc rơi ngay trước nửa đêm ở Hà Nội thì ở Bắc Kinh, nhanh hơn một giờ, đã sang ngày hôm sau, nên Tết Việt và Tết Trung đôi khi lệch ngày. Lịch là thiên văn cộng quyết định văn hóa đón xuân bằng tháng giêng.",
+        body: "Tết Nguyên Đán bắt đầu vào ngày sóc mở đầu năm âm lịch. Việt Nam dùng lịch âm dương, nên ngày sóc ấy được chọn sao cho năm luôn gắn với các mùa. Năm mặt trời dài khoảng 365,242 ngày, còn mười hai tháng âm dài khoảng 354,37 ngày. Để bù khoảng lệch 11 ngày, cứ khoảng 19 năm lại có bảy tháng nhuận, gần giống chu kỳ Meton, cùng với quy tắc riêng để chọn tháng nào nhuận.\n\nCác tiết khí chia đường đi trong năm của Mặt Trời và giúp xác định tháng nhuận. Lịch được tính theo giờ Việt Nam. Nếu sóc rơi ngay trước nửa đêm ở Hà Nội thì ở Bắc Kinh, nhanh hơn một giờ, đã sang ngày hôm sau. Vì vậy Tết ở Việt Nam và Trung Quốc đôi khi lệch ngày. Cuốn lịch là sự kết hợp giữa thiên văn và nét văn hóa đón xuân bằng tháng Giêng.",
         keyTakeaways: [
-          "Tết là sóc mở tháng giêng.",
-          "Tháng nhuận khép khoảng lệch với năm mặt trời.",
-          "Múi giờ có thể đổi ngày dân sự của sóc.",
+          "Tết là ngày sóc mở đầu tháng Giêng.",
+          "Tháng nhuận bù khoảng lệch với năm mặt trời.",
+          "Múi giờ có thể làm ngày sóc rơi vào ngày khác trên lịch.",
         ],
         didYouKnow: "Năm 1985, Việt Nam đón Tết vào ngày 21 tháng 1, sớm hơn Tết Trung Quốc (20 tháng 2) khoảng một tháng.",
         quiz: {
-          question: "Sự kiện thiên văn nào mở Tết?",
+          question: "Sự kiện thiên văn nào mở đầu ngày Tết?",
           choices: [
             "Đông chí",
             "Sóc tháng giêng",
             "Rằm đầu tiên của tháng 1",
           ],
           correctIndex: 1,
-          explanation: "Tết bắt đầu lúc sóc mở năm âm.",
+          explanation: "Tết bắt đầu vào ngày sóc mở đầu năm âm lịch.",
         },
         previewQuestion: "Vì sao Việt Nam và Trung Quốc đôi khi đón năm mới khác ngày?",
       },
       deep_dive: {
-        title: "Tính năm mới âm dương",
+        title: "Tính ngày năm mới theo lịch âm dương",
         dek: "Tháng giao hội, tiết khí, và quy tắc tháng nhuận.",
-        body: "Lịch âm dương Việt Nam ngày nay là kết quả tính toán thiên văn, không chỉ là kinh nghiệm dân gian. Mỗi tháng bắt đầu vào ngày sóc, khi Mặt Trăng và Mặt Trời có cùng kinh độ hoàng đạo. Chu kỳ trung bình là 29,5306 ngày, nên mười hai tháng dài khoảng 354,37 ngày. Như vậy là thiếu gần mười một ngày so với năm mặt trời dài 365,2422 ngày.\n\nPhần còn lại của quy tắc dựa vào Mặt Trời. Mười hai trung khí, trong đó có xuân phân, hạ chí, thu phân và đông chí, chia đều đường đi trong năm của Mặt Trời. Tháng chứa đông chí luôn là tháng 11. Từ đó, ta đếm từ tháng 11 này đến tháng 11 sau. Nếu có mười hai tháng thì không phải thêm gì. Nếu có mười ba tháng thì năm ấy nhuận: tháng đầu tiên sau đông chí không chứa trung khí là tháng nhuận, và nó mang số của tháng liền trước. Bảy tháng nhuận trong 19 năm gần như lấp đầy khoảng lệch, vì 235 tháng âm dài gần bằng 19 năm mặt trời. Chu kỳ này chỉ là gần đúng, nên lịch hiện đại tính trực tiếp từng ngày sóc và từng trung khí.\n\nNgày trên lịch còn tùy múi giờ. Việt Nam dùng UTC+7, Trung Quốc dùng UTC+8. Nếu sóc rơi vào 23 giờ 24 phút ở Hà Nội thì ở Bắc Kinh đã là 0 giờ 24 phút hôm sau. Vì thế Tết năm 2007 của ta là ngày 17 tháng 2, còn Tết Trung Quốc là ngày 18. Khoảng lệch một ngày ấy sẽ lặp lại vào năm 2030 và 2053.\n\nNăm 1985, hai bên lệch nhau cả tháng. Đông chí tháng 12 năm 1984 rơi vào 23 giờ 22 phút ngày 21 ở Hà Nội, tức 0 giờ 22 phút ngày 22 ở Bắc Kinh. Đúng ngày 22 cũng có sóc. Vậy là ở Trung Quốc, đông chí thuộc về tháng vừa bắt đầu hôm đó. Còn ở Việt Nam, đông chí thuộc về tháng vừa kết thúc. Ta ăn Tết ngày 21 tháng 1, Trung Quốc ngày 20 tháng 2. Mùa xuân năm ấy, lịch Việt Nam thêm một tháng nhuận và hai lịch lại khớp nhau.\n\nChẳng ai bất đồng về Mặt Trăng cả. Những lần sát nút như thế cho thấy vì sao người làm lịch cần số liệu thật chính xác: chỉ vài phút quanh nửa đêm cũng có thể dời cả một tháng.",
+        body: "Lịch âm dương Việt Nam ngày nay là kết quả tính toán thiên văn, không chỉ là kinh nghiệm dân gian. Mỗi tháng bắt đầu vào ngày sóc, khi Mặt Trăng và Mặt Trời có cùng kinh độ hoàng đạo. Chu kỳ trung bình là 29,5306 ngày, nên mười hai tháng dài khoảng 354,37 ngày. Như vậy là thiếu gần mười một ngày so với năm mặt trời dài 365,2422 ngày.\n\nPhần còn lại của quy tắc dựa vào Mặt Trời. Mười hai trung khí, trong đó có xuân phân, hạ chí, thu phân và đông chí, chia đều đường đi trong năm của Mặt Trời. Tháng chứa đông chí luôn là tháng 11. Từ đó, ta đếm từ tháng 11 này đến tháng 11 sau. Nếu có mười hai tháng thì không phải thêm gì. Nếu có mười ba tháng thì năm ấy nhuận: tháng đầu tiên sau đông chí không chứa trung khí là tháng nhuận, và nó mang số của tháng liền trước. Bảy tháng nhuận trong 19 năm gần như lấp đầy khoảng lệch, vì 235 tháng âm dài gần bằng 19 năm mặt trời. Chu kỳ này chỉ là gần đúng, nên lịch hiện đại tính trực tiếp từng ngày sóc và từng trung khí.\n\nNgày trên lịch còn tùy múi giờ. Việt Nam dùng UTC+7, Trung Quốc dùng UTC+8. Sóc mở đầu năm âm lịch 2007 rơi vào 23 giờ 14 phút ở Hà Nội, lúc ấy ở Bắc Kinh đã là 0 giờ 14 phút hôm sau. Vì thế Tết năm 2007 của ta là ngày 17 tháng 2, còn Tết Trung Quốc là ngày 18. Khoảng lệch một ngày ấy sẽ lặp lại vào năm 2030 và 2053.\n\nNăm 1985, hai bên lệch nhau cả tháng. Đông chí tháng 12 năm 1984 rơi vào 23 giờ 22 phút ngày 21 ở Hà Nội, tức 0 giờ 22 phút ngày 22 ở Bắc Kinh. Đúng ngày 22 cũng có sóc. Vậy là ở Trung Quốc, đông chí thuộc về tháng vừa bắt đầu hôm đó. Còn ở Việt Nam, đông chí thuộc về tháng vừa kết thúc. Ta ăn Tết ngày 21 tháng 1, Trung Quốc ngày 20 tháng 2. Mùa xuân năm ấy, lịch Việt Nam thêm một tháng nhuận và hai lịch lại khớp nhau.\n\nChẳng ai bất đồng về Mặt Trăng cả. Những lần sát nút như thế cho thấy vì sao người làm lịch cần số liệu thật chính xác: chỉ vài phút quanh nửa đêm cũng có thể dời cả một tháng.",
         keyTakeaways: [
-          "Ngày sóc là hội sóc đổi sang múi giờ dân sự.",
-          "Tháng nhuận được đặt bằng quy tắc tiết khí.",
-          "Chu kỳ 19 năm chỉ xấp xỉ, lịch thiên văn sửa lại.",
+          "Ngày sóc là lúc Mặt Trăng và Mặt Trời giao hội, tính theo múi giờ của từng nước.",
+          "Tháng nhuận được xác định bằng quy tắc trung khí.",
+          "Chu kỳ 19 năm chỉ gần đúng, nên phải tính lại bằng số liệu thiên văn.",
         ],
-        didYouKnow: "Tháng giao hội trung bình 29,530588 ngày, nhưng tuần trăng thật lệch nhau hàng giờ.",
+        didYouKnow: "Tháng âm trung bình dài 29,530588 ngày, nhưng từng tháng có thể dài ngắn hơn vài giờ.",
         quiz: {
-          question: "Vì sao Tết có thể khác ngày dân sự giữa Việt Nam và Trung Quốc?",
+          question: "Vì sao Tết ở Việt Nam và Trung Quốc có thể rơi vào hai ngày khác nhau?",
           choices: [
             "Mặt Trăng bỏ một ngày",
-            "Sóc có thể rơi vào ngày địa phương khác ở UTC+7 và UTC+8",
+            "Sóc có thể rơi vào hai ngày khác nhau theo giờ UTC+7 và UTC+8",
             "Việt Nam chỉ dùng lịch dương",
           ],
           correctIndex: 1,
-          explanation: "Cùng một hội sóc có thể thuộc hai ngày địa phương khác nhau.",
+          explanation: "Cùng một thời điểm sóc có thể thuộc hai ngày khác nhau ở hai múi giờ.",
         },
         previewQuestion: "Tiết khí quyết định tháng nhuận thế nào?",
         openQuestions: [
-          "Phần mềm nên ghi lại đổi quy tắc tháng nhuận lịch sử thế nào?",
-          "Công cụ công cộng nào hiện tiết khí cạnh ngày âm cho nhà nông tốt nhất?",
-          "Tranh luận giây nhuận và múi giờ sẽ ảnh hưởng ngày sóc dân sự tương lai ra sao?",
+          "Phần mềm lịch nên ghi lại những lần thay đổi quy tắc tháng nhuận trong lịch sử thế nào?",
+          "Công cụ nào giúp nhà nông xem tiết khí bên cạnh ngày âm thuận tiện nhất?",
+          "Những tranh luận về giây nhuận và múi giờ sẽ ảnh hưởng đến ngày sóc trong tương lai ra sao?",
         ],
       },
     },

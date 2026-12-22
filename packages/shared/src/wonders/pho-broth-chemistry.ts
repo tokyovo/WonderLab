@@ -32,8 +32,8 @@ export const phoBrothChemistry = defineWonder({
   story: [
     { icon: "🦴", title: t("Ropes in the bones", "Dây thừng trong xương"), body: t("Bones hold collagen, which is built like tiny twisted ropes. Hours of gentle heat untwist them into long strands of gelatin.", "Xương có collagen, giống những sợi dây thừng tí hon xoắn chặt. Ninh nhỏ lửa nhiều giờ, chúng bung ra thành những sợi gelatin dài.") },
     { icon: "🍮", title: t("A net for water", "Tấm lưới giữ nước"), body: t("As the broth gets cold, the strands tangle into a net that traps water. That's jelly! A real broth needs hours in the fridge to set.", "Khi nước dùng lạnh đi, các sợi rối vào nhau thành tấm lưới giữ nước. Thế là thành thạch! Nước phở thật cần vài giờ trong tủ lạnh mới đông.") },
-    { icon: "👅", title: t("It melts on your tongue", "Tan ngay trên lưỡi"), body: t("This jelly melts at about 34 °C. Your mouth is a little warmer than that. So warm broth feels silky, and cold broth jelly melts on your tongue.", "Loại thạch này tan ở khoảng 34 °C, mà miệng bạn ấm hơn thế một chút. Vì vậy nước dùng ấm thì sánh mượt, còn thạch lạnh thì tan ngay trên lưỡi.") },
-    { icon: "🫧", title: t("Slow bubbles, clear soup", "Sôi nhẹ, nước trong"), body: t("A wild boil smashes clumps into tiny bits that make the soup cloudy. Phở cooks keep the bubbles gentle. Star anise, cinnamon, charred onion and ginger bring the smell.", "Sôi mạnh đánh cặn vỡ thành hạt li ti, làm nước đục. Vì thế người nấu phở để nồi sôi nhẹ. Hoa hồi, quế, hành và gừng nướng thì tạo mùi thơm.") },
+    { icon: "👅", title: t("It melts on your tongue", "Tan ngay trên lưỡi"), body: t("By about 34 °C this jelly has melted. Your mouth is a little warmer than that. So warm broth feels silky, and cold broth jelly melts on your tongue. (The lab's temperatures are rounded.)", "Đến khoảng 34 °C là loại thạch này tan hết, mà miệng bạn ấm hơn thế một chút. Vì vậy nước dùng ấm thì sánh mượt, còn thạch lạnh thì tan ngay trên lưỡi. (Nhiệt độ trong trò chơi được làm tròn.)") },
+    { icon: "🫧", title: t("Slow bubbles, clear soup", "Sôi nhẹ, nước trong"), body: t("A wild boil smashes clumps into tiny bits that make the soup cloudy. Phở cooks keep the bubbles gentle and skim off the foam. Star anise, cinnamon, charred onion and ginger bring the smell.", "Sôi mạnh đánh cặn vỡ thành hạt li ti, làm nước đục. Vì thế người nấu phở để nồi sôi nhẹ và hớt bọt. Hoa hồi, quế, hành và gừng nướng thì tạo mùi thơm.") },
   ],
   prove: [
     {
@@ -50,7 +50,7 @@ export const phoBrothChemistry = defineWonder({
     },
   ],
   badge: t("Broth Scientist", "Nhà khoa học nồi phở"),
-  together: t("Ask a grown-up to chill a bowl of bone broth overnight. Tip it gently in the morning. Does it wobble? A grown-up can warm it back into soup.", "Nhờ người lớn để một bát nước hầm xương trong tủ lạnh qua đêm. Sáng ra, nghiêng nhẹ cái bát. Nó có rung rinh không? Người lớn có thể hâm nóng cho nó lỏng lại."),
+  together: t("Ask a grown-up to chill a bowl of rich, long-cooked bone broth overnight. Tip it gently in the morning. Does it wobble? A grown-up can warm it back into soup.", "Nhờ người lớn để một bát nước hầm xương thật đậm trong tủ lạnh qua đêm. Sáng ra, nghiêng nhẹ cái bát. Nó có rung rinh không? Người lớn có thể hâm nóng cho nó lỏng lại."),
   sources: [
     { title: "America's Test Kitchen: Three Routes to Clear Broth", url: "https://www.americastestkitchen.com/how-tos/13814-three-routes-to-clear-broth" },
     { title: "Kvalifood: Gelatin Gels", url: "https://kvalifood.com/wiki/gelatin-gels/" },

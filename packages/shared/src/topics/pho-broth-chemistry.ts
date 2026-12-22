@@ -38,7 +38,7 @@ export const phoBrothChemistry = defineTopic({
       },
       explanation: {
         en: "A tough protein in bones and connective tissue that becomes gelatin in broth.",
-        vi: "Protein dai trong xương và mô liên kết, thành gelatin trong nước dùng.",
+        vi: "Loại protein dai trong xương, gân và da, khi ninh lâu sẽ thành gelatin.",
       },
     },
     {
@@ -48,8 +48,8 @@ export const phoBrothChemistry = defineTopic({
         vi: "gelatin",
       },
       explanation: {
-        en: "The melt-in-the-mouth thickener you feel when broth cools.",
-        vi: "Chất làm sánh tan trong miệng khi nước dùng nguội.",
+        en: "A protein that makes broth silky when warm and jelly-like when cold.",
+        vi: "Loại protein làm nước dùng sánh khi ấm và đông như thạch khi lạnh.",
       },
     },
     {
@@ -60,7 +60,7 @@ export const phoBrothChemistry = defineTopic({
       },
       explanation: {
         en: "Browning reactions between sugars and amino acids that build roasted aroma.",
-        vi: "Phản ứng nâu hóa giữa đường và amino acid tạo hương rang.",
+        vi: "Phản ứng giữa đường và amino acid khi nướng, rang, làm thức ăn ngả nâu và dậy mùi thơm.",
       },
     },
     {
@@ -71,7 +71,7 @@ export const phoBrothChemistry = defineTopic({
       },
       explanation: {
         en: "Small molecules from spices and browning that you smell as phở.",
-        vi: "Phân tử nhỏ từ gia vị và nâu hóa mà bạn ngửi thành mùi phở.",
+        vi: "Những phân tử nhỏ từ gia vị và đồ nướng, bay tới mũi thành mùi phở.",
       },
     },
   ],
@@ -81,8 +81,8 @@ export const phoBrothChemistry = defineTopic({
       reality: "Cloudiness can come from emulsified fat and proteins. Clear broth is a style choice after skimming, not the only sign of good chemistry.",
     },
     vi: {
-      myth: "Nước phở đục nghĩa là người nấu làm sai.",
-      reality: "Độ đục có thể đến từ mỡ và protein nhũ hóa. Nước trong là lựa chọn phong cách sau khi hớt, không phải dấu hiệu hóa học tốt duy nhất.",
+      myth: "Nước phở đục nghĩa là người nấu đã làm sai.",
+      reality: "Nước đục có thể do mỡ và protein tan thành hạt li ti. Nhiều người thích nước trong nên hớt bọt kỹ, nhưng nước trong không phải là dấu hiệu duy nhất của nồi phở ngon.",
     },
   },
   prediction: {
@@ -97,14 +97,14 @@ export const phoBrothChemistry = defineTopic({
       explanation: "Long simmering turns collagen into gelatin.",
     },
     vi: {
-      question: "Đoán trước: điều gì làm nước phở sánh?",
+      question: "Đoán trước: điều gì làm nước phở sánh mượt?",
       choices: [
         "Chỉ muối",
         "Collagen thành gelatin",
         "Màu thực phẩm",
       ],
       correctIndex: 1,
-      explanation: "Ninh lâu biến collagen thành gelatin.",
+      explanation: "Ninh lâu, collagen trong xương biến thành gelatin.",
     },
   },
   coReadPrompts: {
@@ -114,9 +114,9 @@ export const phoBrothChemistry = defineTopic({
       "What happens to broth if you cool a spoonful?",
     ],
     vi: [
-      "Khi tô phở tới, con ngửi thấy gì trước?",
-      "Vì sao rang gia vị trước khi cho vào nồi?",
-      "Nếu để nguội một thìa nước dùng thì sao?",
+      "Khi bát phở được bưng ra, con ngửi thấy mùi gì trước tiên?",
+      "Vì sao phải rang gia vị trước khi cho vào nồi?",
+      "Nếu để một thìa nước dùng thật nguội thì sao?",
     ],
   },
   content: {
@@ -124,7 +124,7 @@ export const phoBrothChemistry = defineTopic({
       kids: {
         title: "The chemistry of phở broth",
         dek: "Bones, time, and toasted spices turn water into phở.",
-        body: "Phở broth starts with bones, meat, water, and spices such as star anise, cinnamon, and charred onion and ginger. The pot simmers for hours.\n\nBones hold a protein called collagen. Heat and time turn collagen into gelatin, which makes the broth feel silky. Toasting spices wakes up smells. Browning onion and ginger adds a roasted aroma. A good bowl is chemistry you can taste. Home cooks, including many Vietnamese grandmothers, have tuned that chemistry by smell and patience.",
+        body: "Phở broth starts with bones, meat, water, and spices such as star anise, cinnamon, and charred onion and ginger. Many cooks add black cardamom too. The pot simmers for hours.\n\nBones hold a protein called collagen. Heat and time turn collagen into gelatin, which makes the broth feel silky. Toasting spices wakes up smells. Browning onion and ginger adds a roasted aroma. A good bowl is chemistry you can taste. Home cooks, including many Vietnamese grandmothers, have tuned that chemistry by smell and patience.",
         keyTakeaways: [
           "Bones give collagen that becomes gelatin.",
           "Toasted spices and charred onion make aroma.",
@@ -178,18 +178,18 @@ export const phoBrothChemistry = defineTopic({
         tryAtHome: {
           title: "Gelatin in cold broth or jelly",
           materials: [
-            "A little plain gelatin dessert or leftover broth",
+            "A little gelatin jelly (not agar) or leftover rich broth",
           ],
           steps: [
             "Chill the jelly or broth.",
-            "Warm a spoonful. Gelatin melts, showing why hot phở is liquid and cold broth can set.",
+            "With a grown-up, warm a spoonful. Gelatin melts, showing why hot phở is liquid and cold broth can set.",
           ],
         },
       },
       adult: {
         title: "Phở broth: collagen, spices, and Maillard aromatics",
         dek: "A kitchen reaction network of extraction, hydrolysis, and browning.",
-        body: "Phở broth is a controlled extraction. Water, held just below a boil, pulls minerals, proteins, and gelatin from bones while spices release hydrophobic aroma compounds into fat and steam. Collagen hydrolysis is slow; time matters more than violent boiling. Skimming removes coagulated proteins that would otherwise cloud the pot.\n\nMaillard chemistry begins when onion and ginger are charred: reducing sugars and amino acids form brown polymers and hundreds of aroma molecules. Star anise and cinnamon add terpenes and aldehydes that survive simmering better than delicate herbs. Umami comes from amino acids and nucleotides in meat and fish sauce. Regional styles differ in clarity and spice balance, but the core chemistry is shared. A good broth is technique plus molecules.",
+        body: "Phở broth is a controlled extraction. Many cooks first blanch the bones and throw that water away. Then fresh water, held just below a boil, pulls minerals, proteins, and gelatin from bones while spices release hydrophobic aroma compounds into fat and steam. Collagen hydrolysis is slow; time matters more than violent boiling. Skimming removes coagulated proteins that would otherwise cloud the pot.\n\nMaillard chemistry begins when onion and ginger are charred: reducing sugars and amino acids form brown polymers and hundreds of aroma molecules. Star anise and cinnamon add aroma compounds that survive simmering better than those of delicate herbs. Umami comes from amino acids and nucleotides in meat and fish sauce. Regional styles differ in clarity and spice balance, but the core chemistry is shared. A good broth is technique plus molecules.",
         keyTakeaways: [
           "Gentle heat extracts gelatin without excessive emulsification.",
           "Charring builds Maillard aromatics.",
@@ -239,116 +239,116 @@ export const phoBrothChemistry = defineTopic({
     vi: {
       kids: {
         title: "Hóa học nước dùng phở",
-        dek: "Xương, thời gian, và gia vị rang biến nước thành phở.",
-        body: "Nước phở bắt đầu từ xương, thịt, nước, và gia vị như hoa hồi, quế, hành với gừng nướng. Nồi ninh nhiều giờ.\n\nXương giữ một protein gọi là collagen. Nhiệt và thời gian biến collagen thành gelatin, làm nước dùng sánh. Rang gia vị đánh thức mùi. Nướng hành và gừng thêm hương rang. Một tô ngon là hóa học có thể nếm. Người nấu nhà, trong đó có nhiều người bà Việt Nam, đã chỉnh hóa học ấy bằng mũi và sự kiên nhẫn.",
+        dek: "Xương, thời gian và gia vị rang thơm biến nước thành nước phở.",
+        body: "Nồi nước phở bắt đầu từ xương, thịt, nước và các gia vị như hoa hồi, quế, cùng hành và gừng nướng. Nhiều người còn cho thêm thảo quả. Nồi nước được ninh nhỏ lửa suốt nhiều giờ.\n\nTrong xương có một loại protein tên là collagen. Ninh lâu, collagen biến thành gelatin, làm nước dùng sánh mượt. Rang gia vị thì mùi thơm bay ra. Hành và gừng nướng xém cho thêm mùi thơm nồng ấm. Một bát phở ngon chính là hóa học mà bạn nếm được. Bao người nấu phở ở nhà, trong đó có rất nhiều bà nội, bà ngoại, đã nấu nên vị ngon ấy bằng chiếc mũi tinh và lòng kiên nhẫn.",
         keyTakeaways: [
-          "Xương cho collagen rồi thành gelatin.",
-          "Gia vị rang và hành nướng tạo hương.",
-          "Ninh lâu dựng nước dùng.",
+          "Xương có collagen, ninh lâu thành gelatin.",
+          "Gia vị rang cùng hành, gừng nướng tạo mùi thơm.",
+          "Ninh lâu mới có nồi nước dùng ngon.",
         ],
-        didYouKnow: "Nếu nước dùng hơi rung khi nguội, gelatin đang làm việc.",
+        didYouKnow: "Nước dùng để lạnh mà rung rinh là nhờ có gelatin đấy.",
         quiz: {
-          question: "Điều gì làm nước phở sánh?",
+          question: "Điều gì làm nước phở sánh mượt?",
           choices: [
             "Chỉ ớt",
             "Gelatin từ collagen",
             "Đá viên",
           ],
           correctIndex: 1,
-          explanation: "Collagen thành gelatin khi ninh lâu.",
+          explanation: "Khi ninh lâu, collagen biến thành gelatin.",
         },
-        previewQuestion: "Trong xương, cái gì làm nước dùng sánh?",
+        previewQuestion: "Trong xương có gì làm nước dùng sánh mượt?",
         tryAtHome: {
-          title: "Rang một gia vị và ngửi",
+          title: "Rang gia vị rồi ngửi",
           materials: [
             "Một thanh quế hoặc hoa hồi",
             "Một chảo khô",
           ],
           steps: [
             "Ngửi gia vị lúc nguội.",
-            "Nhờ người lớn rang nhẹ rồi ngửi lại. Nhiệt giải phóng hợp chất thơm.",
+            "Nhờ người lớn rang nhẹ rồi ngửi lại. Hơi nóng làm mùi thơm tỏa ra.",
           ],
         },
       },
       explorer: {
         title: "Collagen, gelatin, và hương gia vị",
-        dek: "Thủy phân, chiết, và nâu hóa Maillard trong một nồi.",
-        body: "Collagen là protein xoắn ba. Ninh thủy phân nó thành gelatin, tan ra và làm đặc chất lỏng khi nguội. Xương và mô liên kết là nguồn giàu. Sôi bùng có thể nhũ hóa mỡ và làm đục; lửa lim dim giữ trong hơn.\n\nGia vị góp tinh dầu bay hơi, như anethole từ hoa hồi và cinnamaldehyde từ quế. Gừng còn có gingerol, chất tạo vị cay nồng chứ không tạo mùi. Nướng hành gừng tạo sản phẩm Maillard và nốt khói. Nước mắm thêm amino acid và muối, đẩy vị umami. Hóa học phở là chiết cộng nâu hóa, không phải một bột bí mật.",
+        dek: "Thủy phân, chiết và phản ứng Maillard trong cùng một nồi.",
+        body: "Collagen là loại protein gồm ba chuỗi xoắn vào nhau. Ninh lâu làm collagen thủy phân thành gelatin. Gelatin tan vào nước và làm nước dùng đặc lại khi nguội. Xương, gân và da có rất nhiều collagen. Đun sôi sùng sục có thể đánh mỡ tan thành hạt li ti và làm nước đục; để lửa liu riu thì nước trong hơn.\n\nGia vị góp tinh dầu dễ bay hơi, như anethole trong hoa hồi và cinnamaldehyde trong quế. Gừng còn có gingerol, chất tạo vị cay nồng chứ không tạo mùi. Nướng hành và gừng sinh ra các chất thơm của phản ứng Maillard và chút mùi khói. Nước mắm thêm amino acid và muối, làm vị đậm đà hơn. Bí quyết hóa học của phở là chiết và nướng, chứ không phải một loại bột bí mật nào.",
         keyTakeaways: [
-          "Ninh thủy phân collagen thành gelatin.",
-          "Tinh dầu gia vị mang phần lớn hương.",
-          "Nướng tạo vị Maillard và khói.",
+          "Ninh lâu làm collagen thủy phân thành gelatin.",
+          "Tinh dầu trong gia vị tạo nên phần lớn mùi thơm.",
+          "Nướng tạo mùi thơm Maillard và chút mùi khói.",
         ],
-        didYouKnow: "Gelatin tan gần nhiệt độ cơ thể, nên nước dùng sánh trong miệng.",
+        didYouKnow: "Thạch gelatin tan ở gần nhiệt độ cơ thể, nên nước dùng cho cảm giác sánh mượt trong miệng.",
         quiz: {
-          question: "Ninh làm gì với collagen?",
+          question: "Ninh lâu làm gì với collagen?",
           choices: [
             "Biến thành muối",
-            "Thủy phân thành gelatin",
-            "Làm đông",
+            "Thủy phân nó thành gelatin",
+            "Làm nó đông đá",
           ],
           correctIndex: 1,
-          explanation: "Nhiệt và thời gian chuyển collagen thành gelatin tan.",
+          explanation: "Nhiệt và thời gian biến collagen thành gelatin tan trong nước.",
         },
-        previewQuestion: "Vì sao sôi mạnh thường làm đục nồi?",
+        previewQuestion: "Vì sao đun sôi mạnh thường làm nước dùng bị đục?",
         tryAtHome: {
           title: "Gelatin trong nước dùng hoặc thạch",
           materials: [
-            "Một ít thạch gelatin hoặc nước dùng còn lại",
+            "Một ít thạch làm từ gelatin (không phải thạch rau câu) hoặc nước dùng đậm còn lại",
           ],
           steps: [
-            "Làm lạnh thạch hoặc nước dùng.",
-            "Hâm một thìa. Gelatin tan, cho thấy phở nóng là lỏng còn nước dùng nguội có thể đông.",
+            "Để thạch hoặc nước dùng trong tủ lạnh.",
+            "Cùng người lớn hâm nóng một thìa. Gelatin tan ra, nên phở nóng thì lỏng, còn nước dùng lạnh có thể đông lại.",
           ],
         },
       },
       adult: {
         title: "Nước phở: collagen, gia vị, và hương Maillard",
-        dek: "Mạng phản ứng bếp của chiết, thủy phân, và nâu hóa.",
-        body: "Nước phở là phép chiết có kiểm soát. Nước giữ dưới sôi kéo khoáng, protein và gelatin từ xương trong khi gia vị nhả hợp chất thơm kỵ nước vào mỡ và hơi. Thủy phân collagen chậm; thời gian quan trọng hơn sôi dữ. Hớt bọt lấy protein đông tụ vốn làm đục nồi.\n\nHóa học Maillard bắt đầu khi hành và gừng được nướng: đường khử và amino acid tạo polymer nâu và hàng trăm phân tử hương. Hoa hồi và quế thêm terpene và aldehyde chịu ninh tốt hơn rau thơm mỏng. Umami đến từ amino acid và nucleotide trong thịt và nước mắm. Phong cách vùng khác nhau về độ trong và cân gia vị, nhưng hóa học lõi thì chung. Nồi nước dùng ngon là kỹ thuật cộng với phân tử.",
+        dek: "Chiết, thủy phân và phản ứng Maillard cùng diễn ra trong bếp.",
+        body: "Nấu nước phở là một phép chiết có kiểm soát. Nhiều người chần xương trước rồi đổ nước ấy đi. Sau đó, nước sạch được giữ ngay dưới điểm sôi để lấy khoáng, protein và gelatin từ xương, trong khi gia vị nhả các chất thơm kỵ nước vào mỡ và hơi nước. Collagen thủy phân chậm, nên thời gian quan trọng hơn lửa lớn. Hớt bọt là lấy đi phần protein đông lại, vốn sẽ làm nước đục.\n\nPhản ứng Maillard bắt đầu khi nướng hành và gừng: đường khử và amino acid tạo thành những polymer màu nâu và hàng trăm phân tử thơm. Hoa hồi và quế thêm những chất thơm chịu được ninh lâu hơn các loại rau thơm. Vị ngọt đậm đà (umami) đến từ amino acid và nucleotide trong thịt và nước mắm. Mỗi vùng miền có cách nêm gia vị và độ trong khác nhau, nhưng phần hóa học cốt lõi thì giống nhau. Nồi nước dùng ngon là nhờ cả tay nghề lẫn các phân tử.",
         keyTakeaways: [
-          "Lửa dịu chiết gelatin mà không nhũ hóa quá mức.",
-          "Nướng dựng hương Maillard.",
-          "Muối và amino acid umami hoàn tất vị mặn ngọt.",
+          "Lửa nhỏ chiết được gelatin mà không làm mỡ tan quá nhiều vào nước.",
+          "Nướng hành và gừng tạo mùi thơm Maillard.",
+          "Muối và amino acid làm vị nước dùng thêm đậm đà.",
         ],
-        didYouKnow: "Phân tử hương chính của hoa hồi, anethole, cũng làm một số rượu mùi hồi.",
+        didYouKnow: "Anethole, chất thơm chính của hoa hồi, cũng tạo mùi đặc trưng cho một số loại rượu mùi.",
         quiz: {
-          question: "Nhiều hương rang của phở bắt đầu từ đâu?",
+          question: "Nhiều mùi thơm nướng của phở bắt đầu từ đâu?",
           choices: [
             "Trong xô đá",
-            "Khi nướng hành và gừng",
+            "Từ lúc nướng hành và gừng",
             "Chỉ từ bánh phở",
           ],
           correctIndex: 1,
-          explanation: "Phản ứng Maillard lúc nướng tạo hợp chất hương rang.",
+          explanation: "Phản ứng Maillard khi nướng tạo ra các chất có mùi thơm nướng.",
         },
-        previewQuestion: "Vì sao thời gian quan trọng hơn sôi bùng?",
+        previewQuestion: "Vì sao thời gian quan trọng hơn đun sôi sùng sục?",
       },
       deep_dive: {
-        title: "Nước dùng như hệ keo, dịch thủy phân, và không gian hương",
-        dek: "Mạng gelatin, nhũ tương, và phân bố chất bay hơi.",
+        title: "Nước dùng: hệ keo, dịch thủy phân và làn hơi thơm",
+        dek: "Mạng lưới gelatin, nhũ tương và nơi các chất thơm trú ngụ.",
         body: "Nước dùng nóng là một hệ keo loãng, gồm các chuỗi gelatin, giọt mỡ li ti và khoáng hòa tan. Gelatin vốn là collagen, một sợi gồm ba chuỗi protein xoắn vào nhau. Nhiệt phá các liên kết giữ sợi xoắn, và những chuỗi rời ra tan vào nước. Khi nước dùng nguội, từng đoạn chuỗi xoắn lại và nối thành mạng lưới. Vì thế nước dùng đậm có thể đông lại, và chỉ cần hâm nóng là tan ra. Gel từ gelatin động vật có vú tan ở khoảng 22 đến 34 °C, thấp hơn thân nhiệt.\n\nNinh lâu hơn chưa chắc đã tốt hơn. Trong một nghiên cứu, xương bò được nấu bằng nồi áp suất ở 105 đến 120 °C. Lượng collagen trong nước tăng suốt bốn giờ đầu, rồi đến giờ thứ sáu lại giảm, có lẽ vì đun quá lâu cắt chuỗi thành những mẩu nhỏ. Nồi phở để hở không nóng đến thế, nên không thể áp dụng y nguyên số giờ này. Phòng thí nghiệm theo dõi quá trình ấy qua hydroxyproline, một amino acid dùng làm dấu hiệu của collagen.\n\nNước trong hay đục tùy vào cỡ giọt mỡ và các cụm protein. Sôi bùng đánh mỡ thành những giọt nhỏ, protein bọc quanh chúng và giữ cho nước đục như sữa. Với nước dùng xương gà, nhũ tương bền nhất sau 180 phút nấu. Đến phút 210, các hạt lại to dần lên.\n\nMùi thơm là chuyện các phân tử nằm ở đâu. Mỡ là kho chứa nhiều phân tử thơm, còn những phân tử khác bay theo hơi nước. Phản ứng Maillard tạo ra pyrazine và furan, có mùi rang và mùi hạt bùi. Mỡ phân hủy tạo ra aldehyde và ketone. Gia vị góp phần của mình, chẳng hạn anethole, mùi đặc trưng của hoa hồi. Nhà hóa học tách chúng bằng sắc ký khí, nhưng một danh sách phân tử thì chưa phải là hương vị.\n\nCòn nhiều điều chưa rõ. Chính nhóm nghiên cứu xương bò cho rằng gia vị là việc cần làm tiếp, mà phở thì không thể thiếu gia vị. Nồi áp suất cũng chưa có lời kết. Nó hay bị chê là làm mất mùi, nhưng một nghiên cứu về nước xương cá lại thấy hợp chất tạo hương phong phú nhất khi chiên xương trước rồi nấu áp suất. Điều đó có đúng với hoa hồi và gừng nướng hay không thì phải thử riêng.",
         keyTakeaways: [
-          "Kết cấu nước dùng là hóa học gelatin cộng vật lý nhũ tương.",
-          "Hương phụ thuộc độ bay hơi và phân bố vào mỡ.",
-          "Phản ứng nâu hóa tạo cả họ nốt rang.",
+          "Độ sánh của nước dùng là hóa học gelatin cộng với vật lý nhũ tương.",
+          "Mùi thơm phụ thuộc vào việc chất thơm dễ bay hơi hay dễ tan trong mỡ.",
+          "Phản ứng Maillard tạo ra cả một họ mùi thơm nướng.",
         ],
         didYouKnow: "Phép thử hydroxyproline có thể ước lượng gelatin từ collagen trong nước dùng.",
         quiz: {
-          question: "Điều gì làm nước dùng đậm nguội đông lại?",
+          question: "Điều gì làm nước dùng đậm đông lại khi để lạnh?",
           choices: [
             "Chỉ tinh thể muối",
             "Mạng gelatin",
             "Chỉ tinh bột bánh",
           ],
           correctIndex: 1,
-          explanation: "Gelatin tạo gel thuận nghịch nhiệt khi nước dùng nguội.",
+          explanation: "Khi nước dùng nguội, gelatin tạo thành gel; hâm nóng thì gel lại tan ra.",
         },
-        previewQuestion: "Nồi áp suất làm nhạt mùi nước dùng, hay giữ được mùi?",
+        previewQuestion: "Nồi áp suất làm nước dùng mất mùi thơm, hay giữ được mùi?",
         openQuestions: [
-          "Áp suất và thời gian đánh đổi hiệu suất gelatin với mất chất bay hơi thế nào?",
-          "Nhiệt nướng nào tối đa nốt Maillard mong muốn mà không đắng?",
-          "Hội đồng cảm quan nhanh cộng GC-MS có lập bản đồ phong cách phở vùng mà không làm phẳng chúng không?",
+          "Nấu bằng áp suất hay ninh lâu: được bao nhiêu gelatin và mất bao nhiêu mùi thơm?",
+          "Nướng ở nhiệt độ nào thì thơm nhất mà không bị đắng?",
+          "Người nếm thử cùng máy phân tích mùi có thể ghi lại nét riêng của phở từng vùng mà không làm mất sự đa dạng ấy không?",
         ],
       },
     },
