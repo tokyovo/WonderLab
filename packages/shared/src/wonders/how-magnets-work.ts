@@ -46,7 +46,7 @@ export const howMagnetsWork = defineWonder({
       question: t("A magnet is too weak to lift a clip. What helps most?", "Nam châm chưa hút nổi chiếc kẹp. Cách nào giúp nhiều nhất?"),
       choices: [t("Move it much closer", "Đưa nó lại thật gần"), t("Paint it red", "Sơn nó màu đỏ"), t("Hold it very still for an hour", "Giữ yên nó một tiếng đồng hồ")],
       correct: 0,
-      why: t("Halve the distance and the pull grows by a lot more than double.", "Khoảng cách giảm một nửa thì lực hút tăng hơn gấp đôi nhiều."),
+      why: t("Halve the distance and the pull grows by a lot more than double.", "Lại gần thêm một nửa thì lực hút mạnh hơn gấp đôi rất nhiều."),
     },
     {
       question: t("You break a bar magnet in the middle. What do you get?", "Bạn bẻ đôi một thanh nam châm thẳng. Bạn được gì?"),

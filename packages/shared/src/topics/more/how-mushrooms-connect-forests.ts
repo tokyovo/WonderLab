@@ -174,8 +174,8 @@ export const howMushroomsConnectForests = defineTopic({
     vi: {
       kids: {
         title: "Dưới khu rừng, nấm làm gì?",
-        dek: "Ngay dưới chân con, những sợi nấm mảnh và rễ cây đang đổi quà cho nhau.",
-        body: "Cây nấm con thấy chỉ là một phần nhỏ của cơ thể nấm. Phần còn lại trốn trong đất, là những sợi mảnh hơn cả sợi tóc của con.\n\nMột số sợi nấm quấn quanh rễ cây. Thế là phiên chợ bắt đầu! Nấm mang nước và muối khoáng đến cho cây. Cây trả cho nấm đường làm ra từ lá.\n\nSợi nấm còn có thể chạm vào rễ của hai cây cùng lúc. Các cây có gửi thức ăn cho nhau theo lối đó không? Các nhà khoa học vẫn đang tìm hiểu. Chưa biết cũng là một điều thú vị mà!",
+        dek: "Ngay dưới chân bạn, những sợi nấm mảnh và rễ cây đang đổi quà cho nhau.",
+        body: "Cây nấm bạn thấy chỉ là một phần nhỏ của cơ thể nấm. Phần còn lại trốn trong đất, là những sợi mảnh hơn cả sợi tóc của bạn.\n\nMột số sợi nấm quấn quanh rễ cây. Thế là phiên chợ bắt đầu! Nấm mang nước và muối khoáng đến cho cây. Cây trả cho nấm đường làm ra từ lá.\n\nSợi nấm còn có thể chạm vào rễ của hai cây cùng lúc. Các cây có gửi thức ăn cho nhau theo lối đó không? Các nhà khoa học vẫn đang tìm hiểu. Chưa biết cũng là một điều thú vị mà!",
         keyTakeaways: ["Phần lớn cơ thể nấm là những sợi trốn trong đất.", "Nhiều cây dùng đường để đổi lấy nước và muối khoáng.", "Các nhà khoa học vẫn đang tìm hiểu xem có gì đi từ cây này sang cây khác."],
         didYouKnow: "Nấm không phải là cây xanh. Nấm không tự làm ra thức ăn từ ánh nắng được.",
         quiz: {

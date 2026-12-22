@@ -82,7 +82,7 @@ export const howLightningForms = defineTopic({
       explanation: "Sound needs about 3 seconds for each kilometer, so 6 seconds means about 2 km. That is close: be indoors.",
     },
     vi: {
-      question: "Đoán trước: con thấy chớp, 6 giây sau mới nghe tiếng sấm. Tia sét cách bao xa?",
+      question: "Đoán trước: bạn thấy chớp, 6 giây sau mới nghe tiếng sấm. Tia sét cách bao xa?",
       choices: ["Khoảng 6 km", "Khoảng 2 km", "Khoảng 60 km"],
       correctIndex: 1,
       explanation: "Âm thanh đi mỗi kilômét mất khoảng 3 giây, nên 6 giây là khoảng 2 km. Như vậy là gần, cần ở trong nhà.",
@@ -215,7 +215,7 @@ export const howLightningForms = defineTopic({
       kids: {
         title: "Tia sét là gì?",
         dek: "Các hạt băng va nhau trong mây và tạo ra một tia lửa điện khổng lồ.",
-        body: "Sét là một tia lửa điện khổng lồ. Nó bắt đầu ở tít trên cao trong đám mây dông, nơi lạnh cóng ngay cả giữa mùa hè.\n\nGió đưa những hạt băng tí hon bay lên. Chúng va vào những viên băng xốp to hơn. Mỗi cú va truyền đi một chút điện. Dần dần, đám mây chứa đầy điện, và xoẹt! Một tia lửa phóng ra.\n\nKhông khí nóng bung ra thật nhanh. Tiếng động ấy là sấm.\n\nKhi nghe sấm, con hãy vào nhà kiên cố hoặc ngồi trong ô tô đóng kín cửa. Đừng đứng dưới gốc cây. Ở trong nhà, con được an toàn và có thể lắng nghe cơn dông.",
+        body: "Sét là một tia lửa điện khổng lồ. Nó bắt đầu ở tít trên cao trong đám mây dông, nơi lạnh cóng ngay cả giữa mùa hè.\n\nGió đưa những hạt băng tí hon bay lên. Chúng va vào những viên băng xốp to hơn. Mỗi cú va truyền đi một chút điện. Dần dần, đám mây chứa đầy điện, và xoẹt! Một tia lửa phóng ra.\n\nKhông khí nóng bung ra thật nhanh. Tiếng động ấy là sấm.\n\nKhi nghe sấm, bạn hãy vào nhà kiên cố hoặc ngồi trong ô tô đóng kín cửa. Đừng đứng dưới gốc cây. Ở trong nhà, bạn được an toàn và có thể lắng nghe cơn dông.",
         keyTakeaways: [
           "Sét là một tia lửa điện khổng lồ.",
           "Các hạt băng va nhau làm đám mây chứa đầy điện.",
@@ -223,10 +223,10 @@ export const howLightningForms = defineTopic({
         ],
         didYouKnow: "Sét làm không khí quanh nó nóng gấp khoảng năm lần bề mặt Mặt Trời, nhưng chỉ trong chớp mắt.",
         quiz: {
-          question: "Khi nghe tiếng sấm, con nên đi đâu?",
+          question: "Khi nghe tiếng sấm, bạn nên đi đâu?",
           choices: ["Ra dưới gốc cây to", "Xuống ao", "Vào nhà kiên cố"],
           correctIndex: 2,
-          explanation: "Nhà kiên cố giữ con an toàn. Gốc cây và ao hồ thì không.",
+          explanation: "Nhà kiên cố giữ bạn an toàn. Gốc cây và ao hồ thì không.",
         },
         previewQuestion: "Chuyện gì đang diễn ra bên trong đám mây dông?",
         tryAtHome: {

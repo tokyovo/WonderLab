@@ -216,7 +216,7 @@ export const howMountainsGrow = defineTopic({
       kids: {
         title: "Núi cao lên như thế nào?",
         dek: "Hai mảng đất ép vào nhau, mặt đất nhăn lại và nhô lên.",
-        body: "Con thử đẩy hai đầu chiếc khăn vào giữa xem. Khăn nhăn lại và nhô lên. Nhiều ngọn núi được tạo ra giống như thế đấy!\n\nLớp vỏ đá của Trái Đất gồm nhiều mảnh lớn gọi là mảng. Chúng nhích đi rất chậm, chậm như móng tay con mọc. Khi hai vùng đất gặp nhau, đá bị ép, gấp lại rồi chồng lên nhau. Sau hàng triệu năm, một ngọn núi cao hiện ra.\n\nNhưng mưa, băng và sông lại làm ngược lại. Chúng mang ngọn núi đi, từng hạt cát một.\n\nVì thế, núi luôn thay đổi, dù nhìn cứ như đứng yên.",
+        body: "Bạn thử đẩy hai đầu chiếc khăn vào giữa xem. Khăn nhăn lại và nhô lên. Nhiều ngọn núi được tạo ra giống như thế đấy!\n\nLớp vỏ đá của Trái Đất gồm nhiều mảnh lớn gọi là mảng. Chúng nhích đi rất chậm, chậm như móng tay bạn mọc. Khi hai vùng đất gặp nhau, đá bị ép, gấp lại rồi chồng lên nhau. Sau hàng triệu năm, một ngọn núi cao hiện ra.\n\nNhưng mưa, băng và sông lại làm ngược lại. Chúng mang ngọn núi đi, từng hạt cát một.\n\nVì thế, núi luôn thay đổi, dù nhìn cứ như đứng yên.",
         keyTakeaways: [
           "Vỏ Trái Đất gồm những mảnh lớn biết di chuyển.",
           "Khi hai vùng đất ép vào nhau, đá gấp lại và nhô lên.",
@@ -236,7 +236,7 @@ export const howMountainsGrow = defineTopic({
           steps: [
             "Ép đất nặn thành ba lớp phẳng rồi xếp chồng lên nhau.",
             "Đặt mỗi đầu một chiếc hộp và từ từ đẩy vào giữa.",
-            "Nhìn từ bên cạnh. Con có thấy các lớp cong lên không? Đá trong núi thật cũng cong như vậy.",
+            "Nhìn từ bên cạnh. Bạn có thấy các lớp cong lên không? Đá trong núi thật cũng cong như vậy.",
           ],
         },
       },
