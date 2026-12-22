@@ -1,8 +1,11 @@
 import { range, type Engine, type Text } from "./types.ts";
 
 // Choose an environment and let generations pass. The best suited kinds take over.
+export type GrowArt = "moth-pale" | "moth-dark" | "moth-bright" | "germ-round" | "germ-spiky" | "germ-rod" | "germ-cube";
 export type GrowConfig = {
-  readonly kinds: readonly { readonly icon: string; readonly name: Text; readonly start: number; readonly color: string }[];
+  // The drawing behind the lab. Without one the lab keeps its plain picture.
+  readonly place?: "bark" | "barrel" | "body" | "playroom";
+  readonly kinds: readonly { readonly icon: string; readonly name: Text; readonly start: number; readonly color: string; readonly art?: GrowArt }[];
   // growth[i] multiplies kind i each round.
   readonly environments: readonly { readonly icon: string; readonly name: Text; readonly growth: readonly number[] }[];
   readonly rounds: number;

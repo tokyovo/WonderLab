@@ -15,6 +15,7 @@ export const howGermsSpread = defineWonder({
   lab: {
     engine: "grow",
     config: {
+      place: "playroom",
       kinds: [
         { icon: "🦠", name: t("Germs on hands", "Vi trùng trên tay"), start: 30, color: "#8AC926" },
         { icon: "🚪", name: t("Germs on door handles and toys", "Vi trùng trên tay nắm cửa, đồ chơi"), start: 30, color: "#F4A261" },

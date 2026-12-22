@@ -15,6 +15,7 @@ export const bloodFallsAntarctica = defineWonder({
   lab: {
     engine: "mix",
     config: {
+      place: "ice",
       vessel: "ground",
       baseColor: "#DCEFF7",
       ingredients: [

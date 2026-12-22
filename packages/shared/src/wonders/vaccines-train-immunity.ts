@@ -15,9 +15,10 @@ export const vaccinesTrainImmunity = defineWonder({
   lab: {
     engine: "grow",
     config: {
+      place: "body",
       kinds: [
-        { icon: "🟠", name: t("Round germs", "Vi trùng tròn"), start: 100, color: "#F4A261" },
-        { icon: "🟣", name: t("Spiky germs", "Vi trùng gai"), start: 100, color: "#9B5DE5" },
+        { icon: "🟠", name: t("Round germs", "Vi trùng tròn"), start: 100, color: "#F4A261", art: "germ-round" },
+        { icon: "🟣", name: t("Spiky germs", "Vi trùng gai"), start: 100, color: "#9B5DE5", art: "germ-spiky" },
         { icon: "🛡️", name: t("Defenders", "Chiến binh bảo vệ"), start: 20, color: "#4CC9F0" },
       ],
       environments: [

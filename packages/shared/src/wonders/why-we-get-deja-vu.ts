@@ -15,6 +15,7 @@ export const whyWeGetDejaVu = defineWonder({
   lab: {
     engine: "mix",
     config: {
+      place: "brain",
       vessel: "cell",
       baseColor: "#5E548E",
       ingredients: [

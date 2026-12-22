@@ -15,6 +15,7 @@ export const howPlantsEatSunlight = defineWonder({
   lab: {
     engine: "mix",
     config: {
+      place: "leafcell",
       vessel: "cell",
       baseColor: "#DDEFC8",
       ingredients: [

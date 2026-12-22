@@ -15,10 +15,11 @@ export const howFishSauceIsMade = defineWonder({
   lab: {
     engine: "grow",
     config: {
+      place: "barrel",
       kinds: [
-        { icon: "🟢", name: t("Germs that spoil fish", "Vi khuẩn làm cá thối"), start: 70, color: "#7FB069" },
-        { icon: "🟣", name: t("Germs that can stand some salt", "Vi khuẩn chịu được hơi mặn"), start: 25, color: "#9B72CF" },
-        { icon: "🟠", name: t("Salt-loving germs", "Vi khuẩn ưa mặn"), start: 5, color: "#F4802A" },
+        { icon: "🟢", name: t("Germs that spoil fish", "Vi khuẩn làm cá thối"), start: 70, color: "#7FB069", art: "germ-round" },
+        { icon: "🟣", name: t("Germs that can stand some salt", "Vi khuẩn chịu được hơi mặn"), start: 25, color: "#9B72CF", art: "germ-rod" },
+        { icon: "🟠", name: t("Salt-loving germs", "Vi khuẩn ưa mặn"), start: 5, color: "#F4802A", art: "germ-cube" },
       ],
       environments: [
         { icon: "🐟", name: t("Fish and no salt", "Cá không có muối"), growth: [1.25, 0.9, 0.5] },

@@ -15,6 +15,7 @@ export const auroraLights = defineWonder({
   lab: {
     engine: "mix",
     config: {
+      place: "sky",
       vessel: "beaker",
       baseColor: "#0B1030",
       ingredients: [

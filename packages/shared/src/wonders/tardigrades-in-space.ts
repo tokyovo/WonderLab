@@ -16,6 +16,7 @@ export const tardigradesInSpace = defineWonder({
   lab: {
     engine: "particles",
     config: {
+      place: "waterbear",
       control: { name: t("Water left in its body", "Lượng nước còn trong cơ thể"), unit: "%", min: 1, max: 100, step: 1, start: 60 },
       stages: [
         { from: 1, name: t("On pause: a dry little barrel called a tun", "Tạm dừng: cuộn khô như cái thùng nhỏ, gọi là tun"), look: "packed", color: "#B98B5E" },

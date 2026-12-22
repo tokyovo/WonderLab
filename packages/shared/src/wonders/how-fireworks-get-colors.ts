@@ -15,6 +15,7 @@ export const howFireworksGetColors = defineWonder({
   lab: {
     engine: "mix",
     config: {
+      place: "shell",
       vessel: "beaker",
       baseColor: "#0B1030",
       ingredients: [

@@ -15,6 +15,7 @@ export const whyTheSunShines = defineWonder({
   lab: {
     engine: "particles",
     config: {
+      place: "star",
       control: { name: t("Heat in the center (M = million)", "Nhiệt độ ở tâm (M = triệu)"), unit: "M°C", min: 0, max: 20, step: 0.5, start: 0 },
       stages: [
         { from: 0, name: t("A cool cloud of gas, dark and calm", "Đám mây khí nguội, tối và yên"), look: "loose", color: "#7B8CDE" },

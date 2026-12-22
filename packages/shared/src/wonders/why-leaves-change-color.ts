@@ -15,6 +15,7 @@ export const whyLeavesChangeColor = defineWonder({
   lab: {
     engine: "particles",
     config: {
+      place: "leaf",
       control: { name: t("Green left in the leaf", "Màu xanh còn lại trong lá"), unit: "%", min: 0, max: 100, step: 1, start: 100 },
       stages: [
         { from: 0, name: t("Pure gold! You only took green away", "Vàng rực! Bạn chỉ bớt màu xanh thôi mà"), look: "spread", color: "#F2B705" },

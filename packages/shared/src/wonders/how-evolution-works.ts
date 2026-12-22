@@ -15,10 +15,11 @@ export const howEvolutionWorks = defineWonder({
   lab: {
     engine: "grow",
     config: {
+      place: "bark",
       kinds: [
-        { icon: "⚪", name: t("Pale moths", "Bướm màu nhạt"), start: 60, color: "#D9D2C0" },
-        { icon: "⚫", name: t("Dark moths", "Bướm màu sẫm"), start: 10, color: "#4A4E69" },
-        { icon: "🟠", name: t("Bright moths (pretend)", "Bướm sặc sỡ (tưởng tượng)"), start: 5, color: "#F4802A" },
+        { icon: "⚪", name: t("Pale moths", "Bướm màu nhạt"), start: 60, color: "#D9D2C0", art: "moth-pale" },
+        { icon: "⚫", name: t("Dark moths", "Bướm màu sẫm"), start: 10, color: "#4A4E69", art: "moth-dark" },
+        { icon: "🟠", name: t("Bright moths (pretend)", "Bướm sặc sỡ (tưởng tượng)"), start: 5, color: "#F4802A", art: "moth-bright" },
       ],
       environments: [
         { icon: "🌳", name: t("Clean woods, pale bark, birds", "Rừng sạch, vỏ cây nhạt, có chim"), growth: [1.15, 0.7, 0.6] },

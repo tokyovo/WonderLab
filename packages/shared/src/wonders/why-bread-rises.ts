@@ -15,6 +15,7 @@ export const whyBreadRises = defineWonder({
   lab: {
     engine: "particles",
     config: {
+      place: "loaf",
       control: { name: t("Heat inside the dough", "Độ nóng bên trong bột"), unit: "°C", min: 4, max: 97, step: 1, start: 15 },
       stages: [
         { from: 4, name: t("Fridge cold: the yeast is dozing", "Lạnh như tủ lạnh: men ngủ gật"), look: "packed", color: "#F3E3C3" },
