@@ -186,15 +186,20 @@ export function Art({ x = 0, y = 0, w = W, h = 300, origin = [0, 0], children, .
   );
 }
 
+// Text above this size is drawn small, as one layer, and then enlarged. Several
+// emojis of 78 or more overflow Android's sheet of colored glyphs and crash the app.
+const EMOJI_DRAWN = 48;
+
 // An emoji centred on (x, y).
 export function Emoji({ x, y, size, children, ...motion }: { x: number; y: number; size: number; children: string } & Motion) {
   const k = useScale();
   const box = size * 1.5;
+  const shown = size * k;
+  const drawn = Math.min(shown, EMOJI_DRAWN);
+  const text = <Text allowFontScaling={false} style={{ fontSize: drawn, lineHeight: drawn * 1.3, textAlign: "center", color: INK }}>{children}</Text>;
   return (
     <Layer x={x - box / 2} y={y - box / 2} w={box} h={box} style={{ alignItems: "center", justifyContent: "center" }} {...motion}>
-      <Text allowFontScaling={false} style={{ fontSize: size * k, lineHeight: size * 1.3 * k, textAlign: "center", color: INK }}>
-        {children}
-      </Text>
+      {shown === drawn ? text : <View renderToHardwareTextureAndroid style={{ transform: [{ scale: shown / drawn }] }}>{text}</View>}
     </Layer>
   );
 }
