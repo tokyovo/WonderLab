@@ -32,7 +32,7 @@ export const vaccinesTrainImmunity = defineWonder({
     missions: [
       { text: t("Clear out every round germ", "Dọn sạch mọi vi trùng tròn"), goal: { kind: "gone", of: 0 } },
       { text: t("Pick training that lets spiky germs take over", "Chọn bài tập khiến vi trùng gai chiếm gần hết chỗ"), goal: { kind: "share", of: 1, atLeast: 0.9 } },
-      { text: t("Leave almost nobody but defenders", "Chỉ để lại gần như toàn chiến binh bảo vệ"), goal: { kind: "share", of: 2, atLeast: 0.95 } },
+      { text: t("Leave almost nobody but defenders", "Làm sao để gần như chỉ còn chiến binh bảo vệ"), goal: { kind: "share", of: 2, atLeast: 0.95 } },
     ],
   },
   story: [
