@@ -56,7 +56,7 @@ export const howMagnetsWork = defineWonder({
     },
   ],
   badge: t("Magnet Master", "Bậc thầy nam châm"),
-  together: t("Hunt for hidden helpers: a fridge door, a bag clasp, a speaker. Which ones use a magnet? Grown-ups: keep small, strong magnets away from children. Two swallowed magnets can badly hurt the tummy, so see a doctor at once.", "Cùng đi tìm nam châm giấu trong nhà: cửa tủ lạnh, khóa túi, loa. Cái nào có nam châm? Bố mẹ nhớ cất nam châm nhỏ mà mạnh xa tầm tay trẻ. Nuốt phải hai viên có thể gây tổn thương nặng trong bụng, cần đi khám ngay."),
+  together: t("Hunt for hidden helpers: a fridge door, a bag clasp, a speaker. Which ones use a magnet? Grown-ups: keep small, strong magnets away from children. Two swallowed magnets can badly hurt the tummy. If a child may have swallowed any, go to hospital right away.", "Cùng đi tìm nam châm giấu trong nhà: cửa tủ lạnh, khóa túi, loa. Cái nào có nam châm? Bố mẹ nhớ cất nam châm nhỏ mà mạnh xa tầm tay trẻ. Nuốt phải hai viên có thể gây tổn thương nặng trong bụng. Nếu nghi trẻ nuốt nam châm, dù chỉ một viên, hãy đưa đến bệnh viện ngay."),
   sources: [
     { title: "National MagLab: Magnetic Domains", url: "https://nationalmaglab.org/magnet-academy/watch-play/interactive-tutorials/magnetic-domains/" },
     { title: "UCF College Physics: Ferromagnets and Electromagnets", url: "https://pressbooks.online.ucf.edu/phy2053bc/chapter/ferromagnets-and-electromagnets/" },

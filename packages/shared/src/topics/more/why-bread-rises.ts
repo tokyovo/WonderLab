@@ -274,7 +274,7 @@ export const whyBreadRises = defineTopic({
           "Bọt khí lớn lên từ những túi không khí bị cuốn vào khi trộn.",
           "Bánh ngon khi khối bọt kín hóa thành miếng xốp đúng lúc vách bọt cứng lại.",
         ],
-        didYouKnow: "Bằng chứng cổ nhất về việc làm bánh mì được tìm thấy ở một di chỉ 14.5 năm tuổi tại Jordan. Nó còn lâu đời hơn cả nghề nông.",
+        didYouKnow: "Bằng chứng cổ nhất về việc làm bánh mì được tìm thấy ở một di chỉ 14.500 năm tuổi tại Jordan. Nó còn lâu đời hơn cả nghề nông.",
         quiz: {
           question: "Vì sao ruột bánh vẫn trắng trong khi vỏ bánh ngả nâu?",
           choices: ["Nước giữ ruột bánh ở khoảng 100 °C trở xuống", "Ruột bánh không có protein", "Men ăn hết màu nâu"],

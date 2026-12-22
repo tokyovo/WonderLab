@@ -10,7 +10,7 @@ export const howFireworksGetColors = defineWonder({
     question: t("Copper is a reddish metal. What colour does it give a firework?", "Đồng là kim loại màu đỏ cam. Nó cho pháo hoa màu gì?"),
     choices: [t("Reddish orange", "Đỏ cam"), t("Blue", "Xanh lam"), t("Black", "Đen")],
     correct: 1,
-    why: t("In a hot flame, copper glows blue. A metal's own colour doesn't tell you its flame colour.", "Trong ngọn lửa nóng, đồng phát sáng xanh lam. Nhìn màu kim loại không đoán được màu ngọn lửa."),
+    why: t("In a firework's flame, copper gives blue light. A metal's own colour doesn't tell you its flame colour.", "Trong ngọn lửa pháo hoa, đồng cho ánh sáng xanh lam. Nhìn màu kim loại không đoán được màu ngọn lửa."),
   },
   lab: {
     engine: "mix",
@@ -72,5 +72,6 @@ export const howFireworksGetColors = defineWonder({
     { title: "Imperial College London: Light and Colour", url: "https://ch.ic.ac.uk/local/projects/gondhia/lightcolour.html" },
     { title: "Compound Interest: The Chemistry of Fireworks", url: "https://www.compoundchem.com/2013/12/30/the-chemistry-of-fireworks/" },
     { title: "VietnamPlus: Nghị định mới về quản lý, sử dụng pháo", url: "https://www.vietnamplus.vn/bo-cong-an-giai-dap-chi-tiet-ve-nghi-dinh-moi-ve-quan-ly-su-dung-phao/680115.vnp" },
+    { title: "Báo Văn Hóa: Nghị định 58/2026 về quản lý, sử dụng pháo hoa", url: "https://baovanhoa.vn/doi-song/tu-ngay-1532026-nguoi-dan-duoc-mua-phao-hoa-bo-cong-an-210209.html" },
   ],
 });
