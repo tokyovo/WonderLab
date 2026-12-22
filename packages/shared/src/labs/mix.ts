@@ -3,7 +3,7 @@ import { range, type Engine, type Text } from "./types.ts";
 // Drop ingredients together and see what happens. Order does not matter.
 export type MixConfig = {
   // The drawing behind the lab. Without one the lab keeps its plain picture.
-  readonly place?: "sky" | "shell" | "brain" | "ice" | "leafcell";
+  readonly place?: "sky" | "shell" | "brain" | "ice" | "leafcell" | "nightsea" | "stomach";
   readonly vessel: "beaker" | "pot" | "pond" | "cell" | "ground";
   readonly baseColor: string;
   readonly ingredients: readonly { readonly icon: string; readonly name: Text }[];

@@ -15,6 +15,7 @@ export const howYourStomachDigests = defineWonder({
   lab: {
     engine: "mix",
     config: {
+      place: "stomach",
       vessel: "beaker",
       baseColor: "#FBE3D0",
       ingredients: [

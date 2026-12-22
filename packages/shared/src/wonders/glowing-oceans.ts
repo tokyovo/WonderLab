@@ -15,6 +15,7 @@ export const glowingOceans = defineWonder({
   lab: {
     engine: "mix",
     config: {
+      place: "nightsea",
       vessel: "pond",
       baseColor: "#2C6E91",
       ingredients: [
