@@ -27,7 +27,7 @@ export const howSoapWorks = defineWonder({
         { needs: [0, 1], name: t("The oil floats on top", "Dầu nổi lên trên"), effect: "calm", color: "#F2D16B" },
         { needs: [0, 1, 3], name: t("Tiny beads of oil, then two layers again", "Dầu vỡ thành giọt nhỏ rồi lại tách lớp"), effect: "swirl", color: "#F0DC96" },
         { needs: [0, 2, 3], name: t("A tower of foam", "Một núi bọt"), effect: "foam", color: "#FFFFFF" },
-        { needs: [0, 1, 2], name: t("Still two layers. The soap needs help", "Vẫn hai lớp. Xà phòng cần được giúp"), effect: "calm", color: "#EBCB74" },
+        { needs: [0, 1, 2], name: t("Still two layers. The soap needs help", "Vẫn hai lớp. Xà phòng cần bạn giúp"), effect: "calm", color: "#EBCB74" },
         { needs: [0, 1, 2, 3], name: t("Cloudy and mixed: soap holds the oil in the water", "Đục và hòa đều: xà phòng giữ dầu trong nước"), effect: "foam", color: "#FFF3C9" },
       ],
       otherwise: t("Nothing special yet. Add or remove one thing.", "Chưa có gì đặc biệt. Thử thêm hoặc bớt một thứ."),

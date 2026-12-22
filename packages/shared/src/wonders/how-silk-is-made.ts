@@ -23,7 +23,7 @@ export const howSilkIsMade = defineWonder({
         { icon: "🍃", name: t("Eating time", "Tằm ăn lá dâu"), note: t("Munch, munch! Mulberry leaves for almost a month.", "Rào rào! Ăn lá dâu gần một tháng trời.") },
         { icon: "🐛", name: t("Spinning", "Nhả tơ kết kén"), note: t("The full-grown worm wraps itself in a single thread.", "Con tằm lớn hết cỡ, tự quấn mình trong một sợi tơ.") },
         { icon: "♨️", name: t("Hot water bath", "Nhúng nước nóng"), note: t("Heat softens the glue that holds the thread shut.", "Hơi nóng làm mềm lớp keo giữ chặt sợi tơ.") },
-        { icon: "🧵", name: t("Reeling", "Ươm tơ"), note: t("With the glue soft, find the loose end and pull. Join about ten threads.", "Keo đã mềm, tìm đầu mối rồi kéo ra. Chập chừng mười sợi làm một.") },
+        { icon: "🧵", name: t("Reeling", "Ươm tơ"), note: t("With the glue soft, find the loose end and pull. Join about ten threads.", "Keo đã mềm, tìm đầu mối rồi kéo ra. Chập khoảng mười sợi làm một.") },
         { icon: "🧣", name: t("Weaving", "Dệt lụa"), note: t("Strong thread crosses over and under on a loom.", "Sợi tơ chắc đan lên đan xuống trên khung cửi.") },
       ],
     },
@@ -36,7 +36,7 @@ export const howSilkIsMade = defineWonder({
   story: [
     { icon: "🐛", title: t("A very hungry baby", "Em bé háu ăn"), body: t("A silkworm is not a worm. It is a baby moth, a caterpillar. It eats mulberry leaves and sheds its skin four times. Then it stops eating and starts to spin.", "Con tằm không phải là giun. Nó là sâu non của một loài bướm đêm gọi là ngài. Tằm ăn lá dâu và lột xác bốn lần. Rồi nó ngừng ăn và bắt đầu nhả tơ.") },
     { icon: "🧴", title: t("Thread from its mouth", "Sợi tơ từ miệng"), body: t("Silk starts as a thick liquid. It comes out near the mouth and turns solid as the silkworm pulls on it. For two or three days the silkworm swings its head and wraps itself up. A little glue holds the thread in place.", "Lúc đầu tơ là chất lỏng đặc. Nó chảy ra gần miệng, được tằm kéo dài thì cứng lại thành sợi. Suốt hai, ba ngày, tằm lắc đầu qua lại và quấn kín mình. Một chút keo giữ sợi tơ dính chặt.") },
-    { icon: "🤍", title: t("The honest part", "Điều cần nói thật"), body: t("Inside, the silkworm is resting and turning into a moth. In most silk making, the heat ends its life. If the moth came out, it would make a hole and break the long thread.", "Nằm trong kén, tằm hóa thành nhộng để thành ngài. Khi làm lụa theo cách thường thấy, hơi nóng làm nhộng chết. Nếu ngài chui ra, kén sẽ thủng và sợi tơ dài bị đứt.") },
+    { icon: "🤍", title: t("The honest part", "Điều cần nói thật"), body: t("Inside, the silkworm is resting and turning into a moth. In most silk making, the heat ends its life. If the moth came out, it would make a hole and break the long thread.", "Trong kén, tằm hóa thành nhộng rồi sẽ thành ngài. Khi làm lụa theo cách thường thấy, hơi nóng làm nhộng chết. Nếu ngài chui ra, kén sẽ thủng và sợi tơ dài bị đứt.") },
     { icon: "🦋", title: t("Another way", "Một cách khác"), body: t("Some makers wait until the moth has left. This is called peace silk. Its threads are shorter, so the cloth feels different. Whatever kind we have, we can care for it and use it for a long time.", "Có nơi chờ ngài chui ra rồi mới lấy tơ, gọi là lụa hòa bình. Sợi tơ khi ấy ngắn hơn nên vải cũng khác. Dù là loại nào, ta hãy giữ gìn để dùng được thật lâu.") },
   ],
   prove: [
