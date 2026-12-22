@@ -182,15 +182,33 @@ const Aurora = memo(function Aurora({ color }: { color: string }) {
   );
 });
 
-const City = memo(function City() {
-  return <Art h={FLOOR}><Shade id="mix-city" stops={["#080C2B", "#1D1F55", "#54397A"]} /><Rect width={W} height={FLOOR} fill="url(#mix-city)" /><G fill="#fff">{STARS.slice(0, 22).map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y * 0.6} r={0.7 + r} opacity={0.6} />)}</G><Path d="M0 250 V206 H26 V190 H58 V214 H80 V180 H104 V208 H252 V186 H282 V204 H302 V176 H330 V210 H360 V250 Z" fill="#12133A" /><Path d="M36 200 h6 v6 h-6 Z M90 190 h6 v6 h-6 Z M90 206 h6 v6 h-6 Z M262 196 h6 v6 h-6 Z M312 188 h6 v6 h-6 Z M312 206 h6 v6 h-6 Z" fill="#FFD166" /></Art>;
+const LANTERNS = [[22, 47, "#FF6B4A"], [66, 62, "#FFC94D"], [112, 68, "#FF8FA3"], [248, 68, "#FFC94D"], [294, 62, "#FF6B4A"], [338, 47, "#FF8FA3"]] as const;
+const Boat = ({ x, y, s }: { x: number; y: number; s: number }) => (
+  <G transform={`translate(${x} ${y}) scale(${s})`}><Ellipse cy={13} rx={34} ry={4} fill="#FFC94D" opacity={0.35} /><Path d="M-20 -4 V-18 Q0 -30 20 -18 V-4 Z" fill="#B9803F" stroke="#5B3420" strokeWidth={2.5} /><Path d="M-38 -7 Q-22 -1 0 -1 T38 -7 Q30 11 16 11 H-16 Q-30 11 -38 -7 Z" fill="#7A4628" stroke="#3E2115" strokeWidth={2.5} strokeLinejoin="round" /><Circle cx={29} cy={-15} r={5.5} fill="#FFD977" /><Path d="M29 -9 V-4" stroke="#3E2115" strokeWidth={2} /></G>
+);
+// A river on a festival night, with lanterns overhead and on the water.
+const Festival = memo(function Festival() {
+  return (
+    <Art h={FLOOR}>
+      <Shade id="mix-festival" stops={["#101A4C", "#47336F", "#B85F75"]} /><Rect width={W} height={172} fill="url(#mix-festival)" />
+      <G fill="#fff">{STARS.slice(0, 16).map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y * 0.34} r={0.7 + r} opacity={0.6} />)}</G>
+      <Path d="M0 172 V142 Q50 112 100 138 T200 132 T300 134 T360 128 V172 Z" fill="#3A2B5E" />
+      <Rect y={166} width={W} height={FLOOR - 166} fill="#27346F" /><Path d="M8 186 h40 M296 182 h52 M70 206 h26 M268 214 h44 M20 236 h46 M306 240 h36" stroke="#5E6BB0" strokeWidth={3} strokeLinecap="round" />
+      <Path d="M-4 28 Q180 82 364 28" stroke="#E9C98F" strokeWidth={2.5} fill="none" />
+      {LANTERNS.map(([x, y, fill]) => <G key={x}><Circle cx={x} cy={y} r={19} fill={fill} opacity={0.22} /><Ellipse cx={x} cy={y} rx={12} ry={10} fill={fill} /><Path d={`M${x - 5} ${y - 10} h10 M${x - 5} ${y + 10} h10 M${x} ${y + 11} v8`} stroke="#7A2F1C" strokeWidth={2.5} strokeLinecap="round" /></G>)}
+      <Boat x={46} y={190} s={0.9} /><Boat x={318} y={196} s={0.8} />
+      {[[24, 224], [74, 234], [292, 230], [338, 222]].map(([x = 0, y = 0]) => <G key={x}><Ellipse cx={x} cy={y + 3} rx={15} ry={4} fill="#FFC94D" opacity={0.35} /><Path d={`M${x - 10} ${y} q4 -9 6 -1 q4 -13 8 0 q2 -8 6 1 q-10 8 -20 0 Z`} fill="#FF9DB5" /><Circle cx={x} cy={y - 4} r={2.5} fill="#FFF0A8" /></G>)}
+    </Art>
+  );
 });
-// A firework shell cut open, ready to be packed.
+// A paper firework shell resting in its launch tube. Both are cut open.
 const Shell = memo(function Shell({ color }: { color: string }) {
   return (
-    <Art x={92} y={44} w={176} h={196} origin={[92, 44]}>
-      <Path d="M180 76 Q176 58 196 50" stroke="#E8D9B5" strokeWidth={5} fill="none" strokeLinecap="round" /><Circle cx={198} cy={50} r={5} fill="#FFB52E" />
-      <Path d="M150 214 H210 L218 236 H142 Z" fill="#6E4A2E" /><Circle cx={180} cy={150} r={76} fill="#B98B5E" stroke="#7A5230" strokeWidth={5} /><Circle cx={180} cy={150} r={64} fill={color} stroke="#7A5230" strokeWidth={3} /><Path d="M112 120 Q92 150 112 182 M248 120 Q268 150 248 182" stroke="#E5533D" strokeWidth={6} fill="none" strokeLinecap="round" /><Path d="M132 118 Q144 100 164 96" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.5} />
+    <Art x={84} y={70} w={192} h={180} origin={[84, 70]}>
+      <Path d="M94 122 H266 V236 H94 Z" fill="#2B2238" /><Path d="M112 230 H248 V240 H112 Z" fill="#6E5A3C" />
+      <Circle cx={180} cy={156} r={74} fill="#E9C48C" stroke="#A8763E" strokeWidth={4} /><Path d="M124 108 L236 108 M124 204 L236 204" stroke="#D9573F" strokeWidth={7} strokeLinecap="round" /><Circle cx={180} cy={156} r={62} fill={color} stroke="#A8763E" strokeWidth={4} />
+      <Path d="M88 118 H106 V238 H88 Z M254 118 H272 V238 H254 Z" fill="#8A6B4A" stroke="#4E3825" strokeWidth={3} strokeLinejoin="round" /><Path d="M88 142 H106 M88 206 H106 M254 142 H272 M254 206 H272" stroke="#E0B04C" strokeWidth={7} />
+      <Path d="M86 236 H274 V250 H86 Z" fill="#5E4129" stroke="#4E3825" strokeWidth={3} />
     </Art>
   );
 });
@@ -267,7 +285,7 @@ const Stomach = memo(function Stomach({ color }: { color: string }) {
 
 export const MIX_PLACES: Record<"sky" | "shell" | "brain" | "ice" | "leafcell" | "nightsea" | "stomach", MixPlace> = {
   sky: { Backdrop: PolarNight, Contents: Aurora, surface: { y: 92, half: 130 } },
-  shell: { Backdrop: City, Contents: Shell, surface: { y: 112, half: 58 } },
+  shell: { Backdrop: Festival, Contents: Shell, surface: { y: 116, half: 58 } },
   brain: { Backdrop: Daydream, Contents: Mind, surface: { y: 106, half: 84 } },
   ice: { Backdrop: Antarctica, Contents: Glacier, surface: { y: 144, half: 88 } },
   leafcell: { Backdrop: LeafInside, Contents: LeafCell, surface: { y: 108, half: 92 } },

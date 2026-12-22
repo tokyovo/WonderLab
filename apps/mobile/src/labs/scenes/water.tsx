@@ -235,7 +235,6 @@ export function Lake(props: SceneProps) {
         <Path d="M70 142 Q80 150 84 170 Q104 250 180 256 Q256 250 276 170 Q280 150 290 142 Q180 134 70 142 Z" fill="url(#lake-water)" />
         <Ellipse cx={180} cy={142} rx={110} ry={7} fill="#A8E4F5" />
       </Piece>
-      <Piece x={88} y={140} w={80} h={60} scale={pulse(fizz, mood === "high" ? 0.08 : 0.02)}><Face x={126} y={166} s={17} ink="#062347" look={feel(mood, "worried", "asleep", "shock")} /></Piece>
       {mood === "high" ? (
         <Stream loop={fizz} count={14} clump={3} spread={[34, 30]} w={18} h={18} from={(i) => [180 + (i % 3) * 6, 240]} to={(i) => [178 + ((i * 3) % 4) * 4, 140]}>{(i) => <Circle r={4 + (i % 4)} fill="#fff" fillOpacity={0.6} stroke="#fff" strokeWidth={1.5} />}</Stream>
       ) : null}
