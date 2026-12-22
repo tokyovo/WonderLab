@@ -4,13 +4,13 @@ import { range, type Engine, type Text } from "./types.ts";
 // Each scene is one drawing in apps/mobile/src/labs/scenes.
 export const TUNE_SCENES = [
   // Sky and space
-  "wing", "sky", "meteor", "blackhole", "rings", "storm", "mars", "twinkle", "lightning", "planet",
+  "wing", "sky", "meteor", "blackhole", "rings", "storm", "mars", "twinkle", "lightning", "planet", "typhoon",
   // Land and water
   "ocean", "river", "islands", "lake", "terraces", "canal", "volcano", "mountain", "tunnel",
   // Made by people
   "bridge", "pyramid", "puppet", "magnet",
   // Animals and bodies
-  "bee", "gecko", "joint", "hair", "brain", "heart", "muscle", "eye",
+  "bee", "gecko", "joint", "hair", "brain", "memory", "sleep", "heart", "muscle", "eye",
   // Plain fallbacks. Prefer a scene above.
   "valley", "pressure", "light", "cutaway", "balance", "flow", "body",
 ] as const;
