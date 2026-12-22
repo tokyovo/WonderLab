@@ -71,7 +71,7 @@ const LoafBack = memo(function LoafBack({ heat, stage, color, loop, reducedMotio
   return (
     <>
       <Kitchen />
-      {heat < 0.3 ? <Art h={H} opacity={cold}><Rect width={W} height={H} fill="#CFEAF7" /><Path d="M0 92 H290 M0 286 H290" stroke="#8FBFD6" strokeWidth={6} /><Path d="M20 30 l10 10 m0 -10 l-10 10 M25 27 v16 M250 40 l10 10 m0 -10 l-10 10 M255 37 v16" stroke="#fff" strokeWidth={3} strokeLinecap="round" /></Art> : null}
+      {heat < 0.3 ? <Art h={H} opacity={cold}><Rect width={W} height={H} fill="#CFEAF7" /><Path d="M0 92 H290 M0 286 H290" stroke="#8FBFD6" strokeWidth={6} /><Path d="M120 30 l10 10 m0 -10 l-10 10 M125 27 v16 M250 40 l10 10 m0 -10 l-10 10 M255 37 v16" stroke="#fff" strokeWidth={3} strokeLinecap="round" /></Art> : null}
       {heat > 0.3 ? <Art h={H} opacity={hot}><Shade id="loaf-oven" stops={["#5B2B22", "#A8431F", "#FF9A3D"]} /><Rect width={W} height={H} fill="url(#loaf-oven)" /><Path d="M0 288 H360" stroke="#2F1A18" strokeWidth={7} /><Path d="M12 300 q14 -10 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" stroke="#FFD24A" strokeWidth={5} fill="none" strokeLinecap="round" /></Art> : null}
       <Piece x={34} y={90} w={244} h={178} pivot={[156, 264]} scaleY={rise}>
         <Path d="M76 262 L58 150 Q36 104 92 104 Q156 92 220 104 Q276 104 254 150 L236 262 Z" fill={color} stroke={baked ? "#8A4E1C" : blend(color, "#8A5A2B", 0.45)} strokeWidth={baked ? 8 : 4} strokeLinejoin="round" />
@@ -157,8 +157,11 @@ export const PARTICLE_PLACES: Record<"star" | "loaf" | "leaf" | "waterbear", Par
   waterbear: { Back: WaterBear, Front: BearFront, shake: 5, count: (stage) => [2, 6, 14, 22][stage] ?? 22, grain: "#8FE0FF", home: (_, i, stage) => { const s = [0.5, 0.68, 0.88, 1][stage] ?? 1; return seed(i, 70 * s, 48 * s, 155 - 22 * s, 167 - 11 * s); } },
 };
 
+// The top of the mix, half its width, and how far down a swirl may reach. All
+// are in scene units.
+export type MixSurface = { readonly y: number; readonly half: number; readonly depth?: number };
 // `icons` are the ingredients dropped in so far.
-export type MixPlace = { readonly Backdrop: ComponentType<{ readonly icons?: readonly string[] }>; readonly Contents: ComponentType<{ readonly color: string }>; readonly surface: { readonly y: number; readonly half: number } };
+export type MixPlace = { readonly Backdrop: ComponentType<{ readonly icons?: readonly string[] }>; readonly Contents: ComponentType<{ readonly color: string; readonly icons: readonly string[] }>; readonly surface: MixSurface };
 const FLOOR = 250;
 const HILLS = "M0 214 Q50 178 104 204 T214 198 T360 206 V250 H0 Z";
 // The contents rock when something drops in. What spans the whole picture is
@@ -169,15 +172,21 @@ const PolarNight = memo(function PolarNight() {
   return <Art h={FLOOR}><Shade id="mix-polar" stops={["#070B26", "#16245A", "#2E4A86"]} /><Rect width={W} height={FLOOR} fill="url(#mix-polar)" /><G fill="#fff">{STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y * 0.6} r={0.7 + r * 1.2} opacity={0.4 + r * 0.5} />)}</G><Path d={HILLS} fill="#DCE9F7" /><Path d="M0 232 Q90 212 180 228 T360 222 V250 H0 Z" fill="#B7CBE6" /><Path d="M296 214 l12 -30 l12 30 Z M314 220 l14 -38 l14 38 Z" fill="#1D3B4F" /><House x={54} y={216} s={0.8} /></Art>;
 });
 // The aurora takes the colour of the mix. With no mix it is as dark as the sky.
-const Aurora = memo(function Aurora({ color }: { color: string }) {
+// With more than one gas, each one lights its own height: red on top, green in
+// the middle, pink along the hem.
+const Aurora = memo(function Aurora({ color, icons }: { color: string; icons: readonly string[] }) {
+  const mixed = icons.includes("☀️") && icons.length > 2;
+  const top = mixed && icons.includes("🎈") ? "#D7263D" : color;
+  const middle = mixed && icons.includes("🫧") ? "#4DE38A" : color;
+  const hem = mixed && icons.includes("🌬️") ? "#FF7FD0" : undefined;
   // Dark colours mean no aurora yet, so the rays stay dark as well.
   const dark = [1, 3, 5].every((at) => parseInt(color.slice(at, at + 2), 16) < 90);
   const glow = dark ? color : blend(color, "#ffffff", 0.3);
   return (
     <Art x={-OVER} y={20} w={W + OVER * 2} h={166} origin={[-OVER, 20]}>
-      <Path d="M-30 58 L-4 72 Q44 34 92 66 T186 62 T280 54 T364 60 L392 48 V146 L364 158 Q320 126 280 152 T186 166 T92 160 T-4 172 L-30 160 Z" fill={color} opacity={0.55} /><Path d="M-30 92 L-4 104 Q44 70 92 100 T186 96 T280 88 T364 96 L392 84 V148 L364 160 Q320 130 280 156 T186 168 T92 162 T-4 174 L-30 162 Z" fill={color} opacity={0.75} />
+      <Path d="M-30 58 L-4 72 Q44 34 92 66 T186 62 T280 54 T364 60 L392 48 V146 L364 158 Q320 126 280 152 T186 166 T92 160 T-4 172 L-30 160 Z" fill={top} opacity={mixed ? 0.8 : 0.55} /><Path d="M-30 92 L-4 104 Q44 70 92 100 T186 96 T280 88 T364 96 L392 84 V148 L364 160 Q320 130 280 156 T186 168 T92 162 T-4 174 L-30 162 Z" fill={middle} opacity={0.75} />
       <Path d="M20 72 V164 M50 58 V158 M80 66 V160 M112 74 V166 M146 74 V168 M178 66 V168 M210 54 V164 M244 52 V160 M278 56 V152 M310 66 V146 M340 66 V150" stroke={glow} strokeWidth={5} strokeLinecap="round" opacity={0.35} />
-      <Path d="M-30 160 L-4 172 Q44 144 92 160 T186 166 T280 152 T364 158 L392 146" stroke={glow} strokeWidth={5} fill="none" opacity={0.8} />
+      <Path d="M-30 160 L-4 172 Q44 144 92 160 T186 166 T280 152 T364 158 L392 146" stroke={hem ?? glow} strokeWidth={hem ? 14 : 5} fill="none" opacity={0.8} />
     </Art>
   );
 });
@@ -284,11 +293,11 @@ const Stomach = memo(function Stomach({ color }: { color: string }) {
 });
 
 export const MIX_PLACES: Record<"sky" | "shell" | "brain" | "ice" | "leafcell" | "nightsea" | "stomach", MixPlace> = {
-  sky: { Backdrop: PolarNight, Contents: Aurora, surface: { y: 92, half: 130 } },
-  shell: { Backdrop: Festival, Contents: Shell, surface: { y: 116, half: 58 } },
-  brain: { Backdrop: Daydream, Contents: Mind, surface: { y: 106, half: 84 } },
-  ice: { Backdrop: Antarctica, Contents: Glacier, surface: { y: 144, half: 88 } },
-  leafcell: { Backdrop: LeafInside, Contents: LeafCell, surface: { y: 108, half: 92 } },
-  nightsea: { Backdrop: SeaSky, Contents: Sea, surface: { y: 114, half: 130 } },
-  stomach: { Backdrop: Belly, Contents: Stomach, surface: { y: 132, half: 42 } },
+  sky: { Backdrop: PolarNight, Contents: Aurora, surface: { y: 92, half: 130, depth: 84 } },
+  shell: { Backdrop: Festival, Contents: Shell, surface: { y: 116, half: 58, depth: 80 } },
+  brain: { Backdrop: Daydream, Contents: Mind, surface: { y: 106, half: 84, depth: 96 } },
+  ice: { Backdrop: Antarctica, Contents: Glacier, surface: { y: 144, half: 88, depth: 72 } },
+  leafcell: { Backdrop: LeafInside, Contents: LeafCell, surface: { y: 108, half: 92, depth: 104 } },
+  nightsea: { Backdrop: SeaSky, Contents: Sea, surface: { y: 114, half: 130, depth: 120 } },
+  stomach: { Backdrop: Belly, Contents: Stomach, surface: { y: 132, half: 42, depth: 78 } },
 };

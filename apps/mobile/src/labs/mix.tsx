@@ -1,11 +1,11 @@
 import { mixEngine, type LabOf, type MixConfig } from "@wonderlab/shared";
-import { memo, useEffect, type ReactNode } from "react";
+import { memo, useEffect, useMemo, type ReactNode } from "react";
 import { Animated, Text } from "react-native";
 import { Circle, ClipPath, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
 import { Art, blend, Burst, DragPad, Draggable, Emoji, INK, LabButton, LabFrame, Layer, Row, say, Scene, scatter, useScale, W } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
-import { MIX_PLACES } from "./scenes/places.tsx";
+import { MIX_PLACES, type MixSurface } from "./scenes/places.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
 import { mixHint } from "./words.ts";
 
@@ -19,8 +19,7 @@ type Effect = MixConfig["results"][number]["effect"];
 const inFront = (effect: Effect) => effect === "foam" || effect === "bubbles";
 
 // The liquid's top edge and half width in each vessel, for effects to sit on.
-type Surface = { readonly y: number; readonly half: number };
-const SURFACE: Record<Vessel, Surface> = {
+const SURFACE: Record<Vessel, MixSurface> = {
   beaker: { y: 126, half: 66 },
   pot: { y: 122, half: 84 },
   pond: { y: 132, half: 128 },
@@ -52,6 +51,7 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
   const count = config.ingredients.length;
   const slot = W / count;
   const place = config.place ? MIX_PLACES[config.place] : undefined;
+  const icons = useMemo(() => added.map((i) => config.ingredients[i]?.icon ?? ""), [added, config]);
   const surface = place?.surface ?? SURFACE[config.vessel];
   return (
     <LabFrame
@@ -85,10 +85,10 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
             </>
           }
         >
-          {place ? <place.Backdrop icons={added.map((i) => config.ingredients[i]?.icon ?? "")} /> : null}
-          <Backdrop vessel={place ? null : config.vessel} />
+          {place ? <place.Backdrop icons={icons} /> : null}
+          {place ? null : <Backdrop vessel={config.vessel} />}
           <Layer x={0} y={0} w={W} h={H} rotate={mapTo(slosh, [-1, 0, 1], [-4, 0, 4])}>
-            {place ? <place.Contents color={color} /> : <Contents vessel={config.vessel} color={color} />}
+            {place ? <place.Contents color={color} icons={icons} /> : <Contents vessel={config.vessel} color={color} />}
             {result && !inFront(result.effect) ? <EffectLayer key={reading.result} effect={result.effect} color={result.color} surface={surface} loop={loop} reduced={reduced} accent={accent} /> : null}
             {added.map((i, n) => (
               <Dropped key={i} icon={config.ingredients[i]?.icon ?? ""} x={C.x + (n - (added.length - 1) / 2) * Math.min(38, (surface.half * 1.5) / added.length)} y={surface.y + 34 + (n % 2) * 18} loop={loop} index={n} />
@@ -96,6 +96,7 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
             {result && inFront(result.effect) ? <EffectLayer key={reading.result} effect={result.effect} color={result.color} surface={surface} loop={loop} reduced={reduced} accent={accent} /> : null}
             {place ? null : <VesselFront vessel={config.vessel} />}
           </Layer>
+          {place ? <Shelf /> : null}
         </Scene>
       }
     >
@@ -133,7 +134,19 @@ function Dropped({ icon, x, y, loop, index }: { icon: string; x: number; y: numb
   );
 }
 
-const Backdrop = memo(function Backdrop({ vessel }: { vessel: Vessel | null }) {
+const ShelfArt = () => (
+  <G>
+    <Rect y={SHELF} width={W} height={H - SHELF} fill="#8A5A44" />
+    <Rect y={SHELF} width={W} height={8} fill="#B98B6E" />
+    <Rect y={SHELF + 66} width={W} height={14} fill="#6B4333" />
+  </G>
+);
+// On its own for a drawn place, whose contents may tilt a little past the shelf.
+const Shelf = memo(function Shelf() {
+  return <Art h={H}><ShelfArt /></Art>;
+});
+
+const Backdrop = memo(function Backdrop({ vessel }: { vessel: Vessel }) {
   const scenes: Record<Vessel, ReactNode> = {
     beaker: (
       <G>
@@ -183,10 +196,8 @@ const Backdrop = memo(function Backdrop({ vessel }: { vessel: Vessel | null }) {
   };
   return (
     <Art h={H}>
-      {vessel ? scenes[vessel] : null}
-      <Rect y={SHELF} width={W} height={H - SHELF} fill="#8A5A44" />
-      <Rect y={SHELF} width={W} height={8} fill="#B98B6E" />
-      <Rect y={SHELF + 66} width={W} height={14} fill="#6B4333" />
+      {scenes[vessel]}
+      <ShelfArt />
     </Art>
   );
 });
@@ -263,12 +274,14 @@ const VesselFront = memo(function VesselFront({ vessel }: { vessel: Vessel }) {
 
 const FIZZ = scatter(14, 1, 1, 31);
 
-function EffectLayer({ effect, color, surface: { y, half }, loop, reduced, accent }: { effect: Effect; color: string; surface: Surface; loop: Animated.Value; reduced: boolean; accent: string }) {
+function EffectLayer({ effect, color, surface: { y, half, depth }, loop, reduced, accent }: { effect: Effect; color: string; surface: MixSurface; loop: Animated.Value; reduced: boolean; accent: string }) {
   const enter = useValue(0);
   useEffect(() => {
     Animated.spring(enter, { toValue: 1, friction: 5, tension: 40, useNativeDriver: NATIVE }).start();
   }, [enter]);
   const light = blend(color, "#ffffff", 0.6);
+  // A swirl stays inside a drawn place.
+  const swirl = depth ? { y: y + depth / 2, size: Math.min(1, depth / 2 / 66, half / 66) } : { y: C.y + 18, size: 1 };
   const effects: Record<Effect, () => ReactNode> = {
     bubbles: () =>
       FIZZ.map((f, i) => {
@@ -324,7 +337,7 @@ function EffectLayer({ effect, color, surface: { y, half }, loop, reduced, accen
       </Art>
     ),
     swirl: () => (
-      <Art x={C.x - 68} y={C.y - 50} w={136} h={136} origin={[-68, -68]} rotate={mapTo(loop, [0, 1], [0, 360])} scale={enter}>
+      <Art x={C.x - 68} y={swirl.y - 68} w={136} h={136} origin={[-68, -68]} rotate={mapTo(loop, [0, 1], [0, 360])} scale={Animated.multiply(enter, swirl.size)}>
         <Defs><ClipPath id="mix-swirl"><Circle r={66} /></ClipPath></Defs>
         <G clipPath="url(#mix-swirl)" fill="none" strokeLinecap="round">
           <Path d="M0 0 C22 -26 54 -4 40 26 C24 60 -40 54 -52 12 C-62 -34 -14 -64 26 -58" stroke={light} strokeWidth={11} opacity={0.9} />
