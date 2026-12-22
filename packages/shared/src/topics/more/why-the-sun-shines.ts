@@ -34,7 +34,7 @@ export const whyTheSunShines = defineTopic({
       term: { en: "nuclear fusion", vi: "phản ứng nhiệt hạch" },
       explanation: {
         en: "Small atomic nuclei joining to make a bigger one. In the Sun it turns hydrogen into helium and releases energy.",
-        vi: "Các hạt nhân nhỏ ghép lại thành hạt nhân lớn hơn. Trong Mặt Trời, phản ứng này biến hydro thành heli và tỏa năng lượng.",
+        vi: "Các hạt nhân nhỏ ghép lại thành hạt nhân lớn hơn. Trong Mặt Trời, phản ứng này biến hydrogen thành helium và tỏa năng lượng.",
       },
     },
     {
@@ -42,7 +42,7 @@ export const whyTheSunShines = defineTopic({
       term: { en: "proton", vi: "proton" },
       explanation: {
         en: "A tiny particle with a positive charge. The nucleus of ordinary hydrogen is a single proton.",
-        vi: "Hạt rất nhỏ mang điện tích dương. Hạt nhân của hydro thường chỉ là một proton.",
+        vi: "Hạt rất nhỏ mang điện tích dương. Hạt nhân của hydrogen thường chỉ là một proton.",
       },
     },
     {
@@ -69,7 +69,7 @@ export const whyTheSunShines = defineTopic({
     },
     vi: {
       myth: "Mặt Trời là một quả cầu lửa đang cháy.",
-      reality: "Lửa cần chất đốt và oxy, và chỉ sắp xếp lại các nguyên tử. Mặt Trời thì ghép hạt nhân hydro thành heli, tỏa ra năng lượng lớn hơn nhiều.",
+      reality: "Lửa cần chất đốt và oxygen, và chỉ sắp xếp lại các nguyên tử. Mặt Trời thì ghép hạt nhân hydrogen thành helium, tỏa ra năng lượng lớn hơn nhiều.",
     },
   },
   prediction: {
@@ -83,7 +83,7 @@ export const whyTheSunShines = defineTopic({
       question: "Đoán trước nhé: ánh sáng và sức nóng của Mặt Trời sinh ra ở đâu?",
       choices: ["Sâu trong tâm", "Trên bề mặt", "Ở khoảng không xung quanh"],
       correctIndex: 0,
-      explanation: "Chỉ phần tâm mới đủ nóng và bị ép đủ chặt để hydro ghép thành heli.",
+      explanation: "Chỉ phần tâm mới đủ nóng và bị ép đủ chặt để hydrogen ghép thành helium.",
     },
   },
   coReadPrompts: {
@@ -186,14 +186,14 @@ export const whyTheSunShines = defineTopic({
       kids: {
         title: "Vì sao Mặt Trời sáng?",
         dek: "Mặt Trời không hề bốc cháy. Nó ghép những hạt tí hon lại với nhau, và thế là có ánh sáng.",
-        body: "Mặt Trời trông như một đống lửa khổng lồ. Nhưng nó không cháy đâu! Nó là một quả cầu khí cực nóng, phần lớn là khí hydro.\n\nMặt Trời nặng đến mức tự ép chặt phần giữa của mình. Ở đó nóng kinh khủng, nóng hơn mọi thứ trên mặt đất. Những hạt hydro bé xíu lao vào nhau rồi dính lại, biến thành một chất mới tên là heli. Mỗi lần như vậy, một chút năng lượng lại bật ra.\n\nNăng lượng ấy từ từ đi ra khỏi Mặt Trời, rồi bay đến chỗ em thành ánh nắng. Nắng sưởi ấm da em và giúp cây lớn lên.",
-        keyTakeaways: ["Mặt Trời là quả cầu khí rất nóng, không phải đống lửa.", "Ở giữa Mặt Trời, các hạt hydro ghép lại thành heli.", "Khi ghép lại, chúng tỏa năng lượng, và năng lượng thành ánh nắng."],
+        body: "Mặt Trời trông như một đống lửa khổng lồ. Nhưng nó không cháy đâu! Nó là một quả cầu khí cực nóng, phần lớn là khí hydrogen.\n\nMặt Trời nặng đến mức tự ép chặt phần giữa của mình. Ở đó nóng kinh khủng, nóng hơn mọi thứ trên mặt đất. Những hạt hydrogen bé xíu lao vào nhau rồi dính lại, biến thành một chất mới tên là helium. Mỗi lần như vậy, một chút năng lượng lại bật ra.\n\nNăng lượng ấy từ từ đi ra khỏi Mặt Trời, rồi bay đến chỗ bạn thành ánh nắng. Nắng sưởi ấm da bạn và giúp cây lớn lên.",
+        keyTakeaways: ["Mặt Trời là quả cầu khí rất nóng, không phải đống lửa.", "Ở giữa Mặt Trời, các hạt hydrogen ghép lại thành helium.", "Khi ghép lại, chúng tỏa năng lượng, và năng lượng thành ánh nắng."],
         didYouKnow: "Mặt Trời to đến mức chứa được 1,3 triệu Trái Đất!",
         quiz: {
-          question: "Mặt Trời biến hydro thành gì?",
-          choices: ["Khói", "Nước", "Heli"],
+          question: "Mặt Trời biến hydrogen thành gì?",
+          choices: ["Khói", "Nước", "Helium"],
           correctIndex: 2,
-          explanation: "Các hạt hydro ghép lại thành heli. Đó cũng là loại khí làm bóng bay bay lên.",
+          explanation: "Các hạt hydrogen ghép lại thành helium. Đó cũng là loại khí làm bóng bay bay lên.",
         },
         previewQuestion: "Đoán xem: Mặt Trời có đang cháy thật không?",
         tryAtHome: {
@@ -209,9 +209,9 @@ export const whyTheSunShines = defineTopic({
       },
       explorer: {
         title: "Ngôi sao tự ép mình cho sáng",
-        dek: "Lực hấp dẫn nén chặt lõi Mặt Trời đến khi hydro biến thành heli.",
-        body: "Mọi chuyện bắt đầu từ sức nặng của Mặt Trời. Lực hấp dẫn kéo toàn bộ khí vào trong, nên phần tâm bị ép rất chặt. Lõi nóng tới khoảng 15 triệu °C. Ở nhiệt độ ấy, nguyên tử vỡ ra thành hạt nhân trần và các electron tự do.\n\nHạt nhân hydro chỉ là một proton. Các proton đẩy nhau, giống hai nam châm quay cùng cực vào nhau. Nhưng trong chiếc lõi nóng và chật chội, vài hạt đến đủ gần để dính lại. Qua từng bước, bốn proton trở thành một hạt nhân heli. Đó là phản ứng nhiệt hạch.\n\nHạt heli có khối lượng nhỏ hơn bốn proton ban đầu một chút. Phần khối lượng mất đi đã biến thành năng lượng. Công thức nổi tiếng E = mc² của Einstein cho biết được bao nhiêu.\n\nNăng lượng mất rất lâu mới thoát ra ngoài, theo NASA là khoảng 170.000 năm. Sau đó, nó chỉ cần chừng 8 phút để vượt không gian tới Trái Đất. Mặt Trời cũng luôn ổn định: lực hấp dẫn kéo vào, khí nóng đẩy ra, hai bên cân bằng nhau.",
-        keyTakeaways: ["Lực hấp dẫn làm lõi Mặt Trời nóng và đặc.", "Phản ứng nhiệt hạch ghép dần bốn proton thành một hạt nhân heli.", "Một chút khối lượng mất đi và biến thành năng lượng."],
+        dek: "Lực hấp dẫn nén chặt lõi Mặt Trời đến khi hydrogen biến thành helium.",
+        body: "Mọi chuyện bắt đầu từ sức nặng của Mặt Trời. Lực hấp dẫn kéo toàn bộ khí vào trong, nên phần tâm bị ép rất chặt. Lõi nóng tới khoảng 15 triệu °C. Ở nhiệt độ ấy, nguyên tử vỡ ra thành hạt nhân trần và các electron tự do.\n\nHạt nhân hydrogen chỉ là một proton. Các proton đẩy nhau, giống hai nam châm quay cùng cực vào nhau. Nhưng trong chiếc lõi nóng và chật chội, vài hạt đến đủ gần để dính lại. Qua từng bước, bốn proton trở thành một hạt nhân helium. Đó là phản ứng nhiệt hạch.\n\nHạt helium có khối lượng nhỏ hơn bốn proton ban đầu một chút. Phần khối lượng mất đi đã biến thành năng lượng. Công thức nổi tiếng E = mc² của Einstein cho biết được bao nhiêu.\n\nNăng lượng mất rất lâu mới thoát ra ngoài, theo NASA là khoảng 170.000 năm. Sau đó, nó chỉ cần chừng 8 phút để vượt không gian tới Trái Đất. Mặt Trời cũng luôn ổn định: lực hấp dẫn kéo vào, khí nóng đẩy ra, hai bên cân bằng nhau.",
+        keyTakeaways: ["Lực hấp dẫn làm lõi Mặt Trời nóng và đặc.", "Phản ứng nhiệt hạch ghép dần bốn proton thành một hạt nhân helium.", "Một chút khối lượng mất đi và biến thành năng lượng."],
         didYouKnow: "Bề mặt Mặt Trời nóng khoảng 5.500 °C. Vậy mà so với phần lõi 15 triệu °C thì vẫn là mát.",
         quiz: {
           question: "Vì sao lõi phải thật nóng thì mới có phản ứng nhiệt hạch?",
@@ -234,12 +234,12 @@ export const whyTheSunShines = defineTopic({
       adult: {
         title: "Mặt Trời đã sáng suốt 4,6 tỉ năm bằng cách nào",
         dek: "Phản ứng hóa học không thể làm được điều đó. Mặt Trời sống nhờ mất đi một chút khối lượng.",
-        body: "Nếu Mặt Trời cháy như than, nó đã tắt từ rất lâu. Nguồn năng lượng thật của nó là phản ứng nhiệt hạch. Trong lõi, các hạt nhân hydro kết hợp thành heli, và sản phẩm nhẹ hơn nguyên liệu ban đầu khoảng 0,7%. Phần chênh lệch ấy thoát ra dưới dạng năng lượng.\n\nCon số thật khó hình dung. Mỗi giây có khoảng 600 triệu tấn hydro được chuyển hóa, trong đó chừng 4 triệu tấn trở thành năng lượng. Dù vậy, Mặt Trời vẫn còn sống được khoảng 5 tỉ năm nữa.\n\nĐiều bất ngờ là thế này. Lõi nóng khoảng 15 triệu °C, nhưng mỗi mét khối ở đó nhiều nhất chỉ sinh ra vài trăm watt, tương đương một đống phân ủ đang hoai. Mặt Trời sáng là nhờ quá lớn, chứ không phải vì phản ứng bên trong dữ dội. Phần lớn proton cứ va vào nhau rồi bật ra suốt hàng tỉ năm trước khi có một lần kết hợp được.\n\nChính sự chậm chạp ấy giữ cho Mặt Trời ổn định. Nếu lõi sinh quá nhiều năng lượng, nó phồng ra, nguội bớt và phản ứng chậm lại. Nếu sinh quá ít, lực hấp dẫn ép lõi chặt hơn và phản ứng lại nhanh lên.\n\nNăng lượng đi ra ngoài trước hết ở dạng bức xạ, bị hấp thụ rồi phát lại hết lần này đến lần khác, sau đó theo những dòng plasma nóng dâng lên. NASA ước tính chặng đường qua vùng bên trong mất khoảng 170.000 năm. Từ bề mặt, ánh sáng chỉ mất chừng tám phút để đến chỗ ta. Vệt nắng trên tay bạn hôm nay đã lên đường từ thời loài người còn sống cùng người Neanderthal.",
-        keyTakeaways: ["Phản ứng nhiệt hạch biến khoảng 0,7% khối lượng hydro thành năng lượng.", "Mặt Trời mạnh vì nó khổng lồ, còn mỗi mét khối lõi chỉ sinh rất ít năng lượng.", "Một cơ chế tự điều chỉnh giữ cho Mặt Trời tỏa sáng đều đặn."],
+        body: "Nếu Mặt Trời cháy như than, nó đã tắt từ rất lâu. Nguồn năng lượng thật của nó là phản ứng nhiệt hạch. Trong lõi, các hạt nhân hydrogen kết hợp thành helium, và sản phẩm nhẹ hơn nguyên liệu ban đầu khoảng 0,7%. Phần chênh lệch ấy thoát ra dưới dạng năng lượng.\n\nCon số thật khó hình dung. Mỗi giây có khoảng 600 triệu tấn hydrogen được chuyển hóa, trong đó chừng 4 triệu tấn trở thành năng lượng. Dù vậy, Mặt Trời vẫn còn sống được khoảng 5 tỉ năm nữa.\n\nĐiều bất ngờ là thế này. Lõi nóng khoảng 15 triệu °C, nhưng mỗi mét khối ở đó nhiều nhất chỉ sinh ra vài trăm watt, tương đương một đống phân ủ đang hoai. Mặt Trời sáng là nhờ quá lớn, chứ không phải vì phản ứng bên trong dữ dội. Phần lớn proton cứ va vào nhau rồi bật ra suốt hàng tỉ năm trước khi có một lần kết hợp được.\n\nChính sự chậm chạp ấy giữ cho Mặt Trời ổn định. Nếu lõi sinh quá nhiều năng lượng, nó phồng ra, nguội bớt và phản ứng chậm lại. Nếu sinh quá ít, lực hấp dẫn ép lõi chặt hơn và phản ứng lại nhanh lên.\n\nNăng lượng đi ra ngoài trước hết ở dạng bức xạ, bị hấp thụ rồi phát lại hết lần này đến lần khác, sau đó theo những dòng plasma nóng dâng lên. NASA ước tính chặng đường qua vùng bên trong mất khoảng 170.000 năm. Từ bề mặt, ánh sáng chỉ mất chừng tám phút để đến chỗ ta. Vệt nắng trên tay bạn hôm nay đã lên đường từ thời loài người còn sống cùng người Neanderthal.",
+        keyTakeaways: ["Phản ứng nhiệt hạch biến khoảng 0,7% khối lượng hydrogen thành năng lượng.", "Mặt Trời mạnh vì nó khổng lồ, còn mỗi mét khối lõi chỉ sinh rất ít năng lượng.", "Một cơ chế tự điều chỉnh giữ cho Mặt Trời tỏa sáng đều đặn."],
         didYouKnow: "Theo NASA, cứ mỗi 1,5 phần triệu giây, Mặt Trời tỏa ra nhiều năng lượng hơn cả loài người dùng trong một năm.",
         quiz: {
           question: "Nếu lõi Mặt Trời bắt đầu sinh hơi nhiều năng lượng thì sao?",
-          choices: ["Lõi nở ra, nguội bớt và phản ứng chậm lại", "Mặt Trời nổ tung ngay", "Mặt Trời hút thêm hydro từ không gian"],
+          choices: ["Lõi nở ra, nguội bớt và phản ứng chậm lại", "Mặt Trời nổ tung ngay", "Mặt Trời hút thêm hydrogen từ không gian"],
           correctIndex: 0,
           explanation: "Cơ chế này giống như bộ điều nhiệt, giữ cho Mặt Trời luôn ổn định.",
         },
@@ -248,18 +248,18 @@ export const whyTheSunShines = defineTopic({
       deep_dive: {
         title: "Chuỗi proton–proton và ngôi sao ở thế cân bằng",
         dek: "Phản ứng nhiệt hạch trong Mặt Trời dựa vào hiệu ứng đường hầm lượng tử, và vào một bước mở đầu cực kỳ hiếm khi xảy ra.",
-        body: "Ở những ngôi sao có khối lượng cỡ Mặt Trời, phần lớn năng lượng đến từ chuỗi proton–proton. Trước hết, hai proton kết hợp thành đơteri. Một proton biến thành neutron, giải phóng một positron và một hạt neutrino. Tiếp theo, đơteri bắt thêm một proton để thành heli-3 và phát ra tia gamma. Trong nhánh phổ biến nhất, hai hạt nhân heli-3 kết hợp thành heli-4 và trả lại hai proton. Tính chung, bốn proton tạo thành một hạt nhân heli-4 và giải phóng khoảng 26,7 MeV. Những ngôi sao nặng hơn chủ yếu dùng con đường khác là chu trình CNO, trong đó cacbon, nitơ và oxy đóng vai trò chất xúc tác.\n\nCó hai trở ngại làm quá trình này chậm. Thứ nhất là lực đẩy điện. Ngay ở 15 triệu °C, một proton bình thường vẫn không đủ năng lượng để vượt qua rào cản. Cơ học lượng tử cho phép nó “chui hầm” qua, với xác suất nhỏ. Thứ hai là lực hạt nhân yếu. Hai proton không thể gắn thành một cặp bền, nên một hạt phải biến thành neutron ngay trong lần gặp gỡ cực ngắn ngủi. Trung bình, một proton trong lõi phải chờ khoảng 9 tỉ năm mới gặp dịp đó. Chính bước đầu tiên này quyết định nhịp độ của cả Mặt Trời.\n\nLõi chiếm khoảng một phần năm đến một phần tư bán kính Mặt Trời. Ngay tại tâm, khối lượng riêng vào khoảng 150 gam trên centimet khối. Theo các mô hình, công suất lớn nhất ở đó chỉ chừng 277 watt trên mét khối. Càng ra xa, phản ứng càng giảm rất nhanh, và gần như ngừng hẳn ở khoảng 30% bán kính, nơi nhiệt độ chừng 7 triệu °C.\n\nKhông có ánh sáng nào đi thẳng từ lõi ra, vậy sao ta biết được những điều này? Nhờ neutrino. Hạt này hầu như không tương tác với vật chất, nên thoát khỏi Mặt Trời chỉ sau vài giây và tới Trái Đất sau khoảng tám phút. Năm 2014, thí nghiệm Borexino ở Ý công bố đã thu được trực tiếp neutrino sinh ra từ bước proton–proton đầu tiên. Số lượng khớp với dự đoán của các mô hình.\n\nThế cân bằng này không kéo dài mãi. Khi heli tích tụ, lõi co lại và nóng hơn, khiến Mặt Trời sáng dần lên rất chậm. Khoảng 5 tỉ năm nữa, hydro trong lõi sẽ cạn. Mặt Trời sẽ phồng lên thành sao khổng lồ đỏ, rồi cuối cùng để lại một sao lùn trắng.",
-        keyTakeaways: ["Chuỗi proton–proton biến bốn proton thành heli-4 và khoảng 26,7 MeV năng lượng.", "Hiệu ứng đường hầm lượng tử làm cho phản ứng có thể xảy ra, còn lực yếu làm cho nó chậm.", "Neutrino cho ta biết điều đang diễn ra trong lõi ngay lúc này."],
+        body: "Ở những ngôi sao có khối lượng cỡ Mặt Trời, phần lớn năng lượng đến từ chuỗi proton–proton. Trước hết, hai proton kết hợp thành deuterium. Một proton biến thành neutron, giải phóng một positron và một hạt neutrino. Tiếp theo, deuterium bắt thêm một proton để thành helium-3 và phát ra tia gamma. Trong nhánh phổ biến nhất, hai hạt nhân helium-3 kết hợp thành helium-4 và trả lại hai proton. Tính chung, bốn proton tạo thành một hạt nhân helium-4 và giải phóng khoảng 26,7 MeV. Những ngôi sao nặng hơn chủ yếu dùng con đường khác là chu trình CNO, trong đó carbon, nitrogen và oxygen đóng vai trò chất xúc tác.\n\nCó hai trở ngại làm quá trình này chậm. Thứ nhất là lực đẩy điện. Ngay ở 15 triệu °C, một proton bình thường vẫn không đủ năng lượng để vượt qua rào cản. Cơ học lượng tử cho phép nó “chui hầm” qua, với xác suất nhỏ. Thứ hai là lực hạt nhân yếu. Hai proton không thể gắn thành một cặp bền, nên một hạt phải biến thành neutron ngay trong lần gặp gỡ cực ngắn ngủi. Trung bình, một proton trong lõi phải chờ khoảng 9 tỉ năm mới gặp dịp đó. Chính bước đầu tiên này quyết định nhịp độ của cả Mặt Trời.\n\nLõi chiếm khoảng một phần năm đến một phần tư bán kính Mặt Trời. Ngay tại tâm, khối lượng riêng vào khoảng 150 gam trên centimét khối. Theo các mô hình, công suất lớn nhất ở đó chỉ chừng 277 watt trên mét khối. Càng ra xa, phản ứng càng giảm rất nhanh, và gần như ngừng hẳn ở khoảng 30% bán kính, nơi nhiệt độ chừng 7 triệu °C.\n\nKhông có ánh sáng nào đi thẳng từ lõi ra, vậy sao ta biết được những điều này? Nhờ neutrino. Hạt này hầu như không tương tác với vật chất, nên thoát khỏi Mặt Trời chỉ sau vài giây và tới Trái Đất sau khoảng tám phút. Năm 2014, thí nghiệm Borexino ở Ý công bố đã thu được trực tiếp neutrino sinh ra từ bước proton–proton đầu tiên. Số lượng khớp với dự đoán của các mô hình.\n\nThế cân bằng này không kéo dài mãi. Khi helium tích tụ, lõi co lại và nóng hơn, khiến Mặt Trời sáng dần lên rất chậm. Khoảng 5 tỉ năm nữa, hydrogen trong lõi sẽ cạn. Mặt Trời sẽ phồng lên thành sao khổng lồ đỏ, rồi cuối cùng để lại một sao lùn trắng.",
+        keyTakeaways: ["Chuỗi proton–proton biến bốn proton thành helium-4 và khoảng 26,7 MeV năng lượng.", "Hiệu ứng đường hầm lượng tử làm cho phản ứng có thể xảy ra, còn lực yếu làm cho nó chậm.", "Neutrino cho ta biết điều đang diễn ra trong lõi ngay lúc này."],
         didYouKnow: "Phản ứng trong Mặt Trời không thật sự là phản ứng dây chuyền, vì lần kết hợp này không kích hoạt lần kế tiếp. Sức nóng và áp suất mới là thứ duy trì nó.",
         quiz: {
           question: "Bước nào quyết định tốc độ phản ứng nhiệt hạch trong Mặt Trời?",
-          choices: ["Hai hạt nhân heli-3 kết hợp", "Ánh sáng rời khỏi bề mặt", "Hai proton kết hợp thành đơteri"],
+          choices: ["Hai hạt nhân helium-3 kết hợp", "Ánh sáng rời khỏi bề mặt", "Hai proton kết hợp thành deuterium"],
           correctIndex: 2,
           explanation: "Bước này cần cả hiệu ứng đường hầm lẫn một biến đổi hiếm gặp do lực yếu, nên trung bình mỗi proton phải chờ hàng tỉ năm.",
         },
         previewQuestion: "Theo vật lý cổ điển, lõi Mặt Trời chưa đủ nóng để có phản ứng nhiệt hạch. Vậy sao nó vẫn sáng?",
         openQuestions: [
-          "Chính xác thì lõi Mặt Trời chứa bao nhiêu cacbon, nitơ và oxy?",
+          "Chính xác thì lõi Mặt Trời chứa bao nhiêu carbon, nitrogen và oxygen?",
           "Con người có xây được nhà máy nhiệt hạch phát điện ổn định không?",
           "Các dòng chảy bên trong Mặt Trời tạo ra chu kỳ hoạt động 11 năm như thế nào?",
         ],

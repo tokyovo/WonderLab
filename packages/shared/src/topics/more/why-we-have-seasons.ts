@@ -186,7 +186,7 @@ export const whyWeHaveSeasons = defineTopic({
       kids: {
         title: "Vì sao có các mùa?",
         dek: "Trái Đất vừa đi vừa nghiêng mình. Nhờ thế mà có mùa hè và mùa đông.",
-        body: "Mỗi năm, Trái Đất đi hết một vòng quanh Mặt Trời. Nhưng nó không đứng thẳng. Nó nghiêng về một bên, giống con quay của em.\n\nCó lúc nửa trên của Trái Đất ngả về phía Mặt Trời. Ở đó nắng gắt và ngày dài. Mùa hè đến rồi! Nửa năm sau, nửa trên lại ngả ra xa. Nắng yếu đi, ngày ngắn lại. Rét quá, mùa đông đấy!\n\nKhi nửa trên là mùa hè thì nửa dưới là mùa đông. Vì vậy vào tháng 12, các bạn nhỏ ở nước Úc lại được ra biển bơi lội.",
+        body: "Mỗi năm, Trái Đất đi hết một vòng quanh Mặt Trời. Nhưng nó không đứng thẳng. Nó nghiêng về một bên, giống con quay của bạn.\n\nCó lúc nửa trên của Trái Đất ngả về phía Mặt Trời. Ở đó nắng gắt và ngày dài. Mùa hè đến rồi! Nửa năm sau, nửa trên lại ngả ra xa. Nắng yếu đi, ngày ngắn lại. Rét quá, mùa đông đấy!\n\nKhi nửa trên là mùa hè thì nửa dưới là mùa đông. Vì vậy vào tháng 12, các bạn nhỏ ở nước Úc lại được ra biển bơi lội.",
         keyTakeaways: ["Trái Đất nghiêng về một bên.", "Nửa nào ngả về phía Mặt Trời thì có mùa hè.", "Nửa trên và nửa dưới có mùa trái ngược nhau."],
         didYouKnow: "Trái Đất gần Mặt Trời nhất vào tháng 1, đúng lúc Hà Nội đang rét!",
         quiz: {
@@ -197,7 +197,7 @@ export const whyWeHaveSeasons = defineTopic({
         },
         previewQuestion: "Đoán xem: Trái Đất đứng thẳng hay nghiêng?",
         tryAtHome: {
-          title: "Em làm Trái Đất",
+          title: "Bạn làm Trái Đất",
           materials: ["Một chiếc đèn", "Một quả cam hoặc quả bóng", "Bút chì hoặc hình dán"],
           steps: [
             "Nhờ người lớn đặt đèn ở giữa phòng. Đèn là Mặt Trời.",
@@ -233,7 +233,7 @@ export const whyWeHaveSeasons = defineTopic({
       },
       adult: {
         title: "Các mùa do góc chiếu, không do khoảng cách",
-        dek: "Độ nghiêng 23,4 độ có sức nặng hơn hẳn 5 triệu kilômét xa gần.",
+        dek: "Độ nghiêng 23,4 độ quan trọng hơn hẳn 5 triệu kilômét xa hay gần.",
         body: "Thử hỏi vì sao mùa hè nóng, nhiều người lớn sẽ đáp rằng khi đó Trái Đất gần Mặt Trời hơn. Tờ lịch lại nói khác. Trái Đất gần Mặt Trời nhất vào đầu tháng 1, cách khoảng 147 triệu kilômét, và xa nhất vào đầu tháng 7, khoảng 152 triệu kilômét. Tháng 1, cả hành tinh nhận nhiều nắng hơn chừng 7%, vậy mà bán cầu Bắc vẫn rét.\n\nNguyên nhân thật nằm ở trục quay. Trục nghiêng 23,4 độ và quanh năm chỉ về cùng một hướng trong không gian. Vì thế hai bán cầu lần lượt ngả về phía Mặt Trời, và hai tác động cộng lại với nhau. Mặt Trời lên cao thì nắng dồn vào diện tích nhỏ hơn, còn ngày dài thì nắng có thêm thời gian sưởi ấm.\n\nHà Nội, ở vĩ độ 21 độ Bắc, cho thấy cả hai. Giữa trưa cuối tháng 6, Mặt Trời gần như ở ngay đỉnh đầu, cao khoảng 88 độ so với đường chân trời. Cuối tháng 12, nó chỉ lên được khoảng 46 độ, nên lúc giữa trưa mỗi mét vuông đất bằng nhận ít nắng trực tiếp hơn chừng 30%. Ban ngày cũng ngắn đi, từ hơn 13 giờ xuống dưới 11 giờ.\n\nTrời thường nóng nhất vài tuần sau ngày dài nhất, vì đất và biển cần thời gian để ấm lên. Hiện tượng này gọi là độ trễ mùa.\n\nCàng gần xích đạo, Mặt Trời tháng nào cũng lên cao nên nhiệt độ ít thay đổi. Ở đó người ta thường phân mùa theo mưa. Thành phố Hồ Chí Minh có mùa mưa và mùa khô, do gió mùa đổi hướng trong năm. Xét đến cùng, gió mùa cũng bắt nguồn từ cách Mặt Trời sưởi ấm một Trái Đất nằm nghiêng.",
         keyTakeaways: ["Trái Đất gần Mặt Trời nhất vào đầu tháng 1.", "Góc chiếu của nắng và độ dài ban ngày cùng tạo nên các mùa.", "Ở vùng nhiệt đới, mưa thường phân mùa rõ hơn nhiệt độ."],
         didYouKnow: "Ở Thành phố Hồ Chí Minh, mỗi năm có hai lần Mặt Trời giữa trưa đứng ngay đỉnh đầu. Khi đó cây cột thẳng đứng gần như không có bóng.",
@@ -243,7 +243,7 @@ export const whyWeHaveSeasons = defineTopic({
           correctIndex: 1,
           explanation: "Trong vài tuần sau hạ chí, đất và biển vẫn nhận nhiệt nhiều hơn lượng nhiệt mất đi.",
         },
-        previewQuestion: "Tháng 1 Trái Đất gần Mặt Trời nhất, sao Bắc Bán cầu lại không nóng nhất?",
+        previewQuestion: "Tháng 1 Trái Đất gần Mặt Trời nhất, sao bán cầu Bắc lại không nóng nhất?",
       },
       deep_dive: {
         title: "Trục quay giữ hướng, lượng nắng, và những mùa trôi dần",

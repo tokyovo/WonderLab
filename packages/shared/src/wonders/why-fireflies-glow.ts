@@ -40,7 +40,7 @@ export const whyFirefliesGlow = defineWonder({
     missions: [
       { text: t("Load the lamp with 3 things, but keep it dark", "Nạp 3 thứ vào đèn mà đèn vẫn tối"), goal: { kind: "result", index: 0 } },
       { text: t("Switch the lamp on", "Bật đèn lên"), goal: { kind: "result", index: 1 } },
-      { text: t("Is the spoon dirty? Make light that could only come from the germs", "Thìa có bẩn không? Làm đèn sáng theo cách chỉ xảy ra khi có vi khuẩn"), goal: { kind: "result", index: 2 } },
+      { text: t("Is the spoon dirty? Make light that could only come from the germs", "Thìa có bẩn không? Tạo ánh sáng mà chỉ vi khuẩn mới làm ra được"), goal: { kind: "result", index: 2 } },
     ],
   },
   story: [

@@ -8,9 +8,9 @@ export const whyYouYawn = defineWonder({
   hook: t("Be the detective. Try not to yawn on the job!", "Hãy làm thám tử. Cố đừng ngáp khi phá án nhé!"),
   guess: {
     question: t("Why do people yawn?", "Vì sao người ta ngáp?"),
-    choices: [t("To get more oxygen", "Để lấy thêm oxy"), t("To rest a tired mouth", "Để cái miệng mệt được nghỉ"), t("Scientists are still not sure", "Các nhà khoa học vẫn chưa chắc")],
+    choices: [t("To get more oxygen", "Để lấy thêm oxygen"), t("To rest a tired mouth", "Để cái miệng mệt được nghỉ"), t("Scientists are still not sure", "Các nhà khoa học vẫn chưa chắc")],
     correct: 2,
-    why: t("Many people say oxygen, but a test in 1987 did not back that up. The real reason is still being worked out.", "Nhiều người nói là để lấy oxy, nhưng một thí nghiệm năm 1987 không ủng hộ ý đó. Lý do thật vẫn đang được tìm hiểu."),
+    why: t("Many people say oxygen, but a test in 1987 did not back that up. The real reason is still being worked out.", "Nhiều người nói là để lấy oxygen, nhưng một thí nghiệm năm 1987 không ủng hộ ý đó. Lý do thật vẫn đang được tìm hiểu."),
   },
   lab: {
     engine: "arrange",
@@ -18,7 +18,7 @@ export const whyYouYawn = defineWonder({
       mode: "bins",
       bins: [t("Seen for real", "Đã thấy tận mắt"), t("Tests say no", "Thử rồi, không phải"), t("Still a puzzle", "Vẫn còn bí ẩn")],
       items: [
-        { icon: "🫁", name: t("We yawn because we need oxygen", "Ta ngáp vì thiếu oxy"), note: t("People breathed pure oxygen and yawned just as much.", "Người ta thở oxy tinh khiết mà vẫn ngáp như thường."), bin: 1 },
+        { icon: "🫁", name: t("We yawn because we need oxygen", "Ta ngáp vì thiếu oxygen"), note: t("People breathed pure oxygen and yawned just as much.", "Người ta thở oxygen tinh khiết mà vẫn ngáp như thường."), bin: 1 },
         { icon: "👶", name: t("Babies yawn before they are born", "Em bé ngáp từ trong bụng mẹ"), note: t("Ultrasound videos show it.", "Video siêu âm cho thấy điều đó."), bin: 0 },
         { icon: "🧊", name: t("A yawn cools a warm brain", "Cái ngáp làm mát bộ não đang nóng"), note: t("Some tests fit. Scientists still argue.", "Vài thí nghiệm khớp. Các nhà khoa học còn tranh luận."), bin: 2 },
         { icon: "👀", name: t("Seeing a yawn can make you yawn", "Thấy người khác ngáp, ta dễ ngáp theo"), note: t("About half of grown-ups catch a yawn.", "Khoảng một nửa người lớn bị “lây” ngáp."), bin: 0 },
@@ -34,16 +34,16 @@ export const whyYouYawn = defineWonder({
   },
   story: [
     { icon: "🥱", title: t("One yawn, step by step", "Một cái ngáp diễn ra thế nào"), body: t("Your jaw opens very wide and you take a long, deep breath in. There is a tiny pause, then the air goes out. The whole thing lasts about 5 seconds.", "Hàm mở thật rộng và bạn hít vào một hơi dài, sâu. Dừng một chút xíu, rồi hơi thở ra. Tất cả chỉ khoảng 5 giây.") },
-    { icon: "🧪", title: t("How to test an idea", "Cách kiểm tra một ý tưởng"), body: t("If yawns fetch oxygen, extra oxygen should stop them. Scientists tried it. People yawned just as often! A good test can knock down an idea everyone believes.", "Nếu ngáp để lấy oxy thì thở thêm oxy phải hết ngáp. Các nhà khoa học đã thử. Mọi người vẫn ngáp y như cũ! Một thí nghiệm tốt có thể đánh đổ điều ai cũng tin.") },
+    { icon: "🧪", title: t("How to test an idea", "Cách kiểm tra một ý tưởng"), body: t("If yawns fetch oxygen, extra oxygen should stop them. Scientists tried it. People yawned just as often! A good test can knock down an idea everyone believes.", "Nếu ngáp để lấy oxygen thì thở thêm oxygen phải hết ngáp. Các nhà khoa học đã thử. Mọi người vẫn ngáp y như cũ! Một thí nghiệm tốt có thể đánh đổ điều ai cũng tin.") },
     { icon: "🐟", title: t("Yawning runs in the family", "Cả họ nhà động vật đều ngáp"), body: t("Mammals, birds, reptiles and even fish yawn. Something so common is probably useful. The big question is how.", "Thú, chim, bò sát và cả cá cũng ngáp. Chuyện phổ biến đến vậy hẳn là có ích. Câu hỏi lớn là có ích thế nào.") },
     { icon: "👥", title: t("Yawns that spread", "Cái ngáp biết lây"), body: t("In one study, a grown-up yawned while reading stories to children. Most toddlers did not yawn back. From about age 4, many more did. Not everyone catches yawns, and that's fine.", "Trong một nghiên cứu, người lớn vừa đọc truyện vừa ngáp. Hầu hết các bé dưới 4 tuổi không ngáp theo. Từ khoảng 4 tuổi, nhiều bạn ngáp theo hơn hẳn. Có người không bị lây ngáp, và thế cũng bình thường.") },
   ],
   prove: [
     {
-      question: t("People breathed pure oxygen and still yawned as often. What does that tell us?", "Người ta thở oxy tinh khiết mà vẫn ngáp nhiều như cũ. Điều đó cho biết gì?"),
-      choices: [t("Oxygen makes you sleepy", "Oxy làm người ta buồn ngủ"), t("Yawning is probably not about oxygen", "Ngáp có lẽ không phải vì oxy"), t("The people were pretending", "Những người đó giả vờ")],
+      question: t("People breathed pure oxygen and still yawned as often. What does that tell us?", "Người ta thở oxygen tinh khiết mà vẫn ngáp nhiều như cũ. Điều đó cho biết gì?"),
+      choices: [t("Oxygen makes you sleepy", "Oxygen làm người ta buồn ngủ"), t("Yawning is probably not about oxygen", "Ngáp có lẽ không phải vì oxygen"), t("The people were pretending", "Những người đó giả vờ")],
       correct: 1,
-      why: t("If oxygen were the reason, more oxygen should mean fewer yawns.", "Nếu oxy là lý do, có thêm oxy thì phải bớt ngáp."),
+      why: t("If oxygen were the reason, more oxygen should mean fewer yawns.", "Nếu oxygen là lý do, có thêm oxygen thì phải bớt ngáp."),
     },
     {
       question: t("A friend says: “It's proven that yawns cool the brain.” What is a good answer?", "Một người bạn nói: “Đã chứng minh ngáp là để làm mát não.” Câu trả lời nào hay?"),

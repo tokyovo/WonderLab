@@ -54,7 +54,7 @@ export const whyYouYawn = defineTopic({
   ],
   mythReality: {
     en: { myth: "You yawn because your body needs more oxygen.", reality: "Scientists tested this in 1987. People who breathed pure oxygen, or air with extra carbon dioxide, did not change how much they yawned. Exercise that doubled breathing rate made no difference either." },
-    vi: { myth: "Ta ngáp vì cơ thể thiếu oxy.", reality: "Các nhà khoa học đã kiểm tra ý này vào năm 1987. Người thở oxy tinh khiết, hoặc không khí có thêm carbon dioxide, vẫn ngáp nhiều như cũ. Tập thể dục đến mức nhịp thở tăng gấp đôi cũng không làm số lần ngáp thay đổi." },
+    vi: { myth: "Ta ngáp vì cơ thể thiếu oxygen.", reality: "Các nhà khoa học đã kiểm tra ý này vào năm 1987. Người thở oxygen tinh khiết, hoặc không khí có thêm carbon dioxide, vẫn ngáp nhiều như cũ. Tập thể dục đến mức nhịp thở tăng gấp đôi cũng không làm số lần ngáp thay đổi." },
   },
   prediction: {
     en: {
@@ -146,37 +146,37 @@ export const whyYouYawn = defineTopic({
     },
     vi: {
       kids: {
-        title: "Vì sao con ngáp?",
+        title: "Vì sao bạn ngáp?",
         dek: "Ai cũng ngáp, mà chưa ai biết chắc vì sao.",
-        body: "Miệng con mở thật to. Con hít vào, hít vào, hít vào nữa. Rồi thở ra. Đó là một cái ngáp!\n\nNhiều người nói ta ngáp để lấy thêm oxy, phần không khí mà cơ thể cần. Các nhà khoa học đã kiểm tra điều đó. Họ cho mọi người thở thêm oxy. Vậy mà mọi người vẫn ngáp nhiều như cũ! Thế nên có lẽ oxy không phải là lý do.\n\nCó thể ngáp giúp làm mát não. Có thể ngáp giúp ta tỉnh ngủ. Các nhà khoa học vẫn đang tìm hiểu. Đây là một bí ẩn thật sự, và ngày nào con cũng làm.",
-        keyTakeaways: ["Ngáp là hít một hơi dài với cái miệng mở thật to.", "Thở thêm oxy không làm hết ngáp.", "Các nhà khoa học vẫn chưa biết chắc vì sao ta ngáp."],
+        body: "Miệng bạn mở thật to. Bạn hít vào, hít vào, hít vào nữa. Rồi thở ra. Đó là một cái ngáp!\n\nNhiều người nói ta ngáp để lấy thêm oxygen, phần không khí mà cơ thể cần. Các nhà khoa học đã kiểm tra điều đó. Họ cho mọi người thở thêm oxygen. Vậy mà mọi người vẫn ngáp nhiều như cũ! Thế nên có lẽ oxygen không phải là lý do.\n\nCó thể ngáp giúp làm mát não. Có thể ngáp giúp ta tỉnh ngủ. Các nhà khoa học vẫn đang tìm hiểu. Đây là một bí ẩn thật sự, và ngày nào bạn cũng làm.",
+        keyTakeaways: ["Ngáp là hít một hơi dài với cái miệng mở thật to.", "Thở thêm oxygen không làm hết ngáp.", "Các nhà khoa học vẫn chưa biết chắc vì sao ta ngáp."],
         didYouKnow: "Em bé biết ngáp từ khi còn trong bụng mẹ!",
         quiz: {
-          question: "Khi được thở thêm oxy, mọi người thế nào?",
+          question: "Khi được thở thêm oxygen, mọi người thế nào?",
           choices: ["Hết ngáp hẳn", "Ngủ thiếp đi", "Vẫn ngáp nhiều như cũ"],
           correctIndex: 2,
-          explanation: "Oxy không tạo ra khác biệt, nên có lẽ ngáp là vì chuyện khác.",
+          explanation: "Oxygen không tạo ra khác biệt, nên có lẽ ngáp là vì chuyện khác.",
         },
-        previewQuestion: "Đoán xem: có thêm oxy thì có hết ngáp không?",
+        previewQuestion: "Đoán xem: có thêm oxygen thì có hết ngáp không?",
         tryAtHome: {
           title: "Bắt một cái ngáp",
           materials: ["Cả nhà", "Giấy và bút chì"],
-          steps: ["Khi cả nhà ngồi cùng nhau, con giả vờ ngáp một cái thật to.", "Đếm thầm đến 90. Ai ngáp theo con?", "Ghi tên người đó lại.", "Thử vào buổi sáng rồi buổi tối. Kết quả có giống nhau không?"],
+          steps: ["Khi cả nhà ngồi cùng nhau, bạn giả vờ ngáp một cái thật to.", "Đếm thầm đến 90. Ai ngáp theo bạn?", "Ghi tên người đó lại.", "Thử vào buổi sáng rồi buổi tối. Kết quả có giống nhau không?"],
         },
       },
       explorer: {
         title: "Vụ án cái ngáp chưa có lời giải",
         dek: "Lời giải thích nổi tiếng nhất đã trượt bài kiểm tra. Hai lời giải thích mới hơn vẫn đang chờ xét xử.",
-        body: "Một cái ngáp kéo dài khoảng năm giây. Hàm căng ra, bạn hít một hơi thật sâu, dừng một chút rồi thở ra. Thú, chim, bò sát và cả cá cũng ngáp.\n\nNgười ta hay kể rằng ngáp là để lấy oxy. Năm 1987, các nhà khoa học đem chuyện ấy ra kiểm tra. Họ cho người tham gia thở oxy tinh khiết, hoặc không khí có thêm carbon dioxide. Số lần ngáp chẳng thay đổi. Vậy là câu chuyện ấy không đứng vững.\n\nMột ý tưởng mới hơn cho rằng ngáp giúp làm mát não. Ở chuột, nhiệt độ não tăng lên ngay trước cái ngáp và giảm xuống sau đó. Ý tưởng khác cho rằng ngáp giúp ta tỉnh táo hơn, và đúng là tim người ta có đập nhanh lên một chút trong lúc ngáp. Nhưng cả hai ý tưởng vẫn có người phản đối.\n\nNgáp còn biết lây. Khoảng một nửa người lớn ngáp theo khi thấy người khác ngáp. Không bị lây cũng là chuyện bình thường.",
-        keyTakeaways: ["Ý tưởng về oxy đã được kiểm tra và không đứng vững.", "Làm mát não và giúp tỉnh táo là hai ý tưởng vẫn đang được kiểm tra.", "Khoảng một nửa người lớn bị lây ngáp từ người khác."],
+        body: "Một cái ngáp kéo dài khoảng năm giây. Hàm căng ra, bạn hít một hơi thật sâu, dừng một chút rồi thở ra. Thú, chim, bò sát và cả cá cũng ngáp.\n\nNgười ta hay kể rằng ngáp là để lấy oxygen. Năm 1987, các nhà khoa học đem chuyện ấy ra kiểm tra. Họ cho người tham gia thở oxygen tinh khiết, hoặc không khí có thêm carbon dioxide. Số lần ngáp chẳng thay đổi. Vậy là câu chuyện ấy không đứng vững.\n\nMột ý tưởng mới hơn cho rằng ngáp giúp làm mát não. Ở chuột, nhiệt độ não tăng lên ngay trước cái ngáp và giảm xuống sau đó. Ý tưởng khác cho rằng ngáp giúp ta tỉnh táo hơn, và đúng là tim người ta có đập nhanh lên một chút trong lúc ngáp. Nhưng cả hai ý tưởng vẫn có người phản đối.\n\nNgáp còn biết lây. Khoảng một nửa người lớn ngáp theo khi thấy người khác ngáp. Không bị lây cũng là chuyện bình thường.",
+        keyTakeaways: ["Ý tưởng về oxygen đã được kiểm tra và không đứng vững.", "Làm mát não và giúp tỉnh táo là hai ý tưởng vẫn đang được kiểm tra.", "Khoảng một nửa người lớn bị lây ngáp từ người khác."],
         didYouKnow: "Đọc về cái ngáp cũng có thể làm bạn ngáp. Từ nãy đến giờ bạn thế nào rồi?",
         quiz: {
-          question: "Vì sao các nhà khoa học nghi ngờ ý tưởng về oxy?",
-          choices: ["Vì cá không thở", "Vì thở thêm oxy không làm số lần ngáp thay đổi", "Vì cái ngáp quá ngắn, không đo được"],
+          question: "Vì sao các nhà khoa học nghi ngờ ý tưởng về oxygen?",
+          choices: ["Vì cá không thở", "Vì thở thêm oxygen không làm số lần ngáp thay đổi", "Vì cái ngáp quá ngắn, không đo được"],
           correctIndex: 1,
-          explanation: "Nếu ngáp để lấy oxy thì khi thở thêm oxy, người ta phải ngáp ít đi.",
+          explanation: "Nếu ngáp để lấy oxygen thì khi thở thêm oxygen, người ta phải ngáp ít đi.",
         },
-        previewQuestion: "Bạn sẽ kiểm tra thế nào xem ngáp có phải vì oxy không?",
+        previewQuestion: "Bạn sẽ kiểm tra thế nào xem ngáp có phải vì oxygen không?",
         tryAtHome: {
           title: "Viết nhật ký ngáp",
           materials: ["Một cuốn sổ nhỏ", "Bút chì"],
@@ -185,9 +185,9 @@ export const whyYouYawn = defineTopic({
       },
       adult: {
         title: "Ngáp: chuyện quen thuộc chưa có lời giải thích ngã ngũ",
-        dek: "Oxy đã bị loại từ mấy chục năm trước. Làm mát não và tăng tỉnh táo là hai ứng viên hàng đầu, nhưng chưa ý nào được chứng minh.",
-        body: "Cái ngáp rất dễ nhận ra: hàm mở căng, hít vào một hơi dài, ngừng một thoáng rồi thở ra ngắn hơn. Ở người, trung bình mỗi cái ngáp dài khoảng năm giây. Người ta đã ghi nhận hành vi này ở mọi lớp động vật có xương sống, và siêu âm cho thấy thai nhi cũng ngáp.\n\nLời giải thích dân gian là oxy. Năm 1987, Robert Provine và cộng sự cho người tình nguyện thở oxy tinh khiết hoặc không khí có thêm carbon dioxide. Nhịp thở nhanh lên, nhưng số lần ngáp không đổi. Tập thể dục đến mức nhịp thở tăng gấp đôi cũng không ảnh hưởng gì.\n\nỨng viên thay thế nổi tiếng nhất là giả thuyết làm mát não. Người ta cho rằng động tác căng hàm và hơi hít sâu làm thay đổi dòng máu, nhờ đó mang bớt nhiệt đi. Số đo ở chuột cho thấy nhiệt độ não tăng trước cái ngáp và giảm sau đó. Trong một thí nghiệm trên người, những ai được chườm lạnh lên trán ngáp ít hơn khi xem video người khác ngáp. Phía phản biện lưu ý rằng túi chườm lạnh có thể đơn giản là làm người ta tỉnh ra.\n\nMột số người khác cho rằng ngáp làm tăng độ tỉnh táo. Nhịp tim đúng là có nhích lên trong chốc lát quanh đỉnh cái ngáp, nhưng đó chỉ là thay đổi nhỏ trong cơ thể, chưa phải bằng chứng rằng đầu óc minh mẫn hơn.\n\nNgáp lây có thể là một câu hỏi riêng. Khoảng một nửa người lớn ngáp theo người khác. Ở phần lớn trẻ em, phản ứng này chỉ xuất hiện từ khoảng bốn tuổi. Một số nghiên cứu thấy nó có liên hệ với sự đồng cảm, nhưng nếu bạn không bị lây ngáp thì cũng đừng suy diễn gì về bản thân.",
-        keyTakeaways: ["Ngáp không phụ thuộc vào lượng oxy hay carbon dioxide.", "Giả thuyết làm mát não có vài bằng chứng ủng hộ, nhưng thí nghiệm trên người còn điểm yếu.", "Ngáp lây có thể có lời giải thích riêng."],
+        dek: "Oxygen đã bị loại từ mấy chục năm trước. Làm mát não và tăng tỉnh táo là hai ứng viên hàng đầu, nhưng chưa ý nào được chứng minh.",
+        body: "Cái ngáp rất dễ nhận ra: hàm mở căng, hít vào một hơi dài, ngừng một thoáng rồi thở ra ngắn hơn. Ở người, trung bình mỗi cái ngáp dài khoảng năm giây. Người ta đã ghi nhận hành vi này ở mọi lớp động vật có xương sống, và siêu âm cho thấy thai nhi cũng ngáp.\n\nLời giải thích dân gian là oxygen. Năm 1987, Robert Provine và cộng sự cho người tình nguyện thở oxygen tinh khiết hoặc không khí có thêm carbon dioxide. Nhịp thở nhanh lên, nhưng số lần ngáp không đổi. Tập thể dục đến mức nhịp thở tăng gấp đôi cũng không ảnh hưởng gì.\n\nỨng viên thay thế nổi tiếng nhất là giả thuyết làm mát não. Người ta cho rằng động tác căng hàm và hơi hít sâu làm thay đổi dòng máu, nhờ đó mang bớt nhiệt đi. Số đo ở chuột cho thấy nhiệt độ não tăng trước cái ngáp và giảm sau đó. Trong một thí nghiệm trên người, những ai được chườm lạnh lên trán ngáp ít hơn khi xem video người khác ngáp. Phía phản biện lưu ý rằng túi chườm lạnh có thể đơn giản là làm người ta tỉnh ra.\n\nMột số người khác cho rằng ngáp làm tăng độ tỉnh táo. Nhịp tim đúng là có nhích lên trong chốc lát quanh đỉnh cái ngáp, nhưng đó chỉ là thay đổi nhỏ trong cơ thể, chưa phải bằng chứng rằng đầu óc minh mẫn hơn.\n\nNgáp lây có thể là một câu hỏi riêng. Khoảng một nửa người lớn ngáp theo người khác. Ở phần lớn trẻ em, phản ứng này chỉ xuất hiện từ khoảng bốn tuổi. Một số nghiên cứu thấy nó có liên hệ với sự đồng cảm, nhưng nếu bạn không bị lây ngáp thì cũng đừng suy diễn gì về bản thân.",
+        keyTakeaways: ["Ngáp không phụ thuộc vào lượng oxygen hay carbon dioxide.", "Giả thuyết làm mát não có vài bằng chứng ủng hộ, nhưng thí nghiệm trên người còn điểm yếu.", "Ngáp lây có thể có lời giải thích riêng."],
         didYouKnow: "Trong một nhóm thú được nghiên cứu, loài có não lớn hơn thường ngáp lâu hơn.",
         quiz: {
           question: "Thí nghiệm chườm lạnh có điểm yếu gì?",
@@ -200,7 +200,7 @@ export const whyYouYawn = defineTopic({
       deep_dive: {
         title: "Một lý thuyết tốt về cái ngáp phải giải thích được những gì",
         dek: "Một hành vi, nhiều tác nhân và ít nhất bốn chức năng được đề xuất. Phần khó là tách nguyên nhân khỏi tác dụng phụ.",
-        body: "Mọi lời giải thích về cái ngáp phải khớp với nhiều sự thật cùng lúc. Hành vi này rất cổ xưa: nó có mặt ở mọi lớp động vật có xương sống. Nó cũng xuất hiện rất sớm: trong một nghiên cứu, mười lăm thai nhi khỏe mạnh được siêu âm từ tuần 24 đến tuần 36, và có thể phân biệt cái ngáp với động tác há miệng thông thường nhờ miệng mở ra từ từ. Từ tuần 28, thai nhi ngáp thưa dần. Thai nhi không thở không khí, không thấy ai ngáp, cũng không buồn chán, nên vài câu chuyện quen thuộc không thể là lời giải thích trọn vẹn.\n\nGiả thuyết hô hấp đưa ra dự đoán rõ ràng và đã trượt. Năm 1987, cả oxy 100% lẫn carbon dioxide 3 đến 5% đều không làm đổi tần suất ngáp, dù cả hai đều khiến nhịp thở tăng. Nhóm tác giả kết luận rằng ngáp và thở được điều khiển riêng.\n\nGiả thuyết điều hòa nhiệt dự đoán rằng cái ngáp đến sau khi nhiệt độ não tăng, và sau cái ngáp nhiệt độ giảm. Số đo ở chuột khớp với điều này. Nó còn dự đoán một khoảng thích hợp: trời ấm vừa phải thì ngáp nhiều lên, nhưng khi không khí nóng đến mức chẳng làm mát được gì thì ngáp ít đi. Phía ủng hộ báo cáo rằng họ thấy đúng kiểu ấy. Các bài tổng quan chỉ ra rằng cơn buồn ngủ thường thay đổi cùng với nhiệt độ, và ít nghiên cứu tách được hai yếu tố này.\n\nGiả thuyết tỉnh táo phù hợp với thời điểm ta hay ngáp, quanh lúc thức dậy và khi làm việc tẻ nhạt. Số đo ở người cho thấy nhịp tim, thể tích phổi và độ căng cơ mắt tăng lên trong chốc lát. Câu hỏi là những thay đổi ấy có kéo dài hơn chính nỗ lực cơ bắp của cái ngáp hay không. Một cái vươn vai cũng làm nhịp tim nhích lên một lúc.\n\nCòn lại là giao tiếp xã hội. Ngáp lây là có thật, nhưng chỉ thấy ở một số loài và xuất hiện muộn hơn ngáp tự phát. Trong một nghiên cứu, không bé nào trong hai mươi bé một tuổi và chỉ một trong hai mươi bé hai tuổi ngáp theo người lớn đang đọc truyện, so với bảy trên hai mươi bé bốn tuổi. Điều đó gợi ý rằng đây là một hành vi cổ xưa về sau mới có thêm tác nhân xã hội, chứ không phải tiến hóa để phát tín hiệu. Mối liên hệ với sự đồng cảm vẫn còn bị tranh luận.\n\nCác ý tưởng này không nhất thiết loại trừ nhau. Một hành vi lâu đời đến vậy có thể làm nhiều việc, hoặc công việc ban đầu của nó khác với công việc hiện nay.",
+        body: "Mọi lời giải thích về cái ngáp phải khớp với nhiều sự thật cùng lúc. Hành vi này rất cổ xưa: nó có mặt ở mọi lớp động vật có xương sống. Nó cũng xuất hiện rất sớm: trong một nghiên cứu, mười lăm thai nhi khỏe mạnh được siêu âm từ tuần 24 đến tuần 36, và có thể phân biệt cái ngáp với động tác há miệng thông thường nhờ miệng mở ra từ từ. Từ tuần 28, thai nhi ngáp thưa dần. Thai nhi không thở không khí, không thấy ai ngáp, cũng không buồn chán, nên vài câu chuyện quen thuộc không thể là lời giải thích trọn vẹn.\n\nGiả thuyết hô hấp đưa ra dự đoán rõ ràng và đã trượt. Năm 1987, cả oxygen 100% lẫn carbon dioxide 3 đến 5% đều không làm đổi tần suất ngáp, dù cả hai đều khiến nhịp thở tăng. Nhóm tác giả kết luận rằng ngáp và thở được điều khiển riêng.\n\nGiả thuyết điều hòa nhiệt dự đoán rằng cái ngáp đến sau khi nhiệt độ não tăng, và sau cái ngáp nhiệt độ giảm. Số đo ở chuột khớp với điều này. Nó còn dự đoán một khoảng thích hợp: trời ấm vừa phải thì ngáp nhiều lên, nhưng khi không khí nóng đến mức chẳng làm mát được gì thì ngáp ít đi. Phía ủng hộ báo cáo rằng họ thấy đúng kiểu ấy. Các bài tổng quan chỉ ra rằng cơn buồn ngủ thường thay đổi cùng với nhiệt độ, và ít nghiên cứu tách được hai yếu tố này.\n\nGiả thuyết tỉnh táo phù hợp với thời điểm ta hay ngáp, quanh lúc thức dậy và khi làm việc tẻ nhạt. Số đo ở người cho thấy nhịp tim, thể tích phổi và độ căng cơ mắt tăng lên trong chốc lát. Câu hỏi là những thay đổi ấy có kéo dài hơn chính nỗ lực cơ bắp của cái ngáp hay không. Một cái vươn vai cũng làm nhịp tim nhích lên một lúc.\n\nCòn lại là giao tiếp xã hội. Ngáp lây là có thật, nhưng chỉ thấy ở một số loài và xuất hiện muộn hơn ngáp tự phát. Trong một nghiên cứu, không bé nào trong hai mươi bé một tuổi và chỉ một trong hai mươi bé hai tuổi ngáp theo người lớn đang đọc truyện, so với bảy trên hai mươi bé bốn tuổi. Điều đó gợi ý rằng đây là một hành vi cổ xưa về sau mới có thêm tác nhân xã hội, chứ không phải tiến hóa để phát tín hiệu. Mối liên hệ với sự đồng cảm vẫn còn bị tranh luận.\n\nCác ý tưởng này không nhất thiết loại trừ nhau. Một hành vi lâu đời đến vậy có thể làm nhiều việc, hoặc công việc ban đầu của nó khác với công việc hiện nay.",
         keyTakeaways: ["Lý thuyết đầy đủ phải đúng cho cả thai nhi, loài cá lẫn giảng đường.", "Trong thí nghiệm, rất khó tách nhiệt độ khỏi cơn buồn ngủ.", "Ngáp lây xuất hiện muộn hơn trong đời so với ngáp tự phát."],
         didYouKnow: "Ngành nghiên cứu cái ngáp có tên riêng trong tiếng Anh: chasmology.",
         quiz: {

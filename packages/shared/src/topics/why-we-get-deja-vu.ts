@@ -248,14 +248,14 @@ export const whyWeGetDejaVu = defineTopic({
       kids: {
         title: "Vì sao chúng ta bị déjà vu?",
         dek: "Déjà vu là cảm giác kỳ lạ rằng một điều mới tinh đã từng xảy ra. Đó là trí nhớ đang trêu mình một chút.",
-        body: "Con đã bao giờ bước vào một căn phòng lần đầu tiên mà bỗng nghĩ: ơ, hình như mình đến đây rồi? Nhưng con biết chắc là chưa. Cảm giác lạ lùng ấy có tên là déjà vu, tiếng Pháp nghĩa là “đã thấy rồi”. Nó thường chỉ kéo dài vài giây rồi tan đi.\n\nBộ não của mình lúc nào cũng kiểm tra xem thứ trước mắt là mới hay quen, và phần lớn thời gian não đoán đúng. Khi bị déjà vu, tín hiệu “mình biết cái này!” trong não bật lên nhầm. Các nhà khoa học cho rằng chuyện này có thể xảy ra khi một nơi mới trông hơi giống một nơi con từng thấy từ lâu rồi quên mất, chẳng hạn một căn phòng có bàn ghế kê ở đúng những chỗ y hệt. Não cảm thấy có gì đó khớp, nhưng lại không tìm ra ký ức cũ.\n\nRất nhiều người từng bị déjà vu, và người trẻ thường gặp nhiều hơn người lớn tuổi. Khi mệt, mình cũng dễ bị hơn. Déjà vu không phải phép thuật, cũng không có nghĩa là con nhìn thấy được tương lai. Đó chỉ là bộ não thông minh của con đang tự kiểm tra lại chính nó thôi.",
+        body: "Bạn đã bao giờ bước vào một căn phòng lần đầu tiên mà bỗng nghĩ: ơ, hình như mình đến đây rồi? Nhưng bạn biết chắc là chưa. Cảm giác lạ lùng ấy có tên là déjà vu, tiếng Pháp nghĩa là “đã thấy rồi”. Nó thường chỉ kéo dài vài giây rồi tan đi.\n\nBộ não của mình lúc nào cũng kiểm tra xem thứ trước mắt là mới hay quen, và phần lớn thời gian não đoán đúng. Khi bị déjà vu, tín hiệu “mình biết cái này!” trong não bật lên nhầm. Các nhà khoa học cho rằng chuyện này có thể xảy ra khi một nơi mới trông hơi giống một nơi bạn từng thấy từ lâu rồi quên mất, chẳng hạn một căn phòng có bàn ghế kê ở đúng những chỗ y hệt. Não cảm thấy có gì đó khớp, nhưng lại không tìm ra ký ức cũ.\n\nRất nhiều người từng bị déjà vu, và người trẻ thường gặp nhiều hơn người lớn tuổi. Khi mệt, mình cũng dễ bị hơn. Déjà vu không phải phép thuật, cũng không có nghĩa là bạn nhìn thấy được tương lai. Đó chỉ là bộ não thông minh của bạn đang tự kiểm tra lại chính nó thôi.",
         keyTakeaways: [
           "Déjà vu là cảm giác một điều mới tinh như đã từng xảy ra.",
           "Nó có thể xảy ra khi tín hiệu “mình biết cái này” trong não bật lên nhầm.",
           "Déjà vu rất thường gặp, thường vô hại, và không có nghĩa là mình thấy trước tương lai.",
         ],
         didYouKnow:
-          "Còn có một cảm giác ngược lại, gọi là jamais vu, tiếng Pháp nghĩa là “chưa bao giờ thấy”. Đó là khi một thứ rất quen, như một chữ con biết rõ, bỗng nhiên trông thật lạ.",
+          "Còn có một cảm giác ngược lại, gọi là jamais vu, tiếng Pháp nghĩa là “chưa bao giờ thấy”. Đó là khi một thứ rất quen, như một chữ bạn biết rõ, bỗng nhiên trông thật lạ.",
         quiz: {
           question: "Bị déjà vu thì cảm thấy thế nào?",
           choices: [
@@ -272,7 +272,7 @@ export const whyWeGetDejaVu = defineTopic({
           title: "Làm một chữ trở nên lạ hoắc",
           materials: ["Giấy", "Bút chì"],
           steps: [
-            "Chọn một chữ dễ mà con biết rõ, như “cửa” hay “mèo”.",
+            "Chọn một chữ dễ mà bạn biết rõ, như “cửa” hay “mèo”.",
             "Viết đi viết lại chữ đó dọc xuống trang giấy, khoảng 30 lần. Vừa viết vừa đọc khẽ.",
             "Chữ ấy có bắt đầu trông kỳ kỳ, như thể không phải chữ thật không? Cảm giác đó là jamais vu, ngược lại với déjà vu.",
             "Cảm giác quen hay lạ trong não có thể chao đảo theo cả hai chiều. Déjà vu khiến cái mới thấy như cũ, còn jamais vu khiến cái cũ thấy như mới.",
@@ -282,7 +282,7 @@ export const whyWeGetDejaVu = defineTopic({
       explorer: {
         title: "Khi trí nhớ báo “quen lắm” mà không biết vì sao",
         dek: "Déjà vu có thể xảy ra khi cảm giác quen thuộc trong não bật lên mà không có ký ức nào đi kèm để chứng minh.",
-        body: "Déjà vu là cảm giác rờn rợn rằng một khoảnh khắc mới tinh đã từng diễn ra, trong khi mình biết rõ điều đó không thể. Các cuộc khảo sát cho thấy khoảng hai phần ba số người, có khi còn nhiều hơn, từng trải qua ít nhất một lần. Nó hay gặp nhất ở tuổi thiếu niên và thanh niên, thưa dần khi lớn tuổi, và dễ xuất hiện hơn lúc mệt mỏi hay căng thẳng.\n\nĐể hiểu déjà vu, các nhà tâm lý học chia việc ghi nhớ thành hai phần. Hồi tưởng là lôi ra được chi tiết: mình đã ở đâu, có những ai, chuyện gì đã xảy ra. Cảm giác quen thuộc là linh cảm chớp nhoáng rằng thứ này không mới, như khi con nhận ra một gương mặt trước cả khi nhớ ra tên. Bình thường hai phần này khớp với nhau. Déjà vu có thể là lúc cảm giác quen bật lên rất mạnh, còn phần hồi tưởng thì tìm mãi chẳng thấy gì. Mỗi việc dường như do một vùng khác nhau trong thùy thái dương đảm nhận, nên thỉnh thoảng chúng có thể lệch nhịp.\n\nNhưng vì sao cảm giác quen lại bật lên với một thứ mới? Nhà tâm lý học Anne Cleary đã kiểm chứng một ý tưởng bằng thực tế ảo. Người tham gia dạo quanh những khung cảnh dựng trên máy tính. Sau đó họ xem những cảnh mới trông khác hẳn nhưng có cùng bố cục, đồ vật nằm ở đúng những vị trí cũ. Khi không nhớ ra cảnh trước, họ dễ báo là bị déjà vu hơn. Trong một nghiên cứu sau đó, người đang bị déjà vu thường tin chắc mình biết lối đi sẽ rẽ hướng nào. Thế nhưng họ đoán chẳng đúng hơn đoán bừa. Một số nhà nghiên cứu khác lại cho rằng déjà vu có thể là lúc hệ thống kiểm tra của não phát hiện cảm giác quen kia không khớp với sự thật.",
+        body: "Déjà vu là cảm giác rờn rợn rằng một khoảnh khắc mới tinh đã từng diễn ra, trong khi mình biết rõ điều đó không thể. Các cuộc khảo sát cho thấy khoảng hai phần ba số người, có khi còn nhiều hơn, từng trải qua ít nhất một lần. Nó hay gặp nhất ở tuổi thiếu niên và thanh niên, thưa dần khi lớn tuổi, và dễ xuất hiện hơn lúc mệt mỏi hay căng thẳng.\n\nĐể hiểu déjà vu, các nhà tâm lý học chia việc ghi nhớ thành hai phần. Hồi tưởng là lôi ra được chi tiết: mình đã ở đâu, có những ai, chuyện gì đã xảy ra. Cảm giác quen thuộc là linh cảm chớp nhoáng rằng thứ này không mới, như khi bạn nhận ra một gương mặt trước cả khi nhớ ra tên. Bình thường hai phần này khớp với nhau. Déjà vu có thể là lúc cảm giác quen bật lên rất mạnh, còn phần hồi tưởng thì tìm mãi chẳng thấy gì. Mỗi việc dường như do một vùng khác nhau trong thùy thái dương đảm nhận, nên thỉnh thoảng chúng có thể lệch nhịp.\n\nNhưng vì sao cảm giác quen lại bật lên với một thứ mới? Nhà tâm lý học Anne Cleary đã kiểm chứng một ý tưởng bằng thực tế ảo. Người tham gia dạo quanh những khung cảnh dựng trên máy tính. Sau đó họ xem những cảnh mới trông khác hẳn nhưng có cùng bố cục, đồ vật nằm ở đúng những vị trí cũ. Khi không nhớ ra cảnh trước, họ dễ báo là bị déjà vu hơn. Trong một nghiên cứu sau đó, người đang bị déjà vu thường tin chắc mình biết lối đi sẽ rẽ hướng nào. Thế nhưng họ đoán chẳng đúng hơn đoán bừa. Một số nhà nghiên cứu khác lại cho rằng déjà vu có thể là lúc hệ thống kiểm tra của não phát hiện cảm giác quen kia không khớp với sự thật.",
         keyTakeaways: [
           "Déjà vu rất phổ biến, nhiều nhất ở tuổi thiếu niên và thanh niên, và dễ xảy ra khi mệt hay căng thẳng.",
           "Nó có thể xảy ra khi cảm giác quen thuộc bật lên mà không có ký ức tương ứng.",
@@ -306,9 +306,9 @@ export const whyWeGetDejaVu = defineTopic({
           title: "Mẹo trí nhớ với danh sách từ",
           materials: ["Một người bạn hoặc người thân", "Giấy và bút chì cho người ấy"],
           steps: [
-            "Đọc chậm rãi danh sách này cho bạn nghe: giường, gối, chăn, đêm, mơ, ngáp, mệt, nghỉ ngơi, chợp mắt, thiu thiu, ru, báo thức.",
-            "Đợi một phút. Sau đó nhờ bạn viết ra tất cả những từ còn nhớ.",
-            "Xem bạn có viết chữ “ngủ” không. Chữ đó chưa hề có trong danh sách! Nhiều người vẫn viết thêm vào, có người còn chắc mẩm là đã nghe thấy.",
+            "Đọc chậm rãi danh sách này cho người ấy nghe: giường, gối, chăn, đêm, mơ, ngáp, mệt, nghỉ ngơi, chợp mắt, thiu thiu, ru, báo thức.",
+            "Đợi một phút. Sau đó nhờ người ấy viết ra tất cả những từ còn nhớ.",
+            "Xem người ấy có viết chữ “ngủ” không. Chữ đó chưa hề có trong danh sách! Nhiều người vẫn viết thêm vào, có người còn chắc mẩm là đã nghe thấy.",
             "Từ nào trong danh sách cũng gắn với giấc ngủ, nên chữ “ngủ” thấy quen dù chưa ai đọc. Các nhà nghiên cứu déjà vu dùng những danh sách kiểu này để tìm hiểu cách não nhận ra một cảm giác quen giả.",
           ],
         },
