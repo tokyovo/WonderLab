@@ -2,6 +2,7 @@ import { CATEGORY_LABELS, TOPICS, categoryStamps, milestones, type Stamp } from 
 import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { MILESTONE_COPY, UI } from "./copy.ts";
+import { fullPassport } from "./state.ts";
 import { RADIUS, SPACE } from "./theme.ts";
 import { Card, Heading, Txt } from "./ui.tsx";
 
@@ -11,11 +12,12 @@ export function Passport() {
   const { state, locale, theme } = useApp();
   const { palette } = theme;
   const t = UI[locale];
-  const stamps = categoryStamps(state.passport, TOPICS);
-  const earnedMilestones = milestones(state.passport, state.savedWords.length);
+  const passport = fullPassport(state);
+  const stamps = categoryStamps(passport, TOPICS);
+  const earnedMilestones = milestones(passport, state.savedWords.length);
   const stats = [
-    { id: "explored", label: t.statExplored, value: state.passport.explored.length },
-    { id: "climbed", label: t.statClimbed, value: state.passport.climbed.length },
+    { id: "explored", label: t.statExplored, value: passport.explored.length },
+    { id: "climbed", label: t.statClimbed, value: passport.climbed.length },
     { id: "words", label: t.statWords, value: state.savedWords.length },
   ];
   return (
@@ -99,7 +101,7 @@ export function Passport() {
 }
 
 // A compact progress view of all six categories: one dot per wonder, filled
-// for each one opened. Filled vs hollow carries the meaning, not color alone,
+// for each one opened or played. Filled vs hollow carries the meaning, not color alone,
 // and dot size follows the font scale so A++ stays legible.
 function CuriosityMap({ stamps }: { stamps: readonly Stamp[] }) {
   const { locale, theme } = useApp();

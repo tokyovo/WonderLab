@@ -84,6 +84,12 @@ export function isWordSaved(words: readonly SavedWord[], word: Pick<SavedWord, "
   return words.some((item) => sameWord(item, word));
 }
 
+// The passport as the player sees it: a wonder counts once its article was
+// opened or its badge was won.
+export function fullPassport({ passport, progress }: Pick<AppState, "passport" | "progress">): Passport {
+  return { ...passport, explored: [...new Set([...passport.explored, ...progress.finished.map((item) => item.slug)])] };
+}
+
 export function reducer(state: AppState, action: Action): AppState {
   switch (action.type) {
     case "setReadingMode":

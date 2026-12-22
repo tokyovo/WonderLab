@@ -4,6 +4,7 @@ import { DEFAULT_API_BASE_URL, privacyPolicyUrl, resolveApiBaseUrl, topicDeepLin
 import {
   DEFAULT_STATE,
   STATE_KEY,
+  fullPassport,
   parseState,
   reducer,
   uiLocale,
@@ -103,6 +104,16 @@ describe("persistence", () => {
     expect(parsed.savedWords).toEqual([purr]);
     expect(parsed.passport.explored).toEqual([cats]);
     expect(parsed.passport.climbed).toEqual([`${cats}:kids`]);
+  });
+});
+
+describe("fullPassport", () => {
+  it("counts wonders played and wonders read, each once", () => {
+    const attempt = { step: "reward", guess: 0, missions: [true, false, false] } as const;
+    let state = reducer(DEFAULT_STATE, { type: "saveAttempt", slug: cats, attempt, day: 1 });
+    expect(fullPassport(state).explored).toEqual([cats]);
+    state = reducer(state, { type: "recordVisit", slug: cats, level: "kids" });
+    expect(fullPassport(state).explored).toEqual([cats]);
   });
 });
 

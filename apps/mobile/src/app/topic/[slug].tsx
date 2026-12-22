@@ -26,7 +26,7 @@ import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.t
 import { UI } from "../../copy.ts";
 import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "../../grown-up-gate.tsx";
 import { LockedWonder } from "../../locked.tsx";
-import { isWordSaved } from "../../state.ts";
+import { fullPassport, isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { BigButton, Button, Card, Heading, Illustration, PlusBadge, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
@@ -550,7 +550,7 @@ function Related({
   const { state, locale, theme } = useApp();
   const isOpen = useIsOpen();
   const t = UI[locale];
-  const explored = state.passport.explored;
+  const { explored } = fullPassport(state);
   const related = getRelatedTopics(topic.slug, TOPICS, explored);
   if (related.length === 0) return null;
   return (

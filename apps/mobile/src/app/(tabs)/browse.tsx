@@ -20,6 +20,7 @@ import {
   type CategoryFilter,
 } from "../../discover-filters.ts";
 import { starsOf } from "../../progress.ts";
+import { fullPassport } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Button, Card, Heading, Illustration, PlusBadge, Stars, Txt, styles } from "../../ui.tsx";
 import { openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
@@ -55,7 +56,7 @@ export default function BrowseScreen() {
   const surprise = () => {
     const pick = pickSurpriseTopic(
       surprisePool(visible, all, (topic) => isOpen(topic.slug)),
-      [...state.passport.explored, ...state.progress.finished.map((item) => item.slug)],
+      fullPassport(state).explored,
     );
     if (pick) openTopic(pick.slug);
   };
