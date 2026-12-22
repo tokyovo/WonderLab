@@ -1,4 +1,4 @@
-# Tokyovo release checklist: WonderLab v0.4.0 to Closed testing
+# Tokyovo release checklist: WonderLab v1.0.0 to Closed testing
 
 This takes `com.tokyovo.wonderlab` from the repo to a Closed testing
 release in the Tokyovo Play Console. Secret names, the workflow file and
@@ -67,7 +67,7 @@ value from the table.
 ## 3. Build the signed AAB and download it
 
 - [ ] Raise `expo.android.versionCode` in `apps/mobile/app.json` for
-      every upload after the first. v0.4.0 ships with versionCode `2`.
+      every upload after the first. v1.0.0 ships with versionCode `3`.
       Play rejects a version code it has already seen.
 - [ ] Merge the release changes to the branch you build from. These
       commands use `main`.
@@ -82,12 +82,12 @@ gh run watch <run-id> --repo tokyovo/WonderLab --exit-status
 
 gh run download <run-id> --repo tokyovo/WonderLab \
   -n wonderlab-android-release-aab -D dist-android
-ls dist-android   # wonderlab-v0.4.0-release.aab
+ls dist-android   # wonderlab-v1.0.0-release.aab
 ```
 
 - [ ] The run passed. It verifies with `jarsigner` that the bundle is
       signed by the upload key whose SHA-256 matches the keystore.
-- [ ] `dist-android/wonderlab-v0.4.0-release.aab` exists. GitHub keeps the
+- [ ] `dist-android/wonderlab-v1.0.0-release.aab` exists. GitHub keeps the
       artifact for 30 days.
 
 ## 4. Play Console: Closed testing
@@ -158,8 +158,8 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
       must accept through the link with the Google account on their phone.
 - [ ] **Create new release**: on the first upload, accept **Play App
       Signing** so that Google manages the app signing key. Upload
-      `wonderlab-v0.4.0-release.aab`.
-- [ ] Release name `0.4.0 (2)`. Paste the `<en-US>`, `<en-AU>` and `<vi>`
+      `wonderlab-v1.0.0-release.aab`.
+- [ ] Release name `1.0.0 (3)`. Paste the `<en-US>`, `<en-AU>` and `<vi>`
       release notes from the listing doc.
 - [ ] **Review release**, fix any errors, then **Start rollout to Closed
       testing**. The first review can take several days.
@@ -171,7 +171,7 @@ Plus screen says the purchase is unavailable.
 
 - [ ] **Set up a payments profile** (merchant account) for Tokyovo, with
       the bank account and tax details. Google pays out through it.
-- [ ] Upload the v0.4.0 bundle first. Play only offers the product setup
+- [ ] Upload the v1.0.0 bundle first. Play only offers the product setup
       once a build with the billing permission exists.
 - [ ] **Monetize with Play > Products > One-time products > Create**.
       Product ID `wonderlab_plus`, exactly. It cannot be renamed or reused.
@@ -206,7 +206,7 @@ a row**.
 ## After the release
 
 - [ ] Install from the Play opt-in link on a real phone. Check that
-      Discover lists 40 topics with a Plus badge on up to 25 of them, then
+      Browse lists 100 wonders with a Plus badge on up to 80 of them, then
       check reading in EN and VI,
       read-aloud, the Keep Exploring strip at the end of a topic, saving,
       the passport and offline reading.

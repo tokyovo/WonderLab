@@ -1,7 +1,7 @@
 # WonderLab Google Play store listing (EN and VI)
 
 Copy for the Tokyovo Play Console listing of `com.tokyovo.wonderlab`
-v0.4.0 (versionCode 2). Every limited field sits in a fenced block
+v1.0.0 (versionCode 3). Every limited field sits in a fenced block
 under a `<!-- field: … -->` marker. To check lengths, run this:
 
 ```bash
@@ -46,105 +46,101 @@ WonderLab
 
 <!-- field: short-en max=80 -->
 ```text
-Science and wonder in English and Vietnamese, from Kids to Deep Dive.
+Guess it. Play it. Know it. 100 science wonders in English and Vietnamese.
 ```
 
 <!-- field: short-vi max=80 -->
 ```text
-Khoa học và điều kỳ thú song ngữ Anh – Việt, từ Thiếu nhi đến Đào sâu.
+Đoán, chơi, hiểu: 100 điều kỳ diệu khoa học bằng tiếng Việt và tiếng Anh.
 ```
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| short-en | 69 | 80 |
-| short-vi | 70 | 80 |
+| short-en | 74 | 80 |
+| short-vi | 73 | 80 |
 
 ## Full description (max 4000)
 
 <!-- field: full-en max=4000 -->
 ```text
-Why do cats purr? Why is the ocean blue? What makes the ground shake in an earthquake?
+Can you launch a rocket into space? Dance like a bee? Make a volcano go pop?
 
-WonderLab answers 40 big questions about science, space, nature, the human body, history, and strange phenomena. Every topic is written in English and Vietnamese, and at four depth levels, so the whole family can read about the same idea together.
+WonderLab turns 100 big questions into science you can play with. Children aged 6 to 14 guess first, try it with their own hands, and then find out why. Everything is in English and Vietnamese.
 
-FOUR DEPTH LEVELS
-• Kids 6–9: short, warm explanations with simple words and a try-at-home activity
-• Explorer 10–14: more detail, plus an experiment to try at home
-• Everyday Adult: clear answers for curious grown-ups
-• Deep Dive: the real science, plus the questions researchers are still asking
+HOW A WONDER WORKS
+• Guess: what do you think will happen?
+• Play: drag, mix, launch, tune and test in a hands-on lab with three missions
+• Discover: short picture cards explain what you just saw
+• Prove it: two quick questions, then a badge for your collection
+• Try it together: something to do away from the screen with your family
 
-Each level is written for its own readers. Kids copy is never reused for Deep Dive.
+100 WONDERS TO PLAY
+Rockets, black holes, volcanoes, typhoons, whales, dinosaurs, your own heart and brain. Discover Vietnam too: Hạ Long Bay, Sơn Đoòng cave, water puppets, Đông Sơn drums, phở and Tết.
 
-TWO LANGUAGES, SIDE BY SIDE
-Read English and Vietnamese together, or pick one. It works well for bilingual families, language learners, and anyone curious in either language.
+MADE FOR FAMILIES
+• Up to four profiles on one phone, each with its own badges
+• A family quiz to play together
+• Twelve learning paths, so there is always a next step
+• Quick Remember rounds bring back what you learned, days and weeks later
+• Settings and purchases sit behind a grown-up check
 
-MADE FOR CURIOUS MINDS
-• A daily topic, with a "guess first" question before you read
-• Illustrations for every topic
-• Search in English or Vietnamese, with or without accents: "ha long" finds "Hạ Long"
-• Filter by subject with one tap, or let Surprise me pick a wonder you haven't read yet
-• Save topics and science words to come back to
-• A short quiz at every level
-• Curiosity Passport: earn a stamp for each subject you explore, and climb all four levels of a topic
-• Curiosity Map: see which categories you have explored
-• Keep Exploring: three next wonders at the end of every topic, starting with ones you haven't read
-• Read-aloud in English and Vietnamese with your device's voice, at the speed you choose
-• Larger text and a high-contrast mode for comfortable reading
-• Topics you have opened stay readable offline
+READ AS DEEP AS YOU LIKE
+Every wonder has a full article at four levels: Kids 6–9, Explorer 10–14, Everyday Adult and Deep Dive. Read in English, Vietnamese or both side by side. Listen with your device's voice. Every wonder lists its sources.
+
+COMFORTABLE FOR EVERYONE
+Larger text, a high-contrast mode, reduced motion, and sounds you can turn off. The wonders are built into the app, so you can play without the internet.
 
 FREE, WITH ONE OPTIONAL PURCHASE
-15 topics are free at all four levels and in both languages, and Today's Wonder is free to read every day. WonderLab Plus opens the whole library with a single payment. It is not a subscription.
+20 wonders are free to play and read, and Today's Wonder is free every day. WonderLab Plus opens all 100 with a single payment. It is not a subscription.
 
 PRIVATE BY DESIGN
-No accounts. No ads. No analytics or tracking. Your settings, saved topics, and passport stay on your device.
+No accounts. No ads. No analytics or tracking. Names, badges and progress stay on your device.
 
 WonderLab is published by Tokyovo. Questions or ideas for new topics? Email mr.nhatvo@gmail.com.
 ```
 
 <!-- field: full-vi max=4000 -->
 ```text
-Vì sao mèo kêu rừ rừ? Vì sao biển có màu xanh? Điều gì khiến mặt đất rung chuyển khi động đất?
+Bạn có phóng được tên lửa lên vũ trụ không? Có biết nhảy điệu của loài ong? Có làm núi lửa phun được không?
 
-WonderLab trả lời 40 câu hỏi lớn về khoa học, vũ trụ, thiên nhiên, cơ thể người, lịch sử và những hiện tượng kỳ lạ. Mỗi chủ đề được viết bằng tiếng Anh và tiếng Việt, ở bốn mức độ sâu, để cả gia đình cùng đọc về một điều thú vị.
+WonderLab biến 100 câu hỏi lớn thành những trò chơi khoa học. Trẻ từ 6 đến 14 tuổi đoán trước, tự tay thử, rồi khám phá vì sao. Tất cả đều có tiếng Việt và tiếng Anh.
 
-BỐN MỨC ĐỘ SÂU
-• Thiếu nhi 6–9: giải thích ngắn gọn, ấm áp, dùng từ đơn giản, kèm một hoạt động thử ở nhà
-• Khám phá 10–14: chi tiết hơn, kèm thí nghiệm để thử ở nhà
-• Người lớn: câu trả lời rõ ràng cho người lớn ham tìm hiểu
-• Đào sâu: khoa học thật sự, cùng những câu hỏi các nhà nghiên cứu vẫn đang tìm lời giải
+MỖI ĐIỀU KỲ DIỆU CHƠI THẾ NÀO?
+• Đoán: bạn nghĩ chuyện gì sẽ xảy ra?
+• Chơi: kéo, trộn, phóng, chỉnh và thử trong phòng thí nghiệm với ba nhiệm vụ
+• Khám phá: những thẻ hình ngắn giải thích điều bạn vừa thấy
+• Thử tài: hai câu hỏi nhanh, rồi nhận huy hiệu cho bộ sưu tập
+• Cùng làm: một hoạt động rời màn hình dành cho cả nhà
 
-Mỗi mức độ được viết riêng cho người đọc của nó. Nội dung Thiếu nhi không bao giờ được dùng lại cho mức Đào sâu.
+100 ĐIỀU KỲ DIỆU ĐỂ CHƠI
+Tên lửa, hố đen, núi lửa, bão, cá voi, khủng long, trái tim và bộ não của chính bạn. Và cả Việt Nam: vịnh Hạ Long, hang Sơn Đoòng, múa rối nước, trống đồng Đông Sơn, phở và Tết.
 
-HAI NGÔN NGỮ, ĐẶT CẠNH NHAU
-Đọc song song tiếng Anh và tiếng Việt, hoặc chọn một ngôn ngữ. Rất hợp với gia đình song ngữ, người học ngoại ngữ và bất kỳ ai tò mò, bằng ngôn ngữ nào cũng được.
+DÀNH CHO GIA ĐÌNH
+• Tối đa bốn hồ sơ trên một điện thoại, mỗi bạn có huy hiệu riêng
+• Câu đố gia đình để cả nhà cùng chơi
+• Mười hai lộ trình học, lúc nào cũng có bước tiếp theo
+• Những lượt ôn ngắn giúp nhớ lại điều đã học sau vài ngày, vài tuần
+• Cài đặt và mua hàng nằm sau bước kiểm tra dành cho người lớn
 
-DÀNH CHO NHỮNG TÂM HỒN TÒ MÒ
-• Chủ đề mỗi ngày, kèm câu hỏi "đoán trước" trước khi đọc
-• Hình minh họa cho mọi chủ đề
-• Tìm kiếm bằng tiếng Việt hoặc tiếng Anh, có dấu hay không dấu đều được: "ha long" vẫn ra "Hạ Long"
-• Lọc theo lĩnh vực chỉ với một chạm, hoặc để nút Bất ngờ cho tôi chọn giúp một chủ đề bạn chưa đọc
-• Lưu chủ đề và từ khoa học để xem lại
-• Câu đố ngắn ở mọi mức độ
-• Hộ chiếu Khám phá: nhận con dấu cho mỗi lĩnh vực bạn khám phá, và leo đủ bốn mức của một chủ đề
-• Bản đồ Tò mò: xem bạn đã khám phá những lĩnh vực nào
-• Khám phá tiếp: ba điều kỳ diệu tiếp theo ở cuối mỗi chủ đề, ưu tiên những gì bạn chưa đọc
-• Nghe đọc bằng tiếng Anh và tiếng Việt với giọng đọc của thiết bị, theo tốc độ bạn chọn
-• Chữ lớn hơn và chế độ tương phản cao để đọc thoải mái
-• Các chủ đề đã mở vẫn đọc được khi không có mạng
+ĐỌC SÂU TỚI ĐÂU TÙY BẠN
+Mỗi điều kỳ diệu có một bài viết đầy đủ ở bốn mức: Thiếu nhi 6–9, Khám phá 10–14, Người lớn và Đào sâu. Đọc tiếng Việt, tiếng Anh hoặc cả hai cạnh nhau. Nghe đọc bằng giọng của thiết bị. Mỗi điều kỳ diệu đều ghi rõ nguồn tham khảo.
+
+THOẢI MÁI CHO MỌI NGƯỜI
+Chữ lớn hơn, chế độ tương phản cao, giảm chuyển động và âm thanh có thể tắt. Các điều kỳ diệu có sẵn trong ứng dụng, nên không có mạng vẫn chơi được.
 
 MIỄN PHÍ, KÈM MỘT LỰA CHỌN MUA THÊM
-15 chủ đề miễn phí ở cả bốn mức độ và hai ngôn ngữ, và Kỳ diệu hôm nay luôn đọc miễn phí mỗi ngày. WonderLab Plus mở toàn bộ thư viện chỉ với một lần thanh toán, không phải gói thuê bao.
+20 điều kỳ diệu được chơi và đọc miễn phí, và Kỳ diệu hôm nay miễn phí mỗi ngày. WonderLab Plus mở cả 100 chỉ với một lần thanh toán, không phải gói thuê bao.
 
 TÔN TRỌNG QUYỀN RIÊNG TƯ
-Không tài khoản. Không quảng cáo. Không phân tích hay theo dõi. Cài đặt, chủ đề đã lưu và hộ chiếu của bạn chỉ nằm trên thiết bị.
+Không tài khoản. Không quảng cáo. Không phân tích hay theo dõi. Tên, huy hiệu và tiến trình chỉ nằm trên thiết bị của bạn.
 
 WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đề mới? Hãy gửi email tới mr.nhatvo@gmail.com.
 ```
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| full-en | 2179 | 4000 |
-| full-vi | 2264 | 4000 |
+| full-en | 1932 | 4000 |
+| full-vi | 2006 | 4000 |
 
 ## Graphics
 
@@ -203,7 +199,7 @@ disable `observability` in `wrangler.jsonc` before you submit.
 
 There is no login. Some topics need the WonderLab Plus purchase, so
 choose the option that says part of the app is restricted. Tell the
-reviewer that 15 topics are free and that `wonderlab_plus` unlocks the
+reviewer that 20 topics are free and that `wonderlab_plus` unlocks the
 rest through Google Play.
 
 ## Content rating (IARC questionnaire)
@@ -246,30 +242,32 @@ path. Choosing 13+ avoids the Families obligations but conflicts with
 the "Kids 6–9" wording in the listing. **Nhat decides.** Update this
 section with the choice.
 
-## Release notes for v0.4.0, Closed testing (max 500)
+## Release notes for v1.0.0, Closed testing (max 500)
 
 <!-- field: notes-en max=500 -->
 ```text
-New in WonderLab 0.4.0:
-• WonderLab Plus: one payment opens the whole library of 40 topics. No subscription, no ads.
-• 15 topics stay free at every level in both languages, and Today's Wonder is free every day
-• Restore your purchase from the Saved tab
+WonderLab 1.0 is a new way to discover:
+• 100 wonders to play: guess, try it in a hands-on lab, then find out why
+• Badges, learning paths, a family quiz and up to four profiles
+• 20 wonders are free, and Today's Wonder is free every day
+• WonderLab Plus opens all 100 with one payment. No subscription, no ads.
 Please report bugs, purchase problems or translation issues to mr.nhatvo@gmail.com.
 ```
 
 <!-- field: notes-vi max=500 -->
 ```text
-Có gì mới trong WonderLab 0.4.0:
-• WonderLab Plus: một lần thanh toán mở toàn bộ thư viện 40 chủ đề. Không thuê bao, không quảng cáo.
-• 15 chủ đề vẫn miễn phí ở mọi mức độ và cả hai ngôn ngữ, Kỳ diệu hôm nay miễn phí mỗi ngày
-• Khôi phục giao dịch mua trong thẻ Đã lưu
+WonderLab 1.0, một cách khám phá hoàn toàn mới:
+• 100 điều kỳ diệu để chơi: đoán, tự tay thử, rồi tìm hiểu vì sao
+• Huy hiệu, lộ trình học, câu đố gia đình và tối đa bốn hồ sơ
+• 20 điều kỳ diệu miễn phí, Kỳ diệu hôm nay miễn phí mỗi ngày
+• WonderLab Plus mở cả 100 với một lần thanh toán. Không thuê bao, không quảng cáo.
 Hãy báo lỗi, sự cố mua hàng hoặc lỗi dịch tới mr.nhatvo@gmail.com.
 ```
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| notes-en | 336 | 500 |
-| notes-vi | 335 | 500 |
+| notes-en | 395 | 500 |
+| notes-vi | 388 | 500 |
 
 In the Play Console release notes box, wrap each block in language
 tags, then paste:
