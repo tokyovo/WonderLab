@@ -6,9 +6,9 @@ export const whyIsTheOceanBlue = defineWonder({
   color: "ocean",
   icon: "🐠",
   title: t("The Vanishing Red Fish", "Chú cá đỏ biến màu"),
-  hook: t("Swim with a red fish and watch the sea steal its colour.", "Bơi cùng một chú cá đỏ và xem biển lấy mất màu của chú."),
+  hook: t("Swim with a red fish and watch the sea steal its color.", "Bơi cùng một chú cá đỏ và xem biển lấy mất màu của chú."),
   guess: {
-    question: t("A bright red fish swims down to 100 metres. What does it look like there?", "Một chú cá đỏ tươi bơi xuống sâu 100 mét. Ở đó trông chú thế nào?"),
+    question: t("A bright red fish swims down to 100 meters. What does it look like there?", "Một chú cá đỏ tươi bơi xuống sâu 100 mét. Ở đó trông chú thế nào?"),
     choices: [t("Still bright red", "Vẫn đỏ tươi"), t("Almost black", "Gần như đen"), t("Yellow", "Màu vàng")],
     correct: 1,
     why: t("No red sunlight gets that deep, so the fish has no red light to send to your eyes.", "Ánh sáng đỏ của Mặt Trời không xuống sâu đến thế, nên cá không còn ánh đỏ để phản chiếu vào mắt bạn."),
@@ -38,10 +38,10 @@ export const whyIsTheOceanBlue = defineWonder({
     ],
   },
   story: [
-    { icon: "🌈", title: t("Sunlight is a rainbow", "Ánh nắng là cầu vồng"), body: t("White sunlight holds all the colours. Water soaks up red light first, then orange and yellow. Blue light travels the farthest.", "Ánh nắng trắng chứa đủ mọi màu. Nước hút ánh đỏ trước, rồi đến cam và vàng. Ánh xanh lam đi được xa nhất.") },
-    { icon: "🤿", title: t("Every metre counts", "Mét nước nào cũng tính"), body: t("Light goes down to the fish, then across to your eyes. It loses red all the way. So a fish far away turns dark even when you are not deep. (The lab's numbers are rounded, for very clear sea.)", "Ánh sáng đi xuống chỗ cá, rồi đi ngang đến mắt bạn. Suốt quãng đường nó mất dần ánh đỏ. Vì vậy cá ở xa trông sẫm đi dù bạn không lặn sâu. (Các con số ở đây được làm tròn, cho vùng biển rất trong.)") },
+    { icon: "🌈", title: t("Sunlight is a rainbow", "Ánh nắng là cầu vồng"), body: t("White sunlight holds all the colors. Water soaks up red light first, then orange and yellow. Blue light travels the farthest.", "Ánh nắng trắng chứa đủ mọi màu. Nước hút ánh đỏ trước, rồi đến cam và vàng. Ánh xanh lam đi được xa nhất.") },
+    { icon: "🤿", title: t("Every meter counts", "Mét nước nào cũng tính"), body: t("Light goes down to the fish, then across to your eyes. It loses red all the way. So a fish far away turns dark even when you are not deep. (The lab's numbers are rounded, for very clear sea.)", "Ánh sáng đi xuống chỗ cá, rồi đi ngang đến mắt bạn. Suốt quãng đường nó mất dần ánh đỏ. Vì vậy cá ở xa trông sẫm đi dù bạn không lặn sâu. (Các con số ở đây được làm tròn, cho vùng biển rất trong.)") },
     { icon: "🌊", title: t("Blue comes back", "Ánh xanh quay về"), body: t("In deep, clear sea, the light that bounces back up to you is mostly blue. The sky's reflection adds a bit, but the water itself does most of the work.", "Ở vùng biển sâu và trong, ánh sáng quay lên mắt bạn phần lớn là xanh lam. Bầu trời phản chiếu góp thêm một ít, còn chính nước biển làm phần lớn.") },
-    { icon: "🥛", title: t("So why is a glass of water clear?", "Sao cốc nước lại trong suốt?"), body: t("A glass is too small. Light crosses it in a blink and loses almost no red. You need metres of water to see the blue.", "Cốc nước quá nhỏ. Ánh sáng đi qua đó gần như chẳng mất chút ánh đỏ nào. Phải có nhiều mét nước ta mới thấy màu xanh.") },
+    { icon: "🥛", title: t("So why is a glass of water clear?", "Sao cốc nước lại trong suốt?"), body: t("A glass is too small. Light crosses it in a blink and loses almost no red. You need meters of water to see the blue.", "Cốc nước quá nhỏ. Ánh sáng đi qua đó gần như chẳng mất chút ánh đỏ nào. Phải có nhiều mét nước ta mới thấy màu xanh.") },
   ],
   prove: [
     {
@@ -51,14 +51,14 @@ export const whyIsTheOceanBlue = defineWonder({
       why: t("The torch brings fresh red light, and it only has to cross a little water.", "Đèn mang ánh đỏ mới đến, và ánh sáng chỉ phải đi qua một ít nước."),
     },
     {
-      question: t("Which colour of light does sea water soak up first?", "Nước biển hút ánh sáng màu nào trước tiên?"),
+      question: t("Which color of light does sea water soak up first?", "Nước biển hút ánh sáng màu nào trước tiên?"),
       choices: [t("Red", "Đỏ"), t("Green", "Xanh lục"), t("Blue", "Xanh lam")],
       correct: 0,
       why: t("Red goes first. Blue lasts the longest, so the sea looks blue.", "Ánh đỏ mất trước. Ánh xanh lam còn lại lâu nhất nên biển trông xanh."),
     },
   ],
   badge: t("Deep Sea Diver", "Thợ lặn biển sâu"),
-  together: t("Find some clear blue plastic, like a folder or a sweet wrapper. Look through it at something red. What colour is it now?", "Tìm một tấm nhựa trong màu xanh lam, như bìa hồ sơ hay giấy gói kẹo. Nhìn một vật màu đỏ qua tấm nhựa ấy. Giờ nó có màu gì?"),
+  together: t("Find some clear blue plastic, like a folder or a sweet wrapper. Look through it at something red. What color is it now?", "Tìm một tấm nhựa trong màu xanh lam, như bìa hồ sơ hay giấy gói kẹo. Nhìn một vật màu đỏ qua tấm nhựa ấy. Giờ nó có màu gì?"),
   sources: [
     { title: "NOAA Ocean Service: Why Is the Ocean Blue?", url: "https://oceanservice.noaa.gov/facts/oceanblue.html" },
     { title: "NOAA Ocean Exploration: Why Are So Many Deep-Sea Animals Red?", url: "https://oceanexplorer.noaa.gov/ocean-fact/red-color/" },
