@@ -8,6 +8,7 @@ import {
   normalizeForSearch,
   pickSurpriseTopic,
   surprisePool,
+  withBundled,
   type DiscoverFilters,
 } from "./discover-filters.ts";
 
@@ -174,5 +175,14 @@ describe("surprisePool", () => {
 
   it("offers a locked topic only when nothing is open", () => {
     expect(surprisePool(["plus-a"], ["plus-a", "plus-b"], isOpen)).toEqual(["plus-a", "plus-b"]);
+  });
+});
+
+describe("withBundled", () => {
+  it("adds topics an older server does not know, and keeps the server's copy of the rest", () => {
+    const served = EN.slice(0, 3).map((topic) => ({ ...topic, title: `${topic.title} (new)` }));
+    const merged = withBundled(served, EN);
+    expect(slugs(merged)).toEqual(slugs(EN));
+    expect(merged.slice(0, 3)).toEqual(served);
   });
 });

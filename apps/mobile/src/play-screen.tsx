@@ -67,7 +67,10 @@ export function Player({ wonder }: { wonder: Wonder }) {
   return (
     <SafeAreaView testID={`play-step-${step}`} style={{ flex: 1, backgroundColor: world.soft }}>
       <Header step={step} world={world} narration={narration} />
-      <Body key={attempt.step === "prove" ? `prove-${attempt.question}` : attempt.step}>
+      <Body
+        key={attempt.step === "prove" ? `prove-${attempt.question}` : attempt.step}
+        answered={attempt.step === "prove" && attempt.answer !== null}
+      >
         {attempt.step === "guess" ? <GuessStep wonder={wonder} world={world} guess={attempt.guess} onPick={(choice) => move({ type: "pick", choice })} /> : null}
         {attempt.step === "play" ? (
           <LabStep wonder={wonder} world={world} missions={attempt.missions} onMission={onMission} />
@@ -213,9 +216,18 @@ export function RoundButton({ testID, label, glyph, onPress }: { testID: string;
   );
 }
 
-function Body({ children }: { children: ReactNode }) {
+// With large text the reason can land below the screen, so it scrolls into view.
+function Body({ children, answered }: { children: ReactNode; answered: boolean }) {
+  const still = useReducedMotion();
+  const scroll = useRef<ScrollView>(null);
+  useEffect(() => {
+    if (!answered) return;
+    const timer = setTimeout(() => scroll.current?.scrollToEnd({ animated: !still }), 150);
+    return () => clearTimeout(timer);
+  }, [answered, still]);
   return (
     <ScrollView
+      ref={scroll}
       testID="play-body"
       style={{ flex: 1 }}
       contentContainerStyle={{ padding: SPACE.lg, paddingBottom: SPACE.xl, flexGrow: 1 }}
