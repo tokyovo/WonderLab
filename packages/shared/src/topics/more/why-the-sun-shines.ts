@@ -139,7 +139,7 @@ export const whyTheSunShines = defineTopic({
         previewQuestion: "How can joining tiny particles light up a whole solar system?",
         tryAtHome: {
           title: "Be the protons",
-          materials: ["Two magnets", "A strip of sticky tape or some modeling clay"],
+          materials: ["Two large magnets, too big to swallow", "A strip of sticky tape or some modeling clay"],
           steps: [
             "Turn the magnets so they push each other away. They act like two protons.",
             "Put a small bit of clay on the face of each magnet.",
@@ -222,7 +222,7 @@ export const whyTheSunShines = defineTopic({
         previewQuestion: "Vì sao ghép những hạt bé xíu lại thắp sáng được cả hệ Mặt Trời?",
         tryAtHome: {
           title: "Đóng vai proton",
-          materials: ["Hai nam châm", "Một ít đất nặn"],
+          materials: ["Hai nam châm to, không thể nuốt được", "Một ít đất nặn"],
           steps: [
             "Xoay hai nam châm cho chúng đẩy nhau. Chúng giống như hai proton.",
             "Gắn một mẩu đất nặn nhỏ lên mặt mỗi nam châm.",

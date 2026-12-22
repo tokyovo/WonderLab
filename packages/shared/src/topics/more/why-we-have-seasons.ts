@@ -129,7 +129,7 @@ export const whyWeHaveSeasons = defineTopic({
         dek: "Two things warm a summer: sunlight that hits more directly, and days that last longer.",
         body: "Earth's axis is tilted by about 23.4 degrees. As Earth circles the Sun, the axis keeps pointing the same way in space. So in June the Northern Hemisphere leans toward the Sun. In December the Southern Hemisphere has its turn.\n\nThe tilt changes sunlight in two ways. First, the Sun climbs higher in the summer sky. Its light lands almost straight down, packed into a small patch of ground. In winter the light comes in at a slant. The same light spreads over more ground, so each patch gets less heat. Second, summer days are longer, so the ground has more hours to warm up.\n\nMany people think summer comes when Earth is nearer the Sun. In fact Earth is farthest away in early July and closest in early January.\n\nNear the equator the Sun is always high. Places such as southern Việt Nam stay warm all year. They have a rainy season and a dry season instead.",
         keyTakeaways: ["Earth's axis tilts about 23.4 degrees and keeps pointing the same way.", "Summer sunlight is more direct, and summer days are longer.", "Distance from the Sun does not cause the seasons."],
-        didYouKnow: "On about March 21 and September 21, almost everywhere on Earth gets close to 12 hours of day and 12 hours of night.",
+        didYouKnow: "Around March 21 and September 23, almost everywhere on Earth gets close to 12 hours of day and 12 hours of night.",
         quiz: {
           question: "Why does slanted winter sunlight warm the ground less?",
           choices: ["It spreads over a larger area", "It has traveled for many more days", "It is a different color"],
@@ -212,7 +212,7 @@ export const whyWeHaveSeasons = defineTopic({
         dek: "Mùa hè nóng nhờ hai điều: nắng chiếu thẳng hơn và ngày dài hơn.",
         body: "Trục Trái Đất nghiêng khoảng 23,4 độ. Khi Trái Đất đi quanh Mặt Trời, trục này luôn chỉ về cùng một hướng trong không gian. Vì vậy vào tháng 6, bán cầu Bắc ngả về phía Mặt Trời. Đến tháng 12 thì tới lượt bán cầu Nam.\n\nĐộ nghiêng làm nắng thay đổi theo hai cách. Thứ nhất, mùa hè Mặt Trời lên cao hơn. Tia nắng chiếu gần như thẳng đứng, dồn vào một khoảnh đất nhỏ. Mùa đông, nắng chiếu xiên. Cũng chừng ấy ánh sáng nhưng trải ra vùng đất rộng hơn, nên mỗi khoảnh nhận ít nhiệt hơn. Thứ hai, ngày mùa hè dài hơn, mặt đất có thêm nhiều giờ để nóng lên.\n\nNhiều người tưởng mùa hè đến khi Trái Đất lại gần Mặt Trời. Thật ra Trái Đất ở xa nhất vào đầu tháng 7 và gần nhất vào đầu tháng 1.\n\nGần xích đạo, Mặt Trời lúc nào cũng lên cao. Những nơi như miền Nam nước ta ấm quanh năm, và có mùa mưa, mùa khô thay cho bốn mùa.",
         keyTakeaways: ["Trục Trái Đất nghiêng khoảng 23,4 độ và luôn chỉ về một hướng.", "Mùa hè nắng chiếu thẳng hơn và ngày dài hơn.", "Khoảng cách tới Mặt Trời không tạo ra các mùa."],
-        didYouKnow: "Khoảng ngày 21 tháng 3 và 21 tháng 9, gần như mọi nơi trên Trái Đất đều có chừng 12 giờ ban ngày và 12 giờ ban đêm.",
+        didYouKnow: "Khoảng ngày 21 tháng 3 và 23 tháng 9, gần như mọi nơi trên Trái Đất đều có chừng 12 giờ ban ngày và 12 giờ ban đêm.",
         quiz: {
           question: "Vì sao nắng xiên mùa đông làm mặt đất ấm lên ít hơn?",
           choices: ["Vì nắng trải ra vùng đất rộng hơn", "Vì nắng phải đi thêm nhiều ngày", "Vì nắng có màu khác"],
@@ -243,7 +243,7 @@ export const whyWeHaveSeasons = defineTopic({
           correctIndex: 1,
           explanation: "Trong vài tuần sau hạ chí, đất và biển vẫn nhận nhiệt nhiều hơn lượng nhiệt mất đi.",
         },
-        previewQuestion: "Tháng 1 Trái Đất gần Mặt Trời nhất, sao miền Bắc lại không nóng nhất?",
+        previewQuestion: "Tháng 1 Trái Đất gần Mặt Trời nhất, sao Bắc Bán cầu lại không nóng nhất?",
       },
       deep_dive: {
         title: "Trục quay giữ hướng, lượng nắng, và những mùa trôi dần",
