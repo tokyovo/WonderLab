@@ -117,28 +117,28 @@ export const romanConcrete = defineCoreTopic({
       explorer: {
         title: "Đời sống bí mật của bê tông La Mã",
         dek: "Phản ứng pozzolan và cục vôi tiếp tục sửa chữa khối đá.",
-        body: "Bê tông biển La Mã trộn vôi với tro núi lửa gọi là pozzolana, rồi đóng đá núi lửa. Nước biển kích hoạt phản ứng mọc tobermorite nhôm và phillipsite, những khoáng làm vật liệu mạnh dần theo thời gian.\n\nNhà nghiên cứu cũng thấy các cục trắng gọi là lime clast. Nhiều năm người ta nghĩ đó là lỗi trộn. Công trình mới gợi ý người La Mã trộn nóng với vôi sống. Các cục vôi còn lại có thể tan sau này và kết tinh lại trong vết nứt, một mẹo tự lành.\n\nXi măng Portland hiện đại mạnh và nhanh, nhưng cốt thép có thể gỉ. Cảng La Mã không có thép. Hóa học của chúng và chính biển giúp chúng bền.",
+        body: "Bê tông biển La Mã trộn vôi với tro núi lửa gọi là pozzolana, rồi nhồi thêm đá núi lửa. Nước biển kích hoạt phản ứng tạo ra tobermorite chứa nhôm và phillipsite, những khoáng làm vật liệu chắc dần theo thời gian.\n\nNhà nghiên cứu cũng thấy các cục trắng gọi là hạt vôi sót (lime clast). Nhiều năm người ta nghĩ đó là lỗi trộn. Công trình mới gợi ý người La Mã trộn nóng với vôi sống. Các cục vôi còn lại có thể tan sau này và kết tinh lại trong vết nứt, một mẹo tự lành.\n\nXi măng Portland hiện đại chắc và đông cứng nhanh, nhưng cốt thép có thể gỉ. Cảng La Mã không có thép. Thành phần hóa học và chính nước biển giúp chúng bền lâu.",
         keyTakeaways: [
           "Pozzolana cộng vôi tạo khoáng kết dính bền.",
-          "Nước biển giúp bê tông biển mạnh thêm.",
+          "Nước biển giúp bê tông biển chắc thêm.",
           "Cục vôi có thể cho bê tông La Mã một lối tự lành.",
         ],
-        didYouKnow: "Bê tông cảng La Mã có thể tiếp tục mạnh lên hàng thế kỷ dưới nước.",
+        didYouKnow: "Bê tông cảng La Mã có thể tiếp tục chắc thêm suốt hàng thế kỷ dưới nước.",
         quiz: {
-          question: "Lime clast trong bê tông La Mã là gì?",
+          question: "Hạt vôi sót (lime clast) trong bê tông La Mã là gì?",
           choices: [
             "Hạt thủy tinh trang trí",
             "Cục vôi trắng có thể giúp lành vết nứt",
             "Vỏ hóa thạch dùng làm bảng viết",
           ],
           correctIndex: 1,
-          explanation: "Lime clast là mảnh vôi còn lại có thể tan và lấp vết nứt sau này.",
+          explanation: "Đó là những mảnh vôi còn lại, có thể tan và lấp vết nứt sau này.",
         },
       },
       adult: {
         title: "Vì sao bê tông La Mã bền",
         dek: "Hóa học pozzolan, khoáng nước biển, và vôi trộn nóng sửa vết nứt.",
-        body: "Thợ La Mã không có xi măng Portland. Họ dùng chất kết dính vôi-pozzolan. Trong nước biển, vôi và tro núi lửa phản ứng tạo gel C-A-S-H và pha tinh thể như Al-tobermorite. Các khoáng ấy mọc trong lỗ rỗng và khóa cốt liệu. Kết quả là khối như đá chống sóng.\n\nMột nghiên cứu năm 2023 lập luận rằng trộn nóng với vôi sống để lại cục vôi phản ứng. Khi vết nứt cho nước vào, các cục ấy có thể tan và kết tủa canxi cacbonat, bịt chỗ hỏng. Cơ chế ấy giúp giải thích vì sao một số tường vẫn đứng dù đã nứt.\n\nBài học không phải bê tông La Mã luôn mạnh hơn bê tông hiện đại. Độ bền phụ thuộc hóa học, môi trường và tuổi thọ thiết kế. Người La Mã tối ưu cho hàng thế kỷ trong môi trường khắc nghiệt. Hỗn hợp hiện đại thường tối ưu cường độ sớm và tốc độ.",
+        body: "Thợ La Mã không có xi măng Portland. Họ dùng chất kết dính vôi-pozzolan. Trong nước biển, vôi và tro núi lửa phản ứng tạo gel C-A-S-H và pha tinh thể như Al-tobermorite. Các khoáng ấy mọc trong lỗ rỗng và khóa cốt liệu. Kết quả là khối như đá chống sóng.\n\nMột nghiên cứu năm 2023 lập luận rằng trộn nóng với vôi sống để lại cục vôi phản ứng. Khi vết nứt cho nước vào, các cục ấy có thể tan và kết tủa canxi cacbonat, bịt chỗ hỏng. Cơ chế ấy giúp giải thích vì sao một số tường vẫn đứng dù đã nứt.\n\nBài học không phải bê tông La Mã luôn chắc hơn bê tông hiện đại. Độ bền phụ thuộc hóa học, môi trường và tuổi thọ thiết kế. Người La Mã tối ưu cho hàng thế kỷ trong môi trường khắc nghiệt. Hỗn hợp hiện đại thường tối ưu cường độ sớm và tốc độ.",
         keyTakeaways: [
           "Bê tông biển La Mã mọc khoáng tăng bền trong nước biển.",
           "Trộn nóng có thể tạo cục vôi cho phép tự lành.",
@@ -159,7 +159,7 @@ export const romanConcrete = defineCoreTopic({
       deep_dive: {
         title: "Hệ xi măng La Mã ở thang khoáng",
         dek: "Từ gel pozzolan đến Al-tobermorite, phillipsite, và tự lành nhờ cục vôi.",
-        body: "Hỗn hợp biển La Mã là một lò phản ứng địa hóa sống lâu. Vôi sống hoặc vôi tôi gặp tro núi lửa giàu kiềm. Silica và alumina hòa tan tạo C-A-S-H vô định hình. Qua năm đến thế kỷ, vùng tiếp xúc mọc tấm Al-tobermorite và phillipsite, nhất là vữa hướng biển. Các tinh thể ấy giảm thấm và thêm độ dai.\n\nCục vôi, từng bị coi là trộn kém, cho thấy vành và cấu trúc trong khớp với xử lý nhiệt cao của vôi sống. Diện tích bề mặt lớn khiến chúng thành kho canxi. Nứt cộng nước có thể huy động canxi ấy và kết tủa calcite dọc vết nứt. Tái tạo phòng thí nghiệm của trộn nóng tạo lại cục tương tự và hành vi lành.\n\nKhông phải mọi công trình La Mã dùng công thức biển. Tường nội địa dùng cốt liệu và bảo dưỡng khác. Thiên lệch sống sót cũng quan trọng: ta nghiên cứu những cái thành công. Dù vậy, bằng chứng khoáng lật ý tưởng rằng bê tông La Mã bền chỉ vì khối lớn. Hóa học đã làm việc thật, và nhà nghiên cứu nay khai thác hóa học ấy cho chất kết dính ít carbon hơn, sống lâu hơn.",
+        body: "Hỗn hợp biển La Mã là một lò phản ứng địa hóa sống lâu. Vôi sống hoặc vôi tôi gặp tro núi lửa giàu kiềm. Silica và alumina hòa tan tạo C-A-S-H vô định hình. Qua năm đến thế kỷ, vùng tiếp xúc mọc tấm Al-tobermorite và phillipsite, nhất là vữa hướng biển. Các tinh thể ấy giảm thấm và thêm độ dai.\n\nCục vôi, từng bị coi là trộn kém, cho thấy vành và cấu trúc trong khớp với xử lý nhiệt cao của vôi sống. Diện tích bề mặt lớn khiến chúng thành kho canxi. Nứt cộng nước có thể huy động canxi ấy và kết tủa calcite dọc vết nứt. Khi phòng thí nghiệm trộn nóng theo cách này, những cục vôi tương tự và khả năng tự lành cũng xuất hiện.\n\nKhông phải mọi công trình La Mã dùng công thức biển. Tường nội địa dùng cốt liệu và bảo dưỡng khác. Thiên lệch sống sót cũng quan trọng: ta nghiên cứu những cái thành công. Dù vậy, bằng chứng từ khoáng vật bác bỏ ý kiến cho rằng bê tông La Mã bền chỉ vì khối lớn. Phản ứng hóa học thật sự góp công, và các nhà nghiên cứu nay học theo nó để tạo ra chất kết dính ít carbon hơn, sống lâu hơn.",
         keyTakeaways: [
           "Nước biển thúc đẩy mọc dài hạn Al-tobermorite và pha liên quan.",
           "Cục vôi là bằng chứng trộn nóng và kho tự lành.",
