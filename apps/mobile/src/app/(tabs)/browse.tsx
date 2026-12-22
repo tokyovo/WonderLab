@@ -23,6 +23,7 @@ import { starsOf } from "../../progress.ts";
 import { fullPassport } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Button, Card, Heading, Illustration, PlusBadge, Stars, Txt, styles } from "../../ui.tsx";
+import { useOpened } from "../../use-opened.ts";
 import { openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
 
@@ -37,13 +38,7 @@ export default function BrowseScreen() {
   const t = UI[locale];
 
   const all = useMemo(() => TOPICS.map((topic) => summarizeTopic(topic, locale, level)), [locale, level]);
-  // The tab opens first and the cards follow. Drawing both in one step makes
-  // the tap wait, and a moving picture on Home can hold that step up for good.
-  const [opened, setOpened] = useState(false);
-  useEffect(() => {
-    const timer = setTimeout(() => setOpened(true), 0);
-    return () => clearTimeout(timer);
-  }, []);
+  const opened = useOpened();
   useEffect(() => {
     let next = 0;
     let timer = setTimeout(function prepare() {

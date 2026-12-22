@@ -30,6 +30,7 @@ import { fullPassport, isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { BigButton, Button, Card, Heading, Illustration, PlusBadge, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
+import { useOpened } from "../../use-opened.ts";
 import { openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
 
@@ -86,6 +87,7 @@ function RemoteTopic({ slug }: { slug: TopicSlug }) {
 
 function TopicPage({ topic }: { topic: Topic }) {
   const access = useAccess(topic.slug);
+  if (!useOpened()) return <Screen testID="screen-reader-opening" edges={["bottom"]}>{null}</Screen>;
   return (
     <Screen testID={access === "locked" ? "screen-reader-locked" : "screen-reader"} edges={["bottom"]}>
       {access === "locked" ? <LockedTopic topic={topic} /> : <Reader topic={topic} />}
