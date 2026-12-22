@@ -1,5 +1,5 @@
 import { Circle, ClipPath, Defs, Ellipse, G, Path, Rect } from "react-native-svg";
-import { blend, Burst, INK, Layer, scatter, W } from "../kit.tsx";
+import { blend, Burst, INK, Layer, W } from "../kit.tsx";
 import { mapTo, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
 import { Cat, CatHead, House } from "./cast.tsx";
 import { Backdrop, Cloud, Face, feel, hill, lerp, part, Piece, pulse, SCENE_H, Shade, Stream, Tuft, Waves, type Expression } from "./paint.tsx";
@@ -70,7 +70,7 @@ export function Ocean(props: SceneProps) {
           <Rect x={40} y={136} width={32} height={18} rx={8} fill="#FFC145" stroke="#9C6B12" strokeWidth={2} />
           <Path d="M72 176 Q92 188 104 178" stroke="#2B3A67" strokeWidth={9} strokeLinecap="round" fill="none" />
           <CatHead x={92} y={148} s={1} look={feel(mood, "shock", "calm", "happy")} />
-          <Circle cx={92} cy={147} r={29} fill="#DDF6FF" opacity={0.25} /><Circle cx={92} cy={147} r={29} fill="none" stroke="#EAFBFF" strokeWidth={3.5} />
+          <Circle cx={92} cy={147} r={29} fill="#DDF6FF" opacity={0.12} /><Circle cx={92} cy={147} r={29} fill="none" stroke="#EAFBFF" strokeWidth={3.5} />
           <Path d="M74 134 Q78 126 88 124" stroke="#fff" strokeWidth={4} strokeLinecap="round" fill="none" />
         </Piece>
       </Layer>
@@ -112,7 +112,7 @@ export function River(props: SceneProps) {
       <Piece x={236} y={150} w={164} h={150} dy={tide} dx={sway(loop, 4)}>
         <Path d="M244 300 Q270 214 304 206 q12 -8 24 0 t24 0 t24 0 t24 0 V300 Z" fill="#2B8FC4" /><Path d="M262 236 Q280 212 304 206 q12 -8 24 0 t24 0 t24 0" stroke="#fff" strokeWidth={4} fill="none" strokeLinecap="round" />
       </Piece>
-      <Rain loop={fall} x={42} y={82} w={78} drop={100} amount={rain} />
+      <Rain loop={fall} x={42} y={74} w={78} drop={108} amount={rain} />
       <Piece x={0} y={14} w={170} h={90} scale={cloud} dx={sway(loop, 4)}><Cloud x={82} y={58} s={1.35} fill={blend("#FFFFFF", "#66748F", rain)} /></Piece>
       <Piece y={218} h={82}>
         <Path d={hill(262, 268, 272, 270, 280)} fill={mood === "low" ? "#D3AE72" : "#8A9A55"} />
@@ -123,7 +123,7 @@ export function River(props: SceneProps) {
           <G key={x}><Path d={`M${x} 276 Q${x - 5} 240 ${x - 9} ${212 + (i % 3) * 8} M${x + 3} 276 Q${x + 5} 240 ${x + 10} ${206 + (i % 2) * 12} M${x + 1} 276 V${196 + (i % 3) * 6}`} stroke={i % 2 ? "#2F8A55" : "#46A565"} strokeWidth={4.5} fill="none" strokeLinecap="round" /><Rect x={x - 2} y={186 + (i % 3) * 6} width={6} height={17} rx={3} fill="#8A5A3C" /></G>
         ))}
       </Piece>
-      <Piece x={168} y={76} w={126} h={210}>
+      <Piece x={168} y={46} w={126} h={240}>
         <Path d="M186 196 V280 M212 196 V280 M246 196 V280 M272 196 V280" stroke="#6B4226" strokeWidth={6} />
         <Path d="M190 268 L208 210 M196 254 H204 M193 240 h14" stroke="#8A5A3C" strokeWidth={3} />
         <Rect x={176} y={190} width={106} height={8} rx={3} fill="#8A5A3C" />
@@ -140,7 +140,7 @@ export function River(props: SceneProps) {
       {mood === "high" ? (
         <Piece x={20} y={174} w={330} h={50} dx={sway(loop, 16)} dy={sway(loop, 5, 0.3, 2)}>
           <Path d="M50 196 q18 22 40 0 Z" fill="#D9603B" /><Path d="M46 196 h48" stroke="#8E2A1C" strokeWidth={4} strokeLinecap="round" />
-          <Path d="M122 206 l22 -14 l8 12 l-22 12 Z" fill="#8A5A3C" /><Circle cx={326} cy={198} r={12} fill="#E94F37" /><Path d="M315 194 q11 6 22 0" stroke="#fff" strokeWidth={4} fill="none" />
+          <Path d="M122 206 l22 -14 l8 12 l-22 12 Z" fill="#8A5A3C" /><Circle cx={308} cy={198} r={12} fill="#E94F37" /><Path d="M297 194 q11 6 22 0" stroke="#fff" strokeWidth={4} fill="none" />
         </Piece>
       ) : null}
       <Burst x={230} y={200} on={mood === "high" && !still} colors={["#E8C48D", "#B07E48", "#fff"]} reach={90} />
@@ -148,12 +148,12 @@ export function River(props: SceneProps) {
   );
 }
 
-const PEAKS = [[34, 74, 25], [116, 62, 27], [198, 80, 24]] as const;
+const PEAKS = [[34, 88, 25], [116, 74, 27], [198, 94, 24]] as const;
 // Limestone towers. Rain lowers the floor between them.
 function karst(floor: number, carved: number): string {
   const lean = lerp(17, 6, carved);
   const edge = (x: number, y: number) => ` L${x} ${y}`;
-  let d = `M-4 302 V${lerp(96, floor, 0.75)}`;
+  let d = `M-4 302 V${lerp(110, floor, 0.75)}`;
   for (const [x, top, half] of PEAKS)
     d += `${edge(x - half - lean, floor)} Q${x - half} ${floor - 6} ${x - half + 2} ${lerp(floor, top, 0.5)} Q${x - half} ${top + 6} ${x - 6} ${top} Q${x + half} ${top - 2} ${x + half - 1} ${lerp(floor, top, 0.45)} Q${x + half} ${floor - 6} ${x + half + lean} ${floor}`;
   return `${d} L262 ${floor + 4} Q284 ${floor + 30} 296 302 Z`;
@@ -166,8 +166,8 @@ export function Islands(props: SceneProps) {
   const risen = part(props, 1);
   const loop = useLoop(!still, 4600);
   const fall = useLoop(!still, 1000);
-  const sea = useSpring(348 - 130 * risen - 230, still, { friction: 9 });
-  const floor = 110 + 130 * carved;
+  const sea = useSpring(291 - 85 * risen - 230, still, { friction: 9 });
+  const floor = 135 + 85 * carved;
   const flooded = mood !== "low";
   return (
     <>
@@ -211,7 +211,7 @@ export function Lake(props: SceneProps) {
   const gas = Math.round(lerp(3, 16, part(props, 1)));
   const loop = useLoop(!still, 4800);
   const fizz = useLoop(!still, mood === "high" ? 900 : 2600);
-  const lens = useSpring(lerp(0, 84, deep), still, { friction: 9 });
+  const lens = useSpring(lerp(0, 60, deep), still, { friction: 9 });
   const squeeze = useSpring(lerp(1.35, 0.98, deep), still);
   const blast = useSpring(mood === "high" ? 1 : 0, still, { tension: 26, friction: 5 });
   const fog = useGlide(mood === "high" ? 1 : 0, still, 1400);
@@ -235,21 +235,21 @@ export function Lake(props: SceneProps) {
         <Path d="M70 142 Q80 150 84 170 Q104 250 180 256 Q256 250 276 170 Q280 150 290 142 Q180 134 70 142 Z" fill="url(#lake-water)" />
         <Ellipse cx={180} cy={142} rx={110} ry={7} fill="#A8E4F5" />
       </Piece>
-      <Piece x={140} y={146} w={80} h={60} scale={pulse(fizz, mood === "high" ? 0.08 : 0.02)}><Face x={122 + 58} y={168} s={20} ink="#062347" look={feel(mood, "worried", "asleep", "shock")} /></Piece>
+      <Piece x={88} y={140} w={80} h={60} scale={pulse(fizz, mood === "high" ? 0.08 : 0.02)}><Face x={126} y={166} s={17} ink="#062347" look={feel(mood, "worried", "asleep", "shock")} /></Piece>
       {mood === "high" ? (
-        <Stream loop={fizz} count={14} w={18} h={18} from={(i) => [150 + ((i * 17) % 60), 244]} to={(i) => [156 + ((i * 23) % 48), 136]}>{(i) => <Circle r={4 + (i % 4)} fill="#fff" fillOpacity={0.6} stroke="#fff" strokeWidth={1.5} />}</Stream>
+        <Stream loop={fizz} count={14} w={18} h={18} from={(i) => [164 + ((i * 17) % 44), 244]} to={(i) => [164 + ((i * 23) % 40), 136]}>{(i) => <Circle r={4 + (i % 4)} fill="#fff" fillOpacity={0.6} stroke="#fff" strokeWidth={1.5} />}</Stream>
       ) : null}
       {/* A close look at the water at this depth. The deeper, the harder the squeeze. */}
       <Layer x={0} y={0} w={W} h={SCENE_H} dy={lens}>
-        <Piece x={204} y={118} w={116} h={92}>
-          <Defs><ClipPath id="lake-lens"><Circle cx={262} cy={164} r={27} /></ClipPath></Defs>
-          <Circle cx={262} cy={164} r={29} fill={mood === "high" ? "#58BCE0" : "#1E77B5"} stroke="#FFD166" strokeWidth={5} />
+        <Piece x={146} y={118} w={116} h={92}>
+          <Defs><ClipPath id="lake-lens"><Circle cx={204} cy={164} r={27} /></ClipPath></Defs>
+          <Circle cx={204} cy={164} r={29} fill={mood === "high" ? "#58BCE0" : "#1E77B5"} stroke="#FFD166" strokeWidth={5} />
           <G clipPath="url(#lake-lens)">
-            {scatter(gas, 48, 48, 31).map(({ x, y, r }, i) => <Circle key={i} cx={238 + x} cy={140 + y} r={bubble * (0.7 + r * 0.6)} fill={mood === "good" ? "#A7DDF5" : "#fff"} fillOpacity={mood === "high" ? 0.75 : 0.9} stroke="#fff" strokeWidth={mood === "high" ? 1.5 : 0} />)}
+            {Array.from({ length: gas }, (_, i) => <Circle key={i} cx={204 + 23 * Math.sqrt((i + 0.5) / gas) * Math.cos(i * 2.4)} cy={164 + 23 * Math.sqrt((i + 0.5) / gas) * Math.sin(i * 2.4)} r={bubble * (0.7 + (i % 3) * 0.25)} fill={mood === "good" ? "#A7DDF5" : "#fff"} fillOpacity={mood === "high" ? 0.75 : 0.9} stroke="#fff" strokeWidth={mood === "high" ? 1.5 : 0} />)}
           </G>
         </Piece>
-        <Piece x={198} y={100} w={128} h={128} scale={squeeze} opacity={lerp(0.35, 1, deep)}>
-          {[0, 90, 180, 270].map((d) => <Path key={d} transform={`rotate(${d + 45} 262 164)`} d="M259 104 h6 v12 h7 l-10 12 l-10 -12 h7 Z" fill="#FFD166" stroke="#9C6B12" strokeWidth={1.2} />)}
+        <Piece x={140} y={100} w={128} h={128} scale={squeeze} opacity={lerp(0.35, 1, deep)}>
+          {[0, 90, 180, 270].map((d) => <Path key={d} transform={`rotate(${d + 45} 204 164)`} d="M201 104 h6 v12 h7 l-10 12 l-10 -12 h7 Z" fill="#FFD166" stroke="#9C6B12" strokeWidth={1.2} />)}
         </Piece>
       </Layer>
       {/* Heavy gas spills over the rim and hugs the ground. */}
@@ -303,7 +303,7 @@ export function Terraces(props: SceneProps) {
       {mood === "low" ? <Piece x={48} y={254} w={250} h={16}><Path d="M64 268 l16 -8 l14 8 l18 -7 M150 266 l14 -6 l14 8 M206 268 l16 -8 l18 7 l14 -6" stroke="#5A3520" strokeWidth={2.5} fill="none" /></Piece> : null}
       <Piece x={0} y={160} w={100} h={96} pivot={[50, 172]} scaleX={spout}><Path d="M42 172 Q66 172 66 200 V250 H44 V204 Q44 190 32 190 Z" fill="#5FC0E8" opacity={0.9} /><Path d="M52 180 Q58 188 57 246" stroke="#fff" strokeWidth={3} fill="none" opacity={0.8} /></Piece>
       <Piece x={0} y={156} w={56} h={34}><Path d="M-4 166 H46 V182 H-4 Z" fill="#B7C45A" stroke="#76803A" strokeWidth={2} /><Path d="M14 166 v16 M36 166 v16" stroke="#76803A" strokeWidth={2.5} /></Piece>
-      <Piece x={290} y={200} w={70} h={100} pivot={[318, 214]} scaleX={leak} scaleY={leak} opacity={mood === "low" && flow < 0.1 ? 0.5 : 1}>
+      <Piece x={290} y={200} w={70} h={100} pivot={[318, 214]} scaleX={leak} scaleY={leak} opacity={Math.min(1, gap * 5)}>
         <Path d="M300 204 H336 L330 226 H306 Z" fill="#F5E4BE" /><Path d="M306 222 Q334 214 346 244 L352 302 H332 L328 252 Q322 238 306 236 Z" fill={mud} /><Path d="M330 232 Q340 250 343 296" stroke="#fff" strokeWidth={3} fill="none" opacity={0.7} />
       </Piece>
       {mood === "high" ? (
