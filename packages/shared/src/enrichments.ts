@@ -153,17 +153,17 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
   }),
   "time-near-black-holes": pack({
     vocabulary: [
-      vocab("gravity", "gravity", "trọng lực", "The pull between masses. In Einstein's theory it is a curve in spacetime.", "Lực hút giữa các khối lượng. Trong thuyết Einstein đó là độ cong không thời gian."),
-      vocab("spacetime", "spacetime", "không thời gian", "Space and time treated as one fabric that mass can bend.", "Không gian và thời gian như một tấm vải mà khối lượng có thể uốn."),
-      vocab("event-horizon", "event horizon", "chân trời sự kiện", "The boundary around a black hole beyond which light cannot escape.", "Ranh giới quanh lỗ đen mà ánh sáng không thoát ra được."),
+      vocab("gravity", "gravity", "lực hấp dẫn", "The pull between masses. In Einstein's theory it is a curve in spacetime.", "Lực hút giữa các khối lượng. Trong thuyết Einstein đó là độ cong của không-thời gian."),
+      vocab("spacetime", "spacetime", "không-thời gian", "Space and time treated as one fabric that mass can bend.", "Không gian và thời gian như một tấm vải mà khối lượng có thể uốn."),
+      vocab("event-horizon", "event horizon", "chân trời sự kiện", "The boundary around a black hole beyond which light cannot escape.", "Ranh giới quanh hố đen mà ánh sáng không thoát ra được."),
     ],
     myth: {
       en: { myth: "Time stops for everyone when you look at a black hole.", reality: "A distant observer sees nearby clocks slow. A falling observer's own clock still ticks normally for them." },
-      vi: { myth: "Nhìn lỗ đen thì thời gian dừng với mọi người.", reality: "Người ở xa thấy đồng hồ gần lỗ đen chậm lại. Người đang rơi vẫn thấy đồng hồ của mình chạy bình thường." },
+      vi: { myth: "Nhìn hố đen thì thời gian dừng với mọi người.", reality: "Người ở xa thấy đồng hồ gần hố đen chậm lại. Người đang rơi vẫn thấy đồng hồ của mình chạy bình thường." },
     },
     prediction: {
       en: { question: "Seen from far away, a clock near a black hole...", choices: ["Ticks faster", "Ticks slower", "Runs backward"], correctIndex: 1, explanation: "Strong gravity slows clocks relative to distant observers." },
-      vi: { question: "Nhìn từ xa, đồng hồ gần lỗ đen...", choices: ["Chạy nhanh hơn", "Chạy chậm hơn", "Chạy ngược"], correctIndex: 1, explanation: "Hấp dẫn mạnh làm đồng hồ chậm lại so với người quan sát ở xa." },
+      vi: { question: "Nhìn từ xa, đồng hồ gần hố đen...", choices: ["Chạy nhanh hơn", "Chạy chậm hơn", "Chạy ngược"], correctIndex: 1, explanation: "Hấp dẫn mạnh làm đồng hồ chậm lại so với người quan sát ở xa." },
     },
     relatedSlugs: ["how-do-rockets-launch", "the-moon-keeps-one-face", "mid-autumn-moon-tides"],
     prompts: {
@@ -180,33 +180,33 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       explorerTry: tryAtHome("Compare two timers", ["Two phone timers"], ["Start both timers together.", "Carry one timer to another room and compare. Everyday clocks match, which is why black-hole differences feel surprising."]),
     },
     vi: {
-      kidsQ: "Vì sao đồng hồ gần lỗ đen lệch với đồng hồ ở xa?",
+      kidsQ: "Vì sao đồng hồ gần hố đen lệch với đồng hồ ở xa?",
       explorerQ: "Hấp dẫn đổi dòng thời gian thế nào?",
-      adultQ: "Giãn thời gian hấp dẫn nghĩa là gì với GPS và lỗ đen?",
+      adultQ: "Giãn thời gian hấp dẫn nghĩa là gì với GPS và hố đen?",
       deepQ: "Vì sao người quan sát bất đồng mà không ai thấy thời gian dừng?",
-      open: ["Làm sao hình dung bên trong lỗ đen khi chưa có thuyết hấp dẫn lượng tử đầy đủ?", "Thông tin rơi qua chân trời sự kiện thì đi đâu?", "Đồng hồ chính xác hơn kiểm tra hấp dẫn trường mạnh thế nào?"],
+      open: ["Làm sao hình dung bên trong hố đen khi chưa có thuyết hấp dẫn lượng tử đầy đủ?", "Thông tin rơi qua chân trời sự kiện thì đi đâu?", "Đồng hồ chính xác hơn kiểm tra hấp dẫn trường mạnh thế nào?"],
       kidsTry: tryAtHome("Xem đồng xu quay", ["Một đồng xu"], ["Quay đồng xu và nhìn gần.", "Lùi ra xa. Vẫn thấy nó quay, nhưng chi tiết khó theo dõi hơn."]),
-      explorerTry: tryAtHome("So hai đồng hồ bấm giờ", ["Hai đồng hồ trên điện thoại"], ["Bấm hai đồng hồ cùng lúc.", "Mang một máy sang phòng khác rồi so. Đồng hồ đời thường khớp nhau, nên khác biệt gần lỗ đen mới gây bất ngờ."]),
+      explorerTry: tryAtHome("So hai đồng hồ bấm giờ", ["Hai đồng hồ trên điện thoại"], ["Bấm hai đồng hồ cùng lúc.", "Mang một máy sang phòng khác rồi so. Đồng hồ đời thường khớp nhau, nên khác biệt gần hố đen mới gây bất ngờ."]),
     },
   }),
   "the-moon-keeps-one-face": pack({
     vocabulary: [
       vocab("tidal-locking", "tidal locking", "khóa thủy triều", "A spin that matches the orbit, so one face stays toward the partner.", "Vòng quay khớp với quỹ đạo, nên một mặt luôn hướng về bạn đồng hành."),
       vocab("orbit", "orbit", "quỹ đạo", "The path one body follows around another.", "Đường đi của một thiên thể quanh thiên thể khác."),
-      vocab("gravity", "gravity", "trọng lực", "The pull that raised tides in the young Moon and slowed its spin.", "Lực hút đã tạo thủy triều trên Mặt Trăng non và làm chậm vòng quay."),
+      vocab("gravity", "gravity", "lực hấp dẫn", "The pull that raised tides in the young Moon and slowed its spin.", "Lực hút đã tạo thủy triều trên Mặt Trăng thuở còn trẻ và làm chậm vòng quay."),
     ],
     myth: {
       en: { myth: "The far side of the Moon is always dark.", reality: "The far side gets two weeks of sunlight each orbit. We simply cannot see it from Earth." },
-      vi: { myth: "Mặt sau của Mặt Trăng luôn tối.", reality: "Mặt sau vẫn nhận khoảng hai tuần ánh nắng mỗi vòng. Từ Trái Đất ta chỉ không nhìn thấy mặt đó." },
+      vi: { myth: "Mặt xa của Mặt Trăng luôn tối.", reality: "Mặt xa vẫn nhận khoảng hai tuần ánh nắng mỗi vòng. Từ Trái Đất ta chỉ không nhìn thấy mặt đó." },
     },
     prediction: {
       en: { question: "Why do we see only one face of the Moon?", choices: ["The Moon never spins", "It spins once per orbit", "The far side is always dark"], correctIndex: 1, explanation: "Tidal locking matches rotation period to orbital period." },
-      vi: { question: "Vì sao ta chỉ thấy một mặt Mặt Trăng?", choices: ["Mặt Trăng không quay", "Nó quay một vòng mỗi quỹ đạo", "Mặt sau luôn tối"], correctIndex: 1, explanation: "Khóa thủy triều khớp chu kỳ quay với chu kỳ quỹ đạo." },
+      vi: { question: "Vì sao ta chỉ thấy một mặt Mặt Trăng?", choices: ["Mặt Trăng không quay", "Nó quay một vòng mỗi quỹ đạo", "Mặt xa luôn tối"], correctIndex: 1, explanation: "Khóa thủy triều khớp chu kỳ quay với chu kỳ quỹ đạo." },
     },
     relatedSlugs: ["mid-autumn-moon-tides", "why-do-earthquakes-happen", "how-do-rockets-launch"],
     prompts: {
       en: ["If the Moon spins, why does one face stay toward us?", "Does the far side get sunlight?", "How is a month tied to the Moon?"],
-      vi: ["Nếu Mặt Trăng quay, vì sao một mặt vẫn hướng về ta?", "Mặt sau có nhận ánh nắng không?", "Tháng liên quan Mặt Trăng thế nào?"],
+      vi: ["Nếu Mặt Trăng quay, vì sao một mặt vẫn hướng về ta?", "Mặt xa có nhận ánh nắng không?", "Tháng liên quan Mặt Trăng thế nào?"],
     },
     en: {
       kidsQ: "Does the Moon spin, and if so why do we see one face?",
@@ -215,16 +215,16 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       deepQ: "How does spin-orbit resonance settle after tidal evolution?",
       open: ["How quickly did the early Moon lose spin energy?", "Why do some moons lock into other resonances?", "How do tides reshape icy moons around giant planets?"],
       kidsTry: tryAtHome("Walk a circle while facing a lamp", ["A lamp in the middle of a room"], ["Put a lamp in the center.", "Walk a circle while always facing the lamp. You turn once each lap, like the Moon."]),
-      explorerTry: tryAtHome("Coin orbit with one face inward", ["A coin", "A cup"], ["Put a cup in the center.", "Slide the coin around the cup while keeping the same face toward the cup."]),
+      explorerTry: tryAtHome("Coin orbit with one face inward", ["A coin", "A cup"], ["Put a cup in the center. Make a small mark on the edge of the coin.", "Slide the coin around the cup while keeping the mark pointed at the cup."]),
     },
     vi: {
       kidsQ: "Mặt Trăng có quay không, và vì sao ta chỉ thấy một mặt?",
       explorerQ: "Thủy triều khóa vòng quay Mặt Trăng thế nào?",
-      adultQ: "Vì sao mặt sau bị khuất nhưng không tối mãi?",
+      adultQ: "Vì sao mặt xa bị khuất nhưng không tối mãi?",
       deepQ: "Cộng hưởng quay-quỹ đạo ổn định sau tiến hóa thủy triều ra sao?",
       open: ["Mặt Trăng sơ khai mất năng lượng quay nhanh đến mức nào?", "Vì sao một số vệ tinh khóa vào cộng hưởng khác?", "Thủy triều nắn vệ tinh băng quanh hành tinh khổng lồ thế nào?"],
       kidsTry: tryAtHome("Đi vòng quanh đèn và luôn nhìn đèn", ["Một đèn ở giữa phòng"], ["Đặt đèn ở giữa.", "Đi một vòng và luôn quay mặt về đèn. Mỗi vòng bạn cũng xoay một vòng, giống Mặt Trăng."]),
-      explorerTry: tryAtHome("Đồng xu quay quanh cốc", ["Một đồng xu", "Một cái cốc"], ["Đặt cốc ở giữa.", "Trượt đồng xu quanh cốc và giữ nguyên một mặt hướng về cốc."]),
+      explorerTry: tryAtHome("Đồng xu quay quanh cốc", ["Một đồng xu", "Một cái cốc"], ["Đặt cốc ở giữa. Đánh một dấu nhỏ ở mép đồng xu.", "Trượt đồng xu quanh cốc và luôn giữ cho dấu ấy hướng về cốc."]),
     },
   }),
   "octopus-rna-and-color": pack({
@@ -299,7 +299,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       adultQ: "Anhydrobiosis và protein bảo vệ giúp gấu nước ra sao?",
       deepQ: "Thí nghiệm phơi ngoài quỹ đạo thật sự cho thấy điều gì?",
       open: ["Phân tử nào bảo vệ DNA khi khô và khi bị bức xạ?", "Tun sống được bao lâu ngoài tự nhiên?", "Protein gấu nước có giúp bảo quản vắc xin không cần dây chuyền lạnh không?"],
-      kidsTry: tryAtHome("Nho khô gặp nước", ["Một quả nho khô", "Một cốc nước"], ["Nhìn quả nho khô.", "Ngâm nước. Quả căng lại, giống hình ảnh hồi nước trong bếp."]),
+      kidsTry: tryAtHome("Nho khô gặp nước", ["Một quả nho khô", "Một cốc nước"], ["Nhìn quả nho khô.", "Ngâm nước. Quả căng lại, giống như gấu nước khi gặp nước trở lại."]),
       explorerTry: tryAtHome("Muối và đường làm khô trái cây", ["Lát táo", "Muối hoặc đường"], ["Để một lát táo ngoài không khí.", "Phủ lát kia bằng muối hoặc đường và xem nước rời khỏi quả."]),
     },
   }),
@@ -315,7 +315,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     },
     prediction: {
       en: { question: "What often makes night waves sparkle?", choices: ["Moon dust", "Glowing plankton", "Hot sand"], correctIndex: 1, explanation: "Disturbed dinoflagellates and other plankton can flash with bioluminescence." },
-      vi: { question: "Điều gì thường làm sóng đêm lấp lánh?", choices: ["Bụi mặt trăng", "Phù du phát sáng", "Cát nóng"], correctIndex: 1, explanation: "Tảo giáp và phù du khác có thể lóe sáng khi bị khuấy." },
+      vi: { question: "Điều gì thường làm sóng đêm lấp lánh?", choices: ["Bụi mặt trăng", "Phù du phát sáng", "Cát nóng"], correctIndex: 1, explanation: "Tảo hai roi và phù du khác có thể lóe sáng khi bị khuấy." },
     },
     relatedSlugs: ["why-is-the-ocean-blue", "octopus-rna-and-color", "mekong-delta-floods"],
     prompts: {
@@ -328,8 +328,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       adultQ: "What chemistry and ecology sit behind glowing bays?",
       deepQ: "How do luciferin reactions and plankton blooms interact?",
       open: ["What triggers some blooms and not others?", "How does coastal light pollution change glowing displays?", "Can marine luciferases become safer classroom sensors?"],
-      kidsTry: tryAtHome("Glow stick chemistry, not fire", ["A glow stick"], ["Bend the glow stick to mix the liquids.", "See light without heat. Living glow is also chemical light."]),
-      explorerTry: tryAtHome("Disturb yeast in dim light? Skip unsafe cultures", ["A clean jar of tonic water", "A UV or blacklight if you have one"], ["Shine the light on tonic water in a dim room.", "Quinine can glow blue. It is not plankton, but it shows light from molecules."]),
+      kidsTry: tryAtHome("Glow stick chemistry, not fire", ["A glow stick"], ["Bend the glow stick to mix the liquids. Never cut it or bite it.", "See light without heat. Living glow is also chemical light."]),
+      explorerTry: tryAtHome("Make tonic water glow", ["A clear glass of tonic water", "A UV flashlight (blacklight)", "An adult helper"], ["With an adult, shine the UV light on the tonic water in a dim room. Never point it at anyone's eyes.", "Quinine can glow blue. It is not plankton, but it shows light from molecules."]),
     },
     vi: {
       kidsQ: "Vì sao sóng đêm có thể lấp lánh xanh?",
@@ -337,8 +337,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       adultQ: "Hóa học và sinh thái nào đứng sau vịnh phát sáng?",
       deepQ: "Phản ứng luciferin và hiện tượng nở hoa phù du tương tác ra sao?",
       open: ["Điều gì kích hoạt một số đợt nở hoa mà không phải đợt khác?", "Ô nhiễm ánh sáng ven bờ đổi màn phát sáng thế nào?", "Luciferase biển có thể thành cảm biến lớp học an toàn hơn không?"],
-      kidsTry: tryAtHome("Que phát sáng, không phải lửa", ["Một que phát sáng"], ["Bẻ que để trộn chất lỏng.", "Thấy ánh sáng mà không nóng. Phát quang sống cũng là ánh sáng hóa học."]),
-      explorerTry: tryAtHome("Nước tonic dưới đèn tối", ["Một ly nước tonic sạch", "Đèn UV nếu có"], ["Chiếu đèn vào nước tonic trong phòng tối.", "Quinine có thể phát xanh. Đó không phải phù du, nhưng cho thấy phân tử có thể phát sáng."]),
+      kidsTry: tryAtHome("Que phát sáng, không phải lửa", ["Một que phát sáng"], ["Bẻ cong que để trộn chất lỏng. Đừng cắt hay cắn que nhé.", "Thấy ánh sáng mà không nóng. Phát quang sống cũng là ánh sáng hóa học."]),
+      explorerTry: tryAtHome("Làm nước tonic phát sáng", ["Một ly trong đựng nước tonic", "Một đèn pin tia cực tím (UV)", "Một người lớn giúp đỡ"], ["Cùng người lớn chiếu đèn UV vào nước tonic trong phòng tối. Đừng bao giờ chiếu đèn vào mắt ai.", "Quinine có thể phát xanh. Đó không phải phù du, nhưng cho thấy phân tử có thể phát sáng."]),
     },
   }),
   "aurora-lights": pack({
@@ -366,7 +366,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       adultQ: "Why do auroras favor polar skies and certain colors?",
       deepQ: "How does magnetosphere coupling set auroral spectra?",
       open: ["How well can we forecast aurora strength from solar storms?", "Why do some storms make red auroras visible far from the poles?", "How do other planets with magnetic fields make their own auroras?"],
-      kidsTry: tryAtHome("Iron filings and a magnet", ["A magnet", "Iron filings or a compass"], ["Place a magnet under paper.", "Sprinkle filings or move a compass and see the invisible field lines."]),
+      kidsTry: tryAtHome("Iron filings and a magnet", ["A magnet", "Iron filings or a compass"], ["With a grown-up, place a magnet under a sheet of paper. Keep magnets and filings away from mouths and eyes.", "Sprinkle filings or move a compass and see the invisible field lines."]),
       explorerTry: tryAtHome("Static balloon and hair", ["A balloon", "Clean dry hair"], ["Rub the balloon on hair.", "Bring it close and see hair lift, a household hint of electric forces."]),
     },
     vi: {
@@ -375,7 +375,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       adultQ: "Vì sao cực quang thích trời cực và một số màu nhất định?",
       deepQ: "Ghép nối từ quyển đặt phổ cực quang thế nào?",
       open: ["Ta dự báo độ mạnh cực quang từ bão mặt trời tốt đến đâu?", "Vì sao một số cơn bão làm cực quang đỏ hiện xa cực?", "Hành tinh khác có từ trường tạo cực quang riêng thế nào?"],
-      kidsTry: tryAtHome("Mạt sắt và nam châm", ["Một nam châm", "Mạt sắt hoặc la bàn"], ["Đặt nam châm dưới tờ giấy.", "Rắc mạt sắt hoặc đưa la bàn lại gần để thấy đường sức vô hình."]),
+      kidsTry: tryAtHome("Mạt sắt và nam châm", ["Một nam châm", "Mạt sắt hoặc la bàn"], ["Cùng người lớn đặt nam châm dưới một tờ giấy. Đừng để nam châm và mạt sắt dính vào miệng hay mắt.", "Rắc mạt sắt hoặc đưa la bàn lại gần để thấy đường sức vô hình."]),
       explorerTry: tryAtHome("Bóng bay tĩnh điện và tóc", ["Một quả bóng bay", "Tóc khô sạch"], ["Cọ bóng lên tóc.", "Đưa lại gần và thấy tóc dựng, gợi ý lực điện trong nhà."]),
     },
   }),
