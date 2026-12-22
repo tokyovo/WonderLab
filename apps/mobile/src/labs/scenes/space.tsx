@@ -1,35 +1,10 @@
-import { memo } from "react";
 import { Animated } from "react-native";
-import { Circle, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
+import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { blend, Burst, INK, Layer, scatter, W } from "../kit.tsx";
-import { interpolate, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
+import { interpolate, sway, useGlide, useLoop, useSpring } from "../motion.ts";
 import { Cat, CatHead, Clock, House } from "./cast.tsx";
-import { Backdrop, Cloud, Face, feel, hill, lerp, part, Piece, pulse, SCENE_H, Stream, travel, Tuft } from "./paint.tsx";
+import { Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Stars, Stream, travel, Tuft } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
-
-const STARS = scatter(48, W, 230, 23);
-const Stars = memo(function Stars({ max = W }: { max?: number }) {
-  return (
-    <G>
-      {STARS.filter((s) => s.x < max).map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.6 + r * 1.1} fill={i % 5 ? "#fff" : "#FFE8A3"} opacity={0.5 + r * 0.4} />)}
-    </G>
-  );
-});
-
-function Glow({ id, x, y, r, color, ...motion }: { id: string; x: number; y: number; r: number; color: string; scale?: Num | number; opacity?: Num | number }) {
-  return (
-    <Piece x={x - r} y={y - r} w={r * 2} h={r * 2} {...motion}>
-      <Defs>
-        <RadialGradient id={id} cx="50%" cy="50%" r="50%">
-          <Stop offset="0" stopColor={color} stopOpacity={0.95} />
-          <Stop offset="0.35" stopColor={color} stopOpacity={0.45} />
-          <Stop offset="1" stopColor={color} stopOpacity={0} />
-        </RadialGradient>
-      </Defs>
-      <Circle cx={x} cy={y} r={r} fill={`url(#${id})`} />
-    </Piece>
-  );
-}
 
 // Sliders: speed, wing tilt, wing size.
 export function Wing(props: SceneProps) {

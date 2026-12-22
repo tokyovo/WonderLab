@@ -1,7 +1,7 @@
 import { memo, type ReactNode } from "react";
 import { Animated } from "react-native";
-import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { INK, Layer, W, type Motion } from "../kit.tsx";
+import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, RadialGradient, Rect, Stop } from "react-native-svg";
+import { INK, Layer, scatter, W, type Motion } from "../kit.tsx";
 import { interpolate, sway, type Num } from "../motion.ts";
 import type { SceneProps } from "./types.ts";
 
@@ -87,6 +87,12 @@ export function appear(loop: Num, phase: number, peak = 1): Num {
   return interpolate(loop, steps, steps.map((s) => at((s + phase) % 1)));
 }
 
+// The height of a hop: up from 0 and back again once a lap.
+export function hop(loop: Num, height: number, phase = 0): Num {
+  const steps = Array.from({ length: 25 }, (_, i) => i / 24);
+  return interpolate(loop, steps, steps.map((s) => { const t = (s + phase) % 1; return -4 * height * t * (1 - t); }));
+}
+
 export const pulse = (loop: Num, size: number, phase = 0, laps = 1) => Animated.add(1, sway(loop, size, phase, laps));
 
 export function Cloud({ x, y, s = 1, fill = "#fff", opacity = 1 }: { x: number; y: number; s?: number; fill?: string; opacity?: number }) {
@@ -156,5 +162,29 @@ export function Stream({ loop, count, show = count, w, h, from, to, opacity = 1,
         );
       })}
     </>
+  );
+}
+
+const STARS = scatter(48, W, 230, 23);
+export const Stars = memo(function Stars() {
+  return (
+    <G>
+      {STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.6 + r * 1.1} fill={i % 5 ? "#fff" : "#FFE8A3"} opacity={0.5 + r * 0.4} />)}
+    </G>
+  );
+});
+
+export function Glow({ id, x, y, r, color, ...motion }: { id: string; x: number; y: number; r: number; color: string } & Motion) {
+  return (
+    <Piece x={x - r} y={y - r} w={r * 2} h={r * 2} {...motion}>
+      <Defs>
+        <RadialGradient id={id} cx="50%" cy="50%" r="50%">
+          <Stop offset="0" stopColor={color} stopOpacity={0.95} />
+          <Stop offset="0.35" stopColor={color} stopOpacity={0.45} />
+          <Stop offset="1" stopColor={color} stopOpacity={0} />
+        </RadialGradient>
+      </Defs>
+      <Circle cx={x} cy={y} r={r} fill={`url(#${id})`} />
+    </Piece>
   );
 }
