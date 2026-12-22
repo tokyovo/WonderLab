@@ -59,6 +59,6 @@ export const vaccinesTrainImmunity = defineWonder({
   together: t("Find a hidden picture in a busy book and time it. Close the book, then find it again. Did memory make you faster?", "Tìm một hình nhỏ trong trang sách có thật nhiều hình và bấm giờ. Gấp sách lại rồi tìm lần nữa. Trí nhớ có giúp bạn nhanh hơn không?"),
   sources: [
     { title: "WHO: How do vaccines work?", url: "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work" },
-    { title: "Wikipedia: MMR vaccine", url: "https://en.wikipedia.org/wiki/MMR_vaccine" },
+    { title: "WHO: Measles", url: "https://www.who.int/news-room/fact-sheets/detail/measles" },
   ],
 });
