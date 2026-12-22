@@ -1,0 +1,216 @@
+import { memo, type ComponentType } from "react";
+import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
+import { Art, blend, clamp, Layer, scatter, W } from "../kit.tsx";
+import { sway, useGlide, useSpring, type Num } from "../motion.ts";
+import { House } from "./cast.tsx";
+import { Cloud, Face, Glow, Piece, pulse, Shade } from "./paint.tsx";
+
+type Look = "packed" | "loose" | "spread" | "burst";
+type PlaceProps = { readonly heat: number; readonly stage: number; readonly look: Look; readonly color: string; readonly loop: Num; readonly reducedMotion: boolean };
+type ParticlePlace = {
+  readonly Back: ComponentType<PlaceProps>;
+  readonly Front?: ComponentType<PlaceProps>;
+  // How many of the 24 particles to show, and their colour. Default: all, in the stage colour.
+  readonly count?: (stage: number) => number;
+  readonly grain?: string;
+  // Where particle i of 24 rests.
+  readonly home: (look: Look, i: number, stage: number) => readonly [number, number];
+};
+const H = 310;
+const COUNT = 24;
+const MID = { x: 156, y: 164 };
+// Evenly filled oval, like the seeds of a sunflower. The order is mixed, so any
+// smaller number of particles still spreads over the whole oval.
+const seed = (i: number, rx: number, ry: number, x = MID.x, y = MID.y): readonly [number, number] => {
+  const n = (i * 7 + 11) % COUNT;
+  const r = Math.sqrt((n + 0.5) / COUNT);
+  return [x + rx * r * Math.cos(n * 2.4), y + ry * r * Math.sin(n * 2.4)];
+};
+
+const STARS = scatter(34, W, H, 23);
+const RAYS = Array.from({ length: 12 }, (_, i) => i * 30);
+// The centre of a star: gravity squeezes the gas, and it lights up when hot.
+function Star({ heat, look, color, loop, reducedMotion: still }: PlaceProps) {
+  const lit = useGlide(look === "burst" ? 1 : heat * 0.45, still);
+  const rim = look === "loose" ? "#241A4A" : "#D1420F";
+  const rays = useSpring(look === "burst" ? 1 : 0.6, still, { friction: 5 });
+  return (
+    <>
+      <Night />
+      <Glow id={`star-glow-${color.slice(1)}`} x={MID.x} y={MID.y} r={150} color={color} opacity={lit} scale={pulse(loop, 0.04)} />
+      <Art x={MID.x - 132} y={MID.y - 132} w={264} h={264} origin={[-132, -132]} opacity={lit} scale={rays} rotate={sway(loop, 4)}>
+        {RAYS.map((a) => <Path key={a} transform={`rotate(${a})`} d="M-12 -104 Q0 -112 0 -130 Q0 -112 12 -104 Z" fill="#FFE27A" />)}
+      </Art>
+      <Art x={MID.x - 112} y={MID.y - 112} w={224} h={224} origin={[-112, -112]}>
+        <Circle r={109} fill={blend(color, rim, 0.55)} /><Circle r={90} fill={blend(color, rim, 0.28)} /><Circle r={68} fill={color} /><Circle r={44} fill={blend(color, "#FFFFFF", 0.35)} />
+        <Path d="M-86 -44 q18 -22 34 -8 M60 62 q20 -4 24 -26 M-70 62 q14 14 32 8 M48 -82 q22 8 26 26" stroke={blend(color, "#ffffff", 0.4)} strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.6} />
+      </Art>
+    </>
+  );
+}
+const Night = memo(function Night() {
+  return <Art h={H}><Shade id="star-space" stops={["#0B0F2E", "#231A52", "#3A2368"]} /><Rect width={W} height={H} fill="url(#star-space)" /><G fill="#fff">{STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.7 + r * 1.2} opacity={0.4 + r * 0.5} />)}</G></Art>;
+});
+
+// How far the dough has risen in each stage, from 0 to 1.
+const RISE = [0, 0.18, 0.85, 1, 1, 1] as const;
+const crust = (stage: number) => 176 - 74 * (RISE[stage] ?? 1);
+// A loaf cut open in its tin. Cold is a fridge, hot is an oven.
+function LoafBack({ heat, stage, color, loop, reducedMotion: still }: PlaceProps) {
+  const cold = useGlide(heat < 0.12 ? 1 : 0, still);
+  const hot = useGlide(clamp((heat - 0.35) * 1.8, 0, 1), still);
+  const rise = useSpring((264 - crust(stage)) / 162, still, { friction: 5 });
+  const baked = stage >= 5;
+  return (
+    <>
+      <Kitchen />
+      {heat < 0.3 ? <Art h={H} opacity={cold}><Rect width={W} height={H} fill="#CFEAF7" /><Path d="M0 92 H290 M0 286 H290" stroke="#8FBFD6" strokeWidth={6} /><Path d="M20 30 l10 10 m0 -10 l-10 10 M25 27 v16 M250 40 l10 10 m0 -10 l-10 10 M255 37 v16" stroke="#fff" strokeWidth={3} strokeLinecap="round" /></Art> : null}
+      {heat > 0.3 ? <Art h={H} opacity={hot}><Shade id="loaf-oven" stops={["#5B2B22", "#A8431F", "#FF9A3D"]} /><Rect width={W} height={H} fill="url(#loaf-oven)" /><Path d="M0 288 H360" stroke="#2F1A18" strokeWidth={7} /><Path d="M12 300 q14 -10 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0" stroke="#FFD24A" strokeWidth={5} fill="none" strokeLinecap="round" /></Art> : null}
+      <Piece x={34} y={90} w={244} h={178} pivot={[156, 264]} scaleY={rise}>
+        <Path d="M76 262 L58 150 Q36 104 92 104 Q156 92 220 104 Q276 104 254 150 L236 262 Z" fill={color} stroke={baked ? "#8A4E1C" : blend(color, "#8A5A2B", 0.45)} strokeWidth={baked ? 8 : 4} strokeLinejoin="round" />
+      </Piece>
+      {baked ? <Art x={96} y={56} w={120} h={48} origin={[96, 56]} dy={sway(loop, 3)}><Path d="M124 98 q-10 -12 0 -20 t0 -18 M156 98 q-10 -12 0 -20 t0 -18 M188 98 q-10 -12 0 -20 t0 -18" stroke="#fff" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.8} /></Art> : null}
+    </>
+  );
+}
+const Kitchen = memo(function Kitchen() {
+  return <Art h={H}><Rect width={W} height={H} fill="#FFE9CB" /><Path d="M24 24 H96 V84 H24 Z" fill="#BFE6F5" stroke="#B98B5E" strokeWidth={6} /><Path d="M60 24 V84 M24 54 H96" stroke="#B98B5E" strokeWidth={4} /><Rect y={284} width={W} height={26} fill="#B98B5E" /><Rect y={284} width={W} height={6} fill="#DDB487" /></Art>;
+});
+const LoafFront = memo(function LoafFront({ stage }: PlaceProps) {
+  const look = (["asleep", "sleepy", "happy", "dizzy", "dizzy", "happy"] as const)[stage] ?? "happy";
+  return (
+    <Art x={40} y={216} w={232} h={72} origin={[40, 216]}>
+      <Path d="M48 222 H264 L252 278 Q250 284 242 284 H70 Q62 284 60 278 Z" fill="#7C8BA0" stroke="#4A586C" strokeWidth={4} strokeLinejoin="round" /><Path d="M44 222 H268" stroke="#A9B7C9" strokeWidth={9} strokeLinecap="round" /><Face x={156} y={250} s={17} look={look} />
+    </Art>
+  );
+});
+
+// One leaf on its twig. The sky goes from summer blue to autumn gold.
+const Leaf = memo(function Leaf({ heat, color }: PlaceProps) {
+  const vein = blend(color, "#FFF6C8", 0.45);
+  return (
+    <Art h={H}>
+      <Rect width={W} height={H} fill={blend("#FFDDA6", "#A8DDF0", heat)} />
+      <Circle cx={44} cy={62} r={24} fill="#FFF1B8" opacity={0.9} />
+      <Path d="M0 262 Q90 226 180 250 T360 240 V310 H0 Z" fill={blend("#D98F3D", "#79B968", heat)} /><Path d="M0 286 Q120 262 220 280 T360 272 V310 H0 Z" fill={blend("#B86A2B", "#4F9950", heat)} />
+      <Path d="M290 34 Q262 46 246 72" stroke="#6E4A2E" strokeWidth={11} fill="none" strokeLinecap="round" /><Path d="M250 68 Q238 82 228 98" stroke={blend(color, "#6E4A2E", 0.5)} strokeWidth={7} strokeLinecap="round" fill="none" />
+      <Path d="M236 88 L222 78 L212 86 L196 70 L182 80 L162 68 L148 82 L126 76 L114 94 L92 94 L84 114 L64 120 L62 142 L46 154 L52 178 L40 194 L54 212 L48 238 L20 268 L58 262 L78 264 L94 254 L116 262 L132 250 L154 254 L168 238 L190 240 L202 222 L222 218 L228 198 L246 188 L244 168 L258 152 L248 134 L254 114 L240 106 Z" fill={color} stroke={blend(color, "#3A2A10", 0.4)} strokeWidth={4} strokeLinejoin="round" />
+      <Path d="M232 94 Q140 160 34 258 M190 124 L150 90 M190 124 L236 150 M150 154 L98 110 M150 154 L212 202 M108 190 L66 156 M108 190 L160 234" stroke={vein} strokeWidth={5} fill="none" strokeLinecap="round" />
+    </Art>
+  );
+});
+
+// A water bear in a drop of water on moss. Without water it folds up small.
+function WaterBear({ heat, stage, color, loop, reducedMotion: still }: PlaceProps) {
+  const plump = useSpring([0.5, 0.68, 0.88, 1][stage] ?? 1, still, { friction: 6 });
+  const legs = useSpring([0, 0.35, 0.85, 1][stage] ?? 1, still, { friction: 6 });
+  const drop = useGlide(clamp(heat * 1.2, 0, 1), still);
+  const dark = blend(color, "#2C2440", 0.4);
+  const walk = stage === 3 ? 7 : stage === 2 ? 2 : 0;
+  return (
+    <>
+      <Moss />
+      <Art x={6} y={34} w={284} h={236} origin={[6, 34]} opacity={drop} scale={pulse(loop, 0.01)}><Path d="M148 38 Q276 40 284 154 Q284 264 148 266 Q12 264 12 154 Q20 40 148 38 Z" fill="#BDEBFA" stroke="#fff" strokeWidth={5} opacity={0.8} /><Path d="M46 104 Q62 68 100 58" stroke="#fff" strokeWidth={9} fill="none" strokeLinecap="round" /></Art>
+      <Layer x={0} y={0} w={W} h={H} scale={plump} style={{ transformOrigin: "43% 54%" }}>
+        {[0, 1].map((pair) => (
+          <Piece key={pair} x={54} y={204} w={190} h={52} pivot={[149, 204]} scaleY={legs} rotate={sway(loop, walk, pair / 2, 2)}>
+            {[80 + pair * 38, 156 + pair * 38].map((x) => <G key={x}><Path d={`M${x - 13} 200 V232 Q${x} 246 ${x + 13} 232 V200 Z`} fill={color} stroke={dark} strokeWidth={3.5} /><Path d={`M${x - 8} 238 v8 M${x} 240 v9 M${x + 8} 238 v8`} stroke={dark} strokeWidth={3.5} strokeLinecap="round" /></G>)}
+          </Piece>
+        ))}
+        <Piece x={196} y={98} w={94} h={104} pivot={[208, 155]} scale={legs}><Path d="M206 112 Q256 96 272 134 Q286 136 284 152 Q282 166 270 166 Q254 196 206 188 Z" fill={blend(color, "#ffffff", 0.18)} stroke={dark} strokeWidth={4} /><Ellipse cx={279} cy={151} rx={5} ry={8} fill={dark} /><Face x={244} y={142} s={17} look={stage === 3 ? "happy" : stage === 2 ? "sleepy" : "asleep"} /></Piece>
+        <Art x={40} y={88} w={186} h={134} origin={[40, 88]}><Path d="M44 156 Q42 98 104 92 Q178 86 216 116 Q230 158 214 196 Q176 224 104 218 Q46 212 44 156 Z" fill={color} stroke={dark} strokeWidth={4.5} /><Path d="M92 96 Q80 156 94 216 M134 92 Q124 156 136 218 M178 98 Q170 156 178 212" stroke={dark} strokeWidth={3.5} fill="none" opacity={0.55} /></Art>
+      </Layer>
+    </>
+  );
+}
+const BearFront = memo(function BearFront({ stage }: PlaceProps) {
+  return stage === 0 ? <Art x={104} y={130} w={76} h={54} origin={[104, 130]}><Face x={142} y={156} s={15} look="asleep" /></Art> : null;
+});
+const TUFTS = scatter(26, 300, 34, 9);
+const Moss = memo(function Moss() {
+  return <Art h={H}><Shade id="bear-moss" stops={["#E9F3C9", "#BFDD94", "#7DB265"]} /><Rect width={W} height={H} fill="url(#bear-moss)" /><Path d="M0 262 Q90 244 180 258 T360 250 V310 H0 Z" fill="#4F8F47" /><G stroke="#3B7238" strokeWidth={4} strokeLinecap="round" fill="none">{TUFTS.map(({ x, y, r }, i) => <Path key={i} d={`M${10 + x * 1.1} ${272 + y} q-2 -10 -8 -14 m8 14 q0 -12 1 -${Math.round(16 + r * 8)} m-1 0 m0 ${Math.round(16 + r * 8)} q3 -10 9 -13`} />)}</G></Art>;
+});
+
+// Gravity pulls the gas in as the star forms.
+const GATHER: Record<Look, number> = { loose: 96, packed: 96, spread: 84, burst: 62 };
+
+export const PARTICLE_PLACES: Record<"star" | "loaf" | "leaf" | "waterbear", ParticlePlace> = {
+  star: { Back: Star, home: (look, i) => seed(i, GATHER[look], GATHER[look]) },
+  loaf: { Back: LoafBack, Front: LoafFront, count: (stage) => [5, 9, 24][stage] ?? 24, grain: "#FFF6DF", home: (_, i, stage) => seed(i, 78, (216 - crust(stage) - 12) / 2, 156, (216 + crust(stage)) / 2 + 4) },
+  leaf: { Back: Leaf, count: (stage) => [0, 5, 14, 24][stage] ?? 24, grain: "#2E8B3A", home: (_, i) => seed(i, 82, 66, 152, 166) },
+  waterbear: { Back: WaterBear, Front: BearFront, count: (stage) => [2, 6, 14, 22][stage] ?? 22, grain: "#8FE0FF", home: (_, i, stage) => { const s = [0.5, 0.68, 0.88, 1][stage] ?? 1; return seed(i, 70 * s, 48 * s, 155 - 22 * s, 167 - 11 * s); } },
+};
+
+type MixPlace = { readonly Backdrop: ComponentType; readonly Contents: ComponentType<{ readonly color: string }>; readonly surface: { readonly y: number; readonly half: number } };
+const FLOOR = 250;
+const HILLS = "M0 214 Q50 178 104 204 T214 198 T360 206 V250 H0 Z";
+
+const PolarNight = memo(function PolarNight() {
+  return <Art h={FLOOR}><Shade id="mix-polar" stops={["#070B26", "#16245A", "#2E4A86"]} /><Rect width={W} height={FLOOR} fill="url(#mix-polar)" /><G fill="#fff">{STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y * 0.6} r={0.7 + r * 1.2} opacity={0.4 + r * 0.5} />)}</G></Art>;
+});
+// The aurora takes the colour of the mix. With no mix it is as dark as the sky.
+const Aurora = memo(function Aurora({ color }: { color: string }) {
+  // Dark colours mean no aurora yet, so the rays stay dark as well.
+  const dark = [1, 3, 5].every((at) => parseInt(color.slice(at, at + 2), 16) < 90);
+  const glow = dark ? color : blend(color, "#ffffff", 0.3);
+  return (
+    <Art h={FLOOR}>
+      <Path d="M-4 72 Q44 34 92 66 T186 62 T280 54 T364 60 V158 Q320 126 280 152 T186 166 T92 160 T-4 172 Z" fill={color} opacity={0.55} /><Path d="M-4 104 Q44 70 92 100 T186 96 T280 88 T364 96 V160 Q320 130 280 156 T186 168 T92 162 T-4 174 Z" fill={color} opacity={0.75} />
+      <Path d="M20 72 V164 M50 58 V158 M80 66 V160 M112 74 V166 M146 74 V168 M178 66 V168 M210 54 V164 M244 52 V160 M278 56 V152 M310 66 V146 M340 66 V150" stroke={glow} strokeWidth={5} strokeLinecap="round" opacity={0.35} />
+      <Path d="M-4 172 Q44 144 92 160 T186 166 T280 152 T364 158" stroke={glow} strokeWidth={5} fill="none" opacity={0.8} />
+      <Path d={HILLS} fill="#DCE9F7" /><Path d="M0 232 Q90 212 180 228 T360 222 V250 H0 Z" fill="#B7CBE6" /><Path d="M296 214 l12 -30 l12 30 Z M314 220 l14 -38 l14 38 Z" fill="#1D3B4F" /><House x={54} y={216} s={0.8} />
+    </Art>
+  );
+});
+
+const City = memo(function City() {
+  return <Art h={FLOOR}><Shade id="mix-city" stops={["#080C2B", "#1D1F55", "#54397A"]} /><Rect width={W} height={FLOOR} fill="url(#mix-city)" /><G fill="#fff">{STARS.slice(0, 22).map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y * 0.6} r={0.7 + r} opacity={0.6} />)}</G><Path d="M0 250 V206 H26 V190 H58 V214 H80 V180 H104 V208 H252 V186 H282 V204 H302 V176 H330 V210 H360 V250 Z" fill="#12133A" /><Path d="M36 200 h6 v6 h-6 Z M90 190 h6 v6 h-6 Z M90 206 h6 v6 h-6 Z M262 196 h6 v6 h-6 Z M312 188 h6 v6 h-6 Z M312 206 h6 v6 h-6 Z" fill="#FFD166" /></Art>;
+});
+// A firework shell cut open, ready to be packed.
+const Shell = memo(function Shell({ color }: { color: string }) {
+  return (
+    <Art x={92} y={44} w={176} h={196} origin={[92, 44]}>
+      <Path d="M180 76 Q176 58 196 50" stroke="#E8D9B5" strokeWidth={5} fill="none" strokeLinecap="round" /><Circle cx={198} cy={50} r={5} fill="#FFB52E" />
+      <Path d="M150 214 H210 L218 236 H142 Z" fill="#6E4A2E" /><Circle cx={180} cy={150} r={76} fill="#B98B5E" stroke="#7A5230" strokeWidth={5} /><Circle cx={180} cy={150} r={64} fill={color} stroke="#7A5230" strokeWidth={3} /><Path d="M112 120 Q92 150 112 182 M248 120 Q268 150 248 182" stroke="#E5533D" strokeWidth={6} fill="none" strokeLinecap="round" /><Path d="M132 118 Q144 100 164 96" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.5} />
+    </Art>
+  );
+});
+
+const Daydream = memo(function Daydream() {
+  return <Art h={FLOOR}><Shade id="mix-dream" stops={["#D9CCFF", "#F3D9F2", "#FFE8D2"]} /><Rect width={W} height={FLOOR} fill="url(#mix-dream)" /><Cloud x={52} y={46} s={0.9} opacity={0.8} /><Cloud x={312} y={70} s={1} opacity={0.8} /><Cloud x={40} y={202} s={1} opacity={0.6} /><Cloud x={326} y={212} s={0.8} opacity={0.6} /></Art>;
+});
+const Mind = memo(function Mind({ color }: { color: string }) {
+  const fold = blend(color, "#3A1838", 0.35);
+  return <Art x={56} y={30} w={248} h={212} origin={[56, 30]}><G transform="translate(180 128) scale(1.18) translate(-180 -128) translate(0 12)"><Path d="M100 156 Q80 142 92 120 Q88 96 114 90 Q124 66 152 74 Q172 58 194 72 Q224 62 236 86 Q264 92 262 118 Q280 138 260 158 Q256 184 226 182 Q206 200 180 190 Q152 202 134 184 Q104 184 100 156 Z" fill={blend(color, "#FF9FB0", 0.35)} stroke={fold} strokeWidth={4} /><Path d="M180 74 Q174 88 182 100 M114 92 Q128 92 130 106 Q144 100 150 110 M236 88 Q222 92 222 106 Q208 100 202 112 M96 124 Q108 122 112 132 M262 122 Q250 122 246 132 M136 182 Q138 170 150 170 M224 180 Q220 168 208 170" stroke={fold} strokeWidth={4.5} fill="none" strokeLinecap="round" /></G></Art>;
+});
+
+const Antarctica = memo(function Antarctica() {
+  return <Art h={FLOOR}><Shade id="mix-polar-day" stops={["#8CC4E8", "#D5EDF7", "#F3FAFC"]} /><Rect width={W} height={FLOOR} fill="url(#mix-polar-day)" /><Path d="M0 112 L52 58 L92 96 L150 42 L214 104 L268 60 L312 94 L360 70 V250 H0 Z" fill="#9DB4CB" /><Path d="M52 58 L38 74 L54 72 L66 80 L70 74 Z M150 42 L130 62 L148 60 L162 72 L172 62 Z M268 60 L252 74 L268 72 L282 82 L284 72 Z" fill="#fff" /></Art>;
+});
+// A glacier. The hidden pool inside it leaks out at the front.
+const Glacier = memo(function Glacier({ color }: { color: string }) {
+  return (
+    <Art h={FLOOR}>
+      <Path d="M0 104 Q60 88 130 98 T262 96 Q296 100 300 130 L312 214 H360 V250 H0 Z" fill="#EAF6FC" /><Path d="M0 104 Q60 88 130 98 T262 96 Q296 100 300 130 L304 158 Q240 128 160 130 T0 134 Z" fill="#fff" />
+      <Path d="M40 142 V228 M286 140 L292 200 M92 226 L84 244 M250 214 L258 240" stroke="#A9D0E4" strokeWidth={5} strokeLinecap="round" />
+      <Path d="M62 178 Q72 140 160 138 Q246 136 262 168 Q272 186 300 180 Q312 196 316 218 Q340 222 360 220 V240 Q300 244 294 214 Q256 224 180 222 Q70 220 62 178 Z" fill={color} stroke={blend(color, "#23465C", 0.35)} strokeWidth={4} strokeLinejoin="round" />
+      <Path d="M94 172 Q118 152 164 152 M306 194 Q312 214 330 226" stroke="#fff" strokeWidth={5} fill="none" strokeLinecap="round" opacity={0.6} />
+      <Path d="M0 238 Q120 226 220 236 T360 238 V250 H0 Z" fill="#C6DCE8" />
+    </Art>
+  );
+});
+
+const LeafInside = memo(function LeafInside() {
+  return <Art h={FLOOR}><Rect width={W} height={FLOOR} fill="#4F8F3F" /><G fill="#8CC96B" stroke="#CFE9A8" strokeWidth={6}>{[[-52, -44], [70, -58], [192, -46], [314, -60], [-70, 78], [308, 74], [-48, 200], [72, 236], [194, 238], [312, 194]].map(([x, y], i) => <Rect key={i} x={x} y={y} width={112} height={112} rx={24} />)}</G><G fill="#3F8B3A">{[[30, 26], [120, 20], [246, 24], [334, 24], [22, 110], [18, 164], [340, 110], [338, 160], [26, 226], [338, 226]].map(([x, y], i) => <Ellipse key={i} cx={x} cy={y} rx={12} ry={8} />)}</G></Art>;
+});
+const LeafCell = memo(function LeafCell({ color }: { color: string }) {
+  return <Art x={56} y={52} w={248} h={188} origin={[56, 52]}><Rect x={64} y={60} width={232} height={172} rx={34} fill={color} stroke="#E4F4C2" strokeWidth={11} /><Rect x={70} y={66} width={220} height={160} rx={29} fill="none" stroke={blend(color, "#1E4D1E", 0.4)} strokeWidth={3} /><G fill="#3E9A3B" stroke="#23672A" strokeWidth={3}>{[[104, 92], [150, 84], [248, 90], [94, 196], [146, 210], [214, 210], [264, 186]].map(([x, y], i) => <G key={i}><Ellipse cx={x} cy={y} rx={18} ry={10} /><Path d={`M${(x ?? 0) - 9} ${y} h18`} stroke="#A9DB7C" /></G>)}</G></Art>;
+});
+
+export const MIX_PLACES: Record<"sky" | "shell" | "brain" | "ice" | "leafcell", MixPlace> = {
+  sky: { Backdrop: PolarNight, Contents: Aurora, surface: { y: 92, half: 130 } },
+  shell: { Backdrop: City, Contents: Shell, surface: { y: 112, half: 58 } },
+  brain: { Backdrop: Daydream, Contents: Mind, surface: { y: 106, half: 84 } },
+  ice: { Backdrop: Antarctica, Contents: Glacier, surface: { y: 144, half: 88 } },
+  leafcell: { Backdrop: LeafInside, Contents: LeafCell, surface: { y: 108, half: 92 } },
+};
