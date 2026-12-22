@@ -36,7 +36,7 @@ export const couldWeLiveOnMars = defineWonder({
     missions: [
       { text: t("Use all the ice and soil, with no pump. Is it enough?", "Dùng hết băng và đất, không bơm. Đã đủ chưa?"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 100 }, { slider: 1, min: 100 }, { slider: 2, max: 0 }] } },
       { text: t("Make a home where the suit can come off", "Tạo một ngôi nhà mà bạn cởi được đồ bảo hộ"), goal: { kind: "band", index: 2 } },
-      { text: t("Do it with the pump at 65 or less", "Làm lại với máy bơm chỉ ở mức 65 trở xuống"), goal: { kind: "band", index: 2, where: [{ slider: 2, max: 65 }] } },
+      { text: t("Do it again, but leave Mars just as it is", "Làm lại, nhưng giữ Sao Hỏa y nguyên"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 0 }, { slider: 1, max: 0 }] } },
     ],
   },
   story: [
