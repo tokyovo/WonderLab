@@ -1,6 +1,6 @@
 import { LOCALES, mixEngine, SCALE_STEP, scaleRange, WONDERS } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
-import { describePower, mixHint } from "./words.ts";
+import { describePower, formatStep, mixHint, widest, withUnit } from "./words.ts";
 
 const labs = WONDERS.flatMap(({ slug, lab }) => (lab.engine === "scale" ? [{ slug, config: lab.config }] : []));
 
@@ -13,12 +13,29 @@ describe("describePower", () => {
     // Every stop of the zoom, which includes every mark on the ruler.
     for (let i = 0; i <= Math.round((max - min) / SCALE_STEP); i++) powers.push(min + i * SCALE_STEP);
     for (const locale of LOCALES)
-      for (const power of powers) expect(describePower(config.measure, power, locale), `10^${power} ${locale}`).toMatch(/^[\d.,]*[1-9][\d.,]* \S/);
+      for (const power of powers) expect(describePower(config.measure, power, locale), `10^${power} ${locale}`).toMatch(/^[\d.,]*[1-9][\d.,]*\u00A0\S/);
   });
 
   it("uses femtometres below a picometre", () => {
-    expect(describePower("metres", -15, "en")).toBe("1 fm");
-    expect(describePower("metres", -14.75, "vi")).toBe("1,8 fm");
+    expect(describePower("metres", -15, "en")).toBe("1\u00A0fm");
+    expect(describePower("metres", -14.75, "vi")).toBe("1,8\u00A0fm");
+  });
+});
+
+describe("widest", () => {
+  const sliders = WONDERS.flatMap(({ slug, lab }) =>
+    lab.engine === "tune" ? lab.config.sliders.map((s) => ({ slug, ...s }))
+    : lab.engine === "waves" ? [{ slug, ...lab.config.rate }]
+    : lab.engine === "particles" ? [{ slug, ...lab.config.control }]
+    : [],
+  );
+
+  it.each(sliders)("keeps room for every value of a slider in $slug", ({ min, max, step, unit }) => {
+    for (const locale of LOCALES) {
+      const show = (value: number) => withUnit(formatStep(value, step, locale), unit);
+      const room = widest(min, max, step, show).length;
+      for (let i = 0; i <= Math.round((max - min) / step); i++) expect(show(min + i * step).length).toBeLessThanOrEqual(room);
+    }
   });
 });
 

@@ -11,7 +11,13 @@ export const formatNumber = (value: number, locale: Locale, digits = 0) => {
 // As many digits as the step needs, without a trailing ",0".
 export const formatStep = (value: number, step: number, locale: Locale) =>
   formatNumber(value, locale, Number.isInteger(value) ? 0 : Math.min(3, String(step).split(".")[1]?.length ?? 0));
-export const withUnit = (value: string, unit: string) => (unit === "" ? value : /^[%°/×]/.test(unit) ? value + unit : `${value} ${unit}`);
+// The no-break space keeps a number and its unit on one line.
+export const withUnit = (value: string, unit: string) => (unit === "" ? value : /^[%°/×]/.test(unit) ? value + unit : `${value}\u00A0${unit}`);
+// The `count` longest texts, longest first.
+export const longest = (texts: readonly string[], count: number) => [...new Set(texts)].sort((a, b) => b.length - a.length).slice(0, count);
+// The longest text a slider can show, so its label can keep room for it.
+export const widest = (min: number, max: number, step: number, show: (value: number) => string) =>
+  longest([min, max, min + step, max - step].map(show), 1)[0] ?? "";
 
 type Unit = readonly [from: number, divide: number, en: string, vi: string];
 const YEAR = 31_557_600;
@@ -43,7 +49,7 @@ export function describePower(measure: ScaleConfig["measure"], power: number, lo
   const size = Math.floor(Math.log10(amount));
   const rounded = size >= 2 ? Math.round(amount / 10 ** (size - 1)) * 10 ** (size - 1) : Number(amount.toPrecision(2));
   const one = rounded === 1 ? en.replace(/s$/, (s) => (en.length > 2 ? "" : s)) : en;
-  return `${formatNumber(rounded, locale, rounded >= 10 || Number.isInteger(rounded) ? 0 : rounded < 0.1 ? 2 : 1)} ${say(locale, one, vi)}`;
+  return `${formatNumber(rounded, locale, rounded >= 10 || Number.isInteger(rounded) ? 0 : rounded < 0.1 ? 2 : 1)}\u00A0${say(locale, one, vi)}`;
 }
 
 // How near a mix with no result is to the closest one that has a result.

@@ -1,7 +1,7 @@
 import { tuneEngine, type LabOf, type TuneConfig, type TuneReading } from "@wonderlab/shared";
 import { memo, useMemo } from "react";
 import { Path, Rect } from "react-native-svg";
-import { Art, clamp, formatNumber, formatStep, LabFrame, Layer, NIGHT, Reading, Scene, Slider, visibleColor, W, withUnit } from "./kit.tsx";
+import { Art, clamp, formatNumber, formatStep, LabFrame, Layer, NIGHT, Reading, Scene, Slider, visibleColor, W, widest, withUnit } from "./kit.tsx";
 import { buzz, mapTo, useReducedMotion, useSpring } from "./motion.ts";
 import { SCENES } from "./scenes/index.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -36,7 +36,7 @@ export function TuneLab({ lab, locale, accent, onMission }: LabProps<LabOf<"tune
   const level = levelOf(config, reading, range);
   const pointer = useSpring(level, reduced, { tension: 70, friction: 6 });
   const band = bands[reading.band];
-  const shown = withUnit(formatNumber(reading.output, locale, output.digits), output.unit);
+  const read = (value: number) => `${output.name[locale]}: ${withUnit(formatNumber(value, locale, output.digits), output.unit)}`;
   const status = band?.name[locale] ?? "";
   const fractions = input.values.map((value, i) => {
     const s = sliders[i];
@@ -50,11 +50,11 @@ export function TuneLab({ lab, locale, accent, onMission }: LabProps<LabOf<"tune
   const Picture = SCENES[config.scene];
   return (
     <LabFrame
-      locale={locale} status={status} onReset={reset}
+      locale={locale} status={status} statuses={bands.map((one) => one.name[locale])} onReset={reset}
       scene={
         <>
-          <Reading>{`${output.name[locale]}: ${shown}`}</Reading>
-          <Scene height={H} background={NIGHT} label={`${status}. ${output.name[locale]}: ${shown}`}>
+          <Reading options={[read(range.min), read(range.max)]}>{read(reading.output)}</Reading>
+          <Scene height={H} background={NIGHT} label={`${status}. ${read(reading.output)}`}>
             <Layer x={0} y={0} w={W} h={300} style={{ overflow: "hidden" }}>
               {Picture ? (
                 <Picture values={input.values} fractions={fractions} level={level} band={reading.band} bandCount={bands.length} mood={band?.mood ?? "low"} icon={config.icon} accent={accent} reducedMotion={reduced} />
@@ -72,6 +72,7 @@ export function TuneLab({ lab, locale, accent, onMission }: LabProps<LabOf<"tune
         <Slider
           key={i} id={`lab-slider-${i}`} colorAt={visibleColor(s.unit)} locale={locale} accent={accent} name={s.name[locale]} icon={s.icon}
           text={withUnit(formatStep(input.values[i] ?? s.min, s.step, locale), s.unit)}
+          widestText={widest(s.min, s.max, s.step, (value) => withUnit(formatStep(value, s.step, locale), s.unit))}
           value={input.values[i] ?? s.min} min={s.min} max={s.max} step={s.step} onChange={set(i)}
         />
       ))}

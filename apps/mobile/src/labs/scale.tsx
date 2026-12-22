@@ -3,7 +3,7 @@ import { memo, useEffect, useMemo, useRef } from "react";
 import { Animated, Easing, Text } from "react-native";
 import { Circle, Defs, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, brighten, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, Row, say, Scene, scatter, snap, Tag, useScale, W, type Point } from "./kit.tsx";
+import { Art, brighten, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, Row, say, Scene, scatter, snap, Tag, useScale, W, type Point } from "./kit.tsx";
 import { buzz, interpolate, mapTo, NATIVE, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 import { describePower } from "./words.ts";
@@ -27,7 +27,13 @@ export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"sca
   const held = useRef(false);
   const object = config.objects[reading.nearest];
   const size = describePower(config.measure, reading.close && object ? object.power : input.power, locale);
-  const status = reading.close && object ? `${object.icon} ${object.name[locale]}. ${object.note[locale]}` : say(locale, `${size}. Nothing here. Keep zooming!`, `${size}. Chưa có gì. Cứ zoom tiếp nhé!`);
+  const about = (o: ScaleConfig["objects"][number]) => `${o.icon} ${o.name[locale]}. ${o.note[locale]}`;
+  const nothing = (at: string) => say(locale, `${at}. Nothing here. Keep zooming!`, `${at}. Chưa có gì. Cứ zoom tiếp nhé!`);
+  const status = reading.close && object ? about(object) : nothing(size);
+  const sizes = useMemo(
+    () => longest(Array.from({ length: Math.round((max - min) / SCALE_STEP) + 1 }, (_, i) => describePower(config.measure, min + i * SCALE_STEP, locale)), 1),
+    [config, min, max, locale],
+  );
 
   useEffect(() => {
     if (held.current) return;
@@ -67,7 +73,7 @@ export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"sca
   const space = config.measure === "metres";
   return (
     <LabFrame
-      locale={locale} status={status} onReset={reset}
+      locale={locale} status={status} statuses={[...config.objects.map(about), ...sizes.map(nothing)]} onReset={reset}
       scene={
         <Scene
           height={H} background="#1A1446" label={`${status} ${size}`}
@@ -179,7 +185,8 @@ const Ruler = memo(function Ruler({ config, locale, zoom, min, max }: { config: 
             {marks.slice(1).map((_, i) => <Path key={i} d={`M${(i + 0.5) * POWER} 6 v9`} strokeWidth={2} />)}
           </G>
         </Art>
-        {marks.map((power, i) => <Mark key={power} x={i * POWER} text={describePower(config.measure, power, locale)} />)}
+        {/* The marks are narrow, so here a unit may go below its number. */}
+        {marks.map((power, i) => <Mark key={power} x={i * POWER} text={describePower(config.measure, power, locale).replace("\u00A0", " ")} />)}
         {config.objects.map((o, i) => <Emoji key={i} x={(o.power - min) * POWER} y={16} size={21}>{o.icon}</Emoji>)}
       </Layer>
     </>

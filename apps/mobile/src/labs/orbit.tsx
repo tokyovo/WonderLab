@@ -81,7 +81,7 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
 
   return (
     <LabFrame
-      locale={locale} status={status} onReset={reset}
+      locale={locale} status={status} statuses={arcs.map((arc) => arc.name[locale])} onReset={reset}
       scene={
         <>
           <Reading>{`👆 ${mover}. ${boxes}`}</Reading>

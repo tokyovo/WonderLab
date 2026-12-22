@@ -2,7 +2,7 @@ import { FLOAT_LIMITS, floatEngine, type LabOf } from "@wonderlab/shared";
 import { useEffect } from "react";
 import { Animated, Text } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, blend, Burst, clamp, DragPad, Draggable, Emoji, inkOn, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, useScale, W } from "./kit.tsx";
+import { Art, blend, Burst, clamp, DragPad, Draggable, Emoji, inkOn, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, useScale, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -49,11 +49,10 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
   const cargoName = config.cargo.name[locale];
   // Water is let into the hull. Anything else rides on top and floats off if it sinks.
   const flooding = config.cargo.icon === "💧";
-  const status = sunk
-    ? input.cargo === 0
-      ? say(locale, `${material?.name.en}: sinks even with nothing added.`, `${material?.name.vi}: chìm ngay cả khi chưa thêm gì.`)
-      : say(locale, "Too heavy, so it sank.", "Nặng quá nên chìm rồi.")
-    : say(locale, `${percent}% is hiding under the surface`, `${percent}% đang chìm dưới bề mặt`);
+  const sinksAlone = say(locale, `${material?.name.en}: sinks even with nothing added.`, `${material?.name.vi}: chìm ngay cả khi chưa thêm gì.`);
+  const tooHeavy = say(locale, "Too heavy, so it sank.", "Nặng quá nên chìm rồi.");
+  const hiding = (part: number) => say(locale, `${part}% is hiding under the surface`, `${part}% đang chìm dưới bề mặt`);
+  const status = !sunk ? hiding(percent) : input.cargo === 0 ? sinksAlone : tooHeavy;
   const add = () => {
     if (sunk || input.cargo >= FLOAT_LIMITS.cargo) return;
     buzz();
@@ -68,7 +67,7 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
 
   return (
     <LabFrame
-      locale={locale} status={status} onReset={reset}
+      locale={locale} status={status} statuses={[sinksAlone, tooHeavy, hiding(100)]} onReset={reset}
       scene={
         <Scene
           height={H} background={look.haze}
@@ -176,7 +175,7 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
         <LabButton testID="lab-add" icon={config.cargo.icon} label={say(locale, "Add one", "Thêm một")} spoken={say(locale, `Add one: ${cargoName}`, `Thêm một ${cargoName}`)} fill={accent} disabled={full} onPress={add} onHold={add} />
         <LabButton testID="lab-remove" label={say(locale, "Take one off", "Bớt một")} disabled={input.cargo === 0} onPress={remove} onHold={remove} />
       </Row>
-      <Slider id="lab-size" locale={locale} accent={accent} name={say(locale, "Size", "Kích cỡ")} text={`${input.cubicMetres} m³`} value={input.cubicMetres} min={1} max={FLOAT_LIMITS.cubicMetres} step={1} onChange={resize} />
+      <Slider id="lab-size" locale={locale} accent={accent} name={say(locale, "Size", "Kích cỡ")} text={withUnit(String(input.cubicMetres), "m³")} value={input.cubicMetres} min={1} max={FLOAT_LIMITS.cubicMetres} step={1} onChange={resize} />
       {config.materials.length > 1 ? (
         <Row>
           {config.materials.map((m, i) => (

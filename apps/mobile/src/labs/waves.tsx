@@ -2,7 +2,7 @@ import { WAVE_STRENGTH, wavesEngine, type LabOf, type WavesConfig } from "@wonde
 import { memo, useEffect, useMemo, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, lightColor, Row, say, Scene, Slider, snap, Tag, visibleColor, W, withUnit, type Point } from "./kit.tsx";
+import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, lightColor, Row, say, Scene, Slider, snap, Tag, visibleColor, W, widest, withUnit, type Point } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue, type Num } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -51,8 +51,11 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
     Animated.spring(hop, { toValue: 1, friction: 3, tension: 90, useNativeDriver: NATIVE }).start();
   }, [reading.landmark, reduced, hop]);
 
-  const shown = withUnit(formatStep(input.rate, rate.step, locale), rate.unit);
-  const status = mark ? `${mark.icon} ${mark.name[locale]}` : say(locale, "Nothing here yet. Keep searching!", "Chưa có gì ở đây. Tìm tiếp nhé!");
+  const show = (value: number) => withUnit(formatStep(value, rate.step, locale), rate.unit);
+  const shown = show(input.rate);
+  const called = (one: (typeof landmarks)[number]) => `${one.icon} ${one.name[locale]}`;
+  const nothing = say(locale, "Nothing here yet. Keep searching!", "Chưa có gì ở đây. Tìm tiếp nhé!");
+  const status = mark ? called(mark) : nothing;
   const setRate = (value: number) => {
     if (value === input.rate) return;
     if (wavesEngine.read(lab.config, { ...input, rate: value }).landmark !== reading.landmark) buzz(12);
@@ -65,7 +68,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
   const Medium = MEDIA[medium];
   return (
     <LabFrame
-      locale={locale} status={status} onReset={reset}
+      locale={locale} status={status} statuses={[nothing, ...landmarks.map(called)]} onReset={reset}
       scene={
         <Scene
           height={H} background={BACKS[medium]}
@@ -91,7 +94,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
         </Scene>
       }
     >
-      <Slider id="lab-rate" colorAt={medium === "light" ? visibleColor(rate.unit) : undefined} locale={locale} accent={accent} name={rate.name[locale]} text={shown} value={input.rate} min={rate.min} max={rate.max} step={rate.step} onChange={setRate} />
+      <Slider id="lab-rate" colorAt={medium === "light" ? visibleColor(rate.unit) : undefined} locale={locale} accent={accent} name={rate.name[locale]} text={shown} widestText={widest(rate.min, rate.max, rate.step, show)} value={input.rate} min={rate.min} max={rate.max} step={rate.step} onChange={setRate} />
       <Row>
         <LabButton testID="lab-strength-minus" icon="➖" label={say(locale, "Weaker", "Yếu hơn")} spoken={`${strength.name[locale]}: −`} disabled={input.strength <= WAVE_STRENGTH.min} onPress={() => setStrength(input.strength - 1)} />
         <LabButton testID="lab-strength-plus" icon="➕" label={say(locale, "Stronger", "Mạnh hơn")} spoken={`${strength.name[locale]}: +`} disabled={input.strength >= WAVE_STRENGTH.max} onPress={() => setStrength(input.strength + 1)} />

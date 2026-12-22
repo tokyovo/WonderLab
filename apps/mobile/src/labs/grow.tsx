@@ -3,7 +3,7 @@ import { memo, useEffect, useMemo } from "react";
 import { Animated, Text, View } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, NIGHT, Row, say, Scene, scatter, Tag, W } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, NIGHT, Row, say, Scene, scatter, Tag, W } from "./kit.tsx";
 import { GROW_PLACES, KindArt, KindIcon, type KindName } from "./scenes/places.tsx";
 import { buzz, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -60,19 +60,19 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   const land = LANDS[input.environment % LANDS.length] ?? LANDS[0];
   const here = config.environments[input.environment];
   const percent = (i: number) => Math.round((reading.shares[i] ?? 0) * 100);
-  const leader = reading.shares.indexOf(Math.max(...reading.shares));
-  const gone = config.kinds.filter((_, i) => reading.counts[i] === 0);
   // A drawn kind has its picture in the list below, so the words need no icon.
   const called = (kind: GrowConfig["kinds"][number] | undefined) => (kind ? `${kind.art ? "" : `${kind.icon} `}${kind.name[locale]}` : "");
-  const roundLabel = `${config.roundName[locale]} ${input.round}`;
-  const status =
-    input.round === 0
-      ? say(locale, "Pick a place, then let time pass.", "Chọn một nơi rồi cho thời gian trôi.")
-      : gone.length === config.kinds.length
-        ? `${roundLabel}. ${say(locale, "Oh no, nobody is left!", "Ôi, không còn ai cả!")}`
-        : gone.length
-        ? `${roundLabel}. ${gone.map(called).join(", ")}: ${say(locale, "all gone!", "đã biến mất hết!")}`
-        : `${roundLabel}. ${called(config.kinds[leader])}: ${percent(leader)}%`;
+  const labelOf = (round: number) => `${config.roundName[locale]}\u00A0${round}`;
+  const roundLabel = labelOf(input.round);
+  const tell = ({ counts, shares }: GrowReading, round: number) => {
+    if (round === 0) return say(locale, "Pick a place, then let time pass.", "Chọn một nơi rồi cho thời gian trôi.");
+    const gone = config.kinds.filter((_, i) => counts[i] === 0);
+    if (gone.length === config.kinds.length) return `${labelOf(round)}. ${say(locale, "Oh no, nobody is left!", "Ôi, không còn ai cả!")}`;
+    if (gone.length) return `${labelOf(round)}. ${gone.map(called).join(", ")}: ${say(locale, "all gone!", "đã biến mất hết!")}`;
+    const top = Math.max(...shares);
+    return `${labelOf(round)}. ${called(config.kinds[shares.indexOf(top)])}: ${Math.round(top * 100)}%`;
+  };
+  const status = tell(reading, input.round);
   const go = (round: number) => {
     const next = clamp(round, 0, config.rounds);
     if (next === input.round) return;
@@ -83,7 +83,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   const Place = config.place ? GROW_PLACES[config.place] : undefined;
   return (
     <LabFrame
-      locale={locale} status={status} onReset={reset}
+      locale={locale} status={status} statuses={longest(history.map(tell), 3)} onReset={reset}
       scene={
         <Scene
           height={H} background={land.sky}
@@ -121,7 +121,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
       <View style={{ gap: 6 }}>
         {config.kinds.map((kind, i) => (
           <View key={i} style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-            {kind.art ? <KindIcon name={kind.art} size={30} /> : <Text allowFontScaling={false} style={{ fontSize: 20, width: 30, textAlign: "center" }}>{kind.icon}</Text>}
+            {kind.art ? <View style={{ width: 30, alignItems: "center" }}><KindIcon name={kind.art} size={26} /></View> : <Text allowFontScaling={false} style={{ fontSize: 20, width: 30, textAlign: "center" }}>{kind.icon}</Text>}
             <View style={{ flex: 1, gap: 2 }}>
               <Text style={{ color: theme.palette.ink, fontSize: theme.size(14), fontWeight: "700" }}>{kind.name[locale]}</Text>
               <View style={{ height: 9, borderRadius: 5, backgroundColor: theme.highContrast ? theme.palette.card : theme.palette.line, borderWidth: theme.highContrast ? 1.5 : 0, overflow: "hidden" }}>
@@ -154,7 +154,7 @@ const Creature = memo(function Creature({ place, icon, art, lean, reduced }: { p
     Animated.spring(pop, { toValue: 1, friction: 4, tension: 80, useNativeDriver: NATIVE }).start();
   }, [pop]);
   const spot = PLACES[place] ?? { x: 0, y: 0 };
-  if (art) return <KindArt name={art} x={spot.x} y={spot.y} size={30} scale={pop} rotate={lean} />;
+  if (art) return <KindArt name={art} x={clamp(spot.x, 17, W - 17)} y={spot.y} size={34} scale={pop} rotate={lean} />;
   return <Emoji x={spot.x} y={spot.y} size={25} scale={pop} rotate={lean}>{icon}</Emoji>;
 });
 

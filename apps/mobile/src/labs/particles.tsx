@@ -2,7 +2,7 @@ import { particlesEngine, type LabOf, type ParticlesConfig } from "@wonderlab/sh
 import { memo, useEffect, useMemo, useRef } from "react";
 import { Animated, View } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, blend, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, scatter, Slider, snap, Tag, useScale, W, withUnit } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, scatter, Slider, snap, Tag, useScale, W, widest, withUnit } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { PARTICLE_PLACES, type ParticlePlace } from "./scenes/places.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -60,7 +60,8 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
   const wiggle = useSpring(Math.min(size * (0.75 + heat * 0.5), place?.shake ?? Infinity), reduced);
   const lid = useSpring(look === "burst" ? 1 : 0, reduced, { tension: 50, friction: 4 });
   const mercury = useSpring(heat, reduced, { tension: 90, friction: 10 });
-  const shown = withUnit(formatStep(input.value, control.step, locale), control.unit);
+  const show = (value: number) => withUnit(formatStep(value, control.step, locale), control.unit);
+  const shown = show(input.value);
   const status = stage?.name[locale] ?? "";
   const thermal = control.unit.includes("°");
   const set = (value: number) => {
@@ -74,7 +75,7 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
   const about = { heat: Math.round(heat * 12) / 12, stage: reading.stage, look, color, loop: loopA, reducedMotion: reduced };
   return (
     <LabFrame
-      locale={locale} status={status} onReset={reset}
+      locale={locale} status={status} statuses={stages.map((one) => one.name[locale])} onReset={reset}
       scene={
         <Scene
           height={H} background="#FFE9CF"
@@ -112,7 +113,7 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
         <LabButton testID="lab-less" icon={thermal ? "❄️" : "➖"} label={thermal ? say(locale, "Cool it", "Làm lạnh") : say(locale, "Less", "Bớt")} fill="#BDE7FF" disabled={input.value <= control.min} onPress={nudge(-1)} onHold={nudge(-1)} />
         <LabButton testID="lab-more" icon={thermal ? "🔥" : "➕"} label={thermal ? say(locale, "Heat it", "Đun nóng") : say(locale, "More", "Thêm")} fill="#FFB38A" disabled={input.value >= control.max} onPress={nudge(1)} onHold={nudge(1)} />
       </Row>
-      <Slider id="lab-value" locale={locale} accent={accent} name={control.name[locale]} text={shown} value={input.value} min={control.min} max={control.max} step={control.step} onChange={set} />
+      <Slider id="lab-value" locale={locale} accent={accent} name={control.name[locale]} text={shown} widestText={widest(control.min, control.max, control.step, show)} value={input.value} min={control.min} max={control.max} step={control.step} onChange={set} />
     </LabFrame>
   );
 }

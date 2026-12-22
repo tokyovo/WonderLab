@@ -14,10 +14,10 @@ import Svg from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
 import { MIN_TOUCH } from "../theme.ts";
 import { buzz, interpolate, mapTo, NATIVE, useHold, useValue, type Num } from "./motion.ts";
-import { formatNumber, formatStep, say, withUnit } from "./words.ts";
+import { formatNumber, formatStep, longest, say, widest, withUnit } from "./words.ts";
 
 // Scenes are drawn in units of 360 by `height`, then scaled to the screen.
-export { formatNumber, formatStep, say, withUnit };
+export { formatNumber, formatStep, longest, say, widest, withUnit };
 export const W = 360;
 export const INK = "#1D2338";
 export const NIGHT = "#12162F";
@@ -70,8 +70,23 @@ export function lightColor(nm: number): string {
 export const visibleColor = (unit: string): ((value: number) => string) | undefined =>
   unit === "nm" ? lightColor : unit === "THz" ? (value) => lightColor(299_792 / value) : undefined;
 
+// Words that change while a child drags. The box is always as tall as the
+// longest of `options` needs, so nothing below it moves under the finger.
+function Steady({ testID, options, style, live = false, children }: { testID: string; options: readonly string[]; style: TextStyle; live?: boolean; children: string }) {
+  return (
+    <View>
+      <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ flexDirection: "row", overflow: "hidden", opacity: 0 }}>
+        {[...options, children].map((text, i) => <Text key={i} style={[style, { width: "100%", flexShrink: 0 }]}>{text}</Text>)}
+      </View>
+      <View style={{ position: "absolute", left: 0, right: 0, top: 0, bottom: 0, justifyContent: "center" }}>
+        <Text testID={testID} {...(live ? { accessibilityLiveRegion: "polite" as const } : {})} style={style}>{children}</Text>
+      </View>
+    </View>
+  );
+}
+
 // Card with the scene on top and the controls below.
-export function LabFrame({ scene, status, onReset, locale, children }: { scene: ReactNode; status: string; onReset: () => void; locale: Locale; children?: ReactNode }) {
+export function LabFrame({ scene, status, statuses = [], onReset, locale, children }: { scene: ReactNode; status: string; statuses?: readonly string[]; onReset: () => void; locale: Locale; children?: ReactNode }) {
   const { theme } = useApp();
   const { palette, highContrast } = theme;
   return (
@@ -79,13 +94,9 @@ export function LabFrame({ scene, status, onReset, locale, children }: { scene: 
       {scene}
       <View style={{ padding: 14, gap: 12 }}>
         <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
-          <Text
-            testID="lab-status"
-            accessibilityLiveRegion="polite"
-            style={{ flex: 1, color: palette.ink, fontSize: theme.size(17), lineHeight: theme.size(23), fontWeight: "700", minHeight: theme.size(46), textAlignVertical: "center" }}
-          >
-            {status}
-          </Text>
+          <View style={{ flex: 1, minHeight: theme.size(46), justifyContent: "center" }}>
+            <Steady testID="lab-status" live options={statuses} style={{ color: palette.ink, fontSize: theme.size(17), lineHeight: theme.size(23), fontWeight: "700" }}>{status}</Steady>
+          </View>
           <Pressable
             testID="lab-reset"
             accessibilityRole="button"
@@ -104,11 +115,11 @@ export function LabFrame({ scene, status, onReset, locale, children }: { scene: 
 
 // A reading above the picture, so long words never cover the art. The scene's
 // spoken label already has it.
-export function Reading({ children }: { children: string }) {
+export function Reading({ options = [], children }: { options?: readonly string[]; children: string }) {
   const { theme } = useApp();
   return (
     <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ backgroundColor: NIGHT, paddingHorizontal: 16, paddingTop: 9, paddingBottom: 8 }}>
-      <Text testID="lab-reading" style={{ color: "#fff", fontSize: theme.size(15), lineHeight: theme.size(20), fontWeight: "700" }}>{children}</Text>
+      <Steady testID="lab-reading" options={options} style={{ color: "#fff", fontSize: theme.size(15), lineHeight: theme.size(20), fontWeight: "700" }}>{children}</Steady>
     </View>
   );
 }
@@ -364,8 +375,8 @@ export function Row({ children }: { children: ReactNode }) {
 }
 
 // Drag the knob, tap the track, or use the two buttons.
-export function Slider({ id, name, icon, value, text, min, max, step, onChange, accent, locale, disabled = false, colorAt }: {
-  id: string; name: string; icon?: string; value: number; text: string; min: number; max: number; step: number;
+export function Slider({ id, name, icon, value, text, widestText = text, min, max, step, onChange, accent, locale, disabled = false, colorAt }: {
+  id: string; name: string; icon?: string; value: number; text: string; widestText?: string; min: number; max: number; step: number;
   onChange: (value: number) => void; accent: string; locale: Locale; disabled?: boolean;
   colorAt?: ((value: number) => string) | undefined;
 }) {
@@ -398,7 +409,10 @@ export function Slider({ id, name, icon, value, text, min, max, step, onChange, 
     <View style={{ gap: 2 }}>
       <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: 12 }}>
         <Text style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "700", flexShrink: 1 }}>{icon ? `${icon} ${name}` : name}</Text>
-        <Text testID={`${id}-value`} style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "800" }}>{text}</Text>
+        <View style={{ marginLeft: "auto" }}>
+          <Text aria-hidden importantForAccessibility="no" style={{ height: 0, opacity: 0, fontSize: theme.size(15), fontWeight: "800" }}>{widestText}</Text>
+          <Text testID={`${id}-value`} style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "800", textAlign: "right" }}>{text}</Text>
+        </View>
       </View>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
         <Nudge id={`${id}-minus`} sign="−" spoken={`${name}: ${say(locale, "less", "giảm")}`} disabled={disabled || value <= min} onPress={() => nudge(-1)} />

@@ -2,7 +2,7 @@ import { LAUNCH_LIMITS, launchEngine, newFlight, stepFlight, type Flight, type L
 import { memo, useCallback, useEffect, useRef, useState } from "react";
 import { Animated } from "react-native";
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Polygon, Rect, Stop } from "react-native-svg";
-import { Art, Burst, DragPad, Draggable, formatNumber, LabButton, LabFrame, Layer, say, scatter, Scene, Slider, Tag, useScale, W } from "./kit.tsx";
+import { Art, Burst, DragPad, Draggable, formatNumber, LabButton, LabFrame, Layer, say, scatter, Scene, Slider, Tag, useScale, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -101,7 +101,7 @@ function Altitude({ km, locale }: { km: Animated.Value; locale: "en" | "vi" }) {
     });
     return () => km.removeListener(id);
   }, [km]);
-  return <Tag x={12} y={10} align="left" tone="dark" size={17}>{`${formatNumber(shown, locale)} km`}</Tag>;
+  return <Tag x={12} y={10} align="left" tone="dark" size={17}>{withUnit(formatNumber(shown, locale), "km")}</Tag>;
 }
 
 export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"launch">>) {
@@ -185,11 +185,14 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
   };
 
   const peak = Math.round(reading.peakKm);
-  const far = `${formatNumber(peak, locale)} km`;
-  const edge = `${formatNumber(space, locale)} km`;
+  const far = withUnit(formatNumber(peak, locale), "km");
+  const edge = withUnit(formatNumber(space, locale), "km");
+  const ready = say(locale, "Build your rocket, then launch it!", "Lắp tên lửa rồi phóng thôi!");
+  const stuck = say(locale, "Pfff. Too heavy to leave the ground! Add an engine or take off fuel.", "Xì... Nặng quá, không nhấc nổi! Thêm động cơ hoặc bớt nhiên liệu nhé.");
+  const short = (high: string) => say(locale, `You flew ${high} high. Space starts at ${edge}.`, `Bạn bay cao ${high}. Vũ trụ bắt đầu ở ${edge}.`);
   const status =
     phase === "build"
-      ? say(locale, "Build your rocket, then launch it!", "Lắp tên lửa rồi phóng thôi!")
+      ? ready
       : phase === "stuck"
         ? say(locale, "ROAR... shake... come on...", "Gầm... rung... cố lên nào...")
         : phase === "ignite"
@@ -197,10 +200,10 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
           : phase === "fly"
             ? say(locale, "We have lift-off!", "Bay lên rồi!")
             : !reading.liftsOff
-              ? say(locale, "Pfff. Too heavy to leave the ground! Add an engine or take off fuel.", "Xì... Nặng quá, không nhấc nổi! Thêm động cơ hoặc bớt nhiên liệu nhé.")
+              ? stuck
               : peak >= space
                 ? say(locale, `${far}! You reached space!`, `${far}! Bạn đã tới vũ trụ!`)
-                : say(locale, `You flew ${far} high. Space starts at ${edge}.`, `Bạn bay cao ${far}. Vũ trụ bắt đầu ở ${edge}.`);
+                : short(far);
 
   const look = world(config.gravity);
   // The rocket climbs on screen first. Then the world slides down past it.
@@ -212,7 +215,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
   const partSize = { w: 58, h: 58 };
   return (
     <LabFrame
-      locale={locale} status={status}
+      locale={locale} status={status} statuses={[ready, stuck, short(edge)]}
       onReset={() => {
         land();
         reset();
