@@ -1,8 +1,8 @@
 import { particlesEngine, type LabOf, type ParticlesConfig } from "@wonderlab/shared";
-import { memo, useEffect, useRef } from "react";
-import { Animated } from "react-native";
+import { memo, useEffect, useMemo, useRef } from "react";
+import { Animated, View } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, blend, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, scatter, Slider, snap, Tag, W, withUnit } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, scatter, Slider, snap, Tag, useScale, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -12,6 +12,9 @@ const SIZE = 25;
 const BOX = { left: 56, right: 262, top: 74, bottom: 250 };
 const GAUGE = { x: 322, top: 40, bottom: 262 };
 type Look = ParticlesConfig["stages"][number]["look"];
+
+// Particles in one team shake together, so only the teams move while the lab idles.
+const TEAMS = Array.from({ length: 8 }, (_, team) => Array.from({ length: COUNT / 8 }, (_, i) => team + i * 8));
 
 const loose = scatter(COUNT, 1, 1, 5);
 const spread = scatter(COUNT, 1, 1, 99);
@@ -80,17 +83,13 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
           }
         >
           <Kitchen thermal={thermal} />
-          <Flames heat={heat} loop={loopA} thermal={thermal} />
+          <Flames heat={Math.round(heat * 12) / 12} loop={loopA} thermal={thermal} />
           <Pot color={color} look={look} />
-          {Array.from({ length: COUNT }, (_, i) => (
-            <Particle key={i} index={i} look={look} color={color} a={loopA} b={loopB} wiggle={wiggle} reduced={reduced} />
+          {TEAMS.map((members, team) => (
+            <Team key={team} team={team} members={members} look={look} color={color} a={loopA} b={loopB} wiggle={wiggle} reduced={reduced} />
           ))}
           <PotFront thermal={thermal} />
-          <Art x={48} y={BOX.top - 34} w={222} h={34} origin={[0, 0]} dy={mapTo(lid, [0, 1], [0, -36])} dx={mapTo(lid, [0, 1], [0, 46])} rotate={mapTo(lid, [0, 1], [0, 24])}>
-            <Rect x={6} y={16} width={210} height={13} rx={6} fill="#577590" />
-            <Rect x={6} y={16} width={210} height={5} rx={2.5} fill="#A9C1D3" />
-            <Circle cx={111} cy={10} r={8} fill="#EF476F" />
-          </Art>
+          <Lid lift={lid} />
           <Gauge config={lab.config} />
           <Layer x={GAUGE.x - 17} y={GAUGE.bottom - 17} w={34} h={34} dy={mapTo(mercury, [0, 1], [0, GAUGE.top - GAUGE.bottom])} style={{ borderRadius: 99, backgroundColor: "#fff", borderWidth: 5, borderColor: accent }} />
           <Tag x={12} y={10} w={200} align="left" tone="dark" size={17}>{shown}</Tag>
@@ -106,7 +105,21 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
   );
 }
 
-const Particle = memo(function Particle({ index, look, color, a, b, wiggle, reduced }: { index: number; look: Look; color: string; a: Animated.Value; b: Animated.Value; wiggle: Animated.Value; reduced: boolean }) {
+type TeamProps = { look: Look; color: string; reduced: boolean; team: number; members: readonly number[]; a: Animated.Value; b: Animated.Value; wiggle: Animated.Value };
+const Team = memo(function Team({ team, members, look, color, a, b, wiggle, reduced }: TeamProps) {
+  const shake = useMemo(
+    () => ({ dx: Animated.multiply(sway(a, 1, team * 0.37), wiggle), dy: Animated.multiply(sway(b, 0.8, team * 0.61), wiggle) }),
+    [a, b, wiggle, team],
+  );
+  return (
+    <Layer x={0} y={0} w={W} h={H} {...shake}>
+      {members.map((i) => <Particle key={i} index={i} look={look} color={color} reduced={reduced} />)}
+    </Layer>
+  );
+});
+
+const Particle = memo(function Particle({ index, look, color, reduced }: { index: number; look: Look; color: string; reduced: boolean }) {
+  const k = useScale();
   const [x, y] = home(look, index);
   const px = useValue(x);
   const py = useValue(y);
@@ -127,11 +140,10 @@ const Particle = memo(function Particle({ index, look, color, a, b, wiggle, redu
   return (
     <Layer
       x={-SIZE / 2} y={-SIZE / 2} w={SIZE} h={SIZE}
-      dx={Animated.add(px, Animated.multiply(sway(a, 1, index * 0.37), wiggle))}
-      dy={Animated.add(py, Animated.multiply(sway(b, 0.8, index * 0.61), wiggle))}
+      dx={px} dy={py}
       style={{ borderRadius: 99, backgroundColor: color, borderWidth: 2, borderColor: blend(color, "#1D2338", 0.35) }}
     >
-      <Layer x={4} y={3} w={8} h={6} style={{ borderRadius: 99, backgroundColor: shine }} />
+      <View style={{ position: "absolute", left: 4 * k, top: 3 * k, width: 8 * k, height: 6 * k, borderRadius: 99, backgroundColor: shine }} />
     </Layer>
   );
 });
@@ -162,7 +174,7 @@ const Kitchen = memo(function Kitchen({ thermal }: { thermal: boolean }) {
   );
 });
 
-function Flames({ heat, loop, thermal }: { heat: number; loop: Animated.Value; thermal: boolean }) {
+const Flames = memo(function Flames({ heat, loop, thermal }: { heat: number; loop: Animated.Value; thermal: boolean }) {
   if (!thermal) return null;
   if (heat < 0.2)
     return (
@@ -181,7 +193,17 @@ function Flames({ heat, loop, thermal }: { heat: number; loop: Animated.Value; t
       ))}
     </>
   );
-}
+});
+
+const Lid = memo(function Lid({ lift }: { lift: Animated.Value }) {
+  return (
+    <Art x={48} y={BOX.top - 34} w={222} h={34} origin={[0, 0]} dy={mapTo(lift, [0, 1], [0, -36])} dx={mapTo(lift, [0, 1], [0, 46])} rotate={mapTo(lift, [0, 1], [0, 24])}>
+      <Rect x={6} y={16} width={210} height={13} rx={6} fill="#577590" />
+      <Rect x={6} y={16} width={210} height={5} rx={2.5} fill="#A9C1D3" />
+      <Circle cx={111} cy={10} r={8} fill="#EF476F" />
+    </Art>
+  );
+});
 
 const Pot = memo(function Pot({ color, look }: { color: string; look: Look }) {
   const depth = look === "loose" ? 92 : look === "packed" ? 0 : 0;

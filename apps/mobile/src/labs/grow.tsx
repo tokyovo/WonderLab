@@ -3,7 +3,7 @@ import { memo, useEffect, useMemo } from "react";
 import { Animated, Text, View } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Row, say, Scene, scatter, Tag, W } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, Row, say, Scene, scatter, Tag, W } from "./kit.tsx";
 import { buzz, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -33,6 +33,9 @@ function crowd(config: GrowConfig, counts: readonly number[]): Critter[] {
   return critters;
 }
 
+// Creatures in one herd bob together. A third of all creatures also lean.
+const HERDS = 6;
+
 const LANDS = [
   { sky: "#BFE9FF", far: "#8CCB9B", near: "#6BB36F", dark: "#4C9156" },
   { sky: "#FFE0C2", far: "#D9A679", near: "#C48B5A", dark: "#A06A3E" },
@@ -52,6 +55,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
     [config, input.environment],
   );
   const critters = useMemo(() => crowd(config, reading.counts), [config, reading]);
+  const bobs = useMemo(() => Array.from({ length: HERDS }, (_, i) => ({ dx: sway(loop, 1.5, i * 0.31), dy: sway(loop, 3, i * 0.29), lean: sway(loop, 9, i * 0.17) })), [loop]);
   const land = LANDS[input.environment % LANDS.length] ?? LANDS[0];
   const here = config.environments[input.environment];
   const percent = (i: number) => Math.round((reading.shares[i] ?? 0) * 100);
@@ -93,8 +97,12 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
           <Land index={input.environment} />
           <Emoji x={318} y={42} size={48} dy={sway(loop, 2)}>{here?.icon ?? ""}</Emoji>
           <Tag x={12} y={10} w={250} align="left" tone="dark" size={15}>{roundLabel}</Tag>
-          {critters.map(({ place, kind }) => (
-            <Creature key={`${kind}-${place}`} place={place} icon={config.kinds[kind]?.icon ?? ""} loop={loop} reduced={reduced} />
+          {Array.from({ length: HERDS }, (_, herd) => (
+            <Layer key={herd} x={0} y={0} w={W} h={H} dx={bobs[herd]?.dx} dy={bobs[herd]?.dy}>
+              {critters.filter(({ place }) => place % HERDS === herd).map(({ place, kind }) => (
+                <Creature key={`${kind}-${place}`} place={place} icon={config.kinds[kind]?.icon ?? ""} lean={place % 3 === 0 ? bobs[herd]?.lean : undefined} reduced={reduced} />
+              ))}
+            </Layer>
           ))}
           <Chart config={config} history={history} round={input.round} />
         </Scene>
@@ -135,14 +143,13 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   );
 }
 
-const Creature = memo(function Creature({ place, icon, loop, reduced }: { place: number; icon: string; loop: Animated.Value; reduced: boolean }) {
+const Creature = memo(function Creature({ place, icon, lean, reduced }: { place: number; icon: string; lean: ReturnType<typeof sway> | undefined; reduced: boolean }) {
   const pop = useValue(reduced ? 1 : 0);
   useEffect(() => {
     Animated.spring(pop, { toValue: 1, friction: 4, tension: 80, useNativeDriver: NATIVE }).start();
   }, [pop]);
   const spot = PLACES[place] ?? { x: 0, y: 0 };
-  const lively = useMemo(() => ({ dy: sway(loop, 2.5, place * 0.29), rotate: sway(loop, 7, place * 0.17) }), [loop, place]);
-  return <Emoji x={spot.x} y={spot.y} size={25} scale={pop} {...lively}>{icon}</Emoji>;
+  return <Emoji x={spot.x} y={spot.y} size={25} scale={pop} rotate={lean}>{icon}</Emoji>;
 });
 
 const Land = memo(function Land({ index }: { index: number }) {
@@ -165,26 +172,24 @@ const Land = memo(function Land({ index }: { index: number }) {
 });
 
 // One column per round. Rounds still to come are only outlines.
-const Chart = memo(function Chart({ config, history, round }: { config: GrowConfig; history: readonly GrowReading[]; round: number }) {
+function Chart({ config, history, round }: { config: GrowConfig; history: readonly GrowReading[]; round: number }) {
   const step = CHART.w / history.length;
   return (
-    <Art y={232} h={H - 232} origin={[0, 232]}>
-      {history.map((reading, i) => {
-        let y = CHART.y;
-        return (
-          <G key={i}>
-            <Rect x={CHART.x + i * step + 1.5} y={CHART.y} width={step - 3} height={CHART.h} rx={3} fill="#fff" opacity={0.12} />
-            {i <= round
-              ? reading.shares.map((share, kind) => {
-                  const top = y;
-                  y += share * CHART.h;
-                  return <Rect key={kind} x={CHART.x + i * step + 1.5} y={top} width={step - 3} height={share * CHART.h} fill={config.kinds[kind]?.color ?? "#fff"} />;
-                })
-              : null}
-            {i === round ? <Rect x={CHART.x + i * step} y={CHART.y - 2} width={step} height={CHART.h + 4} rx={4} fill="none" stroke="#fff" strokeWidth={3} /> : null}
-          </G>
-        );
-      })}
-    </Art>
+    <>
+      <Art y={232} h={H - 232} origin={[0, 232]}>
+        {history.map((reading, i) => <Column key={i} config={config} reading={reading} x={CHART.x + i * step} width={step} filled={i <= round} />)}
+      </Art>
+      <Layer x={CHART.x + round * step - 1.5} y={CHART.y - 3.5} w={step + 3} h={CHART.h + 7} style={{ borderRadius: 5, borderWidth: 3, borderColor: "#fff" }} />
+    </>
+  );
+}
+
+const Column = memo(function Column({ config, reading, x, width, filled }: { config: GrowConfig; reading: GrowReading; x: number; width: number; filled: boolean }) {
+  const tops = reading.shares.map((_, kind) => CHART.y + reading.shares.slice(0, kind).reduce((sum, share) => sum + share, 0) * CHART.h);
+  return (
+    <G>
+      <Rect x={x + 1.5} y={CHART.y} width={width - 3} height={CHART.h} rx={3} fill="#fff" opacity={0.12} />
+      {filled ? reading.shares.map((share, kind) => <Rect key={kind} x={x + 1.5} y={tops[kind] ?? CHART.y} width={width - 3} height={share * CHART.h} fill={config.kinds[kind]?.color ?? "#fff"} />) : null}
+    </G>
   );
 });

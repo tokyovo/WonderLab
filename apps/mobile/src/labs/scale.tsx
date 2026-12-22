@@ -2,47 +2,15 @@ import { SCALE_STEP, scaleEngine, scaleRange, type LabOf, type Locale, type Scal
 import { memo, useEffect, useMemo, useRef } from "react";
 import { Animated, Easing, Text } from "react-native";
 import { Circle, Defs, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
-import { Art, brighten, clamp, DragPad, Emoji, formatNumber, LabButton, LabFrame, Layer, Row, say, Scene, scatter, snap, Tag, useScale, W, type Point } from "./kit.tsx";
+import { Art, brighten, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, Row, say, Scene, scatter, snap, Tag, useScale, W, type Point } from "./kit.tsx";
 import { buzz, interpolate, mapTo, NATIVE, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
+import { describePower } from "./words.ts";
 
 const H = 330;
 const CENTER = { x: 180, y: 134 };
 const POWER = 62;
 const RULER = 258;
-
-type Unit = readonly [from: number, divide: number, en: string, vi: string];
-const YEAR = 31_557_600;
-const YEARS: readonly Unit[] = [
-  [1e9, 1e9, "billion years", "tỉ năm"], [1e6, 1e6, "million years", "triệu năm"], [1, 1, "years", "năm"],
-  [30 / 365.25, 1 / 12, "months", "tháng"],
-];
-const SHORT: readonly Unit[] = [
-  [86_400, 86_400, "days", "ngày"], [3600, 3600, "hours", "giờ"], [60, 60, "minutes", "phút"], [1, 1, "seconds", "giây"],
-  [1e-3, 1e-3, "ms", "ms"], [1e-6, 1e-6, "µs", "µs"], [0, 1e-9, "ns", "ns"],
-];
-const convert = (units: readonly Unit[], by: number) => units.map(([from, divide, en, vi]): Unit => [from * by, divide * by, en, vi]);
-const UNITS: Record<ScaleConfig["measure"], readonly Unit[]> = {
-  metres: [
-    [9.46e24, 9.46e24, "billion light-years", "tỉ năm ánh sáng"], [9.46e21, 9.46e21, "million light-years", "triệu năm ánh sáng"],
-    [9e15, 9.46e15, "light-years", "năm ánh sáng"], [1e12, 1e12, "billion km", "tỉ km"], [1e9, 1e9, "million km", "triệu km"],
-    [1e3, 1e3, "km", "km"], [1, 1, "m", "m"], [1e-2, 1e-2, "cm", "cm"], [1e-3, 1e-3, "mm", "mm"], [1e-6, 1e-6, "µm", "µm"], [1e-10, 1e-9, "nm", "nm"], [1e-12, 1e-12, "pm", "pm"], [0, 1e-15, "fm", "fm"],
-  ],
-  years: [...YEARS, ...convert(SHORT, 1 / YEAR)],
-  seconds: [...convert(YEARS, YEAR), ...SHORT],
-};
-
-// 10 to `power`, in units a child can picture, to about two figures.
-export function describePower(measure: ScaleConfig["measure"], power: number, locale: Locale): string {
-  const value = 10 ** power * (1 + 1e-9);
-  const units = UNITS[measure];
-  const [, divide, en, vi] = units.find(([from]) => value >= from) ?? (units[units.length - 1] as Unit);
-  const amount = value / divide;
-  const size = Math.floor(Math.log10(amount));
-  const rounded = size >= 2 ? Math.round(amount / 10 ** (size - 1)) * 10 ** (size - 1) : Number(amount.toPrecision(2));
-  const one = rounded === 1 ? en.replace(/s$/, (s) => (en.length > 2 ? "" : s)) : en;
-  return `${formatNumber(rounded, locale, rounded >= 10 || Number.isInteger(rounded) ? 0 : rounded < 0.1 ? 2 : 1)} ${say(locale, one, vi)}`;
-}
 
 const DUST = scatter(40, W, RULER, 3);
 

@@ -14,28 +14,18 @@ import Svg from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
 import { MIN_TOUCH } from "../theme.ts";
 import { buzz, interpolate, mapTo, NATIVE, useHold, useValue, type Num } from "./motion.ts";
+import { formatNumber, formatStep, say, withUnit } from "./words.ts";
 
 // Scenes are drawn in units of 360 by `height`, then scaled to the screen.
+export { formatNumber, formatStep, say, withUnit };
 export const W = 360;
 export const INK = "#1D2338";
 const ScaleContext = createContext(1);
 export const useScale = () => useContext(ScaleContext);
 
-export const say = (locale: Locale, en: string, vi: string) => (locale === "vi" ? vi : en);
 export const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
 export const snap = (value: number, min: number, max: number, step: number) =>
   Number((min + clamp(Math.round((value - min) / step), 0, Math.floor((max - min) / step + 1e-9)) * step).toFixed(6));
-export const formatNumber = (value: number, locale: Locale, digits = 0) => {
-  const [whole = "", part] = Math.abs(value).toFixed(digits).split(".");
-  const grouped = whole.replace(/\B(?=(\d{3})+$)/g, locale === "vi" ? "." : ",");
-  const sign = value < 0 && Number(value.toFixed(digits)) !== 0 ? "−" : "";
-  return sign + grouped + (part ? (locale === "vi" ? "," : ".") + part : "");
-};
-// As many digits as the step needs, without a trailing ",0".
-export const formatStep = (value: number, step: number, locale: Locale) =>
-  formatNumber(value, locale, Number.isInteger(value) ? 0 : Math.min(3, String(step).split(".")[1]?.length ?? 0));
-export const withUnit = (value: string, unit: string) => (unit === "" ? value : /^[%°/×]/.test(unit) ? value + unit : `${value} ${unit}`);
-
 // Scattered points that look random and are the same every time.
 export function scatter(count: number, width: number, height: number, seed = 7): readonly { readonly x: number; readonly y: number; readonly r: number }[] {
   let state = seed;
