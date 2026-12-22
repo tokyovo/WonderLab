@@ -69,5 +69,6 @@ export const howPlantsEatSunlight = defineWonder({
     { title: "NOAA: How much oxygen comes from the ocean?", url: "https://oceanservice.noaa.gov/facts/ocean-oxygen.html" },
     { title: "Wikipedia: Photosynthesis", url: "https://en.wikipedia.org/wiki/Photosynthesis" },
     { title: "Wikipedia: Jan Baptist van Helmont", url: "https://en.wikipedia.org/wiki/Jan_Baptist_van_Helmont" },
+    { title: "CSB/SJU: van Helmont's willow experiment", url: "https://faculty.csbsju.edu/ssaupe/biol115/van_helmont.htm" },
   ],
 });

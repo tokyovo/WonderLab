@@ -62,5 +62,6 @@ export const howSeedsTravel = defineWonder({
     { title: "Wikipedia: Seed dispersal", url: "https://en.wikipedia.org/wiki/Seed_dispersal" },
     { title: "Wikipedia: Hura crepitans (sandbox tree)", url: "https://en.wikipedia.org/wiki/Hura_crepitans" },
     { title: "Wikipedia: Coconut", url: "https://en.wikipedia.org/wiki/Coconut" },
+    { title: "Hura crepitans seed flight study (NSF public access)", url: "https://par.nsf.gov/servlets/purl/10206558" },
   ],
 });

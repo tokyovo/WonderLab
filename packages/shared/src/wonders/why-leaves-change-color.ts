@@ -57,5 +57,6 @@ export const whyLeavesChangeColor = defineWonder({
     { title: "University of Wisconsin Extension: Leaf Color Change in Autumn", url: "https://hort.extension.wisc.edu/articles/leaf-color-change-autumn/" },
     { title: "Wikipedia: Autumn leaf color", url: "https://en.wikipedia.org/wiki/Autumn_leaf_color" },
     { title: "Wikipedia: Terminalia catappa", url: "https://en.wikipedia.org/wiki/Terminalia_catappa" },
+    { title: "World Agroforestry: Terminalia catappa", url: "https://apps.worldagroforestry.org/treedb/AFTPDFS/Terminalia_catappa.PDF" },
   ],
 });

@@ -65,5 +65,6 @@ export const howEvolutionWorks = defineWonder({
     { title: "Nature: The industrial melanism mutation in British peppered moths", url: "https://www.nature.com/articles/nature17951" },
     { title: "EurekAlert: A microRNA solves a mystery of butterfly and moth wing color", url: "https://www.eurekalert.org/news-releases/1067340" },
     { title: "Wikipedia: Peppered moth evolution", url: "https://en.wikipedia.org/wiki/Peppered_moth_evolution" },
+    { title: "Wikipedia: Industrial melanism", url: "https://en.wikipedia.org/wiki/Industrial_melanism" },
   ],
 });
