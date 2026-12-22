@@ -104,3 +104,25 @@ export {
   type SavedWord,
   type Stamp,
 } from "./passport.ts";
+export * from "./labs/index.ts";
+export {
+  WONDER_COLORS,
+  defineWonder,
+  t,
+  wonderIssues,
+  type PlayQuestion,
+  type Source,
+  type StoryCard,
+  type Wonder,
+  type WonderColor,
+} from "./wonder.ts";
+export { WONDERS } from "./wonders/index.ts";
+export {
+  REVIEW_GAPS_DAYS,
+  answerReview,
+  dayNumber,
+  dueReviews,
+  parseReviews,
+  startReview,
+  type ReviewCard,
+} from "./review.ts";

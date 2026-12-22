@@ -2,6 +2,7 @@ import { CATEGORIES, DEPTH_LEVELS, LOCALES, type Category, type Topic } from "./
 import { enrichTopic } from "./enrich.ts";
 import { enrichmentFor } from "./enrichments.ts";
 import { parseTopic } from "./validate.ts";
+import { MORE_TOPICS } from "./topics/more/index.ts";
 import { auroraLights } from "./topics/aurora-lights.ts";
 import { bloodFallsAntarctica } from "./topics/blood-falls-antarctica.ts";
 import { dongSonBronzeDrums } from "./topics/dong-son-bronze-drums.ts";
@@ -94,6 +95,7 @@ const NEW_TOPICS: readonly Topic[] = [
 const RAW_TOPICS: readonly Topic[] = [
   ...PHASE1_CORES.map((core) => enrichTopic(core, enrichmentFor(core.slug))),
   ...NEW_TOPICS,
+  ...MORE_TOPICS,
 ];
 
 export const TOPICS: readonly Topic[] = RAW_TOPICS.map((topic) => {
@@ -123,8 +125,8 @@ export function relatedTopics(topic: Topic, catalog: readonly Topic[] = TOPICS):
 }
 
 export function assertCatalogComplete(topics: readonly Topic[] = TOPICS): void {
-  if (topics.length !== 40) {
-    throw new Error(`Expected 40 topics, found ${topics.length}`);
+  if (topics.length < 40) {
+    throw new Error(`Expected at least 40 topics, found ${topics.length}`);
   }
   const slugs = new Set<string>();
   const categories = new Set<Category>();
