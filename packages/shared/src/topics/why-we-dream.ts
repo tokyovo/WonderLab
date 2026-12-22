@@ -18,7 +18,7 @@ export const whyWeDream = defineCoreTopic({
       kids: {
         title: "Why do we dream?",
         dek: "While you sleep, your brain keeps working and making stories.",
-        body: "Dreams are pictures, sounds, and feelings that happen while you sleep. They often show up in a deep, busy sleep stage called REM, when your eyes dart under closed lids.\n\nScientists do not have one final answer for why we dream. Dreams may help the brain sort memories, practice feelings, or just be the mind telling stories from leftover signals. Everyone dreams, even if they forget by morning.",
+        body: "Dreams are pictures, sounds, and feelings that happen while you sleep. They often show up in a busy sleep stage called REM, when your eyes dart under closed lids.\n\nScientists do not have one final answer for why we dream. Dreams may help the brain sort memories, practice feelings, or just be the mind telling stories from leftover signals. Everyone dreams, even if they forget by morning.",
         keyTakeaways: [
           "Dreams happen during sleep, often in REM.",
           "People can forget dreams quickly.",
@@ -104,7 +104,7 @@ export const whyWeDream = defineCoreTopic({
       kids: {
         title: "Vì sao chúng ta nằm mơ?",
         dek: "Khi bạn ngủ, não vẫn làm việc và dựng chuyện.",
-        body: "Giấc mơ là hình ảnh, âm thanh và cảm xúc xảy ra khi bạn ngủ. Chúng thường đến trong một giai đoạn ngủ sâu và bận rộn gọi là REM, khi mắt đảo dưới mí khép.\n\nNhà khoa học chưa có một câu trả lời cuối cùng vì sao ta mơ. Giấc mơ có thể giúp não sắp xếp ký ức, luyện cảm xúc, hoặc chỉ là tâm trí kể chuyện từ tín hiệu còn sót. Ai cũng mơ, dù sáng ra có thể quên.",
+        body: "Giấc mơ là hình ảnh, âm thanh và cảm xúc xảy ra khi bạn ngủ. Chúng thường đến trong một giai đoạn ngủ mà não rất bận rộn, gọi là REM, khi mắt đảo dưới mí khép.\n\nNhà khoa học chưa có một câu trả lời cuối cùng vì sao ta mơ. Giấc mơ có thể giúp não sắp xếp ký ức, luyện cảm xúc, hoặc chỉ là tâm trí kể chuyện từ tín hiệu còn sót. Ai cũng mơ, dù sáng ra có thể quên.",
         keyTakeaways: [
           "Giấc mơ xảy ra khi ngủ, thường trong REM.",
           "Người ta có thể quên mơ rất nhanh.",

@@ -170,13 +170,13 @@ export const tetLunarCalendar = defineTopic({
       adult: {
         title: "How the Tết lunisolar calendar works",
         dek: "New moons, solar terms, leap months, and a time-zone rule.",
-        body: "Tết Nguyên Đán begins on the first new moon of the lunar year. Because Vietnam uses a lunisolar system, that new moon is chosen so the year stays locked to the seasons. The tropical year is about 365.242 days; twelve synodic months are about 354.37 days. The 11-day gap is closed by inserting seven leap months in a 19-year Metonic-like cycle, with local rules for which month repeats.\n\nSolar terms divide the Sun's yearly path and help place leap months. Computation uses Vietnam Standard Time. A new moon just after midnight in Hanoi can fall on the previous date in another zone, which is why Vietnamese and Chinese New Year dates occasionally differ. The calendar is astronomy plus a cultural decision to greet spring with the first lunar month.",
+        body: "Tết Nguyên Đán begins on the first new moon of the lunar year. Because Vietnam uses a lunisolar system, that new moon is chosen so the year stays locked to the seasons. The tropical year is about 365.242 days; twelve synodic months are about 354.37 days. The 11-day gap is closed by inserting seven leap months in a 19-year Metonic-like cycle, with local rules for which month repeats.\n\nSolar terms divide the Sun's yearly path and help place leap months. Computation uses Vietnam Standard Time. A new moon just before midnight in Hanoi already falls on the next date in Beijing, one hour ahead, which is why Vietnamese and Chinese New Year dates occasionally differ. The calendar is astronomy plus a cultural decision to greet spring with the first lunar month.",
         keyTakeaways: [
           "Tết is the new moon opening lunar month one.",
           "Leap months close the gap with the solar year.",
           "Time zone can shift the civil date of a new moon.",
         ],
-        didYouKnow: "Hoàng Anh Tuấn and other Vietnamese astronomers have written public explainers on why Tết dates move.",
+        didYouKnow: "In 1985 Vietnam welcomed Tết on 21 January, about a month before Chinese New Year on 20 February.",
         quiz: {
           question: "What astronomical event starts Tết?",
           choices: [
@@ -286,13 +286,13 @@ export const tetLunarCalendar = defineTopic({
       adult: {
         title: "Lịch âm dương Tết hoạt động thế nào",
         dek: "Sóc, tiết khí, tháng nhuận, và quy tắc múi giờ.",
-        body: "Tết Nguyên Đán bắt đầu vào sóc đầu năm âm. Vì Việt Nam dùng hệ âm dương, sóc ấy được chọn sao cho năm vẫn khóa với mùa. Năm chí tuyến khoảng 365,242 ngày; mười hai tháng giao hội khoảng 354,37 ngày. Khoảng lệch 11 ngày được khép bằng cách xen bảy tháng nhuận trong chu kỳ gần 19 năm kiểu Meton, với quy tắc địa phương về tháng nào lặp.\n\nTiết khí chia đường năm của Mặt Trời và giúp đặt tháng nhuận. Phép tính dùng giờ Việt Nam. Sóc ngay sau nửa đêm ở Hà Nội có thể rơi vào ngày trước ở múi khác, nên Tết Việt và Tết Trung đôi khi lệch ngày. Lịch là thiên văn cộng quyết định văn hóa đón xuân bằng tháng giêng.",
+        body: "Tết Nguyên Đán bắt đầu vào sóc đầu năm âm. Vì Việt Nam dùng hệ âm dương, sóc ấy được chọn sao cho năm vẫn khóa với mùa. Năm chí tuyến khoảng 365,242 ngày; mười hai tháng giao hội khoảng 354,37 ngày. Khoảng lệch 11 ngày được khép bằng cách xen bảy tháng nhuận trong chu kỳ gần 19 năm kiểu Meton, với quy tắc địa phương về tháng nào lặp.\n\nTiết khí chia đường năm của Mặt Trời và giúp đặt tháng nhuận. Phép tính dùng giờ Việt Nam. Sóc rơi ngay trước nửa đêm ở Hà Nội thì ở Bắc Kinh, nhanh hơn một giờ, đã sang ngày hôm sau, nên Tết Việt và Tết Trung đôi khi lệch ngày. Lịch là thiên văn cộng quyết định văn hóa đón xuân bằng tháng giêng.",
         keyTakeaways: [
           "Tết là sóc mở tháng giêng.",
           "Tháng nhuận khép khoảng lệch với năm mặt trời.",
           "Múi giờ có thể đổi ngày dân sự của sóc.",
         ],
-        didYouKnow: "Nhiều nhà thiên văn Việt Nam đã viết bài phổ biến vì sao ngày Tết dịch chuyển.",
+        didYouKnow: "Năm 1985, Việt Nam đón Tết vào ngày 21 tháng 1, sớm hơn Tết Trung Quốc (20 tháng 2) khoảng một tháng.",
         quiz: {
           question: "Sự kiện thiên văn nào mở Tết?",
           choices: [
