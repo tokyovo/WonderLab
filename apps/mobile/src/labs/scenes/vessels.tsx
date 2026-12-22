@@ -64,7 +64,7 @@ const RISE = [0, 0.18, 0.85, 1, 1, 1] as const;
 const crust = (stage: number) => 176 - 74 * (RISE[stage] ?? 1);
 // A loaf cut open in its tin. Cold is a fridge, hot is an oven.
 const LoafBack = memo(function LoafBack({ heat, stage, color, loop, reducedMotion: still }: PlaceProps) {
-  const cold = useGlide(heat < 0.12 ? 1 : 0, still);
+  const cold = useGlide(stage === 0 ? 1 : 0, still);
   const hot = useGlide(clamp((heat - 0.35) * 1.8, 0, 1), still);
   const rise = useSpring((264 - crust(stage)) / 162, still, { friction: 5 });
   const baked = stage >= 5;
@@ -277,7 +277,7 @@ const Stomach = memo(function Stomach({ color }: { color: string }) {
     <Art x={12} y={0} w={264} h={250} origin={[48, 0]}>
       <Path d="M190 -10 V34 Q192 58 214 52 Q286 34 296 108 Q302 190 236 222 Q176 246 124 214 Q98 200 86 216 L82 256 H54 V214 Q58 178 96 172 Q132 166 144 128 Q158 90 154 40 V-10 Z" fill="#F0768A" stroke="#A8324C" strokeWidth={5} strokeLinejoin="round" />
       <Path d="M172 60 Q188 74 214 68 Q270 52 280 110 Q284 180 230 206 Q178 228 134 200 Q112 186 96 192 Q144 178 158 134 Q170 98 172 60 Z" fill="#FFD3D0" />
-      <Path d="M160 116 Q220 104 280 114 Q282 180 230 206 Q178 228 134 200 Q118 190 104 190 Q146 174 160 116 Z" fill={color} /><Path d="M160 116 Q220 104 280 114" stroke={juice} strokeWidth={5} fill="none" strokeLinecap="round" />
+      <Path d="M156 130 Q220 120 279 128 Q278 180 230 206 Q178 228 134 200 Q118 190 104 190 Q142 174 156 130 Z" fill={color} /><Path d="M156 130 Q220 120 279 128" stroke={juice} strokeWidth={5} fill="none" strokeLinecap="round" />
       <Path d="M196 84 q12 8 24 0 t24 0 M170 12 V44" stroke="#F0A3A8" strokeWidth={6} fill="none" strokeLinecap="round" />
     </Art>
   );
@@ -290,5 +290,5 @@ export const MIX_PLACES: Record<"sky" | "shell" | "brain" | "ice" | "leafcell" |
   ice: { Backdrop: Antarctica, Contents: Glacier, surface: { y: 144, half: 88 } },
   leafcell: { Backdrop: LeafInside, Contents: LeafCell, surface: { y: 108, half: 92 } },
   nightsea: { Backdrop: SeaSky, Contents: Sea, surface: { y: 114, half: 130 } },
-  stomach: { Backdrop: Belly, Contents: Stomach, surface: { y: 116, half: 56 } },
+  stomach: { Backdrop: Belly, Contents: Stomach, surface: { y: 132, half: 42 } },
 };
