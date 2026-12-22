@@ -222,9 +222,9 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
           height={H} background={look.sky}
           label={`${status} ${say(locale, `Engines: ${engines}. Fuel tanks: ${tanks}.`, `Động cơ: ${engines}. Bình nhiên liệu: ${tanks}.`)}`}
           overlay={
-            phase === "build" ? (
+            moving ? null : (
               <>
-                <DragPad
+                {phase === "done" && reading.liftsOff ? null : <DragPad
                   x={CX - 44} y={PAD - body - 50} w={88} h={body + 66}
                   onStart={(p) => {
                     buzz(8);
@@ -232,7 +232,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
                     else if (p.y > PAD - body) change({ tanks: Math.max(1, tanks - 1) });
                   }}
                   onMove={() => undefined}
-                />
+                />}
                 <Draggable testID="lab-part-tank" x={14} y={138} {...partSize} disabled={tanks >= LAUNCH_LIMITS.tanks} label={say(locale, "Add a fuel tank", "Thêm bình nhiên liệu")} onTap={() => change({ tanks: Math.min(LAUNCH_LIMITS.tanks, tanks + 1) })} onDrop={(p) => { const hit = p.x > 110; if (hit) change({ tanks: tanks + 1 }); return hit; }}>
                   <Part kind="tank" />
                 </Draggable>
@@ -240,7 +240,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
                   <Part kind="engine" />
                 </Draggable>
               </>
-            ) : null
+            )
           }
         >
           <Backdrop gravity={config.gravity} />

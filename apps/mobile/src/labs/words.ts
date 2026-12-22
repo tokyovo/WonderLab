@@ -1,4 +1,4 @@
-import type { Locale, ScaleConfig } from "@wonderlab/shared";
+import type { Locale, MixConfig, ScaleConfig } from "@wonderlab/shared";
 
 // Words and numbers only, so tests can load this without React Native.
 export const say = (locale: Locale, en: string, vi: string) => (locale === "vi" ? vi : en);
@@ -44,4 +44,18 @@ export function describePower(measure: ScaleConfig["measure"], power: number, lo
   const rounded = size >= 2 ? Math.round(amount / 10 ** (size - 1)) * 10 ** (size - 1) : Number(amount.toPrecision(2));
   const one = rounded === 1 ? en.replace(/s$/, (s) => (en.length > 2 ? "" : s)) : en;
   return `${formatNumber(rounded, locale, rounded >= 10 || Number.isInteger(rounded) ? 0 : rounded < 0.1 ? 2 : 1)} ${say(locale, one, vi)}`;
+}
+
+// How near a mix with no result is to the closest one that has a result.
+export function mixHint(config: MixConfig, added: readonly number[], locale: Locale): string {
+  const [best] = config.results
+    .map(({ needs }) => ({ needs: needs.length, right: needs.filter((n) => added.includes(n)).length }))
+    .filter(({ right }) => right > 0)
+    .map(({ needs, right }) => ({ needs, right, extra: added.length - right, far: needs + added.length - 2 * right }))
+    .sort((a, b) => a.far - b.far || b.right - a.right);
+  if (!best) return "";
+  const { needs, right, extra } = best;
+  if (extra === 0) return say(locale, `Getting closer: ${right} of ${needs} right!`, `Gần đúng rồi: đúng ${right} trên ${needs}!`);
+  if (right === needs) return extra === 1 ? say(locale, "So close! Take 1 out.", "Sắp được rồi! Bỏ bớt 1 thứ nhé.") : say(locale, `Too many things: take ${extra} out.`, `Nhiều thứ quá: bỏ bớt ${extra} thứ nhé.`);
+  return say(locale, `${right} of ${needs} right, but ${extra} ${extra === 1 ? "does" : "do"} not belong.`, `Đúng ${right} trên ${needs}, nhưng có ${extra} thứ không hợp.`);
 }

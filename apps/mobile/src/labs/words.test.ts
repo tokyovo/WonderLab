@@ -1,6 +1,6 @@
-import { LOCALES, SCALE_STEP, scaleRange, WONDERS } from "@wonderlab/shared";
+import { LOCALES, mixEngine, SCALE_STEP, scaleRange, WONDERS } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
-import { describePower } from "./words.ts";
+import { describePower, mixHint } from "./words.ts";
 
 const labs = WONDERS.flatMap(({ slug, lab }) => (lab.engine === "scale" ? [{ slug, config: lab.config }] : []));
 
@@ -19,5 +19,31 @@ describe("describePower", () => {
   it("uses femtometres below a picometre", () => {
     expect(describePower("metres", -15, "en")).toBe("1 fm");
     expect(describePower("metres", -14.75, "vi")).toBe("1,8 fm");
+  });
+});
+
+describe("mixHint", () => {
+  const word = { en: "x", vi: "x" };
+  const result = (needs: number[]) => ({ needs, name: word, effect: "calm" as const, color: "#fff" });
+  const config = { vessel: "pot" as const, baseColor: "#fff", ingredients: [0, 1, 2, 3, 4].map(() => ({ icon: "x", name: word })), results: [result([0, 1, 2])], otherwise: word };
+
+  it("counts what is right, what is missing and what does not belong", () => {
+    expect(mixHint(config, [0, 1], "en")).toBe("Getting closer: 2 of 3 right!");
+    expect(mixHint(config, [0, 1, 2, 3], "vi")).toBe("Sắp được rồi! Bỏ bớt 1 thứ nhé.");
+    expect(mixHint(config, [0, 3], "en")).toBe("1 of 3 right, but 1 does not belong.");
+    expect(mixHint(config, [3, 4], "en")).toBe("");
+  });
+
+  it("measures against the nearest result, not the first", () => {
+    expect(mixHint({ ...config, results: [result([0, 1, 2]), result([3])] }, [3, 4], "en")).toBe("So close! Take 1 out.");
+  });
+
+  it("helps with every wrong mix that shares something with a result", () => {
+    for (const { slug, lab } of WONDERS) {
+      if (lab.engine !== "mix") continue;
+      const useful = new Set(lab.config.results.flatMap((r) => r.needs));
+      for (const { added } of mixEngine.inputs(lab.config))
+        if (mixEngine.read(lab.config, { added }).result < 0 && added.some((i) => useful.has(i))) expect(mixHint(lab.config, added, "vi"), `${slug} ${added}`).not.toBe("");
+    }
   });
 });

@@ -6,6 +6,7 @@ import { useApp } from "../app-provider.tsx";
 import { Art, blend, Burst, DragPad, Draggable, Emoji, INK, LabButton, LabFrame, Layer, Row, say, Scene, scatter, useScale, W } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
+import { mixHint } from "./words.ts";
 
 const H = 330;
 const SHELF = 250;
@@ -35,7 +36,7 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
   const { added } = input;
   const color = result?.color ?? (added.length ? blend(config.baseColor, "#8D8D9B", 0.25) : config.baseColor);
   const slosh = useValue(0);
-  const status = result?.name[locale] ?? (added.length ? config.otherwise[locale] : say(locale, "Drop something in!", "Thả thứ gì đó vào đi!"));
+  const status = result?.name[locale] ?? (added.length ? `${config.otherwise[locale]} ${mixHint(config, added, locale)}`.trim() : say(locale, "Drop something in!", "Thả thứ gì đó vào đi!"));
   const jolt = () => {
     if (reduced) return;
     slosh.setValue(1);

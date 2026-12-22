@@ -63,11 +63,18 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
     setInput({ slots: next, checks });
     return true;
   };
+  // First tap picks a card up, wherever it is. The next tap says where it goes.
   const tapItem = (item: number) => {
-    if (phase !== "sorting" || isLocked(item)) return;
-    if (spotOf(item) >= 0) put(item, null);
-    else if (order) put(item, slots.indexOf(null));
-    else setPicked(picked === item ? null : item);
+    if (phase !== "sorting") return;
+    if (picked !== null && picked !== item && spotOf(item) >= 0) put(picked, spotOf(item));
+    else if (isLocked(item)) return;
+    else if (picked === item) {
+      if (spotOf(item) >= 0) put(item, null);
+      else setPicked(null);
+    } else {
+      buzz(8);
+      setPicked(item);
+    }
   };
   const tapSpot = (spot: number) => picked !== null && put(picked, spot);
   const check = () => {
@@ -99,6 +106,11 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
     return spotOf(item) >= 0 && put(item, null);
   };
 
+  // Boxes and cards share the width, so both stay on screen. Once every card is
+  // placed, the boxes take the whole width.
+  const narrow = waiting.length > 0;
+  const large = theme.size(100) >= 125;
+
   const status = solved
     ? say(locale, `All ${reading.total} right! Checks used: ${checks}`, `Đúng cả ${reading.total}! Số lần kiểm tra: ${checks}`)
     : phase === "judged" || (checks > 0 && locked.length > 0 && waiting.length === slots.length - locked.length)
@@ -106,14 +118,14 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
       : checks > 0 && locked.length === 0 && waiting.length === slots.length
         ? say(locale, "Oops, none right yet. Mix it up!", "Ôi, chưa đúng cái nào. Đổi thử nhé!")
         : picked !== null
-          ? say(locale, "Now tap where it goes.", "Giờ hãy chạm vào nơi cần đặt.")
+          ? `${config.items[picked]?.icon} ${config.items[picked]?.name[locale]}: ${order ? say(locale, "now tap a box.", "giờ chạm vào một ô nhé.") : say(locale, "now tap a basket.", "giờ chạm vào một chiếc giỏ nhé.")}`
           : ready
             ? say(locale, "Ready? Press Check.", "Xong chưa? Bấm Kiểm tra nhé.")
             : order
-              ? say(locale, "Drag or tap each card into its place.", "Kéo hoặc chạm để đưa từng thẻ vào chỗ.")
-              : say(locale, "Drag each card into a basket.", "Kéo từng thẻ vào một chiếc giỏ.");
+              ? say(locale, "Drag a card to a box, or tap the card, then a box.", "Kéo thẻ vào ô, hoặc chạm thẻ rồi chạm ô.")
+              : say(locale, "Drag a card to a basket, or tap the card, then a basket.", "Kéo thẻ vào giỏ, hoặc chạm thẻ rồi chạm giỏ.");
 
-  const card = (item: number, compact = false) => {
+  const card = (item: number) => {
     const thing = config.items[item];
     if (!thing) return null;
     const slot = slotOf(item);
@@ -123,17 +135,17 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
     return (
       <Card
         key={item} testID={`lab-card-${item}`} label={`${thing.name[locale]}${where}${verdict === "right" ? " ✓" : ""}`}
-        frozen={phase !== "sorting" || isLocked(item)} verdict={verdict} picked={picked === item} reduced={reduced}
+        frozen={phase !== "sorting" || isLocked(item)} verdict={verdict} picked={picked === item} reduced={reduced} stacked={narrow && large}
         onTap={() => tapItem(item)} onDrop={(x, y) => drop(item, x, y)}
         onLift={(up) => {
           if (up) measure();
           setLifted(up ? item : null);
         }}
       >
-        <Text allowFontScaling={false} style={{ fontSize: compact ? 26 : 28, lineHeight: 36 }}>{thing.icon}</Text>
+        <Text allowFontScaling={false} style={{ fontSize: 23, lineHeight: 29 }}>{thing.icon}</Text>
         <View style={{ flexShrink: 1 }}>
-          <Text style={{ color: INK, fontSize: theme.size(15), fontWeight: "800" }}>{thing.name[locale]}</Text>
-          {isLocked(item) ? <Text style={{ color: "#3A4163", fontSize: theme.size(13) }}>{thing.note[locale]}</Text> : null}
+          <Text {...(narrow && spot >= 0 ? { numberOfLines: large ? 2 : 3 } : {})} style={{ color: INK, fontSize: theme.size(narrow ? 13 : 15), fontWeight: "800" }}>{thing.name[locale]}</Text>
+          {isLocked(item) && !narrow ? <Text style={{ color: "#3A4163", fontSize: theme.size(13) }}>{thing.note[locale]}</Text> : null}
         </View>
         {verdict ? <Text style={{ fontSize: 18, fontWeight: "900", color: verdict === "right" ? "#17683C" : "#A32A12" }}>{verdict === "right" ? "✓" : "✗"}</Text> : null}
       </Card>
@@ -150,58 +162,74 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
       scene={
         <View testID="lab-scene" style={{ backgroundColor: order ? "#CFEAF5" : "#E8DDF5" }}>
           {order ? <Meadow /> : <Shelf />}
-          <View style={{ padding: 12, gap: 8 }}>
-            {order ? <End text={`⬆ ${config.first[locale]}`} /> : null}
-            {Array.from({ length: spots }, (_, spot) => {
-              const look = BINS[spot % BINS.length] ?? BINS[0];
-              const inside = config.items.map((_, i) => i).filter((item) => spotOf(item) === spot);
-              const raised = lifted !== null && inside.includes(lifted);
-              return order ? (
-                <View key={spot} style={{ flexDirection: "row", alignItems: "center", gap: 8, zIndex: raised ? 5 : 0 }}>
-                  <View style={{ width: 34, height: 34, borderRadius: 17, backgroundColor: locked.includes(spot) ? "#1E8449" : "#1D2F57", alignItems: "center", justifyContent: "center", borderWidth: 3, borderColor: "#fff" }}>
-                    <Text allowFontScaling={false} style={{ color: "#fff", fontWeight: "900", fontSize: 15 }}>{spot + 1}</Text>
-                  </View>
-                  <View ref={target(spot)} collapsable={false} testID={`lab-spot-${spot}`} style={{ flex: 1, minHeight: 56, borderRadius: 18, borderWidth: 2.5, borderStyle: "dashed", borderColor: inside.length ? "transparent" : "#1D2F57", backgroundColor: inside.length ? "transparent" : "rgba(255,255,255,0.5)", justifyContent: "center" }}>
-                    {inside.map((item) => card(item))}
-                  </View>
-                </View>
-              ) : (
-                <Pressable
-                  key={spot} ref={target(spot)} testID={`lab-spot-${spot}`} accessible={picked !== null} accessibilityRole="button" accessibilityLabel={config.bins[spot]?.[locale]}
-                  onPress={() => tapSpot(spot)}
-                  style={{ minHeight: 92, borderRadius: 22, borderWidth: picked === null ? 3 : 5, borderColor: look.edge, backgroundColor: look.fill, padding: 8, gap: 6, zIndex: raised ? 5 : 0 }}
-                >
-                  <View style={{ alignSelf: "flex-start", backgroundColor: theme.highContrast ? "#fff" : look.edge, borderWidth: theme.highContrast ? 2 : 0, borderColor: "#000", borderRadius: 12, paddingHorizontal: 12, paddingVertical: 3 }}>
-                    <Text style={{ color: theme.highContrast ? "#000" : "#fff", fontSize: theme.size(15), fontWeight: "800" }}>{`🧺 ${config.bins[spot]?.[locale]}`}</Text>
-                  </View>
-                  <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>{inside.map((item) => card(item, true))}</View>
-                </Pressable>
-              );
-            })}
-            {order ? <End text={`⬇ ${config.last[locale]}`} /> : null}
+          <View style={{ flexDirection: "row", alignItems: "flex-start", padding: 10, gap: 8 }}>
+            <View style={{ flex: 1, gap: 6, zIndex: lifted !== null && spotOf(lifted) >= 0 ? 5 : 1 }}>
+              {order ? <End text={`⬆ ${config.first[locale]}`} /> : null}
+              {Array.from({ length: spots }, (_, spot) => {
+                const look = BINS[spot % BINS.length] ?? BINS[0];
+                const inside = config.items.map((_, i) => i).filter((item) => spotOf(item) === spot);
+                const raised = lifted !== null && inside.includes(lifted);
+                const name = order ? say(locale, `Box ${spot + 1}`, `Ô ${spot + 1}`) : config.bins[spot]?.[locale];
+                return (
+                  <Pressable
+                    key={spot} ref={target(spot)} testID={`lab-spot-${spot}`} onPress={() => tapSpot(spot)}
+                    accessible={picked !== null || inside.length === 0} accessibilityRole="button" accessibilityLabel={[name, ...inside.map((item) => config.items[item]?.name[locale])].join(", ")}
+                    style={
+                      order
+                        ? { minHeight: 52, borderRadius: 16, justifyContent: "center", zIndex: raised ? 5 : 0, ...(inside.length ? {} : { borderWidth: picked === null ? 2.5 : 4, borderStyle: "dashed", borderColor: "#1D2F57", backgroundColor: picked === null ? "rgba(255,255,255,0.55)" : "#FFF3BF" }) }
+                        : { minHeight: 70, borderRadius: 18, borderWidth: picked === null ? 3 : 5, borderColor: look.edge, backgroundColor: look.fill, padding: 6, gap: 6, zIndex: raised ? 5 : 0 }
+                    }
+                  >
+                    {order ? (
+                      <>
+                        {inside.map((item) => card(item))}
+                        <View pointerEvents="none" style={inside.length ? { position: "absolute", left: -5, top: -5 } : { alignSelf: "center" }}>
+                          <Number n={spot + 1} small={inside.length > 0} done={locked.includes(spot)} />
+                        </View>
+                      </>
+                    ) : (
+                      <>
+                        <View style={{ alignSelf: "flex-start", maxWidth: "100%", backgroundColor: theme.highContrast ? "#fff" : look.edge, borderWidth: theme.highContrast ? 2 : 0, borderColor: "#000", borderRadius: 11, paddingHorizontal: 9, paddingVertical: 3 }}>
+                          <Text style={{ color: theme.highContrast ? "#000" : "#fff", fontSize: theme.size(narrow ? 13 : 15), fontWeight: "800" }}>{`🧺 ${name}`}</Text>
+                        </View>
+                        <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>{inside.map((item) => card(item))}</View>
+                      </>
+                    )}
+                  </Pressable>
+                );
+              })}
+              {order ? <End text={`⬇ ${config.last[locale]}`} /> : null}
+            </View>
+            {narrow ? <View testID="lab-tray" style={{ flex: 1, gap: 6, zIndex: 2 }}>{waiting.map((item) => card(item))}</View> : null}
           </View>
         </View>
       }
     >
-      {waiting.length ? (
-        <View testID="lab-tray" style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>{waiting.map((item) => card(item))}</View>
-      ) : null}
       {solved ? null : <LabButton testID="lab-check" icon="🔎" label={say(locale, "Check", "Kiểm tra")} fill={accent} disabled={!ready} onPress={check} />}
     </LabFrame>
+  );
+}
+
+function Number({ n, small, done }: { n: number; small: boolean; done: boolean }) {
+  const size = small ? 22 : 32;
+  return (
+    <View style={{ width: size, height: size, borderRadius: size / 2, backgroundColor: done ? "#1E8449" : "#1D2F57", alignItems: "center", justifyContent: "center", borderWidth: 2, borderColor: "#fff" }}>
+      <Text allowFontScaling={false} style={{ color: "#fff", fontWeight: "900", fontSize: small ? 11 : 15 }}>{n}</Text>
+    </View>
   );
 }
 
 function End({ text }: { text: string }) {
   const { theme } = useApp();
   return (
-    <View style={{ alignSelf: "flex-start", backgroundColor: "#1D2F57", borderRadius: 12, paddingHorizontal: 12, paddingVertical: 4 }}>
-      <Text style={{ color: "#fff", fontSize: theme.size(14), fontWeight: "800" }}>{text}</Text>
+    <View style={{ alignSelf: "flex-start", backgroundColor: "#1D2F57", borderRadius: 12, paddingHorizontal: 10, paddingVertical: 3 }}>
+      <Text style={{ color: "#fff", fontSize: theme.size(13), fontWeight: "800" }}>{text}</Text>
     </View>
   );
 }
 
-function Card({ testID, label, frozen, verdict, picked, reduced, onTap, onDrop, onLift, children }: {
-  testID: string; label: string; frozen: boolean; verdict: "right" | "wrong" | null; picked: boolean; reduced: boolean;
+function Card({ testID, label, frozen, verdict, picked, reduced, stacked, onTap, onDrop, onLift, children }: {
+  testID: string; label: string; frozen: boolean; verdict: "right" | "wrong" | null; picked: boolean; reduced: boolean; stacked: boolean;
   onTap: () => void; onDrop: (x: number, y: number) => boolean; onLift: (up: boolean) => void; children: ReactNode;
 }) {
   const [pan] = useState(() => new Animated.ValueXY());
@@ -246,8 +274,8 @@ function Card({ testID, label, frozen, verdict, picked, reduced, onTap, onDrop, 
       }}
       onResponderTerminate={back}
       style={{
-        flexDirection: "row", alignItems: "center", gap: 8, minHeight: MIN_TOUCH + 4, minWidth: MIN_TOUCH, maxWidth: "100%", paddingHorizontal: 12, paddingVertical: 5, borderRadius: 16,
-        backgroundColor: verdict === "right" ? "#D8F5DF" : verdict === "wrong" ? "#FFDDD2" : "#FFFFFF",
+        flexDirection: stacked ? "column" : "row", alignItems: stacked ? "flex-start" : "center", gap: stacked ? 0 : 6, minHeight: MIN_TOUCH + 4, minWidth: MIN_TOUCH, maxWidth: "100%", paddingHorizontal: 9, paddingVertical: 4, borderRadius: 16,
+        backgroundColor: verdict === "right" ? "#D8F5DF" : verdict === "wrong" ? "#FFDDD2" : picked ? "#FFF3BF" : "#FFFFFF",
         borderWidth: picked ? 4 : 2, borderColor: verdict === "right" ? "#1E8449" : verdict === "wrong" ? "#C0391B" : INK, elevation: 2,
         transform: [{ translateX: pan.x }, { translateY: pan.y }, { scale: grow }, { rotate: shake.interpolate({ inputRange: [-1, 1], outputRange: ["-7deg", "7deg"] }) }],
       }}
@@ -265,8 +293,6 @@ function Meadow() {
         <Ellipse cx={210} cy={36} rx={34} ry={9} fill="#fff" /><Ellipse cx={226} cy={28} rx={18} ry={10} fill="#fff" />
         <Path d="M0 170 Q90 110 190 158 T360 140 V420 H0 Z" fill="#A9DDB2" />
         <Path d="M0 280 Q120 230 230 276 T360 262 V420 H0 Z" fill="#86C993" />
-        <Path d="M29 30 C40 110 18 190 30 260 S24 380 29 410" stroke="#FFF1C9" strokeWidth={16} fill="none" strokeLinecap="round" />
-        <Path d="M29 30 C40 110 18 190 30 260 S24 380 29 410" stroke="#D9B26A" strokeWidth={3} strokeDasharray="7 9" fill="none" />
       </Svg>
     </View>
   );
