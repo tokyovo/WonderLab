@@ -20,7 +20,7 @@ export const sonDoongCaveJungle = defineWonder({
       objects: [
         { icon: "💧", name: t("Cloud droplet", "Giọt nước trong mây"), power: -4.7, note: t("About 0.02 mm wide. Huge numbers of them make one cave cloud.", "Rộng khoảng 0,02 mm. Vô số giọt như thế mới thành một đám mây trong hang.") },
         { icon: "🏖️", name: t("Grain of sand", "Hạt cát"), power: -3.3, note: t("About half a millimeter. A cave pearl can start with a grain like this.", "Khoảng nửa milimét. Một viên ngọc động có thể bắt đầu từ hạt cát như thế này.") },
-        { icon: "⚪", name: t("Cave pearl", "Ngọc động"), power: -1.1, note: t("A round stone made by dripping water. The big ones here are the size of a baseball.", "Viên đá tròn do nước nhỏ giọt tạo thành. Ở đây có viên to bằng quả bóng chày.") },
+        { icon: "⚪", name: t("Cave pearl", "Ngọc động"), power: -1.1, note: t("A round stone made by dripping water. The big ones here are the size of a baseball.", "Viên đá tròn do nước nhỏ giọt tạo thành. Ở đây có viên to bằng quả cam nhỏ.") },
         { icon: "🧗", name: t("Cave explorer", "Nhà thám hiểm"), power: 0.25, note: t("Less than 2 meters tall. Can you still spot the explorer from the roof?", "Cao chưa tới 2 mét. Từ trần hang nhìn xuống, bạn còn thấy họ không?") },
         { icon: "🌳", name: t("Jungle tree", "Cây rừng trong hang"), power: 1.5, note: t("Up to about 30 meters. It grows where the roof fell in and sunlight gets through.", "Cao tới khoảng 30 mét. Cây mọc ở nơi trần hang đã sập và nắng chiếu vào được.") },
         { icon: "🏙️", name: t("Highest cave roof", "Chỗ trần hang cao nhất"), power: 2.3, note: t("About 200 meters. A 40-story building could stand inside.", "Khoảng 200 mét. Một tòa nhà 40 tầng có thể đứng lọt bên trong.") },

@@ -21,10 +21,10 @@ export const haLongBayKarstTowers = defineWonder({
         { name: t("Valleys carved by rain", "Thung lũng do mưa tạo ra"), icon: "🌧️", unit: "m", min: 0, max: 120, step: 10, start: 0 },
         { name: t("Sea rise since the ice age", "Biển dâng từ kỷ băng hà"), icon: "🌊", unit: "m", min: 0, max: 120, step: 10, start: 0 },
       ],
-      formula: { kind: "sum", base: -220, factors: [1, 1] },
-      output: { name: t("Water in the valleys (minus means dry)", "Nước trong thung lũng (số âm là còn khô)"), unit: "m", digits: 0 },
+      formula: { kind: "sum", base: 0, factors: [1, 1] },
+      output: { name: t("Valley depth plus sea rise", "Thung lũng sâu cộng biển dâng"), unit: "m", digits: 0 },
       bands: [
-        { below: 1, name: t("Dry land: you can walk everywhere", "Đất khô: đi bộ được khắp nơi"), mood: "low" },
+        { below: 221, name: t("Dry land: you can walk everywhere", "Đất khô: đi bộ được khắp nơi"), mood: "low" },
         { below: null, name: t("The hilltops are islands now!", "Đỉnh núi đã thành đảo!"), mood: "good" },
       ],
     },
@@ -38,7 +38,7 @@ export const haLongBayKarstTowers = defineWonder({
     { icon: "🐚", title: t("Rock made of shells", "Đá làm từ vỏ sò"), body: t("Hạ Long's limestone formed under ancient seas from shells and tiny sea creatures. That was hundreds of millions of years ago. Later the Earth pushed it up into land.", "Đá vôi Hạ Long hình thành dưới đáy biển xưa, từ vỏ sò ốc và sinh vật biển tí hon. Chuyện đó cách đây hàng trăm triệu năm. Về sau, Trái Đất đẩy lớp đá ấy lên thành đất liền.") },
     { icon: "🌧️", title: t("Rain is a slow carver", "Mưa là thợ chạm khắc chậm rãi"), body: t("Rain takes in a little carbon dioxide and becomes a very weak acid. Drop by drop it dissolves limestone along the cracks. Cracks grow into valleys, and tall hills are left standing.", "Nước mưa hòa thêm chút khí cacbonic nên có tính axit rất nhẹ. Từng giọt một, nó hòa tan đá vôi theo các khe nứt. Khe nứt rộng dần thành thung lũng, còn lại những ngọn núi cao.") },
     { icon: "🧊", title: t("The sea came last", "Biển đến sau cùng"), body: t("When the ice age ended, huge sheets of ice melted and the sea rose. It filled the valleys. Only the hilltops stayed dry.", "Khi kỷ băng hà kết thúc, những lớp băng khổng lồ tan ra và biển dâng lên. Nước tràn vào các thung lũng. Chỉ còn đỉnh núi là không bị ngập.") },
-    { icon: "🏝️", title: t("Both jobs were needed", "Thiếu một việc cũng không thành"), body: t("Sea without valleys covers nothing here. Valleys without sea are just hills. The lab uses round numbers, because every real island has its own height.", "Có biển mà không có thung lũng thì không có vịnh. Có thung lũng mà không có biển thì chỉ là núi. Trò chơi dùng số tròn, vì mỗi hòn đảo thật cao thấp khác nhau.") },
+    { icon: "🏝️", title: t("Both jobs were needed", "Thiếu một việc cũng không thành"), body: t("Sea without valleys covers nothing here. Valleys without sea are just hills. In our lab, islands appear when the two add up to more than 220 m. That is a round number: real islands all differ.", "Có biển mà không có thung lũng thì không có vịnh. Có thung lũng mà không có biển thì chỉ là núi. Trong trò chơi, đảo hiện ra khi cộng hai số được hơn 220 m. Đó là số tròn, còn đảo thật cao thấp khác nhau.") },
   ],
   prove: [
     {
