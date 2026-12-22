@@ -16,9 +16,3 @@ export function privacyPolicyUrl(apiBaseUrl: string): string {
 }
 
 export const PRIVACY_POLICY_URL = privacyPolicyUrl(API_BASE_URL);
-
-// Matches "scheme" in app.json. Built by hand so a development build never
-// shares an exp:// link that only works on this machine.
-export function topicDeepLink(slug: string): string {
-  return `wonderlab://topic/${slug}`;
-}

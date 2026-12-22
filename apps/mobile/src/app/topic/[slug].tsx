@@ -21,9 +21,9 @@ import { createTopicLookup } from "../../api.ts";
 import { useAccess, useApp } from "../../app-provider.tsx";
 import { ListenBar, useNarration } from "../../listen-bar.tsx";
 import { speakingIndex } from "../../narration.ts";
-import { API_BASE_URL, topicDeepLink } from "../../config.ts";
+import { API_BASE_URL } from "../../config.ts";
 import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.tsx";
-import { UI } from "../../copy.ts";
+import { UI, fill } from "../../copy.ts";
 import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "../../grown-up-gate.tsx";
 import { LockedWonder } from "../../locked.tsx";
 import { fullPassport, isWordSaved } from "../../state.ts";
@@ -112,6 +112,7 @@ function LockedTopic({ topic }: { topic: Topic }) {
 function Reader({ topic }: { topic: Topic }) {
   const { state, dispatch, locale } = useApp();
   const { level, readingMode } = state.prefs;
+  const [askedToShare, setAskedToShare] = useState(false);
   const [comfortOpen, setComfortOpen] = useState(false);
   const t = UI[locale];
   const variant = topic.content[locale][level];
@@ -131,11 +132,9 @@ function Reader({ topic }: { topic: Topic }) {
     dispatch({ type: "recordVisit", slug: topic.slug, level });
   }, [dispatch, topic.slug, level]);
 
+  // Words only: a wonderlab:// link does nothing on a phone without the app.
   function share() {
-    void Share.share({
-      title: variant.title,
-      message: `${variant.title}\n${variant.dek}\n${topicDeepLink(topic.slug)}`,
-    }).catch(() => undefined);
+    void Share.share({ message: fill(t.shareText, { title: variant.title }) }).catch(() => undefined);
   }
 
   return (
@@ -167,7 +166,7 @@ function Reader({ topic }: { topic: Topic }) {
           active={saved}
           onPress={() => dispatch({ type: "toggleSaved", slug: topic.slug })}
         />
-        <Button testID="share-button" label={t.share} onPress={share} />
+        <Button testID="share-button" label={t.share} onPress={() => (hasGrownUpPass() ? share() : setAskedToShare(true))} />
         <Button
           testID="comfort-toggle"
           label={t.comfort}
@@ -176,6 +175,15 @@ function Reader({ topic }: { topic: Topic }) {
           onPress={() => setComfortOpen((open) => !open)}
         />
       </View>
+      {askedToShare ? (
+        <GrownUpCheck
+          onPass={() => {
+            giveGrownUpPass();
+            setAskedToShare(false);
+            share();
+          }}
+        />
+      ) : null}
       {comfortOpen ? (
         <Card>
           <ComfortPanel />
