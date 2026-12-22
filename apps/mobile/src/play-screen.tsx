@@ -2,7 +2,7 @@
 // what each tap does. This file draws it.
 import { dayNumber, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
-import { useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
+import { type ComponentRef, useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
 import { Animated, PanResponder, Pressable, ScrollView, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "./app-provider.tsx";
@@ -219,7 +219,7 @@ export function RoundButton({ testID, label, glyph, onPress }: { testID: string;
 // With large text the reason can land below the screen, so it scrolls into view.
 function Body({ children, answered }: { children: ReactNode; answered: boolean }) {
   const still = useReducedMotion();
-  const scroll = useRef<ScrollView>(null);
+  const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
   useEffect(() => {
     if (!answered) return;
     const timer = setTimeout(() => scroll.current?.scrollToEnd({ animated: !still }), 150);

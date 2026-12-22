@@ -6,7 +6,7 @@ appId: com.tokyovo.wonderlab
       id: "grown-up-check"
     timeout: 20000
 - copyTextFrom:
-    text: "[0-9]+ × [0-9]+ = .*"
+    text: "[0-9]+ × [0-9]+.*"
 - evalScript: "${output.sum = maestro.copiedText.match(/[0-9]+/g)}"
 - tapOn:
     id: "grown-up-answer"
