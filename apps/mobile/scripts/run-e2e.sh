@@ -9,7 +9,7 @@ set -euo pipefail
 APK="$(realpath "$1")"
 OUT_DIR="$(realpath -m "$2")"
 FLOWS="$(realpath "$(dirname "$0")/../.maestro")"
-APP_ID="com.tokyovo.wonderlab"
+APP_ID="com.tokyovo.wonderlab.play"
 
 mkdir -p "$OUT_DIR/screenshots" "$OUT_DIR/maestro" "$OUT_DIR/junit"
 
@@ -100,7 +100,7 @@ adb logcat -d > "$OUT_DIR/logcat.txt" || true
 
 ls -la "$OUT_DIR/screenshots"
 if [ "$status" -eq 0 ]; then
-  for shot in 01-discover-en 02-discover-vi 03-reader-default 04-reader-a2-high-contrast 05-saved-passport; do
+  for shot in 01-home 02-ice 03-ice-sunk 04-rocket-space 05-moon-dragged; do
     if [ ! -f "$OUT_DIR/screenshots/$shot.png" ]; then
       echo "Missing screenshot $shot.png" >&2
       status=1

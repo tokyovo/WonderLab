@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "WonderLab",
+    "name": "WonderLab Play",
     "slug": "wonderlab",
     "version": "0.4.0",
-    "scheme": "wonderlab",
+    "scheme": "wonderlabplay",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
     "icon": "./assets/icon.png",
     "android": {
-      "package": "com.tokyovo.wonderlab",
+      "package": "com.tokyovo.wonderlab.play",
       "versionCode": 2,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",

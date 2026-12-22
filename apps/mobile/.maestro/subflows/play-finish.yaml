@@ -1,0 +1,23 @@
+appId: com.tokyovo.wonderlab.play
+---
+# From the lab to the reward, then home.
+- tapOn: { id: "play-next" }
+- extendedWaitUntil: { visible: { id: "story-0" }, timeout: 20000 }
+- tapOn: { id: "play-next" }
+- extendedWaitUntil: { visible: { id: "story-1" }, timeout: 20000 }
+- tapOn: { id: "play-next" }
+- extendedWaitUntil: { visible: { id: "story-2" }, timeout: 20000 }
+- tapOn: { id: "play-next" }
+- extendedWaitUntil: { visible: { id: "story-3" }, timeout: 20000 }
+- tapOn: { id: "play-next" }
+- extendedWaitUntil: { visible: { id: "prove-0" }, timeout: 20000 }
+- tapOn: { id: "prove-0" }
+- extendedWaitUntil: { visible: { id: "prove-why" }, timeout: 20000 }
+- tapOn: { id: "play-next" }
+- waitForAnimationToEnd
+- tapOn: { id: "prove-0" }
+- extendedWaitUntil: { visible: { id: "prove-why" }, timeout: 20000 }
+- tapOn: { id: "play-next" }
+- extendedWaitUntil: { visible: { id: "reward" }, timeout: 20000 }
+- tapOn: { id: "reward-home" }
+- extendedWaitUntil: { visible: { id: "screen-discover" }, timeout: 20000 }

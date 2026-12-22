@@ -19,6 +19,7 @@ import {
   type CategoryCounts,
   type CategoryFilter,
 } from "../../discover-filters.ts";
+import { PlayStrip } from "../../play/player.tsx";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Button, Card, Heading, Illustration, OfflineBanner, PlusBadge, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
@@ -76,6 +77,7 @@ function Discover() {
         <Txt tone="muted">{t.tagline}</Txt>
       </View>
       <ReadingModeToggle />
+      <PlayStrip />
       <DepthSwitcher />
 
       {daily.kind === "ready" ? (

@@ -8,7 +8,4 @@ flows:
 executionOrder:
   continueOnFailure: false
   flowsOrder:
-    - 01-discover-and-levels
-    - 02-topic-reader-and-comfort
-    - 03-saved-and-passport
-    - 04-plus
+    - 05-play

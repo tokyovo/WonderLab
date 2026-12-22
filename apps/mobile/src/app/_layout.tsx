@@ -20,6 +20,7 @@ function RootStack() {
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="topic/[slug]" options={{ title: "" }} />
+        <Stack.Screen name="play/[id]" options={{ headerShown: false, gestureEnabled: false }} />
         <Stack.Screen name="plus" options={{ title: UI[locale].plus }} />
       </Stack>
     </>
