@@ -387,7 +387,7 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     pickFirst: "Chọn điều bạn đoán",
     missions: "Nhiệm vụ",
     missionDone: "đã xong",
-    missionFirst: "Thử một nhiệm vụ nhé",
+    missionFirst: "Thử nhiệm vụ nhé",
     missionSkip: "Cho mình xem lời giải",
     findOutWhy: "Tìm hiểu vì sao",
     guessTitleRight: "Bạn đoán đúng rồi!",
