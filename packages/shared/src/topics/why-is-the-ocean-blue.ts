@@ -94,7 +94,7 @@ export const whyIsTheOceanBlue = defineTopic({
       kids: {
         title: "Why is the ocean blue?",
         dek: "Water swallows red light and sends more blue back to you.",
-        body: "If you look at a deep sea or a deep pool, the water often looks blue. That is not only a mirror of the sky. Water itself soaks up red light more than blue light.\n\nBlue light travels farther and can bounce back to your eyes. Near shore, sand, plants, and mud can turn the water green or brown. Out in clear deep water, blue wins. Ocean scientist Sylvia Earle has spent her life showing that seawater color is a clue to what lives below.",
+        body: "If you look at a deep sea or a deep pool, the water often looks blue. That is not only a mirror of the sky. Water itself soaks up red light more than blue light.\n\nBlue light travels farther and can bounce back to your eyes. Near shore, sand, plants, and mud can turn the water green or brown. Out in clear deep water, blue wins. Scientists even read the sea's color from satellites, because tiny floating plants make the water greener.",
         keyTakeaways: [
           "Water absorbs red light more than blue.",
           "Deep clear water looks blue.",
@@ -211,7 +211,7 @@ export const whyIsTheOceanBlue = defineTopic({
       kids: {
         title: "Vì sao đại dương màu xanh?",
         dek: "Nước nuốt ánh đỏ và gửi nhiều ánh xanh trở lại.",
-        body: "Nếu nhìn biển sâu hoặc hồ sâu, nước thường màu xanh. Đó không chỉ là gương của bầu trời. Bản thân nước hút ánh đỏ nhiều hơn ánh xanh.\n\nÁnh xanh đi xa hơn và có thể nảy về mắt. Gần bờ, cát, cây và bùn có thể làm nước xanh lục hoặc nâu. Ngoài khơi nước trong và sâu, màu xanh thắng. Nhà hải dương học Sylvia Earle dành đời mình để cho thấy màu nước biển là manh mối về sự sống bên dưới.",
+        body: "Nếu nhìn biển sâu hoặc hồ sâu, nước thường màu xanh. Đó không chỉ là gương của bầu trời. Bản thân nước hút ánh đỏ nhiều hơn ánh xanh.\n\nÁnh xanh đi xa hơn và có thể nảy về mắt. Gần bờ, cát, cây và bùn có thể làm nước xanh lục hoặc nâu. Ngoài khơi nước trong và sâu, màu xanh thắng. Các nhà khoa học còn đọc màu biển từ vệ tinh, vì những sinh vật phù du tí hon chứa diệp lục làm nước xanh lục hơn.",
         keyTakeaways: [
           "Nước hấp thụ ánh đỏ nhiều hơn ánh xanh.",
           "Nước sâu trong trông xanh.",
