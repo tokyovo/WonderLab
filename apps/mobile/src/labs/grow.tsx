@@ -3,7 +3,8 @@ import { memo, useEffect, useMemo } from "react";
 import { Animated, Text, View } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, Row, say, Scene, scatter, Tag, W } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, NIGHT, Row, say, Scene, scatter, Tag, W } from "./kit.tsx";
+import { GROW_PLACES, KindArt, KindIcon, type KindName } from "./scenes/places.tsx";
 import { buzz, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -61,6 +62,8 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   const percent = (i: number) => Math.round((reading.shares[i] ?? 0) * 100);
   const leader = reading.shares.indexOf(Math.max(...reading.shares));
   const gone = config.kinds.filter((_, i) => reading.counts[i] === 0);
+  // A drawn kind has its picture in the list below, so the words need no icon.
+  const called = (kind: GrowConfig["kinds"][number] | undefined) => (kind ? `${kind.art ? "" : `${kind.icon} `}${kind.name[locale]}` : "");
   const roundLabel = `${config.roundName[locale]} ${input.round}`;
   const status =
     input.round === 0
@@ -68,8 +71,8 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
       : gone.length === config.kinds.length
         ? `${roundLabel}. ${say(locale, "Oh no, nobody is left!", "Ôi, không còn ai cả!")}`
         : gone.length
-        ? `${roundLabel}. ${gone.map((k) => `${k.icon} ${k.name[locale]}`).join(", ")}: ${say(locale, "all gone!", "đã biến mất hết!")}`
-        : `${roundLabel}. ${config.kinds[leader]?.icon} ${config.kinds[leader]?.name[locale]}: ${percent(leader)}%`;
+        ? `${roundLabel}. ${gone.map(called).join(", ")}: ${say(locale, "all gone!", "đã biến mất hết!")}`
+        : `${roundLabel}. ${called(config.kinds[leader])}: ${percent(leader)}%`;
   const go = (round: number) => {
     const next = clamp(round, 0, config.rounds);
     if (next === input.round) return;
@@ -77,6 +80,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
     setInput({ ...input, round: next });
   };
   const scrub = (x: number) => go(Math.floor(((x - CHART.x) / CHART.w) * (config.rounds + 1)));
+  const Place = config.place ? GROW_PLACES[config.place] : undefined;
   return (
     <LabFrame
       locale={locale} status={status} onReset={reset}
@@ -94,13 +98,14 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
             </>
           }
         >
-          <Land index={input.environment} />
+          {Place ? <Place index={input.environment} /> : <Land index={input.environment} />}
+          {Place ? <Layer x={0} y={232} w={W} h={H - 232} style={{ backgroundColor: NIGHT }} /> : null}
           <Emoji x={318} y={42} size={48} dy={sway(loop, 2)}>{here?.icon ?? ""}</Emoji>
           <Tag x={12} y={10} w={250} align="left" tone="dark" size={15}>{roundLabel}</Tag>
           {Array.from({ length: HERDS }, (_, herd) => (
             <Layer key={herd} x={0} y={0} w={W} h={H} dx={bobs[herd]?.dx} dy={bobs[herd]?.dy}>
               {critters.filter(({ place }) => place % HERDS === herd).map(({ place, kind }) => (
-                <Creature key={`${kind}-${place}`} place={place} icon={config.kinds[kind]?.icon ?? ""} lean={place % 3 === 0 ? bobs[herd]?.lean : undefined} reduced={reduced} />
+                <Creature key={`${kind}-${place}`} place={place} icon={config.kinds[kind]?.icon ?? ""} art={config.kinds[kind]?.art} lean={place % 3 === 0 ? bobs[herd]?.lean : undefined} reduced={reduced} />
               ))}
             </Layer>
           ))}
@@ -116,7 +121,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
       <View style={{ gap: 6 }}>
         {config.kinds.map((kind, i) => (
           <View key={i} style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-            <Text allowFontScaling={false} style={{ fontSize: 20, width: 30, textAlign: "center" }}>{kind.icon}</Text>
+            {kind.art ? <KindIcon name={kind.art} size={30} /> : <Text allowFontScaling={false} style={{ fontSize: 20, width: 30, textAlign: "center" }}>{kind.icon}</Text>}
             <View style={{ flex: 1, gap: 2 }}>
               <Text style={{ color: theme.palette.ink, fontSize: theme.size(14), fontWeight: "700" }}>{kind.name[locale]}</Text>
               <View style={{ height: 9, borderRadius: 5, backgroundColor: theme.highContrast ? theme.palette.card : theme.palette.line, borderWidth: theme.highContrast ? 1.5 : 0, overflow: "hidden" }}>
@@ -143,12 +148,13 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   );
 }
 
-const Creature = memo(function Creature({ place, icon, lean, reduced }: { place: number; icon: string; lean: ReturnType<typeof sway> | undefined; reduced: boolean }) {
+const Creature = memo(function Creature({ place, icon, art, lean, reduced }: { place: number; icon: string; art: KindName | undefined; lean: ReturnType<typeof sway> | undefined; reduced: boolean }) {
   const pop = useValue(reduced ? 1 : 0);
   useEffect(() => {
     Animated.spring(pop, { toValue: 1, friction: 4, tension: 80, useNativeDriver: NATIVE }).start();
   }, [pop]);
   const spot = PLACES[place] ?? { x: 0, y: 0 };
+  if (art) return <KindArt name={art} x={spot.x} y={spot.y} size={30} scale={pop} rotate={lean} />;
   return <Emoji x={spot.x} y={spot.y} size={25} scale={pop} rotate={lean}>{icon}</Emoji>;
 });
 

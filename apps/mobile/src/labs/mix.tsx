@@ -5,6 +5,7 @@ import { Circle, ClipPath, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } 
 import { useApp } from "../app-provider.tsx";
 import { Art, blend, Burst, DragPad, Draggable, Emoji, INK, LabButton, LabFrame, Layer, Row, say, Scene, scatter, useScale, W } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
+import { MIX_PLACES } from "./scenes/places.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
 import { mixHint } from "./words.ts";
 
@@ -18,7 +19,8 @@ type Effect = MixConfig["results"][number]["effect"];
 const inFront = (effect: Effect) => effect === "foam" || effect === "bubbles";
 
 // The liquid's top edge and half width in each vessel, for effects to sit on.
-const SURFACE: Record<Vessel, { y: number; half: number }> = {
+type Surface = { readonly y: number; readonly half: number };
+const SURFACE: Record<Vessel, Surface> = {
   beaker: { y: 126, half: 66 },
   pot: { y: 122, half: 84 },
   pond: { y: 132, half: 128 },
@@ -49,7 +51,8 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
   };
   const count = config.ingredients.length;
   const slot = W / count;
-  const surface = SURFACE[config.vessel];
+  const place = config.place ? MIX_PLACES[config.place] : undefined;
+  const surface = place?.surface ?? SURFACE[config.vessel];
   return (
     <LabFrame
       locale={locale} status={status} onReset={reset}
@@ -82,15 +85,16 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
             </>
           }
         >
-          <Backdrop vessel={config.vessel} />
+          {place ? <place.Backdrop icons={added.map((i) => config.ingredients[i]?.icon ?? "")} /> : null}
+          <Backdrop vessel={place ? null : config.vessel} />
           <Layer x={0} y={0} w={W} h={H} rotate={mapTo(slosh, [-1, 0, 1], [-4, 0, 4])}>
-            <Contents vessel={config.vessel} color={color} />
-            {result && !inFront(result.effect) ? <EffectLayer key={reading.result} effect={result.effect} color={result.color} vessel={config.vessel} loop={loop} reduced={reduced} accent={accent} /> : null}
+            {place ? <place.Contents color={color} /> : <Contents vessel={config.vessel} color={color} />}
+            {result && !inFront(result.effect) ? <EffectLayer key={reading.result} effect={result.effect} color={result.color} surface={surface} loop={loop} reduced={reduced} accent={accent} /> : null}
             {added.map((i, n) => (
               <Dropped key={i} icon={config.ingredients[i]?.icon ?? ""} x={C.x + (n - (added.length - 1) / 2) * Math.min(38, (surface.half * 1.5) / added.length)} y={surface.y + 34 + (n % 2) * 18} loop={loop} index={n} />
             ))}
-            {result && inFront(result.effect) ? <EffectLayer key={reading.result} effect={result.effect} color={result.color} vessel={config.vessel} loop={loop} reduced={reduced} accent={accent} /> : null}
-            <VesselFront vessel={config.vessel} />
+            {result && inFront(result.effect) ? <EffectLayer key={reading.result} effect={result.effect} color={result.color} surface={surface} loop={loop} reduced={reduced} accent={accent} /> : null}
+            {place ? null : <VesselFront vessel={config.vessel} />}
           </Layer>
         </Scene>
       }
@@ -129,7 +133,7 @@ function Dropped({ icon, x, y, loop, index }: { icon: string; x: number; y: numb
   );
 }
 
-const Backdrop = memo(function Backdrop({ vessel }: { vessel: Vessel }) {
+const Backdrop = memo(function Backdrop({ vessel }: { vessel: Vessel | null }) {
   const scenes: Record<Vessel, ReactNode> = {
     beaker: (
       <G>
@@ -179,7 +183,7 @@ const Backdrop = memo(function Backdrop({ vessel }: { vessel: Vessel }) {
   };
   return (
     <Art h={H}>
-      {scenes[vessel]}
+      {vessel ? scenes[vessel] : null}
       <Rect y={SHELF} width={W} height={H - SHELF} fill="#8A5A44" />
       <Rect y={SHELF} width={W} height={8} fill="#B98B6E" />
       <Rect y={SHELF + 66} width={W} height={14} fill="#6B4333" />
@@ -259,8 +263,7 @@ const VesselFront = memo(function VesselFront({ vessel }: { vessel: Vessel }) {
 
 const FIZZ = scatter(14, 1, 1, 31);
 
-function EffectLayer({ effect, color, vessel, loop, reduced, accent }: { effect: Effect; color: string; vessel: Vessel; loop: Animated.Value; reduced: boolean; accent: string }) {
-  const { y, half } = SURFACE[vessel];
+function EffectLayer({ effect, color, surface: { y, half }, loop, reduced, accent }: { effect: Effect; color: string; surface: Surface; loop: Animated.Value; reduced: boolean; accent: string }) {
   const enter = useValue(0);
   useEffect(() => {
     Animated.spring(enter, { toValue: 1, friction: 5, tension: 40, useNativeDriver: NATIVE }).start();

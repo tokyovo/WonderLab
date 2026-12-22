@@ -4,6 +4,7 @@ import { Animated, View } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
 import { Art, blend, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, scatter, Slider, snap, Tag, useScale, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
+import { PARTICLE_PLACES, type ParticlePlace } from "./scenes/places.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 310;
@@ -45,16 +46,18 @@ const JITTER: Record<Look, { size: number; lap: number }> = {
 
 export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"particles">>) {
   const { input, setInput, reading, reset } = useLab(particlesEngine, lab, onMission);
-  const { control, stages } = lab.config;
+  const { config } = lab;
+  const { control, stages } = config;
   const reduced = useReducedMotion();
   const stage = stages[reading.stage];
   const look = stage?.look ?? "packed";
   const color = stage?.color ?? "#A2D2FF";
   const heat = (input.value - control.min) / (control.max - control.min);
+  const place = config.place ? PARTICLE_PLACES[config.place] : undefined;
   const { size, lap } = JITTER[look];
   const loopA = useLoop(!reduced, Math.round(lap * (1.25 - heat * 0.4)));
   const loopB = useLoop(!reduced, Math.round(lap * 1.37 * (1.25 - heat * 0.4)));
-  const wiggle = useSpring(size * (0.75 + heat * 0.5), reduced);
+  const wiggle = useSpring(Math.min(size * (0.75 + heat * 0.5), place?.shake ?? Infinity), reduced);
   const lid = useSpring(look === "burst" ? 1 : 0, reduced, { tension: 50, friction: 4 });
   const mercury = useSpring(heat, reduced, { tension: 90, friction: 10 });
   const shown = withUnit(formatStep(input.value, control.step, locale), control.unit);
@@ -62,12 +65,13 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
   const thermal = control.unit.includes("°");
   const set = (value: number) => {
     if (value === input.value) return;
-    if (particlesEngine.read(lab.config, { value }).stage !== reading.stage) buzz(18);
+    if (particlesEngine.read(config, { value }).stage !== reading.stage) buzz(18);
     setInput({ value });
   };
   // Long ranges move several steps at a time, so holding a button feels lively.
   const stride = control.step * Math.max(1, Math.round((control.max - control.min) / control.step / 36));
   const nudge = (direction: 1 | -1) => () => set(snap(clamp(input.value + direction * stride, control.min, control.max), control.min, control.max, control.step));
+  const about = { heat: Math.round(heat * 12) / 12, stage: reading.stage, look, color, loop: loopA, reducedMotion: reduced };
   return (
     <LabFrame
       locale={locale} status={status} onReset={reset}
@@ -82,15 +86,23 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
             />
           }
         >
-          <Kitchen thermal={thermal} />
-          <Flames heat={Math.round(heat * 12) / 12} loop={loopA} thermal={thermal} />
-          <Pot color={color} look={look} />
+          {place ? <place.Back {...about} /> : (
+            <>
+              <Kitchen thermal={thermal} />
+              <Flames heat={about.heat} loop={loopA} thermal={thermal} />
+              <Pot color={color} look={look} />
+            </>
+          )}
           {TEAMS.map((members, team) => (
-            <Team key={team} team={team} members={members} look={look} color={color} a={loopA} b={loopB} wiggle={wiggle} reduced={reduced} />
+            <Team key={team} team={team} members={members} look={look} stage={reading.stage} place={place} color={place?.grain ?? color} a={loopA} b={loopB} wiggle={wiggle} reduced={reduced} />
           ))}
-          <PotFront thermal={thermal} />
-          <Lid lift={lid} />
-          <Gauge config={lab.config} />
+          {place ? (place.Front ? <place.Front {...about} /> : null) : (
+            <>
+              <PotFront thermal={thermal} />
+              <Lid lift={lid} />
+            </>
+          )}
+          <Gauge config={config} />
           <Layer x={GAUGE.x - 17} y={GAUGE.bottom - 17} w={34} h={34} dy={mapTo(mercury, [0, 1], [0, GAUGE.top - GAUGE.bottom])} style={{ borderRadius: 99, backgroundColor: "#fff", borderWidth: 5, borderColor: accent }} />
           <Tag x={12} y={10} w={200} align="left" tone="dark" size={17}>{shown}</Tag>
         </Scene>
@@ -105,22 +117,23 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
   );
 }
 
-type TeamProps = { look: Look; color: string; reduced: boolean; team: number; members: readonly number[]; a: Animated.Value; b: Animated.Value; wiggle: Animated.Value };
-const Team = memo(function Team({ team, members, look, color, a, b, wiggle, reduced }: TeamProps) {
+type TeamProps = { stage: number; place: ParticlePlace | undefined; look: Look; color: string; reduced: boolean; team: number; members: readonly number[]; a: Animated.Value; b: Animated.Value; wiggle: Animated.Value };
+const Team = memo(function Team({ team, members, stage, place, look, color, a, b, wiggle, reduced }: TeamProps) {
   const shake = useMemo(
     () => ({ dx: Animated.multiply(sway(a, 1, team * 0.37), wiggle), dy: Animated.multiply(sway(b, 0.8, team * 0.61), wiggle) }),
     [a, b, wiggle, team],
   );
   return (
     <Layer x={0} y={0} w={W} h={H} {...shake}>
-      {members.map((i) => <Particle key={i} index={i} look={look} color={color} reduced={reduced} />)}
+      {members.map((i) => <Particle key={i} index={i} look={look} stage={stage} place={place} color={color} reduced={reduced} />)}
     </Layer>
   );
 });
 
-const Particle = memo(function Particle({ index, look, color, reduced }: { index: number; look: Look; color: string; reduced: boolean }) {
+const Particle = memo(function Particle({ index, stage, place, look, color, reduced }: { index: number; stage: number; place: ParticlePlace | undefined; look: Look; color: string; reduced: boolean }) {
   const k = useScale();
-  const [x, y] = home(look, index);
+  const [x, y] = place ? place.home(look, index, stage) : home(look, index);
+  const size = useSpring(index < (place?.count?.(stage) ?? COUNT) ? 1 : 0, reduced, { tension: 60, friction: 7 });
   const px = useValue(x);
   const py = useValue(y);
   const first = useRef(true);
@@ -140,7 +153,7 @@ const Particle = memo(function Particle({ index, look, color, reduced }: { index
   return (
     <Layer
       x={-SIZE / 2} y={-SIZE / 2} w={SIZE} h={SIZE}
-      dx={px} dy={py}
+      dx={px} dy={py} scale={size}
       style={{ borderRadius: 99, backgroundColor: color, borderWidth: 2, borderColor: blend(color, "#1D2338", 0.35) }}
     >
       <View style={{ position: "absolute", left: 4 * k, top: 3 * k, width: 8 * k, height: 6 * k, borderRadius: 99, backgroundColor: shine }} />
