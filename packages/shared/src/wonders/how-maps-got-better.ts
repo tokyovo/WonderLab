@@ -7,7 +7,7 @@ export const howMapsGotBetter = defineWonder({
   title: t("Better and Better Maps", "Bản đồ ngày một tốt hơn"),
   hook: t("One of the best map tools ever made was a clock. How can that be?", "Một trong những dụng cụ làm bản đồ hay nhất lại là đồng hồ. Sao thế nhỉ?"),
   guess: {
-    question: t("Long ago, sailors on the open sea could not tell how far east or west they were. What fixed that?", "Ngày xưa, thủy thủ giữa biển không biết mình đã đi xa về phía đông hay tây bao nhiêu. Thứ gì giúp họ?"),
+    question: t("Long ago, sailors on the open sea could not tell exactly how far east or west they were. What fixed that?", "Ngày xưa, thủy thủ giữa biển không biết chính xác mình đã đi xa về phía đông hay tây bao nhiêu. Thứ gì giúp họ?"),
     choices: [t("A very good clock", "Một chiếc đồng hồ thật chuẩn"), t("A taller mast", "Một cột buồm cao hơn"), t("A faster ship", "Một con tàu nhanh hơn")],
     correct: 0,
     why: t("Earth turns. If you know the time back home and the time where you are, the gap tells you how far around you have gone.", "Trái Đất quay. Biết giờ ở nhà và giờ nơi mình đứng, ta tính được mình đã đi vòng quanh bao xa."),
@@ -23,7 +23,7 @@ export const howMapsGotBetter = defineWonder({
         { icon: "#️⃣", name: t("A grid of lines", "Mạng lưới các đường kẻ"), note: t("Ptolemy, about the year 140. Every place gets two numbers, like an address.", "Ptolemy, khoảng năm 140. Mỗi nơi có hai con số, giống như địa chỉ.") },
         { icon: "🧭", name: t("Compass charts for sailors", "Bản đồ đi biển nhờ la bàn"), note: t("About 1300. A compass showed directions, so coasts came out much truer.", "Khoảng năm 1300. La bàn chỉ hướng nên bờ biển vẽ đúng hơn hẳn.") },
         { icon: "📐", name: t("Mercator's flat map", "Bản đồ phẳng của Mercator"), note: t("1569. A straight line on it is one steady compass direction. But the far north looks huge.", "Năm 1569. Đường thẳng trên bản đồ là một hướng la bàn không đổi. Nhưng vùng gần cực bị phóng to.") },
-        { icon: "⏱️", name: t("Harrison's sea clock", "Đồng hồ đi biển của Harrison"), note: t("Tested at sea in 1761. It kept good time on a rocking ship, so sailors could find east and west.", "Thử trên biển năm 1761. Tàu lắc lư mà đồng hồ vẫn chạy đúng, giúp biết vị trí đông tây.") },
+        { icon: "⏱️", name: t("Harrison's sea clock", "Đồng hồ đi biển của Harrison"), note: t("His best one was tested at sea in 1761. It kept good time on a rocking ship, so sailors could find east and west.", "Chiếc tốt nhất được thử trên biển năm 1761. Tàu lắc lư mà nó vẫn chạy đúng, giúp biết vị trí đông tây.") },
         { icon: "🛰️", name: t("Clocks in space: GPS", "Đồng hồ trên vũ trụ: GPS"), note: t("From 1978. Satellites send the time by radio, and your phone works out where it is.", "Từ năm 1978. Vệ tinh gửi giờ qua sóng vô tuyến, điện thoại tính ra mình đang ở đâu.") },
       ],
     },
