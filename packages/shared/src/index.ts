@@ -79,6 +79,11 @@ export {
   relatedTopics,
 } from "./catalog.ts";
 export {
+  FREE_TOPIC_SLUGS,
+  topicAccess,
+  type TopicAccess,
+} from "./access.ts";
+export {
   getRelatedTopics,
   type RelatableTopic,
 } from "./related.ts";

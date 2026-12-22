@@ -230,6 +230,22 @@ export function Card({
   );
 }
 
+// Marks a topic that needs Plus. The card that holds it also puts the word in
+// its accessibilityLabel, which replaces this text for screen readers.
+export function PlusBadge({ testID }: { testID?: string }) {
+  const { locale, theme } = useApp();
+  return (
+    <View
+      testID={testID}
+      style={[styles.badge, { borderColor: theme.palette.brand, borderWidth: theme.highContrast ? 2 : 1 }]}
+    >
+      <Txt size={12} tone="brand" bold>
+        {UI[locale].plusBadge}
+      </Txt>
+    </View>
+  );
+}
+
 export function OfflineBanner({ source }: { source: Loaded<unknown>["source"] }) {
   const { locale, theme } = useApp();
   if (source === "network") return null;
@@ -279,5 +295,11 @@ export const styles = StyleSheet.create({
   pill: { borderRadius: RADIUS.pill },
   illustration: { width: "100%", borderRadius: RADIUS.md, overflow: "hidden" },
   card: { borderRadius: RADIUS.md, padding: SPACE.lg, gap: SPACE.md },
+  badge: {
+    alignSelf: "flex-start",
+    borderRadius: RADIUS.pill,
+    paddingHorizontal: SPACE.sm,
+    paddingVertical: 2,
+  },
   banner: { borderWidth: 1, borderRadius: RADIUS.sm, padding: SPACE.md },
 });

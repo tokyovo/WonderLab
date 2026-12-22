@@ -4,6 +4,7 @@ import {
   getRelatedTopics,
   isTopicSlug,
   nextDepthLevel,
+  topicAccess,
   type DepthLevel,
   type Locale,
   type Quiz,
@@ -23,7 +24,7 @@ import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.t
 import { UI } from "../../copy.ts";
 import { isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, Heading, Illustration, OfflineBanner, Screen, Txt } from "../../ui.tsx";
+import { Button, Card, Heading, Illustration, OfflineBanner, PlusBadge, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
 
 export default function TopicScreen() {
@@ -42,10 +43,23 @@ function NotFound() {
 }
 
 function TopicLoader({ slug }: { slug: TopicSlug }) {
-  const { api, locale } = useApp();
+  const { api, locale, state, plus } = useApp();
+  const hasPlus = plus.kind === "owned";
   const load = useCallback(() => api.fetchTopic(slug), [api, slug]);
   const result = useLoad(load);
-  if (result.kind === "loading") {
+  // Today's Wonder is the same topic in every language and level, so the ones
+  // this screen opened with will do. Asking again on a depth switch would
+  // unmount the reader while it loads.
+  const [dailyRequest] = useState({ locale, level: state.prefs.level });
+  const loadDailySlug = useCallback(
+    async () => (hasPlus ? null : (await api.fetchDaily(dailyRequest)).value.topic.slug),
+    [api, hasPlus, dailyRequest],
+  );
+  const daily = useLoad(loadDailySlug);
+  const dailySlug = daily.kind === "ready" ? daily.value : null;
+  const locked = topicAccess(slug, hasPlus, dailySlug) === "locked";
+  // A topic that looks locked may turn out to be Today's Wonder.
+  if (result.kind === "loading" || (locked && daily.kind === "loading")) {
     return (
       <Screen testID="screen-reader-loading" edges={["bottom"]}>
         <Txt tone="muted">{UI[locale].loading}</Txt>
@@ -53,15 +67,54 @@ function TopicLoader({ slug }: { slug: TopicSlug }) {
     );
   }
   if (result.kind === "error" || result.value === null) return <NotFound />;
+  if (locked) {
+    return (
+      <Screen testID="screen-reader-locked" edges={["bottom"]}>
+        <LockedTopic topic={result.value.value} />
+      </Screen>
+    );
+  }
   return (
     <Screen testID="screen-reader" edges={["bottom"]}>
       <OfflineBanner source={result.value.source} />
-      <Reader topic={result.value.value} />
+      <Reader topic={result.value.value} dailySlug={dailySlug} />
     </Screen>
   );
 }
 
-function Reader({ topic }: { topic: Topic }) {
+function LockedTopic({ topic }: { topic: Topic }) {
+  const { state, locale } = useApp();
+  const t = UI[locale];
+  const variant = topic.content[locale][state.prefs.level];
+  return (
+    <View style={{ gap: SPACE.lg }}>
+      <Stack.Screen options={{ title: variant.title }} />
+      <Illustration svg={topic.illustrationSvg} />
+      <View testID="reader-header" style={{ gap: SPACE.sm }}>
+        <Heading size={26}>{variant.title}</Heading>
+        <Txt size={18} tone="muted">
+          {variant.dek}
+        </Txt>
+      </View>
+      <Card testID="locked-teaser">
+        <PlusBadge />
+        <Txt size={18} bold>
+          {variant.previewQuestion}
+        </Txt>
+        <Txt>{t.lockedBody}</Txt>
+        <Button
+          testID="locked-open-plus"
+          variant="primary"
+          role="link"
+          label={t.plusCardOpen}
+          onPress={() => router.push("/plus")}
+        />
+      </Card>
+    </View>
+  );
+}
+
+function Reader({ topic, dailySlug }: { topic: Topic; dailySlug: string | null }) {
   const { state, dispatch, locale } = useApp();
   const { level, readingMode } = state.prefs;
   const [comfortOpen, setComfortOpen] = useState(false);
@@ -160,7 +213,7 @@ function Reader({ topic }: { topic: Topic }) {
         />
       ) : null}
 
-      <Related topic={topic} onOpen={narration.stop} />
+      <Related topic={topic} dailySlug={dailySlug} onOpen={narration.stop} />
     </View>
   );
 }
@@ -442,8 +495,16 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
 // "Keep Exploring": three next reads, unexplored same-category first (see
 // getRelatedTopics). Narration is stopped before the push so speech never
 // carries over to the next topic, even if focus events arrive late.
-function Related({ topic, onOpen }: { topic: Topic; onOpen: () => void }) {
-  const { state, locale, theme } = useApp();
+function Related({
+  topic,
+  dailySlug,
+  onOpen,
+}: {
+  topic: Topic;
+  dailySlug: string | null;
+  onOpen: () => void;
+}) {
+  const { state, locale, theme, plus } = useApp();
   const t = UI[locale];
   const explored = state.passport.explored;
   const related = getRelatedTopics(topic.slug, TOPICS, explored);
@@ -454,13 +515,15 @@ function Related({ topic, onOpen }: { topic: Topic; onOpen: () => void }) {
       {related.map((item) => {
         const copy = item.content[locale][state.prefs.level];
         const seen = explored.includes(item.slug);
+        const locked = topicAccess(item.slug, plus.kind === "owned", dailySlug) === "locked";
         const category = CATEGORY_LABELS[locale][item.category];
+        const marks = [...(locked ? [t.plusBadge] : []), ...(seen ? [t.explored] : [])];
         return (
           <Pressable
             key={item.slug}
             testID={`related-wonder-card-${item.slug}`}
             accessibilityRole="link"
-            accessibilityLabel={[copy.title, category, ...(seen ? [t.explored] : [])].join(", ")}
+            accessibilityLabel={[copy.title, category, ...marks].join(", ")}
             onPress={() => {
               onOpen();
               router.push({ pathname: "/topic/[slug]", params: { slug: item.slug } });
@@ -487,6 +550,7 @@ function Related({ topic, onOpen }: { topic: Topic; onOpen: () => void }) {
                 <Txt size={18} bold>
                   {copy.title}
                 </Txt>
+                {locked ? <PlusBadge testID={`related-wonder-plus-${item.slug}`} /> : null}
               </View>
             </Card>
           </Pressable>

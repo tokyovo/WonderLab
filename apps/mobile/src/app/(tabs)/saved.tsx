@@ -10,12 +10,21 @@ import {
 import { router } from "expo-router";
 import { View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
-import { MILESTONE_COPY, UI } from "../../copy.ts";
+import { MILESTONE_COPY, UI, type UiKey } from "../../copy.ts";
+import type { PlusState } from "../../plus.ts";
 import { RADIUS, SPACE } from "../../theme.ts";
 import { Button, Card, Heading, Screen, Txt } from "../../ui.tsx";
 
+const PLUS_STATUS: Record<PlusState["kind"], UiKey> = {
+  owned: "plusStatusOwned",
+  pending: "plusStatusPending",
+  loading: "plusStatusNone",
+  unavailable: "plusStatusNone",
+  offer: "plusStatusNone",
+};
+
 export default function SavedScreen() {
-  const { state, locale } = useApp();
+  const { state, locale, plus } = useApp();
   const t = UI[locale];
   const bookmarks = state.savedSlugs.flatMap((slug) => {
     const topic = getTopicBySlug(slug);
@@ -24,6 +33,13 @@ export default function SavedScreen() {
   return (
     <Screen testID="screen-saved">
       <Heading size={28}>{t.saved}</Heading>
+      <Button
+        testID="saved-plus"
+        role="link"
+        label={`${t.plus} · ${t[PLUS_STATUS[plus.kind]]}`}
+        accessibilityLabel={`${t.plus}, ${t[PLUS_STATUS[plus.kind]]}`}
+        onPress={() => router.push("/plus")}
+      />
       <Passport />
 
       <View testID="saved-bookmarks" style={{ gap: SPACE.sm }}>

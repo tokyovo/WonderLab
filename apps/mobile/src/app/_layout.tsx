@@ -2,9 +2,10 @@ import { Stack } from "expo-router/stack";
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { AppProvider, useApp } from "../app-provider.tsx";
+import { UI } from "../copy.ts";
 
 function RootStack() {
-  const { theme } = useApp();
+  const { theme, locale } = useApp();
   const { palette } = theme;
   return (
     <>
@@ -19,6 +20,7 @@ function RootStack() {
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="topic/[slug]" options={{ title: "" }} />
+        <Stack.Screen name="plus" options={{ title: UI[locale].plus }} />
       </Stack>
     </>
   );

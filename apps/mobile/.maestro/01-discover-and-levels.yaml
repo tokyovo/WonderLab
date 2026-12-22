@@ -4,7 +4,7 @@ tags:
 ---
 # Fresh install state: English, Everyday Adult, default comfort settings.
 # Discover layout, top to bottom: header, language, depth, Today's Wonder
-# (with Guess first), search, categories, topic list. Controls near the top
+# (with Guess first), Plus card, search, categories, topic list. Controls near the top
 # are reached by scrolling UP to discover-header, then DOWN to the control.
 - launchApp:
     clearState: true

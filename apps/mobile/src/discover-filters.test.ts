@@ -7,6 +7,7 @@ import {
   hasActiveFilters,
   normalizeForSearch,
   pickSurpriseTopic,
+  surprisePool,
   type DiscoverFilters,
 } from "./discover-filters.ts";
 
@@ -156,5 +157,22 @@ describe("pickSurpriseTopic", () => {
 
   it("returns null for an empty list", () => {
     expect(pickSurpriseTopic([], ["a"], () => 0.5)).toBeNull();
+  });
+});
+
+describe("surprisePool", () => {
+  const isOpen = (slug: string) => slug.startsWith("free");
+
+  it("keeps only the open topics on screen", () => {
+    expect(surprisePool(["free-a", "plus-a"], ["free-a", "free-b", "plus-a"], isOpen)).toEqual(["free-a"]);
+  });
+
+  it("falls back to any open topic when everything on screen is locked or nothing matches", () => {
+    expect(surprisePool(["plus-a"], ["free-a", "plus-a"], isOpen)).toEqual(["free-a"]);
+    expect(surprisePool([], ["free-a", "plus-a"], isOpen)).toEqual(["free-a"]);
+  });
+
+  it("offers a locked topic only when nothing is open", () => {
+    expect(surprisePool(["plus-a"], ["plus-a", "plus-b"], isOpen)).toEqual(["plus-a", "plus-b"]);
   });
 });

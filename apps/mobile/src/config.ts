@@ -10,6 +10,13 @@ export function resolveApiBaseUrl(raw: string | undefined): string {
 
 export const API_BASE_URL = resolveApiBaseUrl(process.env.EXPO_PUBLIC_API_BASE_URL);
 
+// The Worker that serves the API at /api serves the policy at /privacy.
+export function privacyPolicyUrl(apiBaseUrl: string): string {
+  return `${apiBaseUrl.replace(/\/api$/, "")}/privacy`;
+}
+
+export const PRIVACY_POLICY_URL = privacyPolicyUrl(API_BASE_URL);
+
 // Matches "scheme" in app.json. Built by hand so a development build never
 // shares an exp:// link that only works on this machine.
 export function topicDeepLink(slug: string): string {

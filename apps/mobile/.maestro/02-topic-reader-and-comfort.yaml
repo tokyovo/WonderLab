@@ -298,8 +298,9 @@ tags:
     visibilityPercentage: 50
 
 # Keep Exploring, still at A++ and high contrast. With a clean state the cat
-# topic is the only one explored, so the first card is the first unexplored
-# Nature topic from its curated list. Tapping it opens that topic.
+# topic is the only one explored, so the cards are unexplored Nature topics,
+# hand-picked ones first. The octopus card comes first but needs Plus, so tap
+# the free ocean card. Flow 04 covers locked topics.
 - scrollUntilVisible:
     element:
       id: "related-wonders-section"
@@ -313,8 +314,14 @@ tags:
     timeout: 20000
     centerElement: true
 - takeScreenshot: "05-reader-keep-exploring"
+- scrollUntilVisible:
+    element:
+      id: "related-wonder-card-why-is-the-ocean-blue"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
 - tapOn:
-    id: "related-wonder-card-octopus-rna-and-color"
+    id: "related-wonder-card-why-is-the-ocean-blue"
 - extendedWaitUntil:
     visible:
       id: "screen-reader"
@@ -325,5 +332,5 @@ tags:
     direction: UP
     timeout: 20000
     visibilityPercentage: 50
-- assertVisible: "How can an octopus change color.*"
+- assertVisible: "Why is the ocean blue\\?"
 - back

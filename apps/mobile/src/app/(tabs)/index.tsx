@@ -1,4 +1,10 @@
-import { CATEGORIES, CATEGORY_LABELS, type Prediction, type TopicSummary } from "@wonderlab/shared";
+import {
+  CATEGORIES,
+  CATEGORY_LABELS,
+  topicAccess,
+  type Prediction,
+  type TopicSummary,
+} from "@wonderlab/shared";
 import { router } from "expo-router";
 import { useCallback, useMemo, useState } from "react";
 import { Pressable, ScrollView, Text, TextInput, View } from "react-native";
@@ -9,11 +15,12 @@ import {
   applyDiscoverFilters,
   countTopicsByCategory,
   pickSurpriseTopic,
+  surprisePool,
   type CategoryCounts,
   type CategoryFilter,
 } from "../../discover-filters.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, Heading, Illustration, OfflineBanner, Screen, Txt } from "../../ui.tsx";
+import { Button, Card, Heading, Illustration, OfflineBanner, PlusBadge, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
 
 // Predict -> Observe -> Explain. Explain is the reader itself, so the guess
@@ -24,8 +31,15 @@ function openTopic(slug: string) {
   router.push({ pathname: "/topic/[slug]", params: { slug } });
 }
 
+// A new day starts the screen over, so the Today's Wonder it shows is always
+// the one the reader opens for free.
 export default function DiscoverScreen() {
-  const { state, locale, api } = useApp();
+  const { today } = useApp();
+  return <Discover key={today} />;
+}
+
+function Discover() {
+  const { state, locale, api, plus } = useApp();
   const { level } = state.prefs;
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<CategoryFilter>("all");
@@ -47,8 +61,11 @@ export default function DiscoverScreen() {
     setQuery("");
     setCategory("all");
   };
+  const hasPlus = plus.kind === "owned";
+  const dailySlug = daily.kind === "ready" ? daily.value.value.topic.slug : null;
+  const isOpen = (topic: TopicSummary) => topicAccess(topic.slug, hasPlus, dailySlug) === "open";
   const surprise = () => {
-    const pick = pickSurpriseTopic(visible.length > 0 ? visible : (all ?? []), state.passport.explored);
+    const pick = pickSurpriseTopic(surprisePool(visible, all ?? [], isOpen), state.passport.explored);
     if (pick) openTopic(pick.slug);
   };
 
@@ -72,6 +89,8 @@ export default function DiscoverScreen() {
           <Txt tone="muted">{daily.kind === "loading" ? t.loading : t.error}</Txt>
         </View>
       )}
+
+      {hasPlus ? null : <PlusCard />}
 
       <SearchBox value={query} onChange={setQuery} />
       <CategoryPills value={category} counts={counts} onChange={setCategory} />
@@ -115,7 +134,7 @@ export default function DiscoverScreen() {
             </Card>
           ) : null}
           {visible.map((topic) => (
-            <TopicCard key={topic.slug} topic={topic} />
+            <TopicCard key={topic.slug} topic={topic} locked={!isOpen(topic)} />
           ))}
         </View>
       ) : null}
@@ -279,14 +298,28 @@ function TodayCard({ topic, prediction }: { topic: TopicSummary; prediction: Pre
   );
 }
 
-function TopicCard({ topic }: { topic: TopicSummary }) {
+function PlusCard() {
+  const { locale, plus } = useApp();
+  const t = UI[locale];
+  return (
+    <Card testID="plus-card">
+      <Txt bold>{t.plus}</Txt>
+      <Txt tone="muted">{plus.kind === "pending" ? t.plusPending : t.plusCardBody}</Txt>
+      <Button testID="plus-card-open" role="link" label={t.plusCardOpen} onPress={() => router.push("/plus")} />
+    </Card>
+  );
+}
+
+function TopicCard({ topic, locked }: { topic: TopicSummary; locked: boolean }) {
   const { state, locale, theme } = useApp();
   const t = UI[locale];
   const explored = state.passport.explored.includes(topic.slug);
   const saved = state.savedSlugs.includes(topic.slug);
-  const marks = [explored ? t.explored : null, saved ? t.savedLabel : null].filter(
-    (mark): mark is string => mark !== null,
-  );
+  const marks = [
+    locked ? t.plusBadge : null,
+    explored ? t.explored : null,
+    saved ? t.savedLabel : null,
+  ].filter((mark): mark is string => mark !== null);
   return (
     <Pressable
       testID={`topic-card-${topic.slug}`}
@@ -305,6 +338,7 @@ function TopicCard({ topic }: { topic: TopicSummary }) {
           {topic.title}
         </Txt>
         <Txt tone="muted">{topic.dek}</Txt>
+        {locked ? <PlusBadge testID={`topic-card-plus-${topic.slug}`} /> : null}
         {explored ? (
           <View
             testID={`topic-card-explored-${topic.slug}`}

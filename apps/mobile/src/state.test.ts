@@ -1,6 +1,6 @@
 import { TOPICS, categoryStamps, parseTopicSlug, type SavedWord } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
-import { DEFAULT_API_BASE_URL, resolveApiBaseUrl, topicDeepLink } from "./config.ts";
+import { DEFAULT_API_BASE_URL, privacyPolicyUrl, resolveApiBaseUrl, topicDeepLink } from "./config.ts";
 import {
   DEFAULT_STATE,
   STATE_KEY,
@@ -114,6 +114,11 @@ describe("config", () => {
     expect(resolveApiBaseUrl("not a url")).toBe(DEFAULT_API_BASE_URL);
     expect(resolveApiBaseUrl("http://10.0.2.2:8787/api//")).toBe("http://10.0.2.2:8787/api");
     expect(DEFAULT_API_BASE_URL).toBe("https://wonderlab.mr-nhatvo.workers.dev/api");
+  });
+
+  it("finds the privacy policy next to the API", () => {
+    expect(privacyPolicyUrl("https://wonderlab.example/api")).toBe("https://wonderlab.example/privacy");
+    expect(privacyPolicyUrl("http://10.0.2.2:8787")).toBe("http://10.0.2.2:8787/privacy");
   });
 
   it("builds app-scheme deep links", () => {

@@ -27,6 +27,18 @@ AsyncStorage. When the network fails or returns a malformed payload, the app
 shows the cached copy. With no cache, it falls back to the catalog bundled
 from `@wonderlab/shared`. A banner tells the reader which copy they see.
 
+## WonderLab Plus
+
+`src/plus.ts` owns the purchase state and `src/plus-store.ts` connects it
+to Google Play through `expo-iap`. The app keeps the last known purchase
+state on the device, so an owner can read offline. It drops that state only
+when Google Play answers that there is no purchase, for example after a
+refund.
+
+Purchases work only in a build installed from a Play test or production
+track. In a sideloaded APK or an emulator without Play, the Plus screen
+says the purchase is unavailable.
+
 ## Assets
 
 `assets/icon.png`, `assets/adaptive-icon.png`, and `assets/splash-icon.png` are

@@ -133,6 +133,19 @@ export function hasActiveFilters(filters: Pick<DiscoverFilters, "query" | "categ
   return filters.category !== "all" || searchTokens(filters.query).length > 0;
 }
 
+// Where Surprise me picks from: the open topics on screen, then any open
+// topic. A locked topic comes up only when nothing is open.
+export function surprisePool<T>(
+  visible: readonly T[],
+  all: readonly T[],
+  isOpen: (topic: T) => boolean,
+): readonly T[] {
+  const openVisible = visible.filter(isOpen);
+  if (openVisible.length > 0) return openVisible;
+  const openAll = all.filter(isOpen);
+  return openAll.length > 0 ? openAll : all;
+}
+
 // Prefers a topic the reader has not opened yet; once everything is explored,
 // any topic will do. `random` returns [0, 1) like Math.random.
 export function pickSurpriseTopic<T extends { readonly slug: string }>(
