@@ -1,0 +1,80 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - play
+---
+# Dragging a card must move the card, not scroll the page. Then tap-to-place
+# wins the lab, because card N belongs in box N.
+- launchApp:
+    clearState: true
+- runFlow: subflows/start.yaml
+- runFlow:
+    file: subflows/search.yaml
+    env:
+      QUERY: "dinosaurs"
+      SLUG: "why-dinosaurs-disappeared"
+- tapOn:
+    id: "topic-play-why-dinosaurs-disappeared"
+- extendedWaitUntil:
+    visible:
+      id: "guess-0"
+    timeout: 20000
+- tapOn:
+    id: "guess-0"
+- tapOn:
+    id: "play-next"
+- extendedWaitUntil:
+    visible:
+      id: "lab-tray"
+    timeout: 20000
+# Boxes are on the left and cards on the right, both on screen at this height.
+- swipe:
+    start: "75%,55%"
+    end: "35%,55%"
+    duration: 900
+- extendedWaitUntil:
+    visible:
+      id: "lab-card-.*"
+      text: ".*, [1-6]"
+    timeout: 5000
+- takeScreenshot: "16-dragged-card"
+- tapOn:
+    id: "lab-card-0"
+- tapOn:
+    id: "lab-spot-0"
+- tapOn:
+    id: "lab-card-1"
+- tapOn:
+    id: "lab-spot-1"
+- tapOn:
+    id: "lab-card-2"
+- tapOn:
+    id: "lab-spot-2"
+- tapOn:
+    id: "lab-card-3"
+- tapOn:
+    id: "lab-spot-3"
+- tapOn:
+    id: "lab-card-4"
+- tapOn:
+    id: "lab-spot-4"
+- tapOn:
+    id: "lab-card-5"
+- tapOn:
+    id: "lab-spot-5"
+- scrollUntilVisible:
+    element:
+      id: "lab-check"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "lab-check"
+- scrollUntilVisible:
+    element:
+      id: "missions"
+    direction: UP
+    timeout: 20000
+- extendedWaitUntil:
+    visible:
+      id: "mission-2-done"
+    timeout: 20000
+- takeScreenshot: "17-sorted"
