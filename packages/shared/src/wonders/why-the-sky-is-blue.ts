@@ -18,7 +18,7 @@ export const whyTheSkyIsBlue = defineWonder({
     // growing with 1 / wavelength^4 and with the air crossed. That number is also
     // how many times one ray bounces on average. At the horizon the Sun shines through about 38 times more air.
     config: {
-      scene: "light",
+      scene: "sky",
       icon: "☀️",
       sliders: [
         { name: t("Colour: 400 violet, 460 blue, 700 red", "Màu: 400 tím, 460 xanh lam, 700 đỏ"), icon: "🌈", unit: "nm", min: 400, max: 700, step: 10, start: 680 },

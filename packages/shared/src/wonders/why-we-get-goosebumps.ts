@@ -15,7 +15,7 @@ export const whyWeGetGoosebumps = defineWonder({
   lab: {
     engine: "tune",
     config: {
-      scene: "body",
+      scene: "hair",
       icon: "🐈",
       sliders: [
         { name: t("Hair length", "Độ dài lông"), icon: "📏", unit: "mm", min: 1, max: 40, step: 1, start: 20 },

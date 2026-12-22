@@ -17,7 +17,7 @@ export const whySaturnHasFlatRings = defineWonder({
     // An orbit tilted by a small vertical speed v rises v * lap / 2π each way.
     // For v in mm/s and the lap in hours, the layer is 1.146 * v * lap metres thick.
     config: {
-      scene: "cutaway",
+      scene: "rings",
       icon: "🧊",
       sliders: [
         { name: t("Speed of bobbing up and down", "Tốc độ nhấp nhô lên xuống"), icon: "↕️", unit: "mm/s", min: 0.5, max: 20, step: 0.5, start: 15 },

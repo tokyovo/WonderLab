@@ -15,7 +15,7 @@ export const whyDoKnucklesCrack = defineWonder({
   lab: {
     engine: "tune",
     config: {
-      scene: "pressure",
+      scene: "joint",
       icon: "🫧",
       sliders: [
         { name: t("Pull on the model joint", "Lực kéo khớp mô hình"), icon: "↔️", unit: "", min: 1, max: 10, step: 1, start: 3 },

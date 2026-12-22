@@ -1,7 +1,19 @@
 import { range, type Engine, type Text } from "./types.ts";
 
 // Up to three sliders feed one formula; the scene shows the result.
-export const TUNE_SCENES = ["wing", "valley", "pressure", "light", "cutaway", "balance", "flow", "body"] as const;
+// Each scene is one drawing in apps/mobile/src/labs/scenes.
+export const TUNE_SCENES = [
+  // Sky and space
+  "wing", "sky", "meteor", "blackhole", "rings", "storm", "mars", "twinkle", "lightning",
+  // Land and water
+  "ocean", "river", "islands", "lake", "terraces", "canal", "volcano", "mountain", "tunnel",
+  // Made by people
+  "bridge", "pyramid", "puppet", "magnet",
+  // Animals and bodies
+  "bee", "gecko", "joint", "hair", "brain", "heart", "muscle", "eye",
+  // Plain fallbacks. Prefer a scene above.
+  "valley", "pressure", "light", "cutaway", "balance", "flow", "body",
+] as const;
 export type TuneScene = (typeof TUNE_SCENES)[number];
 export type TuneConfig = {
   readonly scene: TuneScene;

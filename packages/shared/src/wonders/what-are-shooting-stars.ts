@@ -17,7 +17,7 @@ export const whatAreShootingStars = defineWonder({
     // Kinetic energy of a solid rock ball, 2,500 kg per cubic metre:
     // 0.0006545 * (mm across)^3 * (km/s)^2 kilojoules. A 1 tonne car at 90 km/h has about 310.
     config: {
-      scene: "light",
+      scene: "meteor",
       icon: "☄️",
       sliders: [
         { name: t("Rock size", "Bề ngang mẩu đá"), icon: "🪨", unit: "mm", min: 1, max: 10, step: 0.5, start: 1 },

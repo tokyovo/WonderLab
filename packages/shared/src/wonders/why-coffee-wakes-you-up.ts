@@ -15,7 +15,7 @@ export const whyCoffeeWakesYouUp = defineWonder({
   lab: {
     engine: "tune",
     config: {
-      scene: "body",
+      scene: "brain",
       icon: "🧠",
       sliders: [
         { name: t("Hours since waking up", "Số giờ đã thức"), icon: "⏰", unit: "h", min: 0, max: 20, step: 1, start: 11 },

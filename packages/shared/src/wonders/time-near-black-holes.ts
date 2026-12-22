@@ -17,7 +17,7 @@ export const timeNearBlackHoles = defineWonder({
     // The exact rule for a ship d km above an edge 100 km from the centre is
     // home = ship * sqrt((d + 100) / d). This power law stays within 6 percent of it.
     config: {
-      scene: "light",
+      scene: "blackhole",
       icon: "🕳️",
       sliders: [
         { name: t("Distance from the black hole's edge", "Khoảng cách tới rìa hố đen"), icon: "🚀", unit: "km", min: 1, max: 40, step: 1, start: 40 },
