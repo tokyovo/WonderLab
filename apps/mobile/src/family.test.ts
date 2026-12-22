@@ -53,7 +53,7 @@ describe("family", () => {
     let family = run(
       newFamily("en"),
       { type: "welcome", player: an },
-      { type: "saveAttempt", slug: ice, attempt: { step: "reward", guess: 0, stars: 3 }, day: 10 },
+      { type: "saveAttempt", slug: ice, attempt: { step: "reward", guess: 0, missions: [true, true, true] }, day: 10 },
       { type: "addProfile", player: dad },
     );
     expect(activeProfile(family)).toMatchObject({ id: "p2", name: "Dad" });

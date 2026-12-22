@@ -4,7 +4,7 @@ import { isSumRight, makeSum } from "./grown-up.ts";
 import { QUIZ_START, advanceQuiz, quizRound, rememberRound, type QuizMove } from "./rounds.ts";
 import { getWonder } from "./wonders.ts";
 
-const finished = WONDERS.slice(0, 3).map((wonder) => ({ slug: wonder.slug, stars: 1 as const }));
+const finished = WONDERS.slice(0, 3).map((wonder) => ({ slug: wonder.slug, guess: 0, missions: [true, false, false] }) as const);
 
 describe("Remember", () => {
   it("asks only about due wonders the app still has", () => {

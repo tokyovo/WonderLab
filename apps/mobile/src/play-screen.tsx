@@ -10,8 +10,8 @@ import { UI, fill } from "./copy.ts";
 import { LabView } from "./labs/index.tsx";
 import { useNarration, type Narration } from "./listen-bar.tsx";
 import { Bob, Confetti, PopIn, useReducedMotion } from "./motion.tsx";
-import { START, advance, guessResult, type Attempt, type Choice, type Missions } from "./player.ts";
-import { starsOf } from "./progress.ts";
+import { advance, guessResult, missionsOf, starsFor, type Attempt, type Choice, type Missions } from "./player.ts";
+import { openWonder, starsOf } from "./progress.ts";
 import { Question } from "./question.tsx";
 import { MIN_TOUCH, RADIUS, SPACE, type World } from "./theme.ts";
 import { BigButton, Button, Emoji, Stars, Txt } from "./ui.tsx";
@@ -35,11 +35,7 @@ function leave() {
 
 export function Player({ wonder }: { wonder: Wonder }) {
   const { state, dispatch, locale, theme, play } = useApp();
-  const [attempt, move] = useReducer(advance, state.progress.unfinished, (saved) =>
-    saved?.slug === wonder.slug ? saved.attempt : START,
-  );
-  // Fixed when the player opens: a second win is not a new badge.
-  const [firstTime] = useState(() => starsOf(state.progress, wonder.slug) === 0);
+  const [attempt, move] = useReducer(advance, state.progress, (progress) => openWonder(progress, wonder.slug));
   const world = theme.world(wonder.color);
   const step = STEP_INDEX[attempt.step];
 
@@ -48,20 +44,22 @@ export function Player({ wonder }: { wonder: Wonder }) {
     dispatch({ type: "saveAttempt", slug: wonder.slug, attempt, day: dayNumber(new Date()) });
   }, [dispatch, wonder.slug, attempt]);
 
-  const won = attempt.step === "play" ? attempt.missions.filter(Boolean).length : 0;
-  const sound = attempt.step === "reward" ? "badge" : won > 0 ? "win" : null;
-  const heard = useRef(sound === "win" ? won : 0);
+  const won = starsFor(missionsOf(attempt));
+  const celebrate = attempt.step === "reward" && won > 0;
+  // Stars won before this visit are not news.
+  const heard = useRef(won);
   useEffect(() => {
-    if (sound === "badge") play("badge");
-    if (sound === "win" && won > heard.current) play("win");
+    if (celebrate) play("badge");
+    else if (won > heard.current) play("win");
     heard.current = won;
     // play changes when a setting does, which must not repeat the sound.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sound, won]);
+  }, [celebrate, won]);
 
   const script = useMemo(() => scriptFor(wonder, attempt, locale), [wonder, attempt, locale]);
   const narration = useNarration(script.join("|"), locale, script, state.prefs.narrationRate);
   const onMission = useCallback((index: Choice) => move({ type: "mission", index }), []);
+  const toLab = () => move({ type: "lab" });
   const next = () => move({ type: "next", storyCards: wonder.story.length });
 
   return (
@@ -96,11 +94,11 @@ export function Player({ wonder }: { wonder: Wonder }) {
           />
         ) : null}
         {attempt.step === "reward" ? (
-          <Reward wonder={wonder} world={world} attempt={attempt} firstTime={firstTime} onAgain={() => move({ type: "restart" })} />
+          <Reward wonder={wonder} world={world} attempt={attempt} onLab={toLab} />
         ) : null}
       </Body>
-      <Footer wonder={wonder} attempt={attempt} onNext={next} />
-      {attempt.step === "reward" ? <Confetti /> : null}
+      <Footer wonder={wonder} attempt={attempt} onNext={next} onLab={toLab} />
+      {celebrate ? <Confetti /> : null}
     </SafeAreaView>
   );
 }
@@ -124,7 +122,7 @@ function scriptFor(wonder: Wonder, attempt: Attempt, locale: "en" | "vi"): reado
         : [question.why[locale]];
     }
     case "reward":
-      return [wonder.badge[locale], wonder.together[locale]];
+      return [starsFor(attempt.missions) ? wonder.badge[locale] : UI[locale].rewardNoneBody, wonder.together[locale]];
     default: {
       const exhaustive: never = attempt;
       return exhaustive;
@@ -443,43 +441,47 @@ function Reward({
   wonder,
   world,
   attempt,
-  firstTime,
-  onAgain,
+  onLab,
 }: {
   wonder: Wonder;
   world: World;
   attempt: Extract<Attempt, { step: "reward" }>;
-  firstTime: boolean;
-  onAgain: () => void;
+  onLab: () => void;
 }) {
-  const { locale, theme } = useApp();
+  const { state, locale, theme } = useApp();
   const { palette } = theme;
   const t = UI[locale];
   const result = guessResult(wonder.guess, attempt.guess);
+  const stars = starsFor(attempt.missions);
+  // Read once, before this win is saved: a second win is not a new badge.
+  const [firstTime] = useState(() => starsOf(state.progress, wonder.slug) === 0);
   return (
     <View testID="reward" style={{ gap: SPACE.lg, alignItems: "center" }}>
       <Txt size={20} bold role="header" style={{ color: world.deep, textAlign: "center" }}>
-        {firstTime ? t.rewardTitle : t.rewardAgain}
+        {stars === 0 ? t.rewardNone : firstTime ? t.rewardTitle : t.rewardAgain}
       </Txt>
       <PopIn delay={150}>
         <WonderIcon icon={wonder.icon} world={world} size={168} />
       </PopIn>
-      <Txt size={28} bold style={{ textAlign: "center" }}>
-        {wonder.badge[locale]}
-      </Txt>
-      <PopIn delay={350}>
-        <Stars stars={attempt.stars} size={40} />
-      </PopIn>
+      {stars === 0 ? null : (
+        <>
+          <Txt size={28} bold style={{ textAlign: "center" }}>
+            {wonder.badge[locale]}
+          </Txt>
+          <PopIn delay={350}>
+            <Stars stars={stars} size={40} />
+          </PopIn>
+        </>
+      )}
       <View testID="reward-guess" style={{ gap: SPACE.xs }}>
         <Txt style={{ textAlign: "center" }}>
           {result.right ? t.rewardGuessRight : fill(t.rewardGuessWrong, { guess: result.guessed[locale] })}
         </Txt>
-        {attempt.stars < 3 ? (
-          <Txt size={15} tone="muted" style={{ textAlign: "center" }}>
-            {t.rewardMore}
-          </Txt>
-        ) : null}
+        {stars === 0 ? <Txt style={{ textAlign: "center" }}>{t.rewardNoneBody}</Txt> : null}
       </View>
+      {stars === 1 || stars === 2 ? (
+        <Button testID="reward-lab" variant="primary" label={`⭐ ${t.rewardMore}`} accessibilityLabel={t.rewardMore} onPress={onLab} />
+      ) : null}
       <View
         testID="reward-together"
         style={{
@@ -502,7 +504,7 @@ function Reward({
         </View>
       </View>
       <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: SPACE.sm }}>
-        <Button testID="reward-again" variant="pill" label={`↻ ${t.playAgain}`} accessibilityLabel={t.playAgain} onPress={onAgain} />
+        {stars === 3 ? <Button testID="reward-lab" variant="pill" label={`↻ ${t.playAgain}`} accessibilityLabel={t.playAgain} onPress={onLab} /> : null}
         <Button
           testID="reward-read"
           variant="pill"
@@ -517,18 +519,14 @@ function Reward({
   );
 }
 
-function Footer({ wonder, attempt, onNext }: { wonder: Wonder; attempt: Attempt; onNext: () => void }) {
+function Footer({ wonder, attempt, onNext, onLab }: { wonder: Wonder; attempt: Attempt; onNext: () => void; onLab: () => void }) {
   const { locale } = useApp();
   const t = UI[locale];
-  const stuck = useStuck(attempt.step === "play");
   switch (attempt.step) {
     case "guess":
       return <FooterButton label={attempt.guess === null ? t.pickFirst : t.letsFindOut} disabled={attempt.guess === null} onPress={onNext} />;
-    case "play": {
-      // The mission list can be off screen, so the button counts the stars too.
-      const won = attempt.missions.filter(Boolean).length;
-      return <FooterButton label={won ? `${"⭐".repeat(won)} ${t.findOutWhy}` : stuck ? t.missionSkip : t.missionFirst} disabled={!won && !stuck} spoken={won ? `${t.findOutWhy}, ${fill(t.starsLabel, { n: won })}` : undefined} onPress={onNext} />;
-    }
+    case "play":
+      return <LabFooter missions={attempt.missions} onNext={onNext} />;
     case "discover":
       return <FooterButton label={attempt.card < wonder.story.length ? t.next : t.proveNow} disabled={false} onPress={onNext} />;
     case "prove":
@@ -540,7 +538,11 @@ function Footer({ wonder, attempt, onNext }: { wonder: Wonder; attempt: Attempt;
         />
       );
     case "reward":
-      return <NextWonder current={wonder.slug} />;
+      return starsFor(attempt.missions) === 0 ? (
+        <FooterButton testID="reward-lab" label={`🔬 ${t.backToLab}`} spoken={t.backToLab} disabled={false} onPress={onLab} />
+      ) : (
+        <NextWonder current={wonder.slug} />
+      );
     default: {
       const exhaustive: never = attempt;
       return exhaustive;
@@ -548,20 +550,26 @@ function Footer({ wonder, attempt, onNext }: { wonder: Wonder; attempt: Attempt;
   }
 }
 
-function useStuck(watching: boolean): boolean {
+// Mounted for one visit to the lab, so every visit gets the full time to try
+// before the way out appears.
+function LabFooter({ missions, onNext }: { missions: Missions; onNext: () => void }) {
+  const { locale } = useApp();
+  const t = UI[locale];
   const [stuck, setStuck] = useState(false);
   useEffect(() => {
-    if (!watching) return;
     const timer = setTimeout(() => setStuck(true), STUCK_MS);
     return () => clearTimeout(timer);
-  }, [watching]);
-  return stuck;
+  }, []);
+  // The mission list can be off screen, so the button counts the stars too.
+  const won = starsFor(missions);
+  if (won === 0) return <FooterButton label={stuck ? t.missionSkip : t.missionFirst} disabled={!stuck} onPress={onNext} />;
+  return <FooterButton label={`${"⭐".repeat(won)} ${t.findOutWhy}`} spoken={`${t.findOutWhy}, ${fill(t.starsLabel, { n: won })}`} disabled={false} onPress={onNext} />;
 }
 
-function FooterButton({ label, spoken, disabled, onPress }: { label: string; spoken?: string | undefined; disabled: boolean; onPress: () => void }) {
+function FooterButton({ testID = "play-next", label, spoken, disabled, onPress }: { testID?: string; label: string; spoken?: string | undefined; disabled: boolean; onPress: () => void }) {
   return (
     <View style={{ paddingHorizontal: SPACE.lg, paddingBottom: SPACE.md, paddingTop: SPACE.sm }}>
-      <BigButton testID="play-next" label={label} accessibilityLabel={spoken} disabled={disabled} onPress={onPress} />
+      <BigButton testID={testID} label={label} accessibilityLabel={spoken} disabled={disabled} onPress={onPress} />
     </View>
   );
 }

@@ -19,28 +19,31 @@ export type Attempt =
       readonly question: 0 | 1;
       readonly answer: Choice | null;
     }
-  | { readonly step: "reward"; readonly guess: Choice; readonly stars: Stars };
+  | { readonly step: "reward"; readonly guess: Choice; readonly missions: Missions };
 
 export type Move =
   | { readonly type: "pick"; readonly choice: Choice }
   | { readonly type: "mission"; readonly index: Choice }
   | { readonly type: "next"; readonly storyCards: number }
   | { readonly type: "back" }
-  | { readonly type: "restart" };
+  // From the reward straight back to the lab, for the missing stars or for fun.
+  | { readonly type: "lab" };
 
 export const START: Attempt = { step: "guess", guess: null };
-const NO_MISSIONS: Missions = [false, false, false];
+export const NO_MISSIONS: Missions = [false, false, false];
 
-// One star per mission. Finishing without one still earns a star, so a child
-// who cannot work the lab is never stuck.
-export function starsFor(missions: Missions): Stars {
+// One star per mission, and a badge needs at least one.
+export function starsFor(missions: Missions): 0 | Stars {
   const done = missions.filter(Boolean).length;
-  return done >= 3 ? 3 : done === 2 ? 2 : 1;
+  return done >= 3 ? 3 : done === 2 ? 2 : done === 1 ? 1 : 0;
+}
+
+export function missionsOf(attempt: Attempt): Missions {
+  return attempt.step === "guess" ? NO_MISSIONS : attempt.missions;
 }
 
 // A move that makes no sense now returns the same attempt.
 export function advance(attempt: Attempt, move: Move): Attempt {
-  if (move.type === "restart") return START;
   switch (attempt.step) {
     case "guess":
       if (move.type === "pick") return { step: "guess", guess: move.choice };
@@ -68,9 +71,10 @@ export function advance(attempt: Attempt, move: Move): Attempt {
       if (move.type === "next" && attempt.answer !== null)
         return attempt.question === 0
           ? { ...attempt, question: 1, answer: null }
-          : { step: "reward", guess: attempt.guess, stars: starsFor(attempt.missions) };
+          : { step: "reward", guess: attempt.guess, missions: attempt.missions };
       return attempt;
     case "reward":
+      if (move.type === "lab") return { ...attempt, step: "play" };
       return attempt;
     default: {
       const exhaustive: never = attempt;
@@ -89,14 +93,16 @@ export function isChoice(value: unknown): value is Choice {
   return value === 0 || value === 1 || value === 2;
 }
 
+export function parseMissions(value: unknown): Missions {
+  return Array.isArray(value) ? [value[0] === true, value[1] === true, value[2] === true] : NO_MISSIONS;
+}
+
 // Reads a saved attempt. Anything unclear means there is nothing to continue.
 // A reward is never saved, because finishing clears the attempt.
 export function parseAttempt(value: unknown): Attempt | null {
   const { step, guess, missions, card, question, answer } = asRecord(value);
   if (!isChoice(guess)) return null;
-  const done: Missions = Array.isArray(missions)
-    ? [missions[0] === true, missions[1] === true, missions[2] === true]
-    : NO_MISSIONS;
+  const done = parseMissions(missions);
   switch (step) {
     case "guess":
       return { step, guess };

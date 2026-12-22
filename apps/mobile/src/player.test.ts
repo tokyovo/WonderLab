@@ -14,7 +14,8 @@ describe("player", () => {
     const prove = play([next, next, next, next, next], cards);
     expect(prove).toMatchObject({ step: "prove", question: 0, answer: null });
     const reward = play([{ type: "pick", choice: 0 }, next, { type: "pick", choice: 2 }, next], prove);
-    expect(reward).toEqual({ step: "reward", guess: 1, stars: 2 });
+    expect(reward).toEqual({ step: "reward", guess: 1, missions: [true, false, true] });
+    expect(advance(reward, { type: "lab" })).toEqual({ step: "play", guess: 1, missions: [true, false, true] });
   });
 
   it("waits for a guess, and for each answer", () => {
@@ -30,8 +31,8 @@ describe("player", () => {
     expect(play([{ type: "back" }, { type: "back" }], cards)).toEqual({ step: "play", guess: 0, missions: [true, false, false] });
   });
 
-  it("gives one star for finishing and one more for each extra mission", () => {
-    expect(starsFor([false, false, false])).toBe(1);
+  it("gives one star for each mission", () => {
+    expect(starsFor([false, false, false])).toBe(0);
     expect(starsFor([true, false, false])).toBe(1);
     expect(starsFor([true, false, true])).toBe(2);
     expect(starsFor([true, true, true])).toBe(3);
@@ -54,7 +55,7 @@ describe("player", () => {
       card: 0,
     });
     expect(parseAttempt({ step: "play" })).toBeNull();
-    expect(parseAttempt({ step: "reward", guess: 1, stars: 3 })).toBeNull();
+    expect(parseAttempt({ step: "reward", guess: 1, missions: [true, true, true] })).toBeNull();
     expect(parseAttempt(null)).toBeNull();
   });
 });

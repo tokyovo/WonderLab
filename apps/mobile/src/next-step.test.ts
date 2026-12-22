@@ -10,6 +10,8 @@ const wonders = [rocket, moon, ice].flatMap((slug) => WONDERS.find((wonder) => w
 const without = (locked: string) => (slug: string) => slug !== locked;
 const anyOpen = () => true;
 
+const won = { guess: 0, missions: [true, false, false] } as const;
+
 describe("next step", () => {
   it("continues first, then today's wonder, then something new", () => {
     const attempt = { step: "play", guess: 1, missions: [false, false, false] } as const;
@@ -17,7 +19,7 @@ describe("next step", () => {
     const base = { dailySlug: ice, wonders, isOpen: anyOpen };
     expect(nextStep({ ...base, progress: begun })).toMatchObject({ kind: "continue", wonder: { slug: moon } });
     expect(nextStep({ ...base, progress: EMPTY_PROGRESS })).toMatchObject({ kind: "today", wonder: { slug: ice } });
-    expect(nextStep({ ...base, progress: finishWonder(EMPTY_PROGRESS, ice, 1, 1) })).toMatchObject({ kind: "new", wonder: { slug: rocket } });
+    expect(nextStep({ ...base, progress: finishWonder(EMPTY_PROGRESS, ice, won, 1) })).toMatchObject({ kind: "new", wonder: { slug: rocket } });
   });
 
   it("never suggests a locked wonder", () => {
@@ -27,9 +29,13 @@ describe("next step", () => {
   });
 
   it("asks for more stars, then offers today's story", () => {
-    let progress = [rocket, moon, ice].reduce((all, slug) => finishWonder(all, slug, 3, 1), EMPTY_PROGRESS);
+    let progress = [rocket, moon, ice].reduce((all, slug) => finishWonder(all, slug, { ...won, missions: [true, true, true] }, 1), EMPTY_PROGRESS);
     expect(nextStep({ progress, dailySlug: moon, wonders, isOpen: anyOpen })).toEqual({ kind: "read", slug: moon });
-    progress = { ...progress, finished: [{ slug: rocket, stars: 3 }, { slug: moon, stars: 1 }, { slug: ice, stars: 2 }] };
+    progress = { ...progress, finished: [
+        { slug: rocket, guess: 0, missions: [true, true, true] },
+        { slug: moon, guess: 0, missions: [false, true, false] },
+        { slug: ice, guess: 0, missions: [true, true, false] },
+      ] };
     expect(nextStep({ progress, dailySlug: ice, wonders, isOpen: anyOpen })).toMatchObject({ kind: "stars", wonder: { slug: moon } });
   });
 });
