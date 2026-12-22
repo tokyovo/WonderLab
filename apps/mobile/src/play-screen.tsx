@@ -280,17 +280,7 @@ function LabStep({
           );
         })}
       </View>
-      <View
-        style={{
-          borderRadius: RADIUS.md,
-          borderWidth: theme.highContrast ? 2 : 0,
-          borderColor: theme.palette.ink,
-          backgroundColor: theme.palette.card,
-          padding: SPACE.md,
-        }}
-      >
-        <LabView lab={wonder.lab} locale={locale} accent={world.deep} onMission={onMission} />
-      </View>
+      <LabView lab={wonder.lab} locale={locale} accent={world.deep} onMission={onMission} />
     </View>
   );
 }
@@ -523,8 +513,9 @@ function Footer({ wonder, attempt, onNext }: { wonder: Wonder; attempt: Attempt;
     case "guess":
       return <FooterButton label={attempt.guess === null ? t.pickFirst : t.letsFindOut} disabled={attempt.guess === null} onPress={onNext} />;
     case "play": {
-      const won = attempt.missions.some(Boolean);
-      return <FooterButton label={won ? t.findOutWhy : stuck ? t.missionSkip : t.missionFirst} disabled={!won && !stuck} onPress={onNext} />;
+      // The mission list can be off screen, so the button counts the stars too.
+      const won = attempt.missions.filter(Boolean).length;
+      return <FooterButton label={won ? `${"⭐".repeat(won)} ${t.findOutWhy}` : stuck ? t.missionSkip : t.missionFirst} disabled={!won && !stuck} spoken={won ? `${t.findOutWhy}, ${fill(t.starsLabel, { n: won })}` : undefined} onPress={onNext} />;
     }
     case "discover":
       return <FooterButton label={attempt.card < wonder.story.length ? t.next : t.proveNow} disabled={false} onPress={onNext} />;
@@ -555,10 +546,10 @@ function useStuck(watching: boolean): boolean {
   return stuck;
 }
 
-function FooterButton({ label, disabled, onPress }: { label: string; disabled: boolean; onPress: () => void }) {
+function FooterButton({ label, spoken, disabled, onPress }: { label: string; spoken?: string | undefined; disabled: boolean; onPress: () => void }) {
   return (
     <View style={{ paddingHorizontal: SPACE.lg, paddingBottom: SPACE.md, paddingTop: SPACE.sm }}>
-      <BigButton testID="play-next" label={label} disabled={disabled} onPress={onPress} />
+      <BigButton testID="play-next" label={label} accessibilityLabel={spoken} disabled={disabled} onPress={onPress} />
     </View>
   );
 }

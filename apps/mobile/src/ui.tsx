@@ -171,7 +171,7 @@ export function BigButton({
         {
           backgroundColor: disabled ? off : palette.sun,
           borderColor: palette.sunInk,
-          borderBottomColor: disabled ? off : theme.highContrast ? palette.sunInk : "#D99A0B",
+          borderBottomColor: theme.highContrast ? palette.sunInk : disabled ? off : "#D99A0B",
           borderWidth: theme.highContrast ? 2 : 0,
           borderBottomWidth: 5,
           transform: [{ translateY: pressed ? 3 : 0 }],
