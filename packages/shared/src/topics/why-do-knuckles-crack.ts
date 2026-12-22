@@ -254,14 +254,14 @@ export const whyDoKnucklesCrack = defineTopic({
       kids: {
         title: "Tại sao bẻ ngón tay lại kêu rắc rắc?",
         dek: "Tiếng rắc đến từ một bọt khí xuất hiện trong chất lỏng trơn bên trong khớp ngón tay.",
-        body: "Có người gập hay kéo ngón tay một cái là nghe “rắc”. Bên trong ngón tay đã xảy ra chuyện gì nhỉ?\n\nĐốt ngón tay của con có các khớp, là chỗ hai xương gặp nhau để ngón tay co duỗi được. Mỗi khớp được bọc trong một chiếc túi nhỏ gọi là bao khớp. Trong túi có một thứ chất lỏng trơn giúp xương trượt êm, giống như dầu tra xích xe đạp. Chất lỏng ấy giấu sẵn khí bên trong, y như chai nước có ga giấu bọt cho đến lúc mở nắp.\n\nKhi ngón tay bị kéo hay gập mạnh, chiếc túi giãn ra và bên trong bỗng rộng hơn. Một bọt khí hiện ra thật nhanh, và mình nghe tiếng rắc. Các nhà khoa học vẫn còn tranh luận xem tiếng kêu đến từ lúc bọt khí hình thành hay lúc nó xẹp đi một phần. Bẻ xong rồi, phải đợi chừng 20 phút thì khớp ấy mới kêu lại được.\n\nNhiều người nghĩ bẻ tay nhiều thì về già sẽ đau khớp. Các nghiên cứu chưa thấy điều đó. Nhưng con đừng bao giờ kéo ngón tay của người khác nhé, và nếu khớp nào bị đau hay sưng thì hãy nói ngay với người lớn.",
+        body: "Có người gập hay kéo ngón tay một cái là nghe “rắc”. Bên trong ngón tay đã xảy ra chuyện gì nhỉ?\n\nNgón tay của bạn có các khớp, là chỗ hai xương gặp nhau để ngón tay co duỗi được. Mỗi khớp được bọc trong một chiếc túi nhỏ gọi là bao khớp. Trong túi có một thứ chất lỏng trơn giúp xương trượt êm, giống như dầu tra xích xe đạp. Chất lỏng ấy giấu sẵn khí bên trong, y như chai nước có ga giấu bọt cho đến lúc mở nắp.\n\nKhi ngón tay bị kéo hay gập mạnh, chiếc túi giãn ra và bên trong bỗng rộng hơn. Một bọt khí hiện ra thật nhanh, và mình nghe tiếng rắc. Các nhà khoa học vẫn còn tranh luận xem tiếng kêu đến từ lúc bọt khí hình thành hay lúc nó xẹp đi một phần. Bẻ xong rồi, phải đợi chừng 20 phút thì khớp ấy mới kêu lại được.\n\nNhiều người nghĩ bẻ tay nhiều thì về già sẽ đau khớp. Các nghiên cứu chưa thấy điều đó. Nhưng bạn đừng bao giờ kéo ngón tay của người khác nhé, và nếu khớp nào bị đau hay sưng thì hãy nói ngay với người lớn.",
         keyTakeaways: [
           "Mỗi khớp ngón tay được bọc trong một túi chứa chất lỏng trơn.",
           "Kéo khớp làm một bọt khí hiện ra trong chất lỏng, và thế là có tiếng rắc.",
           "Bẻ tay chưa được chứng minh là gây đau khớp, nhưng khớp bị đau thì cần người lớn giúp.",
         ],
         didYouKnow:
-          "Mỗi bàn tay của con có 14 khớp ngón. Hai bàn tay là 28 chỗ giúp ngón tay co duỗi, ngọ nguậy.",
+          "Mỗi bàn tay của bạn có 14 khớp ngón. Hai bàn tay là 28 chỗ giúp ngón tay co duỗi, ngọ nguậy.",
         quiz: {
           question: "Tiếng rắc ở khớp ngón tay từ đâu mà có?",
           choices: [
@@ -283,8 +283,8 @@ export const whyDoKnucklesCrack = defineTopic({
           ],
           steps: [
             "Nhúng ướt núm hút một chút rồi ấn thật phẳng lên mặt nhẵn.",
-            "Từ từ kéo thẳng ra. Con thấy nó bám chặt chưa? Lớp nước và áp suất thấp dưới núm hút đang níu lại.",
-            "Cứ kéo tiếp cho đến khi nó bật ra. Bốp! Khớp ngón tay cũng hơi giống vậy: hai mặt nhẵn có chất lỏng ở giữa, bám chặt cho tới khi đột ngột tách rời. Đây chỉ là mô hình thôi, nên con đừng kéo ngón tay của ai cả nhé.",
+            "Từ từ kéo thẳng ra. Bạn thấy nó bám chặt chưa? Lớp nước và áp suất thấp dưới núm hút đang níu lại.",
+            "Cứ kéo tiếp cho đến khi nó bật ra. Bốp! Khớp ngón tay cũng hơi giống vậy: hai mặt nhẵn có chất lỏng ở giữa, bám chặt cho tới khi đột ngột tách rời. Đây chỉ là mô hình thôi, nên bạn đừng kéo ngón tay của ai cả nhé.",
           ],
         },
       },

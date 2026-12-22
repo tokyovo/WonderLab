@@ -19,7 +19,7 @@ export const whyIceFloats = defineWonder({
       materials: [
         { name: t("Ice", "Băng"), kgPerM3: 917, color: "#E8F7FF" },
         { name: t("Wood", "Gỗ"), kgPerM3: 600, color: "#B08968" },
-        { name: t("Rock", "Đá"), kgPerM3: 2700, color: "#7D8597" },
+        { name: t("Rock", "Đá tảng"), kgPerM3: 2700, color: "#7D8597" },
       ],
       cargo: { name: t("penguin", "chim cánh cụt"), icon: "🐧", kg: 30 },
       start: { material: 0, cubicMetres: 2, cargo: 1 },
@@ -38,7 +38,7 @@ export const whyIceFloats = defineWonder({
   ],
   prove: [
     {
-      question: t("Rock is much heavier than the same amount of water. What does a rock raft do?", "Đá nặng hơn nhiều so với cùng thể tích nước. Bè bằng đá sẽ thế nào?"),
+      question: t("Rock is much heavier than the same amount of water. What does a rock raft do?", "Đá tảng nặng hơn nhiều so với cùng thể tích nước. Bè bằng đá tảng sẽ thế nào?"),
       choices: [t("Floats high", "Nổi cao"), t("Sinks", "Chìm"), t("Floats just below the top", "Lơ lửng ngay dưới mặt nước")],
       correct: 1,
       why: t("The water it pushes aside weighs less than the rock, so the sea can't hold it up.", "Phần nước bị đẩy ra nhẹ hơn khối đá, nên biển không nâng nổi."),
@@ -51,7 +51,7 @@ export const whyIceFloats = defineWonder({
     },
   ],
   badge: t("Iceberg Captain", "Thuyền trưởng băng trôi"),
-  together: t("Drop an ice cube in a glass of water together. How much of it pokes out?", "Cùng thả một viên đá vào cốc nước. Bao nhiêu phần nhô lên trên?"),
+  together: t("Drop an ice cube in a glass of water together. How much of it pokes out?", "Cùng thả một viên nước đá vào cốc nước. Bao nhiêu phần nhô lên trên?"),
   sources: [
     { title: "NSIDC: Science of Sea Ice", url: "https://nsidc.org/learn/parts-cryosphere/sea-ice/science-sea-ice" },
     { title: "USGS: Water Density", url: "https://www.usgs.gov/special-topics/water-science-school/science/water-density" },

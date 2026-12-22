@@ -59,7 +59,7 @@ export const whyStarsTwinkle = defineWonder({
       why: t("Low in the sky, its light has to cross much more air.", "Khi ở thấp, ánh sáng của nó phải xuyên qua nhiều không khí hơn hẳn."),
     },
   ],
-  badge: t("Star Calmer", "Người dỗ yên vì sao"),
+  badge: t("Star Calmer", "Người giữ yên vì sao"),
   together: t("On a clear night, find a star high up and one low down. Which twinkles more? Then hunt for a bright dot that does not twinkle.", "Vào đêm trời quang, tìm một ngôi sao trên cao và một ngôi sao dưới thấp. Ngôi nào nhấp nháy hơn? Rồi cùng tìm một đốm sáng không nhấp nháy."),
   sources: [
     { title: "NASA: Why Have a Telescope in Space?", url: "https://science.nasa.gov/mission/hubble/overview/why-have-a-telescope-in-space/" },

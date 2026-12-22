@@ -39,10 +39,10 @@ export const whyMarsIsRed = defineTopic({
   vocabulary: [
     {
       id: "iron-oxide",
-      term: { en: "iron oxide", vi: "oxit sắt" },
+      term: { en: "iron oxide", vi: "oxide sắt" },
       explanation: {
         en: "A compound of iron and oxygen. Rust is a familiar example, and many iron oxides are red, orange, or brown.",
-        vi: "Hợp chất của sắt và oxy. Gỉ sắt là ví dụ quen thuộc, và nhiều loại oxit sắt có màu đỏ, cam hoặc nâu.",
+        vi: "Hợp chất của sắt và oxygen. Gỉ sắt là ví dụ quen thuộc, và nhiều loại oxide sắt có màu đỏ, cam hoặc nâu.",
       },
     },
     {
@@ -50,7 +50,7 @@ export const whyMarsIsRed = defineTopic({
       term: { en: "basalt", vi: "đá bazan" },
       explanation: {
         en: "A dark volcanic rock that forms when lava cools. Much of the Martian crust is made of it.",
-        vi: "Loại đá núi lửa sẫm màu, hình thành khi dung nham nguội đi. Phần lớn vỏ sao Hỏa được tạo nên từ loại đá này.",
+        vi: "Loại đá núi lửa sẫm màu, hình thành khi dung nham nguội đi. Phần lớn vỏ Sao Hỏa được tạo nên từ loại đá này.",
       },
     },
     {
@@ -58,7 +58,7 @@ export const whyMarsIsRed = defineTopic({
       term: { en: "dust storm", vi: "bão bụi" },
       explanation: {
         en: "Strong winds that lift dust high into the air. On Mars, a few grow large enough to cover the whole planet.",
-        vi: "Gió mạnh cuốn bụi bay lên cao. Trên sao Hỏa, có những trận lớn đến mức phủ kín cả hành tinh.",
+        vi: "Gió mạnh cuốn bụi bay lên cao. Trên Sao Hỏa, có những trận lớn đến mức phủ kín cả hành tinh.",
       },
     },
     {
@@ -66,7 +66,7 @@ export const whyMarsIsRed = defineTopic({
       term: { en: "hematite", vi: "hematit" },
       explanation: {
         en: "A common iron oxide with no water in it. As a fine powder it is red. As large crystals it looks dark gray.",
-        vi: "Một loại oxit sắt phổ biến, không chứa nước. Ở dạng bột mịn nó có màu đỏ, còn khi thành tinh thể lớn thì lại xám sẫm.",
+        vi: "Một loại oxide sắt phổ biến, không chứa nước. Ở dạng bột mịn nó có màu đỏ, còn khi thành tinh thể lớn thì lại xám sẫm.",
       },
     },
     {
@@ -103,7 +103,7 @@ export const whyMarsIsRed = defineTopic({
         "Mars is coated in fine dust that contains oxidised iron, a close cousin of the rust on an old nail.",
     },
     vi: {
-      question: "Đoán trước: điều gì làm sao Hỏa có màu đỏ?",
+      question: "Đoán trước: điều gì làm Sao Hỏa có màu đỏ?",
       choices: [
         "Dung nham nóng rực phủ khắp bề mặt",
         "Cây cối màu đỏ mọc khắp nơi",
@@ -121,9 +121,9 @@ export const whyMarsIsRed = defineTopic({
       "Why might scientists want to bring a scoop of Martian dust back to Earth?",
     ],
     vi: [
-      "Con đã thấy thứ gì bị gỉ chưa, như chiếc đinh cũ hay cánh cổng sắt? Nó giống sao Hỏa ở điểm nào?",
-      "Nếu đứng trên sao Hỏa lúc hoàng hôn, mình sẽ thấy bầu trời có những màu gì?",
-      "Vì sao các nhà khoa học lại muốn mang một nắm bụi sao Hỏa về Trái Đất?",
+      "Con đã thấy thứ gì bị gỉ chưa, như chiếc đinh cũ hay cánh cổng sắt? Nó giống Sao Hỏa ở điểm nào?",
+      "Nếu đứng trên Sao Hỏa lúc hoàng hôn, mình sẽ thấy bầu trời có những màu gì?",
+      "Vì sao các nhà khoa học lại muốn mang một nắm bụi Sao Hỏa về Trái Đất?",
     ],
   },
   content: {
@@ -131,7 +131,7 @@ export const whyMarsIsRed = defineTopic({
       kids: {
         title: "Why is Mars red?",
         dek: "Mars is covered in fine, rusty dust, the same color you see on an old iron nail.",
-        body: "On a clear night you might spot Mars as a small orange-red dot. In Vietnamese its name, sao Hỏa, means the fire star. But Mars is really a cold, dry desert. Its rocks have lots of iron in them, and some of that iron has rusted. Rust is what turns an old nail or gate red-brown.\n\nThe rusty part is mostly dust. Mars dust is finer than flour, and it covers almost everything like a blanket. Strong winds lift it high into the air. Sometimes a dust storm grows so big that it wraps around the whole planet!\n\nUnder the dust, many rocks are dark gray. When a rover drilled into a Martian rock, the powder that came out was gray, not red. So Mars is red on the outside, like a cake with a thin layer of red icing. The floating dust even changes the sky. On Mars, the daytime sky is a soft yellowy brown.",
+        body: "On a clear night you might spot Mars as a small orange-red dot. In Vietnamese its name, Sao Hỏa, means the fire star. But Mars is really a cold, dry desert. Its rocks have lots of iron in them, and some of that iron has rusted. Rust is what turns an old nail or gate red-brown.\n\nThe rusty part is mostly dust. Mars dust is finer than flour, and it covers almost everything like a blanket. Strong winds lift it high into the air. Sometimes a dust storm grows so big that it wraps around the whole planet!\n\nUnder the dust, many rocks are dark gray. When a rover drilled into a Martian rock, the powder that came out was gray, not red. So Mars is red on the outside, like a cake with a thin layer of red icing. The floating dust even changes the sky. On Mars, the daytime sky is a soft yellowy brown.",
         keyTakeaways: [
           "Mars dust has rusty iron in it, which makes it look red.",
           "Winds lift the dust, and some dust storms cover the whole planet.",
@@ -260,18 +260,18 @@ export const whyMarsIsRed = defineTopic({
     },
     vi: {
       kids: {
-        title: "Vì sao sao Hỏa có màu đỏ?",
+        title: "Vì sao Sao Hỏa có màu đỏ?",
         dek: "Sao Hỏa được phủ một lớp bụi mịn đã gỉ, có màu nâu đỏ giống chiếc đinh sắt cũ.",
-        body: "Vào một đêm trời quang, con có thể thấy sao Hỏa như một chấm nhỏ màu đỏ cam. Người ta gọi nó là sao Hỏa, nghĩa là ngôi sao lửa. Nhưng thật ra sao Hỏa là một sa mạc khô và lạnh cóng. Đất đá ở đó chứa rất nhiều sắt, và một phần sắt ấy đã bị gỉ. Gỉ chính là thứ làm chiếc đinh cũ hay cánh cổng sắt ngả sang màu nâu đỏ.\n\nPhần bị gỉ chủ yếu là bụi. Bụi sao Hỏa còn mịn hơn cả bột mì, phủ lên gần như mọi thứ như một tấm chăn. Gió mạnh cuốn bụi bay lên thật cao. Có những trận bão bụi lớn đến mức bao trùm cả hành tinh!\n\nBên dưới lớp bụi, nhiều tảng đá lại có màu xám sẫm. Khi một chiếc xe tự hành khoan vào đá sao Hỏa, bột đá bên trong có màu xám chứ không đỏ. Vậy là sao Hỏa chỉ đỏ ở bên ngoài, giống chiếc bánh phủ một lớp kem đỏ mỏng. Bụi bay lơ lửng còn làm đổi màu cả bầu trời. Ban ngày, trời trên sao Hỏa có màu vàng nâu dịu.",
+        body: "Vào một đêm trời quang, bạn có thể thấy Sao Hỏa như một chấm nhỏ màu đỏ cam. Người ta gọi nó là Sao Hỏa, nghĩa là ngôi sao lửa. Nhưng thật ra Sao Hỏa là một sa mạc khô và lạnh cóng. Đất đá ở đó chứa rất nhiều sắt, và một phần sắt ấy đã bị gỉ. Gỉ chính là thứ làm chiếc đinh cũ hay cánh cổng sắt ngả sang màu nâu đỏ.\n\nPhần bị gỉ chủ yếu là bụi. Bụi Sao Hỏa còn mịn hơn cả bột mì, phủ lên gần như mọi thứ như một tấm chăn. Gió mạnh cuốn bụi bay lên thật cao. Có những trận bão bụi lớn đến mức bao trùm cả hành tinh!\n\nBên dưới lớp bụi, nhiều tảng đá lại có màu xám sẫm. Khi một chiếc xe tự hành khoan vào đá Sao Hỏa, bột đá bên trong có màu xám chứ không đỏ. Vậy là Sao Hỏa chỉ đỏ ở bên ngoài, giống chiếc bánh phủ một lớp kem đỏ mỏng. Bụi bay lơ lửng còn làm đổi màu cả bầu trời. Ban ngày, trời trên Sao Hỏa có màu vàng nâu dịu.",
         keyTakeaways: [
-          "Bụi sao Hỏa có sắt đã bị gỉ nên trông màu đỏ.",
+          "Bụi Sao Hỏa có sắt đã bị gỉ nên trông màu đỏ.",
           "Gió cuốn bụi lên cao, có trận bão bụi phủ kín cả hành tinh.",
-          "Dưới lớp bụi đỏ, nhiều tảng đá sao Hỏa có màu xám sẫm.",
+          "Dưới lớp bụi đỏ, nhiều tảng đá Sao Hỏa có màu xám sẫm.",
         ],
         didYouKnow:
           "Thỉnh thoảng một cơn gió may mắn thổi sạch bụi trên tấm pin mặt trời của xe tự hành, giúp xe bỗng có thêm điện để chạy tiếp.",
         quiz: {
-          question: "Điều gì làm bụi trên sao Hỏa có màu đỏ?",
+          question: "Điều gì làm bụi trên Sao Hỏa có màu đỏ?",
           choices: [
             "Sơn đỏ do rô-bốt để lại",
             "Sắt trong bụi đã bị gỉ",
@@ -279,12 +279,12 @@ export const whyMarsIsRed = defineTopic({
           ],
           correctIndex: 1,
           explanation:
-            "Sắt trong bụi sao Hỏa đã kết hợp với oxy, giống như lớp gỉ trên chiếc đinh cũ.",
+            "Sắt trong bụi Sao Hỏa đã kết hợp với oxygen, giống như lớp gỉ trên chiếc đinh cũ.",
         },
         previewQuestion:
-          "Đoán xem: nếu phủi lớp bụi đỏ trên sao Hỏa đi, đá bên dưới sẽ có màu gì?",
+          "Đoán xem: nếu phủi lớp bụi đỏ trên Sao Hỏa đi, đá bên dưới sẽ có màu gì?",
         tryAtHome: {
-          title: "Làm khay mặt đất sao Hỏa",
+          title: "Làm khay mặt đất Sao Hỏa",
           materials: [
             "Một cái khay hoặc đĩa màu sẫm",
             "Một thìa bột quế",
@@ -294,28 +294,28 @@ export const whyMarsIsRed = defineTopic({
           steps: [
             "Đặt khay lên mấy tờ báo cũ. Cùng bố mẹ rây một lớp bột quế thật mỏng lên khay, đến khi cả khay ngả màu nâu đỏ.",
             "Cho ô tô đồ chơi chạy ngang qua khay. Nhìn vệt bánh xe xem, màu gì lộ ra?",
-            "Bánh xe gạt lớp bụi mỏng sang hai bên, để lộ mặt khay sẫm màu bên dưới. Vệt bánh xe tự hành trên sao Hỏa cũng y như vậy.",
+            "Bánh xe gạt lớp bụi mỏng sang hai bên, để lộ mặt khay sẫm màu bên dưới. Vệt bánh xe tự hành trên Sao Hỏa cũng y như vậy.",
             "Đừng thổi hay hít bột quế nhé, vì nó làm cay mắt và mũi.",
           ],
         },
       },
       explorer: {
         title: "Bụi gỉ sắt và bầu trời màu kẹo bơ",
-        dek: "Một lớp bụi mịn giàu sắt, được gió sao Hỏa cuốn đi khắp nơi, tô màu cho cả mặt đất lẫn bầu trời.",
-        body: "Sao Hỏa được tạo nên phần lớn từ đá bazan, một loại đá núi lửa xám sẫm chứa nhiều sắt. Qua hàng tỉ năm, một phần sắt ấy đã phản ứng và biến thành oxit sắt, cùng họ với gỉ sắt. Thiên thạch va chạm, gió thổi và chênh lệch nhiệt độ lớn giữa ngày và đêm đã nghiền vụn lớp vật liệu gỉ ấy thành thứ bụi mịn hơn bột mì. Lớp bụi này phủ lên phần lớn hành tinh, nhưng ở nhiều nơi nó rất mỏng. Xe tự hành chỉ cần cào hay khoan sâu vài xăng-ti-mét là thường gặp đá sẫm màu hơn.\n\nGió mang bụi đi khắp nơi. Những cơn lốc bụi nhỏ xoay tròn băng qua các đồng bằng, và cứ vài năm sao Hỏa lại có thể có một trận bão lớn dần cho tới khi bụi che gần kín cả hành tinh. Năm 2018, một trận bão như thế đã chắn gần hết ánh nắng, khiến xe tự hành Opportunity, vốn chạy bằng pin mặt trời, cạn điện và không bao giờ tỉnh lại nữa.\n\nVì không khí loãng của sao Hỏa lúc nào cũng có bụi, bầu trời ban ngày ở đó có màu vàng nâu như kẹo bơ. Bụi hấp thụ ánh sáng xanh lam và tán xạ ánh sáng ngả đỏ ra xung quanh. Đến hoàng hôn thì có chuyện lạ: quầng sáng quanh Mặt Trời lại chuyển sang màu xanh lam. Hạt bụi có kích thước vừa khéo để hắt ánh sáng xanh về phía trước, gần đúng hướng ánh nắng đang đi tới. Vì thế, khi nhìn về phía Mặt Trời lặn, mình sẽ thấy một vầng sáng xanh. Bầu trời Trái Đất thì khác, vì ở đây chính các phân tử khí nhỏ xíu mới là thứ tán xạ ánh sáng nhiều nhất.",
+        dek: "Một lớp bụi mịn giàu sắt, được gió Sao Hỏa cuốn đi khắp nơi, tô màu cho cả mặt đất lẫn bầu trời.",
+        body: "Sao Hỏa được tạo nên phần lớn từ đá bazan, một loại đá núi lửa xám sẫm chứa nhiều sắt. Qua hàng tỉ năm, một phần sắt ấy đã phản ứng và biến thành oxide sắt, cùng họ với gỉ sắt. Thiên thạch va chạm, gió thổi và chênh lệch nhiệt độ lớn giữa ngày và đêm đã nghiền vụn lớp vật liệu gỉ ấy thành thứ bụi mịn hơn bột mì. Lớp bụi này phủ lên phần lớn hành tinh, nhưng ở nhiều nơi nó rất mỏng. Xe tự hành chỉ cần cào hay khoan sâu vài xăng-ti-mét là thường gặp đá sẫm màu hơn.\n\nGió mang bụi đi khắp nơi. Những cơn lốc bụi nhỏ xoay tròn băng qua các đồng bằng, và cứ vài năm Sao Hỏa lại có thể có một trận bão lớn dần cho tới khi bụi che gần kín cả hành tinh. Năm 2018, một trận bão như thế đã chắn gần hết ánh nắng, khiến xe tự hành Opportunity, vốn chạy bằng pin mặt trời, cạn điện và không bao giờ tỉnh lại nữa.\n\nVì không khí loãng của Sao Hỏa lúc nào cũng có bụi, bầu trời ban ngày ở đó có màu vàng nâu như kẹo bơ. Bụi hấp thụ ánh sáng xanh lam và tán xạ ánh sáng ngả đỏ ra xung quanh. Đến hoàng hôn thì có chuyện lạ: quầng sáng quanh Mặt Trời lại chuyển sang màu xanh lam. Hạt bụi có kích thước vừa khéo để hắt ánh sáng xanh về phía trước, gần đúng hướng ánh nắng đang đi tới. Vì thế, khi nhìn về phía Mặt Trời lặn, mình sẽ thấy một vầng sáng xanh. Bầu trời Trái Đất thì khác, vì ở đây chính các phân tử khí nhỏ xíu mới là thứ tán xạ ánh sáng nhiều nhất.",
         keyTakeaways: [
-          "Sắc đỏ của sao Hỏa đến từ oxit sắt trong một lớp bụi rất mịn và mỏng.",
-          "Dưới lớp bụi, phần lớn sao Hỏa là đá bazan xám sẫm.",
-          "Bụi trong không khí làm ban ngày trên sao Hỏa có màu kẹo bơ, còn hoàng hôn thì xanh.",
+          "Sắc đỏ của Sao Hỏa đến từ oxide sắt trong một lớp bụi rất mịn và mỏng.",
+          "Dưới lớp bụi, phần lớn Sao Hỏa là đá bazan xám sẫm.",
+          "Bụi trong không khí làm ban ngày trên Sao Hỏa có màu kẹo bơ, còn hoàng hôn thì xanh.",
         ],
         didYouKnow:
-          "Đất đỏ bazan ở Tây Nguyên cũng có màu đỏ nhờ sắt. Đá bazan núi lửa bị phong hóa rất lâu trong khí hậu nóng ẩm, và sắt trong đá biến thành oxit sắt màu đỏ.",
+          "Đất đỏ bazan ở Tây Nguyên cũng có màu đỏ nhờ sắt. Đá bazan núi lửa bị phong hóa rất lâu trong khí hậu nóng ẩm, và sắt trong đá biến thành oxide sắt màu đỏ.",
         quiz: {
-          question: "Quầng sáng quanh Mặt Trời lúc hoàng hôn trên sao Hỏa có màu gì?",
+          question: "Quầng sáng quanh Mặt Trời lúc hoàng hôn trên Sao Hỏa có màu gì?",
           choices: ["Xanh lam", "Xanh lá tươi", "Đỏ thẫm"],
           correctIndex: 0,
           explanation:
-            "Bụi mịn hắt ánh sáng xanh về phía trước, gần hướng Mặt Trời, nên hoàng hôn trên sao Hỏa có quầng xanh.",
+            "Bụi mịn hắt ánh sáng xanh về phía trước, gần hướng Mặt Trời, nên hoàng hôn trên Sao Hỏa có quầng xanh.",
         },
         previewQuestion: "Sao Hỏa màu đỏ, vậy tại sao hoàng hôn ở đó lại xanh?",
         tryAtHome: {
@@ -331,23 +331,23 @@ export const whyMarsIsRed = defineTopic({
             "Cùng người lớn đeo găng tay, rồi đặt mỗi miếng bùi nhùi thép vào một cốc.",
             "Để một miếng khô. Rưới vài thìa nước muối lên miếng còn lại.",
             "Mỗi ngày xem hai cốc một lần, trong ba ngày. Miếng nào ngả màu nâu cam trước?",
-            "Nước làm sắt gỉ nhanh hơn rất nhiều. Một số nhà khoa học cho rằng bụi sao Hỏa đã gỉ khi nơi đó còn nước lỏng, nhưng ý tưởng này vẫn đang được kiểm chứng. Nhớ rửa tay sau khi làm xong.",
+            "Nước làm sắt gỉ nhanh hơn rất nhiều. Một số nhà khoa học cho rằng bụi Sao Hỏa đã gỉ khi nơi đó còn nước lỏng, nhưng ý tưởng này vẫn đang được kiểm chứng. Nhớ rửa tay sau khi làm xong.",
           ],
         },
       },
       adult: {
-        title: "Điều gì đã nhuộm đỏ sao Hỏa, và từ bao giờ?",
-        dek: "Một lớp bụi oxit sắt mỏng tô màu cho cả hành tinh. Một nghiên cứu năm 2025 đã mở lại câu hỏi sắt ấy bị gỉ như thế nào.",
-        body: "Sao Hỏa trông đỏ vì phần lớn bề mặt được phủ một lớp bụi mịn giàu sắt đã bị oxy hóa. Lớp vỏ núi lửa của hành tinh này là đá bazan nhiều sắt, và theo thời gian một phần sắt ấy đã kết hợp với oxy thành oxit sắt, cùng họ với gỉ sắt. Va chạm thiên thạch, gió và chênh lệch nhiệt độ ngày đêm rất lớn đã bào mòn vật liệu ấy thành những hạt chỉ cỡ vài phần nghìn milimét. Gió lại trộn chúng đều đến mức bụi ở mọi điểm hạ cánh đều na ná nhau. Lớp phủ này thường khá mỏng. Vệt bánh xe tự hành, vệt lốc bụi và lỗ khoan đều để lộ mặt đất sẫm và xám hơn, còn những mảng tối nhìn thấy qua kính thiên văn phần lớn là nơi ít bụi sáng màu bám lại.\n\nBụi chẳng bao giờ lắng hẳn. Khí quyển sao Hỏa rất loãng, áp suất chưa bằng 1% áp suất ở mặt đất Trái Đất, nhưng gió và lốc bụi vẫn liên tục cuốn những hạt mịn lên. Bão bụi khu vực xảy ra thường xuyên, và cứ vài năm sao Hỏa lại có thể có một trận lan rộng đến mức phủ mờ cả hành tinh. Năm 1971, tàu Mariner 9 tới nơi thì thấy bề mặt gần như bị bụi che kín, còn trận bão năm 2018 đã khép lại sứ mệnh của xe tự hành Opportunity chạy bằng năng lượng mặt trời. Bụi lơ lửng cũng quyết định màu trời. Nó hấp thụ ánh sáng xanh lam và tán xạ các màu ấm, nên trời ban ngày có màu vàng nâu như kẹo bơ. Gần hoàng hôn thì ngược lại. Những hạt cỡ này hắt ánh sáng xanh chủ yếu về phía trước, trong một hình nón hẹp quanh Mặt Trời, nên Mặt Trời lặn được bao bọc trong một quầng xanh.\n\nSuốt nhiều thập kỷ, cách giải thích quen thuộc cho rằng sắc đỏ chủ yếu đến từ hematit, một loại oxit sắt không chứa nước trong cấu trúc, tồn tại ở dạng hạt cực mịn. Các phép đo từ tàu vũ trụ ít thấy dấu vết của nước trong các khoáng sắt của bụi, nên giả thuyết gỉ khô được ủng hộ. Theo đó, sắt bị gỉ dần dần qua phản ứng với bầu khí quyển loãng suốt hàng tỉ năm, phần lớn là sau khi sao Hỏa đã mất hết sông hồ.\n\nNăm 2025, Adomas Valantinas và cộng sự lập luận trên tạp chí Nature Communications rằng màu bụi khớp với ferrihydrit hơn. Ferrihydrit là một oxit sắt kết tinh kém, có chứa nước trong cấu trúc, và trên Trái Đất nó hình thành nhanh ở nơi sắt gặp nước mát. Nhóm nghiên cứu nghiền hỗn hợp khoáng sắt với bazan cho mịn như bụi, rồi so sánh với số liệu đo từ các tàu quỹ đạo và xe tự hành. Hỗn hợp ferrihydrit và bazan khớp nhất. Nếu họ đúng, phần lớn lớp gỉ trên sao Hỏa đã hình thành khi nước lỏng vẫn còn, và tồn tại đến nay vì sau đó hành tinh luôn lạnh và khô. Các nhà nghiên cứu khác lưu ý rằng nhiều hỗn hợp khác nhau có thể cho cùng một dấu hiệu ánh sáng, và bụi có lẽ chứa vài loại khoáng sắt cùng lúc. Đo mẫu đất sao Hỏa trong phòng thí nghiệm trên Trái Đất sẽ kiểm chứng được ý tưởng này, nếu một ngày nào đó mẫu được mang về.",
+        title: "Điều gì đã nhuộm đỏ Sao Hỏa, và từ bao giờ?",
+        dek: "Một lớp bụi oxide sắt mỏng tô màu cho cả hành tinh. Một nghiên cứu năm 2025 đã mở lại câu hỏi sắt ấy bị gỉ như thế nào.",
+        body: "Sao Hỏa trông đỏ vì phần lớn bề mặt được phủ một lớp bụi mịn giàu sắt đã bị oxy hóa. Lớp vỏ núi lửa của hành tinh này là đá bazan nhiều sắt, và theo thời gian một phần sắt ấy đã kết hợp với oxygen thành oxide sắt, cùng họ với gỉ sắt. Va chạm thiên thạch, gió và chênh lệch nhiệt độ ngày đêm rất lớn đã bào mòn vật liệu ấy thành những hạt chỉ cỡ vài phần nghìn milimét. Gió lại trộn chúng đều đến mức bụi ở mọi điểm hạ cánh đều na ná nhau. Lớp phủ này thường khá mỏng. Vệt bánh xe tự hành, vệt lốc bụi và lỗ khoan đều để lộ mặt đất sẫm và xám hơn, còn những mảng tối nhìn thấy qua kính thiên văn phần lớn là nơi ít bụi sáng màu bám lại.\n\nBụi chẳng bao giờ lắng hẳn. Khí quyển Sao Hỏa rất loãng, áp suất chưa bằng 1% áp suất ở mặt đất Trái Đất, nhưng gió và lốc bụi vẫn liên tục cuốn những hạt mịn lên. Bão bụi khu vực xảy ra thường xuyên, và cứ vài năm Sao Hỏa lại có thể có một trận lan rộng đến mức phủ mờ cả hành tinh. Năm 1971, tàu Mariner 9 tới nơi thì thấy bề mặt gần như bị bụi che kín, còn trận bão năm 2018 đã khép lại sứ mệnh của xe tự hành Opportunity chạy bằng năng lượng mặt trời. Bụi lơ lửng cũng quyết định màu trời. Nó hấp thụ ánh sáng xanh lam và tán xạ các màu ấm, nên trời ban ngày có màu vàng nâu như kẹo bơ. Gần hoàng hôn thì ngược lại. Những hạt cỡ này hắt ánh sáng xanh chủ yếu về phía trước, trong một hình nón hẹp quanh Mặt Trời, nên Mặt Trời lặn được bao bọc trong một quầng xanh.\n\nSuốt nhiều thập kỷ, cách giải thích quen thuộc cho rằng sắc đỏ chủ yếu đến từ hematit, một loại oxide sắt không chứa nước trong cấu trúc, tồn tại ở dạng hạt cực mịn. Các phép đo từ tàu vũ trụ ít thấy dấu vết của nước trong các khoáng sắt của bụi, nên giả thuyết gỉ khô được ủng hộ. Theo đó, sắt bị gỉ dần dần qua phản ứng với bầu khí quyển loãng suốt hàng tỉ năm, phần lớn là sau khi Sao Hỏa đã mất hết sông hồ.\n\nNăm 2025, Adomas Valantinas và cộng sự lập luận trên tạp chí Nature Communications rằng màu bụi khớp với ferrihydrit hơn. Ferrihydrit là một oxide sắt kết tinh kém, có chứa nước trong cấu trúc, và trên Trái Đất nó hình thành nhanh ở nơi sắt gặp nước mát. Nhóm nghiên cứu nghiền hỗn hợp khoáng sắt với bazan cho mịn như bụi, rồi so sánh với số liệu đo từ các tàu quỹ đạo và xe tự hành. Hỗn hợp ferrihydrit và bazan khớp nhất. Nếu họ đúng, phần lớn lớp gỉ trên Sao Hỏa đã hình thành khi nước lỏng vẫn còn, và tồn tại đến nay vì sau đó hành tinh luôn lạnh và khô. Các nhà nghiên cứu khác lưu ý rằng nhiều hỗn hợp khác nhau có thể cho cùng một dấu hiệu ánh sáng, và bụi có lẽ chứa vài loại khoáng sắt cùng lúc. Đo mẫu đất Sao Hỏa trong phòng thí nghiệm trên Trái Đất sẽ kiểm chứng được ý tưởng này, nếu một ngày nào đó mẫu được mang về.",
         keyTakeaways: [
-          "Một lớp bụi oxit sắt mỏng phủ khắp hành tinh tạo nên màu của sao Hỏa, bên dưới thường là đá bazan sẫm màu.",
+          "Một lớp bụi oxide sắt mỏng phủ khắp hành tinh tạo nên màu của Sao Hỏa, bên dưới thường là đá bazan sẫm màu.",
           "Bụi lơ lửng làm bầu trời ban ngày có màu kẹo bơ và tạo quầng xanh lúc hoàng hôn.",
           "Lớp gỉ chủ yếu là hematit hình thành trong điều kiện khô hay ferrihydrit hình thành nhờ nước, đến nay vẫn còn tranh cãi.",
         ],
         didYouKnow:
-          "Những mảng tối đổi theo mùa trên sao Hỏa từng khiến một số người quan sát tưởng đó là thảm thực vật lan rộng. Về sau, tàu vũ trụ cho thấy chính gió đã thổi lớp bụi sáng màu lúc phủ lên, lúc cuốn khỏi nền đất sẫm.",
+          "Những mảng tối đổi theo mùa trên Sao Hỏa từng khiến một số người quan sát tưởng đó là thảm thực vật lan rộng. Về sau, tàu vũ trụ cho thấy chính gió đã thổi lớp bụi sáng màu lúc phủ lên, lúc cuốn khỏi nền đất sẫm.",
         quiz: {
-          question: "Nghiên cứu năm 2025 về ferrihydrit gợi ý điều gì về bụi đỏ trên sao Hỏa?",
+          question: "Nghiên cứu năm 2025 về ferrihydrit gợi ý điều gì về bụi đỏ trên Sao Hỏa?",
           choices: [
             "Bụi bị ánh nắng nhuộm đỏ",
             "Bụi chỉ mới hình thành trong vài nghìn năm gần đây",
@@ -355,25 +355,25 @@ export const whyMarsIsRed = defineTopic({
           ],
           correctIndex: 2,
           explanation:
-            "Ferrihydrit dễ hình thành trong nước mát, nên nếu bụi khớp với nó thì sao Hỏa có thể đã gỉ khi còn nước. Phát hiện này vẫn đang được tranh luận.",
+            "Ferrihydrit dễ hình thành trong nước mát, nên nếu bụi khớp với nó thì Sao Hỏa có thể đã gỉ khi còn nước. Phát hiện này vẫn đang được tranh luận.",
         },
         previewQuestion: "Sao Hỏa gỉ từ từ trong không khí khô, hay gỉ nhanh trong nước?",
       },
       deep_dive: {
-        title: "Hematit hay ferrihydrit: đọc vết gỉ trên sao Hỏa",
-        dek: "Màu bụi sao Hỏa ghi lại cách thức và thời điểm sắt trên hành tinh bị oxy hóa, và giới khoa học chưa thống nhất cách đọc bản ghi ấy.",
-        body: "Những vùng sáng màu trên sao Hỏa được phủ kín bởi bụi có kích thước vài micromét, một vật liệu mịn được trộn đều trên toàn cầu, có nguồn gốc từ lớp vỏ bazan của hành tinh. Màu của bụi đến từ sắt(III) (Fe³⁺). Các oxit sắt(III) hấp thụ mạnh tia tử ngoại và ánh sáng xanh lam nhưng phản xạ ánh sáng đỏ nhiều hơn hẳn, tạo nên đường phổ phản xạ dốc lên từ xanh sang đỏ, đặc trưng của bụi sao Hỏa. Kích thước hạt quan trọng chẳng kém thành phần hóa học. Hematit hạt mịn có màu đỏ, còn hematit kết tinh thô lại xám sẫm. Vì thế những viên cầu hematit mà Opportunity tìm thấy ở Meridiani Planum, được đặt biệt danh là quả việt quất, hoàn toàn không đỏ. Bên dưới lớp bụi là đá bazan giàu khoáng sắt(II) (Fe²⁺) như pyroxen và olivin, và bột khoan từ những tảng đá này thường có màu xám.\n\nBụi cũng là thành phần thường trực của khí quyển và chi phối quang học của bầu trời. Hạt bụi có kích thước tương đương bước sóng ánh sáng khả kiến, nên chúng tán xạ rất mạnh về phía trước, khác hẳn kiểu tán xạ đều hơn của các phân tử khí đã tô màu bầu trời Trái Đất. Vì bụi hấp thụ ánh sáng xanh lam, trời ban ngày có màu kẹo bơ. Đỉnh tán xạ về phía trước hẹp hơn ở bước sóng xanh so với bước sóng đỏ, nên ánh sáng xanh tán xạ vẫn tập trung quanh Mặt Trời. Khi Mặt Trời xuống thấp và ánh sáng phải đi qua một quãng dài không khí đầy bụi, sự tập trung ấy hiện ra thành một quầng xanh, được các tàu đổ bộ và xe tự hành chụp lại từ thời Mars Pathfinder năm 1997. Những trận bão phủ kín hành tinh, xuất hiện vài năm sao Hỏa một lần nhưng không đều đặn, có thể đẩy bụi lên cao hàng chục kilômét và làm bề mặt tối sầm trong nhiều tuần, thậm chí nhiều tháng.\n\nCách giải thích lâu nay xác định sắc tố chủ yếu là oxit sắt(III) ở dạng hạt nano hoặc kết tinh kém, trong đó hematit là ứng viên hàng đầu. Phổ đo từ quỹ đạo dường như cho thấy rất ít nước liên kết trong các pha sắt của bụi, phù hợp với mô hình oxy hóa khô và chậm. Sắt đã phản ứng với khí quyển loãng, có thể nhờ tia tử ngoại và các chất oxy hóa như peroxit hỗ trợ, trong hàng tỉ năm sau khi sông hồ trên hành tinh đã biến mất. Theo cách đọc ấy, màu của sao Hỏa ghi lại một quá trình gỉ kéo dài, diễn ra muộn và phần lớn trong điều kiện khô.\n\nNăm 2025, Adomas Valantinas và cộng sự đưa ra một cách đọc khác trên tạp chí Nature Communications. Họ tổng hợp ferrihydrit, một oxyhydroxit sắt(III) có cấu trúc kém trật tự và chứa nước, trộn với bazan, nghiền hỗn hợp tới cỡ hạt bụi sao Hỏa, rồi so phổ của chúng với dữ liệu từ nhiều tàu quỹ đạo và xe tự hành. Hỗn hợp ferrihydrit và bazan tái hiện phổ khả kiến và cận hồng ngoại của bụi tốt hơn các oxit sắt khác mà họ thử. Ferrihydrit hình thành nhanh trong nước mát, và nếu gặp nhiệt hay ẩm kéo dài thì có xu hướng chuyển thành goethit hoặc hematit. Nhóm tác giả lập luận rằng việc nó còn tồn tại ghi lại một giai đoạn lạnh và ẩm ướt, tiếp theo là một môi trường đủ lạnh và khô để giữ nó nguyên vẹn. Kết luận này vẫn gây tranh cãi. Một phổ có thể khớp với nhiều tổ hợp khoáng khác nhau, tính chất của ferrihydrit thay đổi tùy cách nó hình thành, và sắc tố có thể là hỗn hợp nhiều pha. Thời điểm cũng còn bỏ ngỏ, vì ferrihydrit có thể hình thành trong những đợt ẩm ngắn ngủi, cục bộ, chứ không chỉ trong một kỷ nguyên ẩm ướt thuở sơ khai. Phân tích trong phòng thí nghiệm các mẫu đất đá được mang về, chẳng hạn những mẫu mà Perseverance đã niêm phong trong ống, sẽ là phép thử trực tiếp nhất.",
+        title: "Hematit hay ferrihydrit: đọc vết gỉ trên Sao Hỏa",
+        dek: "Màu bụi Sao Hỏa ghi lại cách thức và thời điểm sắt trên hành tinh bị oxy hóa, và giới khoa học chưa thống nhất cách đọc bản ghi ấy.",
+        body: "Những vùng sáng màu trên Sao Hỏa phủ kín bụi có kích thước vài micrômét, một vật liệu mịn được trộn đều trên toàn cầu, có nguồn gốc từ lớp vỏ bazan của hành tinh. Màu của bụi đến từ sắt(III) (Fe³⁺). Các oxide sắt(III) hấp thụ mạnh tia tử ngoại và ánh sáng xanh lam nhưng phản xạ ánh sáng đỏ nhiều hơn hẳn, tạo nên đường phổ phản xạ dốc lên từ xanh sang đỏ, đặc trưng của bụi Sao Hỏa. Kích thước hạt quan trọng chẳng kém thành phần hóa học. Hematit hạt mịn có màu đỏ, còn hematit kết tinh thô lại xám sẫm. Vì thế những viên cầu hematit mà Opportunity tìm thấy ở Meridiani Planum, được đặt biệt danh là quả việt quất, hoàn toàn không đỏ. Bên dưới lớp bụi là đá bazan giàu khoáng sắt(II) (Fe²⁺) như pyroxen và olivin, và bột khoan từ những tảng đá này thường có màu xám.\n\nBụi cũng là thành phần thường trực của khí quyển và chi phối quang học của bầu trời. Hạt bụi có kích thước tương đương bước sóng ánh sáng khả kiến, nên chúng tán xạ rất mạnh về phía trước, khác hẳn kiểu tán xạ đều hơn của các phân tử khí đã tô màu bầu trời Trái Đất. Vì bụi hấp thụ ánh sáng xanh lam, trời ban ngày có màu kẹo bơ. Đỉnh tán xạ về phía trước hẹp hơn ở bước sóng xanh so với bước sóng đỏ, nên ánh sáng xanh tán xạ vẫn tập trung quanh Mặt Trời. Khi Mặt Trời xuống thấp và ánh sáng phải đi qua một quãng dài không khí đầy bụi, sự tập trung ấy hiện ra thành một quầng xanh, được các tàu đổ bộ và xe tự hành chụp lại từ thời Mars Pathfinder năm 1997. Những trận bão phủ kín hành tinh, xuất hiện vài năm Sao Hỏa một lần nhưng không đều đặn, có thể đẩy bụi lên cao hàng chục kilômét và làm bề mặt tối sầm trong nhiều tuần, thậm chí nhiều tháng.\n\nCách giải thích lâu nay xác định sắc tố chủ yếu là oxide sắt(III) ở dạng hạt nano hoặc kết tinh kém, trong đó hematit là ứng viên hàng đầu. Phổ đo từ quỹ đạo dường như cho thấy rất ít nước liên kết trong các pha sắt của bụi, phù hợp với mô hình oxy hóa khô và chậm. Sắt đã phản ứng với khí quyển loãng, có thể nhờ tia tử ngoại và các chất oxy hóa như peroxide hỗ trợ, trong hàng tỉ năm sau khi sông hồ trên hành tinh đã biến mất. Theo cách đọc ấy, màu của Sao Hỏa ghi lại một quá trình gỉ kéo dài, diễn ra muộn và phần lớn trong điều kiện khô.\n\nNăm 2025, Adomas Valantinas và cộng sự đưa ra một cách đọc khác trên tạp chí Nature Communications. Họ tổng hợp ferrihydrit, một oxyhydroxide sắt(III) có cấu trúc kém trật tự và chứa nước, trộn với bazan, nghiền hỗn hợp tới cỡ hạt bụi Sao Hỏa, rồi so phổ của chúng với dữ liệu từ nhiều tàu quỹ đạo và xe tự hành. Hỗn hợp ferrihydrit và bazan tái hiện phổ khả kiến và cận hồng ngoại của bụi tốt hơn các oxide sắt khác mà họ thử. Ferrihydrit hình thành nhanh trong nước mát, và nếu gặp nhiệt hay ẩm kéo dài thì có xu hướng chuyển thành goethit hoặc hematit. Nhóm tác giả lập luận rằng việc nó còn tồn tại ghi lại một giai đoạn lạnh và ẩm ướt, tiếp theo là một môi trường đủ lạnh và khô để giữ nó nguyên vẹn. Kết luận này vẫn gây tranh cãi. Một phổ có thể khớp với nhiều tổ hợp khoáng khác nhau, tính chất của ferrihydrit thay đổi tùy cách nó hình thành, và sắc tố có thể là hỗn hợp nhiều pha. Thời điểm cũng còn bỏ ngỏ, vì ferrihydrit có thể hình thành trong những đợt ẩm ngắn ngủi, cục bộ, chứ không chỉ trong một kỷ nguyên ẩm ướt thuở sơ khai. Phân tích trong phòng thí nghiệm các mẫu đất đá được mang về, chẳng hạn những mẫu mà Perseverance đã niêm phong trong ống, sẽ là phép thử trực tiếp nhất.",
         keyTakeaways: [
-          "Sắt(III) trong bụi cỡ micromét hấp thụ ánh sáng xanh, và kích thước hạt quyết định oxit sắt trông đỏ hay xám.",
-          "Hạt bụi cỡ này tán xạ ánh sáng xanh về phía trước, cho sao Hỏa ban ngày màu kẹo bơ và hoàng hôn có quầng xanh.",
+          "Sắt(III) trong bụi cỡ micrômét hấp thụ ánh sáng xanh, và kích thước hạt quyết định oxide sắt trông đỏ hay xám.",
+          "Hạt bụi cỡ này tán xạ ánh sáng xanh về phía trước, cho Sao Hỏa ban ngày màu kẹo bơ và hoàng hôn có quầng xanh.",
           "Nghiên cứu năm 2025 cho rằng sắc tố khớp với ferrihydrit chứa nước hơn là hematit hình thành khô, và điều này vẫn còn tranh cãi.",
         ],
         didYouKnow:
-          "Nam châm gắn trên các tàu đổ bộ và xe tự hành, từ thời các sứ mệnh Viking những năm 1970, đều hút được bụi sao Hỏa, cho thấy bụi chứa một ít khoáng sắt có từ tính mạnh.",
+          "Nam châm gắn trên các tàu đổ bộ và xe tự hành, từ thời các sứ mệnh Viking những năm 1970, đều hút được bụi Sao Hỏa, cho thấy bụi chứa một ít khoáng sắt có từ tính mạnh.",
         quiz: {
-          question: "Vì sao ferrihydrit trong bụi lại quan trọng với lịch sử sao Hỏa?",
+          question: "Vì sao ferrihydrit trong bụi lại quan trọng với lịch sử Sao Hỏa?",
           choices: [
-            "Nó chứng minh sao Hỏa ngày nay có sông đang chảy",
+            "Nó chứng minh Sao Hỏa ngày nay có sông đang chảy",
             "Nó dễ hình thành trong nước mát, nên gợi ý sắt đã gỉ khi còn nước",
             "Nó chỉ hình thành bên trong núi lửa đang hoạt động",
           ],
@@ -381,11 +381,11 @@ export const whyMarsIsRed = defineTopic({
           explanation:
             "Ferrihydrit hình thành nhanh trong nước mát và dễ biến thành khoáng khác qua những thời kỳ ấm hay ẩm kéo dài, nên việc nó còn tồn tại gợi ý một thời ẩm ướt, sau đó là lạnh và khô lâu dài.",
         },
-        previewQuestion: "Màu của bụi có thể cho ta biết sao Hỏa từng có nước vào lúc nào không?",
+        previewQuestion: "Màu của bụi có thể cho ta biết Sao Hỏa từng có nước vào lúc nào không?",
         openQuestions: [
-          "Sắc tố đỏ trong bụi sao Hỏa chủ yếu là ferrihydrit, hematit hay một hỗn hợp, và mỗi loại góp bao nhiêu phần?",
-          "Sắt trong bụi sao Hỏa bị oxy hóa khi nào và ở đâu: trong một kỷ nguyên ẩm ướt thuở sơ khai, trong những đợt ẩm ngắn về sau, hay từ từ trong không khí khô?",
-          "Các phép đo trong phòng thí nghiệm trên mẫu đất đá sao Hỏa được mang về sẽ hé lộ điều gì về khoáng chất và hàm lượng nước của bụi?",
+          "Sắc tố đỏ trong bụi Sao Hỏa chủ yếu là ferrihydrit, hematit hay một hỗn hợp, và mỗi loại góp bao nhiêu phần?",
+          "Sắt trong bụi Sao Hỏa bị oxy hóa khi nào và ở đâu: trong một kỷ nguyên ẩm ướt thuở sơ khai, trong những đợt ẩm ngắn về sau, hay từ từ trong không khí khô?",
+          "Các phép đo trong phòng thí nghiệm trên mẫu đất đá Sao Hỏa được mang về sẽ hé lộ điều gì về khoáng chất và hàm lượng nước của bụi?",
         ],
       },
     },

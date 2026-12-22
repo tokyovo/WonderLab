@@ -10,9 +10,9 @@ export const whyFirefliesGlow = defineWonder({
   hook: t("Build a firefly's lamp. Then use it to catch germs you can't see!", "Lắp ngọn đèn của đom đóm. Rồi dùng nó tóm lũ vi khuẩn vô hình!"),
   guess: {
     question: t("A firefly's lamp is loaded and ready. What does it let in to switch the light on?", "Đèn của đom đóm đã sẵn sàng. Nó cho thứ gì vào để bật sáng?"),
-    choices: [t("Warm sunshine", "Nắng ấm"), t("Water", "Nước"), t("Oxygen from the air", "Khí oxy trong không khí")],
+    choices: [t("Warm sunshine", "Nắng ấm"), t("Water", "Nước"), t("Oxygen from the air", "Khí oxygen trong không khí")],
     correct: 2,
-    why: t("Everything else waits in the lamp. When oxygen reaches it, the light comes on.", "Mọi thứ khác đã chờ sẵn trong đèn. Oxy vừa tới là đèn sáng."),
+    why: t("Everything else waits in the lamp. When oxygen reaches it, the light comes on.", "Mọi thứ khác đã chờ sẵn trong đèn. Oxygen vừa tới là đèn sáng."),
   },
   lab: {
     engine: "mix",
@@ -23,7 +23,7 @@ export const whyFirefliesGlow = defineWonder({
         { icon: "🟡", name: t("Glow fuel (luciferin)", "Chất phát sáng (luciferin)") },
         { icon: "🔧", name: t("Helper (luciferase)", "Chất giúp việc (luciferase)") },
         { icon: "🔋", name: t("Energy pack (ATP)", "Gói năng lượng (ATP)") },
-        { icon: "💨", name: t("Oxygen", "Khí oxy") },
+        { icon: "💨", name: t("Oxygen", "Khí oxygen") },
         { icon: "🦠", name: t("Germs from a dirty spoon", "Vi khuẩn từ chiếc thìa bẩn") },
       ],
       results: [
@@ -40,7 +40,7 @@ export const whyFirefliesGlow = defineWonder({
     missions: [
       { text: t("Load the lamp with 3 things, but keep it dark", "Nạp 3 thứ vào đèn mà đèn vẫn tối"), goal: { kind: "result", index: 0 } },
       { text: t("Switch the lamp on", "Bật đèn lên"), goal: { kind: "result", index: 1 } },
-      { text: t("Is the spoon dirty? Make light that could only come from the germs", "Thìa có bẩn không? Tạo ra ánh sáng chỉ có thể nhờ vi khuẩn"), goal: { kind: "result", index: 2 } },
+      { text: t("Is the spoon dirty? Make light that could only come from the germs", "Thìa có bẩn không? Làm đèn sáng theo cách chỉ xảy ra khi có vi khuẩn"), goal: { kind: "result", index: 2 } },
     ],
   },
   story: [
