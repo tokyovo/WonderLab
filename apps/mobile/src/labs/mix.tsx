@@ -98,7 +98,7 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
         {config.ingredients.map((item, i) => (
           <LabButton
             key={i} testID={`lab-add-${i}`} icon={item.icon} label={item.name[locale]} selected={added.includes(i)}
-            {...(added.includes(i) ? { fill: theme.highContrast ? "#FFE27A" : blend(accent, "#ffffff", 0.45) } : {})}
+            {...(added.includes(i) ? { fill: theme.highContrast ? "#FFE27A" : blend(accent, "#ffffff", 0.68) } : {})}
             onPress={() => toggle(i)}
           />
         ))}

@@ -2,7 +2,7 @@ import { SCALE_STEP, scaleEngine, scaleRange, type LabOf, type Locale, type Scal
 import { memo, useEffect, useMemo, useRef } from "react";
 import { Animated, Easing, Text } from "react-native";
 import { Circle, Defs, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
-import { Art, clamp, DragPad, Emoji, formatNumber, LabButton, LabFrame, Layer, Row, say, Scene, scatter, snap, Tag, useScale, W, type Point } from "./kit.tsx";
+import { Art, brighten, clamp, DragPad, Emoji, formatNumber, LabButton, LabFrame, Layer, Row, say, Scene, scatter, snap, Tag, useScale, W, type Point } from "./kit.tsx";
 import { buzz, interpolate, mapTo, NATIVE, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -122,8 +122,8 @@ export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"sca
           <Tag x={12} y={10} w={260} align="left" tone="dark" size={17}>{size}</Tag>
           <Ruler config={config} locale={locale} zoom={zoom} min={min} max={max} />
           <Art x={CENTER.x - 14} y={RULER - 2} w={28} h={74} origin={[-14, 0]}>
-            <Path d="M-11 0 H11 L0 16 Z" fill={accent} />
-            <Path d="M0 12 V72" stroke={accent} strokeWidth={4} />
+            <Path d="M-11 0 H11 L0 16 Z" fill={brighten(accent)} />
+            <Path d="M0 12 V72" stroke={brighten(accent)} strokeWidth={4} />
           </Art>
         </Scene>
       }

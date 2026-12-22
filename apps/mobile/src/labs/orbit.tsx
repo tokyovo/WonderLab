@@ -2,7 +2,7 @@ import { ORBIT_STEP, orbitEngine, type LabOf, type OrbitView } from "@wonderlab/
 import { useEffect, useRef, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, ClipPath, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
-import { Art, blend, clamp, DragPad, LabButton, LabFrame, Layer, Row, say, scatter, Scene, Tag, W, type Point } from "./kit.tsx";
+import { Art, blend, brighten, clamp, DragPad, LabButton, LabFrame, Layer, Row, say, scatter, Scene, Tag, W, type Point } from "./kit.tsx";
 import { buzz, interpolate, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -103,7 +103,7 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
               {view === "eclipse" ? <Shadow x={0} r={12} length={70} /> : null}
               <Art x={-30} y={-30} w={60} h={60} origin={[-30, -30]} scale={Animated.add(1, sway(twinkle, 0.05))}>
                 <Circle r={27} fill="#fff" opacity={0.12} />
-                <Circle r={27} fill="none" stroke={accent} strokeWidth={2.5} strokeDasharray="4 5" />
+                <Circle r={27} fill="none" stroke={brighten(accent)} strokeWidth={2.5} strokeDasharray="4 5" />
               </Art>
               {sunInside ? null : <MoonBall r={14} />}
             </Layer>
@@ -126,7 +126,7 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
             {view === "season" ? say(locale, "In the north", "Ở bán cầu Bắc") : view === "tilt" ? say(locale, "In a telescope", "Qua kính thiên văn") : view === "tide" ? say(locale, "At the beach", "Ở bãi biển") : say(locale, "Seen from Earth", "Nhìn từ Trái Đất")}
           </Tag>
           <Inset view={view} deg={deg} lit={reading.lit} />
-          <Tag x={C.x} y={H - 26} w={200} tone="plain" size={12}>{`👆 ${mover}`}</Tag>
+          <Tag x={12} y={166} w={108} align="left" tone="plain" size={12}>{`👆 ${mover}`}</Tag>
         </Scene>
       }
     >

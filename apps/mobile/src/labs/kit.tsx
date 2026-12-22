@@ -59,6 +59,9 @@ export function blend(a: string, b: string, amount: number): string {
   return `#${mix.map((c) => c.toString(16).padStart(2, "0")).join("")}`;
 }
 
+// The accent as it should look on a dark scene.
+export const brighten = (accent: string) => (inkOn(accent) === INK ? accent : blend(accent, "#ffffff", 0.45));
+
 // Card with the scene on top and the controls below.
 export function LabFrame({ scene, status, onReset, locale, children }: { scene: ReactNode; status: string; onReset: () => void; locale: Locale; children?: ReactNode }) {
   const { theme } = useApp();
@@ -321,7 +324,7 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
       onPress={onPress}
       {...(onHold ? { onPressIn: hold.start, onPressOut: hold.stop } : {})}
       style={({ pressed }) => ({
-        flexGrow: 1, minHeight: 52, minWidth: 52, paddingHorizontal: 12, paddingVertical: 8, borderRadius: 18, gap: 8,
+        flexGrow: 1, maxWidth: "100%", minHeight: 52, minWidth: 52, paddingHorizontal: 12, paddingVertical: 8, borderRadius: 18, gap: 8,
         flexDirection: "row", alignItems: "center", justifyContent: "center",
         backgroundColor: colour,
         borderWidth: selected || highContrast ? 3 : 1,
@@ -400,8 +403,8 @@ export function Slider({ id, name, icon, value, text, min, max, step, onChange, 
           onResponderTerminate={release}
           style={{ flex: 1, height: MIN_TOUCH, justifyContent: "center" }}
         >
-          <View pointerEvents="none" style={{ height: 14, marginHorizontal: 10, borderRadius: 7, backgroundColor: palette.line, overflow: "hidden", borderWidth: highContrast ? 2 : 0, borderColor: palette.line }}>
-            <Animated.View style={{ position: "absolute", left: -width, width, top: 0, bottom: 0, backgroundColor: highContrast ? "#fff" : accent, transform: [{ translateX: Animated.add(x, 14) }] }} />
+          <View pointerEvents="none" style={{ height: 14, marginHorizontal: 10, borderRadius: 7, backgroundColor: highContrast ? palette.card : palette.line, overflow: "hidden", borderWidth: highContrast ? 2 : 0, borderColor: palette.line }}>
+            <Animated.View style={{ position: "absolute", left: -width, width, top: 0, bottom: 0, backgroundColor: highContrast ? "#000" : accent, transform: [{ translateX: Animated.add(x, 14) }] }} />
           </View>
           <Animated.View pointerEvents="none" style={{ position: "absolute", left: 4, top: 4, width: 40, height: 40, borderRadius: 20, backgroundColor: "#fff", borderWidth: 5, borderColor: highContrast ? "#000" : accent, elevation: 3, transform: [{ translateX: x }] }} />
         </View>

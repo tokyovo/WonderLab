@@ -109,8 +109,8 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
             <Text allowFontScaling={false} style={{ fontSize: 20, width: 30, textAlign: "center" }}>{kind.icon}</Text>
             <View style={{ flex: 1, gap: 2 }}>
               <Text style={{ color: theme.palette.ink, fontSize: theme.size(14), fontWeight: "700" }}>{kind.name[locale]}</Text>
-              <View style={{ height: 9, borderRadius: 5, backgroundColor: theme.palette.line, overflow: "hidden" }}>
-                <View style={{ width: `${percent(i)}%`, height: 9, borderRadius: 5, backgroundColor: kind.color }} />
+              <View style={{ height: 9, borderRadius: 5, backgroundColor: theme.highContrast ? theme.palette.card : theme.palette.line, borderWidth: theme.highContrast ? 1.5 : 0, overflow: "hidden" }}>
+                <View style={{ width: `${percent(i)}%`, height: 9, backgroundColor: kind.color }} />
               </View>
             </View>
             <Text testID={`lab-share-${i}`} style={{ color: theme.palette.ink, fontSize: theme.size(15), fontWeight: "800", minWidth: theme.size(44), textAlign: "right" }}>{percent(i)}%</Text>
@@ -133,7 +133,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   );
 }
 
-function Creature({ place, icon, loop, reduced }: { place: number; icon: string; loop: Animated.Value; reduced: boolean }) {
+const Creature = memo(function Creature({ place, icon, loop, reduced }: { place: number; icon: string; loop: Animated.Value; reduced: boolean }) {
   const pop = useValue(reduced ? 1 : 0);
   useEffect(() => {
     Animated.spring(pop, { toValue: 1, friction: 4, tension: 80, useNativeDriver: NATIVE }).start();
@@ -141,7 +141,7 @@ function Creature({ place, icon, loop, reduced }: { place: number; icon: string;
   const spot = PLACES[place] ?? { x: 0, y: 0 };
   const lively = useMemo(() => ({ dy: sway(loop, 2.5, place * 0.29), rotate: sway(loop, 7, place * 0.17) }), [loop, place]);
   return <Emoji x={spot.x} y={spot.y} size={25} scale={pop} {...lively}>{icon}</Emoji>;
-}
+});
 
 const Land = memo(function Land({ index }: { index: number }) {
   const land = LANDS[index % LANDS.length] ?? LANDS[0];

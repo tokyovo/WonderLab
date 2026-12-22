@@ -153,8 +153,8 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
       } while (flight.v > 0 && path.length < 60_000);
     }
     setPhase(liftsOff ? "ignite" : "stuck");
-    const ignite = 700;
-    const total = liftsOff ? ignite + 5200 : 1900;
+    const ignite = reduced ? 200 : 700;
+    const total = reduced ? 1400 : liftsOff ? ignite + 5200 : 1900;
     let began = 0;
     let flying = false;
     const tick = (now: number) => {
@@ -252,7 +252,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
           <Space dark={mapTo(km, [0, space * 0.35, space * 0.85], [look.clouds ? 0 : 0.25, 0.25, 1])} />
           <Layer x={0} y={-20} w={W} h={40} dy={mapTo(km, [space * 0.45, space, space * 1.7], [-60, 150, 460])}>
             <Svg width="100%" height="4" viewBox="0 0 360 4"><Path d="M0 2 H360" stroke="#FFD166" strokeWidth={4} strokeDasharray="12 9" /></Svg>
-            <Tag x={312} y={8} w={220} align="right" tone="dark">{say(locale, `Space starts here: ${edge}`, `Vũ trụ từ đây: ${edge}`)}</Tag>
+            <Tag x={12} y={8} w={220} align="left" tone="dark">{say(locale, `Space: ${edge}`, `Vũ trụ: ${edge}`)}</Tag>
           </Layer>
           <Art y={PAD - 40} h={H - PAD + 240} dy={groundDrop}>
             <Path d="M0 60 Q70 26 150 46 T360 34 V300 H0 Z" fill={look.dark} />

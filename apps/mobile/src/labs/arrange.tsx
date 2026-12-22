@@ -171,8 +171,8 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
                   onPress={() => tapSpot(spot)}
                   style={{ minHeight: 92, borderRadius: 22, borderWidth: picked === null ? 3 : 5, borderColor: look.edge, backgroundColor: look.fill, padding: 8, gap: 6, zIndex: raised ? 5 : 0 }}
                 >
-                  <View style={{ alignSelf: "flex-start", backgroundColor: look.edge, borderRadius: 12, paddingHorizontal: 12, paddingVertical: 3 }}>
-                    <Text style={{ color: theme.highContrast ? "#000" : "#fff", backgroundColor: theme.highContrast ? "#fff" : "transparent", fontSize: theme.size(15), fontWeight: "800" }}>{`🧺 ${config.bins[spot]?.[locale]}`}</Text>
+                  <View style={{ alignSelf: "flex-start", backgroundColor: theme.highContrast ? "#fff" : look.edge, borderWidth: theme.highContrast ? 2 : 0, borderColor: "#000", borderRadius: 12, paddingHorizontal: 12, paddingVertical: 3 }}>
+                    <Text style={{ color: theme.highContrast ? "#000" : "#fff", fontSize: theme.size(15), fontWeight: "800" }}>{`🧺 ${config.bins[spot]?.[locale]}`}</Text>
                   </View>
                   <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>{inside.map((item) => card(item, true))}</View>
                 </Pressable>

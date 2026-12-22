@@ -2,7 +2,7 @@ import { WAVE_STRENGTH, wavesEngine, type LabOf, type WavesConfig } from "@wonde
 import { memo, useEffect, useMemo, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, W, withUnit, type Point } from "./kit.tsx";
+import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, W, withUnit, type Point } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue, type Num } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -73,7 +73,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
   };
   const setStrength = (value: number) => value !== input.strength && setInput({ ...input, strength: value });
   const onTrack = (p: Point) => setRate(unplace(rate, clamp((p.x - TRACK.x) / TRACK.w, 0, 1)));
-  const color = medium === "light" ? lightColor(rate.unit === "nm" ? input.rate : rate.unit === "THz" ? 299_792 / input.rate : 700 - quick * 300) : accent;
+  const color = medium === "light" ? lightColor(rate.unit === "nm" ? input.rate : rate.unit === "THz" ? 299_792 / input.rate : 700 - quick * 300) : brighten(accent);
   const view: View = { length, amplitude, period, color, loop, icon: mark?.icon ?? "❔", accent };
   const Medium = MEDIA[medium];
   return (
