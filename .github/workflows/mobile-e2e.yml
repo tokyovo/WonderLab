@@ -103,6 +103,9 @@ jobs:
 
       - name: Capture logcat on failure
         if: failure()
+        # Without a device adb waits forever.
+        timeout-minutes: 1
+        continue-on-error: true
         run: |
           mkdir -p "$ARTIFACTS_DIR"
           if [ ! -s "$ARTIFACTS_DIR/logcat.txt" ]; then
