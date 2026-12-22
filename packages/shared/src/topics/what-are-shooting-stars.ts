@@ -88,7 +88,7 @@ export const whatAreShootingStars = defineTopic({
     vi: {
       myth: "Sao băng là một ngôi sao rơi khỏi bầu trời.",
       reality:
-        "Sao băng là một mẩu bụi hay đá từ vũ trụ, thường chỉ cỡ hạt cát, bốc cháy ở độ cao khoảng 100 kilômét. Những ngôi sao thật là các mặt trời ở xa đến mức ánh sáng của chúng phải đi nhiều năm mới tới được chúng ta, và không ngôi sao nào có thể rơi xuống Trái Đất.",
+        "Sao băng là một mẩu bụi hay đá từ vũ trụ, thường chỉ cỡ hạt cát, bốc cháy ở độ cao khoảng 100 kilômét. Những ngôi sao thật là các Mặt Trời ở xa đến mức ánh sáng của chúng phải đi nhiều năm mới tới được chúng ta, và không ngôi sao nào có thể rơi xuống Trái Đất.",
     },
   },
   prediction: {

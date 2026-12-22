@@ -222,7 +222,7 @@ export const howFossilsForm = defineTopic({
           "Nước để lại khoáng chất làm xương cứng như đá.",
           "Mưa gió có thể làm hóa thạch lộ ra.",
         ],
-        didYouKnow: "Ngay cả phân khủng long cũng có thể thành hóa thạch đấy!",
+        didYouKnow: "Ngay cả phân khủng long cũng có thể thành hóa thạch đấy! Hóa thạch ấy có tên riêng là coprolite.",
         quiz: {
           question: "Thứ gì đã phủ lên xương khủng long?",
           choices: ["Sơn", "Lông vũ", "Bùn"],

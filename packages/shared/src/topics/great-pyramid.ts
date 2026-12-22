@@ -132,7 +132,7 @@ export const greatPyramid = defineCoreTopic({
           "Dấu tích khảo cổ cho thấy thợ làm việc có tổ chức và được cung cấp lương thực đều đặn.",
           "Nhiều người tin là thợ dùng đường dốc, nhưng cách nâng đá chính xác vẫn chưa rõ.",
         ],
-        didYouKnow: "Nền kim tự tháp dài 230 mét mà chỗ cao chỗ thấp chỉ chênh nhau vài xăng-ti-mét.",
+        didYouKnow: "Nền kim tự tháp dài 230 mét mà chỗ cao chỗ thấp chỉ chênh nhau vài centimét.",
         quiz: {
           question: "Làng thợ ở Giza cho ta biết điều gì?",
           choices: [

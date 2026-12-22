@@ -41,7 +41,7 @@ export const tetLunarCalendar = defineTopic({
       id: "solar",
       term: {
         en: "solar year",
-        vi: "năm mặt trời",
+        vi: "năm Mặt Trời",
       },
       explanation: {
         en: "The year of seasons, about 365.24 days.",
@@ -269,10 +269,10 @@ export const tetLunarCalendar = defineTopic({
       explorer: {
         title: "Lịch âm dương cho ngày Tết",
         dek: "Tháng tính theo Mặt Trăng, còn năm vẫn gắn với Mặt Trời.",
-        body: "Lịch dùng để tính Tết ở Việt Nam là lịch âm dương. Mỗi tháng đi theo một tuần trăng, dài khoảng 29,53 ngày. Mười hai tháng như vậy dài khoảng 354 ngày, ngắn hơn năm mặt trời chừng 11 ngày.\n\nĐể năm mới không trôi dần qua các mùa, một số năm được thêm tháng nhuận. Cách tính lịch còn dựa vào các tiết khí, trong đó có lập xuân. Tết là ngày trăng mới (ngày sóc) mở đầu tháng Giêng. Các nhà làm lịch tính ngày sóc theo múi giờ Việt Nam, nên ngày Tết được biết trước từ lâu.",
+        body: "Lịch dùng để tính Tết ở Việt Nam là lịch âm dương. Mỗi tháng đi theo một tuần trăng, dài khoảng 29,53 ngày. Mười hai tháng như vậy dài khoảng 354 ngày, ngắn hơn năm Mặt Trời chừng 11 ngày.\n\nĐể năm mới không trôi dần qua các mùa, một số năm được thêm tháng nhuận. Cách tính lịch còn dựa vào các tiết khí, trong đó có lập xuân. Tết là ngày trăng mới (ngày sóc) mở đầu tháng Giêng. Các nhà làm lịch tính ngày sóc theo múi giờ Việt Nam, nên ngày Tết được biết trước từ lâu.",
         keyTakeaways: [
           "Một tuần trăng khoảng 29,5 ngày.",
-          "Mười hai tháng âm ngắn hơn năm mặt trời.",
+          "Mười hai tháng âm ngắn hơn năm Mặt Trời.",
           "Tháng nhuận giúp lịch khớp lại với các mùa.",
         ],
         didYouKnow: "Lịch âm chính thức của Việt Nam tính theo múi giờ UTC+7, nên có thể khác lịch của Trung Quốc.",
@@ -301,10 +301,10 @@ export const tetLunarCalendar = defineTopic({
       adult: {
         title: "Lịch âm dương tính ngày Tết thế nào",
         dek: "Sóc, tiết khí, tháng nhuận và quy tắc múi giờ.",
-        body: "Tết Nguyên Đán bắt đầu vào ngày sóc mở đầu năm âm lịch. Việt Nam dùng lịch âm dương, nên ngày sóc ấy được chọn sao cho năm luôn gắn với các mùa. Năm mặt trời dài khoảng 365,242 ngày, còn mười hai tháng âm dài khoảng 354,37 ngày. Để bù khoảng lệch 11 ngày, cứ khoảng 19 năm lại có bảy tháng nhuận, gần giống chu kỳ Meton, cùng với quy tắc riêng để chọn tháng nào nhuận.\n\nCác tiết khí chia đường đi trong năm của Mặt Trời và giúp xác định tháng nhuận. Lịch được tính theo giờ Việt Nam. Nếu sóc rơi ngay trước nửa đêm ở Hà Nội thì ở Bắc Kinh, nhanh hơn một giờ, đã sang ngày hôm sau. Vì vậy Tết ở Việt Nam và Trung Quốc đôi khi lệch ngày. Cuốn lịch là sự kết hợp giữa thiên văn và nét văn hóa đón xuân bằng tháng Giêng.",
+        body: "Tết Nguyên Đán bắt đầu vào ngày sóc mở đầu năm âm lịch. Việt Nam dùng lịch âm dương, nên ngày sóc ấy được chọn sao cho năm luôn gắn với các mùa. Năm Mặt Trời dài khoảng 365,242 ngày, còn mười hai tháng âm dài khoảng 354,37 ngày. Để bù khoảng lệch 11 ngày, cứ khoảng 19 năm lại có bảy tháng nhuận, gần giống chu kỳ Meton, cùng với quy tắc riêng để chọn tháng nào nhuận.\n\nCác tiết khí chia đường đi trong năm của Mặt Trời và giúp xác định tháng nhuận. Lịch được tính theo giờ Việt Nam. Nếu sóc rơi ngay trước nửa đêm ở Hà Nội thì ở Bắc Kinh, nhanh hơn một giờ, đã sang ngày hôm sau. Vì vậy Tết ở Việt Nam và Trung Quốc đôi khi lệch ngày. Cuốn lịch là sự kết hợp giữa thiên văn và nét văn hóa đón xuân bằng tháng Giêng.",
         keyTakeaways: [
           "Tết là ngày sóc mở đầu tháng Giêng.",
-          "Tháng nhuận bù khoảng lệch với năm mặt trời.",
+          "Tháng nhuận bù khoảng lệch với năm Mặt Trời.",
           "Múi giờ có thể làm ngày sóc rơi vào ngày khác trên lịch.",
         ],
         didYouKnow: "Năm 1985, Việt Nam đón Tết vào ngày 21 tháng 1, sớm hơn Tết Trung Quốc (20 tháng 2) khoảng một tháng.",
@@ -323,7 +323,7 @@ export const tetLunarCalendar = defineTopic({
       deep_dive: {
         title: "Tính ngày năm mới theo lịch âm dương",
         dek: "Tháng giao hội, tiết khí và quy tắc tháng nhuận.",
-        body: "Lịch âm dương Việt Nam ngày nay là kết quả tính toán thiên văn, không chỉ là kinh nghiệm dân gian. Mỗi tháng bắt đầu vào ngày sóc, khi Mặt Trăng và Mặt Trời có cùng kinh độ hoàng đạo. Chu kỳ trung bình là 29,5306 ngày, nên mười hai tháng dài khoảng 354,37 ngày. Như vậy là thiếu gần mười một ngày so với năm mặt trời dài 365,2422 ngày.\n\nPhần còn lại của quy tắc dựa vào Mặt Trời. Mười hai trung khí, trong đó có xuân phân, hạ chí, thu phân và đông chí, chia đều đường đi trong năm của Mặt Trời. Tháng chứa đông chí luôn là tháng 11. Từ đó, ta đếm từ tháng 11 này đến tháng 11 sau. Nếu có mười hai tháng thì không phải thêm gì. Nếu có mười ba tháng thì năm ấy nhuận: tháng đầu tiên sau đông chí không chứa trung khí là tháng nhuận, và nó mang số của tháng liền trước. Bảy tháng nhuận trong 19 năm gần như lấp đầy khoảng lệch, vì 235 tháng âm dài gần bằng 19 năm mặt trời. Chu kỳ này chỉ là gần đúng, nên lịch hiện đại tính trực tiếp từng ngày sóc và từng trung khí.\n\nNgày trên lịch còn tùy múi giờ. Việt Nam dùng UTC+7, Trung Quốc dùng UTC+8. Sóc mở đầu năm âm lịch 2007 rơi vào 23 giờ 14 phút ở Hà Nội, lúc ấy ở Bắc Kinh đã là 0 giờ 14 phút hôm sau. Vì thế Tết năm 2007 của ta là ngày 17 tháng 2, còn Tết Trung Quốc là ngày 18. Khoảng lệch một ngày ấy sẽ lặp lại vào năm 2030 và 2053.\n\nNăm 1985, hai bên lệch nhau cả tháng. Đông chí tháng 12 năm 1984 rơi vào 23 giờ 22 phút ngày 21 ở Hà Nội, tức 0 giờ 22 phút ngày 22 ở Bắc Kinh. Đúng ngày 22 cũng có sóc. Vậy là ở Trung Quốc, đông chí thuộc về tháng vừa bắt đầu hôm đó. Còn ở Việt Nam, đông chí thuộc về tháng vừa kết thúc. Ta ăn Tết ngày 21 tháng 1, Trung Quốc ngày 20 tháng 2. Mùa xuân năm ấy, lịch Việt Nam thêm một tháng nhuận và hai lịch lại khớp nhau.\n\nChẳng ai bất đồng về Mặt Trăng cả. Những lần sát nút như thế cho thấy vì sao người làm lịch cần số liệu thật chính xác: chỉ vài phút quanh nửa đêm cũng có thể dời cả một tháng.",
+        body: "Lịch âm dương Việt Nam ngày nay là kết quả tính toán thiên văn, không chỉ là kinh nghiệm dân gian. Mỗi tháng bắt đầu vào ngày sóc, khi Mặt Trăng và Mặt Trời có cùng kinh độ hoàng đạo. Chu kỳ trung bình là 29,5306 ngày, nên mười hai tháng dài khoảng 354,37 ngày. Như vậy là thiếu gần mười một ngày so với năm Mặt Trời dài 365,2422 ngày.\n\nPhần còn lại của quy tắc dựa vào Mặt Trời. Mười hai trung khí, trong đó có xuân phân, hạ chí, thu phân và đông chí, chia đều đường đi trong năm của Mặt Trời. Tháng chứa đông chí luôn là tháng 11. Từ đó, ta đếm từ tháng 11 này đến tháng 11 sau. Nếu có mười hai tháng thì không phải thêm gì. Nếu có mười ba tháng thì năm ấy nhuận: tháng đầu tiên sau đông chí không chứa trung khí là tháng nhuận, và nó mang số của tháng liền trước. Bảy tháng nhuận trong 19 năm gần như lấp đầy khoảng lệch, vì 235 tháng âm dài gần bằng 19 năm Mặt Trời. Chu kỳ này chỉ là gần đúng, nên lịch hiện đại tính trực tiếp từng ngày sóc và từng trung khí.\n\nNgày trên lịch còn tùy múi giờ. Việt Nam dùng UTC+7, Trung Quốc dùng UTC+8. Sóc mở đầu năm âm lịch 2007 rơi vào 23 giờ 14 phút ở Hà Nội, lúc ấy ở Bắc Kinh đã là 0 giờ 14 phút hôm sau. Vì thế Tết năm 2007 của ta là ngày 17 tháng 2, còn Tết Trung Quốc là ngày 18. Khoảng lệch một ngày ấy sẽ lặp lại vào năm 2030 và 2053.\n\nNăm 1985, hai bên lệch nhau cả tháng. Đông chí tháng 12 năm 1984 rơi vào 23 giờ 22 phút ngày 21 ở Hà Nội, tức 0 giờ 22 phút ngày 22 ở Bắc Kinh. Đúng ngày 22 cũng có sóc. Vậy là ở Trung Quốc, đông chí thuộc về tháng vừa bắt đầu hôm đó. Còn ở Việt Nam, đông chí thuộc về tháng vừa kết thúc. Ta ăn Tết ngày 21 tháng 1, Trung Quốc ngày 20 tháng 2. Mùa xuân năm ấy, lịch Việt Nam thêm một tháng nhuận và hai lịch lại khớp nhau.\n\nChẳng ai bất đồng về Mặt Trăng cả. Những lần sát nút như thế cho thấy vì sao người làm lịch cần số liệu thật chính xác: chỉ vài phút quanh nửa đêm cũng có thể dời cả một tháng.",
         keyTakeaways: [
           "Ngày sóc là lúc Mặt Trăng và Mặt Trời giao hội, tính theo múi giờ của từng nước.",
           "Tháng nhuận được xác định bằng quy tắc trung khí.",

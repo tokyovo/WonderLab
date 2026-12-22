@@ -50,7 +50,7 @@ export const whyTheSeaIsSalty = defineTopic({
       term: { en: "ion", vi: "ion" },
       explanation: {
         en: "An atom or group of atoms with an electric charge. In water, salt splits into sodium and chloride ions.",
-        vi: "Nguyên tử hoặc nhóm nguyên tử mang điện. Trong nước, muối ăn tách thành ion natri và ion chloride.",
+        vi: "Nguyên tử hoặc nhóm nguyên tử mang điện. Trong nước, muối ăn tách thành ion sodium (natri) và ion chloride.",
       },
     },
     {
@@ -242,22 +242,22 @@ export const whyTheSeaIsSalty = defineTopic({
       explorer: {
         title: "Mỗi lần một nhúm: biển đã mặn lên như thế nào?",
         dek: "Sông mang muối đến, sự bay hơi giữ muối lại, và đáy biển cũng góp phần.",
-        body: "Nước mưa hòa tan khí carbon dioxide trong không khí nên hơi có tính acid. Khi chảy qua đá, nước mưa phá hủy đá rất chậm và mang theo những hạt mang điện gọi là ion. Các dòng sông đưa chúng ra biển.\n\nVì sao nước sông không mặn? Vì mưa liên tục bổ sung nước ngọt, nên muối trong sông luôn loãng. Còn biển là trạm cuối cùng. Nước rời biển bằng cách bay hơi, nhưng muối thì ở lại.\n\nSinh vật dùng nhiều loại ion, chẳng hạn calcium để làm vỏ. Natri và chloride, hai thành phần của muối ăn, được dùng ít hơn nhiều nên tích tụ dần. Hai loại này chiếm khoảng 85 phần trăm khối lượng ion hòa tan trong biển.\n\nĐáy biển cũng góp sức. Nước ngấm vào các khe nứt, bị đun nóng, phản ứng với đá rồi phun trở lại qua các miệng phun nóng.\n\nTrung bình, một kilôgam nước biển có khoảng 35 gam muối.",
+        body: "Nước mưa hòa tan khí carbon dioxide trong không khí nên hơi có tính acid. Khi chảy qua đá, nước mưa phá hủy đá rất chậm và mang theo những hạt mang điện gọi là ion. Các dòng sông đưa chúng ra biển.\n\nVì sao nước sông không mặn? Vì mưa liên tục bổ sung nước ngọt, nên muối trong sông luôn loãng. Còn biển là trạm cuối cùng. Nước rời biển bằng cách bay hơi, nhưng muối thì ở lại.\n\nSinh vật dùng nhiều loại ion, chẳng hạn calcium để làm vỏ. Sodium và chloride, hai thành phần của muối ăn, được dùng ít hơn nhiều nên tích tụ dần. Hai loại này chiếm khoảng 85 phần trăm khối lượng ion hòa tan trong biển.\n\nĐáy biển cũng góp sức. Nước ngấm vào các khe nứt, bị đun nóng, phản ứng với đá rồi phun trở lại qua các miệng phun nóng.\n\nTrung bình, một kilôgam nước biển có khoảng 35 gam muối.",
         keyTakeaways: [
           "Nước mưa hơi có tính acid nên tách được ion ra khỏi đá.",
           "Bay hơi lấy nước đi nhưng để muối lại.",
-          "Natri và chloride tích tụ vì sinh vật dùng ít.",
+          "Sodium và chloride tích tụ vì sinh vật dùng ít.",
         ],
         didYouKnow: "Biển Đỏ mặn hơn hầu hết các biển, khoảng 40 gam mỗi kilôgam nước, vì nước bay hơi rất nhiều mà ít sông đổ vào.",
         quiz: {
-          question: "Vì sao có nhiều natri và chloride trong biển đến thế?",
+          question: "Vì sao có nhiều sodium và chloride trong biển đến thế?",
           choices: [
             "Vì cá tạo ra chúng",
             "Vì Mặt Trăng hút chúng về biển",
             "Vì chúng ít bị dùng hết nên ở lại rất lâu",
           ],
           correctIndex: 2,
-          explanation: "Nhiều loại ion khác được sinh vật hấp thụ. Natri và chloride phần lớn vẫn tan trong nước.",
+          explanation: "Nhiều loại ion khác được sinh vật hấp thụ. Sodium và chloride phần lớn vẫn tan trong nước.",
         },
         previewQuestion: "Sông đổ ra biển, vậy sao chỉ có biển mặn?",
         tryAtHome: {
@@ -296,7 +296,7 @@ export const whyTheSeaIsSalty = defineTopic({
       deep_dive: {
         title: "Thời gian lưu và sự cân bằng hóa học của đại dương",
         dek: "Nước biển không chỉ là nước sông cô đặc. Sự khác biệt ấy cho thấy đại dương vận hành ra sao.",
-        body: "Nếu cô nước sông cho đến khi mặn bằng nước biển, bạn sẽ không thu được nước biển. Nước sông tương đối giàu calcium và bicarbonate, còn nước biển chủ yếu là chloride và natri, kế đến là magnesium và sulfate. Đại dương giống một bình phản ứng hơn là một cái xô. Điều quan trọng là mỗi nguyên tố bị lấy đi nhanh đến mức nào.\n\nCác nhà hóa học diễn tả điều này bằng thời gian lưu: lượng của một nguyên tố trong đại dương chia cho tốc độ nó đi vào hoặc đi ra. Một giáo trình đưa ra con số khoảng 87 triệu năm với chloride và 55 triệu năm với natri. Sắt chỉ ở lại vài trăm năm. Các con số được công bố khác nhau tùy theo giả định, nhưng sự tương phản thì rất rõ. Calcium bị lấy đi để tạo vỏ sinh vật và đá vôi. Natri và chloride có rất ít lối thoát nhanh.\n\nThời gian lưu dài cũng giải thích một quy luật đáng chú ý. Vì đại dương trộn đều nhanh hơn rất nhiều so với tốc độ các ion này bị lấy đi, tỉ lệ giữa các ion chính gần như không đổi ở hầu hết mọi nơi, kể cả khi độ mặn tổng cộng khác nhau.\n\nNhững lối thoát chậm vẫn quan trọng. Khi một nhánh biển bị cắt rời trong khí hậu khô, sự bay hơi làm nước mặn đậm đặc dần. Trong một thí nghiệm kinh điển, carbonate xuất hiện khi khoảng một nửa lượng nước đã mất, thạch cao khi còn khoảng 20 phần trăm, và halit, tức muối mỏ, khi còn khoảng 10 phần trăm. Trong khoảng từ 5,96 đến 5,33 triệu năm trước, Địa Trung Hải mất phần lớn sự thông thương với Đại Tây Dương, và những lớp muối khổng lồ hình thành dưới đáy. Các sự kiện như vậy có thể giữ lại lượng muối đủ lớn để ảnh hưởng đến thành phần hóa học của cả đại dương.\n\nSự tuần hoàn thủy nhiệt là một cơ chế điều chỉnh khác. Theo một ước tính, cứ 10 đến 20 triệu năm, một thể tích nước bằng toàn bộ đại dương lại chảy qua các hệ thống này. Như vậy là nhanh so với thời gian lưu của chloride, nên các miệng phun góp phần điều hòa những nguyên tố như magnesium.\n\nVì thế, trạng thái cân bằng là một cách mô tả gần đúng, không phải định luật. Chất lỏng bị nhốt trong các tinh thể muối cổ cho thấy thành phần nước biển đã thay đổi từ từ qua các thời kỳ địa chất, theo những biến đổi của núi lửa, phong hóa và sự sống.",
+        body: "Nếu cô nước sông cho đến khi mặn bằng nước biển, bạn sẽ không thu được nước biển. Nước sông tương đối giàu calcium và bicarbonate, còn nước biển chủ yếu là chloride và sodium, kế đến là magnesium và sulfate. Đại dương giống một bình phản ứng hơn là một cái xô. Điều quan trọng là mỗi nguyên tố bị lấy đi nhanh đến mức nào.\n\nCác nhà hóa học diễn tả điều này bằng thời gian lưu: lượng của một nguyên tố trong đại dương chia cho tốc độ nó đi vào hoặc đi ra. Một giáo trình đưa ra con số khoảng 87 triệu năm với chloride và 55 triệu năm với sodium. Sắt chỉ ở lại vài trăm năm. Các con số được công bố khác nhau tùy theo giả định, nhưng sự tương phản thì rất rõ. Calcium bị lấy đi để tạo vỏ sinh vật và đá vôi. Sodium và chloride có rất ít lối thoát nhanh.\n\nThời gian lưu dài cũng giải thích một quy luật đáng chú ý. Vì đại dương trộn đều nhanh hơn rất nhiều so với tốc độ các ion này bị lấy đi, tỉ lệ giữa các ion chính gần như không đổi ở hầu hết mọi nơi, kể cả khi độ mặn tổng cộng khác nhau.\n\nNhững lối thoát chậm vẫn quan trọng. Khi một nhánh biển bị cắt rời trong khí hậu khô, sự bay hơi làm nước mặn đậm đặc dần. Trong một thí nghiệm kinh điển, carbonate xuất hiện khi khoảng một nửa lượng nước đã mất, thạch cao khi còn khoảng 20 phần trăm, và halit, tức muối mỏ, khi còn khoảng 10 phần trăm. Trong khoảng từ 5,96 đến 5,33 triệu năm trước, Địa Trung Hải mất phần lớn sự thông thương với Đại Tây Dương, và những lớp muối khổng lồ hình thành dưới đáy. Các sự kiện như vậy có thể giữ lại lượng muối đủ lớn để ảnh hưởng đến thành phần hóa học của cả đại dương.\n\nSự tuần hoàn thủy nhiệt là một cơ chế điều chỉnh khác. Theo một ước tính, cứ 10 đến 20 triệu năm, một thể tích nước bằng toàn bộ đại dương lại chảy qua các hệ thống này. Như vậy là nhanh so với thời gian lưu của chloride, nên các miệng phun góp phần điều hòa những nguyên tố như magnesium.\n\nVì thế, trạng thái cân bằng là một cách mô tả gần đúng, không phải định luật. Chất lỏng bị nhốt trong các tinh thể muối cổ cho thấy thành phần nước biển đã thay đổi từ từ qua các thời kỳ địa chất, theo những biến đổi của núi lửa, phong hóa và sự sống.",
         keyTakeaways: [
           "Thời gian lưu, chứ không chỉ nguồn cung, quyết định ion nào chiếm ưu thế trong nước biển.",
           "Đại dương trộn nhanh nên tỉ lệ các ion chính gần như không đổi.",

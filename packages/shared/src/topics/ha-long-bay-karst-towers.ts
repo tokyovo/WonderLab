@@ -50,7 +50,7 @@ export const haLongBayKarstTowers = defineTopic({
     },
     {
       id: "carbonic-acid",
-      term: { en: "carbonic acid", vi: "axit cacbonic" },
+      term: { en: "carbonic acid", vi: "carbonic acid" },
       explanation: {
         en: "A weak acid made when carbon dioxide dissolves in water. It slowly eats away at limestone.",
         vi: "Một loại acid yếu tạo thành khi khí carbon dioxide hòa vào nước. Nó gặm mòn đá vôi từng chút một.",

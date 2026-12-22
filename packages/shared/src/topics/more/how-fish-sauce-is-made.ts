@@ -27,7 +27,7 @@ export const howFishSauceIsMade = defineTopic({
   vocabulary: [
     { id: "fermentation", term: { en: "fermentation", vi: "lên men" }, explanation: { en: "A slow change in food made by microbes and enzymes.", vi: "Sự biến đổi chậm của thức ăn nhờ vi sinh vật và enzyme." } },
     { id: "enzyme", term: { en: "enzyme", vi: "enzim" }, explanation: { en: "A helper made by living things that speeds up one kind of chemical change.", vi: "Chất do cơ thể sống tạo ra, giúp một phản ứng hóa học diễn ra nhanh hơn." } },
-    { id: "amino-acid", term: { en: "amino acid", vi: "axit amin" }, explanation: { en: "One of the small parts that proteins are built from.", vi: "Mảnh nhỏ ghép lại thành chất đạm (protein)." } },
+    { id: "amino-acid", term: { en: "amino acid", vi: "amino acid" }, explanation: { en: "One of the small parts that proteins are built from.", vi: "Mảnh nhỏ ghép lại thành chất đạm (protein)." } },
     { id: "halophile", term: { en: "halophile", vi: "sinh vật ưa mặn" }, explanation: { en: "A living thing that grows best where it is very salty.", vi: "Sinh vật sống tốt nhất ở nơi rất mặn." } },
     { id: "umami", term: { en: "umami", vi: "vị umami (vị ngọt thịt)" }, explanation: { en: "The savory taste of broth, mushrooms and fish sauce.", vi: "Vị đậm đà của nước dùng, nấm và nước mắm." } },
   ],

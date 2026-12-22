@@ -236,7 +236,7 @@ export const whyBridgesStand = defineTopic({
           title: "Nhìn thấy lực trong miếng bọt biển",
           materials: ["Một miếng bọt biển rửa bát còn khô", "Một cây bút", "Hai chồng sách"],
           steps: [
-            "Kẻ các vạch thẳng từ trên xuống dưới ở cạnh dài của miếng bọt biển, cách nhau một xăng-ti-mét.",
+            "Kẻ các vạch thẳng từ trên xuống dưới ở cạnh dài của miếng bọt biển, cách nhau một centimét.",
             "Gác hai đầu miếng bọt biển lên sách để làm cầu.",
             "Ấn nhẹ vào giữa và quan sát. Các vạch chụm lại ở phía trên và xòe ra ở phía dưới.",
             "Đẩy hai chồng sách lại gần nhau rồi ấn lần nữa. Độ cong thay đổi thế nào?",

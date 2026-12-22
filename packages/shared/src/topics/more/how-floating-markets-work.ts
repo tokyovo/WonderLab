@@ -86,7 +86,7 @@ export const howFloatingMarketsWork = defineTopic({
     vi: {
       kids: {
         title: "Phiên chợ trên sông",
-        dek: "Những chiếc ghe đầy trái cây gặp nhau khi mặt trời còn chưa mọc.",
+        dek: "Những chiếc ghe đầy trái cây gặp nhau khi Mặt Trời còn chưa mọc.",
         body: "Suỵt, trời còn tối. Vậy mà dòng sông đã thức dậy rồi! Ở Cần Thơ, những chiếc ghe chở đầy dứa, bí đỏ và bắp cải tụ về chợ nổi Cái Răng.\n\nLàm sao biết ghe nào bán gì? Bạn hãy nhìn lên cao! Một quả bí treo trên cây sào dài. Ghe ấy bán bí đấy. Cây sào đó gọi là cây bẹo.\n\nGhe chở nặng mà vẫn nổi. Đó là nhờ lòng ghe rỗng, chứa đầy không khí rất nhẹ, và nước đẩy ghe lên. Nhưng nếu chất nhiều hàng quá, nước sông sẽ tràn vào ghe mất!",
         keyTakeaways: ["Người ta mua bán ngay trên ghe.", "Cây bẹo cho biết ghe bán gì.", "Ghe rỗng lòng chở được rất nhiều."],
         didYouKnow: "Có gia đình sống luôn trên ghe, có cả chậu hoa, thú nuôi và xe máy nữa!",

@@ -315,7 +315,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     },
     prediction: {
       en: { question: "What often makes night waves sparkle?", choices: ["Moon dust", "Glowing plankton", "Hot sand"], correctIndex: 1, explanation: "Disturbed dinoflagellates and other plankton can flash with bioluminescence." },
-      vi: { question: "Điều gì thường làm sóng biển lấp lánh ban đêm?", choices: ["Bụi mặt trăng", "Sinh vật phù du phát sáng", "Cát nóng"], correctIndex: 1, explanation: "Tảo hai roi và những sinh vật phù du khác có thể lóe sáng khi nước bị khuấy động." },
+      vi: { question: "Điều gì thường làm sóng biển lấp lánh ban đêm?", choices: ["Bụi Mặt Trăng", "Sinh vật phù du phát sáng", "Cát nóng"], correctIndex: 1, explanation: "Tảo hai roi và những sinh vật phù du khác có thể lóe sáng khi nước bị khuấy động." },
     },
     relatedSlugs: ["why-is-the-ocean-blue", "octopus-rna-and-color", "mekong-delta-floods"],
     prompts: {
@@ -344,7 +344,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
   "aurora-lights": pack({
     vocabulary: [
       vocab("aurora", "aurora", "cực quang", "Glowing curtains of light near Earth's magnetic poles.", "Những tấm màn sáng gần cực từ của Trái Đất."),
-      vocab("solar-wind", "solar wind", "gió mặt trời", "A stream of charged particles flowing out from the Sun.", "Dòng hạt mang điện thổi ra từ Mặt Trời."),
+      vocab("solar-wind", "solar wind", "gió Mặt Trời", "A stream of charged particles flowing out from the Sun.", "Dòng hạt mang điện thổi ra từ Mặt Trời."),
       vocab("magnetic-field", "magnetic field", "từ trường", "Earth's magnetic shield that steers solar particles toward the poles.", "Vùng có lực từ quanh Trái Đất, như một lá chắn dẫn các hạt từ Mặt Trời về phía hai cực."),
     ],
     myth: {
@@ -371,10 +371,10 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     },
     vi: {
       kidsQ: "Vì sao bầu trời đêm khoác được tấm rèm xanh lục?",
-      explorerQ: "Gió mặt trời và từ trường Trái Đất vẽ nên cực quang ra sao?",
+      explorerQ: "Gió Mặt Trời và từ trường Trái Đất vẽ nên cực quang ra sao?",
       adultQ: "Vì sao cực quang hay xuất hiện ở vùng cực và chỉ có một số màu nhất định?",
       deepQ: "Tương tác giữa từ quyển và tầng điện ly quyết định quang phổ cực quang thế nào?",
-      open: ["Từ bão mặt trời, ta dự báo độ mạnh của cực quang chính xác đến đâu?", "Vì sao có những cơn bão làm cực quang đỏ xuất hiện ở nơi xa hai cực?", "Các hành tinh khác có từ trường tạo ra cực quang của riêng mình thế nào?"],
+      open: ["Từ bão Mặt Trời, ta dự báo độ mạnh của cực quang chính xác đến đâu?", "Vì sao có những cơn bão làm cực quang đỏ xuất hiện ở nơi xa hai cực?", "Các hành tinh khác có từ trường tạo ra cực quang của riêng mình thế nào?"],
       kidsTry: tryAtHome("Mạt sắt và nam châm", ["Một nam châm", "Mạt sắt hoặc la bàn"], ["Cùng người lớn đặt nam châm dưới một tờ giấy. Đừng để nam châm và mạt sắt dính vào miệng hay mắt.", "Rắc mạt sắt lên giấy hoặc đưa la bàn lại gần để thấy những đường sức từ vô hình."]),
       explorerTry: tryAtHome("Bóng bay tĩnh điện và tóc", ["Một quả bóng bay", "Tóc khô sạch"], ["Cọ quả bóng lên tóc.", "Đưa bóng lại gần và xem tóc dựng lên. Đó là lực điện ngay trong nhà bạn."]),
     },

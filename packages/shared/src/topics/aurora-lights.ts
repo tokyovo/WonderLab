@@ -133,11 +133,11 @@ export const auroraLights = defineCoreTopic({
         },
       },
       explorer: {
-        title: "Cực quang, gió mặt trời và không khí phát sáng",
+        title: "Cực quang, gió Mặt Trời và không khí phát sáng",
         dek: "Các hạt mang điện đi theo đường sức từ vào tầng khí quyển trên cao.",
-        body: "Mặt Trời liên tục thổi ra gió mặt trời, gồm các hạt electron và proton. Khi gió ấy mạnh lên, hoặc khi vật chất từ một vụ phun trào nhật hoa ập tới, sẽ có nhiều hạt hơn đi vào từ quyển, tức vùng từ trường bao quanh Trái Đất.\n\nTừ trường dẫn các hạt mang điện dọc theo đường sức về hai vành cực quang quanh hai cực. Ở đó, chúng va vào oxygen và nitrogen ở độ cao 100 đến 300 km. Va chạm đẩy electron trong các nguyên tử ấy lên mức năng lượng cao hơn. Khi trở về mức cũ, electron phát ra photon, tức hạt ánh sáng.\n\nOxy có thể phát sáng xanh lục hoặc đỏ. Nitrogen góp thêm màu xanh lam và tím. Các tấm rèm chuyển động vì dòng hạt bay tới và từ trường luôn thay đổi.",
+        body: "Mặt Trời liên tục thổi ra gió Mặt Trời, gồm các hạt electron và proton. Khi gió ấy mạnh lên, hoặc khi vật chất từ một vụ phun trào nhật hoa ập tới, sẽ có nhiều hạt hơn đi vào từ quyển, tức vùng từ trường bao quanh Trái Đất.\n\nTừ trường dẫn các hạt mang điện dọc theo đường sức về hai vành cực quang quanh hai cực. Ở đó, chúng va vào oxygen và nitrogen ở độ cao 100 đến 300 km. Va chạm đẩy electron trong các nguyên tử ấy lên mức năng lượng cao hơn. Khi trở về mức cũ, electron phát ra photon, tức hạt ánh sáng.\n\nOxy có thể phát sáng xanh lục hoặc đỏ. Nitrogen góp thêm màu xanh lam và tím. Các tấm rèm chuyển động vì dòng hạt bay tới và từ trường luôn thay đổi.",
         keyTakeaways: [
-          "Các hạt trong gió mặt trời cấp năng lượng cho hầu hết cực quang.",
+          "Các hạt trong gió Mặt Trời cấp năng lượng cho hầu hết cực quang.",
           "Va chạm truyền năng lượng cho các khí trên cao, rồi chúng phát sáng.",
           "Độ cao và loại khí quyết định màu của cực quang.",
         ],
@@ -156,7 +156,7 @@ export const auroraLights = defineCoreTopic({
       adult: {
         title: "Cực quang thắp sáng bầu trời vùng cực thế nào",
         dek: "Các hạt trong từ quyển kích thích oxygen và nitrogen, rồi hai khí này phát sáng.",
-        body: "Cực quang là ánh sáng do khí quyển phát ra khi có hạt mang điện lao vào. Gió mặt trời và đuôi từ quyển gia tốc các electron về phía vành cực quang. Khi lao xuống, chúng va vào oxygen và nitrogen ở tầng nhiệt.\n\nVạch xanh lục nổi tiếng 557,7 nm đến từ oxygen nguyên tử. Vạch đỏ 630,0 nm phát ra chậm hơn và xuất hiện ở cao hơn, nơi va chạm hiếm nên trạng thái kích thích tồn tại đủ lâu để phát sáng. Nitrogen góp các dải xanh lam và tím, thường ở mép dưới tấm rèm.\n\nCực quang mạnh hay yếu tùy theo hoạt động địa từ. Bão địa từ mạnh làm vành cực quang mở rộng về phía vĩ độ thấp hơn. Cơ chế ấy cũng tạo ra cực quang trên Sao Mộc và Sao Thổ, với hình dạng tùy vào từ trường và khí quyển của mỗi hành tinh.",
+        body: "Cực quang là ánh sáng do khí quyển phát ra khi có hạt mang điện lao vào. Gió Mặt Trời và đuôi từ quyển gia tốc các electron về phía vành cực quang. Khi lao xuống, chúng va vào oxygen và nitrogen ở tầng nhiệt.\n\nVạch xanh lục nổi tiếng 557,7 nm đến từ oxygen nguyên tử. Vạch đỏ 630,0 nm phát ra chậm hơn và xuất hiện ở cao hơn, nơi va chạm hiếm nên trạng thái kích thích tồn tại đủ lâu để phát sáng. Nitrogen góp các dải xanh lam và tím, thường ở mép dưới tấm rèm.\n\nCực quang mạnh hay yếu tùy theo hoạt động địa từ. Bão địa từ mạnh làm vành cực quang mở rộng về phía vĩ độ thấp hơn. Cơ chế ấy cũng tạo ra cực quang trên Sao Mộc và Sao Thổ, với hình dạng tùy vào từ trường và khí quyển của mỗi hành tinh.",
         keyTakeaways: [
           "Electron lao xuống, kích thích các nguyên tử và phân tử trong khí quyển.",
           "Vạch xanh lục và đỏ của oxygen nổi bật nhất trong nhiều đợt cực quang.",
@@ -176,8 +176,8 @@ export const auroraLights = defineCoreTopic({
       },
       deep_dive: {
         title: "Từ quyển, tầng điện ly và quang phổ cực quang",
-        dek: "Từ gió mặt trời đến các vạch cấm của oxygen và chuyển động của vành cực quang.",
-        body: "Hiện tượng tái kết nối từ ở phía ban ngày và những biến động của đuôi từ ở phía ban đêm nạp năng lượng cho từ quyển. Các dòng điện chạy dọc đường sức khép kín mạch qua tầng điện ly. Electron cực quang, thường được gia tốc qua hiệu điện thế cỡ kilovolt, trút năng lượng vào tầng nhiệt. Electron thứ cấp nối tiếp phản ứng dây chuyền, ion hóa và kích thích các hạt trung hòa.\n\nCác trạng thái 1S và 1D của oxygen nguyên tử tạo vạch 557,7 nm và 630,0 nm. Trạng thái 1D có thời gian sống dài, nên ở dưới thấp, va chạm dập tắt nó trước khi nó kịp phát sáng. Ion và phân tử nitrogen góp thêm các dải mang tên “first negative” và “first positive”. Từ quang phổ thu được, ta suy ra năng lượng của các hạt lao xuống và độ cao nơi chúng va chạm.\n\nVành cực quang không cố định. Các trận bão từ phụ làm vành sáng lên và nở rộng. Khi gió mặt trời tác động mạnh, người ở vĩ độ trung bình có thể thấy những cung đỏ hoặc cả màn cực quang. Ngày nay, nhờ vệ tinh đo tại chỗ và camera chụp toàn bầu trời, chỉ trong vài phút người ta đã liên hệ được số đo gió mặt trời với ánh sáng quan sát thấy.",
+        dek: "Từ gió Mặt Trời đến các vạch cấm của oxygen và chuyển động của vành cực quang.",
+        body: "Hiện tượng tái kết nối từ ở phía ban ngày và những biến động của đuôi từ ở phía ban đêm nạp năng lượng cho từ quyển. Các dòng điện chạy dọc đường sức khép kín mạch qua tầng điện ly. Electron cực quang, thường được gia tốc qua hiệu điện thế cỡ kilovolt, trút năng lượng vào tầng nhiệt. Electron thứ cấp nối tiếp phản ứng dây chuyền, ion hóa và kích thích các hạt trung hòa.\n\nCác trạng thái 1S và 1D của oxygen nguyên tử tạo vạch 557,7 nm và 630,0 nm. Trạng thái 1D có thời gian sống dài, nên ở dưới thấp, va chạm dập tắt nó trước khi nó kịp phát sáng. Ion và phân tử nitrogen góp thêm các dải mang tên “first negative” và “first positive”. Từ quang phổ thu được, ta suy ra năng lượng của các hạt lao xuống và độ cao nơi chúng va chạm.\n\nVành cực quang không cố định. Các trận bão từ phụ làm vành sáng lên và nở rộng. Khi gió Mặt Trời tác động mạnh, người ở vĩ độ trung bình có thể thấy những cung đỏ hoặc cả màn cực quang. Ngày nay, nhờ vệ tinh đo tại chỗ và camera chụp toàn bầu trời, chỉ trong vài phút người ta đã liên hệ được số đo gió Mặt Trời với ánh sáng quan sát thấy.",
         keyTakeaways: [
           "Tương tác giữa từ quyển và tầng điện ly gia tốc các electron cực quang.",
           "Vì va chạm dập tắt các vạch cấm của oxygen, những vạch này cho biết độ cao nơi phát sáng.",
@@ -189,7 +189,7 @@ export const auroraLights = defineCoreTopic({
           choices: [
             "Vì sao cực quang chỉ xuất hiện giữa trưa",
             "Vì sao vạch đỏ của oxygen, vốn phát ra chậm, chủ yếu xuất hiện trên cao",
-            "Vì sao gió mặt trời gồm toàn photon",
+            "Vì sao gió Mặt Trời gồm toàn photon",
           ],
           correctIndex: 1,
           explanation: "Trong không khí đặc, va chạm lấy mất năng lượng của nguyên tử trước khi nó kịp phát ra vạch đỏ.",
