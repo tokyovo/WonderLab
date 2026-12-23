@@ -103,7 +103,7 @@ describe("applyDiscoverFilters search", () => {
 describe("category filters", () => {
   it("keeps only the chosen category", () => {
     const nature = search("", { category: "nature" });
-    expect(nature).toHaveLength(9);
+    expect(nature).toHaveLength(10);
     expect(nature).toContain("son-doong-cave-jungle");
   });
 
@@ -115,15 +115,15 @@ describe("category filters", () => {
 
   it("counts topics per category and in total", () => {
     expect(countTopicsByCategory(EN)).toEqual({
-      all: 50,
-      science: 8,
-      space: 9,
-      nature: 9,
-      strange: 8,
-      history: 8,
-      human_body: 8,
+      all: 60,
+      science: 10,
+      space: 10,
+      nature: 10,
+      strange: 10,
+      history: 10,
+      human_body: 10,
     });
-    expect(countResults(EN, { query: "", category: "strange", locale: "en" })).toBe(8);
+    expect(countResults(EN, { query: "", category: "strange", locale: "en" })).toBe(10);
     expect(countResults(EN, { query: "cats purr", category: "all", locale: "en" })).toBe(1);
   });
 

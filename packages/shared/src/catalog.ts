@@ -2,20 +2,27 @@ import { CATEGORIES, DEPTH_LEVELS, LOCALES, type Category, type Topic } from "./
 import { enrichTopic } from "./enrich.ts";
 import { enrichmentFor } from "./enrichments.ts";
 import { parseTopic } from "./validate.ts";
+import { antikytheraMechanism } from "./topics/antikythera-mechanism.ts";
 import { auroraLights } from "./topics/aurora-lights.ts";
 import { bloodFallsAntarctica } from "./topics/blood-falls-antarctica.ts";
+import { boilingRiverAmazon } from "./topics/boiling-river-amazon.ts";
 import { conDaoSeaTurtles } from "./topics/con-dao-sea-turtles.ts";
 import { deathValleySailingStones } from "./topics/death-valley-sailing-stones.ts";
 import { dongSonBronzeDrums } from "./topics/dong-son-bronze-drums.ts";
 import { glowingOceans } from "./topics/glowing-oceans.ts";
+import { greatBarrierReefCorals } from "./topics/great-barrier-reef-corals.ts";
 import { greatPyramid } from "./topics/great-pyramid.ts";
 import { haLongBayKarstTowers } from "./topics/ha-long-bay-karst-towers.ts";
+import { hoiAnJapaneseBridge } from "./topics/hoi-an-japanese-bridge.ts";
 import { howAirplanesStayUp } from "./topics/how-airplanes-stay-up.ts";
 import { howCutsHeal } from "./topics/how-cuts-heal.ts";
 import { howDoRocketsLaunch } from "./topics/how-do-rockets-launch.ts";
+import { howEclipsesHappen } from "./topics/how-eclipses-happen.ts";
 import { howEyesSeeColor } from "./topics/how-eyes-see-color.ts";
 import { howLightningForms } from "./topics/how-lightning-forms.ts";
+import { howRainbowsForm } from "./topics/how-rainbows-form.ts";
 import { howSoapWorks } from "./topics/how-soap-works.ts";
+import { lakeHillierPinkLake } from "./topics/lake-hillier-pink-lake.ts";
 import { mekongDeltaFloods } from "./topics/mekong-delta-floods.ts";
 import { midAutumnMoonTides } from "./topics/mid-autumn-moon-tides.ts";
 import { muCangChaiRiceTerraces } from "./topics/mu-cang-chai-rice-terraces.ts";
@@ -34,11 +41,13 @@ import { timeNearBlackHoles } from "./topics/time-near-black-holes.ts";
 import { vaccinesTrainImmunity } from "./topics/vaccines-train-immunity.ts";
 import { vietnameseWaterPuppetry } from "./topics/vietnamese-water-puppetry.ts";
 import { whatAreShootingStars } from "./topics/what-are-shooting-stars.ts";
+import { whyBreadRises } from "./topics/why-bread-rises.ts";
 import { whyCoffeeWakesYouUp } from "./topics/why-coffee-wakes-you-up.ts";
 import { whyDidLakeNyosExplode } from "./topics/why-did-lake-nyos-explode.ts";
 import { whyDoCatsPurr } from "./topics/why-do-cats-purr.ts";
 import { whyDoEarthquakesHappen } from "./topics/why-do-earthquakes-happen.ts";
 import { whyDoKnucklesCrack } from "./topics/why-do-knuckles-crack.ts";
+import { whyFingersWrinkleInWater } from "./topics/why-fingers-wrinkle-in-water.ts";
 import { whyIceFloats } from "./topics/why-ice-floats.ts";
 import { whyIsTheOceanBlue } from "./topics/why-is-the-ocean-blue.ts";
 import { whyMagnetsStick } from "./topics/why-magnets-stick.ts";
@@ -52,6 +61,7 @@ import { whyWeDream } from "./topics/why-we-dream.ts";
 import { whyWeGetDejaVu } from "./topics/why-we-get-deja-vu.ts";
 import { whyWeGetGoosebumps } from "./topics/why-we-get-goosebumps.ts";
 import { whyWeHiccup } from "./topics/why-we-hiccup.ts";
+import { whyWeYawn } from "./topics/why-we-yawn.ts";
 
 const PHASE1_CORES = [
   whyTheSkyIsBlue,
@@ -109,6 +119,16 @@ const NEW_TOPICS: readonly Topic[] = [
   mySonChamTowers,
   whyWeHiccup,
   howEyesSeeColor,
+  howRainbowsForm,
+  whyBreadRises,
+  howEclipsesHappen,
+  greatBarrierReefCorals,
+  lakeHillierPinkLake,
+  boilingRiverAmazon,
+  hoiAnJapaneseBridge,
+  antikytheraMechanism,
+  whyFingersWrinkleInWater,
+  whyWeYawn,
 ];
 
 const RAW_TOPICS: readonly Topic[] = [
@@ -143,8 +163,8 @@ export function relatedTopics(topic: Topic, catalog: readonly Topic[] = TOPICS):
 }
 
 export function assertCatalogComplete(topics: readonly Topic[] = TOPICS): void {
-  if (topics.length !== 50) {
-    throw new Error(`Expected 50 topics, found ${topics.length}`);
+  if (topics.length !== 60) {
+    throw new Error(`Expected 60 topics, found ${topics.length}`);
   }
   const slugs = new Set<string>();
   const categories = new Set<Category>();

@@ -26,7 +26,7 @@ pnpm exec playwright install chromium
 
 ## Run locally
 
-Apply the D1 schema and seed the 50 topics, then start both apps:
+Apply the D1 schema and seed the 60 topics, then start both apps:
 
 ```bash
 pnpm db:migrate
