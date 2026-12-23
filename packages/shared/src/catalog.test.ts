@@ -63,14 +63,28 @@ const WAVE_50_SLUGS = [
   "how-eyes-see-color",
 ] as const;
 
+// The ten topics that took the catalog from 50 to 60, ten per category.
+const WAVE_60_SLUGS = [
+  "how-rainbows-form",
+  "why-bread-rises",
+  "how-eclipses-happen",
+  "great-barrier-reef-corals",
+  "lake-hillier-pink-lake",
+  "boiling-river-amazon",
+  "hoi-an-japanese-bridge",
+  "antikythera-mechanism",
+  "why-fingers-wrinkle-in-water",
+  "why-we-yawn",
+] as const;
+
 describe("catalog", () => {
-  it("ships 50 complete bilingual topics and keeps the original 12", () => {
-    expect(TOPICS).toHaveLength(50);
+  it("ships 60 complete bilingual topics and keeps the original 12", () => {
+    expect(TOPICS).toHaveLength(60);
     expect(PHASE1_SLUGS).toHaveLength(12);
     for (const slug of PHASE1_SLUGS) {
       expect(getTopicBySlug(slug)?.content.en.adult.title).toBeTruthy();
     }
-    for (const slug of [...NEW_SLUGS, ...EXPANSION_SLUGS, ...WAVE_40_SLUGS, ...WAVE_50_SLUGS]) {
+    for (const slug of [...NEW_SLUGS, ...EXPANSION_SLUGS, ...WAVE_40_SLUGS, ...WAVE_50_SLUGS, ...WAVE_60_SLUGS]) {
       expect(getTopicBySlug(slug)).toBeTruthy();
     }
     expect(() => assertCatalogComplete()).not.toThrow();
@@ -81,7 +95,7 @@ describe("catalog", () => {
     expect([...present].sort()).toEqual([...CATEGORIES].sort());
   });
 
-  it("balances the 50 topics across categories", () => {
+  it("balances the 60 topics across categories", () => {
     const counts = Object.fromEntries(
       CATEGORIES.map((category) => [
         category,
@@ -89,12 +103,12 @@ describe("catalog", () => {
       ]),
     );
     expect(counts).toEqual({
-      science: 8,
-      space: 9,
-      nature: 9,
-      strange: 8,
-      history: 8,
-      human_body: 8,
+      science: 10,
+      space: 10,
+      nature: 10,
+      strange: 10,
+      history: 10,
+      human_body: 10,
     });
   });
 
@@ -134,10 +148,10 @@ describe("catalog", () => {
     expect(getTopicBySlug("how-airplanes-fly")).toBeUndefined();
   });
 
-  it("ships 50 distinct slugs with related links that stay inside the catalog", () => {
+  it("ships 60 distinct slugs with related links that stay inside the catalog", () => {
     const slugs = TOPICS.map((topic) => topic.slug);
-    expect(slugs).toHaveLength(50);
-    expect(new Set(slugs).size).toBe(50);
+    expect(slugs).toHaveLength(60);
+    expect(new Set(slugs).size).toBe(60);
     expect(slugs).toContain("why-the-sky-is-blue");
     expect(slugs).toContain("how-airplanes-stay-up");
     expect(slugs).toContain("why-do-cats-purr");
@@ -145,7 +159,7 @@ describe("catalog", () => {
     expect(slugs).not.toContain("why-is-the-sky-blue");
 
     const titles = TOPICS.map((topic) => topic.content.en.adult.title.toLowerCase());
-    expect(new Set(titles).size).toBe(50);
+    expect(new Set(titles).size).toBe(60);
 
     for (const topic of TOPICS) {
       expect(topic.relatedSlugs).toHaveLength(3);
@@ -166,7 +180,7 @@ describe("catalog", () => {
     expect(topic?.content.vi.kids.title).toBe("Tại sao mèo gừ gừ?");
   });
 
-  it.each(["why-do-cats-purr", ...EXPANSION_SLUGS, ...WAVE_40_SLUGS, ...WAVE_50_SLUGS])("ships %s as a complete bilingual topic", (slug) => {
+  it.each(["why-do-cats-purr", ...EXPANSION_SLUGS, ...WAVE_40_SLUGS, ...WAVE_50_SLUGS, ...WAVE_60_SLUGS])("ships %s as a complete bilingual topic", (slug) => {
     const topic = getTopicBySlug(slug);
     expect(topic).toBeDefined();
     if (!topic) return;
