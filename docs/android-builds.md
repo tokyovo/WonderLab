@@ -18,13 +18,13 @@ embed the JS bundle and call the live API at
 
 1. In GitHub, open **Actions > Mobile Android Build (APK/AAB) > Run workflow**.
 2. Pick the branch, leave **build_type** as `preview-apk`, and run it.
-   Pushing a tag that starts with `v` (for example `v0.3.0-preview.1`) also
+   Pushing a tag that starts with `v` (for example `v0.4.0-preview.1`) also
    builds a preview APK.
 3. When the run finishes, download the `wonderlab-android-preview-apk`
    artifact from the run's summary page. GitHub keeps it for 30 days.
 4. Unzip it. On the phone, allow installs from unknown sources for your file
    manager or browser, then open the `.apk`. Or install over USB with
-   `adb install -r wonderlab-v0.3.0-preview.apk`.
+   `adb install -r wonderlab-v0.4.0-preview.apk`.
 
 The APK contains `arm64-v8a` and `armeabi-v7a` native libraries, which covers
 real Android phones. It does not run on x86_64 emulators. The
