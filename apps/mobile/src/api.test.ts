@@ -37,7 +37,7 @@ describe("fetchTopics", () => {
     const result = await client(fetchImpl, store).fetchTopics({ locale: "vi", level: "kids", category: "space" });
 
     expect(result.source).toBe("network");
-    expect(result.value).toHaveLength(40);
+    expect(result.value).toHaveLength(50);
     expect(String(fetchImpl.mock.calls[0]?.[0])).toBe(`${BASE}/topics?locale=vi&level=kids&category=space`);
     const cached = await store.getItem(`${CACHE_PREFIX}/topics?locale=vi&level=kids&category=space`);
     expect(JSON.parse(cached ?? "null")).toMatchObject({ savedAt: NOW });
@@ -51,13 +51,13 @@ describe("fetchTopics", () => {
     });
     const result = await client(offline, store).fetchTopics({ locale: "en", level: "adult" });
     expect(result).toMatchObject({ source: "cache", cachedAt: NOW });
-    expect(result.value).toHaveLength(40);
+    expect(result.value).toHaveLength(50);
   });
 
   it("falls back to the bundled catalog with no cache", async () => {
     const result = await client(offline).fetchTopics({ locale: "vi", level: "deep_dive" });
     expect(result.source).toBe("bundled");
-    expect(result.value).toHaveLength(40);
+    expect(result.value).toHaveLength(50);
     expect(result.value.every((item) => item.locale === "vi" && item.level === "deep_dive")).toBe(true);
   });
 
