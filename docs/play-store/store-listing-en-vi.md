@@ -1,7 +1,7 @@
 # WonderLab Google Play store listing (EN and VI)
 
 Copy for the Tokyovo Play Console listing of `com.tokyovo.wonderlab`
-v0.3.0 (versionCode 1). Every limited field sits in a fenced block
+v0.4.0 (versionCode 1). Every limited field sits in a fenced block
 under a `<!-- field: … -->` marker. To check lengths, run this:
 
 ```bash
@@ -65,7 +65,7 @@ Khoa học và điều kỳ thú song ngữ Anh – Việt, từ Thiếu nhi đ�
 ```text
 Why do cats purr? Why is the ocean blue? What makes the ground shake in an earthquake?
 
-WonderLab answers 40 big questions about science, space, nature, the human body, history, and strange phenomena. Every topic is written in English and Vietnamese, and at four depth levels, so the whole family can read about the same idea together.
+WonderLab answers 50 big questions about science, space, nature, the human body, history, and strange phenomena. Every topic is written in English and Vietnamese, and at four depth levels, so the whole family can read about the same idea together.
 
 FOUR DEPTH LEVELS
 • Kids 6–9: short, warm explanations with simple words and a try-at-home activity
@@ -102,7 +102,7 @@ WonderLab is published by Tokyovo. Questions or ideas for new topics? Email mr.n
 ```text
 Vì sao mèo kêu rừ rừ? Vì sao biển có màu xanh? Điều gì khiến mặt đất rung chuyển khi động đất?
 
-WonderLab trả lời 40 câu hỏi lớn về khoa học, vũ trụ, thiên nhiên, cơ thể người, lịch sử và những hiện tượng kỳ lạ. Mỗi chủ đề được viết bằng tiếng Anh và tiếng Việt, ở bốn mức độ sâu, để cả gia đình cùng đọc về một điều thú vị.
+WonderLab trả lời 50 câu hỏi lớn về khoa học, vũ trụ, thiên nhiên, cơ thể người, lịch sử và những hiện tượng kỳ lạ. Mỗi chủ đề được viết bằng tiếng Anh và tiếng Việt, ở bốn mức độ sâu, để cả gia đình cùng đọc về một điều thú vị.
 
 BỐN MỨC ĐỘ SÂU
 • Thiếu nhi 6–9: giải thích ngắn gọn, ấm áp, dùng từ đơn giản, kèm một hoạt động thử ở nhà
@@ -146,7 +146,7 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 | --- | --- | --- |
 | App icon, 512×512 PNG | `docs/play-store/app-icon-512.png`, downscaled from `apps/mobile/assets/icon.png` (1024×1024) | Ready |
 | Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py` |
-| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready. `05` rebuilt with `make-screenshots.py` from the reshoot in Mobile E2E run 51182154279 (PR #17): the 40-topic Curiosity Map with all three stat boxes fully visible and no stamp card behind the tab bar. `01`–`04` unchanged from the PR #11 captures and still accurate. To rebuild one slide, pass its name, for example `make-screenshots.py tmp/e2e-main/screenshots 05-saved-curiosity-map.png` |
+| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/01-discover-en.png` … `05-saved-curiosity-map.png` (5 files, 1080×1920, 9:16) | Ready. `05` rebuilt with `make-screenshots.py` from Mobile E2E run 51237396148 on main (`daf2004`): the 50-topic Curiosity Map with clean framing, all three stat boxes fully visible and no stamp card behind the tab bar. `01`–`04` unchanged from the PR #11 captures; they show no topic counts and are still accurate. To rebuild one slide, pass its name, for example `make-screenshots.py tmp/e2e-main/screenshots 05-saved-curiosity-map.png` |
 
 ## Data safety answers
 
@@ -231,28 +231,28 @@ path. Choosing 13+ avoids the Families obligations but conflicts with
 the "Kids 6–9" wording in the listing. **Nhat decides.** Update this
 section with the choice.
 
-## Release notes for v0.3.0, Closed testing (max 500)
+## Release notes for v0.4.0, Closed testing (max 500)
 
 <!-- field: notes-en max=500 -->
 ```text
-New in WonderLab 0.3.0:
-• 40 bilingual topics, 10 of them new: Mù Cang Chải rice terraces, Vietnamese water puppetry, Polynesian wayfinding, Saturn's rings, shooting stars, why coffee wakes you up, Lake Nyos, why knuckles crack, why popcorn pops and déjà vu
-• Keep Exploring: three next wonders at the end of every topic, starting with ones you haven't read
+New in WonderLab 0.4.0:
+• 50 bilingual topics, 10 of them new: how lightning forms, why magnets stick, why the Sun shines, why Venus is so hot, Côn Đảo sea turtles, Namibia's fairy circles, Death Valley's sailing stones, the Mỹ Sơn Cham towers, why we hiccup and how our eyes tell red from blue
+• Each new topic comes at all four depths, in English and Vietnamese
 Please report bugs, confusing wording or translation issues to mr.nhatvo@gmail.com.
 ```
 
 <!-- field: notes-vi max=500 -->
 ```text
-Có gì mới trong WonderLab 0.3.0:
-• 40 chủ đề song ngữ, trong đó có 10 chủ đề mới: ruộng bậc thang Mù Cang Chải, múa rối nước, cách người Polynesia tìm đường trên biển, vành đai sao Thổ, sao băng, vì sao cà phê giúp tỉnh táo, hồ Nyos, vì sao bẻ khớp ngón tay kêu, vì sao bỏng ngô nổ và déjà vu
-• Khám phá tiếp: ba điều kỳ diệu tiếp theo ở cuối mỗi chủ đề, ưu tiên những gì bạn chưa đọc
+Có gì mới trong WonderLab 0.4.0:
+• 50 chủ đề song ngữ, thêm 10 chủ đề mới: tia sét hình thành như thế nào, vì sao nam châm chỉ hút một số đồ vật, vì sao Mặt Trời chiếu sáng, vì sao sao Kim nóng đến thế, vích Côn Đảo, vòng tròn tiên ở Namibia, những hòn đá biết đi ở Thung lũng Chết, Mỹ Sơn và bí ẩn những bức tường gạch, nấc cụt và mắt nhìn thấy màu sắc như thế nào
+• Mỗi chủ đề mới đều có đủ bốn mức, bằng tiếng Anh và tiếng Việt
 Hãy báo lỗi, câu chữ khó hiểu hoặc lỗi dịch tới mr.nhatvo@gmail.com.
 ```
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| notes-en | 441 | 500 |
-| notes-vi | 453 | 500 |
+| notes-en | 447 | 500 |
+| notes-vi | 499 | 500 |
 
 In the Play Console release notes box, wrap each block in language
 tags, then paste:
