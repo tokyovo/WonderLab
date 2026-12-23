@@ -4,6 +4,8 @@ import { enrichmentFor } from "./enrichments.ts";
 import { parseTopic } from "./validate.ts";
 import { auroraLights } from "./topics/aurora-lights.ts";
 import { bloodFallsAntarctica } from "./topics/blood-falls-antarctica.ts";
+import { conDaoSeaTurtles } from "./topics/con-dao-sea-turtles.ts";
+import { deathValleySailingStones } from "./topics/death-valley-sailing-stones.ts";
 import { dongSonBronzeDrums } from "./topics/dong-son-bronze-drums.ts";
 import { glowingOceans } from "./topics/glowing-oceans.ts";
 import { greatPyramid } from "./topics/great-pyramid.ts";
@@ -11,10 +13,14 @@ import { haLongBayKarstTowers } from "./topics/ha-long-bay-karst-towers.ts";
 import { howAirplanesStayUp } from "./topics/how-airplanes-stay-up.ts";
 import { howCutsHeal } from "./topics/how-cuts-heal.ts";
 import { howDoRocketsLaunch } from "./topics/how-do-rockets-launch.ts";
+import { howEyesSeeColor } from "./topics/how-eyes-see-color.ts";
+import { howLightningForms } from "./topics/how-lightning-forms.ts";
 import { howSoapWorks } from "./topics/how-soap-works.ts";
 import { mekongDeltaFloods } from "./topics/mekong-delta-floods.ts";
 import { midAutumnMoonTides } from "./topics/mid-autumn-moon-tides.ts";
 import { muCangChaiRiceTerraces } from "./topics/mu-cang-chai-rice-terraces.ts";
+import { mySonChamTowers } from "./topics/my-son-cham-towers.ts";
+import { namibiaFairyCircles } from "./topics/namibia-fairy-circles.ts";
 import { octopusRnaAndColor } from "./topics/octopus-rna-and-color.ts";
 import { phoBrothChemistry } from "./topics/pho-broth-chemistry.ts";
 import { polynesianWayfinding } from "./topics/polynesian-wayfinding.ts";
@@ -35,13 +41,17 @@ import { whyDoEarthquakesHappen } from "./topics/why-do-earthquakes-happen.ts";
 import { whyDoKnucklesCrack } from "./topics/why-do-knuckles-crack.ts";
 import { whyIceFloats } from "./topics/why-ice-floats.ts";
 import { whyIsTheOceanBlue } from "./topics/why-is-the-ocean-blue.ts";
+import { whyMagnetsStick } from "./topics/why-magnets-stick.ts";
 import { whyMarsIsRed } from "./topics/why-mars-is-red.ts";
 import { whyPopcornPops } from "./topics/why-popcorn-pops.ts";
 import { whySaturnHasFlatRings } from "./topics/why-saturn-has-flat-rings.ts";
 import { whyTheSkyIsBlue } from "./topics/why-the-sky-is-blue.ts";
+import { whyTheSunShines } from "./topics/why-the-sun-shines.ts";
+import { whyVenusIsSoHot } from "./topics/why-venus-is-so-hot.ts";
 import { whyWeDream } from "./topics/why-we-dream.ts";
 import { whyWeGetDejaVu } from "./topics/why-we-get-deja-vu.ts";
 import { whyWeGetGoosebumps } from "./topics/why-we-get-goosebumps.ts";
+import { whyWeHiccup } from "./topics/why-we-hiccup.ts";
 
 const PHASE1_CORES = [
   whyTheSkyIsBlue,
@@ -89,6 +99,16 @@ const NEW_TOPICS: readonly Topic[] = [
   muCangChaiRiceTerraces,
   whyCoffeeWakesYouUp,
   whyDoKnucklesCrack,
+  howLightningForms,
+  whyMagnetsStick,
+  whyTheSunShines,
+  whyVenusIsSoHot,
+  conDaoSeaTurtles,
+  namibiaFairyCircles,
+  deathValleySailingStones,
+  mySonChamTowers,
+  whyWeHiccup,
+  howEyesSeeColor,
 ];
 
 const RAW_TOPICS: readonly Topic[] = [
@@ -123,8 +143,8 @@ export function relatedTopics(topic: Topic, catalog: readonly Topic[] = TOPICS):
 }
 
 export function assertCatalogComplete(topics: readonly Topic[] = TOPICS): void {
-  if (topics.length !== 40) {
-    throw new Error(`Expected 40 topics, found ${topics.length}`);
+  if (topics.length !== 50) {
+    throw new Error(`Expected 50 topics, found ${topics.length}`);
   }
   const slugs = new Set<string>();
   const categories = new Set<Category>();
