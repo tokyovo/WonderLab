@@ -64,7 +64,7 @@ export function LabScreen({ wonder, world, missions, narration, onMission, onNex
       <MissionBar wonder={wonder} world={world} missions={missions} current={current} praised={moment.praised} hint={words} />
       <View ref={lab} collapsable={false} style={{ flex: 1 }} onLayout={(event) => setHeight(event.nativeEvent.layout.height)}>
         {height > 0 ? (
-          <ScrollView testID="play-body" style={{ flex: 1 }} contentContainerStyle={{ minHeight: height, paddingHorizontal: SPACE.sm, justifyContent: "flex-end" }} keyboardShouldPersistTaps="handled">
+          <ScrollView testID="play-body" style={{ flex: 1 }} contentContainerStyle={{ minHeight: height, paddingHorizontal: SPACE.sm, justifyContent: "center" }} keyboardShouldPersistTaps="handled">
             <LabView lab={wonder.lab} locale={locale} accent={world.deep} onMission={onMission} room={room} />
           </ScrollView>
         ) : null}
@@ -172,6 +172,8 @@ function MissionBar({ wonder, world, missions, current, praised, hint }: { wonde
   const [open, setOpen] = useState(false);
   const texts = wonder.lab.missions.map((mission) => mission.text[locale]);
   const happy = praised !== null;
+  // The largest text needs every bit of the width and the height.
+  const large = theme.size(10) > 13;
   const line = happy ? t.starWon : current === null ? t.missionsAll : (texts[current] ?? "");
   return (
     <View style={{ zIndex: 5, paddingHorizontal: SPACE.sm, paddingVertical: 6 }}>
@@ -192,11 +194,11 @@ function MissionBar({ wonder, world, missions, current, praised, hint }: { wonde
           onPress={() => setOpen(!open)}
           style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: 10, paddingVertical: 2 }}
         >
-          <Emoji size={20}>{happy || current === null ? "⭐" : "🎯"}</Emoji>
+          {large ? null : <Emoji size={20}>{happy ? "🎉" : current === null ? "⭐" : "🎯"}</Emoji>}
           <View style={{ flex: 1, justifyContent: "center" }}>
             {/* Room for the longest mission, so the lab stays put when the mission changes. */}
             <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ flexDirection: "row", overflow: "hidden", opacity: 0 }}>
-              {[...texts, t.missionsAll].map((text, i) => <MissionText key={i} hidden>{text}</MissionText>)}
+              {(large ? [line] : [...texts, t.missionsAll]).map((text, i) => <MissionText key={i} hidden>{text}</MissionText>)}
             </View>
             <View testID="mission-now" accessibilityLiveRegion="polite" style={{ position: "absolute", left: 0, right: 0 }}>
               <MissionText>{line}</MissionText>

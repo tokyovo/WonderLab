@@ -106,6 +106,7 @@ export type FooterAction = { readonly testID?: string; readonly label: string; r
 // The main button of a step. Until it can be pressed it is only a line of
 // words, so nobody mistakes it for something to tap.
 export function MainButton({ testID = "play-next", label, spoken, disabled, onPress }: FooterAction) {
+  const { theme } = useApp();
   if (!disabled) return <BigButton testID={testID} label={label} accessibilityLabel={spoken} onPress={onPress} />;
   return (
     <Pressable
@@ -116,7 +117,7 @@ export function MainButton({ testID = "play-next", label, spoken, disabled, onPr
       disabled
       style={{ minHeight: 60, alignItems: "center", justifyContent: "center", paddingHorizontal: SPACE.sm }}
     >
-      <Txt size={17} bold tone="muted" style={{ textAlign: "center" }}>
+      <Txt size={17} bold tone="muted" style={{ textAlign: "center", fontSize: Math.min(24, theme.size(17)), lineHeight: Math.min(30, theme.size(24)) }}>
         {label}
       </Txt>
     </Pressable>

@@ -25,7 +25,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
   const { config } = lab;
   const { input, setInput, reading, finish, reset } = useLab(arrangeEngine, lab, onMission, { settle: false });
   const { theme } = useApp();
-  const { fits } = useSnug();
+  const { fits, tight } = useSnug();
   const least = useSceneMin();
   const reduced = useReducedMotion();
   const still = useContext(LabStillContext) !== null;
@@ -143,7 +143,8 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
               ? say(locale, `${locked.length} in place, ${total - locked.length} to go!`, `Đã đúng ${locked.length}, còn ${total - locked.length} thẻ nữa!`)
               : say(locale, "None right yet. Mix it up!", "Chưa đúng cái nào. Đổi thử nhé!")
             : how;
-  const statuses = longest([how, partly, ...config.items.map((_, i) => holding(i))], 3);
+  // Large words keep only the room they need, so the cards get the rest.
+  const statuses = fits && !tight ? [] : longest([how, partly, ...config.items.map((_, i) => holding(i))], 3);
 
   if (still) return <ArrangePicture config={config} slots={slots} locale={locale} />;
   const card = (item: number) => {
@@ -226,7 +227,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
   return (
     <LabFrame
       locale={locale} status={status} statuses={statuses} onReset={startAgain}
-      scene={fits ? <ScrollView nestedScrollEnabled persistentScrollbar style={{ ...GIVES_WAY, minHeight: least }}>{board}</ScrollView> : board}
+      scene={fits ? <ScrollView nestedScrollEnabled persistentScrollbar style={{ ...GIVES_WAY, minHeight: tight ? least : least * 1.4 }}>{board}</ScrollView> : board}
     >
       {solved ? null : <LabButton testID="lab-check" icon="🔎" label={say(locale, "Check", "Kiểm tra")} fill={accent} disabled={!ready} onPress={check} />}
     </LabFrame>

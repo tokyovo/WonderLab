@@ -2,7 +2,7 @@ import { LAUNCH_LIMITS, launchEngine, newFlight, stepFlight, type Flight, type L
 import { memo, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { Animated } from "react-native";
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Polygon, Rect, Stop } from "react-native-svg";
-import { Art, Burst, DragPad, Draggable, formatNumber, LabButton, LabFrame, Layer, say, scatter, Scene, Slider, Tag, useScale, W, withUnit } from "./kit.tsx";
+import { Art, Burst, DragPad, Draggable, formatNumber, LabButton, LabFrame, Layer, NIGHT, say, scatter, Scene, Slider, Tag, useScale, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { LabStillContext } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -235,7 +235,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
       }}
       scene={
         <Scene
-          height={H} background={look.sky}
+          height={H} background={phase === "build" ? look.sky : NIGHT}
           label={`${status} ${say(locale, `Engines: ${engines}. Fuel tanks: ${tanks}.`, `Động cơ: ${engines}. Bình nhiên liệu: ${tanks}.`)}`}
           overlay={
             moving ? null : (
