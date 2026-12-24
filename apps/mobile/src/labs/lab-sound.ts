@@ -158,6 +158,10 @@ export const LEVERS: Readonly<Record<string, (values: readonly number[]) => Cue>
   "why-bees-dance": () => cue("buzz", 1, 0.5, { rest: 120 }),
 };
 
+// One quiet tap when a slider comes to rest between two stages: higher up the
+// slider, higher the tap.
+const rested = (value: number, min: number, max: number) => cue("tock", 0.8 + (0.8 * (value - min)) / (max - min), 0.3, { rest: 140 });
+
 type Effect = LabOf<"mix">["config"]["results"][number]["effect"];
 const RESULT: Record<Effect, Cue | null> = {
   bubbles: cue("fizz"),
@@ -216,7 +220,8 @@ export function labChange(slug: string, lab: Lab, before: unknown, after: unknow
       const { stage } = read(lab.config, b);
       if (stage !== read(lab.config, a).stage) return MOMENTS[slug]?.[stage] ?? cue("step", 0.8 + stage * 0.15, 0.55);
       // Hotter still, and more kernels go.
-      return slug === "why-popcorn-pops" && stage === 3 && b.value > a.value ? cue("pops", 1.2) : null;
+      if (slug === "why-popcorn-pops" && stage === 3 && b.value > a.value) return cue("pops", 1.2);
+      return rested(b.value, lab.config.control.min, lab.config.control.max);
     }
     case "mix": {
       const [a, b] = [before, after] as [LabInput<"mix">, LabInput<"mix">];
@@ -233,7 +238,11 @@ export function labChange(slug: string, lab: Lab, before: unknown, after: unknow
       if (lever) return lever(b.values);
       const { read } = ENGINES.tune;
       const { band } = read(lab.config, b);
-      if (band === read(lab.config, a).band) return null;
+      if (band === read(lab.config, a).band) {
+        const moved = b.values.findIndex((value, i) => value !== a.values[i]);
+        const slider = lab.config.sliders[moved];
+        return slider ? rested(b.values[moved] ?? slider.min, slider.min, slider.max) : null;
+      }
       return MOMENTS[slug]?.[band] ?? plain(slug, lab.config.bands[band]?.mood === "good");
     }
     case "grow": {

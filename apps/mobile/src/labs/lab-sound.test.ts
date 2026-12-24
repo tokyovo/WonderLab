@@ -96,8 +96,8 @@ describe("labChange", () => {
   it("pops the corn only when it is hot enough", () => {
     expect(heard("why-popcorn-pops", { value: 175 }, { value: 180 }).sound).toBe("pops");
     expect(heard("why-popcorn-pops", { value: 180 }, { value: 185 }).sound).toBe("pops");
-    expect(change("why-popcorn-pops", { value: 185 }, { value: 180 })).toBeNull();
-    expect(change("why-popcorn-pops", { value: 160 }, { value: 165 })).toBeNull();
+    expect(heard("why-popcorn-pops", { value: 185 }, { value: 180 }).sound).toBe("tock");
+    expect(heard("why-popcorn-pops", { value: 160 }, { value: 165 }).sound).toBe("tock");
   });
 
   it("loads the raft, then sinks it, but only softly for the Titanic", () => {

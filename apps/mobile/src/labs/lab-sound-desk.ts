@@ -15,12 +15,15 @@ const THEN_MS = 170;
 
 export function createDesk(out: SoundOut): Desk {
   let last = -Infinity;
+  // Something worth hearing is waiting for its turn.
+  let due = false;
   let start: ReturnType<typeof setTimeout> | undefined;
   let end: ReturnType<typeof setTimeout> | undefined;
   let next: ReturnType<typeof setTimeout> | undefined;
 
   const play = (cue: Cue) => {
     last = Date.now();
+    due = false;
     clearTimeout(end);
     clearTimeout(next);
     out.play(cue);
@@ -29,6 +32,7 @@ export function createDesk(out: SoundOut): Desk {
     if (then) next = setTimeout(() => play(then), THEN_MS);
   };
   const hush = () => {
+    due = false;
     clearTimeout(start);
     clearTimeout(end);
     clearTimeout(next);
@@ -39,10 +43,16 @@ export function createDesk(out: SoundOut): Desk {
     change(change) {
       if (change === null) return;
       if (change === "hush") return hush();
+      // A tap for a slider at rest must not push out the news it brought.
+      if (due && change.rest > 0) return;
       clearTimeout(start);
+      clearTimeout(next);
       const wait = Math.max(change.rest, last + GAP_MS - Date.now());
       if (wait <= 0) play(change);
-      else start = setTimeout(() => play(change), wait);
+      else {
+        due = change.rest === 0;
+        start = setTimeout(() => play(change), wait);
+      }
     },
   };
 }

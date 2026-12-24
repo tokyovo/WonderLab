@@ -46,6 +46,16 @@ describe("the sound desk", () => {
     expect(log).toEqual([10]);
   });
 
+  it("keeps the news of a new band when the slider then comes to rest", () => {
+    desk.change(cue(1));
+    vi.advanceTimersByTime(50);
+    desk.change(cue(2));
+    vi.advanceTimersByTime(50);
+    desk.change(cue(3, { rest: 140 }));
+    vi.advanceTimersByTime(1000);
+    expect(log).toEqual([1, 2]);
+  });
+
   it("drops what was to follow when something else happens or it is hushed", () => {
     desk.change(cue(1, { then: cue(2) }));
     vi.advanceTimersByTime(500);
