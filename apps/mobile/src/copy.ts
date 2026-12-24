@@ -414,7 +414,7 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     missionsAll: "Bạn có đủ 3 sao rồi! Chơi tiếp, hoặc tìm hiểu vì sao nhé.",
     starWon: "Bạn được một ngôi sao!",
     hint: "Gợi ý",
-    hintNudge: "Bạn cần gợi ý không?",
+    hintNudge: "Bạn cần gợi ý?",
     hintMore: "Rõ hơn",
     missionSkip: "Cho mình xem lời giải",
     findOutWhy: "Tìm hiểu vì sao",
