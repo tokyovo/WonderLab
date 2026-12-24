@@ -28,8 +28,8 @@ tags:
     timeout: 20000
 # Boxes are on the left and cards on the right, both on screen at this height.
 - swipe:
-    start: "75%,55%"
-    end: "35%,55%"
+    start: "75%,51%"
+    end: "27%,41%"
     duration: 900
 - extendedWaitUntil:
     visible:
@@ -61,18 +61,8 @@ tags:
     id: "lab-card-5"
 - tapOn:
     id: "lab-spot-5"
-- scrollUntilVisible:
-    element:
-      id: "lab-check"
-    direction: DOWN
-    timeout: 20000
 - tapOn:
     id: "lab-check"
-- scrollUntilVisible:
-    element:
-      id: "missions"
-    direction: UP
-    timeout: 20000
 - extendedWaitUntil:
     visible:
       id: "mission-2-done"

@@ -1,0 +1,94 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - play
+---
+# Three more kinds of lab, a hint, and a story card that shows the lab. The
+# store pictures come from here too.
+- launchApp:
+    clearState: true
+- runFlow: subflows/start.yaml
+
+# Popcorn: heat it until it pops, then see the pop on its story card.
+- runFlow:
+    file: subflows/open-lab.yaml
+    env:
+      QUERY: "popcorn"
+      SLUG: "why-popcorn-pops"
+- tapOn:
+    id: "lab-hint"
+- extendedWaitUntil:
+    visible:
+      id: "hint"
+    timeout: 10000
+- repeat:
+    times: 34
+    commands:
+      - tapOn:
+          id: "lab-value-plus"
+          retryTapIfNoChange: false
+          waitToSettleTimeoutMs: 50
+- extendedWaitUntil:
+    visible:
+      id: "mission-0-done"
+    timeout: 20000
+- waitForAnimationToEnd:
+    timeout: 3000
+- takeScreenshot: "18-popcorn"
+- tapOn:
+    id: "play-next"
+- repeat:
+    times: 3
+    commands:
+      - extendedWaitUntil:
+          visible:
+            id: "play-step-2"
+          timeout: 10000
+      - tapOn:
+          id: "play-next"
+          retryTapIfNoChange: false
+- extendedWaitUntil:
+    visible:
+      id: "story-3"
+    timeout: 10000
+- takeScreenshot: "19-story"
+- tapOn:
+    id: "play-close"
+
+# Goosebumps: stroke the fur the wrong way. The sliders stay still.
+- runFlow:
+    file: subflows/open-lab.yaml
+    env:
+      QUERY: "goosebumps"
+      SLUG: "why-we-get-goosebumps"
+- repeat:
+    times: 3
+    commands:
+      - swipe:
+          start: "50%,38%"
+          end: "50%,28%"
+          duration: 500
+- extendedWaitUntil:
+    visible:
+      id: "mission-[0-2]-done"
+    timeout: 10000
+- takeScreenshot: "20-fur"
+- tapOn:
+    id: "play-close"
+
+# Penguins on the ice.
+- runFlow:
+    file: subflows/open-lab.yaml
+    env:
+      QUERY: "penguin"
+      SLUG: "why-ice-floats"
+- repeat:
+    times: 4
+    commands:
+      - tapOn:
+          id: "lab-add"
+          retryTapIfNoChange: false
+- extendedWaitUntil:
+    visible:
+      id: "mission-1-done"
+    timeout: 10000
+- takeScreenshot: "21-penguins"

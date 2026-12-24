@@ -96,7 +96,7 @@ ET.ElementTree(root).write(out, encoding="utf-8", xml_declaration=True)
 PY
 
 # Newer Maestro versions may write screenshots under the test output dir.
-find "$OUT_DIR/maestro" -name '[01][0-9]-*.png' -exec cp -n {} "$OUT_DIR/screenshots/" \; 2>/dev/null || true
+find "$OUT_DIR/maestro" -name '[0-2][0-9]-*.png' -exec cp -n {} "$OUT_DIR/screenshots/" \; 2>/dev/null || true
 
 if [ "$status" -ne 0 ]; then
   echo "Maestro failed; capturing logcat" >&2
@@ -107,7 +107,8 @@ timeout 60 adb logcat -d > "$OUT_DIR/logcat.txt" || true
 ls -la "$OUT_DIR/screenshots"
 if [ "$status" -eq 0 ]; then
   for shot in 01-welcome 02-home-en 03-home-vi 04-guess 05-lab 06-discover 07-reward 08-browse 09-article \
-    10-article-large-high-contrast 11-collection 12-family-quiz 13-locked 14-grown-up-check 15-plus; do
+    10-article-large-high-contrast 11-collection 12-family-quiz 13-locked 14-grown-up-check 15-plus \
+    18-popcorn 19-story 20-fur 21-penguins; do
     if [ ! -f "$OUT_DIR/screenshots/$shot.png" ]; then
       echo "Missing screenshot $shot.png" >&2
       status=1

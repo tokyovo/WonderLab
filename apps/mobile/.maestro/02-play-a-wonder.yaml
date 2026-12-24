@@ -30,32 +30,24 @@ tags:
 - tapOn:
     id: "play-next"
 
-# Play: two engines and two tanks win the second and third missions.
+# Play: one engine can't lift two tanks, which wins the second mission. A
+# second engine wins the other two. All of it fits on one screen.
 - extendedWaitUntil:
     visible:
       id: "play-step-1"
     timeout: 20000
-- scrollUntilVisible:
-    element:
-      id: "lab-tanks-plus"
-    direction: DOWN
-    timeout: 20000
 - tapOn:
     id: "lab-tanks-plus"
 - tapOn:
+    id: "lab-launch"
+- extendedWaitUntil:
+    visible:
+      id: "mission-1-done"
+    timeout: 30000
+- tapOn:
     id: "lab-engines-plus"
-- scrollUntilVisible:
-    element:
-      id: "lab-launch"
-    direction: UP
-    timeout: 20000
 - tapOn:
     id: "lab-launch"
-- scrollUntilVisible:
-    element:
-      id: "missions"
-    direction: UP
-    timeout: 20000
 - extendedWaitUntil:
     visible:
       id: "mission-2-done"

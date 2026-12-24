@@ -1,0 +1,22 @@
+# Finds a free wonder, makes a guess and opens its lab.
+appId: com.tokyovo.wonderlab
+---
+- runFlow:
+    file: search.yaml
+    env:
+      QUERY: "${QUERY}"
+      SLUG: "${SLUG}"
+- tapOn:
+    id: "topic-play-${SLUG}"
+- extendedWaitUntil:
+    visible:
+      id: "guess-0"
+    timeout: 20000
+- tapOn:
+    id: "guess-0"
+- tapOn:
+    id: "play-next"
+- extendedWaitUntil:
+    visible:
+      id: "lab-scene"
+    timeout: 20000

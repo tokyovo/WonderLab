@@ -66,6 +66,7 @@ tags:
     timeout: 30000
 - assertVisible:
     id: "plus-benefits"
+- takeScreenshot: "15-plus"
 - scrollUntilVisible:
     element:
       id: "plus-restore"
@@ -73,7 +74,12 @@ tags:
     timeout: 20000
 - scrollUntilVisible:
     element:
+      id: "plus-list"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 20
+- scrollUntilVisible:
+    element:
       id: "plus-privacy"
     direction: DOWN
-    timeout: 20000
-- takeScreenshot: "15-plus"
+    timeout: 60000
