@@ -9,6 +9,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
+import { setSpeaking } from "./labs/lab-sound-out.ts";
 import {
   IDLE,
   createNarrator,
@@ -56,7 +57,14 @@ export function useNarration(
   rate: NarrationRate,
 ): Narration {
   const [state, setState] = useState<NarrationState>(IDLE);
-  const narrator = useMemo(() => createNarrator(engine, setState), []);
+  const narrator = useMemo(
+    () =>
+      createNarrator(engine, (next) => {
+        setSpeaking(next.status === "playing");
+        setState(next);
+      }),
+    [],
+  );
   const [voices, setVoices] = useState<readonly VoiceInfo[] | null>(null);
 
   useEffect(() => {

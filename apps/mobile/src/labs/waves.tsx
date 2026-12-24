@@ -4,6 +4,7 @@ import { Animated } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
 import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, lightColor, Row, say, Scene, Slider, snap, Tag, visibleColor, W, widest, withUnit, type Point } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue, type Num } from "./motion.ts";
+import { useSoundNote } from "./lab-sound-hook.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 310;
@@ -43,6 +44,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
   const period = Math.round(2600 - quick * 1900);
   const loop = useLoop(!reduced, period);
   const mark = landmarks[reading.landmark];
+  const note = useSoundNote(lab.config, input.rate)?.[locale] ?? "";
   const knob = useSpring(share, reduced, { tension: 120, friction: 9 });
   const hop = useValue(1);
   useEffect(() => {
@@ -72,7 +74,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
       scene={
         <Scene
           height={H} background={BACKS[medium]}
-          label={`${status} ${rate.name[locale]}: ${shown}. ${strength.name[locale]}: ${input.strength}/5`}
+          label={`${status} ${rate.name[locale]}: ${shown}. ${strength.name[locale]}: ${input.strength}/5. ${note}`}
           overlay={
             <>
               {/* Grab the wave itself: pull up to make it stronger. */}
@@ -89,6 +91,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
             <Emoji x={W - 46} y={MID - 78} size={44} scale={hop}>{view.icon}</Emoji>
           </Layer>
           <Tag x={12} y={10} w={250} align="left" tone="dark" size={15}>{shown}</Tag>
+          {note ? <Tag x={12} y={42} w={264} align="left" tone="dark" size={12}>{note}</Tag> : null}
           <Finder config={lab.config} active={reading.landmark} />
           <Layer x={TRACK.x - 15} y={TRACK.y - 15} w={30} h={30} dx={mapTo(knob, [0, 1], [0, TRACK.w])} style={{ borderRadius: 99, borderWidth: 5, borderColor: accent, backgroundColor: "#fff" }} />
         </Scene>

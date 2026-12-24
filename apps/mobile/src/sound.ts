@@ -15,7 +15,7 @@ let audioMode: Promise<void> | null = null;
 
 // Until this is set, Android pauses the family's music for every sound. So
 // nothing plays before it, or at all if it fails.
-function mixQuietly(): Promise<void> {
+export function mixQuietly(): Promise<void> {
   audioMode ??= setAudioModeAsync({ interruptionMode: "mixWithOthers", playsInSilentMode: false });
   return audioMode;
 }
