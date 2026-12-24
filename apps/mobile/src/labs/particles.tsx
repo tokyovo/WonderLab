@@ -93,7 +93,7 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
             <>
               <Kitchen thermal={thermal} />
               <Flames heat={about.heat} loop={loopA} thermal={thermal} />
-              <Pot color={color} look={look} />
+              <Pot color={color} look={place ? "packed" : look} />
             </>
           )}
           {TEAMS.map((members, team) => (

@@ -29,7 +29,7 @@ tags:
           waitToSettleTimeoutMs: 50
 - extendedWaitUntil:
     visible:
-      id: "mission-0-done"
+      id: "mission-2-done"
     timeout: 20000
 - waitForAnimationToEnd:
     timeout: 3000

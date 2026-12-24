@@ -33,8 +33,8 @@ export const whyBreadRises = defineWonder({
     ],
     kids: [
       { text: t("Puff up the dough", "Làm cho cục bột phồng lên"), goal: { kind: "stage", index: 2 } },
-      { text: t("Bake it into real bread", "Nướng thành ổ bánh mì thật"), goal: { kind: "stage", index: 5 } },
       { text: t("Kill the yeast, but stop before it's bread", "Làm men chết, nhưng dừng trước khi thành bánh"), goal: { kind: "stage", index: 4 } },
+      { text: t("Bake it into real bread", "Nướng thành ổ bánh mì thật"), goal: { kind: "stage", index: 5 } },
     ],
     shots: [
       null,
