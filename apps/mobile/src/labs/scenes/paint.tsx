@@ -13,6 +13,16 @@ export type Expression = "happy" | "calm" | "sleepy" | "asleep" | "worried" | "s
 export const feel = (mood: Mood, low: Expression, good: Expression, high: Expression) => ({ low, good, high })[mood];
 export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 // The share of one slider. A scene still draws well when its topic has fewer sliders.
+// Places that a drawing and its grips share.
+const FEET = [[-1, -34], [1, 32], [1, -34], [-1, 32]] as const;
+export const GECKO = {
+  x: 134, y: 150, feet: FEET,
+  foot(foot: number, on: boolean) {
+    const [side, dy] = FEET[foot] ?? FEET[0];
+    return { x: 134 + side * (on ? 58 : 50), y: 150 + dy + (on ? -14 : 12) };
+  },
+};
+export const MUSCLE_HAND = (teams: number) => lerp(140, 84, teams);
 export const part = (props: SceneProps, slider: number, missing = 0.5) => props.fractions[slider] ?? missing;
 
 // A drawn piece that moves as a whole around `pivot`. The pivot and the art

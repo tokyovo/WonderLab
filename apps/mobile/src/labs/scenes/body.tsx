@@ -3,7 +3,7 @@ import { Circle, ClipPath, Defs, Ellipse, G, Path, Rect } from "react-native-svg
 import { blend, Layer, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
 import { Cat, CatHead } from "./cast.tsx";
-import { appear, Backdrop, Cloud, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Splash, Stream } from "./paint.tsx";
+import { appear, Backdrop, Cloud, Face, feel, Glow, hill, lerp, MUSCLE_HAND, part, Piece, pulse, SCENE_H, Splash, Stream } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
 // The way blood takes from the heart to the cat: over an arch, then down.
@@ -24,7 +24,7 @@ function along(loop: Num, start: number, axis: 0 | 1): Num {
 
 // Sliders: beats each minute, blood in each beat.
 export function Heart(props: SceneProps) {
-  const { mood, band, bandCount, level, reducedMotion: still } = props;
+  const { mood, band, bandCount, level, reducedMotion: still, touching: { tug } } = props;
   const squeeze = part(props, 1);
   const rate = lerp(40, 180, part(props, 0));
   const beat = useLoop(!still, 60000 / rate);
@@ -48,7 +48,7 @@ export function Heart(props: SceneProps) {
       {Array.from({ length: cells }, (_, i) => (
         <Piece key={i} x={-8} y={-8} w={16} h={16} dx={along(flow, i / cells, 0)} dy={along(flow, i / cells, 1)} opacity={appear(flow, i / cells)}><Circle r={6.5} fill="#D7263D" stroke="#8C1427" strokeWidth={1.5} /><Circle r={2.5} fill="#F58A94" /></Piece>
       ))}
-      <Layer x={0} y={0} w={W} h={SCENE_H} style={{ transformOrigin: "35.5% 56%" }} scale={size}>
+      <Layer x={0} y={0} w={W} h={SCENE_H} style={{ transformOrigin: "35.5% 56%" }} scale={Animated.multiply(size, interpolate(tug.x, [0, 1], [1, 0.84]))}>
         {/* A quick squeeze, then a rest, once for each beat. */}
         <Piece x={36} y={72} w={184} h={196} pivot={[128, 170]} scale={interpolate(beat, [0, 0.14, 0.32, 0.5, 1], [1, 1 - kick, 1 + kick * 0.5, 1, 1])}>
           <Path d="M92 116 Q88 88 108 86 M150 112 V92" stroke="#A31D35" strokeWidth={18} strokeLinecap="round" fill="none" /><Path d="M92 116 Q88 88 108 86" stroke="#4D7FC4" strokeWidth={12} strokeLinecap="round" fill="none" />
@@ -83,7 +83,11 @@ export function Muscle(props: SceneProps) {
   const spark = useLoop(!still, lerp(2400, 900, teams));
   const strain = useLoop(!still, 480);
   const arms = useSpring(lerp(0.55, 1.35, level), still, { tension: 90, friction: 5 });
-  const lift = useSpring({ low: 26, good: 8, high: 0 }[mood], still);
+  // The hands rise with the effort, so the finger can lift the load.
+  const top = mood === "low" ? 138 : 116;
+  const hand = MUSCLE_HAND(teams);
+  const lift = useSpring(hand - 112, still, { tension: 120, friction: 8 });
+  const reach = useSpring((206 - hand) / (206 - top), still, { tension: 120, friction: 8 });
   const lit = Math.round(lerp(2, 19, teams));
   const fat = lerp(6, 10, part(props, 1));
   return (
@@ -99,8 +103,10 @@ export function Muscle(props: SceneProps) {
             {mood === "high" ? <G><Rect x={36} y={44} width={132} height={69} rx={4} fill="#D69A5B" stroke="#7A4A2E" strokeWidth={4} /><Path d="M36 66 H168 M92 44 V66 H112 V44" stroke="#7A4A2E" strokeWidth={3} fill="#F0D3A0" /><Face x={102} y={88} s={16} look="asleep" /></G> : null}
           </Piece>
         </Layer>
-        <Piece x={12} y={106} w={180} h={160}>
+        <Piece x={12} y={106} w={180} h={110} pivot={[102, 206]} scaleY={reach}>
           <Path d={mood === "low" ? "M84 206 Q58 196 72 168 L92 138 M120 206 Q146 196 132 168 L112 138" : "M82 206 Q40 190 48 158 L66 116 M122 206 Q164 190 156 158 L138 116"} stroke="#C97B2F" strokeWidth={17} fill="none" strokeLinecap="round" strokeLinejoin="round" /><Path d={mood === "low" ? "M84 206 Q58 196 72 168 L92 138 M120 206 Q146 196 132 168 L112 138" : "M82 206 Q40 190 48 158 L66 116 M122 206 Q164 190 156 158 L138 116"} stroke="#F6A04D" strokeWidth={13} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        </Piece>
+        <Piece x={12} y={160} w={180} h={106}>
           <Cat x={102} y={258} s={1.45} look={feel(mood, "calm", "happy", "worried")} />
           <Path d="M80 190 Q102 180 124 190" stroke="#E5383B" strokeWidth={7} fill="none" strokeLinecap="round" />
         </Piece>

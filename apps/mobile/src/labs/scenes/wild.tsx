@@ -3,24 +3,22 @@ import { Circle, ClipPath, Defs, G, Path, Rect } from "react-native-svg";
 import { blend, Layer, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
 import { CatHead, House } from "./cast.tsx";
-import { Backdrop, Cloud, Face, feel, Glow, lerp, part, Piece, SCENE_H, Splash, Stream, Waves } from "./paint.tsx";
+import { Backdrop, Cloud, Face, feel, GECKO, Glow, lerp, part, Piece, SCENE_H, Splash, Stream, Waves } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
-const FEET = [[-1, -34], [1, 32], [1, -34], [-1, 32]] as const;
 // Sliders: feet on the wall, hairs that grip.
 export function Gecko(props: SceneProps) {
-  const { mood, reducedMotion: still } = props;
+  const { mood, reducedMotion: still, touching: { held, tug, order } } = props;
   const feet = 1 + Math.round(part(props, 0, 1) * 3);
   const grip = part(props, 1);
   const loop = useLoop(!still, 3000);
   const flail = useLoop(!still, 700);
-  const slip = useLoop(!still && mood === "low", 2200);
-  const cx = 134;
-  const cy = 150;
+  const slip = useLoop(!still && mood === "low" && held === null, 2200);
+  const { x: cx, y: cy } = GECKO;
   const skin = "#7CCB4E";
   const dark = "#3E7F2A";
   const hairs = Math.round(lerp(1, 17, grip));
-  const drop: Num | undefined = mood === "low" ? (still ? undefined : interpolate(slip, [0, 0.72, 0.9, 1], [-16, 62, 62, -16])) : undefined;
+  const drop: Num | undefined = mood === "low" ? (still ? undefined : interpolate(slip, [0, 0.72, 0.9, 1], [-8, 32, 32, -8])) : undefined;
   return (
     <>
       <Backdrop id="gecko-wall" stops={["#FBE3BC", "#F6CF9C", "#EDB980"]}>
@@ -35,12 +33,13 @@ export function Gecko(props: SceneProps) {
           <Path d={mood === "high" ? `M${cx} ${cy + 38} Q${cx - 8} ${cy + 66} ${cx} ${cy + 92}` : `M${cx} ${cy + 38} Q${cx - 24} ${cy + 70} ${cx + 4} ${cy + 88} Q${cx + 24} ${cy + 100} ${cx + 28} ${cy + 80}`} stroke={skin} strokeWidth={12} fill="none" strokeLinecap="round" />
           {mood === "high" ? <G><Path d={`M${cx} ${cy + 94} Q${cx + 34} ${cy + 92} ${cx + 30} ${cy + 120} Q${cx + 22} ${cy + 148} ${cx - 8} ${cy + 144} Q${cx - 34} ${cy + 138} ${cx - 28} ${cy + 112} Q${cx - 22} ${cy + 96} ${cx} ${cy + 94} Z`} fill="#FFB52E" stroke="#C4701A" strokeWidth={3} /><Path d={`M${cx - 22} ${cy + 112} Q${cx - 28} ${cy + 136} ${cx - 6} ${cy + 143} Q${cx - 20} ${cy + 130} ${cx - 22} ${cy + 112} Z`} fill="#F25C3A" opacity={0.7} /><Path d={`M${cx + 3} ${cy + 94} q14 -14 26 -4 q-12 12 -26 4 Z`} fill="#3F9A57" /></G> : null}
         </Piece>
-        {FEET.map(([side, dy], i) => {
-          const on = i < feet;
-          const fx = cx + side * (on ? 58 : 50);
-          const fy = cy + dy + (on ? -14 : 12);
+        {GECKO.feet.map(([side, dy], i) => {
+          const on = order.indexOf(i) < feet;
+          const { x: fx, y: fy } = GECKO.foot(i, on);
+          // A pulled leg stretches like gum and turns toward the finger.
+          const pull = held === `foot-${i}` ? { scaleX: interpolate(tug.x, [-60, 0, 60], side === 1 ? [0.6, 1, 2] : [2, 1, 0.6]), rotate: interpolate(tug.y, [-60, 60], [-55 * side, 55 * side]) } : null;
           return (
-            <Piece key={i} x={cx - 90} y={cy + dy - 46} w={180} h={92} pivot={[cx + side * 18, cy + dy]} rotate={on ? 0 : sway(flail, 14, i * 0.3)}>
+            <Piece key={i} x={cx - 90} y={cy + dy - 46} w={180} h={92} pivot={[cx + side * 18, cy + dy]} rotate={on ? 0 : sway(flail, 14, i * 0.3)} {...pull}>
               <Path d={`M${cx + side * 14} ${cy + dy} Q${cx + side * 40} ${cy + dy + 10} ${fx} ${fy}`} stroke={dark} strokeWidth={15} fill="none" strokeLinecap="round" /><Path d={`M${cx + side * 14} ${cy + dy} Q${cx + side * 40} ${cy + dy + 10} ${fx} ${fy}`} stroke={skin} strokeWidth={10} fill="none" strokeLinecap="round" />
               {[-64, -32, 0, 32, 64].map((a) => { const r = ((a + (side === 1 ? 0 : 180)) * Math.PI) / 180; return <G key={a}><Path d={`M${fx} ${fy} L${fx + Math.cos(r) * 13} ${fy + Math.sin(r) * 13}`} stroke={dark} strokeWidth={5} /><Circle cx={fx + Math.cos(r) * 15} cy={fy + Math.sin(r) * 15} r={5.5} fill={on ? "#FFD166" : "#E9F2DC"} stroke={dark} strokeWidth={1.8} /></G>; })}
             </Piece>
@@ -151,7 +150,8 @@ export function Mountain(props: SceneProps) {
   const fall = useLoop(!still, lerp(1500, 700, wear));
   const tumble = useLoop(!still, lerp(3600, 1400, wear));
   const tall = useSpring(lerp(0.42, 1, level), still, { tension: 22, friction: 6 });
-  const cloud = useSpring(lerp(0.4, 1.2, wear), still);
+  const cloud = useSpring(lerp(0.6, 1.15, wear), still);
+  const over = useSpring(lerp(-40, 64, wear), still);
   const arrow = useSpring(lerp(0.25, 1.05, push), still);
   const wide = useSpring(lerp(0.86, 1.05, level), still);
   const big = level > 0.5;
@@ -165,8 +165,8 @@ export function Mountain(props: SceneProps) {
         {big ? <Path d="M178 46 L206 92 L222 84 L236 110 L218 122 L202 108 L188 128 L172 108 L156 122 L148 114 Z" fill="#fff" stroke="#C6D8E6" strokeWidth={2} /> : <Path d="M108 148 L128 160 L178 46 L206 92 L222 84 L250 134 Q220 120 196 138 Q170 116 146 142 Q124 140 108 148 Z" fill="#7DB56A" />}
       </Piece>
       <Piece x={130} y={150} w={100} h={74}><Face x={178} y={188} s={25} look={band === 0 ? "worried" : feel(mood, "worried", "happy", "shock")} ink="#241A2B" /></Piece>
-      <Piece x={50} y={20} w={120} h={80} scale={cloud} dx={sway(loop, 6)}><Cloud x={106} y={66} s={1.1} fill={blend("#FFFFFF", "#7A88A8", wear)} /></Piece>
-      <Stream loop={fall} count={16} show={wear * 16} clump={4} spread={[72, 34]} w={8} h={18} from={(i) => [112 + (i % 2) * 8, 84]} to={(i) => [104 + (i % 2) * 8, 200]}>{() => <Path d="M1 -7 L-1 6" stroke="#3E86C8" strokeWidth={3} strokeLinecap="round" />}</Stream>
+      <Piece x={50} y={20} w={120} h={80} scale={cloud} dx={Animated.add(over, sway(loop, 4))}><Cloud x={106} y={66} s={1.1} fill={blend("#FFFFFF", "#7A88A8", wear)} /></Piece>
+      <Stream loop={fall} count={16} show={wear * 16} clump={4} spread={[72, 34]} w={8} h={18} from={(i) => [112 + lerp(-40, 64, wear) + (i % 2) * 8, 84]} to={(i) => [104 + lerp(-40, 64, wear) + (i % 2) * 8, 200]}>{() => <Path d="M1 -7 L-1 6" stroke="#3E86C8" strokeWidth={3} strokeLinecap="round" />}</Stream>
       <Stream loop={tumble} count={5} show={wear * 5} w={20} h={20} from={(i) => [i % 2 ? 214 : 146, 146]} to={(i) => [i % 2 ? 300 + (i % 3) * 8 : 52 - (i % 3) * 8, 236]}>{(i) => <Path d="M-6 3 L-3 -6 L5 -5 L7 3 L0 7 Z" fill={i % 2 ? "#6F6072" : "#8E7D8C"} stroke="#3F3445" strokeWidth={1.5} />}</Stream>
       {/* Two lands push together. Shells show the rock was once sea floor. */}
       <Piece x={-20} y={222} w={208} h={78} dx={sway(shove, lerp(0, 4, push))}><Path d="M-20 230 Q90 220 182 238 L172 262 L184 302 H-20 Z" fill="#B97A4E" stroke="#6B4226" strokeWidth={3} /><Path d="M-20 252 Q90 242 174 258 M-20 276 Q90 268 176 280" stroke="#8E5C40" strokeWidth={5} fill="none" /><Path d="M26 268 a8 8 0 0 1 16 0 Z M112 252 a7 7 0 0 1 14 0 Z" fill="#FFF1D6" stroke="#8E5C40" strokeWidth={1.5} /></Piece>

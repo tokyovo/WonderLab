@@ -3,6 +3,7 @@ import { memo, useMemo } from "react";
 import { Path, Rect } from "react-native-svg";
 import { Art, clamp, formatNumber, formatStep, LabFrame, Layer, NIGHT, Reading, Scene, Slider, visibleColor, W, widest, withUnit } from "./kit.tsx";
 import { buzz, mapTo, useReducedMotion, useSpring } from "./motion.ts";
+import { useHands } from "./scenes/hands.tsx";
 import { SCENES } from "./scenes/index.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
 
@@ -42,11 +43,12 @@ export function TuneLab({ lab, locale, accent, onMission }: LabProps<LabOf<"tune
     const s = sliders[i];
     return s ? (value - s.min) / (s.max - s.min) : 0;
   });
-  const set = (index: number) => (value: number) => {
-    const values = input.values.map((old, i) => (i === index ? value : old));
+  const change = (values: readonly number[]) => {
     if (tuneEngine.read(config, { values }).band !== reading.band) buzz(18);
     setInput({ values });
   };
+  const set = (index: number) => (value: number) => change(input.values.map((old, i) => (i === index ? value : old)));
+  const { touching, overlay } = useHands({ config, values: input.values, fractions, low: band?.mood === "low", change, locale, still: reduced });
   const Picture = SCENES[config.scene];
   return (
     <LabFrame
@@ -54,10 +56,10 @@ export function TuneLab({ lab, locale, accent, onMission }: LabProps<LabOf<"tune
       scene={
         <>
           <Reading options={[read(range.min), read(range.max)]}>{read(reading.output)}</Reading>
-          <Scene height={H} background={NIGHT} label={`${status}. ${read(reading.output)}`}>
+          <Scene height={H} background={NIGHT} label={`${status}. ${read(reading.output)}`} overlay={overlay}>
             <Layer x={0} y={0} w={W} h={300} style={{ overflow: "hidden" }}>
               {Picture ? (
-                <Picture values={input.values} fractions={fractions} level={level} band={reading.band} bandCount={bands.length} mood={band?.mood ?? "low"} icon={config.icon} accent={accent} reducedMotion={reduced} />
+                <Picture values={input.values} fractions={fractions} level={level} band={reading.band} bandCount={bands.length} mood={band?.mood ?? "low"} icon={config.icon} accent={accent} reducedMotion={reduced} touching={touching} />
               ) : null}
             </Layer>
             <Bands config={config} />

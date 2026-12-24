@@ -141,7 +141,7 @@ export function Sky(props: SceneProps) {
 const ROCK = [128, 156] as const;
 // Sliders: rock size, speed.
 export function Meteor(props: SceneProps) {
-  const { mood, reducedMotion: still } = props;
+  const { mood, reducedMotion: still, touching: { held, tug } } = props;
   const size = part(props, 0);
   const speed = part(props, 1);
   const flicker = useLoop(!still, lerp(900, 380, speed));
@@ -158,8 +158,8 @@ export function Meteor(props: SceneProps) {
         <Circle cx={48} cy={48} r={17} fill="#FFF3CF" /><Circle cx={55} cy={43} r={15} fill="#141A45" />
       </Backdrop>
       <Backdrop id="meteor-flash" stops={["#7A3B7E", "#F0774F", "#FFD98A"]} opacity={lit} />
-      <Glow id={`meteor-glow-${mood}`} x={x} y={y} r={92} color={{ low: "#B9E3FF", good: "#FFB03B", high: "#FFF6C9" }[mood]} scale={heat} />
-      <Layer x={x} y={y} w={0.01} h={0.01} rotate={-38}>
+      <Glow id={`meteor-glow-${mood}`} x={x} y={y} r={92} color={{ low: "#B9E3FF", good: "#FFB03B", high: "#FFF6C9" }[mood]} scale={heat} dx={tug.x} dy={tug.y} />
+      <Layer x={x} y={y} w={0.01} h={0.01} dx={tug.x} dy={tug.y} rotate={-38} opacity={held === "throw" ? 0.25 : 1}>
         <Layer x={0} y={0} w={0.01} h={0.01} scaleX={length} scaleY={width}>
           <Piece x={-34} y={-44} w={290} h={88} pivot={[0, 0]} scaleY={pulse(flicker, 0.09, 0, 2)} opacity={mood === "low" ? 0.6 : 1}>
             <Path d="M-30 0 Q-22 -40 16 -40 Q110 -30 250 0 Q110 30 16 40 Q-22 40 -30 0 Z" fill={mood === "low" ? "#7FB6E8" : "#FF6B35"} opacity={0.75} />
@@ -171,7 +171,7 @@ export function Meteor(props: SceneProps) {
           {(i) => <Circle r={2 + (i % 3)} fill={i % 2 ? "#FFE8A3" : "#FF9F45"} />}
         </Stream>
       </Layer>
-      <Piece x={x - 34} y={y - 34} w={68} h={68} scale={rock} dx={sway(flicker, 1.5, 0, 3)} dy={sway(flicker, 1.5, 0.3, 4)}>
+      <Piece x={x - 34} y={y - 34} w={68} h={68} scale={rock} dx={Animated.add(tug.x, sway(flicker, 1.5, 0, 3))} dy={Animated.add(tug.y, sway(flicker, 1.5, 0.3, 4))}>
         <Path d={`M${x - 26} ${y + 4} l4 -20 l15 -11 l19 2 l13 13 l2 18 l-12 17 l-20 5 l-16 -8 Z`} fill="#7B5B57" stroke="#3D2A33" strokeWidth={2.5} strokeLinejoin="round" />
         <Path d={`M${x - 26} ${y + 4} l5 14 l16 8 l20 -5 l5 -8 Q${x} ${y + 24} ${x - 26} ${y + 4} Z`} fill="#FF9F45" opacity={0.85} />
         <Circle cx={x + 12} cy={y - 16} r={4} fill="#5C403F" /><Circle cx={x - 12} cy={y - 17} r={2.5} fill="#5C403F" />

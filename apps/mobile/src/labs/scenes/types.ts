@@ -1,5 +1,15 @@
 import type { ReactElement } from "react";
+import type { Animated } from "react-native";
 
+// What a finger is doing in the picture right now.
+export type Touching = {
+  // The zone under the finger, by its id in grips.tsx.
+  readonly held: string | null;
+  // How far the finger pulls something loose, in scene units. It springs back to 0.
+  readonly tug: { readonly x: Animated.Value; readonly y: Animated.Value };
+  // The gecko's feet, those on the wall first.
+  readonly order: readonly number[];
+};
 // What a tune scene draws from. It never computes science: the engine did that.
 export type SceneProps = {
   // Raw slider values, in the config's order.
@@ -14,5 +24,6 @@ export type SceneProps = {
   readonly icon: string;
   readonly accent: string;
   readonly reducedMotion: boolean;
+  readonly touching: Touching;
 };
 export type Scene = (props: SceneProps) => ReactElement;

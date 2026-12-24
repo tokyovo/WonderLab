@@ -71,12 +71,12 @@ const Bone = ({ side }: { side: 1 | -1 }) => (
   );
 // Sliders: the pull, minutes since the last pop.
 export function Joint(props: SceneProps) {
-  const { mood, band, reducedMotion: still } = props;
+  const { mood, band, reducedMotion: still, touching: { tug } } = props;
   const pull = part(props, 0);
   const ready = part(props, 1);
   const loop = useLoop(!still, 3600);
   const strain = useLoop(!still, 500);
-  const gap = useSpring(lerp(2, 25, pull), still, { friction: 8 });
+  const gap = Animated.add(useSpring(lerp(2, 25, pull), still, { friction: 8 }), interpolate(tug.x, [0, 110], [0, 12]));
   const apart = Animated.multiply(gap, -1);
   const popped = mood === "good";
   const pop = useSpring(popped ? 1 : 0, still, { tension: 140, friction: 5 });

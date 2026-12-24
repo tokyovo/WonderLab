@@ -11,7 +11,7 @@ import type { SceneProps } from "./types.ts";
 const ICE_BITS = [[92, 82], [262, 88], [120, 112], [236, 66], [66, 112], [290, 112], [132, 66], [248, 112], [106, 60], [272, 64], [84, 126], [310, 126]] as const;
 // Sliders: wind blowing up, ice bits in the cloud.
 export function Lightning(props: SceneProps) {
-  const { mood, level, reducedMotion: still } = props;
+  const { mood, level, reducedMotion: still, touching: { tug } } = props;
   const wind = part(props, 0);
   const ice = part(props, 1);
   const lift = useLoop(!still, lerp(3600, 1000, wind));
@@ -24,7 +24,7 @@ export function Lightning(props: SceneProps) {
     <>
       <Backdrop id="bolt-dusk" stops={["#5C6FA8", "#A9B4D6", "#F2CFA8"]} />
       <Backdrop id="bolt-night" stops={["#14163A", "#33346B", "#6A4F86"]} opacity={gloom} />
-      <Piece x={0} y={6} w={W} h={166} dy={sway(slow, 3)}>
+      <Piece x={0} y={6} w={W} h={166} dx={tug.x} dy={sway(slow, 3)}>
         <G transform="translate(0 -24)">
         <Path d="M54 170 Q18 168 24 136 Q28 112 56 114 Q48 76 88 70 Q110 66 122 78 Q144 34 194 42 Q232 46 240 80 Q282 62 304 92 Q316 108 308 122 Q342 126 338 150 Q334 172 300 172 Z" fill={blend("#F3F6FD", "#59618F", level)} stroke={blend("#B9C2DC", "#343A66", level)} strokeWidth={3} />
         <Path d="M54 170 Q24 168 26 142 Q90 160 180 152 Q270 160 336 142 Q340 170 300 172 Z" fill={blend("#CDD5EA", "#3D4475", level)} />
@@ -41,7 +41,7 @@ export function Lightning(props: SceneProps) {
         {() => <Path d="M0 17 V-14 M-8 -5 L0 -15 L8 -5" stroke="#E9FBFF" strokeWidth={4.5} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
       </Stream>
       {ICE_BITS.slice(0, Math.round(ice * 12)).map(([x, y], i) => (
-        <Piece key={i} x={x - 10} y={y - 10} w={20} h={20} dx={sway(jostle, 11, i * 0.37, 1 + (i % 2))} dy={sway(jostle, 9, i * 0.21, 2)} rotate={sway(jostle, 40, i * 0.3)}>
+        <Piece key={i} x={x - 10} y={y - 10} w={20} h={20} dx={Animated.add(tug.x, sway(jostle, 11, i * 0.37, 1 + (i % 2)))} dy={sway(jostle, 9, i * 0.21, 2)} rotate={sway(jostle, 40, i * 0.3)}>
           <Path transform={`translate(${x} ${y})`} d="M0 -8 L7 -3 L5 6 L-4 7 L-8 -1 Z" fill="#E2F7FF" stroke="#6FB4DC" strokeWidth={1.5} />
         </Piece>
       ))}
@@ -211,16 +211,17 @@ export function Pyramid(props: SceneProps) {
 
 // Sliders: front hand moves, length of the pole, space between the hands.
 export function Puppet(props: SceneProps) {
-  const { mood, level, reducedMotion: still } = props;
+  const { mood, level, reducedMotion: still, touching: { held, tug } } = props;
   const loop = useLoop(!still, 4200);
-  const beat = useLoop(!still, { low: 3400, good: 1700, high: 1000 }[mood]);
+  const beat = useLoop(!still && held !== "shake", { low: 3400, good: 1700, high: 1000 }[mood]);
   const splash = useLoop(!still, 900);
   const reach = lerp(150, 232, part(props, 1));
   const hands = lerp(20, 78, part(props, 2));
   const shove = useSpring(lerp(0.4, 1.05, part(props, 0)), still);
   const swing = useSpring(lerp(1.5, 17, level), still);
   const rear = 44;
-  const tilt = Animated.multiply(swing, sway(beat, 1, 0.12));
+  // A finger on the front hand rocks the pole itself.
+  const tilt = Animated.add(Animated.multiply(swing, sway(beat, 1, 0.12)), interpolate(tug.y, [-60, 60], [-20, 20]));
   const tip = useSpring(reach - 232, still, { friction: 9 });
   return (
     <>
