@@ -273,14 +273,16 @@ export function Tag({ x, y, w = 120, align = "center", tone = "light", size = 13
   const { theme } = useApp();
   const base = Math.min(theme.size(size), size * 1.35);
   // In a small picture the words stay readable, so they need more of its width.
-  const text: TextStyle = { fontSize: k < 1 ? Math.max(base * k, Math.min(base, 13)) : base * k, fontWeight: "700", color: tone === "light" ? INK : "#fff", textAlign: align };
+  // A sample on the Plus page is only half as wide, so there they may be tiny.
+  const tiny = useStill() && k < 0.6;
+  const text: TextStyle = { fontSize: k < 1 ? Math.max(base * k, Math.min(base, tiny ? 9 : 13)) : base * k, fontWeight: "700", color: tone === "light" ? INK : "#fff", textAlign: align };
   const room = align === "left" ? W - x - 4 : align === "right" ? x - 4 : W - 8;
   const wide = k < 1 ? Math.max(w, Math.min(w / k, room)) : w;
   const left = align === "left" ? x : align === "right" ? x - wide : x - wide / 2;
   const items = align === "left" ? "flex-start" : align === "right" ? "flex-end" : "center";
   return (
     <Layer x={wide > w ? clamp(left, 4, W - 4 - wide) : left} y={y} w={wide} h={0} style={{ height: undefined, alignItems: items }} {...motion}>
-      <View style={tone === "plain" ? null : { backgroundColor: tone === "light" ? "rgba(255,255,255,0.92)" : "rgba(20,24,48,0.82)", borderRadius: 12, paddingHorizontal: 9, paddingVertical: 3, borderWidth: theme.highContrast ? 1.5 : 0, borderColor: tone === "light" ? "#000" : "#fff" }}>
+      <View style={tone === "plain" ? null : { backgroundColor: tone === "light" ? "rgba(255,255,255,0.92)" : "rgba(20,24,48,0.82)", borderRadius: 12, paddingHorizontal: tiny ? 6 : 9, paddingVertical: tiny ? 1 : 3, borderWidth: theme.highContrast ? 1.5 : 0, borderColor: tone === "light" ? "#000" : "#fff" }}>
         <Text maxFontSizeMultiplier={1.2} style={text}>{children}</Text>
       </View>
     </Layer>
