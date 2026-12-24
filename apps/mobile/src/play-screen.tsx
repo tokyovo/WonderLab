@@ -3,18 +3,19 @@
 import { dayNumber, getTopicBySlug, labFor, type PlayQuestion, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { type ComponentRef, useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
-import { Animated, PanResponder, Pressable, ScrollView, View } from "react-native";
+import { Animated, PanResponder, ScrollView, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
-import { LabView } from "./labs/index.tsx";
-import { useNarration, type Narration } from "./listen-bar.tsx";
+import { LabScreen } from "./lab-screen.tsx";
+import { useNarration } from "./listen-bar.tsx";
 import { Bob, Confetti, PopIn, useReducedMotion } from "./motion.tsx";
-import { advance, guessResult, missionsOf, starsFor, type Attempt, type Choice, type Missions } from "./player.ts";
+import { FooterButton, Header, useTapGuard } from "./play-parts.tsx";
+import { advance, guessResult, missionsOf, starsFor, type Attempt, type Choice } from "./player.ts";
 import { openWonder, starsOf } from "./progress.ts";
 import { proveQuestions } from "./prove.ts";
 import { Question } from "./question.tsx";
-import { MIN_TOUCH, RADIUS, SPACE, type World } from "./theme.ts";
+import { RADIUS, SPACE, type World } from "./theme.ts";
 import { StoryStage, useStageAspect } from "./story-stage.tsx";
 import { BigButton, Button, Emoji, Illustration, Stars, Txt } from "./ui.tsx";
 import { useNextStep } from "./use-next-step.ts";
@@ -22,16 +23,10 @@ import { WonderIcon, openArticle } from "./wonder-card.tsx";
 
 const STEP_INDEX: Record<Attempt["step"], 0 | 1 | 2 | 3 | 4> = { guess: 0, play: 1, discover: 2, prove: 3, reward: 4 };
 
-// How long a child can struggle before the lab offers a way on.
-const STUCK_MS = 30_000;
+export { RoundButton } from "./play-parts.tsx";
 
 export function goHome() {
   if (router.canGoBack()) router.dismissTo("/");
-  else router.replace("/");
-}
-
-function leave() {
-  if (router.canGoBack()) router.back();
   else router.replace("/");
 }
 
@@ -45,6 +40,7 @@ export function Player({ wonder: original }: { wonder: Wonder }) {
   // A saved third question is gone if the player has moved to Kids since.
   const question = questions[attempt.step === "prove" ? attempt.question : 0] ?? questions[1];
   const step = STEP_INDEX[attempt.step];
+  const t = UI[locale];
 
   // Every change is saved, so closing the app half way loses nothing.
   useEffect(() => {
@@ -63,60 +59,72 @@ export function Player({ wonder: original }: { wonder: Wonder }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [celebrate, won]);
 
-  const script = useMemo(() => scriptFor(wonder, attempt, question, locale), [wonder, attempt, question, locale]);
+  // The hint in the lab, when one is open.
+  const [hint, setHint] = useState<string | null>(null);
+  const script = useMemo(() => scriptFor(wonder, attempt, question, locale, hint), [wonder, attempt, question, locale, hint]);
   const narration = useNarration(script.join("|"), locale, script, state.prefs.narrationRate);
   const onMission = useCallback((index: Choice) => move({ type: "mission", index }), []);
   const toLab = () => move({ type: "lab" });
   const next = () => move({ type: "next", storyCards: wonder.story.length, questions: questions.length });
+  const guard = useTapGuard(attempt.step === "discover" ? `card-${attempt.card}` : attempt.step === "prove" ? `prove-${attempt.question}` : attempt.step);
+  const onNext = () => guard(next);
 
   return (
     <SafeAreaView testID={`play-step-${step}`} style={{ flex: 1, backgroundColor: world.soft }}>
-      <Header step={step} world={world} narration={narration} />
-      <Body
-        key={attempt.step === "prove" ? `prove-${attempt.question}` : attempt.step}
-        answered={attempt.step === "prove" && attempt.answer !== null}
-      >
-        {attempt.step === "guess" ? <GuessStep wonder={wonder} world={world} guess={attempt.guess} onPick={(choice) => move({ type: "pick", choice })} /> : null}
-        {attempt.step === "play" ? (
-          <LabStep wonder={wonder} world={world} missions={attempt.missions} onMission={onMission} />
-        ) : null}
-        {attempt.step === "discover" ? (
-          <StoryStep
-            wonder={wonder}
-            world={world}
-            guess={attempt.guess}
-            card={Math.min(attempt.card, wonder.story.length)}
-            onNext={next}
-            onBack={() => move({ type: "back" })}
-          />
-        ) : null}
-        {attempt.step === "prove" ? (
-          <Question
-            testID="prove"
-            question={question}
-            answer={attempt.answer}
-            onPick={(choice) => move({ type: "pick", choice })}
-            reveal
-            world={world}
-          />
-        ) : null}
-        {attempt.step === "reward" ? (
-          <Reward wonder={wonder} world={world} attempt={attempt} onLab={toLab} />
-        ) : null}
-      </Body>
-      <Footer wonder={wonder} attempt={attempt} questions={questions.length} onNext={next} onLab={toLab} />
+      {attempt.step === "play" ? (
+        <LabScreen wonder={wonder} world={world} missions={attempt.missions} narration={narration} onMission={onMission} onNext={onNext} onHint={setHint} />
+      ) : (
+        <>
+          <Header step={step} world={world} narration={narration} />
+          <Body
+            key={attempt.step === "prove" ? `prove-${attempt.question}` : attempt.step}
+            answered={attempt.step === "prove" && attempt.answer !== null}
+          >
+            {attempt.step === "guess" ? <GuessStep wonder={wonder} world={world} guess={attempt.guess} onPick={(choice) => move({ type: "pick", choice })} /> : null}
+            {attempt.step === "discover" ? (
+              <StoryStep
+                wonder={wonder}
+                world={world}
+                guess={attempt.guess}
+                card={Math.min(attempt.card, wonder.story.length)}
+                onNext={next}
+                onBack={() => move({ type: "back" })}
+              />
+            ) : null}
+            {attempt.step === "prove" ? (
+              <View style={{ gap: SPACE.md }}>
+                <Question
+                  testID="prove"
+                  question={question}
+                  answer={attempt.answer}
+                  onPick={(choice) => move({ type: "pick", choice })}
+                  reveal
+                  world={world}
+                />
+                {attempt.answer !== null && attempt.answer !== question.correct ? (
+                  <Button testID="prove-retry" variant="pill" label={`↻ ${t.answerRetry}`} accessibilityLabel={t.answerRetry} onPress={() => move({ type: "retry" })} style={{ alignSelf: "center" }} />
+                ) : null}
+              </View>
+            ) : null}
+            {attempt.step === "reward" ? (
+              <Reward wonder={wonder} world={world} attempt={attempt} onLab={toLab} />
+            ) : null}
+          </Body>
+          <Footer guard={guard} wonder={wonder} attempt={attempt} questions={questions.length} onNext={onNext} onLab={() => guard(toLab)} />
+        </>
+      )}
       {celebrate ? <Confetti /> : null}
     </SafeAreaView>
   );
 }
 
 // What "Read to me" says on each step.
-function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, locale: "en" | "vi"): readonly string[] {
+function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, locale: "en" | "vi", hint: string | null): readonly string[] {
   switch (attempt.step) {
     case "guess":
       return [wonder.guess.question[locale], ...wonder.guess.choices.map((choice) => choice[locale])];
     case "play":
-      return wonder.lab.missions.map((mission) => mission.text[locale]);
+      return [wonder.lab.missions.find((_, i) => !attempt.missions[i as Choice])?.text[locale] ?? UI[locale].missionsAll, ...(hint ? [hint] : [])];
     case "discover": {
       if (attempt.card === 0) return [`${UI[locale].theAnswer}: ${guessResult(wonder.guess, attempt.guess).answer[locale]}`, wonder.guess.why[locale]];
       const card = wonder.story[Math.min(attempt.card, wonder.story.length) - 1];
@@ -133,90 +141,6 @@ function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, loc
       return exhaustive;
     }
   }
-}
-
-function Header({ step, world, narration }: { step: number; world: World; narration: Narration }) {
-  const { locale, theme } = useApp();
-  const t = UI[locale];
-  const playing = narration.state.status === "playing";
-  const [asked, setAsked] = useState(false);
-  const names = [t.stepName0, t.stepName1, t.stepName2, t.stepName3];
-  const name = names[step];
-  return (
-    <View style={{ paddingHorizontal: SPACE.md, paddingTop: SPACE.xs, gap: SPACE.xs }}>
-      <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}>
-        <RoundButton testID="play-close" label={t.close} glyph="✕" onPress={leave} />
-        <View
-          accessible
-          accessibilityLabel={name ? `${fill(t.stepOf, { n: step + 1 })}: ${name}` : t.rewardTitle}
-          style={{ flex: 1, gap: SPACE.xs, alignItems: "center" }}
-        >
-          <View style={{ flexDirection: "row", gap: 6, alignSelf: "stretch" }}>
-            {names.map((item, index) => (
-              <View
-                key={item}
-                style={{
-                  flex: 1,
-                  height: 10,
-                  borderRadius: 5,
-                  borderWidth: theme.highContrast ? 2 : 0,
-                  borderColor: theme.palette.ink,
-                  backgroundColor: index <= step ? world.deep : theme.palette.card,
-                }}
-              />
-            ))}
-          </View>
-          {name ? (
-            <Txt size={14} bold>
-              {name}
-            </Txt>
-          ) : null}
-        </View>
-        <RoundButton
-          testID="play-listen"
-          label={playing ? t.stop : t.readToMe}
-          glyph={playing ? "■" : "🔊"}
-          onPress={() => {
-            setAsked(true);
-            if (playing) narration.stop();
-            else narration.play();
-          }}
-        />
-      </View>
-      {asked && narration.voice.kind === "none" ? (
-        <Txt size={14} tone="muted">
-          {t.noVoice}
-        </Txt>
-      ) : null}
-    </View>
-  );
-}
-
-export function RoundButton({ testID, label, glyph, onPress }: { testID: string; label: string; glyph: string; onPress: () => void }) {
-  const { theme } = useApp();
-  return (
-    <Pressable
-      testID={testID}
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      onPress={onPress}
-      style={({ pressed }) => ({
-        width: MIN_TOUCH,
-        height: MIN_TOUCH,
-        borderRadius: MIN_TOUCH / 2,
-        alignItems: "center",
-        justifyContent: "center",
-        backgroundColor: theme.palette.card,
-        borderWidth: theme.highContrast ? 2 : 1,
-        borderColor: theme.palette.line,
-        opacity: pressed ? 0.7 : 1,
-      })}
-    >
-      <Txt size={20} bold style={{ fontSize: 20, lineHeight: 26 }}>
-        {glyph}
-      </Txt>
-    </Pressable>
-  );
 }
 
 // With large text the reason can land below the screen, so it scrolls into view.
@@ -254,48 +178,6 @@ function GuessStep({ wonder, world, guess, onPick }: { wonder: Wonder; world: Wo
         </Txt>
       </View>
       <Question testID="guess" question={wonder.guess} answer={guess} onPick={onPick} reveal={false} world={world} />
-    </View>
-  );
-}
-
-function LabStep({
-  wonder,
-  world,
-  missions,
-  onMission,
-}: {
-  wonder: Wonder;
-  world: World;
-  missions: Missions;
-  onMission: (index: Choice) => void;
-}) {
-  const { locale, theme } = useApp();
-  const t = UI[locale];
-  return (
-    <View style={{ gap: SPACE.lg }}>
-      <View testID="missions" accessibilityLabel={t.missions} style={{ gap: SPACE.sm }}>
-        {wonder.lab.missions.map((mission, index) => {
-          const done = missions[index as Choice];
-          return (
-            <View
-              key={index}
-              testID={done ? `mission-${index}-done` : `mission-${index}`}
-              accessible
-              accessibilityLiveRegion="polite"
-              accessibilityLabel={done ? `${mission.text[locale]}, ${t.missionDone}` : mission.text[locale]}
-              style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}
-            >
-              <PopIn key={done ? "done" : "open"}>
-                <Emoji size={theme.size(20)}>{done ? "⭐" : "☆"}</Emoji>
-              </PopIn>
-              <Txt size={16} bold={!done} tone={done ? "ok" : "ink"} style={{ flex: 1 }}>
-                {mission.text[locale]}
-              </Txt>
-            </View>
-          );
-        })}
-      </View>
-      <LabView lab={wonder.lab} locale={locale} accent={world.deep} onMission={onMission} />
     </View>
   );
 }
@@ -536,14 +418,12 @@ function Reward({
   );
 }
 
-function Footer({ wonder, attempt, questions, onNext, onLab }: { wonder: Wonder; attempt: Attempt; questions: number; onNext: () => void; onLab: () => void }) {
+function Footer({ guard, wonder, attempt, questions, onNext, onLab }: { guard: (act: () => void) => void; wonder: Wonder; attempt: Exclude<Attempt, { step: "play" }>; questions: number; onNext: () => void; onLab: () => void }) {
   const { locale } = useApp();
   const t = UI[locale];
   switch (attempt.step) {
     case "guess":
       return <FooterButton label={attempt.guess === null ? t.pickFirst : t.letsFindOut} disabled={attempt.guess === null} onPress={onNext} />;
-    case "play":
-      return <LabFooter missions={attempt.missions} onNext={onNext} />;
     case "discover":
       return <FooterButton label={attempt.card < wonder.story.length ? t.next : t.proveNow} disabled={false} onPress={onNext} />;
     case "prove":
@@ -558,7 +438,7 @@ function Footer({ wonder, attempt, questions, onNext, onLab }: { wonder: Wonder;
       return starsFor(attempt.missions) === 0 ? (
         <FooterButton testID="reward-lab" label={`🔬 ${t.backToLab}`} spoken={t.backToLab} disabled={false} onPress={onLab} />
       ) : (
-        <NextWonder current={wonder.slug} />
+        <NextWonder current={wonder.slug} guard={guard} />
       );
     default: {
       const exhaustive: never = attempt;
@@ -567,32 +447,8 @@ function Footer({ wonder, attempt, questions, onNext, onLab }: { wonder: Wonder;
   }
 }
 
-// Mounted for one visit to the lab, so every visit gets the full time to try
-// before the way out appears.
-function LabFooter({ missions, onNext }: { missions: Missions; onNext: () => void }) {
-  const { locale } = useApp();
-  const t = UI[locale];
-  const [stuck, setStuck] = useState(false);
-  useEffect(() => {
-    const timer = setTimeout(() => setStuck(true), STUCK_MS);
-    return () => clearTimeout(timer);
-  }, []);
-  // The mission list can be off screen, so the button counts the stars too.
-  const won = starsFor(missions);
-  if (won === 0) return <FooterButton label={stuck ? t.missionSkip : t.missionFirst} disabled={!stuck} onPress={onNext} />;
-  return <FooterButton label={`${"⭐".repeat(won)} ${t.findOutWhy}`} spoken={`${t.findOutWhy}, ${fill(t.starsLabel, { n: won })}`} disabled={false} onPress={onNext} />;
-}
-
-function FooterButton({ testID = "play-next", label, spoken, disabled, onPress }: { testID?: string; label: string; spoken?: string | undefined; disabled: boolean; onPress: () => void }) {
-  return (
-    <View style={{ paddingHorizontal: SPACE.lg, paddingBottom: SPACE.md, paddingTop: SPACE.sm }}>
-      <BigButton testID={testID} label={label} accessibilityLabel={spoken} disabled={disabled} onPress={onPress} />
-    </View>
-  );
-}
-
 // Straight on to another wonder while it is still fun. Nothing starts by itself.
-function NextWonder({ current }: { current: string }) {
+function NextWonder({ current, guard }: { current: string; guard: (act: () => void) => void }) {
   const { locale } = useApp();
   const t = UI[locale];
   const next = useNextStep();
@@ -605,10 +461,10 @@ function NextWonder({ current }: { current: string }) {
           role="link"
           label={`${wonder.icon} ${wonder.title[locale]} ▶`}
           accessibilityLabel={`${t.nextWonder}: ${wonder.title[locale]}`}
-          onPress={() => router.replace({ pathname: "/play/[slug]", params: { slug: wonder.slug } })}
+          onPress={() => guard(() => router.replace({ pathname: "/play/[slug]", params: { slug: wonder.slug } }))}
         />
       ) : (
-        <BigButton testID="reward-done" role="link" label={t.goHome} onPress={goHome} />
+        <BigButton testID="reward-done" role="link" label={t.goHome} onPress={() => guard(goHome)} />
       )}
     </View>
   );

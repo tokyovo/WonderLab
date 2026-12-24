@@ -34,6 +34,14 @@ describe("player", () => {
     expect(advance(answered, { type: "pick", choice: 1 })).toBe(answered);
   });
 
+  it("lets a child answer again after a wrong answer, and only then", () => {
+    const prove: Attempt = { step: "prove", guess: 0, missions: [true, false, false], question: 1, answer: null };
+    expect(advance(prove, { type: "retry" })).toBe(prove);
+    const again = play([{ type: "pick", choice: 2 }, { type: "retry" }], prove);
+    expect(again).toEqual(prove);
+    expect(play([{ type: "pick", choice: 0 }, next], again).step).toBe("reward");
+  });
+
   it("goes back from the cards to the lab and keeps the stars", () => {
     const cards: Attempt = { step: "discover", guess: 0, missions: [true, false, false], card: 1 };
     expect(play([{ type: "back" }, { type: "back" }], cards)).toEqual({ step: "play", guess: 0, missions: [true, false, false] });

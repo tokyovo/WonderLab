@@ -1,0 +1,421 @@
+// The lab step: the mission on top, the lab in the room that is left, and the
+// way on below, all on one screen. It also gives hints and celebrates stars.
+import { hintFor, isDeadEnd, type Wonder } from "@wonderlab/shared";
+import { useCallback, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
+import { Animated, Easing, Pressable, ScrollView, View } from "react-native";
+import { useApp } from "./app-provider.tsx";
+import { UI, fill } from "./copy.ts";
+import { LabView } from "./labs/index.tsx";
+import { buzz, NATIVE } from "./labs/motion.ts";
+import type { LabRoom } from "./labs/room.ts";
+import type { Narration } from "./listen-bar.tsx";
+import { PopIn, useReducedMotion } from "./motion.tsx";
+import { Header, MainButton } from "./play-parts.tsx";
+import { starsFor, type Choice, type Missions } from "./player.ts";
+import { MIN_TOUCH, RADIUS, SPACE, type World } from "./theme.ts";
+import { Emoji, Txt } from "./ui.tsx";
+
+const ALL = [0, 1, 2] as const;
+// How long a child plays without a new star before the hint button calls out.
+const NUDGE_MS = 20_000;
+// "Show me the answer" comes this long after a hint, or much later without one.
+const SKIP_AFTER_HINT_MS = 20_000;
+const SKIP_MS = 90_000;
+// A little longer than a lab takes to count a star.
+const SETTLE_MS = 1000;
+const FLIGHT_MS = 1400;
+const PRAISE_MS = 2800;
+// Under this height the controls would vanish, so the page scrolls instead.
+const LAB_MIN = 340;
+
+type Box = ComponentRef<typeof View>;
+type Point = { readonly x: number; readonly y: number };
+
+export function LabScreen({ wonder, world, missions, narration, onMission, onNext, onHint }: {
+  wonder: Wonder;
+  world: World;
+  missions: Missions;
+  narration: Narration;
+  onMission: (index: Choice) => void;
+  onNext: () => void;
+  // The hint on screen, so "Read to me" can say it too.
+  onHint: (text: string | null) => void;
+}) {
+  const { locale } = useApp();
+  const current = ALL.find((i) => !missions[i]) ?? null;
+  const won = starsFor(missions);
+  const [height, setHeight] = useState(0);
+  const lab = useRef<Box>(null);
+  const moment = useStarMoment(missions, lab);
+  const hint = useHint(wonder, current);
+  const words = hint.words?.[locale] ?? null;
+  useEffect(() => {
+    onHint(words);
+    return () => onHint(null);
+  }, [onHint, words]);
+  const { onInput } = hint;
+  const room = useMemo<LabRoom>(() => ({ height: Math.max(LAB_MIN, height), onInput }), [height, onInput]);
+
+  return (
+    <>
+      <Header step={1} world={world} narration={narration}>
+        <StarSlots wonder={wonder} missions={missions} moment={moment} />
+      </Header>
+      <MissionBar wonder={wonder} world={world} missions={missions} current={current} praised={moment.praised} hint={words} />
+      <View ref={lab} collapsable={false} style={{ flex: 1 }} onLayout={(event) => setHeight(event.nativeEvent.layout.height)}>
+        {height > 0 ? (
+          <ScrollView testID="play-body" style={{ flex: 1 }} contentContainerStyle={{ minHeight: height, paddingHorizontal: SPACE.sm, justifyContent: "flex-end" }} keyboardShouldPersistTaps="handled">
+            <LabView lab={wonder.lab} locale={locale} accent={world.deep} onMission={onMission} room={room} />
+          </ScrollView>
+        ) : null}
+      </View>
+      <LabFooter won={won} hint={hint} onNext={onNext} />
+      <FlyingStars flights={moment.flights} place={moment.sky} />
+    </>
+  );
+}
+
+// ---- Hints ----
+
+type Told = { readonly mission: Choice; readonly key: string; readonly exact: boolean; readonly en: string; readonly vi: string };
+type HintDesk = {
+  readonly words: Told | null;
+  readonly asked: number;
+  // Changes with every star, so the waiting starts over.
+  readonly mission: Choice | null;
+  readonly ask: () => void;
+  readonly onInput: (input: unknown) => void;
+};
+
+// A hint gives a direction first, and the exact move when asked again. It goes
+// away once the child has done it, or has gone past it.
+function useHint({ lab }: Wonder, mission: Choice | null): HintDesk {
+  const [told, setTold] = useState<Told | null>(null);
+  const [asked, setAsked] = useState(0);
+  const input = useRef<unknown>(null);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const settle = useRef(() => {});
+  const words = told?.mission === mission ? told : null;
+
+  const work = () => (mission === null || input.current === null ? null : hintFor(lab, input.current, mission));
+  const tell = (exact: boolean) => {
+    const hint = work();
+    setTold(hint && mission !== null ? { mission, key: hint.key, exact, ...(exact ? hint.exact : hint.gentle) } : null);
+  };
+  useEffect(() => {
+    settle.current = () => {
+      if (words) {
+        const hint = work();
+        if (hint?.key !== words.key) setTold(null);
+      } else if (mission !== null && isDeadEnd(lab, input.current)) tell(false);
+    };
+  });
+  useEffect(() => () => void (timer.current && clearTimeout(timer.current)), []);
+  const onInput = useCallback((next: unknown) => {
+    input.current = next;
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = setTimeout(() => settle.current(), SETTLE_MS);
+  }, []);
+  const ask = () => {
+    setAsked(asked + 1);
+    tell(words !== null && words.key === work()?.key);
+  };
+  return { words, asked, mission, ask, onInput };
+}
+
+// True once `ms` have passed with the same `key`.
+function useWaited(key: string, ms: number): boolean {
+  const [passed, setPassed] = useState("");
+  useEffect(() => {
+    const timer = setTimeout(() => setPassed(key), ms);
+    return () => clearTimeout(timer);
+  }, [key, ms]);
+  return passed === key;
+}
+
+// ---- Missions ----
+
+// One star for each mission, always in the same place under the steps.
+function StarSlots({ wonder, missions, moment }: { wonder: Wonder; missions: Missions; moment: StarMoment }) {
+  const { locale, theme } = useApp();
+  const t = UI[locale];
+  return (
+    <View testID="missions" accessibilityLabel={t.missions} style={{ flexDirection: "row", gap: 6 }}>
+      {ALL.map((i) => {
+        const done = missions[i];
+        const gold = done && moment.landed[i];
+        const text = wonder.lab.missions[i].text[locale];
+        return (
+          <View
+            key={i}
+            ref={moment.slot(i)}
+            collapsable={false}
+            testID={done ? `mission-${i}-done` : `mission-${i}`}
+            accessible
+            accessibilityLabel={`${fill(t.missionNow, { n: i + 1 })}: ${text}${done ? `, ${t.missionDone}` : ""}`}
+            style={{ width: 30, height: 28, borderRadius: 14, alignItems: "center", justifyContent: "center", backgroundColor: moment.praised === i ? theme.palette.sunInk : "transparent" }}
+          >
+            <PopIn key={gold ? "gold" : "open"}>
+              <Emoji size={22}>{gold ? "⭐" : "☆"}</Emoji>
+            </PopIn>
+          </View>
+        );
+      })}
+    </View>
+  );
+}
+
+function MissionBar({ wonder, world, missions, current, praised, hint }: { wonder: Wonder; world: World; missions: Missions; current: Choice | null; praised: Choice | null; hint: string | null }) {
+  const { locale, theme } = useApp();
+  const { palette } = theme;
+  const t = UI[locale];
+  const [open, setOpen] = useState(false);
+  const texts = wonder.lab.missions.map((mission) => mission.text[locale]);
+  const happy = praised !== null;
+  const line = happy ? t.starWon : current === null ? t.missionsAll : (texts[current] ?? "");
+  return (
+    <View style={{ zIndex: 5, paddingHorizontal: SPACE.sm, paddingVertical: 6 }}>
+      <View
+        style={{
+          borderRadius: RADIUS.sm,
+          borderWidth: 2,
+          borderColor: theme.highContrast ? palette.ink : happy ? palette.sun : world.deep,
+          backgroundColor: happy ? palette.sun : palette.card,
+        }}
+      >
+        <Pressable
+          testID="missions-toggle"
+          accessibilityRole="button"
+          accessibilityLabel={line}
+          accessibilityHint={open ? t.missionsHide : t.missionsShow}
+          accessibilityState={{ expanded: open }}
+          onPress={() => setOpen(!open)}
+          style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: 10, paddingVertical: 2 }}
+        >
+          <Emoji size={20}>{happy || current === null ? "⭐" : "🎯"}</Emoji>
+          <View style={{ flex: 1, justifyContent: "center" }}>
+            {/* Room for the longest mission, so the lab stays put when the mission changes. */}
+            <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ flexDirection: "row", overflow: "hidden", opacity: 0 }}>
+              {[...texts, t.missionsAll].map((text, i) => <MissionText key={i} hidden>{text}</MissionText>)}
+            </View>
+            <View testID="mission-now" accessibilityLiveRegion="polite" style={{ position: "absolute", left: 0, right: 0 }}>
+              <MissionText>{line}</MissionText>
+            </View>
+          </View>
+          <Txt size={16} bold style={{ color: happy ? palette.sunInk : world.deep }}>{open ? "▴" : "▾"}</Txt>
+        </Pressable>
+        {hint ? (
+          <View testID="hint" accessibilityLiveRegion="polite" style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: 10, paddingVertical: 6, borderBottomLeftRadius: RADIUS.sm - 2, borderBottomRightRadius: RADIUS.sm - 2, backgroundColor: theme.highContrast ? palette.card : "#FFF1C2" }}>
+            <Emoji size={20}>💡</Emoji>
+            <Txt size={15} bold style={{ flex: 1, lineHeight: theme.size(20) }}>{hint}</Txt>
+          </View>
+        ) : null}
+      </View>
+      {open ? (
+        <Pressable
+          testID="missions-list"
+          accessible={false}
+          onPress={() => setOpen(false)}
+          style={{ position: "absolute", top: "100%", left: SPACE.sm, right: SPACE.sm, gap: SPACE.sm, padding: SPACE.md, borderRadius: RADIUS.sm, borderWidth: 2, borderColor: theme.highContrast ? palette.ink : world.deep, backgroundColor: palette.card, elevation: 8 }}
+        >
+          {ALL.map((i) => (
+            <View key={i} accessible accessibilityLabel={missions[i] ? `${texts[i]}, ${t.missionDone}` : (texts[i] ?? "")} style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}>
+              <Emoji size={20}>{missions[i] ? "⭐" : "☆"}</Emoji>
+              <Txt size={15} bold={i === current} tone={missions[i] ? "ok" : "ink"} style={{ flex: 1, lineHeight: theme.size(20) }}>{texts[i]}</Txt>
+            </View>
+          ))}
+        </Pressable>
+      ) : null}
+    </View>
+  );
+}
+
+function MissionText({ children, hidden = false }: { children: string; hidden?: boolean }) {
+  const { theme } = useApp();
+  return <Txt size={16} bold style={{ lineHeight: theme.size(21), ...(hidden ? { width: "100%" as const, marginRight: "-100%" as const, flexShrink: 0 } : {}) }}>{children}</Txt>;
+}
+
+// ---- The way on ----
+
+function LabFooter({ won, hint, onNext }: { won: 0 | 1 | 2 | 3; hint: HintDesk; onNext: () => void }) {
+  const { locale, theme } = useApp();
+  const t = UI[locale];
+  const nudge = useWaited(`${won}-${hint.asked}`, NUDGE_MS);
+  const helped = useWaited(hint.asked > 0 ? "helped" : "", SKIP_AFTER_HINT_MS) && hint.asked > 0;
+  const long = useWaited("lab", SKIP_MS);
+  const stuck = helped || long;
+  return (
+    <View style={{ flexDirection: "row", flexWrap: theme.size(10) > 13 ? "wrap" : "nowrap", alignItems: "center", gap: SPACE.sm, paddingHorizontal: SPACE.md, paddingBottom: SPACE.sm, paddingTop: 6 }}>
+      {hint.mission === null ? null : <HintButton label={hint.words ? t.hintMore : nudge ? t.hintNudge : t.hint} calling={nudge && !hint.words} done={hint.words?.exact ?? false} onPress={hint.ask} />}
+      <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: 150 }}>
+        {won > 0 ? (
+          // Dark stars, because gold ones vanish on the yellow button.
+          <MainButton label={`${"★".repeat(won)} ${t.findOutWhy}`} spoken={`${t.findOutWhy}, ${fill(t.starsLabel, { n: won })}`} disabled={false} onPress={onNext} />
+        ) : (
+          <MainButton label={stuck ? t.missionSkip : t.missionFirst} disabled={!stuck} onPress={onNext} />
+        )}
+      </View>
+    </View>
+  );
+}
+
+function HintButton({ label, calling, done, onPress }: { label: string; calling: boolean; done: boolean; onPress: () => void }) {
+  const { theme, play } = useApp();
+  const { palette } = theme;
+  const still = useReducedMotion();
+  const [wave] = useState(() => new Animated.Value(0));
+  useEffect(() => {
+    if (!calling || still) return;
+    const loop = Animated.loop(
+      Animated.sequence([
+        Animated.timing(wave, { toValue: 1, duration: 500, easing: Easing.inOut(Easing.quad), useNativeDriver: NATIVE }),
+        Animated.timing(wave, { toValue: 0, duration: 500, easing: Easing.inOut(Easing.quad), useNativeDriver: NATIVE }),
+        Animated.delay(500),
+      ]),
+    );
+    loop.start();
+    return () => {
+      loop.stop();
+      wave.setValue(0);
+    };
+  }, [calling, still, wave]);
+  return (
+    <Animated.View style={{ maxWidth: "100%", transform: [{ scale: wave.interpolate({ inputRange: [0, 1], outputRange: [1, 1.07] }) }] }}>
+      <Pressable
+        testID="lab-hint"
+        accessibilityRole="button"
+        accessibilityLabel={label}
+        accessibilityState={{ disabled: done }}
+        disabled={done}
+        onPress={() => {
+          play("tap");
+          onPress();
+        }}
+        style={({ pressed }) => ({
+          minHeight: 56, maxWidth: theme.size(10) > 13 ? "100%" : 132, flexDirection: "row", alignItems: "center", gap: 6, paddingHorizontal: SPACE.md, borderRadius: RADIUS.md,
+          borderWidth: 2, borderColor: calling || theme.highContrast ? palette.ink : palette.line,
+          backgroundColor: calling ? "#FFF1C2" : palette.card, opacity: done ? 0.55 : pressed ? 0.7 : 1,
+        })}
+      >
+        <Emoji size={22}>💡</Emoji>
+        <Txt size={15} bold style={{ flexShrink: 1, lineHeight: theme.size(19) }}>{label}</Txt>
+      </Pressable>
+    </Animated.View>
+  );
+}
+
+// ---- The star moment ----
+
+type Flight = { readonly index: Choice; readonly from: Point; readonly to: Point };
+type StarMoment = {
+  readonly landed: Missions;
+  readonly flights: readonly Flight[];
+  // The mission just won, while the screen says so.
+  readonly praised: Choice | null;
+  readonly slot: (index: Choice) => (view: Box | null) => void;
+  readonly sky: (view: Box | null) => void;
+};
+
+// Sends a star from the lab to its slot for each mission won on this visit.
+// Timers decide when it lands, so a phone that drops frames still fills the slot.
+function useStarMoment(missions: Missions, lab: { readonly current: Box | null }): StarMoment {
+  const still = useReducedMotion();
+  const [landed, setLanded] = useState(missions);
+  const [flights, setFlights] = useState<readonly Flight[]>([]);
+  const [praised, setPraised] = useState<Choice | null>(null);
+  const seen = useRef(missions);
+  const slots = useRef<(Box | null)[]>([]);
+  const sky = useRef<Box | null>(null);
+  const timers = useRef<ReturnType<typeof setTimeout>[]>([]);
+  useEffect(() => () => timers.current.forEach(clearTimeout), []);
+  useEffect(() => {
+    const fresh = ALL.filter((i) => missions[i] && !seen.current[i]);
+    seen.current = missions;
+    if (fresh.length === 0) return;
+    const later = (ms: number, act: () => void) => void timers.current.push(setTimeout(act, ms));
+    buzz([0, 35, 70, 35, 70, 90]);
+    fresh.forEach((index, n) => {
+      const start = n * 350;
+      later(start, () => setPraised(index));
+      if (!still) later(start, () => measureFlight(sky.current, lab.current, slots.current[index], (from, to) => setFlights((all) => [...all, { index, from, to }])));
+      later(start + (still ? 0 : FLIGHT_MS), () => {
+        setFlights((all) => all.filter((flight) => flight.index !== index));
+        setLanded((old) => [old[0] || index === 0, old[1] || index === 1, old[2] || index === 2]);
+      });
+    });
+    later((fresh.length - 1) * 350 + PRAISE_MS, () => setPraised(null));
+  }, [missions, still, lab]);
+  const [refs] = useState(() => ({
+    slots: ALL.map((i) => (view: Box | null) => void (slots.current[i] = view)),
+    sky: (view: Box | null) => void (sky.current = view),
+  }));
+  return { landed, flights, praised, slot: (index) => refs.slots[index] as (view: Box | null) => void, sky: refs.sky };
+}
+
+function measureFlight(sky: Box | null, lab: Box | null, slot: Box | null | undefined, go: (from: Point, to: Point) => void) {
+  sky?.measureInWindow((skyX, skyY) =>
+    lab?.measureInWindow((x, y, w, h) =>
+      slot?.measureInWindow((toX, toY, toW, toH) => go({ x: x + w / 2 - skyX, y: y + h * 0.3 - skyY }, { x: toX + toW / 2 - skyX, y: toY + toH / 2 - skyY })),
+    ),
+  );
+}
+
+function FlyingStars({ flights, place }: { flights: readonly Flight[]; place: (view: Box | null) => void }): ReactNode {
+  return (
+    <View
+      ref={place}
+      collapsable={false}
+      accessibilityElementsHidden
+      importantForAccessibility="no-hide-descendants"
+      aria-hidden
+      style={{ position: "absolute", left: 0, right: 0, top: 0, bottom: 0, zIndex: 9, pointerEvents: "none" }}
+    >
+      {flights.map((flight) => <FlyingStar key={flight.index} {...flight} />)}
+    </View>
+  );
+}
+
+const STAR = 46;
+const SPARKS = Array.from({ length: 9 }, (_, i) => (i * Math.PI * 2) / 9);
+
+function FlyingStar({ from, to }: Flight) {
+  const [time] = useState(() => new Animated.Value(0));
+  useEffect(() => {
+    const run = Animated.timing(time, { toValue: 1, duration: FLIGHT_MS, easing: Easing.linear, useNativeDriver: NATIVE });
+    run.start();
+    return () => run.stop();
+  }, [time]);
+  const at = (stops: readonly number[], values: readonly number[]) => time.interpolate({ inputRange: [...stops], outputRange: [...values] });
+  const dx = to.x - from.x;
+  const dy = to.y - from.y;
+  // Pop up over the picture, wait to be seen, then swing to the slot.
+  const when = [0, 0.14, 0.22, 0.5, 0.62, 0.76, 0.9, 1];
+  return (
+    <>
+      {SPARKS.map((angle) => (
+        <Animated.View
+          key={angle}
+          style={{
+            position: "absolute", left: from.x - 6, top: from.y - 6, width: 12, height: 12, borderRadius: 6, backgroundColor: "#FFC93C", borderWidth: 2, borderColor: "#FFFFFF",
+            opacity: at([0, 0.08, 0.35, 0.5, 1], [0, 1, 1, 0, 0]),
+            transform: [{ translateX: at([0, 0.08, 0.5, 1], [0, 0, Math.cos(angle) * 120, Math.cos(angle) * 120]) }, { translateY: at([0, 0.08, 0.5, 1], [0, 0, Math.sin(angle) * 120, Math.sin(angle) * 120]) }],
+          }}
+        />
+      ))}
+      <Animated.View
+        testID="flying-star"
+        style={{
+          position: "absolute", left: from.x - STAR, top: from.y - STAR, width: STAR * 2, height: STAR * 2, alignItems: "center", justifyContent: "center",
+          transform: [
+            { translateX: at(when, [0, 0, 0, 0, dx * 0.1 + 24, dx * 0.45 + 34, dx * 0.85 + 12, dx]) },
+            { translateY: at(when, [0, 0, 0, 0, dy * 0.12, dy * 0.45, dy * 0.85, dy]) },
+            { rotate: time.interpolate({ inputRange: [0, 0.14, 0.3, 0.5, 1], outputRange: ["-40deg", "12deg", "-6deg", "0deg", "360deg"] }) },
+            { scale: at(when, [0.2, 2.9, 2.5, 2.5, 2.2, 1.5, 0.8, 0.5]) },
+          ],
+        }}
+      >
+        <Emoji size={STAR}>⭐</Emoji>
+      </Animated.View>
+    </>
+  );
+}
