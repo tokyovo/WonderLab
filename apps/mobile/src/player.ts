@@ -27,6 +27,8 @@ export type Move =
   | { readonly type: "mission"; readonly index: Choice }
   | { readonly type: "next"; readonly storyCards: number; readonly questions: number }
   | { readonly type: "back" }
+  // Another go at a question after a wrong answer.
+  | { readonly type: "retry" }
   // From the reward straight back to the lab, for the missing stars or for fun.
   | { readonly type: "lab" };
 
@@ -69,6 +71,7 @@ export function advance(attempt: Attempt, move: Move): Attempt {
     }
     case "prove":
       if (move.type === "pick" && attempt.answer === null) return { ...attempt, answer: move.choice };
+      if (move.type === "retry" && attempt.answer !== null) return { ...attempt, answer: null };
       if (move.type === "next" && attempt.answer !== null)
         return attempt.question < 2 && attempt.question + 1 < move.questions
           ? { ...attempt, question: attempt.question === 0 ? 1 : 2, answer: null }
