@@ -1,5 +1,6 @@
 // Learning paths: every topic in docs/plans/content-map.md, grouped by theme
-// and ordered from easy to hard. A path shows only wonders that exist, so it
+// and ordered from easy to hard, with
+// no two labs of the same kind side by side where that can be helped. A path shows only wonders that exist, so it
 // grows as content lands.
 import { t, type Text, type Wonder, type WonderColor } from "@wonderlab/shared";
 
@@ -20,16 +21,16 @@ export const PATHS: readonly LearningPath[] = [
     slugs: [
       "how-do-rockets-launch",
       "mid-autumn-moon-tides",
-      "the-moon-keeps-one-face",
       "what-is-gravity",
+      "the-moon-keeps-one-face",
       "living-on-the-space-station",
       "what-is-a-solar-eclipse",
-      "why-we-have-seasons",
       "why-mars-is-red",
       "could-we-live-on-mars",
+      "why-we-have-seasons",
       "why-saturn-has-flat-rings",
-      "why-jupiter-has-a-giant-storm",
       "why-pluto-is-a-dwarf-planet",
+      "why-jupiter-has-a-giant-storm",
     ],
   },
   {
@@ -42,8 +43,8 @@ export const PATHS: readonly LearningPath[] = [
       "why-is-the-ocean-blue",
       "why-the-sea-is-salty",
       "how-ships-of-steel-float",
-      "why-the-titanic-sank",
       "glowing-oceans",
+      "why-the-titanic-sank",
       "the-deepest-place-on-earth",
       "polynesian-wayfinding",
       "blood-falls-antarctica",
@@ -77,16 +78,16 @@ export const PATHS: readonly LearningPath[] = [
     name: t("Your Amazing Body", "Cơ thể kỳ diệu"),
     slugs: [
       "why-we-get-goosebumps",
-      "how-your-heart-works",
       "how-you-taste-food",
+      "how-your-heart-works",
       "how-your-eyes-see",
       "how-your-stomach-digests",
       "how-muscles-get-strong",
       "why-you-sneeze",
-      "why-you-yawn",
       "why-do-knuckles-crack",
-      "how-cuts-heal",
+      "why-you-yawn",
       "how-germs-spread",
+      "how-cuts-heal",
       "vaccines-train-immunity",
     ],
   },
@@ -97,9 +98,9 @@ export const PATHS: readonly LearningPath[] = [
     name: t("Brain and Sleep", "Bộ não và giấc ngủ"),
     slugs: [
       "why-we-get-deja-vu",
+      "how-memory-works",
       "why-we-dream",
       "why-we-sleep",
-      "how-memory-works",
       "why-coffee-wakes-you-up",
     ],
   },
@@ -115,10 +116,10 @@ export const PATHS: readonly LearningPath[] = [
       "why-fireflies-glow",
       "how-geckos-climb-walls",
       "how-chameleons-change-color",
-      "how-whales-talk",
       "octopus-rna-and-color",
-      "tardigrades-in-space",
+      "how-whales-talk",
       "how-fossils-form",
+      "tardigrades-in-space",
       "why-dinosaurs-disappeared",
     ],
   },
@@ -130,8 +131,8 @@ export const PATHS: readonly LearningPath[] = [
     slugs: [
       "how-plants-eat-sunlight",
       "why-leaves-change-color",
-      "how-seeds-travel",
       "how-mushrooms-connect-forests",
+      "how-seeds-travel",
       "how-evolution-works",
       "what-dna-does",
     ],
@@ -158,9 +159,9 @@ export const PATHS: readonly LearningPath[] = [
     name: t("Light, Color and Sound", "Ánh sáng, màu sắc, âm thanh"),
     slugs: [
       "why-the-sky-is-blue",
-      "how-rainbows-form",
       "how-music-makes-sound",
       "how-fireworks-get-colors",
+      "how-rainbows-form",
       "aurora-lights",
     ],
   },
@@ -185,13 +186,13 @@ export const PATHS: readonly LearningPath[] = [
     color: "earth",
     name: t("Builders and Inventors", "Nhà xây dựng và phát minh"),
     slugs: [
-      "great-pyramid",
-      "why-bridges-stand",
       "roman-concrete",
-      "how-angkor-managed-water",
-      "how-writing-began",
-      "how-maps-got-better",
+      "great-pyramid",
       "how-silk-is-made",
+      "why-bridges-stand",
+      "how-writing-began",
+      "how-angkor-managed-water",
+      "how-maps-got-better",
     ],
   },
   {
@@ -202,8 +203,8 @@ export const PATHS: readonly LearningPath[] = [
     slugs: [
       "what-are-shooting-stars",
       "why-stars-twinkle",
-      "why-the-sun-shines",
       "how-big-is-space",
+      "why-the-sun-shines",
       "how-telescopes-see-the-past",
       "time-near-black-holes",
     ],
