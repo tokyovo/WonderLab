@@ -15,7 +15,7 @@ import Svg from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
 import { MIN_TOUCH } from "../theme.ts";
 import { buzz, interpolate, mapTo, NATIVE, useHold, useValue, type Num } from "./motion.ts";
-import { LabRoomContext } from "./room.ts";
+import { LabRoomContext, LabStillContext } from "./room.ts";
 import { formatNumber, formatStep, longest, say, widest, withUnit } from "./words.ts";
 
 // Scenes are drawn in units of 360 by `height`, then scaled to the screen.
@@ -112,6 +112,7 @@ export function LabFrame({ scene, status, statuses = [], onReset, locale, childr
   const { theme } = useApp();
   const { palette, highContrast } = theme;
   const room = useContext(LabRoomContext);
+  if (useContext(LabStillContext)) return scene;
   const controls = (
     <>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
@@ -147,6 +148,7 @@ export function LabFrame({ scene, status, statuses = [], onReset, locale, childr
 // spoken label already has it.
 export function Reading({ options = [], children }: { options?: readonly string[]; children: string }) {
   const { theme } = useApp();
+  if (useContext(LabStillContext)) return null;
   return (
     <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ backgroundColor: NIGHT, paddingHorizontal: 16, paddingTop: 9, paddingBottom: 8 }}>
       <Steady testID="lab-reading" options={options} style={{ color: "#fff", fontSize: theme.size(15), lineHeight: theme.size(20), fontWeight: "700" }}>{children}</Steady>
@@ -159,12 +161,29 @@ export function Reading({ options = [], children }: { options?: readonly string[
 const spokenLabel = (label: string) => label.replace(/([!?])\.(?=\s|$)/g, "$1").replace(/([^.])\.\.(?=\s|$)/g, "$1.");
 
 // `children` is the picture, read aloud as one label. `overlay` holds things to touch.
-export function Scene({ label, height = 300, background, children, overlay }: { label: string; height?: number; background: string; children: ReactNode; overlay?: ReactNode }) {
+// A still picture always shows `keep`, the top and height that matter, and as much
+// of the rest as fits.
+export function Scene({ label, height = 300, keep = [0, height], background, children, overlay }: { label: string; height?: number; keep?: readonly [number, number]; background: string; children: ReactNode; overlay?: ReactNode }) {
+  const still = useContext(LabStillContext) !== null;
   const room = useContext(LabRoomContext);
   const least = useSceneMin();
   const [box, setBox] = useState({ width: 0, height: 0 });
   const full = (box.width * height) / W;
   const k = room ? Math.min(box.width / W, box.height / height) : box.width / W;
+  if (still) {
+    const [top, tall] = keep;
+    const fit = Math.min(box.width / W, box.height / tall);
+    const y = clamp((box.height - tall * fit) / 2 - top * fit, Math.min(0, box.height - height * fit), 0);
+    return (
+      <View onLayout={(e) => setBox({ width: e.nativeEvent.layout.width, height: e.nativeEvent.layout.height })} style={{ width: "100%", height: "100%", alignItems: "center" }}>
+        <View testID="lab-still" style={{ width: W * fit, height: "100%", overflow: "hidden", backgroundColor: background }}>
+          <ScaleContext.Provider value={fit}>
+            {fit > 0 ? <View style={{ position: "absolute", left: 0, right: 0, top: y, height: height * fit }}>{children}</View> : null}
+          </ScaleContext.Provider>
+        </View>
+      </View>
+    );
+  }
   const picture = (
     <View testID="lab-scene" style={{ width: room ? W * k : "100%", height: room ? height * k : "100%", backgroundColor: background, overflow: "hidden" }}>
       {k > 0 ? (
@@ -321,7 +340,7 @@ export function DragPad({ x = 0, y = 0, w = W, h, claims, onStart, onMove, onEnd
       }}
       onResponderRelease={() => onEnd?.(last.current)}
       onResponderTerminate={() => onEnd?.(last.current)}
-      style={{ position: "absolute", left: x * k, top: y * k, width: w * k, height: h * k }}
+      style={{ position: "absolute", left: x * k, top: y * k, width: w * k, height: h * k, userSelect: "none" }}
     />
   );
 }
