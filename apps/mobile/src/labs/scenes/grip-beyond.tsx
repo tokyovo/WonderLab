@@ -9,6 +9,25 @@ import type { Grip } from "./hands.tsx";
 import { lerp, Piece } from "./paint.tsx";
 import { hue } from "./space.tsx";
 
+const [LAMP, IRIS] = [{ x: 306, y: 58 }, { x: 170, y: 172 }];
+const eye: Grip = {
+  zones: ({ fractions: [, wide = 0] }, hand) => {
+    const rim = 170 + 45 * lerp(0.36, 1, wide);
+    return [
+      {
+        id: "lamp", sliders: [0], at: by(LAMP, 0, 28), sign: "spin", demo: [90, 150, 210, 270, 330, 390, 450].map((d) => turned(by(LAMP, 28, 0), LAMP, d)),
+        say: t("Twist the lamp to make it brighter", "Vặn đèn vòng vòng cho sáng hơn"),
+        hit: (p) => near(p, LAMP, 48), grab: spin(hand, 0, LAMP, 16),
+      },
+      {
+        id: "pupil", sliders: [1], at: { x: rim, y: 172 }, sign: "x", demo: [{ x: rim + 34, y: 172 }],
+        say: t("Pull outward to open the pupil wider", "Kéo ra để đồng tử mở to hơn"),
+        hit: (p) => near(p, IRIS, 66), grab: stretch(hand, 1, IRIS, 4),
+      },
+    ];
+  },
+};
+
 const PLANE = { x: 180, y: 150 };
 const wing: Grip = {
   zones: ({ fractions: [, tilt = 0, size = 0], mood }, hand) => {
@@ -216,4 +235,4 @@ const memory: Grip = {
   },
 };
 
-export const BEYOND: Partial<Record<TuneScene, Grip>> = { wing, rings, storm, sky, twinkle, blackhole, memory };
+export const BEYOND: Partial<Record<TuneScene, Grip>> = { eye, wing, rings, storm, sky, twinkle, blackhole, memory };
