@@ -1,7 +1,7 @@
 # WonderLab Google Play store listing (EN and VI)
 
 Copy for the Tokyovo Play Console listing of `com.tokyovo.wonderlab`
-v0.5.0 (versionCode 1). Every limited field sits in a fenced block
+v0.6.0 (versionCode 1). Every limited field sits in a fenced block
 under a `<!-- field: … -->` marker. To check lengths, run this:
 
 ```bash
@@ -231,28 +231,30 @@ path. Choosing 13+ avoids the Families obligations but conflicts with
 the "Kids 6–9" wording in the listing. **Nhat decides.** Update this
 section with the choice.
 
-## Release notes for v0.5.0, Closed testing (max 500)
+## Release notes for v0.6.0, Closed testing (max 500)
 
 <!-- field: notes-en max=500 -->
 ```text
-New in WonderLab 0.5.0:
-• 60 bilingual topics, 10 of them new: how rainbows form, why bread rises, solar and lunar eclipses, the Great Barrier Reef, Lake Hillier (the pink lake), the Amazon's boiling river, Hội An's Japanese bridge (Chùa Cầu), the Antikythera mechanism, why fingers wrinkle in water and why we yawn
-• Each new topic comes at all four depths, in English and Vietnamese
+New in WonderLab 0.6.0:
+• Co-read mode: a parent or grandparent reads with a child. The Kids text shows in the child's language alongside the grown-up text, with talk-together prompts in the grown-up's language
+• Interactive illustrations: lower the sun, launch a rocket, turn the Moon and push tectonic plates in four topics
+• 60 bilingual topics, each at four depths
 Please report bugs, confusing wording or translation issues to mr.nhatvo@gmail.com.
 ```
 
 <!-- field: notes-vi max=500 -->
 ```text
-Có gì mới trong WonderLab 0.5.0:
-• 60 chủ đề song ngữ, thêm 10 chủ đề mới: cầu vồng hình thành ra sao, vì sao bánh mì nở, nhật thực và nguyệt thực, rạn san hô Great Barrier, hồ nước màu hồng Hillier, dòng sông sôi giữa rừng Amazon, Chùa Cầu Hội An, cỗ máy Antikythera, vì sao ngón tay nhăn khi ngâm nước và vì sao chúng ta ngáp
-• Mỗi chủ đề mới đều có đủ bốn mức, bằng tiếng Anh và tiếng Việt
+Có gì mới trong WonderLab 0.6.0:
+• Chế độ Đọc cùng: bố mẹ hoặc ông bà đọc cùng con. Bài Thiếu nhi hiện bằng ngôn ngữ của con, bên cạnh bài cho người lớn, kèm gợi ý cùng trò chuyện bằng ngôn ngữ của người lớn
+• Hình minh họa tương tác: hạ mặt trời, phóng tên lửa, xoay Mặt Trăng và đẩy các mảng kiến tạo trong bốn chủ đề
+• 60 chủ đề song ngữ, mỗi chủ đề có bốn mức
 Hãy báo lỗi, câu chữ khó hiểu hoặc lỗi dịch tới mr.nhatvo@gmail.com.
 ```
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| notes-en | 468 | 500 |
-| notes-vi | 461 | 500 |
+| notes-en | 452 | 500 |
+| notes-vi | 432 | 500 |
 
 In the Play Console release notes box, wrap each block in language
 tags, then paste:
