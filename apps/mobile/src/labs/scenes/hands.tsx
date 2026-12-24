@@ -5,7 +5,7 @@ import type { Locale, Text, TuneConfig } from "@wonderlab/shared";
 import { useEffect, useLayoutEffect, useState, type ReactNode } from "react";
 import { Animated, View } from "react-native";
 import { Circle, G, Path } from "react-native-svg";
-import { Art, clamp, DragPad, Emoji, formatStep, Layer, NIGHT, snap, Tag, W, withUnit } from "../kit.tsx";
+import { Art, clamp, DragPad, Emoji, formatStep, Layer, NIGHT, snap, Tag, useScale, W, withUnit } from "../kit.tsx";
 import { interpolate, NATIVE, useSpring, useValue } from "../motion.ts";
 import type { Point, Touch, Values } from "./gestures.ts";
 import { GRIPS } from "./grips.tsx";
@@ -154,12 +154,9 @@ export function useHands({ config, values, fractions, low, change, locale, still
           {next ? <Hint key={next.id} zone={next} still={still} /> : null}
           {words ? <Tag x={W / 2} y={6} w={340} tone="dark">{words}</Tag> : null}
         </View>
-        <DragPad
-          testID="lab-hand" h={SCENE_H}
-          claims={(p) => zones.some((zone) => zone.hit(p))}
-          onStart={(p) => {
-            const zone = zones.find((one) => one.hit(p));
-            if (!zone) return;
+        <Pad
+          zones={zones}
+          onStart={(zone, p) => {
             learned.add(key(zone));
             setView((old) => ({ ...old, held: zone.id }));
             begin(zone, p);
@@ -173,6 +170,26 @@ export function useHands({ config, values, fractions, low, change, locale, still
       </>
     ),
   };
+}
+
+// A small phone shrinks the picture, but never what a finger can hit: this many
+// points around a handle always count.
+const REACH = 25;
+function Pad({ zones, onStart, onMove, onEnd }: { zones: readonly Zone[]; onStart: (zone: Zone, p: Point) => void; onMove: (p: Point) => void; onEnd: () => void }) {
+  const k = useScale();
+  const far = (zone: Zone, p: Point) => Math.hypot(p.x - zone.at.x, p.y - zone.at.y);
+  const under = (p: Point) =>
+    zones.find((zone) => zone.hit(p)) ?? zones.filter((zone) => far(zone, p) * k <= REACH).sort((a, b) => far(a, p) - far(b, p))[0];
+  return (
+    <DragPad
+      testID="lab-hand" h={SCENE_H} claims={(p) => under(p) !== undefined}
+      onStart={(p) => {
+        const zone = under(p);
+        if (zone) onStart(zone, p);
+      }}
+      onMove={onMove} onEnd={onEnd}
+    />
+  );
 }
 
 const SIGNS: Record<Sign, ReactNode> = {
