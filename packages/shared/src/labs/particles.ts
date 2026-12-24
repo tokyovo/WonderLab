@@ -3,7 +3,7 @@ import { range, type Engine, type Text } from "./types.ts";
 // Heat or cool a box of jiggling particles and watch it change state.
 export type ParticlesConfig = {
   // The drawing behind the lab. Without one the lab keeps its plain picture.
-  readonly place?: "star" | "loaf" | "leaf" | "waterbear";
+  readonly place?: "star" | "loaf" | "leaf" | "waterbear" | "popcorn";
   readonly control: { readonly name: Text; readonly unit: string; readonly min: number; readonly max: number; readonly step: number; readonly start: number };
   // In rising order. Each stage begins at its own value; the first at control.min.
   readonly stages: readonly { readonly from: number; readonly name: Text; readonly look: "packed" | "loose" | "spread" | "burst"; readonly color: string }[];

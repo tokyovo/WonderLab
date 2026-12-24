@@ -7,12 +7,16 @@ import { Cloud, Face, Glow, Piece, pulse, Shade } from "./paint.tsx";
 
 type Look = "packed" | "loose" | "spread" | "burst";
 type PlaceProps = { readonly heat: number; readonly stage: number; readonly look: Look; readonly color: string; readonly loop: Num; readonly reducedMotion: boolean };
+export type GrainProps = { readonly index: number; readonly stage: number; readonly color: string; readonly reducedMotion: boolean };
 export type ParticlePlace = {
-  readonly Back: ComponentType<PlaceProps>;
+  // Without one, the particles sit in the kitchen pot.
+  readonly Back?: ComponentType<PlaceProps>;
   readonly Front?: ComponentType<PlaceProps>;
   // How many of the 24 particles to show, and their colour. Default: all, in the stage colour.
   readonly count?: (stage: number) => number;
   readonly grain?: string;
+  // Draws one particle around (0, 0). Without it, a particle is a shiny ball.
+  readonly Grain?: ComponentType<GrainProps>;
   // The furthest a particle may shake from its rest and stay inside the picture.
   readonly shake: number;
   // Where particle i of 24 rests.
@@ -147,10 +151,49 @@ const Moss = memo(function Moss() {
   return <Art h={H}><Shade id="bear-moss" stops={["#E9F3C9", "#BFDD94", "#7DB265"]} /><Rect width={W} height={H} fill="url(#bear-moss)" /><Path d="M0 262 Q90 244 180 258 T360 250 V310 H0 Z" fill="#4F8F47" /><G stroke="#3B7238" strokeWidth={4} strokeLinecap="round" fill="none">{TUFTS.map(({ x, y, r }, i) => <Path key={i} d={`M${10 + x * 1.1} ${272 + y} q-2 -10 -8 -14 m8 14 q0 -12 1 -${Math.round(16 + r * 8)} m-1 0 m0 ${Math.round(16 + r * 8)} q3 -10 9 -13`} />)}</G></Art>;
 });
 
+const POPPED = 3;
+const KERNEL = "M0 -14 Q13 -6 11 6 Q8 14 0 14 Q-8 14 -11 6 Q-13 -6 0 -14 Z";
+const PUFF = "M-6 -25 Q8 -33 15 -20 Q30 -20 28 -5 Q34 8 20 15 Q15 29 1 23 Q-13 31 -18 16 Q-33 12 -27 -3 Q-30 -19 -16 -18 Q-14 -24 -6 -25 Z";
+// A kernel, and the lumpy white puff it turns into, with its broken shell showing.
+const Corn = memo(function Corn({ index, stage, color, reducedMotion: still }: GrainProps) {
+  const popped = stage >= POPPED;
+  const open = useSpring(popped ? 1 : 0.35, still, { tension: 90 + (index % 5) * 25, friction: 5 });
+  if (!popped)
+    return (
+      <Art x={-17} y={-17} w={34} h={34} origin={[-17, -17]}>
+        <G transform={`rotate(${index * 47})`}><Path d={KERNEL} fill={color} stroke={blend(color, "#5B2B0E", 0.5)} strokeWidth={2.5} /><Path d="M-4 -9 Q-8 -3 -7 4" stroke="#FFF3C4" strokeWidth={3} strokeLinecap="round" fill="none" /><Path d="M0 -14 L4 -7 H-4 Z" fill="#FFF3C4" /></G>
+      </Art>
+    );
+  return (
+    <Art x={-36} y={-36} w={72} h={72} origin={[-36, -36]} scale={open}>
+      <G transform={`rotate(${index * 67})`}>
+        <Path d={PUFF} fill="#FFFDF4" stroke="#C99A4B" strokeWidth={2.5} strokeLinejoin="round" />
+        <Path d="M-20 10 Q-8 20 -2 12 Q8 24 17 9 Q14 24 1 20 Q-13 27 -20 10 Z M12 -14 Q24 -14 23 -3 Q18 -8 12 -14 Z" fill="#F6DFA6" />
+        <Path d="M-14 -11 Q-6 -5 -12 2 M9 -17 Q4 -9 12 -5 M4 9 Q10 4 17 6" stroke="#E0BE78" strokeWidth={2.5} strokeLinecap="round" fill="none" />
+        <Path d="M-7 -3 Q0 -11 7 -3 Q5 5 -1 5 Q-7 4 -7 -3 Z" fill="#B8651B" /><Path d="M-3 -3 Q0 -6 4 -3" stroke="#F0A94A" strokeWidth={2} strokeLinecap="round" fill="none" />
+      </G>
+    </Art>
+  );
+});
+// Kernels lie on the bottom of the pot. Popped, 16 fill it to the brim and 8 fly out.
+const FLYING = [[34, 96], [66, 44], [104, 72], [128, 24], [170, 58], [206, 22], [262, 100], [30, 168]] as const;
+function corn(look: Look, i: number): readonly [number, number] {
+  if (look !== "burst") {
+    const row = Math.floor(i / 8);
+    return [76 + (i % 8) * 23 + (row % 2) * 6, 236 - row * 21];
+  }
+  const flying = i % 3 === 0 ? FLYING[i / 3] : undefined;
+  if (flying) return flying;
+  const n = i - Math.floor(i / 3) - 1;
+  const row = Math.floor(n / 4);
+  return [83 + (n % 4) * 48 + (row % 2) * 8, 224 - row * 40];
+}
+
 // Gravity pulls the gas in as the star forms.
 const GATHER: Record<Look, number> = { loose: 96, packed: 96, spread: 74, burst: 62 };
 
-export const PARTICLE_PLACES: Record<"star" | "loaf" | "leaf" | "waterbear", ParticlePlace> = {
+export const PARTICLE_PLACES: Record<"star" | "loaf" | "leaf" | "waterbear" | "popcorn", ParticlePlace> = {
+  popcorn: { Grain: Corn, shake: 5, home: corn },
   star: { Back: Star, shake: 20, home: (look, i) => seed(i, GATHER[look], GATHER[look]) },
   loaf: { Back: LoafBack, Front: LoafFront, shake: 5, count: (stage) => [5, 9, 24][stage] ?? 24, grain: "#FFF6DF", home: (_, i, stage) => seed(i, 78, (216 - crust(stage) - 12) / 2, 156, (216 + crust(stage)) / 2 + 4) },
   leaf: { Back: Leaf, shake: 4, count: (stage) => [0, 5, 14, 24][stage] ?? 24, grain: "#2E8B3A", home: (_, i) => seed(i, 82, 66, 152, 166) },

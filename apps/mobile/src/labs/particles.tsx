@@ -89,7 +89,7 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
             />
           }
         >
-          {place ? <place.Back {...about} /> : (
+          {place?.Back ? <place.Back {...about} /> : (
             <>
               <Kitchen thermal={thermal} />
               <Flames heat={about.heat} loop={loopA} thermal={thermal} />
@@ -99,7 +99,7 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
           {TEAMS.map((members, team) => (
             <Team key={team} team={team} members={members} look={look} stage={reading.stage} place={place} color={place?.grain ?? color} a={loopA} b={loopB} wiggle={wiggle} reduced={reduced} />
           ))}
-          {place ? (place.Front ? <place.Front {...about} /> : null) : (
+          {place?.Back ? (place.Front ? <place.Front {...about} /> : null) : (
             <>
               <PotFront thermal={thermal} />
               <Lid lift={lid} />
@@ -152,6 +152,7 @@ const Particle = memo(function Particle({ index, stage, place, look, color, redu
     go.start();
     return () => go.stop();
   }, [x, y, look, index, reduced, px, py]);
+  if (place?.Grain) return <Layer x={0} y={0} w={0} h={0} dx={px} dy={py} scale={size}><place.Grain index={index} stage={stage} color={color} reducedMotion={reduced} /></Layer>;
   const shine = blend(color, "#ffffff", 0.55);
   return (
     <Layer

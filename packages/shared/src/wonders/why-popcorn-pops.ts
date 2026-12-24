@@ -16,6 +16,7 @@ export const whyPopcornPops = defineWonder({
   lab: {
     engine: "particles",
     config: {
+      place: "popcorn",
       control: { name: t("Heat inside the kernel", "Độ nóng trong hạt ngô"), unit: "°C", min: 20, max: 220, step: 5, start: 20 },
       stages: [
         { from: 20, name: t("Hard kernel with a little water inside", "Hạt cứng, bên trong có chút nước"), look: "packed", color: "#E0A030" },

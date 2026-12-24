@@ -26,7 +26,7 @@ export function nextStep({
   readonly wonders: readonly Wonder[];
   readonly isOpen: (slug: string) => boolean;
   // The wonder just played, which is never the next one.
-  readonly after?: string;
+  readonly after?: string | undefined;
 }): NextStep {
   const open = wonders.filter((wonder) => wonder.slug !== after && isOpen(wonder.slug));
   for (const { slug } of progress.unfinished) {
