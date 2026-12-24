@@ -3,7 +3,7 @@ import { memo, useEffect, useMemo, type ReactNode } from "react";
 import { Animated, Text } from "react-native";
 import { Circle, ClipPath, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, blend, Burst, DragPad, Draggable, Emoji, INK, LabButton, LabFrame, Layer, Row, say, Scene, scatter, useScale, W } from "./kit.tsx";
+import { Art, blend, Burst, Draggable, DragPad, Emoji, INK, LabButton, LabFrame, Layer, Repeat, Row, say, scatter, Scene, useScale, W, WIDE } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { MIX_PLACES, type MixSurface } from "./scenes/places.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -136,9 +136,9 @@ function Dropped({ icon, x, y, loop, index, reduced }: { icon: string; x: number
 
 const ShelfArt = () => (
   <G>
-    <Rect y={SHELF} width={W} height={H - SHELF} fill="#8A5A44" />
-    <Rect y={SHELF} width={W} height={8} fill="#B98B6E" />
-    <Rect y={SHELF + 66} width={W} height={14} fill="#6B4333" />
+    <Rect {...WIDE} y={SHELF} height={H - SHELF} fill="#8A5A44" />
+    <Rect {...WIDE} y={SHELF} height={8} fill="#B98B6E" />
+    <Rect {...WIDE} y={SHELF + 66} height={14} fill="#6B4333" />
   </G>
 );
 // On its own for a drawn place, whose contents may tilt a little past the shelf.
@@ -150,18 +150,18 @@ const Backdrop = memo(function Backdrop({ vessel }: { vessel: Vessel }) {
   const scenes: Record<Vessel, ReactNode> = {
     beaker: (
       <G>
-        <Rect width={W} height={SHELF} fill="#D7F0EC" />
+        <Rect {...WIDE} height={SHELF} fill="#D7F0EC" />
         <Rect x={22} y={26} width={76} height={86} rx={10} fill="#fff" opacity={0.8} />
         <Path d="M34 94 L50 68 L62 80 L84 46" stroke="#2A9D8F" strokeWidth={4} fill="none" />
         <Rect x={264} y={20} width={74} height={7} rx={3} fill="#8A5A44" />
         <Path d="M276 20 v-14 h12 v14 Z M298 20 v-10 h10 v10 Z M316 20 v-16 h14 v16 Z" fill="#F4A261" />
-        <Path d="M0 226 H360 V250 H0 Z" fill="#A8D5CD" />
+        <Path d="M-500 226 H860 V250 H-500 Z" fill="#A8D5CD" />
       </G>
     ),
     pot: (
       <G>
-        <Rect width={W} height={SHELF} fill="#FFE3C2" />
-        <Path d="M0 40 H360 M0 100 H360 M0 160 H360 M60 0 V40 M180 0 V40 M300 0 V40 M120 40 V100 M240 40 V100 M60 100 V160 M300 100 V160" stroke="#fff" strokeWidth={3} opacity={0.6} />
+        <Rect {...WIDE} height={SHELF} fill="#FFE3C2" />
+        <Repeat><Path d="M0 40 H360 M0 100 H360 M0 160 H360 M60 0 V40 M180 0 V40 M300 0 V40 M120 40 V100 M240 40 V100 M60 100 V160 M300 100 V160" stroke="#fff" strokeWidth={3} opacity={0.6} /></Repeat>
         <Path d="M40 14 v36 M66 14 v28 M300 14 v32 M326 14 v38" stroke="#6C757D" strokeWidth={4} />
         <Circle cx={40} cy={60} r={12} fill="#8D99AE" /><Rect x={59} y={42} width={14} height={26} rx={5} fill="#8D99AE" />
         <Circle cx={300} cy={56} r={13} fill="#8D99AE" /><Path d="M318 52 h16 v20 q-8 6 -16 0 Z" fill="#8D99AE" />
@@ -171,16 +171,16 @@ const Backdrop = memo(function Backdrop({ vessel }: { vessel: Vessel }) {
     ),
     pond: (
       <G>
-        <Rect width={W} height={SHELF} fill="#BFE9FF" />
-        <Path d="M0 120 L56 60 L104 104 L170 44 L236 108 L292 66 L360 120 V250 H0 Z" fill="#7FB69A" />
-        <Path d="M0 128 Q180 96 360 128 V250 H0 Z" fill="#5BA66A" />
+        <Rect {...WIDE} height={SHELF} fill="#BFE9FF" />
+        <Path d="M-500 120 H0 L56 60 L104 104 L170 44 L236 108 L292 66 L360 120 H860 V250 H-500 Z" fill="#7FB69A" />
+        <Path d="M-500 128 H0 Q180 96 360 128 H860 V250 H-500 Z" fill="#5BA66A" />
         <Path d="M24 128 V86 M34 130 V78 M332 128 V84" stroke="#3E7F50" strokeWidth={4} strokeLinecap="round" />
         <Ellipse cx={24} cy={84} rx={5} ry={12} fill="#8A5A34" /><Ellipse cx={34} cy={76} rx={5} ry={12} fill="#8A5A34" /><Ellipse cx={332} cy={82} rx={5} ry={12} fill="#8A5A34" />
       </G>
     ),
     cell: (
       <G>
-        <Rect width={W} height={SHELF} fill="#FFE5EC" />
+        <Rect {...WIDE} height={SHELF} fill="#FFE5EC" />
         {[[34, 50, 34], [330, 60, 40], [40, 214, 38], [318, 214, 44], [120, 20, 24], [240, 26, 22]].map(([x, y, r], i) => (
           <G key={i} opacity={0.75}><Circle cx={x} cy={y} r={r} fill="#FFC2D1" /><Circle cx={x} cy={y} r={(r ?? 0) * 0.4} fill="#FB6F92" opacity={0.5} /></G>
         ))}
@@ -188,9 +188,9 @@ const Backdrop = memo(function Backdrop({ vessel }: { vessel: Vessel }) {
     ),
     ground: (
       <G>
-        <Rect width={W} height={SHELF} fill="#FCE1C4" />
+        <Rect {...WIDE} height={SHELF} fill="#FCE1C4" />
         <Circle cx={296} cy={44} r={20} fill="#FFB703" />
-        <Path d="M0 132 L70 74 L118 116 L190 62 L262 124 L360 84 V250 H0 Z" fill="#DDA77B" />
+        <Path d="M-500 132 H0 L70 74 L118 116 L190 62 L262 124 L360 84 H860 V250 H-500 Z" fill="#DDA77B" />
       </G>
     ),
   };
@@ -241,7 +241,7 @@ const Contents = memo(function Contents({ vessel, color }: { vessel: Vessel; col
     ),
     ground: (
       <G>
-        <Path d="M0 140 Q90 120 180 138 T360 132 V250 H0 Z" fill={color} />
+        <Path d="M-500 140 H0 Q90 120 180 138 T360 132 H860 V250 H-500 Z" fill={color} />
         <Path d="M0 140 Q90 120 180 138 T360 132 V146 Q270 152 180 152 T0 154 Z" fill={light} />
         <G fill={dark}>
           <Path d="M34 188 l16 -12 l20 8 l-4 16 l-24 4 Z M278 196 l20 -14 l18 10 l-2 16 l-28 2 Z" />

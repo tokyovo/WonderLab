@@ -1,7 +1,7 @@
 import { memo, useEffect, type ReactNode } from "react";
 import { Animated, View } from "react-native";
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, RadialGradient, Rect, Stop } from "react-native-svg";
-import { INK, Layer, scatter, useScale, W, type Motion } from "../kit.tsx";
+import { INK, Layer, Repeat, scatter, useReach, useScale, useSpill, W, WIDE, type Motion } from "../kit.tsx";
 import { interpolate, mapTo, NATIVE, sway, useValue, type Num } from "../motion.ts";
 import type { SceneProps } from "./types.ts";
 
@@ -28,10 +28,11 @@ export const part = (props: SceneProps, slider: number, missing = 0.5) => props.
 // A drawn piece that moves as a whole around `pivot`. The pivot and the art
 // share the scene's own coordinates, so a piece is drawn where it stands.
 export function Piece({ x = 0, y = 0, w = W, h = SCENE_H, pivot, children, ...motion }: { x?: number; y?: number; w?: number; h?: number; pivot?: readonly [number, number]; children: ReactNode } & Motion) {
-  const origin = pivot ? `${((pivot[0] - x) / w) * 100}% ${((pivot[1] - y) / h) * 100}%` : "50% 50%";
+  const reach = useReach(x, w);
+  const origin = pivot ? `${((pivot[0] - reach.x) / reach.w) * 100}% ${((pivot[1] - y) / h) * 100}%` : reach.middle;
   return (
-    <Layer x={x} y={y} w={w} h={h} style={{ transformOrigin: origin }} {...motion}>
-      <Svg width="100%" height="100%" viewBox={`${x} ${y} ${w} ${h}`}>
+    <Layer x={reach.x} y={y} w={reach.w} h={h} style={{ transformOrigin: origin }} {...motion}>
+      <Svg width="100%" height="100%" viewBox={`${reach.x} ${y} ${reach.w} ${h}`}>
         {children}
       </Svg>
     </Layer>
@@ -41,27 +42,30 @@ export function Piece({ x = 0, y = 0, w = W, h = SCENE_H, pivot, children, ...mo
 // Rolling ground: a smooth line through evenly spaced heights, closed below.
 export function hill(...heights: readonly number[]): string {
   const step = W / (heights.length - 1);
-  let d = `M-2 ${SCENE_H + 2} V${heights[0]}`;
+  let d = `M${WIDE.x} ${SCENE_H + 2} V${heights[0]} H-2`;
   for (let i = 1; i < heights.length; i++) {
     const [a = 0, b = 0] = [heights[i - 1], heights[i]];
     d += ` C${(i - 0.6) * step} ${a} ${(i - 0.4) * step} ${b} ${i * step + (i === heights.length - 1 ? 2 : 0)} ${b}`;
   }
-  return `${d} V${SCENE_H + 2} Z`;
+  return `${d} H${WIDE.x + WIDE.width} V${SCENE_H + 2} Z`;
 }
 
 // Water with a wavy top at `y`. It slides sideways and rises or falls with `dy`.
 // Only the crest is a picture. The water below it is a plain coloured view.
 export function Waves({ y, loop, fill, crest = "#fff", swing = 14, phase = 0, dy, opacity }: { y: number; loop: Num; fill: string; crest?: string; swing?: number; phase?: number; dy?: Num; opacity?: number }) {
-  const top = `M-40 ${y} ${"q15 -7 30 0 t30 0 ".repeat(8)}`;
+  // Whole waves of 60 on each side, so the ones in the picture stay put.
+  const more = Math.ceil(useSpill() / 60);
+  const [x, w] = [-30 - more * 60, W + 60 + more * 120];
+  const top = `M${x - 10} ${y} ${"q15 -7 30 0 t30 0 ".repeat(8 + more * 2)}`;
   return (
-    <Layer x={-30} y={y - 8} w={W + 60} h={SCENE_H + 8} dx={sway(loop, swing, phase)} dy={dy} opacity={opacity}>
-      <Layer x={0} y={0} w={W + 60} h={16}>
-        <Svg width="100%" height="100%" viewBox={`-30 ${y - 8} ${W + 60} 16`} preserveAspectRatio="none">
-          <Path d={`${top} V${y + 12} H-40 Z`} fill={fill} />
+    <Layer x={x} y={y - 8} w={w} h={SCENE_H + 8} dx={sway(loop, swing, phase)} dy={dy} opacity={opacity}>
+      <Layer x={0} y={0} w={w} h={16}>
+        <Svg width="100%" height="100%" viewBox={`${x} ${y - 8} ${w} 16`} preserveAspectRatio="none">
+          <Path d={`${top} V${y + 12} H${x - 10} Z`} fill={fill} />
           <Path d={top} stroke={crest} strokeWidth={3} fill="none" strokeLinecap="round" opacity={0.8} />
         </Svg>
       </Layer>
-      <Layer x={0} y={16} w={W + 60} h={SCENE_H - 8} style={{ backgroundColor: fill }} />
+      <Layer x={0} y={16} w={w} h={SCENE_H - 8} style={{ backgroundColor: fill }} />
     </Layer>
   );
 }
@@ -81,10 +85,11 @@ export function Shade({ id, stops, across = false }: { id: string; stops: readon
 // painted as a thin strip and stretched, so it costs almost no image memory.
 export const Backdrop = memo(function Backdrop({ id, stops, children, opacity }: { id: string; stops: readonly string[]; children?: ReactNode; opacity?: Num | number }) {
   const k = useScale();
+  const { x, w } = useReach(0, W);
   if (!children)
     return (
-      <Layer x={0} y={0} w={W} h={SCENE_H} opacity={opacity}>
-        <View style={{ position: "absolute", left: ((W - STRIP) / 2) * k, top: 0, width: STRIP * k, height: SCENE_H * k, transform: [{ scaleX: (W + 90) / STRIP }] }}>
+      <Layer x={x} y={0} w={w} h={SCENE_H} opacity={opacity}>
+        <View style={{ position: "absolute", left: ((w - STRIP) / 2) * k, top: 0, width: STRIP * k, height: SCENE_H * k, transform: [{ scaleX: (w + 90) / STRIP }] }}>
           <Svg width="100%" height="100%" viewBox={`0 0 ${STRIP} ${SCENE_H}`} preserveAspectRatio="none">
             <Shade id={id} stops={stops} />
             <Rect width={STRIP} height={SCENE_H} fill={`url(#${id})`} />
@@ -95,12 +100,13 @@ export const Backdrop = memo(function Backdrop({ id, stops, children, opacity }:
   return (
     <Piece opacity={opacity}>
       <Shade id={id} stops={stops} />
-      <Rect width={W} height={SCENE_H} fill={`url(#${id})`} />
+      <Rect {...WIDE} height={SCENE_H} fill={`url(#${id})`} />
       {children}
     </Piece>
   );
 });
-const STRIP = 10;
+// Wide enough that a layout rounded to whole pixels still reaches both edges.
+const STRIP = 40;
 
 // Runs from one place to another again and again, `phase` laps ahead.
 export function travel(loop: Num, phase: number, from: number, to: number): Num {
@@ -208,9 +214,9 @@ export function Stream({ loop, count, show = count, w, h, from, to, opacity = 1,
 const STARS = scatter(48, W, 230, 23);
 export const Stars = memo(function Stars() {
   return (
-    <G>
+    <Repeat>
       {STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.6 + r * 1.1} fill={i % 5 ? "#fff" : "#FFE8A3"} opacity={0.5 + r * 0.4} />)}
-    </G>
+    </Repeat>
   );
 });
 

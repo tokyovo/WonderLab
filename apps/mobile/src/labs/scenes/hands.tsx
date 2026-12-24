@@ -122,7 +122,7 @@ function makeHand(config: TuneConfig) {
 const learned = new Set<string>();
 
 export function useHands({ config, values, fractions, change, locale, still }: {
-  config: TuneConfig; values: readonly number[]; fractions: readonly number[]; low: boolean;
+  config: TuneConfig; values: readonly number[]; fractions: readonly number[];
   change: (values: readonly number[]) => void; locale: Locale; still: boolean;
 }): { readonly touching: Touching; readonly overlay: ReactNode } {
   const [{ hand, tug, begin, move, end, follow, stop }] = useState(() => makeHand(config));

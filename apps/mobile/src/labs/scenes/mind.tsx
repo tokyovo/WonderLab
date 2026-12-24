@@ -154,7 +154,7 @@ export function Memory(props: SceneProps) {
       <Stream loop={spark} count={3} w={14} h={14} from={() => [200, 206]} to={() => [322, 206]} opacity={lerp(0.2, 1, level)}>{() => <Circle r={5} fill="#FFE066" stroke="#F2A516" strokeWidth={1.5} />}</Stream>
       {/* A star for each practice, then the days until today. */}
       <Piece y={240} h={60}>
-        <Path d="M0 276 H360 V300 H0 Z" fill="#B7D9A0" /><Path d="M14 276 H350" stroke="#6B8F55" strokeWidth={5} strokeLinecap="round" />
+        <Path d="M-500 276 H860 V300 H-500 Z" fill="#B7D9A0" /><Path d="M14 276 H350" stroke="#6B8F55" strokeWidth={5} strokeLinecap="round" />
         <Path d={`M${last + 14} 266 H${Math.max(last + 15, today - 16)}`} stroke="#8B84B0" strokeWidth={4} strokeDasharray="2 9" strokeLinecap="round" />
         {Array.from({ length: times }, (_, i) => <Star key={i} x={30 + i * gap} y={264} r={11} fill="#FFD23F" />)}
         <CatHead x={today} y={262} s={0.66} look={band === 0 ? "worried" : got ? "happy" : "calm"} />

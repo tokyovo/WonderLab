@@ -2,7 +2,7 @@ import { particlesEngine, type LabOf, type ParticlesConfig } from "@wonderlab/sh
 import { memo, useEffect, useMemo, useRef } from "react";
 import { Animated, View } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, blend, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, scatter, Slider, snap, Tag, useScale, W, widest, withUnit } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Repeat, Row, say, scatter, Scene, Slider, snap, Tag, useScale, W, WIDE, widest, withUnit } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { PARTICLE_PLACES, type ParticlePlace } from "./scenes/places.tsx";
 import { useStill } from "./room.ts";
@@ -169,7 +169,7 @@ const LabWall = () => (
   <G>
     <Rect x={14} y={62} width={26} height={7} rx={3} fill="#8A5A44" />
     <Path d="M18 62 v-24 h6 v24 Z M29 62 v-16 h7 v16 Z" fill="#F4A261" />
-    <Path d="M0 210 H360 V290 H0 Z" fill="#8CC8C3" opacity={0.7} />
+    <Path d="M-500 210 H860 V290 H-500 Z" fill="#8CC8C3" opacity={0.7} />
   </G>
 );
 
@@ -182,10 +182,10 @@ const Kitchen = memo(function Kitchen({ thermal }: { thermal: boolean }) {
           <Stop offset="1" stopColor={thermal ? "#FFD9B0" : "#A9DAD6"} />
         </LinearGradient>
       </Defs>
-      <Rect width={W} height={H} fill="url(#particles-wall)" />
-      {thermal ? <Path d="M0 60 H360 M0 120 H360 M0 180 H360 M0 240 H360 M60 0 V60 M180 0 V60 M300 0 V60 M0 60 M120 60 V120 M240 60 V120 M60 120 V180 M180 120 V180 M300 120 V180 M120 180 V240 M240 180 V240" stroke="#fff" strokeWidth={3} opacity={0.6} /> : <LabWall />}
-      <Rect y={286} width={W} height={24} fill="#8A5A44" />
-      <Rect y={286} width={W} height={5} fill="#B07D62" />
+      <Rect {...WIDE} height={H} fill="url(#particles-wall)" />
+      {thermal ? <Repeat><Path d="M0 60 H360 M0 120 H360 M0 180 H360 M0 240 H360 M60 0 V60 M180 0 V60 M300 0 V60 M0 60 M120 60 V120 M240 60 V120 M60 120 V180 M180 120 V180 M300 120 V180 M120 180 V240 M240 180 V240" stroke="#fff" strokeWidth={3} opacity={0.6} /></Repeat> : <LabWall />}
+      <Rect {...WIDE} y={286} height={24} fill="#8A5A44" />
+      <Rect {...WIDE} y={286} height={5} fill="#B07D62" />
       {thermal ? <Rect x={84} y={278} width={150} height={12} rx={5} fill="#343A40" /> : <Rect x={70} y={256} width={178} height={32} rx={8} fill="#577590" />}
     </Art>
   );

@@ -82,7 +82,7 @@ export function Magnet(props: SceneProps) {
     <>
       <Backdrop id="magnet-room" stops={["#FCE8D0", "#F9D3B4", "#F2B99B"]}>
         <Path d="M24 60 h84 v74 h-84 Z" fill="#BFE6F5" stroke="#B9805B" strokeWidth={6} /><Path d="M66 60 v74 M24 97 h84" stroke="#B9805B" strokeWidth={4} /><Cloud x={62} y={88} s={0.5} />
-        <Path d="M0 262 H360 V300 H0 Z" fill="#A9714B" /><Path d="M0 262 H360" stroke="#7A4A2E" strokeWidth={5} /><Path d="M20 282 h90 M150 290 h110 M280 278 h60" stroke="#8C5937" strokeWidth={3} strokeLinecap="round" />
+        <Path d="M-500 262 H860 V300 H-500 Z" fill="#A9714B" /><Path d="M-500 262 H860" stroke="#7A4A2E" strokeWidth={5} /><Path d="M20 282 h90 M150 290 h110 M280 278 h60" stroke="#8C5937" strokeWidth={3} strokeLinecap="round" />
         <Cat x={316} y={264} s={1.05} look={feel(mood, "sleepy", "happy", "shock")} />
       </Backdrop>
       <Layer x={0} y={0} w={W} h={SCENE_H} dy={height}>

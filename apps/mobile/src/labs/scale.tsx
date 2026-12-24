@@ -3,7 +3,7 @@ import { memo, useEffect, useMemo, useRef } from "react";
 import { Animated, Easing, Text } from "react-native";
 import { Circle, Defs, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, brighten, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, Row, say, Scene, scatter, snap, Tag, useScale, W, type Point } from "./kit.tsx";
+import { Art, brighten, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, Repeat, Row, say, scatter, Scene, snap, Strip, Tag, useScale, W, WIDE, type Point } from "./kit.tsx";
 import { buzz, interpolate, mapTo, NATIVE, useReducedMotion, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -156,13 +156,13 @@ const Tunnel = memo(function Tunnel({ zoom, min, max }: { zoom: Animated.Value; 
     <>
       <Art h={H}>
         <Defs>
-          <RadialGradient id="scale-back" cx="0.5" cy="0.4" r="0.7">
+          <RadialGradient id="scale-back" gradientUnits="userSpaceOnUse" cx={W / 2} cy={H * 0.4} r={W * 0.7}>
             <Stop offset="0" stopColor="#5B47B8" />
             <Stop offset="1" stopColor="#1A1446" />
           </RadialGradient>
         </Defs>
-        <Rect width={W} height={H} fill="url(#scale-back)" />
-        {DUST.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.8 + r * 1.3} fill="#fff" opacity={0.6} />)}
+        <Rect {...WIDE} height={H} fill="url(#scale-back)" />
+        <Repeat>{DUST.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.8 + r * 1.3} fill="#fff" opacity={0.6} />)}</Repeat>
       </Art>
       {rings.map((ring, i) => (
         <Art key={i} x={CENTER.x - 130} y={CENTER.y - 130} w={260} h={260} origin={[-130, -130]} {...ring}>
@@ -179,7 +179,7 @@ const Ruler = memo(function Ruler({ config, locale, zoom, min, max }: { config: 
   const marks = Array.from({ length: max - min + 1 }, (_, i) => min + i);
   return (
     <>
-      <Layer x={0} y={RULER} w={W} h={H - RULER} style={{ backgroundColor: "#0E0B2B" }} />
+      <Strip y={RULER} h={H - RULER} color="#0E0B2B" />
       <Layer x={CENTER.x} y={RULER} w={width} h={H - RULER} dx={dx}>
         <Art x={-4} y={0} w={width + 8} h={30} origin={[-4, 0]}>
           <G stroke="#C8B6FF" strokeLinecap="round">

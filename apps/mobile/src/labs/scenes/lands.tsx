@@ -1,6 +1,6 @@
 import { memo } from "react";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
-import { Art, scatter, W } from "../kit.tsx";
+import { Art, Repeat, scatter, W, WIDE } from "../kit.tsx";
 import { Shade } from "./paint.tsx";
 
 export type LandProps = { readonly index: number };
@@ -19,7 +19,7 @@ const Bark = memo(function Bark({ index }: LandProps) {
   const c = pick(BARK, index);
   return (
     <Art h={H}>
-      <Rect width={W} height={H} fill={c.sky} />
+      <Rect {...WIDE} height={H} fill={c.sky} />
       <Path d="M0 250 V96 Q8 78 16 96 V250 Z M344 250 V84 Q352 66 360 84 V250 Z" fill={c.wood} />
       <Path d="M16 0 Q24 90 9 250 H351 Q336 90 344 0 Z" fill={c.base} stroke={c.crack} strokeWidth={4} />
       <G fill="none" strokeLinecap="round">
@@ -37,11 +37,11 @@ const Barrel = memo(function Barrel({ index }: LandProps) {
   const brine = pick(["#A7A06B", "#C08A4A", "#C9682B"], index);
   return (
     <Art h={H}>
-      <Rect width={W} height={H} fill="#7A4A2B" />
-      <Path d="M44 0 V250 M92 0 V250 M140 0 V250 M188 0 V250 M236 0 V250 M284 0 V250 M328 0 V250" stroke="#5C351C" strokeWidth={4} />
-      <Rect y={40} width={W} height={13} fill="#8D99AE" /><Rect y={40} width={W} height={4} fill="#C3CBD8" />
-      <Path d="M14 74 q28 -9 55 0 t55 0 t55 0 t55 0 t55 0 t57 0 V250 H14 Z" fill={brine} />
-      <Path d="M14 74 q28 -9 55 0 t55 0 t55 0 t55 0 t55 0 t57 0" stroke="#FFE3B0" strokeWidth={4} fill="none" opacity={0.7} />
+      <Rect {...WIDE} height={H} fill="#7A4A2B" />
+      <Repeat><Path d="M44 0 V250 M92 0 V250 M140 0 V250 M188 0 V250 M236 0 V250 M284 0 V250 M328 0 V250" stroke="#5C351C" strokeWidth={4} /></Repeat>
+      <Rect {...WIDE} y={40} height={13} fill="#8D99AE" /><Rect {...WIDE} y={40} height={4} fill="#C3CBD8" />
+      <Path d="M-500 74 H14 q28 -9 55 0 t55 0 t55 0 t55 0 t55 0 t57 0 H860 V250 H-500 Z" fill={brine} />
+      <Path d="M-500 74 H14 q28 -9 55 0 t55 0 t55 0 t55 0 t55 0 t57 0 H860" stroke="#FFE3B0" strokeWidth={4} fill="none" opacity={0.7} />
       <G opacity={0.5}>
         {[[70, 116, 1], [178, 100, -1], [286, 122, 1], [120, 166, -1], [232, 160, 1], [60, 200, 1], [312, 188, -1], [172, 208, 1]].map(([x = 0, y = 0, s = 1], i) => (
           <G key={i} transform={`translate(${x} ${y}) scale(${s} 1)`}><Path d="M-28 0 Q-8 -13 20 0 L32 -9 V9 L20 0 Q-8 13 -28 0 Z" fill="#DCE6EA" stroke="#64767F" strokeWidth={2} /><Path d="M-14 -3 H14" stroke="#7FA0AE" strokeWidth={3} /><Circle cx={-19} cy={-2} r={2} fill="#22313A" /></G>
@@ -58,9 +58,9 @@ const Vessel = memo(function Vessel() {
   return (
     <Art h={H}>
       <Shade id="land-body" stops={["#FFB9AE", "#F58A84", "#E86F72"]} />
-      <Rect width={W} height={H} fill="url(#land-body)" />
-      <Path d="M0 0 H360 V48 Q300 70 240 52 T120 54 T0 50 Z" fill="#C64553" /><Path d="M0 50 Q60 74 120 54 T240 52 T360 48" stroke="#8F2637" strokeWidth={5} fill="none" />
-      <Path d="M0 250 V218 Q60 204 120 216 T240 214 T360 218 V250 Z" fill="#C64553" />
+      <Rect {...WIDE} height={H} fill="url(#land-body)" />
+      <Path d="M-500 0 H860 V48 H360 Q300 70 240 52 T120 54 T0 50 H-500 Z" fill="#C64553" /><Path d="M-500 50 H0 Q60 74 120 54 T240 52 T360 48 H860" stroke="#8F2637" strokeWidth={5} fill="none" />
+      <Path d="M-500 250 V218 H0 Q60 204 120 216 T240 214 T360 218 H860 V250 Z" fill="#C64553" />
       <G opacity={0.4}>{CELLS.map(([x, y, r], i) => <G key={i}><Ellipse cx={x} cy={y} rx={r * 1.35} ry={r} fill="#D63A4C" /><Ellipse cx={x} cy={y} rx={r * 0.65} ry={r * 0.45} fill="#A5243A" /></G>)}</G>
     </Art>
   );
@@ -73,9 +73,9 @@ const Hand = ({ x, flip }: { x: number; flip: number }) => (
 const Playroom = memo(function Playroom() {
   return (
     <Art h={H}>
-      <Rect width={W} height={H} fill="#FFF1D2" />
-      <Path d="M30 0 V190 M90 0 V190 M150 0 V190 M210 0 V190 M270 0 V190 M330 0 V190" stroke="#FFE2A8" strokeWidth={12} />
-      <Rect y={188} width={W} height={44} fill="#D9A066" /><Rect y={184} width={W} height={7} fill="#fff" />
+      <Rect {...WIDE} height={H} fill="#FFF1D2" />
+      <Repeat><Path d="M30 0 V190 M90 0 V190 M150 0 V190 M210 0 V190 M270 0 V190 M330 0 V190" stroke="#FFE2A8" strokeWidth={12} /></Repeat>
+      <Rect {...WIDE} y={188} height={44} fill="#D9A066" /><Rect {...WIDE} y={184} height={7} fill="#fff" />
       <Rect x={14} y={48} width={88} height={142} rx={5} fill="#6FB1D8" stroke="#3E7196" strokeWidth={4} /><Path d="M28 64 H88 V110 H28 Z M28 126 H88 V176 H28 Z" fill="#8CC6E6" stroke="#3E7196" strokeWidth={2.5} /><Circle cx={90} cy={118} r={7} fill="#FFD166" stroke="#A67410" strokeWidth={2.5} />
       <Rect x={238} y={132} width={108} height={9} rx={3} fill="#A86B3C" /><Path d="M250 141 v14 M334 141 v14" stroke="#A86B3C" strokeWidth={6} />
       <Rect x={248} y={106} width={26} height={26} rx={3} fill="#E5533D" /><Rect x={278} y={106} width={26} height={26} rx={3} fill="#4CB37A" /><Rect x={263} y={80} width={26} height={26} rx={3} fill="#4C8FD9" /><Circle cx={326} cy={117} r={15} fill="#F7B733" /><Path d="M312 112 Q326 122 340 112" stroke="#E5533D" strokeWidth={4} fill="none" />

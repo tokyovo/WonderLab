@@ -3,7 +3,7 @@ import { memo, useEffect, useMemo } from "react";
 import { Animated, Text, View } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, NIGHT, Row, say, Scene, scatter, Tag, useSnug, W } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, NIGHT, Row, say, scatter, Scene, Strip, Tag, useSnug, W, WIDE } from "./kit.tsx";
 import { GROW_PLACES, KindArt, KindIcon, type KindName } from "./scenes/places.tsx";
 import { buzz, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
@@ -103,7 +103,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
           }
         >
           {Place ? <Place index={input.environment} /> : <Land index={input.environment} />}
-          {Place && !still ? <Layer x={0} y={232} w={W} h={H - 232} style={{ backgroundColor: NIGHT }} /> : null}
+          {Place && !still ? <Strip y={232} h={H - 232} color={NIGHT} /> : null}
           <Emoji x={318} y={42} size={48} dy={sway(loop, 2)}>{here?.icon ?? ""}</Emoji>
           <Tag x={12} y={10} w={250} align="left" tone="dark" size={15}>{roundLabel}</Tag>
           {Array.from({ length: HERDS }, (_, herd) => (
@@ -189,17 +189,17 @@ const Land = memo(function Land({ index }: { index: number }) {
   const land = LANDS[index % LANDS.length] ?? LANDS[0];
   return (
     <Art h={H}>
-      <Rect width={W} height={H} fill={land.sky} />
+      <Rect {...WIDE} height={H} fill={land.sky} />
       <G fill="#fff" opacity={0.85}>
         <Ellipse cx={190} cy={34} rx={26} ry={8} /><Ellipse cx={202} cy={27} rx={15} ry={9} /><Ellipse cx={120} cy={56} rx={18} ry={5} />
       </G>
-      <Path d="M0 96 Q60 52 126 86 T260 76 T360 88 V320 H0 Z" fill={land.far} />
-      <Path d="M0 118 Q90 92 190 112 T360 106 V320 H0 Z" fill={land.near} />
+      <Path d="M-500 96 H0 Q60 52 126 86 T260 76 T360 88 H860 V320 H-500 Z" fill={land.far} />
+      <Path d="M-500 118 H0 Q90 92 190 112 T360 106 H860 V320 H-500 Z" fill={land.near} />
       <G stroke={land.dark} strokeWidth={3} strokeLinecap="round">
         {jitter.slice(0, 16).map(({ x, y }, i) => <Path key={i} d={`M${10 + x * 340} ${122 + y * 104} l-3 -7 m3 7 l3 -8`} />)}
       </G>
       <G fill={land.dark} opacity={0.5}><Circle cx={8} cy={226} r={18} /><Circle cx={350} cy={222} r={22} /></G>
-      {still ? null : <Rect y={232} width={W} height={H - 232} fill="#12162F" opacity={0.88} />}
+      {still ? null : <Rect {...WIDE} y={232} height={H - 232} fill="#12162F" opacity={0.88} />}
     </Art>
   );
 });

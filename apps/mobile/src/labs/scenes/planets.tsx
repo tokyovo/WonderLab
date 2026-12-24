@@ -1,6 +1,6 @@
 import { Animated } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
-import { blend, Layer, scatter, W } from "../kit.tsx";
+import { blend, Layer, Repeat, scatter, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring, useValue } from "../motion.ts";
 import { Cat, CatHead, House } from "./cast.tsx";
 import { appear, Backdrop, Cloud, Face, feel, Glow, hill, hop, lerp, part, Piece, pulse, SCENE_H, Splash, Stars, Stream, travel } from "./paint.tsx";
@@ -130,7 +130,7 @@ export function Twinkle(props: SceneProps) {
         const a = lerp(2, 9, wobble);
         return (
           <Piece key={i} x={-60} y={y - 14} w={W + 120} h={34} dx={sway(flow, lerp(6, 44, wobble), i * 0.31)}>
-            <Path d={`M-70 ${y} ${`q15 ${-a * 2} 30 0 t30 0 `.repeat(9)} v14 ${`q-15 ${a * 2} -30 0 t-30 0 `.repeat(9)} Z`} fill={i % 2 ? "#8FB8F0" : "#B7A5F0"} opacity={0.34} />
+            <Path d={`M-610 ${y} ${`q15 ${-a * 2} 30 0 t30 0 `.repeat(27)} v14 ${`q-15 ${a * 2} -30 0 t-30 0 `.repeat(27)} Z`} fill={i % 2 ? "#8FB8F0" : "#B7A5F0"} opacity={0.34} />
           </Piece>
         );
       })}
@@ -171,8 +171,8 @@ export function Storm(props: SceneProps) {
   return (
     <>
       <Backdrop id="storm-jupiter" stops={["#E9D3B4", "#C98B62", "#F3E3C8", "#D79A6C", "#F0D9B5", "#B87650"]}>
-        <Path d={"M0 52 " + "q30 -12 60 0 t60 0 ".repeat(3) + "V78 " + "q-30 12 -60 0 t-60 0 ".repeat(3) + "Z"} fill="#B9744A" opacity={0.7} />
-        <Path d={"M0 236 " + "q30 12 60 0 t60 0 ".repeat(3) + "V262 " + "q-30 -10 -60 0 t-60 0 ".repeat(3) + "Z"} fill="#A9623E" opacity={0.7} />
+        <Repeat><Path d={"M0 52 " + "q30 -12 60 0 t60 0 ".repeat(3) + "V78 " + "q-30 12 -60 0 t-60 0 ".repeat(3) + "Z"} fill="#B9744A" opacity={0.7} /></Repeat>
+        <Repeat><Path d={"M0 236 " + "q30 12 60 0 t60 0 ".repeat(3) + "V262 " + "q-30 -10 -60 0 t-60 0 ".repeat(3) + "Z"} fill="#A9623E" opacity={0.7} /></Repeat>
       </Backdrop>
       {/* The belts blow opposite ways, and roll the storm like a ball between two hands. */}
       <Stream loop={belt} count={5} w={lerp(50, 110, wind)} h={14} from={(i) => [-70, 222 + (i % 3) * 15]} to={(i) => [430, 222 + (i % 3) * 15]} opacity={lerp(0.45, 1, wind)}>
@@ -199,13 +199,15 @@ export function Storm(props: SceneProps) {
         </Piece>
       </Layer>
       <Piece y={176} h={124} dy={rock}>
-        <Path d="M-4 302 V236 L22 206 L44 240 L72 196 L98 244 L126 212 L150 250 L184 200 L214 246 L240 208 L268 248 L296 192 L324 240 L346 212 L364 238 V302 Z" fill="#6B4A44" stroke="#3E2927" strokeWidth={3} strokeLinejoin="round" />
+        <Path d={RIDGE} fill="#6B4A44" stroke="#3E2927" strokeWidth={3} strokeLinejoin="round" />
         <Path d="M22 206 L30 240 L18 262 M72 196 L80 240 L66 264 M184 200 L190 244 M296 192 L302 244 L290 266" stroke="#8D6860" strokeWidth={4} fill="none" strokeLinecap="round" />
       </Piece>
     </>
   );
 }
 
+// The same jagged rocks again on both sides of the picture.
+const RIDGE = `M-720 302 ${[-720, -360, 0, 360, 720].map((at) => [[22, 206], [44, 240], [72, 196], [98, 244], [126, 212], [150, 250], [184, 200], [214, 246], [240, 208], [268, 248], [296, 192], [324, 240], [346, 212], [361, 237]].map(([x = 0, y = 0]) => `L${at + x} ${y}`).join(" ")).join(" ")} V302 Z`;
 const POPS = scatter(6, 1, 1, 3);
 // Sliders: gas in the magma, how sticky it is.
 export function Volcano(props: SceneProps) {

@@ -11,7 +11,7 @@ import {
   type TextStyle,
   type ViewStyle,
 } from "react-native";
-import Svg from "react-native-svg";
+import Svg, { G } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
 import { MIN_TOUCH } from "../theme.ts";
 import { buzz, interpolate, mapTo, NATIVE, useHold, useValue, type Num } from "./motion.ts";
@@ -25,6 +25,31 @@ export const INK = "#1D2338";
 export const NIGHT = "#12162F";
 const ScaleContext = createContext(1);
 export const useScale = () => useContext(ScaleContext);
+
+// A picture lower than its card leaves room on both sides. It is this many scene
+// units wide, and the background runs on through it instead of leaving bars.
+const SpillContext = createContext(0);
+export const useSpill = () => useContext(SpillContext);
+// Skies, walls and floors are drawn this far past both edges, as x and width.
+const SPILL = 500;
+export const WIDE = { x: -SPILL, width: W + SPILL * 2 } as const;
+// A layer that touches an edge of the picture goes on past it. `middle` is
+// where its own middle has moved to.
+export function useReach(x: number, w: number): { readonly x: number; readonly w: number; readonly left: number; readonly middle: string } {
+  const spill = useSpill();
+  const left = x <= 0 ? spill : 0;
+  const wide = left + w + (x + w >= W ? spill : 0);
+  return { x: x - left, w: wide, left, middle: `${((left + w / 2) / wide) * 100}% 50%` };
+}
+// Stars, tiles and stripes, drawn again beside the picture.
+export function Repeat({ children }: { children: ReactNode }) {
+  const sides = Math.ceil(useSpill() / W);
+  return Array.from({ length: sides * 2 + 1 }, (_, i) => <G key={i} transform={`translate(${(i - sides) * W} 0)`}>{children}</G>);
+}
+// A plain band of colour from side to side.
+export const Strip = ({ y, h, color, opacity = 1 }: { y: number; h: number; color: string; opacity?: number }) => (
+  <Layer x={WIDE.x} y={y} w={WIDE.width} h={h} style={{ backgroundColor: color, opacity }} />
+);
 
 export const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
 export const snap = (value: number, min: number, max: number, step: number) =>
@@ -170,28 +195,33 @@ export function Scene({ label, height = 300, keep = [0, height], background, chi
   const [box, setBox] = useState({ width: 0, height: 0 });
   const full = (box.width * height) / W;
   const k = room ? Math.min(box.width / W, box.height / height) : box.width / W;
+  const spill = (scale: number) => (scale > 0 ? Math.max(0, (box.width / scale - W) / 2) : 0);
   if (still) {
     const [top, tall] = keep;
     const fit = Math.min(box.width / W, box.height / tall);
     const y = clamp((box.height - tall * fit) / 2 - top * fit, Math.min(0, box.height - height * fit), 0);
     return (
-      <View onLayout={(e) => setBox({ width: e.nativeEvent.layout.width, height: e.nativeEvent.layout.height })} style={{ width: "100%", height: "100%", alignItems: "center" }}>
-        <View testID="lab-still" style={{ width: W * fit, height: "100%", overflow: "hidden", backgroundColor: background }}>
+      <View onLayout={(e) => setBox({ width: e.nativeEvent.layout.width, height: e.nativeEvent.layout.height })} style={{ width: "100%", height: "100%", alignItems: "center", overflow: "hidden", backgroundColor: background }}>
+        <View testID="lab-still" style={{ width: W * fit, height: "100%" }}>
           <ScaleContext.Provider value={fit}>
-            {fit > 0 ? <View style={{ position: "absolute", left: 0, right: 0, top: y, height: height * fit }}>{children}</View> : null}
+            <SpillContext.Provider value={spill(fit)}>
+              {fit > 0 ? <View style={{ position: "absolute", left: 0, right: 0, top: y, height: height * fit }}>{children}</View> : null}
+            </SpillContext.Provider>
           </ScaleContext.Provider>
         </View>
       </View>
     );
   }
   const picture = (
-    <View testID="lab-scene" style={{ width: room ? W * k : "100%", height: room ? height * k : "100%", backgroundColor: background, overflow: "hidden" }}>
+    <View testID="lab-scene" style={{ width: room ? W * k : "100%", height: room ? height * k : "100%" }}>
       {k > 0 ? (
         <ScaleContext.Provider value={k}>
-          <View accessible accessibilityRole="image" accessibilityLabel={spokenLabel(label)} pointerEvents="none" style={{ position: "absolute", left: 0, top: 0, right: 0, bottom: 0 }}>
-            {children}
-          </View>
-          {overlay}
+          <SpillContext.Provider value={spill(k)}>
+            <View accessible accessibilityRole="image" accessibilityLabel={spokenLabel(label)} pointerEvents="none" style={{ position: "absolute", left: 0, top: 0, right: 0, bottom: 0 }}>
+              {children}
+            </View>
+            {overlay}
+          </SpillContext.Provider>
         </ScaleContext.Provider>
       ) : null}
     </View>
@@ -199,7 +229,7 @@ export function Scene({ label, height = 300, keep = [0, height], background, chi
   return (
     <View
       onLayout={(e) => setBox({ width: e.nativeEvent.layout.width, height: e.nativeEvent.layout.height })}
-      style={{ width: "100%", backgroundColor: background, ...(room ? { ...GIVES_WAY, flexBasis: full || height, minHeight: Math.min(least, full || height), alignItems: "center" as const, justifyContent: "center" as const } : { aspectRatio: W / height }) }}
+      style={{ width: "100%", overflow: "hidden", backgroundColor: background, ...(room ? { ...GIVES_WAY, flexBasis: full || height, minHeight: Math.min(least, full || height), alignItems: "center" as const, justifyContent: "center" as const } : { aspectRatio: W / height }) }}
     >
       {picture}
     </View>
@@ -240,9 +270,10 @@ export function Layer({ x, y, w, h, children, style, ...motion }: Box & Motion &
 
 // A drawn layer. `origin` moves the SVG's own zero, so art can be drawn around (0, 0).
 export function Art({ x = 0, y = 0, w = W, h = 300, origin = [0, 0], children, ...motion }: Partial<Box> & Motion & { origin?: readonly [number, number]; children: ReactNode }) {
+  const reach = useReach(x, w);
   return (
-    <Layer x={x} y={y} w={w} h={h} {...motion}>
-      <Svg width="100%" height="100%" viewBox={`${origin[0]} ${origin[1]} ${w} ${h}`}>
+    <Layer x={reach.x} y={y} w={reach.w} h={h} style={{ transformOrigin: reach.middle }} {...motion}>
+      <Svg width="100%" height="100%" viewBox={`${origin[0] - reach.left} ${origin[1]} ${reach.w} ${h}`}>
         {children}
       </Svg>
     </Layer>
@@ -276,12 +307,13 @@ export function Tag({ x, y, w = 120, align = "center", tone = "light", size = 13
   // A sample on the Plus page is only half as wide, so there they may be tiny.
   const tiny = useStill() && k < 0.6;
   const text: TextStyle = { fontSize: k < 1 ? Math.max(base * k, Math.min(base, tiny ? 9 : 13)) : base * k, fontWeight: "700", color: tone === "light" ? INK : "#fff", textAlign: align };
-  const room = align === "left" ? W - x - 4 : align === "right" ? x - 4 : W - 8;
+  const spill = useSpill();
+  const room = align === "left" ? W + spill - x - 4 : align === "right" ? x + spill - 4 : W + spill * 2 - 8;
   const wide = k < 1 ? Math.max(w, Math.min(w / k, room)) : w;
   const left = align === "left" ? x : align === "right" ? x - wide : x - wide / 2;
   const items = align === "left" ? "flex-start" : align === "right" ? "flex-end" : "center";
   return (
-    <Layer x={wide > w ? clamp(left, 4, W - 4 - wide) : left} y={y} w={wide} h={0} style={{ height: undefined, alignItems: items }} {...motion}>
+    <Layer x={wide > w ? clamp(left, 4 - spill, W + spill - 4 - wide) : left} y={y} w={wide} h={0} style={{ height: undefined, alignItems: items }} {...motion}>
       <View style={tone === "plain" ? null : { backgroundColor: tone === "light" ? "rgba(255,255,255,0.92)" : "rgba(20,24,48,0.82)", borderRadius: 12, paddingHorizontal: tiny ? 6 : 9, paddingVertical: tiny ? 1 : 3, borderWidth: theme.highContrast ? 1.5 : 0, borderColor: tone === "light" ? "#000" : "#fff" }}>
         <Text maxFontSizeMultiplier={1.2} style={text}>{children}</Text>
       </View>

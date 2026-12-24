@@ -2,7 +2,7 @@ import { WAVE_STRENGTH, wavesEngine, type LabOf, type WavesConfig } from "@wonde
 import { memo, useEffect, useMemo, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, lightColor, Row, say, Scene, Slider, snap, Tag, visibleColor, W, widest, withUnit, type Point } from "./kit.tsx";
+import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, lightColor, Row, say, Scene, Slider, snap, Tag, useSpill, visibleColor, W, WIDE, widest, withUnit, type Point } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue, type Num } from "./motion.ts";
 import { useSoundNote } from "./lab-sound-hook.ts";
 import { useStill } from "./room.ts";
@@ -26,10 +26,11 @@ function unplace(rate: WavesConfig["rate"], share: number): number {
 // Lengths and periods run the other way from "times per second".
 const isLength = (unit: string) => /^(nm|µm|mm|cm|m|km|s|ms|min|h)$/.test(unit);
 
-function sinePath(length: number, amplitude: number, close = 0): string {
-  let d = `M0 0`;
-  for (let x = 0; x < W + length * 1.01; x += length) d += ` q${length / 4} ${-amplitude * 1.27} ${length / 2} 0 t${length / 2} 0`;
-  return close ? `${d} V${close} H0 Z` : d;
+function sinePath(length: number, amplitude: number, close = 0, more = 0): string {
+  const from = -more * length;
+  let d = `M${from} 0`;
+  for (let x = from; x < W + length * (more + 1.01); x += length) d += ` q${length / 4} ${-amplitude * 1.27} ${length / 2} 0 t${length / 2} 0`;
+  return close ? `${d} V${close} H${from} Z` : d;
 }
 
 type View = { length: number; amplitude: number; period: number; color: string; loop: Animated.Value; icon: string; accent: string };
@@ -118,7 +119,7 @@ const Finder = memo(function Finder({ config, active }: { config: WavesConfig; a
   return (
     <>
       <Art y={226} h={H - 226} origin={[0, 226]}>
-        <Rect x={0} y={226} width={W} height={H - 226} fill="#12162F" opacity={0.86} />
+        <Rect {...WIDE} y={226} height={H - 226} fill="#12162F" opacity={0.86} />
         <Rect x={TRACK.x - 8} y={TRACK.y - 5} width={TRACK.w + 16} height={10} rx={5} fill="#fff" opacity={0.28} />
         {config.landmarks.map((m, i) => {
           const from = place(config.rate, Math.max(m.from, config.rate.min));
@@ -137,9 +138,11 @@ const Finder = memo(function Finder({ config, active }: { config: WavesConfig; a
 function Rolling({ view, y, close = 0, fill = "none", stroke, width = 6, factor = 1, opacity = 1 }: { view: View; y: number; close?: number; fill?: string; stroke?: string; width?: number; factor?: number; opacity?: number }) {
   const { length, amplitude, loop } = view;
   const top = 76;
+  // Whole waves past each edge, so the ones in the picture stay put.
+  const more = Math.ceil(useSpill() / length);
   return (
     <Art x={-length} y={y - top} w={W + length * 2} h={close + top + 76} origin={[0, -top]} opacity={opacity} dx={mapTo(loop, [0, 1], [0, length])}>
-      <Path d={sinePath(length, amplitude * factor, close)} fill={fill} stroke={stroke ?? "none"} strokeWidth={width} strokeLinecap="round" />
+      <Path d={sinePath(length, amplitude * factor, close, more)} fill={fill} stroke={stroke ?? "none"} strokeWidth={width} strokeLinecap="round" />
     </Art>
   );
 }
@@ -148,18 +151,22 @@ function SoundView(view: View) {
   const { loop, amplitude, color, length } = view;
   const beat = sway(loop, 0.04 + amplitude * 0.0025);
   // Air bunches up and spreads out along the wave.
-  const bars = useMemo(() => Array.from({ length: Math.ceil((W + length) / 9) }, (_, i) => i * 9), [length]);
+  const spill = useSpill();
+  const bars = useMemo(() => {
+    const before = Math.ceil(spill / 9);
+    return Array.from({ length: Math.ceil((W + length + spill) / 9) + before }, (_, i) => (i - before) * 9);
+  }, [length, spill]);
   return (
     <>
       <Art h={250}>
         <Defs>
-          <LinearGradient id="waves-sound" x1="0" y1="0" x2="1" y2="1">
+          <LinearGradient id="waves-sound" gradientUnits="userSpaceOnUse" x1={0} y1={0} x2={W} y2={250}>
             <Stop offset="0" stopColor="#3C2A86" />
             <Stop offset="1" stopColor="#1B1446" />
           </LinearGradient>
         </Defs>
-        <Rect width={W} height={250} fill="url(#waves-sound)" />
-        <Path d={`M0 ${MID} H${W}`} stroke="#fff" strokeWidth={1.5} strokeDasharray="3 8" opacity={0.4} />
+        <Rect {...WIDE} height={250} fill="url(#waves-sound)" />
+        <Path d={`M${WIDE.x} ${MID} H${W - WIDE.x}`} stroke="#fff" strokeWidth={1.5} strokeDasharray="3 8" opacity={0.4} />
       </Art>
       <Art x={-length} y={MID + 48} w={W + length * 2} h={26} dx={mapTo(loop, [0, 1], [0, length])} opacity={0.75}>
         {bars.map((x) => {
@@ -187,14 +194,16 @@ function LightView(view: View) {
   return (
     <>
       <Art h={226}>
-        <Rect width={W} height={226} fill="#0E1024" />
-        <Path d={`M34 ${MID - 12} L${W} ${MID - 66} V${MID + 66} L34 ${MID + 12} Z`} fill={color} opacity={bright * 0.32} />
+        <Rect {...WIDE} height={226} fill="#0E1024" />
+        <Path d={`M34 ${MID - 12} L${W} ${MID - 66} H${W - WIDE.x} V${MID + 66} H${W} L34 ${MID + 12} Z`} fill={color} opacity={bright * 0.32} />
         <Circle cx={W - 46} cy={MID - 78} r={40} fill={color} opacity={0.25 + bright * 0.45} />
         <Circle cx={W - 46} cy={MID - 78} r={31} fill="#fff" opacity={0.85} />
       </Art>
       <Rolling view={view} y={MID} stroke={color} width={16} opacity={0.3} />
       <Rolling view={view} y={MID} stroke={color} width={7} />
       <Rolling view={view} y={MID} stroke="#fff" width={1.8} opacity={0.8} />
+      {/* Light leaves the lamp to the right only. */}
+      <Layer x={WIDE.x} y={0} w={-WIDE.x} h={226} style={{ backgroundColor: "#0E1024" }} />
       <Art x={0} y={MID - 30} w={66} h={60} origin={[0, -30]}>
         <Rect x={-10} y={-13} width={38} height={26} rx={6} fill="#ADB5BD" />
         <Path d="M28 -13 L48 -24 V24 L28 13 Z" fill="#6C757D" />
@@ -221,7 +230,7 @@ function WaterView(view: View) {
             <Stop offset="1" stopColor="#E6F7FF" />
           </LinearGradient>
         </Defs>
-        <Rect width={W} height={226} fill="url(#waves-water)" />
+        <Rect {...WIDE} height={226} fill="url(#waves-water)" />
         <Path d="M0 142 L40 112 L74 126 L120 96 L166 142 Z" fill="#8CC7A1" opacity={0.7} />
         <G fill="#fff" opacity={0.9}><Ellipse cx={180} cy={40} rx={30} ry={9} /><Ellipse cx={194} cy={32} rx={17} ry={11} /></G>
       </Art>
@@ -243,11 +252,11 @@ function GroundView(view: View) {
   return (
     <>
       <Art h={226}>
-        <Rect width={W} height={226} fill="#CDEBFF" />
-        <Path d="M0 130 Q90 90 180 124 T360 112 V226 H0 Z" fill="#9AD1A5" />
-        <Path d="M0 138 H360 V226 H0 Z" fill="#7A5230" />
-        <Path d="M0 138 H360 V150 H0 Z" fill="#5BA66A" />
-        <Path d="M0 196 H360 V226 H0 Z" fill="#5E3C22" />
+        <Rect {...WIDE} height={226} fill="#CDEBFF" />
+        <Path d="M-500 130 H0 Q90 90 180 124 T360 112 H860 V226 H-500 Z" fill="#9AD1A5" />
+        <Path d="M-500 138 H860 V226 H-500 Z" fill="#7A5230" />
+        <Path d="M-500 138 H860 V150 H-500 Z" fill="#5BA66A" />
+        <Path d="M-500 196 H860 V226 H-500 Z" fill="#5E3C22" />
         <G fill="#A67C52">
           {[[30, 172], [96, 186], [160, 168], [214, 186], [276, 170], [330, 188]].map(([x, y]) => <Ellipse key={x} cx={x} cy={y} rx={11} ry={6} />)}
         </G>

@@ -51,8 +51,8 @@ export function Ocean(props: SceneProps) {
         return <Ray key={ray} x={34 + n * 66} color={ray} length={length} still={still} />;
       })}
       <Piece x={-30} y={-6} w={W + 60} h={54} dy={surface} dx={sway(loop, 12)}>
-        <Path d={`M-40 -10 H400 V24 ${"q-15 14 -30 0 t-30 0 ".repeat(7)} H-40 Z`} fill="#DDF8FF" />
-        <Path d={`M400 26 ${"q-15 14 -30 0 t-30 0 ".repeat(7)}`} stroke="#fff" strokeWidth={4} fill="none" />
+        <Path d={`M-560 -10 H940 V24 ${"q-15 14 -30 0 t-30 0 ".repeat(25)} Z`} fill="#DDF8FF" />
+        <Path d={`M940 26 ${"q-15 14 -30 0 t-30 0 ".repeat(25)}`} stroke="#fff" strokeWidth={4} fill="none" />
       </Piece>
       <Piece y={216} h={84} dy={floor}>
         <Path d={hill(270, 254, 272, 258, 268)} fill="#D9B77E" opacity={0.75} />
@@ -110,7 +110,7 @@ export function River(props: SceneProps) {
       </Backdrop>
       {/* The sea pushes in from the right. */}
       <Piece x={236} y={150} w={164} h={150} dy={tide} dx={sway(loop, 4)}>
-        <Path d="M244 300 Q270 214 304 206 q12 -8 24 0 t24 0 t24 0 t24 0 V300 Z" fill="#2B8FC4" /><Path d="M262 236 Q280 212 304 206 q12 -8 24 0 t24 0 t24 0" stroke="#fff" strokeWidth={4} fill="none" strokeLinecap="round" />
+        <Path d={`M244 300 Q270 214 304 206 q12 -8 24 0 ${"t24 0 ".repeat(23)} V300 Z`} fill="#2B8FC4" /><Path d={`M262 236 Q280 212 304 206 q12 -8 24 0 ${"t24 0 ".repeat(23)}`} stroke="#fff" strokeWidth={4} fill="none" strokeLinecap="round" />
       </Piece>
       <Rain loop={fall} x={42} y={74} w={78} drop={108} amount={rain} />
       <Piece x={0} y={14} w={170} h={90} scale={cloud} dx={sway(loop, 4)}><Cloud x={82} y={58} s={1.35} fill={blend("#FFFFFF", "#66748F", rain)} /></Piece>
@@ -173,7 +173,7 @@ export function Islands(props: SceneProps) {
     <>
       <Backdrop id={`islands-${mood}`} stops={flooded ? ["#6CC5E8", "#C8EDF2", "#FFE9BF"] : ["#8FB6D8", "#DCE7E4", "#F6E3BB"]}>
         <Circle cx={300} cy={60} r={36} fill="#FFF3C4" opacity={0.7} /><Circle cx={300} cy={60} r={22} fill="#FFD75E" />
-        <Path d="M0 300 V170 Q10 126 26 128 Q42 130 46 176 Q60 180 66 150 Q80 110 96 118 Q112 128 114 180 Q140 186 152 156 Q164 128 178 134 Q196 142 196 190 L236 196 Q246 150 262 152 Q280 156 280 202 H360 V300 Z" fill="#A7C9CC" />
+        <Path d="M-500 300 V170 H0 Q10 126 26 128 Q42 130 46 176 Q60 180 66 150 Q80 110 96 118 Q112 128 114 180 Q140 186 152 156 Q164 128 178 134 Q196 142 196 190 L236 196 Q246 150 262 152 Q280 156 280 202 H860 V300 Z" fill="#A7C9CC" />
       </Backdrop>
       <Waves y={230} loop={loop} fill="#1F9BA6" crest="#D9FBF5" dy={sea} />
       <Piece y={64} w={300} h={236}>
@@ -218,7 +218,7 @@ export function Lake(props: SceneProps) {
   return (
     <>
       <Backdrop id={`lake-${mood}`} stops={mood === "high" ? ["#4B5B86", "#9AA9C4", "#E6E1D0"] : ["#74C3EA", "#C9EAF3", "#FBEFC9"]}>
-        <Path d="M-10 150 L50 66 L92 108 L150 70 L210 110 L268 58 L372 156 V300 H-10 Z" fill="#7CA58E" />
+        <Path d="M-500 150 H-10 L50 66 L92 108 L150 70 L210 110 L268 58 L372 156 H860 V300 H-500 Z" fill="#7CA58E" />
       </Backdrop>
       <Layer x={0} y={0} w={W} h={SCENE_H} opacity={mapTo(blast, [0, 0.2, 1], [0, 1, 1])}>
         <Piece x={90} y={-6} w={180} h={150} pivot={[180, 132]} scaleY={blast} scaleX={pulse(fizz, 0.04)}>
@@ -227,8 +227,8 @@ export function Lake(props: SceneProps) {
         </Piece>
       </Layer>
       <Piece y={96}>
-        <Path d="M-4 134 Q30 120 62 128 Q74 132 84 170 Q104 250 180 256 Q256 250 276 170 Q286 132 298 128 Q330 120 364 134 V302 H-4 Z" fill="#8A6A54" />
-        <Path d="M-4 134 Q30 120 62 128 Q74 132 80 156 Q50 140 -4 150 Z M364 134 Q330 120 298 128 Q286 132 280 156 Q310 140 364 150 Z" fill="#5FA763" />
+        <Path d="M-500 134 H-4 Q30 120 62 128 Q74 132 84 170 Q104 250 180 256 Q256 250 276 170 Q286 132 298 128 Q330 120 364 134 H860 V302 H-500 Z" fill="#8A6A54" />
+        <Path d="M-500 134 H-4 Q30 120 62 128 Q74 132 80 156 Q50 140 -4 150 H-500 Z M860 134 H364 Q330 120 298 128 Q286 132 280 156 Q310 140 364 150 H860 Z" fill="#5FA763" />
         <Path d="M20 190 l22 8 M50 240 l24 -6 M30 276 l26 6 M330 196 l-22 8 M310 246 l-24 -4 M334 280 l-26 4 M150 282 l20 -6 l22 8" stroke="#6B4E3C" strokeWidth={4} strokeLinecap="round" fill="none" />
         <Shade id="lake-water" stops={["#46B4DA", "#1B6CA8", "#0C356B"]} />
         <Path d="M70 142 Q80 150 84 170 Q104 250 180 256 Q256 250 276 170 Q280 150 290 142 Q180 134 70 142 Z" fill="url(#lake-water)" />
@@ -278,13 +278,13 @@ export function Terraces(props: SceneProps) {
   return (
     <>
       <Backdrop id="terraces-sky" stops={["#7CC9EE", "#D6EFEF", "#FFE8B5"]}>
-        <Path d="M-10 170 L60 70 L120 130 L190 52 L270 128 L320 84 L376 170 V300 H-10 Z" fill="#8FBFA2" />
+        <Path d="M-500 170 H-10 L60 70 L120 130 L190 52 L270 128 L320 84 L376 170 H860 V300 H-500 Z" fill="#8FBFA2" />
         {[[110, "#5BA05F"], [134, "#6DB35F"], [158, "#4E9A5B"], [182, "#7CBF5E"]].map(([y, fill], i) => (
           <G key={y}><Path d={hill(Number(y) + 16, Number(y) + 2, Number(y) + 12, Number(y) - 4 + i * 2, Number(y) + 10)} fill={fill as string} /><Path d={hill(Number(y) + 16, Number(y) + 2, Number(y) + 12, Number(y) - 4 + i * 2, Number(y) + 10)} fill="none" stroke="#E9F6D2" strokeWidth={3} opacity={0.75} /></G>
         ))}
         <House x={300} y={142} s={0.8} wall="#D9B77E" roof="#8A5A3C" />
       </Backdrop>
-      <Piece y={196} h={104}><Path d="M-4 212 H40 Q48 212 48 222 V268 H298 V222 Q300 208 318 208 Q336 208 338 222 L346 302 H-4 Z" fill="#8A5A3C" /><Path d="M48 262 H298 V276 H48 Z" fill="#6B4226" /><Path d="M-4 212 H42 V222 H-4 Z" fill="#5FA763" /></Piece>
+      <Piece y={196} h={104}><Path d="M-500 212 H40 Q48 212 48 222 V268 H298 V222 Q300 208 318 208 Q336 208 338 222 L346 302 H-500 Z" fill="#8A5A3C" /><Path d="M48 262 H298 V276 H48 Z" fill="#6B4226" /><Path d="M-500 212 H42 V222 H-500 Z" fill="#5FA763" /></Piece>
       <Layer x={49} y={196} w={248} h={74} style={{ overflow: "hidden" }}>
         <Layer x={-49} y={-196} w={W} h={SCENE_H}>
           <Piece x={40} y={150} w={270} h={120}>
@@ -300,7 +300,7 @@ export function Terraces(props: SceneProps) {
       </Layer>
       {mood === "low" ? <Piece x={48} y={254} w={250} h={16}><Path d="M64 268 l16 -8 l14 8 l18 -7 M150 266 l14 -6 l14 8 M206 268 l16 -8 l18 7 l14 -6" stroke="#5A3520" strokeWidth={2.5} fill="none" /></Piece> : null}
       <Piece x={0} y={160} w={100} h={96} pivot={[50, 172]} scaleX={spout}><Path d="M42 172 Q66 172 66 200 V250 H44 V204 Q44 190 32 190 Z" fill="#5FC0E8" opacity={0.9} /><Path d="M52 180 Q58 188 57 246" stroke="#fff" strokeWidth={3} fill="none" opacity={0.8} /></Piece>
-      <Piece x={0} y={156} w={56} h={34}><Path d="M-4 166 H46 V182 H-4 Z" fill="#B7C45A" stroke="#76803A" strokeWidth={2} /><Path d="M14 166 v16 M36 166 v16" stroke="#76803A" strokeWidth={2.5} /></Piece>
+      <Piece x={0} y={156} w={56} h={34}><Path d="M-500 166 H46 V182 H-500 Z" fill="#B7C45A" stroke="#76803A" strokeWidth={2} /><Path d="M14 166 v16 M36 166 v16" stroke="#76803A" strokeWidth={2.5} /></Piece>
       <Piece x={290} y={200} w={70} h={100} pivot={[318, 214]} scaleX={leak} scaleY={leak} opacity={Math.min(1, gap * 5)}>
         <Path d="M300 204 H336 L330 226 H306 Z" fill="#F5E4BE" /><Path d="M306 222 Q334 214 346 244 L352 302 H332 L328 252 Q322 238 306 236 Z" fill={mud} /><Path d="M330 232 Q340 250 343 296" stroke="#fff" strokeWidth={3} fill="none" opacity={0.7} />
       </Piece>

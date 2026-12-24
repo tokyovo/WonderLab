@@ -2,7 +2,7 @@ import { ORBIT_STEP, orbitEngine, type LabOf, type OrbitView } from "@wonderlab/
 import { useEffect, useRef, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, ClipPath, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
-import { Art, blend, brighten, clamp, DragPad, LabButton, LabFrame, Layer, Reading, Row, say, scatter, Scene, W, type Point } from "./kit.tsx";
+import { Art, blend, brighten, clamp, DragPad, LabButton, LabFrame, Layer, Reading, Repeat, Row, say, scatter, Scene, W, type Point } from "./kit.tsx";
 import { buzz, interpolate, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -101,7 +101,7 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
             }
           >
             <Art h={H}>
-              {STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.7 + r} fill={i % 6 ? "#fff" : "#FFE8A3"} opacity={0.75} />)}
+              <Repeat>{STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.7 + r} fill={i % 6 ? "#fff" : "#FFE8A3"} opacity={0.75} />)}</Repeat>
             </Art>
             {glow}
             <Art h={H}>

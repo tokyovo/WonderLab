@@ -93,7 +93,7 @@ export function Muscle(props: SceneProps) {
   return (
     <>
       <Backdrop id="muscle-gym" stops={["#BFE3C4", "#E3F1CF", "#FFF1CC"]}>
-        <Path d="M0 254 H360 V300 H0 Z" fill="#C98B5E" /><Path d="M0 254 H360" stroke="#8C5937" strokeWidth={4} /><Path d="M210 254 v-22 h-6 v-16 h6 v-6 h8 v44 M242 254 v-44 h8 v6 h6 v16 h-6 v22 M218 224 h24" fill="#51607A" stroke="#51607A" strokeWidth={5} strokeLinejoin="round" />
+        <Path d="M-500 254 H860 V300 H-500 Z" fill="#C98B5E" /><Path d="M-500 254 H860" stroke="#8C5937" strokeWidth={4} /><Path d="M210 254 v-22 h-6 v-16 h6 v-6 h8 v44 M242 254 v-44 h8 v6 h6 v16 h-6 v22 M218 224 h24" fill="#51607A" stroke="#51607A" strokeWidth={5} strokeLinejoin="round" />
       </Backdrop>
       <Layer x={0} y={0} w={W} h={SCENE_H} dx={sway(strain, mood === "high" ? 1.4 : 0)}>
         <Layer x={0} y={0} w={W} h={SCENE_H} dy={Animated.add(lift, sway(loop, 2.5))}>

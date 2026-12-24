@@ -29,7 +29,7 @@ export function Valley(props: SceneProps) {
       <Day mood={mood} />
       <Piece x={20} y={40} w={180} h={90} scale={cloud}><Cloud x={110} y={88} s={1.2} fill={blend("#FFFFFF", "#6F7C99", part(props, 0))} /></Piece>
       <Waves y={232} loop={loop} fill="#2F94C8" dy={water} />
-      <Piece y={150}><Path d="M-2 170 Q52 172 78 214 Q110 272 180 274 Q250 272 282 214 Q308 172 362 170 V302 H-2 Z" fill="#6BA765" /><Path d="M-2 194 Q48 196 70 236 Q104 290 180 292 Q256 290 290 236 Q312 196 362 194 V302 H-2 Z" fill="#8A6A4C" /></Piece>
+      <Piece y={150}><Path d="M-500 170 H-2 Q52 172 78 214 Q110 272 180 274 Q250 272 282 214 Q308 172 362 170 H860 V302 H-500 Z" fill="#6BA765" /><Path d="M-500 194 H-2 Q48 196 70 236 Q104 290 180 292 Q256 290 290 236 Q312 196 362 194 H860 V302 H-500 Z" fill="#8A6A4C" /></Piece>
       <Piece y={110} h={90}><House x={36} y={174} s={1.1} /><Cat x={320} y={176} s={0.9} look={feel(mood, "sleepy", "happy", "shock")} /><Tuft x={74} y={194} /></Piece>
     </>
   );
@@ -66,7 +66,7 @@ export function Light(props: SceneProps) {
   const beam = useSpring(lerp(0.3, 1.15, level), still);
   return (
     <>
-      <Backdrop id="light-room" stops={["#1C1F4A", "#34376F", "#5A4E8C"]}><Path d="M0 262 H360 V300 H0 Z" fill="#23264F" /></Backdrop>
+      <Backdrop id="light-room" stops={["#1C1F4A", "#34376F", "#5A4E8C"]}><Path d="M-500 262 H860 V300 H-500 Z" fill="#23264F" /></Backdrop>
       <Glow id={`light-hit-${color.slice(1)}`} x={288} y={160} r={96} color={color} scale={beam} />
       <Piece x={90} y={90} w={230} h={140} pivot={[104, 160]} scaleY={beam} opacity={0.75}><Path d="M104 150 L312 104 V216 L104 170 Z" fill={color} /><Path d="M104 156 L312 140 V180 L104 164 Z" fill="#fff" opacity={0.55} /></Piece>
       <Stream loop={loop} count={6} w={16} h={16} from={() => [106, 160]} to={(i) => [300, 122 + i * 15]}>{() => <><Circle r={7} fill="#fff" /><Circle r={4.5} fill={color} /></>}</Stream>
@@ -117,7 +117,7 @@ export function Flow(props: SceneProps) {
   return (
     <>
       <Day mood={mood} />
-      <Piece y={96}><Path d="M-2 112 H112 V302 H-2 Z" fill="#8A6A4C" /><Path d="M-2 104 H118 V120 H-2 Z" fill="#6BA765" /><Path d={hill(292, 290, 288, 286, 284)} fill="#8A6A4C" /></Piece>
+      <Piece y={96}><Path d="M-500 112 H112 V302 H-500 Z" fill="#8A6A4C" /><Path d="M-500 104 H118 V120 H-500 Z" fill="#6BA765" /><Path d={hill(292, 290, 288, 286, 284)} fill="#8A6A4C" /></Piece>
       <Piece x={96} y={98} w={60} h={180} pivot={[122, 110]} scaleX={stream}><Path d="M98 104 Q138 104 138 142 V272 H108 V146 Q108 124 98 122 Z" fill="#59B8E6" /><Path d="M124 128 V268" stroke="#fff" strokeWidth={4} strokeDasharray="22 12" strokeLinecap="round" /></Piece>
       <Stream loop={run} count={5} w={10} h={14} from={(i) => [112 + i * 5, 120]} to={(i) => [108 + i * 8, 262]}>{() => <Path d="M0 -6 Q5 2 0 5 Q-5 2 0 -6 Z" fill="#fff" />}</Stream>
       <Piece x={136} y={130} w={130} h={130} rotate={interpolate(spin, [0, 1], [360, 0])}><Circle cx={201} cy={195} r={48} fill="none" stroke="#8A5A3C" strokeWidth={9} /><Path d="M201 136 V254 M142 195 H260 M159 153 L243 237 M243 153 L159 237" stroke="#6B4226" strokeWidth={7} strokeLinecap="round" /></Piece>

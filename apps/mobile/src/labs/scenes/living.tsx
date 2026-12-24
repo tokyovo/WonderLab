@@ -1,11 +1,15 @@
 import { Animated } from "react-native";
 import { Circle, Ellipse, G, Path } from "react-native-svg";
-import { Layer, scatter, W } from "../kit.tsx";
+import { Layer, scatter, useSpill, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring } from "../motion.ts";
 import { Backdrop, Face, feel, Glow, hill, lerp, part, Piece, pulse, SCENE_H, Splash, Stream, type Expression } from "./paint.tsx";
 import type { SceneProps } from "./types.ts";
 
-const COMB = Array.from({ length: 77 }, (_, i) => ({ x: (i % 11) * 38 + (Math.floor(i / 11) % 2 ? 19 : 0) - 10, y: Math.floor(i / 11) * 48 + 6, full: (i * 7) % 5 }));
+// Eleven cells a row fill the picture. The rest are for a card wider than it.
+const COMB = Array.from({ length: 7 * 39 }, (_, i) => {
+  const [row, column] = [Math.floor(i / 39), (i % 39) - 14];
+  return { x: column * 38 + (row % 2 ? 19 : 0) - 10, y: row * 48 + 6, full: ((row * 11 + column + 70) * 7) % 5 };
+});
 const Bee = ({ look = "happy" }: { look?: Expression }) => (
   <G>
     <Ellipse cx={-17} cy={0} rx={15} ry={9} fill="#DDF3FF" stroke="#8FB9D0" strokeWidth={1.5} opacity={0.9} transform="rotate(28 -17 0)" /><Ellipse cx={17} cy={0} rx={15} ry={9} fill="#DDF3FF" stroke="#8FB9D0" strokeWidth={1.5} opacity={0.9} transform="rotate(-28 17 0)" />
@@ -23,6 +27,7 @@ export function BeeDance(props: SceneProps) {
   const loop = useLoop(!still, lerp(2600, 5200, time));
   const wag = useLoop(!still, 420);
   const turn = useSpring(angle, still, { friction: 9 });
+  const spill = useSpill();
   const n = 32;
   const steps = Array.from({ length: n + 1 }, (_, i) => i / n);
   // Up the middle, round the right side, up again, round the left.
@@ -38,7 +43,7 @@ export function BeeDance(props: SceneProps) {
   return (
     <>
       <Backdrop id="bee-comb" stops={["#F9B938", "#EE9B22", "#C96F16"]}>
-        {COMB.map(({ x, y, full }, i) => <Path key={i} transform={`translate(${x} ${y})`} d="M0 -24 L18 -13 V11 L0 22 L-18 11 V-13 Z" fill={["#FFD56B", "#F7B53C", "#E8961F", "#FFCB52", "#D98016"][full] ?? "#F7B53C"} stroke="#A85A10" strokeWidth={2.5} />)}
+        {COMB.filter(({ x }) => x > -20 - spill && x < W + 20 + spill).map(({ x, y, full }, i) => <Path key={i} transform={`translate(${x} ${y})`} d="M0 -24 L18 -13 V11 L0 22 L-18 11 V-13 Z" fill={["#FFD56B", "#F7B53C", "#E8961F", "#FFCB52", "#D98016"][full] ?? "#F7B53C"} stroke="#A85A10" strokeWidth={2.5} />)}
       </Backdrop>
       <Layer x={150} y={158} w={0.01} h={0.01} rotate={turn}>
         <Piece x={-62} y={-84} w={124} h={168}>
@@ -65,8 +70,8 @@ export function BeeDance(props: SceneProps) {
 
 const Bone = ({ side }: { side: 1 | -1 }) => (
     <G transform={side === 1 ? "translate(360 0) scale(-1 1)" : "translate(0 0)"}>
-      <Path d="M-6 118 H84 Q104 116 112 100 Q138 84 158 106 Q174 128 172 152 Q174 176 158 196 Q138 218 112 202 Q104 188 84 186 H-6 Z" fill="#FFF6E3" stroke="#B59E78" strokeWidth={3} />
-      <Path d="M150 100 Q176 120 173 152 Q176 184 150 202 Q164 178 163 152 Q164 124 150 100 Z" fill="#9FD8EC" stroke="#5FA3BF" strokeWidth={2} /><Path d="M4 130 H78 Q96 128 108 114" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" />
+      <Path d="M-500 118 H84 Q104 116 112 100 Q138 84 158 106 Q174 128 172 152 Q174 176 158 196 Q138 218 112 202 Q104 188 84 186 H-500 Z" fill="#FFF6E3" stroke="#B59E78" strokeWidth={3} />
+      <Path d="M150 100 Q176 120 173 152 Q176 184 150 202 Q164 178 163 152 Q164 124 150 100 Z" fill="#9FD8EC" stroke="#5FA3BF" strokeWidth={2} /><Path d="M-500 130 H78 Q96 128 108 114" stroke="#fff" strokeWidth={6} fill="none" strokeLinecap="round" />
     </G>
   );
 // Sliders: the pull, minutes since the last pop.
@@ -86,7 +91,7 @@ export function Joint(props: SceneProps) {
   return (
     <>
       <Backdrop id="joint-skin" stops={["#FFC7A8", "#F79C86", "#DE6F6C"]}>
-        <Path d="M0 74 Q90 56 180 46 Q270 56 360 74 V62 Q270 40 180 32 Q90 40 0 62 Z" fill="#F9B79C" /><Path d="M0 232 Q90 250 180 262 Q270 250 360 232 V246 Q270 268 180 278 Q90 268 0 246 Z" fill="#F9B79C" />
+        <Path d="M-500 74 H0 Q90 56 180 46 Q270 56 360 74 H860 V62 H360 Q270 40 180 32 Q90 40 0 62 H-500 Z" fill="#F9B79C" /><Path d="M-500 232 H0 Q90 250 180 262 Q270 250 360 232 H860 V246 H360 Q270 268 180 278 Q90 268 0 246 H-500 Z" fill="#F9B79C" />
         <Path d="M20 100 q30 -10 60 -6 M280 94 q30 -2 60 6 M20 208 q30 8 60 6 M280 214 q30 0 60 -6" stroke="#C4504F" strokeWidth={4} fill="none" strokeLinecap="round" opacity={0.6} />
       </Backdrop>
       <Piece x={70} y={56} w={220} h={200} scaleX={still ? undefined : pulse(loop, 0.01)}><Path d="M92 104 Q120 62 180 66 Q240 62 268 104 Q286 152 268 200 Q240 244 180 240 Q120 244 92 200 Q74 152 92 104 Z" fill="#FFE59A" stroke="#D9A03B" strokeWidth={5} /></Piece>

@@ -2,7 +2,7 @@ import { FLOAT_LIMITS, floatEngine, type LabOf } from "@wonderlab/shared";
 import { useEffect } from "react";
 import { Animated, Text } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, blend, Burst, clamp, DragPad, Draggable, Emoji, inkOn, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, useScale, W, withUnit } from "./kit.tsx";
+import { Art, blend, Burst, clamp, Draggable, DragPad, Emoji, inkOn, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, useScale, W, WIDE, withUnit } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -26,9 +26,9 @@ const floodPath = (w: number, h: number, share: number) => {
 };
 
 const wavePath = (height: number) => {
-  let d = `M0 ${height} L0 8`;
-  for (let x = 0; x <= W * 2; x += 60) d += ` q15 -10 30 0 t30 0`;
-  return `${d} L${W * 2 + 60} ${height} Z`;
+  let d = `M-480 ${height + 6} L-480 8`;
+  for (let x = -480; x <= W * 2 + 480; x += 60) d += ` q15 -10 30 0 t30 0`;
+  return `${d} L${W * 2 + 540} ${height + 6} Z`;
 };
 
 export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"float">>) {
@@ -112,7 +112,7 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
                 <Stop offset="1" stopColor={look.haze} />
               </LinearGradient>
             </Defs>
-            <Rect width={W} height={SEA + 20} fill="url(#float-sky)" />
+            <Rect {...WIDE} height={SEA + 20} fill="url(#float-sky)" />
             <Circle cx={304} cy={42} r={30} fill="#FFF3C4" opacity={0.6} />
             <Circle cx={304} cy={42} r={21} fill="#FFD97D" />
             <Path d="M70 152 L112 92 L136 116 L166 78 L214 152 Z" fill={look.hill} />
@@ -126,7 +126,7 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
           </Art>
           <Art x={-60} y={SEA - 14} w={W * 2} h={H - SEA + 14} dx={sway(swell, 30)}>
             <Path d={wavePath(H - SEA + 14)} fill={look.back} />
-            <Path d={`M0 90 q60 -16 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 V200 H0 Z`} fill={look.front} opacity={0.35} />
+            <Path d={`M-480 90 q60 -16 120 0 ${"t120 0 ".repeat(11)} V200 H-480 Z`} fill={look.front} opacity={0.35} />
           </Art>
           <Layer x={left} y={0} w={w} h={h} dy={bob} rotate={tip}>
             {!sunk && !flooding

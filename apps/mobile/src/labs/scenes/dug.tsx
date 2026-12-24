@@ -1,5 +1,5 @@
 import { Circle, Ellipse, G, Path } from "react-native-svg";
-import { blend, Layer, W } from "../kit.tsx";
+import { blend, Layer, useSpill, W } from "../kit.tsx";
 import { sway, useGlide, useLoop, useSpring } from "../motion.ts";
 import { Cat } from "./cast.tsx";
 import { Backdrop, Cloud, feel, hill, lerp, part, Piece, SCENE_H, Splash, Stream, Tuft } from "./paint.tsx";
@@ -54,6 +54,7 @@ export function Canal(props: SceneProps) {
   const low = useSpring(54 - depth, still, { friction: 9 });
   const water = blend("#4FB6DC", "#A8764A", mood === "high" ? 0.6 : mood === "low" ? 0.3 : 0);
   const rice = { low: "#C9A94B", good: "#4FAF3B", high: "#9BAA4A" }[mood];
+  const more = Math.ceil(useSpill() / 56);
   return (
     <>
       <Backdrop id="canal-dawn" stops={["#F9B27C", "#FFD9A3", "#FFF0CE"]}>
@@ -64,14 +65,14 @@ export function Canal(props: SceneProps) {
       </Backdrop>
       {/* Water runs downhill to the right. */}
       <Layer x={0} y={0} w={W} h={SCENE_H} rotate={tilt} style={{ transformOrigin: "50% 74%" }}>
-        <Layer x={-40} y={182} w={W + 80} h={70} style={{ overflow: "hidden" }}>
-            <Piece x={0} y={0} w={W + 80} h={130} dy={low}>
-              <Path d={`M-4 16 ${"q14 -7 28 0 t28 0 ".repeat(9)} V130 H-4 Z`} fill={water} /><Path d={`M-4 16 ${"q14 -7 28 0 t28 0 ".repeat(9)}`} stroke="#fff" strokeWidth={3} fill="none" />
+        <Layer x={-40 - more * 56} y={182} w={W + 80 + more * 112} h={70} style={{ overflow: "hidden" }}>
+            <Piece x={1} y={0} w={W + 80 + more * 112} h={130} dy={low}>
+              <Path d={`M-4 16 ${"q14 -7 28 0 t28 0 ".repeat(9 + more * 2)} V130 H-4 Z`} fill={water} /><Path d={`M-4 16 ${"q14 -7 28 0 t28 0 ".repeat(9 + more * 2)}`} stroke="#fff" strokeWidth={3} fill="none" />
             </Piece>
         </Layer>
         <Stream loop={run} count={8} clump={2} spread={[70, Math.max(0, depth - 14)]} w={lerp(26, 76, level)} h={8} from={() => [-80, 246 - (depth - 10) / 2]} to={() => [440, 246 - (depth - 10) / 2]}>{() => <Path d={`M${-lerp(7, 32, level)} 0 H${lerp(7, 32, level)}`} stroke="#E9FAFF" strokeWidth={3.5} strokeLinecap="round" />}</Stream>
         <Piece x={-60} y={238} w={480} h={160}>
-          <Path d="M-60 250 H420 V400 H-60 Z" fill="#A8744A" /><Path d="M-60 252 H420" stroke="#7D4F2E" strokeWidth={6} /><Path d="M-20 274 h40 M60 284 h50 M150 272 h40 M230 286 h54 M320 274 h40" stroke="#8C5C38" strokeWidth={5} strokeLinecap="round" />
+          <Path d="M-500 250 H860 V400 H-500 Z" fill="#A8744A" /><Path d="M-500 252 H860" stroke="#7D4F2E" strokeWidth={6} /><Path d="M-20 274 h40 M60 284 h50 M150 272 h40 M230 286 h54 M320 274 h40" stroke="#8C5C38" strokeWidth={5} strokeLinecap="round" />
         </Piece>
         {/* Slow water drops its sand; fast water bites into the bank. */}
         {mood === "low" ? <Piece x={20} y={218} w={320} h={36}><Path d="M36 251 Q66 222 98 251 Z M126 251 Q164 216 204 251 Z M236 251 Q264 226 296 251 Z" fill="#EBC77F" stroke="#B98242" strokeWidth={2.5} /></Piece> : null}
@@ -84,7 +85,7 @@ export function Canal(props: SceneProps) {
         </Layer>
       </Layer>
       {/* The rice field waits at the low end. */}
-      <Piece x={262} y={214} w={98} h={86}><Path d="M270 302 Q276 262 300 260 H362 V302 Z" fill="#7D4F2E" /><Path d="M294 264 H362" stroke={mood === "low" ? "#C49A5F" : "#5FC0E8"} strokeWidth={7} />
+      <Piece x={262} y={214} w={98} h={86}><Path d="M270 302 Q276 262 300 260 H860 V302 Z" fill="#7D4F2E" /><Path d="M294 264 H860" stroke={mood === "low" ? "#C49A5F" : "#5FC0E8"} strokeWidth={7} />
         {[302, 320, 338, 354].map((x) => <Path key={x} d={mood === "good" ? `M${x} 262 Q${x - 3} 240 ${x - 9} 232 M${x} 262 V224 M${x} 262 Q${x + 3} 240 ${x + 9} 230` : `M${x} 262 Q${x - 3} 246 ${x - 11} 248 M${x} 262 V240 M${x} 262 Q${x + 3} 246 ${x + 11} 250`} stroke={rice} strokeWidth={4.5} fill="none" strokeLinecap="round" />)}
       </Piece>
       {mood === "high" && !still ? <Splash x={300} y={250} colors={["#fff", "#A8764A", "#4FB6DC"]} reach={90} /> : null}

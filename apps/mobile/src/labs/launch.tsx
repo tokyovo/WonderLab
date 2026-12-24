@@ -2,7 +2,7 @@ import { LAUNCH_LIMITS, launchEngine, newFlight, stepFlight, type Flight, type L
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Animated } from "react-native";
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Polygon, Rect, Stop } from "react-native-svg";
-import { Art, Burst, DragPad, Draggable, formatNumber, LabButton, LabFrame, Layer, NIGHT, say, scatter, Scene, Slider, Tag, useScale, W, withUnit } from "./kit.tsx";
+import { Art, Burst, Draggable, DragPad, formatNumber, LabButton, LabFrame, Layer, NIGHT, Repeat, say, scatter, Scene, Slider, Tag, useScale, W, WIDE, withUnit } from "./kit.tsx";
 import { buzz, mapTo, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -32,7 +32,7 @@ const Backdrop = memo(function Backdrop({ gravity }: { gravity: number }) {
           <Stop offset="1" stopColor={look.haze} />
         </LinearGradient>
       </Defs>
-      <Rect width={W} height={H} fill="url(#launch-sky)" />
+      <Rect {...WIDE} height={H} fill="url(#launch-sky)" />
     </Art>
   );
 });
@@ -40,8 +40,8 @@ const Backdrop = memo(function Backdrop({ gravity }: { gravity: number }) {
 const Space = memo(function Space({ dark }: { dark: Animated.AnimatedInterpolation<number> }) {
   return (
     <Art h={H} opacity={dark}>
-      <Rect width={W} height={H} fill="#0A0E2A" />
-      {STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.7 + r * 1.2} fill={i % 7 ? "#fff" : "#FFD97D"} />)}
+      <Rect {...WIDE} height={H} fill="#0A0E2A" />
+      <Repeat>{STARS.map(({ x, y, r }, i) => <Circle key={i} cx={x} cy={y} r={0.7 + r * 1.2} fill={i % 7 ? "#fff" : "#FFD97D"} />)}</Repeat>
       <Circle cx={66} cy={70} r={22} fill="#E9ECEF" />
       <Circle cx={60} cy={64} r={5} fill="#CED4DA" />
       <Circle cx={74} cy={76} r={3.5} fill="#CED4DA" />
@@ -263,18 +263,18 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
           <Backdrop gravity={config.gravity} />
           {look.clouds ? (
             <Art y={-260} h={260} dy={mapTo(km, [space * 0.03, space * 0.4], [0, 640])}>
-              <Clouds />
+              <Repeat><Clouds /></Repeat>
             </Art>
           ) : null}
           <Space dark={mapTo(km, [0, space * 0.35, space * 0.85], [look.clouds ? 0 : 0.25, 0.25, 1])} />
           {/* Wherever a flight ends, this label rests above or below the parts to drag. */}
           <Layer x={0} y={-20} w={W} h={40} dy={mapTo(km, [space * 0.45, space, space * 1.2, space * 1.35, space * 1.7], [-60, 60, 110, 300, 460])}>
-            <Svg width="100%" height="4" viewBox="0 0 360 4"><Path d="M0 2 H360" stroke="#FFD166" strokeWidth={4} strokeDasharray="12 9" /></Svg>
+            <Art h={4}><Path d="M-501 2 H860" stroke="#FFD166" strokeWidth={4} strokeDasharray="12 9" /></Art>
             <Tag x={12} y={8} w={220} align="left" tone="dark">{say(locale, `Space: ${edge}`, `Vũ trụ: ${edge}`)}</Tag>
           </Layer>
           <Art y={PAD - 40} h={H - PAD + 240} dy={groundDrop}>
-            <Path d="M0 60 Q70 26 150 46 T360 34 V300 H0 Z" fill={look.dark} />
-            <Path d="M0 66 Q120 48 220 58 T360 54 V300 H0 Z" fill={look.ground} />
+            <Path d="M-500 60 H0 Q70 26 150 46 T360 34 H860 V300 H-500 Z" fill={look.dark} />
+            <Path d="M-500 66 H0 Q120 48 220 58 T360 54 H860 V300 H-500 Z" fill={look.ground} />
             <Rect x={286} y={-44 + 20} width={10} height={80} fill="#868E96" />
             <Path d={`M286 -24 l10 14 l-10 14 l10 14 l-10 14 l10 14`} stroke="#495057" strokeWidth={2} fill="none" />
             <Rect x={136} y={51} width={120} height={9} rx={3} fill="#6C757D" />

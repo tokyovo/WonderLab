@@ -1,6 +1,6 @@
 import { Animated } from "react-native";
 import { Circle, ClipPath, Defs, G, Path, Rect } from "react-native-svg";
-import { blend, Layer, W } from "../kit.tsx";
+import { blend, Layer, Repeat, Strip, W } from "../kit.tsx";
 import { interpolate, sway, useGlide, useLoop, useSpring, type Num } from "../motion.ts";
 import { CatHead, House } from "./cast.tsx";
 import { Backdrop, Cloud, Face, feel, GECKO, Glow, lerp, part, Piece, SCENE_H, Splash, Stream, Waves } from "./paint.tsx";
@@ -22,7 +22,7 @@ export function Gecko(props: SceneProps) {
   return (
     <>
       <Backdrop id="gecko-wall" stops={["#FBE3BC", "#F6CF9C", "#EDB980"]}>
-        <G stroke="#DDA76C" strokeWidth={3} opacity={0.65}><Path d="M0 60 H360 M0 120 H360 M0 180 H360 M0 240 H360 M60 0 V60 M180 0 V60 M300 0 V60 M120 60 V120 M240 60 V120 M60 120 V180 M180 120 V180 M300 120 V180 M120 180 V240 M240 180 V240 M60 240 V300 M180 240 V300 M300 240 V300" /></G>
+        <G stroke="#DDA76C" strokeWidth={3} opacity={0.65}><Repeat><Path d="M0 60 H360 M0 120 H360 M0 180 H360 M0 240 H360 M60 0 V60 M180 0 V60 M300 0 V60 M120 60 V120 M240 60 V120 M60 120 V180 M180 120 V180 M300 120 V180 M120 180 V240 M240 180 V240 M60 240 V300 M180 240 V300 M300 240 V300" /></Repeat></G>
         <Path d="M276 -4 V22" stroke="#6B4226" strokeWidth={3} /><Path d="M250 40 Q256 20 276 20 Q296 20 302 40 Z" fill="#E5383B" /><Circle cx={276} cy={44} r={10} fill="#FFF3B0" />
       </Backdrop>
       <Glow id="gecko-lamp" x={276} y={48} r={70} color="#FFE8A3" opacity={0.7} />
@@ -86,11 +86,11 @@ export function Typhoon(props: SceneProps) {
     <>
       <Backdrop id="typhoon-day" stops={["#79C8EE", "#CBEAF3", "#F3F1DA"]} />
       <Backdrop id="typhoon-dark" stops={["#39436F", "#75829F", "#C9C6BC"]} opacity={gloom} />
-      <Layer x={0} y={204} w={W} h={98} style={{ backgroundColor: blend("#2070B0", "#1BB3A4", warm) }} />
-      <Layer x={0} y={214} w={W} h={3} style={{ backgroundColor: "#fff", opacity: 0.6 }} /><Waves y={236} loop={loop} fill={blend("#1A5FA0", "#12A596", warm)} crest="#D9F1FA" phase={0.4} opacity={0.75} />
+      <Strip y={204} h={98} color={blend("#2070B0", "#1BB3A4", warm)} />
+      <Strip y={214} h={3} color="#fff" opacity={0.6} /><Waves y={236} loop={loop} fill={blend("#1A5FA0", "#12A596", warm)} crest="#D9F1FA" phase={0.4} opacity={0.75} />
       {/* Warm, damp air rises from the sea and feeds the storm. */}
       <Stream loop={steam} count={9} show={lerp(1, 9, warm)} clump={3} spread={[84, 26]} w={24} h={44} drift={6} from={(i) => [104 + i * 36, 256]} to={(i) => [106 + i * 32, 166]} opacity={0.9}>{() => <Path d="M0 19 Q-9 9 0 0 T0 -16 M-6 -9 L0 -18 L7 -10" stroke="#FFE3B8" strokeWidth={4} fill="none" strokeLinecap="round" strokeLinejoin="round" />}</Stream>
-      <Piece x={232} y={176} w={128} h={124}><Path d="M362 206 Q304 202 280 226 Q256 250 238 302 H362 Z" fill="#7FBE6C" stroke="#E8D3A0" strokeWidth={6} /><House x={326} y={258} s={1.15} /><CatHead x={320} y={248} s={0.24} look={typhoon ? "worried" : "calm"} /></Piece>
+      <Piece x={232} y={176} w={128} h={124}><Path d="M860 206 H362 Q304 202 280 226 Q256 250 238 302 H860 Z" fill="#7FBE6C" stroke="#E8D3A0" strokeWidth={6} /><House x={326} y={258} s={1.15} /><CatHead x={320} y={248} s={0.24} look={typhoon ? "worried" : "calm"} /></Piece>
       <Piece x={236} y={176} w={96} h={110} pivot={[280, 272]} rotate={bend}><Path d="M280 272 Q276 240 282 212" stroke="#8A5A3C" strokeWidth={7} fill="none" strokeLinecap="round" /><Path d="M282 212 q-26 -14 -36 8 q18 -8 36 -8 q-12 -26 6 -28 q-4 14 -6 28 q18 -22 34 -6 q-18 0 -34 6 q22 0 24 18 q-14 -12 -24 -18 Z" fill="#2F8A55" /></Piece>
       <Layer x={0} y={0} w={W} h={SCENE_H} dx={place}>
         <Stream loop={rain} count={15} show={lerp(5, 15, level)} clump={5} spread={[104, 30]} w={8} h={18} from={(i) => [126 + (i % 2) * 14, 160]} to={(i) => [112 + (i % 2) * 14, 244]}>{() => <Path d="M1 -7 L-2 6" stroke="#E3F4FF" strokeWidth={3} strokeLinecap="round" />}</Stream>
@@ -169,8 +169,8 @@ export function Mountain(props: SceneProps) {
       <Stream loop={fall} count={16} show={wear * 16} clump={4} spread={[72, 34]} w={8} h={18} from={(i) => [112 + lerp(-40, 64, wear) + (i % 2) * 8, 84]} to={(i) => [104 + lerp(-40, 64, wear) + (i % 2) * 8, 200]}>{() => <Path d="M1 -7 L-1 6" stroke="#3E86C8" strokeWidth={3} strokeLinecap="round" />}</Stream>
       <Stream loop={tumble} count={5} show={wear * 5} w={20} h={20} from={(i) => [i % 2 ? 214 : 146, 146]} to={(i) => [i % 2 ? 300 + (i % 3) * 8 : 52 - (i % 3) * 8, 236]}>{(i) => <Path d="M-6 3 L-3 -6 L5 -5 L7 3 L0 7 Z" fill={i % 2 ? "#6F6072" : "#8E7D8C"} stroke="#3F3445" strokeWidth={1.5} />}</Stream>
       {/* Two lands push together. Shells show the rock was once sea floor. */}
-      <Piece x={-20} y={222} w={208} h={78} dx={sway(shove, lerp(0, 4, push))}><Path d="M-20 230 Q90 220 182 238 L172 262 L184 302 H-20 Z" fill="#B97A4E" stroke="#6B4226" strokeWidth={3} /><Path d="M-20 252 Q90 242 174 258 M-20 276 Q90 268 176 280" stroke="#8E5C40" strokeWidth={5} fill="none" /><Path d="M26 268 a8 8 0 0 1 16 0 Z M112 252 a7 7 0 0 1 14 0 Z" fill="#FFF1D6" stroke="#8E5C40" strokeWidth={1.5} /></Piece>
-      <Piece x={172} y={222} w={208} h={78} dx={sway(shove, -lerp(0, 4, push))}><Path d="M380 230 Q270 220 182 238 L172 262 L184 302 H380 Z" fill="#D19A5C" stroke="#6B4226" strokeWidth={3} /><Path d="M380 252 Q270 242 176 258 M380 276 Q270 268 180 280" stroke="#A9703D" strokeWidth={5} fill="none" /><Path d="M306 268 a8 8 0 0 1 16 0 Z M226 254 a7 7 0 0 1 14 0 Z" fill="#FFF1D6" stroke="#8E5C40" strokeWidth={1.5} /></Piece>
+      <Piece x={-20} y={222} w={208} h={78} dx={sway(shove, lerp(0, 4, push))}><Path d="M-500 230 H-20 Q90 220 182 238 L172 262 L184 302 H-500 Z" fill="#B97A4E" stroke="#6B4226" strokeWidth={3} /><Path d="M-500 252 H-20 Q90 242 174 258 M-500 276 H-20 Q90 268 176 280" stroke="#8E5C40" strokeWidth={5} fill="none" /><Path d="M26 268 a8 8 0 0 1 16 0 Z M112 252 a7 7 0 0 1 14 0 Z" fill="#FFF1D6" stroke="#8E5C40" strokeWidth={1.5} /></Piece>
+      <Piece x={172} y={222} w={208} h={78} dx={sway(shove, -lerp(0, 4, push))}><Path d="M860 230 H380 Q270 220 182 238 L172 262 L184 302 H860 Z" fill="#D19A5C" stroke="#6B4226" strokeWidth={3} /><Path d="M860 252 H380 Q270 242 176 258 M860 276 H380 Q270 268 180 280" stroke="#A9703D" strokeWidth={5} fill="none" /><Path d="M306 268 a8 8 0 0 1 16 0 Z M226 254 a7 7 0 0 1 14 0 Z" fill="#FFF1D6" stroke="#8E5C40" strokeWidth={1.5} /></Piece>
       <Piece x={20} y={244} w={140} h={48} pivot={[20, 268]} scale={arrow}><Path d="M24 260 H110 V248 L148 268 L110 288 V276 H24 Z" fill="#FFD166" stroke="#7D4A12" strokeWidth={3} strokeLinejoin="round" /></Piece>
       <Piece x={200} y={244} w={140} h={48} pivot={[340, 268]} scale={arrow}><Path d="M336 260 H250 V248 L212 268 L250 288 V276 H336 Z" fill="#FFD166" stroke="#7D4A12" strokeWidth={3} strokeLinejoin="round" /></Piece>
       {mood === "high" ? <Piece x={200} y={40} w={150} h={50} dx={sway(loop, 7, 0.3)}><Cloud x={266} y={72} s={0.9} /></Piece> : null}
