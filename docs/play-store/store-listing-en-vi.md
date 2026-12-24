@@ -70,7 +70,7 @@ WonderLab turns 100 big questions into science you can play with. Children aged 
 HOW A WONDER WORKS
 • Guess: what do you think will happen?
 • Play: drag, mix, launch, tune and test in a hands-on lab with three missions
-• Discover: short picture cards explain what you just saw
+• Discover: picture cards show the lab again and explain what you just saw
 • Prove it: a few quick questions, then a badge for your collection
 • Try it together: something to do away from the screen with your family
 
@@ -78,6 +78,7 @@ HOW A WONDER WORKS
 Rockets, black holes, volcanoes, typhoons, whales, dinosaurs, your own heart and brain. Discover Vietnam too: Hạ Long Bay, Sơn Đoòng cave, water puppets, Đông Sơn drums, phở and Tết.
 
 MADE FOR FAMILIES
+• Missions that fit the player's age, and a hint when you are stuck
 • Up to four profiles on one phone, each with its own badges
 • A family quiz to play together
 • Twelve learning paths, so there is always a next step
@@ -108,7 +109,7 @@ WonderLab biến 100 câu hỏi lớn thành những trò chơi khoa học. Tr�
 MỖI ĐIỀU KỲ DIỆU CHƠI THẾ NÀO?
 • Đoán: bạn nghĩ chuyện gì sẽ xảy ra?
 • Chơi: kéo, trộn, phóng, chỉnh và thử trong phòng thí nghiệm với ba nhiệm vụ
-• Khám phá: những thẻ hình ngắn giải thích điều bạn vừa thấy
+• Khám phá: những thẻ hình cho xem lại thí nghiệm và giải thích điều bạn vừa thấy
 • Thử tài: vài câu hỏi nhanh, rồi nhận huy hiệu cho bộ sưu tập
 • Cùng làm: một hoạt động rời màn hình dành cho cả nhà
 
@@ -116,6 +117,7 @@ MỖI ĐIỀU KỲ DIỆU CHƠI THẾ NÀO?
 Tên lửa, hố đen, núi lửa, bão, cá voi, khủng long, trái tim và bộ não của chính bạn. Và cả Việt Nam: vịnh Hạ Long, hang Sơn Đoòng, múa rối nước, trống đồng Đông Sơn, phở và Tết.
 
 DÀNH CHO GIA ĐÌNH
+• Nhiệm vụ vừa sức từng lứa tuổi, bí thì có gợi ý
 • Tối đa bốn hồ sơ trên một điện thoại, mỗi bạn có huy hiệu riêng
 • Câu đố gia đình để cả nhà cùng chơi
 • Mười hai lộ trình học, lúc nào cũng có bước tiếp theo
@@ -147,8 +149,8 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 | Asset | File | Status |
 | --- | --- | --- |
 | App icon, 512×512 PNG | `docs/play-store/app-icon-512.png`, downscaled from `apps/mobile/assets/icon.png` (1024×1024) | Ready |
-| Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py` |
-| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/02-home-en.png` … `11-collection.png` (5 files, 1080×1920, 9:16) | To rebuild from the 1.0 Android run with `make-screenshots.py <captures folder>` |
+| Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py <captures folder>` |
+| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/` (8 files, 1080×1920, 9:16, in the order `make-screenshots.py` lists them) | Rebuild from an Android test run with `make-screenshots.py <captures folder>` |
 
 ## Data safety answers
 

@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Render the Google Play feature graphic (1024x500 PNG).
 
-    python3 docs/play-store/make-feature-graphic.py
+    python3 docs/play-store/make-feature-graphic.py SOURCE_DIR
+
+SOURCE_DIR is the screenshots folder of the artifact that the Maestro E2E run
+uploads (Pixel 6 captures, 1080x2400). The lab pictures come from there.
 
 Needs Pillow and the Fraunces and Nunito variable fonts (the WonderLab web
 fonts). Both have full Vietnamese coverage; the script checks every glyph and
@@ -14,7 +17,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 WIDTH, HEIGHT = 1024, 500
 SCALE = 2  # draw at 2x, downsample once for smooth edges
@@ -23,12 +26,10 @@ SAFE = 56  # px kept clear on every side at 1x
 CREAM = (250, 246, 238)
 INDIGO = (30, 58, 95)
 TERRACOTTA = (184, 74, 39)
-SAND = (238, 226, 205)
-GOLD = (232, 168, 64)
 
 TITLE = "WonderLab"
-TAGLINE_EN = "Science & Wonder at Every Level"
-TAGLINE_VI = "Khoa học & Kỳ thú cho mọi lứa tuổi"
+TAGLINE_EN = "Guess it. Play it. Know it."
+TAGLINE_VI = "Đoán. Chơi. Hiểu."
 
 OUT = Path(__file__).with_name("feature-graphic-1024x500.png")
 
@@ -68,42 +69,40 @@ def s(value: float) -> int:
     return round(value * SCALE)
 
 
-def draw_illustration(image: Image.Image, d: ImageDraw.ImageDraw) -> None:
-    # A ringed planet, a small moon, and a few stars on the right.
-    cx, cy, r = 822, 250, 104
-    halo = 166
-    d.ellipse([s(cx - halo), s(cy - halo), s(cx + halo), s(cy + halo)], fill=SAND)
-    ring = [s(cx - 150), s(cy - 36), s(cx + 150), s(cy + 36)]
-    d.arc(ring, 180, 360, fill=INDIGO, width=s(10))  # back half of the ring
-
-    # Planet with bands clipped to its disc.
-    planet = Image.new("RGB", image.size, TERRACOTTA)
-    pd = ImageDraw.Draw(planet)
-    for dy, w in ((-52, 12), (-10, 18), (36, 10)):
-        pd.rectangle([0, s(cy + dy - w / 2), image.size[0], s(cy + dy + w / 2)], fill=(204, 102, 66))
-    mask = Image.new("L", image.size, 0)
-    ImageDraw.Draw(mask).ellipse([s(cx - r), s(cy - r), s(cx + r), s(cy + r)], fill=255)
-    image.paste(planet, (0, 0), mask)
-
-    d.arc(ring, 0, 180, fill=INDIGO, width=s(10))  # front half of the ring
-    # Moon.
-    mx, my, mr = 712, 122, 22
-    d.ellipse([s(mx - mr), s(my - mr), s(mx + mr), s(my + mr)], fill=GOLD)
-    # Stars.
-    for x, y, size in ((920, 104, 14), (942, 380, 10), (676, 392, 12)):
-        star(d, x, y, size)
+# Lab pictures cut from the Android captures: file, box in the capture, then
+# where the card's centre goes, its width and its tilt. The last lies on top.
+LABS = (
+    ("05-lab.png", (378, 640, 862, 1228), (884, 150, 200, 6)),
+    ("18-popcorn.png", (72, 612, 1008, 1356), (842, 370, 268, 4)),
+    ("20-fur.png", (240, 700, 880, 1330), (704, 236, 218, -6)),
+)
 
 
-def star(d: ImageDraw.ImageDraw, x: float, y: float, size: float) -> None:
-    k = size * 0.28
-    points = [
-        (x, y - size), (x + k, y - k), (x + size, y), (x + k, y + k),
-        (x, y + size), (x - k, y + k), (x - size, y), (x - k, y - k),
-    ]
-    d.polygon([(s(px), s(py)) for px, py in points], fill=INDIGO)
+def draw_labs(image: Image.Image, source_dir: Path) -> None:
+    for name, box, (cx, cy, width, tilt) in LABS:
+        picture = Image.open(source_dir / name).convert("RGB")
+        if picture.size != (1080, 2400):
+            sys.exit(f"{name}: expected 1080x2400, got {picture.size}")
+        picture = picture.crop(box)
+        height = round(width * picture.height / picture.width)
+        edge = 7
+        card = Image.new("RGBA", (s(width + 2 * edge), s(height + 2 * edge)))
+        d = ImageDraw.Draw(card)
+        d.rounded_rectangle([0, 0, card.width - 1, card.height - 1], radius=s(26), fill="white")
+        mask = Image.new("L", (s(width), s(height)), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, mask.width - 1, mask.height - 1], radius=s(20), fill=255)
+        card.paste(picture.resize(mask.size, Image.LANCZOS), (s(edge), s(edge)), mask)
+        card = card.rotate(tilt, expand=True, resample=Image.BICUBIC)
+        left, top = s(cx) - card.width // 2, s(cy) - card.height // 2
+        shadow = Image.new("RGBA", image.size)
+        shadow.paste((60, 44, 30, 90), (left, top + s(8)), card.getchannel("A"))
+        image.paste((60, 44, 30), (0, 0), shadow.filter(ImageFilter.GaussianBlur(s(9))).getchannel("A"))
+        image.paste(card, (left, top), card)
 
 
 def main() -> None:
+    if len(sys.argv) != 2:
+        sys.exit("Usage: make-feature-graphic.py SOURCE_DIR")
     title_font = load("Fraunces", 84, 800)
     en_font = load("Nunito", 34, 800)
     vi_font = load("Nunito", 30, 700)
@@ -113,9 +112,9 @@ def main() -> None:
 
     image = Image.new("RGB", (s(WIDTH), s(HEIGHT)), CREAM)
     d = ImageDraw.Draw(image)
-    draw_illustration(image, d)
+    draw_labs(image, Path(sys.argv[1]))
 
-    left = 72
+    left = 64
     boxes: list[tuple[str, tuple[int, int, int, int]]] = []
 
     def text(y: float, value: str, font: ImageFont.FreeTypeFont, fill: tuple[int, int, int]) -> float:
@@ -133,8 +132,8 @@ def main() -> None:
     for value, (x0, y0, x1, y1) in boxes:
         if x0 < s(SAFE) or y0 < s(SAFE) or x1 > s(WIDTH - SAFE) or y1 > s(HEIGHT - SAFE):
             sys.exit(f"{value!r} leaves the safe area: {[v / SCALE for v in (x0, y0, x1, y1)]}")
-        if x1 > s(620):  # planet halo starts at x=656
-            sys.exit(f"{value!r} runs into the illustration: right edge {x1 / SCALE}")
+        if x1 > s(585):  # the lab cards start at about x=600
+            sys.exit(f"{value!r} runs into the lab pictures: right edge {x1 / SCALE}")
 
     final = image.resize((WIDTH, HEIGHT), Image.LANCZOS)
     final.save(OUT, "PNG", optimize=True)

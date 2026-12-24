@@ -44,17 +44,24 @@ class Slide:
     headline_lang: str  # "en" or "vi": which language leads
 
 
+# In store order. The first three show play, because most people see no more.
 SLIDES = (
+    Slide("05-lab.png",
+          "Launch it. Did it fly?", "Phóng thử xem có bay không?", "en"),
+    Slide("18-popcorn.png",
+          "100 labs to play", "100 thí nghiệm để chơi", "en"),
+    Slide("20-fur.png",
+          "Touch it, pull it, hear it", "Chạm, kéo và lắng nghe", "en"),
+    Slide("19-story.png",
+          "Then find out why", "Rồi khám phá vì sao", "en"),
+    Slide("07-reward.png",
+          "Win stars and badges", "Giành sao và huy hiệu", "en"),
     Slide("02-home-en.png",
           "A new wonder every day", "Mỗi ngày một điều kỳ diệu mới", "en"),
     Slide("03-home-vi.png",
           "Chơi bằng tiếng Việt", "Play in Vietnamese or English", "vi"),
-    Slide("05-lab.png",
-          "Play it, then find out why", "Chơi trước, rồi hiểu vì sao", "en"),
-    Slide("10-article-large-high-contrast.png",
-          "Big text, easy on the eyes", "Chữ lớn, tương phản cao dịu mắt", "en"),
-    Slide("11-collection.png",
-          "Collect badges and stars", "Sưu tầm huy hiệu và ngôi sao", "en"),
+    Slide("21-penguins.png",
+          "No ads. No accounts.", "Không quảng cáo. Không tài khoản.", "en"),
 )
 
 

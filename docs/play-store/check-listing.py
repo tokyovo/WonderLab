@@ -30,11 +30,14 @@ EXACT_SIZES = {
     "feature-graphic-1024x500.png": (1024, 500),
 }
 SCREENSHOTS = (
+    "05-lab.png",
+    "18-popcorn.png",
+    "20-fur.png",
+    "19-story.png",
+    "07-reward.png",
     "02-home-en.png",
     "03-home-vi.png",
-    "05-lab.png",
-    "10-article-large-high-contrast.png",
-    "11-collection.png",
+    "21-penguins.png",
 )
 
 

@@ -108,13 +108,16 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
 - [ ] Add translations for **en-AU** (same text) and **vi**.
 - [ ] Upload the app icon `docs/play-store/app-icon-512.png` and the
       feature graphic `docs/play-store/feature-graphic-1024x500.png`.
-- [ ] Upload the five phone screenshots from `docs/play-store/screenshots/`,
+- [ ] Upload the eight phone screenshots from `docs/play-store/screenshots/`,
       in this order:
-      1. `02-home-en.png`: Home, English
-      2. `03-home-vi.png`: Home, Vietnamese
-      3. `05-lab.png`: Rocket lab with its missions won
-      4. `10-article-large-high-contrast.png`: Article at A++ with high contrast
-      5. `11-collection.png`: Collection with a badge and stars
+      1. `05-lab.png`: Rocket lab, three stars
+      2. `18-popcorn.png`: Popcorn lab at the pop
+      3. `20-fur.png`: Goosebumps lab, played in the picture
+      4. `19-story.png`: Story card with the lab in it
+      5. `07-reward.png`: Badge and stars
+      6. `02-home-en.png`: Home, English
+      7. `03-home-vi.png`: Home, Vietnamese
+      8. `21-penguins.png`: Penguin lab, no ads and no accounts
 
       Each file is 1080×1920 (9:16, ratio 1.78), inside Play's limits for
       phone screenshots: each side 320–3840 px and the long side at most 2×
