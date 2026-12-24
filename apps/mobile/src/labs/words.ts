@@ -1,18 +1,9 @@
-import type { Locale, MixConfig, ScaleConfig } from "@wonderlab/shared";
+import { formatNumber, formatStep, withUnit, type Locale, type MixConfig, type ScaleConfig } from "@wonderlab/shared";
+
+export { formatNumber, formatStep, withUnit };
 
 // Words and numbers only, so tests can load this without React Native.
 export const say = (locale: Locale, en: string, vi: string) => (locale === "vi" ? vi : en);
-export const formatNumber = (value: number, locale: Locale, digits = 0) => {
-  const [whole = "", part] = Math.abs(value).toFixed(digits).split(".");
-  const grouped = whole.replace(/\B(?=(\d{3})+$)/g, locale === "vi" ? "." : ",");
-  const sign = value < 0 && Number(value.toFixed(digits)) !== 0 ? "−" : "";
-  return sign + grouped + (part ? (locale === "vi" ? "," : ".") + part : "");
-};
-// As many digits as the step needs, without a trailing ",0".
-export const formatStep = (value: number, step: number, locale: Locale) =>
-  formatNumber(value, locale, Number.isInteger(value) ? 0 : Math.min(3, String(step).split(".")[1]?.length ?? 0));
-// The no-break space keeps a number and its unit on one line.
-export const withUnit = (value: string, unit: string) => (unit === "" ? value : /^[%°/×]/.test(unit) ? value + unit : `${value}\u00A0${unit}`);
 // The `count` longest texts, longest first.
 export const longest = (texts: readonly string[], count: number) => [...new Set(texts)].sort((a, b) => b.length - a.length).slice(0, count);
 // The longest text a slider can show, so its label can keep room for it.

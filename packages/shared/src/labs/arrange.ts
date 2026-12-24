@@ -12,6 +12,9 @@ export type ArrangeGoal =
   | { readonly kind: "right"; readonly count: number }
   | { readonly kind: "all"; readonly maxChecks?: number };
 
+// How many cards must lie in place before the reader may press Check.
+export const ARRANGE_MIN = 3;
+
 const answers = (config: ArrangeConfig) =>
   config.mode === "order" ? config.items.map((_, i) => i) : config.items.map((item) => item.bin);
 
