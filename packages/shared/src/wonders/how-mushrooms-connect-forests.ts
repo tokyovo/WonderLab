@@ -33,6 +33,11 @@ export const howMushroomsConnectForests = defineWonder({
       { text: t("Find where a tree does better without paying a fungus", "Tìm nơi cây không cần trả đường cho nấm mà vẫn lớn hơn"), goal: { kind: "share", of: 1, atLeast: 0.75 } },
       { text: t("Make the fungus vanish without touching it", "Làm nấm biến mất mà không động vào nó"), goal: { kind: "gone", of: 2 } },
     ],
+    kids: [
+      { text: t("Help trees with fungus partners win", "Giúp những cây có bạn nấm thắng"), goal: { kind: "share", of: 0, atLeast: 0.6 } },
+      { text: t("Now let the trees on their own win", "Giờ để những cây sống một mình thắng"), goal: { kind: "share", of: 1, atLeast: 0.6 } },
+      { text: t("Make the fungus vanish", "Làm cho nấm biến mất"), goal: { kind: "gone", of: 2 } },
+    ],
   },
   story: [
     { icon: "🍄", title: t("A mushroom is like an apple", "Cây nấm giống như quả táo"), body: t("The mushroom you see is only the part that spreads spores, a bit like fruit. The rest of the fungus is a web of threads in the soil, thinner than a hair.", "Cây nấm bạn thấy chỉ là phần phát tán bào tử, hơi giống quả trên cây. Phần còn lại là mạng sợi trong đất, mảnh hơn cả sợi tóc.") },

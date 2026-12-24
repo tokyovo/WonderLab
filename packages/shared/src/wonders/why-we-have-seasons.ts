@@ -31,6 +31,11 @@ export const whyWeHaveSeasons = defineWonder({
       { text: t("Bring summer to Australia, in the south", "Mang mùa hè đến nước Úc ở nửa nam"), goal: { kind: "arc", arcs: [1, 4] } },
       { text: t("Find the days when Earth is closest to the Sun", "Tìm những ngày Trái Đất ở gần Mặt Trời nhất"), goal: { kind: "arc", arcs: [1] } },
     ],
+    kids: [
+      { text: t("Bring summer to the north", "Mang mùa hè đến nửa bắc"), goal: { kind: "arc", arcs: [0, 2] } },
+      { text: t("Now bring summer to the south", "Giờ mang mùa hè xuống nửa nam"), goal: { kind: "arc", arcs: [1, 4] } },
+      { text: t("Find where Earth is closest to the Sun", "Tìm chỗ Trái Đất ở gần Mặt Trời nhất"), goal: { kind: "arc", arcs: [1] } },
+    ],
   },
   story: [
     { icon: "🌍", title: t("Earth leans over", "Trái Đất nằm nghiêng"), body: t("Earth spins like a top, but it leans about 23 and a half degrees. All year long it leans the same way, as it goes around the Sun.", "Trái Đất quay như con quay, nhưng nghiêng khoảng 23 độ rưỡi. Suốt năm, khi đi quanh Mặt Trời, nó luôn nghiêng về cùng một hướng.") },

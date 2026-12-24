@@ -30,6 +30,11 @@ export const whatIsASolarEclipse = defineWonder({
       { text: t("Cover the whole Sun", "Che kín cả Mặt Trời"), goal: { kind: "arc", arcs: [0] } },
       { text: t("Now let Earth's shadow fall on the Moon", "Giờ hãy cho bóng Trái Đất phủ lên Mặt Trăng"), goal: { kind: "arc", arcs: [3] } },
     ],
+    kids: [
+      { text: t("Take a bite out of the Sun", "Cắn một miếng Mặt Trời"), goal: { kind: "arc", arcs: [1] } },
+      { text: t("Hide the Moon in Earth's shadow", "Giấu Mặt Trăng vào bóng Trái Đất"), goal: { kind: "arc", arcs: [3] } },
+      { text: t("Cover the whole Sun", "Che kín cả Mặt Trời"), goal: { kind: "arc", arcs: [0] } },
+    ],
   },
   story: [
     { icon: "🕶️", title: t("Protect your eyes!", "Bảo vệ đôi mắt!"), body: t("Never look at the Sun without proper eclipse glasses, even when it is partly covered. It can hurt your eyes forever. Sunglasses are not safe. Always watch with a grown-up.", "Tuyệt đối không nhìn Mặt Trời nếu không có kính xem nhật thực đạt chuẩn, kể cả khi nó bị che một phần. Mắt có thể hỏng vĩnh viễn. Kính râm không an toàn. Luôn xem cùng người lớn.") },

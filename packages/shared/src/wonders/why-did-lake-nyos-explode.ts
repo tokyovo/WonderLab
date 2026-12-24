@@ -34,6 +34,11 @@ export const whyDidLakeNyosExplode = defineWonder({
       { text: t("Hide 15 g of gas or more in calm water", "Giấu từ 15 g khí trở lên mà nước vẫn yên ả"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 15 }] } },
       { text: t("Bring water up to 20 m and keep it calm", "Đưa nước lên độ sâu 20 m mà vẫn yên ả"), goal: { kind: "band", index: 0, where: [{ slider: 0, max: 20 }] } },
     ],
+    kids: [
+      { text: t("Make the water fizz with bubbles", "Làm nước sủi bọt ào ào"), goal: { kind: "band", index: 2 } },
+      { text: t("Hide lots of gas in calm water", "Giấu thật nhiều khí mà nước vẫn yên ả"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 12 }] } },
+      { text: t("Bring water near the top. Keep it calm", "Đưa nước lên gần mặt hồ mà vẫn yên ả"), goal: { kind: "band", index: 0, where: [{ slider: 0, max: 60 }] } },
+    ],
   },
   story: [
     { icon: "🌋", title: t("Gas from below", "Khí từ lòng đất"), body: t("Lake Nyos in Cameroon fills an old volcano's crater. Carbon dioxide, the gas in fizzy drinks, seeps into the bottom. The weight of all the water above squeezes it, so it stays dissolved.", "Hồ Nyos ở Cameroon nằm trong miệng một núi lửa cũ. Khí carbon dioxide (khí cacbonic), thứ làm nước có ga sủi bọt, rỉ vào đáy hồ. Khối nước phía trên đè nặng nên khí cứ tan trong nước.") },

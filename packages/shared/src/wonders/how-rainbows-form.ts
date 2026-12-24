@@ -33,6 +33,11 @@ export const howRainbowsForm = defineWonder({
       { text: t("Make the color that a raindrop bends the most", "Tạo màu bị giọt mưa bẻ cong nhiều nhất"), goal: { kind: "landmark", index: 5 } },
       { text: t("Make a bright stripe between orange and green", "Tạo một dải thật sáng nằm giữa cam và lục"), goal: { kind: "landmark", index: 2, minStrength: 5 } },
     ],
+    kids: [
+      { text: t("Paint the red edge of the rainbow", "Tô mép đỏ của cầu vồng"), goal: { kind: "landmark", index: 0 } },
+      { text: t("Find the blue near the inside", "Tìm màu lam gần phía trong"), goal: { kind: "landmark", index: 4 } },
+      { text: t("Wiggle fast to make bright violet", "Rung thật nhanh để ra màu tím rực rỡ"), goal: { kind: "landmark", index: 5, minStrength: 4 } },
+    ],
   },
   story: [
     { icon: "🎨", title: t("White light hides colors", "Ánh sáng trắng giấu nhiều màu"), body: t("Sunlight looks white, but every rainbow color is mixed inside it. Each color wiggles at its own speed.", "Ánh nắng trông có vẻ trắng, nhưng mọi màu cầu vồng trộn lẫn trong đó. Mỗi màu rung nhanh chậm khác nhau.") },

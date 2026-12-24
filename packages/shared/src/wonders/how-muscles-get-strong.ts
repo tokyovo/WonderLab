@@ -31,9 +31,14 @@ export const howMusclesGetStrong = defineWonder({
       ],
     },
     missions: [
-      { text: t("Lift the heavy box", "Nhấc được thùng nặng"), goal: { kind: "band", index: 2 } },
+      { text: t("Lift the heavy box with fibers of 100 or thinner", "Nhấc thùng nặng bằng sợi cơ dày không quá 100"), goal: { kind: "band", index: 2, where: [{ slider: 1, max: 100 }] } },
       { text: t("Lift the box with the thinnest fibers (80)", "Nhấc thùng bằng những sợi cơ mảnh nhất (80)"), goal: { kind: "band", index: 2, where: [{ slider: 1, max: 80 }] } },
       { text: t("Hold an egg gently with the thickest fibers (140)", "Cầm trứng thật nhẹ bằng những sợi cơ dày nhất (140)"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 140 }] } },
+    ],
+    kids: [
+      { text: t("Hold an egg very, very gently", "Cầm quả trứng thật nhẹ nhàng"), goal: { kind: "band", index: 0 } },
+      { text: t("Lift the big, heavy box", "Nhấc chiếc thùng to và nặng"), goal: { kind: "band", index: 2 } },
+      { text: t("Lift the box with thin muscle threads", "Nhấc thùng bằng những sợi cơ thật mảnh"), goal: { kind: "band", index: 2, where: [{ slider: 1, max: 90 }] } },
     ],
   },
   story: [

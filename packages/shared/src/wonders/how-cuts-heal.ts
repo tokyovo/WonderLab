@@ -31,6 +31,11 @@ export const howCutsHeal = defineWonder({
       { text: t("Find when new skin closes a small cut", "Tìm lúc da mới khép kín vết đứt nhỏ"), goal: { kind: "find", index: 4 } },
       { text: t("The scab is long gone. When is the scar strongest?", "Vảy đã bong từ lâu. Khi nào vết sẹo chắc nhất?"), goal: { kind: "find", index: 5 } },
     ],
+    kids: [
+      { text: t("Find the net that stops the leak", "Tìm tấm lưới bịt chỗ chảy máu"), goal: { kind: "find", index: 1 } },
+      { text: t("Wait until new skin closes the gap", "Đợi đến lúc da mới khép kín"), goal: { kind: "find", index: 4 } },
+      { text: t("Find when the scar is strongest", "Tìm lúc vết sẹo chắc nhất"), goal: { kind: "find", index: 5 } },
+    ],
   },
   story: [
     { icon: "🕸️", title: t("First, plug the leak", "Trước hết, bịt chỗ chảy"), body: t("Tiny blood bits called platelets stick together. Then sticky threads trap blood cells like a fishing net. The clot dries into a scab.", "Những mảnh nhỏ trong máu gọi là tiểu cầu dính vào nhau. Rồi các sợi dính giữ tế bào máu lại như lưới bắt cá. Cục máu đông khô đi thành lớp vảy.") },

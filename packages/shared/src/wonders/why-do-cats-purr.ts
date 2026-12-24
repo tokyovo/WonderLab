@@ -29,6 +29,11 @@ export const whyDoCatsPurr = defineWonder({
       { text: t("Now talk like a grown-up", "Giờ hãy nói như người lớn"), goal: { kind: "landmark", index: 1 } },
       { text: t("You're a hungry cat: add a high cry, softly", "Bạn là mèo đói: thêm tiếng khóc cao, thật khẽ"), goal: { kind: "landmark", index: 2, maxStrength: 2 } },
     ],
+    kids: [
+      { text: t("Purr like a happy cat", "Kêu gừ gừ như chú mèo vui"), goal: { kind: "landmark", index: 0 } },
+      { text: t("Cry high, like a baby", "Khóc cao như em bé"), goal: { kind: "landmark", index: 2 } },
+      { text: t("Now cry very softly, like a hungry cat", "Giờ khóc thật khẽ, như mèo đói bụng"), goal: { kind: "landmark", index: 2, maxStrength: 2 } },
+    ],
   },
   story: [
     { icon: "🎚️", title: t("A very low sound", "Âm thanh rất trầm"), body: t("A cat's voice box flutters about 25 times a second. That is much lower than your voice. You can often feel a purr with your hand.", "Thanh quản của mèo rung khoảng 25 lần mỗi giây, trầm hơn giọng bạn nhiều. Áp nhẹ tay lên mình mèo, bạn thường thấy rung rung.") },

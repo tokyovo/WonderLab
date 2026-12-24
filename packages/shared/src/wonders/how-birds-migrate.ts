@@ -33,6 +33,11 @@ export const howBirdsMigrate = defineWonder({
       { text: t("Put the whole journey in order", "Xếp đúng cả chuyến đi"), goal: { kind: "all" } },
       { text: t("Plan the whole journey with only 2 checks", "Xếp đúng cả chuyến đi, chỉ kiểm tra tối đa 2 lần"), goal: { kind: "all", maxChecks: 2 } },
     ],
+    kids: [
+      { text: t("Find the right box for 2 cards", "Tìm đúng ô cho 2 thẻ"), goal: { kind: "right", count: 2 } },
+      { text: t("Get 4 cards in the right box", "Đặt đúng ô cho 4 thẻ"), goal: { kind: "right", count: 4 } },
+      { text: t("Take the bird all the way there", "Đưa chú chim bay tới nơi an toàn"), goal: { kind: "all" } },
+    ],
   },
   story: [
     { icon: "🏆", title: t("The record", "Kỷ lục"), body: t("In 2022 a young godwit called B6 flew from Alaska to Tasmania without landing. It took 11 days and covered 13,560 km. The bird was only a few months old!", "Năm 2022, một chú choắt non mang số B6 bay từ Alaska đến Tasmania không hạ cánh lần nào. Chuyến bay dài 11 ngày, 13.560 km. Khi ấy chú mới vài tháng tuổi!") },

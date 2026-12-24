@@ -33,9 +33,14 @@ export const howGeckosClimbWalls = defineWonder({
       ],
     },
     missions: [
-      { text: t("Stop the gecko from falling", "Giữ cho tắc kè khỏi rơi"), goal: { kind: "band", index: 1 } },
+      { text: t("Hold on with exactly two feet", "Bám tường bằng đúng hai chân"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 2, max: 2 }] } },
       { text: t("Hang on by just one foot", "Treo mình bằng đúng một chân"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 1 }] } },
       { text: t("Hold the mango too, with 100 hairs or fewer in every 10,000", "Giữ thêm quả xoài mà chỉ dùng tối đa 100 sợi trong mỗi 10.000"), goal: { kind: "band", index: 2, where: [{ slider: 1, max: 100 }] } },
+    ],
+    kids: [
+      { text: t("Hold on with just two feet", "Bám tường chỉ bằng hai chân"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 2, max: 2 }] } },
+      { text: t("Now hang on by one foot!", "Giờ treo mình bằng một chân thôi!"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 1 }] } },
+      { text: t("Help the gecko hold a mango too", "Giúp tắc kè giữ thêm một quả xoài"), goal: { kind: "band", index: 2 } },
     ],
   },
   story: [

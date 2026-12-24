@@ -32,6 +32,11 @@ export const whatDnaDoes = defineWonder({
       { text: t("Go all the way from recipe to protein", "Đi trọn đường từ công thức đến protein"), goal: { kind: "all" } },
       { text: t("Get every step right in 2 checks or fewer", "Xếp đúng hết với nhiều nhất 2 lần kiểm tra"), goal: { kind: "all", maxChecks: 2 } },
     ],
+    kids: [
+      { text: t("Find the right place for 2 cards", "Tìm đúng chỗ cho 2 thẻ"), goal: { kind: "right", count: 2 } },
+      { text: t("Put 4 steps where they belong", "Đặt 4 bước vào đúng chỗ của chúng"), goal: { kind: "right", count: 4 } },
+      { text: t("Follow the recipe right to the end", "Làm theo công thức cho đến cuối cùng"), goal: { kind: "all" } },
+    ],
   },
   story: [
     { icon: "🪜", title: t("A twisted ladder", "Chiếc thang xoắn"), body: t("DNA looks like a twisted ladder. Its steps use just four letters: A, T, C and G. A always holds hands with T, and C with G.", "DNA giống một chiếc thang xoắn. Các bậc thang chỉ dùng bốn chữ: A, T, C và G. A luôn nắm tay T, còn C nắm tay G.") },

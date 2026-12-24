@@ -33,6 +33,11 @@ export const tetLunarCalendar = defineWonder({
       { text: t("Make the Moon vanish and bring in Tết", "Làm trăng biến mất để gọi Tết về"), goal: { kind: "arc", arcs: [0] } },
       { text: t("Find the Kitchen Gods' day, a week before Tết", "Tìm ngày tiễn ông Công ông Táo, một tuần trước Tết"), goal: { kind: "arc", arcs: [6] } },
     ],
+    kids: [
+      { text: t("Make a big, round full Moon", "Tạo vầng trăng thật tròn"), goal: { kind: "arc", arcs: [4] } },
+      { text: t("Cut the Moon in half", "Làm trăng chỉ còn một nửa"), goal: { kind: "arc", arcs: [2, 6] } },
+      { text: t("Hide the Moon and bring in Tết", "Giấu Mặt Trăng đi để đón Tết"), goal: { kind: "arc", arcs: [0] } },
+    ],
   },
   story: [
     { icon: "🌑", title: t("Day one has no Moon", "Mùng Một không có trăng"), body: t("A lunar month starts on the day of the new Moon. So New Year's Eve is one of the darkest nights for stargazing.", "Tháng âm bắt đầu vào ngày trăng mới. Vì vậy đêm Giao thừa trời tối đen, các cụ hay nói “tối như đêm ba mươi”.") },

@@ -30,9 +30,14 @@ export const greatPyramid = defineWonder({
       ],
     },
     missions: [
-      { text: t("Get the stone moving with a big team", "Dùng một đội đông kéo tảng đá đi"), goal: { kind: "band", index: 1 } },
+      { text: t("Get a big team to move the stone up a ramp of 30% or steeper", "Dùng một đội đông kéo đá lên dốc từ 30% trở lên"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 30 }] } },
       { text: t("Move it with a small team, fewer than 25", "Kéo đá bằng đội nhỏ, chưa tới 25 người"), goal: { kind: "band", index: 0 } },
       { text: t("Use a small team on a ramp of 15% or steeper", "Dùng đội nhỏ trên đường dốc từ 15% trở lên"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 15 }] } },
+    ],
+    kids: [
+      { text: t("Get a big team to move the stone", "Gọi một đội thật đông kéo đá đi"), goal: { kind: "band", index: 1 } },
+      { text: t("Keep the ramp steep, but wet the sand", "Giữ đường thật dốc, tưới nước cho đá trượt"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 30 }, { slider: 1, min: 1 }] } },
+      { text: t("Now let a small team pull it", "Giờ để một đội nhỏ kéo thôi nhé"), goal: { kind: "band", index: 0 } },
     ],
   },
   story: [

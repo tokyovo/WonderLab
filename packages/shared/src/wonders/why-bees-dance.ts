@@ -38,6 +38,11 @@ export const whyBeesDance = defineWonder({
       { text: t("Lychee flowers: 2 km away, a quarter turn right of the Sun", "Hoa vải: cách 2 km, lệch phải một góc vuông so với Mặt Trời"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 2, max: 2 }, { slider: 1, min: 90, max: 90 }] } },
       { text: t("Coffee flowers: 3 km away, with the Sun right behind you", "Hoa cà phê: cách 3 km, bay sao cho Mặt Trời ở ngay sau lưng"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 3, max: 3 }, { slider: 1, min: 180, max: 180 }] } },
     ],
+    kids: [
+      { text: t("Send bees on a good trip toward the Sun", "Rủ ong bay khá xa về phía Mặt Trời"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: -15, max: 15 }] } },
+      { text: t("Now dance to the right for a good trip", "Giờ múa sang phải, rủ ong bay khá xa"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 60, max: 120 }] } },
+      { text: t("Dance to the left. Send them very far!", "Múa sang trái, rủ ong bay thật xa!"), goal: { kind: "band", index: 2, where: [{ slider: 1, min: -120, max: -60 }] } },
+    ],
   },
   story: [
     { icon: "8️⃣", title: t("A dance shaped like an 8", "Điệu nhảy hình số 8"), body: t("The bee runs forward, shaking her tail and buzzing. She circles back and runs again. The shaking part is the message. Longer shaking means farther flowers.", "Cô ong chạy tới, vừa lắc bụng vừa vo ve. Rồi cô vòng lại và chạy tiếp. Đoạn lắc chính là lời nhắn. Lắc càng lâu, hoa càng xa.") },

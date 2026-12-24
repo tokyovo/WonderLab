@@ -32,6 +32,11 @@ export const howFossilsForm = defineWonder({
       { text: t("Tell the whole story in order", "Kể trọn câu chuyện theo thứ tự"), goal: { kind: "all" } },
       { text: t("Get it all right in 2 checks or fewer", "Xếp đúng hết trong tối đa 2 lần kiểm tra"), goal: { kind: "all", maxChecks: 2 } },
     ],
+    kids: [
+      { text: t("Put 2 parts of the story in place", "Đặt đúng 2 đoạn của câu chuyện"), goal: { kind: "right", count: 2 } },
+      { text: t("Get 4 parts of the story right", "Xếp đúng 4 đoạn của câu chuyện"), goal: { kind: "right", count: 4 } },
+      { text: t("Tell the bone's whole story", "Kể trọn câu chuyện của khúc xương"), goal: { kind: "all" } },
+    ],
   },
   story: [
     { icon: "🍀", title: t("Fossils are lucky", "Hóa thạch rất may mắn"), body: t("Most living things rot away and leave nothing. To become a fossil, bones must be buried fast, before they fall apart. That is why mud, sand and water matter so much.", "Hầu hết sinh vật phân hủy hết, chẳng để lại gì. Muốn thành hóa thạch, xương phải được vùi nhanh trước khi rã ra. Vì thế bùn, cát và nước rất quan trọng.") },

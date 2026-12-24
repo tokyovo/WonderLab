@@ -38,6 +38,11 @@ export const whyStarsTwinkle = defineWonder({
       { text: t("Calm a star. Its dot must stay at width 1", "Làm ngôi sao đứng yên. Bề rộng vẫn phải là 1"), goal: { kind: "band", index: 0, where: [{ slider: 2, max: 1 }] } },
       { text: t("Get steady light low in the sky, in very wobbly air", "Có ánh sáng đều ở sát chân trời, giữa không khí xáo động mạnh"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 8 }, { slider: 1, min: 4 }] } },
     ],
+    kids: [
+      { text: t("Make the star flash wildly", "Làm ngôi sao chớp lia lịa"), goal: { kind: "band", index: 2 } },
+      { text: t("Fly into space to calm the light", "Bay lên vũ trụ cho ánh sáng đứng yên"), goal: { kind: "band", index: 0, where: [{ slider: 0, max: 0 }] } },
+      { text: t("Look low in the sky. Find steady light", "Nhìn sát chân trời, tìm đốm sáng đứng yên"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 8 }] } },
+    ],
   },
   story: [
     { icon: "🌊", title: t("Under a sea of air", "Dưới biển không khí"), body: t("We live at the bottom of a deep sea of air. Warm and cool bits swirl around in it, and each one bends light a tiny bit. We made up the score in the lab for this game. The idea is real: more wobbly air, more twinkle.", "Ta sống dưới đáy một biển không khí thật dày. Những luồng ấm và lạnh cuộn quanh nhau, và mỗi luồng bẻ cong ánh sáng một chút xíu. Điểm trong trò chơi là do chúng tôi tự đặt ra. Nhưng ý thì đúng: không khí càng xáo động, sao càng nhấp nháy.") },

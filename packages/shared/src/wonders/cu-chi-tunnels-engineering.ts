@@ -31,9 +31,14 @@ export const cuChiTunnelsEngineering = defineWonder({
       ],
     },
     missions: [
-      { text: t("Make the air fresh enough for everyone", "Làm cho không khí đủ thoáng"), goal: { kind: "band", index: 1 } },
+      { text: t("Go 8 m down or deeper and keep the air fresh enough", "Xuống sâu từ 8 m mà không khí vẫn đủ thoáng"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 8 }] } },
       { text: t("Ten people need shelter. Keep their air fresh", "Mười người cần chỗ trú. Giữ cho họ đủ không khí"), goal: { kind: "band", index: 1, where: [{ slider: 2, min: 10 }] } },
       { text: t("Go 10 m deep or more, with 4 air holes at most", "Xuống sâu từ 10 m, chỉ dùng tối đa 4 lỗ thông hơi"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 10 }, { slider: 1, max: 4 }] } },
+    ],
+    kids: [
+      { text: t("Open air holes until it's just fresh enough", "Mở thêm lỗ thông hơi cho vừa đủ thoáng"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 3 }] } },
+      { text: t("Dig deep down and keep the air fresh", "Đào thật sâu mà vẫn đủ thoáng"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 9 }] } },
+      { text: t("Fill the room with people. Keep it fresh", "Cho phòng đông kín người mà vẫn đủ thoáng"), goal: { kind: "band", index: 1, where: [{ slider: 2, min: 10 }] } },
     ],
   },
   story: [

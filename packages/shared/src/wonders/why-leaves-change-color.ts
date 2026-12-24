@@ -29,6 +29,11 @@ export const whyLeavesChangeColor = defineWonder({
       { text: t("Make the leaf pure gold", "Làm chiếc lá vàng rực"), goal: { kind: "stage", index: 0 } },
       { text: t("Find the least green that still hides all the yellow", "Tìm mức xanh ít nhất mà vẫn che kín màu vàng"), goal: { kind: "between", from: 30, to: 32 } },
     ],
+    kids: [
+      { text: t("Take green away until yellow peeks out", "Bớt màu xanh cho màu vàng ló ra"), goal: { kind: "stage", index: 1 } },
+      { text: t("Make the leaf pure gold", "Nhuộm chiếc lá vàng rực"), goal: { kind: "stage", index: 0 } },
+      { text: t("Hide the yellow with just a little green", "Che màu vàng chỉ bằng một chút màu xanh"), goal: { kind: "between", from: 30, to: 45 } },
+    ],
   },
   story: [
     { icon: "🟢", title: t("Green covers everything", "Màu xanh che hết"), body: t("Leaves use a green stuff called chlorophyll to catch sunlight. In summer there's so much of it that you can't see the other colors.", "Lá dùng chất diệp lục màu xanh để bắt ánh nắng. Mùa hè có nhiều diệp lục đến nỗi bạn không thấy được màu nào khác.") },

@@ -34,6 +34,11 @@ export const howFishSauceIsMade = defineWonder({
       { text: t("Help the germs that stand some salt fill half a barrel", "Giúp nhóm chịu hơi mặn chiếm nửa thùng"), goal: { kind: "share", of: 1, atLeast: 0.5 } },
       { text: t("Fill 95% of a barrel with salt lovers. You will need patience!", "Để nhóm ưa mặn chiếm 95% thùng. Phải kiên nhẫn đấy!"), goal: { kind: "share", of: 2, atLeast: 0.95 } },
     ],
+    kids: [
+      { text: t("Get rid of the germs that spoil fish", "Đuổi hết vi khuẩn làm cá thối"), goal: { kind: "gone", of: 0 } },
+      { text: t("Let salt lovers fill half the barrel", "Để nhóm ưa mặn chiếm nửa thùng"), goal: { kind: "share", of: 2, atLeast: 0.5 } },
+      { text: t("Wait until they fill nearly all of it", "Đợi đến khi chúng chiếm gần hết thùng"), goal: { kind: "share", of: 2, atLeast: 0.9 } },
+    ],
   },
   story: [
     { icon: "⛵", title: t("It starts at sea", "Bắt đầu từ ngoài khơi"), body: t("In Phú Quốc, anchovies meet the salt while the boat is still at sea. Salt pulls water out of the fish and stops most spoiling germs.", "Ở Phú Quốc, cá cơm được trộn muối ngay trên tàu. Muối rút nước trong cá ra và chặn hầu hết vi khuẩn gây thối.") },

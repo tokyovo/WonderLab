@@ -34,6 +34,11 @@ export const whyCoffeeWakesYouUp = defineWonder({
       { text: t("Awake for 16 hours, yet not feeling sleepy", "Đã thức 16 giờ mà vẫn thấy tỉnh"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 16 }] } },
       { text: t("Feel awake with no caffeine at all", "Thấy tỉnh táo mà không cần chút caffeine nào"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 100 }] } },
     ],
+    kids: [
+      { text: t("Make this grown-up very sleepy", "Làm người lớn này buồn ngủ díu mắt"), goal: { kind: "band", index: 2 } },
+      { text: t("Hide the sleepiness with caffeine", "Nhờ caffeine che cơn buồn ngủ đi"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 10 }] } },
+      { text: t("Use no caffeine, but feel wide awake", "Không cần caffeine mà vẫn tỉnh như sáo"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 100 }] } },
+    ],
   },
   story: [
     { icon: "⏳", title: t("Sleepiness piles up", "Cơn buồn ngủ chất dần lên"), body: t("While you are awake, your brain collects a chemical called adenosine. It lands in tiny parking spots on brain cells and says: slow down, time to rest.", "Khi bạn thức, một chất tên là adenosine dồn dần trong não. Nó đậu vào những chỗ nhỏ xíu trên tế bào não và nhắn: chậm lại nào, đến giờ nghỉ rồi.") },

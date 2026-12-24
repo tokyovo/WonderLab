@@ -32,6 +32,11 @@ export const whyYouSneeze = defineWonder({
       { text: t("Build the whole sneeze", "Lắp xong cả cú hắt xì"), goal: { kind: "all" } },
       { text: t("Build it with only one check", "Lắp xong chỉ với một lần kiểm tra"), goal: { kind: "all", maxChecks: 1 } },
     ],
+    kids: [
+      { text: t("Put 2 bits of the sneeze in place", "Đặt đúng 2 phần của cú hắt xì"), goal: { kind: "right", count: 2 } },
+      { text: t("Get 4 bits of the sneeze right", "Xếp đúng 4 phần của cú hắt xì"), goal: { kind: "right", count: 4 } },
+      { text: t("Build the whole sneeze. Achoo!", "Lắp xong cả cú hắt xì. Ắt xì!"), goal: { kind: "all" } },
+    ],
   },
   story: [
     { icon: "🧹", title: t("A broom made of air", "Cây chổi bằng không khí"), body: t("Your nose is the doorway for air. When something bothers its soft lining, a sneeze helps sweep it out.", "Mũi là cửa đón không khí vào. Khi có thứ gì làm khó chịu lớp lót mềm bên trong, cú hắt xì giúp quét nó ra ngoài.") },

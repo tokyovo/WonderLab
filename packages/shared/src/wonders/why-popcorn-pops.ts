@@ -29,6 +29,11 @@ export const whyPopcornPops = defineWonder({
       { text: t("Stop where water in a pot boils. Did it pop?", "Dừng ở độ nóng làm nước trong nồi sôi. Hạt nổ chưa?"), goal: { kind: "between", from: 95, to: 105 } },
       { text: t("Find the lowest heat that still pops it", "Tìm độ nóng thấp nhất vẫn làm hạt nổ"), goal: { kind: "between", from: 180, to: 180 } },
     ],
+    kids: [
+      { text: t("Heat the kernel until it pops", "Đun nóng đến khi hạt ngô nổ bụp"), goal: { kind: "stage", index: 3 } },
+      { text: t("Trap hot steam inside, but don't pop it", "Nhốt hơi nước trong vỏ, đừng để nổ"), goal: { kind: "stage", index: 1 } },
+      { text: t("Make it soft inside, just before the pop", "Làm ruột mềm dẻo, ngay trước lúc nổ"), goal: { kind: "stage", index: 2 } },
+    ],
   },
   story: [
     { icon: "💧", title: t("A secret drop", "Giọt nước bí mật"), body: t("Every good kernel hides a little water. When it heats up, the water wants to turn into steam, and steam needs far more room.", "Mỗi hạt ngô tốt đều giấu một chút nước. Khi nóng lên, nước muốn hóa thành hơi, mà hơi nước cần nhiều chỗ hơn hẳn.") },

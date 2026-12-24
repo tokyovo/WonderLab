@@ -32,6 +32,11 @@ export const whyDinosaursDisappeared = defineWonder({
       { text: t("Line up all 6 dominoes", "Xếp đúng cả 6 quân domino"), goal: { kind: "all" } },
       { text: t("Ask \"what caused this?\" and get all 6 in one check", "Tự hỏi “vì đâu mà thế?” và xếp đúng cả 6 chỉ với một lần kiểm tra"), goal: { kind: "all", maxChecks: 1 } },
     ],
+    kids: [
+      { text: t("Put 2 cards in the right spot", "Đặt đúng chỗ 2 thẻ"), goal: { kind: "right", count: 2 } },
+      { text: t("Get 4 cards in the right spot", "Đặt đúng chỗ 4 thẻ"), goal: { kind: "right", count: 4 } },
+      { text: t("Tell it all, from rock to bird", "Kể hết chuyện, từ tảng đá đến chú chim"), goal: { kind: "all" } },
+    ],
   },
   story: [
     { icon: "🍽️", title: t("Hunger went around the world", "Cơn đói lan khắp thế giới"), body: t("The blast was terrible nearby. Far away, the big trouble was darkness and cold. No light, no plants. No plants, no lunch.", "Gần nơi va chạm, vụ nổ thật khủng khiếp. Còn ở xa, tai họa lớn là bóng tối và giá lạnh. Không có nắng thì không có cây. Không có cây thì không có bữa trưa.") },

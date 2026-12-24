@@ -30,6 +30,11 @@ export const howMusicMakesSound = defineWonder({
       { text: t("Play the A for the orchestra, nice and loud", "Chơi thật to nốt La cho dàn nhạc"), goal: { kind: "landmark", index: 3, minStrength: 4 } },
       { text: t("The whole đàn bầu string shakes 131 times a second. Softly play half of it", "Cả dây đàn bầu rung 131 lần mỗi giây. Hãy chơi thật khẽ nửa dây"), goal: { kind: "landmark", index: 2, maxStrength: 2 } },
     ],
+    kids: [
+      { text: t("Play the whole đàn bầu string", "Gảy cả sợi dây đàn bầu"), goal: { kind: "landmark", index: 1 } },
+      { text: t("Now play only half the string", "Giờ chỉ gảy nửa sợi dây thôi"), goal: { kind: "landmark", index: 2 } },
+      { text: t("Play the orchestra's note nice and loud", "Chơi thật to nốt của dàn nhạc"), goal: { kind: "landmark", index: 3, minStrength: 4 } },
+    ],
   },
   story: [
     { icon: "🫨", title: t("Everything musical shakes", "Nhạc cụ nào cũng rung"), body: t("A string, a drum skin, the air in a flute: each one shakes. The shaking pushes the air, and a wave of tiny pushes travels to your ear.", "Dây đàn, mặt trống, không khí trong ống sáo: tất cả đều rung. Chúng đẩy không khí, và làn sóng những cú đẩy nhỏ ấy truyền tới tai bạn.") },

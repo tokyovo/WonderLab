@@ -33,6 +33,11 @@ export const howBigIsSpace = defineWonder({
       { text: t("Cross the big empty gap to the next star", "Vượt khoảng trống mênh mông đến ngôi sao kế tiếp"), goal: { kind: "find", index: 4 } },
       { text: t("Find light that left home 2.5 million years ago", "Tìm nơi ánh sáng đã lên đường từ 2,5 triệu năm trước"), goal: { kind: "find", index: 6 } },
     ],
+    kids: [
+      { text: t("Zoom out until you see all of Earth", "Lùi ra xa đến khi thấy cả Trái Đất"), goal: { kind: "find", index: 1 } },
+      { text: t("Keep going, all the way to the Sun", "Đi tiếp, đến tận Mặt Trời"), goal: { kind: "find", index: 3 } },
+      { text: t("Cross the big gap to the next star", "Vượt khoảng trống lớn đến ngôi sao kế tiếp"), goal: { kind: "find", index: 4 } },
+    ],
   },
   story: [
     { icon: "🔟", title: t("Each step is ten times", "Mỗi bước gấp mười lần"), body: t("One step on the zoom line makes everything ten times bigger. Seven steps take you from a child to a planet. That is how a short line can hold all of space.", "Mỗi bước trên thước làm mọi thứ lớn gấp mười lần. Chỉ bảy bước là đi từ một em bé đến cả hành tinh. Nhờ vậy một cây thước ngắn chứa được cả vũ trụ.") },

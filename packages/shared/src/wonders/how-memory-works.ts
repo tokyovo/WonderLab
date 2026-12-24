@@ -31,9 +31,14 @@ export const howMemoryWorks = defineWonder({
       ],
     },
     missions: [
-      { text: t("Let the memory fade away", "Để ký ức phai đi"), goal: { kind: "band", index: 0 } },
+      { text: t("Practice 4 times or more, yet let the memory fade away", "Ôn từ 4 lần trở lên mà ký ức vẫn phai đi"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 4 }] } },
       { text: t("Remember it well 3 days later", "Nhớ thật rõ sau 3 ngày"), goal: { kind: "band", index: 2, where: [{ slider: 0, min: 3 }] } },
       { text: t("Remember it a week later with only 3 practices", "Nhớ rõ sau một tuần mà chỉ ôn 3 lần"), goal: { kind: "band", index: 2, where: [{ slider: 0, min: 7 }, { slider: 1, max: 3 }] } },
+    ],
+    kids: [
+      { text: t("Practice more until you remember well", "Ôn thêm đến khi nhớ thật rõ"), goal: { kind: "band", index: 2, where: [{ slider: 1, min: 3 }] } },
+      { text: t("Wait a long, long time and forget", "Đợi thật lâu cho ký ức phai đi"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 20 }] } },
+      { text: t("Wait many days and still remember well", "Đợi nhiều ngày mà vẫn nhớ thật rõ"), goal: { kind: "band", index: 2, where: [{ slider: 0, min: 7 }] } },
     ],
   },
   story: [

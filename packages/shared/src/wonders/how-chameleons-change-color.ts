@@ -31,6 +31,11 @@ export const howChameleonsChangeColor = defineWonder({
       { text: t("A rival! Turn yellow and shine at 4 or more", "Có đối thủ! Chuyển sang vàng, sáng từ 4 trở lên"), goal: { kind: "landmark", index: 1, minStrength: 4 } },
       { text: t("You lost. Say “I give up”: calm crystals, darkest skin", "Bạn thua rồi. Hãy nói “tôi chịu thua”: tinh thể bình tĩnh, da tối nhất"), goal: { kind: "landmark", index: 0, maxStrength: 1 } },
     ],
+    kids: [
+      { text: t("Calm the chameleon down", "Dỗ chú tắc kè hoa bình tĩnh lại"), goal: { kind: "landmark", index: 0 } },
+      { text: t("Get it excited until it turns yellow", "Làm chú hăng lên, hóa màu vàng"), goal: { kind: "landmark", index: 1 } },
+      { text: t("Make it glow bright orange or red", "Cho da chú rực lên màu cam, đỏ"), goal: { kind: "landmark", index: 2, minStrength: 4 } },
+    ],
   },
   story: [
     { icon: "💎", title: t("Crystals, not paint", "Tinh thể, không phải sơn"), body: t("Under the skin sit cells full of crystals far too small to see. When they are close together, they bounce back blue light. Pull them apart, and they bounce back yellow or red.", "Dưới da có những tế bào chứa đầy tinh thể nhỏ đến mức không nhìn thấy. Khi ở sát nhau, chúng dội lại ánh sáng xanh lam. Khi giãn ra, chúng dội lại ánh vàng hoặc đỏ.") },

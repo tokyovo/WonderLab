@@ -33,6 +33,11 @@ export const theMoonKeepsOneFace = defineWonder({
       { text: t("Share the sunlight equally between both sides", "Chia đều nắng cho cả hai mặt"), goal: { kind: "arc", arcs: [2, 6] } },
       { text: t("Make it midnight in the middle of the far side", "Làm cho giữa mặt xa đúng nửa đêm"), goal: { kind: "arc", arcs: [4] } },
     ],
+    kids: [
+      { text: t("Light up the whole far side", "Cho mặt xa ngập tràn nắng"), goal: { kind: "arc", arcs: [0] } },
+      { text: t("Make the far side all dark", "Làm cho mặt xa tối hẳn"), goal: { kind: "arc", arcs: [4] } },
+      { text: t("Give both sides the same sunlight", "Chia nắng cho hai mặt bằng nhau"), goal: { kind: "arc", arcs: [2, 6] } },
+    ],
   },
   story: [
     { icon: "🙈", title: t("Hidden, not dark", "Khuất chứ không tối"), body: t("When we see no Moon at all, the far side is having a bright, sunny day. When our Moon is full, it is night over there.", "Khi ta không thấy trăng đâu cả, mặt xa đang là ban ngày đầy nắng. Khi ta thấy trăng tròn thì ở đó là ban đêm.") },

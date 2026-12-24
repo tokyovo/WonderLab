@@ -29,6 +29,11 @@ export const whyIceFloats = defineWonder({
       { text: t("Carry 10 penguins safely", "Chở an toàn 10 chú chim cánh cụt"), goal: { kind: "carry", count: 10, material: 0 } },
       { text: t("Carry 10 on the smallest ice you can", "Chở 10 chú trên tảng băng nhỏ nhất có thể"), goal: { kind: "carry", count: 10, material: 0, maxCubicMetres: 3 } },
     ],
+    kids: [
+      { text: t("Add penguins until the ice sinks", "Thêm chim cánh cụt đến khi băng chìm"), goal: { kind: "sink", material: 0 } },
+      { text: t("Give 5 penguins a safe ice ride", "Cho 5 chú chim đi tàu băng an toàn"), goal: { kind: "carry", count: 5, material: 0 } },
+      { text: t("Keep 10 penguins floating on ice", "Giữ 10 chú chim nổi trên tảng băng"), goal: { kind: "carry", count: 10, material: 0 } },
+    ],
   },
   story: [
     { icon: "🧊", title: t("Ice is roomy", "Băng có nhiều khoảng trống"), body: t("When water freezes, its tiny pieces line up in rings with gaps between them. The same water now takes up more space.", "Khi nước đóng băng, các hạt nước tí hon xếp thành vòng và chừa ra khoảng trống. Vẫn lượng nước đó nhưng giờ chiếm nhiều chỗ hơn.") },

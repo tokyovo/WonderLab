@@ -36,6 +36,11 @@ export const howYourHeartWorks = defineWonder({
       { text: t("Sit and read with a heart that beats 50 times or less", "Ngồi đọc sách với trái tim đập nhiều nhất 50 nhịp"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 50 }] } },
       { text: t("Run hard with 120 beats or fewer", "Chạy hết mình mà tim đập nhiều nhất 120 nhịp"), goal: { kind: "band", index: 3, where: [{ slider: 0, max: 120 }] } },
     ],
+    kids: [
+      { text: t("Pump enough blood for a busy walk", "Bơm vừa đủ máu để đi bộ nhanh"), goal: { kind: "band", index: 2 } },
+      { text: t("Now run as hard as you can", "Giờ thì chạy hết mình nào"), goal: { kind: "band", index: 3 } },
+      { text: t("Sit and read with a very slow heartbeat", "Ngồi đọc sách, cho tim đập thật chậm"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 50 }] } },
+    ],
   },
   story: [
     { icon: "✊", title: t("A pump as big as your fist", "Máy bơm to bằng nắm tay"), body: t("Your heart is a muscle about the size of your fist. It squeezes, and blood shoots out. It relaxes, and blood flows in. It does this about 100,000 times a day!", "Tim là một khối cơ to cỡ nắm tay bạn. Tim bóp lại thì máu phun ra. Tim giãn ra thì máu chảy vào. Mỗi ngày nó làm vậy khoảng 100.000 lần!") },

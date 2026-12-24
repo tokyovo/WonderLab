@@ -25,9 +25,14 @@ export const whyTheSunShines = defineWonder({
       ],
     },
     missions: [
-      { text: t("Make the bits race but never join", "Cho các hạt lao đi mà không ghép lại"), goal: { kind: "stage", index: 1 } },
+      { text: t("Heat the gas until the first few bits join", "Nung nóng đến khi vài hạt đầu tiên ghép lại"), goal: { kind: "stage", index: 2 } },
       { text: t("Make it as hot as the Sun's center", "Nung nóng bằng tâm Mặt Trời"), goal: { kind: "between", from: 15, to: 16 } },
       { text: t("Find the lowest heat that starts the first sparks", "Tìm mức nóng thấp nhất làm lóe những tia đầu tiên"), goal: { kind: "between", from: 7, to: 7.5 } },
+    ],
+    kids: [
+      { text: t("Heat the gas until first sparks fly", "Nung khí đến khi lóe những tia đầu tiên"), goal: { kind: "stage", index: 2 } },
+      { text: t("Light up a shining star", "Thắp sáng một ngôi sao"), goal: { kind: "stage", index: 3 } },
+      { text: t("Keep it hot, but let no bits join", "Giữ thật nóng mà không hạt nào ghép lại"), goal: { kind: "between", from: 3, to: 6.5 } },
     ],
   },
   story: [

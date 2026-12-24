@@ -34,6 +34,11 @@ export const whyWeGetGoosebumps = defineWonder({
       { text: t("Stay cosy with hair of 20 mm or less", "Vẫn ấm với bộ lông dài nhiều nhất 20 mm"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 20 }] } },
       { text: t("Hairs fully up, yet still cold: make human goosebumps", "Lông dựng hết cỡ mà vẫn lạnh: tạo da gà của người"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 100 }] } },
     ],
+    kids: [
+      { text: t("Make a cosy coat of air", "Mặc cho mèo chiếc áo không khí thật ấm"), goal: { kind: "band", index: 2 } },
+      { text: t("Lose the air and make it shiver", "Để lớp không khí bay mất, lạnh run"), goal: { kind: "band", index: 0 } },
+      { text: t("Raise the hairs high, but stay cold", "Cho lông dựng cao mà vẫn lạnh"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 80 }] } },
+    ],
   },
   story: [
     { icon: "💪", title: t("A tiny muscle for hairs", "Cơ tí hon kéo lông"), body: t("Tiny muscles sit beside the hairs in your skin. When you are cold, they squeeze. The hair stands up and the skin around it makes a little bump.", "Trong da có những cơ tí hon nằm cạnh sợi lông. Khi bạn lạnh, chúng co lại. Sợi lông dựng lên và da quanh đó nhô thành một nốt nhỏ.") },

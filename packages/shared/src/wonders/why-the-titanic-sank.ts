@@ -33,6 +33,11 @@ export const whyTheTitanicSank = defineWonder({
       { text: t("Flood 4 rooms, with the model no bigger than 3 m³. Still floating?", "Cho ngập 4 khoang, mô hình không quá 3 m³. Còn nổi không?"), goal: { kind: "carry", count: 4, material: 1, maxCubicMetres: 3 } },
       { text: t("Stay afloat with 8 flooded rooms at 3 m³. What must change?", "Vẫn nổi khi 8 khoang bị ngập, cỡ 3 m³. Phải đổi điều gì?"), goal: { kind: "carry", count: 8, maxCubicMetres: 3 } },
     ],
+    kids: [
+      { text: t("Flood rooms until the model sinks", "Cho nước vào khoang đến khi mô hình chìm"), goal: { kind: "sink" } },
+      { text: t("Flood 2 rooms, but stay afloat", "Cho nước vào 2 khoang mà vẫn nổi"), goal: { kind: "carry", count: 2 } },
+      { text: t("Flood 5 rooms and still stay afloat", "Cho nước vào 5 khoang mà vẫn chưa chìm"), goal: { kind: "carry", count: 5 } },
+    ],
   },
   story: [
     { icon: "🧱", title: t("Walls that hold back water", "Những bức vách chặn nước"), body: t("Walls called bulkheads split a ship into parts. If one part leaks, the wall stops the water there. The rest stays full of air and keeps the ship up.", "Các bức vách chia con tàu thành nhiều khoang. Một khoang bị rò thì vách giữ nước lại ở đó. Các khoang khác vẫn đầy không khí và giữ cho tàu nổi.") },

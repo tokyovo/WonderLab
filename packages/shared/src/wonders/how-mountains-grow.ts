@@ -32,9 +32,14 @@ export const howMountainsGrow = defineWonder({
       ],
     },
     missions: [
-      { text: t("Make the mountain grow", "Làm cho ngọn núi cao lên"), goal: { kind: "band", index: 2 } },
+      { text: t("Make the mountain grow while 5 mm or more wears away each year", "Làm núi cao lên dù mỗi năm bị bào mòn từ 5 mm"), goal: { kind: "band", index: 2, where: [{ slider: 1, min: 5 }] } },
       { text: t("Add 8,000 m, even with some rock worn away", "Thêm 8.000 m, dù đá vẫn bị bào mòn"), goal: { kind: "band", index: 3, where: [{ slider: 1, min: 1 }] } },
       { text: t("Push at 10 mm. Now stop it from getting taller", "Nâng lên 10 mm. Giờ làm núi ngừng cao thêm"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 10 }] } },
+    ],
+    kids: [
+      { text: t("Push up the land. Make the mountain grow", "Đẩy đất lên cho núi cao dần"), goal: { kind: "band", index: 2 } },
+      { text: t("Make it rain hard. Wear the mountain down", "Cho mưa thật lớn làm núi mòn đi"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 8 }] } },
+      { text: t("Grow it nearly as tall as Everest", "Nâng núi cao gần bằng đỉnh Everest"), goal: { kind: "band", index: 3 } },
     ],
   },
   story: [

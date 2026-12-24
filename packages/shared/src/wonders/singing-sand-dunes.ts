@@ -30,6 +30,11 @@ export const singingSandDunes = defineWonder({
       { text: t("Find the song of the dune", "Tìm bài ca của cồn cát"), goal: { kind: "landmark", index: 0 } },
       { text: t("Slide the most sand, but keep the dune's note", "Cho thật nhiều cát trượt mà vẫn giữ nốt của cồn cát"), goal: { kind: "landmark", index: 0, minStrength: 5 } },
     ],
+    kids: [
+      { text: t("Squeak like sand under your feet", "Kêu chít chít như cát dưới chân"), goal: { kind: "landmark", index: 3 } },
+      { text: t("Find the dune's deep song", "Tìm bài hát trầm của cồn cát"), goal: { kind: "landmark", index: 0 } },
+      { text: t("Slide lots of sand. Keep the dune singing", "Cho thật nhiều cát trượt mà cồn cát vẫn hát"), goal: { kind: "landmark", index: 0, minStrength: 4 } },
+    ],
   },
   story: [
     { icon: "🎢", title: t("It starts with a slide", "Bắt đầu từ cú trượt"), body: t("Wind piles sand up until the steep side gives way. A sheet of sand slides down, and the dune begins to hum. People can start it by sliding too.", "Gió dồn cát lên cao đến khi sườn dốc không giữ nổi. Cả lớp cát trượt xuống và cồn cát bắt đầu ngân vang. Người trượt xuống cũng làm nó hát được.") },

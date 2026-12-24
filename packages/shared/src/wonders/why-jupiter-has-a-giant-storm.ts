@@ -31,9 +31,14 @@ export const whyJupiterHasAGiantStorm = defineWonder({
       ],
     },
     missions: [
-      { text: t("Make the storm fade in under a year", "Làm cơn bão tan trước một năm"), goal: { kind: "band", index: 0 } },
+      { text: t("Use winds of 400 km/h or more, yet make the storm fade in under a year", "Dùng gió từ 400 km/h mà bão vẫn tan trước một năm"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 400 }] } },
       { text: t("Build a storm that lasts hundreds of years", "Tạo cơn bão kéo dài mấy trăm năm"), goal: { kind: "band", index: 3 } },
       { text: t("Use the weakest winds, yet live as long as a person", "Dùng gió yếu nhất mà bão vẫn sống bằng một đời người"), goal: { kind: "band", index: 2, where: [{ slider: 1, max: 100 }] } },
+    ],
+    kids: [
+      { text: t("Make the storm fade away fast", "Làm cơn bão tan thật nhanh"), goal: { kind: "band", index: 0 } },
+      { text: t("Make a storm that lives a person's lifetime", "Tạo cơn bão sống lâu bằng một đời người"), goal: { kind: "band", index: 2 } },
+      { text: t("Make a storm that lasts hundreds of years", "Tạo cơn bão kéo dài mấy trăm năm"), goal: { kind: "band", index: 3 } },
     ],
   },
   story: [

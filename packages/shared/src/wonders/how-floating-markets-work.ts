@@ -29,6 +29,11 @@ export const howFloatingMarketsWork = defineWonder({
       { text: t("Carry 10 loads to market without sinking", "Chở 10 sọt dứa ra chợ mà không chìm"), goal: { kind: "carry", count: 10 } },
       { text: t("Now carry 14 loads with only 2 m³ or less", "Giờ hãy chở 14 sọt mà chỉ dùng cỡ 2 m³ trở xuống"), goal: { kind: "carry", count: 14, maxCubicMetres: 2 } },
     ],
+    kids: [
+      { text: t("Load the solid log until it sinks", "Chất dứa lên khúc gỗ đặc cho đến khi chìm"), goal: { kind: "sink", material: 0 } },
+      { text: t("Carry 5 loads and stay afloat", "Chở 5 sọt dứa mà vẫn nổi"), goal: { kind: "carry", count: 5 } },
+      { text: t("Carry 10 loads in the hollow boat", "Chở 10 sọt dứa bằng ghe rỗng lòng"), goal: { kind: "carry", count: 10, material: 1 } },
+    ],
   },
   story: [
     { icon: "🛶", title: t("Why hollow wins", "Vì sao rỗng lại thắng"), body: t("A boat sinks into the river until it has pushed aside water that weighs as much as the boat and its load. A hollow boat is light, so it can take on much more.", "Ghe chìm xuống đến khi phần nước nó đẩy ra nặng bằng cả ghe lẫn hàng. Ghe rỗng thì nhẹ nên chở thêm được rất nhiều. Trò chơi dùng các con số làm tròn.") },

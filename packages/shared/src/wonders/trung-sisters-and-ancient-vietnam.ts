@@ -27,9 +27,14 @@ export const trungSistersAndAncientVietnam = defineWonder({
       ],
     },
     missions: [
-      { text: t("Sort 3 cards correctly", "Xếp đúng 3 thẻ"), goal: { kind: "right", count: 3 } },
+      { text: t("Sort 4 cards correctly", "Xếp đúng 4 thẻ"), goal: { kind: "right", count: 4 } },
       { text: t("Sort all 6 cards correctly", "Xếp đúng cả 6 thẻ"), goal: { kind: "all" } },
       { text: t("Be a careful reader: all 6 right on your first check", "Đọc thật kỹ: đúng cả 6 ngay lần kiểm tra đầu tiên"), goal: { kind: "all", maxChecks: 1 } },
+    ],
+    kids: [
+      { text: t("Put 3 cards in the right basket", "Bỏ 3 thẻ vào đúng giỏ"), goal: { kind: "right", count: 3 } },
+      { text: t("Now sort 5 cards correctly", "Giờ xếp đúng 5 thẻ nhé"), goal: { kind: "right", count: 5 } },
+      { text: t("Tell every old record from a legend", "Phân biệt hết chuyện sử với truyền thuyết"), goal: { kind: "all" } },
     ],
   },
   story: [

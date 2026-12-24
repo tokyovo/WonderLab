@@ -27,9 +27,14 @@ export const howYouTasteFood = defineWonder({
       ],
     },
     missions: [
-      { text: t("Send at least 3 cards to the right helper", "Đưa đúng ít nhất 3 thẻ về đúng trợ thủ"), goal: { kind: "right", count: 3 } },
+      { text: t("Send at least 4 cards to the right helper", "Đưa ít nhất 4 thẻ về đúng trợ thủ"), goal: { kind: "right", count: 4 } },
       { text: t("Sort all 6 cards", "Xếp đúng cả 6 thẻ"), goal: { kind: "all" } },
       { text: t("Sort all 6 with only one check", "Xếp đúng cả 6 chỉ với một lần kiểm tra"), goal: { kind: "all", maxChecks: 1 } },
+    ],
+    kids: [
+      { text: t("Send 2 foods to the right helper", "Đưa 2 món đến đúng bạn giúp việc"), goal: { kind: "right", count: 2 } },
+      { text: t("Match 4 cards with their helper", "Ghép đúng 4 thẻ với bạn giúp việc"), goal: { kind: "right", count: 4 } },
+      { text: t("Match them all. Mint is tricky!", "Ghép đúng hết. Coi chừng bạc hà nhé!"), goal: { kind: "all" } },
     ],
   },
   story: [

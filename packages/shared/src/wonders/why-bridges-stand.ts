@@ -31,9 +31,14 @@ export const whyBridgesStand = defineWonder({
       ],
     },
     missions: [
-      { text: t("Make a firm bridge", "Làm một cây cầu vững chắc"), goal: { kind: "band", index: 0 } },
+      { text: t("Make a bridge that stays firm under 3 children or more", "Làm cây cầu vẫn vững khi có từ 3 bạn đứng trên"), goal: { kind: "band", index: 0, where: [{ slider: 2, min: 3 }] } },
       { text: t("Keep it firm over a gap of 5 meters or more", "Giữ cầu vững khi hai trụ cách nhau từ 5 mét"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 5 }] } },
       { text: t("Hold 4 children on a plank of 4 cm or thinner", "Đỡ 4 bạn trên tấm ván dày không quá 4 cm"), goal: { kind: "band", index: 0, where: [{ slider: 1, max: 4 }, { slider: 2, min: 4 }] } },
+    ],
+    kids: [
+      { text: t("Make the bridge nice and firm", "Làm cây cầu thật vững chắc"), goal: { kind: "band", index: 0 } },
+      { text: t("Let five children stand on it safely", "Cho năm bạn đứng lên mà cầu vẫn vững"), goal: { kind: "band", index: 0, where: [{ slider: 2, min: 5 }] } },
+      { text: t("Hold all five over a wide gap", "Đỡ cả năm bạn khi hai trụ cách xa"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 5 }, { slider: 2, min: 5 }] } },
     ],
   },
   story: [

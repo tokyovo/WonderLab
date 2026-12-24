@@ -16,9 +16,14 @@ export const howDoRocketsLaunch = defineWonder({
     engine: "launch",
     config: { gravity: 9.81, payloadKg: 12_000, spaceKm: 100 },
     missions: [
-      { text: t("Get off the ground", "Rời khỏi mặt đất"), goal: { kind: "liftoff" } },
+      { text: t("Load so much fuel that the rocket can't take off", "Chất nhiều nhiên liệu đến mức tên lửa không cất cánh nổi"), goal: { kind: "stuck" } },
       { text: t("Cross the edge of space at 100 km", "Vượt ranh giới vũ trụ ở 100 km"), goal: { kind: "reach", km: 100 } },
       { text: t("Reach space with only 4 parts", "Tới vũ trụ chỉ với 4 bộ phận"), goal: { kind: "reach", km: 100, maxParts: 4 } },
+    ],
+    kids: [
+      { text: t("Add fuel until it's too heavy to fly", "Thêm nhiên liệu đến khi nặng quá, hết bay"), goal: { kind: "stuck" } },
+      { text: t("Add an engine and fly higher", "Thêm động cơ để bay cao hơn"), goal: { kind: "reach", km: 60 } },
+      { text: t("Fly all the way to space", "Bay lên tận vũ trụ"), goal: { kind: "reach", km: 100 } },
     ],
   },
   story: [

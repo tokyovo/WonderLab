@@ -31,6 +31,11 @@ export const whyDoEarthquakesHappen = defineWonder({
       { text: t("Rock the 10-floor block", "Làm tòa nhà 10 tầng lắc lư"), goal: { kind: "landmark", index: 1 } },
       { text: t("Rock the tallest tower with the gentlest push", "Làm tháp cao nhất lắc lư chỉ bằng cú đẩy nhẹ nhất"), goal: { kind: "landmark", index: 0, maxStrength: 1 } },
     ],
+    kids: [
+      { text: t("Rattle the little house", "Làm ngôi nhà nhỏ rung bần bật"), goal: { kind: "landmark", index: 3 } },
+      { text: t("Rock the very tall tower", "Làm tòa tháp thật cao lắc lư"), goal: { kind: "landmark", index: 0 } },
+      { text: t("Rock the tower with a gentle push", "Đẩy nhẹ thôi mà tháp cao vẫn lắc"), goal: { kind: "landmark", index: 0, maxStrength: 2 } },
+    ],
   },
   story: [
     { icon: "🧩", title: t("A cracked shell", "Lớp vỏ nứt"), body: t("Earth's hard outside is split into giant pieces called plates. They creep along about as fast as your fingernails grow.", "Lớp vỏ cứng của Trái Đất vỡ thành những mảnh khổng lồ gọi là mảng kiến tạo. Chúng nhích đi chậm như móng tay bạn mọc.") },

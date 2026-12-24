@@ -34,6 +34,11 @@ export const howEvolutionWorks = defineWonder({
       { text: t("Find the woods where dark moths vanish", "Tìm khu rừng khiến bướm sẫm biến mất"), goal: { kind: "gone", of: 1 } },
       { text: t("Bright moths lay the most eggs. Let them win!", "Bướm sặc sỡ đẻ nhiều trứng nhất. Hãy giúp chúng thắng!"), goal: { kind: "share", of: 2, atLeast: 0.75 } },
     ],
+    kids: [
+      { text: t("Help the dark moths win", "Giúp đàn bướm sẫm thắng"), goal: { kind: "share", of: 1, atLeast: 0.7 } },
+      { text: t("Make the dark moths disappear", "Làm đàn bướm sẫm biến mất"), goal: { kind: "gone", of: 1 } },
+      { text: t("Now let the bright moths win", "Giờ hãy để đàn bướm sặc sỡ thắng"), goal: { kind: "share", of: 2, atLeast: 0.6 } },
+    ],
   },
   story: [
     { icon: "🎲", title: t("Everyone is a bit different", "Mỗi con mỗi khác"), body: t("In every group of animals, some are paler, faster or bigger. Many of these differences pass from parents to young. New ones appear now and then by chance.", "Trong đàn nào cũng có con nhạt hơn, nhanh hơn hay to hơn. Nhiều nét khác nhau ấy được truyền từ bố mẹ sang con. Thỉnh thoảng lại có nét mới xuất hiện do tình cờ.") },

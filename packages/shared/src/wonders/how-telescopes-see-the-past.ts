@@ -34,6 +34,11 @@ export const howTelescopesSeeThePast = defineWonder({
       { text: t("Find light that left after the dinosaurs died out", "Tìm ánh sáng lên đường sau khi khủng long tuyệt chủng"), goal: { kind: "find", index: 6 } },
       { text: t("Find light that set off only minutes ago", "Tìm ánh sáng mới lên đường vài phút trước"), goal: { kind: "find", index: 1 } },
     ],
+    kids: [
+      { text: t("Visit the nearest star after the Sun", "Ghé ngôi sao gần nhất sau Mặt Trời"), goal: { kind: "find", index: 3 } },
+      { text: t("Come home to light from our Sun", "Quay về với ánh sáng của Mặt Trời"), goal: { kind: "find", index: 1 } },
+      { text: t("Find the oldest light of all", "Tìm ánh sáng già nhất trong tất cả"), goal: { kind: "find", index: 7 } },
+    ],
   },
   story: [
     { icon: "💌", title: t("Light is a letter", "Ánh sáng là một lá thư"), body: t("Light needs time to travel, like a letter in the post. When it lands in your eye, it shows how things were on the day it was sent.", "Ánh sáng cần thời gian để đi, giống như lá thư gửi bưu điện. Khi tới mắt bạn, nó kể chuyện của ngày nó được gửi đi.") },

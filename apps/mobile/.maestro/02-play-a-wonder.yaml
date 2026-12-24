@@ -30,7 +30,7 @@ tags:
 - tapOn:
     id: "play-next"
 
-# Play: two engines and two tanks win all three missions.
+# Play: two engines and two tanks win the second and third missions.
 - extendedWaitUntil:
     visible:
       id: "play-step-1"

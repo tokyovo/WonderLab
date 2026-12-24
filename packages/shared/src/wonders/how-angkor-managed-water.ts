@@ -30,9 +30,14 @@ export const howAngkorManagedWater = defineWonder({
       ],
     },
     missions: [
-      { text: t("Bring water to the rice at a good speed", "Đưa nước về ruộng lúa với tốc độ vừa phải"), goal: { kind: "band", index: 1 } },
+      { text: t("Fill the canal 2 m deep or more and keep the speed just right", "Cho nước sâu từ 2 m mà tốc độ vẫn vừa đẹp"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 2 }] } },
       { text: t("Dry year: the water is only 0.5 m deep. Keep it moving", "Năm hạn: nước chỉ sâu 0,5 m. Giữ cho nước vẫn chảy"), goal: { kind: "band", index: 1, where: [{ slider: 1, max: 0.5 }] } },
       { text: t("Flood year: water 3.5 m deep or more. Save the banks", "Năm lũ: nước sâu từ 3,5 m. Hãy giữ lấy bờ kênh"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 3.5 }] } },
+    ],
+    kids: [
+      { text: t("Make the water rush too fast", "Làm nước chảy ào ào, nhanh quá mức"), goal: { kind: "band", index: 2 } },
+      { text: t("Make a steeper canal, but keep it just right", "Đào kênh dốc hơn mà nước vẫn vừa đẹp"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 10 }] } },
+      { text: t("Fill the canal deep, but keep it gentle", "Cho nước thật sâu mà vẫn chảy vừa đẹp"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 3 }] } },
     ],
   },
   story: [

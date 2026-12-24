@@ -34,9 +34,14 @@ export const howAirplanesStayUp = defineWonder({
       ],
     },
     missions: [
-      { text: t("Make the plane climb", "Làm máy bay bay lên"), goal: { kind: "band", index: 2 } },
+      { text: t("Make the plane climb at 120 km/h or slower", "Làm máy bay bay lên ở tốc độ không quá 120 km/h"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 120 }] } },
       { text: t("Fly level at 200 km/h or faster", "Bay ngang ở tốc độ từ 200 km/h trở lên"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 200 }] } },
       { text: t("Fly level at only 100 km/h or slower", "Bay ngang mà chỉ bay 100 km/h hoặc chậm hơn"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 100 }] } },
+    ],
+    kids: [
+      { text: t("Make the plane climb up, up, up", "Cho máy bay bay vút lên cao"), goal: { kind: "band", index: 2 } },
+      { text: t("Fly straight and level", "Bay thật thẳng, không lên cũng không xuống"), goal: { kind: "band", index: 1 } },
+      { text: t("Fly slowly, but stay level", "Bay chầm chậm mà vẫn thật thẳng"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 120 }] } },
     ],
   },
   story: [

@@ -27,9 +27,14 @@ export const whyYouYawn = defineWonder({
       ],
     },
     missions: [
-      { text: t("Put at least 3 clues in the right box", "Đặt đúng ít nhất 3 manh mối"), goal: { kind: "right", count: 3 } },
+      { text: t("Put at least 4 clues in the right box", "Đặt đúng ít nhất 4 manh mối"), goal: { kind: "right", count: 4 } },
       { text: t("Sort all 6 clues", "Xếp đúng cả 6 manh mối"), goal: { kind: "all" } },
       { text: t("Crack the whole case in 2 checks or fewer", "Phá xong cả vụ với nhiều nhất 2 lần kiểm tra"), goal: { kind: "all", maxChecks: 2 } },
+    ],
+    kids: [
+      { text: t("Put 2 cards in the right basket", "Bỏ 2 thẻ vào đúng giỏ"), goal: { kind: "right", count: 2 } },
+      { text: t("Sort 4 yawn cards correctly", "Xếp đúng 4 thẻ về cái ngáp"), goal: { kind: "right", count: 4 } },
+      { text: t("Sort them all. Try not to yawn!", "Xếp đúng hết. Đừng ngáp nhé!"), goal: { kind: "all" } },
     ],
   },
   story: [

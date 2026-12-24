@@ -32,6 +32,11 @@ export const howMapsGotBetter = defineWonder({
       { text: t("Put all 6 ideas in order", "Xếp đúng cả 6 ý tưởng"), goal: { kind: "all" } },
       { text: t("Get all 6 right with only 2 checks", "Xếp đúng cả 6, chỉ kiểm tra tối đa 2 lần"), goal: { kind: "all", maxChecks: 2 } },
     ],
+    kids: [
+      { text: t("Put 2 maps where they belong", "Đặt 2 tấm thẻ vào đúng chỗ"), goal: { kind: "right", count: 2 } },
+      { text: t("Now place 4 cards correctly", "Giờ đặt đúng 4 tấm thẻ nhé"), goal: { kind: "right", count: 4 } },
+      { text: t("Go from the oldest map to the newest", "Đi từ bản đồ xưa nhất đến mới nhất"), goal: { kind: "all" } },
+    ],
   },
   story: [
     { icon: "📍", title: t("Two numbers for every place", "Hai con số cho mỗi nơi"), body: t("One number says how far north or south you are. That is latitude. The other says how far east or west. That is longitude. With both, anyone can find the same spot.", "Một số cho biết bạn ở xa về phía bắc hay nam bao nhiêu. Đó là vĩ độ. Số kia cho biết về phía đông hay tây. Đó là kinh độ. Có cả hai, ai cũng tìm ra đúng chỗ.") },

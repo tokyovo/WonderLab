@@ -27,9 +27,14 @@ export const howSeedsTravel = defineWonder({
       ],
     },
     missions: [
-      { text: t("Send 3 seeds on the right ride", "Cho 3 loại hạt đi đúng chuyến"), goal: { kind: "right", count: 3 } },
+      { text: t("Send 4 seeds on the right ride", "Cho 4 loại hạt đi đúng chuyến"), goal: { kind: "right", count: 4 } },
       { text: t("Get all 6 seeds on their way", "Đưa cả 6 loại hạt lên đường"), goal: { kind: "all" } },
       { text: t("Read the clues and get all 6 right on your first check", "Đọc kỹ gợi ý, đúng cả 6 ngay lần kiểm tra đầu tiên"), goal: { kind: "all", maxChecks: 1 } },
+    ],
+    kids: [
+      { text: t("Give 2 seeds the right ride", "Cho 2 loại hạt đi đúng chuyến"), goal: { kind: "right", count: 2 } },
+      { text: t("Send 4 seeds the right way", "Tiễn 4 loại hạt đi đúng đường"), goal: { kind: "right", count: 4 } },
+      { text: t("Help every seed find its ride", "Giúp mọi hạt tìm đúng chuyến đi"), goal: { kind: "all" } },
     ],
   },
   story: [

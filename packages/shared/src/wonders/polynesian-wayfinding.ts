@@ -27,9 +27,14 @@ export const polynesianWayfinding = defineWonder({
       ],
     },
     missions: [
-      { text: t("Put 3 clues in the right place", "Xếp đúng 3 dấu hiệu"), goal: { kind: "right", count: 3 } },
+      { text: t("Put 4 clues in the right place", "Xếp đúng 4 dấu hiệu"), goal: { kind: "right", count: 4 } },
       { text: t("Put all 6 clues in the right place", "Xếp đúng cả 6 dấu hiệu"), goal: { kind: "all" } },
       { text: t("Get all 6 right on your very first check", "Xếp đúng cả 6 ngay lần kiểm tra đầu tiên"), goal: { kind: "all", maxChecks: 1 } },
+    ],
+    kids: [
+      { text: t("Put 3 clues in the right basket", "Bỏ 3 dấu hiệu vào đúng giỏ"), goal: { kind: "right", count: 3 } },
+      { text: t("Read 5 clues the right way", "Đọc đúng 5 dấu hiệu trên biển"), goal: { kind: "right", count: 5 } },
+      { text: t("Sort every clue and find the island", "Xếp đúng hết để tìm ra hòn đảo"), goal: { kind: "all" } },
     ],
   },
   story: [

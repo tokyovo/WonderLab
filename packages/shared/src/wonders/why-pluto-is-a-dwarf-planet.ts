@@ -27,9 +27,14 @@ export const whyPlutoIsADwarfPlanet = defineWonder({
       ],
     },
     missions: [
-      { text: t("Sort at least 3 worlds correctly", "Xếp đúng ít nhất 3 thiên thể"), goal: { kind: "right", count: 3 } },
+      { text: t("Sort at least 4 worlds correctly", "Xếp đúng ít nhất 4 thiên thể"), goal: { kind: "right", count: 4 } },
       { text: t("Sort all 6 worlds correctly", "Xếp đúng cả 6 thiên thể"), goal: { kind: "all" } },
       { text: t("Read the clues and get all 6 in one check", "Đọc kỹ manh mối và đúng cả 6 ngay lần kiểm tra đầu"), goal: { kind: "all", maxChecks: 1 } },
+    ],
+    kids: [
+      { text: t("Find the right home for 2 worlds", "Tìm đúng nhà cho 2 thiên thể"), goal: { kind: "right", count: 2 } },
+      { text: t("Sort 4 worlds into the right basket", "Xếp 4 thiên thể vào đúng giỏ"), goal: { kind: "right", count: 4 } },
+      { text: t("Sort them all. Where does Pluto go?", "Xếp đúng hết. Sao Diêm Vương ở đâu nhỉ?"), goal: { kind: "all" } },
     ],
   },
   story: [

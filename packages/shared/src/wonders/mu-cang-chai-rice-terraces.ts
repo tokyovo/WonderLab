@@ -31,9 +31,14 @@ export const muCangChaiRiceTerraces = defineWonder({
       ],
     },
     missions: [
-      { text: t("Give the rice just enough water", "Cho lúa vừa đủ nước"), goal: { kind: "band", index: 1 } },
+      { text: t("Open the gap all the way, yet give the rice just enough water", "Mở khe thoát nước hết cỡ mà lúa vẫn vừa đủ nước"), goal: { kind: "band", index: 1, where: [{ slider: 2, min: 5 }] } },
       { text: t("Dry days: the stream gives 2 or less. Keep the rice happy", "Ngày khô: suối chỉ còn mức 2 trở xuống. Giữ cho lúa tươi tốt"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 2 }] } },
       { text: t("Storm! The stream is at 10 and the mud is fully stirred. Save the wall", "Mưa to! Suối ở mức 10, bùn đã bừa kỹ mức 5. Hãy cứu bờ ruộng"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 10 }, { slider: 1, min: 5 }] } },
+    ],
+    kids: [
+      { text: t("Stir the mud until the rice is happy", "Bừa bùn thật nhuyễn cho lúa tươi tốt"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 3 }] } },
+      { text: t("Use only a little water. Keep rice happy", "Suối ít nước thôi mà lúa vẫn tươi tốt"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 2 }] } },
+      { text: t("Let the stream rush in. Keep rice happy", "Suối chảy ào vào mà lúa vẫn tươi tốt"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 8 }] } },
     ],
   },
   story: [

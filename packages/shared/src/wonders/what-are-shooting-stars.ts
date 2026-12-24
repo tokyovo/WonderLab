@@ -32,9 +32,14 @@ export const whatAreShootingStars = defineWonder({
       ],
     },
     missions: [
-      { text: t("Make a strong flash", "Tạo một cú lóe sáng thật mạnh"), goal: { kind: "band", index: 1 } },
+      { text: t("Make a strong flash with a rock of 2 mm or less", "Tạo cú lóe sáng mạnh bằng mẩu đá không quá 2 mm"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 2 }] } },
       { text: t("Match a speeding car with a slow rock, under 30 km/s", "Mạnh bằng ô tô phóng nhanh, với mẩu đá chậm dưới 30 km/s"), goal: { kind: "band", index: 2, where: [{ slider: 1, max: 29 }] } },
       { text: t("Match a speeding car with a rock of 5 mm or less", "Mạnh bằng ô tô phóng nhanh, với mẩu đá không quá 5 mm"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 5 }] } },
+    ],
+    kids: [
+      { text: t("Make a strong flash in the sky", "Làm bầu trời lóe sáng thật mạnh"), goal: { kind: "band", index: 1 } },
+      { text: t("Make it as strong as a speeding car", "Làm nó mạnh bằng ô tô đang phóng nhanh"), goal: { kind: "band", index: 2 } },
+      { text: t("Make a strong flash with a tiny rock", "Làm lóe sáng mạnh bằng hòn đá tí hon"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 2 }] } },
     ],
   },
   story: [

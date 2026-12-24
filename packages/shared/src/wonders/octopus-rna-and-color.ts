@@ -32,6 +32,11 @@ export const octopusRnaAndColor = defineWonder({
       { text: t("Put all 6 steps in order", "Xếp đúng cả 6 bước"), goal: { kind: "all" } },
       { text: t("Get all 6 right with only 2 checks", "Xếp đúng cả 6 bước mà chỉ kiểm tra tối đa 2 lần"), goal: { kind: "all", maxChecks: 2 } },
     ],
+    kids: [
+      { text: t("Put 2 steps in the right box", "Đặt 2 bước vào đúng ô"), goal: { kind: "right", count: 2 } },
+      { text: t("Get 4 steps of the trick right", "Xếp đúng 4 bước của trò biến hình"), goal: { kind: "right", count: 4 } },
+      { text: t("Hide the octopus, then bring it back", "Giúp bạch tuộc trốn rồi hiện ra lại"), goal: { kind: "all" } },
+    ],
   },
   story: [
     { icon: "🟤", title: t("Pull to show, relax to hide", "Kéo là hiện, thả là ẩn"), body: t("Each color bag has a ring of muscles. When they pull, the bag opens wide and you see its color. When they relax, it shrinks to a dot.", "Mỗi túi màu có một vòng cơ bao quanh. Khi cơ kéo, túi mở rộng và ta thấy màu. Khi cơ thả lỏng, túi co lại thành một chấm.") },

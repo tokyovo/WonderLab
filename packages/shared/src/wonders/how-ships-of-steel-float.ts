@@ -28,9 +28,14 @@ export const howShipsOfSteelFloat = defineWonder({
       start: { material: 1, cubicMetres: 3, cargo: 1 },
     },
     missions: [
-      { text: t("Drop the solid steel block in. What happens?", "Thả khối thép đặc xuống nước. Chuyện gì xảy ra?"), goal: { kind: "sink", material: 0 } },
+      { text: t("Overload the thin steel hull until it sinks", "Chất hàng lên vỏ thép mỏng cho đến khi chìm"), goal: { kind: "sink", material: 3 } },
       { text: t("Now make a thick steel box float with 4 crates", "Giờ cho hộp thép dày nổi khi chở 4 thùng hàng"), goal: { kind: "carry", count: 4, material: 2 } },
       { text: t("Carry 14 crates on 3 m³ or less. Which one can do it?", "Chở 14 thùng hàng với cỡ không quá 3 m³. Loại nào làm được?"), goal: { kind: "carry", count: 14, maxCubicMetres: 3 } },
+    ],
+    kids: [
+      { text: t("Drop in the solid steel. Watch it sink", "Thả khối thép đặc xuống xem nó chìm"), goal: { kind: "sink", material: 0 } },
+      { text: t("Float the thick steel box with 2 crates", "Cho hộp thép dày chở 2 thùng mà vẫn nổi"), goal: { kind: "carry", count: 2, material: 2 } },
+      { text: t("Carry 10 crates in the thin steel hull", "Chở 10 thùng bằng vỏ thép mỏng"), goal: { kind: "carry", count: 10, material: 3 } },
     ],
   },
   story: [

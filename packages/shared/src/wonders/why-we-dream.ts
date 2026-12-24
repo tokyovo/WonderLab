@@ -28,7 +28,12 @@ export const whyWeDream = defineWonder({
     missions: [
       { text: t("Make the slow, tall waves of deep sleep", "Tạo sóng chậm và cao của giấc ngủ sâu"), goal: { kind: "landmark", index: 0, minStrength: 4 } },
       { text: t("Calm an awake brain until it relaxes", "Làm bộ não đang thức dịu xuống, thư giãn"), goal: { kind: "landmark", index: 2 } },
-      { text: t("Make dream waves: quick like an awake brain, but low", "Tạo sóng của giấc mơ: nhanh như lúc thức, nhưng thấp"), goal: { kind: "landmark", index: 3, maxStrength: 2 } },
+      { text: t("The sleeper's eyes dart about: a dream! Make those waves, as low as they go", "Mắt người ngủ đảo qua đảo lại: đang mơ! Tạo sóng ấy, thấp hết mức"), goal: { kind: "landmark", index: 3, maxStrength: 1 } },
+    ],
+    kids: [
+      { text: t("Make the slow waves of deep sleep", "Tạo sóng thật chậm của giấc ngủ sâu"), goal: { kind: "landmark", index: 0 } },
+      { text: t("Relax the brain, but stay awake", "Cho não thư giãn mà vẫn còn thức"), goal: { kind: "landmark", index: 2 } },
+      { text: t("Make dream waves: quick and very low", "Tạo sóng giấc mơ: thật nhanh, thật thấp"), goal: { kind: "landmark", index: 3, maxStrength: 1 } },
     ],
   },
   story: [

@@ -27,9 +27,14 @@ export const livingOnTheSpaceStation = defineWonder({
       ],
     },
     missions: [
-      { text: t("Sort at least 3 jobs correctly", "Xếp đúng ít nhất 3 việc"), goal: { kind: "right", count: 3 } },
+      { text: t("Sort at least 4 jobs correctly", "Xếp đúng ít nhất 4 việc"), goal: { kind: "right", count: 4 } },
       { text: t("Sort all 6 jobs", "Xếp đúng cả 6 việc"), goal: { kind: "all" } },
       { text: t("Get all 6 right on your first check", "Đúng cả 6 việc ngay lần kiểm tra đầu"), goal: { kind: "all", maxChecks: 1 } },
+    ],
+    kids: [
+      { text: t("Help the astronaut with 2 jobs", "Giúp phi hành gia làm đúng 2 việc"), goal: { kind: "right", count: 2 } },
+      { text: t("Find what 4 jobs need", "Tìm đúng thứ cần cho 4 việc"), goal: { kind: "right", count: 4 } },
+      { text: t("Finish every job on the station", "Làm đúng hết mọi việc trên trạm"), goal: { kind: "all" } },
     ],
   },
   story: [

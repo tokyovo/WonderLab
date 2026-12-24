@@ -35,6 +35,11 @@ export const howGermsSpread = defineWonder({
       { text: t("Clear every germ off the hands", "Làm sạch hết vi trùng trên tay"), goal: { kind: "gone", of: 0 } },
       { text: t("Clean hands are not enough. Make 95% of everything clean", "Chỉ sạch tay thì chưa đủ. Hãy làm sạch 95% mọi thứ"), goal: { kind: "share", of: 2, atLeast: 0.95 } },
     ],
+    kids: [
+      { text: t("Skip washing. Watch hand germs spread", "Thử không rửa tay, xem vi trùng sinh sôi"), goal: { kind: "share", of: 0, atLeast: 0.45 } },
+      { text: t("Wash every germ off the hands", "Rửa sạch hết vi trùng trên tay"), goal: { kind: "gone", of: 0 } },
+      { text: t("Clean nearly everything, even the toys", "Làm sạch gần hết, cả đồ chơi nữa"), goal: { kind: "share", of: 2, atLeast: 0.9 } },
+    ],
   },
   story: [
     { icon: "🚪", title: t("Germs hitch a ride", "Vi trùng đi nhờ"), body: t("Germs are too small to see. Many travel in tiny drops from coughs and sneezes. Others ride from a hand to a door handle, then to the next hand.", "Vi trùng nhỏ đến mức mắt không thấy. Nhiều loại đi theo giọt nhỏ li ti khi ta ho, hắt hơi. Loại khác đi từ bàn tay sang tay nắm cửa, rồi sang bàn tay kế tiếp.") },

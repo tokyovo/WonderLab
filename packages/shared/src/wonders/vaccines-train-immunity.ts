@@ -35,6 +35,11 @@ export const vaccinesTrainImmunity = defineWonder({
       { text: t("Pick training that lets spiky germs take over", "Chọn bài tập khiến vi trùng gai chiếm gần hết chỗ"), goal: { kind: "share", of: 1, atLeast: 0.9 } },
       { text: t("Leave almost nobody but defenders", "Làm sao để gần như chỉ còn chiến binh bảo vệ"), goal: { kind: "share", of: 2, atLeast: 0.95 } },
     ],
+    kids: [
+      { text: t("Clear away every round germ", "Dọn sạch mọi vi trùng tròn"), goal: { kind: "gone", of: 0 } },
+      { text: t("Let the spiky germs fill nearly everything", "Để vi trùng gai chiếm gần hết chỗ"), goal: { kind: "share", of: 1, atLeast: 0.9 } },
+      { text: t("Clear out both kinds of germs", "Dọn sạch cả hai loại vi trùng"), goal: { kind: "share", of: 2, atLeast: 1 } },
+    ],
   },
   story: [
     { icon: "🔎", title: t("The first meeting is slow", "Lần đầu gặp thì chậm"), body: t("When a new germ arrives, your body needs time to make defenders that fit it. While it learns, you can get sick. The germs and numbers in our lab are made up.", "Khi một vi trùng lạ đến, cơ thể cần thời gian tạo ra chiến binh vừa khớp với nó. Trong lúc đó, bạn có thể bị ốm. Vi trùng và các con số trong phòng thí nghiệm này đều là tưởng tượng.") },

@@ -45,6 +45,11 @@ export const howYourStomachDigests = defineWonder({
       { text: t("Wake the cutter and snip the egg protein", "Đánh thức chiếc kéo để cắt protein của trứng"), goal: { kind: "result", index: 1 } },
       { text: t("Spit is working on rice. Add one thing to stop it", "Nước bọt đang xử lý cơm. Thêm một thứ để nó ngừng lại"), goal: { kind: "result", index: 2 } },
     ],
+    kids: [
+      { text: t("Turn rice into sugar with spit", "Nhờ nước bọt biến cơm thành đường"), goal: { kind: "result", index: 0 } },
+      { text: t("Wake the sleepy cutter with acid", "Đánh thức chiếc kéo bằng acid"), goal: { kind: "result", index: 8 } },
+      { text: t("Snip the egg into pieces", "Cắt trứng thành từng mảnh nhỏ"), goal: { kind: "result", index: 1 } },
+    ],
   },
   story: [
     { icon: "👄", title: t("It starts in your mouth", "Bắt đầu từ trong miệng"), body: t("Teeth crush food into small bits. Spit has a helper that begins to turn starchy foods, like rice, into sugars. The helper stops when it meets stomach acid.", "Răng nghiền thức ăn thành mẩu nhỏ. Nước bọt có một trợ thủ bắt đầu biến tinh bột, như cơm, thành đường. Gặp acid dạ dày thì trợ thủ ấy ngừng việc.") },

@@ -32,9 +32,14 @@ export const whyIsTheOceanBlue = defineWonder({
       ],
     },
     missions: [
-      { text: t("Make the red fish look dark", "Làm chú cá đỏ trông sẫm đen"), goal: { kind: "band", index: 2 } },
-      { text: t("Go where there is mostly blue light left", "Đến nơi hầu như chỉ còn ánh xanh lam"), goal: { kind: "band", index: 3 } },
+      { text: t("Make the fish look dark when it is 5 m away or closer", "Làm cá trông sẫm đen khi cách bạn không quá 5 m"), goal: { kind: "band", index: 2, where: [{ slider: 1, max: 5 }] } },
+      { text: t("Find mostly blue light without going deeper than 50 m", "Tìm nơi hầu như chỉ còn ánh xanh lam mà không lặn quá 50 m"), goal: { kind: "band", index: 3, where: [{ slider: 0, max: 50 }] } },
       { text: t("Make the fish look dark without going deeper than 4 m", "Làm cá sẫm đen mà không lặn sâu quá 4 m"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 4 }] } },
+    ],
+    kids: [
+      { text: t("Make the red fish look dark", "Làm chú cá đỏ trông sẫm đen"), goal: { kind: "band", index: 2 } },
+      { text: t("Dive deep down into the blue light", "Lặn sâu xuống vùng chỉ còn ánh xanh"), goal: { kind: "band", index: 3, where: [{ slider: 0, min: 40 }] } },
+      { text: t("Stay near the top. Make the fish dark", "Ở gần mặt nước mà cá vẫn sẫm đen"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 8 }] } },
     ],
   },
   story: [

@@ -31,6 +31,11 @@ export const whyBreadRises = defineWonder({
       { text: t("Bake it all the way through", "Nướng cho bánh chín hẳn bên trong"), goal: { kind: "stage", index: 5 } },
       { text: t("Find the yeast's favorite: just cooler than your body", "Tìm độ ấm men thích nhất: mát hơn cơ thể bạn một chút"), goal: { kind: "between", from: 30, to: 35 } },
     ],
+    kids: [
+      { text: t("Puff up the dough", "Làm cho cục bột phồng lên"), goal: { kind: "stage", index: 2 } },
+      { text: t("Bake it into real bread", "Nướng thành ổ bánh mì thật"), goal: { kind: "stage", index: 5 } },
+      { text: t("Kill the yeast, but stop before it's bread", "Làm men chết, nhưng dừng trước khi thành bánh"), goal: { kind: "stage", index: 4 } },
+    ],
   },
   story: [
     { icon: "🦠", title: t("Tiny living helpers", "Những người thợ tí hon"), body: t("Yeast is a fungus, a cousin of mushrooms. Each yeast is a single cell, far too small to see. It eats sugar and gives off a gas called carbon dioxide.", "Men nở là một loại nấm, họ hàng với nấm ta ăn. Mỗi con men chỉ là một tế bào, nhỏ đến mức mắt không thấy. Nó ăn đường và nhả ra khí carbon dioxide (khí cacbonic).") },

@@ -31,9 +31,14 @@ export const howYourEyesSee = defineWonder({
       ],
     },
     missions: [
-      { text: t("Let in far too much light", "Cho thật nhiều ánh sáng lọt vào đến chói mắt"), goal: { kind: "band", index: 2 } },
+      { text: t("Dazzle the eye with light at 5 or less", "Làm mắt bị chói khi ánh sáng chỉ từ 5 trở xuống"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 5 }] } },
       { text: t("Set the light to 40 and make it just right", "Đặt ánh sáng ở mức 40 mà vẫn vừa đẹp"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 40 }] } },
       { text: t("Now set the light to 1 and still see well", "Giờ đặt ánh sáng ở mức 1 mà vẫn nhìn rõ"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 1 }] } },
+    ],
+    kids: [
+      { text: t("Turn the light up until the eye squints", "Tăng đèn sáng đến khi mắt phải nheo"), goal: { kind: "band", index: 2, where: [{ slider: 0, min: 20 }] } },
+      { text: t("Help the eye see well in the dark", "Giúp mắt nhìn rõ trong bóng tối"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 5 }] } },
+      { text: t("Make it very bright. Keep the eye happy", "Bật đèn thật sáng mà mắt không chói"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 30 }] } },
     ],
   },
   story: [

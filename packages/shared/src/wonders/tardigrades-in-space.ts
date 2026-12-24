@@ -30,6 +30,11 @@ export const tardigradesInSpace = defineWonder({
       { text: t("Dry it until it pulls in its legs", "Làm khô đến khi chú rụt chân vào"), goal: { kind: "stage", index: 1 } },
       { text: t("Get it ready for the trip into space", "Chuẩn bị cho chú sẵn sàng bay vào vũ trụ"), goal: { kind: "stage", index: 0 } },
     ],
+    kids: [
+      { text: t("Wake it up for a walk", "Đánh thức chú dậy đi dạo"), goal: { kind: "stage", index: 3 } },
+      { text: t("Make it pull in its head and legs", "Làm chú rụt đầu và chân vào"), goal: { kind: "stage", index: 1 } },
+      { text: t("Dry it up for its trip to space", "Làm chú khô queo để bay vào vũ trụ"), goal: { kind: "stage", index: 0 } },
+    ],
   },
   story: [
     { icon: "🌿", title: t("A bear in the moss", "Chú gấu trong đám rêu"), body: t("Water bears are smaller than a grain of rice, with eight stubby legs. They live in thin films of water on moss and soil.", "Gấu nước nhỏ hơn hạt gạo và có tám cái chân ngắn ngủn. Chúng sống trong lớp nước mỏng trên rêu và đất.") },

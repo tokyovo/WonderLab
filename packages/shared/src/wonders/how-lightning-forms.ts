@@ -34,6 +34,11 @@ export const howLightningForms = defineWonder({
       { text: t("Make a flash with ice at 5 or less", "Tạo tia chớp khi hạt băng chỉ từ 5 trở xuống"), goal: { kind: "band", index: 2, where: [{ slider: 1, max: 5 }] } },
       { text: t("Wind is at 10. Keep the cloud quiet anyway", "Gió ở mức 10. Vẫn giữ cho đám mây yên ắng"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 10 }] } },
     ],
+    kids: [
+      { text: t("Fill the cloud with ice, but make no flash", "Cho mây thật nhiều băng, nhưng chưa lóe sáng"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 8 }] } },
+      { text: t("Make a giant flash of lightning", "Tạo một tia chớp khổng lồ"), goal: { kind: "band", index: 2 } },
+      { text: t("Blow a strong wind, but keep the cloud quiet", "Cho gió thổi mạnh mà mây vẫn yên ắng"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 8 }] } },
+    ],
   },
   story: [
     { icon: "🧊", title: t("Bump, bump, bump", "Va, va, va"), body: t("Wind carries tiny ice crystals up. Heavier soft hail sinks or hangs still. They bump, and charge moves from one to the other, like when a balloon rubs your hair. Our lab keeps it simple.", "Gió đưa những tinh thể băng nhỏ xíu lên cao. Hạt mưa đá mềm nặng hơn nên rơi xuống hoặc lơ lửng. Chúng va nhau và truyền điện cho nhau, như khi cọ bóng bay vào tóc. Trò chơi này đã làm đơn giản đi.") },
