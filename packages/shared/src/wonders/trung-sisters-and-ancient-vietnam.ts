@@ -36,6 +36,12 @@ export const trungSistersAndAncientVietnam = defineWonder({
       { text: t("Now sort 5 cards correctly", "Giờ xếp đúng 5 thẻ nhé"), goal: { kind: "right", count: 5 } },
       { text: t("Tell every old record from a legend", "Phân biệt hết chuyện sử với truyền thuyết"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [null, null, 0, null, 0, null], checks: 1 },
+      null,
+      { slots: [0, 1, 0, 1, 0, 1], checks: 1 },
+    ],
   },
   story: [
     { icon: "🌾", title: t("Two sisters stand up", "Hai chị em đứng lên"), body: t("Long ago, the Han Empire ruled the Red River Delta. Its governor, Tô Định, is remembered as greedy and harsh. In the year 40, Trưng Trắc and her younger sister Trưng Nhị led the people to drive him out.", "Ngày xưa, nhà Hán cai trị vùng châu thổ sông Hồng. Sử Việt chép Thái thú Tô Định tham lam, tàn bạo. Năm 40, Trưng Trắc cùng em gái Trưng Nhị dẫn dắt người dân nổi dậy, đuổi ông ta đi.") },

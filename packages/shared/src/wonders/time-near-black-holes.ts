@@ -41,6 +41,12 @@ export const timeNearBlackHoles = defineWonder({
       { text: t("Do it again, very near the black hole", "Làm lại lần nữa, sát bên hố đen"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 5 }] } },
       { text: t("Make home wait three days or more", "Để cả nhà đợi ba ngày trở lên"), goal: { kind: "band", index: 2 } },
     ],
+    shots: [
+      null,
+      { values: [1, 12] },
+      null,
+      { values: [2, 2] },
+    ],
   },
   story: [
     { icon: "⏳", title: t("Gravity slows clocks", "Lực hấp dẫn hãm đồng hồ"), body: t("Where gravity is stronger, time goes slower. Near a black hole gravity is so strong that the difference becomes huge.", "Nơi nào lực hấp dẫn mạnh hơn, thời gian trôi chậm hơn. Gần hố đen, lực hấp dẫn mạnh đến nỗi sự chênh lệch trở nên khổng lồ.") },

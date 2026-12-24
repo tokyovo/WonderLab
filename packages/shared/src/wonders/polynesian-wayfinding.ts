@@ -36,6 +36,12 @@ export const polynesianWayfinding = defineWonder({
       { text: t("Read 5 clues the right way", "Đọc đúng 5 dấu hiệu trên biển"), goal: { kind: "right", count: 5 } },
       { text: t("Sort every clue and find the island", "Xếp đúng hết để tìm ra hòn đảo"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [null, null, 0, null, null, null], checks: 1 },
+      { slots: [null, 1, null, 1, null, 1], checks: 1 },
+      null,
+    ],
   },
   story: [
     { icon: "✨", title: t("A compass made of stars", "La bàn bằng sao"), body: t("Each star comes up at its own place on the horizon. Navigators learned those places by heart. When one star climbed too high, they steered by the next one coming up there.", "Mỗi ngôi sao mọc ở một chỗ riêng nơi chân trời. Người dẫn đường học thuộc những chỗ ấy. Khi một ngôi sao lên quá cao, họ nhìn theo ngôi sao kế tiếp mọc ở đó.") },

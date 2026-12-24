@@ -33,6 +33,12 @@ export const phoBrothChemistry = defineWonder({
       { text: t("Simmer it gently and keep it clear", "Ninh lăn tăn cho nước thật trong"), goal: { kind: "stage", index: 2 } },
       { text: t("Warm the jelly until it just melts", "Làm ấm đến khi thạch vừa chớm tan"), goal: { kind: "between", from: 34, to: 42 } },
     ],
+    shots: [
+      null,
+      { value: 10 },
+      { value: 37 },
+      { value: 100 },
+    ],
   },
   story: [
     { icon: "🦴", title: t("Ropes in the bones", "Dây thừng trong xương"), body: t("Bones hold collagen, which is built like tiny twisted ropes. Hours of gentle heat untwist them into long strands of gelatin.", "Xương có collagen, giống những sợi dây thừng tí hon xoắn chặt. Ninh nhỏ lửa nhiều giờ, chúng bung ra thành những sợi gelatin dài.") },

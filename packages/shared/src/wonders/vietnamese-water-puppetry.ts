@@ -40,6 +40,12 @@ export const vietnameseWaterPuppetry = defineWonder({
       { text: t("Swing it so wildly that water splashes", "Quay thật mạnh cho nước bắn tung tóe"), goal: { kind: "band", index: 2 } },
       { text: t("Move your hand a little. Make it dance", "Tay chỉ đẩy nhẹ mà rối vẫn múa"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 10 }] } },
     ],
+    shots: [
+      { values: [20, 4, 50] },
+      { values: [20, 3, 20] },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "🎋", title: t("A lever under the pond", "Đòn bẩy dưới mặt ao"), body: t("The back hand holds the pole still and the front hand pushes. The far end swings much farther than the hands. Simple puppets use poles about 3 or 4 meters long.", "Tay sau giữ yên cây sào, tay trước đẩy. Đầu sào bên kia quay đi xa hơn tay nhiều lần. Những con rối đơn giản dùng sào dài khoảng 3 đến 4 mét.") },

@@ -39,6 +39,12 @@ export const whyWeSleep = defineWonder({
       { text: t("Give a short night. Make the child yawn", "Cho ngủ ít thôi, để bạn nhỏ ngáp dài"), goal: { kind: "band", index: 1, where: [{ slider: 1, max: 7 }] } },
       { text: t("Stay up long, but still want to play", "Thức thật lâu mà vẫn còn muốn chơi"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 8 }] } },
     ],
+    shots: [
+      null,
+      null,
+      null,
+      { values: [2, 10] },
+    ],
   },
   story: [
     { icon: "⏳", title: t("Two clocks, one bedtime", "Hai chiếc đồng hồ"), body: t("One clock counts how long you've been awake. The other follows day and night, and light helps to set it. When both say “sleep”, your eyes get heavy.", "Một chiếc đếm xem bạn đã thức bao lâu. Chiếc kia chạy theo ngày và đêm, nhờ ánh sáng chỉnh giờ. Khi cả hai cùng báo “ngủ thôi”, mắt bạn díp lại.") },

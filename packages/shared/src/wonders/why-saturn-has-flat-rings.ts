@@ -41,6 +41,12 @@ export const whySaturnHasFlatRings = defineWonder({
       { text: t("Squash them as thin as a house", "Ép vành đai mỏng như một ngôi nhà"), goal: { kind: "band", index: 0 } },
       { text: t("Go around slowly. Keep the rings that thin", "Bay vòng thật chậm mà vành đai vẫn mỏng thế"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 12 }] } },
     ],
+    shots: [
+      null,
+      { values: [6, 10] },
+      { values: [1, 10] },
+      { values: [5, 6] },
+    ],
   },
   story: [
     { icon: "🧊", title: t("Not one solid hoop", "Không phải một chiếc vòng liền"), body: t("The rings are countless pieces of ice. Some are like dust and some are as big as a house. Each one circles Saturn by itself.", "Vành đai gồm vô số mẩu băng. Có mẩu nhỏ như bụi, có mẩu to bằng ngôi nhà. Mẩu nào cũng tự bay quanh Sao Thổ.") },

@@ -40,6 +40,12 @@ export const dongSonBronzeDrums = defineWonder({
       { text: t("Make a metal harder than copper", "Tạo ra kim loại cứng hơn đồng"), goal: { kind: "result", index: 3 } },
       { text: t("Make a drum that won't dent", "Làm chiếc trống đánh không móp"), goal: { kind: "result", index: 6 } },
     ],
+    shots: [
+      null,
+      { added: [0, 4] },
+      { added: [0, 1, 2, 4] },
+      null,
+    ],
   },
   story: [
     { icon: "🔬", title: t("Why the mix is hard", "Vì sao pha vào lại cứng"), body: t("In pure copper, rows of tiny bits slide past each other, so it bends. Bits of tin are bigger. They get in the way and stop the sliding.", "Trong đồng nguyên chất, các hàng hạt tí hon dễ trượt qua nhau nên đồng dễ cong. Hạt thiếc to hơn. Chúng chen vào giữa, chặn các hàng không cho trượt.") },

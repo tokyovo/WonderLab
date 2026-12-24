@@ -41,12 +41,18 @@ export const howMountainsGrow = defineWonder({
       { text: t("Make it rain hard. Wear the mountain down", "Cho mưa thật lớn làm núi mòn đi"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 8 }] } },
       { text: t("Grow it nearly as tall as Everest", "Nâng núi cao gần bằng đỉnh Everest"), goal: { kind: "band", index: 3 } },
     ],
+    shots: [
+      null,
+      { values: [10, 0] },
+      { values: [5, 5] },
+      null,
+    ],
   },
   story: [
     { icon: "🧩", title: t("Giant puzzle pieces", "Những mảnh ghép khổng lồ"), body: t("Earth's outer shell is broken into huge plates. They move only a few centimeters a year, about as slowly as your nails grow. But they never get tired.", "Lớp vỏ ngoài của Trái Đất vỡ thành những mảng khổng lồ. Mỗi năm chúng chỉ đi vài centimét, chậm như móng tay bạn mọc. Nhưng chúng không bao giờ biết mệt.") },
     { icon: "🏔️", title: t("Crunch!", "Ép vào nhau!"), body: t("About 50 million years ago, India began to push into Asia. Neither would sink, so the land crumpled and piled up. That made the Himalayas, and the push still goes on today.", "Khoảng 50 triệu năm trước, Ấn Độ bắt đầu húc vào châu Á. Không bên nào chịu chìm, nên đất đá nhăn lại và chồng lên nhau. Dãy Himalaya ra đời, và đến nay vẫn còn bị ép.") },
     { icon: "🌧️", title: t("Rain is a sculptor", "Mưa là nhà điêu khắc"), body: t("Rain, ice and rivers scrape mountains down while plates push them up. If the two are equal, the height stays the same. Our lab keeps the speeds steady. Real mountains speed up and slow down.", "Mưa, băng và sông bào mòn núi, trong khi các mảng nâng núi lên. Hai bên bằng nhau thì độ cao giữ nguyên. Trò chơi giữ tốc độ đều đều. Núi thật có lúc nhanh, lúc chậm.") },
-    { icon: "🇻🇳", title: t("The roof of Indochina", "Nóc nhà Đông Dương"), body: t("Fansipan in Lào Cai is 3,147 meters high. Its rocks are more than 200 million years old, far older than the Himalayas. The great push that built the Himalayas helped lift it higher.", "Đỉnh Fansipan ở Lào Cai cao 3.147 mét. Đá ở đây hơn 200 triệu năm tuổi, già hơn dãy Himalaya rất nhiều. Cú ép lớn tạo nên Himalaya cũng góp phần nâng Fansipan lên cao.") },
+    { icon: "⛰️", title: t("The roof of Indochina", "Nóc nhà Đông Dương"), body: t("Fansipan in Lào Cai is 3,147 meters high. Its rocks are more than 200 million years old, far older than the Himalayas. The great push that built the Himalayas helped lift it higher.", "Đỉnh Fansipan ở Lào Cai cao 3.147 mét. Đá ở đây hơn 200 triệu năm tuổi, già hơn dãy Himalaya rất nhiều. Cú ép lớn tạo nên Himalaya cũng góp phần nâng Fansipan lên cao.") },
   ],
   prove: [
     {

@@ -39,6 +39,12 @@ export const whyDoKnucklesCrack = defineWonder({
       { text: t("Pull hard, but keep it quiet", "Kéo thật mạnh mà khớp vẫn im lặng"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 8 }] } },
       { text: t("Find the smallest pull that still pops", "Tìm cú kéo nhẹ nhất vẫn kêu “rắc”"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 6 }] } },
     ],
+    shots: [
+      null,
+      { values: [8, 20] },
+      { values: [7, 10] },
+      null,
+    ],
   },
   story: [
     { icon: "💧", title: t("A bag of slippery juice", "Chiếc túi đựng chất trơn"), body: t("Where two finger bones meet, a small bag holds slippery liquid. Gas hides in the liquid, just like in fizzy water.", "Chỗ hai xương ngón tay gặp nhau có một túi nhỏ chứa chất lỏng trơn. Khí ẩn trong chất lỏng ấy, giống như trong nước có ga.") },

@@ -46,6 +46,12 @@ export const glowingOceans = defineWonder({
       { text: t("Draw a trail of light with a fish", "Nhờ chú cá vẽ một vệt sáng"), goal: { kind: "result", index: 2 } },
       { text: t("Save the plankton from the hungry copepod", "Cứu tảo khỏi bạn chân chèo đói bụng"), goal: { kind: "result", index: 4 } },
     ],
+    shots: [
+      null,
+      null,
+      { added: [0, 1, 2, 4] },
+      { added: [0, 3] },
+    ],
   },
   story: [
     { icon: "🦠", title: t("Tiny lamps", "Những ngọn đèn tí hon"), body: t("The glow comes from living things too small to see one by one. They are called dinoflagellates. Bump one and it flashes for less than a second.", "Ánh sáng đến từ những sinh vật nhỏ xíu, mắt thường khó thấy, gọi là tảo hai roi. Chạm vào là chúng lóe sáng chưa đầy một giây.") },

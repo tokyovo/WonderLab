@@ -34,12 +34,18 @@ export const whyLeavesChangeColor = defineWonder({
       { text: t("Make the leaf pure gold", "Nhuộm chiếc lá vàng rực"), goal: { kind: "stage", index: 0 } },
       { text: t("Hide the yellow with just a little green", "Che màu vàng chỉ bằng một chút màu xanh"), goal: { kind: "between", from: 30, to: 45 } },
     ],
+    shots: [
+      null,
+      { value: 5 },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "🟢", title: t("Green covers everything", "Màu xanh che hết"), body: t("Leaves use a green stuff called chlorophyll to catch sunlight. In summer there's so much of it that you can't see the other colors.", "Lá dùng chất diệp lục màu xanh để bắt ánh nắng. Mùa hè có nhiều diệp lục đến nỗi bạn không thấy được màu nào khác.") },
     { icon: "📦", title: t("Packing for winter", "Gói đồ cho mùa đông"), body: t("When days get short and cool, the tree breaks the green down and moves useful bits into its stems and roots. The yellow left behind can shine. Our lab's numbers are made simple.", "Khi ngày ngắn lại và trời mát, cây phá màu xanh ra, chuyển phần còn dùng được vào thân và rễ. Màu vàng còn lại hiện rõ. Các con số ở đây đã được làm đơn giản.") },
-    { icon: "🔴", title: t("Red is freshly made", "Màu đỏ thì mới làm"), body: t("Red is different. Trees like red maples make red color in autumn. It may work like sunscreen while the tree saves its last food from the leaf.", "Màu đỏ thì khác. Những cây như phong đỏ tạo ra màu đỏ vào mùa thu. Có lẽ nó giống kem chống nắng, che cho lá khi cây rút nốt chất bổ về.") },
-    { icon: "🌳", title: t("Red leaves in Vietnam", "Lá đỏ ở Việt Nam"), body: t("Look for the tropical almond tree, called cây bàng. Its big leaves turn red or yellow-brown before they fall in the dry season.", "Bạn hãy tìm cây bàng ở sân trường. Những chiếc lá to của nó ngả đỏ hoặc vàng nâu trước khi rụng vào mùa khô.") },
+    { icon: "🍁", title: t("Red is freshly made", "Màu đỏ thì mới làm"), body: t("Red is different. Trees like red maples make red color in autumn. It may work like sunscreen while the tree saves its last food from the leaf.", "Màu đỏ thì khác. Những cây như phong đỏ tạo ra màu đỏ vào mùa thu. Có lẽ nó giống kem chống nắng, che cho lá khi cây rút nốt chất bổ về.") },
+    { icon: "🍂", title: t("Red leaves in Vietnam", "Lá đỏ ở Việt Nam"), body: t("Look for the tropical almond tree, called cây bàng. Its big leaves turn red or yellow-brown before they fall in the dry season.", "Bạn hãy tìm cây bàng ở sân trường. Những chiếc lá to của nó ngả đỏ hoặc vàng nâu trước khi rụng vào mùa khô.") },
   ],
   prove: [
     {

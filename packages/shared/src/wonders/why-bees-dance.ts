@@ -43,6 +43,12 @@ export const whyBeesDance = defineWonder({
       { text: t("Now dance to the right for a good trip", "Giờ múa sang phải, rủ ong bay khá xa"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 60, max: 120 }] } },
       { text: t("Dance to the left. Send them very far!", "Múa sang trái, rủ ong bay thật xa!"), goal: { kind: "band", index: 2, where: [{ slider: 1, min: -120, max: -60 }] } },
     ],
+    shots: [
+      null,
+      { values: [1, -45] },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "8️⃣", title: t("A dance shaped like an 8", "Điệu nhảy hình số 8"), body: t("The bee runs forward, shaking her tail and buzzing. She circles back and runs again. The shaking part is the message. Longer shaking means farther flowers.", "Cô ong chạy tới, vừa lắc bụng vừa vo ve. Rồi cô vòng lại và chạy tiếp. Đoạn lắc chính là lời nhắn. Lắc càng lâu, hoa càng xa.") },

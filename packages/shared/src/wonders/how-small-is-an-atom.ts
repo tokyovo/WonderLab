@@ -38,6 +38,12 @@ export const howSmallIsAnAtom = defineWonder({
       { text: t("Shrink more, down to one hair", "Nhỏ nữa, bằng bề ngang sợi tóc"), goal: { kind: "find", index: 2 } },
       { text: t("Keep shrinking to one tiny gold atom", "Nhỏ mãi, đến một nguyên tử vàng"), goal: { kind: "find", index: 6 } },
     ],
+    shots: [
+      null,
+      null,
+      { power: -14 },
+      { power: -9.5 },
+    ],
   },
   story: [
     { icon: "🧱", title: t("Everything is made of atoms", "Mọi vật đều từ nguyên tử"), body: t("Your nose, a spoon, the air and this screen are all built from atoms. There are only about a hundred or so kinds, joined in countless ways.", "Mũi của bạn, cái thìa, không khí và màn hình này đều làm từ nguyên tử. Chỉ có hơn một trăm loại, nhưng chúng ghép với nhau theo vô số cách.") },

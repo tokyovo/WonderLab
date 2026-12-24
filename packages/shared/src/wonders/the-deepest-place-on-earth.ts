@@ -38,6 +38,12 @@ export const theDeepestPlaceOnEarth = defineWonder({
       { text: t("Follow the whale on its deepest dive", "Theo cá voi lặn sâu nhất"), goal: { kind: "find", index: 5 } },
       { text: t("Touch the deepest place in the sea", "Chạm tới nơi sâu nhất của biển"), goal: { kind: "find", index: 6 } },
     ],
+    shots: [
+      null,
+      null,
+      { power: 4 },
+      null,
+    ],
   },
   story: [
     { icon: "🕳️", title: t("Why it is so deep", "Vì sao sâu đến thế"), body: t("Earth's shell is made of giant moving plates. Here one plate bends and slides down under another. The bend makes a long, deep valley called the Mariana Trench.", "Vỏ Trái Đất gồm những mảng khổng lồ biết di chuyển. Ở đây, một mảng uốn cong và trượt xuống dưới mảng khác. Chỗ uốn ấy tạo nên thung lũng dài và sâu tên là rãnh Mariana.") },

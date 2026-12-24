@@ -38,6 +38,12 @@ export const whyWeGetDejaVu = defineWonder({
       { text: t("Cook up a déjà vu", "Pha chế một cơn déjà vu"), goal: { kind: "result", index: 1 } },
       { text: t("Solve it: turn the déjà vu into an Aha!", "Giải mã: biến déjà vu thành tiếng “À!”"), goal: { kind: "result", index: 2 } },
     ],
+    shots: [
+      null,
+      { added: [0, 3] },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "🇫🇷", title: t("Already seen", "Đã thấy rồi"), body: t("Déjà vu is French for “already seen”. It lasts a few seconds. About two in three people say they have felt it.", "Déjà vu là tiếng Pháp, nghĩa là “đã thấy rồi”. Nó chỉ kéo dài vài giây. Cứ ba người thì khoảng hai người nói mình từng bị.") },

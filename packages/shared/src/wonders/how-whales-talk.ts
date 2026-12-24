@@ -38,6 +38,12 @@ export const howWhalesTalk = defineWonder({
       { text: t("Rumble like a big ship", "Kêu ầm ì như con tàu lớn"), goal: { kind: "landmark", index: 1 } },
       { text: t("Sing too low for people to hear", "Hát trầm đến mức người không nghe thấy"), goal: { kind: "landmark", index: 0 } },
     ],
+    shots: [
+      null,
+      { rate: 350, strength: 3 },
+      null,
+      { rate: 50, strength: 5 },
+    ],
   },
   story: [
     { icon: "🌊", title: t("Sound beats sight", "Tai thắng mắt"), body: t("The deep sea is dark, and even clear water hides things far away. Sound travels much farther. A blue whale's call may reach another whale up to 1,600 km away.", "Dưới biển sâu trời tối om, nước trong cũng không nhìn được xa. Âm thanh thì đi xa hơn nhiều. Tiếng gọi của cá voi xanh có thể tới tai một con khác cách đến 1.600 km.") },

@@ -34,6 +34,12 @@ export const whyTheSunShines = defineWonder({
       { text: t("Light up a shining star", "Thắp sáng một ngôi sao"), goal: { kind: "stage", index: 3 } },
       { text: t("Keep it hot, but let no bits join", "Giữ thật nóng mà không hạt nào ghép lại"), goal: { kind: "between", from: 3, to: 6.5 } },
     ],
+    shots: [
+      null,
+      null,
+      { value: 16 },
+      null,
+    ],
   },
   story: [
     { icon: "🧲", title: t("They push apart", "Chúng đẩy nhau ra"), body: t("The bare pieces of hydrogen are called protons. They push each other away. Only when it is very hot do they crash fast enough to join.", "Hạt trần của hydrogen gọi là proton. Các proton luôn đẩy nhau ra. Phải nóng kinh khủng thì chúng mới lao vào nhau đủ nhanh để ghép lại.") },

@@ -36,6 +36,12 @@ export const howSeedsTravel = defineWonder({
       { text: t("Send 4 seeds the right way", "Tiễn 4 loại hạt đi đúng đường"), goal: { kind: "right", count: 4 } },
       { text: t("Help every seed find its ride", "Giúp mọi hạt tìm đúng chuyến đi"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [0, null, null, null, null, null], checks: 1 },
+      { slots: [null, null, 2, null, null, null], checks: 1 },
+      { slots: [null, null, null, 3, null, null], checks: 1 },
+    ],
   },
   story: [
     { icon: "🏡", title: t("Why leave home?", "Sao phải đi xa?"), body: t("Under the parent plant it's dark and crowded. A young plant there has to share sun, water and food from the soil. A seed that travels may find a better spot.", "Dưới gốc cây mẹ vừa tối vừa chật. Cây con ở đó phải chia nhau nắng, nước và chất khoáng. Hạt nào đi xa thì có thể gặp chỗ tốt hơn.") },

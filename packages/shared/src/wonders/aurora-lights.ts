@@ -46,6 +46,12 @@ export const auroraLights = defineWonder({
       { text: t("Paint the sky deep red", "Tô bầu trời màu đỏ thẫm"), goal: { kind: "result", index: 2 } },
       { text: t("Hang a green curtain with a red top", "Treo tấm rèm xanh lục có đỉnh đỏ"), goal: { kind: "result", index: 4 } },
     ],
+    shots: [
+      null,
+      { added: [0, 3] },
+      { added: [0, 2, 3] },
+      null,
+    ],
   },
   story: [
     { icon: "☀️", title: t("A wind from the Sun", "Cơn gió từ Mặt Trời"), body: t("The Sun blows out tiny particles all the time. Some of them reach Earth and crash into the air high above us.", "Mặt Trời lúc nào cũng thổi ra những hạt tí hon. Một số hạt tới Trái Đất và va vào không khí ở rất cao phía trên ta.") },

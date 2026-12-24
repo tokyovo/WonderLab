@@ -40,6 +40,12 @@ export const cuChiTunnelsEngineering = defineWonder({
       { text: t("Dig deep down and keep the air fresh", "Đào thật sâu mà vẫn đủ thoáng"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 9 }] } },
       { text: t("Fill the room with people. Keep it fresh", "Cho phòng đông kín người mà vẫn đủ thoáng"), goal: { kind: "band", index: 1, where: [{ slider: 2, min: 10 }] } },
     ],
+    shots: [
+      null,
+      { values: [6, 10, 4] },
+      null,
+      { values: [9, 1, 10] },
+    ],
   },
   story: [
     { icon: "🧱", title: t("Soil that sets like brick", "Đất cứng như gạch"), body: t("Củ Chi stands on old clay full of iron. It is soft enough to dig when damp and turns hard as it dries. The ground is also high, so diggers can go down before they reach water.", "Củ Chi nằm trên nền đất sét pha đá ong, giàu sắt. Đất ẩm thì đào được, khô lại thì rất cứng. Vùng này lại cao, nên phải xuống khá sâu mới gặp nước ngầm.") },

@@ -33,6 +33,12 @@ export const midAutumnMoonTides = defineWonder({
       { text: t("Make a half Moon", "Tạo trăng bán nguyệt"), goal: { kind: "arc", arcs: [2, 6] } },
       { text: t("Make the Moon disappear", "Làm Mặt Trăng biến mất"), goal: { kind: "arc", arcs: [0] } },
     ],
+    shots: [
+      { deg: 90 },
+      { deg: 180 },
+      { deg: 0 },
+      null,
+    ],
   },
   story: [
     { icon: "☀️", title: t("Always half lit", "Luôn sáng một nửa"), body: t("The Moon makes no light of its own. Sunlight falls on one half of it, all the time.", "Mặt Trăng không tự phát sáng. Ánh nắng luôn chiếu vào một nửa của nó.") },

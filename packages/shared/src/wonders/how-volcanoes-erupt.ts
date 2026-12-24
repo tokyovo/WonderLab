@@ -39,6 +39,12 @@ export const howVolcanoesErupt = defineWonder({
       { text: t("Make the volcano go boom!", "Làm núi lửa nổ bùm!"), goal: { kind: "band", index: 2 } },
       { text: t("Use less gas, but still go boom", "Bớt khí đi mà vẫn nổ bùm"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 6 }] } },
     ],
+    shots: [
+      null,
+      { values: [7, 4] },
+      { values: [10, 9] },
+      { values: [2, 1] },
+    ],
   },
   story: [
     { icon: "🔥", title: t("Rock soup", "Món súp bằng đá"), body: t("Deep down it is so hot that some rock melts. Melted rock under the ground is called magma. It is lighter than the solid rock around it, so it creeps upward.", "Sâu dưới lòng đất nóng đến mức một phần đá chảy ra. Đá nóng chảy dưới đất gọi là magma. Magma nhẹ hơn lớp đá rắn xung quanh nên từ từ dâng lên.") },

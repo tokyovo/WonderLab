@@ -40,6 +40,12 @@ export const howMemoryWorks = defineWonder({
       { text: t("Wait a long, long time and forget", "Đợi thật lâu cho ký ức phai đi"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 20 }] } },
       { text: t("Wait many days and still remember well", "Đợi nhiều ngày mà vẫn nhớ thật rõ"), goal: { kind: "band", index: 2, where: [{ slider: 0, min: 7 }] } },
     ],
+    shots: [
+      null,
+      { values: [20, 1, 1] },
+      { values: [3, 4, 24] },
+      null,
+    ],
   },
   story: [
     { icon: "🌱", title: t("Paths between cells", "Lối mòn giữa các tế bào"), body: t("A memory is a group of brain cells that light up together. Each time you use it, the links between them can grow stronger, like a path in the grass that many feet have walked.", "Mỗi ký ức là một nhóm tế bào não cùng hoạt động. Mỗi lần bạn nhớ lại, mối nối giữa chúng có thể chắc hơn, như lối mòn trên cỏ có nhiều người đi.") },

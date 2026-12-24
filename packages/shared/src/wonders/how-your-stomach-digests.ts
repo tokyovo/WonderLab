@@ -50,12 +50,18 @@ export const howYourStomachDigests = defineWonder({
       { text: t("Wake the sleepy cutter with acid", "Đánh thức chiếc kéo bằng acid"), goal: { kind: "result", index: 8 } },
       { text: t("Snip the egg into pieces", "Cắt trứng thành từng mảnh nhỏ"), goal: { kind: "result", index: 1 } },
     ],
+    shots: [
+      null,
+      { added: [0, 1, 2, 3, 4] },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "👄", title: t("It starts in your mouth", "Bắt đầu từ trong miệng"), body: t("Teeth crush food into small bits. Spit has a helper that begins to turn starchy foods, like rice, into sugars. The helper stops when it meets stomach acid.", "Răng nghiền thức ăn thành mẩu nhỏ. Nước bọt có một trợ thủ bắt đầu biến tinh bột, như cơm, thành đường. Gặp acid dạ dày thì trợ thủ ấy ngừng việc.") },
     { icon: "🌊", title: t("Squeeze and swirl", "Bóp và nhào"), body: t("Your stomach is a stretchy bag of muscle. A wave squeezes it about every 20 seconds and mixes food with juice. The game takes seconds. Your real stomach needs 2 to 4 hours for a meal.", "Dạ dày là chiếc túi cơ co giãn. Cứ khoảng 20 giây lại có một đợt co bóp, trộn thức ăn với dịch vị. Trò chơi chỉ mất vài giây, còn dạ dày thật cần 2 đến 4 giờ cho một bữa ăn.") },
     { icon: "🛡️", title: t("A slimy shield", "Tấm khiên nhầy"), body: t("Why doesn't your stomach digest itself? Thick slime covers the inside and keeps the acid away. The lining is also replaced with new cells every few days.", "Sao dạ dày không tự tiêu hóa chính nó? Một lớp nhầy dày phủ mặt trong, ngăn acid chạm vào. Cứ vài ngày, lớp lót ấy lại được thay bằng tế bào mới.") },
-    { icon: "🌀", title: t("The gut does the rest", "Ruột non làm nốt"), body: t("The soup drips into your small intestine. There, more juices finish the job, and most of the goodness passes into your blood. Your body uses it for energy, growing and repairs.", "Món súp chảy từng chút một xuống ruột non. Ở đó, nhiều dịch khác làm nốt công việc, và phần lớn chất dinh dưỡng ngấm vào máu. Cơ thể dùng chúng để có năng lượng, để lớn và để sửa chữa.") },
+    { icon: "🩸", title: t("The gut does the rest", "Ruột non làm nốt"), body: t("The soup drips into your small intestine. There, more juices finish the job, and most of the goodness passes into your blood. Your body uses it for energy, growing and repairs.", "Món súp chảy từng chút một xuống ruột non. Ở đó, nhiều dịch khác làm nốt công việc, và phần lớn chất dinh dưỡng ngấm vào máu. Cơ thể dùng chúng để có năng lượng, để lớn và để sửa chữa.") },
   ],
   prove: [
     {

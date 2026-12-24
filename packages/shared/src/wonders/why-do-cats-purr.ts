@@ -34,12 +34,18 @@ export const whyDoCatsPurr = defineWonder({
       { text: t("Cry high, like a baby", "Khóc cao như em bé"), goal: { kind: "landmark", index: 2 } },
       { text: t("Now cry very softly, like a hungry cat", "Giờ khóc thật khẽ, như mèo đói bụng"), goal: { kind: "landmark", index: 2, maxStrength: 2 } },
     ],
+    shots: [
+      null,
+      null,
+      { rate: 380, strength: 3 },
+      null,
+    ],
   },
   story: [
     { icon: "🎚️", title: t("A very low sound", "Âm thanh rất trầm"), body: t("A cat's voice box flutters about 25 times a second. That is much lower than your voice. You can often feel a purr with your hand.", "Thanh quản của mèo rung khoảng 25 lần mỗi giây, trầm hơn giọng bạn nhiều. Áp nhẹ tay lên mình mèo, bạn thường thấy rung rung.") },
     { icon: "🌬️", title: t("In and out", "Hít vào, thở ra"), body: t("Try humming while you breathe in. Tricky! A cat purrs as it breathes in and as it breathes out, so the sound hardly stops.", "Bạn thử vừa hít vào vừa ngân “ưm” xem. Khó nhỉ! Mèo gừ gừ được cả lúc hít vào lẫn thở ra, nên tiếng kêu gần như không ngắt.") },
     { icon: "🥣", title: t("The breakfast trick", "Mẹo đòi ăn sáng"), body: t("Some cats asking for food mix in a cry of about 380 vibrations a second, close to a baby's cry. Even people who never had a cat found those purrs more urgent.", "Vài chú mèo khi đòi ăn trộn thêm một tiếng khóc rung khoảng 380 lần mỗi giây, gần giống tiếng em bé. Cả người chưa từng nuôi mèo cũng thấy tiếng ấy gấp gáp hơn.") },
-    { icon: "🤕", title: t("Not always happy", "Không phải lúc nào cũng vui"), body: t("Cats purr when they are cosy. They may also purr when hurt or scared. Look at the whole cat, not just the sound. Scientists still study how a purr is made.", "Mèo gừ gừ khi dễ chịu, nhưng có khi cả lúc đau hay sợ. Hãy nhìn cả chú mèo chứ đừng chỉ nghe tiếng. Các nhà khoa học vẫn đang tìm hiểu tiếng gừ gừ được tạo ra thế nào.") },
+    { icon: "😿", title: t("Not always happy", "Không phải lúc nào cũng vui"), body: t("Cats purr when they are cosy. They may also purr when hurt or scared. Look at the whole cat, not just the sound. Scientists still study how a purr is made.", "Mèo gừ gừ khi dễ chịu, nhưng có khi cả lúc đau hay sợ. Hãy nhìn cả chú mèo chứ đừng chỉ nghe tiếng. Các nhà khoa học vẫn đang tìm hiểu tiếng gừ gừ được tạo ra thế nào.") },
   ],
   prove: [
     {

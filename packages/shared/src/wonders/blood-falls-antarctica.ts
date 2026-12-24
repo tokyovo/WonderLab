@@ -47,12 +47,18 @@ export const bloodFallsAntarctica = defineWonder({
       { text: t("Turn the water red with rust", "Làm nước hóa đỏ vì gỉ sắt"), goal: { kind: "result", index: 3 } },
       { text: t("Make the freezing red waterfall flow", "Cho dòng thác đỏ lạnh giá chảy ra"), goal: { kind: "result", index: 6 } },
     ],
+    shots: [
+      null,
+      { added: [0, 1, 3] },
+      { added: [0, 1, 2, 3, 5] },
+      null,
+    ],
   },
   story: [
     { icon: "🧊", title: t("A trapped sea", "Mảnh biển bị nhốt"), body: t("Under Taylor Glacier in Antarctica lies very salty water. Scientists think it was once part of the sea, trapped by ice perhaps more than a million years ago.", "Dưới sông băng Taylor ở Nam Cực có một vùng nước rất mặn. Các nhà khoa học cho rằng nó từng là nước biển, bị băng nhốt lại có lẽ hơn một triệu năm trước.") },
     { icon: "🧂", title: t("Too salty to freeze", "Mặn quá nên khó đóng băng"), body: t("Salt gets in the way when water tries to turn into ice. So this water can still flow when plain water would be frozen hard.", "Muối cản trở nước biến thành băng. Vì vậy nước này vẫn chảy được trong khi nước thường đã đông cứng.") },
     { icon: "🚲", title: t("Red like an old bike", "Đỏ như chiếc xe đạp cũ"), body: t("The water picks up iron from the rocks. Under the ice there is almost no oxygen. When the water leaks out, the iron meets oxygen in the air and rusts.", "Nước lấy sắt từ đá. Dưới lớp băng gần như không có khí oxygen (khí oxy). Khi nước rỉ ra ngoài, sắt gặp oxygen trong không khí và bị gỉ.") },
-    { icon: "👽", title: t("Life in the dark", "Sự sống trong bóng tối"), body: t("Tiny microbes live in that dark, salty water with no sunlight. They help us imagine life on icy worlds far away.", "Những vi sinh vật tí hon sống trong làn nước tối và mặn ấy mà không cần ánh nắng. Nhờ chúng, ta hình dung được sự sống ở những thế giới băng giá xa xôi.") },
+    { icon: "🦠", title: t("Life in the dark", "Sự sống trong bóng tối"), body: t("Tiny microbes live in that dark, salty water with no sunlight. They help us imagine life on icy worlds far away.", "Những vi sinh vật tí hon sống trong làn nước tối và mặn ấy mà không cần ánh nắng. Nhờ chúng, ta hình dung được sự sống ở những thế giới băng giá xa xôi.") },
   ],
   prove: [
     {

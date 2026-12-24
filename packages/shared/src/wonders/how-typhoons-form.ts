@@ -41,6 +41,12 @@ export const howTyphoonsForm = defineWonder({
       { text: t("Make it so strong that an eye opens", "Làm bão mạnh đến khi mở mắt"), goal: { kind: "band", index: 2 } },
       { text: t("Push it from a warm sea onto land", "Đẩy bão từ biển ấm vào đất liền cho tan"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 28 }, { slider: 2, max: 20 }] } },
     ],
+    shots: [
+      null,
+      { values: [31, 5, 100] },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "♨️", title: t("The sea is the fuel", "Biển là nhiên liệu"), body: t("Over sea water of about 27 °C or more, warm, damp air rises. Up high it cools into clouds and lets out heat. That heat lifts more air, and new air rushes in below. That is the wind.", "Trên mặt biển ấm từ khoảng 27 °C, không khí ấm và ẩm bốc lên. Lên cao, nó lạnh đi thành mây và tỏa nhiệt. Nhiệt ấy đẩy thêm không khí lên, không khí mới ùa vào bên dưới. Đó là gió.") },

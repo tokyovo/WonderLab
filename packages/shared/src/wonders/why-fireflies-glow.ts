@@ -47,11 +47,17 @@ export const whyFirefliesGlow = defineWonder({
       { text: t("Switch the firefly's lamp on", "Bật đèn cho chú đom đóm"), goal: { kind: "result", index: 1 } },
       { text: t("Let germs give the lamp its energy", "Để vi khuẩn tiếp năng lượng cho đèn"), goal: { kind: "result", index: 2 } },
     ],
+    shots: [
+      null,
+      null,
+      null,
+      { added: [0, 1, 2, 4] },
+    ],
   },
   story: [
     { icon: "🧊", title: t("Light without heat", "Sáng mà không nóng"), body: t("An old-style light bulb wastes most of its energy as heat. A firefly's glow makes hardly any. That is lucky, because the lamp is inside its body!", "Bóng đèn dây tóc kiểu cũ phí phần lớn năng lượng thành hơi nóng. Ánh sáng đom đóm hầu như không tỏa nhiệt. May thật, vì ngọn đèn nằm ngay trong bụng nó!") },
     { icon: "💌", title: t("Winking for love", "Nháy đèn tìm bạn"), body: t("Every kind of flashing firefly has its own pattern. Often a male flashes as he flies. A female sitting below answers with a flash of her own.", "Mỗi loài đom đóm nhấp nháy theo một kiểu riêng. Thường thì con đực vừa bay vừa nháy. Con cái đậu bên dưới nháy đèn trả lời.") },
-    { icon: "🚫", title: t("Don't eat me", "Đừng ăn tôi"), body: t("Baby fireflies glow too. Many fireflies taste nasty or are poisonous. The light tells hunters: “You won't like me!”", "Ấu trùng đom đóm cũng phát sáng. Nhiều loài đom đóm có vị rất tệ hoặc có độc. Ánh sáng nhắn kẻ săn mồi: “Tôi không ngon đâu!”") },
+    { icon: "🐸", title: t("Don't eat me", "Đừng ăn tôi"), body: t("Baby fireflies glow too. Many fireflies taste nasty or are poisonous. The light tells hunters: “You won't like me!”", "Ấu trùng đom đóm cũng phát sáng. Nhiều loài đom đóm có vị rất tệ hoặc có độc. Ánh sáng nhắn kẻ săn mồi: “Tôi không ngon đâu!”") },
     { icon: "🧪", title: t("A firefly in the kitchen", "Đom đóm trong nhà bếp"), body: t("All living cells carry ATP, the energy pack. Food factories wipe a table, then add firefly helper. More light means more leftovers or germs.", "Mọi tế bào sống đều mang gói năng lượng ATP. Nhà máy thực phẩm quệt mặt bàn rồi thêm chất giúp việc của đom đóm. Càng sáng thì càng còn nhiều vụn thức ăn hoặc vi khuẩn.") },
   ],
   prove: [

@@ -37,12 +37,18 @@ export const whyYouSneeze = defineWonder({
       { text: t("Get 4 bits of the sneeze right", "Xếp đúng 4 phần của cú hắt xì"), goal: { kind: "right", count: 4 } },
       { text: t("Build the whole sneeze. Achoo!", "Lắp xong cả cú hắt xì. Ắt xì!"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [0, 1, 2, null, null, null], checks: 1 },
+      { slots: [0, 1, 2, 3, 4, 5], checks: 1 },
+      null,
+    ],
   },
   story: [
     { icon: "🧹", title: t("A broom made of air", "Cây chổi bằng không khí"), body: t("Your nose is the doorway for air. When something bothers its soft lining, a sneeze helps sweep it out.", "Mũi là cửa đón không khí vào. Khi có thứ gì làm khó chịu lớp lót mềm bên trong, cú hắt xì giúp quét nó ra ngoài.") },
     { icon: "🤖", title: t("You are not the boss", "Bạn không phải người chỉ huy"), body: t("A sneeze is a reflex. The message goes to the brainstem, deep at the bottom of your brain, and your muscles are told to act before you decide anything.", "Hắt xì là một phản xạ. Lời nhắn chạy tới thân não, nằm sâu phía dưới não, và các cơ nhận lệnh trước khi bạn kịp quyết định gì.") },
     { icon: "🎥", title: t("Fast, but not a storm", "Nhanh, nhưng không phải bão"), body: t("People say a sneeze flies at 160 km an hour. When scientists filmed six people, the fastest puff was about 16 km an hour. That's more like a bike ride!", "Người ta hay nói cú hắt xì bay 160 km một giờ. Khi các nhà khoa học quay phim sáu người, luồng hơi nhanh nhất chỉ khoảng 16 km một giờ, giống đi xe đạp hơn!") },
-    { icon: "☁️", title: t("The cloud goes far", "Đám mây bay xa"), body: t("A sneeze makes a warm, swirling cloud. It carries the tiniest drops much farther than they could fly alone. A bent elbow or a tissue stops them early.", "Cú hắt xì tạo một đám mây ấm, cuộn xoáy. Nó mang những giọt nhỏ nhất đi xa hơn nhiều so với khi chúng bay một mình. Khuỷu tay hay khăn giấy chặn chúng lại từ sớm.") },
+    { icon: "🤧", title: t("The cloud goes far", "Đám mây bay xa"), body: t("A sneeze makes a warm, swirling cloud. It carries the tiniest drops much farther than they could fly alone. A bent elbow or a tissue stops them early.", "Cú hắt xì tạo một đám mây ấm, cuộn xoáy. Nó mang những giọt nhỏ nhất đi xa hơn nhiều so với khi chúng bay một mình. Khuỷu tay hay khăn giấy chặn chúng lại từ sớm.") },
   ],
   prove: [
     {

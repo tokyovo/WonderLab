@@ -47,6 +47,12 @@ export const whyTheSeaIsSalty = defineWonder({
       { text: t("Make sparkling grains of salt", "Làm ra những hạt muối lấp lánh"), goal: { kind: "result", index: 7 } },
       { text: t("Turn rain into a big salty sea", "Biến mưa thành biển mặn mênh mông"), goal: { kind: "result", index: 5 } },
     ],
+    shots: [
+      null,
+      { added: [0, 1, 2, 4] },
+      null,
+      { added: [1, 3] },
+    ],
   },
   story: [
     { icon: "🪨", title: t("Rain nibbles rocks", "Mưa gặm đá"), body: t("Rain is a tiny bit sour. Very slowly it breaks rocks down and washes out tiny bits of salt. The amount is so small that river water doesn't taste salty.", "Nước mưa hơi chua một tẹo. Nó bào mòn đá rất chậm và cuốn theo những phần muối tí xíu. Lượng muối ít đến mức nước sông không có vị mặn.") },

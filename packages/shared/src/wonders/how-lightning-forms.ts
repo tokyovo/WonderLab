@@ -39,6 +39,12 @@ export const howLightningForms = defineWonder({
       { text: t("Make a giant flash of lightning", "Tạo một tia chớp khổng lồ"), goal: { kind: "band", index: 2 } },
       { text: t("Blow a strong wind, but keep the cloud quiet", "Cho gió thổi mạnh mà mây vẫn yên ắng"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 8 }] } },
     ],
+    shots: [
+      null,
+      { values: [10, 10] },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "🧊", title: t("Bump, bump, bump", "Va, va, va"), body: t("Wind carries tiny ice crystals up. Heavier soft hail sinks or hangs still. They bump, and charge moves from one to the other, like when a balloon rubs your hair. Our lab keeps it simple.", "Gió đưa những tinh thể băng nhỏ xíu lên cao. Hạt mưa đá mềm nặng hơn nên rơi xuống hoặc lơ lửng. Chúng va nhau và truyền điện cho nhau, như khi cọ bóng bay vào tóc. Trò chơi này đã làm đơn giản đi.") },

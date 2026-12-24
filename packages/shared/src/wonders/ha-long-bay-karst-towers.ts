@@ -38,6 +38,12 @@ export const haLongBayKarstTowers = defineWonder({
       { text: t("Raise the sea, but keep the land dry", "Cho biển dâng cao mà đất vẫn khô"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 60 }] } },
       { text: t("Turn the hills into islands", "Biến những ngọn núi thành đảo"), goal: { kind: "band", index: 1 } },
     ],
+    shots: [
+      null,
+      { values: [120, 0] },
+      { values: [120, 120] },
+      { values: [0, 120] },
+    ],
   },
   story: [
     { icon: "🐚", title: t("Rock made of shells", "Đá làm từ vỏ sò"), body: t("Hạ Long's limestone formed under ancient seas from shells and tiny sea creatures. That was hundreds of millions of years ago. Later the Earth pushed it up into land.", "Đá vôi Hạ Long hình thành dưới đáy biển xưa, từ vỏ sò ốc và sinh vật biển tí hon. Chuyện đó cách đây hàng trăm triệu năm. Về sau, Trái Đất đẩy lớp đá ấy lên thành đất liền.") },

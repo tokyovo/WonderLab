@@ -40,6 +40,12 @@ export const mekongDeltaFloods = defineWonder({
       { text: t("Raise the tide. Keep the flood good", "Cho thủy triều lên cao mà lũ vẫn đẹp"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 4 }] } },
       { text: t("Pour down heavy rain. Keep the flood good", "Đổ mưa thật to mà lũ vẫn đẹp"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 9 }] } },
     ],
+    shots: [
+      null,
+      { values: [7, 1, 3] },
+      { values: [9, 5, 2] },
+      { values: [9, 3, 10] },
+    ],
   },
   story: [
     { icon: "🌧️", title: t("Rain from far away", "Mưa từ nơi xa"), body: t("In the rainy season, rain falls on many countries along the Mekong. All that water flows down to the low, flat delta in southern Vietnam and spreads out.", "Vào mùa mưa, mưa rơi xuống nhiều quốc gia dọc sông Mê Công. Nước dồn về đồng bằng sông Cửu Long thấp và phẳng, rồi tràn ra khắp nơi.") },

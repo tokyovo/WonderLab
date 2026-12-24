@@ -36,12 +36,18 @@ export const howChameleonsChangeColor = defineWonder({
       { text: t("Get it excited until it turns yellow", "Làm chú hăng lên, hóa màu vàng"), goal: { kind: "landmark", index: 1 } },
       { text: t("Make it glow bright orange or red", "Cho da chú rực lên màu cam, đỏ"), goal: { kind: "landmark", index: 2, minStrength: 4 } },
     ],
+    shots: [
+      null,
+      { rate: 470, strength: 2 },
+      { rate: 580, strength: 5 },
+      null,
+    ],
   },
   story: [
     { icon: "💎", title: t("Crystals, not paint", "Tinh thể, không phải sơn"), body: t("Under the skin sit cells full of crystals far too small to see. When they are close together, they bounce back blue light. Pull them apart, and they bounce back yellow or red.", "Dưới da có những tế bào chứa đầy tinh thể nhỏ đến mức không nhìn thấy. Khi ở sát nhau, chúng dội lại ánh sáng xanh lam. Khi giãn ra, chúng dội lại ánh vàng hoặc đỏ.") },
     { icon: "💚", title: t("Why calm is green", "Vì sao lúc bình tĩnh lại xanh"), body: t("The crystals send up blue light. It passes through a yellow layer of skin. Blue and yellow together look green, a good color for sitting quietly among leaves.", "Tinh thể dội lại ánh xanh lam. Ánh sáng ấy đi qua một lớp da màu vàng. Xanh lam và vàng gặp nhau trông thành xanh lá, rất hợp để ngồi yên giữa tán lá.") },
     { icon: "💬", title: t("Color is talk", "Màu sắc là lời nói"), body: t("A bright male says “Look at me!” or “Go away!” A male that loses often turns dull and dark. Chameleons also darken to soak up warm sunshine.", "Con đực rực rỡ muốn nói “Nhìn tôi đây!” hoặc “Tránh ra!” Con thua cuộc thường xỉn và tối màu. Tắc kè hoa còn sẫm màu lại để hứng hơi ấm của nắng.") },
-    { icon: "🧥", title: t("A built-in sunshade", "Tấm che nắng có sẵn"), body: t("A deeper layer has bigger crystals. It does not change color. It bounces back a lot of the Sun's heat rays, which may help keep the animal cool.", "Lớp sâu hơn có những tinh thể to hơn. Lớp này không đổi màu. Nó dội lại nhiều tia nhiệt của Mặt Trời, có lẽ giúp con vật đỡ nóng.") },
+    { icon: "⛱️", title: t("A built-in sunshade", "Tấm che nắng có sẵn"), body: t("A deeper layer has bigger crystals. It does not change color. It bounces back a lot of the Sun's heat rays, which may help keep the animal cool.", "Lớp sâu hơn có những tinh thể to hơn. Lớp này không đổi màu. Nó dội lại nhiều tia nhiệt của Mặt Trời, có lẽ giúp con vật đỡ nóng.") },
   ],
   prove: [
     {

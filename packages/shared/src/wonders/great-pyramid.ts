@@ -39,12 +39,18 @@ export const greatPyramid = defineWonder({
       { text: t("Keep the ramp steep, but wet the sand", "Giữ đường thật dốc, tưới nước cho đá trượt"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 30 }, { slider: 1, min: 1 }] } },
       { text: t("Now let a small team pull it", "Giờ để một đội nhỏ kéo thôi nhé"), goal: { kind: "band", index: 0 } },
     ],
+    shots: [
+      null,
+      { values: [20, 5] },
+      { values: [5, 3] },
+      null,
+    ],
   },
   story: [
     { icon: "🪨", title: t("Millions of blocks", "Hàng triệu khối đá"), body: t("The Great Pyramid was built about 4,500 years ago as a tomb for King Khufu. It has about 2.3 million blocks. Our lab uses one of about 2.5 tonnes, and its worker numbers are simplified.", "Kim tự tháp lớn được xây khoảng 4.500 năm trước để làm lăng mộ cho vua Khufu. Nó có chừng 2,3 triệu khối đá. Trò chơi dùng một khối nặng khoảng 2,5 tấn, còn số thợ được tính đơn giản.") },
     { icon: "💧", title: t("The wet sand trick", "Mẹo rưới nước lên cát"), body: t("Water makes sand grains stick together, so the ground gets firm. An old Egyptian wall painting shows a man pouring water in front of a sledge. Too much water spoils the trick.", "Nước làm các hạt cát dính vào nhau nên mặt cát chắc lại. Một bức tranh tường Ai Cập cổ vẽ người đang rót nước trước xe trượt. Nhiều nước quá thì mẹo này lại hỏng.") },
     { icon: "📐", title: t("Gentle or steep?", "Dốc thoải hay dốc đứng?"), body: t("A gentle ramp is easier to pull on. But to reach the same height it must be longer, and that means more work to build it. Builders had to choose.", "Đường dốc thoải thì kéo nhẹ hơn. Nhưng muốn lên cùng độ cao, nó phải dài hơn, nên xây tốn công hơn. Người thợ phải lựa chọn.") },
-    { icon: "❓", title: t("The puzzle is still open", "Câu đố chưa có lời giải"), body: t("Ropes, sledges, boats and ramps all helped. But nobody has found the plan that shows exactly how the ramps looked. Scientists are still searching for clues.", "Dây kéo, xe trượt, thuyền và đường dốc đều góp sức. Nhưng chưa ai tìm thấy bản vẽ cho biết đường dốc trông thế nào. Các nhà khoa học vẫn đang tìm manh mối.") },
+    { icon: "🔍", title: t("The puzzle is still open", "Câu đố chưa có lời giải"), body: t("Ropes, sledges, boats and ramps all helped. But nobody has found the plan that shows exactly how the ramps looked. Scientists are still searching for clues.", "Dây kéo, xe trượt, thuyền và đường dốc đều góp sức. Nhưng chưa ai tìm thấy bản vẽ cho biết đường dốc trông thế nào. Các nhà khoa học vẫn đang tìm manh mối.") },
   ],
   prove: [
     {

@@ -35,11 +35,17 @@ export const whatIsASolarEclipse = defineWonder({
       { text: t("Hide the Moon in Earth's shadow", "Giấu Mặt Trăng vào bóng Trái Đất"), goal: { kind: "arc", arcs: [3] } },
       { text: t("Cover the whole Sun", "Che kín cả Mặt Trời"), goal: { kind: "arc", arcs: [0] } },
     ],
+    shots: [
+      null,
+      { deg: 0 },
+      null,
+      { deg: 0 },
+    ],
   },
   story: [
     { icon: "🕶️", title: t("Protect your eyes!", "Bảo vệ đôi mắt!"), body: t("Never look at the Sun without proper eclipse glasses, even when it is partly covered. It can hurt your eyes forever. Sunglasses are not safe. Always watch with a grown-up.", "Tuyệt đối không nhìn Mặt Trời nếu không có kính xem nhật thực đạt chuẩn, kể cả khi nó bị che một phần. Mắt có thể hỏng vĩnh viễn. Kính râm không an toàn. Luôn xem cùng người lớn.") },
     { icon: "🌑", title: t("A shadow with a path", "Chiếc bóng biết chạy"), body: t("The Moon's dark shadow makes a small spot on Earth, and the spot races along. Only people in its path see the Sun fully covered, for a few minutes at most.", "Bóng tối của Mặt Trăng in một đốm nhỏ lên Trái Đất và chạy rất nhanh. Chỉ ai ở trên đường nó đi mới thấy Mặt Trời bị che kín, lâu lắm là vài phút.") },
-    { icon: "🎢", title: t("Why not every month?", "Sao không phải tháng nào cũng có?"), body: t("Our lab is flat, but the Moon's real path is tilted by about 5 degrees. Most months the new Moon passes above or below the Sun, and its shadow misses Earth.", "Trong trò chơi, mọi thứ nằm trên một mặt phẳng. Thật ra đường đi của Mặt Trăng nghiêng khoảng 5 độ. Đa số các tháng, nó đi chệch lên trên hoặc xuống dưới Mặt Trời.") },
+    { icon: "🌘", title: t("Why not every month?", "Sao không phải tháng nào cũng có?"), body: t("Our lab is flat, but the Moon's real path is tilted by about 5 degrees. Most months the new Moon passes above or below the Sun, and its shadow misses Earth.", "Trong trò chơi, mọi thứ nằm trên một mặt phẳng. Thật ra đường đi của Mặt Trăng nghiêng khoảng 5 độ. Đa số các tháng, nó đi chệch lên trên hoặc xuống dưới Mặt Trời.") },
     { icon: "🇻🇳", title: t("The day Phan Thiết went dark", "Ngày Phan Thiết tối giữa trưa"), body: t("On October 24, 1995, the Moon's shadow crossed southern Vietnam. In Phan Thiết the Sun was fully covered for almost two minutes, a little after 11 in the morning.", "Ngày 24/10/1995, bóng Mặt Trăng quét qua miền Nam nước ta. Ở Phan Thiết, Mặt Trời bị che kín gần hai phút, lúc hơn 11 giờ trưa.") },
   ],
   prove: [

@@ -37,6 +37,12 @@ export const howSilkIsMade = defineWonder({
       { text: t("Get 4 silk steps right", "Xếp đúng 4 bước làm lụa"), goal: { kind: "right", count: 4 } },
       { text: t("Turn tiny eggs into silk", "Biến trứng tằm tí xíu thành lụa"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [0, 1, 2, null, null, null], checks: 1 },
+      { slots: [0, 1, 2, 3, null, null], checks: 1 },
+      null,
+    ],
   },
   story: [
     { icon: "🐛", title: t("A very hungry baby", "Em bé háu ăn"), body: t("A silkworm is not a worm. It is a baby moth, a caterpillar. It eats mulberry leaves and sheds its skin four times. Then it stops eating and starts to spin.", "Con tằm không phải là giun. Nó là sâu non của một loài bướm đêm gọi là ngài. Tằm ăn lá dâu và lột xác bốn lần. Rồi nó ngừng ăn và bắt đầu nhả tơ.") },

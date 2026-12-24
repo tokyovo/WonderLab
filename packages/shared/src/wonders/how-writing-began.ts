@@ -37,6 +37,13 @@ export const howWritingBegan = defineWonder({
       { text: t("Find the place for 4 cards", "Tìm đúng chỗ cho 4 thẻ"), goal: { kind: "right", count: 4 } },
       { text: t("Go from clay pieces to today's letters", "Đi từ mẩu đất sét đến chữ ngày nay"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [0, 1, 2, null, null, null], checks: 1 },
+      null,
+      { slots: [0, 1, 2, 3, 4, null], checks: 1 },
+      { slots: [0, 1, 2, 3, 4, 5], checks: 1 },
+    ],
   },
   story: [
     { icon: "🧾", title: t("Writing began with counting", "Chữ viết bắt đầu từ việc đếm"), body: t("Farmers and traders needed to remember who owed what. First they kept small clay pieces. Then they pressed marks into wet clay. Many experts think one led to the other. For hundreds of years, writing was mostly lists.", "Nhà nông và người buôn cần nhớ ai nợ gì. Ban đầu họ giữ những mẩu đất sét nhỏ. Rồi họ ấn dấu lên đất sét ướt. Nhiều nhà nghiên cứu cho rằng chữ viết ra đời từ đó. Suốt mấy trăm năm, chữ viết chủ yếu dùng để ghi sổ.") },

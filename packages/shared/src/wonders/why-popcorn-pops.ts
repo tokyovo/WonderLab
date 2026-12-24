@@ -34,12 +34,18 @@ export const whyPopcornPops = defineWonder({
       { text: t("Trap hot steam inside, but don't pop it", "Nhốt hơi nước trong vỏ, đừng để nổ"), goal: { kind: "stage", index: 1 } },
       { text: t("Make it soft inside, just before the pop", "Làm ruột mềm dẻo, ngay trước lúc nổ"), goal: { kind: "stage", index: 2 } },
     ],
+    shots: [
+      null,
+      { value: 150 },
+      { value: 200 },
+      null,
+    ],
   },
   story: [
     { icon: "💧", title: t("A secret drop", "Giọt nước bí mật"), body: t("Every good kernel hides a little water. When it heats up, the water wants to turn into steam, and steam needs far more room.", "Mỗi hạt ngô tốt đều giấu một chút nước. Khi nóng lên, nước muốn hóa thành hơi, mà hơi nước cần nhiều chỗ hơn hẳn.") },
     { icon: "🔒", title: t("Locked in", "Bị nhốt chặt"), body: t("The shell is tough and almost sealed. The steam can't get out, so it pushes harder and harder. The starch inside turns soft and gooey.", "Lớp vỏ rất cứng và gần như kín mít. Hơi nước không ra được nên đẩy ngày càng mạnh. Tinh bột bên trong trở nên mềm dẻo.") },
     { icon: "💥", title: t("Inside out", "Lộn trong ra ngoài"), body: t("At about 180 °C the shell breaks. The steam rushes out and puffs the starch into foam. It cools at once into crunchy white popcorn.", "Khoảng 180 °C, lớp vỏ vỡ. Hơi nước ùa ra, thổi phồng tinh bột thành bọt xốp. Bọt nguội ngay, thành bỏng ngô trắng giòn.") },
-    { icon: "😴", title: t("Kernels that never pop", "Những hạt không chịu nổ"), body: t("Some kernels are too dry, or have a tiny crack. The steam is too weak or leaks away, so they stay hard at the bottom of the bowl.", "Có hạt quá khô, có hạt bị nứt nhỏ. Hơi nước quá yếu hoặc rò ra ngoài, nên hạt vẫn cứng trơ dưới đáy bát.") },
+    { icon: "🌽", title: t("Kernels that never pop", "Những hạt không chịu nổ"), body: t("Some kernels are too dry, or have a tiny crack. The steam is too weak or leaks away, so they stay hard at the bottom of the bowl.", "Có hạt quá khô, có hạt bị nứt nhỏ. Hơi nước quá yếu hoặc rò ra ngoài, nên hạt vẫn cứng trơ dưới đáy bát.") },
   ],
   prove: [
     {

@@ -40,6 +40,12 @@ export const howYourEyesSee = defineWonder({
       { text: t("Help the eye see well in the dark", "Giúp mắt nhìn rõ trong bóng tối"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 5 }] } },
       { text: t("Make it very bright. Keep the eye happy", "Bật đèn thật sáng mà mắt không chói"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 30 }] } },
     ],
+    shots: [
+      { values: [10, 4] },
+      null,
+      null,
+      { values: [1, 6] },
+    ],
   },
   story: [
     { icon: "⚫", title: t("The black dot is a hole", "Chấm đen là một cái lỗ"), body: t("The black dot in your eye is an opening called the pupil. The colored ring around it, the iris, makes it bigger or smaller. You don't even have to think about it.", "Chấm đen giữa mắt là một cái lỗ, gọi là đồng tử. Vòng có màu quanh nó là mống mắt, làm lỗ ấy to ra hay nhỏ lại. Bạn chẳng cần phải nghĩ gì cả.") },

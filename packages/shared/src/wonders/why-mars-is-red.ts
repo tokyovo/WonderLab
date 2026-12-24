@@ -47,6 +47,12 @@ export const whyMarsIsRed = defineWonder({
       { text: t("Blow red dust over the whole planet", "Thổi bụi đỏ phủ khắp hành tinh"), goal: { kind: "result", index: 3 } },
       { text: t("Drill a rusty rock. What color is inside?", "Khoan hòn đá gỉ xem bên trong màu gì"), goal: { kind: "result", index: 6 } },
     ],
+    shots: [
+      null,
+      { added: [0, 1, 2, 4] },
+      { added: [0, 1, 4, 5] },
+      null,
+    ],
   },
   story: [
     { icon: "🔩", title: t("Like an old nail", "Giống chiếc đinh cũ"), body: t("Mars rocks have iron in them. Long ago some of that iron joined with oxygen and turned to rust, the same stuff you see on an old nail.", "Đá Sao Hỏa có chứa sắt. Từ rất lâu, một phần sắt ấy kết hợp với oxygen và biến thành gỉ, giống lớp gỉ trên chiếc đinh cũ.") },

@@ -41,6 +41,12 @@ export const whyIsTheOceanBlue = defineWonder({
       { text: t("Dive deep down into the blue light", "Lặn sâu xuống vùng chỉ còn ánh xanh"), goal: { kind: "band", index: 3, where: [{ slider: 0, min: 40 }] } },
       { text: t("Stay near the top. Make the fish dark", "Ở gần mặt nước mà cá vẫn sẫm đen"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 8 }] } },
     ],
+    shots: [
+      null,
+      { values: [4, 20] },
+      { values: [60, 10] },
+      null,
+    ],
   },
   story: [
     { icon: "🌈", title: t("Sunlight is a rainbow", "Ánh nắng là cầu vồng"), body: t("White sunlight holds all the colors. Water soaks up red light first, then orange and yellow. Blue light travels the farthest.", "Ánh nắng trắng chứa đủ mọi màu. Nước hút ánh đỏ trước, rồi đến cam và vàng. Ánh xanh lam đi được xa nhất.") },

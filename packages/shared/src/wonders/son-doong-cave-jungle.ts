@@ -37,6 +37,12 @@ export const sonDoongCaveJungle = defineWonder({
       { text: t("Go up to the highest roof", "Lên tới trần hang cao nhất"), goal: { kind: "find", index: 5 } },
       { text: t("Find the tiny drops in a cave cloud", "Tìm giọt nước tí xíu trong đám mây"), goal: { kind: "find", index: 0 } },
     ],
+    shots: [
+      null,
+      { power: 1.5 },
+      { power: -4.75 },
+      { power: 0.25 },
+    ],
   },
   story: [
     { icon: "🏞️", title: t("A river made it", "Dòng sông tạo nên hang"), body: t("Over millions of years, a river wore a tunnel through limestone. It grew into the largest cave passage we know of. The river still flows inside.", "Qua hàng triệu năm, một dòng sông bào mòn núi đá vôi thành đường hầm. Đường hầm ấy lớn dần thành lối hang lớn nhất mà con người từng biết. Dòng sông nay vẫn chảy bên trong.") },

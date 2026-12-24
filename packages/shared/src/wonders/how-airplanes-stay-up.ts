@@ -43,6 +43,12 @@ export const howAirplanesStayUp = defineWonder({
       { text: t("Fly straight and level", "Bay thật thẳng, không lên cũng không xuống"), goal: { kind: "band", index: 1 } },
       { text: t("Fly slowly, but stay level", "Bay chầm chậm mà vẫn thật thẳng"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 120 }] } },
     ],
+    shots: [
+      null,
+      { values: [240, 4, 16] },
+      { values: [100, 14, 24] },
+      null,
+    ],
   },
   story: [
     { icon: "👇", title: t("Push the air down", "Đẩy không khí xuống"), body: t("A moving wing turns the air downward. The air pushes back up on the wing. That upward push is called lift.", "Cánh máy bay lao đi và hướng không khí xuống dưới. Không khí đẩy ngược cánh lên trên. Lực đẩy lên đó gọi là lực nâng.") },

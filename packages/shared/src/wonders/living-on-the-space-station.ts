@@ -36,6 +36,12 @@ export const livingOnTheSpaceStation = defineWonder({
       { text: t("Find what 4 jobs need", "Tìm đúng thứ cần cho 4 việc"), goal: { kind: "right", count: 4 } },
       { text: t("Finish every job on the station", "Làm đúng hết mọi việc trên trạm"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [null, null, null, null, 1, null], checks: 1 },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "🌬️", title: t("Air does gravity's job", "Gió làm thay trọng lực"), body: t("At home, crumbs and water fall down. On the station they would float off. So fans make air flow, and the air carries things where they should go.", "Ở nhà, vụn bánh và nước rơi xuống. Trên trạm, chúng bay lung tung. Vì thế quạt tạo ra luồng gió, và gió đưa mọi thứ về đúng chỗ.") },

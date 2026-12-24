@@ -36,6 +36,12 @@ export const whyPlutoIsADwarfPlanet = defineWonder({
       { text: t("Sort 4 worlds into the right basket", "Xếp 4 thiên thể vào đúng giỏ"), goal: { kind: "right", count: 4 } },
       { text: t("Sort them all. Where does Pluto go?", "Xếp đúng hết. Sao Diêm Vương ở đâu nhỉ?"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [1, null, null, null, null, null], checks: 1 },
+      { slots: [null, null, null, null, null, 1], checks: 1 },
+      null,
+    ],
   },
   story: [
     { icon: "📏", title: t("Three planet rules", "Ba quy tắc của hành tinh"), body: t("In 2006, astronomers agreed on three rules. A planet goes around the Sun. It is round. And it has cleared away other things of similar size near its path.", "Năm 2006, các nhà thiên văn thống nhất ba quy tắc. Hành tinh phải quay quanh Mặt Trời. Nó phải tròn. Và nó phải dọn sạch những vật lớn tương tự ở gần đường đi.") },

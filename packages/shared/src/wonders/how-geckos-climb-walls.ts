@@ -42,6 +42,12 @@ export const howGeckosClimbWalls = defineWonder({
       { text: t("Now hang on by one foot!", "Giờ treo mình bằng một chân thôi!"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 1 }] } },
       { text: t("Help the gecko hold a mango too", "Giúp tắc kè giữ thêm một quả xoài"), goal: { kind: "band", index: 2 } },
     ],
+    shots: [
+      null,
+      { values: [4, 200] },
+      { values: [2, 30] },
+      { values: [1, 200] },
+    ],
   },
   story: [
     { icon: "🪮", title: t("Hairs with split ends", "Lông chẻ ngọn"), body: t("One gecko hair is about ten times thinner than your hair. Its tip splits into hundreds of tiny flat ends. They fit into the smallest bumps on a wall.", "Một sợi lông ở chân tắc kè mảnh hơn tóc bạn khoảng mười lần. Ngọn lông chẻ thành hàng trăm đầu dẹt tí hon, áp khít vào cả những chỗ gồ ghề nhỏ nhất.") },

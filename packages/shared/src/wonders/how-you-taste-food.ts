@@ -36,6 +36,12 @@ export const howYouTasteFood = defineWonder({
       { text: t("Match 4 cards with their helper", "Ghép đúng 4 thẻ với bạn giúp việc"), goal: { kind: "right", count: 4 } },
       { text: t("Match them all. Mint is tricky!", "Ghép đúng hết. Coi chừng bạc hà nhé!"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      null,
+      { slots: [null, 1, null, null, null, 1], checks: 1 },
+      { slots: [null, null, 2, null, 2, null], checks: 1 },
+    ],
   },
   story: [
     { icon: "👅", title: t("Five tastes", "Năm vị"), body: t("Taste buds on your tongue, the roof of your mouth and your throat spot five basic tastes: sweet, sour, salty, bitter and savory umami.", "Các nụ vị giác trên lưỡi, vòm miệng và cổ họng nhận ra năm vị cơ bản: ngọt, chua, mặn, đắng và umami, tức vị ngọt thịt.") },

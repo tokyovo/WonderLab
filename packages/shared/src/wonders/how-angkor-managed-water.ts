@@ -39,6 +39,12 @@ export const howAngkorManagedWater = defineWonder({
       { text: t("Make a steeper canal, but keep it just right", "Đào kênh dốc hơn mà nước vẫn vừa đẹp"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 10 }] } },
       { text: t("Fill the canal deep, but keep it gentle", "Cho nước thật sâu mà vẫn chảy vừa đẹp"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 3 }] } },
     ],
+    shots: [
+      null,
+      null,
+      { values: [10, 2] },
+      { values: [40, 4] },
+    ],
   },
   story: [
     { icon: "🌧️", title: t("Too much, then too little", "Lúc thừa, lúc thiếu"), body: t("Around Angkor in Cambodia, it rains hard for about half the year and hardly at all in the other half. The Khmer people needed to calm the floods and save water for later.", "Ở vùng Angkor của Campuchia, nửa năm mưa như trút, nửa năm gần như không mưa. Người Khmer phải vừa chế ngự lũ, vừa để dành nước cho mùa khô.") },

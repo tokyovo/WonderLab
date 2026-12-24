@@ -42,6 +42,12 @@ export const whyTheSkyIsBlue = defineWonder({
       { text: t("Make nearly all the blue light bounce away", "Làm ánh sáng lam nảy đi gần hết"), goal: { kind: "band", index: 2, where: [{ slider: 0, min: 450, max: 490 }] } },
       { text: t("Make a sunset. Find light that reaches you", "Đến hoàng hôn, tìm màu vẫn tới mắt bạn"), goal: { kind: "band", index: 1, where: [{ slider: 1, min: 25 }] } },
     ],
+    shots: [
+      null,
+      { values: [460, 1] },
+      { values: [460, 38] },
+      { values: [400, 1] },
+    ],
   },
   story: [
     { icon: "🌈", title: t("White light is a mix", "Ánh sáng trắng là hỗn hợp"), body: t("Sunlight looks white, but every color of the rainbow is inside it. Each color is a wave. Blue waves are short and red waves are long.", "Ánh nắng trông trắng, nhưng chứa đủ các màu cầu vồng. Mỗi màu là một loại sóng. Sóng ánh sáng xanh thì ngắn, sóng ánh sáng đỏ thì dài.") },

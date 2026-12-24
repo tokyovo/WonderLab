@@ -37,6 +37,12 @@ export const howMapsGotBetter = defineWonder({
       { text: t("Now place 4 cards correctly", "Giờ đặt đúng 4 tấm thẻ nhé"), goal: { kind: "right", count: 4 } },
       { text: t("Go from the oldest map to the newest", "Đi từ bản đồ xưa nhất đến mới nhất"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [0, 1, 2, 3, 4, null], checks: 1 },
+      { slots: [0, 1, 2, 3, null, null], checks: 1 },
+      { slots: [0, 1, 2, 3, 4, 5], checks: 1 },
+    ],
   },
   story: [
     { icon: "📍", title: t("Two numbers for every place", "Hai con số cho mỗi nơi"), body: t("One number says how far north or south you are. That is latitude. The other says how far east or west. That is longitude. With both, anyone can find the same spot.", "Một số cho biết bạn ở xa về phía bắc hay nam bao nhiêu. Đó là vĩ độ. Số kia cho biết về phía đông hay tây. Đó là kinh độ. Có cả hai, ai cũng tìm ra đúng chỗ.") },

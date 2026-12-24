@@ -37,6 +37,12 @@ export const howShipsOfSteelFloat = defineWonder({
       { text: t("Float the thick steel box with 2 crates", "Cho hộp thép dày chở 2 thùng mà vẫn nổi"), goal: { kind: "carry", count: 2, material: 2 } },
       { text: t("Carry 10 crates in the thin steel hull", "Chở 10 thùng bằng vỏ thép mỏng"), goal: { kind: "carry", count: 10, material: 3 } },
     ],
+    shots: [
+      null,
+      { material: 2, cubicMetres: 3, cargo: 2 },
+      { material: 3, cubicMetres: 3, cargo: 12 },
+      { material: 3, cubicMetres: 2, cargo: 10 },
+    ],
   },
   story: [
     { icon: "🥣", title: t("Shape beats stuff", "Hình dạng mới là bí quyết"), body: t("Squash clay into a ball and it sinks. Press the same clay into a bowl and it floats. Nothing was added. The bowl just pushes more water aside.", "Vo đất nặn thành viên tròn, nó chìm. Nặn chính cục đất ấy thành cái bát, nó nổi. Chẳng thêm gì cả. Cái bát chỉ đẩy được nhiều nước hơn.") },

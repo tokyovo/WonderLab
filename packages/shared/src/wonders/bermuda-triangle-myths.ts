@@ -36,6 +36,12 @@ export const bermudaTriangleMyths = defineWonder({
       { text: t("Now get 5 clues right", "Giờ xếp cho đúng 5 manh mối"), goal: { kind: "right", count: 5 } },
       { text: t("Sort every clue, like a detective", "Làm thám tử: xếp đúng hết manh mối"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [0, null, 0, null, null, null], checks: 1 },
+      { slots: [null, null, null, null, null, 0], checks: 1 },
+      { slots: [0, 1, 0, 1, 1, 0], checks: 1 },
+    ],
   },
   story: [
     { icon: "✍️", title: t("The name came from a magazine", "Cái tên đến từ một tờ tạp chí"), body: t("A writer used the name “Bermuda Triangle” in a magazine in 1964. Books and films followed. The place is on no official map, and writers draw its edges in different spots.", "Năm 1964, một tác giả dùng tên “Tam giác Bermuda” trên tạp chí. Rồi sách và phim ăn theo. Không có bản đồ chính thức nào ghi nơi này, và mỗi người vẽ ranh giới một kiểu.") },

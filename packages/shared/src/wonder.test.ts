@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { getTopicBySlug } from "./catalog.ts";
-import { labIssues, launchEngine, type Lab } from "./labs/index.ts";
+import { ENGINES, labIssues, launchEngine, type Engine, type Lab } from "./labs/index.ts";
 import { answerReview, dueReviews, parseReviews, startReview } from "./review.ts";
 import { t, wonderIssues } from "./wonder.ts";
 import { WONDERS } from "./wonders/index.ts";
@@ -11,6 +11,29 @@ describe("every wonder", () => {
   it.each(WONDERS.map((wonder) => [wonder.slug, wonder] as const))("%s can be played and won", (_, wonder) => {
     expect(wonderIssues(wonder)).toEqual([]);
     expect(getTopicBySlug(wonder.slug)).toBeDefined();
+  });
+});
+
+// Every setting a reader can reach. An arrange lab lists only answers filled in
+// from the start, so there each filled place must hold its right answer.
+function reachable(lab: Lab, shot: unknown): boolean {
+  if (lab.engine === "arrange") {
+    const { config } = lab;
+    const { slots } = shot as { readonly slots: readonly (number | null)[] };
+    const answers = config.mode === "order" ? config.items.map((_, i) => i) : config.items.map((item) => item.bin);
+    return slots.length === answers.length && slots.some((slot) => slot !== null) && slots.every((slot, i) => slot === null || slot === answers[i]);
+  }
+  const engine = ENGINES[lab.engine] as unknown as Engine<unknown, unknown, unknown, unknown>;
+  const wanted = JSON.stringify(shot);
+  return [...engine.inputs(lab.config)].some((input) => JSON.stringify(input) === wanted);
+}
+
+describe("every story picture", () => {
+  it.each(WONDERS.map((wonder) => [wonder.slug, wonder] as const))("%s shows its lab at settings a reader can reach", (_, { lab, story }) => {
+    const shots = lab.shots ?? [];
+    expect(shots.length).toBe(story.length);
+    expect(shots.filter((shot) => shot !== null && !reachable(lab, shot))).toEqual([]);
+    expect(shots.filter((shot, i) => shot !== null && JSON.stringify(shot) === JSON.stringify(shots[i - 1]))).toEqual([]);
   });
 });
 

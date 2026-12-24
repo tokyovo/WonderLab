@@ -40,6 +40,12 @@ export const muCangChaiRiceTerraces = defineWonder({
       { text: t("Use only a little water. Keep rice happy", "Suối ít nước thôi mà lúa vẫn tươi tốt"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 2 }] } },
       { text: t("Let the stream rush in. Keep rice happy", "Suối chảy ào vào mà lúa vẫn tươi tốt"), goal: { kind: "band", index: 1, where: [{ slider: 0, min: 8 }] } },
     ],
+    shots: [
+      null,
+      { values: [3, 5, 2] },
+      { values: [10, 3, 5] },
+      null,
+    ],
   },
   story: [
     { icon: "🌲", title: t("It starts in the forest", "Bắt đầu từ rừng"), body: t("Streams run down from the forest above. Farmers lead the water through ditches and split bamboo to the highest field. Water runs downhill by itself, so nobody needs a pump.", "Suối chảy xuống từ khu rừng trên cao. Bà con dẫn nước theo mương và máng tre vào thửa ruộng cao nhất. Nước tự chảy xuống dốc nên không cần máy bơm.") },

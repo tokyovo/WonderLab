@@ -35,6 +35,12 @@ export const whyWeDream = defineWonder({
       { text: t("Relax the brain, but stay awake", "Cho não thư giãn mà vẫn còn thức"), goal: { kind: "landmark", index: 2 } },
       { text: t("Make dream waves: quick and very low", "Tạo sóng giấc mơ: thật nhanh, thật thấp"), goal: { kind: "landmark", index: 3, maxStrength: 1 } },
     ],
+    shots: [
+      null,
+      { rate: 2, strength: 5 },
+      { rate: 20, strength: 2 },
+      null,
+    ],
   },
   story: [
     { icon: "📈", title: t("Your brain makes waves", "Não tạo ra sóng"), body: t("Brain cells send tiny electric signals. Doctors can stick small sensors on the head and see the signals as wavy lines.", "Tế bào não gửi đi những tín hiệu điện rất nhỏ. Bác sĩ dán các miếng cảm biến lên đầu và thấy tín hiệu hiện thành đường lượn sóng.") },

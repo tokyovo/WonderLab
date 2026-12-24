@@ -36,10 +36,16 @@ export const whyDoEarthquakesHappen = defineWonder({
       { text: t("Rock the very tall tower", "Làm tòa tháp thật cao lắc lư"), goal: { kind: "landmark", index: 0 } },
       { text: t("Rock the tower with a gentle push", "Đẩy nhẹ thôi mà tháp cao vẫn lắc"), goal: { kind: "landmark", index: 0, maxStrength: 2 } },
     ],
+    shots: [
+      null,
+      null,
+      { rate: 1, strength: 4 },
+      { rate: 6, strength: 3 },
+    ],
   },
   story: [
     { icon: "🧩", title: t("A cracked shell", "Lớp vỏ nứt"), body: t("Earth's hard outside is split into giant pieces called plates. They creep along about as fast as your fingernails grow.", "Lớp vỏ cứng của Trái Đất vỡ thành những mảnh khổng lồ gọi là mảng kiến tạo. Chúng nhích đi chậm như móng tay bạn mọc.") },
-    { icon: "⛰️", title: t("Stuck, stuck, SNAP!", "Kẹt, kẹt, rồi TRƯỢT!"), body: t("Rough rocks get stuck, but the plates keep pushing. The rock bends for years. Then it suddenly slips along a crack called a fault. That is an earthquake.", "Đá sần sùi bị kẹt lại, nhưng các mảng vẫn cứ đẩy. Đá cong dần suốt nhiều năm. Rồi nó bất ngờ trượt theo vết nứt gọi là đứt gãy. Đó là động đất.") },
+    { icon: "🪨", title: t("Stuck, stuck, SNAP!", "Kẹt, kẹt, rồi TRƯỢT!"), body: t("Rough rocks get stuck, but the plates keep pushing. The rock bends for years. Then it suddenly slips along a crack called a fault. That is an earthquake.", "Đá sần sùi bị kẹt lại, nhưng các mảng vẫn cứ đẩy. Đá cong dần suốt nhiều năm. Rồi nó bất ngờ trượt theo vết nứt gọi là đứt gãy. Đó là động đất.") },
     { icon: "〰️", title: t("Waves race away", "Sóng chạy đi khắp nơi"), body: t("The slip sends waves through the ground, like ripples in a pond. Some shake fast and some roll slowly.", "Cú trượt gửi những đợt sóng qua lòng đất, giống gợn sóng trên mặt ao. Có sóng rung nhanh, có sóng đung đưa chậm.") },
     { icon: "🎵", title: t("Every building has a beat", "Mỗi tòa nhà có một nhịp"), body: t("It's like a swing: small pushes at the right time make it go high. Little houses have a quick beat and tall towers have a slow one. Engineers plan for this.", "Giống như chơi xích đu: đẩy nhẹ mà đúng nhịp thì xích đu bay cao. Nhà nhỏ có nhịp nhanh, tháp cao có nhịp chậm. Kỹ sư tính trước điều này khi xây nhà.") },
   ],

@@ -38,12 +38,18 @@ export const howMushroomsConnectForests = defineWonder({
       { text: t("Now let the trees on their own win", "Giờ để những cây sống một mình thắng"), goal: { kind: "share", of: 1, atLeast: 0.6 } },
       { text: t("Make the fungus vanish", "Làm cho nấm biến mất"), goal: { kind: "gone", of: 2 } },
     ],
+    shots: [
+      null,
+      { environment: 1, round: 10 },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "🍄", title: t("A mushroom is like an apple", "Cây nấm giống như quả táo"), body: t("The mushroom you see is only the part that spreads spores, a bit like fruit. The rest of the fungus is a web of threads in the soil, thinner than a hair.", "Cây nấm bạn thấy chỉ là phần phát tán bào tử, hơi giống quả trên cây. Phần còn lại là mạng sợi trong đất, mảnh hơn cả sợi tóc.") },
     { icon: "🤝", title: t("A fair swap, most of the time", "Trao đổi, thường là có lợi"), body: t("Threads reach places roots can't. They bring back water and minerals. In poor soil that's a great deal. In very rich soil it may not be worth the sugar. Our lab's numbers are made up.", "Sợi nấm len tới những chỗ rễ không vào được, rồi mang về nước và muối khoáng. Đất nghèo thì quá hời. Đất rất giàu thì có khi không đáng. Các con số ở đây là tưởng tượng.") },
     { icon: "🕸️", title: t("Threads can link trees", "Sợi nấm có thể nối các cây"), body: t("One fungus can touch the roots of two trees. Scientists have found such links in real forests. People call this the wood-wide web. Only a few forests have been mapped.", "Một cây nấm có thể chạm rễ của hai cây rừng. Các nhà khoa học đã tìm thấy những mối nối như thế. Người ta gọi vui là mạng internet của rừng. Mới chỉ có vài khu rừng được vẽ bản đồ.") },
-    { icon: "❓", title: t("Do trees feed their babies?", "Cây mẹ có nuôi cây con?"), body: t("You may hear that mother trees send food to their young through fungi. Nobody has shown this clearly in a real forest. Some food moves between trees, but how much, and by which path, is still debated.", "Có thể bạn từng nghe cây mẹ gửi thức ăn cho cây con qua nấm. Chưa ai chứng minh rõ điều này trong rừng thật. Có chất đi từ cây này sang cây kia, nhưng bao nhiêu và theo đường nào thì còn tranh luận.") },
+    { icon: "🌱", title: t("Do trees feed their babies?", "Cây mẹ có nuôi cây con?"), body: t("You may hear that mother trees send food to their young through fungi. Nobody has shown this clearly in a real forest. Some food moves between trees, but how much, and by which path, is still debated.", "Có thể bạn từng nghe cây mẹ gửi thức ăn cho cây con qua nấm. Chưa ai chứng minh rõ điều này trong rừng thật. Có chất đi từ cây này sang cây kia, nhưng bao nhiêu và theo đường nào thì còn tranh luận.") },
   ],
   prove: [
     {

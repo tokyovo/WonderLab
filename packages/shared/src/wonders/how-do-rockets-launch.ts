@@ -26,6 +26,12 @@ export const howDoRocketsLaunch = defineWonder({
       { text: t("Add fuel until it's too heavy to fly", "Thêm nhiên liệu đến khi nặng quá, hết bay"), goal: { kind: "stuck" } },
       { text: t("Fly all the way to space", "Bay lên tận vũ trụ"), goal: { kind: "reach", km: 100 } },
     ],
+    shots: [
+      null,
+      { engines: 1, tanks: 4, launched: true },
+      { engines: 2, tanks: 2, launched: true },
+      null,
+    ],
   },
   story: [
     { icon: "🔥", title: t("Push down, go up", "Đẩy xuống, bay lên"), body: t("The engine throws hot gas down very fast. The gas pushes back and the rocket goes up.", "Động cơ phụt khí nóng xuống rất nhanh. Khí đẩy ngược lại và tên lửa bay lên.") },

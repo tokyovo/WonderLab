@@ -39,6 +39,12 @@ export const howMagnetsWork = defineWonder({
       { text: t("Grab a whole bunch of clips", "Hút lên cả một chùm kẹp giấy"), goal: { kind: "band", index: 2 } },
       { text: t("Grab a bunch with a weak magnet", "Hút cả chùm bằng một nam châm yếu"), goal: { kind: "band", index: 2, where: [{ slider: 0, max: 2 }] } },
     ],
+    shots: [
+      null,
+      null,
+      { values: [4, 3] },
+      null,
+    ],
   },
   story: [
     { icon: "📏", title: t("Close is powerful", "Càng gần càng khỏe"), body: t("In our lab, twice as far means only a quarter of the pull. This is a simple model. Between two real magnets that are far apart, the force fades even faster.", "Trong trò chơi, xa gấp đôi thì lực hút chỉ còn một phần tư. Đây là cách tính đơn giản. Với hai nam châm thật ở xa nhau, lực còn yếu đi nhanh hơn nữa.") },

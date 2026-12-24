@@ -40,12 +40,18 @@ export const whyJupiterHasAGiantStorm = defineWonder({
       { text: t("Make a storm that lives a person's lifetime", "Tạo cơn bão sống lâu bằng một đời người"), goal: { kind: "band", index: 2 } },
       { text: t("Make a storm that lasts hundreds of years", "Tạo cơn bão kéo dài mấy trăm năm"), goal: { kind: "band", index: 3 } },
     ],
+    shots: [
+      null,
+      { values: [8, 200] },
+      { values: [1, 400] },
+      null,
+    ],
   },
   story: [
     { icon: "🟥", title: t("Bigger than Earth", "To hơn cả Trái Đất"), body: t("The Great Red Spot is a storm wider than our whole planet. Its winds blow at more than 400 km/h, stronger than any typhoon on Earth.", "Vết Đỏ Lớn là cơn bão rộng hơn cả hành tinh của chúng ta. Gió trong đó thổi hơn 400 km/h, mạnh hơn mọi cơn bão trên Trái Đất.") },
     { icon: "🏝️", title: t("Nothing to trip on", "Chẳng vấp vào đâu cả"), body: t("Typhoons feed on warm sea water. Over land they lose their food and rub against the ground, so they fade. Jupiter's storms float in deep gas, with no coast to hit.", "Bão trên Trái Đất sống nhờ nước biển ấm. Vào đất liền, bão hết thức ăn lại bị mặt đất cản nên tan. Bão Sao Mộc trôi trong biển khí sâu, không có bờ để đổ bộ.") },
     { icon: "🎡", title: t("Rolling between winds", "Lăn giữa hai luồng gió"), body: t("Jupiter spins once in about 10 hours. Its winds blow in long belts, some east and some west. The storm rolls between two of them, like a ball between your hands.", "Sao Mộc quay một vòng chỉ hết khoảng 10 giờ. Gió ở đó thổi thành dải dài, dải sang đông, dải sang tây. Cơn bão lăn giữa hai dải gió như viên bi giữa hai bàn tay.") },
-    { icon: "🧪", title: t("A toy, and a mystery", "Trò chơi và điều bí ẩn"), body: t("Our lab is a simple toy, not a real forecast. The real storm has been watched since 1831. It is shrinking, and nobody knows how long it will last.", "Trò chơi này chỉ là mô hình đơn giản, không phải dự báo thật. Người ta theo dõi cơn bão từ năm 1831. Nó đang nhỏ dần, và chưa ai biết nó còn sống bao lâu.") },
+    { icon: "🔭", title: t("A toy, and a mystery", "Trò chơi và điều bí ẩn"), body: t("Our lab is a simple toy, not a real forecast. The real storm has been watched since 1831. It is shrinking, and nobody knows how long it will last.", "Trò chơi này chỉ là mô hình đơn giản, không phải dự báo thật. Người ta theo dõi cơn bão từ năm 1831. Nó đang nhỏ dần, và chưa ai biết nó còn sống bao lâu.") },
   ],
   prove: [
     {

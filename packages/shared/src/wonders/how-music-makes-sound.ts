@@ -35,12 +35,18 @@ export const howMusicMakesSound = defineWonder({
       { text: t("Now play only half the string", "Giờ chỉ gảy nửa sợi dây thôi"), goal: { kind: "landmark", index: 2 } },
       { text: t("Play the orchestra's note nice and loud", "Chơi thật to nốt của dàn nhạc"), goal: { kind: "landmark", index: 3, minStrength: 4 } },
     ],
+    shots: [
+      null,
+      { rate: 440, strength: 5 },
+      { rate: 260, strength: 3 },
+      null,
+    ],
   },
   story: [
     { icon: "🫨", title: t("Everything musical shakes", "Nhạc cụ nào cũng rung"), body: t("A string, a drum skin, the air in a flute: each one shakes. The shaking pushes the air, and a wave of tiny pushes travels to your ear.", "Dây đàn, mặt trống, không khí trong ống sáo: tất cả đều rung. Chúng đẩy không khí, và làn sóng những cú đẩy nhỏ ấy truyền tới tai bạn.") },
     { icon: "🎚️", title: t("Fast is high, big is loud", "Nhanh thì cao, mạnh thì to"), body: t("More shakes each second make a higher note. Bigger shakes make a louder one. You can change one and leave the other alone.", "Rung nhiều lần hơn mỗi giây thì nốt cao hơn. Rung mạnh hơn thì tiếng to hơn. Bạn có thể đổi cái này mà giữ nguyên cái kia.") },
     { icon: "🎋", title: t("One string, many notes", "Một dây, nhiều nốt"), body: t("Vietnam's đàn bầu has just one string. The player touches it lightly at special spots to make high, bell-like notes, and bends a rod to slide the notes up and down.", "Đàn bầu chỉ có một dây. Người chơi chạm nhẹ vào những điểm đặc biệt để tạo tiếng cao, trong như chuông, rồi uốn cần đàn cho nốt nhạc luyến lên luyến xuống.") },
-    { icon: "🎨", title: t("Same note, different voice", "Cùng nốt, khác giọng"), body: t("A flute and a violin can play the same note, yet you can tell which is which. Each adds its own mix of higher, softer notes on top. That mix is its timbre.", "Sáo và vĩ cầm chơi cùng một nốt mà bạn vẫn phân biệt được. Mỗi nhạc cụ trộn thêm những âm cao và nhỏ theo cách riêng. Đó là âm sắc.") },
+    { icon: "🎻", title: t("Same note, different voice", "Cùng nốt, khác giọng"), body: t("A flute and a violin can play the same note, yet you can tell which is which. Each adds its own mix of higher, softer notes on top. That mix is its timbre.", "Sáo và vĩ cầm chơi cùng một nốt mà bạn vẫn phân biệt được. Mỗi nhạc cụ trộn thêm những âm cao và nhỏ theo cách riêng. Đó là âm sắc.") },
   ],
   prove: [
     {

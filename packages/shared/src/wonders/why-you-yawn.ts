@@ -36,6 +36,12 @@ export const whyYouYawn = defineWonder({
       { text: t("Sort 4 yawn cards correctly", "Xếp đúng 4 thẻ về cái ngáp"), goal: { kind: "right", count: 4 } },
       { text: t("Sort them all. Try not to yawn!", "Xếp đúng hết. Đừng ngáp nhé!"), goal: { kind: "all" } },
     ],
+    shots: [
+      null,
+      { slots: [1, null, null, null, null, null], checks: 1 },
+      { slots: [null, null, 2, null, null, 2], checks: 1 },
+      { slots: [null, null, null, 0, null, null], checks: 1 },
+    ],
   },
   story: [
     { icon: "🥱", title: t("One yawn, step by step", "Một cái ngáp diễn ra thế nào"), body: t("Your jaw opens very wide and you take a long, deep breath in. There is a tiny pause, then the air goes out. The whole thing lasts about 5 seconds.", "Hàm mở thật rộng và bạn hít vào một hơi dài, sâu. Dừng một chút xíu, rồi hơi thở ra. Tất cả chỉ khoảng 5 giây.") },

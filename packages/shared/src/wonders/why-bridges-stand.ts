@@ -40,12 +40,18 @@ export const whyBridgesStand = defineWonder({
       { text: t("Let five children stand on it safely", "Cho năm bạn đứng lên mà cầu vẫn vững"), goal: { kind: "band", index: 0, where: [{ slider: 2, min: 5 }] } },
       { text: t("Hold all five over a wide gap", "Đỡ cả năm bạn khi hai trụ cách xa"), goal: { kind: "band", index: 0, where: [{ slider: 0, min: 5 }, { slider: 2, min: 5 }] } },
     ],
+    shots: [
+      { values: [4, 4, 2] },
+      { values: [2, 4, 2] },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "🪵", title: t("Squeezed on top, stretched below", "Trên bị nén, dưới bị kéo"), body: t("Stand on a plank and it bends. The top gets squeezed and the bottom gets stretched. A bridge stands when its parts can take it. Our lab only shows the bend. Real builders also check that nothing snaps.", "Đứng lên tấm ván, nó cong xuống. Mặt trên bị nén lại, mặt dưới bị kéo giãn ra. Cầu đứng vững khi các bộ phận chịu được cả hai. Trò chơi này chỉ cho xem độ võng. Kỹ sư thật còn phải tính để cầu không gãy.") },
     { icon: "🏛️", title: t("The magic of a short gap", "Bí quyết: nhịp ngắn"), body: t("Halve the gap and the same load bends the plank 8 times less. So builders add a pillar in the middle. A long bridge can be many short ones in a row.", "Khoảng cách giảm một nửa thì cùng sức nặng ấy, ván võng ít hơn 8 lần. Vì thế người ta dựng thêm trụ ở giữa. Cầu dài có thể là nhiều nhịp ngắn nối nhau.") },
-    { icon: "🌈", title: t("Arches love a squeeze", "Cầu vòm thích bị nén"), body: t("An arch passes the weight along its curve and into the ground. Every stone just gets pressed. Stone is great at that, so some Roman arches still stand.", "Vòm cầu truyền sức nặng theo đường cong xuống đất. Viên đá nào cũng chỉ bị ép lại. Đá chịu ép rất giỏi, nên nhiều vòm cầu La Mã vẫn còn đứng.") },
-    { icon: "🪢", title: t("Hanging from cables", "Treo trên dây cáp"), body: t("Bridges with the longest gaps hang from steel cables, because steel is great at being pulled. Mỹ Thuận Bridge in Vietnam crosses the Tiền River with cables like the strings of a harp.", "Những cây cầu có nhịp dài nhất treo trên cáp thép, vì thép chịu kéo rất tốt. Cầu Mỹ Thuận bắc qua sông Tiền có những sợi cáp xòe ra như dây đàn.") },
+    { icon: "🧱", title: t("Arches love a squeeze", "Cầu vòm thích bị nén"), body: t("An arch passes the weight along its curve and into the ground. Every stone just gets pressed. Stone is great at that, so some Roman arches still stand.", "Vòm cầu truyền sức nặng theo đường cong xuống đất. Viên đá nào cũng chỉ bị ép lại. Đá chịu ép rất giỏi, nên nhiều vòm cầu La Mã vẫn còn đứng.") },
+    { icon: "🌉", title: t("Hanging from cables", "Treo trên dây cáp"), body: t("Bridges with the longest gaps hang from steel cables, because steel is great at being pulled. Mỹ Thuận Bridge in Vietnam crosses the Tiền River with cables like the strings of a harp.", "Những cây cầu có nhịp dài nhất treo trên cáp thép, vì thép chịu kéo rất tốt. Cầu Mỹ Thuận bắc qua sông Tiền có những sợi cáp xòe ra như dây đàn.") },
   ],
   prove: [
     {

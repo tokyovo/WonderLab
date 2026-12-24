@@ -43,6 +43,12 @@ export const couldWeLiveOnMars = defineWonder({
       { text: t("Pump some air into your little house", "Bơm chút không khí vào ngôi nhà nhỏ"), goal: { kind: "band", index: 1, where: [{ slider: 2, min: 10 }] } },
       { text: t("Make enough air to take off your suit", "Bơm đủ không khí để cởi đồ bảo hộ"), goal: { kind: "band", index: 2 } },
     ],
+    shots: [
+      null,
+      { values: [100, 100, 0] },
+      null,
+      { values: [0, 0, 90] },
+    ],
   },
   story: [
     { icon: "🎈", title: t("The missing push", "Thiếu một sức ép"), body: t("Earth's air presses on you all day, and your body is used to it. On Mars that push is over 100 times weaker, so you need a suit or a sealed home.", "Không khí Trái Đất ép lên bạn suốt ngày và cơ thể đã quen. Trên Sao Hỏa, sức ép đó yếu hơn trên 100 lần, nên bạn cần bộ đồ kín hoặc ngôi nhà kín.") },

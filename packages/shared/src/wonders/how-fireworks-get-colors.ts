@@ -48,6 +48,12 @@ export const howFireworksGetColors = defineWonder({
       { text: t("Find the metal that glows blue", "Tìm kim loại phát sáng xanh lam"), goal: { kind: "result", index: 4 } },
       { text: t("Mix two metals to make purple", "Trộn hai kim loại thành màu tím"), goal: { kind: "result", index: 7 } },
     ],
+    shots: [
+      null,
+      { added: [0, 4] },
+      { added: [0, 5] },
+      null,
+    ],
   },
   story: [
     { icon: "⚡", title: t("Jump up, fall back", "Nhảy lên, rơi xuống"), body: t("Heat gives the electrons in a metal extra energy, and they jump up. When they drop back, the energy leaves as light. Each metal has its own size of jump, so its own color.", "Nhiệt cho electron trong kim loại thêm năng lượng nên chúng nhảy lên. Khi rơi về chỗ cũ, chúng nhả ra ánh sáng. Mỗi kim loại có bước nhảy riêng nên có màu riêng.") },

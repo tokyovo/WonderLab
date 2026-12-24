@@ -38,11 +38,17 @@ export const theMoonKeepsOneFace = defineWonder({
       { text: t("Make the far side all dark", "Làm cho mặt xa tối hẳn"), goal: { kind: "arc", arcs: [4] } },
       { text: t("Give both sides the same sunlight", "Chia nắng cho hai mặt bằng nhau"), goal: { kind: "arc", arcs: [2, 6] } },
     ],
+    shots: [
+      null,
+      { deg: 90 },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "🙈", title: t("Hidden, not dark", "Khuất chứ không tối"), body: t("When we see no Moon at all, the far side is having a bright, sunny day. When our Moon is full, it is night over there.", "Khi ta không thấy trăng đâu cả, mặt xa đang là ban ngày đầy nắng. Khi ta thấy trăng tròn thì ở đó là ban đêm.") },
     { icon: "🌀", title: t("The Moon does spin", "Mặt Trăng vẫn tự quay"), body: t("The Moon goes around Earth in about 27 days. It also spins once in about 27 days. The two match, so the same face always points at us.", "Mặt Trăng đi một vòng quanh Trái Đất mất khoảng 27 ngày. Nó tự quay một vòng cũng mất khoảng 27 ngày. Hai nhịp khớp nhau nên một mặt luôn hướng về ta.") },
-    { icon: "🛑", title: t("Earth was the brake", "Trái Đất là cái phanh"), body: t("Long ago the Moon spun faster. Earth's pull stretched it a tiny bit and slowed its spin, until one spin took as long as one trip around us.", "Ngày xưa Mặt Trăng quay nhanh hơn. Lực hút của Trái Đất kéo nó hơi phình ra và hãm nó chậm dần, đến khi một vòng tự quay dài bằng một vòng quanh ta.") },
+    { icon: "🌍", title: t("Earth was the brake", "Trái Đất là cái phanh"), body: t("Long ago the Moon spun faster. Earth's pull stretched it a tiny bit and slowed its spin, until one spin took as long as one trip around us.", "Ngày xưa Mặt Trăng quay nhanh hơn. Lực hút của Trái Đất kéo nó hơi phình ra và hãm nó chậm dần, đến khi một vòng tự quay dài bằng một vòng quanh ta.") },
     { icon: "📸", title: t("The first peek", "Lần đầu nhìn thấy"), body: t("Nobody had ever seen the far side until 1959. That year a spacecraft flew behind the Moon and took photos.", "Trước năm 1959, chưa ai từng thấy mặt xa. Năm ấy, một tàu vũ trụ bay ra phía sau Mặt Trăng và chụp ảnh gửi về.") },
   ],
   prove: [

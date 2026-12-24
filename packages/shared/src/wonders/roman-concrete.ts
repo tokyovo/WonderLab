@@ -46,6 +46,12 @@ export const romanConcrete = defineWonder({
       { text: t("Build a wall in the sea", "Xây bức tường đứng dưới biển"), goal: { kind: "result", index: 4 } },
       { text: t("Crack the wall, then let it heal", "Làm tường nứt rồi để nó tự lành"), goal: { kind: "result", index: 5 } },
     ],
+    shots: [
+      null,
+      { added: [0, 1, 2, 3, 5] },
+      null,
+      { added: [0, 1, 2, 4, 5] },
+    ],
   },
   story: [
     { icon: "🌋", title: t("Ash from volcanoes", "Tro của núi lửa"), body: t("Roman builders mixed volcanic ash with lime and water. The mix turned into a strong glue. Then they packed in chunks of rock to make a wall.", "Thợ xây La Mã trộn tro núi lửa với vôi và nước. Hỗn hợp biến thành thứ keo rất chắc. Rồi họ cho thêm đá cục vào để làm tường.") },

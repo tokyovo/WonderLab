@@ -43,6 +43,12 @@ export const howSoapWorks = defineWonder({
       { text: t("Build a tall tower of foam", "Tạo một núi bọt thật to"), goal: { kind: "result", index: 2 } },
       { text: t("Mix oil and water so they stay mixed", "Trộn dầu với nước, đừng để tách ra"), goal: { kind: "result", index: 4 } },
     ],
+    shots: [
+      null,
+      null,
+      { added: [0, 1, 2, 4] },
+      { added: [0, 1, 4] },
+    ],
   },
   story: [
     { icon: "🙅", title: t("Not good friends", "Chẳng thích nhau"), body: t("Water bits cling tightly to each other and leave the oil out. Oil is lighter, so it floats on top.", "Các hạt nước bám chặt lấy nhau và bỏ dầu ra ngoài. Dầu nhẹ hơn nên nổi lên trên.") },

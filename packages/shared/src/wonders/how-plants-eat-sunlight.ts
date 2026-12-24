@@ -45,6 +45,12 @@ export const howPlantsEatSunlight = defineWonder({
       { text: t("Cook sugar for the leaf", "Nấu đường cho chiếc lá"), goal: { kind: "result", index: 1 } },
       { text: t("Grow a strong green plant", "Nuôi một cây xanh thật khỏe"), goal: { kind: "result", index: 2 } },
     ],
+    shots: [
+      null,
+      { added: [1, 4] },
+      { added: [0, 1, 2, 4] },
+      { added: [0, 1, 4] },
+    ],
   },
   story: [
     { icon: "☀️", title: t("Light is the stove", "Nắng là bếp lửa"), body: t("Plants don't really chew sunlight. Light is the power that runs the kitchen. The green stuff in leaves, called chlorophyll, catches it.", "Thật ra cây không nhai ánh nắng. Nắng là năng lượng để căn bếp hoạt động. Chất màu xanh trong lá, gọi là diệp lục, bắt lấy ánh nắng.") },

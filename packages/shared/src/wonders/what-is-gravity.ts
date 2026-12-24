@@ -42,6 +42,12 @@ export const whatIsGravity = defineWonder({
       { text: t("Add lots of stuff. Make your legs heavy", "Thêm nhiều vật chất cho chân nặng trĩu"), goal: { kind: "band", index: 3, where: [{ slider: 0, min: 2 }] } },
       { text: t("Shrink the planet until you can hardly stand", "Thu nhỏ hành tinh đến khi khó đứng nổi"), goal: { kind: "band", index: 4, where: [{ slider: 1, max: 0.75 }] } },
     ],
+    shots: [
+      null,
+      { values: [1, 2] },
+      null,
+      null,
+    ],
   },
   story: [
     { icon: "🧲", title: t("Everything pulls", "Mọi vật đều hút nhau"), body: t("Gravity is a pull between all things made of stuff. You pull on Earth too! But Earth has so much more stuff that you are the one who falls.", "Lực hấp dẫn là lực hút giữa mọi vật có khối lượng. Bạn cũng đang hút Trái Đất đấy! Nhưng Trái Đất nặng hơn bạn quá nhiều, nên chỉ có bạn rơi xuống.") },

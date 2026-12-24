@@ -41,6 +41,12 @@ export const whatAreShootingStars = defineWonder({
       { text: t("Make it as strong as a speeding car", "Làm nó mạnh bằng ô tô đang phóng nhanh"), goal: { kind: "band", index: 2 } },
       { text: t("Make a strong flash with a tiny rock", "Làm lóe sáng mạnh bằng hòn đá tí hon"), goal: { kind: "band", index: 1, where: [{ slider: 0, max: 2 }] } },
     ],
+    shots: [
+      null,
+      { values: [3, 40] },
+      null,
+      { values: [1, 60] },
+    ],
   },
   story: [
     { icon: "🫛", title: t("Small rock, huge punch", "Đá nhỏ, sức mạnh lớn"), body: t("Twice the speed gives four times the energy. So a solid rock the size of a pea can carry as much energy as a car racing down the road.", "Nhanh gấp đôi thì năng lượng gấp bốn. Vì thế một mẩu đá đặc chỉ bằng hạt đậu có thể mang năng lượng bằng chiếc ô tô đang phóng nhanh.") },

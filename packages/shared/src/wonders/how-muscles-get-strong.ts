@@ -40,6 +40,12 @@ export const howMusclesGetStrong = defineWonder({
       { text: t("Lift the big, heavy box", "Nhấc chiếc thùng to và nặng"), goal: { kind: "band", index: 2 } },
       { text: t("Lift the box with thin muscle threads", "Nhấc thùng bằng những sợi cơ thật mảnh"), goal: { kind: "band", index: 2, where: [{ slider: 1, max: 90 }] } },
     ],
+    shots: [
+      null,
+      { values: [100, 100] },
+      { values: [100, 140] },
+      null,
+    ],
   },
   story: [
     { icon: "📣", title: t("Your brain calls the teams", "Não gọi từng đội"), body: t("A muscle is made of thin fibers sorted into teams. One nerve cell runs each team. For an egg, your brain calls a few teams. For a heavy box, it calls many.", "Bắp cơ gồm nhiều sợi mảnh chia thành từng đội. Mỗi đội do một tế bào thần kinh chỉ huy. Cầm trứng, não gọi vài đội. Nhấc thùng nặng, não gọi thật nhiều đội.") },

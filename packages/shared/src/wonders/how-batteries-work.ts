@@ -47,6 +47,12 @@ export const howBatteriesWork = defineWonder({
       { text: t("Add a wire so electricity can run", "Thêm dây cho dòng điện chạy"), goal: { kind: "result", index: 1 } },
       { text: t("Make the lamp shine", "Làm bóng đèn sáng lên"), goal: { kind: "result", index: 3 } },
     ],
+    shots: [
+      null,
+      { added: [0, 1, 2, 5] },
+      { added: [0, 1, 2, 3, 5] },
+      null,
+    ],
   },
   story: [
     { icon: "🎁", title: t("A giver and a taker", "Bên cho và bên nhận"), body: t("Everything is made of atoms, and atoms hold tiny electrons. Zinc gives electrons away easily. The copper side takes them in. That makes a push.", "Mọi vật đều làm từ nguyên tử, trong nguyên tử có các electron tí hon. Kẽm dễ cho electron đi. Phía miếng đồng thì nhận lấy. Thế là có sức đẩy.") },
