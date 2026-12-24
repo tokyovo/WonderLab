@@ -69,8 +69,9 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   const roundLabel = labelOf(input.round);
   const tell = ({ counts, shares }: GrowReading, round: number) => {
     if (round === 0) return say(locale, "Choose one below, then let time pass.", "Chọn một ô bên dưới rồi cho thời gian trôi.");
-    const gone = config.kinds.filter((_, i) => counts[i] === 0);
-    if (gone.length === config.kinds.length) return `${labelOf(round)}. ${say(locale, "Oh no, nobody is left!", "Ôi, không còn ai cả!")}`;
+    if (counts.every((count) => count === 0)) return `${labelOf(round)}. ${say(locale, "Oh no, nobody is left!", "Ôi, không còn ai cả!")}`;
+    // Only the round a kind dies out says so. After that, the leader is the news.
+    const gone = config.kinds.filter((_, i) => counts[i] === 0 && history[round - 1]?.counts[i] !== 0);
     if (gone.length) return `${labelOf(round)}. ${gone.map(called).join(", ")}: ${say(locale, "all gone!", "đã biến mất hết!")}`;
     const top = Math.max(...shares);
     return `${labelOf(round)}. ${called(config.kinds[shares.indexOf(top)])}: ${Math.round(top * 100)}%`;
