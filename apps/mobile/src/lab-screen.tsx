@@ -2,7 +2,7 @@
 // way on below, all on one screen. It also gives hints and celebrates stars.
 import { hintFor, isDeadEnd, type Wonder } from "@wonderlab/shared";
 import { useCallback, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
-import { Animated, Easing, Pressable, ScrollView, View } from "react-native";
+import { AccessibilityInfo, Animated, Easing, Platform, Pressable, ScrollView, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
 import { LabView } from "./labs/index.tsx";
@@ -23,6 +23,11 @@ const SKIP_AFTER_HINT_MS = 20_000;
 const SKIP_MS = 90_000;
 // A little longer than a lab takes to count a star.
 const SETTLE_MS = 1000;
+// An open hint closes by itself, with time for a slow reader: about a second a word.
+const HINT_MS = 8000;
+const HINT_WORD_MS = 900;
+// The win itself is the best moment, so the star waits for it.
+const WIN_MS = 600;
 const FLIGHT_MS = 1400;
 const PRAISE_MS = 2800;
 // Under this height the controls would vanish, so the page scrolls instead.
@@ -61,7 +66,7 @@ export function LabScreen({ wonder, world, missions, narration, onMission, onNex
       <Header step={1} world={world} narration={narration}>
         <StarSlots wonder={wonder} missions={missions} moment={moment} />
       </Header>
-      <MissionBar wonder={wonder} world={world} missions={missions} current={current} praised={moment.praised} hint={words} />
+      <MissionBar wonder={wonder} world={world} missions={missions} current={current} praised={moment.praised} hint={words} onCloseHint={hint.close} />
       <View ref={lab} collapsable={false} style={{ flex: 1 }} onLayout={(event) => setHeight(event.nativeEvent.layout.height)}>
         {height > 0 ? (
           <ScrollView testID="play-body" style={{ flex: 1 }} contentContainerStyle={{ minHeight: height, paddingHorizontal: SPACE.sm, justifyContent: "center" }} keyboardShouldPersistTaps="handled">
@@ -84,18 +89,44 @@ type HintDesk = {
   // Changes with every star, so the waiting starts over.
   readonly mission: Choice | null;
   readonly ask: () => void;
+  readonly close: () => void;
   readonly onInput: (input: unknown) => void;
 };
 
-// A hint gives a direction first, and the exact move when asked again. It goes
-// away once the child has done it, or has gone past it.
+// Someone who listens to the screen needs all the time in the world.
+function useScreenReader(): boolean {
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    // A browser cannot tell.
+    if (Platform.OS === "web") return;
+    void AccessibilityInfo.isScreenReaderEnabled().then(setOn);
+    const listener = AccessibilityInfo.addEventListener("screenReaderChanged", setOn);
+    return () => listener.remove();
+  }, []);
+  return on;
+}
+
+// A hint gives a direction first, and the exact move when asked again, even
+// after it was closed. It closes with a tap, after a while, or once the child
+// has done it or has gone past it.
 function useHint({ lab }: Wonder, mission: Choice | null): HintDesk {
+  const { locale } = useApp();
   const [told, setTold] = useState<Told | null>(null);
   const [asked, setAsked] = useState(0);
   const input = useRef<unknown>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const settle = useRef(() => {});
-  const words = told?.mission === mission ? told : null;
+  const [closed, setClosed] = useState<Told | null>(null);
+  const last = told?.mission === mission ? told : null;
+  const words = last === closed ? null : last;
+  const close = useCallback(() => setClosed(told), [told]);
+  const reader = useScreenReader();
+  const length = words ? words[locale].split(" ").length : 0;
+  useEffect(() => {
+    if (length === 0 || reader) return;
+    const wait = setTimeout(close, HINT_MS + length * HINT_WORD_MS);
+    return () => clearTimeout(wait);
+  }, [length, reader, close]);
 
   const work = () => (mission === null || input.current === null ? null : hintFor(lab, input.current, mission));
   const tell = (exact: boolean) => {
@@ -107,7 +138,7 @@ function useHint({ lab }: Wonder, mission: Choice | null): HintDesk {
       if (words) {
         const hint = work();
         if (hint?.key !== words.key) setTold(null);
-      } else if (mission !== null && isDeadEnd(lab, input.current)) tell(false);
+      } else if (mission !== null && isDeadEnd(lab, input.current) && work()?.key !== last?.key) tell(false);
     };
   });
   useEffect(() => () => void (timer.current && clearTimeout(timer.current)), []);
@@ -118,9 +149,9 @@ function useHint({ lab }: Wonder, mission: Choice | null): HintDesk {
   }, []);
   const ask = () => {
     setAsked(asked + 1);
-    tell(words !== null && words.key === work()?.key);
+    tell(last !== null && last.key === work()?.key);
   };
-  return { words, asked, mission, ask, onInput };
+  return { words, asked, mission, ask, close, onInput };
 }
 
 // True once `ms` have passed with the same `key`.
@@ -165,7 +196,7 @@ function StarSlots({ wonder, missions, moment }: { wonder: Wonder; missions: Mis
   );
 }
 
-function MissionBar({ wonder, world, missions, current, praised, hint }: { wonder: Wonder; world: World; missions: Missions; current: Choice | null; praised: Choice | null; hint: string | null }) {
+function MissionBar({ wonder, world, missions, current, praised, hint, onCloseHint }: { wonder: Wonder; world: World; missions: Missions; current: Choice | null; praised: Choice | null; hint: string | null; onCloseHint: () => void }) {
   const { locale, theme } = useApp();
   const { palette } = theme;
   const t = UI[locale];
@@ -207,10 +238,11 @@ function MissionBar({ wonder, world, missions, current, praised, hint }: { wonde
           <Txt size={16} bold style={{ color: happy ? palette.sunInk : world.deep }}>{open ? "▴" : "▾"}</Txt>
         </Pressable>
         {hint ? (
-          <View testID="hint" accessibilityLiveRegion="polite" style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: 10, paddingVertical: 6, borderBottomLeftRadius: RADIUS.sm - 2, borderBottomRightRadius: RADIUS.sm - 2, backgroundColor: theme.highContrast ? palette.card : "#FFF1C2" }}>
+          <Pressable testID="hint" accessibilityRole="button" accessibilityLabel={hint} accessibilityHint={t.hintClose} accessibilityLiveRegion="polite" onPress={onCloseHint} style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: 10, paddingVertical: 6, borderBottomLeftRadius: RADIUS.sm - 2, borderBottomRightRadius: RADIUS.sm - 2, backgroundColor: theme.highContrast ? palette.card : "#FFF1C2" }}>
             <Emoji size={20}>💡</Emoji>
             <Txt size={15} bold style={{ flex: 1, lineHeight: theme.size(20) }}>{hint}</Txt>
-          </View>
+            <Txt size={16} bold>✕</Txt>
+          </Pressable>
         ) : null}
       </View>
       {open ? (
@@ -318,7 +350,7 @@ type StarMoment = {
   readonly sky: (view: Box | null) => void;
 };
 
-// Sends a star from the lab to its slot for each mission won on this visit.
+// Sends a star from the top edge of the lab to its slot for each mission won on this visit.
 // Timers decide when it lands, so a phone that drops frames still fills the slot.
 function useStarMoment(missions: Missions, lab: { readonly current: Box | null }): StarMoment {
   const still = useReducedMotion();
@@ -339,8 +371,8 @@ function useStarMoment(missions: Missions, lab: { readonly current: Box | null }
     fresh.forEach((index, n) => {
       const start = n * 350;
       later(start, () => setPraised(index));
-      if (!still) later(start, () => measureFlight(sky.current, lab.current, slots.current[index], (from, to) => setFlights((all) => [...all, { index, from, to }])));
-      later(start + (still ? 0 : FLIGHT_MS), () => {
+      if (!still) later(start + WIN_MS, () => measureFlight(sky.current, lab.current, slots.current[index], (from, to) => setFlights((all) => [...all, { index, from, to }])));
+      later(start + (still ? 0 : WIN_MS + FLIGHT_MS), () => {
         setFlights((all) => all.filter((flight) => flight.index !== index));
         setLanded((old) => [old[0] || index === 0, old[1] || index === 1, old[2] || index === 2]);
       });
@@ -356,8 +388,8 @@ function useStarMoment(missions: Missions, lab: { readonly current: Box | null }
 
 function measureFlight(sky: Box | null, lab: Box | null, slot: Box | null | undefined, go: (from: Point, to: Point) => void) {
   sky?.measureInWindow((skyX, skyY) =>
-    lab?.measureInWindow((x, y, w, h) =>
-      slot?.measureInWindow((toX, toY, toW, toH) => go({ x: x + w / 2 - skyX, y: y + h * 0.3 - skyY }, { x: toX + toW / 2 - skyX, y: toY + toH / 2 - skyY })),
+    lab?.measureInWindow((x, y, w) =>
+      slot?.measureInWindow((toX, toY, toW, toH) => go({ x: x + w / 2 - skyX, y: y + STAR / 2 - skyY }, { x: toX + toW / 2 - skyX, y: toY + toH / 2 - skyY })),
     ),
   );
 }
@@ -390,7 +422,7 @@ function FlyingStar({ from, to }: Flight) {
   const at = (stops: readonly number[], values: readonly number[]) => time.interpolate({ inputRange: [...stops], outputRange: [...values] });
   const dx = to.x - from.x;
   const dy = to.y - from.y;
-  // Pop up over the picture, wait to be seen, then swing to the slot.
+  // Pop up at the edge of the picture, wait to be seen, then swing to the slot.
   const when = [0, 0.14, 0.22, 0.5, 0.62, 0.76, 0.9, 1];
   return (
     <>
@@ -412,7 +444,7 @@ function FlyingStar({ from, to }: Flight) {
             { translateX: at(when, [0, 0, 0, 0, dx * 0.1 + 24, dx * 0.45 + 34, dx * 0.85 + 12, dx]) },
             { translateY: at(when, [0, 0, 0, 0, dy * 0.12, dy * 0.45, dy * 0.85, dy]) },
             { rotate: time.interpolate({ inputRange: [0, 0.14, 0.3, 0.5, 1], outputRange: ["-40deg", "12deg", "-6deg", "0deg", "360deg"] }) },
-            { scale: at(when, [0.2, 2.9, 2.5, 2.5, 2.2, 1.5, 0.8, 0.5]) },
+            { scale: at(when, [0.2, 2, 1.8, 1.8, 1.7, 1.3, 0.8, 0.5]) },
           ],
         }}
       >
