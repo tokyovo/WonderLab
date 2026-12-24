@@ -1,7 +1,6 @@
-// Learning paths: every topic in docs/plans/content-map.md, grouped by theme
-// and ordered from easy to hard, with
-// no two labs of the same kind side by side where that can be helped. A path shows only wonders that exist, so it
-// grows as content lands.
+// Learning paths: every topic, grouped by theme and ordered from easy to hard,
+// with no two labs of the same kind side by side where that can be helped. A
+// path shows only wonders that exist, so it grows as content lands.
 import { t, type Text, type Wonder, type WonderColor } from "@wonderlab/shared";
 
 export type LearningPath = {
