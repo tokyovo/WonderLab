@@ -113,12 +113,43 @@ function Steady({ testID, options, style, live = false, children }: { testID: st
   );
 }
 
-// Whether the lab must fit the play screen, and whether its text is still small
-// enough to sit beside other things.
-export function useSnug(): { readonly fits: boolean; readonly tight: boolean } {
+// Whether the lab must fit the play screen, whether its text is still small
+// enough to sit beside other things, and whether the screen is so low that every
+// bit of air has to go.
+const SHORT = 520;
+export function useSnug(): { readonly fits: boolean; readonly tight: boolean; readonly short: boolean } {
   const { theme } = useApp();
-  const fits = useContext(LabRoomContext) !== null;
-  return { fits, tight: fits && theme.size(100) < 125 };
+  const room = useContext(LabRoomContext);
+  const fits = room !== null;
+  const tight = fits && theme.size(100) < 125;
+  return { fits, tight, short: tight && room.height < SHORT };
+}
+
+// Scrolls only when it must, and then shows that there is more below.
+export function MoreBelow({ testID, fade, style, contentStyle, children }: { testID?: string; fade: string; style: ViewStyle; contentStyle?: ViewStyle; children: ReactNode }) {
+  const [box, setBox] = useState(0);
+  const [all, setAll] = useState(0);
+  const [end, setEnd] = useState(false);
+  const more = box > 0 && all - box > 6 && !end;
+  return (
+    <View style={style}>
+      <ScrollView
+        testID={testID} nestedScrollEnabled persistentScrollbar keyboardShouldPersistTaps="handled" style={{ flexGrow: 0, flexShrink: 1 }} contentContainerStyle={contentStyle}
+        onLayout={(e) => setBox(e.nativeEvent.layout.height)} onContentSizeChange={(_, height) => setAll(height)} scrollEventThrottle={50}
+        onScroll={({ nativeEvent: { contentOffset, contentSize, layoutMeasurement } }) => setEnd(contentOffset.y + layoutMeasurement.height > contentSize.height - 6)}
+      >
+        {children}
+      </ScrollView>
+      {more ? (
+        <View testID="lab-more-below" aria-hidden importantForAccessibility="no-hide-descendants" style={{ position: "absolute", left: 0, right: 0, bottom: 0, alignItems: "center", pointerEvents: "none" }}>
+          {[0.35, 0.75].map((opacity) => <View key={opacity} style={{ width: "100%", height: 8, backgroundColor: fade, opacity }} />)}
+          <View style={{ position: "absolute", bottom: 2, width: 40, height: 22, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: INK, borderWidth: 2, borderColor: "#fff" }}>
+            <Text allowFontScaling={false} style={{ color: "#fff", fontSize: 13, lineHeight: 16, fontWeight: "900" }}>▼</Text>
+          </View>
+        </View>
+      ) : null}
+    </View>
+  );
 }
 
 // The picture gives way before the controls do. It keeps this much, or this
@@ -129,7 +160,7 @@ const SCENE_SHARE = 0.34;
 export const GIVES_WAY = { flexGrow: 0, flexShrink: 9999 } as const;
 export const useSceneMin = () => {
   const room = useContext(LabRoomContext);
-  return room ? Math.max(SCENE_MIN, Math.min(260, room.height * SCENE_SHARE)) : 0;
+  return !room ? 0 : room.height < SHORT ? SCENE_MIN : Math.min(260, room.height * SCENE_SHARE);
 };
 
 // Card with the scene on top and the controls below.
@@ -137,12 +168,13 @@ export function LabFrame({ scene, status, statuses = [], onReset, locale, childr
   const { theme } = useApp();
   const { palette, highContrast } = theme;
   const room = useContext(LabRoomContext);
+  const { short } = useSnug();
   if (useStill()) return scene;
   const controls = (
     <>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
-        <View style={{ flex: 1, minHeight: theme.size(46), justifyContent: "center" }}>
-          <Steady testID="lab-status" live options={statuses} style={{ color: palette.ink, fontSize: theme.size(17), lineHeight: theme.size(23), fontWeight: "700" }}>{status}</Steady>
+        <View style={{ flex: 1, minHeight: theme.size(short ? 40 : 46), justifyContent: "center" }}>
+          <Steady testID="lab-status" live options={statuses} style={{ color: palette.ink, fontSize: theme.size(short ? 16 : 17), lineHeight: theme.size(short ? 20 : 23), fontWeight: "700" }}>{status}</Steady>
         </View>
         <Pressable
           testID="lab-reset"
@@ -161,9 +193,9 @@ export function LabFrame({ scene, status, statuses = [], onReset, locale, childr
     <View style={{ width: "100%", maxWidth: 560, alignSelf: "center", backgroundColor: palette.card, borderRadius: 28, borderWidth: highContrast ? 2 : 0, borderColor: palette.line, overflow: "hidden", ...(room ? { maxHeight: room.height } : {}) }}>
       {scene}
       {room ? (
-        <ScrollView testID="lab-controls" nestedScrollEnabled persistentScrollbar keyboardShouldPersistTaps="handled" style={{ flexGrow: 0, flexShrink: 1 }} contentContainerStyle={{ paddingHorizontal: 12, paddingVertical: 8, gap: 8 }}>
+        <MoreBelow testID="lab-controls" fade={palette.card} style={{ flexGrow: 0, flexShrink: 1 }} contentStyle={short ? { paddingHorizontal: 12, paddingTop: 3, paddingBottom: 4, gap: 3 } : { paddingHorizontal: 12, paddingVertical: 8, gap: 8 }}>
           {controls}
-        </ScrollView>
+        </MoreBelow>
       ) : <View style={{ padding: 14, gap: 12 }}>{controls}</View>}
     </View>
   );
@@ -439,10 +471,12 @@ export function Draggable({ x, y, w, h, testID, label, onDrop, onTap, onLift, ch
   );
 }
 
-export function LabButton({ label, icon, onPress, onHold, testID, fill, selected, half = false, disabled = false, spoken }: {
+export function LabButton({ label, icon, onPress, onHold, testID, fill, selected, half = false, small = half, disabled = false, spoken }: {
   label: string; onPress: () => void; testID: string; icon?: string; fill?: string; selected?: boolean; disabled?: boolean; spoken?: string;
   // Two to a row, with smaller words.
   half?: boolean;
+  // Smaller words, so more buttons share a row.
+  small?: boolean;
   // Repeats while the finger stays down.
   onHold?: () => void;
 }) {
@@ -466,7 +500,7 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
       onPress={onPress}
       {...(onHold ? { onPressIn: hold.start, onPressOut: hold.stop } : {})}
       style={({ pressed }) => ({
-        flexGrow: 1, ...(half ? { flexBasis: "46%" as const } : {}), maxWidth: "100%", minHeight: fits ? MIN_TOUCH : 52, minWidth: 52, paddingHorizontal: half ? 8 : 12, paddingVertical: fits ? 5 : 8, borderRadius: 18, gap: half ? 5 : 8,
+        flexGrow: 1, ...(half ? { flexBasis: "46%" as const } : {}), maxWidth: "100%", minHeight: fits ? MIN_TOUCH : 52, minWidth: 52, paddingHorizontal: small ? 8 : 12, paddingVertical: fits ? 5 : 8, borderRadius: 18, gap: small ? 5 : 8,
         flexDirection: "row", alignItems: "center", justifyContent: "center",
         backgroundColor: colour,
         borderWidth: selected || highContrast ? 3 : 1,
@@ -476,13 +510,14 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
       })}
     >
       {icon ? <Text allowFontScaling={false} style={{ fontSize: 24, lineHeight: 30, opacity: disabled ? 0.45 : 1 }}>{icon}</Text> : null}
-      {label ? <Text style={{ flexShrink: 1, color: disabled ? palette.muted : inkOn(colour), fontWeight: "800", fontSize: theme.size(half ? 14 : 16), textAlign: "center" }}>{label}</Text> : null}
+      {label ? <Text style={{ flexShrink: 1, color: disabled ? palette.muted : inkOn(colour), fontWeight: "800", fontSize: theme.size(small ? 14 : 16), textAlign: "center" }}>{label}</Text> : null}
     </Pressable>
   );
 }
 
 export function Row({ children }: { children: ReactNode }) {
-  return <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>{children}</View>;
+  const { short } = useSnug();
+  return <View style={{ flexDirection: "row", flexWrap: "wrap", columnGap: 8, rowGap: short ? 5 : 8 }}>{children}</View>;
 }
 
 // Drag the knob, tap the track, or use the two buttons.
@@ -517,14 +552,18 @@ export function Slider({ id, name, icon, value, text, widestText = text, min, ma
   };
   const x = mapTo(knob, [0, 1], [0, travel]);
   // On the play screen the words sit between the two buttons, above the track.
-  const { tight } = useSnug();
-  const size = tight ? 34 : 40;
+  // On a low screen they are smaller too, so name and value share one line.
+  const { tight, short } = useSnug();
+  const size = short ? 30 : tight ? 34 : 40;
+  // A long name needs the whole width, or its value would take a second line.
+  const between = tight && !(short && name.length + widestText.length > 24);
+  const line = short ? { lineHeight: theme.size(18) } : null;
   const words = (
-    <View pointerEvents="none" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: 12 }}>
-      <Text style={{ color: palette.ink, fontSize: theme.size(tight ? 14 : 15), fontWeight: "700", flexShrink: 1 }}>{icon ? `${icon} ${name}` : name}</Text>
+    <View pointerEvents="none" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: short ? 6 : 12 }}>
+      <Text style={[{ color: palette.ink, fontSize: theme.size(short ? 13 : tight ? 14 : 15), fontWeight: "700", flexShrink: 1 }, line]}>{icon ? `${icon} ${name}` : name}</Text>
       <View style={{ marginLeft: "auto" }}>
-        <Text aria-hidden importantForAccessibility="no" style={{ height: 0, opacity: 0, fontSize: theme.size(15), fontWeight: "800" }}>{widestText}</Text>
-        <Text testID={`${id}-value`} style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "800", textAlign: "right" }}>{text}</Text>
+        <Text aria-hidden importantForAccessibility="no" style={{ height: 0, opacity: 0, fontSize: theme.size(short ? 14 : 15), fontWeight: "800" }}>{widestText}</Text>
+        <Text testID={`${id}-value`} style={[{ color: palette.ink, fontSize: theme.size(short ? 14 : 15), fontWeight: "800", textAlign: "right" }, line]}>{text}</Text>
       </View>
     </View>
   );
@@ -549,7 +588,7 @@ export function Slider({ id, name, icon, value, text, widestText = text, min, ma
       onResponderMove={(e) => move(e.nativeEvent.pageX)}
       onResponderRelease={release}
       onResponderTerminate={release}
-      style={{ ...(tight ? { marginTop: -8 } : { flex: 1 }), height: MIN_TOUCH, justifyContent: "center", opacity: disabled ? 0.45 : 1 }}
+      style={{ ...(between ? { marginTop: short ? -9 : -8 } : { flex: 1 }), height: MIN_TOUCH, justifyContent: "center", opacity: disabled ? 0.45 : 1 }}
     >
       <View pointerEvents="none" style={{ height: 14, marginHorizontal: 10, borderRadius: 7, backgroundColor: highContrast ? palette.card : palette.line, overflow: "hidden", borderWidth: highContrast ? 2 : 0, borderColor: palette.line }}>
         {colorAt ? (
@@ -562,11 +601,11 @@ export function Slider({ id, name, icon, value, text, widestText = text, min, ma
     </View>
   );
   return (
-    <View style={{ gap: 2 }}>
-      {tight ? null : words}
-      <View style={{ flexDirection: "row", alignItems: tight ? "flex-end" : "center", gap: 6 }}>
+    <View style={{ gap: short ? 0 : 2 }}>
+      {between ? null : words}
+      <View style={{ flexDirection: "row", alignItems: between ? "flex-end" : "center", gap: 6 }}>
         <Nudge id={`${id}-minus`} sign="−" spoken={`${name}: ${say(locale, "less", "giảm")}`} disabled={disabled || value <= min} onPress={() => nudge(-1)} />
-        {tight ? <View style={{ flex: 1 }}>{words}{track}</View> : track}
+        {between ? <View style={{ flex: 1 }}>{words}{track}</View> : track}
         <Nudge id={`${id}-plus`} sign="+" spoken={`${name}: ${say(locale, "more", "tăng")}`} disabled={disabled || value >= max} onPress={() => nudge(1)} />
       </View>
     </View>

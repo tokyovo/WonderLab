@@ -3,7 +3,7 @@ import { memo, useEffect, useMemo, type ReactNode } from "react";
 import { Animated, Text } from "react-native";
 import { Circle, ClipPath, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, blend, Burst, Draggable, DragPad, Emoji, INK, LabButton, LabFrame, Layer, Repeat, Row, say, scatter, Scene, useScale, W, WIDE } from "./kit.tsx";
+import { Art, blend, Burst, Draggable, DragPad, Emoji, INK, LabButton, LabFrame, Layer, Repeat, Row, say, scatter, Scene, useScale, useSnug, W, WIDE } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { MIX_PLACES, type MixSurface } from "./scenes/places.tsx";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -30,6 +30,7 @@ const SURFACE: Record<Vessel, MixSurface> = {
 export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">>) {
   const { input, setInput, reading, reset } = useLab(mixEngine, lab, onMission);
   const { config } = lab;
+  const { short } = useSnug();
   const { theme } = useApp();
   const reduced = useReducedMotion();
   const loop = useLoop(!reduced, 3000);
@@ -103,7 +104,7 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
       <Row>
         {config.ingredients.map((item, i) => (
           <LabButton
-            key={i} testID={`lab-add-${i}`} icon={item.icon} label={item.name[locale]} selected={added.includes(i)}
+            key={i} testID={`lab-add-${i}`} icon={item.icon} label={item.name[locale]} selected={added.includes(i)} small={short}
             {...(added.includes(i) ? { fill: theme.highContrast ? "#FFE27A" : blend(accent, "#ffffff", 0.68) } : {})}
             onPress={() => toggle(i)}
           />

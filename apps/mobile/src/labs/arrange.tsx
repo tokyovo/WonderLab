@@ -1,12 +1,12 @@
 import { ARRANGE_MIN, arrangeEngine, type ArrangeInput, type LabOf } from "@wonderlab/shared";
 import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from "react";
-import { Animated, Pressable, ScrollView, Text, View } from "react-native";
+import { Animated, Pressable, Text, View } from "react-native";
 import Svg, { Circle, Ellipse, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
 import { MIN_TOUCH } from "../theme.ts";
 import { ArrangePicture } from "./arrange-picture.tsx";
 import { BINS } from "./bins.ts";
-import { GIVES_WAY, INK, LabButton, LabFrame, longest, say, scatter, useSceneMin, useSnug } from "./kit.tsx";
+import { GIVES_WAY, INK, LabButton, LabFrame, longest, MoreBelow, say, scatter, useSceneMin, useSnug } from "./kit.tsx";
 import { buzz, NATIVE, useReducedMotion, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -25,7 +25,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
   const { config } = lab;
   const { input, setInput, reading, finish, reset } = useLab(arrangeEngine, lab, onMission, { settle: false });
   const { theme } = useApp();
-  const { fits, tight } = useSnug();
+  const { fits, tight, short } = useSnug();
   const least = useSceneMin();
   const reduced = useReducedMotion();
   const still = useStill();
@@ -147,6 +147,9 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
   const statuses = fits && !tight ? [] : longest([how, partly, ...config.items.map((_, i) => holding(i))], 3);
 
   if (still) return <ArrangePicture config={config} slots={slots} locale={locale} />;
+  // The least a card can be. A low screen needs all six in view.
+  const tall = short ? MIN_TOUCH : MIN_TOUCH + 4;
+  const space = short ? 3 : 6;
   const card = (item: number) => {
     const thing = config.items[item];
     if (!thing) return null;
@@ -157,7 +160,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
     return (
       <Card
         key={item} testID={`lab-card-${item}`} label={`${thing.name[locale]}${where}${mark === "right" ? " ✓" : ""}`}
-        frozen={phase !== "sorting" || isLocked(item)} verdict={mark} picked={picked === item} reduced={reduced} stacked={narrow && large}
+        frozen={phase !== "sorting" || isLocked(item)} verdict={mark} picked={picked === item} reduced={reduced} stacked={narrow && large} tall={tall}
         onTap={() => tapItem(item)} onDrop={(x, y) => drop(item, x, y)}
         onLift={(up) => {
           if (up) measure();
@@ -181,8 +184,8 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
   const board = (
     <View testID="lab-scene" style={{ backgroundColor: order ? "#CFEAF5" : "#E8DDF5" }}>
       {order ? <Meadow /> : <Shelf />}
-      <View style={{ flexDirection: "row", alignItems: "flex-start", padding: 10, gap: 8 }}>
-        <View style={{ flex: 1, gap: 6, zIndex: lifted !== null && spotOf(lifted) >= 0 ? 5 : 1 }}>
+      <View style={{ flexDirection: "row", alignItems: "flex-start", padding: short ? 6 : 10, gap: 8 }}>
+        <View style={{ flex: 1, gap: space, zIndex: lifted !== null && spotOf(lifted) >= 0 ? 5 : 1 }}>
           {order ? <End text={`⬆ ${config.first[locale]}`} /> : null}
           {Array.from({ length: spots }, (_, spot) => {
             const look = BINS[spot % BINS.length] ?? BINS[0];
@@ -195,7 +198,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
                 accessible={picked !== null || inside.length === 0} accessibilityRole="button" accessibilityLabel={[name, ...inside.map((item) => config.items[item]?.name[locale])].join(", ")}
                 style={
                   order
-                    ? { minHeight: 52, borderRadius: 16, justifyContent: "center", zIndex: raised ? 5 : 0, ...(inside.length ? {} : { borderWidth: picked === null ? 2.5 : 4, borderStyle: "dashed", borderColor: "#1D2F57", backgroundColor: picked === null ? "rgba(255,255,255,0.55)" : "#FFF3BF" }) }
+                    ? { minHeight: tall, borderRadius: 16, justifyContent: "center", zIndex: raised ? 5 : 0, ...(inside.length ? {} : { borderWidth: picked === null ? 2.5 : 4, borderStyle: "dashed", borderColor: "#1D2F57", backgroundColor: picked === null ? "rgba(255,255,255,0.55)" : "#FFF3BF" }) }
                     : { minHeight: 70, borderRadius: 18, borderWidth: picked === null ? 3 : 5, borderColor: look.edge, backgroundColor: look.fill, padding: 6, gap: 6, zIndex: raised ? 5 : 0 }
                 }
               >
@@ -219,7 +222,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
           })}
           {order ? <End text={`⬇ ${config.last[locale]}`} /> : null}
         </View>
-        {narrow ? <View testID="lab-tray" style={{ flex: 1, gap: 6, zIndex: 2 }}>{waiting.map((item) => card(item))}</View> : null}
+        {narrow ? <View testID="lab-tray" style={{ flex: 1, gap: space, zIndex: 2 }}>{waiting.map((item) => card(item))}</View> : null}
       </View>
     </View>
   );
@@ -227,7 +230,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
   return (
     <LabFrame
       locale={locale} status={status} statuses={statuses} onReset={startAgain}
-      scene={fits ? <ScrollView nestedScrollEnabled persistentScrollbar style={{ ...GIVES_WAY, minHeight: tight ? least : least * 1.4 }}>{board}</ScrollView> : board}
+      scene={fits ? <MoreBelow fade={order ? "#86C993" : "#E8DDF5"} style={{ ...GIVES_WAY, minHeight: tight ? least : least * 1.4 }}>{board}</MoreBelow> : board}
     >
       {solved ? null : <LabButton testID="lab-check" icon="🔎" label={say(locale, "Check", "Kiểm tra")} fill={accent} disabled={!ready} onPress={check} />}
     </LabFrame>
@@ -245,15 +248,16 @@ function Number({ n, small, done }: { n: number; small: boolean; done: boolean }
 
 function End({ text }: { text: string }) {
   const { theme } = useApp();
+  const { short } = useSnug();
   return (
-    <View style={{ alignSelf: "flex-start", backgroundColor: "#1D2F57", borderRadius: 12, paddingHorizontal: 10, paddingVertical: 3 }}>
-      <Text style={{ color: "#fff", fontSize: theme.size(13), fontWeight: "800" }}>{text}</Text>
+    <View style={{ alignSelf: "flex-start", backgroundColor: "#1D2F57", borderRadius: 12, paddingHorizontal: 10, paddingVertical: short ? 1 : 3 }}>
+      <Text style={{ color: "#fff", fontSize: theme.size(13), lineHeight: theme.size(18), fontWeight: "800" }}>{text}</Text>
     </View>
   );
 }
 
-function Card({ testID, label, frozen, verdict, picked, reduced, stacked, onTap, onDrop, onLift, children }: {
-  testID: string; label: string; frozen: boolean; verdict: "right" | "wrong" | null; picked: boolean; reduced: boolean; stacked: boolean;
+function Card({ testID, label, frozen, verdict, picked, reduced, stacked, tall, onTap, onDrop, onLift, children }: {
+  testID: string; label: string; frozen: boolean; verdict: "right" | "wrong" | null; picked: boolean; reduced: boolean; stacked: boolean; tall: number;
   onTap: () => void; onDrop: (x: number, y: number) => boolean; onLift: (up: boolean) => void; children: ReactNode;
 }) {
   const [pan] = useState(() => new Animated.ValueXY());
@@ -298,7 +302,7 @@ function Card({ testID, label, frozen, verdict, picked, reduced, stacked, onTap,
       }}
       onResponderTerminate={back}
       style={{
-        flexDirection: stacked ? "column" : "row", alignItems: stacked ? "flex-start" : "center", gap: stacked ? 0 : 6, minHeight: MIN_TOUCH + 4, minWidth: MIN_TOUCH, maxWidth: "100%", paddingHorizontal: 9, paddingVertical: 4, borderRadius: 16,
+        flexDirection: stacked ? "column" : "row", alignItems: stacked ? "flex-start" : "center", gap: stacked ? 0 : 6, minHeight: tall, minWidth: MIN_TOUCH, maxWidth: "100%", paddingHorizontal: 9, paddingVertical: 4, borderRadius: 16,
         backgroundColor: verdict === "right" ? "#D8F5DF" : verdict === "wrong" ? "#FFDDD2" : picked ? "#FFF3BF" : "#FFFFFF",
         borderWidth: picked ? 4 : 2, borderColor: verdict === "right" ? "#1E8449" : verdict === "wrong" ? "#C0391B" : INK, elevation: 2,
         transform: [{ translateX: pan.x }, { translateY: pan.y }, { scale: grow }, { rotate: shake.interpolate({ inputRange: [-1, 1], outputRange: ["-7deg", "7deg"] }) }],

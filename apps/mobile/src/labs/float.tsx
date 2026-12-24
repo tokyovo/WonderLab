@@ -2,7 +2,7 @@ import { FLOAT_LIMITS, floatEngine, type LabOf } from "@wonderlab/shared";
 import { useEffect } from "react";
 import { Animated, Text } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
-import { Art, blend, Burst, clamp, Draggable, DragPad, Emoji, inkOn, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, useScale, W, WIDE, withUnit } from "./kit.tsx";
+import { Art, blend, Burst, clamp, Draggable, DragPad, Emoji, inkOn, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, useScale, useSnug, W, WIDE, withUnit } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -34,6 +34,7 @@ const wavePath = (height: number) => {
 export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"float">>) {
   const { input, setInput, reading, reset } = useLab(floatEngine, lab, onMission);
   const { config } = lab;
+  const { short } = useSnug();
   const reduced = useReducedMotion();
   const swell = useLoop(!reduced, 5200);
   const swim = useLoop(!reduced, 11000);
@@ -185,7 +186,7 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
       {config.materials.length > 1 ? (
         <Row>
           {config.materials.map((m, i) => (
-            <LabButton key={i} testID={`lab-material-${i}`} label={m.name[locale]} fill={m.color} selected={i === input.material} onPress={() => setInput({ ...input, material: clamp(i, 0, config.materials.length - 1) })} />
+            <LabButton key={i} testID={`lab-material-${i}`} label={m.name[locale]} fill={m.color} selected={i === input.material} half={short} onPress={() => setInput({ ...input, material: clamp(i, 0, config.materials.length - 1) })} />
           ))}
         </Row>
       ) : null}
