@@ -1,0 +1,203 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - reader
+  - widgets
+---
+# Topic micro-widgets. The earthquake topic carries the plate-stress widget
+# (stress 0-100, starts at 20, plates slip above 70); the cat topic has none.
+# The widget sits after the body (or the co-read panel) and before the
+# takeaways. The plus button moves stress by 10.
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "screen-discover"
+    timeout: 30000
+# Wait for Today's Wonder before locating the search box, as the cat subflow
+# does: the card replaces a shorter placeholder and moves the box down.
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "discover-search-input"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "discover-search-input"
+- eraseText
+- inputText: "earthquake"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "topic-card-why-do-earthquakes-happen"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 50
+    centerElement: true
+- tapOn:
+    id: "topic-card-why-do-earthquakes-happen"
+- extendedWaitUntil:
+    visible:
+      id: "screen-reader"
+    timeout: 30000
+
+# The widget renders in its resting state.
+- scrollUntilVisible:
+    element:
+      id: "topic-widget-plate-stress"
+    direction: DOWN
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "widget-status"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "widget-status"
+    text: "Stuck"
+- scrollUntilVisible:
+    element:
+      id: "widget-slider-stress-plus"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "widget-value-stress"
+    text: "20"
+- assertVisible:
+    id: "widget-slider-stress"
+
+# Push the stress past friction: 20 -> 80 in six taps, and the plates slip.
+- repeat:
+    times: 6
+    commands:
+      - tapOn:
+          id: "widget-slider-stress-plus"
+- assertVisible:
+    id: "widget-value-stress"
+    text: "80"
+- scrollUntilVisible:
+    element:
+      id: "widget-status"
+    direction: UP
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "widget-status"
+    text: "Slipped"
+- takeScreenshot: "08-widget-plate-stress"
+
+# Back down below the threshold: 80 -> 60, stuck again.
+- scrollUntilVisible:
+    element:
+      id: "widget-slider-stress-minus"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "widget-slider-stress-minus"
+- tapOn:
+    id: "widget-slider-stress-minus"
+- assertVisible:
+    id: "widget-value-stress"
+    text: "60"
+- scrollUntilVisible:
+    element:
+      id: "widget-status"
+    direction: UP
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "widget-status"
+    text: "Stuck"
+
+# Co-read keeps its panel intact and the widget stays available after it.
+- scrollUntilVisible:
+    element:
+      id: "coread-toggle"
+    direction: UP
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "coread-toggle"
+- assertVisible:
+    id: "coread-toggle"
+    checked: true
+- scrollUntilVisible:
+    element:
+      id: "coread-child"
+    direction: DOWN
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "coread-prompt-0"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- assertVisible:
+    id: "coread-adult"
+- scrollUntilVisible:
+    element:
+      id: "topic-widget-plate-stress"
+    direction: DOWN
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "widget-slider-stress-plus"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "widget-value-stress"
+    text: "60"
+- tapOn:
+    id: "widget-slider-stress-plus"
+- tapOn:
+    id: "widget-slider-stress-plus"
+- assertVisible:
+    id: "widget-value-stress"
+    text: "80"
+- scrollUntilVisible:
+    element:
+      id: "widget-status"
+    direction: UP
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "widget-status"
+    text: "Slipped"
+# Co-read is a saved preference; turn it off before the next topic.
+- scrollUntilVisible:
+    element:
+      id: "coread-toggle"
+    direction: UP
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "coread-toggle"
+- assertVisible:
+    id: "coread-toggle"
+    checked: false
+
+# A topic without a widget shows none: the takeaways follow the body directly.
+- back
+- runFlow: subflows/open-cats-topic.yaml
+- scrollUntilVisible:
+    element:
+      id: "reader-takeaways"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- assertNotVisible:
+    id: "topic-widget"
+- scrollUntilVisible:
+    element:
+      id: "related-wonders-section"
+    direction: DOWN
+    timeout: 30000
+- assertNotVisible:
+    id: "topic-widget"

@@ -25,6 +25,7 @@ export function Txt({
   style,
   children,
   role,
+  testID,
 }: {
   size?: number;
   tone?: Tone;
@@ -32,11 +33,13 @@ export function Txt({
   style?: StyleProp<TextStyle>;
   children: ReactNode;
   role?: "header";
+  testID?: string;
 }) {
   const { theme } = useApp();
   const fontSize = theme.size(size);
   return (
     <Text
+      testID={testID}
       accessibilityRole={role}
       style={[
         {
