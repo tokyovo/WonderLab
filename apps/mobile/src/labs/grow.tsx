@@ -6,6 +6,7 @@ import { useApp } from "../app-provider.tsx";
 import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, NIGHT, Row, say, Scene, scatter, Tag, useSnug, W } from "./kit.tsx";
 import { GROW_PLACES, KindArt, KindIcon, type KindName } from "./scenes/places.tsx";
 import { buzz, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
+import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 320;
@@ -58,6 +59,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   );
   const critters = useMemo(() => crowd(config, reading.counts), [config, reading]);
   const bobs = useMemo(() => Array.from({ length: HERDS }, (_, i) => ({ dx: sway(loop, 1.5, i * 0.31), dy: sway(loop, 3, i * 0.29), lean: sway(loop, 9, i * 0.17) })), [loop]);
+  const still = useStill();
   const land = LANDS[input.environment % LANDS.length] ?? LANDS[0];
   const here = config.environments[input.environment];
   const percent = (i: number) => Math.round((reading.shares[i] ?? 0) * 100);
@@ -87,7 +89,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
       locale={locale} status={status} statuses={longest(history.map(tell), 3)} onReset={reset}
       scene={
         <Scene
-          height={H} background={Place ? NIGHT : land.sky}
+          height={H} keep={[4, 240]} background={Place ? NIGHT : land.sky}
           label={`${here?.name[locale]}. ${roundLabel}. ${config.kinds.map((k, i) => `${k.name[locale]} ${percent(i)}%`).join(", ")}`}
           overlay={
             <>
@@ -100,7 +102,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
           }
         >
           {Place ? <Place index={input.environment} /> : <Land index={input.environment} />}
-          {Place ? <Layer x={0} y={232} w={W} h={H - 232} style={{ backgroundColor: NIGHT }} /> : null}
+          {Place && !still ? <Layer x={0} y={232} w={W} h={H - 232} style={{ backgroundColor: NIGHT }} /> : null}
           <Emoji x={318} y={42} size={48} dy={sway(loop, 2)}>{here?.icon ?? ""}</Emoji>
           <Tag x={12} y={10} w={250} align="left" tone="dark" size={15}>{roundLabel}</Tag>
           {Array.from({ length: HERDS }, (_, herd) => (
@@ -110,7 +112,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
               ))}
             </Layer>
           ))}
-          <Chart config={config} history={history} round={input.round} />
+          {still ? null : <Chart config={config} history={history} round={input.round} />}
         </Scene>
       }
     >
@@ -182,6 +184,7 @@ const Creature = memo(function Creature({ place, icon, art, lean, reduced }: { p
 });
 
 const Land = memo(function Land({ index }: { index: number }) {
+  const still = useStill();
   const land = LANDS[index % LANDS.length] ?? LANDS[0];
   return (
     <Art h={H}>
@@ -195,7 +198,7 @@ const Land = memo(function Land({ index }: { index: number }) {
         {jitter.slice(0, 16).map(({ x, y }, i) => <Path key={i} d={`M${10 + x * 340} ${122 + y * 104} l-3 -7 m3 7 l3 -8`} />)}
       </G>
       <G fill={land.dark} opacity={0.5}><Circle cx={8} cy={226} r={18} /><Circle cx={350} cy={222} r={22} /></G>
-      <Rect y={232} width={W} height={H - 232} fill="#12162F" opacity={0.88} />
+      {still ? null : <Rect y={232} width={W} height={H - 232} fill="#12162F" opacity={0.88} />}
     </Art>
   );
 });

@@ -5,6 +5,7 @@ import { Circle, Defs, G, Path, RadialGradient, Rect, Stop } from "react-native-
 import { useApp } from "../app-provider.tsx";
 import { Art, brighten, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, Row, say, Scene, scatter, snap, Tag, useScale, W, type Point } from "./kit.tsx";
 import { buzz, interpolate, mapTo, NATIVE, useReducedMotion, useValue } from "./motion.ts";
+import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 import { describePower } from "./words.ts";
 
@@ -70,13 +71,14 @@ export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"sca
     show(target);
   };
   const step = (n: number) => () => show(input.power + n * SCALE_STEP);
+  const still = useStill();
   const space = config.measure === "metres";
   return (
     <LabFrame
       locale={locale} status={status} statuses={[...config.objects.map(about), ...sizes.map(nothing)]} onReset={reset}
       scene={
         <Scene
-          height={H} keep={[0, RULER]} background="#1A1446" label={`${status} ${size}`}
+          height={H} keep={[9, 240]} background="#1A1446" label={`${status} ${size}`}
           overlay={
             <DragPad
               testID="lab-zoom" h={H}
@@ -95,7 +97,7 @@ export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"sca
           <Art x={CENTER.x - 90} y={CENTER.y - 90} w={180} h={180} origin={[-90, -90]}>
             <Circle r={86} fill="none" stroke={reading.close ? "#FFD166" : "#fff"} strokeWidth={reading.close ? 6 : 3} strokeDasharray={reading.close ? "1 0" : "8 9"} opacity={reading.close ? 1 : 0.55} />
           </Art>
-          {reading.close && object ? <Tag x={CENTER.x} y={CENTER.y + 94 - (theme.size(14) - 14) * 2.2} w={300} size={14}>{object.name[locale]}</Tag> : null}
+          {reading.close && object ? <Tag x={CENTER.x} y={CENTER.y + (still ? 85 : 94) - (theme.size(14) - 14) * 2.2} w={300} size={14}>{object.name[locale]}</Tag> : null}
           <Tag x={12} y={10} w={260} align="left" tone="dark" size={17}>{size}</Tag>
           <Ruler config={config} locale={locale} zoom={zoom} min={min} max={max} />
           <Art x={CENTER.x - 14} y={RULER - 2} w={28} h={74} origin={[-14, 0]}>

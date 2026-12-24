@@ -5,6 +5,7 @@ import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "reac
 import { Art, blend, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, Row, say, Scene, scatter, Slider, snap, Tag, useScale, W, widest, withUnit } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { PARTICLE_PLACES, type ParticlePlace } from "./scenes/places.tsx";
+import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 310;
@@ -63,6 +64,7 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
   const show = (value: number) => withUnit(formatStep(value, control.step, locale), control.unit);
   const shown = show(input.value);
   const status = stage?.name[locale] ?? "";
+  const still = useStill();
   const thermal = control.unit.includes("°");
   const set = (value: number) => {
     if (value === input.value) return;
@@ -78,7 +80,7 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
       locale={locale} status={status} statuses={stages.map((one) => one.name[locale])} onReset={reset}
       scene={
         <Scene
-          height={H} background="#FFE9CF"
+          height={H} keep={[32, 240]} background="#FFE9CF"
           label={`${status}. ${control.name[locale]}: ${shown}`}
           overlay={
             <DragPad
@@ -105,7 +107,7 @@ export function ParticlesLab({ lab, locale, accent, onMission }: LabProps<LabOf<
           )}
           <Gauge config={config} />
           <Layer x={GAUGE.x - 17} y={GAUGE.bottom - 17} w={34} h={34} dy={mapTo(mercury, [0, 1], [0, GAUGE.top - GAUGE.bottom])} style={{ borderRadius: 99, backgroundColor: "#fff", borderWidth: 5, borderColor: accent }} />
-          <Tag x={12} y={10} w={200} align="left" tone="dark" size={17}>{shown}</Tag>
+          <Tag x={12} y={still ? 38 : 10} w={200} align="left" tone="dark" size={17}>{shown}</Tag>
         </Scene>
       }
     >

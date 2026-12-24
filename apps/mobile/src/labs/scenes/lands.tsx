@@ -4,7 +4,8 @@ import { Art, scatter, W } from "../kit.tsx";
 import { Shade } from "./paint.tsx";
 
 export type LandProps = { readonly index: number };
-const H = 232;
+// The chart covers all below 232. A picture has no chart and shows the rest.
+const H = 250;
 const pick = <T,>(list: readonly T[], index: number) => list[index % list.length] as T;
 
 const BARK = [
@@ -19,10 +20,10 @@ const Bark = memo(function Bark({ index }: LandProps) {
   return (
     <Art h={H}>
       <Rect width={W} height={H} fill={c.sky} />
-      <Path d="M0 232 V96 Q8 78 16 96 V232 Z M344 232 V84 Q352 66 360 84 V232 Z" fill={c.wood} />
-      <Path d="M16 0 Q24 90 10 232 H350 Q336 90 344 0 Z" fill={c.base} stroke={c.crack} strokeWidth={4} />
+      <Path d="M0 250 V96 Q8 78 16 96 V250 Z M344 250 V84 Q352 66 360 84 V250 Z" fill={c.wood} />
+      <Path d="M16 0 Q24 90 9 250 H351 Q336 90 344 0 Z" fill={c.base} stroke={c.crack} strokeWidth={4} />
       <G fill="none" strokeLinecap="round">
-        <Path d="M52 -4 Q40 40 56 84 T50 236 M104 -4 Q116 60 100 110 T108 236 M158 -4 Q146 50 162 120 T154 236 M212 -4 Q226 70 208 130 T216 236 M262 -4 Q250 50 266 104 T258 236 M310 -4 Q320 70 306 130 T314 236" stroke={c.crack} strokeWidth={5} />
+        <Path d="M52 -4 Q40 40 56 84 T50 254 M104 -4 Q116 60 100 110 T108 254 M158 -4 Q146 50 162 120 T154 254 M212 -4 Q226 70 208 130 T216 254 M262 -4 Q250 50 266 104 T258 254 M310 -4 Q320 70 306 130 T314 254" stroke={c.crack} strokeWidth={5} />
         <Path d="M78 10 V52 M80 120 V168 M130 40 V92 M184 14 V60 M186 150 V206 M236 66 V120 M288 20 V64 M286 150 V200 M34 130 V176 M130 170 V214" stroke={c.light} strokeWidth={6} />
       </G>
       <G fill={c.lichen} opacity={0.85}>{LICHEN.map(({ x, y, r }, i) => <Path key={i} transform={`translate(${32 + x} ${48 + y}) scale(${0.6 + r * 0.7})`} d="M-14 2 Q-16 -8 -6 -8 Q-2 -14 6 -9 Q16 -8 13 1 Q14 9 4 8 Q-4 13 -9 8 Q-15 8 -14 2 Z" />)}</G>
@@ -37,9 +38,9 @@ const Barrel = memo(function Barrel({ index }: LandProps) {
   return (
     <Art h={H}>
       <Rect width={W} height={H} fill="#7A4A2B" />
-      <Path d="M44 0 V232 M92 0 V232 M140 0 V232 M188 0 V232 M236 0 V232 M284 0 V232 M328 0 V232" stroke="#5C351C" strokeWidth={4} />
+      <Path d="M44 0 V250 M92 0 V250 M140 0 V250 M188 0 V250 M236 0 V250 M284 0 V250 M328 0 V250" stroke="#5C351C" strokeWidth={4} />
       <Rect y={40} width={W} height={13} fill="#8D99AE" /><Rect y={40} width={W} height={4} fill="#C3CBD8" />
-      <Path d="M14 74 q28 -9 55 0 t55 0 t55 0 t55 0 t55 0 t57 0 V232 H14 Z" fill={brine} />
+      <Path d="M14 74 q28 -9 55 0 t55 0 t55 0 t55 0 t55 0 t57 0 V250 H14 Z" fill={brine} />
       <Path d="M14 74 q28 -9 55 0 t55 0 t55 0 t55 0 t55 0 t57 0" stroke="#FFE3B0" strokeWidth={4} fill="none" opacity={0.7} />
       <G opacity={0.5}>
         {[[70, 116, 1], [178, 100, -1], [286, 122, 1], [120, 166, -1], [232, 160, 1], [60, 200, 1], [312, 188, -1], [172, 208, 1]].map(([x = 0, y = 0, s = 1], i) => (
@@ -59,14 +60,14 @@ const Vessel = memo(function Vessel() {
       <Shade id="land-body" stops={["#FFB9AE", "#F58A84", "#E86F72"]} />
       <Rect width={W} height={H} fill="url(#land-body)" />
       <Path d="M0 0 H360 V48 Q300 70 240 52 T120 54 T0 50 Z" fill="#C64553" /><Path d="M0 50 Q60 74 120 54 T240 52 T360 48" stroke="#8F2637" strokeWidth={5} fill="none" />
-      <Path d="M0 232 V218 Q60 204 120 216 T240 214 T360 218 V232 Z" fill="#C64553" />
+      <Path d="M0 250 V218 Q60 204 120 216 T240 214 T360 218 V250 Z" fill="#C64553" />
       <G opacity={0.4}>{CELLS.map(([x, y, r], i) => <G key={i}><Ellipse cx={x} cy={y} rx={r * 1.35} ry={r} fill="#D63A4C" /><Ellipse cx={x} cy={y} rx={r * 0.65} ry={r * 0.45} fill="#A5243A" /></G>)}</G>
     </Art>
   );
 });
 
 const Hand = ({ x, flip }: { x: number; flip: number }) => (
-  <Path transform={`translate(${x} 232) scale(${flip} 1)`} d="M-34 6 V-44 Q-34 -54 -27 -54 Q-20 -54 -20 -44 V-92 Q-20 -102 -13 -102 Q-6 -102 -6 -92 V-106 Q-6 -116 1 -116 Q8 -116 8 -106 V-96 Q8 -106 15 -106 Q22 -106 22 -96 V-78 Q22 -87 28 -87 Q35 -87 35 -78 V-24 Q34 0 22 6 Z" fill="#F2BE97" stroke="#B9794F" strokeWidth={3.5} strokeLinejoin="round" />
+  <Path transform={`translate(${x} 232) scale(${flip} 1)`} d="M-34 24 V-44 Q-34 -54 -27 -54 Q-20 -54 -20 -44 V-92 Q-20 -102 -13 -102 Q-6 -102 -6 -92 V-106 Q-6 -116 1 -116 Q8 -116 8 -106 V-96 Q8 -106 15 -106 Q22 -106 22 -96 V-78 Q22 -87 28 -87 Q35 -87 35 -78 V-24 Q34 0 26 24 Z" fill="#F2BE97" stroke="#B9794F" strokeWidth={3.5} strokeLinejoin="round" />
 );
 // A playroom with the things that small hands touch.
 const Playroom = memo(function Playroom() {

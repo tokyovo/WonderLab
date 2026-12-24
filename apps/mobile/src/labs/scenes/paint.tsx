@@ -84,7 +84,7 @@ export const Backdrop = memo(function Backdrop({ id, stops, children, opacity }:
   if (!children)
     return (
       <Layer x={0} y={0} w={W} h={SCENE_H} opacity={opacity}>
-        <View style={{ position: "absolute", left: ((W - STRIP) / 2) * k, top: 0, width: STRIP * k, height: SCENE_H * k, transform: [{ scaleX: (W + 20) / STRIP }] }}>
+        <View style={{ position: "absolute", left: ((W - STRIP) / 2) * k, top: 0, width: STRIP * k, height: SCENE_H * k, transform: [{ scaleX: (W + 90) / STRIP }] }}>
           <Svg width="100%" height="100%" viewBox={`0 0 ${STRIP} ${SCENE_H}`} preserveAspectRatio="none">
             <Shade id={id} stops={stops} />
             <Rect width={STRIP} height={SCENE_H} fill={`url(#${id})`} />

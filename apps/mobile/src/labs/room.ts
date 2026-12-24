@@ -1,4 +1,4 @@
-import { createContext } from "react";
+import { createContext, useContext } from "react";
 
 // What the play screen gives a lab. Without it a lab is as tall as it likes,
 // as on the Plus page and the story cards.
@@ -16,3 +16,4 @@ export const LabRoomContext = createContext<LabRoom | null>(null);
 // and otherwise stands still.
 export type LabStill = { readonly input: unknown; readonly moves: boolean };
 export const LabStillContext = createContext<LabStill | null>(null);
+export const useStill = (): boolean => useContext(LabStillContext) !== null;

@@ -1,5 +1,5 @@
 import { ARRANGE_MIN, arrangeEngine, type ArrangeInput, type LabOf } from "@wonderlab/shared";
-import { useContext, useEffect, useRef, useState, type ComponentRef, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { Animated, Pressable, ScrollView, Text, View } from "react-native";
 import Svg, { Circle, Ellipse, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
@@ -8,7 +8,7 @@ import { ArrangePicture } from "./arrange-picture.tsx";
 import { BINS } from "./bins.ts";
 import { GIVES_WAY, INK, LabButton, LabFrame, longest, say, scatter, useSceneMin, useSnug } from "./kit.tsx";
 import { buzz, NATIVE, useReducedMotion, useValue } from "./motion.ts";
-import { LabStillContext } from "./room.ts";
+import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 // Mixed up, the same way every time, and never already in order.
@@ -28,7 +28,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
   const { fits, tight } = useSnug();
   const least = useSceneMin();
   const reduced = useReducedMotion();
-  const still = useContext(LabStillContext) !== null;
+  const still = useStill();
   const [phase, setPhase] = useState<Phase>("sorting");
   const [picked, setPicked] = useState<number | null>(null);
   const [lifted, setLifted] = useState<number | null>(null);

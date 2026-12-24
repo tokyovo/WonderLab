@@ -1,11 +1,11 @@
 import { WAVE_STRENGTH, wavesEngine, type LabOf, type WavesConfig } from "@wonderlab/shared";
-import { memo, useContext, useEffect, useMemo, type ReactNode } from "react";
+import { memo, useEffect, useMemo, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
 import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, lightColor, Row, say, Scene, Slider, snap, Tag, visibleColor, W, widest, withUnit, type Point } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue, type Num } from "./motion.ts";
 import { useSoundNote } from "./lab-sound-hook.ts";
-import { LabStillContext } from "./room.ts";
+import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 310;
@@ -45,7 +45,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
   const period = Math.round(2600 - quick * 1900);
   const loop = useLoop(!reduced, period);
   const mark = landmarks[reading.landmark];
-  const still = useContext(LabStillContext) !== null;
+  const still = useStill();
   const sounds = useSoundNote(lab.config, input.rate)?.[locale] ?? "";
   const note = still ? "" : sounds;
   const knob = useSpring(share, reduced, { tension: 120, friction: 9 });
@@ -76,7 +76,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
       locale={locale} status={status} statuses={[nothing, ...landmarks.map(called)]} onReset={reset}
       scene={
         <Scene
-          height={H} keep={[10, 216]} background={BACKS[medium]}
+          height={H} keep={[4, 240]} background={(still ? FLOORS : BACKS)[medium]}
           label={`${status} ${rate.name[locale]}: ${shown}. ${strength.name[locale]}: ${input.strength}/5. ${note}`}
           overlay={
             <>
@@ -95,8 +95,8 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
           </Layer>
           <Tag x={12} y={10} w={250} align="left" tone="dark" size={15}>{shown}</Tag>
           {note ? <Tag x={12} y={medium === "ground" ? 186 : 42} w={236} align="left" tone="dark" size={12}>{note}</Tag> : null}
-          <Finder config={lab.config} active={reading.landmark} />
-          <Layer x={TRACK.x - 15} y={TRACK.y - 15} w={30} h={30} dx={mapTo(knob, [0, 1], [0, TRACK.w])} style={{ borderRadius: 99, borderWidth: 5, borderColor: accent, backgroundColor: "#fff" }} />
+          {still ? null : <Finder config={lab.config} active={reading.landmark} />}
+          {still ? null : <Layer x={TRACK.x - 15} y={TRACK.y - 15} w={30} h={30} dx={mapTo(knob, [0, 1], [0, TRACK.w])} style={{ borderRadius: 99, borderWidth: 5, borderColor: accent, backgroundColor: "#fff" }} />}
         </Scene>
       }
     >
@@ -110,6 +110,8 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
 }
 
 const BACKS: Record<WavesConfig["medium"], string> = { sound: "#2A1E5C", light: "#0E1024", water: "#BDE7FF", ground: "#CDEBFF" };
+// What a picture shows below the view, where the strip would be.
+const FLOORS: Record<WavesConfig["medium"], string> = { sound: "#1B1446", light: "#0E1024", water: "#1477B0", ground: "#5E3C22" };
 
 // A strip along the bottom with every landmark in its place.
 const Finder = memo(function Finder({ config, active }: { config: WavesConfig; active: number }) {
@@ -149,14 +151,14 @@ function SoundView(view: View) {
   const bars = useMemo(() => Array.from({ length: Math.ceil((W + length) / 9) }, (_, i) => i * 9), [length]);
   return (
     <>
-      <Art h={226}>
+      <Art h={250}>
         <Defs>
           <LinearGradient id="waves-sound" x1="0" y1="0" x2="1" y2="1">
             <Stop offset="0" stopColor="#3C2A86" />
             <Stop offset="1" stopColor="#1B1446" />
           </LinearGradient>
         </Defs>
-        <Rect width={W} height={226} fill="url(#waves-sound)" />
+        <Rect width={W} height={250} fill="url(#waves-sound)" />
         <Path d={`M0 ${MID} H${W}`} stroke="#fff" strokeWidth={1.5} strokeDasharray="3 8" opacity={0.4} />
       </Art>
       <Art x={-length} y={MID + 48} w={W + length * 2} h={26} dx={mapTo(loop, [0, 1], [0, length])} opacity={0.75}>

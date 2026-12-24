@@ -4,6 +4,7 @@ import { Animated } from "react-native";
 import { Circle, ClipPath, Defs, Ellipse, G, Path, RadialGradient, Rect, Stop } from "react-native-svg";
 import { Art, blend, brighten, clamp, DragPad, LabButton, LabFrame, Layer, Reading, Row, say, scatter, Scene, W, type Point } from "./kit.tsx";
 import { buzz, interpolate, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
+import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 330;
@@ -65,6 +66,9 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
     Animated.spring(turn, { toValue: angle.current, tension: 90, friction: 7, useNativeDriver: NATIVE }).start();
   };
   const step = (n: number) => () => place(input.deg + n * ORBIT_STEP);
+  // A picture is less tall. It follows the Moon down, and the box goes along.
+  const still = useStill();
+  const top = still && (view === "eclipse" || Math.sin(deg * RAD) < -0.5) ? 64 : 30;
   const status = arcs[reading.arc]?.name[locale] ?? "";
   const clockwise = interpolate(turn, [0, 360], [360, 0]);
   const mover = sunInside
@@ -86,7 +90,7 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
         <>
           <Reading>{`👆 ${mover}. ${boxes}`}</Reading>
           <Scene
-            height={H} background={back}
+            height={H} keep={[top, 240]} background={back}
             label={`${status}. ${mover}. ${boxes} ${deg}°${view === "eclipse" ? say(locale, ". A side view shows the Moon's real path is tilted, so most months it misses the shadow", ". Hình nhìn ngang cho thấy đường đi thật của Mặt Trăng bị nghiêng, nên đa số các tháng nó đi lệch khỏi bóng") : ""}`}
             overlay={
               <DragPad
@@ -133,7 +137,7 @@ export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orb
             )}
           </Layer>
           {view === "eclipse" ? <TiltedPath deg={deg} /> : null}
-          <Inset view={view} deg={deg} lit={reading.lit} />
+          <Inset y={top} view={view} deg={deg} lit={reading.lit} />
         </Scene>
         </>
       }
@@ -267,7 +271,7 @@ export function litPath(deg: number, r: number): string {
   return `M0 ${-r} A${r} ${r} 0 0 ${waxing ? 1 : 0} 0 ${r} A${Math.max(0.01, Math.abs(k) * r)} ${r} 0 0 ${k > 0 === waxing ? 0 : 1} 0 ${-r} Z`;
 }
 
-function Inset({ view, deg, lit }: { view: OrbitView; deg: number; lit: number }) {
+function Inset({ y, view, deg, lit }: { y: number; view: OrbitView; deg: number; lit: number }) {
   const pictures: Record<OrbitView, () => ReactNode> = {
     phase: () => <PhaseView deg={deg} lit={lit} />,
     eclipse: () => <EclipseView deg={deg} lit={lit} />,
@@ -276,7 +280,7 @@ function Inset({ view, deg, lit }: { view: OrbitView; deg: number; lit: number }
     tilt: () => <RingView deg={deg} />,
   };
   return (
-    <Art x={10} y={30} w={108} h={128}>
+    <Art x={10} y={y} w={108} h={128}>
       <Defs>
         <ClipPath id="orbit-inset"><Rect x={2} y={2} width={104} height={124} rx={22} /></ClipPath>
       </Defs>

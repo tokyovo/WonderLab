@@ -1,10 +1,10 @@
 import { LAUNCH_LIMITS, launchEngine, newFlight, stepFlight, type Flight, type LabOf, type LaunchConfig, type LaunchInput } from "@wonderlab/shared";
-import { memo, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Animated } from "react-native";
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Polygon, Rect, Stop } from "react-native-svg";
 import { Art, Burst, DragPad, Draggable, formatNumber, LabButton, LabFrame, Layer, NIGHT, say, scatter, Scene, Slider, Tag, useScale, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
-import { LabStillContext } from "./room.ts";
+import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 340;
@@ -99,6 +99,7 @@ function burningKm(config: LaunchConfig, input: LaunchInput): number {
 
 // Follows the altitude without redrawing the scene around it.
 function Altitude({ km, from, locale }: { km: Animated.Value; from: number; locale: "en" | "vi" }) {
+  const still = useStill();
   const [shown, setShown] = useState(Math.round(from));
   useEffect(() => {
     let last = 0;
@@ -110,7 +111,7 @@ function Altitude({ km, from, locale }: { km: Animated.Value; from: number; loca
     });
     return () => km.removeListener(id);
   }, [km]);
-  return <Tag x={12} y={10} align="left" tone="dark" size={17}>{withUnit(formatNumber(shown, locale), "km")}</Tag>;
+  return <Tag x={12} y={still ? 78 : 10} align="left" tone="dark" size={17}>{withUnit(formatNumber(shown, locale), "km")}</Tag>;
 }
 
 export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"launch">>) {
@@ -119,7 +120,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
   const reduced = useReducedMotion();
   const [acted, setPhase] = useState<Phase>("build");
   // A picture catches the rocket while it burns.
-  const still = useContext(LabStillContext) !== null;
+  const still = useStill();
   const caught = useMemo(() => (still && input.launched && reading.liftsOff ? burningKm(config, input) : 0), [still, config, input, reading]);
   const phase: Phase = !still ? acted : !input.launched ? "build" : reading.liftsOff ? "fly" : "stuck";
   const km = useValue(caught);
@@ -235,7 +236,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
       }}
       scene={
         <Scene
-          height={H} background={phase === "build" ? look.sky : NIGHT}
+          height={H} keep={[72, 240]} background={phase === "build" ? look.sky : NIGHT}
           label={`${status} ${say(locale, `Engines: ${engines}. Fuel tanks: ${tanks}.`, `Động cơ: ${engines}. Bình nhiên liệu: ${tanks}.`)}`}
           overlay={
             moving ? null : (

@@ -26,7 +26,7 @@ import { OrbitLab } from "./orbit.tsx";
 import { ParticlesLab } from "./particles.tsx";
 import { ScaleLab } from "./scale.tsx";
 import { TuneLab } from "./tune.tsx";
-import { LabRoomContext, type LabRoom } from "./room.ts";
+import { LabRoomContext, type LabRoom, useStill } from "./room.ts";
 import type { LabProps } from "./use-lab.ts";
 import { WavesLab } from "./waves.tsx";
 
@@ -57,6 +57,8 @@ class Guard extends Component<{ readonly fallback: ReactNode; readonly children:
 
 function Broken({ locale, accent, onRetry }: { locale: Locale; accent: string; onRetry: () => void }) {
   const { theme } = useApp();
+  const still = useStill();
+  if (still) return null;
   return (
     <View testID="lab-broken" accessibilityLiveRegion="polite" style={{ gap: 14, padding: 20, borderRadius: 28, backgroundColor: theme.palette.card, borderWidth: theme.highContrast ? 2 : 1, borderColor: theme.palette.line }}>
       <Text allowFontScaling={false} style={{ fontSize: 56, textAlign: "center" }}>🙈</Text>

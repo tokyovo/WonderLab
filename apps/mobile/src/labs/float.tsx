@@ -4,6 +4,7 @@ import { Animated, Text } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
 import { Art, blend, Burst, clamp, DragPad, Draggable, Emoji, inkOn, LabButton, LabFrame, Layer, Row, say, Scene, Slider, snap, Tag, useScale, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
+import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 300;
@@ -44,6 +45,7 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
   const left = 34 + (W - w) / 2;
   const rest = sunk ? H - 14 - h : SEA - h * (1 - share);
   const top = useSpring(rest, reduced, sunk ? { tension: 14, friction: 7 } : { tension: 50, friction: 4 });
+  const still = useStill();
   const look = palette(config.liquid.kgPerM3);
   const percent = Math.round(Math.min(1, share) * 100);
   const cargoName = config.cargo.name[locale];
@@ -70,7 +72,7 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
       locale={locale} status={status} statuses={[sinksAlone, tooHeavy, hiding(100)]} onReset={reset}
       scene={
         <Scene
-          height={H} background={look.haze}
+          height={H} keep={[50, 240]} background={look.haze}
           label={`${status}. ${material?.name[locale]}, ${input.cubicMetres} m³. ${cargoName}: ${input.cargo}.`}
           overlay={
             <>
@@ -139,8 +141,12 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
               <Path d={`M10 ${h * 0.45} l${w * 0.2} ${h * 0.2} l${w * 0.16} ${-h * 0.14} M${w * 0.6} ${h * 0.75} l${w * 0.14} ${-h * 0.25} l${w * 0.12} ${h * 0.1}`} stroke={blend(color, "#1D2338", 0.22)} strokeWidth={2} fill="none" strokeLinecap="round" />
               <Rect x={5} y={3} width={w - 10} height={6} rx={3} fill="#fff" opacity={0.75} />
               {flooding ? <Path d={floodPath(w, h, input.cargo / FLOAT_LIMITS.cargo)} fill="#2E86DE" opacity={0.75} /> : null}
-              <Circle cx={w + 6} cy={h / 2} r={14} fill="#fff" stroke="#1D2338" strokeWidth={2} />
-              <Path d={`M${w} ${h / 2} h12 M${w + 3} ${h / 2 - 4} l-4 4 l4 4 M${w + 9} ${h / 2 - 4} l4 4 l-4 4`} stroke="#1D2338" strokeWidth={2} fill="none" />
+              {still ? null : (
+                <G stroke="#1D2338" strokeWidth={2}>
+                  <Circle cx={w + 6} cy={h / 2} r={14} fill="#fff" />
+                  <Path d={`M${w} ${h / 2} h12 M${w + 3} ${h / 2 - 4} l-4 4 l4 4 M${w + 9} ${h / 2 - 4} l4 4 l-4 4`} fill="none" />
+                </G>
+              )}
             </Art>
           </Layer>
           <Art x={-60} y={SEA - 6} w={W * 2} h={H - SEA + 6} dx={sway(swell, -34, 0.1)} opacity={0.5}>

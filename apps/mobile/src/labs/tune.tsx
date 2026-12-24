@@ -11,6 +11,11 @@ const H = 334;
 const BAR = { x: 18, y: 312, w: W - 36, h: 12 };
 const MOODS = { low: "#8ECAE6", good: "#5CCB5F", high: "#FF8A4C" } as const;
 
+// Where a still picture starts. Most scenes only have sky above this.
+const TOPS: Partial<Record<TuneConfig["scene"], number>> = {
+  muscle: 16, planet: 19, blackhole: 28, sky: 22, tunnel: 24, wing: 24, river: 24, ocean: 24, storm: 24, lake: 29, mountain: 29, lightning: 32, volcano: 40, rings: 50, bee: 50,
+};
+
 // Every slider pushes the output one way, so its extremes sit at the slider ends.
 function outputRange(config: TuneConfig): { min: number; max: number } {
   let corners: number[][] = [[]];
@@ -56,7 +61,7 @@ export function TuneLab({ lab, locale, accent, onMission }: LabProps<LabOf<"tune
       scene={
         <>
           <Reading options={[read(range.min), read(range.max)]}>{read(reading.output)}</Reading>
-          <Scene height={H} keep={[0, 300]} background={NIGHT} label={`${status}. ${read(reading.output)}`} overlay={overlay}>
+          <Scene height={H} keep={[TOPS[config.scene] ?? 46, 240]} background={NIGHT} label={`${status}. ${read(reading.output)}`} overlay={overlay}>
             <Layer x={0} y={0} w={W} h={300} style={{ overflow: "hidden" }}>
               {Picture ? (
                 <Picture values={input.values} fractions={fractions} level={level} band={reading.band} bandCount={bands.length} mood={band?.mood ?? "low"} icon={config.icon} accent={accent} reducedMotion={reduced} touching={touching} />
