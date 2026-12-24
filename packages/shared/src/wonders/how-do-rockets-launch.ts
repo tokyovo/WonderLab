@@ -21,8 +21,9 @@ export const howDoRocketsLaunch = defineWonder({
       { text: t("Reach space with only 4 parts", "Tới vũ trụ chỉ với 4 bộ phận"), goal: { kind: "reach", km: 100, maxParts: 4 } },
     ],
     kids: [
+      // Every new player starts here, so the first star is the launch itself.
+      { text: t("Launch your rocket!", "Phóng tên lửa của bạn nào!"), goal: { kind: "liftoff" } },
       { text: t("Add fuel until it's too heavy to fly", "Thêm nhiên liệu đến khi nặng quá, hết bay"), goal: { kind: "stuck" } },
-      { text: t("Add an engine and fly higher", "Thêm động cơ để bay cao hơn"), goal: { kind: "reach", km: 60 } },
       { text: t("Fly all the way to space", "Bay lên tận vũ trụ"), goal: { kind: "reach", km: 100 } },
     ],
   },
