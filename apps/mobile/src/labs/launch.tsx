@@ -253,7 +253,8 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
             </Art>
           ) : null}
           <Space dark={mapTo(km, [0, space * 0.35, space * 0.85], [look.clouds ? 0 : 0.25, 0.25, 1])} />
-          <Layer x={0} y={-20} w={W} h={40} dy={mapTo(km, [space * 0.45, space, space * 1.7], [-60, 150, 460])}>
+          {/* Wherever a flight ends, this label rests above or below the parts to drag. */}
+          <Layer x={0} y={-20} w={W} h={40} dy={mapTo(km, [space * 0.45, space, space * 1.2, space * 1.35, space * 1.7], [-60, 60, 110, 300, 460])}>
             <Svg width="100%" height="4" viewBox="0 0 360 4"><Path d="M0 2 H360" stroke="#FFD166" strokeWidth={4} strokeDasharray="12 9" /></Svg>
             <Tag x={12} y={8} w={220} align="left" tone="dark">{say(locale, `Space: ${edge}`, `Vũ trụ: ${edge}`)}</Tag>
           </Layer>

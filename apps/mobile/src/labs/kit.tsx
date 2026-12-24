@@ -99,7 +99,7 @@ export function useSnug(): { readonly fits: boolean; readonly tight: boolean } {
 // The picture gives way before the controls do. It keeps this much, or this
 // share of a tall screen, and then the controls scroll instead.
 const SCENE_MIN = 150;
-const SCENE_SHARE = 0.38;
+const SCENE_SHARE = 0.34;
 // Shrinks before everything else in the frame.
 export const GIVES_WAY = { flexGrow: 0, flexShrink: 9999 } as const;
 export const useSceneMin = () => {
@@ -154,6 +154,10 @@ export function Reading({ options = [], children }: { options?: readonly string[
   );
 }
 
+// A label joins sentences and names with full stops. A sentence that already has
+// its own end keeps only that one.
+const spokenLabel = (label: string) => label.replace(/([!?])\.(?=\s|$)/g, "$1").replace(/([^.])\.\.(?=\s|$)/g, "$1.");
+
 // `children` is the picture, read aloud as one label. `overlay` holds things to touch.
 export function Scene({ label, height = 300, background, children, overlay }: { label: string; height?: number; background: string; children: ReactNode; overlay?: ReactNode }) {
   const room = useContext(LabRoomContext);
@@ -165,7 +169,7 @@ export function Scene({ label, height = 300, background, children, overlay }: { 
     <View testID="lab-scene" style={{ width: room ? W * k : "100%", height: room ? height * k : "100%", backgroundColor: background, overflow: "hidden" }}>
       {k > 0 ? (
         <ScaleContext.Provider value={k}>
-          <View accessible accessibilityRole="image" accessibilityLabel={label} pointerEvents="none" style={{ position: "absolute", left: 0, top: 0, right: 0, bottom: 0 }}>
+          <View accessible accessibilityRole="image" accessibilityLabel={spokenLabel(label)} pointerEvents="none" style={{ position: "absolute", left: 0, top: 0, right: 0, bottom: 0 }}>
             {children}
           </View>
           {overlay}
@@ -382,8 +386,10 @@ export function Draggable({ x, y, w, h, testID, label, onDrop, onTap, onLift, ch
   );
 }
 
-export function LabButton({ label, icon, onPress, onHold, testID, fill, selected, disabled = false, spoken }: {
+export function LabButton({ label, icon, onPress, onHold, testID, fill, selected, half = false, disabled = false, spoken }: {
   label: string; onPress: () => void; testID: string; icon?: string; fill?: string; selected?: boolean; disabled?: boolean; spoken?: string;
+  // Two to a row, with smaller words.
+  half?: boolean;
   // Repeats while the finger stays down.
   onHold?: () => void;
 }) {
@@ -407,7 +413,7 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
       onPress={onPress}
       {...(onHold ? { onPressIn: hold.start, onPressOut: hold.stop } : {})}
       style={({ pressed }) => ({
-        flexGrow: 1, maxWidth: "100%", minHeight: fits ? MIN_TOUCH : 52, minWidth: 52, paddingHorizontal: 12, paddingVertical: fits ? 5 : 8, borderRadius: 18, gap: 8,
+        flexGrow: 1, ...(half ? { flexBasis: "46%" as const } : {}), maxWidth: "100%", minHeight: fits ? MIN_TOUCH : 52, minWidth: 52, paddingHorizontal: half ? 8 : 12, paddingVertical: fits ? 5 : 8, borderRadius: 18, gap: half ? 5 : 8,
         flexDirection: "row", alignItems: "center", justifyContent: "center",
         backgroundColor: colour,
         borderWidth: selected || highContrast ? 3 : 1,
@@ -417,7 +423,7 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
       })}
     >
       {icon ? <Text allowFontScaling={false} style={{ fontSize: 24, lineHeight: 30, opacity: disabled ? 0.45 : 1 }}>{icon}</Text> : null}
-      {label ? <Text style={{ flexShrink: 1, color: disabled ? palette.muted : inkOn(colour), fontWeight: "800", fontSize: theme.size(16), textAlign: "center" }}>{label}</Text> : null}
+      {label ? <Text style={{ flexShrink: 1, color: disabled ? palette.muted : inkOn(colour), fontWeight: "800", fontSize: theme.size(half ? 14 : 16), textAlign: "center" }}>{label}</Text> : null}
     </Pressable>
   );
 }
@@ -459,6 +465,7 @@ export function Slider({ id, name, icon, value, text, widestText = text, min, ma
   const x = mapTo(knob, [0, 1], [0, travel]);
   // On the play screen the words sit between the two buttons, above the track.
   const { tight } = useSnug();
+  const size = tight ? 34 : 40;
   const words = (
     <View pointerEvents="none" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: 12 }}>
       <Text style={{ color: palette.ink, fontSize: theme.size(tight ? 14 : 15), fontWeight: "700", flexShrink: 1 }}>{icon ? `${icon} ${name}` : name}</Text>
@@ -498,7 +505,7 @@ export function Slider({ id, name, icon, value, text, widestText = text, min, ma
           </View>
         ) : <Animated.View style={{ position: "absolute", left: -width, width, top: 0, bottom: 0, backgroundColor: highContrast ? "#000" : accent, transform: [{ translateX: Animated.add(x, 14) }] }} />}
       </View>
-      <Animated.View pointerEvents="none" style={{ position: "absolute", left: 4, top: 4, width: 40, height: 40, borderRadius: 20, backgroundColor: colorAt ? colorAt(value) : "#fff", borderWidth: 5, borderColor: highContrast ? "#000" : accent, elevation: 3, transform: [{ translateX: x }] }} />
+      <Animated.View pointerEvents="none" style={{ position: "absolute", left: (MIN_TOUCH - size) / 2, top: (MIN_TOUCH - size) / 2, width: size, height: size, borderRadius: size / 2, backgroundColor: colorAt ? colorAt(value) : "#fff", borderWidth: 5, borderColor: highContrast ? "#000" : accent, elevation: 3, transform: [{ translateX: x }] }} />
     </View>
   );
   return (

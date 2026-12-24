@@ -3,7 +3,7 @@ import { memo, useEffect, useMemo } from "react";
 import { Animated, Text, View } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, NIGHT, Row, say, Scene, scatter, Tag, W } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, NIGHT, Row, say, Scene, scatter, Tag, useSnug, W } from "./kit.tsx";
 import { GROW_PLACES, KindArt, KindIcon, type KindName } from "./scenes/places.tsx";
 import { buzz, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -49,6 +49,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   const { input, setInput, reading, reset } = useLab(growEngine, lab, onMission);
   const { config } = lab;
   const { theme } = useApp();
+  const { tight } = useSnug();
   const reduced = useReducedMotion();
   const loop = useLoop(!reduced, 2200);
   const history = useMemo(
@@ -65,7 +66,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   const labelOf = (round: number) => `${config.roundName[locale]}\u00A0${round}`;
   const roundLabel = labelOf(input.round);
   const tell = ({ counts, shares }: GrowReading, round: number) => {
-    if (round === 0) return say(locale, "Pick a place, then let time pass.", "Chọn một nơi rồi cho thời gian trôi.");
+    if (round === 0) return say(locale, "Choose one below, then let time pass.", "Chọn một ô bên dưới rồi cho thời gian trôi.");
     const gone = config.kinds.filter((_, i) => counts[i] === 0);
     if (gone.length === config.kinds.length) return `${labelOf(round)}. ${say(locale, "Oh no, nobody is left!", "Ôi, không còn ai cả!")}`;
     if (gone.length) return `${labelOf(round)}. ${gone.map(called).join(", ")}: ${say(locale, "all gone!", "đã biến mất hết!")}`;
@@ -86,7 +87,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
       locale={locale} status={status} statuses={longest(history.map(tell), 3)} onReset={reset}
       scene={
         <Scene
-          height={H} background={land.sky}
+          height={H} background={Place ? NIGHT : land.sky}
           label={`${here?.name[locale]}. ${roundLabel}. ${config.kinds.map((k, i) => `${k.name[locale]} ${percent(i)}%`).join(", ")}`}
           overlay={
             <>
@@ -113,29 +114,42 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
         </Scene>
       }
     >
-      <LabButton
-        testID="lab-next" icon="⏩" fill={accent} disabled={input.round >= config.rounds}
+      {input.round >= config.rounds ? (
+        <LabButton key="again" testID="lab-again" icon="↺" fill={accent} label={say(locale, "Start again", "Làm lại từ đầu")} onPress={() => go(0)} />
+      ) : <LabButton
+        key="next" testID="lab-next" icon="⏩" fill={accent}
         label={say(locale, `Next ${config.roundName.en.toLowerCase()}`, `Sang ${config.roundName.vi.toLowerCase()} tiếp theo`)}
         onPress={() => go(input.round + 1)} onHold={() => go(input.round + 1)}
-      />
-      <View style={{ gap: 6 }}>
+      />}
+      {tight ? (
+        <View style={{ flexDirection: "row", gap: 8 }}>
+          {config.kinds.map((kind, i) => (
+            <View key={i} style={{ flex: 1, gap: 2 }}>
+              <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
+                {kind.art ? <KindIcon name={kind.art} size={22} /> : <Text allowFontScaling={false} style={{ fontSize: 17, lineHeight: 22 }}>{kind.icon}</Text>}
+                <Text testID={`lab-share-${i}`} style={{ color: theme.palette.ink, fontSize: theme.size(15), fontWeight: "800" }}>{percent(i)}%</Text>
+              </View>
+              <Share percent={percent(i)} color={kind.color} />
+              <Text style={{ color: theme.palette.ink, fontSize: theme.size(13), lineHeight: theme.size(16), fontWeight: "700" }}>{kind.name[locale]}</Text>
+            </View>
+          ))}
+        </View>
+      ) : <View style={{ gap: 6 }}>
         {config.kinds.map((kind, i) => (
           <View key={i} style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
             {kind.art ? <View style={{ width: 30, alignItems: "center" }}><KindIcon name={kind.art} size={26} /></View> : <Text allowFontScaling={false} style={{ fontSize: 20, width: 30, textAlign: "center" }}>{kind.icon}</Text>}
             <View style={{ flex: 1, gap: 2 }}>
               <Text style={{ color: theme.palette.ink, fontSize: theme.size(14), fontWeight: "700" }}>{kind.name[locale]}</Text>
-              <View style={{ height: 9, borderRadius: 5, backgroundColor: theme.highContrast ? theme.palette.card : theme.palette.line, borderWidth: theme.highContrast ? 1.5 : 0, overflow: "hidden" }}>
-                <View style={{ width: `${percent(i)}%`, height: 9, backgroundColor: kind.color }} />
-              </View>
+              <Share percent={percent(i)} color={kind.color} />
             </View>
             <Text testID={`lab-share-${i}`} style={{ color: theme.palette.ink, fontSize: theme.size(15), fontWeight: "800", minWidth: theme.size(44), textAlign: "right" }}>{percent(i)}%</Text>
           </View>
         ))}
-      </View>
+      </View>}
       <Row>
         {config.environments.map((place, i) => (
           <LabButton
-            key={i} testID={`lab-place-${i}`} icon={place.icon} label={place.name[locale]} selected={i === input.environment}
+            key={i} testID={`lab-place-${i}`} icon={place.icon} label={place.name[locale]} selected={i === input.environment} half={tight}
             fill={theme.highContrast ? theme.palette.card : blend((LANDS[i % LANDS.length] ?? LANDS[0]).sky, "#ffffff", 0.2)}
             onPress={() => {
               buzz(14);
@@ -145,6 +159,15 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
         ))}
       </Row>
     </LabFrame>
+  );
+}
+
+function Share({ percent, color }: { percent: number; color: string }) {
+  const { theme } = useApp();
+  return (
+    <View style={{ height: 9, borderRadius: 5, backgroundColor: theme.highContrast ? theme.palette.card : theme.palette.line, borderWidth: theme.highContrast ? 1.5 : 0, overflow: "hidden" }}>
+      <View style={{ width: `${percent}%`, height: 9, backgroundColor: color }} />
+    </View>
   );
 }
 

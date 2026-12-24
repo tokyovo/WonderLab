@@ -59,7 +59,7 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
       scene={
         <Scene
           height={H} background="#E9F5F2"
-          label={`${status}. ${say(locale, "Inside", "Bên trong")}: ${added.map((i) => config.ingredients[i]?.name[locale]).join(", ") || "0"}`}
+          label={`${status}. ${say(locale, "Inside", "Bên trong")}: ${added.map((i) => config.ingredients[i]?.name[locale]).join(", ") || say(locale, "nothing yet", "chưa có gì")}`}
           overlay={
             <>
               {added.length ? (

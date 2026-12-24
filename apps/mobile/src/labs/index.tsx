@@ -9,7 +9,7 @@
 //   particles   lab-gauge (drag), lab-less, lab-more, lab-value (slider)
 //   mix         lab-item-N (drag), lab-vessel, lab-add-N
 //   tune        lab-slider-N (slider), lab-reading (words above the picture), lab-hand (touch the picture)
-//   grow        lab-meadow, lab-timeline (drag), lab-next, lab-place-N, lab-share-N
+//   grow        lab-meadow, lab-timeline (drag), lab-next (lab-again at the end), lab-place-N, lab-share-N
 //   arrange     lab-card-N (drag), lab-spot-N, lab-tray, lab-check
 //   scale       lab-zoom (drag), lab-smaller, lab-bigger (a quarter power each)
 import type { Lab, Locale } from "@wonderlab/shared";
