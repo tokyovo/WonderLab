@@ -130,6 +130,8 @@ describe("labChange", () => {
     const go = (engines: number, tanks: number) => heard(slug, { engines, tanks, launched: false }, { engines, tanks, launched: true }).sound;
     expect(go(3, 1)).toBe("rumble");
     expect(go(1, 4)).toBe("puff");
+    const flown = { engines: 3, tanks: 1, launched: true };
+    expect(heard(slug, flown, { ...flown }).sound).toBe("rumble");
   });
 });
 

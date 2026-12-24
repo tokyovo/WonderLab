@@ -203,7 +203,8 @@ export function labChange(slug: string, lab: Lab, before: unknown, after: unknow
     }
     case "launch": {
       const [a, b] = [before, after] as [LabInput<"launch">, LabInput<"launch">];
-      if (b.launched && !a.launched) return ENGINES.launch.read(lab.config, b).liftsOff ? cue("rumble", 0.8, 0.9) : cue("puff", 0.7);
+      // Launching the same rocket again counts too.
+      if (b.launched) return ENGINES.launch.read(lab.config, b).liftsOff ? cue("rumble", 0.8, 0.9) : cue("puff", 0.7);
       if (b.engines === a.engines && b.tanks === a.tanks) return "hush";
       return cue("tock", 0.7 + (b.engines + b.tanks) * 0.06);
     }
