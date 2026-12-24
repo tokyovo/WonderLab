@@ -107,6 +107,66 @@ describe("persistence", () => {
   });
 });
 
+describe("co-read prefs", () => {
+  it("defaults to off with both languages unpicked", () => {
+    expect(DEFAULT_STATE.prefs.coRead).toBe(false);
+    expect(DEFAULT_STATE.prefs.coReadChildLocale).toBeNull();
+    expect(DEFAULT_STATE.prefs.coReadAdultLocale).toBeNull();
+  });
+
+  it("toggles co-read and stores each side's language", () => {
+    const state = run(
+      { type: "setCoRead", on: true },
+      { type: "setCoReadChildLocale", locale: "vi" },
+      { type: "setCoReadAdultLocale", locale: "vi" },
+    );
+    expect(state.prefs).toMatchObject({ coRead: true, coReadChildLocale: "vi", coReadAdultLocale: "vi" });
+    expect(reducer(state, { type: "setCoRead", on: false }).prefs.coRead).toBe(false);
+  });
+
+  it("keeps picked co-read languages when the global language changes", () => {
+    const state = run({ type: "setCoReadChildLocale", locale: "en" }, { type: "setReadingMode", mode: "vi" });
+    expect(state.prefs.coReadChildLocale).toBe("en");
+    expect(state.prefs.coReadAdultLocale).toBeNull();
+  });
+
+  it("round-trips co-read prefs through storage", () => {
+    const state = run(
+      { type: "setCoRead", on: true },
+      { type: "setCoReadChildLocale", locale: "vi" },
+      { type: "setCoReadAdultLocale", locale: "en" },
+    );
+    expect(parseState(serializeState(state))).toEqual(state);
+  });
+
+  it("loads state saved before co-read existed with co-read off", () => {
+    const legacy = JSON.stringify({
+      prefs: { readingMode: "vi", locale: "vi", level: "kids", fontScale: "aplus", highContrast: true, narrationRate: 1 },
+      savedSlugs: [cats],
+    });
+    const parsed = parseState(legacy);
+    expect(parsed.prefs).toEqual({
+      readingMode: "vi",
+      locale: "vi",
+      level: "kids",
+      fontScale: "aplus",
+      highContrast: true,
+      narrationRate: 1,
+      coRead: false,
+      coReadChildLocale: null,
+      coReadAdultLocale: null,
+    });
+    expect(parsed.savedSlugs).toEqual([cats]);
+  });
+
+  it("drops invalid co-read values", () => {
+    const parsed = parseState(
+      JSON.stringify({ prefs: { coRead: "yes", coReadChildLocale: "fr", coReadAdultLocale: 3 } }),
+    );
+    expect(parsed.prefs).toEqual(DEFAULT_STATE.prefs);
+  });
+});
+
 describe("config", () => {
   it("defaults to the live API and normalizes overrides", () => {
     expect(resolveApiBaseUrl(undefined)).toBe(DEFAULT_API_BASE_URL);
