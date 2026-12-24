@@ -16,6 +16,7 @@ import { Stack } from "expo-router/stack";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Pressable, Share, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
+import { coReadContent, readerNarrationScript, resolveCoReadLocales, type CoReadLocales } from "../../co-read.ts";
 import { ListenBar, useNarration } from "../../listen-bar.tsx";
 import { speakingIndex } from "../../narration.ts";
 import { topicDeepLink } from "../../config.ts";
@@ -23,7 +24,7 @@ import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.t
 import { UI } from "../../copy.ts";
 import { isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, Heading, Illustration, OfflineBanner, Screen, Txt } from "../../ui.tsx";
+import { Button, Card, ChoiceGroup, Heading, Illustration, OfflineBanner, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
 
 export default function TopicScreen() {
@@ -63,19 +64,24 @@ function TopicLoader({ slug }: { slug: TopicSlug }) {
 
 function Reader({ topic }: { topic: Topic }) {
   const { state, dispatch, locale } = useApp();
-  const { level, readingMode } = state.prefs;
+  const { level, readingMode, coRead, coReadChildLocale, coReadAdultLocale } = state.prefs;
   const [comfortOpen, setComfortOpen] = useState(false);
   const t = UI[locale];
   const variant = topic.content[locale][level];
   const saved = state.savedSlugs.includes(topic.slug);
   const next = nextDepthLevel(level);
-  const paragraphs = useMemo(() => variant.body.split("\n\n"), [variant.body]);
-  const narration = useNarration(
-    `${topic.slug}:${locale}:${level}:${readingMode}`,
-    locale,
-    paragraphs,
-    state.prefs.narrationRate,
+  const coLocales = resolveCoReadLocales({ child: coReadChildLocale, adult: coReadAdultLocale }, locale);
+  const script = useMemo(
+    () =>
+      readerNarrationScript(
+        topic,
+        coRead
+          ? { coRead: true, childLocale: coLocales.child }
+          : { coRead: false, locale, level, readingMode },
+      ),
+    [topic, coRead, coLocales.child, locale, level, readingMode],
   );
+  const narration = useNarration(script.key, script.locale, script.paragraphs, state.prefs.narrationRate);
   const speaking = speakingIndex(narration.state);
 
   useEffect(() => {
@@ -116,6 +122,13 @@ function Reader({ topic }: { topic: Topic }) {
           role="switch"
           onPress={() => setComfortOpen((open) => !open)}
         />
+        <Button
+          testID="coread-toggle"
+          role="switch"
+          label={t.coread}
+          active={coRead}
+          onPress={() => dispatch({ type: "setCoRead", on: !coRead })}
+        />
       </View>
       {comfortOpen ? (
         <Card>
@@ -128,10 +141,12 @@ function Reader({ topic }: { topic: Topic }) {
 
       <ListenBar narration={narration} />
 
-      {readingMode === "parallel" ? (
+      {coRead ? (
+        <CoReadPanel topic={topic} locales={coLocales} speaking={speaking} />
+      ) : readingMode === "parallel" ? (
         <ParallelBody topic={topic} level={level} speaking={{ locale, index: speaking }} />
       ) : (
-        <Body paragraphs={paragraphs} speaking={speaking} />
+        <Body paragraphs={script.paragraphs} speaking={speaking} />
       )}
 
       <Card testID="reader-takeaways">
@@ -254,6 +269,82 @@ function ParallelBody({
           ) : null}
         </View>
       ))}
+    </View>
+  );
+}
+
+const LOCALE_OPTIONS = [
+  { value: "en", label: "EN", accessibilityLabel: "English" },
+  { value: "vi", label: "VI", accessibilityLabel: "Tiếng Việt" },
+] as const satisfies readonly { value: Locale; label: string; accessibilityLabel: string }[];
+
+// Co-read: the child's Kids body above the grown-up's Everyday Adult body and
+// the talk-together prompts, stacked for a phone. Narration reads the child
+// side, so only its paragraphs highlight.
+function CoReadPanel({
+  topic,
+  locales,
+  speaking,
+}: {
+  topic: Topic;
+  locales: CoReadLocales;
+  speaking: number | null;
+}) {
+  const { dispatch, locale } = useApp();
+  const t = UI[locale];
+  const content = coReadContent(topic, locales);
+  return (
+    <View testID="coread-panel" style={{ gap: SPACE.lg }}>
+      <Card testID="coread-child">
+        <Txt size={13} tone="muted" bold>
+          {t.childRead}
+        </Txt>
+        <ChoiceGroup
+          label={t.childRead}
+          testIDPrefix="coread-child"
+          value={locales.child}
+          options={LOCALE_OPTIONS}
+          onChange={(next) => dispatch({ type: "setCoReadChildLocale", locale: next })}
+        />
+        <View testID="coread-child-title">
+          <Heading size={22}>{content.child.title}</Heading>
+        </View>
+        {content.child.paragraphs.map((paragraph, index) => (
+          <Paragraph
+            key={paragraph}
+            testID={`coread-child-paragraph-${index}`}
+            text={paragraph}
+            speaking={speaking === index}
+          />
+        ))}
+      </Card>
+
+      <Card testID="coread-adult">
+        <Txt size={13} tone="muted" bold>
+          {t.adultRead}
+        </Txt>
+        <ChoiceGroup
+          label={t.adultRead}
+          testIDPrefix="coread-adult"
+          value={locales.adult}
+          options={LOCALE_OPTIONS}
+          onChange={(next) => dispatch({ type: "setCoReadAdultLocale", locale: next })}
+        />
+        <View testID="coread-adult-title">
+          <Heading size={20}>{content.adult.title}</Heading>
+        </View>
+        {content.adult.paragraphs.map((paragraph, index) => (
+          <Paragraph key={paragraph} testID={`coread-adult-paragraph-${index}`} text={paragraph} speaking={false} />
+        ))}
+        <View testID="coread-prompts" style={{ gap: SPACE.sm }}>
+          <Heading size={18}>{t.prompts}</Heading>
+          {content.prompts.map((prompt, index) => (
+            <View key={prompt} testID={`coread-prompt-${index}`}>
+              <Txt size={18}>• {prompt}</Txt>
+            </View>
+          ))}
+        </View>
+      </Card>
     </View>
   );
 }

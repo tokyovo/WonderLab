@@ -1,0 +1,141 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - reader
+  - coread
+---
+# Co-read mode in the reader: the child's Kids body and the grown-up's
+# Everyday Adult body with talk-together prompts. Starts clean, so the UI is
+# English and co-read defaults like the web: child EN, grown-up VI.
+# Panel layout, top to bottom: child card (label, EN/VI, Kids title and
+# body), grown-up card (label, EN/VI, Adult title and body, prompts).
+# Text selectors are regexes; the prompt texts below avoid "?".
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "screen-discover"
+    timeout: 30000
+# Wait for Today's Wonder before the subflow locates the search box, as
+# flow 02 does: the card replaces a shorter placeholder and moves the box.
+- extendedWaitUntil:
+    visible:
+      id: "today-card"
+    timeout: 30000
+- runFlow: subflows/open-cats-topic.yaml
+
+# Turn co-read on. The normal body is replaced by the panel.
+- scrollUntilVisible:
+    element:
+      id: "coread-toggle"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "coread-toggle"
+    checked: false
+- tapOn:
+    id: "coread-toggle"
+- assertVisible:
+    id: "coread-toggle"
+    checked: true
+- scrollUntilVisible:
+    element:
+      id: "coread-panel"
+    direction: DOWN
+    timeout: 20000
+- assertNotVisible:
+    id: "reader-body"
+
+# Child side: Kids copy in English by default.
+- scrollUntilVisible:
+    element:
+      id: "coread-child"
+    direction: DOWN
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "coread-child-en"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "coread-child-en"
+    checked: true
+- assertVisible:
+    id: "coread-child-vi"
+    checked: false
+- scrollUntilVisible:
+    element:
+      id: "coread-child-title"
+    direction: DOWN
+    timeout: 20000
+- assertVisible: "Why do cats purr\\?"
+
+# Grown-up side: Vietnamese by default, so the prompts are Vietnamese.
+- scrollUntilVisible:
+    element:
+      id: "coread-adult"
+    direction: DOWN
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "coread-adult-vi"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- assertVisible:
+    id: "coread-adult-vi"
+    checked: true
+- scrollUntilVisible:
+    element:
+      id: "coread-prompt-0"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- assertVisible: ".*Nếu một chú mèo quen đang gừ gừ.*"
+- assertVisible:
+    id: "coread-prompt-2"
+
+# Switch the grown-up to English: the prompts follow.
+- scrollUntilVisible:
+    element:
+      id: "coread-adult-en"
+    direction: UP
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "coread-adult-en"
+- assertVisible:
+    id: "coread-adult-en"
+    checked: true
+- scrollUntilVisible:
+    element:
+      id: "coread-prompt-0"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- assertVisible: ".*If a cat you know is purring, rest a hand gently on its side.*"
+- assertNotVisible: ".*Nếu một chú mèo quen đang gừ gừ.*"
+- takeScreenshot: "07-co-read-prompts"
+
+# Turn co-read off: the panel goes and the normal body is back.
+- scrollUntilVisible:
+    element:
+      id: "coread-toggle"
+    direction: UP
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "coread-toggle"
+- assertVisible:
+    id: "coread-toggle"
+    checked: false
+- assertNotVisible:
+    id: "coread-panel"
+- scrollUntilVisible:
+    element:
+      id: "reader-body"
+    direction: DOWN
+    timeout: 20000
+- assertVisible:
+    id: "reader-paragraph-0"

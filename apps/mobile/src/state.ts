@@ -29,6 +29,12 @@ export type Prefs = {
   readonly fontScale: FontScale;
   readonly highContrast: boolean;
   readonly narrationRate: NarrationRate;
+  // Co-read mode (child + grown-up side by side). Off by default. A null
+  // language means "not picked yet": it follows the interface language, see
+  // resolveCoReadLocales in co-read.ts.
+  readonly coRead: boolean;
+  readonly coReadChildLocale: Locale | null;
+  readonly coReadAdultLocale: Locale | null;
 };
 
 export type AppState = {
@@ -44,6 +50,9 @@ export type Action =
   | { readonly type: "setFontScale"; readonly fontScale: FontScale }
   | { readonly type: "setHighContrast"; readonly on: boolean }
   | { readonly type: "setNarrationRate"; readonly rate: NarrationRate }
+  | { readonly type: "setCoRead"; readonly on: boolean }
+  | { readonly type: "setCoReadChildLocale"; readonly locale: Locale }
+  | { readonly type: "setCoReadAdultLocale"; readonly locale: Locale }
   | { readonly type: "toggleSaved"; readonly slug: TopicSlug }
   | { readonly type: "saveWord"; readonly word: SavedWord }
   | { readonly type: "removeWord"; readonly word: SavedWord }
@@ -59,6 +68,9 @@ export const DEFAULT_PREFS: Prefs = {
   fontScale: "a",
   highContrast: false,
   narrationRate: 1,
+  coRead: false,
+  coReadChildLocale: null,
+  coReadAdultLocale: null,
 };
 
 export const DEFAULT_STATE: AppState = {
@@ -91,6 +103,12 @@ export function reducer(state: AppState, action: Action): AppState {
       return withPrefs(state, { highContrast: action.on });
     case "setNarrationRate":
       return withPrefs(state, { narrationRate: action.rate });
+    case "setCoRead":
+      return withPrefs(state, { coRead: action.on });
+    case "setCoReadChildLocale":
+      return withPrefs(state, { coReadChildLocale: action.locale });
+    case "setCoReadAdultLocale":
+      return withPrefs(state, { coReadAdultLocale: action.locale });
     case "toggleSaved":
       return {
         ...state,
@@ -147,6 +165,11 @@ export function parseState(raw: string | null): AppState {
       narrationRate: isNarrationRate(prefs.narrationRate)
         ? prefs.narrationRate
         : DEFAULT_PREFS.narrationRate,
+      // State saved before co-read existed has none of these keys, so it
+      // loads with co-read off and both languages following the UI.
+      coRead: typeof prefs.coRead === "boolean" ? prefs.coRead : DEFAULT_PREFS.coRead,
+      coReadChildLocale: isLocale(prefs.coReadChildLocale) ? prefs.coReadChildLocale : null,
+      coReadAdultLocale: isLocale(prefs.coReadAdultLocale) ? prefs.coReadAdultLocale : null,
     },
     savedSlugs: Array.isArray(record.savedSlugs)
       ? [...new Set(record.savedSlugs.filter(isTopicSlug))]
