@@ -56,7 +56,7 @@ export function TuneLab({ lab, locale, accent, onMission }: LabProps<LabOf<"tune
       scene={
         <>
           <Reading options={[read(range.min), read(range.max)]}>{read(reading.output)}</Reading>
-          <Scene height={H} background={NIGHT} label={`${status}. ${read(reading.output)}`} overlay={overlay}>
+          <Scene height={H} keep={[0, 300]} background={NIGHT} label={`${status}. ${read(reading.output)}`} overlay={overlay}>
             <Layer x={0} y={0} w={W} h={300} style={{ overflow: "hidden" }}>
               {Picture ? (
                 <Picture values={input.values} fractions={fractions} level={level} band={reading.band} bandCount={bands.length} mood={band?.mood ?? "low"} icon={config.icon} accent={accent} reducedMotion={reduced} touching={touching} />

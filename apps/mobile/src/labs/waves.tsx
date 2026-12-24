@@ -1,10 +1,11 @@
 import { WAVE_STRENGTH, wavesEngine, type LabOf, type WavesConfig } from "@wonderlab/shared";
-import { memo, useEffect, useMemo, type ReactNode } from "react";
+import { memo, useContext, useEffect, useMemo, type ReactNode } from "react";
 import { Animated } from "react-native";
 import { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "react-native-svg";
 import { Art, brighten, clamp, DragPad, Emoji, formatStep, LabButton, LabFrame, Layer, lightColor, Row, say, Scene, Slider, snap, Tag, visibleColor, W, widest, withUnit, type Point } from "./kit.tsx";
 import { buzz, mapTo, NATIVE, sway, useLoop, useReducedMotion, useSpring, useValue, type Num } from "./motion.ts";
 import { useSoundNote } from "./lab-sound-hook.ts";
+import { LabStillContext } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 310;
@@ -44,7 +45,9 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
   const period = Math.round(2600 - quick * 1900);
   const loop = useLoop(!reduced, period);
   const mark = landmarks[reading.landmark];
-  const note = useSoundNote(lab.config, input.rate)?.[locale] ?? "";
+  const still = useContext(LabStillContext) !== null;
+  const sounds = useSoundNote(lab.config, input.rate)?.[locale] ?? "";
+  const note = still ? "" : sounds;
   const knob = useSpring(share, reduced, { tension: 120, friction: 9 });
   const hop = useValue(1);
   useEffect(() => {
@@ -73,7 +76,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
       locale={locale} status={status} statuses={[nothing, ...landmarks.map(called)]} onReset={reset}
       scene={
         <Scene
-          height={H} background={BACKS[medium]}
+          height={H} keep={[10, 216]} background={BACKS[medium]}
           label={`${status} ${rate.name[locale]}: ${shown}. ${strength.name[locale]}: ${input.strength}/5. ${note}`}
           overlay={
             <>

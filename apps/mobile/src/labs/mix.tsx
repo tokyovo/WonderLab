@@ -58,7 +58,7 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
       locale={locale} status={status} onReset={reset}
       scene={
         <Scene
-          height={H} background="#E9F5F2"
+          height={H} keep={[10, SHELF - 10]} background="#E9F5F2"
           label={`${status}. ${say(locale, "Inside", "Bên trong")}: ${added.map((i) => config.ingredients[i]?.name[locale]).join(", ") || say(locale, "nothing yet", "chưa có gì")}`}
           overlay={
             <>
@@ -91,7 +91,7 @@ export function MixLab({ lab, locale, accent, onMission }: LabProps<LabOf<"mix">
             {place ? <place.Contents color={color} icons={icons} /> : <Contents vessel={config.vessel} color={color} />}
             {result && !inFront(result.effect) ? <EffectLayer key={reading.result} effect={result.effect} color={result.color} surface={surface} loop={loop} reduced={reduced} accent={accent} /> : null}
             {added.map((i, n) => (
-              <Dropped key={i} icon={config.ingredients[i]?.icon ?? ""} x={C.x + (n - (added.length - 1) / 2) * Math.min(38, (surface.half * 1.5) / added.length)} y={surface.y + 34 + (n % 2) * 18} loop={loop} index={n} />
+              <Dropped key={i} reduced={reduced} icon={config.ingredients[i]?.icon ?? ""} x={C.x + (n - (added.length - 1) / 2) * Math.min(38, (surface.half * 1.5) / added.length)} y={surface.y + 34 + (n % 2) * 18} loop={loop} index={n} />
             ))}
             {result && inFront(result.effect) ? <EffectLayer key={reading.result} effect={result.effect} color={result.color} surface={surface} loop={loop} reduced={reduced} accent={accent} /> : null}
             {place ? null : <VesselFront vessel={config.vessel} />}
@@ -122,8 +122,8 @@ function Jar({ icon, empty }: { icon: string; empty: boolean }) {
   );
 }
 
-function Dropped({ icon, x, y, loop, index }: { icon: string; x: number; y: number; loop: Animated.Value; index: number }) {
-  const fall = useValue(-110);
+function Dropped({ icon, x, y, loop, index, reduced }: { icon: string; x: number; y: number; loop: Animated.Value; index: number; reduced: boolean }) {
+  const fall = useValue(reduced ? 0 : -110);
   useEffect(() => {
     Animated.spring(fall, { toValue: 0, friction: 5, tension: 45, useNativeDriver: NATIVE }).start();
   }, [fall]);
@@ -275,7 +275,7 @@ const VesselFront = memo(function VesselFront({ vessel }: { vessel: Vessel }) {
 const FIZZ = scatter(14, 1, 1, 31);
 
 function EffectLayer({ effect, color, surface: { y, half, depth }, loop, reduced, accent }: { effect: Effect; color: string; surface: MixSurface; loop: Animated.Value; reduced: boolean; accent: string }) {
-  const enter = useValue(0);
+  const enter = useValue(reduced ? 1 : 0);
   useEffect(() => {
     Animated.spring(enter, { toValue: 1, friction: 5, tension: 40, useNativeDriver: NATIVE }).start();
   }, [enter]);

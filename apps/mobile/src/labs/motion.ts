@@ -1,5 +1,6 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { AccessibilityInfo, Animated, Easing, Platform, Vibration } from "react-native";
+import { LabStillContext } from "./room.ts";
 
 // Everything animates transform and opacity only, so Android can run it off
 // the JS thread. react-native-web has no native driver.
@@ -16,6 +17,7 @@ export function useValue(initial: number): Animated.Value {
 }
 
 export function useReducedMotion(): boolean {
+  const still = useContext(LabStillContext);
   const [reduced, setReduced] = useState(false);
   useEffect(() => {
     let live = true;
@@ -26,7 +28,7 @@ export function useReducedMotion(): boolean {
       sub.remove();
     };
   }, []);
-  return reduced;
+  return reduced || still?.moves === false;
 }
 
 // A value that runs 0 to 1 again and again while `active`. A new duration

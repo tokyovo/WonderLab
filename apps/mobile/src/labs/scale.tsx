@@ -76,7 +76,7 @@ export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"sca
       locale={locale} status={status} statuses={[...config.objects.map(about), ...sizes.map(nothing)]} onReset={reset}
       scene={
         <Scene
-          height={H} background="#1A1446" label={`${status} ${size}`}
+          height={H} keep={[0, RULER]} background="#1A1446" label={`${status} ${size}`}
           overlay={
             <DragPad
               testID="lab-zoom" h={H}

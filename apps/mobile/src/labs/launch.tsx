@@ -1,9 +1,10 @@
-import { LAUNCH_LIMITS, launchEngine, newFlight, stepFlight, type Flight, type LabOf, type LaunchInput } from "@wonderlab/shared";
-import { memo, useCallback, useEffect, useRef, useState } from "react";
+import { LAUNCH_LIMITS, launchEngine, newFlight, stepFlight, type Flight, type LabOf, type LaunchConfig, type LaunchInput } from "@wonderlab/shared";
+import { memo, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { Animated } from "react-native";
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Polygon, Rect, Stop } from "react-native-svg";
 import { Art, Burst, DragPad, Draggable, formatNumber, LabButton, LabFrame, Layer, say, scatter, Scene, Slider, Tag, useScale, W, withUnit } from "./kit.tsx";
 import { buzz, mapTo, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
+import { LabStillContext } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 340;
@@ -88,9 +89,17 @@ function RocketArt({ engines, tanks, accent }: { engines: number; tanks: number;
   );
 }
 
+// How high the rocket is when a quarter of its fuel is left.
+function burningKm(config: LaunchConfig, input: LaunchInput): number {
+  let flight = newFlight(input);
+  const spare = flight.fuel / 4;
+  while (flight.fuel > spare) flight = stepFlight(config, input, flight, 0.05);
+  return flight.h / 1000;
+}
+
 // Follows the altitude without redrawing the scene around it.
-function Altitude({ km, locale }: { km: Animated.Value; locale: "en" | "vi" }) {
-  const [shown, setShown] = useState(0);
+function Altitude({ km, from, locale }: { km: Animated.Value; from: number; locale: "en" | "vi" }) {
+  const [shown, setShown] = useState(Math.round(from));
   useEffect(() => {
     let last = 0;
     const id = km.addListener(({ value }) => {
@@ -108,8 +117,12 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
   const { input, setInput, reading, finish, reset } = useLab(launchEngine, lab, onMission, { settle: false });
   const { config } = lab;
   const reduced = useReducedMotion();
-  const [phase, setPhase] = useState<Phase>("build");
-  const km = useValue(0);
+  const [acted, setPhase] = useState<Phase>("build");
+  // A picture catches the rocket while it burns.
+  const still = useContext(LabStillContext) !== null;
+  const caught = useMemo(() => (still && input.launched && reading.liftsOff ? burningKm(config, input) : 0), [still, config, input, reading]);
+  const phase: Phase = !still ? acted : !input.launched ? "build" : reading.liftsOff ? "fly" : "stuck";
+  const km = useValue(caught);
   const fuel = useValue(1);
   const frame = useRef(0);
   const { engines, tanks } = input;
@@ -294,7 +307,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
             <Path d={`M322 ${meterY(space)} h29`} stroke="#FFD166" strokeWidth={5} strokeLinecap="round" />
           </Art>
           <Layer x={327} y={meterY(0) - 10} w={19} h={19} dy={mapTo(km, [0, space * 1.6], [0, -250])} style={{ borderRadius: 99, backgroundColor: accent, borderWidth: 3, borderColor: "#fff" }} />
-          <Altitude km={km} locale={locale} />
+          <Altitude km={km} from={caught} locale={locale} />
         </Scene>
       }
     >

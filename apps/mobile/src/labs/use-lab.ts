@@ -1,7 +1,7 @@
 import type { Engine, Locale, Mission, Triple } from "@wonderlab/shared";
 import { useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { useLabSound } from "./lab-sound-hook.ts";
-import { LabRoomContext } from "./room.ts";
+import { LabRoomContext, LabStillContext } from "./room.ts";
 
 export type OnMission = (index: 0 | 1 | 2) => void;
 export type LabProps<L> = {
@@ -23,9 +23,12 @@ export function useLab<C, I, R, G>(
   { settle = true }: { settle?: boolean } = {},
 ) {
   const { config, missions } = lab;
-  const [input, setInput] = useState(() => engine.start(config));
+  const still = useContext(LabStillContext);
+  const [chosen, setInput] = useState(() => engine.start(config));
+  // The picture's input was written for this very lab, which the context cannot say.
+  const input = still ? (still.input as I) : chosen;
   const reading = useMemo(() => engine.read(config, input), [engine, config, input]);
-  useLabSound(config, input);
+  useLabSound(config, still ? null : input);
   const onInput = useContext(LabRoomContext)?.onInput;
   useEffect(() => onInput?.(input), [onInput, input]);
   const fired = useRef(new Set<number>());
@@ -45,10 +48,10 @@ export function useLab<C, I, R, G>(
     [engine, config, missions],
   );
   useEffect(() => {
-    if (!settle) return;
+    if (!settle || still) return;
     const id = setTimeout(() => finish(input), SETTLE_MS);
     return () => clearTimeout(id);
-  }, [settle, finish, input]);
+  }, [settle, still, finish, input]);
   const reset = useCallback(() => setInput(engine.start(config)), [engine, config]);
   return { input, setInput, reading, finish, reset };
 }

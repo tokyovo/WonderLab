@@ -28,15 +28,15 @@ const STARS = scatter(46, W, H, 11);
 
 export function OrbitLab({ lab, locale, accent, onMission }: LabProps<LabOf<"orbit">>) {
   const { input, setInput, reading, reset } = useLab(orbitEngine, lab, onMission);
-  const { view, arcs, startDeg } = lab.config;
+  const { view, arcs } = lab.config;
   const { sunInside, back } = VIEWS[view];
   const { deg } = reading;
   const reduced = useReducedMotion();
   const twinkle = useLoop(!reduced, 4200);
   const offset = sunInside ? 180 : 0;
   // Unwrapped screen angle, so the body never spins the long way round.
-  const turn = useValue(startDeg + offset);
-  const angle = useRef(startDeg + offset);
+  const turn = useValue(deg + offset);
+  const angle = useRef(deg + offset);
   const held = useRef(false);
   useEffect(() => {
     if (held.current) return;

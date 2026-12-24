@@ -1,16 +1,15 @@
 import { ARRANGE_MIN, arrangeEngine, type ArrangeInput, type LabOf } from "@wonderlab/shared";
-import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from "react";
+import { useContext, useEffect, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { Animated, Pressable, ScrollView, Text, View } from "react-native";
 import Svg, { Circle, Ellipse, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
 import { MIN_TOUCH } from "../theme.ts";
+import { ArrangePicture } from "./arrange-picture.tsx";
+import { BINS } from "./bins.ts";
 import { GIVES_WAY, INK, LabButton, LabFrame, longest, say, scatter, useSceneMin, useSnug } from "./kit.tsx";
 import { buzz, NATIVE, useReducedMotion, useValue } from "./motion.ts";
+import { LabStillContext } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
-
-const BINS = [
-  { fill: "#FFE1A8", edge: "#D98E04" }, { fill: "#BDE7FF", edge: "#1D78A8" }, { fill: "#FFC9DB", edge: "#C2356B" }, { fill: "#CDEFC4", edge: "#3E8E3A" },
-] as const;
 
 // Mixed up, the same way every time, and never already in order.
 function shuffled(count: number): number[] {
@@ -29,6 +28,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
   const { fits } = useSnug();
   const least = useSceneMin();
   const reduced = useReducedMotion();
+  const still = useContext(LabStillContext) !== null;
   const [phase, setPhase] = useState<Phase>("sorting");
   const [picked, setPicked] = useState<number | null>(null);
   const [lifted, setLifted] = useState<number | null>(null);
@@ -145,6 +145,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
             : how;
   const statuses = longest([how, partly, ...config.items.map((_, i) => holding(i))], 3);
 
+  if (still) return <ArrangePicture config={config} slots={slots} locale={locale} />;
   const card = (item: number) => {
     const thing = config.items[item];
     if (!thing) return null;

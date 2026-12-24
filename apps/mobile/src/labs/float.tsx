@@ -131,7 +131,7 @@ export function FloatLab({ lab, locale, accent, onMission }: LabProps<LabOf<"flo
               ? Array.from({ length: input.cargo }, (_, i) => {
                   const row = Math.floor(i / perRow);
                   const inRow = Math.min(perRow, input.cargo - row * perRow);
-                  return <Rider key={i} icon={config.cargo.icon} x={w / 2 + ((i % perRow) - (inRow - 1) / 2) * 21} y={-10 - row * 21} />;
+                  return <Rider key={i} reduced={reduced} icon={config.cargo.icon} x={w / 2 + ((i % perRow) - (inRow - 1) / 2) * 21} y={-10 - row * 21} />;
                 })
               : null}
             <Art w={w + 26} h={h + 4} origin={[0, -2]}>
@@ -196,8 +196,8 @@ function CargoIcon({ icon }: { icon: string }) {
   );
 }
 
-function Rider({ icon, x, y }: { icon: string; x: number; y: number }) {
-  const drop = useValue(-46);
+function Rider({ icon, x, y, reduced }: { icon: string; x: number; y: number; reduced: boolean }) {
+  const drop = useValue(reduced ? 0 : -46);
   useEffect(() => {
     Animated.spring(drop, { toValue: 0, friction: 4, tension: 70, useNativeDriver: NATIVE }).start();
   }, [drop]);
@@ -205,7 +205,7 @@ function Rider({ icon, x, y }: { icon: string; x: number; y: number }) {
 }
 
 function Swimmer({ icon, from, to, loop, index, reduced }: { icon: string; from: number; to: number; loop: Animated.Value; index: number; reduced: boolean }) {
-  const leap = useValue(0);
+  const leap = useValue(reduced ? 1 : 0);
   useEffect(() => {
     Animated.timing(leap, { toValue: 1, duration: reduced ? 0 : 650 + index * 25, useNativeDriver: NATIVE }).start();
   }, [leap, reduced, index]);

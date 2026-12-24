@@ -10,3 +10,9 @@ export type LabRoom = {
   readonly onInput: (input: unknown) => void;
 };
 export const LabRoomContext = createContext<LabRoom | null>(null);
+
+// A lab shown only as a picture, at this input: the scene alone, with no
+// controls, sound or missions. It glides when the input changes if it `moves`,
+// and otherwise stands still.
+export type LabStill = { readonly input: unknown; readonly moves: boolean };
+export const LabStillContext = createContext<LabStill | null>(null);
