@@ -5,10 +5,10 @@
 
 SOURCE_DIR holds the raw 1080x2400 Pixel 6 captures that the Maestro E2E
 job uploads in its android-e2e-artifacts artifact. The committed
-05-saved-curiosity-map.png comes from Mobile E2E run 51237396148 on main
-(daf2004), which shows the 50-topic Saved screen; slides 01-04 come from the
+05-saved-curiosity-map.png comes from Mobile E2E run 51454926246 on main
+(dce54ee), which shows the 60-topic Saved screen; slides 01-04 come from the
 earlier PR #11 captures, show no topic counts, and are still accurate for
-v0.4.0. Download a run's captures to the default location with:
+v0.5.0. Download a run's captures to the default location with:
 
     gh run download <run-id> --repo tokyovo/WonderLab \
       -n android-e2e-artifacts -D tmp/e2e-main
