@@ -1,6 +1,6 @@
 // The player: Guess, Play, Discover, Prove, then a reward. player.ts decides
 // what each tap does. This file draws it.
-import { dayNumber, getTopicBySlug, type PlayQuestion, type Wonder } from "@wonderlab/shared";
+import { dayNumber, getTopicBySlug, labFor, type PlayQuestion, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { type ComponentRef, useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
 import { Animated, PanResponder, Pressable, ScrollView, View } from "react-native";
@@ -35,11 +35,12 @@ function leave() {
   else router.replace("/");
 }
 
-export function Player({ wonder }: { wonder: Wonder }) {
+export function Player({ wonder: original }: { wonder: Wonder }) {
   const { state, dispatch, locale, theme, play } = useApp();
-  const [attempt, move] = useReducer(advance, state.progress, (progress) => openWonder(progress, wonder.slug));
-  const world = theme.world(wonder.color);
+  const [attempt, move] = useReducer(advance, state.progress, (progress) => openWonder(progress, original.slug));
   const { level } = state.prefs;
+  const wonder = useMemo(() => ({ ...original, lab: labFor(original.lab, level) }), [original, level]);
+  const world = theme.world(wonder.color);
   const questions = useMemo(() => proveQuestions(wonder, level), [wonder, level]);
   // A saved third question is gone if the player has moved to Kids since.
   const question = questions[attempt.step === "prove" ? attempt.question : 0] ?? questions[1];

@@ -1,3 +1,4 @@
+import type { DepthLevel } from "../domain.ts";
 import { arrangeEngine, type ArrangeConfig, type ArrangeGoal } from "./arrange.ts";
 import { floatEngine, type FloatConfig, type FloatGoal } from "./float.ts";
 import { growEngine, type GrowConfig, type GrowGoal } from "./grow.ts";
@@ -40,8 +41,13 @@ export type LabOf<E extends EngineId> = {
   readonly engine: E;
   readonly config: Specs[E]["config"];
   readonly missions: Triple<Mission<Specs[E]["goal"]>>;
+  // Gentler missions for ages 6 to 9, when the usual three ask too much.
+  readonly kids?: Triple<Mission<Specs[E]["goal"]>>;
+  // The lab as each story card explains it, in card order. null keeps the card's emoji.
+  readonly shots?: readonly (LabInput<E> | null)[];
 };
 export type Lab = { [E in EngineId]: LabOf<E> }[EngineId];
+export type LabInput<E extends EngineId> = ReturnType<(typeof ENGINES)[E]["start"]>;
 
 export const ENGINES = {
   float: floatEngine,
@@ -56,19 +62,26 @@ export const ENGINES = {
   scale: scaleEngine,
 } as const;
 
+// The lab with the missions that suit this reader.
+export function labFor(lab: Lab, level: DepthLevel): Lab {
+  return level === "kids" && lab.kids ? ({ ...lab, missions: lab.kids } as Lab) : lab;
+}
+
 // Everything wrong with a lab: a broken config, a mission nobody can win, or
 // one that is already won before the reader touches anything.
 export function labIssues(lab: Lab): string[] {
   // The engine and its config come from the same lab, which the union cannot express.
   const engine = ENGINES[lab.engine] as unknown as Engine<unknown, unknown, unknown, unknown>;
-  const goals = lab.missions.map((mission) => mission.goal);
+  const sets = [["", lab.missions], ["kids ", lab.kids ?? []]] as const;
+  const goals = sets.flatMap(([, missions]) => missions.map((mission) => mission.goal));
+  const names = sets.flatMap(([name, missions]) => missions.map((_, i) => `${name}mission ${i + 1}`));
   const issues = [...engine.issues(lab.config, goals)];
   if (issues.length > 0) return issues;
   const start = engine.read(lab.config, engine.start(lab.config));
   const readings = [...engine.inputs(lab.config)].map((input) => engine.read(lab.config, input));
   goals.forEach((goal, i) => {
-    if (engine.met(goal, start)) issues.push(`mission ${i + 1} is won at the start`);
-    if (!readings.some((reading) => engine.met(goal, reading))) issues.push(`mission ${i + 1} cannot be won`);
+    if (engine.met(goal, start)) issues.push(`${names[i]} is won at the start`);
+    if (!readings.some((reading) => engine.met(goal, reading))) issues.push(`${names[i]} cannot be won`);
   });
   return issues;
 }

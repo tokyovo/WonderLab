@@ -55,6 +55,7 @@ export function wonderIssues(wonder: Wonder): string[] {
   for (const source of wonder.sources)
     if (!source.url.startsWith("https://") || source.title.trim() === "") issues.push(`bad source ${source.url}`);
   if (new Set(wonder.sources.map((source) => source.url)).size < wonder.sources.length) issues.push("sources repeat");
+  if (wonder.lab.shots && wonder.lab.shots.length !== wonder.story.length) issues.push("shots must match the story cards");
   if (wonder.story.length > 5) issues.push("story has more than 5 cards");
   for (const question of [wonder.guess, ...wonder.prove]) {
     question.choices.forEach((choice) => long("choice", choice, LIMITS.choice));
