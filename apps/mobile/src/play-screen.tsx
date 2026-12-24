@@ -202,6 +202,7 @@ function StoryStep({
   const story = wonder.story[card - 1];
   const topic = getTopicBySlug(wonder.slug);
   const aspect = useStageAspect();
+  const shot = wonder.lab.shots?.[card - 1] ?? null;
   const last = card === wonder.story.length;
   return (
     <View style={{ gap: SPACE.lg, flexGrow: 1 }}>
@@ -217,10 +218,10 @@ function StoryStep({
         <StoryCard testID={`story-${card}`}>
           {story ? (
             <>
-              {card === 1 && topic ? (
+              {card === 1 && topic && !shot ? (
                 <Illustration svg={topic.illustrationSvg} aspect={aspect} />
               ) : (
-                <StoryStage icon={story.icon} card={card} world={world} />
+                <StoryStage icon={story.icon} card={card} world={world} lab={wonder.lab} shot={shot} />
               )}
               <CardText>
                 <Txt size={25} bold role="header" style={{ textAlign: "center" }}>

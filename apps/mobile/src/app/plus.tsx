@@ -5,7 +5,7 @@ import { useApp } from "../app-provider.tsx";
 import { PRIVACY_POLICY_URL } from "../config.ts";
 import { UI, fill } from "../copy.ts";
 import { GrownUpScreen } from "../grown-up-gate.tsx";
-import { LabPicture } from "../lab-picture.tsx";
+import { LabSample } from "../lab-picture.tsx";
 import type { RestoreResult } from "../plus.ts";
 import { SPACE } from "../theme.ts";
 import { Button, Card, Emoji, Heading, Screen, Txt } from "../ui.tsx";
@@ -86,8 +86,8 @@ function Benefits() {
     <View style={{ gap: SPACE.lg }}>
       <Txt tone="muted">{fill(t.plusFree, { free: FREE })}</Txt>
       <View testID="plus-labs" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", rowGap: SPACE.md }}>
-        {PLUS_LABS.map((wonder) => (
-          <LabPicture key={wonder.slug} wonder={wonder} />
+        {PLUS_LABS.map((wonder, i) => (
+          <LabSample key={wonder.slug} wonder={wonder} tour={i === 0} />
         ))}
       </View>
       <View testID="plus-list" style={{ gap: SPACE.md }}>

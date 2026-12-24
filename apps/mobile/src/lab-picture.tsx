@@ -1,34 +1,55 @@
-import type { Wonder } from "@wonderlab/shared";
-import { useState } from "react";
+// A lab as a picture: its own scene at one setting, without anything to press.
+// It cannot be touched and is not read aloud.
+import type { Lab, Wonder } from "@wonderlab/shared";
+import { useEffect, useMemo, useState } from "react";
 import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { LabView } from "./labs/index.tsx";
+import { LabStillContext } from "./labs/room.ts";
+import { useReducedMotion } from "./motion.tsx";
 import { RADIUS } from "./theme.ts";
 import { Txt } from "./ui.tsx";
 
-// Labs are drawn for a phone this wide, then shrunk, so their words fit too.
-const LAB_WIDTH = 360;
+// Flatter or taller than this, a scene no longer fills its box.
+export const LAB_ASPECT = 1.45;
 const nothing = () => undefined;
 
-// A look at a real lab: its scene in today's language, without the controls,
-// which the frame cuts off. It cannot be touched and is not read aloud.
-export function LabPicture({ wonder }: { wonder: Wonder }) {
+// Fills the box around it. It glides to a new input if it `moves`.
+export function LabPicture({ lab, input, accent, moves = false }: { lab: Lab; input: unknown; accent: string; moves?: boolean }) {
+  const { locale } = useApp();
+  const still = useMemo(() => ({ input, moves }), [input, moves]);
+  return (
+    <View
+      accessibilityElementsHidden
+      importantForAccessibility="no-hide-descendants"
+      aria-hidden
+      style={{ position: "absolute", left: 0, right: 0, top: 0, bottom: 0, pointerEvents: "none" }}
+    >
+      <LabStillContext.Provider value={still}>
+        <LabView lab={lab} locale={locale} accent={accent} onMission={nothing} />
+      </LabStillContext.Provider>
+    </View>
+  );
+}
+
+const STEP_MS = 3500;
+
+// A real lab for the grown-ups' page. With `tour` it steps through its story pictures.
+export function LabSample({ wonder, tour = false }: { wonder: Wonder; tour?: boolean }) {
   const { locale, theme } = useApp();
-  const [width, setWidth] = useState(0);
+  const still = useReducedMotion();
+  const shots = useMemo(() => (wonder.lab.shots ?? []).filter((shot) => shot !== null), [wonder]);
+  const [at, setAt] = useState(0);
+  const steps = tour && !still && shots.length > 1;
+  useEffect(() => {
+    if (!steps) return;
+    const timer = setInterval(() => setAt((now) => (now + 1) % shots.length), STEP_MS);
+    return () => clearInterval(timer);
+  }, [steps, shots.length]);
   return (
     <View testID={`lab-picture-${wonder.slug}`} style={{ width: "48%", gap: 6 }}>
-      <View
-        accessibilityElementsHidden
-        importantForAccessibility="no-hide-descendants"
-        aria-hidden
-        onLayout={(event) => setWidth(event.nativeEvent.layout.width)}
-        style={{ pointerEvents: "none", aspectRatio: 1.25, borderRadius: RADIUS.md, overflow: "hidden", borderWidth: theme.highContrast ? 2 : 0, borderColor: theme.palette.ink }}
-      >
-        {width > 0 ? (
-          <View style={{ width: LAB_WIDTH, transformOrigin: "top left", transform: [{ scale: width / LAB_WIDTH }] }}>
-            <LabView lab={wonder.lab} locale={locale} accent={theme.world(wonder.color).deep} onMission={nothing} />
-          </View>
-        ) : null}
+      <View style={{ aspectRatio: LAB_ASPECT, borderRadius: RADIUS.md, overflow: "hidden", borderWidth: theme.highContrast ? 2 : 0, borderColor: theme.palette.ink, backgroundColor: theme.world(wonder.color).soft }}>
+        <LabPicture lab={wonder.lab} input={shots[at] ?? shots[0]} accent={theme.world(wonder.color).deep} moves={steps} />
       </View>
       <Txt size={14} bold style={{ textAlign: "center" }}>
         {wonder.title[locale]}

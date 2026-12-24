@@ -15,12 +15,13 @@ export const ORDERED_WONDERS: readonly Wonder[] = [
 ];
 
 // What the Plus page shows: six Plus wonders that look and play differently.
+// The first one steps through its story pictures.
 // Their labs have no words above the scene, which would hide it at this size.
 const PLUS_LAB_SLUGS = [
-  "how-floating-markets-work",
+  "how-evolution-works",
   "dong-son-bronze-drums",
   "how-small-is-an-atom",
-  "how-evolution-works",
+  "how-floating-markets-work",
   "tardigrades-in-space",
   "how-chameleons-change-color",
 ] as const;

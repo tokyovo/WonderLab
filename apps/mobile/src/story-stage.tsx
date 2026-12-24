@@ -1,10 +1,12 @@
-// The picture on a Discover card. The first card shows the topic's own
-// illustration. The others stand their emoji on a stage in the wonder's colors,
-// with a different backdrop each time so the cards do not look alike.
+// The picture on a Discover card: the wonder's own lab as the card explains it,
+// or the card's emoji on a stage in the wonder's colors, with a different
+// backdrop each time so the cards do not look alike.
+import type { Lab } from "@wonderlab/shared";
 import type { ReactNode } from "react";
 import { View } from "react-native";
 import Svg, { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
+import { LAB_ASPECT, LabPicture } from "./lab-picture.tsx";
 import { Bob } from "./motion.tsx";
 import type { World } from "./theme.ts";
 import { Emoji } from "./ui.tsx";
@@ -64,9 +66,10 @@ const BACKDROPS: readonly ((world: World) => ReactNode)[] = [
   ),
 ];
 
-export function StoryStage({ icon, card, world }: { icon: string; card: number; world: World }) {
+export function StoryStage({ icon, card, world, lab, shot = null }: { icon: string; card: number; world: World; lab?: Lab; shot?: unknown }) {
   const { theme } = useApp();
-  const aspect = useStageAspect();
+  const flat = useStageAspect();
+  const aspect = lab && shot !== null ? LAB_ASPECT : flat;
   const backdrop = BACKDROPS[card % BACKDROPS.length];
   return (
     <View
@@ -94,9 +97,11 @@ export function StoryStage({ icon, card, world }: { icon: string; card: number; 
           </Svg>
         </View>
       )}
-      <Bob>
-        <Emoji size={aspect > 2 ? 78 : 104}>{icon}</Emoji>
-      </Bob>
+      {lab && shot !== null ? <LabPicture lab={lab} input={shot} accent={world.deep} /> : (
+        <Bob>
+          <Emoji size={aspect > 2 ? 78 : 104}>{icon}</Emoji>
+        </Bob>
+      )}
     </View>
   );
 }
