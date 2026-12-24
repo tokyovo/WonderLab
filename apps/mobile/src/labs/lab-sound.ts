@@ -50,7 +50,7 @@ const OCTAVES_DOWN = 2 ** 40;
 const GLASS: readonly Recording[] = [{ sound: "glass-500", pitch: 500, below: Infinity }];
 const LIGHT_NOTE: Voice["note"] = {
   below: Infinity,
-  text: { en: "Light is silent. This note is its wiggle, slowed a trillion times.", vi: "Ánh sáng không có tiếng. Nốt này là nhịp rung của nó, chậm đi một nghìn tỉ lần." },
+  text: { en: "Light is silent. We slowed its wiggle into a note.", vi: "Ánh sáng không có tiếng. Nốt này là nhịp rung chậm lại." },
 };
 
 export const VOICES: Readonly<Record<string, Voice>> = {
@@ -89,7 +89,7 @@ export const VOICES: Readonly<Record<string, Voice>> = {
       { sound: "beat-slow", pitch: 2.5, below: 5 },
       { sound: "beat-fast", pitch: 15, below: Infinity },
     ],
-    note: { below: Infinity, text: { en: "One soft beat for each brain wave. Real brain waves make no sound.", vi: "Mỗi sóng não là một nhịp gõ nhẹ. Sóng não thật thì không phát ra tiếng." } },
+    note: { below: Infinity, text: { en: "Brain waves are silent. We tap once for each wave.", vi: "Sóng não không có tiếng. Mỗi tiếng gõ là một sóng." } },
   },
   "why-do-earthquakes-happen": {
     beats: true,
@@ -97,7 +97,7 @@ export const VOICES: Readonly<Record<string, Voice>> = {
       { sound: "knock-slow", pitch: 2, below: 4 },
       { sound: "knock-fast", pitch: 6, below: Infinity },
     ],
-    note: { below: Infinity, text: { en: "One toy knock for each shake. A real shake this slow is too low to hear.", vi: "Mỗi lần rung là một tiếng gõ đồ chơi. Rung thật chậm thế này thì tai không nghe được." } },
+    note: { below: Infinity, text: { en: "Shakes this slow are too low to hear. We knock for each one.", vi: "Tai không nghe được rung chậm thế này. Mỗi tiếng gõ là một lần rung." } },
   },
   "how-rainbows-form": { hertz: (terahertz) => (terahertz * 1e12) / OCTAVES_DOWN, recordings: GLASS, note: LIGHT_NOTE },
   "how-chameleons-change-color": { hertz: (nanometres) => 299_792_458 / (nanometres * 1e-9) / OCTAVES_DOWN, recordings: GLASS, note: LIGHT_NOTE },

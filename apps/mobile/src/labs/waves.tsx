@@ -91,7 +91,7 @@ export function WavesLab({ lab, locale, accent, onMission }: LabProps<LabOf<"wav
             <Emoji x={W - 46} y={MID - 78} size={44} scale={hop}>{view.icon}</Emoji>
           </Layer>
           <Tag x={12} y={10} w={250} align="left" tone="dark" size={15}>{shown}</Tag>
-          {note ? <Tag x={12} y={42} w={264} align="left" tone="dark" size={12}>{note}</Tag> : null}
+          {note ? <Tag x={12} y={medium === "ground" ? 186 : 42} w={236} align="left" tone="dark" size={12}>{note}</Tag> : null}
           <Finder config={lab.config} active={reading.landmark} />
           <Layer x={TRACK.x - 15} y={TRACK.y - 15} w={30} h={30} dx={mapTo(knob, [0, 1], [0, TRACK.w])} style={{ borderRadius: 99, borderWidth: 5, borderColor: accent, backgroundColor: "#fff" }} />
         </Scene>
