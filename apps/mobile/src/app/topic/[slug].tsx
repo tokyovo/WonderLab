@@ -26,6 +26,7 @@ import { isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Button, Card, ChoiceGroup, Heading, Illustration, OfflineBanner, Screen, Txt } from "../../ui.tsx";
 import { useLoad } from "../../use-load.ts";
+import { TopicWidget } from "../../widget-view.tsx";
 
 export default function TopicScreen() {
   const params = useLocalSearchParams<{ slug?: string }>();
@@ -148,6 +149,10 @@ function Reader({ topic }: { topic: Topic }) {
       ) : (
         <Body paragraphs={script.paragraphs} speaking={speaking} />
       )}
+
+      {/* As on the web, the widget follows the body in every view, co-read
+          included: it sits after the co-read panel, never inside it. */}
+      {topic.widgetId ? <TopicWidget key={topic.slug} widgetId={topic.widgetId} /> : null}
 
       <Card testID="reader-takeaways">
         <Heading size={18}>{t.takeaways}</Heading>
