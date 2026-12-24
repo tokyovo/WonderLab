@@ -46,7 +46,7 @@ export function ratchet(size: number, click: (direction: 1 | -1) => void): (trav
   };
 }
 
-// Strokes again and again: each stroke adds to the last.
+// Strokes fur: with the grain and against it, each stroke adds to the last.
 export const rub = (values: Values, slider: number, way: Point, units: number) => (from: Point): Touch => {
   const turn = ratchet(units, (direction) => void values.step(slider, direction));
   let last = from;
@@ -58,9 +58,9 @@ export const rub = (values: Values, slider: number, way: Point, units: number) =
   };
 };
 
-// Goes round and round. Clockwise is more.
+// Goes round and round. Clockwise is more, or less when `degrees` is negative.
 export const spin = (values: Values, slider: number, centre: Point, degrees: number) => (from: Point): Touch => {
-  const turn = ratchet(degrees, (direction) => void values.step(slider, direction));
+  const turn = ratchet(Math.abs(degrees), (direction) => void values.step(slider, direction * Math.sign(degrees)));
   const angle = (p: Point) => (Math.atan2(p.y - centre.y, p.x - centre.x) * 180) / Math.PI;
   let last = angle(from);
   return {
@@ -69,6 +69,69 @@ export const spin = (values: Values, slider: number, centre: Point, degrees: num
       turn(((now - last + 540) % 360) - 180);
       last = now;
     },
+  };
+};
+
+// Counts only the way there: pumping, or tracing a path again. Going back gets ready for the next one.
+export const onward = (way: Point, size: number, act: () => void) => (from: Point): Touch => {
+  let start = 0;
+  return {
+    move: (p) => {
+      const at = (p.x - from.x) * way.x + (p.y - from.y) * way.y;
+      start = Math.min(start, at);
+      while (at - start >= size) {
+        start += size;
+        act();
+      }
+    },
+  };
+};
+
+// Strokes again and again without lifting, as in digging or swimming. The first
+// move picks more or less, and the way back is free.
+export const stroke = (values: Values, slider: number, way: Point, units: number) => (from: Point): Touch => {
+  let go: Touch | null = null;
+  return {
+    move: (p) => {
+      const first = (p.x - from.x) * way.x + (p.y - from.y) * way.y;
+      if (!go && Math.abs(first) < 4) return;
+      const sign = Math.sign(first);
+      go ??= onward({ x: way.x * sign, y: way.y * sign }, units, () => void values.step(slider, sign))(from);
+      go.move?.(p);
+    },
+  };
+};
+
+// Rubs any way at all. Every bit of travel counts, as heat does.
+export const scrub = (size: number, act: () => void) => (from: Point): Touch => {
+  const rubbed = ratchet(size, act);
+  let last = from;
+  return {
+    move: (p) => {
+      rubbed(Math.hypot(p.x - last.x, p.y - last.y));
+      last = p;
+    },
+  };
+};
+
+// Smooths flat: strokes along the level take away, strokes up and down stir up.
+export const smooth = (values: Values, slider: number, units: number) => (from: Point): Touch => {
+  const flatter = ratchet(units, (direction) => void values.step(slider, -direction));
+  let last = from;
+  return {
+    move: (p) => {
+      flatter(Math.abs(p.x - last.x) - Math.abs(p.y - last.y));
+      last = p;
+    },
+  };
+};
+
+// A tap adds one, a flick upward sends one away.
+export const tapOrFlick = (values: Values, slider: number) => (from: Point): Touch => {
+  let up = 0;
+  return {
+    move: (p) => void (up = from.y - p.y),
+    end: () => void (up > 26 ? values.step(slider, -1) : Math.abs(up) < 14 && values.step(slider, 1)),
   };
 };
 

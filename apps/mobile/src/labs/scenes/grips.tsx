@@ -1,24 +1,20 @@
 // What there is to grab in each scene. Places are in scene units and match the
 // drawings, so a change to a drawing changes its numbers here too.
 import { t, type TuneScene } from "@wonderlab/shared";
-import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
+import { Circle, Ellipse, Path, Rect } from "react-native-svg";
 import { clamp, Layer } from "../kit.tsx";
 import { interpolate, useLoop, useSpring } from "../motion.ts";
-import { bearing, carry, rub, spin, stretch, swings, tempo, type Point } from "./gestures.ts";
-import type { Grip, Hand } from "./hands.tsx";
+import { bearing, carry, rub, spin, stretch, stroke, swings, tapOrFlick, tempo, type Point } from "./gestures.ts";
+import { BEYOND } from "./grip-beyond.tsx";
+import { EARTH } from "./grip-earth.tsx";
+import { bit, by, circle, DOWN, heap, LEFT, near, Pebbles, RIGHT, UP } from "./grip-kit.tsx";
+import type { Grip } from "./hands.tsx";
 import { GECKO, lerp, MUSCLE_HAND, Piece, Stream } from "./paint.tsx";
-
-const [UP, DOWN, LEFT, RIGHT] = [{ x: 0, y: -1 }, { x: 0, y: 1 }, { x: -1, y: 0 }, { x: 1, y: 0 }];
-const near = (p: Point, at: Point, reach: number) => Math.hypot(p.x - at.x, p.y - at.y) <= reach;
-const by = (at: Point, x: number, y: number): Point => ({ x: at.x + x, y: at.y + y });
-// Around `at` once, for the hint.
-const circle = (centre: Point, r: number): readonly Point[] => [0, 60, 120, 180, 240, 300, 360].map((d) => ({ x: centre.x + r * Math.cos((d * Math.PI) / 180), y: centre.y + r * Math.sin((d * Math.PI) / 180) }));
-const bit = (p: Point, from: Point) => Math.hypot(p.x - from.x, p.y - from.y);
 
 // Peeling a foot: it stretches like gum, then lets go with a snap.
 const PEEL = 46;
 const gecko: Grip = {
-  zones: ({ values, touching: { order }, low }, hand) => {
+  zones: ({ values, touching: { order }, mood }, hand) => {
     const feet = values[0] ?? 1;
     return [
       ...order.map((foot, rank) => {
@@ -29,7 +25,7 @@ const gecko: Grip = {
           id: `foot-${foot}`, sliders: [0], at: by(at, out * 6, 0), loose: true, sign: on ? ("any" as const) : ("plus" as const),
           demo: [by(at, out * 44, -8)],
           say: t("Pull a foot off the wall. Tap it to stick again", "Kéo chân rời tường, chạm để bám lại"),
-          hit: (p: Point) => near(p, at, 38) || (low && near(p, by(at, 0, 26), 38)),
+          hit: (p: Point) => near(p, at, 38) || (mood === "low" && near(p, by(at, 0, 26), 38)),
           grab: (from: Point) => {
             let done = false;
             return {
@@ -55,7 +51,7 @@ const gecko: Grip = {
       {
         id: "hairs", sliders: [1], at: { x: 326, y: 166 }, sign: "y", demo: [{ x: 326, y: 226 }],
         say: t("Stroke down here to press more hairs on", "Vuốt xuống ở đây để thêm nhiều lông bám"),
-        hit: (p) => near(p, { x: 292, y: 200 }, 62), grab: rub(hand, 1, DOWN, 9),
+        hit: (p) => near(p, { x: 292, y: 200 }, 62), grab: stroke(hand, 1, DOWN, 9),
       },
     ];
   },
@@ -99,10 +95,7 @@ const bridge: Grip = {
         id: "friends", sliders: [2], at: { x: 180, y: 104 }, sign: "plus", demo: [{ x: 180, y: 104 }],
         say: t("Tap to add a friend, flick up to send one off", "Chạm để thêm bạn, hất lên để bớt bạn"),
         hit: (p) => p.y > 80 && p.y < 200 && Math.abs(p.x - 180) < Math.max(50, half - 8),
-        grab: (from) => {
-          let up = 0;
-          return { move: (p) => void (up = from.y - p.y), end: () => void (up > 26 ? hand.step(2, -1) : Math.abs(up) < 14 && hand.step(2, 1)) };
-        },
+        grab: tapOrFlick(hand, 2),
       },
     ];
   },
@@ -239,18 +232,6 @@ const puppet: Grip = {
     ];
   },
 };
-
-const pebbles = "M-14 6 l5 -9 l9 -1 l4 7 l-5 7 l-10 0 Z M4 8 l3 -8 l8 0 l4 7 l-5 6 Z M-3 -7 l4 -8 l8 1 l2 7 l-6 4 Z";
-const Pebbles = ({ at, less }: { at: Point; less?: boolean }) => (
-  <Piece x={at.x - 30} y={at.y - 30} w={60} h={60}>
-    <G transform={`translate(${at.x} ${at.y - 6}) scale(1.35)`}><Path d={pebbles} fill={less ? "none" : "#B98B7F"} stroke={less ? "#F0D3C6" : "#3D2A33"} strokeWidth={2} strokeLinejoin="round" {...(less ? { strokeDasharray: "3 3" } : {})} /></G>
-  </Piece>
-);
-// Held down, a heap adds one stop after another.
-const heap = (hand: Hand, id: string, slider: number, more: boolean, at: Point, ms: number, say: ReturnType<typeof t>) => ({
-  id, quiet: !more, sliders: [slider], at: by(at, 0, 24), sign: more ? ("plus" as const) : ("minus" as const), demo: [by(at, 0, 24)], say,
-  hit: (p: Point) => near(p, by(at, 0, 10), 44), grab: () => hand.keep(ms, () => void hand.step(slider, more ? 1 : -1)),
-});
 
 const ROCK = { x: 128, y: 156 };
 // Back along the trail, away from the ground.
@@ -478,11 +459,11 @@ const lightning: Grip = {
     {
       id: "wind", sliders: [0], at: { x: 132, y: 226 }, sign: "y", demo: [{ x: 132, y: 170 }],
       say: t("Swipe up to blow, down to calm the wind", "Vuốt lên cho gió thổi, xuống cho gió lặng"),
-      hit: (p) => p.x > 60 && p.x < 300 && p.y >= 160 && p.y < 262, grab: rub(hand, 0, UP, 15),
+      hit: (p) => p.x > 60 && p.x < 300 && p.y >= 160 && p.y < 262, grab: stroke(hand, 0, UP, 15),
     },
   ],
 };
 
 export const GRIPS: Partial<Record<TuneScene, Grip>> = {
-  gecko, muscle, bridge, terraces, heart, joint, puppet, meteor, magnet, hair, bee, planet, mountain, pyramid, lightning,
+  ...EARTH, ...BEYOND, gecko, muscle, bridge, terraces, heart, joint, puppet, meteor, magnet, hair, bee, planet, mountain, pyramid, lightning,
 };

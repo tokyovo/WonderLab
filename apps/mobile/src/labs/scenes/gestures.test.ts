@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { bearing, carry, rub, spin, stretch, swings, tempo, type Values } from "./gestures.ts";
+import { bearing, carry, onward, rub, scrub, smooth, spin, stretch, stroke, swings, tapOrFlick, tempo, type Values } from "./gestures.ts";
 
 function slider(value: number, min = 0, max = 10): Values & { now: () => number } {
   let now = value;
@@ -81,4 +81,58 @@ it("bearing is 0 up, 90 right and 180 down from either side", () => {
   expect(bearing(o, { x: 5, y: 0 })).toBe(90);
   expect(bearing(o, { x: -0.1, y: 5 })).toBe(180);
   expect(bearing(o, { x: 0.1, y: 5 })).toBeCloseTo(178.9, 0);
+});
+
+it("spin can count the other way round", () => {
+  const s = slider(0);
+  const touch = spin(s, 0, { x: 0, y: 0 }, -45)({ x: 0, y: -10 });
+  touch.move?.({ x: -10, y: 0 });
+  expect(s.now()).toBe(2);
+  touch.move?.({ x: 0, y: -10 });
+  expect(s.now()).toBe(0);
+});
+
+it("onward counts each stroke there, and none on the way back", () => {
+  let strokes = 0;
+  const touch = onward({ x: 0, y: 1 }, 20, () => void strokes++)({ x: 0, y: 0 });
+  for (const y of [10, 25, 10, 0, 15, 22, 0]) touch.move?.({ x: 0, y });
+  expect(strokes).toBe(2);
+});
+
+it("stroke adds up without lifting, and starting the other way takes away", () => {
+  const s = slider(5);
+  const down = stroke(s, 0, { x: 0, y: 1 }, 10)({ x: 0, y: 0 });
+  for (const y of [20, 0, 20, 0]) down.move?.({ x: 0, y });
+  expect(s.now()).toBe(9);
+  const up = stroke(s, 0, { x: 0, y: 1 }, 10)({ x: 0, y: 50 });
+  for (const y of [20, 50, 30]) up.move?.({ x: 0, y });
+  expect(s.now()).toBe(4);
+});
+
+it("scrub counts travel in every direction", () => {
+  let warm = 0;
+  const touch = scrub(10, () => void warm++)({ x: 0, y: 0 });
+  for (const x of [15, 0, 15]) touch.move?.({ x, y: 0 });
+  expect(warm).toBe(4);
+});
+
+it("smooth calms along the level and stirs up and down", () => {
+  const s = slider(5);
+  const touch = smooth(s, 0, 10)({ x: 0, y: 0 });
+  touch.move?.({ x: 20, y: 0 });
+  touch.move?.({ x: 0, y: 0 });
+  expect(s.now()).toBe(1);
+  touch.move?.({ x: 0, y: 30 });
+  expect(s.now()).toBe(4);
+});
+
+it("a tap adds one and a flick up takes one away", () => {
+  const s = slider(5);
+  const touch = tapOrFlick(s, 0);
+  touch({ x: 0, y: 100 }).end?.();
+  expect(s.now()).toBe(6);
+  const flick = touch({ x: 0, y: 100 });
+  flick.move?.({ x: 0, y: 60 });
+  flick.end?.();
+  expect(s.now()).toBe(5);
 });

@@ -1,7 +1,7 @@
 // Playing a tune lab with a finger in its picture. A zone is something to
 // touch. It moves the same values as the sliders, which stay as the exact way
 // and the way for a screen reader, so nothing here is read aloud.
-import type { Locale, Text, TuneConfig } from "@wonderlab/shared";
+import { tuneEngine, type Locale, type Text, type TuneConfig } from "@wonderlab/shared";
 import { useEffect, useLayoutEffect, useState, type ReactNode } from "react";
 import { Animated, View } from "react-native";
 import { Circle, G, Path } from "react-native-svg";
@@ -9,7 +9,7 @@ import { Art, clamp, DragPad, Emoji, formatStep, Layer, NIGHT, snap, Tag, useSca
 import { interpolate, NATIVE, useSpring, useValue } from "../motion.ts";
 import type { Point, Touch, Values } from "./gestures.ts";
 import { GRIPS } from "./grips.tsx";
-import { SCENE_H } from "./paint.tsx";
+import { SCENE_H, type Mood } from "./paint.tsx";
 import type { Touching } from "./types.ts";
 
 export type Sign = "x" | "y" | "any" | "aim" | "spin" | "pour" | "plus" | "minus" | "tap";
@@ -41,7 +41,7 @@ export type Hand = Values & {
   readonly aim: (value: number | null) => void;
 };
 // What a lab's zones and extra art are drawn from.
-export type Stage = { readonly values: readonly number[]; readonly fractions: readonly number[]; readonly touching: Touching; readonly low: boolean };
+export type Stage = { readonly values: readonly number[]; readonly fractions: readonly number[]; readonly touching: Touching; readonly mood: Mood };
 export type Grip = { readonly zones: (stage: Stage, hand: Hand) => readonly Zone[]; readonly Extra?: (stage: Stage & { still: boolean }) => ReactNode };
 
 type Look = { held: string | null; order: readonly number[]; aim: number | null };
@@ -121,7 +121,7 @@ function makeHand(config: TuneConfig) {
 // Zones a child has already used since the app opened need no more hints.
 const learned = new Set<string>();
 
-export function useHands({ config, values, fractions, low, change, locale, still }: {
+export function useHands({ config, values, fractions, change, locale, still }: {
   config: TuneConfig; values: readonly number[]; fractions: readonly number[]; low: boolean;
   change: (values: readonly number[]) => void; locale: Locale; still: boolean;
 }): { readonly touching: Touching; readonly overlay: ReactNode } {
@@ -132,7 +132,8 @@ export function useHands({ config, values, fractions, low, change, locale, still
   const touching: Touching = { held: view.held, tug, order: view.order };
   const grip = GRIPS[config.scene];
   if (!grip) return { touching, overlay: null };
-  const stage: Stage = { values, fractions, touching, low };
+  const mood = config.bands[tuneEngine.read(config, { values }).band]?.mood ?? "low";
+  const stage: Stage = { values, fractions, touching, mood };
   const zones = grip.zones(stage, hand);
   const key = (zone: Zone) => `${config.scene} ${zone.id.split("-")[0]}`;
   const held = zones.find((zone) => zone.id === view.held);
@@ -152,7 +153,7 @@ export function useHands({ config, values, fractions, low, change, locale, still
           {Extra ? <Extra {...stage} still={still} /> : null}
           {zones.map((zone) => <Knob key={zone.id} zone={zone} tug={tug} held={zone.id === view.held} small={learned.has(key(zone))} still={still} />)}
           {next ? <Hint key={next.id} zone={next} still={still} /> : null}
-          {words ? <Tag x={W / 2} y={6} w={340} tone="dark">{words}</Tag> : null}
+          {words ? <Caption low={(next?.at.y ?? SCENE_H) < 112}>{words}</Caption> : null}
         </View>
         <Pad
           zones={zones}
@@ -170,6 +171,13 @@ export function useHands({ config, values, fractions, low, change, locale, still
       </>
     ),
   };
+}
+
+// The words sit at the top, or at the bottom when they would cover the object they
+// are about. Small pictures wrap them onto two lines.
+function Caption({ low, children }: { low: boolean; children: string }) {
+  const k = useScale();
+  return <Tag x={W / 2} y={low ? SCENE_H - 2 - (k < 0.8 ? 40 : 24) / k : 6} w={340} tone="dark">{children}</Tag>;
 }
 
 // A small phone shrinks the picture, but never what a finger can hit: this many
