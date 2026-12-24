@@ -31,7 +31,7 @@ export const whyLeavesChangeColor = defineWonder({
     ],
     kids: [
       { text: t("Take green away until yellow peeks out", "Bớt màu xanh cho màu vàng ló ra"), goal: { kind: "stage", index: 1 } },
-      { text: t("Make the leaf pure gold", "Nhuộm chiếc lá vàng rực"), goal: { kind: "stage", index: 0 } },
+      { text: t("Make the leaf pure gold", "Làm chiếc lá vàng rực"), goal: { kind: "stage", index: 0 } },
       { text: t("Hide the yellow with just a little green", "Che màu vàng chỉ bằng một chút màu xanh"), goal: { kind: "between", from: 30, to: 45 } },
     ],
     shots: [

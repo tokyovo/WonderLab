@@ -65,10 +65,16 @@ describe("progress", () => {
     expect(parseProgress({ unfinished: null }).unfinished).toEqual([]);
   });
 
-  it("gives no badge without a mission, and keeps the wonder one to find", () => {
-    let progress = saveAttempt(EMPTY_PROGRESS, ice, { step: "play", ...won([false, false, false]) }, day);
-    progress = saveAttempt(progress, ice, { step: "reward", ...won([false, false, false]) }, day);
-    expect(progress).toEqual({ ...EMPTY_PROGRESS, days: { count: 1, last: day } });
+  it("gives no badge without a mission, but keeps the wonder open in its lab", () => {
+    const pyramid = parseTopicSlug("great-pyramid");
+    const none = won([false, false, false]);
+    let progress = saveAttempt(EMPTY_PROGRESS, pyramid, { step: "play", ...none }, day);
+    progress = saveAttempt(progress, pyramid, { step: "reward", ...none }, day);
+    expect(progress.finished).toEqual([]);
+    expect(progress.reviews).toEqual([]);
+    expect(openWonder(progress, pyramid)).toEqual({ step: "play", ...none });
+    // The next day it is no longer Today's Wonder.
+    expect(canOpen(pyramid, { hasPlus: false, dailySlug: ice, progress: parseProgress(JSON.parse(JSON.stringify(progress))) })).toBe(true);
   });
 
   it("opens a finished wonder in its lab, and counts a new star at once", () => {

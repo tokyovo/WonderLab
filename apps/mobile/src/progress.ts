@@ -91,11 +91,15 @@ function addMissions(finished: readonly Finished[], slug: TopicSlug, { guess, mi
 }
 
 // Playing again only adds missions, and leaves the review schedule alone. With
-// no mission won there is no badge yet, and the wonder stays one to find.
+// no mission won there is no badge yet: the wonder waits in its lab, behind the
+// others left half way, and stays open like everything a child has started.
 export function finishWonder(progress: Progress, slug: TopicSlug, won: Won, day: number): Progress {
   const unfinished = without(progress.unfinished, slug);
   if (starsOf(progress, slug) > 0) return countDay({ ...progress, unfinished, finished: addMissions(progress.finished, slug, won) }, day);
-  if (starsFor(won.missions) === 0) return countDay({ ...progress, unfinished }, day);
+  if (starsFor(won.missions) === 0) {
+    const attempt: Attempt = { step: "play", guess: won.guess, missions: won.missions };
+    return countDay({ ...progress, unfinished: [...unfinished, { slug, attempt }] }, day);
+  }
   return countDay(
     {
       ...progress,

@@ -452,8 +452,8 @@ function Footer({ guard, wonder, attempt, questions, onNext, onLab }: { guard: (
 function NextWonder({ current, guard }: { current: string; guard: (act: () => void) => void }) {
   const { locale } = useApp();
   const t = UI[locale];
-  const next = useNextStep();
-  const wonder = next && next.kind !== "read" && next.wonder.slug !== current ? next.wonder : null;
+  const next = useNextStep(current);
+  const wonder = next.kind === "read" ? null : next.wonder;
   return (
     <View style={{ paddingHorizontal: SPACE.lg, paddingBottom: SPACE.md, paddingTop: SPACE.sm }}>
       {wonder ? (

@@ -17,6 +17,7 @@ export function nextStep({
   dailySlug,
   wonders,
   isOpen,
+  after,
 }: {
   readonly progress: Progress;
   // Articles this player has opened.
@@ -24,8 +25,10 @@ export function nextStep({
   readonly dailySlug: string;
   readonly wonders: readonly Wonder[];
   readonly isOpen: (slug: string) => boolean;
+  // The wonder just played, which is never the next one.
+  readonly after?: string;
 }): NextStep {
-  const open = wonders.filter((wonder) => isOpen(wonder.slug));
+  const open = wonders.filter((wonder) => wonder.slug !== after && isOpen(wonder.slug));
   for (const { slug } of progress.unfinished) {
     const wonder = open.find((item) => item.slug === slug);
     if (wonder) return { kind: "continue", wonder };

@@ -31,6 +31,13 @@ describe("next step", () => {
     expect(nextStep({ ...base, progress: finishWonder(EMPTY_PROGRESS, rocket, won, 1) })).toMatchObject({ wonder: { slug: ice } });
   });
 
+  it("offers another wonder right after one finished without a star", () => {
+    const progress = finishWonder(EMPTY_PROGRESS, rocket, { ...won, missions: [false, false, false] }, 1);
+    const base = { read: [], dailySlug: moon, wonders, isOpen: anyOpen, progress };
+    expect(nextStep({ ...base, after: rocket })).toMatchObject({ kind: "new", wonder: { slug: ice } });
+    expect(nextStep(base)).toMatchObject({ kind: "continue", wonder: { slug: rocket } });
+  });
+
   it("never suggests a locked wonder", () => {
     const attempt = { step: "play", guess: 1, missions: [false, false, false] } as const;
     const progress = saveAttempt(EMPTY_PROGRESS, ice, attempt, 1);
