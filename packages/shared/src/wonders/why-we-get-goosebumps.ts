@@ -35,7 +35,7 @@ export const whyWeGetGoosebumps = defineWonder({
       { text: t("Hairs fully up, yet still cold: make human goosebumps", "Lông dựng hết cỡ mà vẫn lạnh: tạo da gà của người"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 100 }] } },
     ],
     kids: [
-      { text: t("Make a cosy coat of air", "Mặc cho mèo chiếc áo không khí thật ấm"), goal: { kind: "band", index: 2 } },
+      { text: t("Make a cosy coat of air", "Khoác lên một lớp áo không khí thật ấm"), goal: { kind: "band", index: 2 } },
       { text: t("Lose the air and make it shiver", "Để lớp không khí bay mất, lạnh run"), goal: { kind: "band", index: 0 } },
       { text: t("Raise the hairs high, but stay cold", "Cho lông dựng cao mà vẫn lạnh"), goal: { kind: "band", index: 0, where: [{ slider: 1, min: 80 }] } },
     ],
