@@ -33,3 +33,8 @@ it("shows only Plus wonders on the Plus page, each a different kind of lab", () 
   expect(PLUS_LABS.filter((wonder) => FREE_TOPIC_SLUGS.includes(wonder.slug))).toEqual([]);
   expect(new Set(PLUS_LABS.map((wonder) => wonder.lab.engine)).size).toBe(6);
 });
+
+it("has something free to play in every path", () => {
+  const closed = PATHS.filter((path) => !path.slugs.some((slug) => FREE_TOPIC_SLUGS.includes(slug)));
+  expect(closed.map((path) => path.id)).toEqual([]);
+});

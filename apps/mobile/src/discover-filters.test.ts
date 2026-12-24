@@ -124,6 +124,13 @@ describe("applyDiscoverFilters search", () => {
     expect(search("buc tuong tu lanh", { locale: "vi" }, VI)[0]).toBe("roman-concrete");
   });
 
+  it("puts a wonder first when the query is its name or its badge", () => {
+    const first = (query: string) => search(query)[0];
+    expect(["Penguin Rescue", "Bounce the Blue", "pop master", "Bậc thầy bỏng ngô"].map(first)).toEqual([
+      "why-ice-floats", "why-the-sky-is-blue", "why-popcorn-pops", "why-popcorn-pops",
+    ]);
+  });
+
   it("finds topics through body text and vocabulary", () => {
     expect(search("larynx")).toContain("why-do-cats-purr");
   });

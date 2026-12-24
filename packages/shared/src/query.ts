@@ -5,6 +5,7 @@ import type {
   Topic,
   TopicSummary,
 } from "./domain.ts";
+import { dayNumber } from "./review.ts";
 
 export function summarizeTopic(
   topic: Topic,
@@ -59,9 +60,8 @@ export function dailyTopicIndex(date: Date, topicCount: number): number {
   if (topicCount <= 0) {
     throw new Error("topicCount must be positive");
   }
-  const utc = Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate());
-  const dayNumber = Math.floor(utc / 86_400_000);
-  return ((dayNumber % topicCount) + topicCount) % topicCount;
+  // The day where the reader is, so it changes at their own midnight.
+  return ((dayNumber(date) % topicCount) + topicCount) % topicCount;
 }
 
 export function pickDailyTopic(topics: readonly Topic[], date: Date): Topic {

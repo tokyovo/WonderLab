@@ -1,5 +1,5 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { TOPICS, dayNumber, pickDailyTopic, topicAccess, type Locale, type TopicAccess } from "@wonderlab/shared";
+import { TOPICS, dayNumber, pickDailyTopic, type Locale, type TopicAccess } from "@wonderlab/shared";
 import * as SplashScreen from "expo-splash-screen";
 import {
   createContext,
@@ -25,6 +25,7 @@ import {
 } from "./family.ts";
 import { playStoreClient } from "./plus-store.ts";
 import { createPlusController, type PlusController, type PlusState } from "./plus.ts";
+import { canOpen } from "./progress.ts";
 import { playSound, type SoundName } from "./sound.ts";
 import { uiLocale, type AppState } from "./state.ts";
 import { removeOldCache, type KeyValueStore } from "./storage.ts";
@@ -34,10 +35,9 @@ const store: KeyValueStore = AsyncStorage;
 
 const plusController = createPlusController({ client: playStoreClient, storage: store });
 
-// Today's Wonder changes at midnight UTC.
 const todaysSlug = (): string => pickDailyTopic(TOPICS, new Date()).slug;
 
-// Reviews and curiosity days follow the player's own calendar.
+// Today's Wonder, reviews and curiosity days all follow the player's own calendar.
 const localDay = () => dayNumber(new Date());
 
 const deviceLocale: Locale = Intl.DateTimeFormat().resolvedOptions().locale.startsWith("vi") ? "vi" : "en";
@@ -145,8 +145,8 @@ export function useApp(): AppContextValue {
 // Whether this topic can be read and played. Once open it stays open while the
 // screen is up, so midnight never takes a wonder away half way through.
 export function useAccess(slug: string): TopicAccess {
-  const { plus, dailySlug } = useApp();
-  const open = topicAccess(slug, plus.kind === "owned", dailySlug) === "open";
+  const { plus, dailySlug, state } = useApp();
+  const open = canOpen(slug, { hasPlus: plus.kind === "owned", dailySlug, progress: state.progress });
   const [opened, setOpened] = useState(open);
   if (open && !opened) setOpened(true);
   return open || opened ? "open" : "locked";

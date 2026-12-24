@@ -2,6 +2,7 @@ import {
   CATEGORIES,
   CATEGORY_LABELS,
   TOPICS,
+  getTopicBySlug,
   summarizeTopic,
   type TopicSummary,
 } from "@wonderlab/shared";
@@ -19,7 +20,7 @@ import {
   type CategoryCounts,
   type CategoryFilter,
 } from "../../discover-filters.ts";
-import { starsOf } from "../../progress.ts";
+import { starsWon } from "../../progress.ts";
 import { fullPassport } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Button, Card, Heading, Illustration, PlusBadge, Stars, Txt, styles } from "../../ui.tsx";
@@ -227,7 +228,10 @@ function TopicCard({ topic, locked }: { topic: TopicSummary; locked: boolean }) 
   const { state, locale, theme } = useApp();
   const t = UI[locale];
   const wonder = getWonder(topic.slug);
-  const stars = starsOf(state.progress, topic.slug);
+  // A wonder goes by its play name, as on Home and Badges, with its question below.
+  const name = wonder?.title[locale] ?? topic.title;
+  const question = wonder ? getTopicBySlug(topic.slug)?.content[locale].kids.title : undefined;
+  const stars = starsWon(state.progress, topic.slug);
   const explored = state.passport.explored.includes(topic.slug);
   const saved = state.savedSlugs.includes(topic.slug);
   const marks = [locked ? t.plusBadge : null, explored ? t.explored : null, saved ? t.savedLabel : null].filter((mark) => mark !== null);
@@ -236,7 +240,7 @@ function TopicCard({ topic, locked }: { topic: TopicSummary; locked: boolean }) 
       <Pressable
         testID={`topic-card-${topic.slug}`}
         accessibilityRole="link"
-        accessibilityLabel={[topic.title, CATEGORY_LABELS[locale][topic.category], ...marks].join(", ")}
+        accessibilityLabel={[name, ...(question ? [question] : []), CATEGORY_LABELS[locale][topic.category], ...marks].join(", ")}
         onPress={() => openTopic(topic.slug)}
         style={({ pressed }) => ({
           minHeight: MIN_TOUCH,
@@ -254,9 +258,10 @@ function TopicCard({ topic, locked }: { topic: TopicSummary; locked: boolean }) 
           <Txt size={13} tone="muted" bold>
             {CATEGORY_LABELS[locale][topic.category]}
           </Txt>
-          <Txt size={17} bold>
-            {topic.title}
+          <Txt size={18} bold>
+            {name}
           </Txt>
+          {question ? <Txt size={15}>{question}</Txt> : null}
           {locked ? <PlusBadge testID={`topic-card-plus-${topic.slug}`} /> : null}
           {stars > 0 ? <Stars stars={stars} size={16} /> : null}
           {explored || saved ? (
@@ -273,7 +278,7 @@ function TopicCard({ topic, locked }: { topic: TopicSummary; locked: boolean }) 
             variant="primary"
             role="link"
             label={`▶ ${t.play}`}
-            accessibilityLabel={`${t.play}: ${topic.title}`}
+            accessibilityLabel={`${t.play}: ${name}`}
             style={{ flexGrow: 1 }}
             onPress={() => openPlay(topic.slug)}
           />
@@ -281,7 +286,7 @@ function TopicCard({ topic, locked }: { topic: TopicSummary; locked: boolean }) 
             testID={`topic-read-${topic.slug}`}
             role="link"
             label={`📖 ${t.readIt}`}
-            accessibilityLabel={`${t.readIt}: ${topic.title}`}
+            accessibilityLabel={`${t.readIt}: ${name}`}
             style={{ flexGrow: 1 }}
             onPress={() => openArticle(topic.slug)}
           />

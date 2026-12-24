@@ -1,26 +1,29 @@
 // What one player has done: finished wonders, stars, reviews, days played, and
-// a wonder left half way. Counts only grow. Nothing here can be lost or missed.
-import { answerReview, isTopicSlug, parseReviews, startReview, type ReviewCard, type TopicSlug } from "@wonderlab/shared";
+// the wonders left half way. Counts only grow. Nothing here can be lost or missed.
+import { answerReview, isTopicSlug, parseReviews, startReview, topicAccess, type ReviewCard, type TopicSlug } from "@wonderlab/shared";
 import { asRecord } from "./json.ts";
-import { START, isChoice, parseAttempt, parseMissions, starsFor, type Attempt, type Choice, type Missions, type Stars } from "./player.ts";
+import { START, isChoice, missionsOf, parseAttempt, parseMissions, starsFor, type Attempt, type Choice, type Missions, type Stars } from "./player.ts";
 
 // Always with at least one mission won. guess is null only for a wonder an early
 // test build finished, which kept a number of stars and nothing else.
 export type Finished = { readonly slug: TopicSlug; readonly guess: Choice | null; readonly missions: Missions };
+
+export type Unfinished = { readonly slug: TopicSlug; readonly attempt: Attempt };
 
 export type Progress = {
   // In the order they were first finished.
   readonly finished: readonly Finished[];
   readonly reviews: readonly ReviewCard[];
   readonly days: { readonly count: number; readonly last: number | null };
-  readonly unfinished: { readonly slug: TopicSlug; readonly attempt: Attempt } | null;
+  // Every wonder left half way, the latest first.
+  readonly unfinished: readonly Unfinished[];
 };
 
 export const EMPTY_PROGRESS: Progress = {
   finished: [],
   reviews: [],
   days: { count: 0, last: null },
-  unfinished: null,
+  unfinished: [],
 };
 
 export function starsOf(progress: Progress, slug: string): 0 | Stars {
@@ -28,8 +31,27 @@ export function starsOf(progress: Progress, slug: string): 0 | Stars {
   return item ? starsFor(item.missions) : 0;
 }
 
+// Every star won so far, also in a wonder that is not finished yet.
+export function starsWon(progress: Progress, slug: string): 0 | Stars {
+  const left = leftHalfWay(progress, slug);
+  return left ? starsFor(missionsOf(left.attempt)) : starsOf(progress, slug);
+}
+
+const leftHalfWay = (progress: Progress, slug: string) => progress.unfinished.find((item) => item.slug === slug);
+
+// A wonder once started stays open to its player, even after the day it was free.
+export function hasStarted(progress: Progress, slug: string): boolean {
+  return leftHalfWay(progress, slug) !== undefined || progress.finished.some((item) => item.slug === slug);
+}
+
+// Free, bought, today's, or started before: nothing a child has begun is taken away.
+export function canOpen(slug: string, { hasPlus, dailySlug, progress }: { hasPlus: boolean; dailySlug: string; progress: Progress }): boolean {
+  return topicAccess(slug, hasPlus, dailySlug) === "open" || hasStarted(progress, slug);
+}
+
 export function totalStars(progress: Progress): number {
-  return progress.finished.reduce((sum, item) => sum + starsFor(item.missions), 0);
+  const missions = [...progress.finished.map((item) => item.missions), ...progress.unfinished.map((item) => missionsOf(item.attempt))];
+  return missions.reduce((sum, won) => sum + starsFor(won), 0);
 }
 
 function countDay(progress: Progress, day: number): Progress {
@@ -41,19 +63,22 @@ function countDay(progress: Progress, day: number): Progress {
 // Where the player opens: a wonder left half way goes on, a finished one opens
 // in its lab with the missions already won, and a new one starts with the guess.
 export function openWonder(progress: Progress, slug: string): Attempt {
-  if (progress.unfinished?.slug === slug) return progress.unfinished.attempt;
+  const left = leftHalfWay(progress, slug);
+  if (left) return left.attempt;
   const item = progress.finished.find((finished) => finished.slug === slug);
   return item && item.guess !== null ? { step: "play", guess: item.guess, missions: item.missions } : START;
 }
 
-// Opening a wonder and leaving before guessing keeps the older one to continue.
+// Opening a wonder and leaving before guessing changes nothing.
 // In a finished wonder a new star counts at once, and there is nothing to continue.
 export function saveAttempt(progress: Progress, slug: TopicSlug, attempt: Attempt, day: number): Progress {
   if (attempt.step === "reward") return finishWonder(progress, slug, attempt, day);
   if (attempt.step === "guess") return progress;
   if (starsOf(progress, slug) > 0) return countDay({ ...progress, finished: addMissions(progress.finished, slug, attempt) }, day);
-  return countDay({ ...progress, unfinished: { slug, attempt } }, day);
+  return countDay({ ...progress, unfinished: [{ slug, attempt }, ...without(progress.unfinished, slug)] }, day);
 }
+
+const without = (unfinished: readonly Unfinished[], slug: string) => unfinished.filter((item) => item.slug !== slug);
 
 type Won = { readonly guess: Choice; readonly missions: Missions };
 
@@ -68,7 +93,7 @@ function addMissions(finished: readonly Finished[], slug: TopicSlug, { guess, mi
 // Playing again only adds missions, and leaves the review schedule alone. With
 // no mission won there is no badge yet, and the wonder stays one to find.
 export function finishWonder(progress: Progress, slug: TopicSlug, won: Won, day: number): Progress {
-  const unfinished = progress.unfinished?.slug === slug ? null : progress.unfinished;
+  const unfinished = without(progress.unfinished, slug);
   if (starsOf(progress, slug) > 0) return countDay({ ...progress, unfinished, finished: addMissions(progress.finished, slug, won) }, day);
   if (starsFor(won.missions) === 0) return countDay({ ...progress, unfinished }, day);
   return countDay(
@@ -98,8 +123,15 @@ export function parseProgress(value: unknown): Progress {
     return [{ slug, guess: isChoice(guess) ? guess : null, missions: won }];
   });
   const days = asRecord(record.days);
-  const unfinished = asRecord(record.unfinished);
-  const attempt = parseAttempt(unfinished.attempt);
+  // Builds before the review kept one wonder here, not a list.
+  const left = new Set<string>();
+  const unfinished = [record.unfinished].flat().flatMap((item: unknown): Unfinished[] => {
+    const { slug, attempt } = asRecord(item);
+    const parsed = parseAttempt(attempt);
+    if (!isTopicSlug(slug) || !parsed || left.has(slug)) return [];
+    left.add(slug);
+    return [{ slug, attempt: parsed }];
+  });
   return {
     finished,
     reviews: parseReviews(record.reviews),
@@ -107,7 +139,7 @@ export function parseProgress(value: unknown): Progress {
       count: isCount(days.count) ? days.count : 0,
       last: Number.isInteger(days.last) ? (days.last as number) : null,
     },
-    unfinished: isTopicSlug(unfinished.slug) && attempt ? { slug: unfinished.slug, attempt } : null,
+    unfinished,
   };
 }
 

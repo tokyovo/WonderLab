@@ -9,7 +9,7 @@ import { LabPicture } from "../lab-picture.tsx";
 import type { RestoreResult } from "../plus.ts";
 import { SPACE } from "../theme.ts";
 import { Button, Card, Emoji, Heading, Screen, Txt } from "../ui.tsx";
-import { PLUS_LABS } from "../wonders.ts";
+import { PLUS_LABS, READY_PATHS } from "../wonders.ts";
 
 const TOTAL = TOPICS.length;
 const FREE = FREE_TOPIC_SLUGS.length;
@@ -27,13 +27,18 @@ function Plus() {
   const t = UI[locale];
   return (
     <Screen testID="screen-plus" edges={["bottom"]}>
-      {plus.kind === "owned" ? null : <Benefits />}
+      {plus.kind === "owned" ? null : <Offer />}
       <View testID={`plus-${plus.kind}`} accessibilityLiveRegion="polite">
         <Card>
           <PlusStatus />
         </Card>
       </View>
-      {plus.kind === "owned" ? null : <Restore />}
+      {plus.kind === "owned" ? null : (
+        <>
+          <Restore />
+          <Benefits />
+        </>
+      )}
       <Button
         testID="plus-privacy"
         role="link"
@@ -44,7 +49,8 @@ function Plus() {
   );
 }
 
-function Benefits() {
+// What it is and what it costs come first. The proof follows below the button.
+function Offer() {
   const { locale } = useApp();
   const t = UI[locale];
   const facts = [
@@ -59,11 +65,6 @@ function Benefits() {
         <Heading size={26}>{t.plusTitle}</Heading>
         <Txt>{fill(t.plusMore, { more: TOTAL - FREE, total: TOTAL })}</Txt>
       </View>
-      <View testID="plus-labs" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", rowGap: SPACE.md }}>
-        {PLUS_LABS.map((wonder) => (
-          <LabPicture key={wonder.slug} wonder={wonder} />
-        ))}
-      </View>
       <View testID="plus-facts" style={{ gap: SPACE.sm }}>
         {facts.map(([icon, text]) => (
           <View key={text} style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
@@ -74,7 +75,34 @@ function Benefits() {
           </View>
         ))}
       </View>
+    </View>
+  );
+}
+
+function Benefits() {
+  const { locale, theme } = useApp();
+  const t = UI[locale];
+  return (
+    <View style={{ gap: SPACE.lg }}>
       <Txt tone="muted">{fill(t.plusFree, { free: FREE })}</Txt>
+      <View testID="plus-labs" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", rowGap: SPACE.md }}>
+        {PLUS_LABS.map((wonder) => (
+          <LabPicture key={wonder.slug} wonder={wonder} />
+        ))}
+      </View>
+      <View testID="plus-list" style={{ gap: SPACE.md }}>
+        <Heading size={22}>{fill(t.plusList, { more: TOTAL - FREE })}</Heading>
+        {READY_PATHS.map((path) => (
+          <View key={path.id} style={{ gap: SPACE.xs }}>
+            <Txt size={17} bold role="header" style={{ color: theme.world(path.color).deep }}>
+              {`${path.icon} ${path.name[locale]}`}
+            </Txt>
+            <Txt size={16}>
+              {path.wonders.filter((wonder) => !FREE_TOPIC_SLUGS.includes(wonder.slug)).map((wonder) => wonder.title[locale]).join(" · ")}
+            </Txt>
+          </View>
+        ))}
+      </View>
     </View>
   );
 }

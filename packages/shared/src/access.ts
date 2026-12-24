@@ -1,7 +1,7 @@
 // What a reader can open without WonderLab Plus. This is an allowlist, so a
 // topic a newer server adds is Plus until it is listed here.
 export const FREE_TOPIC_SLUGS: readonly string[] = [
-  "mekong-delta-floods",
+  "how-big-is-space",
   "why-do-earthquakes-happen",
   "why-is-the-ocean-blue",
   "how-do-rockets-launch",
@@ -12,13 +12,13 @@ export const FREE_TOPIC_SLUGS: readonly string[] = [
   "how-airplanes-stay-up",
   "why-do-cats-purr",
   "why-popcorn-pops",
-  "why-saturn-has-flat-rings",
+  "why-leaves-change-color",
   "why-we-get-deja-vu",
   "why-we-get-goosebumps",
   "vietnamese-water-puppetry",
   "why-ice-floats",
   "how-volcanoes-erupt",
-  "why-bees-dance",
+  "roman-concrete",
   "why-dinosaurs-disappeared",
   "how-fish-sauce-is-made",
 ];

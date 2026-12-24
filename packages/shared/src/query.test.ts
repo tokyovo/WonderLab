@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { TOPICS, getTopicBySlug } from "./catalog.ts";
 import {
   dailyTopicIndex,
@@ -21,10 +21,13 @@ describe("filterTopics", () => {
 });
 
 describe("daily topic", () => {
-  it("is stable for a UTC calendar day", () => {
-    const morning = new Date("2026-12-20T01:00:00Z");
-    const evening = new Date("2026-12-20T23:00:00Z");
-    expect(dailyTopicIndex(morning, 20)).toBe(dailyTopicIndex(evening, 20));
+  it.each(["Asia/Ho_Chi_Minh", "America/Los_Angeles", "UTC"])("changes at midnight in %s", (zone) => {
+    vi.stubEnv("TZ", zone);
+    const at = (day: number, hour: number) => dailyTopicIndex(new Date(2026, 11, day, hour), 20);
+    const seen = [at(20, 0), at(20, 23), at(21, 0)];
+    vi.unstubAllEnvs();
+    expect(seen[1]).toBe(seen[0]);
+    expect(seen[2]).toBe((seen[0]! + 1) % 20);
   });
 
   it("picks a topic from the catalog", () => {

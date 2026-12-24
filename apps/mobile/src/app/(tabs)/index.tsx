@@ -1,5 +1,5 @@
-import { getTopicBySlug } from "@wonderlab/shared";
-import { router } from "expo-router";
+import { getTopicBySlug, topicAccess } from "@wonderlab/shared";
+import { router, useIsFocused } from "expo-router";
 import { Pressable, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { ANIMAL_COPY, UI, fill } from "../../copy.ts";
@@ -7,7 +7,7 @@ import { Bob } from "../../motion.tsx";
 import type { NextStep } from "../../next-step.ts";
 import { RoundButton } from "../../play-screen.tsx";
 import type { ReadyPath } from "../../paths.ts";
-import { starsOf } from "../../progress.ts";
+import { hasStarted, starsOf } from "../../progress.ts";
 import { rememberRound } from "../../rounds.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Avatar, BigButton, Button, Card, Emoji, Heading, Illustration, Screen, Txt } from "../../ui.tsx";
@@ -134,6 +134,8 @@ const HERO_LABEL = { continue: "stepContinue", today: "stepToday", new: "stepNew
 // The one clear thing to do next.
 function Hero({ next }: { next: NextStep }) {
   const { locale, theme } = useApp();
+  const focused = useIsFocused();
+  const freeToday = useFreeToday();
   const t = UI[locale];
   if (next.kind === "read") return <StoryHero slug={next.slug} />;
   const { wonder } = next;
@@ -149,7 +151,7 @@ function Hero({ next }: { next: NextStep }) {
       <Txt size={15} bold tone="onBrand">
         {t[HERO_LABEL[next.kind]]}
       </Txt>
-      <Bob>
+      <Bob paused={!focused}>
         <Emoji size={96}>{wonder.icon}</Emoji>
       </Bob>
       <Txt size={27} bold tone="onBrand" role="header" style={{ textAlign: "center" }}>
@@ -165,8 +167,19 @@ function Hero({ next }: { next: NextStep }) {
         accessibilityLabel={`${t.play}: ${wonder.title[locale]}`}
         onPress={() => openPlay(wonder.slug)}
       />
+      {next.kind === "today" && freeToday ? (
+        <Txt size={16} bold tone="onBrand" style={{ textAlign: "center" }}>
+          {t.freeTodayKeep}
+        </Txt>
+      ) : null}
     </View>
   );
+}
+
+// Whether Today's Wonder is open only because of the day.
+function useFreeToday(): boolean {
+  const { state, plus, dailySlug } = useApp();
+  return plus.kind !== "owned" && topicAccess(dailySlug, false, null) === "locked" && !hasStarted(state.progress, dailySlug);
 }
 
 function useStory(slug: string): { readonly title: string; readonly svg: string | null } {
@@ -197,9 +210,11 @@ function Today({ slug }: { slug: string }) {
   const { locale } = useApp();
   const t = UI[locale];
   const wonder = getWonder(slug);
+  const freeToday = useFreeToday();
   return (
     <View testID="today" style={{ gap: SPACE.sm }}>
       <Heading size={22}>{t.today}</Heading>
+      {wonder && freeToday ? <Txt tone="muted">{t.freeTodayKeep}</Txt> : null}
       {wonder ? <WonderCard wonder={wonder} testID="today-card" /> : <TodayStory slug={slug} />}
     </View>
   );

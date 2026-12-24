@@ -19,7 +19,7 @@ export const ORDERED_WONDERS: readonly Wonder[] = [
 const PLUS_LAB_SLUGS = [
   "how-floating-markets-work",
   "dong-son-bronze-drums",
-  "how-big-is-space",
+  "how-small-is-an-atom",
   "how-evolution-works",
   "tardigrades-in-space",
   "how-chameleons-change-color",

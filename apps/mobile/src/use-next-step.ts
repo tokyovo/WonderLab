@@ -6,5 +6,5 @@ import { ORDERED_WONDERS } from "./wonders.ts";
 export function useNextStep(): NextStep {
   const { state, dailySlug } = useApp();
   const isOpen = useIsOpen();
-  return nextStep({ progress: state.progress, dailySlug, wonders: ORDERED_WONDERS, isOpen });
+  return nextStep({ progress: state.progress, read: state.passport.explored, dailySlug, wonders: ORDERED_WONDERS, isOpen });
 }

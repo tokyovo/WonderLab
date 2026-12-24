@@ -77,11 +77,11 @@ function indexText(locale: Locale | null, titles: readonly string[], rest: reado
 }
 
 function indexTopic(topic: Topic): SearchIndex {
-  const wonder = wonderTitles.get(topic.slug);
+  const wonder = wonders.get(topic.slug);
   return LOCALES.map((locale) => {
     const levels = Object.values(topic.content[locale]);
     const titles = levels.map((level) => level.title);
-    if (wonder) titles.push(wonder[locale]);
+    if (wonder) titles.push(wonder.title[locale], wonder.badge[locale]);
     if (locale === "en") titles.push(topic.slug.replace(/-/g, " "));
     return indexText(locale, titles, [
       CATEGORY_LABELS[locale][topic.category],
@@ -91,7 +91,14 @@ function indexTopic(topic: Topic): SearchIndex {
   });
 }
 
-const wonderTitles = new Map<string, Wonder["title"]>(WONDERS.map((wonder) => [wonder.slug, wonder.title]));
+const wonders = new Map<string, Wonder>(WONDERS.map((wonder) => [wonder.slug, wonder]));
+
+// The query is the full name of this wonder or its badge.
+function isNamed(slug: string, query: string): boolean {
+  const wonder = wonders.get(slug);
+  return wonder !== undefined && LOCALES.some((locale) => [wonder.title, wonder.badge].some((name) => wordText(name[locale]) === wordText(query)));
+}
+
 const catalog = new Map<string, Topic>(TOPICS.map((topic) => [topic.slug, topic]));
 const catalogIndex = new Map<string, SearchIndex>();
 
@@ -173,7 +180,7 @@ export function applyDiscoverFilters(
   for (const match of readings(filters.query)) {
     const found = topics.flatMap((topic) => {
       const rank = match(indexFor(topic));
-      return rank === null ? [] : [{ topic, rank }];
+      return rank === null ? [] : [{ topic, rank: isNamed(topic.slug, filters.query) ? -1 : rank }];
     });
     // Chosen before the category, so an empty category never loosens the search.
     if (found.length > 0) {

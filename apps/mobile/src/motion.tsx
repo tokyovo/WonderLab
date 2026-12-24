@@ -43,9 +43,10 @@ export function PopIn({ children, delay = 0, style }: { children: ReactNode; del
   return <Animated.View style={[style, { opacity: value, transform: [{ scale }] }]}>{children}</Animated.View>;
 }
 
-// A slow, small bob that makes the main picture feel alive.
-export function Bob({ children }: { children: ReactNode }) {
-  const still = useReducedMotion();
+// A slow, small bob that makes the main picture feel alive. A screen that is
+// covered pauses it, or it can hold up the screen on top of a slow phone.
+export function Bob({ children, paused = false }: { children: ReactNode; paused?: boolean }) {
+  const still = useReducedMotion() || paused;
   const [value] = useState(() => new Animated.Value(0));
   useEffect(() => {
     if (still) {

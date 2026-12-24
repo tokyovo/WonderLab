@@ -1,7 +1,7 @@
 import { dayNumber, dueReviews, parseTopicSlug } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
 import { START, type Attempt, type Missions } from "./player.ts";
-import { EMPTY_PROGRESS, finishWonder, openWonder, parseProgress, recordReview, saveAttempt, starsOf, totalStars } from "./progress.ts";
+import { EMPTY_PROGRESS, canOpen, finishWonder, hasStarted, openWonder, parseProgress, recordReview, saveAttempt, starsOf, starsWon, totalStars } from "./progress.ts";
 
 const ice = parseTopicSlug("why-ice-floats");
 const moon = parseTopicSlug("mid-autumn-moon-tides");
@@ -31,13 +31,38 @@ describe("progress", () => {
 
   it("offers a half-played wonder until it is finished", () => {
     let progress = saveAttempt(EMPTY_PROGRESS, ice, inLab, day);
-    expect(progress.unfinished).toEqual({ slug: ice, attempt: inLab });
+    expect(progress.unfinished).toEqual([{ slug: ice, attempt: inLab }]);
     // Looking at another wonder does not lose it.
     progress = saveAttempt(progress, moon, { step: "guess", guess: 1 }, day);
-    expect(progress.unfinished?.slug).toBe(ice);
+    expect(progress.unfinished.map((item) => item.slug)).toEqual([ice]);
     progress = saveAttempt(progress, ice, { step: "reward", ...won([true, false, false]) }, day);
-    expect(progress.unfinished).toBeNull();
+    expect(progress.unfinished).toEqual([]);
     expect(starsOf(progress, ice)).toBe(1);
+  });
+
+  it("keeps the stars of every wonder a child hops between", () => {
+    let progress = saveAttempt(EMPTY_PROGRESS, ice, inLab, day);
+    progress = saveAttempt(progress, moon, { step: "play", ...won([false, false, false]) }, day);
+    expect(progress.unfinished.map((item) => item.slug)).toEqual([moon, ice]);
+    expect(openWonder(progress, ice)).toEqual(inLab);
+    expect(starsWon(progress, ice)).toBe(1);
+    expect(hasStarted(progress, moon)).toBe(true);
+    progress = saveAttempt(progress, moon, { step: "reward", ...won([true, false, false]) }, day);
+    expect(progress.unfinished.map((item) => item.slug)).toEqual([ice]);
+    expect(hasStarted(progress, moon)).toBe(true);
+  });
+
+  it("never locks a wonder again once a child has started it", () => {
+    const pyramid = parseTopicSlug("great-pyramid");
+    const access = (progress: typeof EMPTY_PROGRESS) => canOpen(pyramid, { hasPlus: false, dailySlug: ice, progress });
+    expect(access(EMPTY_PROGRESS)).toBe(false);
+    expect(access(saveAttempt(EMPTY_PROGRESS, pyramid, inLab, day))).toBe(true);
+    expect(access(finishWonder(EMPTY_PROGRESS, pyramid, won([true, false, false]), day))).toBe(true);
+  });
+
+  it("reads the single unfinished wonder that older builds saved", () => {
+    expect(parseProgress({ unfinished: { slug: ice, attempt: inLab } }).unfinished).toEqual([{ slug: ice, attempt: inLab }]);
+    expect(parseProgress({ unfinished: null }).unfinished).toEqual([]);
   });
 
   it("gives no badge without a mission, and keeps the wonder one to find", () => {
@@ -53,7 +78,7 @@ describe("progress", () => {
     // Leaves right after winning, without the story.
     progress = saveAttempt(progress, ice, { step: "play", ...won([true, false, true]) }, day);
     expect(starsOf(progress, ice)).toBe(2);
-    expect(progress.unfinished).toBeNull();
+    expect(progress.unfinished).toEqual([]);
   });
 
   it("round-trips, and drops only the broken parts", () => {

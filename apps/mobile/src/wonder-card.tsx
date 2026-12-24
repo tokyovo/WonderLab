@@ -1,13 +1,20 @@
-import { topicAccess, type Wonder } from "@wonderlab/shared";
+import type { Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { Pressable, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
-import { starsOf } from "./progress.ts";
+import { canOpen, starsWon } from "./progress.ts";
 import { RADIUS, SPACE, type World } from "./theme.ts";
 import { Emoji, PlusBadge, Stars, Txt } from "./ui.tsx";
 
+// Opening takes a moment, and small children tap twice.
+const DOUBLE_TAP_MS = 700;
+let lastOpened = 0;
+
 export function openPlay(slug: string) {
+  const now = Date.now();
+  if (now - lastOpened < DOUBLE_TAP_MS) return;
+  lastOpened = now;
   router.push({ pathname: "/play/[slug]", params: { slug } });
 }
 
@@ -16,8 +23,8 @@ export function openArticle(slug: string) {
 }
 
 export function useIsOpen(): (slug: string) => boolean {
-  const { plus, dailySlug } = useApp();
-  return (slug) => topicAccess(slug, plus.kind === "owned", dailySlug) === "open";
+  const { plus, dailySlug, state } = useApp();
+  return (slug) => canOpen(slug, { hasPlus: plus.kind === "owned", dailySlug, progress: state.progress });
 }
 
 // The round picture that stands for a wonder, and becomes its badge.
@@ -45,7 +52,7 @@ export function WonderCard({ wonder, testID }: { wonder: Wonder; testID?: string
   const { state, locale, theme } = useApp();
   const t = UI[locale];
   const world = theme.world(wonder.color);
-  const stars = starsOf(state.progress, wonder.slug);
+  const stars = starsWon(state.progress, wonder.slug);
   const locked = !useIsOpen()(wonder.slug);
   const marks = [locked ? t.plusBadge : null, stars ? fill(t.starsLabel, { n: stars }) : null].filter((mark) => mark !== null);
   return (
