@@ -1,7 +1,7 @@
 // The playable lab of a wonder, one component per engine.
 //
 // Stable testIDs. A slider called `x` also has `x-minus`, `x-plus` and `x-value`.
-//   every lab   lab-scene, lab-status, lab-reset (and lab-broken with lab-retry if a lab crashes)
+//   every lab   lab-scene, lab-status, lab-reset, lab-controls in the player (and lab-broken with lab-retry if a lab crashes)
 //   float       lab-cargo (drag), lab-add, lab-remove, lab-size (slider), lab-material-N
 //   launch      lab-part-tank, lab-part-engine (drag), lab-launch, lab-engines, lab-tanks (sliders)
 //   orbit       lab-body (drag), lab-back, lab-forward (5 degrees each)
@@ -26,17 +26,20 @@ import { OrbitLab } from "./orbit.tsx";
 import { ParticlesLab } from "./particles.tsx";
 import { ScaleLab } from "./scale.tsx";
 import { TuneLab } from "./tune.tsx";
+import { LabRoomContext, type LabRoom } from "./room.ts";
 import type { LabProps } from "./use-lab.ts";
 import { WavesLab } from "./waves.tsx";
 
 export type LabViewProps = LabProps<Lab>;
 
-export function LabView(props: LabViewProps) {
+export function LabView({ room = null, ...props }: LabViewProps & { readonly room?: LabRoom | null }) {
   // A new key builds the lab from scratch after a crash.
   const [attempt, setAttempt] = useState(0);
   return (
     <Guard key={attempt} fallback={<Broken locale={props.locale} accent={props.accent} onRetry={() => setAttempt(attempt + 1)} />}>
-      <Engine {...props} />
+      <LabRoomContext.Provider value={room}>
+        <Engine {...props} />
+      </LabRoomContext.Provider>
     </Guard>
   );
 }

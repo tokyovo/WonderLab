@@ -92,7 +92,8 @@ export const sway = (loop: Num, size: number, phase = 0, laps = 1): Animated.Ani
 export const mapTo = (value: Num, from: readonly number[], to: readonly number[]): Animated.AnimatedInterpolation<number> =>
   interpolate(value, from, to, true);
 
-export function buzz(ms = 12): void {
+// One buzz, or a pattern of pauses and buzzes.
+export function buzz(ms: number | number[] = 12): void {
   if (Platform.OS === "android") Vibration.vibrate(ms);
 }
 

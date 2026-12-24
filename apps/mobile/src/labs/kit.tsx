@@ -3,6 +3,7 @@ import { createContext, useContext, useEffect, useRef, useState, type ReactNode 
 import {
   Animated,
   Pressable,
+  ScrollView,
   Text,
   View,
   type GestureResponderEvent,
@@ -14,6 +15,7 @@ import Svg from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
 import { MIN_TOUCH } from "../theme.ts";
 import { buzz, interpolate, mapTo, NATIVE, useHold, useValue, type Num } from "./motion.ts";
+import { LabRoomContext } from "./room.ts";
 import { formatNumber, formatStep, longest, say, widest, withUnit } from "./words.ts";
 
 // Scenes are drawn in units of 360 by `height`, then scaled to the screen.
@@ -86,30 +88,57 @@ function Steady({ testID, options, style, live = false, children }: { testID: st
   );
 }
 
+// Whether the lab must fit the play screen, and whether its text is still small
+// enough to sit beside other things.
+export function useSnug(): { readonly fits: boolean; readonly tight: boolean } {
+  const { theme } = useApp();
+  const fits = useContext(LabRoomContext) !== null;
+  return { fits, tight: fits && theme.size(100) < 125 };
+}
+
+// The picture gives way before the controls do. It keeps this much, or this
+// share of a tall screen, and then the controls scroll instead.
+const SCENE_MIN = 150;
+const SCENE_SHARE = 0.38;
+// Shrinks before everything else in the frame.
+export const GIVES_WAY = { flexGrow: 0, flexShrink: 9999 } as const;
+export const useSceneMin = () => {
+  const room = useContext(LabRoomContext);
+  return room ? Math.max(SCENE_MIN, Math.min(260, room.height * SCENE_SHARE)) : 0;
+};
+
 // Card with the scene on top and the controls below.
 export function LabFrame({ scene, status, statuses = [], onReset, locale, children }: { scene: ReactNode; status: string; statuses?: readonly string[]; onReset: () => void; locale: Locale; children?: ReactNode }) {
   const { theme } = useApp();
   const { palette, highContrast } = theme;
-  return (
-    <View style={{ width: "100%", maxWidth: 560, alignSelf: "center", backgroundColor: palette.card, borderRadius: 28, borderWidth: highContrast ? 2 : 0, borderColor: palette.line, overflow: "hidden" }}>
-      {scene}
-      <View style={{ padding: 14, gap: 12 }}>
-        <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
-          <View style={{ flex: 1, minHeight: theme.size(46), justifyContent: "center" }}>
-            <Steady testID="lab-status" live options={statuses} style={{ color: palette.ink, fontSize: theme.size(17), lineHeight: theme.size(23), fontWeight: "700" }}>{status}</Steady>
-          </View>
-          <Pressable
-            testID="lab-reset"
-            accessibilityRole="button"
-            accessibilityLabel={say(locale, "Start again", "Làm lại từ đầu")}
-            onPress={onReset}
-            style={({ pressed }) => ({ width: MIN_TOUCH, height: MIN_TOUCH, borderRadius: 24, alignItems: "center", justifyContent: "center", backgroundColor: palette.paper, borderWidth: highContrast ? 2 : 1, borderColor: palette.line, transform: [{ rotate: pressed ? "-60deg" : "0deg" }] })}
-          >
-            <Text allowFontScaling={false} style={{ color: palette.ink, fontSize: 24, lineHeight: 28, fontWeight: "700" }}>↺</Text>
-          </Pressable>
+  const room = useContext(LabRoomContext);
+  const controls = (
+    <>
+      <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
+        <View style={{ flex: 1, minHeight: theme.size(46), justifyContent: "center" }}>
+          <Steady testID="lab-status" live options={statuses} style={{ color: palette.ink, fontSize: theme.size(17), lineHeight: theme.size(23), fontWeight: "700" }}>{status}</Steady>
         </View>
-        {children}
+        <Pressable
+          testID="lab-reset"
+          accessibilityRole="button"
+          accessibilityLabel={say(locale, "Start again", "Làm lại từ đầu")}
+          onPress={onReset}
+          style={({ pressed }) => ({ width: MIN_TOUCH, height: MIN_TOUCH, borderRadius: 24, alignItems: "center", justifyContent: "center", backgroundColor: palette.paper, borderWidth: highContrast ? 2 : 1, borderColor: palette.line, transform: [{ rotate: pressed ? "-60deg" : "0deg" }] })}
+        >
+          <Text allowFontScaling={false} style={{ color: palette.ink, fontSize: 24, lineHeight: 28, fontWeight: "700" }}>↺</Text>
+        </Pressable>
       </View>
+      {children}
+    </>
+  );
+  return (
+    <View style={{ width: "100%", maxWidth: 560, alignSelf: "center", backgroundColor: palette.card, borderRadius: 28, borderWidth: highContrast ? 2 : 0, borderColor: palette.line, overflow: "hidden", ...(room ? { maxHeight: room.height } : {}) }}>
+      {scene}
+      {room ? (
+        <ScrollView testID="lab-controls" nestedScrollEnabled persistentScrollbar keyboardShouldPersistTaps="handled" style={{ flexGrow: 0, flexShrink: 1 }} contentContainerStyle={{ paddingHorizontal: 12, paddingVertical: 8, gap: 8 }}>
+          {controls}
+        </ScrollView>
+      ) : <View style={{ padding: 14, gap: 12 }}>{controls}</View>}
     </View>
   );
 }
@@ -127,10 +156,13 @@ export function Reading({ options = [], children }: { options?: readonly string[
 
 // `children` is the picture, read aloud as one label. `overlay` holds things to touch.
 export function Scene({ label, height = 300, background, children, overlay }: { label: string; height?: number; background: string; children: ReactNode; overlay?: ReactNode }) {
-  const [width, setWidth] = useState(0);
-  const k = width / W;
-  return (
-    <View testID="lab-scene" onLayout={(e) => setWidth(e.nativeEvent.layout.width)} style={{ width: "100%", aspectRatio: W / height, backgroundColor: background, overflow: "hidden" }}>
+  const room = useContext(LabRoomContext);
+  const least = useSceneMin();
+  const [box, setBox] = useState({ width: 0, height: 0 });
+  const full = (box.width * height) / W;
+  const k = room ? Math.min(box.width / W, box.height / height) : box.width / W;
+  const picture = (
+    <View testID="lab-scene" style={{ width: room ? W * k : "100%", height: room ? height * k : "100%", backgroundColor: background, overflow: "hidden" }}>
       {k > 0 ? (
         <ScaleContext.Provider value={k}>
           <View accessible accessibilityRole="image" accessibilityLabel={label} pointerEvents="none" style={{ position: "absolute", left: 0, top: 0, right: 0, bottom: 0 }}>
@@ -139,6 +171,14 @@ export function Scene({ label, height = 300, background, children, overlay }: { 
           {overlay}
         </ScaleContext.Provider>
       ) : null}
+    </View>
+  );
+  return (
+    <View
+      onLayout={(e) => setBox({ width: e.nativeEvent.layout.width, height: e.nativeEvent.layout.height })}
+      style={{ width: "100%", backgroundColor: background, ...(room ? { ...GIVES_WAY, flexBasis: full || height, minHeight: Math.min(least, full || height), alignItems: "center" as const, justifyContent: "center" as const } : { aspectRatio: W / height }) }}
+    >
+      {picture}
     </View>
   );
 }
@@ -208,10 +248,15 @@ export function Emoji({ x, y, size, children, ...motion }: { x: number; y: numbe
 export function Tag({ x, y, w = 120, align = "center", tone = "light", size = 13, children, ...motion }: { x: number; y: number; w?: number; align?: "left" | "center" | "right"; tone?: "light" | "dark" | "plain"; size?: number; children: string } & Motion) {
   const k = useScale();
   const { theme } = useApp();
-  const text: TextStyle = { fontSize: Math.min(theme.size(size), size * 1.35) * Math.max(1, k), fontWeight: "700", color: tone === "light" ? INK : "#fff", textAlign: align };
+  const base = Math.min(theme.size(size), size * 1.35);
+  // In a small picture the words stay readable, so they need more of its width.
+  const text: TextStyle = { fontSize: k < 1 ? Math.max(base * k, Math.min(base, 13)) : base * k, fontWeight: "700", color: tone === "light" ? INK : "#fff", textAlign: align };
+  const room = align === "left" ? W - x - 4 : align === "right" ? x - 4 : W - 8;
+  const wide = k < 1 ? Math.max(w, Math.min(w / k, room)) : w;
+  const left = align === "left" ? x : align === "right" ? x - wide : x - wide / 2;
   const items = align === "left" ? "flex-start" : align === "right" ? "flex-end" : "center";
   return (
-    <Layer x={align === "left" ? x : align === "right" ? x - w : x - w / 2} y={y} w={w} h={0} style={{ height: undefined, alignItems: items }} {...motion}>
+    <Layer x={wide > w ? clamp(left, 4, W - 4 - wide) : left} y={y} w={wide} h={0} style={{ height: undefined, alignItems: items }} {...motion}>
       <View style={tone === "plain" ? null : { backgroundColor: tone === "light" ? "rgba(255,255,255,0.92)" : "rgba(20,24,48,0.82)", borderRadius: 12, paddingHorizontal: 9, paddingVertical: 3, borderWidth: theme.highContrast ? 1.5 : 0, borderColor: tone === "light" ? "#000" : "#fff" }}>
         <Text maxFontSizeMultiplier={1.2} style={text}>{children}</Text>
       </View>
@@ -344,6 +389,7 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
 }) {
   const { theme } = useApp();
   const { palette, highContrast } = theme;
+  const { fits } = useSnug();
   const hold = useHold(onHold ?? onPress);
   // Fading a button makes its words unreadable, so a disabled one goes plain and dashed.
   const colour = disabled ? palette.paper : (fill ?? palette.paper);
@@ -361,7 +407,7 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
       onPress={onPress}
       {...(onHold ? { onPressIn: hold.start, onPressOut: hold.stop } : {})}
       style={({ pressed }) => ({
-        flexGrow: 1, maxWidth: "100%", minHeight: 52, minWidth: 52, paddingHorizontal: 12, paddingVertical: 8, borderRadius: 18, gap: 8,
+        flexGrow: 1, maxWidth: "100%", minHeight: fits ? MIN_TOUCH : 52, minWidth: 52, paddingHorizontal: 12, paddingVertical: fits ? 5 : 8, borderRadius: 18, gap: 8,
         flexDirection: "row", alignItems: "center", justifyContent: "center",
         backgroundColor: colour,
         borderWidth: selected || highContrast ? 3 : 1,
@@ -411,48 +457,56 @@ export function Slider({ id, name, icon, value, text, widestText = text, min, ma
     Animated.spring(knob, { toValue: share, friction: 8, useNativeDriver: NATIVE }).start();
   };
   const x = mapTo(knob, [0, 1], [0, travel]);
+  // On the play screen the words sit between the two buttons, above the track.
+  const { tight } = useSnug();
+  const words = (
+    <View pointerEvents="none" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: 12 }}>
+      <Text style={{ color: palette.ink, fontSize: theme.size(tight ? 14 : 15), fontWeight: "700", flexShrink: 1 }}>{icon ? `${icon} ${name}` : name}</Text>
+      <View style={{ marginLeft: "auto" }}>
+        <Text aria-hidden importantForAccessibility="no" style={{ height: 0, opacity: 0, fontSize: theme.size(15), fontWeight: "800" }}>{widestText}</Text>
+        <Text testID={`${id}-value`} style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "800", textAlign: "right" }}>{text}</Text>
+      </View>
+    </View>
+  );
+  const track = (
+    <View
+      testID={id}
+      accessible
+      accessibilityRole="adjustable"
+      accessibilityLabel={name}
+      accessibilityValue={{ text }}
+      accessibilityActions={[{ name: "increment" }, { name: "decrement" }]}
+      onAccessibilityAction={(e) => nudge(e.nativeEvent.actionName === "increment" ? 1 : -1)}
+      onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
+      onStartShouldSetResponder={() => !disabled}
+      onResponderTerminationRequest={() => false}
+      onResponderGrant={(e) => {
+        dragging.current = true;
+        grip.current = { local: e.nativeEvent.locationX, page: e.nativeEvent.pageX };
+        move(e.nativeEvent.pageX);
+        return true;
+      }}
+      onResponderMove={(e) => move(e.nativeEvent.pageX)}
+      onResponderRelease={release}
+      onResponderTerminate={release}
+      style={{ ...(tight ? { marginTop: -8 } : { flex: 1 }), height: MIN_TOUCH, justifyContent: "center", opacity: disabled ? 0.45 : 1 }}
+    >
+      <View pointerEvents="none" style={{ height: 14, marginHorizontal: 10, borderRadius: 7, backgroundColor: highContrast ? palette.card : palette.line, overflow: "hidden", borderWidth: highContrast ? 2 : 0, borderColor: palette.line }}>
+        {colorAt ? (
+          <View style={{ flex: 1, flexDirection: "row" }}>
+            {Array.from({ length: 24 }, (_, i) => <View key={i} style={{ flex: 1, backgroundColor: colorAt(min + ((i + 0.5) / 24) * (max - min)) }} />)}
+          </View>
+        ) : <Animated.View style={{ position: "absolute", left: -width, width, top: 0, bottom: 0, backgroundColor: highContrast ? "#000" : accent, transform: [{ translateX: Animated.add(x, 14) }] }} />}
+      </View>
+      <Animated.View pointerEvents="none" style={{ position: "absolute", left: 4, top: 4, width: 40, height: 40, borderRadius: 20, backgroundColor: colorAt ? colorAt(value) : "#fff", borderWidth: 5, borderColor: highContrast ? "#000" : accent, elevation: 3, transform: [{ translateX: x }] }} />
+    </View>
+  );
   return (
     <View style={{ gap: 2 }}>
-      <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: 12 }}>
-        <Text style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "700", flexShrink: 1 }}>{icon ? `${icon} ${name}` : name}</Text>
-        <View style={{ marginLeft: "auto" }}>
-          <Text aria-hidden importantForAccessibility="no" style={{ height: 0, opacity: 0, fontSize: theme.size(15), fontWeight: "800" }}>{widestText}</Text>
-          <Text testID={`${id}-value`} style={{ color: palette.ink, fontSize: theme.size(15), fontWeight: "800", textAlign: "right" }}>{text}</Text>
-        </View>
-      </View>
-      <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}>
+      {tight ? null : words}
+      <View style={{ flexDirection: "row", alignItems: tight ? "flex-end" : "center", gap: 6 }}>
         <Nudge id={`${id}-minus`} sign="−" spoken={`${name}: ${say(locale, "less", "giảm")}`} disabled={disabled || value <= min} onPress={() => nudge(-1)} />
-        <View
-          testID={id}
-          accessible
-          accessibilityRole="adjustable"
-          accessibilityLabel={name}
-          accessibilityValue={{ text }}
-          accessibilityActions={[{ name: "increment" }, { name: "decrement" }]}
-          onAccessibilityAction={(e) => nudge(e.nativeEvent.actionName === "increment" ? 1 : -1)}
-          onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
-          onStartShouldSetResponder={() => !disabled}
-          onResponderTerminationRequest={() => false}
-          onResponderGrant={(e) => {
-            dragging.current = true;
-            grip.current = { local: e.nativeEvent.locationX, page: e.nativeEvent.pageX };
-            move(e.nativeEvent.pageX);
-            return true;
-          }}
-          onResponderMove={(e) => move(e.nativeEvent.pageX)}
-          onResponderRelease={release}
-          onResponderTerminate={release}
-          style={{ flex: 1, height: MIN_TOUCH, justifyContent: "center", opacity: disabled ? 0.45 : 1 }}
-        >
-          <View pointerEvents="none" style={{ height: 14, marginHorizontal: 10, borderRadius: 7, backgroundColor: highContrast ? palette.card : palette.line, overflow: "hidden", borderWidth: highContrast ? 2 : 0, borderColor: palette.line }}>
-            {colorAt ? (
-              <View style={{ flex: 1, flexDirection: "row" }}>
-                {Array.from({ length: 24 }, (_, i) => <View key={i} style={{ flex: 1, backgroundColor: colorAt(min + ((i + 0.5) / 24) * (max - min)) }} />)}
-              </View>
-            ) : <Animated.View style={{ position: "absolute", left: -width, width, top: 0, bottom: 0, backgroundColor: highContrast ? "#000" : accent, transform: [{ translateX: Animated.add(x, 14) }] }} />}
-          </View>
-          <Animated.View pointerEvents="none" style={{ position: "absolute", left: 4, top: 4, width: 40, height: 40, borderRadius: 20, backgroundColor: colorAt ? colorAt(value) : "#fff", borderWidth: 5, borderColor: highContrast ? "#000" : accent, elevation: 3, transform: [{ translateX: x }] }} />
-        </View>
+        {tight ? <View style={{ flex: 1 }}>{words}{track}</View> : track}
         <Nudge id={`${id}-plus`} sign="+" spoken={`${name}: ${say(locale, "more", "tăng")}`} disabled={disabled || value >= max} onPress={() => nudge(1)} />
       </View>
     </View>

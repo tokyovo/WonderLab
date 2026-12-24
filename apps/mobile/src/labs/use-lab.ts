@@ -1,6 +1,7 @@
 import type { Engine, Locale, Mission, Triple } from "@wonderlab/shared";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { useLabSound } from "./lab-sound-hook.ts";
+import { LabRoomContext } from "./room.ts";
 
 export type OnMission = (index: 0 | 1 | 2) => void;
 export type LabProps<L> = {
@@ -25,6 +26,8 @@ export function useLab<C, I, R, G>(
   const [input, setInput] = useState(() => engine.start(config));
   const reading = useMemo(() => engine.read(config, input), [engine, config, input]);
   useLabSound(config, input);
+  const onInput = useContext(LabRoomContext)?.onInput;
+  useEffect(() => onInput?.(input), [onInput, input]);
   const fired = useRef(new Set<number>());
   const report = useRef(onMission);
   useEffect(() => {
