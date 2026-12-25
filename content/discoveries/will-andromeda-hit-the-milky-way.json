@@ -1,0 +1,183 @@
+{
+  "slug": "will-andromeda-hit-the-milky-way",
+  "category": "space",
+  "color": "berry",
+  "icon": "🌀",
+  "title": {
+    "en": "Will Andromeda Hit the Milky Way?",
+    "vi": "Tiên Nữ sẽ đâm vào Ngân Hà?"
+  },
+  "hook": {
+    "en": "Two giant galaxies are racing together. If they crash, almost no stars will touch!",
+    "vi": "Hai thiên hà khổng lồ đang lao vào nhau. Nếu đụng, gần như chẳng sao nào chạm sao nào!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two other galaxies, the Antennae, crashing together far away, with pink clouds where new stars form",
+      "vi": "Hai thiên hà khác, tên là Râu Ăng-ten, đang va vào nhau ở rất xa, với những đám mây hồng nơi sao mới ra đời"
+    },
+    "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)-ESA/Hubble Collaboration",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esahubble.org/images/heic0615a/"
+  },
+  "guess": {
+    "question": {
+      "en": "Two galaxies, each with billions of stars, crash into each other. What happens to the stars?",
+      "vi": "Hai thiên hà, mỗi bên có hàng tỉ ngôi sao, đâm vào nhau. Các ngôi sao sẽ ra sao?"
+    },
+    "choices": [
+      {
+        "en": "They smash like glass marbles",
+        "vi": "Đụng nhau vỡ tan như bi ve"
+      },
+      {
+        "en": "Nearly all of them slip past each other",
+        "vi": "Hầu hết lướt qua nhau"
+      },
+      {
+        "en": "They all melt into one giant star",
+        "vi": "Tan chảy thành một ngôi sao khổng lồ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Stars are tiny next to the gaps between them. Two galaxies can pass through each other like two swarms of bees.",
+      "vi": "So với khoảng trống giữa chúng, các ngôi sao rất bé. Hai thiên hà có thể xuyên qua nhau như hai đàn ong."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "We live in a galaxy called the Milky Way. Next door is a bigger one called Andromeda.\n\nAndromeda is coming closer! Every second it moves about 110 kilometers toward us. But it is so far away that nothing will happen for billions of years.\n\nWill they crash? Probably, but nobody is sure.\n\nIf they do, the stars will slip past each other, because there is so much empty space between them. In the end, two galaxies could become one.",
+      "explorer": "Andromeda is the nearest large galaxy, 2.5 million light-years away. On a very dark night you can even see it without a telescope, as a small smudge. Astronomers noticed in 1912 that it is heading our way.\n\nIn 2012 a NASA team announced that a crash was certain, about 4 billion years from now. In 2025 another team put in more facts, such as the pull of smaller galaxies nearby. This time the answer was fifty-fifty, like tossing a coin! In 2026 new measurements pushed the chance back up, to around nine in ten. The question is still not settled.\n\nEven in a crash, stars would hardly ever collide. If the Sun were a ping-pong ball in Hanoi, the next star like it would be another ball near Ho Chi Minh City. There is plenty of room to pass.",
+      "adult": "It is easy to see that Andromeda is coming toward us. Its light is squeezed slightly toward blue, and that gives the speed: about 110 kilometers per second. The hard part is the sideways motion. If Andromeda also drifts to the side, it could miss us, just as a ball thrown toward you may fly past your shoulder.\n\nFrom so far away, that drift is painfully small. In 2012 the Hubble telescope found almost none, and a head-on crash looked certain. In 2025 a team led by Till Sawala ran 100,000 computer simulations with every uncertainty included. In only about half of them did the galaxies merge within 10 billion years.\n\nThen came sharper data from the Gaia telescope. In two studies in 2026, one team raised the chance to 90 percent and more, with a merger some 5 to 6.5 billion years from now. Other researchers warn that simple models like these leave a lot out, so the number may move again.\n\nIf it happens, it will be slow and grand. Gas clouds will collide and light up with newborn stars, as in the picture of two other galaxies. The stars will be flung onto new paths, and in the end they may settle into one big round galaxy. The Sun and its planets would probably come through unharmed, only in a new place.",
+      "deep_dive": "Why is it so hard to predict? Everything depends on the angle. Andromeda's motion toward us is read from its spectrum, but its motion across the sky has to be measured by watching its stars creep past the background. The amount is a few dozen millionths of an arcsecond per year. Small errors in that figure decide between a crash and a near miss.\n\nNeighbors matter as well. The Triangulum galaxy, M33, tugs things toward a merger. The Large Magellanic Cloud, a companion of ours, pulls the Milky Way sideways and makes one less likely. The team behind the 2025 study varied 22 such quantities. A merger within 10 billion years came out in about half of the runs, and the classic head-on hit in 4 to 5 billion years in only about 2 percent.\n\nIn 2026 Hao Wu and colleagues repeated the calculation with corrected Gaia motions and got 90 percent. In December they used Gaia's fourth data release, just published, and got 94 percent, with 5.1 billion years as the middle estimate. That paper is still a preprint, which means other experts have not formally checked it. The same month, another study followed about 1,000 similar pairs of galaxies in a large model universe. Roughly 73 percent of them merged within 10 billion years, but simpler calculations often got single pairs wrong.\n\nWhat makes galaxies merge rather than swing past forever is dark matter. Each galaxy sits in a huge halo of it. When the halos plow through each other, their gravity drags on the galaxies and robs them of speed. Astronomers call this dynamical friction. After a pass or two they fall back together. Their central black holes should also find each other in time and merge.\n\nWill anyone on Earth be watching? Not likely. The Sun is slowly growing brighter, and in about a billion years our planet will be too hot for oceans. The galaxies are the least of our worries."
+    },
+    "vi": {
+      "kids": "Chúng ta sống trong thiên hà tên là Ngân Hà. Ngay cạnh là một thiên hà lớn hơn, tên là Tiên Nữ.\n\nTiên Nữ đang tiến lại gần! Mỗi giây nó đi về phía ta khoảng 110 kilômét. Nhưng nó ở xa đến mức hàng tỉ năm nữa cũng chưa có chuyện gì.\n\nChúng có đâm vào nhau không? Có lẽ là có, nhưng chưa ai chắc.\n\nNếu có, các ngôi sao sẽ lướt qua nhau, vì giữa chúng có rất nhiều chỗ trống. Cuối cùng, hai thiên hà có thể nhập thành một.",
+      "explorer": "Tiên Nữ là thiên hà lớn gần ta nhất, cách 2,5 triệu năm ánh sáng. Vào đêm thật tối, bạn còn thấy được nó mà không cần kính, như một vệt mờ nhỏ. Từ năm 1912, các nhà thiên văn đã nhận ra nó đang tiến về phía ta.\n\nNăm 2012, một nhóm của NASA tuyên bố vụ va chạm là chắc chắn, khoảng 4 tỉ năm nữa. Năm 2025, một nhóm khác tính thêm nhiều yếu tố, như lực kéo của các thiên hà nhỏ ở gần. Lần này kết quả là năm mươi năm mươi, như tung đồng xu! Năm 2026, những phép đo mới lại đẩy khả năng ấy lên khoảng chín phần mười. Câu hỏi này vẫn chưa ngã ngũ.\n\nDù có va chạm, các ngôi sao cũng hiếm khi đụng nhau. Nếu Mặt Trời là quả bóng bàn đặt ở Hà Nội thì ngôi sao giống nó gần nhất sẽ là một quả bóng khác ở gần Thành phố Hồ Chí Minh. Chỗ để tránh nhau còn thênh thang.",
+      "adult": "Biết Tiên Nữ đang tiến về phía ta thì dễ. Ánh sáng của nó bị nén nhẹ về phía xanh, và nhờ đó ta tính được tốc độ: khoảng 110 kilômét mỗi giây. Cái khó là chuyển động ngang. Nếu Tiên Nữ còn trôi sang bên, nó có thể bay trượt qua ta, giống như quả bóng ném về phía bạn nhưng lại sượt qua vai.\n\nTừ khoảng cách xa như vậy, độ trôi ngang nhỏ đến khổ sở. Năm 2012, kính Hubble gần như không thấy trôi ngang, và một cú đâm trực diện có vẻ chắc chắn. Năm 2025, nhóm của Till Sawala chạy 100.000 lần mô phỏng trên máy tính, tính cả mọi sai số. Chỉ trong khoảng một nửa số đó, hai thiên hà hợp nhất trong vòng 10 tỉ năm.\n\nRồi kính Gaia mang đến dữ liệu sắc nét hơn. Trong hai nghiên cứu năm 2026, một nhóm nâng khả năng này lên 90 phần trăm hoặc hơn, với thời điểm hợp nhất vào khoảng 5 đến 6,5 tỉ năm nữa. Những nhà nghiên cứu khác nhắc rằng những mô hình đơn giản như vậy bỏ qua khá nhiều thứ, nên con số có thể còn thay đổi.\n\nNếu xảy ra, đó sẽ là một cảnh tượng chậm rãi và hùng vĩ. Các đám mây khí va vào nhau và bừng sáng với những ngôi sao mới sinh, như trong ảnh chụp hai thiên hà khác. Các ngôi sao bị hất sang những quỹ đạo mới, và cuối cùng có thể quây thành một thiên hà lớn tròn trịa. Mặt Trời cùng các hành tinh có lẽ vẫn bình an, chỉ là ở một chỗ mới.",
+      "deep_dive": "Vì sao khó đoán đến thế? Tất cả phụ thuộc vào góc bay. Chuyển động của Tiên Nữ về phía ta được đọc từ quang phổ, nhưng chuyển động ngang trên bầu trời thì phải đo bằng cách theo dõi các ngôi sao của nó nhích dần so với nền trời phía sau. Độ nhích ấy chỉ vài chục phần triệu giây cung mỗi năm. Sai một chút ở con số này là đủ để chuyển từ va chạm sang bay sượt qua.\n\nHàng xóm cũng có vai trò. Thiên hà Tam Giác, tức M33, kéo mọi thứ về phía hợp nhất. Đám Mây Magellan Lớn, thiên hà vệ tinh của ta, lại kéo Ngân Hà sang bên và làm khả năng ấy giảm đi. Nhóm nghiên cứu năm 2025 đã cho thay đổi 22 đại lượng như vậy. Trong khoảng một nửa số lần chạy, hai thiên hà hợp nhất trong vòng 10 tỉ năm. Cú đâm trực diện kinh điển sau 4 đến 5 tỉ năm chỉ xuất hiện trong khoảng 2 phần trăm.\n\nNăm 2026, Hao Wu và cộng sự tính lại với số đo Gaia đã hiệu chỉnh và ra 90 phần trăm. Tháng 12, họ dùng đợt dữ liệu thứ tư vừa công bố của Gaia và ra 94 phần trăm, với ước tính ở giữa là 5,1 tỉ năm nữa. Bài báo này mới là bản thảo, nghĩa là chưa được các chuyên gia khác chính thức kiểm tra. Cũng trong tháng ấy, một nghiên cứu khác theo dõi khoảng 1.000 cặp thiên hà tương tự trong một vũ trụ mô phỏng lớn. Khoảng 73 phần trăm số cặp hợp nhất trong vòng 10 tỉ năm, nhưng những cách tính đơn giản hơn lại hay đoán sai với từng cặp cụ thể.\n\nĐiều khiến các thiên hà nhập lại chứ không bay qua nhau mãi chính là vật chất tối. Mỗi thiên hà nằm trong một quầng vật chất tối khổng lồ. Khi hai quầng cày qua nhau, lực hấp dẫn của chúng níu các thiên hà lại và lấy bớt tốc độ. Các nhà thiên văn gọi đó là ma sát động lực. Sau một hai lần lướt qua, chúng rơi trở lại vào nhau. Theo thời gian, hai hố đen ở trung tâm hẳn cũng sẽ tìm đến nhau và hợp nhất.\n\nLiệu có ai trên Trái Đất được xem không? Khó lắm. Mặt Trời đang sáng dần lên, và khoảng một tỉ năm nữa hành tinh của ta sẽ quá nóng để giữ được đại dương. So với chuyện đó, hai thiên hà chẳng có gì đáng lo."
+    }
+  },
+  "didYouKnow": {
+    "en": "On a very dark night, you can see Andromeda with just your eyes. It is one of the farthest things a person can see without a telescope!",
+    "vi": "Vào đêm thật tối, bạn có thể thấy Tiên Nữ bằng mắt thường. Đó là một trong những thứ xa nhất mà con người nhìn được không cần kính!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "galaxy",
+        "vi": "thiên hà"
+      },
+      "meaning": {
+        "en": "A huge group of stars, gas and dust held together by gravity.",
+        "vi": "Tập hợp khổng lồ gồm sao, khí và bụi được lực hấp dẫn giữ lại với nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "merge",
+        "vi": "hợp nhất"
+      },
+      "meaning": {
+        "en": "To join and become one.",
+        "vi": "Nhập lại với nhau thành một."
+      }
+    },
+    {
+      "term": {
+        "en": "simulation",
+        "vi": "mô phỏng"
+      },
+      "meaning": {
+        "en": "A computer's way of trying out what might happen.",
+        "vi": "Cách dùng máy tính để thử xem điều gì có thể xảy ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why would the stars slip past each other?",
+        "vi": "Vì sao các ngôi sao sẽ lướt qua nhau?"
+      },
+      "choices": [
+        {
+          "en": "There is so much empty space between them",
+          "vi": "Giữa chúng có rất nhiều chỗ trống"
+        },
+        {
+          "en": "They are made of water",
+          "vi": "Chúng làm từ nước"
+        },
+        {
+          "en": "They steer out of the way",
+          "vi": "Chúng tự lái tránh nhau"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Stars are very far apart, so there is plenty of room to pass.",
+        "vi": "Các ngôi sao ở rất xa nhau, nên có thừa chỗ để đi qua."
+      }
+    },
+    {
+      "question": {
+        "en": "When might the two galaxies meet?",
+        "vi": "Khi nào hai thiên hà có thể gặp nhau?"
+      },
+      "choices": [
+        {
+          "en": "Next year",
+          "vi": "Sang năm"
+        },
+        {
+          "en": "In a hundred years",
+          "vi": "Sau một trăm năm"
+        },
+        {
+          "en": "Not for billions of years",
+          "vi": "Hàng tỉ năm nữa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Andromeda moves fast, but it is very far away.",
+        "vi": "Tiên Nữ chạy nhanh, nhưng nó ở rất xa."
+      }
+    }
+  ],
+  "related": [
+    "what-is-the-milky-way",
+    "what-is-dark-matter",
+    "how-stars-are-born",
+    "how-big-is-space"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Hubble Casts Doubt on Certainty of Galactic Collision (2025)",
+      "url": "https://science.nasa.gov/missions/hubble/apocalypse-when-hubble-casts-doubt-on-certainty-of-galactic-collision/"
+    },
+    {
+      "title": "NASA: Hubble Shows Milky Way is Destined for Head-On Collision (2012)",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-shows-milky-way-is-destined-for-head-on-collision/"
+    },
+    {
+      "title": "Wu and colleagues: The Fate of the Milky Way-Andromeda System (2026)",
+      "url": "https://arxiv.org/abs/2603.22863"
+    },
+    {
+      "title": "Wu and colleagues: Proper Motions of M31 and M33 From Gaia DR4 (2026 preprint)",
+      "url": "https://arxiv.org/abs/2612.10982"
+    },
+    {
+      "title": "The future of the Local Group in a cosmological context (2026 preprint)",
+      "url": "https://arxiv.org/abs/2612.24092"
+    },
+    {
+      "title": "ESA/Hubble: The Antennae Galaxies",
+      "url": "https://esahubble.org/images/heic0615a/"
+    }
+  ]
+}
