@@ -1,0 +1,187 @@
+{
+  "slug": "why-you-snore",
+  "category": "human_body",
+  "color": "night",
+  "icon": "😴",
+  "title": {
+    "en": "Why you snore",
+    "vi": "Vì sao bạn ngáy?"
+  },
+  "hook": {
+    "en": "Snoring is the sound of soft parts in your throat flapping like a flag.",
+    "vi": "Tiếng ngáy là tiếng những phần mềm trong họng bay phần phật như lá cờ."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a sleeping person on their back. The airway behind the soft tongue is narrow, and the letter Z floats up",
+      "vi": "Hình vẽ một người nằm ngửa ngủ. Đường thở phía sau chiếc lưỡi mềm bị hẹp lại, những chữ Z bay lên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What makes the noise when someone snores?",
+      "vi": "Khi ai đó ngáy, cái gì phát ra tiếng?"
+    },
+    "choices": [
+      {
+        "en": "The teeth",
+        "vi": "Răng"
+      },
+      {
+        "en": "Soft parts in the throat",
+        "vi": "Những phần mềm trong họng"
+      },
+      {
+        "en": "The tummy",
+        "vi": "Cái bụng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "In sleep, the throat goes soft and narrow. Air rushes past and makes the soft parts shake.",
+      "vi": "Khi ngủ, họng mềm ra và hẹp lại. Không khí lướt qua làm những phần mềm rung lên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Chrrr... pshhh! Somebody is snoring.\n\nWhen you sleep, your muscles rest. The soft parts at the back of your mouth get floppy. Now there is less room for the air. It squeezes through and makes the soft parts shake, like a flag in the wind. That is the noise!\n\nNearly everybody snores now and then, even babies. Often it helps to roll over onto your side. The funny thing is that most snorers do not hear themselves at all!",
+      "explorer": "Open your mouth in front of a mirror. At the back you can see a small soft drop hanging down. It is called the uvula. It belongs to the soft palate, the bendy part of the roof of your mouth.\n\nWhile you are awake, muscles hold everything in place. In sleep, these muscles relax. The tongue slides back a little and the way for the air gets narrower. Air that has to squeeze through a narrow gap starts to swirl. It shakes the soft palate, the uvula and other soft parts, and you hear a snore.\n\nA blocked nose makes it more likely, and so does lying on your back, because then your tongue sinks toward your throat.\n\nThe loudest snore in the record book was measured in a Swedish hospital in 1993. It reached 93 decibels, far louder than people talking!",
+      "adult": "Snoring is common. In a large American study, 44 percent of the men and 28 percent of the women snored regularly. Among children, it is about one in ten or fewer who do so every night. It becomes more frequent with age, because muscles lose tension. Alcohol, extra weight, and swollen airways make it worse.\n\nThe noise comes mainly from parts that are not stiffened by cartilage or bone: the soft palate, the uvula, the tongue, and the walls of the throat. When you breathe in, air streams through the narrowed passage and makes them flutter.\n\nWhy does the noise not wake the snorer? Probably because the sleeping brain sorts sounds. It lets a crying baby through, but holds back what is familiar and harmless. Snorers may also wake up for a few seconds, again and again, and simply forget it by morning.\n\nMostly, snoring disturbs only the others in the room. Sometimes, however, it points to sleep apnea. In that case, the airway closes completely for several seconds, and the person stops breathing until the brain gives the alarm. This can happen many times each night. People with it are often tired all day, and over the years it can harm the heart. Loud snoring with gasps or pauses is a good reason to see a doctor, for children as well. There are treatments that help.",
+      "deep_dive": "For a long time the explanation seemed simple: the narrower the airway, the louder the snore. But something did not fit. Many people snore most in deep sleep, when the throat is relatively stable, and less during dream sleep, when it collapses most easily.\n\nA team in Boston therefore studied 40 patients who had sleep apnea or were suspected of having it. They measured airflow, the sound at the throat, and how hard the diaphragm was pulling. It turned out that effort counts at least as much as narrowness. The loudest moments came when people were breathing strongly through a moderately narrowed airway. During the most dangerous moments, when breathing stopped, it was quietest. So loudness alone does not tell doctors how serious the problem is. Some people were also simply twice as loud as others under the same conditions.\n\nIf slack muscles are part of the problem, can they be trained? One of the strangest experiments in sleep medicine tested this. Researchers gave lessons on the didgeridoo, the long wind instrument of Aboriginal Australians, to people with moderate sleep apnea who snored. They practiced for around 25 minutes on most days. After four months they were less sleepy in the daytime than a group still waiting for lessons, their breathing stopped less often, and their partners were less disturbed. The study had only 25 participants, and everybody knew who was playing, so it proves little on its own. Later studies of throat exercises have given mixed results. The usual treatment remains a mask that keeps the airway open with gentle air pressure."
+    },
+    "vi": {
+      "kids": "Khò khò... phì! Có ai đó đang ngáy.\n\nKhi bạn ngủ, các cơ được nghỉ ngơi. Những phần mềm ở phía sau miệng trở nên nhão ra. Thế là không khí có ít chỗ hơn để đi qua. Nó phải chen lấn và làm những phần mềm ấy rung lên, như lá cờ trong gió. Đó chính là tiếng ngáy!\n\nHầu như ai cũng có lúc ngáy, kể cả em bé. Nằm nghiêng thường sẽ đỡ hơn. Buồn cười là phần lớn người ngáy chẳng hề nghe thấy tiếng của chính mình!",
+      "explorer": "Hãy há miệng trước gương. Phía trong cùng, bạn sẽ thấy một mẩu nhỏ mềm treo lủng lẳng như giọt nước. Đó là lưỡi gà. Nó thuộc về vòm miệng mềm, phần dẻo ở phía sau của vòm miệng.\n\nKhi bạn thức, các cơ giữ mọi thứ ở đúng chỗ. Khi ngủ, các cơ này thả lỏng. Lưỡi trượt ra sau một chút và lối đi của không khí hẹp lại. Không khí phải chen qua khe hẹp thì bắt đầu xoáy. Nó làm rung vòm miệng mềm, lưỡi gà và những phần mềm khác, và bạn nghe thấy tiếng ngáy.\n\nKhi nghẹt mũi, bạn dễ ngáy hơn. Nằm ngửa cũng vậy, vì lúc đó lưỡi tụt về phía họng.\n\nTiếng ngáy to nhất trong sách kỷ lục được đo tại một bệnh viện ở Thụy Điển năm 1993. Nó đạt 93 decibel, to hơn tiếng người nói chuyện rất nhiều!",
+      "adult": "Ngáy là chuyện phổ biến. Trong một nghiên cứu lớn ở Mỹ, 44 phần trăm đàn ông và 28 phần trăm phụ nữ thường xuyên ngáy. Ở trẻ em, khoảng một phần mười hoặc ít hơn ngáy mỗi đêm. Càng lớn tuổi càng hay ngáy, vì cơ mất dần độ căng. Rượu bia, thừa cân và đường thở bị sưng làm cho tình hình nặng thêm.\n\nTiếng ồn chủ yếu đến từ những phần không có sụn hay xương làm khung: vòm miệng mềm, lưỡi gà, lưỡi và thành họng. Khi bạn hít vào, không khí chạy qua lối đi bị hẹp và làm chúng rung phần phật.\n\nVì sao tiếng ồn không đánh thức chính người ngáy? Có lẽ vì bộ não đang ngủ biết sàng lọc âm thanh. Nó cho tiếng trẻ khóc lọt qua, nhưng chặn lại những gì quen thuộc và vô hại. Cũng có thể người ngáy tỉnh dậy vài giây, hết lần này đến lần khác, rồi sáng ra quên mất.\n\nPhần lớn trường hợp, ngáy chỉ làm phiền những người nằm cùng phòng. Nhưng đôi khi nó là dấu hiệu của chứng ngưng thở khi ngủ. Khi đó, đường thở đóng hẳn trong vài giây, người ngủ ngừng thở cho đến khi não báo động. Chuyện này có thể xảy ra nhiều lần mỗi đêm. Người mắc chứng này thường mệt mỏi cả ngày, và về lâu dài nó có thể gây hại cho tim. Nếu ngáy to kèm thở hổn hển hoặc có lúc ngừng thở thì nên đi khám, trẻ em cũng vậy. Có những cách điều trị hiệu quả.",
+      "deep_dive": "Suốt một thời gian dài, lời giải thích có vẻ đơn giản: đường thở càng hẹp, tiếng ngáy càng to. Nhưng có điều gì đó không khớp. Nhiều người ngáy nhiều nhất khi ngủ sâu, lúc họng khá ổn định, và ngáy ít hơn trong giấc ngủ có mơ, lúc họng dễ xẹp nhất.\n\nVì thế, một nhóm nghiên cứu ở Boston đã theo dõi 40 bệnh nhân bị hoặc nghi bị ngưng thở khi ngủ. Họ đo luồng khí, âm thanh ở cổ họng và sức kéo của cơ hoành. Hóa ra, sức thở quan trọng ít nhất là ngang với độ hẹp. Những lúc ồn nhất là khi người ta thở mạnh qua đường thở hẹp vừa phải. Còn trong những khoảnh khắc nguy hiểm nhất, khi hơi thở ngừng lại, thì lại yên tĩnh nhất. Vậy nên chỉ riêng độ to thì chưa cho bác sĩ biết vấn đề nghiêm trọng đến đâu. Cũng có những người đơn giản là ngáy to gấp đôi người khác trong cùng điều kiện.\n\nNếu cơ bị nhão là một phần của vấn đề, liệu có thể tập luyện cho chúng không? Một trong những thí nghiệm lạ lùng nhất của y học giấc ngủ đã kiểm tra điều này. Các nhà nghiên cứu dạy thổi didgeridoo, loại kèn dài của thổ dân Úc, cho những người bị ngưng thở khi ngủ mức độ vừa và hay ngáy. Họ tập khoảng 25 phút vào hầu hết các ngày. Sau bốn tháng, so với nhóm còn đang chờ học, họ đỡ buồn ngủ ban ngày hơn, ít ngừng thở hơn và người ngủ cạnh cũng ít bị làm phiền hơn. Nghiên cứu chỉ có 25 người tham gia, và ai cũng biết người nào thổi kèn, nên tự nó chưa chứng minh được nhiều. Các nghiên cứu sau này về bài tập cho họng cho kết quả không thống nhất. Cách điều trị thông thường vẫn là đeo mặt nạ thổi khí nhẹ để giữ cho đường thở luôn mở."
+    }
+  },
+  "didYouKnow": {
+    "en": "The small soft drop hanging at the back of your mouth is called the uvula. It can flap when you snore.",
+    "vi": "Mẩu nhỏ mềm treo lủng lẳng phía trong cùng miệng bạn gọi là lưỡi gà. Nó có thể rung lên khi bạn ngáy."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "to snore",
+        "vi": "ngáy"
+      },
+      "meaning": {
+        "en": "To make a rough noise while you breathe in your sleep.",
+        "vi": "Phát ra tiếng khò khò khi thở lúc ngủ."
+      }
+    },
+    {
+      "term": {
+        "en": "throat",
+        "vi": "họng"
+      },
+      "meaning": {
+        "en": "The tube behind your mouth for air and food.",
+        "vi": "Chiếc ống phía sau miệng, nơi không khí và thức ăn đi qua."
+      }
+    },
+    {
+      "term": {
+        "en": "muscle",
+        "vi": "cơ"
+      },
+      "meaning": {
+        "en": "A part of your body that pulls so that you can move.",
+        "vi": "Bộ phận cơ thể co kéo để bạn cử động được."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What often helps against snoring?",
+        "vi": "Điều gì thường giúp đỡ ngáy?"
+      },
+      "choices": [
+        {
+          "en": "Rolling onto your side",
+          "vi": "Nằm nghiêng"
+        },
+        {
+          "en": "Eating a big meal",
+          "vi": "Ăn thật no"
+        },
+        {
+          "en": "Singing in bed",
+          "vi": "Hát trên giường"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "On your back, the tongue slides toward the throat. On your side there is more room.",
+        "vi": "Khi nằm ngửa, lưỡi trượt về phía họng. Nằm nghiêng thì có nhiều chỗ trống hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to your muscles when you sleep?",
+        "vi": "Khi bạn ngủ, các cơ của bạn thế nào?"
+      },
+      "choices": [
+        {
+          "en": "They grow teeth",
+          "vi": "Chúng mọc răng"
+        },
+        {
+          "en": "They get hard as wood",
+          "vi": "Chúng cứng như gỗ"
+        },
+        {
+          "en": "They rest and go soft",
+          "vi": "Chúng nghỉ ngơi và mềm ra"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The soft parts in your throat get floppy, too, and then they can shake.",
+        "vi": "Những phần mềm trong họng cũng nhão ra, và khi đó chúng có thể rung lên."
+      }
+    }
+  ],
+  "related": [
+    "why-we-sleep",
+    "how-you-breathe",
+    "why-you-yawn"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: Why do people snore?",
+      "url": "https://www.scientificamerican.com/article/why-do-people-snore/"
+    },
+    {
+      "title": "Cleveland Clinic: Snoring causes",
+      "url": "https://health.clevelandclinic.org/snoring-causes"
+    },
+    {
+      "title": "US National Heart, Lung, and Blood Institute: Does how loud you snore matter?",
+      "url": "https://www.nhlbi.nih.gov/news/2024/does-how-loud-you-snore-matter-your-health"
+    },
+    {
+      "title": "Puhan and others, BMJ 2006: Didgeridoo playing and sleep apnoea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1360393/"
+    },
+    {
+      "title": "Guinness World Records: Loudest snoring",
+      "url": "https://www.guinnessworldrecords.com/world-records/67591-loudest-snoring"
+    },
+    {
+      "title": "Live Science: Why don't snorers wake themselves up?",
+      "url": "https://www.livescience.com/32885-why-dont-snorers-wake-themselves-up.html"
+    },
+    {
+      "title": "HuffPost, a sleep doctor answers: Why doesn't my snoring wake me up?",
+      "url": "https://www.huffpost.com/entry/why-doesnt-my-snoring-wake-me-up_b_4893099"
+    },
+    {
+      "title": "Wikipedia: Snoring",
+      "url": "https://en.wikipedia.org/wiki/Snoring"
+    }
+  ]
+}
