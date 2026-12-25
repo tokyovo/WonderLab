@@ -91,15 +91,15 @@ export function createDiscoveryCovers({ files, server, maxBytes = MAX_COVER_BYTE
   // Older versions of this one go first, then those shown longest ago.
   async function tidy(card: CoverCard): Promise<void> {
     const current = keyOf(card);
-    let total = [...onPhone.values()].reduce((sum, { size }) => sum + size, 0);
+    // Counted anew each time, because three covers can come at once.
+    const total = () => [...onPhone.values()].reduce((sum, { size }) => sum + size, 0);
     const older = [...onPhone.keys()].filter((key) => key !== current && key.startsWith(`${card.slug}.`));
     const others = [...onPhone.keys()].filter((key) => key !== current && !older.includes(key));
     for (const [at, key] of [...older, ...others].entries()) {
-      if (at >= older.length && total <= maxBytes) return;
+      if (at >= older.length && total() <= maxBytes) return;
       const found = onPhone.get(key);
       if (!found) continue;
       onPhone.delete(key);
-      total -= found.size;
       await remove(found.name);
     }
   }

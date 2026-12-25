@@ -202,3 +202,14 @@ it("stays inside its limit, and lets go of the one shown longest ago", async () 
   await get(card("d"), covers);
   expect([...disk.keys()]).toEqual(["a.v1.10.jpg", "c.v1.10.jpg", "d.v1.10.jpg"]);
 });
+
+it("deletes no more than it has to when three come at once", async () => {
+  const slow = { ...files, remove: (name: string) => new Promise<void>((done) => setTimeout(() => done(void disk.delete(name)), 1)) };
+  const covers = createDiscoveryCovers({ files: slow, server, maxBytes: 90 });
+  for (const slug of ["a", "b", "c", "d", "e", "f"]) await get(card(slug), covers);
+  // Three times the size, so each has to push out several.
+  reply = () => new Response(new Uint8Array([0xff, 0xd8, ...Array<number>(26).fill(1), 0xff, 0xd9]));
+  for (const slug of ["x", "y", "z"]) covers.ask(card(slug), () => undefined);
+  await new Promise((done) => setTimeout(done, 40));
+  expect([...disk.keys()].map((name) => name[0])).toEqual(["x", "y", "z"]);
+});
