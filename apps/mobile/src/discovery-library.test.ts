@@ -177,6 +177,27 @@ describe("opening a Discovery", () => {
   });
 });
 
+describe("the photo on a card", () => {
+  const PHOTO = { kind: "photo", alt: { en: "A photo", vi: "Ảnh" }, credit: "NASA", license: "Public domain", sourceUrl: "https://example.org/photo" };
+
+  it("is the saved one, with no word to the server", async () => {
+    published = [{ version: "v1", discovery: sampleDiscovery("ball-lightning", { picture: PHOTO }) }, item("ice-circles")];
+    const library = start();
+    expect(await library.photo("ball-lightning")).toBeNull();
+    expect(asked).toEqual([]);
+    await open("ball-lightning", library);
+    online = false;
+    expect(await start().photo("ball-lightning")).toBe("file:///ball-lightning.v1.jpg");
+    disk.set("ball-lightning.v1.jpg", PICTURE.slice(0, 3));
+    expect(await start().photo("ball-lightning")).toBeNull();
+  });
+
+  it("is never our own drawing, which gives the guess away", async () => {
+    await open("ice-circles");
+    expect(await start().photo("ice-circles")).toBeNull();
+  });
+});
+
 describe("files that are cut short or make no sense", () => {
   it("count as not saved, and are replaced", async () => {
     await open("ball-lightning");
