@@ -4,11 +4,12 @@ import {
   TOPICS,
   getTopicBySlug,
   summarizeTopic,
+  type Category,
   type Locale,
   type TopicSummary,
 } from "@wonderlab/shared";
 import { useFocusEffect } from "expo-router";
-import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ComponentRef } from "react";
 import { FlatList, Pressable, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
@@ -17,6 +18,7 @@ import {
   applyDiscoverFilters,
   countTopicsByCategory,
   filterDiscoveries,
+  hasActiveFilters,
   pickSurpriseTopic,
   prepareCards,
   prepareSearch,
@@ -26,13 +28,16 @@ import {
 } from "../../discover-filters.ts";
 import type { LibraryState, ListedDiscovery } from "../../discovery-library.ts";
 import { DiscoveryCard, Unreachable } from "../../discovery-parts.tsx";
+import { DiscoveryShelf, shelfKey } from "../../discovery-shelf.tsx";
+import { focusOn } from "../../focus.ts";
 import { GRID_GAP } from "../../grid.ts";
 import { Icon } from "../../icon.tsx";
-import { createOnScreen, type OnScreen } from "../../on-screen.ts";
-import { Pager, SectionTabs, WordTabs } from "../../page-parts.tsx";
-import { pageOf } from "../../pages.ts";
+import { createAwaited, createOnScreen, type Awaited, type OnScreen } from "../../on-screen.ts";
+import { Pager, SectionTabs, ShowMore, WordTabs } from "../../page-parts.tsx";
+import { pageOf, rowsOf, upTo } from "../../pages.ts";
 import { PictureCard, PictureGrid } from "../../picture.tsx";
 import { starsWon } from "../../progress.ts";
+import { shelvesFor, type Shelf } from "../../shelves.ts";
 import { fullPassport } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Art, Button, Card, Emoji, Heading, Mark, Stars, Title, Txt, styles } from "../../ui.tsx";
@@ -43,17 +48,31 @@ import { openArticle, openDiscovery, openPlay, useIsOpen } from "../../wonder-ca
 import { getWonder } from "../../wonders.ts";
 
 const PAGE_SIZE = 10;
+// Discoveries are many, so their list grows by this many in place of turning pages.
+const MORE_SIZE = 20;
 
 type Section = "play" | "discoveries";
+// `index` is the page of Play, and how often the Discoveries have grown.
 type Looking = { readonly query: string; readonly category: CategoryFilter; readonly index: number };
 const EVERYTHING: Looking = { query: "", category: "all", index: 0 };
 
-type Entry = { readonly kind: "topic"; readonly topic: TopicSummary } | { readonly kind: "discovery"; readonly card: ListedDiscovery };
+type Row =
+  | { readonly kind: "topics"; readonly topics: readonly TopicSummary[] }
+  | { readonly kind: "discoveries"; readonly cards: readonly ListedDiscovery[] }
+  | { readonly kind: "shelf"; readonly shelf: Shelf<ListedDiscovery> };
+
+function keyOf(row: Row): string {
+  if (row.kind === "shelf") return shelfKey(row.shelf.category);
+  return (row.kind === "topics" ? row.topics : row.cards)[0]?.slug ?? "";
+}
+
+type Shelves = { readonly cards: readonly ListedDiscovery[]; readonly day: number; readonly offline: boolean; readonly list: readonly Shelf<ListedDiscovery>[] };
 
 // Two lists to search or browse. Play has every topic in the app: a tap on one
 // with a wonder plays it, and Read along the bottom of its card opens its
 // article. The rest open their article. Discoveries come from the server, which
-// is asked only on that tab.
+// is asked only on that tab. They start as shelves, one for each category, and
+// become one list with a search or a category.
 export default function BrowseScreen() {
   const { state, locale, theme, day } = useApp();
   const { level } = state.prefs;
@@ -62,13 +81,14 @@ export default function BrowseScreen() {
   const [looking, setLooking] = useState<Readonly<Record<Section, Looking>>>({ play: EVERYTHING, discoveries: EVERYTHING });
   const { query, category, index } = looking[section];
   const look = (change: Partial<Looking>) => setLooking({ ...looking, [section]: { query, category, index: 0, ...change } });
-  const list = useRef<FlatList<Entry>>(null);
+  const list = useRef<FlatList<Row>>(null);
   const headerHeight = useRef(0);
   const isOpen = useIsOpen();
   const [seen] = useState(createOnScreen);
+  const [awaited] = useState(createAwaited);
   // A list may not get another one of these while it is on the screen.
-  const [onSeen] = useState(() => ({ viewableItems }: { viewableItems: readonly { readonly item: Entry }[] }) => {
-    seen.set(viewableItems.flatMap(({ item }) => (item.kind === "discovery" ? [item.card.slug] : [])));
+  const [onSeen] = useState(() => ({ viewableItems }: { viewableItems: readonly { readonly item: Row }[] }) => {
+    seen.set(viewableItems.flatMap(({ item }) => (item.kind === "discoveries" ? item.cards.map((card) => card.slug) : [keyOf(item)])));
   });
   const { cell, columns } = useGrid(118, 2);
   // Alone in its row, a card lays its picture beside its words.
@@ -115,18 +135,39 @@ export default function BrowseScreen() {
   const counts = useMemo(() => countTopicsByCategory(section === "play" ? all : cards), [section, all, cards]);
   const canRead = (card: ListedDiscovery) => !offline || saved.has(card.slug);
   const daily = cards[day % cards.length];
+  const shelved = section === "discoveries" && !hasActiveFilters(looking.discoveries);
   // Today's Discovery stands above the others, so its photo is not drawn twice.
-  const today = section === "discoveries" && query === "" && category === "all" && daily && canRead(daily) ? daily : null;
-  const visible = useMemo<readonly Entry[]>(
-    () => (section === "play" ? topics.map((topic) => ({ kind: "topic", topic })) : found.flatMap((card) => (card === today ? [] : [{ kind: "discovery", card }]))),
-    [section, topics, found, today],
-  );
-  const total = visible.length + (today ? 1 : 0);
-  // Only whole rows, so no page but the last ends in a gap.
-  const page = pageOf(visible, index, PAGE_SIZE - (PAGE_SIZE % columns));
+  const today = shelved && daily && canRead(daily) ? daily : null;
+  // The shelves keep their order until a new day or a new list. If a card moved
+  // as soon as it was opened, a reader would come back to another shelf.
+  const [shelves, setShelves] = useState<Shelves | null>(null);
+  if (shelves?.cards !== cards || shelves.day !== day || shelves.offline !== offline) {
+    const waits = (card: ListedDiscovery) => (offline ? !saved.has(card.slug) : library.opened.has(card.slug));
+    setShelves({ cards, day, offline, list: shelvesFor(cards, { day, waits, without: daily && canRead(daily) ? daily : null }) });
+  }
+  // Only whole rows, so nothing but the end of a list ends in a gap.
+  const whole = (size: number) => size - (size % columns);
+  const page = pageOf(topics, looking.play.index, whole(PAGE_SIZE));
+  const shown = upTo(found, looking.discoveries.index, whole(MORE_SIZE));
+  const rows: readonly Row[] =
+    section === "play"
+      ? rowsOf(page.items, columns).map((topics) => ({ kind: "topics", topics }))
+      : shelved
+        ? (shelves?.list ?? []).map((shelf) => ({ kind: "shelf", shelf }))
+        : rowsOf(shown, columns).map((cards) => ({ kind: "discoveries", cards }));
+  const total = section === "play" ? topics.length : found.length;
   const turn = (next: number) => {
     look({ index: next });
     list.current?.scrollToOffset({ offset: headerHeight.current, animated: false });
+  };
+  const showMore = () => {
+    awaited.expect(found[shown.length]?.slug);
+    look({ index: index + 1 });
+  };
+  const showAll = (chosen: Category) => {
+    awaited.expect(found.find((card) => card.category === chosen)?.slug);
+    look({ category: chosen });
+    list.current?.scrollToOffset({ offset: 0, animated: false });
   };
   const surprise = () => {
     if (section === "discoveries") {
@@ -148,12 +189,9 @@ export default function BrowseScreen() {
     <SafeAreaView edges={["top"]} style={{ flex: 1, backgroundColor: theme.palette.paper }}>
       <FlatList
         ref={list}
-        key={columns}
         testID="screen-browse"
-        data={opened ? page.items : []}
-        keyExtractor={(entry) => (entry.kind === "topic" ? entry.topic.slug : entry.card.slug)}
-        numColumns={columns}
-        {...(columns > 1 ? { columnWrapperStyle: { gap: GRID_GAP } } : {})}
+        data={opened ? rows : []}
+        keyExtractor={keyOf}
         initialNumToRender={4}
         onViewableItemsChanged={onSeen}
         viewabilityConfig={SEEN}
@@ -161,7 +199,15 @@ export default function BrowseScreen() {
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={[styles.screen, { gap: GRID_GAP }]}
         renderItem={({ item }) =>
-          item.kind === "topic" ? <TopicCard topic={item.topic} locked={!isOpen(item.topic.slug)} width={width} /> : <ListedCard card={item.card} saved={saved.has(item.card.slug)} width={width} seen={seen} />
+          item.kind === "shelf" ? (
+            <DiscoveryShelf shelf={item.shelf} saved={saved} seen={seen} onAll={() => showAll(item.shelf.category)} />
+          ) : (
+            <View style={columns > 1 ? { flexDirection: "row", gap: GRID_GAP } : null}>
+              {item.kind === "topics"
+                ? item.topics.map((topic) => <TopicCard key={topic.slug} topic={topic} locked={!isOpen(topic.slug)} width={width} />)
+                : item.cards.map((card) => <ListedCard key={card.slug} card={card} saved={saved.has(card.slug)} width={width} seen={seen} awaited={awaited} />)}
+            </View>
+          )
         }
         ListHeaderComponent={
           <View style={{ gap: SPACE.md }} onLayout={(event) => (headerHeight.current = event.nativeEvent.layout.height)}>
@@ -204,14 +250,19 @@ export default function BrowseScreen() {
                   <View testID="discovery-today" style={{ gap: SPACE.sm }}>
                     <Heading size={22}>{t.discoveryToday}</Heading>
                     <DiscoveryCard testID="discovery-today-card" card={today} saved={saved.has(today.slug)} onScreen />
-                    {visible.length > 0 ? <Heading size={22}>{t.discoveryMore}</Heading> : null}
                   </View>
                 ) : null}
               </>
             )}
           </View>
         }
-        ListFooterComponent={opened ? <Pager testID="browse-pages" page={page} onTurn={turn} /> : undefined}
+        ListFooterComponent={
+          !opened || shelved ? undefined : section === "play" ? (
+            <Pager testID="browse-pages" page={page} onTurn={turn} />
+          ) : (
+            <ShowMore testID="browse-more" shown={shown.length} total={total} step={whole(MORE_SIZE)} onMore={showMore} />
+          )
+        }
         ListEmptyComponent={
           opened && !empty && total === 0 ? (
             <Card testID="topic-list-empty" style={{ alignItems: "center" }}>
@@ -229,9 +280,13 @@ export default function BrowseScreen() {
 // A card that only flies past in a quick scroll does not count.
 const SEEN = { itemVisiblePercentThreshold: 10, minimumViewTime: 150 };
 
-function ListedCard({ card, saved, width, seen }: { card: ListedDiscovery; saved: boolean; width: number | undefined; seen: OnScreen }) {
+function ListedCard({ card, saved, width, seen, awaited }: { card: ListedDiscovery; saved: boolean; width: number | undefined; seen: OnScreen; awaited: Awaited }) {
   const onScreen = useSyncExternalStore(seen.subscribe, () => seen.has(card.slug));
-  return <DiscoveryCard card={card} saved={saved} width={width} onScreen={onScreen} />;
+  const face = useRef<ComponentRef<typeof View>>(null);
+  useEffect(() => {
+    if (awaited.take(card.slug) && face.current) focusOn(face.current);
+  }, [awaited, card.slug]);
+  return <DiscoveryCard card={card} saved={saved} width={width} onScreen={onScreen} face={face} />;
 }
 
 const NO_CARDS: readonly ListedDiscovery[] = [];

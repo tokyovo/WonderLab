@@ -260,6 +260,10 @@ describe("space on the phone", () => {
     await open("stone-tracks", library);
     expect(library.getState().saved).toEqual(new Set(["ball-lightning", "stone-tracks"]));
     expect([...disk.keys()].some((name) => name.startsWith("ice-circles"))).toBe(false);
+    // It was still opened, now and the next time the app starts.
+    const later = start(room);
+    await later.refresh();
+    for (const each of [library, later]) expect(each.getState().opened).toEqual(new Set(["ball-lightning", "ice-circles", "stone-tracks"]));
   });
 
   it("still shows everything when the phone is full", async () => {
