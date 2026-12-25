@@ -1,0 +1,188 @@
+{
+  "slug": "why-the-saola-is-so-rare",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🌿",
+  "title": {
+    "en": "The Asian Unicorn Has Two Horns",
+    "vi": "Kỳ lân châu Á có hai sừng"
+  },
+  "hook": {
+    "en": "A big animal hid in the forest until 1992. Is it still there today?",
+    "vi": "Một loài thú lớn ẩn mình trong rừng đến tận năm 1992. Nay nó còn ở đó không?"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a brown saola with two long horns and white marks on its face, standing by a stream in a misty forest.",
+      "vi": "Tranh vẽ một con sao la lông nâu, có hai sừng dài và những vệt trắng trên mặt, đứng bên suối trong khu rừng mờ sương."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "People have looked for the saola for over 30 years. How often did forest cameras catch one?",
+      "vi": "Người ta tìm sao la đã hơn 30 năm. Máy ảnh đặt trong rừng chụp được nó mấy lần?"
+    },
+    "choices": [
+      {
+        "en": "About five times",
+        "vi": "Khoảng năm lần"
+      },
+      {
+        "en": "About five hundred times",
+        "vi": "Khoảng năm trăm lần"
+      },
+      {
+        "en": "Nearly every week",
+        "vi": "Gần như tuần nào cũng có"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Only about five camera records are known, and the last one is from 2013.",
+      "vi": "Chỉ có khoảng năm lần được ghi nhận, và lần gần nhất là vào năm 2013."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The saola lives in the forests of Vietnam and Laos. It has brown fur, white marks on its face and two long horns. It looks like an antelope, but cows and buffalo are closer family.\n\nScientists first heard of it in 1992. The last photo of a wild one is from 2013!\n\nOne big danger is wire traps. People hide them to catch other animals, but a saola can step in too. Helpers take many traps away. Other helpers are still looking for saolas.",
+      "explorer": "In May 1992, a team was exploring Vũ Quang forest in Vietnam. In hunters' homes, they saw long, sharp horns that matched no animal they knew. The horns belonged to the saola. Finding such a large animal so late in history amazed scientists everywhere.\n\nThe saola lives only in the Annamite Mountains, along the border of Vietnam and Laos. Its wet, steep forests are hard to search. But hiding well did not keep it safe. Hunters set wire snares for wild pigs and deer, and the snares catch any animal that walks by. Forests have been cut and broken up as well.\n\nIs it still alive? Nobody can say for sure. Searchers in Laos use two clever helpers: dogs that sniff out animal droppings, and a kit that tests the droppings for saola DNA in about two hours.",
+      "adult": "Few large animals are as poorly known as the saola. Science met it in 1992, through horns kept in hunters' homes. Since then, cameras in the forest have recorded it about five times, most recently in September 2013 in central Vietnam. More than 20 were caught alive in the 1990s, but none could be kept alive for long.\n\nIt was probably never common. DNA from 26 old specimens suggests a slow decline that began around the last Ice Age. For 10,000 years, the number of animals passing on their genes seems to have stayed below 5,000. People then made things much worse. Demand for wild meat and traditional medicine filled the forests with wire snares from the 1990s on. Most were meant for other animals, but a snare does not choose. Lost forest added to the damage.\n\nEstimates of how many are left are only educated guesses. Some say fewer than 100, others no more than 50, and the true number could be zero. A team walking the forests of Laos tested 478 samples of dung in early 2026. None came from a saola. They keep going, because an animal this rare is easy to miss.",
+      "deep_dive": "The saola looks like an antelope, and its scientific name, Pseudoryx, means something like \"false oryx.\" DNA told another story. It belongs with cattle and buffalo, on a branch that split off more than ten million years ago and has no other living member. If it is lost, that whole branch goes with it.\n\nIn 2025, a team from Denmark, Vietnam and other countries published complete genomes of 26 saolas, taken from remains kept in hunters' households. They found two groups, a northern and a southern one, which went their own ways at least 5,000 years ago, and perhaps as many as 20,000. Both shrank for thousands of years and lost genetic variety along the way. Luckily, they did not lose the same parts. Animals from the two groups could, in theory, make up for each other's gaps.\n\nThat matters for the rescue plan. The team's models give the species a decent chance if at least a dozen saolas, best of all from both groups, could start a breeding program. No saola lives in captivity today, and earlier captives did not survive long. So experts want to study any animal they find before trying to catch it, and they are practicing on a more common neighbor, the large-antlered muntjac.\n\nFirst, someone has to find one. Those who study the species do not agree on how much hope is left. A 2021 review concluded that a few animals probably survive, scattered very thinly. One leading expert puts the total at no more than 50. Such scattered animals may never meet a mate, so numbers could keep falling even if every snare disappeared. A senior author of the genome study says he is not very hopeful. The genome helps here as well: with the full sequence known, traces of saola DNA are easier to recognize in soil, in water, and even in blood sucked up by leeches."
+    },
+    "vi": {
+      "kids": "Sao la sống trong rừng ở Việt Nam và Lào. Nó có bộ lông nâu, những vệt trắng trên mặt và hai chiếc sừng dài. Nhìn nó giống linh dương, nhưng họ hàng gần của nó lại là bò và trâu.\n\nĐến năm 1992, các nhà khoa học mới biết có loài này. Bức ảnh gần đây nhất chụp sao la trong rừng là từ năm 2013!\n\nMột mối nguy lớn là bẫy dây. Người ta giấu bẫy để bắt con vật khác, nhưng sao la cũng có thể giẫm phải. Nhiều người đang đi gỡ bẫy. Nhiều người khác vẫn đang đi tìm sao la.",
+      "explorer": "Tháng 5 năm 1992, một đoàn khảo sát vào rừng Vũ Quang ở Hà Tĩnh. Trong nhà các thợ săn, họ thấy những cặp sừng dài và nhọn, không giống loài thú nào họ từng biết. Đó là sừng sao la. Cả giới khoa học kinh ngạc, vì không ai nghĩ đến lúc ấy vẫn còn tìm ra một loài thú lớn như vậy.\n\nSao la chỉ sống ở dãy Trường Sơn, dọc biên giới Việt Nam và Lào. Rừng ở đây ẩm ướt, dốc và rất khó tìm kiếm. Nhưng ẩn mình giỏi cũng không giúp nó được an toàn. Thợ săn đặt bẫy dây để bắt lợn rừng và hươu nai, mà bẫy thì bắt bất cứ con vật nào đi qua. Rừng cũng bị chặt phá và chia cắt.\n\nSao la có còn không? Chưa ai dám chắc. Những người tìm kiếm ở Lào có hai trợ thủ đắc lực: chó nghiệp vụ biết đánh hơi phân thú rừng, và bộ dụng cụ xét nghiệm phân, cho biết có ADN của sao la hay không trong khoảng hai giờ.",
+      "adult": "Hiếm có loài thú lớn nào mà con người lại biết ít như sao la. Giới khoa học biết đến nó năm 1992, qua những cặp sừng treo trong nhà thợ săn. Từ đó đến nay, máy ảnh đặt trong rừng chỉ ghi được nó khoảng năm lần, gần đây nhất là tháng 9 năm 2013 ở miền Trung Việt Nam. Hơn 20 con từng bị bắt sống trong những năm 1990, nhưng không con nào sống được lâu.\n\nCó lẽ sao la chưa bao giờ đông. ADN từ 26 mẫu vật cũ cho thấy loài này đã giảm dần từ kỷ băng hà cuối cùng. Suốt 10.000 năm qua, số cá thể truyền lại gen cho đời sau có lẽ luôn dưới 5.000. Rồi con người khiến tình hình tệ đi nhiều. Nhu cầu về thịt rừng và thuốc cổ truyền khiến bẫy dây giăng khắp các khu rừng từ những năm 1990. Phần lớn bẫy nhằm bắt loài khác, nhưng chiếc bẫy không biết lựa chọn. Rừng bị mất càng làm thiệt hại nặng thêm.\n\nSố sao la còn lại chỉ là ước đoán của các chuyên gia. Có người cho là dưới 100 con, có người cho là không quá 50, và con số thật có thể là không còn con nào. Đầu năm 2026, một nhóm đi bộ tìm kiếm trong rừng ở Lào đã xét nghiệm 478 mẫu phân. Không mẫu nào là của sao la. Họ vẫn tiếp tục, vì một loài hiếm đến thế rất dễ bị bỏ sót.",
+      "deep_dive": "Sao la trông giống linh dương, và tên khoa học Pseudoryx của nó có nghĩa gần như \"linh dương sừng thẳng giả\". Nhưng ADN lại kể một câu chuyện khác. Sao la cùng nhóm với bò và trâu, nằm trên một nhánh đã tách ra từ hơn mười triệu năm trước và không còn thành viên nào khác còn sống. Mất sao la là mất cả nhánh ấy.\n\nNăm 2025, một nhóm nhà khoa học Đan Mạch, Việt Nam và nhiều nước khác công bố bộ gen đầy đủ của 26 cá thể sao la, lấy từ những phần di vật còn giữ trong nhà thợ săn. Họ phát hiện hai quần thể, một ở phía bắc và một ở phía nam, đã tách nhau từ 5.000 đến 20.000 năm trước. Cả hai đều thu nhỏ dần qua hàng nghìn năm và mất bớt sự đa dạng di truyền. May thay, phần bị mất ở mỗi bên không giống nhau. Về lý thuyết, cá thể của hai quần thể có thể bù đắp chỗ thiếu cho nhau.\n\nĐiều này rất quan trọng với kế hoạch cứu loài. Theo mô hình của nhóm, sao la có cơ hội tồn tại khá tốt nếu có ít nhất mười hai con, tốt nhất là từ cả hai quần thể, để bắt đầu một chương trình nhân nuôi bảo tồn. Hiện không có con sao la nào được nuôi nhốt, và những con từng bị nuôi nhốt đều không sống lâu. Vì vậy, các chuyên gia muốn nghiên cứu kỹ con vật tìm được rồi mới tính chuyện bắt, và đang tập trước với một loài hàng xóm còn nhiều hơn là mang lớn.\n\nNhưng trước hết phải tìm thấy đã. Những người nghiên cứu loài này không thống nhất về việc còn bao nhiêu hy vọng. Một bản đánh giá năm 2021 kết luận rằng có lẽ vẫn còn vài con, sống rải rác rất thưa. Một chuyên gia hàng đầu ước tính tổng cộng không quá 50 con. Sống rải rác như thế, chúng có thể không bao giờ gặp được bạn tình, nên số lượng vẫn có thể giảm dù mọi chiếc bẫy đều biến mất. Một tác giả chính của nghiên cứu bộ gen nói rằng ông không lạc quan lắm. Bộ gen cũng giúp ích ở khâu tìm kiếm: khi đã biết toàn bộ trình tự, người ta dễ nhận ra dấu vết ADN của sao la hơn, trong đất, trong nước, và cả trong máu mà con vắt đã hút."
+    }
+  },
+  "didYouKnow": {
+    "en": "Two spaniels named Normal and Bertie help to search for the saola in Laos. They sniff out animal droppings, and then people test them for saola DNA.",
+    "vi": "Hai chú chó săn tên Normal và Bertie đang giúp tìm sao la ở Lào. Chúng đánh hơi để tìm phân thú rừng, rồi con người kiểm tra xem có ADN của sao la hay không."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "snare",
+        "vi": "bẫy dây"
+      },
+      "meaning": {
+        "en": "A loop of wire that tightens around an animal that steps into it.",
+        "vi": "Vòng dây thít chặt lại khi con vật bước vào."
+      }
+    },
+    {
+      "term": {
+        "en": "camera trap",
+        "vi": "bẫy ảnh"
+      },
+      "meaning": {
+        "en": "A camera left in the wild that takes a picture when something moves.",
+        "vi": "Máy ảnh đặt ngoài thiên nhiên, tự chụp khi có vật chuyển động."
+      }
+    },
+    {
+      "term": {
+        "en": "genome",
+        "vi": "bộ gen"
+      },
+      "meaning": {
+        "en": "The complete set of DNA instructions of a living thing.",
+        "vi": "Toàn bộ thông tin di truyền ADN của một sinh vật."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which animals are closer family of the saola?",
+        "vi": "Loài nào là họ hàng gần của sao la?"
+      },
+      "choices": [
+        {
+          "en": "Horses and zebras",
+          "vi": "Ngựa và ngựa vằn"
+        },
+        {
+          "en": "Goats and sheep",
+          "vi": "Dê và cừu"
+        },
+        {
+          "en": "Cows and buffalo",
+          "vi": "Bò và trâu"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The saola looks like an antelope, but its DNA puts it with cattle and buffalo.",
+        "vi": "Sao la trông giống linh dương, nhưng ADN cho thấy nó cùng nhóm với bò và trâu."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are wire traps dangerous for the saola?",
+        "vi": "Vì sao bẫy dây nguy hiểm với sao la?"
+      },
+      "choices": [
+        {
+          "en": "They scare its food away",
+          "vi": "Chúng làm thức ăn của nó sợ chạy mất"
+        },
+        {
+          "en": "It can step in by mistake",
+          "vi": "Nó có thể vô tình giẫm phải"
+        },
+        {
+          "en": "They make loud noises at night",
+          "vi": "Chúng kêu rất to vào ban đêm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A wire trap cannot choose what it catches. It holds any animal that steps in.",
+        "vi": "Bẫy dây không chọn được con vật nào. Con nào giẫm vào cũng bị giữ lại."
+      }
+    }
+  ],
+  "related": [
+    "son-doong-cave-jungle",
+    "what-dna-does",
+    "how-evolution-works",
+    "why-dinosaurs-disappeared"
+  ],
+  "sources": [
+    {
+      "title": "University of Copenhagen: Saving the Asian unicorn",
+      "url": "https://www.ku.dk/news/all-news/saving-the-asian-unicorn-if-it-still-exists"
+    },
+    {
+      "title": "Vietnam National University: Research on the saola",
+      "url": "https://en.vnu.edu.vn/vietnamese-science-makes-its-mark-in-cell-journal-with-research-on-the-saola-the-asian-unicorn-post36510.html"
+    },
+    {
+      "title": "Mongabay: To track a unicorn",
+      "url": "https://news.mongabay.com/2025/09/to-track-a-unicorn-laos-team-goes-all-out-to-find-the-last-saolas/"
+    },
+    {
+      "title": "Saola Foundation: Survey progress, June 2026",
+      "url": "https://www.saolafoundation.org/saola-tracks-june-26-2026-survey-progress-our-exciting-next-seminar-the-unusual-tale-of-the-kha-nyou-and-a-lao-youth-opportunity/"
+    },
+    {
+      "title": "BBC Wildlife: The saola",
+      "url": "https://www.discoverwildlife.com/animal-facts/saola-annamite-mountains-vietnam-laos"
+    },
+    {
+      "title": "Cell: Genomes of critically endangered saola",
+      "url": "https://evolution.zju.edu.cn/upload/20251230/e2ca1735546a4830bf09497ddf297b0e.pdf"
+    },
+    {
+      "title": "VnExpress: Gần 30 năm tìm kiếm sao la",
+      "url": "https://vnexpress.net/gan-30-nam-tim-kiem-sao-la-4107281.html"
+    },
+    {
+      "title": "Wikipedia: Saola",
+      "url": "https://en.wikipedia.org/wiki/Saola"
+    }
+  ]
+}

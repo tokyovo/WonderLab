@@ -1,0 +1,179 @@
+{
+  "slug": "how-bats-see-with-sound",
+  "category": "nature",
+  "color": "night",
+  "icon": "🦇",
+  "title": {
+    "en": "Shouting in the Dark",
+    "vi": "Tiếng hét giữa đêm đen"
+  },
+  "hook": {
+    "en": "A bat can catch a mosquito in total darkness. Its secret is a very loud voice.",
+    "vi": "Dơi bắt được muỗi trong bóng tối mịt mùng. Bí quyết là một giọng hét rất to."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A bat with wide, thin wings flies up to a pale flower at night.",
+      "vi": "Một con dơi dang rộng đôi cánh mỏng, bay đến bên bông hoa màu nhạt giữa đêm."
+    },
+    "credit": "U.S. Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Choeronycteris_mexicana,_Mexican_long-tongued_bat_(7371567444)_2.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A little brown bat hunts close to your head at night. You hear nothing. How loud is its voice really?",
+      "vi": "Ban đêm, một con dơi nâu nhỏ săn mồi ngay gần đầu bạn. Bạn không nghe thấy gì. Thật ra nó kêu to cỡ nào?"
+    },
+    "choices": [
+      {
+        "en": "It makes no sound at all",
+        "vi": "Nó không hề kêu"
+      },
+      {
+        "en": "As soft as a whisper",
+        "vi": "Khẽ như tiếng thì thầm"
+      },
+      {
+        "en": "Louder than a smoke alarm",
+        "vi": "To hơn cả chuông báo cháy"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It can be louder than a smoke alarm right by your ear! The sound is just too high for people to hear.",
+      "vi": "Nó có thể to hơn cả chuông báo cháy đặt sát tai! Chỉ là âm thanh ấy cao quá nên tai người không nghe được."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "At night, a flying bat shouts and shouts. You cannot hear it. The sound is too high for your ears. But some bats are louder than a smoke alarm!\n\nThe shout hits a moth and bounces back. That is an echo. The echo tells the bat where the moth is and how big it is.\n\nBats are not blind. Their eyes work in very dim light. When there is no light at all, they listen their way around.",
+      "explorer": "Most hunting bats make sound with the voice box, just as you do. They send it out through the mouth or, in some species, through the nose. The sound is ultrasound, which means that it is too high for human ears.\n\nWhen the call hits something, an echo comes back. A quick echo means that the thing is near. A late echo means that it is far. The bat has two ears, so it can also tell left from right.\n\nWhile searching, a bat calls about 10 to 20 times a second. Once it finds an insect, it calls faster and faster, up to 200 times a second. Scientists call this the feeding buzz. Then, gulp!\n\nInsects are not helpless. Some moths can hear bats coming. They turn away, or fly in zigzags and loops. The hunt becomes a game of sound, played in the dark.",
+      "adult": "Finding your way by echoes is called echolocation. For a bat, the hard part is hearing. Echoes from an insect are faint, so the call must be very loud, yet the bat must not deafen itself. Calls have been measured at 120 decibels and more, louder than a smoke alarm next to your ear.\n\nThe bat's answer is a tiny muscle in the middle ear. It tightens about six thousandths of a second before the voice box starts, and turns the hearing down. Moments later it lets go, just in time. An echo from an insect one meter away needs only about six thousandths of a second to get back.\n\nCalling fast has a price. Each new call makes the bat drop the echoes of the last one. With a tenth of a second between calls, it can notice things up to about 17 meters away. With calls packed into the feeding buzz, it senses less than one meter ahead, but its picture of the target is always fresh.\n\nPeople took a long time to work this out. In the late 1700s, Lazzaro Spallanzani in Italy found that bats do not need sight to fly at night, and Louis Jurine in Switzerland concluded that they need their hearing. Much later, Donald Griffin and Robert Galambos were the first to prove how it works. By 1944, Griffin had given echolocation its name.",
+      "deep_dive": "A bat measures distance with time. Sound travels about 34 centimeters in a thousandth of a second, so a delay of six milliseconds places an insect roughly one meter away. In the bat's midbrain, some nerve cells answer a sound with only one or two impulses, which marks its arrival very precisely. Higher up, in the auditory cortex, there are neurons that respond only to a call together with an echo after a certain delay.\n\nBats use two main kinds of call. A sweeping call slides from high to low in a few milliseconds. Because it covers many pitches, it gives sharp timing and detail, which suits hunting among leaves. Its energy is spread thin, however, so its range is short. The other kind holds one steady note for longer. It reaches farther and is good at revealing movement.\n\nHorseshoe bats are experts with the steady note. When a bat flies toward something, the echo comes back higher, like a siren coming closer. This is the Doppler effect. The bat lowers its next call so that the echo lands on the pitch that it hears best. In the greater horseshoe bat that is about 83 kilohertz, and an enlarged stretch of the inner ear is devoted to it. On that steady background, the beating wings of an insect stand out as a flicker.\n\nNot every bat calls like this. Most fruit bats do not, although some of them click with their tongues, and a few make clicks with their wings.\n\nHow echolocation began is still debated. It may have evolved once and later been lost in the ancestors of fruit bats, or it may have appeared at least twice.\n\nThe struggle with insects also continues. Some bats \"whisper\" so that moths do not notice them. The spotted bat calls so low that moths cannot hear it, while people with good ears sometimes can."
+    },
+    "vi": {
+      "kids": "Ban đêm, dơi vừa bay vừa hét liên tục. Bạn không nghe thấy đâu, vì âm thanh ấy cao quá, tai người không bắt được. Vậy mà có loài dơi hét to hơn cả chuông báo cháy!\n\nTiếng hét chạm vào con bướm đêm rồi dội lại. Đó là tiếng vang. Nhờ tiếng vang, dơi biết bướm đang ở đâu và to chừng nào.\n\nDơi không mù. Mắt nó nhìn được cả khi trời rất tối. Còn lúc không có chút ánh sáng nào, nó dùng tai để dò đường.",
+      "explorer": "Phần lớn dơi săn mồi phát ra âm thanh từ thanh quản, giống như bạn khi nói. Âm thanh thoát ra qua miệng, còn ở một số loài thì qua mũi. Đó là siêu âm, tức là âm cao đến mức tai người không nghe được.\n\nKhi chạm vào một vật, âm thanh dội lại thành tiếng vang. Tiếng vang về nhanh nghĩa là vật ở gần. Tiếng vang về chậm nghĩa là vật ở xa. Dơi có hai tai nên còn phân biệt được bên trái và bên phải.\n\nLúc đi tìm mồi, dơi kêu khoảng 10 đến 20 lần mỗi giây. Khi đã phát hiện côn trùng, nó kêu dồn dập hơn, có khi tới 200 lần mỗi giây, nghe như một tràng rung liền nhau. Rồi đớp!\n\nCôn trùng cũng không chịu ngồi yên. Có loài bướm đêm nghe được tiếng dơi đang tới. Chúng vội quay đầu, hoặc bay ngoằn ngoèo, lộn vòng để trốn. Thế là cuộc săn trở thành một trò đuổi bắt bằng âm thanh trong bóng tối.",
+      "adult": "Cách dò đường này gọi là định vị bằng tiếng vang. Với dơi, khó nhất là khâu nghe. Tiếng vang từ một con côn trùng rất yếu, nên tiếng kêu phải thật to, nhưng dơi lại không được tự làm mình điếc tai. Người ta từng đo được những tiếng kêu 120 decibel và hơn thế, to hơn chuông báo cháy đặt sát tai.\n\nDơi giải quyết bằng một cơ bé xíu trong tai giữa. Cơ này co lại khoảng sáu phần nghìn giây trước khi thanh quản hoạt động, giống như vặn nhỏ âm lượng. Ngay sau đó nó giãn ra, vừa kịp lúc. Tiếng vang từ một con côn trùng cách một mét chỉ mất khoảng sáu phần nghìn giây để quay về.\n\nKêu nhanh cũng có cái giá của nó. Hễ kêu tiếng mới, dơi lại phải bỏ dở việc nghe tiếng vang của lần trước. Nếu cứ một phần mười giây kêu một lần, nó nhận ra được những vật cách tới khoảng 17 mét. Khi kêu dồn dập lúc bắt mồi, nó chỉ dò được chưa đầy một mét phía trước, nhưng bù lại, thông tin về con mồi luôn mới.\n\nPhải rất lâu người ta mới hiểu ra chuyện này. Cuối thế kỷ 18, Lazzaro Spallanzani ở Ý nhận thấy dơi không cần nhìn mà vẫn bay được ban đêm, còn Louis Jurine ở Thụy Sĩ kết luận rằng chúng cần thính giác. Mãi về sau, Donald Griffin và Robert Galambos mới là những người đầu tiên chứng minh được cách dơi dò đường. Đến năm 1944, Griffin đã đặt tên cho khả năng này.",
+      "deep_dive": "Dơi đo khoảng cách bằng thời gian. Trong một phần nghìn giây, âm thanh đi được khoảng 34 xentimét. Vì thế, nếu tiếng vang về sau sáu mili giây thì con côn trùng ở cách chừng một mét. Ở não giữa của dơi, có những tế bào thần kinh chỉ đáp lại mỗi âm thanh bằng một hai xung, nhờ đó đánh dấu rất chính xác lúc âm thanh đến nơi. Lên tới vỏ não thính giác, có những neuron chỉ hoạt động khi nhận được một tiếng kêu đi kèm tiếng vang sau một khoảng trễ nhất định.\n\nDơi có hai kiểu kêu chính. Kiểu thứ nhất là âm quét, trượt từ cao xuống thấp trong vài mili giây. Vì trải qua nhiều độ cao, nó giúp đo thời gian chính xác và cho nhiều chi tiết, hợp với việc săn mồi giữa cành lá. Nhưng năng lượng bị dàn mỏng nên âm không đi xa. Kiểu thứ hai là giữ một nốt đều trong thời gian dài hơn. Nó vươn xa hơn và giúp nhận ra chuyển động rất tốt.\n\nDơi lá mũi là bậc thầy của kiểu kêu một nốt. Khi dơi bay về phía một vật, tiếng vang dội về nghe cao hơn, giống như tiếng còi xe đang lại gần. Đó là hiệu ứng Doppler. Dơi bèn hạ thấp tiếng kêu kế tiếp để tiếng vang rơi đúng vào độ cao mà nó nghe rõ nhất. Ở dơi lá mũi lớn, độ cao ấy là khoảng 83 kilohertz, và hẳn một đoạn dài của tai trong được dành riêng cho nó. Trên nền âm đều đều ấy, nhịp đập cánh của côn trùng hiện lên như ánh đèn nhấp nháy.\n\nKhông phải loài dơi nào cũng kêu như vậy. Phần lớn dơi ăn quả thì không, dù một số biết tặc lưỡi để dò đường, và vài loài tạo tiếng lách cách bằng cánh.\n\nKhả năng này bắt đầu từ đâu thì vẫn còn tranh luận. Có thể nó chỉ xuất hiện một lần rồi mất đi ở tổ tiên của dơi ăn quả, hoặc đã xuất hiện ít nhất hai lần.\n\nCuộc đấu với côn trùng cũng chưa kết thúc. Có những loài dơi \"thì thầm\" để bướm đêm không hay biết. Loài dơi đốm Euderma maculatum thì kêu trầm đến mức bướm đêm không nghe thấy, trong khi người thính tai đôi khi lại nghe được."
+    }
+  },
+  "didYouKnow": {
+    "en": "Bats are not the only animals that find their way by echoes. Dolphins do it under water, and some swiftlets do it inside dark caves.",
+    "vi": "Không chỉ dơi mới dò đường bằng tiếng vang. Cá heo làm thế dưới nước, còn một số loài chim yến làm thế trong hang tối."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "echo",
+        "vi": "tiếng vang"
+      },
+      "meaning": {
+        "en": "A sound that bounces off something and comes back to you.",
+        "vi": "Âm thanh chạm vào một vật rồi dội lại."
+      }
+    },
+    {
+      "term": {
+        "en": "ultrasound",
+        "vi": "siêu âm"
+      },
+      "meaning": {
+        "en": "Sound that is too high for people to hear.",
+        "vi": "Âm cao đến mức tai người không nghe được."
+      }
+    },
+    {
+      "term": {
+        "en": "echolocation",
+        "vi": "định vị bằng tiếng vang"
+      },
+      "meaning": {
+        "en": "Finding out where things are by listening to echoes.",
+        "vi": "Cách nhận biết vị trí của mọi vật nhờ nghe tiếng vang."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What tells the bat where a moth is?",
+        "vi": "Nhờ đâu dơi biết bướm đêm ở chỗ nào?"
+      },
+      "choices": [
+        {
+          "en": "The echo of its own shout",
+          "vi": "Tiếng hét dội lại"
+        },
+        {
+          "en": "The light of the moon",
+          "vi": "Ánh sáng của mặt trăng"
+        },
+        {
+          "en": "The smell of the moth",
+          "vi": "Mùi của con bướm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The shout bounces off the moth. The bat listens to what comes back.",
+        "vi": "Tiếng hét chạm vào bướm rồi dội lại. Dơi lắng nghe âm thanh dội về ấy."
+      }
+    },
+    {
+      "question": {
+        "en": "Which of these is true about bats?",
+        "vi": "Điều nào sau đây đúng về dơi?"
+      },
+      "choices": [
+        {
+          "en": "They are blind",
+          "vi": "Dơi bị mù"
+        },
+        {
+          "en": "They can see in very dim light",
+          "vi": "Dơi nhìn được khi trời rất tối"
+        },
+        {
+          "en": "They hunt without making a sound",
+          "vi": "Dơi săn mồi trong im lặng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Bats have working eyes. Echoes help them when there is no light at all.",
+        "vi": "Mắt dơi vẫn nhìn được. Tiếng vang giúp chúng khi không có chút ánh sáng nào."
+      }
+    }
+  ],
+  "related": [
+    "how-whales-talk",
+    "how-you-hear",
+    "how-electric-eels-shock",
+    "how-music-makes-sound"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: How do bats echolocate?",
+      "url": "https://www.scientificamerican.com/article/how-do-bats-echolocate-an/"
+    },
+    {
+      "title": "Arizona State University: Echolocation",
+      "url": "https://askabiologist.asu.edu/echolocation"
+    },
+    {
+      "title": "U.S. National Park Service: Echolocation",
+      "url": "https://www.nps.gov/subjects/bats/echolocation.htm"
+    },
+    {
+      "title": "U.S. Geological Survey: Are bats blind?",
+      "url": "https://www.usgs.gov/faqs/are-bats-blind"
+    },
+    {
+      "title": "Wikipedia: Animal echolocation",
+      "url": "https://en.wikipedia.org/wiki/Animal_echolocation"
+    }
+  ]
+}

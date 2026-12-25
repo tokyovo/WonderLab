@@ -1,0 +1,184 @@
+{
+  "slug": "why-fingers-wrinkle-in-water",
+  "category": "human_body",
+  "color": "sky",
+  "icon": "🖐️",
+  "title": {
+    "en": "Why fingers wrinkle in water",
+    "vi": "Vì sao ngón tay nhăn khi ngâm nước?"
+  },
+  "hook": {
+    "en": "Your skin isn't soggy. Your nerves are giving an order.",
+    "vi": "Không phải da bị “nhũn” ra đâu. Dây thần kinh đang ra lệnh đấy!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a wet hand with wrinkled fingertips. Two close-ups show wide blood tubes under smooth skin, then narrow ones under wrinkled skin.",
+      "vi": "Hình vẽ một bàn tay ướt với những đầu ngón nhăn nheo. Hai ô phóng to cho thấy mạch máu to nằm dưới lớp da nhẵn, rồi mạch máu nhỏ lại nằm dưới lớp da nhăn."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What makes your fingertips wrinkle in the bath?",
+      "vi": "Điều gì làm đầu ngón tay bạn nhăn lại khi tắm lâu?"
+    },
+    "choices": [
+      {
+        "en": "Your nerves tell them to",
+        "vi": "Dây thần kinh ra lệnh cho chúng"
+      },
+      {
+        "en": "Your skin fills up with water, like a sponge",
+        "vi": "Da hút đầy nước như miếng bọt biển"
+      },
+      {
+        "en": "Soap makes your skin too big",
+        "vi": "Xà phòng làm da giãn rộng ra"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "When the nerve to a finger is cut, that finger stays smooth in water. So wrinkling is something your body does.",
+      "vi": "Nếu dây thần kinh tới ngón tay bị đứt, ngón đó ngâm nước vẫn nhẵn. Vậy nhăn da là việc do chính cơ thể làm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Stay in the bath for a while. Now look at your fingers. They look like raisins!\n\nWater did not make your skin too big. Your body did this. Nerves in your fingers send a message. Tiny blood tubes under the skin squeeze tight. The inside of your fingertip shrinks a little, so the skin on top folds.\n\nThe folds may help you hold wet things, like tyres that grip a wet road. Get dry, and your fingers go smooth again.",
+      "explorer": "Your arms, tummy and face can sit in the bath as long as you like and stay smooth. Only your hands and feet turn wrinkly, most of all the fingers and toes. Why just those?\n\nFor a long time people said the skin simply soaked up water and swelled. But doctors noticed something odd. When the nerve to a finger had been cut, that finger did not wrinkle at all. So the wrinkles are an action, run by the same automatic system that makes you sweat.\n\nHere is how it works. Nerves tell the blood vessels in the fingertip to get narrower. Less blood flows in, the soft pad shrinks a little, and the skin above is pulled into folds.\n\nWhat for? The folds look like the grooves on a tyre, which lead water away. In several tests, people with wrinkly fingers handled wet things better.",
+      "adult": "The everyday explanation, that skin soaks up water and swells, does not fit the evidence. Doctors have known since the 1930s that fingers do not wrinkle if the nerve supplying them is damaged. Wrinkling is run by the sympathetic nervous system, the part that also controls sweating. In 2003, researchers in Singapore measured blood flow and saw it drop sharply as the skin began to fold.\n\nThe likely sequence goes like this. Water enters the sweat ducts and changes the balance of salts in the skin. Nerves react, and the blood vessels in the fingertip narrow. The pad loses a little volume, and the skin above is drawn down into ridges and valleys.\n\nAn active response hints at a purpose. In 2013 a British team timed people moving marbles, some of them under water. Wrinkled fingers moved the wet ones about 12 percent faster and made no difference with dry ones. In a study of more than 500 museum visitors, wrinkled fingers needed less force to hold a wet object than smooth wet fingers did. A German team, however, tested 40 people in 2014 and found no advantage. The idea that wrinkles evolved as rain treads is attractive, but it is not settled.",
+      "deep_dive": "Wrinkling after a soak belongs to the hairless skin of the hands and feet. In water at about 40 degrees it can start after three or four minutes, while in cooler water it takes longer. Around half an hour brings it to its peak.\n\nIf swelling alone caused the folds, the outer skin would have to grow by roughly 20 percent, which would leave fingers looking huge. A better model joins two effects: the surface swells slightly while the tissue below shrinks. The shrinking comes from blood vessels that narrow on a signal from sympathetic nerves. People with damage to the median nerve in the arm can sit with their hands in water and get no wrinkles, and doctors have used this as a simple nerve test since the 1970s.\n\nThe pattern is not random either. In 2025 Rachel Laytin and Guy German at Binghamton University photographed soaked fingertips, waited at least a day and soaked them again. The same loops and ridges came back. Blood vessels hardly shift in relation to each other, so the skin sinks in the same places each time. The study began with a question from a schoolchild.\n\nWhether wrinkles are an adaptation is still argued over. In favour, their layout resembles a drainage network, a 2013 experiment found faster handling of wet objects, and a 2021 study found a more efficient grip. Against, a 2014 study with 40 people found no gain in speed and no change in the sense of touch. Japanese macaques, monkeys that bathe in hot springs, wrinkle too, but few other primates have been checked. If wrinkles do no harm on dry things, there is another puzzle: why aren't our fingers wrinkled all the time?"
+    },
+    "vi": {
+      "kids": "Bạn tắm hay bơi một lúc lâu rồi nhìn ngón tay xem. Nhăn như quả nho khô!\n\nKhông phải nước làm da bạn rộng ra đâu. Chính cơ thể bạn làm đấy. Dây thần kinh ở ngón tay gửi đi một tin nhắn. Những ống dẫn máu bé xíu dưới da liền co lại. Bên trong đầu ngón tay nhỏ đi một chút, thế là lớp da bên trên gấp nếp.\n\nCó thể các nếp nhăn giúp bạn cầm đồ ướt chắc hơn, như lốp xe có rãnh bám đường khi trời mưa. Lau khô tay, một lúc sau da lại nhẵn.",
+      "explorer": "Cánh tay, bụng và mặt bạn ngâm nước bao lâu cũng vẫn nhẵn. Chỉ có bàn tay và bàn chân là nhăn, rõ nhất ở các đầu ngón. Sao chỉ có những chỗ ấy?\n\nNgày trước, ai cũng nghĩ da hút nước rồi phồng lên. Nhưng các bác sĩ để ý thấy một chuyện lạ: khi dây thần kinh tới một ngón tay bị đứt, ngón đó ngâm nước mãi mà không nhăn. Vậy nhăn da là một hành động của cơ thể, do chính hệ thần kinh tự động điều khiển việc đổ mồ hôi phụ trách.\n\nChuyện xảy ra thế này. Dây thần kinh báo cho các mạch máu ở đầu ngón tay thu hẹp lại. Máu đến ít hơn, phần thịt mềm nhỏ đi một chút, và lớp da phía trên bị kéo xuống thành nếp.\n\nĐể làm gì nhỉ? Các nếp nhăn trông giống rãnh trên lốp xe, nơi nước theo đó thoát đi. Trong một số thí nghiệm, người có ngón tay nhăn cầm đồ ướt giỏi hơn.",
+      "adult": "Cách giải thích quen thuộc, rằng da hút nước rồi trương lên, không khớp với bằng chứng. Từ những năm 1930, các bác sĩ đã biết ngón tay sẽ không nhăn nếu dây thần kinh đi tới đó bị tổn thương. Việc nhăn da do hệ thần kinh giao cảm điều khiển, cũng chính là hệ phụ trách đổ mồ hôi. Năm 2003, các nhà nghiên cứu ở Singapore đo lượng máu chảy qua ngón tay và thấy nó giảm rõ rệt đúng lúc da bắt đầu nhăn.\n\nTrình tự có lẽ như sau. Nước đi vào ống tuyến mồ hôi, làm thay đổi độ cân bằng muối trong da. Dây thần kinh phản ứng, mạch máu ở đầu ngón tay co lại. Phần thịt đầu ngón bớt căng, kéo lớp da bên trên xuống thành những đường gồ và rãnh.\n\nCơ thể đã chủ động làm thì hẳn phải có lý do. Năm 2013, một nhóm nghiên cứu ở Anh bấm giờ xem người ta nhặt và chuyển những viên bi, có lúc bi nằm dưới nước. Với bi ướt, ngón tay nhăn làm nhanh hơn khoảng 12%, còn với bi khô thì không khác gì. Một nghiên cứu khác với hơn 500 khách tham quan bảo tàng cho thấy ngón tay nhăn giữ vật ướt tốn ít lực hơn ngón tay ướt mà chưa nhăn. Tuy vậy, năm 2014 một nhóm ở Đức thử với 40 người lại không thấy lợi ích nào. Ý tưởng nếp nhăn là “rãnh lốp xe” của bàn tay rất hấp dẫn, nhưng chưa ngã ngũ.",
+      "deep_dive": "Chỉ vùng da không có lông ở bàn tay và bàn chân mới nhăn khi ngâm nước. Ở nước ấm khoảng 40 độ C, da có thể bắt đầu nhăn sau ba, bốn phút, còn nước mát hơn thì lâu hơn. Sau chừng nửa giờ, nếp nhăn rõ nhất.\n\nNếu chỉ do da trương lên thì lớp da ngoài phải nở thêm khoảng 20%, và ngón tay trông sẽ to tướng. Mô hình hợp lý hơn kết hợp hai hiện tượng: bề mặt da nở nhẹ, trong khi phần mô bên dưới co lại. Mô co lại vì mạch máu hẹp đi theo tín hiệu của dây thần kinh giao cảm. Người bị tổn thương dây thần kinh giữa ở cánh tay có thể ngâm tay mà không hề nhăn. Từ những năm 1970, bác sĩ đã dùng chính điều này làm một phép thử đơn giản để kiểm tra dây thần kinh.\n\nHình dạng nếp nhăn cũng không phải ngẫu nhiên. Năm 2025, Rachel Laytin và Guy German ở Đại học Binghamton (Mỹ) chụp ảnh đầu ngón tay đã ngâm nước, đợi ít nhất một ngày rồi cho ngâm lại. Những đường vòng và gờ cũ hiện ra y như trước. Các mạch máu hầu như không đổi chỗ so với nhau, nên lần nào da cũng lún xuống ở đúng những chỗ ấy. Nghiên cứu này bắt đầu từ câu hỏi của một bạn học sinh.\n\nNếp nhăn có phải là một đặc điểm thích nghi hay không thì vẫn còn tranh luận. Phía ủng hộ có ba điểm: các nếp nhăn xếp giống một mạng lưới thoát nước, thí nghiệm năm 2013 thấy tay nhăn cầm đồ ướt nhanh hơn, và nghiên cứu năm 2021 thấy tay nhăn cầm đỡ tốn lực hơn. Phía ngược lại có nghiên cứu năm 2014 trên 40 người: tay nhăn không nhanh hơn, và cảm giác khi sờ cũng không thay đổi. Khỉ Nhật Bản hay tắm suối nước nóng cũng bị nhăn ngón, nhưng rất ít loài linh trưởng khác được kiểm tra. Mà nếu nếp nhăn không gây trở ngại gì khi cầm đồ khô thì lại có thêm câu đố: sao ngón tay ta không nhăn sẵn luôn?"
+    }
+  },
+  "didYouKnow": {
+    "en": "Your fingers wrinkle in the same pattern every time! Scientists soaked people's fingers twice, at least a day apart, and the same folds came back. A child's question gave them the idea.",
+    "vi": "Lần nào ngón tay bạn cũng nhăn theo cùng một kiểu! Các nhà khoa học cho mọi người ngâm tay hai lần, cách nhau ít nhất một ngày, và thấy những nếp cũ hiện lại. Ý tưởng này đến từ câu hỏi của một bạn nhỏ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "nerve",
+        "vi": "dây thần kinh"
+      },
+      "meaning": {
+        "en": "A fibre that carries messages between your brain and the rest of your body.",
+        "vi": "Sợi truyền tin giữa não và các phần khác của cơ thể."
+      }
+    },
+    {
+      "term": {
+        "en": "blood vessel",
+        "vi": "mạch máu"
+      },
+      "meaning": {
+        "en": "A tube that carries blood around your body.",
+        "vi": "Ống dẫn máu đi khắp cơ thể."
+      }
+    },
+    {
+      "term": {
+        "en": "adaptation",
+        "vi": "đặc điểm thích nghi"
+      },
+      "meaning": {
+        "en": "A feature that helps living things survive, passed on from parents to children.",
+        "vi": "Đặc điểm giúp sinh vật sống tốt hơn và được truyền từ đời này sang đời khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens under the skin when fingers wrinkle?",
+        "vi": "Dưới da có chuyện gì khi ngón tay nhăn lại?"
+      },
+      "choices": [
+        {
+          "en": "New skin grows there very fast",
+          "vi": "Da mới mọc thêm ra rất nhanh"
+        },
+        {
+          "en": "Water fills the bones",
+          "vi": "Nước tràn vào xương"
+        },
+        {
+          "en": "Tiny blood tubes squeeze",
+          "vi": "Ống dẫn máu bé xíu co lại"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The blood tubes get narrower, the fingertip shrinks a little, and the skin folds.",
+        "vi": "Ống dẫn máu hẹp lại, đầu ngón tay nhỏ đi một chút nên da gấp nếp."
+      }
+    },
+    {
+      "question": {
+        "en": "You soak your fingers again next week. What will the wrinkles look like?",
+        "vi": "Tuần sau bạn lại ngâm tay. Nếp nhăn sẽ trông thế nào?"
+      },
+      "choices": [
+        {
+          "en": "A brand new, different pattern",
+          "vi": "Một kiểu mới, khác hẳn lần trước"
+        },
+        {
+          "en": "The same pattern as before",
+          "vi": "Giống hệt kiểu lần trước"
+        },
+        {
+          "en": "There won't be any",
+          "vi": "Sẽ không còn nếp nào"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The blood tubes stay in the same places, so the skin folds in the same places too.",
+        "vi": "Các ống dẫn máu vẫn nằm chỗ cũ, nên da cũng gấp ở đúng chỗ cũ."
+      }
+    }
+  ],
+  "related": [
+    "how-geckos-climb-walls",
+    "why-we-get-goosebumps",
+    "why-we-blush",
+    "how-cuts-heal"
+  ],
+  "sources": [
+    {
+      "title": "Journal of the Mechanical Behavior of Biomedical Materials, 2025: On the repeatability of wrinkling topography patterns",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39965356/"
+    },
+    {
+      "title": "Binghamton University: Do your fingers wrinkle the same way every time?",
+      "url": "https://www.binghamton.edu/news/story/5547/"
+    },
+    {
+      "title": "BBC Future: Why your fingers wrinkle in water",
+      "url": "https://www.bbc.com/future/article/20220620-why-humans-evolved-to-have-fingers-that-wrinkle-in-the-bath"
+    },
+    {
+      "title": "PLOS ONE, 2021: Water-immersion finger-wrinkling improves grip efficiency",
+      "url": "https://doi.org/10.1371/journal.pone.0253185"
+    },
+    {
+      "title": "Biology Letters, 2013: Water-induced finger wrinkles improve handling of wet objects",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23302867/"
+    },
+    {
+      "title": "PLOS ONE, 2014: Water-induced finger wrinkles do not affect touch acuity or dexterity",
+      "url": "https://doi.org/10.1371/journal.pone.0084949"
+    },
+    {
+      "title": "Brain, Behavior and Evolution, 2011: Are wet-induced wrinkled fingers primate rain treads?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21701145/"
+    }
+  ]
+}
