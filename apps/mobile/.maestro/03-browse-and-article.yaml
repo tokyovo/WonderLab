@@ -48,26 +48,20 @@ tags:
     direction: DOWN
     timeout: 30000
 
-# A topic with a wonder has a Read button. One without opens its article.
+# A tap on a card plays. Read, along the bottom of the card, opens the article.
 - runFlow:
     file: subflows/search.yaml
     env:
       QUERY: "cats"
       SLUG: "why-do-cats-purr"
-- runFlow:
-    when:
-      notVisible:
-        id: "topic-read-why-do-cats-purr"
-    commands:
-      - tapOn:
-          id: "topic-card-why-do-cats-purr"
-- runFlow:
-    when:
-      visible:
-        id: "topic-read-why-do-cats-purr"
-    commands:
-      - tapOn:
-          id: "topic-read-why-do-cats-purr"
+- scrollUntilVisible:
+    element:
+      id: "topic-read-why-do-cats-purr"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "topic-read-why-do-cats-purr"
 - extendedWaitUntil:
     visible:
       id: "screen-reader"
