@@ -6,10 +6,11 @@ import { PRIVACY_POLICY_URL } from "../config.ts";
 import { UI, fill } from "../copy.ts";
 import { DEAL } from "../deal.ts";
 import { GrownUpScreen } from "../grown-up-gate.tsx";
+import { Icon } from "../icon.tsx";
 import { LabSample } from "../lab-picture.tsx";
 import type { RestoreResult } from "../plus.ts";
 import { SPACE } from "../theme.ts";
-import { Button, Card, Emoji, Heading, Screen, Txt } from "../ui.tsx";
+import { BigButton, Button, Card, Heading, Screen, Title, Txt } from "../ui.tsx";
 import { PLUS_LABS, READY_PATHS } from "../wonders.ts";
 
 export default function PlusScreen() {
@@ -39,6 +40,8 @@ function Plus() {
       )}
       <Button
         testID="plus-privacy"
+        variant="quiet"
+        icon="open"
         role="link"
         label={t.privacyPolicy}
         onPress={() => void Linking.openURL(PRIVACY_POLICY_URL).catch(() => undefined)}
@@ -49,25 +52,25 @@ function Plus() {
 
 // What it is and what it costs come first. The proof follows below the button.
 function Offer() {
-  const { locale } = useApp();
+  const { locale, theme } = useApp();
   const t = UI[locale];
   const facts = [
-    ["🧪", fill(t.plusPlay, { labs: DEAL.more, missions: DEAL.missions })],
-    ["1️⃣", t.plusOnce],
-    ["👨‍👩‍👧‍👦", t.plusFamily],
-    ["✈️", t.plusOffline],
-    ["🚫", t.plusNoAds],
-  ] as const;
+    fill(t.plusPlay, { labs: DEAL.more, missions: DEAL.missions }),
+    t.plusOnce,
+    t.plusFamily,
+    t.plusOffline,
+    t.plusNoAds,
+  ];
   return (
     <View testID="plus-benefits" style={{ gap: SPACE.lg }}>
       <View style={{ gap: SPACE.sm }}>
-        <Heading size={26}>{t.plusTitle}</Heading>
+        <Heading size={32}>{t.plusTitle}</Heading>
         <Txt>{fill(t.plusMore, { more: DEAL.more, total: DEAL.total })}</Txt>
       </View>
       <View testID="plus-facts" style={{ gap: SPACE.sm }}>
-        {facts.map(([icon, text]) => (
+        {facts.map((text) => (
           <View key={text} style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
-            <Emoji size={26}>{icon}</Emoji>
+            <Icon name="check" size={theme.size(24)} tone="ok" />
             <Txt size={17} bold style={{ flex: 1 }}>
               {text}
             </Txt>
@@ -93,9 +96,9 @@ function Benefits() {
         <Heading size={22}>{fill(t.plusList, { more: DEAL.more })}</Heading>
         {READY_PATHS.map((path) => (
           <View key={path.id} style={{ gap: SPACE.xs }}>
-            <Txt size={17} bold role="header" style={{ color: theme.world(path.color).deep }}>
+            <Title role="header" style={{ color: theme.world(path.color).deep }}>
               {`${path.icon} ${path.name[locale]}`}
-            </Txt>
+            </Title>
             <Txt size={16}>
               {path.wonders.filter((wonder) => !FREE_TOPIC_SLUGS.includes(wonder.slug)).map((wonder) => wonder.title[locale]).join(" · ")}
             </Txt>
@@ -125,16 +128,15 @@ function PlusStatus() {
       return (
         <>
           <Txt>{t.plusUnavailable}</Txt>
-          <Button testID="plus-retry" label={t.retry} onPress={() => void plusController.sync()} />
+          <Button testID="plus-retry" icon="again" label={t.retry} onPress={() => void plusController.sync()} />
         </>
       );
     case "offer":
       return (
         <>
           {plus.step === "failed" ? <Txt tone="bad">{t.plusFailed}</Txt> : null}
-          <Button
+          <BigButton
             testID="plus-buy"
-            variant="primary"
             label={plus.step === "buying" ? t.plusBuying : `${t.plusBuy} · ${plus.price}`}
             disabled={plus.step === "buying"}
             onPress={plusController.buy}
