@@ -332,4 +332,33 @@ tags:
     centerElement: true
 - tapOn:
     id: "font-a"
+
+# A longer article pauses half way with a question from the wonder. Kids and
+# Explorer articles have no pause, so this comes last and leaves the player on
+# Everyday Adult. Flow 04 does not mind.
+- scrollUntilVisible:
+    element:
+      id: "depth-adult"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "depth-adult"
+- scrollUntilVisible:
+    element:
+      id: "reader-pause-option-2"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- assertNotVisible:
+    id: "reader-pause-why"
+- tapOn:
+    id: "reader-pause-option-2"
+- scrollUntilVisible:
+    element:
+      id: "reader-pause-why"
+    direction: DOWN
+    timeout: 20000
+- assertVisible: "Yes!"
+- takeScreenshot: "23-pause"
 - back

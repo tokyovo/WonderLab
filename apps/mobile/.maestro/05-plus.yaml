@@ -66,6 +66,7 @@ tags:
     timeout: 30000
 - assertVisible:
     id: "plus-benefits"
+- assertVisible: "Adds [0-9]+ labs with [0-9]+ missions to win\\."
 - takeScreenshot: "15-plus"
 - scrollUntilVisible:
     element:
