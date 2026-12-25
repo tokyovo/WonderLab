@@ -1,0 +1,183 @@
+{
+  "slug": "why-uranus-rolls-on-its-side",
+  "category": "space",
+  "color": "sky",
+  "icon": "🎳",
+  "title": {
+    "en": "Why Uranus rolls on its side",
+    "vi": "Vì sao Sao Thiên Vương nằm nghiêng?"
+  },
+  "hook": {
+    "en": "Most planets spin like tops. One of them lies down.",
+    "vi": "Hầu hết hành tinh quay như con quay. Có một hành tinh lại nằm nghiêng!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Uranus glowing pale blue, with its rings standing almost upright around it",
+      "vi": "Sao Thiên Vương màu xanh nhạt, có các vành đai dựng gần như thẳng đứng bao quanh"
+    },
+    "credit": "NASA, ESA, CSA, STScI, J. DePasquale (STScI)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esawebb.org/images/weic2310a/"
+  },
+  "guess": {
+    "question": {
+      "en": "What probably knocked Uranus onto its side?",
+      "vi": "Điều gì có lẽ đã khiến Sao Thiên Vương ngã nghiêng?"
+    },
+    "choices": [
+      {
+        "en": "A very strong wind from the Sun",
+        "vi": "Một cơn gió rất mạnh từ Mặt Trời"
+      },
+      {
+        "en": "A crash with another huge world",
+        "vi": "Va chạm với một thiên thể khổng lồ"
+      },
+      {
+        "en": "Its heavy rings pulled it over",
+        "vi": "Các vành đai quá nặng kéo nó đổ xuống"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Scientists think a world at least as big as Earth hit it long ago. It is the favourite idea, but not proven.",
+      "vi": "Các nhà khoa học cho rằng ngày xưa có một thiên thể ít nhất cũng to bằng Trái Đất đâm vào nó. Đây là ý được ủng hộ nhất nhưng chưa được chứng minh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Most planets spin like a top, standing almost upright. Uranus lies on its side! It goes around the Sun like a rolling ball.\n\nWhat pushed it over? Scientists think another huge world crashed into it, long, long ago.\n\nLying down makes the seasons very strange. First one end points at the Sun, then later the other end does. In some places on Uranus, winter is dark and lasts about 21 years. You could grow up before you saw the Sun!",
+      "explorer": "Every planet turns around an imaginary line called its axis. Earth's axis leans by about 23 degrees, which gives us our seasons. The axis of Uranus is tipped by about 98 degrees, so it lies almost flat. Its rings and moons are tipped over too.\n\nUranus takes 84 Earth years to travel once around the Sun. As it moves, its axis keeps pointing the same way in space. For part of the trip one pole faces the Sun, and half of the planet is in the dark. Many years later the other pole takes its turn.\n\nThe best explanation is a giant crash. In computer models, a world at least twice as heavy as Earth strikes the young planet and tips it over, without blowing its air away.\n\nOnly one spacecraft has ever visited: Voyager 2, in 1986. So there is still a lot we don't know.",
+      "adult": "Planets formed from a flat, spinning disc of gas and dust, so we would expect them all to spin more or less upright. Uranus breaks the pattern. Its equator stands almost at a right angle to its path around the Sun, and its rings and moons follow the same sideways plane.\n\nThe usual explanation is violence. In 2018 a team led by Durham University ran detailed simulations of a collision between the young Uranus and a body of rock and ice at least twice Earth's mass. A grazing blow could tip the planet and still leave most of its atmosphere in place. Debris might also have settled into a layer that holds heat in, which could help explain why the outside of Uranus is so cold, at around minus 216°C.\n\nNo other planet in our solar system has such extreme seasons. One trip around the Sun takes 84 years. Around midsummer, one pole faces the Sun while the other half of the planet goes through a dark winter of about 21 years. At the poles themselves, about 42 years of light are followed by about 42 years of darkness.\n\nThe day is far less dramatic. Uranus turns once in roughly 17 hours.\n\nOur knowledge is thin, though. Voyager 2 flew past in 1986, and no spacecraft has been back. Since then telescopes such as Hubble and Webb have watched the seasons slowly change from afar.",
+      "deep_dive": "The axis of Uranus is tilted by 97.8 degrees. Because that is more than 90, you can describe the planet in two ways: as tipped just past horizontal, or as tilted 82 degrees and spinning backwards. Both describe the same motion.\n\nThe giant impact idea has clear strengths. Large collisions were common while the planets were growing, and simulations by a Durham University team show that an impactor of two Earth masses or more could deliver enough spin. The researchers also suggested links to two other oddities. A buried shell of debris might trap heat, which would fit the planet's unusually cold outer layers. Lopsided material inside might help explain its magnetic field, which is tilted by nearly 60 degrees from the axis and shifted away from the planet's centre.\n\nThere are difficulties too. The moons and rings circle neatly above the tilted equator. If the planet was knocked over suddenly, they must have formed, or formed again, afterwards.\n\nSome researchers therefore look for a gentler cause. A spinning planet wobbles slowly, as a top does. If that wobble falls into step with a slow rhythm in the planet's orbit, small nudges can add up over a very long time. In 2022 a team led by Melaine Saillenfest showed that a large moon drifting outward could, in principle, have led Uranus into such a rhythm and tilted it. In their model the moon finally crashed into the planet, which left the spin axis stuck near its present position. It needs no giant impact, but it does need a moon that nobody can now observe.\n\nNeither story is proven. To choose between them, scientists want better measurements of the planet's interior, its moons and its gravity. Those would need an orbiter. Voyager 2 gave us only a brief visit in 1986, when the south pole was pointing almost straight at the Sun, so half of the planet was hidden in darkness."
+    },
+    "vi": {
+      "kids": "Hầu hết các hành tinh quay như con quay, đứng gần thẳng. Riêng Sao Thiên Vương thì nằm nghiêng hẳn! Nó đi quanh Mặt Trời như một quả bóng đang lăn.\n\nCái gì đã xô nó ngã? Các nhà khoa học cho rằng từ rất, rất lâu rồi, một thiên thể khổng lồ khác đã đâm vào nó.\n\nVì nằm nghiêng nên các mùa ở đó rất lạ. Lúc thì đầu này hướng về Mặt Trời, về sau lại đến lượt đầu kia. Có những nơi trên Sao Thiên Vương, mùa đông tối om kéo dài khoảng 21 năm. Em lớn thành người lớn rồi mới được thấy Mặt Trời!",
+      "explorer": "Hành tinh nào cũng quay quanh một đường tưởng tượng gọi là trục. Trục Trái Đất nghiêng khoảng 23 độ, nhờ vậy chúng ta có các mùa. Trục của Sao Thiên Vương nghiêng tới khoảng 98 độ, tức là gần như nằm ngang. Các vành đai và mặt trăng của nó cũng nghiêng theo.\n\nSao Thiên Vương mất 84 năm Trái Đất để đi một vòng quanh Mặt Trời. Trong lúc đi, trục của nó luôn chỉ về một hướng trong không gian. Vì thế có một chặng đường, một cực hướng về Mặt Trời còn nửa kia của hành tinh chìm trong bóng tối. Nhiều năm sau mới đến lượt cực còn lại.\n\nLời giải thích hợp lý nhất là một vụ va chạm khổng lồ. Trong mô hình máy tính, một thiên thể nặng ít nhất gấp đôi Trái Đất đâm vào hành tinh non trẻ và làm nó đổ nghiêng, nhưng không thổi bay bầu khí quyển.\n\nMới chỉ có một tàu vũ trụ từng ghé qua, đó là Voyager 2 vào năm 1986. Vì thế còn rất nhiều điều ta chưa biết.",
+      "adult": "Các hành tinh hình thành từ một đĩa khí bụi dẹt đang quay, nên lẽ ra tất cả đều phải quay gần như thẳng đứng. Sao Thiên Vương là ngoại lệ. Xích đạo của nó gần như vuông góc với đường đi quanh Mặt Trời, và các vành đai cùng mặt trăng cũng nằm nghiêng theo.\n\nCách giải thích phổ biến là một cú va chạm dữ dội. Năm 2018, một nhóm do Đại học Durham dẫn đầu đã mô phỏng chi tiết vụ va chạm giữa Sao Thiên Vương non trẻ và một thiên thể bằng đá và băng, nặng ít nhất gấp đôi Trái Đất. Một cú đâm sượt có thể làm hành tinh đổ nghiêng mà vẫn giữ được phần lớn khí quyển. Mảnh vỡ có thể còn lắng thành một lớp giữ nhiệt ở bên trong. Điều này góp phần lý giải vì sao bên ngoài Sao Thiên Vương lạnh đến vậy, khoảng âm 216°C.\n\nĐộ nghiêng ấy khiến Sao Thiên Vương có các mùa khắc nghiệt nhất trong hệ Mặt Trời. Một vòng quanh Mặt Trời mất 84 năm. Vào khoảng giữa mùa hè, một cực hướng về Mặt Trời, còn nửa kia của hành tinh trải qua mùa đông tối tăm dài chừng 21 năm. Ngay tại hai cực, khoảng 42 năm sáng liên tục được nối tiếp bởi khoảng 42 năm tối.\n\nĐộ dài một ngày thì bình thường hơn nhiều. Sao Thiên Vương tự quay một vòng hết khoảng 17 giờ.\n\nTuy vậy, hiểu biết của chúng ta còn ít ỏi. Tàu Voyager 2 bay ngang qua năm 1986, và từ đó chưa có tàu nào trở lại. Các kính thiên văn như Hubble và Webb vẫn từ xa dõi theo các mùa ở đó chậm rãi đổi thay.",
+      "deep_dive": "Trục của Sao Thiên Vương nghiêng 97,8 độ. Vì góc này lớn hơn 90 độ, ta có thể mô tả hành tinh theo hai cách: trục đổ quá phương ngang một chút, hoặc trục nghiêng 82 độ và hành tinh quay ngược. Cả hai cách đều nói về cùng một chuyển động.\n\nGiả thuyết va chạm khổng lồ có những điểm mạnh rõ ràng. Va chạm lớn là chuyện thường gặp khi các hành tinh đang lớn dần. Các mô phỏng của nhóm Đại học Durham cho thấy một thiên thể nặng từ hai lần Trái Đất trở lên có thể tạo ra đủ lực làm quay. Nhóm nghiên cứu còn gợi ý mối liên hệ với hai điều lạ khác. Một lớp mảnh vỡ bị vùi bên trong có thể giữ nhiệt lại, phù hợp với việc các lớp ngoài của hành tinh lạnh khác thường. Vật chất phân bố lệch bên trong có thể giúp giải thích từ trường của nó, vốn nghiêng gần 60 độ so với trục quay và lệch khỏi tâm hành tinh.\n\nNhưng cũng có những điểm khó. Các mặt trăng và vành đai quay rất ngay ngắn trên mặt phẳng xích đạo đã nghiêng. Nếu hành tinh bị xô ngã đột ngột thì chúng phải hình thành, hoặc hình thành lại, sau đó.\n\nVì vậy một số nhà nghiên cứu tìm một nguyên nhân nhẹ nhàng hơn. Hành tinh đang quay thì trục của nó cũng đảo chậm chậm, giống như con quay. Nếu nhịp đảo ấy trùng với một nhịp chậm trong quỹ đạo của hành tinh, những cú đẩy nhỏ có thể cộng dồn qua một thời gian rất dài. Năm 2022, nhóm của Melaine Saillenfest cho thấy về nguyên tắc, một mặt trăng lớn trôi dần ra xa có thể đã đưa Sao Thiên Vương vào nhịp như thế và làm nó nghiêng đi. Trong mô hình của họ, cuối cùng mặt trăng ấy đâm vào hành tinh, khiến trục quay dừng lại gần vị trí ngày nay. Giả thuyết này không cần đến vụ va chạm khổng lồ, nhưng lại cần một mặt trăng mà ngày nay không ai còn quan sát được.\n\nChưa giả thuyết nào được chứng minh. Để lựa chọn, các nhà khoa học cần đo kỹ hơn phần bên trong, các mặt trăng và trường hấp dẫn của hành tinh. Muốn vậy phải có một tàu bay quanh nó. Voyager 2 chỉ ghé qua chớp nhoáng năm 1986, đúng lúc cực nam gần như hướng thẳng về Mặt Trời, nên một nửa hành tinh bị khuất trong bóng tối."
+    }
+  },
+  "didYouKnow": {
+    "en": "A year on Uranus lasts 84 Earth years. If you lived there, you might have only one birthday in your whole life!",
+    "vi": "Một năm trên Sao Thiên Vương dài bằng 84 năm Trái Đất. Nếu sống ở đó, có khi cả đời em chỉ được mừng sinh nhật một lần!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "axis",
+        "vi": "trục quay"
+      },
+      "meaning": {
+        "en": "The imaginary line that a planet spins around.",
+        "vi": "Đường tưởng tượng mà hành tinh quay quanh."
+      }
+    },
+    {
+      "term": {
+        "en": "pole",
+        "vi": "cực"
+      },
+      "meaning": {
+        "en": "The place at each end of a planet's axis. Earth has a North Pole and a South Pole.",
+        "vi": "Điểm ở mỗi đầu trục quay của hành tinh. Trái Đất có Cực Bắc và Cực Nam."
+      }
+    },
+    {
+      "term": {
+        "en": "simulation",
+        "vi": "mô phỏng"
+      },
+      "meaning": {
+        "en": "A computer model that shows what might have happened.",
+        "vi": "Mô hình trên máy tính cho thấy điều gì có thể đã xảy ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does Uranus go around the Sun?",
+        "vi": "Sao Thiên Vương đi quanh Mặt Trời như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Standing up, like a top",
+          "vi": "Đứng thẳng như con quay"
+        },
+        {
+          "en": "Without spinning at all",
+          "vi": "Không hề tự quay"
+        },
+        {
+          "en": "On its side, like a rolling ball",
+          "vi": "Nằm nghiêng như quả bóng lăn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Its axis lies almost flat, so the planet seems to roll along.",
+        "vi": "Trục của nó gần như nằm ngang, nên trông như hành tinh đang lăn đi."
+      }
+    },
+    {
+      "question": {
+        "en": "How long is one year on Uranus?",
+        "vi": "Một năm trên Sao Thiên Vương dài bao lâu?"
+      },
+      "choices": [
+        {
+          "en": "84 Earth years",
+          "vi": "84 năm Trái Đất"
+        },
+        {
+          "en": "84 Earth days",
+          "vi": "84 ngày Trái Đất"
+        },
+        {
+          "en": "Two Earth years",
+          "vi": "Hai năm Trái Đất"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Uranus is very far from the Sun, so one trip around it is extremely long.",
+        "vi": "Sao Thiên Vương ở rất xa Mặt Trời nên đi hết một vòng mất rất nhiều thời gian."
+      }
+    }
+  ],
+  "related": [
+    "why-we-have-seasons",
+    "how-the-moon-was-made",
+    "why-saturn-has-flat-rings",
+    "why-venus-is-the-hottest-planet"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Uranus Facts",
+      "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+      "title": "The Planetary Society: Uranus, the sideways planet",
+      "url": "https://www.planetary.org/worlds/uranus"
+    },
+    {
+      "title": "Durham University via EurekAlert: Collision shaped Uranus' evolution",
+      "url": "https://www.eurekalert.org/news-releases/495153"
+    },
+    {
+      "title": "Saillenfest and others, 2022: Tilting Uranus via an ancient satellite",
+      "url": "https://arxiv.org/abs/2209.10590"
+    },
+    {
+      "title": "ESA/Webb: Zoomed-in image of Uranus",
+      "url": "https://esawebb.org/images/weic2310a/"
+    },
+    {
+      "title": "Wikipedia: Uranus",
+      "url": "https://en.wikipedia.org/wiki/Uranus"
+    }
+  ]
+}

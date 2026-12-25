@@ -11,12 +11,15 @@ import { Emoji, PlusBadge, Stars, Txt } from "./ui.tsx";
 const DOUBLE_TAP_MS = 700;
 let lastOpened = 0;
 
-export function openPlay(slug: string) {
+function openOnce(pathname: "/play/[slug]" | "/discovery/[slug]", slug: string) {
   const now = Date.now();
   if (now - lastOpened < DOUBLE_TAP_MS) return;
   lastOpened = now;
-  router.push({ pathname: "/play/[slug]", params: { slug } });
+  router.push({ pathname, params: { slug } });
 }
+
+export const openPlay = (slug: string) => openOnce("/play/[slug]", slug);
+export const openDiscovery = (slug: string) => openOnce("/discovery/[slug]", slug);
 
 export function openArticle(slug: string) {
   router.push({ pathname: "/topic/[slug]", params: { slug } });

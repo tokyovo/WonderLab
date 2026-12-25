@@ -89,34 +89,30 @@ function assembleTopic(topicRow: TopicRow, levelRows: readonly LevelRow[]): Topi
   return parsed.value;
 }
 
-export function d1Store(db: D1Database): TopicStore {
-  async function loadAll(): Promise<Topic[]> {
-    const topicResult = await db
-      .prepare(
-        "SELECT slug, category, illustration_svg, sort_order, extras_json FROM topics ORDER BY sort_order ASC",
-      )
-      .all<TopicRow>();
-    const levelResult = await db
-      .prepare(
-        "SELECT slug, locale, level, title, dek, body, key_takeaways, did_you_know, quiz_json, extras_json FROM topic_levels",
-      )
-      .all<LevelRow>();
-    const levelsBySlug = new Map<string, LevelRow[]>();
-    for (const row of levelResult.results) {
-      const list = levelsBySlug.get(row.slug) ?? [];
-      list.push(row);
-      levelsBySlug.set(row.slug, list);
-    }
-    return topicResult.results.map((topicRow) =>
-      assembleTopic(topicRow, levelsBySlug.get(topicRow.slug) ?? []),
-    );
-  }
+const TOPIC_COLUMNS = "SELECT slug, category, illustration_svg, sort_order, extras_json FROM topics";
+const LEVEL_COLUMNS =
+  "SELECT slug, locale, level, title, dek, body, key_takeaways, did_you_know, quiz_json, extras_json FROM topic_levels";
 
+export function d1Store(db: D1Database): TopicStore {
   return {
-    list: loadAll,
+    async list() {
+      const topicResult = await db.prepare(`${TOPIC_COLUMNS} ORDER BY sort_order ASC`).all<TopicRow>();
+      const levelResult = await db.prepare(LEVEL_COLUMNS).all<LevelRow>();
+      const levelsBySlug = new Map<string, LevelRow[]>();
+      for (const row of levelResult.results) {
+        const list = levelsBySlug.get(row.slug) ?? [];
+        list.push(row);
+        levelsBySlug.set(row.slug, list);
+      }
+      return topicResult.results.map((topicRow) =>
+        assembleTopic(topicRow, levelsBySlug.get(topicRow.slug) ?? []),
+      );
+    },
     async get(slug) {
-      const topics = await loadAll();
-      return topics.find((topic) => topic.slug === slug);
+      const topicRow = await db.prepare(`${TOPIC_COLUMNS} WHERE slug = ?`).bind(slug).first<TopicRow>();
+      if (!topicRow) return undefined;
+      const levelResult = await db.prepare(`${LEVEL_COLUMNS} WHERE slug = ?`).bind(slug).all<LevelRow>();
+      return assembleTopic(topicRow, levelResult.results);
     },
   };
 }

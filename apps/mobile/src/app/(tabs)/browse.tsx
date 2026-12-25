@@ -4,46 +4,62 @@ import {
   TOPICS,
   getTopicBySlug,
   summarizeTopic,
+  type Locale,
   type TopicSummary,
 } from "@wonderlab/shared";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useFocusEffect } from "expo-router";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { FlatList, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
-import { UI, wonderCount } from "../../copy.ts";
+import { UI, discoveryCount, wonderCount } from "../../copy.ts";
 import {
   applyDiscoverFilters,
   countTopicsByCategory,
+  filterDiscoveries,
   pickSurpriseTopic,
+  prepareCards,
   prepareSearch,
   surprisePool,
   type CategoryCounts,
   type CategoryFilter,
 } from "../../discover-filters.ts";
-import { Pager } from "../../page-parts.tsx";
+import type { LibraryState, ListedDiscovery } from "../../discovery-library.ts";
+import { DiscoveryCard, Unreachable } from "../../discovery-parts.tsx";
+import { Pager, SectionTabs } from "../../page-parts.tsx";
 import { pageOf } from "../../pages.ts";
 import { starsWon } from "../../progress.ts";
 import { fullPassport } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Button, Card, Heading, Illustration, PlusBadge, Stars, Txt, styles } from "../../ui.tsx";
+import { refreshDiscoveries, useDiscoveryLibrary } from "../../use-discoveries.ts";
 import { useOpened } from "../../use-opened.ts";
-import { openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
+import { openArticle, openDiscovery, openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
 
 const PAGE_SIZE = 10;
 
-// Every topic, to search or browse. A topic with a wonder opens the player
-// and offers its article beside it. The rest open their article.
+type Section = "play" | "discoveries";
+type Looking = { readonly query: string; readonly category: CategoryFilter; readonly index: number };
+const EVERYTHING: Looking = { query: "", category: "all", index: 0 };
+
+type Entry = { readonly kind: "topic"; readonly topic: TopicSummary } | { readonly kind: "discovery"; readonly card: ListedDiscovery };
+
+// Two lists to search or browse. Play has every topic in the app: one with a
+// wonder opens the player and offers its article beside it, the rest open their
+// article. Discoveries come from the server, which is asked only on that tab.
 export default function BrowseScreen() {
-  const { state, locale, theme } = useApp();
+  const { state, locale, theme, day } = useApp();
   const { level } = state.prefs;
-  // A new search or category starts at its first page.
-  const [{ query, category, index }, setView] = useState<{ query: string; category: CategoryFilter; index: number }>({ query: "", category: "all", index: 0 });
-  const setQuery = (next: string) => setView({ query: next, category, index: 0 });
-  const setCategory = (next: CategoryFilter) => setView({ query, category: next, index: 0 });
-  const list = useRef<FlatList<TopicSummary>>(null);
+  const [section, setSection] = useState<Section>("play");
+  // Each list keeps its own search. A new search or category starts at its first page.
+  const [looking, setLooking] = useState<Readonly<Record<Section, Looking>>>({ play: EVERYTHING, discoveries: EVERYTHING });
+  const { query, category, index } = looking[section];
+  const look = (change: Partial<Looking>) => setLooking({ ...looking, [section]: { query, category, index: 0, ...change } });
+  const list = useRef<FlatList<Entry>>(null);
   const headerHeight = useRef(0);
   const isOpen = useIsOpen();
+  const library = useDiscoveryLibrary();
   const t = UI[locale];
 
   const all = useMemo(() => TOPICS.map((topic) => summarizeTopic(topic, locale, level)), [locale, level]);
@@ -58,66 +74,124 @@ export default function BrowseScreen() {
     }, 300);
     return () => clearTimeout(timer);
   }, [all]);
-  const visible = useMemo(() => applyDiscoverFilters(all, { query, category, locale }), [all, query, category, locale]);
-  const counts = useMemo(() => countTopicsByCategory(all), [all]);
+  // Also on coming back to this screen, which may be after the internet did.
+  useFocusEffect(
+    useCallback(() => {
+      if (section === "discoveries") refreshDiscoveries();
+    }, [section]),
+  );
+
+  const topics = useMemo(() => applyDiscoverFilters(all, { ...looking.play, locale }), [all, looking.play, locale]);
+  const { saved } = library;
+  const cards = library.list ?? NO_CARDS;
+  const offline = library.server === "unreachable";
+  // Without the internet the ones on the phone come first, or nobody would
+  // find them among hundreds.
+  const found = useMemo(() => {
+    const matches = filterDiscoveries(cards, looking.discoveries);
+    return offline ? [...matches.filter((card) => saved.has(card.slug)), ...matches.filter((card) => !saved.has(card.slug))] : matches;
+  }, [cards, looking.discoveries, offline, saved]);
+  useEffect(() => {
+    if (section !== "discoveries") return;
+    let timer = setTimeout(function prepare() {
+      if (prepareCards(cards)) timer = setTimeout(prepare, 0);
+    }, 300);
+    return () => clearTimeout(timer);
+  }, [section, cards]);
+  const counts = useMemo(() => countTopicsByCategory(section === "play" ? all : cards), [section, all, cards]);
+  const visible = useMemo<readonly Entry[]>(
+    () => (section === "play" ? topics.map((topic) => ({ kind: "topic", topic })) : found.map((card) => ({ kind: "discovery", card }))),
+    [section, topics, found],
+  );
   const page = pageOf(visible, index, PAGE_SIZE);
   const turn = (next: number) => {
-    setView({ query, category, index: next });
+    look({ index: next });
     list.current?.scrollToOffset({ offset: headerHeight.current, animated: false });
   };
-  const clearFilters = () => setView({ query: "", category: "all", index: 0 });
+  const canRead = (card: ListedDiscovery) => !offline || saved.has(card.slug);
+  const today = cards[day % cards.length];
   const surprise = () => {
+    if (section === "discoveries") {
+      const pick = pickSurpriseTopic(surprisePool(found, cards, canRead), [...saved]);
+      if (pick) openDiscovery(pick.slug);
+      return;
+    }
     const pick = pickSurpriseTopic(
-      surprisePool(visible, all, (topic) => isOpen(topic.slug)),
+      surprisePool(topics, all, (topic) => isOpen(topic.slug)),
       fullPassport(state).explored,
     );
     if (pick) openTopic(pick.slug);
   };
 
+  const count = section === "play" ? wonderCount : discoveryCount;
+  // Without one card there is nothing to search.
+  const empty = section === "discoveries" && cards.length === 0;
   return (
     <SafeAreaView edges={["top"]} style={{ flex: 1, backgroundColor: theme.palette.paper }}>
       <FlatList
         ref={list}
         testID="screen-browse"
         data={opened ? page.items : []}
-        keyExtractor={(topic) => topic.slug}
+        keyExtractor={(entry) => (entry.kind === "topic" ? entry.topic.slug : entry.card.slug)}
         initialNumToRender={6}
         windowSize={7}
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={[styles.screen, { gap: SPACE.md }]}
-        renderItem={({ item }) => <TopicCard topic={item} locked={!isOpen(item.slug)} />}
+        renderItem={({ item }) =>
+          item.kind === "topic" ? <TopicCard topic={item.topic} locked={!isOpen(item.topic.slug)} /> : <DiscoveryCard card={item.card} saved={saved.has(item.card.slug)} />
+        }
         ListHeaderComponent={
           <View style={{ gap: SPACE.md }} onLayout={(event) => (headerHeight.current = event.nativeEvent.layout.height)}>
             <View testID="browse-header">
               <Heading size={28}>{t.browse}</Heading>
             </View>
-            <SearchBox value={query} onChange={setQuery} />
-            <CategoryPills value={category} counts={counts} onChange={setCategory} />
-            <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: SPACE.sm }}>
-              <View testID="discover-result-count" accessibilityLiveRegion="polite" style={{ flexShrink: 1 }}>
-                <Txt bold tone="muted">
-                  {wonderCount(locale, visible.length)}
-                </Txt>
-              </View>
-              <Button
-                testID="surprise-me-button"
-                variant="pill"
-                role="link"
-                label={`🎲 ${t.surprise}`}
-                accessibilityLabel={t.surprise}
-                accessibilityHint={t.surpriseHint}
-                onPress={surprise}
-              />
-            </View>
+            <SectionTabs
+              value={section}
+              onChange={setSection}
+              tabs={[
+                { id: "play", icon: "🎮", label: t.play },
+                { id: "discoveries", icon: "🔭", label: t.discoveries },
+              ]}
+            />
+            {section === "discoveries" ? <DiscoveryNews library={library} /> : null}
+            {empty ? null : (
+              <>
+                <SearchBox label={section === "play" ? t.search : t.discoverySearch} value={query} onChange={(next) => look({ query: next })} />
+                <CategoryPills value={category} counts={counts} spoken={count} onChange={(next) => look({ category: next })} />
+                <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: SPACE.sm }}>
+                  <View testID="discover-result-count" accessibilityLiveRegion="polite" style={{ flexShrink: 1 }}>
+                    <Txt bold tone="muted">
+                      {count(locale, visible.length)}
+                    </Txt>
+                  </View>
+                  <Button
+                    testID="surprise-me-button"
+                    variant="pill"
+                    role="link"
+                    label={`🎲 ${t.surprise}`}
+                    accessibilityLabel={t.surprise}
+                    accessibilityHint={section === "play" ? t.surpriseHint : t.discoverySurpriseHint}
+                    onPress={surprise}
+                  />
+                </View>
+                {section === "discoveries" && query === "" && category === "all" && today && canRead(today) ? (
+                  <View testID="discovery-today" style={{ gap: SPACE.sm }}>
+                    <Heading size={18}>{t.discoveryToday}</Heading>
+                    <DiscoveryCard testID="discovery-today-card" card={today} saved={saved.has(today.slug)} />
+                    <Heading size={18}>{t.discoveryAll}</Heading>
+                  </View>
+                ) : null}
+              </>
+            )}
           </View>
         }
         ListFooterComponent={opened ? <Pager testID="browse-pages" page={page} onTurn={turn} /> : undefined}
         ListEmptyComponent={
-          opened ? (
+          opened && !empty ? (
             <Card testID="topic-list-empty">
-              <Txt bold>{t.noMatch}</Txt>
+              <Txt bold>{section === "play" ? t.noMatch : t.discoveryNoMatch}</Txt>
               <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
-                <Button testID="discover-clear-filters" label={t.clearFilters} onPress={clearFilters} />
+                <Button testID="discover-clear-filters" label={t.clearFilters} onPress={() => look(EVERYTHING)} />
               </View>
             </Card>
           ) : undefined
@@ -127,12 +201,26 @@ export default function BrowseScreen() {
   );
 }
 
+const NO_CARDS: readonly ListedDiscovery[] = [];
+
+// What to say above the Discoveries: nothing at all when they are here and new.
+function DiscoveryNews({ library: { list, server, asking, saved } }: { library: LibraryState }) {
+  const { locale } = useApp();
+  const t = UI[locale];
+  const none = !list?.length;
+  if (server === "unreachable" || (server === "reached" && none)) {
+    const body = none ? t.discoveryUnreachableNone : list.some((card) => saved.has(card.slug)) ? t.discoveryUnreachableSaved : null;
+    return <Unreachable testID="discoveries-unreachable" title={t.discoveryUnreachable} body={body} asking={asking} onRetry={refreshDiscoveries} />;
+  }
+  return none ? <Txt tone="muted">{t.discoveryLoading}</Txt> : null;
+}
+
 function openTopic(slug: string) {
   if (getWonder(slug)) openPlay(slug);
   else openArticle(slug);
 }
 
-function SearchBox({ value, onChange }: { value: string; onChange: (value: string) => void }) {
+function SearchBox({ label, value, onChange }: { label: string; value: string; onChange: (value: string) => void }) {
   const { locale, theme } = useApp();
   const { palette } = theme;
   const t = UI[locale];
@@ -153,9 +241,9 @@ function SearchBox({ value, onChange }: { value: string; onChange: (value: strin
         testID="discover-search-input"
         value={value}
         onChangeText={onChange}
-        placeholder={t.search}
+        placeholder={label}
         placeholderTextColor={palette.muted}
-        accessibilityLabel={t.search}
+        accessibilityLabel={label}
         returnKeyType="search"
         autoCorrect={false}
         autoCapitalize="none"
@@ -198,10 +286,12 @@ function SearchBox({ value, onChange }: { value: string; onChange: (value: strin
 function CategoryPills({
   value,
   counts,
+  spoken,
   onChange,
 }: {
   value: CategoryFilter;
   counts: CategoryCounts;
+  spoken: (locale: Locale, count: number) => string;
   onChange: (value: CategoryFilter) => void;
 }) {
   const { locale } = useApp();
@@ -226,7 +316,7 @@ function CategoryPills({
               variant="pill"
               active={option === value}
               label={`${name} · ${count}`}
-              accessibilityLabel={`${name}, ${wonderCount(locale, count)}`}
+              accessibilityLabel={`${name}, ${spoken(locale, count)}`}
               onPress={() => onChange(option)}
             />
           );

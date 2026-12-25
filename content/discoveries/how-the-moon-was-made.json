@@ -1,0 +1,179 @@
+{
+  "slug": "how-the-moon-was-made",
+  "category": "space",
+  "color": "space",
+  "icon": "🌕",
+  "title": {
+    "en": "How the Moon was made",
+    "vi": "Mặt Trăng ra đời thế nào?"
+  },
+  "hook": {
+    "en": "Our quiet Moon probably had a very loud beginning.",
+    "vi": "Mặt Trăng hiền hòa có lẽ đã ra đời trong một cú va chạm dữ dội."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An artist's picture of two worlds crashing near another star, much like the crash that may have made our Moon",
+      "vi": "Tranh minh họa hai thiên thể đâm vào nhau ở gần một ngôi sao khác, giống vụ va chạm có lẽ đã tạo ra Mặt Trăng"
+    },
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artist%27s_concept_of_collision_at_HD_172555.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Where did the Moon probably come from?",
+      "vi": "Mặt Trăng có lẽ từ đâu mà có?"
+    },
+    "choices": [
+      {
+        "en": "Pieces thrown out by a giant crash",
+        "vi": "Từ những mảnh vỡ của một vụ va chạm khổng lồ"
+      },
+      {
+        "en": "A passing world that Earth caught",
+        "vi": "Là một thiên thể bay ngang và bị Trái Đất giữ lại"
+      },
+      {
+        "en": "A bubble that spun off a fast Earth",
+        "vi": "Là một mẩu văng ra khi Trái Đất quay quá nhanh"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "People once took all three ideas seriously. Moon rocks brought home by astronauts fit the giant crash best.",
+      "vi": "Cả ba ý này từng được các nhà khoa học xem xét. Đá Mặt Trăng do phi hành gia mang về khớp nhất với vụ va chạm khổng lồ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "When Earth was very young, it had no Moon. Then, scientists think, another world about as big as Mars crashed into it.\n\nThe crash was so strong that rock melted. Hot bits flew up into space. Gravity pulled many of them together into a ball. That ball became our Moon.\n\nNobody was there to see it. So how do we know? Astronauts brought Moon rocks home. Inside, they are a lot like rocks from Earth.",
+      "explorer": "About 4.5 billion years ago, the young solar system was a dangerous place. Large lumps of rock kept running into each other. Scientists think one of them, a world about the size of Mars, struck the young Earth. They call it Theia.\n\nThe blow melted huge amounts of rock and threw some of it into orbit. That material gathered into the Moon.\n\nThe best clues came from the Apollo astronauts, who carried home 382 kilograms of Moon rock and soil. The rocks are strikingly similar to Earth's, as if the two worlds share a family history. They also hold very little of the stuff that boils away easily. That makes sense if they were once extremely hot.\n\nEven the pale parts of the Moon you see at night are a clue. They are made of a light rock that floated to the top when the Moon was covered by an ocean of melted rock.",
+      "adult": "Before the Apollo landings there were three main ideas about the Moon. Perhaps Earth captured a passing body. Perhaps the two grew side by side. Or perhaps a fast-spinning Earth threw off a piece of itself.\n\nThen astronauts returned with 382 kilograms of samples, and none of the three fitted well. A captured stranger should be made of different stuff from Earth, yet the oxygen in lunar rock matches ours almost perfectly. A twin or a broken-off piece should have the same minerals, yet Moon rock is short of water and other substances that evaporate easily.\n\nA giant impact accounts for both patterns. A Mars-sized body, nicknamed Theia, struck the young Earth, and the debris that stayed in orbit became the Moon. The energy left the new Moon covered in magma. Pale minerals floated up and hardened into the bright highlands we still see.\n\nIt also helps explain the Moon's small core. Earth's iron-rich core is roughly 30 percent of its mass, but the Moon's core is less than 2 percent of its mass. Much of the heavy iron may have sunk into Earth.\n\nOne detail is still argued over: speed. Many models have the Moon gathering over months or years. A detailed computer simulation published in 2022 suggested that it could have been in orbit within hours.",
+      "deep_dive": "The giant impact is the leading explanation for the Moon, but its strongest evidence is also its biggest headache.\n\nAtoms of one element can differ slightly in mass; these versions are called isotopes. Each body in the solar system tends to carry its own mixture, a kind of chemical fingerprint. Rocks from Mars do not match rocks from Earth. Rocks from the Moon very nearly do. That ties the Moon firmly to Earth, but early computer models built the Moon mainly from Theia, the body that hit us. Why should a stranger share our fingerprint?\n\nSeveral answers are being tested. Theia may have formed close to Earth, from almost the same ingredients. The impact may have created a cloud of vaporised rock in which material from both worlds mixed. Or the Moon may contain more of Earth than the older models allowed. In 2022, simulations with unusually fine detail produced a Moon-like body within hours, its outer layers rich in material from Earth. That version could also explain why the Moon's crust is thin and its orbit is tilted.\n\nThe date is uncertain as well. Rock ages point to an event about 4.5 billion years ago, when the solar system was only some tens of millions of years old, but researchers have not settled on one figure.\n\nAnd what became of Theia? No surviving piece has been identified among asteroids or meteorites. In 2023 a team led from Caltech proposed that parts of it are beneath our feet. Earthquake waves slow down in two continent-sized regions near Earth's core, one under Africa and one under the Pacific. The team's models show that dense, iron-rich rock from Theia could have sunk there and stayed. It is an intriguing idea, not a proven one.\n\nNew samples could help. The Apollo rocks came from only a few places. Rock from other regions, and from deeper down, would let scientists test which version of the crash comes closest to the truth."
+    },
+    "vi": {
+      "kids": "Khi Trái Đất còn rất trẻ, trên trời chưa có Mặt Trăng. Các nhà khoa học cho rằng khi ấy có một thiên thể to cỡ Sao Hỏa đâm sầm vào Trái Đất.\n\nCú va chạm mạnh đến mức đá cũng chảy ra. Những mảnh đá nóng bắn lên không gian. Lực hấp dẫn kéo nhiều mảnh lại với nhau thành một quả cầu. Quả cầu ấy chính là Mặt Trăng.\n\nLúc đó chưa có ai để nhìn thấy cả. Vậy làm sao ta biết? Các phi hành gia đã mang đá Mặt Trăng về. Thành phần của chúng rất giống đá trên Trái Đất.",
+      "explorer": "Khoảng 4,5 tỉ năm trước, hệ Mặt Trời non trẻ là một nơi đầy nguy hiểm. Những khối đá lớn liên tục đâm vào nhau. Các nhà khoa học cho rằng một trong số đó, to cỡ Sao Hỏa, đã đâm vào Trái Đất lúc còn trẻ. Họ đặt tên cho nó là Theia.\n\nCú va chạm làm nóng chảy một lượng đá khổng lồ và hất một phần lên quỹ đạo quanh Trái Đất. Số vật chất ấy tụ lại thành Mặt Trăng.\n\nManh mối tốt nhất đến từ các phi hành gia Apollo. Họ đã mang về 382 kilôgam đất đá Mặt Trăng. Đá ở đó giống đá Trái Đất đến kinh ngạc, như thể hai nơi là họ hàng của nhau. Chúng cũng chứa rất ít những chất dễ bay hơi. Điều này hợp lý nếu chúng từng bị nung cực nóng.\n\nNgay cả những vùng sáng trên Mặt Trăng mà em thấy mỗi đêm cũng là một manh mối. Chúng được tạo nên từ một loại đá nhẹ. Khi Mặt Trăng còn bị phủ kín bởi một đại dương đá nóng chảy, loại đá này đã nổi lên trên cùng.",
+      "adult": "Trước các chuyến bay Apollo, có ba giả thuyết chính về Mặt Trăng. Có thể Trái Đất đã bắt giữ một thiên thể bay ngang qua. Có thể hai bên lớn lên cạnh nhau. Hoặc Trái Đất từng quay quá nhanh và làm văng đi một phần của chính mình.\n\nRồi các phi hành gia mang về 382 kilôgam mẫu đất đá, và cả ba giả thuyết đều không khớp hẳn. Nếu là \"kẻ lạ\" bị bắt giữ, Mặt Trăng phải có thành phần khác Trái Đất, thế mà oxy trong đá Mặt Trăng lại gần như trùng khớp với oxy trên Trái Đất. Nếu là anh em sinh đôi hoặc một mảnh văng ra, khoáng vật hai bên phải như nhau, thế mà đá Mặt Trăng lại thiếu nước và những chất dễ bay hơi.\n\nMột vụ va chạm khổng lồ giải thích được cả hai điều. Một thiên thể cỡ Sao Hỏa, được đặt tên là Theia, đâm vào Trái Đất non trẻ, và phần vật chất ở lại trên quỹ đạo đã trở thành Mặt Trăng. Năng lượng va chạm khiến Mặt Trăng mới sinh bị magma bao phủ. Các khoáng vật màu nhạt nổi lên rồi cứng lại thành những vùng cao sáng màu mà ngày nay ta vẫn thấy.\n\nGiả thuyết này cũng giúp lý giải vì sao lõi Mặt Trăng rất nhỏ. Lõi giàu sắt chiếm khoảng 30% khối lượng Trái Đất, còn lõi Mặt Trăng chưa tới 2% khối lượng của nó. Có lẽ phần lớn sắt nặng đã chìm vào Trái Đất.\n\nMột điểm vẫn còn tranh luận là tốc độ. Nhiều mô hình cho rằng Mặt Trăng tụ lại trong nhiều tháng hoặc nhiều năm. Một mô phỏng máy tính rất chi tiết công bố năm 2022 lại cho thấy có thể chỉ mất vài giờ.",
+      "deep_dive": "Vụ va chạm khổng lồ là cách giải thích được ủng hộ nhiều nhất về Mặt Trăng, nhưng bằng chứng mạnh nhất của nó cũng chính là chỗ gây đau đầu nhất.\n\nCác nguyên tử của cùng một nguyên tố có thể nặng nhẹ hơi khác nhau, gọi là các đồng vị. Mỗi thiên thể trong hệ Mặt Trời thường có một tỉ lệ đồng vị riêng, giống như dấu vân tay hóa học. Đá Sao Hỏa không khớp với đá Trái Đất. Đá Mặt Trăng thì gần như khớp hoàn toàn. Điều đó gắn chặt Mặt Trăng với Trái Đất. Thế nhưng trong các mô hình máy tính ban đầu, Mặt Trăng lại được tạo ra chủ yếu từ Theia, thiên thể đã đâm vào chúng ta. Vì sao một kẻ xa lạ lại có cùng \"dấu vân tay\" với Trái Đất?\n\nCó vài lời giải đang được kiểm tra. Có thể Theia hình thành gần Trái Đất, từ những nguyên liệu gần như giống hệt. Có thể vụ va chạm tạo ra một đám mây đá bay hơi, trong đó vật chất của hai bên trộn lẫn. Cũng có thể Mặt Trăng chứa nhiều vật chất của Trái Đất hơn các mô hình cũ. Năm 2022, những mô phỏng có độ chi tiết rất cao đã tạo ra một thiên thể giống Mặt Trăng chỉ trong vài giờ, với lớp ngoài giàu vật chất từ Trái Đất. Kịch bản ấy còn có thể giải thích quỹ đạo nghiêng và lớp vỏ mỏng của Mặt Trăng.\n\nThời điểm xảy ra cũng chưa chắc chắn. Tuổi của đá cho thấy vụ va chạm diễn ra vài chục triệu năm sau khi hệ Mặt Trời bắt đầu hình thành, tức khoảng 4,5 tỉ năm trước, nhưng các nhà nghiên cứu chưa thống nhất một con số.\n\nCòn Theia thì sao? Chưa ai nhận ra mảnh nào của nó trong các tiểu hành tinh hay thiên thạch. Năm 2023, một nhóm nghiên cứu do Caltech dẫn đầu cho rằng một phần Theia đang nằm ngay dưới chân chúng ta. Sóng động đất truyền chậm lại ở hai vùng rộng cỡ lục địa gần lõi Trái Đất, một ở dưới châu Phi và một ở dưới Thái Bình Dương. Mô hình của nhóm cho thấy đá nặng, giàu sắt của Theia có thể đã chìm xuống và ở lại đó. Đây là một ý tưởng hấp dẫn, nhưng chưa được chứng minh.\n\nNhững mẫu đá mới có thể giúp ích. Đá Apollo chỉ đến từ vài địa điểm. Đá lấy ở những vùng khác và ở sâu hơn sẽ giúp các nhà khoa học kiểm tra xem kịch bản va chạm nào gần sự thật nhất."
+    }
+  },
+  "didYouKnow": {
+    "en": "The Moon is slowly leaving us! Each year it moves a few centimetres farther from Earth. That is so slow that it will still shine in your sky all your life.",
+    "vi": "Mặt Trăng đang từ từ rời xa chúng ta! Mỗi năm nó cách Trái Đất thêm vài xentimét. Đừng lo, chừng ấy ít lắm, cả đời em vẫn sẽ nhìn thấy Mặt Trăng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "Theia",
+        "vi": "Theia"
+      },
+      "meaning": {
+        "en": "The name scientists give to the world that probably hit the young Earth.",
+        "vi": "Tên các nhà khoa học đặt cho thiên thể có lẽ đã đâm vào Trái Đất thời còn trẻ."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "lực hấp dẫn"
+      },
+      "meaning": {
+        "en": "The pull that draws things together. It keeps your feet on the ground.",
+        "vi": "Lực kéo các vật lại gần nhau. Nhờ nó mà chân em đứng được trên mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "magma",
+        "vi": "magma"
+      },
+      "meaning": {
+        "en": "Rock so hot that it has melted.",
+        "vi": "Đá nóng đến mức chảy ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What are Moon rocks like inside?",
+        "vi": "Đá Mặt Trăng có thành phần như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Just like ice",
+          "vi": "Giống hệt băng"
+        },
+        {
+          "en": "Like nothing else we know",
+          "vi": "Không giống thứ gì ta từng biết"
+        },
+        {
+          "en": "A lot like rocks from Earth",
+          "vi": "Rất giống đá trên Trái Đất"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "That is a big clue. It suggests that Earth and the Moon share the same beginnings.",
+        "vi": "Đó là một manh mối lớn. Nó cho thấy Trái Đất và Mặt Trăng có chung nguồn gốc."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the Moon do a little more each year?",
+        "vi": "Mỗi năm, Mặt Trăng thay đổi một chút như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It grows bigger",
+          "vi": "To thêm một chút"
+        },
+        {
+          "en": "It moves away from Earth",
+          "vi": "Rời xa Trái Đất thêm một chút"
+        },
+        {
+          "en": "It comes closer to Earth",
+          "vi": "Lại gần Trái Đất thêm một chút"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It moves only a few centimetres in a whole year, so you cannot notice it by looking.",
+        "vi": "Cả năm nó chỉ xa thêm vài xentimét, nên nhìn bằng mắt thì em không nhận ra được."
+      }
+    }
+  ],
+  "related": [
+    "the-moon-keeps-one-face",
+    "what-is-gravity",
+    "why-uranus-rolls-on-its-side",
+    "mid-autumn-moon-tides"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Moon Formation",
+      "url": "https://science.nasa.gov/moon/formation/"
+    },
+    {
+      "title": "NASA: Collision May Have Formed the Moon in Mere Hours",
+      "url": "https://www.nasa.gov/solar-system/collision-may-have-formed-the-moon-in-mere-hours-simulations-reveal/"
+    },
+    {
+      "title": "Natural History Museum: How did the Moon form?",
+      "url": "https://www.nhm.ac.uk/discover/how-did-the-moon-form.html"
+    },
+    {
+      "title": "Caltech: The remains of an ancient planet lie deep within Earth",
+      "url": "https://www.caltech.edu/about/news/the-remains-of-an-ancient-planet-lie-deep-within-earth"
+    },
+    {
+      "title": "NASA Science: Moon Facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    }
+  ]
+}
