@@ -1,0 +1,187 @@
+{
+  "slug": "water-on-ancient-mars",
+  "category": "space",
+  "color": "earth",
+  "icon": "💧",
+  "title": {
+    "en": "When Mars had rivers and lakes",
+    "vi": "Khi Sao Hỏa còn có sông hồ"
+  },
+  "hook": {
+    "en": "Smooth, round pebbles on Mars tell of a stream that dried up long ago.",
+    "vi": "Những viên sỏi tròn nhẵn trên Sao Hỏa kể về một dòng suối đã cạn từ rất lâu."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The broken slab of rock called Hottah on Mars, made of sand and pebbles once carried by a stream, seen by the Curiosity rover",
+      "vi": "Phiến đá vỡ mang tên Hottah trên Sao Hỏa, làm từ cát và sỏi do một dòng suối xưa mang tới, xe tự hành Curiosity chụp"
+    },
+    "credit": "NASA/JPL-Caltech/MSSS",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA17062"
+  },
+  "guess": {
+    "question": {
+      "en": "A rover found smooth, round pebbles on dry Mars. What made them round?",
+      "vi": "Một xe tự hành tìm thấy sỏi tròn nhẵn trên Sao Hỏa khô cằn. Vì sao chúng tròn?"
+    },
+    "choices": [
+      {
+        "en": "Strong wind rolled them around",
+        "vi": "Gió mạnh lăn chúng đi"
+      },
+      {
+        "en": "They fell from space that way",
+        "vi": "Chúng rơi từ vũ trụ xuống đã tròn sẵn"
+      },
+      {
+        "en": "A stream tumbled them along",
+        "vi": "Một dòng suối cuốn chúng đi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The pebbles are too big for the wind to carry. Flowing water rolled and bumped them until their corners wore off.",
+      "vi": "Những viên sỏi này quá to, gió không mang nổi. Nước chảy làm chúng lăn và va vào nhau đến khi mòn hết góc cạnh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Mars is a dry, cold desert today. No rivers run there. But long, long ago, it was different!\n\nA robot called Curiosity drove across Mars and found small stones stuck together in a rock. The stones were smooth and round, just like pebbles in a stream on Earth.\n\nPebbles get round when water rolls them along and they bump into each other. So water once flowed right there. Mars had streams, and it had lakes too!",
+      "explorer": "In 2012, the rover Curiosity stopped at a broken slab of rock. It looked like old concrete, with little stones set in sand. Many of the stones were round. The largest were about as big as a walnut, far too big for the wind to carry. Only flowing water could have brought them there and smoothed them.\n\nScientists worked out that the stream was somewhere between ankle deep and waist deep, and ran at about walking speed.\n\nTen years later, the same rover came across tiny ripples turned to stone. They are just 6 millimeters high. Small waves made them on the bottom of a shallow lake, about 3.7 billion years ago. Another rover, Perseverance, is exploring a crater that once held a big lake with a river running in.\n\nNow the air on Mars is so thin that puddles cannot last. The water that is left is mostly ice.",
+      "adult": "How can you tell that a desert used to be wet? You look for things that only water makes.\n\nCuriosity found the first clue in 2012, soon after landing in Gale crater: a layer of gravel hardened into rock. Researchers studied 515 pebbles in the pictures, and nearly all had been worn smooth. Wind cannot move stones of that size, so a stream must have done it.\n\nThe next clue was even more delicate. In 2022, the rover saw wave marks preserved in stone, 6 millimeters high and 4 to 5 centimeters apart. From their shape, a team led by Claire Mondro worked out that the lake was shallow, probably no more than 2 meters from top to bottom. The water must have been open to the air, because wind cannot make waves beneath ice. That was around 3.7 billion years ago.\n\nFar away in Jezero crater, the Perseverance rover has been studying the remains of a river delta. In 2026, scientists described what appears to be an old beach there, shaped by waves.\n\nSo where did it all go? Some of the water escaped to space as Mars lost most of its air. NASA-funded research from 2021 suggests that a large part never left. It was built into minerals and is still locked inside the rocks.",
+      "deep_dive": "Few people who study Mars doubt that it once had liquid water. The arguments are about how much, for how long and where it went.\n\nClimate is one difficulty. The young Sun was fainter than it is now, and many models can only make early Mars icy, with lakes hidden under a frozen lid. The ripples in Gale crater are awkward for that view. They are tiny, 4 to 5 centimeters from crest to crest, and could only form where wind touched the water. At least there, around 3.7 billion years ago, the lakes were open. This does not prove that Mars was warm all the time. The wet spells may have come and gone.\n\nThe next question is the missing water. Hydrogen gives a hint, since it comes in a light form and a heavy form called deuterium. The light one escapes to space more easily, so a planet that loses water this way is left with a larger share of deuterium. In 2021, Eva Scheller and colleagues compared that signature with the amount of water Mars seems to have started with, enough for a layer 100 to 1,500 meters deep over the whole planet. Escape alone did not fit. They concluded that between 30 and 99 percent of the water ended up inside minerals in the crust.\n\nCould some still be liquid? In 2024, a team using quake data from the InSight lander argued that cracks 11.5 to 20 kilometers down may be full of water. A year later, Bruce Jakosky showed that ice or empty cracks could explain the same data, so the amount might be anything from zero to a layer 2 kilometers thick.\n\nThe wide ranges in these results show how much is still unknown. What the rocks do make clear is that Mars had places where water stayed long enough to build beaches, deltas and lake beds. Whether anything ever lived in them is still an open question."
+    },
+    "vi": {
+      "kids": "Ngày nay, Sao Hỏa là một sa mạc khô và lạnh. Ở đó không có con sông nào chảy cả. Nhưng ngày xửa ngày xưa thì khác lắm!\n\nMột chú rô-bốt tên là Curiosity chạy trên Sao Hỏa và tìm thấy những viên đá nhỏ dính chặt trong một tảng đá. Chúng tròn và nhẵn, y như sỏi dưới suối ở Trái Đất.\n\nSỏi tròn là vì nước cuốn chúng lăn đi, viên nọ va vào viên kia. Vậy là ngày trước, nước đã chảy đúng chỗ ấy. Sao Hỏa từng có suối, có cả hồ nữa!",
+      "explorer": "Năm 2012, xe tự hành Curiosity dừng lại bên một phiến đá vỡ. Nó trông như bê tông cũ, có nhiều viên đá nhỏ nằm lẫn trong cát. Nhiều viên tròn nhẵn. Viên lớn nhất cỡ quả óc chó, rộng chừng 4 xentimét, gió không thể nào mang nổi. Chỉ có nước chảy mới đưa được chúng tới đó và mài nhẵn chúng.\n\nCác nhà khoa học tính ra dòng suối ấy sâu từ mắt cá chân đến ngang hông người lớn, nước chảy nhanh cỡ người đi bộ.\n\nMười năm sau, chính chiếc xe này gặp những gợn sóng nhỏ xíu đã hóa đá, chỉ cao 6 milimét. Sóng lăn tăn đã tạo ra chúng dưới đáy một cái hồ nông, cách đây khoảng 3,7 tỉ năm. Một xe khác tên là Perseverance đang khám phá miệng hố từng chứa một hồ lớn có sông đổ vào.\n\nBây giờ, không khí trên Sao Hỏa loãng đến mức vũng nước nào cũng không tồn tại được lâu. Nước còn lại chủ yếu là băng.",
+      "adult": "Làm sao biết một sa mạc từng có nước? Ta đi tìm những thứ mà chỉ nước mới tạo ra được.\n\nCuriosity tìm thấy manh mối đầu tiên năm 2012, không lâu sau khi đáp xuống miệng hố Gale: một lớp sỏi đã kết lại thành đá. Các nhà nghiên cứu xem xét 515 viên sỏi trong ảnh và thấy gần như viên nào cũng bị mài nhẵn. Gió không đẩy nổi những viên đá cỡ ấy, nên hẳn một dòng suối đã làm việc đó.\n\nManh mối tiếp theo còn tinh tế hơn. Năm 2022, chiếc xe nhìn thấy dấu sóng in trong đá, cao 6 milimét, cách nhau 4 đến 5 xentimét. Dựa vào hình dạng của chúng, nhóm của Claire Mondro tính ra cái hồ khi ấy sâu chưa tới khoảng 2 mét. Mặt hồ phải thông thoáng với không khí, vì gió không thể tạo sóng bên dưới lớp băng. Chuyện đó xảy ra cách đây khoảng 3,7 tỉ năm.\n\nỞ miệng hố Jezero xa đó, xe Perseverance đang nghiên cứu dấu tích của một châu thổ sông, kiểu đất bồi như ở đồng bằng sông Cửu Long. Năm 2026, các nhà khoa học mô tả một nơi có vẻ là bãi bờ cổ do sóng tạo nên.\n\nVậy nước đã đi đâu? Một phần thoát ra vũ trụ khi Sao Hỏa mất gần hết khí quyển. Một nghiên cứu năm 2021 do NASA tài trợ cho rằng phần lớn hơn ta tưởng chưa hề rời đi. Nước đã đi vào thành phần của khoáng vật và đến nay vẫn bị khóa trong đá.",
+      "deep_dive": "Trong giới nghiên cứu Sao Hỏa, ít ai còn nghi ngờ việc hành tinh này từng có nước lỏng. Điều người ta tranh luận là có bao nhiêu nước, tồn tại bao lâu và đã đi đâu.\n\nKhí hậu là một chỗ khó giải thích. Mặt Trời thuở trẻ mờ hơn bây giờ, và nhiều mô hình chỉ cho ra một Sao Hỏa băng giá, với những hồ nước nằm dưới nắp băng. Các gợn sóng ở miệng hố Gale lại không hợp với cách nhìn đó. Chúng rất nhỏ, đỉnh nọ cách đỉnh kia 4 đến 5 xentimét, và chỉ có thể hình thành ở nơi gió chạm được mặt nước. Ít nhất là ở đó, vào khoảng 3,7 tỉ năm trước, mặt hồ không đóng băng. Điều này chưa chứng minh được rằng Sao Hỏa lúc nào cũng ấm. Những thời kỳ ẩm ướt có thể đến rồi lại đi.\n\nCâu hỏi tiếp theo là số nước bị mất. Hydro cho ta một gợi ý, vì nó có loại nhẹ và loại nặng gọi là đơteri. Loại nhẹ dễ thoát ra vũ trụ hơn, nên hành tinh nào mất nước theo cách này sẽ còn lại tỉ lệ đơteri cao hơn. Năm 2021, Eva Scheller và đồng nghiệp so sánh dấu hiệu ấy với lượng nước mà Sao Hỏa có lẽ có lúc đầu, đủ phủ cả hành tinh một lớp sâu 100 đến 1.500 mét. Chỉ riêng việc nước thoát đi thì không khớp số liệu. Họ kết luận rằng từ 30 đến 99 phần trăm lượng nước đã nằm lại trong khoáng vật của lớp vỏ.\n\nLiệu có còn nước ở dạng lỏng? Năm 2024, một nhóm dùng dữ liệu động đất của tàu đổ bộ InSight lập luận rằng các khe nứt ở độ sâu 11,5 đến 20 kilômét có thể chứa đầy nước. Một năm sau, Bruce Jakosky chỉ ra rằng băng hoặc khe nứt rỗng cũng giải thích được dữ liệu đó, nên lượng nước có thể là bất cứ mức nào, từ không có gì đến một lớp dày 2 kilômét.\n\nNhững khoảng số rộng như vậy cho thấy còn rất nhiều điều chưa biết. Điều mà đá nói rõ là Sao Hỏa từng có những nơi nước ở lại đủ lâu để tạo thành bãi bờ, châu thổ và đáy hồ. Còn việc có sinh vật nào từng sống ở đó hay không thì vẫn là câu hỏi để ngỏ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Curiosity also found ripples turned to stone. Small waves made them at the bottom of a Martian lake about 3.7 billion years ago.",
+    "vi": "Curiosity còn tìm thấy những gợn sóng đã hóa đá. Sóng nhỏ tạo ra chúng dưới đáy một cái hồ trên Sao Hỏa khoảng 3,7 tỉ năm trước."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pebble",
+        "vi": "sỏi"
+      },
+      "meaning": {
+        "en": "A small stone, often smooth and round.",
+        "vi": "Viên đá nhỏ, thường tròn và nhẵn."
+      }
+    },
+    {
+      "term": {
+        "en": "rover",
+        "vi": "xe tự hành"
+      },
+      "meaning": {
+        "en": "A robot car that explores another world.",
+        "vi": "Chiếc xe rô-bốt đi khám phá một thế giới khác."
+      }
+    },
+    {
+      "term": {
+        "en": "delta",
+        "vi": "châu thổ"
+      },
+      "meaning": {
+        "en": "Land built where a river drops its mud and sand into a lake or sea.",
+        "vi": "Vùng đất do sông bồi bùn cát ở nơi đổ ra hồ hoặc biển."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is Mars like today?",
+        "vi": "Sao Hỏa ngày nay thế nào?"
+      },
+      "choices": [
+        {
+          "en": "A dry, cold desert",
+          "vi": "Một sa mạc khô và lạnh"
+        },
+        {
+          "en": "A warm, green jungle",
+          "vi": "Một khu rừng xanh ấm áp"
+        },
+        {
+          "en": "A planet covered by sea",
+          "vi": "Một hành tinh phủ đầy biển"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The air is now too thin for rivers and lakes. Most of the water left there is ice.",
+        "vi": "Không khí nay quá loãng nên không thể có sông hồ. Nước còn lại ở đó chủ yếu là băng."
+      }
+    },
+    {
+      "question": {
+        "en": "What made the stone ripples that Curiosity found?",
+        "vi": "Điều gì tạo ra những gợn sóng hóa đá mà Curiosity tìm thấy?"
+      },
+      "choices": [
+        {
+          "en": "Footprints",
+          "vi": "Dấu chân"
+        },
+        {
+          "en": "Small waves in a lake",
+          "vi": "Sóng nhỏ trong hồ"
+        },
+        {
+          "en": "Falling rocks",
+          "vi": "Đá rơi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Little waves push sand back and forth into ridges. Later the sand hardened into rock.",
+        "vi": "Sóng nhỏ đẩy cát qua lại thành từng gờ. Về sau cát cứng lại thành đá."
+      }
+    }
+  ],
+  "related": [
+    "why-mars-is-red",
+    "could-we-live-on-mars",
+    "the-grand-canyon-of-mars",
+    "how-rovers-drive-on-mars"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Mars streambed",
+      "url": "https://science.nasa.gov/?p=351389"
+    },
+    {
+      "title": "NBC News: Curiosity finds Mars pebbles likely shaped by water",
+      "url": "https://www.nbcnews.com/news/all/curiosity-finds-mars-pebbles-likely-shaped-water-flna6C10139311"
+    },
+    {
+      "title": "Caltech: Signatures of ice-free ancient ponds and lakes found on Mars (2025)",
+      "url": "https://hr.caltech.edu/news/signatures-of-ice-free-ancient-ponds-and-lakes-found-on-mars"
+    },
+    {
+      "title": "Imperial College London: Discovery of ancient beach on Mars (2026)",
+      "url": "https://www.imperial.ac.uk/news/articles/engineering/earth-science/2026/new-clues-to-marss-habitability-in-discovery-of-ancient-beach/"
+    },
+    {
+      "title": "NASA: New study challenges long-held theory of fate of Mars' water",
+      "url": "https://www.nasa.gov/?p=71627"
+    },
+    {
+      "title": "UC Berkeley: Oceans of water deep in Mars (2024)",
+      "url": "https://news.berkeley.edu/2024/08/12/scientists-find-oceans-of-water-on-mars-its-just-too-deep-to-tap/"
+    },
+    {
+      "title": "ScienceDaily: Weighing in on a Mars water debate (2025)",
+      "url": "https://sciencedaily.com/releases/2025/03/250313180455.htm"
+    }
+  ]
+}

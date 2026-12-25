@@ -1,0 +1,191 @@
+{
+  "slug": "olympus-mons-giant-volcano",
+  "category": "space",
+  "color": "ember",
+  "icon": "🌋",
+  "title": {
+    "en": "Olympus Mons, the giant volcano",
+    "vi": "Olympus Mons, núi lửa khổng lồ"
+  },
+  "hook": {
+    "en": "Mars has a volcano so big that it would cover a whole country.",
+    "vi": "Sao Hỏa có một ngọn núi lửa to đến mức che kín được cả một đất nước."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Olympus Mons on Mars seen from above by the Viking 1 orbiter, with pits at its top and a cliff around its edge",
+      "vi": "Núi lửa Olympus Mons trên Sao Hỏa do tàu Viking 1 chụp từ trên cao, đỉnh núi có hố trũng và rìa núi là vách đá"
+    },
+    "credit": "NASA/JPL",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA02982"
+  },
+  "guess": {
+    "question": {
+      "en": "How much ground does the biggest volcano on Mars cover?",
+      "vi": "Núi lửa lớn nhất trên Sao Hỏa rộng cỡ nào?"
+    },
+    "choices": [
+      {
+        "en": "About as much as a big city",
+        "vi": "Cỡ một thành phố lớn"
+      },
+      {
+        "en": "About as much as Italy",
+        "vi": "Cỡ cả nước Ý"
+      },
+      {
+        "en": "About as much as Africa",
+        "vi": "Cỡ cả châu Phi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Olympus Mons is about 600 kilometers wide. Its base covers nearly 300,000 square kilometers, close to the size of Italy.",
+      "vi": "Olympus Mons rộng khoảng 600 kilômét. Chân núi chiếm gần 300.000 kilômét vuông, xấp xỉ nước Ý và chỉ kém Việt Nam một chút."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The biggest volcano we know of is not on Earth. It is on Mars! Its name is Olympus Mons.\n\nIt is more than twice as tall as Mount Everest. It is also very, very wide. If you put it on Earth, it would cover almost all of Italy.\n\nBut it is not steep. Its sides slope gently, like a giant upside-down plate. Lava ran down again and again, and each layer made the volcano a little bigger.",
+      "explorer": "Picture a mountain 600 kilometers across. A car on a highway would need about six hours to get from one side to the other. That is Olympus Mons on Mars, the largest volcano in the solar system. It rises some 22 kilometers above the plains around it, about two and a half times the height of Everest.\n\nIt grew from runny lava, which spreads out in thin sheets instead of piling up steeply. That makes it a shield volcano, like the ones in Hawaii.\n\nSo why did it get so much bigger than Hawaii? On Earth, the rocky plates of the crust move slowly. Hawaii's volcanoes get carried away from the hot spot that feeds them, and a new island starts to grow. The crust of Mars stays put. Lava kept coming up in the same place for an enormously long time, and all of it piled onto one mountain.",
+      "adult": "If you hiked up Olympus Mons, you might never notice that you were on a mountain. Its sides rise only about 5 meters for every 100 meters you walk. Mars is also a small planet, so the horizon is only some 3 kilometers away. The volcano stretches far beyond it in every direction.\n\nFrom space, it is unmistakable. The base is about 600 kilometers wide, and the top stands around 22 kilometers above the plains. NASA has also given 27, since the answer depends on where you start measuring. A cliff surrounds much of the volcano, up to 9 kilometers high in places, probably left by giant landslides.\n\nTwo things helped it grow. First, the crust of Mars does not slide around the way Earth's plates do. In Hawaii, the moving sea floor spreads lava over a chain of islands. On Mars, a single spot sat over the heat source and collected everything. Second, gravity there is only about a third as strong as ours, so a mountain can grow taller before its own weight pulls it down.\n\nIn 2024, scientists reported a surprise at the summit. On cold mornings, a film of water frost thinner than a sheet of paper forms in the great pits at the top, and it is gone a few hours after sunrise.",
+      "deep_dive": "Olympus Mons holds nearly a hundred times as much rock as Mauna Loa in Hawaii, itself a giant among Earth's volcanoes. It is made of countless overlapping lava flows, and its summit is a nest of at least six pits. Each formed when a chamber of molten rock emptied and the roof caved in.\n\nWhen did it last erupt? No one has a rock sample, so ages come from counting craters: the fewer there are, the younger the surface. In 2004, a team using Europe's Mars Express estimated that the floors of the summit pits are 100 to 200 million years old, while some flows on the western side could be only about 2.4 million years old. For a planet that is 4.5 billion years old, that is yesterday, and the team suggested the volcano may not be finished. Others are careful, because landslides or drifting sand can also wipe out craters and make old ground look fresh.\n\nThe cliff at the foot is another puzzle. Many researchers explain it by huge collapses of the volcano's edge. In 2023, a French-led group proposed that it resembles the coast of a volcanic island, formed where lava ran into water. In that case, the young volcano may have stood in an ocean about 3.8 billion years ago. The idea is disputed. The mountain's own weight has bent the crust, and later uplift may have changed the height of the slopes.\n\nThe frost seen in 2024 was unexpected too, as the volcano is near the equator, where noon sunshine should prevent it. The researchers think winds moving over the summit create a small, cold climate inside the pits. The layer is about a hundredth of a millimeter thick. Even so, across several volcanoes it adds up to an estimated 150,000 tons of water, moving between ground and air every day in the cold seasons."
+    },
+    "vi": {
+      "kids": "Núi lửa lớn nhất mà con người biết không nằm ở Trái Đất. Nó ở trên Sao Hỏa! Tên nó là Olympus Mons.\n\nNó cao hơn hai lần đỉnh Everest. Nó còn rộng ơi là rộng. Nếu đặt xuống Trái Đất, nó che gần kín cả nước Việt Nam mình.\n\nNhưng núi này không dốc đâu. Sườn núi thoai thoải, giống như một cái đĩa khổng lồ úp ngược. Dung nham chảy xuống hết lần này đến lần khác, mỗi lớp lại làm ngọn núi to thêm một chút.",
+      "explorer": "Hãy hình dung một ngọn núi rộng 600 kilômét. Ô tô chạy trên đường cao tốc phải mất chừng sáu tiếng mới đi từ bên này sang bên kia. Đó là Olympus Mons trên Sao Hỏa, núi lửa lớn nhất Hệ Mặt Trời. Nó cao hơn vùng đồng bằng xung quanh khoảng 22 kilômét, gấp chừng hai lần rưỡi đỉnh Everest.\n\nNgọn núi này lớn lên nhờ dung nham lỏng, loại chảy loang ra thành từng lớp mỏng chứ không chất đống dựng đứng. Người ta gọi đó là núi lửa hình khiên, giống các núi lửa ở Hawaii.\n\nVậy sao nó to hơn núi lửa Hawaii nhiều đến thế? Ở Trái Đất, các mảng vỏ đá trôi đi rất chậm. Núi lửa Hawaii dần bị đưa ra xa điểm nóng đã nuôi nó, rồi một hòn đảo mới bắt đầu mọc lên. Còn vỏ Sao Hỏa thì đứng yên. Dung nham cứ trào lên ở đúng một chỗ trong thời gian dài vô cùng, và tất cả dồn vào một ngọn núi.",
+      "adult": "Nếu leo lên Olympus Mons, có khi ta chẳng nhận ra mình đang ở trên núi. Cứ đi 100 mét thì sườn núi chỉ cao thêm khoảng 5 mét. Sao Hỏa lại nhỏ, nên đường chân trời chỉ cách ta chừng 3 kilômét. Ngọn núi thì trải dài vượt xa khỏi đó về mọi phía.\n\nNhìn từ vũ trụ thì không thể nhầm được. Chân núi rộng khoảng 600 kilômét, đỉnh cao hơn đồng bằng xung quanh chừng 22 kilômét. NASA cũng từng đưa ra con số 27, vì kết quả còn tùy ta bắt đầu đo từ đâu. Quanh phần lớn ngọn núi là một vách đá, có chỗ cao tới 9 kilômét, có lẽ do những trận sạt lở khổng lồ để lại.\n\nCó hai điều giúp nó lớn đến vậy. Thứ nhất, vỏ Sao Hỏa không trôi dạt như các mảng của Trái Đất. Ở Hawaii, đáy biển di chuyển khiến dung nham rải ra thành cả một chuỗi đảo. Trên Sao Hỏa, một chỗ duy nhất nằm mãi trên nguồn nhiệt và nhận hết dung nham. Thứ hai, trọng lực ở đó chỉ bằng khoảng một phần ba ở Trái Đất, nên núi có thể cao hơn nhiều trước khi bị chính sức nặng của mình kéo sụp.\n\nNăm 2024, các nhà khoa học công bố một điều bất ngờ trên đỉnh núi. Vào những buổi sáng lạnh, một lớp sương giá mỏng hơn tờ giấy phủ trong các hố lớn trên đỉnh, rồi tan biến chỉ vài giờ sau khi Mặt Trời mọc.",
+      "deep_dive": "Olympus Mons chứa lượng đá gấp gần một trăm lần Mauna Loa ở Hawaii, vốn đã là một núi lửa khổng lồ của Trái Đất. Nó được tạo nên từ vô số dòng dung nham chồng lên nhau, còn đỉnh núi là một cụm ít nhất sáu hố trũng. Mỗi hố hình thành khi một khoang chứa đá nóng chảy cạn đi và phần trần phía trên sập xuống.\n\nNó phun trào lần cuối khi nào? Chưa ai có mẫu đá trong tay, nên người ta ước tính tuổi bằng cách đếm hố va chạm: càng ít hố thì bề mặt càng trẻ. Năm 2004, một nhóm nghiên cứu dùng ảnh của tàu Mars Express (châu Âu) ước tính đáy các hố trên đỉnh có tuổi 100 đến 200 triệu năm, còn vài dòng dung nham ở sườn phía tây có thể chỉ khoảng 2,4 triệu năm. Với một hành tinh 4,5 tỉ năm tuổi, thế là mới hôm qua, và nhóm cho rằng ngọn núi có thể chưa tắt hẳn. Những người khác thận trọng hơn, vì sạt lở hay cát bay cũng có thể xóa mất hố va chạm và khiến vùng đất già trông như còn mới.\n\nVách đá dưới chân núi là một câu đố khác. Nhiều nhà nghiên cứu cho rằng rìa núi đã sụp xuống thành từng mảng khổng lồ. Năm 2023, một nhóm do Pháp dẫn đầu lại thấy nó giống bờ của một đảo núi lửa, nơi dung nham chảy xuống gặp nước. Nếu vậy, khoảng 3,8 tỉ năm trước, ngọn núi lửa trẻ này có thể từng đứng giữa đại dương. Ý kiến ấy còn gây tranh cãi. Sức nặng của núi đã làm vỏ hành tinh võng xuống, và những đợt nâng lên về sau có thể đã làm thay đổi độ cao của các sườn dốc.\n\nLớp sương giá phát hiện năm 2024 cũng nằm ngoài dự đoán, vì ngọn núi ở gần xích đạo, nơi nắng trưa đáng lẽ không cho sương tồn tại. Nhóm nghiên cứu cho rằng gió thổi qua đỉnh núi tạo ra một vùng khí hậu nhỏ và lạnh bên trong các hố. Lớp sương chỉ dày khoảng một phần trăm milimét. Vậy mà gộp cả mấy ngọn núi lửa lại, ước tính có tới 150.000 tấn nước qua lại giữa mặt đất và không khí mỗi ngày trong mùa lạnh."
+    }
+  },
+  "didYouKnow": {
+    "en": "Olympus Mons is so wide and Mars curves so quickly that, standing on its slope, you could never see the whole volcano.",
+    "vi": "Olympus Mons quá rộng, còn mặt Sao Hỏa lại cong rất nhanh, nên đứng trên sườn núi em không bao giờ nhìn thấy trọn cả ngọn núi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "lava",
+        "vi": "dung nham"
+      },
+      "meaning": {
+        "en": "Hot melted rock that flows out of a volcano.",
+        "vi": "Đá nóng chảy trào ra từ núi lửa."
+      }
+    },
+    {
+      "term": {
+        "en": "shield volcano",
+        "vi": "núi lửa hình khiên"
+      },
+      "meaning": {
+        "en": "A wide volcano with gentle slopes, built by runny lava.",
+        "vi": "Núi lửa rộng, sườn thoai thoải, do dung nham lỏng tạo nên."
+      }
+    },
+    {
+      "term": {
+        "en": "hot spot",
+        "vi": "điểm nóng"
+      },
+      "meaning": {
+        "en": "A place where heat from deep inside a planet keeps melting rock.",
+        "vi": "Nơi nhiệt từ sâu trong hành tinh liên tục làm đá nóng chảy."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What shape is Olympus Mons?",
+        "vi": "Olympus Mons có hình gì?"
+      },
+      "choices": [
+        {
+          "en": "Steep and sharp, like a needle",
+          "vi": "Dốc và nhọn như cây kim"
+        },
+        {
+          "en": "Round, like a ball",
+          "vi": "Tròn như quả bóng"
+        },
+        {
+          "en": "Wide and gentle, like an upside-down plate",
+          "vi": "Rộng và thoải như cái đĩa úp"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Runny lava spreads far before it hardens, so the sides stay gentle.",
+        "vi": "Dung nham lỏng chảy rất xa rồi mới cứng lại, nên sườn núi thoai thoải."
+      }
+    },
+    {
+      "question": {
+        "en": "How tall is Olympus Mons?",
+        "vi": "Olympus Mons cao thế nào?"
+      },
+      "choices": [
+        {
+          "en": "More than twice as tall as Mount Everest",
+          "vi": "Cao hơn hai lần đỉnh Everest"
+        },
+        {
+          "en": "Just as tall as Mount Everest",
+          "vi": "Cao đúng bằng đỉnh Everest"
+        },
+        {
+          "en": "Half as tall as Mount Everest",
+          "vi": "Cao bằng nửa đỉnh Everest"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It stands about 22 kilometers above the plains. Everest rises almost 9 kilometers above the sea.",
+        "vi": "Nó cao hơn đồng bằng xung quanh khoảng 22 kilômét. Everest cao gần 9 kilômét so với mực nước biển."
+      }
+    }
+  ],
+  "related": [
+    "why-mars-is-red",
+    "the-grand-canyon-of-mars",
+    "io-volcano-moon",
+    "could-we-live-on-mars"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Mars facts",
+      "url": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+      "title": "NASA: Mars Odyssey captures huge volcano (2024)",
+      "url": "https://www.nasa.gov/missions/mars-odyssey/nasas-mars-odyssey-captures-huge-volcano-nears-100000-orbits/"
+    },
+    {
+      "title": "ESA: At the foot of the Red Planet's giant volcano",
+      "url": "https://www.esa.int/Our_Activities/Space_Science/Mars_Express/At_the_foot_of_the_Red_Planet_s_giant_volcano"
+    },
+    {
+      "title": "USGS Volcano Watch: Volcanism on other planets",
+      "url": "https://www.usgs.gov/news/volcano-watch-volcanism-other-planets"
+    },
+    {
+      "title": "Brown University: Water frost on the solar system's tallest volcanoes (2024)",
+      "url": "https://www.brown.edu/news/2024-06-10/mars-frost"
+    },
+    {
+      "title": "CNRS: Was Olympus Mons once a giant volcanic island?",
+      "url": "https://www.cnrs.fr/en/mars-was-olympus-mons-once-giant-volcanic-island"
+    },
+    {
+      "title": "Astronomy: Mars volcanoes active recently?",
+      "url": "https://www.astronomy.com/science/mars-volcanoes-active-recently/"
+    },
+    {
+      "title": "Wikipedia: Olympus Mons",
+      "url": "https://en.wikipedia.org/wiki/Olympus_Mons"
+    }
+  ]
+}
