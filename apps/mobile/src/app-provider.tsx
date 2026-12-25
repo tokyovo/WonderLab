@@ -13,7 +13,7 @@ import {
   type Dispatch,
   type ReactNode,
 } from "react";
-import { AppState as NativeAppState } from "react-native";
+import { AppState as NativeAppState, useWindowDimensions } from "react-native";
 import { createFamilyStore } from "./family-store.ts";
 import {
   activeProfile,
@@ -74,6 +74,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [family, dispatch] = useReducer(familyReducer, deviceLocale, newFamily);
   const [saved, setSaved] = useState<"loading" | "ready" | "failed">("loading");
   const [fonts, setFonts] = useState(false);
+  const { fontScale: phoneScale } = useWindowDimensions();
   const [dailySlug, setDailySlug] = useState(todaysSlug);
   const [day, setDay] = useState(localDay);
   const [returns, countReturn] = useReducer((count: number) => count + 1, 0);
@@ -136,7 +137,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       state,
       dispatch,
       locale: uiLocale(state.prefs),
-      theme: createTheme({ ...state.prefs, fonts }),
+      theme: createTheme({ ...state.prefs, fonts, phoneScale }),
       plus,
       plusController,
       dailySlug,
@@ -145,7 +146,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
         if (family.sound) playSound(sound);
       },
     };
-  }, [saved, retryLoad, family, fonts, plus, dailySlug, day]);
+  }, [saved, retryLoad, family, fonts, phoneScale, plus, dailySlug, day]);
 
   if (saved === "loading") return null;
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

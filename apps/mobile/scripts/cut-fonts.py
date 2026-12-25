@@ -3,7 +3,8 @@
     pip install fonttools
     python cut-fonts.py FOLDER_WITH_baloo.ttf_AND_nunito.ttf ../assets/fonts
 
-One file per weight, Latin and Vietnamese only. It prints the least line height,
+One file per weight, Latin and Vietnamese only, with a wider space in Baloo 2.
+assets/fonts/FONTLOG.txt lists these changes, so keep it true. It prints the least line height,
 in thousandths of the text size, at which no accent leaves the line.
 """
 import sys
@@ -23,6 +24,9 @@ CUTS = [
     ("nunito", 500, "Nunito", "Medium"),
     ("nunito", 700, "Nunito", "Bold"),
 ]
+# Baloo 2's own space is so narrow that short Vietnamese words run together.
+# This makes it as wide as Nunito's.
+WIDER_SPACE = {"baloo": 1.3}
 
 for source, weight, family, style in CUTS:
     font = instantiateVariableFont(TTFont(f"{SOURCE}/{source}.ttf", recalcTimestamp=False), {"wght": weight})
@@ -34,6 +38,10 @@ for source, weight, family, style in CUTS:
     subsetter = Subsetter(options)
     subsetter.populate(unicodes=CODES)
     subsetter.subset(font)
+
+    for space in {font.getBestCmap()[0x20], font.getBestCmap()[0xA0]}:
+        width, side = font["hmtx"][space]
+        font["hmtx"][space] = (round(width * WIDER_SPACE.get(source, 1)), side)
 
     file = f"{family.replace(' ', '')}-{style}"
     names = font["name"]

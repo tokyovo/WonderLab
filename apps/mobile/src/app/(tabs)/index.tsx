@@ -1,19 +1,25 @@
 import { getTopicBySlug, topicAccess } from "@wonderlab/shared";
-import { router, useIsFocused } from "expo-router";
+import { router } from "expo-router";
+import type { ReactNode } from "react";
 import { Pressable, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
-import { ANIMAL_COPY, UI, fill } from "../../copy.ts";
-import { Bob } from "../../motion.tsx";
+import { ANIMAL_COPY, UI, fill, type UiKey } from "../../copy.ts";
 import type { NextStep } from "../../next-step.ts";
-
-import type { ReadyPath } from "../../paths.ts";
-import { hasStarted, starsOf } from "../../progress.ts";
+import { Paged } from "../../page-parts.tsx";
+import { pathCover, type ReadyPath } from "../../paths.ts";
+import { PictureCard, PictureGrid, PictureScreen } from "../../picture.tsx";
+import { hasStarted, starsOf, starsWon } from "../../progress.ts";
 import { rememberRound } from "../../rounds.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Avatar, BigButton, Button, Card, Emoji, Heading, Illustration, RoundButton, Screen, Txt } from "../../ui.tsx";
+import { Art, Avatar, BigButton, Button, Card, Emoji, Heading, RoundButton, Stars, Title, Txt } from "../../ui.tsx";
+import { useGrid } from "../../use-grid.ts";
 import { useNextStep } from "../../use-next-step.ts";
-import { WonderCard, openArticle, openPlay } from "../../wonder-card.tsx";
+import { useOpened } from "../../use-opened.ts";
+import { openArticle, openPlay } from "../../wonder-card.tsx";
 import { READY_PATHS, getWonder } from "../../wonders.ts";
+
+// Each path draws a whole picture, so they come a page at a time.
+const PATHS_SHOWN = 6;
 
 export default function HomeScreen() {
   const { state, locale, day, dailySlug } = useApp();
@@ -24,151 +30,118 @@ export default function HomeScreen() {
   const heroSlug = next.kind === "read" ? next.slug : next.wonder.slug;
   const today = dailySlug !== heroSlug ? dailySlug : null;
   return (
-    <Screen testID="screen-home">
-      <TopBar />
-      <View testID="home-header">
-        <Hello />
-        <Txt tone="muted">{t.helloSub}</Txt>
-      </View>
-
+    <PictureScreen testID="screen-home" size="tall" art={<Picture slug={heroSlug} />} controls={<TopBar />}>
       <Hero next={next} />
 
       {due > 0 ? (
-        <Card testID="remember-card">
-          <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
-            <Emoji size={40}>🧠</Emoji>
-            <View style={{ flex: 1 }}>
-              <Txt size={18} bold>
-                {t.rememberTitle}
-              </Txt>
-              <Txt tone="muted">{due === 1 ? t.rememberOne : fill(t.rememberMany, { n: due })}</Txt>
-            </View>
-          </View>
-          <Button testID="remember-open" variant="primary" role="link" label={t.rememberGo} onPress={() => router.push("/remember")} />
-        </Card>
+        <Invitation
+          testID="remember"
+          icon="🧠"
+          title={t.rememberTitle}
+          body={due === 1 ? t.rememberOne : fill(t.rememberMany, { n: due })}
+          go={t.rememberGo}
+          onPress={() => router.push("/remember")}
+        />
       ) : null}
 
       {today ? <Today slug={today} /> : null}
 
-      <View testID="paths" style={{ gap: SPACE.md }}>
-        <Heading size={22}>{t.paths}</Heading>
-        <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.md }}>
-          {READY_PATHS.map((path) => (
-            <PathCard key={path.id} path={path} />
-          ))}
-        </View>
-      </View>
+      <Paths shown={[heroSlug, dailySlug]} />
 
       {state.progress.finished.length > 0 ? (
-        <Card testID="quiz-card">
-          <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
-            <Emoji size={40}>👨‍👩‍👧</Emoji>
-            <View style={{ flex: 1 }}>
-              <Txt size={18} bold>
-                {t.quizTitle}
-              </Txt>
-              <Txt tone="muted">{t.quizBody}</Txt>
-            </View>
-          </View>
-          <Button testID="quiz-open" role="link" label={`▶ ${t.play}`} accessibilityLabel={`${t.play}: ${t.quizTitle}`} onPress={() => router.push("/quiz")} />
-        </Card>
+        <Invitation testID="quiz" icon="👨‍👩‍👧" title={t.quizTitle} body={t.quizBody} go={t.play} onPress={() => router.push("/quiz")} />
       ) : null}
 
       <GrownUps />
-    </Screen>
+    </PictureScreen>
   );
 }
 
-function Hello() {
-  const { profile, locale } = useApp();
-  return <Heading size={28}>{fill(UI[locale].hello, { name: profile.name || ANIMAL_COPY[profile.animal].name[locale] })}</Heading>;
-}
-
+// Sits on the picture, so the name has paper of its own to stay readable.
 function TopBar() {
   const { family, profile, dispatch, locale, theme } = useApp();
   const t = UI[locale];
   const other = locale === "en" ? "vi" : "en";
-  const name = profile.name || ANIMAL_COPY[profile.animal].name[locale];
+  const hello = fill(t.hello, { name: profile.name || ANIMAL_COPY[profile.animal].name[locale] });
   return (
-    <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: SPACE.sm }}>
-      <Pressable
-        testID="player-switch"
-        accessibilityRole="button"
-        accessibilityLabel={`${name}. ${t.whoPlays}`}
-        onPress={() => router.push("/players")}
-        style={({ pressed }) => ({
-          minHeight: MIN_TOUCH,
-          minWidth: MIN_TOUCH,
-          flexDirection: "row",
-          alignItems: "center",
-          gap: SPACE.xs,
-          opacity: pressed ? 0.7 : 1,
-        })}
-      >
-        <Avatar animal={profile.animal} size={MIN_TOUCH} />
-        <Txt size={16} bold tone="muted">
-          ▾
-        </Txt>
-      </Pressable>
-      <View style={{ flex: 1 }} />
-      <Button
-        testID="lang-switch"
-        variant="pill"
-        label={`🌐 ${t.switchLanguage}`}
-        accessibilityLabel={t.switchLanguage}
-        onPress={() => dispatch({ type: "setReadingMode", mode: other })}
-        style={{ backgroundColor: theme.palette.card }}
-      />
+    <>
+      <View testID="home-header" style={{ flex: 1, alignItems: "flex-start" }}>
+        <Pressable
+          testID="player-switch"
+          accessibilityRole="button"
+          accessibilityLabel={`${hello} ${t.whoPlays}`}
+          onPress={() => router.push("/players")}
+          style={({ pressed }) => ({
+            ...theme.surface,
+            borderRadius: MIN_TOUCH / 2,
+            minHeight: MIN_TOUCH,
+            maxWidth: "100%",
+            flexDirection: "row",
+            alignItems: "center",
+            gap: SPACE.sm,
+            paddingLeft: SPACE.xs,
+            paddingRight: SPACE.lg,
+            opacity: pressed ? 0.7 : 1,
+          })}
+        >
+          <Avatar animal={profile.animal} size={40} />
+          <Title size={18} style={{ flexShrink: 1 }}>
+            {hello}
+          </Title>
+        </Pressable>
+      </View>
+      <RoundButton testID="lang-switch" label={t.switchLanguage} icon="globe" onPress={() => dispatch({ type: "setReadingMode", mode: other })} />
       <RoundButton
         testID="sound-toggle"
         label={family.sound ? t.soundOn : t.soundOff}
         icon={family.sound ? "sound" : "mute"}
         onPress={() => dispatch({ type: "setSound", on: !family.sound })}
       />
-    </View>
+    </>
   );
 }
 
-const HERO_LABEL = { continue: "stepContinue", today: "stepToday", new: "stepNew", stars: "stepStars" } as const;
+function Picture({ slug }: { slug: string }) {
+  const svg = getTopicBySlug(slug)?.illustrationSvg;
+  return svg ? <Art svg={svg} /> : null;
+}
 
-// The one clear thing to do next.
+const HERO_LABEL = { continue: "stepContinue", today: "stepToday", new: "stepNew", stars: "stepStars", read: "stepRead" } as const satisfies Record<NextStep["kind"], UiKey>;
+
+// The one clear thing to do next, under its picture.
 function Hero({ next }: { next: NextStep }) {
-  const { locale, theme } = useApp();
-  const focused = useIsFocused();
+  const { state, locale } = useApp();
   const freeToday = useFreeToday();
+  const title = useTitle();
   const t = UI[locale];
-  if (next.kind === "read") return <StoryHero slug={next.slug} />;
-  const { wonder } = next;
-  const world = theme.world(wonder.color);
   return (
-    <View
-      testID={`hero-${next.kind}`}
-      style={{ borderRadius: 32, padding: SPACE.xl, gap: SPACE.md, backgroundColor: world.deep, overflow: "hidden" }}
-    >
-      <View
-        style={{ position: "absolute", top: -60, right: -60, width: 220, height: 220, borderRadius: 110, backgroundColor: world.bright, opacity: theme.highContrast ? 0 : 0.28 }}
-      />
-      <Txt size={15} bold tone="onBrand">
-        {t[HERO_LABEL[next.kind]]}
-      </Txt>
-      <Bob paused={!focused}>
-        <Emoji size={96}>{wonder.icon}</Emoji>
-      </Bob>
-      <Txt size={27} bold tone="onBrand" role="header" style={{ textAlign: "center" }}>
-        {wonder.title[locale]}
-      </Txt>
-      <Txt size={18} tone="onBrand" style={{ textAlign: "center" }}>
-        {wonder.hook[locale]}
-      </Txt>
-      <BigButton
-        testID="hero-play"
-        role="link"
-        label={`▶ ${t.play}`}
-        accessibilityLabel={`${t.play}: ${wonder.title[locale]}`}
-        onPress={() => openPlay(wonder.slug)}
-      />
+    <View testID={`hero-${next.kind}`} style={{ gap: SPACE.md }}>
+      <View>
+        <Txt size={15} bold tone="accent">
+          {t[HERO_LABEL[next.kind]]}
+        </Txt>
+        <Heading size={32}>{next.kind === "read" ? title(next.slug) : next.wonder.title[locale]}</Heading>
+        {next.kind === "read" ? null : (
+          <Txt size={17} tone="muted">
+            {next.wonder.hook[locale]}
+          </Txt>
+        )}
+        {next.kind === "stars" ? <Stars stars={starsWon(state.progress, next.wonder.slug)} size={24} /> : null}
+      </View>
+      {next.kind === "read" ? (
+        <BigButton testID="hero-story" role="link" icon="book" label={t.read} onPress={() => openArticle(next.slug)} />
+      ) : (
+        <BigButton
+          testID="hero-play"
+          role="link"
+          icon="play"
+          label={t.play}
+          accessibilityLabel={`${t.play}: ${next.wonder.title[locale]}`}
+          onPress={() => openPlay(next.wonder.slug)}
+        />
+      )}
       {next.kind === "today" && freeToday ? (
-        <Txt size={16} bold tone="onBrand" style={{ textAlign: "center" }}>
+        <Txt size={15} bold style={{ textAlign: "center" }}>
           {t.freeTodayKeep}
         </Txt>
       ) : null}
@@ -182,109 +155,101 @@ function useFreeToday(): boolean {
   return plus.kind !== "owned" && topicAccess(dailySlug, false, null) === "locked" && !hasStarted(state.progress, dailySlug);
 }
 
-function useStory(slug: string): { readonly title: string; readonly svg: string | null } {
+// An article's title at this player's level.
+function useTitle(): (slug: string) => string {
   const { state, locale } = useApp();
-  const topic = getTopicBySlug(slug);
-  return topic
-    ? { title: topic.content[locale][state.prefs.level].title, svg: topic.illustrationSvg }
-    : { title: "", svg: null };
+  return (slug) => getTopicBySlug(slug)?.content[locale][state.prefs.level].title ?? "";
 }
 
-function StoryHero({ slug }: { slug: string }) {
-  const { locale } = useApp();
-  const t = UI[locale];
-  const { title, svg } = useStory(slug);
-  return (
-    <Card testID="hero-read">
-      <Txt size={15} bold tone="brand">
-        {t.stepRead}
-      </Txt>
-      {svg ? <Illustration svg={svg} /> : null}
-      <Heading size={24}>{title}</Heading>
-      <BigButton testID="hero-story" role="link" label={t.read} onPress={() => openArticle(slug)} />
-    </Card>
-  );
-}
-
+// Today's Wonder as a card, when the top of the screen shows another one. It
+// may be a topic nobody can play yet, and then its article opens.
 function Today({ slug }: { slug: string }) {
-  const { locale } = useApp();
+  const { state, locale } = useApp();
   const t = UI[locale];
-  const wonder = getWonder(slug);
+  const title = useTitle();
   const freeToday = useFreeToday();
+  const wonder = getWonder(slug);
+  const stars = starsWon(state.progress, slug);
+  const name = wonder ? wonder.title[locale] : title(slug);
+  const note = wonder ? wonder.hook[locale] : t.freeToday;
   return (
     <View testID="today" style={{ gap: SPACE.sm }}>
       <Heading size={22}>{t.today}</Heading>
       {wonder && freeToday ? <Txt tone="muted">{t.freeTodayKeep}</Txt> : null}
-      {wonder ? <WonderCard wonder={wonder} testID="today-card" /> : <TodayStory slug={slug} />}
+      <PictureCard
+        testID="today-card"
+        art={<Picture slug={slug} />}
+        title={name}
+        note={note}
+        accessibilityLabel={[name, note, ...(stars > 0 ? [fill(t.starsLabel, { n: stars })] : [])].join(". ")}
+        onPress={() => (wonder ? openPlay(slug) : openArticle(slug))}
+      >
+        {stars > 0 ? <Stars stars={stars} size={16} /> : null}
+      </PictureCard>
     </View>
   );
 }
 
-function TodayStory({ slug }: { slug: string }) {
-  const { locale, theme } = useApp();
-  const t = UI[locale];
-  const { title, svg } = useStory(slug);
+function Paths({ shown }: { shown: readonly string[] }) {
+  const t = UI[useApp().locale];
+  const { cell } = useGrid(118, 2);
+  // The top of the screen comes first, so opening the app stays quick.
+  const opened = useOpened();
   return (
-    <Pressable
-      testID="today-card"
-      accessibilityRole="link"
-      accessibilityLabel={`${title}. ${t.freeToday}`}
-      onPress={() => openArticle(slug)}
-      style={({ pressed }) => ({ opacity: pressed ? 0.85 : 1 })}
-    >
-      <Card style={{ flexDirection: "row", alignItems: "center", padding: SPACE.md }}>
-        {svg ? (
-          <View style={{ width: 88 }}>
-            <Illustration svg={svg} aspect={1.2} />
-          </View>
-        ) : null}
-        <View style={{ flex: 1, minWidth: theme.size(100) }}>
-          <Txt size={17} bold>
-            {title}
-          </Txt>
-          <Txt size={14} tone="muted">
-            {t.freeToday}
-          </Txt>
-        </View>
-      </Card>
-    </Pressable>
+    <View testID="paths" style={{ gap: SPACE.md }}>
+      <Heading size={22}>{t.paths}</Heading>
+      <Paged testID="path-pages" list={READY_PATHS} size={PATHS_SHOWN}>
+        {(paths) => (
+          <PictureGrid>
+            {paths.map((path) => (
+              <PathCard key={path.id} path={path} width={cell} art={opened ? <Picture slug={pathCover(path, shown)} /> : null} />
+            ))}
+          </PictureGrid>
+        )}
+      </Paged>
+    </View>
   );
 }
 
-function PathCard({ path }: { path: ReadyPath }) {
+function PathCard({ path, width, art }: { path: ReadyPath; width: number; art: ReactNode }) {
   const { state, locale, theme } = useApp();
-  const world = theme.world(path.color);
+  const { palette } = theme;
   const found = path.wonders.filter((wonder) => starsOf(state.progress, wonder.slug) > 0).length;
   const progress = fill(UI[locale].pathProgress, { n: found, total: path.wonders.length });
   return (
-    <Pressable
+    <PictureCard
       testID={`path-${path.id}`}
-      accessibilityRole="link"
+      width={width}
+      art={art}
+      title={path.name[locale]}
       accessibilityLabel={`${path.name[locale]}. ${progress}`}
       onPress={() => router.push({ pathname: "/path/[id]", params: { id: path.id } })}
-      style={({ pressed }) => ({
-        flexGrow: 1,
-        flexBasis: theme.size(150),
-        gap: SPACE.xs,
-        padding: SPACE.lg,
-        borderRadius: RADIUS.md,
-        borderWidth: theme.highContrast ? 2 : 0,
-        borderColor: theme.palette.ink,
-        backgroundColor: world.soft,
-        transform: [{ scale: pressed ? 0.97 : 1 }],
-      })}
     >
-      <View style={{ alignItems: "flex-start" }}>
-        <Emoji size={40}>{path.icon}</Emoji>
+      <View style={{ marginTop: "auto", paddingTop: SPACE.xs, gap: SPACE.xs }}>
+        <View style={{ height: 8, borderRadius: RADIUS.pill, backgroundColor: palette.well, borderWidth: theme.highContrast ? 1 : 0, borderColor: palette.ink, overflow: "hidden" }}>
+          <View style={{ height: 8, width: `${(found / path.wonders.length) * 100}%`, backgroundColor: theme.world(path.color).deep }} />
+        </View>
+        <Txt size={14} tone="muted">
+          {progress}
+        </Txt>
       </View>
-      <Txt size={17} bold style={{ color: world.deep }}>
-        {path.name[locale]}
-      </Txt>
-      <View style={{ height: 8, borderRadius: 4, backgroundColor: theme.palette.card, overflow: "hidden", marginTop: "auto" }}>
-        <View style={{ height: 8, width: `${(found / path.wonders.length) * 100}%`, backgroundColor: world.deep }} />
+    </PictureCard>
+  );
+}
+
+// Something else to do, when there is something. Quieter than the main button.
+function Invitation({ testID, icon, title, body, go, onPress }: { testID: "remember" | "quiz"; icon: string; title: string; body: string; go: string; onPress: () => void }) {
+  return (
+    <Card testID={`${testID}-card`}>
+      <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}>
+        <Emoji size={40}>{icon}</Emoji>
+        <View style={{ flex: 1 }}>
+          <Title size={18}>{title}</Title>
+          <Txt tone="muted">{body}</Txt>
+        </View>
       </View>
-      <Txt size={14}>{progress}</Txt>
-    </Pressable>
+      <Button testID={`${testID}-open`} role="link" label={go} accessibilityLabel={`${go}: ${title}`} onPress={onPress} />
+    </Card>
   );
 }
 
@@ -292,14 +257,14 @@ function GrownUps() {
   const { locale, plus } = useApp();
   const t = UI[locale];
   return (
-    <View testID="grown-ups" style={{ gap: SPACE.sm }}>
+    <View testID="grown-ups">
       <Txt size={14} bold tone="muted">
         {t.grownUps}
       </Txt>
-      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
-        <Button testID="open-settings" variant="pill" role="link" label={`⚙️ ${t.settings}`} accessibilityLabel={t.settings} onPress={() => router.push("/settings")} />
+      <View style={{ flexDirection: "row", flexWrap: "wrap", columnGap: SPACE.xl }}>
+        <Button testID="open-settings" variant="quiet" role="link" icon="settings" label={t.settings} onPress={() => router.push("/settings")} />
         {plus.kind === "owned" ? null : (
-          <Button testID="open-plus" variant="pill" role="link" label={t.plus} onPress={() => router.push("/plus")} />
+          <Button testID="open-plus" variant="quiet" role="link" icon="lock" label={t.plus} onPress={() => router.push("/plus")} />
         )}
       </View>
     </View>

@@ -7,8 +7,7 @@ import { PAGE_WIDTH, SPACE } from "./theme.ts";
 // size times the phone's.
 export function useTextScale(): number {
   const { theme } = useApp();
-  const { fontScale } = useWindowDimensions();
-  return (theme.size(100) / 100) * fontScale;
+  return (theme.size(100) / 100) * theme.phoneScale;
 }
 
 // The width between a page's margins.
