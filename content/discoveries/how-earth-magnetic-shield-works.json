@@ -1,0 +1,172 @@
+{
+  "slug": "how-earth-magnetic-shield-works",
+  "category": "space",
+  "color": "ocean",
+  "icon": "🛡️",
+  "title": {
+    "en": "The Earth's Invisible Shield",
+    "vi": "Tấm khiên vô hình của Trái Đất"
+  },
+  "hook": {
+    "en": "A fast wind from the Sun rushes at us, but something steers it past.",
+    "vi": "Một ngọn gió cực nhanh từ Mặt Trời lao tới, nhưng có thứ gì đó lái nó đi vòng qua ta."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of the Sun's wind as yellow arrows bending around the Earth, which is wrapped in blue magnetic lines with a long tail; not to scale",
+      "vi": "Hình vẽ gió Mặt Trời là những mũi tên vàng uốn quanh Trái Đất, được bao bởi các đường từ trường xanh có đuôi dài; không đúng tỉ lệ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "The Earth has an invisible magnetic shield. Where is it made?",
+      "vi": "Trái Đất có một tấm khiên từ trường vô hình. Nó được tạo ra ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "Deep down, in liquid iron",
+        "vi": "Sâu dưới lòng đất, trong sắt lỏng"
+      },
+      {
+        "en": "High up, in the clouds",
+        "vi": "Trên cao, trong những đám mây"
+      },
+      {
+        "en": "Far away, on the Moon",
+        "vi": "Ở xa, trên Mặt Trăng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "About 3,000 kilometers under your feet, hot liquid iron swirls around. That makes the Earth a giant magnet.",
+      "vi": "Khoảng 3.000 kilômét dưới chân bạn, sắt lỏng nóng bỏng cuộn chảy. Nhờ đó Trái Đất thành một nam châm khổng lồ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Did you know that you live on a giant magnet? It is the Earth!\n\nDeep under your feet there is hot, liquid iron. It swirls around all the time, and that makes the Earth magnetic.\n\nThe magnetism reaches far out into space. There it works like a shield. The Sun blows tiny, fast bits at us, and the shield steers most of them around the Earth.\n\nYou cannot see it. But a compass can feel it. Its needle turns by itself and points north!",
+      "explorer": "Halfway down to the center of the Earth lies the outer core. It is made of liquid iron and nickel, and it is always on the move. Moving metal makes electric currents, and the currents make a magnetic field. It works a bit like the dynamo that lights a bicycle lamp.\n\nThe field streams out near one pole and back in near the other. It surrounds the whole planet and reaches far into space. When the wind from the Sun hits this field, most of it flows past, like water around a rock. On the side that faces the Sun the field is squeezed. On the other side it is pulled into a long tail.\n\nA few particles slip in near the poles and help to make auroras.\n\nPeople find their way with a compass, which lines up with the field. Some animals can sense it, too. Robins use it when they migrate!",
+      "adult": "The shield is helpful, but it is not alone. The thick air above us also stops harmful rays and particles. The two work together. Astronauts who leave the shield behind on the way to the Moon are more exposed.\n\nSome particles get trapped. They race back and forth between north and south in two rings around the Earth, shaped like doughnuts. These are the Van Allen belts, discovered in 1958 with one of the first satellites. Spacecraft are built to pass through them quickly or to withstand them.\n\nThe field is not the same everywhere. Over South America and the South Atlantic it is much weaker, and satellites that fly there have more trouble with their electronics. According to measurements by the European Swarm satellites, this weak spot has grown since 2014 by an area almost half the size of Europe. People on the ground do not notice it.\n\nThe magnetic north pole does not stay put, either. Since 1831 it has moved more than 1,000 kilometers, in recent times at up to about 55 kilometers a year. That is why the maps used for navigation have to be updated again and again.",
+      "deep_dive": "The strangest thing the field can do is flip. North becomes south, and south becomes north. When lava cools, tiny magnetic grains in it line up with the field and then stay that way. The sea floor therefore keeps a record in stripes, one after another, on both sides of the ridges where new crust forms.\n\nThe record shows that the last full flip happened about 780,000 years ago. There is no fixed rhythm. Sometimes only some ten thousand years pass between two flips, sometimes tens of millions. A flip usually takes hundreds to thousands of years. In that time the field becomes weak and untidy but does not disappear completely.\n\nIs one coming soon? In the last 200 years the field has lost about 9 percent of its strength. That sounds worrying. But it is still about twice as strong as its average over the last million years. The growing weak spot is not a sure sign, either. And life has come through many flips. Researchers have looked for a link with mass extinctions and have not found convincing evidence.\n\nHow much does the shield protect our air? It is often said that Mars lost most of its air because its magnetic field died out. The solar wind really does carry air away from Mars. Yet Venus has no magnetic field of its own and still has an extremely thick atmosphere. A planet's gravity and its history count as well, so scientists still argue about how important the field is.\n\nWhat keeps it going is the slow cooling of the Earth. As long as heat rises through the liquid iron and the planet turns, the great dynamo keeps running."
+    },
+    "vi": {
+      "kids": "Bạn có biết mình đang sống trên một nam châm khổng lồ không? Đó chính là Trái Đất!\n\nSâu dưới chân bạn có sắt lỏng nóng bỏng. Nó lúc nào cũng cuộn chảy, và điều đó làm Trái Đất có từ tính.\n\nTừ trường vươn ra rất xa vào vũ trụ. Ở đó nó giống như một tấm khiên. Mặt Trời thổi về phía ta những hạt tí hon rất nhanh, và tấm khiên lái phần lớn chúng đi vòng qua Trái Đất.\n\nBạn không nhìn thấy nó đâu. Nhưng la bàn thì cảm nhận được. Kim la bàn tự quay và chỉ về hướng bắc!",
+      "explorer": "Ở khoảng nửa đường xuống tâm Trái Đất là lớp lõi ngoài. Nó gồm sắt và niken lỏng, lúc nào cũng chuyển động. Kim loại chuyển động tạo ra dòng điện, và dòng điện tạo ra từ trường. Nó hơi giống chiếc đi-na-mô thắp sáng đèn xe đạp.\n\nTừ trường tỏa ra ở gần một cực và đi vào ở gần cực kia. Nó bao quanh cả hành tinh và vươn xa vào vũ trụ. Khi gió từ Mặt Trời gặp từ trường này, phần lớn gió chảy vòng qua, như nước chảy quanh tảng đá. Ở phía hướng về Mặt Trời, từ trường bị ép lại. Ở phía bên kia, nó bị kéo thành cái đuôi dài.\n\nMột ít hạt lọt vào ở gần hai cực và góp phần tạo nên cực quang.\n\nCon người tìm đường nhờ la bàn, vì kim của nó xoay theo từ trường. Một số loài vật cũng cảm nhận được. Chim oanh châu Âu dùng nó khi di cư đấy!",
+      "adult": "Tấm khiên này rất hữu ích, nhưng nó không làm việc một mình. Lớp không khí dày phía trên ta cũng chặn các tia và hạt có hại. Cả hai cùng phối hợp. Các phi hành gia rời khỏi tấm khiên để bay tới Mặt Trăng thì ít được che chở hơn.\n\nMột số hạt bị giữ lại. Chúng lao qua lao lại giữa phía bắc và phía nam trong hai vành bao quanh Trái Đất, hình dạng như bánh vòng. Đó là các vành đai Van Allen, được phát hiện năm 1958 nhờ một trong những vệ tinh đầu tiên. Tàu vũ trụ được chế tạo để bay nhanh qua đó hoặc để chịu đựng được chúng.\n\nTừ trường không giống nhau ở mọi nơi. Phía trên Nam Mỹ và Nam Đại Tây Dương, nó yếu hơn nhiều, và các vệ tinh bay qua đó hay bị trục trặc thiết bị điện tử hơn. Theo số đo của các vệ tinh Swarm của châu Âu, từ năm 2014 điểm yếu này đã lan rộng thêm một diện tích gần bằng nửa châu Âu. Người ở dưới mặt đất thì không nhận ra.\n\nCực từ bắc cũng không đứng yên. Từ năm 1831, nó đã dịch chuyển hơn 1.000 kilômét, gần đây có lúc tới khoảng 55 kilômét mỗi năm. Vì thế, các bản đồ dùng để định hướng phải được cập nhật hết lần này đến lần khác.",
+      "deep_dive": "Điều kỳ lạ nhất mà từ trường có thể làm là đảo ngược. Bắc thành nam, nam thành bắc. Khi dung nham nguội đi, những hạt từ tính tí hon trong đó xếp theo từ trường rồi giữ nguyên như vậy. Nhờ thế, đáy biển lưu lại một cuốn nhật ký thành từng dải nối tiếp nhau, ở cả hai bên các sống núi nơi lớp vỏ mới hình thành.\n\nCuốn nhật ký ấy cho thấy lần đảo ngược trọn vẹn gần đây nhất xảy ra khoảng 780.000 năm trước. Chuyện này không theo nhịp cố định nào. Có khi chỉ cách nhau chừng chục nghìn năm, có khi đến hàng chục triệu năm. Một lần đảo ngược thường kéo dài hàng trăm đến hàng nghìn năm. Trong thời gian đó, từ trường yếu đi và lộn xộn, nhưng không biến mất hẳn.\n\nLiệu sắp tới có một lần nữa không? Trong 200 năm qua, từ trường đã yếu đi khoảng 9 phần trăm. Nghe thật đáng lo. Nhưng nó vẫn mạnh gấp khoảng hai lần mức trung bình của một triệu năm qua. Điểm yếu đang lan rộng cũng không phải là dấu hiệu chắc chắn. Và sự sống đã vượt qua rất nhiều lần đảo ngược. Các nhà nghiên cứu đã tìm mối liên hệ với những đợt tuyệt chủng lớn mà chưa thấy bằng chứng thuyết phục.\n\nTấm khiên bảo vệ không khí của ta đến mức nào? Người ta hay nói rằng Sao Hỏa mất gần hết không khí vì từ trường của nó đã tắt. Đúng là gió Mặt Trời đang cuốn không khí khỏi Sao Hỏa. Thế nhưng Sao Kim không có từ trường riêng mà vẫn có bầu khí quyển cực dày. Lực hấp dẫn và lịch sử của hành tinh cũng quan trọng, nên các nhà khoa học vẫn còn tranh luận xem từ trường đóng vai trò lớn đến đâu.\n\nThứ giữ cho từ trường tồn tại là sự nguội dần của Trái Đất. Chừng nào nhiệt còn dâng lên qua lớp sắt lỏng và hành tinh còn quay, chiếc đi-na-mô khổng lồ ấy vẫn còn chạy."
+    }
+  },
+  "didYouKnow": {
+    "en": "The needle of a compass does not point exactly to the North Pole. It follows the magnetic pole, and that one wanders!",
+    "vi": "Kim la bàn không chỉ đúng vào Bắc Cực. Nó đi theo cực từ, mà cực từ thì cứ dịch chuyển hoài!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "magnetic field",
+        "vi": "từ trường"
+      },
+      "meaning": {
+        "en": "The space around a magnet where its pull can be felt.",
+        "vi": "Vùng không gian quanh nam châm, nơi cảm nhận được lực của nó."
+      }
+    },
+    {
+      "term": {
+        "en": "core",
+        "vi": "lõi"
+      },
+      "meaning": {
+        "en": "The innermost part of the Earth.",
+        "vi": "Phần trong cùng của Trái Đất."
+      }
+    },
+    {
+      "term": {
+        "en": "compass",
+        "vi": "la bàn"
+      },
+      "meaning": {
+        "en": "A tool with a magnetic needle that shows where north is.",
+        "vi": "Dụng cụ có kim từ tính cho biết hướng bắc ở đâu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the Earth's magnetic shield do?",
+        "vi": "Tấm khiên từ trường của Trái Đất làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It keeps the rain away",
+          "vi": "Nó che mưa"
+        },
+        {
+          "en": "It makes the Moon shine",
+          "vi": "Nó làm Mặt Trăng sáng"
+        },
+        {
+          "en": "It steers the Sun's wind around us",
+          "vi": "Nó lái gió Mặt Trời đi vòng qua ta"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Most of the fast particles from the Sun are guided past the Earth.",
+        "vi": "Phần lớn các hạt bay nhanh từ Mặt Trời bị dẫn đi vòng qua Trái Đất."
+      }
+    },
+    {
+      "question": {
+        "en": "What can feel the Earth's magnetism?",
+        "vi": "Thứ gì cảm nhận được từ tính của Trái Đất?"
+      },
+      "choices": [
+        {
+          "en": "A wooden spoon",
+          "vi": "Một chiếc thìa gỗ"
+        },
+        {
+          "en": "The needle of a compass",
+          "vi": "Kim của la bàn"
+        },
+        {
+          "en": "A glass of water",
+          "vi": "Một cốc nước"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The needle is a small magnet, so it turns until it points north.",
+        "vi": "Kim la bàn là một nam châm nhỏ nên nó xoay cho đến khi chỉ về hướng bắc."
+      }
+    }
+  ],
+  "related": [
+    "what-is-the-solar-wind",
+    "how-magnets-work",
+    "aurora-lights",
+    "what-is-a-geomagnetic-storm"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Earth's Magnetosphere",
+      "url": "https://science.nasa.gov/science-research/earth-science/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy/"
+    },
+    {
+      "title": "ESA: Swarm reveals growing weak spot in Earth's magnetic field (2025)",
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/FutureEO/Swarm/Swarm_reveals_growing_weak_spot_in_Earth_s_magnetic_field"
+    },
+    {
+      "title": "U.S. Geological Survey: Does Earth's magnetic field reverse?",
+      "url": "https://www.usgs.gov/faqs/it-true-earths-magnetic-field-occasionally-reverses-its-polarity"
+    },
+    {
+      "title": "Wikipedia: Earth's magnetic field",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_magnetic_field"
+    }
+  ]
+}
