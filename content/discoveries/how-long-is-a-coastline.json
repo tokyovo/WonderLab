@@ -1,0 +1,175 @@
+{
+  "slug": "how-long-is-a-coastline",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🏖️",
+  "title": {
+    "en": "How Long Is a Coastline?",
+    "vi": "Bờ biển dài bao nhiêu?"
+  },
+  "hook": {
+    "en": "Measure the same coast twice, and you can get two different answers.",
+    "vi": "Đo cùng một bờ biển hai lần, bạn có thể được hai kết quả khác nhau."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Norway's crinkly coast and the Lofoten Islands seen from a NASA satellite",
+      "vi": "Bờ biển khúc khuỷu của Na Uy và quần đảo Lofoten nhìn từ vệ tinh của NASA"
+    },
+    "credit": "NASA/GSFC/LaRC/JPL, MISR Team",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA03424"
+  },
+  "guess": {
+    "question": {
+      "en": "You measure a wiggly coast with a long ruler. Then you do it again with a short ruler. What happens?",
+      "vi": "Bạn đo một bờ biển khúc khuỷu bằng cây thước dài, rồi đo lại bằng cây thước ngắn. Chuyện gì xảy ra?"
+    },
+    "choices": [
+      {
+        "en": "Both answers are the same",
+        "vi": "Hai kết quả bằng nhau"
+      },
+      {
+        "en": "The short ruler gives a longer coast",
+        "vi": "Thước ngắn cho kết quả dài hơn"
+      },
+      {
+        "en": "The long ruler gives a longer coast",
+        "vi": "Thước dài cho kết quả dài hơn"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "A short ruler can follow little bays that a long ruler jumps over. All those extra bends add up.",
+      "vi": "Thước ngắn đi theo được những vịnh nhỏ mà thước dài bỏ qua. Bao nhiêu khúc quanh cộng lại sẽ dài thêm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Picture a giant walking along the beach. He takes huge steps and jumps right over the little bays. Now an ant walks the same way. The ant must go around every rock!\n\nWho walks farther? The ant does. Yet it is the same beach.\n\nThis happens when people measure a coast too. With a long ruler, you miss the small bends. With a short ruler, you follow more of them, so the coast comes out longer. That is why maps and books do not always agree.",
+      "explorer": "How long is the coast of Vietnam? Scientists there measured it on detailed maps in two ways. With steps of 1,000 meters, the mainland coast was 3,289 kilometers long. With steps of 200 meters, it was 3,658 kilometers. Nobody made a mistake!\n\nA coast is full of bends. Big bays hold small bays, and small bays have rocky corners. A long ruler cuts straight across them. A shorter one goes in and out, so it finds more length.\n\nIf you measure around a circle this way, your answers soon settle down. A shorter ruler hardly changes them. With a coast, the number keeps growing. You could measure around every stone, or even every grain of sand.\n\nThis strange effect is called the coastline paradox. So when somebody tells you how long a coast is, ask: \"How long was your ruler?\"",
+      "adult": "Around 1950, the English scientist Lewis Fry Richardson was collecting the lengths of borders. He wanted to know whether countries with longer shared borders fought more wars. Something odd turned up. Portugal said its border with Spain was 987 kilometers long. Spain said 1,214. It was the same border.\n\nThe two countries had simply used steps of different lengths. A short step follows every bend of a river or a bay. A long one cuts the corners. So the finer you measure, the longer the line becomes.\n\nVietnamese scientists showed this for their own country in 2016. On the same maps, the mainland coast came to 3,289 kilometers in steps of 1,000 meters, and 3,658 kilometers in steps of 200 meters. The figure of 3,260 kilometers that you often see is one more way of counting.\n\nDefinitions make the gap even wider. Do you include islands, or the mouths of rivers? One official figure for Alaska is about 10,700 kilometers, and another is about 54,600.\n\nThis is more than a riddle. A country's rights to fish or drill at sea are counted from a line along its coast, so everyone has to agree on how to draw it. And the coast itself refuses to keep still. Tides, storms and rising seas reshape it all the time.",
+      "deep_dive": "Measure a circle with straight steps and you get slightly too little. Shorten the steps, and the answer creeps toward one fixed number. Lewis Fry Richardson expected coasts to behave in the same way. They did not. As his steps shrank, the lengths kept climbing with no sign of a limit.\n\nHe found a pattern in the climb, though. On a chart with the right scales, the measurements for each coast fell close to a straight line. Smooth coasts gave a gentle slope, and jagged coasts a steep one.\n\nIn 1967, Benoît Mandelbrot explained what that slope means in a paper with a simple title: \"How Long Is the Coast of Britain?\" He treated it as a dimension. An ordinary line has dimension 1 and a flat surface has dimension 2. A crinkled coast lies in between. The smooth coast of South Africa scores about 1.02, while the ragged west coast of Britain scores about 1.25. At 1.25, a ruler ten times shorter gives a coast almost 1.8 times longer. Eight years later, Mandelbrot named such shapes fractals.\n\nIs a coast really endless, then? In pure mathematics, a fractal curve can be infinitely long. A real coast is made of sand, rock and in the end atoms, so the pattern cannot go on forever. Long before that point, the question stops making sense, because every wave moves the edge.\n\nWhat can be done is to state the rules. The United States ocean agency NOAA gives 153,646 kilometers for the country's shoreline. That includes islands, bays, and rivers with tides, up to the place where they narrow to about 30 meters. Change the rules and the number changes. To compare two coasts fairly, you need the same step, the same kind of map and the same definition of \"coast\". The fractal dimension avoids part of the trouble, because it describes how crinkled a coast is, not how long."
+    },
+    "vi": {
+      "kids": "Hãy tưởng tượng một người khổng lồ đi dọc bãi biển. Ông bước những bước thật dài, nhảy qua luôn các vịnh nhỏ. Giờ đến lượt một chú kiến đi theo đường ấy. Chú phải vòng quanh từng hòn đá!\n\nAi đi xa hơn? Chú kiến! Vậy mà vẫn là một bãi biển thôi.\n\nKhi người ta đo bờ biển cũng thế. Dùng thước dài, bạn bỏ sót các khúc quanh nhỏ. Dùng thước ngắn, bạn đi theo được nhiều khúc quanh hơn, nên bờ biển hóa ra dài hơn. Vì vậy, bản đồ và sách không phải lúc nào cũng ghi giống nhau.",
+      "explorer": "Bờ biển Việt Nam dài bao nhiêu? Các nhà khoa học nước ta đã đo trên bản đồ chi tiết theo hai cách. Với mỗi bước đo 1.000 mét, bờ biển trên đất liền dài 3.289 ki-lô-mét. Với mỗi bước đo 200 mét, nó dài 3.658 ki-lô-mét. Không ai tính sai cả!\n\nBờ biển có vô số khúc quanh. Trong vịnh lớn có vịnh nhỏ, trong vịnh nhỏ lại có những mỏm đá. Thước dài cắt thẳng qua chúng. Thước ngắn hơn thì đi vào rồi đi ra, nên đo được nhiều hơn.\n\nNếu đo một đường tròn theo cách này, kết quả sẽ sớm ổn định. Thước có ngắn thêm thì cũng gần như không đổi. Với bờ biển thì con số cứ tăng mãi. Bạn có thể đo vòng quanh từng hòn đá, thậm chí từng hạt cát.\n\nHiện tượng lạ lùng này gọi là nghịch lí bờ biển. Vì vậy, khi ai đó nói với bạn một bờ biển dài bao nhiêu, hãy hỏi lại: \"Thước của bạn dài bao nhiêu?\"",
+      "adult": "Khoảng năm 1950, nhà khoa học Anh Lewis Fry Richardson thu thập số liệu về độ dài các đường biên giới. Ông muốn biết có phải những nước có biên giới chung dài hơn thì hay xảy ra chiến tranh hơn không. Rồi ông gặp một chuyện lạ. Bồ Đào Nha nói biên giới của mình với Tây Ban Nha dài 987 ki-lô-mét. Tây Ban Nha lại nói 1.214 ki-lô-mét. Mà đó là cùng một đường biên giới.\n\nĐơn giản là hai nước đã dùng những bước đo dài ngắn khác nhau. Bước ngắn đi theo từng khúc quanh của dòng sông hay vịnh biển. Bước dài thì đi tắt. Vì thế, đo càng kĩ thì đường càng dài ra.\n\nCác nhà khoa học Việt Nam đã cho thấy điều này ở chính nước mình vào năm 2016. Trên cùng một bộ bản đồ, bờ biển đất liền dài 3.289 ki-lô-mét nếu mỗi bước đo là 1.000 mét, và 3.658 ki-lô-mét nếu mỗi bước là 200 mét. Con số 3.260 ki-lô-mét mà bạn thường gặp cũng chỉ là một trong nhiều cách tính.\n\nCách định nghĩa còn làm khoảng cách ấy rộng thêm. Có tính các đảo không? Có tính cửa sông không? Riêng bang Alaska của Mỹ, một số liệu chính thức ghi khoảng 10.700 ki-lô-mét, còn số liệu khác ghi khoảng 54.600.\n\nĐây không chỉ là câu đố cho vui. Quyền đánh cá hay khai thác dầu khí của một nước trên biển được tính từ một đường vạch dọc bờ biển, nên các bên phải thống nhất cách vạch đường ấy. Mà bản thân bờ biển cũng chẳng chịu đứng yên. Thủy triều, bão và nước biển dâng luôn làm nó thay đổi hình dạng.",
+      "deep_dive": "Đo một đường tròn bằng những bước thẳng, bạn được kết quả hơi thiếu một chút. Rút ngắn bước đo, kết quả tiến dần đến một con số cố định. Lewis Fry Richardson nghĩ rằng bờ biển cũng sẽ như vậy. Nhưng không. Khi bước đo ngắn dần, độ dài cứ tăng lên mà không thấy dấu hiệu dừng lại.\n\nDù vậy, ông tìm ra quy luật trong sự tăng ấy. Nếu vẽ đồ thị với thang đo thích hợp, các kết quả của mỗi bờ biển nằm gần trên một đường thẳng. Bờ biển trơn cho đường dốc thoải, bờ biển lởm chởm cho đường dốc đứng hơn.\n\nNăm 1967, Benoît Mandelbrot giải thích ý nghĩa của độ dốc đó trong một bài báo có nhan đề giản dị: \"Bờ biển nước Anh dài bao nhiêu?\". Ông coi nó như một số chiều. Đường thẳng thông thường có số chiều bằng 1, mặt phẳng có số chiều bằng 2. Bờ biển khúc khuỷu nằm ở khoảng giữa. Bờ biển khá trơn của Nam Phi có số chiều khoảng 1,02, còn bờ tây lởm chởm của đảo Anh khoảng 1,25. Với số chiều 1,25, một cây thước ngắn hơn mười lần sẽ cho bờ biển dài gấp gần 1,8 lần. Tám năm sau, Mandelbrot đặt tên cho những hình như thế là fractal.\n\nVậy bờ biển có thật sự dài vô tận không? Trong toán học thuần túy, một đường fractal có thể dài vô hạn. Còn bờ biển thật làm bằng cát, đá, và rốt cuộc là bằng nguyên tử, nên quy luật ấy không thể kéo dài mãi. Từ rất lâu trước đó, câu hỏi đã hết ý nghĩa, vì mỗi con sóng đều làm mép nước dịch chuyển.\n\nĐiều ta có thể làm là nói rõ quy tắc. Cơ quan đại dương NOAA của Mỹ đưa ra con số 153.646 ki-lô-mét cho đường bờ của nước này. Con số ấy gồm cả đảo, vịnh và các con sông có thủy triều, tính đến chỗ lòng sông hẹp lại còn khoảng 30 mét. Đổi quy tắc thì con số cũng đổi. Muốn so sánh hai bờ biển một cách công bằng, ta cần cùng một bước đo, cùng một loại bản đồ và cùng một định nghĩa thế nào là \"bờ biển\". Số chiều fractal tránh được một phần rắc rối này, vì nó cho biết bờ biển khúc khuỷu đến đâu chứ không phải dài bao nhiêu."
+    }
+  },
+  "didYouKnow": {
+    "en": "Portugal and Spain once gave two lengths for the border they share: 987 and 1,214 kilometers. They had measured with different steps!",
+    "vi": "Bồ Đào Nha và Tây Ban Nha từng đưa ra hai độ dài cho cùng một đường biên giới chung: 987 và 1.214 ki-lô-mét. Họ đã đo bằng những bước dài ngắn khác nhau!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "coastline",
+        "vi": "đường bờ biển"
+      },
+      "meaning": {
+        "en": "The line where the land meets the sea.",
+        "vi": "Đường nơi đất liền gặp biển."
+      }
+    },
+    {
+      "term": {
+        "en": "bay",
+        "vi": "vịnh"
+      },
+      "meaning": {
+        "en": "A place where the sea curves into the land.",
+        "vi": "Vùng biển ăn sâu vào đất liền."
+      }
+    },
+    {
+      "term": {
+        "en": "paradox",
+        "vi": "nghịch lí"
+      },
+      "meaning": {
+        "en": "Something that seems impossible but turns out to be true.",
+        "vi": "Điều nghe có vẻ vô lí nhưng hóa ra lại đúng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does the ant walk farther than the giant?",
+        "vi": "Vì sao chú kiến phải đi xa hơn người khổng lồ?"
+      },
+      "choices": [
+        {
+          "en": "The ant goes around every little rock",
+          "vi": "Vì kiến phải vòng quanh từng hòn đá nhỏ"
+        },
+        {
+          "en": "The ant gets lost",
+          "vi": "Vì kiến bị lạc đường"
+        },
+        {
+          "en": "The giant takes a boat",
+          "vi": "Vì người khổng lồ đi thuyền"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Small steps follow every bend. Giant steps jump over them.",
+        "vi": "Bước nhỏ đi theo từng khúc quanh. Bước khổng lồ thì nhảy qua."
+      }
+    },
+    {
+      "question": {
+        "en": "Why did Portugal and Spain get different lengths for the same border?",
+        "vi": "Vì sao Bồ Đào Nha và Tây Ban Nha đo cùng một biên giới mà ra kết quả khác nhau?"
+      },
+      "choices": [
+        {
+          "en": "The border moved at night",
+          "vi": "Vì biên giới tự dịch chuyển ban đêm"
+        },
+        {
+          "en": "One of them measured in winter",
+          "vi": "Vì một nước đo vào mùa đông"
+        },
+        {
+          "en": "They measured with different steps",
+          "vi": "Vì họ dùng những bước đo khác nhau"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Shorter steps catch more bends, so the same line comes out longer.",
+        "vi": "Bước đo ngắn hơn bắt được nhiều khúc quanh hơn, nên cùng một đường lại dài hơn."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-fractal",
+    "how-maps-got-better",
+    "ha-long-bay-karst-towers",
+    "what-is-infinity"
+  ],
+  "sources": [
+    {
+      "title": "Vietnam Journal of Marine Science and Technology: Calculation of Vietnam's coastline length",
+      "url": "https://vjs.ac.vn/index.php/jmst/article/view/8654"
+    },
+    {
+      "title": "NOAA: How long is the U.S. shoreline?",
+      "url": "https://oceanservice.noaa.gov/facts/shorelength.html"
+    },
+    {
+      "title": "Live Science: What's the coastline paradox?",
+      "url": "https://www.livescience.com/planet-earth/whats-the-coastline-paradox"
+    },
+    {
+      "title": "Wikipedia: Coastline paradox",
+      "url": "https://en.wikipedia.org/wiki/Coastline_paradox"
+    }
+  ]
+}
