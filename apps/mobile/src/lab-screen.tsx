@@ -348,7 +348,7 @@ function LabFooter({ won, hint, onNext }: { won: 0 | 1 | 2 | 3; hint: HintDesk; 
   const stuck = helped || long;
   return (
     <View style={{ flexDirection: "row", flexWrap: theme.size(10) > 13 ? "wrap" : "nowrap", alignItems: "center", gap: SPACE.sm, paddingHorizontal: SPACE.md, paddingBottom: SPACE.sm, paddingTop: 6 }}>
-      {hint.mission === null ? null : <HintButton label={hint.words ? t.hintMore : nudge ? t.hintNudge : t.hint} calling={nudge && !hint.words} done={hint.words?.exact ?? false} onPress={hint.ask} />}
+      {hint.mission === null ? null : <HintButton label={hint.words ? t.hintMore : nudge ? t.hintNudge : t.hint} calling={nudge && !hint.words} bare={hint.mission === "bonus"} done={hint.words?.exact ?? false} onPress={hint.ask} />}
       <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: 150 }}>
         {won > 0 ? (
           // Dark stars, because gold ones vanish on the yellow button.
@@ -361,7 +361,14 @@ function LabFooter({ won, hint, onNext }: { won: 0 | 1 | 2 | 3; hint: HintDesk; 
   );
 }
 
-function HintButton({ label, calling, done, onPress }: { label: string; calling: boolean; done: boolean; onPress: () => void }) {
+function HintButton({ label, calling, bare, done, onPress }: {
+  label: string;
+  calling: boolean;
+  // Only the bulb, so "find out why" with three stars keeps its lines and the lab its height.
+  bare: boolean;
+  done: boolean;
+  onPress: () => void;
+}) {
   const { theme, play } = useApp();
   const { palette } = theme;
   const still = useReducedMotion();
@@ -394,13 +401,13 @@ function HintButton({ label, calling, done, onPress }: { label: string; calling:
           onPress();
         }}
         style={({ pressed }) => ({
-          minHeight: 56, maxWidth: theme.size(10) > 13 ? "100%" : 132, flexDirection: "row", alignItems: "center", gap: 6, paddingHorizontal: SPACE.md, borderRadius: RADIUS.md,
+          minHeight: 56, minWidth: 56, maxWidth: theme.size(10) > 13 ? "100%" : 132, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6, paddingHorizontal: SPACE.md, borderRadius: RADIUS.md,
           borderWidth: 2, borderColor: calling || theme.highContrast ? palette.ink : palette.line,
           backgroundColor: calling ? "#FFF1C2" : palette.card, opacity: done ? 0.55 : pressed ? 0.7 : 1,
         })}
       >
         <Emoji size={22}>💡</Emoji>
-        <Txt size={15} bold style={{ flexShrink: 1, lineHeight: theme.size(19) }}>{label}</Txt>
+        {bare ? null : <Txt size={15} bold style={{ flexShrink: 1, lineHeight: theme.size(19) }}>{label}</Txt>}
       </Pressable>
     </Animated.View>
   );
