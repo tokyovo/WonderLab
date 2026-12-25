@@ -1,0 +1,182 @@
+{
+  "slug": "why-venus-is-the-hottest-planet",
+  "category": "space",
+  "color": "ember",
+  "icon": "🌋",
+  "title": {
+    "en": "Why Venus is the hottest planet",
+    "vi": "Vì sao Sao Kim nóng nhất?"
+  },
+  "hook": {
+    "en": "Mercury is nearer to the Sun, but Venus is hotter. What is its secret?",
+    "vi": "Sao Thủy gần Mặt Trời hơn, nhưng Sao Kim lại nóng hơn. Bí mật là gì?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Venus as seen from a spacecraft: a round planet wrapped completely in swirling pale clouds",
+      "vi": "Sao Kim nhìn từ tàu vũ trụ: một hành tinh tròn bị mây nhạt màu cuộn quanh kín mít"
+    },
+    "credit": "NASA/JPL-Caltech, processed by Andrea Luck",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venus_-_Nasa%E2%80%99s_Mariner_10_-_1974_(51780291337).png"
+  },
+  "guess": {
+    "question": {
+      "en": "Why is Venus hotter than Mercury?",
+      "vi": "Vì sao Sao Kim nóng hơn Sao Thủy?"
+    },
+    "choices": [
+      {
+        "en": "It is closer to the Sun",
+        "vi": "Vì nó gần Mặt Trời hơn"
+      },
+      {
+        "en": "Its thick air traps heat",
+        "vi": "Vì bầu khí quyển dày giữ nhiệt lại"
+      },
+      {
+        "en": "It is on fire",
+        "vi": "Vì nó đang bốc cháy"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Mercury is closer to the Sun, but it has almost no air to hold heat. Venus has a very thick blanket of it.",
+      "vi": "Sao Thủy gần Mặt Trời hơn nhưng gần như không có khí quyển để giữ nhiệt. Sao Kim thì có một lớp khí rất dày."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Venus is the hottest planet of all. The ground there is hot enough to melt some metals!\n\nIs Venus the closest planet to the Sun? No, that is Mercury. But Mercury has almost no air. When night comes, its heat flies away into space.\n\nVenus is wrapped in very thick air, like a giant blanket. Some sunshine gets in and warms the ground. Then the heat cannot easily get out. So Venus stays very hot, day and night.",
+      "explorer": "On Mercury, a day can reach 430°C, and a night can drop to minus 180°C. Venus is almost twice as far from the Sun. Yet its surface is about 465°C, whether it is day or night. That is hot enough to melt lead.\n\nThe difference is the air. Venus has a thick atmosphere made almost entirely of carbon dioxide. Sunlight that reaches the ground warms it. The warm ground gives off heat as infrared, a kind of light we cannot see. Carbon dioxide soaks up much of that infrared and sends part of it back down. This is called the greenhouse effect.\n\nEarth has a greenhouse effect too, and we need it. Without it our planet would be frozen. On Venus, it has gone wildly too far.\n\nThe clouds hold another surprise. They are made of drops of strong acid, not water.",
+      "adult": "Sunlight alone cannot explain Venus. Its bright clouds reflect about 80 percent of the sunlight that arrives, and only around 10 percent reaches the ground. Judged by the energy it absorbs, Venus ought to be a cool planet.\n\nWhat matters is how hard it is for heat to leave. The air is about 96 percent carbon dioxide, and there is an enormous amount of it. At the surface it presses down with more than 90 times the pressure we feel at sea level on Earth. Carbon dioxide, a little water vapour and acid droplets absorb the infrared glow from the ground. Energy escapes only slowly, from high in the atmosphere, so the surface settles at about 465°C.\n\nThe heavy air also spreads warmth around the globe. A night on Venus lasts for weeks, but the surface hardly cools.\n\nGo up, and the picture changes. About 50 kilometres above the ground, the temperature and pressure are close to what we know on Earth, although the clouds there are made of sulphuric acid.\n\nVenus and Earth are nearly the same size and are thought to have formed from similar ingredients. How they became so different is one of the big questions in planetary science. The answer also helps researchers test their understanding of climate, including our own.",
+      "deep_dive": "Compare two planets. Mercury receives roughly three times as much sunlight per square metre as Venus, yet its nights fall to minus 180°C because it has no real atmosphere. On Venus the average is about 464°C, with almost no change between day and night.\n\nThe mechanism is a greenhouse effect of extreme strength. Visible sunlight can partly filter through the clouds, but the surface radiates in the infrared, where carbon dioxide, water vapour and sulphuric acid absorb strongly. Under a surface pressure of about 92 bars, the lower air is nearly opaque to that radiation. Heat has to work its way upward to thin, cold layers before it can escape to space. The result is a difference of about 500°C between the ground and the cloud tops.\n\nHow did Venus get this way? One widely told story is the runaway greenhouse. Suppose Venus began with oceans. Stronger sunlight evaporated water, and water vapour is itself a greenhouse gas, so the planet warmed and still more water evaporated. High up, ultraviolet light split the vapour, and the light hydrogen drifted off into space. With no water left, carbon dioxide from volcanoes stayed in the air and built up.\n\nScientists disagree about the beginning of that story. Climate modelling at NASA suggested that Venus might have kept a shallow ocean and mild temperatures for as long as two billion years. In 2024 a Cambridge team argued the opposite. From the chemistry of today's atmosphere they calculated that volcanic gases on Venus contain very little water, which points to a dry interior and a planet that never had oceans.\n\nBoth arguments rest on indirect evidence. No lander has survived long on the surface, and much of what we know comes from orbit. New missions are being prepared, including NASA's DAVINCI probe, which is designed to sample the air as it falls towards the ground. Gases preserved in that air could show how much water Venus once had."
+    },
+    "vi": {
+      "kids": "Sao Kim là hành tinh nóng nhất trong hệ Mặt Trời. Mặt đất ở đó nóng đến mức làm chảy được cả một số kim loại!\n\nCó phải Sao Kim ở gần Mặt Trời nhất không? Không, đó là Sao Thủy. Nhưng Sao Thủy gần như không có không khí. Đêm đến, hơi nóng của nó bay hết ra ngoài không gian.\n\nSao Kim thì được quấn trong một lớp khí rất dày, giống như đắp một chiếc chăn khổng lồ. Một phần ánh nắng lọt vào và làm nóng mặt đất. Sau đó hơi nóng rất khó thoát ra. Vì thế Sao Kim nóng rực suốt cả ngày lẫn đêm.",
+      "explorer": "Trên Sao Thủy, ban ngày có thể nóng tới 430°C, còn ban đêm có thể lạnh xuống âm 180°C. Sao Kim ở xa Mặt Trời gần gấp đôi Sao Thủy. Vậy mà bề mặt của nó luôn vào khoảng 465°C, dù là ngày hay đêm. Mức nhiệt ấy đủ làm chì nóng chảy.\n\nKhác biệt nằm ở khí quyển. Sao Kim có bầu khí quyển rất dày, gần như toàn là khí cacbonic. Ánh sáng Mặt Trời tới được mặt đất thì làm mặt đất nóng lên. Mặt đất nóng lại tỏa nhiệt dưới dạng tia hồng ngoại, một loại ánh sáng mà mắt ta không thấy. Khí cacbonic hấp thụ phần lớn tia hồng ngoại rồi tỏa một phần trở lại mặt đất. Đó là hiệu ứng nhà kính.\n\nTrái Đất cũng có hiệu ứng nhà kính, và chúng ta cần nó. Nếu không có nó, hành tinh của chúng ta sẽ đóng băng. Còn trên Sao Kim, hiệu ứng ấy đã đi quá xa.\n\nNhững đám mây ở đó còn có một điều bất ngờ nữa. Chúng gồm những giọt axit mạnh chứ không phải giọt nước.",
+      "adult": "Chỉ riêng ánh nắng thì không thể giải thích được Sao Kim. Những đám mây sáng của nó phản xạ khoảng 80% ánh sáng Mặt Trời chiếu tới, và chỉ chừng 10% xuống được mặt đất. Nếu chỉ tính phần năng lượng hấp thụ được, đáng lẽ Sao Kim phải là một hành tinh mát mẻ.\n\nĐiều quan trọng là nhiệt khó thoát ra đến mức nào. Khí quyển ở đó có khoảng 96% là khí cacbonic, với một lượng khổng lồ. Ở bề mặt, nó đè xuống với áp suất gấp hơn 90 lần áp suất ta chịu ở mực nước biển trên Trái Đất. Khí cacbonic, một ít hơi nước và các giọt axit hấp thụ tia hồng ngoại phát ra từ mặt đất. Năng lượng chỉ thoát ra chậm chạp từ trên tầng cao, nên bề mặt giữ ở mức khoảng 465°C.\n\nLớp khí nặng nề ấy còn trải nhiệt đi khắp hành tinh. Một đêm trên Sao Kim kéo dài nhiều tuần, nhưng bề mặt hầu như không nguội đi.\n\nLên cao thì mọi thứ lại khác. Cách mặt đất khoảng 50 kilômét, nhiệt độ và áp suất gần giống những gì ta quen thuộc trên Trái Đất, dù mây ở đó là axit sunfuric.\n\nSao Kim và Trái Đất gần bằng nhau về kích thước, và có lẽ được tạo thành từ những nguyên liệu tương tự. Vì sao hai hành tinh lại khác nhau đến thế là một trong những câu hỏi lớn của khoa học hành tinh. Lời giải còn giúp các nhà nghiên cứu kiểm tra hiểu biết của mình về khí hậu, kể cả khí hậu Trái Đất.",
+      "deep_dive": "Hãy so sánh hai hành tinh. Mỗi mét vuông trên Sao Thủy nhận được lượng ánh nắng gấp khoảng ba lần Sao Kim, vậy mà ban đêm ở đó lạnh xuống tới âm 180°C vì không có khí quyển đúng nghĩa. Trên Sao Kim, nhiệt độ trung bình khoảng 464°C, và ngày với đêm hầu như không khác nhau.\n\nNguyên nhân là hiệu ứng nhà kính cực mạnh. Ánh sáng nhìn thấy có thể lọt một phần qua mây, nhưng bề mặt lại phát xạ ở vùng hồng ngoại, nơi khí cacbonic, hơi nước và axit sunfuric hấp thụ rất mạnh. Dưới áp suất bề mặt khoảng 92 bar, lớp khí bên dưới gần như không cho bức xạ này đi qua. Nhiệt phải len dần lên các tầng cao loãng và lạnh rồi mới thoát được ra không gian. Kết quả là mặt đất nóng hơn đỉnh mây khoảng 500°C.\n\nVì sao Sao Kim trở nên như vậy? Câu chuyện thường được kể là hiệu ứng nhà kính mất kiểm soát. Giả sử lúc đầu Sao Kim có đại dương. Ánh nắng mạnh hơn làm nước bốc hơi. Hơi nước cũng là khí nhà kính, nên hành tinh nóng thêm và nước lại càng bốc hơi. Ở trên cao, tia cực tím tách hơi nước ra, và hydro rất nhẹ bay mất vào không gian. Khi không còn nước, khí cacbonic từ núi lửa cứ ở lại trong khí quyển và tích tụ dần.\n\nCác nhà khoa học còn bất đồng về phần mở đầu của câu chuyện này. Mô hình khí hậu của NASA cho thấy Sao Kim có thể từng có một đại dương nông và nhiệt độ ôn hòa trong thời gian dài tới hai tỉ năm. Năm 2024, một nhóm ở Đại học Cambridge lại đưa ra lập luận ngược lại. Từ thành phần hóa học của khí quyển ngày nay, họ tính ra rằng khí núi lửa trên Sao Kim chứa rất ít nước. Điều đó cho thấy bên trong hành tinh khô hạn và có lẽ nó chưa bao giờ có đại dương.\n\nCả hai lập luận đều dựa trên bằng chứng gián tiếp. Chưa tàu đổ bộ nào trụ được lâu trên bề mặt, và phần lớn hiểu biết của chúng ta đến từ các tàu bay quanh hành tinh. Nhiều nhiệm vụ mới đang được chuẩn bị, trong đó có tàu thăm dò DAVINCI của NASA, được thiết kế để lấy mẫu khí trong lúc rơi xuống mặt đất. Những chất khí còn lưu lại ở đó có thể cho biết Sao Kim từng có bao nhiêu nước."
+    }
+  },
+  "didYouKnow": {
+    "en": "On Venus a day is longer than a year! The planet spins so slowly that it finishes a trip around the Sun before it finishes one turn.",
+    "vi": "Trên Sao Kim, một ngày dài hơn một năm! Hành tinh này tự quay chậm đến mức đi hết một vòng quanh Mặt Trời rồi mà vẫn chưa quay xong một vòng quanh mình."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "atmosphere",
+        "vi": "khí quyển"
+      },
+      "meaning": {
+        "en": "The layer of gas around a planet. On Earth we call it air.",
+        "vi": "Lớp khí bao quanh một hành tinh. Trên Trái Đất, đó là không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "greenhouse effect",
+        "vi": "hiệu ứng nhà kính"
+      },
+      "meaning": {
+        "en": "When gases around a planet keep some of its heat from escaping.",
+        "vi": "Hiện tượng các chất khí quanh hành tinh giữ bớt nhiệt, không cho thoát hết ra ngoài."
+      }
+    },
+    {
+      "term": {
+        "en": "carbon dioxide",
+        "vi": "khí cacbonic"
+      },
+      "meaning": {
+        "en": "A gas that is good at trapping heat. You breathe out a little of it.",
+        "vi": "Một chất khí giữ nhiệt rất tốt. Khi thở ra, em cũng thải ra một ít khí này."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What works like a giant blanket on Venus?",
+        "vi": "Trên Sao Kim, thứ gì giống như chiếc chăn khổng lồ?"
+      },
+      "choices": [
+        {
+          "en": "Its very thick air",
+          "vi": "Lớp khí rất dày"
+        },
+        {
+          "en": "Deep snow",
+          "vi": "Lớp tuyết dày"
+        },
+        {
+          "en": "A ring of dust",
+          "vi": "Một vành đai bụi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Heat from the ground cannot easily get through all that air, so the planet stays hot.",
+        "vi": "Nhiệt từ mặt đất khó đi xuyên qua lớp khí dày như vậy, nên hành tinh cứ nóng mãi."
+      }
+    },
+    {
+      "question": {
+        "en": "What is strange about a day on Venus?",
+        "vi": "Một ngày trên Sao Kim có gì lạ?"
+      },
+      "choices": [
+        {
+          "en": "It lasts one minute",
+          "vi": "Chỉ dài một phút"
+        },
+        {
+          "en": "It is always freezing",
+          "vi": "Lúc nào cũng lạnh cóng"
+        },
+        {
+          "en": "It is longer than its year",
+          "vi": "Dài hơn cả một năm ở đó"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "One full turn takes 243 Earth days, but one trip around the Sun takes only 225.",
+        "vi": "Sao Kim tự quay một vòng mất 243 ngày Trái Đất, còn đi một vòng quanh Mặt Trời chỉ mất 225 ngày."
+      }
+    }
+  ],
+  "related": [
+    "why-mars-is-red",
+    "why-the-sun-shines",
+    "could-we-live-on-mars"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Venus Facts",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "title": "NASA Science: Mercury Facts",
+      "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+      "title": "ESA: Greenhouse effect, clouds and winds",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Venus_Express/Greenhouse_effect_clouds_and_winds"
+    },
+    {
+      "title": "NASA: Venus Fact Sheet",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html"
+    },
+    {
+      "title": "NASA: Climate modeling suggests Venus may have been habitable",
+      "url": "https://www.nasa.gov/technology/nasa-climate-modeling-suggests-venus-may-have-been-habitable/"
+    },
+    {
+      "title": "University of Cambridge: A blow to the theory that Venus once had water",
+      "url": "https://www.cam.ac.uk/research/news/researchers-deal-a-blow-to-theory-that-venus-once-had-liquid-water-on-its-surface"
+    }
+  ]
+}
