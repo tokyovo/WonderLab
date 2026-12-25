@@ -1,0 +1,179 @@
+{
+  "slug": "how-candles-burn",
+  "category": "science",
+  "color": "berry",
+  "icon": "🕯️",
+  "title": {
+    "en": "How do candles burn?",
+    "vi": "Nến cháy như thế nào?"
+  },
+  "hook": {
+    "en": "A burning candle makes something you would never expect: water!",
+    "vi": "Một cây nến đang cháy tạo ra thứ chẳng ai ngờ tới: nước!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Thick candles glowing in the dark. The nearest has a small flame on a curled wick above a pool of melted wax",
+      "vi": "Những cây nến to sáng trong bóng tối. Cây gần nhất có ngọn lửa nhỏ trên sợi bấc cong, giữa vũng sáp đã chảy"
+    },
+    "credit": "Moyan Brenn",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candle_(17023053629).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A burning candle gets shorter and shorter. Something invisible rises from the flame. What is in it?",
+      "vi": "Nến cháy thì cứ ngắn dần. Có thứ vô hình bay lên từ ngọn lửa. Trong đó có gì?"
+    },
+    "choices": [
+      {
+        "en": "Tiny bits of string",
+        "vi": "Những mẩu dây li ti"
+      },
+      {
+        "en": "Water, as a hot gas",
+        "vi": "Nước, ở dạng khí nóng"
+      },
+      {
+        "en": "Wax dust that floats away",
+        "vi": "Bụi sáp bay đi mất"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Wax and oxygen from the air turn into water vapor and another gas, carbon dioxide. They drift off without being seen.",
+      "vi": "Sáp và oxygen trong không khí biến thành hơi nước và một khí khác là carbon dioxide. Chúng bay đi mà ta không thấy."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Where does a candle go when it burns? It does not just vanish!\n\nFirst, the flame melts the wax. The runny wax climbs up the string in the middle, called the wick. Near the flame it gets so hot that it turns into gas. The gas burns, and that makes light.\n\nAnd then comes the surprise. The burning wax turns into water and a gas you cannot see. They float away into the air.\n\nCandles are only for grown-ups to light. Look, but do not touch!",
+      "explorer": "The string in a candle, the wick, is not the main thing that burns. The wax is. But how does a lump of wax feed a flame?\n\nIt has to change twice. Heat from the flame melts the wax at the top. The liquid soaks up through the wick, the way water climbs through a paper towel. Close to the flame it gets so hot that it becomes a gas. That gas mixes with air and burns.\n\nWax is built from two kinds of atoms, carbon and hydrogen. In the flame, hydrogen joins with oxygen and becomes water vapor. Carbon joins with oxygen and becomes carbon dioxide. Both gases are invisible, so the candle seems to disappear.\n\nAround Christmas in the 1800s, the scientist Michael Faraday showed this to young people in London. He held something very cold above a candle, and drops of real water appeared on it.",
+      "adult": "Few objects hide as much science as a candle. Michael Faraday, one of the great scientists of the 1800s, gave six whole lectures about it to young people in London.\n\nA candle is a machine that makes its own fuel gas. The flame melts a small pool of wax. The liquid climbs the wick, just as water creeps up through cloth. At the top it turns to vapor, and it is this vapor that burns. Faraday proved it by leading some of the vapor away through a tube and lighting it at the other end.\n\nThe flame has zones. At the bottom is a blue edge, where plenty of oxygen gets in. Above the wick there is a darker area, rich in wax vapor but short of oxygen. Tiny grains of soot form there. Higher up they glow, and this gives the candle its warm yellow light.\n\nWhen everything burns well, the wax becomes carbon dioxide and water vapor. Oxygen from the air is added on the way, so the products weigh more than the wax did. A candle with 100 grams of wax makes about 130 grams of water!\n\nThe puff of white smoke after a candle goes out is wax vapor that has cooled into tiny droplets and specks. It left the wick too late to burn.",
+      "deep_dive": "Paraffin, the most common candle wax today, is a mix of long chains of carbon with hydrogen attached. A typical chain might have 25 carbon atoms and 52 hydrogen atoms. To burn it completely takes 38 molecules of oxygen, and the result is 25 molecules of carbon dioxide and 26 of water. Work out the weights, and 100 grams of wax use up around 345 grams of oxygen. They leave roughly 310 grams of carbon dioxide and 130 grams of water.\n\nReal flames take a messy route to get there. Heat cracks the chains into fragments. Where oxygen is short, the fragments link up into rings and sheets of carbon, and these clump into soot. The soot glows yellow, then mostly burns away near the edge of the flame. If a flame is disturbed or has too much fuel, some soot escapes as black smoke.\n\nIn 2011, chemists at the University of St Andrews in Scotland reported something odd. They took particles from the middle of a candle flame and studied them with an electron microscope. Among the soot they found diamond, along with three other forms of carbon. They estimated that about 1.5 million diamond particles form each second. Each one is far too small to see, and it burns up almost at once. No one can get rich this way. It would be good to see other laboratories repeat this result.\n\nEven the wick took clever design. Old wicks burned badly, smoked, and had to be trimmed again and again. In 1825 a French inventor, Cambacérès, introduced a braided wick treated with mineral salts. As it burns, it curls to the hot edge of the flame, where its tip burns to ash. Modern candles trim themselves in a similar way.\n\nSo a candle balances itself. A bigger flame melts more wax, a smaller one melts less, and the supply keeps matching the need."
+    },
+    "vi": {
+      "kids": "Khi cháy, cây nến biến đi đâu? Nó đâu có tự nhiên mất tích!\n\nĐầu tiên, ngọn lửa làm sáp chảy ra. Sáp lỏng leo lên theo sợi dây ở giữa, gọi là bấc. Đến gần ngọn lửa, sáp nóng đến mức biến thành khí. Khí ấy cháy và tỏa sáng.\n\nBây giờ mới đến điều bất ngờ. Sáp cháy xong thì biến thành nước và một chất khí mắt không nhìn thấy. Chúng bay lẫn vào không khí.\n\nChỉ người lớn mới được thắp nến. Bạn chỉ ngắm thôi, đừng chạm vào nhé!",
+      "explorer": "Thứ cháy chủ yếu trong cây nến không phải là sợi bấc mà là sáp. Nhưng một cục sáp cứng làm sao nuôi được ngọn lửa?\n\nNó phải biến đổi hai lần. Nhiệt từ ngọn lửa làm sáp ở phía trên chảy ra. Sáp lỏng thấm dần lên theo sợi bấc, giống như nước thấm lên tờ khăn giấy. Đến gần ngọn lửa, nó nóng đến mức hóa thành khí. Khí này trộn với không khí rồi cháy.\n\nSáp được tạo nên từ hai loại nguyên tử là carbon và hydrogen. Trong ngọn lửa, hydrogen kết hợp với oxygen thành hơi nước. Carbon kết hợp với oxygen thành khí carbon dioxide. Cả hai đều không nhìn thấy được, nên ta tưởng cây nến biến mất.\n\nVào dịp Giáng sinh hồi thế kỷ 19, nhà khoa học Michael Faraday đã cho các bạn trẻ ở London xem điều này. Ông đặt một vật rất lạnh phía trên cây nến, và những giọt nước thật hiện ra trên đó.",
+      "adult": "Hiếm có đồ vật nào chứa nhiều điều khoa học như cây nến. Michael Faraday, một trong những nhà khoa học lớn của thế kỷ 19, đã dành hẳn sáu buổi giảng về nó cho các bạn trẻ ở London.\n\nCây nến là một cỗ máy tự làm ra khí đốt cho mình. Ngọn lửa làm chảy một vũng sáp nhỏ. Sáp lỏng leo lên sợi bấc, y như nước thấm dần lên miếng vải. Lên đến đầu bấc, nó hóa hơi, và chính hơi sáp này mới là thứ cháy. Faraday đã chứng minh điều đó bằng cách dẫn một ít hơi sáp qua chiếc ống rồi châm lửa ở đầu bên kia.\n\nNgọn lửa có nhiều vùng. Dưới cùng là viền xanh, nơi có nhiều oxygen lọt vào. Ngay trên bấc là vùng tối hơn, nhiều hơi sáp nhưng thiếu oxygen. Các hạt muội than li ti sinh ra ở đó. Lên cao hơn, chúng nóng sáng và cho ta ánh vàng ấm áp.\n\nKhi cháy tốt, sáp biến thành khí carbon dioxide và hơi nước. Trên đường đi có thêm oxygen từ không khí, nên các chất tạo thành nặng hơn chỗ sáp ban đầu. Cây nến có 100 g sáp sẽ tạo ra khoảng 130 g nước!\n\nCòn làn khói trắng khi nến vừa tắt chính là hơi sáp nguội đi, đọng lại thành những giọt và hạt li ti. Nó rời bấc quá muộn nên không kịp cháy.",
+      "deep_dive": "Parafin, loại sáp nến phổ biến nhất hiện nay, là hỗn hợp của những chuỗi carbon dài có gắn hydrogen. Một chuỗi điển hình có thể gồm 25 nguyên tử carbon và 52 nguyên tử hydrogen. Để cháy hết, nó cần 38 phân tử oxygen và tạo ra 25 phân tử carbon dioxide cùng 26 phân tử nước. Tính ra khối lượng, 100 g sáp dùng hết khoảng 345 g oxygen, rồi để lại chừng 310 g carbon dioxide và 130 g nước.\n\nTrong ngọn lửa thật, con đường đi đến kết quả ấy lộn xộn hơn nhiều. Nhiệt bẻ các chuỗi thành từng mảnh. Ở chỗ thiếu oxygen, các mảnh nối lại thành những vòng và tấm carbon, rồi vón thành muội than. Muội than phát ánh vàng, sau đó phần lớn cháy hết ở gần rìa ngọn lửa. Nếu ngọn lửa bị lay động hoặc có quá nhiều sáp, một ít muội thoát ra thành khói đen.\n\nNăm 2011, các nhà hóa học ở Đại học St Andrews, Scotland, công bố một điều lạ. Họ lấy các hạt từ giữa ngọn lửa nến và soi bằng kính hiển vi điện tử. Lẫn trong muội than có cả kim cương, cùng ba dạng khác của carbon. Họ ước tính mỗi giây có khoảng 1,5 triệu hạt kim cương hình thành. Hạt nào cũng nhỏ đến mức không thể nhìn thấy, và cháy mất gần như ngay lập tức. Chẳng ai làm giàu bằng cách này được đâu. Kết quả ấy sẽ chắc chắn hơn nếu có thêm phòng thí nghiệm khác làm lại.\n\nNgay cả sợi bấc cũng cần thiết kế khéo. Bấc ngày xưa cháy kém, nhiều khói và phải cắt đi cắt lại. Năm 1825, nhà phát minh người Pháp Cambacérès giới thiệu loại bấc tết như bím tóc, tẩm muối khoáng. Khi cháy, nó cong ra rìa nóng của ngọn lửa, nơi đầu bấc cháy thành tro. Bấc nến hiện đại cũng tự làm ngắn mình theo cách tương tự.\n\nNhờ vậy, cây nến tự giữ cân bằng. Lửa to thì làm chảy nhiều sáp, lửa nhỏ thì làm chảy ít, nên lượng sáp đưa lên lúc nào cũng vừa với nhu cầu."
+    }
+  },
+  "didYouKnow": {
+    "en": "Scientists in Scotland reported finding diamonds in a candle flame! They are much too small to see, and they burn up right away.",
+    "vi": "Các nhà khoa học ở Scotland cho biết đã tìm thấy kim cương trong ngọn lửa nến! Chúng nhỏ đến mức không nhìn thấy và cháy mất ngay."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "wick",
+        "vi": "bấc"
+      },
+      "meaning": {
+        "en": "The string in the middle of a candle. It carries melted wax up to the flame.",
+        "vi": "Sợi dây ở giữa cây nến, đưa sáp lỏng lên ngọn lửa."
+      }
+    },
+    {
+      "term": {
+        "en": "water vapor",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water as an invisible gas in the air.",
+        "vi": "Nước ở dạng khí trong không khí, mắt không thấy được."
+      }
+    },
+    {
+      "term": {
+        "en": "wax",
+        "vi": "sáp"
+      },
+      "meaning": {
+        "en": "The solid stuff a candle is made of. It melts easily.",
+        "vi": "Chất rắn làm nên cây nến, rất dễ chảy."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does wax get up to the flame?",
+        "vi": "Sáp lên đến ngọn lửa bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It climbs up the wick",
+          "vi": "Nó leo lên theo sợi bấc"
+        },
+        {
+          "en": "It jumps up in lumps",
+          "vi": "Nó nhảy lên từng cục"
+        },
+        {
+          "en": "The wind blows it up",
+          "vi": "Gió thổi nó lên"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The melted wax soaks up through the wick. At the top it gets very hot, turns into gas and burns.",
+        "vi": "Sáp lỏng thấm lên theo bấc. Đến đầu bấc, nó nóng lên, hóa thành khí rồi cháy."
+      }
+    },
+    {
+      "question": {
+        "en": "What did scientists in Scotland report finding in a candle flame?",
+        "vi": "Các nhà khoa học ở Scotland cho biết đã tìm thấy gì trong ngọn lửa nến?"
+      },
+      "choices": [
+        {
+          "en": "Tiny gold coins",
+          "vi": "Những đồng vàng tí hon"
+        },
+        {
+          "en": "Living bugs",
+          "vi": "Những con bọ còn sống"
+        },
+        {
+          "en": "Very tiny diamonds",
+          "vi": "Những hạt kim cương cực nhỏ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Diamond is a form of carbon, and wax holds a lot of carbon. The tiny diamonds burn away almost at once.",
+        "vi": "Kim cương là một dạng của carbon, mà trong sáp có rất nhiều carbon. Những hạt kim cương ấy cháy mất gần như ngay lập tức."
+      }
+    }
+  ],
+  "related": [
+    "why-flames-point-up",
+    "how-fire-burns",
+    "how-matches-light",
+    "how-evaporation-cools"
+  ],
+  "sources": [
+    {
+      "title": "National Candle Association: Candle Science",
+      "url": "https://candles.org/candle-science/"
+    },
+    {
+      "title": "Wikisource: Michael Faraday, The Chemical History of a Candle, Lecture II",
+      "url": "https://en.wikisource.org/wiki/The_Chemical_History_of_a_Candle/Lecture_II"
+    },
+    {
+      "title": "University of St Andrews: Candle flames contain millions of tiny diamonds",
+      "url": "https://news.st-andrews.ac.uk/archive/candle-flames-contain-millions-of-tiny-diamonds/"
+    },
+    {
+      "title": "Wikipedia: Candle",
+      "url": "https://en.wikipedia.org/wiki/Candle"
+    },
+    {
+      "title": "Wikipedia: The Chemical History of a Candle",
+      "url": "https://en.wikipedia.org/wiki/The_Chemical_History_of_a_Candle"
+    }
+  ]
+}
