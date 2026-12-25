@@ -1,0 +1,172 @@
+{
+  "slug": "why-birthdays-match",
+  "category": "science",
+  "color": "sky",
+  "icon": "🎂",
+  "title": {
+    "en": "Why Do Birthdays Match So Often?",
+    "vi": "Vì sao hay gặp người trùng sinh nhật?"
+  },
+  "hook": {
+    "en": "In a group of just 23 people, two probably share a birthday.",
+    "vi": "Trong một nhóm chỉ 23 người, rất có thể có hai người trùng ngày sinh nhật."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of 23 children in party hats in a ring, with a line between every two. One red line joins a matching pair",
+      "vi": "Hình vẽ 23 bạn nhỏ đội mũ sinh nhật xếp thành vòng, cứ hai bạn có một đường nối. Đường màu đỏ nối hai bạn trùng sinh nhật"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How many people do you need before a shared birthday is more likely than not?",
+      "vi": "Cần bao nhiêu người thì khả năng có hai người trùng sinh nhật cao hơn khả năng không trùng?"
+    },
+    "choices": [
+      {
+        "en": "183",
+        "vi": "183 người"
+      },
+      {
+        "en": "100",
+        "vi": "100 người"
+      },
+      {
+        "en": "23",
+        "vi": "23 người"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Do not count people, count pairs. Among 23 people there are 253 pairs that could match.",
+      "vi": "Đừng đếm người, hãy đếm cặp. Trong 23 người có đến 253 cặp có thể trùng nhau."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "There are 365 days in a year. Your class may have about 25 children. So two of them will hardly ever share a birthday, right?\n\nWrong! It happens in more than half of all classes that size.\n\nHere is why. Anna can match with Ben. Anna can match with Mia. Ben can match with Mia too. Everyone can match with everyone else! That makes lots and lots of pairs.\n\nTry it in your class. Say your birthdays out loud, one by one. Do any two match?",
+      "explorer": "Imagine a party with 23 people. What are the chances that two of them share a birthday? Most people guess that they are tiny. In fact it is slightly more likely than not!\n\nThe secret is in the pairs. The first person can be compared with 22 others, the next with 21 more, and so on. Add it all up and you get 253 pairs. Every pair is a new chance for a match.\n\nThe 2014 football World Cup made a perfect test, because each of the 32 teams brought 23 players. Reporters checked the lists. Exactly 16 teams, half of them, had players who shared a birthday!\n\nWith 30 people, the chance climbs to about 71 percent. With 70 people, it is 99.9 percent. A match is then almost certain, although there are 365 days to choose from.",
+      "adult": "We tend to put ourselves in the middle of the problem. We think: how likely is it that somebody here has my birthday? In a room with 22 other people, that chance is only about 6 percent. But that is not the question. Any two people in the room will do.\n\nWith 23 people there are 253 different pairs. Each one has a small chance of matching, 1 in 365, but there are many of them. Together they push the chance of at least one match to 50.7 percent. With 30 people, it is about 71 percent, and with 57 it passes 99.\n\nFootball offers a neat test. At the 2014 World Cup, every squad had 23 players, and the BBC looked up their dates of birth. In 16 of the 32 squads, two players shared a birthday. With the 2010 tournament added, it was 31 squads out of 64.\n\nThe lesson reaches beyond parties. When something surprising happens, ask how many chances it had to happen. Meeting an old friend in a foreign city feels like a miracle. Yet you have many friends, and you visit many places. Over a whole life, it would be stranger if nothing of the kind ever happened.",
+      "deep_dive": "The easiest way to solve the puzzle is to turn it around. What is the chance that nobody matches?\n\nPicture an empty room that slowly fills with guests. The first can have any birthday. The second must avoid one day, which happens with a chance of 364 in 365. The third must avoid two days, so 363 in 365, and so on. Multiply all these numbers. Each is close to 1, but the product shrinks faster and faster. After 22 people, it is 52.4 percent. After 23, it is 49.3. That leaves 50.7 percent for at least one match.\n\nNow ask the other question. How many other people do you need before one of them probably has your own birthday? The answer is 253. That is more than half of 365, since many of those people share days with each other and so cover fewer dates.\n\nThe calculation treats all days as equally likely and ignores February 29. Real births are not spread so evenly, as some seasons and weekdays have more. Does that spoil the result? No, it does the opposite. Any unevenness makes matches more likely, because people crowd onto the popular days. In practice the effect is small, and the answer stays at 23.\n\nTo be completely certain of a match, you need 367 people, one more than the days in a leap year.\n\nThe puzzle is usually credited to the British mathematician Harold Davenport, around 1927. He never claimed it, because he could not believe that nobody had thought of it before. Today it matters for computer security. Programs often give a file a short code, a kind of fingerprint. Two different files with the same code would be trouble. Such pairs turn up much sooner than most people would expect, for just the same reason as birthdays. So the codes have to be made very long."
+    },
+    "vi": {
+      "kids": "Một năm có 365 ngày. Lớp bạn có thể có khoảng 25 bạn. Vậy chắc hiếm khi có hai bạn trùng sinh nhật, đúng không?\n\nSai rồi! Trong hơn một nửa số lớp đông như vậy, chuyện đó có xảy ra.\n\nLí do là thế này. An có thể trùng với Bình. An có thể trùng với Mai. Bình cũng có thể trùng với Mai nữa. Bạn nào cũng có thể trùng với tất cả các bạn khác! Thế là có rất, rất nhiều cặp.\n\nHãy thử ở lớp mình nhé. Từng bạn đọc to ngày sinh nhật. Có hai bạn nào trùng nhau không?",
+      "explorer": "Hãy tưởng tượng một bữa tiệc có 23 người. Khả năng có hai người trùng sinh nhật là bao nhiêu? Hầu hết mọi người đoán là rất nhỏ. Thật ra, khả năng có lại nhỉnh hơn khả năng không!\n\nBí mật nằm ở số cặp. Người thứ nhất có thể so với 22 người khác, người tiếp theo so thêm với 21 người nữa, cứ thế tiếp tục. Cộng tất cả lại, bạn được 253 cặp. Mỗi cặp là thêm một cơ hội trùng nhau.\n\nWorld Cup 2014 là dịp kiểm tra tuyệt vời, vì mỗi đội trong 32 đội mang theo đúng 23 cầu thủ. Các phóng viên đã tra danh sách. Đúng 16 đội, tức một nửa, có cầu thủ trùng sinh nhật với nhau!\n\nVới 30 người, khả năng này tăng lên khoảng 71 phần trăm. Với 70 người thì là 99,9 phần trăm. Lúc ấy gần như chắc chắn có người trùng, dù một năm có đến 365 ngày.",
+      "adult": "Chúng ta hay đặt mình vào giữa bài toán. Ta nghĩ: khả năng có ai đó ở đây trùng sinh nhật với mình là bao nhiêu? Trong phòng có 22 người khác, khả năng ấy chỉ khoảng 6 phần trăm. Nhưng câu hỏi không phải như vậy. Bất kì hai người nào trong phòng trùng nhau cũng được.\n\nVới 23 người, ta có 253 cặp khác nhau. Mỗi cặp chỉ có một khả năng nhỏ là trùng nhau, 1 phần 365, nhưng số cặp lại rất nhiều. Cộng dồn lại, xác suất có ít nhất một cặp trùng lên tới 50,7 phần trăm. Với 30 người, nó vào khoảng 71 phần trăm, và với 57 người thì vượt 99 phần trăm.\n\nBóng đá cho ta một phép thử rất gọn. Ở World Cup 2014, đội nào cũng có 23 cầu thủ, và đài BBC đã tra ngày sinh của họ. Trong 16 trên 32 đội có hai cầu thủ trùng sinh nhật. Tính thêm cả giải năm 2010 thì được 31 trên 64 đội.\n\nBài học này không chỉ dành cho các bữa tiệc. Khi có chuyện bất ngờ xảy ra, hãy hỏi nó đã có bao nhiêu cơ hội để xảy ra. Tình cờ gặp bạn cũ ở một thành phố xa lạ nghe như phép màu. Nhưng bạn có nhiều bạn bè, và bạn đi đến nhiều nơi. Trong cả một đời người, nếu chẳng bao giờ gặp chuyện như thế thì mới lạ.",
+      "deep_dive": "Cách dễ nhất để giải câu đố này là lật ngược nó lại. Xác suất để không ai trùng ai là bao nhiêu?\n\nHãy cho từng người lần lượt bước vào phòng. Người thứ nhất sinh ngày nào cũng được. Người thứ hai phải tránh một ngày, xác suất là 364 phần 365. Người thứ ba phải tránh hai ngày, tức 363 phần 365, và cứ thế tiếp tục. Nhân tất cả các số ấy với nhau. Số nào cũng gần bằng 1, nhưng tích của chúng giảm ngày càng nhanh. Sau 22 người, nó còn 52,4 phần trăm. Sau 23 người, còn 49,3 phần trăm. Vậy xác suất có ít nhất một cặp trùng là 50,7 phần trăm.\n\nGiờ hãy hỏi câu kia. Cần bao nhiêu người khác thì mới có nhiều khả năng một người trong số họ trùng sinh nhật với chính bạn? Đáp án là 253. Con số này lớn hơn một nửa của 365, vì nhiều người trong số đó lại trùng ngày với nhau, nên họ phủ được ít ngày hơn.\n\nPhép tính trên coi mọi ngày đều có khả năng như nhau và bỏ qua ngày 29 tháng 2. Trên thực tế, ngày sinh không rải đều như thế, vì có những mùa và những ngày trong tuần đông trẻ ra đời hơn. Điều đó có làm hỏng kết quả không? Không, thậm chí ngược lại. Bất kì sự chênh lệch nào cũng khiến việc trùng nhau dễ xảy ra hơn, vì nhiều người dồn vào những ngày phổ biến. Thực ra ảnh hưởng này khá nhỏ, và đáp án vẫn là 23.\n\nMuốn chắc chắn hoàn toàn là có người trùng, bạn cần 367 người, tức là nhiều hơn số ngày trong năm nhuận đúng một người.\n\nNgười ta thường cho rằng câu đố này là của nhà toán học Anh Harold Davenport, vào khoảng năm 1927. Ông chưa bao giờ nhận nó là của mình, vì không tin nổi là trước đó chưa ai nghĩ ra. Ngày nay, nó rất quan trọng với an toàn máy tính. Các phần mềm thường gán cho mỗi tệp một mã ngắn, giống như dấu vân tay. Nếu hai tệp khác nhau mà có cùng một mã thì sẽ rắc rối. Những cặp trùng như thế xuất hiện sớm hơn nhiều so với ta tưởng, vì đúng cái lí do đã khiến sinh nhật hay trùng nhau. Bởi vậy, các mã này phải được làm thật dài."
+    }
+  },
+  "didYouKnow": {
+    "en": "At the 2014 football World Cup, 16 of the 32 teams had two players with the same birthday!",
+    "vi": "Ở World Cup 2014, có 16 trong số 32 đội bóng có hai cầu thủ trùng sinh nhật!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pair",
+        "vi": "cặp"
+      },
+      "meaning": {
+        "en": "Two people or things together.",
+        "vi": "Hai người hoặc hai vật đi với nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "chance",
+        "vi": "khả năng"
+      },
+      "meaning": {
+        "en": "How likely it is that something will happen.",
+        "vi": "Mức độ dễ hay khó để một việc xảy ra."
+      }
+    },
+    {
+      "term": {
+        "en": "birthday",
+        "vi": "sinh nhật"
+      },
+      "meaning": {
+        "en": "The day and month when you were born.",
+        "vi": "Ngày và tháng bạn được sinh ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do birthdays match so often in a class?",
+        "vi": "Vì sao trong lớp hay có bạn trùng sinh nhật?"
+      },
+      "choices": [
+        {
+          "en": "There are lots of pairs that can match",
+          "vi": "Vì có rất nhiều cặp có thể trùng nhau"
+        },
+        {
+          "en": "Children are all born in summer",
+          "vi": "Vì trẻ em đều sinh vào mùa hè"
+        },
+        {
+          "en": "Teachers choose the birthdays",
+          "vi": "Vì thầy cô chọn ngày sinh nhật"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Everyone can match with everyone else, and each pair is another chance.",
+        "vi": "Bạn nào cũng có thể trùng với mọi bạn khác, và mỗi cặp là thêm một cơ hội."
+      }
+    },
+    {
+      "question": {
+        "en": "How many of the 32 World Cup teams in 2014 had players who shared a birthday?",
+        "vi": "Ở World Cup 2014, bao nhiêu trong số 32 đội có cầu thủ trùng sinh nhật?"
+      },
+      "choices": [
+        {
+          "en": "None",
+          "vi": "Không đội nào"
+        },
+        {
+          "en": "16",
+          "vi": "16 đội"
+        },
+        {
+          "en": "All 32",
+          "vi": "Cả 32 đội"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Half of the teams had a match, just as the math says for groups of 23.",
+        "vi": "Một nửa số đội có người trùng, đúng như toán học dự đoán cho các nhóm 23 người."
+      }
+    }
+  ],
+  "related": [
+    "what-is-probability",
+    "what-is-the-monty-hall-puzzle",
+    "how-codes-use-primes",
+    "how-doubling-grows-huge"
+  ],
+  "sources": [
+    {
+      "title": "Santa Clara University: Happy birthday to two",
+      "url": "https://scu.edu/illuminate/thought-leaders/phil-kesten/happy-birthday-to-two.html"
+    },
+    {
+      "title": "BBC News: The birthday paradox at the World Cup",
+      "url": "https://www.bbc.com/news/magazine-27835311"
+    },
+    {
+      "title": "Scientific American: Probability and the birthday paradox",
+      "url": "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/"
+    },
+    {
+      "title": "Wikipedia: Birthday problem",
+      "url": "https://en.wikipedia.org/wiki/Birthday_problem"
+    }
+  ]
+}
