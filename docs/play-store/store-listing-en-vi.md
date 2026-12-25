@@ -177,8 +177,12 @@ Why "No" is accurate:
   only for a topic link that this version does not contain.
 - Read-aloud uses the on-device Android text-to-speech engine through
   expo-speech. The app does not record or upload audio. `app.json`
-  requests no extra permissions and blocks the overlay and shared-storage
-  permissions that the Expo template adds.
+  blocks the overlay and shared-storage permissions that the Expo template
+  adds.
+- The review reminder is a local notification that the phone makes. It is
+  off until a grown-up turns it on. `apps/mobile/modules/reminder` asks for
+  two permissions, `POST_NOTIFICATIONS` and `RECEIVE_BOOT_COMPLETED`, and
+  adds no library. There is no push service, Firebase or exact alarm.
 - The app has no ads, analytics, crash-reporting or attribution SDKs.
 - WonderLab Plus uses Google Play Billing through `expo-iap`. The app
   reads the purchase on the device and sends it nowhere. It does not use
