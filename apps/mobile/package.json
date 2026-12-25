@@ -10,6 +10,7 @@
     "test": "vitest run",
     "export": "expo export --platform android --output-dir dist",
     "assets": "node scripts/generate-assets.mjs",
+    "covers": "node scripts/draw-covers.mjs",
     "sounds": "node scripts/generate-sounds.mjs"
   },
   "dependencies": {

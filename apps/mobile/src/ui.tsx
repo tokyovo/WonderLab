@@ -1,5 +1,6 @@
 import { memo, type ComponentRef, type ReactNode, type Ref } from "react";
 import {
+  Image,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -13,6 +14,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { SvgXml } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
 import { ANIMAL_COPY, UI, fill } from "./copy.ts";
+import { COVERS } from "./covers.ts";
 import type { Animal } from "./family.ts";
 import { Icon, StarRow, type IconName } from "./icon.tsx";
 import { Press } from "./motion.tsx";
@@ -348,6 +350,17 @@ export const Art = memo(function Art({ svg }: { svg: string }) {
   return (
     <View style={styles.art} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
       <SvgXml xml={fillIllustration(svg)} width="100%" height="100%" />
+    </View>
+  );
+});
+
+// A topic's drawing for a card, ready-made. It is one native view, where Art is
+// one for every shape, so use Art only for the one big picture on a screen.
+export const Cover = memo(function Cover({ slug }: { slug: string }) {
+  const cover = COVERS[slug];
+  return cover === undefined ? null : (
+    <View style={styles.art} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
+      <Image source={cover} resizeMode="cover" fadeDuration={0} style={styles.art} accessible={false} />
     </View>
   );
 });

@@ -33,7 +33,7 @@ import { Body, Paragraph, Points, Sources, Word, type Middle } from "../../reade
 import { PlainScreen, ReadingScreen, useSections } from "../../reading-screen.tsx";
 import { fullPassport, isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Art, BigButton, Button, Card, Heading, Mark, RoundButton, Screen, Title, Txt } from "../../ui.tsx";
+import { Art, BigButton, Button, Card, Cover, Heading, Mark, RoundButton, Screen, Title, Txt } from "../../ui.tsx";
 import { useTextScale } from "../../use-grid.ts";
 import { useLoad } from "../../use-load.ts";
 import { useOpened } from "../../use-opened.ts";
@@ -512,7 +512,7 @@ function Related({
           <PictureCard
             key={item.slug}
             testID={`related-wonder-card-${item.slug}`}
-            art={<Art svg={item.illustrationSvg} />}
+            art={<Cover slug={item.slug} />}
             title={copy.title}
             note={category}
             locked={locked}

@@ -11,7 +11,7 @@ import { PictureCard, PictureGrid, PictureScreen } from "../../picture.tsx";
 import { hasStarted, starsOf, starsWon } from "../../progress.ts";
 import { rememberRound } from "../../rounds.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Art, Avatar, BigButton, Button, Card, Emoji, Heading, RoundButton, Stars, Title, Txt } from "../../ui.tsx";
+import { Art, Avatar, BigButton, Button, Card, Cover, Emoji, Heading, RoundButton, Stars, Title, Txt } from "../../ui.tsx";
 import { useGrid } from "../../use-grid.ts";
 import { useNextStep } from "../../use-next-step.ts";
 import { useOpened } from "../../use-opened.ts";
@@ -178,7 +178,7 @@ function Today({ slug }: { slug: string }) {
       {wonder && freeToday ? <Txt tone="muted">{t.freeTodayKeep}</Txt> : null}
       <PictureCard
         testID="today-card"
-        art={<Picture slug={slug} />}
+        art={<Cover slug={slug} />}
         title={name}
         note={note}
         accessibilityLabel={[name, note, ...(stars > 0 ? [fill(t.starsLabel, { n: stars })] : [])].join(". ")}
@@ -202,7 +202,7 @@ function Paths({ shown }: { shown: readonly string[] }) {
         {(paths) => (
           <PictureGrid>
             {paths.map((path) => (
-              <PathCard key={path.id} path={path} width={cell} art={opened ? <Picture slug={pathCover(path, shown)} /> : null} />
+              <PathCard key={path.id} path={path} width={cell} art={opened ? <Cover slug={pathCover(path, shown)} /> : null} />
             ))}
           </PictureGrid>
         )}
