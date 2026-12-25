@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
 import { Pressable, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
+import type { IconName } from "./icon.tsx";
 import type { Narration } from "./listen-bar.tsx";
 import { SPACE, type World } from "./theme.ts";
 import { BigButton, RoundButton, Txt } from "./ui.tsx";
@@ -74,13 +75,13 @@ export function Header({ step, world, narration, children }: { step: number; wor
   );
 }
 
-export type FooterAction = { readonly testID?: string; readonly label: string; readonly spoken?: string | undefined; readonly disabled: boolean; readonly onPress: () => void };
+export type FooterAction = { readonly testID?: string; readonly label: string; readonly icon?: IconName; readonly spoken?: string | undefined; readonly disabled: boolean; readonly onPress: () => void };
 
 // The main button of a step. Until it can be pressed it is only a line of
 // words, so nobody mistakes it for something to tap.
-export function MainButton({ testID = "play-next", label, spoken, disabled, onPress }: FooterAction) {
+export function MainButton({ testID = "play-next", label, icon, spoken, disabled, onPress }: FooterAction) {
   const { theme } = useApp();
-  if (!disabled) return <BigButton testID={testID} label={label} accessibilityLabel={spoken} onPress={onPress} />;
+  if (!disabled) return <BigButton testID={testID} label={label} {...(icon ? { icon } : {})} accessibilityLabel={spoken} onPress={onPress} />;
   return (
     <Pressable
       testID={testID}

@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ComponentRef, t
 import { AccessibilityInfo, Animated, Easing, Platform, Pressable, ScrollView, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
+import { GoldStar, Icon } from "./icon.tsx";
 import { LabView } from "./labs/index.tsx";
 import { buzz, NATIVE } from "./labs/motion.ts";
 import type { LabRoom } from "./labs/room.ts";
@@ -78,7 +79,7 @@ export function LabScreen({ wonder, world, missions, visiting, narration, onMiss
       <Header step={1} world={world} narration={narration}>
         <StarSlots wonder={wonder} missions={missions} moment={moment} />
       </Header>
-      <MissionBar wonder={wonder} world={world} missions={missions} current={current} praised={moment.praised} bonus={bonus} hint={words} onCloseHint={hint.close} />
+      <MissionBar wonder={wonder} missions={missions} current={current} praised={moment.praised} bonus={bonus} hint={words} onCloseHint={hint.close} />
       <View ref={lab} collapsable={false} style={{ flex: 1 }} onLayout={(event) => setHeight(event.nativeEvent.layout.height)}>
         {height > 0 ? (
           <ScrollView testID="play-body" style={{ flex: 1 }} contentContainerStyle={{ minHeight: height, paddingHorizontal: SPACE.sm, justifyContent: "center" }} keyboardShouldPersistTaps="handled">
@@ -243,10 +244,10 @@ function StarSlots({ wonder, missions, moment }: { wonder: Wonder; missions: Mis
             testID={done ? `mission-${i}-done` : `mission-${i}`}
             accessible
             accessibilityLabel={`${fill(t.missionNow, { n: i + 1 })}: ${text}${done ? `, ${t.missionDone}` : ""}`}
-            style={{ width: 30, height: 28, borderRadius: 14, alignItems: "center", justifyContent: "center", backgroundColor: moment.praised === i ? theme.palette.sunInk : "transparent" }}
+            style={{ width: 30, height: 28, borderRadius: 14, alignItems: "center", justifyContent: "center", backgroundColor: moment.praised === i ? theme.palette.card : "transparent" }}
           >
             <PopIn key={gold ? "gold" : "open"}>
-              <Emoji size={22}>{gold ? "⭐" : "☆"}</Emoji>
+              <GoldStar won={gold} size={24} />
             </PopIn>
           </View>
         );
@@ -255,7 +256,7 @@ function StarSlots({ wonder, missions, moment }: { wonder: Wonder; missions: Mis
   );
 }
 
-function MissionBar({ wonder, world, missions, current, praised, bonus, hint, onCloseHint }: { wonder: Wonder; world: World; missions: Missions; current: Choice | null; praised: Choice | null; bonus: Bonus; hint: string | null; onCloseHint: () => void }) {
+function MissionBar({ wonder, missions, current, praised, bonus, hint, onCloseHint }: { wonder: Wonder; missions: Missions; current: Choice | null; praised: Choice | null; bonus: Bonus; hint: string | null; onCloseHint: () => void }) {
   const { locale, theme } = useApp();
   const { palette } = theme;
   const t = UI[locale];
@@ -272,9 +273,8 @@ function MissionBar({ wonder, world, missions, current, praised, bonus, hint, on
     <View style={{ zIndex: 5, paddingHorizontal: SPACE.sm, paddingVertical: 6 }}>
       <View
         style={{
+          ...theme.surface,
           borderRadius: RADIUS.sm,
-          borderWidth: 2,
-          borderColor: theme.highContrast ? palette.ink : happy ? palette.sun : world.deep,
           backgroundColor: happy ? palette.sun : palette.card,
         }}
       >
@@ -297,13 +297,13 @@ function MissionBar({ wonder, world, missions, current, praised, bonus, hint, on
               <MissionText>{line}</MissionText>
             </View>
           </View>
-          <Txt size={16} bold style={{ color: happy ? palette.sunInk : world.deep }}>{open ? "▴" : "▾"}</Txt>
+          <Icon name={open ? "up" : "down"} size={20} tone={happy ? "sunInk" : "muted"} />
         </Pressable>
         {hint ? (
           <Pressable testID="hint" accessibilityRole="button" accessibilityLabel={hint} accessibilityHint={t.hintClose} accessibilityLiveRegion="polite" onPress={onCloseHint} style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: 10, paddingVertical: 6, borderBottomLeftRadius: RADIUS.sm - 2, borderBottomRightRadius: RADIUS.sm - 2, backgroundColor: theme.highContrast ? palette.card : "#FFF1C2" }}>
-            <Emoji size={20}>💡</Emoji>
+            <Icon name="hint" size={22} />
             <Txt size={15} bold style={{ flex: 1, lineHeight: theme.size(20) }}>{hint}</Txt>
-            <Txt size={16} bold>✕</Txt>
+            <Icon name="close" size={20} />
           </Pressable>
         ) : null}
       </View>
@@ -312,11 +312,11 @@ function MissionBar({ wonder, world, missions, current, praised, bonus, hint, on
           testID="missions-list"
           accessible={false}
           onPress={() => setOpen(false)}
-          style={{ position: "absolute", top: "100%", left: SPACE.sm, right: SPACE.sm, gap: SPACE.sm, padding: SPACE.md, borderRadius: RADIUS.sm, borderWidth: 2, borderColor: theme.highContrast ? palette.ink : world.deep, backgroundColor: palette.card, elevation: 8 }}
+          style={{ position: "absolute", top: "100%", left: SPACE.sm, right: SPACE.sm, gap: SPACE.sm, padding: SPACE.md, borderRadius: RADIUS.sm, borderWidth: 2, borderColor: theme.highContrast ? palette.ink : palette.muted, backgroundColor: palette.card, elevation: 8 }}
         >
           {ALL.map((i) => (
             <View key={i} accessible accessibilityLabel={missions[i] ? `${texts[i]}, ${t.missionDone}` : (texts[i] ?? "")} style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}>
-              <Emoji size={20}>{missions[i] ? "⭐" : "☆"}</Emoji>
+              <GoldStar won={missions[i]} size={22} />
               <Txt size={15} bold={i === current} tone={missions[i] ? "ok" : "ink"} style={{ flex: 1, lineHeight: theme.size(20) }}>{texts[i]}</Txt>
             </View>
           ))}
@@ -357,8 +357,7 @@ function LabFooter({ won, visiting, hint, onNext }: { won: 0 | 1 | 2 | 3; visiti
         {visiting ? (
           <MainButton label={t.backToQuestion} disabled={false} onPress={onNext} />
         ) : won > 0 ? (
-          // Dark stars, because gold ones vanish on the yellow button.
-          <MainButton label={`${"★".repeat(won)} ${t.findOutWhy}`} spoken={`${t.findOutWhy}, ${fill(t.starsLabel, { n: won })}`} disabled={false} onPress={onNext} />
+          <MainButton label={t.findOutWhy} spoken={`${t.findOutWhy}, ${fill(t.starsLabel, { n: won })}`} disabled={false} onPress={onNext} />
         ) : (
           <MainButton label={stuck ? t.missionSkip : t.missionFirst} disabled={!stuck} onPress={onNext} />
         )}
@@ -412,7 +411,7 @@ function HintButton({ label, calling, bare, done, onPress }: {
           backgroundColor: calling ? "#FFF1C2" : palette.card, opacity: done ? 0.55 : pressed ? 0.7 : 1,
         })}
       >
-        <Emoji size={22}>💡</Emoji>
+        <Icon name="hint" />
         {bare ? null : <Txt size={15} bold style={{ flexShrink: 1, lineHeight: theme.size(19) }}>{label}</Txt>}
       </Pressable>
     </Animated.View>

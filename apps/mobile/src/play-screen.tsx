@@ -7,6 +7,7 @@ import { Animated, PanResponder, ScrollView, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
+import { Medal } from "./medal.tsx";
 import { LabScreen } from "./lab-screen.tsx";
 import { useNarration } from "./listen-bar.tsx";
 import { Bob, Confetti, PopIn, useReducedMotion } from "./motion.tsx";
@@ -15,9 +16,9 @@ import { advance, guessResult, missedOn, missionsOf, starsFor, type Attempt, typ
 import { openWonder, starsOf } from "./progress.ts";
 import { proveQuestions } from "./prove.ts";
 import { Question } from "./question.tsx";
-import { RADIUS, SPACE, type World } from "./theme.ts";
+import { SPACE, type World } from "./theme.ts";
 import { StoryStage, useStageAspect } from "./story-stage.tsx";
-import { BigButton, Button, Emoji, Illustration, Stars, Txt } from "./ui.tsx";
+import { BigButton, Button, Card, Emoji, Heading, Illustration, Stars, Title, Txt } from "./ui.tsx";
 import { useNextStep } from "./use-next-step.ts";
 import { WonderIcon, openArticle } from "./wonder-card.tsx";
 
@@ -102,7 +103,7 @@ export function Player({ wonder: original }: { wonder: Wonder }) {
                   world={world}
                 />
                 {attempt.answer !== null && attempt.answer !== question.correct ? (
-                  <Button testID="prove-retry" variant="pill" label={`↻ ${t.answerRetry}`} accessibilityLabel={t.answerRetry} onPress={() => move({ type: "retry" })} style={{ alignSelf: "center" }} />
+                  <Button testID="prove-retry" icon="again" label={t.answerRetry} onPress={() => move({ type: "retry" })} style={{ alignSelf: "center" }} />
                 ) : null}
               </View>
             ) : null}
@@ -180,9 +181,9 @@ function GuessStep({ wonder, world, guess, onPick }: { wonder: Wonder; world: Wo
         <Bob>
           <WonderIcon icon={wonder.icon} world={world} size={104} />
         </Bob>
-        <Txt size={16} bold style={{ color: world.deep, textAlign: "center" }}>
+        <Title size={18} style={{ color: world.deep, textAlign: "center" }}>
           {wonder.title[locale]}
-        </Txt>
+        </Title>
       </View>
       <Question testID="guess" question={wonder.guess} answer={guess} onPick={onPick} reveal={false} world={world} />
     </View>
@@ -231,9 +232,9 @@ function StoryStep({
                 <StoryStage icon={story.icon} card={card} world={world} lab={wonder.lab} shot={shot} />
               )}
               <CardText>
-                <Txt size={25} bold role="header" style={{ textAlign: "center" }}>
+                <Heading size={25} center>
                   {story.title[locale]}
-                </Txt>
+                </Heading>
                 <Txt size={19} style={{ textAlign: "center" }}>
                   {story.body[locale]}
                 </Txt>
@@ -245,7 +246,7 @@ function StoryStep({
         </StoryCard>
       </Swipe>
       <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: SPACE.sm }}>
-        <Button testID="story-back" variant="pill" label={card === 0 ? `‹ ${t.backToLab}` : `‹ ${t.back}`} onPress={onBack} />
+        <Button testID="story-back" variant="quiet" icon="back" label={card === 0 ? t.backToLab : t.back} onPress={onBack} />
         {last ? null : (
           <Txt size={14} tone="muted">
             {t.swipeHint}
@@ -265,11 +266,9 @@ function StoryCard({ children, testID }: { children: ReactNode; testID: string }
       style={{
         flexGrow: 1,
         minHeight: 360,
+        ...theme.surface,
         padding: SPACE.sm,
         borderRadius: 32,
-        borderWidth: theme.highContrast ? 2 : 0,
-        borderColor: theme.palette.ink,
-        backgroundColor: theme.palette.card,
       }}
     >
       {children}
@@ -290,9 +289,9 @@ function GuessCard({ wonder, guess, world }: { wonder: Wonder; guess: Choice; wo
     <View testID={result.right ? "guess-was-right" : "guess-was-wrong"} style={{ flexGrow: 1 }}>
       <StoryStage icon={result.right ? "🎯" : "😮"} card={0} world={world} />
       <CardText>
-        <Txt size={25} bold role="header" style={{ textAlign: "center" }}>
+        <Heading size={25} center>
           {result.right ? t.guessTitleRight : t.guessTitleWrong}
-        </Txt>
+        </Heading>
         {result.right ? null : <Fact label={t.youGuessed} text={result.guessed[locale]} />}
         <Fact label={t.theAnswer} text={result.answer[locale]} strong />
         <Txt size={19} style={{ textAlign: "center" }}>
@@ -355,8 +354,7 @@ function Reward({
   attempt: Extract<Attempt, { step: "reward" }>;
   onLab: () => void;
 }) {
-  const { state, locale, theme } = useApp();
-  const { palette } = theme;
+  const { state, locale } = useApp();
   const t = UI[locale];
   const result = guessResult(wonder.guess, attempt.guess);
   const stars = starsFor(attempt.missions);
@@ -364,17 +362,17 @@ function Reward({
   const [firstTime] = useState(() => starsOf(state.progress, wonder.slug) === 0);
   return (
     <View testID="reward" style={{ gap: SPACE.lg, alignItems: "center" }}>
-      <Txt size={20} bold role="header" style={{ color: world.deep, textAlign: "center" }}>
+      <Title size={22} role="header" style={{ color: world.deep, textAlign: "center" }}>
         {stars === 0 ? t.rewardNone : firstTime ? t.rewardTitle : t.rewardAgain}
-      </Txt>
+      </Title>
       <PopIn delay={150}>
-        <WonderIcon icon={wonder.icon} world={world} size={168} />
+        <Medal slug={wonder.slug} size={184} won={stars > 0} />
       </PopIn>
       {stars === 0 ? null : (
         <>
-          <Txt size={28} bold style={{ textAlign: "center" }}>
+          <Heading size={32} center>
             {wonder.badge[locale]}
-          </Txt>
+          </Heading>
           <PopIn delay={350}>
             <Stars stars={stars} size={40} />
           </PopIn>
@@ -387,40 +385,26 @@ function Reward({
         {stars === 0 ? <Txt style={{ textAlign: "center" }}>{t.rewardNoneBody}</Txt> : null}
       </View>
       {stars === 1 || stars === 2 ? (
-        <Button testID="reward-lab" variant="primary" label={`⭐ ${t.rewardMore}`} accessibilityLabel={t.rewardMore} onPress={onLab} />
+        <Button testID="reward-lab" icon="star" label={t.rewardMore} onPress={onLab} />
       ) : null}
-      <View
-        testID="reward-together"
-        style={{
-          alignSelf: "stretch",
-          flexDirection: "row",
-          gap: SPACE.md,
-          padding: SPACE.lg,
-          borderRadius: RADIUS.md,
-          borderWidth: theme.highContrast ? 2 : 0,
-          borderColor: palette.ink,
-          backgroundColor: palette.card,
-        }}
-      >
+      <Card testID="reward-together" style={{ alignSelf: "stretch", flexDirection: "row" }}>
         <Emoji size={36}>🤝</Emoji>
         <View style={{ flex: 1, gap: SPACE.xs }}>
-          <Txt size={18} bold role="header">
-            {t.together}
-          </Txt>
+          <Heading size={18}>{t.together}</Heading>
           <Txt size={17}>{wonder.together[locale]}</Txt>
         </View>
-      </View>
-      <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: SPACE.sm }}>
-        {stars === 3 ? <Button testID="reward-lab" variant="pill" label={`↻ ${t.playAgain}`} accessibilityLabel={t.playAgain} onPress={onLab} /> : null}
+      </Card>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "center", columnGap: SPACE.lg }}>
+        {stars === 3 ? <Button testID="reward-lab" variant="quiet" icon="again" label={t.playAgain} onPress={onLab} /> : null}
         <Button
           testID="reward-read"
-          variant="pill"
+          variant="quiet"
+          icon="book"
           role="link"
-          label={`📖 ${t.fullStory}`}
-          accessibilityLabel={t.fullStory}
+          label={t.fullStory}
           onPress={() => openArticle(wonder.slug)}
         />
-        <Button testID="reward-home" variant="pill" role="link" label={`🏠 ${t.goHome}`} accessibilityLabel={t.goHome} onPress={goHome} />
+        <Button testID="reward-home" variant="quiet" icon="home" role="link" label={t.goHome} onPress={goHome} />
       </View>
     </View>
   );
@@ -444,7 +428,7 @@ function Footer({ guard, wonder, attempt, questions, onNext, onLab }: { guard: (
       );
     case "reward":
       return starsFor(attempt.missions) === 0 ? (
-        <FooterButton testID="reward-lab" label={`🔬 ${t.backToLab}`} spoken={t.backToLab} disabled={false} onPress={onLab} />
+        <FooterButton testID="reward-lab" icon="flask" label={t.backToLab} disabled={false} onPress={onLab} />
       ) : (
         <NextWonder current={wonder.slug} guard={guard} />
       );
@@ -467,7 +451,8 @@ function NextWonder({ current, guard }: { current: string; guard: (act: () => vo
         <BigButton
           testID="reward-next"
           role="link"
-          label={`${wonder.icon} ${wonder.title[locale]} ▶`}
+          icon="play"
+          label={wonder.title[locale]}
           accessibilityLabel={`${t.nextWonder}: ${wonder.title[locale]}`}
           onPress={() => guard(() => router.replace({ pathname: "/play/[slug]", params: { slug: wonder.slug } }))}
         />
