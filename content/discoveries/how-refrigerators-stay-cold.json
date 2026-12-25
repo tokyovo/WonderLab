@@ -1,0 +1,190 @@
+{
+  "slug": "how-refrigerators-stay-cold",
+  "category": "science",
+  "color": "sky",
+  "icon": "🧊",
+  "title": {
+    "en": "How refrigerators stay cold",
+    "vi": "Vì sao tủ lạnh luôn lạnh?"
+  },
+  "hook": {
+    "en": "Your fridge has a secret: it never makes any cold at all.",
+    "vi": "Tủ lạnh có một bí mật: nó chẳng hề làm ra cái lạnh."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An open refrigerator with two doors, its shelves full of jars, bottles and boxes of food",
+      "vi": "Tủ lạnh hai cánh đang mở, các ngăn đầy chai lọ và hộp thức ăn"
+    },
+    "credit": "Candeadly",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_of_double_sided_refrigerator.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Imagine a kitchen with every window shut. The fridge is running with its door wide open. After a few hours, how is the kitchen?",
+      "vi": "Hãy tưởng tượng căn bếp đóng kín cửa sổ, còn tủ lạnh thì chạy mà mở toang cửa. Vài giờ sau, căn bếp sẽ thế nào?"
+    },
+    "choices": [
+      {
+        "en": "Much cooler",
+        "vi": "Mát hơn hẳn"
+      },
+      {
+        "en": "Exactly the same",
+        "vi": "Vẫn y như cũ"
+      },
+      {
+        "en": "A little warmer",
+        "vi": "Nóng hơn một chút"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "A fridge only moves heat from its inside to its back. With the door open, the heat stays in the kitchen, and the motor adds some more.",
+      "vi": "Tủ lạnh chỉ chuyển nhiệt từ bên trong ra phía sau. Khi cửa mở, nhiệt vẫn ở nguyên trong bếp, lại thêm nhiệt của động cơ nữa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your fridge does not make cold. It carries heat away!\n\nA special liquid runs through thin pipes. Inside the fridge, the liquid turns into a gas. To do that, it needs heat, so it takes heat from the air and the food. Now your milk is cold.\n\nThen a pump squeezes the gas and sends it to the back of the fridge. There it lets go of the heat and turns into a liquid again. Round and round it goes. That is why the air behind a fridge feels warm.",
+      "explorer": "Heat likes to travel from warm things to cold things. A fridge does the opposite. It drags heat out of a cold box and dumps it in a warm kitchen. That takes work, and that is why a fridge needs electricity.\n\nThe trick is a fluid called a refrigerant. When a liquid turns into gas, it takes in heat. You feel this when sweat dries on your skin. Inside the fridge, the refrigerant boils at a temperature below zero and soaks up heat from the food.\n\nA compressor then squeezes the gas. Squeezed gas gets hot, hotter than the kitchen, so the heat now flows out through pipes on the back or underneath. The gas becomes liquid, squirts through a narrow gap, turns icy cold and starts again.\n\nA thermostat switches the compressor on and off. That is the hum you hear at night.",
+      "adult": "Before electric fridges, people bought winter. In 1833 a ship left New England with ice cut from frozen American lakes and sailed for about four months to Calcutta in India. Blocks like these traveled packed in sawdust, and around a hundred tons arrived. Wealthy homes kept ice in insulated chests. The first electric fridges for homes appeared in 1913, and an early model was simply a cooling machine that sat on top of an icebox.\n\nA modern fridge moves heat in a loop. In the evaporator, on the cold side, liquid refrigerant boils and takes heat from the air around your food. The compressor squeezes the vapor until it is hotter than the kitchen. In the condenser, at the back or below, it gives up that heat and turns back into liquid. A narrow tube or valve then drops the pressure, the liquid cools sharply, and the loop repeats.\n\nSo the heat from your leftovers ends up in the kitchen, along with the heat made by the motor. A fridge with its door open can't cool a room. It would slowly warm it.\n\nCold does not kill most bacteria, but it slows them down. The U.S. Food and Drug Administration advises 4 °C or lower in the fridge and minus 18 °C in the freezer, where bacteria stop growing. Leave space between things so that cold air can move.",
+      "deep_dive": "Heat never flows from cold to warm by itself, but it can be made to if something does work. A refrigerator does that work with the vapor-compression cycle, which has four steps.\n\nFirst, the expansion valve. Warm liquid under high pressure is forced through a narrow opening into a region of low pressure. Part of it flashes into vapor at once, and the energy for that comes from the liquid itself, so the mixture becomes colder than the food compartment. Second, the evaporator. The remaining liquid boils while its temperature stays almost constant, and it takes in a large amount of heat, called the latent heat of vaporization. Third, the compressor raises the pressure, which raises both the vapor's temperature and its boiling point. Fourth, the condenser. The vapor is now hotter than the room, so it gives off heat and becomes liquid again.\n\nPressure is the control knob. Isobutane, used in many home fridges, boils at about minus 12 °C at normal air pressure. Under high pressure it can turn to liquid even in a warm kitchen.\n\nBecause the machine moves heat and does not create it, it can shift more energy than it uses. Machines of this type commonly move two to five units of heat for each unit of electrical work.\n\nChoosing the fluid has been hard. Early machines used ammonia or sulfur dioxide, which are dangerous when they leak. Freon, introduced in the late 1920s, was not flammable and seemed safe. Later, scientists found that such chemicals damage the ozone layer high in the atmosphere, and countries agreed in the 1987 Montreal Protocol to phase them out. Many replacements spare the ozone but trap a lot of heat in the atmosphere, so a 2016 amendment cuts those as well. Isobutane does little harm to ozone or climate, but it burns, so fridges must be tightly sealed. No refrigerant is perfect, and the search goes on."
+    },
+    "vi": {
+      "kids": "Tủ lạnh không \"làm ra\" cái lạnh đâu. Nó chở cái nóng đi chỗ khác!\n\nTrong những ống nhỏ của tủ có một chất lỏng đặc biệt chạy vòng quanh. Khi vào trong tủ, chất lỏng biến thành khí. Muốn thế, nó phải lấy hơi nóng của không khí và thức ăn. Vậy là hộp sữa của bạn mát lạnh.\n\nSau đó, một cái máy bơm ép khí lại rồi đẩy ra phía sau tủ. Ở đó, khí nhả hơi nóng ra và trở lại thành chất lỏng. Cứ thế, nó chạy hết vòng này đến vòng khác. Vì vậy phía sau tủ lạnh lúc nào cũng âm ấm.",
+      "explorer": "Nhiệt vốn thích đi từ vật nóng sang vật lạnh. Tủ lạnh lại làm ngược: nó kéo nhiệt ra khỏi chiếc hộp lạnh rồi thả vào căn bếp đang nóng. Muốn làm được việc ngược đời ấy thì phải tốn công, vì thế tủ lạnh cần có điện.\n\nBí quyết nằm ở một chất gọi là chất làm lạnh. Khi chất lỏng bay hơi, nó thu nhiệt. Bạn đã từng thấy điều này rồi: mồ hôi khô đi thì da mát hẳn. Trong tủ, chất làm lạnh sôi ngay cả ở nhiệt độ dưới 0 °C và hút nhiệt từ thức ăn.\n\nTiếp theo, máy nén ép chặt khí lại. Khí bị nén thì nóng lên, nóng hơn cả không khí trong bếp, nên nhiệt tỏa ra ngoài qua các ống ở mặt sau hoặc dưới gầm tủ. Khí trở lại thành chất lỏng, chui qua một khe rất hẹp, lạnh buốt đi, rồi bắt đầu vòng mới.\n\nBộ điều nhiệt bật và tắt máy nén. Tiếng ù ù bạn nghe thấy ban đêm chính là nó đang làm việc đấy.",
+      "adult": "Trước khi có tủ lạnh điện, người ta phải đi mua mùa đông. Năm 1833, một con tàu rời vùng New England của Mỹ, chở băng cắt từ những mặt hồ đóng băng, đi khoảng bốn tháng để tới Calcutta ở Ấn Độ. Băng được ủ trong mùn cưa, và khi cập bến vẫn còn chừng một trăm tấn. Nhà khá giả cất băng trong những chiếc tủ cách nhiệt. Đến năm 1913, tủ lạnh điện gia đình đầu tiên mới ra đời, và một mẫu ban đầu chỉ là chiếc máy làm lạnh đặt trên nóc tủ đựng băng.\n\nTủ lạnh ngày nay chở nhiệt theo một vòng kín. Ở dàn lạnh, chất làm lạnh dạng lỏng sôi lên và lấy nhiệt của không khí quanh thức ăn. Máy nén ép hơi cho đến khi nó nóng hơn không khí trong bếp. Ở dàn nóng, phía sau hoặc dưới gầm tủ, hơi tỏa nhiệt rồi ngưng tụ thành chất lỏng. Sau đó, một ống hẹp hoặc van làm áp suất tụt xuống, chất lỏng lạnh đi đột ngột và vòng tuần hoàn lặp lại.\n\nNhư vậy, nhiệt của món ăn cuối cùng lại nằm trong bếp, cộng thêm nhiệt do động cơ sinh ra. Mở toang cửa tủ lạnh không thể làm mát căn phòng, mà còn khiến phòng nóng dần lên.\n\nCái lạnh không giết được phần lớn vi khuẩn, nhưng làm chúng sinh sôi chậm lại. Cơ quan Quản lý Thực phẩm và Dược phẩm Mỹ khuyên giữ ngăn mát ở 4 °C trở xuống và ngăn đá ở âm 18 °C, mức mà vi khuẩn ngừng phát triển. Đừng xếp đồ quá chật, để khí lạnh còn lưu thông.",
+      "deep_dive": "Nhiệt không bao giờ tự truyền từ vật lạnh sang vật nóng, nhưng nếu tốn công thì ta có thể bắt nó làm vậy. Tủ lạnh thực hiện việc này bằng chu trình nén hơi, gồm bốn bước.\n\nBước một là van tiết lưu. Chất lỏng ấm, áp suất cao bị ép qua một khe hẹp để sang vùng áp suất thấp. Một phần lập tức hóa hơi, lấy năng lượng từ chính phần chất lỏng còn lại, nên hỗn hợp trở nên lạnh hơn cả ngăn chứa thức ăn. Bước hai là dàn lạnh. Phần chất lỏng còn lại sôi trong khi nhiệt độ gần như không đổi, và thu vào một lượng nhiệt lớn gọi là nhiệt hóa hơi. Bước ba, máy nén làm tăng áp suất, khiến cả nhiệt độ của hơi lẫn nhiệt độ sôi của nó đều tăng. Bước bốn là dàn nóng. Lúc này hơi nóng hơn không khí trong phòng, nên nó tỏa nhiệt và ngưng tụ thành chất lỏng.\n\nÁp suất chính là \"núm điều khiển\". Isobutan, chất dùng trong nhiều tủ lạnh gia đình, sôi ở khoảng âm 12 °C dưới áp suất khí quyển bình thường. Khi bị nén mạnh, nó có thể hóa lỏng ngay trong căn bếp nóng.\n\nVì cỗ máy này chỉ chuyển nhiệt chứ không tạo ra nhiệt, nó có thể chuyển nhiều năng lượng hơn phần nó tiêu thụ. Với mỗi phần điện năng, các máy loại này thường chuyển được từ hai đến năm phần nhiệt.\n\nChọn chất làm lạnh là một bài toán khó. Những máy đời đầu dùng amoniac hoặc lưu huỳnh đioxit, rất nguy hiểm nếu rò rỉ. Freon xuất hiện cuối những năm 1920, không cháy và có vẻ an toàn. Về sau, các nhà khoa học phát hiện những chất như vậy phá hủy tầng ozon trên cao, và các nước đã thỏa thuận loại bỏ dần chúng trong Nghị định thư Montreal năm 1987. Nhiều chất thay thế không hại tầng ozon nhưng lại giữ nhiệt rất mạnh trong khí quyển, nên bản sửa đổi năm 2016 yêu cầu cắt giảm cả chúng. Isobutan ít gây hại cho tầng ozon và khí hậu, nhưng lại dễ cháy, vì vậy hệ thống phải thật kín. Chưa có chất làm lạnh nào hoàn hảo, và việc tìm kiếm vẫn tiếp tục."
+    }
+  },
+  "didYouKnow": {
+    "en": "Before there were electric fridges, ships carried ice from frozen lakes in America all the way to India. The ice was packed in sawdust to keep it from melting.",
+    "vi": "Khi chưa có tủ lạnh điện, người ta từng chở băng từ những hồ nước đóng băng ở Mỹ sang tận Ấn Độ bằng tàu thủy. Băng được ủ trong mùn cưa cho khỏi tan."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "refrigerant",
+        "vi": "chất làm lạnh"
+      },
+      "meaning": {
+        "en": "The fluid that runs around inside a fridge and carries heat out.",
+        "vi": "Chất chạy vòng quanh trong ống của tủ lạnh và chở nhiệt ra ngoài."
+      }
+    },
+    {
+      "term": {
+        "en": "compressor",
+        "vi": "máy nén"
+      },
+      "meaning": {
+        "en": "The pump that squeezes the gas and makes it hot.",
+        "vi": "Bộ phận ép khí lại, làm khí nóng lên."
+      }
+    },
+    {
+      "term": {
+        "en": "evaporate",
+        "vi": "bay hơi"
+      },
+      "meaning": {
+        "en": "To turn from a liquid into a gas. This takes in heat.",
+        "vi": "Chuyển từ thể lỏng sang thể khí. Khi bay hơi, chất lỏng thu nhiệt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does the air behind a fridge feel warm?",
+        "vi": "Vì sao phía sau tủ lạnh lại âm ấm?"
+      },
+      "choices": [
+        {
+          "en": "The sun shines on it",
+          "vi": "Vì nắng chiếu vào"
+        },
+        {
+          "en": "The heat from inside comes out there",
+          "vi": "Vì nhiệt trong tủ được thải ra ở đó"
+        },
+        {
+          "en": "There is a lamp behind it",
+          "vi": "Vì phía sau có bóng đèn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The pipes carry heat out of the fridge and let it go at the back.",
+        "vi": "Các ống chở nhiệt ra khỏi tủ rồi thả ra ở phía sau."
+      }
+    },
+    {
+      "question": {
+        "en": "How did people keep ice from melting on long trips by ship?",
+        "vi": "Trên những chuyến tàu dài ngày, người ta giữ băng khỏi tan bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "They packed it in sawdust",
+          "vi": "Ủ băng trong mùn cưa"
+        },
+        {
+          "en": "They painted it white",
+          "vi": "Sơn băng màu trắng"
+        },
+        {
+          "en": "They towed it through the sea",
+          "vi": "Kéo băng trôi trên biển"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Sawdust slows down the heat that tries to get in, so the ice lasts longer.",
+        "vi": "Mùn cưa cản bớt nhiệt từ ngoài truyền vào, nên băng lâu tan hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-microwaves-heat-food",
+    "why-metal-feels-cold",
+    "why-ice-floats"
+  ],
+  "sources": [
+    {
+      "title": "Penn State, EGEE 102: Refrigerators",
+      "url": "https://courses.ems.psu.edu/egee102/node/2402"
+    },
+    {
+      "title": "HyperPhysics, Georgia State University: Refrigerator",
+      "url": "https://hyperphysics.gsu.edu/hbase/thermo/refrig.html"
+    },
+    {
+      "title": "U.S. Food and Drug Administration: Are You Storing Food Safely?",
+      "url": "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+    },
+    {
+      "title": "Boston University: Tracing the History of New England's Ice Trade",
+      "url": "https://www.bu.edu/articles/2022/tracing-the-history-of-new-england-ice-trade"
+    },
+    {
+      "title": "National Geographic: Frederic Tudor, the King of Ice",
+      "url": "https://www.nationalgeographic.com/culture/article/frederic-tudor-king-ice"
+    },
+    {
+      "title": "UN Environment Programme, Ozone Secretariat: The Montreal Protocol",
+      "url": "https://ozone.unep.org/treaties/montreal-protocol"
+    },
+    {
+      "title": "Wikipedia: Refrigerator",
+      "url": "https://en.wikipedia.org/wiki/Refrigerator"
+    },
+    {
+      "title": "Wikipedia: Vapor-compression refrigeration",
+      "url": "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+    }
+  ]
+}
