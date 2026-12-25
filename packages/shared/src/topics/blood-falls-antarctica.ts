@@ -140,8 +140,8 @@ export const bloodFallsAntarctica = defineTopic({
           question: "What makes Blood Falls red?",
           choices: [
             "Real blood from animals",
-            "Red paint",
-            "Iron that rusts when it meets the air",
+            "Red paint spilled by explorers",
+            "Iron that rusts in the air",
           ],
           correctIndex: 2,
           explanation:
@@ -173,9 +173,9 @@ export const bloodFallsAntarctica = defineTopic({
         quiz: {
           question: "Why does the brine stay clear while it is under the glacier?",
           choices: [
-            "It has no iron in it",
-            "There is almost no oxygen down there to rust the iron",
-            "Sunlight bleaches it",
+            "It has no iron in it at all",
+            "There is almost no oxygen there",
+            "Sunlight bleaches it through the ice",
           ],
           correctIndex: 1,
           explanation:
@@ -213,7 +213,7 @@ export const bloodFallsAntarctica = defineTopic({
         quiz: {
           question: "What did the 2017 radar study of Taylor Glacier reveal?",
           choices: [
-            "Liquid brine moving beneath and within the glacier",
+            "Salty liquid water inside the glacier",
             "A hidden volcano heating the ice",
             "A lake of fresh water with no salt",
           ],
@@ -238,13 +238,13 @@ export const bloodFallsAntarctica = defineTopic({
         quiz: {
           question: "Why might rover instruments miss the iron that colors Blood Falls?",
           choices: [
-            "It dissolves instantly in sunlight",
-            "It is too magnetic to measure",
-            "It sits in non-crystalline nanospheres that diffraction struggles to identify",
+            "It dissolves instantly when sunlight hits it",
+            "It is far too magnetic to measure",
+            "It has no regular crystal pattern",
           ],
           correctIndex: 2,
           explanation:
-            "X-ray diffraction identifies minerals by their crystal structure, so amorphous iron-rich nanospheres show up poorly.",
+            "X-ray diffraction identifies minerals by their crystal structure. This iron sits in tiny amorphous nanospheres, so it shows up poorly.",
         },
         previewQuestion:
           "What can a leaking Antarctic brine teach us about searching for life on Mars and Europa?",
@@ -269,7 +269,7 @@ export const bloodFallsAntarctica = defineTopic({
           "Những nhà thám hiểm đầu tiên nhìn thấy Thác Máu, vào năm 1911, đã đoán màu đỏ là do tảo đỏ, một loại sinh vật tí hon hơi giống rong biển. Họ đoán sai rồi!",
         quiz: {
           question: "Điều gì làm Thác Máu có màu đỏ?",
-          choices: ["Máu thật của động vật", "Sơn đỏ", "Sắt bị gỉ khi gặp không khí"],
+          choices: ["Máu thật của những con vật", "Sơn đỏ do ai đó làm đổ", "Sắt bị gỉ khi gặp không khí"],
           correctIndex: 2,
           explanation:
             "Dòng nước mặn mang theo sắt. Khi sắt gặp oxygen trong không khí, nó bị gỉ và ngả màu đỏ cam.",
@@ -300,9 +300,9 @@ export const bloodFallsAntarctica = defineTopic({
         quiz: {
           question: "Vì sao nước muối vẫn trong khi còn ở dưới sông băng?",
           choices: [
-            "Vì trong nước không có sắt",
-            "Vì dưới đó gần như không có oxygen để làm sắt gỉ",
-            "Vì ánh nắng tẩy trắng nước",
+            "Vì trong nước không có chút sắt nào",
+            "Vì dưới đó gần như không có oxygen",
+            "Vì ánh nắng xuyên băng tẩy trắng nước",
           ],
           correctIndex: 1,
           explanation:
@@ -340,7 +340,7 @@ export const bloodFallsAntarctica = defineTopic({
         quiz: {
           question: "Nghiên cứu radar năm 2017 về sông băng Taylor đã cho thấy điều gì?",
           choices: [
-            "Nước muối lỏng đang di chuyển bên dưới và bên trong sông băng",
+            "Nước muối lỏng chảy trong lòng sông băng",
             "Một ngọn núi lửa ẩn giấu đang sưởi ấm lớp băng",
             "Một hồ nước ngọt hoàn toàn không có muối",
           ],
@@ -367,11 +367,11 @@ export const bloodFallsAntarctica = defineTopic({
           choices: [
             "Vì nó tan biến ngay dưới ánh nắng",
             "Vì nó có từ tính quá mạnh nên không đo được",
-            "Vì nó nằm trong những hạt cầu nano không kết tinh, khó nhận diện bằng nhiễu xạ",
+            "Vì nó không có cấu trúc tinh thể",
           ],
           correctIndex: 2,
           explanation:
-            "Nhiễu xạ tia X nhận diện khoáng chất qua cấu trúc tinh thể, nên những hạt cầu nano giàu sắt vô định hình hiện lên rất mờ nhạt.",
+            "Nhiễu xạ tia X nhận diện khoáng chất qua cấu trúc tinh thể. Loại sắt này nằm trong những hạt cầu nano vô định hình, nên hiện lên rất mờ nhạt.",
         },
         previewQuestion:
           "Một dòng nước muối rỉ ra ở Nam Cực có thể dạy ta điều gì về việc tìm kiếm sự sống trên Sao Hỏa và Europa?",

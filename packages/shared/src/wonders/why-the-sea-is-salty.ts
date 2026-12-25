@@ -69,9 +69,9 @@ export const whyTheSeaIsSalty = defineWonder({
     },
     {
       question: t("Clouds are made from sea water. Why isn't rain salty?", "Mây có từ nước biển. Vì sao mưa không mặn?"),
-      choices: [t("Salt stays behind when water turns to vapor", "Muối ở lại khi nước bốc hơi"), t("Clouds eat the salt", "Mây ăn hết muối"), t("Birds carry the salt away", "Chim mang muối đi mất")],
+      choices: [t("Salt stays behind in the sea", "Muối ở lại dưới biển"), t("Clouds eat the salt", "Mây ăn hết muối"), t("Birds carry all the salt away", "Chim mang muối đi mất")],
       correct: 0,
-      why: t("Only the water rises. That is why rain is fresh.", "Chỉ có nước bay lên. Vì thế nước mưa không mặn."),
+      why: t("Only the water rises, as vapor. That is why rain is fresh.", "Chỉ có nước bốc hơi bay lên. Vì thế nước mưa không mặn."),
     },
   ],
   badge: t("Salt Finder", "Người tìm ra muối"),

@@ -136,9 +136,9 @@ export const howYourEyesSee = defineTopic({
         didYouKnow: "In the human eye, light passes through several layers of nerve cells before it reaches the rods and cones.",
         quiz: {
           question: "Why can two different mixtures of light look like the same color?",
-          choices: ["They excite the three cone types by the same amounts", "The brain picks a color at random", "Rods mix the colors together"],
+          choices: ["They excite the cones equally", "The brain picks a color at random", "Rods mix the colors together"],
           correctIndex: 0,
-          explanation: "The brain has only the three cone signals to compare. If those match, the colors look identical.",
+          explanation: "The brain has only the signals of three cone types to compare. If those match, the colors look identical.",
         },
         previewQuestion: "If the pupil gives a factor of 16, where does the rest of the range come from?",
         openQuestions: ["How does the brain combine quick eye movements into one steady scene?", "How exactly does the brain fill in the blind spot?", "How closely does one person's experience of a color match another's?"],
@@ -205,7 +205,7 @@ export const howYourEyesSee = defineTopic({
         didYouKnow: "Trong mắt người, ánh sáng phải đi qua vài lớp tế bào thần kinh rồi mới tới tế bào que và tế bào nón.",
         quiz: {
           question: "Vì sao hai hỗn hợp ánh sáng khác nhau có thể trông cùng một màu?",
-          choices: ["Vì chúng kích thích ba loại tế bào nón ở mức như nhau", "Vì não chọn màu ngẫu nhiên", "Vì tế bào que trộn các màu lại"],
+          choices: ["Vì chúng kích thích tế bào nón như nhau", "Vì não chọn màu một cách ngẫu nhiên", "Vì tế bào que trộn các màu lại với nhau"],
           correctIndex: 0,
           explanation: "Não chỉ có ba tín hiệu từ tế bào nón để so sánh. Nếu chúng khớp nhau, hai màu trông giống hệt.",
         },

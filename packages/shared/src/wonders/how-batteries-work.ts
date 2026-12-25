@@ -63,7 +63,7 @@ export const howBatteriesWork = defineWonder({
   prove: [
     {
       question: t("A torch is switched off. What stops the battery's electrons?", "Đèn pin đang tắt. Vì sao electron trong pin không chạy?"),
-      choices: [t("The loop has a gap in it", "Vòng dây bị hở một chỗ"), t("The electrons are asleep", "Electron đang ngủ"), t("The battery is empty", "Pin đã hết sạch")],
+      choices: [t("The loop has a gap in it", "Vòng dây bị hở một chỗ"), t("The electrons are asleep", "Electron đang ngủ ngon lành"), t("The battery is empty", "Pin đã hết sạch")],
       correct: 0,
       why: t("The switch opens a gap. With no complete path, no current flows.", "Công tắc tạo ra một chỗ hở. Không có đường đi kín thì không có dòng điện."),
     },

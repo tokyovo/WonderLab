@@ -1,0 +1,182 @@
+{
+  "slug": "how-penicillin-was-found",
+  "category": "history",
+  "color": "earth",
+  "icon": "🧫",
+  "title": {
+    "en": "How penicillin was found",
+    "vi": "Penicillin được tìm ra thế nào?"
+  },
+  "hook": {
+    "en": "A dish went moldy during a summer break. It helped change medicine.",
+    "vi": "Một chiếc đĩa bị mốc trong kỳ nghỉ hè đã góp phần thay đổi y học."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "An artist's impression of a lab dish with a patch of blue-green mold. Yellow spots of bacteria grow only far from it.",
+      "vi": "Tranh minh họa theo tưởng tượng: đĩa thí nghiệm có một mảng nấm mốc màu xanh. Các đốm vi khuẩn màu vàng chỉ mọc ở xa nó."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 1940, scientists in Oxford needed flat pots to grow a lot of mold. What did they use?",
+      "vi": "Năm 1940, các nhà khoa học ở Oxford cần vật đựng đáy phẳng để nuôi thật nhiều nấm mốc. Họ đã dùng gì?"
+    },
+    "choices": [
+      {
+        "en": "Frying pans from a restaurant",
+        "vi": "Chảo rán của một nhà hàng"
+      },
+      {
+        "en": "Bedpans from a hospital",
+        "vi": "Bô dùng cho người bệnh nằm giường"
+      },
+      {
+        "en": "Paint trays from an art school",
+        "vi": "Khay màu của một trường mỹ thuật"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "A bedpan is a toilet pot for people who are sick in bed. Its wide, flat shape was good for growing mold.",
+      "vi": "Đây là loại bô cho người bệnh không ra khỏi giường được. Hình dáng rộng và phẳng của nó rất hợp để nuôi nấm mốc."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In 1928, a doctor named Alexander Fleming came back from his summer break. He looked at some dishes in his lab. He was growing germs in them.\n\nOne dish had blue-green mold in it. Near the mold, the germs were gone! The mold made something that stopped them. He called it penicillin.\n\nTurning it into medicine was very hard. A team in Oxford did that years later.\n\nMold from old food is not medicine. It can make you sick. Only take medicine that a doctor or your family gives you.",
+      "explorer": "Bacteria are living things too small to see. Most are harmless, but some cause infections. A hundred years ago, even a small cut could become deadly if the wrong bacteria got in.\n\nIn September 1928, Alexander Fleming noticed something odd in his London lab. Mold had landed on a dish of bacteria, and the bacteria close to it had not grown. The mold was making a substance he named penicillin. But it was weak, and very hard to collect.\n\nAbout ten years later, a team in Oxford took up the problem. Howard Florey, Ernst Chain, Norman Heatley and others grew mold in bottles, trays and even hospital bedpans. They managed to turn the liquid into a powder.\n\nFactories then learned to make it in huge tanks. Penicillin became one of the first antibiotics, medicines that fight bacteria. They do not work on viruses, which cause colds.",
+      "adult": "The usual story of penicillin has one hero and one lucky dish. The real story needs a whole team.\n\nIn September 1928, Alexander Fleming returned to St Mary's Hospital in London and found mold on a plate of Staphylococcus bacteria. Around it, the bacteria had failed to grow. He published the result in 1929, but he could not purify the substance, and few people paid attention.\n\nIn 1939, Howard Florey and Ernst Chain began again at Oxford. Norman Heatley worked out how to grow the mold and draw out the penicillin without destroying it. In 1940, treated mice survived an infection that killed untreated ones. In 1941, a policeman named Albert Alexander began to recover, but the supply ran out and he died. The drug worked. There was simply not enough of it.\n\nThe Oxford team needed bigger factories, so Florey and Heatley asked for help in the United States. A laboratory in Peoria, Illinois, improved the method, and a mold from a market melon turned out to be a far better producer.\n\nFleming, Florey and Chain shared the Nobel Prize in 1945. Heatley was left out.\n\nPenicillin does not suit everyone, because some people are allergic. A doctor should decide when it is needed.",
+      "deep_dive": "Why did penicillin wait more than ten years to become a medicine? Partly because Fleming's plate was an unusual event. Penicillin acts on bacteria that are growing, so the mold had to get a head start. Records suggest that a cool spell in London, followed by warmer days, gave exactly that order. The mold probably did not fly in through the window, as Fleming later suggested. Many historians think the spores drifted up from a laboratory one floor below.\n\nThe second reason was chemistry. Penicillin breaks down easily. At Oxford, Heatley moved it from water into a solvent when the liquid was acidic, then back into water when it was alkaline. Chain added freeze-drying, which removed the water without heat. The result was a brown powder that was still far from pure.\n\nHow does it work? Many bacteria are protected by a wall made of linked chains. They constantly open and rebuild it as they grow. Penicillin blocks enzymes that make the final links. The cell keeps cutting its wall but cannot repair it, water pushes in, and the cell bursts. Human cells have no such wall, which is one reason why the drug can hit bacteria and mostly spare us. Allergies are still possible.\n\nScale was the third problem. By one account, it took 2,000 liters of mold liquid to treat a single patient. In Peoria, a leftover liquid from corn factories raised the yield about ten times, and a strain from a cantaloupe grew well in deep tanks. Researchers then used X-rays and ultraviolet light to create strains that made even more.\n\nThe warning came early too. In 1940, the Oxford team described bacteria that could destroy penicillin. In his Nobel lecture, Fleming said that doses that were too small could teach microbes to resist. Today, resistant infections are a serious problem around the world. That is why antibiotics should be taken only as a doctor says, and never for a virus such as a cold or the flu."
+    },
+    "vi": {
+      "kids": "Năm 1928, bác sĩ Alexander Fleming trở về sau kỳ nghỉ hè. Ông xem lại mấy chiếc đĩa trong phòng thí nghiệm. Ông đang nuôi vi khuẩn trong những chiếc đĩa ấy.\n\nMột chiếc đĩa có nấm mốc màu xanh. Ở gần chỗ mốc, vi khuẩn biến mất! Nấm mốc đã tạo ra một chất chặn chúng lại. Ông gọi chất đó là penicillin.\n\nBiến nó thành thuốc thì rất khó. Nhiều năm sau, một nhóm ở Oxford mới làm được.\n\nMốc trên thức ăn cũ không phải là thuốc. Nó có thể làm em bị bệnh. Em chỉ uống thuốc do bác sĩ hoặc người nhà đưa cho nhé.",
+      "explorer": "Vi khuẩn là những sinh vật nhỏ đến mức mắt thường không thấy được. Phần lớn vô hại, nhưng một số gây nhiễm trùng. Một trăm năm trước, chỉ một vết cắt nhỏ cũng có thể nguy hiểm đến tính mạng nếu loại vi khuẩn có hại lọt vào.\n\nTháng 9 năm 1928, ông Alexander Fleming thấy một điều lạ trong phòng thí nghiệm ở London. Nấm mốc rơi vào một đĩa nuôi vi khuẩn, và vi khuẩn ở gần đó không mọc được. Nấm mốc tạo ra một chất mà ông đặt tên là penicillin. Nhưng chất ấy rất loãng và rất khó lấy ra.\n\nKhoảng mười năm sau, một nhóm ở Oxford bắt tay vào giải bài toán này. Howard Florey, Ernst Chain, Norman Heatley và các đồng nghiệp nuôi nấm trong chai, trong khay, và cả trong bô của bệnh viện. Cuối cùng họ biến được chất lỏng ấy thành bột.\n\nSau đó, các nhà máy học cách sản xuất nó trong những bồn khổng lồ. Penicillin trở thành một trong những thuốc kháng sinh đầu tiên, tức là thuốc chống vi khuẩn. Kháng sinh không có tác dụng với virus, thứ gây ra cảm lạnh.",
+      "adult": "Câu chuyện quen thuộc về penicillin có một người hùng và một chiếc đĩa may mắn. Câu chuyện thật thì cần cả một tập thể.\n\nTháng 9 năm 1928, ông Alexander Fleming trở lại Bệnh viện St Mary's ở London và thấy nấm mốc trên một đĩa nuôi tụ cầu khuẩn. Quanh đám mốc, vi khuẩn không phát triển được. Ông công bố kết quả năm 1929, nhưng không tinh chế được chất này, và rất ít người chú ý.\n\nNăm 1939, Howard Florey và Ernst Chain bắt đầu lại ở Oxford. Norman Heatley tìm ra cách nuôi nấm và chiết lấy penicillin mà không làm hỏng nó. Năm 1940, những con chuột được tiêm thuốc sống sót qua một bệnh nhiễm trùng, còn những con không được tiêm thì chết. Năm 1941, một cảnh sát tên là Albert Alexander bắt đầu hồi phục, nhưng thuốc cạn và ông qua đời. Thuốc có hiệu quả. Chỉ là không có đủ.\n\nFlorey và Heatley bay sang Hoa Kỳ tìm sự giúp đỡ. Một phòng thí nghiệm ở Peoria, bang Illinois, đã cải tiến phương pháp. Rồi người ta phát hiện loại nấm mốc trên một quả dưa bán ở chợ cho nhiều penicillin hơn hẳn.\n\nFleming, Florey và Chain cùng nhận giải Nobel năm 1945. Heatley thì không có tên.\n\nPenicillin không hợp với tất cả mọi người, vì có người bị dị ứng. Khi nào cần dùng là do bác sĩ quyết định.",
+      "deep_dive": "Vì sao phải hơn mười năm sau penicillin mới trở thành thuốc? Một phần vì chiếc đĩa của Fleming là một trường hợp hiếm gặp. Penicillin tác động lên vi khuẩn đang sinh sôi, nên nấm mốc phải mọc trước. Số liệu thời tiết cho thấy ở London khi ấy có một đợt mát, rồi sau đó trời ấm lên, đúng theo thứ tự cần thiết. Có lẽ nấm mốc không bay vào qua cửa sổ như Fleming về sau từng nói. Nhiều nhà sử học cho rằng bào tử đã bay lên từ một phòng thí nghiệm ở tầng dưới.\n\nLý do thứ hai là hóa học. Penicillin rất dễ bị phân hủy. Ở Oxford, Heatley chuyển nó từ nước sang dung môi khi chất lỏng có tính axit, rồi chuyển trở lại nước khi có tính kiềm. Chain dùng thêm cách sấy đông khô để loại bỏ nước mà không cần đun nóng. Kết quả là một thứ bột màu nâu, vẫn còn lâu mới tinh khiết.\n\nPenicillin hoạt động ra sao? Nhiều loại vi khuẩn được bảo vệ bởi một lớp thành tế bào, giống như những sợi xích móc vào nhau. Khi lớn lên, chúng liên tục tháo ra rồi nối lại lớp thành ấy. Penicillin chặn các enzym làm nhiệm vụ nối những mắt xích cuối cùng. Tế bào vẫn cắt thành của mình nhưng không vá lại được, nước tràn vào và tế bào vỡ ra. Tế bào người không có lớp thành như vậy, và đó là một lý do thuốc có thể đánh trúng vi khuẩn mà phần lớn không gây hại cho ta. Tuy vậy, vẫn có người bị dị ứng.\n\nVấn đề thứ ba là số lượng. Theo một tài liệu, phải cần 2.000 lít dịch nuôi nấm mới đủ chữa cho một người bệnh. Ở Peoria, nước ngâm ngô, một thứ còn thừa của ngành chế biến ngô, giúp sản lượng tăng khoảng mười lần, còn chủng nấm lấy từ quả dưa vàng mọc tốt trong bồn sâu. Sau đó, các nhà nghiên cứu dùng tia X và tia cực tím để tạo ra những chủng cho nhiều thuốc hơn nữa.\n\nLời cảnh báo cũng đến rất sớm. Năm 1940, nhóm Oxford đã mô tả loại vi khuẩn có thể phá hủy penicillin. Trong bài diễn văn nhận giải Nobel, Fleming nói rằng dùng liều quá thấp có thể khiến vi khuẩn trở nên kháng thuốc. Ngày nay, nhiễm trùng kháng thuốc là một vấn đề nghiêm trọng trên khắp thế giới. Vì thế, chỉ nên dùng kháng sinh theo chỉ dẫn của bác sĩ, và không dùng để chữa bệnh do virus như cảm lạnh hay cúm."
+    }
+  },
+  "didYouKnow": {
+    "en": "The word penicillin comes from Latin for a painter's brush. Under a microscope, this mold looks like tiny brushes.",
+    "vi": "Tên penicillin bắt nguồn từ một từ Latinh chỉ cây cọ vẽ. Dưới kính hiển vi, loại nấm mốc này trông như những cây cọ tí hon."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Tiny living things. Most are harmless, but some can make us sick.",
+        "vi": "Những sinh vật rất nhỏ. Phần lớn vô hại, nhưng một số có thể gây bệnh."
+      }
+    },
+    {
+      "term": {
+        "en": "mold",
+        "vi": "nấm mốc"
+      },
+      "meaning": {
+        "en": "A fuzzy fungus that can grow on old food and damp things.",
+        "vi": "Loại nấm trông như lớp lông mịn, mọc trên thức ăn cũ và đồ ẩm."
+      }
+    },
+    {
+      "term": {
+        "en": "antibiotic",
+        "vi": "thuốc kháng sinh"
+      },
+      "meaning": {
+        "en": "A medicine that kills bacteria or stops them from growing.",
+        "vi": "Thuốc diệt vi khuẩn hoặc ngăn chúng sinh sôi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did Fleming see near the mold?",
+        "vi": "Fleming thấy gì ở gần đám nấm mốc?"
+      },
+      "choices": [
+        {
+          "en": "The germs had turned red",
+          "vi": "Vi khuẩn đã chuyển sang màu đỏ"
+        },
+        {
+          "en": "The germs grew much faster",
+          "vi": "Vi khuẩn mọc nhanh hơn nhiều"
+        },
+        {
+          "en": "The germs were gone",
+          "vi": "Vi khuẩn đã biến mất"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The mold made something that stopped the germs near it.",
+        "vi": "Nấm mốc tạo ra một chất chặn những vi khuẩn ở gần nó."
+      }
+    },
+    {
+      "question": {
+        "en": "What does this mold look like under a microscope?",
+        "vi": "Dưới kính hiển vi, loại nấm mốc này trông giống gì?"
+      },
+      "choices": [
+        {
+          "en": "Tiny brushes",
+          "vi": "Những cây cọ tí hon"
+        },
+        {
+          "en": "Little wheels",
+          "vi": "Những bánh xe nhỏ"
+        },
+        {
+          "en": "Long chains of beads",
+          "vi": "Những chuỗi hạt dài"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "That is how it got its name, from a Latin word for a painter's brush.",
+        "vi": "Tên của nó cũng từ đó mà ra: một từ Latinh chỉ cây cọ vẽ."
+      }
+    }
+  ],
+  "related": [
+    "how-paper-was-invented",
+    "how-the-rosetta-stone-was-read"
+  ],
+  "sources": [
+    {
+      "title": "PBS NewsHour: The real story behind the world's first antibiotic",
+      "url": "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic"
+    },
+    {
+      "title": "Arizona State University, Embryo Project Encyclopedia: Penicillin",
+      "url": "https://embryo.asu.edu/pages/penicillin"
+    },
+    {
+      "title": "University of Oxford, Oxford and health: Penicillin",
+      "url": "https://oxfordhealth.web.ox.ac.uk/penicillin"
+    },
+    {
+      "title": "Nobel Prize: Award ceremony speech, Medicine 1945",
+      "url": "https://www.nobelprize.org/prizes/medicine/1945/ceremony-speech/"
+    },
+    {
+      "title": "MedlinePlus (US National Library of Medicine): Antibiotics",
+      "url": "https://medlineplus.gov/antibiotics.html"
+    },
+    {
+      "title": "Wikipedia: History of penicillin",
+      "url": "https://en.wikipedia.org/wiki/History_of_penicillin"
+    },
+    {
+      "title": "Wikipedia: Penicillin",
+      "url": "https://en.wikipedia.org/wiki/Penicillin"
+    }
+  ]
+}

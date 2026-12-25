@@ -107,7 +107,7 @@ export const whyJupiterHasAGiantStorm = defineTopic({
         didYouKnow: "Jupiter is so big that 1,000 Earths could fit inside it.",
         quiz: {
           question: "What does Jupiter not have?",
-          choices: ["Solid ground", "Wind", "Clouds"],
+          choices: ["Solid ground", "Strong winds", "Thick clouds"],
           correctIndex: 0,
           explanation: "Jupiter is made mostly of gas and liquid. There is no land for a storm to hit.",
         },
@@ -155,7 +155,7 @@ export const whyJupiterHasAGiantStorm = defineTopic({
         didYouKnow: "The spot's cloud tops stand about 8 kilometers above the clouds around it.",
         quiz: {
           question: "How does the Great Red Spot differ from a typhoon?",
-          choices: ["It has no wind", "It turns around high pressure instead of low pressure", "It stays over warm seawater"],
+          choices: ["It has no wind at all, only color", "It turns around high pressure", "It stays over warm seawater"],
           correctIndex: 1,
           explanation: "It is an anticyclone, while typhoons are cyclones around low pressure.",
         },
@@ -190,7 +190,7 @@ export const whyJupiterHasAGiantStorm = defineTopic({
         didYouKnow: "Sao Mộc to đến mức chứa được 1.000 Trái Đất bên trong.",
         quiz: {
           question: "Sao Mộc không có thứ gì?",
-          choices: ["Mặt đất rắn", "Gió", "Mây"],
+          choices: ["Mặt đất rắn", "Gió thật mạnh", "Những đám mây"],
           correctIndex: 0,
           explanation: "Sao Mộc chủ yếu là khí và chất lỏng. Ở đó không có đất liền cho bão đổ bộ.",
         },
@@ -214,7 +214,7 @@ export const whyJupiterHasAGiantStorm = defineTopic({
         didYouKnow: "Tàu Juno của NASA phát hiện cơn bão ăn sâu xuống hàng trăm kilômét dưới đỉnh mây.",
         quiz: {
           question: "Gió ở hai bên Vết Đỏ Lớn làm gì?",
-          choices: ["Cả hai thổi thẳng lên trên", "Thổi cùng chiều và cuốn nó đi", "Thổi ngược chiều nhau và giúp nó xoáy"],
+          choices: ["Cả hai cùng thổi thẳng lên trên", "Thổi cùng chiều và cuốn nó đi mất", "Thổi ngược chiều, giúp nó xoáy"],
           correctIndex: 2,
           explanation: "Một dải thổi về phía đông, dải kia về phía tây, nên cơn bão lăn tròn ở giữa.",
         },
@@ -238,7 +238,7 @@ export const whyJupiterHasAGiantStorm = defineTopic({
         didYouKnow: "Đỉnh mây của Vết Đỏ Lớn cao hơn các đám mây xung quanh khoảng 8 kilômét.",
         quiz: {
           question: "Vết Đỏ Lớn khác bão nhiệt đới ở điểm nào?",
-          choices: ["Nó không có gió", "Nó xoáy quanh vùng áp cao chứ không phải áp thấp", "Nó luôn ở trên mặt biển ấm"],
+          choices: ["Nó không có gió, chỉ có màu đỏ", "Nó xoáy quanh một vùng áp cao", "Nó luôn nằm trên mặt biển ấm"],
           correctIndex: 1,
           explanation: "Nó là xoáy nghịch, còn bão nhiệt đới là xoáy thuận quanh vùng áp thấp.",
         },

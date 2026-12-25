@@ -97,7 +97,7 @@ export const couldWeLiveOnMars = defineTopic({
         didYouKnow: "You would feel light on Mars! If you weigh 30 kilograms on a scale here, that scale would show about 11 there.",
         quiz: {
           question: "Why would you need a suit outside on Mars?",
-          choices: ["It is too loud", "The air is far too thin", "It rains every day"],
+          choices: ["The wind there is far too loud", "The air is far too thin", "Heavy rain falls there every day"],
           correctIndex: 1,
           explanation: "The thin air barely presses on your body, and you cannot breathe it.",
         },
@@ -158,9 +158,9 @@ export const couldWeLiveOnMars = defineTopic({
         didYouKnow: "RAD took its readings inside the spacecraft on the way to Mars, so scientists could measure the dose behind shielding, much as a crew would receive it.",
         quiz: {
           question: "Which key fact for permanent settlement is still unknown?",
-          choices: ["How thin the air is", "Whether 0.38 g keeps people healthy for years", "How long a Martian day is"],
+          choices: ["How thin the Martian air really is", "Whether bodies stay healthy there for years", "How long one Martian day lasts, in hours"],
           correctIndex: 1,
-          explanation: "Pressure and day length are well measured. Nobody has lived for long in Martian gravity.",
+          explanation: "Pressure and day length are well measured. But nobody has lived for long in Martian gravity, which is only 0.38 g.",
         },
         previewQuestion: "Which number about Mars matters most and has never been measured?",
         openQuestions: ["Is 38 percent of Earth's gravity enough for lifelong health?", "How much carbon is locked in deep Martian rock?", "How can we explore Mars without carrying Earth microbes to places where life might exist?"],
@@ -236,9 +236,9 @@ export const couldWeLiveOnMars = defineTopic({
         didYouKnow: "Trên đường tới Sao Hỏa, RAD đo bức xạ ở bên trong tàu. Nhờ vậy các nhà khoa học biết liều phía sau lớp che chắn, gần giống những gì phi hành đoàn sẽ nhận.",
         quiz: {
           question: "Điều quan trọng nào cho việc định cư lâu dài vẫn chưa ai biết?",
-          choices: ["Khí quyển loãng đến mức nào", "Mức 0,38 g có giữ được sức khỏe trong nhiều năm không", "Một ngày Sao Hỏa dài bao lâu"],
+          choices: ["Khí quyển Sao Hỏa loãng đến mức nào", "Cơ thể có khỏe mạnh ở đó nhiều năm không", "Một ngày trên Sao Hỏa dài bao nhiêu giờ"],
           correctIndex: 1,
-          explanation: "Áp suất và độ dài ngày đã được đo kỹ. Chưa ai từng sống lâu trong trọng lực Sao Hỏa.",
+          explanation: "Áp suất và độ dài ngày đã được đo kỹ. Nhưng chưa ai từng sống lâu trong trọng lực Sao Hỏa, chỉ bằng 0,38 g.",
         },
         previewQuestion: "Con số nào về Sao Hỏa quan trọng bậc nhất mà chưa ai từng đo?",
         openQuestions: ["Trọng lực bằng 38% Trái Đất có đủ để khỏe mạnh cả đời không?", "Có bao nhiêu carbon bị khóa trong đá sâu của Sao Hỏa?", "Làm sao khám phá Sao Hỏa mà không mang vi khuẩn Trái Đất tới những nơi có thể có sự sống?"],

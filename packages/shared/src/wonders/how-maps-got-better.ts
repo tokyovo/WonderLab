@@ -8,7 +8,7 @@ export const howMapsGotBetter = defineWonder({
   hook: t("One of the best map tools ever made was a clock. How can that be?", "Một trong những dụng cụ làm bản đồ hay nhất lại là chiếc đồng hồ. Sao thế nhỉ?"),
   guess: {
     question: t("Long ago, sailors on the open sea could not tell exactly how far east or west they were. What fixed that?", "Ngày xưa, thủy thủ giữa biển không biết chính xác mình đã đi xa về phía đông hay tây bao nhiêu. Thứ gì giúp họ?"),
-    choices: [t("A very good clock", "Một chiếc đồng hồ thật chuẩn"), t("A taller mast", "Một cột buồm cao hơn"), t("A faster ship", "Một con tàu nhanh hơn")],
+    choices: [t("A very good clock", "Một chiếc đồng hồ thật chuẩn"), t("A taller mast", "Một cột buồm cao hơn"), t("A faster ship", "Một con tàu chạy nhanh hơn trước")],
     correct: 0,
     why: t("Earth turns. If you know the time back home and the time where you are, the gap tells you how far around you have gone.", "Trái Đất quay. Biết giờ ở nhà và giờ nơi mình đứng, ta tính được mình đã đi vòng quanh bao xa."),
   },

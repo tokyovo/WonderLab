@@ -8,7 +8,7 @@ export const mekongDeltaFloods = defineWonder({
   hook: t("Can you make a flood that farmers are happy to see?", "Bạn có tạo được mùa lũ khiến bà con nông dân vui không?"),
   guess: {
     question: t("One year, almost no flood comes to the Mekong Delta. What happens?", "Có năm lũ gần như không về đồng bằng sông Cửu Long. Chuyện gì xảy ra?"),
-    choices: [t("There are fewer fish and less rich mud", "Cá ít đi, phù sa cũng ít đi"), t("Everyone has a better year", "Ai cũng được mùa hơn"), t("The rice grows twice as fast", "Lúa lớn nhanh gấp đôi")],
+    choices: [t("Fewer fish and less rich mud", "Cá và phù sa đều ít đi"), t("Everyone has a better year", "Ai cũng được mùa hơn"), t("The rice grows twice as fast", "Lúa lớn nhanh gấp đôi mọi năm")],
     correct: 0,
     why: t("The yearly flood carries fish and rich mud into the fields. A year without it is a poor year for both.", "Lũ hằng năm đưa cá và phù sa vào đồng ruộng. Năm nào lũ không về thì thiếu cả hai."),
   },

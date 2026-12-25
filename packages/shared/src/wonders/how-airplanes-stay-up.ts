@@ -11,7 +11,7 @@ export const howAirplanesStayUp = defineWonder({
   hook: t("Your plane weighs as much as a car. Can its wings hold it up?", "Máy bay của bạn nặng bằng một chiếc ô tô. Đôi cánh có nâng nổi không?"),
   guess: {
     question: t("A plane goes twice as fast. The wings stay the same. How much more can they lift?", "Máy bay bay nhanh gấp đôi, cánh vẫn giữ nguyên. Cánh nâng được gấp mấy lần?"),
-    choices: [t("Four times as much", "Gấp bốn lần"), t("Twice as much", "Gấp hai lần"), t("Just the same", "Vẫn như cũ")],
+    choices: [t("Four times as much", "Gấp bốn lần"), t("Twice as much", "Gấp hai lần"), t("Just the same as before", "Vẫn như cũ")],
     correct: 0,
     why: t("At double speed the wing meets twice as much air, and pushes it down twice as fast. Two times two is four.", "Khi nhanh gấp đôi, cánh gặp nhiều không khí gấp đôi và đẩy xuống nhanh gấp đôi. Hai nhân hai bằng bốn."),
   },
@@ -59,13 +59,13 @@ export const howAirplanesStayUp = defineWonder({
   prove: [
     {
       question: t("A plane slows down to land. How can it keep enough lift?", "Máy bay giảm tốc để hạ cánh. Làm sao để vẫn đủ lực nâng?"),
-      choices: [t("Make the wings smaller", "Thu cánh nhỏ lại"), t("Turn off the lights", "Tắt đèn"), t("Open the flaps and tilt up a little", "Mở cánh tà và hơi nâng mũi lên")],
+      choices: [t("Make the wings smaller", "Thu cánh nhỏ lại"), t("Turn off all the lights in the cabin", "Tắt hết đèn trong khoang hành khách"), t("Open the flaps and tilt up a little", "Mở cánh tà và hơi nâng mũi lên")],
       correct: 2,
       why: t("Less speed means less lift, so the wings must turn more air downward.", "Tốc độ giảm thì lực nâng giảm, nên cánh phải đẩy không khí xuống nhiều hơn."),
     },
     {
       question: t("Could this plane fly on the Moon, where there is no air?", "Máy bay này có bay được trên Mặt Trăng, nơi không có không khí, không?"),
-      choices: [t("Yes, things are lighter there", "Có, vì ở đó mọi vật nhẹ hơn"), t("No, its wings have nothing to push on", "Không, vì cánh chẳng có gì để đẩy"), t("Yes, but only at night", "Có, nhưng chỉ vào ban đêm")],
+      choices: [t("Yes, because everything is lighter there", "Có, vì ở đó mọi vật nhẹ hơn"), t("No, its wings have nothing to push on", "Không, vì cánh chẳng có gì để đẩy"), t("Yes, but only at night", "Có, nhưng chỉ vào ban đêm")],
       correct: 1,
       why: t("Wings work by pushing air. No air means no lift.", "Cánh hoạt động nhờ đẩy không khí. Không có không khí thì không có lực nâng."),
     },

@@ -57,9 +57,9 @@ export const whyPopcornPops = defineWonder({
     },
     {
       question: t("What is the white, fluffy part of popcorn?", "Phần trắng xốp của bỏng ngô là gì?"),
-      choices: [t("Frozen steam", "Hơi nước đông lại"), t("Puffed-up starch from inside", "Tinh bột bên trong phồng lên"), t("Melted shell", "Vỏ ngô chảy ra")],
+      choices: [t("Steam that has frozen", "Hơi nước đã đông thành đá"), t("Puffed-up starch", "Tinh bột phồng lên"), t("Melted shell", "Vỏ ngô chảy ra")],
       correct: 1,
-      why: t("The steam blew the soft starch into a foam, and the foam cooled.", "Hơi nước thổi tinh bột mềm thành bọt xốp, rồi bọt nguội đi."),
+      why: t("The steam blew the soft starch inside the kernel into a foam, and the foam cooled.", "Hơi nước thổi tinh bột mềm bên trong hạt thành bọt xốp, rồi bọt nguội đi."),
     },
   ],
   badge: t("Pop Master", "Bậc thầy bỏng ngô"),

@@ -83,7 +83,7 @@ export const whyYouSneeze = defineTopic({
         didYouKnow: "Some people sneeze when they step into bright sunshine!",
         quiz: {
           question: "What does your body do just before the big “choo”?",
-          choices: ["It takes a big breath in", "It holds your nose", "It falls asleep"],
+          choices: ["It takes a big breath in", "It pinches your nose shut", "It falls asleep for a second"],
           correctIndex: 0,
           explanation: "It needs lots of air inside to blow out hard.",
         },
@@ -102,7 +102,7 @@ export const whyYouSneeze = defineTopic({
         didYouKnow: "Between about one in ten and one in three people may sneeze in sudden bright light.",
         quiz: {
           question: "Why can tiny drops from a sneeze travel so far?",
-          choices: ["They are heavier than big drops", "They have wings", "The swirling cloud of warm air carries them"],
+          choices: ["They are heavier than the big drops", "They have tiny wings to fly with", "A warm, swirling cloud carries them"],
           correctIndex: 2,
           explanation: "The cloud holds the small drops up, while big ones soon fall.",
         },
@@ -152,7 +152,7 @@ export const whyYouSneeze = defineTopic({
         didYouKnow: "Có người vừa bước ra nắng là hắt xì!",
         quiz: {
           question: "Ngay trước tiếng “xì!” thật to, cơ thể bạn làm gì?",
-          choices: ["Hít vào một hơi thật sâu", "Bịt mũi lại", "Ngủ thiếp đi"],
+          choices: ["Hít vào thật sâu", "Tự bịt mũi lại", "Ngủ thiếp đi một giây"],
           correctIndex: 0,
           explanation: "Phải có nhiều không khí bên trong thì mới thổi ra mạnh được.",
         },
@@ -171,7 +171,7 @@ export const whyYouSneeze = defineTopic({
         didYouKnow: "Cứ mười người thì có thể có từ một đến ba người hắt xì khi đột ngột gặp ánh sáng chói.",
         quiz: {
           question: "Vì sao những giọt tí hon từ cú hắt xì có thể bay rất xa?",
-          choices: ["Vì chúng nặng hơn giọt to", "Vì chúng có cánh", "Vì đám mây khí ấm cuộn xoáy mang chúng đi"],
+          choices: ["Vì chúng nặng hơn những giọt to", "Vì chúng có đôi cánh tí hon", "Vì đám khí ấm cuộn xoáy đưa chúng đi"],
           correctIndex: 2,
           explanation: "Đám mây nâng những giọt nhỏ lên, còn giọt to thì rơi xuống sớm.",
         },

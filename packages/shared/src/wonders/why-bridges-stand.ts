@@ -56,7 +56,7 @@ export const whyBridgesStand = defineWonder({
   prove: [
     {
       question: t("You can't get a thicker plank. How do you stop the sag?", "Bạn không có ván dày hơn. Làm sao cho cầu bớt võng?"),
-      choices: [t("Paint the plank", "Sơn tấm ván"), t("Put a pillar in the middle", "Dựng một cây trụ ở giữa"), t("Use a longer plank", "Dùng tấm ván dài hơn")],
+      choices: [t("Paint the plank a stronger color", "Sơn tấm ván"), t("Put a pillar in the middle", "Dựng một cây trụ ở giữa"), t("Use a longer plank", "Dùng tấm ván dài hơn")],
       correct: 1,
       why: t("The pillar cuts one long gap into two short ones, and short gaps sag far less.", "Cây trụ chia một khoảng dài thành hai khoảng ngắn. Khoảng ngắn thì võng ít hơn nhiều."),
     },

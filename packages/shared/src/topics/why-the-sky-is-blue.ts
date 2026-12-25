@@ -36,7 +36,7 @@ export const whyTheSkyIsBlue = defineCoreTopic({
           question: "Why does the daytime sky look blue?",
           choices: [
             "The ocean paints the air blue",
-            "Air scatters blue light toward our eyes",
+            "Air scatters blue light our way",
             "The sun itself is blue",
           ],
           correctIndex: 1,
@@ -57,7 +57,7 @@ export const whyTheSkyIsBlue = defineCoreTopic({
           question: "Which statement about Rayleigh scattering is true?",
           choices: [
             "Red light scatters more than blue light",
-            "Scattering strength rises sharply as wavelength gets shorter",
+            "Shorter waves scatter much more",
             "Only clouds can scatter sunlight",
           ],
           correctIndex: 1,
@@ -77,12 +77,12 @@ export const whyTheSkyIsBlue = defineCoreTopic({
         quiz: {
           question: "Why can a sunset look red even though the daytime sky is blue?",
           choices: [
-            "The sun cools and emits only red light",
-            "A long air path scatters away most blue light from the direct beam",
+            "The Sun cools and gives off only red light",
+            "Long air paths scatter the blue away",
             "Clouds absorb every color except red",
           ],
           correctIndex: 1,
-          explanation: "At a low sun angle, short wavelengths are scattered out before the light reaches you.",
+          explanation: "At a low sun angle, sunlight crosses much more air. The short blue wavelengths are scattered out of the direct beam before it reaches you.",
         },
       },
       deep_dive: {
@@ -164,11 +164,11 @@ export const whyTheSkyIsBlue = defineCoreTopic({
           question: "Vì sao hoàng hôn có thể đỏ dù ban ngày trời xanh?",
           choices: [
             "Mặt Trời nguội đi và chỉ phát ánh đỏ",
-            "Quãng đường dài qua không khí đã tán xạ gần hết ánh xanh khỏi chùm sáng thẳng",
+            "Đường đi dài làm ánh xanh tán xạ hết",
             "Mây hấp thụ mọi màu trừ đỏ",
           ],
           correctIndex: 1,
-          explanation: "Khi Mặt Trời thấp, bước sóng ngắn bị tán xạ hết trước khi ánh sáng tới mắt bạn.",
+          explanation: "Khi Mặt Trời thấp, ánh nắng đi qua nhiều không khí hơn. Ánh xanh có bước sóng ngắn bị tán xạ gần hết khỏi chùm sáng trước khi tới mắt bạn.",
         },
       },
       deep_dive: {

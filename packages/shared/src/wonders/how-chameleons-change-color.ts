@@ -52,7 +52,7 @@ export const howChameleonsChangeColor = defineWonder({
   prove: [
     {
       question: t("Scientists make the crystals in a piece of skin move closer. Which way does its color go?", "Nhà khoa học làm các tinh thể trong mẩu da xích lại gần nhau. Màu da đổi về phía nào?"),
-      choices: [t("Toward red", "Về phía đỏ"), t("Toward blue", "Về phía xanh lam"), t("It stays the same", "Vẫn như cũ")],
+      choices: [t("Toward red", "Về phía đỏ"), t("Toward blue", "Về phía xanh lam"), t("It stays the same", "Màu vẫn y như cũ")],
       correct: 1,
       why: t("Smaller gaps send back shorter waves, and blue waves are short.", "Khe hẹp hơn thì dội lại sóng ngắn hơn, mà ánh xanh lam có sóng ngắn."),
     },

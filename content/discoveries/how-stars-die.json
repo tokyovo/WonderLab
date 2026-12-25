@@ -130,11 +130,11 @@
       "choices": [
         {
           "en": "Blow up in a huge explosion",
-          "vi": "Nổ tung dữ dội"
+          "vi": "Nổ tung trong một vụ nổ dữ dội"
         },
         {
-          "en": "Swell up and puff away its outer gas",
-          "vi": "Phình to rồi thả lớp khí bên ngoài bay đi"
+          "en": "Swell up and puff gas away",
+          "vi": "Phình to rồi thả khí bay đi"
         },
         {
           "en": "Turn into a planet",
@@ -143,8 +143,8 @@
       ],
       "correct": 1,
       "why": {
-        "en": "The Sun is not heavy enough to explode. It will leave a small, hot ball behind.",
-        "vi": "Mặt Trời không đủ nặng để phát nổ. Nó sẽ để lại một quả cầu nhỏ và nóng."
+        "en": "The Sun is not heavy enough to explode. Its outer gas drifts off, and a small, hot ball stays behind.",
+        "vi": "Mặt Trời không đủ nặng để phát nổ. Lớp khí bên ngoài bay đi, để lại một quả cầu nhỏ và nóng."
       }
     }
   ],

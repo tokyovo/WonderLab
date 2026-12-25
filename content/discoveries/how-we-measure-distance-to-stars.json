@@ -32,8 +32,8 @@
         "vi": "Nhìn nó hai lần, cách nhau nửa năm"
       },
       {
-        "en": "They bounce a laser off it",
-        "vi": "Chiếu tia laser cho dội lại"
+        "en": "They bounce a laser beam off it and wait",
+        "vi": "Chiếu tia laser cho dội lại rồi bấm giờ"
       },
       {
         "en": "They fly a robot to it",
@@ -104,11 +104,11 @@
       },
       "choices": [
         {
-          "en": "The one far away",
+          "en": "The one far away from you",
           "vi": "Ngón ở xa"
         },
         {
-          "en": "The one close to your face",
+          "en": "The one near your face",
           "vi": "Ngón ở gần mặt"
         },
         {
@@ -133,18 +133,18 @@
           "vi": "Ngôi sao cần nghỉ ngơi"
         },
         {
-          "en": "The sky is too cloudy",
-          "vi": "Trời nhiều mây quá"
+          "en": "The sky stays cloudy for half a year",
+          "vi": "Trời nhiều mây suốt cả nửa năm"
         },
         {
-          "en": "The Earth is then on the other side of the Sun",
-          "vi": "Lúc đó Trái Đất ở phía bên kia Mặt Trời"
+          "en": "Earth is somewhere else by then",
+          "vi": "Lúc đó Trái Đất đã ở chỗ khác"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "Looking from two places far apart makes the tiny jump big enough to measure.",
-        "vi": "Nhìn từ hai nơi cách xa nhau, cú nhảy tí hon mới đủ lớn để đo được."
+        "en": "By then the Earth is on the other side of the Sun. Looking from two places far apart makes the tiny jump big enough to measure.",
+        "vi": "Lúc đó Trái Đất ở phía bên kia Mặt Trời. Nhìn từ hai nơi cách xa nhau, cú nhảy tí hon mới đủ lớn để đo được."
       }
     }
   ],

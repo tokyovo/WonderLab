@@ -1,0 +1,188 @@
+{
+  "slug": "how-electric-eels-shock",
+  "category": "nature",
+  "color": "night",
+  "icon": "⚡",
+  "title": {
+    "en": "The Fish With a Remote Control",
+    "vi": "Loài cá có điều khiển từ xa"
+  },
+  "hook": {
+    "en": "An electric eel can move another fish without touching it. How?",
+    "vi": "Cá chình điện có thể khiến con cá khác cử động mà không cần chạm vào. Bằng cách nào?"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a long dark electric eel in a murky river. Rings of electricity spread from its body toward a small fish hiding in the plants.",
+      "vi": "Tranh vẽ một con cá chình điện dài, sẫm màu trong dòng sông mờ tối. Những vòng điện tỏa từ thân nó về phía con cá nhỏ đang trốn trong đám cây."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A small fish hides and keeps very still. How can an electric eel find it?",
+      "vi": "Một con cá nhỏ trốn và nằm im. Cá chình điện làm sao tìm ra nó?"
+    },
+    "choices": [
+      {
+        "en": "It lights up the water like a lamp",
+        "vi": "Nó chiếu sáng nước như ngọn đèn"
+      },
+      {
+        "en": "It waits until the fish falls asleep",
+        "vi": "Nó đợi đến khi con cá ngủ"
+      },
+      {
+        "en": "It makes the fish twitch",
+        "vi": "Nó làm con cá giật mình"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Two quick shocks make the fish's muscles jump. The eel feels the water move and strikes.",
+      "vi": "Hai cú điện thật nhanh khiến cơ của con cá co giật. Cá chình điện cảm thấy nước động và lao tới."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The electric eel lives in rivers in South America. It looks like an eel, but it is a different kind of fish.\n\nMost of its long body is full of tiny living batteries. When they all switch on together, zap! The shock runs through the water.\n\nScientists watched electric eels hunt in a tank. When a fish hid, the eel sent out two quick shocks. The fish twitched and could not help it. The eel felt the water move. Now it knew where to bite!",
+      "explorer": "An electric eel is not a true eel. It belongs to a group called knifefish, and it swims up to the surface to breathe air. Its heart, stomach and other important organs are squeezed into the front fifth of the body. Most of the rest is there to make electricity.\n\nThe work is done by thousands of flat cells that began as muscle cells. Each one makes only a tiny bit of electricity. But they are stacked in long rows, like batteries in a flashlight, so their voltages add up.\n\nThe eel uses its power in two ways. Weak pulses help it feel its way through dark, muddy water, because it cannot see well. Strong pulses are for hunting and for defense. A burst of strong pulses makes every muscle in a nearby fish tighten at once. The fish freezes like a statue, and the eel sucks it into its mouth.",
+      "adult": "For about 250 years, people thought there was one species of electric eel. In 2019, researchers compared 107 of them and split the group into three. One of the new species, Volta's electric eel, gave a shock of 860 volts, the strongest measured in any animal.\n\nHow the eel uses that power is just as surprising. Kenneth Catania, a biologist in the United States, filmed hunts with high-speed cameras. He found that the shocks do not act on the prey's muscles directly. They set off the nerves that control the muscles. In effect, the eel's own nerve signals are made much stronger and sent through the water into another animal's body. A fast burst locks the prey in place within 3 or 4 thousandths of a second. A pair of pulses makes a hidden fish twitch and give itself away.\n\nEels were long thought to hunt alone. But at a lake in the Brazilian Amazon, scientists filmed more than 100 of Volta's electric eels herding small fish into a tight ball. Then up to ten of them moved in and shocked the ball together, and some of the fish flew right out of the water.",
+      "deep_dive": "An electric eel's cells are living batteries. At rest, each cell pumps charged atoms across its membrane, which leaves a voltage of less than a tenth of a volt. When a nerve gives the signal, channels open on one side of the cell only, and sodium rushes in. For a moment, the two sides no longer cancel out, and the cell adds its small voltage to its neighbor's. A large eel may have about 6,000 cells in a row. A single pulse lasts around two thousandths of a second, and the eel can fire several hundred in one second.\n\nVoltage is only half of the story. Fresh water conducts electricity poorly, so an eel needs a high voltage to push current through it. Electric rays in the salty sea manage with far fewer volts and much more current. An eel can also raise the dose. It curls its tail around its prey, which puts the fish between the two ends of its body, where the electric field is strongest.\n\nIt can even leap. When a large object came near in the laboratory, eels rose from the water and pressed their chins against it. In the air, less current leaks away, so more passes through the target. This gives some support to a famous story from 1800, in which the explorer Alexander von Humboldt described eels attacking horses in a pond.\n\nOne simple question still has no firm answer: why does the eel not shock itself? Its size probably helps, since the current is spread over a body much bigger than the prey. Some proteins may insulate its electric organs, and the pulses are very short. But these are ideas, and good experiments are missing. The third electric organ is a puzzle as well. The eel has three pairs but was long known for just two kinds of pulse, and a medium-strength pulse reported in 2021 has no agreed purpose yet."
+    },
+    "vi": {
+      "kids": "Cá chình điện sống ở các con sông Nam Mỹ. Trông nó giống con lươn, nhưng nó thuộc một nhóm cá khác.\n\nPhần lớn thân hình dài của nó chứa đầy những viên pin sống tí hon. Khi tất cả cùng bật lên thì xẹt! Dòng điện chạy qua nước.\n\nCác nhà khoa học đã quan sát cá chình điện săn mồi trong bể. Khi có con cá trốn đi, cá chình điện phóng hai cú điện thật nhanh. Con cá giật mình, không sao nhịn được. Cá chình điện cảm thấy nước động. Thế là nó biết phải đớp vào đâu!",
+      "explorer": "Cá chình điện không phải là cá chình thật. Nó thuộc nhóm cá dao, và phải ngoi lên mặt nước để thở không khí. Tim, dạ dày và các cơ quan quan trọng khác của nó dồn cả vào một phần năm phía trước cơ thể. Phần lớn chỗ còn lại dùng để tạo ra điện.\n\nViệc này do hàng nghìn tế bào dẹt đảm nhiệm. Chúng vốn bắt nguồn từ tế bào cơ. Mỗi tế bào chỉ tạo ra một chút điện. Nhưng chúng xếp chồng thành những hàng dài, giống như pin trong đèn pin, nên điện áp được cộng dồn lại.\n\nCá chình điện dùng điện theo hai cách. Xung điện yếu giúp nó dò đường trong làn nước tối và đục, vì mắt nó rất kém. Xung điện mạnh dùng để săn mồi và tự vệ. Một loạt xung mạnh khiến mọi cơ của con cá ở gần co cứng cùng một lúc. Con cá đứng im như tượng, và cá chình điện hút nó vào miệng.",
+      "adult": "Suốt khoảng 250 năm, người ta cho rằng chỉ có một loài cá chình điện. Năm 2019, các nhà nghiên cứu so sánh 107 cá thể và tách nhóm này thành ba loài. Một trong các loài mới, mang tên nhà vật lý Volta (Electrophorus voltai), phóng ra điện áp 860 vôn, mức mạnh nhất từng đo được ở động vật.\n\nCách nó dùng nguồn điện ấy cũng bất ngờ không kém. Nhà sinh học Mỹ Kenneth Catania đã quay những cuộc săn mồi bằng máy quay tốc độ cao. Ông phát hiện rằng cú điện không tác động trực tiếp lên cơ của con mồi, mà kích hoạt các dây thần kinh điều khiển cơ. Nói cách khác, tín hiệu thần kinh của chính cá chình điện được khuếch đại lên nhiều lần rồi truyền qua nước vào cơ thể con vật khác. Một loạt xung nhanh khiến con mồi cứng đờ chỉ trong 3 đến 4 phần nghìn giây. Còn một cặp xung thì khiến con cá đang trốn co giật và tự để lộ chỗ nấp.\n\nNgười ta từng tin rằng cá chình điện chỉ săn mồi một mình. Nhưng tại một hồ nước ở vùng Amazon thuộc Brazil, các nhà khoa học quay được hơn 100 con thuộc loài Electrophorus voltai cùng lùa đàn cá nhỏ dồn lại thành một khối. Sau đó, tối đa mười con tiến lại gần và cùng phóng điện. Có những con cá nhỏ bắn hẳn lên khỏi mặt nước.",
+      "deep_dive": "Tế bào của cá chình điện là những viên pin sống. Lúc nghỉ, mỗi tế bào bơm các ion qua màng, tạo ra điện áp chưa đến một phần mười vôn. Khi dây thần kinh phát tín hiệu, các kênh ion chỉ mở ở một phía của tế bào, và natri ùa vào. Trong khoảnh khắc ấy, hai phía không còn triệt tiêu lẫn nhau nữa, và tế bào cộng điện áp nhỏ của mình vào điện áp của tế bào bên cạnh. Một con cá lớn có thể có khoảng 6.000 tế bào xếp thành một hàng. Mỗi xung chỉ kéo dài chừng hai phần nghìn giây, và cá có thể phóng vài trăm xung trong một giây.\n\nĐiện áp mới chỉ là một nửa câu chuyện. Nước ngọt dẫn điện kém, nên cá chình điện cần điện áp cao để đẩy dòng điện đi qua. Cá đuối điện sống ở biển mặn chỉ cần điện áp thấp hơn nhiều, nhưng dòng điện lại lớn hơn nhiều. Cá chình điện còn có cách tăng liều. Nó cuộn đuôi quanh con mồi, để con mồi nằm giữa hai đầu cơ thể mình, nơi điện trường mạnh nhất.\n\nNó thậm chí còn biết nhảy. Trong phòng thí nghiệm, khi có vật lớn tiến lại gần, cá chình điện vươn lên khỏi mặt nước và ép cằm vào vật đó. Trong không khí, dòng điện ít bị rò đi hơn, nên phần đi qua mục tiêu lớn hơn. Điều này phần nào ủng hộ một câu chuyện nổi tiếng từ năm 1800, khi nhà thám hiểm Alexander von Humboldt kể rằng cá chình điện đã tấn công đàn ngựa trong một cái ao.\n\nCó một câu hỏi đơn giản vẫn chưa có lời đáp chắc chắn: vì sao cá chình điện không tự làm mình bị điện giật? Kích thước có lẽ giúp ích, vì dòng điện trải ra trên một cơ thể lớn hơn con mồi rất nhiều. Một số protein có thể đã cách điện cho cơ quan phát điện, và mỗi xung lại rất ngắn. Nhưng đó mới là ý kiến, vẫn thiếu những thí nghiệm tốt để kiểm chứng. Cơ quan phát điện thứ ba cũng là một điều bí ẩn. Cá chình điện có ba cặp cơ quan như vậy, nhưng từ lâu người ta chỉ biết hai loại xung. Một loại xung cỡ trung bình được công bố năm 2021 đến nay vẫn chưa rõ dùng để làm gì."
+    }
+  },
+  "didYouKnow": {
+    "en": "Long before there were batteries for sale, people studied electric fish. Their stacked cells helped to inspire Alessandro Volta, who built the first battery around 1800.",
+    "vi": "Từ rất lâu trước khi có pin bán ở cửa hàng, người ta đã nghiên cứu các loài cá phát điện. Những tế bào xếp chồng của chúng góp phần gợi ý cho Alessandro Volta, người làm ra chiếc pin đầu tiên vào khoảng năm 1800."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "volt",
+        "vi": "vôn"
+      },
+      "meaning": {
+        "en": "A unit that tells how hard electricity is pushed.",
+        "vi": "Đơn vị cho biết điện được đẩy đi mạnh đến mức nào."
+      }
+    },
+    {
+      "term": {
+        "en": "prey",
+        "vi": "con mồi"
+      },
+      "meaning": {
+        "en": "An animal that is hunted and eaten by another animal.",
+        "vi": "Con vật bị con vật khác săn và ăn thịt."
+      }
+    },
+    {
+      "term": {
+        "en": "nerve",
+        "vi": "dây thần kinh"
+      },
+      "meaning": {
+        "en": "A living cable that carries signals through the body.",
+        "vi": "Sợi dây sống truyền tín hiệu đi khắp cơ thể."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What fills most of an electric eel's body?",
+        "vi": "Phần lớn cơ thể cá chình điện chứa gì?"
+      },
+      "choices": [
+        {
+          "en": "Living batteries",
+          "vi": "Những viên pin sống"
+        },
+        {
+          "en": "Bubbles of air",
+          "vi": "Những bong bóng khí"
+        },
+        {
+          "en": "Big, thick bones",
+          "vi": "Những khúc xương dày"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Thousands of special cells each make a little electricity. Together they make a strong shock.",
+        "vi": "Hàng nghìn tế bào đặc biệt, mỗi tế bào tạo ra một chút điện. Gộp lại, chúng tạo ra cú điện mạnh."
+      }
+    },
+    {
+      "question": {
+        "en": "What told the eel in the tank where the hidden fish was?",
+        "vi": "Trong bể, điều gì cho cá chình điện biết con cá trốn ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "A bright flash of light",
+          "vi": "Một tia sáng chói"
+        },
+        {
+          "en": "It felt the water move",
+          "vi": "Nó cảm thấy nước động"
+        },
+        {
+          "en": "The other eels pointed at it",
+          "vi": "Những con cá chình điện khác chỉ chỗ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Two quick shocks made the fish twitch. The eel could feel the tiny movement in the water.",
+        "vi": "Hai cú điện nhanh làm con cá giật mình. Cá chình điện cảm nhận được chuyển động nhỏ ấy trong nước."
+      }
+    }
+  ],
+  "related": [
+    "how-batteries-work",
+    "how-bats-see-with-sound",
+    "how-lightning-forms",
+    "how-muscles-get-strong"
+  ],
+  "sources": [
+    {
+      "title": "Frontiers: The Astonishing Behavior of Electric Eels",
+      "url": "https://www.frontiersin.org/articles/10.3389/fnint.2019.00023/full"
+    },
+    {
+      "title": "Smithsonian National Zoo: Electric eel",
+      "url": "https://nationalzoo.si.edu/animals/electric-eel"
+    },
+    {
+      "title": "Cornell University: Two new species of electric eel",
+      "url": "https://news.cornell.edu/index%2ephp/node/313316"
+    },
+    {
+      "title": "Live Science: Electric eels hunt in groups",
+      "url": "https://www.livescience.com/electric-eels-hunt-in-groups.html"
+    },
+    {
+      "title": "Inside Science: Electric eels leap from water",
+      "url": "https://www.aip.org/inside-science/electric-eels-leap-from-water-to-unload-more-powerful-zaps"
+    },
+    {
+      "title": "Scientific American: How do electric eels generate a voltage?",
+      "url": "https://www.scientificamerican.com/article/how-do-electric-eels-gene/"
+    },
+    {
+      "title": "Popular Science: Why don't electric eels electrocute themselves?",
+      "url": "https://www.popsci.com/why-dont-electric-eels-electrocute-themselves/"
+    },
+    {
+      "title": "Wikipedia: Electric eel",
+      "url": "https://en.wikipedia.org/wiki/Electric_eel"
+    }
+  ]
+}

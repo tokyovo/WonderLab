@@ -173,7 +173,7 @@ export const howVolcanoesErupt = defineTopic({
           question: "Why does magma form above a sinking plate?",
           choices: [
             "Friction alone turns the plate to liquid",
-            "Water from the plate lowers the melting temperature of the mantle",
+            "Water helps the hot mantle melt",
             "Sunlight heats the sea floor",
           ],
           correctIndex: 1,
@@ -279,7 +279,7 @@ export const howVolcanoesErupt = defineTopic({
           question: "Vì sao magma hình thành phía trên một mảng đang chìm?",
           choices: [
             "Chỉ riêng ma sát đã làm cả mảng hóa lỏng",
-            "Nước từ mảng chìm làm giảm nhiệt độ nóng chảy của lớp manti",
+            "Nước từ mảng chìm giúp lớp manti chảy ra",
             "Ánh nắng làm nóng đáy biển",
           ],
           correctIndex: 1,
