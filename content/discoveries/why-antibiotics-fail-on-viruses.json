@@ -1,0 +1,183 @@
+{
+  "slug": "why-antibiotics-fail-on-viruses",
+  "category": "nature",
+  "color": "berry",
+  "icon": "💊",
+  "title": {
+    "en": "Why Antibiotics Can't Stop a Virus",
+    "vi": "Vì sao kháng sinh không trị được virus"
+  },
+  "hook": {
+    "en": "Antibiotics can burst bacteria. A virus has nothing for them to break!",
+    "vi": "Kháng sinh làm vi khuẩn vỡ tung. Virus thì chẳng có gì để chúng phá!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Bacteria growing as pale dots on a round plate, with clear areas around small discs of antibiotic",
+      "vi": "Vi khuẩn mọc thành chấm nhạt trên đĩa tròn, quanh các khoanh giấy kháng sinh là vùng trống"
+    },
+    "credit": "Ajay Kumar Chaurasiya",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leuconostoc_antibiogram_result.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "You have a cold. What can an antibiotic do to the cold virus?",
+      "vi": "Em bị cảm lạnh. Kháng sinh làm được gì virus gây cảm?"
+    },
+    "choices": [
+      {
+        "en": "Make it fall asleep",
+        "vi": "Khiến nó ngủ thiếp đi"
+      },
+      {
+        "en": "Nothing at all",
+        "vi": "Không làm được gì"
+      },
+      {
+        "en": "Break its strong wall",
+        "vi": "Phá bức tường của nó"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Colds come from viruses, and antibiotics only work on bacteria. Your body beats the cold itself.",
+      "vi": "Cảm lạnh là do virus, còn kháng sinh chỉ có tác dụng với vi khuẩn. Cơ thể em tự đánh bại cơn cảm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Some germs are bacteria. Some germs are viruses. They are very different!\n\nBacteria are tiny living cells. Many have a strong wall around them. Some antibiotics spoil that wall. Pop! The bacteria burst.\n\nA virus has no such wall. It is much, much smaller. It is only a little packet with a plan inside. So the antibiotic finds nothing to break.\n\nThat is why antibiotics do not help with a cold. Your body fights the cold virus by itself. And a doctor knows when an antibiotic is needed.",
+      "explorer": "Imagine a key. It opens one kind of lock and no other. Antibiotics are a bit like that: they fit bacteria, but not viruses.\n\nBacteria are living cells. They eat, grow and split in two. Many are wrapped in a strong wall. Penicillin, a famous antibiotic, stops them from finishing that wall. Water rushes in, and they burst! Other antibiotics jam the tiny machines with which bacteria build their parts.\n\nA virus has neither a wall like this nor machines of its own. It is just a set of building plans in a protein coat. It slips into one of your cells and uses the machines there. The antibiotic has nothing to grab.\n\nSo antibiotics do nothing against colds and flu, which are caused by viruses. Using them anyway can even do harm: the bacteria that can survive them are the ones left to multiply. That is why doctors decide when they are needed.",
+      "adult": "\"Antibiotic\" means something like \"against life\". The word was first used in today's sense in 1942, by the microbiologist Selman Waksman and his colleagues. It already contains the reason why these drugs fail against viruses: they attack processes of life that a virus does not have.\n\nPenicillin blocks the last step in building the bacterial cell wall. The wall grows weak, water flows in, and the cell bursts. Other antibiotics target the ribosomes, the protein factories of the bacterium. These are built differently from ours, so the drug can hit the germ and largely spare the person.\n\nA virus offers no such target. It consists of genetic material in a protein coat, sometimes with an outer envelope. It does not build anything itself. It lets the cells it infects do the work, with human ribosomes, which antibiotics are meant to leave alone.\n\nThere are drugs against some viruses. But each has to be aimed at a particular part of a particular virus, so a single remedy for everything does not exist.\n\nUsing antibiotics when they cannot help has a price. It favors bacteria that can withstand them. According to the World Health Organization, about one in six bacterial infections confirmed in laboratories worldwide in 2023 was resistant to antibiotic treatment. For colds, flu and most coughs, the British health service says plainly: antibiotics do not work.",
+      "deep_dive": "Good medicines depend on a difference. They must hit something that the germ needs and that we either lack or have in another form. With bacteria, there is plenty of choice. Their wall is made of peptidoglycan, a mesh of sugars and short protein chains that human cells do not have. Their ribosomes are smaller than ours and shaped differently. This is why there are many groups of antibiotics, each with its own point of attack.\n\nWith viruses, the search is harder. While they multiply, they are hidden inside our own cells and use our equipment. Whoever simply shut that down would harm the patient. Developers of antiviral drugs therefore look for the few proteins that the virus brings along itself, and choose those that resemble human ones as little as possible. Some drugs imitate building blocks of genetic material. The virus builds them in, and the copying stops.\n\nEven among bacteria, no antibiotic hits everything. Some species have an extra outer membrane that keeps many substances out. The photo shows how laboratories find out what works. Bacteria grow on a plate, and small paper discs soaked in antibiotics are laid on top. Where a clear ring stays free, the drug has stopped them.\n\nThen there is a remarkable twist. Some viruses attack bacteria. They are called bacteriophages, or phages for short, and so many exist that they are thought to outnumber all other life forms together. Physicians tried them as a treatment as early as the 1920s. When antibiotics arrived, which were easier to make and store, phages were largely forgotten in the West, while Georgia and Russia went on using them. Today, resistant bacteria have revived the interest. Phages are picky, however: each kind infects only certain bacteria. An early controlled trial, published in 2009, showed that they were safe, but not that they helped. So the question is still open, and it is being tested further."
+    },
+    "vi": {
+      "kids": "Có loại vi trùng là vi khuẩn. Có loại vi trùng là virus. Chúng khác nhau nhiều lắm!\n\nVi khuẩn là những tế bào sống bé xíu. Nhiều con có một bức tường chắc chắn bao quanh. Một số thuốc kháng sinh làm hỏng bức tường ấy. Bụp! Vi khuẩn vỡ tung.\n\nVirus thì không có bức tường như thế. Nó nhỏ hơn rất, rất nhiều. Nó chỉ là một gói nhỏ xíu, bên trong có một bản kế hoạch. Thế nên kháng sinh chẳng tìm thấy gì để phá.\n\nVì vậy, kháng sinh không giúp được gì khi em bị cảm lạnh. Cơ thể em tự chống lại virus cảm. Còn khi nào cần kháng sinh thì bác sĩ là người biết rõ.",
+      "explorer": "Hãy tưởng tượng một chiếc chìa khóa. Nó chỉ mở được một loại ổ khóa, không mở được loại khác. Thuốc kháng sinh cũng hơi giống vậy: chúng khớp với vi khuẩn, nhưng không khớp với virus.\n\nVi khuẩn là những tế bào sống. Chúng ăn, lớn lên và tách làm đôi. Nhiều con được bọc trong một bức tường chắc chắn. Penicillin, một loại kháng sinh nổi tiếng, khiến chúng không xây xong được bức tường ấy. Nước ùa vào, và chúng vỡ tung! Những loại kháng sinh khác làm kẹt các cỗ máy tí hon mà vi khuẩn dùng để tạo ra các bộ phận của mình.\n\nVirus không có bức tường như thế, cũng không có cỗ máy nào của riêng mình. Nó chỉ là một bộ bản vẽ nằm trong lớp vỏ protein. Nó lẻn vào tế bào của em và dùng những cỗ máy ở đó. Kháng sinh chẳng có gì để bám vào.\n\nVì thế, kháng sinh không có tác dụng với cảm lạnh và cúm, những bệnh do virus gây ra. Cứ dùng thì còn có thể gây hại: những vi khuẩn chịu được thuốc sẽ sống sót và sinh sôi. Cho nên bác sĩ mới là người quyết định khi nào cần dùng.",
+      "adult": "Từ \"antibiotic\" (kháng sinh) có nghĩa gần như là \"chống lại sự sống\". Năm 1942, nhà vi sinh vật học Selman Waksman cùng các cộng sự lần đầu dùng từ này theo nghĩa ngày nay. Ngay trong cái tên đã có lý do vì sao thuốc này thất bại trước virus: chúng tấn công những quá trình sống mà virus không hề có.\n\nPenicillin chặn bước cuối cùng trong việc xây thành tế bào của vi khuẩn. Thành yếu đi, nước tràn vào và tế bào vỡ ra. Các loại kháng sinh khác nhắm vào ribôxôm, tức nhà máy sản xuất protein của vi khuẩn. Ribôxôm của vi khuẩn có cấu tạo khác của người, nhờ vậy thuốc có thể đánh trúng mầm bệnh mà phần lớn không động đến cơ thể người bệnh.\n\nVirus không cho kháng sinh một mục tiêu nào như thế. Nó gồm vật chất di truyền nằm trong vỏ protein, đôi khi có thêm lớp màng bọc bên ngoài. Tự nó không tạo ra được gì. Nó bắt các tế bào bị nhiễm làm việc thay mình, bằng chính ribôxôm của người, thứ mà kháng sinh vốn phải chừa ra.\n\nCó những loại thuốc chống được một số virus. Nhưng mỗi thuốc phải nhắm vào một bộ phận nhất định của một loại virus nhất định, nên không có thứ thuốc nào trị được tất cả.\n\nDùng kháng sinh khi chúng không thể giúp ích là phải trả giá. Việc đó tạo lợi thế cho những vi khuẩn chịu được thuốc. Theo Tổ chức Y tế Thế giới, trong số các ca nhiễm khuẩn được phòng xét nghiệm trên toàn cầu xác nhận năm 2023, cứ khoảng sáu ca thì có một ca kháng thuốc kháng sinh. Với cảm lạnh, cúm và phần lớn các cơn ho, cơ quan y tế Anh nói rất rõ: kháng sinh không có tác dụng.",
+      "deep_dive": "Một loại thuốc tốt dựa vào sự khác biệt. Nó phải đánh trúng thứ mà mầm bệnh cần, còn chúng ta thì không có hoặc có ở dạng khác. Với vi khuẩn, có rất nhiều lựa chọn. Thành tế bào của chúng làm từ peptidoglycan, một tấm lưới gồm các phân tử đường và những chuỗi protein ngắn mà tế bào người không có. Ribôxôm của chúng nhỏ hơn và có hình dạng khác của ta. Vì thế mới có nhiều nhóm kháng sinh, mỗi nhóm có một điểm tấn công riêng.\n\nVới virus, việc tìm kiếm khó hơn. Khi nhân lên, chúng ẩn bên trong tế bào của chính ta và dùng trang bị của ta. Nếu cứ thế làm ngừng hoạt động của những trang bị ấy thì người bệnh sẽ bị hại. Do đó, những người phát triển thuốc kháng virus tìm một số ít protein mà virus tự mang theo, rồi chọn loại nào ít giống protein của người nhất. Có loại thuốc giả làm viên gạch xây nên vật chất di truyền. Virus lắp nhầm chúng vào, và việc sao chép dừng lại.\n\nNgay cả với vi khuẩn, cũng không loại kháng sinh nào diệt được tất cả. Một số loài có thêm lớp màng ngoài, ngăn được nhiều chất. Bức ảnh cho thấy phòng xét nghiệm tìm ra thuốc nào có tác dụng bằng cách nào. Người ta cho vi khuẩn mọc trên đĩa rồi đặt lên đó những khoanh giấy nhỏ tẩm kháng sinh. Nơi nào còn lại một vòng trống trong suốt, nơi đó thuốc đã chặn được vi khuẩn.\n\nVà đây là một điều trớ trêu thú vị. Có những virus lại tấn công vi khuẩn. Chúng được gọi là thể thực khuẩn, hay phage, và nhiều đến mức người ta cho rằng chúng đông hơn mọi dạng sống khác cộng lại. Từ những năm 1920, các thầy thuốc đã thử dùng chúng để chữa bệnh. Khi kháng sinh ra đời, vừa dễ sản xuất vừa dễ bảo quản hơn, phương Tây gần như quên lãng phage, còn Gruzia và Nga vẫn tiếp tục dùng. Ngày nay, vi khuẩn kháng thuốc khiến người ta quan tâm trở lại. Tuy nhiên, phage rất kén chọn: mỗi loại chỉ xâm nhập một số vi khuẩn nhất định. Một thử nghiệm có đối chứng công bố năm 2009 cho thấy chúng an toàn, nhưng chưa cho thấy chúng giúp ích. Câu hỏi vẫn còn bỏ ngỏ và đang được thử nghiệm tiếp."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some viruses attack bacteria! They are called phages, and people are testing whether they can help doctors.",
+    "vi": "Có những virus tấn công vi khuẩn! Chúng tên là phage, và người ta đang thử xem chúng có giúp được bác sĩ không."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Tiny living cells. Some can make us sick.",
+        "vi": "Tế bào sống bé xíu. Một số có thể làm ta ốm."
+      }
+    },
+    {
+      "term": {
+        "en": "virus",
+        "vi": "virus"
+      },
+      "meaning": {
+        "en": "A tiny packet that makes cells copy it.",
+        "vi": "Gói bé xíu khiến tế bào sao chép nó."
+      }
+    },
+    {
+      "term": {
+        "en": "antibiotic",
+        "vi": "kháng sinh"
+      },
+      "meaning": {
+        "en": "A medicine that works against bacteria.",
+        "vi": "Thuốc có tác dụng chống vi khuẩn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do many bacteria have around them?",
+        "vi": "Quanh nhiều vi khuẩn có gì?"
+      },
+      "choices": [
+        {
+          "en": "A strong wall",
+          "vi": "Bức tường chắc"
+        },
+        {
+          "en": "A fluffy coat",
+          "vi": "Lớp áo lông xù"
+        },
+        {
+          "en": "A ring of water",
+          "vi": "Vòng nước tròn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Some antibiotics break this wall. A virus does not have one.",
+        "vi": "Một số kháng sinh phá được bức tường này. Virus thì không có."
+      }
+    },
+    {
+      "question": {
+        "en": "What do the viruses called phages attack?",
+        "vi": "Những virus tên là phage tấn công gì?"
+      },
+      "choices": [
+        {
+          "en": "Stones",
+          "vi": "Hòn đá"
+        },
+        {
+          "en": "Clouds",
+          "vi": "Đám mây"
+        },
+        {
+          "en": "Bacteria",
+          "vi": "Vi khuẩn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Even bacteria can catch a virus!",
+        "vi": "Ngay cả vi khuẩn cũng có thể bị nhiễm virus!"
+      }
+    }
+  ],
+  "related": [
+    "how-viruses-copy-themselves",
+    "how-antibiotics-work",
+    "how-colds-spread",
+    "how-germs-spread"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Antibiotics",
+      "url": "https://www.nhs.uk/conditions/antibiotics/"
+    },
+    {
+      "title": "World Health Organization: Antimicrobial resistance",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+    },
+    {
+      "title": "National Human Genome Research Institute: Virus",
+      "url": "https://www.genome.gov/genetics-glossary/Virus"
+    },
+    {
+      "title": "Wikipedia: Penicillin",
+      "url": "https://en.wikipedia.org/wiki/Penicillin"
+    },
+    {
+      "title": "Wikipedia: Antiviral drug",
+      "url": "https://en.wikipedia.org/wiki/Antiviral_drug"
+    },
+    {
+      "title": "Wikipedia: Bacteriophage",
+      "url": "https://en.wikipedia.org/wiki/Bacteriophage"
+    }
+  ]
+}
