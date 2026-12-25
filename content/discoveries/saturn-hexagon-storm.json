@@ -1,0 +1,183 @@
+{
+  "slug": "saturn-hexagon-storm",
+  "category": "space",
+  "color": "sky",
+  "icon": "🌀",
+  "title": {
+    "en": "Saturn's Six-Sided Storm",
+    "vi": "Cơn bão sáu cạnh trên Sao Thổ"
+  },
+  "hook": {
+    "en": "The wind on Saturn draws a shape with six sides, bigger than our whole planet.",
+    "vi": "Gió trên Sao Thổ vẽ ra một hình sáu cạnh, to hơn cả hành tinh của chúng ta."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Saturn's north pole from above: clouds forming a huge six-sided shape with a swirling storm at its center",
+      "vi": "Cực bắc Sao Thổ nhìn từ trên cao: mây tạo thành hình sáu cạnh khổng lồ, chính giữa có cơn bão đang xoáy"
+    },
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA17122"
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists managed to make a six-sided flow like this one in a laboratory. What did they use?",
+      "vi": "Các nhà khoa học đã tạo được một dòng chảy sáu cạnh như thế trong phòng thí nghiệm. Họ dùng gì?"
+    },
+    "choices": [
+      {
+        "en": "A box with six walls",
+        "vi": "Một cái hộp có sáu vách"
+      },
+      {
+        "en": "A spinning tank of water",
+        "vi": "Một bể nước quay tròn"
+      },
+      {
+        "en": "Six very strong fans",
+        "vi": "Sáu cái quạt thật mạnh"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The tank was round! One part of it turned faster than the rest, and the water bent into a shape with six sides by itself.",
+      "vi": "Bể nước có hình tròn! Một phần của bể quay nhanh hơn phần còn lại, thế là dòng nước tự uốn thành hình sáu cạnh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at the top of the planet Saturn. The clouds make a giant shape with six sides. It is called a hexagon.\n\nNobody built it. It is made by wind! The wind races around and around the north pole. In the middle spins a big storm.\n\nThe hexagon is so wide that two Earths could sit side by side inside it.\n\nStorms on our planet blow away after some days. This shape has been there every time we have looked, for more than 40 years.",
+      "explorer": "The hexagon was found in pictures from the two Voyager spacecraft, which flew past Saturn in 1980 and 1981. When the spacecraft Cassini arrived many years later, the shape was still there.\n\nIt is about 30,000 kilometers across. Each of its sides is longer than the Earth is wide. Its edge is a jet stream, a narrow river of fast wind. The wind there blows at about 320 kilometers per hour.\n\nSaturn has no solid ground, no mountains and no coasts that could break up the wind. That may help the pattern to last.\n\nIt does change its color, though. Between 2012 and 2016 the inside turned from bluish to golden. Spring had brought sunlight to the pole after a long winter, and the sunlight probably made a haze high in the air.",
+      "adult": "How can wind make corners? A jet stream does not have to run in a perfect circle. It can swing a little north and a little south as it goes, like a river winding through a plain. If exactly six of these swings fit around the pole, we see a shape with six sides.\n\nResearchers at Oxford tested this idea with water. They used a round tank in which one part turned faster than the rest. Where fast water met slow water, waves appeared. Often there were six of them, and a neat hexagon took shape. With other speeds they got ovals, triangles and shapes with up to eight sides.\n\nSo a hexagon needs no secret builder, only a sharp difference in speed. Whether the real one works in the same way is still being studied, because a tank is not a planet.\n\nIn 2026 came a new surprise. Pictures from the Hubble telescope showed that a shape with ten sides had formed around Saturn's south pole. The first signs of it go back to 2023. For the first time, scientists can watch such a giant pattern while it grows.",
+      "deep_dive": "The hexagon sits at about 78 degrees north, where Saturn has a narrow jet stream. Within a short distance the wind changes from slow to fast. Such a steep change is unstable: small ripples grow into waves. Calculations show that around this jet the wave with six crests is the likely one, and that it should hardly move compared with the turning of the planet. That fits what is seen.\n\nThe big open question is how deep it goes. In one view the hexagon is a shallow feature of the weather layer, only some hundreds of kilometers deep. In another it reaches down thousands of kilometers. In 2020 two researchers at Harvard simulated gas rising and sinking far below the clouds. Big storms formed by themselves and pinched a jet between them until it had corners. Their model covers only the outer tenth or so of the planet, so it shows a possible way, not the final answer.\n\nThe shape also reaches upward. In 2018 a team using Cassini's heat measurements reported a six-sided edge in the stratosphere, high above the clouds. It appeared as the northern summer was coming, around a growing pool of warm air. Nobody had expected to see the hexagon at that height.\n\nThe south gives scientists something to compare. For decades they looked for a partner to the hexagon there and found none. The ten-sided wave that was announced in 2026 lies closer to the equator, near 63 degrees south, and it seems to be getting stronger. Will it settle down and last for decades, like its northern relative, or fade away? Hubble and the Webb telescope will keep watching. The answer may show what a storm needs in order to hold its shape."
+    },
+    "vi": {
+      "kids": "Hãy nhìn lên đỉnh Sao Thổ. Mây ở đó tạo thành một hình khổng lồ có sáu cạnh, gọi là hình lục giác.\n\nKhông ai xây nó cả. Chính gió đã tạo ra nó! Gió lao vun vút, hết vòng này đến vòng khác quanh cực bắc. Ở giữa có một cơn bão lớn đang xoáy.\n\nHình lục giác này rộng đến mức đặt được hai Trái Đất cạnh nhau ở bên trong.\n\nBão trên hành tinh của ta chỉ vài ngày là tan. Còn hình này thì suốt hơn 40 năm, lần nào nhìn ta cũng thấy.",
+      "explorer": "Hình lục giác được phát hiện trong ảnh của hai tàu Voyager, bay ngang Sao Thổ năm 1980 và 1981. Nhiều năm sau, khi tàu vũ trụ Cassini đến nơi, nó vẫn còn đó.\n\nNó rộng khoảng 30.000 kilômét. Mỗi cạnh còn dài hơn cả bề ngang Trái Đất. Đường viền của nó là một dòng tia, tức là một \"con sông\" gió hẹp và rất nhanh. Gió ở đó thổi khoảng 320 kilômét một giờ.\n\nSao Thổ không có mặt đất rắn, không có núi hay bờ biển để cản gió. Có lẽ nhờ vậy mà hình này giữ được lâu.\n\nTuy thế, màu của nó có thay đổi. Từ năm 2012 đến 2016, phần bên trong chuyển từ hơi xanh sang vàng óng. Mùa xuân mang ánh nắng trở lại vùng cực sau mùa đông dài, và có lẽ nắng đã tạo ra một lớp sương mù trên cao.",
+      "adult": "Gió làm sao tạo ra được góc? Dòng tia không nhất thiết phải chạy thành vòng tròn hoàn hảo. Nó có thể lượn lên phía bắc một chút rồi xuống phía nam một chút, như con sông uốn khúc qua đồng bằng. Nếu có đúng sáu khúc lượn vừa khít quanh cực, ta sẽ thấy một hình sáu cạnh.\n\nCác nhà nghiên cứu ở Đại học Oxford đã thử ý tưởng này bằng nước. Họ dùng một bể tròn, trong đó một phần quay nhanh hơn phần còn lại. Ở chỗ nước nhanh gặp nước chậm, sóng xuất hiện. Thường thì có sáu con sóng, và một hình lục giác gọn gàng hiện ra. Khi đổi tốc độ, họ được hình bầu dục, hình tam giác và cả những hình có tới tám cạnh.\n\nVậy là hình lục giác chẳng cần ai bí mật xây dựng, chỉ cần tốc độ chênh lệch rõ rệt. Hình thật trên Sao Thổ có hoạt động đúng như thế không thì vẫn đang được nghiên cứu, vì cái bể không phải là một hành tinh.\n\nNăm 2026 lại có một bất ngờ mới. Ảnh của kính thiên văn Hubble cho thấy một hình mười cạnh đã xuất hiện quanh cực nam Sao Thổ. Dấu vết đầu tiên của nó có từ năm 2023. Đây là lần đầu tiên các nhà khoa học được theo dõi một hình khổng lồ như vậy ngay trong lúc nó lớn lên.",
+      "deep_dive": "Hình lục giác nằm ở khoảng 78 độ vĩ bắc, nơi Sao Thổ có một dòng tia hẹp. Chỉ trong một quãng ngắn, gió đổi từ chậm sang nhanh. Sự thay đổi đột ngột như thế không ổn định: những gợn nhỏ lớn dần thành sóng. Tính toán cho thấy quanh dòng tia này, dạng sóng có sáu đỉnh là dễ xảy ra nhất, và nó gần như đứng yên so với chuyển động tự quay của hành tinh. Điều đó khớp với những gì quan sát được.\n\nCâu hỏi lớn còn bỏ ngỏ là nó sâu đến đâu. Có ý kiến cho rằng hình lục giác chỉ là hiện tượng nông trong tầng thời tiết, chỉ sâu vài trăm kilômét. Ý kiến khác lại cho rằng nó ăn sâu hàng nghìn kilômét. Năm 2020, hai nhà nghiên cứu ở Đại học Harvard mô phỏng khí dâng lên và chìm xuống ở rất sâu dưới các tầng mây. Những cơn bão lớn tự hình thành và ép dòng tia ở giữa cho đến khi nó có góc. Mô hình của họ chỉ gồm khoảng một phần mười phía ngoài của hành tinh, nên nó chỉ cho thấy một khả năng, chưa phải câu trả lời cuối cùng.\n\nHình này còn vươn lên cao. Năm 2018, một nhóm dùng số đo nhiệt của tàu Cassini báo cáo rằng có một đường viền sáu cạnh ở tầng bình lưu, cao hơn hẳn các tầng mây. Nó xuất hiện khi mùa hè phương bắc sắp đến, bao quanh một vùng không khí ấm đang lớn dần. Không ai ngờ lại thấy hình lục giác ở độ cao ấy.\n\nCực nam cho các nhà khoa học một thứ để so sánh. Suốt nhiều thập kỷ, họ tìm ở đó một hình tương tự mà không thấy. Con sóng mười cạnh được công bố năm 2026 nằm gần xích đạo hơn, ở khoảng 63 độ vĩ nam, và dường như đang mạnh lên. Liệu nó sẽ ổn định và kéo dài hàng chục năm như người họ hàng phương bắc, hay sẽ tan biến? Kính Hubble và kính Webb sẽ tiếp tục theo dõi. Câu trả lời có thể cho biết một cơn bão cần gì để giữ được hình dạng của mình."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 2026 scientists announced that a shape with ten sides had appeared around Saturn's other pole!",
+    "vi": "Năm 2026, các nhà khoa học công bố rằng một hình mười cạnh đã xuất hiện quanh cực bên kia của Sao Thổ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hexagon",
+        "vi": "hình lục giác"
+      },
+      "meaning": {
+        "en": "A shape with six sides, like a cell in a honeycomb.",
+        "vi": "Hình có sáu cạnh, giống một ô trong tổ ong."
+      }
+    },
+    {
+      "term": {
+        "en": "pole",
+        "vi": "cực"
+      },
+      "meaning": {
+        "en": "The top or bottom point of a spinning planet.",
+        "vi": "Điểm trên cùng hoặc dưới cùng của một hành tinh đang quay."
+      }
+    },
+    {
+      "term": {
+        "en": "jet stream",
+        "vi": "dòng tia"
+      },
+      "meaning": {
+        "en": "A narrow band of very fast wind high in the air.",
+        "vi": "Dải gió hẹp thổi rất nhanh ở trên cao."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes the giant hexagon on Saturn?",
+        "vi": "Cái gì tạo ra hình lục giác khổng lồ trên Sao Thổ?"
+      },
+      "choices": [
+        {
+          "en": "A ring of mountains",
+          "vi": "Một vòng núi"
+        },
+        {
+          "en": "Walls built long ago",
+          "vi": "Những bức tường xây từ xưa"
+        },
+        {
+          "en": "Wind racing around the pole",
+          "vi": "Gió lao quanh cực"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The wind blows around and around the north pole, and the clouds show its path.",
+        "vi": "Gió thổi hết vòng này đến vòng khác quanh cực bắc, và mây cho ta thấy đường đi của nó."
+      }
+    },
+    {
+      "question": {
+        "en": "What appeared around Saturn's other pole?",
+        "vi": "Cái gì đã xuất hiện quanh cực bên kia của Sao Thổ?"
+      },
+      "choices": [
+        {
+          "en": "A shape with ten sides",
+          "vi": "Một hình mười cạnh"
+        },
+        {
+          "en": "A second hexagon",
+          "vi": "Một hình lục giác thứ hai"
+        },
+        {
+          "en": "A perfect square",
+          "vi": "Một hình vuông hoàn hảo"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Hubble saw a ten-sided shape in the clouds there. The first signs of it are from 2023.",
+        "vi": "Kính Hubble thấy một hình mười cạnh trong mây ở đó. Dấu vết đầu tiên của nó có từ năm 2023."
+      }
+    }
+  ],
+  "related": [
+    "why-jupiter-has-a-giant-storm",
+    "saturn-would-float",
+    "why-saturn-has-flat-rings",
+    "how-typhoons-form"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Saturn Facts",
+      "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    {
+      "title": "NASA: Hubble tracks new decagon encircling Saturn's south pole (2026)",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-tracks-new-decagon-encircling-saturns-south-pole/"
+    },
+    {
+      "title": "The Planetary Society: Saturn's hexagon recreated in the laboratory",
+      "url": "https://www.planetary.org/articles/2471"
+    },
+    {
+      "title": "Harvard Gazette: A 3D model of the hexagon storm on Saturn (2020)",
+      "url": "https://news.harvard.edu/gazette/story/2020/10/3d-model-seeks-to-explain-mysterious-hexagon-storm-on-saturn/"
+    },
+    {
+      "title": "Fletcher and others: A hexagon in Saturn's northern stratosphere (2018)",
+      "url": "https://arxiv.org/abs/1809.00572"
+    },
+    {
+      "title": "Wikipedia: Saturn's hexagon",
+      "url": "https://en.wikipedia.org/wiki/Saturn%27s_hexagon"
+    }
+  ]
+}
