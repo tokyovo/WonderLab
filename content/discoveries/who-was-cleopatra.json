@@ -23,8 +23,8 @@
   },
   "guess": {
     "question": {
-      "en": "An old writer says Queen Cleopatra learned to do something that most rulers in her family never bothered with. What?",
-      "vi": "Một người viết sách thời xưa kể rằng Cleopatra học được một điều mà phần lớn các vua trước trong dòng họ chẳng buồn học. Điều gì?"
+      "en": "What could Queen Cleopatra do that the kings and queens of her family before her did not?",
+      "vi": "Nữ hoàng Cleopatra làm được điều gì mà các vua trước trong dòng họ không làm?"
     },
     "choices": [
       {
@@ -42,19 +42,19 @@
     ],
     "correct": 1,
     "why": {
-      "en": "Her family came from Greece and spoke Greek. The writer Plutarch says that most of them hardly tried to learn Egyptian.",
-      "vi": "Dòng họ bà gốc Hy Lạp và nói tiếng Hy Lạp. Plutarchus kể rằng phần lớn họ chẳng mấy khi chịu học tiếng Ai Cập."
+      "en": "Her family came from Greece and spoke Greek. As far as we know, she was the first of them to learn Egyptian.",
+      "vi": "Dòng họ bà gốc Hy Lạp và nói tiếng Hy Lạp. Theo những gì ta biết, bà là người đầu tiên trong số đó học tiếng Ai Cập."
     }
   },
   "body": {
     "en": {
-      "kids": "Cleopatra was a queen of Egypt about 2,000 years ago. The pyramids were already very old then!\n\nHer family had come from Greece. They ruled Egypt for almost 300 years and spoke Greek. An old writer tells us that Cleopatra learned Egyptian too, and many other languages. So she could talk with all kinds of visitors.\n\nMovies show her as a great beauty. But the same writer says that the best thing about her was the way she talked. She was clever and quick with words.",
+      "kids": "Cleopatra was a queen of Egypt about 2,000 years ago. The pyramids were already very old then!\n\nHer family had come from Greece. They ruled Egypt for almost 300 years but did not learn to speak Egyptian. Cleopatra did! She spoke many languages, so she could talk with all kinds of visitors.\n\nMovies show her as a great beauty. But old writers said that the best thing about her was the way she talked. She was clever and quick with words.",
       "explorer": "Cleopatra VII was born around 69 BC in Alexandria, a big harbor city in Egypt. She came from the Ptolemies, a family founded by a general of Alexander the Great. At about 18 she became ruler, together with her little brother. Soon the two were at war.\n\nShe needed a strong friend, and Rome was the greatest power around. The Roman leader Julius Caesar helped her win back the throne. Later she joined forces with another Roman, Mark Antony.\n\nAs queen she handled taxes, food supplies and ships. In a time of hunger, she ordered grain to be given out from the royal stores.\n\nIn 31 BC, Antony and Cleopatra lost a sea battle against their rival Octavian. She died the next year, and Egypt became part of the Roman Empire. Nobody knows today where her tomb is.",
       "adult": "Most of what we read about Cleopatra was written by the winning side. Octavian, who later became the emperor Augustus, needed to explain a war against his fellow Roman Mark Antony. It was easier to blame a foreign queen. She was accused of witchcraft and of turning Antony's head. Such gossip still colors films and novels.\n\nOther evidence shows a working ruler. She governed for 21 years, managed famine and debt, commanded a fleet, and issued coins in her own name. A royal papyrus of 33 BC, granting a tax privilege, may carry a word in her own handwriting: \"Make it happen.\"\n\nWhat did she look like? Her coins show a strong nose and chin, but coins were political messages, not photographs. Plutarch, who wrote more than a century later, said that her beauty was not beyond compare, while her conversation was captivating. Her father's line was largely Macedonian Greek. Who her mother was is uncertain, so parts of her ancestry are open.\n\nHer death in 30 BC, at 39, is unclear as well. The snake of the paintings is only one of several ancient versions. Her own doctor did not mention one, and many modern historians doubt the story.",
       "deep_dive": "Cleopatra inherited a kingdom in trouble. Her father owed Rome huge sums, a drought brought hunger early in her reign, and Roman power was growing on every side. Her answer was to choose partners among the Romans. With Caesar's help she defeated her brother Ptolemy XIII. With Antony she gained new lands around the eastern Mediterranean. For Egyptians she appeared as the goddess Isis. For Greeks she was a Hellenistic queen. She had a son with Caesar, by her own account, and three children with Antony.\n\nSources need care. Plutarch, our fullest one, drew on people close to the events, but he was writing a life of Antony, not of her. Films like to roll her up in a carpet to meet Caesar. In Plutarch it is a sack for bedding, and the historian Cassius Dio tells the meeting without any sack at all. The bath in milk seems to belong to a different woman, the Roman empress Poppaea, and to have been moved to Cleopatra by the film world.\n\nThe search for her tomb goes on. Kathleen Martínez has dug for two decades at Taposiris Magna, about 50 kilometers west of Alexandria, and in 2025 her team announced a sunken port off the coast. It is a real find, but it is not a tomb. Most specialists asked by Live Science expect the grave to have been in Alexandria itself, where parts of the ancient city, including the palace, now lie under water.\n\nAfter her death, Octavian had Caesarion killed, for he saw him as a rival. She is remembered as the last active pharaoh of her line. Yet the family did not vanish. Her daughter Cleopatra Selene became queen of Mauretania in North Africa, and brought scholars and artists from Alexandria to her court."
     },
     "vi": {
-      "kids": "Cleopatra là nữ hoàng Ai Cập cách đây khoảng 2.000 năm. Khi ấy các kim tự tháp đã rất cổ rồi!\n\nDòng họ của bà đến từ Hy Lạp. Họ trị vì Ai Cập gần 300 năm và nói tiếng Hy Lạp. Một người viết sách thời xưa kể rằng Cleopatra học cả tiếng Ai Cập và nhiều thứ tiếng khác. Nhờ vậy bà trò chuyện được với đủ loại khách.\n\nPhim ảnh cho thấy bà rất đẹp. Nhưng chính người ấy kể rằng điều hay nhất ở bà là cách nói chuyện. Bà thông minh và nhanh trí.",
+      "kids": "Cleopatra là nữ hoàng Ai Cập cách đây khoảng 2.000 năm. Khi ấy các kim tự tháp đã rất cổ rồi!\n\nDòng họ của bà đến từ Hy Lạp. Họ trị vì Ai Cập gần 300 năm mà không học nói tiếng Ai Cập. Cleopatra thì có học! Bà nói được nhiều thứ tiếng, nên trò chuyện được với đủ loại khách.\n\nPhim ảnh cho thấy bà rất đẹp. Nhưng người viết sách thời xưa kể rằng điều hay nhất ở bà là cách nói chuyện. Bà thông minh và nhanh trí.",
       "explorer": "Cleopatra VII sinh khoảng năm 69 trước Công nguyên ở Alexandria, một thành phố cảng lớn của Ai Cập. Bà thuộc dòng họ Ptolemaios, do một vị tướng của Alexandros Đại đế lập nên. Khoảng 18 tuổi, bà lên ngôi cùng với em trai nhỏ. Chẳng bao lâu hai chị em đánh nhau.\n\nBà cần một người bạn mạnh, mà La Mã là thế lực lớn nhất quanh đó. Nhà lãnh đạo La Mã Julius Caesar giúp bà giành lại ngai vàng. Về sau bà liên minh với một người La Mã khác là Marcus Antonius.\n\nLà nữ hoàng, bà lo chuyện thuế, lương thực và tàu thuyền. Khi có nạn đói, bà ra lệnh phát thóc lúa từ kho hoàng gia.\n\nNăm 31 trước Công nguyên, Antonius và Cleopatra thua một trận thủy chiến trước đối thủ Octavianus. Năm sau bà mất, và Ai Cập trở thành một phần của Đế quốc La Mã. Đến nay không ai biết mộ bà ở đâu.",
       "adult": "Phần lớn những gì ta đọc về Cleopatra do phe thắng trận viết ra. Octavianus, về sau là hoàng đế Augustus, cần giải thích cuộc chiến với một người La Mã như mình là Marcus Antonius. Đổ lỗi cho một nữ hoàng ngoại quốc thì dễ hơn. Bà bị cáo buộc dùng bùa phép và làm Antonius mê muội. Những lời đồn ấy đến nay vẫn in dấu trong phim và tiểu thuyết.\n\nBằng chứng khác cho thấy một nhà cai trị thực thụ. Bà trị vì 21 năm, xoay xở với nạn đói và nợ nần, chỉ huy hạm đội và phát hành tiền xu mang tên mình. Một văn bản papyrus hoàng gia năm 33 trước Công nguyên, ban đặc quyền miễn thuế, có thể mang chính nét chữ của bà: \"Hãy thực hiện điều này.\"\n\nBà trông thế nào? Tiền xu cho thấy chiếc mũi và cằm rõ nét, nhưng tiền xu là thông điệp chính trị chứ không phải ảnh chụp. Plutarchus, viết hơn một thế kỷ sau, nói nhan sắc của bà không đến mức không ai sánh bằng, còn cách trò chuyện thì cuốn hút. Họ nội của bà phần lớn là người Hy Lạp vùng Macedonia. Mẹ bà là ai thì chưa chắc chắn, nên một phần nguồn gốc của bà vẫn để ngỏ.\n\nCái chết của bà năm 30 trước Công nguyên, ở tuổi 39, cũng không rõ ràng. Con rắn trong các bức tranh chỉ là một trong nhiều lời kể cổ. Thầy thuốc riêng của bà không nhắc đến nó, và nhiều sử gia hiện đại nghi ngờ câu chuyện này.",
       "deep_dive": "Cleopatra thừa kế một vương quốc đang gặp khó. Vua cha nợ La Mã những khoản khổng lồ, hạn hán gây đói kém ngay đầu triều, còn thế lực La Mã lớn dần khắp xung quanh. Cách của bà là chọn đồng minh trong số người La Mã. Nhờ Caesar, bà đánh bại em trai Ptolemaios XIII. Cùng Antonius, bà có thêm những vùng đất mới quanh phía đông Địa Trung Hải. Với người Ai Cập, bà xuất hiện như nữ thần Isis. Với người Hy Lạp, bà là một nữ hoàng Hy Lạp hóa. Theo lời bà, bà có một con trai với Caesar, và có ba người con với Antonius.\n\nNguồn sử liệu cần được đọc cẩn thận. Plutarchus, nguồn đầy đủ nhất, có dựa vào những người gần với sự kiện, nhưng ông viết tiểu sử Antonius chứ không phải của bà. Phim ảnh thích cuộn bà trong tấm thảm để đến gặp Caesar. Theo Plutarchus thì đó là túi đựng chăn đệm, còn sử gia Cassius Dio kể cuộc gặp mà chẳng có chiếc túi nào. Chuyện tắm sữa dường như thuộc về một người khác, hoàng hậu La Mã Poppaea, rồi được giới điện ảnh gán cho Cleopatra.\n\nCuộc tìm kiếm mộ bà vẫn tiếp diễn. Kathleen Martínez đã khai quật hai thập niên ở Taposiris Magna, cách Alexandria khoảng 50 kilômét về phía tây, và năm 2025 nhóm của bà công bố một hải cảng chìm ngoài khơi. Đó là một phát hiện thật, nhưng không phải là ngôi mộ. Phần lớn chuyên gia được Live Science hỏi cho rằng mộ nằm ngay trong Alexandria, nơi một phần thành phố cổ, gồm cả cung điện, nay đã ở dưới nước.\n\nSau khi bà mất, Octavianus cho giết Caesarion vì coi cậu là đối thủ. Bà được nhớ đến như vị pharaoh cuối cùng thực sự trị vì của dòng họ. Nhưng gia đình bà không biến mất. Con gái bà, Cleopatra Selene, về sau trở thành nữ hoàng xứ Mauretania ở Bắc Phi và đưa học giả, nghệ sĩ từ Alexandria về triều đình của mình."
@@ -124,8 +124,8 @@
     },
     {
       "question": {
-        "en": "What did an old writer praise most about her?",
-        "vi": "Một người viết sách thời xưa khen điều gì ở bà nhất?"
+        "en": "What did old writers praise most about her?",
+        "vi": "Người viết sách thời xưa khen điều gì ở bà nhất?"
       },
       "choices": [
         {
@@ -143,8 +143,8 @@
       ],
       "correct": 2,
       "why": {
-        "en": "Plutarch, who lived later, wrote that just hearing her voice was a pleasure.",
-        "vi": "Plutarchus, người sống sau bà, viết rằng chỉ nghe giọng bà thôi cũng đã thích."
+        "en": "They said that people loved to listen to her.",
+        "vi": "Họ kể rằng ai cũng thích nghe bà nói."
       }
     }
   ],
@@ -161,10 +161,6 @@
     {
       "title": "Live Science: Where is Cleopatra's tomb?",
       "url": "https://www.livescience.com/where-is-cleopatra-tomb.html"
-    },
-    {
-      "title": "Plutarch: Life of Antony (MIT Classics)",
-      "url": "https://classics.mit.edu/Plutarch/antony.html"
     },
     {
       "title": "Wikipedia: Cleopatra",
