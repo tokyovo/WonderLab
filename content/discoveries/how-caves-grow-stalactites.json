@@ -1,0 +1,190 @@
+{
+  "slug": "how-caves-grow-stalactites",
+  "category": "nature",
+  "color": "night",
+  "icon": "🦇",
+  "title": {
+    "en": "How Caves Grow Stalactites",
+    "vi": "Thạch nhũ mọc như thế nào?"
+  },
+  "hook": {
+    "en": "Stone icicles hang from the roof of a cave. Each drop of water makes them longer.",
+    "vi": "Những cột đá treo trên trần hang. Mỗi giọt nước lại làm chúng dài thêm."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Hundreds of golden stalactites hanging from a dark cave roof, mirrored in still water below",
+      "vi": "Hàng trăm nhũ đá vàng óng treo trên trần hang tối, soi bóng xuống mặt nước phẳng lặng bên dưới"
+    },
+    "credit": "James St. John",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Travertine_stalactites_reflected_in_water_(Luray_Caverns,_Luray,_Virginia,_USA)_1_(28797655943).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Drops of water can build a stone tower on a cave floor. How long does an average one take to grow one meter?",
+      "vi": "Nước nhỏ giọt có thể xây một cột đá trên nền hang. Trung bình mất bao lâu để cột cao thêm một mét?"
+    },
+    "choices": [
+      {
+        "en": "About 10 years",
+        "vi": "Khoảng 10 năm"
+      },
+      {
+        "en": "About 200 years",
+        "vi": "Khoảng 200 năm"
+      },
+      {
+        "en": "About 11,000 years",
+        "vi": "Khoảng 11.000 năm"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "In a year it grows less than the thickness of two sheets of paper.",
+      "vi": "Mỗi năm, nó chỉ dày thêm chưa bằng hai tờ giấy chồng lên nhau."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Drip. Drip. Drip. In a dark cave, water falls from the roof, one drop at a time.\n\nThe water has been through the rock above, and it carries tiny bits of stone. Before a drop falls, it leaves a very thin ring of stone on the roof. The next drop leaves another ring. The rings become a stone straw, and then a stalactite.\n\nThe drop still has some stone left when it lands. So a stalagmite grows up from the floor. Sometimes the two meet and make a pillar!",
+      "explorer": "A stalactite begins high above the cave, with rain. As the rain sinks through the soil, it picks up carbon dioxide, the gas in fizzy drinks. That makes the water a very weak acid. When it seeps through cracks in limestone, it dissolves a little of the rock.\n\nThen the water reaches the cave and hangs from the ceiling. Now the gas escapes, as it does when you open a bottle of soda. Without the gas, the water can't hold all its stone. A thin ring of a mineral called calcite stays on the ceiling.\n\nDrop after drop, the rings form a hollow tube called a soda straw. If the tube gets blocked, water runs down the outside and makes it thicker, like a carrot.\n\nBelow, splashing drops build a stalagmite. It has no hole in the middle, and its top is usually round.",
+      "adult": "Cave guides often ask visitors to keep their hands off the formations, and there is a good reason. Skin leaves a trace of oil. The oil keeps water from laying down new mineral, so one touch can stop a stalactite that has been growing for thousands of years.\n\nThe growth itself depends on a gas. Rain soaks through soil, where roots and rotting leaves give off carbon dioxide. The water becomes weakly acidic and dissolves calcite from the limestone below. When it reaches the open air of a cave, the carbon dioxide escapes, and some of the calcite turns solid again.\n\nSo a limestone stalactite isn't left behind by water drying up. It is the loss of gas that counts. Drying does build some cave formations, but mostly from other minerals, in very dry caves.\n\nThe pace is hard to imagine. A worldwide survey of stalagmites with yearly layers, the kind that rise from the floor, found an average growth of about 0.16 millimeters a year. That makes a meter in roughly 11,000 years, so a stalagmite of that size may have started near the end of the last ice age.\n\nPure calcite is white or nearly clear. Iron and other substances in the water paint it red, orange or even black.",
+      "deep_dive": "Look closely at a drop on a cave ceiling and you can see how a stalactite starts. As carbon dioxide leaves the water, a very thin film of calcite forms on the drop's surface. The drop swells, starts to tremble, and the film slides up and sticks to the ceiling. When the drop falls, a round rim stays behind. Every calcite stalactite, even one as thick as a tree, begins as this narrow tube.\n\nWhether the stone ends up on the roof or on the floor depends partly on the drip. A drop that hangs for a long time loses more of its gas up there and feeds the stalactite. A fast drip carries its load down and feeds the stalagmite.\n\nGrowth also follows the world outside. Warm, wet conditions mean busier soil, more carbon dioxide and more dissolved rock. Across the globe, stalagmites in warmer places tend to grow faster. Very wet or very dry spells can speed up or slow down growth for a few years. Over thousands of years, however, a study published in 2021 found the pace to be surprisingly steady.\n\nThat steadiness makes stalagmites useful. In places with a wet and a dry season, some of them add a visible layer each year, much like tree rings. Scientists can count the layers and study the chemistry of each one to learn about old droughts, floods and even bushfires.\n\nThere are still puzzles. Some formations, called helictites, twist sideways and even upward as if gravity were switched off. They have tiny channels inside, and water creeps along them by capillary action, the same effect that pulls water up a paper towel. Why they turn where they do is not settled. Air currents and the way crystals line up may both play a part.\n\nIn Phong Nha, in central Vietnam, the limestone landscape has been developing for about 400 million years. The stalactites in its caves are made from that old stone, dissolved and set down again."
+    },
+    "vi": {
+      "kids": "Tí tách, tí tách. Trong hang tối, nước rơi từ trần xuống, từng giọt một.\n\nNước đã thấm qua lớp đá bên trên nên mang theo những hạt đá tí hon. Trước khi rơi, giọt nước để lại trên trần một vòng đá mỏng tang. Giọt sau lại để thêm một vòng nữa. Các vòng nối nhau thành ống hút bằng đá, rồi thành nhũ đá.\n\nKhi chạm đất, giọt nước vẫn còn một ít đá. Thế là măng đá mọc lên từ nền hang. Có khi nhũ đá và măng đá gặp nhau, tạo thành một cây cột!",
+      "explorer": "Chuyện của nhũ đá bắt đầu từ cơn mưa phía trên hang. Khi ngấm qua đất, nước mưa lấy thêm khí cacbonic, chính là khí làm nước ngọt sủi bọt. Nước trở thành một axit rất yếu. Khi len qua các khe nứt trong đá vôi, nó hòa tan một chút đá.\n\nRồi nước xuống tới hang và đọng thành giọt trên trần. Lúc này khí thoát ra, giống như khi ta mở nắp chai nước ngọt. Mất khí, nước không giữ được hết phần đá đã hòa tan nữa. Một vòng mỏng khoáng vật tên là canxit bám lại trên trần.\n\nGiọt nối giọt, các vòng ấy tạo thành một ống rỗng, trông như ống hút. Nếu ống bị tắc, nước sẽ chảy men theo mặt ngoài làm nó dày lên, trông như củ cà rốt.\n\nỞ bên dưới, những giọt nước rơi xuống xây nên măng đá. Măng đá không có lỗ ở giữa, và đỉnh của nó thường tròn.",
+      "adult": "Hướng dẫn viên trong hang thường nhắc khách đừng chạm vào thạch nhũ, và họ có lý do chính đáng. Da tay để lại một chút dầu. Lớp dầu ấy khiến nước không bồi thêm khoáng chất được nữa, nên chỉ một lần chạm cũng có thể làm ngừng lớn một nhũ đá đã mọc hàng nghìn năm.\n\nViệc nhũ đá dài ra phụ thuộc vào một chất khí. Nước mưa ngấm qua lớp đất, nơi rễ cây và lá mục nhả ra khí cacbonic. Nước trở nên hơi chua, tức là có tính axit yếu, và hòa tan canxit trong đá vôi bên dưới. Khi ra tới khoảng không trong hang, khí cacbonic thoát đi, và một phần canxit lại đông thành đá.\n\nVậy nhũ đá vôi không phải là thứ còn lại khi nước khô đi. Điều quyết định là lượng khí mất đi. Cũng có những khối đá trong hang hình thành nhờ nước bốc hơi, nhưng thường là từ khoáng vật khác, ở những hang rất khô.\n\nTốc độ thì chậm đến khó tưởng tượng. Một khảo sát trên toàn thế giới về những măng đá có lớp theo từng năm, loại mọc từ nền hang lên, cho thấy trung bình mỗi năm chúng cao thêm khoảng 0,16 mi-li-mét. Muốn được một mét phải mất chừng 11.000 năm, nên một măng đá cỡ ấy có thể đã bắt đầu mọc vào khoảng cuối kỷ băng hà gần nhất.\n\nCanxit nguyên chất có màu trắng hoặc gần như trong suốt. Sắt và các chất khác trong nước nhuộm nó thành màu đỏ, cam, thậm chí đen.",
+      "deep_dive": "Nhìn thật gần một giọt nước trên trần hang, ta có thể thấy nhũ đá ra đời thế nào. Khi khí cacbonic rời khỏi nước, một lớp màng canxit rất mỏng hình thành trên mặt giọt nước. Giọt nước to dần, bắt đầu rung rinh, và lớp màng trượt lên rồi dính vào trần. Khi giọt nước rơi, một vành tròn ở lại. Mọi nhũ đá canxit, kể cả những khối to như thân cây, đều bắt đầu từ chiếc ống nhỏ như thế.\n\nĐá đọng lại trên trần hay dưới nền một phần phụ thuộc vào nhịp nhỏ giọt. Giọt nước treo lâu sẽ mất nhiều khí ngay trên trần và nuôi nhũ đá. Nước nhỏ nhanh thì mang phần đá ấy xuống dưới và nuôi măng đá.\n\nSự phát triển trong hang còn chịu ảnh hưởng của thế giới bên ngoài. Trời ấm và ẩm thì đất hoạt động mạnh hơn, có nhiều khí cacbonic hơn, và nhiều đá bị hòa tan hơn. Trên khắp thế giới, măng đá ở vùng ấm thường lớn nhanh hơn. Những đợt mưa quá nhiều hay hạn hán kéo dài có thể làm chúng lớn nhanh hoặc chậm lại trong vài năm. Thế nhưng, một nghiên cứu công bố năm 2021 cho thấy nếu tính trong hàng nghìn năm, tốc độ này đều đặn đến ngạc nhiên.\n\nChính sự đều đặn ấy làm cho măng đá trở nên hữu ích. Ở những nơi có mùa mưa và mùa khô, một số măng đá mỗi năm thêm một lớp nhìn thấy được, gần giống vòng tuổi của cây. Các nhà khoa học đếm các lớp và phân tích thành phần hóa học của từng lớp để biết về những đợt hạn, lũ và cả cháy rừng thời xưa.\n\nVẫn còn những điều khó hiểu. Có loại thạch nhũ mọc ngoằn ngoèo sang ngang, thậm chí hướng lên trên, như thể trọng lực đã biến mất. Bên trong chúng có những rãnh cực nhỏ, và nước bò theo đó nhờ hiện tượng mao dẫn, giống như khi khăn giấy hút nước. Vì sao chúng rẽ hướng này hay hướng kia thì chưa ai chắc chắn. Có thể cả luồng gió trong hang lẫn cách các tinh thể xếp hàng đều góp phần.\n\nỞ Phong Nha, miền Trung nước ta, vùng núi đá vôi đã bắt đầu hình thành từ khoảng 400 triệu năm trước. Nhũ đá trong các hang ở đây được tạo nên từ chính lớp đá cổ ấy, hòa tan ra rồi lắng lại."
+    }
+  },
+  "didYouKnow": {
+    "en": "Never touch a stalactite! Oil from your skin can stop it from growing.",
+    "vi": "Đừng bao giờ chạm tay vào nhũ đá nhé! Chất dầu trên da có thể làm nó ngừng lớn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "stalactite",
+        "vi": "nhũ đá"
+      },
+      "meaning": {
+        "en": "Stone that hangs down from the roof of a cave.",
+        "vi": "Khối đá treo từ trần hang xuống."
+      }
+    },
+    {
+      "term": {
+        "en": "stalagmite",
+        "vi": "măng đá"
+      },
+      "meaning": {
+        "en": "Stone that grows up from the floor of a cave.",
+        "vi": "Khối đá mọc từ nền hang lên."
+      }
+    },
+    {
+      "term": {
+        "en": "calcite",
+        "vi": "canxit"
+      },
+      "meaning": {
+        "en": "The mineral that limestone and most stalactites are made of.",
+        "vi": "Khoáng vật tạo nên đá vôi và phần lớn nhũ đá."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which one grows up from the floor of the cave?",
+        "vi": "Khối đá nào mọc từ nền hang lên?"
+      },
+      "choices": [
+        {
+          "en": "A stalagmite",
+          "vi": "Măng đá"
+        },
+        {
+          "en": "A stalactite",
+          "vi": "Nhũ đá"
+        },
+        {
+          "en": "A soda straw",
+          "vi": "Ống hút đá"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Drops land on the floor and leave their last bits of stone there.",
+        "vi": "Giọt nước rơi xuống nền và để lại những hạt đá cuối cùng ở đó."
+      }
+    },
+    {
+      "question": {
+        "en": "Why should you not touch a stalactite?",
+        "vi": "Vì sao không nên chạm vào nhũ đá?"
+      },
+      "choices": [
+        {
+          "en": "It is hot",
+          "vi": "Vì nó rất nóng"
+        },
+        {
+          "en": "It can stop growing",
+          "vi": "Vì nó có thể ngừng lớn"
+        },
+        {
+          "en": "It will wake the bats",
+          "vi": "Vì sẽ đánh thức đàn dơi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Skin leaves oil on the stone, and then water can't add new layers.",
+        "vi": "Da để lại dầu trên đá, và nước không thể bồi thêm lớp mới."
+      }
+    }
+  ],
+  "related": [
+    "son-doong-cave-jungle",
+    "how-ban-gioc-falls-formed",
+    "ha-long-bay-karst-towers"
+  ],
+  "sources": [
+    {
+      "title": "National Park Service: Speleothems",
+      "url": "https://www.nps.gov/subjects/caves/speleothems.htm"
+    },
+    {
+      "title": "National Park Service, Ozark: Speleothems",
+      "url": "https://www.nps.gov/ozar/learn/education/speleothems.htm"
+    },
+    {
+      "title": "National Park Service, Carlsbad Caverns: Rules for the Cave",
+      "url": "https://www.nps.gov/cave/blogs/rules-for-the-cave-what-and-why.htm"
+    },
+    {
+      "title": "UNSW Sydney: Stalagmite growth found to be surprisingly constant",
+      "url": "https://www.unsw.edu.au/newsroom/news/2021/04/_like-a-metronome--stalagmite-growth-found-to-be-surprisingly-co"
+    },
+    {
+      "title": "Eos: Stalagmite Layers Reveal Hidden Climate Stories",
+      "url": "https://eos.org/editors-vox/stalagmite-layers-reveal-hidden-climate-stories"
+    },
+    {
+      "title": "Live Science: How are stalactites and stalagmites formed?",
+      "url": "https://livescience.com/stalagmites-and-stalactites"
+    },
+    {
+      "title": "UNEP World Conservation Monitoring Centre: Phong Nha-Ke Bang National Park",
+      "url": "https://yichuans.github.io/datasheet/output/site/phong-nha-ke-bang-national-park"
+    },
+    {
+      "title": "Wikipedia: Stalactite",
+      "url": "https://en.wikipedia.org/wiki/Stalactite"
+    }
+  ]
+}
