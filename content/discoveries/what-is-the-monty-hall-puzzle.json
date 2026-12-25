@@ -20,8 +20,8 @@
   },
   "guess": {
     "question": {
-      "en": "You pick door 1. The host, who knows where the prize is, opens door 2 and shows a goat. What now?",
-      "vi": "Bạn chọn cửa 1. Người dẫn trò biết phần thưởng ở đâu, mở cửa 2 và cho thấy một con dê. Giờ sao đây?"
+      "en": "You pick door 1. The host knows where the prize is and always opens a door with a goat. He opens door 2. What now?",
+      "vi": "Bạn chọn cửa 1. Người dẫn trò biết phần thưởng ở đâu và luôn mở một cửa có dê. Người ấy mở cửa 2. Giờ sao đây?"
     },
     "choices": [
       {
