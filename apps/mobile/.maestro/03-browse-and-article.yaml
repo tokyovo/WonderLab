@@ -202,6 +202,12 @@ tags:
     centerElement: true
 - tapOn:
     id: "font-aplusplus"
+# Bigger words push the choice down the page.
+- scrollUntilVisible:
+    element:
+      id: "font-aplusplus"
+    direction: DOWN
+    timeout: 20000
 - assertVisible:
     id: "font-aplusplus"
     checked: true
