@@ -11,7 +11,7 @@ import { LabScreen } from "./lab-screen.tsx";
 import { useNarration } from "./listen-bar.tsx";
 import { Bob, Confetti, PopIn, useReducedMotion } from "./motion.tsx";
 import { FooterButton, Header, useTapGuard } from "./play-parts.tsx";
-import { advance, guessResult, missionsOf, starsFor, type Attempt, type Choice } from "./player.ts";
+import { advance, guessResult, missedOn, missionsOf, starsFor, type Attempt, type Choice } from "./player.ts";
 import { openWonder, starsOf } from "./progress.ts";
 import { proveQuestions } from "./prove.ts";
 import { Question } from "./question.tsx";
@@ -21,7 +21,7 @@ import { BigButton, Button, Emoji, Illustration, Stars, Txt } from "./ui.tsx";
 import { useNextStep } from "./use-next-step.ts";
 import { WonderIcon, openArticle } from "./wonder-card.tsx";
 
-const STEP_INDEX: Record<Attempt["step"], 0 | 1 | 2 | 3 | 4> = { guess: 0, play: 1, discover: 2, prove: 3, reward: 4 };
+const STEP_INDEX: Record<Attempt["step"], 0 | 1 | 2 | 3 | 4> = { guess: 0, play: 1, visit: 1, discover: 2, prove: 3, reward: 4 };
 
 export { RoundButton } from "./play-parts.tsx";
 
@@ -71,14 +71,21 @@ export function Player({ wonder: original }: { wonder: Wonder }) {
 
   return (
     <SafeAreaView testID={`play-step-${step}`} style={{ flex: 1, backgroundColor: world.soft }}>
-      {attempt.step === "play" ? (
-        <LabScreen wonder={wonder} world={world} missions={attempt.missions} narration={narration} onMission={onMission} onNext={onNext} onHint={setHint} />
+      {attempt.step === "play" || attempt.step === "visit" ? (
+        <>
+          <LabScreen wonder={wonder} world={world} missions={attempt.missions} narration={narration} onMission={onMission} onNext={onNext} onHint={setHint} />
+          {/* With a star the lab's own button leads back to the question. Only
+              without one is it shut, so only then does this row take height. */}
+          {attempt.step === "visit" && won === 0 ? (
+            <Button testID="visit-back" variant="pill" label={`‹ ${t.backToQuestion}`} accessibilityLabel={t.backToQuestion} onPress={onNext} style={{ alignSelf: "center", marginBottom: SPACE.sm }} />
+          ) : null}
+        </>
       ) : (
         <>
           <Header step={step} world={world} narration={narration} />
           <Body
             key={attempt.step === "prove" ? `prove-${attempt.question}` : attempt.step}
-            answered={attempt.step === "prove" && attempt.answer !== null}
+            picks={attempt.step === "prove" ? Number(attempt.missed !== null) + Number(attempt.answer !== null) : 0}
           >
             {attempt.step === "guess" ? <GuessStep wonder={wonder} world={world} guess={attempt.guess} onPick={(choice) => move({ type: "pick", choice })} /> : null}
             {attempt.step === "discover" ? (
@@ -97,7 +104,9 @@ export function Player({ wonder: original }: { wonder: Wonder }) {
                   testID="prove"
                   question={question}
                   answer={attempt.answer}
-                  onPick={(choice) => move({ type: "pick", choice })}
+                  missed={missedOn(attempt.missed, question.correct)}
+                  onPick={(choice) => move({ type: "answer", choice, correct: question.correct })}
+                  onLab={() => guard(toLab)}
                   reveal
                   world={world}
                 />
@@ -124,16 +133,19 @@ function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, loc
     case "guess":
       return [wonder.guess.question[locale], ...wonder.guess.choices.map((choice) => choice[locale])];
     case "play":
+    case "visit":
       return [wonder.lab.missions.find((_, i) => !attempt.missions[i as Choice])?.text[locale] ?? UI[locale].missionsAll, ...(hint ? [hint] : [])];
     case "discover": {
       if (attempt.card === 0) return [`${UI[locale].theAnswer}: ${guessResult(wonder.guess, attempt.guess).answer[locale]}`, wonder.guess.why[locale]];
       const card = wonder.story[Math.min(attempt.card, wonder.story.length) - 1];
       return card ? [card.title[locale], card.body[locale]] : [];
     }
-    case "prove":
-      return attempt.answer === null
-        ? [question.question[locale], ...question.choices.map((choice) => choice[locale])]
-        : [question.why[locale]];
+    case "prove": {
+      if (attempt.answer !== null) return [question.why[locale]];
+      const missed = missedOn(attempt.missed, question.correct);
+      const left = question.choices.filter((_, index) => index !== missed).map((choice) => choice[locale]);
+      return [...(missed === null ? [] : [UI[locale].answerThink]), question.question[locale], ...left];
+    }
     case "reward":
       return [starsFor(attempt.missions) ? wonder.badge[locale] : UI[locale].rewardNoneBody, wonder.together[locale]];
     default: {
@@ -143,15 +155,19 @@ function scriptFor(wonder: Wonder, attempt: Attempt, question: PlayQuestion, loc
   }
 }
 
-// With large text the reason can land below the screen, so it scrolls into view.
-function Body({ children, answered }: { children: ReactNode; answered: boolean }) {
+// With large text the words after a pick can land below the screen, so they
+// scroll into view. Coming back from the lab starts at the question again.
+function Body({ children, picks }: { children: ReactNode; picks: number }) {
   const still = useReducedMotion();
   const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
+  const seen = useRef(picks);
   useEffect(() => {
-    if (!answered) return;
+    const more = picks > seen.current;
+    seen.current = picks;
+    if (!more) return;
     const timer = setTimeout(() => scroll.current?.scrollToEnd({ animated: !still }), 150);
     return () => clearTimeout(timer);
-  }, [answered, still]);
+  }, [picks, still]);
   return (
     <ScrollView
       ref={scroll}
@@ -419,7 +435,7 @@ function Reward({
   );
 }
 
-function Footer({ guard, wonder, attempt, questions, onNext, onLab }: { guard: (act: () => void) => void; wonder: Wonder; attempt: Exclude<Attempt, { step: "play" }>; questions: number; onNext: () => void; onLab: () => void }) {
+function Footer({ guard, wonder, attempt, questions, onNext, onLab }: { guard: (act: () => void) => void; wonder: Wonder; attempt: Exclude<Attempt, { step: "play" | "visit" }>; questions: number; onNext: () => void; onLab: () => void }) {
   const { locale } = useApp();
   const t = UI[locale];
   switch (attempt.step) {
