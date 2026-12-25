@@ -493,7 +493,7 @@ function Related({
   topic: Topic;
   onOpen: () => void;
 }) {
-  const { state, locale, theme } = useApp();
+  const { state, locale } = useApp();
   const isOpen = useIsOpen();
   const t = UI[locale];
   const { explored } = fullPassport(state);
