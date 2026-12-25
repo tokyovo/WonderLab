@@ -145,8 +145,14 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
 - [ ] **Target audience and content**: choose 6–8, 9–12 and 13–15, and
       answer the Families policy questions. The reasons are in the listing
       doc.
+- [ ] **Request logs are off**, before you send the Data safety form. Deploy
+      the Worker. In the Cloudflare dashboard, open the Worker that answers at
+      `wonderlab.mr-nhatvo.workers.dev`. `wrangler.jsonc` calls it
+      `wonderlab-api`, so check that you have the right one. Its
+      Observability settings must show logs, traces and issues off, and no
+      Logpush or Tail Worker. Logs stored before that stay for up to 7 days.
 - [ ] **Data safety**: "No" to collecting or sharing any user data. The
-      answers and the caveat about server logs are in the listing doc.
+      answers and what our server keeps are in the listing doc.
 - [ ] Government apps, financial features, health, news: **No**.
 
 ### 4d. Closed testing release

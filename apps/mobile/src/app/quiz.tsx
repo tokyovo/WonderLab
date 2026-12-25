@@ -3,11 +3,12 @@ import { View } from "react-native";
 import { useApp } from "../app-provider.tsx";
 import { ANIMAL_COPY, UI, fill } from "../copy.ts";
 import { Confetti, PopIn } from "../motion.tsx";
+import { MainButton } from "../play-parts.tsx";
 import { goHome } from "../play-screen.tsx";
 import { Question } from "../question.tsx";
 import { QUIZ_START, advanceQuiz, quizPlayer, quizRound, type QuizMove, type QuizTurn, type RoundQuestion } from "../rounds.ts";
 import { SPACE } from "../theme.ts";
-import { Avatar, BigButton, Button, Card, Emoji, Heading, Screen, Txt } from "../ui.tsx";
+import { Avatar, BigButton, Button, Card, Emoji, Heading, Screen, Title, Txt } from "../ui.tsx";
 import { getWonder } from "../wonders.ts";
 
 export default function QuizScreen() {
@@ -45,16 +46,16 @@ function Game({ round, onAgain }: { round: readonly RoundQuestion[]; onAgain: ()
         <Screen testID="quiz-done" edges={["bottom"]}>
           <Emoji size={96}>🏆</Emoji>
           <View accessibilityLiveRegion="polite" style={{ alignItems: "center", gap: SPACE.sm }}>
-            <Heading size={28} center>{t.quizDone}</Heading>
-            <Txt size={20} bold style={{ textAlign: "center" }}>
+            <Heading size={32} center>{t.quizDone}</Heading>
+            <Title size={20} style={{ textAlign: "center" }}>
               {fill(t.quizTeam, { n: turn.score.child + turn.score.grownUp, total: round.length })}
-            </Txt>
+            </Title>
             <Txt tone="muted" style={{ textAlign: "center" }}>
               {`${child}: ${turn.score.child} · ${t.quizGrownUpShort}: ${turn.score.grownUp}`}
             </Txt>
           </View>
-          <BigButton testID="quiz-again" label={t.quizAgain} onPress={onAgain} />
-          <Button testID="quiz-home" role="link" label={t.goHome} onPress={goHome} />
+          <BigButton testID="quiz-again" icon="again" label={t.quizAgain} onPress={onAgain} />
+          <Button testID="quiz-home" role="link" icon="home" label={t.goHome} onPress={goHome} />
         </Screen>
         <Confetti />
       </>
@@ -71,7 +72,7 @@ function Game({ round, onAgain }: { round: readonly RoundQuestion[]; onAgain: ()
             <Txt size={18} tone="muted">
               {t.quizPass}
             </Txt>
-            <Heading size={28} center>{isChild ? child : t.quizGrownUp}</Heading>
+            <Heading size={32} center>{isChild ? child : t.quizGrownUp}</Heading>
           </Card>
         </PopIn>
         <BigButton testID="quiz-ready" label={t.quizReady} onPress={() => move({ type: "ready" })} />
@@ -94,7 +95,7 @@ function Game({ round, onAgain }: { round: readonly RoundQuestion[]; onAgain: ()
         reveal
         world={theme.world(item.wonder.color)}
       />
-      <BigButton
+      <MainButton
         testID="quiz-next"
         label={turn.answer === null ? t.pickAnswer : turn.index + 1 < round.length ? t.next : t.finish}
         disabled={turn.answer === null}

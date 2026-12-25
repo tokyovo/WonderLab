@@ -196,10 +196,11 @@ const Ruler = memo(function Ruler({ config, locale, zoom, min, max }: { config: 
 });
 
 function Mark({ x, text }: { x: number; text: string }) {
+  const { theme } = useApp();
   const k = useScale();
   return (
     <Layer x={x - POWER / 2 + 2} y={34} w={POWER - 4} h={34} style={{ alignItems: "center" }}>
-      <Text allowFontScaling={false} numberOfLines={3} style={{ color: "#E5DEFF", fontSize: 10.5 * k, lineHeight: 12 * k, fontWeight: "700", textAlign: "center" }}>{text}</Text>
+      <Text allowFontScaling={false} numberOfLines={3} style={{ ...theme.face("strong"), color: "#E5DEFF", fontSize: 10.5 * k, lineHeight: 12 * k, textAlign: "center" }}>{text}</Text>
     </Layer>
   );
 }

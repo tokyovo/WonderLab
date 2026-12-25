@@ -31,6 +31,23 @@ it("reads a Discovery and finds nothing wrong with it", () => {
   expect(parseDiscoveryCard(discoveryCard(parsed.value)).ok).toBe(true);
 });
 
+it("gives a card a cover for a photo, never for a drawing", () => {
+  const card = (change: object) => {
+    const parsed = parse(change);
+    if (!parsed.ok) throw new Error(JSON.stringify(parsed.errors));
+    return discoveryCard(parsed.value);
+  };
+  expect(card({}).cover).toBe(true);
+  expect(card({ picture: { kind: "drawing", alt: text("A test") } }).cover).toBe(false);
+});
+
+it("reads a card from before there were covers", () => {
+  const { slug, category, color, icon, title, hook } = good;
+  const old = { slug, category, color, icon, title, hook };
+  expect(parseDiscoveryCard(old)).toEqual({ ok: true, value: { ...old, cover: false } });
+  expect(parseDiscoveryCard({ ...old, cover: "yes" })).toMatchObject({ value: { cover: false } });
+});
+
 it.each([
   ["a missing Vietnamese title", { title: { en: "Only English" } }, "discovery.title.vi"],
   ["a missing level", { body: { en: levels, vi: { ...levels, kids: "" } } }, "discovery.body.vi.kids"],

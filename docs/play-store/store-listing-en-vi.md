@@ -174,9 +174,10 @@ Why "No" is accurate:
   their own Google account. We keep that on, because it saves a child's
   progress when the phone changes, and the policy says so.
 - The wonders and their articles are built into the app. The app contacts
-  the WonderLab Worker for the list of Discoveries, for a Discovery and its
-  picture when one is opened, and for a topic link that this version does not
-  contain. A request names the Discovery, never the player.
+  the WonderLab Worker for the list of Discoveries, for the small photo of
+  each card that comes on the screen, for a Discovery and its picture when one
+  is opened, and for a topic link that this version does not contain. A
+  request names the Discovery, never the player.
 - Read-aloud uses the on-device Android text-to-speech engine through
   expo-speech. The app does not record or upload audio. `app.json`
   blocks the overlay and shared-storage permissions that the Expo template
@@ -191,15 +192,24 @@ Why "No" is accurate:
   the library's optional hosted receipt check, which would share data
   with a third party.
 
-One caveat for Nhat to know: Cloudflare sees the IP address, the user
-agent and the address asked for, which names the Discovery, in each request, and `apps/api/wrangler.jsonc` enables Workers
-observability logs. Google's Data safety guidance treats data that is
-transmitted off the device as "collected". It excludes data that is
-processed only ephemerally or kept for operational purposes such as
-security. Standard server request logs that are not used to identify or
-profile users are commonly declared as "No data collected", and the
-privacy policy discloses them. If you prefer the strictest reading,
-disable `observability` in `wrangler.jsonc` before you submit.
+What our server keeps, for Nhat to know before sending the form:
+
+- Cloudflare handles the IP address, the user agent and the address asked
+  for, which names the Discovery, to deliver each request. We keep no log of
+  it. `apps/api/wrangler.jsonc` turns Workers logs, traces and issues off,
+  and a test fails if that file and the privacy page disagree.
+- Cloudflare still shows us usage figures. The ones for R2, where the
+  pictures are, can be split by picture and time for up to 31 days. They
+  show that a picture was read, not by whom. No setting to turn them off is
+  in the documentation we read.
+- Google counts data as "collected" when the app sends it off the device. Its
+  help page is not consistent about data used only to answer a request and
+  held only in memory. One part says to put it in the form, where it is then
+  not shown on Google Play. Another says to leave it out. "No" follows the
+  second. The page is
+  <https://support.google.com/googleplay/android-developer/answer/10787469>.
+- This is true only once the Worker with these settings is deployed. The
+  release checklist has the step.
 
 ## Ads
 

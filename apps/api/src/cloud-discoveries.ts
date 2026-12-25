@@ -1,4 +1,4 @@
-import { pictureKey, type DiscoveryStore, type StoredCard, type StoredDiscovery } from "./discoveries.ts";
+import type { DiscoveryStore, StoredCard, StoredDiscovery } from "./discoveries.ts";
 
 export function cloudDiscoveries(db: D1Database, pictures: R2Bucket): DiscoveryStore {
   return {
@@ -10,8 +10,8 @@ export function cloudDiscoveries(db: D1Database, pictures: R2Bucket): DiscoveryS
       return results;
     },
     get: (slug) => db.prepare("SELECT version, item_json AS itemJson FROM discoveries WHERE slug = ?").bind(slug).first<StoredDiscovery>(),
-    async picture(slug, version) {
-      return (await pictures.get(pictureKey(slug, version)))?.body ?? null;
+    async picture(key) {
+      return (await pictures.get(key))?.body ?? null;
     },
   };
 }

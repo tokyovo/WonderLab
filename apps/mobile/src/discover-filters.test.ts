@@ -1,4 +1,4 @@
-import { TOPICS, summarizeTopic, type Locale, type TopicSummary } from "@wonderlab/shared";
+import { TOPICS, discoveryCard, summarizeTopic, type Locale, type TopicSummary } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
 import {
   applyDiscoverFilters,
@@ -226,7 +226,7 @@ describe("filterDiscoveries", () => {
   const cards = [
     sampleDiscovery("hoi-an-the-old-port", { category: "history", title: { en: "The old port", vi: "Phố cổ Hội An" }, hook: { en: "Ships came from Japan.", vi: "Tàu từ Nhật Bản đến đây." } }),
     sampleDiscovery("why-we-hiccup", { category: "human_body", title: { en: "Why we hiccup", vi: "Vì sao ta bị nấc?" }, hook: { en: "Hic!", vi: "Hức! Lại nấc." } }),
-  ];
+  ].map(discoveryCard);
   const find = (query: string, category: DiscoverFilters["category"] = "all") => filterDiscoveries(cards, { query, category }).map((card) => card.slug);
 
   it("finds a title or hook in either language, with or without accents", () => {
@@ -236,7 +236,7 @@ describe("filterDiscoveries", () => {
   });
 
   it("gets ready a few cards at a time", () => {
-    const many = Array.from({ length: 60 }, (_, i) => sampleDiscovery(`card-${i}`));
+    const many = Array.from({ length: 60 }, (_, i) => discoveryCard(sampleDiscovery(`card-${i}`)));
     expect([1, 2, 3, 4].map(() => prepareCards(many))).toEqual([true, true, false, false]);
   });
 

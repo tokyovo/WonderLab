@@ -1,12 +1,13 @@
 // What an article and a Discovery have in common on the page.
 import type { Source } from "@wonderlab/shared";
 import { Fragment, useState, type ReactNode } from "react";
-import { Linking, View } from "react-native";
+import { Linking, Pressable, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
 import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "./grown-up-gate.tsx";
-import { RADIUS, SPACE } from "./theme.ts";
-import { Button, Card, Heading, Txt } from "./ui.tsx";
+import { Icon, type IconName } from "./icon.tsx";
+import { MIN_TOUCH, RADIUS, SPACE } from "./theme.ts";
+import { Card, Heading, Title, Txt } from "./ui.tsx";
 
 // One body paragraph. The paragraph being read aloud gets a brand rule and a
 // card background; high contrast uses a heavier ink rule instead of tint.
@@ -35,7 +36,7 @@ export function Paragraph({
         borderRadius: speaking ? RADIUS.sm : 0,
       }}
     >
-      <Txt size={18} tone={tone} bold={speaking && theme.highContrast}>
+      <Txt size={18} tone={tone} bold={speaking && theme.highContrast} style={{ lineHeight: theme.size(29) }}>
         {text}
       </Txt>
     </View>
@@ -48,7 +49,7 @@ export type Middle = { readonly after: number; readonly card: ReactNode };
 
 export function Body({ paragraphs, speaking, middle = null }: { paragraphs: readonly string[]; speaking: number | null; middle?: Middle | null }) {
   return (
-    <View testID="reader-body" style={{ gap: SPACE.md }}>
+    <View testID="reader-body" style={{ gap: SPACE.lg }}>
       {paragraphs.map((paragraph, index) => (
         <Fragment key={paragraph}>
           {middle?.after === index ? middle.card : null}
@@ -59,29 +60,67 @@ export function Body({ paragraphs, speaking, middle = null }: { paragraphs: read
   );
 }
 
+// Short facts in a column, each with a mark in front.
+export function Points({ items, icon }: { items: readonly string[]; icon: IconName }) {
+  const { theme } = useApp();
+  return items.map((item) => (
+    <View key={item} style={{ flexDirection: "row", gap: SPACE.sm }}>
+      <View style={{ paddingTop: 2 }}>
+        <Icon name={icon} size={theme.size(20)} tone="accent" />
+      </View>
+      <Txt style={{ flex: 1 }}>{item}</Txt>
+    </View>
+  ));
+}
+
+// A science word in both languages and what it means.
+export function Word({ term, meaning }: { term: { readonly en: string; readonly vi: string }; meaning: string }) {
+  return (
+    <View>
+      <Title size={18}>{`${term.en} · ${term.vi}`}</Title>
+      <Txt>{meaning}</Txt>
+    </View>
+  );
+}
+
 // Where the facts were checked. The pages are on the open web, so a grown-up
 // has to pass the check before one opens.
 export function Sources({ sources }: { sources: readonly Source[] }) {
-  const { locale } = useApp();
+  const { locale, theme } = useApp();
   const [asked, setAsked] = useState<string | null>(null);
   const t = UI[locale];
   const open = (url: string) => void Linking.openURL(url).catch(() => undefined);
   return (
-    <Card testID="reader-sources">
-      <Heading size={18}>{t.sources}</Heading>
-      <Txt size={14} tone="muted">
-        {t.sourcesHint}
-      </Txt>
+    <Card testID="reader-sources" style={{ gap: 0 }}>
+      <View style={{ paddingBottom: SPACE.md }}>
+        <Heading>{t.sources}</Heading>
+        <Txt size={14} tone="muted">
+          {t.sourcesHint}
+        </Txt>
+      </View>
       {sources.map((source, index) => (
-        <Button
+        <Pressable
           key={source.url}
           testID={`source-${index}`}
-          role="link"
-          label={`${source.title} ↗`}
+          accessibilityRole="link"
           accessibilityLabel={source.title}
-          style={{ alignItems: "flex-start" }}
           onPress={() => (hasGrownUpPass() ? open(source.url) : setAsked(source.url))}
-        />
+          style={({ pressed }) => ({
+            minHeight: MIN_TOUCH,
+            flexDirection: "row",
+            alignItems: "center",
+            gap: SPACE.md,
+            paddingVertical: SPACE.sm,
+            borderTopWidth: theme.highContrast ? 2 : 1,
+            borderColor: theme.palette.line,
+            opacity: pressed ? 0.6 : 1,
+          })}
+        >
+          <Txt tone="brand" bold style={{ flex: 1 }}>
+            {source.title}
+          </Txt>
+          <Icon name="open" size={theme.size(20)} tone="brand" />
+        </Pressable>
       ))}
       {asked !== null ? (
         <GrownUpCheck

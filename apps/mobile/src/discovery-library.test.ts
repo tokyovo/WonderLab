@@ -92,6 +92,21 @@ describe("the list", () => {
     expect(disk.get("_list.json")).toBe(`${String(before)} `);
   });
 
+  it("still loads when it was saved before there were covers, and learns of them from the server", async () => {
+    published.push({ version: "v1", discovery: sampleDiscovery("moon-made", { picture: { kind: "photo", alt: { en: "A photo", vi: "Ảnh" }, credit: "NASA", license: "Public domain", sourceUrl: "https://example.org/photo" } }) });
+    await start().refresh();
+    const stored = JSON.parse(String(disk.get("_list.json"))) as { discoveries: { card: { cover?: boolean } }[] };
+    for (const { card } of stored.discoveries) delete card.cover;
+    disk.set("_list.json", JSON.stringify({ ...stored, tag: '"old"' }));
+    online = false;
+    const later = start();
+    await later.refresh();
+    expect(later.getState().list?.map(({ slug, cover }) => [slug, cover])).toEqual([["ball-lightning", false], ["ice-circles", false], ["moon-made", false]]);
+    online = true;
+    await later.refresh();
+    expect(later.getState().list?.map(({ cover }) => cover)).toEqual([false, false, true]);
+  });
+
   it("is asked for once a minute at most, and again at once after a failure", async () => {
     const library = start();
     online = false;
@@ -174,6 +189,27 @@ describe("opening a Discovery", () => {
     pictures = new TextEncoder().encode("<html>");
     expect(brief(await open("ball-lightning"))).toEqual([["v1", null]]);
     expect([...disk.keys()].some((name) => name.endsWith(".jpg"))).toBe(false);
+  });
+});
+
+describe("the photo on a card", () => {
+  const PHOTO = { kind: "photo", alt: { en: "A photo", vi: "Ảnh" }, credit: "NASA", license: "Public domain", sourceUrl: "https://example.org/photo" };
+
+  it("is the saved one, with no word to the server", async () => {
+    published = [{ version: "v1", discovery: sampleDiscovery("ball-lightning", { picture: PHOTO }) }, item("ice-circles")];
+    const library = start();
+    expect(await library.photo("ball-lightning")).toBeNull();
+    expect(asked).toEqual([]);
+    await open("ball-lightning", library);
+    online = false;
+    expect(await start().photo("ball-lightning")).toBe("file:///ball-lightning.v1.jpg");
+    disk.set("ball-lightning.v1.jpg", PICTURE.slice(0, 3));
+    expect(await start().photo("ball-lightning")).toBeNull();
+  });
+
+  it("is never our own drawing, which gives the guess away", async () => {
+    await open("ice-circles");
+    expect(await start().photo("ice-circles")).toBeNull();
   });
 });
 

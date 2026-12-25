@@ -41,6 +41,9 @@ export type DiscoveryLibrary = {
   refresh(): Promise<void>;
   // Shows a saved copy at once, then whatever is newer. Never rejects.
   open(slug: string, show: (opened: OpenedDiscovery) => void): Promise<void>;
+  // What a card may show: the photo of a saved one, when it is on the phone.
+  // Null for our drawings too, because those give the guess away.
+  photo(slug: string): Promise<string | null>;
 };
 
 // No slug has an underscore, so these can't meet an item's files.
@@ -275,6 +278,12 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
     if (picture !== null) show({ kind: "ready", ...item, picture });
   }
 
+  async function photo(slug: string): Promise<string | null> {
+    await start();
+    const saved = await readSaved(slug);
+    return saved?.item.discovery.picture.kind === "photo" ? saved.picture : null;
+  }
+
   return {
     getState: () => state,
     subscribe(listener) {
@@ -283,5 +292,6 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
     },
     refresh,
     open,
+    photo,
   };
 }

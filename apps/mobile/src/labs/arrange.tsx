@@ -6,7 +6,7 @@ import { useApp } from "../app-provider.tsx";
 import { MIN_TOUCH } from "../theme.ts";
 import { ArrangePicture } from "./arrange-picture.tsx";
 import { BINS } from "./bins.ts";
-import { GIVES_WAY, INK, LabButton, LabFrame, longest, MoreBelow, say, scatter, useSceneMin, useSnug } from "./kit.tsx";
+import { GIVES_WAY, INK, LabButton, LabFrame, lettering, longest, MoreBelow, say, scatter, useSceneMin, useSnug } from "./kit.tsx";
 import { buzz, NATIVE, useReducedMotion, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
@@ -169,8 +169,8 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
       >
         <Text allowFontScaling={false} style={{ fontSize: 23, lineHeight: 29 }}>{thing.icon}</Text>
         <View style={{ flexShrink: 1 }}>
-          <Text {...(narrow && spot >= 0 ? { numberOfLines: large ? 2 : 3 } : {})} style={{ color: INK, fontSize: theme.size(narrow ? 13 : 15), fontWeight: "800" }}>{thing.name[locale]}</Text>
-          {isLocked(item) && !narrow ? <Text style={{ color: "#3A4163", fontSize: theme.size(13) }}>{thing.note[locale]}</Text> : null}
+          <Text {...(narrow && spot >= 0 ? { numberOfLines: large ? 2 : 3 } : {})} style={{ ...lettering(theme, "strong", theme.size(narrow ? 13 : 15)), color: INK }}>{thing.name[locale]}</Text>
+          {isLocked(item) && !narrow ? <Text style={{ ...lettering(theme, "text", theme.size(13)), color: "#3A4163" }}>{thing.note[locale]}</Text> : null}
         </View>
         {mark ? <Text style={{ fontSize: 18, fontWeight: "900", color: mark === "right" ? "#17683C" : "#A32A12" }}>{mark === "right" ? "✓" : "✗"}</Text> : null}
       </Card>
@@ -212,7 +212,7 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
                 ) : (
                   <>
                     <View style={{ alignSelf: "flex-start", maxWidth: "100%", backgroundColor: theme.highContrast ? "#fff" : look.edge, borderWidth: theme.highContrast ? 2 : 0, borderColor: "#000", borderRadius: 11, paddingHorizontal: 9, paddingVertical: 3 }}>
-                      <Text style={{ color: theme.highContrast ? "#000" : "#fff", fontSize: theme.size(narrow ? 13 : 15), fontWeight: "800" }}>{`🧺 ${name}`}</Text>
+                      <Text style={{ ...lettering(theme, "strong", theme.size(narrow ? 13 : 15)), color: theme.highContrast ? "#000" : "#fff" }}>{`🧺 ${name}`}</Text>
                     </View>
                     <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>{inside.map((item) => card(item))}</View>
                   </>
@@ -238,10 +238,11 @@ export function ArrangeLab({ lab, locale, accent, onMission }: LabProps<LabOf<"a
 }
 
 function Number({ n, small, done }: { n: number; small: boolean; done: boolean }) {
+  const { theme } = useApp();
   const size = small ? 22 : 32;
   return (
     <View style={{ width: size, height: size, borderRadius: size / 2, backgroundColor: done ? "#1E8449" : "#1D2F57", alignItems: "center", justifyContent: "center", borderWidth: 2, borderColor: "#fff" }}>
-      <Text allowFontScaling={false} style={{ color: "#fff", fontWeight: "900", fontSize: small ? 11 : 15 }}>{n}</Text>
+      <Text allowFontScaling={false} style={{ ...lettering(theme, "strong", small ? 11 : 15), color: "#fff" }}>{n}</Text>
     </View>
   );
 }
@@ -251,7 +252,7 @@ function End({ text }: { text: string }) {
   const { short } = useSnug();
   return (
     <View style={{ alignSelf: "flex-start", backgroundColor: "#1D2F57", borderRadius: 12, paddingHorizontal: 10, paddingVertical: short ? 1 : 3 }}>
-      <Text style={{ color: "#fff", fontSize: theme.size(13), lineHeight: theme.size(18), fontWeight: "800" }}>{text}</Text>
+      <Text style={{ ...lettering(theme, "strong", theme.size(13), theme.size(18)), color: "#fff" }}>{text}</Text>
     </View>
   );
 }

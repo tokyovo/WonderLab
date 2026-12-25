@@ -8,11 +8,11 @@ import {
   type TopicSummary,
 } from "@wonderlab/shared";
 import { useFocusEffect } from "expo-router";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { FlatList, Pressable, ScrollView, Text, TextInput, View } from "react-native";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { FlatList, Pressable, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
-import { UI, discoveryCount, wonderCount } from "../../copy.ts";
+import { UI, discoveryCount, fill, wonderCount } from "../../copy.ts";
 import {
   applyDiscoverFilters,
   countTopicsByCategory,
@@ -26,13 +26,18 @@ import {
 } from "../../discover-filters.ts";
 import type { LibraryState, ListedDiscovery } from "../../discovery-library.ts";
 import { DiscoveryCard, Unreachable } from "../../discovery-parts.tsx";
-import { Pager, SectionTabs } from "../../page-parts.tsx";
+import { GRID_GAP } from "../../grid.ts";
+import { Icon } from "../../icon.tsx";
+import { createOnScreen, type OnScreen } from "../../on-screen.ts";
+import { Pager, SectionTabs, WordTabs } from "../../page-parts.tsx";
 import { pageOf } from "../../pages.ts";
+import { PictureCard, PictureGrid } from "../../picture.tsx";
 import { starsWon } from "../../progress.ts";
 import { fullPassport } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, Heading, Illustration, PlusBadge, Stars, Txt, styles } from "../../ui.tsx";
+import { Button, Card, Cover, Emoji, Heading, Mark, Stars, Title, Txt, styles } from "../../ui.tsx";
 import { refreshDiscoveries, useDiscoveryLibrary } from "../../use-discoveries.ts";
+import { useGrid } from "../../use-grid.ts";
 import { useOpened } from "../../use-opened.ts";
 import { openArticle, openDiscovery, openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
@@ -45,9 +50,10 @@ const EVERYTHING: Looking = { query: "", category: "all", index: 0 };
 
 type Entry = { readonly kind: "topic"; readonly topic: TopicSummary } | { readonly kind: "discovery"; readonly card: ListedDiscovery };
 
-// Two lists to search or browse. Play has every topic in the app: one with a
-// wonder opens the player and offers its article beside it, the rest open their
-// article. Discoveries come from the server, which is asked only on that tab.
+// Two lists to search or browse. Play has every topic in the app: a tap on one
+// with a wonder plays it, and Read along the bottom of its card opens its
+// article. The rest open their article. Discoveries come from the server, which
+// is asked only on that tab.
 export default function BrowseScreen() {
   const { state, locale, theme, day } = useApp();
   const { level } = state.prefs;
@@ -59,6 +65,14 @@ export default function BrowseScreen() {
   const list = useRef<FlatList<Entry>>(null);
   const headerHeight = useRef(0);
   const isOpen = useIsOpen();
+  const [seen] = useState(createOnScreen);
+  // A list may not get another one of these while it is on the screen.
+  const [onSeen] = useState(() => ({ viewableItems }: { viewableItems: readonly { readonly item: Entry }[] }) => {
+    seen.set(viewableItems.flatMap(({ item }) => (item.kind === "discovery" ? [item.card.slug] : [])));
+  });
+  const { cell, columns } = useGrid(118, 2);
+  // Alone in its row, a card lays its picture beside its words.
+  const width = columns > 1 ? cell : undefined;
   const library = useDiscoveryLibrary();
   const t = UI[locale];
 
@@ -99,17 +113,21 @@ export default function BrowseScreen() {
     return () => clearTimeout(timer);
   }, [section, cards]);
   const counts = useMemo(() => countTopicsByCategory(section === "play" ? all : cards), [section, all, cards]);
+  const canRead = (card: ListedDiscovery) => !offline || saved.has(card.slug);
+  const daily = cards[day % cards.length];
+  // Today's Discovery stands above the others, so its photo is not drawn twice.
+  const today = section === "discoveries" && query === "" && category === "all" && daily && canRead(daily) ? daily : null;
   const visible = useMemo<readonly Entry[]>(
-    () => (section === "play" ? topics.map((topic) => ({ kind: "topic", topic })) : found.map((card) => ({ kind: "discovery", card }))),
-    [section, topics, found],
+    () => (section === "play" ? topics.map((topic) => ({ kind: "topic", topic })) : found.flatMap((card) => (card === today ? [] : [{ kind: "discovery", card }]))),
+    [section, topics, found, today],
   );
-  const page = pageOf(visible, index, PAGE_SIZE);
+  const total = visible.length + (today ? 1 : 0);
+  // Only whole rows, so no page but the last ends in a gap.
+  const page = pageOf(visible, index, PAGE_SIZE - (PAGE_SIZE % columns));
   const turn = (next: number) => {
     look({ index: next });
     list.current?.scrollToOffset({ offset: headerHeight.current, animated: false });
   };
-  const canRead = (card: ListedDiscovery) => !offline || saved.has(card.slug);
-  const today = cards[day % cards.length];
   const surprise = () => {
     if (section === "discoveries") {
       const pick = pickSurpriseTopic(surprisePool(found, cards, canRead), [...saved]);
@@ -130,55 +148,63 @@ export default function BrowseScreen() {
     <SafeAreaView edges={["top"]} style={{ flex: 1, backgroundColor: theme.palette.paper }}>
       <FlatList
         ref={list}
+        key={columns}
         testID="screen-browse"
         data={opened ? page.items : []}
         keyExtractor={(entry) => (entry.kind === "topic" ? entry.topic.slug : entry.card.slug)}
-        initialNumToRender={6}
+        numColumns={columns}
+        {...(columns > 1 ? { columnWrapperStyle: { gap: GRID_GAP } } : {})}
+        initialNumToRender={4}
+        onViewableItemsChanged={onSeen}
+        viewabilityConfig={SEEN}
         windowSize={7}
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={[styles.screen, { gap: SPACE.md }]}
+        contentContainerStyle={[styles.screen, { gap: GRID_GAP }]}
         renderItem={({ item }) =>
-          item.kind === "topic" ? <TopicCard topic={item.topic} locked={!isOpen(item.topic.slug)} /> : <DiscoveryCard card={item.card} saved={saved.has(item.card.slug)} />
+          item.kind === "topic" ? <TopicCard topic={item.topic} locked={!isOpen(item.topic.slug)} width={width} /> : <ListedCard card={item.card} saved={saved.has(item.card.slug)} width={width} seen={seen} />
         }
         ListHeaderComponent={
           <View style={{ gap: SPACE.md }} onLayout={(event) => (headerHeight.current = event.nativeEvent.layout.height)}>
             <View testID="browse-header">
-              <Heading size={28}>{t.browse}</Heading>
+              <Heading size={32}>{t.browse}</Heading>
             </View>
             <SectionTabs
               value={section}
               onChange={setSection}
               tabs={[
-                { id: "play", icon: "🎮", label: t.play },
-                { id: "discoveries", icon: "🔭", label: t.discoveries },
+                { id: "play", label: t.play },
+                { id: "discoveries", label: t.discoveries },
               ]}
             />
             {section === "discoveries" ? <DiscoveryNews library={library} /> : null}
             {empty ? null : (
               <>
-                <SearchBox label={section === "play" ? t.search : t.discoverySearch} value={query} onChange={(next) => look({ query: next })} />
-                <CategoryPills value={category} counts={counts} spoken={count} onChange={(next) => look({ category: next })} />
-                <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: SPACE.sm }}>
-                  <View testID="discover-result-count" accessibilityLiveRegion="polite" style={{ flexShrink: 1 }}>
-                    <Txt bold tone="muted">
-                      {count(locale, visible.length)}
-                    </Txt>
+                {/* No gaps: the rows under the search box are 48 high for fingers, which is space enough. */}
+                <View>
+                  <SearchBox label={section === "play" ? t.search : t.discoverySearch} value={query} onChange={(next) => look({ query: next })} />
+                  <Categories value={category} counts={counts} spoken={count} onChange={(next) => look({ category: next })} />
+                  <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: SPACE.sm }}>
+                    <View testID="discover-result-count" accessibilityLiveRegion="polite" style={{ flexShrink: 1 }}>
+                      <Txt bold tone="muted">
+                        {count(locale, total)}
+                      </Txt>
+                    </View>
+                    <Button
+                      testID="surprise-me-button"
+                      variant="quiet"
+                      role="link"
+                      icon="dice"
+                      label={t.surprise}
+                      accessibilityHint={section === "play" ? t.surpriseHint : t.discoverySurpriseHint}
+                      onPress={surprise}
+                    />
                   </View>
-                  <Button
-                    testID="surprise-me-button"
-                    variant="pill"
-                    role="link"
-                    label={`🎲 ${t.surprise}`}
-                    accessibilityLabel={t.surprise}
-                    accessibilityHint={section === "play" ? t.surpriseHint : t.discoverySurpriseHint}
-                    onPress={surprise}
-                  />
                 </View>
-                {section === "discoveries" && query === "" && category === "all" && today && canRead(today) ? (
+                {today ? (
                   <View testID="discovery-today" style={{ gap: SPACE.sm }}>
-                    <Heading size={18}>{t.discoveryToday}</Heading>
-                    <DiscoveryCard testID="discovery-today-card" card={today} saved={saved.has(today.slug)} />
-                    <Heading size={18}>{t.discoveryAll}</Heading>
+                    <Heading size={22}>{t.discoveryToday}</Heading>
+                    <DiscoveryCard testID="discovery-today-card" card={today} saved={saved.has(today.slug)} onScreen />
+                    {visible.length > 0 ? <Heading size={22}>{t.discoveryMore}</Heading> : null}
                   </View>
                 ) : null}
               </>
@@ -187,18 +213,25 @@ export default function BrowseScreen() {
         }
         ListFooterComponent={opened ? <Pager testID="browse-pages" page={page} onTurn={turn} /> : undefined}
         ListEmptyComponent={
-          opened && !empty ? (
-            <Card testID="topic-list-empty">
-              <Txt bold>{section === "play" ? t.noMatch : t.discoveryNoMatch}</Txt>
-              <View style={{ flexDirection: "row", flexWrap: "wrap" }}>
-                <Button testID="discover-clear-filters" label={t.clearFilters} onPress={() => look(EVERYTHING)} />
-              </View>
+          opened && !empty && total === 0 ? (
+            <Card testID="topic-list-empty" style={{ alignItems: "center" }}>
+              <Emoji size={48}>🦉</Emoji>
+              <Title style={{ textAlign: "center" }}>{section === "play" ? t.noMatch : t.discoveryNoMatch}</Title>
+              <Button testID="discover-clear-filters" icon="close" label={t.clearFilters} onPress={() => look(EVERYTHING)} />
             </Card>
           ) : undefined
         }
       />
     </SafeAreaView>
   );
+}
+
+// A card that only flies past in a quick scroll does not count.
+const SEEN = { itemVisiblePercentThreshold: 10, minimumViewTime: 150 };
+
+function ListedCard({ card, saved, width, seen }: { card: ListedDiscovery; saved: boolean; width: number | undefined; seen: OnScreen }) {
+  const onScreen = useSyncExternalStore(seen.subscribe, () => seen.has(card.slug));
+  return <DiscoveryCard card={card} saved={saved} width={width} onScreen={onScreen} />;
 }
 
 const NO_CARDS: readonly ListedDiscovery[] = [];
@@ -212,7 +245,23 @@ function DiscoveryNews({ library: { list, server, asking, saved } }: { library: 
     const body = none ? t.discoveryUnreachableNone : list.some((card) => saved.has(card.slug)) ? t.discoveryUnreachableSaved : null;
     return <Unreachable testID="discoveries-unreachable" title={t.discoveryUnreachable} body={body} asking={asking} onRetry={refreshDiscoveries} />;
   }
-  return none ? <Txt tone="muted">{t.discoveryLoading}</Txt> : null;
+  return none ? <Coming /> : null;
+}
+
+// Holds the places of the first cards while they are on their way.
+function Coming() {
+  const { locale, theme } = useApp();
+  const { cell, columns } = useGrid(118, 2);
+  return (
+    <View style={{ gap: SPACE.md }}>
+      <Txt tone="muted">{UI[locale].discoveryLoading}</Txt>
+      <PictureGrid>
+        {Array.from({ length: columns * 2 }, (_, at) => (
+          <View key={at} style={{ width: cell, height: theme.size(190), borderRadius: RADIUS.md, backgroundColor: theme.palette.well }} />
+        ))}
+      </PictureGrid>
+    </View>
+  );
 }
 
 function openTopic(slug: string) {
@@ -227,16 +276,9 @@ function SearchBox({ label, value, onChange }: { label: string; value: string; o
   return (
     <View
       testID="discover-search"
-      style={{
-        flexDirection: "row",
-        alignItems: "center",
-        minHeight: MIN_TOUCH,
-        borderRadius: RADIUS.pill,
-        borderWidth: theme.highContrast ? 2 : 1,
-        borderColor: theme.highContrast ? palette.ink : palette.line,
-        backgroundColor: palette.card,
-      }}
+      style={{ ...theme.surface, flexDirection: "row", alignItems: "center", minHeight: MIN_TOUCH, paddingLeft: SPACE.lg }}
     >
+      <Icon name="search" size={theme.size(20)} tone="muted" />
       <TextInput
         testID="discover-search-input"
         value={value}
@@ -252,8 +294,9 @@ function SearchBox({ label, value, onChange }: { label: string; value: string; o
           minWidth: 0,
           minHeight: MIN_TOUCH,
           color: palette.ink,
-          paddingLeft: SPACE.lg,
+          paddingLeft: SPACE.sm,
           paddingRight: value ? 0 : SPACE.lg,
+          ...theme.face("text"),
           fontSize: theme.size(16),
         }}
       />
@@ -272,23 +315,14 @@ function SearchBox({ label, value, onChange }: { label: string; value: string; o
             opacity: pressed ? 0.6 : 1,
           })}
         >
-          <Text style={{ color: palette.ink, fontSize: theme.size(24), fontWeight: "600" }} importantForAccessibility="no">
-            ×
-          </Text>
+          <Icon name="close" size={theme.size(20)} />
         </Pressable>
       ) : null}
     </View>
   );
 }
 
-// One row of tabs that scrolls sideways, so pills keep their natural width at
-// any font scale instead of squeezing or truncating.
-function CategoryPills({
-  value,
-  counts,
-  spoken,
-  onChange,
-}: {
+function Categories({ value, counts, spoken, onChange }: {
   value: CategoryFilter;
   counts: CategoryCounts;
   spoken: (locale: Locale, count: number) => string;
@@ -298,36 +332,23 @@ function CategoryPills({
   const t = UI[locale];
   const options: readonly CategoryFilter[] = ["all", ...CATEGORIES];
   return (
-    <View accessibilityRole="tablist" accessibilityLabel={t.categories} testID="category-pills">
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        keyboardShouldPersistTaps="handled"
-        contentContainerStyle={{ gap: SPACE.sm, paddingVertical: 2, alignItems: "center" }}
-      >
-        {options.map((option) => {
-          const name = option === "all" ? t.all : CATEGORY_LABELS[locale][option];
-          const count = counts[option];
-          return (
-            <Button
-              key={option}
-              testID={`category-pill-${option}`}
-              role="tab"
-              variant="pill"
-              active={option === value}
-              label={`${name} · ${count}`}
-              accessibilityLabel={`${name}, ${spoken(locale, count)}`}
-              onPress={() => onChange(option)}
-            />
-          );
+    <View testID="category-pills">
+      <WordTabs
+        testID="category-pill"
+        label={t.categories}
+        value={value}
+        onChange={onChange}
+        tabs={options.map((id) => {
+          const label = id === "all" ? t.all : CATEGORY_LABELS[locale][id];
+          return { id, label, accessibilityLabel: `${label}, ${spoken(locale, counts[id])}` };
         })}
-      </ScrollView>
+      />
     </View>
   );
 }
 
-function TopicCard({ topic, locked }: { topic: TopicSummary; locked: boolean }) {
-  const { state, locale, theme } = useApp();
+function TopicCard({ topic, locked, width }: { topic: TopicSummary; locked: boolean; width: number | undefined }) {
+  const { state, locale } = useApp();
   const t = UI[locale];
   const wonder = getWonder(topic.slug);
   // A wonder goes by its play name, as on Home and Badges, with its question below.
@@ -336,64 +357,41 @@ function TopicCard({ topic, locked }: { topic: TopicSummary; locked: boolean }) 
   const stars = starsWon(state.progress, topic.slug);
   const explored = state.passport.explored.includes(topic.slug);
   const saved = state.savedSlugs.includes(topic.slug);
-  const marks = [locked ? t.plusBadge : null, explored ? t.explored : null, saved ? t.savedLabel : null].filter((mark) => mark !== null);
+  const marks = [
+    locked ? t.plusBadge : null,
+    stars > 0 ? fill(t.starsLabel, { n: stars }) : null,
+    explored ? t.explored : null,
+    saved ? t.savedLabel : null,
+  ].filter((mark) => mark !== null);
+  const does = wonder ? t.play : t.readIt;
   return (
-    <Card style={{ padding: SPACE.md, gap: SPACE.sm }}>
-      <Pressable
-        testID={`topic-card-${topic.slug}`}
-        accessibilityRole="link"
-        accessibilityLabel={[name, ...(question ? [question] : []), CATEGORY_LABELS[locale][topic.category], ...marks].join(", ")}
-        onPress={() => openTopic(topic.slug)}
-        style={({ pressed }) => ({
-          minHeight: MIN_TOUCH,
-          flexDirection: "row",
-          flexWrap: "wrap",
-          alignItems: "center",
-          gap: SPACE.md,
-          opacity: pressed ? 0.85 : 1,
-        })}
-      >
-        <View style={{ width: theme.size(104) }}>
-          <Illustration svg={topic.illustrationSvg} aspect={1.3} />
-        </View>
-        <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: theme.size(150), gap: 2 }}>
-          <Txt size={13} tone="muted" bold>
-            {CATEGORY_LABELS[locale][topic.category]}
-          </Txt>
-          <Txt size={18} bold>
-            {name}
-          </Txt>
-          {question ? <Txt size={15}>{question}</Txt> : null}
-          {locked ? <PlusBadge testID={`topic-card-plus-${topic.slug}`} /> : null}
-          {stars > 0 ? <Stars stars={stars} size={16} /> : null}
-          {explored || saved ? (
-            <Txt size={13} tone="ok" bold>
-              {[explored ? `✓ ${t.explored}` : null, saved ? `★ ${t.savedLabel}` : null].filter((mark) => mark !== null).join("  ")}
-            </Txt>
-          ) : null}
-        </View>
-      </Pressable>
-      {wonder && !locked ? (
-        <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
-          <Button
-            testID={`topic-play-${topic.slug}`}
-            variant="primary"
-            role="link"
-            label={`▶ ${t.play}`}
-            accessibilityLabel={`${t.play}: ${name}`}
-            style={{ flexGrow: 1 }}
-            onPress={() => openPlay(topic.slug)}
-          />
+    <PictureCard
+      testID={`topic-card-${topic.slug}`}
+      art={<Cover slug={topic.slug} />}
+      title={name}
+      note={question}
+      mark={wonder ? "play" : "book"}
+      locked={locked}
+      width={width}
+      accessibilityLabel={[locked ? name : `${does}: ${name}`, ...(question ? [question] : []), CATEGORY_LABELS[locale][topic.category], ...marks].join(", ")}
+      onPress={() => openTopic(topic.slug)}
+      action={
+        wonder && !locked ? (
           <Button
             testID={`topic-read-${topic.slug}`}
+            variant="quiet"
             role="link"
-            label={`📖 ${t.readIt}`}
+            icon="book"
+            label={t.readIt}
             accessibilityLabel={`${t.readIt}: ${name}`}
-            style={{ flexGrow: 1 }}
             onPress={() => openArticle(topic.slug)}
           />
-        </View>
-      ) : null}
-    </Card>
+        ) : null
+      }
+    >
+      {stars > 0 ? <Stars stars={stars} size={16} /> : null}
+      {explored && stars === 0 ? <Mark icon="check" label={t.explored} /> : null}
+      {saved ? <Mark icon="star" filled label={t.savedLabel} /> : null}
+    </PictureCard>
   );
 }
