@@ -12,11 +12,14 @@
     "vi": "Năm 1997, có thứ gì đó dưới biển phát ra tiếng cực lớn. Quái vật chăng?"
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "A piece of a giant iceberg with small bits of ice floating off it, seen from space. It is a different iceberg, not the one that made the Bloop",
+      "vi": "Một phần tảng băng khổng lồ với nhiều mảnh băng nhỏ trôi ra, nhìn từ vũ trụ. Đây là tảng băng khác, không phải tảng đã gây ra tiếng Bloop"
+    },
+    "credit": "NASA, Expedition 16 crew",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss016e023198"
   },
   "guess": {
     "question": {
