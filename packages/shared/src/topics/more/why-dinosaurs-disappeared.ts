@@ -143,9 +143,9 @@ export const whyDinosaursDisappeared = defineTopic({
         didYouKnow: "If the asteroid had arrived minutes later, it might have hit deeper water and thrown up less sunlight-blocking rock.",
         quiz: {
           question: "Why is iridium important evidence?",
-          choices: ["Dinosaurs stored it in their bones", "It's rare in Earth's crust but common in meteorites", "It only forms in volcanoes"],
+          choices: ["Dinosaurs stored it in their bones", "It is common in meteorites", "It only forms in volcanoes"],
           correctIndex: 1,
-          explanation: "A worldwide spike of iridium suggests that a large space rock hit Earth.",
+          explanation: "Iridium is rare in Earth's crust. A worldwide spike of it suggests that a large space rock hit Earth.",
         },
         previewQuestion: "Was it the asteroid, the volcanoes or both?",
       },
@@ -216,9 +216,9 @@ export const whyDinosaursDisappeared = defineTopic({
         didYouKnow: "Nếu tiểu hành tinh đến muộn vài phút, nó có thể đã rơi vào vùng nước sâu hơn và hất lên ít đá che nắng hơn.",
         quiz: {
           question: "Vì sao iridium là bằng chứng quan trọng?",
-          choices: ["Khủng long tích trữ nó trong xương", "Nó hiếm trong vỏ Trái Đất nhưng phổ biến trong thiên thạch", "Nó chỉ hình thành trong núi lửa"],
+          choices: ["Khủng long tích trữ nó trong xương", "Nó có nhiều trong thiên thạch", "Nó chỉ hình thành trong núi lửa"],
           correctIndex: 1,
-          explanation: "Lượng iridium tăng vọt trên toàn cầu gợi ý rằng một tảng đá vũ trụ lớn đã đâm vào Trái Đất.",
+          explanation: "Iridium rất hiếm trong vỏ Trái Đất. Lượng iridium tăng vọt trên toàn cầu gợi ý rằng một tảng đá vũ trụ lớn đã đâm vào Trái Đất.",
         },
         previewQuestion: "Do tiểu hành tinh, do núi lửa, hay do cả hai?",
       },

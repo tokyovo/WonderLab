@@ -8,7 +8,7 @@ export const howFishSauceIsMade = defineWonder({
   hook: t("Change the salt, and a different tiny team takes over the barrel.", "Đổi lượng muối, và một đội tí hon khác sẽ chiếm cả thùng."),
   guess: {
     question: t("Fish sauce makers have three baskets of little anchovies. How much salt do they add?", "Người làm nước mắm có ba rổ cá cơm. Họ cho vào bao nhiêu muối?"),
-    choices: [t("A few spoonfuls", "Vài thìa"), t("About a whole basket", "Khoảng cả một rổ"), t("None at all", "Không cho chút nào")],
+    choices: [t("Just a few small spoonfuls", "Vài thìa"), t("About a whole basket", "Khoảng cả một rổ"), t("None at all", "Không cho chút nào")],
     correct: 1,
     why: t("In Phú Quốc it is about three parts fish to one part salt. That much salt keeps the fish from rotting.", "Ở Phú Quốc, cứ khoảng ba phần cá thì một phần muối. Nhiều muối như thế thì cá mới không bị thối."),
   },

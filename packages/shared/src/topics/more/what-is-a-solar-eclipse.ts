@@ -81,15 +81,15 @@ export const whatIsASolarEclipse = defineTopic({
   prediction: {
     en: {
       question: "Guess first: why isn't there a solar eclipse every month?",
-      choices: ["The Moon sometimes stops moving", "Clouds always hide it", "The Moon's path is tilted, so its shadow usually misses Earth"],
+      choices: ["The Moon sometimes stops for a rest", "Clouds always hide it from us", "The Moon's path is a bit tilted"],
       correctIndex: 2,
-      explanation: "The Moon's path is tilted by about 5 degrees, so most new Moons pass above or below the Sun.",
+      explanation: "The Moon's path is tilted by about 5 degrees. Most new Moons pass above or below the Sun, and the shadow misses Earth.",
     },
     vi: {
       question: "Đoán trước nhé: vì sao không phải tháng nào cũng có nhật thực?",
-      choices: ["Có lúc Mặt Trăng đứng yên", "Mây lúc nào cũng che mất", "Đường đi của Mặt Trăng bị nghiêng nên bóng thường trượt khỏi Trái Đất"],
+      choices: ["Có lúc Mặt Trăng đứng yên để nghỉ", "Mây lúc nào cũng che mất nhật thực", "Đường đi của Mặt Trăng hơi nghiêng"],
       correctIndex: 2,
-      explanation: "Đường đi của Mặt Trăng nghiêng khoảng 5 độ, nên phần lớn các tháng nó đi chệch lên trên hoặc xuống dưới Mặt Trời.",
+      explanation: "Đường đi của Mặt Trăng nghiêng khoảng 5 độ. Phần lớn các tháng nó đi chệch lên trên hoặc xuống dưới Mặt Trời, nên bóng của nó trượt khỏi Trái Đất.",
     },
   },
   coReadPrompts: {
@@ -162,7 +162,7 @@ export const whatIsASolarEclipse = defineTopic({
         didYouKnow: "Astronomers in China were predicting eclipses as early as the 4th century BC.",
         quiz: {
           question: "What makes an eclipse annular instead of total?",
-          choices: ["It happens at night", "Earth's shadow covers the Moon", "The Moon is too far away to cover the whole Sun"],
+          choices: ["It happens in the middle of the night", "Earth's shadow covers the Moon", "The Moon is farther away than usual"],
           correctIndex: 2,
           explanation: "A more distant Moon looks smaller, so a ring of Sun stays visible. Eclipse glasses are needed the whole time.",
         },
@@ -197,7 +197,7 @@ export const whatIsASolarEclipse = defineTopic({
         didYouKnow: "Lúc có nhật thực, nắng lọt qua cái rổ nhiều lỗ sẽ in xuống đất rất nhiều Mặt Trời tí hon hình lưỡi liềm.",
         quiz: {
           question: "Muốn xem nhật thực, bạn phải dùng gì?",
-          choices: ["Kính râm thật đen", "Kính xem nhật thực đạt chuẩn", "Lấy ngón tay che mắt"],
+          choices: ["Kính râm thật đen và to", "Kính xem nhật thực đạt chuẩn", "Lấy mấy ngón tay che trước mắt"],
           correctIndex: 1,
           explanation: "Chỉ kính xem nhật thực đạt chuẩn mới bảo vệ được mắt bạn. Hãy nhờ người lớn kiểm tra kính.",
         },
@@ -245,7 +245,7 @@ export const whatIsASolarEclipse = defineTopic({
         didYouKnow: "Từ thế kỷ 4 trước Công nguyên, các nhà thiên văn Trung Quốc đã bắt đầu dự đoán nhật thực.",
         quiz: {
           question: "Vì sao có lúc là nhật thực hình khuyên chứ không phải toàn phần?",
-          choices: ["Vì nó xảy ra vào ban đêm", "Vì bóng Trái Đất che Mặt Trăng", "Vì Mặt Trăng ở quá xa nên không che hết Mặt Trời"],
+          choices: ["Vì nó xảy ra vào ban đêm", "Vì bóng Trái Đất che Mặt Trăng", "Vì Mặt Trăng đang ở xa ta hơn"],
           correctIndex: 2,
           explanation: "Mặt Trăng ở xa thì trông nhỏ hơn, nên vẫn còn một vòng Mặt Trời sáng. Suốt thời gian đó phải dùng kính xem nhật thực.",
         },

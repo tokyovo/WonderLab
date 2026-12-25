@@ -12,7 +12,7 @@ export const whyBeesDance = defineWonder({
   hook: t("Be a bee. Tell your sisters where the flowers are, without a word.", "Hãy làm một cô ong và chỉ cho chị em chỗ có hoa mà không nói lời nào."),
   guess: {
     question: t("It is dark inside the hive. A bee dances straight up the wall of honeycomb. What is she saying?", "Trong tổ tối om. Một cô ong nhảy thẳng lên trên vách tổ. Cô đang nói gì?"),
-    choices: [t("“The flowers are up in a tree”", "“Hoa ở trên cây cao”"), t("“I'm happy to be home”", "“Về nhà vui quá”"), t("“Fly toward the Sun”", "“Hãy bay về phía Mặt Trời”")],
+    choices: [t("“The flowers are up in a tree”", "“Hoa ở tít trên ngọn cây cao”"), t("“I'm happy to be home”", "“Về nhà vui quá”"), t("“Fly toward the Sun”", "“Hãy bay về phía Mặt Trời”")],
     correct: 2,
     why: t("Inside the hive, “up” stands for “toward the Sun”. The bees outside then follow the real Sun.", "Trong tổ, “lên trên” có nghĩa là “về phía Mặt Trời”. Ra ngoài, ong sẽ nhìn Mặt Trời thật để bay."),
   },

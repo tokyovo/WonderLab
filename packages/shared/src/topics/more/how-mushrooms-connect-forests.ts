@@ -107,7 +107,7 @@ export const howMushroomsConnectForests = defineTopic({
         didYouKnow: "Fungi are not plants. They can't make food from sunlight.",
         quiz: {
           question: "What does the fungus bring to the tree?",
-          choices: ["Leaves", "Sunlight", "Water and minerals"],
+          choices: ["New green leaves", "Bottled sunlight", "Water and minerals"],
           correctIndex: 2,
           explanation: "Its threads reach into tiny spaces and bring back water and minerals.",
         },
@@ -126,9 +126,9 @@ export const howMushroomsConnectForests = defineTopic({
         didYouKnow: "The ghost pipe is a white plant with no chlorophyll. It takes its food from fungi that get sugar from trees.",
         quiz: {
           question: "Why is it hard to prove that food moved through a fungus?",
-          choices: ["Trees hide from scientists", "It could also have moved through soil or roots", "Fungi glow too brightly"],
+          choices: ["Trees hide it from the scientists", "It may have gone through soil", "The fungi glow far too brightly"],
           correctIndex: 1,
-          explanation: "There are several paths underground, and separating them is tricky.",
+          explanation: "Food could also have moved through the soil or through roots that touch. There are several paths underground, and separating them is tricky.",
         },
         previewQuestion: "Do trees really have their own internet?",
         tryAtHome: {
@@ -159,9 +159,9 @@ export const howMushroomsConnectForests = defineTopic({
         didYouKnow: "The only published test of tree-to-tree insect warnings through fungi used potted seedlings, and the effect disappeared when their roots could also touch.",
         quiz: {
           question: "Why were cedar seedlings useful in the 1997 study?",
-          choices: ["They grow faster than fir", "They make their own isotopes", "They lack ectomycorrhizal fungi, so they served as a comparison"],
+          choices: ["They grow much faster than fir seedlings", "They make their own carbon isotopes", "They lack that kind of fungus"],
           correctIndex: 2,
-          explanation: "Low uptake by cedar suggested that soil alone did not explain the carbon reaching the fir.",
+          explanation: "Cedars have no ectomycorrhizal fungi, so they served as a comparison. Low uptake by cedar suggested that soil alone did not explain the carbon reaching the fir.",
         },
         previewQuestion: "What experiment would convince a skeptic that trees feed each other through fungi?",
         openQuestions: [
@@ -180,7 +180,7 @@ export const howMushroomsConnectForests = defineTopic({
         didYouKnow: "Nấm không phải là cây xanh. Nấm không tự làm ra thức ăn từ ánh nắng được.",
         quiz: {
           question: "Nấm mang gì đến cho cây?",
-          choices: ["Lá", "Ánh nắng", "Nước và muối khoáng"],
+          choices: ["Những chiếc lá mới", "Ánh nắng ban ngày", "Nước và muối khoáng"],
           correctIndex: 2,
           explanation: "Sợi nấm len vào những khe rất nhỏ rồi mang về nước và muối khoáng.",
         },
@@ -199,7 +199,7 @@ export const howMushroomsConnectForests = defineTopic({
         didYouKnow: "Có loài cây màu trắng, tên tiếng Anh là ghost pipe, không hề có diệp lục. Nó lấy thức ăn từ những loài nấm nhận đường của cây rừng.",
         quiz: {
           question: "Vì sao khó chứng minh thức ăn đã đi qua sợi nấm?",
-          choices: ["Cây trốn các nhà khoa học", "Nó cũng có thể đi qua đất hoặc rễ", "Nấm phát sáng quá chói"],
+          choices: ["Cây giấu không cho nhà khoa học thấy", "Nó cũng có thể đi qua đất hoặc rễ", "Nấm phát sáng quá chói mắt"],
           correctIndex: 1,
           explanation: "Dưới đất có nhiều đường đi, và tách riêng từng đường rất khó.",
         },
@@ -218,7 +218,7 @@ export const howMushroomsConnectForests = defineTopic({
         didYouKnow: "Những cây họ dầu cao lớn của Việt Nam thuộc họ thực vật cộng sinh với loại nấm bọc quanh rễ, giống như thông và sồi.",
         quiz: {
           question: "Bài tổng quan năm 2023 kết luận điều gì?",
-          choices: ["Những lời kể phổ biến vượt quá bằng chứng thực địa", "Nấm không hề nối với cây", "Đã chứng minh cây mẹ nuôi cây con"],
+          choices: ["Lời kể phổ biến đi xa hơn bằng chứng", "Nấm hoàn toàn không hề nối với rễ cây", "Đã chứng minh được cây mẹ nuôi cây con"],
           correctIndex: 0,
           explanation: "Mối nối là có thật, nhưng ý tưởng cây giúp nhau ở khắp nơi thì thiếu bằng chứng vững chắc.",
         },
@@ -232,9 +232,9 @@ export const howMushroomsConnectForests = defineTopic({
         didYouKnow: "Thử nghiệm duy nhất đã công bố về việc cây báo động sâu hại qua nấm dùng cây con trồng chậu, và hiệu ứng biến mất khi rễ của chúng cũng chạm được vào nhau.",
         quiz: {
           question: "Vì sao cây con tuyết tùng có ích trong nghiên cứu năm 1997?",
-          choices: ["Chúng lớn nhanh hơn linh sam", "Chúng tự tạo ra đồng vị", "Chúng không có nấm ngoại cộng sinh nên dùng để so sánh"],
+          choices: ["Chúng lớn nhanh hơn linh sam rất nhiều", "Chúng tự tạo ra đồng vị carbon", "Chúng không có loại nấm này"],
           correctIndex: 2,
-          explanation: "Tuyết tùng hấp thụ ít, gợi ý rằng chỉ riêng đường qua đất không giải thích được lượng carbon đến linh sam.",
+          explanation: "Tuyết tùng không có nấm ngoại cộng sinh nên dùng để so sánh. Chúng hấp thụ ít, gợi ý rằng chỉ riêng đường qua đất không giải thích được lượng carbon đến linh sam.",
         },
         previewQuestion: "Thí nghiệm nào đủ thuyết phục một người hoài nghi rằng cây nuôi nhau qua nấm?",
         openQuestions: [

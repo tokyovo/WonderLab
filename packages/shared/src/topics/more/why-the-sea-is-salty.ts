@@ -142,12 +142,12 @@ export const whyTheSeaIsSalty = defineTopic({
         quiz: {
           question: "Why does so much sodium and chloride collect in the ocean?",
           choices: [
-            "Fish produce them",
-            "The Moon pulls them in",
-            "They are not used up quickly, so they stay a long time",
+            "Fish make them inside their bodies",
+            "The Moon pulls them into the sea",
+            "They stay in the water very long",
           ],
           correctIndex: 2,
-          explanation: "Many other ions are taken up by living things. Sodium and chloride mostly stay dissolved.",
+          explanation: "Many other ions are taken up by living things. Sodium and chloride are not used up quickly, so they mostly stay dissolved.",
         },
         previewQuestion: "If rivers feed the sea, why is only the sea salty?",
         tryAtHome: {
@@ -174,12 +174,12 @@ export const whyTheSeaIsSalty = defineTopic({
         quiz: {
           question: "Why is the Red Sea unusually salty?",
           choices: [
-            "It is colored by red salt",
-            "High evaporation and little river water",
-            "Its fish release salt",
+            "It is colored by a bright red salt",
+            "It loses water fast to the hot air",
+            "Its fish release salt all day long",
           ],
           correctIndex: 1,
-          explanation: "Water evaporates quickly in the heat and very little fresh water flows in to replace it.",
+          explanation: "Water evaporates quickly in the heat, and very little river water flows in to replace it.",
         },
         previewQuestion: "If rivers add salt every year, why isn't the sea getting much saltier?",
       },
@@ -252,12 +252,12 @@ export const whyTheSeaIsSalty = defineTopic({
         quiz: {
           question: "Vì sao có nhiều sodium và chloride trong biển đến thế?",
           choices: [
-            "Vì cá tạo ra chúng",
+            "Vì cá tạo ra chúng trong cơ thể",
             "Vì Mặt Trăng hút chúng về biển",
-            "Vì chúng ít bị dùng hết nên ở lại rất lâu",
+            "Vì chúng ở lại trong nước rất lâu",
           ],
           correctIndex: 2,
-          explanation: "Nhiều loại ion khác được sinh vật hấp thụ. Sodium và chloride phần lớn vẫn tan trong nước.",
+          explanation: "Nhiều loại ion khác được sinh vật hấp thụ. Sodium và chloride ít bị dùng hết nên phần lớn vẫn tan trong nước.",
         },
         previewQuestion: "Sông đổ ra biển, vậy sao chỉ có biển mặn?",
         tryAtHome: {
@@ -284,9 +284,9 @@ export const whyTheSeaIsSalty = defineTopic({
         quiz: {
           question: "Vì sao Biển Đỏ mặn khác thường?",
           choices: [
-            "Vì có muối màu đỏ",
-            "Vì nước bay hơi mạnh và ít nước sông đổ vào",
-            "Vì cá ở đó thải ra muối",
+            "Vì dưới đáy có loại muối màu đỏ",
+            "Vì nước ở đó bay hơi rất mạnh",
+            "Vì cá ở đó thải ra muối suốt ngày",
           ],
           correctIndex: 1,
           explanation: "Trời nóng làm nước bay hơi nhanh, trong khi có rất ít nước ngọt chảy vào bù lại.",

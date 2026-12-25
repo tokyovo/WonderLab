@@ -61,7 +61,7 @@ export const greatPyramid = defineWonder({
     },
     {
       question: t("Why does dry sand make a sledge hard to pull?", "Vì sao kéo xe trượt trên cát khô lại nặng?"),
-      choices: [t("Dry sand is a magnet", "Cát khô là nam châm"), t("It piles up in front of the sledge", "Cát dồn thành đống phía trước xe"), t("Dry sand is always hot", "Cát khô lúc nào cũng nóng")],
+      choices: [t("Dry sand is a magnet for heavy stones", "Cát khô là nam châm hút các tảng đá"), t("It piles up in front of the sledge", "Cát dồn thành đống phía trước xe"), t("Dry sand is always hot", "Cát khô lúc nào cũng nóng")],
       correct: 1,
       why: t("The team has to push through a little hill of sand all the way.", "Cả đội phải vừa kéo đá vừa đẩy một đụn cát nhỏ suốt quãng đường."),
     },

@@ -56,7 +56,7 @@ export const howFloatingMarketsWork = defineWonder({
     },
     {
       question: t("Rain is filling your boat. Why should you scoop the water out?", "Mưa làm nước đọng đầy ghe. Vì sao phải tát nước ra?"),
-      choices: [t("Rain makes wood shrink", "Nước mưa làm gỗ co lại"), t("Water takes the place of light air", "Nước chiếm chỗ của không khí rất nhẹ"), t("Fish may move in", "Cá có thể vào ở")],
+      choices: [t("Rain makes wood shrink", "Nước mưa làm gỗ co lại"), t("Water is much heavier than air", "Nước nặng hơn không khí nhiều"), t("Fish may move in and never leave", "Cá có thể vào ở rồi không chịu đi")],
       correct: 1,
       why: t("Air weighs almost nothing. When water replaces it, the boat gets heavy and can carry very little.", "Không khí gần như chẳng nặng gì. Nước chiếm chỗ thì ghe nặng trĩu, chở chẳng được bao nhiêu."),
     },

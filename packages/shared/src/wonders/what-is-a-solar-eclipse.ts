@@ -8,7 +8,7 @@ export const whatIsASolarEclipse = defineWonder({
   hook: t("Slide the little Moon and turn day into darkness!", "Đẩy Mặt Trăng bé nhỏ để ban ngày hóa tối!"),
   guess: {
     question: t("The Sun is about 400 times wider than the Moon. How can the Moon hide it?", "Mặt Trời rộng gấp khoảng 400 lần Mặt Trăng. Sao Mặt Trăng che được nó?"),
-    choices: [t("The Moon is also much closer to us", "Mặt Trăng ở gần ta hơn rất nhiều"), t("The Moon swells up", "Mặt Trăng phồng to ra"), t("The Sun shrinks for a while", "Mặt Trời co lại một lúc")],
+    choices: [t("The Moon is much closer to us", "Mặt Trăng ở gần ta hơn nhiều"), t("The Moon swells up like a balloon", "Mặt Trăng phồng to như quả bóng"), t("The Sun shrinks for a while", "Mặt Trời co lại một lúc")],
     correct: 0,
     why: t("The Sun is 400 times wider, but also about 400 times farther away. In the sky they look the same size!", "Mặt Trời rộng gấp 400 lần, nhưng cũng ở xa hơn khoảng 400 lần. Nhìn từ đây, trông hai bên to bằng nhau!"),
   },
@@ -51,7 +51,7 @@ export const whatIsASolarEclipse = defineWonder({
   prove: [
     {
       question: t("A solar eclipse is starting. What do you do?", "Nhật thực sắp bắt đầu. Bạn làm gì?"),
-      choices: [t("Look quickly, just once", "Nhìn thật nhanh một cái"), t("Wear dark sunglasses", "Đeo kính râm thật đen"), t("Use proper eclipse glasses", "Dùng kính xem nhật thực đạt chuẩn")],
+      choices: [t("Look quickly, just once", "Nhìn thật nhanh một cái"), t("Wear dark sunglasses", "Đeo chiếc kính râm đen nhất trong nhà"), t("Use proper eclipse glasses", "Dùng kính xem nhật thực đạt chuẩn")],
       correct: 2,
       why: t("Eclipse glasses are thousands of times darker than sunglasses. A quick peek can still hurt you.", "Kính xem nhật thực tối hơn kính râm hàng nghìn lần. Chỉ liếc một cái cũng có thể hại mắt."),
     },

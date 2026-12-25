@@ -8,7 +8,7 @@ export const howTelescopesSeeThePast = defineWonder({
   hook: t("Every light in the sky is a letter from the past. How old is yours?", "Mỗi đốm sáng trên trời là một lá thư từ quá khứ. Thư của bạn bao nhiêu tuổi?"),
   guess: {
     question: t("You look at a star tonight. When did its light leave the star?", "Tối nay bạn ngắm một ngôi sao. Ánh sáng ấy rời ngôi sao từ khi nào?"),
-    choices: [t("Right now", "Ngay lúc này"), t("Years ago", "Từ nhiều năm trước"), t("This morning", "Từ sáng nay")],
+    choices: [t("Right now", "Ngay lúc này"), t("Years ago", "Từ nhiều năm trước"), t("This morning", "Từ lúc sáng sớm hôm nay")],
     correct: 1,
     why: t("Light is the fastest thing there is, but stars are so far away that it still travels for years.", "Ánh sáng nhanh nhất vũ trụ, nhưng các ngôi sao ở quá xa nên nó vẫn phải đi nhiều năm."),
   },

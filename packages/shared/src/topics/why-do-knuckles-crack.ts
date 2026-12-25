@@ -88,9 +88,9 @@ export const whyDoKnucklesCrack = defineTopic({
     en: {
       question: "Guess first: what makes the pop when a knuckle cracks?",
       choices: [
-        "Two bones knocking together",
-        "A gas bubble in the fluid inside the joint",
-        "A tiny bit of bone breaking",
+        "Two finger bones knocking together",
+        "A gas bubble in the joint fluid",
+        "A tiny bit of bone breaking off",
       ],
       correctIndex: 1,
       explanation:
@@ -99,9 +99,9 @@ export const whyDoKnucklesCrack = defineTopic({
     vi: {
       question: "Đoán trước: tiếng rắc khi bẻ khớp ngón tay từ đâu mà ra?",
       choices: [
-        "Hai đầu xương va vào nhau",
-        "Một bọt khí trong chất dịch bên trong khớp",
-        "Một mẩu xương nhỏ bị gãy",
+        "Hai đầu xương va mạnh vào nhau",
+        "Một bọt khí trong dịch khớp",
+        "Một mẩu xương nhỏ xíu bị gãy",
       ],
       correctIndex: 1,
       explanation:
@@ -136,7 +136,7 @@ export const whyDoKnucklesCrack = defineTopic({
         quiz: {
           question: "What makes the popping sound in a knuckle?",
           choices: [
-            "A gas bubble in the joint's slippery liquid",
+            "A gas bubble inside the joint",
             "Two bones breaking a tiny bit",
             "Air sneaking in through your skin",
           ],
@@ -173,9 +173,9 @@ export const whyDoKnucklesCrack = defineTopic({
         quiz: {
           question: "Why can't the same knuckle crack again right away?",
           choices: [
-            "The bone has to grow back",
+            "The bone has to grow back together",
             "The skin has to stretch out first",
-            "The gas needs time to dissolve back into the joint fluid",
+            "The gas has to dissolve again",
           ],
           correctIndex: 2,
           explanation:
@@ -209,7 +209,7 @@ export const whyDoKnucklesCrack = defineTopic({
         quiz: {
           question: "What did Donald Unger's 60-year self-experiment suggest?",
           choices: [
-            "Cracking did not lead to more arthritis in the cracked hand",
+            "Cracking did not bring on arthritis",
             "The cracked hand developed arthritis first",
             "Cracking made the finger bones stronger",
           ],
@@ -304,7 +304,7 @@ export const whyDoKnucklesCrack = defineTopic({
           choices: [
             "Vì xương cần thời gian mọc lại",
             "Vì da phải giãn ra trước đã",
-            "Vì khí cần thời gian hòa tan trở lại vào dịch khớp",
+            "Vì khí phải tan trở lại vào dịch khớp",
           ],
           correctIndex: 2,
           explanation:
@@ -338,8 +338,8 @@ export const whyDoKnucklesCrack = defineTopic({
         quiz: {
           question: "Thí nghiệm 60 năm trên chính mình của Donald Unger gợi ý điều gì?",
           choices: [
-            "Bẻ khớp không làm tay được bẻ bị viêm khớp nhiều hơn",
-            "Tay được bẻ bị viêm khớp trước",
+            "Bẻ khớp không gây thêm viêm khớp",
+            "Tay được bẻ bị viêm khớp sớm hơn",
             "Bẻ khớp làm xương ngón tay chắc hơn",
           ],
           correctIndex: 0,
@@ -362,9 +362,9 @@ export const whyDoKnucklesCrack = defineTopic({
         quiz: {
           question: "Nghiên cứu MRI thời gian thực năm 2015 thấy gì đúng lúc khớp kêu rắc?",
           choices: [
-            "Một bọt khí vỡ hoàn toàn",
-            "Một hốc khí hình thành trong khớp",
-            "Sụn bị rách khỏi xương",
+            "Một bọt khí vỡ tan hoàn toàn",
+            "Một hốc khí hiện ra trong khớp",
+            "Sụn bị rách và bong khỏi xương",
           ],
           correctIndex: 1,
           explanation:

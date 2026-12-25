@@ -106,9 +106,9 @@ export const howSeedsTravel = defineTopic({
         didYouKnow: "Some squirrels bury nuts and don't come back for all of them. The ones they leave can grow into trees.",
         quiz: {
           question: "How does a burr get around?",
-          choices: ["It swims", "It hooks on to fur and clothes", "It rolls uphill"],
+          choices: ["It swims down the river", "It hooks on to fur", "It rolls uphill by itself"],
           correctIndex: 1,
-          explanation: "Tiny hooks hold it tight until it falls off somewhere new.",
+          explanation: "Tiny hooks hold it tight to fur or clothes until it falls off somewhere new.",
         },
         previewQuestion: "Guess: how can a seed cross the sea?",
         tryAtHome: {
@@ -125,7 +125,7 @@ export const howSeedsTravel = defineTopic({
         didYouKnow: "Hook-and-loop fasteners were inspired by burrs. Engineer George de Mestral studied the ones stuck to his dog in the 1940s.",
         quiz: {
           question: "Why do wind-carried plants usually make many seeds?",
-          choices: ["Wind only blows in autumn", "Seeds weigh the plant down", "Few seeds will land somewhere good"],
+          choices: ["The wind only blows in the autumn", "Heavy seeds hold the plant down", "Few seeds land somewhere good"],
           correctIndex: 2,
           explanation: "Wind drops seeds at random, so large numbers raise the odds.",
         },
@@ -158,9 +158,9 @@ export const howSeedsTravel = defineTopic({
         didYouKnow: "High-speed video showed that sandbox tree seeds fly with backspin, not topspin as had been assumed.",
         quiz: {
           question: "What does the Janzen–Connell hypothesis propose?",
-          choices: ["Specialist enemies make life harder for seeds near the parent", "Seeds near the parent always grow best", "Wind carries seeds farther than birds do"],
+          choices: ["Enemies near the parent attack seeds", "Seeds near the parent always grow best", "Wind carries seeds farther than birds do"],
           correctIndex: 0,
-          explanation: "If enemies gather around parents, distance improves survival and leaves room for other species.",
+          explanation: "Specialist enemies gather around the parent tree. Seeds that travel farther survive better, and that leaves room for other species.",
         },
         previewQuestion: "Why might island plants lose the power to send their seeds far?",
         openQuestions: [
@@ -179,9 +179,9 @@ export const howSeedsTravel = defineTopic({
         didYouKnow: "Có những chú sóc chôn hạt xuống đất rồi không quay lại lấy hết. Những hạt bị bỏ lại có thể mọc thành cây.",
         quiz: {
           question: "Quả ké đi xa bằng cách nào?",
-          choices: ["Nó bơi", "Nó móc vào lông thú và quần áo", "Nó lăn ngược lên dốc"],
+          choices: ["Nó bơi theo dòng sông", "Nó móc vào lông thú", "Nó tự lăn ngược lên dốc"],
           correctIndex: 1,
-          explanation: "Những cái móc tí hon bám chặt cho đến khi quả rơi xuống một nơi mới.",
+          explanation: "Những cái móc tí hon bám chặt vào lông thú hay quần áo, cho đến khi quả rơi xuống một nơi mới.",
         },
         previewQuestion: "Đoán xem: làm sao một hạt giống vượt được biển?",
         tryAtHome: {
@@ -231,9 +231,9 @@ export const howSeedsTravel = defineTopic({
         didYouKnow: "Video tốc độ cao cho thấy hạt vông đồng bay với xoáy ngược, chứ không phải xoáy tới như người ta từng nghĩ.",
         quiz: {
           question: "Giả thuyết Janzen–Connell nêu điều gì?",
-          choices: ["Kẻ thù chuyên biệt khiến hạt gần cây mẹ khó sống hơn", "Hạt gần cây mẹ luôn lớn tốt nhất", "Gió đưa hạt đi xa hơn chim"],
+          choices: ["Kẻ thù quanh cây mẹ hại hạt ở gần", "Hạt rơi ngay gốc cây mẹ luôn lớn tốt nhất", "Gió luôn đưa hạt đi xa hơn chim"],
           correctIndex: 0,
-          explanation: "Nếu kẻ thù tụ quanh cây mẹ thì đi xa giúp sống sót tốt hơn và chừa chỗ cho loài khác.",
+          explanation: "Kẻ thù chuyên biệt tụ quanh cây mẹ, nên hạt đi xa sống sót tốt hơn và chừa chỗ cho loài khác.",
         },
         previewQuestion: "Vì sao cây trên đảo có thể mất dần khả năng gửi hạt đi xa?",
         openQuestions: [
