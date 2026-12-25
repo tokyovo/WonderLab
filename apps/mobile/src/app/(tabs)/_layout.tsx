@@ -34,6 +34,7 @@ export default function TabsLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
+        sceneStyle: { backgroundColor: palette.paper },
         tabBarActiveTintColor: palette.ink,
         tabBarInactiveTintColor: palette.muted,
         tabBarStyle: {
