@@ -1,0 +1,180 @@
+{
+  "slug": "why-boomerangs-come-back",
+  "category": "science",
+  "color": "sky",
+  "icon": "🪃",
+  "title": {
+    "en": "Why Do Boomerangs Come Back?",
+    "vi": "Vì sao boomerang quay về?"
+  },
+  "hook": {
+    "en": "It flies away, makes a big circle and returns. But most of them never do!",
+    "vi": "Nó bay đi, lượn một vòng lớn rồi quay về. Nhưng phần lớn boomerang thì không!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a child who has thrown a boomerang. A dotted line shows how it flies in a big circle and comes back",
+      "vi": "Hình vẽ một em bé vừa ném boomerang. Đường chấm cho thấy nó bay một vòng lớn rồi quay lại"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What were most boomerangs in Australia made to do?",
+      "vi": "Phần lớn boomerang ở Úc được làm ra để làm gì?"
+    },
+    "choices": [
+      {
+        "en": "Come back to the thrower's hand",
+        "vi": "Bay trở về tay người ném"
+      },
+      {
+        "en": "Hit an animal and stay there",
+        "vi": "Trúng con mồi và nằm lại đó"
+      },
+      {
+        "en": "Send messages between villages",
+        "vi": "Gửi tin nhắn giữa các làng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Most were heavy hunting tools. The ones that return were used mostly for games and sport.",
+      "vi": "Phần lớn là dụng cụ đi săn khá nặng. Loại biết quay về chủ yếu dùng để chơi và thi tài."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Whoosh! A boomerang spins away over the grass. Then it turns, flies in a big circle and comes back!\n\nIts two arms are little wings. While it spins, the arm on top rushes through the air faster than the arm below. So the air pushes harder on the top one. That makes the boomerang turn a little, again and again, until it has gone all the way around.\n\nBut most boomerangs do not come back. They were made for hunting!",
+      "explorer": "First Nations people in Australia have made boomerangs for thousands of years. Most fly nearly straight and never return. They were tools for hunting. Would you want a heavy hunting stick racing back at your head? The kind that returns was used mostly for sport and games.\n\nIn one game of the Pitta Pitta people in Queensland, at least five men lined up. A thrower sent the boomerang over their heads. When it circled back, they had to jump or duck without leaving their places!\n\nHow does it turn? You throw it standing almost upright, with lots of spin. Each arm is shaped like a wing. The upper arm moves forward with the flight, and the lower one moves backward against it. So the upper arm meets faster air and gets a stronger push. Because the boomerang is spinning, that uneven push does not tip it over. It steers it around instead.",
+      "adult": "Museums and researchers agree on something that surprises most visitors: the majority of boomerangs were never meant to come back. Across Aboriginal Australia, the usual kind was a hunting and fighting tool. When archaeologists examined 100 old boomerangs under the microscope, they also found marks from shaping stone tools. Others were used to dig, to make music or to light fires.\n\nThe returning boomerang is a pair of wings that spins. It is thrown nearly upright, not flat like a frisbee. At any moment, the arm at the top is moving in the direction of flight and the arm at the bottom is moving against it. The top arm therefore cuts through the air faster and gets more lift. Since the boomerang stands on edge, this lift pushes sideways, and it pushes harder at the top.\n\nA stick that did not spin would simply fall over. A spinning object behaves differently. Its reaction appears a quarter of a turn later, as you can feel with a toy gyroscope. So instead of toppling, the boomerang keeps turning its nose, and its path bends into a circle. For a right-handed thrower it curves to the left.\n\nBoomerangs are not only Australian, either. Curved throwing sticks have been found in Poland, Egypt and North America.",
+      "deep_dive": "Picture a boomerang that flies at 20 meters per second while the tips of its arms circle at 15. At the top, the two motions add up to 35. At the bottom they work against each other, and only 5 remain. Lift grows with the square of the speed, so for a moment the upper tip gets 49 times as much as the lower one. This imbalance is a strong twist, and it never stops.\n\nOn a spinning body, a twist does not tip the body in the direction you would expect. It turns the axis of spin sideways, a quarter of a turn later. This is called precession. The boomerang constantly turns to face a new direction, while its lift pulls it toward the middle of the circle.\n\nFrom this, the engineer Hugh Hunt of Cambridge derives a surprising result. In a simple model, the size of the circle does not depend on how hard you throw. Speed and spin cancel out. What counts is the boomerang itself, its mass, size and wing shape, and the density of the air. A harder throw sends it around the same circle faster. Speed and spin must still suit each other, and that is what the flick of the wrist is for.\n\nEven gravity is not needed for the turn. In 2008, the astronaut Takao Doi tried a boomerang on board the International Space Station, and it worked there too.\n\nAnd the oldest one? In a cave in Poland, people left a curved piece of mammoth tusk 72 centimeters long. A study in 2025 put it at roughly 39,000 to 42,000 years old, which may make it the oldest in the world. The date comes from bones found around it, because nobody wanted to damage the tusk itself. Tests suggest that it could fly well but not return. The oldest known wooden boomerangs come from a swamp in South Australia and are about 10,000 years old."
+    },
+    "vi": {
+      "kids": "Vút! Chiếc boomerang vừa xoay vừa bay qua bãi cỏ. Rồi nó rẽ, lượn một vòng thật lớn và quay về!\n\nHai cánh tay của nó là hai chiếc cánh nhỏ. Khi nó xoay, cánh ở trên lao qua không khí nhanh hơn cánh ở dưới. Vì thế không khí đẩy cánh trên mạnh hơn. Boomerang cứ rẽ một chút, một chút nữa, cho đến khi đi hết một vòng tròn.\n\nNhưng phần lớn boomerang không quay về đâu. Người ta làm ra chúng để đi săn!",
+      "explorer": "Các dân tộc bản địa ở Úc đã làm boomerang từ hàng nghìn năm trước. Phần lớn bay gần như thẳng và không bao giờ quay lại. Đó là dụng cụ đi săn. Thử nghĩ xem, bạn có muốn một khúc gỗ nặng lao ngược về phía đầu mình không? Loại biết quay về chủ yếu dùng để chơi và thi tài.\n\nNgười Pitta Pitta ở bang Queensland có một trò chơi thế này. Năm người đàn ông hoặc nhiều hơn đứng thành một hàng. Một người ném boomerang bay qua đầu họ. Khi nó lượn trở lại, họ phải nhảy lên hoặc cúi xuống để tránh mà không được rời chỗ!\n\nVì sao nó rẽ được? Khi ném, người ta cầm nó gần như dựng đứng và cho xoay thật nhanh. Mỗi cánh tay có hình như một chiếc cánh. Cánh trên quay cùng chiều bay, cánh dưới quay ngược chiều bay. Vì vậy cánh trên gặp luồng khí nhanh hơn và bị đẩy mạnh hơn. Do boomerang đang xoay, lực đẩy lệch ấy không làm nó đổ mà lái nó đi vòng.",
+      "adult": "Các bảo tàng và nhà nghiên cứu cùng khẳng định một điều khiến nhiều khách tham quan bất ngờ: phần lớn boomerang không hề được làm ra để quay về. Với thổ dân Úc, loại thông thường là dụng cụ để săn bắn và chiến đấu. Khi soi 100 chiếc boomerang cũ dưới kính hiển vi, các nhà khảo cổ còn thấy dấu vết của việc đẽo gọt công cụ đá. Có chiếc còn dùng để đào đất, gõ nhạc hoặc tạo lửa.\n\nBoomerang biết quay về là một đôi cánh vừa bay vừa xoay. Nó được ném gần như dựng đứng, không nằm ngang như đĩa nhựa. Ở mọi thời điểm, cánh tay phía trên chuyển động cùng chiều bay, cánh tay phía dưới chuyển động ngược lại. Vì thế cánh trên lướt qua không khí nhanh hơn và có lực nâng lớn hơn. Do boomerang đang dựng đứng, lực nâng này đẩy ngang, và đẩy mạnh hơn ở phía trên.\n\nMột cái que không xoay sẽ đổ ngay. Vật đang xoay thì khác. Phản ứng của nó xuất hiện chậm hơn một phần tư vòng quay, như bạn có thể cảm nhận khi chơi con quay hồi chuyển. Vì vậy boomerang không đổ mà liên tục đổi hướng, và đường bay uốn thành vòng tròn. Nếu người ném thuận tay phải, nó lượn sang trái.\n\nBoomerang cũng không chỉ có ở Úc. Người ta đã tìm thấy những cây gậy ném cong ở Ba Lan, Ai Cập và Bắc Mỹ.",
+      "deep_dive": "Hãy hình dung một chiếc boomerang bay với tốc độ 20 mét mỗi giây, còn đầu cánh quay với tốc độ 15 mét mỗi giây. Ở phía trên, hai chuyển động cộng lại thành 35. Ở phía dưới, chúng ngược nhau và chỉ còn 5. Lực nâng tăng theo bình phương tốc độ, nên trong khoảnh khắc ấy, đầu cánh trên được nâng mạnh gấp 49 lần đầu cánh dưới. Sự chênh lệch này tạo ra một mômen lực lớn, và nó không bao giờ ngừng.\n\nVới một vật đang xoay, mômen lực không làm vật nghiêng theo hướng ta tưởng. Nó làm trục quay lệch sang ngang, chậm hơn một phần tư vòng. Hiện tượng này gọi là tiến động. Boomerang liên tục quay mặt sang hướng mới, trong khi lực nâng kéo nó về phía tâm vòng tròn.\n\nTừ đó, kĩ sư Hugh Hunt ở Đại học Cambridge rút ra một kết quả bất ngờ. Trong một mô hình đơn giản, độ lớn của vòng tròn không phụ thuộc vào việc bạn ném mạnh hay nhẹ. Tốc độ bay và tốc độ xoay triệt tiêu nhau trong phép tính. Điều quyết định là chính chiếc boomerang, gồm khối lượng, kích thước, hình dạng cánh, và khối lượng riêng của không khí. Ném mạnh hơn thì nó đi hết vòng tròn ấy nhanh hơn. Dù vậy, hai tốc độ vẫn phải hợp với nhau, và cú vẩy cổ tay chính là để làm việc đó.\n\nCú rẽ này thậm chí không cần đến trọng lực. Năm 2008, nhà du hành Takao Doi ném thử một chiếc boomerang trên Trạm Vũ trụ Quốc tế, và nó vẫn bay như thế.\n\nVậy chiếc nào cổ nhất? Trong một hang động ở Ba Lan, người xưa để lại một mảnh ngà voi ma mút cong, dài 72 xentimét. Một nghiên cứu năm 2025 cho rằng nó có tuổi khoảng 39.000 đến 42.000 năm, có thể là cổ nhất thế giới. Con số này tính từ những mẩu xương nằm quanh nó, vì không ai muốn làm hỏng chính chiếc ngà. Thử nghiệm cho thấy nó có thể bay tốt nhưng không quay về. Những chiếc boomerang bằng gỗ cổ nhất từng biết được tìm thấy ở một đầm lầy miền nam nước Úc, khoảng 10.000 năm tuổi."
+    }
+  },
+  "didYouKnow": {
+    "en": "Boomerangs even work on the International Space Station. An astronaut from Japan tried it in 2008!",
+    "vi": "Boomerang bay được cả trên Trạm Vũ trụ Quốc tế. Một nhà du hành người Nhật đã thử vào năm 2008!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "lift",
+        "vi": "lực nâng"
+      },
+      "meaning": {
+        "en": "The push that moving air gives to a wing.",
+        "vi": "Lực đẩy của không khí lên một chiếc cánh đang chuyển động."
+      }
+    },
+    {
+      "term": {
+        "en": "spin",
+        "vi": "xoay"
+      },
+      "meaning": {
+        "en": "To turn around and around very fast.",
+        "vi": "Quay tròn liên tục rất nhanh."
+      }
+    },
+    {
+      "term": {
+        "en": "hunting",
+        "vi": "săn bắn"
+      },
+      "meaning": {
+        "en": "Looking for wild animals and catching them for food.",
+        "vi": "Tìm và bắt thú hoang để làm thức ăn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which arm of a flying boomerang gets the harder push?",
+        "vi": "Cánh tay nào của boomerang đang bay bị đẩy mạnh hơn?"
+      },
+      "choices": [
+        {
+          "en": "The one on top",
+          "vi": "Cánh ở trên"
+        },
+        {
+          "en": "The one below",
+          "vi": "Cánh ở dưới"
+        },
+        {
+          "en": "Both get the same push",
+          "vi": "Cả hai bị đẩy như nhau"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The top arm rushes through the air faster, so the air pushes harder on it.",
+        "vi": "Cánh trên lao qua không khí nhanh hơn nên bị không khí đẩy mạnh hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "Where did an astronaut try out a boomerang?",
+        "vi": "Một nhà du hành đã thử ném boomerang ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "On top of a volcano",
+          "vi": "Trên đỉnh núi lửa"
+        },
+        {
+          "en": "At the bottom of the sea",
+          "vi": "Dưới đáy biển"
+        },
+        {
+          "en": "In a space station",
+          "vi": "Trên trạm vũ trụ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The boomerang turns because of air and spin, so it works there too.",
+        "vi": "Boomerang rẽ nhờ không khí và chuyển động xoay, nên ở đó nó vẫn bay được."
+      }
+    }
+  ],
+  "related": [
+    "how-airplanes-stay-up",
+    "how-helicopters-hover",
+    "how-curve-balls-curve",
+    "how-flying-fish-glide"
+  ],
+  "sources": [
+    {
+      "title": "Pitt Rivers Museum, University of Oxford: Engraved boomerang",
+      "url": "https://web.prm.ox.ac.uk/weapons/index.php/tour-by-region/oceania/oceania/arms-and-armour-oceania-211/index.html"
+    },
+    {
+      "title": "Griffith University: Boomerangs had many uses",
+      "url": "https://news.griffith.edu.au/?p=75436"
+    },
+    {
+      "title": "Plus Magazine, Hugh Hunt: Unspinning the boomerang",
+      "url": "https://plus.maths.org/content/unspinning-boomerang"
+    },
+    {
+      "title": "Penn State: Why do boomerangs return when you throw them?",
+      "url": "https://www.psu.edu/news/research/story/probing-question-why-do-boomerangs-return-when-you-throw-them"
+    },
+    {
+      "title": "PLOS ONE: Boomerang and bones, Obłazowa Cave",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324911"
+    },
+    {
+      "title": "Wikipedia: Boomerang",
+      "url": "https://en.wikipedia.org/wiki/Boomerang"
+    }
+  ]
+}
