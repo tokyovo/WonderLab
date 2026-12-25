@@ -68,7 +68,7 @@ const EN = {
   saveWord: "Save word",
   savedWord: "Word saved",
   removeWord: "Remove",
-  myWords: "My Science Words",
+  myWords: "My science words",
   emptyWords: "No saved science words yet. Tap a word chip on a topic.",
   myth: "Myth",
   reality: "Reality",
@@ -80,7 +80,7 @@ const EN = {
   materials: "You need",
   steps: "Steps",
   explored: "Explored",
-  keepExploring: "Keep Exploring",
+  keepExploring: "Keep exploring",
   passport: "Curiosity Passport",
   passportIntro: "Every wonder you play or read adds a mark to your passport.",
   statExplored: "Wonders explored",
@@ -316,18 +316,18 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     incorrect: "Chưa đúng.",
     save: "Lưu",
     savedLabel: "Đã lưu",
-    emptySaved: "Chưa có bài lưu. Hãy đánh dấu một chủ đề để giữ ở đây.",
+    emptySaved: "Chưa có bài lưu. Hãy đánh dấu một điều kỳ diệu để giữ ở đây.",
     loading: "Đang tải…",
     notFound: "Không tìm thấy điều kỳ diệu này.",
     cannotRead: "Chưa mở được huy hiệu của bạn",
     cannotReadBody: "Huy hiệu vẫn ở trong máy và chưa bị thay đổi gì. Hãy thử lại, hoặc đóng WonderLab rồi khởi động lại điện thoại.",
-    noMatch: "Chưa tìm thấy chủ đề phù hợp.",
+    noMatch: "Chưa tìm thấy điều kỳ diệu phù hợp.",
     clearFilters: "Xóa bộ lọc",
     clearSearch: "Xóa tìm kiếm",
     surprise: "Bất ngờ cho tôi",
-    surpriseHint: "Mở một chủ đề bạn chưa khám phá",
-    resultOne: "1 chủ đề",
-    resultMany: "{n} chủ đề",
+    surpriseHint: "Mở một điều kỳ diệu bạn chưa khám phá",
+    resultOne: "1 điều kỳ diệu",
+    resultMany: "{n} điều kỳ diệu",
     notInApp: "Bài này chưa có trong ứng dụng của bạn. Hãy kết nối mạng rồi thử lại.",
     discoveries: "Khám phá",
     discoverySearch: "Tìm bài khám phá",
@@ -546,7 +546,7 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     playAgain: "Chơi lại",
     fullStory: "Đọc bài đầy đủ",
     nextWonder: "Bài tiếp theo",
-    goHome: "Về trang chính",
+    goHome: "Về Nhà",
     readToMe: "Đọc cho mình nghe",
     sources: "Thông tin lấy từ đâu",
     sourcesHint: "Người lớn có thể mở các trang này.",
@@ -589,7 +589,7 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
   },
 };
 
-// "12 wonders" / "12 chủ đề" for the live Discover result count.
+// "12 wonders" / "12 điều kỳ diệu" for the live Discover result count.
 export function wonderCount(locale: Locale, count: number): string {
   const copy = UI[locale];
   return count === 1 ? copy.resultOne : copy.resultMany.replace("{n}", String(count));

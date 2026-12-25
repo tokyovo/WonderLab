@@ -483,7 +483,7 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
   );
 }
 
-// "Keep Exploring": three next reads, unexplored same-category first (see
+// "Keep exploring": three next reads, unexplored same-category first (see
 // getRelatedTopics). Narration is stopped before the push so speech never
 // carries over to the next topic, even if focus events arrive late.
 function Related({

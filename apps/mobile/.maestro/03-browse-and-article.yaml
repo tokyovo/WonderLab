@@ -327,7 +327,7 @@ tags:
     timeout: 20000
     visibilityPercentage: 50
 
-# Keep Exploring sits at the end, below the sources.
+# Keep exploring sits at the end, below the sources.
 - scrollUntilVisible:
     element:
       id: "related-wonders-section"
