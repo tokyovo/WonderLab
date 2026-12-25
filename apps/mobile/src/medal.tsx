@@ -1,9 +1,8 @@
 // A wonder's own picture in a round frame. Won, it is the badge. Not won yet, it
 // is faded, so a child sees what there is to find.
-import { getTopicBySlug } from "@wonderlab/shared";
 import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
-import { Art } from "./ui.tsx";
+import { Cover } from "./ui.tsx";
 
 export function Medal({ slug, size, won = true, drawn = true, edge }: {
   slug: string;
@@ -15,7 +14,6 @@ export function Medal({ slug, size, won = true, drawn = true, edge }: {
   edge?: string;
 }) {
   const { palette, highContrast } = useApp().theme;
-  const svg = getTopicBySlug(slug)?.illustrationSvg;
   const ring = Math.max(4, Math.round(size / 20));
   return (
     <View
@@ -32,8 +30,8 @@ export function Medal({ slug, size, won = true, drawn = true, edge }: {
         overflow: "hidden",
       }}
     >
-      {svg && drawn ? <Art svg={svg} /> : null}
-      {/* Android cannot draw an SVG in grey, so paper lies over the picture. */}
+      {drawn ? <Cover slug={slug} /> : null}
+      {/* Android cannot draw a picture in grey, so paper lies over the picture. */}
       {won ? null : <View style={{ position: "absolute", top: 0, left: 0, right: 0, bottom: 0, backgroundColor: palette.paper, opacity: 0.62 }} />}
     </View>
   );

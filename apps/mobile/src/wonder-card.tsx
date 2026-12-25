@@ -1,4 +1,4 @@
-import { getTopicBySlug, type Wonder } from "@wonderlab/shared";
+import type { Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
@@ -6,7 +6,7 @@ import { UI, fill } from "./copy.ts";
 import { PictureCard } from "./picture.tsx";
 import { canOpen, starsWon } from "./progress.ts";
 import type { World } from "./theme.ts";
-import { Art, Emoji, Stars } from "./ui.tsx";
+import { Cover, Emoji, Stars } from "./ui.tsx";
 
 // Opening takes a moment, and small children tap twice.
 const DOUBLE_TAP_MS = 700;
@@ -57,13 +57,12 @@ export function WonderCard({ wonder, testID, width }: { wonder: Wonder; testID?:
   const t = UI[locale];
   const stars = starsWon(state.progress, wonder.slug);
   const locked = !useIsOpen()(wonder.slug);
-  const svg = getTopicBySlug(wonder.slug)?.illustrationSvg;
   const name = wonder.title[locale];
   const marks = [locked ? t.plusBadge : null, stars ? fill(t.starsLabel, { n: stars }) : null].filter((mark) => mark !== null);
   return (
     <PictureCard
       testID={testID ?? `wonder-card-${wonder.slug}`}
-      art={svg ? <Art svg={svg} /> : null}
+      art={<Cover slug={wonder.slug} />}
       title={name}
       note={wonder.hook[locale]}
       mark="play"

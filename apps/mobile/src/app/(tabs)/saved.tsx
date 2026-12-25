@@ -12,7 +12,7 @@ import { Passport } from "../../passport-card.tsx";
 import { PictureCard, PictureGrid } from "../../picture.tsx";
 import { starsOf, totalStars } from "../../progress.ts";
 import { SPACE } from "../../theme.ts";
-import { Art, Button, Card, Heading, Screen, Stars, Title, Txt } from "../../ui.tsx";
+import { Button, Card, Cover, Heading, Screen, Stars, Title, Txt } from "../../ui.tsx";
 import { useGrid } from "../../use-grid.ts";
 import { useOpened } from "../../use-opened.ts";
 import { openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
@@ -172,7 +172,7 @@ function Bookmarks({ topics }: { topics: readonly Topic[] }) {
             key={topic.slug}
             testID={`saved-bookmark-${topic.slug}`}
             width={cell}
-            art={opened ? <Art svg={topic.illustrationSvg} /> : null}
+            art={opened ? <Cover slug={topic.slug} /> : null}
             title={title}
             note={category}
             accessibilityLabel={`${title}, ${category}`}

@@ -35,7 +35,7 @@ import { PictureCard, PictureGrid } from "../../picture.tsx";
 import { starsWon } from "../../progress.ts";
 import { fullPassport } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Art, Button, Card, Emoji, Heading, Mark, Stars, Title, Txt, styles } from "../../ui.tsx";
+import { Button, Card, Cover, Emoji, Heading, Mark, Stars, Title, Txt, styles } from "../../ui.tsx";
 import { refreshDiscoveries, useDiscoveryLibrary } from "../../use-discoveries.ts";
 import { useGrid } from "../../use-grid.ts";
 import { useOpened } from "../../use-opened.ts";
@@ -367,7 +367,7 @@ function TopicCard({ topic, locked, width }: { topic: TopicSummary; locked: bool
   return (
     <PictureCard
       testID={`topic-card-${topic.slug}`}
-      art={<Art svg={topic.illustrationSvg} />}
+      art={<Cover slug={topic.slug} />}
       title={name}
       note={question}
       mark={wonder ? "play" : "book"}
