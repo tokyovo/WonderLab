@@ -12,14 +12,11 @@
     "vi": "Ngày nay, có những chiếc xe hơi vẫn chạy theo lối mà lính La Mã từng hành quân."
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC BY 2.0",
-    "sourceUrl": "https://example.org"
+      "en": "Drawing of a Roman road cut open. Big stones lie at the bottom and gravel on top. Ditches run along both sides.",
+      "vi": "Tranh vẽ một con đường La Mã bị cắt ngang. Dưới cùng là đá to, bên trên là sỏi. Hai bên đường có rãnh nước."
+    }
   },
   "guess": {
     "question": {
