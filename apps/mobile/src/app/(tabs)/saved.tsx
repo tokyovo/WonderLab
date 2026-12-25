@@ -115,7 +115,8 @@ function Stat({ id, value, one, many }: { id: string; value: number; one: string
 
 function Badges({ wonders }: { wonders: readonly Wonder[] }) {
   const { progress } = useApp().state;
-  const { cell, columns } = useGrid(94, 3);
+  const { cell, columns } = useGrid(94, 4);
+  // Three in a row on a phone, and six, a whole page, on a tablet.
   // The words come first, so opening the tab stays quick.
   const opened = useOpened();
   return (

@@ -31,7 +31,7 @@ export function Passport() {
         </View>
         <PictureGrid>
           {stats.map(({ id, label, value }) => (
-            <View key={id} testID={`passport-stat-${id}`} accessible accessibilityLabel={`${label}: ${value}`} style={{ width: stat.cell }}>
+            <View key={id} testID={`passport-stat-${id}`} accessible accessibilityLabel={`${label}: ${value}`} style={{ flexGrow: 1, flexBasis: stat.cell }}>
               <Card style={{ flexGrow: 1, alignItems: "center", gap: 0, paddingHorizontal: SPACE.xs, paddingVertical: SPACE.sm }}>
                 <Title size={26} tone="accent">
                   {String(value)}

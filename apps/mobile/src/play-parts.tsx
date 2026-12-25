@@ -6,7 +6,7 @@ import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
 import type { IconName } from "./icon.tsx";
 import type { Narration } from "./listen-bar.tsx";
-import { SPACE, type World } from "./theme.ts";
+import { PAGE_WIDTH, SPACE, type World } from "./theme.ts";
 import { BigButton, RoundButton, Txt } from "./ui.tsx";
 
 function leave() {
@@ -98,11 +98,17 @@ export function MainButton({ testID = "play-next", label, icon, spoken, disabled
   );
 }
 
+export function FooterBar({ children }: { children: ReactNode }) {
+  return (
+    <View style={{ width: "100%", maxWidth: PAGE_WIDTH, alignSelf: "center", paddingHorizontal: SPACE.lg, paddingBottom: SPACE.md, paddingTop: SPACE.sm }}>{children}</View>
+  );
+}
+
 export function FooterButton(action: FooterAction) {
   return (
-    <View style={{ paddingHorizontal: SPACE.lg, paddingBottom: SPACE.md, paddingTop: SPACE.sm }}>
+    <FooterBar>
       <MainButton {...action} />
-    </View>
+    </FooterBar>
   );
 }
 

@@ -3,7 +3,7 @@
 import { dayNumber, getTopicBySlug, labFor, type PlayQuestion, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
 import { type ComponentRef, useCallback, useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
-import { Animated, PanResponder, ScrollView, View } from "react-native";
+import { Animated, PanResponder, ScrollView, View, useWindowDimensions } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
@@ -11,12 +11,12 @@ import { Medal } from "./medal.tsx";
 import { LabScreen } from "./lab-screen.tsx";
 import { useNarration } from "./listen-bar.tsx";
 import { Bob, Confetti, PopIn, useReducedMotion } from "./motion.tsx";
-import { FooterButton, Header, useTapGuard } from "./play-parts.tsx";
+import { FooterBar, FooterButton, Header, useTapGuard } from "./play-parts.tsx";
 import { advance, guessResult, missedOn, missionsOf, starsFor, type Attempt, type Choice } from "./player.ts";
 import { openWonder, starsOf } from "./progress.ts";
 import { proveQuestions } from "./prove.ts";
 import { Question } from "./question.tsx";
-import { SPACE, type World } from "./theme.ts";
+import { PAGE_WIDTH, SPACE, type World } from "./theme.ts";
 import { StoryStage, useStageAspect } from "./story-stage.tsx";
 import { BigButton, Button, Card, Emoji, Heading, Illustration, Stars, Title, Txt } from "./ui.tsx";
 import { useNextStep } from "./use-next-step.ts";
@@ -165,7 +165,7 @@ function Body({ children, picks }: { children: ReactNode; picks: number }) {
       ref={scroll}
       testID="play-body"
       style={{ flex: 1 }}
-      contentContainerStyle={{ padding: SPACE.lg, paddingBottom: SPACE.xl, flexGrow: 1 }}
+      contentContainerStyle={{ width: "100%", maxWidth: PAGE_WIDTH, alignSelf: "center", padding: SPACE.lg, paddingBottom: SPACE.xl, flexGrow: 1 }}
       keyboardShouldPersistTaps="handled"
     >
       {children}
@@ -226,11 +226,13 @@ function StoryStep({
         <StoryCard testID={`story-${card}`}>
           {story ? (
             <>
-              {card === 1 && topic && !shot ? (
-                <Illustration svg={topic.illustrationSvg} aspect={aspect} />
-              ) : (
-                <StoryStage icon={story.icon} card={card} world={world} lab={wonder.lab} shot={shot} />
-              )}
+              <StoryPicture>
+                {card === 1 && topic && !shot ? (
+                  <Illustration svg={topic.illustrationSvg} aspect={aspect} />
+                ) : (
+                  <StoryStage icon={story.icon} card={card} world={world} lab={wonder.lab} shot={shot} />
+                )}
+              </StoryPicture>
               <CardText>
                 <Heading size={25} center>
                   {story.title[locale]}
@@ -276,6 +278,12 @@ function StoryCard({ children, testID }: { children: ReactNode; testID: string }
   );
 }
 
+// On a screen that is wider than tall, the picture leaves room for its words.
+function StoryPicture({ children }: { children: ReactNode }) {
+  const { height } = useWindowDimensions();
+  return <View style={{ width: "100%", maxWidth: Math.max(240, Math.round(height * 0.65)), alignSelf: "center" }}>{children}</View>;
+}
+
 function CardText({ children }: { children: ReactNode }) {
   return <View style={{ flexGrow: 1, justifyContent: "center", gap: SPACE.lg, padding: SPACE.lg }}>{children}</View>;
 }
@@ -287,7 +295,9 @@ function GuessCard({ wonder, guess, world }: { wonder: Wonder; guess: Choice; wo
   const result = guessResult(wonder.guess, guess);
   return (
     <View testID={result.right ? "guess-was-right" : "guess-was-wrong"} style={{ flexGrow: 1 }}>
-      <StoryStage icon={result.right ? "🎯" : "😮"} card={0} world={world} />
+      <StoryPicture>
+        <StoryStage icon={result.right ? "🎯" : "😮"} card={0} world={world} />
+      </StoryPicture>
       <CardText>
         <Heading size={25} center>
           {result.right ? t.guessTitleRight : t.guessTitleWrong}
@@ -446,7 +456,7 @@ function NextWonder({ current, guard }: { current: string; guard: (act: () => vo
   const next = useNextStep(current);
   const wonder = next.kind === "read" ? null : next.wonder;
   return (
-    <View style={{ paddingHorizontal: SPACE.lg, paddingBottom: SPACE.md, paddingTop: SPACE.sm }}>
+    <FooterBar>
       {wonder ? (
         <BigButton
           testID="reward-next"
@@ -459,6 +469,6 @@ function NextWonder({ current, guard }: { current: string; guard: (act: () => vo
       ) : (
         <BigButton testID="reward-done" role="link" label={t.goHome} onPress={() => guard(goHome)} />
       )}
-    </View>
+    </FooterBar>
   );
 }
