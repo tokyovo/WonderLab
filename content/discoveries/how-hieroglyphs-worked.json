@@ -1,0 +1,175 @@
+{
+  "slug": "how-hieroglyphs-worked",
+  "category": "history",
+  "color": "forest",
+  "icon": "📜",
+  "title": {
+    "en": "How hieroglyphs worked",
+    "vi": "Chữ tượng hình Ai Cập đọc thế nào?"
+  },
+  "hook": {
+    "en": "A picture of a duck could mean \"duck\". It could also mean \"son\".",
+    "vi": "Hình con vịt có thể nghĩa là \"vịt\". Nhưng cũng có thể nghĩa là \"con trai\"."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Picture pending",
+      "vi": "Đang chờ hình"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In Egyptian picture writing, how can you often tell which side to start reading from?",
+      "vi": "Với chữ hình Ai Cập, làm sao biết nên đọc từ phía nào?"
+    },
+    "choices": [
+      {
+        "en": "Look where the animals face",
+        "vi": "Xem các con vật quay mặt về đâu"
+      },
+      {
+        "en": "Count all the small birds first",
+        "vi": "Đếm hết các con chim nhỏ trước"
+      },
+      {
+        "en": "Find the biggest sun on the wall",
+        "vi": "Tìm mặt trời to nhất trên tường"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The animals and people look toward the start of the line. Walk to meet their faces!",
+      "vi": "Người và vật trong chữ nhìn về phía đầu dòng. Cứ đọc ngược lại phía mặt chúng!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The ancient Egyptians wrote with little pictures: birds, snakes, eyes, feet and suns. We call them hieroglyphs.\n\nSome pictures stood for a thing. Some stood for a sound, like our letters. The mouth sign made the sound \"r\". Put sounds together and you get a word!\n\nThe name of a king went inside a long oval ring, so everyone could spot it.\n\nLater, people forgot how to read the signs. A big stone with the same message in different writing helped to solve the puzzle!",
+      "explorer": "Hieroglyphs look like a comic strip, but they are real writing. There were more than 1,000 signs, and they did three jobs.\n\nSome signs were whole words: a picture of a house meant \"house\". Others were sounds. Twenty-four of them stood for a single sound, almost like an alphabet. A third kind was silent. It came at the end of a word and gave a hint about its meaning, for example a pair of walking legs for movement.\n\nLines could run from right to left, from left to right, or from top to bottom. Animals and people face the beginning.\n\nEgyptians mostly left out the vowels, so nobody is certain how the words sounded.\n\nFor everyday writing there was a faster, simpler script, made with a reed brush and ink on papyrus. The beautiful picture signs were kept mainly for temples, tombs and monuments.",
+      "adult": "Think of the English word \"eye\". Draw an eye, and the picture could also stand for \"I\", because the two sound the same. Egyptian writing used this trick all the time. The pintail duck wrote the sounds of \"duck\" and also those of \"son\", since both had similar consonants. A silent sign at the end told readers which was meant.\n\nThe system was in use for more than three thousand years. Early signs from around 3250 BC appear on small labels at Abydos and, as a team from Yale reported in 2017, in half-meter-high figures on a cliff at El-Khawy. The last dated inscription was carved at Philae in AD 394. After that, the knowledge died out.\n\nFor centuries, European scholars thought that the signs were pure symbols full of secret wisdom. The turn came with the Rosetta Stone, found in 1799. It gives one decree of 196 BC in Greek and in two Egyptian scripts, hieroglyphic and demotic.\n\nThomas Young in Britain worked out part of the royal name Ptolemy. In 1822, Jean-François Champollion showed that the signs mix sounds and ideas. His secret weapon was Coptic, the language of Egypt's Christians, which descends from ancient Egyptian. He could hear the old words through the younger ones.",
+      "deep_dive": "Could Egypt have had a simple alphabet? In a sense it already did. The 24 one-sound signs could have written every word. Yet the Egyptians never dropped the hundreds of others. Signs for two or three consonants saved space, silent hints made reading quicker, and the pictures themselves carried weight. They called the script \"words of the god\" and linked it to Thoth.\n\nWhere the idea came from is debated. Mesopotamia developed writing at about the same time, and some scholars think the notion of writing traveled from there. The labels from Abydos are about as old, and the signs show Egyptian animals, plants and tools. No one has found direct proof of borrowing.\n\nEveryday writing went its own way. Hieratic, written with ink, simplified the pictures into quick strokes. From it came demotic, later the usual script for writing Egyptian. On the Rosetta Stone, demotic is the script for ordinary documents, hieroglyphs the script of the temples, and Greek the language of the rulers.\n\nThe story of the decipherment is often told as a race between Champollion and Young. It had older runners too. Scholars writing in Arabic, among them Ibn Wahshiyya about a thousand years ago, already collected tables of hieroglyphs and saw a link with Coptic, though how much they could read is uncertain. In the 17th century, Athanasius Kircher made Coptic known in Europe, while his own readings of hieroglyphs were guesswork.\n\nRoyal names opened the lock. Rings called cartouches marked them, and foreign names such as Ptolemy and Cleopatra had to be spelled by sound. With those sounds, Champollion could turn to older kings and recognize Ramesses and Thutmose. Even so, it was the 1850s before scholars could fully translate Egyptian texts."
+    },
+    "vi": {
+      "kids": "Người Ai Cập cổ đại viết bằng những hình nhỏ: chim, rắn, mắt, bàn chân và mặt trời. Ta gọi đó là chữ tượng hình Ai Cập.\n\nCó hình chỉ một đồ vật. Có hình chỉ một âm, giống chữ cái của ta. Hình cái miệng đọc là \"r\". Ghép các âm lại thì thành một từ!\n\nTên vua nằm trong một vòng bầu dục dài, nên ai cũng dễ nhận ra.\n\nVề sau, người ta quên cách đọc những hình ấy. Một tảng đá lớn khắc cùng một nội dung bằng nhiều kiểu chữ đã giúp giải câu đố!",
+      "explorer": "Chữ tượng hình Ai Cập trông như truyện tranh, nhưng là chữ viết thật sự. Có hơn 1.000 ký hiệu, và chúng làm ba việc.\n\nMột số ký hiệu là cả một từ: hình ngôi nhà nghĩa là \"nhà\". Số khác là âm. Hai mươi bốn ký hiệu trong đó chỉ một âm duy nhất, gần giống bảng chữ cái. Loại thứ ba không đọc thành tiếng. Nó đứng cuối từ và gợi ý về nghĩa, ví dụ hình đôi chân đang bước để chỉ sự di chuyển.\n\nDòng chữ có thể chạy từ phải sang trái, từ trái sang phải hoặc từ trên xuống dưới. Người và vật quay mặt về phía đầu dòng.\n\nNgười Ai Cập thường bỏ qua nguyên âm, nên không ai biết chắc các từ ấy phát âm ra sao.\n\nĐể viết hằng ngày, họ có một kiểu chữ nhanh và đơn giản hơn, viết bằng bút sậy và mực trên giấy papyrus. Những hình đẹp đẽ chủ yếu dành cho đền thờ, lăng mộ và các công trình lớn.",
+      "adult": "Hãy nghĩ đến tiếng Việt: vẽ một con đường để viết từ \"đường\", rồi dùng chính hình ấy để viết \"đường\" ta bỏ vào chè, vì hai từ đọc giống nhau. Chữ Ai Cập dùng mẹo này suốt. Hình con vịt mốc ghi âm của từ \"vịt\" và cả âm của từ \"con trai\", vì hai từ có phụ âm tương tự. Một ký hiệu câm ở cuối cho người đọc biết đang nói về nghĩa nào.\n\nHệ thống này được dùng hơn ba nghìn năm. Những ký hiệu sớm khoảng năm 3250 trước Công nguyên có trên các nhãn nhỏ ở Abydos và, theo công bố của một nhóm Đại học Yale năm 2017, trên vách đá ở El-Khawy với hình cao nửa mét. Dòng chữ cuối cùng có ghi ngày được khắc ở Philae năm 394. Sau đó, hiểu biết ấy mất dần.\n\nTrong nhiều thế kỷ, học giả châu Âu tưởng các ký hiệu là biểu tượng thuần túy chứa đầy trí tuệ bí mật. Bước ngoặt đến với phiến đá Rosetta, tìm thấy năm 1799. Trên đó có một sắc lệnh năm 196 trước Công nguyên bằng tiếng Hy Lạp và hai kiểu chữ Ai Cập, chữ tượng hình và chữ bình dân (demotic).\n\nThomas Young ở Anh đọc ra một phần tên vua Ptolemaios. Năm 1822, Jean-François Champollion chỉ ra rằng các ký hiệu vừa ghi âm vừa ghi ý. Vũ khí bí mật của ông là tiếng Copt, ngôn ngữ của người Ai Cập theo Kitô giáo, vốn bắt nguồn từ tiếng Ai Cập cổ. Ông nghe được từ xưa qua những từ trẻ hơn.",
+      "deep_dive": "Ai Cập có thể có một bảng chữ cái đơn giản không? Theo một nghĩa nào đó thì đã có rồi. 24 ký hiệu một âm đủ để viết mọi từ. Vậy mà người Ai Cập không bao giờ bỏ hàng trăm ký hiệu còn lại. Ký hiệu ghi hai hoặc ba phụ âm thì tiết kiệm chỗ, gợi ý câm giúp đọc nhanh hơn, còn bản thân hình vẽ cũng có sức nặng riêng. Họ gọi đây là \"lời của thần\" và gắn nó với thần Thoth.\n\nÝ tưởng ấy từ đâu mà ra vẫn còn tranh luận. Lưỡng Hà phát triển chữ viết vào khoảng cùng thời, và một số học giả cho rằng khái niệm chữ viết đã đi từ đó sang. Các nhãn ở Abydos cũng cổ ngang như vậy, còn các ký hiệu thể hiện muông thú, cây cỏ và dụng cụ của Ai Cập. Chưa ai tìm được bằng chứng trực tiếp về sự vay mượn.\n\nChữ viết hằng ngày đi con đường riêng. Chữ thầy tu (hieratic), viết bằng mực, giản lược hình vẽ thành những nét nhanh. Từ đó sinh ra chữ bình dân (demotic), về sau là kiểu chữ thông dụng nhất để viết tiếng Ai Cập. Trên phiến đá Rosetta, chữ bình dân là chữ của giấy tờ thường ngày, chữ tượng hình là chữ của đền thờ, còn tiếng Hy Lạp là ngôn ngữ của người cai trị.\n\nChuyện giải mã hay được kể như cuộc đua giữa Champollion và Young. Thật ra đã có những người chạy trước. Các học giả viết bằng tiếng Ả Rập, trong đó có Ibn Wahshiyya khoảng một nghìn năm trước, đã lập bảng chữ tượng hình và nhận ra mối liên hệ với tiếng Copt, dù họ đọc được bao nhiêu thì chưa rõ. Vào thế kỷ 17, Athanasius Kircher giới thiệu tiếng Copt với châu Âu, còn cách ông đọc chữ tượng hình chỉ là phỏng đoán.\n\nTên vua đã mở ổ khóa. Chúng nằm trong những vòng gọi là cartouche, và tên nước ngoài như Ptolemaios hay Cleopatra phải được ghi theo âm. Có các âm ấy rồi, Champollion chuyển sang những vị vua cổ hơn và nhận ra Ramesses cùng Thutmose. Dù vậy, phải đến những năm 1850 giới học giả mới dịch được trọn vẹn các văn bản Ai Cập."
+    }
+  },
+  "didYouKnow": {
+    "en": "Every line of hieroglyphs has a front and a back. Birds, people and snakes look toward the place where you start to read.",
+    "vi": "Mỗi dòng chữ tượng hình Ai Cập đều có đầu có đuôi. Chim, người và rắn nhìn về phía bạn bắt đầu đọc."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hieroglyph",
+        "vi": "chữ tượng hình"
+      },
+      "meaning": {
+        "en": "A small picture used as writing in ancient Egypt.",
+        "vi": "Hình nhỏ dùng làm chữ viết ở Ai Cập cổ đại."
+      }
+    },
+    {
+      "term": {
+        "en": "papyrus",
+        "vi": "giấy papyrus"
+      },
+      "meaning": {
+        "en": "A kind of paper made from a water plant.",
+        "vi": "Loại giấy làm từ một loài cây mọc ở đầm nước."
+      }
+    },
+    {
+      "term": {
+        "en": "scribe",
+        "vi": "người chép chữ"
+      },
+      "meaning": {
+        "en": "A person whose job was to write.",
+        "vi": "Người làm nghề viết chữ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was written inside a long oval ring?",
+        "vi": "Trong vòng bầu dục dài có viết gì?"
+      },
+      "choices": [
+        {
+          "en": "A shopping list",
+          "vi": "Danh sách mua sắm"
+        },
+        {
+          "en": "The name of a king",
+          "vi": "Tên của một vị vua"
+        },
+        {
+          "en": "The words of a song",
+          "vi": "Lời của một bài hát"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The ring made royal names easy to find.",
+        "vi": "Chiếc vòng giúp dễ tìm ra tên vua."
+      }
+    },
+    {
+      "question": {
+        "en": "Which sound did the mouth sign make?",
+        "vi": "Hình cái miệng đọc là âm gì?"
+      },
+      "choices": [
+        {
+          "en": "\"m\"",
+          "vi": "\"m\""
+        },
+        {
+          "en": "\"s\"",
+          "vi": "\"s\""
+        },
+        {
+          "en": "\"r\"",
+          "vi": "\"r\""
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "About two dozen signs stood for one single sound, much like letters.",
+        "vi": "Khoảng hai chục ký hiệu chỉ ghi một âm duy nhất, gần giống chữ cái."
+      }
+    }
+  ],
+  "related": [
+    "how-writing-began",
+    "who-was-tutankhamun",
+    "how-the-sphinx-was-carved"
+  ],
+  "sources": [
+    {
+      "title": "Yale News: Earliest monumental Egyptian hieroglyphs (2017)",
+      "url": "https://news.yale.edu/2017/06/20/yale-archaeologists-discover-earliest-monumental-egyptian-hieroglyphs"
+    },
+    {
+      "title": "National Geographic: How hieroglyphs became a sacred script",
+      "url": "https://www.nationalgeographic.com/history/article/ancient-egypt-hieroglyphs"
+    },
+    {
+      "title": "Wikipedia: Egyptian hieroglyphs",
+      "url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+    },
+    {
+      "title": "Wikipedia: Rosetta Stone",
+      "url": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+    },
+    {
+      "title": "Wikipedia: Decipherment of ancient Egyptian scripts",
+      "url": "https://en.wikipedia.org/wiki/Decipherment_of_ancient_Egyptian_scripts"
+    }
+  ]
+}
