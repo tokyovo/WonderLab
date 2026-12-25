@@ -119,6 +119,19 @@ export {
 } from "./wonder.ts";
 export { WONDERS } from "./wonders/index.ts";
 export {
+  PICTURE_LICENSES,
+  countWords,
+  discoveryCard,
+  discoveryIssues,
+  parseDiscovery,
+  parseDiscoveryCard,
+  type Discovery,
+  type DiscoveryCard,
+  type DiscoveryPicture,
+  type DiscoveryWord,
+  type PictureLicense,
+} from "./discovery.ts";
+export {
   REVIEW_GAPS_DAYS,
   answerReview,
   dayNumber,
