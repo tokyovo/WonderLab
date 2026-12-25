@@ -4,10 +4,12 @@ import { BONUSES } from "./table.ts";
 export { BONUSES, type Bonus } from "./table.ts";
 
 // The lab with its bonus as every mission, so hints and wins read a bonus like
-// any other goal. null when the wonder has none.
+// any other goal. null when the wonder has none, or when this level already
+// asks for the same thing to win a star.
 export function bonusLab(slug: string, lab: Lab): Lab | null {
   const bonus = BONUSES[slug];
   if (!bonus || bonus.engine !== lab.engine) return null;
+  if (lab.missions.some(({ goal }) => JSON.stringify(goal) === JSON.stringify(bonus.goal))) return null;
   const mission: Mission<unknown> = { text: bonus.text, goal: bonus.goal };
   return { ...lab, missions: [mission, mission, mission] } as Lab;
 }

@@ -58,6 +58,21 @@ describe("the bonus table", () => {
   });
 });
 
+describe("a bonus that some level already asks for a star", () => {
+  const bonusAt = (slug: string, level: (typeof DEPTH_LEVELS)[number]) => {
+    const wonder = WONDERS.find((one) => one.slug === slug);
+    return wonder ? bonusLab(slug, labFor(wonder.lab, level)) : undefined;
+  };
+  it("is offered only where it is new", () => {
+    expect(bonusAt("why-you-sneeze", "kids")?.missions[0].goal).toEqual({ kind: "all", maxChecks: 1 });
+    expect(bonusAt("why-you-sneeze", "explorer")).toBeNull();
+    expect(bonusAt("why-you-sneeze", "deep_dive")).toBeNull();
+  });
+  it("leaves only the solar eclipse without one for kids", () => {
+    expect(WONDERS.filter(({ slug }) => !bonusAt(slug, "kids")).map(({ slug }) => slug)).toEqual(["what-is-a-solar-eclipse"]);
+  });
+});
+
 describe("every bonus", () => {
   it.each(labs)("can be won, and is not won at the start, in %s", (_, lab, bonus) => {
     expect(engineOf(lab).issues(lab.config, [bonus.missions[0].goal])).toEqual([]);
