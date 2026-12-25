@@ -1,0 +1,187 @@
+{
+  "slug": "why-you-blink",
+  "category": "human_body",
+  "color": "sky",
+  "icon": "👁️",
+  "title": {
+    "en": "Why you blink",
+    "vi": "Vì sao bạn chớp mắt?"
+  },
+  "hook": {
+    "en": "You blink thousands of times a day, and your brain hides it from you.",
+    "vi": "Mỗi ngày bạn chớp mắt hàng nghìn lần, và não giấu bạn chuyện đó."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a face up close. One brown eye is open and shiny, the other is closed",
+      "vi": "Hình vẽ cận cảnh một khuôn mặt. Một mắt nâu mở to long lanh, mắt kia nhắm lại"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "People watched the same funny film. What did their eyes do?",
+      "vi": "Nhiều người cùng xem một đoạn phim hài. Mắt họ làm gì?"
+    },
+    "choices": [
+      {
+        "en": "They stayed open the whole time",
+        "vi": "Mở suốt từ đầu đến cuối"
+      },
+      {
+        "en": "They often blinked at the same moments",
+        "vi": "Thường chớp cùng một lúc"
+      },
+      {
+        "en": "They closed when the film got funny",
+        "vi": "Nhắm lại khi phim đến đoạn buồn cười"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "People blink when nothing important is going on. In a film, those moments are the same for everybody.",
+      "vi": "Người ta chớp mắt khi không có gì quan trọng diễn ra. Trong phim, những lúc ấy giống nhau với mọi người."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Blink! Did you notice? Your eyelids just closed and opened again.\n\nBlinking is like a tiny windshield wiper. It spreads tears over your eye and wipes away dust. So your eyes stay wet and clean. If something flies toward your face, your eyes snap shut to keep safe.\n\nYou blink thousands of times every day. Little babies hardly ever do. And there is a fish that blinks, too! It is called the mudskipper, and it hops around on the mud.",
+      "explorer": "On average, a grown-up blinks around 17 times a minute. That adds up to more than ten thousand times a day! Each time, a thin film of tears is spread over the eye. It washes away dust and keeps the surface smooth.\n\nBut here is a riddle. Your eyes would stay wet with far fewer blinks. So why do we do it so often?\n\nResearchers in Japan showed people short clips of Mr. Bean and measured their blinks. Something funny came out. The viewers often blinked at the same moments! It happened when an action was over or when Mr. Bean was not in the picture. Without knowing it, they picked moments when they would not miss much.\n\nWhen you read, you blink much less. That is why your eyes can feel dry after a long time with a book or a screen. Look out of the window now and then, and blink a few times on purpose.",
+      "adult": "If you add up all the blinks, your eyes are closed for 3 to 8 percent of the time that you are awake. Yet you hardly ever notice the world going dark. The brain helps with that. In one experiment, light was sent to the back of the eye in a way that kept it constant even while the lids were shut. Parts of the brain that deal with seeing still became quieter with every blink. The brain apparently turns down vision itself, so that we do not notice the gap.\n\nMoistening the eye is the best known reason for blinking. But we do it more often than needed. Researchers therefore look for other reasons. One is attention. When people blinked during a film, brain areas for focusing calmed down for a moment, while areas that are active when we are lost in thought became livelier. When the film was simply blacked out for just as long, this did not happen. A blink may be a tiny break for the mind, like a full stop at the end of a sentence.\n\nOur habits matter as well. With the eyes on a book, the rate drops to about four or five times a minute. Screens have a similar effect, and people who use them for many hours more often complain of dry eyes. Regular breaks seem to help.\n\nBabies are a mystery. They blink only once or twice a minute, and nobody knows exactly why.",
+      "deep_dive": "In 2024, researchers at the University of Rochester turned an old belief around. Blinks were thought to disturb vision, because the picture is lost for a moment. But cells in the eye and brain respond mostly to change. Something that stays the same soon fades. The lid sweeps across the picture and makes the light on the retina jump. In tests, people were better at noticing large, soft patterns around a blink, even though they had seen them for a shorter time. Fine details did not benefit. So a blink may refresh the big picture.\n\nWhere does blinking come from? Nearly all land animals with a backbone do it, but most fish do not, and neither do the closest fish relatives of land animals. Snakes have lost it again. Eyelids and tear glands are hardly ever preserved as fossils, so researchers turned to a living example. Mudskippers are fish that spend much of the day on land, for example among mangroves. Their eyes sit on top of the head like those of a frog. To blink, they pull the eye down while a cup of skin rises over it.\n\nA study in 2023 showed that they do this for the same reasons as we do: to wet the eye, to clean it, and to protect it. In dry air they blinked more often. And they needed no new muscles or glands. Old parts had simply taken on a new job. Something similar may have happened around 375 million years ago, when our own distant ancestors left the water. If so, every blink is a small souvenir of the move onto land."
+    },
+    "vi": {
+      "kids": "Chớp! Bạn có để ý không? Mí mắt bạn vừa khép lại rồi mở ra.\n\nChớp mắt giống như chiếc cần gạt nước tí hon. Nó dàn nước mắt lên khắp mắt và gạt bụi đi. Nhờ vậy mắt bạn luôn ẩm và sạch. Khi có thứ gì bay về phía mặt, mắt bạn nhắm tịt lại để được an toàn.\n\nMỗi ngày bạn chớp mắt hàng nghìn lần. Em bé thì hiếm khi chớp mắt. Và có một loài cá cũng biết chớp mắt! Đó là cá thòi lòi, nhảy tung tăng trên bùn.",
+      "explorer": "Trung bình, người lớn chớp mắt khoảng 17 lần mỗi phút. Cộng lại là hơn mười nghìn lần mỗi ngày! Mỗi lần như vậy, một lớp nước mắt mỏng được dàn đều trên mắt. Nó rửa trôi bụi và giữ cho bề mặt mắt trơn láng.\n\nNhưng có một câu đố. Chỉ cần chớp ít hơn nhiều là mắt cũng đủ ẩm rồi. Vậy sao ta chớp mắt nhiều thế?\n\nCác nhà nghiên cứu Nhật Bản cho người ta xem những đoạn phim ngắn về Mr. Bean và đo các lần chớp mắt. Kết quả thật ngộ. Người xem thường chớp mắt cùng một lúc! Đó là khi một hành động vừa kết thúc hoặc khi Mr. Bean không có trong hình. Họ chọn những lúc ít bị bỏ lỡ mà chẳng hề hay biết.\n\nKhi đọc sách, bạn chớp mắt ít hơn hẳn. Vì thế, sau một hồi lâu nhìn sách hay màn hình, mắt bạn có thể thấy khô. Thỉnh thoảng hãy nhìn ra cửa sổ và cố ý chớp mắt vài lần.",
+      "adult": "Nếu cộng tất cả các lần chớp, mắt bạn nhắm khoảng 3 đến 8 phần trăm thời gian thức. Thế mà bạn hầu như chẳng bao giờ thấy thế giới tối đi. Đó là nhờ não. Trong một thí nghiệm, ánh sáng được đưa đến đáy mắt theo cách giữ cho nó không đổi ngay cả khi mí mắt khép. Vậy mà mỗi lần chớp, một số vùng não lo việc nhìn vẫn yên ắng hơn. Có vẻ chính não vặn nhỏ thị giác để ta không nhận ra khoảng trống.\n\nGiữ ẩm cho mắt là lý do được biết đến nhiều nhất của việc chớp mắt. Nhưng ta chớp nhiều hơn mức mắt cần. Vì vậy, các nhà nghiên cứu tìm thêm những lý do khác. Một trong số đó là sự chú ý. Khi người ta chớp mắt trong lúc xem phim, các vùng não giúp tập trung dịu xuống trong chốc lát, còn những vùng hoạt động khi ta mải nghĩ vẩn vơ lại sôi nổi hơn. Nếu chỉ cho màn hình tối đi trong khoảng thời gian tương tự thì không có hiện tượng này. Có lẽ chớp mắt là một quãng nghỉ tí hon cho đầu óc, như dấu chấm cuối câu.\n\nThói quen của ta cũng có ảnh hưởng. Khi nhìn vào sách, số lần chớp giảm còn khoảng bốn, năm lần mỗi phút. Màn hình cũng có tác động tương tự, và những người dùng nhiều giờ hay than khô mắt hơn. Nghỉ giải lao đều đặn dường như có ích.\n\nEm bé thì là một bí ẩn. Các bé chỉ chớp mắt một hoặc hai lần mỗi phút, và không ai biết chính xác vì sao.",
+      "deep_dive": "Năm 2024, các nhà nghiên cứu ở Đại học Rochester lật ngược một quan niệm cũ. Người ta từng nghĩ chớp mắt làm phiền việc nhìn, vì hình ảnh mất đi trong giây lát. Nhưng các tế bào trong mắt và não chủ yếu phản ứng với sự thay đổi. Thứ gì đứng yên sẽ sớm mờ đi. Mí mắt quét qua hình ảnh làm ánh sáng trên võng mạc thay đổi đột ngột. Trong các thử nghiệm, người ta nhận ra những hoa văn lớn và mờ tốt hơn quanh lúc chớp mắt, dù thời gian nhìn thấy chúng ngắn hơn. Các chi tiết nhỏ thì không được lợi. Vậy có lẽ chớp mắt làm mới bức tranh toàn cảnh.\n\nChớp mắt có từ đâu? Gần như mọi động vật có xương sống trên cạn đều chớp mắt, còn phần lớn các loài cá thì không, kể cả những loài cá họ hàng gần nhất của động vật trên cạn. Rắn thì về sau đã mất khả năng này. Mí mắt và tuyến lệ hầu như không để lại hóa thạch, nên các nhà nghiên cứu tìm đến một ví dụ còn sống. Cá thòi lòi là loài cá dành phần lớn thời gian trong ngày trên cạn, chẳng hạn giữa rừng ngập mặn. Mắt chúng nằm trên đỉnh đầu như mắt ếch. Khi chớp, chúng kéo mắt xuống trong lúc một chiếc cốc bằng da dâng lên che lấy mắt.\n\nMột nghiên cứu năm 2023 cho thấy chúng chớp mắt vì những lý do giống ta: làm ướt mắt, làm sạch và bảo vệ mắt. Trong không khí khô, chúng chớp nhiều hơn. Và chúng chẳng cần cơ hay tuyến nào mới. Những bộ phận cũ chỉ đơn giản nhận thêm việc mới. Có thể điều tương tự đã xảy ra khoảng 375 triệu năm trước, khi tổ tiên xa xưa của chính chúng ta rời khỏi nước. Nếu đúng vậy, mỗi cái chớp mắt là một món quà lưu niệm nhỏ từ chuyến dọn nhà lên cạn."
+    }
+  },
+  "didYouKnow": {
+    "en": "A baby blinks only once or twice a minute. A grown-up does it about 17 times!",
+    "vi": "Em bé chỉ chớp mắt một hoặc hai lần mỗi phút. Người lớn thì khoảng 17 lần!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "eyelid",
+        "vi": "mí mắt"
+      },
+      "meaning": {
+        "en": "The piece of skin that closes over your eye.",
+        "vi": "Mảnh da khép lại để che mắt."
+      }
+    },
+    {
+      "term": {
+        "en": "to blink",
+        "vi": "chớp mắt"
+      },
+      "meaning": {
+        "en": "To close and open your eyes very quickly.",
+        "vi": "Nhắm rồi mở mắt thật nhanh."
+      }
+    },
+    {
+      "term": {
+        "en": "dust",
+        "vi": "bụi"
+      },
+      "meaning": {
+        "en": "Tiny dry bits that float in the air.",
+        "vi": "Những hạt khô tí hon bay trong không khí."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does blinking do for your eyes?",
+        "vi": "Chớp mắt giúp gì cho mắt bạn?"
+      },
+      "choices": [
+        {
+          "en": "It makes them bigger",
+          "vi": "Làm mắt to hơn"
+        },
+        {
+          "en": "It changes their color",
+          "vi": "Đổi màu mắt"
+        },
+        {
+          "en": "It keeps them wet and clean",
+          "vi": "Giữ cho mắt ẩm và sạch"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Each blink spreads tears over the eye and wipes away dust.",
+        "vi": "Mỗi lần chớp, nước mắt được dàn đều trên mắt và bụi bị gạt đi."
+      }
+    },
+    {
+      "question": {
+        "en": "Which fish can blink?",
+        "vi": "Loài cá nào biết chớp mắt?"
+      },
+      "choices": [
+        {
+          "en": "The mudskipper",
+          "vi": "Cá thòi lòi"
+        },
+        {
+          "en": "The goldfish",
+          "vi": "Cá vàng"
+        },
+        {
+          "en": "The shark in your bathtub",
+          "vi": "Cá mập trong bồn tắm nhà bạn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It spends much of its time on land, where eyes dry out.",
+        "vi": "Nó sống nhiều trên cạn, nơi mắt dễ bị khô."
+      }
+    }
+  ],
+  "related": [
+    "how-your-eyes-see",
+    "why-you-cry",
+    "how-reflexes-work"
+  ],
+  "sources": [
+    {
+      "title": "University of Rochester: Why do we blink so much?",
+      "url": "https://www.rochester.edu/newscenter/why-blinking-eyes-is-important-visual-processing-599212/"
+    },
+    {
+      "title": "Yang and others, PNAS 2024: Eye blinks as a visual processing stage",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11009678/"
+    },
+    {
+      "title": "Nakano and others 2009: Blinks while watching video stories",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2817301/"
+    },
+    {
+      "title": "Nakano and others, PNAS 2013: Blinks and attention",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3545766/"
+    },
+    {
+      "title": "Aiello and others, PNAS 2023: Blinking in mudskippers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10160996/"
+    },
+    {
+      "title": "Bristow and others 2005: Blinking and the brain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16051173/"
+    },
+    {
+      "title": "Kamøy and others 2022: Screens and dry eyes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9790652/"
+    },
+    {
+      "title": "Wikipedia: Blinking",
+      "url": "https://en.wikipedia.org/wiki/Blinking"
+    }
+  ]
+}
