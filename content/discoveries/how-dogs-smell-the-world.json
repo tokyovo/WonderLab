@@ -1,0 +1,171 @@
+{
+  "slug": "how-dogs-smell-the-world",
+  "category": "nature",
+  "color": "sky",
+  "icon": "👃",
+  "title": {
+    "en": "How do dogs smell the world?",
+    "vi": "Chó ngửi thế giới như thế nào?"
+  },
+  "hook": {
+    "en": "A dog's nose has side doors, and that changes everything.",
+    "vi": "Mũi chó có thêm cửa bên hông, và điều đó làm nên khác biệt."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "TODO",
+      "vi": "TODO"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What are the little slits at the sides of a dog's nose for?",
+      "vi": "Khe nhỏ hai bên mũi chó để làm gì?"
+    },
+    "choices": [
+      {
+        "en": "Tears run out there",
+        "vi": "Để nước mắt chảy ra"
+      },
+      {
+        "en": "The dog drinks through them",
+        "vi": "Để chó hút nước uống"
+      },
+      {
+        "en": "Used air goes out there",
+        "vi": "Để hơi thở ra thoát đi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "New smells can come in at the front while old air leaves at the side.",
+      "vi": "Mùi mới vào phía trước, còn khí cũ thì ra phía bên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sniff, sniff, sniff! A dog on a walk stops at every tree. What is it doing?\n\nIt is reading! A tree tells the dog who was here. Was it a friend? A cat? Was it long ago?\n\nA dog's nose is much better than ours. Inside there is a special corner just for smells. When the dog breathes out, the air leaves through slits at the side. So new smells can come in all the time.\n\nNext time, let your dog sniff for a while. It is enjoying the news!",
+      "explorer": "You look at a street. A dog smells it. Its nose holds up to 300 million smell sensors. Ours has about six million.\n\nThe nose is built differently, too. Just inside, a fold of skin divides the air. Most of it flows to the lungs. A small part, about one eighth, turns off into a chamber at the back that is only for smelling. There the air passes thin, rolled-up bones covered with sensors, and the smells stick.\n\nWhen we breathe out, we blow new smells away. A dog breathes out through slits at the sides, and the swirling air even helps to draw new smells in.\n\nEach nostril takes its own sample. That helps the dog to tell whether a smell comes from the left or the right. In one test, dogs needed only five footsteps to find out which way a person had walked.",
+      "adult": "Watch a dog follow a trail and you see it swing from side to side, lose the smell, catch it again. It is comparing.\n\nEngineers at Pennsylvania State University built an exact computer model of a dog's nose from scans and let air flow through it. Two streams appeared. One runs to the lungs. The other, about 12 percent, turns off into a recess at the back, where a labyrinth of thin bones is lined with sensory cells. Used air leaves through side slits, so sniffing hardly has to stop. One hunting dog in Norway drew in scent for 40 seconds without a break, while it went on breathing.\n\nHow much better is a dog than a person? Often you read 10,000 or even 100,000 times. No such number can hold for every smell. The human nose has long been underrated. For some substances it is even more sensitive than a dog's, as a review in the journal Science pointed out in 2017.\n\nThe difference lies in how the nose is used as well. For dogs smell is news: who passed by, in which direction, and roughly when. Older traces are fainter than fresh ones.\n\nPeople have long used this for hunting. Today dogs also search for missing people. For the dog itself, though, a quiet walk with plenty of time to sniff may be the best use of all.",
+      "deep_dive": "To follow a footprint trail, it is not enough to notice a smell. The dog has to notice a difference. Each step is a little fresher than the one before, by seconds. Deborah Wells and Peter Hepper in Belfast led dogs to a trail at a right angle. The dogs could tell from five footprints which way the person had gone. How they measure so fine a slope is still a matter of debate.\n\nA part of the answer lies in the plumbing. In 2010 Brent Craven, Eric Paterson and Gary Settles published a flow model of the canine nose. During a sniff a special pattern of flow forms, which carries odours well to the recess at the back, where the sensory lining is. Humans have no such recess, and in our nose smells simply travel along with every breath, in and out again. The authors also found that each nostril draws from its own patch of air, so the two sides can be compared.\n\nMolecules matter too. The rolled bones work like a sieve that sorts substances by their chemical properties. The mixture is thus partly taken apart on its way through the nose.\n\nDogs own a second system, the vomeronasal organ at the bottom of the nasal passage. It has its own nerves and picks up signals from other dogs, for example about readiness to mate.\n\nComparisons with people need care. In 2017 John McGann reviewed the old claim that humans smell badly. He traced it to a 19th-century anatomist, who had ideas about free will but no measurements. Our olfactory bulb has about as many nerve cells as that of other mammals. For certain odours we beat dogs. So \"the dog is so many times better\" is a sentence without a subject: better at which smell?\n\nWhat remains is a different way of being in the world. We see a park as it is now. A dog also meets everyone who was there this morning."
+    },
+    "vi": {
+      "kids": "Khịt, khịt, khịt! Chú chó đi dạo cứ dừng ở từng gốc cây. Nó làm gì thế?\n\nNó đang đọc đấy! Gốc cây kể cho chó biết ai đã đến đây. Một người bạn? Một con mèo? Đã lâu chưa?\n\nMũi chó thính hơn mũi ta nhiều. Bên trong có một góc riêng chỉ để ngửi. Khi chó thở ra, không khí đi qua các khe ở bên hông. Nhờ vậy mùi mới lúc nào cũng vào được.\n\nLần sau, hãy để chú chó ngửi thêm một lúc nhé. Nó đang thưởng thức tin tức mà!",
+      "explorer": "Bạn nhìn con phố. Chú chó ngửi con phố. Mũi nó có tới 300 triệu thụ thể mùi. Mũi ta chỉ có khoảng sáu triệu.\n\nCấu tạo mũi cũng khác. Ngay bên trong, một nếp da chia luồng không khí làm hai. Phần lớn chảy xuống phổi. Một phần nhỏ, khoảng một phần tám, rẽ vào căn phòng phía sau chỉ dùng để ngửi. Ở đó, không khí đi qua những lá xương mỏng cuộn lại, phủ đầy tế bào cảm nhận, và mùi bám lại.\n\nKhi ta thở ra, ta thổi bay mùi mới. Chó thở ra qua các khe bên hông, và luồng khí xoáy còn giúp kéo mùi mới vào.\n\nMỗi lỗ mũi lấy một mẫu riêng. Nhờ vậy chó biết mùi đến từ bên trái hay bên phải. Trong một thử nghiệm, chó chỉ cần năm dấu chân để biết người đã đi về hướng nào.",
+      "adult": "Hãy nhìn chú chó lần theo dấu vết: nó đi ngoằn ngoèo, mất mùi, rồi lại bắt được. Nó đang so sánh.\n\nCác kỹ sư ở Đại học bang Pennsylvania dựng mô hình máy tính chính xác của mũi chó từ ảnh chụp cắt lớp rồi cho không khí chảy qua. Hai luồng hiện ra. Một luồng xuống phổi. Luồng kia, khoảng 12 phần trăm, rẽ vào một hốc phía sau, nơi có mê cung xương mỏng phủ tế bào cảm giác. Khí đã dùng thoát ra qua khe bên hông, nên việc ngửi hầu như không phải dừng. Ở Na Uy, một con chó săn hút mùi liên tục 40 giây trong khi vẫn thở bình thường.\n\nChó ngửi giỏi hơn người bao nhiêu? Ta thường đọc thấy 10.000, thậm chí 100.000 lần. Không con số nào như thế đúng được cho mọi mùi. Mũi người từ lâu đã bị đánh giá thấp. Với một số chất, mũi người còn nhạy hơn mũi chó, như một bài tổng quan trên tạp chí Science chỉ ra năm 2017.\n\nKhác biệt còn nằm ở cách dùng mũi. Với chó, mùi là tin tức: ai đã đi qua, theo hướng nào, và khoảng lúc nào. Dấu vết cũ thì nhạt hơn dấu vết mới.\n\nTừ lâu con người đã tận dụng khả năng này để đi săn. Ngày nay, chó còn tìm người mất tích. Riêng với chú chó, có lẽ một buổi dạo thong thả, tha hồ ngửi, mới là cách dùng mũi hay nhất.",
+      "deep_dive": "Muốn lần theo dấu chân, nhận ra mùi thôi chưa đủ. Con chó phải nhận ra sự chênh lệch. Mỗi bước chân mới hơn bước trước một chút, chỉ vài giây. Deborah Wells và Peter Hepper ở Belfast dẫn chó đến một vệt đi theo hướng vuông góc. Chỉ từ năm dấu chân, chó biết người đã đi về phía nào. Chúng đo độ dốc nhỏ đến thế bằng cách nào thì vẫn còn bàn cãi.\n\nMột phần câu trả lời nằm ở hệ thống ống dẫn. Năm 2010, Brent Craven, Eric Paterson và Gary Settles công bố mô hình dòng khí trong mũi chó. Khi chó hít, một kiểu dòng chảy đặc biệt hình thành, đưa mùi đến tận cái hốc phía sau, nơi có lớp cảm giác. Người không có hốc như thế, và trong mũi ta, không khí mang mùi cứ ra vào cùng hơi thở. Nhóm tác giả còn thấy mỗi lỗ mũi hút từ một vùng không khí riêng, nhờ đó hai bên có thể so sánh với nhau.\n\nBản thân các phân tử cũng quan trọng. Những lá xương cuộn hoạt động như cái rây, phân loại các chất theo tính chất hóa học. Nhờ vậy hỗn hợp mùi đã được tách ra phần nào ngay trên đường đi qua mũi.\n\nChó còn có hệ thống thứ hai: cơ quan lá mía mũi, nằm ở đáy khoang mũi. Nó có dây thần kinh riêng và phản ứng với tín hiệu từ những con chó khác, chẳng hạn về việc sẵn sàng giao phối.\n\nSo sánh với người thì phải cẩn thận. Năm 2017, John McGann xem lại quan niệm cũ rằng con người ngửi kém. Ông lần ra nguồn gốc là một nhà giải phẫu thế kỷ 19, người có ý kiến về ý chí tự do nhưng không hề có phép đo nào. Hành khứu của ta có số tế bào thần kinh tương đương các loài thú khác. Với vài mùi, ta thắng cả chó. Vậy nên câu \"chó giỏi hơn bao nhiêu lần\" vẫn thiếu một vế: giỏi hơn với mùi nào?\n\nĐiều còn lại là một cách sống khác giữa thế giới. Ta thấy công viên như lúc này. Con chó còn gặp cả những ai đã ở đó sáng nay."
+    }
+  },
+  "didYouKnow": {
+    "en": "A dog can wiggle one nostril at a time. That helps it find out where a smell comes from.",
+    "vi": "Chó có thể động đậy từng lỗ mũi một. Nhờ vậy nó biết mùi đến từ đâu."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "nostril",
+        "vi": "lỗ mũi"
+      },
+      "meaning": {
+        "en": "One of the two openings of the nose.",
+        "vi": "Một trong hai lỗ của mũi."
+      }
+    },
+    {
+      "term": {
+        "en": "trail",
+        "vi": "dấu vết"
+      },
+      "meaning": {
+        "en": "The marks or smells someone leaves behind while moving.",
+        "vi": "Dấu hoặc mùi để lại khi ai đó đi qua."
+      }
+    },
+    {
+      "term": {
+        "en": "sensor",
+        "vi": "thụ thể"
+      },
+      "meaning": {
+        "en": "A tiny part that notices something, such as a smell.",
+        "vi": "Bộ phận tí hon nhận ra điều gì đó, ví dụ mùi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What can a dog do with its nostrils?",
+        "vi": "Chó làm được gì với hai lỗ mũi?"
+      },
+      "choices": [
+        {
+          "en": "Move them one at a time",
+          "vi": "Động đậy từng bên một"
+        },
+        {
+          "en": "Close them for a whole day",
+          "vi": "Khép lại cả ngày"
+        },
+        {
+          "en": "Hear with them",
+          "vi": "Nghe bằng lỗ mũi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Each nostril takes its own sample of air.",
+        "vi": "Mỗi lỗ mũi lấy một mẫu không khí riêng."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does a dog sniff at a tree?",
+        "vi": "Vì sao chó ngửi gốc cây?"
+      },
+      "choices": [
+        {
+          "en": "It wants to eat the bark",
+          "vi": "Nó muốn ăn vỏ cây"
+        },
+        {
+          "en": "It wants to know who was there",
+          "vi": "Nó muốn biết ai đã đến đó"
+        },
+        {
+          "en": "It is looking for shade",
+          "vi": "Nó tìm bóng mát"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Smells tell a dog who passed by.",
+        "vi": "Mùi kể cho chó biết ai đã đi qua."
+      }
+    }
+  ],
+  "related": [
+    "why-dogs-wag-tails",
+    "how-you-smell",
+    "how-moles-live-underground"
+  ],
+  "sources": [
+    {
+      "title": "PBS NOVA: Dogs' dazzling sense of smell",
+      "url": "https://www.pbs.org/wgbh/nova/article/dogs-sense-of-smell"
+    },
+    {
+      "title": "PBS NOVA: Six cool facts about dog noses",
+      "url": "https://www.pbs.org/wgbh/nova/article/dog-smell-olfaction-nose"
+    },
+    {
+      "title": "Craven and others 2010, Journal of the Royal Society Interface",
+      "url": "https://doi.org/10.1098/rsif.2009.0490"
+    },
+    {
+      "title": "McGann 2017, Science: Poor human olfaction is a 19th-century myth",
+      "url": "https://doi.org/10.1126/science.aam7263"
+    }
+  ]
+}
