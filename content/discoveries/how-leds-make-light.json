@@ -1,0 +1,171 @@
+{
+  "slug": "how-leds-make-light",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🔵",
+  "title": {
+    "en": "How do LEDs make light?",
+    "vi": "Đèn LED phát sáng thế nào?"
+  },
+  "hook": {
+    "en": "Inside most white LED lamps hides a bright blue light.",
+    "vi": "Bên trong hầu hết đèn LED trắng có giấu một ánh sáng xanh rực."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a white LED cut open. A small chip at the bottom shines blue, a yellow layer covers it, and white light comes out",
+      "vi": "Hình vẽ đèn LED trắng cắt đôi. Con chip nhỏ ở đáy phát ánh sáng xanh, bên trên phủ lớp màu vàng, ánh sáng trắng tỏa ra ngoài"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A lamp shines white. What color does the tiny LED chip inside usually make?",
+      "vi": "Chiếc đèn sáng màu trắng. Con chip LED tí hon bên trong thường phát ra màu gì?"
+    },
+    "choices": [
+      {
+        "en": "White",
+        "vi": "Trắng"
+      },
+      {
+        "en": "Green",
+        "vi": "Xanh lá"
+      },
+      {
+        "en": "Blue",
+        "vi": "Xanh dương"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The chip makes blue light. A yellow coating changes some of it to other colors, and together they look white.",
+      "vi": "Con chip phát ánh sáng xanh dương. Lớp phủ màu vàng đổi một phần thành màu khác, hòa lại trông như trắng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "LED lamps are everywhere: in homes, phones and traffic lights. Inside is a tiny chip, as small as a grain of sand. When electricity runs through it, the chip shines!\n\nHere is a secret. In most white lamps, the chip shines blue! A yellow layer on top changes some of the blue into other colors. Mixed together, they look white.\n\nAn LED does not need a hot, glowing wire. So it uses much less electricity than an old bulb, and it lasts for years.\n\nNever stare into a bright lamp.",
+      "explorer": "LED is short for light-emitting diode. It is a small sandwich of special crystals. One layer has extra electrons. The other layer has gaps where electrons are missing, called holes. Electricity pushes the two together. When an electron drops into a hole, it gives away a bit of energy as light.\n\nThe kind of crystal decides the color. Among the colors you can see, red LEDs came first, more than 60 years ago, and green ones soon followed. Blue was so difficult that it took about 30 years more!\n\nBlue was the missing piece. With it, engineers could finally make white lamps. They cover a blue chip with a yellow coating that soaks up part of the blue and shines in other colors. Your eyes add them all up and see white.\n\nLook at some LED lamps when they are off, and you can spot the little yellow dots.",
+      "adult": "An old bulb makes light by getting hot. An LED takes a shortcut and turns electricity into light directly, inside a crystal. That is why it wastes far less energy, and why it can run for tens of thousands of hours. It rarely burns out. It just grows slowly dimmer.\n\nThe first practical LEDs appeared in the early 1960s. The earliest gave invisible infrared light. Red ones came next, and they ended up in calculators and digital watches. Everyone knew that white lamps would need blue as well, because white light is a mixture. But the best crystal for blue, gallium nitride, was terribly hard to grow. Many laboratories gave up on it.\n\nThree scientists in Japan did not. Isamu Akasaki and his student Hiroshi Amano worked at Nagoya University. Shuji Nakamura worked for a small chemical company. They built much of their own equipment and failed again and again. One breakthrough came by chance, when Akasaki and Amano noticed that their crystal glowed more strongly after being looked at with an electron microscope. By 1992 they had a bright blue LED, and Nakamura had found his own way to make one.\n\nWhite lamps followed in 1996. In 2014 the three shared the Nobel Prize in Physics, for a light that now shines in homes and streets all over the world.",
+      "deep_dive": "In a crystal, electrons may have only certain ranges of energy. Between two of those ranges lies a forbidden gap. When an electron falls across the gap and fills a hole, the energy it loses can leave as a single particle of light, a photon. A wide gap gives a photon with a lot of energy, toward the blue end of the rainbow. A narrow gap gives red or infrared.\n\nThat is why color could not simply be painted on. Blue needed a different material with a wider gap. Gallium nitride fitted, but it brought two problems. There was no good surface to grow it on, so the crystals came out full of defects. And nobody could make the layer with holes, called p-type.\n\nIn 1986 Akasaki and Amano solved the first by putting a thin layer of aluminum nitride on sapphire and growing the crystal on top. For the second, the beam of an electron microscope turned out to help. Nakamura later explained why. Hydrogen trapped in the crystal was blocking the holes, and the beam drove it out. He showed that simple heating did the same job, which was much better for a factory.\n\nTurning blue into white means losing something. The coating, called a phosphor, absorbs a blue photon and gives out one with less energy, and the difference becomes heat. The recipe also shapes the mood of a room. More blue looks cool and crisp, while more red looks warm. Some lamps mix red, green and blue chips instead, which lets them change color.\n\nLEDs also have a twin. Run the process backward, so that light comes in and pushes electrons across the gap, and you get electricity out. That is a solar cell. The panel on a roof and the lamp in the kitchen are built on the same idea, working in opposite directions."
+    },
+    "vi": {
+      "kids": "Đèn LED có ở khắp nơi: trong nhà, trong điện thoại, ở đèn giao thông. Bên trong là một con chip bé như hạt cát. Khi có điện chạy qua, con chip phát sáng!\n\nCó một bí mật nhé. Trong hầu hết đèn trắng, con chip lại sáng màu xanh dương! Lớp màu vàng phủ bên trên đổi một phần ánh sáng xanh thành màu khác. Hòa vào nhau, chúng trông như màu trắng.\n\nĐèn LED không cần sợi dây nóng rực. Vì vậy nó tốn ít điện hơn bóng đèn cũ rất nhiều, và dùng được nhiều năm.\n\nĐừng bao giờ nhìn thẳng vào đèn sáng chói nhé.",
+      "explorer": "LED là chữ viết tắt tiếng Anh của \"đi-ốt phát quang\". Nó giống một chiếc bánh kẹp nhỏ làm từ những tinh thể đặc biệt. Một lớp thừa electron. Lớp kia có những chỗ thiếu electron, gọi là lỗ trống. Dòng điện đẩy hai bên lại gần nhau. Khi một electron rơi vào lỗ trống, nó nhả ra một chút năng lượng dưới dạng ánh sáng.\n\nLoại tinh thể quyết định màu sắc. Trong các màu mắt nhìn thấy, LED đỏ ra đời trước, cách đây hơn 60 năm, và LED xanh lá theo sau không lâu. Riêng màu xanh dương khó đến mức phải mất thêm khoảng 30 năm!\n\nXanh dương chính là mảnh ghép còn thiếu. Có nó, các kỹ sư mới làm được đèn trắng. Họ phủ lên con chip xanh một lớp màu vàng, lớp này hút bớt ánh sáng xanh và phát ra màu khác. Mắt bạn gộp tất cả lại và thấy màu trắng.\n\nHãy nhìn vài chiếc đèn LED lúc đang tắt, bạn có thể thấy những chấm vàng nhỏ.",
+      "adult": "Bóng đèn kiểu cũ phát sáng nhờ nóng lên. Đèn LED đi đường tắt: nó biến điện thẳng thành ánh sáng ngay trong một tinh thể. Vì vậy nó ít hao phí năng lượng hơn nhiều và có thể chạy hàng chục nghìn giờ. Nó hiếm khi cháy hỏng. Nó chỉ mờ dần theo thời gian.\n\nNhững chiếc LED dùng được đầu tiên xuất hiện vào đầu những năm 1960. Ban đầu chúng phát tia hồng ngoại mà mắt không thấy. Tiếp đó là LED đỏ, về sau có mặt trong máy tính bỏ túi cùng đồng hồ điện tử. Ai cũng biết muốn có đèn trắng thì phải có cả màu xanh dương, vì ánh sáng trắng là một hỗn hợp. Nhưng tinh thể tốt nhất cho màu xanh dương, gali nitrua, lại cực kỳ khó nuôi. Nhiều phòng thí nghiệm đã bỏ cuộc.\n\nBa nhà khoa học ở Nhật Bản thì không. Isamu Akasaki và học trò Hiroshi Amano làm việc ở Đại học Nagoya. Shuji Nakamura làm cho một công ty hóa chất nhỏ. Họ tự chế nhiều thiết bị và thất bại hết lần này đến lần khác. Một bước đột phá đến rất tình cờ, khi Akasaki và Amano nhận thấy tinh thể của họ sáng mạnh hơn sau khi được soi bằng kính hiển vi điện tử. Đến năm 1992, họ có được LED xanh dương sáng rực, còn Nakamura cũng tìm ra cách của riêng mình.\n\nĐèn LED trắng ra đời năm 1996. Năm 2014, ba người cùng nhận Giải Nobel Vật lý, nhờ thứ ánh sáng nay chiếu rọi nhà cửa và đường phố khắp thế giới.",
+      "deep_dive": "Trong tinh thể, electron chỉ được phép có năng lượng nằm trong một số vùng nhất định. Giữa hai vùng là một khoảng bị cấm, gọi là vùng cấm. Khi một electron rơi qua vùng cấm và lấp vào lỗ trống, phần năng lượng mất đi có thể thoát ra thành một hạt ánh sáng duy nhất, gọi là photon. Vùng cấm rộng cho photon nhiều năng lượng, nghiêng về phía xanh của cầu vồng. Vùng cấm hẹp cho ánh sáng đỏ hoặc tia hồng ngoại.\n\nVì thế, không thể chỉ sơn màu lên là xong. Muốn có màu xanh dương, phải tìm vật liệu khác có vùng cấm rộng hơn. Gali nitrua đáp ứng được, nhưng kéo theo hai rắc rối. Không có bề mặt nào phù hợp để nuôi nó, nên tinh thể sinh ra đầy khuyết tật. Và chưa ai làm được lớp chứa lỗ trống, gọi là lớp loại p.\n\nNăm 1986, Akasaki và Amano giải quyết rắc rối thứ nhất bằng cách phủ một lớp nhôm nitrua mỏng lên sapphire rồi nuôi tinh thể ở trên. Với rắc rối thứ hai, chùm tia của kính hiển vi điện tử hóa ra lại có ích. Sau này Nakamura giải thích được nguyên nhân. Hydrogen bị kẹt trong tinh thể đã chặn các lỗ trống, và chùm tia đuổi nó ra. Ông cho thấy chỉ cần nung nóng cũng được kết quả tương tự, rất tiện cho nhà máy.\n\nĐổi ánh sáng xanh thành trắng phải chịu mất mát một chút. Lớp phủ, gọi là chất phát quang, hấp thụ một photon xanh rồi phát ra một photon ít năng lượng hơn, phần chênh lệch biến thành nhiệt. Công thức pha trộn còn quyết định không khí của căn phòng. Nhiều xanh thì ánh sáng trông mát và sắc nét, nhiều đỏ thì ấm áp. Một số đèn lại kết hợp các chip đỏ, xanh lá và xanh dương, nhờ đó đổi màu được.\n\nLED còn có một người anh em sinh đôi. Cho quá trình chạy ngược lại, ánh sáng đi vào và đẩy electron vượt qua vùng cấm, ta thu được điện. Đó chính là pin mặt trời. Tấm pin trên mái nhà và ngọn đèn trong bếp cùng dựa trên một ý tưởng, chỉ là hoạt động theo hai chiều trái ngược."
+    }
+  },
+  "didYouKnow": {
+    "en": "Three scientists won the 2014 Nobel Prize for blue LEDs, after thousands of experiments in Japan that mostly failed.",
+    "vi": "Ba nhà khoa học nhận Giải Nobel 2014 nhờ LED xanh dương, sau hàng nghìn thí nghiệm ở Nhật Bản mà phần lớn thất bại."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "LED",
+        "vi": "đèn LED"
+      },
+      "meaning": {
+        "en": "A small device that turns electricity straight into light.",
+        "vi": "Thiết bị nhỏ biến điện trực tiếp thành ánh sáng."
+      }
+    },
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid whose atoms are lined up in a neat pattern.",
+        "vi": "Chất rắn có các nguyên tử xếp thành trật tự đều đặn."
+      }
+    },
+    {
+      "term": {
+        "en": "coating",
+        "vi": "lớp phủ"
+      },
+      "meaning": {
+        "en": "A thin layer that covers something.",
+        "vi": "Một lớp mỏng bao phủ lên vật gì đó."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does an LED use less electricity than an old bulb?",
+        "vi": "Vì sao đèn LED tốn ít điện hơn bóng đèn cũ?"
+      },
+      "choices": [
+        {
+          "en": "It needs no hot, glowing wire",
+          "vi": "Nó không cần sợi dây nóng rực"
+        },
+        {
+          "en": "It is painted bright white all over",
+          "vi": "Nó được sơn trắng từ trong ra ngoài"
+        },
+        {
+          "en": "It only works at night",
+          "vi": "Nó chỉ chạy vào ban đêm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Old bulbs waste most of their energy as heat. An LED turns much more of it into light.",
+        "vi": "Bóng đèn cũ phí phần lớn năng lượng thành nhiệt. LED biến được nhiều hơn hẳn thành ánh sáng."
+      }
+    },
+    {
+      "question": {
+        "en": "What did three scientists win a Nobel Prize for in 2014?",
+        "vi": "Năm 2014, ba nhà khoa học nhận Giải Nobel nhờ điều gì?"
+      },
+      "choices": [
+        {
+          "en": "The first candle",
+          "vi": "Cây nến đầu tiên"
+        },
+        {
+          "en": "Blue LEDs",
+          "vi": "Đèn LED xanh dương"
+        },
+        {
+          "en": "A faster car",
+          "vi": "Chiếc xe chạy nhanh hơn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Blue was the missing color. With it, white LED lamps became possible.",
+        "vi": "Xanh dương là màu còn thiếu. Nhờ nó mới có được đèn LED trắng."
+      }
+    }
+  ],
+  "related": [
+    "how-light-bulbs-glow",
+    "how-solar-panels-work",
+    "how-switches-work"
+  ],
+  "sources": [
+    {
+      "title": "Nobel Prize: Blue LEDs, filling the world with new light",
+      "url": "https://nobelprize.org/prizes/physics/2014/popular-information"
+    },
+    {
+      "title": "US Department of Energy: LED Basics",
+      "url": "https://www.energy.gov/eere/ssl/led-basics"
+    },
+    {
+      "title": "ENERGY STAR: Learn About LED Lighting",
+      "url": "https://www.energystar.gov/products/learn-about-led-lighting"
+    },
+    {
+      "title": "Wikipedia: Light-emitting diode",
+      "url": "https://en.wikipedia.org/wiki/Light-emitting_diode"
+    }
+  ]
+}

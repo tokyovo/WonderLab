@@ -25,7 +25,7 @@
     },
     "choices": [
       {
-        "en": "Curled leaves",
+        "en": "Tightly curled leaves",
         "vi": "Những chiếc lá cuộn lại"
       },
       {
@@ -33,8 +33,8 @@
         "vi": "Những quả tí hon"
       },
       {
-        "en": "Flowers that never finished",
-        "vi": "Những bông hoa chưa bao giờ hoàn thành"
+        "en": "Unfinished flowers",
+        "vi": "Những bông hoa dang dở"
       }
     ],
     "correct": 2,
@@ -101,15 +101,15 @@
       },
       "choices": [
         {
-          "en": "Its small parts look like the whole",
-          "vi": "Phần nhỏ trông giống cả hình lớn"
+          "en": "Small parts look like the whole",
+          "vi": "Phần nhỏ giống cả hình lớn"
         },
         {
-          "en": "It is always green",
-          "vi": "Nó luôn có màu xanh"
+          "en": "It is always green and leafy",
+          "vi": "Nó luôn có màu xanh lá cây"
         },
         {
-          "en": "It has no corners at all",
+          "en": "It has no corners anywhere at all",
           "vi": "Nó không có góc nhọn nào"
         }
       ],

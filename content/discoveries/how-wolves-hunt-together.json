@@ -1,0 +1,182 @@
+{
+  "slug": "how-wolves-hunt-together",
+  "category": "nature",
+  "color": "night",
+  "icon": "🐺",
+  "title": {
+    "en": "How Wolves Hunt Together",
+    "vi": "Sói đi săn cùng nhau ra sao?"
+  },
+  "hook": {
+    "en": "More wolves do not always catch more. Sometimes a few do all the work!",
+    "vi": "Đông sói chưa chắc bắt được nhiều hơn. Có khi chỉ vài con làm hết việc!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Seen from above: a bison in the snow faces a pack of wolves, while two wolves stay farther away",
+      "vi": "Nhìn từ trên cao: một con bò rừng bizon trên tuyết đối mặt với đàn sói, hai con sói đứng xa hơn"
+    },
+    "credit": "Daniel Stahler, Douglas Smith",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0112884"
+  },
+  "guess": {
+    "question": {
+      "en": "A big wolf pack hunts an elk. What do some of the wolves do?",
+      "vi": "Một đàn sói đông đi săn nai sừng xám. Vài con trong đàn làm gì?"
+    },
+    "choices": [
+      {
+        "en": "They dig a deep trap",
+        "vi": "Đào một cái hố bẫy"
+      },
+      {
+        "en": "They climb up a tree",
+        "vi": "Leo lên cây chờ sẵn"
+      },
+      {
+        "en": "They hang back",
+        "vi": "Lùi lại phía sau"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "About four wolves are enough for an elk. Beyond that, each wolf tries less hard.",
+      "vi": "Chừng bốn con là đủ để săn nai sừng xám. Đông hơn nữa thì mỗi con bớt cố gắng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Awoooo! The wolves are calling each other. It is time to hunt.\n\nA wolf pack is a family: mother, father and their children. The young ones learn by coming along.\n\nFirst they trot a long, long way. Then they find an elk, which is a very big deer. A few wolves run after it. And the others? Some of them just hang back!\n\nBut a bison is huge and strong. It can hurt a wolf with its horns. Then many wolves have to help.",
+      "explorer": "You might think: the more wolves, the better the hunt. Researchers in Yellowstone National Park in the United States checked. For years they watched wolves from the ground and from small planes.\n\nWith elk, about four wolves were enough. When more came along, the hunt did not go better. Each wolf simply tried less hard, a bit like a group project where some let the others do the work!\n\nWith bison it was different. A bison is much bigger and fights back. Here the hunt kept improving until about 11 wolves were taking part.\n\nAnd who gives the orders? Perhaps no one. In a computer model, two rules were enough. Rule one: get close to the prey, but not too close. Rule two: keep away from the other wolves near it. All by itself, a circle formed around the prey!",
+      "adult": "Wolf packs are often described like small armies, with a general, a plan and fixed roles. Research paints a more relaxed picture.\n\nTo begin with, a pack is usually a family: two parents and their young from the last year or two. Many experts therefore no longer speak of \"alpha\" animals but simply of the parents.\n\nThen there is the matter of numbers. In Yellowstone, researchers followed hunts for many years. With elk, success stopped growing at about four wolves, and beyond this size each animal put in less effort. With bison, which are about three times as hard to catch, the benefit of extra helpers lasted until around 9 to 13 wolves, perhaps even longer. The likely reason is simple. Hunting is dangerous. If the others can manage without me, it pays to stay out of reach of the hooves. If they cannot, I have to join in, or we all go hungry.\n\nEven the famous encirclement may need no plan. In a computer simulation, virtual wolves followed only two rules: approach the prey to a safe distance, then move away from other wolves that are also close. The result looked surprisingly like a real hunt, without a leader and without signals. This does not prove that real wolves think so simply. It shows how little is needed.",
+      "deep_dive": "If four wolves are enough for an elk, why do many packs have ten members or more? The Yellowstone data suggest part of an answer. In remote Pelican Valley, the elk move away in winter, and bison are the main prey left. The pack there had about 11 members on average, close to the number that did best against bison. That fits nicely. But packs in the north of the park, which lived mainly on elk, were almost as large. So hunting cannot be the whole explanation. A pack is also a family that raises pups and defends its land.\n\nIt is worth knowing how such numbers come about. The researchers did not count how many wolves belonged to the pack, but how many were actually taking part at a given moment. An animal that was watching or resting did not count. In all, they analyzed 239 meetings between wolves and bison. They also had to settle for counting captures rather than kills, because wolves rarely managed to kill a bison even after they had caught hold of it.\n\nWolves can also hunt quite differently. In the forests of northern Minnesota, researchers followed animals wearing GPS collars and searched the places where they had stayed for a while. They found 22 sites where wolves had killed beavers. The clues told of patience, not of a chase: the wolf waits near a dam or a feeding trail, hidden by plants, until a beaver comes ashore. Then it cuts off the way back to the water.\n\nExperience matters too. Yearlings catch fewer deer fawns than grown wolves with pups of their own. Whether alone or in a pack, wolves mostly take what is easiest to get: the young, the old, the weak or the sick. Failure is part of everyday life. Several days without a meal are nothing unusual, and after a success a wolf can eat up to a fifth of its own weight."
+    },
+    "vi": {
+      "kids": "Hú úúú! Bầy sói đang gọi nhau. Đến giờ đi săn rồi.\n\nĐàn sói là một gia đình: có mẹ, có bố và các con. Sói trẻ đi theo để học.\n\nĐầu tiên, chúng chạy lúp xúp một quãng đường thật dài. Rồi chúng gặp một con nai sừng xám, to ơi là to. Vài con sói đuổi theo. Còn những con khác? Có con chỉ lùi lại phía sau!\n\nNhưng bò rừng bizon thì vừa khổng lồ vừa khỏe. Nó có thể dùng sừng làm sói bị thương. Lúc ấy, thật nhiều sói phải cùng giúp sức.",
+      "explorer": "Có thể em nghĩ: càng nhiều sói thì săn càng giỏi. Các nhà nghiên cứu ở Vườn quốc gia Yellowstone, Mỹ, đã kiểm tra điều đó. Suốt nhiều năm, họ quan sát sói từ mặt đất và từ máy bay nhỏ.\n\nVới nai sừng xám, khoảng bốn con sói là đủ. Có thêm sói thì cuộc săn cũng chẳng tốt hơn. Mỗi con chỉ bớt cố gắng đi, hơi giống bài tập nhóm mà vài bạn để người khác làm hộ!\n\nVới bò rừng bizon thì khác. Nó to hơn nhiều và biết chống trả. Ở đây, càng thêm sói thì càng hiệu quả, cho đến khi có khoảng 11 con cùng tham gia.\n\nVậy ai ra lệnh? Có lẽ chẳng ai cả. Trong một mô hình máy tính, chỉ cần hai quy tắc. Một: lại gần con mồi, nhưng đừng gần quá. Hai: tránh xa những con sói khác đang ở gần con mồi. Thế là một vòng vây tự hình thành!",
+      "adult": "Đàn sói thường được miêu tả như một đội quân nhỏ, có tướng chỉ huy, có kế hoạch và phân vai rõ ràng. Các nghiên cứu cho thấy một bức tranh thoải mái hơn nhiều.\n\nTrước hết, một đàn thường là một gia đình: hai bố mẹ cùng những đứa con sinh trong một, hai năm gần đây. Vì thế, nhiều chuyên gia không còn nói đến con \"alpha\" (đầu đàn) nữa, mà gọi đơn giản là bố mẹ.\n\nKế đến là chuyện số lượng. Ở Yellowstone, các nhà nghiên cứu theo dõi những cuộc săn trong nhiều năm. Với nai sừng xám, tỷ lệ thành công ngừng tăng khi có khoảng bốn con sói, và nhóm càng đông hơn thì mỗi con càng bớt gắng sức. Với bò rừng bizon, loài khó bắt gấp khoảng ba lần, thêm sói vẫn có lợi cho đến chừng 9 đến 13 con, có thể còn hơn nữa. Lý do có lẽ khá đơn giản. Đi săn rất nguy hiểm. Nếu những con khác tự lo được, thì đứng ngoài tầm móng guốc là khôn ngoan. Nếu chúng không lo nổi, mình phải vào cuộc, bằng không cả nhà nhịn đói.\n\nNgay cả thế bao vây nổi tiếng cũng có thể chẳng cần kế hoạch. Trong một mô phỏng trên máy tính, những con sói ảo chỉ theo hai quy tắc: tiến đến gần con mồi ở khoảng cách an toàn, rồi tránh xa các con sói khác cũng đang ở gần. Kết quả giống cuộc săn thật đến ngạc nhiên, dù không có thủ lĩnh và không có tín hiệu nào. Điều này không chứng minh rằng sói thật suy nghĩ đơn giản như vậy. Nó chỉ cho thấy cần ít điều kiện đến mức nào.",
+      "deep_dive": "Nếu bốn con sói là đủ để săn nai sừng xám, sao nhiều đàn lại có mười con trở lên? Số liệu ở Yellowstone gợi ý một phần câu trả lời. Ở thung lũng Pelican hẻo lánh, mùa đông nai sừng xám bỏ đi, con mồi chính còn lại là bò rừng bizon. Đàn sói ở đó trung bình có khoảng 11 con, gần đúng với con số hiệu quả nhất khi săn bò rừng. Nghe rất khớp. Nhưng các đàn ở phía bắc vườn quốc gia, vốn sống chủ yếu nhờ nai sừng xám, cũng đông gần bằng thế. Vậy chuyện săn mồi không thể giải thích tất cả. Đàn sói còn là một gia đình cùng nuôi con và bảo vệ lãnh thổ.\n\nCũng nên biết những con số ấy từ đâu mà có. Các nhà nghiên cứu không đếm xem đàn có bao nhiêu con, mà đếm xem ở từng thời điểm có bao nhiêu con thật sự tham gia. Con nào đang đứng nhìn hay nằm nghỉ thì không tính. Tổng cộng, họ phân tích 239 lần sói chạm trán bò rừng. Họ cũng đành đếm số lần bắt giữ được con mồi thay vì số lần hạ gục, bởi sói hiếm khi giết nổi bò rừng, kể cả khi đã bám được vào nó.\n\nSói còn có thể săn theo cách khác hẳn. Trong những khu rừng miền bắc bang Minnesota, các nhà nghiên cứu theo dấu những con sói đeo vòng cổ GPS và tìm đến nơi chúng từng dừng lại một lúc. Họ phát hiện 22 địa điểm sói đã giết hải ly. Dấu vết ở đó kể về lòng kiên nhẫn chứ không phải một cuộc rượt đuổi: sói chờ gần con đập hoặc lối đi kiếm ăn, nấp sau cây cỏ, đến khi hải ly lên bờ. Rồi nó chặn đường quay về nước.\n\nKinh nghiệm cũng quan trọng. Sói một tuổi bắt được ít hươu non hơn so với sói trưởng thành đã có con. Dù đi một mình hay đi cả đàn, sói phần lớn chọn con mồi dễ bắt nhất: con non, con già, con yếu hoặc con bệnh. Thất bại là chuyện thường ngày. Nhịn ăn vài ngày chẳng có gì lạ, và sau một lần thành công, một con sói có thể ăn lượng thịt bằng tới một phần năm trọng lượng cơ thể mình."
+    }
+  },
+  "didYouKnow": {
+    "en": "Wolves do not howl at the Moon. They howl to call the pack together, often before and after a hunt.",
+    "vi": "Sói không hú với Mặt Trăng. Chúng hú để gọi cả đàn tụ họp, thường là trước và sau khi đi săn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pack",
+        "vi": "đàn sói"
+      },
+      "meaning": {
+        "en": "A wolf family that lives together.",
+        "vi": "Gia đình sói sống cùng nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "howl",
+        "vi": "tiếng hú"
+      },
+      "meaning": {
+        "en": "The long, loud call of a wolf.",
+        "vi": "Tiếng kêu dài và vang của sói."
+      }
+    },
+    {
+      "term": {
+        "en": "bison",
+        "vi": "bò rừng bizon"
+      },
+      "meaning": {
+        "en": "A huge wild relative of the cow.",
+        "vi": "Loài thú hoang khổng lồ, họ hàng của bò nhà."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is a wolf pack?",
+        "vi": "Đàn sói là gì?"
+      },
+      "choices": [
+        {
+          "en": "A family",
+          "vi": "Một gia đình"
+        },
+        {
+          "en": "A school class",
+          "vi": "Một lớp học"
+        },
+        {
+          "en": "A team of strangers",
+          "vi": "Một nhóm kẻ lạ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Most packs are parents with their children.",
+        "vi": "Phần lớn đàn sói gồm bố mẹ và các con."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do wolves howl?",
+        "vi": "Vì sao sói hú?"
+      },
+      "choices": [
+        {
+          "en": "To greet the Moon",
+          "vi": "Để chào Mặt Trăng"
+        },
+        {
+          "en": "To call the pack",
+          "vi": "Để gọi cả đàn"
+        },
+        {
+          "en": "To make it snow",
+          "vi": "Để gọi tuyết rơi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A howl carries far and helps the family find each other.",
+        "vi": "Tiếng hú vang rất xa và giúp cả nhà tìm thấy nhau."
+      }
+    }
+  ],
+  "related": [
+    "why-lions-live-in-prides",
+    "how-cheetahs-run-so-fast",
+    "how-tigers-hide-with-stripes"
+  ],
+  "sources": [
+    {
+      "title": "Influence of group size on the success of wolves hunting bison (2014)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0112884"
+    },
+    {
+      "title": "Wolf-pack hunting strategies emerge from simple rules (2011)",
+      "url": "https://doi.org/10.1016/j.beproc.2011.09.006"
+    },
+    {
+      "title": "Where and how wolves kill beavers (2016)",
+      "url": "https://doi.org/10.1371/journal.pone.0165537"
+    },
+    {
+      "title": "International Wolf Center: Wolf FAQs",
+      "url": "https://wolf.org/wolf-info/basic-wolf-info/wolf-faqs/"
+    },
+    {
+      "title": "International Wolf Center: Hunting and feeding behavior",
+      "url": "https://wolf.org/wolf-info/basic-wolf-info/biology-and-behavior/hunting-feeding-behavior/"
+    },
+    {
+      "title": "Wikipedia: Wolf",
+      "url": "https://en.wikipedia.org/wiki/Wolf"
+    }
+  ]
+}

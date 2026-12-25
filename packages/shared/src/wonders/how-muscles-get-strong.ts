@@ -70,8 +70,9 @@ export const howMusclesGetStrong = defineWonder({
   badge: t("Muscle Team Coach", "Huấn luyện viên đội cơ"),
   together: t("Stand near a wall and balance on one leg. Time it for each person. Practice a little every day for a week. Your nerves are learning! What changed?", "Đứng cạnh tường và giữ thăng bằng trên một chân. Bấm giờ cho từng người. Mỗi ngày tập một chút trong một tuần. Dây thần kinh của bạn đang học đấy! Có gì thay đổi?"),
   sources: [
-    { title: "OpenStax: Nervous System Control of Muscle Tension", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension" },
-    { title: "OpenStax: Exercise and Muscle Performance", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-6-exercise-and-muscle-performance" },
+    { title: "Wikipedia: Motor unit", url: "https://en.wikipedia.org/wiki/Motor_unit" },
+    { title: "Wikipedia: Muscle hypertrophy", url: "https://en.wikipedia.org/wiki/Muscle_hypertrophy" },
+    { title: "Wikipedia: Delayed onset muscle soreness", url: "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness" },
     { title: "Dahab and McCambridge 2009: Strength Training in Children", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3445252/" },
     { title: "Damas et al. 2016: Muscle protein building, damage and growth", url: "https://europepmc.org/article/MED/27219125" },
     { title: "Nemours KidsHealth: Bones, Muscles, and Joints", url: "https://kidshealth.org/en/kids/muscles.html" },

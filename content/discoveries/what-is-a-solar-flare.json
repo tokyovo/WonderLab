@@ -1,0 +1,179 @@
+{
+  "slug": "what-is-a-solar-flare",
+  "category": "space",
+  "color": "ember",
+  "icon": "🔥",
+  "title": {
+    "en": "When the Sun Flashes",
+    "vi": "Khi Mặt Trời lóe sáng"
+  },
+  "hook": {
+    "en": "The Sun can flash like a giant camera. But what sets it off?",
+    "vi": "Mặt Trời có thể lóe lên như một chiếc đèn chụp ảnh khổng lồ. Điều gì gây ra nó?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The Sun in orange colors with one patch near the bottom right shining bright white, a flare seen in ultraviolet light",
+      "vi": "Mặt Trời màu cam với một mảng trắng sáng rực ở phía dưới bên phải, đó là một vụ bùng phát chụp trong ánh sáng cực tím"
+    },
+    "credit": "NASA/SDO",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000922"
+  },
+  "guess": {
+    "question": {
+      "en": "Sometimes a spot on the Sun suddenly flashes very brightly. What has happened there?",
+      "vi": "Đôi khi một chỗ trên Mặt Trời bỗng lóe sáng rực. Chuyện gì đã xảy ra ở đó?"
+    },
+    "choices": [
+      {
+        "en": "A very big comet has crashed into it",
+        "vi": "Một sao chổi rất lớn đã đâm vào đó"
+      },
+      {
+        "en": "Tangled magnetic lines have snapped",
+        "vi": "Những đường từ trường rối đã đứt"
+      },
+      {
+        "en": "A thunderstorm has started",
+        "vi": "Một cơn giông đã bắt đầu"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The Sun is full of magnetism. When it gets too twisted, it snaps into a new shape and lets out a huge burst of light.",
+      "vi": "Mặt Trời có từ trường ở khắp nơi. Khi bị xoắn quá mức, nó đứt ra, nối lại thành hình mới và phóng ra một luồng sáng khổng lồ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Sun is a ball of very hot, moving gas. It is also magnetic, a bit like a fridge magnet, but gigantic.\n\nThe moving gas twists the magnetic lines. They get tangled like hair in the morning. More and more they twist, and then they snap!\n\nThere is a huge flash. That is a solar flare. The light needs about eight minutes to reach us.\n\nDown here the air keeps us safe. But never look straight at the Sun. It hurts your eyes!",
+      "explorer": "On September 1, 1859, the English astronomer Richard Carrington was drawing sunspots when two bright lights appeared among them. A few minutes later they were gone. Another man, Richard Hodgson, saw them as well. They were the first people known to have seen a solar flare.\n\nFlares usually happen near sunspots, where the Sun's magnetism is strongest. Tangled magnetic lines break apart and join up again in a new way. The energy that was stored in the tangle comes free within minutes. The biggest flares can release as much as a billion hydrogen bombs!\n\nScientists sort flares by letters: A, B, C, M and X. Each letter means ten times stronger than the one before. A big flare can disturb radio signals on the side of the Earth where it is day.\n\nThe Sun has calm times and wild times. They come and go about every eleven years.",
+      "adult": "A flare is light, and not only the light we can see. Most striking are the X-rays and ultraviolet rays. Our air stops them high above the ground, so nobody down here is harmed. But up there they change the layer of the air that long-distance radio signals bounce off. The signals fade, sometimes for hours. Because flares travel at the speed of light, there is no early warning. When we see one, its light has already arrived.\n\nFlares are often confused with a second kind of outburst, a coronal mass ejection. That is a cloud of hot, electrically charged gas weighing billions of tons. It is much slower and usually takes days to get to us, if it comes our way at all. The two often happen together, but each can also occur alone. It is the cloud, not the flash, that causes the great magnetic storms on Earth.\n\nThe strongest flare measured in modern times came on November 4, 2003. It was too much for the instruments on the satellites, which went off the scale. At first it was put at X28. Later studies suggest it was about X45. Such monsters are rare. There may be a thousand medium flares, class M, in one eleven-year cycle, but only two or three of class X10 or more.",
+      "deep_dive": "What exactly happens in the minutes before the flash? In September 2024 the European spacecraft Solar Orbiter had a lucky view of a region that was about to erupt. It took a picture every two seconds. The team published the results in January 2026. About 40 minutes before the peak, thin magnetic strands began to appear and twist around each other like ropes. One broke and reconnected, which upset its neighbors, and they broke too. The researchers compare it to an avalanche: a little snow slips, and soon the whole slope is moving. Whether all flares work like this is not yet known.\n\nThe process is called magnetic reconnection. Lines that run in opposite directions are pressed together, break, and join in a simpler pattern. The simpler pattern holds less energy, and the difference heats the gas to millions of degrees and shoots out particles. The fastest of these can reach the Earth in half an hour or less. They are a danger to astronauts outside the Earth's protection.\n\nCould the Sun do something far worse? A study from 2024 looked at 56,450 stars that resemble it. On average, each had a \"superflare\" about once in a hundred years, stronger than any flare ever measured on the Sun. That was much more often than earlier studies had found. The researchers think the Sun is probably capable of it as well.\n\nStill, nobody has ever seen one on the Sun. Tree rings and old ice hold traces of at least five extreme solar outbursts in the last 12,000 years, but they do not tell us how often superflares happen. The study cannot say when the next one will come, either. That is one reason why spacecraft keep an eye on the Sun day and night."
+    },
+    "vi": {
+      "kids": "Mặt Trời là một quả cầu khí rất nóng, luôn chuyển động. Nó cũng có từ tính, hơi giống nam châm dán tủ lạnh, nhưng khổng lồ.\n\nKhí chuyển động làm các đường từ trường xoắn lại. Chúng rối như tóc lúc mới ngủ dậy. Càng lúc càng xoắn, rồi đứt phựt!\n\nMột tia chớp khổng lồ lóe lên. Đó là bùng phát Mặt Trời. Ánh sáng ấy cần khoảng tám phút để tới chỗ ta.\n\nỞ dưới này, không khí che chở cho ta. Nhưng đừng bao giờ nhìn thẳng vào Mặt Trời nhé. Hại mắt lắm!",
+      "explorer": "Ngày 1 tháng 9 năm 1859, nhà thiên văn người Anh Richard Carrington đang vẽ các vết đen Mặt Trời thì bỗng có hai đốm sáng rực hiện ra giữa chúng. Vài phút sau, chúng biến mất. Một người khác, Richard Hodgson, cũng nhìn thấy. Họ là những người đầu tiên được biết đến đã thấy một vụ bùng phát Mặt Trời.\n\nBùng phát thường xảy ra gần các vết đen, nơi từ trường của Mặt Trời mạnh nhất. Những đường từ trường rối đứt ra rồi nối lại theo cách mới. Năng lượng cất giữ trong mớ rối ấy được giải phóng chỉ trong vài phút. Những vụ lớn nhất có thể tỏa ra năng lượng bằng một tỉ quả bom khinh khí!\n\nCác nhà khoa học xếp loại bùng phát bằng chữ cái: A, B, C, M và X. Mỗi chữ mạnh gấp mười lần chữ đứng trước. Một vụ lớn có thể làm nhiễu sóng vô tuyến ở phía Trái Đất đang là ban ngày.\n\nMặt Trời có lúc yên ả, có lúc dữ dội. Cứ khoảng mười một năm lại lặp lại một lần.",
+      "adult": "Bùng phát là ánh sáng, và không chỉ là thứ ánh sáng ta nhìn thấy được. Đáng chú ý nhất là tia X và tia cực tím. Không khí chặn chúng lại từ rất cao, nên không ai dưới mặt đất bị hại. Nhưng ở trên đó, chúng làm thay đổi lớp không khí mà sóng vô tuyến đường dài dội vào. Tín hiệu yếu đi, có khi kéo dài hàng giờ. Vì bùng phát đi với tốc độ ánh sáng nên không thể báo trước. Khi ta thấy nó thì ánh sáng của nó đã đến nơi rồi.\n\nNgười ta hay nhầm bùng phát với một kiểu phun trào khác, gọi là phun trào nhật hoa. Đó là đám khí nóng mang điện nặng hàng tỉ tấn. Nó chậm hơn nhiều và thường mất vài ngày mới tới chỗ ta, nếu nó có bay về phía ta. Hai hiện tượng thường đi cùng nhau, nhưng mỗi thứ cũng có thể xảy ra riêng. Chính đám khí ấy, chứ không phải tia chớp, gây ra những cơn bão từ lớn trên Trái Đất.\n\nVụ bùng phát mạnh nhất từng đo được trong thời hiện đại xảy ra ngày 4 tháng 11 năm 2003. Nó mạnh quá sức của các máy đo trên vệ tinh, khiến chúng vượt khỏi thang đo. Ban đầu người ta ước tính nó ở mức X28. Các nghiên cứu sau này cho rằng khoảng X45. Những vụ khổng lồ như vậy rất hiếm. Trong một chu kỳ mười một năm có thể có cả nghìn vụ cỡ trung bình, loại M, nhưng chỉ hai hoặc ba vụ từ X10 trở lên.",
+      "deep_dive": "Chính xác thì điều gì diễn ra trong những phút trước tia chớp? Tháng 9 năm 2024, tàu vũ trụ châu Âu Solar Orbiter may mắn quan sát được một vùng sắp phun trào. Cứ hai giây nó lại chụp một bức ảnh. Nhóm nghiên cứu công bố kết quả vào tháng 1 năm 2026. Khoảng 40 phút trước lúc mạnh nhất, những sợi từ trường mảnh bắt đầu xuất hiện và xoắn vào nhau như dây thừng. Một sợi đứt rồi nối lại, làm các sợi bên cạnh mất ổn định, và chúng cũng đứt theo. Các nhà nghiên cứu ví nó như tuyết lở: một ít tuyết trượt đi, rồi chẳng mấy chốc cả sườn núi chuyển động. Có phải mọi vụ bùng phát đều như vậy hay không thì chưa ai biết.\n\nQuá trình này gọi là tái kết nối từ. Những đường từ trường ngược chiều nhau bị ép lại, đứt ra rồi nối thành một hình đơn giản hơn. Hình đơn giản chứa ít năng lượng hơn, và phần chênh lệch nung khí nóng lên hàng triệu độ, đồng thời bắn các hạt ra ngoài. Những hạt nhanh nhất có thể đến Trái Đất trong nửa giờ hoặc ít hơn. Chúng nguy hiểm cho các phi hành gia ở ngoài vùng che chở của Trái Đất.\n\nLiệu Mặt Trời có thể gây ra điều gì dữ dội hơn nhiều không? Một nghiên cứu năm 2024 xem xét 56.450 ngôi sao giống nó. Tính trung bình, khoảng một trăm năm mỗi ngôi sao có một vụ \"siêu bùng phát\", mạnh hơn mọi vụ từng đo được trên Mặt Trời. Như vậy là thường xuyên hơn nhiều so với kết quả của các nghiên cứu trước. Nhóm tác giả cho rằng có lẽ Mặt Trời cũng làm được như thế.\n\nDù vậy, chưa ai từng thấy một vụ như thế trên Mặt Trời. Vòng gỗ của cây và băng cổ còn giữ dấu vết của ít nhất năm lần Mặt Trời phun trào cực mạnh trong 12.000 năm qua, nhưng chúng không cho biết siêu bùng phát xảy ra thường xuyên đến mức nào. Nghiên cứu ấy cũng không nói được khi nào có vụ tiếp theo. Đó là một lý do để các tàu vũ trụ theo dõi Mặt Trời suốt ngày đêm."
+    }
+  },
+  "didYouKnow": {
+    "en": "Flares have letters like school grades, but here A is the weakest. The strongest are called X!",
+    "vi": "Các vụ bùng phát được xếp hạng bằng chữ cái như điểm ở trường, nhưng ở đây A là yếu nhất. Mạnh nhất là X!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "solar flare",
+        "vi": "bùng phát Mặt Trời"
+      },
+      "meaning": {
+        "en": "A sudden, very bright flash of energy on the Sun.",
+        "vi": "Một luồng năng lượng lóe sáng bất ngờ trên Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "magnetic",
+        "vi": "có từ tính"
+      },
+      "meaning": {
+        "en": "Able to push and pull like a magnet.",
+        "vi": "Có thể hút và đẩy như nam châm."
+      }
+    },
+    {
+      "term": {
+        "en": "sunspot",
+        "vi": "vết đen Mặt Trời"
+      },
+      "meaning": {
+        "en": "A cooler, darker patch on the Sun.",
+        "vi": "Vùng tối và nguội hơn trên bề mặt Mặt Trời."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How long does the light of a flare take to reach us?",
+        "vi": "Ánh sáng của một vụ bùng phát mất bao lâu để tới chỗ ta?"
+      },
+      "choices": [
+        {
+          "en": "About one full year",
+          "vi": "Khoảng một năm"
+        },
+        {
+          "en": "About eight days",
+          "vi": "Khoảng tám ngày"
+        },
+        {
+          "en": "About eight minutes",
+          "vi": "Khoảng tám phút"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Light is the fastest thing there is, but the Sun is far away.",
+        "vi": "Ánh sáng là thứ nhanh nhất, nhưng Mặt Trời ở rất xa."
+      }
+    },
+    {
+      "question": {
+        "en": "Which letter stands for the strongest flares?",
+        "vi": "Chữ cái nào chỉ những vụ bùng phát mạnh nhất?"
+      },
+      "choices": [
+        {
+          "en": "X",
+          "vi": "X"
+        },
+        {
+          "en": "A",
+          "vi": "A"
+        },
+        {
+          "en": "C",
+          "vi": "C"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The letters go A, B, C, M and X, and X is the strongest.",
+        "vi": "Các chữ lần lượt là A, B, C, M và X, trong đó X mạnh nhất."
+      }
+    }
+  ],
+  "related": [
+    "what-are-sunspots",
+    "what-is-a-geomagnetic-storm",
+    "why-the-sun-shines",
+    "what-is-the-corona"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Solar Storms and Flares",
+      "url": "https://science.nasa.gov/sun/solar-storms-and-flares/"
+    },
+    {
+      "title": "ESA: Magnetic avalanches power solar flares (2026)",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Magnetic_avalanches_power_solar_flares"
+    },
+    {
+      "title": "Max Planck Institute for Solar System Research: Superflares once per century (2024)",
+      "url": "https://www.mps.mpg.de/superflares-once-per-century"
+    },
+    {
+      "title": "NOAA Space Weather Prediction Center: Solar Flares",
+      "url": "https://www.swpc.noaa.gov/phenomena/solar-flares-radio-blackouts"
+    },
+    {
+      "title": "Wikipedia: Solar flare",
+      "url": "https://en.wikipedia.org/wiki/Solar_flare"
+    }
+  ]
+}

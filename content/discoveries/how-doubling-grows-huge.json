@@ -126,16 +126,16 @@
       },
       "choices": [
         {
-          "en": "It starts slowly and then becomes huge",
-          "vi": "Lúc đầu chậm, rồi trở nên khổng lồ"
+          "en": "It starts slowly, then gets huge",
+          "vi": "Chậm lúc đầu, rồi thành khổng lồ"
         },
         {
           "en": "It always stays small",
           "vi": "Nó luôn luôn nhỏ"
         },
         {
-          "en": "It goes back to one",
-          "vi": "Nó quay trở về một"
+          "en": "It goes up, then back down to one",
+          "vi": "Nó tăng lên rồi lại tụt về một"
         }
       ],
       "correct": 0,

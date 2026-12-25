@@ -104,16 +104,16 @@
       },
       "choices": [
         {
-          "en": "To keep it warm",
-          "vi": "Để giữ ấm cho nó"
+          "en": "To keep it nice and warm",
+          "vi": "Để giữ cho nó thật ấm"
         },
         {
-          "en": "To make it prettier",
-          "vi": "Để nó đẹp hơn"
+          "en": "To make it look prettier",
+          "vi": "Để nó trông đẹp mắt hơn"
         },
         {
-          "en": "To fit inside a narrow rocket",
-          "vi": "Để nằm vừa trong tên lửa hẹp"
+          "en": "To fit inside the rocket",
+          "vi": "Để nằm vừa trong tên lửa"
         }
       ],
       "correct": 2,
@@ -133,12 +133,12 @@
           "vi": "Điện"
         },
         {
-          "en": "Air",
-          "vi": "Không khí"
+          "en": "Air to breathe",
+          "vi": "Không khí để thở"
         },
         {
-          "en": "Water",
-          "vi": "Nước"
+          "en": "Water to drink",
+          "vi": "Nước để uống"
         }
       ],
       "correct": 0,

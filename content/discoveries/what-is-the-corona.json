@@ -1,0 +1,175 @@
+{
+  "slug": "what-is-the-corona",
+  "category": "space",
+  "color": "night",
+  "icon": "👑",
+  "title": {
+    "en": "The Sun's Secret Crown",
+    "vi": "Vương miện bí mật của Mặt Trời"
+  },
+  "hook": {
+    "en": "The Sun wears a glowing crown, but we can hardly ever see it.",
+    "vi": "Mặt Trời đội một chiếc vương miện sáng, nhưng ta hầu như chẳng bao giờ thấy được."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The black disk of the Moon in front of the Sun, with a white glow streaming out all around it, the corona",
+      "vi": "Đĩa đen của Mặt Trăng che trước Mặt Trời, xung quanh tỏa ra quầng sáng trắng, đó là nhật hoa"
+    },
+    "credit": "NASA/Aubrey Gemignani",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ201708210100"
+  },
+  "guess": {
+    "question": {
+      "en": "The surface of the Sun is about 5,500 degrees Celsius hot. What is its crown like, farther out?",
+      "vi": "Bề mặt Mặt Trời nóng khoảng 5.500 độ C. Còn chiếc vương miện ở xa hơn thì sao?"
+    },
+    "choices": [
+      {
+        "en": "Cooler, because it is farther out",
+        "vi": "Nguội hơn, vì ở xa hơn"
+      },
+      {
+        "en": "Just as hot as the surface",
+        "vi": "Nóng đúng bằng bề mặt"
+      },
+      {
+        "en": "Hundreds of times hotter",
+        "vi": "Nóng gấp hàng trăm lần"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The crown is more than a million degrees hot. Nobody knows for sure why, and that puzzles scientists to this day!",
+      "vi": "Vương miện nóng hơn một triệu độ. Chưa ai biết chắc vì sao, và đến nay các nhà khoa học vẫn đau đầu vì nó!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Around the Sun there is a glowing crown of very thin gas. It is called the corona.\n\nUsually the Sun is so bright that we cannot see it. But sometimes the Moon covers the whole Sun. Then it gets dark in the middle of the day, and the white crown shines!\n\nNow comes the strange part. When you walk away from a campfire, you feel cooler. But the corona is much, much hotter than the Sun's surface below it!\n\nNever look at the Sun without special glasses.",
+      "explorer": "Like a planet, the Sun has an atmosphere, and the corona is its outer end. The word means \"crown.\" It is about 10 million times thinner than the Sun's surface, and so it glows only faintly. For most of human history, people could see it only during a total solar eclipse, when the Moon hides the bright disk for a few minutes.\n\nIn 1930 the French astronomer Bernard Lyot had a clever idea. He built a telescope with a small disk inside that covers the Sun, like a homemade eclipse. Today spacecraft carry such instruments, too.\n\nThe surface of the Sun has a temperature of about 5,500 degrees Celsius. The corona has one to three million degrees! It is as if the air above a campfire were hotter than the flames. Heat cannot simply flow from the cooler surface up to the hotter crown. Something else must carry the energy there. But what?",
+      "adult": "The mystery began with a green light. During an eclipse in 1869, two astronomers found a green line in the light of the corona that did not belong to any known element. People believed they had discovered a new one and named it coronium. About seventy years later it was solved. The light came from ordinary iron. But this iron had lost 13 of its electrons, and that happens only in extreme heat. So the corona had to be more than a million degrees hot.\n\nSince then, researchers have been asking what heats it. One idea is that countless tiny flares go off all the time. Tangled magnetic lines snap, join up again, and give off heat. Another idea is that waves run up along the magnetic lines and let go of their energy at the top. Many researchers think that several things work together.\n\nCan a spacecraft fly through a million degrees? Yes! The Parker Solar Probe has done it many times. Temperature tells you how fast the particles are moving. But in the corona there are so few of them that they pass on little heat. The probe's shield has to withstand about 1,400 degrees, not a million.",
+      "deep_dive": "The corona is not the same everywhere. Bright loops arch over active regions, where gas is trapped by strong magnetic fields at two to four million degrees. Long pointed streamers reach far out into space. In other places the field is open. There the gas escapes easily, and the corona looks dark in ultraviolet pictures. These are the coronal holes, the home of the fast solar wind. The whole shape changes along with the eleven-year rhythm of the sunspots.\n\nWhatever heats the corona most likely comes from below, where hot gas boils up and down under the surface and shakes the magnetic field. There is plenty of energy. The difficult question is how it gets up there and turns into heat.\n\nIn October 2025 a team reported an important find made with the Inouye Solar Telescope in Hawaii. For the first time they had seen small twisting waves in the corona. The waves run along the magnetic lines like the twist in a stretched rubber band. Scientists had been looking for them for decades. According to first measurements, they could carry as much energy as another kind of wave that was already known, one that swings from side to side.\n\nThat still does not settle the question. It has to be shown that the waves are strong enough everywhere and that they really give up their energy in the corona. Tiny flares remain in the running as well.\n\nSo one of the oldest questions about our own star is still open. Perhaps somebody who is in school today will answer it."
+    },
+    "vi": {
+      "kids": "Quanh Mặt Trời có một chiếc vương miện sáng làm bằng khí rất loãng. Nó được gọi là nhật hoa.\n\nBình thường, Mặt Trời chói quá nên ta không thấy được. Nhưng thỉnh thoảng Mặt Trăng che kín cả Mặt Trời. Thế là trời tối giữa ban ngày, và chiếc vương miện trắng hiện ra!\n\nGiờ mới đến chuyện lạ. Khi đi ra xa đống lửa trại, bạn thấy mát hơn. Vậy mà nhật hoa lại nóng hơn bề mặt Mặt Trời ở bên dưới rất, rất nhiều!\n\nĐừng bao giờ nhìn Mặt Trời mà không có kính chuyên dụng nhé.",
+      "explorer": "Nhật hoa là phần ngoài cùng của khí quyển Mặt Trời. Tên quốc tế của nó là corona, nghĩa là \"vương miện\". Nó loãng hơn bề mặt Mặt Trời khoảng 10 triệu lần nên chỉ sáng mờ mờ. Trong phần lớn lịch sử, con người chỉ thấy được nó khi có nhật thực toàn phần, lúc Mặt Trăng che khuất chiếc đĩa chói lọi trong vài phút.\n\nNăm 1930, nhà thiên văn người Pháp Bernard Lyot nảy ra một ý hay. Ông làm một kính thiên văn có chiếc đĩa nhỏ bên trong để che Mặt Trời, giống như nhật thực tự chế. Ngày nay các tàu vũ trụ cũng mang theo dụng cụ như vậy.\n\nBề mặt Mặt Trời có nhiệt độ khoảng 5.500 độ C. Nhật hoa thì từ một đến ba triệu độ! Cứ như thể không khí phía trên đống lửa trại lại nóng hơn cả ngọn lửa. Nhiệt không thể tự chảy từ bề mặt nguội hơn lên chiếc vương miện nóng hơn. Phải có thứ gì khác mang năng lượng lên đó. Nhưng đó là gì?",
+      "adult": "Bí ẩn bắt đầu bằng một ánh sáng xanh lục. Trong kỳ nhật thực năm 1869, hai nhà thiên văn tìm thấy một vạch xanh lục trong ánh sáng của nhật hoa, không thuộc về nguyên tố nào đã biết. Người ta tin rằng đã phát hiện ra nguyên tố mới và đặt tên là coronium. Khoảng bảy mươi năm sau, câu đố mới được giải. Ánh sáng ấy đến từ sắt bình thường. Nhưng thứ sắt này đã mất 13 electron, và điều đó chỉ xảy ra khi nóng cực độ. Vậy nhật hoa phải nóng hơn một triệu độ.\n\nTừ đó, các nhà nghiên cứu cứ hỏi cái gì đã nung nóng nó. Một ý kiến cho rằng vô số vụ bùng phát tí hon liên tục nổ ra. Những đường từ trường rối đứt ra, nối lại và tỏa nhiệt. Ý kiến khác cho rằng các sóng chạy dọc theo đường từ trường lên cao rồi nhả năng lượng ở đó. Nhiều nhà nghiên cứu nghĩ rằng có vài nguyên nhân cùng góp sức.\n\nTàu vũ trụ có bay qua chỗ nóng một triệu độ được không? Được chứ! Tàu Parker đã làm thế nhiều lần. Nhiệt độ cho biết các hạt chuyển động nhanh đến đâu. Nhưng trong nhật hoa có quá ít hạt nên chúng chỉ truyền được ít nhiệt. Tấm chắn của tàu phải chịu khoảng 1.400 độ, chứ không phải một triệu độ.",
+      "deep_dive": "Nhật hoa không giống nhau ở mọi nơi. Phía trên các vùng hoạt động có những vòng cung sáng, nơi khí bị từ trường mạnh giữ lại ở nhiệt độ hai đến bốn triệu độ. Có những dải dài nhọn vươn ra rất xa. Ở những chỗ khác, từ trường lại mở. Khí thoát ra dễ dàng, và nhật hoa trông tối trong ảnh cực tím. Đó là các lỗ nhật hoa, quê hương của gió Mặt Trời nhanh. Toàn bộ hình dạng ấy thay đổi theo nhịp mười một năm của các vết đen.\n\nDù là gì đi nữa, thứ nung nóng nhật hoa nhiều khả năng đến từ bên dưới, nơi khí nóng sôi lên sụt xuống dưới bề mặt và lay động từ trường. Năng lượng thì có thừa. Câu hỏi khó là nó lên tới đó và biến thành nhiệt bằng cách nào.\n\nTháng 10 năm 2025, một nhóm nghiên cứu công bố phát hiện quan trọng nhờ kính thiên văn Mặt Trời Inouye ở Hawaii. Lần đầu tiên họ thấy những sóng xoắn nhỏ trong nhật hoa. Các sóng ấy chạy dọc theo đường từ trường, giống như chỗ xoắn chạy trên sợi dây thun căng. Các nhà khoa học đã tìm chúng suốt hàng chục năm. Theo những số đo đầu tiên, chúng có thể mang nhiều năng lượng ngang với một loại sóng khác đã được biết từ trước, loại sóng lắc qua lắc lại.\n\nNhư thế vẫn chưa trả lời xong câu hỏi. Còn phải chứng minh rằng các sóng ấy đủ mạnh ở mọi nơi và thật sự nhả năng lượng trong nhật hoa. Những vụ bùng phát tí hon cũng vẫn là một khả năng.\n\nVậy là một trong những câu hỏi lâu đời nhất về ngôi sao của chính chúng ta vẫn còn để ngỏ. Biết đâu một bạn đang ngồi trên ghế nhà trường hôm nay sẽ trả lời được."
+    }
+  },
+  "didYouKnow": {
+    "en": "The Moon has no part in the glow. It only covers the bright Sun, so that we can finally see the crown behind it.",
+    "vi": "Quầng sáng ấy không phải của Mặt Trăng. Mặt Trăng chỉ che Mặt Trời chói lọi để ta thấy được chiếc vương miện phía sau."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "corona",
+        "vi": "nhật hoa"
+      },
+      "meaning": {
+        "en": "The thin, very hot outer part of the Sun's atmosphere.",
+        "vi": "Phần ngoài loãng và rất nóng của khí quyển Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "solar eclipse",
+        "vi": "nhật thực"
+      },
+      "meaning": {
+        "en": "When the Moon moves in front of the Sun and hides it.",
+        "vi": "Khi Mặt Trăng đi vào phía trước và che Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "atmosphere",
+        "vi": "khí quyển"
+      },
+      "meaning": {
+        "en": "The layer of gas around a planet or star.",
+        "vi": "Lớp khí bao quanh một hành tinh hay ngôi sao."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When can we see the Sun's crown?",
+        "vi": "Khi nào ta thấy được vương miện của Mặt Trời?"
+      },
+      "choices": [
+        {
+          "en": "When the Moon covers the Sun",
+          "vi": "Khi Mặt Trăng che kín Mặt Trời"
+        },
+        {
+          "en": "Every day at noon in summer",
+          "vi": "Mỗi buổi trưa vào mùa hè"
+        },
+        {
+          "en": "When it is raining",
+          "vi": "Khi trời đang mưa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Only then is the bright Sun hidden, so that the faint crown shows.",
+        "vi": "Chỉ khi đó Mặt Trời chói lọi mới bị che, để vương miện mờ hiện ra."
+      }
+    },
+    {
+      "question": {
+        "en": "What is so strange about the corona?",
+        "vi": "Nhật hoa có gì lạ lùng?"
+      },
+      "choices": [
+        {
+          "en": "It is made of gold",
+          "vi": "Nó làm bằng vàng"
+        },
+        {
+          "en": "It is hotter than the surface below it",
+          "vi": "Nó nóng hơn bề mặt bên dưới"
+        },
+        {
+          "en": "It is really a part of the Moon, not the Sun",
+          "vi": "Thật ra nó thuộc về Mặt Trăng, không phải Mặt Trời"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "You would expect it to be cooler farther out, but it is much hotter.",
+        "vi": "Ta cứ nghĩ càng ra xa càng nguội, nhưng nó lại nóng hơn rất nhiều."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-solar-eclipse",
+    "what-is-the-solar-wind",
+    "what-is-a-solar-flare",
+    "why-the-sun-shines"
+  ],
+  "sources": [
+    {
+      "title": "NASA Space Place: What Is the Sun's Corona?",
+      "url": "https://spaceplace.nasa.gov/sun-corona/en/"
+    },
+    {
+      "title": "AURA: Twisting magnetic waves in the Sun's corona (2025)",
+      "url": "https://www.aura-astronomy.org/blog/2025/10/24/scientists-spot-long-hypothesized-twisting-magnetic-waves-in-the-suns-corona-with-nsf-inouye-solar-telescope-hinting-at-a-hidden-engine-driving-key-solar-phenomena/"
+    },
+    {
+      "title": "NASA: Why Won't Parker Solar Probe Melt?",
+      "url": "https://www.nasa.gov/solar-system/traveling-to-the-sun-why-wont-parker-solar-probe-melt/"
+    },
+    {
+      "title": "Wikipedia: Solar corona",
+      "url": "https://en.wikipedia.org/wiki/Solar_corona"
+    }
+  ]
+}
