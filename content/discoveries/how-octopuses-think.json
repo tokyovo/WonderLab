@@ -1,0 +1,183 @@
+{
+  "slug": "how-octopuses-think",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🐙",
+  "title": {
+    "en": "How Octopuses Think",
+    "vi": "Bạch tuộc suy nghĩ thế nào"
+  },
+  "hook": {
+    "en": "An octopus has one brain, and eight very clever arms.",
+    "vi": "Bạch tuộc có một bộ não và tám xúc tu rất thông minh."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An orange octopus swimming over the sea floor, its long arms trailing behind it",
+      "vi": "Một con bạch tuộc màu cam đang bơi sát đáy biển, những xúc tu dài duỗi về phía sau"
+    },
+    "credit": "Albert Kok",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Octo2.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Nerve cells help an animal feel and think. Where does an octopus keep most of them?",
+      "vi": "Tế bào thần kinh giúp con vật cảm nhận và suy nghĩ. Phần lớn tế bào thần kinh của bạch tuộc nằm ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "In its round head",
+        "vi": "Trong cái đầu tròn"
+      },
+      {
+        "en": "In its big eyes",
+        "vi": "Trong đôi mắt to"
+      },
+      {
+        "en": "In its eight arms",
+        "vi": "Trong tám xúc tu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "About two out of every three of its nerve cells are out in the arms, not in the brain.",
+      "vi": "Cứ ba tế bào thần kinh thì khoảng hai tế bào nằm ở các xúc tu, không phải ở não."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "An octopus has a brain in its head. But most of its nerve cells are somewhere else. They are in its eight arms!\n\nNerve cells carry messages through the body. With so many of them, each arm can feel around, grab things and pull back from danger very fast. The suckers can even taste what they touch.\n\nThe brain is still the boss when it is time to learn. An octopus can learn how to open a jar and get the food inside.",
+      "explorer": "An octopus has about 500 million nerve cells, roughly as many as a dog. But a dog keeps most of its nerve cells in its brain. An octopus keeps about two thirds of them in its arms.\n\nThat helps with a hard job. An octopus arm has no bones, so it can bend and twist anywhere along its length. Each arm also has over 200 suckers that feel and taste. If the brain had to plan every tiny move, it would be very busy. So the arms sort out many small things by themselves.\n\nDoes that mean an octopus has nine brains? Not really. In one test, octopuses learned to push an arm through a maze they could not see inside. Once they knew the way, arms that had never tried it could do it too. The learning had happened in the brain.",
+      "adult": "People like to say that an octopus has nine brains. The truth is more interesting than that.\n\nAn octopus has around 500 million nerve cells, similar to a dog. In a dog, most sit in the brain. In an octopus, about two thirds are spread through the arms. An arm can start a reflex, or shape a movement, without waiting for orders from the head.\n\nIt makes sense when you look at the body. Our arms bend at a few joints. An octopus arm can bend at any point and carries more than 200 suckers, each able to feel and taste. Steering all that from one place would be a huge task.\n\nBut the arms are not separate minds. In 2020, scientists published a test with a simple Y-shaped maze. The octopus could reach one arm in, but could not see the arm or the food. Most of the animals learned which side to choose, some by direction and others by texture. Then they succeeded with arms that had never been in the maze. What one arm had found out was stored centrally and shared with the rest.\n\nOne of the researchers summed it up like this: not nine brains, but one brain and eight very clever arms.",
+      "deep_dive": "An octopus and a dog have roughly the same number of neurons, about 500 million. What differs is where they are.\n\nIn an octopus, only about a third are in the head. The rest are mostly in the arms. A thick nerve cord runs down the middle of each arm. In 2025, a team at the University of Chicago reported that this cord is built in segments, like a row of repeated units. Nerves leave through the gaps between them and link up with the edge of each sucker in a neat, map-like order. That may help an arm steer every sucker on its own.\n\nThe arms can also send signals to each other. A ring of nerves joins them at the base. In 2022, researchers traced thinner cords in the arm muscles and found something odd. At least two of the four cords in each arm run into the body, skip the two neighboring arms and join a cord in the third arm along. Nobody is sure yet what this wiring is for.\n\nSo how much does the brain control? In a maze study published in 2020, six octopuses had to choose a direction with an arm they could not see, and five learned it. Another six had to tell rough from smooth, and again five learned. Trained animals could then use arms that were new to the maze. So signals from an arm do reach the brain, learning happens there, and the result is open to every arm.\n\nHow far an octopus senses the position of its own arms is still debated. So is what goes on in its mind. In one study at the Seattle Aquarium, two animals kept blowing a floating bottle around their tank with jets of water, over and over. The scientists called it play, but no one can ask an octopus."
+    },
+    "vi": {
+      "kids": "Bạch tuộc có một bộ não ở trong đầu. Nhưng phần lớn tế bào thần kinh của nó lại nằm ở chỗ khác. Chúng ở trong tám xúc tu!\n\nTế bào thần kinh làm nhiệm vụ truyền tin đi khắp cơ thể. Nhờ có rất nhiều tế bào này, mỗi xúc tu biết sờ soạng, tóm đồ vật và rụt lại thật nhanh khi gặp nguy hiểm. Các giác hút còn nếm được vị của thứ mà chúng chạm vào nữa.\n\nCòn khi cần học điều mới thì não vẫn là chỉ huy. Bạch tuộc có thể học cách mở nắp lọ để lấy thức ăn bên trong.",
+      "explorer": "Bạch tuộc có khoảng 500 triệu tế bào thần kinh, gần bằng một chú chó. Nhưng ở chó, phần lớn tế bào thần kinh nằm trong não. Còn ở bạch tuộc, khoảng hai phần ba lại nằm trong các xúc tu.\n\nCách sắp xếp này giúp nó làm một việc rất khó. Xúc tu bạch tuộc không có xương nên uốn cong hay xoắn lại ở chỗ nào cũng được. Mỗi xúc tu còn có hơn 200 giác hút, vừa biết sờ vừa biết nếm. Nếu não phải tính từng cử động nhỏ thì sẽ bận rộn vô cùng. Vì vậy các xúc tu tự lo lấy nhiều việc nhỏ.\n\nThế có phải bạch tuộc có chín bộ não không? Không hẳn. Trong một thí nghiệm, bạch tuộc học cách luồn một xúc tu qua mê cung mà nó không nhìn thấy bên trong. Khi đã thuộc đường, nó dùng những xúc tu chưa thử lần nào mà vẫn làm đúng. Vậy là việc học diễn ra ở trong não.",
+      "adult": "Nhiều người hay nói bạch tuộc có chín bộ não. Sự thật còn thú vị hơn thế.\n\nBạch tuộc có khoảng 500 triệu tế bào thần kinh, tương đương một con chó. Ở chó, phần lớn số đó tập trung trong não. Ở bạch tuộc, khoảng hai phần ba nằm rải trong các xúc tu. Một xúc tu có thể tự phản xạ hoặc tự điều chỉnh động tác mà không cần chờ lệnh từ đầu.\n\nNhìn vào cơ thể nó, ta sẽ thấy điều này hợp lý. Tay người chỉ gập được ở vài khớp. Xúc tu bạch tuộc uốn được ở bất cứ điểm nào, lại mang hơn 200 giác hút, cái nào cũng biết sờ và nếm. Điều khiển tất cả từ một nơi là việc quá nặng.\n\nNhưng các xúc tu không phải là những bộ óc riêng biệt. Năm 2020, các nhà khoa học công bố một thí nghiệm với mê cung hình chữ Y. Bạch tuộc chỉ thò được một xúc tu vào, không nhìn thấy xúc tu của mình lẫn thức ăn. Phần lớn số bạch tuộc học được nên chọn nhánh nào, con thì dựa vào hướng, con thì dựa vào bề mặt nhám hay nhẵn. Sau đó, chúng vẫn làm đúng với những xúc tu chưa từng vào mê cung. Như vậy, điều mà một xúc tu dò ra đã được lưu ở trung tâm rồi chia sẻ cho các xúc tu còn lại.\n\nMột nhà nghiên cứu trong nhóm tóm tắt rằng bạch tuộc không có chín bộ não, mà có một bộ não và tám xúc tu rất thông minh.",
+      "deep_dive": "Bạch tuộc và chó có số nơron gần bằng nhau, khoảng 500 triệu. Điều khác biệt là chúng nằm ở đâu.\n\nỞ bạch tuộc, chỉ chừng một phần ba nằm trong đầu. Số còn lại chủ yếu nằm trong các xúc tu. Dọc giữa mỗi xúc tu có một dây thần kinh lớn. Năm 2025, một nhóm nghiên cứu ở Đại học Chicago công bố rằng dây này chia thành nhiều đốt nối tiếp nhau. Các nhánh thần kinh đi ra qua khe giữa các đốt rồi nối với viền của từng giác hút theo thứ tự, giống như một tấm bản đồ. Có lẽ nhờ vậy mà xúc tu điều khiển được từng giác hút riêng lẻ.\n\nCác xúc tu cũng có thể truyền tín hiệu cho nhau. Ở gốc xúc tu có một vòng thần kinh nối chúng lại. Năm 2022, khi lần theo những dây thần kinh nhỏ hơn nằm trong cơ, các nhà nghiên cứu phát hiện một điều lạ. Trong bốn dây của mỗi xúc tu, ít nhất hai dây chạy vào thân, bỏ qua hai xúc tu kế bên rồi nối với một dây ở xúc tu thứ ba. Chưa ai biết chắc kiểu nối này để làm gì.\n\nVậy não điều khiển đến mức nào? Trong thí nghiệm mê cung công bố năm 2020, sáu con bạch tuộc phải chọn hướng đi cho xúc tu mà chúng không nhìn thấy, và năm con học được. Sáu con khác phải phân biệt bề mặt nhám với bề mặt nhẵn, và cũng có năm con học được. Sau khi học xong, chúng dùng được cả những xúc tu chưa từng vào mê cung. Điều đó cho thấy tín hiệu từ xúc tu có truyền về não, việc học diễn ra ở não, và xúc tu nào cũng dùng được kết quả.\n\nBạch tuộc cảm nhận được vị trí các xúc tu của mình đến đâu thì giới khoa học vẫn còn tranh luận. Trong đầu nó nghĩ gì lại càng khó biết. Ở Thủy cung Seattle, Mỹ, có hai con bạch tuộc cứ phun nước đẩy một cái lọ nổi chạy vòng quanh bể, hết lần này đến lần khác. Các nhà khoa học gọi đó là chơi đùa, nhưng đâu ai hỏi được bạch tuộc."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some octopuses seem to play. Two of them kept pushing a floating bottle around their tank with jets of water, more than 20 times in a row!",
+    "vi": "Có những con bạch tuộc dường như biết chơi. Hai con đã phun nước đẩy một cái lọ nổi quanh bể, liên tục hơn 20 lần!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "nerve cell",
+        "vi": "tế bào thần kinh"
+      },
+      "meaning": {
+        "en": "A tiny part of the body that carries messages. Another name is neuron.",
+        "vi": "Phần rất nhỏ của cơ thể, có nhiệm vụ truyền tin. Tên khác là nơron."
+      }
+    },
+    {
+      "term": {
+        "en": "sucker",
+        "vi": "giác hút"
+      },
+      "meaning": {
+        "en": "A round cup on an octopus arm that can hold on, feel and taste.",
+        "vi": "Miếng tròn hình cái cốc trên xúc tu bạch tuộc, biết bám, biết sờ và biết nếm."
+      }
+    },
+    {
+      "term": {
+        "en": "reflex",
+        "vi": "phản xạ"
+      },
+      "meaning": {
+        "en": "A quick move the body makes without having to think.",
+        "vi": "Cử động rất nhanh của cơ thể mà không cần suy nghĩ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What can an octopus do with its suckers, besides holding on?",
+        "vi": "Ngoài việc bám, giác hút của bạch tuộc còn làm được gì?"
+      },
+      "choices": [
+        {
+          "en": "Taste things",
+          "vi": "Nếm được vị"
+        },
+        {
+          "en": "Hear sounds",
+          "vi": "Nghe được tiếng động"
+        },
+        {
+          "en": "See colors",
+          "vi": "Nhìn được màu sắc"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The suckers can taste whatever they touch, so an arm can check if something is food.",
+        "vi": "Giác hút nếm được vị của thứ nó chạm vào, nên xúc tu biết đó có phải thức ăn không."
+      }
+    },
+    {
+      "question": {
+        "en": "Two octopuses kept pushing a bottle around with jets of water. What were they probably doing?",
+        "vi": "Hai con bạch tuộc cứ phun nước đẩy một cái lọ đi. Có lẽ chúng đang làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Cleaning the tank",
+          "vi": "Dọn sạch bể"
+        },
+        {
+          "en": "Playing",
+          "vi": "Chơi đùa"
+        },
+        {
+          "en": "Building a home",
+          "vi": "Làm nhà"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They did it again and again without getting any food, a bit like a child bouncing a ball.",
+        "vi": "Chúng làm đi làm lại dù không được thức ăn, giống như em bé đập bóng vậy."
+      }
+    }
+  ],
+  "related": [
+    "octopus-rna-and-color",
+    "how-memory-works",
+    "how-squid-make-ink",
+    "how-cuttlefish-hypnotize"
+  ],
+  "sources": [
+    {
+      "title": "Okinawa Institute of Science and Technology, via ScienceDaily: Do octopuses' arms have a mind of their own?",
+      "url": "https://www.sciencedaily.com/releases/2020/11/201102120027.htm"
+    },
+    {
+      "title": "Scientific American: Even Severed Octopus Arms Have Smart Moves",
+      "url": "https://www.scientificamerican.com/blog/octopus-chronicles/even-severed-octopus-arms-have-smart-moves/"
+    },
+    {
+      "title": "University of Chicago: Nervous system secrets that give octopus arms their dexterity",
+      "url": "https://news.uchicago.edu/story/uchicago-scientists-reveal-nervous-system-secrets-give-octopus-arms-their-incredible"
+    },
+    {
+      "title": "University of Chicago, via ScienceDaily: Unique features of octopus nerve cords",
+      "url": "https://www.sciencedaily.com/releases/2022/11/221128112930.htm"
+    },
+    {
+      "title": "Scientific American: Are Octopuses Smart?",
+      "url": "https://www.scientificamerican.com/article/are-octopuses-smart/"
+    },
+    {
+      "title": "Wikipedia: Octopus",
+      "url": "https://en.wikipedia.org/wiki/Octopus"
+    }
+  ]
+}
