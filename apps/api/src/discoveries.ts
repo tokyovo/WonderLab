@@ -6,12 +6,14 @@ export type StoredCard = { readonly slug: string; readonly version: string; read
 export type StoredDiscovery = { readonly version: string; readonly itemJson: string };
 
 export type DiscoveryStore = {
+  // Changes whenever the list does. Null before the first seed.
+  listTag(): Promise<string | null>;
   cards(): Promise<readonly StoredCard[]>;
   get(slug: string): Promise<StoredDiscovery | null>;
   picture(slug: string, version: string): Promise<ReadableStream | Uint8Array<ArrayBuffer> | null>;
 };
 
-export const noDiscoveries: DiscoveryStore = { cards: async () => [], get: async () => null, picture: async () => null };
+export const noDiscoveries: DiscoveryStore = { listTag: async () => null, cards: async () => [], get: async () => null, picture: async () => null };
 
 // A picture's name holds its version, so an address kept forever can never
 // show a newer or older picture. scripts/seed-discoveries.ts writes these.
@@ -20,13 +22,6 @@ export function pictureKey(slug: string, version: string): string {
 }
 
 const isVersion = (value: string): boolean => /^[0-9a-f]{16}$/.test(value);
-
-// The list changes when an item is added, removed, moved or gets a new version.
-async function listTag(cards: readonly StoredCard[]): Promise<string> {
-  const bytes = new TextEncoder().encode(cards.map((card) => `${card.slug}:${card.version}`).join("\n"));
-  const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
-  return `"${[...digest.slice(0, 8)].map((byte) => byte.toString(16).padStart(2, "0")).join("")}"`;
-}
 
 // Cloudflare marks a tag as weak when it compresses the answer.
 function hasTag(header: string | null, tag: string): boolean {
@@ -39,10 +34,12 @@ const json = (body: string, headers: Record<string, string> = {}) =>
 // Null when there is no such Discovery, picture or address.
 export async function answerDiscoveries(path: string, url: URL, request: Request, store: DiscoveryStore): Promise<Response | null> {
   if (path === "/api/discoveries") {
+    // Read before the cards: a seed in between then only means one more full answer.
+    const stored = await store.listTag();
+    const tag = stored && `"${stored}"`;
+    const headers: Record<string, string> = tag ? { ETag: tag, "Cache-Control": "no-cache" } : {};
+    if (tag && hasTag(request.headers.get("If-None-Match"), tag)) return new Response(null, { status: 304, headers });
     const cards = await store.cards();
-    const tag = await listTag(cards);
-    const headers = { ETag: tag, "Cache-Control": "no-cache" };
-    if (hasTag(request.headers.get("If-None-Match"), tag)) return new Response(null, { status: 304, headers });
     return json(`{"discoveries":[${cards.map((card) => `{"version":"${card.version}","card":${card.cardJson}}`).join(",")}]}`, headers);
   }
 

@@ -209,6 +209,18 @@ function indexCard(card: DiscoveryCard): SearchIndex {
   return index;
 }
 
+// Reading one card for the search is quick, but all 900 at once are not. This
+// readies the next few and says whether any are left.
+export function prepareCards(cards: readonly DiscoveryCard[], many = 25): boolean {
+  let left = many;
+  for (const card of cards) {
+    if (cardIndex.has(card)) continue;
+    if (left-- === 0) return true;
+    indexCard(card);
+  }
+  return false;
+}
+
 // The same search over what a Discovery's card says. Its text is on the server.
 export function filterDiscoveries<T extends DiscoveryCard>(cards: readonly T[], filters: Pick<DiscoverFilters, "query" | "category">): T[] {
   return search(cards, filters, indexCard);

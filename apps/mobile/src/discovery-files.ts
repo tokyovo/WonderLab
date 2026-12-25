@@ -16,6 +16,7 @@ const file = (name: string) => new File(folder(), name);
 
 export const discoveryFiles: DiscoveryFiles = {
   all: async () => folder().list().flatMap((entry) => (entry instanceof File ? [{ name: entry.name, size: entry.size }] : [])),
+  size: async (name) => (file(name).exists ? file(name).size : null),
   read: async (name) => (file(name).exists ? file(name).text() : null),
   write: async (name, data) => file(name).write(data),
   remove: async (name) => {

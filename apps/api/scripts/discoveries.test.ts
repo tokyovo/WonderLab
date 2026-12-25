@@ -81,6 +81,12 @@ describe("reading a Discovery from its files", () => {
   });
 });
 
+describe("discoverySql", () => {
+  it("refuses an item D1 could not take", () => {
+    expect(() => discoverySql([readDiscovery("long", file("long", "nature", "x".repeat(60_000)), JPEG)])).toThrow("long is too long");
+  });
+});
+
 describe("GET /api/discoveries", () => {
   it("lists every card with its version, and reads no texts", async () => {
     const response = await get("/api/discoveries");
@@ -88,8 +94,8 @@ describe("GET /api/discoveries", () => {
     expect(body.discoveries.map(({ card, version }) => [card.slug, version])).toEqual([["fish-rain", fish.version], ["moon-made", moon.version]]);
     expect(body.discoveries[0]?.card.hook.en).toBe("It's a hook");
     expect(JSON.stringify(body)).not.toContain("body");
-    expect(asked).toHaveLength(1);
-    expect(asked[0]).not.toContain("item_json");
+    expect(asked).toHaveLength(2);
+    expect(asked.join()).not.toContain("item_json");
   });
 
   it("answers 304 until something in the list changes", async () => {
@@ -100,13 +106,17 @@ describe("GET /api/discoveries", () => {
       expect(response.headers.get("etag")).toBe(tag);
       expect(await response.text()).toBe("");
     }
+    // One small row each time, never the cards.
+    expect(asked.slice(-3)).toEqual(Array(3).fill("SELECT tag FROM discovery_list"));
     seed([readDiscovery("fish-rain", file("fish-rain", "nature", "New"), JPEG), moon]);
     expect((await get("/api/discoveries", { "if-none-match": tag })).status).toBe(200);
   });
 
-  it("is an empty list before the first seed", async () => {
-    seed([]);
-    await expect((await get("/api/discoveries")).json()).resolves.toEqual({ discoveries: [] });
+  it("is an empty list without a tag before the first seed", async () => {
+    db.exec("DELETE FROM discoveries; DELETE FROM discovery_list");
+    const response = await get("/api/discoveries", { "if-none-match": '""' });
+    expect(response.headers.get("etag")).toBeNull();
+    await expect(response.json()).resolves.toEqual({ discoveries: [] });
   });
 });
 

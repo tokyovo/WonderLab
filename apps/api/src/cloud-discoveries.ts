@@ -2,6 +2,9 @@ import { pictureKey, type DiscoveryStore, type StoredCard, type StoredDiscovery 
 
 export function cloudDiscoveries(db: D1Database, pictures: R2Bucket): DiscoveryStore {
   return {
+    async listTag() {
+      return (await db.prepare("SELECT tag FROM discovery_list").first<{ tag: string }>())?.tag ?? null;
+    },
     async cards() {
       const { results } = await db.prepare("SELECT slug, version, card_json AS cardJson FROM discoveries ORDER BY sort_order").all<StoredCard>();
       return results;

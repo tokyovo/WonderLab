@@ -8,13 +8,13 @@ import { Button, Card, Emoji, Heading, Txt } from "./ui.tsx";
 import { WonderIcon, openDiscovery } from "./wonder-card.tsx";
 
 // A Discovery in a list. The whole card opens it.
-export function DiscoveryCard({ card, saved }: { card: ListedDiscovery; saved: boolean }) {
+export function DiscoveryCard({ card, saved, testID }: { card: ListedDiscovery; saved: boolean; testID?: string }) {
   const { locale, theme } = useApp();
   const t = UI[locale];
   const category = CATEGORY_LABELS[locale][card.category];
   return (
     <Pressable
-      testID={`discovery-card-${card.slug}`}
+      testID={testID ?? `discovery-card-${card.slug}`}
       accessibilityRole="link"
       accessibilityLabel={[card.title[locale], card.hook[locale], category, ...(saved ? [t.discoveryOnPhone] : [])].join(". ")}
       onPress={() => openDiscovery(card.slug)}

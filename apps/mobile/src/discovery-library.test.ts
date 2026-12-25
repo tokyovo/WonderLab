@@ -13,6 +13,7 @@ let disk: Map<string, string | Uint8Array>;
 let full: boolean;
 const files: DiscoveryFiles = {
   all: async () => [...disk].map(([name, data]) => ({ name, size: data.length })),
+  size: async (name) => disk.get(name)?.length ?? null,
   read: async (name) => {
     const data = disk.get(name);
     return typeof data === "string" ? data : null;

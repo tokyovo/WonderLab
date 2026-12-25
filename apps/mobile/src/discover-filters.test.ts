@@ -7,6 +7,7 @@ import {
   filterDiscoveries,
   hasActiveFilters,
   normalizeForSearch,
+  prepareCards,
   pickSurpriseTopic,
   surprisePool,
   type DiscoverFilters,
@@ -232,6 +233,11 @@ describe("filterDiscoveries", () => {
     for (const query of ["hoi an", "Hội An", "PHO CO", "old port", "japan", "nhat ban"]) expect(find(query)).toEqual(["hoi-an-the-old-port"]);
     for (const query of ["nấc", "hicc", "vi sao ta"]) expect(find(query)).toEqual(["why-we-hiccup"]);
     expect(find("zzqx")).toEqual([]);
+  });
+
+  it("gets ready a few cards at a time", () => {
+    const many = Array.from({ length: 60 }, (_, i) => sampleDiscovery(`card-${i}`));
+    expect([1, 2, 3, 4].map(() => prepareCards(many))).toEqual([true, true, false, false]);
   });
 
   it("keeps to the category", () => {

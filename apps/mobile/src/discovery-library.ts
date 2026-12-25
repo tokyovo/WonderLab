@@ -8,6 +8,8 @@ import { asRecord, parseJson } from "./json.ts";
 
 export type DiscoveryFiles = {
   all(): Promise<readonly { readonly name: string; readonly size: number }[]>;
+  // Null when there is no such file.
+  size(name: string): Promise<number | null>;
   read(name: string): Promise<string | null>;
   write(name: string, data: string | Uint8Array<ArrayBuffer>): Promise<void>;
   remove(name: string): Promise<void>;
@@ -52,7 +54,8 @@ const slugOf = (name: string) => name.split(".")[0] ?? "";
 // each child's badges and stops at 25 MB for the whole app, so stay well below.
 export const MAX_BYTES = 12_000_000;
 const FRESH_MS = 60_000;
-const PICTURE_TIMEOUT_MS = 30_000;
+// Pictures, and a list of about 900 cards, on a slow connection.
+const LONG_TIMEOUT_MS = 30_000;
 
 type Item = { readonly version: string; readonly discovery: Discovery };
 // `picture` is the size of its whole file, or null until that is on the phone.
@@ -128,7 +131,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
     set({ asking: true });
     try {
       await ask(
-        server,
+        { ...server, timeoutMs: LONG_TIMEOUT_MS },
         "/discoveries",
         async (response) => {
           if (response.status === 304 && state.list) return;
@@ -161,8 +164,8 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
     const item = parseItem(value, slug);
     if (!item) return null;
     const name = pictureFile(slug, item.version);
-    const all = await files.all().catch(() => []);
-    const whole = all.some((file) => file.name === name && file.size === asRecord(value).picture);
+    const size = await files.size(name).catch(() => null);
+    const whole = size !== null && size === asRecord(value).picture;
     return { item, picture: whole ? await files.address(name).catch(() => null) : null };
   }
 
@@ -221,7 +224,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
   async function fetchPicture(item: Item): Promise<string | null> {
     const { slug } = item.discovery;
     const path = `/discoveries/${slug}/picture?v=${item.version}`;
-    const bytes = await ask({ ...server, timeoutMs: PICTURE_TIMEOUT_MS }, path, async (response) => (response.ok ? new Uint8Array(await response.arrayBuffer()) : null)).catch(() => null);
+    const bytes = await ask({ ...server, timeoutMs: LONG_TIMEOUT_MS }, path, async (response) => (response.ok ? new Uint8Array(await response.arrayBuffer()) : null)).catch(() => null);
     if (!bytes || !isJpeg(bytes)) return null;
     const name = pictureFile(slug, item.version);
     const saved = await inTurn(async () => {

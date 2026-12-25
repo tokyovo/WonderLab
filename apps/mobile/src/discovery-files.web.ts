@@ -15,6 +15,7 @@ export const discoveryFiles: DiscoveryFiles = {
       })),
     );
   },
+  size: async (name) => (await (await find(name))?.blob())?.size ?? null,
   read: async (name) => (await find(name))?.text() ?? null,
   write: async (name, data) => (await open()).put(`/${name}`, new Response(data)),
   remove: async (name) => void (await (await open()).delete(`/${name}`)),

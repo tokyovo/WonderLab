@@ -18,6 +18,7 @@ import {
   countTopicsByCategory,
   filterDiscoveries,
   pickSurpriseTopic,
+  prepareCards,
   prepareSearch,
   surprisePool,
   type CategoryCounts,
@@ -33,7 +34,7 @@ import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { Button, Card, Heading, Illustration, PlusBadge, Stars, Txt, styles } from "../../ui.tsx";
 import { refreshDiscoveries, useDiscoveryLibrary } from "../../use-discoveries.ts";
 import { useOpened } from "../../use-opened.ts";
-import { openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
+import { openArticle, openDiscovery, openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
 
 const PAGE_SIZE = 10;
@@ -48,7 +49,7 @@ type Entry = { readonly kind: "topic"; readonly topic: TopicSummary } | { readon
 // wonder opens the player and offers its article beside it, the rest open their
 // article. Discoveries come from the server, which is asked only on that tab.
 export default function BrowseScreen() {
-  const { state, locale, theme } = useApp();
+  const { state, locale, theme, day } = useApp();
   const { level } = state.prefs;
   const [section, setSection] = useState<Section>("play");
   // Each list keeps its own search. A new search or category starts at its first page.
@@ -81,8 +82,22 @@ export default function BrowseScreen() {
   );
 
   const topics = useMemo(() => applyDiscoverFilters(all, { ...looking.play, locale }), [all, looking.play, locale]);
+  const { saved } = library;
   const cards = library.list ?? NO_CARDS;
-  const found = useMemo(() => filterDiscoveries(cards, looking.discoveries), [cards, looking.discoveries]);
+  const offline = library.server === "unreachable";
+  // Without the internet the ones on the phone come first, or nobody would
+  // find them among hundreds.
+  const found = useMemo(() => {
+    const matches = filterDiscoveries(cards, looking.discoveries);
+    return offline ? [...matches.filter((card) => saved.has(card.slug)), ...matches.filter((card) => !saved.has(card.slug))] : matches;
+  }, [cards, looking.discoveries, offline, saved]);
+  useEffect(() => {
+    if (section !== "discoveries") return;
+    let timer = setTimeout(function prepare() {
+      if (prepareCards(cards)) timer = setTimeout(prepare, 0);
+    }, 300);
+    return () => clearTimeout(timer);
+  }, [section, cards]);
   const counts = useMemo(() => countTopicsByCategory(section === "play" ? all : cards), [section, all, cards]);
   const visible = useMemo<readonly Entry[]>(
     () => (section === "play" ? topics.map((topic) => ({ kind: "topic", topic })) : found.map((card) => ({ kind: "discovery", card }))),
@@ -93,7 +108,14 @@ export default function BrowseScreen() {
     look({ index: next });
     list.current?.scrollToOffset({ offset: headerHeight.current, animated: false });
   };
+  const canRead = (card: ListedDiscovery) => !offline || saved.has(card.slug);
+  const today = cards[day % cards.length];
   const surprise = () => {
+    if (section === "discoveries") {
+      const pick = pickSurpriseTopic(surprisePool(found, cards, canRead), [...saved]);
+      if (pick) openDiscovery(pick.slug);
+      return;
+    }
     const pick = pickSurpriseTopic(
       surprisePool(topics, all, (topic) => isOpen(topic.slug)),
       fullPassport(state).explored,
@@ -116,7 +138,7 @@ export default function BrowseScreen() {
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={[styles.screen, { gap: SPACE.md }]}
         renderItem={({ item }) =>
-          item.kind === "topic" ? <TopicCard topic={item.topic} locked={!isOpen(item.topic.slug)} /> : <DiscoveryCard card={item.card} saved={library.saved.has(item.card.slug)} />
+          item.kind === "topic" ? <TopicCard topic={item.topic} locked={!isOpen(item.topic.slug)} /> : <DiscoveryCard card={item.card} saved={saved.has(item.card.slug)} />
         }
         ListHeaderComponent={
           <View style={{ gap: SPACE.md }} onLayout={(event) => (headerHeight.current = event.nativeEvent.layout.height)}>
@@ -142,18 +164,23 @@ export default function BrowseScreen() {
                       {count(locale, visible.length)}
                     </Txt>
                   </View>
-                  {section === "play" ? (
-                    <Button
-                      testID="surprise-me-button"
-                      variant="pill"
-                      role="link"
-                      label={`🎲 ${t.surprise}`}
-                      accessibilityLabel={t.surprise}
-                      accessibilityHint={t.surpriseHint}
-                      onPress={surprise}
-                    />
-                  ) : null}
+                  <Button
+                    testID="surprise-me-button"
+                    variant="pill"
+                    role="link"
+                    label={`🎲 ${t.surprise}`}
+                    accessibilityLabel={t.surprise}
+                    accessibilityHint={section === "play" ? t.surpriseHint : t.discoverySurpriseHint}
+                    onPress={surprise}
+                  />
                 </View>
+                {section === "discoveries" && query === "" && category === "all" && today && canRead(today) ? (
+                  <View testID="discovery-today" style={{ gap: SPACE.sm }}>
+                    <Heading size={18}>{t.discoveryToday}</Heading>
+                    <DiscoveryCard testID="discovery-today-card" card={today} saved={saved.has(today.slug)} />
+                    <Heading size={18}>{t.discoveryAll}</Heading>
+                  </View>
+                ) : null}
               </>
             )}
           </View>
