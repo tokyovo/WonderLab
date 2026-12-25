@@ -12,11 +12,14 @@
     "vi": "Núi lửa chôn vùi cả một thành phố trong hai ngày. Nhưng không phải bằng dòng dung nham."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A stone street between ruined walls in Pompeii, with Mount Vesuvius far behind.",
+      "vi": "Con đường lát đá giữa những bức tường đổ nát ở Pompeii, phía xa là núi Vesuvius."
+    },
+    "credit": "Mister No",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pompeii_Ruins_-_panoramio_(32).jpg"
   },
   "guess": {
     "question": {
