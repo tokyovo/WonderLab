@@ -1,0 +1,179 @@
+{
+  "slug": "how-magellans-crew-circled-the-world",
+  "category": "history",
+  "color": "night",
+  "icon": "⛵",
+  "title": {
+    "en": "How Magellan's crew circled the world",
+    "vi": "Đoàn thủy thủ của Magellan đi vòng quanh thế giới"
+  },
+  "hook": {
+    "en": "They came home with a mystery: a whole day was missing from their diary!",
+    "vi": "Họ trở về với một bí ẩn: trong nhật ký thiếu mất nguyên một ngày!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Old colored drawing on a map: the ship Victoria with full sails, red flags and an angel at the front",
+      "vi": "Hình vẽ màu trên bản đồ cổ: con tàu Victoria căng buồm, cờ đỏ tung bay, phía mũi có một thiên thần"
+    },
+    "credit": "Abraham Ortelius",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detail_from_a_map_of_Ortelius_-_Magellan%27s_ship_Victoria.png"
+  },
+  "guess": {
+    "question": {
+      "en": "The sailors wrote down every single day. Why was their diary still one day behind?",
+      "vi": "Các thủy thủ ghi nhật ký đều đặn từng ngày. Vì sao vẫn chậm mất một ngày?"
+    },
+    "choices": [
+      {
+        "en": "They slept through a day",
+        "vi": "Họ ngủ quên cả một ngày"
+      },
+      {
+        "en": "They sailed around the world",
+        "vi": "Họ đã đi vòng quanh Trái Đất"
+      },
+      {
+        "en": "A rat ate one of the pages",
+        "vi": "Chuột ăn mất một trang"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "They always sailed west, after the Sun. So each of their days was a tiny bit longer, and in the end they had counted one day fewer.",
+      "vi": "Họ luôn đi về phía tây, theo hướng Mặt Trời lặn. Mỗi ngày của họ dài hơn một chút, nên rốt cuộc họ đếm thiếu một ngày."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In 1519 five ships left Spain. Their captain was Magellan. They wanted to find a way to the islands where spices grow.\n\nThe trip was very hard. The sailors ran out of food. Magellan died on the way, in a fight on an island.\n\nElcano became the new captain. After three years, one ship came home. It was the Victoria, with 18 men. They had gone all the way around the world!\n\nBut their diary was one day behind. How strange!",
+      "explorer": "Magellan is famous for sailing around the world. But he never finished the trip.\n\nHe left Spain in 1519 with five ships and about 270 men. He was looking for a western way to the Spice Islands, in today's Indonesia. At the tip of South America he found a passage. On the way his men saw fat black \"geese\" that could not fly. They were penguins.\n\nThen came the Pacific. Magellan expected a small sea. It took more than three months to cross! The hungry sailors ate leather, sawdust and rats.\n\nIn the Philippines, Magellan tried to force the island of Mactan to obey. Its people, led by Lapu-Lapu, fought back, and he was killed.\n\nJuan Sebastián Elcano brought the Victoria home in 1522, with 18 men and a load of cloves. Near the end they learned that it was Thursday. By their diary it was only Wednesday.",
+      "adult": "Who was first to go around the world? The name everyone knows is Magellan, but he died halfway, in April 1521.\n\nHe had set off in 1519 to find a western route to the Spice Islands for Spain. He found the strait at the bottom of South America that now bears his name. Then he crossed an ocean that was far larger than anyone in Europe had imagined.\n\nThe voyage brought violence to people along the route. On Guam, after islanders had taken a boat and other things, the crew burned dozens of houses and killed seven people. In the Philippines, Magellan ordered the ruler Lapu-Lapu to submit to the king of Spain. Lapu-Lapu refused, and Magellan fell in the battle. Today Lapu-Lapu is a national hero there.\n\nJuan Sebastián Elcano, a Basque captain, brought one ship home around Africa. Eighteen men were on board.\n\nBut perhaps another man was first. Enrique, whom Magellan held as a slave, came from Southeast Asia. He had been taken to Europe and then sailed west until, in the Philippines, people understood his language. He slipped away there. If he ever reached his home, he had closed the circle before Elcano. Nobody knows.",
+      "deep_dive": "On July 9, 1522, sailors from the Victoria went ashore on the Cape Verde Islands to get food. Antonio Pigafetta, who had kept a diary without a gap, told them to ask what day it was. Thursday, said the Portuguese. On board it was Wednesday.\n\nPigafetta was sure he had not made a mistake, and he was right. A ship that sails west follows the Sun, so each of its days lasts slightly longer than 24 hours. After a full circle, the extra minutes add up to one whole day, and the crew has seen one sunrise fewer than the people at home. Today the date line in the Pacific takes care of this.\n\nSpain had sent the fleet because a treaty of 1494 gave the eastern route to Portugal. Magellan, himself Portuguese, expected only a small sea beyond America, a matter of days. It became more than three months without fresh food. Most of the men fell ill with scurvy, a disease caused by a lack of vitamin C, and some died of it.\n\nOf about 270 men, 18 came home on the Victoria. They were not the only survivors: one ship had turned back early with 55 men, and some who had been captured returned later. The hold was full of cloves. Elcano received a coat of arms with a globe and the words \"You were the first to go around me.\"\n\nWhether that is strictly true is open. Enrique, enslaved by Magellan, came from Sumatra according to Pigafetta. Others think he grew up in the Philippines, since he could talk with people there. In either case, he had come close to the place where he started, or even reached it, a year before Elcano. After Magellan's death he was refused his freedom, and he left the ships. What became of him is unknown.\n\nFor the peoples of the Philippines, the voyage opened a new age. Later in the same century, Spain made the islands its colony."
+    },
+    "vi": {
+      "kids": "Năm 1519, năm con tàu rời Tây Ban Nha. Người chỉ huy là Magellan. Họ muốn tìm đường đến những hòn đảo trồng gia vị.\n\nChuyến đi vô cùng gian khổ. Thủy thủ hết cả thức ăn. Giữa đường, Magellan chết trong một trận đánh trên đảo.\n\nElcano lên làm thuyền trưởng mới. Ba năm sau, một con tàu trở về. Đó là tàu Victoria, với 18 người. Họ đã đi trọn một vòng quanh thế giới!\n\nNhưng nhật ký của họ lại chậm mất một ngày. Lạ chưa!",
+      "explorer": "Magellan nổi tiếng vì đã đi tàu vòng quanh thế giới. Thật ra ông chưa bao giờ đi hết chuyến ấy.\n\nÔng rời Tây Ban Nha năm 1519 với năm con tàu và khoảng 270 người. Ông muốn tìm đường phía tây đến quần đảo Gia Vị, nay thuộc Indonesia. Ở mũi cực nam của Nam Mỹ, ông tìm thấy một lối đi. Dọc đường, thủy thủ thấy những con “ngỗng” đen béo tròn không biết bay. Đó là chim cánh cụt.\n\nRồi đến Thái Bình Dương. Magellan tưởng đó chỉ là một vùng biển nhỏ. Họ phải đi hơn ba tháng mới qua! Thủy thủ đói đến mức ăn cả da thuộc, mùn cưa và chuột.\n\nỞ Philippines, Magellan muốn ép đảo Mactan phải phục tùng. Người dân trên đảo, do Lapu-Lapu đứng đầu, đã chống lại, và ông bị giết.\n\nJuan Sebastián Elcano đưa tàu Victoria về nước năm 1522, với 18 người và đầy một khoang đinh hương. Gần về đến nơi, họ nghe nói hôm ấy là thứ Năm. Nhưng theo nhật ký thì mới thứ Tư.",
+      "adult": "Ai là người đầu tiên đi vòng quanh thế giới? Ai cũng nhắc tên Magellan, nhưng ông đã chết giữa đường, vào tháng 4 năm 1521.\n\nÔng lên đường năm 1519 để tìm cho Tây Ban Nha một lối đi về phía tây đến quần đảo Gia Vị. Ông tìm ra eo biển ở tận cùng Nam Mỹ, nay mang tên ông. Rồi ông vượt qua một đại dương lớn hơn rất nhiều so với những gì người châu Âu từng hình dung.\n\nChuyến đi đã gieo rắc bạo lực cho người dân dọc đường. Ở Guam, sau khi dân đảo lấy một chiếc xuồng và nhiều đồ đạc, thủy thủ đốt hàng chục ngôi nhà và giết bảy người. Ở Philippines, Magellan ra lệnh cho thủ lĩnh Lapu-Lapu phải quy phục vua Tây Ban Nha. Lapu-Lapu từ chối, và Magellan ngã xuống trong trận đánh. Ngày nay Lapu-Lapu là anh hùng dân tộc ở đó.\n\nJuan Sebastián Elcano, một thuyền trưởng người xứ Basque, đưa một con tàu vòng qua châu Phi về nước. Trên tàu có mười tám người.\n\nNhưng có lẽ một người khác mới là người đầu tiên. Enrique, người bị Magellan bắt làm nô lệ, vốn quê ở Đông Nam Á. Anh bị đưa sang châu Âu, rồi theo tàu đi về phía tây cho đến khi gặp những người hiểu tiếng mình ở Philippines. Tại đó anh bỏ đi. Nếu anh về được đến quê nhà, anh đã khép kín vòng tròn trước cả Elcano. Không ai biết chắc.",
+      "deep_dive": "Ngày 9 tháng 7 năm 1522, mấy thủy thủ của tàu Victoria lên quần đảo Cabo Verde tìm thức ăn. Antonio Pigafetta, người ghi nhật ký không sót ngày nào, dặn họ hỏi xem hôm nay là thứ mấy. Người Bồ Đào Nha trả lời: thứ Năm. Trên tàu lại đang là thứ Tư.\n\nPigafetta tin chắc mình không ghi nhầm, và ông đúng. Con tàu đi về phía tây là đi theo Mặt Trời, nên mỗi ngày trên tàu dài hơn 24 giờ một chút. Đi trọn một vòng, những phút dư ấy cộng lại thành đúng một ngày, và thủy thủ thấy Mặt Trời mọc ít hơn người ở nhà một lần. Ngày nay, đường đổi ngày trên Thái Bình Dương giải quyết chuyện này.\n\nTây Ban Nha cử đoàn tàu đi vì theo hiệp ước năm 1494, đường phía đông thuộc về Bồ Đào Nha. Magellan, vốn cũng là người Bồ Đào Nha, nghĩ rằng sau châu Mỹ chỉ có một vùng biển nhỏ, đi vài ngày là qua. Hóa ra họ phải đi hơn ba tháng không có thức ăn tươi. Phần lớn thủy thủ mắc bệnh scorbut, căn bệnh do thiếu vitamin C, và một số đã chết vì nó.\n\nTrong khoảng 270 người, có 18 người trở về trên tàu Victoria. Họ không phải là những người sống sót duy nhất: một con tàu đã quay về sớm với 55 người, và vài người bị bắt giữ về sau cũng được trở lại. Khoang tàu chất đầy đinh hương. Elcano được ban huy hiệu có hình quả địa cầu với dòng chữ “Người đầu tiên đi vòng quanh ta”.\n\nĐiều đó có hoàn toàn đúng không thì còn bỏ ngỏ. Theo Pigafetta, Enrique, người nô lệ của Magellan, quê ở Sumatra. Người khác cho rằng anh lớn lên ở Philippines, vì anh nói chuyện được với dân ở đó. Dù thế nào, anh cũng đã về rất gần, thậm chí về đúng nơi mình ra đi, trước Elcano một năm. Sau khi Magellan chết, người ta không chịu trả tự do cho anh, và anh rời đoàn tàu. Về sau anh ra sao thì không ai biết.\n\nVới các dân tộc ở Philippines, chuyến đi ấy mở ra một thời kỳ mới. Cuối thế kỷ đó, Tây Ban Nha biến quần đảo thành thuộc địa của mình."
+    }
+  },
+  "didYouKnow": {
+    "en": "The sailors saw black \"geese\" that could not fly and ate fish. They had met penguins!",
+    "vi": "Các thủy thủ thấy những con “ngỗng” đen không biết bay và chỉ ăn cá. Họ đã gặp chim cánh cụt!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "strait",
+        "vi": "eo biển"
+      },
+      "meaning": {
+        "en": "A narrow strip of water that joins two seas.",
+        "vi": "Dải nước hẹp nối hai vùng biển với nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "spice",
+        "vi": "gia vị"
+      },
+      "meaning": {
+        "en": "A dried plant part, such as cloves, that adds flavor to food.",
+        "vi": "Phần khô của cây, như đinh hương, làm món ăn thêm thơm ngon."
+      }
+    },
+    {
+      "term": {
+        "en": "crew",
+        "vi": "thủy thủ đoàn"
+      },
+      "meaning": {
+        "en": "All the people who work on a ship.",
+        "vi": "Tất cả những người làm việc trên một con tàu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Who became captain and brought the Victoria home?",
+        "vi": "Ai lên làm thuyền trưởng và đưa tàu Victoria về nước?"
+      },
+      "choices": [
+        {
+          "en": "Columbus",
+          "vi": "Columbus"
+        },
+        {
+          "en": "Marco Polo",
+          "vi": "Marco Polo"
+        },
+        {
+          "en": "Elcano",
+          "vi": "Elcano"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Magellan had died on the way, so Elcano led the ship home.",
+        "vi": "Magellan đã chết giữa đường, nên Elcano dẫn tàu về."
+      }
+    },
+    {
+      "question": {
+        "en": "What were the \"geese\" that could not fly?",
+        "vi": "Những con “ngỗng” không biết bay thật ra là gì?"
+      },
+      "choices": [
+        {
+          "en": "Penguins",
+          "vi": "Chim cánh cụt"
+        },
+        {
+          "en": "Ostriches",
+          "vi": "Đà điểu"
+        },
+        {
+          "en": "Baby swans",
+          "vi": "Thiên nga con"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They were black, could not fly and lived on fish.",
+        "vi": "Chúng màu đen, không biết bay và sống nhờ cá."
+      }
+    }
+  ],
+  "related": [
+    "how-columbus-misjudged-earth",
+    "how-scurvy-was-beaten",
+    "how-longitude-was-solved",
+    "polynesian-wayfinding"
+  ],
+  "sources": [
+    {
+      "title": "Ohio State University: Magellan's circumnavigation of the Earth",
+      "url": "https://origins.osu.edu/index.php/milestones/magellan-circumnavigation-earth"
+    },
+    {
+      "title": "Antonio Pigafetta and others: The first voyage round the world",
+      "url": "https://gutenberg.org/files/74723/74723-h/74723-h.htm"
+    },
+    {
+      "title": "National Geographic: Magellan was first to sail around the world, right?",
+      "url": "https://www.nationalgeographic.com/culture/article/magellan-first-sail-around-world-think-again"
+    },
+    {
+      "title": "Wikipedia: Magellan expedition",
+      "url": "https://en.wikipedia.org/wiki/Magellan_expedition"
+    },
+    {
+      "title": "Wikipedia: Enrique of Malacca",
+      "url": "https://en.wikipedia.org/wiki/Enrique_of_Malacca"
+    }
+  ]
+}
