@@ -1,0 +1,187 @@
+{
+  "slug": "the-grand-canyon-of-mars",
+  "category": "space",
+  "color": "ember",
+  "icon": "🏜️",
+  "title": {
+    "en": "The giant canyon of Mars",
+    "vi": "Hẻm núi khổng lồ trên Sao Hỏa"
+  },
+  "hook": {
+    "en": "Earth's Grand Canyon was cut by a river. The biggest canyon on Mars was not.",
+    "vi": "Hẻm Grand Canyon trên Trái Đất do sông khoét. Hẻm núi lớn nhất Sao Hỏa thì không."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The middle of the canyon Valles Marineris on Mars, seen from above by the Viking orbiters, with steep orange cliffs and landslides",
+      "vi": "Đoạn giữa hẻm núi Valles Marineris trên Sao Hỏa do các tàu Viking chụp từ trên cao, có vách dốc màu cam và những vệt sạt lở"
+    },
+    "credit": "NASA/JPL/USGS",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA00422"
+  },
+  "guess": {
+    "question": {
+      "en": "How did the giant canyon of Mars begin?",
+      "vi": "Hẻm núi khổng lồ trên Sao Hỏa bắt đầu từ đâu?"
+    },
+    "choices": [
+      {
+        "en": "The ground was stretched until it cracked",
+        "vi": "Mặt đất bị kéo căng rồi nứt ra"
+      },
+      {
+        "en": "A mighty river cut it",
+        "vi": "Một con sông lớn khoét nên"
+      },
+      {
+        "en": "A space rock scraped along the ground",
+        "vi": "Một tảng đá vũ trụ cày xuống đất"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "When a huge volcanic region swelled up next door, the crust was pulled tight and split. Landslides and other wear made the crack wider later.",
+      "vi": "Khi vùng núi lửa rộng lớn bên cạnh phồng lên, vỏ hành tinh bị kéo căng và nứt ra. Về sau, sạt lở và bào mòn làm vết nứt rộng thêm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Mars has a gigantic canyon. It is the biggest one we know of around our Sun. If it were in the United States, it would reach from one ocean almost to the other!\n\nOn Earth, a river can cut a canyon, little by little. But this one began in another way. The ground was pulled and stretched until it cracked open.\n\nLater, parts of the walls slid down and made the canyon wider. In one spot it is so deep that Mount Everest could hide inside.",
+      "explorer": "It is called Valles Marineris, after the spacecraft Mariner 9, which discovered it in the early 1970s. The canyon runs for about 3,900 kilometers, as far as from California to New York. The Grand Canyon in Arizona is only 447 kilometers long. At its deepest, the Martian giant drops more than 9 kilometers, enough to swallow Mount Everest.\n\nThe two canyons have very different stories. The Colorado River carved the Grand Canyon grain by grain. On Mars, an enormous region of volcanoes called Tharsis swelled up. It stretched the crust beside it, and long cracks opened. Strips of ground between the cracks sank, leaving deep trenches.\n\nAfter that, the walls began to crumble. Landslides rushed across the floor, some reaching from one side to the foot of the other. Bit by bit, the trenches grew into the canyon we see today.",
+      "adult": "The famous Grand Canyon would look like a side valley next to Valles Marineris. The Martian canyon system is nearly nine times as long, at about 3,900 kilometers, and at its deepest point it goes down more than 9 kilometers.\n\nIt is also a different kind of thing. The Colorado River dug the Grand Canyon by wearing away rock. Valles Marineris is thought to have started as a set of cracks, billions of years ago, when the volcanic highland of Tharsis rose and pulled the crust apart. Blocks of ground slid down between the cracks, much as they do in East Africa's Rift Valley today.\n\nErosion then finished the job. Whole sections of cliff collapsed, and one landslide left debris that would cover the state of Delaware. Water probably played a part too. Minerals on the canyon floor contain water in their crystals, and channels lead away from its eastern end.\n\nYou might think that such an old crack would be dead by now. It seems not to be. In 2026, scientists published a study of a marsquake recorded by NASA's InSight lander in August 2021. The shaking came from beneath the western part of the canyon, and the best explanation is that rocks there slipped sideways along a deep fault.",
+      "deep_dive": "Valles Marineris is not one trench but a family of them, some lying side by side. Many are partly bounded by straight, steep faults. That is a clue to their origin, since rivers wander while faults run straight. In the usual account, the crust was loaded and lifted by the volcanic plateau of Tharsis to the west. The stress opened fractures pointing away from it, and long blocks dropped between them.\n\nStretching alone does not seem to be enough, however. A study published in 2022 concluded that a substantial amount of erosion was needed as well. Collapsing walls, ice and water are all candidates, and researchers still argue about how much each contributed. The floor holds thick stacks of layers with sulfate salts, which often form when water dries up. In the east, channels suggest that floods once poured out toward the northern lowlands. A European orbiter has also detected plenty of hydrogen in the top meter of soil in the central canyon, a sign of ice or of minerals that hold water.\n\nA new clue came from below. On 25 August 2021, the InSight lander felt a marsquake from the far side of the planet, the only one of its mission that could be placed in the western hemisphere. In October 2026, a team from Imperial College London and Columbia University reported that the waves best match a sideways slip on a fault 20 to 40 kilometers under the western canyon. A meteorite impact or a landslide did not fit, and pictures from orbit showed no fresh scar.\n\nThat matters because Mars has no moving plates to renew its faults. Its shell behaves like a single lid that is slowly cooling and shrinking. If the team is right, weak zones made billions of years ago still decide where that lid breaks today. The evidence rests on one quake and one seismometer, and InSight fell silent in 2022, so more proof will need new instruments."
+    },
+    "vi": {
+      "kids": "Sao Hỏa có một hẻm núi khổng lồ. Đây là hẻm núi lớn nhất mà ta biết trong Hệ Mặt Trời. Nó dài hơn gấp đôi cả nước Việt Nam mình!\n\nỞ Trái Đất, sông có thể khoét đá thành hẻm núi, mỗi ngày một chút. Nhưng hẻm núi này bắt đầu theo cách khác. Mặt đất bị kéo căng ra, căng mãi rồi nứt toác.\n\nVề sau, vách núi sạt xuống làm hẻm rộng thêm. Có chỗ sâu đến nỗi cả đỉnh Everest cũng có thể nấp gọn bên trong.",
+      "explorer": "Hẻm núi này tên là Valles Marineris, đặt theo tàu Mariner 9, con tàu đã phát hiện ra nó vào đầu thập niên 1970. Nó dài khoảng 3.900 kilômét, gấp hơn hai lần chiều dài Việt Nam. Hẻm Grand Canyon nổi tiếng ở Mỹ chỉ dài 447 kilômét. Chỗ sâu nhất của hẻm núi trên Sao Hỏa sâu hơn 9 kilômét, đủ nuốt trọn đỉnh Everest.\n\nHai hẻm núi có hai câu chuyện khác hẳn nhau. Sông Colorado khoét nên Grand Canyon, từng hạt đá một. Còn trên Sao Hỏa, một vùng núi lửa mênh mông tên là Tharsis phồng lên. Nó kéo căng lớp vỏ bên cạnh, làm mở ra những vết nứt dài. Các dải đất nằm giữa vết nứt sụt xuống, để lại những rãnh sâu.\n\nSau đó, vách núi bắt đầu lở. Những trận sạt lở tràn qua đáy hẻm, có trận từ vách bên này sang tận chân vách bên kia. Cứ thế, các rãnh lớn dần thành hẻm núi mà ta thấy ngày nay.",
+      "adult": "Đặt cạnh Valles Marineris, Grand Canyon nổi tiếng chỉ giống như một thung lũng nhánh. Hệ thống hẻm núi trên Sao Hỏa dài khoảng 3.900 kilômét, gấp gần chín lần, và chỗ sâu nhất xuống hơn 9 kilômét.\n\nHai nơi cũng khác nhau về bản chất. Sông Colorado bào mòn đá để tạo ra Grand Canyon. Còn Valles Marineris được cho là khởi đầu bằng một loạt vết nứt từ hàng tỉ năm trước, khi vùng cao nguyên núi lửa Tharsis nâng lên và kéo vỏ hành tinh tách ra. Những khối đất nằm giữa các vết nứt trượt xuống, giống như điều đang diễn ra ở Thung lũng Tách giãn Đông Phi ngày nay.\n\nPhần việc còn lại là của quá trình bào mòn. Nhiều đoạn vách đá sụp xuống, có trận sạt lở để lại lớp đất đá rộng bằng bang Delaware của Mỹ, tức là gần gấp đôi Hà Nội. Nước có lẽ cũng góp phần. Khoáng vật dưới đáy hẻm có chứa nước trong tinh thể, và ở đầu phía đông có những lòng dẫn chạy ra ngoài.\n\nTa dễ nghĩ rằng một vết nứt già như vậy đã yên ngủ từ lâu. Hình như không phải thế. Năm 2026, các nhà khoa học công bố nghiên cứu về một trận động đất trên Sao Hỏa mà tàu đổ bộ InSight của NASA ghi được vào tháng 8 năm 2021. Rung chấn đến từ bên dưới phần phía tây của hẻm núi, và cách giải thích hợp lý nhất là đá ở đó đã trượt ngang dọc theo một đứt gãy nằm sâu.",
+      "deep_dive": "Valles Marineris không phải một cái rãnh mà là cả một họ hẻm núi, có những hẻm nằm song song với nhau. Nhiều hẻm có phần rìa là những đứt gãy thẳng và dốc. Đó là manh mối về nguồn gốc của chúng, bởi sông thì uốn lượn, còn đứt gãy thì chạy thẳng. Theo cách giải thích quen thuộc, cao nguyên núi lửa Tharsis ở phía tây vừa đè nặng vừa nâng lớp vỏ lên. Ứng suất làm mở ra các khe nứt hướng ra xa cao nguyên, rồi những khối đất dài sụt xuống giữa các khe.\n\nTuy vậy, chỉ kéo giãn thôi có vẻ chưa đủ. Một nghiên cứu công bố năm 2022 kết luận rằng phải có thêm một lượng bào mòn đáng kể nữa. Vách núi sụp đổ, băng và nước đều có thể là thủ phạm, và giới nghiên cứu vẫn còn tranh luận xem mỗi thứ góp bao nhiêu. Dưới đáy hẻm có những chồng lớp đá dày chứa muối sunfat, loại muối thường sinh ra khi nước cạn. Ở phía đông, các lòng dẫn cho thấy từng có những trận lũ đổ về vùng đất thấp phương bắc. Một tàu quỹ đạo của châu Âu còn phát hiện rất nhiều hydro trong lớp đất dày một mét trên cùng ở giữa hẻm núi, dấu hiệu của băng hoặc của khoáng vật ngậm nước.\n\nMột manh mối mới lại đến từ lòng đất. Ngày 25 tháng 8 năm 2021, tàu InSight ghi được một trận động đất từ phía bên kia hành tinh, trận duy nhất trong cả sứ mệnh xác định được là xảy ra ở bán cầu tây. Tháng 10 năm 2026, nhóm nghiên cứu của Imperial College London và Đại học Columbia cho biết các sóng này khớp nhất với một cú trượt ngang trên đứt gãy nằm sâu 20 đến 40 kilômét dưới phần phía tây hẻm núi. Thiên thạch rơi hay sạt lở đều không khớp, và ảnh chụp từ quỹ đạo không cho thấy vết tích nào mới.\n\nĐiều này quan trọng vì Sao Hỏa không có các mảng di chuyển để tạo ra đứt gãy mới. Vỏ của nó giống như một cái nắp liền khối đang nguội và co lại từ từ. Nếu nhóm nghiên cứu đúng, những chỗ yếu hình thành từ hàng tỉ năm trước đến nay vẫn quyết định cái nắp ấy nứt ở đâu. Bằng chứng mới chỉ dựa trên một trận động đất và một máy đo, mà InSight đã ngừng hoạt động từ năm 2022, nên muốn chắc chắn hơn thì phải có thiết bị mới."
+    }
+  },
+  "didYouKnow": {
+    "en": "The canyon is called Valles Marineris. It is named after Mariner 9, the spacecraft that discovered it.",
+    "vi": "Hẻm núi này tên là Valles Marineris, đặt theo tên Mariner 9, con tàu vũ trụ đã phát hiện ra nó."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "canyon",
+        "vi": "hẻm núi"
+      },
+      "meaning": {
+        "en": "A long, deep valley with steep sides.",
+        "vi": "Thung lũng dài, sâu, có vách dốc đứng."
+      }
+    },
+    {
+      "term": {
+        "en": "crust",
+        "vi": "vỏ hành tinh"
+      },
+      "meaning": {
+        "en": "The hard, rocky outside layer of a planet.",
+        "vi": "Lớp đá cứng ngoài cùng của một hành tinh."
+      }
+    },
+    {
+      "term": {
+        "en": "landslide",
+        "vi": "sạt lở"
+      },
+      "meaning": {
+        "en": "Rock and soil suddenly sliding down a slope.",
+        "vi": "Đất đá bất ngờ trượt xuống sườn dốc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What made the canyon wider after it cracked open?",
+        "vi": "Sau khi nứt ra, điều gì làm hẻm núi rộng thêm?"
+      },
+      "choices": [
+        {
+          "en": "A river that flows there today",
+          "vi": "Một con sông đang chảy ở đó"
+        },
+        {
+          "en": "Rockets landing in it",
+          "vi": "Tên lửa đáp xuống đó"
+        },
+        {
+          "en": "Parts of the walls sliding down",
+          "vi": "Vách núi sạt xuống"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Huge landslides ate away at the cliffs. Some reached right across the canyon floor.",
+        "vi": "Những trận sạt lở khổng lồ gặm dần vách đá. Có trận tràn ngang qua cả đáy hẻm."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the canyon named after?",
+        "vi": "Hẻm núi được đặt tên theo cái gì?"
+      },
+      "choices": [
+        {
+          "en": "A river",
+          "vi": "Một con sông"
+        },
+        {
+          "en": "A spacecraft",
+          "vi": "Một con tàu vũ trụ"
+        },
+        {
+          "en": "A king",
+          "vi": "Một vị vua"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Mariner 9 went into orbit around Mars in 1971 and sent back pictures of it.",
+        "vi": "Mariner 9 vào quỹ đạo quanh Sao Hỏa năm 1971 và gửi về những bức ảnh chụp hẻm núi."
+      }
+    }
+  ],
+  "related": [
+    "olympus-mons-giant-volcano",
+    "water-on-ancient-mars",
+    "why-mars-is-red",
+    "dust-storms-on-mars"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Mars facts",
+      "url": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+      "title": "ESA: Mars Express peers into Mars' 'Grand Canyon'",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express/Mars_Express_peers_into_Mars_Grand_Canyon"
+    },
+    {
+      "title": "Imperial College London: Giant canyon on Mars is still tectonically active today (2026)",
+      "url": "https://www.imperial.ac.uk/news/articles/engineering/earth-science/2026/giant-canyon-on-mars-is-still-tectonically-active-today/"
+    },
+    {
+      "title": "NASA: Northwest Ius Chasma landslide",
+      "url": "https://science.nasa.gov/photojournal/northwest-ius-chasma-landslide-and-dune-field"
+    },
+    {
+      "title": "ESA: ExoMars discovers hidden water in Mars' Grand Canyon",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars/ExoMars_discovers_hidden_water_in_Mars_Grand_Canyon"
+    },
+    {
+      "title": "National Park Service: Grand Canyon park statistics",
+      "url": "https://www.nps.gov/grca/learn/management/statistics.htm"
+    },
+    {
+      "title": "Wikipedia: Valles Marineris",
+      "url": "https://en.wikipedia.org/wiki/Valles_Marineris"
+    }
+  ]
+}
