@@ -1,0 +1,187 @@
+{
+  "slug": "what-is-the-milky-way",
+  "category": "space",
+  "color": "night",
+  "icon": "🌌",
+  "title": {
+    "en": "What is the Milky Way?",
+    "vi": "Dải Ngân Hà là gì?"
+  },
+  "hook": {
+    "en": "You live inside it, and nobody has ever seen all of it.",
+    "vi": "Em đang sống bên trong nó, nhưng chưa ai từng nhìn thấy toàn bộ nó."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The Milky Way as a glowing band of stars, crossed by dark clouds of dust, in a black night sky",
+      "vi": "Dải Ngân Hà sáng rực đầy sao, xen những đám mây bụi tối, vắt ngang bầu trời đêm"
+    },
+    "credit": "ESO/S. Brunier",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.eso.org/public/images/eso0932a/"
+  },
+  "guess": {
+    "question": {
+      "en": "Why is there no photo of the whole Milky Way from outside?",
+      "vi": "Vì sao không có bức ảnh nào chụp toàn bộ Dải Ngân Hà từ bên ngoài?"
+    },
+    "choices": [
+      {
+        "en": "It moves too fast for cameras",
+        "vi": "Vì nó bay quá nhanh, máy ảnh không chụp kịp"
+      },
+      {
+        "en": "It is too dark to see",
+        "vi": "Vì nó quá tối, không nhìn thấy được"
+      },
+      {
+        "en": "We are inside it",
+        "vi": "Vì chúng ta đang ở bên trong nó"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It is like trying to photograph your house without leaving your room. Pictures of the whole galaxy are drawings.",
+      "vi": "Giống như muốn chụp cả ngôi nhà mà không được bước ra khỏi phòng. Hình vẽ toàn bộ thiên hà đều do họa sĩ dựng lại."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On a very dark night, you may see a pale, glowing band across the sky. That is the Milky Way.\n\nIt looks like spilled milk. But it is really the light of a huge number of stars! They are so far away that they blur together.\n\nAll those stars belong to our galaxy. A galaxy is a giant family of stars. Ours is shaped like a flat, spinning wheel with curved arms. The Sun and the Earth are inside it too.",
+      "explorer": "Our galaxy holds at least 100 billion stars. If you counted one star every second without stopping, you would need more than 3,000 years.\n\nMost of the stars lie in a wide, thin disc. It is so wide that light takes about 100,000 years to cross it. We live inside the disc, roughly 26,000 light-years from the centre. When we look along the disc, we see countless stars piled up behind one another, and they form the milky band. When we look up or down out of the disc, we see far fewer.\n\nDark patches in the band are not holes. They are clouds of dust that hide the stars behind them.\n\nThe Sun is moving too. It carries all its planets around the centre of the galaxy, and one trip takes about 240 million years. The last time we were in this spot, the first dinosaurs were just appearing.",
+      "adult": "Nobody has ever photographed our galaxy from outside, and with today's technology nobody can. Every picture of the complete spiral is an artist's reconstruction. So how do we know what it looks like?\n\nStart with the band itself. If the stars were spread out like a ball, we would see them evenly in all directions. A narrow band means that we sit inside a flat disc. Astronomers then map gas clouds and young, bright stars, which in other galaxies trace the spiral arms. The result is a barred spiral: a disc with curved arms and a long, thick bar of stars through the middle.\n\nRadio and infrared telescopes are essential for this, because dust blocks much of the visible light. In 2022 a worldwide network of radio telescopes released a picture of what lies at the centre: glowing gas around a black hole with four million times the mass of the Sun.\n\nThe scale is difficult to imagine. The disc is roughly 100,000 light-years wide, and our solar system is somewhat more than halfway from the centre to the edge. All the separate stars you can see with your own eyes belong to this one galaxy.\n\nMany people have never seen the band at all, because city lights drown it out. If you can, go somewhere really dark on a clear, moonless night, and give your eyes time to adjust.",
+      "deep_dive": "Mapping a galaxy from inside is like drawing a forest while tied to one tree. The basic numbers still carry real uncertainty.\n\nTake the number of stars. Estimates run from 100 to 400 billion, mainly because small, dim stars are common but hard to detect. Or take the arms. Infrared data from the Spitzer telescope suggested two major arms and two minor ones. Maps based on young stars and gas favour four. The answer partly depends on which kind of object you count.\n\nMotion reveals something stranger. If visible matter were all there was, stars far from the centre should move more slowly than those further in. They do not; speeds stay almost level. The usual explanation is a vast halo of dark matter that makes up most of the galaxy's mass. Nobody has yet identified what it consists of.\n\nThe centre is better understood. For years astronomers followed stars racing around an invisible point called Sagittarius A*. In 2022 the Event Horizon Telescope released an image of the glowing ring around it, about 27,000 light-years away. It confirmed a black hole of some four million solar masses.\n\nOur galaxy has also grown by swallowing others. Computer models and the chemistry of its stars point to early mergers with smaller galaxies, though its last ten billion years seem to have been unusually calm.\n\nWhat of the future? For a long time a crash with the Andromeda galaxy, in four or five billion years, was described as certain. In 2025 a team led by Till Sawala combined newer Hubble and Gaia measurements and ran 100,000 simulations. The chance of a merger within ten billion years came out at only about 50 percent. The pull of the Large Magellanic Cloud, a small companion galaxy, makes a miss more likely. Even in a collision, stars are so widely spaced that very few would ever touch."
+    },
+    "vi": {
+      "kids": "Vào một đêm thật tối, em có thể thấy một dải sáng mờ vắt ngang bầu trời. Đó là Dải Ngân Hà.\n\nNgười xưa thấy nó giống như một dòng sông bạc. Thật ra đó là ánh sáng của vô vàn ngôi sao! Chúng ở xa đến mức nhòe vào nhau.\n\nTất cả những ngôi sao ấy đều thuộc về thiên hà của chúng ta. Thiên hà là một đại gia đình các ngôi sao. Thiên hà của ta giống như một bánh xe dẹt đang quay, có những cánh tay cong cong. Mặt Trời và Trái Đất cũng nằm trong đó.",
+      "explorer": "Thiên hà của chúng ta có ít nhất 100 tỉ ngôi sao. Nếu cứ mỗi giây đếm một ngôi, không nghỉ chút nào, em sẽ phải đếm hơn 3.000 năm.\n\nPhần lớn các ngôi sao nằm trong một cái đĩa rộng và mỏng. Đĩa này rộng đến mức ánh sáng phải mất khoảng 100.000 năm mới đi từ bên này sang bên kia. Chúng ta sống bên trong đĩa, cách trung tâm chừng 26.000 năm ánh sáng. Khi nhìn dọc theo đĩa, ta thấy vô số ngôi sao chồng lên nhau, tạo thành dải sáng. Khi nhìn lên trên hoặc xuống dưới, ra khỏi đĩa, ta thấy ít sao hơn nhiều.\n\nNhững mảng tối trong dải sáng không phải là lỗ hổng. Đó là các đám mây bụi che mất những ngôi sao phía sau.\n\nMặt Trời cũng đang di chuyển. Nó mang theo tất cả các hành tinh đi quanh trung tâm thiên hà, và mỗi vòng mất khoảng 240 triệu năm. Lần trước khi chúng ta ở chỗ này, trên Trái Đất mới bắt đầu có khủng long.",
+      "adult": "Chưa ai từng chụp được thiên hà của chúng ta từ bên ngoài, và với công nghệ ngày nay thì không ai làm được. Mọi hình ảnh toàn cảnh vòng xoắn ốc đều là hình dựng của họa sĩ. Vậy làm sao ta biết nó trông như thế nào?\n\nHãy bắt đầu từ chính dải sáng. Nếu các ngôi sao phân bố thành hình cầu, ta sẽ thấy chúng rải đều ở mọi hướng. Một dải hẹp cho thấy ta đang ở trong một cái đĩa dẹt. Sau đó, các nhà thiên văn lập bản đồ những đám mây khí và những ngôi sao trẻ, sáng, vì ở các thiên hà khác chúng nằm dọc theo cánh tay xoắn. Kết quả là một thiên hà xoắn ốc có thanh ngang: một cái đĩa với những cánh tay cong và một thanh dài, dày đặc sao chạy qua giữa.\n\nKính thiên văn vô tuyến và hồng ngoại rất cần thiết cho việc này, vì bụi che khuất phần lớn ánh sáng nhìn thấy. Năm 2022, một mạng lưới kính vô tuyến khắp thế giới công bố hình ảnh của vùng trung tâm: khí nóng phát sáng quanh một lỗ đen nặng gấp bốn triệu lần Mặt Trời.\n\nKích thước của thiên hà thật khó tưởng tượng. Đĩa rộng khoảng 100.000 năm ánh sáng, và hệ Mặt Trời nằm ở quá nửa đường từ trung tâm ra rìa. Mọi ngôi sao riêng lẻ mà mắt thường nhìn thấy đều thuộc về thiên hà này.\n\nNhiều người chưa bao giờ thấy Dải Ngân Hà vì ánh đèn thành phố làm nó chìm mất. Nếu có dịp, hãy đến một nơi thật tối vào đêm trời trong, không trăng, và chờ cho mắt quen dần với bóng tối.",
+      "deep_dive": "Lập bản đồ thiên hà từ bên trong cũng giống như vẽ cả khu rừng trong khi bị buộc vào một gốc cây. Đến nay, ngay cả những con số cơ bản vẫn còn sai số đáng kể.\n\nHãy xét số lượng sao. Các ước tính dao động từ 100 đến 400 tỉ, chủ yếu vì những ngôi sao nhỏ và mờ thì rất nhiều nhưng khó phát hiện. Hoặc xét số cánh tay xoắn. Dữ liệu hồng ngoại của kính Spitzer gợi ý có hai cánh tay chính và hai cánh tay phụ. Các bản đồ dựa trên sao trẻ và khí lại nghiêng về bốn cánh tay. Câu trả lời phần nào phụ thuộc vào việc ta đếm loại thiên thể nào.\n\nChuyển động còn hé lộ một điều lạ hơn. Nếu chỉ có vật chất nhìn thấy được, các ngôi sao ở xa trung tâm phải chuyển động chậm hơn những ngôi sao ở gần. Nhưng không phải vậy, tốc độ của chúng gần như ngang nhau. Cách giải thích thường gặp là có một quầng vật chất tối khổng lồ, chiếm phần lớn khối lượng thiên hà. Đến nay chưa ai xác định được nó gồm những gì.\n\nVùng trung tâm thì được hiểu rõ hơn. Trong nhiều năm, các nhà thiên văn theo dõi những ngôi sao lao vun vút quanh một điểm vô hình tên là Sagittarius A*. Năm 2022, dự án Kính thiên văn Chân trời Sự kiện công bố hình ảnh vòng sáng bao quanh điểm ấy, cách chúng ta khoảng 27.000 năm ánh sáng. Hình ảnh này xác nhận ở đó có một lỗ đen nặng chừng bốn triệu lần Mặt Trời.\n\nThiên hà của chúng ta cũng từng lớn lên bằng cách nuốt các thiên hà khác. Mô hình máy tính và thành phần hóa học của các ngôi sao cho thấy thuở ban đầu nó đã sáp nhập với những thiên hà nhỏ hơn, nhưng mười tỉ năm trở lại đây dường như yên bình hơn bình thường.\n\nCòn tương lai thì sao? Suốt một thời gian dài, người ta coi vụ va chạm với thiên hà Andromeda (Tiên Nữ) sau bốn hoặc năm tỉ năm nữa là chắc chắn. Năm 2025, nhóm của Till Sawala kết hợp các phép đo mới hơn của Hubble và Gaia rồi chạy 100.000 mô phỏng. Kết quả là khả năng hai thiên hà sáp nhập trong vòng mười tỉ năm chỉ khoảng 50%. Lực hút của Đám mây Magellan Lớn, một thiên hà nhỏ đi kèm, khiến khả năng sượt qua nhau tăng lên. Mà dù có va chạm, các ngôi sao cách nhau xa đến mức rất ít ngôi thực sự chạm vào nhau."
+    }
+  },
+  "didYouKnow": {
+    "en": "The Milky Way has many names. In Vietnamese it is Ngân Hà, the Silver River. In Japan, people call it the River of Heaven.",
+    "vi": "Dải Ngân Hà có rất nhiều tên. \"Ngân Hà\" nghĩa là sông bạc. Trong tiếng Anh, nó là \"Milky Way\", tức con đường sữa. Còn người Nhật gọi nó là sông trên trời."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "galaxy",
+        "vi": "thiên hà"
+      },
+      "meaning": {
+        "en": "A giant group of stars, gas and dust held together by gravity.",
+        "vi": "Tập hợp khổng lồ gồm sao, khí và bụi được lực hấp dẫn giữ lại với nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "light-year",
+        "vi": "năm ánh sáng"
+      },
+      "meaning": {
+        "en": "How far light travels in one year, about 9.5 trillion kilometres.",
+        "vi": "Quãng đường ánh sáng đi được trong một năm, khoảng 9.500 tỉ kilômét."
+      }
+    },
+    {
+      "term": {
+        "en": "black hole",
+        "vi": "lỗ đen"
+      },
+      "meaning": {
+        "en": "A place where gravity is so strong that even light cannot get out.",
+        "vi": "Nơi có lực hấp dẫn mạnh đến mức ánh sáng cũng không thoát ra được."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes the pale band in the sky?",
+        "vi": "Dải sáng mờ trên bầu trời là do đâu?"
+      },
+      "choices": [
+        {
+          "en": "The light of very many stars",
+          "vi": "Ánh sáng của vô vàn ngôi sao"
+        },
+        {
+          "en": "Thin clouds near the ground",
+          "vi": "Những đám mây mỏng gần mặt đất"
+        },
+        {
+          "en": "Smoke from rockets",
+          "vi": "Khói của tên lửa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Each star is too faint and far away to see alone, but together they glow.",
+        "vi": "Từng ngôi sao thì quá mờ và quá xa để nhìn riêng, nhưng hợp lại thì chúng tỏa sáng."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the Vietnamese name Ngân Hà mean?",
+        "vi": "Cái tên \"Ngân Hà\" nghĩa là gì?"
+      },
+      "choices": [
+        {
+          "en": "Milk Road",
+          "vi": "Con đường sữa"
+        },
+        {
+          "en": "Silver River",
+          "vi": "Sông bạc"
+        },
+        {
+          "en": "Star Mountain",
+          "vi": "Núi sao"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The band of light looks a bit like a shining river flowing across the night.",
+        "vi": "Dải sáng ấy trông giống như một dòng sông lấp lánh chảy qua bầu trời đêm."
+      }
+    }
+  ],
+  "related": [
+    "how-big-is-space",
+    "time-near-black-holes",
+    "why-stars-twinkle",
+    "what-is-the-big-bang"
+  ],
+  "sources": [
+    {
+      "title": "NASA Imagine the Universe: The Milky Way Galaxy",
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html"
+    },
+    {
+      "title": "NASA Space Place: What Is a Galaxy?",
+      "url": "https://spaceplace.nasa.gov/galaxy/en/"
+    },
+    {
+      "title": "NASA Science: The Milky Way's arms",
+      "url": "https://science.nasa.gov/resource/the-milky-way-galaxy/"
+    },
+    {
+      "title": "ESO: First image of the black hole at the heart of our galaxy",
+      "url": "https://www.eso.org/public/news/eso2208/"
+    },
+    {
+      "title": "ESA/Hubble: Will the Milky Way and Andromeda collide?",
+      "url": "https://esahubble.org/news/heic2508/"
+    },
+    {
+      "title": "ESO: The Milky Way panorama",
+      "url": "https://www.eso.org/public/images/eso0932a/"
+    },
+    {
+      "title": "Wikipedia: Milky Way",
+      "url": "https://en.wikipedia.org/wiki/Milky_Way"
+    }
+  ]
+}
