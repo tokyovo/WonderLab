@@ -1,0 +1,184 @@
+{
+  "slug": "how-ultrasound-sees-babies",
+  "category": "science",
+  "color": "berry",
+  "icon": "👶",
+  "title": {
+    "en": "How Does Ultrasound See a Baby?",
+    "vi": "Siêu âm nhìn thấy em bé thế nào?"
+  },
+  "hook": {
+    "en": "The first picture of a baby can be made of sound!",
+    "vi": "Bức hình đầu tiên của một em bé có thể được tạo ra từ âm thanh!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of an ultrasound picture: a baby lies on its back in the dark womb, knees bent, one hand raised as if waving",
+      "vi": "Hình vẽ ảnh siêu âm: em bé nằm ngửa trong bụng mẹ, co đầu gối, một tay giơ lên như đang vẫy chào"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Why does the helper put gel on the mother's tummy?",
+      "vi": "Vì sao cô chú siêu âm bôi gel lên bụng mẹ?"
+    },
+    "choices": [
+      {
+        "en": "To make the skin smell nice",
+        "vi": "Để da có mùi thơm"
+      },
+      {
+        "en": "To keep the baby warm",
+        "vi": "Để giữ ấm cho em bé"
+      },
+      {
+        "en": "To let the sound get in",
+        "vi": "Để âm thanh vào được"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Air would stop the sound. The gel fills the little gaps, so the sound slips into the body.",
+      "vi": "Không khí sẽ chặn âm thanh. Gel lấp đầy các khe nhỏ, nhờ vậy âm thanh đi vào cơ thể."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Shout at a big wall, and your voice comes back. That is an echo! An ultrasound machine makes pictures out of echoes.\n\nA helper puts cool gel on the mother's tummy and slides a small tool over it. The tool sends out sound that is far too high for us to hear. The sound bounces off the baby and comes back. A computer turns the echoes into a picture.\n\nNow everybody can see the baby on a screen. Sometimes it even moves its arms! It does not hurt the mother.",
+      "explorer": "Humans hear sounds of up to about 20,000 vibrations a second. Anything higher is called ultrasound. Dogs, cats and bats can hear some of it. The machines in a hospital use sound of millions of vibrations a second.\n\nThe tool on the skin is called a probe. It contains crystals that quiver when electricity reaches them, and that makes the sound. It works the other way round, too: when an echo makes the crystals quiver, they produce electricity. So the probe is mouth and ear in one.\n\nThe computer measures how long each echo takes. A quick echo comes from something near, a late one from something deep. Thousands of echoes make one picture.\n\nBritain's health service says that scans are painless and that there are no known risks for mother or baby. Doctors see how big the baby is, and whether there are two!",
+      "adult": "Sound travels through the body at about 1,540 meters a second. An echo from ten centimeters deep is back after roughly 0.13 thousandths of a second. That is why ultrasound can show movement: a beating heart, or a baby that turns over.\n\nFluid sends back almost no echo and looks black. Bone reflects strongly and looks bright. Air is an obstacle, so healthy lungs are hard to examine, and without gel hardly anything would get through the skin.\n\nIn England, pregnant women are offered at least two scans, one at 11 to 14 weeks and another at 18 to 21 weeks. The first helps to estimate the day of birth, and the second checks how the body is developing. The health service there says there are no known risks, but also reminds parents that a scan is their choice, because it can bring news that they must think about.\n\nExperts do advise against scans just for fun, such as souvenir videos. No harm has been proven, but ultrasound does put some energy into the body, so it should have a medical reason.\n\nAnd it is not just for babies. Doctors look at hearts, kidneys, muscles and joints with it. Using the change in pitch of the echoes, they can even see how fast blood is flowing, and in which direction. It is the same effect that makes a passing siren drop in tone.",
+      "deep_dive": "Ultrasound came to medicine by way of the factory. In 1940 the American physicist Floyd Firestone built a device that found cracks inside metal by means of echoes. Several researchers then tried similar ideas on people. In Austria, Karl Dussik attempted to picture the brain. In Sweden in 1953, Inge Edler and Hellmuth Hertz recorded the movements of a heart with a device borrowed from a shipbuilder.\n\nIn Glasgow the obstetrician Ian Donald heard about such devices from the husband of a patient, who worked for a maker of boilers. In July 1955 he drove to the plant with samples of tissue. The echoes from a fluid-filled cyst and from solid tissue looked clearly different. With the engineer Tom Brown and the doctor John MacVicar, he went on to build a scanner. In June 1958 the three described their results in the medical journal The Lancet. The article contained the first published ultrasound picture of an unborn baby.\n\nA modern probe holds a whole row of tiny elements. If they fire with small delays, their waves add up in a chosen direction. In this way the beam can be steered and focused without anything moving. For the picture, the computer assumes that sound travels equally fast everywhere. That is not quite true, because it moves at different speeds in fat, muscle and bone, so the images are slightly blurred and shifted.\n\nThere is also a trade-off. Higher frequencies show finer details but do not reach as deep. For a tendon just under the skin, a high frequency is chosen. For organs far inside, a lower one is better.\n\nFrom many flat slices side by side, a computer can assemble a three-dimensional picture. When it moves as well, time counts as the fourth dimension, and people speak of 4D ultrasound. The face that appears there looks like a photograph, yet no light was involved at any point."
+    },
+    "vi": {
+      "kids": "Hãy hét vào một bức tường lớn, tiếng của bạn sẽ dội lại. Đó là tiếng vang! Máy siêu âm tạo ra hình từ những tiếng vang.\n\nCô chú siêu âm bôi gel mát lên bụng mẹ rồi lướt một dụng cụ nhỏ trên đó. Dụng cụ phát ra âm thanh cao đến mức ta không nghe được. Âm thanh chạm vào em bé rồi dội lại. Máy tính biến những tiếng vang ấy thành hình.\n\nGiờ thì mọi người thấy em bé trên màn hình. Có lúc em còn cử động tay nữa! Mẹ không hề bị đau.",
+      "explorer": "Con người nghe được âm thanh đến khoảng 20.000 dao động mỗi giây. Cao hơn mức ấy gọi là siêu âm. Chó, mèo và dơi nghe được một phần. Máy ở bệnh viện dùng âm thanh có hàng triệu dao động mỗi giây.\n\nDụng cụ đặt trên da gọi là đầu dò. Trong đó có những tinh thể rung lên khi có điện, và thế là tạo ra âm thanh. Chiều ngược lại cũng được: khi tiếng vang làm tinh thể rung, chúng sinh ra điện. Vậy đầu dò vừa là miệng vừa là tai.\n\nMáy tính đo xem mỗi tiếng vang mất bao lâu. Tiếng vang về nhanh là từ vật ở gần, về muộn là từ vật ở sâu. Hàng nghìn tiếng vang tạo thành một bức hình.\n\nCơ quan y tế Anh cho biết siêu âm không đau, và chưa thấy nguy cơ nào cho mẹ hay em bé. Bác sĩ xem được em bé lớn chừng nào, và có phải là hai em không!",
+      "adult": "Âm thanh truyền trong cơ thể với tốc độ khoảng 1.540 mét mỗi giây. Tiếng vang từ độ sâu mười xentimét quay về sau chừng 0,13 phần nghìn giây. Vì thế siêu âm cho thấy được chuyển động: một trái tim đang đập, hay một em bé đang trở mình.\n\nChất lỏng hầu như không dội lại âm thanh nên trông đen. Xương phản xạ mạnh nên trông sáng. Không khí là vật cản, vì vậy phổi khỏe mạnh rất khó khám bằng siêu âm, và nếu không có gel thì hầu như chẳng có gì lọt qua da.\n\nỞ Anh, phụ nữ mang thai được mời siêu âm ít nhất hai lần, một lần ở tuần 11 đến 14 và một lần ở tuần 18 đến 21. Lần đầu giúp ước tính ngày sinh, lần sau kiểm tra cơ thể em bé phát triển ra sao. Cơ quan y tế ở đó cho biết chưa thấy nguy cơ nào, nhưng cũng nhắc cha mẹ rằng siêu âm là lựa chọn của họ, vì nó có thể mang đến những tin khiến họ phải suy nghĩ.\n\nCác chuyên gia khuyên không nên siêu âm chỉ để cho vui, chẳng hạn để quay phim làm kỉ niệm. Chưa có tác hại nào được chứng minh, nhưng siêu âm vẫn đưa một ít năng lượng vào cơ thể, nên cần có lí do y tế.\n\nSiêu âm cũng không chỉ dành cho em bé. Bác sĩ dùng nó để xem tim, thận, cơ và khớp. Nhờ sự thay đổi độ cao của tiếng vang, họ còn thấy được máu chảy nhanh chừng nào và theo hướng nào. Đó cũng là hiệu ứng khiến tiếng còi xe trầm xuống khi xe chạy qua ta.",
+      "deep_dive": "Siêu âm đến với y học qua con đường nhà máy. Năm 1940, nhà vật lí Mỹ Floyd Firestone chế tạo một thiết bị dùng tiếng vang để tìm vết nứt bên trong kim loại. Sau đó, một số nhà nghiên cứu thử những ý tưởng tương tự trên người. Ở Áo, Karl Dussik tìm cách chụp hình não. Ở Thụy Điển năm 1953, Inge Edler và Hellmuth Hertz ghi lại chuyển động của tim bằng một thiết bị mượn của hãng đóng tàu.\n\nỞ Glasgow, bác sĩ sản khoa Ian Donald biết đến loại thiết bị này qua chồng của một bệnh nhân, làm việc cho hãng sản xuất nồi hơi. Tháng 7 năm 1955, ông lái xe đến nhà máy, mang theo các mẫu mô. Tiếng vang từ u nang chứa dịch và từ mô đặc trông khác nhau rõ rệt. Cùng kĩ sư Tom Brown và bác sĩ John MacVicar, ông tiếp tục chế tạo một máy quét. Tháng 6 năm 1958, ba người trình bày kết quả trên tạp chí y khoa The Lancet. Bài báo có bức hình siêu âm đầu tiên được công bố của một em bé chưa chào đời.\n\nĐầu dò hiện đại chứa cả một hàng phần tử tí hon. Nếu chúng phát lệch nhau một chút về thời gian, các sóng sẽ cộng lại theo hướng đã chọn. Nhờ vậy, chùm siêu âm được lái và hội tụ mà không có bộ phận nào phải di chuyển. Để dựng hình, máy tính giả định rằng âm thanh truyền nhanh như nhau ở mọi nơi. Điều đó không hoàn toàn đúng, vì tốc độ của nó trong mỡ, cơ và xương khác nhau, nên hình hơi nhòe và hơi lệch.\n\nỞ đây cũng phải đánh đổi. Tần số cao cho thấy chi tiết nhỏ hơn nhưng không vào sâu được. Với một sợi gân ngay dưới da, người ta chọn tần số cao. Với những cơ quan nằm sâu bên trong, tần số thấp hơn sẽ tốt hơn.\n\nTừ nhiều lát phẳng nằm cạnh nhau, máy tính ghép được thành hình ba chiều. Khi hình ấy còn chuyển động, thời gian được tính là chiều thứ tư, và người ta gọi là siêu âm 4D. Khuôn mặt hiện ra trông như một bức ảnh chụp, vậy mà từ đầu đến cuối chẳng có chút ánh sáng nào tham gia."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first machines of this kind did not look for babies. They looked for cracks inside metal!",
+    "vi": "Những chiếc máy đầu tiên thuộc loại này không tìm em bé. Chúng tìm vết nứt bên trong kim loại!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "echo",
+        "vi": "tiếng vang"
+      },
+      "meaning": {
+        "en": "A sound that bounces off something and comes back to you.",
+        "vi": "Âm thanh chạm vào vật gì đó rồi dội lại chỗ bạn."
+      }
+    },
+    {
+      "term": {
+        "en": "ultrasound",
+        "vi": "siêu âm"
+      },
+      "meaning": {
+        "en": "Sound that is too high for people to hear.",
+        "vi": "Âm thanh cao đến mức con người không nghe được."
+      }
+    },
+    {
+      "term": {
+        "en": "probe",
+        "vi": "đầu dò"
+      },
+      "meaning": {
+        "en": "The small tool that sends out the sound and listens for the echo.",
+        "vi": "Dụng cụ nhỏ phát ra âm thanh và lắng nghe tiếng vang."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the machine make its picture from?",
+        "vi": "Máy tạo ra hình từ thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "Bright light",
+          "vi": "Ánh sáng chói"
+        },
+        {
+          "en": "Echoes",
+          "vi": "Tiếng vang"
+        },
+        {
+          "en": "Tiny cameras",
+          "vi": "Máy ảnh tí hon"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Sound bounces off the baby, and a computer turns the echoes into a picture.",
+        "vi": "Âm thanh chạm vào em bé rồi dội lại, và máy tính biến tiếng vang thành hình."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the first machines of this kind look for?",
+        "vi": "Những chiếc máy đầu tiên thuộc loại này tìm gì?"
+      },
+      "choices": [
+        {
+          "en": "Cracks in metal",
+          "vi": "Vết nứt trong kim loại"
+        },
+        {
+          "en": "Treasure under the sea",
+          "vi": "Kho báu dưới đáy biển"
+        },
+        {
+          "en": "Lost pets",
+          "vi": "Thú cưng đi lạc"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Sound echoes from a crack too. Later, doctors borrowed the idea.",
+        "vi": "Âm thanh cũng dội lại từ vết nứt. Về sau các bác sĩ mượn ý tưởng này."
+      }
+    }
+  ],
+  "related": [
+    "how-x-rays-see-inside",
+    "how-mri-sees-inside",
+    "how-whales-talk",
+    "how-your-heart-works"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Ultrasound scans in pregnancy",
+      "url": "https://www.nhs.uk/pregnancy/your-pregnancy-care/ultrasound-scans/"
+    },
+    {
+      "title": "NIBIB: Ultrasound",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/ultrasound"
+    },
+    {
+      "title": "Wikipedia: Medical ultrasound",
+      "url": "https://en.wikipedia.org/wiki/Medical_ultrasound"
+    },
+    {
+      "title": "Wikipedia: Ian Donald",
+      "url": "https://en.wikipedia.org/wiki/Ian_Donald"
+    },
+    {
+      "title": "Wikipedia: Ultrasound",
+      "url": "https://en.wikipedia.org/wiki/Ultrasound"
+    },
+    {
+      "title": "Wikipedia: Obstetric ultrasonography",
+      "url": "https://en.wikipedia.org/wiki/Obstetric_ultrasonography"
+    },
+    {
+      "title": "Wikipedia: 3D ultrasound",
+      "url": "https://en.wikipedia.org/wiki/3D_ultrasound"
+    }
+  ]
+}
