@@ -71,11 +71,24 @@ export function Icon({ name, size = 24, tone = "ink", filled = false }: { name: 
 }
 
 const STARS = [0, 1, 2] as const;
+// Smaller than this, only the dark outline would be seen.
+const GOLD_FROM = 24;
+
+// One star to win, in gold once it is won.
+export function GoldStar({ won, size }: { won: boolean; size: number }) {
+  const { star, sun } = useApp().theme.palette;
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
+      <Path d={LINES.star} fill={won ? sun : "none"} stroke={star} strokeWidth={2.2} strokeLinejoin="round" />
+    </Svg>
+  );
+}
 
 // Three stars in one drawing. A star not won yet is an outline, so the count
-// does not depend on color.
+// does not depend on color. Big stars are gold inside the same dark outline.
 export function StarRow({ stars, size }: { stars: number; size: number }) {
-  const { star } = useApp().theme.palette;
+  const { star, sun } = useApp().theme.palette;
+  const won = size < GOLD_FROM ? star : sun;
   return (
     <Svg width={size * 3} height={size} viewBox="0 0 72 24" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
       {STARS.map((at) => (
@@ -83,7 +96,7 @@ export function StarRow({ stars, size }: { stars: number; size: number }) {
           key={at}
           d={LINES.star}
           transform={`translate(${at * 24} 0)`}
-          fill={at < stars ? star : "none"}
+          fill={at < stars ? won : "none"}
           stroke={star}
           strokeWidth={2.2}
           strokeLinejoin="round"
