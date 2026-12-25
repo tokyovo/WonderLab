@@ -1,0 +1,191 @@
+{
+  "slug": "why-chili-feels-hot",
+  "category": "science",
+  "color": "ember",
+  "icon": "🌶️",
+  "title": {
+    "en": "Why chili feels hot",
+    "vi": "Vì sao ăn ớt thấy nóng rát?"
+  },
+  "hook": {
+    "en": "A chili straight from the fridge can still set your mouth on fire. It is a trick.",
+    "vi": "Quả ớt vừa lấy từ tủ lạnh vẫn làm miệng bạn như bốc lửa. Đó là một cú lừa."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Ripe red chilies and one green chili hanging on a chili plant in the sun",
+      "vi": "Những quả ớt chín đỏ và một quả ớt xanh trên cây ớt dưới nắng"
+    },
+    "credit": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shan_Hills,_Myanmar,_Red_chili_pepper_plant.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Which animal can eat wild chilies and hardly feel the burn?",
+      "vi": "Con vật nào ăn ớt dại mà gần như không thấy cay?"
+    },
+    "choices": [
+      {
+        "en": "A mouse",
+        "vi": "Chuột"
+      },
+      {
+        "en": "A dog",
+        "vi": "Chó"
+      },
+      {
+        "en": "A bird",
+        "vi": "Chim"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The heat sensors of birds hardly react to chili. Birds swallow the seeds whole and spread them, so the plant wins too.",
+      "vi": "Cảm biến nóng của chim hầu như không phản ứng với ớt. Chim nuốt cả hạt rồi mang đi khắp nơi, nên cây ớt cũng có lợi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You bite a chili. Ow, hot! But the chili is not hot at all. It may even come straight from the fridge.\n\nYour mouth has tiny alarms that warn you about burning things, like soup that is too hot. Chili has something in it that sets off the very same alarms. So your brain shouts, \"Fire!\" when there is no fire.\n\nBirds hardly notice chili. They eat the fruit, fly away and drop the seeds in new places. That is just what the plant needs!\n\nToo spicy? Milk helps more than water.",
+      "explorer": "The trickster in chili is called capsaicin (say cap-SAY-uh-sin). In your mouth and skin there are nerve endings with special sensors. Their job is to switch on when something is dangerously hot. Capsaicin fits the same sensors and switches them on too. Your brain cannot tell the difference, so it feels a burn, although your mouth is no warmer than before.\n\nWhy would a plant do that? Mice and other mammals chew seeds to bits, so the plant does better without them. Birds swallow the seeds whole and carry them far away. In Arizona, scientists filmed wild chili plants. Birds came to eat, while the local mice and rats stayed away.\n\nCapsaicin does not mix well with water, so a glass of water is little help. When scientists compared drinks, milk was one of the best.",
+      "adult": "Hot is the right word for chili, at least as far as your nerves are concerned. The sensor behind the feeling is a protein called TRPV1. It sits in nerve endings and responds to painful heat. Capsaicin, the active substance in chili, opens it as well. The message sent to the brain is the same, so a cool chili can feel like a burn.\n\nIn the 1990s David Julius and colleagues at the University of California, San Francisco, used capsaicin to track the sensor down. They tested huge numbers of DNA pieces from nerve cells until they found the one that made other cells react to chili. Julius shared a Nobel Prize for this work in 2021.\n\nWhat about putting out the fire? At Penn State, 72 volunteers sipped a spicy drink and then tried different beverages. Milk and a sweet cherry-flavored drink helped most. Skim milk did as well as whole milk, so fat is probably not the secret. The researchers suspect milk protein.\n\nOne kitchen myth is that the seeds are the hottest part. In fact the pale tissue that holds the seeds makes most of the capsaicin. And if you cut chilies, wash your hands before you touch your eyes.",
+      "deep_dive": "TRPV1 is an ion channel, a protein gate in the membrane of a nerve cell. When the gate opens, charged particles such as calcium flow in, and the nerve fires. Painful heat opens it. Capsaicin opens it by attaching to the protein. Acid makes it easier to open: in laboratory tests, moderately acidic conditions set it off even at room temperature. One small gate therefore collects several kinds of warning.\n\nBirds have the gate too, and theirs also reacts to heat. But capsaicin barely affects it. In 2002 Sven-Eric Jordt and David Julius moved one section of the rat protein into the chicken version, and the chicken version became sensitive to capsaicin. A small change in a protein can separate an animal that suffers from one that calmly eats the fruit.\n\nThis fits an idea called directed deterrence: a plant may gain by driving off the wrong animals while still welcoming the right ones. Joshua Tewksbury and Gary Nabhan tested it in Arizona. Seeds eaten by birds could still sprout. Seeds eaten by packrats and mice did not.\n\nThe story is not finished, though. Capsaicin also slows down fungi that attack the fruit, so animals may be only part of the reason why it evolved. And birds may not be completely immune. In feeder experiments that had not yet been formally published when they were reported, wild birds began to avoid seeds at extreme strengths, far above most wild chilies. Other scientists pointed out that smell or something else in the coating might explain it.\n\nHumans are the odd ones out. We feel the alarm, know that it is false, and ask for more."
+    },
+    "vi": {
+      "kids": "Bạn cắn một miếng ớt. Ui, nóng quá! Nhưng quả ớt có nóng chút nào đâu. Có khi nó vừa được lấy từ tủ lạnh ra.\n\nTrong miệng bạn có những chiếc chuông báo động tí hon. Chúng reo lên khi gặp thứ dễ gây bỏng, như bát canh quá nóng. Trong ớt có một chất làm reo đúng những chiếc chuông ấy. Thế là não hét lên: \"Cháy!\", dù chẳng có lửa.\n\nChim thì gần như không thấy cay. Chúng ăn quả, bay đi rồi thả hạt ở nơi mới. Cây ớt chỉ mong có thế!\n\nCay quá à? Uống sữa đỡ hơn uống nước đấy.",
+      "explorer": "Thủ phạm trong quả ớt tên là capsaicin (đọc là cáp-xây-xin). Trong miệng và da bạn có những đầu dây thần kinh mang cảm biến đặc biệt. Nhiệm vụ của chúng là bật lên khi có thứ gì nóng đến mức nguy hiểm. Capsaicin khớp đúng vào cảm biến ấy và cũng làm nó bật lên. Não không phân biệt được, nên bạn thấy bỏng rát, dù miệng chẳng nóng hơn chút nào.\n\nCây ớt làm vậy để làm gì? Chuột và nhiều loài thú nhai nát hạt, nên cây tránh được chúng thì càng tốt. Chim lại nuốt cả hạt rồi mang đi thật xa. Ở bang Arizona của Mỹ, các nhà khoa học đã đặt máy quay bên những cây ớt dại. Chim đến ăn, còn chuột trong vùng thì tránh xa.\n\nCapsaicin khó hòa vào nước, nên uống nước chẳng đỡ mấy. Khi các nhà khoa học so sánh nhiều loại đồ uống, sữa là một trong những thứ giúp đỡ cay nhất.",
+      "adult": "Người Việt gọi ớt là \"cay\", còn tiếng Anh dùng luôn chữ \"hot\", nghĩa là nóng. Xét theo cách dây thần kinh làm việc, chữ \"nóng\" cũng rất đúng. Cảm biến tạo ra cảm giác này là một protein tên TRPV1. Nó nằm ở đầu dây thần kinh và phản ứng với cái nóng gây đau. Capsaicin, hoạt chất trong ớt, cũng mở được nó. Tín hiệu gửi lên não giống nhau, nên một quả ớt mát lạnh vẫn có thể cho cảm giác như bị bỏng.\n\nVào những năm 1990, David Julius cùng cộng sự ở Đại học California tại San Francisco đã dùng capsaicin để lần ra cảm biến ấy. Họ thử vô số đoạn DNA lấy từ tế bào thần kinh, cho đến khi tìm được đoạn khiến các tế bào khác cũng phản ứng với ớt. Nhờ công trình này, Julius là một trong hai người nhận giải Nobel năm 2021.\n\nVậy làm sao để đỡ cay? Tại Đại học bang Pennsylvania, 72 tình nguyện viên uống một thứ nước cay rồi thử các loại đồ uống khác nhau. Sữa và một loại nước ngọt vị anh đào giúp nhiều nhất. Sữa tách béo cũng hiệu quả như sữa nguyên kem, nên bí quyết có lẽ không nằm ở chất béo. Nhóm nghiên cứu ngờ rằng đó là nhờ protein trong sữa.\n\nNhiều người tin hạt là phần cay nhất. Thật ra, phần cùi trắng giữ hạt mới là nơi tạo ra nhiều capsaicin nhất. Và nếu vừa thái ớt, bạn nhớ rửa tay trước khi chạm vào mắt.",
+      "deep_dive": "TRPV1 là một kênh ion, tức một chiếc cổng bằng protein trên màng tế bào thần kinh. Khi cổng mở, các hạt mang điện như ion canxi tràn vào, và dây thần kinh phát tín hiệu. Cái nóng gây đau làm cổng mở. Capsaicin gắn vào protein và cũng làm cổng mở. Axit thì khiến cổng dễ mở hơn: trong phòng thí nghiệm, môi trường hơi axit đủ để kích hoạt nó ngay ở nhiệt độ phòng. Như vậy, một chiếc cổng nhỏ gom nhiều loại cảnh báo về một mối.\n\nChim cũng có chiếc cổng ấy, và cổng của chim cũng phản ứng với nhiệt. Nhưng capsaicin hầu như không tác động được. Năm 2002, Sven-Eric Jordt và David Julius ghép một đoạn protein của chuột cống vào protein của gà, và thế là protein của gà trở nên nhạy với capsaicin. Chỉ một thay đổi nhỏ trong protein đủ tạo ra khác biệt giữa con vật phải xuýt xoa và con vật thản nhiên ăn quả.\n\nĐiều này khớp với một giả thuyết: cây có lợi khi xua được những con vật \"không phù hợp\" mà vẫn mời gọi được những con vật \"phù hợp\". Joshua Tewksbury và Gary Nabhan đã kiểm tra ý tưởng ấy ở Arizona. Hạt do chim ăn vào vẫn nảy mầm được. Hạt do chuột ăn thì không.\n\nNhưng câu chuyện chưa kết thúc. Capsaicin còn kìm hãm các loại nấm tấn công quả ớt, nên động vật có thể chỉ là một phần lý do khiến chất này xuất hiện trong quá trình tiến hóa. Chim có lẽ cũng không hoàn toàn miễn nhiễm. Trong một thí nghiệm với máng ăn, chim hoang dã bắt đầu tránh những hạt có độ cay cực cao, vượt xa hầu hết các loại ớt dại. Khi được báo chí nhắc tới, kết quả này chưa được công bố chính thức. Một số nhà khoa học khác lưu ý rằng nguyên nhân có thể là mùi hay một chất nào đó trong lớp bột phủ ngoài hạt.\n\nLạ nhất có lẽ là con người. Ta nghe thấy tiếng chuông báo động, biết là báo động giả, rồi lại xin thêm một miếng."
+    }
+  },
+  "didYouKnow": {
+    "en": "All chilies first came from the Americas. They reached Asia only about 500 years ago, probably on the ships of traders. Before that, no one in Vietnam had ever tasted one!",
+    "vi": "Mọi loại ớt đều có gốc từ châu Mỹ. Ớt chỉ đến châu Á khoảng 500 năm trước, có lẽ theo tàu của các nhà buôn. Trước đó, ở Việt Nam chưa ai từng nếm ớt!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "capsaicin",
+        "vi": "capsaicin"
+      },
+      "meaning": {
+        "en": "The substance in chili that makes it feel burning hot.",
+        "vi": "Chất trong quả ớt khiến ta thấy cay nóng."
+      }
+    },
+    {
+      "term": {
+        "en": "nerve",
+        "vi": "dây thần kinh"
+      },
+      "meaning": {
+        "en": "A thread in the body that carries messages to the brain.",
+        "vi": "Sợi mảnh trong cơ thể, chuyển tín hiệu lên não."
+      }
+    },
+    {
+      "term": {
+        "en": "mammal",
+        "vi": "động vật có vú"
+      },
+      "meaning": {
+        "en": "An animal that feeds its babies milk, such as a mouse, a dog or a human.",
+        "vi": "Loài vật nuôi con bằng sữa, như chuột, chó và cả con người."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does chili make your mouth feel hot?",
+        "vi": "Vì sao ớt làm miệng bạn thấy nóng?"
+      },
+      "choices": [
+        {
+          "en": "It sets off your heat alarms",
+          "vi": "Nó làm reo chuông báo nóng trong miệng"
+        },
+        {
+          "en": "It is warmer than other fruit",
+          "vi": "Nó nóng hơn các loại quả khác"
+        },
+        {
+          "en": "It rubs your tongue like sand",
+          "vi": "Nó cọ vào lưỡi như cát"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Something in chili switches on the same sensors that warn you about burning hot food.",
+        "vi": "Một chất trong ớt làm bật đúng những cảm biến báo cho bạn biết thức ăn quá nóng."
+      }
+    },
+    {
+      "question": {
+        "en": "Where do all chilies first come from?",
+        "vi": "Mọi loại ớt có gốc từ đâu?"
+      },
+      "choices": [
+        {
+          "en": "Africa",
+          "vi": "Châu Phi"
+        },
+        {
+          "en": "The Americas",
+          "vi": "Châu Mỹ"
+        },
+        {
+          "en": "Asia",
+          "vi": "Châu Á"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Chilies grew only in the Americas until ships carried them around the world.",
+        "vi": "Ớt chỉ mọc ở châu Mỹ, cho đến khi những con tàu mang chúng đi khắp thế giới."
+      }
+    }
+  ],
+  "related": [
+    "why-metal-feels-cold",
+    "how-you-taste-food",
+    "why-onions-make-you-cry",
+    "how-seeds-travel"
+  ],
+  "sources": [
+    {
+      "title": "Nobel Prize 2021: Physiology or Medicine, press release",
+      "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
+    },
+    {
+      "title": "University of Florida: For peppers, hot is the spice of life",
+      "url": "https://archive.news.ufl.edu/articles/2001/07/for-peppers-hot-quite-literally-the-spice-of-life-uf-research-shows.html"
+    },
+    {
+      "title": "Penn State: Milk is the best drink to reduce burn from chili peppers",
+      "url": "https://www.psu.edu/news/research/story/milk-best-drink-reduce-burn-chili-peppers"
+    },
+    {
+      "title": "Jordt and Julius 2002, Cell: Sensitivity to hot chili peppers",
+      "url": "https://europepmc.org/article/MED/11853675"
+    },
+    {
+      "title": "Tominaga and others 1998, Neuron: The capsaicin receptor",
+      "url": "https://europepmc.org/article/MED/9768840"
+    },
+    {
+      "title": "Audubon: Seems like birds can taste spice after all",
+      "url": "https://www.audubon.org/magazine/hot-take-seems-birds-can-taste-spice-after-all"
+    },
+    {
+      "title": "Wikipedia: Capsaicin",
+      "url": "https://en.wikipedia.org/wiki/Capsaicin"
+    },
+    {
+      "title": "Wikipedia: Chili pepper",
+      "url": "https://en.wikipedia.org/wiki/Chili_pepper"
+    }
+  ]
+}

@@ -78,6 +78,8 @@ function Page({ discovery, picture }: { discovery: Discovery; picture: string | 
   const paragraphs = useMemo(() => body.split("\n\n"), [body]);
   const narration = useNarration(`${discovery.slug}:${locale}:${level}`, locale, paragraphs, narrationRate);
   const photo = discovery.picture.kind === "photo" ? discovery.picture : null;
+  // Our drawings explain how the thing works, which gives the guess away.
+  const covered = photo === null && guess === null;
 
   // The voice's controls are on the reading tab, so it stops when that goes.
   function show(next: Section) {
@@ -89,11 +91,13 @@ function Page({ discovery, picture }: { discovery: Discovery; picture: string | 
     <Screen testID="screen-discovery" edges={["bottom"]} scroll={scroll}>
       <Stack.Screen options={{ title: discovery.title[locale] }} />
       <View style={{ gap: SPACE.xs }}>
-        <Picture discovery={discovery} address={picture} world={world} />
+        <Picture discovery={discovery} address={picture} covered={covered} world={world} />
         <Txt size={13} tone="muted">
           {photo
             ? fill(t.discoveryPhoto, { credit: photo.credit, license: photo.license === "Public domain" ? t.publicDomain : photo.license })
-            : t.discoveryDrawing}
+            : covered
+              ? t.discoveryCovered
+              : t.discoveryDrawing}
         </Txt>
       </View>
       <View testID="discovery-header" style={{ gap: SPACE.sm }}>
@@ -162,17 +166,17 @@ function Page({ discovery, picture }: { discovery: Discovery; picture: string | 
 }
 
 // The Discovery's own icon holds the place until its picture is here.
-function Picture({ discovery, address, world }: { discovery: Discovery; address: string | null; world: World }) {
+function Picture({ discovery, address, covered, world }: { discovery: Discovery; address: string | null; covered: boolean; world: World }) {
   const { locale } = useApp();
   return (
     <View
       testID="discovery-picture"
       accessible
       accessibilityRole="image"
-      accessibilityLabel={discovery.picture.alt[locale]}
+      accessibilityLabel={covered ? UI[locale].discoveryCovered : discovery.picture.alt[locale]}
       style={{ width: "100%", aspectRatio: 1.5, borderRadius: RADIUS.md, overflow: "hidden", backgroundColor: world.soft, alignItems: "center", justifyContent: "center" }}
     >
-      {address === null ? (
+      {covered || address === null ? (
         <Emoji size={80}>{discovery.icon}</Emoji>
       ) : (
         <Image source={{ uri: address }} resizeMode="cover" style={{ width: "100%", height: "100%" }} accessible={false} />
