@@ -1,0 +1,182 @@
+{
+  "slug": "how-waterfalls-move-back",
+  "category": "nature",
+  "color": "sky",
+  "icon": "💦",
+  "title": {
+    "en": "How Waterfalls Walk Backward",
+    "vi": "Vì sao thác nước đi lùi?"
+  },
+  "hook": {
+    "en": "Niagara Falls is not where it used to be. It has moved about 11 kilometers!",
+    "vi": "Thác Niagara không còn ở chỗ cũ. Nó đã lùi khoảng 11 ki-lô-mét!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Niagara Falls from the air: a wide white curtain of water in a horseshoe shape, with a smaller waterfall and an island behind it",
+      "vi": "Thác Niagara nhìn từ trên cao: màn nước trắng rộng hình móng ngựa, phía sau là một hòn đảo và một thác nhỏ hơn"
+    },
+    "credit": "George Burns, U.S. National Archives",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_NIAGARA_FALLS_SHOWING_THE_AMERICAN_FALLS_(UPPER_LEFT)_AND_THE_CANADIAN_OR_HORSESHOE_FALLS-_(CENTER)_-_NARA_-_549473_02.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Niagara Falls is about 12,000 years old. Where was it when it began?",
+      "vi": "Thác Niagara khoảng 12.000 tuổi. Lúc mới sinh ra, nó nằm ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "About 11 km further down the river",
+        "vi": "Cách đây khoảng 11 km về phía hạ lưu"
+      },
+      {
+        "en": "Exactly where it is now",
+        "vi": "Đúng chỗ bây giờ"
+      },
+      {
+        "en": "On top of a volcano",
+        "vi": "Trên đỉnh một núi lửa"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Falling water keeps breaking the cliff, so the waterfall creeps back up the river.",
+      "vi": "Nước đổ làm vách đá vỡ dần, nên thác cứ lùi ngược dòng lên phía thượng lưu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A waterfall looks like it stays in one place. But many waterfalls move! They go backward, up the river.\n\nAt Niagara Falls in North America, the top rock is hard. The rock under it is soft. Splashing water wears away the soft rock first. Now the hard rock sticks out like a shelf with nothing under it.\n\nOne day, crash! A piece of the shelf breaks off. The edge of the waterfall is now a little further back.",
+      "explorer": "Niagara Falls lies between the United States and Canada. When it began, about 12,000 years ago, it was about 11 kilometers away from where it is today. Since then it has cut its way up the river and left a deep, narrow valley behind it.\n\nThe secret is in the layers of rock. On top is hard limestone and dolomite. Below it is shale, a soft rock made of old mud. Spray and swirling water wear the shale away. The hard layer loses its support, and big blocks fall.\n\nFor hundreds of years, the edge moved back by a meter or more each year. Now it is much slower. People send a lot of the river to power stations to make electricity, so less water hits the rock.\n\nThe edge changes its shape too. Sometimes it is a wide horseshoe, as it is now. In 1819 it had a sharp notch like the letter V.",
+      "adult": "Most of us think of a waterfall as a fixed place on the map. To a geologist, it is more like a slow traveler.\n\nNiagara Falls started about 12,000 years ago, when the ice of the last ice age melted back and water from the Great Lakes found a new path. It poured over a cliff near today's towns of Queenston and Lewiston. Since then the falls have retreated about 11 kilometers. The gorge below them is the track they left.\n\nThe rock explains how. A hard cap of limestone and dolomite lies on weaker shale. Water and spray eat into the shale until the cap hangs over empty space, cracks and drops. Frost and water in the cracks help to loosen the blocks.\n\nPeople have changed the speed. In the past, the edge moved back by about a meter or more a year. Today, half or more of the river can be sent to power stations, and estimates range from about 30 centimeters a year to only 10.\n\nIn 1969, engineers even switched off one part, the American Falls. They built a temporary dam, and from June to November they could study the bare riverbed, map the cracks and bolt weak rock in place. Then they let the river return.",
+      "deep_dive": "Retreat needs two things: rock that can fail, and enough power to carry the pieces away. Niagara shows both.\n\nThe Horseshoe Falls gets 80 to 90 percent of the water, and it has done most of the moving since an island split the river in two. The smaller American Falls has too little water to clear its fallen rock away. The blocks lie in a great heap at the bottom.\n\nThe shape of the edge matters too. When it bends into a wide horseshoe, the water is spread along a longer line and each part is hit less hard. When a sharp notch forms, the flow gathers there and cuts faster. Records of the edge since 1678 show Niagara changing between these shapes.\n\nEven the weak layer has its own habits. Tests on Rochester Shale, the rock under the cap, found that about ten rounds of wetting and drying were enough to make it crumble. That is why, when the American Falls were dry in 1969, engineers used sprinklers to keep the shale wet.\n\nHow do waterfalls start in the first place? The usual answers are outside causes. A fault lifts the land, a glacier deepens a valley, or a river meets a band of harder rock. In 2019, researchers reported another way. They ran water and gravel over a sloping bed of plastic foam that wears like rock. The bed was the same all through, yet it became bumpy, and steps formed. When gravel settled on one step, it shielded the floor there, while the next step down kept wearing deeper. In time the drop between them became a waterfall.\n\nThat matters because scientists sometimes use waterfalls to work out when the land rose or the climate changed. If some form by themselves, they could mislead. The team called its work a proof of concept, and said it is extremely hard to spot a self-made waterfall in nature. Niagara, with its hard cap and soft shale, already has a simpler explanation."
+    },
+    "vi": {
+      "kids": "Thác nước trông như lúc nào cũng đứng yên một chỗ. Nhưng nhiều thác biết đi đấy! Chúng đi lùi, ngược lên phía đầu sông.\n\nỞ thác Niagara, Bắc Mỹ, lớp đá trên cùng rất cứng. Lớp đá bên dưới thì mềm. Nước bắn tung tóe làm đá mềm mòn trước. Thế là lớp đá cứng chìa ra như cái kệ, bên dưới chẳng còn gì đỡ.\n\nRồi một ngày, rầm! Một mảng đá gãy xuống. Mép thác lùi lại thêm một chút.",
+      "explorer": "Thác Niagara nằm giữa hai nước Mỹ và Canada. Khi mới ra đời, khoảng 12.000 năm trước, nó ở cách chỗ bây giờ khoảng 11 ki-lô-mét. Từ đó, thác cứ khoét ngược dòng sông và để lại sau lưng một hẻm vực sâu và hẹp.\n\nBí mật nằm ở các lớp đá. Trên cùng là đá vôi và đá đôlômit rất cứng. Bên dưới là đá phiến sét, một loại đá mềm hình thành từ bùn cổ xưa. Nước xoáy và bụi nước làm đá phiến sét mòn dần. Lớp đá cứng mất chỗ dựa, và từng khối lớn rơi xuống.\n\nSuốt hàng trăm năm, mỗi năm mép thác lùi khoảng một mét hoặc hơn. Bây giờ nó lùi chậm hơn nhiều. Con người dẫn bớt nước sông sang nhà máy để làm ra điện, nên lượng nước đập vào đá ít đi.\n\nMép thác cũng thay hình đổi dạng. Có lúc nó cong như móng ngựa, giống bây giờ. Năm 1819, nó lại có một khe nhọn như chữ V.",
+      "adult": "Phần lớn chúng ta coi thác nước là một điểm cố định trên bản đồ. Với nhà địa chất, nó giống một lữ khách đi rất chậm.\n\nThác Niagara ra đời khoảng 12.000 năm trước, khi băng của kỷ băng hà cuối cùng tan và rút đi, còn nước từ Ngũ Đại Hồ tìm được lối chảy mới. Nước đổ qua một vách đá ở gần hai thị trấn Queenston và Lewiston ngày nay. Từ đó đến giờ, thác đã lùi khoảng 11 ki-lô-mét. Hẻm vực phía dưới chính là dấu chân mà nó để lại.\n\nCác lớp đá cho biết vì sao. Một lớp đá vôi và đôlômit cứng nằm đè lên đá phiến sét yếu hơn. Nước và bụi nước gặm dần vào đá phiến sét, đến khi lớp đá cứng nhô ra giữa khoảng không, nứt rồi rơi xuống. Băng giá và nước ngấm trong khe nứt cũng làm các khối đá lỏng ra.\n\nCon người đã làm thay đổi tốc độ ấy. Trước đây, mép thác lùi khoảng một mét hoặc hơn mỗi năm. Ngày nay, có lúc một nửa lượng nước sông hoặc nhiều hơn được đưa vào nhà máy thủy điện, và các ước tính chỉ còn từ khoảng 30 xuống đến 10 xăng-ti-mét mỗi năm.\n\nNăm 1969, các kỹ sư còn \"tắt\" hẳn một phần thác, gọi là thác Mỹ. Họ đắp một con đập tạm, và từ tháng 6 đến tháng 11 có thể khảo sát lòng sông đã cạn, vẽ bản đồ vết nứt và gia cố những chỗ đá yếu. Sau đó, họ cho dòng sông chảy trở lại.",
+      "deep_dive": "Muốn thác lùi, cần có hai điều: đá phải vỡ được, và nước phải đủ mạnh để dọn những mảnh vỡ. Niagara cho ta thấy cả hai.\n\nThác Móng Ngựa nhận 80 đến 90 phần trăm lượng nước, và từ khi một hòn đảo chia đôi dòng sông, đây là nơi lùi nhiều nhất. Thác Mỹ nhỏ hơn, không đủ nước để cuốn đá rơi đi. Các khối đá chất thành đống lớn dưới chân thác.\n\nHình dáng của mép thác cũng quan trọng. Khi mép uốn thành hình móng ngựa rộng, nước trải ra trên một đường dài hơn nên mỗi chỗ bị đập nhẹ hơn. Khi có một khe nhọn, dòng nước dồn vào đó và khoét nhanh hơn. Những ghi chép về mép thác từ năm 1678 đến nay cho thấy Niagara từng thay đổi giữa hai hình dáng này.\n\nNgay cả lớp đá yếu cũng có tính nết riêng. Thí nghiệm với đá phiến sét Rochester, lớp nằm dưới đá cứng, cho thấy chỉ cần khoảng mười lần ướt rồi khô là nó vụn ra. Vì thế, khi thác Mỹ cạn nước vào năm 1969, các kỹ sư phải dùng vòi phun để giữ cho lớp đá này luôn ướt.\n\nVậy lúc đầu thác nước sinh ra thế nào? Câu trả lời quen thuộc là do tác động từ bên ngoài. Đứt gãy nâng đất lên, sông băng khoét sâu thung lũng, hoặc dòng sông gặp một dải đá cứng hơn. Năm 2019, các nhà nghiên cứu công bố thêm một cách khác. Họ cho nước và sỏi chảy trên một máng dốc làm bằng nhựa xốp, thứ bị mài mòn giống như đá. Chỗ nào trong máng cũng cứng như nhau, vậy mà mặt đáy vẫn trở nên gồ ghề rồi tạo thành bậc. Khi sỏi lắng xuống một bậc, nó che chở cho đáy ở đó, còn bậc phía dưới vẫn cứ mòn sâu thêm. Dần dần, chỗ chênh giữa hai bậc trở thành thác.\n\nĐiều này đáng chú ý vì có lúc các nhà khoa học dựa vào thác nước để tính xem mặt đất nâng lên hay khí hậu thay đổi từ khi nào. Nếu có những thác tự sinh ra, kết quả có thể sai. Nhóm nghiên cứu nói đây mới chỉ là bằng chứng cho thấy ý tưởng khả thi, và rất khó nhận ra một thác nước tự hình thành ngoài thiên nhiên. Riêng Niagara, với lớp đá cứng nằm trên đá phiến sét mềm, thì đã có lời giải thích đơn giản hơn."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1969, engineers turned off part of Niagara Falls! A dam held the river back for months while they checked the rock.",
+    "vi": "Năm 1969, các kỹ sư đã \"tắt\" một phần thác Niagara! Một con đập chặn nước suốt mấy tháng để họ kiểm tra lớp đá."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "shale",
+        "vi": "đá phiến sét"
+      },
+      "meaning": {
+        "en": "A soft rock made of mud that was pressed hard long ago.",
+        "vi": "Loại đá mềm, hình thành từ bùn bị nén chặt từ rất lâu."
+      }
+    },
+    {
+      "term": {
+        "en": "gorge",
+        "vi": "hẻm vực"
+      },
+      "meaning": {
+        "en": "A deep, narrow valley with steep walls.",
+        "vi": "Thung lũng sâu và hẹp, hai bên vách dốc đứng."
+      }
+    },
+    {
+      "term": {
+        "en": "upstream",
+        "vi": "thượng lưu"
+      },
+      "meaning": {
+        "en": "Toward the place where a river starts.",
+        "vi": "Phía đầu nguồn, nơi dòng sông bắt đầu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "At Niagara Falls, which rock wears away first?",
+        "vi": "Ở thác Niagara, lớp đá nào mòn trước?"
+      },
+      "choices": [
+        {
+          "en": "The hard rock on top",
+          "vi": "Lớp đá cứng ở trên"
+        },
+        {
+          "en": "The soft rock below",
+          "vi": "Lớp đá mềm ở dưới"
+        },
+        {
+          "en": "Both at the same speed",
+          "vi": "Cả hai mòn nhanh như nhau"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Splashing water eats the soft rock, and then the hard shelf has nothing to hold it up.",
+        "vi": "Nước bắn làm mòn lớp đá mềm, rồi lớp đá cứng phía trên không còn gì đỡ."
+      }
+    },
+    {
+      "question": {
+        "en": "Which way does a waterfall like Niagara move?",
+        "vi": "Một thác nước như Niagara di chuyển về phía nào?"
+      },
+      "choices": [
+        {
+          "en": "Down toward the sea",
+          "vi": "Xuôi ra biển"
+        },
+        {
+          "en": "Sideways into the forest",
+          "vi": "Sang ngang vào rừng"
+        },
+        {
+          "en": "Back up the river",
+          "vi": "Ngược lên phía đầu sông"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Each time the edge breaks, the waterfall starts a little further up the river.",
+        "vi": "Mỗi lần mép đá gãy, thác lại bắt đầu ở một chỗ xa hơn về phía đầu sông."
+      }
+    }
+  ],
+  "related": [
+    "how-rivers-carve-canyons",
+    "how-ban-gioc-falls-formed",
+    "how-glaciers-move"
+  ],
+  "sources": [
+    {
+      "title": "International Joint Commission: Is Niagara Falls Moving?",
+      "url": "https://www.ijc.org/en/niagara-falls-moving"
+    },
+    {
+      "title": "U.S. Army Corps of Engineers: Buffalo District recalls the dewatering of the American Falls",
+      "url": "https://www.dvidshub.net/news/printable/326866"
+    },
+    {
+      "title": "Eos: Some Waterfalls May Be Self-Made",
+      "url": "https://eos.org/articles/some-waterfalls-may-be-self-made"
+    },
+    {
+      "title": "Niagara Falls Info: Erosion in the Niagara Region",
+      "url": "https://www.niagarafallsinfo.com/niagara-falls-history/niagara-falls-geology/niagara-geological-areas/erosion-in-the-niagara-region"
+    },
+    {
+      "title": "University of Nevada, Reno: New mechanism found for waterfall formation",
+      "url": "https://www.unr.edu/nevada-today/news/2019/waterfall-formation"
+    },
+    {
+      "title": "Wikipedia: Niagara Falls",
+      "url": "https://en.wikipedia.org/wiki/Niagara_Falls"
+    }
+  ]
+}
