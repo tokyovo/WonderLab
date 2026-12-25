@@ -1,0 +1,172 @@
+{
+  "slug": "what-is-the-oort-cloud",
+  "category": "space",
+  "color": "night",
+  "icon": "🫧",
+  "title": {
+    "en": "What is the Oort cloud?",
+    "vi": "Đám mây Oort là gì?"
+  },
+  "hook": {
+    "en": "Our Sun may sit inside a giant bubble of ice. No one has ever seen it.",
+    "vi": "Có lẽ Mặt Trời nằm trong một quả bong bóng băng khổng lồ mà chưa ai nhìn thấy."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing, not to scale: a huge round shell of icy specks surrounds the Sun and planets, and one comet falls inward",
+      "vi": "Hình vẽ, không theo tỉ lệ: một lớp vỏ tròn khổng lồ gồm các khối băng bao quanh Mặt Trời và các hành tinh, một sao chổi đang rơi vào trong"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Voyager 1 flies about 1.6 million kilometers every day. When will it reach the Oort cloud?",
+      "vi": "Tàu Voyager 1 bay khoảng 1,6 triệu kilômét mỗi ngày. Khi nào nó tới được đám mây Oort?"
+    },
+    "choices": [
+      {
+        "en": "In about 300 years",
+        "vi": "Khoảng 300 năm nữa"
+      },
+      {
+        "en": "Next month",
+        "vi": "Tháng sau"
+      },
+      {
+        "en": "It is there already",
+        "vi": "Nó đã tới rồi"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The cloud is so far away that even a fast spacecraft needs centuries to reach it, and maybe 30,000 years to come out the other side.",
+      "vi": "Đám mây này xa đến nỗi tàu bay nhanh cũng mất mấy trăm năm mới tới, và có thể 30.000 năm mới ra khỏi phía bên kia."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Imagine a giant bubble around the Sun and all its planets. The bubble is made of countless chunks of ice, far, far away in the dark. Scientists call it the Oort cloud.\n\nNobody has ever seen it! It is too far and too dim, even for our best telescopes.\n\nSo why do scientists think it is there? Sometimes a comet comes from very far away. These comets come from every side, above and below. That is a clue that a bubble is all around us.",
+      "explorer": "The spacecraft Voyager 1 has been flying since 1977. It covers about 1.6 million kilometers a day. Even so, it will need around 300 more years to reach the Oort cloud, and perhaps 30,000 years to pass through it.\n\nThe Oort cloud is thought to be a thick shell of icy objects surrounding the whole solar system. There may be hundreds of billions of them, or even trillions. Because they are small, dark and extremely distant, no telescope has ever caught one there.\n\nThe idea comes from detective work. In 1950, the Dutch astronomer Jan Oort studied comets that take thousands or millions of years to go around the Sun. The planets travel in a nearly flat disk, but these comets drop in from every direction. Oort reasoned that their home must surround us like a ball.\n\nEvery so often, something nudges one of the icy lumps, and it starts a long fall toward the Sun.",
+      "adult": "The largest part of the solar system is one that nobody has seen. Astronomers are fairly confident that the Oort cloud exists, but no object has ever been spotted while it was out there.\n\nThe evidence arrives as visitors. In 1950, Jan Oort looked at comets with extremely long orbits and noticed two things. They came from all parts of the sky, not only from the flat plane of the planets. And each trip past the Sun wears a comet down, so after billions of years there should be none left. Something had to be sending new ones. He proposed a huge, round store of frozen bodies.\n\nIts size is hard to picture. The inner edge may lie 2,000 to 5,000 times farther from the Sun than we are, and the outer edge perhaps as far as 100,000 times. Sunlight reaches Earth in eight minutes. It would take more than a year and a half to get to that outer limit.\n\nThe ice probably did not form there. It began among the young planets, whose gravity flung it outward. The pull of our galaxy then kept many of the pieces from falling straight back.\n\nOne traveler now on its way in is Comet Bernardinelli-Bernstein, whose solid heart is about 130 kilometers wide. It will be nearest the Sun in 2031, still farther out than Saturn, and it poses no danger to us.",
+      "deep_dive": "How do you map something you cannot see? With the Oort cloud, astronomers work backward from the comets that escape it.\n\nJan Oort did so in 1950, developing an idea that Ernst Öpik had put forward in 1932. Comets with very long orbits approach from every angle, above and below the plane of the planets. They also wear out, since each pass near the Sun strips away ice. A steady supply from a round, distant reservoir explains both facts. In today's estimates the reservoir begins between 2,000 and 5,000 times Earth's distance from the Sun and ends somewhere between 10,000 and 100,000 times. That may be a quarter to half of the way to the next star.\n\nMost of this ice was probably born much closer in. The giant planets threw countless small bodies outward. Some left for good. Others were barely held by the Sun, and out there the gravity of the galaxy and of passing stars could reshape their paths. The same faint tugs still send a few of them back. Comet Siding Spring, which skimmed past Mars in 2014, will not return for about 740,000 years.\n\nLarge questions remain. Estimates of the cloud's total mass differ widely, and some reach 20 times that of Earth. The cloud also seems to hold more objects than simple models can produce. One suggestion is that the Sun captured some from neighboring stars when it was young, which would mean that a few comets in our sky were born around another sun.\n\nEven the shape is under review. In 2025, David Nesvorný and colleagues reported that in their simulations the inner part of the cloud forms two long, curved arms, like a small copy of a spiral galaxy, stretching about 15,000 times the distance from Earth to the Sun. The authors admit that the chances of seeing it directly are feeble. For now, the Oort cloud is a strong idea with good indirect evidence, waiting for its first photograph."
+    },
+    "vi": {
+      "kids": "Hãy tưởng tượng có một quả bong bóng khổng lồ bọc quanh Mặt Trời và tất cả các hành tinh. Quả bong bóng ấy gồm vô số khối băng, ở rất xa trong bóng tối. Các nhà khoa học gọi nó là đám mây Oort.\n\nChưa ai từng nhìn thấy nó! Nó quá xa và quá mờ, kính thiên văn tốt nhất cũng không thấy được.\n\nVậy sao các nhà khoa học nghĩ là nó có thật? Thỉnh thoảng có những sao chổi bay đến từ nơi rất xa. Chúng đến từ mọi phía, cả bên trên lẫn bên dưới. Đó là manh mối cho thấy có một quả bong bóng bao quanh chúng ta.",
+      "explorer": "Tàu vũ trụ Voyager 1 đã bay từ năm 1977. Mỗi ngày nó đi được khoảng 1,6 triệu kilômét. Vậy mà phải khoảng 300 năm nữa nó mới tới được đám mây Oort, và có lẽ mất 30.000 năm để bay xuyên qua.\n\nNgười ta cho rằng đám mây Oort là một lớp vỏ dày gồm các vật thể băng giá, bao quanh toàn bộ Hệ Mặt Trời. Ở đó có thể có hàng trăm tỉ khối băng, thậm chí hàng nghìn tỉ. Chúng nhỏ, tối và cực kỳ xa, nên chưa kính thiên văn nào thấy được một khối nào ở đó.\n\nÝ tưởng này ra đời nhờ suy luận kiểu thám tử. Năm 1950, nhà thiên văn Hà Lan Jan Oort nghiên cứu những sao chổi mất hàng nghìn, thậm chí hàng triệu năm mới đi hết một vòng quanh Mặt Trời. Các hành tinh chuyển động trên một mặt gần như phẳng, còn những sao chổi này lại lao vào từ mọi hướng. Oort suy ra rằng quê hương của chúng phải bao quanh ta như một quả cầu.\n\nLâu lâu, có thứ gì đó đẩy nhẹ một khối băng, và nó bắt đầu chuyến rơi dài về phía Mặt Trời.",
+      "adult": "Phần rộng lớn nhất của Hệ Mặt Trời lại là phần chưa ai nhìn thấy. Các nhà thiên văn khá tin rằng đám mây Oort có thật, nhưng chưa từng bắt gặp vật thể nào khi nó còn ở ngoài đó.\n\nBằng chứng tự tìm đến ta dưới dạng những vị khách. Năm 1950, Jan Oort xem xét các sao chổi có quỹ đạo cực dài và nhận ra hai điều. Chúng đến từ khắp bầu trời chứ không chỉ từ mặt phẳng của các hành tinh. Và mỗi lần bay qua Mặt Trời, sao chổi lại hao mòn, nên sau hàng tỉ năm đáng lẽ chẳng còn sao chổi nào. Hẳn phải có nơi nào đó liên tục gửi sao chổi mới đến. Ông cho rằng đó là một kho băng hình cầu khổng lồ.\n\nThật khó hình dung kích thước của nó. Mép trong có thể xa Mặt Trời gấp 2.000 đến 5.000 lần Trái Đất, còn mép ngoài có lẽ gấp tới 100.000 lần. Ánh sáng Mặt Trời đến Trái Đất chỉ mất tám phút. Để tới được giới hạn ngoài cùng ấy, nó phải đi hơn một năm rưỡi.\n\nSố băng này có lẽ không sinh ra ở đó. Ban đầu nó nằm giữa các hành tinh non trẻ, rồi bị lực hấp dẫn của chúng hất văng ra xa. Sau đó, lực kéo của Dải Ngân Hà khiến nhiều mảnh không rơi thẳng trở lại.\n\nMột vị khách đang trên đường vào là sao chổi Bernardinelli-Bernstein, với phần nhân rắn rộng khoảng 130 kilômét. Nó sẽ tới gần Mặt Trời nhất vào năm 2031, nhưng lúc đó vẫn còn xa hơn Sao Thổ và không gây nguy hiểm gì cho chúng ta.",
+      "deep_dive": "Làm sao vẽ bản đồ một thứ mình không nhìn thấy? Với đám mây Oort, các nhà thiên văn lần ngược từ những sao chổi đã thoát ra khỏi đó.\n\nJan Oort làm việc này năm 1950, phát triển một ý tưởng mà Ernst Öpik đã nêu từ năm 1932. Sao chổi có quỹ đạo rất dài bay tới từ mọi góc, cả phía trên lẫn phía dưới mặt phẳng của các hành tinh. Chúng cũng hao mòn dần, vì mỗi lần đến gần Mặt Trời lại mất bớt băng. Một kho chứa hình cầu ở rất xa, liên tục gửi sao chổi mới vào, giải thích được cả hai điều đó. Theo ước tính hiện nay, kho này bắt đầu ở khoảng cách gấp 2.000 đến 5.000 lần khoảng cách từ Trái Đất đến Mặt Trời, và kết thúc ở đâu đó trong khoảng 10.000 đến 100.000 lần. Có thể đó là một phần tư đến một nửa đường tới ngôi sao kế tiếp.\n\nPhần lớn số băng ấy có lẽ sinh ra ở gần hơn nhiều. Các hành tinh khổng lồ đã hất văng vô số vật thể nhỏ ra ngoài. Một số đi luôn không trở lại. Số khác chỉ còn được Mặt Trời giữ rất yếu, và ở nơi xa như vậy, lực hấp dẫn của Dải Ngân Hà và của những ngôi sao đi ngang có thể nắn lại đường bay của chúng. Cũng chính những lực kéo yếu ớt này đến nay thỉnh thoảng vẫn đưa vài khối băng quay vào. Sao chổi Siding Spring, từng lướt sát Sao Hỏa năm 2014, phải khoảng 740.000 năm nữa mới trở lại.\n\nVẫn còn nhiều câu hỏi lớn. Các ước tính về tổng khối lượng của đám mây rất khác nhau, có ước tính lên tới 20 lần Trái Đất. Số vật thể trong đó dường như cũng nhiều hơn mức các mô hình đơn giản tạo ra được. Có ý kiến cho rằng khi còn trẻ, Mặt Trời đã bắt được một số vật thể từ những ngôi sao láng giềng. Nếu đúng, vài sao chổi trên bầu trời của ta có thể đã ra đời quanh một mặt trời khác.\n\nNgay cả hình dạng của nó cũng đang được xem lại. Năm 2025, David Nesvorný và các đồng nghiệp công bố rằng trong mô phỏng của họ, phần bên trong đám mây tạo thành hai nhánh cong dài, như bản sao thu nhỏ của một thiên hà xoắn ốc, trải dài khoảng 15.000 lần khoảng cách từ Trái Đất đến Mặt Trời. Chính nhóm tác giả thừa nhận rằng rất khó có cơ hội quan sát trực tiếp nó. Hiện giờ, đám mây Oort là một giả thuyết vững, có nhiều bằng chứng gián tiếp, và đang chờ bức ảnh đầu tiên."
+    }
+  },
+  "didYouKnow": {
+    "en": "Comet Siding Spring flew by Mars in 2014. Its next visit is about 740,000 years away!",
+    "vi": "Sao chổi Siding Spring bay ngang Sao Hỏa năm 2014. Phải khoảng 740.000 năm nữa nó mới ghé lại!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "comet",
+        "vi": "sao chổi"
+      },
+      "meaning": {
+        "en": "A ball of ice and dust that grows a tail when it nears the Sun.",
+        "vi": "Khối băng và bụi mọc đuôi khi bay tới gần Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "solar system",
+        "vi": "Hệ Mặt Trời"
+      },
+      "meaning": {
+        "en": "The Sun and everything that travels around it.",
+        "vi": "Mặt Trời và tất cả những gì quay quanh nó."
+      }
+    },
+    {
+      "term": {
+        "en": "clue",
+        "vi": "manh mối"
+      },
+      "meaning": {
+        "en": "A small fact that helps you work out something you cannot see.",
+        "vi": "Dấu hiệu nhỏ giúp ta suy ra điều mình không nhìn thấy."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Who has seen the Oort cloud?",
+        "vi": "Ai đã nhìn thấy đám mây Oort?"
+      },
+      "choices": [
+        {
+          "en": "Astronauts on the Moon",
+          "vi": "Các phi hành gia trên Mặt Trăng"
+        },
+        {
+          "en": "Nobody yet",
+          "vi": "Chưa có ai"
+        },
+        {
+          "en": "Anyone with a telescope",
+          "vi": "Bất cứ ai có kính thiên văn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It is too far away and too dim. Scientists worked out that it is there from clues.",
+        "vi": "Nó quá xa và quá mờ. Các nhà khoa học suy ra nó tồn tại nhờ các manh mối."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the clue that a bubble of ice is all around us?",
+        "vi": "Manh mối nào cho thấy có một quả bong bóng băng bao quanh ta?"
+      },
+      "choices": [
+        {
+          "en": "The sky looks blue",
+          "vi": "Bầu trời có màu xanh"
+        },
+        {
+          "en": "Ice falls on the Moon",
+          "vi": "Băng rơi xuống Mặt Trăng"
+        },
+        {
+          "en": "Comets from far away come from every side",
+          "vi": "Sao chổi từ rất xa bay đến từ mọi phía"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "If their home were a flat ring, they would come from only a few directions.",
+        "vi": "Nếu nơi ở của chúng là một vòng phẳng, chúng chỉ đến từ vài hướng thôi."
+      }
+    }
+  ],
+  "related": [
+    "why-comets-have-tails",
+    "what-is-the-kuiper-belt",
+    "the-golden-record-on-voyager",
+    "halleys-comet-returns"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Oort cloud facts",
+      "url": "https://science.nasa.gov/solar-system/oort-cloud/facts"
+    },
+    {
+      "title": "NASA Science: Hubble confirms largest comet nucleus ever seen",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-confirms-largest-comet-nucleus-ever-seen/"
+    },
+    {
+      "title": "Nesvorný and others 2025: A spiral structure in the inner Oort cloud",
+      "url": "https://arxiv.org/abs/2502.11252"
+    },
+    {
+      "title": "Wikipedia: Oort cloud",
+      "url": "https://en.wikipedia.org/wiki/Oort_cloud"
+    }
+  ]
+}
