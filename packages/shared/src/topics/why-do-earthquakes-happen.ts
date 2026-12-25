@@ -159,8 +159,8 @@ export const whyDoEarthquakesHappen = defineTopic({
         quiz: {
           question: "What is stick-slip?",
           choices: [
-            "Plates melting",
-            "A fault sticking, then suddenly sliding",
+            "Plates melting like butter",
+            "A stuck fault suddenly sliding",
             "Waves freezing underground",
           ],
           correctIndex: 1,
@@ -192,12 +192,12 @@ export const whyDoEarthquakesHappen = defineTopic({
         quiz: {
           question: "What is released when a fault ruptures?",
           choices: [
-            "Only sound in air",
-            "Stored elastic strain, as waves, heat, and fracture",
+            "Only a loud sound in the air",
+            "Strain stored in the rock",
             "The Moon's gravity",
           ],
           correctIndex: 1,
-          explanation: "Elastic strain around a locked fault is released during rupture.",
+          explanation: "Rock around a locked fault bends like a spring. When the fault ruptures, that elastic strain turns into waves, heat, and new cracks.",
         },
         previewQuestion: "Why does steady plate motion produce sudden shaking?",
       },
@@ -214,12 +214,12 @@ export const whyDoEarthquakesHappen = defineTopic({
         quiz: {
           question: "Why is short-term earthquake prediction still unreliable?",
           choices: [
-            "Seismometers do not exist",
-            "Nucleation depends on hidden fault state and small stress changes",
-            "Plates do not move",
+            "No one has built a seismometer yet",
+            "We cannot see a fault's hidden state",
+            "The plates stopped moving long ago",
           ],
           correctIndex: 1,
-          explanation: "We cannot yet read the full stress and friction state of a fault in time to predict the day.",
+          explanation: "A rupture can start from small stress changes deep underground. We cannot yet read a fault's stress and friction well enough to name the day.",
         },
         previewQuestion: "How does friction decide whether a fault creeps or snaps?",
         openQuestions: [
@@ -275,8 +275,8 @@ export const whyDoEarthquakesHappen = defineTopic({
         quiz: {
           question: "Hiện tượng kẹt rồi trượt (dính-trượt) là gì?",
           choices: [
-            "Mảng tan chảy",
-            "Đứt gãy bị kẹt, rồi bất ngờ trượt",
+            "Mảng kiến tạo tan chảy như bơ",
+            "Đứt gãy đang kẹt bất ngờ trượt",
             "Sóng đóng băng dưới đất",
           ],
           correctIndex: 1,
@@ -309,11 +309,11 @@ export const whyDoEarthquakesHappen = defineTopic({
           question: "Khi đứt gãy vỡ, cái gì được giải phóng?",
           choices: [
             "Chỉ âm thanh trong không khí",
-            "Biến dạng đàn hồi đã tích, thành sóng, nhiệt và vết nứt",
+            "Biến dạng tích trong đá",
             "Lực hấp dẫn của Mặt Trăng",
           ],
           correctIndex: 1,
-          explanation: "Biến dạng đàn hồi quanh đứt gãy bị khóa được giải phóng khi đứt gãy vỡ.",
+          explanation: "Đá quanh đứt gãy bị khóa cong dần như lò xo. Khi đứt gãy vỡ, biến dạng đàn hồi ấy biến thành sóng, nhiệt và vết nứt mới.",
         },
         previewQuestion: "Vì sao mảng di chuyển đều đều lại gây ra rung chuyển bất ngờ?",
       },
@@ -330,12 +330,12 @@ export const whyDoEarthquakesHappen = defineTopic({
         quiz: {
           question: "Vì sao dự báo động đất ngắn hạn vẫn chưa tin cậy?",
           choices: [
-            "Không có máy địa chấn",
-            "Lúc bắt đầu vỡ tùy vào trạng thái đứt gãy mà ta không nhìn thấy và những thay đổi ứng suất nhỏ",
-            "Mảng không chuyển động",
+            "Chưa ai làm ra được máy địa chấn",
+            "Ta chưa nhìn rõ trạng thái đứt gãy",
+            "Các mảng đã ngừng chuyển động từ lâu",
           ],
           correctIndex: 1,
-          explanation: "Ta chưa đọc đủ trạng thái ứng suất và ma sát của đứt gãy để báo trước đúng ngày.",
+          explanation: "Vết vỡ có thể bắt đầu từ những thay đổi ứng suất nhỏ dưới sâu. Ta chưa đọc đủ ứng suất và ma sát của đứt gãy để báo trước đúng ngày.",
         },
         previewQuestion: "Ma sát quyết định đứt gãy bò chậm hay giật mạnh thế nào?",
         openQuestions: [

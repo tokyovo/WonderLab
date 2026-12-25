@@ -10,7 +10,7 @@ export const whyFirefliesGlow = defineWonder({
   hook: t("Build a firefly's lamp. Then use it to catch germs you can't see!", "Lắp ngọn đèn của đom đóm. Rồi dùng nó tóm lũ vi khuẩn vô hình!"),
   guess: {
     question: t("A firefly's lamp is loaded and ready. What does it let in to switch the light on?", "Đèn của đom đóm đã sẵn sàng. Nó cho thứ gì vào để bật sáng?"),
-    choices: [t("Warm sunshine", "Nắng ấm"), t("Water", "Nước"), t("Oxygen from the air", "Khí oxygen trong không khí")],
+    choices: [t("Warm sunshine from the day", "Ánh nắng ấm ban ngày"), t("Water", "Nước"), t("Oxygen from the air", "Khí oxygen")],
     correct: 2,
     why: t("Everything else waits in the lamp. When oxygen reaches it, the light comes on.", "Mọi thứ khác đã chờ sẵn trong đèn. Oxygen vừa tới là đèn sáng."),
   },

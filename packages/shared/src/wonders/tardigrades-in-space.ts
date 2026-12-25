@@ -57,7 +57,7 @@ export const tardigradesInSpace = defineWonder({
     },
     {
       question: t("What is a water bear doing while it is a dry tun?", "Khi là một cái tun khô, gấu nước đang làm gì?"),
-      choices: [t("Hunting for food", "Đi tìm thức ăn"), t("Almost nothing at all", "Gần như không làm gì"), t("Laying eggs", "Đẻ trứng")],
+      choices: [t("Hunting for a tasty snack", "Đi săn một bữa thật ngon"), t("Almost nothing at all", "Gần như không làm gì"), t("Laying eggs", "Đẻ trứng")],
       correct: 1,
       why: t("Its body has nearly stopped. That is how it can wait for water.", "Cơ thể chú gần như ngừng hẳn. Nhờ vậy chú chờ được đến khi có nước."),
     },

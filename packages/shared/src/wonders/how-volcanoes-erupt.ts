@@ -55,13 +55,13 @@ export const howVolcanoesErupt = defineWonder({
   prove: [
     {
       question: t("A volcano has thin, runny lava. What will you most likely see?", "Một núi lửa có dung nham loãng. Bạn dễ thấy cảnh gì nhất?"),
-      choices: [t("Glowing rivers of lava", "Những dòng dung nham đỏ rực"), t("One giant explosion", "Một vụ nổ khổng lồ"), t("A snowstorm", "Một trận bão tuyết")],
+      choices: [t("Glowing rivers of lava", "Những dòng dung nham đỏ rực"), t("One giant explosion", "Một vụ nổ khổng lồ rung trời"), t("A snowstorm", "Một trận bão tuyết")],
       correct: 0,
       why: t("Gas leaves runny lava without a fight, so the lava pours out.", "Khí thoát khỏi dung nham loãng rất dễ, nên dung nham cứ thế chảy ra."),
     },
     {
       question: t("Why do bubbles grow as magma gets near the surface?", "Vì sao bọt khí lớn lên khi magma gần tới mặt đất?"),
-      choices: [t("The Sun warms them", "Mặt Trời sưởi ấm chúng"), t("Rain gets in", "Nước mưa lọt vào"), t("Less rock presses on them", "Ít đá đè lên chúng hơn")],
+      choices: [t("The Sun starts to warm them", "Mặt Trời sưởi ấm chúng"), t("Rain gets in", "Nước mưa lọt vào"), t("Less rock presses on them", "Ít đá đè lên chúng hơn")],
       correct: 2,
       why: t("It is like opening a soda. When the squeeze drops, gas comes out as bubbles.", "Giống như mở chai nước ngọt. Sức nén giảm thì khí thoát ra thành bọt."),
     },

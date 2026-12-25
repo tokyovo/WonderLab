@@ -76,12 +76,12 @@ export const romanConcrete = defineCoreTopic({
         quiz: {
           question: "What did the 2023 hot-mixing study emphasize?",
           choices: [
-            "Romans used steel rebar",
-            "Quicklime hot mixing left clasts that can help heal cracks",
+            "Romans hid steel bars inside",
+            "Lime lumps can help heal cracks",
             "Roman concrete never cracks",
           ],
           correctIndex: 1,
-          explanation: "Hot-mixed quicklime can leave reactive clasts that later fill cracks with new mineral.",
+          explanation: "Hot-mixed quicklime can leave reactive lumps, called clasts, that later fill cracks with new mineral.",
         },
       },
       deep_dive: {
@@ -159,7 +159,7 @@ export const romanConcrete = defineCoreTopic({
           question: "Nghiên cứu năm 2023 về cách trộn nóng nhấn mạnh điều gì?",
           choices: [
             "Người La Mã dùng cốt thép",
-            "Trộn nóng với vôi sống để lại những cục vôi có thể giúp vết nứt lành lại",
+            "Cục vôi có thể giúp lành vết nứt",
             "Bê tông La Mã không bao giờ nứt",
           ],
           correctIndex: 1,

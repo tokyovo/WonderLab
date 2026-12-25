@@ -8,7 +8,7 @@ export const howYouTasteFood = defineWonder({
   hook: t("Your tongue gets all the credit. Find its secret helpers.", "Ai cũng khen lưỡi nếm giỏi. Hãy tìm những trợ thủ bí mật của nó."),
   guess: {
     question: t("You pinch your nose and chew a piece of orange. What can you still taste?", "Bạn bịt mũi rồi nhai một múi cam. Bạn còn nếm được gì?"),
-    choices: [t("Sweet and sour, but not much “orange”", "Ngọt và chua, nhưng khó nhận ra “vị cam”"), t("Nothing at all", "Không thấy gì cả"), t("The same orange as always", "Vẫn y như múi cam mọi khi")],
+    choices: [t("Mostly sweet and sour", "Chủ yếu là ngọt và chua"), t("Nothing at all", "Không thấy gì cả"), t("The same orange as always", "Vẫn y như múi cam mọi khi")],
     correct: 0,
     why: t("Your tongue finds sweet and sour. The “orange” part is mostly smell, and it needs your nose.", "Lưỡi nhận ra ngọt và chua. Còn cái “chất cam” phần lớn là mùi, phải nhờ đến mũi."),
   },
@@ -52,7 +52,7 @@ export const howYouTasteFood = defineWonder({
   prove: [
     {
       question: t("Which part of your tongue can notice something sweet?", "Phần nào của lưỡi nhận ra được vị ngọt?"),
-      choices: [t("Only the tip", "Chỉ đầu lưỡi"), t("Only the sides", "Chỉ hai bên lưỡi"), t("Any part with taste buds", "Mọi chỗ có nụ vị giác")],
+      choices: [t("Only the tip", "Chỉ đầu lưỡi"), t("Only the left and right sides", "Chỉ hai bên trái và phải"), t("Any part with taste buds", "Mọi chỗ có nụ vị giác")],
       correct: 2,
       why: t("The map with one zone for each taste is a mistake that was copied for years.", "Tấm bản đồ chia lưỡi theo từng vị là một nhầm lẫn bị chép lại suốt nhiều năm."),
     },

@@ -97,24 +97,24 @@ export const whySaturnHasFlatRings = defineTopic({
     en: {
       question: "Guess first: how thick are Saturn's main rings in many places?",
       choices: [
-        "About as thick as Earth is wide",
-        "Roughly 10 meters, about as tall as a three-storey house",
-        "About 1,000 kilometers",
+        "Nearly as thick as Earth is wide",
+        "About as thick as a house is tall",
+        "About as thick as Vietnam is long",
       ],
       correctIndex: 1,
       explanation:
-        "Estimates for much of the main rings are around 10 meters, perhaps up to about a kilometer in places, even though the rings stretch some 270,000 kilometers across.",
+        "Much of the main rings is only around 10 meters thick, like a three-storey house. A few places may reach about a kilometer. Yet the rings stretch some 270,000 kilometers across.",
     },
     vi: {
       question: "Đoán trước: ở nhiều chỗ, vành đai chính của Sao Thổ dày chừng bao nhiêu?",
       choices: [
-        "Dày ngang bề rộng Trái Đất",
-        "Khoảng 10 mét, cao cỡ một ngôi nhà ba tầng",
-        "Khoảng 1.000 kilômét",
+        "Dày gần bằng bề rộng Trái Đất",
+        "Khoảng bằng chiều cao một ngôi nhà",
+        "Khoảng bằng chiều dài Việt Nam",
       ],
       correctIndex: 1,
       explanation:
-        "Ở phần lớn vành đai chính, độ dày ước tính chỉ khoảng 10 mét, có chỗ có thể tới chừng một kilômét, dù vành đai trải rộng khoảng 270.000 kilômét.",
+        "Ở phần lớn vành đai chính, độ dày ước tính chỉ khoảng 10 mét, cỡ một ngôi nhà ba tầng. Có chỗ có thể tới chừng một kilômét, dù vành đai trải rộng khoảng 270.000 kilômét.",
     },
   },
   coReadPrompts: {
@@ -146,12 +146,12 @@ export const whySaturnHasFlatRings = defineTopic({
           question: "What are Saturn's rings made of?",
           choices: [
             "One giant solid hoop of metal",
-            "Gas, like clouds",
-            "Countless pieces of ice, from dust to house-sized chunks",
+            "Colorful gas, like clouds",
+            "Countless pieces of ice",
           ],
           correctIndex: 2,
           explanation:
-            "The rings are made of many separate pieces of ice, and each one circles Saturn on its own.",
+            "The rings are made of separate pieces of ice, from specks of dust to chunks as big as a house. Each one circles Saturn on its own.",
         },
         previewQuestion: "Guess: are Saturn's rings one solid hoop or lots of little pieces?",
         tryAtHome: {
@@ -215,8 +215,8 @@ export const whySaturnHasFlatRings = defineTopic({
           question: "Why don't the particles in Saturn's main rings gather into a moon?",
           choices: [
             "They are too cold to stick together",
-            "Saturn's tides pull clumps apart inside the Roche limit",
-            "Sunlight pushes them apart",
+            "Saturn's pull tears the clumps apart",
+            "Sunlight pushes them away from each other",
           ],
           correctIndex: 1,
           explanation:
@@ -240,11 +240,11 @@ export const whySaturnHasFlatRings = defineTopic({
           choices: [
             "Collisions give the particles extra energy",
             "Saturn's magnetic field holds the particles up",
-            "Collisions remove random motion but conserve total angular momentum",
+            "They cancel random motion, not the orbit",
           ],
           correctIndex: 2,
           explanation:
-            "Energy is lost in each inelastic collision, but the swarm's angular momentum stays, so the particles keep orbiting in a thin disk.",
+            "Each inelastic collision loses energy, but the swarm's total angular momentum stays, so the particles keep orbiting in a thin disk.",
         },
         previewQuestion: "If Saturn's rings are young, where did they come from?",
         openQuestions: [
@@ -340,7 +340,7 @@ export const whySaturnHasFlatRings = defineTopic({
           question: "Vì sao các hạt trong vành chính của Sao Thổ không kết lại thành một vệ tinh?",
           choices: [
             "Chúng quá lạnh nên không dính vào nhau",
-            "Lực thủy triều của Sao Thổ xé các cụm hạt ra khi chúng nằm trong giới hạn Roche",
+            "Lực thủy triều của Sao Thổ xé các cụm hạt ra",
             "Ánh sáng Mặt Trời đẩy chúng ra xa nhau",
           ],
           correctIndex: 1,
@@ -364,12 +364,12 @@ export const whySaturnHasFlatRings = defineTopic({
           question: "Vì sao va chạm có thể làm vành đai dẹt xuống mà không khiến nó rơi vào Sao Thổ?",
           choices: [
             "Va chạm truyền thêm năng lượng cho các hạt",
-            "Từ trường Sao Thổ nâng đỡ các hạt",
-            "Va chạm lấy đi chuyển động hỗn loạn nhưng bảo toàn tổng mô men động lượng",
+            "Từ trường Sao Thổ nâng đỡ các hạt từ bên dưới",
+            "Va chạm chỉ làm mất chuyển động hỗn loạn",
           ],
           correctIndex: 2,
           explanation:
-            "Mỗi va chạm không đàn hồi làm mất một ít năng lượng, nhưng mô men động lượng của cả bầy hạt vẫn còn nguyên, nên các hạt tiếp tục bay quanh trong một chiếc đĩa mỏng.",
+            "Mỗi va chạm không đàn hồi làm mất một ít năng lượng, nhưng tổng mô men động lượng của cả bầy hạt vẫn còn nguyên. Vì thế các hạt tiếp tục bay quanh trong một chiếc đĩa mỏng.",
         },
         previewQuestion: "Nếu vành đai Sao Thổ còn trẻ, chúng từ đâu mà ra?",
         openQuestions: [

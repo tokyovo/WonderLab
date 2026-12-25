@@ -33,11 +33,11 @@ export const vaccinesTrainImmunity = defineCoreTopic({
           question: "What does a vaccine help the body do?",
           choices: [
             "Forget how to fight germs",
-            "Practice and remember a germ before a real infection",
+            "Practice for a real germ",
             "Replace all of a person's blood",
           ],
           correctIndex: 1,
-          explanation: "Vaccines train immune memory so a later infection meets a prepared defense.",
+          explanation: "Vaccines train immune memory, so the body remembers the germ and is ready when the real one comes.",
         },
       },
       explorer: {
@@ -53,12 +53,12 @@ export const vaccinesTrainImmunity = defineCoreTopic({
         quiz: {
           question: "What is an antigen?",
           choices: [
-            "A type of bandage",
-            "A molecule the immune system can recognize",
+            "A type of sticky bandage",
+            "A mark that immune cells recognize",
             "A vitamin found only in fruit",
           ],
           correctIndex: 1,
-          explanation: "Antigens are molecular markers that immune cells learn to recognize.",
+          explanation: "Antigens are molecules that immune cells learn to recognize.",
         },
       },
       adult: {
@@ -75,11 +75,11 @@ export const vaccinesTrainImmunity = defineCoreTopic({
           question: "What do mRNA vaccines deliver?",
           choices: [
             "A complete live virus that causes the disease",
-            "Instructions for cells to make a viral protein for a short time",
+            "Instructions for one viral protein",
             "Antibiotics that kill bacteria in the gut",
           ],
           correctIndex: 1,
-          explanation: "mRNA vaccines provide temporary instructions. They do not contain a live disease-causing virus.",
+          explanation: "Cells follow these temporary instructions to make the protein for a short time. The vaccine contains no live disease-causing virus.",
         },
       },
       deep_dive: {
@@ -96,11 +96,11 @@ export const vaccinesTrainImmunity = defineCoreTopic({
           question: "Where do B cells often improve antibody affinity after vaccination?",
           choices: [
             "In the stomach lining only",
-            "In germinal centers of lymph nodes",
+            "In germinal centers",
             "Inside red blood cells",
           ],
           correctIndex: 1,
-          explanation: "Germinal centers support mutation and selection that raise antibody affinity.",
+          explanation: "Germinal centers in the lymph nodes support mutation and selection that raise antibody affinity.",
         },
       },
     },
@@ -118,8 +118,8 @@ export const vaccinesTrainImmunity = defineCoreTopic({
         quiz: {
           question: "Vaccine giúp cơ thể làm gì?",
           choices: [
-            "Quên cách chống vi trùng",
-            "Tập và nhớ một loại vi trùng trước khi gặp nó thật",
+            "Quên hết cách chống lại vi trùng",
+            "Tập trước với một loại vi trùng",
             "Thay hết máu của một người",
           ],
           correctIndex: 1,
@@ -161,11 +161,11 @@ export const vaccinesTrainImmunity = defineCoreTopic({
           question: "Vaccine mRNA đưa vào cơ thể thứ gì?",
           choices: [
             "Một virus sống hoàn chỉnh có thể gây bệnh",
-            "Bản hướng dẫn để tế bào tạo protein của virus trong thời gian ngắn",
+            "Bản hướng dẫn tạo một protein của virus",
             "Kháng sinh diệt vi khuẩn trong ruột",
           ],
           correctIndex: 1,
-          explanation: "Vaccine mRNA mang bản hướng dẫn tạm thời. Chúng không chứa virus sống gây bệnh.",
+          explanation: "Tế bào làm theo bản hướng dẫn tạm thời ấy trong thời gian ngắn. Vaccine không chứa virus sống gây bệnh.",
         },
       },
       deep_dive: {
@@ -182,11 +182,11 @@ export const vaccinesTrainImmunity = defineCoreTopic({
           question: "Sau khi tiêm, tế bào B thường cải thiện ái lực của kháng thể ở đâu?",
           choices: [
             "Chỉ ở niêm mạc dạ dày",
-            "Trong trung tâm mầm của hạch bạch huyết",
+            "Trong trung tâm mầm",
             "Bên trong hồng cầu",
           ],
           correctIndex: 1,
-          explanation: "Trong trung tâm mầm, đột biến và chọn lọc làm tăng ái lực của kháng thể.",
+          explanation: "Trong trung tâm mầm của hạch bạch huyết, đột biến và chọn lọc làm tăng ái lực của kháng thể.",
         },
       },
     },

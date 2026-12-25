@@ -8,7 +8,7 @@ export const whyYouYawn = defineWonder({
   hook: t("Be the detective. Try not to yawn on the job!", "Hãy làm thám tử. Cố đừng ngáp khi phá án nhé!"),
   guess: {
     question: t("Why do people yawn?", "Vì sao người ta ngáp?"),
-    choices: [t("To get more oxygen", "Để lấy thêm oxygen"), t("To rest a tired mouth", "Để cái miệng mệt được nghỉ"), t("Scientists are still not sure", "Các nhà khoa học vẫn chưa chắc")],
+    choices: [t("To get more oxygen", "Để lấy thêm oxygen"), t("To give a tired mouth a little rest", "Để cái miệng mệt được nghỉ"), t("Scientists are still not sure", "Các nhà khoa học vẫn chưa chắc")],
     correct: 2,
     why: t("Many people say oxygen, but a test in 1987 did not back that up. The real reason is still being worked out.", "Nhiều người nói là để lấy oxygen, nhưng một thí nghiệm năm 1987 không ủng hộ ý đó. Lý do thật vẫn đang được tìm hiểu."),
   },
@@ -52,13 +52,13 @@ export const whyYouYawn = defineWonder({
   prove: [
     {
       question: t("People breathed pure oxygen and still yawned as often. What does that tell us?", "Người ta thở oxygen tinh khiết mà vẫn ngáp nhiều như cũ. Điều đó cho biết gì?"),
-      choices: [t("Oxygen makes you sleepy", "Oxygen làm người ta buồn ngủ"), t("Yawning is probably not about oxygen", "Ngáp có lẽ không phải vì oxygen"), t("The people were pretending", "Những người đó giả vờ")],
+      choices: [t("Oxygen makes you sleepy", "Oxygen làm người ta buồn ngủ"), t("Yawning is probably not about oxygen", "Ngáp có lẽ không phải vì oxygen"), t("The people were only pretending to yawn", "Những người đó giả vờ")],
       correct: 1,
       why: t("If oxygen were the reason, more oxygen should mean fewer yawns.", "Nếu oxygen là lý do, có thêm oxygen thì phải bớt ngáp."),
     },
     {
       question: t("A friend says: “It's proven that yawns cool the brain.” What is a good answer?", "Một người bạn nói: “Đã chứng minh ngáp là để làm mát não.” Câu trả lời nào hay?"),
-      choices: [t("“Some tests fit, but it's not settled.”", "“Có thí nghiệm khớp, nhưng chưa ngã ngũ.”"), t("“Yes, everyone agrees.”", "“Đúng, ai cũng đồng ý.”"), t("“No, brains are never warm.”", "“Không, não chẳng bao giờ ấm cả.”")],
+      choices: [t("“Some tests fit, but it's not settled.”", "“Có thí nghiệm khớp, nhưng chưa ngã ngũ.”"), t("“Yes, every scientist in the world agrees.”", "“Đúng, ai cũng đồng ý.”"), t("“No, brains are never warm.”", "“Không, não chẳng bao giờ ấm cả.”")],
       correct: 0,
       why: t("Good detectives say how sure they are.", "Thám tử giỏi luôn nói rõ mình chắc đến đâu."),
     },
