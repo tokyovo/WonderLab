@@ -271,6 +271,19 @@ export function Stars({ stars, size = 18 }: { stars: number; size?: number }) {
   );
 }
 
+// A small mark on a card, such as "Saved".
+export function Mark({ icon, filled = false, label }: { icon: IconName; filled?: boolean; label: string }) {
+  const { theme } = useApp();
+  return (
+    <View style={styles.mark}>
+      <Icon name={icon} size={theme.size(16)} tone="ok" filled={filled} />
+      <Txt size={13} tone="ok" bold style={styles.markLabel}>
+        {label}
+      </Txt>
+    </View>
+  );
+}
+
 export type ChoiceOption<T extends string> = {
   readonly value: T;
   readonly label: string;
@@ -432,6 +445,8 @@ export const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
+  mark: { flexDirection: "row", alignItems: "center", gap: SPACE.xs },
+  markLabel: { flexShrink: 1 },
   badge: {
     alignSelf: "flex-start",
     borderRadius: RADIUS.pill,
