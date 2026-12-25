@@ -1,0 +1,179 @@
+{
+  "slug": "triton-backward-moon",
+  "category": "space",
+  "color": "sky",
+  "icon": "↩️",
+  "title": {
+    "en": "Triton, the Backward Moon",
+    "vi": "Triton, mặt trăng đi ngược"
+  },
+  "hook": {
+    "en": "One big moon travels the wrong way around its planet. It has a secret past.",
+    "vi": "Có một mặt trăng lớn bay ngược chiều quanh hành tinh. Nó có một quá khứ bí ẩn."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The icy moon Triton with a bumpy greenish top and a pinkish white lower part covered in dark streaks",
+      "vi": "Mặt trăng băng giá Triton, phần trên sần sùi hơi xanh, phần dưới trắng hồng với nhiều vệt sẫm"
+    },
+    "credit": "NASA/JPL/USGS",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA00317"
+  },
+  "guess": {
+    "question": {
+      "en": "Neptune spins one way, but its big moon Triton goes around it the other way. Why?",
+      "vi": "Sao Hải Vương quay một chiều, còn mặt trăng lớn Triton lại bay quanh nó theo chiều ngược lại. Vì sao?"
+    },
+    "choices": [
+      {
+        "en": "A comet bumped it and turned it around",
+        "vi": "Một sao chổi đâm vào làm nó quay đầu"
+      },
+      {
+        "en": "Neptune caught it as it was passing by",
+        "vi": "Sao Hải Vương bắt được nó khi nó đi ngang"
+      },
+      {
+        "en": "It wants to see where it has been",
+        "vi": "Nó muốn nhìn lại chỗ đã đi qua"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Moons that are born together with their planet go around the same way as it spins. So Triton must have come from somewhere else!",
+      "vi": "Mặt trăng sinh ra cùng hành tinh thì bay cùng chiều quay với hành tinh. Vậy Triton hẳn phải đến từ nơi khác!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Neptune has one big moon. Its name is Triton. And Triton goes the wrong way!\n\nNeptune spins in one direction. Triton travels around it in the other direction. No other big moon does that.\n\nScientists think that Triton was not born there. Long ago it went around the Sun, far out in the cold, like Pluto. One day it came too near to Neptune. Neptune's gravity grabbed it and never let go.\n\nTriton is terribly cold. Yet dark jets shoot up from its ice!",
+      "explorer": "When a planet forms, a flat cloud of gas and dust turns around it. Moons that grow in this cloud all travel in the direction in which the cloud is turning. That is why most big moons go the same way as their planet spins.\n\nTriton breaks this rule, so it probably comes from the Kuiper belt. That is a ring of icy worlds beyond Neptune, and Pluto lives there too. Triton and Pluto are nearly the same size and are made of similar stuff. They could be cousins!\n\nTriton is 2,700 kilometers wide and wears a coat of frozen nitrogen. That is the gas that makes up most of our air! On Triton it is about 235 degrees below zero, so cold that nitrogen turns to ice.\n\nIn 1989 the spacecraft Voyager 2 flew past and saw jets that rose 8 kilometers high.",
+      "adult": "Catching a moon is not easy. Something that flies past a planet picks up speed as it comes closer, and normally that speed carries it away again. To stay, Triton had to lose some of its motion.\n\nOne idea is that Triton did not come alone. Many icy worlds in the Kuiper belt travel in pairs. Suppose Triton had a partner, and the two flew close to Neptune. The planet's gravity could tear them apart. One would be flung away into space, and the other would stay behind. Two researchers worked this out in 2006. Other scientists have suggested a crash with an earlier moon, or braking by gas around the young planet.\n\nIts arrival probably caused chaos. At first Triton's path would have been long and stretched, crossing the paths of the moons that were already there. Some may have been thrown out or smashed. That could explain why Neptune has so few sizable moons today.\n\nNow Triton moves in an almost perfect circle, once around in about six days. It looks peaceful, like someone who has long since settled into a new home.",
+      "deep_dive": "While Triton's orbit was still stretched, Neptune's tides must have kneaded it hard. Calculations show that the heat was probably enough to melt its icy mantle, perhaps several times over, and it may have stayed partly liquid for a billion years. During that time rock sank and ice rose. As the orbit became round, this source of heat faded.\n\nEven so, Triton does not look old. Voyager 2 photographed about 40 percent of the surface, and researchers found only 179 craters that were certainly made by impacts. Much smaller Miranda has 835 in its photographs. Some regions of Triton may be just a few million years old, so something must have renewed them.\n\nWhat drives the jets is still debated. According to one idea, sunlight shines through clear nitrogen ice and warms darker material underneath. Gas builds up there until it bursts through and carries dust along. It fits that Voyager saw the jets near the south pole while it was summer there. Another idea is that they are fed by warmth from inside, as on Enceladus. Then it would be harder to explain why they appear mainly in the south.\n\nTriton's future is uncertain too. Because it travels against the planet's spin, the tides are slowly pulling it inward. One day it could come so close that Neptune's gravity tears it apart, and a splendid ring might be left. That is billions of years away, and the estimates differ widely. No spacecraft has visited since 1989, so a new mission would have plenty to do."
+    },
+    "vi": {
+      "kids": "Sao Hải Vương có một mặt trăng lớn tên là Triton. Và Triton đi ngược chiều!\n\nSao Hải Vương quay theo một chiều. Triton lại bay quanh nó theo chiều kia. Không mặt trăng lớn nào khác làm thế cả.\n\nCác nhà khoa học nghĩ rằng Triton không sinh ra ở đó. Ngày xưa nó bay quanh Mặt Trời, ở tít ngoài xa lạnh giá, giống Sao Diêm Vương. Một ngày nọ, nó đến quá gần Sao Hải Vương. Lực hấp dẫn của hành tinh tóm lấy nó và không bao giờ buông ra nữa.\n\nTriton lạnh kinh khủng. Vậy mà vẫn có những tia sẫm màu phun lên từ lớp băng!",
+      "explorer": "Khi một hành tinh hình thành, quanh nó có một đám mây khí bụi dẹt đang quay. Những mặt trăng lớn lên trong đám mây ấy đều bay theo chiều quay của nó. Vì thế phần lớn các mặt trăng lớn bay cùng chiều với chiều tự quay của hành tinh.\n\nTriton phá vỡ quy luật này, nên có lẽ nó đến từ vành đai Kuiper. Đó là một vành gồm nhiều thiên thể băng giá ở phía ngoài Sao Hải Vương, nơi có cả Sao Diêm Vương. Triton và Sao Diêm Vương gần bằng nhau và có thành phần tương tự. Biết đâu chúng là anh em họ!\n\nTriton rộng 2.700 kilômét và khoác một lớp áo bằng nitơ đóng băng. Nitơ chính là chất khí chiếm phần lớn không khí ta thở! Trên Triton lạnh khoảng âm 235 độ C, đến mức nitơ cũng hóa thành băng.\n\nNăm 1989, tàu vũ trụ Voyager 2 bay ngang qua và thấy những luồng phun cao tới 8 kilômét.",
+      "adult": "Bắt được một mặt trăng không hề dễ. Vật nào bay ngang hành tinh cũng tăng tốc khi đến gần, và thường thì tốc độ ấy lại đưa nó đi xa. Muốn ở lại, Triton phải mất bớt chuyển động.\n\nCó ý kiến cho rằng Triton không đến một mình. Nhiều thiên thể băng giá trong vành đai Kuiper bay thành từng cặp. Giả sử Triton có bạn đồng hành, và cả hai bay sát Sao Hải Vương. Lực hấp dẫn của hành tinh có thể tách chúng ra. Một bên bị hất văng vào vũ trụ, bên kia ở lại. Hai nhà nghiên cứu đã tính ra điều này năm 2006. Những nhà khoa học khác thì nghĩ đến một cú va chạm với mặt trăng có từ trước, hoặc sự hãm lại do lớp khí quanh hành tinh còn non trẻ.\n\nSự xuất hiện của nó có lẽ đã gây ra hỗn loạn. Lúc đầu, đường bay của Triton hẳn rất dài và dẹt, cắt ngang đường của những mặt trăng có sẵn. Một số có thể đã bị hất đi hoặc vỡ nát. Điều đó có thể giải thích vì sao ngày nay Sao Hải Vương có rất ít mặt trăng cỡ lớn.\n\nGiờ đây Triton đi theo một vòng gần như tròn hoàn hảo, khoảng sáu ngày một vòng. Trông nó thật yên bình, như người đã quen với ngôi nhà mới từ lâu.",
+      "deep_dive": "Khi quỹ đạo của Triton còn dẹt, lực thủy triều của Sao Hải Vương hẳn đã nhào nặn nó dữ dội. Tính toán cho thấy lượng nhiệt có lẽ đủ làm tan lớp phủ băng, thậm chí tan đi tan lại vài lần, và nó có thể còn lỏng một phần suốt một tỉ năm. Trong thời gian đó, đá chìm xuống còn băng nổi lên. Khi quỹ đạo tròn lại, nguồn nhiệt này yếu dần.\n\nDù vậy, Triton trông không hề già. Voyager 2 chụp được khoảng 40 phần trăm bề mặt, và các nhà nghiên cứu chỉ tìm thấy 179 hố chắc chắn do va chạm tạo ra. Miranda nhỏ hơn nhiều mà trong ảnh có tới 835 hố. Có vùng trên Triton có thể chỉ vài triệu năm tuổi, vậy hẳn có thứ gì đó đã làm mới chúng.\n\nĐiều gì tạo ra các luồng phun thì vẫn đang tranh luận. Theo một ý kiến, ánh nắng xuyên qua lớp băng nitơ trong suốt và làm ấm phần vật chất sẫm màu bên dưới. Khí tích tụ ở đó cho đến khi bật tung lên, cuốn theo bụi. Ý kiến này khớp với việc Voyager thấy các luồng phun gần cực nam, đúng lúc nơi ấy là mùa hè. Ý kiến khác cho rằng chúng được nuôi bằng hơi ấm từ bên trong, như ở Enceladus. Nếu vậy thì khó giải thích hơn vì sao chúng chủ yếu xuất hiện ở phía nam.\n\nTương lai của Triton cũng chưa chắc chắn. Vì nó bay ngược chiều quay của hành tinh, lực thủy triều đang từ từ kéo nó vào trong. Một ngày nào đó, nó có thể đến gần tới mức bị lực hấp dẫn của Sao Hải Vương xé nát, và có thể để lại một vành đai lộng lẫy. Chuyện đó còn cách ta hàng tỉ năm, và các ước tính khác nhau rất nhiều. Từ năm 1989 đến giờ chưa có tàu vũ trụ nào ghé thăm, nên một chuyến đi mới sẽ có rất nhiều việc để làm."
+    }
+  },
+  "didYouKnow": {
+    "en": "Triton was found only 17 days after Neptune itself!",
+    "vi": "Triton được phát hiện chỉ 17 ngày sau khi người ta tìm ra Sao Hải Vương!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "lực hấp dẫn"
+      },
+      "meaning": {
+        "en": "The pull that keeps moons near their planets.",
+        "vi": "Lực hút giữ các mặt trăng ở gần hành tinh của chúng."
+      }
+    },
+    {
+      "term": {
+        "en": "nitrogen",
+        "vi": "nitơ"
+      },
+      "meaning": {
+        "en": "The gas that makes up most of the air we breathe.",
+        "vi": "Chất khí chiếm phần lớn không khí mà ta thở."
+      }
+    },
+    {
+      "term": {
+        "en": "direction",
+        "vi": "chiều, hướng"
+      },
+      "meaning": {
+        "en": "The way something is moving, such as left or right.",
+        "vi": "Hướng mà một vật chuyển động, chẳng hạn trái hay phải."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is odd about the way Triton moves?",
+        "vi": "Cách Triton chuyển động có gì lạ?"
+      },
+      "choices": [
+        {
+          "en": "It never, ever moves at all",
+          "vi": "Nó không hề chuyển động"
+        },
+        {
+          "en": "It jumps up and down",
+          "vi": "Nó nhảy lên nhảy xuống"
+        },
+        {
+          "en": "It goes around backward",
+          "vi": "Nó bay ngược chiều"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Neptune spins one way, and Triton travels around it the other way.",
+        "vi": "Sao Hải Vương quay một chiều, còn Triton bay quanh nó theo chiều ngược lại."
+      }
+    },
+    {
+      "question": {
+        "en": "Where was Triton long ago, before Neptune caught it?",
+        "vi": "Ngày xưa, trước khi bị Sao Hải Vương bắt, Triton ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Far out, going around the Sun",
+          "vi": "Ở rất xa, bay quanh Mặt Trời"
+        },
+        {
+          "en": "Close to the Earth, next to our Moon",
+          "vi": "Gần Trái Đất, bên cạnh Mặt Trăng của ta"
+        },
+        {
+          "en": "Deep inside Neptune",
+          "vi": "Sâu bên trong Sao Hải Vương"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Scientists think it was an icy world in the cold outer region, like Pluto.",
+        "vi": "Các nhà khoa học nghĩ nó từng là một thiên thể băng giá ở vùng xa lạnh lẽo, giống Sao Diêm Vương."
+      }
+    }
+  ],
+  "related": [
+    "neptune-found-by-math",
+    "why-pluto-is-a-dwarf-planet",
+    "plutos-heart",
+    "enceladus-ice-geysers"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Triton",
+      "url": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+      "title": "NASA: Neptune Facts",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    },
+    {
+      "title": "Physics World: How Triton met Neptune (2006)",
+      "url": "https://physicsworld.com/a/how-triton-met-neptune/"
+    },
+    {
+      "title": "The trans- and post-capture orbital evolution of Triton (arXiv)",
+      "url": "https://arxiv.org/abs/2409.16983"
+    },
+    {
+      "title": "Wikipedia: Triton",
+      "url": "https://en.wikipedia.org/wiki/Triton_%28moon%29"
+    }
+  ]
+}
