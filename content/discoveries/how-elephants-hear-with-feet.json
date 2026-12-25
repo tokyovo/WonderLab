@@ -1,0 +1,186 @@
+{
+  "slug": "how-elephants-hear-with-feet",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🐘",
+  "title": {
+    "en": "How Elephants Hear with Their Feet",
+    "vi": "Voi nghe bằng chân như thế nào?"
+  },
+  "hook": {
+    "en": "A rumble can travel through the ground. Elephants stand still and feel it.",
+    "vi": "Tiếng gầm trầm có thể truyền qua mặt đất. Voi đứng yên và cảm nhận nó."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An African elephant walking over dry ground with one front foot lifted",
+      "vi": "Voi châu Phi đi trên nền đất khô, một chân trước đang nhấc lên"
+    },
+    "credit": "Simon Tonge",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/12142906"
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists sent an elephant warning call through the ground only. What did the herd do?",
+      "vi": "Người ta truyền tiếng voi báo động chỉ qua lòng đất. Đàn voi đã làm gì?"
+    },
+    "choices": [
+      {
+        "en": "They started to dig up the call",
+        "vi": "Chúng đào đất tìm tiếng kêu"
+      },
+      {
+        "en": "They moved close together",
+        "vi": "Chúng đứng sát lại với nhau"
+      },
+      {
+        "en": "They noticed nothing at all",
+        "vi": "Chúng chẳng nhận ra gì cả"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "They felt the call in the ground. But they reacted only when it came from a herd they knew.",
+      "vi": "Chúng cảm nhận được tiếng kêu trong đất. Nhưng chỉ phản ứng khi đó là tiếng của đàn quen."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Elephants make very deep rumbles. Some are so deep that we can hardly hear them. A rumble goes through the air. It also goes through the ground!\n\nFar away, another herd stops walking. Everyone stands very still. Some lean forward on their toes. One lifts a foot.\n\nThey are listening with their feet! The ground trembles just a tiny bit, and their big soft feet can feel it.\n\nIs it a warning? Then they move close together and wait.",
+      "explorer": "In 1992, a scientist sat hidden beside a water hole in Namibia. Again and again, she saw something odd. A whole herd froze at once, with ears flat. The elephants leaned forward onto their toes, and some lifted a foot. What were they doing?\n\nShe had studied tiny insects that listen with their legs. Could elephants do the same?\n\nTo find out, her team sent recorded alarm calls into the ground. Microphones checked that nothing could be heard in the air. The elephants still noticed! They bunched together. Even better, they reacted to calls from herds they knew, but not to calls from strangers.\n\nThe feet are full of sensors that notice trembling. We have sensors like that too, in our skin. You can feel them at work when you touch a loudspeaker playing deep notes.",
+      "adult": "When an elephant rumbles, it sends out two messages at once. One travels through the air. The other runs along the ground, a faint trembling at about 20 vibrations per second.\n\nThat elephants can use this second message was shown at a water hole in Etosha National Park in Namibia. Researchers played recorded alarm calls into the soil and made sure that nothing was audible above it. Herds moved closer together. They reacted clearly when the caller belonged to a herd they knew, and not when it was a stranger. An alarm in the air made them run. The same alarm in the ground made them stay and pay attention, perhaps because it sounded farther away.\n\nIs this really hearing? Strictly speaking, much of it is touch. An elephant's foot holds clusters of pressure sensors that respond to vibration. But there seems to be a second route as well: from the foot up through the bones of the leg to the inner ear. Leaning forward would help with that, since the front legs then carry more of the weight.\n\nHow much each of the two routes contributes is not yet settled. Nor is it known how often elephants send messages through the ground on purpose. Some may simply be noticed in passing, like footsteps in the apartment upstairs.",
+      "deep_dive": "How far does such a signal reach? You will often read of 16 kilometers for calls and 32 kilometers for footsteps. Those figures come from a study published in 2000, and they are worth a closer look. The researchers recorded real vibrations 40 meters from the animals. The large distances were calculated with a model, for sensitive instruments and not for elephants. A study from Kenya in 2018 was more careful. It found that signals travel farthest over sandy ground with little background noise, on a scale of kilometers. Rock, traffic and wind shorten the range.\n\nThe two messages do not arrive together. In the study from 2000, sound moved through the air at 309 meters per second, but through the ground at only about 250. In principle, an elephant could use the delay between them to judge how far away the caller is. Whether it does so has not been shown.\n\nThe ear itself is built for deep notes. The tiny bones in an elephant's middle ear are about nine times as heavy as ours. In 2026, researchers measured how they respond when the skull is made to vibrate. At low pitches, they moved three to four times as strongly as in humans. Elephants also have a muscle that can close the ear canal. This may make bone sound louder, much as your own humming grows louder when you cover your ears.\n\nOne point deserves caution. Many of the field experiments come from one research group and one region. The basic finding is well supported, but we would know more if other teams repeated it elsewhere.\n\nMeanwhile, people have begun to listen too. Ground sensors can pick up rumbles and work out where they came from. In time, this could help protect elephants without anyone having to follow them, and perhaps warn villages before a herd walks into the fields."
+    },
+    "vi": {
+      "kids": "Voi phát ra những tiếng gầm rất trầm. Có tiếng trầm đến mức chúng ta gần như không nghe thấy. Tiếng gầm truyền đi trong không khí. Nó còn truyền qua cả mặt đất nữa!\n\nỞ tít đằng xa, một đàn voi khác dừng bước. Cả đàn đứng im phăng phắc. Có con nhón chân ngả người về phía trước. Có con nhấc một chân lên.\n\nChúng đang nghe bằng chân đấy! Mặt đất chỉ rung lên một chút xíu, vậy mà những bàn chân to và mềm vẫn cảm nhận được.\n\nCó phải tiếng báo động không? Thế là cả đàn đứng sát vào nhau và chờ xem sao.",
+      "explorer": "Năm 1992, một nhà khoa học ngồi nấp bên một vũng nước ở Namibia. Hết lần này đến lần khác, có một cảnh lạ lặp lại. Cả đàn voi bỗng đứng sững cùng lúc, tai ép sát vào đầu. Chúng nhón chân ngả người về phía trước, vài con nhấc một chân lên. Chúng đang làm gì vậy?\n\nNhà khoa học ấy từng nghiên cứu những con côn trùng tí hon nghe bằng chân. Biết đâu voi cũng làm được?\n\nĐể tìm hiểu, nhóm nghiên cứu truyền tiếng voi báo động đã ghi âm vào lòng đất. Micrô được đặt sẵn để chắc chắn rằng trong không khí không có tiếng gì. Vậy mà đàn voi vẫn nhận ra! Chúng đứng dồn lại với nhau. Hay hơn nữa, chúng phản ứng với tiếng của đàn quen, còn tiếng của voi lạ thì không.\n\nBàn chân voi có rất nhiều cảm biến nhận ra rung động. Da chúng ta cũng có loại cảm biến như thế. Em có thể cảm nhận chúng hoạt động khi chạm tay vào chiếc loa đang phát nốt trầm.",
+      "adult": "Mỗi khi voi gầm trầm, nó gửi đi cùng lúc hai tín hiệu. Một tín hiệu truyền trong không khí. Tín hiệu kia chạy dọc mặt đất, một rung động rất khẽ với khoảng 20 nhịp mỗi giây.\n\nChuyện voi sử dụng được tín hiệu thứ hai đã được chứng minh bên một vũng nước ở vườn quốc gia Etosha, Namibia. Các nhà nghiên cứu phát tiếng báo động đã ghi âm vào lòng đất và kiểm tra để bên trên không nghe thấy gì. Các đàn voi đứng sát lại với nhau. Chúng phản ứng rõ rệt khi tiếng kêu thuộc về một đàn quen, còn với tiếng của voi lạ thì không. Báo động trong không khí khiến chúng bỏ chạy. Cũng tiếng báo động ấy, khi truyền trong đất, lại khiến chúng ở yên và chú ý, có lẽ vì nghe như ở xa hơn.\n\nĐó có thật sự là nghe không? Nói cho chặt chẽ thì phần lớn là xúc giác. Bàn chân voi có những cụm thụ thể áp lực phản ứng với rung động. Nhưng dường như còn một con đường thứ hai: từ bàn chân, qua xương chân, lên tới tai trong. Ngả người về phía trước có thể giúp ích cho việc này, vì khi đó hai chân trước chịu nhiều trọng lượng hơn.\n\nMỗi con đường đóng góp bao nhiêu thì vẫn chưa ngã ngũ. Người ta cũng chưa biết voi có thường cố ý gửi tin qua mặt đất hay không. Có thể nhiều tín hiệu chỉ tình cờ được nhận ra, giống như ta nghe tiếng bước chân ở tầng trên.",
+      "deep_dive": "Tín hiệu như vậy đi được bao xa? Nhiều nơi viết rằng tiếng gầm đi được 16 kilômét, còn tiếng bước chân đi được 32 kilômét. Các con số này xuất phát từ một nghiên cứu công bố năm 2000, và đáng được xem lại cho kỹ. Các nhà nghiên cứu đã ghi rung động thật ở cách con vật 40 mét. Còn những khoảng cách lớn là kết quả tính bằng mô hình, dành cho máy đo nhạy chứ không phải cho voi. Một nghiên cứu ở Kenya năm 2018 thận trọng hơn. Theo đó, tín hiệu đi xa nhất trên nền đất cát ít tiếng ồn, ở mức hàng kilômét. Đá, xe cộ và gió làm tầm truyền ngắn lại.\n\nHai tín hiệu không đến cùng lúc. Trong nghiên cứu năm 2000, âm thanh đi trong không khí với tốc độ 309 mét mỗi giây, còn trong đất chỉ khoảng 250. Về nguyên tắc, voi có thể dựa vào độ trễ ấy để ước lượng kẻ phát tiếng đang ở cách bao xa. Voi có làm thế thật không thì chưa ai chứng minh được.\n\nBản thân đôi tai voi cũng được cấu tạo cho nốt trầm. Những chiếc xương bé xíu trong tai giữa của voi nặng gấp khoảng chín lần của người. Năm 2026, các nhà nghiên cứu đo xem chúng phản ứng ra sao khi hộp sọ bị làm rung. Ở âm trầm, chúng chuyển động mạnh gấp ba đến bốn lần so với ở người. Voi còn có một cơ có thể khép ống tai lại. Có lẽ nhờ vậy âm thanh truyền qua xương nghe to hơn, giống như khi ta bịt tai mà ngân nga thì nghe tiếng mình to hẳn lên.\n\nCó một điểm cần thận trọng. Nhiều thí nghiệm ngoài thực địa do cùng một nhóm thực hiện, ở cùng một vùng. Phát hiện cơ bản có bằng chứng tốt, nhưng ta sẽ hiểu hơn nếu có nhóm khác lặp lại ở nơi khác.\n\nTrong lúc đó, con người cũng bắt đầu lắng nghe. Cảm biến đặt trong đất có thể thu tiếng gầm và tính ra nơi phát tiếng. Mai này, cách ấy có thể giúp bảo vệ voi mà không cần ai phải bám theo, và biết đâu còn báo trước cho dân làng khi đàn voi sắp vào ruộng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Elephants also lay their trunks flat on the ground, maybe to feel the trembling even better!",
+    "vi": "Voi còn đặt vòi nằm sát mặt đất, có lẽ để cảm nhận rung động rõ hơn nữa!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "rumble",
+        "vi": "tiếng gầm trầm"
+      },
+      "meaning": {
+        "en": "A long, very deep sound.",
+        "vi": "Âm thanh dài và rất trầm."
+      }
+    },
+    {
+      "term": {
+        "en": "vibration",
+        "vi": "rung động"
+      },
+      "meaning": {
+        "en": "A tiny, quick shaking.",
+        "vi": "Sự rung lắc rất nhỏ và nhanh."
+      }
+    },
+    {
+      "term": {
+        "en": "herd",
+        "vi": "đàn"
+      },
+      "meaning": {
+        "en": "A group of animals that live together.",
+        "vi": "Nhóm con vật sống cùng nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where can an elephant's rumble travel?",
+        "vi": "Tiếng gầm của voi có thể truyền đi ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In the air and the ground",
+          "vi": "Trong không khí và mặt đất"
+        },
+        {
+          "en": "Only inside its long trunk",
+          "vi": "Chỉ ở trong chiếc vòi dài"
+        },
+        {
+          "en": "Only under the deep sea",
+          "vi": "Chỉ ở dưới biển sâu"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It goes both ways at the same time.",
+        "vi": "Nó đi theo cả hai đường cùng một lúc."
+      }
+    },
+    {
+      "question": {
+        "en": "What might elephants do when they feel a sound in the ground?",
+        "vi": "Khi cảm nhận âm thanh trong đất, voi có thể làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Splash each other with water",
+          "vi": "Phun nước vào người nhau thật vui"
+        },
+        {
+          "en": "Run around in small circles",
+          "vi": "Chạy vòng vòng thành vòng tròn"
+        },
+        {
+          "en": "Stand still and lean forward",
+          "vi": "Đứng yên, ngả về phía trước"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Standing still helps them feel the tiny trembling.",
+        "vi": "Đứng yên giúp chúng cảm nhận rung động rất nhỏ."
+      }
+    }
+  ],
+  "related": [
+    "why-elephants-have-trunks",
+    "how-whales-talk",
+    "how-otters-hold-hands"
+  ],
+  "sources": [
+    {
+      "title": "Stanford Medicine: Elephants communicate by ground vibration",
+      "url": "https://med.stanford.edu/news/all-news/2007/05/caller-id-in-the-wild-african-elephants-communicate-by-ground-vibration-stanford-researcher-finds"
+    },
+    {
+      "title": "KQED: How elephants listen with their feet",
+      "url": "https://kqed.org/science/1926248/how-elephants-listen-with-their-feet"
+    },
+    {
+      "title": "National Wildlife Federation: Secret sounds of elephants",
+      "url": "https://www.nwf.org/en/Magazines/National-Wildlife/2005/Secret-Sounds-of-Elephants"
+    },
+    {
+      "title": "Seismic properties of Asian elephant calls and steps (2000)",
+      "url": "https://doi.org/10.1121/1.1323460"
+    },
+    {
+      "title": "Classifying elephant behaviour through seismic vibrations (2018)",
+      "url": "https://doi.org/10.1016/j.cub.2018.03.062"
+    },
+    {
+      "title": "Bone-conduction hearing in elephants and humans (2026)",
+      "url": "https://doi.org/10.3389/fauot.2026.1744613"
+    },
+    {
+      "title": "Wikipedia: Elephant communication",
+      "url": "https://en.wikipedia.org/wiki/Elephant_communication"
+    }
+  ]
+}
