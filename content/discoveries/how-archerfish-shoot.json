@@ -1,0 +1,182 @@
+{
+  "slug": "how-archerfish-shoot",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🏹",
+  "title": {
+    "en": "How Archerfish Shoot",
+    "vi": "Cá mang rổ bắn nước thế nào"
+  },
+  "hook": {
+    "en": "A bug sits safely on a leaf above the river. Then a fish spits.",
+    "vi": "Con bọ đậu yên trên chiếc lá phía trên mặt sông. Rồi một con cá phun nước."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A silver archerfish with black bands just below the water, its reflection above it",
+      "vi": "Một con cá mang rổ màu bạc có vạch đen bơi sát mặt nước, phía trên là bóng của nó"
+    },
+    "credit": "Pierre Pericard",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/580492570"
+  },
+  "guess": {
+    "question": {
+      "en": "An archerfish spits water at a bug and knocks it down. Why does the shot hit so hard?",
+      "vi": "Cá mang rổ phun nước làm con bọ rơi xuống. Vì sao cú bắn mạnh đến thế?"
+    },
+    "choices": [
+      {
+        "en": "The back of the jet catches up with the front",
+        "vi": "Phần nước sau đuổi kịp phần nước trước"
+      },
+      {
+        "en": "The fish mixes sand into the water",
+        "vi": "Con cá trộn cát vào nước"
+      },
+      {
+        "en": "The water is boiling hot",
+        "vi": "Nước nóng như sôi"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The fish pushes the last water out faster than the first. It all piles up into one heavy drop at the target.",
+      "vi": "Cá đẩy phần nước sau ra nhanh hơn phần trước. Tất cả dồn thành một giọt nặng khi tới đích."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "An archerfish swims just under the water and looks up. There is a bug on a leaf! The fish cannot climb and it cannot fly. So it spits.\n\nIt makes a tube with its tongue and the roof of its mouth. Then it squeezes, and a jet of water shoots out. Splash! The bug falls into the river, and the fish rushes to eat it.\n\nYoung archerfish miss a lot. They have to practice, just as you do when you learn to throw a ball.",
+      "explorer": "Archerfish live in rivers and mangrove swamps from India to northern Australia, and in Vietnam too. Most are about as long as your hand, yet they can hit insects high above the water. Some shots reach two meters or more.\n\nAiming is tricky. Light bends when it passes from air into water, so from below, the bug is not quite where it seems to be. The fish has to allow for that.\n\nThe jet itself is clever. The fish opens and closes its mouth so that the water at the back leaves faster than the water at the front. On the way up, the back catches up. Just before the target, the jet gathers into one fat drop that hits hard.\n\nAfter that, speed matters. Other fish want the bug as well. An archerfish needs only a moment to judge where it will land, and then darts to that spot.",
+      "adult": "Insects hold on tightly. A grasshopper can cling to a leaf with about ten times its own weight. To knock it off with a mouthful of water, a small fish needs more force than its muscles could give directly.\n\nFor almost 250 years, people looked for a special organ inside the fish. In 2012, a team in Italy found that the secret lies outside it, in the air. High-speed film showed that water leaves the mouth at around two meters per second, but the later part is faster than the first. As the rear runs into the front, the head of the jet swells and gains energy. It strikes with about six times the power that the fish's muscles could produce.\n\nThe gun barrel is simple: a groove in the roof of the mouth, closed from below by the tongue. The fish snaps its gill covers shut and drives water through.\n\nArcherfish also learn. In a study published in 2024, scientists blew a steady wind across the tank. At first the shots missed. After several tries the fish aimed to one side and hit again. When the wind stopped, they missed in the opposite direction, which shows that they had truly changed their aim.\n\nThey are good with pictures as well. In 2016, archerfish trained in the lab learned to spit at one human face and leave dozens of others alone.",
+      "deep_dive": "Shooting is only one part of an archerfish's hunt. First it must find a motionless insect among leaves, through a rippling surface. Then it must solve a problem of optics. Unless the fish looks straight up, light from the target bends at the water's surface, and the error changes with angle and distance. The fish usually shoot at a steep angle, around 74 degrees on average, but they still hit from other positions. How much of this skill is inborn and how much is practice is still being studied. Young fish begin at about 2.5 centimeters long and miss often.\n\nThe jet can be tuned. By changing how it opens and closes its mouth, the fish shifts the point at which the water gathers, so that the punch arrives at the right height. Researchers at Bayreuth in Germany found that archerfish use similar jets under water to stir up food buried in the mud.\n\nOnce the insect falls, a race begins. In less than a tenth of a second, the fish takes in the height, speed and direction of the falling prey. Then its body bends into the shape of a C and springs away toward the landing point. This turn is among the fastest known in bony fish. It is not corrected along the way, so the decision has to be right from the start.\n\nIf the prey is low enough, there is another way. An archerfish can jump from almost a standstill to more than twice its body length. In one study, jumping brought success in about 70 percent of attempts, and it leaves no fallen prey for rivals to steal.\n\nThe face experiments raise a wider question. People recognize faces with help from a part of the brain called the neocortex. Fish have nothing like it. That archerfish can still separate one face from another suggests that a simpler brain can learn the task, at least with flat pictures on a screen. It does not mean that they know us as persons."
+    },
+    "vi": {
+      "kids": "Cá mang rổ bơi sát mặt nước và ngước nhìn lên. Có con bọ trên chiếc lá kìa! Cá không biết trèo, cũng chẳng biết bay. Thế là nó phun nước.\n\nNó ép lưỡi vào vòm miệng thành một cái ống. Rồi nó bóp mạnh, tia nước vọt ra. Bộp! Con bọ rơi xuống sông, và cá lao tới đớp lấy.\n\nCá mang rổ con hay bắn trượt lắm. Chúng phải tập nhiều, y như bạn khi học ném bóng.",
+      "explorer": "Cá mang rổ, còn gọi là cá cung thủ, sống ở sông và rừng ngập mặn từ Ấn Độ đến miền bắc nước Úc, có cả ở Việt Nam. Phần lớn chỉ dài cỡ bàn tay bạn, vậy mà chúng bắn trúng côn trùng đậu cao trên mặt nước. Có cú bắn lên tới hai mét hoặc hơn.\n\nNgắm bắn không dễ chút nào. Ánh sáng bị bẻ cong khi đi từ không khí vào nước, nên nhìn từ dưới lên, con bọ không ở đúng chỗ mà mắt cá thấy. Cá phải tính đến điều đó.\n\nTia nước cũng rất khéo. Cá mở và khép miệng sao cho phần nước sau ra nhanh hơn phần nước trước. Trên đường bay, phần sau đuổi kịp phần trước. Ngay trước khi tới đích, tia nước dồn thành một giọt to và đập rất mạnh.\n\nSau đó phải thật nhanh. Những con cá khác cũng muốn ăn con bọ. Cá mang rổ chỉ cần một thoáng để đoán con bọ sẽ rơi ở đâu, rồi phóng ngay tới đó.",
+      "adult": "Côn trùng bám rất chắc. Một con châu chấu có thể bám vào lá với lực gấp khoảng mười lần trọng lượng của nó. Để hất nó xuống bằng một ngụm nước, con cá nhỏ cần lực lớn hơn mức mà cơ bắp của nó tạo ra được trực tiếp.\n\nSuốt gần 250 năm, người ta tìm kiếm một cơ quan đặc biệt bên trong con cá. Năm 2012, một nhóm nghiên cứu ở Ý phát hiện bí mật nằm ở bên ngoài, ngay trong không khí. Phim quay tốc độ cao cho thấy nước rời miệng cá với tốc độ khoảng hai mét mỗi giây, nhưng phần ra sau lại nhanh hơn phần ra trước. Khi phần sau dồn vào phần trước, đầu tia nước phình ra và nhận thêm năng lượng. Nó đập vào đích với công suất gấp khoảng sáu lần mức mà cơ của cá có thể tạo ra.\n\nNòng súng thì đơn giản: một cái rãnh trên vòm miệng, được lưỡi đậy kín từ bên dưới. Cá khép mạnh nắp mang và đẩy nước phóng qua đó.\n\nCá mang rổ còn biết học. Trong một nghiên cứu công bố năm 2024, các nhà khoa học thổi gió đều ngang mặt bể. Ban đầu cá bắn trượt. Sau vài lần thử, chúng ngắm lệch sang một bên và lại trúng. Khi gió ngừng, chúng bắn lệch về phía ngược lại, chứng tỏ chúng đã thật sự thay đổi cách ngắm.\n\nChúng cũng giỏi nhận ra hình ảnh. Năm 2016, cá mang rổ được huấn luyện trong phòng thí nghiệm đã học được cách phun nước vào một khuôn mặt người và bỏ qua hàng chục khuôn mặt khác.",
+      "deep_dive": "Bắn nước chỉ là một phần trong cuộc săn của cá mang rổ. Trước hết nó phải tìm ra con côn trùng nằm im giữa đám lá, qua mặt nước gợn sóng. Tiếp đó là một bài toán quang học. Trừ khi cá nhìn thẳng lên, ánh sáng từ mục tiêu bị khúc xạ ở mặt nước, và độ lệch thay đổi theo góc nhìn cùng khoảng cách. Cá thường bắn ở góc khá dốc, trung bình khoảng 74 độ, nhưng ở vị trí khác vẫn bắn trúng. Bao nhiêu phần kỹ năng này là bẩm sinh, bao nhiêu phần nhờ luyện tập thì vẫn đang được nghiên cứu. Cá con bắt đầu bắn khi dài khoảng 2,5 xentimét và trượt khá nhiều.\n\nTia nước có thể điều chỉnh được. Bằng cách thay đổi lúc mở và khép miệng, cá dịch chuyển điểm mà nước dồn lại, để cú đập xảy ra ở đúng độ cao. Các nhà nghiên cứu ở Bayreuth, Đức, nhận thấy cá mang rổ còn dùng những tia tương tự dưới nước để xới thức ăn vùi trong bùn.\n\nKhi con mồi rơi, cuộc đua bắt đầu. Trong chưa đến một phần mười giây, cá nắm được độ cao, tốc độ và hướng rơi của con mồi. Rồi thân nó uốn cong thành hình chữ C và bật về phía điểm rơi. Cú xoay này thuộc hàng nhanh nhất từng biết ở cá xương. Nó không được chỉnh lại giữa đường, nên quyết định phải đúng ngay từ đầu.\n\nNếu con mồi ở đủ thấp thì còn một cách nữa. Từ trạng thái gần như đứng yên, cá mang rổ có thể nhảy cao hơn hai lần chiều dài cơ thể. Trong một nghiên cứu, cách nhảy thành công khoảng 70 phần trăm số lần, lại không để con mồi rơi vào miệng đối thủ.\n\nThí nghiệm về khuôn mặt gợi ra một câu hỏi rộng hơn. Con người nhận ra khuôn mặt với sự hỗ trợ của một vùng não gọi là tân vỏ não. Cá không có vùng nào như vậy. Việc cá mang rổ vẫn phân biệt được mặt người này với mặt người khác cho thấy một bộ não đơn giản hơn cũng học được việc đó, ít nhất là với hình phẳng trên màn hình. Điều này không có nghĩa là chúng quen biết từng người chúng ta."
+    }
+  },
+  "didYouKnow": {
+    "en": "In a lab, archerfish learned to spit at one human face and leave dozens of other faces alone!",
+    "vi": "Trong phòng thí nghiệm, cá mang rổ học được cách phun nước vào đúng một khuôn mặt người và bỏ qua hàng chục mặt khác!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "jet",
+        "vi": "tia nước"
+      },
+      "meaning": {
+        "en": "A thin, fast stream of water.",
+        "vi": "Dòng nước mảnh phóng ra rất nhanh."
+      }
+    },
+    {
+      "term": {
+        "en": "aim",
+        "vi": "ngắm"
+      },
+      "meaning": {
+        "en": "To point something at what you want to hit.",
+        "vi": "Hướng một vật vào đúng thứ mình muốn trúng."
+      }
+    },
+    {
+      "term": {
+        "en": "mangrove",
+        "vi": "rừng ngập mặn"
+      },
+      "meaning": {
+        "en": "A forest that grows in salty water by the sea.",
+        "vi": "Khu rừng mọc trong nước mặn ở ven biển."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does an archerfish make its water gun?",
+        "vi": "Cá mang rổ làm \"súng nước\" bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "With a hollow plant stem",
+          "vi": "Bằng một cọng cây rỗng"
+        },
+        {
+          "en": "With its tail",
+          "vi": "Bằng cái đuôi"
+        },
+        {
+          "en": "With its tongue and the roof of its mouth",
+          "vi": "Bằng lưỡi và vòm miệng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The tongue and a groove above it form a narrow tube. The fish then squeezes the water through.",
+        "vi": "Lưỡi và cái rãnh phía trên tạo thành ống hẹp. Cá ép nước phóng qua ống đó."
+      }
+    },
+    {
+      "question": {
+        "en": "What is true about young archerfish?",
+        "vi": "Điều nào đúng về cá mang rổ con?"
+      },
+      "choices": [
+        {
+          "en": "They never miss",
+          "vi": "Chúng không bao giờ trượt"
+        },
+        {
+          "en": "They often miss and must practice",
+          "vi": "Chúng hay trượt và phải tập"
+        },
+        {
+          "en": "They shoot sand and not water",
+          "vi": "Chúng bắn cát chứ không bắn nước"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Shooting well takes experience. Even adults have to adjust their aim when something changes.",
+        "vi": "Muốn bắn giỏi phải có kinh nghiệm. Ngay cả cá lớn cũng phải chỉnh cách ngắm khi có gì thay đổi."
+      }
+    }
+  ],
+  "related": [
+    "how-pistol-shrimp-snap",
+    "how-mantis-shrimp-punch",
+    "how-octopuses-think"
+  ],
+  "sources": [
+    {
+      "title": "University of Queensland: This fish can recognise human faces",
+      "url": "https://news.uq.edu.au/2016-06-09-you-fish-can-recognise-human-faces"
+    },
+    {
+      "title": "Scientific American: Fish shoots down prey with super-powered jet",
+      "url": "https://www.scientificamerican.com/blog/observations/fish-shoots-down-prey-with-super-powered-jet-video/"
+    },
+    {
+      "title": "eLife (2024): The archerfish uses motor adaptation in shooting",
+      "url": "https://elifesciences.org/articles/92909"
+    },
+    {
+      "title": "Scientific Reports (2016): Discrimination of human faces by archerfish",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4895153/"
+    },
+    {
+      "title": "Live Science: Archerfish snag more prey with amazing jumps",
+      "url": "https://www.livescience.com/58748-archer-fish-spit-and-jump.html"
+    },
+    {
+      "title": "Wikipedia: Archerfish",
+      "url": "https://en.wikipedia.org/wiki/Archerfish"
+    }
+  ]
+}
