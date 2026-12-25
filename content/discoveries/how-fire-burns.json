@@ -36,8 +36,8 @@
         "vi": "Chỉ có không khí"
       },
       {
-        "en": "Gas that came out of the hot wood",
-        "vi": "Chất khí bay ra từ gỗ nóng"
+        "en": "Gas from the hot wood",
+        "vi": "Khí bay ra từ gỗ nóng"
       }
     ],
     "correct": 2,
@@ -105,11 +105,11 @@
       "choices": [
         {
           "en": "Something to burn, heat and oxygen",
-          "vi": "Chất cháy được, sức nóng và oxygen"
+          "vi": "Chất cháy, sức nóng và oxygen"
         },
         {
-          "en": "Water, wind and stones",
-          "vi": "Nước, gió và đá"
+          "en": "Cold water, strong wind and stones",
+          "vi": "Nước mát, gió mạnh và vài hòn đá"
         },
         {
           "en": "Light, sand and smoke",
@@ -137,8 +137,8 @@
           "vi": "Khoảng 430 triệu năm"
         },
         {
-          "en": "About 10,000 years",
-          "vi": "Khoảng 10.000 năm"
+          "en": "About 10 thousand years",
+          "vi": "Khoảng 10 nghìn năm"
         }
       ],
       "correct": 1,

@@ -28,12 +28,12 @@
     },
     "choices": [
       {
-        "en": "It stays there, hanging in the air",
+        "en": "It hangs there in the air",
         "vi": "Nó vẫn treo lơ lửng ở đó"
       },
       {
-        "en": "It drops at once",
-        "vi": "Nó rơi xuống ngay"
+        "en": "It drops to the floor at once",
+        "vi": "Nó rơi ngay xuống sàn nhà"
       },
       {
         "en": "It catches fire",
@@ -105,7 +105,7 @@
       "choices": [
         {
           "en": "Bright light",
-          "vi": "Ánh sáng mạnh"
+          "vi": "Ánh sáng thật mạnh"
         },
         {
           "en": "Loud music",

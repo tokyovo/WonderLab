@@ -28,16 +28,16 @@
     },
     "choices": [
       {
-        "en": "Completely, for 2,000 years",
-        "vi": "Hiểu hết từ 2.000 năm trước"
+        "en": "Completely, for 2,000 years now",
+        "vi": "Hiểu hết từ hơn 2.000 năm trước"
       },
       {
         "en": "They have never studied it",
         "vi": "Chưa ai từng nghiên cứu"
       },
       {
-        "en": "Partly, some of it is still a puzzle",
-        "vi": "Hiểu một phần, vẫn còn điều bí ẩn"
+        "en": "Partly, it is still a puzzle",
+        "vi": "Hiểu một phần, còn lại bí ẩn"
       }
     ],
     "correct": 2,
@@ -108,7 +108,7 @@
           "vi": "Phấn hoa bám vào lông"
         },
         {
-          "en": "It glows in the dark",
+          "en": "It glows brightly in the dark",
           "vi": "Ong phát sáng trong tối"
         },
         {
@@ -129,16 +129,16 @@
       },
       "choices": [
         {
-          "en": "It makes things heavier",
-          "vi": "Làm vật nặng hơn"
+          "en": "Things get much heavier",
+          "vi": "Hai vật nặng hơn hẳn"
         },
         {
-          "en": "It makes things touch in more places",
-          "vi": "Làm hai vật chạm nhau ở nhiều chỗ hơn"
+          "en": "Things touch in more spots",
+          "vi": "Hai vật chạm nhau nhiều hơn"
         },
         {
-          "en": "It paints them with glue",
-          "vi": "Phết keo lên chúng"
+          "en": "Things get covered in glue",
+          "vi": "Hai vật được phết một lớp keo"
         }
       ],
       "correct": 1,

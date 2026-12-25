@@ -25,12 +25,12 @@
     },
     "choices": [
       {
-        "en": "Tiny switches in computer chips",
-        "vi": "Công tắc tí hon trong chip máy tính"
+        "en": "Switches in computer chips",
+        "vi": "Công tắc trong chip máy tính"
       },
       {
-        "en": "Bricks for houses",
-        "vi": "Gạch xây nhà"
+        "en": "Red bricks for building houses",
+        "vi": "Những viên gạch đỏ để xây nhà"
       },
       {
         "en": "Paper clips",
@@ -105,11 +105,11 @@
           "vi": "Bóng đèn bị lạnh quá"
         },
         {
-          "en": "The lamp is tired",
-          "vi": "Cái đèn mệt rồi"
+          "en": "The lamp is tired and needs a nap",
+          "vi": "Cái đèn mệt quá nên đi ngủ rồi"
         },
         {
-          "en": "Electricity cannot go all the way around",
+          "en": "Electricity can't go all around",
           "vi": "Điện không đi hết vòng được"
         }
       ],
@@ -126,8 +126,8 @@
       },
       "choices": [
         {
-          "en": "A tiny bell",
-          "vi": "Một chiếc chuông nhỏ"
+          "en": "A tiny bell that rings",
+          "vi": "Một chiếc chuông nhỏ reo lên"
         },
         {
           "en": "A spring letting go",
