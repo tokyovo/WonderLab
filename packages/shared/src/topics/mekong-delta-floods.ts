@@ -85,18 +85,18 @@ export const mekongDeltaFloods = defineTopic({
     en: {
       question: "Guess first: why does the Mekong Delta flood most years?",
       choices: [
-        "The sea freezes",
-        "Monsoon rain raises the river onto a flat delta",
+        "The sea freezes and blocks the river",
+        "Monsoon rain makes the river rise",
         "Earthquakes lift the fields",
       ],
       correctIndex: 1,
-      explanation: "Wet-season rain swells the Mekong across a low, flat delta.",
+      explanation: "Wet-season rain swells the Mekong, and the water spreads across a low, flat delta.",
     },
     vi: {
       question: "Đoán trước: vì sao đồng bằng sông Cửu Long gần như năm nào cũng ngập?",
       choices: [
-        "Biển đóng băng",
-        "Mưa mùa làm nước sông dâng, tràn ra đồng bằng phẳng",
+        "Biển đóng băng, chặn mất cửa sông",
+        "Mưa mùa làm nước sông dâng cao",
         "Động đất nâng ruộng đồng lên",
       ],
       correctIndex: 1,
@@ -130,12 +130,12 @@ export const mekongDeltaFloods = defineTopic({
         quiz: {
           question: "Why does the delta flood in the wet season?",
           choices: [
-            "The river freezes",
-            "Monsoon rain raises a river on flat land",
+            "The river freezes solid",
+            "Heavy rain fills the river",
             "Sand turns into water",
           ],
           correctIndex: 1,
-          explanation: "Wet-season rain plus a low delta makes seasonal floods.",
+          explanation: "Monsoon rain raises the river, and the delta is low and flat, so the water spreads out.",
         },
         previewQuestion: "Where does the extra flood water come from?",
         tryAtHome: {
@@ -198,9 +198,9 @@ export const mekongDeltaFloods = defineTopic({
         quiz: {
           question: "Why can sea-level rise worsen delta floods?",
           choices: [
-            "It cools the monsoon",
-            "High seas slow river drainage",
-            "It stops all rain",
+            "It cools the monsoon winds",
+            "Rivers drain out more slowly",
+            "It stops all rain on land",
           ],
           correctIndex: 1,
           explanation: "A higher sea reduces the slope that lets floodwater escape.",
@@ -220,12 +220,12 @@ export const mekongDeltaFloods = defineTopic({
         quiz: {
           question: "What happens if sediment supply falls while the sea rises?",
           choices: [
-            "The delta always grows",
-            "The delta can lose elevation and flood more easily",
-            "Tides stop",
+            "The delta keeps growing taller",
+            "The land gets lower and floods more",
+            "The tides stop coming in and out",
           ],
           correctIndex: 1,
-          explanation: "Without sediment, subsidence and sea-level rise win.",
+          explanation: "Without new sediment, the land sinks slowly while the sea climbs.",
         },
         previewQuestion: "How can a smaller flood peak still drown a starving delta?",
         openQuestions: [
@@ -249,9 +249,9 @@ export const mekongDeltaFloods = defineTopic({
         quiz: {
           question: "Vì sao đồng bằng bị ngập vào mùa mưa?",
           choices: [
-            "Sông đóng băng",
-            "Mưa mùa làm nước sông dâng lên vùng đất phẳng",
-            "Cát biến thành nước",
+            "Nước sông đóng băng cứng ngắc",
+            "Mưa lớn làm nước sông dâng",
+            "Cát dưới sông biến thành nước",
           ],
           correctIndex: 1,
           explanation: "Mưa nhiều cộng với đồng bằng thấp tạo nên lũ theo mùa.",
@@ -283,9 +283,9 @@ export const mekongDeltaFloods = defineTopic({
         quiz: {
           question: "Cái gì có thể giữ lại phù sa trước khi nó về tới đồng bằng?",
           choices: [
-            "Cây lúa",
-            "Đập thượng nguồn",
-            "Đèn lồng",
+            "Những ruộng lúa ven sông",
+            "Đập ở thượng nguồn",
+            "Đèn lồng thả trên sông",
           ],
           correctIndex: 1,
           explanation: "Hồ chứa sau đập có thể giữ lại phần phù sa từng bồi đắp đồng bằng.",
@@ -318,7 +318,7 @@ export const mekongDeltaFloods = defineTopic({
           question: "Vì sao nước biển dâng có thể làm lũ đồng bằng tệ hơn?",
           choices: [
             "Nó làm gió mùa lạnh đi",
-            "Nước biển cao làm nước sông thoát chậm",
+            "Nước sông thoát ra chậm hơn",
             "Nó làm mọi cơn mưa ngừng lại",
           ],
           correctIndex: 1,
@@ -339,9 +339,9 @@ export const mekongDeltaFloods = defineTopic({
         quiz: {
           question: "Nếu lượng phù sa giảm trong khi nước biển dâng thì sao?",
           choices: [
-            "Châu thổ luôn rộng thêm",
-            "Châu thổ có thể thấp dần và dễ ngập hơn",
-            "Thủy triều ngừng lại",
+            "Châu thổ cứ thế rộng thêm mãi",
+            "Đất thấp dần và dễ ngập hơn",
+            "Thủy triều ngừng lên xuống",
           ],
           correctIndex: 1,
           explanation: "Thiếu phù sa bù đắp, đất sẽ thấp dần so với mực nước biển.",

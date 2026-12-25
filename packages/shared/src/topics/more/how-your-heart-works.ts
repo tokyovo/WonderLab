@@ -89,7 +89,7 @@ export const howYourHeartWorks = defineTopic({
         didYouKnow: "The “lub-dub” you hear is the sound of valves closing, two at a time.",
         quiz: {
           question: "What do the valves in your heart do?",
-          choices: ["Keep blood going the right way", "Make the blood red", "Warm up the blood"],
+          choices: ["Keep blood going one way", "Paint the blood bright red", "Warm up cold blood"],
           correctIndex: 0,
           explanation: "Valves are one-way doors, so blood can't flow backward.",
         },
@@ -108,7 +108,7 @@ export const howYourHeartWorks = defineTopic({
         didYouKnow: "At rest, a newborn baby's heart beats much faster than a grown-up's, often around 120 times a minute.",
         quiz: {
           question: "A heart beats 60 times a minute and pushes out 80 mL each time. How much is that in a minute?",
-          choices: ["140 mL", "4,800 mL, or 4.8 liters", "48 liters"],
+          choices: ["140 mL, or 0.14 liters", "4,800 mL, or 4.8 liters", "48,000 mL, or 48 liters"],
           correctIndex: 1,
           explanation: "60 × 80 = 4,800 mL, which is 4.8 liters.",
         },
@@ -141,7 +141,7 @@ export const howYourHeartWorks = defineTopic({
         didYouKnow: "If the sinoatrial node fails, the atrioventricular node can take over at a slower rate of about 40 to 60 beats a minute.",
         quiz: {
           question: "Why does output stop rising at very high heart rates?",
-          choices: ["The lungs send the blood back", "The ventricles have less time to fill", "The valves lock shut"],
+          choices: ["The lungs push the blood back again", "The heart has less time to fill", "The valves lock themselves shut"],
           correctIndex: 1,
           explanation: "Fast rates shorten diastole, so each beat starts with less blood in the ventricle.",
         },
@@ -158,7 +158,7 @@ export const howYourHeartWorks = defineTopic({
         didYouKnow: "Tiếng “thình thịch” chính là tiếng các van tim đóng lại, mỗi lần hai van.",
         quiz: {
           question: "Van tim làm việc gì?",
-          choices: ["Giữ cho máu đi đúng chiều", "Nhuộm đỏ máu", "Làm ấm máu"],
+          choices: ["Giữ cho máu đi một chiều", "Nhuộm cho máu có màu đỏ", "Làm cho máu ấm lên"],
           correctIndex: 0,
           explanation: "Van là cửa một chiều, nên máu không chảy ngược lại được.",
         },
@@ -177,7 +177,7 @@ export const howYourHeartWorks = defineTopic({
         didYouKnow: "Lúc nghỉ, tim em bé sơ sinh đập nhanh hơn tim người lớn nhiều, thường khoảng 120 nhịp mỗi phút.",
         quiz: {
           question: "Một trái tim đập 60 nhịp mỗi phút, mỗi nhịp đẩy ra 80 mL. Trong một phút, nó bơm được bao nhiêu?",
-          choices: ["140 mL", "4.800 mL, tức 4,8 lít", "48 lít"],
+          choices: ["140 mL, tức 0,14 lít", "4.800 mL, tức 4,8 lít", "48.000 mL, tức 48 lít"],
           correctIndex: 1,
           explanation: "60 × 80 = 4.800 mL, tức là 4,8 lít.",
         },
@@ -210,7 +210,7 @@ export const howYourHeartWorks = defineTopic({
         didYouKnow: "Nếu nút xoang nhĩ ngừng làm việc, nút nhĩ thất có thể thay thế với nhịp chậm hơn, khoảng 40 đến 60 lần mỗi phút.",
         quiz: {
           question: "Vì sao cung lượng ngừng tăng khi nhịp tim rất cao?",
-          choices: ["Phổi đẩy máu ngược trở lại", "Tâm thất có ít thời gian để nhận đầy máu", "Các van bị khóa cứng"],
+          choices: ["Phổi đẩy máu chảy ngược trở lại", "Tim có ít thời gian để nhận máu", "Các van tim bị khóa cứng lại"],
           correctIndex: 1,
           explanation: "Nhịp nhanh làm kỳ tâm trương ngắn lại, nên mỗi nhịp bắt đầu với ít máu hơn trong tâm thất.",
         },

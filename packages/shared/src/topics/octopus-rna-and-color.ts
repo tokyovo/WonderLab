@@ -39,11 +39,11 @@ export const octopusRnaAndColor = defineCoreTopic({
           question: "What helps an octopus change color so quickly?",
           choices: [
             "It paints its skin with ink",
-            "Pigment sacs in the skin expand and shrink",
+            "Sacs of color in its skin stretch",
             "It grows new scales every hour",
           ],
           correctIndex: 1,
-          explanation: "Chromatophores stretch pigment sacs to change the skin's color.",
+          explanation: "Chromatophores stretch pigment sacs and let them shrink again. That changes the skin's color.",
         },
       },
       explorer: {
@@ -60,11 +60,11 @@ export const octopusRnaAndColor = defineCoreTopic({
           question: "What does ADAR do in an octopus?",
           choices: [
             "It paints chromatophores",
-            "It edits RNA so a protein can change without a DNA mutation",
+            "It edits RNA messages",
             "It pumps ink out of the siphon",
           ],
           correctIndex: 1,
-          explanation: "ADAR converts adenosine to inosine in RNA, which can recode the protein.",
+          explanation: "ADAR converts adenosine to inosine in RNA, so the protein can change without any mutation in the DNA.",
         },
       },
       adult: {
@@ -81,7 +81,7 @@ export const octopusRnaAndColor = defineCoreTopic({
           question: "Why might heavy RNA editing slow DNA evolution?",
           choices: [
             "Editing consumes all the animal's ink",
-            "A DNA mutation could disrupt a useful editing site",
+            "DNA changes could spoil edit sites",
             "Edited RNA cannot be translated",
           ],
           correctIndex: 1,
@@ -120,8 +120,8 @@ export const octopusRnaAndColor = defineCoreTopic({
         quiz: {
           question: "Điều gì giúp bạch tuộc đổi màu nhanh như vậy?",
           choices: [
-            "Nó bôi mực lên da",
-            "Các túi màu trong da căng ra và co lại",
+            "Nó tự bôi mực đen lên khắp da",
+            "Túi màu trong da căng ra, co lại",
             "Cứ mỗi giờ nó lại mọc vảy mới",
           ],
           correctIndex: 1,
@@ -142,11 +142,11 @@ export const octopusRnaAndColor = defineCoreTopic({
           question: "ADAR làm gì trong cơ thể bạch tuộc?",
           choices: [
             "Nó nhuộm màu cho tế bào sắc tố",
-            "Nó sửa RNA, nhờ đó protein thay đổi mà DNA không cần đột biến",
+            "Nó sửa các bản tin RNA",
             "Nó đẩy mực ra khỏi ống phun nước",
           ],
           correctIndex: 1,
-          explanation: "ADAR đổi adenosine trên RNA thành inosine, nên protein được tạo ra có thể khác đi.",
+          explanation: "ADAR đổi adenosine trên RNA thành inosine. Nhờ đó protein có thể khác đi mà DNA không cần đột biến.",
         },
       },
       adult: {
@@ -163,7 +163,7 @@ export const octopusRnaAndColor = defineCoreTopic({
           question: "Vì sao sửa RNA nhiều có thể làm DNA tiến hóa chậm lại?",
           choices: [
             "Việc sửa dùng hết mực của bạch tuộc",
-            "Một đột biến DNA có thể làm hỏng vị trí sửa có ích",
+            "Đột biến DNA dễ làm hỏng chỗ sửa",
             "RNA đã sửa không tạo được protein",
           ],
           correctIndex: 1,

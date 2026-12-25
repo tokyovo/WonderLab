@@ -69,8 +69,8 @@ export const whyIsTheOceanBlue = defineTopic({
     en: {
       question: "Guess first: why is the ocean blue?",
       choices: [
-        "It reflects only the sky",
-        "Water absorbs red and returns more blue",
+        "It only mirrors the blue sky",
+        "Water soaks up red light",
         "Salt is blue paint",
       ],
       correctIndex: 1,
@@ -79,8 +79,8 @@ export const whyIsTheOceanBlue = defineTopic({
     vi: {
       question: "Đoán trước: vì sao biển xanh?",
       choices: [
-        "Biển chỉ phản chiếu bầu trời",
-        "Nước hút ánh đỏ và trả lại nhiều ánh xanh",
+        "Biển chỉ phản chiếu bầu trời xanh",
+        "Nước hút bớt ánh sáng đỏ",
         "Muối là sơn màu xanh",
       ],
       correctIndex: 1,
@@ -114,12 +114,12 @@ export const whyIsTheOceanBlue = defineTopic({
         quiz: {
           question: "Why does deep clear ocean water look blue?",
           choices: [
-            "Fish paint it",
-            "Water absorbs red and returns more blue",
-            "Salt is blue",
+            "Fish paint it blue at night",
+            "Water soaks up red light",
+            "Sea salt is a blue powder",
           ],
           correctIndex: 1,
-          explanation: "Water absorbs red light more strongly than blue light.",
+          explanation: "Water absorbs red light more strongly than blue light, so more blue comes back to your eyes.",
         },
         previewQuestion: "Is ocean blue only a reflection of the sky?",
         tryAtHome: {
@@ -147,9 +147,9 @@ export const whyIsTheOceanBlue = defineTopic({
         quiz: {
           question: "What mainly blues clear deep water?",
           choices: [
-            "Blue salt crystals",
-            "Preferential absorption of red light",
-            "Paint from ships",
+            "Crystals of blue salt",
+            "Water absorbing red light",
+            "Paint from passing ships",
           ],
           correctIndex: 1,
           explanation: "Red wavelengths are absorbed first, leaving a blue return.",
@@ -180,12 +180,12 @@ export const whyIsTheOceanBlue = defineTopic({
         quiz: {
           question: "Why is sky reflection not the full ocean-blue story?",
           choices: [
-            "The sky is never blue",
-            "Water still looks blue when you look down through the column",
+            "The sky is never really blue",
+            "Water looks blue even from above",
             "Salt blocks all reflection",
           ],
           correctIndex: 1,
-          explanation: "The water column itself filters and returns blue-weighted light.",
+          explanation: "Look straight down and it is still blue. The water column itself filters light and returns more of the blue.",
         },
         previewQuestion: "How do absorption and reflection share the job?",
       },
@@ -231,12 +231,12 @@ export const whyIsTheOceanBlue = defineTopic({
         quiz: {
           question: "Vì sao nước biển sâu và trong lại có màu xanh?",
           choices: [
-            "Cá sơn màu cho biển",
-            "Nước hút ánh đỏ và trả lại nhiều ánh xanh",
-            "Muối màu xanh",
+            "Đàn cá sơn xanh cả biển",
+            "Nước hút bớt ánh sáng đỏ",
+            "Muối biển vốn có màu xanh",
           ],
           correctIndex: 1,
-          explanation: "Nước hấp thụ ánh đỏ mạnh hơn ánh xanh.",
+          explanation: "Nước hấp thụ ánh đỏ mạnh hơn ánh xanh, nên nhiều ánh xanh quay lại mắt ta hơn.",
         },
         previewQuestion: "Có phải biển xanh chỉ vì phản chiếu bầu trời không?",
         tryAtHome: {
@@ -264,9 +264,9 @@ export const whyIsTheOceanBlue = defineTopic({
         quiz: {
           question: "Nguyên nhân chính nào làm nước sâu và trong có màu xanh?",
           choices: [
-            "Tinh thể muối xanh",
+            "Những tinh thể muối màu xanh",
             "Nước hấp thụ ánh đỏ mạnh hơn",
-            "Sơn từ tàu",
+            "Sơn bong ra từ tàu bè",
           ],
           correctIndex: 1,
           explanation: "Ánh đỏ bị hấp thụ trước, nên ánh sáng quay trở lại nghiêng về xanh lam.",
@@ -297,8 +297,8 @@ export const whyIsTheOceanBlue = defineTopic({
         quiz: {
           question: "Vì sao bầu trời phản chiếu chưa đủ để giải thích màu biển?",
           choices: [
-            "Bầu trời không bao giờ xanh",
-            "Nhìn thẳng xuống lòng nước, ta vẫn thấy màu xanh",
+            "Bầu trời không bao giờ có màu xanh",
+            "Nhìn thẳng xuống, nước vẫn xanh",
             "Muối chặn mọi phản chiếu",
           ],
           correctIndex: 1,

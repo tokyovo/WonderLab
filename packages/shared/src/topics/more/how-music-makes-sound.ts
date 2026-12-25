@@ -157,9 +157,9 @@ export const howMusicMakesSound = defineTopic({
         didYouKnow: "A đàn bầu is usually tuned to a C of about 131 hertz, one octave below middle C.",
         quiz: {
           question: "What does a đàn bầu player do by touching the string lightly at its middle while plucking?",
-          choices: ["Lets a harmonic an octave higher ring out", "Makes the string heavier", "Stops all sound"],
+          choices: ["Makes a higher note ring out", "Makes the string a little heavier", "Stops all the sound at once"],
           correctIndex: 0,
-          explanation: "The touch keeps the middle still, so the string vibrates in two halves at twice the frequency.",
+          explanation: "The touch keeps the middle still, so the string vibrates in two halves at twice the frequency. That harmonic sounds an octave higher.",
         },
         previewQuestion: "Why does a string make a note when a table only makes a thud?",
       },
@@ -255,9 +255,9 @@ export const howMusicMakesSound = defineTopic({
         didYouKnow: "Đàn bầu thường được lên dây ở nốt Đô khoảng 131 héc, thấp hơn nốt Đô giữa một quãng tám.",
         quiz: {
           question: "Người chơi đàn bầu vừa gảy vừa chạm nhẹ vào điểm giữa dây để làm gì?",
-          choices: ["Để một họa âm cao hơn một quãng tám ngân lên", "Để dây nặng thêm", "Để tắt hết âm thanh"],
+          choices: ["Để một nốt cao hơn ngân lên", "Để dây đàn nặng thêm một chút", "Để tắt hết âm thanh ngay lập tức"],
           correctIndex: 0,
-          explanation: "Cái chạm giữ yên điểm giữa, nên dây rung thành hai nửa với tần số gấp đôi.",
+          explanation: "Cái chạm giữ yên điểm giữa, nên dây rung thành hai nửa với tần số gấp đôi. Họa âm ấy cao hơn một quãng tám.",
         },
         previewQuestion: "Vì sao dây đàn cho ra nốt nhạc, còn mặt bàn chỉ kêu “cộp”?",
       },

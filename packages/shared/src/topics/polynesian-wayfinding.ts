@@ -100,9 +100,9 @@ export const polynesianWayfinding = defineTopic({
     vi: {
       question: "Đoán trước: dấu hiệu nào cho người dẫn đường biết đất liền đã ở gần, trước khi ai đó kịp nhìn thấy?",
       choices: [
-        "Nước biển bỗng ấm lên",
-        "Tiếng sóng vỗ vào bãi cát",
-        "Chim biển bay về tổ lúc hoàng hôn",
+        "Nước biển bỗng ấm hẳn lên",
+        "Tiếng sóng vỗ rì rào vào bãi cát",
+        "Chim biển bay về tổ lúc chiều",
       ],
       correctIndex: 2,
       explanation:
@@ -137,8 +137,8 @@ export const polynesianWayfinding = defineTopic({
         quiz: {
           question: "What did Polynesian navigators watch at night to keep their direction?",
           choices: [
-            "Where stars rose and set on the horizon",
-            "The lights of other boats",
+            "Where the stars rose and set",
+            "The lights of many other boats",
             "The moon's shadow on the sail",
           ],
           correctIndex: 0,
@@ -172,12 +172,12 @@ export const polynesianWayfinding = defineTopic({
           question: "Why did navigators aim for a chain of islands rather than a single island?",
           choices: [
             "Chains of islands always have stronger winds",
-            "A wider target is easier to hit, and once you find one island you can find the rest",
+            "A wide target is easier to hit",
             "Single islands could only be reached in summer",
           ],
           correctIndex: 1,
           explanation:
-            "Land signs spread out around every island, so a chain of islands makes a wide screen that a canoe is much less likely to miss.",
+            "Land signs spread out around every island, so a chain makes a wide screen that a canoe is much less likely to miss. Once you find one island, you can find the rest.",
         },
         previewQuestion: "How can waves tell you which way you are heading?",
         tryAtHome: {
@@ -212,11 +212,11 @@ export const polynesianWayfinding = defineTopic({
           choices: [
             "Drifting canoes reached Hawaiʻi most of the time",
             "Polynesians must have come from South America",
-            "Drift alone almost never reached Hawaiʻi, Aotearoa, or Rapa Nui",
+            "Drift alone almost never reached Hawaiʻi",
           ],
           correctIndex: 2,
           explanation:
-            "The simulation made accidental drift an unlikely explanation and supported the case for deliberate, navigated voyages.",
+            "Drifting canoes also almost never reached Aotearoa or Rapa Nui. That made accidental drift an unlikely explanation and supported the case for deliberate, navigated voyages.",
         },
         previewQuestion: "Could people really have found Hawaiʻi by accident?",
       },
@@ -234,13 +234,13 @@ export const polynesianWayfinding = defineTopic({
         quiz: {
           question: "At Hawaiʻi's latitude, what does the upright Southern Cross let a navigator check?",
           choices: [
-            "Latitude, because the Cross's length matches the height of its bottom star above the horizon",
+            "How far north the canoe is",
             "The number of hours until sunrise",
             "The direction of the strongest swell",
           ],
           correctIndex: 0,
           explanation:
-            "The bottom star's height above the horizon depends on latitude. Near 21° north, it roughly equals the Cross's own length of about 6 degrees.",
+            "That is latitude. The bottom star's height above the horizon depends on it. Near 21° north, that height roughly equals the Cross's own length of about 6 degrees.",
         },
         previewQuestion: "How can stars tell you how far north or south you are?",
         openQuestions: [
@@ -265,7 +265,7 @@ export const polynesianWayfinding = defineTopic({
         quiz: {
           question: "Ban đêm, người dẫn đường Polynesia dõi theo điều gì để giữ hướng đi?",
           choices: [
-            "Chỗ các ngôi sao mọc và lặn ở đường chân trời",
+            "Chỗ các ngôi sao mọc và lặn",
             "Ánh đèn của những chiếc thuyền khác",
             "Bóng Mặt Trăng in trên cánh buồm",
           ],
@@ -300,12 +300,12 @@ export const polynesianWayfinding = defineTopic({
           question: "Vì sao người dẫn đường nhắm tới cả một chuỗi đảo thay vì chỉ một hòn đảo?",
           choices: [
             "Vì chuỗi đảo lúc nào cũng có gió mạnh hơn",
-            "Vì mục tiêu càng rộng càng dễ trúng, và tìm được một đảo thì sẽ tìm ra các đảo còn lại",
+            "Vì mục tiêu càng rộng càng dễ trúng",
             "Vì những hòn đảo đơn lẻ chỉ tới được vào mùa hè",
           ],
           correctIndex: 1,
           explanation:
-            "Dấu hiệu đất liền lan ra quanh mỗi hòn đảo, nên một chuỗi đảo tạo thành bức màn rộng mà con thuyền khó lòng đi trượt.",
+            "Dấu hiệu đất liền lan ra quanh mỗi hòn đảo, nên một chuỗi đảo tạo thành bức màn rộng mà con thuyền khó lòng đi trượt. Tìm được một đảo thì sẽ tìm ra các đảo còn lại.",
         },
         previewQuestion: "Làm sao những con sóng có thể cho mình biết đang đi về hướng nào?",
         tryAtHome: {
@@ -340,11 +340,11 @@ export const polynesianWayfinding = defineTopic({
           choices: [
             "Thuyền trôi dạt phần lớn đều tới được Hawaiʻi",
             "Người Polynesia hẳn đã đến từ Nam Mỹ",
-            "Chỉ trôi dạt thì hầu như không bao giờ tới được Hawaiʻi, Aotearoa hay Rapa Nui",
+            "Chỉ trôi dạt thì hầu như không tới được Hawaiʻi",
           ],
           correctIndex: 2,
           explanation:
-            "Mô phỏng này cho thấy trôi dạt tình cờ khó có thể là lời giải thích, và củng cố giả thuyết về những chuyến đi có người dẫn đường, có chủ đích.",
+            "Thuyền trôi dạt cũng hầu như không bao giờ tới Aotearoa hay Rapa Nui. Vì thế trôi dạt tình cờ khó có thể là lời giải thích, và giả thuyết về những chuyến đi có chủ đích, có người dẫn đường, càng vững hơn.",
         },
         previewQuestion: "Liệu con người có thể tình cờ tìm ra Hawaiʻi không?",
       },
@@ -362,7 +362,7 @@ export const polynesianWayfinding = defineTopic({
         quiz: {
           question: "Ở vĩ độ của Hawaiʻi, chòm Nam Thập Tự dựng đứng giúp người dẫn đường kiểm tra điều gì?",
           choices: [
-            "Vĩ độ, vì chiều dài của chòm sao bằng độ cao của ngôi sao dưới cùng so với đường chân trời",
+            "Thuyền đang ở vĩ độ nào",
             "Số giờ còn lại trước lúc bình minh",
             "Hướng của luồng sóng lừng mạnh nhất",
           ],

@@ -85,8 +85,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       vi: { myth: "Trời xanh vì phản chiếu màu của đại dương.", reality: "Không khí tán xạ ánh nắng xanh. Biển xanh chủ yếu vì nước hấp thụ ánh đỏ và tán xạ ánh xanh, chứ không phải vì trời nhuộm màu cho biển." },
     },
     prediction: {
-      en: { question: "Guess first: why is the sky blue?", choices: ["Clouds dye the air", "Air scatters blue light", "The sun is blue"], correctIndex: 1, explanation: "Air molecules scatter short blue wavelengths toward your eyes." },
-      vi: { question: "Đoán trước: vì sao trời xanh?", choices: ["Mây nhuộm không khí", "Không khí tán xạ ánh xanh", "Mặt Trời màu xanh"], correctIndex: 1, explanation: "Phân tử không khí tán xạ ánh sáng xanh, loại có bước sóng ngắn, về phía mắt bạn." },
+      en: { question: "Guess first: why is the sky blue?", choices: ["Clouds slowly dye the air", "Air scatters blue light", "The sun is blue"], correctIndex: 1, explanation: "Air molecules scatter short blue wavelengths toward your eyes." },
+      vi: { question: "Đoán trước: vì sao trời xanh?", choices: ["Mây nhuộm xanh cả không khí", "Không khí tán xạ ánh xanh", "Mặt Trời màu xanh"], correctIndex: 1, explanation: "Phân tử không khí tán xạ ánh sáng xanh, loại có bước sóng ngắn, về phía mắt bạn." },
     },
     relatedSlugs: ["why-is-the-ocean-blue", "aurora-lights", "how-airplanes-stay-up"],
     widgetId: "sky-scattering",
@@ -124,8 +124,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       vi: { myth: "Máy bay bay được chỉ vì mặt trên cánh dài hơn, nên hai luồng khí phải gặp lại nhau ở mép sau.", reality: "Lực nâng sinh ra khi cánh hướng không khí xuống dưới và tạo chênh lệch áp suất. Hai luồng khí không cần gặp lại nhau cùng lúc." },
     },
     prediction: {
-      en: { question: "What mainly keeps a plane in the air?", choices: ["Hot air inside the cabin", "Wings turning airflow to make lift", "Engines pushing straight up"], correctIndex: 1, explanation: "Wings redirect air and create a pressure difference that lifts the plane." },
-      vi: { question: "Điều gì chủ yếu giữ máy bay trên không?", choices: ["Khí nóng trong cabin", "Cánh đổi hướng dòng khí để tạo lực nâng", "Động cơ đẩy thẳng lên"], correctIndex: 1, explanation: "Cánh đổi hướng không khí và tạo chênh lệch áp suất, nhờ đó nâng được máy bay." },
+      en: { question: "What mainly keeps a plane in the air?", choices: ["Hot air inside the cabin", "Wings that turn the air", "Engines pushing straight up"], correctIndex: 1, explanation: "Wings turn the airflow downward and create a pressure difference. That makes lift." },
+      vi: { question: "Điều gì chủ yếu giữ máy bay trên không?", choices: ["Khí nóng giữ trong cabin", "Cánh đổi hướng dòng khí", "Động cơ đẩy thẳng lên"], correctIndex: 1, explanation: "Cánh đổi hướng không khí và tạo chênh lệch áp suất. Đó là lực nâng." },
     },
     relatedSlugs: ["how-do-rockets-launch", "why-the-sky-is-blue", "tardigrades-in-space"],
     prompts: {
@@ -201,7 +201,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     },
     prediction: {
       en: { question: "Why do we see only one face of the Moon?", choices: ["The Moon never spins", "It spins once per orbit", "The far side is always dark"], correctIndex: 1, explanation: "Tidal locking matches rotation period to orbital period." },
-      vi: { question: "Vì sao ta chỉ thấy một mặt Mặt Trăng?", choices: ["Mặt Trăng không tự quay", "Đi một vòng, nó tự quay đúng một vòng", "Mặt xa luôn tối"], correctIndex: 1, explanation: "Do khóa thủy triều, nó tự quay một vòng lâu bằng đi một vòng quanh Trái Đất." },
+      vi: { question: "Vì sao ta chỉ thấy một mặt Mặt Trăng?", choices: ["Mặt Trăng không hề tự quay", "Mỗi vòng, nó tự quay một lần", "Mặt xa luôn tối"], correctIndex: 1, explanation: "Do khóa thủy triều, nó tự quay một vòng lâu bằng đi một vòng quanh Trái Đất." },
     },
     relatedSlugs: ["mid-autumn-moon-tides", "why-do-earthquakes-happen", "how-do-rockets-launch"],
     prompts: {
@@ -238,8 +238,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       vi: { myth: "Bạch tuộc đổi màu chỉ bằng cách bôi màu lên da.", reality: "Cơ kéo các túi màu mở ra, còn những tế bào khác phản chiếu ánh sáng. Sự đổi màu là một cử động, và rất nhanh." },
     },
     prediction: {
-      en: { question: "What lets an octopus change color quickly?", choices: ["Fur", "Chromatophores", "Scales"], correctIndex: 1, explanation: "Chromatophores expand and shrink pigment sacs." },
-      vi: { question: "Điều gì giúp bạch tuộc đổi màu nhanh?", choices: ["Lông", "Tế bào sắc tố", "Vảy"], correctIndex: 1, explanation: "Các tế bào sắc tố làm túi màu căng ra rồi co lại." },
+      en: { question: "What lets an octopus change color quickly?", choices: ["Colorful fur", "Chromatophores", "Shiny fish scales"], correctIndex: 1, explanation: "Chromatophores expand and shrink pigment sacs." },
+      vi: { question: "Điều gì giúp bạch tuộc đổi màu nhanh?", choices: ["Lớp lông nhiều màu", "Tế bào sắc tố", "Vảy cá óng ánh"], correctIndex: 1, explanation: "Các tế bào sắc tố làm túi màu căng ra rồi co lại." },
     },
     relatedSlugs: ["glowing-oceans", "why-is-the-ocean-blue", "vaccines-train-immunity"],
     prompts: {
@@ -314,8 +314,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       vi: { myth: "Sóng phát sáng vì ánh trăng bị giữ lại trong nước.", reality: "Tia lóe là ánh sáng do sinh vật phù du hoặc sinh vật khác tạo ra bằng phản ứng hóa học, không phải ánh trăng giữ lại." },
     },
     prediction: {
-      en: { question: "What often makes night waves sparkle?", choices: ["Moon dust", "Glowing plankton", "Hot sand"], correctIndex: 1, explanation: "Disturbed dinoflagellates and other plankton can flash with bioluminescence." },
-      vi: { question: "Điều gì thường làm sóng biển lấp lánh ban đêm?", choices: ["Bụi Mặt Trăng", "Sinh vật phù du phát sáng", "Cát nóng"], correctIndex: 1, explanation: "Tảo hai roi và những sinh vật phù du khác có thể lóe sáng khi nước bị khuấy động." },
+      en: { question: "What often makes night waves sparkle?", choices: ["Falling moon dust", "Glowing plankton", "Hot sand from the day"], correctIndex: 1, explanation: "Disturbed dinoflagellates and other plankton can flash with bioluminescence." },
+      vi: { question: "Điều gì thường làm sóng biển lấp lánh ban đêm?", choices: ["Bụi rơi từ Mặt Trăng xuống", "Sinh vật phù du phát sáng", "Cát còn nóng từ ban ngày"], correctIndex: 1, explanation: "Tảo hai roi và những sinh vật phù du khác có thể lóe sáng khi nước bị khuấy động." },
     },
     relatedSlugs: ["why-is-the-ocean-blue", "octopus-rna-and-color", "mekong-delta-floods"],
     prompts: {
@@ -352,8 +352,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       vi: { myth: "Cực quang là ánh sáng phản chiếu từ băng ở hai cực.", reality: "Các hạt từ Mặt Trời va vào oxygen và nitrogen trên cao, làm những khí đó phát sáng." },
     },
     prediction: {
-      en: { question: "What starts the northern lights?", choices: ["Ice mirrors", "Particles from the Sun hitting air", "City lights"], correctIndex: 1, explanation: "Solar particles guided by Earth's magnetic field make atmospheric gases glow." },
-      vi: { question: "Cực quang phương Bắc bắt đầu từ đâu?", choices: ["Những tấm gương băng", "Hạt từ Mặt Trời va vào không khí", "Đèn thành phố"], correctIndex: 1, explanation: "Từ trường Trái Đất dẫn các hạt từ Mặt Trời tới, và chúng làm không khí phát sáng." },
+      en: { question: "What starts the northern lights?", choices: ["Giant mirrors of polar ice", "Particles from the Sun", "City lights in the far north"], correctIndex: 1, explanation: "Earth's magnetic field guides them into the air, where they make gases glow." },
+      vi: { question: "Cực quang phương Bắc bắt đầu từ đâu?", choices: ["Những tấm gương băng khổng lồ", "Các hạt từ Mặt Trời bay tới", "Đèn thành phố ở phương Bắc"], correctIndex: 1, explanation: "Từ trường Trái Đất dẫn các hạt ấy tới, và khi va vào không khí, chúng làm không khí phát sáng." },
     },
     relatedSlugs: ["why-the-sky-is-blue", "how-do-rockets-launch", "time-near-black-holes"],
     prompts: {
@@ -391,7 +391,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     },
     prediction: {
       en: { question: "How were pyramid stones most likely moved?", choices: ["Anti-gravity machines", "Sledges, boats, and ramps", "They grew from seeds"], correctIndex: 1, explanation: "Evidence points to organized labor, sledges, river transport, and ramps." },
-      vi: { question: "Người xưa nhiều khả năng đã chuyển đá xây kim tự tháp bằng gì?", choices: ["Máy phản trọng lực", "Xe trượt, thuyền và đường dốc", "Đá mọc từ hạt"], correctIndex: 1, explanation: "Bằng chứng cho thấy người xưa làm việc có tổ chức, dùng xe trượt, thuyền trên sông và đường dốc." },
+      vi: { question: "Người xưa nhiều khả năng đã chuyển đá xây kim tự tháp bằng gì?", choices: ["Máy phản trọng lực bí mật", "Xe trượt, thuyền, đường dốc", "Đá mọc từ hạt"], correctIndex: 1, explanation: "Bằng chứng cho thấy người xưa làm việc có tổ chức, dùng xe trượt, thuyền trên sông và đường dốc." },
     },
     relatedSlugs: ["roman-concrete", "tet-lunar-calendar", "pho-broth-chemistry"],
     prompts: {
@@ -428,8 +428,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       vi: { myth: "Bê tông La Mã bền vì cứng hơn mọi hỗn hợp hiện đại.", reality: "Một số bê tông hiện đại lúc đầu chắc hơn. Bê tông cảng La Mã bền vì nước biển và khoáng từ tro có thể lấp vết nứt." },
     },
     prediction: {
-      en: { question: "What helped some Roman concrete last?", choices: ["Plastic fibers", "Volcanic ash and lime", "Steel bars"], correctIndex: 1, explanation: "Pozzolanic ash and lime made a binder that can keep reacting, even in seawater." },
-      vi: { question: "Điều gì giúp một số bê tông La Mã bền?", choices: ["Sợi nhựa", "Tro núi lửa và vôi", "Thanh thép"], correctIndex: 1, explanation: "Tro núi lửa và vôi tạo ra chất kết dính vẫn phản ứng tiếp về sau, kể cả trong nước biển." },
+      en: { question: "What helped some Roman concrete last?", choices: ["Tiny plastic fibers", "Volcanic ash and lime", "Bars of hidden steel"], correctIndex: 1, explanation: "Pozzolanic ash and lime made a binder that can keep reacting, even in seawater." },
+      vi: { question: "Điều gì giúp một số bê tông La Mã bền?", choices: ["Sợi nhựa nhỏ li ti", "Tro núi lửa và vôi", "Thanh thép giấu bên trong"], correctIndex: 1, explanation: "Tro núi lửa và vôi tạo ra chất kết dính vẫn phản ứng tiếp về sau, kể cả trong nước biển." },
     },
     relatedSlugs: ["great-pyramid", "pho-broth-chemistry", "mekong-delta-floods"],
     prompts: {
@@ -504,8 +504,8 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
       vi: { myth: "Vaccine làm ta mắc bệnh thật để cơ thể tự chống lại.", reality: "Vaccine dùng một mảnh vô hại, mầm bệnh đã làm yếu, hoặc bản hướng dẫn tạo ra mảnh vô hại. Chúng giúp cơ thể ghi nhớ mà không gây ra cả trận bệnh." },
     },
     prediction: {
-      en: { question: "What does a vaccine show the immune system?", choices: ["A safe preview of a germ", "A bag of sugar", "Only vitamins"], correctIndex: 0, explanation: "The preview lets the body build memory before a real infection." },
-      vi: { question: "Vaccine cho hệ miễn dịch xem gì?", choices: ["Bản xem trước an toàn của mầm bệnh", "Một túi đường", "Chỉ có vitamin"], correctIndex: 0, explanation: "Bản xem trước giúp cơ thể ghi nhớ trước khi gặp mầm bệnh thật." },
+      en: { question: "What does a vaccine show the immune system?", choices: ["A safe preview of a germ", "A small bag of sugar", "Nothing but vitamins"], correctIndex: 0, explanation: "The preview lets the body build memory before a real infection." },
+      vi: { question: "Vaccine cho hệ miễn dịch xem gì?", choices: ["Bản xem trước của mầm bệnh", "Một túi đường nho nhỏ", "Vitamin và chỉ vitamin thôi"], correctIndex: 0, explanation: "Bản xem trước ấy an toàn. Nó giúp cơ thể ghi nhớ trước khi gặp mầm bệnh thật." },
     },
     relatedSlugs: ["why-we-dream", "octopus-rna-and-color", "pho-broth-chemistry"],
     prompts: {

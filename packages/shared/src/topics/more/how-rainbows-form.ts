@@ -121,7 +121,7 @@ export const howRainbowsForm = defineTopic({
         didYouKnow: "The Moon can make a rainbow too. A moonbow is so faint that our eyes usually see it as white.",
         quiz: {
           question: "In a double rainbow, what is special about the outer bow?",
-          choices: ["It has only one color", "It is always brighter", "Its colors are in reverse order"],
+          choices: ["It has only one bright color", "It is always the brighter one", "Its colors are the other way round"],
           correctIndex: 2,
           explanation: "Light that bounces twice inside the drops comes out with the order flipped, and it is fainter.",
         },
@@ -145,7 +145,7 @@ export const howRainbowsForm = defineTopic({
         didYouKnow: "Sea spray makes a slightly smaller bow than rain, because salty water bends light a bit more than fresh water.",
         quiz: {
           question: "Why are rainbows rarely seen from flat ground when the Sun is very high?",
-          choices: ["The Sun is too bright", "The bow would lie below the horizon", "Warm rain has no colors"],
+          choices: ["The Sun is too bright for our eyes", "The bow would be below the horizon", "Warm rain never has any colors"],
           correctIndex: 1,
           explanation: "The bow sits about 42 degrees from the point opposite the Sun. When the Sun is higher than that, the whole ring is below the horizon.",
         },
@@ -199,7 +199,7 @@ export const howRainbowsForm = defineTopic({
         didYouKnow: "Mặt Trăng cũng tạo được cầu vồng. Cầu vồng trăng mờ đến mức mắt ta thường chỉ thấy màu trắng.",
         quiz: {
           question: "Khi có cầu vồng đôi, cầu vồng bên ngoài có gì đặc biệt?",
-          choices: ["Chỉ có một màu", "Luôn sáng hơn", "Thứ tự màu bị đảo ngược"],
+          choices: ["Nó chỉ có đúng một màu", "Nó luôn sáng hơn cái kia", "Thứ tự màu bị đảo ngược"],
           correctIndex: 2,
           explanation: "Ánh sáng phản xạ hai lần trong giọt nước đi ra với thứ tự màu đảo ngược và mờ hơn.",
         },
@@ -223,7 +223,7 @@ export const howRainbowsForm = defineTopic({
         didYouKnow: "Cầu vồng do bụi nước biển tạo ra nhỏ hơn cầu vồng trời mưa một chút, vì nước mặn bẻ cong ánh sáng nhiều hơn nước ngọt.",
         quiz: {
           question: "Vì sao đứng trên đất bằng, ta hiếm khi thấy cầu vồng lúc Mặt Trời lên rất cao?",
-          choices: ["Mặt Trời quá chói", "Cầu vồng khi ấy nằm dưới đường chân trời", "Mưa ấm không có màu"],
+          choices: ["Mặt Trời quá chói so với mắt ta", "Cầu vồng nằm dưới đường chân trời", "Mưa mùa hè ấm nên không có màu"],
           correctIndex: 1,
           explanation: "Cầu vồng cách điểm đối diện Mặt Trời khoảng 42 độ. Khi Mặt Trời cao hơn mức đó, cả vòng tròn nằm dưới đường chân trời.",
         },
@@ -237,9 +237,9 @@ export const howRainbowsForm = defineTopic({
         didYouKnow: "Trên Titan, vệ tinh của Sao Thổ, mưa là methane lỏng. Cầu vồng ở đó sẽ lớn hơn của ta, với bán kính khoảng 49 độ.",
         quiz: {
           question: "Cầu vồng giao thoa cho thấy điều gì?",
-          choices: ["Các sóng ánh sáng giao thoa với nhau", "Giọt mưa có hình dẹt", "Có hai Mặt Trời"],
+          choices: ["Ánh sáng có thể giao thoa", "Mọi giọt mưa đều có hình dẹt", "Trên trời có hai Mặt Trời"],
           correctIndex: 0,
-          explanation: "Những đường đi dài ngắn hơi khác nhau làm sóng tăng cường hoặc triệt tiêu, điều mà chỉ dùng tia sáng thì không giải thích được.",
+          explanation: "Các sóng ánh sáng đi những đường dài ngắn hơi khác nhau nên tăng cường hoặc triệt tiêu nhau. Chỉ dùng tia sáng thì không giải thích được điều này.",
         },
         previewQuestion: "Nếu khúc xạ làm các màu xòe ra, vì sao ánh sáng lại dồn về gần 42 độ?",
         openQuestions: ["Những giọt mưa lớn và dẹt ảnh hưởng thế nào tới chi tiết của cầu vồng thật?", "Nguyên nhân chính xác nào tạo ra cầu vồng sinh đôi hiếm gặp, tách nhánh từ cùng một chân?", "Có thể phát hiện cầu vồng trên một thế giới khác như Titan không?"],
