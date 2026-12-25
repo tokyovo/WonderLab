@@ -1,0 +1,187 @@
+{
+  "slug": "what-is-a-white-dwarf",
+  "category": "space",
+  "color": "ocean",
+  "icon": "💎",
+  "title": {
+    "en": "What Is a White Dwarf?",
+    "vi": "Sao lùn trắng là gì?"
+  },
+  "hook": {
+    "en": "Some dead stars slowly turn into giant crystals.",
+    "vi": "Có những ngôi sao đã tàn đang dần biến thành khối tinh thể khổng lồ."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The very bright star Sirius with a tiny white dot at lower left, the white dwarf Sirius B",
+      "vi": "Sao Thiên Lang sáng rực, phía dưới bên trái là một chấm trắng tí hon: sao lùn trắng Sirius B"
+    },
+    "credit": "NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esahubble.org/images/heic0516a/"
+  },
+  "guess": {
+    "question": {
+      "en": "A white dwarf is a dead star that is cooling down. What happens inside as it cools?",
+      "vi": "Sao lùn trắng là ngôi sao đã tàn và đang nguội dần. Khi nguội đi, bên trong nó ra sao?"
+    },
+    "choices": [
+      {
+        "en": "It fills up with water",
+        "vi": "Nó chứa đầy nước"
+      },
+      {
+        "en": "It turns into a crystal",
+        "vi": "Nó biến thành tinh thể"
+      },
+      {
+        "en": "It becomes empty",
+        "vi": "Nó trở nên rỗng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The hot insides slowly turn solid, a bit like water turning to ice. It takes billions of years.",
+      "vi": "Phần bên trong từ từ đông cứng lại, hơi giống nước hóa thành băng. Việc này mất hàng tỉ năm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "When a star like the Sun runs out of fuel, its outer gas floats away. The small, hot middle stays. That is a white dwarf.\n\nIt is about as small as the Earth. But it can be about as heavy as the Sun! That is because everything inside is squeezed very tightly.\n\nA white dwarf makes no new heat. It just glows and cools, like a coal after the fire is out. After billions of years, its insides turn into a giant crystal.",
+      "explorer": "The brightest star in the night sky is Sirius. It has a secret companion, so faint beside it that nobody saw it until 1862. It is called Sirius B, and it is a white dwarf.\n\nSirius B is 12,000 kilometers wide, a little smaller than Earth. Yet it holds nearly as much stuff as the whole Sun. If you could stand there, you would weigh about 350,000 times as much as you do at home.\n\nWhite dwarfs are what remains of stars like our Sun. When the fuel is gone, the outer gas drifts away and the hot core is left. It has no way to make new heat, so it cools very slowly.\n\nAfter a billion years or more, the core begins to freeze solid. But \"freeze\" is a funny word here. It happens at about 10 million degrees Celsius!",
+      "adult": "Around 97 percent of the stars in our galaxy are expected to end as white dwarfs. The Sun will be one of them, in more than five billion years.\n\nA white dwarf is the bare core of a star that has stopped making energy. Sirius B, the closest one to us, squeezes 98 percent of the Sun's mass into a ball smaller than Earth. Hubble measured this in a clever way. Light climbing out of such strong gravity loses energy and turns slightly redder, just as Einstein had predicted, and the size of the shift gives away the star's mass.\n\nWith no fusion to fight gravity, what keeps it from collapsing? The answer lies in its electrons. A rule of quantum physics says that no two of them can be in exactly the same state, so they can be crowded only so far.\n\nLeft alone, a white dwarf simply cools. In 2019, astronomers using Europe's Gaia satellite studied more than 15,000 of them and saw that many seemed to be stuck at the same stage of cooling. Their cores were turning from a hot fluid into a crystal of carbon and oxygen, and this released extra heat. Scientists had predicted it fifty years earlier.",
+      "deep_dive": "White dwarfs break an everyday rule: add mass and they get smaller. Their electrons are what physicists call degenerate. All the low energy levels are full, so squeezing the star forces electrons into higher ones, and this creates pressure even without heat. A heavier white dwarf needs more of that pressure, so it has to be packed more tightly. There is an end to this. At about 1.4 solar masses, a limit worked out by Subrahmanyan Chandrasekhar, electrons can no longer hold the star up. A white dwarf that gets close to the limit by taking gas from a neighbor may explode as a supernova.\n\nThe surface is strange as well. Gravity is so strong that heavy atoms sink out of sight, and many white dwarfs show almost pure hydrogen or helium. When silicon is seen there, it must have arrived recently. Astronomers think it comes from asteroids that wandered too close and were torn apart, a sign that rocky bodies can survive the death of their star.\n\nBecause they only cool, white dwarfs serve as clocks: the fainter, the older. Gaia showed that the clock has a hitch. When the core reaches roughly 10 million degrees Celsius, carbon and oxygen begin to lock into a crystal. The heat this gives off slows the cooling, so a white dwarf can seem too young, by as much as two billion years. A small group has hardly cooled for more than eight billion years, perhaps because its crystals float up and heavier liquid sinks. Heavy ones start to crystallize after about a billion years. Lighter ones, like the one the Sun will leave, may take five or six billion.\n\nIn the end a white dwarf should fade to a cold, dark ball, a black dwarf. Nobody has found one, and nobody expects to soon. The cooling takes so long that the universe is probably not old enough to contain any."
+    },
+    "vi": {
+      "kids": "Khi một ngôi sao như Mặt Trời hết nhiên liệu, lớp khí bên ngoài bay đi mất. Phần giữa nhỏ và nóng thì ở lại. Đó là sao lùn trắng.\n\nNó chỉ nhỏ cỡ Trái Đất. Vậy mà nó có thể nặng gần bằng Mặt Trời! Đó là vì mọi thứ bên trong bị nén rất chặt.\n\nSao lùn trắng không tạo ra nhiệt mới nữa. Nó cứ sáng rồi nguội dần, như hòn than sau khi lửa tắt. Hàng tỉ năm sau, bên trong nó biến thành một khối tinh thể khổng lồ.",
+      "explorer": "Ngôi sao sáng nhất bầu trời đêm là sao Thiên Lang, còn gọi là Sirius. Nó có một người bạn bí mật, mờ đến nỗi mãi năm 1862 mới có người nhìn thấy. Bạn ấy tên là Sirius B, một sao lùn trắng.\n\nSirius B rộng 12.000 kilômét, nhỏ hơn Trái Đất một chút. Thế nhưng nó chứa lượng vật chất gần bằng cả Mặt Trời. Nếu đứng được ở đó, bạn sẽ nặng gấp khoảng 350.000 lần khi ở nhà.\n\nSao lùn trắng là phần còn lại của những ngôi sao giống Mặt Trời. Khi hết nhiên liệu, lớp khí ngoài trôi đi và để lộ phần lõi nóng. Nó không còn cách nào tạo ra nhiệt mới, nên cứ nguội đi rất chậm.\n\nSau một tỉ năm hoặc lâu hơn, lõi sao bắt đầu đông cứng. Nhưng chữ \"đông\" ở đây nghe thật buồn cười, vì nó xảy ra ở khoảng 10 triệu độ C!",
+      "adult": "Khoảng 97 phần trăm số sao trong thiên hà của chúng ta được dự đoán sẽ trở thành sao lùn trắng. Mặt Trời cũng vậy, sau hơn năm tỉ năm nữa.\n\nSao lùn trắng là phần lõi trơ trọi của một ngôi sao đã ngừng tạo ra năng lượng. Sirius B, sao lùn trắng gần chúng ta nhất, dồn 98 phần trăm khối lượng Mặt Trời vào một quả cầu nhỏ hơn Trái Đất. Kính Hubble đo được điều này bằng một cách rất khéo. Ánh sáng thoát ra khỏi nơi có lực hấp dẫn mạnh như thế sẽ mất bớt năng lượng và hơi ngả sang đỏ, đúng như Einstein từng tiên đoán. Nhìn mức ngả đỏ là biết ngôi sao nặng bao nhiêu.\n\nKhông còn phản ứng nhiệt hạch để chống lại lực hấp dẫn, vậy cái gì giữ cho nó khỏi sụp? Câu trả lời nằm ở các electron. Theo một quy luật của vật lí lượng tử, hai electron không thể ở cùng một trạng thái, nên chúng chỉ bị dồn lại đến một mức nào đó.\n\nNếu không có gì tác động, sao lùn trắng chỉ việc nguội dần. Năm 2019, các nhà thiên văn dùng vệ tinh Gaia của châu Âu khảo sát hơn 15.000 ngôi sao như thế và thấy nhiều ngôi sao dường như bị kẹt ở cùng một giai đoạn. Lõi của chúng đang chuyển từ chất lưu nóng thành tinh thể cacbon và oxy, và việc này tỏa thêm nhiệt. Các nhà khoa học đã dự đoán điều đó từ năm mươi năm trước.",
+      "deep_dive": "Sao lùn trắng đi ngược lại lẽ thường: càng thêm khối lượng thì nó càng nhỏ đi. Các electron trong nó ở trạng thái mà giới vật lí gọi là suy biến. Mọi mức năng lượng thấp đều đã kín chỗ, nên khi ngôi sao bị ép, electron buộc phải nhảy lên mức cao hơn. Điều này tạo ra áp suất mà không cần đến nhiệt. Sao lùn trắng càng nặng thì càng cần nhiều áp suất như vậy, nên phải nén chặt hơn. Nhưng việc đó có giới hạn. Ở khoảng 1,4 lần khối lượng Mặt Trời, con số do Subrahmanyan Chandrasekhar tính ra, các electron không chống đỡ nổi nữa. Một sao lùn trắng hút khí từ sao bên cạnh cho đến khi gần chạm giới hạn này có thể nổ thành siêu tân tinh.\n\nBề mặt của nó cũng kỳ lạ. Lực hấp dẫn mạnh đến mức các nguyên tử nặng chìm mất, nên nhiều sao lùn trắng chỉ để lộ hydro hoặc heli gần như tinh khiết. Nếu ta thấy silic ở đó thì hẳn nó mới rơi xuống gần đây. Các nhà thiên văn cho rằng nó đến từ những tiểu hành tinh đi lạc quá gần rồi bị xé vụn. Đây là dấu hiệu cho thấy các thiên thể bằng đá có thể tồn tại sau khi ngôi sao của chúng đã tàn.\n\nVì chỉ nguội dần nên sao lùn trắng có thể dùng làm đồng hồ: càng mờ thì càng già. Gaia cho thấy chiếc đồng hồ này có một chỗ bị khựng. Khi lõi còn khoảng 10 triệu độ C, cacbon và oxy bắt đầu kết thành tinh thể. Nhiệt tỏa ra làm ngôi sao nguội chậm lại, nên có những sao trông trẻ hơn tuổi thật tới hai tỉ năm. Một nhóm nhỏ thậm chí gần như ngừng nguội suốt hơn tám tỉ năm, có lẽ vì tinh thể nổi lên còn chất lỏng nặng hơn chìm xuống. Những sao lùn trắng nặng bắt đầu kết tinh sau khoảng một tỉ năm. Những sao nhẹ hơn, giống ngôi sao mà Mặt Trời sẽ để lại, có thể mất năm hoặc sáu tỉ năm.\n\nCuối cùng, sao lùn trắng sẽ mờ hẳn thành một quả cầu lạnh và tối, gọi là sao lùn đen. Chưa ai tìm thấy ngôi sao nào như thế, và cũng không ai mong sớm tìm thấy. Quá trình nguội đi kéo dài đến nỗi vũ trụ có lẽ chưa đủ già để có một sao lùn đen nào."
+    }
+  },
+  "didYouKnow": {
+    "en": "Almost all stars, about 97 out of every 100 in our galaxy, will end up as white dwarfs one day.",
+    "vi": "Gần như mọi ngôi sao, khoảng 97 trên 100 sao trong thiên hà của chúng ta, một ngày nào đó sẽ thành sao lùn trắng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid whose tiny parts line up in a neat pattern, like salt or ice.",
+        "vi": "Chất rắn có các hạt nhỏ xếp ngay ngắn theo khuôn mẫu, như muối hay băng."
+      }
+    },
+    {
+      "term": {
+        "en": "core",
+        "vi": "lõi"
+      },
+      "meaning": {
+        "en": "The middle part of a star or planet.",
+        "vi": "Phần ở giữa của một ngôi sao hay hành tinh."
+      }
+    },
+    {
+      "term": {
+        "en": "electron",
+        "vi": "electron"
+      },
+      "meaning": {
+        "en": "A tiny particle that moves around the center of an atom.",
+        "vi": "Hạt vô cùng nhỏ chuyển động quanh hạt nhân nguyên tử."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How big is a white dwarf?",
+        "vi": "Sao lùn trắng to cỡ nào?"
+      },
+      "choices": [
+        {
+          "en": "About as big as the Sun",
+          "vi": "Cỡ Mặt Trời"
+        },
+        {
+          "en": "About as big as a house",
+          "vi": "Cỡ một ngôi nhà"
+        },
+        {
+          "en": "About as big as the Earth",
+          "vi": "Cỡ Trái Đất"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It is only about as big as our planet, yet it can weigh about as much as the Sun.",
+        "vi": "Nó chỉ to cỡ hành tinh của chúng ta, nhưng có thể nặng gần bằng Mặt Trời."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does a white dwarf keep getting cooler?",
+        "vi": "Vì sao sao lùn trắng cứ nguội dần?"
+      },
+      "choices": [
+        {
+          "en": "It makes no new heat",
+          "vi": "Nó không tạo ra nhiệt mới nữa"
+        },
+        {
+          "en": "It is covered in snow",
+          "vi": "Nó bị tuyết phủ"
+        },
+        {
+          "en": "The wind blows on it",
+          "vi": "Gió thổi vào nó"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Its fuel is gone, so it only glows and cools, like a coal after the fire is out.",
+        "vi": "Nhiên liệu đã hết, nên nó chỉ sáng rồi nguội dần, như hòn than sau khi lửa tắt."
+      }
+    }
+  ],
+  "related": [
+    "how-stars-die",
+    "what-is-a-red-giant",
+    "what-is-a-neutron-star",
+    "why-the-sun-shines"
+  ],
+  "sources": [
+    {
+      "title": "ESA/Hubble: The Dog Star, Sirius, and its tiny companion",
+      "url": "https://esahubble.org/images/heic0516a/"
+    },
+    {
+      "title": "ESA/Hubble: Astronomers use Hubble to weigh Sirius's companion star",
+      "url": "https://esahubble.org/news/heic0516/"
+    },
+    {
+      "title": "ESA: Gaia reveals how Sun-like stars turn solid after their demise",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_reveals_how_Sun-like_stars_turn_solid_after_their_demise"
+    },
+    {
+      "title": "University of Toronto: White dwarfs get second stellar life due to buoyant crystal formation",
+      "url": "https://www.cita.utoronto.ca/white-dwarfs-get-second-stellar-life-due-buoyant-crystal-formation"
+    },
+    {
+      "title": "NASA Imagine the Universe: White Dwarfs",
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs1.html"
+    },
+    {
+      "title": "NASA Imagine the Universe: More About White Dwarfs",
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/dwarfs2.html"
+    },
+    {
+      "title": "ESA/Hubble Word Bank: White Dwarf",
+      "url": "https://esahubble.org/wordbank/white-dwarf/"
+    }
+  ]
+}
