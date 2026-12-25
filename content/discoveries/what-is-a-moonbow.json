@@ -1,0 +1,197 @@
+{
+  "slug": "what-is-a-moonbow",
+  "category": "strange",
+  "color": "night",
+  "icon": "🌙",
+  "title": {
+    "en": "A rainbow in the middle of the night",
+    "vi": "Cầu vồng giữa đêm khuya"
+  },
+  "hook": {
+    "en": "Moonlight can make a rainbow too, but your eyes will probably see it as white.",
+    "vi": "Ánh trăng cũng làm ra cầu vồng, nhưng mắt em có lẽ chỉ thấy một vòng cung trắng."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A moonbow curves through the spray of Victoria Falls under the stars. The camera gathered light long enough to show colors",
+      "vi": "Cầu vồng mặt trăng vắt qua bụi nước thác Victoria dưới trời sao. Máy ảnh gom sáng đủ lâu nên thấy được màu"
+    },
+    "credit": "Staff Sgt. Luke Wilson, US Army",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunar_rainbow_shines_over_Victoria_Falls_(8366304).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A moonbow has all the rainbow's colors. Why does it often look white to us?",
+      "vi": "Cầu vồng mặt trăng có đủ màu. Vì sao mắt ta thường chỉ thấy màu trắng?"
+    },
+    "choices": [
+      {
+        "en": "It is made of fine snow",
+        "vi": "Nó làm bằng tuyết mịn"
+      },
+      {
+        "en": "Our eyes miss colors in the dark",
+        "vi": "Mắt ta khó thấy màu trong tối"
+      },
+      {
+        "en": "The Moon only gives off white light",
+        "vi": "Trăng chỉ phát ra ánh sáng trắng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Moonlight is very dim. The parts of our eyes that pick out colors need more light than that. A camera that collects light for a while can show the colors.",
+      "vi": "Ánh trăng rất yếu. Phần mắt chuyên phân biệt màu cần nhiều ánh sáng hơn thế. Máy ảnh gom ánh sáng một lúc thì chụp được màu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It is night. The Moon is big and round. By a tall waterfall, a pale arch hangs in the air. It is a rainbow made by the Moon! People call it a moonbow.\n\nIt works just like a rainbow in the daytime. Light goes into tiny drops of water, and it comes out in colors.\n\nBut moonlight is very weak. In the dark, our eyes do not see colors well. So the arch often looks white. A camera can show its hidden colors!",
+      "explorer": "For a rainbow you need light behind you and drops of water in front of you. That light does not have to come straight from the Sun. The Moon will do as well, because it bounces sunlight down to us.\n\nThere is much less of it, though. Even a full Moon is about 400,000 times fainter than the Sun. Your eyes have two kinds of light catchers. One kind sees colors but needs plenty of light. The other works in the dark but cannot tell red from blue. At night the second kind does most of the work, so a moonbow usually looks white or gray.\n\nMoonbows are rare. The Moon should be full or nearly full, and not too high. The sky has to be really dark. And there must be drops in the air, from a shower or from a waterfall.",
+      "adult": "Victoria Falls in southern Africa throws up so much spray that on nights around the full Moon a pale arch can stand in it. Yosemite in California, Cumberland Falls in Kentucky and Waimea in Hawaii are known for the same sight.\n\nA moonbow is an ordinary rainbow with a weaker lamp. Moonlight is sunlight reflected off the lunar surface. In a drop of water it bends, bounces off the back and bends again on the way out, and this spreads the colors.\n\nThe strange part happens in us. For color we use cone cells, which need a fair amount of light. In the dark, rod cells take over. They are very sensitive, but they do not sort light by color. So we see a white arch. A camera left open for several seconds adds up the light and shows red, green and blue in the usual order.\n\nSeveral things have to fit together: a Moon that is full or close to it, standing lower than about 42 degrees, a properly dark sky, and drops on the side opposite the Moon. That explains why waterfalls are such good places. They supply the drops on every clear night.",
+      "deep_dive": "In the 1800s, the naturalist John Muir spent nights beside Yosemite Falls and wrote about what he called lunar rainbows or spray-bows. He claimed that fine ones could be found there on any night with plenty of moonlight and spray. He even described the colors as being as distinct as those of the Sun's rainbow, only less vivid, and at times he saw a second bow.\n\nThat does not fit the simple rule that moonbows look white. The rule is a good one for most nights, but our eyes do not switch from color to gray at one exact point. Photographer QT Luong, who has worked in Yosemite for many years, usually sees a silvery arc. During one especially bright full Moon, he could make out the colors directly.\n\nMuir's \"any night\" was tested as well. Donald Olson, a physicist at Texas State University, read Muir and wondered where he must have stood, and where the Moon must have been. In September 2005 he and his students measured the place. They came up with four more conditions besides moonlight and spray: clear sky around the Moon, a Sun far below the horizon, no cliff blocking the moonlight, and the right angles. With these they could work out good dates and times for 2006. Others now publish such forecasts for photographers.\n\nThe angle is the same as by day. A rainbow is a circle about 42 degrees wide on each side of the point exactly opposite the light. If the Moon stands higher than that, the whole bow sinks below the horizon for someone on flat ground.\n\nAristotle already mentioned bows made by the Moon, around 350 BC. In the cloud forests of Costa Rica, no waterfall is needed. From December to February, wind blows fine mist over the mountains, and moonbows appear there at almost every full Moon."
+    },
+    "vi": {
+      "kids": "Đêm đến rồi. Trăng to và tròn vành vạnh. Bên thác nước cao, một vòng cung nhạt treo lơ lửng. Đó là cầu vồng do mặt trăng làm ra! Người ta gọi nó là cầu vồng mặt trăng.\n\nNó được tạo ra y như cầu vồng ban ngày. Ánh sáng chui vào những giọt nước li ti rồi đi ra thành nhiều màu.\n\nNhưng ánh trăng yếu lắm. Trong tối, mắt mình khó nhìn ra màu. Vì thế vòng cung thường trông trăng trắng. Còn máy ảnh thì chụp được những màu đang ẩn trong đó!",
+      "explorer": "Muốn có cầu vồng thì phải có ánh sáng ở sau lưng và những giọt nước ở trước mặt. Ánh sáng ấy không nhất thiết phải đến thẳng từ mặt trời. Mặt trăng cũng được, vì nó hắt ánh nắng xuống cho chúng ta.\n\nCó điều ánh trăng ít hơn nhiều. Ngay cả trăng tròn cũng mờ hơn mặt trời khoảng 400.000 lần. Trong mắt em có hai loại tế bào đón ánh sáng. Một loại thấy được màu nhưng cần nhiều ánh sáng. Loại kia làm việc được trong tối nhưng không phân biệt nổi đỏ với xanh. Ban đêm, loại thứ hai làm việc là chính, nên cầu vồng mặt trăng thường có màu trắng hoặc xám.\n\nCầu vồng mặt trăng rất hiếm. Trăng phải tròn hoặc gần tròn và không ở quá cao. Trời phải thật tối. Và trong không khí phải có những giọt nước, từ cơn mưa hoặc từ thác.",
+      "adult": "Thác Victoria ở miền nam châu Phi tung lên nhiều bụi nước đến mức vào những đêm quanh rằm, một vòng cung nhạt có thể hiện ra trong đó. Yosemite ở California, thác Cumberland ở Kentucky và Waimea ở Hawaii cũng nổi tiếng vì cảnh tượng này.\n\nCầu vồng mặt trăng là cầu vồng bình thường được thắp bằng ngọn đèn yếu hơn. Ánh trăng chính là ánh nắng phản xạ từ bề mặt Mặt Trăng. Trong giọt nước, nó khúc xạ, phản xạ ở mặt sau rồi lại khúc xạ khi đi ra, nhờ vậy các màu tách khỏi nhau.\n\nChuyện lạ nằm ở chính mắt ta. Để thấy màu, ta dùng tế bào nón, loại này cần khá nhiều ánh sáng. Trong tối, tế bào que thay ca. Chúng rất nhạy nhưng không phân loại ánh sáng theo màu. Vì thế ta thấy một vòng cung trắng. Máy ảnh mở ống kính trong nhiều giây thì cộng dồn được ánh sáng, và đỏ, lục, lam hiện ra đúng thứ tự quen thuộc.\n\nPhải hội đủ mấy điều cùng lúc: trăng tròn hoặc gần tròn, ở thấp hơn khoảng 42 độ, trời thật tối, và có giọt nước ở phía đối diện mặt trăng. Bởi vậy thác nước là nơi lý tưởng. Đêm quang nào ở đó cũng sẵn giọt nước.",
+      "deep_dive": "Vào thế kỷ 19, nhà tự nhiên học John Muir từng thức nhiều đêm bên thác Yosemite và viết về thứ ông gọi là cầu vồng trăng hay cầu vồng bụi nước. Ông quả quyết rằng đêm nào có nhiều ánh trăng và bụi nước là đêm ấy có thể thấy những chiếc rất đẹp. Ông còn tả rằng màu của chúng rõ như cầu vồng mặt trời, chỉ kém rực rỡ hơn, và đôi khi ông thấy cả chiếc cầu vồng thứ hai.\n\nĐiều này không khớp với quy tắc đơn giản rằng cầu vồng mặt trăng có màu trắng. Quy tắc ấy đúng với phần lớn các đêm, nhưng mắt ta không chuyển từ có màu sang xám tại một điểm dứt khoát. Nhiếp ảnh gia QT Luong, người chụp ở Yosemite đã nhiều năm, thường thấy một vòng cung ánh bạc. Vào một đêm trăng tròn đặc biệt sáng, ông nhìn thấy màu bằng mắt thường.\n\nCâu \"đêm nào cũng có\" của Muir cũng được đem ra kiểm tra. Donald Olson, nhà vật lý ở Đại học Bang Texas, đọc Muir và tự hỏi ông đã đứng ở đâu, còn mặt trăng khi ấy ở chỗ nào. Tháng 9 năm 2005, ông cùng sinh viên đến đo đạc tại chỗ. Ngoài ánh trăng và bụi nước, họ nêu thêm bốn điều kiện: trời quang quanh mặt trăng, mặt trời nằm sâu dưới chân trời, không bị vách núi che ánh trăng, và góc nhìn đúng. Nhờ đó họ tính được những ngày giờ thuận lợi cho năm 2006. Nay đã có người khác đăng các dự báo như thế cho giới nhiếp ảnh.\n\nGóc nhìn thì giống hệt ban ngày. Cầu vồng là một vòng tròn, mỗi phía cách điểm đối diện nguồn sáng khoảng 42 độ. Nếu mặt trăng ở cao hơn mức đó, với người đứng trên đất bằng, cả vòng cung sẽ chìm xuống dưới chân trời.\n\nAristotle đã nhắc đến cầu vồng do mặt trăng tạo ra từ khoảng năm 350 trước Công nguyên. Còn ở những khu rừng mây tại Costa Rica thì chẳng cần đến thác. Từ tháng 12 đến tháng 2, gió thổi màn sương mịn qua núi, và cầu vồng mặt trăng hiện ra ở đó gần như mỗi kỳ trăng tròn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Even a full Moon is about 400,000 times fainter than the Sun, yet it is enough to paint a rainbow.",
+    "vi": "Ngay cả trăng tròn cũng mờ hơn mặt trời khoảng 400.000 lần, vậy mà vẫn đủ để vẽ nên một chiếc cầu vồng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "moonbow",
+        "vi": "cầu vồng mặt trăng"
+      },
+      "meaning": {
+        "en": "A rainbow made by moonlight instead of direct sunlight.",
+        "vi": "Cầu vồng do ánh trăng tạo ra chứ không phải ánh nắng chiếu thẳng."
+      }
+    },
+    {
+      "term": {
+        "en": "spray",
+        "vi": "bụi nước"
+      },
+      "meaning": {
+        "en": "Tiny drops of water flying through the air.",
+        "vi": "Những giọt nước li ti bay trong không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "cone cells",
+        "vi": "tế bào nón"
+      },
+      "meaning": {
+        "en": "Cells in the eye that let us see colors when there is enough light.",
+        "vi": "Tế bào trong mắt giúp ta thấy màu khi có đủ ánh sáng."
+      }
+    },
+    {
+      "term": {
+        "en": "rod cells",
+        "vi": "tế bào que"
+      },
+      "meaning": {
+        "en": "Cells in the eye that work in dim light but do not tell colors apart.",
+        "vi": "Tế bào trong mắt làm việc khi ánh sáng yếu nhưng không phân biệt được màu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What can show the hidden colors of a moonbow?",
+        "vi": "Cái gì cho ta thấy những màu ẩn của cầu vồng mặt trăng?"
+      },
+      "choices": [
+        {
+          "en": "A camera",
+          "vi": "Máy ảnh"
+        },
+        {
+          "en": "A loud drum",
+          "vi": "Chiếc trống to"
+        },
+        {
+          "en": "A pair of sunglasses",
+          "vi": "Cặp kính râm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A camera can collect the weak light for a while, and then the colors appear.",
+        "vi": "Máy ảnh có thể gom ánh sáng yếu trong một lúc, rồi các màu hiện ra."
+      }
+    },
+    {
+      "question": {
+        "en": "Where does the light go to make the colors?",
+        "vi": "Ánh sáng đi vào đâu để tách ra thành nhiều màu?"
+      },
+      "choices": [
+        {
+          "en": "Into the leaves of tall trees",
+          "vi": "Vào lá của những cây cao"
+        },
+        {
+          "en": "Into the sand by the river",
+          "vi": "Vào cát ở ven sông"
+        },
+        {
+          "en": "Into tiny drops of water",
+          "vi": "Vào giọt nước li ti"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Each drop bends the light and spreads it into colors, just as in the daytime.",
+        "vi": "Mỗi giọt nước bẻ cong ánh sáng và tách nó thành nhiều màu, y như ban ngày."
+      }
+    }
+  ],
+  "related": [
+    "how-rainbows-form",
+    "how-your-eyes-see",
+    "what-are-sun-dogs",
+    "mid-autumn-moon-tides"
+  ],
+  "sources": [
+    {
+      "title": "Georgia State University, HyperPhysics: Moon bow",
+      "url": "https://hyperphysics.gsu.edu/hbase/atmos/fogbow.html"
+    },
+    {
+      "title": "National Geographic: How to see Yosemite's moonbows (2026)",
+      "url": "https://www.nationalgeographic.com/travel/article/finding-moonbows-yosemite"
+    },
+    {
+      "title": "National Institute of Standards and Technology: Measuring moonlight",
+      "url": "https://www.nist.gov/node/1281796"
+    },
+    {
+      "title": "John Muir, The Yosemite: The beauty of the rainbows",
+      "url": "https://holloway.com/g/the-yosemite/sections/the-beauty-of-the-rainbows"
+    },
+    {
+      "title": "Time and Date: Moonbows",
+      "url": "https://www.timeanddate.com/astronomy/moonbows.html"
+    },
+    {
+      "title": "QT Luong: Photographing Yosemite moonbows",
+      "url": "https://www.terragalleria.com/blog/?p=4762"
+    },
+    {
+      "title": "Wikipedia: Moonbow",
+      "url": "https://en.wikipedia.org/wiki/Moonbow"
+    }
+  ]
+}
