@@ -1,5 +1,6 @@
 import {
   CATEGORY_LABELS,
+  LOCALES,
   TOPICS,
   getRelatedTopics,
   getTopicBySlug,
@@ -15,10 +16,11 @@ import {
 } from "@wonderlab/shared";
 import { router, useLocalSearchParams } from "expo-router";
 import { Stack } from "expo-router/stack";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import { Linking, Pressable, Share, View } from "react-native";
 import { createTopicLookup } from "../../api.ts";
 import { useAccess, useApp } from "../../app-provider.tsx";
+import { articlePause } from "../../article-pause.ts";
 import { ListenBar, useNarration } from "../../listen-bar.tsx";
 import { speakingIndex } from "../../narration.ts";
 import { API_BASE_URL } from "../../config.ts";
@@ -26,6 +28,7 @@ import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.t
 import { UI, fill } from "../../copy.ts";
 import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "../../grown-up-gate.tsx";
 import { LockedWonder } from "../../locked.tsx";
+import { PauseCard } from "../../pause-card.tsx";
 import { fullPassport, isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { BigButton, Button, Card, Heading, Illustration, PlusBadge, Screen, Txt } from "../../ui.tsx";
@@ -129,6 +132,11 @@ function Reader({ topic }: { topic: Topic }) {
     state.prefs.narrationRate,
   );
   const speaking = speakingIndex(narration.state);
+  const pause = useMemo(() => articlePause(topic, level, wonder), [topic, level, wonder]);
+  const middle: Middle | null =
+    pause && wonder
+      ? { after: pause.after, card: <PauseCard key={level} pause={pause} wonder={wonder} locales={readingMode === "parallel" ? LOCALES : [locale]} /> }
+      : null;
 
   useEffect(() => {
     dispatch({ type: "recordVisit", slug: topic.slug, level });
@@ -198,9 +206,9 @@ function Reader({ topic }: { topic: Topic }) {
       <ListenBar narration={narration} />
 
       {readingMode === "parallel" ? (
-        <ParallelBody topic={topic} level={level} speaking={{ locale, index: speaking }} />
+        <ParallelBody topic={topic} level={level} speaking={{ locale, index: speaking }} middle={middle} />
       ) : (
-        <Body paragraphs={paragraphs} speaking={speaking} />
+        <Body paragraphs={paragraphs} speaking={speaking} middle={middle} />
       )}
 
       <Card testID="reader-takeaways">
@@ -270,16 +278,18 @@ function Paragraph({
   );
 }
 
-function Body({ paragraphs, speaking }: { paragraphs: readonly string[]; speaking: number | null }) {
+// A card between two paragraphs. It is not a paragraph, so read-aloud and its
+// highlight keep their numbers.
+type Middle = { readonly after: number; readonly card: ReactNode };
+
+function Body({ paragraphs, speaking, middle }: { paragraphs: readonly string[]; speaking: number | null; middle: Middle | null }) {
   return (
     <View testID="reader-body" style={{ gap: SPACE.md }}>
       {paragraphs.map((paragraph, index) => (
-        <Paragraph
-          key={paragraph}
-          testID={`reader-paragraph-${index}`}
-          text={paragraph}
-          speaking={speaking === index}
-        />
+        <Fragment key={paragraph}>
+          {middle?.after === index ? middle.card : null}
+          <Paragraph testID={`reader-paragraph-${index}`} text={paragraph} speaking={speaking === index} />
+        </Fragment>
       ))}
     </View>
   );
@@ -292,10 +302,12 @@ function ParallelBody({
   topic,
   level,
   speaking,
+  middle,
 }: {
   topic: Topic;
   level: DepthLevel;
   speaking: { readonly locale: Locale; readonly index: number | null };
+  middle: Middle | null;
 }) {
   const en = topic.content.en[level].body.split("\n\n");
   const vi = topic.content.vi[level].body.split("\n\n");
@@ -307,23 +319,26 @@ function ParallelBody({
     <View testID="reader-body-parallel" style={{ gap: SPACE.lg }}>
       <Heading size={18}>{topic.content.vi[level].title}</Heading>
       {rows.map((row, index) => (
-        <View key={index} style={{ gap: SPACE.xs }}>
-          {row.en ? (
-            <Paragraph
-              testID={`reader-paragraph-en-${index}`}
-              text={row.en}
-              speaking={speaking.locale === "en" && speaking.index === index}
-            />
-          ) : null}
-          {row.vi ? (
-            <Paragraph
-              testID={`reader-paragraph-vi-${index}`}
-              text={row.vi}
-              tone="brand"
-              speaking={speaking.locale === "vi" && speaking.index === index}
-            />
-          ) : null}
-        </View>
+        <Fragment key={index}>
+          {middle?.after === index ? middle.card : null}
+          <View style={{ gap: SPACE.xs }}>
+            {row.en ? (
+              <Paragraph
+                testID={`reader-paragraph-en-${index}`}
+                text={row.en}
+                speaking={speaking.locale === "en" && speaking.index === index}
+              />
+            ) : null}
+            {row.vi ? (
+              <Paragraph
+                testID={`reader-paragraph-vi-${index}`}
+                text={row.vi}
+                tone="brand"
+                speaking={speaking.locale === "vi" && speaking.index === index}
+              />
+            ) : null}
+          </View>
+        </Fragment>
       ))}
     </View>
   );

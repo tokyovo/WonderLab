@@ -5,20 +5,20 @@ import { useApp } from "../app-provider.tsx";
 import { UI, fill } from "../copy.ts";
 import { Confetti } from "../motion.tsx";
 import { goHome } from "../play-screen.tsx";
-import type { Choice } from "../player.ts";
+import { NO_TRIES, pickAnswer, type Choice, type Tries } from "../player.ts";
 import { Question } from "../question.tsx";
-import { rememberRound } from "../rounds.ts";
+import { firstAnswer, rememberRound } from "../rounds.ts";
 import { SPACE } from "../theme.ts";
 import { BigButton, Emoji, Heading, Screen, Txt } from "../ui.tsx";
 import { getWonder } from "../wonders.ts";
 
-type Turn = { readonly index: number; readonly answer: Choice | null; readonly right: number };
+type Turn = { readonly index: number; readonly tries: Tries; readonly right: number };
 
 export default function RememberScreen() {
   const { state, dispatch, locale, theme, day } = useApp();
   // Answering moves a card out of the due list, so the round is fixed here.
   const [round] = useState(() => rememberRound(state.progress.reviews, day, getWonder));
-  const [turn, setTurn] = useState<Turn>({ index: 0, answer: null, right: 0 });
+  const [turn, setTurn] = useState<Turn>({ index: 0, tries: NO_TRIES, right: 0 });
   const t = UI[locale];
   const item = round[turn.index];
   if (!item) {
@@ -49,21 +49,21 @@ export default function RememberScreen() {
   }
   const { wonder, question } = item;
   const pick = (choice: Choice) => {
-    const right = choice === question.correct;
-    dispatch({ type: "answerReview", slug: wonder.slug, right, day: dayNumber(new Date()) });
-    setTurn({ ...turn, answer: choice, right: turn.right + (right ? 1 : 0) });
+    const right = firstAnswer(turn.tries, choice, question.correct);
+    if (right !== null) dispatch({ type: "answerReview", slug: wonder.slug, right, day: dayNumber(new Date()) });
+    setTurn({ ...turn, tries: pickAnswer(turn.tries, choice, question.correct), right: turn.right + (right ? 1 : 0) });
   };
   return (
     <Screen testID="screen-remember" edges={["bottom"]}>
       <Txt size={15} bold tone="muted">
         {`${wonder.icon} ${wonder.title[locale]} · ${fill(t.questionOf, { n: turn.index + 1, total: round.length })}`}
       </Txt>
-      <Question key={turn.index} testID="prove" question={question} answer={turn.answer} onPick={pick} reveal world={theme.world(wonder.color)} />
+      <Question key={turn.index} testID="prove" question={question} answer={turn.tries.answer} missed={turn.tries.missed} onPick={pick} reveal world={theme.world(wonder.color)} />
       <BigButton
         testID="remember-next"
-        label={turn.answer === null ? t.pickAnswer : turn.index + 1 < round.length ? t.next : t.finish}
-        disabled={turn.answer === null}
-        onPress={() => setTurn({ index: turn.index + 1, answer: null, right: turn.right })}
+        label={turn.tries.answer === null ? t.pickAnswer : turn.index + 1 < round.length ? t.next : t.finish}
+        disabled={turn.tries.answer === null}
+        onPress={() => setTurn({ index: turn.index + 1, tries: NO_TRIES, right: turn.right })}
       />
     </Screen>
   );

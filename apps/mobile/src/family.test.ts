@@ -41,6 +41,18 @@ describe("family", () => {
     expect(parseFamily(serializeFamily(family), V040, "en")).toEqual(family);
   });
 
+  it("loads a 1.0 family with the reminder off, and keeps it on once asked for", () => {
+    const family = run(newFamily("en"), { type: "welcome", player: an }, { type: "setSound", on: false });
+    const { profiles, activeId, welcomed, sound } = family;
+    const saved10 = { profiles, activeId, welcomed, sound };
+    const loaded = parseFamily(JSON.stringify(saved10), null, "en");
+    expect(loaded).toEqual(family);
+    expect(loaded.reminder).toBe(false);
+    const on = run(loaded, { type: "setReminder", on: true });
+    expect(parseFamily(serializeFamily(on), null, "en")).toEqual(on);
+    expect(parseFamily(JSON.stringify({ ...saved10, reminder: "yes" }), null, "en").reminder).toBe(false);
+  });
+
   it("welcomes a new phone in its own language", () => {
     const family = parseFamily(null, null, "vi");
     expect(family.welcomed).toBe(false);

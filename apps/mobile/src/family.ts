@@ -27,6 +27,9 @@ export type Family = {
   // False until the first run has asked who is playing.
   readonly welcomed: boolean;
   readonly sound: boolean;
+  // A grown-up asked for a reminder when a review is due. The phone still has
+  // to allow it: see reminderStatus().
+  readonly reminder: boolean;
 };
 
 export type NewPlayer = {
@@ -44,6 +47,7 @@ export type FamilyAction =
   | { readonly type: "editProfile"; readonly id: ProfileId; readonly animal: Animal; readonly name: string }
   | { readonly type: "removeProfile"; readonly id: ProfileId }
   | { readonly type: "setSound"; readonly on: boolean }
+  | { readonly type: "setReminder"; readonly on: boolean }
   | { readonly type: "hydrate"; readonly family: Family };
 
 const cleanName = (name: string) => name.trim().slice(0, NAME_LIMIT);
@@ -66,6 +70,7 @@ export function newFamily(locale: Locale): Family {
     activeId: "p1",
     welcomed: false,
     sound: true,
+    reminder: false,
   };
 }
 
@@ -111,6 +116,8 @@ export function familyReducer(family: Family, action: FamilyAction): Family {
     }
     case "setSound":
       return { ...family, sound: action.on };
+    case "setReminder":
+      return { ...family, reminder: action.on };
     default: {
       const active = activeProfile(family);
       const state = reducer(active.state, action);
@@ -148,7 +155,13 @@ export function parseFamily(raw: string | null, legacyRaw: string | null, device
   );
   if (profiles) {
     const active = profiles.find((profile) => profile.id === record.activeId) ?? profiles[0];
-    return { profiles, activeId: active.id, welcomed: record.welcomed !== false, sound: record.sound !== false };
+    return {
+      profiles,
+      activeId: active.id,
+      welcomed: record.welcomed !== false,
+      sound: record.sound !== false,
+      reminder: record.reminder === true,
+    };
   }
   const fresh = newFamily(deviceLocale);
   if (legacyRaw === null) return fresh;

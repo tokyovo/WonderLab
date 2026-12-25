@@ -1,18 +1,16 @@
-import { FREE_TOPIC_SLUGS, TOPICS } from "@wonderlab/shared";
+import { FREE_TOPIC_SLUGS } from "@wonderlab/shared";
 import { useState } from "react";
 import { Linking, View } from "react-native";
 import { useApp } from "../app-provider.tsx";
 import { PRIVACY_POLICY_URL } from "../config.ts";
 import { UI, fill } from "../copy.ts";
+import { DEAL } from "../deal.ts";
 import { GrownUpScreen } from "../grown-up-gate.tsx";
 import { LabSample } from "../lab-picture.tsx";
 import type { RestoreResult } from "../plus.ts";
 import { SPACE } from "../theme.ts";
 import { Button, Card, Emoji, Heading, Screen, Txt } from "../ui.tsx";
 import { PLUS_LABS, READY_PATHS } from "../wonders.ts";
-
-const TOTAL = TOPICS.length;
-const FREE = FREE_TOPIC_SLUGS.length;
 
 export default function PlusScreen() {
   return (
@@ -54,6 +52,7 @@ function Offer() {
   const { locale } = useApp();
   const t = UI[locale];
   const facts = [
+    ["🧪", fill(t.plusPlay, { labs: DEAL.more, missions: DEAL.missions })],
     ["1️⃣", t.plusOnce],
     ["👨‍👩‍👧‍👦", t.plusFamily],
     ["✈️", t.plusOffline],
@@ -63,7 +62,7 @@ function Offer() {
     <View testID="plus-benefits" style={{ gap: SPACE.lg }}>
       <View style={{ gap: SPACE.sm }}>
         <Heading size={26}>{t.plusTitle}</Heading>
-        <Txt>{fill(t.plusMore, { more: TOTAL - FREE, total: TOTAL })}</Txt>
+        <Txt>{fill(t.plusMore, { more: DEAL.more, total: DEAL.total })}</Txt>
       </View>
       <View testID="plus-facts" style={{ gap: SPACE.sm }}>
         {facts.map(([icon, text]) => (
@@ -84,14 +83,14 @@ function Benefits() {
   const t = UI[locale];
   return (
     <View style={{ gap: SPACE.lg }}>
-      <Txt tone="muted">{fill(t.plusFree, { free: FREE })}</Txt>
+      <Txt tone="muted">{fill(t.plusFree, { free: DEAL.free })}</Txt>
       <View testID="plus-labs" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", rowGap: SPACE.md }}>
         {PLUS_LABS.map((wonder, i) => (
           <LabSample key={wonder.slug} wonder={wonder} tour={i === 0} />
         ))}
       </View>
       <View testID="plus-list" style={{ gap: SPACE.md }}>
-        <Heading size={22}>{fill(t.plusList, { more: TOTAL - FREE })}</Heading>
+        <Heading size={22}>{fill(t.plusList, { more: DEAL.more })}</Heading>
         {READY_PATHS.map((path) => (
           <View key={path.id} style={{ gap: SPACE.xs }}>
             <Txt size={17} bold role="header" style={{ color: theme.world(path.color).deep }}>
