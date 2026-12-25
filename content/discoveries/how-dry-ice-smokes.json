@@ -1,0 +1,179 @@
+{
+  "slug": "how-dry-ice-smokes",
+  "category": "science",
+  "color": "night",
+  "icon": "🌫️",
+  "title": {
+    "en": "Why does dry ice smoke?",
+    "vi": "Vì sao đá khô bốc khói?"
+  },
+  "hook": {
+    "en": "The spooky white cloud is not smoke. It is not even dry!",
+    "vi": "Làn khói trắng kỳ bí kia không phải là khói. Nó thậm chí chẳng khô chút nào!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Thick white fog spills over the edge of a glass bowl of water. A big cloudy bubble sits around the dry ice at the bottom",
+      "vi": "Sương trắng dày tràn qua miệng bát thủy tinh đựng nước. Dưới đáy, một bong bóng lớn đục mờ bao quanh cục đá khô"
+    },
+    "credit": "Robert Couse-Baker",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_be_continued_-_Flickr_-_Robert_Couse-Baker.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Dry ice drops into a bowl of water, and white fog pours out. What is the fog made of?",
+      "vi": "Đá khô rơi vào bát nước, sương trắng tuôn ra. Làn sương ấy làm từ gì?"
+    },
+    "choices": [
+      {
+        "en": "Smoke from tiny fires",
+        "vi": "Khói từ những đốm lửa nhỏ"
+      },
+      {
+        "en": "Powder from the dry ice",
+        "vi": "Bột từ cục đá khô"
+      },
+      {
+        "en": "Tiny drops of water",
+        "vi": "Những giọt nước li ti"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Dry ice makes a gas you cannot see. It is so cold that water in it turns into tiny drops, like a cloud.",
+      "vi": "Đá khô tỏa ra một chất khí không nhìn thấy được. Khí lạnh đến mức nước trong đó đọng thành giọt li ti, giống như mây."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Dry ice is not frozen water. It is a frozen gas called carbon dioxide, the same gas you breathe out! It is much colder than normal ice.\n\nDry ice does not melt into a puddle. It turns straight into gas. You cannot see that gas.\n\nSo what is the white fog? It is tiny drops of water, just like a cloud in the sky!\n\nDry ice can hurt your skin and make the air bad to breathe. Never touch it. Only trained grown-ups should use it.",
+      "explorer": "Dry ice is frozen carbon dioxide, and it sits at about minus 78 °C. Normal ice melts into water. Dry ice skips that step and goes straight from solid to gas. Scientists call this sublimation.\n\nCarbon dioxide gas is invisible, so it cannot be the fog. The white cloud is water, in drops so small that they float.\n\nWhere does that water come from? Many people, even teachers, say it comes from the air. A group of chemists tested this. They found that the fog is already inside the bubbles while they are still under the water. So most of it seems to come from the bowl!\n\nThe cold fog is heavy, because it is full of carbon dioxide. It flows over the edge and creeps along the floor. That looks great on a stage, but the gas can push away the air we need. That is why experts use dry ice only in airy places.",
+      "adult": "Drop dry ice into water and a thick white fog rolls over the rim. It looks like smoke, and people often assume it is carbon dioxide. But carbon dioxide gas is invisible. What you see is water, in countless tiny drops.\n\nFor a long time the usual story was that cold gas chills the air above the bowl, and moisture in that air condenses. It sounds sensible, and many teachers still tell it. A group of American chemists checked, and in 2015 they published a different answer. Film the bowl closely and you can see that bubbles are cloudy before they ever reach the surface. The fog cannot be coming from the room.\n\nTheir explanation goes like this. Dry ice in water wraps itself in a bubble of gas. Water evaporates into that bubble from its walls. The gas is bitterly cold, so the vapor turns into droplets at once. The bubble rises, bursts and lets its little cloud go.\n\nThe fog then sinks, because it is cold and because carbon dioxide is about one and a half times as dense as air. The same weight makes it risky. In a closed room, cellar or car, the gas can build up until there is not enough good air to breathe. Dry ice also burns bare skin with cold, and in a sealed bottle it can cause an explosion. It is a job for trained adults.",
+      "deep_dive": "Why does dry ice never leave a puddle? The answer is pressure. Carbon dioxide can be a liquid only when it is squeezed to more than about five times normal air pressure. In an ordinary room there is no temperature at which the liquid can exist. At about minus 78.5 °C the solid turns directly into gas.\n\nThe French inventor Adrien Thilorier is usually given credit for first describing the solid, in 1835. He had opened a cylinder of liquid carbon dioxide. Most of the liquid flashed into gas, and that cooled the rest so strongly that it froze. The name \"Dry Ice\" came much later, as an American trademark in 1925.\n\nOn Earth this ice does not form naturally. On Mars it does. Every winter, carbon dioxide from the thin Martian air freezes onto the ground near the poles. Around the south pole, spacecraft have photographed strange branching channels that look like giant spiders, many of them more than 100 meters across.\n\nThe leading idea is that dry ice carves them. In spring, sunlight passes through the clear slab of ice and warms the dark soil underneath. The bottom of the ice turns to gas, which is trapped. Pressure builds until the slab cracks, and gas rushes out, dragging dust and sand with it. Year after year, the flow cuts channels into the ground.\n\nIn 2024, researchers led by Lauren Mc Keown at NASA's Jet Propulsion Laboratory reported making small versions of these patterns. They used a chilled chamber, imitation Martian soil and a heater. A plume of gas burst out of the powder. The tests supported several parts of the idea and added a new one: ice that forms between the grains can also crack the soil. Why the spiders appear in some places and not in others is still an open question.\n\nSo a trick from the theater also helps explain a landscape on another planet."
+    },
+    "vi": {
+      "kids": "Đá khô không phải là nước đóng băng. Nó là một chất khí bị đông cứng, tên là carbon dioxide. Khi thở ra, bạn cũng thở ra khí này đấy! Đá khô lạnh hơn nước đá rất nhiều.\n\nĐá khô không tan thành vũng nước. Nó biến thẳng thành khí, mà khí này thì không nhìn thấy được.\n\nVậy làn sương trắng là gì? Đó là những giọt nước li ti, giống hệt đám mây trên trời!\n\nĐá khô có thể làm da bạn bị thương và làm không khí khó thở. Đừng bao giờ chạm vào nhé. Chỉ người lớn được hướng dẫn mới nên dùng.",
+      "explorer": "Đá khô là carbon dioxide đông cứng, lạnh khoảng âm 78 °C. Nước đá thường tan ra thành nước. Đá khô bỏ qua bước đó, chuyển thẳng từ thể rắn sang thể khí. Các nhà khoa học gọi đó là sự thăng hoa.\n\nKhí carbon dioxide không nhìn thấy được, nên làn sương không thể là nó. Đám mây trắng là nước, gồm những giọt nhỏ đến mức lơ lửng được.\n\nNước ấy từ đâu ra? Nhiều người, kể cả thầy cô, bảo là từ không khí. Một nhóm nhà hóa học đã kiểm tra thử. Họ thấy sương đã có sẵn trong bong bóng khi bong bóng còn chìm dưới nước. Vậy là phần lớn nước dường như đến từ chính cái bát!\n\nLàn sương lạnh này nặng vì chứa nhiều carbon dioxide. Nó tràn qua miệng bát rồi bò sát mặt sàn. Trên sân khấu thì trông rất đẹp, nhưng khí này có thể đẩy mất phần không khí ta cần để thở. Vì vậy, người có chuyên môn chỉ dùng đá khô ở nơi thoáng gió.",
+      "adult": "Thả đá khô vào nước, một làn sương trắng dày sẽ cuộn qua miệng bát. Trông nó như khói, và nhiều người nghĩ đó là carbon dioxide. Nhưng khí carbon dioxide không có màu, mắt ta không thấy được. Thứ bạn nhìn thấy là nước, dưới dạng vô số giọt li ti.\n\nTừ lâu, người ta thường giải thích rằng khí lạnh làm mát lớp không khí phía trên bát, khiến hơi ẩm trong đó ngưng tụ. Nghe rất hợp lý, và nhiều thầy cô vẫn dạy như thế. Một nhóm nhà hóa học Mỹ đã kiểm tra lại và năm 2015 công bố một câu trả lời khác. Quay phim thật gần sẽ thấy các bong bóng đã đục mờ từ trước khi lên đến mặt nước. Như vậy, sương không thể đến từ không khí trong phòng.\n\nHọ giải thích như sau. Trong nước, đá khô tự bọc mình bằng một bong bóng khí. Nước từ thành bong bóng bay hơi vào bên trong. Khí ở đó lạnh buốt, nên hơi nước lập tức đọng thành giọt. Bong bóng nổi lên, vỡ ra và thả đám mây nhỏ của nó.\n\nSau đó làn sương chìm xuống, vì nó lạnh và vì carbon dioxide nặng gấp khoảng một lần rưỡi không khí. Chính điều này khiến nó nguy hiểm. Trong phòng kín, tầng hầm hay ô tô, khí có thể tích tụ đến khi không còn đủ không khí tốt để thở. Đá khô còn gây bỏng lạnh cho da trần, và nếu bị nhốt trong chai kín, nó có thể gây nổ. Đây là việc của người lớn đã được hướng dẫn.",
+      "deep_dive": "Vì sao đá khô không bao giờ để lại vũng nước? Câu trả lời nằm ở áp suất. Carbon dioxide chỉ tồn tại ở thể lỏng khi bị nén mạnh hơn khoảng năm lần áp suất không khí bình thường. Trong căn phòng thông thường, không có nhiệt độ nào cho phép chất lỏng ấy tồn tại. Ở khoảng âm 78,5 °C, chất rắn chuyển thẳng thành khí.\n\nNhà phát minh người Pháp Adrien Thilorier thường được coi là người đầu tiên mô tả chất rắn này, vào năm 1835. Ông mở một bình chứa carbon dioxide lỏng. Phần lớn chất lỏng bùng lên thành khí, làm phần còn lại lạnh đi dữ dội đến mức đông cứng. Cái tên \"Dry Ice\", nghĩa là đá khô, ra đời muộn hơn nhiều. Nó là một nhãn hiệu được đăng ký ở Mỹ năm 1925.\n\nTrên Trái Đất, loại băng này không tự hình thành. Trên Sao Hỏa thì có. Mỗi mùa đông, carbon dioxide trong bầu khí quyển loãng ở đó đông lại trên mặt đất gần hai cực. Quanh cực nam, tàu vũ trụ đã chụp được những rãnh phân nhánh lạ lùng trông như nhện khổng lồ, nhiều hình rộng hơn 100 mét.\n\nGiả thuyết được ủng hộ nhiều nhất cho rằng chính đá khô khắc nên chúng. Vào mùa xuân, ánh nắng xuyên qua tấm băng trong và sưởi ấm lớp đất sẫm màu bên dưới. Mặt dưới của băng hóa thành khí nhưng bị nhốt lại. Áp suất tăng dần cho đến khi tấm băng nứt ra, khí phụt lên, kéo theo bụi và cát. Năm này qua năm khác, dòng khí khoét thành rãnh trên mặt đất.\n\nNăm 2024, nhóm nghiên cứu do Lauren Mc Keown ở Phòng thí nghiệm Sức đẩy Phản lực của NASA dẫn đầu cho biết đã tạo được phiên bản nhỏ của những hình này. Họ dùng một buồng lạnh, đất giả Sao Hỏa và một máy sưởi. Một luồng khí đã phụt lên từ lớp bột. Thí nghiệm ủng hộ nhiều phần của giả thuyết và bổ sung một điều mới: băng hình thành giữa các hạt đất cũng có thể làm đất nứt ra. Vì sao \"nhện\" chỉ xuất hiện ở nơi này mà không ở nơi khác vẫn là câu hỏi bỏ ngỏ.\n\nThế là một mẹo trên sân khấu lại giúp ta hiểu phong cảnh của một hành tinh khác."
+    }
+  },
+  "didYouKnow": {
+    "en": "Mars has natural dry ice. In spring, gas trapped under it seems to burst out and carve spider shapes in the ground.",
+    "vi": "Sao Hỏa có đá khô tự nhiên. Vào mùa xuân, khí bị nhốt bên dưới dường như phụt lên và khắc hình con nhện trên mặt đất."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sublimation",
+        "vi": "sự thăng hoa"
+      },
+      "meaning": {
+        "en": "When a solid turns straight into a gas without melting.",
+        "vi": "Khi chất rắn chuyển thẳng thành khí mà không tan chảy."
+      }
+    },
+    {
+      "term": {
+        "en": "carbon dioxide",
+        "vi": "carbon dioxide"
+      },
+      "meaning": {
+        "en": "An invisible gas that we breathe out.",
+        "vi": "Chất khí không nhìn thấy được mà ta thở ra."
+      }
+    },
+    {
+      "term": {
+        "en": "droplet",
+        "vi": "giọt li ti"
+      },
+      "meaning": {
+        "en": "A very tiny drop of liquid.",
+        "vi": "Một giọt chất lỏng rất nhỏ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is dry ice made of?",
+        "vi": "Đá khô làm từ gì?"
+      },
+      "choices": [
+        {
+          "en": "Frozen water",
+          "vi": "Nước đóng băng"
+        },
+        {
+          "en": "A frozen gas",
+          "vi": "Một chất khí đông cứng"
+        },
+        {
+          "en": "White stone",
+          "vi": "Đá trắng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It is carbon dioxide, a gas that turns solid when it gets extremely cold.",
+        "vi": "Đó là carbon dioxide, một chất khí đông cứng khi cực kỳ lạnh."
+      }
+    },
+    {
+      "question": {
+        "en": "What shapes does dry ice seem to carve on Mars?",
+        "vi": "Đá khô dường như khắc nên hình gì trên Sao Hỏa?"
+      },
+      "choices": [
+        {
+          "en": "Spiders",
+          "vi": "Con nhện"
+        },
+        {
+          "en": "Stars",
+          "vi": "Ngôi sao"
+        },
+        {
+          "en": "Boats",
+          "vi": "Con thuyền"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Gas bursting out in spring may cut branching channels that look like giant spiders.",
+        "vi": "Khí phụt lên vào mùa xuân có thể khoét những rãnh phân nhánh trông như nhện khổng lồ."
+      }
+    }
+  ],
+  "related": [
+    "what-are-the-states-of-matter",
+    "how-evaporation-cools",
+    "why-mars-is-red",
+    "what-is-absolute-zero"
+  ],
+  "sources": [
+    {
+      "title": "ChemEd X: The Dry-Ice-in-Water Cloud",
+      "url": "https://chemedx.org/node/3660"
+    },
+    {
+      "title": "NASA: Scientists re-create Mars spiders in a lab",
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasa-scientists-re-create-mars-spiders-in-a-lab-for-first-time"
+    },
+    {
+      "title": "University of Edinburgh: Dry ice safety",
+      "url": "https://health-safety.ed.ac.uk/guidance/hazardous-substances/dry-ice"
+    },
+    {
+      "title": "Wikipedia: Dry ice",
+      "url": "https://en.wikipedia.org/wiki/Dry_ice"
+    },
+    {
+      "title": "Wikipedia: Geysers on Mars",
+      "url": "https://en.wikipedia.org/wiki/Geysers_on_Mars"
+    }
+  ]
+}
