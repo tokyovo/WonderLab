@@ -196,7 +196,7 @@ export function RoundButton({
   icon: IconName;
   // Shows that what it switches is on.
   filled?: boolean;
-  role?: "button" | "link";
+  role?: "button" | "link" | "switch";
   disabled?: boolean;
   onPress: () => void;
 }) {
@@ -206,7 +206,7 @@ export function RoundButton({
       testID={testID}
       accessibilityRole={role}
       accessibilityLabel={label}
-      accessibilityState={{ disabled }}
+      accessibilityState={{ disabled, checked: role === "switch" ? filled : undefined }}
       disabled={disabled}
       onPress={onPress}
       style={({ pressed }) => [theme.surface, styles.round, { opacity: disabled ? 0.4 : pressed ? 0.7 : 1 }]}

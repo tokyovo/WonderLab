@@ -13,8 +13,8 @@ import { Title, Txt, styles as shared } from "./ui.tsx";
 import { useTextScale } from "./use-grid.ts";
 
 // Parts of the window: "tall" where the picture is the invitation, "low" where
-// words follow it.
-const HEADER = { tall: { wide: 0.88, high: 0.46 }, low: { wide: 0.75, high: 0.4 } } as const;
+// words follow it, and "slim" where those words are many.
+const HEADER = { tall: { wide: 0.88, high: 0.46 }, low: { wide: 0.7, high: 0.36 }, slim: { wide: 0.5, high: 0.25 } } as const;
 const HILL = 44;
 // The phone's clock and battery are white over a picture, so it is dark there.
 const SHADE_FADE = 28;
@@ -22,7 +22,7 @@ const SHADE_FADE = 28;
 // A screen whose picture runs to the edges and ends in the paper hill. The hill
 // is the app's signature and belongs nowhere else. `controls` sit on the
 // picture, so each needs a surface of its own, as RoundButton has.
-export function PictureScreen({ testID, art, size, controls, children, scroll }: {
+export function PictureScreen({ testID, art, size, controls, children, scroll, onHeader }: {
   testID: string;
   // Anything that fills its box, such as Art.
   art: ReactNode;
@@ -30,6 +30,8 @@ export function PictureScreen({ testID, art, size, controls, children, scroll }:
   controls: ReactNode;
   children: ReactNode;
   scroll?: Ref<ComponentRef<typeof ScrollView>>;
+  // How tall the picture is, for scrolling to something under it.
+  onHeader?: (height: number) => void;
 }) {
   const { theme } = useApp();
   const { palette } = theme;
@@ -51,7 +53,10 @@ export function PictureScreen({ testID, art, size, controls, children, scroll }:
       >
         <View
           style={{ minHeight: Math.round(Math.min(width * wide, height * high)) + insets.top, paddingBottom: HILL }}
-          onLayout={({ nativeEvent }) => setHeader(nativeEvent.layout.height)}
+          onLayout={({ nativeEvent }) => {
+            setHeader(nativeEvent.layout.height);
+            onHeader?.(nativeEvent.layout.height);
+          }}
         >
           <View style={StyleSheet.absoluteFill}>{art}</View>
           {insets.top > 0 ? <Shade height={insets.top} /> : null}
