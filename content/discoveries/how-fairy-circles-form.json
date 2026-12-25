@@ -12,11 +12,14 @@
     "vi": "Hàng triệu vòng tròn trơ trụi rải khắp sa mạc. Các nhà khoa học vẫn tranh cãi về lý do."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "Round bare patches with green rims in dry grassland in the Namib Desert",
+      "vi": "Những đốm đất tròn trơ trụi viền cỏ xanh giữa đồng cỏ khô ở sa mạc Namib"
+    },
+    "credit": "Sven-Eric Stender, in Philosophical Transactions of the Royal Society B (2023)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10331905/"
   },
   "guess": {
     "question": {
