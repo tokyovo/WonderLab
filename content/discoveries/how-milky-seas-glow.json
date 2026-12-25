@@ -12,11 +12,14 @@
     "vi": "Đêm tối, cả mặt biển sáng trắng đến tận chân trời. Vệ tinh cũng nhìn thấy."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "Night view from a satellite: a pale swirl of glowing sea south of the bright city lights of Java",
+      "vi": "Ảnh vệ tinh ban đêm: một vệt biển sáng mờ uốn lượn ở phía nam đảo Java rực ánh đèn"
+    },
+    "credit": "NASA Earth Observatory, Joshua Stevens",
+    "license": "Public domain",
+    "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-milky-seas-by-satellite-149017/"
   },
   "guess": {
     "question": {
