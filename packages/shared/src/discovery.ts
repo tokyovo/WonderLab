@@ -16,8 +16,7 @@ export type DiscoveryPicture =
 
 export type DiscoveryWord = { readonly term: Text; readonly meaning: Text };
 
-// What a list needs. The phone holds one of these for every Discovery.
-export type DiscoveryCard = {
+type DiscoveryFace = {
   readonly slug: TopicSlug;
   readonly category: Category;
   readonly color: WonderColor;
@@ -26,7 +25,12 @@ export type DiscoveryCard = {
   readonly hook: Text;
 };
 
-export type Discovery = DiscoveryCard & {
+// What a list needs. The phone holds one of these for every Discovery. `cover`
+// says that our server has a small picture for the card. Only photos get one:
+// a drawing shows how the thing works, which gives the guess away.
+export type DiscoveryCard = DiscoveryFace & { readonly cover: boolean };
+
+export type Discovery = DiscoveryFace & {
   readonly picture: DiscoveryPicture;
   readonly guess: PlayQuestion;
   // Paragraphs are separated by a blank line.
@@ -78,7 +82,7 @@ class Reader {
       why: this.text(why, `${path}.why`),
     };
   }
-  card(value: Fields, path: string): DiscoveryCard {
+  face(value: Fields, path: string): DiscoveryFace {
     return {
       slug: this.is(value.slug, isTopicSlug, `${path}.slug`, "a kebab-case slug"),
       category: this.is(value.category, isCategory, `${path}.category`, "a category"),
@@ -110,7 +114,9 @@ const isLicense = (value: unknown): value is PictureLicense => (PICTURE_LICENSES
 
 export function parseDiscoveryCard(value: unknown, path = "card"): ParseResult<DiscoveryCard> {
   const read = new Reader();
-  return read.done(read.card(read.record(value, path), path));
+  const fields = read.record(value, path);
+  // Lists saved before there were covers do not say, and have none.
+  return read.done({ ...read.face(fields, path), cover: fields.cover === true });
 }
 
 export function parseDiscovery(value: unknown, path = "discovery"): ParseResult<Discovery> {
@@ -124,7 +130,7 @@ export function parseDiscovery(value: unknown, path = "discovery"): ParseResult<
     }),
   ) as Discovery["body"];
   return read.done({
-    ...read.card(fields, path),
+    ...read.face(fields, path),
     picture: read.picture(fields.picture, `${path}.picture`),
     guess: read.question(fields.guess, `${path}.guess`),
     body,
@@ -142,8 +148,8 @@ export function parseDiscovery(value: unknown, path = "discovery"): ParseResult<
   });
 }
 
-export function discoveryCard({ slug, category, color, icon, title, hook }: Discovery): DiscoveryCard {
-  return { slug, category, color, icon, title, hook };
+export function discoveryCard({ slug, category, color, icon, title, hook, picture }: Discovery): DiscoveryCard {
+  return { slug, category, color, icon, title, hook, cover: picture.kind === "photo" };
 }
 
 // English words at each level, the same lengths as the articles.
