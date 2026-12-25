@@ -1,0 +1,175 @@
+{
+  "slug": "how-beavers-build-dams",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🦫",
+  "title": {
+    "en": "How do beavers build dams?",
+    "vi": "Hải ly xây đập như thế nào?"
+  },
+  "hook": {
+    "en": "A loudspeaker once tricked beavers into building on dry ground.",
+    "vi": "Từng có chiếc loa lừa được hải ly đắp đập ngay trên nền khô."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "TODO",
+      "vi": "TODO"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What makes a beaver start building a dam?",
+      "vi": "Điều gì khiến hải ly bắt đầu xây đập?"
+    },
+    "choices": [
+      {
+        "en": "The smell of fresh wood",
+        "vi": "Mùi gỗ mới"
+      },
+      {
+        "en": "The light of the full moon",
+        "vi": "Ánh trăng rằm"
+      },
+      {
+        "en": "The sound of running water",
+        "vi": "Tiếng nước chảy"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "When beavers hear water rushing, they want to stop it.",
+      "vi": "Nghe tiếng nước chảy là hải ly muốn chặn lại ngay."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Splash! A stream runs through the forest. A beaver hears the water rushing. Time to work!\n\nIts orange front teeth are as sharp as chisels. Gnaw, gnaw, crash! Down comes a tree. The beaver pulls branches to the stream and piles them up. It adds stones and mud.\n\nNow the water cannot rush away. It spreads out and becomes a pond.\n\nWhy does the beaver want a pond? It builds its house there, and the door is under water. A wolf cannot get in!",
+      "explorer": "A beaver is slow on land but a fine swimmer. Deep water is its safest place. If a stream is too shallow, it makes its own pond.\n\nFirst it lays branches and logs across the stream and pushes them into the mud. Stones hold them down. Then it fills the gaps with twigs, grass and mud, which it carries in its front paws. Most of the work is done at night.\n\nIts tools are four long front teeth. Iron makes the enamel strong and orange. The teeth keep growing all its life, and gnawing keeps them sharp.\n\nBehind the dam the water rises. In the pond the beaver family builds a lodge, a hill of sticks with a dry room inside. The entrances are under water. In cold countries the family stores branches at the bottom of the pond and eats them under the ice all winter.\n\nAnd if the dam leaks? The beavers hear it and repair the hole.",
+      "adult": "In the 1960s the Swedish biologist Lars Wilsson raised young beavers that had never seen a dam. When he let them into running water, they built one anyway, much as their parents did. Building is inborn.\n\nThen he played them a recording of running water. The beavers piled their material on the loudspeaker, even on a dry floor. A silent pipe through which water visibly escaped was ignored. For a beaver, it seems, a leak is something you hear.\n\nIn a real stream this rule serves them well. They lay logs and branches across the current, weigh them down with stones and seal the gaps with mud and plants. In slow water the dam runs straight. In a fast current it often has a curve, which makes it more stable. Most are a few metres long, some about a hundred. The longest known one, in Wood Buffalo National Park in Canada, measures 775 metres and was found on satellite images.\n\nThe reason for all this work is safety. A pond hides the entrances of the lodge under water and keeps them free of ice.\n\nThe pond changes the valley. Water stays longer, plants and frogs move in, floods become weaker. It can also drown a field or a road. Then people use the beaver's weakness and lay a pipe through the dam so quietly that the builders do not notice.",
+      "deep_dive": "Few animals reshape a landscape as thoroughly as beavers do, and no beaver has a plan of the finished pond in its head, as far as anybody can tell. So how does a heap of sticks become a working dam?\n\nLars Wilsson's experiments suggest a set of simple reactions. The sound of running water is a strong trigger. Whatever makes the noise gets covered. When the noise stops, so does the building. Repeat this night after night, and the lowest and loudest spot is always closed first. A level dam appears without anybody measuring it.\n\nThe rule can be fooled, as his loudspeakers showed. It cannot be the whole story, however. Engineers who design pipes for beaver ponds must hide not only the sound but also the feel of flowing water. Beavers also choose: in deep rivers and lakes many build no dam and live in burrows in the bank.\n\nThe effects reach far. In a mountain valley in Colorado, a team compared a beaver dam with the swings between dry and wet years. The dam pushed water sideways into the ground much more strongly than any season did, and in the soil 44 percent more nitrate was removed. A review of 267 studies found that the changes to the shape and flow of streams are similar in many regions. Effects on water quality and wildlife vary more.\n\nFish are the usual point of dispute. In a Californian experiment most young salmon moved upstream past copies of beaver dams within 36 hours. A Scottish study of trout found that dams can hold fish back, above all when little water flows.\n\nAnd where beavers do not belong, their talent does harm. People once brought them to Tierra del Fuego, at the far south of America. The trees there do not sprout again after being cut, as willows do, and whole forests died in the flooded valleys.\n\nA dam does not last for ever. When its builders leave, it rots, the pond drains, and a meadow grows on the mud."
+    },
+    "vi": {
+      "kids": "Róc rách! Một dòng suối chảy qua rừng. Hải ly nghe tiếng nước chảy. Đến giờ làm việc rồi!\n\nRăng cửa màu cam của nó sắc như chiếc đục. Gặm, gặm, rầm! Cây đổ xuống. Hải ly kéo cành cây ra suối rồi chất lên nhau. Nó thêm đá và bùn vào.\n\nThế là nước không ào ào chảy đi được nữa. Nước lan rộng ra thành cái ao.\n\nHải ly cần ao để làm gì? Nó xây nhà ở đó, và cửa nhà nằm dưới nước. Chó sói không vào được đâu!",
+      "explorer": "Hải ly chậm chạp trên cạn nhưng bơi rất giỏi. Nước sâu là nơi an toàn nhất của nó. Nếu suối quá nông, nó tự làm lấy một cái ao.\n\nTrước hết, nó đặt cành và khúc gỗ ngang dòng suối rồi ấn vào bùn. Đá đè cho chúng nằm yên. Sau đó nó nhét cành nhỏ, cỏ và bùn vào các kẽ hở. Bùn được nó ôm bằng hai chân trước. Phần lớn công việc diễn ra ban đêm.\n\nDụng cụ của nó là bốn chiếc răng cửa dài. Chất sắt làm men răng chắc và có màu cam. Răng mọc suốt đời, còn việc gặm gỗ giữ cho răng luôn sắc.\n\nPhía sau đập, nước dâng lên. Trong ao, gia đình hải ly dựng một cái tổ, giống ngọn đồi bằng que củi có căn phòng khô ở trong. Lối vào nằm dưới nước. Ở xứ lạnh, cả nhà cất cành cây dưới đáy ao và ăn dần dưới lớp băng suốt mùa đông.\n\nNếu đập bị rò thì sao? Hải ly nghe thấy và vá lỗ thủng lại.",
+      "adult": "Vào những năm 1960, nhà sinh học Thụy Điển Lars Wilsson nuôi những con hải ly non chưa từng thấy đập. Khi ông thả chúng vào dòng nước chảy, chúng vẫn xây đập, gần giống như cha mẹ chúng. Xây đập là bản năng.\n\nSau đó ông bật bản ghi âm tiếng nước chảy. Hải ly chất vật liệu lên chiếc loa, kể cả khi loa đặt trên nền khô. Còn cái ống lặng lẽ để nước chảy ra ngay trước mắt thì chúng bỏ qua. Với hải ly, dường như chỗ rò là thứ phải nghe thấy.\n\nỞ con suối thật, quy tắc này rất hữu ích. Chúng đặt gỗ và cành ngang dòng nước, đè đá lên rồi bịt kẽ hở bằng bùn và cây cỏ. Nơi nước chậm, đập chạy thẳng. Nơi nước xiết, đập thường uốn cong nên vững hơn. Phần lớn đập dài vài mét, có cái khoảng một trăm mét. Con đập dài nhất được biết đến nằm ở Vườn quốc gia Wood Buffalo, Canada, dài 775 mét và được tìm ra nhờ ảnh vệ tinh.\n\nMục đích của ngần ấy công sức là sự an toàn. Ao giấu lối vào tổ dưới mặt nước và giữ cho lối ấy không bị đóng băng.\n\nCái ao làm thay đổi cả thung lũng. Nước ở lại lâu hơn, cây cỏ và ếch nhái kéo đến, lũ yếu đi. Nó cũng có thể làm ngập ruộng hoặc đường. Khi đó, người ta lợi dụng điểm yếu của hải ly: đặt một cái ống xuyên qua đập, êm đến mức các thợ xây không hay biết.",
+      "deep_dive": "Hiếm có con vật nào thay đổi cảnh quan triệt để như hải ly, và theo những gì người ta biết, chẳng con hải ly nào có sẵn bản vẽ cái ao hoàn chỉnh trong đầu. Vậy làm sao một đống que lại thành con đập dùng được?\n\nThí nghiệm của Lars Wilsson gợi ý về một loạt phản ứng đơn giản. Tiếng nước chảy là tín hiệu kích thích rất mạnh. Thứ gì phát ra tiếng thì bị lấp lại. Khi hết tiếng, việc xây cũng dừng. Cứ lặp lại đêm này qua đêm khác, chỗ thấp nhất và ồn nhất luôn được bịt trước tiên. Một con đập bằng phẳng hiện ra mà chẳng ai phải đo đạc.\n\nQuy tắc này có thể bị đánh lừa, như những chiếc loa của ông cho thấy. Tuy vậy, nó chưa phải là toàn bộ câu chuyện. Các kỹ sư thiết kế ống thoát cho ao hải ly phải giấu không chỉ tiếng nước mà cả cảm giác nước đang chảy. Hải ly cũng biết chọn: ở sông sâu và hồ, nhiều con không xây đập mà sống trong hang đào ở bờ.\n\nẢnh hưởng của đập lan rất xa. Ở một thung lũng núi thuộc bang Colorado, một nhóm nghiên cứu so sánh con đập hải ly với mức chênh giữa năm khô và năm ướt. Đập đẩy nước ngấm ngang vào đất mạnh hơn nhiều so với bất kỳ mùa nào, và lượng nitrat bị loại bỏ trong đất tăng thêm 44 phần trăm. Một bài tổng quan 267 nghiên cứu cho thấy những thay đổi về hình dạng và dòng chảy của suối khá giống nhau ở nhiều vùng. Tác động đến chất lượng nước và sinh vật thì khác nhau hơn.\n\nCá thường là chuyện gây tranh cãi. Trong một thí nghiệm ở California, phần lớn cá hồi non vượt được các đập mô phỏng đập hải ly trong vòng 36 giờ. Một nghiên cứu về cá hồi nâu ở Scotland thì thấy đập có thể cản cá, nhất là khi suối ít nước.\n\nCòn ở nơi hải ly vốn không sinh sống, tài năng ấy gây hại. Người ta từng đưa chúng đến Tierra del Fuego, cực nam của Nam Mỹ. Cây ở đó bị cắt rồi không đâm chồi lại như cây liễu, và nhiều cánh rừng đã chết trong các thung lũng ngập nước.\n\nĐập không tồn tại mãi. Khi thợ xây bỏ đi, đập mục dần, ao cạn, và đồng cỏ mọc lên trên lớp bùn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Beaver teeth are orange because there is iron in them. The iron makes them extra strong.",
+    "vi": "Răng hải ly màu cam vì có chất sắt. Sắt làm cho răng thật chắc."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dam",
+        "vi": "đập"
+      },
+      "meaning": {
+        "en": "A wall across a stream or river that holds back water.",
+        "vi": "Bức tường chắn ngang suối hoặc sông để giữ nước."
+      }
+    },
+    {
+      "term": {
+        "en": "lodge",
+        "vi": "tổ hải ly"
+      },
+      "meaning": {
+        "en": "A beaver's house of sticks and mud.",
+        "vi": "Ngôi nhà bằng que và bùn của hải ly."
+      }
+    },
+    {
+      "term": {
+        "en": "instinct",
+        "vi": "bản năng"
+      },
+      "meaning": {
+        "en": "Something an animal can do without being taught.",
+        "vi": "Việc con vật tự biết làm mà không cần ai dạy."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why are a beaver's front teeth orange?",
+        "vi": "Vì sao răng cửa hải ly màu cam?"
+      },
+      "choices": [
+        {
+          "en": "They have iron in them",
+          "vi": "Trong răng có sắt"
+        },
+        {
+          "en": "It eats a lot of carrots",
+          "vi": "Nó ăn nhiều cà rốt"
+        },
+        {
+          "en": "They are old and dirty",
+          "vi": "Răng cũ và bẩn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Iron colours the teeth and makes them strong enough for wood.",
+        "vi": "Sắt làm răng có màu cam và đủ chắc để gặm gỗ."
+      }
+    },
+    {
+      "question": {
+        "en": "Where is the door of a beaver's house?",
+        "vi": "Cửa nhà của hải ly nằm ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "On the roof",
+          "vi": "Trên mái nhà"
+        },
+        {
+          "en": "Under the water",
+          "vi": "Ở dưới nước"
+        },
+        {
+          "en": "Behind a big stone",
+          "vi": "Sau tảng đá lớn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Beavers dive in. Most hunters on land cannot follow.",
+        "vi": "Hải ly lặn vào nhà. Phần lớn thú săn mồi trên cạn không theo được."
+      }
+    }
+  ],
+  "related": [
+    "how-moles-live-underground",
+    "how-squirrels-remember-nuts",
+    "how-naked-mole-rats-live-so-long"
+  ],
+  "sources": [
+    {
+      "title": "Smithsonian's National Zoo: Beaver",
+      "url": "https://nationalzoo.si.edu/animals/beaver"
+    },
+    {
+      "title": "Animal Diversity Web, University of Michigan: American beaver",
+      "url": "https://animaldiversity.org/accounts/Castor_canadensis/"
+    },
+    {
+      "title": "Mental Floss: The sound of running water puts beavers in the mood to build",
+      "url": "https://www.mentalfloss.com/animals/sound-running-water-puts-beavers-mood-build"
+    },
+    {
+      "title": "Dewey and others 2022, Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-022-34022-0"
+    },
+    {
+      "title": "Wikipedia: Beaver dam",
+      "url": "https://en.wikipedia.org/wiki/Beaver_dam"
+    }
+  ]
+}
