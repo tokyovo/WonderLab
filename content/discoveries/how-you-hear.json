@@ -1,0 +1,183 @@
+{
+  "slug": "how-you-hear",
+  "category": "human_body",
+  "color": "night",
+  "icon": "👂",
+  "title": {
+    "en": "How you hear",
+    "vi": "Tai nghe được bằng cách nào?"
+  },
+  "hook": {
+    "en": "Every sound you hear becomes a tiny wave inside a snail shell.",
+    "vi": "Mọi âm thanh bạn nghe đều hóa thành con sóng nhỏ trong một “vỏ ốc”."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The inside of a guinea pig's ear under an electron microscope. Three rows of hair cells carry little V-shaped tufts, with one more row below them.",
+      "vi": "Bên trong tai chuột lang nhìn qua kính hiển vi điện tử. Ba hàng tế bào lông có những chùm lông nhỏ hình chữ V, phía dưới là một hàng nữa."
+    },
+    "credit": "Prof. Andrew Forge",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://wellcomecollection.org/works/gwqjj9qg"
+  },
+  "guess": {
+    "question": {
+      "en": "What does a sound turn into deep inside your ear?",
+      "vi": "Vào sâu trong tai, âm thanh biến thành gì?"
+    },
+    "choices": [
+      {
+        "en": "A flash of light",
+        "vi": "Một tia sáng"
+      },
+      {
+        "en": "A wave in liquid",
+        "vi": "Một con sóng trong chất lỏng"
+      },
+      {
+        "en": "A puff of warm air",
+        "vi": "Một làn hơi ấm"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The inner ear is filled with liquid. Sound makes it ripple, and tiny cells ride the wave.",
+      "vi": "Tai trong chứa đầy chất lỏng. Âm thanh làm chất lỏng gợn sóng, và những tế bào tí hon nhấp nhô theo."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Clap your hands! The clap shakes the air. The shaking air runs into your ear and taps on a thin skin called the eardrum.\n\nThe eardrum shakes three tiny bones. They pass the shaking on to a part shaped like a snail shell. It is full of liquid, and now the liquid makes waves!\n\nLittle cells with tiny hairs ride on the waves. When the hairs bend, they send a message to your brain. Your brain says, \"That was a clap!\"",
+      "explorer": "A sound starts as shaking air. Your outer ear collects it and leads it down a short tunnel to the eardrum, which starts to shake too.\n\nBehind the eardrum sit three of the smallest bones you own. They make the shaking stronger and hand it on to the cochlea, a tube curled up like a snail, with liquid inside. The shaking becomes a wave.\n\nAlong the tube sit thousands of hair cells. They are not real hairs. They are cells with stiff little tufts on top. The wave lifts them, the tufts bend, and each bend sets off an electrical signal. A nerve takes it to your brain.\n\nHigh sounds, like a baby crying, move the cells near the start of the snail shell. Low sounds, like a big dog barking, move the ones near its centre.",
+      "adult": "Hearing is a relay race in which the message changes form four times. It begins as pressure waves in air. The eardrum turns them into movement. Three small bones, the hammer, anvil and stirrup, carry that movement across the middle ear and boost it, because sound loses a lot of its strength on the way from air into liquid. The stirrup is the smallest bone in the body, about 2 to 3 millimetres long.\n\nThe stirrup pushes on the cochlea, a fluid-filled spiral. A wave runs along a flexible strip inside it, and hair cells sitting on that strip move up and down. Bundles of tiny bristles on top of them bend, channels open, charged chemicals flow in, and an electrical signal is born. The auditory nerve carries it to the brain, where it finally becomes a voice or a song.\n\nA human cochlea holds only about 15,000 hair cells, and we get one set for life. Sound that is too loud can bend the bristles so far that the cell dies, and in people it does not grow back. Long or repeated exposure to 85 decibels or more is risky, and the louder the sound, the less time it takes. Turning the volume down protects something no one can yet replace.",
+      "deep_dive": "The cochlea does more than detect sound. It sorts it. A flexible partition, the basilar membrane, runs along the whole spiral. When the stirrup pushes on the fluid, a travelling wave moves along this membrane. High notes are picked up near the base, where sound comes in, and low notes near the tip. So each place on the membrane stands for a pitch, and the brain reads pitch partly from which cells are firing. People can hear from roughly 20 up to 20,000 vibrations a second.\n\nThere are two kinds of hair cell. At birth a human cochlea has around 3,500 inner hair cells in one row and about 12,000 outer ones in three. As the membrane moves, the bristles, called stereocilia, are pushed against a layer above them and tilt. Pores near their tips open, charged particles rush in, and the voltage of the cell changes. The nerve fibres waiting below pass the news on.\n\nThe outer cells have an extra trick. When their bristles bend, the whole cell shortens and lengthens in step with the sound. That feeds movement back into the membrane and amplifies faint sounds. Our ears are not passive microphones, then. They add energy of their own.\n\nMammals pay a price for this fine machinery, because damaged hair cells are not replaced. Birds, fish and amphibians can grow new ones. Researchers have found genes that act as brakes on regrowth in mammals, and releasing those brakes has produced extra hair cells in mice. Whether this can safely restore hearing in people is still an open question."
+    },
+    "vi": {
+      "kids": "Bạn vỗ tay một cái xem! Tiếng vỗ làm không khí rung lên. Không khí rung chạy vào tai và gõ lên một lớp da mỏng gọi là màng nhĩ.\n\nMàng nhĩ làm ba chiếc xương bé xíu rung theo. Ba chiếc xương truyền rung động tới một bộ phận cuộn tròn như vỏ ốc. Trong đó chứa đầy chất lỏng, và thế là chất lỏng nổi sóng!\n\nNhững tế bào có lông tí hon nhấp nhô trên sóng. Lông nghiêng đi thì tế bào gửi tin lên não. Não bảo: “À, tiếng vỗ tay!”",
+      "explorer": "Âm thanh bắt đầu từ không khí rung động. Vành tai hứng lấy, dẫn qua một đường hầm ngắn tới màng nhĩ, và màng nhĩ cũng rung lên.\n\nPhía sau màng nhĩ là ba chiếc xương thuộc loại nhỏ nhất trong cơ thể bạn. Chúng làm rung động mạnh thêm rồi chuyển sang ốc tai, một cái ống cuộn tròn như vỏ ốc và chứa đầy chất lỏng. Lúc này rung động trở thành sóng.\n\nDọc theo ống có hàng nghìn tế bào lông. Đó không phải lông thật đâu, mà là những tế bào có chùm “lông” nhỏ, cứng ở trên đầu. Sóng nâng chúng lên, chùm lông nghiêng đi, và mỗi lần nghiêng lại tạo ra một tín hiệu điện. Dây thần kinh mang tín hiệu ấy lên não.\n\nÂm cao, như tiếng em bé khóc, làm rung các tế bào ở gần đầu vào của “vỏ ốc”. Âm trầm, như tiếng một con chó to sủa, làm rung các tế bào ở gần tâm.",
+      "adult": "Nghe giống như một cuộc chạy tiếp sức mà tin nhắn phải đổi dạng tới bốn lần. Ban đầu, nó là sóng áp suất trong không khí. Màng nhĩ biến sóng ấy thành chuyển động. Ba chiếc xương nhỏ là xương búa, xương đe và xương bàn đạp đưa chuyển động qua tai giữa và khuếch đại nó lên, vì âm thanh yếu đi nhiều khi truyền từ không khí sang chất lỏng. Xương bàn đạp là chiếc xương nhỏ nhất cơ thể, chỉ dài khoảng 2 đến 3 mm.\n\nXương bàn đạp đẩy vào ốc tai, một ống xoắn chứa đầy dịch. Sóng chạy dọc theo một dải màng đàn hồi bên trong, và các tế bào lông nằm trên dải màng nhấp nhô theo. Những chùm lông cực nhỏ trên đầu tế bào nghiêng đi, các kênh mở ra, chất mang điện tràn vào và tín hiệu điện ra đời. Dây thần kinh thính giác đưa tín hiệu lên não, và ở đó nó mới thật sự trở thành giọng nói hay bài hát.\n\nMỗi ốc tai của người chỉ có khoảng 15.000 tế bào lông, và ta dùng một bộ ấy cho cả đời. Âm thanh quá lớn có thể bẻ các chùm lông nghiêng quá mức khiến tế bào chết, mà ở người thì tế bào này không mọc lại. Nghe lâu hoặc nghe nhiều lần âm thanh từ 85 decibel trở lên là có hại, và âm càng to thì càng nhanh hỏng tai. Vặn nhỏ âm lượng tức là giữ gìn một thứ đến nay chưa ai thay được.",
+      "deep_dive": "Ốc tai không chỉ thu nhận âm thanh mà còn phân loại chúng. Một vách ngăn đàn hồi, gọi là màng đáy, chạy suốt chiều dài ống xoắn. Khi xương bàn đạp đẩy vào chất dịch, một con sóng lan dọc theo màng này. Âm cao được nhận ở gần đáy ốc tai, nơi âm thanh đi vào, còn âm trầm được nhận ở gần đỉnh. Như vậy, mỗi vị trí trên màng ứng với một độ cao của âm, và não đoán được độ cao một phần nhờ biết nhóm tế bào nào đang phát tín hiệu. Tai người nghe được khoảng từ 20 đến 20.000 dao động mỗi giây.\n\nCó hai loại tế bào lông. Khi mới sinh, mỗi ốc tai có chừng 3.500 tế bào lông trong xếp thành một hàng và khoảng 12.000 tế bào lông ngoài xếp thành ba hàng. Khi màng đáy chuyển động, các chùm lông bị đẩy vào một lớp màng phía trên và nghiêng đi. Những lỗ nhỏ ở gần ngọn lông mở ra, các hạt mang điện ùa vào làm điện thế của tế bào thay đổi. Sợi thần kinh chờ sẵn bên dưới liền truyền tin đi.\n\nTế bào lông ngoài còn có một tài riêng. Khi chùm lông nghiêng, cả tế bào co ngắn rồi dài ra theo đúng nhịp của âm thanh. Chuyển động ấy tác động ngược lại lên màng, giúp khuếch đại những âm rất nhỏ. Như thế, tai ta không phải một chiếc micro thụ động. Tai còn tự bỏ thêm năng lượng vào.\n\nBộ máy tinh vi này có cái giá của nó: ở động vật có vú, tế bào lông hỏng rồi thì không được thay. Chim, cá và lưỡng cư lại mọc được tế bào mới. Các nhà nghiên cứu đã tìm ra một số gen làm nhiệm vụ “phanh” việc mọc lại ở động vật có vú, và khi nhả phanh, chuột có thêm tế bào lông. Liệu cách này có giúp người khiếm thính nghe lại một cách an toàn hay không thì vẫn còn là câu hỏi mở."
+    }
+  },
+  "didYouKnow": {
+    "en": "The smallest bone in your body is inside your ear. It is called the stirrup, and it is only 2 to 3 millimetres long.",
+    "vi": "Chiếc xương nhỏ nhất cơ thể nằm ngay trong tai bạn. Nó tên là xương bàn đạp và chỉ dài 2 đến 3 mm."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "eardrum",
+        "vi": "màng nhĩ"
+      },
+      "meaning": {
+        "en": "A thin skin stretched across the ear. It shakes when sound hits it.",
+        "vi": "Lớp màng mỏng căng ngang trong tai, rung lên khi âm thanh chạm vào."
+      }
+    },
+    {
+      "term": {
+        "en": "cochlea",
+        "vi": "ốc tai"
+      },
+      "meaning": {
+        "en": "The coiled part of the inner ear, full of liquid, where sound becomes a signal.",
+        "vi": "Phần cuộn xoắn ở tai trong, chứa đầy chất lỏng, nơi âm thanh biến thành tín hiệu."
+      }
+    },
+    {
+      "term": {
+        "en": "hair cell",
+        "vi": "tế bào lông"
+      },
+      "meaning": {
+        "en": "A cell in the inner ear with tiny bristles that bend when sound arrives.",
+        "vi": "Tế bào ở tai trong, có chùm lông rất nhỏ nghiêng đi khi âm thanh tới."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which part of the ear looks like a snail shell?",
+        "vi": "Phần nào trong tai trông giống vỏ ốc?"
+      },
+      "choices": [
+        {
+          "en": "The part filled with liquid",
+          "vi": "Phần chứa đầy chất lỏng"
+        },
+        {
+          "en": "The eardrum",
+          "vi": "Màng nhĩ"
+        },
+        {
+          "en": "The three tiny bones",
+          "vi": "Ba chiếc xương bé xíu"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It is a coiled tube full of liquid. Sound makes waves in it.",
+        "vi": "Đó là một cái ống cuộn tròn chứa chất lỏng. Âm thanh tạo ra sóng trong đó."
+      }
+    },
+    {
+      "question": {
+        "en": "Where is the smallest bone in your body?",
+        "vi": "Chiếc xương nhỏ nhất cơ thể nằm ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In your little toe",
+          "vi": "Trong ngón chân út"
+        },
+        {
+          "en": "In the tip of your nose",
+          "vi": "Ở chóp mũi"
+        },
+        {
+          "en": "In your ear",
+          "vi": "Trong tai"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The stirrup bone in your ear is only 2 to 3 millimetres long.",
+        "vi": "Xương bàn đạp trong tai chỉ dài 2 đến 3 mm."
+      }
+    }
+  ],
+  "related": [
+    "how-music-makes-sound",
+    "how-your-eyes-see",
+    "how-headphones-cancel-noise",
+    "how-bats-see-with-sound"
+  ],
+  "sources": [
+    {
+      "title": "US National Institute on Deafness and Other Communication Disorders: How do we hear?",
+      "url": "https://www.nidcd.nih.gov/health/how-do-we-hear"
+    },
+    {
+      "title": "US National Institute on Deafness and Other Communication Disorders: Noise-induced hearing loss",
+      "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"
+    },
+    {
+      "title": "Institut Pasteur: How does hearing work?",
+      "url": "https://www.pasteur.fr/en/home/research-journal/news/how-does-hearing-work"
+    },
+    {
+      "title": "Stanford Medicine: Hearing and hair cells",
+      "url": "https://med.stanford.edu/ohns/OHNS-healthcare/earinstitute/conditions-we-treat/hearing-hair-cell.html"
+    },
+    {
+      "title": "Wikipedia: Hair cell",
+      "url": "https://en.wikipedia.org/wiki/Hair_cell"
+    },
+    {
+      "title": "Wikipedia: Stapes",
+      "url": "https://en.wikipedia.org/wiki/Stapes"
+    }
+  ]
+}
