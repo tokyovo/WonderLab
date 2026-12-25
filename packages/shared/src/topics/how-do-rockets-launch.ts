@@ -83,21 +83,21 @@ export const howDoRocketsLaunch = defineTopic({
       question: "Guess first: how does a rocket climb?",
       choices: [
         "Wings lift it like a plane",
-        "It throws mass backward and is pushed forward",
+        "It throws hot gas backward",
         "It floats on helium",
       ],
       correctIndex: 1,
-      explanation: "Thrust comes from accelerating exhaust backward.",
+      explanation: "The engine throws exhaust backward very fast, and the rocket is pushed forward.",
     },
     vi: {
       question: "Đoán trước: tên lửa bay lên bằng cách nào?",
       choices: [
         "Có cánh nâng như máy bay",
-        "Phụt khí ra phía sau và được đẩy tới trước",
+        "Phụt khí thật mạnh ra sau",
         "Nổi lên nhờ khí helium",
       ],
       correctIndex: 1,
-      explanation: "Lực đẩy sinh ra khi động cơ phụt khí ra phía sau thật nhanh.",
+      explanation: "Khi động cơ phụt khí ra phía sau thật nhanh, tên lửa được đẩy tới trước.",
     },
   },
   coReadPrompts: {
@@ -162,9 +162,9 @@ export const howDoRocketsLaunch = defineTopic({
         quiz: {
           question: "Why do rockets drop empty stages?",
           choices: [
-            "To look smaller",
-            "To shed mass that no longer helps",
-            "To cool the engines",
+            "To look smaller from the ground",
+            "To shed weight they no longer need",
+            "To cool the hot engines down",
           ],
           correctIndex: 1,
           explanation: "Empty tanks are dead mass; dropping them improves acceleration.",
@@ -217,12 +217,12 @@ export const howDoRocketsLaunch = defineTopic({
         quiz: {
           question: "What does specific impulse measure?",
           choices: [
-            "Paint quality",
-            "How efficiently propellant produces impulse",
-            "Only engine noise",
+            "How shiny the paint is",
+            "How well fuel becomes push",
+            "How loud the engine roars",
           ],
           correctIndex: 1,
-          explanation: "Isp is impulse per unit propellant weight, a proxy for exhaust speed.",
+          explanation: "Specific impulse is impulse per unit of propellant weight. It tells you roughly how fast the exhaust leaves.",
         },
         previewQuestion: "Why does the rocket equation punish extra dry mass so harshly?",
         openQuestions: [
@@ -281,9 +281,9 @@ export const howDoRocketsLaunch = defineTopic({
         quiz: {
           question: "Vì sao tên lửa thả bỏ các tầng đã cạn?",
           choices: [
-            "Để trông nhỏ hơn",
-            "Để bớt phần khối lượng không còn ích gì",
-            "Để làm mát động cơ",
+            "Để nhìn từ dưới đất trông nhỏ hơn",
+            "Để bớt phần nặng đã hết ích",
+            "Để động cơ nguội bớt đi",
           ],
           correctIndex: 1,
           explanation: "Thùng rỗng chỉ làm nặng thêm; bỏ đi thì tên lửa tăng tốc tốt hơn.",
@@ -314,9 +314,9 @@ export const howDoRocketsLaunch = defineTopic({
         quiz: {
           question: "Quỹ đạo thấp cần thêm tốc độ gì ngoài việc leo cao?",
           choices: [
-            "Không cần thêm",
-            "Khoảng 7,8 km/s theo phương ngang",
-            "Chỉ tốc độ âm thanh",
+            "Không cần thêm chút tốc độ nào",
+            "Khoảng 7,8 km/s bay ngang",
+            "Chỉ cần bằng tốc độ âm thanh",
           ],
           correctIndex: 1,
           explanation: "Ở quỹ đạo thấp, vận tốc cần khoảng 7,8 km/s.",
@@ -336,9 +336,9 @@ export const howDoRocketsLaunch = defineTopic({
         quiz: {
           question: "Xung riêng đo gì?",
           choices: [
-            "Chất lượng sơn",
-            "Chất đẩy tạo ra xung lượng hiệu quả đến đâu",
-            "Chỉ tiếng ồn động cơ",
+            "Lớp sơn bóng đẹp đến đâu",
+            "Chất đẩy tạo lực hiệu quả đến đâu",
+            "Động cơ gầm to đến mức nào",
           ],
           correctIndex: 1,
           explanation: "Xung riêng là xung lượng trên mỗi đơn vị trọng lượng chất đẩy, cho biết khí phụt nhanh đến đâu.",

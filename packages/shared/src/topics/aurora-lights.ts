@@ -38,8 +38,8 @@ export const auroraLights = defineCoreTopic({
         quiz: {
           question: "Where are auroras most often seen?",
           choices: [
-            "Only at the equator",
-            "Near Earth's polar regions",
+            "Only along the equator",
+            "Near Earth's poles",
             "Only underground",
           ],
           correctIndex: 1,
@@ -81,11 +81,11 @@ export const auroraLights = defineCoreTopic({
           question: "Why is the red oxygen emission seen higher up?",
           choices: [
             "Red light cannot exist near the ground",
-            "The red excited state is long-lived and is quenched at lower, denser altitudes",
+            "In dense air it is quenched",
             "Nitrogen paints everything red below 50 km",
           ],
           correctIndex: 1,
-          explanation: "The 630.0 nm oxygen state lasts long enough to radiate only where collisions are infrequent.",
+          explanation: "The 630.0 nm oxygen state is long-lived. Lower down, collisions take its energy away before it can shine.",
         },
       },
       deep_dive: {
@@ -102,7 +102,7 @@ export const auroraLights = defineCoreTopic({
           question: "What does collisional quenching explain?",
           choices: [
             "Why auroras only happen at noon",
-            "Why the long-lived red oxygen line appears mainly at high altitude",
+            "Why red oxygen glows high up",
             "Why the solar wind is made of photons",
           ],
           correctIndex: 1,
@@ -124,8 +124,8 @@ export const auroraLights = defineCoreTopic({
         quiz: {
           question: "Cực quang hay xuất hiện nhất ở đâu?",
           choices: [
-            "Chỉ ở xích đạo",
-            "Gần vùng cực của Trái Đất",
+            "Chỉ ở dọc đường xích đạo",
+            "Gần hai cực Trái Đất",
             "Chỉ dưới lòng đất",
           ],
           correctIndex: 1,
@@ -145,8 +145,8 @@ export const auroraLights = defineCoreTopic({
         quiz: {
           question: "Các hạt từ Mặt Trời va vào đâu để tạo ra cực quang?",
           choices: [
-            "Sóng biển",
-            "Các chất khí ở tầng khí quyển trên cao",
+            "Sóng biển ở phương Bắc",
+            "Khí ở tầng cao của khí quyển",
             "Bề mặt rắn của Mặt Trăng",
           ],
           correctIndex: 1,
@@ -167,11 +167,11 @@ export const auroraLights = defineCoreTopic({
           question: "Vì sao ánh sáng đỏ của oxygen xuất hiện ở cao hơn?",
           choices: [
             "Ánh sáng đỏ không thể tồn tại gần mặt đất",
-            "Trạng thái cho ánh sáng đỏ tồn tại lâu, nên ở dưới thấp, nơi không khí đặc hơn, nó bị va chạm dập tắt",
+            "Ở nơi khí đặc, nó bị dập tắt",
             "Nitrogen nhuộm mọi thứ thành đỏ dưới 50 km",
           ],
           correctIndex: 1,
-          explanation: "Trạng thái oxygen ứng với vạch 630,0 nm chỉ tồn tại đủ lâu để phát sáng ở nơi ít va chạm.",
+          explanation: "Trạng thái oxygen ứng với vạch 630,0 nm tồn tại lâu mới phát sáng. Ở dưới thấp, va chạm lấy mất năng lượng của nó trước khi kịp phát sáng.",
         },
       },
       deep_dive: {
@@ -188,11 +188,11 @@ export const auroraLights = defineCoreTopic({
           question: "Hiện tượng va chạm dập tắt ánh sáng giải thích điều gì?",
           choices: [
             "Vì sao cực quang chỉ xuất hiện giữa trưa",
-            "Vì sao vạch đỏ của oxygen, vốn phát ra chậm, chủ yếu xuất hiện trên cao",
+            "Vì sao vạch đỏ của oxygen nằm ở trên cao",
             "Vì sao gió Mặt Trời gồm toàn photon",
           ],
           correctIndex: 1,
-          explanation: "Trong không khí đặc, va chạm lấy mất năng lượng của nguyên tử trước khi nó kịp phát ra vạch đỏ.",
+          explanation: "Vạch đỏ của oxygen phát ra chậm. Trong không khí đặc, va chạm lấy mất năng lượng của nguyên tử trước khi nó kịp phát ra vạch này.",
         },
       },
     },

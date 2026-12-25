@@ -86,7 +86,7 @@ export const whyDoCatsPurr = defineTopic({
       question: "Guess first: when do cats purr?",
       choices: [
         "Only when they are happy",
-        "When content, and also when hurt or stressed",
+        "When happy, but also when hurt",
         "Only when they are fast asleep",
       ],
       correctIndex: 1,
@@ -96,9 +96,9 @@ export const whyDoCatsPurr = defineTopic({
     vi: {
       question: "Đoán trước: mèo gừ gừ khi nào?",
       choices: [
-        "Chỉ khi chúng vui",
-        "Khi mãn nguyện, và cả khi bị đau hay căng thẳng",
-        "Chỉ khi chúng ngủ say",
+        "Chỉ khi chúng đang rất vui",
+        "Khi vui, và cả khi bị đau",
+        "Chỉ khi chúng ngủ thật say",
       ],
       correctIndex: 1,
       explanation:
@@ -167,7 +167,7 @@ export const whyDoCatsPurr = defineTopic({
           question: "What makes a purr different from a meow?",
           choices: [
             "A purr only happens underwater",
-            "A purr can continue while the cat breathes in and out",
+            "It goes on as the cat breathes in",
             "A purr comes from the cat's nose",
           ],
           correctIndex: 1,
@@ -199,12 +199,12 @@ export const whyDoCatsPurr = defineTopic({
           question: "Which statement about purring is accurate?",
           choices: [
             "Cats purr only when they are content",
-            "Cats also purr when stressed, injured, or giving birth",
+            "Cats also purr when hurt or stressed",
             "Purring is proven to heal broken bones",
           ],
           correctIndex: 1,
           explanation:
-            "Purring happens in calm moments and in hard ones. The healing idea has not been shown in cats.",
+            "Purring happens in calm moments and in hard ones, such as giving birth. The healing idea has not been shown in cats.",
         },
         previewQuestion: "What can a purr tell you about how a cat feels?",
       },
@@ -223,7 +223,7 @@ export const whyDoCatsPurr = defineTopic({
           question: "What did the 2023 excised-larynx experiments show?",
           choices: [
             "Purring requires the diaphragm to vibrate",
-            "Cat vocal folds can vibrate at purr frequencies without nerve input",
+            "Vocal folds can purr without nerve input",
             "Only big cats have tissue pads in their vocal folds",
           ],
           correctIndex: 1,
@@ -287,7 +287,7 @@ export const whyDoCatsPurr = defineTopic({
           question: "Tiếng gừ gừ khác tiếng meo meo ở điểm nào?",
           choices: [
             "Tiếng gừ gừ chỉ phát ra dưới nước",
-            "Tiếng gừ gừ có thể kéo dài cả khi mèo hít vào lẫn khi thở ra",
+            "Nó vẫn tiếp tục khi mèo hít vào",
             "Tiếng gừ gừ phát ra từ mũi mèo",
           ],
           correctIndex: 1,
@@ -343,7 +343,7 @@ export const whyDoCatsPurr = defineTopic({
           question: "Các thí nghiệm năm 2023 trên thanh quản tách rời cho thấy điều gì?",
           choices: [
             "Gừ gừ cần cơ hoành rung lên",
-            "Dây thanh âm của mèo có thể rung ở tần số gừ gừ mà không cần tín hiệu thần kinh",
+            "Dây thanh âm tự rung được, không cần thần kinh",
             "Chỉ các loài mèo lớn mới có đệm mô trong dây thanh âm",
           ],
           correctIndex: 1,

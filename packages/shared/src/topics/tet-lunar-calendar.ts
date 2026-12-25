@@ -164,11 +164,11 @@ export const tetLunarCalendar = defineTopic({
           question: "Why add a leap month?",
           choices: [
             "To make every year 400 days",
-            "To keep lunar New Year near the same season",
-            "To skip winter",
+            "To keep Tết in the same season",
+            "To skip the coldest part of winter",
           ],
           correctIndex: 1,
-          explanation: "Without leap months, Tết would drift through the seasons.",
+          explanation: "Without leap months, the lunar New Year would drift through the seasons.",
         },
         previewQuestion: "Why must a Moon calendar add leap months?",
         tryAtHome: {
@@ -217,12 +217,12 @@ export const tetLunarCalendar = defineTopic({
         quiz: {
           question: "Why can Tết fall on different civil dates in Vietnam and China?",
           choices: [
-            "The Moon skips a day",
-            "A new moon can fall on different local dates in UTC+7 and UTC+8",
+            "The Moon skips a day over one of them",
+            "Their clocks are one hour apart",
             "Vietnam uses only the solar calendar",
           ],
           correctIndex: 1,
-          explanation: "The same conjunction can belong to different local dates.",
+          explanation: "Vietnam uses UTC+7 and China uses UTC+8. The same new moon can fall just before midnight in one and just after midnight in the other.",
         },
         previewQuestion: "How do solar terms decide a leap month?",
         openQuestions: [
@@ -279,9 +279,9 @@ export const tetLunarCalendar = defineTopic({
         quiz: {
           question: "Vì sao phải thêm tháng nhuận?",
           choices: [
-            "Để năm nào cũng 400 ngày",
-            "Để năm mới âm lịch luôn ở gần cùng một mùa",
-            "Để bỏ mùa đông",
+            "Để năm nào cũng dài đúng 400 ngày",
+            "Để Tết luôn rơi vào gần một mùa",
+            "Để bỏ qua mùa đông lạnh giá",
           ],
           correctIndex: 1,
           explanation: "Không có tháng nhuận, Tết sẽ trôi dần qua các mùa.",
@@ -333,12 +333,12 @@ export const tetLunarCalendar = defineTopic({
         quiz: {
           question: "Vì sao Tết ở Việt Nam và Trung Quốc có thể rơi vào hai ngày khác nhau?",
           choices: [
-            "Mặt Trăng bỏ một ngày",
-            "Sóc có thể rơi vào hai ngày khác nhau theo giờ UTC+7 và UTC+8",
+            "Mặt Trăng bỏ qua một ngày ở một nước",
+            "Hai nước lệch nhau một múi giờ",
             "Việt Nam chỉ dùng lịch dương",
           ],
           correctIndex: 1,
-          explanation: "Cùng một thời điểm sóc có thể thuộc hai ngày khác nhau ở hai múi giờ.",
+          explanation: "Việt Nam dùng giờ UTC+7, Trung Quốc dùng UTC+8. Cùng một thời điểm sóc có thể rơi trước nửa đêm ở nước này và sau nửa đêm ở nước kia.",
         },
         previewQuestion: "Tiết khí quyết định tháng nhuận thế nào?",
         openQuestions: [
