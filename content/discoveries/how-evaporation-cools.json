@@ -1,0 +1,188 @@
+{
+  "slug": "how-evaporation-cools",
+  "category": "science",
+  "color": "earth",
+  "icon": "🏺",
+  "title": {
+    "en": "How does drying water cool things?",
+    "vi": "Vì sao nước bay hơi làm mát?"
+  },
+  "hook": {
+    "en": "Two clay pots and some wet sand can work like a fridge with no plug.",
+    "vi": "Hai chiếc chum đất và ít cát ướt có thể thành tủ lạnh không cần cắm điện."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a clay pot cut open. A smaller pot of vegetables sits inside it, with wet sand between them and a wet cloth on top",
+      "vi": "Hình vẽ một chum đất cắt đôi. Bên trong là chum nhỏ đựng rau củ, giữa hai chum là cát ướt, trên phủ khăn ướt"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A small pot of vegetables sits in a big clay pot, with wet sand between them. Why do they stay cool?",
+      "vi": "Chum nhỏ đựng rau nằm trong chum to, ở giữa là cát ướt. Vì sao rau được mát?"
+    },
+    "choices": [
+      {
+        "en": "Water carries the heat away",
+        "vi": "Nước bay hơi và mang nhiệt đi"
+      },
+      {
+        "en": "Sand is as cold as ice",
+        "vi": "Cát lạnh như băng"
+      },
+      {
+        "en": "The two pots make a cool wind",
+        "vi": "Hai chiếc chum tạo ra gió mát"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Water seeps through the clay and dries into the air. Turning into gas uses up heat, so the pots get cooler.",
+      "vi": "Nước thấm qua lớp đất nung rồi bay vào không khí. Khi hóa hơi, nước lấy nhiệt đi nên chum mát hơn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Lick a finger and blow on it. It feels cold! Why?\n\nThe water is drying. It turns into a gas and floats away, and it takes some heat with it. Your finger is left cooler. Sweat cools you in the same way.\n\nIn hot, dry places, some people put a small clay pot inside a big one, with wet sand between them. As the water dries, the pots get cool. Vegetables inside stay fresh for days. No plug needed!",
+      "explorer": "Water does not have to boil to become a gas. A puddle slowly vanishes on a warm day because its molecules escape from the surface, a few at a time. This is called evaporation.\n\nThe molecules in water move at different speeds. Only the fastest can break free. When they go, the slower ones are left behind, and slower means cooler. So drying water always cools what it touches.\n\nPeople in hot, dry countries use this trick. They set one clay pot inside another and fill the gap with wet sand. Water creeps out through the clay and dries. In tests in Mali, pots like this were up to 10 °C cooler than the air. Leafy vegetables that wilt in one day lasted more than four.\n\nDogs use evaporation too. They sweat very little, so they pant, and water dries from their wet mouths.",
+      "adult": "A clay pot cooler looks too simple to work. One pot stands inside another, wet sand fills the gap, and a damp cloth covers the top. Yet researchers from MIT and their partners in Mali found that it can be as much as 10 °C cooler inside than out. Leafy greens that normally spoil in about a day kept for more than four.\n\nThe cooling comes from evaporation. Molecules in water jostle at many speeds, and only the most energetic can tear loose from the surface. Each one that leaves carries away more than its share of energy. What remains is a little colder, and it draws heat from whatever it touches: the sand, the pot, the tomatoes.\n\nYour body does the same with sweat. The sweat itself is not cold. It cools you only when it evaporates, which is why a breeze feels so good and why wiping it off early wastes it.\n\nThere is one enemy, and that is damp air. When the air already holds a lot of water, evaporation slows down. Clay pot coolers work best in dry climates and do little in a steamy one. Sticky heat is hard on people for the same reason. Sweat drips instead of drying, so shade, rest and drinking water matter even more.\n\nThe pots have limits, too. They are not cold enough to keep meat, milk or medicine safe.",
+      "deep_dive": "Evaporation is an expensive process for water. To turn a single gram from liquid into vapor at skin temperature takes about 2,400 joules. Taking that much heat away would cool more than 500 grams of water by one degree. That is why a thin film of sweat can protect a whole body.\n\nHow cold can evaporation make something? The answer depends on the air. Wrap a wet cloth around a thermometer, let air flow past, and the reading falls until it settles. This is the wet-bulb temperature. In dry air it can be far below the ordinary temperature. In air that is completely full of moisture the two are equal, and there is no cooling at all.\n\nThe same number helps describe danger to people. For years, a wet-bulb temperature of 35 °C was treated as the limit a person could survive for some hours. It came from theory. In 2022, researchers at Penn State University published tests with healthy young adults doing light activity in a heated chamber. In humid heat, their bodies began to lose control of temperature at about 31 °C on the wet-bulb scale. In hot, dry conditions the figure was lower still, so the team warned that no single number fits every climate.\n\nPeople have relied on evaporation for a very long time. Egyptian wall paintings from about 4,500 years ago seem to show servants fanning water jars, perhaps to speed up the drying.\n\nPhysicists use the idea in a much stranger place. They hold a cloud of atoms in a magnetic trap and let the most energetic ones escape. The rest settle at a lower temperature, and the step is repeated. In 1995, this helped a team in Colorado cool rubidium atoms to 170 billionths of a degree above absolute zero. A cup of tea cools for much the same reason."
+    },
+    "vi": {
+      "kids": "Bạn hãy liếm ngón tay rồi thổi nhẹ. Mát quá! Vì sao thế?\n\nNước trên ngón tay đang khô đi. Nó biến thành khí, bay mất và mang theo một ít nhiệt. Ngón tay bạn vì thế mát hơn. Mồ hôi cũng làm mát bạn như vậy đấy.\n\nỞ những nơi nóng và khô, có người đặt chum đất nhỏ vào trong chum to, ở giữa đổ cát ướt. Nước khô dần, chum mát dần. Rau để bên trong tươi được nhiều ngày. Chẳng cần cắm điện!",
+      "explorer": "Nước không cần sôi mới hóa thành khí. Vào ngày ấm, vũng nước cạn dần vì các phân tử thoát ra khỏi mặt nước, mỗi lúc một ít. Hiện tượng đó gọi là bay hơi.\n\nCác phân tử nước chuyển động nhanh chậm khác nhau. Chỉ những phân tử nhanh nhất mới thoát ra được. Chúng đi rồi, còn lại những phân tử chậm hơn, mà chậm hơn nghĩa là mát hơn. Vì thế, nước bay hơi luôn làm mát những gì nó chạm vào.\n\nNgười dân ở các nước nóng và khô biết tận dụng điều này. Họ đặt một chum đất vào trong chum khác rồi đổ cát ướt vào khe giữa. Nước thấm qua lớp đất nung và bay hơi. Trong các thử nghiệm ở Mali, bên trong chum mát hơn không khí tới 10 °C. Rau lá vốn héo sau một ngày thì tươi được hơn bốn ngày.\n\nChó cũng nhờ đến sự bay hơi. Chúng đổ mồ hôi rất ít nên phải thở hổn hển, để nước bay hơi từ cái miệng ướt.",
+      "adult": "Chiếc \"tủ lạnh\" bằng chum đất trông đơn giản đến khó tin. Chum nhỏ nằm trong chum to, cát ướt lấp khe giữa, trên cùng phủ một tấm khăn ẩm. Vậy mà các nhà nghiên cứu của MIT cùng đồng nghiệp ở Mali thấy rằng bên trong có thể mát hơn bên ngoài đến 10 °C. Rau lá bình thường hỏng sau khoảng một ngày thì giữ được hơn bốn ngày.\n\nHơi mát đến từ sự bay hơi. Các phân tử nước va chạm nhau với đủ loại tốc độ, và chỉ những phân tử nhiều năng lượng nhất mới bứt khỏi mặt nước. Mỗi phân tử ra đi mang theo phần năng lượng nhiều hơn mức trung bình. Phần nước ở lại lạnh đi một chút, rồi hút nhiệt từ mọi thứ nó chạm vào: cát, chum và cả mấy quả cà chua.\n\nCơ thể bạn cũng làm thế với mồ hôi. Bản thân mồ hôi không lạnh. Nó chỉ làm mát khi bay hơi, nên một làn gió nhẹ mới dễ chịu đến vậy, còn lau mồ hôi quá sớm thì hơi phí.\n\nKẻ cản trở chính là không khí ẩm. Khi không khí đã chứa nhiều hơi nước, sự bay hơi chậm hẳn lại. Chum làm mát hiệu quả nhất ở nơi khô ráo và gần như vô dụng ở nơi nồm ẩm. Trời oi bức khiến người ta mệt cũng vì lý do đó. Mồ hôi chảy thành giọt mà không khô được, nên bóng râm, nghỉ ngơi và uống đủ nước càng quan trọng.\n\nChum cũng có giới hạn. Nó không đủ lạnh để giữ thịt, sữa hay thuốc được an toàn.",
+      "deep_dive": "Với nước, bay hơi là một việc tốn kém. Muốn biến chỉ một gam nước lỏng thành hơi ở nhiệt độ da người, cần khoảng 2.400 jun. Lấy đi chừng ấy nhiệt đủ làm hơn 500 gam nước mát đi một độ. Vì vậy, một lớp mồ hôi mỏng có thể bảo vệ cả cơ thể.\n\nBay hơi có thể làm lạnh đến mức nào? Điều đó tùy vào không khí. Quấn khăn ướt quanh bầu nhiệt kế, cho gió thổi qua, số đo sẽ giảm dần rồi dừng lại. Đó là nhiệt độ bầu ướt. Khi không khí khô, nó có thể thấp hơn nhiều so với nhiệt độ thông thường. Khi không khí đã no hơi nước, hai số bằng nhau, và chẳng còn chút mát nào.\n\nCon số ấy cũng giúp mô tả mối nguy đối với con người. Nhiều năm liền, nhiệt độ bầu ướt 35 °C được xem là giới hạn mà con người có thể chịu trong vài giờ. Nó được rút ra từ lý thuyết. Năm 2022, các nhà nghiên cứu ở Đại học Bang Pennsylvania (Mỹ) công bố thử nghiệm với những người trẻ khỏe mạnh, vận động nhẹ trong phòng nóng. Khi nóng ẩm, cơ thể họ bắt đầu mất khả năng giữ ổn định thân nhiệt ở khoảng 31 °C theo thang bầu ướt. Khi nóng khô, con số còn thấp hơn, nên nhóm nghiên cứu lưu ý rằng không có một ngưỡng chung cho mọi kiểu khí hậu.\n\nCon người đã dựa vào sự bay hơi từ rất lâu. Những bức tranh tường Ai Cập khoảng 4.500 năm tuổi dường như vẽ cảnh người hầu quạt cho các chum nước, có lẽ để nước bay hơi nhanh hơn.\n\nCác nhà vật lý dùng ý tưởng này ở một nơi lạ hơn nhiều. Họ giữ một đám nguyên tử trong bẫy từ và để những nguyên tử nhiều năng lượng nhất thoát ra. Số còn lại ổn định ở nhiệt độ thấp hơn, rồi họ lặp lại. Năm 1995, cách này góp phần giúp một nhóm ở Colorado làm lạnh các nguyên tử rubidium xuống còn 170 phần tỉ độ trên độ không tuyệt đối. Một tách trà nguội đi cũng vì lý do gần giống như thế."
+    }
+  },
+  "didYouKnow": {
+    "en": "Dogs sweat very little, only from places such as their paws. They cool down by panting, which dries water from the mouth.",
+    "vi": "Chó đổ mồ hôi rất ít, chỉ ở vài chỗ như bàn chân. Chúng làm mát bằng cách thở hổn hển để nước trong miệng bay hơi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "evaporation",
+        "vi": "sự bay hơi"
+      },
+      "meaning": {
+        "en": "When a liquid slowly turns into a gas from its surface.",
+        "vi": "Khi chất lỏng từ từ biến thành khí ở bề mặt."
+      }
+    },
+    {
+      "term": {
+        "en": "molecule",
+        "vi": "phân tử"
+      },
+      "meaning": {
+        "en": "A tiny group of atoms joined together.",
+        "vi": "Một nhóm nguyên tử tí hon gắn với nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "humid",
+        "vi": "ẩm"
+      },
+      "meaning": {
+        "en": "Having a lot of water vapor in the air.",
+        "vi": "Có nhiều hơi nước trong không khí."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do drying drops of water take away?",
+        "vi": "Giọt nước khi khô đi mang theo thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "Color",
+          "vi": "Màu sắc"
+        },
+        {
+          "en": "Heat",
+          "vi": "Nhiệt"
+        },
+        {
+          "en": "Sound",
+          "vi": "Âm thanh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Water needs energy to become a gas. It takes heat from your skin, and that feels cool.",
+        "vi": "Nước cần năng lượng để thành khí. Nó lấy nhiệt từ da bạn nên bạn thấy mát."
+      }
+    },
+    {
+      "question": {
+        "en": "How do dogs mostly cool down?",
+        "vi": "Chó làm mát cơ thể chủ yếu bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "By wagging their tails",
+          "vi": "Vẫy đuôi"
+        },
+        {
+          "en": "By sweating all over",
+          "vi": "Đổ mồ hôi khắp người"
+        },
+        {
+          "en": "By panting",
+          "vi": "Thở hổn hển"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Fast breaths help water dry from the wet mouth, and that carries heat away.",
+        "vi": "Hơi thở nhanh giúp nước trong miệng bay hơi và mang nhiệt đi."
+      }
+    }
+  ],
+  "related": [
+    "why-water-boils",
+    "what-is-absolute-zero",
+    "what-are-the-states-of-matter",
+    "how-dry-ice-smokes"
+  ],
+  "sources": [
+    {
+      "title": "MIT D-Lab: Clay pot coolers keep produce fresh without electricity",
+      "url": "https://d-lab.mit.edu/news-blog/blog/clay-pot-coolers-keep-produce-fresh-without-electricity"
+    },
+    {
+      "title": "MIT News: Evaluation of low-cost cooling devices in Mali",
+      "url": "https://news.mit.edu/2018/mit-d-lab-cite-evaluation-low-cost-evaporative-cooling-devices-mali-0620"
+    },
+    {
+      "title": "ComPADRE Physlets: Evaporative Cooling",
+      "url": "https://www.compadre.org/Physlets/thermodynamics/illustration20_4.cfm?NOH=1"
+    },
+    {
+      "title": "Penn State University: Humans can't endure heat and humidity as high as thought",
+      "url": "https://psu.edu/news/research/story/humans-cant-endure-temperatures-and-humidities-high-previously-thought"
+    },
+    {
+      "title": "Scientific American: Most pets can't sweat",
+      "url": "https://www.scientificamerican.com/article/most-pets-cant-sweat-heres-what-you-can-do-for-them-in-a-heat-wave/"
+    },
+    {
+      "title": "CERN ALPHA experiment: Evaporative cooling",
+      "url": "https://alpha.web.cern.ch/evaporative-cooling/"
+    },
+    {
+      "title": "Wikipedia: Pot-in-pot refrigerator",
+      "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator"
+    },
+    {
+      "title": "Wikipedia: Bose-Einstein condensate",
+      "url": "https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate"
+    }
+  ]
+}
