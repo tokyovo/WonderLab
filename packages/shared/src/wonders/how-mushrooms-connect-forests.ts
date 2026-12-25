@@ -8,7 +8,7 @@ export const howMushroomsConnectForests = defineWonder({
   hook: t("Trees and fungi trade in the dark. When is it a good deal?", "Cây và nấm trao đổi hàng trong bóng tối. Khi nào thì có lợi?"),
   guess: {
     question: t("Thin fungus threads wrap around a tree's roots. What are they usually doing there?", "Những sợi nấm mảnh quấn quanh rễ cây. Thường thì chúng làm gì ở đó?"),
-    choices: [t("Eating the tree alive", "Ăn dần cái cây"), t("Swapping water and minerals for sugar", "Đổi nước và muối khoáng lấy đường"), t("Tying the tree to the ground", "Buộc cây vào mặt đất")],
+    choices: [t("Eating the tree alive", "Ăn dần cái cây"), t("Trading with the tree", "Trao đổi với cái cây"), t("Tying the tree to the ground", "Buộc cây vào mặt đất")],
     correct: 1,
     why: t("Many fungi are trading partners. They bring water and minerals, and the tree pays with sugar.", "Nhiều loài nấm là bạn hàng của cây. Chúng mang nước và muối khoáng đến, cây trả bằng đường."),
   },
@@ -60,7 +60,7 @@ export const howMushroomsConnectForests = defineWonder({
     },
     {
       question: t("Which of these are scientists still debating?", "Điều nào các nhà khoa học vẫn đang tranh luận?"),
-      choices: [t("Whether fungi live in soil", "Trong đất có nấm hay không"), t("Whether trees need water", "Cây có cần nước hay không"), t("How much food trees share through fungi", "Cây chia cho nhau bao nhiêu thức ăn qua nấm")],
+      choices: [t("Whether fungi live in soil", "Trong đất có nấm hay không"), t("Whether trees need any water to stay alive", "Cây có cần nước để sống tiếp hay không"), t("How much food trees share through fungi", "Cây chia thức ăn qua nấm nhiều hay ít")],
       correct: 2,
       why: t("The swap between a tree and its fungus is well known. Sharing from tree to tree is much harder to test.", "Việc cây và nấm trao đổi với nhau thì đã rõ. Còn cây này chia cho cây kia thì khó kiểm tra hơn nhiều."),
     },

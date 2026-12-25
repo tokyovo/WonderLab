@@ -58,7 +58,7 @@ export const polynesianWayfinding = defineWonder({
     },
     {
       question: t("Clouds hide all the stars. What can still keep you on course?", "Mây che hết sao. Điều gì vẫn giúp bạn đi đúng hướng?"),
-      choices: [t("The steady swells under the canoe", "Những con sóng dài, đều dưới thuyền"), t("The color of your sail", "Màu của cánh buồm"), t("The number of fish", "Số lượng cá")],
+      choices: [t("The steady swells under the canoe", "Những con sóng dài và đều"), t("The color of your sail", "Màu của cánh buồm"), t("The number of fish you have caught", "Số cá mà bạn đã câu được hôm đó")],
       correct: 0,
       why: t("Long swells keep the same direction for days, even when you can't see the sky.", "Sóng dài giữ nguyên hướng nhiều ngày, kể cả khi bạn không thấy bầu trời."),
     },

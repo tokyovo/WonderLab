@@ -8,7 +8,7 @@ export const whatDnaDoes = defineWonder({
   hook: t("Your cells cook from a secret recipe book. Get the order right!", "Tế bào của bạn nấu theo sách công thức bí mật. Hãy xếp đúng thứ tự!"),
   guess: {
     question: t("DNA is kept in the middle of the cell. The builders work outside. How do they get the recipe?", "DNA nằm giữa tế bào, còn thợ xây làm việc bên ngoài. Thợ lấy công thức bằng cách nào?"),
-    choices: [t("A small copy is sent out", "Một bản chép nhỏ được gửi ra"), t("The DNA travels out to them", "DNA tự đi ra gặp thợ"), t("They know it by heart", "Thợ đã thuộc lòng")],
+    choices: [t("A small copy is sent out", "Một bản chép nhỏ được gửi ra"), t("The DNA travels out to them", "DNA tự mình đi ra tận nơi gặp thợ"), t("They know it by heart", "Thợ đã thuộc lòng")],
     correct: 0,
     why: t("The DNA stays safe inside. The cell copies just one recipe and sends the copy.", "DNA ở yên bên trong cho an toàn. Tế bào chỉ chép một công thức rồi gửi bản chép đi."),
   },
@@ -59,7 +59,7 @@ export const whatDnaDoes = defineWonder({
     },
     {
       question: t("Why does the cell send a copy and not the DNA itself?", "Vì sao tế bào gửi bản chép chứ không gửi chính DNA?"),
-      choices: [t("DNA is too shy", "DNA quá nhút nhát"), t("Copies taste better", "Bản chép ngon hơn"), t("The one big book stays safe", "Cuốn sách gốc được giữ an toàn")],
+      choices: [t("DNA is too shy", "DNA quá nhút nhát"), t("Copies taste better with a little salt", "Bản chép ngon hơn khi chấm muối"), t("The one big book stays safe", "Cuốn sách gốc được giữ an toàn")],
       correct: 2,
       why: t("The full book is needed again and again. A short copy is enough for one job.", "Cuốn sách gốc còn dùng nhiều lần. Một bản chép ngắn là đủ cho một việc."),
     },

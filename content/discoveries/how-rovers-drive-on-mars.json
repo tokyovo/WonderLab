@@ -28,7 +28,7 @@
     },
     "choices": [
       {
-        "en": "The signals take many minutes to arrive",
+        "en": "The signals take minutes to arrive",
         "vi": "Vì tín hiệu phải mất nhiều phút mới tới nơi"
       },
       {
@@ -36,7 +36,7 @@
         "vi": "Vì xe chạy quá nhanh"
       },
       {
-        "en": "Radio does not work on Mars",
+        "en": "Radio waves do not work at all on Mars",
         "vi": "Vì sóng vô tuyến không dùng được trên Sao Hỏa"
       }
     ],
@@ -104,22 +104,22 @@
       },
       "choices": [
         {
-          "en": "An astronaut moves them away",
-          "vi": "Phi hành gia dọn chúng đi"
+          "en": "An astronaut carries them out of the way",
+          "vi": "Phi hành gia bê chúng sang một bên"
         },
         {
           "en": "It jumps over them",
           "vi": "Nó nhảy qua chúng"
         },
         {
-          "en": "It looks with cameras and finds a way around",
-          "vi": "Nó nhìn bằng máy ảnh rồi tìm đường vòng qua"
+          "en": "It looks and steers around them",
+          "vi": "Nó nhìn rồi tự lái vòng qua"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "No person has ever been to Mars. The rover has to see the danger and steer by itself.",
-        "vi": "Chưa từng có người nào đến Sao Hỏa. Xe phải tự nhìn thấy nguy hiểm và tự lái."
+        "en": "No person has ever been to Mars. The rover has to see the danger with its cameras and steer by itself.",
+        "vi": "Chưa từng có người nào đến Sao Hỏa. Xe phải tự nhìn thấy nguy hiểm bằng máy ảnh và tự lái."
       }
     },
     {

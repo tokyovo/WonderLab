@@ -29,7 +29,7 @@
     "choices": [
       {
         "en": "Much cooler",
-        "vi": "Mát hơn hẳn"
+        "vi": "Mát hơn hẳn lúc đầu"
       },
       {
         "en": "Exactly the same",
@@ -108,12 +108,12 @@
           "vi": "Vì nắng chiếu vào"
         },
         {
-          "en": "The heat from inside comes out there",
-          "vi": "Vì nhiệt trong tủ được thải ra ở đó"
+          "en": "Heat from inside comes out",
+          "vi": "Vì nhiệt trong tủ thoát ra"
         },
         {
-          "en": "There is a lamp behind it",
-          "vi": "Vì phía sau có bóng đèn"
+          "en": "Someone left a lamp on there",
+          "vi": "Vì ai đó để quên đèn ở đấy"
         }
       ],
       "correct": 1,

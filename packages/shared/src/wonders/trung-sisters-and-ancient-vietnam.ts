@@ -8,9 +8,9 @@ export const trungSistersAndAncientVietnam = defineWonder({
   hook: t("Two sisters, one brave story. Which parts come from old records?", "Hai chị em, một câu chuyện oai hùng. Phần nào có trong sử cũ?"),
   guess: {
     question: t("The Trưng Sisters led their people in the year 40. Who wrote the oldest detailed account we still have?", "Hai Bà Trưng khởi nghĩa năm 40. Ai viết bản ghi chép kỹ và xưa nhất còn đến nay?"),
-    choices: [t("The sisters themselves", "Chính Hai Bà"), t("A Chinese historian, about 400 years later", "Một nhà sử học Trung Quốc, khoảng 400 năm sau"), t("A Vietnamese king, one year later", "Một vị vua nước Việt, một năm sau")],
+    choices: [t("The sisters themselves", "Chính Hai Bà"), t("A historian in China, much later", "Một nhà sử học Trung Quốc, rất lâu sau"), t("A Vietnamese king, exactly one year later", "Một vị vua nước Việt, đúng một năm sau đó")],
     correct: 1,
-    why: t("It is the Book of the Later Han, from the 400s. No writing by the sisters has survived, so we must read with care.", "Đó là sách Hậu Hán thư, viết vào thế kỷ 5. Không còn chữ nào do Hai Bà để lại, nên ta phải đọc thật cẩn thận."),
+    why: t("It is the Book of the Later Han, from the 400s, about 400 years later. No writing by the sisters has survived, so we must read with care.", "Đó là sách Hậu Hán thư, viết vào thế kỷ 5, khoảng 400 năm sau. Không còn chữ nào do Hai Bà để lại, nên ta phải đọc thật cẩn thận."),
   },
   lab: {
     engine: "arrange",
@@ -52,7 +52,7 @@ export const trungSistersAndAncientVietnam = defineWonder({
   prove: [
     {
       question: t("You read a story about an ancient hero. What should a history detective ask first?", "Bạn đọc một câu chuyện về vị anh hùng thời xưa. Thám tử lịch sử nên hỏi gì trước?"),
-      choices: [t("Is it exciting?", "Chuyện có hấp dẫn không?"), t("Is it long enough?", "Chuyện có đủ dài không?"), t("Who wrote it, and when?", "Ai viết, và viết khi nào?")],
+      choices: [t("Is it exciting?", "Chuyện có hấp dẫn không?"), t("Is it long enough for bedtime?", "Chuyện có đủ dài không?"), t("Who wrote it, and when?", "Ai viết, và viết khi nào?")],
       correct: 2,
       why: t("Knowing the writer and the date tells you how close they were to what happened.", "Biết ai viết và viết khi nào thì mới biết họ ở gần hay xa sự việc."),
     },

@@ -8,7 +8,7 @@ export const howMemoryWorks = defineWonder({
   hook: t("Memories fade. Can you make one last for a whole week?", "Ký ức phai dần. Bạn giữ được một ký ức suốt cả tuần không?"),
   guess: {
     question: t("You will practice a poem four times. Which plan helps you know it next week?", "Bạn sẽ ôn một bài thơ bốn lần. Cách nào giúp tuần sau vẫn thuộc?"),
-    choices: [t("Four times in a row tonight", "Ôn liền bốn lần tối nay"), t("Both plans work the same", "Hai cách như nhau"), t("Once a day for four days", "Mỗi ngày một lần, trong bốn ngày")],
+    choices: [t("Four times in a row tonight", "Ôn liền bốn lần tối nay"), t("Both plans work the same", "Hai cách như nhau"), t("Once a day for four days", "Mỗi ngày ôn một lần")],
     correct: 2,
     why: t("Practice with gaps makes memories last longer than practice all at once.", "Ôn cách quãng giúp nhớ lâu hơn ôn dồn một lúc."),
   },
@@ -62,9 +62,9 @@ export const howMemoryWorks = defineWonder({
     },
     {
       question: t("What happens in your brain when you use a memory again and again?", "Khi bạn nhớ lại một điều nhiều lần, trong não có gì thay đổi?"),
-      choices: [t("The brain gets full", "Não bị đầy"), t("Links between brain cells grow stronger", "Mối nối giữa các tế bào não chắc hơn"), t("The memory gets used up", "Ký ức bị dùng hết")],
+      choices: [t("The brain fills up like a suitcase", "Não đầy ắp như chiếc va li chật"), t("Links in the brain get stronger", "Các mối nối trong não chắc hơn"), t("The memory gets used up", "Ký ức bị dùng hết")],
       correct: 1,
-      why: t("Links that are used often get stronger. Links that aren't used get weaker.", "Mối nối hay dùng thì chắc lên. Mối nối ít dùng thì yếu đi."),
+      why: t("Links between brain cells get stronger when they are used often. Links that aren't used get weaker.", "Mối nối giữa các tế bào não hay dùng thì chắc lên. Mối nối ít dùng thì yếu đi."),
     },
   ],
   badge: t("Memory Gardener", "Người làm vườn ký ức"),

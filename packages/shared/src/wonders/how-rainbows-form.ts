@@ -54,13 +54,13 @@ export const howRainbowsForm = defineWonder({
   prove: [
     {
       question: t("It rains, then the Sun comes out. Where do you look for a rainbow?", "Trời mưa rồi hửng nắng. Bạn tìm cầu vồng ở đâu?"),
-      choices: [t("Right beside the Sun", "Ngay cạnh Mặt Trời"), t("Straight up above you", "Ngay trên đỉnh đầu"), t("With the Sun behind you", "Quay lưng về phía Mặt Trời")],
+      choices: [t("Right beside the Sun", "Ngay cạnh Mặt Trời"), t("Straight up above you", "Ngay trên đỉnh đầu của bạn"), t("With the Sun behind you", "Quay lưng về phía Mặt Trời")],
       correct: 2,
       why: t("Drops send the light back, so the Sun must be behind you and the rain in front.", "Giọt mưa hắt ánh sáng trở lại, nên Mặt Trời phải ở sau lưng còn mưa ở trước mặt."),
     },
     {
       question: t("You make red light much brighter. What color is it now?", "Bạn làm ánh sáng đỏ sáng hơn nhiều. Giờ nó màu gì?"),
-      choices: [t("Still red", "Vẫn là đỏ"), t("Violet", "Tím"), t("Green", "Lục")],
+      choices: [t("Still red", "Vẫn là đỏ"), t("Violet", "Đổi thành tím"), t("Green", "Đổi thành lục")],
       correct: 0,
       why: t("Color comes from how fast the wave wiggles, not from how strong it is.", "Màu phụ thuộc vào sóng rung nhanh hay chậm, không phải mạnh hay yếu."),
     },

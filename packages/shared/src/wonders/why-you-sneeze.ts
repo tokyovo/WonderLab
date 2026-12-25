@@ -53,13 +53,13 @@ export const whyYouSneeze = defineWonder({
   prove: [
     {
       question: t("What pushes the air out in a sneeze?", "Thứ gì đẩy không khí ra khi hắt xì?"),
-      choices: [t("The hairs in your nose", "Lông mũi"), t("The dust itself", "Chính hạt bụi"), t("Chest and belly muscles", "Cơ ngực và cơ bụng")],
+      choices: [t("The hairs in your nose", "Lông mũi"), t("The dust itself", "Chính hạt bụi bé xíu đó"), t("Chest and belly muscles", "Cơ ngực và cơ bụng")],
       correct: 2,
       why: t("Your nose starts it, but the big push comes from much lower down.", "Mũi khởi đầu, nhưng cú đẩy mạnh đến từ phía dưới."),
     },
     {
       question: t("Some people step into sunshine and sneeze. What do scientists think happens?", "Có người vừa bước ra nắng là hắt xì. Các nhà khoa học nghĩ chuyện gì xảy ra?"),
-      choices: [t("Sunlight is full of pepper", "Ánh nắng chứa đầy hạt tiêu"), t("Eye and nose messages get mixed up", "Tín hiệu của mắt và mũi bị lẫn vào nhau"), t("Their noses melt a little", "Mũi họ bị chảy ra một chút")],
+      choices: [t("Sunlight is full of tiny bits of pepper", "Ánh nắng chứa đầy hạt tiêu"), t("Eye and nose messages get mixed up", "Tín hiệu mắt và mũi bị lẫn"), t("Their noses melt a little", "Mũi họ bị chảy ra một chút")],
       correct: 1,
       why: t("The nerves lie close together, so the brain may mistake bright light for a tickle. It isn't proven yet.", "Hai dây thần kinh nằm gần nhau, nên não có thể nhầm ánh sáng chói với cơn ngứa mũi. Điều này chưa được chứng minh."),
     },
