@@ -56,7 +56,8 @@ export function LabScreen({ wonder, world, missions, narration, onMission, onNex
   const [height, setHeight] = useState(0);
   const lab = useRef<Box>(null);
   const moment = useStarMoment(missions, lab);
-  const bonus = useBonus(wonder, current === null && moment.praised === null);
+  // The star has to land first, or the bonus would flash before the praise.
+  const bonus = useBonus(wonder, moment.landed.every(Boolean) && moment.praised === null);
   const hint = useHint(bonus.lab ?? wonder.lab, bonus.lab ? "bonus" : current);
   const words = hint.words?.[locale] ?? null;
   // "Read to me" says the bonus too.
