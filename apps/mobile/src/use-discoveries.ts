@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
 import { ourServer } from "./api.ts";
-import { discoveryFiles } from "./discovery-files";
-import { createDiscoveryLibrary, type LibraryState, type OpenedDiscovery } from "./discovery-library.ts";
+import { createDiscoveryCovers } from "./discovery-covers.ts";
+import { coverFiles, discoveryFiles } from "./discovery-files";
+import { createDiscoveryLibrary, type LibraryState, type ListedDiscovery, type OpenedDiscovery } from "./discovery-library.ts";
 
 // Reads no file and asks for nothing until a screen about Discoveries opens.
 const library = createDiscoveryLibrary({ files: discoveryFiles, server: ourServer });
+const covers = createDiscoveryCovers({ files: coverFiles, server: ourServer });
 
 export const refreshDiscoveries = (): void => void library.refresh();
 
@@ -31,22 +33,45 @@ export function useDiscovery(slug: string): { readonly opened: OpenedDiscovery; 
   return { opened, retry };
 }
 
-// The photo for a Discovery's card, or null when the card has to do without.
-export function useDiscoveryPhoto(slug: string): string | null {
+type CardPicture = { readonly address: string | null; readonly broken: () => void };
+
+// The picture for a Discovery's card: its cover, or the photo of one that is
+// saved. The server is asked for a cover only while the card is on the screen
+// and the list just came from there, so without the internet nothing waits in
+// vain. Null when the card has to do with its icon.
+export function useCardPicture(card: ListedDiscovery, onScreen: boolean): CardPicture {
+  const { saved, server } = useDiscoveryLibrary();
+  const [found, setFound] = useState<{ readonly version: string; readonly address: string } | null>(null);
+  const { slug, version, cover } = card;
   // A new set comes with every change to the files, so a photo that arrives
   // while its Discovery is open is on the card when the reader comes back.
-  const { saved } = useDiscoveryLibrary();
-  const [photo, setPhoto] = useState<string | null>(null);
-  const onPhone = saved.has(slug);
+  const files = saved.has(slug) ? saved : null;
+  const asks = onScreen && server === "reached";
+  const has = found?.version === version;
   useEffect(() => {
-    if (!saved.has(slug)) return;
+    if (has) return;
     let left = false;
-    void library.photo(slug).then((found) => {
-      if (!left) setPhoto(found);
-    });
+    let stop = () => {};
+    const show = (address: string) => {
+      if (!left) setFound({ version, address });
+    };
+    void (async () => {
+      const mine = (await covers.saved({ slug, version, cover })) ?? (files ? await library.photo(slug) : null);
+      if (mine !== null) show(mine);
+      else if (asks && !left) stop = covers.ask({ slug, version, cover }, show);
+    })();
     return () => {
       left = true;
+      stop();
     };
-  }, [slug, saved]);
-  return onPhone ? photo : null;
+  }, [slug, version, cover, files, asks, has]);
+  // The card keeps its icon until it is drawn anew, and then the cover is asked for again.
+  const [broken, setBroken] = useState<string | null>(null);
+  return {
+    address: has && broken !== version ? found.address : null,
+    broken: () => {
+      setBroken(version);
+      void covers.forget(card);
+    },
+  };
 }
