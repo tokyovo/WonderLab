@@ -1,0 +1,179 @@
+{
+  "slug": "how-sea-turtles-find-home",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🐢",
+  "title": {
+    "en": "How Sea Turtles Find Home",
+    "vi": "Rùa biển tìm đường về nhà"
+  },
+  "hook": {
+    "en": "She left the beach smaller than your hand. Years later, she comes back.",
+    "vi": "Rời bãi biển khi còn bé hơn bàn tay bạn, nhiều năm sau rùa lại trở về."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A sea turtle swimming over seagrass in clear, sunlit water",
+      "vi": "Một con rùa biển bơi trên thảm cỏ biển trong làn nước trong đầy nắng"
+    },
+    "credit": "Falk Viczian Solarboot-Projekte gGmbH",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/454035212"
+  },
+  "guess": {
+    "question": {
+      "en": "There are no road signs in the sea. What helps a sea turtle find its way?",
+      "vi": "Dưới biển không có biển chỉ đường. Điều gì giúp rùa biển tìm đường?"
+    },
+    "choices": [
+      {
+        "en": "It follows its mother home",
+        "vi": "Nó đi theo mẹ về nhà"
+      },
+      {
+        "en": "It feels Earth's magnetism",
+        "vi": "Nó cảm nhận được từ trường Trái Đất"
+      },
+      {
+        "en": "It counts its flipper strokes",
+        "vi": "Nó đếm số lần quạt chân chèo"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Earth acts like a giant magnet. Sea turtles can sense it and use it a bit like a map and a compass.",
+      "vi": "Trái Đất giống một nam châm khổng lồ. Rùa biển cảm nhận được và dùng nó gần giống bản đồ và la bàn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A baby sea turtle hatches on a beach and runs to the sea. Her mother is not there to show her the way. She swims off alone, very far.\n\nMany years later she is big, and she wants to lay eggs. Back she goes, often to the same part of the coast where she was born!\n\nHow does she know the way? Earth is like a giant magnet. You cannot feel it, but a sea turtle can. It helps her know where she is in the wide blue sea.",
+      "explorer": "Earth has a magnetic field that is slightly different from place to place. In one spot it is a little stronger, in another it slants more steeply. To a sea turtle, each stretch of coast has its own magnetic address.\n\nScientists at the University of North Carolina showed that loggerhead turtles can learn these addresses. They fed young turtles in tanks with one magnetic field and gave them nothing in another. Captive turtles do a funny dance when they expect food: heads up, mouths open, flippers flapping. Soon the turtles danced in the \"food\" field even when there was nothing to eat!\n\nScientists think baby turtles may learn the address of their own beach as well, and keep it for life.\n\nTheir map is not perfect. Green turtles tracked by satellite often missed small islands and had to turn back and search.",
+      "adult": "A female sea turtle may cross thousands of kilometers between the place where she feeds and the coast where she lays her eggs, and that coast is often the one where she hatched. For decades nobody could explain how she finds it.\n\nThe leading idea is called geomagnetic imprinting. A hatchling is thought to store the magnetic character of its home beach and look for the same values when it grows up. Testing this directly is very hard, since a turtle may take decades to return. So researchers looked for traces in old records. Earth's magnetic field drifts slowly, which means that a beach's address moves along the coast. If turtles follow the address, their nests should move too.\n\nThat is what a 19-year record from Florida showed, in a study published in 2015. Where the magnetic values of neighboring places drew closer together, nests were packed more tightly. Where the values spread out, so did the nests. It is strong support, though not final proof, because nobody has followed one hatchling through its whole life.\n\nThere is good sense in going back. A beach needs soft sand, the right warmth and few enemies. A turtle that hatched there is living evidence that eggs can survive in that place.",
+      "deep_dive": "Finding a goal takes two different skills. A compass tells you which way is north. A map tells you where you are. Sea turtles seem to have both, and both are based on magnetism.\n\nTwo features of Earth's field change across the globe: its strength and the angle at which its lines meet the ground. Together they give a rough position. In a study published in Nature in 2025, a team led by Kayla Goforth trained young loggerheads to link the magnetic values of certain ocean areas with food. The turtles later showed their \"feeding dance\" in the right field. Then the researchers added a weak radio signal that disturbs some chemical reactions. The dance went on as before, but the turtles lost their sense of direction. So the map and the compass probably work in different ways. No sensing organ has been found for either.\n\nHow exact is the map? In 2020, scientists published the tracks of green turtles that set out from Diego Garcia, an island in the Indian Ocean. Many drifted off course in open water, some by hundreds of kilometers, before correcting themselves. One overshot its goal by about 200 kilometers and spent roughly two more months getting there. A magnetic map appears good enough to bring a turtle into the region, but not to the doorstep.\n\nWhat finishes the job is less certain. Smell could help near land, and tracked turtles seem to swim around and search.\n\nThe lessons may start very early. In a study from 2014, researchers placed magnets around loggerhead nests. Hatchlings from normal nests, tested in a field like that near Portugal, swam roughly south, a sensible direction for their journey. Hatchlings from the nests with magnets headed every which way. So what surrounds an egg can shape how a turtle reads its map later on."
+    },
+    "vi": {
+      "kids": "Rùa biển con nở trên bãi cát rồi chạy ra biển. Mẹ nó không ở đó để chỉ đường. Nó bơi đi một mình, đi rất xa.\n\nNhiều năm sau, nó đã lớn và muốn đẻ trứng. Thế là nó quay về, thường là về đúng vùng bờ biển nơi nó sinh ra!\n\nSao nó biết đường nhỉ? Trái Đất giống như một nam châm khổng lồ. Bạn không cảm thấy được, nhưng rùa biển thì có. Nhờ vậy nó biết mình đang ở đâu giữa biển xanh mênh mông.",
+      "explorer": "Trái Đất có từ trường, và từ trường ở mỗi nơi một khác. Chỗ này mạnh hơn một chút, chỗ kia nghiêng nhiều hơn. Với rùa biển, mỗi đoạn bờ biển có một \"địa chỉ từ trường\" riêng.\n\nCác nhà khoa học ở Đại học Bắc Carolina, Mỹ, đã chứng minh rùa quản đồng học được những địa chỉ này. Họ cho rùa non ăn trong bể có một loại từ trường, còn ở từ trường khác thì không cho gì. Rùa nuôi thường nhảy một điệu rất ngộ khi chờ ăn: ngẩng đầu, há miệng, vỗ chân chèo. Ít lâu sau, cứ gặp từ trường \"có đồ ăn\" là chúng nhảy, dù chẳng có gì để ăn!\n\nCác nhà khoa học cho rằng rùa con có lẽ cũng học địa chỉ của bãi biển quê mình và nhớ suốt đời.\n\nBản đồ của rùa không hoàn hảo. Những con rùa xanh được theo dõi bằng vệ tinh hay bơi lạc qua các đảo nhỏ, rồi phải quay lại tìm.",
+      "adult": "Một con rùa biển cái có thể vượt hàng nghìn kilômét giữa nơi kiếm ăn và vùng bờ biển nơi nó đẻ trứng, mà vùng bờ biển ấy thường chính là nơi nó đã nở ra. Suốt nhiều thập kỷ, không ai giải thích được nó tìm đường bằng cách nào.\n\nGiả thuyết được ủng hộ nhiều nhất gọi là ghi nhớ từ trường nơi sinh. Người ta cho rằng rùa con lưu lại đặc điểm từ trường của bãi biển quê nhà, rồi khi lớn lên đi tìm đúng những giá trị đó. Kiểm tra trực tiếp rất khó, vì có khi vài chục năm sau rùa mới quay lại. Các nhà nghiên cứu bèn tìm dấu vết trong sổ sách cũ. Từ trường Trái Đất trôi dạt chậm chạp, nghĩa là \"địa chỉ\" của một bãi biển cũng dịch chuyển dọc theo bờ. Nếu rùa đi theo địa chỉ thì các ổ trứng cũng phải dịch chuyển theo.\n\nSố liệu 19 năm ở Florida, công bố năm 2015, cho thấy đúng như vậy. Ở những chỗ mà giá trị từ trường của các bãi gần nhau trở nên sát lại, các ổ trứng cũng dày hơn. Ở những chỗ giá trị giãn ra, ổ trứng cũng thưa đi. Đây là bằng chứng mạnh nhưng chưa phải là kết luận cuối cùng, vì chưa ai theo dõi được một con rùa từ lúc nở cho đến ngày trở về.\n\nQuay về nơi cũ là việc hợp lý. Bãi đẻ cần có cát mềm, độ ấm vừa phải và ít kẻ thù. Con rùa từng nở ở đó chính là bằng chứng sống rằng trứng có thể sống sót ở nơi này.",
+      "deep_dive": "Muốn tìm đến đích phải có hai khả năng khác nhau. La bàn cho biết hướng bắc ở đâu. Bản đồ cho biết mình đang ở chỗ nào. Rùa biển dường như có cả hai, và cả hai đều dựa vào từ trường.\n\nCó hai đặc điểm của từ trường thay đổi trên khắp địa cầu: độ mạnh và góc mà đường sức từ tạo với mặt đất. Kết hợp lại, chúng cho biết vị trí một cách gần đúng. Trong nghiên cứu đăng trên tạp chí Nature năm 2025, nhóm của Kayla Goforth huấn luyện rùa quản đồng non gắn giá trị từ trường của một số vùng biển với thức ăn. Về sau, rùa \"nhảy múa đòi ăn\" khi gặp đúng từ trường ấy. Rồi nhóm nghiên cứu thêm vào một tín hiệu vô tuyến yếu, loại có thể làm nhiễu một số phản ứng hóa học. Rùa vẫn nhảy như trước, nhưng lại mất khả năng định hướng. Vậy bản đồ và la bàn có lẽ hoạt động theo hai cách khác nhau. Người ta chưa tìm ra cơ quan cảm nhận nào cho cả hai.\n\nTấm bản đồ ấy chính xác đến đâu? Năm 2020, các nhà khoa học công bố đường đi của những con rùa xanh rời đảo Diego Garcia ở Ấn Độ Dương. Nhiều con bị lệch hướng giữa biển khơi, có con lệch hàng trăm kilômét, rồi mới tự sửa lại. Một con bơi quá đích khoảng 200 kilômét và mất thêm chừng hai tháng mới đến nơi. Bản đồ từ trường có vẻ đủ tốt để đưa rùa đến đúng vùng, nhưng không đưa được đến tận cửa.\n\nĐoạn cuối hành trình diễn ra thế nào thì chưa chắc chắn. Khi gần bờ, mùi có thể giúp ích, và những con rùa được theo dõi dường như bơi quanh để tìm.\n\nBài học có thể bắt đầu từ rất sớm. Trong một nghiên cứu năm 2014, người ta đặt nam châm quanh các ổ trứng rùa quản đồng. Rùa con từ những ổ bình thường, khi thử trong từ trường giống như ở gần Bồ Đào Nha, bơi về hướng nam, một hướng hợp lý cho hành trình của chúng. Còn rùa con từ những ổ có nam châm thì mỗi con bơi một hướng. Vậy những gì ở quanh quả trứng có thể ảnh hưởng đến cách rùa đọc bản đồ sau này."
+    }
+  },
+  "didYouKnow": {
+    "en": "Captive loggerhead turtles flap, spin and open their mouths when they expect food. Scientists call it the turtle dance!",
+    "vi": "Rùa quản đồng nuôi trong bể vỗ chân chèo, xoay tròn và há miệng khi chờ ăn. Các nhà khoa học gọi đó là điệu nhảy của rùa!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "magnetic field",
+        "vi": "từ trường"
+      },
+      "meaning": {
+        "en": "The area around a magnet where its pull can be felt.",
+        "vi": "Vùng quanh nam châm, nơi có thể cảm nhận được lực của nó."
+      }
+    },
+    {
+      "term": {
+        "en": "compass",
+        "vi": "la bàn"
+      },
+      "meaning": {
+        "en": "A tool that shows which way is north.",
+        "vi": "Dụng cụ chỉ hướng bắc."
+      }
+    },
+    {
+      "term": {
+        "en": "hatchling",
+        "vi": "rùa con mới nở"
+      },
+      "meaning": {
+        "en": "A baby animal that has just come out of its egg.",
+        "vi": "Con non vừa chui ra khỏi trứng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do captive loggerhead turtles do when they expect food?",
+        "vi": "Rùa quản đồng nuôi trong bể làm gì khi chờ ăn?"
+      },
+      "choices": [
+        {
+          "en": "They sing a low song",
+          "vi": "Hát một bài trầm trầm"
+        },
+        {
+          "en": "They hide in their shells",
+          "vi": "Trốn vào trong mai"
+        },
+        {
+          "en": "They flap and spin like a dance",
+          "vi": "Vỗ chân và xoay tròn như nhảy múa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Scientists used this dance to find out what turtles had learned about magnetic fields.",
+        "vi": "Các nhà khoa học dùng điệu nhảy này để biết rùa đã học được gì về từ trường."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does a grown-up female swim back to the coast?",
+        "vi": "Vì sao rùa cái trưởng thành bơi trở về bờ biển?"
+      },
+      "choices": [
+        {
+          "en": "To lay her eggs",
+          "vi": "Để đẻ trứng"
+        },
+        {
+          "en": "To look for her mother",
+          "vi": "Để tìm mẹ"
+        },
+        {
+          "en": "To sleep in the sun all winter",
+          "vi": "Để phơi nắng ngủ suốt mùa đông"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Sea turtles live in the water, but their eggs need warm sand. She often returns to the area where she hatched.",
+        "vi": "Rùa biển sống dưới nước, nhưng trứng của chúng cần cát ấm. Rùa thường về vùng mà mình đã nở ra."
+      }
+    }
+  ],
+  "related": [
+    "how-sea-turtles-nest-in-con-dao",
+    "how-birds-migrate",
+    "how-magnets-work",
+    "how-salmon-find-their-river"
+  ],
+  "sources": [
+    {
+      "title": "University of North Carolina: Dancing turtles unlock scientific discovery",
+      "url": "https://www.unc.edu/posts/2025/02/12/dancing-turtles-unlock-scientific-discovery/"
+    },
+    {
+      "title": "Cell Press, via EurekAlert: Sea turtles seek out magnetic signatures of home beaches",
+      "url": "https://www.eurekalert.org/news-releases/781133"
+    },
+    {
+      "title": "Biology Letters (2014): Magnetic environment of eggs affects hatchling navigation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4132683/"
+    },
+    {
+      "title": "Swansea University: How sea turtles find small, isolated islands",
+      "url": "https://www.swansea.ac.uk/press-office/news-events/news/2020/07/wonders-of-animal-migration-how-sea-turtles-find-small-isolated-islands.php"
+    },
+    {
+      "title": "Mongabay: Sea turtles often lose their way, but always reach their destination",
+      "url": "https://news.mongabay.com/2020/07/sea-turtles-often-lose-their-way-but-always-reach-their-destination/"
+    }
+  ]
+}
