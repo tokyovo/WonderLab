@@ -1,0 +1,175 @@
+{
+  "slug": "ceres-dwarf-planet",
+  "category": "space",
+  "color": "space",
+  "icon": "🧂",
+  "title": {
+    "en": "The Shining Spots of Ceres",
+    "vi": "Những đốm sáng trên Ceres"
+  },
+  "hook": {
+    "en": "A dark little world had two bright lights on it. What could they be?",
+    "vi": "Một thế giới nhỏ tối màu lại có hai đốm sáng rực. Đó là gì vậy?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A wide round crater on gray Ceres with one very bright white patch in the middle and smaller ones beside it",
+      "vi": "Hố va chạm tròn và rộng trên Ceres màu xám, chính giữa có một mảng trắng rất sáng, bên cạnh có vài mảng nhỏ hơn"
+    },
+    "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA19889"
+  },
+  "guess": {
+    "question": {
+      "en": "In 2015 a spacecraft came close to Ceres and saw shining white spots in a crater. What were they made of?",
+      "vi": "Năm 2015, một tàu vũ trụ đến gần Ceres và thấy những đốm trắng sáng trong một hố va chạm. Chúng là gì?"
+    },
+    "choices": [
+      {
+        "en": "Salt",
+        "vi": "Muối"
+      },
+      {
+        "en": "Snow",
+        "vi": "Tuyết"
+      },
+      {
+        "en": "Lamps",
+        "vi": "Đèn"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Salty water had seeped up from deep below. The water disappeared into space and left the bright salt behind.",
+      "vi": "Nước mặn đã rỉ lên từ sâu bên dưới. Nước bay hơi vào vũ trụ, để lại lớp muối sáng trắng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Between Mars and Jupiter, many space rocks go around the Sun. The biggest world there is called Ceres. It is round like a ball, but much smaller than our Moon.\n\nWhen the spacecraft Dawn flew to Ceres, it saw bright white spots on the dark ground. What a puzzle!\n\nThey are salt. Deep under the ground there is salty water. Some of it came up through cracks. The water dried away, and the salt stayed.\n\nIt is like the white crust that is left when sea water dries!",
+      "explorer": "Ceres was discovered on the first night of 1801 by Giuseppe Piazzi in Sicily. People were thrilled, because they had been looking for a planet between Mars and Jupiter.\n\nSo Ceres became a planet. But soon more and more objects were found in the same region. There were so many that people began to call them asteroids, and Ceres became one too. In 2006 it got a third name: dwarf planet. It never changed. Only our ideas about it did!\n\nCeres is about 940 kilometers wide, roughly a quarter as wide as the Moon. It makes up a quarter of all the material in the asteroid belt.\n\nThe brightest spots lie in a crater named Occator, which is 92 kilometers across. Dust and tiny space rocks slowly darken everything on Ceres. The spots still shine, so they must be quite fresh.",
+      "adult": "The spacecraft Dawn circled Ceres from 2015 to 2018, at the end coming within 35 kilometers of the ground. It showed that the bright patches are mostly sodium carbonate, a salt.\n\nWhere did the salty water come from? About 20 million years ago something big struck Ceres and dug out the crater Occator. The heat of the blow melted ice just under the surface. The crash also tore deep cracks into the ground. They reached down to an old store of salty water about 40 kilometers below. Long after the heat had gone, water could still creep up through the cracks.\n\nSome of the salt still has water locked inside it. On the bare surface of Ceres such salt dries out within a few hundred years. So liquid must have come up very recently, and it may still be doing so today.\n\nThat surprised scientists. Icy moons like Enceladus are kept warm because their big planet squeezes and stretches them. Ceres has no big planet beside it. Salt helps instead: very salty water stays liquid even when it is far colder than freezing point.",
+      "deep_dive": "Ceres shows how a small world can stay alive inside for a long time. Gravity measurements suggest a crust of rock, salts and ice, with a softer, muddier layer below. In part of that layer lies the reservoir of brine, hundreds of kilometers wide. It is slowly freezing. While it does, salt and mud are built into the bottom of the crust.\n\nThere is a mountain that fits this story. Ahuna Mons seems to be a volcano that pushed out salty mud and ice instead of lava. It has few craters and is at most about 240 million years old. Computer models suggest that such mountains slump over hundreds of millions of years, so older ones may have sunk into the landscape.\n\nCould anything ever have lived there? Dawn found carbon compounds, and there was water. In 2025 a study added a third piece. By calculating the temperature inside Ceres over time, the researchers found that hot water with dissolved gases probably rose from the rocky core into an underground sea, about 2.5 to 4 billion years ago. On Earth microbes can feed on such a mixture. The heat came from radioactive elements, and it has faded since. The authors stress that this is no sign of life. It only means that there would have been food.\n\nCeres also has a lesson about names. It has been a planet, an asteroid and a dwarf planet, and some experts still count it as the last two at once. Dawn itself is still circling there, silent and out of fuel. It was left on a path that should keep it from crashing for decades, so that no germs from the Earth would touch this salty world."
+    },
+    "vi": {
+      "kids": "Ở khoảng giữa Sao Hỏa và Sao Mộc, có rất nhiều tảng đá bay quanh Mặt Trời. Thiên thể lớn nhất ở đó tên là Ceres. Nó tròn như quả bóng, nhưng nhỏ hơn Mặt Trăng của ta nhiều.\n\nKhi tàu vũ trụ Dawn bay tới Ceres, nó thấy những đốm trắng sáng trên nền đất tối. Thật khó hiểu!\n\nĐó là muối. Sâu dưới lòng đất ở đó có nước mặn. Một ít nước trồi lên qua các vết nứt. Nước khô đi, còn muối ở lại.\n\nGiống như lớp trắng còn lại khi nước biển khô vậy!",
+      "explorer": "Ceres được ông Giuseppe Piazzi phát hiện ở đảo Sicilia, nước Ý, ngay đêm đầu tiên của năm 1801. Ai cũng phấn khởi, vì người ta đang tìm một hành tinh nằm giữa Sao Hỏa và Sao Mộc.\n\nThế là Ceres trở thành hành tinh. Nhưng rồi ngày càng có thêm nhiều thiên thể được tìm thấy ở cùng vùng ấy. Chúng nhiều đến mức người ta gọi chúng là tiểu hành tinh, và Ceres cũng thành tiểu hành tinh. Năm 2006, nó có tên gọi thứ ba: hành tinh lùn. Ceres chẳng hề thay đổi. Chỉ có cách nghĩ của chúng ta về nó là đổi thôi!\n\nCeres rộng khoảng 940 kilômét, chừng một phần tư bề ngang Mặt Trăng. Nó chiếm một phần tư toàn bộ vật chất trong vành đai tiểu hành tinh.\n\nNhững đốm sáng nhất nằm trong hố va chạm Occator, rộng 92 kilômét. Bụi và những viên đá vũ trụ tí hon làm mọi thứ trên Ceres tối dần đi. Vậy mà các đốm vẫn sáng, nên chúng hẳn còn khá mới.",
+      "adult": "Tàu Dawn bay quanh Ceres từ năm 2015 đến 2018, về cuối có lúc chỉ còn cách mặt đất 35 kilômét. Nó cho thấy các mảng sáng chủ yếu là natri cacbonat, một loại muối.\n\nNước mặn từ đâu ra? Khoảng 20 triệu năm trước, một vật lớn đâm vào Ceres và tạo ra hố Occator. Sức nóng của cú đâm làm tan băng ngay dưới bề mặt. Cú đâm còn xé những vết nứt sâu vào lòng đất. Chúng ăn xuống tới một kho nước mặn có từ lâu, ở độ sâu khoảng 40 kilômét. Rất lâu sau khi hơi nóng đã hết, nước vẫn có thể len lỏi lên qua các vết nứt.\n\nMột phần muối ở đó vẫn còn ngậm nước bên trong. Nằm trơ trên bề mặt Ceres, loại muối này chỉ vài trăm năm là khô kiệt. Vậy nước hẳn mới trồi lên rất gần đây, và có thể đến nay vẫn còn như thế.\n\nĐiều đó làm các nhà khoa học ngạc nhiên. Những mặt trăng băng giá như Enceladus giữ được hơi ấm vì bị hành tinh lớn bên cạnh bóp vào rồi kéo ra. Ceres không có hành tinh lớn nào ở bên. Thay vào đó, chính muối đã giúp nó: nước rất mặn vẫn lỏng dù lạnh hơn điểm đóng băng thông thường nhiều.",
+      "deep_dive": "Ceres cho thấy một thiên thể nhỏ có thể còn hoạt động bên trong lâu đến thế nào. Số đo lực hấp dẫn gợi ý rằng nó có lớp vỏ gồm đá, muối và băng, bên dưới là một lớp mềm hơn, giống bùn hơn. Trong một phần của lớp ấy có kho nước muối rộng hàng trăm kilômét. Nó đang đóng băng từ từ. Trong lúc đó, muối và bùn được gắn thêm vào đáy của lớp vỏ.\n\nCó một ngọn núi rất hợp với câu chuyện này. Ahuna Mons có vẻ là một núi lửa đã đẩy ra bùn mặn và băng thay cho dung nham. Trên đó có ít hố va chạm, và tuổi của nó nhiều nhất chỉ khoảng 240 triệu năm. Các mô hình máy tính cho thấy những ngọn núi như vậy xẹp dần qua hàng trăm triệu năm, nên những ngọn cổ hơn có lẽ đã lún vào mặt đất.\n\nĐã từng có gì sống ở đó chưa? Dawn tìm thấy hợp chất cacbon, và ở đó cũng có nước. Năm 2025, một nghiên cứu bổ sung mảnh ghép thứ ba. Khi tính nhiệt độ bên trong Ceres qua các thời kỳ, các nhà nghiên cứu thấy rằng nước nóng mang theo khí hòa tan có lẽ đã dâng từ lõi đá lên một vùng biển ngầm, vào khoảng 2,5 đến 4 tỉ năm trước. Trên Trái Đất, vi khuẩn có thể sống nhờ hỗn hợp như thế. Nguồn nhiệt khi ấy đến từ các nguyên tố phóng xạ và từ đó đã yếu dần. Nhóm tác giả nhấn mạnh rằng đây không phải dấu hiệu của sự sống. Nó chỉ có nghĩa là ở đó từng có sẵn thức ăn.\n\nCeres còn dạy ta một bài học về tên gọi. Nó từng là hành tinh, rồi tiểu hành tinh, rồi hành tinh lùn, và có chuyên gia đến nay vẫn xếp nó vào cả hai loại sau. Bản thân tàu Dawn vẫn đang bay quanh đó, im lặng và cạn nhiên liệu. Nó được để lại trên một quỹ đạo giúp nó không rơi xuống trong nhiều thập kỷ, để vi trùng từ Trái Đất không chạm vào thế giới mặn mà này."
+    }
+  },
+  "didYouKnow": {
+    "en": "Ceres is named after the Roman goddess of the harvest. That is also where our breakfast cereal got its name!",
+    "vi": "Ceres mang tên nữ thần mùa màng của người La Mã. Từ \"cereal\" trong tiếng Anh, nghĩa là ngũ cốc, cũng bắt nguồn từ tên ấy!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "asteroid",
+        "vi": "tiểu hành tinh"
+      },
+      "meaning": {
+        "en": "A rocky object that goes around the Sun and is smaller than a planet.",
+        "vi": "Thiên thể bằng đá quay quanh Mặt Trời và nhỏ hơn hành tinh."
+      }
+    },
+    {
+      "term": {
+        "en": "salt",
+        "vi": "muối"
+      },
+      "meaning": {
+        "en": "Crystals that stay behind when salty water dries.",
+        "vi": "Những tinh thể còn lại khi nước mặn khô đi."
+      }
+    },
+    {
+      "term": {
+        "en": "crust",
+        "vi": "lớp vỏ"
+      },
+      "meaning": {
+        "en": "The hard outer layer of a world.",
+        "vi": "Lớp cứng ngoài cùng của một thiên thể."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where can you find Ceres?",
+        "vi": "Ceres nằm ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Inside the Sun",
+          "vi": "Bên trong Mặt Trời"
+        },
+        {
+          "en": "Between Mars and Jupiter",
+          "vi": "Giữa Sao Hỏa và Sao Mộc"
+        },
+        {
+          "en": "Right next to the Moon",
+          "vi": "Ngay cạnh Mặt Trăng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It is the biggest world in the belt of space rocks there.",
+        "vi": "Đó là thiên thể lớn nhất trong vành đai đá ở vùng ấy."
+      }
+    },
+    {
+      "question": {
+        "en": "How did the salt get to the surface of Ceres?",
+        "vi": "Muối lên được bề mặt Ceres bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "Astronauts dropped it there",
+          "vi": "Các phi hành gia đánh rơi"
+        },
+        {
+          "en": "It fell with the rain",
+          "vi": "Nó rơi xuống cùng mưa"
+        },
+        {
+          "en": "Salty water came up and dried",
+          "vi": "Nước mặn trồi lên rồi khô đi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The water came through cracks from deep below, and the salt stayed behind.",
+        "vi": "Nước chui lên qua các vết nứt từ sâu bên dưới, còn muối thì ở lại."
+      }
+    }
+  ],
+  "related": [
+    "why-pluto-is-a-dwarf-planet",
+    "enceladus-ice-geysers",
+    "why-the-moon-has-craters",
+    "haumea-egg-shaped-world"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Ceres Facts",
+      "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/"
+    },
+    {
+      "title": "NASA: Bright areas on Ceres come from salty water below (2020)",
+      "url": "https://www.nasa.gov/missions/dawn/mystery-solved-bright-areas-on-ceres-come-from-salty-water-below"
+    },
+    {
+      "title": "NASA: Ceres may have had long-standing energy to fuel habitability (2025)",
+      "url": "https://www.nasa.gov/missions/dawn/nasa-ceres-may-have-had-long-standing-energy-to-fuel-habitability/"
+    },
+    {
+      "title": "Wikipedia: Ceres",
+      "url": "https://en.wikipedia.org/wiki/Ceres_%28dwarf_planet%29"
+    }
+  ]
+}
