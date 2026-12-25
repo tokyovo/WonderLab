@@ -1,0 +1,176 @@
+{
+  "slug": "how-doubling-grows-huge",
+  "category": "science",
+  "color": "earth",
+  "icon": "♟️",
+  "title": {
+    "en": "How Doubling Grows Huge",
+    "vi": "Nhân đôi mãi thì lớn đến đâu?"
+  },
+  "hook": {
+    "en": "If you could fold paper 42 times, it would reach past the Moon.",
+    "vi": "Nếu gấp được tờ giấy 42 lần, nó sẽ dày vượt quá cả Mặt Trăng."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a chessboard with 1, 2, 4, 8 and up to 128 grains in the top row. The piles below are not to scale",
+      "vi": "Hình vẽ bàn cờ có 1, 2, 4, 8 rồi đến 128 hạt ở hàng trên cùng. Các đống hạt bên dưới không theo tỉ lệ thật"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Each fold makes paper twice as thick. After 42 folds, how thick would it be?",
+      "vi": "Mỗi lần gấp, giấy dày gấp đôi. Nếu gấp được 42 lần, nó sẽ dày bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "As high as a house",
+        "vi": "Bằng một ngôi nhà"
+      },
+      {
+        "en": "As high as a mountain",
+        "vi": "Bằng một ngọn núi"
+      },
+      {
+        "en": "Farther than the Moon",
+        "vi": "Xa hơn cả Mặt Trăng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Doubling 42 times makes it over 4 trillion layers thick. Real paper gets too stiff long before that.",
+      "vi": "Nhân đôi 42 lần thì được hơn 4 nghìn tỉ lớp giấy. Giấy thật sẽ cứng đến mức không gấp nổi từ rất lâu trước đó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Put one grain of wheat on the first square of a chessboard. Put two on the next. Then four, then eight. Double it every time!\n\nIt starts slowly. The eighth square has just 128 grains. That is a small handful.\n\nBut keep going. Soon you need a sack, then a truck, then a whole ship. A chessboard has 64 squares. For the last ones, there is not enough wheat in the whole world!\n\nNow fold a sheet of paper in half, again and again. How many folds can you do?",
+      "explorer": "Doubling feels harmless at first. One, two, four, eight. After ten steps you reach about a thousand. After twenty, it is a million. After thirty, it is a billion!\n\nTry it with paper. A sheet is about a tenth of a millimeter thick, and each fold doubles that. Ten folds would make a block about 10 centimeters thick. With 27 folds, it would tower above every mountain on Earth. With 42, it would reach past the Moon!\n\nOf course, nobody can do that. Each fold needs more paper and more strength, and after six or seven folds a normal sheet will not bend any more. In 2002, an American student set a record of 12 folds. She worked out the math first, and she needed a strip of thin paper 1,219 meters long.",
+      "adult": "An old story tells of a wise man who invented chess. The king offered him any reward he liked. He asked for a single grain of wheat, to be doubled from square to square until the board was full. The king laughed at such a modest wish, until his treasurers did the sum.\n\nThe oldest known version was written down in 1256, and it is surely a legend. The numbers are real, though. The first half of the board needs about 280 tonnes of wheat, which a rich king could find. The second half is the problem. All 64 squares together come to more than 18 quintillion grains, a number with 20 digits. That is about 400 times the grain the whole world harvests in a year today.\n\nHere is the reason it fools us. Each square holds one grain more than all the squares before it put together. So most of the growth comes right at the end, when we have stopped paying attention.\n\nThink of a pond where the water lilies double every day and cover it completely on day 30. When is it half covered? On day 29. On day 25, they cover only about 3 percent, and hardly anyone would worry.",
+      "deep_dive": "Growth that multiplies by the same number at every step is called exponential. Doubling is the best-known case, but the step can be much smaller. Savings that grow by 7 percent a year double in about ten years. There is a handy rule for this: divide 70 by the percentage, and you get roughly the time it takes to double. At 2 percent a year, that is 35 years. At 10 percent, it is 7.\n\nOur minds prefer straight lines. If something went from 1 to 2 yesterday and from 2 to 4 today, we may expect 6 tomorrow, not 8. The error is small at first, and later it is enormous.\n\nNothing real can double for ever, however. Something always runs out, such as food, space or money. Bacteria in a dish multiply quickly at the start, then slow down as they use up what they live on. On a graph, the curve that shot upward bends over and becomes flat, like a stretched letter S. The hard part is to say when the bend will come, since the early stretch looks the same whether the limit is near or far.\n\nPaper has a limit of its own. When Britney Gallivan set the record of 12 folds, she had first worked out how much length each fold uses up. The bends around the edge swallow more and more paper. Fold in one direction only, and for every extra fold you need a strip about four times as long. For her 12 folds, 1,219 meters were enough. A thirteenth would call for nearly 5 kilometers of the same paper.\n\nDoubling also works backward. Halve something over and over, and it soon becomes tiny. Start with a one-meter ribbon, and after 33 cuts the piece left over would be about the size of an atom. No scissors could do it, but the arithmetic is the same."
+    },
+    "vi": {
+      "kids": "Đặt một hạt lúa mì vào ô đầu tiên của bàn cờ vua. Đặt hai hạt vào ô tiếp theo. Rồi bốn hạt, rồi tám hạt. Cứ mỗi ô lại gấp đôi!\n\nLúc đầu tăng chậm lắm. Ô thứ tám mới có 128 hạt, chỉ là một nhúm nhỏ.\n\nNhưng cứ tiếp tục đi. Chẳng mấy chốc bạn cần một bao tải, rồi một xe tải, rồi cả một con tàu. Bàn cờ có 64 ô. Đến những ô cuối, lúa mì của cả thế giới cũng không đủ!\n\nBây giờ hãy lấy một tờ giấy, gấp đôi, rồi lại gấp đôi. Bạn gấp được mấy lần?",
+      "explorer": "Lúc đầu, nhân đôi trông có vẻ vô hại. Một, hai, bốn, tám. Sau mười bước, bạn được khoảng một nghìn. Sau hai mươi bước là một triệu. Sau ba mươi bước là một tỉ!\n\nHãy thử với giấy. Một tờ giấy dày khoảng một phần mười mi-li-mét, và mỗi lần gấp lại dày gấp đôi. Gấp mười lần thì được một khối dày khoảng 10 xăng-ti-mét. Nếu gấp được 27 lần, nó sẽ cao hơn mọi ngọn núi trên Trái Đất. Còn 42 lần thì vượt qua cả Mặt Trăng!\n\nTất nhiên không ai làm được như thế. Mỗi lần gấp cần thêm giấy và thêm sức, nên sau sáu, bảy lần thì tờ giấy bình thường không chịu gập nữa. Năm 2002, một nữ sinh Mỹ lập kỉ lục với 12 lần gấp. Cô đã tính toán trước, và phải dùng một dải giấy mỏng dài đến 1.219 mét.",
+      "adult": "Có một câu chuyện cổ về nhà thông thái phát minh ra cờ vua. Nhà vua cho ông chọn phần thưởng tùy thích. Ông xin một hạt lúa mì cho ô thứ nhất, hai hạt cho ô thứ hai, bốn hạt cho ô thứ ba, cứ thế đến ô cuối cùng. Nhà vua bật cười vì điều ước quá khiêm tốn, cho đến khi các quan giữ kho tính xong.\n\nBản kể cổ nhất còn biết đến được chép vào năm 1256, và hẳn đây chỉ là truyền thuyết. Nhưng những con số thì có thật. Nửa đầu bàn cờ cần khoảng 280 tấn lúa mì, một ông vua giàu có vẫn lo được. Nửa sau mới là vấn đề. Cả 64 ô cộng lại là hơn 18 tỉ tỉ hạt, một con số có 20 chữ số. Chừng ấy gấp khoảng 400 lần lượng ngũ cốc cả thế giới thu hoạch trong một năm hiện nay.\n\nVì sao chúng ta dễ bị lừa? Mỗi ô chứa nhiều hơn tổng tất cả các ô trước nó đúng một hạt. Vì thế phần lớn sự tăng trưởng dồn vào lúc cuối, khi ta đã thôi để ý.\n\nHãy nghĩ đến một cái ao có đám bèo mỗi ngày lại rộng gấp đôi, và đến ngày thứ 30 thì phủ kín mặt ao. Khi nào bèo phủ được nửa ao? Ngày thứ 29. Vào ngày thứ 25, bèo mới phủ khoảng 3 phần trăm, và hầu như chẳng ai lo lắng.",
+      "deep_dive": "Khi một đại lượng cứ sau mỗi bước lại nhân với cùng một số, ta gọi đó là tăng trưởng theo cấp số nhân, hay tăng theo hàm mũ. Nhân đôi là ví dụ quen thuộc nhất, nhưng mỗi bước có thể nhỏ hơn nhiều. Tiền tiết kiệm tăng 7 phần trăm mỗi năm sẽ gấp đôi sau khoảng mười năm. Có một mẹo tính nhanh: lấy 70 chia cho số phần trăm, bạn được gần đúng thời gian cần để tăng gấp đôi. Với 2 phần trăm mỗi năm là 35 năm. Với 10 phần trăm là 7 năm.\n\nĐầu óc chúng ta lại thích đường thẳng. Nếu một thứ hôm qua tăng từ 1 lên 2, hôm nay từ 2 lên 4, ta dễ nghĩ ngày mai sẽ là 6 chứ không phải 8. Sai số ấy ban đầu nhỏ, nhưng về sau thì khổng lồ.\n\nTuy vậy, trong thực tế không có gì nhân đôi mãi được. Luôn có thứ gì đó cạn dần, chẳng hạn thức ăn, chỗ ở hay tiền bạc. Vi khuẩn trong đĩa nuôi lúc đầu sinh sôi rất nhanh, rồi chậm lại khi chúng dùng hết thức ăn. Trên đồ thị, đường cong đang vút lên sẽ uốn lại rồi nằm ngang, giống một chữ S kéo dài. Cái khó là đoán xem khi nào nó uốn, vì ở đoạn đầu, đường cong trông y như nhau dù giới hạn ở gần hay ở xa.\n\nGiấy cũng có giới hạn riêng. Để lập kỉ lục gấp 12 lần, Britney Gallivan đã tính trước xem mỗi lần gấp tiêu tốn bao nhiêu chiều dài. Những chỗ uốn cong ở mép nuốt ngày càng nhiều giấy. Nếu chỉ gấp theo một chiều, cứ thêm một lần gấp thì cần một dải dài gấp khoảng bốn lần. Với 12 lần gấp của cô, 1.219 mét là đủ. Lần thứ mười ba sẽ đòi hỏi gần 5 ki-lô-mét giấy cùng loại.\n\nNhân đôi còn có chiều ngược lại. Cứ chia đôi mãi, một vật sẽ nhanh chóng trở nên bé tí. Lấy một dải ruy băng dài một mét, sau 33 lần cắt đôi, mẩu còn lại chỉ cỡ một nguyên tử. Chẳng cây kéo nào làm được, nhưng phép tính thì vẫn như thế."
+    }
+  },
+  "didYouKnow": {
+    "en": "The record for folding one piece of paper in half is 12 times. The paper was 1,219 meters long!",
+    "vi": "Kỉ lục gấp đôi một tờ giấy là 12 lần. Tờ giấy ấy dài đến 1.219 mét!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "double",
+        "vi": "gấp đôi"
+      },
+      "meaning": {
+        "en": "Two times as much as before.",
+        "vi": "Nhiều gấp hai lần so với trước."
+      }
+    },
+    {
+      "term": {
+        "en": "chessboard",
+        "vi": "bàn cờ vua"
+      },
+      "meaning": {
+        "en": "A square board with 64 squares for playing chess.",
+        "vi": "Tấm bảng vuông có 64 ô để chơi cờ vua."
+      }
+    },
+    {
+      "term": {
+        "en": "grain",
+        "vi": "hạt"
+      },
+      "meaning": {
+        "en": "One small seed of wheat or rice.",
+        "vi": "Một hạt nhỏ của cây lúa mì hoặc cây lúa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Four grains are on one square. How many go on the next?",
+        "vi": "Một ô có bốn hạt. Ô tiếp theo có mấy hạt?"
+      },
+      "choices": [
+        {
+          "en": "Five",
+          "vi": "Năm hạt"
+        },
+        {
+          "en": "Eight",
+          "vi": "Tám hạt"
+        },
+        {
+          "en": "Six",
+          "vi": "Sáu hạt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "You double each time, and two times four is eight.",
+        "vi": "Mỗi ô lại gấp đôi, và hai lần bốn là tám."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens when you double again and again?",
+        "vi": "Điều gì xảy ra khi cứ nhân đôi mãi?"
+      },
+      "choices": [
+        {
+          "en": "It starts slowly and then becomes huge",
+          "vi": "Lúc đầu chậm, rồi trở nên khổng lồ"
+        },
+        {
+          "en": "It always stays small",
+          "vi": "Nó luôn luôn nhỏ"
+        },
+        {
+          "en": "It goes back to one",
+          "vi": "Nó quay trở về một"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The eighth square has only 128 grains, but the last squares need more wheat than the world has.",
+        "vi": "Ô thứ tám chỉ có 128 hạt, nhưng những ô cuối cần nhiều lúa mì hơn cả thế giới có."
+      }
+    }
+  ],
+  "related": [
+    "what-is-infinity",
+    "what-is-probability",
+    "how-origami-folds-space-panels",
+    "what-is-a-fractal"
+  ],
+  "sources": [
+    {
+      "title": "Guinness World Records: How many times can you fold a piece of paper?",
+      "url": "https://www.guinnessworldrecords.com/news/2025/10/how-many-times-can-you-actually-fold-a-piece-of-paper-student-busts-myth"
+    },
+    {
+      "title": "NASA: Moon facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "title": "FAO: Cereal supply and demand brief",
+      "url": "https://www.fao.org/worldfoodsituation/csdb/en"
+    },
+    {
+      "title": "Wikipedia: Wheat and chessboard problem",
+      "url": "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem"
+    },
+    {
+      "title": "Wikipedia: Rule of 72",
+      "url": "https://en.wikipedia.org/wiki/Rule_of_72"
+    }
+  ]
+}
