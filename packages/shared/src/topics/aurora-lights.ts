@@ -81,7 +81,7 @@ export const auroraLights = defineCoreTopic({
           question: "Why is the red oxygen emission seen higher up?",
           choices: [
             "Red light cannot exist near the ground",
-            "In dense air it is quenched",
+            "In dense air it gets quenched",
             "Nitrogen paints everything red below 50 km",
           ],
           correctIndex: 1,

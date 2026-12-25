@@ -145,7 +145,7 @@ export const howRainbowsForm = defineTopic({
         didYouKnow: "Sea spray makes a slightly smaller bow than rain, because salty water bends light a bit more than fresh water.",
         quiz: {
           question: "Why are rainbows rarely seen from flat ground when the Sun is very high?",
-          choices: ["The Sun is too bright for our eyes", "The bow would be below the ground", "Warm rain never has any colors"],
+          choices: ["The Sun is too bright for our eyes", "The bow would be below the horizon", "Warm rain never has any colors"],
           correctIndex: 1,
           explanation: "The bow sits about 42 degrees from the point opposite the Sun. When the Sun is higher than that, the whole ring is below the horizon.",
         },

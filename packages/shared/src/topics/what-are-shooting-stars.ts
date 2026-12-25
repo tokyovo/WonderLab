@@ -139,7 +139,7 @@ export const whatAreShootingStars = defineTopic({
         quiz: {
           question: "What is a shooting star really?",
           choices: [
-            "A speck of space dust on fire",
+            "A glowing speck of space dust",
             "A real star falling down to Earth",
             "A firework from a faraway town",
           ],

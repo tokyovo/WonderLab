@@ -265,7 +265,7 @@ export const howMagnetsWork = defineTopic({
           choices: [
             "Chiếc đinh tạm thời thành nam châm",
             "Nam châm hút gió vào như cái quạt",
-            "Đinh nào lúc nào cũng là nam châm mạnh",
+            "Mọi chiếc đinh đều là nam châm mạnh",
           ],
           correctIndex: 0,
           explanation: "Nam châm làm các miền từ trong đinh xếp thẳng hàng, đầu khác tên quay về phía nam châm nên hai vật hút nhau.",

@@ -247,7 +247,7 @@ export const vietnameseWaterPuppetry = defineTopic({
         quiz: {
           question: "In the string system, what do the stakes in the pond bed do?",
           choices: [
-            "They turn the pull of the cords",
+            "They redirect the pull of the cords",
             "They pump air into the hollow puppets",
             "They hold the bamboo blind upright",
           ],

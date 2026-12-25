@@ -230,11 +230,11 @@ export const singingSandDunes = defineTopic({
           choices: [
             "The thickness of the dune's dry surface layer",
             "The total height of the dune",
-            "The rate of grain collisions in the sliding layer, set mostly by grain size and gravity",
+            "How often the sliding grains collide",
           ],
           correctIndex: 2,
           explanation:
-            "Shear in a gravity-driven grain flow scales with the square root of gravity over grain diameter, which puts collision rates near the observed pitch.",
+            "The collision rate depends mostly on grain size and gravity. Shear in a gravity-driven grain flow scales with the square root of gravity over grain diameter, which puts that rate near the observed pitch.",
         },
         previewQuestion: "Do the grains choose the note, or does the dune?",
         openQuestions: [
@@ -358,11 +358,11 @@ export const singingSandDunes = defineTopic({
           choices: [
             "Bề dày lớp cát khô trên bề mặt cồn",
             "Chiều cao của cả cồn cát",
-            "Nhịp va chạm của các hạt trong lớp đang trượt, chủ yếu do cỡ hạt và trọng lực quyết định",
+            "Nhịp va chạm của các hạt đang trượt",
           ],
           correctIndex: 2,
           explanation:
-            "Tốc độ cắt trong dòng hạt chảy nhờ trọng lực tỉ lệ với căn bậc hai của gia tốc trọng trường chia cho đường kính hạt, cho ra nhịp va chạm gần với cao độ đo được.",
+            "Nhịp ấy chủ yếu do cỡ hạt và trọng lực quyết định. Tốc độ cắt trong dòng hạt chảy nhờ trọng lực tỉ lệ với căn bậc hai của gia tốc trọng trường chia cho đường kính hạt, cho ra nhịp va chạm gần với cao độ đo được.",
         },
         previewQuestion: "Hạt cát chọn ra nốt nhạc, hay chính cồn cát chọn?",
         openQuestions: [

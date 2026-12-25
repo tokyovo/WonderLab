@@ -307,7 +307,7 @@ export const howLightningForms = defineTopic({
           question: "Điều bí ẩn về sự khởi phát của sét là gì?",
           choices: [
             "Trong mây dông hoàn toàn không có nước",
-            "Điện trường đo được dường như quá yếu",
+            "Điện trường trong mây dường như quá yếu",
             "Tiếng sấm luôn đến trước tia chớp",
           ],
           correctIndex: 1,

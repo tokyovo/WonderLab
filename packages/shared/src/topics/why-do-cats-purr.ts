@@ -343,7 +343,7 @@ export const whyDoCatsPurr = defineTopic({
           question: "Các thí nghiệm năm 2023 trên thanh quản tách rời cho thấy điều gì?",
           choices: [
             "Gừ gừ cần cơ hoành rung lên",
-            "Dây thanh âm tự rung được, không cần thần kinh",
+            "Dây thanh âm rung được dù không có tín hiệu thần kinh",
             "Chỉ các loài mèo lớn mới có đệm mô trong dây thanh âm",
           ],
           correctIndex: 1,

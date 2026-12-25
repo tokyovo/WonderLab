@@ -259,7 +259,7 @@ export const whyWeGetDejaVu = defineTopic({
         quiz: {
           question: "Bị déjà vu thì cảm thấy thế nào?",
           choices: [
-            "Như thể chuyện mới mà đã từng xảy ra",
+            "Như thể chuyện này đã từng xảy ra",
             "Như khi ngồi lâu bị tê cả bàn chân",
             "Như khi bụng đang đói cồn cào lắm",
           ],

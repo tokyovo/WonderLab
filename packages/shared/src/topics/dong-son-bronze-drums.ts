@@ -210,7 +210,7 @@ export const dongSonBronzeDrums = defineTopic({
           choices: [
             "They appear on every Đông Sơn drum",
             "They prove the drums were used only to call rain",
-            "They may be a sign of rain, but nobody knows",
+            "They may be a sign of rain, but no one is sure",
           ],
           correctIndex: 2,
           explanation:

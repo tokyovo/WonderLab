@@ -280,7 +280,7 @@ export const tetLunarCalendar = defineTopic({
           question: "Vì sao phải thêm tháng nhuận?",
           choices: [
             "Để năm nào cũng dài đúng 400 ngày",
-            "Để Tết luôn rơi vào gần một mùa",
+            "Để Tết luôn ở gần cùng một mùa",
             "Để bỏ qua mùa đông lạnh giá",
           ],
           correctIndex: 1,

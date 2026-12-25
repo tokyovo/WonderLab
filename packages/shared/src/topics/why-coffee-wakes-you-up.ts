@@ -305,7 +305,7 @@ export const whyCoffeeWakesYouUp = defineTopic({
         quiz: {
           question: "Vì sao caffeine chặn được lời nhắn của adenosine?",
           choices: [
-            "Nó vừa với thụ thể nhưng không bật lên",
+            "Nó vừa khít thụ thể mà không bật thụ thể",
             "Nó khiến tim bơm hết adenosine ra khỏi não",
             "Nó làm não ngừng hẳn việc tạo ra adenosine",
           ],
