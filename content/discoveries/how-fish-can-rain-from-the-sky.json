@@ -25,7 +25,7 @@
     },
     "choices": [
       {
-        "en": "The clouds",
+        "en": "The rain clouds",
         "vi": "Từ những đám mây"
       },
       {
@@ -45,7 +45,7 @@
   },
   "body": {
     "en": {
-      "kids": "Plop! Plop! In 2021 fish fell from the sky in a town in Texas. They landed on roads, on roofs and in the backs of trucks.\n\nDo clouds make fish? No! So where did they come from?\n\nTwo people played detective. They found a clue: the fish looked a bit chewed. And big black birds that eat fish had been flying nearby. The storm probably scared the birds, and they spat out their lunch!\n\nNobody saw the birds do it. So it is a very good guess, not a sure thing.",
+      "kids": "Plop! Plop! In 2021 fish fell from the sky in a town in Texas. They landed on roads, roofs and in the backs of trucks.\n\nDo clouds make fish? No! So where did they come from?\n\nTwo people played detective. They found a clue: the fish looked a bit chewed. And big black birds that eat fish had been flying nearby. The storm probably scared the birds, and they spat out their lunch!\n\nNobody saw the birds do it. So it is a very good guess, not a sure thing.",
       "explorer": "People have told stories of raining fish and frogs for hundreds of years. The usual explanation is a waterspout, a spinning column of wind over water. It might suck up small animals, carry them along and let them drop. That sounds right, but no scientist has ever watched it happen.\n\nOn 29 December 2021 it was the turn of Texarkana, a town in the USA. Fish fell during a thunderstorm and were found on roofs, so they really had come from above. Yet no waterspout was recorded that day.\n\nTwo investigators collected photos, videos and stories. Some of the fish were partly digested! Airport workers also remembered flocks of cormorants, large birds that swallow fish whole and can bring them up again when they are disturbed. The storm may have frightened them in mid-air.\n\nOther \"fish rains\" may not be rain at all. Sometimes floods simply leave fish lying on the ground.",
       "adult": "Reports of falling fish are centuries old, and many share a weak spot: people find the fish afterwards, and nobody sees them fall. That is why the storm of 29 December 2021 in Texarkana, on the border of Texas and Arkansas, was so useful. Residents took photos and videos, fish lay on rooftops and in pickup trucks, and staff at the airport shovelled up about ten pounds of them, nearly five kilograms.\n\nThe first suspect was a waterspout, a whirlwind over water. But the weather service found no sign of one. Two independent researchers, Sharon Hill and Paul Cropper, then ruled out floods, since water cannot put fish on a roof, and aircraft, since none were flying there at the time.\n\nThe fish gave the best clue. They were gizzard shad, a common freshwater species, and some were partly digested. Flocks of cormorants often passed over the airport at that hour. These birds swallow fish whole and may bring them back up when startled. The storm, it seems, gave them a fright.\n\nIt is a strong case built on clues, not proof, because no one saw the birds let go. It also explains only this one event. Elsewhere, a flood that spreads fish over dry land can look exactly like rain once the water has drained away.",
       "deep_dive": "\"Fish rain\" is best treated as a label for several different events, each needing its own evidence.\n\nThe classic idea is the tornadic waterspout, a tornado over water. Strong rising air could in principle lift small, light animals, and storms do carry debris. But the idea has a gap: scientists have never observed a waterspout picking up fish and dropping them somewhere else. The other kind of waterspout, the fair weather type, forms in light winds, hardly travels and usually dies soon after reaching land.\n\nA second explanation is that nothing fell. In 1861, after a reported fish rain in Singapore, the French naturalist Francis de Castelnau suggested that walking catfish had simply crossed the wet ground from puddle to puddle. In Yoro, Honduras, people gather small fish from the ground after big storms almost every year. A team visiting in the 1970s reportedly found that the fish were blind, which hints at a life in underground water. Heavy rain may push them up to the surface, so they would arrive from below, not above. The nearest sea is more than 70 kilometres away.\n\nA third explanation is birds, as in Texarkana. The signs there were partial digestion, fish on roofs, and flocks of cormorants close by, with no waterspout on the weather records.\n\nSome cases remain puzzling. In Lajamanu, a small town at the edge of Australia's Tanami Desert, people have reported fish falling in 1974, 2004, 2010 and 2023, and many were alive. A fish expert who accepted the 2023 report still noted that fish of that size are too heavy to stay in the air for long. Another scientist doubted that many would survive the trip.\n\nWhat would settle a case? Video of the fall itself, fish collected quickly for study, weather radar, and someone checking roofs as well as streets. Texarkana came close, which is why it is worth more than a hundred old tales."
@@ -58,8 +58,8 @@
     }
   },
   "didYouKnow": {
-    "en": "In Yoro, Honduras, small fish appear on the ground after big storms. Visitors said the fish were blind, so they may live in dark water under the ground until rain pushes them up.",
-    "vi": "Ở Yoro, Honduras, sau những cơn dông lớn, cá nhỏ xuất hiện trên mặt đất. Có đoàn đến xem kể rằng cá bị mù, nên có thể chúng sống trong nước ngầm tối om rồi bị mưa đẩy lên."
+    "en": "Walking catfish can wriggle across land on rainy nights to reach new water. After a “fish rain” in Singapore in 1861, one scientist thought that was the real answer.",
+    "vi": "Có loài cá trê biết bò qua đất vào những đêm mưa để tìm chỗ nước mới. Sau một trận “mưa cá” ở Singapore năm 1861, một nhà khoa học cho rằng đó mới là lời giải."
   },
   "words": [
     {
@@ -105,8 +105,8 @@
           "vi": "Trông chúng như bị nhai dở"
         },
         {
-          "en": "They were frozen solid",
-          "vi": "Chúng bị đông cứng"
+          "en": "They were all frozen solid",
+          "vi": "Chúng bị đông cứng như đá"
         },
         {
           "en": "They were painted red",
@@ -121,27 +121,27 @@
     },
     {
       "question": {
-        "en": "Why might the fish of Yoro be blind?",
-        "vi": "Vì sao cá ở Yoro có thể bị mù?"
+        "en": "How can walking catfish reach new water?",
+        "vi": "Cá trê biết “đi bộ” tìm chỗ nước mới bằng cách nào?"
       },
       "choices": [
         {
-          "en": "They stare at the Sun",
-          "vi": "Chúng nhìn thẳng vào Mặt Trời"
+          "en": "They glide on the wind",
+          "vi": "Chúng lượn theo gió"
         },
         {
-          "en": "They are very old",
-          "vi": "Chúng đã quá già"
+          "en": "They ride on turtles",
+          "vi": "Chúng cưỡi trên lưng rùa"
         },
         {
-          "en": "They may live in the dark underground",
-          "vi": "Có thể chúng sống dưới lòng đất tối om"
+          "en": "They wriggle over land",
+          "vi": "Chúng bò qua mặt đất"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "In dark water eyes are of little use. Heavy rain may push the fish up.",
-        "vi": "Trong nước tối, mắt chẳng mấy khi cần đến. Mưa lớn có thể đẩy cá lên."
+        "en": "They do it on rainy nights. People who find them may think they fell from the sky.",
+        "vi": "Chúng làm vậy vào những đêm mưa. Ai bắt gặp có thể tưởng cá rơi từ trên trời."
       }
     }
   ],
@@ -170,6 +170,10 @@
     {
       "title": "Live Science: Lluvia de peces, when fish rain from the sky",
       "url": "https://www.livescience.com/37820-lluvia-de-peces-fish-rain.html"
+    },
+    {
+      "title": "US Geological Survey: Walking catfish",
+      "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=486"
     },
     {
       "title": "Wikipedia: Rain of animals",
