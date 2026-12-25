@@ -1,0 +1,183 @@
+{
+  "slug": "what-is-a-neutron-star",
+  "category": "space",
+  "color": "sky",
+  "icon": "⚪",
+  "title": {
+    "en": "What Is a Neutron Star?",
+    "vi": "Sao neutron là gì?"
+  },
+  "hook": {
+    "en": "It is heavier than the Sun, yet it could sit on top of a city.",
+    "vi": "Nó nặng hơn cả Mặt Trời, vậy mà chỉ to bằng một thành phố."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Artist's impression of a glowing white neutron star resting beside New York City to show its size",
+      "vi": "Hình minh họa một sao neutron trắng sáng đặt cạnh thành phố New York để so kích thước"
+    },
+    "credit": "NASA's Goddard Space Flight Center",
+    "license": "Public domain",
+    "sourceUrl": "https://svs.gsfc.nasa.gov/11260/"
+  },
+  "guess": {
+    "question": {
+      "en": "Imagine a piece of neutron star as small as a sugar cube. How heavy would it be on Earth?",
+      "vi": "Hãy tưởng tượng một mẩu sao neutron nhỏ bằng viên đường. Trên Trái Đất, nó nặng cỡ nào?"
+    },
+    "choices": [
+      {
+        "en": "As heavy as an elephant",
+        "vi": "Nặng bằng một con voi"
+      },
+      {
+        "en": "As heavy as a big ship",
+        "vi": "Nặng bằng một con tàu lớn"
+      },
+      {
+        "en": "As heavy as a mountain",
+        "vi": "Nặng bằng một quả núi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It would weigh about a billion tons! Nothing on Earth is packed that tightly.",
+      "vi": "Nó nặng khoảng một tỉ tấn! Không thứ gì quanh ta trên Trái Đất đặc đến thế."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "When a very big star explodes, its middle can be left behind. That middle gets squeezed into a small ball. It is a neutron star.\n\nHow small? Only as wide as a city! But it is heavier than our whole Sun.\n\nEverything in it is packed very, very tightly. A bit the size of a sugar cube would weigh as much as a mountain.\n\nA neutron star is much too far away to hurt us. We study it with telescopes.",
+      "explorer": "Take something heavier than the Sun. Now squash it until it fits inside a city. That is a neutron star, about 25 kilometers across.\n\nIt begins with a massive star whose fuel is used up. The core caves in so fast and so hard that its tiny building blocks, protons and electrons, are pushed together and turn into neutrons. The outer part of the star blows away in a supernova.\n\nAn atom is mostly empty space. In a neutron star that empty space is gone, so a piece as big as a sugar cube would weigh around a billion tons here on Earth.\n\nShrinking also makes it spin faster, just as skaters speed up when they pull in their arms. The fastest one we know turns more than 700 times every second. A newborn neutron star is hotter than a million degrees, too.",
+      "adult": "A neutron star is as close as nature gets to a black hole without making one. It packs more than the mass of the Sun, around half a million Earths, into a ball only some 25 kilometers wide.\n\nIt forms at the heart of a supernova. When a massive star's core collapses, gravity presses electrons and protons together until they become neutrons. If the core is not too heavy, the tightly packed neutrons can halt the fall. If it is heavier, nothing can, and a black hole forms instead.\n\nBecause the core shrinks so much, its spin and its magnetism are concentrated. Some neutron stars turn hundreds of times a second, and their magnetic fields are trillions of times stronger than Earth's.\n\nTheir gravity even bends light. When NASA's NICER telescope measured one called J0030, light from its far side curved round toward us, so we could see part of the back as well as the front. That bending helped two teams work out its size: 25 or 26 kilometers.\n\nThere may be hundreds of millions of neutron stars in the Milky Way. Most send out so little light that we cannot find them.",
+      "deep_dive": "In 1933, only about a year after the neutron was discovered, Walter Baade and Fritz Zwicky suggested that supernovas might leave behind stars made of neutrons. Few people expected to see one. The first was found in 1967, by its radio pulses.\n\nThe matter inside is about as dense as the nucleus of an atom, several hundred trillion times denser than water. Under a thin crust, protons and electrons have mostly merged into neutrons. Quantum rules forbid neutrons from sharing the same state, and nuclear forces push back when they get too close. Together these hold the star up, but only to a point. Somewhere between about 2.2 and 2.9 solar masses, the star must collapse into a black hole. The exact limit is unknown, because nobody knows for sure how matter behaves in the center. It may dissolve into a soup of quarks.\n\nThat is why size matters so much. A softer interior would give a smaller star. NASA's NICER instrument on the Space Station times X-rays from hot spots as a star turns, and uses the way gravity bends the light to measure it. Two teams studied the pulsar J0030 and got 1.3 solar masses and 25.4 kilometers, and 1.4 solar masses and 26 kilometers. They disagreed about the shapes of the hot spots, though, and neither map looked like the textbook picture.\n\nCollisions give another clue. In 2017, detectors felt gravitational waves from two neutron stars merging about 130 million light-years away, and telescopes then saw the glow. The light carried signs of newly made heavy elements, and such crashes are thought to scatter gold and platinum through space.\n\nGravity at the surface is more than a hundred billion times stronger than on Earth. To escape, you would have to leave at over half the speed of light."
+    },
+    "vi": {
+      "kids": "Khi một ngôi sao rất lớn phát nổ, phần giữa của nó có thể còn lại. Phần ấy bị ép thành một quả cầu nhỏ. Đó là sao neutron.\n\nNhỏ cỡ nào? Chỉ rộng bằng một thành phố! Vậy mà nó nặng hơn cả Mặt Trời.\n\nMọi thứ bên trong bị nén chặt vô cùng. Một mẩu nhỏ bằng viên đường cũng nặng bằng cả quả núi.\n\nSao neutron ở rất xa nên không làm hại được chúng ta. Các nhà khoa học tìm hiểu nó bằng kính thiên văn.",
+      "explorer": "Hãy lấy một thứ nặng hơn Mặt Trời, rồi ép nó lại cho đến khi vừa trong một thành phố. Đó chính là sao neutron, rộng chỉ khoảng 25 kilômét.\n\nNó sinh ra khi một ngôi sao nặng cạn nhiên liệu. Lõi sao sụp xuống nhanh và mạnh đến mức những hạt tí hon là proton và electron bị ép vào nhau, biến thành neutron. Phần ngoài của ngôi sao thì nổ tung thành siêu tân tinh.\n\nBên trong nguyên tử gần như toàn là khoảng trống. Ở sao neutron, khoảng trống ấy không còn nữa. Vì thế một mẩu bằng viên đường sẽ nặng khoảng một tỉ tấn nếu đặt trên Trái Đất.\n\nKhi co lại, ngôi sao còn quay nhanh hơn, giống như người trượt băng khép tay vào thì xoay vù vù. Sao neutron nhanh nhất mà ta biết quay hơn 700 vòng mỗi giây. Lúc mới sinh, nó còn nóng hơn một triệu độ.",
+      "adult": "Sao neutron là vật thể gần với hố đen nhất mà chưa phải là hố đen. Nó dồn khối lượng lớn hơn cả Mặt Trời, tức khoảng nửa triệu Trái Đất, vào một quả cầu chỉ rộng chừng 25 kilômét.\n\nNó hình thành ở trung tâm một siêu tân tinh. Khi lõi của ngôi sao nặng sụp đổ, lực hấp dẫn ép electron và proton vào nhau cho đến khi chúng biến thành neutron. Nếu lõi không quá nặng, các neutron chen chúc có thể chặn cú sụp lại. Nếu nặng hơn nữa thì không gì chặn nổi, và một hố đen ra đời.\n\nVì lõi co lại quá nhiều nên chuyển động quay và từ trường của nó cũng mạnh lên dữ dội. Có những sao neutron quay hàng trăm vòng mỗi giây, với từ trường mạnh gấp hàng nghìn tỉ lần từ trường Trái Đất.\n\nLực hấp dẫn của chúng còn bẻ cong cả ánh sáng. Khi kính thiên văn NICER của NASA đo một ngôi sao tên là J0030, ánh sáng từ mặt sau của nó vòng về phía chúng ta. Nhờ vậy ta thấy được cả mặt trước lẫn một phần mặt sau. Hiện tượng này giúp hai nhóm nghiên cứu tính ra kích thước ngôi sao: 25 hoặc 26 kilômét.\n\nDải Ngân Hà có thể chứa hàng trăm triệu sao neutron. Phần lớn phát ra quá ít ánh sáng nên ta không tìm thấy được.",
+      "deep_dive": "Năm 1933, chỉ khoảng một năm sau khi neutron được phát hiện, Walter Baade và Fritz Zwicky nêu ý tưởng rằng siêu tân tinh có thể để lại những ngôi sao làm bằng neutron. Hồi đó ít ai nghĩ sẽ nhìn thấy chúng. Mãi đến năm 1967, ngôi sao đầu tiên mới được tìm ra nhờ các xung vô tuyến của nó.\n\nVật chất bên trong đặc ngang với hạt nhân nguyên tử, gấp vài trăm nghìn tỉ lần nước. Dưới một lớp vỏ mỏng, proton và electron hầu hết đã nhập lại thành neutron. Theo quy luật lượng tử, các neutron không được ở cùng một trạng thái, và khi chúng quá gần nhau thì lực hạt nhân đẩy ra. Hai điều đó cùng giữ cho ngôi sao đứng vững, nhưng chỉ đến một mức nào đó. Khi khối lượng vượt ngưỡng nằm trong khoảng 2,2 đến 2,9 lần Mặt Trời, ngôi sao phải sụp thành hố đen. Chưa ai biết ngưỡng chính xác, vì chưa ai biết chắc vật chất ở chính giữa ra sao. Có thể nó tan thành một \"nồi súp\" hạt quark.\n\nVì vậy, kích thước của sao neutron rất quan trọng. Nếu bên trong \"mềm\" hơn, ngôi sao sẽ nhỏ hơn. Thiết bị NICER trên Trạm Vũ trụ Quốc tế đo tia X từ các đốm nóng khi ngôi sao quay, rồi dựa vào cách lực hấp dẫn bẻ cong ánh sáng để tính kích thước. Hai nhóm cùng nghiên cứu sao J0030. Một nhóm tính được 1,3 lần khối lượng Mặt Trời và 25,4 kilômét, nhóm kia được 1,4 lần và 26 kilômét. Tuy vậy, họ không thống nhất về hình dạng các đốm nóng, và cả hai bản đồ đều khác hình vẽ trong sách giáo khoa.\n\nCác vụ va chạm cho thêm manh mối. Năm 2017, các máy dò ghi được sóng hấp dẫn từ hai sao neutron nhập vào nhau cách ta khoảng 130 triệu năm ánh sáng, rồi các kính thiên văn thấy ánh sáng của vụ va chạm. Trong ánh sáng ấy có dấu hiệu của những nguyên tố nặng vừa được tạo ra. Người ta cho rằng những cú va chạm như thế rải vàng và bạch kim khắp không gian.\n\nTrọng lực trên bề mặt sao neutron mạnh gấp hơn một trăm tỉ lần trên Trái Đất. Muốn thoát ra, bạn phải bay với tốc độ hơn một nửa tốc độ ánh sáng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some neutron stars spin as fast as the blades of a kitchen blender, and faster than 700 turns every second!",
+    "vi": "Có sao neutron quay nhanh như lưỡi dao trong máy xay sinh tố, tới hơn 700 vòng mỗi giây!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "neutron",
+        "vi": "neutron"
+      },
+      "meaning": {
+        "en": "A tiny particle found in the center of atoms.",
+        "vi": "Hạt vô cùng nhỏ nằm trong hạt nhân nguyên tử."
+      }
+    },
+    {
+      "term": {
+        "en": "core",
+        "vi": "lõi"
+      },
+      "meaning": {
+        "en": "The middle part of a star or planet.",
+        "vi": "Phần ở giữa của một ngôi sao hay hành tinh."
+      }
+    },
+    {
+      "term": {
+        "en": "dense",
+        "vi": "đặc"
+      },
+      "meaning": {
+        "en": "Having a lot of stuff packed into a small space.",
+        "vi": "Có rất nhiều vật chất bị nén trong một chỗ nhỏ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "About how wide is a neutron star?",
+        "vi": "Sao neutron rộng khoảng chừng nào?"
+      },
+      "choices": [
+        {
+          "en": "As wide as the Sun",
+          "vi": "Bằng Mặt Trời"
+        },
+        {
+          "en": "As wide as a city",
+          "vi": "Bằng một thành phố"
+        },
+        {
+          "en": "As wide as a football",
+          "vi": "Bằng một quả bóng đá"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It is only about 25 kilometers across, but heavier than the Sun.",
+        "vi": "Nó chỉ rộng khoảng 25 kilômét, nhưng nặng hơn Mặt Trời."
+      }
+    },
+    {
+      "question": {
+        "en": "Where does a neutron star come from?",
+        "vi": "Sao neutron từ đâu mà có?"
+      },
+      "choices": [
+        {
+          "en": "The middle of a big star that exploded",
+          "vi": "Phần giữa của một ngôi sao lớn đã nổ"
+        },
+        {
+          "en": "Two planets that got stuck together",
+          "vi": "Hai hành tinh dính vào nhau"
+        },
+        {
+          "en": "A comet that became too hot",
+          "vi": "Một sao chổi bị quá nóng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "When a very big star explodes, its squeezed middle can stay behind as a neutron star.",
+        "vi": "Khi một ngôi sao rất lớn phát nổ, phần giữa bị ép chặt có thể còn lại thành sao neutron."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-pulsar",
+    "what-is-a-supernova",
+    "how-small-is-an-atom",
+    "time-near-black-holes"
+  ],
+  "sources": [
+    {
+      "title": "NASA Imagine the Universe: Neutron Stars",
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html"
+    },
+    {
+      "title": "NASA Imagine the Universe: More About Neutron Stars",
+      "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars2.html"
+    },
+    {
+      "title": "NASA Scientific Visualization Studio: Swift Catches an Anti-glitch from a Neutron Star",
+      "url": "https://svs.gsfc.nasa.gov/11260/"
+    },
+    {
+      "title": "NASA Scientific Visualization Studio: NICER Sizes Up a Pulsar",
+      "url": "https://svs.gsfc.nasa.gov/13240"
+    },
+    {
+      "title": "European Southern Observatory: First Light from a Gravitational Wave Source",
+      "url": "https://www.eso.org/public/news/eso1733/"
+    },
+    {
+      "title": "Wikipedia: Neutron star",
+      "url": "https://en.wikipedia.org/wiki/Neutron_star"
+    }
+  ]
+}
