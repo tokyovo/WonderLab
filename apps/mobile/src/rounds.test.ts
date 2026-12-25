@@ -1,7 +1,8 @@
 import { WONDERS } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
 import { isSumRight, makeSum } from "./grown-up.ts";
-import { QUIZ_START, advanceQuiz, quizRound, rememberRound, type QuizMove } from "./rounds.ts";
+import { NO_TRIES, pickAnswer } from "./player.ts";
+import { QUIZ_START, advanceQuiz, firstAnswer, quizRound, rememberRound, type QuizMove } from "./rounds.ts";
 import { getWonder } from "./wonders.ts";
 
 const finished = WONDERS.slice(0, 3).map((wonder) => ({ slug: wonder.slug, guess: 0, missions: [true, false, false] }) as const);
@@ -20,6 +21,14 @@ describe("Remember", () => {
     expect(round.map((item) => item.wonder.slug)).toEqual(["why-ice-floats"]);
     // A card in its second box asks the other question.
     expect(round[0]?.question).toBe(getWonder("why-ice-floats")?.prove[1]);
+  });
+
+  it("counts the first answer only, whatever the second pick is", () => {
+    expect(firstAnswer(NO_TRIES, 1, 1)).toBe(true);
+    expect(firstAnswer(NO_TRIES, 0, 1)).toBe(false);
+    const missed = pickAnswer(NO_TRIES, 0, 1);
+    expect(firstAnswer(missed, 1, 1)).toBeNull();
+    expect(firstAnswer(pickAnswer(missed, 1, 1), 1, 1)).toBeNull();
   });
 });
 
