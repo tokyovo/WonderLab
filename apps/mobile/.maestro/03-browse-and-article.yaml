@@ -368,6 +368,23 @@ tags:
     centerElement: true
 - tapOn:
     id: "section-read"
+# The tabs stay with the story, so there and back needs no scrolling.
+- extendedWaitUntil:
+    visible:
+      id: "reader-paragraph-0"
+    timeout: 20000
+- tapOn:
+    id: "section-explore"
+- extendedWaitUntil:
+    visible:
+      id: "reader-did-you-know"
+    timeout: 20000
+- tapOn:
+    id: "section-read"
+- extendedWaitUntil:
+    visible:
+      id: "reader-paragraph-0"
+    timeout: 20000
 - scrollUntilVisible:
     element:
       id: "level-toggle"

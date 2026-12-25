@@ -108,10 +108,11 @@ export function useSections(stopVoice: () => void) {
 
   // The voice's controls go with the story, so it stops.
   function show(next: Section) {
+    if (next === section) return;
+    arriving.current = true;
     if (next === "explore") {
       stopVoice();
       setVisited(true);
-      arriving.current = true;
     }
     setSection(next);
   }
@@ -122,24 +123,29 @@ export function useSections(stopVoice: () => void) {
     visited,
     scroll,
     onHeader: (height: number) => (header.current = height),
-    tabs:
-      section === "explore" ? (
+    tabs: visited ? (
+      <>
+        {/* New with every change of section, so its layout tells where the tabs
+            are now. The tabs themselves stay, and a screen reader stays on them.
+            The margin takes back the page's gap. */}
         <View
+          key={section}
+          style={{ marginBottom: -SPACE.lg }}
           onLayout={({ nativeEvent }) => {
             if (!arriving.current) return;
             arriving.current = false;
             scroll.current?.scrollTo({ y: header.current + nativeEvent.layout.y - SPACE.sm, animated: false });
           }}
-        >
-          <SectionTabs
-            value={section}
-            onChange={show}
-            tabs={[
-              { id: "read", label: t.sectionRead },
-              { id: "explore", label: t.sectionExplore },
-            ]}
-          />
-        </View>
-      ) : null,
+        />
+        <SectionTabs
+          value={section}
+          onChange={show}
+          tabs={[
+            { id: "read", label: t.sectionRead },
+            { id: "explore", label: t.sectionExplore },
+          ]}
+        />
+      </>
+    ) : null,
   };
 }
