@@ -1,0 +1,188 @@
+{
+  "slug": "how-kites-fly",
+  "category": "science",
+  "color": "sky",
+  "icon": "🪁",
+  "title": {
+    "en": "How Do Kites Fly?",
+    "vi": "Vì sao diều bay được?"
+  },
+  "hook": {
+    "en": "The string holds the kite back. Yet without it, the kite could not fly!",
+    "vi": "Sợi dây giữ con diều lại. Vậy mà thiếu dây, diều không bay nổi!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a child flying a big red Vietnamese kite with three bamboo flutes on top and no tail",
+      "vi": "Hình vẽ một em bé thả con diều sáo lớn màu đỏ, trên lưng gắn ba ống sáo tre, không có đuôi"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A kite is high up in a good wind. Then its string snaps. What happens?",
+      "vi": "Con diều đang bay cao trong gió đều thì đứt dây. Chuyện gì xảy ra?"
+    },
+    "choices": [
+      {
+        "en": "It climbs even higher",
+        "vi": "Nó bay lên cao hơn nữa"
+      },
+      {
+        "en": "It stays where it is",
+        "vi": "Nó đứng yên tại chỗ"
+      },
+      {
+        "en": "It drifts off and falls",
+        "vi": "Nó trôi đi rồi rơi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Without the string it moves along with the wind. Then no wind pushes against it anymore.",
+      "vi": "Không còn dây, nó trôi theo gió. Khi đó chẳng còn gió nào thổi vào nó nữa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A kite has no engine. The wind makes it fly!\n\nThe kite leans a little. Wind hits it and is turned down. So the kite gets pushed up. That push is called lift.\n\nBut the wind also wants to carry the kite away. Your string says no! It holds the kite, so the wind keeps blowing against it. If the string breaks, the kite drifts off and falls.\n\nSome kites in Vietnam carry bamboo flutes. They sing in the sky!\n\nAlways fly kites far away from power lines and storms.",
+      "explorer": "Four forces work on a kite. Its weight pulls it down. The wind lifts it up and also drags it along. And the string pulls it back toward you.\n\nThat last one sounds unhelpful, but it is the secret. If nothing held the kite, it would simply travel with the wind. Then it would feel no wind at all, like a leaf that floats down a river. No wind means no lift, and down it comes.\n\nAn airplane has the same four forces. Only there, an engine does the job of the string. That is why the Wright brothers first flew their machines like kites!\n\nMany kites have a tail that keeps the nose pointing into the wind. Vietnamese flute kites do without one. At the festival of Bá Dương Nội near Hanoi, each kite must carry at least three flutes. The winners are the ones that sing best, fly highest and stay steadiest.",
+      "adult": "Nobody knows for certain who flew the first kite. An old Chinese story tells of a wooden one that stayed in the air for days. In Southeast Asia, people made kites from big leaves and used them for fishing. The kite danced a lure across the water like an insect. Some researchers think that kites were invented twice.\n\nIn the air, a kite is a wing on a leash. It meets the wind at an angle and turns it downward, and in return it is lifted. The same wind tries to sweep it away, and the string prevents that. The string replaces the engine: a plane has to move through the air, while a kite stays in place and lets the air come to it.\n\nThis made kites perfect for experiments. Before the Wright brothers trusted a machine with a pilot on board, they flew it on lines and studied how it behaved. Weather researchers used kites to carry instruments high into the sky, long before there were satellites.\n\nIn northern Vietnam, kites became musical instruments. The village of Bá Dương Nội, now part of Hanoi, is famous for its flute kites. At a recent festival, no kite shorter than 2.2 meters could take part, and each had to carry three or more flutes. Judges listened to the melody as well as watching the height.",
+      "deep_dive": "How strong is the pull of a kite? It depends on its area, on its angle to the wind, on the density of the air and, above all, on the speed of the wind. Speed counts squared. When the wind doubles, lift and drag become four times as strong. That is why a gentle kite can turn into a wild one within minutes, and why very large kites are dangerous.\n\nFlying is one thing, flying steadily is another. A kite turns around the point where the line meets the bridle, the short strings on its front. Suppose a gust tips the nose up a little. In a good design, the forces then turn the nose back down. In a poor one, they push it up even more, and the kite spins out of control. Moving that knot by a small amount can make the difference. A tail helps many kites to keep their nose in the wind. Fighting kites do without one so that they can dart about.\n\nThere is also a limit to how high one kite can go. It must carry not only itself but also the line, and every extra meter adds weight and drag. Besides, air gets thinner with height. The answer is teamwork. On August 1, 1919, German weather researchers at Lindenberg sent up a train of eight kites on one line. The top one reached 9,740 meters, almost 900 meters higher than Mount Everest. The record for a single kite, set in Australia in 2014, is about 4,880 meters. An old logbook mentions a higher flight, but nobody has been able to confirm it.\n\nAnd the flute kites? As the kite holds still against the wind, air streams across the openings of the flutes and makes them sound. A single flute gives a deep hum. With several flutes of different tones, one kite can sound like a small orchestra."
+    },
+    "vi": {
+      "kids": "Diều không có động cơ. Chính gió làm nó bay!\n\nCon diều hơi nghiêng. Gió thổi vào và bị hướng xuống dưới. Thế là diều được đẩy lên. Lực đẩy đó gọi là lực nâng.\n\nNhưng gió cũng muốn cuốn diều đi mất. Sợi dây của bạn bảo: không được! Dây giữ diều lại, nên gió cứ thổi mãi vào nó. Nếu đứt dây, diều sẽ trôi đi rồi rơi.\n\nCó những con diều Việt Nam mang theo ống sáo tre. Chúng hát vi vu giữa trời!\n\nNhớ thả diều thật xa đường dây điện và đừng thả khi trời dông nhé.",
+      "explorer": "Có bốn lực tác dụng lên con diều. Trọng lượng kéo nó xuống. Gió nâng nó lên, đồng thời đẩy nó đi. Còn sợi dây thì kéo nó về phía bạn.\n\nLực cuối cùng nghe có vẻ vướng víu, nhưng đó lại là bí quyết. Nếu không có gì giữ, diều sẽ trôi theo gió. Khi ấy nó chẳng còn cảm thấy gió nữa, như chiếc lá trôi theo dòng sông. Không có gió thổi vào thì không có lực nâng, và nó rơi xuống.\n\nMáy bay cũng chịu bốn lực như vậy. Chỉ khác là ở đó, động cơ làm công việc của sợi dây. Vì thế anh em nhà Wright ban đầu đã thả máy bay của mình như thả diều!\n\nNhiều con diều có đuôi để giữ cho mũi luôn hướng vào gió. Diều sáo Việt Nam thì không cần đuôi. Ở hội diều Bá Dương Nội, Hà Nội, mỗi con diều phải mang ít nhất ba ống sáo. Diều thắng cuộc là diều có tiếng sáo hay nhất, bay cao nhất và đứng vững nhất.",
+      "adult": "Không ai biết chắc người đầu tiên thả diều là ai. Một câu chuyện cổ Trung Hoa kể về con diều gỗ bay liền mấy ngày trên trời. Ở Đông Nam Á, người ta làm diều từ những chiếc lá lớn và dùng để câu cá. Con diều kéo miếng mồi nhảy múa trên mặt nước như một con côn trùng. Có nhà nghiên cứu cho rằng diều được phát minh hai lần.\n\nKhi bay, diều là một chiếc cánh bị buộc dây. Nó đón gió ở một góc nghiêng và hướng gió xuống dưới, đổi lại nó được nâng lên. Cũng chính cơn gió ấy muốn cuốn nó đi, và sợi dây ngăn lại. Sợi dây thay cho động cơ: máy bay phải lao qua không khí, còn diều đứng một chỗ để không khí lao đến.\n\nNhờ vậy, diều rất hợp để làm thí nghiệm. Trước khi dám cho người ngồi lên, anh em nhà Wright buộc dây thả chiếc máy của mình và quan sát nó. Các nhà khí tượng từng dùng diều đưa dụng cụ đo lên cao, từ rất lâu trước khi có vệ tinh.\n\nỞ miền Bắc Việt Nam, diều còn trở thành nhạc cụ. Làng Bá Dương Nội, nay thuộc Hà Nội, nổi tiếng với nghề làm diều sáo. Trong một kì hội gần đây, diều dự thi phải dài ít nhất 2,2 mét và mang từ ba ống sáo trở lên. Ban giám khảo không chỉ nhìn độ cao mà còn lắng nghe tiếng sáo.",
+      "deep_dive": "Diều kéo mạnh đến đâu? Điều đó phụ thuộc vào diện tích, góc nghiêng so với gió, khối lượng riêng của không khí và nhất là tốc độ gió. Lực tăng theo bình phương tốc độ. Gió mạnh gấp đôi thì lực nâng và lực cản mạnh gấp bốn. Vì thế một con diều hiền lành có thể trở nên hung dữ chỉ trong vài phút, và những con diều rất lớn có thể gây nguy hiểm.\n\nBay được là một chuyện, bay vững lại là chuyện khác. Diều xoay quanh điểm nối giữa dây thả và lèo, tức là những sợi dây ngắn buộc ở mặt trước. Giả sử một cơn gió giật làm mũi diều hơi ngóc lên. Với con diều được thiết kế tốt, các lực sẽ kéo mũi xuống trở lại. Với con diều kém, chúng đẩy mũi lên thêm, và diều lộn vòng mất kiểm soát. Chỉ cần dời nút buộc ấy một chút, kết quả có thể khác hẳn. Đuôi giúp nhiều loại diều giữ mũi hướng vào gió. Diều chọi thì bỏ đuôi để lượn cho nhanh.\n\nMột con diều cũng không thể lên cao mãi. Nó phải mang cả chính mình lẫn sợi dây, mà mỗi mét dây lại thêm nặng và thêm lực cản. Hơn nữa, càng lên cao không khí càng loãng. Giải pháp là hợp sức. Ngày 1 tháng 8 năm 1919, các nhà khí tượng Đức ở Lindenberg thả một chuỗi tám con diều trên cùng một dây. Con trên cùng lên tới 9.740 mét, cao hơn đỉnh Everest gần 900 mét. Kỉ lục của một con diều đơn, lập ở Úc năm 2014, là khoảng 4.880 mét. Một cuốn sổ ghi chép cũ có nhắc đến một lần bay cao hơn, nhưng chưa ai xác nhận được.\n\nCòn diều sáo thì sao? Khi diều đứng vững trước gió, không khí lướt qua miệng ống sáo và làm sáo kêu. Một ống sáo chỉ cho tiếng trầm. Nhiều ống với những âm khác nhau thì một con diều có thể ngân lên như cả một dàn nhạc nhỏ."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1919, eight kites on one line climbed to 9,740 meters. That is higher than Mount Everest!",
+    "vi": "Năm 1919, tám con diều trên cùng một dây lên tới độ cao 9.740 mét. Cao hơn cả đỉnh Everest!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "lift",
+        "vi": "lực nâng"
+      },
+      "meaning": {
+        "en": "The force that pushes a kite or a wing up.",
+        "vi": "Lực đẩy con diều hoặc chiếc cánh lên cao."
+      }
+    },
+    {
+      "term": {
+        "en": "bridle",
+        "vi": "lèo diều"
+      },
+      "meaning": {
+        "en": "The short strings that tie a kite to its long line.",
+        "vi": "Những sợi dây ngắn nối thân diều với dây thả."
+      }
+    },
+    {
+      "term": {
+        "en": "flute kite",
+        "vi": "diều sáo"
+      },
+      "meaning": {
+        "en": "A Vietnamese kite with bamboo flutes that sound in the wind.",
+        "vi": "Loại diều Việt Nam gắn ống sáo tre, gió thổi thì phát ra tiếng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do some kites in Vietnam carry?",
+        "vi": "Một số con diều Việt Nam mang theo gì?"
+      },
+      "choices": [
+        {
+          "en": "Bamboo flutes",
+          "vi": "Ống sáo tre"
+        },
+        {
+          "en": "Paper lanterns",
+          "vi": "Đèn lồng giấy"
+        },
+        {
+          "en": "Small brass bells",
+          "vi": "Chuông đồng nhỏ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The wind blows across the flutes and makes them sing.",
+        "vi": "Gió thổi qua ống sáo và làm chúng ngân vang."
+      }
+    },
+    {
+      "question": {
+        "en": "How high did eight kites climb in 1919?",
+        "vi": "Năm 1919, tám con diều lên cao đến đâu?"
+      },
+      "choices": [
+        {
+          "en": "As high as a tall tree",
+          "vi": "Cao bằng một cái cây lớn"
+        },
+        {
+          "en": "Higher than Mount Everest",
+          "vi": "Cao hơn đỉnh Everest"
+        },
+        {
+          "en": "All the way to the Moon",
+          "vi": "Lên tận Mặt Trăng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They reached 9,740 meters. Everest is 8,849 meters high.",
+        "vi": "Chúng lên tới 9.740 mét. Đỉnh Everest cao 8.849 mét."
+      }
+    }
+  ],
+  "related": [
+    "how-airplanes-stay-up",
+    "how-parachutes-slow-you",
+    "why-boomerangs-come-back",
+    "how-music-makes-sound"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Four forces on a kite",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/four-forces-on-a-kite/"
+    },
+    {
+      "title": "NASA: Aerodynamics of kites",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aerodynamics-kites"
+    },
+    {
+      "title": "NASA: Kite balance and stability",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/kite-balance"
+    },
+    {
+      "title": "Library of Congress: Kites rise on the wind",
+      "url": "https://blogs.loc.gov/folklife/2017/03/kites-rise-on-the-wind/"
+    },
+    {
+      "title": "Guinness World Records: Highest altitude by a train of kites",
+      "url": "https://www.guinnessworldrecords.com/world-records/68043-kite-flying-highest-altitude-with-8-kites"
+    },
+    {
+      "title": "VietNamNet: Bá Dương Nội kite festival is national heritage",
+      "url": "https://vietnamnet.vn/en/vietnam-recognizes-ba-duong-noi-kite-festival-as-national-heritage-2390609.html"
+    },
+    {
+      "title": "VietNamNet: Kite flute festival",
+      "url": "https://vietnamnet.vn/en/kite-flute-festival-recognised-as-national-intangible-cultural-heritage-689028.html"
+    },
+    {
+      "title": "Wikipedia: Kite",
+      "url": "https://en.wikipedia.org/wiki/Kite"
+    }
+  ]
+}
