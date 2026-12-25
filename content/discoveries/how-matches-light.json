@@ -1,0 +1,175 @@
+{
+  "slug": "how-matches-light",
+  "category": "science",
+  "color": "ember",
+  "icon": "🔥",
+  "title": {
+    "en": "How do matches light?",
+    "vi": "Que diêm bén lửa thế nào?"
+  },
+  "hook": {
+    "en": "A safety match keeps half of its secret on the stick. Where is the other half?",
+    "vi": "Diêm an toàn chỉ giữ một nửa bí mật ở đầu que. Nửa còn lại ở đâu?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A match has just caught fire above a candle flame, with white smoke curling behind it",
+      "vi": "Que diêm vừa bén lửa phía trên ngọn nến, khói trắng cuộn phía sau"
+    },
+    "credit": "Pixelmaniac pictures",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Match_directly_after_ignition.JPG"
+  },
+  "guess": {
+    "question": {
+      "en": "A safety match needs a special red powder to light. Where do the makers put it?",
+      "vi": "Diêm an toàn cần một thứ bột đỏ đặc biệt để bén lửa. Người ta để bột đó ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "In the round head of the match",
+        "vi": "Trong đầu tròn của que diêm"
+      },
+      {
+        "en": "Inside the wood of the stick",
+        "vi": "Bên trong thân gỗ"
+      },
+      {
+        "en": "On the rough strip of the box",
+        "vi": "Trên dải nhám của vỏ hộp"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The dark strip on the box holds red phosphorus. The match head and the strip only work as a team, and that keeps us safer.",
+      "vi": "Dải sẫm màu trên vỏ hộp có phốt pho đỏ. Đầu diêm và dải này phải đi cùng nhau mới có lửa, nhờ thế mà an toàn hơn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Grown-ups rub a match on its box, and pop! There is fire. But the match cannot do that trick alone.\n\nThe secret is in two parts. One part is in the head of the match. The other part is on the box! That dark, rough strip holds a powder called red phosphorus. Rubbing makes heat, and the two parts wake each other up.\n\nWhy split them? So matches do not light by accident.\n\nMatches are for grown-ups only. If you find some, give them to one.",
+      "explorer": "Look at a box of safety matches in a grown-up's hand. The dark strip on the side is not just rough paper. It is half of the recipe for fire.\n\nThat strip holds red phosphorus mixed with a gritty powder, often ground glass. The match head holds sulfur, which burns easily, and a salt that is packed with oxygen.\n\nWhen the head scrapes along the strip, rubbing makes a tiny spot very hot. A little phosphorus changes and bursts into flame. That wakes up the match head. Its salt lets out oxygen, the sulfur catches fire, and then the wood does too. It all happens in an instant.\n\nBecause the parts are kept apart, the matches are hard to light by mistake. That is why they are called safety matches. They can still burn you, though, so they belong with grown-ups.",
+      "adult": "Before matches, lighting a fire was a chore. People struck steel against flint, or carried a glowing ember from a neighbor.\n\nIn 1826 or 1827, John Walker, a pharmacist in the English town of Stockton-on-Tees, was testing mixtures that burn. A stick with some dried mixture on its tip scraped against his hearth and burst into flame. He began to sell his \"friction lights\", but he chose not to patent them.\n\nOthers soon used white phosphorus. Those matches lit on almost anything, and that was the trouble. They caused house fires, and the fumes made factory workers seriously ill. In 1888, women and girls at a London match factory went on strike, partly over this danger.\n\nA better idea came from Sweden. In 1844, Gustaf Erik Pasch suggested using red phosphorus, a far calmer form, and putting it on the box instead of the match. The Lundström brothers later turned this into a product that sold well.\n\nToday's safety match still works that way. The head carries sulfur and an oxygen-rich salt. The strip carries red phosphorus and ground glass. Scraping creates heat, a speck of phosphorus ignites, and the head flares up.\n\n\"Safety\" only means that the match does not light easily by accident. The flame is as hot as any other, so matches should be kept where children cannot reach them.",
+      "deep_dive": "A match has a hard job. It must stay quiet for years in a pocket or a drawer, then catch fire within a moment when asked. The safety match solves this by separating the parts that react.\n\nThe element phosphorus comes in several forms, and they behave in very different ways. In white phosphorus, atoms sit in separate groups of four. It can catch fire in air at about 30 °C. In red phosphorus, the atoms are linked into a large network. It takes about 240 °C to set that alight. Same element, different structure, very different temper.\n\nThe strip on a modern box is typically around half red phosphorus and a quarter ground glass or similar grit. The usual explanation goes like this. Friction heats tiny points on the strip, and a trace of red phosphorus turns into the white form, which ignites at once. That little burst of heat makes the salt in the match head break down and release oxygen. The sulfur burns in it, and the wooden stick takes over. The stick is soaked in paraffin wax, which helps the flame travel. Exactly what happens in that first instant is hard to observe, and researchers have not described every step.\n\nThe history is a story about health as well as chemistry. Breathing white phosphorus fumes for a long time could destroy the jawbones of match workers. Doctors described the disease in the 1840s, yet cheap matches of this kind went on being made for decades. In 1906 a group of countries agreed in Bern, Switzerland, to ban white phosphorus in matches. Other countries followed later.\n\nFire on a stick is an older dream, though. Chinese texts from about a thousand years ago describe pine sticks tipped with sulfur. Those could not light themselves. They needed a glowing ember, and turned it quickly into a flame."
+    },
+    "vi": {
+      "kids": "Người lớn quẹt que diêm vào vỏ hộp, xoẹt! Lửa bùng lên. Nhưng một mình que diêm thì không làm được trò ấy đâu.\n\nBí mật được chia làm hai phần. Một phần nằm ở đầu que diêm. Phần kia nằm trên vỏ hộp! Dải nhám sẫm màu ấy có thứ bột tên là phốt pho đỏ. Khi quẹt, chỗ cọ xát nóng lên, và hai phần \"đánh thức\" nhau.\n\nSao phải chia đôi? Để diêm không tự bén lửa khi ta vô ý.\n\nDiêm chỉ dành cho người lớn. Nếu nhặt được, bạn hãy đưa cho người lớn nhé.",
+      "explorer": "Hãy nhìn hộp diêm an toàn trong tay người lớn. Dải sẫm màu bên hông hộp không chỉ là giấy nhám. Đó là một nửa công thức tạo ra lửa.\n\nDải ấy có phốt pho đỏ trộn với bột nhám, thường là thủy tinh nghiền. Còn đầu que diêm có lưu huỳnh, một chất dễ cháy, và một loại muối chứa rất nhiều oxygen.\n\nKhi đầu diêm quẹt qua dải nhám, sự cọ xát làm một điểm bé xíu nóng bừng lên. Một chút phốt pho biến đổi rồi bốc cháy. Thế là đầu diêm \"tỉnh dậy\". Muối trong đó nhả oxygen, lưu huỳnh bắt lửa, rồi đến lượt thân gỗ. Tất cả chỉ diễn ra trong chớp mắt.\n\nVì hai phần được để riêng, que diêm khó mà tự cháy do vô ý. Do đó người ta gọi nó là diêm an toàn. Nhưng nó vẫn làm bỏng được, nên diêm phải do người lớn giữ.",
+      "adult": "Thời chưa có diêm, nhóm lửa là việc rất mất công. Người ta phải đánh thép vào đá lửa, hoặc sang hàng xóm xin một cục than hồng.\n\nNăm 1826 hoặc 1827, ở thị trấn Stockton-on-Tees nước Anh, dược sĩ John Walker đang thử những hỗn hợp dễ cháy. Một chiếc que có dính hỗn hợp đã khô ở đầu vô tình quệt vào nền lò sưởi và bùng cháy. Ông bắt đầu bán loại que ấy với cái tên \"que lửa cọ xát\", nhưng không đăng ký sáng chế.\n\nChẳng bao lâu, người khác dùng phốt pho trắng. Loại diêm mới quẹt vào đâu cũng cháy, và rắc rối cũng từ đó mà ra. Nó gây cháy nhà, còn khói của nó làm công nhân nhà máy mắc bệnh nặng. Năm 1888, các nữ công nhân ở một nhà máy diêm tại London đã đình công, một phần vì mối nguy này.\n\nÝ tưởng hay hơn đến từ Thụy Điển. Năm 1844, Gustaf Erik Pasch đề nghị dùng phốt pho đỏ, một dạng \"hiền\" hơn nhiều, và đặt nó trên vỏ hộp thay vì trên que diêm. Về sau, anh em nhà Lundström biến ý tưởng này thành một mặt hàng bán chạy.\n\nDiêm an toàn ngày nay vẫn hoạt động như vậy. Đầu diêm có lưu huỳnh và một loại muối giàu oxygen. Dải quẹt có phốt pho đỏ và thủy tinh nghiền. Cọ xát sinh nhiệt, một chấm phốt pho bốc cháy, rồi đầu diêm bùng lên.\n\nChữ \"an toàn\" chỉ có nghĩa là diêm không dễ tự cháy do vô ý. Ngọn lửa của nó vẫn nóng như mọi ngọn lửa khác, nên hãy cất diêm ở nơi trẻ em không với tới.",
+      "deep_dive": "Que diêm có một nhiệm vụ khó. Nó phải nằm yên nhiều năm trong túi hay ngăn kéo, rồi bén lửa ngay khi ta cần. Diêm an toàn giải bài toán này bằng cách tách riêng những chất sẽ phản ứng với nhau.\n\nNguyên tố phốt pho có nhiều dạng, và chúng cư xử rất khác nhau. Trong phốt pho trắng, các nguyên tử đứng thành từng nhóm bốn riêng lẻ. Nó có thể bốc cháy trong không khí ở khoảng 30 °C. Trong phốt pho đỏ, các nguyên tử nối với nhau thành một mạng lớn. Phải đến khoảng 240 °C nó mới bắt lửa. Cùng một nguyên tố, khác cấu trúc, thế là tính nết khác hẳn.\n\nTrên hộp diêm hiện đại, dải quẹt thường gồm khoảng một nửa là phốt pho đỏ và một phần tư là thủy tinh nghiền hoặc chất nhám tương tự. Cách giải thích quen thuộc như sau. Ma sát làm nóng những điểm rất nhỏ trên dải quẹt, một lượng cực ít phốt pho đỏ chuyển thành dạng trắng và cháy ngay. Chút nhiệt bùng ra ấy khiến muối trong đầu diêm phân hủy, giải phóng oxygen. Lưu huỳnh cháy trong oxygen, rồi que gỗ cháy tiếp. Que gỗ được tẩm sáp parafin để lửa lan dễ hơn. Chính xác điều gì diễn ra trong khoảnh khắc đầu tiên thì rất khó quan sát, và các nhà nghiên cứu chưa mô tả được hết từng bước.\n\nLịch sử que diêm vừa là chuyện hóa học, vừa là chuyện sức khỏe. Hít khói phốt pho trắng lâu ngày có thể làm hỏng xương hàm của thợ làm diêm. Các bác sĩ đã mô tả căn bệnh này từ những năm 1840, vậy mà loại diêm giá rẻ ấy vẫn được sản xuất thêm mấy chục năm nữa. Năm 1906, tại Bern, Thụy Sĩ, một số nước thỏa thuận cấm dùng phốt pho trắng để làm diêm. Các nước khác làm theo sau đó.\n\nDẫu vậy, mơ ước có lửa trên đầu que thì đã có từ lâu. Sách Trung Quốc cách đây khoảng một nghìn năm từng tả những que gỗ thông tẩm lưu huỳnh. Chúng không tự cháy được. Chúng cần một hòn than hồng, rồi nhanh chóng biến nó thành ngọn lửa."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first rubbing match was found by accident! In England, about 200 years ago, a stick scraped a fireplace and burst into flame.",
+    "vi": "Que diêm quẹt đầu tiên ra đời nhờ tình cờ! Khoảng 200 năm trước ở Anh, một chiếc que quệt vào lò sưởi và bùng cháy."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "phosphorus",
+        "vi": "phốt pho"
+      },
+      "meaning": {
+        "en": "A chemical element. One form of it, a red powder, is on the side of matchboxes.",
+        "vi": "Một nguyên tố hóa học. Dạng bột đỏ của nó có trên vỏ hộp diêm."
+      }
+    },
+    {
+      "term": {
+        "en": "friction",
+        "vi": "ma sát"
+      },
+      "meaning": {
+        "en": "The rubbing between two things. It makes them warm.",
+        "vi": "Sự cọ xát giữa hai vật, làm chúng nóng lên."
+      }
+    },
+    {
+      "term": {
+        "en": "sulfur",
+        "vi": "lưu huỳnh"
+      },
+      "meaning": {
+        "en": "A yellow element that burns easily.",
+        "vi": "Một nguyên tố màu vàng, dễ cháy."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why is the secret of a safety match split into two parts?",
+        "vi": "Vì sao bí mật của diêm an toàn được chia làm hai phần?"
+      },
+      "choices": [
+        {
+          "en": "To make the box prettier",
+          "vi": "Để vỏ hộp đẹp hơn"
+        },
+        {
+          "en": "So it does not light by accident",
+          "vi": "Để diêm không tự cháy do vô ý"
+        },
+        {
+          "en": "To make the flame blue",
+          "vi": "Để ngọn lửa có màu xanh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The two parts have to be rubbed together before there is fire.",
+        "vi": "Hai phần phải được cọ xát với nhau thì mới có lửa."
+      }
+    },
+    {
+      "question": {
+        "en": "How was the first rubbing match found?",
+        "vi": "Que diêm quẹt đầu tiên được tìm ra thế nào?"
+      },
+      "choices": [
+        {
+          "en": "By accident, at a fireplace",
+          "vi": "Tình cờ, bên lò sưởi"
+        },
+        {
+          "en": "On a trip to the Moon",
+          "vi": "Trong chuyến bay lên Mặt Trăng"
+        },
+        {
+          "en": "Inside a volcano",
+          "vi": "Trong lòng núi lửa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "John Walker, an English pharmacist, saw a coated stick catch fire when it scraped his hearth.",
+        "vi": "Dược sĩ người Anh John Walker thấy chiếc que có dính hóa chất bốc cháy khi quệt vào lò sưởi."
+      }
+    }
+  ],
+  "related": [
+    "how-fire-burns",
+    "how-candles-burn",
+    "what-is-friction",
+    "how-people-tamed-fire"
+  ],
+  "sources": [
+    {
+      "title": "University of Bristol, School of Chemistry: Safety Matches",
+      "url": "https://www.chm.bris.ac.uk/~paulmay/webprojects2001/osullivan/safety_matches.htm"
+    },
+    {
+      "title": "Wikipedia: Match",
+      "url": "https://en.wikipedia.org/wiki/Match"
+    },
+    {
+      "title": "Wikipedia: John Walker (inventor)",
+      "url": "https://en.wikipedia.org/wiki/John_Walker_(inventor)"
+    },
+    {
+      "title": "Wikipedia: Allotropes of phosphorus",
+      "url": "https://en.wikipedia.org/wiki/Allotropes_of_phosphorus"
+    }
+  ]
+}
