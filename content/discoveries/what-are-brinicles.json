@@ -1,0 +1,175 @@
+{
+  "slug": "what-are-brinicles",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🧊",
+  "title": {
+    "en": "What are brinicles?",
+    "vi": "Nhũ băng dưới biển là gì?"
+  },
+  "hook": {
+    "en": "Under the polar ice, a tube of ice grows downwards through the sea.",
+    "vi": "Dưới lớp băng vùng cực, một ống băng mọc thẳng xuống lòng biển."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Tubes of ice hanging down from the sea ice into dark blue water in Antarctica",
+      "vi": "Những ống băng rủ xuống từ lớp băng biển vào làn nước xanh thẫm ở Nam Cực"
+    },
+    "credit": "Rob Robbins, US Antarctic Program, in The Cryosphere (2024)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://tc.copernicus.org/articles/18/2195/2024/"
+  },
+  "guess": {
+    "question": {
+      "en": "What flows down inside a brinicle?",
+      "vi": "Thứ gì chảy xuống bên trong nhũ băng này?"
+    },
+    "choices": [
+      {
+        "en": "Warm spring water",
+        "vi": "Nước suối ấm"
+      },
+      {
+        "en": "Melted snow",
+        "vi": "Tuyết tan"
+      },
+      {
+        "en": "Icy salty water",
+        "vi": "Nước mặn lạnh"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It is so cold that the sea water around it freezes into a tube.",
+      "vi": "Nó lạnh đến mức nước biển xung quanh đông lại thành ống."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Icicles hang from roofs. But some hang under the sea!\n\nThey grow beneath the ice near the poles. When the sea freezes, the ice pushes its salt out. The salt mixes with a little water, and this water is saltier and colder than the sea. It is heavy, so it sinks.\n\nIt is so icy that the sea freezes round it. A tube of ice grows down, longer and longer, like a drinking straw.\n\nIt is called a brinicle. The word comes from brine, meaning salty water, and icicle.",
+      "explorer": "In 2011 a film crew from the BBC put cameras under the Antarctic ice and filmed something nobody had filmed before: an icy finger growing down through the sea until it touched the bottom.\n\nIt is called a brinicle, and it is an icicle that works inside out. On a roof, cold air freezes dripping water. Here, cold water freezes the sea around it.\n\nIt starts with salt. When sea water freezes, the salt is squeezed out and gathers in little pockets in the ice. This brine can be as cold as minus 23 degrees and still be liquid, because salt stops water from freezing. When the ice cracks, the brine runs out and sinks. The sea outside is close to freezing already, so a crust of ice forms round the stream.\n\nIf the water is shallow and calm, the tube reaches the sea floor. There the ice spreads, and slow animals such as starfish can be trapped in it.",
+      "adult": "Sea ice is less solid than it looks. When salt water freezes, the crystals take in almost only water. The salt is left over and collects as brine in tiny channels and pockets, and the colder the air above, the saltier and colder the brine becomes.\n\nSooner or later the ice cracks and the brine escapes. It is denser than sea water, so it sinks in a thin stream. It may be as cold as minus 23 degrees, while the sea around it is at about minus 1.8, right at its own freezing point. The sea cannot stay liquid beside such a stream. Ice forms around it like a sleeve, and the sleeve grows down with the flow. That is a brinicle, once called an ice stalactite.\n\nAt first the tube is so delicate that a current can snap it. It lasts only where the water is calm, the ice above keeps still and the brine keeps coming. Some reach a length of several metres.\n\nIn shallow water a brinicle may arrive at the sea floor. The brine then runs on downhill and lays a path of ice behind it. Starfish and sea urchins that do not get away in time can freeze in. A BBC team filmed this for the first time in Antarctica in 2011.\n\nScientists had known about the tubes since the 1960s, but growing under ice in icy water, they were hard to watch.",
+      "deep_dive": "A brinicle is a machine that turns coldness into length.\n\nThe flow supplies the cold. Brine leaving the ice is far below the temperature at which sea water freezes, but its salt keeps it liquid. Around the stream, sea water gives up heat and turns to ice. The new wall insulates the brine, so it arrives at the tip still cold enough to freeze more. In 1974 the oceanographer Seelye Martin described how the wall behaves inside: brine that has been warmed a little melts some ice, becomes less salty and settles exactly at its freezing point again. In this way the tube widens while it lengthens. Only part of the ice that forms stays on the tube. Much of it is swept away as loose crystals.\n\nLaboratories can now grow small ones. In a study published in 2024, researchers let cold brine flow into a tank of less cold, less salty water. Between two plates one millimetre apart, only a clump of ice formed. With more room, a hollow tube grew. It was so fragile that it fell apart when the nozzle was moved. Under a lens, its crystals pointed outwards, as in photographs from Antarctica. A computer model from 2023 also produces tube-like shapes, though its authors say that some details still do not match.\n\nChemists compare brinicles with \"chemical gardens\", the coloured tubes that grow from metal salts in a glass jar, and with the chimneys of hot springs on the deep sea floor. In each case one liquid flows into another and builds its own pipe on the way.\n\nThis has led some researchers to a bold thought. Brine pockets in ice hold concentrated salts, fats and differences in acidity, things that may have mattered when life began. If moons such as Europa or Enceladus have salty oceans under ice, brinicles might hang there as well. So far that is an idea. No one has seen one beyond Earth."
+    },
+    "vi": {
+      "kids": "Nhũ băng thường treo dưới mái nhà. Nhưng có loại lại treo dưới biển!\n\nChúng mọc bên dưới lớp băng gần hai cực. Khi nước biển đóng băng, băng đẩy muối ra ngoài. Muối hòa với một ít nước, thành thứ nước mặn hơn và lạnh hơn nước biển. Nó nặng nên chìm xuống.\n\nNó lạnh đến mức nước biển xung quanh đông lại. Một ống băng cứ thế mọc xuống, dài dần, dài dần, như chiếc ống hút.\n\nTiếng Anh gọi nó là “brinicle”, ghép từ hai chữ: nước mặn và nhũ băng.",
+      "explorer": "Năm 2011, một đoàn làm phim của đài BBC đặt máy quay dưới lớp băng Nam Cực và ghi được điều chưa ai từng quay: một ngón tay băng mọc dần xuống lòng biển cho tới khi chạm đáy.\n\nĐó là nhũ băng dưới biển, một nhũ băng hoạt động ngược từ trong ra ngoài. Trên mái nhà, không khí lạnh làm giọt nước đông lại. Còn ở đây, dòng nước lạnh làm vùng biển quanh nó đóng băng.\n\nMọi chuyện bắt đầu từ muối. Khi nước biển đóng băng, muối bị đẩy ra và dồn vào những túi nhỏ trong băng. Thứ nước mặn này có thể lạnh tới âm 23 độ mà vẫn lỏng, vì muối khiến nước khó đông. Khi băng nứt, nước mặn chảy ra và chìm xuống. Nước biển bên ngoài vốn đã gần đông, nên một lớp băng hình thành bao quanh dòng chảy.\n\nNếu nước nông và lặng, ống băng chạm tới đáy biển. Ở đó băng lan ra, và những con vật chậm chạp như sao biển có thể bị mắc kẹt.",
+      "adult": "Băng biển không đặc như ta tưởng. Khi nước mặn đóng băng, các tinh thể hầu như chỉ nhận nước. Muối thừa lại, đọng thành nước mặn đậm đặc trong những rãnh và túi nhỏ xíu. Không khí phía trên càng lạnh thì nước ấy càng mặn và càng lạnh.\n\nSớm muộn gì băng cũng nứt và nước mặn thoát ra. Nó đặc và nặng hơn nước biển nên chìm xuống thành một dòng mảnh. Nó có thể lạnh tới âm 23 độ C, trong khi biển xung quanh khoảng âm 1,8 độ, đúng ngưỡng đóng băng của nước biển. Nước biển không thể giữ thể lỏng cạnh một dòng như thế. Băng bọc quanh dòng chảy như ống tay áo và dài dần theo dòng nước. Đó là nhũ băng dưới biển, trước đây còn gọi là thạch nhũ băng.\n\nLúc đầu, ống mỏng manh đến mức một dòng hải lưu cũng bẻ gãy được. Nó chỉ tồn tại khi nước lặng, lớp băng bên trên đứng yên và nước mặn vẫn tiếp tục chảy. Có ống dài tới vài mét.\n\nỞ chỗ nước nông, nhũ băng có thể chạm đáy biển. Nước mặn tiếp tục chảy xuống chỗ thấp và để lại phía sau một vệt băng. Sao biển và nhím biển không kịp bò đi có thể bị đông cứng trong đó. Một nhóm của BBC lần đầu quay được cảnh này ở Nam Cực năm 2011.\n\nGiới khoa học đã biết đến những ống băng này từ thập niên 1960. Chỉ là chúng rất khó quan sát, vì mọc dưới lớp băng, trong làn nước giá buốt.",
+      "deep_dive": "Nhũ băng dưới biển là cỗ máy biến cái lạnh thành chiều dài.\n\nDòng chảy mang cái lạnh đến. Nước mặn thoát khỏi băng lạnh hơn nhiều so với nhiệt độ đông của nước biển, nhưng nhờ muối nên vẫn lỏng. Quanh dòng chảy, nước biển mất nhiệt và hóa băng. Vách băng mới lại cách nhiệt cho nước mặn, nên khi xuống đến đầu ống nó vẫn đủ lạnh để làm đông thêm. Năm 1974, nhà hải dương học Seelye Martin mô tả điều diễn ra ở mặt trong: nước mặn hơi ấm lên sẽ làm tan một ít băng, bớt mặn đi và trở lại đúng điểm đông của nó. Nhờ vậy ống vừa dài ra vừa rộng ra. Chỉ một phần băng tạo thành bám lại trên ống. Phần lớn bị cuốn đi dưới dạng tinh thể rời.\n\nNgày nay người ta tạo được những ống nhỏ trong phòng thí nghiệm. Trong một nghiên cứu công bố năm 2024, các nhà khoa học cho nước mặn lạnh chảy vào bể nước ít lạnh và ít mặn hơn. Giữa hai tấm phẳng cách nhau một milimét, chỉ có một cục băng. Khi rộng chỗ hơn, một ống rỗng mọc ra. Nó dễ vỡ đến mức chỉ cần dịch vòi là rã. Nhìn gần, các tinh thể chĩa ra ngoài, giống trong ảnh chụp ở Nam Cực. Một mô hình máy tính năm 2023 cũng cho ra hình ống, dù các tác giả thừa nhận vài chi tiết chưa khớp.\n\nCác nhà hóa học so sánh nhũ băng này với “vườn hóa học”, những ống nhiều màu mọc lên từ muối kim loại trong lọ thủy tinh, và với các ống khói của suối nước nóng dưới đáy biển sâu. Trường hợp nào cũng là một chất lỏng chảy vào chất lỏng khác và tự xây ống dẫn cho mình trên đường đi.\n\nTừ đó, một số nhà nghiên cứu nghĩ đến một ý táo bạo. Các túi nước mặn trong băng chứa muối đậm đặc, chất béo và chênh lệch độ axit, những thứ có thể đã quan trọng khi sự sống bắt đầu. Nếu các vệ tinh như Europa hay Enceladus có đại dương mặn dưới lớp băng, biết đâu ở đó cũng có nhũ băng. Đến nay đó mới chỉ là ý tưởng. Chưa ai thấy nhũ băng nào như vậy ngoài Trái Đất."
+    }
+  },
+  "didYouKnow": {
+    "en": "A brinicle was filmed for the first time in 2011. A BBC team did it under the ice of Antarctica.",
+    "vi": "Năm 2011, lần đầu tiên có người quay phim được nhũ băng này. Đó là một nhóm của BBC, dưới lớp băng Nam Cực."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "brine",
+        "vi": "nước mặn đậm đặc"
+      },
+      "meaning": {
+        "en": "Water with a lot of salt in it.",
+        "vi": "Nước chứa rất nhiều muối."
+      }
+    },
+    {
+      "term": {
+        "en": "poles",
+        "vi": "hai cực"
+      },
+      "meaning": {
+        "en": "The two ends of the Earth, in the far north and the far south.",
+        "vi": "Hai đầu Trái Đất, ở tận cùng phía bắc và phía nam."
+      }
+    },
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid whose tiny parts are lined up in a regular pattern.",
+        "vi": "Chất rắn có các phần tử rất nhỏ xếp thành hàng lối đều đặn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does sea ice push out when it freezes?",
+        "vi": "Khi đóng băng, nước biển đẩy thứ gì ra?"
+      },
+      "choices": [
+        {
+          "en": "Salt",
+          "vi": "Muối"
+        },
+        {
+          "en": "Sand",
+          "vi": "Cát"
+        },
+        {
+          "en": "Light",
+          "vi": "Ánh sáng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Ice crystals take in the water and leave the salt outside.",
+        "vi": "Tinh thể băng chỉ nhận nước và bỏ muối ở ngoài."
+      }
+    },
+    {
+      "question": {
+        "en": "Where was a brinicle first filmed?",
+        "vi": "Nhũ băng dưới biển được quay phim lần đầu ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In a cave in France",
+          "vi": "Trong hang ở Pháp"
+        },
+        {
+          "en": "Under Antarctic ice",
+          "vi": "Dưới băng Nam Cực"
+        },
+        {
+          "en": "In a lake in Africa",
+          "vi": "Trong hồ ở châu Phi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A BBC film team managed it in 2011.",
+        "vi": "Một nhóm làm phim của BBC đã làm được điều đó năm 2011."
+      }
+    }
+  ],
+  "related": [
+    "what-are-frost-flowers",
+    "how-icebergs-float",
+    "why-ice-floats",
+    "blood-falls-antarctica"
+  ],
+  "sources": [
+    {
+      "title": "The Cryosphere, 2024: Growing brinicles in the laboratory",
+      "url": "https://tc.copernicus.org/articles/18/2195/2024/"
+    },
+    {
+      "title": "Royal Society Open Science, 2023: Modelling of brinicle formation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10598449/"
+    },
+    {
+      "title": "Live Science: How eerie sea ice brinicles form",
+      "url": "https://www.livescience.com/29085-how-brinicles-form.html"
+    },
+    {
+      "title": "Wikipedia: Brinicle",
+      "url": "https://en.wikipedia.org/wiki/Brinicle"
+    }
+  ]
+}
