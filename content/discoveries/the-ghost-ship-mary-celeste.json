@@ -1,0 +1,170 @@
+{
+  "slug": "the-ghost-ship-mary-celeste",
+  "category": "strange",
+  "color": "night",
+  "icon": "⛵",
+  "title": {
+    "en": "The ghost ship Mary Celeste",
+    "vi": "Con tàu ma Mary Celeste"
+  },
+  "hook": {
+    "en": "In 1872 a ship sailed on across the Atlantic with nobody on board.",
+    "vi": "Năm 1872, một con tàu cứ trôi trên Đại Tây Dương mà không có ai trên tàu."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "TODO",
+      "vi": "TODO"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What was missing when the ship was found?",
+      "vi": "Khi tìm thấy con tàu, người ta thấy thiếu gì?"
+    },
+    "choices": [
+      {
+        "en": "All of its cargo",
+        "vi": "Toàn bộ hàng hóa"
+      },
+      {
+        "en": "Both of its masts",
+        "vi": "Cả hai cột buồm"
+      },
+      {
+        "en": "The lifeboat",
+        "vi": "Chiếc xuồng cứu sinh"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The people had probably left in it. Food, clothes and cargo were still there.",
+      "vi": "Có lẽ mọi người đã xuống xuồng rời tàu. Thức ăn, quần áo và hàng hóa vẫn còn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A long time ago, sailors saw a ship moving strangely on the sea. They called out. No one answered.\n\nThey rowed across and climbed on board. \"Hello?\" The ship was empty! There was plenty of food. Clothes and other things lay in the cabins. Only the little boat was gone, and so were all the people.\n\nIts name was the Mary Celeste. Was it ghosts? No. Something must have frightened the captain, so everyone climbed into the little boat. What was it? Nobody knows for certain, even today.",
+      "explorer": "In December 1872 sailors on the Dei Gratia spotted a ship between the Azores and Portugal. Its sails were only half set and it was wandering about. Two men rowed over and found nobody.\n\nThe Mary Celeste had left New York a month before with ten people: Captain Briggs, his wife, their two-year-old daughter and seven sailors. The cargo, 1,701 barrels of alcohol, was still there. So were food for months and the sailors' belongings. The small boat, the ship's papers and the captain's instruments had gone.\n\nThat looks as if they left in a hurry, but on purpose. Why leave a ship that floats? Perhaps they thought it was sinking, because a pump was out of order. Or perhaps they smelled alcohol fumes and feared an explosion. Then the wind may have carried the ship away from them.\n\nThe people were never found. It is a true mystery, but it needs no ghosts.",
+      "adult": "Most of what people \"know\" about the Mary Celeste never happened. No giant squid attacked it, and no survivor came home to tell the tale. The real story is stranger for being so plain.\n\nThe brigantine left New York for Genoa on 7 November 1872 with ten people and 1,701 barrels of alcohol. On 4 December the Dei Gratia found it between the Azores and Portugal, sailing by itself. The hatches were open, one pump was partly taken apart, there was water in the hold, though not enough to sink it, and the boat was missing. The last note on the log slate was from 25 November.\n\nIn Gibraltar the attorney general, Frederick Solly-Flood, was sure that there had been a crime. The evidence did not support him. The finders received a reward, but a small one, because doubt lingered.\n\nToday two harmless explanations lead the field. In one, a faulty pump or a false measurement made Captain Briggs believe that his ship was sinking. In the other, fumes from leaking barrels frightened him; nine barrels were later found to be empty. In 2006 the chemist Andrea Sella showed with a model that such vapour can flare up violently without scorching anything. In 2026 two chemists in Manchester repeated the test with real alcohol and wood and got a similar result.\n\nThat shows what was possible, not what took place. The ship itself sailed on for twelve more years.",
+      "deep_dive": "A ghost story usually grows by addition, and the Mary Celeste is a fine example.\n\nBegin with what was written down in Gibraltar, where a court questioned the finders from December 1872. The ship was wet and untidy but sound. The sails were partly set and some were damaged. A sounding rod, used to measure water in the hold, lay on deck. The ship's papers and the captain's instruments were missing, while money's worth of cargo and personal belongings had been left. Everything points to people who left deliberately and hoped to come back.\n\nNow the additions. In 1884 a young ship's doctor named Arthur Conan Doyle, later the father of Sherlock Holmes, published a short story in the form of a survivor's report. He changed the name to Marie Celeste, invented passengers and a murderer, and wrote so convincingly that some readers took it for fact. Even his spelling stuck. In 1913 and in the 1920s magazines and books offered new \"survivors\". Their accounts got basic facts wrong, such as names and the number of people on board.\n\nWhat remains are theories that can be tested against the record. Mutiny and piracy fit badly, since valuable things were untouched. An insurance fraud with the Dei Gratia is unlikely too, for that ship left New York eight days later and was slower. A waterspout could have soaked the cabins and confused the readings in the pumps. Alcohol fumes could explain open hatches and sudden fear. Critics reply that an experienced captain would hardly exchange a sound ship for a small boat unless he thought the danger was immediate.\n\nSeveral causes may have come together: rough weather, a doubtful pump, a strange smell. No trace of the boat was ever found, so none of this can be proved.\n\nThe ship's end, by contrast, is well known. In 1885 its last captain ran it onto a reef off Haiti on purpose, to cheat the insurers."
+    },
+    "vi": {
+      "kids": "Ngày xửa ngày xưa, có những thủy thủ thấy một con tàu đi rất lạ trên biển. Họ gọi to. Chẳng ai đáp.\n\nHọ chèo xuồng sang và leo lên tàu. “Có ai không?” Tàu trống không! Thức ăn còn rất nhiều. Quần áo, đồ đạc vẫn nằm trong phòng. Chỉ thiếu chiếc xuồng nhỏ, và tất cả mọi người.\n\nCon tàu ấy tên là Mary Celeste. Có phải ma không? Không đâu. Chắc có điều gì đó làm thuyền trưởng sợ, nên mọi người xuống chiếc xuồng nhỏ. Điều gì vậy? Đến tận hôm nay vẫn chưa ai biết chắc.",
+      "explorer": "Ngày 4 tháng 12 năm 1872, thủy thủ tàu Dei Gratia nhìn thấy một con tàu giữa quần đảo Azores và Bồ Đào Nha. Buồm chỉ giương một phần và tàu đi lang thang. Hai người chèo xuồng sang xem thì không thấy ai.\n\nTàu Mary Celeste rời New York một tháng trước đó với mười người: thuyền trưởng Briggs, vợ ông, con gái hai tuổi và bảy thủy thủ. Hàng hóa gồm 1.701 thùng cồn vẫn còn. Thức ăn đủ dùng nhiều tháng và đồ đạc của thủy thủ cũng còn. Chiếc xuồng nhỏ, giấy tờ của tàu và dụng cụ của thuyền trưởng thì biến mất.\n\nCó vẻ họ đi vội nhưng có chủ ý. Sao lại bỏ một con tàu vẫn nổi? Có thể họ tưởng tàu đang chìm, vì một máy bơm bị hỏng. Hoặc họ ngửi thấy hơi cồn và sợ nổ. Rồi gió có thể đã đẩy con tàu ra xa họ.\n\nKhông ai tìm thấy những người ấy nữa. Đây là một bí ẩn có thật, nhưng chẳng cần đến ma.",
+      "adult": "Phần lớn những gì người ta “biết” về tàu Mary Celeste chưa từng xảy ra. Chẳng có mực khổng lồ nào tấn công, cũng chẳng có ai sống sót trở về kể lại. Chuyện thật lạ lùng chính vì nó quá đỗi bình thường.\n\nCon tàu hai cột buồm rời New York đi Genoa ngày 7 tháng 11 năm 1872, chở mười người và 1.701 thùng cồn. Ngày 4 tháng 12, tàu Dei Gratia gặp nó giữa quần đảo Azores và Bồ Đào Nha, đang tự trôi. Cửa hầm hàng mở, một máy bơm bị tháo dở, trong hầm có nước nhưng chưa đủ làm chìm tàu, còn chiếc xuồng đã biến mất. Dòng ghi cuối cùng trên bảng nhật ký là của ngày 25 tháng 11.\n\nỞ Gibraltar, tổng chưởng lý Frederick Solly-Flood tin chắc đã có án mạng. Bằng chứng không ủng hộ ông. Thủy thủ đoàn Dei Gratia được nhận tiền thưởng, nhưng ít ỏi, vì mối nghi ngờ vẫn còn.\n\nNgày nay có hai cách giải thích đời thường được nhắc đến nhiều nhất. Theo cách thứ nhất, máy bơm trục trặc hoặc một lần đo sai khiến thuyền trưởng Briggs tin rằng tàu đang chìm. Theo cách thứ hai, hơi cồn từ thùng rò rỉ làm ông hoảng sợ; về sau người ta thấy chín thùng đã cạn. Năm 2006, nhà hóa học Andrea Sella dùng mô hình cho thấy hơi như thế có thể bùng lên dữ dội mà không làm cháy sém thứ gì. Năm 2026, hai nhà hóa học ở Manchester thử lại với cồn thật và gỗ, kết quả cũng tương tự.\n\nĐiều đó cho thấy việc gì có thể xảy ra, chứ không phải việc gì đã xảy ra. Còn con tàu thì vẫn chạy thêm mười hai năm nữa.",
+      "deep_dive": "Chuyện ma thường lớn lên nhờ thêm thắt, và Mary Celeste là một ví dụ điển hình.\n\nHãy bắt đầu với những gì được ghi lại ở Gibraltar, nơi tòa án hỏi cung những người tìm thấy tàu từ tháng 12 năm 1872. Tàu ướt và bừa bộn nhưng còn tốt. Buồm giương một phần, vài cánh bị hỏng. Một thanh đo mực nước trong hầm nằm trên boong. Giấy tờ của tàu và dụng cụ của thuyền trưởng bị mất, trong khi hàng hóa đáng tiền và đồ dùng cá nhân thì bỏ lại. Mọi thứ cho thấy họ chủ động rời đi và hy vọng quay lại.\n\nGiờ đến phần thêm thắt. Năm 1884, một bác sĩ tàu biển trẻ tên là Arthur Conan Doyle, sau này là cha đẻ của Sherlock Holmes, đăng một truyện ngắn viết như lời kể của người sống sót. Ông đổi tên tàu thành Marie Celeste, bịa ra hành khách và một kẻ giết người, viết thuyết phục đến mức có độc giả tin là thật. Cả cách viết tên sai của ông cũng được dùng mãi. Năm 1913 và trong thập niên 1920, báo và sách lại đưa ra những “người sống sót” mới. Lời kể của họ sai cả những điều cơ bản như tên người và số người trên tàu.\n\nCòn lại là những giả thuyết có thể đối chiếu với hồ sơ. Nổi loạn và cướp biển không hợp lắm, vì đồ quý vẫn nguyên. Thông đồng với tàu Dei Gratia để lừa bảo hiểm cũng khó xảy ra, vì tàu này rời New York muộn hơn tám ngày và chạy chậm hơn. Vòi rồng có thể đã làm ướt các phòng và khiến số đo ở máy bơm sai lệch. Hơi cồn có thể giải thích cửa hầm mở và nỗi sợ đột ngột. Người phản đối thì nói rằng một thuyền trưởng dày dạn khó lòng đổi con tàu còn tốt lấy chiếc xuồng nhỏ, trừ khi ông nghĩ hiểm họa đã sát bên.\n\nCó thể nhiều nguyên nhân gộp lại: thời tiết xấu, máy bơm đáng ngờ, mùi lạ. Chiếc xuồng không để lại dấu vết nào, nên không thể chứng minh được điều gì.\n\nNgược lại, kết cục của con tàu thì rất rõ. Năm 1885, thuyền trưởng cuối cùng cố ý cho nó đâm vào rạn san hô ngoài khơi Haiti để lừa tiền bảo hiểm."
+    }
+  },
+  "didYouKnow": {
+    "en": "Arthur Conan Doyle, who invented Sherlock Holmes, wrote a made-up story about this ship. Some readers thought it was true.",
+    "vi": "Arthur Conan Doyle, người sáng tạo ra Sherlock Holmes, từng viết một truyện bịa về con tàu này. Có độc giả tưởng là thật."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cargo",
+        "vi": "hàng hóa"
+      },
+      "meaning": {
+        "en": "The things that a ship carries to sell or deliver.",
+        "vi": "Những thứ tàu chở đi để bán hoặc giao."
+      }
+    },
+    {
+      "term": {
+        "en": "logbook",
+        "vi": "nhật ký tàu"
+      },
+      "meaning": {
+        "en": "A book in which sailors write down what happens each day.",
+        "vi": "Cuốn sổ thủy thủ ghi lại những việc xảy ra mỗi ngày."
+      }
+    },
+    {
+      "term": {
+        "en": "theory",
+        "vi": "giả thuyết"
+      },
+      "meaning": {
+        "en": "An idea that tries to explain something and can be tested.",
+        "vi": "Ý tưởng dùng để giải thích điều gì đó và có thể kiểm tra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the sailors find on board?",
+        "vi": "Các thủy thủ thấy gì trên tàu?"
+      },
+      "choices": [
+        {
+          "en": "Plenty of food",
+          "vi": "Rất nhiều thức ăn"
+        },
+        {
+          "en": "A chest of gold",
+          "vi": "Một rương vàng"
+        },
+        {
+          "en": "A sleeping bear",
+          "vi": "Con gấu đang ngủ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Food and clothes were still there. Only the people and the small boat were gone.",
+        "vi": "Thức ăn và quần áo vẫn còn. Chỉ thiếu mọi người và chiếc xuồng nhỏ."
+      }
+    },
+    {
+      "question": {
+        "en": "Who wrote a made-up story about the ship?",
+        "vi": "Ai đã viết truyện bịa về con tàu?"
+      },
+      "choices": [
+        {
+          "en": "The ship's captain",
+          "vi": "Thuyền trưởng của tàu"
+        },
+        {
+          "en": "Arthur Conan Doyle",
+          "vi": "Arthur Conan Doyle"
+        },
+        {
+          "en": "The King of Spain",
+          "vi": "Vua Tây Ban Nha"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He is famous for his detective, Sherlock Holmes.",
+        "vi": "Ông nổi tiếng nhờ thám tử Sherlock Holmes."
+      }
+    }
+  ],
+  "related": [
+    "bermuda-triangle-myths",
+    "how-ships-of-steel-float"
+  ],
+  "sources": [
+    {
+      "title": "Royal Museums Greenwich: The mystery of the Mary Celeste",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste"
+    },
+    {
+      "title": "ExplorersWeb: Exploration mysteries, the Mary Celeste",
+      "url": "https://explorersweb.com/exploration-mysteries-the-mary-celeste/"
+    },
+    {
+      "title": "Marine Insight: Invisible explosion and the Mary Celeste",
+      "url": "https://www.marineinsight.com/invisible-explosion-explains-why-famous-mary-celeste-ghost-ship-crew-jumped-overboard"
+    },
+    {
+      "title": "Wikipedia: Mary Celeste",
+      "url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+    }
+  ]
+}
