@@ -2,7 +2,8 @@ import type { Locale } from "@wonderlab/shared";
 import { useState } from "react";
 import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
-import { UI } from "./copy.ts";
+import { UI, fill } from "./copy.ts";
+import { DEAL } from "./deal.ts";
 import type { Animal, NewPlayer } from "./family.ts";
 import { Bob, PopIn } from "./motion.tsx";
 import { AgePicker, AnimalPicker, NameField } from "./player-form.tsx";
@@ -22,7 +23,7 @@ export function Welcome() {
   if (picked) return <Screen testID="welcome-player" edges={["top", "bottom"]}><NewPlayerForm onDone={(player) => dispatch({ type: "welcome", player })} /></Screen>;
   return (
     <Screen testID="welcome-language" edges={["top", "bottom"]}>
-      <View style={{ alignItems: "center", gap: SPACE.lg, paddingTop: 96, paddingBottom: SPACE.xl }}>
+      <View style={{ alignItems: "center", gap: SPACE.lg, paddingTop: 48, paddingBottom: SPACE.xl }}>
         <Bob>
           <Emoji size={110}>🔭</Emoji>
         </Bob>
@@ -42,6 +43,11 @@ export function Welcome() {
           }}
         />
       ))}
+      <View testID="welcome-deal">
+        <Txt size={14} tone="muted" style={{ textAlign: "center" }}>
+          {fill(t.welcomeDeal, { free: DEAL.free, more: DEAL.more })}
+        </Txt>
+      </View>
     </Screen>
   );
 }
