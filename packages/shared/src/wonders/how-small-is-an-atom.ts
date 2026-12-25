@@ -69,13 +69,12 @@ export const howSmallIsAnAtom = defineWonder({
   together: t("Cut a strip of paper in half, then in half again. How many cuts can you make? You would need about 30 to reach the size of an atom!", "Cắt đôi một dải giấy, rồi lại cắt đôi tiếp. Cả nhà cắt được mấy lần? Phải cắt khoảng 30 lần mới nhỏ bằng một nguyên tử!"),
   sources: [
     { title: "National Nanotechnology Initiative: Just How Small Is Nano?", url: "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano" },
-    { title: "OpenStax Chemistry: Atomic Structure and Symbolism", url: "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism" },
+    { title: "Wikipedia: Atom", url: "https://en.wikipedia.org/wiki/Atom" },
     { title: "University of Utah: Cell Size and Scale", url: "https://learn.genetics.utah.edu/content/cells/scale/" },
-    { title: "OpenStax Microbiology: Types of Microorganisms", url: "https://openstax.org/books/microbiology/pages/1-3-types-of-microorganisms" },
-    { title: "OpenStax Anatomy and Physiology: Erythrocytes", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes" },
-    { title: "OpenStax Chemistry: Formula Mass and the Mole Concept", url: "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept" },
+    { title: "Wikipedia: Virus", url: "https://en.wikipedia.org/wiki/Virus" },
+    { title: "Wikipedia: Red blood cell", url: "https://en.wikipedia.org/wiki/Red_blood_cell" },
+    { title: "NIST: Redefining the Mole", url: "https://www.nist.gov/si-redefinition/redefining-mole" },
     { title: "NIST: Scanning Tunneling Microscope", url: "https://www.nist.gov/pml/scanning-tunneling-microscope" },
-    { title: "OpenStax College Physics: Substructure of the Nucleus", url: "https://openstax.org/books/college-physics-2e/pages/31-3-substructure-of-the-nucleus" },
     { title: "Wikipedia: Atomic nucleus", url: "https://en.wikipedia.org/wiki/Atomic_nucleus" },
   ],
 });
