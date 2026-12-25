@@ -12,14 +12,11 @@
     "vi": "Trong nhà tắm La Mã, sàn nhà có thể nóng đến mức không đi chân trần được."
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC BY 2.0",
-    "sourceUrl": "https://example.org"
+      "en": "Drawing of a Roman bath cut open. A fire burns beside the room. Hot air flows under the floor, between short pillars, and up inside the walls.",
+      "vi": "Tranh vẽ nhà tắm La Mã bị cắt ngang. Lửa cháy bên cạnh phòng. Khí nóng chạy dưới sàn, giữa các cột thấp, rồi bay lên trong tường."
+    }
   },
   "guess": {
     "question": {
