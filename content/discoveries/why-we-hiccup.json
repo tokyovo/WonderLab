@@ -1,0 +1,184 @@
+{
+  "slug": "why-we-hiccup",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "😮",
+  "title": {
+    "en": "Why we hiccup",
+    "vi": "Vì sao ta bị nấc?"
+  },
+  "hook": {
+    "en": "A tiny door slams in your throat, and out comes a hic.",
+    "vi": "Một cánh cửa tí hon trong cổ họng đóng sập lại, thế là “hức”!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child with the lungs and the red diaphragm muscle showing. A close-up shows the vocal cords closing across the windpipe.",
+      "vi": "Hình vẽ một bạn nhỏ, nhìn thấy hai lá phổi và cơ hoành màu đỏ bên dưới. Ô phóng to cho thấy hai dây thanh khép lại, chặn ngang đường thở."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What makes the “hic” sound?",
+      "vi": "Tiếng “hức” khi nấc từ đâu mà ra?"
+    },
+    "choices": [
+      {
+        "en": "A bubble popping in your tummy",
+        "vi": "Một bong bóng khí vỡ trong bụng"
+      },
+      {
+        "en": "Your heart skipping a beat",
+        "vi": "Tim lỡ mất một nhịp"
+      },
+      {
+        "en": "A gap in your throat snapping shut",
+        "vi": "Một khe nhỏ trong cổ họng đóng sập lại"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Air rushes in, then your vocal cords close with a snap. That sudden stop is the sound.",
+      "vi": "Không khí vừa ùa vào thì hai dây thanh khép lại đánh “sập”. Cú chặn đột ngột ấy tạo ra tiếng nấc."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Under your lungs is a big muscle called the diaphragm. It pulls down, and air comes in. It rests, and air goes out.\n\nSometimes it jumps without asking you. Air rushes in fast. Then a tiny gap in your throat snaps shut. Hic!\n\nNew babies hiccup the most. Babies even hiccup before they are born! Most hiccups go away by themselves in a few minutes. Why do we have them? Nobody knows for sure.",
+      "explorer": "Take a slow breath. A dome of muscle under your lungs, the diaphragm, just pulled itself flat and made room for air. It does this all day without any orders from you.\n\nIn a hiccup, the diaphragm gives a sudden, strong jerk. Air shoots in. About 35 thousandths of a second later, your vocal cords shut and block the way. The air has nowhere to go, and you hear “hic”.\n\nEating too fast, eating too much or having fizzy drinks can set hiccups off. So can feeling excited. Often there is no reason you can spot.\n\nA sneeze clears your nose and a cough clears your throat. What does a hiccup clear? That is the puzzle. Newborn babies hiccup far more than grown-ups, so some scientists suspect that the answer has to do with babies.",
+      "adult": "A hiccup is a reflex, an action the nervous system runs without asking you. Something bothers the stomach, the food pipe or the underside of the diaphragm. Nerves carry the signal to the brainstem, and an order comes back: breathe in, hard. The diaphragm jerks, and around 35 milliseconds later the vocal cords close. That abrupt stop is the “hic”.\n\nCommon triggers are a big or hurried meal, fizzy drinks, alcohol, spicy food and excitement. Most bouts end by themselves within minutes. Holding your breath or sipping cold water are popular cures, but there is no proof that they work for everyone. Hiccups that last more than two days are a reason to see a doctor.\n\nThe harder question is what hiccups are for. One idea says they are a leftover from distant ancestors that breathed with gills. Another says they help milk-drinking babies bring up swallowed air, which leaves more room for milk. A third looks at the brain: each hiccup in a newborn sends the brain a signal about the breathing muscles, so hiccups might help it learn. None of these ideas has been proven, and more than one could be partly true.",
+      "deep_dive": "Measured closely, a hiccup is very orderly. The breathing-in muscles, above all the diaphragm, contract much harder than in a normal breath. Roughly 35 milliseconds later the glottis, the opening between the vocal cords, closes. A bout usually runs at 4 to 60 hiccups a minute, at a steady pace for each person. Often only the left half of the diaphragm takes part.\n\nThe wiring is a reflex arc. Signals from the lower food pipe, the stomach and the diaphragm travel along several nerves, including the vagus and the phrenic nerve, to the medulla in the brainstem. The control centre there seems to be separate from the one that sets normal breathing. Raising the carbon dioxide level in the blood damps hiccups down.\n\nThree explanations compete. In 2003 a team pointed out that gill breathing in animals such as tadpoles also closes the glottis while breathing in, and is also held back by carbon dioxide. Hiccups could be that old programme, still stored in our nerves. In 2012 the doctor Daniel Howes doubted that hiccups are only a leftover. A strong pull against a closed throat makes the pressure in the chest drop. That could draw an air bubble up out of a baby's stomach. He wrote plainly that there was no proof yet.\n\nIn 2019 researchers in London recorded brain waves from 13 newborns with hiccups, some of them born early. Each jerk of the diaphragm set off a series of three brain waves. The brain was clearly receiving news from the breathing muscles. Whether that helps babies learn to control their breath is a reasonable guess, not a result.\n\nSo we know how a hiccup happens, step by step. We still do not know why evolution kept it."
+    },
+    "vi": {
+      "kids": "Ngay dưới hai lá phổi có một cơ rất to, tên là cơ hoành. Cơ hoành kéo xuống thì không khí đi vào. Cơ hoành nghỉ thì không khí đi ra.\n\nThỉnh thoảng, cơ hoành tự nhiên giật một cái mà chẳng hỏi bạn. Không khí ùa vào thật nhanh. Rồi một khe nhỏ trong cổ họng đóng sập lại. Hức!\n\nEm bé mới sinh hay nấc nhất. Lúc còn trong bụng mẹ, em bé cũng đã biết nấc rồi! Thường thì chỉ vài phút là hết nấc. Vậy ta nấc để làm gì? Chưa ai biết chắc cả.",
+      "explorer": "Bạn hãy hít vào thật chậm. Một cơ hình vòm nằm dưới phổi, gọi là cơ hoành, vừa kéo phẳng ra để nhường chỗ cho không khí. Cả ngày nó cứ làm việc như thế, không cần bạn ra lệnh.\n\nKhi bạn nấc, cơ hoành bỗng giật rất mạnh. Không khí lao vào. Chỉ khoảng 35 phần nghìn giây sau, hai dây thanh trong cổ họng khép lại, chặn mất đường đi. Luồng khí bị chặn đột ngột, và ta nghe thấy tiếng “hức”.\n\nĂn quá nhanh, ăn quá no hay uống nước có ga đều dễ gây nấc. Vui quá, hồi hộp quá cũng có thể nấc. Nhiều khi chẳng tìm ra lý do nào.\n\nHắt hơi giúp làm sạch mũi, ho giúp làm sạch cổ họng. Còn nấc thì giúp gì? Đó mới là câu đố. Trẻ sơ sinh nấc nhiều hơn người lớn rất nhiều, nên một số nhà khoa học ngờ rằng lời giải nằm ở các em bé.",
+      "adult": "Nấc là một phản xạ, tức là việc hệ thần kinh tự làm mà không cần ta quyết định. Khi dạ dày, thực quản hoặc mặt dưới cơ hoành bị kích thích, dây thần kinh báo tin về thân não. Lệnh trả lời là: hít vào thật mạnh. Cơ hoành co giật, và khoảng 35 mili giây sau, hai dây thanh khép lại. Luồng khí bị chặn đứng, tạo thành tiếng nấc.\n\nNhững nguyên nhân hay gặp là ăn no, ăn vội, uống nước có ga hoặc rượu bia, ăn cay, hay xúc động mạnh. Phần lớn các cơn nấc tự hết sau vài phút. Nín thở hoặc nhấp từng ngụm nước lạnh là những mẹo quen thuộc, nhưng chưa có bằng chứng là ai làm cũng hết. Nếu nấc kéo dài hơn hai ngày thì nên đi khám.\n\nCâu hỏi khó hơn là: nấc để làm gì? Có ý kiến cho rằng đó là dấu vết từ những tổ tiên xa xưa từng thở bằng mang. Ý kiến khác cho rằng nấc giúp em bé bú sữa đẩy bớt không khí đã nuốt vào, để bụng còn chỗ chứa sữa. Ý kiến thứ ba nhìn vào bộ não: mỗi cái nấc của trẻ sơ sinh gửi về não một tín hiệu từ các cơ hô hấp, nên có thể não nhờ đó mà học dần. Chưa ý kiến nào được chứng minh, và biết đâu mỗi ý đúng một phần.",
+      "deep_dive": "Nếu đo kỹ, một cái nấc diễn ra rất có trật tự. Các cơ hít vào, chủ yếu là cơ hoành, co mạnh hơn nhiều so với lúc thở bình thường. Khoảng 35 mili giây sau, thanh môn, tức khe hở giữa hai dây thanh, đóng lại. Mỗi phút thường có từ 4 đến 60 cái nấc, và ở mỗi người thì nhịp nấc khá đều. Nhiều khi chỉ nửa bên trái của cơ hoành tham gia.\n\nĐường đi của tín hiệu là một cung phản xạ. Từ đoạn dưới thực quản, dạ dày và cơ hoành, tín hiệu theo nhiều dây thần kinh, trong đó có dây phế vị và dây thần kinh hoành, chạy về hành não. Trung tâm điều khiển nấc ở đây dường như tách riêng với trung tâm giữ nhịp thở thường ngày. Khi lượng carbon dioxide trong máu tăng lên, cơn nấc dịu đi.\n\nHiện có ba cách giải thích. Năm 2003, một nhóm nhà khoa học chỉ ra rằng khi nòng nọc thở bằng mang, thanh môn của chúng cũng đóng lại lúc hít vào, và nhịp thở ấy cũng bị carbon dioxide kìm lại. Có thể nấc chính là chương trình cổ xưa đó, vẫn còn lưu trong hệ thần kinh của ta. Năm 2012, bác sĩ Daniel Howes không tin nấc chỉ là tàn tích. Hít thật mạnh trong khi cổ họng đóng kín sẽ làm áp suất trong lồng ngực giảm hẳn. Nhờ vậy, bóng khí trong dạ dày em bé có thể bị hút lên và thoát ra ngoài. Chính ông cũng viết rõ rằng chưa có bằng chứng.\n\nNăm 2019, các nhà nghiên cứu ở London ghi sóng não của 13 trẻ sơ sinh đang nấc, trong đó có bé sinh non. Mỗi lần cơ hoành giật, trên não xuất hiện một chuỗi ba đợt sóng. Rõ ràng não có nhận được tin từ các cơ hô hấp. Còn chuyện tin ấy giúp bé học cách điều khiển hơi thở thì mới là một phỏng đoán hợp lý, chưa phải kết quả.\n\nVậy là ta biết khá rõ nấc xảy ra như thế nào, từng bước một. Nhưng vì sao quá trình tiến hóa giữ nó lại thì vẫn chưa ai trả lời được."
+    }
+  },
+  "didYouKnow": {
+    "en": "An American farmer named Charles Osborne began to hiccup in 1922 while he was weighing a pig. He did not stop until 1990. That is the longest attack of hiccups on record: about 68 years!",
+    "vi": "Năm 1922, một bác nông dân Mỹ tên là Charles Osborne bắt đầu nấc khi đang cân một con lợn. Mãi đến năm 1990 bác mới hết. Đó là cơn nấc dài nhất từng được ghi nhận: khoảng 68 năm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "diaphragm",
+        "vi": "cơ hoành"
+      },
+      "meaning": {
+        "en": "The dome-shaped muscle under your lungs that does most of the work of breathing.",
+        "vi": "Cơ hình vòm nằm dưới phổi, làm phần lớn công việc khi ta thở."
+      }
+    },
+    {
+      "term": {
+        "en": "vocal cords",
+        "vi": "dây thanh"
+      },
+      "meaning": {
+        "en": "Two folds in your throat. They close in a hiccup, and they make your voice.",
+        "vi": "Hai nếp nhỏ trong cổ họng. Chúng khép lại khi ta nấc, và rung lên khi ta nói."
+      }
+    },
+    {
+      "term": {
+        "en": "reflex",
+        "vi": "phản xạ"
+      },
+      "meaning": {
+        "en": "Something your body does by itself, before you can decide.",
+        "vi": "Việc cơ thể tự làm ngay, ta chưa kịp quyết định."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which part of the body jumps first in a hiccup?",
+        "vi": "Khi ta nấc, bộ phận nào giật trước tiên?"
+      },
+      "choices": [
+        {
+          "en": "The tongue",
+          "vi": "Cái lưỡi"
+        },
+        {
+          "en": "The diaphragm",
+          "vi": "Cơ hoành"
+        },
+        {
+          "en": "The heart",
+          "vi": "Trái tim"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The diaphragm jerks down and pulls air in. Then the throat snaps shut.",
+        "vi": "Cơ hoành giật xuống, kéo không khí vào. Sau đó khe trong cổ họng mới đóng lại."
+      }
+    },
+    {
+      "question": {
+        "en": "Who hiccups the most?",
+        "vi": "Ai hay nấc nhất?"
+      },
+      "choices": [
+        {
+          "en": "New babies",
+          "vi": "Em bé mới sinh"
+        },
+        {
+          "en": "Teenagers who play sport",
+          "vi": "Các anh chị tuổi teen chơi thể thao"
+        },
+        {
+          "en": "Very old people",
+          "vi": "Các cụ già"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Newborns hiccup more than anyone, and babies start before they are born.",
+        "vi": "Trẻ sơ sinh nấc nhiều hơn tất cả mọi người, và đã nấc từ khi còn trong bụng mẹ."
+      }
+    }
+  ],
+  "related": [
+    "why-you-yawn",
+    "why-you-sneeze",
+    "why-we-blush",
+    "how-your-stomach-digests"
+  ],
+  "sources": [
+    {
+      "title": "MedlinePlus: Hiccups",
+      "url": "https://medlineplus.gov/hiccups.html"
+    },
+    {
+      "title": "MedlinePlus: Diaphragm and lungs",
+      "url": "https://medlineplus.gov/ency/imagepages/19380.htm"
+    },
+    {
+      "title": "BioEssays, 2012: Hiccups: A new explanation for the mysterious reflex",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3504071/"
+    },
+    {
+      "title": "BioEssays, 2003: A phylogenetic hypothesis for the origin of hiccough",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12539245/"
+    },
+    {
+      "title": "Clinical Neurophysiology, 2019: Event-related potentials following contraction of respiratory muscles in infants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6907098/"
+    },
+    {
+      "title": "NHS: Hiccups",
+      "url": "https://www.nhs.uk/conditions/hiccups/"
+    },
+    {
+      "title": "Guinness World Records: Longest attack of hiccups",
+      "url": "https://www.guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups"
+    }
+  ]
+}
