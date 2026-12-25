@@ -1,0 +1,179 @@
+{
+  "slug": "why-ice-circles-spin",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🧊",
+  "title": {
+    "en": "Why ice circles spin",
+    "vi": "Vì sao đĩa băng tự xoay?"
+  },
+  "hook": {
+    "en": "A perfect circle of ice turns slowly in a river, with nobody pushing it.",
+    "vi": "Một đĩa băng tròn vành vạnh từ từ xoay trên sông, chẳng ai đẩy cả."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a river seen from above, with a big round plate of ice. Yellow arrows show it turning. A small person watches from the snowy bank.",
+      "vi": "Hình vẽ dòng sông nhìn từ trên cao, giữa sông có đĩa băng tròn rất to. Mũi tên vàng chỉ chiều xoay. Một người nhỏ xíu đứng xem trên bờ tuyết."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How does a river make ice so perfectly round?",
+      "vi": "Dòng sông làm cách nào để băng tròn xoe như thế?"
+    },
+    "choices": [
+      {
+        "en": "Hungry fish nibble the edges",
+        "vi": "Đàn cá rỉa quanh mép băng"
+      },
+      {
+        "en": "People cut it with a saw",
+        "vi": "Có người lấy cưa cắt"
+      },
+      {
+        "en": "It turns and rubs its edges",
+        "vi": "Băng vừa xoay vừa cọ mép"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "As the ice turns, it bumps and rubs against the ice around it. The corners wear away.",
+      "vi": "Khi xoay, đĩa băng va và cọ vào băng xung quanh. Các góc cạnh mòn dần đi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at the cold river! A huge, round plate of ice is lying on the water. And it is turning, very slowly!\n\nThe river makes it. Moving water swirls, like water in a bath when you stir it. The swirl turns a piece of ice round and round. The ice rubs against other ice until its corners are gone. Now it is a circle!\n\nSome ice circles are wider than a football pitch is long.\n\nIce on a river can break. Only ever look at it from the bank.",
+      "explorer": "In January 2019 a giant disc of ice appeared in a river in the town of Westbrook, in the USA. It was about 90 metres wide and it turned slowly, like a record on a player. News of it went round the world.\n\nIce circles are rare. They form in cold places where a river flows slowly. In a bend, the water often turns in a lazy swirl. If a piece of ice gets caught there, it turns as well. It scrapes along the ice beside it, and bit by bit its edge becomes round.\n\nBut there is a puzzle. In a laboratory, small ice discs began to turn even in a tank of still water! As the ice melts, it cools the water below. Cold water at about 4 degrees is heavy, so it sinks, and while sinking it can start to swirl. The swirl drags the ice along.\n\nNever step onto river ice, however solid it looks.",
+      "adult": "A spinning ice circle looks like the work of a prankster, yet people have been reporting them for more than a century. An American magazine described a slowly turning disc on a river in 1895. Some are only a few metres wide. The one that made Westbrook, Maine, famous in 2019 measured about 90 metres, and in 2021 a disc of roughly 200 metres was confirmed on a river in northern Canada.\n\nThe usual story starts with the river. Where the current slows in a bend, an eddy forms, and floating ice gets caught in it. As it turns, the ice grinds against its surroundings until the edge is round.\n\nIn 2016 physicists in Liège, Belgium, added a twist. They floated discs of ice, 8.5 centimetres across, in a tank of still water. The discs turned anyway, and faster in warmer water. The reason lies in an odd habit of water: it is heaviest at about 4 degrees. Melting ice cools the water beneath it to that temperature, the cooled water sinks, and the sinking water twists into a whirl that pulls the disc along.\n\nDoes this explain the giants? Not by itself. A physicist in Maine pointed out that the river there was too cold for the effect, so the current was probably doing the work. River ice is dangerous even when it looks thick, so these wonders are best enjoyed from the shore.",
+      "deep_dive": "Two questions hide in an ice circle: why is it round, and why does it turn?\n\nRoundness is the less studied of the two. One view is that a sheet breaks loose in a bend, is twisted by water moving faster on one side than on the other, and is ground into a circle. Another is that soft, slushy ice collects in a slow eddy and freezes into a growing plate. The Belgian team wrote that the details of how discs form had still to be discovered.\n\nTurning has been measured. Reported discs between 1 and 100 metres wide mostly turn at about one degree a second, or one full turn in six or seven minutes, whatever their size. That is odd. If eddies alone drove them, small discs ought to spin faster than big ones.\n\nSo the team in Liège removed the river. They put a small nickel bead in each disc and used a magnet to hold it in place without stopping it from turning. In still water the discs rotated, slowly in cool water and faster in warm. Tracer particles showed a plume sinking from the ice at about a centimetre a second and curling into a vortex half as wide as the disc. In water only 3 centimetres deep, where no proper plume could form, the disc stayed still.\n\nThat looked like a complete answer until another group repeated the test, publishing in 2023. Their discs were unpredictable. Some never moved, others went clockwise or anticlockwise, and on average they turned less than half as fast. Chilled plastic discs, which cannot melt, turned too, only more slowly. The authors concluded that tiny leftover movements in the \"still\" water start the rotation, and that the sinking meltwater then makes it stronger.\n\nWhat about a real river? The Liège team wrote that there the current is enough to make a disc turn. In Maine, a physicist judged the water too cold for the melting effect and pointed to the river flowing past. So the elegant laboratory swirl is real, but it may not be what drives the giants."
+    },
+    "vi": {
+      "kids": "Nhìn dòng sông lạnh kìa! Một chiếc đĩa băng tròn, to khổng lồ, nằm trên mặt nước. Mà nó đang xoay, thật chậm!\n\nChính dòng sông làm ra nó đấy. Nước chảy tạo thành vòng xoáy, giống như khi bạn khuấy nước trong chậu. Vòng xoáy làm mảng băng quay tròn. Băng cọ vào băng bên cạnh, cọ mãi cho đến khi hết góc cạnh. Thế là thành hình tròn!\n\nCó đĩa băng còn rộng hơn cả chiều dài sân bóng đá.\n\nBăng trên sông có thể vỡ. Bạn chỉ nên đứng trên bờ mà ngắm thôi nhé.",
+      "explorer": "Tháng 1 năm 2019, một đĩa băng khổng lồ xuất hiện trên con sông ở thị trấn Westbrook, nước Mỹ. Nó rộng khoảng 90 mét và chầm chậm xoay như chiếc đĩa hát. Tin về nó lan đi khắp thế giới.\n\nĐĩa băng là hiện tượng hiếm. Nó hình thành ở xứ lạnh, nơi sông chảy chậm. Ở khúc cong, nước thường xoáy lững lờ. Mảng băng nào mắc vào đó cũng xoay theo. Nó cọ mãi vào lớp băng bên cạnh, nên từng chút một, mép băng trở nên nhẵn và tròn.\n\nNhưng có một điều khó hiểu. Trong phòng thí nghiệm, những đĩa băng nhỏ vẫn tự xoay dù nước trong bể đứng yên! Khi tan, băng làm lớp nước bên dưới lạnh đi. Nước ở khoảng 4 độ C thì nặng nhất nên chìm xuống, và trong lúc chìm nó có thể xoáy lại. Vòng xoáy kéo đĩa băng quay theo.\n\nĐừng bao giờ bước lên băng trên sông, dù trông nó rất chắc.",
+      "adult": "Một đĩa băng tự xoay trông cứ như trò đùa của ai đó, vậy mà người ta đã ghi nhận hiện tượng này hơn một thế kỷ. Năm 1895, một tạp chí Mỹ đã tả chiếc đĩa quay chậm trên một dòng sông. Có chiếc chỉ rộng vài mét. Chiếc đĩa làm thị trấn Westbrook ở bang Maine nổi tiếng năm 2019 rộng khoảng 90 mét, còn năm 2021, người ta xác nhận một chiếc rộng chừng 200 mét trên một con sông ở miền bắc Canada.\n\nCách giải thích quen thuộc bắt đầu từ dòng sông. Ở khúc cong nước chảy chậm lại, một vòng xoáy hình thành và giữ lấy mảng băng trôi. Vừa xoay, băng vừa mài vào xung quanh cho đến khi mép tròn đều.\n\nNăm 2016, các nhà vật lý ở Liège, nước Bỉ, phát hiện thêm một điều thú vị. Họ thả những đĩa băng rộng 8,5 xentimét vào bể nước đứng yên. Đĩa vẫn xoay, và nước càng ấm thì xoay càng nhanh. Lý do nằm ở một tính chất lạ của nước: nước nặng nhất ở khoảng 4 độ C. Băng tan làm lớp nước bên dưới lạnh tới nhiệt độ ấy, nước lạnh chìm xuống, rồi cuộn lại thành vòng xoáy kéo đĩa băng quay theo.\n\nVậy điều này có giải thích được những chiếc đĩa khổng lồ không? Chỉ riêng nó thì chưa đủ. Một nhà vật lý ở Maine chỉ ra rằng nước sông ở đó quá lạnh để có hiệu ứng này, nên nhiều khả năng chính dòng chảy đã đẩy đĩa băng. Băng trên sông rất nguy hiểm dù trông dày, vì vậy cứ đứng trên bờ mà ngắm là tốt nhất.",
+      "deep_dive": "Trong một đĩa băng có hai câu hỏi: vì sao nó tròn, và vì sao nó xoay?\n\nChuyện tròn ít được nghiên cứu hơn. Có ý kiến cho rằng một mảng băng vỡ ra ở khúc sông cong, bị vặn đi vì nước ở một bên chảy nhanh hơn bên kia, rồi được mài dần thành hình tròn. Ý kiến khác cho rằng băng vụn mềm xốp tụ lại trong một vòng xoáy chậm và đông thành chiếc đĩa lớn dần. Chính nhóm nghiên cứu ở Bỉ cũng viết rằng quá trình hình thành đĩa băng vẫn chưa được hiểu rõ.\n\nChuyện xoay thì đã có số đo. Những chiếc đĩa được ghi nhận, rộng từ 1 đến 100 mét, phần lớn quay khoảng một độ mỗi giây, tức sáu đến bảy phút mới hết một vòng, bất kể to hay nhỏ. Điều này khá lạ. Nếu chỉ có xoáy nước đẩy thì đĩa nhỏ phải quay nhanh hơn đĩa lớn.\n\nVì thế nhóm ở Liège thử bỏ hẳn dòng sông đi. Họ gắn một viên bi niken nhỏ vào mỗi đĩa và dùng nam châm giữ đĩa ở một chỗ mà vẫn cho nó xoay. Trong nước đứng yên, đĩa vẫn quay, chậm khi nước mát và nhanh hơn khi nước ấm. Các hạt đánh dấu cho thấy một luồng nước chìm từ đĩa băng xuống với tốc độ khoảng một xentimét mỗi giây và cuộn thành vòng xoáy rộng bằng nửa chiếc đĩa. Khi nước chỉ sâu 3 xentimét, luồng nước chìm không hình thành được thì đĩa nằm im.\n\nTưởng như thế là đã đủ, cho đến khi một nhóm khác làm lại thí nghiệm và công bố năm 2023. Đĩa băng của họ rất khó đoán. Có chiếc không hề nhúc nhích, có chiếc quay theo chiều kim đồng hồ, có chiếc quay ngược lại, và trung bình chậm hơn một nửa so với kết quả cũ. Những chiếc đĩa nhựa ướp lạnh, vốn không thể tan, cũng quay, chỉ là chậm hơn. Nhóm này kết luận rằng những chuyển động rất nhỏ còn sót lại trong bể nước “đứng yên” đã khởi động vòng quay, rồi dòng nước tan chìm xuống làm nó mạnh thêm.\n\nCòn ngoài sông thật thì sao? Nhóm ở Liège viết rằng ở đó, dòng chảy đã đủ làm đĩa băng quay. Ở Maine, một nhà vật lý cho rằng nước sông quá lạnh để băng tan tạo ra vòng xoáy, và chính dòng nước chảy qua mới là nguyên nhân. Vậy vòng xoáy đẹp mắt trong phòng thí nghiệm là có thật, nhưng chưa chắc nó đã làm quay những chiếc đĩa khổng lồ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Water is heaviest at about 4 degrees, just before it gets cold enough to freeze. In a lab, that heavy water sank under a small ice disc and helped it to turn.",
+    "vi": "Nước nặng nhất ở khoảng 4 độ C, trước khi đủ lạnh để đóng băng. Trong phòng thí nghiệm, lớp nước nặng ấy chìm xuống dưới một đĩa băng nhỏ và giúp nó xoay."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "eddy",
+        "vi": "vòng xoáy"
+      },
+      "meaning": {
+        "en": "Water that turns in a slow circle beside the main flow of a river.",
+        "vi": "Chỗ nước xoay tròn chầm chậm bên cạnh dòng chảy chính."
+      }
+    },
+    {
+      "term": {
+        "en": "dense",
+        "vi": "khối lượng riêng lớn"
+      },
+      "meaning": {
+        "en": "Heavy for its size. Denser water sinks below lighter water.",
+        "vi": "Nặng so với kích thước của nó. Nước như vậy sẽ chìm xuống dưới nước nhẹ hơn."
+      }
+    },
+    {
+      "term": {
+        "en": "current",
+        "vi": "dòng chảy"
+      },
+      "meaning": {
+        "en": "Water moving along in one direction.",
+        "vi": "Nước chuyển động theo một hướng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes the ice turn in a river?",
+        "vi": "Trên sông, thứ gì làm đĩa băng xoay?"
+      },
+      "choices": [
+        {
+          "en": "Swirling water",
+          "vi": "Nước xoáy"
+        },
+        {
+          "en": "A hidden motor",
+          "vi": "Một động cơ giấu kín"
+        },
+        {
+          "en": "Swimming ducks",
+          "vi": "Đàn vịt bơi quanh"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Moving water swirls, and the swirl carries the ice round with it.",
+        "vi": "Nước chảy tạo thành vòng xoáy, và vòng xoáy kéo băng quay theo."
+      }
+    },
+    {
+      "question": {
+        "en": "Where is the safe place to enjoy an ice circle?",
+        "vi": "Ngắm đĩa băng ở đâu thì an toàn?"
+      },
+      "choices": [
+        {
+          "en": "Standing in the middle of it",
+          "vi": "Đứng giữa đĩa băng"
+        },
+        {
+          "en": "On the bank of the river",
+          "vi": "Trên bờ sông"
+        },
+        {
+          "en": "In the cold water beside it",
+          "vi": "Dưới nước lạnh bên cạnh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Ice on a river can break, even when it looks strong.",
+        "vi": "Băng trên sông có thể vỡ, dù trông rất chắc."
+      }
+    }
+  ],
+  "related": [
+    "why-ice-floats",
+    "how-stones-sail-across-the-desert",
+    "what-makes-a-brocken-spectre"
+  ],
+  "sources": [
+    {
+      "title": "National Geographic: Maine ice disk explained",
+      "url": "https://www.nationalgeographic.com/environment/article/maine-ice-disk-frozen-river-explained"
+    },
+    {
+      "title": "University of Liège: Rotation of melting ice disks due to melt fluid flow",
+      "url": "https://orbi.uliege.be/handle/2268/195696"
+    },
+    {
+      "title": "arXiv: Rotation of a melting ice at the surface of a pool",
+      "url": "https://arxiv.org/abs/1510.06505"
+    },
+    {
+      "title": "Environmental Fluid Mechanics, 2023: On the rotation of melting ice disks",
+      "url": "https://link.springer.com/article/10.1007/s10652-023-09912-6"
+    },
+    {
+      "title": "ScienceAlert: Why these massive ice discs start spinning",
+      "url": "https://www.sciencealert.com/physicists-have-finally-figured-out-why-these-massive-ice-discs-suddenly-start-spinning"
+    },
+    {
+      "title": "Wikipedia: Ice disc",
+      "url": "https://en.wikipedia.org/wiki/Ice_disc"
+    }
+  ]
+}
