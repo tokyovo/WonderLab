@@ -21,6 +21,18 @@ it at a local Worker from the Android emulator, set:
 EXPO_PUBLIC_API_BASE_URL=http://10.0.2.2:8787/api pnpm --filter @wonderlab/mobile start
 ```
 
+"Report a mistake" in Settings opens the phone's mail app with a letter to
+`EXPO_PUBLIC_REPORT_EMAIL`. No address is set, so the button is hidden. It
+stays hidden if the value is not one plain address. Anyone with the app can
+read the address, so use one you are happy to make public. To turn the button
+on, set it where the bundle is built. For the GitHub Actions build, that is
+`env` in `.github/workflows/mobile-android-build.yml`, next to
+`EXPO_PUBLIC_API_BASE_URL`. To try it on your own machine, run:
+
+```sh
+EXPO_PUBLIC_REPORT_EMAIL=facts@example.com pnpm --filter @wonderlab/mobile start
+```
+
 ## Offline
 
 Lists, search, Today's Wonder, wonders and articles all come from the catalog
@@ -51,6 +63,15 @@ old key in place.
 stars, reviews and curiosity days, and `src/paths.ts` lists the learning
 paths. Settings, Plus and web links open only after the sum in
 `src/grown-up.ts`.
+
+## Review reminder
+
+`src/reminder.ts` decides the days: at most one reminder a day at 17:00, only
+when a review is due, and none after three until the app is opened again.
+`modules/reminder` is a local Expo module that sets the alarm and shows the
+message. It uses only Android's own classes, because `expo-notifications`
+brings Firebase with it. To see what is planned on a connected phone, run
+`adb shell dumpsys alarm | grep -A3 wonderlab.REMIND`.
 
 ## Assets
 
