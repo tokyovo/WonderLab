@@ -128,7 +128,8 @@ tags:
       id: "mission-2-done"
     timeout: 20000
 - tapOn:
-    id: "visit-back"
+    id: "play-next"
+    retryTapIfNoChange: false
 - extendedWaitUntil:
     visible:
       id: "prove-think"

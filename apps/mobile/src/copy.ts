@@ -475,7 +475,7 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     answerWrong: "Chưa đúng rồi.",
     answerRetry: "Thử lại câu này nhé",
     answerThink: "Chưa phải rồi. Bạn thử nghĩ lại xem nhé!",
-    answerMissed: "chưa phải câu này",
+    answerMissed: "chưa đúng",
     lookInLab: "Xem lại thí nghiệm",
     backToQuestion: "Quay lại câu hỏi",
     rewardTitle: "Huy hiệu mới!",

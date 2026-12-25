@@ -74,8 +74,9 @@ export function Player({ wonder: original }: { wonder: Wonder }) {
       {attempt.step === "play" || attempt.step === "visit" ? (
         <>
           <LabScreen wonder={wonder} world={world} missions={attempt.missions} narration={narration} onMission={onMission} onNext={onNext} onHint={setHint} />
-          {/* The lab's own way on waits for a star. The question never does. */}
-          {attempt.step === "visit" ? (
+          {/* With a star the lab's own button leads back to the question. Only
+              without one is it shut, so only then does this row take height. */}
+          {attempt.step === "visit" && won === 0 ? (
             <Button testID="visit-back" variant="pill" label={`‹ ${t.backToQuestion}`} accessibilityLabel={t.backToQuestion} onPress={onNext} style={{ alignSelf: "center", marginBottom: SPACE.sm }} />
           ) : null}
         </>
