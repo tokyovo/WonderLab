@@ -1,0 +1,183 @@
+{
+  "slug": "how-jellyfish-live-without-brains",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🪼",
+  "title": {
+    "en": "Jellyfish: No Brain, No Problem",
+    "vi": "Sứa không có não vẫn sống khỏe"
+  },
+  "hook": {
+    "en": "No brain, no heart, no bones. So how does a jellyfish know what to do?",
+    "vi": "Không não, không tim, không xương. Vậy sao con sứa biết phải làm gì?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A see-through moon jellyfish floating in green water",
+      "vi": "Một con sứa trong suốt trôi trong làn nước xanh lục"
+    },
+    "credit": "Falk Viczian Solarboot-Projekte gGmbH",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/449175653"
+  },
+  "guess": {
+    "question": {
+      "en": "A tiny box jellyfish has no brain. Can it still learn something new?",
+      "vi": "Một con sứa hộp bé tí không có não. Nó có học được điều mới không?"
+    },
+    "choices": [
+      {
+        "en": "No, it does the same thing forever",
+        "vi": "Không, nó cứ làm mãi một việc"
+      },
+      {
+        "en": "Yes, but only with help from fish",
+        "vi": "Có, nhưng phải nhờ cá giúp"
+      },
+      {
+        "en": "Yes, it learns from bumping into things",
+        "vi": "Có, nó học được từ những lần va chạm"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "In a lab, the jellyfish bumped into a wall three to five times. After that they began to turn away in time.",
+      "vi": "Trong phòng thí nghiệm, sứa va vào thành bể ba đến năm lần. Sau đó chúng bắt đầu biết quay đi kịp lúc."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A jellyfish has no brain, no heart and no bones. Most of its body is water! But it can swim, catch food and move away from danger.\n\nHow? Thin nerves are spread all through its body, like a net. When food touches one side, the nerves there wake up. That side folds in and brings the food to the mouth.\n\nSome jellyfish can even learn. After bumping into something a few times, they get better at turning away.",
+      "explorer": "Jellyfish have lived in the sea for more than 500 million years, and they have done it without a brain. They have no heart or blood either. About 95 percent of the body is water.\n\nWhat they do have is a nerve net, a web of nerve cells spread through the body. Your nerves report to one control center. In a jellyfish, each part can sense things and react by itself.\n\nScientists watched this happen in a see-through jellyfish only one centimeter wide. They made its nerve cells glow when they were working. When a shrimp touched the edge, only one part lit up, shaped like a slice of pizza. Then that slice folded over to carry the shrimp to the mouth.\n\nJellyfish may even sleep. One kind that lies upside down on the sea floor slows down at night. If scientists keep it awake, it rests more the next day.",
+      "adult": "It is easy to think of a brain as something every animal needs. Jellyfish suggest otherwise. They have been around for over 500 million years with no brain, no heart and no blood, in bodies that are about 95 percent water.\n\nInstead of a control center, a jellyfish has nerve cells spread through its body in a net. Many also have a ring of nerves around the edge of the bell, the umbrella-shaped part. The net looks random, but it is not. In 2021, scientists in California made the nerve cells of a tiny clear jellyfish glow whenever they were active. When it caught a shrimp, only one wedge of the bell lit up, and that wedge folded the food toward the mouth.\n\nCan an animal like this learn? The Caribbean box jellyfish can. It is about as big as a fingernail, has 24 eyes and hunts among mangrove roots, where a crash could tear its soft body. In 2023, researchers put some in a tank with gray stripes that looked like faraway roots. At first they often hit the wall. After only a few bumps they began to turn away in time, and by the end they touched the wall half as often.\n\nAnother jellyfish seems to sleep. It pulses more slowly at night, reacts late when disturbed, and naps the next day if it was kept awake.\n\nSo learning and rest may be far older than brains.",
+      "deep_dive": "A jellyfish has no single place where information comes together, and species differ in how their nerves are laid out. Many have a net of nerve cells under the skin of the bell plus one or more nerve rings along the edge.\n\nTo see how a net can make a decision, a team at Caltech worked with Clytia hemisphaerica, a clear jellyfish about one centimeter wide. They changed its genes so that active nerve cells flashed. Food at the edge set off cells in just one wedge of the bell, beginning with those closest to the food. The muscles there pulled that part of the edge toward the mouth. A net that seemed to have no plan turned out to be divided into working regions.\n\nBox jellyfish go a step further. Tripedalia cystophora carries four small sense organs called rhopalia. Each holds six eyes and roughly a thousand nerve cells. The animals live among mangrove roots and judge distance by contrast, because a root looks fainter from far away. But water gets clearer or cloudier from day to day, so the rule must be updated.\n\nIn 2023, a study showed that they do update it. In a round tank with gray and white bars, the animals first misjudged the wall and hit it. By the end of seven and a half minutes, they stayed about 50 percent farther away and touched it half as often. The researchers then tested rhopalia on their own. Paired with a weak electric signal in place of a bump, these organs also learned to respond to the faint bars. The learning seems to take place there.\n\nThis is associative learning, linking a sight with an event. How long the memory lasts has not been settled.\n\nSleep raises a similar question. In 2017, the upside-down jellyfish Cassiopea was shown to pulse about 39 times a minute at night and 58 by day, to react slowly when resting, and to make up for lost rest. The authors called it a \"sleep-like state\". If they are right, sleep began before brains did, and its first purpose had to do with nerve cells rather than with thinking."
+    },
+    "vi": {
+      "kids": "Con sứa không có não, không có tim, cũng không có xương. Phần lớn cơ thể nó là nước! Vậy mà nó vẫn biết bơi, bắt mồi và tránh nguy hiểm.\n\nNhờ đâu nhỉ? Khắp mình sứa có những sợi thần kinh mảnh, đan vào nhau như tấm lưới. Khi thức ăn chạm vào một bên, các dây thần kinh ở bên đó hoạt động. Bên đó gập lại, đưa thức ăn vào miệng.\n\nCó loài sứa còn biết học nữa. Va phải một vật vài lần, nó sẽ tránh giỏi hơn.",
+      "explorer": "Loài sứa đã sống ở biển hơn 500 triệu năm mà không cần đến não. Chúng cũng không có tim, không có máu. Khoảng 95 phần trăm cơ thể là nước.\n\nThứ chúng có là mạng lưới thần kinh, tức là các tế bào thần kinh nối với nhau và trải khắp cơ thể. Ở người, dây thần kinh báo tin về một trung tâm điều khiển. Còn ở sứa, từng phần cơ thể tự cảm nhận và tự phản ứng.\n\nCác nhà khoa học đã nhìn thấy tận mắt điều này ở một loài sứa trong suốt chỉ rộng một xentimét. Họ làm cho tế bào thần kinh của nó phát sáng mỗi khi hoạt động. Khi một con tôm nhỏ chạm vào mép, chỉ một phần sáng lên, trông như miếng bánh pizza. Rồi đúng phần đó gập lại, đưa con tôm vào miệng.\n\nCó lẽ sứa còn biết ngủ. Có loài sứa nằm ngửa dưới đáy biển, ban đêm hoạt động chậm hẳn lại. Nếu bị các nhà khoa học làm cho thức, hôm sau nó sẽ nghỉ bù.",
+      "adult": "Ta dễ nghĩ rằng con vật nào cũng cần có não. Loài sứa thì cho thấy không hẳn vậy. Chúng đã tồn tại hơn 500 triệu năm mà không có não, không tim, không máu, với cơ thể chứa khoảng 95 phần trăm là nước.\n\nThay cho một trung tâm điều khiển, sứa có các tế bào thần kinh trải khắp mình thành mạng lưới. Nhiều loài còn có thêm một vòng thần kinh chạy quanh mép dù, tức phần thân hình cái ô. Mạng lưới ấy trông lộn xộn nhưng thật ra có trật tự. Năm 2021, các nhà khoa học ở California, Mỹ, làm cho tế bào thần kinh của một loài sứa trong suốt tí hon phát sáng mỗi khi hoạt động. Khi sứa bắt được tôm, chỉ một phần hình múi trên dù sáng lên, và chính phần đó gập lại đưa mồi về phía miệng.\n\nMột con vật như thế có học được không? Loài sứa hộp ở vùng biển Caribe học được. Nó chỉ to bằng móng tay, có tới 24 con mắt, và săn mồi giữa đám rễ cây ngập mặn, nơi một cú va có thể làm rách cơ thể mềm mại. Năm 2023, các nhà nghiên cứu thả sứa vào bể có sọc xám trông như rễ cây ở xa. Lúc đầu chúng hay đâm vào thành bể. Chỉ sau vài lần va, chúng bắt đầu biết quay đi kịp lúc, và đến cuối thì số lần chạm thành bể giảm một nửa.\n\nMột loài sứa khác dường như biết ngủ. Ban đêm nó co bóp chậm hơn, bị quấy rầy thì phản ứng trễ, và nếu mất ngủ thì hôm sau ngủ bù.\n\nNhư vậy, có thể việc học và việc nghỉ ngơi đã xuất hiện từ rất lâu trước khi có bộ não.",
+      "deep_dive": "Ở sứa không có nơi nào để mọi thông tin tập trung về. Hệ thần kinh của chúng thuộc dạng phân tán, và mỗi loài sắp xếp một kiểu. Nhiều loài có một mạng lưới tế bào thần kinh nằm dưới lớp da của dù, cùng với một hay nhiều vòng thần kinh chạy dọc theo mép.\n\nĐể xem một mạng lưới ra quyết định thế nào, nhóm nghiên cứu ở Viện Công nghệ California (Caltech) chọn loài Clytia hemisphaerica, loài sứa trong suốt rộng khoảng một xentimét. Họ biến đổi gen để tế bào thần kinh lóe sáng dưới kính hiển vi mỗi khi hoạt động. Thức ăn chạm vào mép dù chỉ kích hoạt các tế bào trong một phần hình múi, bắt đầu từ những tế bào gần thức ăn nhất. Cơ ở đó kéo phần mép ấy về phía miệng. Mạng lưới tưởng như không có tổ chức hóa ra lại chia thành từng vùng làm việc.\n\nSứa hộp còn tiến thêm một bước. Loài Tripedalia cystophora mang bốn cơ quan cảm giác nhỏ gọi là rhopalium. Mỗi cơ quan có sáu mắt và khoảng một nghìn tế bào thần kinh. Chúng sống giữa rễ cây ngập mặn và ước lượng khoảng cách dựa vào độ tương phản, vì rễ cây ở xa trông mờ hơn. Nhưng nước biển hôm trong hôm đục, nên quy tắc này phải được cập nhật luôn.\n\nNăm 2023, một nghiên cứu cho thấy sứa làm được việc đó. Trong bể tròn có các vạch xám và trắng, ban đầu chúng đoán sai khoảng cách và đâm vào thành bể. Đến cuối bảy phút rưỡi, chúng giữ khoảng cách xa hơn chừng 50 phần trăm và số lần chạm thành bể giảm một nửa. Sau đó, các nhà nghiên cứu thử với riêng những rhopalium tách rời. Khi được nhận tín hiệu điện yếu thay cho cú va, các cơ quan này cũng học được cách phản ứng với vạch mờ. Có vẻ việc học diễn ra ngay tại đó.\n\nĐây là kiểu học liên kết, tức là nối một hình ảnh với một sự việc. Trí nhớ ấy kéo dài bao lâu thì chưa rõ.\n\nGiấc ngủ cũng đặt ra câu hỏi tương tự. Năm 2017, người ta thấy loài sứa lộn ngược Cassiopea co bóp khoảng 39 lần mỗi phút vào ban đêm và 58 lần vào ban ngày, phản ứng chậm khi đang nghỉ, và biết nghỉ bù. Các tác giả gọi đó là \"trạng thái giống như ngủ\". Nếu họ đúng, giấc ngủ đã ra đời trước cả bộ não, và mục đích đầu tiên của nó liên quan đến tế bào thần kinh chứ không phải đến việc suy nghĩ."
+    }
+  },
+  "didYouKnow": {
+    "en": "One little box jellyfish has 24 eyes, but no brain to look with!",
+    "vi": "Có một loài sứa hộp nhỏ xíu mang tới 24 con mắt, vậy mà lại không có não!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "nerve net",
+        "vi": "mạng lưới thần kinh"
+      },
+      "meaning": {
+        "en": "Nerve cells spread through a body like a net, with no brain in charge.",
+        "vi": "Các tế bào thần kinh trải khắp cơ thể như tấm lưới, không có não chỉ huy."
+      }
+    },
+    {
+      "term": {
+        "en": "bell",
+        "vi": "dù"
+      },
+      "meaning": {
+        "en": "The umbrella-shaped part of a jellyfish.",
+        "vi": "Phần thân hình cái ô của con sứa."
+      }
+    },
+    {
+      "term": {
+        "en": "mangrove",
+        "vi": "cây ngập mặn"
+      },
+      "meaning": {
+        "en": "A tree that grows at the edge of the sea, with its roots in salty water.",
+        "vi": "Loài cây mọc ở ven biển, rễ ngâm trong nước mặn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is most of a jellyfish's body made of?",
+        "vi": "Phần lớn cơ thể con sứa là gì?"
+      },
+      "choices": [
+        {
+          "en": "Water",
+          "vi": "Nước"
+        },
+        {
+          "en": "Muscle",
+          "vi": "Cơ"
+        },
+        {
+          "en": "Air",
+          "vi": "Không khí"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "About 95 percent of a jellyfish is water. Out of the sea, it is just a soft blob.",
+        "vi": "Khoảng 95 phần trăm cơ thể sứa là nước. Khi ra khỏi biển, nó chỉ còn là một khối mềm nhũn."
+      }
+    },
+    {
+      "question": {
+        "en": "Food touches one side of a jellyfish. What happens?",
+        "vi": "Thức ăn chạm vào một bên con sứa. Chuyện gì xảy ra?"
+      },
+      "choices": [
+        {
+          "en": "The jellyfish turns red",
+          "vi": "Con sứa đổi sang màu đỏ"
+        },
+        {
+          "en": "That side folds in toward the mouth",
+          "vi": "Bên đó gập lại về phía miệng"
+        },
+        {
+          "en": "It waits for its brain to decide",
+          "vi": "Nó chờ não quyết định"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The nerves on that side react by themselves. No brain is needed.",
+        "vi": "Dây thần kinh ở bên đó tự phản ứng, không cần đến não."
+      }
+    }
+  ],
+  "related": [
+    "the-jellyfish-that-grows-young",
+    "how-mangroves-live-in-salt-water",
+    "why-we-sleep",
+    "glowing-oceans"
+  ],
+  "sources": [
+    {
+      "title": "NOAA National Ocean Service: What are jellyfish made of?",
+      "url": "https://oceanservice.noaa.gov/facts/jellyfish.html"
+    },
+    {
+      "title": "University of Copenhagen: Jellyfish are smarter than you think",
+      "url": "https://www.ku.dk/news/all-news/jellyfish-are-smarter-than-you-think"
+    },
+    {
+      "title": "Scientific American: These Jellyfish Show Learning Doesn't Even Require a Brain",
+      "url": "https://www.scientificamerican.com/article/these-adorable-jellyfish-show-learning-doesnt-even-require-a-brain/"
+    },
+    {
+      "title": "Cell Press, via ScienceDaily: Jellyfish can learn from past experience",
+      "url": "https://www.sciencedaily.com/releases/2023/09/230922110845.htm"
+    },
+    {
+      "title": "Live Science: Light-up jellyfish show how they work without brains",
+      "url": "https://www.livescience.com/light-up-jellyfish-model-shows-neural-activity"
+    },
+    {
+      "title": "Caltech: The Surprising, Ancient Behavior of Jellyfish",
+      "url": "https://www.caltech.edu/about/news/surprising-ancient-behavior-jellyfish-79701"
+    }
+  ]
+}
