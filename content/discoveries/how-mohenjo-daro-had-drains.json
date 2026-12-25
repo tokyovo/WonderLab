@@ -1,0 +1,176 @@
+{
+  "slug": "how-mohenjo-daro-had-drains",
+  "category": "history",
+  "color": "earth",
+  "icon": "🧱",
+  "title": {
+    "en": "Mohenjo-daro, a Very Tidy City",
+    "vi": "Mohenjo-daro, thành phố ngăn nắp"
+  },
+  "hook": {
+    "en": "About 4,500 years ago, this city hid something clever under its streets.",
+    "vi": "Khoảng 4.500 năm trước, thành phố này giấu một thứ rất thông minh dưới lòng đường."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a brick house cut open: a well on the left, a bathroom, and a covered drain under the street that a man is cleaning",
+      "vi": "Hình vẽ ngôi nhà gạch cắt đôi: bên trái là giếng, bên cạnh là phòng tắm, dưới đường là cống có nắp và một người đang nạo cống"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What did builders in Mohenjo-daro put under the streets 4,500 years ago?",
+      "vi": "4.500 năm trước, thợ xây ở Mohenjo-daro đặt gì dưới lòng đường?"
+    },
+    "choices": [
+      {
+        "en": "Drains for dirty water",
+        "vi": "Cống thoát nước bẩn"
+      },
+      {
+        "en": "Tunnels for the soldiers",
+        "vi": "Đường hầm cho binh lính"
+      },
+      {
+        "en": "Rooms full of gold",
+        "vi": "Những căn phòng đầy vàng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Dirty water ran from the bathrooms into brick drains. They had covers, much like drains today.",
+      "vi": "Nước bẩn chảy từ phòng tắm ra cống xây bằng gạch. Cống có nắp đậy, rất giống cống ngày nay."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long, long ago there was a big city in today's Pakistan. We call it Mohenjo-daro.\n\nNearly every house had its own bathroom! People took water from a well and poured it from jars to wash. The floor was made of bricks and sloped a little, so the water ran out.\n\nBut where did the dirty water go? It flowed into a drain under the street. The drain was made of bricks, too, and had a cover on top. Workers could lift it off to clean the drain.",
+      "explorer": "Mohenjo-daro was built around 2500 BC, at about the time of the great pyramids in Egypt. Perhaps 40,000 people or more lived there. The streets ran straight, and the houses were made of baked bricks.\n\nWater was easy to get. Archaeologists have counted about 700 wells, roughly one for every three houses. People washed on a brick floor with a slope. Some houses had a toilet as well: a hole that was flushed with a jar of water.\n\nThe dirty water left the house through a pipe or a channel in the wall. Outside it often passed through a pit first, where mud and lumps sank to the bottom. Then it ran on in brick drains along the street. Bricks or stone slabs covered them, with openings so that workers could get in and clean.\n\nNobody knows what the city was really called. Its writing has never been read.",
+      "adult": "The city belonged to the Indus civilization, which spread over large parts of today's Pakistan and northwest India. Other towns had drains, too. In Lothal, near the sea, more than a dozen houses shared a covered sewer. Drains were a habit of these people, not a single lucky idea.\n\nThey kept the system simple. Water needs no pump if it runs downhill, so floors, channels and drains all had a gentle slope. The pits caught the solid dirt before it could block the drain. Somebody had to empty those pits, lift the covers and mend the bricks, year after year. So the city needed not only clever builders but also people who organized the work. Who they were is a mystery. The ruins give no clear answer about who held power there.\n\nThe most famous building is the Great Bath, a pool twelve meters long and seven meters wide. Its bricks fit tightly together, and a layer of natural tar kept the water in. Perhaps people bathed there for religious reasons, but that is only a guess.\n\nWe should not imagine a perfect city. Some streets and houses seem to have had no drains at all.",
+      "deep_dive": "Were these the first drains in the world? Not quite. In Mesopotamia people used pipes of baked clay as early as about 4000 BC. In Uruk, toilets were built of brick around 3200 BC. On the Orkney Islands in Scotland, stone houses had simple channels by about 3000 BC. What is special about the Indus cities is the scale. A whole town was connected, and not just a temple or a palace. Many books therefore call it the first city-wide system. This depends, however, on what one counts as a system.\n\nThe details show careful thinking. Water from bathrooms and roofs usually did not fall straight into the street drain. It ran through narrow brick-lined channels and entered the drain well above the bottom. Other houses let their water run into big jars that stood at the foot of the wall. Pits along the drains let sand and dirt settle. Engineers build something similar today and call it a grit chamber.\n\nExperts still disagree about some points. Were the drains also meant for rain? They look too small for a real downpour on all those roofs, which could mean that it seldom rained hard. How well were they cleaned? And how healthy was the city? Wells and waste pits lay close together, and dirty water can seep through the ground. Drains alone do not make water safe, but we cannot test the wells of that time.\n\nBy about 1700 BC the city stood empty, as did most of the other large Indus cities. Why is still debated. Many researchers point to a changing climate with weaker rains. The drains were forgotten under sand and mud until archaeologists came across them in the 1920s."
+    },
+    "vi": {
+      "kids": "Ngày xửa ngày xưa, có một thành phố lớn ở vùng đất nay là Pakistan. Chúng ta gọi nơi ấy là Mohenjo-daro.\n\nGần như nhà nào cũng có phòng tắm riêng! Người ta múc nước giếng vào bình rồi dội để tắm rửa. Nền nhà lát gạch hơi dốc nên nước tự chảy ra ngoài.\n\nThế nước bẩn đi đâu? Nó chảy vào cống dưới lòng đường. Cống cũng xây bằng gạch và có nắp đậy ở trên. Thợ có thể nhấc nắp lên để nạo cống.",
+      "explorer": "Mohenjo-daro được xây vào khoảng năm 2500 trước Công nguyên, gần cùng thời với các kim tự tháp lớn ở Ai Cập. Có lẽ 40.000 người, hoặc hơn, từng sống ở đó. Đường phố thẳng tắp, nhà cửa xây bằng gạch nung.\n\nLấy nước rất dễ. Các nhà khảo cổ ước tính có khoảng 700 cái giếng, tức là cứ ba nhà thì có chừng một giếng. Người ta tắm rửa trên nền gạch dốc. Một số nhà còn có nhà vệ sinh: một cái lỗ được dội bằng bình nước.\n\nNước bẩn ra khỏi nhà qua ống hoặc rãnh trong tường. Bên ngoài, nó thường chảy qua một cái hố trước, để bùn và cặn lắng xuống đáy. Rồi nó chảy tiếp trong những đường cống gạch dọc theo phố. Cống được đậy bằng gạch hoặc phiến đá, có chừa lỗ để thợ xuống nạo vét.\n\nKhông ai biết tên thật của thành phố. Chữ viết của nó đến nay vẫn chưa ai đọc được.",
+      "adult": "Thành phố này thuộc nền văn minh sông Ấn, trải rộng trên nhiều vùng của Pakistan và tây bắc Ấn Độ ngày nay. Các thành thị khác cũng có cống. Ở Lothal, gần biển, hơn chục ngôi nhà dùng chung một đường cống có nắp. Vậy cống rãnh là thói quen của cư dân nơi đây chứ không phải một ý tưởng may mắn duy nhất.\n\nHệ thống ấy được làm rất đơn giản. Nước chảy xuống dốc thì không cần máy bơm, nên nền nhà, rãnh và cống đều hơi nghiêng. Những cái hố giữ lại rác rắn trước khi nó làm tắc cống. Phải có người dọn hố, nhấc nắp, thay gạch hết năm này sang năm khác. Thành phố vì thế không chỉ cần thợ giỏi mà còn cần người tổ chức công việc. Họ là ai thì vẫn là điều bí ẩn. Phế tích không cho ta câu trả lời rõ ràng về người nắm quyền ở đó.\n\nCông trình nổi tiếng nhất là Đại Dục trường, một bể nước dài mười hai mét, rộng bảy mét. Gạch được xếp thật khít, lại có một lớp nhựa đường tự nhiên giữ nước. Có thể người ta tắm ở đó vì lý do tôn giáo, nhưng đó chỉ là phỏng đoán.\n\nCũng đừng hình dung một thành phố hoàn hảo. Có những con phố và ngôi nhà dường như không hề có cống.",
+      "deep_dive": "Đây có phải là những đường cống đầu tiên trên thế giới không? Không hẳn. Ở Lưỡng Hà, người ta đã dùng ống đất nung từ khoảng năm 4000 trước Công nguyên. Ở Uruk, nhà vệ sinh xây bằng gạch có từ khoảng năm 3200 trước Công nguyên. Trên quần đảo Orkney ở Scotland, những ngôi nhà đá đã có rãnh nước đơn giản từ khoảng năm 3000 trước Công nguyên. Điều đặc biệt của các thành phố sông Ấn là quy mô. Cả một đô thị được nối với nhau, chứ không riêng gì một ngôi đền hay cung điện. Vì vậy nhiều cuốn sách gọi đây là hệ thống thoát nước toàn thành phố đầu tiên. Nhưng điều này còn tùy vào việc ta gọi cái gì là hệ thống.\n\nTừng chi tiết cho thấy sự tính toán cẩn thận. Nước từ phòng tắm và mái nhà thường không đổ thẳng xuống cống. Nó chảy qua những rãnh hẹp lát gạch rồi vào cống ở vị trí cao hơn đáy khá nhiều. Có nhà cho nước chảy vào những chiếc bình lớn đặt ở chân tường. Các hố dọc theo cống giúp cát và chất bẩn lắng lại. Ngày nay các kỹ sư cũng xây thứ tương tự và gọi là bể lắng cát.\n\nCác chuyên gia vẫn chưa thống nhất về một số điểm. Cống có dùng cho cả nước mưa không? Nó có vẻ quá nhỏ so với một trận mưa rào đổ xuống ngần ấy mái nhà, và điều đó có thể nghĩa là ở đây hiếm khi mưa to. Cống được nạo vét kỹ đến đâu? Và thành phố có vệ sinh không? Giếng và hố thải nằm gần nhau, mà nước bẩn có thể ngấm qua đất. Chỉ có cống thôi thì chưa đủ để nước sạch, nhưng ta không thể kiểm tra nước giếng của thời ấy.\n\nĐến khoảng năm 1700 trước Công nguyên, thành phố không còn ai ở, cũng như phần lớn các thành phố lớn khác bên sông Ấn. Vì sao thì vẫn còn tranh luận. Nhiều nhà nghiên cứu nói đến khí hậu thay đổi, mưa yếu dần. Những đường cống bị quên lãng dưới cát và bùn, cho đến khi các nhà khảo cổ tìm thấy chúng vào thập niên 1920."
+    }
+  },
+  "didYouKnow": {
+    "en": "Mohenjo-daro means \"Mound of the Dead\". That is a modern name. What the people who lived there called their city, nobody knows!",
+    "vi": "Mohenjo-daro nghĩa là \"Gò của người chết\". Đó là tên do người đời sau đặt. Còn cư dân ngày xưa gọi thành phố của mình là gì thì không ai biết!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "drain",
+        "vi": "cống"
+      },
+      "meaning": {
+        "en": "A channel that carries dirty water away.",
+        "vi": "Đường dẫn nước bẩn đi nơi khác."
+      }
+    },
+    {
+      "term": {
+        "en": "well",
+        "vi": "giếng"
+      },
+      "meaning": {
+        "en": "A deep hole in the ground from which people take water.",
+        "vi": "Cái hố sâu dưới đất để lấy nước."
+      }
+    },
+    {
+      "term": {
+        "en": "civilization",
+        "vi": "nền văn minh"
+      },
+      "meaning": {
+        "en": "A large group of people with cities, crafts and a shared way of life.",
+        "vi": "Một cộng đồng lớn có thành thị, nghề thủ công và lối sống chung."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where did people get their water?",
+        "vi": "Người dân lấy nước ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "From melted snow",
+          "vi": "Từ tuyết tan"
+        },
+        {
+          "en": "From a machine",
+          "vi": "Từ một cái máy"
+        },
+        {
+          "en": "From a well",
+          "vi": "Từ giếng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They took water from wells and carried it in jars.",
+        "vi": "Họ múc nước từ giếng lên và đựng trong bình."
+      }
+    },
+    {
+      "question": {
+        "en": "Why could the covers of the drains be lifted off?",
+        "vi": "Vì sao có thể nhấc nắp cống lên?"
+      },
+      "choices": [
+        {
+          "en": "To let fish swim in",
+          "vi": "Để cá bơi vào"
+        },
+        {
+          "en": "To clean the drains",
+          "vi": "Để nạo vét cống"
+        },
+        {
+          "en": "To hide from the rain",
+          "vi": "Để trốn mưa"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Dirt collects in every drain. Workers opened the covers and cleaned it out.",
+        "vi": "Cống nào cũng đọng chất bẩn. Thợ mở nắp ra rồi nạo sạch."
+      }
+    }
+  ],
+  "related": [
+    "how-angkor-managed-water",
+    "roman-concrete",
+    "how-writing-began",
+    "great-pyramid"
+  ],
+  "sources": [
+    {
+      "title": "Water (2021): Hydro-technologies of Mehrgarh, Baluchistan and Indus Valley civilizations",
+      "url": "https://www.mdpi.com/2073-4441/13/20/2813"
+    },
+    {
+      "title": "Sustainability (2016): Evolution of toilets worldwide through the millennia",
+      "url": "https://www.mdpi.com/2071-1050/8/8/779"
+    },
+    {
+      "title": "Wikipedia: Mohenjo-daro",
+      "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+    },
+    {
+      "title": "Wikipedia: Sanitation of the Indus Valley Civilisation",
+      "url": "https://en.wikipedia.org/wiki/Sanitation_of_the_Indus_Valley_Civilisation"
+    },
+    {
+      "title": "Wikipedia: History of water supply and sanitation",
+      "url": "https://en.wikipedia.org/wiki/History_of_water_supply_and_sanitation"
+    }
+  ]
+}
