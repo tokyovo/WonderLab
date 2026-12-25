@@ -1,0 +1,175 @@
+{
+  "slug": "miranda-broken-moon",
+  "category": "space",
+  "color": "berry",
+  "icon": "🧩",
+  "title": {
+    "en": "Miranda, the Patchwork Moon",
+    "vi": "Miranda, mặt trăng chắp vá"
+  },
+  "hook": {
+    "en": "This moon looks as if somebody glued it together from the wrong pieces.",
+    "vi": "Mặt trăng này trông như có ai dán nó lại từ những mảnh không khớp nhau."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The gray moon Miranda with smooth cratered plains next to sharp-edged patches full of grooves and a bright V shape",
+      "vi": "Mặt trăng Miranda màu xám, có vùng đồng bằng đầy hố va chạm nằm cạnh những mảng nhiều rãnh sắc cạnh và một vệt sáng hình chữ V"
+    },
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA18185"
+  },
+  "guess": {
+    "question": {
+      "en": "Miranda has a gigantic cliff. If a stone fell from the top, how long would it take to reach the bottom?",
+      "vi": "Miranda có một vách đá khổng lồ. Nếu một hòn đá rơi từ trên đỉnh, bao lâu thì nó chạm đáy?"
+    },
+    "choices": [
+      {
+        "en": "About ten seconds",
+        "vi": "Khoảng mười giây"
+      },
+      {
+        "en": "About ten minutes",
+        "vi": "Khoảng mười phút"
+      },
+      {
+        "en": "About ten hours",
+        "vi": "Khoảng mười giờ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The cliff is many kilometers high, and Miranda is so small that it pulls only very weakly. The stone would fall very slowly at first!",
+      "vi": "Vách đá cao nhiều kilômét, còn Miranda nhỏ đến mức lực hút của nó rất yếu. Lúc đầu hòn đá sẽ rơi rất chậm!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Miranda is a small moon of the planet Uranus. It looks like a patchwork blanket!\n\nSome parts are old and full of round craters. Right beside them lie patches with long grooves, as if a giant had raked them. The edges are sharp, and nothing seems to fit.\n\nMiranda also has one of the highest cliffs we know. A falling stone would need about ten minutes to reach the bottom.\n\nOnly one spacecraft has ever flown past Miranda. So half of this moon is still a mystery!",
+      "explorer": "When the spacecraft Voyager 2 flew past Uranus in January 1986, scientists expected Miranda to be a boring ball of ice. It is only about 470 kilometers wide, so it should have frozen and gone quiet long ago. Then the pictures arrived, and everybody was puzzled.\n\nThere are enormous canyons. There are three huge patches of ridges and grooves, which are called coronae. One of them has a bright mark shaped like the letter V.\n\nAnd there is the cliff, Verona Rupes. Nobody knows exactly how high it is. Some measurements say 5 kilometers, others 20. If the highest number is right, it may be the tallest cliff in our solar system.\n\nVoyager saw only the southern half, because the north lay in the dark. No spacecraft has been back since.",
+      "adult": "How does a little moon get such a wild face? At first many people liked a dramatic story: a great crash broke Miranda into pieces, and the pieces fell back together in the wrong order. It is still told, but NASA now calls other explanations more likely.\n\nMost researchers today suspect that heat from inside did the work. Long ago Miranda and its neighbor Umbriel probably went around Uranus in step, three laps for one. Such a rhythm pulls an orbit out of shape. Then Miranda was squeezed and released on every lap, like a rubber ball in your hand, and that warmed it up. Warm ice rose, the crust stretched and tore, and the strange patches formed.\n\nIn 2024 scientists compared the cracks with computer models. The best match was a moon with a deep ocean under its ice, between 100 and 500 million years ago. That is very recent for such an old and tiny world. A thin layer of water may even be left today.\n\nTo find out, somebody would have to go back to Uranus. For now, everything we know about Miranda comes from one fast visit.",
+      "deep_dive": "Miranda's coronae are called Arden, Elsinore and Inverness, after places in Shakespeare's plays, just as the moon itself is named after a character in \"The Tempest\". Inverness measures about 200 kilometers along each side. It has few craters, so its surface must be younger than the plains around it.\n\nThe leading idea is tidal heating. During a 3:1 resonance with Umbriel, Miranda's orbit may have become so stretched that the inside warmed by around 20 degrees. That sounds like little, but it could have been enough to start melting. This may have gone on for as long as 100 million years. A trace of this time may remain: Miranda's orbit is tilted by more than 4 degrees, about ten times as much as those of the other large moons of Uranus.\n\nThe study from 2024 worked backward. The researchers mapped ridges, cracks and coronae. Then they calculated what stresses different kinds of interior would produce. The best fit was an ice shell no more than 30 kilometers thick over an ocean at least 100 kilometers deep. With a radius of only 235 kilometers, almost half of the moon would have been water. If all of that had frozen since, the ice would have expanded and left certain cracks. These are missing, so the team thinks that some water may remain.\n\nThe cliff shows how thin the evidence is. Its height was worked out from slanting views in a few pictures. Estimates range from 5 to 20 kilometers, and the slope may be far from vertical. Gravity is less than one hundredth of ours, so a free fall would last somewhere between 6 and 13 minutes. A new spacecraft in orbit around Uranus could settle such questions, and photograph the northern half that nobody has seen."
+    },
+    "vi": {
+      "kids": "Miranda là một mặt trăng nhỏ của Sao Thiên Vương. Trông nó như tấm chăn chắp từ nhiều mảnh vải!\n\nCó chỗ già cỗi, đầy những hố tròn. Ngay bên cạnh lại là những mảng có rãnh dài, như thể một người khổng lồ đã cào lên đó. Mép các mảng sắc cạnh, chẳng mảng nào khớp với mảng nào.\n\nMiranda còn có một trong những vách đá cao nhất mà ta biết. Một hòn đá phải rơi khoảng mười phút mới tới đáy.\n\nMới chỉ có một tàu vũ trụ bay ngang qua Miranda. Vì thế một nửa mặt trăng này vẫn còn là bí ẩn!",
+      "explorer": "Tháng 1 năm 1986, khi tàu Voyager 2 bay ngang Sao Thiên Vương, các nhà khoa học tưởng Miranda chỉ là một quả cầu băng tẻ nhạt. Nó chỉ rộng khoảng 470 kilômét, nên lẽ ra đã đông cứng và im lìm từ lâu. Rồi những bức ảnh gửi về khiến ai cũng bối rối.\n\nỞ đó có những hẻm vực khổng lồ. Có ba mảng khổng lồ đầy gờ và rãnh, được gọi là corona, nghĩa là \"vương miện\". Một mảng còn có vệt sáng hình chữ V.\n\nVà còn vách đá Verona Rupes. Không ai biết chính xác nó cao bao nhiêu. Có phép đo cho kết quả 5 kilômét, có phép đo lại cho 20. Nếu con số lớn nhất là đúng, đây có thể là vách đá cao nhất hệ Mặt Trời.\n\nVoyager chỉ nhìn thấy nửa phía nam, vì nửa phía bắc chìm trong bóng tối. Từ đó đến nay chưa tàu nào quay lại.",
+      "adult": "Làm sao một mặt trăng bé nhỏ lại có gương mặt kỳ dị đến thế? Lúc đầu, nhiều người thích một câu chuyện ly kỳ: một cú va chạm lớn đập Miranda vỡ thành từng mảnh, rồi các mảnh ghép lại sai chỗ. Đến nay chuyện này vẫn được kể, nhưng NASA cho rằng những cách giải thích khác có khả năng đúng hơn.\n\nPhần lớn các nhà nghiên cứu ngày nay ngờ rằng chính nhiệt từ bên trong đã làm nên chuyện. Ngày xưa, có lẽ Miranda và láng giềng Umbriel từng bay quanh Sao Thiên Vương theo cùng một nhịp, ba vòng ứng với một vòng. Nhịp bay như vậy kéo quỹ đạo méo đi. Thế là ở mỗi vòng, Miranda bị bóp rồi lại được thả ra, như quả bóng cao su trong tay bạn, và nhờ vậy nó ấm lên. Băng ấm trồi lên, lớp vỏ giãn ra và rách, tạo thành những mảng kỳ lạ.\n\nNăm 2024, các nhà khoa học so sánh những vết nứt với mô hình máy tính. Khớp nhất là một mặt trăng có đại dương sâu dưới lớp băng, vào khoảng 100 đến 500 triệu năm trước. Với một nơi vừa già vừa nhỏ như thế, vậy là rất gần đây. Thậm chí đến nay có thể vẫn còn một lớp nước mỏng.\n\nMuốn biết chắc, phải có tàu quay lại Sao Thiên Vương. Còn bây giờ, mọi điều ta biết về Miranda đều đến từ một chuyến ghé qua chớp nhoáng.",
+      "deep_dive": "Ba corona của Miranda mang tên Arden, Elsinore và Inverness, theo các địa danh trong kịch Shakespeare, cũng như chính mặt trăng này được đặt tên theo một nhân vật trong vở \"Giông tố\". Inverness có mỗi cạnh dài khoảng 200 kilômét. Nó có ít hố va chạm, nên bề mặt của nó hẳn trẻ hơn vùng đồng bằng xung quanh.\n\nÝ tưởng được ủng hộ nhiều nhất là sự đun nóng do thủy triều. Trong thời gian cộng hưởng quỹ đạo 3:1 với Umbriel, quỹ đạo của Miranda có thể đã dẹt đến mức phần bên trong ấm lên chừng 20 độ. Nghe thì ít, nhưng có thể đã đủ để băng bắt đầu tan. Quá trình này có thể kéo dài tới 100 triệu năm. Có lẽ vẫn còn một dấu vết của thời ấy: quỹ đạo của Miranda nghiêng hơn 4 độ, gấp khoảng mười lần các mặt trăng lớn khác của Sao Thiên Vương.\n\nNghiên cứu năm 2024 đi ngược từ kết quả về nguyên nhân. Các nhà nghiên cứu lập bản đồ gờ, vết nứt và corona. Sau đó họ tính xem mỗi kiểu cấu tạo bên trong sẽ gây ra ứng suất thế nào. Khớp nhất là một lớp vỏ băng dày không quá 30 kilômét nằm trên đại dương sâu ít nhất 100 kilômét. Vì bán kính chỉ có 235 kilômét, gần một nửa mặt trăng này khi đó là nước. Nếu từ ấy đến nay toàn bộ nước đã đóng băng, băng sẽ nở ra và để lại một số vết nứt nhất định. Không thấy các vết nứt đó, nên nhóm nghiên cứu cho rằng có thể vẫn còn ít nước.\n\nVách đá cho thấy bằng chứng của chúng ta mỏng manh đến mức nào. Chiều cao của nó được tính từ góc nhìn xiên trong vài bức ảnh. Các ước tính dao động từ 5 đến 20 kilômét, và sườn dốc có thể không hề thẳng đứng. Trọng lực ở đó chưa bằng một phần trăm của ta, nên một cú rơi tự do sẽ kéo dài đâu đó từ 6 đến 13 phút. Một tàu vũ trụ mới bay quanh Sao Thiên Vương có thể giải đáp những câu hỏi ấy, và chụp ảnh nửa phía bắc mà chưa ai từng thấy."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some canyons on Miranda are 12 times deeper than America's famous Grand Canyon!",
+    "vi": "Có hẻm vực trên Miranda sâu gấp 12 lần Grand Canyon, hẻm vực nổi tiếng ở nước Mỹ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cliff",
+        "vi": "vách đá"
+      },
+      "meaning": {
+        "en": "A very steep wall of rock or ice.",
+        "vi": "Bức tường đá hoặc băng rất dốc."
+      }
+    },
+    {
+      "term": {
+        "en": "groove",
+        "vi": "rãnh"
+      },
+      "meaning": {
+        "en": "A long, narrow cut in a surface.",
+        "vi": "Đường lõm dài và hẹp trên một bề mặt."
+      }
+    },
+    {
+      "term": {
+        "en": "canyon",
+        "vi": "hẻm vực"
+      },
+      "meaning": {
+        "en": "A deep valley with steep sides.",
+        "vi": "Thung lũng sâu có hai bên sườn dốc đứng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does Miranda look like?",
+        "vi": "Miranda trông giống cái gì?"
+      },
+      "choices": [
+        {
+          "en": "A smooth glass ball",
+          "vi": "Một quả cầu thủy tinh nhẵn"
+        },
+        {
+          "en": "A slice of bread",
+          "vi": "Một lát bánh mì"
+        },
+        {
+          "en": "A patchwork blanket",
+          "vi": "Một tấm chăn chắp vá"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Old plains and grooved patches lie side by side and do not seem to fit.",
+        "vi": "Vùng đồng bằng già và những mảng đầy rãnh nằm cạnh nhau mà chẳng khớp với nhau."
+      }
+    },
+    {
+      "question": {
+        "en": "How many spacecraft have flown past Miranda?",
+        "vi": "Đã có bao nhiêu tàu vũ trụ bay ngang qua Miranda?"
+      },
+      "choices": [
+        {
+          "en": "One",
+          "vi": "Một"
+        },
+        {
+          "en": "Ten",
+          "vi": "Mười"
+        },
+        {
+          "en": "None",
+          "vi": "Chưa có tàu nào"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Voyager 2 passed it in 1986, and no other spacecraft has been there.",
+        "vi": "Voyager 2 bay ngang qua năm 1986, và chưa có tàu nào khác tới đó."
+      }
+    }
+  ],
+  "related": [
+    "why-uranus-rolls-on-its-side",
+    "enceladus-ice-geysers",
+    "mimas-death-star-crater",
+    "triton-backward-moon"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Miranda",
+      "url": "https://science.nasa.gov/uranus/moons/miranda/"
+    },
+    {
+      "title": "Johns Hopkins APL: Miranda may have an ocean beneath its surface (2024)",
+      "url": "https://www.jhuapl.edu/news/news-releases/241028-uranus-moon-miranda-with-ocean-beneath-surface-new-study"
+    },
+    {
+      "title": "Wikipedia: Miranda",
+      "url": "https://en.wikipedia.org/wiki/Miranda_%28moon%29"
+    },
+    {
+      "title": "Wikipedia: Verona Rupes",
+      "url": "https://en.wikipedia.org/wiki/Verona_Rupes"
+    }
+  ]
+}
