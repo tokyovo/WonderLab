@@ -1,0 +1,184 @@
+{
+  "slug": "how-your-voice-works",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🗣️",
+  "title": {
+    "en": "How your voice works",
+    "vi": "Giọng nói của bạn từ đâu ra?"
+  },
+  "hook": {
+    "en": "Two little bands in your neck flutter hundreds of times a second as you talk.",
+    "vi": "Khi bạn nói, hai dải nhỏ trong cổ rung hàng trăm lần mỗi giây."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a head from the side. Air rises through the throat past two small red bands and leaves the mouth as sound. A circle shows the two bands from above",
+      "vi": "Hình vẽ đầu người nhìn nghiêng. Không khí đi lên qua cổ họng, qua hai dải nhỏ màu đỏ rồi ra khỏi miệng thành âm thanh. Hình tròn cho thấy hai dải ấy nhìn từ trên xuống"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "An elephant named Koshik learned to copy Korean words. How did he shape the sounds?",
+      "vi": "Chú voi Koshik học bắt chước tiếng Hàn. Chú tạo ra các âm ấy bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "He flapped his big ears very quickly",
+        "vi": "Vẫy thật nhanh đôi tai to"
+      },
+      {
+        "en": "He stamped his feet",
+        "vi": "Giậm chân xuống đất"
+      },
+      {
+        "en": "He put his trunk in his mouth",
+        "vi": "Đưa vòi vào miệng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "With his trunk in his mouth, he changed the space inside. You do the same with your tongue and lips.",
+      "vi": "Đưa vòi vào miệng, chú làm khoảng trống bên trong thay đổi. Bạn cũng làm vậy bằng lưỡi và môi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Put a hand on the front of your neck and hum. Do you feel it buzz?\n\nTwo small bands sit there. When you talk, air from your lungs flows between them, and they flutter very fast. That makes a sound. Your tongue and lips turn the sound into words.\n\nNow whisper. The buzzing stops! In a whisper, the bands stay still.\n\nAn elephant named Koshik can copy a few Korean words. He puts his trunk in his mouth to do it!",
+      "explorer": "Your voice needs three helpers. The first is your lungs. They push air up through your windpipe like a pump. The second is your voice box, which you can feel at the front of your neck. In it are two folds of soft tissue, the vocal cords. When you breathe quietly, they are wide open. When you want to speak, they move together, and the air makes them vibrate.\n\nOn their own they only make a kind of buzz. The third helper is everything above: throat, tongue, teeth, lips and nose. They shape the buzz into an \"ah,\" an \"oo\" or an \"mmm.\" Try saying \"ah\" and slowly closing your lips. The buzz stays the same, but the sound changes.\n\nTiny muscles stretch the folds. When they are tight, they vibrate faster and the sound is high. When they are loose, it gets lower.\n\nEvery voice is a little different, because no two throats and mouths have exactly the same shape.",
+      "adult": "In a typical man, the vocal cords open and close about 90 to 155 times a second while he speaks. In a typical woman, it is about 165 to 255 times. A single second of talking is hard work for two folds that are only one to two and a half centimeters long.\n\nTheir first job, however, is a different one. The voice box sits at the fork where the way to the lungs and the way to the stomach part. When you swallow, the folds shut tight, so that nothing falls into the lungs. The muscles that do this are among the fastest in the body. We make use of the same speed when we talk: between \"apa\" and \"aba\" they pull the folds apart for a moment and close them again.\n\nChildren sometimes shout until they are hoarse. Then the folds are irritated and no longer meet neatly. Drinking water and giving the voice a rest usually helps. If a voice stays hoarse, a doctor should take a look.\n\nCan animals learn our sounds? Parrots can, and one Asian elephant in a South Korean zoo did it, too. Koshik can say five words that Korean speakers understand, among them \"annyong,\" which means hello. For several years he was the only elephant there. Researchers suspect that he copied his keepers to feel closer to them.",
+      "deep_dive": "Why can people speak so clearly? In 2022, an international team compared our voice box with those of many monkeys and apes and found a surprise. The others have something that we lack. On top of their vocal cords sit thin extra membranes. These easily make a call jump and crack. We have lost these membranes during our evolution. Our voice became simpler, and for that very reason steadier. A steady tone is a good base for speech, because the fine differences between vowels can be heard clearly. The brain, of course, had to change as well.\n\nYou can think of the voice as a source and a filter. The vocal cords are the source. They produce not only one tone, but a whole stack of higher tones along with it. The spaces above are the filter. They let some of these tones through and hold others back. By moving your tongue, you change the filter, and an \"ee\" becomes an \"ah.\"\n\nSingers from Tuva, a region in central Asia, take this to the extreme. One singer can produce a deep hum and a high whistle at the same time. Researchers watched them inside a scanner. There is no second voice at work. The singers shape the throat and mouth so precisely that one narrow group of high tones is made much stronger, until it floats above the hum like a flute.\n\nKoshik the elephant did the same thing with other tools. An elephant's upper lip has become part of the trunk, so it cannot shape vowels with its lips. With the tip of his trunk in his mouth, he found a filter of his own."
+    },
+    "vi": {
+      "kids": "Đặt tay lên phía trước cổ rồi ngân nga \"ưm\". Bạn có thấy rung rung không?\n\nỞ đó có hai dải nhỏ. Khi bạn nói, không khí từ phổi luồn qua giữa chúng, và chúng rung rất nhanh. Thế là có âm thanh. Lưỡi và môi biến âm thanh ấy thành lời.\n\nGiờ bạn thì thầm thử xem. Hết rung rồi! Khi thì thầm, hai dải ấy nằm yên.\n\nCó chú voi tên Koshik bắt chước được vài từ tiếng Hàn. Để làm vậy, chú đưa vòi vào miệng mình!",
+      "explorer": "Giọng nói của bạn cần ba trợ thủ. Thứ nhất là phổi. Chúng đẩy không khí lên khí quản như một cái bơm. Thứ hai là thanh quản, bạn có thể sờ thấy ở phía trước cổ. Trong đó có hai nếp mô mềm gọi là dây thanh. Khi bạn thở nhẹ, chúng mở rộng. Khi bạn muốn nói, chúng khép lại gần nhau và không khí làm chúng rung.\n\nMột mình chúng chỉ tạo ra tiếng rè rè. Trợ thủ thứ ba là mọi thứ ở phía trên: họng, lưỡi, răng, môi và mũi. Chúng nặn tiếng rè ấy thành \"a\", \"u\" hay \"m\". Bạn thử nói \"a\" rồi từ từ khép môi lại. Tiếng rung vẫn thế, nhưng âm thanh thay đổi.\n\nNhững cơ tí hon kéo căng dây thanh. Khi căng, chúng rung nhanh hơn và âm cao lên. Khi chùng, âm trầm xuống.\n\nGiọng của mỗi người mỗi khác, vì không có hai cái họng và hai cái miệng nào giống hệt nhau.",
+      "adult": "Ở một người đàn ông điển hình, dây thanh mở ra khép vào khoảng 90 đến 155 lần mỗi giây khi nói. Ở một người phụ nữ điển hình là khoảng 165 đến 255 lần. Chỉ một giây nói chuyện đã là công việc nặng nhọc với hai nếp mô dài chỉ chừng một đến hai xentimét rưỡi.\n\nThế nhưng nhiệm vụ đầu tiên của chúng lại là việc khác. Thanh quản nằm ở ngã ba nơi đường xuống phổi và đường xuống dạ dày tách nhau. Khi bạn nuốt, dây thanh khép chặt để không có gì rơi vào phổi. Các cơ làm việc này thuộc loại nhanh nhất cơ thể. Khi nói, ta tận dụng chính tốc độ ấy: giữa \"apa\" và \"aba\", chúng kéo hai dây thanh tách ra trong chốc lát rồi khép lại.\n\nTrẻ em đôi khi la hét đến khản tiếng. Khi ấy dây thanh bị kích thích và không còn khép khít với nhau. Uống nước và cho giọng nghỉ ngơi thường có ích. Nếu khàn mãi không hết thì nên đi khám bác sĩ.\n\nCon vật có học được âm thanh của ta không? Vẹt thì có, và một chú voi châu Á trong vườn thú Hàn Quốc cũng làm được. Koshik nói được năm từ mà người Hàn nghe hiểu, trong đó có \"annyong\", nghĩa là xin chào. Có nhiều năm chú là con voi duy nhất ở đó. Các nhà nghiên cứu ngờ rằng chú bắt chước người chăm sóc để thấy gần gũi họ hơn.",
+      "deep_dive": "Vì sao con người nói được rõ ràng đến thế? Năm 2022, một nhóm quốc tế so sánh thanh quản của ta với nhiều loài khỉ và vượn rồi phát hiện một điều bất ngờ. Chúng có thứ mà ta không có. Trên dây thanh của chúng có thêm những màng mỏng. Các màng này dễ khiến tiếng kêu nhảy giọng và vỡ ra. Trong quá trình tiến hóa, con người đã mất những màng ấy. Giọng của ta trở nên đơn giản hơn, và chính vì thế mà ổn định hơn. Một âm ổn định là nền tốt cho lời nói, vì nghe rõ được khác biệt tinh tế giữa các nguyên âm. Tất nhiên, bộ não cũng phải thay đổi theo.\n\nBạn có thể hình dung giọng nói gồm một nguồn âm và một bộ lọc. Dây thanh là nguồn. Chúng không chỉ tạo ra một âm mà còn kèm theo cả chồng âm cao hơn. Những khoang ở phía trên là bộ lọc. Chúng cho vài âm đi qua và giữ các âm khác lại. Khi đưa lưỡi, bạn thay đổi bộ lọc, và \"i\" biến thành \"a\".\n\nCa sĩ ở Tuva, một vùng thuộc Trung Á, đẩy điều này đến tột cùng. Một người có thể cùng lúc phát ra tiếng ngân trầm và tiếng huýt cao. Các nhà nghiên cứu quan sát họ trong máy chụp. Chẳng có giọng thứ hai nào cả. Ca sĩ tạo hình họng và miệng chính xác đến mức một nhóm âm cao rất hẹp được làm mạnh lên nhiều lần, rồi lơ lửng trên tiếng ngân như tiếng sáo.\n\nChú voi Koshik cũng làm như vậy bằng dụng cụ khác. Môi trên của voi đã trở thành một phần của vòi, nên voi không thể nặn nguyên âm bằng môi. Với đầu vòi đặt trong miệng, chú đã tìm ra bộ lọc của riêng mình."
+    }
+  },
+  "didYouKnow": {
+    "en": "Koshik the elephant can copy five Korean words. One of them is \"annyong,\" which means hello.",
+    "vi": "Chú voi Koshik bắt chước được năm từ tiếng Hàn. Một trong số đó là \"annyong\", nghĩa là xin chào."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "voice box",
+        "vi": "thanh quản"
+      },
+      "meaning": {
+        "en": "The part in your neck where your voice begins.",
+        "vi": "Bộ phận trong cổ, nơi giọng nói bắt đầu."
+      }
+    },
+    {
+      "term": {
+        "en": "vocal cords",
+        "vi": "dây thanh"
+      },
+      "meaning": {
+        "en": "Two small folds that vibrate and make sound.",
+        "vi": "Hai nếp nhỏ rung lên và tạo ra âm thanh."
+      }
+    },
+    {
+      "term": {
+        "en": "to whisper",
+        "vi": "thì thầm"
+      },
+      "meaning": {
+        "en": "To speak very quietly, without a buzz in your neck.",
+        "vi": "Nói rất khẽ, không có tiếng rung trong cổ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes the bands in your neck flutter?",
+        "vi": "Điều gì làm hai dải nhỏ trong cổ rung lên?"
+      },
+      "choices": [
+        {
+          "en": "Air from your lungs",
+          "vi": "Không khí từ phổi"
+        },
+        {
+          "en": "Water that you have drunk",
+          "vi": "Nước mà bạn đã uống"
+        },
+        {
+          "en": "The beat of your heart",
+          "vi": "Nhịp đập của tim"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The air flows between the two bands and sets them fluttering.",
+        "vi": "Không khí luồn qua giữa hai dải và làm chúng rung."
+      }
+    },
+    {
+      "question": {
+        "en": "What do the bands do when you whisper?",
+        "vi": "Khi bạn thì thầm, hai dải ấy làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They flutter twice as fast",
+          "vi": "Rung nhanh gấp đôi"
+        },
+        {
+          "en": "They stay still",
+          "vi": "Nằm yên"
+        },
+        {
+          "en": "They turn into a knot",
+          "vi": "Thắt thành nút"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "In a whisper, you hear only air rushing past, so nothing buzzes.",
+        "vi": "Khi thì thầm, chỉ có tiếng không khí lướt qua nên chẳng có gì rung cả."
+      }
+    }
+  ],
+  "related": [
+    "how-music-makes-sound",
+    "why-voices-change",
+    "why-your-recorded-voice-sounds-odd",
+    "why-do-cats-purr"
+  ],
+  "sources": [
+    {
+      "title": "NIDCD: Taking care of your voice",
+      "url": "https://www.nidcd.nih.gov/health/taking-care-your-voice"
+    },
+    {
+      "title": "Stoeger and others 2012: An elephant imitates human speech",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3548412/"
+    },
+    {
+      "title": "Nishimura and others, Science 2022: A simpler voice box",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35951711/"
+    },
+    {
+      "title": "Bergevin and others 2020: Tuvan throat singing",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7064340/"
+    },
+    {
+      "title": "Wikipedia: Human voice",
+      "url": "https://en.wikipedia.org/wiki/Human_voice"
+    },
+    {
+      "title": "Wikipedia: Vocal cords",
+      "url": "https://en.wikipedia.org/wiki/Vocal_cords"
+    },
+    {
+      "title": "Wikipedia: Voice frequency",
+      "url": "https://en.wikipedia.org/wiki/Voice_frequency"
+    }
+  ]
+}
