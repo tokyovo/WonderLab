@@ -2,13 +2,13 @@
 // the name and a line under it, and a way back.
 import { router } from "expo-router";
 import { useRef, useState, type ComponentProps, type ComponentRef, type ReactNode, type Ref } from "react";
-import { View, type ScrollView } from "react-native";
+import { View, useWindowDimensions, type ScrollView } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
 import { SectionTabs } from "./page-parts.tsx";
 import { PictureScreen } from "./picture.tsx";
-import { PAGE_WIDTH, SPACE } from "./theme.ts";
+import { MIN_TOUCH, PAGE_WIDTH, SPACE } from "./theme.ts";
 import { Heading, RoundButton, Screen, Txt } from "./ui.tsx";
 
 function BackButton() {
@@ -22,6 +22,9 @@ function BackButton() {
     />
   );
 }
+
+// Lower than this is half a phone, or a phone on its side.
+const SHORT = 480;
 
 // Long words take room from the picture and from their own size, so the story
 // still starts on the first screen of a small phone.
@@ -48,25 +51,29 @@ export function ReadingScreen({ testID, headerID, art, title, dek, credit, contr
 } & Pick<ComponentProps<typeof PictureScreen>, "art" | "onHeader"> & { scroll?: Ref<ComponentRef<typeof ScrollView>> }) {
   const { theme } = useApp();
   const insets = useSafeAreaInsets();
+  const { width, height } = useWindowDimensions();
   const { heading, picture } = fit(title, dek);
+  // With so little height the story needs the picture's place.
+  const short = height < SHORT && width > height;
+  const name = <Heading size={short ? 22 : heading}>{title}</Heading>;
   return (
     <View style={{ flex: 1, backgroundColor: theme.palette.paper, paddingBottom: insets.bottom }}>
       <PictureScreen
         {...screen}
         testID={testID}
-        size={picture}
+        size={short ? "none" : picture}
         art={art}
         controls={
           <>
             <BackButton />
-            <View style={{ flex: 1 }} />
+            <View style={{ flex: 1, minHeight: MIN_TOUCH, justifyContent: "center" }}>{short ? name : null}</View>
             {controls}
           </>
         }
       >
         {notice}
         <View testID={headerID} style={{ gap: SPACE.xs }}>
-          <Heading size={heading}>{title}</Heading>
+          {short ? null : name}
           <Txt size={16} tone="muted">
             {dek}
           </Txt>

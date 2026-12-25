@@ -23,7 +23,6 @@ import { articlePause } from "../../article-pause.ts";
 import { ReadingTools } from "../../controls.tsx";
 import { UI, fill } from "../../copy.ts";
 import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "../../grown-up-gate.tsx";
-import { Icon } from "../../icon.tsx";
 import { useNarration } from "../../listen-bar.tsx";
 import { LockedWonder } from "../../locked.tsx";
 import { speakingIndex } from "../../narration.ts";
@@ -34,7 +33,7 @@ import { Body, Paragraph, Points, Sources, Word, type Middle } from "../../reade
 import { PlainScreen, ReadingScreen, useSections } from "../../reading-screen.tsx";
 import { fullPassport, isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Art, BigButton, Button, Card, Heading, RoundButton, Screen, Title, Txt } from "../../ui.tsx";
+import { Art, BigButton, Button, Card, Heading, Mark, RoundButton, Screen, Title, Txt } from "../../ui.tsx";
 import { useTextScale } from "../../use-grid.ts";
 import { useLoad } from "../../use-load.ts";
 import { useOpened } from "../../use-opened.ts";
@@ -338,11 +337,8 @@ function Vocabulary({ topic }: { topic: Topic }) {
         >
           <Word term={open.term} meaning={open.explanation[locale]} />
           {isWordSaved(state.savedWords, { id: open.id, slug: topic.slug }) ? (
-            <View testID="vocab-saved" style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: SPACE.sm }}>
-              <Icon name="check" size={theme.size(20)} tone="ok" />
-              <Txt tone="ok" bold>
-                {t.savedWord}
-              </Txt>
+            <View testID="vocab-saved" style={{ minHeight: MIN_TOUCH, justifyContent: "center" }}>
+              <Mark icon="check" label={t.savedWord} />
             </View>
           ) : (
             <Button
@@ -526,14 +522,7 @@ function Related({
               openArticle(item.slug);
             }}
           >
-            {seen ? (
-              <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.xs }}>
-                <Icon name="check" size={theme.size(16)} tone="ok" />
-                <Txt size={14} tone="ok" bold>
-                  {t.explored}
-                </Txt>
-              </View>
-            ) : null}
+            {seen ? <Mark icon="check" label={t.explored} /> : null}
           </PictureCard>
         );
       })}
