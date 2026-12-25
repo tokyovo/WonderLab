@@ -1,0 +1,179 @@
+{
+  "slug": "what-are-prime-numbers",
+  "category": "science",
+  "color": "berry",
+  "icon": "🍪",
+  "title": {
+    "en": "What Are Prime Numbers?",
+    "vi": "Số nguyên tố là gì?"
+  },
+  "hook": {
+    "en": "Some numbers can never be shared out fairly. They are called primes.",
+    "vi": "Có những số không thể chia đều cho ai cả. Đó là các số nguyên tố."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of cookies. Six cookies make two equal rows of three, but seven cookies stay in one long row",
+      "vi": "Hình vẽ những chiếc bánh quy. Sáu chiếc xếp được thành hai hàng, mỗi hàng ba chiếc, còn bảy chiếc chỉ xếp được thành một hàng dài"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 2024, a huge new prime number was found. How many digits does it have?",
+      "vi": "Năm 2024, người ta tìm ra một số nguyên tố khổng lồ. Số đó có bao nhiêu chữ số?"
+    },
+    "choices": [
+      {
+        "en": "41",
+        "vi": "41"
+      },
+      {
+        "en": "About 4,000",
+        "vi": "Khoảng 4.000"
+      },
+      {
+        "en": "More than 41 million",
+        "vi": "Hơn 41 triệu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It has 41,024,320 digits. Reading it out loud, one digit every second, would take you over 15 months!",
+      "vi": "Số đó có 41.024.320 chữ số. Nếu đọc to mỗi giây một chữ số, bạn phải đọc hơn 15 tháng!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You have 6 cookies. You can put them in 2 equal rows. Now take 7 cookies. Try 2 rows, or 3. It never works! They only fit in one long row.\n\nNumbers like 7 are called prime numbers. You can only divide them evenly by 1 and by themselves. The first ones are 2, 3, 5, 7, 11 and 13.\n\nPrimes never run out. People use computers to hunt for bigger and bigger ones. The biggest one found so far has over 41 million digits!",
+      "explorer": "Pick a number and try to split it into equal groups. Twelve is easy: 2 groups of 6, or 3 groups of 4. Thirteen will not split at all, except into single pieces. A number above 1 that can be divided evenly only by 1 and by itself is called prime.\n\nPrimes are like building blocks. You can make every other whole number above 1 by multiplying primes. For example, 12 is 2 × 2 × 3. No other set of primes will give you 12.\n\nWill we ever find the last one? No. More than 2,000 years ago, the Greek mathematician Euclid proved that primes go on forever.\n\nThe largest prime known today was announced in 2024. To make it, multiply 136,279,841 twos together and take away 1. Luke Durant found it with powerful computers in 17 countries.",
+      "adult": "Every whole number above 1 is either a prime or a product of primes, and there is only one way to build it. That makes primes something like the atoms of arithmetic. It is also the main reason why 1 is left out. If 1 counted as prime, you could write 6 as 2 × 3, or 1 × 2 × 3, or 1 × 1 × 2 × 3, and the neat rule would be ruined.\n\nAround 300 BC, Euclid showed that no list of primes is ever complete. Multiply all the primes on your list and add 1. Dividing the result by any prime on the list leaves 1 over. So it must be built from some prime that you missed.\n\nThe hunt for giants still goes on. In October 2024, the volunteer project GIMPS announced a prime of 41,024,320 digits. It was found by Luke Durant, a former chip company employee who rented computing power around the world.\n\nPrimes may even matter to insects. In the eastern United States, some cicadas come out of the ground together every 13 or every 17 years, and both numbers are prime. One idea is that such cycles rarely match those of their enemies or of other cicadas. Biologists have not agreed on the reason.",
+      "deep_dive": "Euclid proved around 300 BC that primes never end, but he could not say where the next one would be. Nobody has a simple formula for that even now. Between 89 and 97 there is not a single prime, while 101 and 103 sit almost side by side.\n\nSeen from far away, there is order. Primes thin out at a steady pace. Near one thousand, about one number in seven is prime. Near one million, it is about one in fourteen. This pattern, the prime number theorem, was proved at the end of the 19th century. How far the true count can stray from it is linked to the Riemann hypothesis of 1859, one of the most famous unsolved problems in mathematics.\n\nOther puzzles are easy to state and still open. In 1742, Christian Goldbach suspected that every even number above 2 is the sum of two primes: 8 is 3 + 5, and 20 is 7 + 13. Computers have checked this up to 4 billion billion without a failure, but checking is not proof. Nor do we know whether twin primes, pairs like 11 and 13, go on forever. In 2013, Yitang Zhang made a breakthrough. He showed that endlessly many pairs of primes lie less than 70 million apart. Within a year, others cut that gap to 246. The goal is 2.\n\nRecord primes are nearly always of one special kind: multiply many twos together and subtract 1. They are named after Marin Mersenne, a French monk of the 17th century, and there is a fast test for them. Only 52 were known when the latest was announced in 2024.\n\nWhat is all this good for? For a long time, almost nothing. Then, in the 1970s, mathematicians found that multiplying two large primes is easy, while undoing the multiplication is extremely hard. That idea now helps to protect messages online."
+    },
+    "vi": {
+      "kids": "Bạn có 6 chiếc bánh quy. Bạn xếp được thành 2 hàng bằng nhau. Giờ lấy 7 chiếc nhé. Thử xếp 2 hàng, rồi 3 hàng xem. Không lần nào đều cả! Bảy chiếc bánh chỉ xếp được thành một hàng dài.\n\nNhững số như số 7 gọi là số nguyên tố. Chúng chỉ chia hết cho 1 và cho chính mình. Các số nguyên tố đầu tiên là 2, 3, 5, 7, 11 và 13.\n\nSố nguyên tố không bao giờ hết. Người ta dùng máy tính để săn tìm những số ngày càng lớn. Số lớn nhất tìm được đến nay có hơn 41 triệu chữ số!",
+      "explorer": "Bạn hãy chọn một số rồi thử chia thành các nhóm bằng nhau. Số 12 thì dễ: 2 nhóm 6, hoặc 3 nhóm 4. Còn số 13 thì chịu, trừ khi chia thành từng cái một. Số lớn hơn 1 mà chỉ chia hết cho 1 và cho chính nó được gọi là số nguyên tố.\n\nSố nguyên tố giống như những viên gạch. Mọi số tự nhiên khác lớn hơn 1 đều có thể tạo ra bằng cách nhân các số nguyên tố với nhau. Chẳng hạn, 12 bằng 2 × 2 × 3. Không có bộ số nguyên tố nào khác nhân lại bằng 12.\n\nLiệu có ngày ta tìm được số nguyên tố cuối cùng không? Không đâu. Hơn 2.000 năm trước, nhà toán học Hy Lạp Euclid (Ơ-clit) đã chứng minh rằng các số nguyên tố kéo dài mãi mãi.\n\nSố nguyên tố lớn nhất hiện nay được công bố năm 2024. Muốn có nó, hãy nhân 136.279.841 số 2 với nhau rồi trừ đi 1. Luke Durant tìm ra số này nhờ những máy tính rất mạnh đặt ở 17 nước.",
+      "adult": "Mọi số tự nhiên lớn hơn 1 hoặc là số nguyên tố, hoặc là tích của các số nguyên tố, và chỉ có một cách phân tích duy nhất. Vì thế, có thể coi số nguyên tố như những nguyên tử của số học. Đó cũng là lí do chính khiến số 1 không được xếp vào nhóm này. Nếu 1 là số nguyên tố, ta có thể viết 6 = 2 × 3, hoặc 1 × 2 × 3, hoặc 1 × 1 × 2 × 3, và quy tắc gọn gàng kia sẽ hỏng mất.\n\nKhoảng năm 300 trước Công nguyên, Euclid chỉ ra rằng không danh sách số nguyên tố nào là đầy đủ. Hãy nhân tất cả các số nguyên tố trong danh sách rồi cộng thêm 1. Đem kết quả chia cho bất kì số nào trong danh sách cũng dư 1. Vậy nó phải được tạo nên từ một số nguyên tố mà bạn đã bỏ sót.\n\nCuộc săn tìm những số khổng lồ vẫn tiếp diễn. Tháng 10 năm 2024, dự án tình nguyện GIMPS công bố một số nguyên tố có 41.024.320 chữ số. Người tìm ra nó là Luke Durant, từng làm việc cho một hãng sản xuất chip, đã thuê máy tính ở nhiều nơi trên thế giới.\n\nCó thể số nguyên tố còn quan trọng với cả côn trùng. Ở miền đông nước Mỹ, có những loài ve sầu cứ 13 năm hoặc 17 năm mới cùng nhau chui lên khỏi mặt đất, mà cả hai số ấy đều là số nguyên tố. Có ý kiến cho rằng nhờ vậy chu kì của chúng hiếm khi trùng với chu kì của kẻ thù hay của các đàn ve khác. Các nhà sinh học vẫn chưa thống nhất về nguyên nhân.",
+      "deep_dive": "Khoảng năm 300 trước Công nguyên, Euclid chứng minh rằng các số nguyên tố không bao giờ hết, nhưng ông không nói được số tiếp theo nằm ở đâu. Đến nay vẫn chưa ai có công thức đơn giản nào cho việc đó. Giữa 89 và 97 không có số nguyên tố nào, trong khi 101 và 103 lại gần như đứng sát nhau.\n\nNhìn từ xa thì mọi thứ có trật tự hơn. Các số nguyên tố thưa dần một cách đều đặn. Ở quanh số một nghìn, cứ khoảng bảy số thì có một số nguyên tố. Ở quanh số một triệu, khoảng mười bốn số mới có một. Quy luật này gọi là định lí số nguyên tố, được chứng minh vào cuối thế kỉ 19. Số lượng thật có thể lệch khỏi quy luật bao nhiêu thì lại liên quan đến giả thuyết Riemann năm 1859, một trong những bài toán chưa giải được nổi tiếng nhất.\n\nCó những câu đố phát biểu rất dễ mà vẫn chưa có lời giải. Năm 1742, Christian Goldbach dự đoán rằng mọi số chẵn lớn hơn 2 đều là tổng của hai số nguyên tố: 8 bằng 3 + 5, còn 20 bằng 7 + 13. Máy tính đã kiểm tra đến 4 tỉ tỉ mà chưa thấy trường hợp nào sai, nhưng kiểm tra không phải là chứng minh. Ta cũng chưa biết các số nguyên tố sinh đôi, tức những cặp như 11 và 13, có kéo dài mãi hay không. Năm 2013, Yitang Zhang (Trương Ích Đường) tạo ra bước đột phá. Ông chứng minh rằng có vô số cặp số nguyên tố cách nhau chưa đến 70 triệu. Chỉ trong một năm, những người khác rút khoảng cách ấy xuống còn 246. Đích đến là 2.\n\nCác số nguyên tố kỉ lục hầu như luôn thuộc một loại đặc biệt: nhân thật nhiều số 2 với nhau rồi trừ đi 1. Chúng mang tên Marin Mersenne, một tu sĩ người Pháp thế kỉ 17, và có một cách kiểm tra nhanh dành riêng cho chúng. Khi số mới nhất được công bố năm 2024, người ta mới biết 52 số như vậy.\n\nTất cả những điều này để làm gì? Trong một thời gian dài, hầu như chẳng để làm gì. Rồi vào những năm 1970, các nhà toán học nhận ra rằng nhân hai số nguyên tố lớn thì dễ, còn làm ngược lại thì cực kì khó. Ngày nay, ý tưởng ấy góp phần bảo vệ các tin nhắn trên mạng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some cicadas in the United States stay underground for 13 or 17 years, then all come out together. Both numbers are prime!",
+    "vi": "Ở Mỹ có những loài ve sầu sống dưới đất 13 hoặc 17 năm rồi mới cùng nhau chui lên. Cả hai số ấy đều là số nguyên tố!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "divide evenly",
+        "vi": "chia hết"
+      },
+      "meaning": {
+        "en": "To share into equal groups with nothing left over.",
+        "vi": "Chia thành các phần bằng nhau mà không còn thừa."
+      }
+    },
+    {
+      "term": {
+        "en": "digit",
+        "vi": "chữ số"
+      },
+      "meaning": {
+        "en": "One of the ten signs from 0 to 9 that we use to write numbers.",
+        "vi": "Một trong mười kí hiệu từ 0 đến 9 dùng để viết số."
+      }
+    },
+    {
+      "term": {
+        "en": "proof",
+        "vi": "chứng minh"
+      },
+      "meaning": {
+        "en": "Steps of clear thinking that show something must be true.",
+        "vi": "Các bước suy luận rõ ràng cho thấy một điều chắc chắn đúng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which of these is a prime number?",
+        "vi": "Số nào sau đây là số nguyên tố?"
+      },
+      "choices": [
+        {
+          "en": "6",
+          "vi": "6"
+        },
+        {
+          "en": "7",
+          "vi": "7"
+        },
+        {
+          "en": "12",
+          "vi": "12"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Seven cookies will not go into equal rows. 6 is 2 × 3, and 12 is 3 × 4.",
+        "vi": "Bảy chiếc bánh không xếp thành các hàng bằng nhau được. Còn 6 bằng 2 × 3, và 12 bằng 3 × 4."
+      }
+    },
+    {
+      "question": {
+        "en": "Will we ever run out of prime numbers?",
+        "vi": "Có bao giờ hết số nguyên tố không?"
+      },
+      "choices": [
+        {
+          "en": "No, they go on forever",
+          "vi": "Không, chúng kéo dài mãi mãi"
+        },
+        {
+          "en": "Yes, the last one is 13",
+          "vi": "Có, số cuối cùng là 13"
+        },
+        {
+          "en": "Yes, in about 17 years",
+          "vi": "Có, khoảng 17 năm nữa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A Greek mathematician named Euclid proved it more than 2,000 years ago.",
+        "vi": "Nhà toán học Hy Lạp Euclid đã chứng minh điều này từ hơn 2.000 năm trước."
+      }
+    }
+  ],
+  "related": [
+    "how-codes-use-primes",
+    "what-is-infinity",
+    "what-is-zero"
+  ],
+  "sources": [
+    {
+      "title": "GIMPS: Largest known prime number discovered",
+      "url": "https://www.mersenne.org/primes/press/M136279841.html"
+    },
+    {
+      "title": "University of St Andrews: Prime numbers",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/"
+    },
+    {
+      "title": "US Forest Service: Bird predation and periodical cicadas",
+      "url": "https://research.fs.usda.gov/treesearch/42410"
+    },
+    {
+      "title": "Wikipedia: Prime number",
+      "url": "https://en.wikipedia.org/wiki/Prime_number"
+    },
+    {
+      "title": "Wikipedia: Goldbach's conjecture",
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+    },
+    {
+      "title": "Wikipedia: Twin prime",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+    }
+  ]
+}
