@@ -23,8 +23,8 @@
   },
   "guess": {
     "question": {
-      "en": "What could Queen Cleopatra do that the kings and queens of her family before her did not?",
-      "vi": "Nữ hoàng Cleopatra làm được điều gì mà các vua trước trong dòng họ không làm?"
+      "en": "An old writer says Queen Cleopatra learned to do something that most rulers in her family never bothered with. What?",
+      "vi": "Một người viết sách thời xưa kể rằng Cleopatra học được một điều mà phần lớn các vua trước trong dòng họ chẳng buồn học. Điều gì?"
     },
     "choices": [
       {
@@ -42,8 +42,8 @@
     ],
     "correct": 1,
     "why": {
-      "en": "Her family came from Greece and spoke Greek. As far as we know, she was the first of them to learn Egyptian.",
-      "vi": "Dòng họ bà gốc Hy Lạp và nói tiếng Hy Lạp. Theo những gì ta biết, bà là người đầu tiên trong số đó học tiếng Ai Cập."
+      "en": "Her family came from Greece and spoke Greek. The writer Plutarch says that most of them hardly tried to learn Egyptian.",
+      "vi": "Dòng họ bà gốc Hy Lạp và nói tiếng Hy Lạp. Plutarchus kể rằng phần lớn họ chẳng mấy khi chịu học tiếng Ai Cập."
     }
   },
   "body": {
@@ -124,8 +124,8 @@
     },
     {
       "question": {
-        "en": "What did old writers praise most about her?",
-        "vi": "Người viết sách thời xưa khen điều gì ở bà nhất?"
+        "en": "What did an old writer praise most about her?",
+        "vi": "Một người viết sách thời xưa khen điều gì ở bà nhất?"
       },
       "choices": [
         {
@@ -143,8 +143,8 @@
       ],
       "correct": 2,
       "why": {
-        "en": "They said that people loved to listen to her.",
-        "vi": "Họ kể rằng ai cũng thích nghe bà nói."
+        "en": "Plutarch, who lived later, wrote that just hearing her voice was a pleasure.",
+        "vi": "Plutarchus, người sống sau bà, viết rằng chỉ nghe giọng bà thôi cũng đã thích."
       }
     }
   ],
