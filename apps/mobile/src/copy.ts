@@ -34,6 +34,24 @@ const EN = {
   resultOne: "1 wonder",
   resultMany: "{n} wonders",
   notInApp: "This wonder is not in your app yet. Connect to the internet and try again.",
+  discoveries: "Discoveries",
+  discoverySearch: "Search discoveries",
+  discoveryOne: "1 discovery",
+  discoveryMany: "{n} discoveries",
+  discoveryNoMatch: "No discoveries match that search.",
+  discoveryLoading: "Getting the discoveries…",
+  discoveryOnPhone: "On this phone",
+  discoveryUnreachable: "We can't get new discoveries right now",
+  discoveryUnreachableNone: "They come over the internet. Check the connection and try again. Everything in Play still works.",
+  discoveryUnreachableSaved: "You can still open the ones marked “✓ On this phone”.",
+  discoveryNotSaved: "This one isn't on your phone yet",
+  discoveryNotSavedBody: "It comes over the internet. Check the connection and try again. After you open it once, you can read it without the internet.",
+  discoveryNotFound: "We couldn't find that discovery.",
+  discoveryWords: "New words",
+  discoveryPhoto: "Photo: {credit} · {license}",
+  discoveryPhotoPage: "The photo, by {credit}",
+  discoveryDrawing: "Drawing: WonderLab",
+  publicDomain: "Public domain",
   language: "Language",
   depth: "Depth",
   comfort: "Reading comfort",
@@ -308,6 +326,24 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     resultOne: "1 chủ đề",
     resultMany: "{n} chủ đề",
     notInApp: "Bài này chưa có trong ứng dụng của bạn. Hãy kết nối mạng rồi thử lại.",
+    discoveries: "Khám phá",
+    discoverySearch: "Tìm bài khám phá",
+    discoveryOne: "1 bài khám phá",
+    discoveryMany: "{n} bài khám phá",
+    discoveryNoMatch: "Chưa tìm thấy bài khám phá phù hợp.",
+    discoveryLoading: "Đang tải các bài khám phá…",
+    discoveryOnPhone: "Có sẵn trong máy",
+    discoveryUnreachable: "Hiện chưa tải được bài mới",
+    discoveryUnreachableNone: "Các bài khám phá cần có mạng để tải về. Hãy kiểm tra kết nối rồi thử lại. Mọi thứ ở mục Chơi vẫn dùng được nhé.",
+    discoveryUnreachableSaved: "Bạn vẫn mở được những bài có dấu “✓ Có sẵn trong máy”.",
+    discoveryNotSaved: "Bài này chưa có trong máy",
+    discoveryNotSavedBody: "Cần có mạng để tải bài này về. Hãy kiểm tra kết nối rồi thử lại. Mở được một lần rồi, bạn có thể đọc lại cả khi không có mạng.",
+    discoveryNotFound: "Không tìm thấy bài khám phá này.",
+    discoveryWords: "Từ mới",
+    discoveryPhoto: "Ảnh: {credit} · {license}",
+    discoveryPhotoPage: "Trang gốc của ảnh, {credit}",
+    discoveryDrawing: "Hình vẽ: WonderLab",
+    publicDomain: "Phạm vi công cộng",
     language: "Ngôn ngữ",
     depth: "Độ sâu",
     comfort: "Đọc dễ chịu",
@@ -552,6 +588,11 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
 export function wonderCount(locale: Locale, count: number): string {
   const copy = UI[locale];
   return count === 1 ? copy.resultOne : copy.resultMany.replace("{n}", String(count));
+}
+
+export function discoveryCount(locale: Locale, count: number): string {
+  const copy = UI[locale];
+  return count === 1 ? copy.discoveryOne : fill(copy.discoveryMany, { n: count });
 }
 
 export const MILESTONE_COPY: Record<

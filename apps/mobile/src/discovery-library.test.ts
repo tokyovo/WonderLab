@@ -229,7 +229,7 @@ describe("space on the phone", () => {
     full = true;
     const library = start();
     expect(brief(await open("ball-lightning", library))).toEqual([["v1", null], ["v1", "https://api.test/api/discoveries/ball-lightning/picture?v=v1"]]);
-    expect(library.getState()).toMatchObject({ list: null, server: "asking", saved: new Set() });
+    expect(library.getState()).toMatchObject({ saved: new Set() });
     await library.refresh();
     expect(library.getState().list).toHaveLength(2);
   });

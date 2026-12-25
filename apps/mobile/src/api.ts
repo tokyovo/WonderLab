@@ -3,6 +3,7 @@
 // for two things only: a topic a link names that this version does not have,
 // and Discoveries (see discovery-library.ts).
 import { parseTopic, type Topic, type TopicSlug } from "@wonderlab/shared";
+import { API_BASE_URL } from "./config.ts";
 
 export const DEFAULT_TIMEOUT_MS = 8000;
 
@@ -11,6 +12,9 @@ export type Server = {
   readonly fetch: typeof fetch;
   readonly timeoutMs?: number;
 };
+
+// Browsers reject a fetch that is called as a method of another object.
+export const ourServer: Server = { baseUrl: API_BASE_URL, fetch: (input, init) => fetch(input, init) };
 
 export type TopicLookup = (slug: TopicSlug) => Promise<Topic | null>;
 

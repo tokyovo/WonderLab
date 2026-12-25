@@ -20,7 +20,9 @@ export type ListedDiscovery = DiscoveryCard & { readonly version: string };
 export type LibraryState = {
   // Null until the phone or the server has given one.
   readonly list: readonly ListedDiscovery[] | null;
-  readonly server: "asking" | "reached" | "unreachable";
+  // How the last try went. It stays while the next one is under way.
+  readonly server: "unknown" | "reached" | "unreachable";
+  readonly asking: boolean;
   readonly saved: ReadonlySet<string>;
 };
 
@@ -85,7 +87,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
   maxBytes?: number;
   now?: () => number;
 }): DiscoveryLibrary {
-  let state: LibraryState = { list: null, server: "asking", saved: new Set() };
+  let state: LibraryState = { list: null, server: "unknown", asking: false, saved: new Set() };
   let tag: string | null = null;
   // Oldest first.
   let opened: readonly string[] = [];
@@ -123,7 +125,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
   }
 
   async function askForList(): Promise<void> {
-    set({ server: "asking" });
+    set({ asking: true });
     try {
       await ask(
         server,
@@ -142,9 +144,9 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
         tag === null ? {} : { "if-none-match": tag },
       );
       reachedAt = now();
-      set({ server: "reached" });
+      set({ server: "reached", asking: false });
     } catch {
-      set({ server: "unreachable" });
+      set({ server: "unreachable", asking: false });
     }
   }
 
@@ -240,6 +242,9 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
       void markOpened(slug);
       await refresh();
       if (state.server === "unreachable") return;
+    } else {
+      // For the cards of related Discoveries.
+      void refresh();
     }
     const current = state.list?.find((card) => card.slug === slug)?.version;
     if (!item || item.version !== current) {

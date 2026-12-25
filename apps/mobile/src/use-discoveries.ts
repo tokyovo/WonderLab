@@ -1,14 +1,10 @@
 import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
-import type { Server } from "./api.ts";
-import { API_BASE_URL } from "./config.ts";
+import { ourServer } from "./api.ts";
 import { discoveryFiles } from "./discovery-files";
 import { createDiscoveryLibrary, type LibraryState, type OpenedDiscovery } from "./discovery-library.ts";
 
-// Browsers reject a fetch that is called as a method of another object.
-export const server: Server = { baseUrl: API_BASE_URL, fetch: (input, init) => fetch(input, init) };
-
 // Reads no file and asks for nothing until a screen about Discoveries opens.
-const library = createDiscoveryLibrary({ files: discoveryFiles, server });
+const library = createDiscoveryLibrary({ files: discoveryFiles, server: ourServer });
 
 export const refreshDiscoveries = (): void => void library.refresh();
 
