@@ -12,14 +12,11 @@
     "vi": "Borobudur trông như một ngọn núi đá. Bên trong nó đúng là có một quả đồi."
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC BY 2.0",
-    "sourceUrl": "https://example.org"
+      "en": "Drawing of Borobudur temple from the front. Stone steps rise like a mountain, with small stone bells and one big bell at the top.",
+      "vi": "Tranh vẽ đền Borobudur nhìn từ phía trước. Các bậc đá cao dần như ngọn núi, trên đỉnh có những chuông đá nhỏ và một chuông lớn."
+    }
   },
   "guess": {
     "question": {
