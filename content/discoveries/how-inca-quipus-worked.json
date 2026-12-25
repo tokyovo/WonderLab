@@ -1,0 +1,175 @@
+{
+  "slug": "how-inca-quipus-worked",
+  "category": "history",
+  "color": "ember",
+  "icon": "🪢",
+  "title": {
+    "en": "The Empire That Wrote in Knots",
+    "vi": "Đế chế ghi sổ bằng nút thắt"
+  },
+  "hook": {
+    "en": "The Inca ran a huge empire without pen or paper. They used string.",
+    "vi": "Người Inca cai quản một đế chế rộng lớn không cần giấy bút. Họ dùng dây."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "PICTURE",
+      "vi": "PICTURE"
+    },
+    "credit": "PICTURE",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://example.org"
+  },
+  "guess": {
+    "question": {
+      "en": "This bundle of strings was very important to the Inca. What was it for?",
+      "vi": "Chùm dây này từng rất quan trọng với người Inca. Nó dùng để làm gì?"
+    },
+    "choices": [
+      {
+        "en": "Keeping records",
+        "vi": "Ghi sổ sách"
+      },
+      {
+        "en": "Catching big fish",
+        "vi": "Bắt cá lớn"
+      },
+      {
+        "en": "Dancing at parties",
+        "vi": "Múa trong lễ hội"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The knots stand for numbers. With them, officials kept track of people, work and goods.",
+      "vi": "Mỗi nhóm nút thắt là một con số. Nhờ đó các viên quan theo dõi được dân số, công việc và hàng hóa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Inca lived in the high mountains of South America. They ruled over millions of people. But nobody has ever found a book written by them!\n\nThey kept their records on strings. A quipu had one thick cord with many thin strings hanging from it. The strings had different colors, and people tied knots in them.\n\nThe knots were numbers. Three knots in one place meant thirty. The same three knots higher up meant three hundred! Special people learned how to tie and read them.",
+      "explorer": "How do you write 243 with a piece of string? The Inca had a clever answer. On each string of a quipu, the place of a knot was as important as the knot itself.\n\nNear the bottom were the ones. Above them came the tens, and higher still the hundreds. So 243 was two knots at the top, four in the middle and a special long knot with three turns at the bottom. And zero? They simply left a gap.\n\nThis is just how our own numbers work. In 243, the place of the 2 tells you that it means two hundred.\n\nTrained quipu keepers used the strings to record how many people lived in a village and how much work they owed the empire. The Inca paid taxes with work, not with money.\n\nLater on, Spanish conquerors took over the Inca lands. Slowly the skill of reading quipus was forgotten. Today fewer than 1,400 old ones are left in the world.",
+      "adult": "An empire needs bookkeeping. The Inca ruled much of the Andes, and to do so they had to know how many people lived where, who had already worked for the state and what was in the storehouses. They noted it down on knotted cords. The word quipu, or khipu, comes from the Quechua word for knot.\n\nFor centuries nobody outside the Andes could read them. In the 1920s Leland Locke showed that groups of knots stood for digits, arranged in ones, tens and hundreds. Later the mathematicians Marcia and Robert Ascher studied hundreds of quipus and found the best proof possible: the sums work out. One cord often holds exactly the total of several others.\n\nA find from Puruchuco, near Lima, shows how the system may have worked in practice. Under the floor of a house lay 21 quipus. Seven of them fit together in three levels. The numbers on the lower ones add up to those on the next level, much as local reports are combined for a head office.\n\nThe Spanish at first accepted quipus as evidence in court. But in 1583 church leaders ordered some to be burned, because they recorded offerings to other gods. Others stayed in use beside pen and paper. In a few villages in the Andes, old quipus are still treasured today.",
+      "deep_dive": "The numbers have been read. What about the rest? Quipus have many features that Locke's system does not explain: the color of a cord, its fiber, the direction in which it was spun and how it was tied on. Some knots also break the rules for numbers. It is hard to believe that all this meant nothing.\n\nResearchers disagree about what it did mean. Some think quipus worked like notes for a speaker. They held the key facts, and the keeper knew the story by heart. Others see a set of symbols that carry meaning without spelling out words, a bit like musical notes. A few believe that some quipus did record sounds.\n\nTwo finds give hope. At the start of some quipus from Puruchuco there are three figure-eight knots in a row. They may be the name of the place, which would make them the first Inca \"word\" we can read. But they could also name the keeper or the subject. In the village of San Juan de Collata, the anthropologist Sabine Hyland was shown quipus which, people there said, were letters from a time of rebellion in the 1700s. She argues that colors and animal fibers at the end spell out family names. These cords are much later than the Inca, though, so European writing may have influenced them.\n\nWhat experts would love to have is the same text in cords and in a known script. The closest thing so far is six quipus from Peru's Santa Valley, which may match a Spanish document from the same area.\n\nWho made them? Spanish writers spoke only of a few high officials. In 2025, Hyland's team tested human hair tied into an Inca quipu. The chemistry pointed to someone who ate potatoes and beans, with little meat or maize, so probably a commoner. Perhaps many more people knew the knots than we thought. And there is one lovely early report from 1533. When Spanish soldiers took goods from an Inca storehouse, the keepers untied some knots and tied new ones in another place. Even then, the books had to balance."
+    },
+    "vi": {
+      "kids": "Người Inca sống trên vùng núi cao ở Nam Mỹ. Họ cai quản hàng triệu người. Vậy mà chưa ai tìm thấy cuốn sách nào do họ viết!\n\nHọ ghi chép bằng dây. Một chiếc quipu có một sợi dây to, bên dưới treo nhiều sợi dây nhỏ. Dây có nhiều màu, và trên dây có những nút thắt.\n\nNút thắt chính là con số. Ba nút ở chỗ này là ba mươi. Cũng ba nút ấy mà thắt ở chỗ cao hơn thì thành ba trăm! Có những người được học riêng cách thắt và cách đọc.",
+      "explorer": "Làm sao viết số 243 bằng một sợi dây? Người Inca có cách rất thông minh. Trên mỗi sợi dây của chiếc quipu, vị trí của nút thắt cũng quan trọng như chính cái nút.\n\nGần cuối dây là hàng đơn vị. Phía trên là hàng chục, cao hơn nữa là hàng trăm. Vậy 243 là hai nút ở trên, bốn nút ở giữa và một nút dài đặc biệt quấn ba vòng ở dưới cùng. Còn số không thì sao? Họ chỉ việc để trống một khoảng.\n\nCác con số của chúng ta cũng hoạt động đúng như thế. Trong số 243, nhờ vị trí mà ta biết số 2 nghĩa là hai trăm.\n\nNhững người giữ quipu được đào tạo hẳn hoi. Họ dùng dây để ghi một làng có bao nhiêu người và phải làm bao nhiêu việc cho đế chế. Người Inca đóng thuế bằng công sức chứ không bằng tiền.\n\nVề sau, người Tây Ban Nha xâm chiếm vùng đất của người Inca. Dần dần không còn ai biết đọc quipu nữa. Ngày nay cả thế giới chỉ còn chưa đến 1.400 chiếc quipu cổ.",
+      "adult": "Đế chế nào cũng cần sổ sách. Người Inca cai trị phần lớn vùng Andes, và muốn vậy họ phải biết ở đâu có bao nhiêu dân, ai đã làm việc cho nhà nước rồi, trong kho còn những gì. Họ ghi tất cả lên những sợi dây thắt nút. Từ quipu, hay khipu, bắt nguồn từ chữ \"nút thắt\" trong tiếng Quechua.\n\nSuốt nhiều thế kỷ, không ai ngoài vùng Andes đọc được chúng. Đến thập niên 1920, Leland Locke chỉ ra rằng mỗi nhóm nút là một chữ số, xếp theo hàng đơn vị, chục và trăm. Về sau, hai nhà nghiên cứu Marcia và Robert Ascher khảo sát hàng trăm chiếc quipu và tìm được bằng chứng thuyết phục nhất: các phép cộng đều khớp. Một sợi dây thường ghi đúng bằng tổng của nhiều sợi khác.\n\nMột phát hiện ở Puruchuco, gần Lima, cho thấy hệ thống này có thể đã vận hành ra sao. Dưới nền một ngôi nhà có 21 chiếc quipu. Bảy chiếc trong số đó ghép được với nhau thành ba cấp. Các con số ở cấp dưới cộng lại thành con số ở cấp trên, giống như báo cáo của địa phương được gộp lại để gửi lên trung ương.\n\nLúc đầu, người Tây Ban Nha chấp nhận quipu làm bằng chứng trước tòa. Nhưng năm 1583, giới lãnh đạo nhà thờ ra lệnh đốt một số chiếc, vì chúng ghi lễ vật dâng cho các vị thần khác. Những chiếc khác vẫn được dùng song song với giấy bút. Ở vài ngôi làng vùng Andes, người ta đến nay vẫn trân trọng gìn giữ những chiếc quipu cũ.",
+      "deep_dive": "Phần con số thì đã đọc được. Còn phần còn lại thì sao? Quipu có nhiều đặc điểm mà cách đọc của Locke không giải thích được: màu dây, loại sợi, chiều xe sợi và cách buộc sợi dây vào dây chính. Một số nút cũng không theo quy tắc của con số. Thật khó tin rằng tất cả những thứ ấy đều vô nghĩa.\n\nCác nhà nghiên cứu chưa thống nhất được chúng có nghĩa gì. Có người cho rằng quipu giống như tờ ghi chú của người kể chuyện. Dây giữ những ý chính, còn người giữ quipu thuộc lòng câu chuyện. Người khác xem đó là một hệ thống ký hiệu mang ý nghĩa mà không ghi thành lời, hơi giống nốt nhạc. Một số ít tin rằng vài chiếc quipu có ghi cả âm thanh.\n\nCó hai phát hiện mang lại hy vọng. Ở đầu một số quipu tại Puruchuco có ba nút hình số tám liền nhau. Đó có thể là tên của địa điểm, và nếu đúng thì đây là \"từ\" đầu tiên của người Inca mà chúng ta đọc được. Nhưng đó cũng có thể là tên người giữ quipu hoặc chủ đề được ghi. Tại làng San Juan de Collata, nhà nhân học Sabine Hyland được cho xem những chiếc quipu mà theo lời dân làng là thư từ thời nổi dậy trong thế kỷ 18. Bà cho rằng màu sắc và loại lông thú ở cuối dây ghi lại tên các dòng họ. Tuy vậy, những sợi dây này ra đời sau thời Inca rất lâu, và có thể đã chịu ảnh hưởng của chữ viết châu Âu.\n\nĐiều giới chuyên môn mong mỏi là cùng một nội dung được ghi vừa bằng dây vừa bằng loại chữ đã biết. Gần với điều đó nhất cho đến nay là sáu chiếc quipu ở thung lũng Santa của Peru, có thể khớp với một văn bản Tây Ban Nha cùng vùng.\n\nAi đã làm ra chúng? Các tác giả Tây Ban Nha chỉ nhắc đến một số ít quan lớn. Năm 2025, nhóm của Hyland phân tích tóc người được buộc vào một chiếc quipu thời Inca. Kết quả cho thấy chủ nhân mớ tóc ăn khoai tây và các loại đậu, rất ít thịt hay ngô, nên có lẽ là một người dân thường. Biết đâu số người hiểu được nút thắt đông hơn ta vẫn tưởng. Và có một ghi chép thú vị từ năm 1533. Khi lính Tây Ban Nha lấy đồ trong một nhà kho của người Inca, những người giữ kho liền tháo vài nút rồi thắt nút mới ở chỗ khác. Ngay cả lúc ấy, sổ sách vẫn phải khớp."
+    }
+  },
+  "didYouKnow": {
+    "en": "An old writer from Peru said that the best quipu keepers could read their strings with their eyes closed, just by feeling the knots.",
+    "vi": "Một người Peru thời xưa viết rằng những người giữ quipu giỏi nhất có thể nhắm mắt mà vẫn đọc được, chỉ bằng cách sờ nút thắt."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "quipu",
+        "vi": "quipu"
+      },
+      "meaning": {
+        "en": "Strings with knots that hold numbers. Say KEE-poo.",
+        "vi": "Chùm dây thắt nút dùng để ghi con số. Đọc là ki-pu."
+      }
+    },
+    {
+      "term": {
+        "en": "empire",
+        "vi": "đế chế"
+      },
+      "meaning": {
+        "en": "Many lands and peoples under one ruler.",
+        "vi": "Nhiều vùng đất và dân tộc dưới quyền một người cai trị."
+      }
+    },
+    {
+      "term": {
+        "en": "record",
+        "vi": "ghi chép"
+      },
+      "meaning": {
+        "en": "Something kept so that facts are not forgotten.",
+        "vi": "Điều được lưu lại để sự việc không bị quên."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Three knots mean thirty. What do three knots higher up on the string mean?",
+        "vi": "Ba nút là ba mươi. Ba nút thắt ở chỗ cao hơn trên dây nghĩa là gì?"
+      },
+      "choices": [
+        {
+          "en": "Three",
+          "vi": "Ba"
+        },
+        {
+          "en": "Three hundred",
+          "vi": "Ba trăm"
+        },
+        {
+          "en": "Nothing at all",
+          "vi": "Không có nghĩa gì"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The place of a knot matters. Each step up the string makes the number ten times bigger.",
+        "vi": "Vị trí của nút rất quan trọng. Cứ lên cao một bậc, con số lại lớn gấp mười lần."
+      }
+    },
+    {
+      "question": {
+        "en": "What did a quipu look like?",
+        "vi": "Chiếc quipu trông như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "A flat stone with pictures",
+          "vi": "Phiến đá phẳng có hình vẽ"
+        },
+        {
+          "en": "A book made of leaves",
+          "vi": "Cuốn sách làm bằng lá cây"
+        },
+        {
+          "en": "A cord with hanging strings",
+          "vi": "Sợi dây to treo nhiều dây nhỏ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Many thin, colored strings hung from one thick cord. It was light and easy to carry.",
+        "vi": "Nhiều sợi dây nhỏ đủ màu treo trên một sợi dây to. Nó nhẹ và dễ mang theo."
+      }
+    }
+  ],
+  "related": [
+    "how-writing-began",
+    "how-inca-roads-held",
+    "how-maya-counted-time",
+    "the-dead-sea-scrolls"
+  ],
+  "sources": [
+    {
+      "title": "University of Cambridge, Plus magazine: The secrets of khipu",
+      "url": "https://plus.maths.org/content/not-just-knots-secrets-khipu"
+    },
+    {
+      "title": "University of St Andrews: Khipu discovery on Inka literacy",
+      "url": "https://news.st-andrews.ac.uk/archive/ancient-khipu-string-writing-discovery-upends-history-of-inka-literacy/"
+    },
+    {
+      "title": "National Geographic: New clues to the Inca string code",
+      "url": "https://www.nationalgeographic.com/history/article/inca-khipus-code-discovery-peru"
+    },
+    {
+      "title": "Wikipedia: Quipu",
+      "url": "https://en.wikipedia.org/wiki/Quipu"
+    }
+  ]
+}
