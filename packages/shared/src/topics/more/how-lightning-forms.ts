@@ -114,7 +114,7 @@ export const howLightningForms = defineTopic({
         didYouKnow: "Lightning makes the air around it about five times hotter than the surface of the Sun, but only for a moment.",
         quiz: {
           question: "Where should you go when you hear thunder?",
-          choices: ["Under a big tree", "Into a pond", "Into a solid building"],
+          choices: ["Under the biggest tree", "Into a nice cool pond", "Into a solid building"],
           correctIndex: 2,
           explanation: "A solid building keeps you safe. Trees and water do not.",
         },
@@ -142,9 +142,9 @@ export const howLightningForms = defineTopic({
         quiz: {
           question: "Why does the top of a thundercloud usually become positive?",
           choices: [
-            "Light, positive ice crystals are carried up there",
-            "It is closer to the Sun",
-            "Airplanes leave charge there",
+            "Light, positive ice crystals rise there",
+            "It is much closer to the Sun up there",
+            "Airplanes leave their charge there",
           ],
           correctIndex: 0,
           explanation: "The updraft lifts the small crystals, which pick up positive charge when they hit graupel.",
@@ -174,9 +174,9 @@ export const howLightningForms = defineTopic({
         quiz: {
           question: "Why is a lightning channel jagged?",
           choices: [
-            "Wind blows it sideways",
-            "Raindrops reflect it",
-            "It moves in steps, each guided only by nearby air",
+            "Strong wind keeps blowing it sideways",
+            "Falling raindrops reflect it around",
+            "It moves forward in short steps",
           ],
           correctIndex: 2,
           explanation: "The stepped leader advances in short jumps and reacts only to charge within about 50 meters of its tip.",
@@ -196,9 +196,9 @@ export const howLightningForms = defineTopic({
         quiz: {
           question: "What is the puzzle of lightning initiation?",
           choices: [
-            "Clouds contain no water",
-            "Measured electric fields seem too weak to break down air",
-            "Thunder arrives before the flash",
+            "Storm clouds contain no water at all",
+            "Fields in clouds seem too weak to start it",
+            "Thunder always arrives before the flash",
           ],
           correctIndex: 1,
           explanation: "Fields seen inside storms are generally below the threshold for conventional breakdown, so another process must help.",
@@ -252,9 +252,9 @@ export const howLightningForms = defineTopic({
         quiz: {
           question: "Vì sao đỉnh mây dông thường mang điện dương?",
           choices: [
-            "Tinh thể băng nhẹ mang điện dương được đưa lên đó",
-            "Vì đỉnh mây gần Mặt Trời hơn",
-            "Máy bay để lại điện tích ở đó",
+            "Tinh thể băng nhẹ mang điện dương bay lên đó",
+            "Đỉnh mây ở gần Mặt Trời hơn nên nóng hơn",
+            "Máy bay bay qua để lại điện tích ở đó",
           ],
           correctIndex: 0,
           explanation: "Dòng khí đi lên nâng các tinh thể nhỏ. Chúng nhiễm điện dương khi va vào hạt mưa đá mềm.",
@@ -284,9 +284,9 @@ export const howLightningForms = defineTopic({
         quiz: {
           question: "Vì sao tia sét ngoằn ngoèo?",
           choices: [
-            "Gió thổi tia sét lệch đi",
-            "Giọt mưa phản chiếu nó",
-            "Nó tiến từng bước, mỗi bước chỉ theo không khí ở gần",
+            "Gió mạnh thổi tia sét lệch đi",
+            "Giọt mưa phản chiếu nó khắp nơi",
+            "Nó tiến từng đoạn ngắn một",
           ],
           correctIndex: 2,
           explanation: "Tia tiên đạo tiến từng đoạn ngắn và chỉ phản ứng với điện tích trong khoảng 50 mét quanh đầu tia.",
@@ -306,9 +306,9 @@ export const howLightningForms = defineTopic({
         quiz: {
           question: "Điều bí ẩn về sự khởi phát của sét là gì?",
           choices: [
-            "Trong mây không có nước",
-            "Điện trường đo được dường như quá yếu để đánh thủng không khí",
-            "Tiếng sấm đến trước tia chớp",
+            "Trong mây dông hoàn toàn không có nước",
+            "Điện trường đo được dường như quá yếu",
+            "Tiếng sấm luôn đến trước tia chớp",
           ],
           correctIndex: 1,
           explanation: "Điện trường trong mây dông nhìn chung thấp hơn ngưỡng đánh thủng thông thường, nên phải có quá trình khác hỗ trợ.",

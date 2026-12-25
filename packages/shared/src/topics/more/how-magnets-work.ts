@@ -161,12 +161,12 @@ export const howMagnetsWork = defineTopic({
         quiz: {
           question: "Why does a plain iron nail jump to a magnet?",
           choices: [
-            "Its domains line up and it becomes a magnet for a while",
-            "The magnet blows air at it",
-            "Nails are always strong magnets",
+            "It becomes a magnet for a while",
+            "The magnet sucks in air like a fan",
+            "Every nail is always a strong magnet",
           ],
           correctIndex: 0,
-          explanation: "The magnet lines up the nail's domains, with the opposite pole facing the magnet, so the two attract.",
+          explanation: "The magnet lines up the tiny domains inside the nail, with the opposite pole facing the magnet, so the two attract.",
         },
         previewQuestion: "If iron is full of tiny magnets, why isn't every nail a magnet?",
         tryAtHome: {
@@ -210,7 +210,7 @@ export const howMagnetsWork = defineTopic({
         didYouKnow: "Rocks record Earth's field as they cool from lava. Their record shows that the planet's magnetic poles have swapped places hundreds of times.",
         quiz: {
           question: "Two small magnets are far apart. You double the distance. What happens to the force?",
-          choices: ["It drops to about one sixteenth", "It drops to a half", "It drops to a quarter"],
+          choices: ["It drops to about one sixteenth", "It drops to exactly one half", "It drops to about one quarter"],
           correctIndex: 0,
           explanation: "For distant dipoles the force follows the inverse fourth power, and two to the fourth power is sixteen.",
         },
@@ -263,9 +263,9 @@ export const howMagnetsWork = defineTopic({
         quiz: {
           question: "Vì sao chiếc đinh sắt thường lại nhảy về phía nam châm?",
           choices: [
-            "Các miền từ xếp thẳng hàng, đinh tạm thời thành nam châm",
-            "Nam châm thổi gió vào nó",
-            "Đinh lúc nào cũng là nam châm mạnh",
+            "Chiếc đinh tạm thời thành nam châm",
+            "Nam châm hút gió vào như cái quạt",
+            "Đinh nào lúc nào cũng là nam châm mạnh",
           ],
           correctIndex: 0,
           explanation: "Nam châm làm các miền từ trong đinh xếp thẳng hàng, đầu khác tên quay về phía nam châm nên hai vật hút nhau.",
@@ -312,7 +312,7 @@ export const howMagnetsWork = defineTopic({
         didYouKnow: "Khi dung nham nguội thành đá, đá ghi lại từ trường Trái Đất. Nhờ đó ta biết các cực từ của hành tinh đã đổi chỗ hàng trăm lần.",
         quiz: {
           question: "Hai nam châm nhỏ ở xa nhau. Tăng khoảng cách gấp đôi thì lực thay đổi thế nào?",
-          choices: ["Còn khoảng một phần mười sáu", "Còn một nửa", "Còn một phần tư"],
+          choices: ["Còn khoảng một phần mười sáu", "Còn đúng một nửa so với trước", "Còn khoảng một phần tư"],
           correctIndex: 0,
           explanation: "Với hai lưỡng cực ở xa nhau, lực giảm theo lũy thừa bốn của khoảng cách, mà hai lũy thừa bốn là mười sáu.",
         },

@@ -102,7 +102,7 @@ export const whyWeGetGoosebumps = defineTopic({
       question: "Đoán trước: điều nào có thể làm người ta nổi da gà?",
       choices: [
         "Chỉ khi trời lạnh buốt",
-        "Chỉ khi sợ hết hồn",
+        "Chỉ khi sợ đến thót cả tim",
         "Lạnh, sợ, hay một bài hát hay",
       ],
       correctIndex: 2,
