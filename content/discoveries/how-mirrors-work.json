@@ -1,0 +1,184 @@
+{
+  "slug": "how-mirrors-work",
+  "category": "science",
+  "color": "berry",
+  "icon": "🪞",
+  "title": {
+    "en": "How Do Mirrors Work?",
+    "vi": "Gương hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "Everyone says mirrors swap left and right. They don't!",
+    "vi": "Ai cũng bảo gương đổi trái thành phải. Không phải đâu!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a child seen from behind at a mirror. The red mitten is on the same side for the child and the reflection",
+      "vi": "Hình vẽ một em bé đứng trước gương, nhìn từ phía sau. Găng tay đỏ của em và của hình trong gương ở cùng một bên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You stand in front of a mirror. The window is on your right, and you point at it. Where does your reflection point?",
+      "vi": "Bạn đứng trước gương. Cửa sổ ở bên phải bạn, và bạn chỉ tay về phía đó. Hình trong gương chỉ về phía nào?"
+    },
+    "choices": [
+      {
+        "en": "To the other side of the room",
+        "vi": "Về phía bên kia căn phòng"
+      },
+      {
+        "en": "Straight up at the ceiling",
+        "vi": "Thẳng lên trần nhà"
+      },
+      {
+        "en": "To the side with the window",
+        "vi": "Về phía có cửa sổ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Your right stays on the right! A mirror only swaps front and back: it looks at you while you look at it.",
+      "vi": "Bên phải vẫn là bên phải! Gương chỉ đổi trước thành sau: bạn nhìn vào gương, còn hình nhìn ra bạn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Light bounces, a bit like a ball. It hits things and jumps away. A wall is rough, so the light bounces off in all directions. A mirror is very, very smooth. It sends the light back in perfect order. That is why you can see yourself!\n\nTry this. Raise the hand near the door. In the mirror, the hand near the door goes up too. So left and right did not swap!\n\nWhat did swap? Front and back. You look into the mirror, and your reflection looks out at you.",
+      "explorer": "A mirror is mostly glass, but the glass does not do the main job. Behind it is a very thin layer of shiny metal, such as silver or aluminum. The glass is there to keep the metal flat and safe.\n\nWhen a ray of light hits the metal, it leaves at the same angle at which it came in. All the rays stay in order, and so your eyes see a clear picture. It seems to be as far behind the mirror as you are in front of it.\n\nBut why does writing look backward? Because you turned it round! Hold up a sheet with a word on it so that you can read it. Now turn it to face the mirror. In turning it, you yourself swapped its left and right. The mirror only shows you what is facing it.\n\nA lake is a mirror that lies flat. There, front and back are up and down. So the mountains stand on their heads!",
+      "adult": "Why do mirrors swap left and right but not top and bottom? It sounds like a deep riddle, but the question contains a mistake. A mirror swaps neither. Point to the right, and your reflection points to the same side of the room. Point up, and it points up. Only when you point at the mirror does the reflection point the opposite way, straight at you. The one direction that is reversed runs from front to back.\n\nSo why do we feel otherwise? Physicists say that this part is about us, not about the mirror. We look at the figure in the glass as if it were a person who had walked round and turned to face us. Such a person would have the right hand on the other side. We compare, and conclude that left and right have been swapped. People still discuss how exactly the mind does this.\n\nMirrors themselves are very old. In Çatalhöyük, in today's Turkey, people polished volcanic glass into mirrors around 8,000 years ago. Later came bronze, copper and silver. The modern kind goes back to the German chemist Justus von Liebig, who in 1835 found a way to put a thin film of silver on glass.\n\nA good household mirror does not return all the light. Aluminum, for example, gives back 85 to 90 percent.",
+      "deep_dive": "What makes a surface a mirror? A sheet of white paper also throws back much of the light that falls on it. But seen up close, it is a wild landscape, and each spot sends the light in a different direction. For a mirror image, the bumps must be much smaller than a wave of light, which is itself less than a thousandth of a millimeter long.\n\nMetals do this especially well, because some of their electrons can move freely. The light wave sets them swinging, and they send out a new wave. Together, all these little waves go off in one single direction. There are also mirrors without any metal. They consist of many thin transparent layers whose reflections add up. For one chosen color they can send back more than 99.99 percent, and lasers need exactly that.\n\nReversing front and back has a curious result. A right glove becomes a left glove in the mirror, and no turning in space can undo that. Scientists call this handedness. It matters in chemistry, where some molecules exist in two forms like a pair of gloves.\n\nThe most famous mirror of our time is made of beryllium with a coating of gold. The Webb telescope collects faint infrared light with 18 pieces that together measure 6.5 meters across.\n\nThe most distant mirrors we use stand on the Moon. The crew of Apollo 11 set up the first in July 1969. They are built from corners that send light back exactly where it came from. Researchers aim laser pulses at them and time the echo. In this way they can measure the distance to the Moon to within millimeters."
+    },
+    "vi": {
+      "kids": "Ánh sáng nảy lại, hơi giống quả bóng. Nó chạm vào đồ vật rồi bật ra. Bức tường thì gồ ghề, nên ánh sáng bật ra khắp mọi phía. Gương thì nhẵn vô cùng. Nó gửi ánh sáng trở lại theo đúng trật tự. Vì vậy bạn nhìn thấy chính mình!\n\nHãy thử nhé. Giơ bàn tay ở gần cửa ra vào lên. Trong gương, bàn tay gần cửa cũng giơ lên. Vậy là trái và phải đâu có đổi chỗ!\n\nThế cái gì đổi chỗ? Trước và sau. Bạn nhìn vào gương, còn hình của bạn thì nhìn ra phía bạn.",
+      "explorer": "Gương chủ yếu là kính, nhưng kính không làm việc chính. Phía sau kính có một lớp kim loại sáng bóng rất mỏng, chẳng hạn bạc hoặc nhôm. Tấm kính giữ cho lớp kim loại phẳng và không bị xước.\n\nKhi một tia sáng gặp lớp kim loại, nó bật ra với góc đúng bằng góc lúc đi tới. Mọi tia sáng giữ nguyên trật tự, nên mắt bạn thấy một hình rõ ràng. Hình ấy dường như ở phía sau gương, cách gương đúng bằng khoảng cách từ bạn đến gương.\n\nNhưng sao chữ viết lại bị ngược? Vì chính bạn đã xoay nó! Hãy cầm một tờ giấy có chữ sao cho bạn đọc được. Giờ xoay mặt chữ về phía gương. Khi xoay, chính bạn đã đổi trái thành phải. Gương chỉ cho bạn thấy những gì đang hướng về nó.\n\nMặt hồ là một tấm gương nằm ngang. Ở đó, trước và sau trở thành trên và dưới. Thế là núi non lộn ngược đầu!",
+      "adult": "Vì sao gương đổi trái thành phải mà không đổi trên thành dưới? Nghe như một câu đố hóc búa, nhưng chính câu hỏi đã sai. Gương chẳng đổi cả hai. Bạn chỉ sang phải, hình trong gương cũng chỉ về cùng phía đó của căn phòng. Bạn chỉ lên trên, nó cũng chỉ lên trên. Chỉ khi bạn chỉ vào gương, hình mới chỉ theo hướng ngược lại, thẳng vào bạn. Hướng duy nhất bị đảo là hướng từ trước ra sau.\n\nVậy sao ta lại cảm thấy khác? Các nhà vật lí nói rằng phần này là chuyện của chúng ta, không phải của gương. Ta nhìn hình trong gương như thể đó là một người đã đi vòng ra sau rồi quay mặt lại phía mình. Người như thế sẽ có bàn tay phải ở phía bên kia. Ta so sánh rồi kết luận rằng trái phải đã đổi chỗ. Trí óc làm việc đó chính xác ra sao thì người ta vẫn còn bàn luận.\n\nBản thân gương đã có từ rất lâu. Ở Çatalhöyük, thuộc Thổ Nhĩ Kỳ ngày nay, khoảng 8.000 năm trước người ta đã mài thủy tinh núi lửa thành gương. Về sau có gương bằng đồng thanh, đồng đỏ và bạc. Loại gương hiện đại bắt nguồn từ nhà hóa học Đức Justus von Liebig, người vào năm 1835 tìm ra cách phủ một lớp bạc mỏng lên kính.\n\nGương tốt trong nhà cũng không trả lại toàn bộ ánh sáng. Chẳng hạn, lớp nhôm phản xạ từ 85 đến 90 phần trăm.",
+      "deep_dive": "Điều gì khiến một bề mặt trở thành gương? Tờ giấy trắng cũng hắt lại phần lớn ánh sáng chiếu vào nó. Nhưng nhìn thật gần, nó là một vùng đất lởm chởm, mỗi chỗ hắt ánh sáng về một hướng khác nhau. Muốn có hình ảnh như trong gương, các chỗ lồi lõm phải nhỏ hơn nhiều so với một bước sóng ánh sáng, mà bước sóng ấy vốn đã ngắn hơn một phần nghìn milimét.\n\nKim loại làm việc này đặc biệt tốt vì một số electron của nó chuyển động tự do. Sóng ánh sáng làm chúng dao động, và chúng phát ra sóng mới. Tất cả những sóng nhỏ ấy cộng lại, cùng đi về một hướng duy nhất. Cũng có loại gương không cần chút kim loại nào. Chúng gồm nhiều lớp trong suốt rất mỏng, ánh sáng phản xạ từ các lớp cộng dồn với nhau. Với một màu đã chọn, chúng có thể trả lại hơn 99,99 phần trăm, và tia laser cần đúng như vậy.\n\nViệc đảo trước ra sau dẫn đến một kết quả lạ. Trong gương, chiếc găng tay phải trở thành găng tay trái, và không phép xoay nào trong không gian có thể biến nó trở lại. Các nhà khoa học gọi đó là thủ tính, nghĩa là phân biệt tay trái với tay phải. Điều này quan trọng trong hóa học, nơi một số phân tử có hai dạng giống như một đôi găng.\n\nTấm gương nổi tiếng nhất thời nay làm bằng berili phủ vàng. Kính viễn vọng Webb thu ánh sáng hồng ngoại yếu ớt bằng 18 mảnh gương, ghép lại rộng 6,5 mét.\n\nNhững tấm gương xa nhất mà ta sử dụng thì nằm trên Mặt Trăng. Phi hành đoàn Apollo 11 đặt chiếc đầu tiên vào tháng 7 năm 1969. Chúng được ghép từ những góc vuông, có thể trả ánh sáng về đúng nơi nó xuất phát. Các nhà nghiên cứu chiếu xung laser vào đó và đo thời gian tia sáng quay về. Nhờ vậy, họ đo được khoảng cách tới Mặt Trăng chính xác đến từng milimét."
+    }
+  },
+  "didYouKnow": {
+    "en": "There are mirrors on the Moon! Astronauts left the first one there in 1969, and scientists still aim lasers at them.",
+    "vi": "Trên Mặt Trăng có gương! Các phi hành gia để lại chiếc đầu tiên năm 1969, và đến nay các nhà khoa học vẫn chiếu laser vào đó."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "reflection",
+        "vi": "hình phản chiếu"
+      },
+      "meaning": {
+        "en": "The picture of yourself that you see in a mirror.",
+        "vi": "Hình của chính bạn mà bạn thấy trong gương."
+      }
+    },
+    {
+      "term": {
+        "en": "smooth",
+        "vi": "nhẵn"
+      },
+      "meaning": {
+        "en": "Flat, without any bumps.",
+        "vi": "Phẳng, không có chỗ nào gồ ghề."
+      }
+    },
+    {
+      "term": {
+        "en": "swap",
+        "vi": "đổi chỗ"
+      },
+      "meaning": {
+        "en": "To put one thing in the place of another.",
+        "vi": "Đặt thứ này vào chỗ của thứ kia."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why can't you see yourself in a wall?",
+        "vi": "Vì sao bạn không soi được mình trên bức tường?"
+      },
+      "choices": [
+        {
+          "en": "Walls are rough",
+          "vi": "Tường gồ ghề"
+        },
+        {
+          "en": "Walls are asleep",
+          "vi": "Tường đang ngủ"
+        },
+        {
+          "en": "Walls are too tall",
+          "vi": "Tường cao quá"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Light bounces off it in all directions, so there is no clear picture.",
+        "vi": "Ánh sáng bật ra khắp mọi phía nên không tạo thành hình rõ ràng."
+      }
+    },
+    {
+      "question": {
+        "en": "What does a mirror really swap?",
+        "vi": "Gương thật ra đổi chỗ cái gì?"
+      },
+      "choices": [
+        {
+          "en": "Top and bottom",
+          "vi": "Trên và dưới"
+        },
+        {
+          "en": "Front and back",
+          "vi": "Trước và sau"
+        },
+        {
+          "en": "Day and night",
+          "vi": "Ngày và đêm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "You look in, and your reflection looks out.",
+        "vi": "Bạn nhìn vào, còn hình của bạn nhìn ra."
+      }
+    }
+  ],
+  "related": [
+    "how-lenses-bend-light",
+    "how-your-eyes-see",
+    "how-telescopes-see-the-past",
+    "how-glass-is-made"
+  ],
+  "sources": [
+    {
+      "title": "University of California, Riverside: Why do mirrors reverse left and right?",
+      "url": "https://math.ucr.edu/home/baez/physics/General/Mirrors/mirrors.html"
+    },
+    {
+      "title": "West Texas A&M University: Why do mirrors flip left to right?",
+      "url": "https://wtamu.edu/~cbaird/sq/2013/01/05/why-do-mirrors-flip-left-to-right-and-not-up-to-down/"
+    },
+    {
+      "title": "NASA: Webb's mirrors",
+      "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/"
+    },
+    {
+      "title": "Wikipedia: Mirror",
+      "url": "https://en.wikipedia.org/wiki/Mirror"
+    },
+    {
+      "title": "Wikipedia: Mirror image",
+      "url": "https://en.wikipedia.org/wiki/Mirror_image"
+    },
+    {
+      "title": "Wikipedia: Reflection (physics)",
+      "url": "https://en.wikipedia.org/wiki/Reflection_(physics)"
+    },
+    {
+      "title": "Wikipedia: Lunar laser ranging",
+      "url": "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments"
+    }
+  ]
+}
