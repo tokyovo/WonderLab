@@ -1,0 +1,189 @@
+{
+  "slug": "why-antarctica-is-a-desert",
+  "category": "nature",
+  "color": "sky",
+  "icon": "❄️",
+  "title": {
+    "en": "Why Antarctica Is a Desert",
+    "vi": "Vì sao châu Nam Cực là sa mạc?"
+  },
+  "hook": {
+    "en": "It is buried in ice, yet it is a desert. In fact, it is the biggest one on Earth.",
+    "vi": "Nơi này ngập trong băng mà vẫn là sa mạc. Thậm chí còn là sa mạc lớn nhất Trái Đất."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A bare valley floor of gray gravel in Antarctica, with dark mountains, an icy lake and the blue-white wall of a glacier at the side",
+      "vi": "Đáy thung lũng trơ sỏi xám ở châu Nam Cực, phía sau có núi sẫm màu, hồ đóng băng và vách sông băng trắng xanh ở một bên"
+    },
+    "credit": "owamux",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taylor_Valley,_Antarctica.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Very little snow falls in the middle of Antarctica. So why is the ice there so thick?",
+      "vi": "Giữa châu Nam Cực, tuyết rơi rất ít. Vậy vì sao băng ở đó lại dày đến thế?"
+    },
+    "choices": [
+      {
+        "en": "Sea water freezes and climbs up",
+        "vi": "Nước biển đóng băng rồi dâng lên"
+      },
+      {
+        "en": "The snow piles up and hardly ever melts",
+        "vi": "Tuyết cứ chồng lên mà gần như không tan"
+      },
+      {
+        "en": "Rivers bring the ice from warmer lands",
+        "vi": "Sông chở băng từ xứ ấm tới"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "A thin layer each year, for hundreds of thousands of years, makes ice kilometers deep.",
+      "vi": "Mỗi năm một lớp mỏng, qua hàng trăm nghìn năm, thành lớp băng dày hàng ki-lô-mét."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "What is the biggest desert in the world? It is Antarctica!\n\nA desert is a place with very little rain or snow. It can be hot or cold. Antarctica is the coldest place of all. The air there is so cold that it can't hold much water. So there are few snow clouds, and very little snow falls in the middle.\n\nThen why is there so much ice? Because the snow almost never melts. New snow lands on old snow, year after year. It gets squeezed into ice that is taller than many mountains.",
+      "explorer": "Antarctica is covered with ice, so it must get lots of snow. Right? Wrong! In the middle of the continent, the snow that falls in a whole year would melt down to less than 5 centimeters of water. Many parts of the Sahara get more than that.\n\nThe reason is the cold. Warm air can carry plenty of water vapor. Freezing air can carry almost none. Above the ice, heavy, cold air sinks down and spreads out toward the coast, and damp air from the sea seldom gets far inland.\n\nSo where did all the ice come from? Time! The little snow that falls hardly ever melts. Each layer is buried by the next one and pressed into ice. After hundreds of thousands of years, the ice is about 2 kilometers thick on average.\n\nHot deserts lose their water to the sun. Antarctica keeps its water locked in ice.",
+      "adult": "A desert is defined by what falls from the sky, not by heat or sand. Any place with less than about 250 millimeters of rain or melted snow a year counts. Averaged over the whole continent, Antarctica gets roughly 150 millimeters. That makes it the largest desert on Earth, bigger than the Sahara.\n\nThe average hides a big contrast. Storms from the Southern Ocean drop plenty of snow along the coast, and some of it even falls as rain on the Antarctic Peninsula. The high interior is another world. Much of it receives less than 50 millimeters a year, about as little as the driest hot deserts.\n\nCold is the main cause. Air near the South Pole can hold only a trace of water vapor. Cold, dense air also sinks over the ice sheet, which keeps the sky clear, and then flows downhill to the sea as fierce winds. Those winds pick up loose snow, so a blizzard may be old snow on the move and not new snow falling.\n\nWhat does fall stays. Because so little melts, thin yearly layers have built an ice sheet about 2 kilometers thick on average. It holds most of the fresh water on Earth. If all of it melted, the sea would rise by around 58 meters.\n\nSo the desert with the least water in its air has the most water on its ground.",
+      "deep_dive": "The dryness of Antarctica comes down to a simple rule of physics: the colder the air, the less water vapor it can hold. At the temperatures of the high plateau, even fully saturated air contains very little moisture. Much of what falls there isn't ordinary snow at all. Tiny ice crystals, known as diamond dust, form near the ground under a clear sky and drift down. At one inland station, they made up over 70 percent of a year's precipitation.\n\nThe circulation of the atmosphere adds to the effect. Air sinks over the pole, then drains outward as katabatic winds, pulled downhill by its own weight. These winds also help to keep storms out, so weather fronts from the ocean rarely get far inland. Most of the snow falls near the coast.\n\nThe most extreme spot is the McMurdo Dry Valleys, the largest region without ice on the continent. Mountains stop the ice sheet from flowing in. They also keep most of the snow away, and dry winds rushing down from the plateau make the little that falls vanish into the air within hours in summer. The ground is bare gravel, and in some lakes the water is much saltier than the sea.\n\nSlow snowfall has a benefit for science. Where only a few centimeters of snow settle each year, a deep column of ice reaches far back in time. In January 2025, a European team announced that it had drilled 2,800 meters down at a place called Little Dome C. The ice it brought up is expected to reach back more than 1.2 million years. Bubbles trapped in it hold samples of ancient air.\n\nThe balance matters to coasts everywhere. Satellites show that parts of East Antarctica have gained ice, because more snow fell there. But West Antarctica is losing far more, and warming ocean water plays a key role. Between 2002 and 2025, Antarctica lost about 135 billion metric tons of ice a year."
+    },
+    "vi": {
+      "kids": "Sa mạc lớn nhất thế giới là nơi nào? Đó là châu Nam Cực!\n\nSa mạc là nơi có rất ít mưa hoặc tuyết. Sa mạc có thể nóng, cũng có thể lạnh. Châu Nam Cực là nơi lạnh nhất Trái Đất. Không khí ở đó lạnh đến mức chỉ giữ được chút xíu hơi nước. Vì thế có rất ít mây tuyết, và ở giữa châu lục tuyết rơi rất ít.\n\nVậy sao lại có nhiều băng thế? Vì tuyết gần như không bao giờ tan. Tuyết mới rơi lên tuyết cũ, năm này qua năm khác. Tuyết bị nén chặt thành lớp băng còn cao hơn cả nhiều ngọn núi.",
+      "explorer": "Châu Nam Cực phủ đầy băng, vậy chắc tuyết ở đó rơi nhiều lắm? Sai rồi! Ở giữa châu lục, nếu làm tan hết tuyết rơi trong cả một năm, ta chỉ được một lớp nước chưa đến 5 xăng-ti-mét. Nhiều vùng của sa mạc Sahara còn nhận được nhiều nước hơn thế.\n\nNguyên nhân là cái lạnh. Không khí ấm chứa được nhiều hơi nước. Không khí băng giá thì gần như chẳng chứa được gì. Phía trên lớp băng, không khí lạnh và nặng chìm xuống rồi tỏa ra phía bờ biển, nên không khí ẩm từ biển ít khi vào được sâu bên trong.\n\nVậy băng ở đâu ra mà nhiều thế? Nhờ thời gian! Chút tuyết ít ỏi rơi xuống hầu như không tan. Lớp trước bị lớp sau vùi lên và nén thành băng. Sau hàng trăm nghìn năm, lớp băng dày trung bình khoảng 2 ki-lô-mét.\n\nSa mạc nóng mất nước vì nắng. Còn châu Nam Cực thì khóa chặt nước của mình trong băng.",
+      "adult": "Sa mạc được xác định bằng lượng nước từ trên trời rơi xuống, chứ không phải bằng cái nóng hay cát. Nơi nào mỗi năm có dưới khoảng 250 mi-li-mét mưa hoặc tuyết tan đều được tính. Trung bình trên cả châu lục, châu Nam Cực nhận chừng 150 mi-li-mét. Vì vậy, đây là sa mạc lớn nhất Trái Đất, rộng hơn cả Sahara.\n\nCon số trung bình ấy che đi một sự tương phản lớn. Bão từ Nam Đại Dương trút nhiều tuyết xuống vùng ven biển, và ở bán đảo Nam Cực đôi khi còn có cả mưa. Vùng nội địa trên cao thì khác hẳn. Phần lớn nơi đây nhận chưa đến 50 mi-li-mét mỗi năm, ít ngang những sa mạc nóng khô hạn nhất.\n\nNguyên nhân chính là cái lạnh. Không khí gần Nam Cực chỉ giữ được một lượng hơi nước rất nhỏ. Không khí lạnh và đặc cũng chìm xuống trên khối băng, khiến trời quang, rồi trút xuống dốc ra biển thành những cơn gió dữ. Gió cuốn tung lớp tuyết xốp, nên một trận bão tuyết ở đây có khi chỉ là tuyết cũ bị thổi đi, chứ không phải tuyết mới rơi.\n\nTuyết đã rơi thì ở lại. Vì hầu như không tan, những lớp mỏng hằng năm đã dựng nên một khối băng dày trung bình khoảng 2 ki-lô-mét. Khối băng ấy giữ phần lớn nước ngọt của Trái Đất. Nếu nó tan hết, mực nước biển sẽ dâng khoảng 58 mét.\n\nThế là sa mạc có ít nước nhất trong không khí lại là nơi có nhiều nước nhất trên mặt đất.",
+      "deep_dive": "Sự khô hạn của châu Nam Cực bắt nguồn từ một quy luật vật lý đơn giản: không khí càng lạnh thì càng chứa được ít hơi nước. Ở nhiệt độ của vùng cao nguyên băng, dù đã bão hòa, không khí vẫn chỉ có rất ít hơi ẩm. Phần nhiều những gì rơi xuống ở đó thậm chí không phải là bông tuyết thông thường. Những tinh thể băng tí hon, gọi là bụi kim cương, hình thành gần mặt đất dưới bầu trời quang đãng rồi lững lờ rơi xuống. Ở một trạm sâu trong nội địa, chúng chiếm hơn 70 phần trăm lượng giáng thủy của cả năm.\n\nHoàn lưu khí quyển làm nơi này càng thêm khô. Không khí chìm xuống ở vùng cực, sau đó chảy ra ngoài thành gió trọng lực, tức là gió bị chính sức nặng của mình kéo xuống dốc. Những cơn gió này còn góp phần ngăn bão, nên các đợt thời tiết từ đại dương hiếm khi vào được sâu bên trong. Phần lớn tuyết rơi ở gần bờ.\n\nNơi khắc nghiệt nhất là các Thung lũng Khô McMurdo, vùng không có băng rộng nhất châu lục. Núi chặn không cho khối băng tràn vào. Núi cũng chắn bớt tuyết, còn gió khô đổ xuống từ cao nguyên khiến chút tuyết ít ỏi biến mất vào không khí, mùa hè có khi chỉ trong vài giờ. Mặt đất chỉ toàn sỏi đá, và nước ở một số hồ mặn hơn nước biển rất nhiều.\n\nTuyết rơi chậm lại có lợi cho khoa học. Ở nơi mỗi năm chỉ thêm vài xăng-ti-mét tuyết, một cột băng sâu có thể đưa ta về quá khứ rất xa. Tháng 1 năm 2025, một nhóm nghiên cứu châu Âu công bố đã khoan sâu 2.800 mét ở nơi gọi là Little Dome C. Lõi băng lấy lên được cho là lưu lại hơn 1,2 triệu năm lịch sử. Những bọt khí kẹt bên trong giữ mẫu không khí thời cổ xưa.\n\nCán cân giữa tuyết rơi và băng tan quan trọng với mọi vùng bờ biển. Vệ tinh cho thấy một số vùng ở Đông Nam Cực có thêm băng nhờ tuyết rơi nhiều hơn. Nhưng Tây Nam Cực đang mất đi nhiều hơn thế, và nước biển ấm lên góp phần quan trọng. Từ năm 2002 đến 2025, mỗi năm châu Nam Cực mất khoảng 135 tỉ tấn băng."
+    }
+  },
+  "didYouKnow": {
+    "en": "If all the ice in Antarctica melted, the sea would rise by around 58 meters. That is about as high as a building with 18 floors!",
+    "vi": "Nếu toàn bộ băng ở châu Nam Cực tan hết, nước biển sẽ dâng khoảng 58 mét, cao bằng tòa nhà chừng 18 tầng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ice sheet",
+        "vi": "khối băng lục địa"
+      },
+      "meaning": {
+        "en": "A huge, thick layer of ice that covers land.",
+        "vi": "Lớp băng khổng lồ và rất dày phủ lên đất liền."
+      }
+    },
+    {
+      "term": {
+        "en": "water vapor",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water in the air as a gas you can't see.",
+        "vi": "Nước ở thể khí trong không khí, mắt thường không thấy được."
+      }
+    },
+    {
+      "term": {
+        "en": "continent",
+        "vi": "châu lục"
+      },
+      "meaning": {
+        "en": "One of the very big pieces of land on Earth.",
+        "vi": "Một trong những vùng đất liền rất lớn trên Trái Đất."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does so little snow fall in the middle of Antarctica?",
+        "vi": "Vì sao giữa châu Nam Cực tuyết rơi ít đến vậy?"
+      },
+      "choices": [
+        {
+          "en": "The cold air holds very little water",
+          "vi": "Không khí lạnh chứa rất ít hơi nước"
+        },
+        {
+          "en": "The sun melts it in the sky",
+          "vi": "Mặt Trời làm tuyết tan trên trời"
+        },
+        {
+          "en": "The ice pushes the clouds away",
+          "vi": "Băng đẩy mây đi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Without much water in the air, there are few snow clouds.",
+        "vi": "Không khí có ít hơi nước thì cũng có ít mây tuyết."
+      }
+    },
+    {
+      "question": {
+        "en": "What makes a place a desert?",
+        "vi": "Điều gì khiến một nơi được gọi là sa mạc?"
+      },
+      "choices": [
+        {
+          "en": "Hot sand",
+          "vi": "Cát nóng"
+        },
+        {
+          "en": "Lots of camels",
+          "vi": "Nhiều lạc đà"
+        },
+        {
+          "en": "Very little rain or snow",
+          "vi": "Rất ít mưa hoặc tuyết"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Deserts can be hot or cold, sandy or icy. They are all dry.",
+        "vi": "Sa mạc có thể nóng hay lạnh, có cát hay có băng. Nhưng nơi nào cũng khô."
+      }
+    }
+  ],
+  "related": [
+    "how-deserts-form",
+    "how-glaciers-move"
+  ],
+  "sources": [
+    {
+      "title": "Royal Geographical Society: Discovering Antarctica, climate characteristics",
+      "url": "https://discoveringantarctica.org.uk/?p=338"
+    },
+    {
+      "title": "National Snow and Ice Data Center: Ice sheet quick facts",
+      "url": "https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts"
+    },
+    {
+      "title": "University of Cambridge: Ice core campaign retrieves 1.2-million-year-old ice",
+      "url": "https://www.esc.cam.ac.uk/news/momentous-ice-core-drilling-campaign-retrieves-12-million-year-old-ice"
+    },
+    {
+      "title": "Australian Antarctic Program: Antarctic weather",
+      "url": "https://www.antarctica.gov.au/about-antarctica/weather-and-climate/weather/"
+    },
+    {
+      "title": "Wikipedia: Climate of Antarctica",
+      "url": "https://en.wikipedia.org/wiki/Climate_of_Antarctica"
+    },
+    {
+      "title": "NASA: Antarctic Ice Mass Loss 2002-2025",
+      "url": "https://science.nasa.gov/svs/antarctic-ice-mass-loss-2002-2025/"
+    },
+    {
+      "title": "Wikipedia: Diamond dust",
+      "url": "https://en.wikipedia.org/wiki/Diamond_dust"
+    },
+    {
+      "title": "Wikipedia: McMurdo Dry Valleys",
+      "url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+    }
+  ]
+}
