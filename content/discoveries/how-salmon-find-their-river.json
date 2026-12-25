@@ -1,0 +1,186 @@
+{
+  "slug": "how-salmon-find-their-river",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🐟",
+  "title": {
+    "en": "How Salmon Find Their River",
+    "vi": "Cá hồi tìm về dòng sông quê"
+  },
+  "hook": {
+    "en": "After years at sea, a salmon swims home by following a smell.",
+    "vi": "Sau nhiều năm ở biển, cá hồi tìm về nhà nhờ lần theo một mùi quen."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Many pink salmon swimming together in clear green river water",
+      "vi": "Nhiều con cá hồi hồng bơi cùng nhau trong làn nước sông xanh trong"
+    },
+    "credit": "Pete Lypkie",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/316586181"
+  },
+  "guess": {
+    "question": {
+      "en": "Many streams flow into one big river. How does a salmon pick the one where it was born?",
+      "vi": "Rất nhiều con suối chảy vào một dòng sông lớn. Cá hồi chọn đúng con suối quê bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "It asks the older salmon",
+        "vi": "Nó hỏi những con cá già hơn"
+      },
+      {
+        "en": "It remembers how the trees looked",
+        "vi": "Nó nhớ hình dáng cây cối trên bờ"
+      },
+      {
+        "en": "It remembers the smell of the water",
+        "vi": "Nó nhớ mùi của dòng nước"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Rocks, plants and soil give each stream its own scent. A young salmon learns it before going to sea.",
+      "vi": "Đá, cây cỏ và đất cho mỗi con suối một mùi riêng. Cá hồi non học thuộc mùi ấy trước khi ra biển."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A baby salmon hatches in a cold, clear stream. When it is ready, it swims down the river and out to the big sea. There it eats and grows for years.\n\nThen it is time to go home and lay eggs. But which stream is the right one? The salmon sniffs the water! Every stream smells a little different, and the fish learned its own smell when it was small.\n\nIt swims up the river and leaps over rocks and small waterfalls. It keeps going until the water smells like home.",
+      "explorer": "A Pacific salmon has two journeys to make: out to sea when it is young, and back to its stream when it is grown. On the way back it may cross more than a thousand kilometers of open ocean. No fish shows it the way.\n\nFar from land, salmon seem to use Earth's magnetic field, which is a little different in every place. That brings them close to the right river mouth.\n\nThen the nose takes over. Water picks up scents from soil, rocks and plants, so each stream has its own mix. Young salmon learn this mix before they swim to the sea.\n\nScientists tested the idea by adding a flowery scent to the water of baby pink salmon that had just hatched. When those fish were grown up, they were drawn to water with that scent. They had remembered it since they were tiny!",
+      "adult": "In the sea a salmon grows large, but its eggs need clean gravel and cold running water. So the adults go back to fresh water, and most of them reach the very river where they hatched, often even the same stretch of stream. How they do it was a riddle for a long time.\n\nThe American scientist Arthur Hasler suspected smell. In the 1950s he proposed that every stream has a scent made by its own rocks, soil and plants, and that young fish store it in memory. Later work supported him. The memory is formed mostly at the stage when a young salmon's body is getting ready for salt water. Hormones that rise at that time seem to help the brain learn.\n\nSmell cannot guide a fish across an ocean, though. In 2013, researchers looked at 56 years of catches of sockeye salmon returning to the Fraser River in Canada. Vancouver Island lies in the way, and the fish can go around it to the north or to the south. In any given year, they tended to choose the side where the magnetic field was most like the field at the river mouth when they had left it as youngsters.\n\nMistakes happen too. A few salmon end up in a different stream. For the species that is useful, because this is how new rivers are settled.",
+      "deep_dive": "Salmon homing is best seen as a relay between senses, with each leg having its own guide. In open water the magnetic field gives a rough sense of position. Near the coast, traces of river water may already be mixed into the sea. In the river itself, smell leads the way from one fork to the next.\n\nWhat exactly do they smell? A stream carries hundreds of dissolved substances, and nobody has a full recipe. Amino acids, the building blocks of proteins, are strong candidates. In Japan, young sockeye salmon living in a lake were kept in water containing a single amino acid for two weeks. Two years later, about 80 percent of them preferred water with that substance. Fish that met it too late in their development did not. So the memory needs both the right time and enough of it.\n\nThat window differs between species. Pink salmon leave fresh water soon after hatching, so they have to learn very early. An experiment published in 2016 showed that they can do so while still living off the yolk of the egg.\n\nThe magnetic part rests on several kinds of evidence. There are the old catch records from the Fraser River, and there are tank experiments in which young salmon that had never seen the ocean turned south in a field like that of the far north, and north in a field like that of the far south. They seem to be born with a rough map. The catch records explain only a part of the choice, however. Water temperature and other conditions matter as well.\n\nThis knowledge has practical uses. Young salmon raised in hatcheries or carried downstream by truck may miss lessons along the way, and they are more likely to turn up in the wrong river. If dams or pollution change the water, the scent trail can become harder to follow. For Pacific salmon the stakes are high, because most species make the trip just once. They stop eating, spend their last strength on the climb, spawn and die, and their bodies feed the stream in which their young will hatch."
+    },
+    "vi": {
+      "kids": "Cá hồi con nở ra trong một dòng suối trong và lạnh. Khi đã sẵn sàng, nó bơi xuôi dòng sông ra biển lớn. Ở đó nó ăn và lớn lên suốt mấy năm.\n\nRồi đến lúc phải về nhà đẻ trứng. Nhưng suối nào mới đúng? Cá hồi ngửi nước! Mỗi con suối có mùi hơi khác nhau, và nó đã thuộc mùi suối nhà mình từ khi còn bé.\n\nNó bơi ngược dòng, nhảy qua những tảng đá và thác nước nhỏ. Nó cứ đi mãi cho đến khi nước có mùi của nhà.",
+      "explorer": "Cá hồi Thái Bình Dương có hai chuyến đi: ra biển khi còn non và về suối khi đã lớn. Trên đường về, nó có thể phải vượt hơn một nghìn kilômét đại dương. Chẳng có con cá nào chỉ đường cho nó.\n\nKhi ở xa bờ, cá hồi dường như dựa vào từ trường Trái Đất, thứ mỗi nơi một khác. Nhờ vậy chúng đến được gần đúng cửa sông.\n\nSau đó đến lượt cái mũi. Nước mang theo mùi của đất, đá và cây cỏ, nên mỗi con suối có một hỗn hợp mùi riêng. Cá hồi non học thuộc mùi này trước khi bơi ra biển.\n\nCác nhà khoa học đã kiểm tra ý tưởng đó bằng cách pha một mùi thơm như hoa vào nước nuôi cá hồi hồng mới nở. Khi lớn lên, những con cá ấy bị cuốn hút về phía nước có mùi đó. Chúng đã nhớ từ lúc còn bé xíu!",
+      "adult": "Ở biển, cá hồi lớn rất nhanh, nhưng trứng của nó lại cần sỏi sạch và nước lạnh chảy liên tục. Vì vậy cá trưởng thành quay về nước ngọt, và phần lớn đến đúng con sông nơi chúng nở ra, nhiều khi đúng cả khúc suối cũ. Chúng làm được điều đó bằng cách nào từng là bí ẩn suốt một thời gian dài.\n\nNhà khoa học Mỹ Arthur Hasler nghĩ đến mùi. Vào thập niên 1950, ông đưa ra giả thuyết rằng mỗi con suối có một mùi do đá, đất và cây cỏ của riêng nó tạo nên, và cá non lưu mùi ấy vào trí nhớ. Các nghiên cứu sau này ủng hộ ông. Ký ức chủ yếu hình thành vào giai đoạn cơ thể cá non chuẩn bị thích nghi với nước mặn. Các hormone tăng lên vào lúc này dường như giúp não ghi nhớ.\n\nTuy nhiên, mùi không thể dẫn đường cho cá qua cả đại dương. Năm 2013, các nhà nghiên cứu xem lại số liệu đánh bắt trong 56 năm của cá hồi đỏ quay về sông Fraser ở Canada. Đảo Vancouver nằm chắn giữa đường, cá có thể đi vòng phía bắc hoặc phía nam. Mỗi năm, chúng có xu hướng chọn phía có từ trường giống nhất với từ trường ở cửa sông vào thời điểm chúng rời đi khi còn non.\n\nCũng có khi cá đi nhầm. Một số ít con lạc sang suối khác. Với cả loài thì điều đó lại có ích, vì nhờ vậy mà những dòng sông mới có cá hồi.",
+      "deep_dive": "Có thể hình dung chuyến về nhà của cá hồi như cuộc chạy tiếp sức giữa các giác quan, mỗi chặng có một người dẫn đường. Ngoài khơi, từ trường cho biết vị trí một cách gần đúng. Gần bờ, dấu vết của nước sông có thể đã hòa vào nước biển. Khi vào sông, khứu giác dẫn cá qua từng ngã rẽ.\n\nChính xác thì chúng ngửi thấy gì? Một con suối mang theo hàng trăm chất hòa tan, và chưa ai có được công thức đầy đủ. Axit amin, những viên gạch tạo nên protein, là ứng viên sáng giá. Ở Nhật Bản, người ta nuôi cá hồi đỏ non sống trong hồ hai tuần trong nước có một loại axit amin duy nhất. Hai năm sau, khoảng 80 phần trăm số cá này thích dòng nước có chất đó hơn. Những con gặp chất ấy quá muộn trong quá trình phát triển thì không như vậy. Vậy muốn ghi nhớ thì phải đúng thời điểm và đủ lâu.\n\nKhoảng thời gian ấy khác nhau tùy loài. Cá hồi hồng rời nước ngọt rất sớm sau khi nở, nên phải học từ rất sớm. Một thí nghiệm công bố năm 2016 cho thấy chúng học được ngay từ lúc còn sống nhờ túi noãn hoàng.\n\nPhần từ trường dựa trên nhiều loại bằng chứng. Ngoài số liệu đánh bắt lâu năm ở sông Fraser còn có những thí nghiệm trong bể: cá hồi non chưa từng thấy đại dương bơi về phía nam khi gặp từ trường giống vùng cực bắc của khu vực, và bơi về phía bắc khi gặp từ trường giống vùng xa phía nam. Dường như chúng sinh ra đã có sẵn một tấm bản đồ sơ lược. Tuy vậy, từ trường chỉ giải thích được một phần lựa chọn của cá trong số liệu đánh bắt. Nhiệt độ nước và các điều kiện khác cũng có ảnh hưởng.\n\nHiểu biết này có ích trong thực tế. Cá hồi non nuôi ở trại giống hoặc được xe tải chở xuôi dòng có thể bỏ lỡ những bài học dọc đường, và dễ đi nhầm sông hơn. Nếu đập nước hay ô nhiễm làm nước thay đổi, dấu mùi cũng khó lần theo hơn. Với cá hồi Thái Bình Dương, chuyến đi này rất hệ trọng, vì phần lớn các loài chỉ đi đúng một lần. Chúng ngừng ăn, dồn chút sức cuối cùng để vượt dòng, đẻ trứng rồi chết, và xác của chúng nuôi dưỡng chính dòng suối nơi đàn con sẽ nở ra."
+    }
+  },
+  "didYouKnow": {
+    "en": "Baby pink salmon learned a flowery scent in a test, and they still liked it when they were grown up!",
+    "vi": "Trong một thí nghiệm, cá hồi hồng con học một mùi thơm như hoa, và khi lớn lên chúng vẫn thích mùi đó!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "stream",
+        "vi": "con suối"
+      },
+      "meaning": {
+        "en": "A small river.",
+        "vi": "Dòng nước nhỏ chảy tự nhiên."
+      }
+    },
+    {
+      "term": {
+        "en": "scent",
+        "vi": "mùi"
+      },
+      "meaning": {
+        "en": "A smell, often a light one.",
+        "vi": "Thứ mà mũi ngửi thấy, thường là nhẹ."
+      }
+    },
+    {
+      "term": {
+        "en": "spawn",
+        "vi": "đẻ trứng"
+      },
+      "meaning": {
+        "en": "To lay eggs in water, as fish do.",
+        "vi": "Sinh ra trứng ở trong nước như cá."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does a baby salmon hatch?",
+        "vi": "Cá hồi con nở ra ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In a cold, clear stream",
+          "vi": "Trong dòng suối trong và lạnh"
+        },
+        {
+          "en": "In the deep sea",
+          "vi": "Dưới đáy biển sâu"
+        },
+        {
+          "en": "On a sandy beach",
+          "vi": "Trên bãi cát"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Salmon hatch in fresh water. Later they swim to the sea to eat and grow.",
+        "vi": "Cá hồi nở trong nước ngọt. Sau đó chúng bơi ra biển để ăn và lớn lên."
+      }
+    },
+    {
+      "question": {
+        "en": "When does a salmon learn the smell of its stream?",
+        "vi": "Cá hồi học mùi của con suối khi nào?"
+      },
+      "choices": [
+        {
+          "en": "When it is old",
+          "vi": "Khi nó đã già"
+        },
+        {
+          "en": "When it is small",
+          "vi": "Khi nó còn bé"
+        },
+        {
+          "en": "When it is far out at sea",
+          "vi": "Khi nó ở tít ngoài khơi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It learns the smell before it leaves for the sea and keeps it in memory for years.",
+        "vi": "Nó học thuộc mùi trước khi ra biển và nhớ suốt nhiều năm."
+      }
+    }
+  ],
+  "related": [
+    "how-sea-turtles-find-home",
+    "how-birds-migrate",
+    "how-sharks-sense-electricity"
+  ],
+  "sources": [
+    {
+      "title": "USGS: How do salmon know where their home is when they return from the ocean?",
+      "url": "https://www.usgs.gov/index.php/faqs/how-do-salmon-know-where-their-home-when-they-return-ocean"
+    },
+    {
+      "title": "NOAA Fisheries: Fish olfaction and homing research",
+      "url": "https://www.fisheries.noaa.gov/west-coast/science-data/fish-olfaction-and-homing-research"
+    },
+    {
+      "title": "National Science Foundation, via EurekAlert: Salmon and magnetic signatures",
+      "url": "https://www.eurekalert.org/news-releases/618691"
+    },
+    {
+      "title": "Scientific Reports (2016): Early olfactory imprinting in pink salmon",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5101574/"
+    },
+    {
+      "title": "PLOS ONE (2010): Olfactory imprinting of amino acids in sockeye salmon",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2799659/"
+    },
+    {
+      "title": "Science Friday: Finding Home, Magnetically",
+      "url": "https://www.sciencefriday.com/?p=47863"
+    },
+    {
+      "title": "Wikipedia: Salmon run",
+      "url": "https://en.wikipedia.org/wiki/Salmon_run"
+    }
+  ]
+}
