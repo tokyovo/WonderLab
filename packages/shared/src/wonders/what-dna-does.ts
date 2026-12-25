@@ -72,6 +72,6 @@ export const whatDnaDoes = defineWonder({
     { title: "MedlinePlus Genetics: How do genes direct proteins?", url: "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/" },
     { title: "NHGRI: Human Genomic Variation", url: "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation" },
     { title: "University of Utah: What are DNA and Genes?", url: "https://learn.genetics.utah.edu/content/basics/dna/" },
-    { title: "OpenStax Biology: Basics of DNA Replication", url: "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication" },
+    { title: "NHGRI: Base Pair", url: "https://www.genome.gov/genetics-glossary/Base-Pair" },
   ],
 });

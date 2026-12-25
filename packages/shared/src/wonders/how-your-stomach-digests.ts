@@ -82,8 +82,10 @@ export const howYourStomachDigests = defineWonder({
   sources: [
     { title: "NIDDK: Your Digestive System & How it Works", url: "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works" },
     { title: "Nemours KidsHealth: Digestive System", url: "https://kidshealth.org/en/kids/digestive-system.html" },
-    { title: "OpenStax Anatomy and Physiology: The Stomach", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach" },
-    { title: "OpenStax Anatomy and Physiology: Chemical Digestion", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look" },
-    { title: "OpenStax Anatomy and Physiology: The Small and Large Intestines", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines" },
+    { title: "Wikipedia: Stomach", url: "https://en.wikipedia.org/wiki/Stomach" },
+    { title: "University of Alaska Fairbanks: Why Doesn't the Stomach Digest Itself?", url: "https://www.gi.alaska.edu/alaska-science-forum/why-doesnt-stomach-digest-itself" },
+    { title: "Wikipedia: Pepsin", url: "https://en.wikipedia.org/wiki/Pepsin" },
+    { title: "Wikipedia: Denaturation (biochemistry)", url: "https://en.wikipedia.org/wiki/Denaturation_(biochemistry)" },
+    { title: "Wikipedia: Small intestine", url: "https://en.wikipedia.org/wiki/Small_intestine" },
   ],
 });

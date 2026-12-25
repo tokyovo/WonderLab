@@ -76,8 +76,9 @@ export const howPlantsEatSunlight = defineWonder({
   together: t("Put a fresh green leaf in a clear cup of water, under water, in bright sun. Come back in an hour. Can you spot tiny bubbles on the leaf?", "Nhấn một chiếc lá xanh vừa hái chìm trong cốc nước trong, đặt ngoài nắng. Một giờ sau quay lại xem. Bạn có thấy bong bóng tí hon bám trên lá không?"),
   sources: [
     { title: "National Geographic Education: Photosynthesis", url: "https://education.nationalgeographic.org/resource/photosynthesis/" },
-    { title: "OpenStax Biology 2e: Overview of Photosynthesis", url: "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis" },
-    { title: "OpenStax Biology 2e: Nutritional Requirements of Plants", url: "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants" },
+    { title: "Wikipedia: Stoma", url: "https://en.wikipedia.org/wiki/Stoma" },
+    { title: "Arizona State University: A Recipe for Plant Growth", url: "https://askabiologist.asu.edu/recipe-plant-growth" },
+    { title: "Wikipedia: Plant nutrition", url: "https://en.wikipedia.org/wiki/Plant_nutrition" },
     { title: "NOAA: How much oxygen comes from the ocean?", url: "https://oceanservice.noaa.gov/facts/ocean-oxygen.html" },
     { title: "Wikipedia: Photosynthesis", url: "https://en.wikipedia.org/wiki/Photosynthesis" },
     { title: "Wikipedia: Jan Baptist van Helmont", url: "https://en.wikipedia.org/wiki/Jan_Baptist_van_Helmont" },

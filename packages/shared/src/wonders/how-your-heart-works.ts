@@ -14,7 +14,8 @@ export const howYourHeartWorks = defineWonder({
   },
   lab: {
     engine: "tune",
-    // Cardiac output = heart rate x stroke volume, with adult values from OpenStax.
+    // Cardiac output = heart rate x stroke volume, with rounded adult values.
+    // At rest 4 to 8 L each minute is normal, and a healthy heart can reach 4 to 5 times its resting value.
     config: {
       scene: "heart",
       icon: "❤️",
@@ -73,7 +74,10 @@ export const howYourHeartWorks = defineWonder({
   sources: [
     { title: "NHLBI (NIH): How the Heart Beats", url: "https://www.nhlbi.nih.gov/health/heart/heart-beats" },
     { title: "NHLBI (NIH): How Blood Flows through the Heart", url: "https://www.nhlbi.nih.gov/health/heart/blood-flow" },
-    { title: "OpenStax Anatomy and Physiology: Cardiac Physiology", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology" },
-    { title: "OpenStax Anatomy and Physiology: Heart Anatomy", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy" },
+    { title: "Wikipedia: Cardiac output", url: "https://en.wikipedia.org/wiki/Cardiac_output" },
+    { title: "Wikipedia: Cardiac reserve", url: "https://en.wikipedia.org/wiki/Cardiac_reserve" },
+    { title: "Wikipedia: Stroke volume", url: "https://en.wikipedia.org/wiki/Stroke_volume" },
+    { title: "NHLBI (NIH): The Heart", url: "https://www.nhlbi.nih.gov/health/heart" },
+    { title: "Cleveland Clinic: Facts About the Heart", url: "https://health.clevelandclinic.org/facts-about-the-heart" },
   ],
 });

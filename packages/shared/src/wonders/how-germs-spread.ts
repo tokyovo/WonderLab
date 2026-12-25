@@ -73,7 +73,8 @@ export const howGermsSpread = defineWonder({
     { title: "Burton et al. 2011: The Effect of Handwashing with Water or Soap", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037063/" },
     { title: "NHS: How to wash your hands", url: "https://www.nhs.uk/live-well/best-way-to-wash-your-hands/" },
     { title: "Nemours KidsHealth: Fighting Germs", url: "https://kidshealth.org/en/kids/germs.html" },
-    { title: "OpenStax Microbiology: Modes of Disease Transmission", url: "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission" },
-    { title: "OpenStax Microbiology: Using Chemicals to Control Microorganisms", url: "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms" },
+    { title: "Wikipedia: Fomite", url: "https://en.wikipedia.org/wiki/Fomite" },
+    { title: "University of Arizona: How Long Do Flu Germs Live on Hard Surfaces?", url: "https://healthsciences.arizona.edu/news/how-long-do-flu-germs-live-hard-surfaces-fabric-and-skin" },
+    { title: "Wikipedia: Hand washing", url: "https://en.wikipedia.org/wiki/Hand_washing" },
   ],
 });
