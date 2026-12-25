@@ -1,0 +1,191 @@
+{
+  "slug": "the-hidden-ocean-of-europa",
+  "category": "space",
+  "color": "ocean",
+  "icon": "🌊",
+  "title": {
+    "en": "The hidden ocean of Europa",
+    "vi": "Đại dương ẩn giấu của Europa"
+  },
+  "hook": {
+    "en": "Under the ice of a faraway moon there may be a giant dark sea.",
+    "vi": "Dưới lớp băng của một mặt trăng xa xôi, có lẽ có cả một biển tối mênh mông."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Jupiter's moon Europa, a pale icy ball covered in long reddish-brown cracks",
+      "vi": "Europa, mặt trăng của Sao Mộc, một quả cầu băng nhợt nhạt chằng chịt vết nứt nâu đỏ"
+    },
+    "credit": "NASA/JPL-Caltech/SETI Institute",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA19048"
+  },
+  "guess": {
+    "question": {
+      "en": "Europa is a bit smaller than our Moon. How much water may it hide?",
+      "vi": "Europa nhỏ hơn Mặt Trăng của ta một chút. Nó có thể giấu bao nhiêu nước?"
+    },
+    "choices": [
+      {
+        "en": "About as much as one big lake",
+        "vi": "Khoảng bằng một hồ nước lớn"
+      },
+      {
+        "en": "Half as much as Earth's oceans",
+        "vi": "Bằng nửa các đại dương trên Trái Đất"
+      },
+      {
+        "en": "Twice as much as Earth's oceans",
+        "vi": "Gấp đôi các đại dương trên Trái Đất"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Earth's oceans are a thin layer. Europa's ocean may be 60 to 150 kilometres deep, all the way around.",
+      "vi": "Đại dương trên Trái Đất chỉ là một lớp mỏng. Đại dương của Europa có thể sâu 60 đến 150 kilômét và phủ khắp mặt trăng này."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Europa is a moon of the giant planet Jupiter. It is wrapped in thick, hard ice with long cracks in it.\n\nUnder the ice, scientists think there is a huge salty ocean. It may hold twice as much water as all the seas on Earth!\n\nEuropa is far from the Sun. So why isn't the water frozen? Jupiter pulls and squeezes Europa again and again. That makes it warm inside.\n\nA spacecraft called Europa Clipper is on its way to find out more.",
+      "explorer": "Europa's surface is about minus 160°C even at its warmest parts. The ice there is as hard as granite. How could there be liquid water below?\n\nEuropa goes around Jupiter every three and a half days on a slightly stretched path. When it is nearer, Jupiter pulls harder. When it is farther away, the pull weakens. So the whole moon flexes a little, over and over, like a rubber ball being squeezed. Bending makes heat, and that heat can keep an ocean from freezing.\n\nNobody has seen the ocean yet. The best clue came from the Galileo spacecraft in the 1990s. It noticed that Jupiter's magnetic field was disturbed around Europa. A deep layer of salty water, which conducts electricity, would do just that.\n\nNASA's Europa Clipper was launched in October 2024. It should reach Jupiter in 2030 and fly close to Europa 49 times.",
+      "adult": "Seen close up, Europa looks like a cracked eggshell. It has very few craters, which means its surface is young, perhaps 40 to 90 million years old. Something keeps renewing the ice.\n\nThe leading explanation lies below. Scientists think a salty ocean 60 to 150 kilometres deep surrounds the whole moon. That is why a world smaller than our own Moon could hold twice the water of Earth's seas.\n\nThe evidence is indirect, but several lines agree. The pattern of cracks makes the most sense if the shell can slide over something soft or liquid. And in the 1990s the Galileo spacecraft detected a magnetic response of the kind a layer of salt water would produce.\n\nThe heat comes from Jupiter. Europa's orbit is slightly oval, so the planet's grip tightens and loosens every three and a half days, and the friction warms the interior.\n\nWater, warmth and the right chemicals are what life as we know it needs, which is why Europa attracts so much interest. There would be no sunlight down there, so any living things would have to get their energy from chemistry. No sign of life has been found.\n\nNASA's Europa Clipper swung past Earth in December 2026 to pick up speed. It is due at Jupiter in 2030. It will not look for life itself, but for places where life could be possible.",
+      "deep_dive": "How do you detect an ocean through kilometres of ice? The most persuasive method is magnetic. Jupiter's field is tilted, so the field that Europa feels changes direction regularly. A changing field drives electric currents in anything that conducts, and those currents create a weak field of their own. The Galileo spacecraft measured such an induced field. Ice conducts far too poorly to explain it, but a global layer of salty water fits well.\n\nThe heat source is tidal flexing. Io and Ganymede, two neighbouring moons, tug on Europa rhythmically and keep its orbit slightly oval. If there is an ocean, the surface should rise and fall by about 30 metres each orbit. If the moon were frozen solid, it would be only about one metre. Europa Clipper will help to settle the matter by measuring this directly.\n\nRecent work has changed the picture in three ways.\n\nFirst, the ice. Estimates used to range from under one kilometre to tens of kilometres. Data from the Juno spacecraft's 2022 flyby suggest about 29 kilometres in the region it observed. Thick ice would make it harder for useful chemicals from the surface to reach the water.\n\nSecond, the plumes. In 2014 astronomers reported signs of water vapour spraying into space. In 2026 members of the same team reanalysed the Hubble data and concluded that the evidence was weaker than they had thought. Plumes are possible but unconfirmed.\n\nThird, the seafloor. A 2026 study calculated that Jupiter's tides are too weak today to power volcanoes or hot springs at the bottom. A quiet seafloor would mean less energy for life. Other researchers have argued for more activity, and no instrument has yet looked.\n\nSo Europa's ocean is very likely real, while its ability to support life is an open question. Clipper is planned to make 49 close passes with nine instruments. Europe's Juice spacecraft, due in 2031, will visit Europa too, although its main target is Ganymede."
+    },
+    "vi": {
+      "kids": "Europa là một mặt trăng của Sao Mộc, hành tinh khổng lồ. Nó được bọc trong một lớp băng dày và cứng, có nhiều vết nứt rất dài.\n\nCác nhà khoa học cho rằng dưới lớp băng có một đại dương nước mặn mênh mông. Nước ở đó có thể nhiều gấp đôi tất cả biển trên Trái Đất cộng lại!\n\nEuropa ở rất xa Mặt Trời. Vậy sao nước không đóng băng hết? Vì Sao Mộc cứ kéo rồi lại thả Europa, hết lần này đến lần khác. Nhờ thế bên trong Europa ấm lên.\n\nTàu vũ trụ Europa Clipper đang trên đường tới đó để tìm hiểu thêm.",
+      "explorer": "Bề mặt Europa lạnh khoảng âm 160°C, và đó là ở những vùng ấm nhất. Băng ở đó cứng như đá hoa cương. Làm sao bên dưới lại có nước lỏng được?\n\nEuropa quay quanh Sao Mộc hết ba ngày rưỡi, theo một đường hơi dẹt. Khi ở gần, nó bị Sao Mộc kéo mạnh hơn. Khi ra xa, lực kéo yếu đi. Vì vậy cả mặt trăng này cứ co giãn nhè nhẹ, lặp đi lặp lại, giống như quả bóng cao su bị bóp rồi thả. Co giãn sinh ra nhiệt, và nhiệt ấy có thể giữ cho đại dương không đóng băng.\n\nChưa ai nhìn thấy đại dương này. Manh mối tốt nhất đến từ tàu Galileo vào những năm 1990. Tàu nhận thấy từ trường của Sao Mộc bị xáo trộn ở quanh Europa. Một lớp nước mặn nằm sâu bên dưới, vốn dẫn điện, sẽ gây ra đúng hiện tượng như thế.\n\nTàu Europa Clipper của NASA được phóng vào tháng 10 năm 2024. Theo kế hoạch, tàu sẽ tới Sao Mộc năm 2030 và bay sát Europa 49 lần.",
+      "adult": "Nhìn gần, Europa giống như một vỏ trứng bị rạn. Nó có rất ít hố va chạm, nghĩa là bề mặt còn trẻ, có lẽ chỉ khoảng 40 đến 90 triệu năm tuổi. Có điều gì đó liên tục làm mới lớp băng này.\n\nCách giải thích được ủng hộ nhiều nhất nằm ở bên dưới. Các nhà khoa học cho rằng một đại dương nước mặn sâu 60 đến 150 kilômét bao quanh toàn bộ mặt trăng này. Nhờ vậy, một thiên thể nhỏ hơn cả Mặt Trăng của chúng ta lại có thể chứa lượng nước gấp đôi các biển trên Trái Đất.\n\nBằng chứng tuy gián tiếp nhưng khớp với nhau. Kiểu vết nứt trên băng dễ hiểu nhất nếu lớp vỏ có thể trượt trên một lớp mềm hoặc lỏng. Vào những năm 1990, tàu Galileo cũng đo được phản ứng từ đúng như kiểu mà một lớp nước mặn tạo ra.\n\nNhiệt thì đến từ Sao Mộc. Quỹ đạo của Europa hơi dẹt, nên cứ ba ngày rưỡi lực kéo của hành tinh này lại mạnh lên rồi yếu đi, và ma sát làm bên trong Europa ấm lên.\n\nNước, hơi ấm và các chất hóa học phù hợp là những thứ mà sự sống như ta biết cần có. Vì thế Europa thu hút rất nhiều quan tâm. Dưới đó không có ánh nắng, nên nếu có sinh vật, chúng phải lấy năng lượng từ các phản ứng hóa học. Cho đến nay chưa tìm thấy dấu hiệu nào của sự sống.\n\nTháng 12 năm 2026, tàu Europa Clipper của NASA bay ngang Trái Đất để lấy đà. Tàu dự kiến tới Sao Mộc năm 2030. Nhiệm vụ của nó không phải là trực tiếp tìm sự sống, mà là tìm những nơi sự sống có thể tồn tại.",
+      "deep_dive": "Làm sao phát hiện được một đại dương nằm dưới lớp băng dày nhiều kilômét? Cách thuyết phục nhất là dùng từ trường. Từ trường của Sao Mộc bị nghiêng, nên từ trường mà Europa chịu tác động đổi hướng đều đặn. Từ trường biến thiên tạo ra dòng điện trong bất cứ thứ gì dẫn điện, và dòng điện ấy lại sinh ra một từ trường yếu của riêng nó. Tàu Galileo đã đo được từ trường cảm ứng như vậy. Băng dẫn điện quá kém nên không thể là nguyên nhân, còn một lớp nước mặn bao quanh cả mặt trăng thì rất khớp.\n\nNguồn nhiệt đến từ sự co giãn do thủy triều. Hai mặt trăng láng giềng là Io và Ganymede kéo Europa theo nhịp đều đặn, khiến quỹ đạo của nó luôn hơi dẹt. Nếu có đại dương, bề mặt sẽ nhô lên hạ xuống khoảng 30 mét mỗi vòng. Nếu đông cứng hoàn toàn, con số ấy chỉ khoảng một mét. Tàu Europa Clipper sẽ đo trực tiếp điều này để giúp trả lời dứt khoát.\n\nNhững nghiên cứu gần đây đã thay đổi bức tranh theo ba hướng.\n\nThứ nhất là lớp băng. Trước đây, các ước tính dao động từ chưa tới một kilômét đến hàng chục kilômét. Dữ liệu từ lần bay ngang năm 2022 của tàu Juno cho thấy băng dày khoảng 29 kilômét ở vùng quan sát được. Băng dày khiến các chất có ích từ bề mặt khó xuống tới nước hơn.\n\nThứ hai là những cột hơi nước. Năm 2014, các nhà thiên văn công bố dấu hiệu hơi nước phun ra không gian. Năm 2026, chính một số người trong nhóm đó phân tích lại dữ liệu của kính Hubble và kết luận rằng bằng chứng yếu hơn họ từng nghĩ. Các cột hơi nước có thể tồn tại nhưng chưa được xác nhận.\n\nThứ ba là đáy đại dương. Một nghiên cứu năm 2026 tính rằng ngày nay lực thủy triều của Sao Mộc quá yếu để tạo ra núi lửa hay suối nước nóng dưới đáy. Đáy biển yên ắng nghĩa là có ít năng lượng cho sự sống hơn. Một số nhà nghiên cứu khác lại cho rằng ở đó hoạt động nhiều hơn, và chưa có thiết bị nào xuống tận nơi để xem.\n\nNhư vậy, đại dương của Europa rất có thể là có thật, còn việc nó có nuôi được sự sống hay không vẫn là câu hỏi mở. Clipper dự kiến bay sát Europa 49 lần với chín thiết bị khoa học. Tàu Juice của châu Âu, dự kiến đến nơi năm 2031, cũng sẽ ghé Europa, dù mục tiêu chính của nó là Ganymede."
+    }
+  },
+  "didYouKnow": {
+    "en": "Europa goes all the way around giant Jupiter in just three and a half days. Our Moon needs about a month to go around the Earth!",
+    "vi": "Europa chỉ mất ba ngày rưỡi để đi hết một vòng quanh Sao Mộc khổng lồ. Mặt Trăng của chúng ta phải mất khoảng một tháng mới đi hết một vòng quanh Trái Đất!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "moon",
+        "vi": "mặt trăng (vệ tinh)"
+      },
+      "meaning": {
+        "en": "A world that circles a planet. Jupiter has many of them.",
+        "vi": "Thiên thể quay quanh một hành tinh. Sao Mộc có rất nhiều mặt trăng."
+      }
+    },
+    {
+      "term": {
+        "en": "ice shell",
+        "vi": "vỏ băng"
+      },
+      "meaning": {
+        "en": "The thick layer of ice around a world like Europa.",
+        "vi": "Lớp băng dày bọc bên ngoài một thiên thể như Europa."
+      }
+    },
+    {
+      "term": {
+        "en": "flyby",
+        "vi": "bay ngang"
+      },
+      "meaning": {
+        "en": "When a spacecraft passes close to a world without landing.",
+        "vi": "Khi tàu vũ trụ bay sát một thiên thể mà không đáp xuống."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What keeps Europa's inside warm?",
+        "vi": "Điều gì giữ cho bên trong Europa ấm?"
+      },
+      "choices": [
+        {
+          "en": "Jupiter pulling and squeezing it",
+          "vi": "Sao Mộc kéo rồi thả nó liên tục"
+        },
+        {
+          "en": "Strong sunshine",
+          "vi": "Ánh nắng gay gắt"
+        },
+        {
+          "en": "A thick blanket of clouds",
+          "vi": "Một lớp mây dày"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Bend a thing again and again and it warms up. Jupiter's gravity does this to a whole moon.",
+        "vi": "Vật bị co giãn liên tục thì ấm lên. Lực hấp dẫn của Sao Mộc làm như vậy với cả một mặt trăng."
+      }
+    },
+    {
+      "question": {
+        "en": "How long does Europa take to go around Jupiter?",
+        "vi": "Europa đi một vòng quanh Sao Mộc mất bao lâu?"
+      },
+      "choices": [
+        {
+          "en": "One hour",
+          "vi": "Một giờ"
+        },
+        {
+          "en": "Three and a half days",
+          "vi": "Ba ngày rưỡi"
+        },
+        {
+          "en": "One year",
+          "vi": "Một năm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Jupiter's pull is so strong that Europa has to race around it.",
+        "vi": "Lực hấp dẫn của Sao Mộc rất mạnh nên Europa phải chạy vòng quanh thật nhanh."
+      }
+    }
+  ],
+  "related": [
+    "why-jupiter-has-a-giant-storm",
+    "blood-falls-antarctica",
+    "the-deepest-place-on-earth",
+    "what-is-gravity"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Europa Facts",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    },
+    {
+      "title": "NASA: Evidence for an ocean",
+      "url": "https://europa.nasa.gov/why-europa/evidence-for-an-ocean/"
+    },
+    {
+      "title": "NASA Science: Europa Clipper",
+      "url": "https://science.nasa.gov/mission/europa-clipper/"
+    },
+    {
+      "title": "Southwest Research Institute: Juno measures Europa's ice shell",
+      "url": "https://www.swri.org/newsroom/press-releases/nasa-s-juno-spacecraft-measures-thickness-of-europa-s-ice-shell"
+    },
+    {
+      "title": "Southwest Research Institute: Europa's vapor plumes reconsidered",
+      "url": "https://www.swri.org/newsroom/press-releases/swri-findings-reconsider-the-existence-of-europa-s-vapor-plumes"
+    },
+    {
+      "title": "Washington University: Europa's seafloor may be quiet",
+      "url": "https://source.washu.edu/2026/01/jupiters-moon-europa-has-seafloor-that-may-be-quiet-lifeless/"
+    },
+    {
+      "title": "The Planetary Society: Europa",
+      "url": "https://www.planetary.org/worlds/europa"
+    },
+    {
+      "title": "Wikipedia: Europa (moon)",
+      "url": "https://en.wikipedia.org/wiki/Europa_(moon)"
+    }
+  ]
+}

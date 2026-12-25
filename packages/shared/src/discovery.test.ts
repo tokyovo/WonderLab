@@ -49,3 +49,15 @@ it("points out writing problems", () => {
   const issues = discoveryIssues(parsed.value).join("\n");
   for (const part of ["same place", "two sites", "not be Wikipedia", "en kids is 20 words"]) expect(issues).toContain(part);
 });
+
+it("points out a right answer that is easy to spot by its length", () => {
+  const long = { ...question(0), choices: [text("A bubble popping deep inside your tummy"), text("A small door"), text("Your two lips")] };
+  const even = { ...long, correct: 1 };
+  const issues = (guess: object) => {
+    const parsed = parse({ guess });
+    if (!parsed.ok) throw new Error("should parse");
+    return discoveryIssues(parsed.value).filter((issue) => issue.includes("much longer"));
+  };
+  expect(issues(long)).toHaveLength(2);
+  expect(issues(even)).toEqual([]);
+});

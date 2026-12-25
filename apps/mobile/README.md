@@ -37,8 +37,15 @@ EXPO_PUBLIC_REPORT_EMAIL=facts@example.com pnpm --filter @wonderlab/mobile start
 
 Lists, search, Today's Wonder, wonders and articles all come from the catalog
 bundled from `@wonderlab/shared`, so the app plays without a network. It asks
-the server for one thing: a topic that a link names and this version does not
-have. `src/api.ts` parses that answer with the `@wonderlab/shared` parsers.
+the server for two things: a topic that a link names and this version does not
+have (`src/api.ts`), and Discoveries. The `@wonderlab/shared` parsers check
+every answer.
+
+`src/discovery-library.ts` keeps the Discovery list and each opened Discovery
+with its picture in files. It shows the saved copy first and replaces it when
+the server has a new version. The files stay under 12 MB, and the ones opened
+longest ago go first. Android backs them up together with the badges, so keep
+that limit well under Android's 25 MB per app.
 
 ## WonderLab Plus
 

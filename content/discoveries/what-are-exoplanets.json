@@ -1,0 +1,191 @@
+{
+  "slug": "what-are-exoplanets",
+  "category": "space",
+  "color": "earth",
+  "icon": "🪐",
+  "title": {
+    "en": "What Are Exoplanets?",
+    "vi": "Ngoại hành tinh là gì?"
+  },
+  "hook": {
+    "en": "Look up tonight. Most of those stars probably have planets too!",
+    "vi": "Tối nay hãy nhìn lên trời. Phần lớn các ngôi sao đó có lẽ cũng có hành tinh!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Four real planets, seen as glowing dots, around the star HR 8799. A white star sign marks where the star is hidden",
+      "vi": "Bốn hành tinh có thật, trông như bốn đốm sáng, quanh ngôi sao HR 8799. Hình sao trắng đánh dấu chỗ ngôi sao bị che đi"
+    },
+    "credit": "NASA, ESA, CSA, STScI, W. Balmer (JHU), L. Pueyo (STScI), M. Perrin (STScI)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esawebb.org/images/weic2504a/"
+  },
+  "guess": {
+    "question": {
+      "en": "What are there more of in our galaxy: stars or planets?",
+      "vi": "Trong thiên hà của chúng ta, cái gì nhiều hơn: ngôi sao hay hành tinh?"
+    },
+    "choices": [
+      {
+        "en": "Stars, by far",
+        "vi": "Ngôi sao, nhiều hơn hẳn"
+      },
+      {
+        "en": "About the same number",
+        "vi": "Hai thứ gần bằng nhau"
+      },
+      {
+        "en": "Planets",
+        "vi": "Hành tinh"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Planets win! They do not shine like stars, so you cannot see them. But most stars seem to have at least one.",
+      "vi": "Hành tinh thắng! Chúng không tự sáng như sao nên bạn không thấy được. Nhưng hầu hết ngôi sao có vẻ đều có ít nhất một hành tinh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Earth goes around the Sun. But the Sun is just one star. Other stars have planets as well!\n\nA planet that goes around another star is called an exoplanet. People have found more than 6,000 of them.\n\nSome are strange. On one, the air is hotter than an oven, and it may rain glass! Some have two suns in the sky, so you would have two shadows.\n\nThey are all very far away. Nobody has ever visited one.",
+      "explorer": "For a long time, people could only guess whether other stars had planets. Then in 1995, two Swiss astronomers using a telescope in France found one circling a star much like the Sun. It is called 51 Pegasi b, and it was a shock. It is a giant like Jupiter, but so close to its star that its year lasts only four days!\n\nBy the end of 2026 the count was close to 6,500. There are giants made of gas and small worlds made of rock. Some go around two suns. Some, called rogue planets, drift through the dark with no sun at all.\n\nThere is a deep blue one too, HD 189733b. It looks as pretty as Earth, but it is over 1,000 degrees hot there. Its winds blow at 7,000 kilometers an hour, and it may rain glass, sideways.",
+      "adult": "An exoplanet is a planet outside our solar system. The first ones were confirmed in 1992, around a dead star called a pulsar. The one that changed everything came in 1995, when Michel Mayor and Didier Queloz found 51 Pegasi b beside a star like the Sun. They later shared a Nobel Prize for it.\n\nIt should not have been there, or so everyone thought. In our solar system, giants keep far from the Sun. This one whips around its star in four days. Such \"hot Jupiters\" probably formed farther out and moved inward, though how is still debated.\n\nAnother surprise is what our own family of planets lacks. The most common kinds found so far are sizes between Earth and Neptune, and we have none of those. Whether they are big rocks, small gas planets or water worlds is often unclear.\n\nCounting carefully, astronomers estimate that our galaxy has more planets than stars. Most of the worlds we know lie within a few thousand light-years, a small corner of the Milky Way.\n\nPhotographs are rare, since stars drown their planets in light. The picture shows one of the exceptions, taken by the Webb telescope: four young giants around the star HR 8799.",
+      "deep_dive": "What we know about exoplanets is shaped by how we look. Big planets close to their stars are easiest to find, so early lists were full of hot Jupiters. After correcting for this, they turn out to be rare, around one Sun-like star in a hundred. NASA's Kepler telescope, which watched some 150,000 stars for four years, showed that small planets are the rule.\n\nIt also turned up a gap. Planets with 1.5 to 2 times the width of Earth are strangely scarce. A likely reason is that a rocky core either keeps a thick coat of hydrogen and helium, which puffs it up, or loses the gas and stays small. Starlight, or heat left inside the planet, may do the stripping. Which matters more is still being argued.\n\nStarlight filtered through a planet's air carries the marks of its gases. In this way Webb has found carbon dioxide, water vapor and sulfur dioxide. In the HR 8799 system it detected carbon dioxide in the light of the planets themselves. That suggests they were built like Jupiter, by a solid core that pulled in gas.\n\nWeather reports from exoplanets deserve some caution. The glass rain of HD 189733b is inferred from its haze and color, not seen falling. On WASP-76b, where iron turns to vapor on the day side, a 2020 study proposed iron rain at night. Later work showed that clouds or uneven temperatures could produce the same signal.\n\nThere is also a question of words. The official definition of a planet was written for our solar system in 2006. Objects above about 13 times the mass of Jupiter can burn a heavy form of hydrogen and are usually called brown dwarfs, but nature draws no sharp line there. As telescopes improve, the list will grow quickly. The Roman telescope may find tens of thousands more."
+    },
+    "vi": {
+      "kids": "Trái Đất đi quanh Mặt Trời. Nhưng Mặt Trời chỉ là một ngôi sao thôi. Những ngôi sao khác cũng có hành tinh!\n\nHành tinh đi quanh một ngôi sao khác gọi là ngoại hành tinh. Con người đã tìm thấy hơn 6.000 hành tinh như thế.\n\nCó những nơi rất lạ. Ở một hành tinh nọ, không khí nóng hơn cả lò nướng, và có thể có mưa thủy tinh! Có hành tinh thấy hai mặt trời trên trời, nên bạn sẽ có hai cái bóng.\n\nTất cả đều ở rất xa. Chưa ai từng đến đó.",
+      "explorer": "Suốt một thời gian dài, con người chỉ có thể đoán xem các ngôi sao khác có hành tinh hay không. Rồi năm 1995, hai nhà thiên văn Thụy Sĩ dùng một kính thiên văn ở Pháp và tìm thấy một hành tinh bay quanh ngôi sao khá giống Mặt Trời. Nó tên là 51 Pegasi b, và nó làm mọi người sửng sốt. Nó to như Sao Mộc, nhưng ở sát ngôi sao đến mức một năm chỉ dài bốn ngày!\n\nĐến cuối năm 2026, con số đã gần 6.500. Có những hành tinh khí khổng lồ và những thế giới đá nhỏ. Có hành tinh đi quanh hai mặt trời. Có hành tinh lang thang trôi trong bóng tối, chẳng có mặt trời nào.\n\nCòn có một hành tinh xanh thẳm, tên là HD 189733b. Trông nó đẹp như Trái Đất, nhưng ở đó nóng trên 1.000 độ. Gió thổi 7.000 kilômét một giờ, và có thể có mưa thủy tinh bay ngang.",
+      "adult": "Ngoại hành tinh là hành tinh nằm ngoài hệ Mặt Trời. Những ngoại hành tinh đầu tiên được xác nhận năm 1992, quanh một ngôi sao đã chết gọi là sao xung. Nhưng phát hiện làm thay đổi tất cả đến vào năm 1995, khi Michel Mayor và Didier Queloz tìm thấy 51 Pegasi b bên một ngôi sao giống Mặt Trời. Về sau hai người cùng nhận giải Nobel nhờ phát hiện này.\n\nĐáng lẽ nó không thể ở đó, ít ra ai cũng nghĩ vậy. Trong hệ Mặt Trời, các hành tinh khổng lồ đều ở xa Mặt Trời. Còn hành tinh này chạy vèo quanh ngôi sao của nó trong bốn ngày. Những \"Sao Mộc nóng\" như thế có lẽ hình thành ở xa hơn rồi di chuyển vào trong, nhưng bằng cách nào thì vẫn còn tranh luận.\n\nMột bất ngờ nữa là thứ mà gia đình hành tinh của ta không có. Loại phổ biến nhất tìm được đến nay có kích cỡ nằm giữa Trái Đất và Sao Hải Vương, mà ta thì chẳng có hành tinh nào như vậy. Chúng là khối đá lớn, hành tinh khí nhỏ hay thế giới nước thì nhiều khi vẫn chưa rõ.\n\nTính toán cẩn thận, các nhà thiên văn ước lượng thiên hà của ta có nhiều hành tinh hơn ngôi sao. Phần lớn những thế giới ta biết nằm trong vòng vài nghìn năm ánh sáng, chỉ là một góc nhỏ của Dải Ngân Hà.\n\nẢnh chụp thì rất hiếm, vì ánh sáng của ngôi sao át hết các hành tinh. Bức ảnh này là một ngoại lệ do kính Webb chụp: bốn hành tinh khổng lồ còn trẻ quanh ngôi sao HR 8799.",
+      "deep_dive": "Điều ta biết về ngoại hành tinh phụ thuộc vào cách ta tìm. Hành tinh to và ở gần sao là dễ thấy nhất, nên các danh sách ban đầu đầy những \"Sao Mộc nóng\". Khi hiệu chỉnh điều này, hóa ra chúng khá hiếm: khoảng một trăm ngôi sao giống Mặt Trời mới có một. Kính Kepler của NASA, từng theo dõi khoảng 150.000 ngôi sao trong bốn năm, cho thấy hành tinh nhỏ mới là chuyện thường.\n\nNó còn làm lộ ra một khoảng trống. Những hành tinh rộng gấp 1,5 đến 2 lần Trái Đất hiếm một cách kỳ lạ. Một lý do có vẻ hợp lý là lõi đá hoặc giữ được lớp hydro và heli dày, khiến hành tinh phồng to, hoặc mất lớp khí ấy và vẫn nhỏ. Thứ thổi bay lớp khí có thể là ánh sáng ngôi sao, cũng có thể là nhiệt còn lại trong lòng hành tinh. Bên nào quan trọng hơn thì vẫn đang tranh cãi.\n\nÁnh sao đi xuyên qua bầu khí quyển của hành tinh sẽ mang theo dấu vết các chất khí. Nhờ vậy kính Webb đã tìm thấy carbon dioxide, hơi nước và lưu huỳnh dioxide. Ở hệ HR 8799, nó phát hiện carbon dioxide ngay trong ánh sáng của chính các hành tinh. Điều đó gợi ý rằng chúng được tạo nên giống Sao Mộc, từ một lõi rắn hút khí vào.\n\nVới \"bản tin thời tiết\" từ ngoại hành tinh, ta nên thận trọng một chút. Mưa thủy tinh của HD 189733b là suy ra từ lớp mù và màu sắc của nó, chứ không ai nhìn thấy mưa rơi. Ở WASP-76b, nơi sắt hóa hơi vào phía ban ngày, một nghiên cứu năm 2020 cho rằng ban đêm có mưa sắt. Các nghiên cứu sau đó chỉ ra rằng mây hoặc nhiệt độ không đều cũng có thể tạo ra tín hiệu y như vậy.\n\nCòn có cả chuyện chữ nghĩa. Định nghĩa chính thức về hành tinh năm 2006 chỉ viết cho hệ Mặt Trời. Những thiên thể nặng hơn khoảng 13 lần Sao Mộc có thể đốt một dạng hydro nặng và thường được gọi là sao lùn nâu, nhưng thiên nhiên không vạch ranh giới rõ ràng ở đó. Kính thiên văn càng tốt, danh sách càng dài ra nhanh chóng. Riêng kính Roman có thể tìm thêm hàng chục nghìn hành tinh."
+    }
+  },
+  "didYouKnow": {
+    "en": "The planet 51 Pegasi b races around its star in only about four days. If you lived there, you would have a birthday every four days!",
+    "vi": "Hành tinh 51 Pegasi b chạy một vòng quanh ngôi sao của nó chỉ trong khoảng bốn ngày. Sống ở đó, cứ bốn ngày bạn lại có một sinh nhật!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "exoplanet",
+        "vi": "ngoại hành tinh"
+      },
+      "meaning": {
+        "en": "A planet that goes around a star other than the Sun.",
+        "vi": "Hành tinh đi quanh một ngôi sao không phải Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "galaxy",
+        "vi": "thiên hà"
+      },
+      "meaning": {
+        "en": "A huge group of stars held together by gravity.",
+        "vi": "Tập hợp khổng lồ các ngôi sao được lực hấp dẫn giữ lại với nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "orbit",
+        "vi": "quỹ đạo"
+      },
+      "meaning": {
+        "en": "The path of one thing in space around another.",
+        "vi": "Đường đi của một vật trong vũ trụ quanh một vật khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is an exoplanet?",
+        "vi": "Ngoại hành tinh là gì?"
+      },
+      "choices": [
+        {
+          "en": "A planet that goes around another star",
+          "vi": "Hành tinh đi quanh một ngôi sao khác"
+        },
+        {
+          "en": "A planet that has exploded",
+          "vi": "Hành tinh đã nổ tung"
+        },
+        {
+          "en": "A very big moon",
+          "vi": "Một mặt trăng rất lớn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Our eight planets go around the Sun. Exoplanets go around other stars.",
+        "vi": "Tám hành tinh của ta đi quanh Mặt Trời. Ngoại hành tinh đi quanh những ngôi sao khác."
+      }
+    },
+    {
+      "question": {
+        "en": "How many exoplanets have people found?",
+        "vi": "Con người đã tìm thấy bao nhiêu ngoại hành tinh?"
+      },
+      "choices": [
+        {
+          "en": "Only eight",
+          "vi": "Chỉ tám"
+        },
+        {
+          "en": "More than 6,000",
+          "vi": "Hơn 6.000"
+        },
+        {
+          "en": "None yet",
+          "vi": "Chưa có cái nào"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "More than 6,000 are known, and new ones are found all the time.",
+        "vi": "Đã biết hơn 6.000, và người ta vẫn liên tục tìm thấy thêm."
+      }
+    }
+  ],
+  "related": [
+    "how-we-find-exoplanets",
+    "what-is-the-habitable-zone",
+    "what-is-a-pulsar",
+    "are-we-alone-in-space"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Exoplanet Facts",
+      "url": "https://science.nasa.gov/exoplanets/facts/"
+    },
+    {
+      "title": "NASA: Exoplanet Types",
+      "url": "https://science.nasa.gov/exoplanets/planet-types/"
+    },
+    {
+      "title": "NASA Exoplanet Archive, Caltech",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/"
+    },
+    {
+      "title": "The Nobel Prize in Physics 2019: Press release",
+      "url": "https://www.nobelprize.org/prizes/physics/2019/press-release/"
+    },
+    {
+      "title": "NASA: How We Find and Characterize Exoplanets",
+      "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"
+    },
+    {
+      "title": "ESA/Hubble: Hubble spots azure blue planet",
+      "url": "https://esahubble.org/news/heic1312/"
+    },
+    {
+      "title": "European Southern Observatory: Telescope observes exoplanet where it may rain iron",
+      "url": "https://www.eso.org/public/news/eso2005/"
+    },
+    {
+      "title": "ESA/Webb: HR 8799",
+      "url": "https://esawebb.org/images/weic2504a/"
+    }
+  ]
+}

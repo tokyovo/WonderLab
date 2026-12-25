@@ -1,0 +1,187 @@
+{
+  "slug": "why-comets-have-tails",
+  "category": "space",
+  "color": "space",
+  "icon": "☄️",
+  "title": {
+    "en": "Why comets have tails",
+    "vi": "Vì sao sao chổi có đuôi?"
+  },
+  "hook": {
+    "en": "A comet's tail can go in front of it! How is that possible?",
+    "vi": "Đuôi sao chổi có khi lại bay đằng trước! Sao lại thế được?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Comet Hale-Bopp in a starry sky, with one straight blue tail and one wide white tail",
+      "vi": "Sao chổi Hale-Bopp giữa trời sao, có một đuôi xanh thẳng và một đuôi trắng xòe rộng"
+    },
+    "credit": "ESO/E. Slawik",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_Phot-mar14-hbs-2.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A comet has passed the Sun and is flying away. Where is its tail?",
+      "vi": "Sao chổi đã vòng qua Mặt Trời và đang bay ra xa. Đuôi của nó ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "In front of it, away from the Sun",
+        "vi": "Ở phía trước, hướng ra xa Mặt Trời"
+      },
+      {
+        "en": "Behind it, like smoke from a train",
+        "vi": "Ở phía sau, như khói tàu hỏa"
+      },
+      {
+        "en": "Wrapped around it like a ring",
+        "vi": "Quấn quanh nó như một chiếc vòng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The Sun pushes the tail outward. So when a comet flies away from the Sun, its tail leads the way.",
+      "vi": "Mặt Trời đẩy đuôi ra phía ngoài. Vì thế khi sao chổi bay ra xa Mặt Trời, cái đuôi lại đi trước dẫn đường."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A comet is a ball of ice and dust, about as big as a town. Far from the Sun it is frozen and dark. It has no tail at all.\n\nWhen it flies near the Sun, it warms up. Its ice turns into gas, and dust puffs out too. The Sun pushes the gas and dust away. That makes a long, bright tail.\n\nSo the tail always points away from the Sun. It does not matter which way the comet is flying!",
+      "explorer": "The solid part of a comet is called the nucleus. It is usually less than 16 kilometres wide. Think of it as a dirty snowball left over from the time when the planets formed, 4.6 billion years ago.\n\nNear the Sun, ice on the comet turns straight into gas without melting first. The gas rushes out and carries dust with it. Together they make a huge, fuzzy cloud around the nucleus.\n\nThen the cloud is pushed in two ways, so a comet really has two tails. Sunlight gently presses on the dust and makes a wide, curved, whitish tail. A stream of tiny particles from the Sun, called the solar wind, sweeps the gas into a straight, bluish tail.\n\nYou can see both in the photo of Comet Hale-Bopp. A tail can be millions of kilometres long, and yet it all comes from an icy lump the size of a town.",
+      "adult": "We expect a tail to trail behind, as hair does when you run. In space there is no air to blow it back. What shapes a comet's tail is the Sun.\n\nFor most of its life a comet is a bare, frozen nucleus. As it nears the Sun, its ices turn directly into gas, which bursts out in jets and lifts dust from the surface. This forms the coma, a thin cloud that can spread over hundreds of thousands of kilometres.\n\nTwo forces then go to work. Sunlight exerts a slight pressure, enough to push fine dust outward. Each grain keeps some of its original motion around the Sun, so the dust tail spreads into a gentle curve. It shines because it reflects sunlight.\n\nThe gas behaves differently. Ultraviolet light strips electrons from its molecules and leaves them electrically charged. They are then caught by the magnetic field carried in the solar wind and swept almost straight outward. This ion tail glows with its own bluish light.\n\nBecause both tails are driven by the Sun, a departing comet travels tail first.\n\nThe tail is also a sign of loss. Every visit costs the comet ice and dust that it cannot replace. Some of the dust stays scattered along the comet's path, and when Earth crosses such a trail we may see a meteor shower.",
+      "deep_dive": "A comet's two tails are two separate physics experiments running side by side.\n\nStart with the dust. Frozen gases in the nucleus sublimate, and the escaping gas drags grains away. From then on each grain is ruled by a contest between the Sun's gravity, which pulls inward, and the pressure of light, which pushes outward. Light wins more easily against tiny grains, because they have a lot of surface for their weight. Fine dust is therefore driven outward while larger pieces stay close to the comet's orbit. Sorting by size is what fans the dust tail into a broad curve.\n\nThe gas follows other rules. Ultraviolet light ionises molecules in the coma, and those ions respond to magnetism. The solar wind is itself a stream of charged particles carrying a magnetic field. As it meets the cloud of ions, the field lines pile up and drape around the comet's head like wet cloth over a ball. The ions stream away along them in a narrow tail that points almost exactly away from the Sun.\n\nThis makes ion tails useful as weather vanes. On 20 April 2007 a NASA spacecraft watched a solar eruption sweep over Comet Encke and tear off its entire ion tail. Interacting magnetic fields probably did the damage, not a simple shove. A new tail formed within minutes.\n\nIon tails can also be astonishingly long. In 1996 the Ulysses spacecraft crossed the tail of Comet Hyakutake by chance, while the nucleus was more than 3.5 times as far away as the Sun is from Earth. The crossing was noticed only later, when two teams found strange magnetic and chemical signals in old data. How far such tails can stretch before they blend into the solar wind is still not known.\n\nThere is even a trick of perspective. Sometimes Earth sits where part of the curved dust tail appears to point towards the Sun. Astronomers call this an anti-tail. The dust has not broken any rule; we are just seeing it from an unusual angle."
+    },
+    "vi": {
+      "kids": "Sao chổi là một khối băng lẫn bụi, to cỡ một thị trấn. Khi ở xa Mặt Trời, nó đông cứng và tối om. Lúc ấy nó chẳng có cái đuôi nào.\n\nKhi bay lại gần Mặt Trời, sao chổi ấm lên. Băng biến thành khí, và bụi cũng phun ra theo. Mặt Trời đẩy khí và bụi ra xa. Thế là sao chổi có một cái đuôi dài và sáng.\n\nVì vậy, đuôi sao chổi luôn hướng ra xa Mặt Trời, dù sao chổi đang bay về phía nào đi nữa!",
+      "explorer": "Phần rắn của sao chổi gọi là nhân. Nhân thường rộng chưa tới 16 kilômét. Em có thể hình dung nó như một quả cầu tuyết lấm bẩn, còn sót lại từ thời các hành tinh hình thành cách đây 4,6 tỉ năm.\n\nKhi tới gần Mặt Trời, băng trên sao chổi biến thẳng thành khí mà không chảy thành nước. Hiện tượng này gọi là thăng hoa. Khí phun ra rất mạnh và cuốn theo bụi. Khí và bụi tạo thành một đám mây mờ khổng lồ quanh nhân.\n\nSau đó đám mây bị đẩy theo hai cách, nên sao chổi thực ra có tới hai cái đuôi. Ánh sáng Mặt Trời đẩy nhẹ lên các hạt bụi, tạo ra một đuôi trắng, rộng và hơi cong. Còn dòng hạt li ti từ Mặt Trời thổi tới, gọi là gió mặt trời, cuốn khí thành một đuôi thẳng màu xanh lam.\n\nEm có thể thấy cả hai đuôi trong bức ảnh chụp sao chổi Hale-Bopp. Đuôi sao chổi có thể dài hàng triệu kilômét, vậy mà tất cả chỉ bắt nguồn từ một khối băng to cỡ thị trấn.",
+      "adult": "Ta thường nghĩ cái đuôi phải bay phía sau, như mái tóc khi ta chạy. Nhưng trong không gian không có không khí để thổi nó về sau. Thứ quyết định hình dạng đuôi sao chổi chính là Mặt Trời.\n\nPhần lớn thời gian, sao chổi chỉ là một cái nhân trơ trụi, đóng băng. Khi tới gần Mặt Trời, băng thăng hoa, tức là biến thẳng thành khí. Khí phụt ra thành tia và cuốn bụi khỏi bề mặt. Khí và bụi tạo thành đầu sao chổi, một đám mây rất loãng có thể rộng hàng trăm nghìn kilômét.\n\nLúc này có hai lực cùng tác động. Ánh sáng Mặt Trời tạo ra một áp suất rất nhẹ, nhưng đủ để đẩy bụi mịn ra ngoài. Mỗi hạt bụi vẫn giữ một phần chuyển động ban đầu quanh Mặt Trời, nên đuôi bụi xòe ra thành một đường cong mềm mại. Nó sáng vì phản chiếu ánh nắng.\n\nKhí thì khác. Tia cực tím làm các phân tử khí mất electron và trở thành hạt mang điện, gọi là ion. Chúng bị từ trường đi cùng gió mặt trời giữ lấy rồi cuốn đi gần như thẳng ra ngoài. Đuôi ion này tự phát ra ánh sáng xanh lam.\n\nVì cả hai đuôi đều do Mặt Trời đẩy, nên khi rời đi, sao chổi bay với cái đuôi ở phía trước.\n\nCái đuôi cũng là dấu hiệu của sự hao mòn. Mỗi lần ghé qua, sao chổi mất đi băng và bụi mà không có gì bù lại. Một phần bụi nằm rải rác dọc đường bay của nó. Khi Trái Đất đi ngang qua một dải bụi như thế, ta có thể thấy mưa sao băng.",
+      "deep_dive": "Hai cái đuôi của sao chổi giống như hai thí nghiệm vật lý khác nhau diễn ra cạnh nhau.\n\nTrước hết là bụi. Khí đông lạnh trong nhân thăng hoa, và luồng khí thoát ra kéo theo các hạt bụi. Từ lúc đó, mỗi hạt chịu một cuộc giằng co giữa lực hấp dẫn của Mặt Trời kéo vào và áp suất ánh sáng đẩy ra. Ánh sáng dễ thắng hơn khi hạt rất nhỏ, vì so với khối lượng thì diện tích bề mặt của chúng rất lớn. Vì vậy bụi mịn bị đẩy ra xa, còn những mảnh lớn hơn vẫn ở gần quỹ đạo của sao chổi. Chính việc phân loại theo kích thước này làm đuôi bụi xòe ra thành một dải cong rộng.\n\nKhí thì theo quy luật khác. Tia cực tím ion hóa các phân tử trong đầu sao chổi, và các ion ấy chịu tác động của từ trường. Bản thân gió mặt trời cũng là dòng hạt mang điện và mang theo từ trường. Khi gặp đám mây ion, các đường sức từ dồn lại rồi phủ quanh đầu sao chổi như tấm vải ướt trùm lên quả bóng. Các ion chảy dọc theo đó thành một cái đuôi hẹp, hướng gần như thẳng ra xa Mặt Trời.\n\nNhờ vậy, đuôi ion giống như chiếc chong chóng cho biết hướng gió mặt trời. Ngày 20 tháng 4 năm 2007, một tàu vũ trụ của NASA quan sát thấy một vụ phun trào từ Mặt Trời quét qua sao chổi Encke và giật đứt toàn bộ đuôi ion của nó. Nguyên nhân có lẽ là các từ trường tác động lên nhau chứ không đơn thuần là một cú đẩy. Chỉ vài phút sau, một cái đuôi mới đã hình thành.\n\nĐuôi ion còn có thể dài đến kinh ngạc. Năm 1996, tàu Ulysses tình cờ bay xuyên qua đuôi sao chổi Hyakutake, trong khi nhân của nó ở xa hơn 3,5 lần khoảng cách từ Trái Đất tới Mặt Trời. Mãi về sau người ta mới nhận ra điều này, khi hai nhóm nghiên cứu tìm thấy những tín hiệu lạ về từ trường và hóa học trong dữ liệu cũ. Những cái đuôi như thế vươn xa đến đâu trước khi hòa vào gió mặt trời thì đến nay vẫn chưa ai biết.\n\nThậm chí còn có một trò đánh lừa thị giác. Đôi khi, từ vị trí của Trái Đất, một phần đuôi bụi cong trông như đang chĩa về phía Mặt Trời. Các nhà thiên văn gọi đó là đuôi ngược. Bụi không hề phá vỡ quy luật nào, chỉ là ta đang nhìn nó từ một góc lạ."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 2007 a giant burst from the Sun ripped the tail right off Comet Encke. The comet did not mind for long. It grew a new tail within minutes!",
+    "vi": "Năm 2007, một đợt phun trào khổng lồ từ Mặt Trời giật đứt đuôi sao chổi Encke. Nhưng chẳng sao cả! Chỉ vài phút sau, nó đã mọc ra một cái đuôi mới."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "nucleus",
+        "vi": "nhân sao chổi"
+      },
+      "meaning": {
+        "en": "The solid, icy heart of a comet.",
+        "vi": "Phần lõi rắn bằng băng và bụi của sao chổi."
+      }
+    },
+    {
+      "term": {
+        "en": "solar wind",
+        "vi": "gió mặt trời"
+      },
+      "meaning": {
+        "en": "A stream of tiny particles that always blows out from the Sun.",
+        "vi": "Dòng hạt li ti luôn thổi ra từ Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "orbit",
+        "vi": "quỹ đạo"
+      },
+      "meaning": {
+        "en": "The path something follows around the Sun or a planet.",
+        "vi": "Đường đi của một vật quanh Mặt Trời hoặc quanh một hành tinh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a comet look like far from the Sun?",
+        "vi": "Khi ở xa Mặt Trời, sao chổi trông thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It has its longest tail",
+          "vi": "Có cái đuôi dài nhất"
+        },
+        {
+          "en": "It glows like a lamp",
+          "vi": "Sáng rực như ngọn đèn"
+        },
+        {
+          "en": "It is frozen, with no tail",
+          "vi": "Đông cứng và không có đuôi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Without the Sun's warmth the ice stays frozen, so there is no gas or dust to make a tail.",
+        "vi": "Không có hơi ấm của Mặt Trời, băng vẫn đông cứng nên không có khí và bụi để tạo thành đuôi."
+      }
+    },
+    {
+      "question": {
+        "en": "What happened after Comet Encke lost its tail in 2007?",
+        "vi": "Chuyện gì xảy ra sau khi sao chổi Encke mất đuôi năm 2007?"
+      },
+      "choices": [
+        {
+          "en": "It fell into the Sun",
+          "vi": "Nó rơi vào Mặt Trời"
+        },
+        {
+          "en": "It soon grew a new one",
+          "vi": "Nó mau chóng mọc đuôi mới"
+        },
+        {
+          "en": "It turned into a moon",
+          "vi": "Nó biến thành một mặt trăng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Gas keeps pouring out of a warm comet, so there was soon enough to make another tail.",
+        "vi": "Khi ấm lên, sao chổi liên tục phun khí ra, nên chẳng mấy chốc lại có đủ khí để tạo đuôi mới."
+      }
+    }
+  ],
+  "related": [
+    "what-are-shooting-stars",
+    "what-are-sunspots",
+    "why-the-sun-shines",
+    "aurora-lights"
+  ],
+  "sources": [
+    {
+      "title": "NASA Space Place: What Is a Comet?",
+      "url": "https://spaceplace.nasa.gov/comets/en/"
+    },
+    {
+      "title": "NASA Science: Comet Facts",
+      "url": "https://science.nasa.gov/solar-system/comets/facts/"
+    },
+    {
+      "title": "ESA: Rosetta, frequently asked questions",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Frequently_asked_questions"
+    },
+    {
+      "title": "NASA Scientific Visualization Studio: Comet vs. Sun",
+      "url": "https://svs.gsfc.nasa.gov/11732"
+    },
+    {
+      "title": "NASA: Comet Encke's Tail Ripped off",
+      "url": "https://apod.nasa.gov/apod/ap071003.html"
+    },
+    {
+      "title": "ESA: Ulysses feels the brush of a comet's tail",
+      "url": "https://www.esa.int/Newsroom/Press_Releases/Ulysses_feels_the_brush_of_a_comet_s_tail"
+    },
+    {
+      "title": "Wikipedia: Comet tail",
+      "url": "https://en.wikipedia.org/wiki/Comet_tail"
+    }
+  ]
+}
