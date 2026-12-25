@@ -8,8 +8,9 @@ import type { ArticlePause } from "./article-pause.ts";
 import { UI } from "./copy.ts";
 import { LAB_ASPECT, LabPicture } from "./lab-picture.tsx";
 import { isChoice, type Choice } from "./player.ts";
+import { AnswerRow } from "./question.tsx";
 import { RADIUS, SPACE } from "./theme.ts";
-import { Button, Card, Heading, Txt } from "./ui.tsx";
+import { Card, Heading, Title, Txt } from "./ui.tsx";
 
 // `locales` holds both languages when the article is read side by side.
 export function PauseCard({ pause, wonder, locales }: { pause: ArticlePause; wonder: Wonder; locales: readonly Locale[] }) {
@@ -22,8 +23,8 @@ export function PauseCard({ pause, wonder, locales }: { pause: ArticlePause; won
   const right = picked === question.correct;
   const inAll = (text: Text, between: string) => locales.map((each) => text[each]).join(between);
   return (
-    <Card testID="reader-pause" style={{ borderColor: world.deep, borderWidth: 2 }}>
-      <Heading size={18}>{t.pauseTitle}</Heading>
+    <Card testID="reader-pause" style={theme.highContrast ? null : { backgroundColor: world.soft, borderColor: world.soft }}>
+      <Heading size={20}>{t.pauseTitle}</Heading>
       {picture === null ? null : (
         <View
           testID="reader-pause-picture"
@@ -45,18 +46,17 @@ export function PauseCard({ pause, wonder, locales }: { pause: ArticlePause; won
       <InEach locales={locales} text={question.question} bold />
       <View accessibilityRole="radiogroup" accessibilityLabel={inAll(question.question, " ")} style={{ gap: SPACE.sm }}>
         {question.choices.map((choice, index) => {
-          const answer = told && index === question.correct;
+          const mark = told && index === question.correct ? "right" : picked === index ? "wrong" : told ? "passed" : "open";
           return (
-            <Button
+            <AnswerRow
               key={index}
               testID={`reader-pause-option-${index}`}
-              role="radio"
-              label={`${answer ? "✓ " : ""}${inAll(choice, "\n")}`}
-              accessibilityLabel={`${inAll(choice, ", ")}${answer ? `, ${t.theAnswer}` : ""}`}
-              active={picked === index}
+              label={inAll(choice, "\n")}
+              spoken={inAll(choice, ", ")}
+              mark={mark}
+              checked={picked === index}
               disabled={told}
-              // The answer and the pick stay easy to read once the buttons are off.
-              style={told && (answer || picked === index) ? { opacity: 1, ...(answer ? { borderColor: theme.palette.ok, borderWidth: 3 } : {}) } : null}
+              world={world}
               onPress={() => {
                 if (isChoice(index)) setPicked(index);
               }}
@@ -66,9 +66,9 @@ export function PauseCard({ pause, wonder, locales }: { pause: ArticlePause; won
       </View>
       {told ? (
         <View testID="reader-pause-why" accessibilityLiveRegion="polite" style={{ gap: SPACE.xs }}>
-          <Txt bold tone={right ? "ok" : "ink"}>
+          <Title size={18} tone={right ? "ok" : "ink"}>
             {right ? t.answerRight : t.answerWrong}
-          </Txt>
+          </Title>
           <InEach locales={locales} text={question.why} />
         </View>
       ) : null}

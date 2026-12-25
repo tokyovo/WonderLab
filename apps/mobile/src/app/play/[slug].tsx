@@ -1,13 +1,11 @@
-import type { Wonder } from "@wonderlab/shared";
+import { getTopicBySlug, type Wonder } from "@wonderlab/shared";
 import { useLocalSearchParams } from "expo-router";
 import { Stack } from "expo-router/stack";
-import { View } from "react-native";
 import { useAccess, useApp } from "../../app-provider.tsx";
 import { UI } from "../../copy.ts";
 import { LockedWonder } from "../../locked.tsx";
 import { Player } from "../../play-screen.tsx";
-import { Screen, Txt } from "../../ui.tsx";
-import { WonderIcon } from "../../wonder-card.tsx";
+import { Art, Screen, Txt } from "../../ui.tsx";
 import { getWonder } from "../../wonders.ts";
 
 export default function PlayScreen() {
@@ -24,7 +22,7 @@ export default function PlayScreen() {
 }
 
 function Gate({ wonder }: { wonder: Wonder }) {
-  const { locale, theme } = useApp();
+  const { locale } = useApp();
   const access = useAccess(wonder.slug);
   if (access === "open") {
     return (
@@ -34,19 +32,14 @@ function Gate({ wonder }: { wonder: Wonder }) {
       </>
     );
   }
+  const picture = getTopicBySlug(wonder.slug)?.illustrationSvg;
   return (
-    <Screen testID="screen-play-locked" edges={["bottom"]}>
-      <Stack.Screen options={{ headerShown: true, title: "" }} />
-      <LockedWonder
-        picture={
-          <View style={{ alignItems: "center" }}>
-            <WonderIcon icon={wonder.icon} world={theme.world(wonder.color)} size={140} />
-          </View>
-        }
-        title={wonder.title[locale]}
-        dek={wonder.hook[locale]}
-        question={wonder.guess.question[locale]}
-      />
-    </Screen>
+    <LockedWonder
+      testID="screen-play-locked"
+      art={picture ? <Art svg={picture} /> : null}
+      title={wonder.title[locale]}
+      dek={wonder.hook[locale]}
+      question={wonder.guess.question[locale]}
+    />
   );
 }

@@ -22,8 +22,8 @@ function RootStack() {
       }}
     >
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-      <Stack.Screen name="topic/[slug]" options={{ title: "" }} />
-      <Stack.Screen name="discovery/[slug]" options={{ title: "" }} />
+      <Stack.Screen name="topic/[slug]" options={{ headerShown: false }} />
+      <Stack.Screen name="discovery/[slug]" options={{ headerShown: false }} />
       <Stack.Screen name="play/[slug]" options={{ headerShown: false }} />
       <Stack.Screen name="path/[id]" options={{ title: "" }} />
       <Stack.Screen name="remember" options={{ title: UI[locale].rememberTitle }} />
