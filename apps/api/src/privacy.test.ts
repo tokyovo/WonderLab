@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { TOPICS } from "@wonderlab/shared";
+import { noDiscoveries } from "./discoveries.ts";
 import { handleRequest } from "./handler.ts";
 import { PRIVACY_HTML } from "./privacy-page.ts";
 import { memoryStore } from "./store.ts";
@@ -7,7 +8,7 @@ import { memoryStore } from "./store.ts";
 const store = memoryStore(TOPICS);
 
 function request(path: string, method = "GET"): Promise<Response> {
-  return handleRequest(new Request(`http://wonderlab.test${path}`, { method }), store);
+  return handleRequest(new Request(`http://wonderlab.test${path}`, { method }), store, noDiscoveries);
 }
 
 describe("/privacy", () => {
@@ -25,6 +26,11 @@ describe("/privacy", () => {
     expect(body).toContain("Tokyovo");
     expect(body).toContain("25 December 2026");
     expect(body).toContain('href="/"');
+  });
+
+  it("says in both languages that opening a Discovery asks our server for it", () => {
+    expect(PRIVACY_HTML).toContain("the request shows our server which Discovery it is");
+    expect(PRIVACY_HTML).toContain("máy chủ của chúng tôi biết đó là bài nào");
   });
 
   it("loads nothing from outside the page", () => {

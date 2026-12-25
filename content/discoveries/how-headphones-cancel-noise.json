@@ -1,0 +1,179 @@
+{
+  "slug": "how-headphones-cancel-noise",
+  "category": "science",
+  "color": "night",
+  "icon": "🎧",
+  "title": {
+    "en": "How headphones cancel noise",
+    "vi": "Tai nghe chống ồn thế nào?"
+  },
+  "hook": {
+    "en": "To make a noisy plane quiet, these headphones play even more sound.",
+    "vi": "Muốn máy bay ồn ào bớt ồn, chiếc tai nghe này lại phát thêm âm thanh."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of headphones beside two waves. An orange noise wave from a plane and its blue opposite add up to a flat line",
+      "vi": "Hình vẽ tai nghe bên cạnh hai sóng. Sóng tiếng ồn màu cam từ máy bay cộng với sóng ngược màu xanh thành một đường phẳng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A plane is roaring. How do noise-cancelling headphones make it quieter?",
+      "vi": "Máy bay đang gầm ầm ầm. Tai nghe chống ồn làm nó êm đi bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "They play an extra sound into your ears",
+        "vi": "Phát thêm một âm thanh vào tai bạn"
+      },
+      {
+        "en": "They suck the noise out like a vacuum cleaner",
+        "vi": "Hút tiếng ồn ra như máy hút bụi"
+      },
+      {
+        "en": "They turn your ears off for a while",
+        "vi": "Tạm thời tắt đôi tai của bạn"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The extra sound is the exact opposite of the noise. When the two waves meet, they wipe each other out.",
+      "vi": "Âm thanh thêm vào ngược hẳn với tiếng ồn. Khi hai sóng gặp nhau, chúng xóa lẫn nhau."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How can headphones make a noisy plane quiet? They add even more sound!\n\nSound travels in waves, a bit like water. Each wave goes up and down. A tiny microphone in the headphones listens to the noise. Then the headphones play a new sound that does the opposite. When the noise goes up, the new sound goes down.\n\nUp and down together make flat. So the waves wipe each other out, and your ears hear much less.\n\nIt works best on a steady hum, like an engine. A sudden shout can still get through.",
+      "explorer": "Sound is a wave of pressure. Air gets squeezed together, then spread apart, over and over. If you could add a second wave that spreads the air just when the first one squeezes it, the two would cancel. Scientists call this destructive interference. The name sounds dangerous, but nothing breaks. It only makes things quieter.\n\nThat is the trick inside noise-cancelling headphones. A tiny microphone picks up the noise. A chip works out the opposite wave, sometimes called \"anti-noise\". The speaker plays it right next to your ear, together with your music.\n\nTiming is everything. If the opposite wave comes late, the two no longer match. That is why a steady engine hum is easy and a sudden clap is hard.\n\nNever use them near traffic. A car horn is a noise you do want to hear!",
+      "adult": "Ordinary headphones hide noise by playing louder, or block it with a snug fit. Noise-cancelling headphones do something odder: they fight sound with sound. Microphones sample the noise around you, electronics flip the wave upside down, and the speaker plays the flipped copy into your ear. Where one wave pushes, the other pulls, and most of the hum disappears.\n\nThe idea is older than you might expect. Paul Lueg, a German inventor, received an American patent for it in 1936, but the electronics of the time were not up to the job. In 1978 Amar Bose was on a flight from Europe to the United States and could hardly hear his music over the engines. According to his company, he sketched a solution before landing. Turning the sketch into a product took eleven years. In between, two prototypes went along on the Voyager, a plane that flew around the world without stopping in 1986. It was so light that it carried no insulation against the noise.\n\nDo not expect silence. The trick works well on low, steady sounds such as engines, trains and air conditioning. Voices and sudden noises are harder, so the padding has to deal with much of that. One real benefit is that you can listen at a lower volume. One real risk is missing a warning, so take them off near roads.",
+      "deep_dive": "When two sound waves meet, their pressures simply add up. If they rise and fall together, the result is louder. If one is at its peak just as the other is at its lowest point, they are out of phase and cancel. For perfect silence, the second wave would need the same strength and the exact opposite shape at every moment. Real headphones only come close.\n\nWavelength explains why pitch matters. Sound covers about 340 meters per second, so a 100 hertz hum has waves more than three meters long. Across the small space beside your ear, such a wave is almost the same everywhere, and a tiny delay hardly matters. At 5,000 hertz the wave is only about seven centimeters long. Now a small error in time or position is enough to spoil the match. Sometimes it can even make things louder. High sounds are therefore left mostly to the cushions.\n\nEngineers place the microphones in two ways. In a feedforward design they sit outside and catch the noise early, which gives the chip a head start. In a feedback design they sit inside, near the ear, and check what is left over. Many modern headphones use both and are called hybrid.\n\nEarly results were already useful. An experimental earmuff built by Willard Meeker in 1957 worked between about 50 and 500 hertz and cut noise by up to 20 decibels. That means a tenth of the sound pressure.\n\nWhy not silence a whole room this way? In a large space the two waves arrive from different directions. They cancel in one spot and add up in another, so somebody a few steps away could hear more noise, not less. Beside one ear the job is far easier.\n\nSome people also notice a strange feeling of pressure in the ears. The pressure has not really changed. One explanation is that the brain misreads the missing low sounds."
+    },
+    "vi": {
+      "kids": "Làm sao tai nghe khiến chiếc máy bay ồn ào trở nên yên tĩnh? Nó phát thêm âm thanh nữa!\n\nÂm thanh truyền đi thành sóng, hơi giống sóng nước, cứ nhô lên rồi hạ xuống. Trong tai nghe có một chiếc micro tí hon chuyên nghe tiếng ồn. Rồi tai nghe phát ra một âm thanh mới, làm ngược lại hoàn toàn. Tiếng ồn nhô lên thì âm thanh mới hạ xuống.\n\nMột bên lên, một bên xuống, gộp lại thành phẳng. Thế là hai sóng xóa lẫn nhau, và tai bạn thấy êm hơn hẳn.\n\nCách này hợp nhất với tiếng ù ù đều đều như tiếng động cơ. Tiếng hét bất ngờ thì vẫn lọt vào được.",
+      "explorer": "Âm thanh là sóng áp suất. Không khí bị nén lại, rồi giãn ra, cứ thế lặp đi lặp lại. Nếu ta thêm vào một sóng thứ hai, làm không khí giãn ra đúng lúc sóng thứ nhất nén lại, hai sóng sẽ triệt tiêu nhau. Hiện tượng hai sóng gặp nhau như vậy gọi là giao thoa. Chẳng có gì hỏng cả, chỉ là yên tĩnh hơn thôi.\n\nĐó chính là bí quyết của tai nghe chống ồn. Một chiếc micro tí hon thu tiếng ồn. Con chip tính ra sóng ngược lại, có người gọi vui là \"phản tiếng ồn\". Loa phát sóng ấy ngay sát tai bạn, cùng lúc với bản nhạc.\n\nQuan trọng nhất là đúng lúc. Nếu sóng ngược đến trễ, hai sóng sẽ không còn khớp nhau. Vì thế tiếng động cơ đều đều thì dễ khử, còn tiếng vỗ tay bất ngờ thì khó.\n\nĐừng bao giờ đeo loại tai nghe này khi đi gần xe cộ. Tiếng còi xe là thứ bạn cần nghe thấy!",
+      "adult": "Tai nghe thường át tiếng ồn bằng cách phát to hơn, hoặc chặn nó bằng lớp đệm ôm kín tai. Tai nghe chống ồn chủ động thì làm một việc lạ hơn: lấy âm thanh trị âm thanh. Micro thu tiếng ồn xung quanh, mạch điện tử lật ngược sóng âm, rồi loa phát bản lật ngược ấy vào tai bạn. Chỗ sóng này đẩy thì sóng kia kéo, và phần lớn tiếng ù biến mất.\n\nÝ tưởng này ra đời sớm hơn bạn nghĩ. Năm 1936, nhà phát minh người Đức Paul Lueg được cấp bằng sáng chế ở Mỹ, nhưng thiết bị điện tử thời ấy chưa làm nổi. Năm 1978, trên chuyến bay từ châu Âu sang Mỹ, Amar Bose gần như không nghe được nhạc vì tiếng động cơ. Theo lời kể của công ty mang tên Bose, bản phác thảo giải pháp đã có trước khi máy bay hạ cánh. Từ bản phác thảo đến sản phẩm là mười một năm. Trong thời gian đó, hai chiếc tai nghe thử nghiệm đã theo máy bay Voyager bay vòng quanh thế giới không nghỉ vào năm 1986. Chiếc máy bay này được làm nhẹ đến mức không có lớp cách âm nào.\n\nĐừng mong sẽ im lặng tuyệt đối. Cách này hiệu quả với âm trầm và đều, như tiếng động cơ, tàu hỏa hay máy điều hòa. Giọng nói và tiếng động bất ngờ khó khử hơn, nên phải nhờ nhiều đến lớp đệm. Cái lợi rõ ràng là bạn có thể nghe nhạc ở âm lượng nhỏ hơn. Cái hại là dễ bỏ lỡ tiếng cảnh báo, nên hãy tháo tai nghe ra khi ở gần đường xe chạy.",
+      "deep_dive": "Khi hai sóng âm gặp nhau, áp suất của chúng cộng lại. Nếu cùng tăng cùng giảm, âm nghe to hơn. Nếu sóng này ở đỉnh đúng lúc sóng kia ở đáy, hai sóng ngược pha và triệt tiêu nhau. Muốn im lặng hoàn toàn, sóng thứ hai phải có cùng biên độ và hình dạng ngược hẳn ở mọi thời điểm. Tai nghe thật chỉ làm được gần như thế.\n\nBước sóng cho biết vì sao âm trầm hay bổng lại quan trọng. Âm thanh đi khoảng 340 mét mỗi giây, nên tiếng ù 100 héc có bước sóng dài hơn ba mét. Trong khoảng không nhỏ xíu bên tai, sóng dài như vậy gần như giống nhau ở mọi chỗ, và trễ một chút cũng không sao. Ở 5.000 héc, bước sóng chỉ còn khoảng bảy xăng-ti-mét. Khi đó, lệch một chút về thời gian hay vị trí là đủ làm hai sóng không còn khớp. Có lúc âm thanh còn to hơn. Vì vậy, âm cao chủ yếu do lớp đệm tai đảm nhiệm.\n\nCác kỹ sư có hai cách đặt micro. Cách thứ nhất là đặt bên ngoài để bắt tiếng ồn sớm, cho con chip thêm thời gian tính toán. Cách thứ hai là đặt bên trong, gần tai, để kiểm tra xem còn sót lại bao nhiêu tiếng ồn. Nhiều tai nghe hiện nay kết hợp cả hai.\n\nNhững thử nghiệm ban đầu đã cho kết quả đáng kể. Năm 1957, chiếc chụp tai thử nghiệm của Willard Meeker hoạt động trong khoảng từ 50 đến 500 héc và giảm được tới 20 đề-xi-ben. Nghĩa là áp suất âm chỉ còn một phần mười.\n\nSao không làm cho cả căn phòng im lặng? Trong không gian rộng, hai sóng đến từ những hướng khác nhau. Chỗ này chúng triệt tiêu, chỗ kia lại cộng vào nhau, nên người đứng cách vài bước có khi còn thấy ồn hơn. Ngay bên một chiếc tai thì dễ hơn nhiều.\n\nMột số người còn thấy tai như bị ép khi đeo. Thật ra áp suất không hề thay đổi. Có một cách giải thích là não hiểu nhầm khi các âm trầm bỗng dưng biến mất."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1986 two pilots flew around the world without stopping, in a very light and very loud plane. They took along two early pairs of noise-cancelling headphones.",
+    "vi": "Năm 1986, hai phi công bay vòng quanh thế giới không nghỉ trên một chiếc máy bay rất nhẹ và rất ồn. Họ mang theo hai chiếc tai nghe chống ồn đời đầu."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sound wave",
+        "vi": "sóng âm"
+      },
+      "meaning": {
+        "en": "A push and pull that travels through the air to your ears.",
+        "vi": "Sự nén và giãn của không khí truyền đến tai bạn."
+      }
+    },
+    {
+      "term": {
+        "en": "microphone",
+        "vi": "micro"
+      },
+      "meaning": {
+        "en": "A device that picks up sound.",
+        "vi": "Thiết bị thu âm thanh."
+      }
+    },
+    {
+      "term": {
+        "en": "interference",
+        "vi": "giao thoa"
+      },
+      "meaning": {
+        "en": "What happens when two waves meet and add up or cancel.",
+        "vi": "Hiện tượng hai sóng gặp nhau rồi mạnh lên hoặc triệt tiêu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which noise is easiest for these headphones to cancel?",
+        "vi": "Tai nghe chống ồn dễ khử tiếng nào nhất?"
+      },
+      "choices": [
+        {
+          "en": "A sudden shout",
+          "vi": "Tiếng hét bất ngờ"
+        },
+        {
+          "en": "The steady hum of an engine",
+          "vi": "Tiếng động cơ ù ù đều đều"
+        },
+        {
+          "en": "One loud clap",
+          "vi": "Một tiếng vỗ tay thật to"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A steady hum keeps repeating, so the headphones can match it well.",
+        "vi": "Tiếng ù đều đều cứ lặp lại, nên tai nghe dễ tạo ra sóng ngược khớp với nó."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the tiny microphone do?",
+        "vi": "Chiếc micro tí hon làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It records you singing",
+          "vi": "Ghi âm bạn hát"
+        },
+        {
+          "en": "It makes the music louder",
+          "vi": "Làm nhạc to hơn"
+        },
+        {
+          "en": "It listens to the noise around you",
+          "vi": "Nghe tiếng ồn xung quanh bạn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The headphones must hear the noise first. Then they can play its opposite.",
+        "vi": "Tai nghe phải nghe được tiếng ồn trước. Sau đó nó mới phát ra âm thanh ngược lại."
+      }
+    }
+  ],
+  "related": [
+    "how-music-makes-sound",
+    "how-you-hear",
+    "how-airplanes-stay-up"
+  ],
+  "sources": [
+    {
+      "title": "HyperPhysics: Interference of Sound",
+      "url": "https://hyperphysics.gsu.edu/hbase/Sound/interf.html"
+    },
+    {
+      "title": "Explain that Stuff: Noise-cancelling headphones",
+      "url": "https://www.explainthatstuff.com/noisecancellingheadphones.html"
+    },
+    {
+      "title": "AOPA: Bose celebrates 25 years in aviation",
+      "url": "https://www.aopa.org/news-and-media/all-news/2014/may/13/bose-celebrates-25-years-in-aviation"
+    },
+    {
+      "title": "Bose Aviation: Our history",
+      "url": "https://boseaviation.com/about/history/"
+    },
+    {
+      "title": "Wikipedia: Active noise control",
+      "url": "https://en.wikipedia.org/wiki/Active_noise_control"
+    },
+    {
+      "title": "Wikipedia: Noise-cancelling headphones",
+      "url": "https://en.wikipedia.org/wiki/Noise-cancelling_headphones"
+    }
+  ]
+}
