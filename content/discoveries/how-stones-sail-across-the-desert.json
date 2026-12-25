@@ -1,0 +1,170 @@
+{
+  "slug": "how-stones-sail-across-the-desert",
+  "category": "strange",
+  "color": "earth",
+  "icon": "🪨",
+  "title": {
+    "en": "How stones sail across the desert",
+    "vi": "Những hòn đá tự đi trên sa mạc"
+  },
+  "hook": {
+    "en": "Heavy rocks slid over flat ground, and for years no one saw how.",
+    "vi": "Đá nặng trượt trên đất phẳng, mà bao năm không ai thấy tận mắt."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A square rock on a flat, frozen lake bed in the desert. A long double track runs behind it, towards the distance.",
+      "vi": "Một hòn đá vuông trên lòng hồ phẳng đóng băng giữa sa mạc. Phía sau nó là vệt kéo dài hai đường chạy ra xa."
+    },
+    "credit": "Norris and others, PLOS ONE",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+  },
+  "guess": {
+    "question": {
+      "en": "What pushes the heavy stones along?",
+      "vi": "Thứ gì đẩy những hòn đá nặng ấy đi?"
+    },
+    "choices": [
+      {
+        "en": "Desert foxes at night",
+        "vi": "Cáo sa mạc vào ban đêm"
+      },
+      {
+        "en": "Very strong earthquakes",
+        "vi": "Những trận động đất rất mạnh"
+      },
+      {
+        "en": "Thin sheets of ice",
+        "vi": "Những tấm băng mỏng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "On a few cold days the dry lake holds water and ice. The wind moves the ice, and the ice moves the stones.",
+      "vi": "Vào vài ngày lạnh, lòng hồ cạn có nước và băng. Gió đẩy băng, băng đẩy đá."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In a desert in America there is a flat, dry lake. Big stones lie on it. Behind them are long tracks, as if the stones went for a walk!\n\nWho moves them? It is ice!\n\nOnce in a while, rain fills the lake with a little water. On a cold night the top freezes, as thin as window glass. In the morning the sun cracks the ice. A soft wind pushes the ice, and the ice pushes the stones.\n\nThey slide very slowly through the mud.",
+      "explorer": "Racetrack Playa is a dry lake bed in Death Valley, one of the hottest places on Earth. Hundreds of rocks lie on its flat mud, and many have a long trail behind them. For more than 60 years people wondered what had moved them. Hurricane winds? Slippery slime? Practical jokers?\n\nIn 2011 a team set out to catch the rocks in the act. They put trackers on 15 stones and waited. One of them expected it to be the most boring experiment ever.\n\nThen, in December 2013, two of the scientists arrived and found a shallow pond, frozen over. Around noon the ice began to pop and crack. Big thin sheets of it drifted in a light wind, leaned on the rocks and slid them along the wet mud.\n\nThe rocks went slower than a toddler walks. Later the water dried up, and only the tracks were left.",
+      "adult": "The stones of Racetrack Playa, in California's Death Valley, had been a puzzle since the first scientific report in 1948. Some weigh as much as 320 kilograms. Their trails can run for hundreds of metres and often turn together, as if the rocks were dancing in formation. Nobody had ever seen one move.\n\nThe answer turned out to need a rare chain of events. First, rain or snow must leave a pond that is shallow enough for the rocks to stick out. Then a cold night must freeze its surface into a sheet only 3 to 6 millimetres thick. Next comes sunshine, which breaks the sheet into floating panels tens of metres wide. Last, a light breeze sets the panels drifting. A panel that size catches a lot of wind, and it pushes the rocks in its path across the slippery mud.\n\nResearchers had fitted 15 rocks with GPS units and set up a weather station. On 20 December 2013 more than 60 rocks slid in a single event. They moved at 2 to 5 metres a minute, so slowly that visitors could look straight at them and not notice.\n\nYears can pass without any movement, sometimes a decade or more. So the mystery lasted this long for a simple reason: the show is short, and almost nobody goes to a frozen lake in a remote desert to watch it.",
+      "deep_dive": "Friction was the heart of the problem. Tests with rocks towed over the playa's mud led one researcher in 1960 to calculate that winds of 33 to 45 metres a second, hurricane strength, would be needed to shift them. Other scientists suspected ice, because neighbouring trails are often parallel, even for rocks of different sizes hundreds of metres apart. Something large and stiff seemed to be steering them together.\n\nIn the 1970s a famous test appeared to rule ice out. Two researchers hammered a ring of stakes around some rocks. If a big sheet of ice moved everything at once, the stakes should have blocked it. One rock slipped out of the ring and another stayed inside, so they decided that ice was not the driving force.\n\nThe observations of 2013 and 2014 explain both clues. The ice was only a few millimetres thick, far too thin to grip the rocks and lift them, as some had proposed. Instead, floating panels tens of metres across worked like broad sails. Wind of about 4 to 5 metres a second, plus water flowing underneath, drove them forward, and ice piled up behind the rocks and shoved. Thin ice also shatters easily. A stake may simply have broken the sheet before it reached the rock that stayed.\n\nTracked rocks travelled up to 224 metres in several stages, and a single trip could be over in seconds or go on for 16 minutes. The tracks form under muddy, ice-covered water, so they only show once the pond has gone.\n\nSome questions are still open. The heaviest rocks were not seen moving, and the team asked whether they travel in the same way. There are also signs that movements have become rarer since the 1970s. If so, warmer nights with less ice may be the reason. A trick that needs both a desert and a frost depends on a delicate balance."
+    },
+    "vi": {
+      "kids": "Ở một sa mạc bên Mỹ có một cái hồ cạn, đáy phẳng lì. Trên đó có những hòn đá to. Sau lưng chúng là những vệt dài, cứ như đá vừa đi dạo vậy!\n\nAi đẩy đá đi thế? Là băng đấy!\n\nThỉnh thoảng có mưa, lòng hồ đọng một ít nước. Đêm lạnh, mặt nước đóng băng, mỏng như kính cửa sổ. Sáng ra, nắng làm băng nứt vỡ. Gió nhẹ đẩy băng, băng lại đẩy đá.\n\nThế là đá trượt đi trên bùn, chậm ơi là chậm.",
+      "explorer": "Racetrack Playa là một lòng hồ cạn ở Thung lũng Chết, một trong những nơi nóng nhất Trái Đất. Hàng trăm hòn đá nằm trên mặt bùn phẳng, nhiều hòn có vệt dài phía sau. Hơn 60 năm trời, người ta thắc mắc cái gì đã đẩy chúng. Gió bão ư? Lớp nhớt trơn trượt? Hay có ai bày trò đùa?\n\nNăm 2011, một nhóm nghiên cứu quyết “bắt quả tang” những hòn đá. Họ gắn thiết bị định vị lên 15 hòn rồi chờ. Một người trong nhóm còn nghĩ đây sẽ là thí nghiệm chán nhất đời.\n\nThế rồi tháng 12 năm 2013, hai nhà khoa học đến nơi và thấy một hồ nước nông đã đóng băng. Gần trưa, băng bắt đầu kêu lách tách rồi vỡ ra. Những tấm băng to mà mỏng trôi theo gió nhẹ, tì vào đá và đẩy đá trượt trên bùn ướt.\n\nĐá đi còn chậm hơn em bé mới tập đi. Về sau nước cạn, chỉ còn lại những vệt dài.",
+      "adult": "Những hòn đá ở Racetrack Playa, thuộc Thung lũng Chết bang California, đã là câu đố từ bài báo khoa học đầu tiên năm 1948. Có hòn nặng tới 320 kg. Vệt của chúng có thể dài hàng trăm mét và thường cùng rẽ một lúc, như thể cả đàn đá đang múa theo đội hình. Vậy mà chưa ai từng thấy một hòn nào di chuyển.\n\nHóa ra, muốn đá đi thì phải có một chuỗi sự kiện hiếm hoi. Trước hết, mưa hoặc tuyết để lại một hồ nước đủ nông để đá còn nhô lên. Tiếp theo, một đêm lạnh làm mặt nước đóng thành lớp băng chỉ dày 3 đến 6 mm. Rồi nắng lên, lớp băng vỡ thành những tấm nổi rộng hàng chục mét. Cuối cùng, gió nhẹ làm các tấm băng trôi đi. Tấm băng lớn như vậy hứng được rất nhiều gió, và nó đẩy những hòn đá chắn đường trượt trên lớp bùn trơn.\n\nCác nhà nghiên cứu đã gắn máy định vị GPS lên 15 hòn đá và dựng một trạm thời tiết. Ngày 20 tháng 12 năm 2013, hơn 60 hòn cùng trượt trong một đợt. Chúng đi 2 đến 5 mét mỗi phút, chậm đến nỗi khách tham quan có nhìn thẳng vào cũng khó nhận ra.\n\nCó khi nhiều năm, thậm chí hơn chục năm, đá chẳng nhúc nhích. Vậy nên bí ẩn kéo dài đến thế vì một lý do đơn giản: màn diễn thì ngắn, mà gần như chẳng ai tới một cái hồ đóng băng giữa sa mạc hẻo lánh để xem.",
+      "deep_dive": "Mấu chốt của bài toán là ma sát. Năm 1960, sau khi thử kéo đá trên mặt bùn, một nhà nghiên cứu tính ra rằng phải có gió 33 đến 45 mét mỗi giây, tức là mạnh cỡ gió bão lớn, mới đẩy nổi chúng. Những người khác lại nghi cho băng, vì các vệt gần nhau thường song song, kể cả khi hai hòn đá to nhỏ khác nhau và cách nhau hàng trăm mét. Dường như có một thứ gì vừa rộng vừa cứng đang lái chúng đi cùng nhau.\n\nVào thập niên 1970, một thí nghiệm nổi tiếng có vẻ đã loại băng ra khỏi danh sách. Hai nhà nghiên cứu đóng một vòng cọc quanh vài hòn đá. Nếu một tấm băng lớn kéo tất cả đi cùng lúc thì hàng cọc phải chặn nó lại. Kết quả, một hòn lọt ra ngoài còn một hòn ở lại, nên họ kết luận băng không phải là động lực chính.\n\nNhững gì quan sát được vào năm 2013 và 2014 giải thích cả hai manh mối. Băng chỉ dày vài milimét, quá mỏng để ôm chặt và nhấc đá lên như một số người từng nghĩ. Thay vào đó, các tấm băng nổi rộng hàng chục mét hoạt động như những cánh buồm lớn. Gió chừng 4 đến 5 mét mỗi giây cùng dòng nước chảy bên dưới đẩy băng tới, băng dồn lại sau lưng đá rồi xô đá đi. Băng mỏng cũng rất dễ vỡ. Có lẽ một chiếc cọc đã làm vỡ tấm băng trước khi nó chạm tới hòn đá ở lại.\n\nNhững hòn đá có gắn máy đi được tới 224 mét qua nhiều chặng, mỗi lần di chuyển kéo dài từ vài giây đến 16 phút. Vệt đá hình thành dưới lớp nước đục phủ băng, nên chỉ khi hồ cạn người ta mới nhìn thấy.\n\nVẫn còn vài câu hỏi bỏ ngỏ. Chưa ai thấy những hòn nặng nhất di chuyển, và nhóm nghiên cứu cũng tự hỏi liệu chúng có đi theo cách này không. Ngoài ra, có dấu hiệu cho thấy từ thập niên 1970 đá đi ít hơn. Nếu đúng, có thể là do đêm ấm hơn nên ít băng hơn. Một màn ảo thuật cần cả sa mạc lẫn băng giá thì phải nhờ vào một thế cân bằng rất mong manh."
+    }
+  },
+  "didYouKnow": {
+    "en": "The stones move so slowly that visitors may have watched it happen without noticing. Some stones lie still for ten years or more before their next trip.",
+    "vi": "Đá đi chậm đến nỗi có lẽ khách tham quan đã nhìn mà không nhận ra. Có hòn nằm im hơn mười năm rồi mới đi tiếp."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "playa",
+        "vi": "lòng hồ cạn"
+      },
+      "meaning": {
+        "en": "A flat, dry lake bed in a desert. It sometimes fills with a little water.",
+        "vi": "Đáy hồ phẳng và khô ở sa mạc, đôi khi mới có một ít nước."
+      }
+    },
+    {
+      "term": {
+        "en": "friction",
+        "vi": "ma sát"
+      },
+      "meaning": {
+        "en": "The grip between two things that rub. It makes sliding harder.",
+        "vi": "Lực cản khi hai vật cọ vào nhau, khiến chúng khó trượt hơn."
+      }
+    },
+    {
+      "term": {
+        "en": "GPS",
+        "vi": "GPS"
+      },
+      "meaning": {
+        "en": "A system that uses satellites to tell where something is.",
+        "vi": "Hệ thống dùng vệ tinh để cho biết một vật đang ở đâu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How thick is the ice that pushes the stones?",
+        "vi": "Lớp băng đẩy đá dày cỡ nào?"
+      },
+      "choices": [
+        {
+          "en": "As thin as window glass",
+          "vi": "Mỏng như kính cửa sổ"
+        },
+        {
+          "en": "As tall as a house",
+          "vi": "Cao bằng ngôi nhà"
+        },
+        {
+          "en": "As thick as a mattress",
+          "vi": "Dày như tấm nệm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It is only a few millimetres thick, but the sheets are very wide.",
+        "vi": "Băng chỉ dày vài milimét, nhưng mỗi tấm lại rất rộng."
+      }
+    },
+    {
+      "question": {
+        "en": "Why might a visitor not notice a moving stone?",
+        "vi": "Vì sao khách tham quan có thể không nhận ra đá đang đi?"
+      },
+      "choices": [
+        {
+          "en": "It hides under the sand",
+          "vi": "Nó trốn dưới cát"
+        },
+        {
+          "en": "It moves very slowly",
+          "vi": "Nó đi rất chậm"
+        },
+        {
+          "en": "It only moves in fog",
+          "vi": "Nó chỉ đi khi có sương mù"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The stones creep along just a few metres in a minute.",
+        "vi": "Mỗi phút đá chỉ nhích đi được vài mét."
+      }
+    }
+  ],
+  "related": [
+    "why-ice-circles-spin",
+    "why-ice-floats",
+    "how-fish-can-rain-from-the-sky"
+  ],
+  "sources": [
+    {
+      "title": "PLOS ONE, 2014: Sliding rocks on Racetrack Playa, Death Valley National Park: first observation of rocks in motion",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+    },
+    {
+      "title": "Scripps Institution of Oceanography: Mystery solved, sailing stones of Death Valley seen in action for the first time",
+      "url": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time"
+    },
+    {
+      "title": "US National Park Service: The Racetrack",
+      "url": "https://www.nps.gov/deva/planyourvisit/the-racetrack.htm"
+    }
+  ]
+}
