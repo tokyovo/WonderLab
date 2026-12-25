@@ -1,0 +1,191 @@
+{
+  "slug": "how-submarines-dive",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🌊",
+  "title": {
+    "en": "How Do Submarines Dive?",
+    "vi": "Tàu ngầm lặn thế nào?"
+  },
+  "hook": {
+    "en": "To go down it takes a huge drink of sea. To come up it blows the water out!",
+    "vi": "Muốn lặn, nó \"uống\" thật nhiều nước biển. Muốn nổi, nó thổi nước ra!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The white and yellow research submarine Ben Franklin floats low in a dark sea in 1969, with three people on top",
+      "vi": "Tàu ngầm nghiên cứu Ben Franklin màu trắng và vàng nổi là là trên biển sẫm năm 1969, có ba người ở trên"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/6900908"
+  },
+  "guess": {
+    "question": {
+      "en": "How does a submarine get heavy enough to dive?",
+      "vi": "Làm sao tàu ngầm đủ nặng để lặn xuống?"
+    },
+    "choices": [
+      {
+        "en": "It lets seawater into its tanks",
+        "vi": "Nó cho nước biển vào các két"
+      },
+      {
+        "en": "It picks up big stones with a crane",
+        "vi": "Nó dùng cần cẩu nhặt thêm đá to"
+      },
+      {
+        "en": "Everybody on board eats a big lunch",
+        "vi": "Mọi người trên tàu ăn một bữa thật no"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "A submarine has big tanks. Full of air, they keep it up. Full of water, they let it sink.",
+      "vi": "Tàu ngầm có những két lớn. Chứa đầy không khí thì tàu nổi. Chứa đầy nước thì tàu chìm xuống."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A submarine is a boat that can swim under the sea.\n\nIt has big tanks at its sides. On top of the water, they are full of air. So the boat floats.\n\nTo dive, the crew opens the tanks. Seawater rushes in and the air goes out. Now the submarine is heavy, and down it goes!\n\nTo come up again, the crew blows air back into the tanks. The air pushes the water out. The boat gets lighter and rises.\n\nMany fish have a little bag of gas inside to help them float, too!",
+      "explorer": "Things float when they weigh less than the water they push aside. A submarine can change its mind about that. It has large ballast tanks. Let the sea in, and the boat becomes heavier and sinks. Press the water out with strong air from bottles, and it rises.\n\nIn between comes the clever part. If the boat weighs exactly as much as the water it pushes aside, it neither sinks nor rises. It hangs in the sea. Small extra tanks help to get this just right. And when the submarine is moving, it steers up and down with fins, like an airplane under water.\n\nAround 1620 the Dutch inventor Cornelis Drebbel built a submarine from wood and leather and tried it out in the River Thames in London. It was rowed with oars! In 1747 an Englishman built a boat that filled leather bags with water. To come up, the bags were twisted like a wet towel.",
+      "adult": "Hanging still in the sea sounds restful, but a submarine is a bit like a ball on top of a hill. If it sinks a little too far, the water pressure grows and squeezes the hull. The squeezed hull takes up less room and pushes aside less water, so it is held up less and sinks further. If it rises, the opposite happens. The crew therefore has to correct all the time, with small tanks or with the fins.\n\nThe big tanks have an easier job. They are either full of water or full of air, and because they are open to the sea, they do not have to withstand the pressure. Only the inner hull, where people live, must do that. If a crew blows all tanks at once in an emergency and drives upward at full speed, the boat can shoot partly out of the water.\n\nHow long can a submarine stay down? Older boats had to come up for air for their engines. Nuclear power needs no air, and oxygen for breathing can be made from seawater. In 1960 the American USS Triton was the first to travel around the world under water.\n\nThere are peaceful boats as well. In 1969 the research submarine Ben Franklin let itself be carried by the Gulf Stream for a month, more than 2,300 kilometers. NASA was on board too, because six people shut in a tube are a good test for space travel.",
+      "deep_dive": "Every 10 meters of depth add about as much pressure as the whole atmosphere above us. The hull of a steel submarine may have to withstand 40 times normal air pressure, and one made of titanium up to 100 times. That is why submarines are round. A cylinder shares the load evenly all around, while flat walls would bend inward.\n\nFor the deepest dives, even a cylinder is not good enough. The research vessel Alvin carries its crew in a sphere, the shape that copes best with pressure from every side. It can take people to 6,500 meters, where the pressure is about 650 times that at the surface. The boat's equipment sits outside the sphere.\n\nAt such depths, tanks and compressed air reach their limits. The air has to be at least as strong as the water it pushes out, and the deeper you go, the less room it fills. Deep-diving vessels therefore also use solid weights and a special foam full of tiny hollow bubbles, which is lighter than water and hardly gets squeezed.\n\nNature found several answers to the same problem. Many bony fish have a swim bladder, a bag of gas that keeps them at their depth without effort. Sharks have none. They store light fats or have to keep swimming. The nautilus, a relative of the octopus, comes closest to a submarine. Its shell is divided into chambers that hold gas and some liquid. But it does not fill and empty them for every trip. It moves the liquid only slowly, to balance its weight as it grows or if a piece of shell breaks off. For going up and down it swims, by jet propulsion."
+    },
+    "vi": {
+      "kids": "Tàu ngầm là con tàu biết bơi dưới mặt biển.\n\nHai bên thân tàu có những chiếc két lớn. Khi ở trên mặt nước, các két chứa đầy không khí. Vì thế con tàu nhẹ và nổi.\n\nMuốn lặn, thủy thủ mở két ra. Nước biển ùa vào, không khí thoát ra. Giờ thì tàu ngầm nặng, và nó chìm xuống!\n\nMuốn nổi lên, thủy thủ thổi không khí trở lại vào két. Không khí đẩy nước ra ngoài. Con tàu nhẹ đi và nổi lên.\n\nNhiều loài cá cũng có một chiếc túi khí nhỏ trong bụng giúp chúng nổi đấy!",
+      "explorer": "Một vật nổi được khi nó nhẹ hơn phần nước mà nó chiếm chỗ. Tàu ngầm thì có thể đổi ý về chuyện đó. Nó có những két dằn rất lớn. Cho nước biển vào, tàu nặng hơn và chìm xuống. Dùng khí nén từ các bình để đẩy nước ra, tàu nổi lên.\n\nChỗ khéo nhất nằm ở khoảng giữa. Nếu con tàu nặng đúng bằng phần nước nó chiếm chỗ, nó không chìm cũng không nổi. Nó lơ lửng trong lòng biển. Những két nhỏ giúp điều chỉnh cho thật vừa. Còn khi đang chạy, tàu ngầm lên xuống nhờ các cánh lái, giống như máy bay dưới nước.\n\nKhoảng năm 1620, nhà phát minh Hà Lan Cornelis Drebbel làm một chiếc tàu ngầm bằng gỗ và da, rồi chạy thử trên sông Thames ở London. Nó chạy bằng mái chèo! Năm 1747, một người Anh chế tạo con tàu dùng những túi da chứa nước. Muốn nổi lên, người ta xoắn các túi ấy như vắt khăn ướt.",
+      "adult": "Lơ lửng yên trong lòng biển nghe thật thư thái, nhưng tàu ngầm lúc đó hơi giống quả bóng nằm trên đỉnh đồi. Chỉ cần chìm quá một chút, áp suất nước tăng lên và ép thân tàu co lại. Thân tàu bị ép chiếm ít chỗ hơn, đẩy đi ít nước hơn, nên lực nâng giảm và tàu chìm sâu thêm. Khi tàu nổi lên thì ngược lại. Vì vậy thủy thủ phải điều chỉnh liên tục, bằng các két nhỏ hoặc bằng cánh lái.\n\nCác két lớn có nhiệm vụ nhẹ nhàng hơn. Chúng hoặc đầy nước, hoặc đầy không khí, và vì thông với biển nên không phải chịu chênh lệch áp suất. Chỉ lớp vỏ bên trong, nơi con người sống, mới phải làm việc đó. Nếu gặp nguy cấp, thủy thủ thổi khí vào tất cả các két cùng lúc và cho tàu lao lên hết tốc lực, con tàu có thể phóng một phần thân lên khỏi mặt nước.\n\nTàu ngầm ở dưới nước được bao lâu? Tàu đời cũ phải nổi lên lấy không khí cho động cơ. Năng lượng hạt nhân không cần không khí, còn oxygen để thở có thể tạo ra từ nước biển. Năm 1960, tàu USS Triton của Mỹ là tàu đầu tiên đi vòng quanh thế giới dưới mặt nước.\n\nCũng có những con tàu làm việc hòa bình. Năm 1969, tàu ngầm nghiên cứu Ben Franklin để cho hải lưu Gulf Stream cuốn đi suốt một tháng, hơn 2.300 kilômét. NASA cũng tham gia, vì sáu người ở kín trong một ống thép là phép thử rất tốt cho các chuyến bay vũ trụ.",
+      "deep_dive": "Cứ xuống sâu thêm 10 mét, áp suất lại tăng một lượng xấp xỉ áp suất của cả bầu khí quyển trên đầu chúng ta. Vỏ tàu ngầm bằng thép có thể phải chịu 40 lần áp suất không khí bình thường, còn vỏ bằng titan tới 100 lần. Vì thế thân tàu ngầm có dạng tròn. Hình trụ chia đều lực ép ra mọi phía, còn vách phẳng sẽ bị ép cong vào trong.\n\nVới những chuyến lặn sâu nhất, hình trụ cũng chưa đủ tốt. Tàu nghiên cứu Alvin chở người trong một khoang hình cầu, hình dạng chịu được áp suất từ mọi phía tốt nhất. Nó có thể đưa người xuống 6.500 mét, nơi áp suất gấp khoảng 650 lần trên mặt nước. Các thiết bị của tàu nằm bên ngoài khoang cầu.\n\nỞ độ sâu như vậy, két nước và khí nén gặp giới hạn. Khí phải có áp suất ít nhất bằng áp suất của khối nước mà nó đẩy ra, và càng xuống sâu, khí càng bị ép nhỏ lại. Vì thế tàu lặn sâu còn dùng thêm các vật nặng và một loại bọt xốp đặc biệt chứa đầy bong bóng rỗng li ti, nhẹ hơn nước và hầu như không bị ép lại.\n\nThiên nhiên có nhiều lời giải cho cùng bài toán này. Nhiều loài cá xương có bong bóng, một túi khí giúp chúng giữ nguyên độ sâu mà không tốn sức. Cá mập không có. Chúng tích trữ chất béo nhẹ hoặc phải bơi mãi. Ốc anh vũ, họ hàng của bạch tuộc, giống tàu ngầm hơn cả. Vỏ của nó chia thành nhiều ngăn chứa khí và một ít chất lỏng. Nhưng nó không bơm vào, bơm ra cho mỗi lần lên xuống. Nó chỉ chuyển chất lỏng rất chậm, để cân bằng khối lượng khi lớn lên hoặc khi bị vỡ mất một mảnh vỏ. Còn muốn lên hay xuống, nó bơi bằng cách phụt nước."
+    }
+  },
+  "didYouKnow": {
+    "en": "One of the first submarines was made of wood and leather, and people rowed it with oars!",
+    "vi": "Một trong những chiếc tàu ngầm đầu tiên được làm bằng gỗ và da, và người ta chèo nó bằng mái chèo!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "submarine",
+        "vi": "tàu ngầm"
+      },
+      "meaning": {
+        "en": "A boat that can travel under water.",
+        "vi": "Con tàu có thể đi dưới mặt nước."
+      }
+    },
+    {
+      "term": {
+        "en": "tank",
+        "vi": "két"
+      },
+      "meaning": {
+        "en": "A big closed box for water, air or fuel.",
+        "vi": "Thùng kín lớn để chứa nước, không khí hoặc nhiên liệu."
+      }
+    },
+    {
+      "term": {
+        "en": "crew",
+        "vi": "thủy thủ đoàn"
+      },
+      "meaning": {
+        "en": "The people who work on a ship.",
+        "vi": "Những người làm việc trên một con tàu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What pushes the water out of the tanks?",
+        "vi": "Cái gì đẩy nước ra khỏi các két?"
+      },
+      "choices": [
+        {
+          "en": "Steam from a kettle",
+          "vi": "Hơi nước từ ấm đun"
+        },
+        {
+          "en": "Big spoons",
+          "vi": "Thìa lớn"
+        },
+        {
+          "en": "Squeezed air",
+          "vi": "Không khí nén"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The crew blows air in, the water goes out, and the boat rises.",
+        "vi": "Thủy thủ thổi không khí vào, nước bị đẩy ra và tàu nổi lên."
+      }
+    },
+    {
+      "question": {
+        "en": "How did an early wooden submarine move along?",
+        "vi": "Một chiếc tàu ngầm bằng gỗ thời xưa di chuyển bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Whales pulled it",
+          "vi": "Cá voi kéo đi"
+        },
+        {
+          "en": "People rowed it",
+          "vi": "Người chèo"
+        },
+        {
+          "en": "Sails caught the wind",
+          "vi": "Buồm đón gió"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It was tried out in the River Thames about 400 years ago.",
+        "vi": "Nó được chạy thử trên sông Thames cách đây khoảng 400 năm."
+      }
+    }
+  ],
+  "related": [
+    "how-ships-of-steel-float",
+    "how-hot-air-balloons-rise",
+    "the-deepest-place-on-earth",
+    "how-hovercraft-float"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Research submarine Ben Franklin",
+      "url": "https://images.nasa.gov/details/6900908"
+    },
+    {
+      "title": "Woods Hole Oceanographic Institution: HOV Alvin",
+      "url": "https://www.whoi.edu/what-we-do/explore/underwater-vehicles/hov-alvin/"
+    },
+    {
+      "title": "MIT: Ballasting and trim systems",
+      "url": "https://web.mit.edu/12.000/www/m2005/a2/5/Word_Ballast.html"
+    },
+    {
+      "title": "Wikipedia: Submarine",
+      "url": "https://en.wikipedia.org/wiki/Submarine"
+    },
+    {
+      "title": "Wikipedia: Cornelis Drebbel",
+      "url": "https://en.wikipedia.org/wiki/Cornelis_Drebbel"
+    },
+    {
+      "title": "Wikipedia: USS Triton",
+      "url": "https://en.wikipedia.org/wiki/USS_Triton_(SSRN-586)"
+    },
+    {
+      "title": "Wikipedia: Swim bladder",
+      "url": "https://en.wikipedia.org/wiki/Swim_bladder"
+    },
+    {
+      "title": "Wikipedia: Nautilus",
+      "url": "https://en.wikipedia.org/wiki/Nautilus"
+    }
+  ]
+}
