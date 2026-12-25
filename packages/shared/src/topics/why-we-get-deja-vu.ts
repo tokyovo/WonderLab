@@ -205,8 +205,8 @@ export const whyWeGetDejaVu = defineTopic({
           question: "In Anne Cleary's virtual reality studies, what made déjà vu more likely?",
           choices: [
             "Seeing a scene in very bright colors",
-            "A new scene whose layout matched one people could not recall",
-            "Being told the scene was famous",
+            "A new scene laid out like a forgotten one",
+            "Being told that the scene was very famous",
           ],
           correctIndex: 1,
           explanation:
@@ -259,9 +259,9 @@ export const whyWeGetDejaVu = defineTopic({
         quiz: {
           question: "Bị déjà vu thì cảm thấy thế nào?",
           choices: [
-            "Như thể một điều mới đã từng xảy ra",
-            "Như khi bị tê chân",
-            "Như khi đang đói bụng lắm",
+            "Như thể chuyện này đã từng xảy ra",
+            "Như khi ngồi lâu bị tê cả bàn chân",
+            "Như khi bụng đang đói cồn cào lắm",
           ],
           correctIndex: 0,
           explanation:
@@ -328,7 +328,7 @@ export const whyWeGetDejaVu = defineTopic({
           question: "Trong các nghiên cứu thực tế ảo của Anne Cleary, điều gì khiến déjà vu dễ xảy ra hơn?",
           choices: [
             "Xem một cảnh có màu sắc thật rực rỡ",
-            "Một cảnh mới có bố cục giống một cảnh mà người xem không nhớ ra",
+            "Cảnh mới có bố cục giống cảnh đã quên",
             "Được bảo rằng cảnh đó rất nổi tiếng",
           ],
           correctIndex: 1,

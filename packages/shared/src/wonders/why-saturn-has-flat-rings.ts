@@ -63,7 +63,7 @@ export const whySaturnHasFlatRings = defineWonder({
     },
     {
       question: t("Bumps stop the bobbing. Why does the ice keep going around Saturn?", "Va chạm làm hết nhấp nhô. Vì sao băng vẫn bay vòng quanh Sao Thổ?"),
-      choices: [t("Wind blows it along", "Có gió thổi nó đi"), t("The ice has tiny engines", "Băng có động cơ tí hon"), t("They all circle the same way", "Tất cả cùng bay về một chiều")],
+      choices: [t("Wind blows it along", "Có gió thổi nó đi"), t("The ice has tiny engines", "Băng có gắn những động cơ tí hon"), t("They all circle the same way", "Tất cả cùng bay về một chiều")],
       correct: 2,
       why: t("Up and down cancel out in the bumps. Circling the same way does not.", "Khi va nhau, lên và xuống triệt tiêu nhau. Còn bay vòng cùng chiều thì không."),
     },

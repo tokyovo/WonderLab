@@ -1,0 +1,190 @@
+{
+  "slug": "how-sand-dunes-march",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🐪",
+  "title": {
+    "en": "How Sand Dunes March",
+    "vi": "Cồn cát đi bộ như thế nào?"
+  },
+  "hook": {
+    "en": "A hill of sand can cross a desert without any legs. The wind carries it, grain by grain.",
+    "vi": "Cả một ngọn đồi cát băng qua sa mạc mà chẳng cần chân. Gió chở nó đi từng hạt."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Golden crescent-shaped dunes with rippled sand on one side and dark shade on the steep side, with green steppe plants behind, in southern Russia",
+      "vi": "Cồn cát vàng hình lưỡi liềm ở miền nam nước Nga, một sườn gợn sóng, sườn dốc chìm trong bóng tối, phía sau là cây cỏ thảo nguyên"
+    },
+    "credit": "Ted.ns",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D1%80%D1%85%D0%B0%D0%BD_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%91%D1%80%D0%B0%D1%82.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Two dunes stand in the same wind. One is big and one is small. Which moves faster?",
+      "vi": "Hai cồn cát đứng trong cùng một luồng gió, một to một nhỏ. Cồn nào đi nhanh hơn?"
+    },
+    "choices": [
+      {
+        "en": "The small one",
+        "vi": "Cồn nhỏ"
+      },
+      {
+        "en": "The big one",
+        "vi": "Cồn to"
+      },
+      {
+        "en": "They move at the same speed",
+        "vi": "Cả hai nhanh như nhau"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "A big dune has far more sand to carry, so it takes longer to shift.",
+      "vi": "Cồn to có nhiều cát phải chở hơn hẳn, nên mất nhiều thời gian hơn để dời đi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sand dunes can walk! They have no feet, so how do they do it?\n\nThe wind blows sand up one side of the dune. The grains hop, hop, hop to the top. Then they tumble down the steep side in front. The back of the dune loses sand and the front gets more. So the whole hill moves forward a little.\n\nSmall dunes are faster than big ones. Some move more than 100 meters in a year. Plants can stop a dune. Their roots hold the sand, and their leaves slow the wind.",
+      "explorer": "Look at a dune from the side. One slope is long and gentle. That is the side the wind hits. The other slope is short and steep.\n\nWhen the wind is strong enough, it pushes grains up the gentle side. They don't fly far. They bounce, and each one that lands knocks others loose. At the top, the sand piles up until it is too steep. Then it slides down the far side in a small avalanche. Grain by grain, the dune rolls over itself and moves on.\n\nThe most famous walking dune is the barchan. It looks like a crescent moon from above, and its two horns point the way the wind is going. The horns are thin, so they run ahead of the thick middle.\n\nIn China, scientists once measured a group of dunes that moved more than 100 meters a year.",
+      "adult": "A dune seems as solid as a hill, but it is really a slow conveyor belt of sand. Come back in ten years and every grain on its surface may have changed places.\n\nIt starts with bouncing. Wind lifts a grain a little way, carries it forward and drops it. The grain hits others and sends them hopping too. Geologists call this saltation. The grains climb the windward slope, which rises gently at about 10 to 20 degrees, and collect at the crest. Loose, dry sand can't stay steeper than about 32 degrees, so the lee side keeps collapsing in little slides. This steep side is called the slip face.\n\nEach slide buries the ground in front, while the wind strips sand from the back. The result is a hill that travels without anything pushing the whole of it.\n\nSize sets the speed. To move one meter, a tall dune has to shift much more sand than a low one. So small dunes catch up with large ones, and sometimes run into them.\n\nWind that always comes from one direction makes crescents. Two main directions make long, straight ridges. Winds from many sides build star dunes, which grow upward more than they travel.\n\nMoving sand can bury highways and other things people build. Plants help to stop it. They slow the wind near the ground, so grains drop, and their roots hold the sand. That is why people have planted tough grasses on dunes.",
+      "deep_dive": "The speed of a dune follows from simple bookkeeping. Imagine that a certain amount of sand crosses the crest each day. On a low dune, that sand is enough to cover the slip face with a thick layer. On a high dune, the same sand is spread over a much taller face, so the front advances less. As a rough rule, double the height and you halve the speed.\n\nThe same reasoning explains the crescent. A barchan forms where the wind has one main direction and there isn't much sand on hard ground. Its edges are low, so they move faster than its center and stretch out into horns. When dunes collide or the wind turns, new small dunes can split off from the horns.\n\nWhat happens when a quick little dune reaches a slow, large one? It may be swallowed. It may also seem to pass straight through: the small dune merges at the back, and a new small one breaks off at the front.\n\nThere may be a subtler effect as well. In 2020, researchers at Cambridge put two piles of glass beads in a ring-shaped tank and ran water over them. The piles began with the same size and shape, so they should have kept the same distance. Instead they drifted apart. Swirls stirred up by the first dune in the flow, like the wake behind a boat, pushed the next one away. The experiment was done under water, and the team expects something similar in deserts, but that still has to be checked with long satellite records.\n\nDunes march beyond Earth too. Mars has crescent dunes shaped by its thin air, and pictures from orbit show that some of them are creeping today.\n\nNot every dune is on the move. In many places, plants have taken over old dunes and locked them down. If drought thins out the plants, the sand can wake up again. On the Great Plains of the United States, some grassy dunes started moving during the dry 1930s."
+    },
+    "vi": {
+      "kids": "Cồn cát biết đi đấy! Nó không có chân, vậy nó đi bằng cách nào?\n\nGió thổi cát lên một bên sườn. Hạt cát nhảy tưng tưng lên tới đỉnh. Rồi chúng lăn xuống sườn dốc phía trước. Phía sau cồn mất bớt cát, phía trước thì có thêm. Thế là cả ngọn đồi nhích tới một chút.\n\nCồn nhỏ đi nhanh hơn cồn to. Có cồn đi được hơn 100 mét trong một năm. Cây cỏ có thể giữ cồn cát lại. Rễ cây níu lấy cát, còn lá cây cản bớt gió.",
+      "explorer": "Hãy nhìn cồn cát từ bên cạnh. Một sườn dài và thoải. Đó là sườn đón gió. Sườn kia thì ngắn và dốc.\n\nKhi gió đủ mạnh, nó đẩy hạt cát lên sườn thoải. Hạt cát không bay xa. Chúng nảy lên, và mỗi hạt rơi xuống lại làm những hạt khác bật ra. Lên tới đỉnh, cát chất cao đến khi quá dốc. Khi ấy nó trượt xuống sườn bên kia như một vụ lở nhỏ. Từng hạt một, cồn cát tự lăn qua chính mình mà đi tới.\n\nLoại cồn cát biết đi nổi tiếng nhất có hình lưỡi liềm, gọi là barchan. Nhìn từ trên cao, nó giống trăng khuyết, và hai cái sừng chỉ xuôi theo chiều gió. Phần sừng mỏng nên chạy nhanh hơn phần giữa dày.\n\nỞ Trung Quốc, các nhà khoa học từng đo một nhóm cồn cát di chuyển hơn 100 mét mỗi năm.",
+      "adult": "Cồn cát trông vững như một ngọn đồi, nhưng thật ra nó là một băng chuyền cát chạy rất chậm. Mười năm sau quay lại, có thể mọi hạt cát trên mặt cồn đều đã đổi chỗ.\n\nMọi chuyện bắt đầu từ những cú nảy. Gió nhấc một hạt cát lên một chút, đưa nó về phía trước rồi thả xuống. Hạt cát va vào những hạt khác và làm chúng cũng nảy lên. Các nhà địa chất gọi đó là sự nhảy cóc của cát. Cát leo lên sườn đón gió, vốn chỉ dốc khoảng 10 đến 20 độ, rồi dồn lại ở đỉnh. Cát khô và rời không thể dốc hơn khoảng 32 độ, nên sườn khuất gió cứ liên tục sạt xuống từng đợt nhỏ. Sườn dốc ấy gọi là mặt trượt.\n\nMỗi lần sạt, cát phủ lên phần đất phía trước, trong khi gió bóc cát ở phía sau. Kết quả là một ngọn đồi biết đi, dù chẳng có gì đẩy cả khối cùng lúc.\n\nKích thước quyết định tốc độ. Muốn tiến một mét, cồn cao phải chuyển nhiều cát hơn hẳn cồn thấp. Vì vậy cồn nhỏ đuổi kịp cồn lớn, có khi đâm sầm vào nhau.\n\nGió luôn thổi theo một hướng thì tạo ra cồn hình lưỡi liềm. Gió có hai hướng chính tạo ra những dải cát dài và thẳng. Gió từ nhiều phía dựng nên cồn cát hình sao, loại chủ yếu cao dần lên chứ ít di chuyển.\n\nCát di động có thể vùi lấp đường cao tốc và nhiều công trình khác. Cây cỏ giúp chặn nó lại. Chúng làm gió sát mặt đất yếu đi, khiến hạt cát rơi xuống, còn rễ thì giữ lấy cát. Vì thế, người ta từng trồng những loại cỏ dẻo dai trên cồn cát.",
+      "deep_dive": "Tốc độ của cồn cát có thể suy ra từ một phép tính đơn giản. Hãy tưởng tượng mỗi ngày có một lượng cát nhất định vượt qua đỉnh cồn. Với cồn thấp, lượng cát ấy đủ phủ một lớp dày lên mặt trượt. Với cồn cao, cũng lượng cát ấy phải trải ra trên một mặt dốc cao hơn nhiều, nên phần trước tiến được ít hơn. Có thể nhớ gần đúng thế này: cao gấp đôi thì chậm đi một nửa.\n\nCũng lập luận ấy giải thích vì sao có hình lưỡi liềm. Cồn barchan hình thành ở nơi gió có một hướng chính và có ít cát trên nền đất cứng. Hai rìa của nó thấp nên đi nhanh hơn phần giữa và kéo dài thành hai chiếc sừng. Khi các cồn va vào nhau hoặc gió đổi hướng, những cồn nhỏ mới có thể tách ra từ hai sừng.\n\nĐiều gì xảy ra khi một cồn nhỏ nhanh nhẹn gặp một cồn to chậm chạp? Nó có thể bị nuốt chửng. Cũng có khi nó như thể đi xuyên qua: cồn nhỏ nhập vào phía sau, rồi một cồn nhỏ mới tách ra ở phía trước.\n\nCó thể còn một tác động tinh tế hơn. Năm 2020, các nhà nghiên cứu ở Đại học Cambridge đặt hai đống hạt thủy tinh vào một bể nước hình vòng tròn rồi cho nước chảy qua. Hai đống lúc đầu giống nhau về kích thước và hình dạng, nên đáng lẽ khoảng cách giữa chúng phải giữ nguyên. Thế nhưng chúng lại xa nhau dần. Cồn đón dòng nước trước tạo ra những xoáy nước, giống vệt nước sau đuôi thuyền, và các xoáy này đẩy cồn kế tiếp ra xa. Thí nghiệm được làm dưới nước. Nhóm nghiên cứu dự đoán trên sa mạc cũng có điều tương tự, nhưng vẫn cần kiểm chứng bằng ảnh vệ tinh chụp trong nhiều năm.\n\nCồn cát còn di chuyển cả ở ngoài Trái Đất. Sao Hỏa có những cồn hình lưỡi liềm do bầu khí quyển loãng tạo nên, và ảnh chụp từ quỹ đạo cho thấy một số cồn đến nay vẫn đang nhích đi.\n\nKhông phải cồn cát nào cũng di chuyển. Ở nhiều nơi, cây cỏ đã mọc kín những cồn cát cổ và ghim chúng lại. Nếu hạn hán làm lớp cây ấy thưa đi, cát có thể thức dậy một lần nữa. Ở vùng Đại Bình nguyên nước Mỹ, một số cồn cát phủ cỏ đã di chuyển trở lại trong những năm 1930 khô hạn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Sand dunes move on Mars too! Pictures taken from orbit show some of them creeping along.",
+    "vi": "Trên sao Hỏa cũng có cồn cát biết đi! Ảnh chụp từ quỹ đạo cho thấy một số cồn đang nhích dần."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dune",
+        "vi": "cồn cát"
+      },
+      "meaning": {
+        "en": "A hill of sand built by the wind.",
+        "vi": "Ngọn đồi cát do gió đắp nên."
+      }
+    },
+    {
+      "term": {
+        "en": "crest",
+        "vi": "đỉnh cồn"
+      },
+      "meaning": {
+        "en": "The top edge of a dune.",
+        "vi": "Mép cao nhất của cồn cát."
+      }
+    },
+    {
+      "term": {
+        "en": "barchan",
+        "vi": "cồn cát lưỡi liềm"
+      },
+      "meaning": {
+        "en": "A moving dune shaped like a crescent moon.",
+        "vi": "Cồn cát di động có hình trăng khuyết."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does the wind move sand up a dune?",
+        "vi": "Gió đưa cát lên cồn bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It lifts the whole hill",
+          "vi": "Nhấc bổng cả ngọn đồi cát lên"
+        },
+        {
+          "en": "It makes the grains hop",
+          "vi": "Làm hạt cát nhảy tưng tưng"
+        },
+        {
+          "en": "It melts the sand",
+          "vi": "Làm cát chảy ra"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The grains bounce up the gentle side and then tumble down the steep side.",
+        "vi": "Hạt cát nảy lên theo sườn thoải rồi lăn xuống sườn dốc."
+      }
+    },
+    {
+      "question": {
+        "en": "What can stop a dune from walking?",
+        "vi": "Thứ gì có thể giữ cồn cát đứng yên?"
+      },
+      "choices": [
+        {
+          "en": "Moonlight",
+          "vi": "Ánh trăng"
+        },
+        {
+          "en": "Loud music",
+          "vi": "Tiếng nhạc to"
+        },
+        {
+          "en": "Plants",
+          "vi": "Cây cỏ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Roots hold the sand, and leaves shelter it from the wind.",
+        "vi": "Rễ giữ lấy cát, còn lá che cho cát khỏi gió."
+      }
+    }
+  ],
+  "related": [
+    "singing-sand-dunes",
+    "how-deserts-form",
+    "why-mars-is-red"
+  ],
+  "sources": [
+    {
+      "title": "U.S. Geological Survey: Types of dunes",
+      "url": "https://pubs.usgs.gov/gip/deserts/dunes/"
+    },
+    {
+      "title": "University of Cambridge: Sand dunes can communicate with each other",
+      "url": "https://www.cam.ac.uk/research/news/sand-dunes-can-communicate-with-each-other"
+    },
+    {
+      "title": "Johns Hopkins Applied Physics Laboratory: Large changes in Martian sand dunes",
+      "url": "https://www.jhuapl.edu/news/news-releases/120509-nasa-mars-spacecraft-detects-large-changes-martian-sand-dunes"
+    },
+    {
+      "title": "U.S. Geological Survey: Great Plains sand dunes show recent mobilization",
+      "url": "https://pubs.usgs.gov/circ/c1172/h10.html"
+    },
+    {
+      "title": "Hersen: On the crescentic shape of barchan dunes (arXiv)",
+      "url": "https://arxiv.org/abs/cond-mat/0308100"
+    },
+    {
+      "title": "Wikipedia: Dune",
+      "url": "https://en.wikipedia.org/wiki/Dune"
+    },
+    {
+      "title": "Wikipedia: Barchan",
+      "url": "https://en.wikipedia.org/wiki/Barchan"
+    },
+    {
+      "title": "Wikipedia: Desert",
+      "url": "https://en.wikipedia.org/wiki/Desert"
+    }
+  ]
+}

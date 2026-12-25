@@ -55,7 +55,7 @@ export const greatPyramid = defineCoreTopic({
           question: "What do worker villages at Giza suggest?",
           choices: [
             "The pyramid was built in a single year",
-            "A supported workforce lived and ate near the site",
+            "Workers lived and ate near the site",
             "Aliens delivered the stones",
           ],
           correctIndex: 1,
@@ -75,8 +75,8 @@ export const greatPyramid = defineCoreTopic({
         quiz: {
           question: "What do the Wadi al-Jarf papyri record?",
           choices: [
-            "A spell for levitating granite",
-            "Boat deliveries of limestone during Khufu's reign",
+            "A spell for making granite float in the air",
+            "Boat trips carrying limestone",
             "Roman repairs to the Sphinx",
           ],
           correctIndex: 1,
@@ -157,8 +157,8 @@ export const greatPyramid = defineCoreTopic({
         quiz: {
           question: "Giấy cói ở Wadi al-Jarf ghi lại điều gì?",
           choices: [
-            "Một thần chú làm granite bay lên",
-            "Việc chở đá vôi bằng thuyền dưới triều Khufu",
+            "Một câu thần chú làm đá granite bay lên trời",
+            "Việc chở đá vôi bằng thuyền thời Khufu",
             "Người La Mã sửa tượng Sphinx",
           ],
           correctIndex: 1,
@@ -178,12 +178,12 @@ export const greatPyramid = defineCoreTopic({
         quiz: {
           question: "Khẳng định nào về Kim tự tháp lớn có bằng chứng vững nhất?",
           choices: [
-            "Một cuốn sổ tay còn sót lại mô tả đầy đủ cách xây",
-            "Đó là công trình của nhà nước thời Vương triều thứ Tư, dùng đá từ mỏ và lao động có tổ chức",
+            "Còn nguyên một cuốn sổ tay mô tả đầy đủ cách xây",
+            "Nó là công trình của nhà nước thời Vương triều thứ Tư",
             "Nó được đổ tại chỗ bằng bê tông",
           ],
           correctIndex: 1,
-          explanation: "Dấu tích khảo cổ và văn bản đều cho thấy đây là công trình thời Khufu. Không có cuốn sổ tay thi công đầy đủ nào còn lại.",
+          explanation: "Dấu tích khảo cổ và văn bản đều cho thấy đây là công trình thời Khufu, dùng đá từ mỏ và lao động có tổ chức. Không có cuốn sổ tay thi công đầy đủ nào còn lại.",
         },
       },
     },

@@ -52,7 +52,7 @@ export const whyDoEarthquakesHappen = defineWonder({
   prove: [
     {
       question: t("Plates move all the time. Why don't we feel shaking all the time?", "Các mảng luôn di chuyển. Vì sao ta không thấy rung suốt ngày?"),
-      choices: [t("Rocks stick for years, then slip at once", "Đá kẹt lại nhiều năm rồi trượt một lần"), t("Plates only move at night", "Các mảng chỉ di chuyển ban đêm"), t("The sea holds them still", "Biển giữ chúng đứng yên")],
+      choices: [t("Rocks stick for years, then slip at once", "Đá kẹt lại nhiều năm rồi trượt một lần"), t("Plates only move at night", "Các mảng chỉ di chuyển ban đêm"), t("The sea holds them still, except on Mondays", "Biển giữ chúng đứng yên, trừ ngày thứ Hai")],
       correct: 0,
       why: t("The push is stored up in bent rock. The shaking comes when the rock slips.", "Sức đẩy dồn lại trong khối đá bị cong. Khi đá trượt, mặt đất mới rung."),
     },

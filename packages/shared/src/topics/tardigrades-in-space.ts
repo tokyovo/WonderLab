@@ -37,12 +37,12 @@ export const tardigradesInSpace = defineCoreTopic({
         quiz: {
           question: "What is a tun?",
           choices: [
-            "A tardigrade egg",
-            "A dried, shriveled tardigrade waiting for water",
+            "A tardigrade egg stuck to moss",
+            "A dried-up tardigrade",
             "A type of moss",
           ],
           correctIndex: 1,
-          explanation: "A tun is the dehydrated survival form of a tardigrade.",
+          explanation: "A tun is the dried, shriveled form of a tardigrade. It waits there until water comes back.",
         },
       },
       explorer: {
@@ -59,11 +59,11 @@ export const tardigradesInSpace = defineCoreTopic({
           question: "What did space experiments show about tardigrades?",
           choices: [
             "They can live forever in full sunlight in vacuum",
-            "Some dried tardigrades survived vacuum, but UV sharply reduced survival",
+            "Some dried ones survived the vacuum",
             "They grew larger in orbit",
           ],
           correctIndex: 1,
-          explanation: "Vacuum alone was survivable for some tuns. Combined solar UV was much deadlier.",
+          explanation: "Vacuum alone was survivable for some dried tuns. Adding the Sun's UV sharply reduced how many survived.",
         },
       },
       adult: {
@@ -80,11 +80,11 @@ export const tardigradesInSpace = defineCoreTopic({
           question: "Which statement is most accurate?",
           choices: [
             "Active tardigrades thrive unprotected in space",
-            "Dried tuns can survive some space stresses, with limits such as UV damage",
+            "Dried tuns survive some space stresses",
             "Tardigrades do not need water at any life stage",
           ],
           correctIndex: 1,
-          explanation: "Survival in space is limited and mostly applies to the cryptobiotic tun.",
+          explanation: "Survival in space is limited and mostly applies to the cryptobiotic tun. UV light, for example, does heavy damage.",
         },
       },
       deep_dive: {
@@ -101,11 +101,11 @@ export const tardigradesInSpace = defineCoreTopic({
           question: "What is Dsup?",
           choices: [
             "A tardigrade pigment used for camouflage",
-            "A DNA-binding protein that helps protect against radiation damage",
+            "A protein that shields DNA",
             "The vacuum of space",
           ],
           correctIndex: 1,
-          explanation: "Dsup binds chromatin and reduces some forms of radiation-induced DNA damage.",
+          explanation: "Dsup binds chromatin, the packed DNA in cells, and reduces some forms of radiation damage.",
         },
       },
     },
@@ -123,12 +123,12 @@ export const tardigradesInSpace = defineCoreTopic({
         quiz: {
           question: "Tun là gì?",
           choices: [
-            "Trứng gấu nước",
-            "Gấu nước khô quắt, đang chờ nước",
+            "Trứng gấu nước dính trên rêu",
+            "Gấu nước đã khô quắt lại",
             "Một loại rêu",
           ],
           correctIndex: 1,
-          explanation: "Tun là gấu nước đã khô đi để sống sót.",
+          explanation: "Tun là gấu nước đã khô đi để sống sót. Nó cứ thế chờ đến khi có nước.",
         },
       },
       explorer: {
@@ -145,11 +145,11 @@ export const tardigradesInSpace = defineCoreTopic({
           question: "Các thí nghiệm trong vũ trụ cho biết gì về gấu nước?",
           choices: [
             "Chúng sống mãi giữa nắng gắt trong chân không",
-            "Một số gấu nước khô sống sót trong chân không, nhưng tia UV làm số sống sót giảm mạnh",
+            "Vài con đã khô sống sót trong chân không",
             "Chúng lớn hơn khi ở trên quỹ đạo",
           ],
           correctIndex: 1,
-          explanation: "Một số tun chịu được chân không. Có thêm tia UV của Mặt Trời thì nguy hiểm hơn nhiều.",
+          explanation: "Một số tun chịu được chân không. Có thêm tia UV của Mặt Trời thì số sống sót giảm mạnh.",
         },
       },
       adult: {
@@ -166,11 +166,11 @@ export const tardigradesInSpace = defineCoreTopic({
           question: "Câu nào chính xác nhất?",
           choices: [
             "Gấu nước đang hoạt động sống khỏe ngoài vũ trụ mà không cần che chắn",
-            "Tun khô chịu được một số điều kiện vũ trụ, nhưng có giới hạn, như tổn thương do tia UV",
+            "Tun khô chịu được một số điều kiện ở vũ trụ",
             "Gấu nước không cần nước ở bất kỳ giai đoạn nào",
           ],
           correctIndex: 1,
-          explanation: "Khả năng sống sót trong vũ trụ có giới hạn, và chủ yếu là của tun ở trạng thái tiềm sinh.",
+          explanation: "Khả năng sống sót trong vũ trụ có giới hạn, và chủ yếu là của tun ở trạng thái tiềm sinh. Tia UV chẳng hạn vẫn gây tổn thương nặng.",
         },
       },
       deep_dive: {
@@ -187,7 +187,7 @@ export const tardigradesInSpace = defineCoreTopic({
           question: "Dsup là gì?",
           choices: [
             "Sắc tố giúp gấu nước ngụy trang",
-            "Protein gắn vào DNA, giúp bảo vệ khỏi tổn thương do bức xạ",
+            "Protein che chở cho DNA",
             "Chân không vũ trụ",
           ],
           correctIndex: 1,
