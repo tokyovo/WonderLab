@@ -30,3 +30,23 @@ export function useDiscovery(slug: string): { readonly opened: OpenedDiscovery; 
   }, []);
   return { opened, retry };
 }
+
+// The photo for a Discovery's card, or null when the card has to do without.
+export function useDiscoveryPhoto(slug: string): string | null {
+  // A new set comes with every change to the files, so a photo that arrives
+  // while its Discovery is open is on the card when the reader comes back.
+  const { saved } = useDiscoveryLibrary();
+  const [photo, setPhoto] = useState<string | null>(null);
+  const onPhone = saved.has(slug);
+  useEffect(() => {
+    if (!saved.has(slug)) return;
+    let left = false;
+    void library.photo(slug).then((found) => {
+      if (!left) setPhoto(found);
+    });
+    return () => {
+      left = true;
+    };
+  }, [slug, saved]);
+  return onPhone ? photo : null;
+}

@@ -102,7 +102,7 @@ export const haLongBayKarstTowers = defineTopic({
       choices: [
         "Núi lửa đẩy chúng lên từ đáy biển",
         "Sóng biển chất đá thành từng đống cao",
-        "Biển dâng lên, nhấn chìm một vùng đồi núi đá vôi",
+        "Biển dâng lên, tràn vào vùng núi đá vôi",
       ],
       correctIndex: 2,
       explanation:
@@ -137,8 +137,8 @@ export const haLongBayKarstTowers = defineTopic({
         quiz: {
           question: "What turned the hills of Hạ Long into islands?",
           choices: [
-            "The sea rose and filled the valleys between them",
-            "The hills floated out to sea",
+            "The sea rose and filled the valleys",
+            "The hills broke loose and floated out to sea",
             "A storm dug deep holes around them",
           ],
           correctIndex: 0,
@@ -170,13 +170,13 @@ export const haLongBayKarstTowers = defineTopic({
         quiz: {
           question: "Why can rainwater dissolve limestone?",
           choices: [
-            "Rain is salty",
-            "Rain is warm",
-            "Rain picks up carbon dioxide and becomes a weak acid",
+            "Rain is as salty as the sea",
+            "Rain is as warm as a bath",
+            "Rain is a very weak acid",
           ],
           correctIndex: 2,
           explanation:
-            "Carbon dioxide from the air and soil turns rainwater into carbonic acid, which changes limestone into a substance that dissolves and washes away.",
+            "Rain picks up carbon dioxide from the air and soil and becomes weak carbonic acid. It changes limestone into a substance that dissolves and washes away.",
         },
         previewQuestion: "How can rain carve a mountain into a tower?",
         tryAtHome: {
@@ -235,7 +235,7 @@ export const haLongBayKarstTowers = defineTopic({
           question:
             "Warm water holds less carbon dioxide than cold water. Why can tropical karst still dissolve faster?",
           choices: [
-            "Heavy rain and biologically active soils supply far more carbon dioxide and water",
+            "More rain and soil carbon dioxide reach the rock",
             "Tropical limestone contains no calcium carbonate",
             "Tropical seawater is more acidic than rain",
           ],
@@ -267,8 +267,8 @@ export const haLongBayKarstTowers = defineTopic({
         quiz: {
           question: "Điều gì đã biến những ngọn núi ở Hạ Long thành đảo?",
           choices: [
-            "Biển dâng lên và tràn vào các thung lũng giữa núi",
-            "Những ngọn núi tự trôi ra biển",
+            "Biển dâng lên, tràn vào thung lũng",
+            "Những ngọn núi bị đứt chân và tự trôi ra biển",
             "Một cơn bão đào hố sâu quanh núi",
           ],
           correctIndex: 0,
@@ -300,9 +300,9 @@ export const haLongBayKarstTowers = defineTopic({
         quiz: {
           question: "Vì sao nước mưa hòa tan được đá vôi?",
           choices: [
-            "Vì nước mưa mặn",
-            "Vì nước mưa ấm",
-            "Vì nước mưa hòa khí carbon dioxide và trở thành acid yếu",
+            "Vì nước mưa mặn như nước biển",
+            "Vì nước mưa ấm như nước tắm",
+            "Vì nước mưa là acid rất yếu",
           ],
           correctIndex: 2,
           explanation:
@@ -365,7 +365,7 @@ export const haLongBayKarstTowers = defineTopic({
           question:
             "Nước ấm giữ được ít khí carbon dioxide hơn nước lạnh. Vậy vì sao karst nhiệt đới vẫn có thể bị hòa tan nhanh hơn?",
           choices: [
-            "Mưa lớn và đất giàu hoạt động sinh học cung cấp nhiều khí carbon dioxide và nước hơn hẳn",
+            "Mưa lớn và đất giàu sự sống đem tới nhiều khí này hơn",
             "Đá vôi nhiệt đới không chứa calcium carbonate",
             "Nước biển nhiệt đới chua hơn nước mưa",
           ],

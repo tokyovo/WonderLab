@@ -1,0 +1,176 @@
+{
+  "slug": "what-is-pi",
+  "category": "science",
+  "color": "sky",
+  "icon": "🥧",
+  "title": {
+    "en": "What Is Pi?",
+    "vi": "Số pi là gì?"
+  },
+  "hook": {
+    "en": "Every circle hides the same number. And that number never ends.",
+    "vi": "Hình tròn nào cũng giấu cùng một con số. Và con số ấy dài vô tận."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a wheel rolling one full turn. It travels a little more than three times its own width",
+      "vi": "Hình vẽ một bánh xe lăn đúng một vòng. Nó đi được quãng đường dài hơn ba lần bề ngang của nó một chút"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A wheel rolls exactly one turn. How far does it go?",
+      "vi": "Một bánh xe lăn đúng một vòng. Nó đi được bao xa?"
+    },
+    "choices": [
+      {
+        "en": "Twice its own width",
+        "vi": "Gấp đôi bề ngang của nó"
+      },
+      {
+        "en": "A bit more than three times its width",
+        "vi": "Hơn ba lần bề ngang một chút"
+      },
+      {
+        "en": "It depends on how big the wheel is",
+        "vi": "Còn tùy bánh xe to hay nhỏ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Big wheel or small wheel, one turn is always about 3.14 times the width. That number is pi.",
+      "vi": "Dù bánh xe to hay nhỏ, một vòng lăn luôn dài khoảng 3,14 lần bề ngang. Con số đó là số pi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Find something round, like a plate. Lay a string all the way around it. Now stretch the same string straight across. It fits three times, with a little bit left over.\n\nTry a coin. Try a bicycle wheel. It is always the same! Three times and a little bit more.\n\nThat number is called pi. We write it like this: π. It starts with 3.14. After that, its digits go on and on, and they never end.",
+      "explorer": "Measure around any circle. Then measure straight across the middle. Divide the first number by the second, and you get about 3.14. A button gives the same answer as a giant Ferris wheel. This number is pi, and its sign is the Greek letter π.\n\nPi cannot be written out completely. It starts 3.14159, and the digits carry on forever without falling into a repeating pattern. Computers have worked out 314 trillion of them.\n\nDo we need so many? Not at all. NASA uses only 15 digits after the point to steer spacecraft. Imagine a circle so big that it reaches the Voyager 1 probe, more than 24 billion kilometers away. With those 15 digits, your answer for the distance around it would be wrong by less than the width of your little finger.",
+      "adult": "Pi is what you get when you divide the distance around a circle by the distance across it. The surprise is that size makes no difference. A coin and a planet's equator, if it were a perfect circle, share one number: 3.14159 and so on.\n\nPeople noticed this long ago. A clay tablet from Babylon, almost 4,000 years old, uses 3.125. An Egyptian papyrus uses about 3.16. Around 250 BC, Archimedes found a better way. He drew shapes with 96 straight sides just inside and just outside a circle, and showed that pi must lie between them. In the fifth century, Zu Chongzhi in China got seven decimals right, a record that stood for about 800 years.\n\nThe sign π is much younger. William Jones used it in 1706, and Leonhard Euler made it popular.\n\nNo one will ever write down the last digit, because there isn't one. In the 1760s, Johann Lambert proved that pi cannot be a fraction of two whole numbers. So the famous 22/7 is only close.\n\nThe record today is 314 trillion digits, which took a server nearly 110 days. That is a test for computers more than a need of science. For guiding spacecraft, NASA is content with 15 decimals.",
+      "deep_dive": "Why should every circle share one number? Because all circles have the same shape. Enlarge a circle ten times, and the distance around it and the distance across it both grow ten times, so dividing one by the other gives the same result. The same argument works for squares, where the number is simply 4. For circles, it is far stranger.\n\nArchimedes trapped it. He started with hexagons inside and outside a circle and kept doubling the sides until he had 96. The two outlines squeezed pi between 223/71 and 22/7, or 3.1408 and 3.1429. Zu Chongzhi, in China, pushed a similar idea much further and offered the fraction 355/113, which is right to six decimals.\n\nLater proofs showed how odd pi is. In the 1760s, Lambert proved it irrational: no fraction equals it, so its decimals never end or settle into a repeating block. In 1882, Ferdinand von Lindemann proved it transcendental, which means that it does not solve any ordinary equation built from whole numbers and powers. That ended a puzzle from ancient Greece. With only a ruler and a compass, nobody can draw a square with exactly the same area as a given circle.\n\nPi also turns up where no circle is in sight. It appears in the bell curve used in statistics, and in formulas for waves and swinging motion.\n\nHow much of it is useful? With 38 decimals, you could work out the distance around the visible universe with an error smaller than a hydrogen atom. The 314 trillion known digits are a way of testing computers.\n\nOne simple question is still open. Do all ten digits, and all groups of digits, appear equally often in the long run? In the digits checked so far, it looks that way. But nobody has been able to prove it."
+    },
+    "vi": {
+      "kids": "Bạn hãy tìm một vật tròn, chẳng hạn cái đĩa. Lấy sợi dây quấn đúng một vòng quanh đĩa. Rồi đem sợi dây ấy căng ngang qua giữa đĩa. Sợi dây dài bằng ba lần bề ngang, và còn thừa một chút.\n\nThử với đồng xu xem. Thử với bánh xe đạp nữa. Lần nào cũng thế! Ba lần và thêm một chút.\n\nCon số đó gọi là số pi, viết là π. Nó bắt đầu bằng 3,14. Sau đó, các chữ số cứ nối nhau mãi, không bao giờ hết.",
+      "explorer": "Bạn hãy đo một vòng quanh một hình tròn bất kì, đó là chu vi. Rồi đo ngang qua tâm, đó là đường kính. Lấy chu vi chia cho đường kính, bạn sẽ được khoảng 3,14. Chiếc cúc áo hay vòng đu quay khổng lồ đều cho cùng một kết quả. Đó là số pi, kí hiệu bằng chữ cái Hy Lạp π.\n\nKhông ai viết hết được số pi. Nó bắt đầu là 3,14159, rồi các chữ số kéo dài vô tận mà không lặp lại theo chu kì nào. Máy tính đã tính được 314 nghìn tỉ chữ số.\n\nTa có cần nhiều đến thế không? Hoàn toàn không. Để điều khiển tàu vũ trụ, NASA chỉ dùng 15 chữ số sau dấu phẩy. Hãy tưởng tượng một đường tròn lớn đến mức chạm tới tàu Voyager 1, cách ta hơn 24 tỉ ki-lô-mét. Chỉ với 15 chữ số ấy, chu vi bạn tính được sẽ sai chưa tới bề ngang ngón tay út.",
+      "adult": "Số pi là kết quả khi lấy chu vi của một đường tròn chia cho đường kính của nó. Điều bất ngờ là đường tròn to hay nhỏ cũng không quan trọng. Một đồng xu và đường xích đạo của một hành tinh, nếu xích đạo là đường tròn hoàn hảo, có chung một con số: 3,14159...\n\nCon người nhận ra điều này từ rất lâu. Một tấm đất sét ở Babylon gần 4.000 năm tuổi dùng số 3,125. Một cuộn giấy cói Ai Cập dùng khoảng 3,16. Khoảng năm 250 trước Công nguyên, Archimedes (Ác-si-mét) tìm ra cách tốt hơn. Ông vẽ những hình 96 cạnh nằm sát bên trong và bên ngoài đường tròn, rồi chỉ ra rằng số pi phải nằm giữa hai kết quả. Đến thế kỉ 5, Tổ Xung Chi ở Trung Quốc tính đúng bảy chữ số thập phân, một kỉ lục đứng vững khoảng 800 năm.\n\nKí hiệu π thì ra đời muộn hơn nhiều. William Jones dùng nó năm 1706, và Leonhard Euler làm cho nó trở nên quen thuộc.\n\nSẽ không ai viết được chữ số cuối cùng của số pi, vì làm gì có chữ số cuối cùng. Vào những năm 1760, Johann Lambert chứng minh rằng số pi không thể là thương của hai số nguyên. Vì thế, phân số 22/7 nổi tiếng chỉ là gần đúng.\n\nKỉ lục hiện nay là 314 nghìn tỉ chữ số, do một máy chủ tính trong gần 110 ngày. Việc ấy để thử sức máy tính là chính, chứ khoa học không cần nhiều đến vậy. Để dẫn đường cho tàu vũ trụ, NASA chỉ cần 15 chữ số thập phân.",
+      "deep_dive": "Vì sao mọi đường tròn lại có chung một con số? Vì tất cả các đường tròn đều đồng dạng với nhau. Phóng to một đường tròn lên mười lần thì chu vi và đường kính đều tăng mười lần, nên thương của chúng không đổi. Với hình vuông cũng vậy, chỉ có điều con số ở đó đơn giản là 4. Còn với đường tròn, con số lại lạ lùng hơn nhiều.\n\nArchimedes đã \"bẫy\" được nó. Ông bắt đầu bằng hai hình lục giác, một hình ở trong và một hình ở ngoài đường tròn, rồi cứ nhân đôi số cạnh cho đến khi được 96 cạnh. Hai chu vi ấy kẹp số pi vào giữa 223/71 và 22/7, tức là giữa 3,1408 và 3,1429. Ở Trung Quốc, Tổ Xung Chi đẩy một ý tưởng tương tự đi xa hơn nhiều và đưa ra phân số 355/113, đúng đến sáu chữ số thập phân.\n\nNhững chứng minh về sau cho thấy số pi kì lạ đến mức nào. Vào những năm 1760, Lambert chứng minh nó là số vô tỉ: không phân số nào bằng đúng số pi, nên phần thập phân của nó dài vô hạn và không tuần hoàn. Năm 1882, Ferdinand von Lindemann chứng minh nó là số siêu việt, nghĩa là nó không phải nghiệm của bất kì phương trình đa thức nào có hệ số nguyên. Nhờ vậy, một câu đố từ thời Hy Lạp cổ đại đã khép lại: chỉ với thước thẳng và compa, không ai dựng được hình vuông có diện tích bằng đúng một hình tròn cho trước.\n\nSố pi còn xuất hiện ở những nơi chẳng thấy hình tròn nào. Nó có mặt trong đường cong hình chuông của môn thống kê, và trong các công thức về sóng và dao động.\n\nBao nhiêu chữ số thì đủ dùng? Với 38 chữ số thập phân, bạn có thể tính chu vi của cả vũ trụ quan sát được mà sai số còn nhỏ hơn một nguyên tử hydrogen. Còn 314 nghìn tỉ chữ số đã biết là để thử sức máy tính.\n\nVẫn còn một câu hỏi đơn giản chưa có lời đáp. Về lâu dài, mười chữ số, và mọi nhóm chữ số, có xuất hiện nhiều như nhau không? Trong những chữ số đã kiểm tra thì có vẻ đúng là như vậy. Nhưng chưa ai chứng minh được."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some people celebrate Pi Day on March 14, because the date can be written 3/14. Many of them eat pie!",
+    "vi": "Nhiều người mừng Ngày số pi vào 14 tháng 3, vì ở Mỹ ngày này được viết là 3/14. Họ thường ăn bánh nướng, vì trong tiếng Anh từ \"pie\" (bánh nướng) đọc giống \"pi\"!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "circumference",
+        "vi": "chu vi"
+      },
+      "meaning": {
+        "en": "The distance all the way around a circle.",
+        "vi": "Độ dài một vòng quanh hình tròn."
+      }
+    },
+    {
+      "term": {
+        "en": "diameter",
+        "vi": "đường kính"
+      },
+      "meaning": {
+        "en": "The distance straight across a circle, through its middle.",
+        "vi": "Độ dài đoạn thẳng đi ngang qua tâm hình tròn, từ mép này sang mép kia."
+      }
+    },
+    {
+      "term": {
+        "en": "digit",
+        "vi": "chữ số"
+      },
+      "meaning": {
+        "en": "One of the ten signs from 0 to 9 that we use to write numbers.",
+        "vi": "Một trong mười kí hiệu từ 0 đến 9 dùng để viết số."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What are the first digits of pi?",
+        "vi": "Số pi bắt đầu bằng những chữ số nào?"
+      },
+      "choices": [
+        {
+          "en": "3.14",
+          "vi": "3,14"
+        },
+        {
+          "en": "1.23",
+          "vi": "1,23"
+        },
+        {
+          "en": "10.5",
+          "vi": "10,5"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Pi starts with 3.14. That is why Pi Day is on March 14.",
+        "vi": "Số pi bắt đầu bằng 3,14. Vì vậy Ngày số pi là 14 tháng 3."
+      }
+    },
+    {
+      "question": {
+        "en": "You measure a coin and a bicycle wheel. For which one is pi bigger?",
+        "vi": "Bạn đo một đồng xu và một bánh xe đạp. Số pi của vật nào lớn hơn?"
+      },
+      "choices": [
+        {
+          "en": "The bicycle wheel",
+          "vi": "Bánh xe đạp"
+        },
+        {
+          "en": "The coin",
+          "vi": "Đồng xu"
+        },
+        {
+          "en": "Neither one",
+          "vi": "Không vật nào"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Pi is the same for every circle, large or small.",
+        "vi": "Mọi hình tròn, dù lớn hay nhỏ, đều có chung một số pi."
+      }
+    }
+  ],
+  "related": [
+    "what-is-the-golden-ratio",
+    "what-is-infinity",
+    "why-manholes-are-round",
+    "the-golden-record-on-voyager"
+  ],
+  "sources": [
+    {
+      "title": "Exploratorium: A Brief History of Pi",
+      "url": "https://www.exploratorium.edu/pi/history-of-pi"
+    },
+    {
+      "title": "Live Science: Why NASA uses only 16 digits of pi",
+      "url": "https://www.livescience.com/physics-mathematics/mathematics/pi-day-2024-why-nasa-uses-only-16-of-the-62-trillion-digits-of-pi-we-know"
+    },
+    {
+      "title": "Scientific American: How Much Pi Do You Need?",
+      "url": "https://www.scientificamerican.com/blog/observations/how-much-pi-do-you-need/"
+    },
+    {
+      "title": "Guinness World Records: Pi-high computing achievement",
+      "url": "https://www.guinnessworldrecords.com/news/commercial/2026/6/pi-high-computing-achievement-technology-companies-calculate-pi-to-340-trillionth-digit"
+    },
+    {
+      "title": "Wikipedia: Pi",
+      "url": "https://en.wikipedia.org/wiki/Pi"
+    }
+  ]
+}

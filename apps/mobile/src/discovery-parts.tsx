@@ -1,51 +1,43 @@
 import { CATEGORY_LABELS } from "@wonderlab/shared";
-import { Pressable, View } from "react-native";
+import { Image, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
 import type { ListedDiscovery } from "./discovery-library.ts";
-import { RADIUS, SPACE } from "./theme.ts";
-import { Button, Card, Emoji, Heading, Txt } from "./ui.tsx";
-import { WonderIcon, openDiscovery } from "./wonder-card.tsx";
+import { PictureCard } from "./picture.tsx";
+import { SPACE } from "./theme.ts";
+import { Button, Card, Emoji, Heading, Mark, Txt } from "./ui.tsx";
+import { useDiscoveryPhoto } from "./use-discoveries.ts";
+import { openDiscovery } from "./wonder-card.tsx";
 
-// A Discovery in a list. The whole card opens it.
-export function DiscoveryCard({ card, saved, testID }: { card: ListedDiscovery; saved: boolean; testID?: string }) {
-  const { locale, theme } = useApp();
+// A Discovery in a list, as a tile when it gets a width. The whole card opens it.
+export function DiscoveryCard({ card, saved, testID, width }: { card: ListedDiscovery; saved: boolean; testID?: string; width?: number | undefined }) {
+  const { locale } = useApp();
   const t = UI[locale];
-  const category = CATEGORY_LABELS[locale][card.category];
   return (
-    <Pressable
+    <PictureCard
       testID={testID ?? `discovery-card-${card.slug}`}
-      accessibilityRole="link"
-      accessibilityLabel={[card.title[locale], card.hook[locale], category, ...(saved ? [t.discoveryOnPhone] : [])].join(". ")}
+      art={<Cover card={card} />}
+      title={card.title[locale]}
+      note={card.hook[locale]}
+      width={width}
+      accessibilityLabel={[card.title[locale], card.hook[locale], CATEGORY_LABELS[locale][card.category], ...(saved ? [t.discoveryOnPhone] : [])].join(". ")}
       onPress={() => openDiscovery(card.slug)}
-      style={({ pressed }) => ({
-        flexDirection: "row",
-        alignItems: "center",
-        gap: SPACE.md,
-        padding: SPACE.md,
-        borderRadius: RADIUS.md,
-        borderWidth: theme.highContrast ? 2 : 1,
-        borderColor: theme.palette.line,
-        backgroundColor: theme.palette.card,
-        transform: [{ scale: pressed ? 0.98 : 1 }],
-      })}
     >
-      <WonderIcon icon={card.icon} world={theme.world(card.color)} />
-      <View style={{ flex: 1, gap: 2 }}>
-        <Txt size={13} tone="muted" bold>
-          {category}
-        </Txt>
-        <Txt size={18} bold>
-          {card.title[locale]}
-        </Txt>
-        <Txt size={15}>{card.hook[locale]}</Txt>
-        {saved ? (
-          <Txt size={13} tone="ok" bold>
-            ✓ {t.discoveryOnPhone}
-          </Txt>
-        ) : null}
-      </View>
-    </Pressable>
+      {saved ? <Mark icon="check" label={t.discoveryOnPhone} /> : null}
+    </PictureCard>
+  );
+}
+
+// Its photo when the phone has it. Its icon on its own color until then, and
+// always when the picture is a drawing that gives the guess away.
+function Cover({ card }: { card: ListedDiscovery }) {
+  const { theme } = useApp();
+  const photo = useDiscoveryPhoto(card.slug);
+  if (photo) return <Image source={{ uri: photo }} resizeMode="cover" resizeMethod="resize" style={{ width: "100%", height: "100%" }} accessible={false} />;
+  return (
+    <View style={{ width: "100%", height: "100%", alignItems: "center", justifyContent: "center", backgroundColor: theme.world(card.color).soft }}>
+      <Emoji size={64}>{card.icon}</Emoji>
+    </View>
   );
 }
 
@@ -64,7 +56,7 @@ export function Unreachable({ testID, title, body, asking = false, onRetry }: { 
         </View>
         {body ? <Txt>{body}</Txt> : null}
       </View>
-      <Button testID={`${testID}-retry`} label={asking ? t.loading : t.retry} disabled={asking} onPress={onRetry} />
+      <Button testID={`${testID}-retry`} icon="again" label={asking ? t.loading : t.retry} disabled={asking} onPress={onRetry} />
     </Card>
   );
 }

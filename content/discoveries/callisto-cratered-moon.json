@@ -1,0 +1,171 @@
+{
+  "slug": "callisto-cratered-moon",
+  "category": "space",
+  "color": "night",
+  "icon": "🌑",
+  "title": {
+    "en": "Callisto, the most cratered moon",
+    "vi": "Callisto, mặt trăng nhiều hố nhất"
+  },
+  "hook": {
+    "en": "Callisto still wears scars from about four billion years ago.",
+    "vi": "Callisto vẫn còn mang những vết sẹo từ khoảng bốn tỉ năm trước."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Jupiter's moon Callisto, a dark brown ball covered all over with bright white spots left by impacts, seen by the Galileo spacecraft",
+      "vi": "Callisto, mặt trăng của Sao Mộc, quả cầu nâu sẫm lấm tấm khắp nơi những đốm trắng do va chạm để lại, tàu Galileo chụp"
+    },
+    "credit": "NASA/JPL/DLR",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA03456"
+  },
+  "guess": {
+    "question": {
+      "en": "Callisto has more craters packed together than any other world we know. Why?",
+      "vi": "Callisto có hố va chạm dày đặc hơn mọi nơi khác mà ta biết. Vì sao?"
+    },
+    "choices": [
+      {
+        "en": "Its ground is as soft as mud",
+        "vi": "Vì mặt đất ở đó mềm như bùn"
+      },
+      {
+        "en": "Giant moles keep digging new ones every night",
+        "vi": "Vì có đàn chuột chũi khổng lồ đêm nào cũng đào"
+      },
+      {
+        "en": "Nothing there has rubbed the old ones out",
+        "vi": "Vì chẳng có gì xóa đi những hố cũ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Rocks have hit all the worlds near it too. But Callisto has no lava, rain or moving ground to cover its craters, so they stay.",
+      "vi": "Đá vũ trụ cũng rơi xuống các thiên thể khác. Nhưng Callisto không có dung nham, mưa hay mặt đất dịch chuyển để che đi, nên hố cứ còn mãi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Callisto is one of Jupiter's big moons. It is almost as large as the planet Mercury. And it is covered in holes!\n\nSpace rocks crashed into it and made the holes, called craters. Other worlds were hit as well. But on Earth, rain and wind slowly rub craters away. On Callisto there is no rain and no lava. So the craters stay and stay.\n\nThe ground there is very, very old. It is about four billion years old!",
+      "explorer": "Some worlds hide their age. Earth keeps remaking its face with volcanoes, rivers and moving plates. Callisto, a big moon of Jupiter, has hardly changed in about four billion years.\n\nRocks and comets have struck it again and again, and nearly every blow left a crater. By now there is so little free space that when a new crater forms, it usually wipes out part of an older one. Scientists call it the most heavily cratered surface in the solar system.\n\nFrom far away, Callisto looks dark with white sprinkles. The white is probably water ice on the high rims of the craters, while dark dust has gathered below.\n\nThe largest scar is called Valhalla. Around a bright center, rings spread out like ripples from a stone dropped in a pond. From one side to the other they stretch over 3,600 kilometers, more than twice the length of Vietnam.",
+      "adult": "Jupiter's four great moons are like brothers and sisters with very different lives. Io boils with volcanoes, Europa has a smooth young skin of ice, Ganymede is grooved. Callisto, the one farthest out, simply sat there and took the hits.\n\nDistance is part of the reason. The inner three tug on each other in a regular rhythm, which lets Jupiter's gravity keep flexing and warming them. Callisto circles 1.9 million kilometers from the planet and does not share in that dance. With little extra heat, it never grew volcanoes that could bury its past. Its surface, around four billion years old, is packed with craters from edge to edge.\n\nFor a long time that made it seem dull. Then, in the 1990s, the Galileo spacecraft measured odd changes in the magnetic field nearby, of the sort that salty water might cause. There was a catch, since a layer of electrically charged gas around Callisto could imitate the same signal.\n\nIn 2025, researchers led by Corey Cochrane went back over all eight close flybys. The gas alone, they found, could not explain the measurements, but gas together with a hidden ocean could. It is a strong hint and still not proof. Even the \"boring\" moon may have a sea inside.",
+      "deep_dive": "A crowded surface is a kind of clock. When craters cover so much ground that each new one destroys an old one, counting them no longer tells you more than a minimum age. Callisto is close to that limit. Its surface dates from about four billion years ago, when leftover debris was still raining down on the young planets and moons.\n\nBut not everything there stands still. Close-up pictures show fewer small craters than expected, and many places have little icy knobs surrounded by dark, smooth dust. A likely explanation is that ice turns slowly into gas in the weak sunlight. Rims crumble, dust slides down and collects, and small pits fade. The details of this process are not settled.\n\nThe largest impacts reveal something about the inside. Valhalla has a bright central area hundreds of kilometers wide and rings reaching some 1,800 kilometers from the middle. Such rings may form when a stiff crust cracks above a softer or liquid layer. Elsewhere, craters sit in straight chains, probably punched by comets that Jupiter's gravity had torn into a string of pieces.\n\nHow well is Callisto sorted into layers? Its gravity has often been read as a sign that rock and ice never fully separated, which would mean it stayed cool from the start. That reading depends on assumptions that some researchers question.\n\nThe ocean is a matter of probability as well. According to the 2025 analysis, it would be at least tens of kilometers deep, under ice that could be tens or even hundreds of kilometers thick. Europe's Juice and NASA's Europa Clipper, both already in space, are due to make new measurements in the 2030s. And because Callisto lies outside Jupiter's harshest radiation, it has long been discussed as a place where human explorers might one day set up a base."
+    },
+    "vi": {
+      "kids": "Callisto là một trong những mặt trăng lớn của Sao Mộc. Nó to gần bằng Sao Thủy. Và khắp mình nó toàn là hố!\n\nĐá từ vũ trụ đâm xuống tạo thành hố, gọi là hố va chạm. Những nơi khác cũng bị đâm như vậy. Nhưng ở Trái Đất, mưa gió bào mòn hố dần dần. Trên Callisto không có mưa, cũng chẳng có dung nham. Thế nên hố cứ còn mãi, còn mãi.\n\nMặt đất ở đó già lắm. Nó khoảng bốn tỉ năm tuổi rồi!",
+      "explorer": "Có những thiên thể giấu tuổi rất giỏi. Trái Đất liên tục thay da đổi thịt nhờ núi lửa, sông ngòi và các mảng vỏ dịch chuyển. Còn Callisto, một mặt trăng lớn của Sao Mộc, gần như không đổi thay suốt khoảng bốn tỉ năm.\n\nĐá và sao chổi đâm vào nó hết lần này đến lần khác, và gần như cú nào cũng để lại một cái hố. Đến nay, chỗ trống còn ít đến nỗi mỗi khi có hố mới thì thường một phần hố cũ bị xóa mất. Các nhà khoa học gọi đây là bề mặt chi chít hố va chạm nhất Hệ Mặt Trời.\n\nNhìn từ xa, Callisto tối màu, lấm tấm trắng như rắc đường. Phần trắng có lẽ là băng nước trên các gờ cao của miệng hố, còn bụi sẫm màu thì dồn xuống chỗ thấp.\n\nVết sẹo lớn nhất tên là Valhalla. Quanh một vùng sáng ở giữa, những vòng tròn lan ra như sóng nước khi ta thả hòn đá xuống ao. Từ bên này sang bên kia dài hơn 3.600 kilômét, gấp hơn hai lần chiều dài Việt Nam.",
+      "adult": "Bốn mặt trăng lớn của Sao Mộc giống như bốn anh chị em có số phận khác hẳn nhau. Io sôi sục núi lửa, Europa có lớp băng trẻ và nhẵn, Ganymede thì đầy rãnh. Còn Callisto ở ngoài cùng cứ nằm yên mà hứng đòn.\n\nMột phần lý do là khoảng cách. Ba mặt trăng phía trong kéo nhau theo nhịp đều đặn, nhờ đó lực hấp dẫn của Sao Mộc cứ uốn nắn và sưởi ấm chúng. Callisto cách hành tinh 1,9 triệu kilômét và không tham gia vào điệu nhảy ấy. Ít được sưởi thêm, nó không có núi lửa để chôn vùi quá khứ. Bề mặt khoảng bốn tỉ năm tuổi của nó kín đặc hố va chạm từ đầu này tới đầu kia.\n\nVì vậy, suốt một thời gian dài người ta thấy nó tẻ nhạt. Rồi đến thập niên 1990, tàu Galileo đo được những thay đổi lạ của từ trường ở gần đó, kiểu thay đổi mà nước mặn có thể gây ra. Nhưng có một điều rắc rối: lớp khí mang điện bao quanh Callisto cũng có thể tạo ra tín hiệu giống hệt.\n\nNăm 2025, nhóm của Corey Cochrane phân tích lại toàn bộ tám lần bay sát. Họ thấy riêng lớp khí thì không giải thích nổi số liệu, nhưng lớp khí cộng với một đại dương ẩn thì được. Đó là một gợi ý mạnh, tuy chưa phải bằng chứng chắc chắn. Ngay cả mặt trăng \"tẻ nhạt\" cũng có thể giấu một vùng biển bên trong.",
+      "deep_dive": "Một bề mặt chật kín hố cũng là một loại đồng hồ. Khi hố phủ dày đến mức mỗi hố mới lại phá mất một hố cũ, việc đếm hố chỉ còn cho biết tuổi tối thiểu. Callisto đã gần tới giới hạn đó. Bề mặt của nó có từ khoảng bốn tỉ năm trước, khi những mảnh vụn còn sót lại vẫn trút như mưa xuống các hành tinh và mặt trăng còn trẻ.\n\nThế nhưng không phải mọi thứ ở đó đều đứng yên. Ảnh chụp cận cảnh cho thấy số hố nhỏ ít hơn dự đoán, và nhiều nơi có những gò băng nhỏ nổi lên giữa lớp bụi sẫm, phẳng mịn. Một cách giải thích hợp lý là băng chuyển thẳng thành khí, rất chậm, dưới ánh nắng yếu ớt. Gờ miệng hố vỡ vụn, bụi trượt xuống rồi tích lại, và những hố nhỏ mờ dần. Chi tiết của quá trình này vẫn chưa được làm rõ.\n\nNhững cú va lớn nhất lại hé lộ đôi điều về bên trong. Valhalla có vùng sáng ở giữa rộng hàng trăm kilômét, và các vòng tròn vươn xa tới chừng 1.800 kilômét tính từ tâm. Các vòng như thế có thể hình thành khi lớp vỏ cứng nứt ra bên trên một lớp mềm hơn hoặc lỏng. Ở chỗ khác, các hố xếp thành hàng thẳng, có lẽ do những sao chổi bị lực hấp dẫn của Sao Mộc xé thành một chuỗi mảnh vụn.\n\nBên trong Callisto đã phân lớp đến đâu? Dữ liệu lực hấp dẫn thường được hiểu là đá và băng chưa bao giờ tách hẳn khỏi nhau, nghĩa là nó đã lạnh ngay từ đầu. Cách hiểu này dựa trên những giả định mà một số nhà nghiên cứu còn nghi ngờ.\n\nĐại dương ở đây cũng là chuyện xác suất. Theo phân tích năm 2025, nó sâu ít nhất hàng chục kilômét, nằm dưới lớp băng có thể dày hàng chục, thậm chí hàng trăm kilômét. Tàu Juice của châu Âu và Europa Clipper của NASA, cả hai đều đã ở trong không gian, sẽ thực hiện các phép đo mới vào thập niên 2030. Và vì Callisto nằm ngoài vùng bức xạ dữ dội nhất của Sao Mộc, từ lâu người ta đã bàn đến khả năng một ngày nào đó con người lập căn cứ ở đây."
+    }
+  },
+  "didYouKnow": {
+    "en": "Callisto's biggest scar, Valhalla, has rings like ripples in a pond. They stretch more than 3,600 kilometers from side to side!",
+    "vi": "Vết sẹo lớn nhất của Callisto là Valhalla, có những vòng tròn như gợn sóng trên mặt ao, rộng hơn 3.600 kilômét từ bên này sang bên kia!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "crater",
+        "vi": "hố va chạm"
+      },
+      "meaning": {
+        "en": "A bowl-shaped hole made when a space rock hits the ground.",
+        "vi": "Hố hình lòng chảo do đá vũ trụ đâm xuống mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "surface",
+        "vi": "bề mặt"
+      },
+      "meaning": {
+        "en": "The outside or top layer of something.",
+        "vi": "Lớp ngoài cùng của một vật."
+      }
+    },
+    {
+      "term": {
+        "en": "comet",
+        "vi": "sao chổi"
+      },
+      "meaning": {
+        "en": "A lump of ice and dust that travels around the Sun.",
+        "vi": "Khối băng và bụi bay quanh Mặt Trời."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "About how old is the ground on Callisto?",
+        "vi": "Mặt đất trên Callisto khoảng bao nhiêu tuổi?"
+      },
+      "choices": [
+        {
+          "en": "Four billion years",
+          "vi": "Bốn tỉ năm"
+        },
+        {
+          "en": "Four thousand years",
+          "vi": "Bốn nghìn năm"
+        },
+        {
+          "en": "Four hundred years",
+          "vi": "Bốn trăm năm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It has kept its craters since the early days of the solar system.",
+        "vi": "Nó giữ nguyên các hố va chạm từ thuở đầu của Hệ Mặt Trời."
+      }
+    },
+    {
+      "question": {
+        "en": "What does Valhalla, the biggest scar on Callisto, look like?",
+        "vi": "Valhalla, vết sẹo lớn nhất trên Callisto, trông như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "A long, straight line",
+          "vi": "Một đường thẳng dài"
+        },
+        {
+          "en": "Rings, like ripples in a pond",
+          "vi": "Những vòng tròn như gợn sóng trên ao"
+        },
+        {
+          "en": "A tall mountain, pointed like a spear",
+          "vi": "Một ngọn núi cao nhọn hoắt như mũi giáo"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A huge impact cracked the icy ground in circles around the place where it struck.",
+        "vi": "Một cú va cực lớn làm nền băng nứt thành từng vòng quanh chỗ bị đâm."
+      }
+    }
+  ],
+  "related": [
+    "ganymede-biggest-moon",
+    "io-volcano-moon",
+    "the-hidden-ocean-of-europa",
+    "jupiter-protects-or-pelts-earth"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Callisto facts",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "title": "Eos: Callisto is very likely an ocean world (2025)",
+      "url": "https://eos.org/research-spotlights/jupiters-moon-callisto-is-very-likely-an-ocean-world"
+    },
+    {
+      "title": "Wikipedia: Callisto (moon)",
+      "url": "https://en.wikipedia.org/wiki/Callisto_(moon)"
+    }
+  ]
+}

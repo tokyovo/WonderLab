@@ -8,7 +8,7 @@ export const howMountainsGrow = defineWonder({
   hook: t("One tiny millimeter a year. How high can a mountain get?", "Mỗi năm chỉ một milimét bé xíu. Núi có thể cao đến đâu?"),
   guess: {
     question: t("Shells of sea animals are found in rock near the top of Mount Everest. Why?", "Gần đỉnh Everest, trong đá có vỏ của sinh vật biển. Vì sao?"),
-    choices: [t("Climbers left them there", "Người leo núi để lại"), t("Birds carried them up", "Chim tha lên"), t("That rock was once under the sea", "Đá đó từng nằm dưới biển")],
+    choices: [t("Climbers left them there", "Người leo núi để lại"), t("Birds carried them up there for lunch", "Chim tha lên đó ăn trưa"), t("That rock was once under the sea", "Đá đó từng nằm dưới biển")],
     correct: 2,
     why: t("The rock formed on a sea floor. Then two lands pushed together and lifted it to the sky.", "Đá ấy hình thành dưới đáy biển. Rồi hai mảng đất liền ép vào nhau, nâng nó lên tận trời."),
   },

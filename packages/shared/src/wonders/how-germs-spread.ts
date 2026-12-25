@@ -62,7 +62,7 @@ export const howGermsSpread = defineWonder({
     },
     {
       question: t("Everyone in class has clean hands. Why wipe the door handle too?", "Cả lớp đã rửa tay sạch. Sao vẫn nên lau tay nắm cửa?"),
-      choices: [t("To make it shine", "Để nó sáng bóng"), t("Germs grow legs on metal", "Vi trùng mọc chân trên kim loại"), t("Germs may be waiting there for a ride", "Vi trùng có thể đang chờ đi nhờ ở đó")],
+      choices: [t("To make it shine", "Để nó sáng bóng"), t("Germs grow legs on metal and run away", "Vi trùng mọc chân trên kim loại rồi chạy mất"), t("Germs may be waiting there for a ride", "Vi trùng có thể đang chờ đi nhờ ở đó")],
       correct: 2,
       why: t("Some germs last for hours or days on things. A clean hand can pick them up again.", "Một số vi trùng tồn tại hàng giờ, hàng ngày trên đồ vật. Bàn tay sạch chạm vào lại dính."),
     },

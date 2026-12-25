@@ -1,0 +1,191 @@
+{
+  "slug": "how-coral-reefs-grow",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🪸",
+  "title": {
+    "en": "Cities Built by Tiny Animals",
+    "vi": "Thành phố do những con vật tí hon xây"
+  },
+  "hook": {
+    "en": "Coral looks like stone and branches like a tree. What is it really?",
+    "vi": "San hô cứng như đá, xòe nhánh như cây. Thật ra nó là gì?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Small blue-green fish swim over wide, bumpy mounds and short branches of coral on a sunny reef near Guam.",
+      "vi": "Đàn cá nhỏ màu xanh lam lục bơi trên những khối san hô to, sần sùi và những nhánh san hô ngắn, ở một rạn san hô đầy nắng gần đảo Guam."
+    },
+    "credit": "Curt Storlazzi, U.S. Geological Survey",
+    "license": "Public domain",
+    "sourceUrl": "https://www.usgs.gov/media/images/healthy-coral-reef-tumon-bay-marine-preserve"
+  },
+  "guess": {
+    "question": {
+      "en": "You swim past a big, round, bumpy coral. What are you looking at?",
+      "vi": "Bạn bơi ngang qua một khối san hô tròn, to và sần sùi. Bạn đang nhìn thấy gì?"
+    },
+    "choices": [
+      {
+        "en": "A rock with moss on it",
+        "vi": "Một tảng đá phủ rêu"
+      },
+      {
+        "en": "Thousands of tiny animals",
+        "vi": "Hàng nghìn con vật tí hon"
+      },
+      {
+        "en": "A plant that grows under water",
+        "vi": "Một loài cây mọc dưới nước"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Each little bump can be an animal called a polyp. Together they cover the stone that they have built.",
+      "vi": "Mỗi nốt sần có thể là một con vật gọi là polip. Chúng cùng nhau phủ kín khối đá do chính chúng xây nên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Coral is alive! It is made of tiny animals called polyps. Many are smaller than a grain of rice. Each one has a soft body, a mouth and a ring of little arms.\n\nIn hard corals, each polyp builds a stone cup under itself. It sits in the cup and stays safe. Then it builds more stone below and moves up.\n\nNew polyps grow on top of old stone. After thousands of years, there is a whole reef, and fish have a home.",
+      "explorer": "A coral begins life as a tiny swimmer. It drifts in the sea, finds a hard place and holds on. There it turns into a polyp, a soft animal with a mouth and a ring of tentacles. Then it copies itself, again and again, until thousands of polyps live side by side.\n\nUnder its body, each polyp makes limestone from things dissolved in seawater. The living part of a big coral is only a thin skin. Most of the rest is stone that it made earlier.\n\nPolyps have helpers. Very small algae live inside them and make food from sunlight. They share most of it, and they give many corals a brown or green color. This is why reefs like clear, shallow, sunny water.\n\nReefs are slow builders. A big round coral may grow only 1 or 2 centimeters in a year. Branching corals can add up to 10.",
+      "adult": "A coral reef is both a living community and a pile of old homes. Stony corals lay down calcium carbonate, the material of limestone and eggshells. When a colony dies, others settle on its skeleton. Broken pieces and sand fill the gaps, and hard, crusty algae help bind the whole thing together.\n\nThe builders run on sunlight. Algae in the coral's tissue pass on as much as 90 percent of the food they make. In return, they get shelter, carbon dioxide and nutrients from the coral. This tight recycling lets reefs flourish in tropical water that is otherwise poor in food.\n\nGrowth is slow. Massive corals add about 0.3 to 2 centimeters a year, and branching ones up to 10. A reef may need up to 10,000 years to form.\n\nThe partnership is also a weak point. When the water stays too warm, corals lose their algae and turn white. This is called bleaching. A bleached coral is not dead, and it can recover if the stress ends soon. If it does not, the coral may starve.\n\nThat matters far beyond the coral. Shallow reefs cover less than 0.1 percent of the ocean, yet they are thought to give a home to at least a quarter of all sea species.",
+      "deep_dive": "The construction site is a very thin space between the coral's lowest layer of cells and the skeleton below. The cells control the liquid there. They bring in calcium and dissolved carbon and move acid out, so the pH rises above that of the surrounding sea. Under these conditions, calcium carbonate crystallizes easily as a mineral called aragonite. Studies suggest that the coral may first make tiny, unordered grains inside its cells and then release them.\n\nSunlight speeds up the work, because the algae supply energy and carbon. The details are still unclear, and researchers say so openly: many models of coral growth treat parts of the animal as a black box.\n\nOver long times, the sea level and the sea floor shape the reef. Charles Darwin suggested how a ring-shaped atoll can form. Corals first grow along the shore of a volcanic island. The island slowly sinks, while the corals keep building upward, toward the light. In the end, the island is gone and only the ring is left. Later studies supported the idea. The process may take up to 30 million years.\n\nThe Great Barrier Reef has a different story. About 20,000 years ago, the sea stood some 120 meters lower, and the area was a coastal plain with hills. As the ice age ended and the water rose, corals spread over the drowned land. The living structure is thought to be 6,000 to 8,000 years old.\n\nWhat will happen as the ocean takes up more carbon dioxide and becomes more acidic? Scientists do not fully agree. Laboratory work shows that acidic water makes it harder for many corals to control their building fluid. A study of large corals on Australian reefs found that they kept their fluid suitable all year, but that heat stress upset the process. On one point the evidence is strong: warming water is already the main cause of bleaching."
+    },
+    "vi": {
+      "kids": "San hô là vật sống đấy! Nó gồm rất nhiều con vật tí hon gọi là polip. Nhiều con còn nhỏ hơn hạt gạo. Mỗi con có thân mềm, một cái miệng và một vòng tay nhỏ xíu.\n\nỞ san hô cứng, mỗi polip tự xây một chiếc cốc đá bên dưới mình. Nó ngồi trong cốc cho an toàn. Rồi nó xây thêm đá ở dưới và nhích dần lên cao.\n\nPolip mới lại mọc trên lớp đá cũ. Sau hàng nghìn năm, cả một rạn san hô hiện ra, và cá có chỗ ở.",
+      "explorer": "San hô bắt đầu cuộc đời bằng việc bơi lội. Ấu trùng bé xíu trôi trong biển, tìm một chỗ cứng rồi bám vào. Ở đó nó biến thành polip, một con vật thân mềm có miệng và một vòng xúc tu. Sau đó nó tự nhân đôi, hết lần này đến lần khác, cho tới khi hàng nghìn polip sống sát bên nhau.\n\nBên dưới cơ thể, mỗi polip tạo ra đá vôi từ những chất hòa tan trong nước biển. Phần sống của một khối san hô lớn chỉ là một lớp da mỏng. Phần còn lại hầu hết là đá do chính nó làm ra từ trước.\n\nPolip có những người giúp việc. Đó là loài tảo cực nhỏ sống ngay trong cơ thể nó và làm ra thức ăn nhờ ánh nắng. Tảo chia sẻ phần lớn thức ăn ấy, và còn làm nhiều loài san hô có màu nâu hoặc xanh lục. Vì vậy, rạn san hô thích vùng nước trong, nông và nhiều nắng.\n\nRạn san hô lớn lên rất chậm. Một khối san hô tròn to có khi mỗi năm chỉ dày thêm 1 đến 2 xentimét. San hô cành có thể dài thêm tới 10 xentimét.",
+      "adult": "Rạn san hô vừa là một cộng đồng đang sống, vừa là một chồng những ngôi nhà cũ. San hô cứng tạo ra canxi cacbonat, chất có trong đá vôi và vỏ trứng. Khi một tập đoàn san hô chết đi, những con khác đến bám trên bộ xương của nó. Mảnh vụn và cát lấp đầy các khe hở, còn những loài tảo cứng dạng vỏ giúp gắn kết tất cả lại.\n\nNhững người thợ xây này sống nhờ ánh nắng. Tảo trong mô san hô chuyển cho nó tới 90 phần trăm lượng thức ăn chúng làm ra. Đổi lại, chúng được che chở và nhận khí carbon dioxide cùng chất dinh dưỡng từ san hô. Vòng tái sử dụng khép kín ấy giúp rạn san hô phát triển mạnh trong vùng biển nhiệt đới vốn nghèo thức ăn.\n\nSan hô lớn chậm. San hô khối mỗi năm chỉ dày thêm khoảng 0,3 đến 2 xentimét, san hô cành thì tới 10 xentimét. Để hình thành một rạn san hô có thể phải mất đến 10.000 năm.\n\nMối cộng sinh ấy cũng là điểm yếu. Khi nước quá ấm trong thời gian dài, san hô mất tảo và chuyển sang màu trắng. Hiện tượng này gọi là tẩy trắng san hô. San hô bị tẩy trắng chưa chết, và có thể hồi phục nếu nước sớm mát lại. Nếu không, nó có thể chết đói.\n\nChuyện này không chỉ ảnh hưởng đến san hô. Các rạn nước nông chiếm chưa đến 0,1 phần trăm diện tích đại dương, nhưng ước tính là nơi trú ngụ của ít nhất một phần tư số loài sinh vật biển.",
+      "deep_dive": "Công trường xây dựng là một khoảng rất mỏng giữa lớp tế bào dưới cùng của san hô và bộ xương bên dưới. Tế bào kiểm soát chất lỏng ở đó. Chúng đưa canxi và carbon hòa tan vào, đồng thời đẩy acid ra, nên độ pH tăng cao hơn nước biển xung quanh. Trong điều kiện ấy, canxi cacbonat dễ kết tinh thành khoáng vật aragonit. Một số nghiên cứu cho thấy có thể san hô tạo ra những hạt nhỏ chưa có trật tự ngay trong tế bào trước, rồi mới đưa ra ngoài.\n\nÁnh nắng làm công việc nhanh hơn, vì tảo cung cấp năng lượng và carbon. Nhưng chi tiết thì chưa rõ. Chính các nhà nghiên cứu thừa nhận rằng nhiều mô hình về sự phát triển của san hô vẫn coi một phần cơ thể con vật này như một chiếc hộp đen.\n\nTrong thời gian rất dài, mực nước biển và đáy biển quyết định hình dạng của rạn. Charles Darwin từng đưa ra lời giải thích vì sao có những đảo san hô hình vành khuyên. Lúc đầu, san hô mọc ven bờ một đảo núi lửa. Đảo từ từ chìm xuống, còn san hô cứ xây cao lên về phía ánh sáng. Cuối cùng đảo biến mất, chỉ còn lại chiếc vành. Những nghiên cứu về sau ủng hộ ý tưởng này. Quá trình đó có thể kéo dài tới 30 triệu năm.\n\nRạn san hô Great Barrier ở Úc thì có câu chuyện khác. Khoảng 20.000 năm trước, mực nước biển thấp hơn ngày nay chừng 120 mét, và nơi này là đồng bằng ven biển có nhiều đồi. Khi kỷ băng hà kết thúc và nước dâng lên, san hô lan dần trên vùng đất bị ngập. Phần cấu trúc đang sống được cho là có tuổi từ 6.000 đến 8.000 năm.\n\nĐiều gì sẽ xảy ra khi đại dương hấp thụ thêm carbon dioxide và trở nên acid hơn? Giới khoa học chưa hoàn toàn thống nhất. Thí nghiệm cho thấy nước có tính acid hơn khiến nhiều loài san hô khó kiểm soát chất lỏng dùng để xây. Một nghiên cứu trên những khối san hô lớn ở Úc lại nhận thấy chúng giữ được chất lỏng ấy ở mức phù hợp quanh năm, nhưng việc này bị rối loạn khi san hô chịu nóng. Có một điều đã rõ: nước biển ấm lên đang là nguyên nhân chính gây tẩy trắng san hô."
+    }
+  },
+  "didYouKnow": {
+    "en": "Tiny algae live inside many corals and share food with them. They give the corals a brown or green color. Bright pink, purple and blue are usually made by the coral itself.",
+    "vi": "Trong nhiều loài san hô có tảo tí hon sinh sống và chia thức ăn cho chúng. Tảo làm san hô có màu nâu hoặc xanh lục. Còn màu hồng, tím, xanh lam rực rỡ thường do chính san hô tạo ra."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "polyp",
+        "vi": "polip"
+      },
+      "meaning": {
+        "en": "A small, soft animal with a mouth and a ring of tentacles. Corals are made of many of them.",
+        "vi": "Con vật nhỏ thân mềm, có miệng và một vòng xúc tu. San hô gồm rất nhiều polip."
+      }
+    },
+    {
+      "term": {
+        "en": "limestone",
+        "vi": "đá vôi"
+      },
+      "meaning": {
+        "en": "A kind of rock. Much of it was made by living things in the sea.",
+        "vi": "Một loại đá. Phần lớn đá vôi do sinh vật biển tạo nên."
+      }
+    },
+    {
+      "term": {
+        "en": "bleaching",
+        "vi": "tẩy trắng san hô"
+      },
+      "meaning": {
+        "en": "When a stressed coral loses its algae and turns white.",
+        "vi": "Hiện tượng san hô bị căng thẳng, mất tảo và chuyển sang màu trắng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Who builds the hard stone of a coral reef?",
+        "vi": "Ai xây nên phần đá cứng của rạn san hô?"
+      },
+      "choices": [
+        {
+          "en": "Big fish, with their teeth",
+          "vi": "Những con cá lớn, bằng răng"
+        },
+        {
+          "en": "Waves, by rolling sand together",
+          "vi": "Sóng biển, bằng cách vo cát lại"
+        },
+        {
+          "en": "Tiny polyps, under their bodies",
+          "vi": "Polip tí hon, ngay dưới thân"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Each polyp makes a stone cup and sits in it. Millions of cups become a reef.",
+        "vi": "Mỗi con polip làm một chiếc cốc đá rồi ngồi trong đó. Hàng triệu chiếc cốc hợp thành rạn san hô."
+      }
+    },
+    {
+      "question": {
+        "en": "What gives many corals their brown or green color?",
+        "vi": "Nhờ đâu nhiều loài san hô có màu nâu hoặc xanh lục?"
+      },
+      "choices": [
+        {
+          "en": "Tiny algae inside them",
+          "vi": "Tảo tí hon bên trong"
+        },
+        {
+          "en": "Paint from sunken ships",
+          "vi": "Sơn từ những con tàu đắm"
+        },
+        {
+          "en": "The blue of the sky",
+          "vi": "Màu xanh của bầu trời"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The algae are colorful, and they also make food for the coral from sunlight.",
+        "vi": "Tảo có màu, và còn dùng ánh nắng làm ra thức ăn cho san hô."
+      }
+    }
+  ],
+  "related": [
+    "why-is-the-ocean-blue",
+    "glowing-oceans",
+    "how-mangroves-live-in-salt-water",
+    "the-deepest-place-on-earth"
+  ],
+  "sources": [
+    {
+      "title": "NOAA: How do coral reefs form?",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral04_reefs.html"
+    },
+    {
+      "title": "NOAA: Zooxanthellae, the algae inside corals",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral02_zooxanthellae.html"
+    },
+    {
+      "title": "Flower Garden Banks National Marine Sanctuary: Coral Basics",
+      "url": "https://flowergarden.noaa.gov/education/coralbasics.html"
+    },
+    {
+      "title": "NOAA: What is coral bleaching?",
+      "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html"
+    },
+    {
+      "title": "U.S. Geological Survey: Coral reef facts",
+      "url": "https://www.usgs.gov/centers/pcmsc/coral-reef-facts?page=1"
+    },
+    {
+      "title": "Frontiers in Marine Science: Proton gradients in coral",
+      "url": "https://www.frontiersin.org/articles/10.3389/fmars.2022.973908/full"
+    },
+    {
+      "title": "Nature Communications: Coral calcifying fluid",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5499203/"
+    },
+    {
+      "title": "Wikipedia: Coral reef",
+      "url": "https://en.wikipedia.org/wiki/Coral_reef"
+    }
+  ]
+}

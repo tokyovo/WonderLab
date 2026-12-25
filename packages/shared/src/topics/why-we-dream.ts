@@ -141,8 +141,8 @@ export const whyWeDream = defineCoreTopic({
         quiz: {
           question: "Điều gì thường gặp trong giấc ngủ REM?",
           choices: [
-            "Não không hoạt động",
-            "Giấc mơ sống động và mắt chuyển động nhanh",
+            "Não tắt hẳn, không hoạt động gì",
+            "Mơ sống động, mắt đảo nhanh",
             "Xương lớn nhanh hơn lúc thức",
           ],
           correctIndex: 1,
@@ -184,7 +184,7 @@ export const whyWeDream = defineCoreTopic({
           question: "Nghiên cứu các ca tổn thương não gợi ý điều gì?",
           choices: [
             "Giấc mơ và giấc ngủ REM luôn là một",
-            "Giấc mơ có thể mất đi dù giấc ngủ REM vẫn tiếp diễn",
+            "Có thể hết mơ dù vẫn còn giấc ngủ REM",
             "Giấc mơ chỉ do mắt tạo ra",
           ],
           correctIndex: 1,

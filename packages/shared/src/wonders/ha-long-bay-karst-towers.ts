@@ -60,7 +60,7 @@ export const haLongBayKarstTowers = defineWonder({
     },
     {
       question: t("If the sea dropped 120 meters again, what would an island become?", "Nếu biển lại hạ xuống 120 mét, một hòn đảo sẽ thành gì?"),
-      choices: [t("A floating rock", "Một tảng đá nổi"), t("A hill you could walk to", "Một ngọn núi có thể đi bộ tới"), t("A coral reef", "Một rạn san hô")],
+      choices: [t("A rock floating in the air", "Một tảng đá lơ lửng giữa trời"), t("A hill you could walk to", "Một ngọn núi có thể đi bộ tới"), t("A coral reef", "Một rạn san hô")],
       correct: 1,
       why: t("The islands are the tops of hills. Take the water away and you see the rest.", "Đảo chính là đỉnh núi. Nước rút đi thì ta thấy phần còn lại."),
     },

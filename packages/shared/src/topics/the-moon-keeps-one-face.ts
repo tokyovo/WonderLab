@@ -30,11 +30,11 @@ export const theMoonKeepsOneFace = defineCoreTopic({
           question: "Why do we see only one face of the Moon from Earth?",
           choices: [
             "The Moon never spins",
-            "The Moon spins once per orbit, so one side stays toward Earth",
+            "It spins once on each trip around us",
             "The far side is always in darkness",
           ],
           correctIndex: 1,
-          explanation: "Tidal locking matches the Moon's rotation period to its orbital period.",
+          explanation: "Tidal locking matches the Moon's spin to its orbit, so the same side always faces Earth.",
         },
       },
       explorer: {
@@ -50,8 +50,8 @@ export const theMoonKeepsOneFace = defineCoreTopic({
         quiz: {
           question: "What is libration?",
           choices: [
-            "The Moon turning inside out",
-            "A slight wobble that reveals a bit more of the lunar surface",
+            "The Moon turning itself inside out",
+            "A slight wobble seen from Earth",
             "The Moon stopping its orbit",
           ],
           correctIndex: 1,
@@ -112,11 +112,11 @@ export const theMoonKeepsOneFace = defineCoreTopic({
           question: "Vì sao từ Trái Đất ta chỉ thấy một mặt của Mặt Trăng?",
           choices: [
             "Mặt Trăng không bao giờ tự quay",
-            "Đi hết một vòng, Mặt Trăng tự quay một vòng, nên một mặt luôn hướng về Trái Đất",
+            "Mỗi vòng quanh ta, nó tự quay một lần",
             "Mặt xa luôn nằm trong bóng tối",
           ],
           correctIndex: 1,
-          explanation: "Do khóa thủy triều, Mặt Trăng tự quay một vòng lâu đúng bằng khi đi một vòng quanh Trái Đất.",
+          explanation: "Do khóa thủy triều, Mặt Trăng tự quay một vòng lâu đúng bằng khi đi một vòng quanh Trái Đất. Vì thế một mặt luôn hướng về ta.",
         },
       },
       explorer: {
@@ -133,11 +133,11 @@ export const theMoonKeepsOneFace = defineCoreTopic({
           question: "Bình động là gì?",
           choices: [
             "Mặt Trăng lộn trái từ trong ra ngoài",
-            "Sự lắc lư nhẹ để lộ thêm một phần bề mặt Mặt Trăng",
+            "Sự lắc lư nhẹ mà ta nhìn thấy",
             "Mặt Trăng ngừng đi quanh Trái Đất",
           ],
           correctIndex: 1,
-          explanation: "Nhìn từ Trái Đất, Mặt Trăng như lắc lư nhẹ, nên ta thấy được hơn một nửa bề mặt của nó một chút.",
+          explanation: "Nhìn từ Trái Đất, Mặt Trăng như lắc lư nhẹ, nên theo thời gian ta thấy được hơn một nửa bề mặt của nó một chút.",
         },
       },
       adult: {

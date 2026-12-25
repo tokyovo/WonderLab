@@ -1,0 +1,179 @@
+{
+  "slug": "why-your-brain-uses-so-much-energy",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🔋",
+  "title": {
+    "en": "Why your brain uses so much energy",
+    "vi": "Vì sao não tốn nhiều năng lượng thế?"
+  },
+  "hook": {
+    "en": "Your brain is hungry all day and all night, even when you are doing nothing.",
+    "vi": "Não đói cả ngày lẫn đêm, ngay cả khi bạn chẳng làm gì."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a small child and a grown-up, facing each other. The brain of the child glows much brighter",
+      "vi": "Hình vẽ một em nhỏ và một người lớn quay mặt vào nhau. Não của em nhỏ phát sáng rực rỡ hơn nhiều"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Whose brain uses the most energy?",
+      "vi": "Não của ai dùng nhiều năng lượng nhất?"
+    },
+    "choices": [
+      {
+        "en": "A five-year-old child",
+        "vi": "Một em bé năm tuổi"
+      },
+      {
+        "en": "A grown-up doing hard math",
+        "vi": "Một người lớn đang giải toán khó"
+      },
+      {
+        "en": "A grown-up who is asleep",
+        "vi": "Một người lớn đang ngủ"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Around age five, a brain burns about twice as much sugar as the brain of a grown-up.",
+      "vi": "Khoảng năm tuổi, não đốt lượng đường gấp khoảng hai lần não người lớn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your brain is small, but it is always hungry. It uses a kind of sugar as food. You get that sugar from what you eat.\n\nA brain works even when you rest. It looks after your breathing and your heartbeat. It keeps watch while you sleep.\n\nDo grown-ups have the hungriest brains? No! A child of about five has a brain that uses twice as much sugar as a grown-up's brain. That child is learning so many new things!",
+      "explorer": "A grown-up's brain makes up only about 2 percent of the body's weight. Yet it takes about 20 percent of the energy. No wonder it needs a steady supply of glucose, the sugar that travels in your blood.\n\nYou might think that hard work, like a math test, makes the brain burn far more. It does not. When scientists compared many studies, they found that a hard task takes only about 5 percent more energy than resting. Your brain is never really switched off. It keeps your body running, sorts memories and guesses what will happen next.\n\nThe hungriest brains belong to young children. Around the age of five, the brain uses about twice as much glucose as it will in a grown-up. At that age, children's bodies grow more slowly than at other times in childhood. Scientists think the brain is taking a big share of the fuel.",
+      "adult": "Gram for gram, the brain is one of the most expensive parts of the body. It has about 2 percent of an adult's weight and uses around 20 percent of the energy, ten times its share.\n\nThe surprise is how little of this depends on what you are thinking about. A review led by the neuroscientist Sharna Jamadar in Australia estimated that focused mental work costs only about 5 percent more than letting your mind wander. The other 95 percent goes to running costs. Even at rest the brain tracks temperature, breathing and heartbeat, replays memories and plans ahead.\n\nThat also puts an end to an old myth. We do not use just 10 percent of our brains. Nearly every part is active over the course of a day, and even quiet parts cost energy.\n\nThe bill is highest in childhood. In 2014, researchers led by Christopher Kuzawa compared scans of brains at different ages. Until then, the peak was thought to be at birth, when the brain is largest compared with the body. Instead it came at around four or five years. By then the brain uses energy at about two thirds of the rate of the whole resting body. Those are also the years when children's bodies grow most slowly. The team thinks that this is no accident: the body puts growing on hold to feed a brain that has a lot to learn.",
+      "deep_dive": "Where does all this energy go? Much of it pays for keeping cells ready. Every nerve cell holds different amounts of sodium and potassium inside and outside its membrane, and pumps must keep restoring the difference. Without that, no signal could start.\n\nAnother cost was found only recently. Nerve endings store their chemical messengers in tiny bubbles called vesicles. In 2021, two researchers at Weill Cornell Medicine showed that full vesicles leak. Protons keep slipping out, so a pump has to keep running even when nothing is being sent. In their experiments, this leak explained up to 44 percent of the energy used by resting nerve endings. A brain has at least hundreds of trillions of vesicles, so a tiny loss in each one adds up. The leak may be the price of speed, since loosely built transporters can refill a vesicle faster.\n\nThis helps explain an old puzzle. In people in a coma, the brain's use of glucose typically falls by only about half.\n\nWith such a high base cost, the brain has had to become thrifty. Nerve cells fire about four times a second on average, far below what they could manage, and many signals arriving at a synapse release no messenger at all. The brain seems to be built to send the most information per unit of energy, not the most information.\n\nSome numbers are still open. The 5 percent for hard thinking comes from one review, and single studies differ, partly because extra work in one area may be balanced by less in another. The childhood peak rests on brain scans that had been made earlier for other purposes. And the link to slow growth, though the timing fits well, is hard to prove."
+    },
+    "vi": {
+      "kids": "Não của bạn nhỏ thôi, nhưng lúc nào cũng đói. Thức ăn của não là một loại đường. Bạn có loại đường ấy nhờ ăn uống.\n\nNão làm việc cả khi bạn nghỉ ngơi. Nó lo cho hơi thở và nhịp tim. Nó canh gác cả lúc bạn ngủ.\n\nCó phải não người lớn đói nhất không? Không đâu! Não của em bé khoảng năm tuổi dùng lượng đường gấp hai lần não người lớn. Em bé ấy đang học biết bao điều mới mà!",
+      "explorer": "Não của người lớn chỉ nặng khoảng 2 phần trăm cơ thể. Vậy mà nó dùng tới khoảng 20 phần trăm năng lượng. Thảo nào não cần được cung cấp đều đặn glucôzơ, loại đường đi theo dòng máu.\n\nCó thể bạn nghĩ rằng khi làm việc khó, như lúc kiểm tra toán, não sẽ đốt nhiều năng lượng hơn hẳn. Không phải vậy. Khi so sánh nhiều nghiên cứu, các nhà khoa học thấy một việc khó chỉ tốn hơn lúc nghỉ khoảng 5 phần trăm. Não chẳng bao giờ thật sự tắt máy. Nó điều khiển cơ thể, sắp xếp ký ức và đoán xem điều gì sắp xảy ra.\n\nBộ não háu ăn nhất là của trẻ nhỏ. Khoảng năm tuổi, não dùng lượng glucôzơ gấp chừng hai lần so với khi đã lớn. Ở tuổi đó, cơ thể trẻ lớn chậm hơn những lúc khác của tuổi thơ. Các nhà khoa học cho rằng não đang lấy một phần lớn nhiên liệu.",
+      "adult": "Tính theo từng gam, não là một trong những bộ phận tốn kém nhất của cơ thể. Nó chiếm khoảng 2 phần trăm cân nặng của người lớn nhưng dùng chừng 20 phần trăm năng lượng, tức là gấp mười lần phần của mình.\n\nĐiều bất ngờ là con số ấy hầu như không phụ thuộc vào việc bạn đang nghĩ gì. Một bài tổng quan do nhà thần kinh học Sharna Jamadar ở Úc đứng đầu ước tính rằng tập trung suy nghĩ chỉ tốn hơn khoảng 5 phần trăm so với khi để đầu óc thảnh thơi. Còn 95 phần trăm là chi phí vận hành. Ngay cả lúc nghỉ, não vẫn theo dõi thân nhiệt, hơi thở, nhịp tim, ôn lại ký ức và tính trước việc sắp tới.\n\nĐiều này cũng xóa bỏ một lời đồn cũ. Không phải chúng ta chỉ dùng 10 phần trăm bộ não. Trong một ngày, gần như mọi vùng não đều có lúc hoạt động, và cả những vùng đang yên ắng cũng tốn năng lượng.\n\n\"Hóa đơn\" của não cao nhất vào thời thơ ấu. Năm 2014, nhóm của Christopher Kuzawa so sánh ảnh chụp não ở nhiều độ tuổi. Trước đó người ta tưởng đỉnh điểm là lúc mới sinh, khi não to nhất so với cơ thể. Hóa ra đỉnh điểm rơi vào khoảng bốn, năm tuổi. Lúc ấy, năng lượng não dùng bằng khoảng hai phần ba mức của cả cơ thể khi nghỉ. Đó cũng là những năm cơ thể trẻ lớn chậm nhất. Theo nhóm nghiên cứu, đây không phải là chuyện tình cờ: cơ thể tạm lớn chậm lại để nuôi một bộ não còn rất nhiều điều phải học.",
+      "deep_dive": "Vậy số năng lượng ấy đi đâu? Một phần lớn dùng để giữ cho tế bào luôn sẵn sàng. Mỗi tế bào thần kinh duy trì lượng natri và kali khác nhau giữa bên trong và bên ngoài màng, và các bơm ion phải liên tục khôi phục sự chênh lệch đó. Nếu không, chẳng tín hiệu nào khởi phát được.\n\nMột khoản chi khác chỉ mới được tìm ra gần đây. Đầu tận cùng của dây thần kinh cất chất dẫn truyền trong những bọng tí hon. Năm 2021, hai nhà nghiên cứu ở trường y Weill Cornell cho thấy các bọng đã đầy vẫn bị rò. Proton cứ lọt ra ngoài, nên một chiếc bơm phải chạy mãi, ngay cả khi không có tin nào được gửi. Trong thí nghiệm của họ, chỗ rò này chiếm tới 44 phần trăm năng lượng mà các đầu tận cùng dùng lúc nghỉ. Não có ít nhất hàng trăm nghìn tỉ bọng như thế, nên mỗi bọng hao một chút cũng thành con số lớn. Có lẽ đây là cái giá của tốc độ: protein vận chuyển \"lỏng tay\" một chút thì nạp lại bọng nhanh hơn.\n\nĐiều này giúp giải thích một câu đố cũ. Ở người hôn mê, lượng glucôzơ não sử dụng thường chỉ giảm khoảng một nửa.\n\nVì chi phí nền cao như vậy, não phải biết tiết kiệm. Trung bình mỗi tế bào thần kinh chỉ phát xung khoảng bốn lần một giây, thấp hơn nhiều so với khả năng của nó, và nhiều tín hiệu đến xináp mà không làm giải phóng chất dẫn truyền nào. Có vẻ não được tạo ra để gửi nhiều thông tin nhất trên mỗi đơn vị năng lượng, chứ không phải để gửi thật nhiều thông tin.\n\nMột số con số vẫn còn để ngỏ. Mức 5 phần trăm khi suy nghĩ căng thẳng đến từ một bài tổng quan, còn các nghiên cứu riêng lẻ cho kết quả khác nhau, một phần có thể vì vùng này làm nhiều hơn thì vùng khác làm ít đi. Đỉnh điểm ở tuổi thơ được tính từ những ảnh chụp não có sẵn, vốn được chụp cho mục đích khác. Còn mối liên hệ với việc lớn chậm, tuy trùng khớp về thời điểm, vẫn rất khó chứng minh."
+    }
+  },
+  "didYouKnow": {
+    "en": "Hard thinking hardly costs extra! One big review found that a difficult task takes only about 5 percent more brain energy than resting.",
+    "vi": "Suy nghĩ căng thẳng hầu như chẳng tốn thêm bao nhiêu! Theo một bài tổng quan lớn, một việc khó chỉ khiến não dùng thêm khoảng 5 phần trăm năng lượng so với lúc nghỉ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "glucose",
+        "vi": "glucôzơ"
+      },
+      "meaning": {
+        "en": "The sugar in your blood. It is the main food of the brain.",
+        "vi": "Loại đường có trong máu, là thức ăn chính của não."
+      }
+    },
+    {
+      "term": {
+        "en": "energy",
+        "vi": "năng lượng"
+      },
+      "meaning": {
+        "en": "What your body needs to move, grow, stay warm and think.",
+        "vi": "Thứ cơ thể cần để vận động, lớn lên, giữ ấm và suy nghĩ."
+      }
+    },
+    {
+      "term": {
+        "en": "percent",
+        "vi": "phần trăm"
+      },
+      "meaning": {
+        "en": "A part out of one hundred.",
+        "vi": "Một phần trong một trăm phần bằng nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does your brain use as food?",
+        "vi": "Não dùng gì làm thức ăn?"
+      },
+      "choices": [
+        {
+          "en": "A pinch of salt",
+          "vi": "Một nhúm muối"
+        },
+        {
+          "en": "Rays of sunlight",
+          "vi": "Những tia nắng"
+        },
+        {
+          "en": "A kind of sugar",
+          "vi": "Một loại đường"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The sugar comes from the food you eat and travels in your blood.",
+        "vi": "Đường ấy có từ thức ăn và đi theo dòng máu."
+      }
+    },
+    {
+      "question": {
+        "en": "What does your brain do while you rest?",
+        "vi": "Khi bạn nghỉ ngơi, não làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It switches off",
+          "vi": "Nó tắt hẳn"
+        },
+        {
+          "en": "It keeps working",
+          "vi": "Nó vẫn làm việc"
+        },
+        {
+          "en": "It shrinks",
+          "vi": "Nó co nhỏ lại"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It looks after your breathing and your heartbeat, even at night.",
+        "vi": "Nó lo cho hơi thở và nhịp tim của bạn, cả vào ban đêm."
+      }
+    }
+  ],
+  "related": [
+    "how-your-brain-talks",
+    "why-we-sleep",
+    "how-memory-works"
+  ],
+  "sources": [
+    {
+      "title": "Northwestern University: A long childhood feeds the hungry human brain",
+      "url": "https://news.northwestern.edu/stories/2014/08/a-long-childhood-feeds-the-hungry-human-brain"
+    },
+    {
+      "title": "Kuzawa and others, PNAS 2014: Metabolic costs of human brain development",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4246958/"
+    },
+    {
+      "title": "Weill Cornell Medicine: Why neurons consume so much fuel even at rest",
+      "url": "https://news.weill.cornell.edu/node/4882"
+    },
+    {
+      "title": "Quanta Magazine: How much energy does it take to think?",
+      "url": "https://www.quantamagazine.org/how-much-energy-does-it-take-to-think-20250604/"
+    },
+    {
+      "title": "Wikipedia: Human brain",
+      "url": "https://en.wikipedia.org/wiki/Human_brain"
+    },
+    {
+      "title": "Wikipedia: Ten-percent-of-the-brain myth",
+      "url": "https://en.wikipedia.org/wiki/Ten_percent_of_the_brain_myth"
+    }
+  ]
+}

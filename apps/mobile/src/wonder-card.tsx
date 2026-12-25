@@ -1,11 +1,12 @@
-import type { Wonder } from "@wonderlab/shared";
+import { getTopicBySlug, type Wonder } from "@wonderlab/shared";
 import { router } from "expo-router";
-import { Pressable, View } from "react-native";
+import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
+import { PictureCard } from "./picture.tsx";
 import { canOpen, starsWon } from "./progress.ts";
-import { SPACE, type World } from "./theme.ts";
-import { Emoji, PlusBadge, Stars, Title, Txt } from "./ui.tsx";
+import type { World } from "./theme.ts";
+import { Art, Emoji, Stars } from "./ui.tsx";
 
 // Opening takes a moment, and small children tap twice.
 const DOUBLE_TAP_MS = 700;
@@ -50,37 +51,28 @@ export function WonderIcon({ icon, world, size = 64 }: { icon: string; world: Wo
   );
 }
 
-// A wonder in a list. The whole card starts playing.
-export function WonderCard({ wonder, testID }: { wonder: Wonder; testID?: string }) {
-  const { state, locale, theme } = useApp();
+// A wonder in a list, as a tile when it gets a width. The whole card starts playing.
+export function WonderCard({ wonder, testID, width }: { wonder: Wonder; testID?: string; width?: number | undefined }) {
+  const { state, locale } = useApp();
   const t = UI[locale];
-  const world = theme.world(wonder.color);
   const stars = starsWon(state.progress, wonder.slug);
   const locked = !useIsOpen()(wonder.slug);
+  const svg = getTopicBySlug(wonder.slug)?.illustrationSvg;
+  const name = wonder.title[locale];
   const marks = [locked ? t.plusBadge : null, stars ? fill(t.starsLabel, { n: stars }) : null].filter((mark) => mark !== null);
   return (
-    <Pressable
+    <PictureCard
       testID={testID ?? `wonder-card-${wonder.slug}`}
-      accessibilityRole="link"
-      accessibilityLabel={[wonder.title[locale], wonder.hook[locale], ...marks].join(". ")}
+      art={svg ? <Art svg={svg} /> : null}
+      title={name}
+      note={wonder.hook[locale]}
+      mark="play"
+      locked={locked}
+      width={width}
+      accessibilityLabel={[locked ? name : `${t.play}: ${name}`, wonder.hook[locale], ...marks].join(". ")}
       onPress={() => openPlay(wonder.slug)}
-      style={({ pressed }) => ({
-        ...theme.surface,
-        flexDirection: "row",
-        alignItems: "center",
-        gap: SPACE.md,
-        padding: SPACE.md,
-        transform: [{ scale: pressed ? 0.98 : 1 }],
-      })}
     >
-      <WonderIcon icon={wonder.icon} world={world} />
-      <View style={{ flex: 1, gap: 2 }}>
-        <Title size={18}>{wonder.title[locale]}</Title>
-        <Txt size={15} tone="muted">
-          {wonder.hook[locale]}
-        </Txt>
-        {locked ? <PlusBadge /> : <Stars stars={stars} size={16} />}
-      </View>
-    </Pressable>
+      {stars > 0 ? <Stars stars={stars} size={16} /> : null}
+    </PictureCard>
   );
 }

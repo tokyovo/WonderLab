@@ -8,7 +8,7 @@ export const howSmallIsAnAtom = defineWonder({
   hook: t("Shrink past a hair, past a virus, and into a speck of gold.", "Thu nhỏ hơn sợi tóc, hơn cả virus, rồi chui vào một hạt vàng."),
   guess: {
     question: t("You line up gold atoms across one hair. How many fit from side to side?", "Xếp các nguyên tử vàng thành hàng ngang qua một sợi tóc. Cần bao nhiêu?"),
-    choices: [t("About one hundred", "Khoảng một trăm"), t("More than two hundred thousand", "Hơn hai trăm nghìn"), t("About five thousand", "Khoảng năm nghìn")],
+    choices: [t("About one hundred", "Khoảng một trăm"), t("More than two hundred thousand", "Hơn hai trăm nghìn"), t("Five thousand, packed in tight", "Khoảng năm nghìn")],
     correct: 1,
     why: t("A gold atom is about a third of a nanometer wide. A hair is 80,000 nanometers or more.", "Nguyên tử vàng rộng khoảng một phần ba nanômét. Sợi tóc rộng từ 80.000 nanômét trở lên."),
   },

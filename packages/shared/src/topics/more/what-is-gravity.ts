@@ -137,9 +137,9 @@ export const whatIsGravity = defineTopic({
         didYouKnow: "Gravity pulls on light as well. Light shining upward becomes very slightly redder as it climbs away from Earth.",
         quiz: {
           question: "Why do astronauts float on the space station?",
-          choices: ["They and the station are falling around Earth together", "Gravity stops at 100 kilometers", "The Moon cancels Earth's pull"],
+          choices: ["They are falling all the time", "Gravity stops at 100 kilometers", "The Moon cancels out Earth's pull"],
           correctIndex: 0,
-          explanation: "Gravity is still strong there. Everything in the station falls at the same rate, so nothing presses on the floor.",
+          explanation: "Gravity is still strong there. The crew and the station fall around Earth together, at the same rate, so nothing presses on the floor.",
         },
         previewQuestion: "If gravity is still strong in orbit, why does nothing fall to the floor?",
       },

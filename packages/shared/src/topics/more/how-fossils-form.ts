@@ -143,9 +143,9 @@ export const howFossilsForm = defineTopic({
         quiz: {
           question: "What is a cast fossil?",
           choices: [
-            "Minerals or sediment that filled an empty mold",
-            "A bone broken by a rock",
-            "A drawing made by early people",
+            "Minerals that filled an empty mold",
+            "A bone broken by a heavy falling rock",
+            "A drawing of an animal made by early people",
           ],
           correctIndex: 0,
           explanation: "First the shell dissolves and leaves a mold. Then the space fills up and makes a copy.",
@@ -175,9 +175,9 @@ export const howFossilsForm = defineTopic({
         quiz: {
           question: "Why are fossils of jungle animals scarce?",
           choices: [
-            "Jungles are a recent invention",
-            "Their remains seldom get buried quickly",
-            "Jungle animals have no bones",
+            "Jungles only appeared a short time ago",
+            "Their remains rarely get buried fast",
+            "Jungle animals have no bones or teeth",
           ],
           correctIndex: 1,
           explanation: "Without rapid burial, bodies are eaten or decay before they can be preserved.",
@@ -197,12 +197,12 @@ export const howFossilsForm = defineTopic({
         quiz: {
           question: "What does a species' oldest known fossil tell us?",
           choices: [
-            "The exact year the species began",
-            "That nothing similar lived earlier",
-            "The species had appeared by that time, perhaps much earlier",
+            "The exact year when the species first began",
+            "That nothing like it had ever lived earlier",
+            "It was already alive by that time",
           ],
           correctIndex: 2,
-          explanation: "Fossilization is rare, so earlier members may simply not have been preserved or found.",
+          explanation: "Fossilization is rare, so earlier members may simply not have been preserved or found. The species may be much older.",
         },
         previewQuestion: "How can scientists study animals that left almost nothing behind?",
         openQuestions: [
@@ -253,9 +253,9 @@ export const howFossilsForm = defineTopic({
         quiz: {
           question: "Hóa thạch dạng bản đúc là gì?",
           choices: [
-            "Khoáng chất hoặc trầm tích lấp đầy một khuôn rỗng",
-            "Khúc xương bị đá làm gãy",
-            "Hình vẽ của người xưa",
+            "Khoáng chất lấp đầy một khuôn rỗng",
+            "Khúc xương bị tảng đá rơi làm gãy đôi",
+            "Hình vẽ con vật của người thời xưa",
           ],
           correctIndex: 0,
           explanation: "Đầu tiên vỏ sò tan đi, để lại khuôn. Sau đó khoảng trống được lấp đầy và tạo thành bản sao.",
@@ -309,10 +309,10 @@ export const howFossilsForm = defineTopic({
           choices: [
             "Chính xác năm loài ấy ra đời",
             "Trước đó không có sinh vật nào tương tự",
-            "Loài đã có mặt vào lúc đó, có thể còn sớm hơn nhiều",
+            "Lúc đó loài này đã có mặt rồi",
           ],
           correctIndex: 2,
-          explanation: "Hóa thạch rất hiếm, nên những cá thể sớm hơn có thể đơn giản là chưa được bảo tồn hoặc chưa được tìm thấy.",
+          explanation: "Hóa thạch rất hiếm, nên những cá thể sớm hơn có thể đơn giản là chưa được bảo tồn hoặc chưa được tìm thấy. Loài có thể còn cổ hơn nhiều.",
         },
         previewQuestion: "Làm sao nghiên cứu những loài gần như không để lại dấu vết gì?",
         openQuestions: [

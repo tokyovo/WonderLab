@@ -100,24 +100,24 @@ export const whyDidLakeNyosExplode = defineTopic({
     en: {
       question: "Guess first: which lake water can hold the most dissolved gas?",
       choices: [
-        "Water near the surface",
-        "Deep water, squeezed by the weight of the water above",
-        "Both hold exactly the same",
+        "Warm water near the surface",
+        "Deep water under high pressure",
+        "Both can hold exactly the same",
       ],
       correctIndex: 1,
       explanation:
-        "Higher pressure lets water hold more dissolved gas, so the deep layer of Lake Nyos could store huge amounts of carbon dioxide.",
+        "The weight of the water above squeezes the deep layer. Higher pressure lets water hold more dissolved gas, so the bottom of Lake Nyos could store huge amounts of carbon dioxide.",
     },
     vi: {
       question: "Đoán trước: nước ở đâu trong hồ giữ được nhiều khí hòa tan nhất?",
       choices: [
-        "Nước gần mặt hồ",
-        "Nước sâu, bị sức nặng của lớp nước bên trên đè xuống",
+        "Nước ấm ở gần mặt hồ",
+        "Nước sâu, nơi áp suất cao",
         "Cả hai giữ được như nhau",
       ],
       correctIndex: 1,
       explanation:
-        "Áp suất càng cao, nước càng giữ được nhiều khí hòa tan, nên tầng nước sâu của hồ Nyos có thể chứa một lượng khí carbon dioxide khổng lồ.",
+        "Lớp nước bên trên đè nặng xuống tầng nước sâu. Áp suất càng cao, nước càng giữ được nhiều khí hòa tan, nên đáy hồ Nyos có thể chứa một lượng khí carbon dioxide khổng lồ.",
     },
   },
   coReadPrompts: {
@@ -147,10 +147,10 @@ export const whyDidLakeNyosExplode = defineTopic({
           "The pipes in Lake Nyos almost run by themselves. Once water starts flowing up, the bubbling gas keeps pushing it higher, making a fountain without a pump.",
         quiz: {
           question: "What was trapped in the deep water of Lake Nyos?",
-          choices: ["Hot lava", "Lots of tiny fish", "A gas called carbon dioxide"],
+          choices: ["Hot, glowing lava", "Lots of tiny, hungry fish", "A gas, like fizz in soda"],
           correctIndex: 2,
           explanation:
-            "Carbon dioxide from deep underground was dissolved in the bottom water, like the fizz in a closed bottle.",
+            "The gas is called carbon dioxide. It came from deep underground and dissolved in the bottom water, like the fizz in a closed bottle.",
         },
         previewQuestion: "Guess: what could make a calm lake suddenly burst?",
         tryAtHome: {
@@ -183,13 +183,13 @@ export const whyDidLakeNyosExplode = defineTopic({
         quiz: {
           question: "Why did gas stay trapped in the deep water of Lake Nyos for years?",
           choices: [
-            "The deep layer was under high pressure and rarely mixed with the water above",
-            "A lid of ice covered the lake",
-            "Fish swallowed the bubbles",
+            "Deep water rarely mixed upward",
+            "A thick lid of ice covered the lake",
+            "Hungry fish swallowed all the bubbles",
           ],
           correctIndex: 0,
           explanation:
-            "Pressure kept the gas dissolved, and stratification stopped the deep layer from mixing upward and releasing it.",
+            "High pressure kept the gas dissolved, and the layers of the lake hardly mixed, so the deep water could not rise and release it.",
         },
         previewQuestion: "How can a lake store a dangerous amount of gas without anyone seeing it?",
         tryAtHome: {
@@ -225,7 +225,7 @@ export const whyDidLakeNyosExplode = defineTopic({
           choices: [
             "It was pushed by a strong wind from the sea",
             "It was hotter than the surrounding air",
-            "It is denser than air, so it sank and spread along low ground",
+            "It is heavier than the air around it",
           ],
           correctIndex: 2,
           explanation:
@@ -248,12 +248,12 @@ export const whyDidLakeNyosExplode = defineTopic({
           question: "What makes a limnic eruption self-sustaining once it begins?",
           choices: [
             "Heat from lava boils the lake water",
-            "Rising water forms bubbles, becomes lighter, and rises faster, pulling up more gas-rich water",
+            "Bubbles make rising water lighter still",
             "Wind keeps blowing gas out of the surface layer",
           ],
           correctIndex: 1,
           explanation:
-            "Bubbles lower the density of the rising water, which speeds its ascent and lowers the pressure further, a positive feedback.",
+            "Bubbles lower the density of the rising water, so it climbs faster, the pressure drops further, and more gas-rich water is pulled up behind it. That is a positive feedback.",
         },
         previewQuestion: "Why does a small disturbance in a gas-charged lake grow instead of fading away?",
         openQuestions: [
@@ -277,10 +277,10 @@ export const whyDidLakeNyosExplode = defineTopic({
           "Đường ống ở hồ Nyos gần như tự chạy. Chỉ cần nước bắt đầu dâng lên trong ống, bọt khí sủi ra sẽ tiếp tục đẩy nước lên cao, tạo thành vòi phun mà không cần máy bơm.",
         quiz: {
           question: "Thứ gì đã bị nhốt trong tầng nước sâu của hồ Nyos?",
-          choices: ["Dung nham nóng chảy", "Rất nhiều cá nhỏ", "Một loại khí tên là carbon dioxide"],
+          choices: ["Dung nham nóng chảy đỏ rực", "Rất nhiều cá nhỏ đang đói", "Khí, giống ga trong nước ngọt"],
           correctIndex: 2,
           explanation:
-            "Khí carbon dioxide từ sâu dưới lòng đất hòa tan trong tầng nước đáy, giống bọt ga trong chai còn đóng nắp.",
+            "Khí ấy tên là carbon dioxide. Nó đến từ sâu dưới lòng đất và hòa tan trong tầng nước đáy, giống bọt ga trong chai còn đóng nắp.",
         },
         previewQuestion: "Đoán xem: điều gì có thể khiến một cái hồ đang yên ả bỗng bùng lên?",
         tryAtHome: {
@@ -313,13 +313,13 @@ export const whyDidLakeNyosExplode = defineTopic({
         quiz: {
           question: "Vì sao khí bị giữ lại trong tầng nước sâu của hồ Nyos suốt nhiều năm?",
           choices: [
-            "Tầng nước sâu chịu áp suất cao và hiếm khi trộn với lớp nước bên trên",
-            "Một lớp băng phủ kín mặt hồ",
-            "Cá đã nuốt hết bọt khí",
+            "Tầng nước sâu hiếm khi trộn lên trên",
+            "Một lớp băng dày phủ kín mặt hồ",
+            "Đàn cá đói đã nuốt hết bọt khí",
           ],
           correctIndex: 0,
           explanation:
-            "Áp suất giữ cho khí tan trong nước, còn sự phân tầng ngăn tầng đáy trộn lên trên và nhả khí ra.",
+            "Áp suất cao giữ cho khí tan trong nước, còn sự phân tầng ngăn tầng đáy trộn lên trên và nhả khí ra.",
         },
         previewQuestion: "Làm sao một cái hồ có thể tích trữ một lượng khí nguy hiểm mà chẳng ai nhìn thấy?",
         tryAtHome: {
@@ -355,7 +355,7 @@ export const whyDidLakeNyosExplode = defineTopic({
           choices: [
             "Vì bị một cơn gió mạnh từ biển thổi tới",
             "Vì nó nóng hơn không khí xung quanh",
-            "Vì nó đặc hơn không khí nên chìm xuống và lan theo chỗ trũng",
+            "Vì nó nặng hơn không khí xung quanh",
           ],
           correctIndex: 2,
           explanation:
@@ -378,12 +378,12 @@ export const whyDidLakeNyosExplode = defineTopic({
           question: "Điều gì khiến một vụ phun trào hồ tự duy trì sau khi đã bắt đầu?",
           choices: [
             "Sức nóng của dung nham làm nước hồ sôi lên",
-            "Nước dâng lên tạo bọt khí, nhẹ đi và dâng nhanh hơn, kéo theo thêm nước giàu khí",
+            "Bọt khí làm nước dâng càng lúc càng nhẹ",
             "Gió liên tục thổi khí ra khỏi lớp nước mặt",
           ],
           correctIndex: 1,
           explanation:
-            "Bọt khí làm nước đang dâng nhẹ đi, khiến nó lên nhanh hơn và áp suất càng giảm, tạo thành một vòng phản hồi dương.",
+            "Bọt khí làm nước đang dâng nhẹ đi, khiến nó lên nhanh hơn, áp suất càng giảm và kéo theo thêm nước giàu khí. Đó là một vòng phản hồi dương.",
         },
         previewQuestion: "Vì sao một xáo trộn nhỏ trong hồ đầy khí lại lớn dần lên thay vì lắng xuống?",
         openQuestions: [
