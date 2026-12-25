@@ -1,0 +1,180 @@
+{
+  "slug": "how-columbus-misjudged-earth",
+  "category": "history",
+  "color": "ocean",
+  "icon": "🧭",
+  "title": {
+    "en": "How Columbus misjudged Earth",
+    "vi": "Columbus đã tính sai Trái Đất thế nào?"
+  },
+  "hook": {
+    "en": "He did not prove that Earth is round. He got its size badly wrong!",
+    "vi": "Ông không hề chứng minh Trái Đất tròn. Ông còn tính sai bét kích thước của nó!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a small globe with only ocean between Europe and Asia, next to a larger globe where America lies in the way",
+      "vi": "Tranh vẽ: một quả địa cầu nhỏ chỉ có biển giữa châu Âu và châu Á, bên cạnh là quả địa cầu lớn hơn có châu Mỹ nằm chắn ở giữa"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Why did wise people tell Columbus that his plan would fail?",
+      "vi": "Vì sao các học giả bảo Columbus rằng kế hoạch của ông sẽ thất bại?"
+    },
+    "choices": [
+      {
+        "en": "They thought Earth was flat",
+        "vi": "Họ nghĩ Trái Đất phẳng"
+      },
+      {
+        "en": "They feared sea monsters",
+        "vi": "Họ sợ quái vật biển"
+      },
+      {
+        "en": "They knew Asia was too far",
+        "vi": "Họ biết châu Á quá xa"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Scholars already knew that Earth is round. They also knew that it is much bigger than Columbus believed.",
+      "vi": "Giới học giả đã biết Trái Đất tròn. Họ còn biết nó lớn hơn nhiều so với Columbus tưởng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In 1492 Columbus wanted to sail from Spain to Asia. He went west, across the big ocean. He thought it was a short trip.\n\nBut he had made a mistake. Earth is much bigger than he thought! Asia was far, far away.\n\nAfter about five weeks he saw land. It was not Asia. It was islands near America. People already lived there. Today we call them the Taíno.\n\nThe newcomers treated them badly, and many died. But their family lines go on to this day.",
+      "explorer": "Many books used to say that Columbus proved Earth is round. That is not true. Scholars and sailors had known it for ages.\n\nThe real argument was about size. Columbus wanted to reach Asia by sailing west. From old books he took the wrong length for a mile, so his Earth came out a quarter too small. He also believed that Asia stretched much farther toward him than it does.\n\nBy his reckoning, Japan was about 4,400 kilometers from the Canary Islands. In fact it is about 19,600! The experts in Portugal and Spain said so: it was too far for any ship.\n\nThey were right. He was saved only because land lay in between that he knew nothing about. In October 1492 he reached islands in the Caribbean.\n\nThe Taíno lived there. Strangers brought diseases and forced them to work. Within a few decades, most of them had died. Yet they have descendants today.",
+      "adult": "It is one of history's luckiest mistakes, at least for the man who made it.\n\nBy 1492 educated Europeans knew that Earth is a ball. The tale that Columbus had to fight flat-earthers was made popular by the American writer Washington Irving in 1828.\n\nWhat the experts doubted was his arithmetic. Columbus relied on the Persian astronomer al-Farghani, who had given the length of one degree as 56⅔ miles. But al-Farghani meant the long Arabic mile, and Columbus took it for the much shorter Roman one. This shrank Earth by about 25 percent. Then he moved Asia thousands of kilometers closer. The result was an ocean that could be crossed in a few weeks.\n\nNo ship of that time could have carried enough water and food for the true distance. The crews lived because the Americas were in the way.\n\nFor the people there, it was no luck. The Taíno, whom he met first, had villages, fields and large canoes. The Spanish made them work and pay tribute, and smallpox and other new diseases spread. Within a few decades, most had died.\n\nFor a long time they were called extinct. In 2018 the DNA in a thousand-year-old tooth from the Bahamas showed that they have living descendants.",
+      "deep_dive": "How do you lose a quarter of a planet? Columbus managed it by mixing up units, and then by choosing whatever suited him.\n\nMore than 1,700 years earlier, Eratosthenes had worked out Earth's size from shadows and come close to the true value. Columbus preferred the figure of the astronomer al-Farghani, 56⅔ miles to a degree. In long Arabic miles that is quite a good value. In the Roman miles of roughly 1,480 meters that he had in mind, it is far too small. His Earth measured about 30,000 kilometers around instead of 40,000.\n\nThe second error was the width of Asia. Ptolemy had already made Eurasia too wide. Columbus chose even larger figures and added what Marco Polo had said, that Japan lay far off the coast of China. So he arrived at 4,400 kilometers from the Canary Islands to Japan. The true distance is about 19,600.\n\nThe advisers of the Portuguese king turned him down, and so at first did the experts in Spain. Their reasoning was sound. In the end Queen Isabella and King Ferdinand paid for three ships all the same, hoping for a lead in the spice trade.\n\nHe sailed from the Canaries on September 6 and saw land on October 12. To the end of his life he never clearly admitted that it was not Asia. That is why the people there were called \"Indians.\"\n\nThe first to pay for this were the islanders. Forced labor, violence, hunger and above all epidemics killed most of the Taíno within about thirty years. Estimates range from 70 to 90 percent. A few Spaniards protested, such as the monk Antonio de Montesinos in 1511. Many islanders resisted. The study of 2018 found that people in Puerto Rico still carry their heritage. So does our language: hurricane, hammock and canoe are Taíno words."
+    },
+    "vi": {
+      "kids": "Năm 1492, Columbus muốn đi tàu từ Tây Ban Nha sang châu Á. Ông đi về phía tây, vượt đại dương mênh mông. Ông tưởng quãng đường ngắn thôi.\n\nNhưng ông đã nhầm. Trái Đất lớn hơn ông nghĩ nhiều! Châu Á còn ở rất, rất xa.\n\nSau khoảng năm tuần, ông thấy đất liền. Đó không phải châu Á mà là những hòn đảo gần châu Mỹ. Ở đó đã có người sinh sống. Ngày nay ta gọi họ là người Taíno.\n\nNhững người mới đến đối xử tệ với họ, và rất nhiều người đã chết. Nhưng con cháu của họ vẫn còn đến ngày nay.",
+      "explorer": "Ngày trước, nhiều cuốn sách viết rằng Columbus đã chứng minh Trái Đất tròn. Không đúng đâu. Giới học giả và dân đi biển đã biết điều đó từ lâu lắm rồi.\n\nĐiều người ta tranh cãi là kích thước. Columbus muốn đến châu Á bằng cách đi về phía tây. Đọc sách cũ, ông hiểu sai độ dài của một dặm, nên Trái Đất của ông nhỏ mất một phần tư. Ông còn tin rằng châu Á trải dài về phía mình hơn nhiều so với thực tế.\n\nTheo ông tính, từ quần đảo Canary đến Nhật Bản chỉ khoảng 4.400 km. Thật ra là khoảng 19.600 km! Các chuyên gia ở Bồ Đào Nha và Tây Ban Nha đã nói: xa quá, không con tàu nào đi nổi.\n\nHọ nói đúng. Ông thoát nạn chỉ vì ở giữa có một vùng đất mà ông không hề biết. Tháng 10 năm 1492, ông đến các đảo vùng Caribe.\n\nNgười Taíno sống ở đó. Những kẻ lạ mang theo bệnh tật và bắt họ làm việc cực nhọc. Chỉ trong vài chục năm, phần lớn họ đã chết. Dù vậy, đến nay họ vẫn còn con cháu.",
+      "adult": "Đây là một trong những sai lầm may mắn nhất lịch sử, ít ra là với người đã phạm phải nó.\n\nNăm 1492, người có học ở châu Âu đều biết Trái Đất hình cầu. Chuyện Columbus phải đấu lý với những người tin Trái Đất phẳng trở nên phổ biến nhờ nhà văn Mỹ Washington Irving vào năm 1828.\n\nĐiều các chuyên gia nghi ngờ là phép tính của ông. Columbus dựa vào nhà thiên văn Ba Tư al-Farghani, người đã cho rằng một độ dài 56⅔ dặm. Nhưng al-Farghani nói đến dặm Ả Rập, vốn dài, còn Columbus lại hiểu thành dặm La Mã, ngắn hơn nhiều. Thế là Trái Đất bị co lại khoảng 25 phần trăm. Rồi ông lại kéo châu Á gần thêm hàng nghìn kilômét. Kết quả là một đại dương có thể vượt qua trong vài tuần.\n\nKhông con tàu nào thời ấy chở đủ nước và thức ăn cho quãng đường thật. Các thủy thủ sống sót là nhờ châu Mỹ nằm chắn ở giữa.\n\nVới người dân ở đó thì chẳng may mắn chút nào. Người Taíno, những người ông gặp đầu tiên, có làng mạc, ruộng nương và những chiếc xuồng lớn. Người Tây Ban Nha bắt họ làm lụng và nộp cống, còn bệnh đậu mùa và nhiều bệnh mới khác thì lan ra. Chỉ trong vài chục năm, phần lớn họ đã chết.\n\nSuốt một thời gian dài, người ta nói họ đã tuyệt diệt. Năm 2018, ADN trong một chiếc răng nghìn năm tuổi ở Bahamas cho thấy họ vẫn còn con cháu đang sống.",
+      "deep_dive": "Làm sao đánh mất được một phần tư hành tinh? Columbus làm được việc đó nhờ nhầm đơn vị đo, rồi cứ chọn con số nào hợp ý mình.\n\nHơn 1.700 năm trước ông, Eratosthenes đã dùng bóng nắng để tính kích thước Trái Đất và ra kết quả gần đúng. Nhưng Columbus lại thích con số của nhà thiên văn al-Farghani: mỗi độ dài 56⅔ dặm. Nếu tính bằng dặm Ả Rập, vốn dài hơn, thì giá trị ấy khá tốt. Còn tính bằng dặm La Mã như ông nghĩ, mỗi dặm khoảng 1.480 mét, thì quá nhỏ. Trái Đất của ông có chu vi khoảng 30.000 km thay vì 40.000 km.\n\nSai lầm thứ hai là bề rộng của châu Á. Ptolemy vốn đã vẽ lục địa Á-Âu quá rộng. Columbus chọn những con số còn lớn hơn, lại cộng thêm lời Marco Polo rằng Nhật Bản nằm rất xa bờ biển Trung Quốc. Vậy là ông ra được 4.400 km từ quần đảo Canary đến Nhật Bản. Khoảng cách thật là chừng 19.600 km.\n\nCác cố vấn của vua Bồ Đào Nha đã bác bỏ kế hoạch, và lúc đầu giới chuyên gia Tây Ban Nha cũng vậy. Lập luận của họ là đúng. Cuối cùng, nữ hoàng Isabella và vua Ferdinand vẫn chi tiền cho ba con tàu, với hy vọng đi trước trong việc buôn gia vị.\n\nÔng rời quần đảo Canary ngày 6 tháng 9 và thấy đất liền ngày 12 tháng 10. Đến cuối đời, ông chưa bao giờ thừa nhận rõ ràng rằng đó không phải châu Á. Vì thế người dân ở đó bị gọi là “người Ấn” (tiếng Anh là Indians).\n\nNhững người phải trả giá đầu tiên là dân trên đảo. Lao động cưỡng bức, bạo lực, nạn đói và trên hết là dịch bệnh đã cướp đi phần lớn người Taíno trong khoảng ba mươi năm. Các ước tính nằm trong khoảng 70 đến 90 phần trăm. Có một số người Tây Ban Nha lên tiếng phản đối, như tu sĩ Antonio de Montesinos năm 1511. Nhiều người dân đảo đã đứng lên chống lại. Nghiên cứu năm 2018 cho thấy người Puerto Rico ngày nay vẫn mang di sản của họ. Ngôn ngữ cũng vậy: “hurricane” (bão lớn), “hammock” (võng) và “canoe” (xuồng) trong tiếng Anh đều là từ gốc Taíno."
+    }
+  },
+  "didYouKnow": {
+    "en": "The words hurricane, hammock and canoe come from the language of the Taíno.",
+    "vi": "Các từ tiếng Anh “hurricane” (bão lớn), “hammock” (võng) và “canoe” (xuồng) đều đến từ tiếng của người Taíno."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "circumference",
+        "vi": "chu vi"
+      },
+      "meaning": {
+        "en": "The distance all the way around a circle or a ball.",
+        "vi": "Độ dài một vòng quanh hình tròn hoặc quả cầu."
+      }
+    },
+    {
+      "term": {
+        "en": "Taíno",
+        "vi": "người Taíno"
+      },
+      "meaning": {
+        "en": "People who lived on Caribbean islands before Columbus came.",
+        "vi": "Những người sống trên các đảo Caribe từ trước khi Columbus đến."
+      }
+    },
+    {
+      "term": {
+        "en": "descendant",
+        "vi": "con cháu, hậu duệ"
+      },
+      "meaning": {
+        "en": "Someone who comes from a family line of long ago.",
+        "vi": "Người thuộc dòng dõi của những người sống ngày xưa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What mistake did Columbus make about Earth?",
+        "vi": "Columbus đã nhầm điều gì về Trái Đất?"
+      },
+      "choices": [
+        {
+          "en": "He thought it was too small",
+          "vi": "Ông nghĩ nó nhỏ hơn thật"
+        },
+        {
+          "en": "He thought it had no oceans",
+          "vi": "Ông nghĩ nó không có biển"
+        },
+        {
+          "en": "He thought it stood on a turtle",
+          "vi": "Ông nghĩ nó nằm trên lưng rùa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Earth is much bigger than he believed, so Asia was far away.",
+        "vi": "Trái Đất lớn hơn ông tưởng nhiều, nên châu Á ở rất xa."
+      }
+    },
+    {
+      "question": {
+        "en": "Which word comes from the Taíno language?",
+        "vi": "Từ tiếng Anh nào đến từ tiếng Taíno?"
+      },
+      "choices": [
+        {
+          "en": "Pizza",
+          "vi": "Pizza (bánh pizza)"
+        },
+        {
+          "en": "Hammock",
+          "vi": "Hammock (cái võng)"
+        },
+        {
+          "en": "Robot",
+          "vi": "Robot (người máy)"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Hurricane and canoe come from the Taíno too.",
+        "vi": "“Hurricane” và “canoe” cũng đến từ người Taíno."
+      }
+    }
+  ],
+  "related": [
+    "how-magellans-crew-circled-the-world",
+    "how-marco-polo-traveled",
+    "how-maps-got-better",
+    "how-longitude-was-solved"
+  ],
+  "sources": [
+    {
+      "title": "IEEE Spectrum: Columbus's geographical miscalculations",
+      "url": "https://spectrum.ieee.org/columbuss-geographical-miscalculations"
+    },
+    {
+      "title": "University of Cambridge: Ancient genome study and the Taíno (2018)",
+      "url": "https://www.cam.ac.uk/research/news/ancient-genome-study-identifies-traces-of-indigenous-taino-in-present-day-caribbean-populations"
+    },
+    {
+      "title": "National Geographic: DNA of the Taíno found in living people",
+      "url": "https://www.nationalgeographic.com/news/2018/02/taino-caribbean-indigenous-groups-ancient-dna-spd/"
+    },
+    {
+      "title": "EBSCO: Taíno people",
+      "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/taino-people"
+    },
+    {
+      "title": "Wikipedia: Christopher Columbus",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Columbus"
+    },
+    {
+      "title": "Wikipedia: Taíno",
+      "url": "https://en.wikipedia.org/wiki/Ta%C3%ADno"
+    }
+  ]
+}
