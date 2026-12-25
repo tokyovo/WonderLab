@@ -1,0 +1,187 @@
+{
+  "slug": "how-you-smell",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "👃",
+  "title": {
+    "en": "How you smell",
+    "vi": "Bạn ngửi mùi bằng cách nào?"
+  },
+  "hook": {
+    "en": "When you smell an orange, tiny bits of the orange are inside your nose.",
+    "vi": "Khi bạn ngửi mùi cam, những phần tí hon của quả cam đang ở trong mũi bạn."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child smelling an orange. Tiny colored dots float from the orange into the nose and touch cells at the top",
+      "vi": "Hình vẽ một em nhỏ ngửi quả cam. Những chấm màu tí hon bay từ quả cam vào mũi và chạm vào các tế bào ở phía trên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists asked people to follow a chocolate smell across the grass with only their noses. What happened?",
+      "vi": "Các nhà khoa học nhờ người ta lần theo mùi sô cô la trên cỏ, chỉ dùng mũi. Chuyện gì đã xảy ra?"
+    },
+    "choices": [
+      {
+        "en": "Most of them could do it",
+        "vi": "Phần lớn làm được"
+      },
+      {
+        "en": "Nobody could do it",
+        "vi": "Chẳng ai làm được"
+      },
+      {
+        "en": "They all fell asleep",
+        "vi": "Tất cả đều ngủ gật"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Two out of three people reached the end. They zigzagged along the trail just like dogs do.",
+      "vi": "Cứ ba người thì hai người đi được đến cuối. Họ đi ngoằn ngoèo theo dấu mùi, y như chó vẫn làm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Mmm, an orange! How does its smell get into your nose?\n\nTiny bits fly off the orange. They are much too small to see. You breathe them in. High up in your nose there are special cells waiting. When a bit fits, the cell sends a message to your brain. Your brain says: orange!\n\nPeople can smell really well. In a test, grown-ups crawled across the grass and followed a trail of chocolate smell. They could not see it. They used only their noses!",
+      "explorer": "A smell is made of molecules, tiny particles that float in the air. Warm soup lets go of many of them. A cold stone lets go of hardly any, so you smell nothing.\n\nHigh inside your nose is a small patch with millions of smell cells. Each one carries just one type of sensor, called a receptor. People have about 400 types. A molecule fits some receptors and not others. An orange switches on one group, and a rose switches on another. Your brain reads the pattern, a bit like a chord on a piano.\n\nSmells also reach the patch from behind, through your throat. When you chew, the smell of the food rises into your nose. That is why food seems so dull when you have a cold.\n\nCan we keep up with dogs? They beat us at many smells. But in 2006, two out of three volunteers in California managed to follow a chocolate trail through grass with their eyes covered!",
+      "adult": "For more than a hundred years, books said that humans smell badly. The idea goes back to the French surgeon Paul Broca, who noticed in the 19th century that the smell center takes up a small share of our brain. In 2017, the American researcher John McGann went through the evidence and called it a myth. Our olfactory bulb is not small in itself, and it holds about as many nerve cells as that of other mammals. For some smells, people are even more sensitive than dogs or mice.\n\nA dog still has great advantages. The area for smelling in its nose is many times larger, and it sniffs faster. But an experiment in Berkeley shows what we can do. Volunteers with covered eyes and ears crawled through the grass after a string soaked in chocolate scent. Two thirds of 32 people found the way to the end. Four of them trained for a few days and doubled their speed.\n\nThe principle behind smelling was worked out by Linda Buck and Richard Axel, who shared the Nobel Prize in 2004. Each smell cell uses a single type of receptor. A smell activates several types, some strongly and some weakly, and the brain recognizes the combination.\n\nSmell cells are also unusual nerve cells. They sit right at the surface, in contact with the outside air, and wear out. The body replaces them throughout life, something it does with very few other nerve cells.",
+      "deep_dive": "How many different smells can we tell apart? For decades the answer was ten thousand, although nobody had ever measured it. In 2014, a team in New York tested volunteers with mixtures of many scents and calculated a sensational number: at least one trillion. A year later, other researchers took the calculation apart. With the same data and slightly different assumptions, the result could be far smaller or far larger. So the honest answer is that we do not know. The figure of one trillion is still quoted everywhere.\n\nThe wiring is clearer. Buck and Axel found the receptor genes in 1991, first in rodents. Later it turned out that all cells with the same receptor type send their fibers to the same small spots in the olfactory bulb. There, a smell becomes a map of active points. From the bulb, signals go to areas of the brain that also deal with emotion and memory.\n\nIt is much harder to say why a certain molecule smells the way it does. Two molecules can look nearly alike and smell quite different. Only in 2023 did researchers succeed in showing the exact structure of a human smell receptor holding its molecule, a sharp-smelling one that is also found in some cheeses. The receptor grips it in a tiny pocket. Hundreds of other receptors are still waiting for their portrait.\n\nMoreover, no two noses are the same. The receptor genes differ a lot from person to person. A smell that one person finds strong may be weak for a neighbor, or not there at all. When you argue about whether something stinks, you may both be right."
+    },
+    "vi": {
+      "kids": "Ưm, một quả cam! Mùi cam vào mũi bạn bằng cách nào?\n\nNhững phần tí hon từ quả cam bay ra. Chúng nhỏ đến mức mắt không thể thấy. Bạn hít chúng vào. Tít trên cao trong mũi có những tế bào đặc biệt đang chờ. Khi gặp phần vừa khớp, tế bào nhắn tin cho não. Não bạn nói: quả cam!\n\nCon người ngửi giỏi lắm đấy. Trong một thí nghiệm, những người lớn bò trên cỏ và lần theo mùi sô cô la. Họ không nhìn thấy gì. Họ chỉ dùng mũi thôi!",
+      "explorer": "Mùi được tạo nên từ các phân tử, những hạt tí hon bay trong không khí. Bát canh nóng tỏa ra rất nhiều phân tử. Hòn đá lạnh hầu như không tỏa ra hạt nào, nên bạn chẳng ngửi thấy gì.\n\nTít trên cao trong mũi có một mảng nhỏ với hàng triệu tế bào khứu giác. Mỗi tế bào chỉ mang một loại cảm biến, gọi là thụ thể. Con người có khoảng 400 loại. Một phân tử khớp với thụ thể này mà không khớp với thụ thể kia. Quả cam bật một nhóm, bông hồng lại bật một nhóm khác. Não bạn đọc cả mẫu ấy, gần giống như nghe một hợp âm trên đàn piano.\n\nMùi còn đi đến mảng này từ phía sau, qua họng. Khi bạn nhai, mùi thức ăn bay lên mũi. Vì thế khi bị cảm, bạn thấy món gì cũng nhạt nhẽo.\n\nTa có theo kịp chó không? Với nhiều mùi, chó giỏi hơn hẳn. Nhưng năm 2006 ở California, cứ ba người tình nguyện bị bịt mắt thì hai người lần theo được dấu mùi sô cô la trên cỏ!",
+      "adult": "Hơn một trăm năm qua, sách vở vẫn viết rằng con người ngửi kém. Ý tưởng này bắt nguồn từ bác sĩ phẫu thuật người Pháp Paul Broca. Vào thế kỷ 19, ông nhận thấy trung khu khứu giác chỉ chiếm một phần nhỏ trong não người. Năm 2017, nhà nghiên cứu người Mỹ John McGann xem lại các bằng chứng và gọi đó là chuyện hoang đường. Hành khứu của ta tự nó không hề nhỏ, và có số tế bào thần kinh gần bằng các loài thú khác. Với một số mùi, con người thậm chí còn nhạy hơn chó hay chuột.\n\nDù vậy, chó vẫn có lợi thế lớn. Vùng ngửi trong mũi chó rộng hơn ta nhiều lần, và chó đánh hơi nhanh hơn. Nhưng một thí nghiệm ở Berkeley cho thấy ta làm được gì. Những người tình nguyện bị bịt mắt, bịt tai bò trên cỏ, lần theo một sợi dây tẩm mùi sô cô la. Hai phần ba trong số 32 người tìm được đường đến cuối dây. Bốn người trong số họ tập thêm vài ngày và đi nhanh gấp đôi.\n\nNguyên lý của khứu giác do Linda Buck và Richard Axel tìm ra. Hai người cùng nhận giải Nobel năm 2004. Mỗi tế bào khứu giác dùng một loại thụ thể duy nhất. Một mùi kích hoạt nhiều loại, loại mạnh loại yếu, và não nhận ra sự kết hợp đó.\n\nTế bào khứu giác cũng là loại tế bào thần kinh khác thường. Chúng nằm ngay trên bề mặt, tiếp xúc với không khí bên ngoài, nên bị hao mòn. Cơ thể thay mới chúng suốt đời, điều mà nó làm với rất ít tế bào thần kinh khác.",
+      "deep_dive": "Ta phân biệt được bao nhiêu mùi? Suốt nhiều thập kỷ, câu trả lời là mười nghìn, dù chưa ai từng đo. Năm 2014, một nhóm nghiên cứu ở New York cho người tình nguyện ngửi những hỗn hợp nhiều mùi và tính ra một con số gây chấn động: ít nhất một nghìn tỷ. Một năm sau, các nhà nghiên cứu khác mổ xẻ lại phép tính. Với cùng dữ liệu nhưng giả định hơi khác đi, kết quả có thể nhỏ hơn hoặc lớn hơn rất nhiều. Vì vậy, câu trả lời thành thật là ta không biết. Thế mà con số một nghìn tỷ vẫn được nhắc lại khắp nơi.\n\nCách nối dây thì rõ ràng hơn. Buck và Axel tìm ra các gen thụ thể vào năm 1991, ban đầu ở loài gặm nhấm. Về sau, người ta thấy rằng mọi tế bào mang cùng loại thụ thể đều gửi sợi thần kinh đến cùng những điểm nhỏ trong hành khứu. Ở đó, mùi trở thành một bản đồ gồm các điểm hoạt động. Từ hành khứu, tín hiệu đi đến những vùng não vốn cũng lo về cảm xúc và trí nhớ.\n\nKhó hơn nhiều là giải thích vì sao một phân tử lại có mùi như vậy. Hai phân tử có thể trông gần giống hệt nhau mà mùi khác hẳn. Mãi đến năm 2023, các nhà nghiên cứu mới cho thấy được cấu trúc chính xác của một thụ thể mùi ở người đang giữ phân tử của nó, một phân tử có mùi hắc, cũng có trong một số loại phô mai. Thụ thể giữ chặt nó trong một chiếc túi tí hon. Hàng trăm thụ thể khác vẫn đang chờ được chụp chân dung.\n\nHơn nữa, không có hai chiếc mũi nào giống nhau. Các gen thụ thể khác nhau nhiều giữa người này và người kia. Một mùi mà người này thấy nồng thì người bên cạnh có thể thấy nhạt, hoặc chẳng ngửi thấy gì. Khi hai người cãi nhau xem một thứ có hôi không, có thể cả hai đều đúng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Your body makes new smell cells all your life. The old ones wear out, because they touch the air from outside.",
+    "vi": "Cơ thể bạn tạo ra tế bào ngửi mới suốt cả đời. Tế bào cũ bị hao mòn vì chúng tiếp xúc với không khí bên ngoài."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "smell",
+        "vi": "mùi"
+      },
+      "meaning": {
+        "en": "What your nose notices in the air.",
+        "vi": "Thứ mà mũi bạn nhận ra trong không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "One of the tiny living building blocks of your body.",
+        "vi": "Một trong những viên gạch sống tí hon tạo nên cơ thể bạn."
+      }
+    },
+    {
+      "term": {
+        "en": "trail",
+        "vi": "dấu vết"
+      },
+      "meaning": {
+        "en": "A track that someone or something leaves behind.",
+        "vi": "Dấu mà ai đó hoặc vật gì để lại trên đường đi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What flies from an orange into your nose?",
+        "vi": "Thứ gì từ quả cam bay vào mũi bạn?"
+      },
+      "choices": [
+        {
+          "en": "Little flies",
+          "vi": "Những con ruồi nhỏ"
+        },
+        {
+          "en": "Tiny bits of the orange",
+          "vi": "Những phần tí hon của quả cam"
+        },
+        {
+          "en": "Colored light",
+          "vi": "Ánh sáng nhiều màu"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They are too small to see, but cells high up in your nose notice them.",
+        "vi": "Chúng nhỏ đến mức không nhìn thấy được, nhưng các tế bào tít trên cao trong mũi nhận ra chúng."
+      }
+    },
+    {
+      "question": {
+        "en": "How long does your body make new smell cells?",
+        "vi": "Cơ thể bạn tạo tế bào ngửi mới đến khi nào?"
+      },
+      "choices": [
+        {
+          "en": "Only while you are a baby",
+          "vi": "Chỉ khi còn là em bé"
+        },
+        {
+          "en": "Until your first day of school",
+          "vi": "Đến ngày đầu tiên đi học"
+        },
+        {
+          "en": "All your life",
+          "vi": "Suốt cả đời"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Old smell cells wear out, so new ones have to take over.",
+        "vi": "Tế bào ngửi cũ bị hao mòn, nên tế bào mới phải thay thế."
+      }
+    }
+  ],
+  "related": [
+    "why-smells-bring-memories",
+    "how-you-taste-food",
+    "why-noses-run"
+  ],
+  "sources": [
+    {
+      "title": "US National Institute on Deafness and Other Communication Disorders: Smell",
+      "url": "https://www.nidcd.nih.gov/health/smell-disorders"
+    },
+    {
+      "title": "Nobel Prize 2004: Press release",
+      "url": "https://www.nobelprize.org/prizes/medicine/2004/press-release/"
+    },
+    {
+      "title": "McGann, Science 2017: Poor human olfaction is a 19th-century myth",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5512720/"
+    },
+    {
+      "title": "UC Berkeley: Humans can track a scent trail",
+      "url": "https://www.berkeley.edu/news/media/releases/2006/12/18_scents.shtml"
+    },
+    {
+      "title": "Wikipedia: Olfactory receptor neuron",
+      "url": "https://en.wikipedia.org/wiki/Olfactory_receptor_neuron"
+    },
+    {
+      "title": "Gerkin and Castro, eLife 2015: The number is still unknown",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4491703/"
+    },
+    {
+      "title": "Billesbølle and others, Nature 2023: A human odorant receptor",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10580732/"
+    },
+    {
+      "title": "Mainland and others 2014: The missense of smell",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3990440/"
+    }
+  ]
+}
