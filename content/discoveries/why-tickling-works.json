@@ -1,0 +1,175 @@
+{
+  "slug": "why-tickling-works",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🪶",
+  "title": {
+    "en": "Why tickling works",
+    "vi": "Vì sao cù lại buồn cười?"
+  },
+  "hook": {
+    "en": "Tickling makes you laugh, even if you do not like it at all.",
+    "vi": "Bị cù thì bạn cười, kể cả khi bạn chẳng thích chút nào."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of two bare feet under a blanket. A feather touches one foot and wiggling fingers tickle the other",
+      "vi": "Hình vẽ hai bàn chân trần thò ra dưới chăn. Một chiếc lông vũ chạm vào chân này, những ngón tay ngọ nguậy cù chân kia"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Somebody laughs while being tickled. What does that tell you?",
+      "vi": "Ai đó cười khi bị cù. Điều đó cho bạn biết gì?"
+    },
+    "choices": [
+      {
+        "en": "They are surely having fun",
+        "vi": "Người đó chắc chắn đang vui"
+      },
+      {
+        "en": "They heard a good joke",
+        "vi": "Người đó vừa nghe chuyện cười hay"
+      },
+      {
+        "en": "Not much. They may not like it at all",
+        "vi": "Chẳng nhiều. Có thể họ không thích chút nào"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Tickling can force a laugh out of you. So always stop when someone says stop.",
+      "vi": "Cù có thể khiến người ta bật cười dù không muốn. Vì thế, khi ai đó nói dừng lại, hãy dừng ngay."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Tickle, tickle! Fingers wiggle under your arm. You squeal, you wriggle, and you laugh.\n\nWhich places are the most ticklish? For many people it is the armpits, the belly and the soles of the feet.\n\nApes can be tickled, too. Young chimpanzees laugh when somebody tickles them!\n\nBut laughing does not always mean fun. Tickling can make you laugh even when you want it to stop. So here is an important rule: when someone says \"Stop!\", you stop right away.",
+      "explorer": "There are two kinds of tickle, and scientists gave them funny names. A fly walking over your arm causes knismesis. It is light, it itches a little, and it does not make you laugh. Strong wiggling fingers in your armpit cause gargalesis. That is the one that makes you squeal.\n\nFor a study in 2026, researchers asked 448 young people with Chinese, Dutch and Greek backgrounds to color in a body map: where are you ticklish? The maps looked very much alike. Neck, armpits, belly and soles of the feet stood out. These are not the places with the best sense of touch. Your fingertips feel much more, but they are hardly ticklish at all.\n\nSo why there? Charles Darwin had an idea. He thought that places which are rarely touched are more ticklish. The new study found that he was partly right.\n\nNot everyone enjoys it. About a quarter found being tickled unpleasant as children, even though most people laugh.",
+      "adult": "Socrates, Aristotle, Galileo and Darwin all thought about tickling. More than two thousand years later, the brain researcher Konstantina Kilteni listed five simple questions about it that still have no proper answer. Why are some places ticklish and others not? Do we like it? Why can't we do it to ourselves? Why do some people hardly react? And what is it good for?\n\nIt is hard to study. No two people tickle alike, and researchers often failed to separate the light, itchy kind from the kind that makes us laugh.\n\nTicklish places are not simply the most sensitive to touch or pain. And laughter is no proof of enjoyment. In one study, only about a third of 84 people said that they liked being tickled. Another third disliked it, the rest felt neutral. The laugh itself sounds different from a joyful one, and different parts of the brain are involved. It may be closer to a reflex, a bit like tears from cutting onions.\n\nThere are several ideas about the purpose. Tickling could be a way of forming bonds, since it is mostly family and friends who do it. It might be play fighting that teaches children to protect their weak spots. Or it could be a simple alarm that makes us pull away. Each idea explains something, and none explains everything. That is why it is wise to ask first and to stop at the first \"no\".",
+      "deep_dive": "In 2026, Kilteni and her colleague Ziliang Xiong compared five theories with real data. Their 448 volunteers did not only mark where they were ticklish. They also colored maps for touch, pain and pleasure, and for places where they are often touched by others or by themselves. The ticklish map resembled none of the others. If tickling depended on sensitive nerve endings, fingertips and lips should come first. If it depended on thin skin, it should be the eyelids. If it were about protecting weak spots, it should follow the large blood vessels. None of this fitted. Darwin's idea about rarely touched places did best, but it left a lot unexplained as well.\n\nThe study has limits. People reported from memory, all of them were between 18 and 30, and nobody was tickled in the laboratory.\n\nAnimals offer another way in. Great apes laugh when they are tickled, and the similarity in sound suggests that the behavior goes back to a common ancestor. Rats react too. When researchers tickled rats, the animals gave high chirps that people cannot hear, made little jumps, and came back for more. Certain cells in the part of the brain that deals with touch on the trunk fired strongly. When the rats were placed somewhere that frightened them, they chirped less, and the cells became quieter as well.\n\nThat fits with something Darwin suspected: mood matters. A touch that is funny in a safe place, from someone we trust, is not funny from a stranger. Tickling is therefore more than skin and nerves. The brain first decides what the touch means."
+    },
+    "vi": {
+      "kids": "Cù lét nào, cù lét nào! Những ngón tay ngọ nguậy dưới nách bạn. Bạn ré lên, vặn vẹo rồi phá ra cười.\n\nChỗ nào dễ nhột nhất? Với nhiều người, đó là nách, bụng và lòng bàn chân.\n\nVượn cũng biết nhột đấy. Tinh tinh con cười khi có ai cù chúng!\n\nNhưng cười không phải lúc nào cũng là vui. Bị cù, bạn có thể cười ngay cả khi muốn người ta dừng lại. Vậy nên có một quy tắc quan trọng: khi ai đó nói \"Dừng lại!\", bạn dừng ngay.",
+      "explorer": "Có hai kiểu nhột, và các nhà khoa học đặt cho chúng những cái tên ngộ nghĩnh. Một con ruồi bò trên tay bạn gây ra knismesis. Cảm giác này nhẹ, hơi ngứa và không làm bạn cười. Những ngón tay ngọ nguậy mạnh dưới nách gây ra gargalesis. Đó mới là kiểu làm bạn ré lên.\n\nTrong một nghiên cứu năm 2026, các nhà nghiên cứu nhờ 448 người trẻ gốc Trung Quốc, Hà Lan và Hy Lạp tô màu lên bản đồ cơ thể: bạn nhột ở đâu? Các bản đồ rất giống nhau. Cổ, nách, bụng và lòng bàn chân nổi bật nhất. Đây không phải là những nơi có xúc giác tốt nhất. Đầu ngón tay cảm nhận tốt hơn nhiều, nhưng hầu như chẳng nhột chút nào.\n\nThế sao lại là những chỗ đó? Charles Darwin có một ý tưởng. Ông cho rằng nơi nào ít bị chạm vào thì dễ nhột hơn. Nghiên cứu mới cho thấy ông đúng một phần.\n\nKhông phải ai cũng thích bị cù. Khoảng một phần tư số người thấy khó chịu khi bị cù hồi nhỏ, dù phần lớn mọi người đều cười.",
+      "adult": "Socrates, Aristotle, Galileo và Darwin đều từng suy nghĩ về chuyện cù. Hơn hai nghìn năm sau, nhà nghiên cứu não Konstantina Kilteni liệt kê năm câu hỏi đơn giản về nó mà đến nay vẫn chưa có lời đáp thỏa đáng. Vì sao chỗ này nhột còn chỗ kia thì không? Ta có thích bị cù không? Vì sao ta không tự cù mình được? Vì sao có người hầu như không phản ứng? Và nhột để làm gì?\n\nMột lý do là chuyện này khó nghiên cứu. Không có hai người nào cù giống nhau, và các nhà nghiên cứu thường không tách bạch kiểu nhột nhẹ, ngứa ngứa với kiểu nhột làm ta cười.\n\nChỗ nhột không đơn giản là chỗ nhạy nhất với cảm giác chạm hay đau. Và tiếng cười không chứng minh là ta thích. Trong một nghiên cứu, chỉ khoảng một phần ba trong số 84 người nói rằng họ thích bị cù. Một phần ba khác không thích, số còn lại thấy sao cũng được. Bản thân tiếng cười ấy nghe cũng khác tiếng cười vui, và có những phần khác của não tham gia. Có lẽ nó gần với phản xạ hơn, giống như chảy nước mắt khi thái hành.\n\nCó vài ý tưởng về mục đích của nó. Cù có thể là cách gắn bó với nhau, vì phần lớn là người nhà và bạn bè cù nhau. Đó cũng có thể là trò vật lộn giúp trẻ học cách bảo vệ những chỗ yếu. Hoặc chỉ là một hồi chuông báo động khiến ta rụt lại. Ý tưởng nào cũng giải thích được đôi điều, nhưng không ý nào giải thích được tất cả. Vì thế, tốt nhất là hỏi trước và dừng lại ngay khi nghe tiếng \"không\" đầu tiên.",
+      "deep_dive": "Năm 2026, Kilteni cùng đồng nghiệp Ziliang Xiong đem năm giả thuyết ra so với dữ liệu thật. 448 người tham gia không chỉ đánh dấu chỗ mình bị nhột. Họ còn tô các bản đồ về cảm giác chạm, đau, dễ chịu, và về những nơi hay được người khác hoặc chính mình chạm vào. Bản đồ nhột không giống bản đồ nào trong số đó. Nếu nhột phụ thuộc vào các đầu dây thần kinh nhạy cảm thì đầu ngón tay và môi phải đứng đầu. Nếu phụ thuộc vào da mỏng thì phải là mí mắt. Nếu để bảo vệ những chỗ yếu thì nó phải đi theo các mạch máu lớn. Không điều nào trong số này khớp. Ý tưởng của Darwin về những nơi ít bị chạm vào khớp nhất, nhưng cũng để lại nhiều điều chưa giải thích được.\n\nNghiên cứu này có giới hạn. Mọi người kể lại theo trí nhớ, tất cả đều từ 18 đến 30 tuổi, và không ai bị cù trong phòng thí nghiệm.\n\nĐộng vật mở ra một lối khác. Các loài vượn lớn cười khi bị cù, và âm thanh giống nhau gợi ý rằng hành vi này có từ một tổ tiên chung. Chuột cống cũng phản ứng. Khi các nhà nghiên cứu cù những con chuột, chúng phát ra tiếng chíp rất cao mà tai người không nghe được, nhảy cẫng lên và quay lại đòi thêm. Một số tế bào ở vùng não lo về cảm giác chạm trên thân mình hoạt động rất mạnh. Khi chuột bị đặt vào nơi làm chúng sợ, tiếng chíp ít đi và các tế bào ấy cũng im ắng hơn.\n\nĐiều đó khớp với một điều Darwin từng ngờ: tâm trạng rất quan trọng. Một cái chạm vui nhộn ở nơi an toàn, từ người ta tin tưởng, sẽ chẳng buồn cười khi đến từ người lạ. Vậy nên nhột không chỉ là chuyện của da và dây thần kinh. Trước hết, não quyết định xem cái chạm ấy có nghĩa gì."
+    }
+  },
+  "didYouKnow": {
+    "en": "Rats can be tickled! They answer with tiny chirps that are too high for our ears.",
+    "vi": "Chuột cống cũng bị nhột! Chúng đáp lại bằng những tiếng chíp tí hon, cao đến mức tai ta không nghe được."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "to tickle",
+        "vi": "cù"
+      },
+      "meaning": {
+        "en": "To touch someone so that they wriggle and laugh.",
+        "vi": "Chạm vào ai đó khiến họ vặn vẹo và cười."
+      }
+    },
+    {
+      "term": {
+        "en": "armpit",
+        "vi": "nách"
+      },
+      "meaning": {
+        "en": "The hollow place under your arm.",
+        "vi": "Chỗ lõm bên dưới cánh tay."
+      }
+    },
+    {
+      "term": {
+        "en": "sole",
+        "vi": "lòng bàn chân"
+      },
+      "meaning": {
+        "en": "The bottom of your foot.",
+        "vi": "Mặt dưới của bàn chân."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Somebody laughs and says \"Stop!\" What do you do?",
+        "vi": "Ai đó vừa cười vừa nói \"Dừng lại!\" Bạn làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Stop right away",
+          "vi": "Dừng lại ngay"
+        },
+        {
+          "en": "Tickle faster",
+          "vi": "Cù nhanh hơn"
+        },
+        {
+          "en": "Wait until they cry",
+          "vi": "Đợi đến khi người đó khóc"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Laughing does not always mean fun. \"Stop\" always means stop.",
+        "vi": "Cười không phải lúc nào cũng là vui. \"Dừng lại\" luôn có nghĩa là dừng lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What do rats do when they are tickled?",
+        "vi": "Chuột cống làm gì khi bị cù?"
+      },
+      "choices": [
+        {
+          "en": "They fall asleep",
+          "vi": "Chúng ngủ thiếp đi"
+        },
+        {
+          "en": "They chirp too high for us to hear",
+          "vi": "Chúng kêu chíp chíp quá cao, ta không nghe được"
+        },
+        {
+          "en": "They turn blue",
+          "vi": "Chúng đổi sang màu xanh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Scientists need special microphones to notice it.",
+        "vi": "Các nhà khoa học cần loại micrô đặc biệt mới ghi được tiếng đó."
+      }
+    }
+  ],
+  "related": [
+    "why-you-cannot-tickle-yourself",
+    "why-you-laugh",
+    "how-reflexes-work"
+  ],
+  "sources": [
+    {
+      "title": "Kilteni, Science Advances 2025: The enigma of tickle behavior",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12101506/"
+    },
+    {
+      "title": "Xiong and Kilteni, Nature Human Behaviour 2026: Human ticklishness",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781750/"
+    },
+    {
+      "title": "Davila-Ross and Palagi 2022: Laughter and play faces in animals",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9489294/"
+    },
+    {
+      "title": "Ishiyama and Brecht, Science 2016: Ticklishness in rats",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27846607/"
+    },
+    {
+      "title": "Wikipedia: Tickling",
+      "url": "https://en.wikipedia.org/wiki/Tickling"
+    }
+  ]
+}
