@@ -1,0 +1,182 @@
+{
+  "slug": "why-lions-live-in-prides",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🦁",
+  "title": {
+    "en": "Why Lions Live in Prides",
+    "vi": "Vì sao sư tử sống thành đàn?"
+  },
+  "hook": {
+    "en": "Not mainly for hunting! A big family can hold on to the best land.",
+    "vi": "Không hẳn vì săn mồi! Gia đình đông mới giữ được vùng đất tốt nhất."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A group of lionesses and young lions resting close together on green grass",
+      "vi": "Một nhóm sư tử cái và sư tử trẻ nằm nghỉ sát bên nhau trên cỏ xanh"
+    },
+    "credit": "Skjold Søndergaard",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/464534700"
+  },
+  "guess": {
+    "question": {
+      "en": "One lioness chases a warthog. What do the others in the pride often do?",
+      "vi": "Một con sư tử cái đuổi theo lợn bướu. Những con khác trong đàn thường làm gì?"
+    },
+    "choices": [
+      {
+        "en": "They just watch",
+        "vi": "Chỉ ngồi xem"
+      },
+      {
+        "en": "They surround it",
+        "vi": "Bao vây con mồi"
+      },
+      {
+        "en": "They run away",
+        "vi": "Bỏ chạy mất"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "She can manage a warthog alone. The others join in when the prey is big and dangerous.",
+      "vi": "Một mình nó lo được lợn bướu. Những con khác chỉ vào cuộc khi con mồi to và nguy hiểm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Most cats like to live alone. Lions are different! They live in a big family called a pride.\n\nIn a pride, there are mothers, sisters, aunts and lots of cubs. One or a few big males with manes live there too.\n\nWhy do they stick together? A big family can guard a good home. A good home has water, shade and bushes where cubs can hide.\n\nROAR! That means: \"This place is ours!\" You can hear it from eight kilometers away.",
+      "explorer": "Tigers, leopards and house cats go their own way. Lions are the great exception: they live in prides, often with about 15 members.\n\nIs it because they hunt better together? That is what people thought for a long time. Then researchers in the Serengeti, in East Africa, looked closely. When one lioness went after a warthog, the others often just sat and watched! They only helped with big, dangerous animals such as buffalo.\n\nThe researchers found a better reason: land. The best spots are where two rivers meet. There is water, there are bushes to hide the cubs, and prey animals often get stuck there. Everyone wants such a place!\n\nA large pride can win it and keep it. A small one gets pushed out. So lions are a bit like a team that defends its home ground together.",
+      "adult": "What makes one single species of cat so sociable? A team in the Serengeti has been working on this question for decades, and it has thrown out several good ideas along the way.\n\nThe first idea was hunting. But lions cooperate less than many films suggest. They join forces for a buffalo, while an easy catch is left to one of them. In the lean season, a lioness on her own ate just as well as one in a group of five. Groups of two to four actually did worse. So the first steps toward living together can hardly have been about food.\n\nThe second idea was protecting the cubs. Mothers raise their young together, and as a group they can stand up to strange males that would kill the cubs. This really helps. But other cats face the same danger, and they still live alone.\n\nWhat remained was land. On the savanna, the good spots are few and far between, and many lions compete for them. Most valuable are the places where rivers join, with water, cover and prey. Over more than 40 years of records, the size of a pride largely decided how good a territory it could hold.\n\nA pride is therefore not so much a hunting party as a community of owners, passing its land on from mothers to daughters.",
+      "deep_dive": "Can lions count? In a famous experiment, researchers hid a loudspeaker on the savanna and played the roars of strangers. If a single lioness heard one unknown voice, she stayed where she was and called for her companions. If three heard one voice, they went straight toward it. If three voices came from the loudspeaker, three lionesses hesitated, but five set off. The rule seemed to be: go when we are at least two more than they are. Males sometimes went even when they were outnumbered three to one. They usually have only about two years at the head of a pride, so there is more at stake for them.\n\nNot every lioness is equally brave. In similar tests, some always walked in front, while others hung back again and again. The leaders seemed to know exactly who the laggards were, and yet they did not punish them. Why such unequal cooperation lasts is a question that has kept biologists busy ever since.\n\nHow could life in a pride have begun at all? Researchers simulated this on a computer. At first, all the virtual lions lived alone. Then a few of them could inherit the ability to share a territory and leave it to their daughters. This paid off when the landscape had a few very good spots and when both came together: joint defense and inheritance. On an even plain, where every place is as good as the next, there is much less to gain. The model does not prove that it happened this way, but it shows that it could have.\n\nLions are not the same everywhere, either. In the Gir forest in India, males and females mostly live apart and meet to mate. And even in Africa, a pride rarely lies in one heap. It splits into small groups, scatters and finds itself again, often by roaring. The number of animals together on any given day therefore says little about how large the pride really is."
+    },
+    "vi": {
+      "kids": "Phần lớn các loài mèo thích sống một mình. Sư tử thì khác! Chúng sống trong một gia đình lớn gọi là đàn.\n\nTrong đàn có các mẹ, các chị em, các dì và rất nhiều sư tử con. Còn có một hoặc vài con đực to lớn với chiếc bờm oai vệ.\n\nVì sao chúng ở bên nhau? Gia đình đông thì giữ được chỗ ở tốt. Chỗ ở tốt có nước, có bóng mát và có bụi rậm cho sư tử con trốn.\n\nGRÀOOO! Nghĩa là: \"Chỗ này của nhà ta!\" Từ xa tám kilômét vẫn nghe thấy tiếng gầm ấy.",
+      "explorer": "Hổ, báo hoa mai và mèo nhà đều thích đi một mình. Sư tử là ngoại lệ lớn: chúng sống thành đàn, thường khoảng 15 con.\n\nCó phải vì săn chung thì giỏi hơn? Suốt một thời gian dài, người ta nghĩ vậy. Rồi các nhà nghiên cứu ở Serengeti, Đông Phi, quan sát thật kỹ. Khi một con cái đuổi theo lợn bướu, những con khác thường chỉ ngồi xem! Chúng chỉ giúp khi gặp con mồi to và nguy hiểm như trâu rừng.\n\nCác nhà nghiên cứu tìm ra lý do hợp lý hơn: đất đai. Chỗ tốt nhất là nơi hai con sông gặp nhau. Ở đó có nước, có bụi rậm để giấu con, và con mồi hay bị kẹt lại. Ai mà chẳng muốn có một chỗ như vậy!\n\nĐàn đông thì giành được và giữ được. Đàn nhỏ thì bị đẩy đi nơi khác. Vậy sư tử hơi giống một đội bóng cùng nhau bảo vệ sân nhà.",
+      "adult": "Điều gì khiến chỉ một loài mèo lại sống quần tụ đến thế? Một nhóm nghiên cứu ở Serengeti theo đuổi câu hỏi này suốt nhiều thập kỷ, và trên đường đi đã phải gạt bỏ vài ý tưởng nghe rất hay.\n\nÝ tưởng đầu tiên là săn mồi. Nhưng sư tử hợp sức ít hơn nhiều bộ phim khiến ta tưởng. Chúng cùng ra tay khi gặp trâu rừng, còn con mồi dễ bắt thì để một con lo. Vào mùa khan hiếm, sư tử cái đi một mình ăn cũng đủ như khi ở trong nhóm năm con. Nhóm từ hai đến bốn con thậm chí còn ăn kém hơn. Vậy những bước đầu tiên của cuộc sống chung khó có thể là vì miếng ăn.\n\nÝ tưởng thứ hai là bảo vệ con nhỏ. Các bà mẹ nuôi con chung, và khi có nhiều mẹ, chúng chống lại được những con đực lạ vốn sẽ giết sư tử con. Cách này thật sự có ích. Nhưng các loài mèo khác cũng gặp mối nguy ấy mà vẫn sống một mình.\n\nCòn lại là đất đai. Trên xavan, những chỗ tốt vừa ít vừa cách xa nhau, mà lại có nhiều sư tử tranh giành. Quý nhất là nơi các dòng sông hợp lại, vừa có nước, vừa có chỗ ẩn nấp, vừa có con mồi. Theo số liệu hơn 40 năm, quy mô của đàn phần lớn quyết định đàn giữ được lãnh thổ tốt đến đâu.\n\nVì vậy, đàn sư tử không hẳn là một toán thợ săn, mà giống một cộng đồng chủ đất, truyền đất từ mẹ sang con gái.",
+      "deep_dive": "Sư tử có biết đếm không? Trong một thí nghiệm nổi tiếng, các nhà nghiên cứu giấu loa trên xavan rồi phát tiếng gầm của sư tử lạ. Nếu một con cái đơn độc nghe thấy một giọng lạ, nó ở yên và gọi đồng đội. Nếu ba con cùng nghe một giọng, chúng tiến thẳng về phía đó. Nếu loa phát ra ba giọng thì ba con chần chừ, còn năm con thì lên đường. Quy tắc dường như là: chỉ đi khi phe ta hơn phe họ ít nhất hai con. Sư tử đực đôi khi vẫn tiến tới dù đối phương đông gấp ba. Chúng thường chỉ đứng đầu đàn được khoảng hai năm, nên với chúng, chuyện này hệ trọng hơn.\n\nKhông phải con cái nào cũng can đảm như nhau. Trong những thử nghiệm tương tự, có con luôn đi trước, có con hết lần này đến lần khác tụt lại sau. Những con dẫn đầu dường như biết rõ ai hay tụt lại, vậy mà không trừng phạt. Vì sao kiểu hợp tác chênh lệch như thế vẫn tồn tại là câu hỏi khiến các nhà sinh học trăn trở từ đó đến nay.\n\nVậy cuộc sống thành đàn đã bắt đầu như thế nào? Các nhà nghiên cứu mô phỏng điều này trên máy tính. Lúc đầu, mọi con sư tử ảo đều sống một mình. Sau đó, vài con có được khả năng di truyền để chia sẻ lãnh thổ và để lại cho con gái. Điều này có lợi khi trong vùng có vài chỗ thật tốt và khi hai yếu tố cùng xuất hiện: chung sức bảo vệ và thừa kế. Trên đồng bằng đồng đều, chỗ nào cũng như chỗ nào, thì lợi ích ít hơn hẳn. Mô hình không chứng minh rằng mọi chuyện đã diễn ra như vậy, nhưng cho thấy điều đó là có thể.\n\nSư tử cũng không phải nơi nào cũng giống nhau. Ở rừng Gir, Ấn Độ, con đực và con cái phần lớn sống tách biệt, chỉ gặp nhau để giao phối. Và ngay cả ở châu Phi, đàn sư tử hiếm khi nằm chung một chỗ. Nó chia thành nhóm nhỏ, tản ra rồi tìm lại nhau, thường bằng tiếng gầm. Bởi thế, số con ở cùng nhau trong một ngày nào đó không nói lên được bao nhiêu về quy mô thật của cả đàn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Daughters usually stay in the pride for life. Sons have to leave when they are two to four years old.",
+    "vi": "Sư tử con cái thường ở lại đàn suốt đời. Còn con đực phải rời đi khi được hai đến bốn tuổi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pride",
+        "vi": "đàn sư tử"
+      },
+      "meaning": {
+        "en": "A family group of lions.",
+        "vi": "Nhóm sư tử sống như một gia đình."
+      }
+    },
+    {
+      "term": {
+        "en": "roar",
+        "vi": "tiếng gầm"
+      },
+      "meaning": {
+        "en": "The loud, deep call of a lion.",
+        "vi": "Tiếng kêu to và trầm của sư tử."
+      }
+    },
+    {
+      "term": {
+        "en": "cub",
+        "vi": "sư tử con"
+      },
+      "meaning": {
+        "en": "A baby lion.",
+        "vi": "Con non của sư tử."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a lion's roar say to strangers?",
+        "vi": "Tiếng gầm của sư tử nói gì với kẻ lạ?"
+      },
+      "choices": [
+        {
+          "en": "\"Come and play with us!\"",
+          "vi": "\"Lại đây chơi với chúng tôi!\""
+        },
+        {
+          "en": "\"I am feeling sleepy!\"",
+          "vi": "\"Tôi đang buồn ngủ đây!\""
+        },
+        {
+          "en": "\"This place is ours!\"",
+          "vi": "\"Chỗ này của nhà ta!\""
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Lions guard their home together, and roaring tells others to keep away.",
+        "vi": "Sư tử cùng nhau giữ nhà, và tiếng gầm bảo kẻ khác tránh xa."
+      }
+    },
+    {
+      "question": {
+        "en": "Which young lions usually stay in the pride for life?",
+        "vi": "Sư tử con nào thường ở lại đàn suốt đời?"
+      },
+      "choices": [
+        {
+          "en": "The sons",
+          "vi": "Các con đực"
+        },
+        {
+          "en": "The daughters",
+          "vi": "Các con cái"
+        },
+        {
+          "en": "Not one of them",
+          "vi": "Chẳng con nào"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "So a pride is full of mothers, daughters, sisters and aunts.",
+        "vi": "Vì thế, trong đàn toàn là mẹ, con gái, chị em và dì."
+      }
+    }
+  ],
+  "related": [
+    "why-zebras-have-stripes",
+    "how-wolves-hunt-together",
+    "how-cheetahs-run-so-fast"
+  ],
+  "sources": [
+    {
+      "title": "University of Minnesota Lion Center: Evolution of group living",
+      "url": "https://lioncenter.umn.edu/our-work/lion-research/evolution-group-living"
+    },
+    {
+      "title": "University of Minnesota: How lions became social",
+      "url": "https://research.umn.edu/news/how-lions-became-social"
+    },
+    {
+      "title": "Smithsonian's National Zoo: Lion",
+      "url": "https://nationalzoo.si.edu/animals/lion"
+    },
+    {
+      "title": "National Geographic: African lion",
+      "url": "https://www.nationalgeographic.com/animals/mammals/facts/african-lion"
+    },
+    {
+      "title": "Complex cooperative strategies in group-territorial African lions (1995)",
+      "url": "https://doi.org/10.1126/science.7652573"
+    },
+    {
+      "title": "Wikipedia: Lion",
+      "url": "https://en.wikipedia.org/wiki/Lion"
+    }
+  ]
+}
