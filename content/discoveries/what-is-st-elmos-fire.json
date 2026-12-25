@@ -1,0 +1,183 @@
+{
+  "slug": "what-is-st-elmos-fire",
+  "category": "strange",
+  "color": "berry",
+  "icon": "⚡",
+  "title": {
+    "en": "St. Elmo's fire",
+    "vi": "Lửa thánh Elmo"
+  },
+  "hook": {
+    "en": "A ship's mast glows with blue fire in a storm. Yet nothing burns.",
+    "vi": "Giữa cơn giông, cột buồm rực lên ngọn lửa xanh. Vậy mà chẳng có gì cháy cả."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Blue-violet sparks spread like branches over the windows of an airplane cockpit at night; pilots often call this St. Elmo's fire",
+      "vi": "Những tia sáng xanh tím tỏa như cành cây trên cửa kính buồng lái máy bay ban đêm; phi công hay gọi đó là lửa thánh Elmo"
+    },
+    "credit": "U.S. Air Force photo by Senior Airman Brian Kelly",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Elmo%27s_fire_in_KC-10_aircraft,_March_2017.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In a storm at night, the tip of a ship's mast glows blue. What is it?",
+      "vi": "Đêm giông bão, đỉnh cột buồm phát ánh sáng xanh. Đó là gì?"
+    },
+    "choices": [
+      {
+        "en": "Burning wood at the top",
+        "vi": "Gỗ đang cháy trên đỉnh"
+      },
+      {
+        "en": "Tiny glowing sea animals",
+        "vi": "Sinh vật biển phát sáng"
+      },
+      {
+        "en": "Air lit by electricity",
+        "vi": "Không khí sáng vì điện"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Under a storm cloud, electricity crowds around sharp tips and makes the air there glow, much like the gas in a neon sign. It looks like fire, but it is not.",
+      "vi": "Dưới mây giông, điện dồn về những đầu nhọn và làm không khí ở đó phát sáng, gần giống khí trong đèn nê-ông. Trông như lửa nhưng không phải lửa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, sailors were out at sea on a stormy night. Suddenly the top of the mast began to glow blue! It looked like fire. But the wood did not burn.\n\nThe sailors called it St. Elmo's fire. Elmo was the saint who watched over them, so many felt safer.\n\nIt is not a real fire. Storm clouds are full of electricity. It gathers at pointy tips and makes the air glow. And it is a warning: lightning may come soon, so go inside!",
+      "explorer": "Imagine a wooden ship tossing in the dark. A blue flame appears on top of the mast, hissing softly. It gives light but no scorching heat, and the wood stays whole.\n\nSailors in Europe named it after St. Elmo, their patron saint, and many took it as a good sign. In China, people spoke of the fire of Mazu, a goddess who guards the sea.\n\nToday we know that the glow comes from electricity. A thundercloud can build up an enormous charge. The electric force becomes strongest around sharp things, such as masts, church steeples and the wing tips of airplanes. There it pulls the air's tiny particles apart, and the air lights up.\n\nThe glow itself is mostly harmless, but it means that the air is loaded with electricity. The American weather service tells sailors to take shelter at once, because within five minutes the mast could be hit by lightning.",
+      "adult": "You have probably seen a relative of St. Elmo's fire in a shop window. A neon sign glows because high voltage pushes electricity through a gas. During a thunderstorm the same thing can happen in open air, at the tip of a mast or steeple.\n\nIt needs a sharp point. The electric field between cloud and ground crowds together there until it tears electrons away from the molecules of the air. The gas becomes plasma, a mixture of charged particles, and it shines. The color depends on the gas. Nitrogen and oxygen give blue and violet. If our air were made of neon, St. Elmo's fire would be reddish orange.\n\nIt is not lightning. Lightning leaps across the sky in an instant, while this glow stays fixed to its object, sometimes with a hiss or buzz. It is not ball lightning either, which is said to drift about.\n\nRoman writers mentioned it, and during Magellan's voyage around the world the crews saw it several times off South America and took heart. There may be some sense in that hope, since the glow tends to appear toward the end of a storm.\n\nStill, nobody on deck should stay to admire it. A glowing mast means that lightning could be next.",
+      "deep_dive": "How strong must electricity be to make air glow? In a uniform gap, about 30,000 volts for each centimeter. Under a thundercloud, the field is usually far weaker than that. Sharp points make up the difference. Around a narrow tip the field lines squeeze together, so the limit is passed there, and only there. Physicists call the result a corona discharge.\n\nFree electrons speed up in the strong field and strike nitrogen and oxygen molecules. The molecules take in energy and give it back as light, mostly blue and violet. Just beyond the tip the field weakens, and the glow ends. That is why it clings to the point and does not leap away as a spark.\n\nWind changes the picture, and not always in the same way. Some of the charged particles gather around the tip and partly shield it. On a tree or tower, which is connected to the ground, a gust sweeps them off and the glow gets stronger. In 2020, engineers at MIT tested a model wing that was not connected to the ground, as in flight. There the opposite happened: the stronger the wind, up to 50 meters per second, the dimmer the glow. Without a path to the ground, the wing itself became charged, and that held the discharge back.\n\nThis matters for more than curiosity. A plane that gathers charge can set off lightning. The engineers began the work to see whether a controlled corona could adjust an aircraft's charge and make strikes less likely.\n\nThunderstorms are not the only cause. Volcanic ash clouds are strongly electrified too, and the glow has been seen near eruptions.\n\nSeen this way, the old sailors' sign keeps its meaning. It still tells us something true about the sky overhead: the air is under great electrical strain, and a safe place is a good idea."
+    },
+    "vi": {
+      "kids": "Ngày xưa, có những thủy thủ lênh đênh trên biển giữa đêm giông bão. Bỗng nhiên, đỉnh cột buồm phát ra ánh sáng xanh! Trông y như lửa. Vậy mà gỗ chẳng hề cháy.\n\nCác thủy thủ gọi đó là lửa thánh Elmo. Elmo là vị thánh che chở cho người đi biển, nên nhiều người thấy yên lòng hơn.\n\nĐó không phải lửa thật đâu. Trong mây giông có rất nhiều điện. Điện dồn về những đầu nhọn và làm không khí phát sáng. Đó cũng là lời cảnh báo: sắp có sét, hãy vào trong nhà ngay!",
+      "explorer": "Hãy tưởng tượng một con thuyền gỗ chòng chành trong đêm tối. Trên đỉnh cột buồm bỗng hiện ra ngọn lửa xanh, kêu xì xì khe khẽ. Nó sáng nhưng không nóng bỏng, và gỗ vẫn nguyên vẹn.\n\nThủy thủ châu Âu đặt tên nó theo thánh Elmo, vị thánh bảo hộ của họ, và nhiều người coi đó là điềm lành. Ở Trung Quốc, người ta gọi nó là lửa của bà Mã Tổ, vị nữ thần che chở người đi biển.\n\nNgày nay ta biết ánh sáng ấy do điện gây ra. Mây giông có thể tích điện rất mạnh. Lực điện mạnh nhất ở quanh những vật nhọn như cột buồm, tháp nhà thờ hay đầu cánh máy bay. Ở đó, nó tách rời các hạt cực nhỏ của không khí, và không khí sáng lên.\n\nBản thân ánh sáng này thường không gây hại, nhưng nó cho biết không khí đang tích đầy điện. Cơ quan thời tiết Mỹ khuyên người đi biển phải tìm chỗ trú ngay, vì sét có thể đánh vào cột buồm trong vòng năm phút.",
+      "adult": "Có lẽ bạn đã gặp một \"người họ hàng\" của lửa thánh Elmo trên biển hiệu cửa hàng. Đèn nê-ông sáng được là nhờ điện áp cao đẩy dòng điện chạy qua chất khí. Khi có giông, chuyện tương tự có thể xảy ra ngay giữa trời, ở đỉnh cột buồm hay tháp chuông.\n\nMuốn vậy phải có một đầu nhọn. Điện trường giữa mây và mặt đất dồn lại ở đó, mạnh đến mức giật electron ra khỏi các phân tử không khí. Chất khí biến thành plasma, tức hỗn hợp các hạt mang điện, và phát sáng. Màu sắc tùy vào loại khí. Nitơ và oxy cho màu xanh và tím. Nếu bầu khí quyển của ta làm bằng nê-ông, lửa thánh Elmo sẽ có màu đỏ cam.\n\nNó không phải là sét. Sét xé ngang trời trong chớp mắt, còn ánh sáng này bám yên một chỗ trên vật, đôi khi kèm tiếng xì xì hay rè rè. Nó cũng không phải sét hòn, thứ được kể là trôi lơ lửng.\n\nCác tác giả La Mã từng nhắc đến nó. Trong chuyến đi vòng quanh thế giới của Magellan, thủy thủ thấy nó nhiều lần ngoài khơi Nam Mỹ và coi là điềm tốt. Niềm hy vọng ấy có lẽ cũng có lý, vì ánh sáng này hay xuất hiện vào lúc cơn giông sắp tàn.\n\nDù vậy, đừng ai đứng lại trên boong để ngắm. Cột buồm phát sáng nghĩa là sét có thể đánh xuống tiếp theo.",
+      "deep_dive": "Điện phải mạnh đến đâu mới làm không khí phát sáng? Trong một khe hở đều, cần khoảng 30.000 vôn cho mỗi xăng-ti-mét. Dưới mây giông, điện trường thường yếu hơn thế rất nhiều. Chính đầu nhọn bù vào phần còn thiếu. Quanh một đầu nhỏ hẹp, các đường sức điện chụm sát lại, nên giới hạn ấy bị vượt qua ở đó, và chỉ ở đó. Các nhà vật lý gọi hiện tượng này là phóng điện vầng quang.\n\nTrong điện trường mạnh, các electron tự do tăng tốc rồi va vào phân tử nitơ và oxy. Phân tử nhận năng lượng rồi trả lại dưới dạng ánh sáng, chủ yếu là xanh và tím. Chỉ cần ra xa đầu nhọn một chút, điện trường yếu đi và ánh sáng cũng tắt. Vì thế nó bám lấy mũi nhọn chứ không phóng đi thành tia lửa.\n\nGió làm câu chuyện thay đổi, mà không phải lúc nào cũng theo một hướng. Một phần các hạt mang điện tụ quanh đầu nhọn và che chắn bớt cho nó. Với cái cây hay ngọn tháp nối liền với đất, một cơn gió mạnh thổi bay các hạt ấy và ánh sáng mạnh lên. Năm 2020, các kỹ sư ở Viện Công nghệ Massachusetts (MIT) thử với một mô hình cánh máy bay không nối đất, giống như khi đang bay. Kết quả ngược hẳn: gió càng mạnh, tới 50 mét mỗi giây, ánh sáng càng mờ. Không có đường xuống đất, chính chiếc cánh bị tích điện, và điều đó kìm sự phóng điện lại.\n\nChuyện này không chỉ để thỏa trí tò mò. Máy bay tích điện có thể tự châm ngòi cho sét. Các kỹ sư bắt đầu nghiên cứu này để xem liệu có thể dùng vầng quang có điều khiển để chỉnh điện tích của máy bay, nhờ đó bớt bị sét đánh hay không.\n\nMây giông không phải nguyên nhân duy nhất. Đám mây tro núi lửa cũng tích điện rất mạnh, và người ta đã thấy ánh sáng này gần các vụ phun trào.\n\nNhìn như vậy, điềm báo của những thủy thủ xưa vẫn còn nguyên ý nghĩa. Nó vẫn nói đúng một điều về bầu trời trên đầu: không khí đang căng đầy điện, và tốt nhất là nên tìm chỗ an toàn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Our air makes St. Elmo's fire blue and violet. If the air were neon gas, the glow would be red and orange!",
+    "vi": "Không khí của ta làm lửa thánh Elmo có màu xanh và tím. Nếu không khí là khí nê-ông, nó sẽ có màu đỏ cam!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "mast",
+        "vi": "cột buồm"
+      },
+      "meaning": {
+        "en": "The tall pole on a ship that holds up the sails.",
+        "vi": "Cây cột cao trên thuyền dùng để treo buồm."
+      }
+    },
+    {
+      "term": {
+        "en": "electricity",
+        "vi": "điện"
+      },
+      "meaning": {
+        "en": "Energy carried by tiny charged particles.",
+        "vi": "Năng lượng do các hạt mang điện rất nhỏ mang theo."
+      }
+    },
+    {
+      "term": {
+        "en": "plasma",
+        "vi": "plasma"
+      },
+      "meaning": {
+        "en": "A gas whose particles have been pulled apart into charged pieces. It can glow.",
+        "vi": "Chất khí có các hạt bị tách thành những phần mang điện. Nó có thể phát sáng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Sailors see St. Elmo's fire on the mast. What does it warn them about?",
+        "vi": "Thủy thủ thấy lửa thánh Elmo trên cột buồm. Nó cảnh báo điều gì?"
+      },
+      "choices": [
+        {
+          "en": "Lightning may come soon",
+          "vi": "Sắp có sét"
+        },
+        {
+          "en": "The ship is on fire",
+          "vi": "Thuyền đang bốc cháy"
+        },
+        {
+          "en": "A whale is under the ship",
+          "vi": "Có cá voi dưới đáy thuyền"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The glow shows that the air is full of electricity, so it is time to go inside.",
+        "vi": "Ánh sáng ấy cho biết không khí đang đầy điện, nên phải vào chỗ trú ngay."
+      }
+    },
+    {
+      "question": {
+        "en": "What color would St. Elmo's fire have if our air were neon gas?",
+        "vi": "Nếu không khí là khí nê-ông, lửa thánh Elmo sẽ có màu gì?"
+      },
+      "choices": [
+        {
+          "en": "Bright green",
+          "vi": "Xanh lá cây tươi"
+        },
+        {
+          "en": "Red and orange",
+          "vi": "Đỏ cam"
+        },
+        {
+          "en": "Black and white",
+          "vi": "Trắng và đen"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The color depends on the gas. Our nitrogen and oxygen glow blue and violet.",
+        "vi": "Màu sắc tùy vào loại khí. Nitơ và oxy quanh ta phát sáng xanh và tím."
+      }
+    }
+  ],
+  "related": [
+    "what-is-ball-lightning",
+    "how-lightning-forms",
+    "what-are-red-sprites",
+    "what-is-a-volcano-lightning-storm"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: What causes St. Elmo's fire?",
+      "url": "https://www.scientificamerican.com/article/quotwhat-causes-the-stran/"
+    },
+    {
+      "title": "MIT News: How airplanes counteract St. Elmo's fire during thunderstorms (2020)",
+      "url": "https://news.mit.edu/2020/airplanes-counteract-st-elmos-fire-thunderstorms-0811"
+    },
+    {
+      "title": "Hong Kong Observatory: St. Elmo's fire as seen from aircraft",
+      "url": "https://www.hko.gov.hk/en/education/aviation-and-marine/aviation/00534-st-elmos-fire-as-seen-from-aircraft.html"
+    },
+    {
+      "title": "NOAA Ocean Service: Weird ocean phenomena",
+      "url": "https://oceanservice.noaa.gov/ocean/weird-ocean-weather.html"
+    },
+    {
+      "title": "US National Weather Service: Glossary S",
+      "url": "https://www.weather.gov/ggw/GlossaryS"
+    },
+    {
+      "title": "Wikipedia: St. Elmo's fire",
+      "url": "https://en.wikipedia.org/wiki/St._Elmo%27s_fire"
+    }
+  ]
+}
