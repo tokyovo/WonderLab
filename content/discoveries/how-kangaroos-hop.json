@@ -1,0 +1,190 @@
+{
+  "slug": "how-kangaroos-hop",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🦘",
+  "title": {
+    "en": "How Kangaroos Hop",
+    "vi": "Chuột túi nhảy như thế nào?"
+  },
+  "hook": {
+    "en": "Hopping faster costs a kangaroo hardly any more energy. Its secret is springs!",
+    "vi": "Nhảy nhanh hơn mà gần như không tốn thêm sức. Bí mật là những chiếc lò xo!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A red kangaroo in the middle of a hop above dry grass, its long tail stretched out behind",
+      "vi": "Chuột túi đỏ đang bay giữa cú nhảy trên đám cỏ khô, chiếc đuôi dài duỗi ra phía sau"
+    },
+    "credit": "avocat (iNaturalist)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/447476601"
+  },
+  "guess": {
+    "question": {
+      "en": "When a kangaroo walks slowly, what does it use as an extra leg?",
+      "vi": "Khi đi chậm, chuột túi dùng gì làm thêm một cái chân?"
+    },
+    "choices": [
+      {
+        "en": "Its tail",
+        "vi": "Cái đuôi"
+      },
+      {
+        "en": "Its long ears",
+        "vi": "Đôi tai dài"
+      },
+      {
+        "en": "Its belly pouch",
+        "vi": "Túi trước bụng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The tail pushes against the ground, as hard as the other four legs together!",
+      "vi": "Đuôi đẩy xuống đất, mạnh bằng cả bốn chân kia cộng lại!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Boing, boing, boing! A kangaroo hops across the red sand.\n\nIn its back legs it has strong, stretchy bands. They are called tendons. When the kangaroo lands, they stretch like rubber bands. Then they snap back, and up it goes again!\n\nSo hopping fast is hardly more tiring than hopping a bit slower.\n\nAnd when it only wants to walk? Then it leans on its front legs and pushes with its tail. The tail works like a fifth leg! Can you walk like that?",
+      "explorer": "When you run faster, you soon get out of breath. The faster you go, the more energy you need. That is true for dogs and horses too. A kangaroo is different: when it hops faster, it needs hardly any more energy!\n\nThe secret is in its back legs. Long tendons join the muscles to the feet. On landing, they are stretched like a spring. On takeoff, they give much of the energy back. So the muscles do not have to do all the work again with every hop.\n\nThat is handy in Australia's dry lands, where good grass can be far away. A large kangaroo can cover more than 7 meters in one hop.\n\nAt a slow pace, though, the trick does not work. Then the kangaroo uses its tail as a fifth leg. Researchers measured it: the tail pushes the body forward as hard as all four legs together!",
+      "adult": "Kangaroos are the only large animals that get around mainly by hopping on two legs. It looks tiring. Measurements show the opposite.\n\nWhen people, dogs or horses run faster, their energy use climbs steadily with speed. In red kangaroos, oxygen use stayed almost the same, even as they hopped faster over level ground. In smaller wallabies, too, it rose only up to a speed of about 2 meters per second. From there it stayed level, up to more than 9 meters per second.\n\nThe tendons in the hind legs are an important part of the explanation. On landing they stretch and store energy, and on takeoff they return it. The faster the hop, the more they are stretched, and the more comes back. The muscles have little extra to do.\n\nThe limits show up on a slope. Going uphill, the body has to be lifted with every hop, and springs alone cannot do that. There, hopping becomes very expensive.\n\nAnd at a slow walk, the animal changes its style completely. It rests on its front legs and tail while the hind legs swing forward. In 2014, researchers found that the tail is no mere prop. It provides as much forward push as the front and hind legs combined. In other words, a kangaroo walks on five legs.",
+      "deep_dive": "The basic idea of the spring has been known for decades, but one point long remained puzzling. A tendon only stores more energy if it is pulled harder. Where does the greater force come from, if the muscles are not working more?\n\nIn 2025, a team used cameras and force plates to record red and gray kangaroos as they hopped, and built a computer model of the skeleton. According to this, posture matters. At higher speed, the animals bend their ankles more when they land. This makes the leverage at the ankle less favorable, and the tendon is stretched more tightly. What sounds like a disadvantage turns into a benefit, because more energy is stored. An earlier study from 1998 had found no such change in leverage. The animals in the new study, however, hopped rather slowly, so faster hopping still has to be examined.\n\nThe trick has a price. In large kangaroos, the tendons work much closer to the load at which they could tear than those of most mammals. In very small hopping animals, under about 3 kilograms, the energy saving hardly seems to appear at all. So there is a favorable range of sizes in between.\n\nWhat about the giants of the past? During the ice ages, there were kangaroos in Australia more than twice as heavy as any living today. For a long time, calculations suggested that hopping would become impossible above about 150 kilograms. In 2026, researchers looked at the fossil bones themselves. The foot bones would have been strong enough, and the heel offered room for thicker tendons. Perhaps the giants did hop, but only for short bursts.\n\nThere is one more elegant detail. On a treadmill, wallabies took exactly one breath with every hop. The rhythm of the legs and the rhythm of the lungs were locked together. The heart, however, did not join in. It kept its own time."
+    },
+    "vi": {
+      "kids": "Tưng, tưng, tưng! Một chú chuột túi nhảy trên nền cát đỏ.\n\nTrong chân sau của nó có những dải gân khỏe và co giãn. Khi chuột túi chạm đất, gân giãn ra như dây thun. Rồi gân bật trở lại, và nó lại tung mình lên!\n\nNhờ vậy, nhảy nhanh cũng chẳng mệt hơn nhảy chậm bao nhiêu.\n\nThế còn khi nó chỉ muốn đi từ từ? Lúc đó, nó chống hai chân trước xuống và dùng đuôi để đẩy. Cái đuôi giống như chiếc chân thứ năm! Em có đi được như thế không?",
+      "explorer": "Khi em chạy nhanh hơn, chẳng mấy chốc em sẽ thở hổn hển. Chạy càng nhanh thì càng tốn năng lượng. Chó và ngựa cũng vậy. Chuột túi thì khác: khi nhảy nhanh hơn, nó gần như không tốn thêm năng lượng!\n\nBí mật nằm ở đôi chân sau. Những sợi gân dài nối cơ bắp với bàn chân. Lúc chạm đất, gân bị kéo giãn như lò xo. Lúc bật lên, gân trả lại nhiều năng lượng. Nhờ thế, cơ bắp không phải làm lại toàn bộ công việc sau mỗi cú nhảy.\n\nĐiều này rất có ích ở những vùng khô cằn của nước Úc, nơi đồng cỏ tốt có khi ở rất xa. Một con chuột túi lớn có thể vượt hơn 7 mét chỉ trong một cú nhảy.\n\nNhưng khi đi chậm, mẹo này không dùng được. Lúc đó, chuột túi dùng đuôi làm chiếc chân thứ năm. Các nhà nghiên cứu đã đo: đuôi đẩy cơ thể về phía trước mạnh bằng cả bốn chân cộng lại!",
+      "adult": "Chuột túi là loài thú lớn duy nhất di chuyển chủ yếu bằng cách nhảy trên hai chân. Trông thì có vẻ mệt. Các phép đo lại cho thấy điều ngược lại.\n\nKhi người, chó hay ngựa chạy nhanh hơn, năng lượng tiêu hao tăng đều theo tốc độ. Ở chuột túi đỏ, lượng oxy tiêu thụ gần như không đổi, dù chúng nhảy nhanh hơn trên đất bằng. Ở loài wallaby nhỏ hơn cũng vậy, mức tiêu hao chỉ tăng cho đến tốc độ khoảng 2 mét mỗi giây. Từ đó trở đi nó giữ nguyên, cho đến hơn 9 mét mỗi giây.\n\nGân ở chân sau là một phần quan trọng của lời giải thích. Lúc chạm đất, gân giãn ra và tích trữ năng lượng, lúc bật lên thì trả lại. Nhảy càng nhanh, gân càng bị kéo căng, và năng lượng trả lại càng nhiều. Cơ bắp hầu như không phải làm thêm gì.\n\nGiới hạn lộ ra khi gặp dốc. Lên dốc, mỗi cú nhảy phải nâng cả cơ thể lên cao hơn, và chỉ có lò xo thôi thì không làm nổi. Khi ấy, nhảy trở nên rất tốn sức.\n\nCòn khi đi chậm, con vật đổi hẳn kiểu di chuyển. Nó tựa vào hai chân trước và đuôi, trong lúc hai chân sau đưa về phía trước. Năm 2014, các nhà nghiên cứu phát hiện rằng đuôi không chỉ để chống đỡ. Nó tạo ra lực đẩy về phía trước bằng cả chân trước lẫn chân sau cộng lại. Nói cách khác, chuột túi đi bằng năm chân.",
+      "deep_dive": "Ý tưởng cơ bản về chiếc lò xo đã được biết đến từ nhiều thập kỷ, nhưng có một điểm từ lâu vẫn khó hiểu. Gân chỉ tích trữ được nhiều năng lượng hơn khi bị kéo mạnh hơn. Vậy lực lớn hơn ấy từ đâu ra, nếu cơ bắp không làm việc nhiều hơn?\n\nNăm 2025, một nhóm nghiên cứu dùng máy quay và tấm đo lực để ghi lại những cú nhảy của chuột túi đỏ và chuột túi xám, rồi dựng mô hình bộ xương trên máy tính. Theo đó, tư thế rất quan trọng. Ở tốc độ cao hơn, con vật gập cổ chân nhiều hơn khi chạm đất. Đòn bẩy ở cổ chân vì thế kém thuận lợi hơn, và gân bị kéo căng hơn. Điều nghe như bất lợi lại hóa thành có lợi, vì nhiều năng lượng được tích trữ hơn. Một nghiên cứu trước đó, năm 1998, không tìm thấy sự thay đổi đòn bẩy như vậy. Tuy nhiên, những con vật trong nghiên cứu mới nhảy khá chậm, nên các cú nhảy nhanh hơn vẫn cần được tìm hiểu.\n\nMẹo này có cái giá của nó. Ở chuột túi lớn, gân phải chịu lực gần với mức có thể đứt hơn nhiều so với phần lớn loài thú. Ở những con vật nhảy rất nhỏ, dưới khoảng 3 kilôgam, dường như hầu như không thấy lợi ích tiết kiệm năng lượng. Vậy là có một khoảng kích thước thuận lợi nằm ở giữa.\n\nThế còn những loài khổng lồ thời xưa? Vào thời các kỷ băng hà, ở Úc từng có những loài chuột túi nặng hơn gấp đôi bất kỳ con nào đang sống ngày nay. Suốt một thời gian dài, các tính toán cho rằng trên khoảng 150 kilôgam thì không thể nhảy được nữa. Năm 2026, các nhà nghiên cứu xem xét chính những bộ xương hóa thạch. Xương bàn chân hẳn đã đủ chắc, còn xương gót có chỗ cho những sợi gân dày hơn. Có lẽ những con khổng lồ ấy cũng từng nhảy, nhưng chỉ trong những quãng ngắn.\n\nCòn một chi tiết tinh tế nữa. Trên máy chạy bộ, wallaby thở đúng một nhịp cho mỗi cú nhảy. Nhịp chân và nhịp phổi khớp chặt với nhau. Riêng trái tim thì không tham gia. Nó giữ nhịp của riêng mình."
+    }
+  },
+  "didYouKnow": {
+    "en": "Wallabies are small relatives of kangaroos. When they hop, they take exactly one breath with every hop.",
+    "vi": "Wallaby là họ hàng nhỏ của chuột túi. Khi nhảy, chúng thở đúng một nhịp cho mỗi cú nhảy."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "tendon",
+        "vi": "gân"
+      },
+      "meaning": {
+        "en": "A strong band that joins muscle to bone.",
+        "vi": "Dải chắc nối cơ bắp với xương."
+      }
+    },
+    {
+      "term": {
+        "en": "spring",
+        "vi": "lò xo"
+      },
+      "meaning": {
+        "en": "Something that bounces back when stretched or pressed.",
+        "vi": "Vật bật trở lại khi bị kéo hoặc ép."
+      }
+    },
+    {
+      "term": {
+        "en": "hop",
+        "vi": "nhảy"
+      },
+      "meaning": {
+        "en": "To jump with both feet together.",
+        "vi": "Bật lên bằng hai chân cùng lúc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do a kangaroo's tendons work like?",
+        "vi": "Gân của chuột túi hoạt động giống gì?"
+      },
+      "choices": [
+        {
+          "en": "Wooden sticks",
+          "vi": "Que gỗ"
+        },
+        {
+          "en": "Rubber bands",
+          "vi": "Dây thun"
+        },
+        {
+          "en": "Heavy stones",
+          "vi": "Đá nặng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They stretch when it lands and snap back when it takes off.",
+        "vi": "Gân giãn ra lúc chạm đất và bật lại lúc nhảy lên."
+      }
+    },
+    {
+      "question": {
+        "en": "How many breaths does a wallaby take with each hop?",
+        "vi": "Mỗi cú nhảy, wallaby thở mấy nhịp?"
+      },
+      "choices": [
+        {
+          "en": "Ten",
+          "vi": "Mười nhịp"
+        },
+        {
+          "en": "None at all",
+          "vi": "Không nhịp nào"
+        },
+        {
+          "en": "Exactly one",
+          "vi": "Đúng một nhịp"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Its legs and lungs keep the same rhythm.",
+        "vi": "Chân và phổi của nó giữ cùng một nhịp."
+      }
+    }
+  ],
+  "related": [
+    "how-koalas-eat-poison",
+    "how-cheetahs-run-so-fast",
+    "how-camels-survive-the-desert"
+  ],
+  "sources": [
+    {
+      "title": "The kangaroo's tail propels and powers pentapedal locomotion (2014)",
+      "url": "https://doi.org/10.1098/rsbl.2014.0381"
+    },
+    {
+      "title": "Postural adaptations in hopping kangaroos (eLife, 2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12707815/"
+    },
+    {
+      "title": "Energetics and biomechanics of locomotion by red kangaroos (1998)",
+      "url": "https://doi.org/10.1016/s0305-0491(98)00022-4"
+    },
+    {
+      "title": "Energetic cost of locomotion in the tammar wallaby (1992)",
+      "url": "https://doi.org/10.1152/ajpregu.1992.262.5.r771"
+    },
+    {
+      "title": "Breathing and hopping in the tammar wallaby (1987)",
+      "url": "https://doi.org/10.1242/jeb.129.1.251"
+    },
+    {
+      "title": "Biomechanical limits of hopping in giant extinct kangaroos (2026)",
+      "url": "https://doi.org/10.1038/s41598-025-29939-7"
+    },
+    {
+      "title": "San Diego Zoo: Kangaroo and wallaby",
+      "url": "https://animals.sandiegozoo.org/animals/kangaroo-and-wallaby"
+    },
+    {
+      "title": "Wikipedia: Kangaroo",
+      "url": "https://en.wikipedia.org/wiki/Kangaroo"
+    }
+  ]
+}
