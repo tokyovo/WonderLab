@@ -4,8 +4,8 @@
 //
 // Every claim below matches the code: AsyncStorage / localStorage only, no
 // accounts, ads, analytics, or cookies; expo-speech / Web Speech API for
-// read-aloud; Google Fonts on the web app; Cloudflare Workers observability
-// logs on the API.
+// read-aloud; apps/mobile/modules/reminder for the reminder; Google Fonts on the
+// web app; Cloudflare Workers observability logs on the API.
 
 export const PRIVACY_HTML = `<!doctype html>
 <html lang="en">
@@ -85,7 +85,7 @@ export const PRIVACY_HTML = `<!doctype html>
 <header>
   <a class="brand" href="/">WonderLab</a>
   <h1>Privacy Policy <span lang="vi">· Chính sách quyền riêng tư</span></h1>
-  <p class="meta">Last updated: 22 December 2026 · <span lang="vi">Cập nhật lần cuối: 22 tháng 12 năm 2026</span></p>
+  <p class="meta">Last updated: 25 December 2026 · <span lang="vi">Cập nhật lần cuối: 25 tháng 12 năm 2026</span></p>
   <nav class="lang" aria-label="Language / Ngôn ngữ">
     <a href="#en" hreflang="en">English</a>
     <a href="#vi" hreflang="vi" lang="vi">Tiếng Việt</a>
@@ -94,7 +94,7 @@ export const PRIVACY_HTML = `<!doctype html>
 <main>
 <section class="policy" id="en" lang="en" aria-labelledby="en-title">
   <h2 id="en-title">English</h2>
-  <p class="meta">Last updated: 22 December 2026</p>
+  <p class="meta">Last updated: 25 December 2026</p>
   <div class="summary">
     <p><strong>In short:</strong> WonderLab has no accounts, no ads, and no analytics or tracking. We do not collect personal information. Names, settings and progress are kept on your device, and we never receive them.</p>
   </div>
@@ -120,6 +120,7 @@ export const PRIVACY_HTML = `<!doctype html>
     <li>On Android, for each player: the name typed in, if any, the animal and reading level chosen, guesses, badges, stars, review answers, and any wonder left half finished. A name can be a nickname, and it is optional.</li>
     <li>On the web, copies of topic content kept for offline reading.</li>
     <li>On Android, whether WonderLab Plus is unlocked on this device.</li>
+    <li>On Android, whether the review reminder is on, and the next days it may appear.</li>
   </ul>
   <p>This information is never sent to us. Uninstalling the Android app, clearing the app's storage, or clearing your browser's site data removes it from the device.</p>
   <p>If backup is turned on in your phone's settings, Android may also save a copy of the app's data to your own Google account, so progress can return on a new phone. We cannot see that copy. You can turn backup off or delete it in your phone's Google settings.</p>
@@ -132,6 +133,9 @@ export const PRIVACY_HTML = `<!doctype html>
 
   <h3>Read-aloud</h3>
   <p>The Listen feature uses the text-to-speech engine built into your device or browser: Android's speech engine through expo-speech, or the Web Speech API on the web. WonderLab does not record, store, or upload audio, and it never uses the microphone. The speech engine itself is provided by your device or browser vendor and follows their privacy terms. Some voices may process the text being read online.</p>
+
+  <h3>Review reminder</h3>
+  <p>The Android app can show one quiet reminder a day, and only when a question is ready to review. It is off until a grown-up turns it on in Settings. On Android 13 and later, your phone then asks whether WonderLab may send notifications. Your phone makes the reminder by itself: it does not come from us, Google, or any messaging service, and we do not know whether it is on or was opened. It never shows a player's name. You can turn it off in WonderLab or in your phone's settings at any time.</p>
 
   <h3>Fonts on the web version</h3>
   <p>The web version of WonderLab loads its fonts from Google Fonts (<code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code>). When your browser downloads them, Google receives standard request data such as your IP address and user agent, as described in <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. The Android app uses your device's built-in fonts and does not contact Google Fonts.</p>
@@ -151,7 +155,7 @@ export const PRIVACY_HTML = `<!doctype html>
 
 <section class="policy" id="vi" lang="vi" aria-labelledby="vi-title">
   <h2 id="vi-title">Tiếng Việt</h2>
-  <p class="meta">Cập nhật lần cuối: 22 tháng 12 năm 2026</p>
+  <p class="meta">Cập nhật lần cuối: 25 tháng 12 năm 2026</p>
   <div class="summary">
     <p><strong>Tóm tắt:</strong> WonderLab không có tài khoản, không quảng cáo và không dùng công cụ phân tích hay theo dõi. Chúng tôi không thu thập thông tin cá nhân. Tên, cài đặt và tiến trình được lưu trên thiết bị của bạn, chúng tôi không bao giờ nhận được.</p>
   </div>
@@ -177,6 +181,7 @@ export const PRIVACY_HTML = `<!doctype html>
     <li>Trên Android, với mỗi người chơi: tên đã nhập (nếu có), con vật và mức đọc đã chọn, các câu đoán, huy hiệu, ngôi sao, câu trả lời ôn tập và phần đang chơi dở. Tên có thể là biệt danh và không bắt buộc.</li>
     <li>Trên web, bản sao nội dung để đọc khi không có mạng.</li>
     <li>Trên Android, trạng thái mở khóa WonderLab Plus trên thiết bị này.</li>
+    <li>Trên Android, lời nhắc ôn lại đang bật hay tắt và những ngày sắp tới có thể nhắc.</li>
   </ul>
   <p>Những thông tin này không bao giờ được gửi cho chúng tôi. Gỡ cài đặt ứng dụng Android, xóa dữ liệu của ứng dụng, hoặc xóa dữ liệu trang web trong trình duyệt sẽ xóa chúng khỏi thiết bị.</p>
   <p>Nếu điện thoại của bạn đang bật tính năng sao lưu, Android cũng có thể lưu một bản dữ liệu của ứng dụng vào tài khoản Google của chính bạn, để tiến trình trở lại khi bạn đổi máy. Chúng tôi không xem được bản sao đó. Bạn có thể tắt sao lưu hoặc xóa bản sao trong phần cài đặt Google của điện thoại.</p>
@@ -189,6 +194,9 @@ export const PRIVACY_HTML = `<!doctype html>
 
   <h3>Nghe đọc</h3>
   <p>Tính năng Nghe đọc dùng bộ chuyển văn bản thành giọng nói có sẵn trên thiết bị hoặc trình duyệt: bộ đọc của Android thông qua expo-speech, hoặc Web Speech API trên web. WonderLab không ghi âm, không lưu và không tải âm thanh lên, và không bao giờ dùng micrô. Bộ đọc do nhà cung cấp thiết bị hoặc trình duyệt cung cấp và tuân theo điều khoản quyền riêng tư của họ. Một số giọng đọc có thể xử lý văn bản qua mạng.</p>
+
+  <h3>Lời nhắc ôn lại</h3>
+  <p>Ứng dụng Android có thể hiện một lời nhắc nhẹ nhàng mỗi ngày, và chỉ khi có câu hỏi cần ôn lại. Lời nhắc luôn tắt cho đến khi người lớn bật trong phần Cài đặt. Trên Android 13 trở lên, lúc đó điện thoại sẽ hỏi bạn có cho WonderLab gửi thông báo không. Điện thoại tự tạo lời nhắc: lời nhắc không đến từ chúng tôi, Google hay dịch vụ tin nhắn nào, và chúng tôi không biết bạn có bật hay mở lời nhắc hay không. Lời nhắc không bao giờ hiện tên người chơi. Bạn có thể tắt bất cứ lúc nào trong WonderLab hoặc trong cài đặt của điện thoại.</p>
 
   <h3>Phông chữ trên bản web</h3>
   <p>Bản web của WonderLab tải phông chữ từ Google Fonts (<code>fonts.googleapis.com</code> và <code>fonts.gstatic.com</code>). Khi trình duyệt tải phông chữ, Google nhận dữ liệu yêu cầu thông thường như địa chỉ IP và user agent, theo <a href="https://policies.google.com/privacy?hl=vi" rel="noopener" hreflang="vi">Chính sách quyền riêng tư của Google</a>. Ứng dụng Android dùng phông chữ có sẵn trên thiết bị và không kết nối với Google Fonts.</p>
