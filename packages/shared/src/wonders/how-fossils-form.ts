@@ -59,9 +59,9 @@ export const howFossilsForm = defineWonder({
     },
     {
       question: t("You find a fossil lying on the ground. What brought it up from the deep?", "Bạn thấy hóa thạch nằm trên mặt đất. Điều gì đưa nó từ dưới sâu lên?"),
-      choices: [t("It crawled out", "Nó tự bò ra"), t("The Moon pulled it", "Mặt Trăng kéo nó lên"), t("Land rose, then rain and wind wore the rock away", "Đất nâng lên, rồi mưa gió bào mòn đá")],
+      choices: [t("It crawled out", "Nó tự bò ra"), t("The Moon pulled it up like a magnet", "Mặt Trăng hút nó lên như nam châm"), t("The land rose and rock wore away", "Đất nâng lên, rồi đá bị bào mòn")],
       correct: 2,
-      why: t("First the rock is lifted. Then weather takes off the layers on top.", "Trước tiên đá được nâng lên. Sau đó mưa gió bóc dần các lớp bên trên."),
+      why: t("First the rock is lifted. Then rain and wind take off the layers on top.", "Trước tiên đá được nâng lên. Sau đó mưa gió bóc dần các lớp bên trên."),
     },
   ],
   badge: t("Fossil Hunter", "Thợ săn hóa thạch"),

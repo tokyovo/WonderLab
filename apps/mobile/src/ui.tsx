@@ -196,7 +196,7 @@ export function RoundButton({
   icon: IconName;
   // Shows that what it switches is on.
   filled?: boolean;
-  role?: "button" | "link";
+  role?: "button" | "link" | "switch";
   disabled?: boolean;
   onPress: () => void;
 }) {
@@ -206,7 +206,7 @@ export function RoundButton({
       testID={testID}
       accessibilityRole={role}
       accessibilityLabel={label}
-      accessibilityState={{ disabled }}
+      accessibilityState={{ disabled, checked: role === "switch" ? filled : undefined }}
       disabled={disabled}
       onPress={onPress}
       style={({ pressed }) => [theme.surface, styles.round, { opacity: disabled ? 0.4 : pressed ? 0.7 : 1 }]}
@@ -267,6 +267,19 @@ export function Stars({ stars, size = 18 }: { stars: number; size?: number }) {
   return (
     <View accessible accessibilityLabel={fill(UI[locale].starsLabel, { n: stars })}>
       <StarRow stars={stars} size={size < 30 ? theme.size(size) : size} />
+    </View>
+  );
+}
+
+// A small mark on a card, such as "Saved".
+export function Mark({ icon, filled = false, label }: { icon: IconName; filled?: boolean; label: string }) {
+  const { theme } = useApp();
+  return (
+    <View style={styles.mark}>
+      <Icon name={icon} size={theme.size(16)} tone="ok" filled={filled} />
+      <Txt size={13} tone="ok" bold style={styles.markLabel}>
+        {label}
+      </Txt>
     </View>
   );
 }
@@ -432,6 +445,8 @@ export const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
+  mark: { flexDirection: "row", alignItems: "center", gap: SPACE.xs },
+  markLabel: { flexShrink: 1 },
   badge: {
     alignSelf: "flex-start",
     borderRadius: RADIUS.pill,

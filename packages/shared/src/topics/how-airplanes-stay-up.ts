@@ -37,12 +37,12 @@ export const howAirplanesStayUp = defineCoreTopic({
         quiz: {
           question: "What mainly holds a flying airplane up?",
           choices: [
-            "The paint on the wings",
-            "Wings pushing air down so air pushes back",
+            "The slippery paint on the wings",
+            "Wings that push air down",
             "Magnets in the clouds",
           ],
           correctIndex: 1,
-          explanation: "Lift comes from the wing changing the flow of air and pushing it downward.",
+          explanation: "The wing pushes air downward, and the air pushes back up on the wing. That push is lift.",
         },
       },
       explorer: {
@@ -59,11 +59,11 @@ export const howAirplanesStayUp = defineCoreTopic({
           question: "What is a stall?",
           choices: [
             "The engines running out of paint",
-            "Airflow separating so the wing suddenly loses lift",
+            "The wing suddenly losing lift",
             "The plane flying faster than sound",
           ],
           correctIndex: 1,
-          explanation: "Past a critical angle of attack, smooth flow breaks down and lift drops.",
+          explanation: "Past a critical angle of attack, the smooth airflow separates from the wing and lift drops.",
         },
       },
       adult: {
@@ -80,11 +80,11 @@ export const howAirplanesStayUp = defineCoreTopic({
           question: "Which popular explanation of lift is incorrect?",
           choices: [
             "Wings deflect air downward",
-            "Air over the top must travel farther and meet air from below at the trailing edge",
+            "Air above and below must meet again",
             "Pressure is typically lower above a lifting wing",
           ],
           correctIndex: 1,
-          explanation: "Equal transit time is a myth. Air parcels do not need to rejoin at the trailing edge.",
+          explanation: "Equal transit time is a myth. Air going over the top does not need to rejoin the air from below at the trailing edge.",
         },
       },
       deep_dive: {
@@ -123,12 +123,12 @@ export const howAirplanesStayUp = defineCoreTopic({
         quiz: {
           question: "Điều gì chủ yếu giữ cho máy bay ở trên cao?",
           choices: [
-            "Lớp sơn trên cánh",
-            "Cánh đẩy không khí xuống nên không khí đẩy ngược lên",
+            "Lớp sơn trơn bóng trên cánh",
+            "Cánh đẩy không khí xuống",
             "Nam châm trong mây",
           ],
           correctIndex: 1,
-          explanation: "Cánh đổi hướng dòng không khí và đẩy nó xuống dưới. Nhờ vậy mới có lực nâng.",
+          explanation: "Cánh đổi hướng dòng không khí và đẩy nó xuống dưới. Không khí đẩy ngược lại lên cánh, nhờ vậy mới có lực nâng.",
         },
       },
       explorer: {
@@ -144,12 +144,12 @@ export const howAirplanesStayUp = defineCoreTopic({
         quiz: {
           question: "Thất tốc là gì?",
           choices: [
-            "Động cơ hết sơn",
-            "Dòng khí tách ra khiến cánh mất lực nâng đột ngột",
+            "Động cơ hết sạch sơn màu",
+            "Cánh mất lực nâng đột ngột",
             "Máy bay bay nhanh hơn âm thanh",
           ],
           correctIndex: 1,
-          explanation: "Khi vượt quá góc tấn tới hạn, dòng khí êm bị phá vỡ và lực nâng giảm.",
+          explanation: "Khi vượt quá góc tấn tới hạn, dòng khí êm tách khỏi cánh và lực nâng giảm.",
         },
       },
       adult: {
@@ -166,11 +166,11 @@ export const howAirplanesStayUp = defineCoreTopic({
           question: "Cách giải thích phổ biến nào về lực nâng là sai?",
           choices: [
             "Cánh làm lệch không khí xuống dưới",
-            "Không khí phía trên phải đi xa hơn và gặp không khí phía dưới ở mép sau",
+            "Khí trên và dưới cánh phải gặp lại nhau",
             "Áp suất thường thấp hơn phía trên cánh đang nâng",
           ],
           correctIndex: 1,
-          explanation: "Chuyện hai luồng khí tới nơi cùng lúc là hiểu lầm. Chúng không cần gặp lại nhau ở mép sau.",
+          explanation: "Chuyện hai luồng khí tới nơi cùng lúc là hiểu lầm. Khí đi phía trên không cần gặp lại khí phía dưới ở mép sau.",
         },
       },
       deep_dive: {

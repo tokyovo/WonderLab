@@ -48,26 +48,20 @@ tags:
     direction: DOWN
     timeout: 30000
 
-# A topic with a wonder has a Read button. One without opens its article.
+# A tap on a card plays. Read, along the bottom of the card, opens the article.
 - runFlow:
     file: subflows/search.yaml
     env:
       QUERY: "cats"
       SLUG: "why-do-cats-purr"
-- runFlow:
-    when:
-      notVisible:
-        id: "topic-read-why-do-cats-purr"
-    commands:
-      - tapOn:
-          id: "topic-card-why-do-cats-purr"
-- runFlow:
-    when:
-      visible:
-        id: "topic-read-why-do-cats-purr"
-    commands:
-      - tapOn:
-          id: "topic-read-why-do-cats-purr"
+- scrollUntilVisible:
+    element:
+      id: "topic-read-why-do-cats-purr"
+    direction: DOWN
+    timeout: 20000
+    centerElement: true
+- tapOn:
+    id: "topic-read-why-do-cats-purr"
 - extendedWaitUntil:
     visible:
       id: "screen-reader"
@@ -75,60 +69,47 @@ tags:
 - assertVisible: "Why do cats purr\\?"
 - takeScreenshot: "09-article"
 
-# Listen bar: speed pills and Listen / Stop. The emulator may have no
-# text-to-speech engine, so the checks cover the controls and their state,
-# not audio. Stop is disabled while idle; tapping it then is a no-op.
+# One row of tools sits above the story. Listen starts the voice and shows its
+# speed. The emulator may have no text-to-speech engine, so the checks cover the
+# controls and their state, not audio. Listen turns into Stop only while the
+# voice is speaking.
 - scrollUntilVisible:
     element:
-      id: "listen-bar"
+      id: "listen-play"
     direction: DOWN
     timeout: 20000
-    visibilityPercentage: 50
+- tapOn:
+    id: "listen-play"
+- extendedWaitUntil:
+    visible:
+      id: "listen-bar"
+    timeout: 20000
 - scrollUntilVisible:
     element:
       id: "listen-rate-125"
     direction: DOWN
     timeout: 20000
-    centerElement: true
 - tapOn:
     id: "listen-rate-125"
 - assertVisible:
     id: "listen-rate-125"
     checked: true
-- scrollUntilVisible:
-    element:
-      id: "listen-play"
-    direction: UP
-    timeout: 20000
-    centerElement: true
-- tapOn:
-    id: "listen-play"
-- scrollUntilVisible:
-    element:
-      id: "listen-stop"
-    direction: DOWN
-    timeout: 20000
-    centerElement: true
-- tapOn:
-    id: "listen-stop"
-- scrollUntilVisible:
-    element:
-      id: "listen-rate-100"
-    direction: DOWN
-    timeout: 20000
-    centerElement: true
 - tapOn:
     id: "listen-rate-100"
 - assertVisible:
     id: "listen-rate-100"
     checked: true
-- scrollUntilVisible:
-    element:
+- runFlow:
+    when:
+      visible:
+        id: "listen-stop"
+    commands:
+      - tapOn:
+          id: "listen-stop"
+- extendedWaitUntil:
+    visible:
       id: "listen-play"
-    direction: UP
     timeout: 20000
-- assertVisible:
-    id: "listen-play"
 - scrollUntilVisible:
     element:
       id: "reader-body"
@@ -146,8 +127,14 @@ tags:
     visibilityPercentage: 50
 - scrollUntilVisible:
     element:
-      id: "lang-parallel"
+      id: "language-toggle"
     direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "language-toggle"
+- extendedWaitUntil:
+    visible:
+      id: "lang-parallel"
     timeout: 20000
 - tapOn:
     id: "lang-parallel"
@@ -169,8 +156,14 @@ tags:
     visibilityPercentage: 50
 - scrollUntilVisible:
     element:
-      id: "lang-en"
+      id: "language-toggle"
     direction: UP
+    timeout: 20000
+- tapOn:
+    id: "language-toggle"
+- extendedWaitUntil:
+    visible:
+      id: "lang-en"
     timeout: 20000
 - tapOn:
     id: "lang-en"
@@ -203,6 +196,12 @@ tags:
     centerElement: true
 - tapOn:
     id: "font-aplusplus"
+# Bigger words push the choice down the page.
+- scrollUntilVisible:
+    element:
+      id: "font-aplusplus"
+    direction: DOWN
+    timeout: 20000
 - assertVisible:
     id: "font-aplusplus"
     checked: true
@@ -226,28 +225,31 @@ tags:
     visibilityPercentage: 50
 - takeScreenshot: "10-article-large-high-contrast"
 
-# Bookmark: the action row sits just below the header.
+# Bookmark: a star on the picture, above the header.
 - scrollUntilVisible:
     element:
       id: "bookmark-toggle"
-    direction: DOWN
+    direction: UP
     timeout: 20000
-    centerElement: true
 - tapOn:
     id: "bookmark-toggle"
 - assertVisible:
     id: "bookmark-toggle"
     text: "Saved"
 
-# Science vocabulary, on the second tab: peek a word and save it.
+# Science vocabulary, behind the button at the end of the story: peek a word
+# and save it.
 - scrollUntilVisible:
     element:
-      id: "section-explore"
+      id: "reader-explore"
     direction: DOWN
-    timeout: 30000
-    centerElement: true
+    timeout: 40000
 - tapOn:
-    id: "section-explore"
+    id: "reader-explore"
+- extendedWaitUntil:
+    visible:
+      id: "section-explore"
+    timeout: 20000
 - scrollUntilVisible:
     element:
       id: "vocab-chip-purr"
@@ -368,10 +370,16 @@ tags:
     id: "section-read"
 - scrollUntilVisible:
     element:
+      id: "level-toggle"
+    direction: UP
+    timeout: 20000
+- tapOn:
+    id: "level-toggle"
+- scrollUntilVisible:
+    element:
       id: "depth-adult"
     direction: DOWN
     timeout: 20000
-    centerElement: true
 - tapOn:
     id: "depth-adult"
 - scrollUntilVisible:

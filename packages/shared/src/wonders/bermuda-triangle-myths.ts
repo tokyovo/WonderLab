@@ -52,7 +52,7 @@ export const bermudaTriangleMyths = defineWonder({
   prove: [
     {
       question: t("Road A had 10 crashes. Road B had 5. Is road A more dangerous?", "Đường A có 10 vụ va chạm. Đường B có 5 vụ. Đường A nguy hiểm hơn phải không?"),
-      choices: [t("Yes, 10 is more than 5", "Đúng, vì 10 lớn hơn 5"), t("First count the cars on each road", "Phải đếm số xe trên mỗi đường đã"), t("Yes, road A is cursed", "Đúng, đường A bị nguyền rủa")],
+      choices: [t("Yes, because 10 is more than 5", "Đúng, vì 10 lớn hơn 5"), t("Wait, count the cars first", "Khoan, phải đếm số xe đã"), t("Yes, road A is cursed", "Đúng, đường A bị nguyền rủa")],
       correct: 1,
       why: t("If far more cars use road A, each trip there may even be safer. The Triangle is a busy sea too.", "Nếu đường A đông xe hơn nhiều, mỗi chuyến đi có khi còn an toàn hơn. Tam giác Bermuda cũng là vùng biển đông tàu."),
     },

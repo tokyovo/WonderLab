@@ -82,22 +82,22 @@ export const midAutumnMoonTides = defineTopic({
     en: {
       question: "Guess first: why are tides stronger at full moon?",
       choices: [
-        "The Moon is hotter",
-        "Sun and Moon line up and add their tide stretches",
-        "Fish jump more",
+        "A full Moon is much hotter",
+        "Sun and Moon pull in one line",
+        "Fish jump more in bright moonlight",
       ],
       correctIndex: 1,
-      explanation: "At full and new moon the solar and lunar tides add.",
+      explanation: "At full and new moon the Sun, Moon, and Earth line up, so the solar and lunar tides add.",
     },
     vi: {
       question: "Đoán trước: vì sao thủy triều mạnh hơn vào ngày rằm?",
       choices: [
-        "Mặt Trăng nóng hơn",
-        "Mặt Trời và Mặt Trăng thẳng hàng, cùng góp sức kéo",
-        "Cá nhảy nhiều hơn",
+        "Trăng tròn thì nóng hơn nhiều",
+        "Mặt Trời và Mặt Trăng cùng góp sức kéo",
+        "Trăng sáng làm cá nhảy nhiều hơn",
       ],
       correctIndex: 1,
-      explanation: "Vào ngày rằm và ngày trăng mới, sức kéo của Mặt Trời và Mặt Trăng cộng lại.",
+      explanation: "Vào ngày rằm và ngày trăng mới, Mặt Trời, Mặt Trăng và Trái Đất thẳng hàng, nên hai sức kéo cộng lại.",
     },
   },
   coReadPrompts: {
@@ -128,11 +128,11 @@ export const midAutumnMoonTides = defineTopic({
           question: "Why can the rising Mid-Autumn Moon look huge?",
           choices: [
             "It moves closer for one night",
-            "Horizon illusion and comparison with objects",
-            "Lanterns magnify it",
+            "Our eyes are being tricked",
+            "Thousands of lanterns magnify it",
           ],
           correctIndex: 1,
-          explanation: "The Moon illusion makes the horizon Moon look larger.",
+          explanation: "This is the Moon illusion. Near the horizon, next to trees and houses, the Moon looks larger than it is.",
         },
         previewQuestion: "Did the Moon grow, or does it only look bigger near the horizon?",
         tryAtHome: {
@@ -191,12 +191,12 @@ export const midAutumnMoonTides = defineTopic({
         quiz: {
           question: "What mainly causes ocean tides?",
           choices: [
-            "Wind only",
-            "Differential gravity of Moon and Sun",
-            "The Moon illusion",
+            "Strong winds far out at sea",
+            "The pull of Moon and Sun",
+            "The Moon illusion at the horizon",
           ],
           correctIndex: 1,
-          explanation: "Tides are driven by gravity gradients, then shaped by coasts.",
+          explanation: "The pull is a little stronger on Earth's near side than on its far side. That difference drives the tides, and coasts then shape them.",
         },
         previewQuestion: "How should we separate illusion from gravitational tides?",
       },
@@ -213,12 +213,12 @@ export const midAutumnMoonTides = defineTopic({
         quiz: {
           question: "What does tidal dissipation slowly do?",
           choices: [
-            "Shrinks the Moon",
-            "Lengthens the day and pushes the Moon outward",
+            "Shrinks the Moon a little each year",
+            "Pushes the Moon farther away",
             "Stops Earth's rotation at once",
           ],
           correctIndex: 1,
-          explanation: "Friction transfers angular momentum from Earth to the Moon's orbit.",
+          explanation: "Friction transfers angular momentum from Earth's spin to the Moon's orbit, so our day also grows longer.",
         },
         previewQuestion: "Why is the equilibrium two-bulge picture not enough for a real harbor?",
         openQuestions: [
@@ -243,11 +243,11 @@ export const midAutumnMoonTides = defineTopic({
           question: "Vì sao trăng Trung thu lúc mới mọc có thể trông rất to?",
           choices: [
             "Trăng lại gần ta hơn đúng một đêm",
-            "Ảo giác khi trăng ở gần chân trời và gần cây, nhà",
+            "Mắt ta bị đánh lừa",
             "Đèn lồng làm trăng to ra",
           ],
           correctIndex: 1,
-          explanation: "Ảo giác Mặt Trăng làm trăng gần chân trời trông to hơn.",
+          explanation: "Đó là ảo giác Mặt Trăng. Khi ở gần chân trời, bên cạnh cây và nhà, trăng trông to hơn thật.",
         },
         previewQuestion: "Trăng to ra thật, hay chỉ trông to hơn khi ở gần chân trời?",
         tryAtHome: {
@@ -274,9 +274,9 @@ export const midAutumnMoonTides = defineTopic({
         quiz: {
           question: "Triều cường sóc vọng là gì?",
           choices: [
-            "Triều chỉ có vào mùa xuân",
-            "Triều mạnh hơn, gần ngày rằm hoặc ngày trăng mới",
-            "Triều do mưa",
+            "Triều chỉ có vào mùa xuân hằng năm",
+            "Triều mạnh quanh ngày rằm, trăng mới",
+            "Triều do mưa lớn đổ xuống biển",
           ],
           correctIndex: 1,
           explanation: "Triều cường sóc vọng xảy ra khi phần triều do Mặt Trời và do Mặt Trăng cộng lại.",
@@ -306,12 +306,12 @@ export const midAutumnMoonTides = defineTopic({
         quiz: {
           question: "Điều gì chủ yếu gây thủy triều đại dương?",
           choices: [
-            "Chỉ do gió",
-            "Chênh lệch lực hấp dẫn của Mặt Trăng và Mặt Trời",
-            "Ảo giác Mặt Trăng",
+            "Gió mạnh thổi ngoài khơi xa",
+            "Sức hút của Mặt Trăng và Mặt Trời",
+            "Ảo giác Mặt Trăng ở chân trời",
           ],
           correctIndex: 1,
-          explanation: "Chênh lệch lực hấp dẫn sinh ra thủy triều, rồi bờ biển làm triều thay đổi ở từng nơi.",
+          explanation: "Phía gần của Trái Đất bị hút mạnh hơn phía xa một chút. Chênh lệch ấy sinh ra thủy triều, rồi bờ biển làm triều thay đổi ở từng nơi.",
         },
         previewQuestion: "Làm sao phân biệt ảo giác với thủy triều do lực hấp dẫn?",
       },

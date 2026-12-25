@@ -1,0 +1,183 @@
+{
+  "slug": "what-is-plasma",
+  "category": "science",
+  "color": "ember",
+  "icon": "⚡",
+  "title": {
+    "en": "What is plasma?",
+    "vi": "Plasma là gì?"
+  },
+  "hook": {
+    "en": "It is rare in your house, but it fills the stars. Meet the fourth state of matter.",
+    "vi": "Trong nhà thì hiếm, nhưng các ngôi sao lại đầy ắp. Làm quen với trạng thái thứ tư nhé!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A loop of glowing plasma rises from the edge of the Sun. The picture was taken in ultraviolet light and colored red",
+      "vi": "Một vòng plasma phát sáng nhô lên từ rìa Mặt Trời. Ảnh chụp bằng tia cực tím rồi được tô màu đỏ"
+    },
+    "credit": "NASA/GSFC/Solar Dynamics Observatory",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA21768"
+  },
+  "guess": {
+    "question": {
+      "en": "Think of all the matter we can see in the universe. What is almost all of it?",
+      "vi": "Hãy nghĩ về tất cả vật chất ta nhìn thấy được trong vũ trụ. Gần như toàn bộ là gì?"
+    },
+    "choices": [
+      {
+        "en": "Solid rock, like Earth",
+        "vi": "Đá rắn, như Trái Đất"
+      },
+      {
+        "en": "Plasma, like the stars",
+        "vi": "Plasma, như các ngôi sao"
+      },
+      {
+        "en": "Water and ice, like the sea",
+        "vi": "Nước và băng, như biển cả"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Stars are giant balls of plasma, and there are huge numbers of them. Rocky places like Earth are the rare ones!",
+      "vi": "Ngôi sao là những quả cầu plasma khổng lồ, mà sao thì nhiều vô kể. Những nơi bằng đá như Trái Đất mới là của hiếm!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You know solids, liquids and gases. But the stars are made of something else. It is called plasma!\n\nPlasma starts as a gas. Give the gas lots of energy, and tiny bits called electrons break free. Now it is plasma, and it often glows.\n\nThe Sun is a giant ball of plasma. A flash of lightning is plasma too. So is the glow inside a neon sign.\n\nPlasma is rare on the ground. But out in space it is almost everywhere we look!",
+      "explorer": "Heat ice and you get water. Heat water and you get steam. What if you keep adding energy to a gas? You can get plasma, often called the fourth state of matter.\n\nIn a normal gas, each atom holds on to its electrons. In a plasma, some electrons have been knocked loose. The atoms left behind are called ions. Now there are charged bits everywhere, so plasma can carry electricity. Magnets can push it around too.\n\nYou have seen plasma. A lightning flash turns a thin path of air into plasma for a moment. Neon signs glow because electricity runs through the gas inside. And the Sun, like the other stars, is plasma through and through.\n\nScientists say that about 99 percent of all the matter we can see in the universe is plasma. Solid ground like ours is the odd one out!",
+      "adult": "We live in an unusual spot. Around us are solids, liquids and gases, while about 99 percent of the visible matter in the universe is plasma. Most of it is in stars and in the thin material between them.\n\nA plasma is a gas in which some electrons have broken free of their atoms. That takes energy, which can come from heat, strong electricity or powerful light. The result is a mix of negative electrons and positive ions. Because the pieces are charged, plasma conducts electricity and responds to magnetic fields. On the Sun, magnetic forces lift arches of plasma many times bigger than Earth.\n\nNot every plasma is scorching. Lightning can heat the air in its path to around 28,000 °C, about five times as hot as the Sun's surface. Yet in some plasmas only a small share of the atoms have lost electrons, and the gas as a whole stays close to room temperature. Neon signs work with this partly charged kind.\n\nPlasma is also useful. Factories use it to carve the tiny patterns on computer chips. High above us, sunlight keeps part of the air in a plasma state. That layer, the ionosphere, can bounce radio signals back to the ground. Before satellites, this helped people send messages far beyond the horizon.",
+      "deep_dive": "In 1879 William Crookes, who studied electricity in nearly empty glass tubes, suggested that he was looking at a fourth state of matter. The name plasma came in the 1920s from Irving Langmuir. A coworker remembered that the charged gas, carrying its particles along, reminded him of blood plasma carrying blood cells.\n\nUnlike melting or boiling, there is no exact temperature at which gas becomes plasma. More and more atoms lose electrons, and where you draw the line depends on what you want to study. Even a small share of freed electrons can change how the whole gas behaves.\n\nThe big difference is reach. In ordinary gas, atoms mostly affect each other when they bump. In plasma, charged particles pull and push over longer distances, so great crowds of them move together. That creates waves, swirls and sudden bursts. Moving charges also make magnetic fields, and those fields steer the charges in turn. This feedback makes plasma hard to predict.\n\nIt is also a central problem for fusion energy. To make hydrogen nuclei join, as they do in the Sun, engineers must hold a very hot plasma in place without letting it touch the walls. Magnetic fields can act as the container, but the plasma keeps finding ways to wriggle out.\n\nSpacecraft meet plasma as well. When a capsule returns to Earth, it squeezes and heats the air in front of it until a layer of plasma forms. The free electrons in it can block radio, and the crew may lose contact for up to several minutes.\n\nOne caution about that famous 99 percent. It counts only visible, ordinary matter, and some sources say 99.9. Most of the matter in the universe seems to be dark matter, which does not shine and is not plasma."
+    },
+    "vi": {
+      "kids": "Bạn đã biết chất rắn, chất lỏng và chất khí. Nhưng các ngôi sao lại làm từ thứ khác. Thứ ấy gọi là plasma!\n\nPlasma ban đầu là chất khí. Khi chất khí nhận thật nhiều năng lượng, những hạt tí hon tên là electron sẽ tách ra. Thế là thành plasma, và nó thường phát sáng.\n\nMặt Trời là một quả cầu plasma khổng lồ. Tia chớp cũng là plasma. Ánh sáng trong biển hiệu đèn neon cũng vậy.\n\nTrên mặt đất, plasma khá hiếm. Nhưng ngoài vũ trụ thì gần như nhìn đâu cũng thấy!",
+      "explorer": "Đun nước đá, ta được nước. Đun nước, ta được hơi nước. Còn nếu cứ truyền thêm năng lượng cho chất khí thì sao? Ta có thể được plasma, thường gọi là trạng thái thứ tư của vật chất.\n\nTrong chất khí bình thường, nguyên tử nào cũng giữ các electron của mình. Trong plasma, một số electron đã bị bứt ra. Nguyên tử bị mất electron gọi là ion. Lúc này khắp nơi đều có hạt mang điện, nên plasma dẫn được điện. Nam châm cũng có thể đẩy nó đi chỗ này chỗ khác.\n\nBạn từng thấy plasma rồi đấy. Tia chớp biến một đường không khí mảnh thành plasma trong chớp mắt. Đèn neon sáng lên vì có dòng điện chạy qua chất khí bên trong. Còn Mặt Trời, cũng như các ngôi sao khác, từ trong ra ngoài đều là plasma.\n\nCác nhà khoa học cho biết khoảng 99% vật chất mà ta nhìn thấy được trong vũ trụ là plasma. Mặt đất rắn chắc dưới chân ta mới là chuyện lạ!",
+      "adult": "Chúng ta sống ở một nơi khá đặc biệt. Quanh ta là chất rắn, chất lỏng và chất khí, trong khi khoảng 99% vật chất nhìn thấy được trong vũ trụ lại là plasma. Phần lớn nằm trong các ngôi sao và trong lớp vật chất loãng ở giữa chúng.\n\nPlasma là chất khí trong đó một số electron đã tách khỏi nguyên tử. Muốn vậy phải có năng lượng, có thể từ nhiệt, từ điện mạnh hay từ ánh sáng rất mạnh. Kết quả là một hỗn hợp gồm electron mang điện âm và ion mang điện dương. Vì các hạt đều mang điện, plasma dẫn điện và chịu tác dụng của từ trường. Trên Mặt Trời, lực từ nâng những vòm plasma lớn hơn Trái Đất nhiều lần.\n\nKhông phải plasma nào cũng nóng bỏng. Tia sét có thể làm không khí trên đường đi của nó nóng tới khoảng 28.000 °C, gấp chừng năm lần bề mặt Mặt Trời. Nhưng cũng có loại plasma chỉ một phần nhỏ nguyên tử bị mất electron, và cả khối khí chỉ ấm ngang nhiệt độ phòng. Đèn neon dùng loại plasma ion hóa một phần như thế.\n\nPlasma còn rất có ích. Các nhà máy dùng nó để khắc những đường nét tí hon trên chip máy tính. Trên cao, ánh nắng giữ cho một phần không khí luôn ở trạng thái plasma. Tầng ấy gọi là tầng điện li, có thể phản xạ sóng vô tuyến trở lại mặt đất. Thời chưa có vệ tinh, nhờ vậy mà người ta gửi được tin đi rất xa, vượt quá đường chân trời.",
+      "deep_dive": "Năm 1879, William Crookes, người nghiên cứu dòng điện trong những ống thủy tinh gần như không có không khí, cho rằng mình đang nhìn thấy trạng thái thứ tư của vật chất. Cái tên plasma ra đời vào những năm 1920, do Irving Langmuir đặt. Một đồng nghiệp kể rằng chất khí mang điện, cuốn theo các hạt trong nó, khiến ông nhớ đến huyết tương (tiếng Anh là \"blood plasma\") mang theo các tế bào máu.\n\nKhác với nóng chảy hay sôi, không có nhiệt độ chính xác nào để chất khí biến thành plasma. Số nguyên tử mất electron cứ tăng dần, còn vạch ranh giới ở đâu là tùy điều ta muốn nghiên cứu. Chỉ cần một phần nhỏ electron được tự do, cả khối khí đã có thể cư xử khác hẳn.\n\nKhác biệt lớn nằm ở tầm ảnh hưởng. Trong chất khí thường, các nguyên tử hầu như chỉ tác động lên nhau khi va chạm. Trong plasma, các hạt mang điện hút và đẩy nhau từ xa hơn, nên cả đám đông hạt cùng chuyển động. Từ đó sinh ra sóng, xoáy và những đợt bùng phát bất ngờ. Điện tích chuyển động lại tạo ra từ trường, rồi chính từ trường đó lái các điện tích. Vòng tác động qua lại này khiến plasma rất khó đoán.\n\nĐây cũng là bài toán trung tâm của năng lượng nhiệt hạch. Muốn các hạt nhân hydrogen kết hợp với nhau như trong Mặt Trời, các kỹ sư phải giữ khối plasma cực nóng đứng yên mà không để nó chạm vào thành lò. Từ trường có thể làm \"chiếc bình\" chứa, nhưng plasma cứ luôn tìm cách lách ra ngoài.\n\nTàu vũ trụ cũng gặp plasma. Khi trở về Trái Đất, khoang tàu nén và nung nóng không khí phía trước, tạo ra một lớp plasma. Các electron tự do trong đó có thể chặn sóng vô tuyến, khiến phi hành đoàn mất liên lạc đến vài phút.\n\nMột lưu ý về con số 99% nổi tiếng kia. Nó chỉ tính vật chất thông thường mà ta nhìn thấy, và có nguồn ghi là 99,9%. Phần lớn vật chất trong vũ trụ dường như là vật chất tối, thứ không phát sáng và cũng không phải plasma."
+    }
+  },
+  "didYouKnow": {
+    "en": "Lightning can make the air in its path about five times as hot as the surface of the Sun!",
+    "vi": "Tia sét có thể làm không khí trên đường đi của nó nóng gấp khoảng năm lần bề mặt Mặt Trời!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "plasma",
+        "vi": "plasma"
+      },
+      "meaning": {
+        "en": "Gas with so much energy that some electrons have broken free.",
+        "vi": "Chất khí nhận nhiều năng lượng đến mức một số electron đã tách ra."
+      }
+    },
+    {
+      "term": {
+        "en": "electron",
+        "vi": "electron"
+      },
+      "meaning": {
+        "en": "A tiny, light bit that belongs to an atom and carries electric charge.",
+        "vi": "Hạt rất nhẹ thuộc về nguyên tử và mang điện."
+      }
+    },
+    {
+      "term": {
+        "en": "ion",
+        "vi": "ion"
+      },
+      "meaning": {
+        "en": "An atom that has lost or gained electrons.",
+        "vi": "Nguyên tử đã mất bớt hoặc nhận thêm electron."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which of these is a giant ball of plasma?",
+        "vi": "Đâu là một quả cầu plasma khổng lồ?"
+      },
+      "choices": [
+        {
+          "en": "The Moon",
+          "vi": "Mặt Trăng"
+        },
+        {
+          "en": "Earth",
+          "vi": "Trái Đất"
+        },
+        {
+          "en": "The Sun",
+          "vi": "Mặt Trời"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The Sun is a star, and stars are made of plasma. The Moon and Earth are mostly rock and metal.",
+        "vi": "Mặt Trời là một ngôi sao, mà sao thì làm từ plasma. Mặt Trăng và Trái Đất chủ yếu là đá và kim loại."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens when a gas turns into plasma?",
+        "vi": "Khi chất khí biến thành plasma, chuyện gì xảy ra?"
+      },
+      "choices": [
+        {
+          "en": "Electrons break free",
+          "vi": "Các electron tách ra"
+        },
+        {
+          "en": "It freezes solid",
+          "vi": "Nó đông cứng lại"
+        },
+        {
+          "en": "It turns into water",
+          "vi": "Nó biến thành nước"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "With enough energy, electrons get away from their atoms. That is what makes plasma special.",
+        "vi": "Khi có đủ năng lượng, các electron rời khỏi nguyên tử. Đó là điều làm plasma khác biệt."
+      }
+    }
+  ],
+  "related": [
+    "why-the-sun-shines",
+    "how-lightning-forms",
+    "aurora-lights",
+    "what-are-the-states-of-matter"
+  ],
+  "sources": [
+    {
+      "title": "US Department of Energy: DOE Explains Plasma",
+      "url": "https://www.energy.gov/science/doe-explainsplasma"
+    },
+    {
+      "title": "NASA Scientific Visualization Studio: What is Plasma?",
+      "url": "https://svs.gsfc.nasa.gov/14299"
+    },
+    {
+      "title": "NASA Scientific Visualization Studio: Radio signals and the ionosphere",
+      "url": "https://svs.gsfc.nasa.gov/5240"
+    },
+    {
+      "title": "US National Weather Service: How Hot Is Lightning?",
+      "url": "https://weather.gov/safety/lightning-temperature"
+    },
+    {
+      "title": "Aerospace America: Blackout busters",
+      "url": "https://aerospaceamerica.aiaa.org/departments/blackout-busters/"
+    },
+    {
+      "title": "Wikipedia: Plasma (physics)",
+      "url": "https://en.wikipedia.org/wiki/Plasma_(physics)"
+    }
+  ]
+}

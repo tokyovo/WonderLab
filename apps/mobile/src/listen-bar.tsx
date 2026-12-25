@@ -18,8 +18,8 @@ import {
   type SpeechEngine,
   type VoiceInfo,
 } from "./narration.ts";
-import { RADIUS, SPACE } from "./theme.ts";
-import { Button, Txt } from "./ui.tsx";
+import { SPACE } from "./theme.ts";
+import { Button, Card, Txt } from "./ui.tsx";
 
 const engine: SpeechEngine = {
   speak: (text, options) => Speech.speak(text, options),
@@ -101,42 +101,14 @@ export function useNarration(
   };
 }
 
+// What goes with the voice once it has been started: its speed, where it is, and
+// what to do when the phone has no voice.
 export function ListenBar({ narration }: { narration: Narration }) {
-  const { state, dispatch, theme, locale } = useApp();
+  const { state, dispatch, locale } = useApp();
   const t = UI[locale];
   const playing = narration.state.status === "playing";
   return (
-    <View
-      testID="listen-bar"
-      accessibilityLabel={t.listenTitle}
-      style={{
-        gap: SPACE.sm,
-        padding: SPACE.md,
-        borderRadius: RADIUS.md,
-        borderWidth: theme.highContrast ? 2 : 1,
-        borderColor: theme.highContrast ? theme.palette.ink : theme.palette.line,
-        backgroundColor: theme.palette.card,
-      }}
-    >
-      <Txt size={13} tone="muted" bold>
-        {t.listenTitle}
-      </Txt>
-      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
-        <Button
-          testID="listen-play"
-          variant="primary"
-          label={`▶ ${t.listen}`}
-          accessibilityLabel={t.listen}
-          onPress={narration.play}
-        />
-        <Button
-          testID="listen-stop"
-          label={`■ ${t.stop}`}
-          accessibilityLabel={t.stop}
-          disabled={!playing}
-          onPress={narration.stop}
-        />
-      </View>
+    <Card testID="listen-bar" style={{ paddingVertical: SPACE.md, gap: SPACE.sm }}>
       <View
         accessibilityRole="radiogroup"
         accessibilityLabel={t.speed}
@@ -171,6 +143,6 @@ export function ListenBar({ narration }: { narration: Narration }) {
           </Txt>
         </View>
       ) : null}
-    </View>
+    </Card>
   );
 }

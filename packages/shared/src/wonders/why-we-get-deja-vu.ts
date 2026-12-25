@@ -8,7 +8,7 @@ export const whyWeGetDejaVu = defineWonder({
   hook: t("Mix a place and a memory to trick a brain.", "Trộn một nơi chốn với một ký ức để đánh lừa bộ não."),
   guess: {
     question: t("You walk into a new room and feel you have been there before. What may be fooling you?", "Bạn bước vào căn phòng lạ mà thấy như từng đến rồi. Điều gì có thể đã đánh lừa bạn?"),
-    choices: [t("You saw the future in a dream", "Bạn đã mơ thấy tương lai"), t("You lived there in another life", "Bạn từng sống ở đó kiếp trước"), t("It is arranged like a place you forgot", "Nó được sắp xếp giống một nơi bạn đã quên")],
+    choices: [t("You saw the future in a dream", "Bạn đã mơ thấy tương lai"), t("You lived there in another life", "Bạn từng sống ở đó kiếp trước"), t("It is arranged like a place you forgot", "Nó giống một nơi bạn đã quên")],
     correct: 2,
     why: t("In experiments, a new scene laid out like a forgotten one made déjà vu more likely.", "Trong thí nghiệm, cảnh mới có cách sắp xếp giống một cảnh đã quên làm người ta dễ bị déjà vu hơn."),
   },

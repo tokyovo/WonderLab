@@ -8,7 +8,7 @@ export const howWritingBegan = defineWonder({
   hook: t("Follow a lump of clay on its long trip to the letters in your name.", "Theo chân một cục đất sét đến tận những chữ cái trong tên bạn."),
   guess: {
     question: t("In Iraq, people pressed the oldest writing we know into clay. What was it for?", "Ở Iraq, người xưa ấn những chữ viết cổ nhất ta biết lên đất sét. Để làm gì nhỉ?"),
-    choices: [t("Telling bedtime stories", "Kể chuyện trước khi ngủ"), t("Keeping count of things like grain", "Ghi số lượng những thứ như thóc lúa"), t("Sending secret messages", "Gửi tin nhắn bí mật")],
+    choices: [t("Telling bedtime stories", "Kể chuyện trước khi ngủ"), t("Counting things like grain", "Ghi sổ những thứ như thóc lúa"), t("Sending secret messages to spies", "Gửi mật thư cho các điệp viên")],
     correct: 1,
     why: t("The first writers we know of were counting goods, a bit like a shop's receipt. Stories came hundreds of years later.", "Những người viết đầu tiên ta biết ghi chép hàng hóa, hơi giống hóa đơn. Mấy trăm năm sau mới có truyện."),
   },
@@ -55,9 +55,9 @@ export const howWritingBegan = defineWonder({
   prove: [
     {
       question: t("Why was writing down sounds such a big step?", "Vì sao ghi được âm thanh lại là một bước tiến lớn?"),
-      choices: [t("It made the clay softer", "Đất sét trở nên mềm hơn"), t("It used up fewer sheep", "Tốn ít cừu hơn"), t("You could write any word, even a name", "Viết được mọi từ, kể cả tên người")],
+      choices: [t("It made the clay softer", "Đất sét trở nên mềm hơn"), t("It used up far fewer sheep", "Tốn ít cừu hơn"), t("You could write any word", "Viết được mọi từ")],
       correct: 2,
-      why: t("A picture can show a thing. Signs for sounds can catch everything we say.", "Hình vẽ chỉ cho thấy đồ vật. Dấu ghi âm giữ lại được mọi điều ta nói."),
+      why: t("A picture can show a thing. Signs for sounds can catch everything we say, even a name.", "Hình vẽ chỉ cho thấy đồ vật. Dấu ghi âm giữ lại được mọi điều ta nói, kể cả tên người."),
     },
     {
       question: t("A new alphabet has only about 20 signs. Another script has 400. Which is quicker to learn?", "Một bảng chữ cái chỉ có khoảng 20 dấu. Loại chữ kia có 400 dấu. Loại nào học nhanh hơn?"),

@@ -146,9 +146,9 @@ export const howEvolutionWorks = defineTopic({
         didYouKnow: "Feathers seem to have evolved first for warmth. Flight came later.",
         quiz: {
           question: "What does \"fit\" mean in evolution?",
-          choices: ["Strong and fast", "Suited to leaving offspring in a given environment", "Closest to perfection"],
+          choices: ["Being strong and very fast", "Good at leaving offspring", "Being closest to perfection"],
           correctIndex: 1,
-          explanation: "Fitness is about reproductive success in particular conditions.",
+          explanation: "Fitness is about reproductive success in a given environment. What works well in one place may fail in another.",
         },
         previewQuestion: "How do scientists know that birds, and not something else, changed the moths?",
       },
@@ -200,7 +200,7 @@ export const howEvolutionWorks = defineTopic({
         didYouKnow: "Charles Darwin và Alfred Russel Wallace đều tự tìm ra chọn lọc tự nhiên. Ý tưởng của hai ông được công bố cùng nhau năm 1858.",
         quiz: {
           question: "Màu sẫm của bướm đến từ đâu?",
-          choices: ["Một thay đổi tình cờ trong DNA", "Do ăn phải muội than", "Do bướm muốn trốn"],
+          choices: ["Một thay đổi tình cờ trong DNA", "Do bướm ăn phải nhiều muội than", "Do bướm muốn trốn cho thật kỹ"],
           correctIndex: 0,
           explanation: "Đột biến tạo ra cánh sẫm, còn chọn lọc làm nó trở nên phổ biến.",
         },
@@ -219,9 +219,9 @@ export const howEvolutionWorks = defineTopic({
         didYouKnow: "Lông vũ có lẽ ban đầu tiến hóa để giữ ấm. Việc bay đến sau.",
         quiz: {
           question: "Trong tiến hóa, “thích nghi” nghĩa là gì?",
-          choices: ["Khỏe và nhanh", "Phù hợp để lại con cháu trong một môi trường nhất định", "Gần với sự hoàn hảo nhất"],
+          choices: ["Khỏe mạnh và chạy thật nhanh", "Để lại được nhiều con cháu", "Gần với sự hoàn hảo nhất"],
           correctIndex: 1,
-          explanation: "Độ thích nghi nói về khả năng sinh sản thành công trong những điều kiện cụ thể.",
+          explanation: "Độ thích nghi nói về khả năng sinh sản thành công trong một môi trường nhất định. Hợp ở nơi này chưa chắc hợp ở nơi khác.",
         },
         previewQuestion: "Làm sao biết chính chim, chứ không phải thứ gì khác, đã làm đàn bướm thay đổi?",
       },

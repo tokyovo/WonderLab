@@ -57,7 +57,7 @@ export function Icon({ name, size = 24, tone = "ink", filled = false }: { name: 
   const color = theme.palette[tone];
   const solid = isSolid(name);
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
+    <Svg width={size} height={size} viewBox="0 0 24 24" style={{ flexShrink: 0 }} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
       <Path
         d={solid ? SOLIDS[name] : LINES[name]}
         fill={solid || filled ? color : "none"}

@@ -1,0 +1,183 @@
+{
+  "slug": "dust-storms-on-mars",
+  "category": "space",
+  "color": "ember",
+  "icon": "🌪️",
+  "title": {
+    "en": "Dust storms that hide a planet",
+    "vi": "Bão bụi che kín cả hành tinh"
+  },
+  "hook": {
+    "en": "On Mars, a dust storm can cover the whole planet, yet it could not knock you over.",
+    "vi": "Bão bụi Sao Hỏa có thể phủ kín cả hành tinh mà vẫn không xô ngã được em."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Mars in May 2018 on the left, with clear dark markings, and in July 2018 on the right, hidden by an orange haze of dust",
+      "vi": "Sao Hỏa tháng 5 năm 2018 (bên trái) còn rõ các vùng tối, và tháng 7 năm 2018 (bên phải) bị màn bụi màu cam che mờ"
+    },
+    "credit": "NASA/JPL-Caltech/MSSS",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA22487"
+  },
+  "guess": {
+    "question": {
+      "en": "The strongest storm wind on Mars blows at almost 100 km an hour. How would it feel?",
+      "vi": "Gió bão mạnh nhất trên Sao Hỏa thổi gần 100 km một giờ. Ta sẽ cảm thấy thế nào?"
+    },
+    "choices": [
+      {
+        "en": "Like a gentle breeze",
+        "vi": "Như một làn gió nhẹ"
+      },
+      {
+        "en": "Like a hurricane",
+        "vi": "Như một cơn bão lớn"
+      },
+      {
+        "en": "Like being hit by a truck",
+        "vi": "Như bị xe tải đâm"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The air on Mars is only about one hundredth as thick as ours. There is so little of it that even fast wind pushes softly.",
+      "vi": "Không khí trên Sao Hỏa chỉ đặc bằng khoảng một phần trăm ở Trái Đất. Ít không khí như vậy nên gió nhanh cũng chỉ đẩy rất nhẹ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Mars has the biggest dust storms we know of. Some of them grow and grow until they cover the whole planet!\n\nBut the wind in a storm would not knock you down. The air on Mars is very, very thin. Even a fast wind would feel like a soft breeze.\n\nThe dust is the real trouble. It floats high up and hides the Sun, so the day turns dark. Robots that need sunshine for power can run out of energy.",
+      "explorer": "Every year, dust storms as big as a continent sweep over Mars and last for weeks. Now and then, one grows until the entire planet disappears behind a brownish haze. That happens about once every five and a half Earth years on average.\n\nYou might expect such a storm to throw rocks and tear down buildings. It would not. The wind can reach nearly 100 kilometers an hour, but the air is only about 1 percent as dense as ours. It would push you about as hard as a light breeze at home.\n\nDust causes the problems. The grains are finer than flour and cling to everything. In June 2018, a global storm turned day into night over the rover Opportunity, which got its power from sunlight. It had been built to last 90 Martian days and had kept going for more than 14 years. After that storm, it never called home again.",
+      "adult": "When Mariner 9 reached Mars in 1971, its cameras showed almost nothing. A storm had buried the planet in dust, and only the tops of a few giant volcanoes stuck out. The team had to wait for the air to clear.\n\nMars gets continent-sized storms every year. About once in three Martian years, on average, one of them spreads until it wraps the whole globe. Movies like to show astronauts being blown away, but that part is fiction. The top winds are around 100 kilometers an hour, and since the air is about a hundred times thinner than ours, they push no harder than a gentle breeze.\n\nThe dust itself is a more serious enemy. It creeps into gears, sticks to solar panels and blocks the Sun. The storm of 2018 ended the mission of the rover Opportunity, which lived on sunlight. Curiosity, which runs on nuclear power, drove on through the gloom.\n\nStorms on Mars are electric, too. In 2025, scientists reported that the microphone on the Perseverance rover had picked up 55 small sparks. Sixteen came as dust devils passed right over it. The grains rub together and build up a charge, much like socks on a carpet. Each spark is roughly as strong as the little shock you can get from a doorknob.",
+      "deep_dive": "The physics behind the gentle storm is simple. The push of wind depends on the density of the air and on the square of its speed. With air at roughly 1 percent of Earth's density, a Martian wind of 97 kilometers an hour presses on you about as hard as one of 10 to 12 kilometers an hour here. Yet it can lift dust, because the grains are extremely small and gravity is weak. Once they are up, they stay up for weeks.\n\nWhat makes a storm go global is still not known. The weather on Mars is otherwise very regular, since there are no oceans to store heat and shift the winds from year to year. So why do most years pass without a planet-wide storm? One idea is that the dust has to be in the right places. A great storm may strip a region bare, and it could take years for enough dust to settle there again.\n\nSunshine may set things off. In 2024, Heshani Pieris and Paul Hayne at the University of Colorado Boulder reported that about two thirds of the major storms they studied followed a spell of unusually warm, sunny weather. Warm ground heats the air just above it, and rising air can carry dust along. They were careful to say that this is a link and not yet proof of a cause.\n\nThe sparks recorded by Perseverance add another piece. Thin air breaks down electrically more easily than ours, so even small charges can jump. Of the 55 events, 35 came with gusty fronts during regional storms. Such discharges can drive chemical reactions that make strong oxidants, which may destroy traces of ancient life near the surface. They may also affect how grains get off the ground.\n\nFor anyone planning to send people, forecasts matter. A crew would have little to fear from the wind, but plenty from weeks of darkness and grit in every seal."
+    },
+    "vi": {
+      "kids": "Sao Hỏa có những cơn bão bụi lớn nhất mà ta biết. Có cơn cứ lớn dần, lớn dần cho đến khi phủ kín cả hành tinh!\n\nNhưng gió bão ở đó không xô ngã được em đâu. Không khí trên Sao Hỏa rất, rất loãng. Gió có nhanh thì cũng chỉ như một làn gió nhẹ.\n\nBụi mới thật sự gây rắc rối. Bụi bay lên cao, che mất Mặt Trời, khiến ban ngày cũng tối. Những chú rô-bốt chạy bằng ánh nắng có thể bị hết năng lượng.",
+      "explorer": "Năm nào trên Sao Hỏa cũng có những cơn bão bụi rộng bằng cả một châu lục, kéo dài hàng tuần. Thỉnh thoảng, một cơn bão lớn lên đến mức cả hành tinh biến mất sau màn bụi nâu. Trung bình khoảng năm năm rưỡi (tính theo năm Trái Đất) mới có một lần như thế.\n\nEm có thể nghĩ cơn bão như vậy sẽ ném đá tung tóe và quật đổ nhà cửa. Không phải đâu. Gió có thể đạt gần 100 kilômét một giờ, nhưng không khí ở đó chỉ đặc bằng khoảng 1% ở Trái Đất. Nó đẩy em nhẹ như một cơn gió hiu hiu.\n\nChính bụi mới gây chuyện. Hạt bụi mịn hơn cả bột mì và bám vào mọi thứ. Tháng 6 năm 2018, một cơn bão toàn cầu biến ngày thành đêm ở nơi xe tự hành Opportunity đang làm việc. Chiếc xe này chạy bằng ánh nắng. Nó được chế tạo để hoạt động 90 ngày Sao Hỏa, vậy mà đã chạy suốt hơn 14 năm. Sau cơn bão ấy, nó không bao giờ gọi về Trái Đất nữa.",
+      "adult": "Khi tàu Mariner 9 tới Sao Hỏa năm 1971, máy ảnh của nó gần như chẳng thấy gì. Một cơn bão đã chôn vùi cả hành tinh trong bụi, chỉ còn đỉnh vài ngọn núi lửa khổng lồ nhô lên. Nhóm điều khiển đành phải chờ trời quang.\n\nNăm nào Sao Hỏa cũng có những cơn bão rộng bằng cả châu lục. Trung bình cứ khoảng ba năm Sao Hỏa, một cơn trong số đó lan ra bao trùm toàn bộ hành tinh. Phim ảnh thích chiếu cảnh phi hành gia bị gió cuốn bay, nhưng đó chỉ là chuyện hư cấu. Gió mạnh nhất khoảng 100 kilômét một giờ, mà không khí lại loãng hơn ở Trái Đất chừng một trăm lần, nên sức đẩy chỉ ngang một làn gió nhẹ, còn thua xa gió bão ở miền Trung nước ta.\n\nBụi mới là kẻ thù đáng ngại. Nó chui vào bánh răng, bám lên tấm pin mặt trời và che khuất ánh nắng. Cơn bão năm 2018 đã chấm dứt sứ mệnh của xe tự hành Opportunity, vốn sống nhờ ánh nắng. Còn xe Curiosity chạy bằng năng lượng hạt nhân thì vẫn tiếp tục đi trong cảnh tối tăm.\n\nBão trên Sao Hỏa còn có điện. Năm 2025, các nhà khoa học công bố rằng micrô trên xe Perseverance đã thu được 55 tia lửa điện nhỏ. Mười sáu tia xuất hiện đúng lúc lốc bụi đi ngang qua xe. Các hạt bụi cọ vào nhau rồi tích điện, giống như khi ta cởi áo len vào ngày hanh khô. Mỗi tia chỉ mạnh cỡ cú giật tí tách khi ta chạm vào tay nắm cửa.",
+      "deep_dive": "Vì sao bão to mà gió lại nhẹ? Vật lý ở đây khá đơn giản. Sức đẩy của gió phụ thuộc vào mật độ không khí và bình phương tốc độ. Với mật độ chỉ khoảng 1% của Trái Đất, gió Sao Hỏa 97 kilômét một giờ đẩy ta mạnh ngang gió 10 đến 12 kilômét một giờ ở đây. Thế nhưng nó vẫn nâng được bụi, vì hạt bụi cực nhỏ và trọng lực thì yếu. Một khi đã bay lên, bụi lơ lửng suốt nhiều tuần.\n\nĐiều gì khiến một cơn bão lan ra toàn cầu thì đến nay vẫn chưa rõ. Ngoài chuyện đó, thời tiết Sao Hỏa rất đều đặn, vì ở đấy không có đại dương tích nhiệt và làm gió thay đổi từ năm này sang năm khác. Vậy tại sao phần lớn các năm lại không có bão toàn cầu? Một ý kiến cho rằng bụi phải nằm đúng chỗ. Một cơn bão lớn có thể thổi sạch bụi ở một vùng, và phải nhiều năm sau bụi mới lắng xuống đủ dày trở lại.\n\nÁnh nắng có thể là thứ châm ngòi. Năm 2024, Heshani Pieris và Paul Hayne ở Đại học Colorado Boulder (Mỹ) cho biết khoảng hai phần ba số cơn bão lớn mà họ nghiên cứu xảy ra sau một đợt thời tiết nắng ấm khác thường. Mặt đất ấm làm nóng lớp không khí sát bên trên, và không khí bốc lên có thể mang theo bụi. Họ cũng thận trọng nói rằng đây mới là mối liên hệ, chưa phải bằng chứng về nguyên nhân.\n\nNhững tia lửa điện mà Perseverance ghi được bổ sung thêm một mảnh ghép. Không khí loãng dễ bị phóng điện hơn không khí của ta, nên điện tích nhỏ cũng đủ tạo tia lửa. Trong 55 lần, có 35 lần đi cùng những đợt gió giật trong các cơn bão khu vực. Các tia lửa này có thể gây ra phản ứng hóa học tạo chất oxy hóa mạnh, thứ có khả năng phá hủy dấu vết sự sống cổ xưa ở gần bề mặt. Chúng cũng có thể ảnh hưởng đến việc hạt bụi rời khỏi mặt đất.\n\nVới những ai muốn đưa người lên đó, dự báo bão là chuyện quan trọng. Phi hành đoàn chẳng mấy phải sợ gió, nhưng rất đáng lo về nhiều tuần tăm tối và bụi lọt vào mọi khe hở."
+    }
+  },
+  "didYouKnow": {
+    "en": "When the spacecraft Mariner 9 reached Mars in 1971, a storm hid almost everything. Only the tops of a few giant volcanoes poked out!",
+    "vi": "Khi tàu Mariner 9 tới Sao Hỏa năm 1971, bão bụi che gần hết mọi thứ. Chỉ có đỉnh vài ngọn núi lửa khổng lồ nhô lên!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dust",
+        "vi": "bụi"
+      },
+      "meaning": {
+        "en": "Tiny, dry bits so small that they float in the air.",
+        "vi": "Những hạt khô li ti, nhỏ đến mức lơ lửng được trong không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "breeze",
+        "vi": "gió nhẹ"
+      },
+      "meaning": {
+        "en": "A soft, light wind.",
+        "vi": "Làn gió thổi êm và nhẹ."
+      }
+    },
+    {
+      "term": {
+        "en": "solar panel",
+        "vi": "tấm pin mặt trời"
+      },
+      "meaning": {
+        "en": "A flat sheet that turns sunlight into electricity.",
+        "vi": "Tấm phẳng biến ánh nắng thành điện."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why are dust storms a problem for some robots on Mars?",
+        "vi": "Vì sao bão bụi gây khó cho một số rô-bốt trên Sao Hỏa?"
+      },
+      "choices": [
+        {
+          "en": "The wind blows them into space",
+          "vi": "Gió thổi chúng bay vào vũ trụ"
+        },
+        {
+          "en": "The dust hides the Sun",
+          "vi": "Bụi che mất ánh nắng"
+        },
+        {
+          "en": "The dust makes them too wet",
+          "vi": "Bụi làm chúng ướt sũng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Solar panels need light. In 2018 a storm made it so dark that the rover Opportunity went silent.",
+        "vi": "Tấm pin mặt trời cần ánh sáng. Năm 2018, bão làm trời tối đến mức xe Opportunity im tiếng mãi mãi."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Mariner 9 see when it first got to Mars?",
+        "vi": "Mariner 9 thấy gì khi vừa tới Sao Hỏa?"
+      },
+      "choices": [
+        {
+          "en": "Blue oceans under white clouds",
+          "vi": "Biển xanh dưới những đám mây trắng"
+        },
+        {
+          "en": "A bright blue planet",
+          "vi": "Một hành tinh xanh biếc"
+        },
+        {
+          "en": "Dust and a few volcano tops",
+          "vi": "Bụi và vài đỉnh núi lửa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It had to wait for the dust to settle before it could map the planet.",
+        "vi": "Nó phải chờ bụi lắng xuống mới lập được bản đồ hành tinh."
+      }
+    }
+  ],
+  "related": [
+    "why-mars-is-red",
+    "olympus-mons-giant-volcano",
+    "how-ingenuity-flew-on-mars",
+    "how-rovers-drive-on-mars"
+  ],
+  "sources": [
+    {
+      "title": "NASA: The fact and fiction of Martian dust storms",
+      "url": "https://www.nasa.gov/solar-system/the-fact-and-fiction-of-martian-dust-storms/"
+    },
+    {
+      "title": "Smithsonian Air and Space Quarterly: Attack of the Martian dust storms",
+      "url": "https://airandspace.si.edu/air-and-space-quarterly/spring-2022/attack-martian-dust-storms"
+    },
+    {
+      "title": "NASA: Rover detects electric sparks in Mars dust devils (2025)",
+      "url": "https://www.nasa.gov/?p=933955"
+    },
+    {
+      "title": "University of Colorado Boulder: How Mars dust storms can engulf the planet (2024)",
+      "url": "https://www.colorado.edu/today/node/53829"
+    },
+    {
+      "title": "NASA Science: Opportunity mission on Mars comes to an end",
+      "url": "https://science.nasa.gov/missions/mer/nasas-opportunity-rover-mission-on-mars-comes-to-end"
+    },
+    {
+      "title": "NASA Science: Opportunity",
+      "url": "https://science.nasa.gov/mission/mer-opportunity/"
+    }
+  ]
+}

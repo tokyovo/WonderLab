@@ -7,14 +7,14 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Svg, { Defs, LinearGradient, Path, Rect, Stop } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
 import { GRID_GAP } from "./grid.ts";
-import { Icon } from "./icon.tsx";
+import { Icon, type IconName } from "./icon.tsx";
 import { SPACE } from "./theme.ts";
 import { Title, Txt, styles as shared } from "./ui.tsx";
 import { useTextScale } from "./use-grid.ts";
 
 // Parts of the window: "tall" where the picture is the invitation, "low" where
-// words follow it.
-const HEADER = { tall: { wide: 0.88, high: 0.46 }, low: { wide: 0.75, high: 0.4 } } as const;
+// words follow it, and "slim" where those words are many.
+const HEADER = { tall: { wide: 0.88, high: 0.46 }, low: { wide: 0.7, high: 0.36 }, slim: { wide: 0.5, high: 0.25 } } as const;
 const HILL = 44;
 // The phone's clock and battery are white over a picture, so it is dark there.
 const SHADE_FADE = 28;
@@ -22,7 +22,7 @@ const SHADE_FADE = 28;
 // A screen whose picture runs to the edges and ends in the paper hill. The hill
 // is the app's signature and belongs nowhere else. `controls` sit on the
 // picture, so each needs a surface of its own, as RoundButton has.
-export function PictureScreen({ testID, art, size, controls, children, scroll }: {
+export function PictureScreen({ testID, art, size, controls, children, scroll, onHeader }: {
   testID: string;
   // Anything that fills its box, such as Art.
   art: ReactNode;
@@ -30,6 +30,8 @@ export function PictureScreen({ testID, art, size, controls, children, scroll }:
   controls: ReactNode;
   children: ReactNode;
   scroll?: Ref<ComponentRef<typeof ScrollView>>;
+  // How tall the picture is, for scrolling to something under it.
+  onHeader?: (height: number) => void;
 }) {
   const { theme } = useApp();
   const { palette } = theme;
@@ -51,7 +53,10 @@ export function PictureScreen({ testID, art, size, controls, children, scroll }:
       >
         <View
           style={{ minHeight: Math.round(Math.min(width * wide, height * high)) + insets.top, paddingBottom: HILL }}
-          onLayout={({ nativeEvent }) => setHeader(nativeEvent.layout.height)}
+          onLayout={({ nativeEvent }) => {
+            setHeader(nativeEvent.layout.height);
+            onHeader?.(nativeEvent.layout.height);
+          }}
         >
           <View style={StyleSheet.absoluteFill}>{art}</View>
           {insets.top > 0 ? <Shade height={insets.top} /> : null}
@@ -101,53 +106,62 @@ const ROW_SCALE = 1.5;
 
 // A picture with a name, and the whole of it opens something. With a `width` it
 // is a tile in a grid, without one a row with its picture beside the words.
-export function PictureCard({ testID, art, title, note, locked = false, width, accessibilityLabel, onPress, children }: {
+export function PictureCard({ testID, art, title, note, mark, locked = false, width, accessibilityLabel, onPress, action, children }: {
   testID: string;
   art: ReactNode;
   title: string;
   note?: string | undefined;
+  // Shows on the picture what a tap does, where the lock would be.
+  mark?: Extract<IconName, "play" | "book"> | undefined;
   // Draws the lock. The accessibilityLabel has to say it too.
   locked?: boolean;
-  width?: number;
+  width?: number | undefined;
   accessibilityLabel: string;
   onPress: () => void;
+  // One more control, in a strip of its own along the bottom. It is not inside
+  // the part that opens the card, or a screen reader could not reach it.
+  action?: ReactNode;
   // Stars, a progress bar or marks, under the words.
   children?: ReactNode;
 }) {
   const { theme } = useApp();
+  const [pressed, setPressed] = useState(false);
   const row = useTextScale() <= ROW_SCALE && width === undefined;
   return (
-    <Pressable
-      testID={testID}
-      accessibilityRole="link"
-      accessibilityLabel={accessibilityLabel}
-      onPress={onPress}
-      style={({ pressed }) => [
-        theme.surface,
-        styles.card,
-        row ? styles.row : null,
-        width === undefined ? null : { width },
-        { transform: [{ scale: pressed ? 0.98 : 1 }] },
-      ]}
-    >
-      <View style={row ? styles.rowArt : styles.tileArt}>
-        {art}
-        {locked ? (
-          <View style={styles.lock}>
-            <Icon name="lock" size={18} tone="onBrand" />
-          </View>
-        ) : null}
-      </View>
-      <View style={[styles.words, row ? styles.rowWords : null]}>
-        <Title>{title}</Title>
-        {note ? (
-          <Txt size={15} tone="muted">
-            {note}
-          </Txt>
-        ) : null}
-        {children}
-      </View>
-    </Pressable>
+    <View style={[theme.surface, styles.card, width === undefined ? null : { width }, { transform: [{ scale: pressed ? 0.98 : 1 }] }]}>
+      <Pressable
+        testID={testID}
+        accessibilityRole="link"
+        accessibilityLabel={accessibilityLabel}
+        onPress={onPress}
+        onPressIn={() => setPressed(true)}
+        onPressOut={() => setPressed(false)}
+        style={[styles.face, row ? styles.row : null]}
+      >
+        <View style={row ? styles.rowArt : styles.tileArt}>
+          {art}
+          {locked ? (
+            <View style={[styles.mark, styles.lock]}>
+              <Icon name="lock" size={18} tone="onBrand" />
+            </View>
+          ) : mark ? (
+            <View style={[theme.surface, styles.mark]}>
+              <Icon name={mark} size={18} />
+            </View>
+          ) : null}
+        </View>
+        <View style={[styles.words, row ? styles.rowWords : null]}>
+          <Title>{title}</Title>
+          {note ? (
+            <Txt size={15} tone="muted">
+              {note}
+            </Txt>
+          ) : null}
+          {children}
+        </View>
+      </Pressable>
+      {action ? <View style={{ borderTopWidth: theme.highContrast ? 2 : 1, borderColor: theme.palette.line }}>{action}</View> : null}
+    </View>
   );
 }
 
@@ -157,12 +171,13 @@ const styles = StyleSheet.create({
   top: { position: "absolute", top: 0, left: 0, right: 0 },
   grid: { flexDirection: "row", flexWrap: "wrap", gap: GRID_GAP },
   card: { overflow: "hidden" },
+  face: { flexGrow: 1 },
   row: { flexDirection: "row", minHeight: 96 },
   rowArt: { width: 124 },
   tileArt: { width: "100%", aspectRatio: 1.4 },
   words: { flexGrow: 1, gap: 2, paddingHorizontal: SPACE.md, paddingTop: SPACE.xs, paddingBottom: SPACE.md },
   rowWords: { flex: 1, justifyContent: "center", paddingTop: SPACE.sm },
-  lock: {
+  mark: {
     position: "absolute",
     top: SPACE.sm,
     right: SPACE.sm,
@@ -171,6 +186,6 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#231C3DD9",
   },
+  lock: { backgroundColor: "#231C3DD9" },
 });

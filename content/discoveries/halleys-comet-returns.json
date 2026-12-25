@@ -1,0 +1,183 @@
+{
+  "slug": "halleys-comet-returns",
+  "category": "space",
+  "color": "sky",
+  "icon": "☄️",
+  "title": {
+    "en": "Halley's comet always returns",
+    "vi": "Sao chổi Halley luôn trở lại"
+  },
+  "hook": {
+    "en": "It comes about every 76 years, and it is on its way back right now.",
+    "vi": "Khoảng 76 năm nó ghé một lần, và ngay lúc này nó đang trên đường quay lại."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Halley's comet in March 1986, a bright head with a long, pale tail among the stars",
+      "vi": "Sao chổi Halley tháng 3 năm 1986, phần đầu sáng rực kéo theo cái đuôi dài mờ giữa các vì sao"
+    },
+    "credit": "NASA/W. Liller",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1705, Edmond Halley said a comet would come back in 1758. What happened?",
+      "vi": "Năm 1705, Edmond Halley nói rằng một sao chổi sẽ trở lại vào năm 1758. Chuyện gì đã xảy ra?"
+    },
+    "choices": [
+      {
+        "en": "It never came",
+        "vi": "Nó không bao giờ đến"
+      },
+      {
+        "en": "It came, but a hundred years too late",
+        "vi": "Nó có đến, nhưng trễ cả một trăm năm"
+      },
+      {
+        "en": "It came, but he had already died",
+        "vi": "Nó đến thật, nhưng ông đã mất rồi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "A farmer who loved the stars spotted it on Christmas Day 1758. Halley had died 16 years before, so the comet was named after him.",
+      "vi": "Một bác nông dân mê ngắm sao nhìn thấy nó đúng ngày Giáng sinh năm 1758. Halley đã mất trước đó 16 năm, và sao chổi được mang tên ông."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, people thought every comet was new. Then Edmond Halley looked at old notes. Three comets had followed the same path. Could they be one comet that kept coming back?\n\nHe said it would return in 1758. It did! Sadly, he had already died. Today we call it Halley's comet.\n\nIt visits about every 76 years. It last came in 1986. It will be back in 2061. How old will you be then?",
+      "explorer": "In 1705, the astronomer Edmond Halley was comparing old reports of comets. The ones seen in 1531, 1607 and 1682 had taken almost the same path. He made a bold claim. They were a single comet, and it would be back in 1758.\n\nOn Christmas Day of that year, a German farmer who studied the sky spotted it. Halley had been dead for 16 years, but he was right.\n\nHis comet travels in a long, narrow loop. At one end it dives closer to the Sun than Venus. At the other it drifts out past Neptune. A full trip takes about 76 years.\n\nIn December 2023, it reached the far end and turned around. It is falling toward us again and will arrive in 2061. Its hard center is only about 15 kilometers long and as dark as coal. Sunlight makes its ice burst out as gas, and that gives it a bright head and tail.",
+      "adult": "Few scientific predictions have been checked so publicly. In 1705, Edmond Halley used Isaac Newton's new laws to argue that the comets of 1531, 1607 and 1682 were one object, due again in 1758. He knew he would probably not live to see it, and he died in 1742.\n\nAs the date came near, three people in France, Nicole-Reine Lepaute, Alexis Clairaut and Joseph Lalande, worked through the pull of Jupiter and Saturn. They found that the planets would hold the comet back by many months. It was first seen on 25 December 1758 and rounded the Sun the following March, about a month earlier than they had calculated.\n\nPeople had been watching it far longer than anyone realized. Chinese records describe it in 240 BC, and it is stitched into the Bayeux Tapestry, which tells of the invasion of England in 1066.\n\nIn March 1986, Europe's Giotto spacecraft flew through its cloud of gas and dust. A few days earlier, the Soviet craft Vega 1 had sent the first picture of a comet's solid core. Giotto went much closer and took far sharper ones. It was a dark, potato-shaped lump about 15 kilometers long that reflects only 3 or 4 percent of the light that falls on it.\n\nThe comet passed the far end of its path in December 2023. It should return in the summer of 2061, and it is expected to look brighter than it did in 1986.",
+      "deep_dive": "Halley's comet lives at two speeds. Near the Sun it tears along at more than 54 kilometers a second. At the far end of its orbit, some 35 times as far out as Earth, it creeps at less than one kilometer a second. That is why it spends most of its 76-year trip in the dark beyond Uranus and only a few months where we can see it.\n\nThe time between visits is not fixed. Over the centuries it has ranged from about 74 to 79 years, because Jupiter and the other planets pull the comet off schedule. Before the visit of 1759, Nicole-Reine Lepaute, Alexis Clairaut and Joseph Lalande worked out a delay of 618 days, and were wrong by only about a month. Its return was a triumph for Newton's theory and the first proof that anything other than a planet goes around the Sun.\n\nThe comet moves the opposite way to the planets, on a tilted path. This suggests that it did not begin in the flat Kuiper belt. Many astronomers think that it came from the distant Oort cloud and was trapped in a shorter orbit by the gravity of the giant planets.\n\nSuch a life cannot last forever. Each trip strips an estimated 1 to 3 meters from its surface. In 1986, the Giotto spacecraft saw jets of gas and dust shooting out of a crust as black as coal. Seconds before its closest approach, a grain weighing about a gram knocked it into a wobble and cut off its signal for a while.\n\nThe dust that is left behind spreads along the orbit. Earth crosses it twice a year, giving us the Eta Aquarid meteor shower in May and the Orionids in October.\n\nHow long will the comet survive? Its path is chaotic, so tiny uncertainties grow, and nobody can work out its position thousands of years from now. It may crumble, run out of ice and go dark, or be thrown out of the solar system by a planet."
+    },
+    "vi": {
+      "kids": "Ngày xưa, người ta tưởng sao chổi nào cũng là sao chổi mới. Rồi ông Edmond Halley xem lại những ghi chép cũ. Có ba sao chổi bay theo cùng một đường. Hay đó chỉ là một sao chổi cứ quay lại mãi?\n\nÔng nói nó sẽ trở lại vào năm 1758. Và nó đến thật! Tiếc là lúc đó ông đã mất rồi. Ngày nay, ta gọi nó là sao chổi Halley.\n\nKhoảng 76 năm nó ghé thăm một lần. Lần gần đây nhất là năm 1986. Nó sẽ trở lại vào năm 2061. Khi ấy em bao nhiêu tuổi nhỉ?",
+      "explorer": "Năm 1705, nhà thiên văn Edmond Halley so sánh những ghi chép cũ về sao chổi. Ông thấy các sao chổi xuất hiện năm 1531, 1607 và 1682 bay theo những đường gần như giống hệt nhau. Ông đưa ra một lời khẳng định táo bạo: đó chỉ là một sao chổi, và nó sẽ quay lại vào năm 1758.\n\nĐúng ngày Giáng sinh năm ấy, một nông dân người Đức say mê thiên văn đã nhìn thấy nó. Halley đã qua đời 16 năm trước, nhưng ông đã nói đúng.\n\nSao chổi này bay theo một vòng dài và hẹp. Ở một đầu, nó lao vào gần Mặt Trời hơn cả Sao Kim. Ở đầu kia, nó trôi ra xa hơn cả Sao Hải Vương. Đi hết một vòng mất khoảng 76 năm.\n\nTháng 12 năm 2023, nó tới điểm xa nhất rồi vòng lại. Bây giờ nó đang rơi dần về phía chúng ta và sẽ đến vào năm 2061. Phần nhân rắn của nó chỉ dài khoảng 15 kilômét và đen như than. Ánh nắng làm băng trong nhân phụt ra thành khí, nhờ thế nó mới có cái đầu và cái đuôi sáng rực.",
+      "adult": "Hiếm có dự đoán khoa học nào được kiểm chứng trước mắt nhiều người đến thế. Năm 1705, Edmond Halley dùng những định luật mới của Isaac Newton để lập luận rằng các sao chổi năm 1531, 1607 và 1682 chỉ là một, và nó sẽ trở lại năm 1758. Ông biết mình khó sống được đến ngày ấy. Ông mất năm 1742.\n\nKhi thời điểm đến gần, ba nhà toán học Pháp là Alexis Clairaut, Joseph Lalande và bà Nicole-Reine Lepaute tính toán lực kéo của Sao Mộc và Sao Thổ. Họ nhận ra hai hành tinh này sẽ làm sao chổi đến muộn nhiều tháng. Nó được nhìn thấy lần đầu vào ngày 25 tháng 12 năm 1758 và vòng qua Mặt Trời vào tháng 3 năm sau, sớm hơn kết quả của họ khoảng một tháng.\n\nThật ra con người đã ngắm nó từ rất lâu mà không biết. Sử sách Trung Quốc từng tả nó vào năm 240 trước Công nguyên. Nó còn được thêu trên tấm thảm Bayeux, kể chuyện nước Anh bị xâm chiếm năm 1066.\n\nTháng 3 năm 1986, tàu Giotto của châu Âu bay xuyên qua đám khí bụi của nó. Vài ngày trước, tàu Vega 1 của Liên Xô đã gửi về bức ảnh đầu tiên về phần nhân rắn của một sao chổi. Giotto đến gần hơn nhiều và chụp rõ nét hơn hẳn. Đó là một khối tối màu hình củ khoai tây, dài khoảng 15 kilômét, chỉ phản chiếu 3 đến 4% ánh sáng chiếu vào.\n\nTháng 12 năm 2023, sao chổi đi qua điểm xa nhất. Nó sẽ trở lại vào mùa hè năm 2061 và được dự đoán sẽ sáng hơn hồi năm 1986.",
+      "deep_dive": "Sao chổi Halley sống với hai tốc độ. Ở gần Mặt Trời, nó lao đi hơn 54 kilômét mỗi giây. Ở đầu xa của quỹ đạo, cách Mặt Trời gấp khoảng 35 lần Trái Đất, nó bò chậm chạp, chưa tới một kilômét mỗi giây. Vì vậy, trong hành trình 76 năm, phần lớn thời gian nó ở trong bóng tối phía ngoài Sao Thiên Vương, và chỉ vài tháng ở nơi ta nhìn thấy được.\n\nKhoảng cách giữa hai lần ghé thăm không cố định. Qua nhiều thế kỷ, nó dao động từ khoảng 74 đến 79 năm, vì Sao Mộc và các hành tinh khác kéo sao chổi lệch khỏi lịch trình. Trước lần trở lại năm 1759, Alexis Clairaut, Joseph Lalande và Nicole-Reine Lepaute tính ra nó sẽ trễ 618 ngày, và chỉ sai khoảng một tháng. Sự trở lại ấy là thắng lợi lớn của lý thuyết Newton, đồng thời là bằng chứng đầu tiên cho thấy không chỉ các hành tinh mới quay quanh Mặt Trời.\n\nSao chổi này đi ngược chiều với các hành tinh, trên một quỹ đạo nghiêng. Điều đó gợi ý rằng nó không bắt nguồn từ vành đai Kuiper vốn khá phẳng. Nhiều nhà thiên văn cho rằng nó đến từ đám mây Oort xa xôi, rồi bị lực hấp dẫn của các hành tinh khổng lồ giữ lại trên một quỹ đạo ngắn hơn.\n\nMột cuộc sống như vậy không thể kéo dài mãi. Ước tính mỗi vòng bay lấy đi của nó một lớp dày 1 đến 3 mét. Năm 1986, tàu Giotto thấy những tia khí và bụi phụt ra từ lớp vỏ đen như than. Chỉ vài giây trước lúc tàu đến gần nhất, một hạt bụi nặng khoảng một gam đập trúng khiến tàu chao đảo và mất tín hiệu một lúc.\n\nBụi mà sao chổi bỏ lại rải dọc theo quỹ đạo. Mỗi năm Trái Đất đi ngang qua dải bụi này hai lần, cho ta mưa sao băng Eta Aquarids vào tháng 5 và Orionids vào tháng 10.\n\nSao chổi còn tồn tại được bao lâu? Đường bay của nó mang tính hỗn loạn, nghĩa là một sai số rất nhỏ cũng lớn dần lên, nên không ai tính được vị trí của nó sau nhiều nghìn năm nữa. Có thể nó sẽ vỡ vụn, cạn hết băng rồi tối đi, hoặc bị một hành tinh hất văng khỏi Hệ Mặt Trời."
+    }
+  },
+  "didYouKnow": {
+    "en": "You can meet Halley's comet before 2061! Each May and October, tiny bits it left behind burn up in our sky as shooting stars.",
+    "vi": "Em có thể gặp sao chổi Halley trước năm 2061! Mỗi tháng 5 và tháng 10, những hạt bụi nó bỏ lại cháy sáng trên trời thành sao băng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "comet",
+        "vi": "sao chổi"
+      },
+      "meaning": {
+        "en": "A ball of ice and dust that grows a tail when it nears the Sun.",
+        "vi": "Khối băng và bụi mọc đuôi khi bay tới gần Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "orbit",
+        "vi": "quỹ đạo"
+      },
+      "meaning": {
+        "en": "The path that one object follows around another in space.",
+        "vi": "Đường đi của một vật quanh một vật khác trong vũ trụ."
+      }
+    },
+    {
+      "term": {
+        "en": "astronomer",
+        "vi": "nhà thiên văn"
+      },
+      "meaning": {
+        "en": "A scientist who studies stars, planets and other things in space.",
+        "vi": "Nhà khoa học nghiên cứu các vì sao, hành tinh và những thứ khác trong vũ trụ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When will Halley's comet come back?",
+        "vi": "Khi nào sao chổi Halley trở lại?"
+      },
+      "choices": [
+        {
+          "en": "Next year",
+          "vi": "Năm sau"
+        },
+        {
+          "en": "In 2061",
+          "vi": "Năm 2061"
+        },
+        {
+          "en": "Never",
+          "vi": "Không bao giờ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It visits about every 76 years, and the last time was in 1986.",
+        "vi": "Khoảng 76 năm nó ghé thăm một lần, và lần gần đây nhất là năm 1986."
+      }
+    },
+    {
+      "question": {
+        "en": "How did Halley know that three comets were really one?",
+        "vi": "Nhờ đâu Halley biết ba sao chổi thật ra chỉ là một?"
+      },
+      "choices": [
+        {
+          "en": "They followed the same path",
+          "vi": "Chúng bay theo cùng một đường"
+        },
+        {
+          "en": "They made the same sound",
+          "vi": "Chúng phát ra cùng một tiếng"
+        },
+        {
+          "en": "They were all green",
+          "vi": "Chúng đều có màu xanh lá"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "He compared old notes and saw that the paths matched.",
+        "vi": "Ông so các ghi chép cũ và thấy đường bay của chúng trùng nhau."
+      }
+    }
+  ],
+  "related": [
+    "why-comets-have-tails",
+    "what-are-shooting-stars",
+    "what-is-the-oort-cloud",
+    "what-is-gravity"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Comet 1P/Halley",
+      "url": "https://science.nasa.gov/solar-system/comets/1p-halley/"
+    },
+    {
+      "title": "NASA History: Halley's comet and the Battle of Hastings",
+      "url": "https://www.nasa.gov/history/955-years-ago-halleys-comet-and-the-battle-of-hastings"
+    },
+    {
+      "title": "European Space Agency: Giotto overview",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Giotto_overview"
+    },
+    {
+      "title": "EarthSky: Comet Halley, parent of two meteor showers",
+      "url": "https://earthsky.org/astronomy-essentials/comet-halley-parent-of-2-meteor-showers/"
+    },
+    {
+      "title": "Wikipedia: Halley's Comet",
+      "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet"
+    },
+    {
+      "title": "Wikipedia: Edmond Halley",
+      "url": "https://en.wikipedia.org/wiki/Edmond_Halley"
+    }
+  ]
+}

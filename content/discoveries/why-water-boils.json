@@ -1,0 +1,183 @@
+{
+  "slug": "why-water-boils",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🫧",
+  "title": {
+    "en": "Why does water boil?",
+    "vi": "Vì sao nước sôi?"
+  },
+  "hook": {
+    "en": "Big bubbles race up through boiling water. But they are not made of air!",
+    "vi": "Bong bóng to sủi lên trong nồi nước sôi. Nhưng bên trong đâu phải là không khí!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A black pot on a stove, full of water at a rolling boil",
+      "vi": "Chiếc nồi đen trên bếp, nước bên trong đang sôi sùng sục"
+    },
+    "credit": "GRAN",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boiling_water.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A pot of water is boiling hard. What is inside the big bubbles?",
+      "vi": "Nồi nước đang sôi sùng sục. Bên trong những bong bóng to có gì?"
+    },
+    "choices": [
+      {
+        "en": "Air",
+        "vi": "Không khí"
+      },
+      {
+        "en": "Water, as a gas",
+        "vi": "Nước, ở thể khí"
+      },
+      {
+        "en": "Nothing at all",
+        "vi": "Chẳng có gì cả"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "At the hot bottom, water turns into gas called steam. The steam pushes out a bubble and floats up.",
+      "vi": "Ở đáy nồi nóng, nước biến thành khí gọi là hơi nước. Hơi nước đẩy ra thành bong bóng rồi nổi lên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "When water gets very hot, bubbles rush to the top. It is boiling!\n\nMany people guess that the bubbles are full of air. They are not. They are full of water! At the hot bottom of the pot, some water turns into a gas called steam. The steam makes a bubble, and up it goes. Pop!\n\nListen from far away while a grown-up boils water. It is noisiest just before it boils.\n\nBoiling water and steam can burn you badly, so stay well back.",
+      "explorer": "Water is made of tiny molecules that cling to each other. Heat makes them jiggle faster. When they are hot enough, whole groups break free and turn into gas right inside the water. That gas is steam, and it pushes the water aside to make a bubble.\n\nA pot really makes two kinds of bubbles. Tiny ones show up early and stick to the sides. Those are air that was hiding in the water. The big ones that come later are steam.\n\nWhy does it get noisy first? The first steam bubbles rise into cooler water. There they turn back into liquid and collapse, thousands of them, with little cracks and pops. Once all the water is hot, the bubbles reach the top, and the sound becomes softer.\n\nAir matters too. It presses down on the water and makes it hard for bubbles to grow. High on a mountain the air presses less, so water boils sooner, before it is as hot.",
+      "adult": "We learn that water boils at 100 °C. That is true only for ordinary air pressure near sea level.\n\nBoiling is a pushing contest. Inside the hot water, molecules try to escape and form bubbles of steam. Outside, the atmosphere presses down on the surface and tries to crush any bubble. As the water warms, the steam's push grows. At the moment it matches the push of the air, bubbles can survive, and the water boils.\n\nWhere the air is thinner, the contest is over sooner. At a height of about 1,600 meters, water boils near 95 °C. On top of Mount Everest it boils at only about 70 °C. It bubbles just as wildly, but it is a poor way to cook, because it is not very hot.\n\nAnother surprise is that boiling water stops getting hotter. If you turn up the stove, the water only turns to steam faster. The extra heat goes into pulling molecules apart. That takes a lot of energy. Turning a pot of boiling water completely into steam needs more than five times as much heat as warming it from ice cold to boiling.\n\nThis is why a gentle boil cooks pasta or vegetables as quickly as a violent one, and saves gas or electricity. It is also why burns from steam are so serious. When steam touches skin, it turns back to water and gives up all that heat.",
+      "deep_dive": "The boiling point is where a liquid's vapor pressure equals the pressure around it. That definition sounds tidy. The real pot is messier.\n\nA new bubble has a problem. When it is tiny, the surface of the water squeezes it hard, like a very tight skin. It can grow only if it gets a head start. Scratches and pits in a pot often hold a little trapped gas, and that serves as a seed. This is why streams of bubbles keep rising from the same spots.\n\nTake the seeds away and strange things happen. Around 1800, careful scientists noticed that pure water did not always boil at the same temperature. The French chemist Joseph Louis Gay-Lussac measured about 101.2 °C in a glass vessel and 100 °C in a metal one. Jean-André De Luc worked hard to remove the dissolved air from water, and he could heat it to 112 °C before it boiled. In our own time, the historian of science Hasok Chang repeated such experiments and confirmed most of them. He argues that the fixed boiling point is something we believe because we usually boil water in similar ways.\n\nWater that is hotter than its boiling point without bubbling is called superheated. It is unstable, and a small bump can make it erupt. That is a known danger with very smooth cups in microwave ovens.\n\nPressure can move the boiling point a long way. In a strong vacuum, water boils at room temperature. In the deep sea, water that comes out of hot vents can be far above 100 °C and still stay liquid, because the weight of the ocean will not let steam form.\n\nSo \"100 °C\" is not simply a property of water. It describes water, air pressure and the pot together."
+    },
+    "vi": {
+      "kids": "Khi nước rất nóng, bong bóng thi nhau nổi lên. Nước sôi rồi!\n\nNhiều người đoán trong bong bóng là không khí. Không phải đâu. Trong đó là nước! Ở đáy nồi nóng, một ít nước biến thành khí, gọi là hơi nước. Hơi nước tạo thành bong bóng, rồi bay lên. Bụp!\n\nKhi người lớn đun nước, bạn hãy đứng xa mà nghe nhé. Nước ồn nhất là ngay trước lúc sôi.\n\nNước sôi và hơi nước có thể làm bạn bỏng nặng, nên đừng lại gần.",
+      "explorer": "Nước gồm các phân tử tí hon bám lấy nhau. Nhiệt làm chúng chuyển động nhanh hơn. Khi đủ nóng, từng đám phân tử tách ra và hóa thành khí ngay trong lòng nước. Khí đó là hơi nước. Nó đẩy nước xung quanh ra, tạo thành bong bóng.\n\nThật ra một nồi nước có đến hai loại bong bóng. Loại nhỏ xíu xuất hiện sớm và bám vào thành nồi. Đó là không khí vốn hòa tan sẵn trong nước. Loại to đến sau mới là hơi nước.\n\nVì sao nồi nước lại kêu trước khi sôi? Những bong bóng hơi đầu tiên bay lên gặp lớp nước mát hơn. Chúng ngưng lại thành nước và xẹp xuống, hàng nghìn cái cùng kêu lách tách. Khi cả nồi đều nóng, bong bóng lên được đến mặt nước, và tiếng kêu êm hơn.\n\nKhông khí cũng góp phần. Nó đè lên mặt nước, khiến bong bóng khó lớn. Trên núi cao, không khí đè nhẹ hơn, nên nước sôi sớm hơn, khi còn chưa nóng bằng.",
+      "adult": "Ta vẫn học rằng nước sôi ở 100 °C. Điều đó chỉ đúng với áp suất không khí bình thường ở gần mực nước biển.\n\nSôi giống như một cuộc đọ sức. Trong nước nóng, các phân tử cố thoát ra để tạo bong bóng hơi. Bên ngoài, khí quyển đè lên mặt nước và muốn bóp bẹp mọi bong bóng. Nước càng nóng, sức đẩy của hơi càng mạnh. Đến khi sức đẩy ấy ngang bằng sức ép của không khí, bong bóng tồn tại được, và nước sôi.\n\nỞ nơi không khí loãng, cuộc đọ sức kết thúc sớm hơn. Ở độ cao khoảng 1.600 m, nước sôi ở gần 95 °C. Trên đỉnh Everest, nước sôi khi mới khoảng 70 °C. Nó vẫn sủi sùng sục, nhưng nấu ăn thì kém, vì không đủ nóng.\n\nMột điều bất ngờ nữa: nước đã sôi thì không nóng thêm. Vặn lửa to, nước chỉ hóa hơi nhanh hơn. Nhiệt thêm vào được dùng để tách các phân tử ra khỏi nhau, mà việc này tốn rất nhiều năng lượng. Làm một nồi nước sôi hóa hơi hết cần lượng nhiệt gấp hơn năm lần so với đun nó từ lúc lạnh gần đóng băng đến khi sôi.\n\nVì vậy, luộc rau với lửa vừa đủ sôi cũng chín nhanh như lửa thật to, lại đỡ tốn gas hay điện. Đó cũng là lý do bỏng hơi nước rất nặng. Khi chạm vào da, hơi nước ngưng lại thành nước và nhả ra toàn bộ lượng nhiệt ấy.",
+      "deep_dive": "Nhiệt độ sôi là nhiệt độ mà tại đó áp suất hơi của chất lỏng bằng áp suất xung quanh. Định nghĩa nghe rất gọn. Nồi nước thật thì rắc rối hơn.\n\nBong bóng mới sinh gặp một khó khăn. Khi còn tí xíu, nó bị bề mặt nước siết chặt như một lớp da căng. Nó chỉ lớn lên được nếu có sẵn điểm khởi đầu. Các vết xước và lỗ nhỏ trên nồi thường giữ lại một chút khí, và chút khí ấy làm mầm cho bong bóng. Do đó, ta thấy những chuỗi bong bóng cứ bay lên từ đúng vài chỗ.\n\nBỏ những cái mầm ấy đi thì chuyện lạ xảy ra. Khoảng năm 1800, các nhà khoa học cẩn thận nhận thấy nước tinh khiết không phải lúc nào cũng sôi ở cùng một nhiệt độ. Nhà hóa học Pháp Joseph Louis Gay-Lussac đo được khoảng 101,2 °C trong bình thủy tinh và 100 °C trong bình kim loại. Jean-André De Luc kỳ công loại bỏ không khí hòa tan trong nước, và đun được nước đến 112 °C mới sôi. Ngày nay, nhà nghiên cứu lịch sử khoa học Hasok Chang đã làm lại những thí nghiệm này và xác nhận phần lớn kết quả. Theo ông, ta tin nhiệt độ sôi là cố định chỉ vì ta thường đun nước theo những cách giống nhau.\n\nNước nóng hơn nhiệt độ sôi mà vẫn chưa sủi bọt gọi là nước quá nhiệt. Nó không ổn định, chỉ cần va nhẹ là có thể trào lên dữ dội. Đây là mối nguy đã được biết đến khi đun nước trong cốc rất nhẵn bằng lò vi sóng.\n\nÁp suất có thể làm nhiệt độ sôi thay đổi rất nhiều. Trong môi trường gần như chân không, nước sôi ngay ở nhiệt độ phòng. Dưới đáy biển sâu, nước phun ra từ các miệng phun nóng có thể vượt xa 100 °C mà vẫn là chất lỏng, vì sức nặng của đại dương không cho hơi nước hình thành.\n\nVậy \"100 °C\" không đơn thuần là tính chất của nước. Con số ấy nói về cả nước, áp suất không khí và chiếc nồi."
+    }
+  },
+  "didYouKnow": {
+    "en": "On top of Mount Everest, water boils at only about 70 °C. The air up there is too thin to press down hard.",
+    "vi": "Trên đỉnh Everest, nước sôi khi mới khoảng 70 °C. Không khí ở đó quá loãng nên đè xuống rất nhẹ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "steam",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water that has turned into a gas.",
+        "vi": "Nước đã chuyển sang thể khí."
+      }
+    },
+    {
+      "term": {
+        "en": "boil",
+        "vi": "sôi"
+      },
+      "meaning": {
+        "en": "To get so hot that bubbles of gas form inside a liquid.",
+        "vi": "Nóng đến mức bong bóng khí hình thành ngay trong lòng chất lỏng."
+      }
+    },
+    {
+      "term": {
+        "en": "pressure",
+        "vi": "áp suất"
+      },
+      "meaning": {
+        "en": "How hard something, such as air, pushes on a surface.",
+        "vi": "Độ mạnh khi một thứ, như không khí, ép lên một bề mặt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When is a pot of water noisiest?",
+        "vi": "Nồi nước kêu to nhất vào lúc nào?"
+      },
+      "choices": [
+        {
+          "en": "Just before it boils",
+          "vi": "Ngay trước khi sôi"
+        },
+        {
+          "en": "When it is ice cold",
+          "vi": "Khi còn lạnh ngắt"
+        },
+        {
+          "en": "After it has cooled",
+          "vi": "Sau khi đã nguội"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The first steam bubbles rise into cooler water and collapse with tiny cracks and pops.",
+        "vi": "Những bong bóng hơi đầu tiên gặp nước mát hơn nên xẹp xuống, kêu lách tách."
+      }
+    },
+    {
+      "question": {
+        "en": "Where does water boil at only about 70 °C?",
+        "vi": "Ở đâu nước sôi khi mới khoảng 70 °C?"
+      },
+      "choices": [
+        {
+          "en": "At the beach",
+          "vi": "Ở bãi biển"
+        },
+        {
+          "en": "At the bottom of a deep valley",
+          "vi": "Dưới thung lũng sâu"
+        },
+        {
+          "en": "On top of Mount Everest",
+          "vi": "Trên đỉnh Everest"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The air is very thin on the highest mountain, so bubbles can form at a lower temperature.",
+        "vi": "Trên ngọn núi cao nhất, không khí rất loãng nên bong bóng hình thành ở nhiệt độ thấp hơn."
+      }
+    }
+  ],
+  "related": [
+    "why-pressure-cookers-are-fast",
+    "how-evaporation-cools",
+    "what-are-the-states-of-matter",
+    "why-popcorn-pops"
+  ],
+  "sources": [
+    {
+      "title": "University of Illinois Physics: Boiling Water, Mystery Bubbles",
+      "url": "https://van.physics.illinois.edu/ask/listing/1436"
+    },
+    {
+      "title": "Lumen Learning: Boiling Point",
+      "url": "https://courses.lumenlearning.com/umes-cheminter/chapter/boiling-point/"
+    },
+    {
+      "title": "Hasok Chang, via PubMed Central: The Myth of the Boiling Point",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361150"
+    },
+    {
+      "title": "The Naked Scientists: Why is water loudest just before it boils?",
+      "url": "https://www.thenakedscientists.com/articles/questions/why-water-loudest-just-it-boils"
+    },
+    {
+      "title": "Live Science: The lowest temperature water can boil on Earth",
+      "url": "https://www.livescience.com/chemistry/whats-the-highest-temperature-water-can-freeze-and-the-lowest-it-can-boil-on-earth"
+    },
+    {
+      "title": "Wikipedia: Boiling",
+      "url": "https://en.wikipedia.org/wiki/Boiling"
+    }
+  ]
+}

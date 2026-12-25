@@ -7,7 +7,7 @@ appId: com.tokyovo.wonderlab
       QUERY: "${QUERY}"
       SLUG: "${SLUG}"
 - tapOn:
-    id: "topic-play-${SLUG}"
+    id: "topic-card-${SLUG}"
 - extendedWaitUntil:
     visible:
       id: "guess-0"
