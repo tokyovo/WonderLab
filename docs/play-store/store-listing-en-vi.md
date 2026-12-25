@@ -192,18 +192,24 @@ Why "No" is accurate:
   the library's optional hosted receipt check, which would share data
   with a third party.
 
-One caveat for Nhat to know: Cloudflare sees the IP address, the user
-agent and the address asked for, which names the Discovery, in each
-request. Since the cards have small photos, that includes the ones a child
-only scrolls past in the list, not just the ones they open. Also,
-`apps/api/wrangler.jsonc` enables Workers observability logs. Google's
-Data safety guidance treats data that is transmitted off the device as
-"collected". It excludes data that is processed only ephemerally or kept
-for operational purposes such as security. Standard server request logs
-that are not used to identify or profile users are commonly declared as
-"No data collected", and the privacy policy discloses them. If you prefer
-the strictest reading, disable `observability` in `wrangler.jsonc` before
-you submit.
+What our server keeps, for Nhat to know before sending the form:
+
+- Cloudflare handles the IP address, the user agent and the address asked
+  for, which names the Discovery, to deliver each request. We keep no log of
+  it. `apps/api/wrangler.jsonc` turns Workers logs, traces and issues off,
+  and a test fails if that file and the privacy page disagree.
+- Cloudflare still shows us usage figures. The ones for R2, where the
+  pictures are, can be split by picture and time for up to 31 days. They
+  show that a picture was read, not by whom. No setting to turn them off is
+  in the documentation we read.
+- Google counts data as "collected" when the app sends it off the device. Its
+  help page is not consistent about data used only to answer a request and
+  held only in memory. One part says to put it in the form, where it is then
+  not shown on Google Play. Another says to leave it out. "No" follows the
+  second. The page is
+  <https://support.google.com/googleplay/android-developer/answer/10787469>.
+- This is true only once the Worker with these settings is deployed. The
+  release checklist has the step.
 
 ## Ads
 
