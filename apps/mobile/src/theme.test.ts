@@ -33,7 +33,8 @@ describe.each([
   });
 
   it("keeps stars visible on every surface", () => {
-    for (const surface of [palette.paper, palette.card]) expect(contrast(palette.star, surface)).toBeGreaterThanOrEqual(3);
+    const worlds = WONDER_COLORS.map((color) => theme.world(color).soft);
+    for (const surface of [palette.paper, palette.card, palette.well, ...worlds]) expect(contrast(palette.star, surface)).toBeGreaterThanOrEqual(3);
   });
 
   it.each(WONDER_COLORS)("keeps text readable in the %s world", (color) => {

@@ -12,6 +12,7 @@ export type Palette = {
   readonly well: string;
   // Small words that name or mark something, such as "New wonder".
   readonly accent: string;
+  // The outline of a star, around the sun color.
   readonly star: string;
   readonly brand: string;
   readonly onBrand: string;
@@ -33,7 +34,7 @@ const CALM: Palette = {
   line: "#EBDCC2",
   well: "#F3E4C8",
   accent: "#5438B8",
-  star: "#8A5A00",
+  star: "#B07000",
   brand: "#3A3FB0",
   onBrand: "#FFFFFF",
   ok: "#1B6E4C",
