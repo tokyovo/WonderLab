@@ -1,0 +1,183 @@
+{
+  "slug": "how-algebra-got-its-name",
+  "category": "history",
+  "color": "ocean",
+  "icon": "🧮",
+  "title": {
+    "en": "How algebra got its name",
+    "vi": "Đại số được đặt tên thế nào?"
+  },
+  "hook": {
+    "en": "An old Arabic word once used for mending bones is hiding in your math book.",
+    "vi": "Trong tên tiếng Anh của môn đại số có một từ Ả Rập cổ, từng dùng cho việc nắn xương gãy."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two pages of an old handwritten Arabic book, with squares and rectangles drawn in red lines",
+      "vi": "Hai trang sách cổ viết tay bằng tiếng Ả Rập, có những hình vuông và hình chữ nhật kẻ bằng nét đỏ"
+    },
+    "credit": "Bodleian Libraries",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodleian_MS._Huntington_214_roll332_frame36.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "The word algebra comes from the Arabic word al-jabr. What else was al-jabr used for?",
+      "vi": "Từ “algebra” (đại số) đến từ chữ Ả Rập al-jabr. Ngày xưa al-jabr còn chỉ việc gì?"
+    },
+    "choices": [
+      {
+        "en": "Counting sheep in a field",
+        "vi": "Đếm cừu ngoài đồng cỏ"
+      },
+      {
+        "en": "Setting broken bones",
+        "vi": "Nắn lại xương bị gãy"
+      },
+      {
+        "en": "Baking flat bread",
+        "vi": "Nướng bánh mì dẹt"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Al-jabr means putting something back together. A bone can be put right again, and so can a math problem.",
+      "vi": "Al-jabr nghĩa là làm cho lành lặn trở lại. Xương gãy có thể nắn lại, và một bài toán cũng có thể “nắn” cho gọn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "About 1,200 years ago, a man named al-Khwarizmi lived in the city of Baghdad. He wrote a book about solving number puzzles.\n\nIn the title was the Arabic word al-jabr. It means putting something back together. People also used it for setting broken bones!\n\nLater the book was put into Latin. Al-jabr slowly turned into algebra.\n\nHis book had no x and no plus sign. He wrote every puzzle in words.",
+      "explorer": "When you look for a missing number, as in 3 + ? = 10, you are close to algebra. The name of this kind of math is about 1,200 years old.\n\nAround the year 820 a scholar called al-Khwarizmi worked in Baghdad, in today's Iraq. He wrote a book that taught people how to find unknown numbers. He wanted it to be useful for sharing out an inheritance, for trade and for measuring land.\n\nOne of his tricks was al-jabr, \"restoring.\" If something had been taken away on one side, he put it back, and he added the same amount to the other side. The same Arabic word was used for setting broken bones.\n\nIn 1145 an Englishman, Robert of Chester, translated the book into Latin. The strange word stayed in the title, and from it came algebra.\n\nAl-Khwarizmi used no signs like + or x. Everything was written out in sentences.",
+      "adult": "Anyone who found algebra painful at school may smile at this. The word goes back to the Arabic al-jabr, which was also used for setting broken bones.\n\nIt comes from a book title. Around 820 the scholar Muhammad ibn Musa al-Khwarizmi wrote a book in Baghdad about calculating by al-jabr and al-muqabala, roughly \"restoring and balancing.\" It was meant for daily life: inheritances, lawsuits, trade, measuring land, digging canals.\n\nRestoring meant getting rid of a subtraction. Take \"a number less 4 equals 6.\" Put the 4 back on the left, add 4 on the right, and the number is 10. Balancing meant crossing out what appears on both sides.\n\nHis pages look nothing like a modern math book. There is no x and no equals sign, only sentences. To show that his rules work, he drew squares and rectangles.\n\nHe did not start from nothing. In Babylonia, people had solved similar problems more than two thousand years before him, and scholars in India had gone further in some ways. What was new, in the eyes of many historians, was a clear textbook that taught the method for its own sake.\n\nIn 1145 Robert of Chester translated the book into Latin, and al-jabr traveled to Europe as algebra.",
+      "deep_dive": "The title of the book is long: al-Kitab al-mukhtasar fi hisab al-jabr wal-muqabala. Muhammad ibn Musa al-Khwarizmi wrote it in Baghdad around 820, and one word from it now names a whole branch of mathematics.\n\nAl-jabr is usually translated as \"restoration\" or \"completion.\" One of his own examples, in our notation, is x² = 40x − 4x². The right side is missing 4x². Restore it, add the same on the left, and you have 5x² = 40x. The second word, al-muqabala, stands for balancing: equal things on both sides cancel. Scholars still argue about what exactly he meant by the two terms. That the same Arabic word was used for setting bones fits the picture of making something whole.\n\nAl-Khwarizmi knew neither negative numbers nor zero in his equations. That is why he needed six separate types where we now write a single formula. His most famous problem reads, in short: a square and ten of its roots make 39. He draws a square, adds strips along its sides, fills in the corners, and reads off the answer, 3.\n\nHow original was he? Opinions differ widely. Babylonian scribes had handled such problems by about 1800 BC. Euclid treated them as lengths, and in India Brahmagupta already allowed negative quantities in the seventh century. Some historians therefore call al-Khwarizmi's work not very original. Others see the birth of a new subject, because he sorted equations into types and gave general rules.\n\nLittle is known for certain about his life. His name points to Khwarazm, a region south of the Aral Sea. That name left a second trace. His book on calculating with Indian numerals reached Europe in Latin, where he was called Algoritmi. From this came the word algorithm. So two words of our computer age, algebra and algorithm, lead back to one man in Baghdad."
+    },
+    "vi": {
+      "kids": "Khoảng 1.200 năm trước, ở thành phố Baghdad có một người tên là al-Khwarizmi. Ông viết một cuốn sách dạy cách giải các câu đố về số.\n\nTrong tên sách có chữ Ả Rập al-jabr, nghĩa là làm cho lành lặn trở lại. Người ta cũng dùng chữ ấy khi nắn xương gãy!\n\nVề sau, sách được dịch sang tiếng Latinh. Al-jabr dần dần biến thành “algebra”, tên tiếng Anh của môn đại số.\n\nTrong sách của ông không có chữ x, cũng không có dấu cộng. Bài toán nào ông cũng viết bằng lời.",
+      "explorer": "Khi em tìm số còn thiếu, chẳng hạn 3 + ? = 10, là em đã đến gần môn đại số rồi. Tiếng Anh gọi môn này là “algebra”, một cái tên đã khoảng 1.200 tuổi.\n\nVào khoảng năm 820, học giả al-Khwarizmi làm việc ở Baghdad, nay thuộc Iraq. Ông viết một cuốn sách dạy cách tìm những số chưa biết. Ông muốn sách giúp ích cho việc chia gia tài, buôn bán và đo đất.\n\nMột mẹo của ông là al-jabr, tức là “khôi phục”. Nếu một bên bị bớt đi một phần, ông bù phần ấy lại, rồi thêm đúng bằng ấy vào bên kia. Chữ Ả Rập này cũng được dùng cho việc nắn xương gãy.\n\nNăm 1145, một người Anh là Robert xứ Chester dịch cuốn sách sang tiếng Latinh. Chữ lạ kia vẫn nằm trong tên sách, và từ đó sinh ra “algebra”.\n\nAl-Khwarizmi không dùng ký hiệu nào như dấu + hay chữ x. Tất cả đều được viết thành câu.",
+      "adult": "Ai từng khổ sở với môn đại số chắc sẽ mỉm cười khi biết chuyện này. Tên tiếng Anh của nó, “algebra”, đến từ chữ Ả Rập al-jabr, vốn còn dùng để chỉ việc nắn xương gãy.\n\nChữ ấy lấy từ tên một cuốn sách. Khoảng năm 820, tại Baghdad, học giả Muhammad ibn Musa al-Khwarizmi viết sách về cách tính bằng al-jabr và al-muqabala, có thể hiểu là “khôi phục và cân bằng”. Sách dành cho việc đời thường: chia gia tài, kiện tụng, buôn bán, đo đất, đào kênh.\n\nKhôi phục nghĩa là làm mất phép trừ. Ví dụ “một số bớt 4 thì bằng 6”. Ta bù 4 vào bên trái, thêm 4 vào bên phải, và số đó là 10. Cân bằng nghĩa là gạch bỏ những gì có ở cả hai bên. Học sinh ngày nay gọi các bước này là chuyển vế và rút gọn.\n\nTrang sách của ông chẳng giống sách toán bây giờ. Không có x, không có dấu bằng, chỉ có câu chữ. Để cho thấy quy tắc của mình là đúng, ông vẽ hình vuông và hình chữ nhật.\n\nÔng không bắt đầu từ con số không. Người Babylon đã giải những bài tương tự từ hơn hai nghìn năm trước ông, còn các học giả Ấn Độ có mặt đã đi xa hơn. Theo nhiều nhà sử học, cái mới là một cuốn sách giáo khoa rõ ràng, dạy phương pháp này vì chính nó.\n\nNăm 1145, Robert xứ Chester dịch sách sang tiếng Latinh, và al-jabr đến châu Âu với cái tên “algebra”.",
+      "deep_dive": "Tên cuốn sách khá dài: al-Kitab al-mukhtasar fi hisab al-jabr wal-muqabala. Muhammad ibn Musa al-Khwarizmi viết nó ở Baghdad vào khoảng năm 820, và một chữ trong đó nay là tên tiếng Anh của cả một ngành toán học, ngành mà ta gọi là đại số.\n\nAl-jabr thường được dịch là “khôi phục” hoặc “làm cho đủ”. Một ví dụ của chính ông, viết theo ký hiệu ngày nay, là x² = 40x − 4x². Vế phải đang thiếu 4x². Bù phần thiếu ấy vào, thêm đúng bằng ấy ở vế trái, ta được 5x² = 40x. Chữ thứ hai, al-muqabala, chỉ sự cân bằng: những phần bằng nhau ở hai vế thì triệt tiêu. Đến nay giới nghiên cứu vẫn tranh luận xem chính xác ông hiểu hai từ này thế nào. Việc chữ Ả Rập ấy cũng dùng cho nắn xương rất hợp với hình ảnh làm cho một thứ lành lặn trở lại.\n\nTrong các phương trình của al-Khwarizmi không có số âm, cũng không có số 0. Vì thế ông cần đến sáu dạng riêng, còn ngày nay ta chỉ viết một công thức. Bài toán nổi tiếng nhất của ông nói gọn là: một bình phương cộng mười lần căn của nó bằng 39. Ông vẽ một hình vuông, thêm các dải dọc theo cạnh, lấp đầy bốn góc rồi đọc ra đáp số: 3.\n\nÔng sáng tạo đến đâu? Ý kiến rất khác nhau. Khoảng năm 1800 trước Công nguyên, người Babylon đã xử lý được những bài như thế. Euclid coi chúng là các độ dài, còn ở Ấn Độ, Brahmagupta đã chấp nhận số âm từ thế kỷ 7. Vì vậy có nhà sử học cho rằng công trình của al-Khwarizmi không mới mẻ lắm. Người khác lại thấy ở đó sự ra đời của một môn học, vì ông xếp phương trình thành từng dạng và đưa ra quy tắc chung.\n\nVề đời ông, người ta biết chắc rất ít. Tên ông gợi đến Khwarazm, một vùng ở phía nam biển Aral. Cái tên ấy còn để lại dấu vết thứ hai. Cuốn sách của ông về cách tính bằng chữ số Ấn Độ đến châu Âu qua bản tiếng Latinh, trong đó ông được gọi là Algoritmi. Từ đó sinh ra chữ “algorithm”, tức thuật toán. Vậy là hai từ của thời đại máy tính, “algebra” và “algorithm”, đều dẫn về một người ở Baghdad."
+    }
+  },
+  "didYouKnow": {
+    "en": "The word algorithm, a list of steps for solving a problem, comes from al-Khwarizmi's own name.",
+    "vi": "Chữ “algorithm” (thuật toán), tức là các bước để giải một bài toán, đến từ chính tên của al-Khwarizmi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "algebra",
+        "vi": "đại số"
+      },
+      "meaning": {
+        "en": "Math in which you work out unknown numbers, often written as letters.",
+        "vi": "Môn toán đi tìm những số chưa biết, thường được viết bằng chữ cái."
+      }
+    },
+    {
+      "term": {
+        "en": "equation",
+        "vi": "phương trình"
+      },
+      "meaning": {
+        "en": "A statement that two sides are equal, with something unknown to find.",
+        "vi": "Cách viết nói rằng hai vế bằng nhau, trong đó có số chưa biết cần tìm."
+      }
+    },
+    {
+      "term": {
+        "en": "Latin",
+        "vi": "tiếng Latinh"
+      },
+      "meaning": {
+        "en": "The language of ancient Rome, later used by scholars all over Europe.",
+        "vi": "Ngôn ngữ của La Mã cổ, về sau được các học giả khắp châu Âu sử dụng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How did al-Khwarizmi write his number puzzles?",
+        "vi": "Al-Khwarizmi viết các bài toán của mình bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "In words",
+          "vi": "Bằng lời"
+        },
+        {
+          "en": "With x and y",
+          "vi": "Bằng x và y"
+        },
+        {
+          "en": "In secret code",
+          "vi": "Bằng mật mã"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "His book had no x and no plus sign, only sentences.",
+        "vi": "Sách của ông không có x hay dấu cộng, chỉ có câu chữ."
+      }
+    },
+    {
+      "question": {
+        "en": "Which word comes from al-Khwarizmi's own name?",
+        "vi": "Chữ nào đến từ chính tên của al-Khwarizmi?"
+      },
+      "choices": [
+        {
+          "en": "Alphabet, a set of letters",
+          "vi": "Alphabet, bảng chữ cái"
+        },
+        {
+          "en": "Album, a book of photos",
+          "vi": "Album, tập ảnh"
+        },
+        {
+          "en": "Algorithm, a list of steps",
+          "vi": "Algorithm, thuật toán"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "In Latin books he was called Algoritmi, and that became algorithm.",
+        "vi": "Trong sách Latinh, ông được gọi là Algoritmi, rồi thành “algorithm”."
+      }
+    }
+  ],
+  "related": [
+    "what-is-zero",
+    "how-numbers-traveled",
+    "what-are-prime-numbers",
+    "who-was-ada-lovelace"
+  ],
+  "sources": [
+    {
+      "title": "University of St Andrews, MacTutor: Al-Khwarizmi",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+    },
+    {
+      "title": "University of St Andrews, MacTutor: Quadratic, cubic and quartic equations",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Quadratic_etc_equations/"
+    },
+    {
+      "title": "Merriam-Webster: Words from Arabic",
+      "url": "https://www.merriam-webster.com/words-at-play/words-from-arabic"
+    },
+    {
+      "title": "NPR: How 'algorithm' got its name (2026)",
+      "url": "https://www.npr.org/2026/06/11/nx-s1-5848013/algorithm-word-week-etymology"
+    },
+    {
+      "title": "Wikipedia: Al-Jabr",
+      "url": "https://en.wikipedia.org/wiki/Al-Jabr"
+    },
+    {
+      "title": "Wikipedia: Al-Khwarizmi",
+      "url": "https://en.wikipedia.org/wiki/Al-Khwarizmi"
+    }
+  ]
+}
