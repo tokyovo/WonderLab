@@ -1,0 +1,190 @@
+{
+  "slug": "how-allergies-start",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "🤧",
+  "title": {
+    "en": "How allergies start",
+    "vi": "Dị ứng bắt đầu như thế nào?"
+  },
+  "hook": {
+    "en": "Achoo! Sometimes the body sounds the alarm, although only a bit of pollen flew by.",
+    "vi": "Hắt xì! Đôi khi cơ thể báo động, dù chỉ có chút phấn hoa bay qua."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A real black and white microscope photo of pollen grains from six plants, some smooth, some covered in spikes",
+      "vi": "Ảnh đen trắng chụp thật bằng kính hiển vi: hạt phấn của sáu loài cây, có hạt nhẵn, có hạt đầy gai"
+    },
+    "credit": "Dartmouth College Electron Microscope Facility",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Misc_pollen.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What happens in your body when you have an allergy?",
+      "vi": "Khi bạn bị dị ứng, chuyện gì xảy ra trong cơ thể?"
+    },
+    "choices": [
+      {
+        "en": "The nose has run out of air",
+        "vi": "Mũi đã hết không khí"
+      },
+      {
+        "en": "Your defenses make a mistake",
+        "vi": "Đội bảo vệ nhầm lẫn"
+      },
+      {
+        "en": "A tiny flower grows in your nose",
+        "vi": "Một bông hoa tí hon mọc trong mũi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Your body takes something harmless for something dangerous and fights it.",
+      "vi": "Cơ thể tưởng một thứ vô hại là nguy hiểm và chống lại nó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your body has guards that fight germs. Usually they are very good at it. But sometimes they make a mistake!\n\nThen they take something harmless for an enemy. It might be pollen, the fine dust from flowers and grasses. It might be a cat, or a food like shrimp or peanuts.\n\nThe guards sound the alarm. Your nose runs. Your eyes itch. Achoo!\n\nAn allergy is nobody's fault, and you cannot catch it from others. If something you eat or touch makes you itch or feel bad, tell a grown-up at once.",
+      "explorer": "An allergy starts quietly. The first time, you usually notice nothing at all. Say some pollen lands in your nose. Your defenses look at it and decide by mistake: dangerous! They make special antibodies that fit this pollen exactly. The antibodies attach themselves to certain cells, called mast cells. There they wait.\n\nThe next time the pollen comes, it bumps into the waiting antibodies. The mast cells burst into action and pour out a substance called histamine. It makes your nose run, your eyes itch and your skin swell.\nWhy does it happen to some people and not to others? Genes play a part, and so does the world around us.\n\nMost allergies are a nuisance. Some can be dangerous. If someone's lips or tongue swell up or they can hardly breathe, get an adult immediately. They must call an ambulance.\n\nAnd if a friend has a food allergy, never tempt them to try \"just a little bit.\"",
+      "adult": "In Vietnam, researchers asked the parents of more than 8,600 small children in Hue and in Tien Giang Province about food allergies. According to the parents, doctors had found one in about 8 percent of the children in Hue and in 5 percent in Tien Giang. Shrimp, crab and their relatives were by far the most common cause in both places. In a study of health records in the United States, on the other hand, peanuts and eggs were at the top.\n\nNot every reaction to food is an allergy, though. In Tien Giang, almost half of the children had already felt unwell after a certain food, but only a few had an allergy. So it is worth having a doctor check before you cross foods off the list for good.\n\nIf a child does have a food allergy, everybody who looks after them should know: grandparents, teachers, the parents of friends. Ask in restaurants what is in the dish. Agree with the child on a clear sentence, for example: \"I am allergic to shrimp. Is there any in here?\"\n\nYou should know the warning signs of a severe reaction: a suddenly swollen mouth or throat, trouble breathing or swallowing, bluish or very pale lips, sudden confusion or fainting. Then every minute counts. Call an ambulance immediately, even if things seem to get better again. Anyone with an emergency injector should always carry it and use it at once, even before calling.",
+      "deep_dive": "For a long time, parents were advised to keep peanuts away from babies at risk. That sounded sensible. Then a team in Britain put it to the test. They took 640 babies who had severe eczema, an egg allergy or both, and who therefore had a high risk. Half of them were to avoid peanuts, the other half regularly ate foods like smooth peanut butter or peanut puffs, after a test under supervision. In 2015 came the result for those whose skin had not reacted at the start: at the age of five, almost 14 percent of the avoiders were allergic, but only about 2 percent of the eaters. The old advice had probably done harm.\n\nAdvice was changed in many places. A study of health records in the United States found in 2025 that new peanut allergies in small children had fallen from 0.79 to 0.53 percent. That fits, but it does not prove that the new advice was the reason. For babies at high risk, parents should talk to a doctor first.\n\nApparently, then, the defenses learn early what belongs to normal life. Another clue comes from two farming communities in the United States, the Amish and the Hutterites. They have similar ancestors and live alike in many ways. But the Amish work in the old way, while the Hutterites farm in a modern, industrial way. Among 60 children examined, signs of allergy were about six times rarer in the Amish. Their house dust contained far more traces of bacteria. Whether that is the whole explanation is still open.\n\nWhy do we have such touchy antibodies in the first place? One idea is that they protect us from poisons. In an experiment, mice that had survived a little bee venom coped better with a large amount later. Without these antibodies, that protection was missing. So an allergy may be a useful alarm that goes off at the wrong moment. In people, this has not been proved."
+    },
+    "vi": {
+      "kids": "Cơ thể bạn có những lính gác chống lại mầm bệnh. Thường thì chúng làm rất giỏi. Nhưng đôi khi chúng nhầm!\n\nKhi đó, chúng tưởng một thứ vô hại là kẻ thù. Có thể là phấn hoa, thứ bụi mịn từ hoa và cỏ. Có thể là con mèo, hoặc món ăn như tôm hay đậu phộng.\n\nLính gác báo động. Mũi bạn chảy nước. Mắt bạn ngứa. Hắt xì!\n\nBị dị ứng không phải lỗi của ai, và bạn không thể lây nó từ người khác. Nếu ăn hay chạm vào thứ gì mà thấy ngứa hoặc khó chịu, hãy nói ngay với người lớn.",
+      "explorer": "Dị ứng bắt đầu rất lặng lẽ. Lần đầu, thường bạn chẳng nhận thấy gì. Ví dụ có chút phấn hoa rơi vào mũi. Đội bảo vệ xem xét rồi kết luận nhầm: nguy hiểm! Chúng tạo ra những kháng thể đặc biệt vừa khít với loại phấn hoa ấy. Các kháng thể bám vào một loại tế bào gọi là dưỡng bào. Chúng chờ ở đó.\n\nLần sau phấn hoa lại đến và chạm phải những kháng thể đang chờ. Dưỡng bào lập tức hành động và tuôn ra một chất gọi là histamin. Chất này làm mũi chảy nước, mắt ngứa và da sưng lên.\nVì sao người này bị mà người kia không? Gen góp một phần, và thế giới quanh ta cũng vậy.\n\nPhần lớn dị ứng chỉ gây phiền toái. Nhưng có loại nguy hiểm. Nếu môi hoặc lưỡi của ai đó sưng lên hay họ gần như không thở được, hãy gọi người lớn ngay lập tức. Người lớn phải gọi cấp cứu.\n\nCòn nếu bạn của bạn bị dị ứng thức ăn, đừng bao giờ rủ bạn ấy \"thử một tí thôi\".",
+      "adult": "Ở Việt Nam, các nhà nghiên cứu đã hỏi phụ huynh của hơn 8.600 trẻ nhỏ ở Huế và Tiền Giang về dị ứng thức ăn. Theo phụ huynh, bác sĩ đã xác định có dị ứng ở khoảng 8 phần trăm trẻ tại Huế và 5 phần trăm tại Tiền Giang. Ở cả hai nơi, tôm, cua và họ hàng của chúng là nguyên nhân phổ biến nhất, vượt xa các món khác. Còn trong một nghiên cứu hồ sơ sức khỏe ở Mỹ, đứng đầu là đậu phộng và trứng.\n\nTuy nhiên, không phải phản ứng nào với thức ăn cũng là dị ứng. Ở Tiền Giang, gần một nửa số trẻ từng thấy khó chịu sau khi ăn món nào đó, nhưng chỉ một số ít bị dị ứng. Vì vậy nên đi khám để kiểm tra trước khi bỏ hẳn món nào đó.\n\nNếu trẻ thật sự bị dị ứng thức ăn, mọi người trông trẻ đều nên biết: ông bà, thầy cô, bố mẹ của bạn bè. Ở quán ăn, hãy hỏi trong món có gì. Hãy cùng trẻ thống nhất một câu thật rõ, ví dụ: \"Cháu bị dị ứng tôm. Món này có tôm không ạ?\"\n\nBạn nên biết các dấu hiệu của phản ứng nặng: miệng hoặc họng sưng đột ngột, khó thở hoặc khó nuốt, môi tím tái hay rất nhợt, đột nhiên lú lẫn hoặc ngất. Khi đó từng phút đều quý. Hãy gọi cấp cứu ngay, kể cả khi có vẻ đã đỡ. Ai có bút tiêm khẩn cấp thì phải luôn mang theo và dùng ngay, trước cả khi gọi.",
+      "deep_dive": "Suốt một thời gian dài, phụ huynh được khuyên không cho trẻ sơ sinh có nguy cơ cao tiếp xúc với đậu phộng. Nghe rất hợp lý. Rồi một nhóm ở Anh đem lời khuyên ấy ra kiểm tra. Họ chọn 640 bé bị chàm nặng, dị ứng trứng hoặc cả hai, tức là có nguy cơ cao. Một nửa phải tránh đậu phộng, nửa kia thường xuyên ăn những món như bơ đậu phộng mịn hay bánh phồng đậu phộng, sau khi được thử dưới sự theo dõi. Năm 2015, có kết quả ở nhóm mà lúc đầu da không phản ứng: khi lên năm tuổi, gần 14 phần trăm trẻ kiêng bị dị ứng, còn ở nhóm trẻ ăn chỉ khoảng 2 phần trăm. Lời khuyên cũ có lẽ đã gây hại.\n\nNhiều nơi đã thay đổi lời khuyên. Năm 2025, một nghiên cứu hồ sơ sức khỏe ở Mỹ cho thấy tỷ lệ trẻ nhỏ mới bị dị ứng đậu phộng đã giảm từ 0,79 xuống 0,53 phần trăm. Điều đó khớp, nhưng chưa chứng minh rằng lời khuyên mới là nguyên nhân. Với trẻ có nguy cơ cao, phụ huynh nên hỏi bác sĩ trước.\n\nVậy có vẻ đội bảo vệ học từ sớm xem điều gì thuộc về cuộc sống bình thường. Một manh mối khác đến từ hai cộng đồng làm nông ở Mỹ, người Amish và người Hutterite. Họ có tổ tiên gần nhau và lối sống giống nhau ở nhiều điểm. Nhưng người Amish làm nông theo cách xưa, còn người Hutterite làm theo lối công nghiệp hiện đại. Trong 60 trẻ được khám, dấu hiệu dị ứng ở trẻ Amish hiếm hơn khoảng sáu lần. Bụi nhà của họ chứa nhiều dấu vết vi khuẩn hơn hẳn. Đó có phải là toàn bộ lời giải thích hay không thì vẫn chưa rõ.\n\nVì sao ta lại có những kháng thể dễ kích động như thế? Có ý kiến cho rằng chúng bảo vệ ta khỏi chất độc. Trong một thí nghiệm, những con chuột từng chịu một ít nọc ong về sau chống chọi tốt hơn với lượng nọc lớn. Khi thiếu loại kháng thể này, sự bảo vệ ấy không còn. Vậy dị ứng có thể là một chuông báo hữu ích nhưng reo sai lúc. Ở người, điều này chưa được chứng minh."
+    }
+  },
+  "didYouKnow": {
+    "en": "In a survey of small children in Hue and Tien Giang, shrimp and crab caused the most food allergies.",
+    "vi": "Trong một khảo sát trẻ nhỏ ở Huế và Tiền Giang, tôm cua gây dị ứng thức ăn nhiều nhất."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "allergy",
+        "vi": "dị ứng"
+      },
+      "meaning": {
+        "en": "When your body fights something harmless by mistake.",
+        "vi": "Khi cơ thể nhầm lẫn mà chống lại một thứ vô hại."
+      }
+    },
+    {
+      "term": {
+        "en": "pollen",
+        "vi": "phấn hoa"
+      },
+      "meaning": {
+        "en": "Fine powder from flowers, trees and grasses.",
+        "vi": "Bột mịn từ hoa, cây và cỏ."
+      }
+    },
+    {
+      "term": {
+        "en": "to itch",
+        "vi": "ngứa"
+      },
+      "meaning": {
+        "en": "To feel that you want to scratch.",
+        "vi": "Cảm thấy muốn gãi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is pollen?",
+        "vi": "Phấn hoa là gì?"
+      },
+      "choices": [
+        {
+          "en": "Sugar for sweet drinks",
+          "vi": "Đường pha nước ngọt"
+        },
+        {
+          "en": "A kind of soft cat hair",
+          "vi": "Một loại lông mèo mềm"
+        },
+        {
+          "en": "Fine dust from flowers",
+          "vi": "Bụi mịn từ hoa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The wind and insects carry it from plant to plant.",
+        "vi": "Gió và côn trùng mang nó từ cây này sang cây khác."
+      }
+    },
+    {
+      "question": {
+        "en": "Can you catch an allergy from a friend?",
+        "vi": "Bạn có thể bị lây dị ứng từ bạn mình không?"
+      },
+      "choices": [
+        {
+          "en": "No, you cannot",
+          "vi": "Không thể"
+        },
+        {
+          "en": "Yes, by shaking hands",
+          "vi": "Có, khi bắt tay"
+        },
+        {
+          "en": "Yes, but only on Mondays",
+          "vi": "Có, nhưng chỉ vào thứ hai"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "An allergy comes from your own defenses, not from germs.",
+        "vi": "Dị ứng đến từ đội bảo vệ của chính bạn, không phải từ mầm bệnh."
+      }
+    }
+  ],
+  "related": [
+    "how-white-blood-cells-fight",
+    "how-asthma-tightens-airways",
+    "how-germs-spread"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Allergies",
+      "url": "https://www.nhs.uk/conditions/allergies/"
+    },
+    {
+      "title": "NHS: Food allergy",
+      "url": "https://www.nhs.uk/conditions/food-allergy/"
+    },
+    {
+      "title": "Le and others 2019: Food allergy among children in Vietnam",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30793379/"
+    },
+    {
+      "title": "Du Toit and others 2015: Peanuts for babies at risk",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/"
+    },
+    {
+      "title": "Gabryszewski and others 2025: Allergies after the new advice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12614487/"
+    },
+    {
+      "title": "Stein and others 2016: Amish and Hutterite children",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137793/"
+    },
+    {
+      "title": "Wikipedia: Type I hypersensitivity",
+      "url": "https://en.wikipedia.org/wiki/Type_I_hypersensitivity"
+    },
+    {
+      "title": "Marichal and others 2013: Antibodies against bee venom",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4164235/"
+    }
+  ]
+}

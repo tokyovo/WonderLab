@@ -1,0 +1,190 @@
+{
+  "slug": "how-white-blood-cells-fight",
+  "category": "human_body",
+  "color": "night",
+  "icon": "🛡️",
+  "title": {
+    "en": "How white blood cells fight",
+    "vi": "Bạch cầu chiến đấu như thế nào?"
+  },
+  "hook": {
+    "en": "Tiny guards patrol your blood. They swallow germs whole, and some throw nets!",
+    "vi": "Những lính gác tí hon tuần tra trong máu. Chúng nuốt mầm bệnh, có con còn quăng lưới!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A real microscope photo with added colors: a wrinkled blue white blood cell closes around four round purple bacteria",
+      "vi": "Ảnh chụp thật bằng kính hiển vi, có tô màu: một tế bào bạch cầu màu xanh, nhăn nheo, đang ôm lấy bốn vi khuẩn tròn màu tím"
+    },
+    "credit": "National Institute of Allergy and Infectious Diseases (NIAID), NIH",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neutrophil_MRSA_II.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Some white blood cells catch germs with a net. What is the net made of?",
+      "vi": "Có bạch cầu bắt mầm bệnh bằng lưới. Tấm lưới ấy làm bằng gì?"
+    },
+    "choices": [
+      {
+        "en": "Spider silk",
+        "vi": "Tơ nhện"
+      },
+      {
+        "en": "Hair from your head",
+        "vi": "Tóc trên đầu bạn"
+      },
+      {
+        "en": "Their own DNA",
+        "vi": "ADN của chính chúng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "DNA is a long thread with the building plan of the cell. The cell throws it out, and germs get stuck.",
+      "vi": "ADN là sợi dài chứa bản thiết kế của tế bào. Tế bào tung nó ra và mầm bệnh dính vào."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your body has guards. They are called white blood cells. They are so small that you cannot see them.\n\nThey travel around in your blood and look for germs. Say you have a splinter in your finger. Germs come in with it. Quick! The guards rush there from all sides.\n\nA white blood cell can change its shape. It wraps itself around a germ and swallows it. Gulp! Some even throw out sticky nets to catch germs.\n\nOther white blood cells have a good memory. They remember a germ and are faster next time.",
+      "explorer": "The most common white blood cells are called neutrophils. Your body makes about 100 billion of them every day! Most last only a few hours or days. They drift along in the blood until they receive a signal. An injured spot gives off certain substances, and the neutrophils follow the trail. The first ones arrive within minutes.\n\nThey squeeze out through the wall of the blood vessel and crawl to the germs. There they do what you see in the photo. The cell flows around a bacterium, closes up and digests it.\n\nMany neutrophils die doing this. The yellowish pus in an infected wound consists largely of dead ones.\n\nIf that is not enough, others come to help. Large cells called macrophages also clean up the mess. And lymphocytes make antibodies that fit one particular germ. Some of them live on for years. That is why you usually get chickenpox only once.",
+      "adult": "How much does the body's defense weigh? In 2023, researchers added it all up. In a man weighing 73 kilograms, they counted about 1.8 trillion defense cells, which together weigh 1.2 kilograms. That is a little more than a one-liter bottle of water. Most of them are not in the blood at all, but in the bone marrow, the lymph nodes, the spleen and other tissues.\n\nYou can often see the work of these cells. When a scratch becomes a bit warm and swollen, more blood is flowing there and helpers are moving in. As a rule, this fades by itself. But if the area gets more and more painful, hot and swollen, or if the child has a fever or feels ill, a doctor should look at it soon. Children should know that they can always show a wound to an adult, even if it happened while they were doing something forbidden.\n\nWe can help these cells in simple ways. Vaccinations show the memory cells what a germ looks like without making the person ill. And clean hands make sure that fewer germs get in to begin with.\n\nIt also helps to know that more is not always better. Defenders that are too eager damage healthy tissue as well. So the body constantly has to keep a balance between attacking and holding back.",
+      "deep_dive": "In 1882, the zoologist Élie Metchnikoff was staying in Messina, on the island of Sicily. He was studying starfish larvae, and he stuck small thorns into them. After a while, mobile cells had gathered around the thorns, as if they wanted to eat them. Metchnikoff drew a bold conclusion: white blood cells protect us in the same way, by devouring intruders. Many experts did not believe him at first. They thought that white blood cells took up germs and then even spread them through the body. In 1908, he received the Nobel Prize, together with Paul Ehrlich, who had studied how substances in the blood fluid fight germs. Today we know that both are needed.\n\nMore than a hundred years later, the eating cells still surprised everybody. In 2004, researchers described how neutrophils throw out threads of their own DNA, studded with substances that kill germs. Bacteria get stuck in these nets and cannot spread. DNA, which normally keeps the building plan safe, becomes a weapon.\n\nNeutrophils can also work together. Some fungi grow in threads that are much too large for a single cell to swallow. Then the first cells to arrive call others, and those call still more. A swarm forms and covers the whole thread. A study from 2026 showed that such swarms start at a few points, grow and finally merge. The researchers also tested cells from transplant patients whose defense was weakened. Their swarms grew more slowly and stayed smaller.\n\nA swarm has to stop in time, though, because it harms the body's own tissue too. How the cells know when enough is enough is one of the questions that researchers are working on now."
+    },
+    "vi": {
+      "kids": "Cơ thể bạn có những người lính gác. Đó là các tế bào bạch cầu. Chúng nhỏ đến mức bạn không nhìn thấy được.\n\nChúng đi khắp nơi trong máu để tìm mầm bệnh. Ví dụ bạn bị dằm đâm vào ngón tay. Mầm bệnh theo vào. Nhanh lên! Lính gác từ mọi phía đổ tới.\n\nBạch cầu biết đổi hình dạng. Nó ôm lấy mầm bệnh rồi nuốt chửng. Ực! Có con còn tung ra những tấm lưới dính để bắt mầm bệnh.\n\nNhững bạch cầu khác thì có trí nhớ rất tốt. Chúng nhớ mặt mầm bệnh và lần sau sẽ nhanh hơn.",
+      "explorer": "Loại bạch cầu nhiều nhất gọi là bạch cầu trung tính. Mỗi ngày cơ thể bạn làm ra khoảng 100 tỉ tế bào này! Phần lớn chỉ sống vài giờ hoặc vài ngày. Chúng trôi theo máu cho đến khi nhận được tín hiệu. Chỗ bị thương tỏa ra một số chất, và bạch cầu trung tính lần theo dấu vết đó. Những tế bào đầu tiên đến nơi chỉ sau vài phút.\n\nChúng lách qua thành mạch máu rồi bò tới chỗ mầm bệnh. Ở đó, chúng làm đúng việc bạn thấy trong ảnh. Tế bào chảy vòng quanh vi khuẩn, khép lại và tiêu hóa nó.\n\nNhiều bạch cầu trung tính chết trong lúc làm việc. Mủ vàng nhạt trong vết thương nhiễm trùng phần lớn là những tế bào đã chết ấy.\n\nNếu vẫn chưa đủ, các tế bào khác đến giúp. Những tế bào lớn gọi là đại thực bào còn lo dọn dẹp. Các tế bào lympho thì tạo ra kháng thể vừa khít với một loại mầm bệnh. Một số sống tiếp nhiều năm. Vì thế bạn thường chỉ bị thủy đậu một lần.",
+      "adult": "Đội quân bảo vệ cơ thể nặng bao nhiêu? Năm 2023, các nhà nghiên cứu đã cộng tất cả lại. Ở một người đàn ông nặng 73 kilôgam, họ tính ra khoảng 1,8 nghìn tỉ tế bào bảo vệ, tổng cộng nặng 1,2 kilôgam. Hơn một chai nước một lít một chút. Phần lớn không nằm trong máu mà ở tủy xương, hạch bạch huyết, lá lách và các mô khác.\n\nBạn thường thấy được công việc của chúng. Khi một vết xước hơi ấm và sưng lên, tức là máu đến đó nhiều hơn và quân tiếp viện đang kéo tới. Thông thường, nó tự dịu đi. Nhưng nếu chỗ ấy ngày càng đau, nóng và sưng, hoặc trẻ bị sốt hay thấy mệt, thì nên đưa đi khám sớm. Trẻ cần biết rằng lúc nào cũng có thể cho người lớn xem vết thương, kể cả khi bị thương lúc đang làm điều không được phép.\n\nTa có thể giúp các tế bào này bằng những cách đơn giản. Vắc xin cho các tế bào ghi nhớ thấy mầm bệnh trông ra sao mà không làm người ta bị bệnh. Còn đôi tay sạch giúp ít mầm bệnh lọt vào ngay từ đầu.\n\nCũng nên biết rằng nhiều hơn chưa chắc đã tốt hơn. Lính gác quá hăng hái sẽ làm hại cả mô khỏe mạnh. Vì vậy cơ thể luôn phải giữ cân bằng giữa tấn công và kiềm chế.",
+      "deep_dive": "Năm 1882, nhà động vật học Élie Metchnikoff ở Messina, trên đảo Sicily. Ông nghiên cứu ấu trùng sao biển và cắm những chiếc gai nhỏ vào chúng. Một lúc sau, các tế bào biết di chuyển đã tụ lại quanh gai, như thể muốn ăn nó. Metchnikoff rút ra một kết luận táo bạo: bạch cầu cũng bảo vệ ta như vậy, bằng cách ăn kẻ xâm nhập. Lúc đầu nhiều chuyên gia không tin ông. Họ nghĩ bạch cầu nuốt mầm bệnh rồi còn mang đi khắp cơ thể. Năm 1908, ông nhận giải Nobel cùng với Paul Ehrlich, người nghiên cứu cách các chất trong dịch máu chống lại mầm bệnh. Ngày nay ta biết cần cả hai.\n\nHơn một trăm năm sau, những tế bào biết ăn này vẫn khiến mọi người bất ngờ. Năm 2004, các nhà nghiên cứu mô tả cách bạch cầu trung tính tung ra những sợi ADN của chính mình, gắn đầy các chất diệt mầm bệnh. Vi khuẩn mắc vào lưới và không lan đi được. ADN, thứ bình thường cất giữ bản thiết kế, trở thành vũ khí.\n\nBạch cầu trung tính còn biết phối hợp. Có loài nấm mọc thành sợi quá lớn, một tế bào không thể nuốt nổi. Khi đó, những tế bào đến trước gọi tế bào khác, rồi chúng lại gọi thêm nữa. Một bầy đàn hình thành và phủ kín cả sợi nấm. Một nghiên cứu năm 2026 cho thấy các bầy như thế bắt đầu ở vài điểm, lớn dần rồi nhập lại. Các nhà nghiên cứu còn thử với tế bào của những bệnh nhân ghép tạng hoặc ghép tế bào gốc có hệ miễn dịch suy yếu. Bầy của họ lớn chậm hơn và nhỏ hơn.\n\nTuy nhiên, bầy đàn phải biết dừng đúng lúc, vì nó cũng làm hại mô của cơ thể. Làm sao các tế bào biết khi nào là đủ? Đó là một trong những câu hỏi mà các nhà nghiên cứu đang tìm lời giải."
+    }
+  },
+  "didYouKnow": {
+    "en": "Your body makes about 100 billion new white blood cells of the most common kind every day!",
+    "vi": "Mỗi ngày, cơ thể bạn làm ra khoảng 100 tỉ tế bào mới của loại bạch cầu nhiều nhất!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "germ",
+        "vi": "mầm bệnh"
+      },
+      "meaning": {
+        "en": "A tiny living thing or virus that can make you ill.",
+        "vi": "Sinh vật tí hon hoặc vi rút có thể làm bạn bị bệnh."
+      }
+    },
+    {
+      "term": {
+        "en": "to swallow",
+        "vi": "nuốt"
+      },
+      "meaning": {
+        "en": "To take something in whole.",
+        "vi": "Đưa cả một thứ vào bên trong."
+      }
+    },
+    {
+      "term": {
+        "en": "guard",
+        "vi": "lính gác"
+      },
+      "meaning": {
+        "en": "Somebody who watches over a place.",
+        "vi": "Người canh giữ một nơi nào đó."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a white blood cell do with a germ?",
+        "vi": "Bạch cầu làm gì với mầm bệnh?"
+      },
+      "choices": [
+        {
+          "en": "It paints the germ white",
+          "vi": "Sơn trắng mầm bệnh"
+        },
+        {
+          "en": "It swallows the germ",
+          "vi": "Nuốt chửng mầm bệnh"
+        },
+        {
+          "en": "It sings the germ to sleep",
+          "vi": "Hát ru mầm bệnh ngủ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It wraps itself around the germ and closes up.",
+        "vi": "Nó ôm lấy mầm bệnh rồi khép lại."
+      }
+    },
+    {
+      "question": {
+        "en": "Why are some white blood cells faster the second time?",
+        "vi": "Vì sao lần thứ hai một số bạch cầu nhanh hơn?"
+      },
+      "choices": [
+        {
+          "en": "They remember the germ",
+          "vi": "Chúng nhớ mầm bệnh"
+        },
+        {
+          "en": "They wear new running shoes",
+          "vi": "Chúng đi giày chạy mới"
+        },
+        {
+          "en": "They have drunk a lot of water",
+          "vi": "Chúng đã uống nhiều nước"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Vaccines use this memory, too.",
+        "vi": "Vắc xin cũng nhờ vào trí nhớ này."
+      }
+    }
+  ],
+  "related": [
+    "vaccines-train-immunity",
+    "how-cuts-heal",
+    "how-fevers-help"
+  ],
+  "sources": [
+    {
+      "title": "Nemours KidsHealth: The immune system",
+      "url": "https://kidshealth.org/en/kids/immune.html"
+    },
+    {
+      "title": "Sender and others 2023: Counting immune cells",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10623016/"
+    },
+    {
+      "title": "Brinkmann and others 2004: Nets that kill bacteria",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15001782/"
+    },
+    {
+      "title": "Wine and others 2026: Swarms on large targets",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13654541/"
+    },
+    {
+      "title": "NHS: Cellulitis, a skin infection",
+      "url": "https://www.nhs.uk/conditions/cellulitis/"
+    },
+    {
+      "title": "Wikipedia: Neutrophil",
+      "url": "https://en.wikipedia.org/wiki/Neutrophil"
+    },
+    {
+      "title": "Wikipedia: White blood cell",
+      "url": "https://en.wikipedia.org/wiki/White_blood_cell"
+    },
+    {
+      "title": "Wikipedia: Élie Metchnikoff",
+      "url": "https://en.wikipedia.org/wiki/%C3%89lie_Metchnikoff"
+    }
+  ]
+}
