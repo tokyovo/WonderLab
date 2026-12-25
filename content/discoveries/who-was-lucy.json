@@ -12,11 +12,14 @@
     "vi": "Cô chỉ cao bằng một em nhỏ, vậy mà đã là người lớn."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "An artist's impression of Lucy's face, built on a computer. Nobody knows exactly how she looked.",
+      "vi": "Gương mặt Lucy theo hình dung của họa sĩ, dựng trên máy tính. Không ai biết chính xác cô trông ra sao."
+    },
+    "credit": "Cicero Moraes",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucy_-_Australopithecus_afarensis_-_forensic_facial_approximation.jpg"
   },
   "guess": {
     "question": {

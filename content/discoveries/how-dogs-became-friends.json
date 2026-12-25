@@ -12,11 +12,14 @@
     "vi": "Chó đã sống cùng người trước khi có ruộng, có cừu, có làng mạc."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A dark gray wolf looks over a snowbank in Yellowstone National Park.",
+      "vi": "Một con sói xám có bộ lông sẫm nhìn qua ụ tuyết ở Vườn quốc gia Yellowstone."
+    },
+    "credit": "NPS/Jim Peaco",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolf_(ceaf48b2-2bbd-465e-8371-c9d722b2c7a4).jpg"
   },
   "guess": {
     "question": {

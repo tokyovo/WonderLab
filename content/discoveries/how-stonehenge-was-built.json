@@ -12,11 +12,14 @@
     "vi": "Không bánh xe, không cần cẩu, không chữ viết, vậy mà họ dựng được nó."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The tall standing stones of Stonehenge on green grass under a blue sky.",
+      "vi": "Những tảng đá cao đứng sừng sững của Stonehenge trên thảm cỏ xanh, dưới bầu trời xanh."
+    },
+    "credit": "Tristan J. Wilson",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TJDW_Stonehenge_20111107.tif"
   },
   "guess": {
     "question": {

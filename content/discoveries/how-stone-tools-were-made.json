@@ -12,11 +12,14 @@
     "vi": "Dùng đá này đập đá kia. Đâu là con dao: hòn đá to hay mảnh vỡ?"
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A flint handaxe found in England, shown from four sides above a ruler in centimeters.",
+      "vi": "Một chiếc rìu tay bằng đá lửa tìm thấy ở Anh, chụp từ bốn phía, bên dưới là thước đo xentimét."
+    },
+    "credit": "Somerset County Council, Wil Partridge",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palaeolithic_flint_handaxe_(FindID_860143).jpg"
   },
   "guess": {
     "question": {
