@@ -56,3 +56,10 @@ export function mixHint(config: MixConfig, added: readonly number[], locale: Loc
   if (right === needs) return extra === 1 ? say(locale, "So close! Take 1 out.", "Sắp được rồi! Bỏ bớt 1 thứ nhé.") : say(locale, `Too many things: take ${extra} out.`, `Nhiều thứ quá: bỏ bớt ${extra} thứ nhé.`);
   return say(locale, `${right} of ${needs} right, but ${extra} ${extra === 1 ? "does" : "do"} not belong.`, `Đúng ${right} trên ${needs}, nhưng có ${extra} thứ không hợp.`);
 }
+
+// How high this flight went next to the one before, in the whole kilometres a child reads.
+export function higherThanLast(km: number, lastKm: number, locale: Locale): string {
+  const more = Math.round(km) - Math.round(lastKm);
+  if (more === 0) return say(locale, "as high as last time", "cao bằng lần trước");
+  return more > 0 ? say(locale, "higher than last time", "cao hơn lần trước") : say(locale, "lower than last time", "thấp hơn lần trước");
+}

@@ -1,11 +1,13 @@
-import { LAUNCH_LIMITS, launchEngine, newFlight, stepFlight, type Flight, type LabOf, type LaunchConfig, type LaunchInput } from "@wonderlab/shared";
+import { LAUNCH_LIMITS, launchEngine, newFlight, stepFlight, type Flight, type LabOf, type LaunchConfig, type LaunchInput, type LaunchReading } from "@wonderlab/shared";
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Animated } from "react-native";
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Polygon, Rect, Stop } from "react-native-svg";
+import { useApp } from "../app-provider.tsx";
 import { Art, Burst, Draggable, DragPad, formatNumber, LabButton, LabFrame, Layer, NIGHT, Repeat, say, scatter, Scene, Slider, Tag, useScale, W, WIDE, withUnit } from "./kit.tsx";
 import { buzz, mapTo, sway, useLoop, useReducedMotion, useSpring, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
 import { useLab, type LabProps } from "./use-lab.ts";
+import { higherThanLast } from "./words.ts";
 
 const H = 340;
 const PAD = 292;
@@ -114,6 +116,24 @@ function Altitude({ km, from, locale }: { km: Animated.Value; from: number; loca
   return <Tag x={12} y={still ? 78 : 10} align="left" tone="dark" size={17}>{withUnit(formatNumber(shown, locale), "km")}</Tag>;
 }
 
+// The flight before this one, beside the meter: a dashed way up and an empty rocket where it ended.
+const LastFlight = memo(function LastFlight({ y, ground }: { y: number; ground: number }) {
+  const { theme } = useApp();
+  const shape = `M302 ${y - 18} q9 8 9 19 l6 14 h-30 l6 -14 q0 -11 9 -19 Z`;
+  const way = `M302 ${ground} V${y + 17}`;
+  return (
+    <Art x={284} y={0} w={36} h={H} origin={[284, 0]} opacity={theme.highContrast ? 1 : 0.8}>
+      <G fill="none" strokeLinejoin="round" strokeLinecap="round">
+        {ground > y + 17 ? <Path d={way} stroke={NIGHT} strokeWidth={6} /> : null}
+        {ground > y + 17 ? <Path d={way} stroke="#fff" strokeWidth={2.5} strokeDasharray="5 6" /> : null}
+        <Path d={shape} stroke={NIGHT} strokeWidth={6} />
+        <Path d={shape} stroke="#fff" strokeWidth={2.5} />
+        <Circle cx={302} cy={y - 2} r={3} stroke="#fff" strokeWidth={2} />
+      </G>
+    </Art>
+  );
+});
+
 export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"launch">>) {
   const { input, setInput, reading, finish, reset } = useLab(launchEngine, lab, onMission, { settle: false });
   const { config } = lab;
@@ -122,6 +142,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
   // A picture catches the rocket while it burns.
   const still = useStill();
   const caught = useMemo(() => (still && input.launched && reading.liftsOff ? burningKm(config, input) : 0), [still, config, input, reading]);
+  const [last, setLast] = useState<LaunchReading | null>(null);
   const phase: Phase = !still ? acted : !input.launched ? "build" : reading.liftsOff ? "fly" : "stuck";
   const km = useValue(caught);
   const fuel = useValue(1);
@@ -138,7 +159,11 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
   const stop = useCallback(() => cancelAnimationFrame(frame.current), []);
   useEffect(() => stop, [stop]);
 
+  const keep = () => {
+    if (phase === "done") setLast(reading);
+  };
   const land = () => {
+    keep();
     stop();
     km.setValue(0);
     fuel.setValue(1);
@@ -151,6 +176,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
   };
   const launch = () => {
     if (moving) return;
+    keep();
     stop();
     km.setValue(0);
     const go = { engines, tanks, launched: true };
@@ -203,7 +229,12 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
   const edge = withUnit(formatNumber(space, locale), "km");
   const ready = say(locale, "Build your rocket, then launch it!", "Lắp tên lửa rồi phóng thôi!");
   const stuck = say(locale, "Pfff. Too heavy to leave the ground! Add an engine or take off fuel.", "Xì... Nặng quá, không nhấc nổi! Thêm động cơ hoặc bớt nhiên liệu nhé.");
-  const short = (high: string) => say(locale, `You flew ${high} high. Space starts at ${edge}.`, `Bạn bay cao ${high}. Vũ trụ bắt đầu ở ${edge}.`);
+  const compared = last ? higherThanLast(reading.peakKm, last.peakKm, locale) : null;
+  const short = (high: string) =>
+    compared
+      ? say(locale, `You flew ${high}, ${compared}. Space starts at ${edge}.`, `Bạn bay được ${high}, ${compared}. Vũ trụ bắt đầu ở ${edge}.`)
+      : say(locale, `You flew ${high} high. Space starts at ${edge}.`, `Bạn bay cao ${high}. Vũ trụ bắt đầu ở ${edge}.`);
+  const top = compared ? `${far}, ${compared}` : far;
   const status =
     phase === "build"
       ? ready
@@ -216,7 +247,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
             : !reading.liftsOff
               ? stuck
               : peak >= space
-                ? say(locale, `${far}! You reached space!`, `${far}! Bạn đã tới vũ trụ!`)
+                ? say(locale, `You reached space! ${top}.`, `Bạn đã tới vũ trụ! ${top}.`)
                 : short(far);
 
   const look = world(config.gravity);
@@ -232,12 +263,13 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
       locale={locale} status={status} statuses={[ready, stuck, short(edge)]}
       onReset={() => {
         land();
+        setLast(null);
         reset();
       }}
       scene={
         <Scene
           height={H} keep={[72, 240]} background={phase === "build" ? look.sky : NIGHT}
-          label={`${status} ${say(locale, `Engines: ${engines}. Fuel tanks: ${tanks}.`, `Động cơ: ${engines}. Bình nhiên liệu: ${tanks}.`)}`}
+          label={`${status} ${say(locale, `Engines: ${engines}. Fuel tanks: ${tanks}.`, `Động cơ: ${engines}. Bình nhiên liệu: ${tanks}.`)}${last ? ` ${say(locale, "Last time", "Lần trước")}: ${withUnit(formatNumber(Math.round(last.peakKm), locale), "km")}.` : ""}`}
           overlay={
             moving ? null : (
               <>
@@ -307,6 +339,7 @@ export function LaunchLab({ lab, locale, accent, onMission }: LabProps<LabOf<"la
             <Rect x={332} y={meterY(space * 1.6)} width={9} height={250} rx={4.5} fill="#fff" opacity={0.5} />
             <Path d={`M322 ${meterY(space)} h29`} stroke="#FFD166" strokeWidth={5} strokeLinecap="round" />
           </Art>
+          {last ? <LastFlight y={meterY(last.peakKm)} ground={meterY(0)} /> : null}
           <Layer x={327} y={meterY(0) - 10} w={19} h={19} dy={mapTo(km, [0, space * 1.6], [0, -250])} style={{ borderRadius: 99, backgroundColor: accent, borderWidth: 3, borderColor: "#fff" }} />
           <Altitude km={km} from={caught} locale={locale} />
         </Scene>

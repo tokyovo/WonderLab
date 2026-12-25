@@ -1,6 +1,6 @@
-import { LOCALES, mixEngine, SCALE_STEP, scaleRange, WONDERS } from "@wonderlab/shared";
+import { launchEngine, LOCALES, mixEngine, SCALE_STEP, scaleRange, WONDERS } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
-import { describePower, formatStep, mixHint, widest, withUnit } from "./words.ts";
+import { describePower, formatStep, higherThanLast, mixHint, widest, withUnit } from "./words.ts";
 
 const labs = WONDERS.flatMap(({ slug, lab }) => (lab.engine === "scale" ? [{ slug, config: lab.config }] : []));
 
@@ -62,5 +62,21 @@ describe("mixHint", () => {
       for (const { added } of mixEngine.inputs(lab.config))
         if (mixEngine.read(lab.config, { added }).result < 0 && added.some((i) => useful.has(i))) expect(mixHint(lab.config, added, "vi"), `${slug} ${added}`).not.toBe("");
     }
+  });
+});
+
+describe("higherThanLast", () => {
+  it("says which way the new flight went", () => {
+    expect(higherThanLast(72, 42, "en")).toBe("higher than last time");
+    expect(higherThanLast(0, 42, "en")).toBe("lower than last time");
+    expect(higherThanLast(72, 42, "vi")).toBe("cao hơn lần trước");
+    expect(higherThanLast(42, 72, "vi")).toBe("thấp hơn lần trước");
+  });
+
+  it("calls two flights equal when a child reads the same number twice", () => {
+    const [two, three] = [2, 3].map((engines) => launchEngine.read({ gravity: 9.81, payloadKg: 12_000, spaceKm: 100 }, { engines, tanks: 1, launched: true }).peakKm);
+    expect(three).not.toBe(two);
+    expect(higherThanLast(three ?? 0, two ?? 0, "en")).toBe("as high as last time");
+    expect(higherThanLast(three ?? 0, two ?? 0, "vi")).toBe("cao bằng lần trước");
   });
 });

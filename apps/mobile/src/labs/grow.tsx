@@ -1,9 +1,9 @@
 import { growEngine, type GrowConfig, type GrowReading, type LabOf } from "@wonderlab/shared";
-import { memo, useEffect, useMemo } from "react";
+import { memo, useEffect, useMemo, useState } from "react";
 import { Animated, Text, View } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, NIGHT, Row, say, scatter, Scene, Strip, Tag, useSnug, W, WIDE } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, NIGHT, Row, say, scatter, Scene, Strip, Tag, useScale, useSnug, W, WIDE } from "./kit.tsx";
 import { GROW_PLACES, KindArt, KindIcon, type KindName } from "./scenes/places.tsx";
 import { buzz, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
@@ -11,7 +11,11 @@ import { useLab, type LabProps } from "./use-lab.ts";
 
 const H = 320;
 const ROOM = 36;
-const CHART = { x: 20, y: 244, w: W - 40, h: 58 };
+const CHART = { x: 20, y: 244, w: W - 40 };
+// The chart gives up some height to the run before, once there is one.
+const ALONE = { y: CHART.y, h: 58 };
+const NOW = { y: 243, h: 40 };
+const BEFORE = { y: 293, h: 22 };
 
 // Four rows of nine places, visited in a mixed-up order.
 const jitter = scatter(ROOM, 1, 1, 77);
@@ -38,6 +42,13 @@ function crowd(config: GrowConfig, counts: readonly number[]): Critter[] {
 // Creatures in one herd bob together. A third of all creatures also lean.
 const HERDS = 6;
 
+// A longer status takes one more line, and the picture pays for it. The chart and
+// the spoken label still compare the two runs.
+const STATUS_MAX = 48;
+
+const runOf = (config: GrowConfig, environment: number, rounds: number): readonly GrowReading[] =>
+  Array.from({ length: rounds + 1 }, (_, round) => growEngine.read(config, { environment, round }));
+
 const LANDS = [
   { sky: "#BFE9FF", far: "#8CCB9B", near: "#6BB36F", dark: "#4C9156" },
   { sky: "#FFE0C2", far: "#D9A679", near: "#C48B5A", dark: "#A06A3E" },
@@ -53,10 +64,11 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   const { tight } = useSnug();
   const reduced = useReducedMotion();
   const loop = useLoop(!reduced, 2200);
-  const history = useMemo(
-    () => Array.from({ length: config.rounds + 1 }, (_, round) => growEngine.read(config, { environment: input.environment, round })),
-    [config, input.environment],
-  );
+  const history = useMemo(() => runOf(config, input.environment, config.rounds), [config, input.environment]);
+  // The run in the place before this one, at the furthest round the child saw.
+  const [last, setLast] = useState<GrowReading | null>(null);
+  const [reached, setReached] = useState(0);
+  const before = useMemo(() => (last ? runOf(config, last.environment, last.round) : null), [config, last]);
   const critters = useMemo(() => crowd(config, reading.counts), [config, reading]);
   const bobs = useMemo(() => Array.from({ length: HERDS }, (_, i) => ({ dx: sway(loop, 1.5, i * 0.31), dy: sway(loop, 3, i * 0.29), lean: sway(loop, 9, i * 0.17) })), [loop]);
   const still = useStill();
@@ -67,6 +79,8 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
   const called = (kind: GrowConfig["kinds"][number] | undefined) => (kind ? `${kind.art ? "" : `${kind.icon} `}${kind.name[locale]}` : "");
   const labelOf = (round: number) => `${config.roundName[locale]}\u00A0${round}`;
   const roundLabel = labelOf(input.round);
+  const describe = ({ environment, round, shares }: GrowReading) =>
+    `${config.environments[environment]?.name[locale]}. ${labelOf(round)}. ${config.kinds.map((k, i) => `${k.name[locale]} ${Math.round((shares[i] ?? 0) * 100)}%`).join(", ")}`;
   const tell = ({ counts, shares }: GrowReading, round: number) => {
     if (round === 0) return say(locale, "Choose one below, then let time pass.", "Chọn một ô bên dưới rồi cho thời gian trôi.");
     if (counts.every((count) => count === 0)) return `${labelOf(round)}. ${say(locale, "Oh no, nobody is left!", "Ôi, không còn ai cả!")}`;
@@ -74,24 +88,40 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
     const gone = config.kinds.filter((_, i) => counts[i] === 0 && history[round - 1]?.counts[i] !== 0);
     if (gone.length) return `${labelOf(round)}. ${gone.map(called).join(", ")}: ${say(locale, "all gone!", "đã biến mất hết!")}`;
     const top = Math.max(...shares);
-    return `${labelOf(round)}. ${called(config.kinds[shares.indexOf(top)])}: ${Math.round(top * 100)}%`;
+    const leader = shares.indexOf(top);
+    const news = `${labelOf(round)}. ${called(config.kinds[leader])}: ${Math.round(top * 100)}%`;
+    const was = before?.[round]?.shares[leader];
+    const compared = was === undefined ? news : `${news}, ${say(locale, "last time", "lần trước")} ${Math.round(was * 100)}%`;
+    return compared.length > STATUS_MAX ? news : compared;
   };
   const status = tell(reading, input.round);
   const go = (round: number) => {
     const next = clamp(round, 0, config.rounds);
     if (next === input.round) return;
     buzz(8);
+    setReached(Math.max(reached, next));
     setInput({ ...input, round: next });
+  };
+  const move = (environment: number) => {
+    if (environment !== input.environment) {
+      if (reached > 0) setLast(growEngine.read(config, { environment: input.environment, round: reached }));
+      setReached(0);
+    }
+    setInput({ environment, round: 0 });
   };
   const scrub = (x: number) => go(Math.floor(((x - CHART.x) / CHART.w) * (config.rounds + 1)));
   const Place = config.place ? GROW_PLACES[config.place] : undefined;
   return (
     <LabFrame
-      locale={locale} status={status} statuses={longest(history.map(tell), 3)} onReset={reset}
+      locale={locale} status={status} statuses={longest(history.map(tell), 3)} onReset={() => {
+        setLast(null);
+        setReached(0);
+        reset();
+      }}
       scene={
         <Scene
           height={H} keep={[4, 240]} background={Place ? NIGHT : land.sky}
-          label={`${here?.name[locale]}. ${roundLabel}. ${config.kinds.map((k, i) => `${k.name[locale]} ${percent(i)}%`).join(", ")}`}
+          label={last ? `${describe(reading)}. ${say(locale, "Last time", "Lần trước")}: ${describe(last)}` : describe(reading)}
           overlay={
             <>
               <DragPad testID="lab-meadow" y={70} h={160} onStart={() => go(input.round + 1)} onMove={() => undefined} />
@@ -113,7 +143,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
               ))}
             </Layer>
           ))}
-          {still ? null : <Chart config={config} history={history} round={input.round} />}
+          {still ? null : <Chart config={config} history={history} round={input.round} before={before} />}
         </Scene>
       }
     >
@@ -156,7 +186,7 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
             fill={theme.highContrast ? theme.palette.card : blend((LANDS[i % LANDS.length] ?? LANDS[0]).sky, "#ffffff", 0.2)}
             onPress={() => {
               buzz(14);
-              setInput({ environment: i, round: 0 });
+              move(i);
             }}
           />
         ))}
@@ -204,25 +234,42 @@ const Land = memo(function Land({ index }: { index: number }) {
   );
 });
 
-// One column per round. Rounds still to come are only outlines.
-function Chart({ config, history, round }: { config: GrowConfig; history: readonly GrowReading[]; round: number }) {
+// One column per round. Rounds still to come are only outlines. The run before
+// stands under it, round for round, as far as the child took it.
+function Chart({ config, history, round, before }: { config: GrowConfig; history: readonly GrowReading[]; round: number; before: readonly GrowReading[] | null }) {
+  const { theme } = useApp();
+  const k = useScale();
   const step = CHART.w / history.length;
+  const now = before ? NOW : ALONE;
+  const icon = Math.max(14, 13 / k);
+  const side = CHART.x - 3 - icon * 0.6;
+  const place = (run: readonly GrowReading[]) => config.environments[run[0]?.environment ?? 0]?.icon ?? "";
   return (
     <>
       <Art y={232} h={H - 232} origin={[0, 232]}>
-        {history.map((reading, i) => <Column key={i} config={config} reading={reading} x={CHART.x + i * step} width={step} filled={i <= round} />)}
+        {history.map((reading, i) => <Column key={i} config={config} reading={reading} x={CHART.x + i * step} width={step} filled={i <= round} {...now} />)}
       </Art>
-      <Layer x={CHART.x + round * step - 1.5} y={CHART.y - 3.5} w={step + 3} h={CHART.h + 7} style={{ borderRadius: 5, borderWidth: 3, borderColor: "#fff" }} />
+      {before ? (
+        <>
+          <Art y={232} h={H - 232} origin={[0, 232]} opacity={theme.highContrast ? 0.9 : 0.72}>
+            {before.map((reading, i) => <Column key={i} config={config} reading={reading} x={CHART.x + i * step} width={step} filled {...BEFORE} />)}
+            <Rect x={CHART.x} y={BEFORE.y - 1.5} width={step * before.length} height={BEFORE.h + 3} rx={4} fill="none" stroke="#fff" strokeWidth={2} strokeDasharray="5 4" />
+          </Art>
+          <Emoji x={side} y={NOW.y + NOW.h / 2} size={icon}>{place(history)}</Emoji>
+          <Emoji x={side} y={BEFORE.y + BEFORE.h / 2} size={icon} opacity={0.75}>{place(before)}</Emoji>
+        </>
+      ) : null}
+      <Layer x={CHART.x + round * step - 1.5} y={now.y - 3.5} w={step + 3} h={now.h + 7} style={{ borderRadius: 5, borderWidth: 3, borderColor: "#fff" }} />
     </>
   );
 }
 
-const Column = memo(function Column({ config, reading, x, width, filled }: { config: GrowConfig; reading: GrowReading; x: number; width: number; filled: boolean }) {
-  const tops = reading.shares.map((_, kind) => CHART.y + reading.shares.slice(0, kind).reduce((sum, share) => sum + share, 0) * CHART.h);
+const Column = memo(function Column({ config, reading, x, y, width, h, filled }: { config: GrowConfig; reading: GrowReading; x: number; y: number; width: number; h: number; filled: boolean }) {
+  const tops = reading.shares.map((_, kind) => y + reading.shares.slice(0, kind).reduce((sum, share) => sum + share, 0) * h);
   return (
     <G>
-      <Rect x={x + 1.5} y={CHART.y} width={width - 3} height={CHART.h} rx={3} fill="#fff" opacity={0.12} />
-      {filled ? reading.shares.map((share, kind) => <Rect key={kind} x={x + 1.5} y={tops[kind] ?? CHART.y} width={width - 3} height={share * CHART.h} fill={config.kinds[kind]?.color ?? "#fff"} />) : null}
+      <Rect x={x + 1.5} y={y} width={width - 3} height={h} rx={3} fill="#fff" opacity={0.12} />
+      {filled ? reading.shares.map((share, kind) => <Rect key={kind} x={x + 1.5} y={tops[kind] ?? y} width={width - 3} height={share * h} fill={config.kinds[kind]?.color ?? "#fff"} />) : null}
     </G>
   );
 });
