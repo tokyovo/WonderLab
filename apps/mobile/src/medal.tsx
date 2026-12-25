@@ -5,12 +5,14 @@ import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { Art } from "./ui.tsx";
 
-export function Medal({ slug, size, won = true, drawn = true }: {
+export function Medal({ slug, size, won = true, drawn = true, edge }: {
   slug: string;
   size: number;
   won?: boolean;
   // False leaves the frame empty while a screen opens.
   drawn?: boolean;
+  // Where it is not a badge, the ring takes this color instead of gold.
+  edge?: string;
 }) {
   const { palette, highContrast } = useApp().theme;
   const svg = getTopicBySlug(slug)?.illustrationSvg;
@@ -25,7 +27,7 @@ export function Medal({ slug, size, won = true, drawn = true }: {
         height: size,
         borderRadius: size / 2,
         borderWidth: won || !highContrast ? ring : 2,
-        borderColor: highContrast ? palette.ink : won ? palette.sun : palette.line,
+        borderColor: highContrast ? palette.ink : edge ? edge : won ? palette.sun : palette.line,
         backgroundColor: palette.well,
         overflow: "hidden",
       }}

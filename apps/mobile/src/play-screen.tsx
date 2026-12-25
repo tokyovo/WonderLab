@@ -7,6 +7,7 @@ import { Animated, PanResponder, ScrollView, View, useWindowDimensions } from "r
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
+import { showsPicture } from "./guess-picture.ts";
 import { GoldStar, StarRow } from "./icon.tsx";
 import { Medal } from "./medal.tsx";
 import { LabScreen } from "./lab-screen.tsx";
@@ -180,7 +181,7 @@ function GuessStep({ wonder, world, guess, onPick }: { wonder: Wonder; world: Wo
     <View style={{ gap: SPACE.lg }}>
       <View style={{ alignItems: "center", gap: SPACE.sm }}>
         <PopIn>
-          <WonderIcon icon={wonder.icon} world={world} size={104} />
+          {showsPicture(wonder.slug) ? <Medal slug={wonder.slug} size={104} edge={world.bright} /> : <WonderIcon icon={wonder.icon} world={world} size={104} />}
         </PopIn>
         <Title size={18} style={{ color: world.deep, textAlign: "center" }}>
           {wonder.title[locale]}
