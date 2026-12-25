@@ -8,7 +8,7 @@ export const vietnameseWaterPuppetry = defineWonder({
   hook: t("Stand behind the bamboo screen and make a wooden puppet dance.", "Đứng sau mành tre và điều khiển con rối gỗ nhảy múa."),
   guess: {
     question: t("You hold a long pole under the water. Your front hand moves 10 cm. How far can the puppet at the far end swing?", "Bạn cầm cây sào dài dưới nước. Tay trước đẩy 10 cm. Con rối ở đầu kia có thể quay đi bao xa?"),
-    choices: [t("Exactly 10 cm", "Đúng 10 cm"), t("A meter or more", "Một mét hoặc hơn"), t("Only 1 cm", "Chỉ 1 cm")],
+    choices: [t("Exactly 10 cm", "Đúng 10 cm như tay bạn"), t("A meter or more", "Một mét hoặc hơn"), t("Only 1 cm", "Chỉ 1 cm")],
     correct: 1,
     why: t("A long pole is a lever. It can turn a small move of the hand into a big move of the puppet.", "Cây sào dài là một đòn bẩy. Nó biến cử động nhỏ của tay thành cử động lớn của con rối."),
   },
@@ -56,7 +56,7 @@ export const vietnameseWaterPuppetry = defineWonder({
   prove: [
     {
       question: t("The puppet moves too little. Your hands can't move any farther. What helps?", "Con rối đi ít quá mà tay bạn không đẩy xa hơn được nữa. Cách nào giúp được?"),
-      choices: [t("Put your hands closer together", "Để hai tay gần nhau hơn"), t("Use a shorter pole", "Dùng sào ngắn hơn"), t("Paint the puppet again", "Sơn lại con rối")],
+      choices: [t("Put your hands closer together", "Để hai tay gần nhau hơn"), t("Use a shorter pole", "Dùng sào ngắn hơn"), t("Paint the puppet a brighter color", "Sơn con rối màu sặc sỡ hơn")],
       correct: 0,
       why: t("Hands closer together make the far end swing more.", "Hai tay càng gần nhau, đầu sào bên kia quay đi càng xa."),
     },

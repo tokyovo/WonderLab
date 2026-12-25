@@ -1,0 +1,190 @@
+{
+  "slug": "how-microwaves-heat-food",
+  "category": "science",
+  "color": "ember",
+  "icon": "🍲",
+  "title": {
+    "en": "How microwaves heat food",
+    "vi": "Lò vi sóng làm nóng thức ăn thế nào?"
+  },
+  "hook": {
+    "en": "No flame, no glowing wire. So what makes your soup hot?",
+    "vi": "Không có lửa, cũng không có dây nung đỏ. Vậy cái gì làm bát súp nóng lên?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An open microwave oven with shiny metal walls and a round glass turntable",
+      "vi": "Lò vi sóng mở cửa, bên trong có vách kim loại sáng bóng và đĩa xoay bằng thủy tinh tròn"
+    },
+    "credit": "Rakoon",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250928_Whirlpool_microwave.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "About 80 years ago, an engineer stood close to a machine that made microwaves. What is he said to have noticed?",
+      "vi": "Khoảng 80 năm trước, một kỹ sư đứng gần chiếc máy tạo ra vi sóng. Người ta kể rằng ông nhận thấy điều gì?"
+    },
+    "choices": [
+      {
+        "en": "His watch began to run backward",
+        "vi": "Đồng hồ của ông chạy ngược"
+      },
+      {
+        "en": "A snack was melting in his pocket",
+        "vi": "Kẹo trong túi áo ông chảy ra"
+      },
+      {
+        "en": "His hair was standing straight up",
+        "vi": "Tóc ông bỗng dựng đứng cả lên"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The waves were warming the snack. Soon the same kind of wave was cooking food in the first microwave ovens.",
+      "vi": "Chính vi sóng đã làm thanh kẹo nóng lên. Chẳng bao lâu sau, loại sóng ấy được dùng để nấu ăn trong những chiếc lò vi sóng đầu tiên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "There is no fire inside a microwave oven. It makes microwaves. They are waves you can't see, a bit like radio waves.\n\nThe waves bounce off the metal walls and go into your soup. There they make tiny bits of water wiggle. The bits bump into each other, and the soup gets warm!\n\nThe waves go right through a glass bowl. So why does the bowl get hot too? The hot soup warms it. Let a grown-up take it out.",
+      "explorer": "Microwaves belong to the same family as radio waves and light. A part called a magnetron makes them. The metal walls bounce them around, glass and paper let them pass, and food soaks them up.\n\nWater does most of the soaking. One side of a water molecule is slightly positive and the other is slightly negative, so an electric push can turn it. Inside a microwave, that push flips back and forth billions of times a second. The molecules try to keep up, jostle their neighbors, and the jostling is heat.\n\nDoes food cook from the inside out? No. In a thick meal, the outer layer catches most of the waves. The middle has to wait until heat creeps in from outside. That is why your rice can burn your tongue in one bite and feel cold in the next.",
+      "adult": "Every microwave oven contains a piece of radar history. Its magnetron, the tube that makes the waves, was built in huge numbers during World War II to spot planes and ships. Percy Spencer, an engineer at the American company Raytheon, is said to have noticed a snack bar melting in his pocket near one. His colleagues later remembered something slower, with many people noticing warmth and trying things out. Either way, Raytheon showed its first ovens in 1946. An early model stood about 1.8 meters tall and weighed around 340 kilograms.\n\nToday's ovens still work the same way. The waves reflect off metal, pass through glass, paper and most plastics, and give up their energy in food, mostly to water. That is why vegetables, which are full of water, heat quickly.\n\nThe waves also overlap and form a fixed pattern. Some places get strong heating, others almost none, and strong spots can sit about six centimeters apart. A turntable carries the food through the pattern.\n\nWhat about safety? Microwaves are too weak to tear electrons off atoms, and they don't make food radioactive. The metal mesh in the door keeps them in, because its holes are far smaller than the waves. An oven with a damaged door should not be used until it has been checked.",
+      "deep_dive": "A popular story says that ovens are tuned to the natural rhythm of water. They are not. Most home ovens run at 2.45 gigahertz, with waves about 12 centimeters long. Liquid water absorbs best at higher frequencies, around 10 gigahertz near freezing and higher still when warm. The mismatch helps. At the peak, the first layer of water would swallow almost everything. At 2.45 gigahertz the waves reach deeper: in pure water at 25 °C, about 63 percent of the power is gone after 1.4 centimeters.\n\nThe process is called dielectric heating. Water molecules are polar, so the alternating electric field pulls them one way, then the other. Each time they swing around to line up with it, they push, pull and bump the molecules beside them. The energy spreads out as random motion, which is heat. Exactly how that energy is shared out is still being modeled. Some detailed work suggests that much of it goes into moving the hydrogen atoms, not into turning whole molecules.\n\nIce behaves very differently. Its molecules are locked in a crystal, so it absorbs little. Once a small patch of frozen food melts, that patch soaks up far more than the ice around it and runs ahead. Defrost settings use low or interrupted power, which gives heat time to spread. Salt matters as well. Dissolved ions are dragged back and forth by the field and add heating of their own.\n\nThen there is the oven itself. Waves reflected between metal walls form standing waves, with hot antinodes half a wavelength apart, about 6 centimeters, and cold nodes between them. Turntables and hidden metal stirrers even this out, but not perfectly, since food at the center of the plate barely moves. Thick food still depends on ordinary conduction to warm its middle, so it needs time as well as power."
+    },
+    "vi": {
+      "kids": "Trong lò vi sóng không hề có lửa. Lò tạo ra vi sóng. Đó là loại sóng mắt ta không nhìn thấy, hơi giống sóng radio.\n\nSóng bật qua bật lại giữa các vách kim loại rồi chui vào bát súp. Ở đó, sóng làm những hạt nước bé xíu lắc lư. Chúng va vào nhau, thế là súp nóng lên!\n\nSóng đi xuyên qua bát thủy tinh. Vậy sao cái bát cũng nóng? Vì súp nóng truyền nhiệt sang bát đấy. Nhớ nhờ người lớn lấy bát ra nhé.",
+      "explorer": "Vi sóng là họ hàng của sóng radio và ánh sáng. Bộ phận tạo ra chúng tên là magnetron. Vách lò bằng kim loại làm sóng dội lại, thủy tinh và giấy cho sóng đi qua, còn thức ăn thì hấp thụ sóng.\n\nHấp thụ nhiều nhất là nước. Mỗi phân tử nước có một đầu hơi dương, một đầu hơi âm, nên lực điện có thể xoay nó. Trong lò, lực ấy đổi chiều hàng tỉ lần mỗi giây. Các phân tử nước cố xoay theo, xô đẩy những phân tử bên cạnh, và sự xô đẩy hỗn loạn ấy chính là nhiệt.\n\nCó phải thức ăn chín từ trong ra ngoài không? Không phải đâu. Với món ăn dày, lớp ngoài đã giữ lại phần lớn sóng. Phần giữa phải chờ nhiệt từ ngoài truyền dần vào. Vì thế cùng một bát cơm hâm lại, miếng này nóng bỏng lưỡi mà miếng kia vẫn nguội ngắt.",
+      "adult": "Chiếc lò vi sóng nào cũng mang trong mình một mảnh lịch sử của radar. Magnetron, chiếc đèn điện tử tạo ra sóng, từng được sản xuất hàng loạt trong Thế chiến II để phát hiện máy bay và tàu. Người ta kể rằng Percy Spencer, kỹ sư của hãng Raytheon ở Mỹ, đứng gần một chiếc magnetron thì thấy thanh kẹo trong túi áo chảy ra. Đồng nghiệp của ông lại nhớ khác: đó là cả một quá trình, nhiều người cùng để ý thấy hơi ấm rồi mày mò thử nghiệm. Dù thế nào, năm 1946 Raytheon cũng giới thiệu những chiếc lò đầu tiên. Một mẫu đời đầu cao khoảng 1,8 mét và nặng chừng 340 kg.\n\nLò ngày nay vẫn hoạt động theo cách ấy. Sóng dội lại khi gặp kim loại, đi xuyên qua thủy tinh, giấy và phần lớn đồ nhựa, rồi trao năng lượng cho thức ăn, chủ yếu là cho nước. Vì vậy rau củ nhiều nước nóng lên rất nhanh.\n\nCác sóng dội qua dội lại còn chồng lên nhau thành những vùng cố định: chỗ nóng mạnh, chỗ gần như không nóng. Hai điểm nóng có thể chỉ cách nhau khoảng 6 cm. Đĩa xoay giúp thức ăn lần lượt đi qua các vùng đó.\n\nCòn chuyện an toàn? Vi sóng không đủ năng lượng để đánh bật electron khỏi nguyên tử và không làm thức ăn nhiễm phóng xạ. Tấm lưới kim loại ở cửa giữ sóng lại bên trong, vì lỗ lưới nhỏ hơn bước sóng rất nhiều. Nếu cửa lò bị hỏng, đừng dùng cho đến khi có thợ kiểm tra.",
+      "deep_dive": "Nhiều người tin rằng lò vi sóng được chỉnh đúng \"nhịp\" riêng của phân tử nước. Thật ra không phải. Lò gia đình thường chạy ở tần số 2,45 GHz, ứng với bước sóng khoảng 12 cm. Nước lỏng lại hấp thụ mạnh nhất ở tần số cao hơn: khoảng 10 GHz khi gần 0 °C, và cao hơn nữa khi nước ấm. Sự lệch nhau này lại có ích. Nếu chọn đúng đỉnh hấp thụ, lớp nước ngoài cùng sẽ nuốt gần hết sóng. Ở 2,45 GHz, sóng vào được sâu hơn: với nước tinh khiết ở 25 °C, sau 1,4 cm thì khoảng 63% công suất đã bị hấp thụ.\n\nQuá trình này gọi là gia nhiệt điện môi. Phân tử nước có cực, nên điện trường xoay chiều kéo nó về phía này rồi lại về phía kia. Mỗi lần xoay theo điện trường, nó lại đẩy, kéo và va vào các phân tử xung quanh. Năng lượng cứ thế lan ra thành chuyển động hỗn loạn, tức là nhiệt. Năng lượng ấy được chia ra cụ thể thế nào thì các nhà khoa học vẫn đang mô phỏng. Có nghiên cứu chi tiết cho thấy phần lớn dùng để làm các nguyên tử hydro chuyển động, chứ không phải để xoay cả phân tử.\n\nNước đá thì khác hẳn. Các phân tử bị khóa trong tinh thể nên hấp thụ rất ít. Khi một góc thức ăn đông lạnh vừa tan, góc đó lập tức hấp thụ mạnh hơn hẳn phần đá xung quanh và nóng vọt lên trước. Chế độ rã đông vì thế dùng công suất thấp hoặc bật tắt ngắt quãng, để nhiệt kịp lan đều. Muối cũng góp phần: các ion hòa tan bị điện trường kéo qua kéo lại và sinh thêm nhiệt.\n\nCuối cùng là chính cái lò. Sóng phản xạ giữa các vách kim loại tạo thành sóng dừng, với các bụng sóng nóng cách nhau nửa bước sóng, khoảng 6 cm, xen giữa là các nút sóng gần như không nóng. Đĩa xoay hoặc cánh khuấy sóng bằng kim loại giấu trong lò giúp nhiệt đều hơn, nhưng không hoàn hảo, vì thức ăn đặt ngay tâm đĩa hầu như đứng yên. Phần giữa của miếng thức ăn dày vẫn phải nóng lên nhờ dẫn nhiệt. Bởi vậy, muốn nóng đều thì cần cả thời gian, không chỉ công suất lớn."
+    }
+  },
+  "didYouKnow": {
+    "en": "A microwave oven has hot spots and cold spots. That is why the plate turns around: it carries your food through the hot spots.",
+    "vi": "Trong lò vi sóng có chỗ nóng, chỗ nguội. Vì thế cái đĩa phải quay: nó đưa thức ăn lần lượt đi qua những chỗ nóng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "microwave",
+        "vi": "vi sóng"
+      },
+      "meaning": {
+        "en": "An invisible wave, related to radio waves and light, that can warm food.",
+        "vi": "Loại sóng không nhìn thấy được, họ hàng của sóng radio và ánh sáng, có thể làm nóng thức ăn."
+      }
+    },
+    {
+      "term": {
+        "en": "molecule",
+        "vi": "phân tử"
+      },
+      "meaning": {
+        "en": "A tiny group of atoms joined together. Water is made of water molecules.",
+        "vi": "Một nhóm nguyên tử rất nhỏ gắn với nhau. Nước được tạo nên từ các phân tử nước."
+      }
+    },
+    {
+      "term": {
+        "en": "magnetron",
+        "vi": "magnetron"
+      },
+      "meaning": {
+        "en": "The part of the oven that makes the microwaves.",
+        "vi": "Bộ phận trong lò tạo ra vi sóng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the waves shake to warm your soup?",
+        "vi": "Sóng làm thứ gì lắc lư để súp nóng lên?"
+      },
+      "choices": [
+        {
+          "en": "Tiny bits of water",
+          "vi": "Những hạt nước bé xíu"
+        },
+        {
+          "en": "The glass bowl",
+          "vi": "Cái bát thủy tinh"
+        },
+        {
+          "en": "The metal walls of the oven",
+          "vi": "Các vách kim loại của lò"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Water in the soup takes in the waves. The metal walls bounce them, and the glass lets them through.",
+        "vi": "Nước trong súp nhận lấy năng lượng của sóng. Vách kim loại làm sóng dội lại, còn thủy tinh để sóng đi qua."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does the plate in a microwave oven turn?",
+        "vi": "Vì sao cái đĩa trong lò vi sóng phải quay?"
+      },
+      "choices": [
+        {
+          "en": "To stir the soup for you",
+          "vi": "Để khuấy giúp bạn bát súp"
+        },
+        {
+          "en": "To blow the steam away",
+          "vi": "Để thổi hơi nước ra ngoài"
+        },
+        {
+          "en": "To heat the food evenly",
+          "vi": "Để thức ăn nóng đều"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The waves are strong in some places and weak in others. Turning shares the heat more evenly.",
+        "vi": "Sóng mạnh ở chỗ này và yếu ở chỗ khác. Khi đĩa quay, thức ăn được làm nóng đều hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-refrigerators-stay-cold",
+    "why-popcorn-pops",
+    "how-gps-finds-you"
+  ],
+  "sources": [
+    {
+      "title": "U.S. Food and Drug Administration: Microwave Ovens",
+      "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
+    },
+    {
+      "title": "HyperPhysics, Georgia State University: Microwave Ovens",
+      "url": "https://hyperphysics.gsu.edu/hbase/Waves/mwoven.html"
+    },
+    {
+      "title": "Kiel University: Cooking with Microwaves",
+      "url": "https://www.tf.uni-kiel.de/matwis/amat/admat_en/kap_3/advanced/t3_4_1.html"
+    },
+    {
+      "title": "TU Delft, Show the Physics: Hot Spots in the Microwave",
+      "url": "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html"
+    },
+    {
+      "title": "IEEE Spectrum: A Brief History of the Microwave Oven",
+      "url": "https://spectrum.ieee.org/a-brief-history-of-the-microwave-oven"
+    },
+    {
+      "title": "Lemelson-MIT: Percy Spencer",
+      "url": "https://lemelson.mit.edu/resources/percy-spencer"
+    },
+    {
+      "title": "Wikipedia: Dielectric heating",
+      "url": "https://en.wikipedia.org/wiki/Dielectric_heating"
+    },
+    {
+      "title": "Wikipedia: Microwave oven",
+      "url": "https://en.wikipedia.org/wiki/Microwave_oven"
+    }
+  ]
+}

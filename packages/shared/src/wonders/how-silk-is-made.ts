@@ -59,7 +59,7 @@ export const howSilkIsMade = defineWonder({
     },
     {
       question: t("A cocoon has a hole where a moth came out. What is different about its silk?", "Một cái kén bị thủng vì ngài đã chui ra. Tơ của nó khác ở chỗ nào?"),
-      choices: [t("It is now many shorter pieces", "Nó thành nhiều đoạn ngắn"), t("It has turned into cotton", "Nó biến thành bông"), t("It is longer than before", "Nó dài hơn trước")],
+      choices: [t("It is now many shorter pieces", "Nó thành nhiều đoạn ngắn"), t("It has turned into cotton", "Nó biến thành bông mềm mại"), t("It is longer than before", "Nó dài hơn trước")],
       correct: 0,
       why: t("The hole cuts through many loops of the one long thread.", "Lỗ thủng cắt qua nhiều vòng của sợi tơ dài."),
     },

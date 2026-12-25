@@ -1,0 +1,187 @@
+{
+  "slug": "how-seahorse-dads-give-birth",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🌊",
+  "title": {
+    "en": "How Seahorse Dads Give Birth",
+    "vi": "Cá ngựa bố sinh con thế nào"
+  },
+  "hook": {
+    "en": "In a seahorse family, it is the father who gets the big belly.",
+    "vi": "Trong gia đình cá ngựa, người mang bụng bầu là bố."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A bright yellow seahorse sitting among corals on a reef",
+      "vi": "Một con cá ngựa màu vàng tươi đậu giữa san hô trên rạn"
+    },
+    "credit": "Daniel Eisenhauer",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/364753654"
+  },
+  "guess": {
+    "question": {
+      "en": "Where do baby seahorses grow before they are born?",
+      "vi": "Trước khi chào đời, cá ngựa con lớn lên ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "In a nest made of seaweed",
+        "vi": "Trong cái tổ bằng rong biển"
+      },
+      {
+        "en": "In their mother's belly",
+        "vi": "Trong bụng mẹ"
+      },
+      {
+        "en": "In a pouch on their father",
+        "vi": "Trong cái túi trên mình bố"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The mother puts her eggs into the father's pouch. He carries them until they are ready to swim.",
+      "vi": "Cá mẹ đặt trứng vào túi của cá bố. Cá bố mang chúng cho đến khi chúng bơi được."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A seahorse is a fish, but its family does things differently. The mother puts her eggs into a pouch on the father's front. Now the father is pregnant!\n\nInside the pouch, the babies get air and food from their dad. After a few weeks, they are ready. The father bends and pushes, again and again, and tiny seahorses shoot out into the sea.\n\nThey look just like their parents, only smaller than your fingernail. From now on, they look after themselves.",
+      "explorer": "Seahorses, pipefish and their close relatives are the only fish family in which fathers get pregnant.\n\nIt begins with a dance. A pair may meet every morning, grow brighter in color and swim with their tails linked. When both are ready, the female places her eggs in the male's pouch.\n\nThe pouch is much more than a bag. Tiny blood vessels grow in its walls and bring oxygen to the babies. The father also passes them food, including fat for energy and calcium for their bones.\n\nPregnancy lasts from about ten days to six weeks. It depends on the kind of seahorse and how warm the water is. Then the father bends and presses for hours until the young are out. There can be a handful of babies or more than a thousand.\n\nOnly about 5 in every 1,000 live to grow up. That is one reason why having many babies helps.",
+      "adult": "Pregnancy is nearly always a job for females. Seahorses and pipefish turn that around. The female makes the eggs, but the male fertilizes them in his own pouch and carries them until birth.\n\nFor a long time the pouch was seen as little more than a safe pocket. Researchers in Sydney have shown that it does real work. As pregnancy goes on, more small blood vessels grow in it and the tissue between father and young becomes thinner, much as in a human placenta. Oxygen goes in and carbon dioxide goes out. The father adds fats and calcium to what the egg yolk supplies.\n\nBirth holds a surprise. In mammals, a hormone called oxytocin makes the muscle of the womb squeeze. The team tried the fish version on seahorse pouches, and nothing happened. The pouch has only a little of that kind of muscle. Fathers seem to push the young out by bending and jerking the whole body, perhaps helped by strong muscles near the opening.\n\nOne slender seahorse was seen to have 1,572 young at once. They get no care after birth, and most are lost to hunters, currents and bad weather.\n\nWhy fathers? No one is certain. One idea is that sharing the work lets the female prepare new eggs meanwhile. In some species the pair can mate again very soon after the birth.",
+      "deep_dive": "The family Syngnathidae, which holds seahorses, pipefish and seadragons, is the only group of animals known in which males become pregnant. How far this goes varies. Some pipefish simply carry eggs stuck to the skin. Seahorses have a closed pouch.\n\nThe female passes her eggs into the pouch, and the male fertilizes them, so he can be sure that they are his. The embryos settle into the soft lining. In 2021, a study of the pot-bellied seahorse followed the pouch through pregnancy. Its walls gained small blood vessels and the barrier between father and embryo thinned, changes that make gas exchange easier. An earlier study, from 2015, measured which genes were active in the pouch at each stage. Many matched genes that are active in pregnant mammals, including ones linked with moving nutrients and with immune defense. The last ancestor shared by seahorses and mammals had no such pregnancy, so similar tools were put to use separately.\n\nLabor is where the likeness ends. In work published in 2022, pieces of pouch were given isotocin, the fish relative of oxytocin. Gut tissue tightened, but the pouch did not. Under the microscope it held only scattered bundles of smooth muscle, the kind that works without conscious control. Scans showed something else: three bones by the pouch opening with large skeletal muscles attached. In other fish these move the anal fin, which in seahorses is tiny. In males the muscles and bones are much bigger than in females.\n\nThe researchers think males use them to open the pouch, perhaps on purpose, while bending and jerking to pump water and young outward. This has not been tested directly.\n\nWhy males took on pregnancy is also open. Being sure of fatherhood may have made the investment worthwhile. Splitting the effort may shorten the wait between broods, because the female can ripen new eggs while he is pregnant. Both ideas fit what is seen, and they do not exclude each other."
+    },
+    "vi": {
+      "kids": "Cá ngựa là một loài cá, nhưng gia đình nó sống khác hẳn. Cá mẹ đặt trứng vào cái túi ở phía trước mình cá bố. Thế là cá bố mang bầu!\n\nỞ trong túi, đàn con được bố cho dưỡng khí và thức ăn. Vài tuần sau, chúng đã sẵn sàng. Cá bố gập người, rặn hết lần này đến lần khác, và những chú cá ngựa tí hon bắn ra ngoài biển.\n\nChúng giống hệt bố mẹ, chỉ có điều nhỏ hơn cả móng tay bạn. Từ lúc đó, chúng phải tự lo cho mình.",
+      "explorer": "Cá ngựa, cá chìa vôi và các loài họ hàng gần là họ cá duy nhất mà cá đực mang thai.\n\nMọi chuyện bắt đầu bằng một điệu múa. Sáng sáng, một cặp cá ngựa có thể tìm đến nhau, màu da sáng lên, rồi móc đuôi vào nhau mà bơi. Khi cả hai sẵn sàng, cá cái đặt trứng vào túi của cá đực.\n\nCái túi ấy không chỉ để đựng. Trong thành túi mọc ra những mạch máu nhỏ xíu, mang oxy đến cho đàn con. Cá bố còn truyền thức ăn cho con, trong đó có chất béo để lấy năng lượng và canxi để tạo xương.\n\nCá bố mang thai từ khoảng mười ngày đến sáu tuần, tùy từng loài và tùy nước ấm hay lạnh. Sau đó, nó gập mình rồi rặn suốt nhiều giờ cho đến khi đàn con ra hết. Có lứa chỉ vài con, có lứa hơn một nghìn con.\n\nCứ 1.000 con thì chỉ khoảng 5 con sống được đến lúc trưởng thành. Vì vậy, đẻ nhiều con là một lợi thế.",
+      "adult": "Trong thế giới động vật, mang thai gần như luôn là việc của con cái. Cá ngựa và cá chìa vôi thì làm ngược lại. Cá cái tạo ra trứng, nhưng cá đực thụ tinh cho trứng ngay trong túi của mình và mang chúng đến ngày sinh.\n\nSuốt một thời gian dài, người ta chỉ coi cái túi ấy là chỗ trú an toàn. Các nhà nghiên cứu ở Sydney, Úc, đã cho thấy nó thật sự làm việc. Càng về cuối thai kỳ, trong túi càng có nhiều mạch máu nhỏ, còn lớp mô ngăn giữa bố và con thì mỏng dần, rất giống nhau thai ở người. Oxy đi vào, khí cacbonic đi ra. Ngoài phần dinh dưỡng sẵn có trong noãn hoàng, cá bố còn bổ sung chất béo và canxi.\n\nLúc sinh lại có một điều bất ngờ. Ở động vật có vú, hormone oxytocin làm cơ tử cung co bóp. Nhóm nghiên cứu thử dùng loại hormone tương tự của cá trên túi cá ngựa, nhưng chẳng có gì xảy ra. Túi chỉ có rất ít loại cơ đó. Có vẻ cá bố đẩy con ra bằng cách gập và giật cả thân mình, có lẽ với sự trợ giúp của những cơ khỏe nằm gần miệng túi.\n\nCó người từng đếm được 1.572 cá con trong một lứa của loài cá ngựa mình mảnh. Sau khi sinh, đàn con không được chăm sóc, và phần lớn chết vì bị ăn thịt, bị dòng nước cuốn đi hoặc gặp thời tiết xấu.\n\nVì sao lại là cá bố? Chưa ai biết chắc. Có ý kiến cho rằng nhờ chia sẻ công việc mà cá cái kịp chuẩn bị lứa trứng mới. Ở một số loài, đôi cá có thể giao phối lại rất sớm sau khi cá bố sinh.",
+      "deep_dive": "Họ Cá chìa vôi (Syngnathidae), gồm cá ngựa, cá chìa vôi và hải long, là nhóm động vật duy nhất được biết có con đực mang thai. Mức độ thì mỗi loài mỗi khác. Có loài cá chìa vôi chỉ mang trứng dính trên da. Còn cá ngựa có hẳn một cái túi kín.\n\nCá cái chuyển trứng vào túi, cá đực thụ tinh cho trứng, nhờ vậy nó biết chắc đó là con mình. Phôi nằm vào lớp lót mềm của túi. Năm 2021, một nghiên cứu trên loài cá ngựa bụng to theo dõi cái túi suốt thai kỳ. Thành túi có thêm nhiều mạch máu nhỏ, còn lớp ngăn giữa bố và phôi mỏng đi, giúp việc trao đổi khí dễ hơn. Trước đó, một nghiên cứu năm 2015 xem những gen nào hoạt động trong túi ở từng giai đoạn. Nhiều gen trùng với gen hoạt động khi động vật có vú mang thai, trong đó có gen liên quan đến vận chuyển chất dinh dưỡng và bảo vệ miễn dịch. Tổ tiên chung của cá ngựa và động vật có vú không mang thai như thế, nên những công cụ giống nhau đã được dùng đến một cách riêng rẽ.\n\nNhưng đến lúc sinh thì hai bên không còn giống nhau. Trong công trình công bố năm 2022, các mẩu mô túi được cho tiếp xúc với isotocin, chất ở cá tương tự oxytocin. Mô ruột co lại, còn mô túi thì không. Dưới kính hiển vi, túi chỉ có vài bó cơ trơn rải rác, tức loại cơ hoạt động không theo ý muốn. Ảnh chụp cắt lớp lại cho thấy một điều khác: ba chiếc xương nằm cạnh miệng túi, có những cơ vân lớn bám vào. Ở các loài cá khác, chúng điều khiển vây hậu môn, nhưng vây này ở cá ngựa bé xíu. Ở con đực, các cơ và xương ấy lớn hơn nhiều so với con cái.\n\nNhóm nghiên cứu cho rằng con đực dùng chúng để mở miệng túi, có thể là chủ động, trong lúc gập và giật mình để đẩy nước cùng đàn con ra ngoài. Điều này chưa được kiểm chứng trực tiếp.\n\nVì sao con đực nhận việc mang thai cũng còn là câu hỏi mở. Có thể vì biết chắc mình là bố nên việc bỏ công sức trở nên đáng giá. Cũng có thể việc chia sẻ rút ngắn thời gian giữa hai lứa, vì cá cái kịp nuôi lứa trứng mới trong lúc cá đực mang thai. Cả hai cách giải thích đều hợp với những gì quan sát được, và không loại trừ nhau."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some seahorse pairs meet every morning to dance. They grow brighter and swim with their tails linked!",
+    "vi": "Có những cặp cá ngựa sáng nào cũng gặp nhau để múa. Màu da chúng sáng lên, rồi chúng móc đuôi vào nhau mà bơi!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pouch",
+        "vi": "túi ấp"
+      },
+      "meaning": {
+        "en": "A pocket on the body where young animals grow.",
+        "vi": "Cái túi trên cơ thể, nơi con non lớn lên."
+      }
+    },
+    {
+      "term": {
+        "en": "pregnant",
+        "vi": "mang thai"
+      },
+      "meaning": {
+        "en": "Carrying babies inside the body until they are born.",
+        "vi": "Mang con trong cơ thể cho đến khi con chào đời."
+      }
+    },
+    {
+      "term": {
+        "en": "placenta",
+        "vi": "nhau thai"
+      },
+      "meaning": {
+        "en": "The body part that passes oxygen and food from a parent to an unborn baby.",
+        "vi": "Bộ phận đưa oxy và chất dinh dưỡng từ bố hoặc mẹ sang con chưa chào đời."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Who puts the eggs in the pouch?",
+        "vi": "Ai đặt trứng vào túi?"
+      },
+      "choices": [
+        {
+          "en": "The mother seahorse",
+          "vi": "Cá ngựa mẹ"
+        },
+        {
+          "en": "The father seahorse",
+          "vi": "Cá ngựa bố"
+        },
+        {
+          "en": "The older babies",
+          "vi": "Những con cá ngựa lớn hơn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The mother makes the eggs and places them in the father's pouch. He does the rest.",
+        "vi": "Cá mẹ tạo ra trứng và đặt vào túi cá bố. Phần còn lại do cá bố lo."
+      }
+    },
+    {
+      "question": {
+        "en": "What do some seahorse pairs do every morning?",
+        "vi": "Sáng nào cũng vậy, một số cặp cá ngựa làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Build a new nest",
+          "vi": "Xây tổ mới"
+        },
+        {
+          "en": "Dance together",
+          "vi": "Múa cùng nhau"
+        },
+        {
+          "en": "Race each other",
+          "vi": "Bơi đua với nhau"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The dance helps the pair stay together. It goes on all through the father's pregnancy.",
+        "vi": "Điệu múa giúp đôi cá gắn bó. Chúng múa suốt thời gian cá bố mang thai."
+      }
+    }
+  ],
+  "related": [
+    "how-coral-reefs-grow",
+    "how-clownfish-live-with-anemones",
+    "how-cuttlefish-hypnotize",
+    "how-evolution-works"
+  ],
+  "sources": [
+    {
+      "title": "The Conversation: Seahorse fathers give birth in a unique way",
+      "url": "https://theconversation.com/seahorse-fathers-give-birth-in-a-unique-way-new-research-shows-188644"
+    },
+    {
+      "title": "University of Sydney (2021): Pregnant male seahorses form placentas",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2021/09/20/pregnant-male-seahorses-support-growing-babies-by-forming-placen.html"
+    },
+    {
+      "title": "University of Sydney (2015): Male seahorse and human pregnancies remarkably alike",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2015/09/02/male-seahorse-and-human-pregnancies-remarkably-alike.html"
+    },
+    {
+      "title": "Project Seahorse: Reproduction",
+      "url": "https://projectseahorse.org/saving-seahorses/about-seahorses/reproduction/"
+    },
+    {
+      "title": "University of Texas Marine Science Institute: Dad Does the Dirty Work",
+      "url": "https://utmsi.utexas.edu/science-and-the-sea/print-article/dad-does-the-dirty-work/"
+    },
+    {
+      "title": "Wikipedia: Syngnathidae",
+      "url": "https://en.wikipedia.org/wiki/Syngnathidae"
+    },
+    {
+      "title": "National Geographic: Strange Mating Habits of the Seahorse",
+      "url": "https://www.nationalgeographic.com/animals/article/seahorse-reproduction-behavior-conservation"
+    }
+  ]
+}

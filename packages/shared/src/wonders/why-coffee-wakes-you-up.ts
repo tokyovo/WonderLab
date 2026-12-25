@@ -8,7 +8,7 @@ export const whyCoffeeWakesYouUp = defineWonder({
   hook: t("Look inside a grown-up's sleepy brain and block the signal.", "Nhìn vào bộ não buồn ngủ của người lớn và chặn tín hiệu lại."),
   guess: {
     question: t("A sleepy grown-up drinks coffee and perks up. Where did the sleepiness go?", "Một người lớn buồn ngủ uống cà phê rồi thấy tỉnh. Cơn buồn ngủ đã đi đâu?"),
-    choices: [t("It is still there, but hidden", "Vẫn còn đó, chỉ bị che đi"), t("Coffee washed it away", "Cà phê đã rửa trôi nó"), t("It turned into energy", "Nó đã biến thành năng lượng")],
+    choices: [t("It is still there, but hidden", "Vẫn còn đó, chỉ bị che đi"), t("Coffee washed it all down the drain", "Cà phê đã rửa trôi nó"), t("It turned into energy", "Nó đã biến thành năng lượng")],
     correct: 0,
     why: t("Coffee only blocks the sleepy message. The sleepy stuff stays until the person sleeps.", "Cà phê chỉ chặn lời nhắn buồn ngủ. Chất gây buồn ngủ vẫn còn đó cho đến khi người ấy ngủ."),
   },
@@ -55,13 +55,13 @@ export const whyCoffeeWakesYouUp = defineWonder({
   prove: [
     {
       question: t("The caffeine wears off at night. How does the grown-up feel?", "Đến tối, caffeine hết tác dụng. Người lớn ấy thấy thế nào?"),
-      choices: [t("Fresh, as if after a long sleep", "Khỏe như vừa ngủ một giấc dài"), t("Never sleepy again", "Không bao giờ buồn ngủ nữa"), t("Sleepy, because the pile is still there", "Buồn ngủ, vì chất ấy vẫn còn đó")],
+      choices: [t("Fresh, as if after a long night's sleep", "Khỏe như vừa ngủ một giấc dài"), t("Never sleepy again", "Không bao giờ buồn ngủ nữa"), t("Sleepy, because the pile is still there", "Buồn ngủ, vì chất ấy vẫn còn đó")],
       correct: 2,
       why: t("The spots are free again, and all that waiting adenosine can land.", "Chỗ đậu trống trở lại, và adenosine chờ sẵn lại đậu vào được."),
     },
     {
       question: t("Why can caffeine fit into adenosine's spots?", "Vì sao caffeine vào vừa chỗ của adenosine?"),
-      choices: [t("It is much hotter", "Nó nóng hơn nhiều"), t("It has a similar shape", "Nó có hình dạng gần giống"), t("It pushes with great force", "Nó đẩy rất mạnh")],
+      choices: [t("It is much hotter", "Nó nóng hơn adenosine nhiều"), t("It has a similar shape", "Nó có hình dạng gần giống"), t("It pushes with great force", "Nó đẩy rất mạnh")],
       correct: 1,
       why: t("It's like a key that fits the lock but can't turn it.", "Nó giống chiếc chìa tra vừa ổ khóa mà không vặn được."),
     },

@@ -55,7 +55,7 @@ export const whyDidLakeNyosExplode = defineWonder({
   prove: [
     {
       question: t("Where can water hold the most gas without fizzing?", "Ở đâu nước chứa được nhiều khí nhất mà không sủi bọt?"),
-      choices: [t("At the bottom of a deep lake", "Dưới đáy hồ sâu"), t("At the top of the lake", "Trên mặt hồ"), t("In an open glass", "Trong cốc không đậy")],
+      choices: [t("At the bottom of a deep lake", "Dưới đáy hồ sâu"), t("At the top of the lake", "Trên mặt hồ"), t("In an open glass on the table", "Trong cốc không đậy")],
       correct: 0,
       why: t("The deeper the water, the harder it is squeezed. Squeezed water can hold more gas.", "Nước càng sâu càng bị nén mạnh. Nước bị nén chứa được nhiều khí hơn."),
     },

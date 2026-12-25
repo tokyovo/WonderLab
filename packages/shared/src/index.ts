@@ -140,3 +140,4 @@ export {
   startReview,
   type ReviewCard,
 } from "./review.ts";
+export { rightAnswerStandsOut } from "./answer-length.ts";
