@@ -1,0 +1,187 @@
+{
+  "slug": "why-some-people-need-glasses",
+  "category": "human_body",
+  "color": "ocean",
+  "icon": "👓",
+  "title": {
+    "en": "Why some people need glasses",
+    "vi": "Vì sao có người cần đeo kính?"
+  },
+  "hook": {
+    "en": "A tiny difference in the length of an eye can turn a tree into a green cloud.",
+    "vi": "Mắt dài hơn một chút thôi là cái cây biến thành đám mây xanh."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a landscape seen through a pair of glasses. Inside the lenses it is sharp, around them it is blurry",
+      "vi": "Hình vẽ phong cảnh nhìn qua một cặp kính. Bên trong tròng kính thì rõ nét, bên ngoài thì mờ nhòe"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Some people see far things as a blur. What is often different about their eyes?",
+      "vi": "Có người nhìn vật ở xa thấy mờ. Mắt họ thường khác ở điểm nào?"
+    },
+    "choices": [
+      {
+        "en": "They are a bit too long",
+        "vi": "Mắt hơi dài quá"
+      },
+      {
+        "en": "They are too tired from reading",
+        "vi": "Mắt mỏi vì đọc sách quá nhiều"
+      },
+      {
+        "en": "They have too much water inside",
+        "vi": "Bên trong mắt có quá nhiều nước"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "In an eye that has grown a little too long, the sharp picture lands in front of the back wall instead of on it.",
+      "vi": "Ở con mắt mọc hơi dài, hình rõ nét rơi trước đáy mắt chứ không rơi đúng lên đó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your eye works like a small camera. Light goes in at the front and makes a picture on the back wall.\n\nIn some eyes, the back wall is a little too far away. Then near things look clear, but far things look blurry. A tree looks like a green cloud!\n\nGlasses help the light land in the right place. Pop them on, and the tree has leaves again. Lots and lots of people wear them.\n\nIs the board at school blurry? Tell a grown-up. An eye test does not hurt.",
+      "explorer": "To see clearly, light has to meet exactly on the retina, the thin layer at the back of your eye. The curved front of the eye and the lens inside bend the light so that it gets there.\n\nIn many people, the eyeball has grown slightly too long. The light then meets too early, before it reaches the retina. Near things are clear, and far things are blurry. This is called being nearsighted. In an eyeball that is too short, it is the other way around, and near things are often harder to see. And if the front of the eye is not evenly round, everything can look a bit stretched.\n\nGlasses bend the light before it enters the eye. Lenses for nearsighted people are thinner in the middle, and lenses for farsighted people are thicker there.\n\nGlasses do not make eyes weaker. Some children believe that and leave them in the drawer. That is a pity!",
+      "adult": "Hardly any baby is born with perfectly focused eyes. Newborns are usually a bit farsighted, because their eyes are still short. Then the eyeball grows and, guided by what it sees, adjusts its length until the picture is sharp. How the eye measures this is not fully understood. In some children it simply does not stop in time.\n\nThat is becoming more common. In school health checks of more than 31,000 children in Hanoi, Hai Phong and Ho Chi Minh City, about half had eyes that did not focus quite right. Not all of them need glasses, but it is worth looking.\n\nWhat helps the eye grow to the right length? Genes play a part, and so do habits. In the Chinese city of Guangzhou, researchers gave first graders in six schools an extra 40 minutes outdoors each day. After three years, about 30 percent had become nearsighted. In six other schools without the extra time, it was almost 40 percent.\n\nFrom about the age of 45, nearly everyone notices something else. The lens inside the eye gets stiffer, and small print has to be held farther away. Then it is time for reading glasses, even for people who never needed any before.\n\nWearing glasses is as ordinary as wearing shoes. If a child often squints or gets headaches, an eye test gives a clear answer.",
+      "deep_dive": "Why should playing outside have anything to do with the length of an eye? Researchers are not sure. One idea is that it is about brightness. Daylight is far stronger than the light in a room. In bright light, the retina may release more dopamine, a messenger substance that slows the growth of the eye. Another idea is that the eye gets a richer and more varied view outdoors. Whether reading itself harms the eyes is argued about. In a long American study, time outdoors counted on its own, no matter how much the children read.\n\nThe effect has limits. Going outside seems to help mainly before a child becomes nearsighted. Once it has begun, time outdoors does not appear to slow it down much. Eyes can go on growing until the late teens, so the glasses may have to be changed several times during those years. For very strong nearsightedness, regular checks matter more, because the retina is then more easily damaged.\n\nThe larger problem in the world is not that people need glasses, but that they do not have any. According to the World Health Organization, more than 800 million people see badly up close simply because they lack the right lenses.\n\nHow much difference does a pair of glasses make? Researchers tested this in 252 schools in western China. Of the children there who needed glasses, only about one in seven wore them. Many children believed that glasses spoil the eyes. Some schools handed out free glasses in class. By the end of the school year, the children in those schools did slightly better in a mathematics test than those who had only been given a prescription. The glasses had not made them any cleverer, of course. The children could simply see better."
+    },
+    "vi": {
+      "kids": "Mắt bạn hoạt động như một chiếc máy ảnh nhỏ. Ánh sáng đi vào phía trước và tạo hình ở đáy mắt.\n\nCó những con mắt mà đáy hơi xa quá. Khi đó vật ở gần thì rõ, còn vật ở xa thì mờ. Cái cây trông như một đám mây xanh!\n\nKính giúp ánh sáng rơi vào đúng chỗ. Đeo kính lên, cái cây lại có từng chiếc lá. Rất, rất nhiều người đeo kính.\n\nBạn thấy bảng ở lớp bị mờ à? Hãy nói với người lớn nhé. Đo mắt không đau đâu.",
+      "explorer": "Muốn nhìn rõ, ánh sáng phải hội tụ đúng trên võng mạc, lớp mỏng ở đáy mắt. Mặt trước cong của mắt và thủy tinh thể bên trong bẻ hướng ánh sáng để nó đến đúng nơi.\n\nỞ nhiều người, nhãn cầu mọc hơi dài quá. Khi ấy ánh sáng hội tụ quá sớm, trước khi đến võng mạc. Vật ở gần thì rõ, vật ở xa thì mờ. Đó là cận thị. Ở nhãn cầu quá ngắn thì ngược lại, vật ở gần thường khó nhìn hơn. Đó là viễn thị. Còn nếu mặt trước của mắt cong không đều, mọi thứ có thể trông hơi méo. Đó là loạn thị.\n\nKính bẻ hướng ánh sáng trước khi nó vào mắt. Tròng kính cận mỏng hơn ở giữa, còn tròng kính viễn dày hơn ở giữa.\n\nĐeo kính không làm mắt yếu đi. Có bạn tin như vậy nên cất kính trong ngăn kéo. Thật đáng tiếc!",
+      "adult": "Hầu như không em bé nào sinh ra đã có đôi mắt lấy nét hoàn hảo. Trẻ sơ sinh thường hơi viễn thị vì mắt còn ngắn. Rồi nhãn cầu lớn lên và, dựa vào những gì nó nhìn thấy, chỉnh dần độ dài cho đến khi hình rõ nét. Mắt đo điều đó bằng cách nào thì người ta chưa hiểu hết. Ở một số trẻ, mắt không dừng lại đúng lúc.\n\nChuyện này ngày càng phổ biến. Trong các đợt khám sức khỏe học đường cho hơn 31.000 trẻ em ở Hà Nội, Hải Phòng và Thành phố Hồ Chí Minh, khoảng một nửa có mắt lấy nét chưa thật đúng, tức là có tật khúc xạ. Không phải em nào cũng cần đeo kính, nhưng rất nên đi kiểm tra.\n\nĐiều gì giúp mắt lớn đến đúng độ dài? Gen góp một phần, thói quen cũng vậy. Ở thành phố Quảng Châu, Trung Quốc, các nhà nghiên cứu cho học sinh lớp một ở sáu trường ra ngoài trời thêm 40 phút mỗi ngày. Sau ba năm, khoảng 30 phần trăm các em bị cận thị. Ở sáu trường khác không có thêm giờ, con số là gần 40 phần trăm.\n\nTừ khoảng 45 tuổi, gần như ai cũng nhận ra một điều khác. Thủy tinh thể trong mắt cứng dần, và phải đưa chữ nhỏ ra xa mới đọc được. Đó là lão thị, lúc cần đến kính đọc sách, kể cả với người trước đây chưa từng đeo kính.\n\nĐeo kính cũng bình thường như đi giày. Nếu trẻ hay nheo mắt hoặc bị nhức đầu, một lần đo mắt sẽ cho câu trả lời rõ ràng.",
+      "deep_dive": "Vì sao chơi ngoài trời lại liên quan đến độ dài của mắt? Các nhà nghiên cứu chưa chắc chắn. Một ý kiến cho rằng đó là do độ sáng. Ánh sáng ban ngày mạnh hơn ánh sáng trong phòng rất nhiều. Khi sáng, võng mạc có thể tiết ra nhiều dopamine hơn, một chất truyền tin làm chậm sự phát triển của mắt. Ý kiến khác cho rằng ở ngoài trời, mắt được nhìn khung cảnh phong phú và đa dạng hơn. Bản thân việc đọc sách có hại cho mắt hay không thì còn tranh cãi. Trong một nghiên cứu dài hạn ở Mỹ, thời gian ngoài trời có tác dụng riêng, bất kể các em đọc nhiều hay ít.\n\nTác dụng ấy có giới hạn. Ra ngoài trời dường như chủ yếu có ích trước khi trẻ bị cận. Khi đã cận rồi, thời gian ngoài trời có vẻ không làm cận chậm lại bao nhiêu. Mắt có thể tiếp tục dài ra đến cuối tuổi thiếu niên, nên trong những năm đó có thể phải thay kính vài lần. Với người cận rất nặng, khám mắt đều đặn càng quan trọng, vì võng mạc khi ấy dễ bị tổn thương hơn.\n\nVấn đề lớn hơn trên thế giới không phải là người ta cần kính, mà là họ không có kính. Theo Tổ chức Y tế Thế giới, hơn 800 triệu người nhìn gần không rõ chỉ vì thiếu cặp kính phù hợp.\n\nMột cặp kính tạo ra khác biệt lớn đến đâu? Các nhà nghiên cứu đã thử tại 252 trường học ở miền tây Trung Quốc. Trong số các em cần đeo kính ở đó, chỉ khoảng một phần bảy có đeo. Nhiều em tin rằng kính làm hỏng mắt. Một số trường phát kính miễn phí ngay tại lớp. Đến cuối năm học, các em ở những trường này làm bài kiểm tra toán tốt hơn một chút so với các em chỉ được đưa đơn kính. Tất nhiên, kính không làm các em thông minh hơn. Chỉ là các em nhìn rõ hơn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Newborn babies are usually a bit farsighted. Their eyes are still short and grow into focus.",
+    "vi": "Trẻ sơ sinh thường hơi viễn thị. Mắt các bé còn ngắn và sẽ lớn dần cho đến khi nhìn rõ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "blurry",
+        "vi": "mờ"
+      },
+      "meaning": {
+        "en": "Not clear, with soft edges.",
+        "vi": "Không rõ, đường viền nhòe đi."
+      }
+    },
+    {
+      "term": {
+        "en": "lens",
+        "vi": "thấu kính"
+      },
+      "meaning": {
+        "en": "A curved, clear piece that bends light.",
+        "vi": "Miếng trong suốt có mặt cong, làm ánh sáng đổi hướng."
+      }
+    },
+    {
+      "term": {
+        "en": "retina",
+        "vi": "võng mạc"
+      },
+      "meaning": {
+        "en": "The thin layer at the back of the eye where the picture lands.",
+        "vi": "Lớp mỏng ở đáy mắt, nơi hình ảnh rơi vào."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do glasses do?",
+        "vi": "Kính làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They make the eyes grow shorter",
+          "vi": "Làm cho mắt ngắn lại"
+        },
+        {
+          "en": "They help light land in the right place",
+          "vi": "Giúp ánh sáng rơi đúng chỗ"
+        },
+        {
+          "en": "They paint a sharp picture on the glass",
+          "vi": "Vẽ sẵn hình rõ nét lên mặt kính"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The curved glass bends the light a little before it goes into the eye.",
+        "vi": "Mặt kính cong bẻ hướng ánh sáng một chút trước khi nó vào mắt."
+      }
+    },
+    {
+      "question": {
+        "en": "The board at school looks blurry. What is a good idea?",
+        "vi": "Bảng ở lớp trông bị mờ. Nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Rub your eyes until it is clear",
+          "vi": "Dụi mắt cho đến khi nhìn rõ"
+        },
+        {
+          "en": "Copy from the child next to you",
+          "vi": "Chép bài của bạn ngồi cạnh"
+        },
+        {
+          "en": "Tell a grown-up",
+          "vi": "Nói với người lớn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A quick eye test shows whether glasses would help.",
+        "vi": "Đo mắt một chút là biết đeo kính có giúp được không."
+      }
+    }
+  ],
+  "related": [
+    "how-your-eyes-see",
+    "why-eyes-have-colors",
+    "how-telescopes-see-the-past"
+  ],
+  "sources": [
+    {
+      "title": "National Eye Institute: Refractive errors",
+      "url": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/refractive-errors"
+    },
+    {
+      "title": "National Eye Institute: Myopia, a close look",
+      "url": "https://www.nei.nih.gov/about/news-and-events/news/myopia-close-look-efforts-turn-back-growing-problem"
+    },
+    {
+      "title": "World Health Organization: Blindness and vision impairment",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment"
+    },
+    {
+      "title": "He and others, JAMA 2015: Time outdoors at school",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26372583/"
+    },
+    {
+      "title": "Ma and others, BMJ 2014: Free glasses in schools in China",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4172821/"
+    },
+    {
+      "title": "Ho and Tran 2026: Refractive errors in Vietnamese children",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13697816/"
+    },
+    {
+      "title": "Wikipedia: Lens",
+      "url": "https://en.wikipedia.org/wiki/Lens"
+    },
+    {
+      "title": "Wikipedia: Emmetropia",
+      "url": "https://en.wikipedia.org/wiki/Emmetropia"
+    }
+  ]
+}
