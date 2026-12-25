@@ -1,0 +1,179 @@
+{
+  "slug": "the-lighthouse-of-alexandria",
+  "category": "history",
+  "color": "ocean",
+  "icon": "🗼",
+  "title": {
+    "en": "The Lighthouse of Alexandria",
+    "vi": "Ngọn hải đăng Alexandria"
+  },
+  "hook": {
+    "en": "This wonder of the world is gone, but you can still visit some of its stones.",
+    "vi": "Kỳ quan này không còn nữa, nhưng bạn vẫn có thể đến thăm vài khối đá của nó."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An archaeologist's drawing from 1909 of how the lighthouse may have looked: a tall tower in three steps by the sea",
+      "vi": "Hình vẽ năm 1909 của một nhà khảo cổ, phỏng đoán hình dáng ngọn hải đăng: tháp cao ba tầng bên bờ biển"
+    },
+    "credit": "Hermann Thiersch",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lighthouse_-_Thiersch.png"
+  },
+  "guess": {
+    "question": {
+      "en": "The tower fell. What did a ruler of Egypt build there with its stones?",
+      "vi": "Ngọn tháp đổ xuống. Một vị vua Ai Cập đã dùng đá của nó để xây gì ở đó?"
+    },
+    "choices": [
+      {
+        "en": "A new pyramid",
+        "vi": "Kim tự tháp mới"
+      },
+      {
+        "en": "A fort",
+        "vi": "Một pháo đài"
+      },
+      {
+        "en": "A stone bridge",
+        "vi": "Một cây cầu đá"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The fort of Qaitbay was built around 1480 and still stands. Other blocks lie on the sea floor.",
+      "vi": "Pháo đài Qaitbay được xây khoảng năm 1480 và nay vẫn còn. Những khối đá khác nằm dưới đáy biển."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago a giant tower stood by the sea in Egypt. It was about as tall as a building with 30 floors!\n\nAt the top burned a big fire. Sailors saw it from far away and found their way to the harbor of Alexandria.\n\nThe tower stood for many centuries. Then strong earthquakes broke it, bit by bit.\n\nWhere are the stones now? Some are in the walls of an old fort. Others lie on the sea floor, where fish swim around them. Divers look for them there.",
+      "explorer": "The tower was built around 280 BC on a small island called Pharos. Its bottom part was square, the middle had eight sides, and the top was round. People counted it among the Seven Wonders of the World.\n\nThe island gave its name to all later lighthouses in some languages. In French a lighthouse is a \"phare\", in Spanish and Italian a \"faro\".\n\nIn 1994 divers found huge blocks, columns and even sphinxes in the harbor. In 2025 a team lifted 22 of the largest blocks out of the water. Parts of the giant door weigh 70 to 80 tons each, more than ten elephants!\n\nThe researchers scan every block. Then they put them together in the computer like a puzzle. More than 100 other blocks had already been scanned under water. In this way they hope to learn how the tower was built and why it fell.",
+      "adult": "How high was the tower really? No one measured it in a way we can check today. Most researchers think of a little over 100 meters. An Arab scholar in the 1100s gave a figure that would be about 160 meters, but that is probably too much. For many centuries it was in any case among the tallest buildings on Earth.\n\nWe know more about the inside than you might expect. In 1166 a traveler named al-Balawi walked through the tower and measured it. He described a wide ramp winding upward, so high that two riders could pass each other, and dozens of rooms along the way.\n\nThe light is a bigger puzzle. Ancient writers say it could be seen some 50 kilometers away. It came from a fire, probably fed with wood or oil. Later reports tell of a mirror that reflected sunlight by day. Perhaps polished metal also strengthened the firelight at night, but nothing of it has been found.\n\nThe end came step by step. An earthquake in 956 brought down the top. The tower was repaired and got a small dome. In 1303 came an even worse quake. The rest was a ruin until the sultan Qaitbay built his fort on the same spot.",
+      "deep_dive": "Who was the architect? The writer Pliny names Sostratus, a man from the Greek city of Cnidus. Others doubt it, and think that he was a rich friend of the king who helped to pay for the tower. A later author, Lucian, tells an amusing story. He says that Sostratus carved his own name in the stone, covered it with plaster and wrote the king's name on top. In time the plaster would crumble, and everyone would read the name of the true builder. It is a good story, but nobody can prove it.\n\nAnother tale was told by the Arab writer al-Masudi in the 900s. A foreign agent is said to have persuaded the caliph that a treasure lay under the tower. While people dug for it, the building collapsed, and the agent escaped by ship. This is a legend. The damage in the written records fits earthquakes.\n\nHow can one picture a building that has disappeared? The researchers combine different clues. There are ancient coins that show the tower, with statues at the corners and on top. There are the reports of Arab travelers. South-west of the city stands an old tomb tower, about 20 meters high, with the same three shapes: square, eight-sided, round. It may be a small copy.\n\nAnd there are the stones themselves. They bring surprises. Among the finds of 2025 were parts of a gateway in Egyptian style that nobody had known about. In the sea there are also sphinxes and obelisks, some of them much older than the lighthouse. Not every stone in the harbor therefore belonged to the tower, and sorting them is slow work.\n\nEven the famous list of wonders is less fixed than people think. In one of the oldest versions, from about 100 BC, the lighthouse is missing. The walls of Babylon are there instead."
+    },
+    "vi": {
+      "kids": "Ngày xưa, một ngọn tháp khổng lồ đứng bên bờ biển Ai Cập. Nó cao cỡ một tòa nhà 30 tầng!\n\nTrên đỉnh tháp có một ngọn lửa lớn. Từ xa, thủy thủ đã nhìn thấy và tìm được đường vào cảng Alexandria.\n\nNgọn tháp đứng đó suốt nhiều thế kỷ. Rồi những trận động đất mạnh làm nó đổ dần.\n\nBây giờ những khối đá ở đâu? Một số nằm trong tường của một pháo đài cổ. Số khác ở dưới đáy biển, cá bơi lượn xung quanh. Thợ lặn vẫn xuống đó tìm chúng.",
+      "explorer": "Ngọn tháp được xây khoảng năm 280 trước Công nguyên, trên một hòn đảo nhỏ tên là Pharos. Phần dưới hình vuông, phần giữa có tám cạnh, phần trên cùng hình tròn. Người ta xếp nó vào Bảy kỳ quan thế giới.\n\nTrong nhiều thứ tiếng, tên hòn đảo trở thành từ chỉ mọi ngọn hải đăng sau này. Tiếng Pháp gọi hải đăng là \"phare\", tiếng Tây Ban Nha và tiếng Ý gọi là \"faro\". Trong tiếng Pháp, \"phare\" còn là đèn trước của xe hơi. Bạn có thấy nó nghe giống \"đèn pha\" không?\n\nNăm 1994, thợ lặn tìm thấy trong cảng những khối đá khổng lồ, các cột đá và cả tượng nhân sư. Năm 2025, một nhóm nghiên cứu đưa 22 khối lớn nhất lên khỏi mặt nước. Các phần của cánh cửa khổng lồ nặng tới 70 đến 80 tấn mỗi khối, hơn cả mười con voi!\n\nCác nhà nghiên cứu quét hình từng khối, rồi ghép chúng lại trên máy tính như chơi xếp hình. Hơn 100 khối khác đã được quét ngay dưới nước từ trước. Họ hy vọng sẽ hiểu ngọn tháp được xây thế nào và vì sao nó đổ.",
+      "adult": "Thật ra ngọn tháp cao bao nhiêu? Không ai để lại một phép đo mà ngày nay ta kiểm tra được. Phần lớn các nhà nghiên cứu cho là hơn 100 mét một chút. Một học giả Ả Rập ở thế kỷ 12 đưa ra con số tương đương khoảng 160 mét, nhưng có lẽ như thế là quá cao. Dù sao đi nữa, suốt nhiều thế kỷ, nó thuộc vào số những công trình cao nhất Trái Đất.\n\nVề bên trong ngọn tháp, ta biết nhiều hơn bạn tưởng. Năm 1166, một lữ khách tên là al-Balawi đi khắp ngọn tháp và đo đạc. Ông tả một lối dốc rộng uốn vòng lên cao, đủ chỗ cho hai người cưỡi ngựa tránh nhau, và hàng chục căn phòng dọc đường.\n\nÁnh sáng thì bí ẩn hơn. Các tác giả thời cổ đại viết rằng từ khoảng 50 kilômét đã nhìn thấy nó. Ánh sáng đến từ một ngọn lửa, có lẽ đốt bằng củi hoặc dầu. Những ghi chép về sau kể đến một tấm gương phản chiếu ánh nắng vào ban ngày. Có thể kim loại đánh bóng cũng làm ánh lửa mạnh hơn vào ban đêm, nhưng chưa ai tìm thấy dấu vết nào của nó.\n\nNgọn tháp mất dần từng phần. Năm 956, một trận động đất làm đổ phần đỉnh. Người ta sửa lại và xây thêm một mái vòm nhỏ. Năm 1303 lại có một trận còn dữ dội hơn. Phần còn lại là phế tích, cho đến khi quốc vương Qaitbay xây pháo đài ngay tại chỗ ấy.",
+      "deep_dive": "Ai là kiến trúc sư? Nhà văn Pliny nêu tên Sostratus, người thành Cnidus của Hy Lạp. Người khác nghi ngờ điều này và cho rằng ông là một người bạn giàu có của nhà vua, đã góp tiền xây tháp. Một tác giả sống về sau tên là Lucian kể một chuyện khá thú vị. Theo ông, Sostratus khắc tên mình vào đá, trát vữa lên rồi viết tên nhà vua bên ngoài. Theo năm tháng, lớp vữa sẽ bong ra, và ai cũng sẽ đọc được tên người xây thật sự. Chuyện hay đấy, nhưng không ai chứng minh được.\n\nVào thế kỷ 10, nhà văn Ả Rập al-Masudi kể một chuyện khác. Một điệp viên nước ngoài thuyết phục được vua Hồi giáo rằng dưới chân tháp có kho báu. Khi người ta đào tìm, tòa tháp sụp đổ, còn điệp viên lên tàu trốn thoát. Đây là truyền thuyết. Những hư hại trong ghi chép thì phù hợp với động đất.\n\nLàm sao hình dung được một công trình đã biến mất? Các nhà nghiên cứu ghép nhiều manh mối lại với nhau. Có những đồng tiền cổ in hình ngọn tháp, với các bức tượng ở góc và trên đỉnh. Có ghi chép của các lữ khách Ả Rập. Phía tây nam thành phố còn một tháp mộ cổ cao khoảng 20 mét, cũng gồm ba hình như thế: vuông, tám cạnh, tròn. Có thể đó là một bản sao thu nhỏ.\n\nVà còn chính những khối đá. Chúng đem lại nhiều bất ngờ. Trong số hiện vật năm 2025 có các phần của một chiếc cổng kiểu Ai Cập mà trước đó chưa ai biết. Dưới biển còn có tượng nhân sư và cột tháp obelisk, một số cổ hơn ngọn hải đăng rất nhiều. Vì vậy, không phải khối đá nào trong cảng cũng thuộc về ngọn tháp, và việc phân loại chúng rất mất thời gian.\n\nNgay cả danh sách kỳ quan nổi tiếng cũng không cố định như ta tưởng. Trong một trong những bản cổ nhất, có từ khoảng năm 100 trước Công nguyên, không có ngọn hải đăng này. Thay vào đó là tường thành Babylon."
+    }
+  },
+  "didYouKnow": {
+    "en": "The lighthouse stood on an island called Pharos. That is why a lighthouse is called \"phare\" in French and \"faro\" in Spanish.",
+    "vi": "Ngọn hải đăng đứng trên một hòn đảo tên là Pharos. Vì thế tiếng Pháp gọi hải đăng là \"phare\", còn tiếng Tây Ban Nha gọi là \"faro\"."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "harbor",
+        "vi": "bến cảng"
+      },
+      "meaning": {
+        "en": "A sheltered place where ships can stop safely.",
+        "vi": "Nơi kín gió để tàu thuyền neo đậu an toàn."
+      }
+    },
+    {
+      "term": {
+        "en": "earthquake",
+        "vi": "động đất"
+      },
+      "meaning": {
+        "en": "When the ground shakes because rocks deep down move.",
+        "vi": "Hiện tượng mặt đất rung chuyển vì đá ở sâu bên dưới dịch chuyển."
+      }
+    },
+    {
+      "term": {
+        "en": "ruin",
+        "vi": "phế tích"
+      },
+      "meaning": {
+        "en": "What is left of a broken old building.",
+        "vi": "Phần còn lại của một công trình cổ đã đổ nát."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the tower help sailors to do?",
+        "vi": "Ngọn tháp giúp thủy thủ làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Find the harbor",
+          "vi": "Tìm đường vào cảng"
+        },
+        {
+          "en": "Catch more fish",
+          "vi": "Bắt được nhiều cá"
+        },
+        {
+          "en": "Fix their boats",
+          "vi": "Sửa chữa con thuyền"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The fire at the top could be seen from far out at sea.",
+        "vi": "Từ ngoài khơi xa đã có thể nhìn thấy ngọn lửa trên đỉnh tháp."
+      }
+    },
+    {
+      "question": {
+        "en": "What broke the tower in the end?",
+        "vi": "Cuối cùng, điều gì làm ngọn tháp đổ?"
+      },
+      "choices": [
+        {
+          "en": "A giant octopus",
+          "vi": "Bạch tuộc khổng lồ"
+        },
+        {
+          "en": "A heavy snowfall",
+          "vi": "Trận tuyết rơi dày"
+        },
+        {
+          "en": "Strong earthquakes",
+          "vi": "Động đất mạnh"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Several earthquakes damaged it. The worst one came in 1303.",
+        "vi": "Nhiều trận động đất làm nó hư hại. Trận tệ nhất xảy ra năm 1303."
+      }
+    }
+  ],
+  "related": [
+    "the-library-of-alexandria",
+    "great-pyramid",
+    "the-hanging-gardens-mystery",
+    "who-was-alexander-the-great"
+  ],
+  "sources": [
+    {
+      "title": "CNRS: Les portes du phare d'Alexandrie sortent de l'eau",
+      "url": "https://www.cnrs.fr/fr/presse/les-portes-du-phare-dalexandrie-sortent-de-leau"
+    },
+    {
+      "title": "Archaeology Magazine: Submerged Blocks of Alexandria's Ancient Lighthouse Lifted from Seafloor",
+      "url": "https://archaeology.org/news/2025/07/01/submerged-blocks-of-alexandrias-ancient-lighthouse-lifted-from-seafloor/"
+    },
+    {
+      "title": "Live Science: Massive blocks from the Lighthouse of Alexandria hauled up from the Mediterranean",
+      "url": "https://www.livescience.com/archaeology/ancient-egyptians/massive-blocks-from-the-lighthouse-of-alexandria-an-ancient-wonder-hauled-up-from-the-mediterranean"
+    },
+    {
+      "title": "Wikipedia: Lighthouse of Alexandria",
+      "url": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria"
+    },
+    {
+      "title": "Wikipedia: Seven Wonders of the Ancient World",
+      "url": "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World"
+    }
+  ]
+}
