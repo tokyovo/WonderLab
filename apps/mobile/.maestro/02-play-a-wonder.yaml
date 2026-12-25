@@ -101,29 +101,63 @@ tags:
           id: "play-next"
           retryTapIfNoChange: false
 
-# Prove: every answer explains itself, right or wrong.
-- repeat:
-    times: 2
-    commands:
-      - extendedWaitUntil:
-          visible:
-            id: "play-step-3"
-          timeout: 20000
-      - scrollUntilVisible:
-          element:
-            id: "prove-0"
-          direction: DOWN
-          timeout: 20000
-      - tapOn:
-          id: "prove-0"
-      - scrollUntilVisible:
-          element:
-            id: "prove-why"
-          direction: DOWN
-          timeout: 20000
-      - tapOn:
-          id: "play-next"
-          retryTapIfNoChange: false
+# Prove, first question: a miss keeps the answer back, and the lab is one tap
+# away. The question waits with the wrong choice marked. The second pick tells.
+- extendedWaitUntil:
+    visible:
+      id: "play-step-3"
+    timeout: 20000
+- scrollUntilVisible:
+    element:
+      id: "prove-0"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "prove-0"
+- scrollUntilVisible:
+    element:
+      id: "prove-lab"
+    direction: DOWN
+    timeout: 20000
+- assertNotVisible:
+    id: "prove-why"
+- tapOn:
+    id: "prove-lab"
+- extendedWaitUntil:
+    visible:
+      id: "mission-2-done"
+    timeout: 20000
+- tapOn:
+    id: "visit-back"
+- extendedWaitUntil:
+    visible:
+      id: "prove-think"
+    timeout: 20000
+- tapOn:
+    id: "prove-1"
+- scrollUntilVisible:
+    element:
+      id: "prove-why"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "play-next"
+    retryTapIfNoChange: false
+
+# Second question: right at the first pick.
+- extendedWaitUntil:
+    visible: "What pushes a rocket when it is already in space?"
+    timeout: 20000
+- tapOn:
+    id: "prove-0"
+- scrollUntilVisible:
+    element:
+      id: "prove-why"
+    direction: DOWN
+    timeout: 20000
+- tapOn:
+    id: "play-next"
+    retryTapIfNoChange: false
 
 # Reward
 - extendedWaitUntil:

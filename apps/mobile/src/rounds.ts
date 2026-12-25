@@ -1,7 +1,7 @@
 // Two question rounds built from finished wonders: Remember, for one player,
 // and the family quiz, where a child and a grown-up pass the phone.
 import { dueReviews, type PlayQuestion, type ReviewCard, type Wonder } from "@wonderlab/shared";
-import type { Choice } from "./player.ts";
+import type { Choice, Tries } from "./player.ts";
 import type { Finished } from "./progress.ts";
 
 export type RoundQuestion = { readonly wonder: Wonder; readonly question: PlayQuestion };
@@ -14,6 +14,12 @@ export function rememberRound(reviews: readonly ReviewCard[], day: number, find:
     const wonder = find(card.slug);
     return wonder ? [{ wonder, question: wonder.prove[card.box % 2 === 0 ? 0 : 1] }] : [];
   });
+}
+
+// Remember gives a second pick, but only the first shows what was remembered:
+// was it right, or null when this is not the first.
+export function firstAnswer(tries: Tries, choice: Choice, correct: Choice): boolean | null {
+  return tries.missed === null && tries.answer === null ? choice === correct : null;
 }
 
 export const QUIZ_PLAYERS = ["child", "grownUp"] as const;
