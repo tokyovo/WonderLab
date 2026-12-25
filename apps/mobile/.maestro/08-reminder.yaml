@@ -1,0 +1,50 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - reminder
+---
+# The review reminder starts off, and a grown-up can turn it on. Notifications
+# are allowed up front, so Android's own question never covers the app. The
+# message comes on a later day, which this flow cannot wait for.
+- launchApp:
+    clearState: true
+    permissions:
+      notifications: allow
+- runFlow: subflows/start.yaml
+- scrollUntilVisible:
+    element:
+      id: "open-settings"
+    direction: DOWN
+    timeout: 60000
+- tapOn:
+    id: "open-settings"
+- runFlow: subflows/grown-up.yaml
+- extendedWaitUntil:
+    visible:
+      id: "screen-settings"
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "settings-reminder-toggle"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- assertVisible:
+    id: "settings-reminder-toggle"
+    checked: false
+- tapOn:
+    id: "settings-reminder-toggle"
+- extendedWaitUntil:
+    visible:
+      id: "settings-reminder-toggle"
+      checked: true
+    timeout: 20000
+- assertNotVisible:
+    id: "settings-reminder-blocked"
+- takeScreenshot: "22-reminder"
+- tapOn:
+    id: "settings-reminder-toggle"
+- extendedWaitUntil:
+    visible:
+      id: "settings-reminder-toggle"
+      checked: false
+    timeout: 20000
