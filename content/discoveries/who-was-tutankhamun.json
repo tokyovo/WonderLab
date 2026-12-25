@@ -12,11 +12,14 @@
     "vi": "Ông làm vua khi khoảng chín tuổi. Trong mộ có cả vàng lẫn đồ lót sạch."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The golden mask of Tutankhamun, with blue stripes and a cobra on the forehead.",
+      "vi": "Mặt nạ vàng của Tutankhamun, có những sọc xanh và hình rắn hổ mang trên trán."
+    },
+    "credit": "Dawid Wdowczyk",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mask_of_Tutankhamun_in_2025.jpg"
   },
   "guess": {
     "question": {

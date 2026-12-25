@@ -12,11 +12,14 @@
     "vi": "Ai vẽ chân con vật đang đi đúng hơn: người trong hang hay các họa sĩ về sau?"
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "Painted horses and a red and black animal on the wall of Lascaux II, a copy of the Lascaux cave in France.",
+      "vi": "Hình ngựa và một con vật màu đỏ đen trên vách Lascaux II, bản sao của hang Lascaux ở Pháp."
+    },
+    "credit": "Jack Versloot",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lascaux_II.jpg"
   },
   "guess": {
     "question": {

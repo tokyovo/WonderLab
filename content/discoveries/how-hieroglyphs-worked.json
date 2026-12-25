@@ -12,11 +12,14 @@
     "vi": "Hình con vịt có thể nghĩa là \"vịt\". Nhưng cũng có thể nghĩa là \"con trai\"."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "Painted hieroglyphs at Karnak in Egypt. The long oval rings hold the name of King Ramesses II.",
+      "vi": "Chữ tượng hình sơn màu ở Karnak, Ai Cập. Trong vòng bầu dục dài là tên vua Ramesses II."
+    },
+    "credit": "Lord-of-the-Light, JMCC1",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnak_titul_ramses_2c.jpg"
   },
   "guess": {
     "question": {

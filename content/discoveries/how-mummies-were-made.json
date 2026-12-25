@@ -12,11 +12,14 @@
     "vi": "Các nhà khoa học ngửi thử xác ướp cổ, và mùi lại khá dễ chịu!"
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The painted wooden coffin of an Egyptian named Senbi, with two eyes and rows of hieroglyphs on its side.",
+      "vi": "Quan tài gỗ sơn màu của một người Ai Cập tên Senbi, bên hông có vẽ đôi mắt và những hàng chữ tượng hình."
+    },
+    "credit": "Cleveland Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://clevelandart.org/art/1914.716"
   },
   "guess": {
     "question": {
