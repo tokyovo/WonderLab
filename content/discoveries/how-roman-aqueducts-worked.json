@@ -1,0 +1,187 @@
+{
+  "slug": "how-roman-aqueducts-worked",
+  "category": "history",
+  "color": "ocean",
+  "icon": "💧",
+  "title": {
+    "en": "Rome's Hidden Rivers",
+    "vi": "Những dòng sông giấu kín của La Mã"
+  },
+  "hook": {
+    "en": "Rome had no electric pumps, yet fresh water ran into the city day and night.",
+    "vi": "La Mã không có máy bơm điện, vậy mà nước sạch vẫn chảy vào thành phố suốt ngày đêm."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "PICTURE",
+      "vi": "PICTURE"
+    },
+    "credit": "PICTURE",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://example.org"
+  },
+  "guess": {
+    "question": {
+      "en": "Where did most of the water for ancient Rome travel?",
+      "vi": "Phần lớn nước cho thành Rome cổ đại chảy ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "On top of tall stone arches",
+        "vi": "Trên những vòm đá cao"
+      },
+      {
+        "en": "In barrels on ox carts",
+        "vi": "Trong thùng trên xe bò"
+      },
+      {
+        "en": "In channels underground",
+        "vi": "Trong kênh dưới lòng đất"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The arches are famous, but only about one eighth of the route stood on them. Most of the channel was buried.",
+      "vi": "Những vòm đá rất nổi tiếng, nhưng chỉ đỡ khoảng một phần tám đường dẫn nước. Phần lớn con kênh nằm dưới đất."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, about a million people lived in Rome. They all needed water!\n\nSo the Romans built aqueducts. These were long stone channels that began at springs in the hills. The channel sloped down just a little, all the way to the city. The water ran downhill by itself.\n\nMost of the channel was hidden underground. Tall arches carried it only across low land.\n\nWater also left hard, stony stuff on the walls. Workers had to climb inside and chip it off.",
+      "explorer": "An aqueduct is a channel that brings water from far away. Rome had eleven of them. The oldest was built in 312 BC and ran almost completely underground.\n\nNo machine pushed the water. The whole channel sloped gently, so gravity did the job. If a hill was in the way, builders went around it or dug through. If a valley was in the way, they built arches so the water would not lose height.\n\nDigging came first. Workers sank shafts about 70 meters apart, then carved out the channel between them. Dirt went up in baskets and stone came down. A coat of mortar with crushed tiles kept the channel from leaking.\n\nIn the city, the water went into a tank on high ground. Pipes led from there to fountains and baths. Only very rich people had a pipe to their own house. Most others fetched water from a fountain in the street.",
+      "adult": "The picture most of us have of an aqueduct is a row of grand arches. By one count, though, Rome's aqueducts ran underground for 433 of their 507 kilometers. Arches carried only about 58 kilometers. A buried channel left fields and roads undisturbed, and it was harder for an enemy to find. Arches were the answer to one problem: how to cross low ground without losing height.\n\nHeight was precious, because gravity was the only engine. The aqueduct of Nîmes, in southern France, shows how carefully it was spent. The spring lies about 20 kilometers from the city, but the channel winds around the hills for 50. On average it drops only 25 to 34 centimeters per kilometer, depending on whose figures you use. At one river the builders had to raise the channel almost 49 meters into the air. That bridge is the Pont du Gard, and it still stands.\n\nRunning an aqueduct never ended. Mud and sand had to be shoveled out, often by enslaved workers. Hard water left a crust of limestone that had to be chipped away. There were thieves as well. Frontinus, who managed Rome's water around AD 100, complained about secret outlets and pipes that had been made wider than allowed.",
+      "deep_dive": "A water channel that is too steep wears itself out, and one that is too flat silts up. Roman engineers worked between those limits with simple tools, such as a wooden level about six meters long. At the Pont du Gard, the channel falls by about 2.5 centimeters over 456 meters. How surveyors planned long tunnels under mountains is still not fully understood.\n\nNot every valley got a bridge. Where it was deep, the water could go down one side in sealed pipes and climb the other, almost to its starting height. Such siphons were often made of lead. That raises an old question: did lead pipes poison Rome? Researchers have found that the lead in the city's tap water was easy to measure, yet probably too low to do serious harm. The water rarely stood still, and its minerals soon coated the pipes from inside.\n\nThat mineral coat is now a kind of diary. In 2026, researchers from Mainz published a study of limestone layers from ten places along the Nîmes aqueduct. The layers can be read somewhat like tree rings. They suggest that a second source was added after eleven years, around the time of a drought. About AD 150 the flow to the city shrank by roughly half, probably because water was sent to fields. Around AD 270, give or take, the layers near the city stop. Upstream they go on for about 140 more years, so the spring had not dried up.\n\nWhy would a city give up its water? The team thinks Nîmes may have lost many people in an epidemic known as the Plague of Cyprian. They present this as a possibility, not as proof. Wars and money troubles shook the empire in the same years, and the limestone cannot say how many people were left to drink."
+    },
+    "vi": {
+      "kids": "Ngày xưa, thành Rome có khoảng một triệu người. Ai cũng cần nước!\n\nThế là người La Mã xây cầu máng dẫn nước. Đó là những con kênh dài bằng đá, bắt đầu từ các con suối trên đồi. Kênh chỉ hơi dốc một chút, dốc mãi về tới thành phố. Nước cứ thế tự chảy xuống.\n\nPhần lớn con kênh nằm khuất dưới lòng đất. Chỉ ở chỗ đất trũng mới cần những vòm đá cao đỡ kênh lên.\n\nNước còn để lại một lớp cặn cứng như đá trên thành kênh. Người thợ phải chui vào trong để đục bỏ đi.",
+      "explorer": "Cầu máng là đường dẫn nước từ nơi xa về. Thành Rome có mười một đường dẫn nước như thế. Đường lâu đời nhất được xây năm 312 trước Công nguyên và gần như nằm hoàn toàn dưới đất.\n\nKhông có cỗ máy nào đẩy nước đi cả. Cả con kênh dốc thoai thoải nên trọng lực làm hết mọi việc. Gặp quả đồi, thợ xây cho kênh đi vòng hoặc đào xuyên qua. Gặp thung lũng, họ xây những vòm đá để nước không bị mất độ cao.\n\nTrước hết phải đào đất. Thợ đào những cái giếng cách nhau khoảng 70 mét, rồi đào thông kênh từ giếng này sang giếng kia. Đất được kéo lên bằng giỏ, còn đá thì thả xuống. Một lớp vữa trộn gạch ngói giã nhỏ giúp kênh không bị rò nước.\n\nĐến thành phố, nước chảy vào một bể chứa đặt ở chỗ cao. Từ đó, các đường ống dẫn nước tới vòi nước công cộng và nhà tắm. Chỉ những người rất giàu mới có đường ống về tận nhà. Phần lớn những người khác ra vòi nước ngoài phố để lấy.",
+      "adult": "Nhắc đến cầu máng La Mã, hầu hết chúng ta nghĩ ngay tới những hàng vòm đá đồ sộ. Nhưng theo một thống kê, trong 507 kilômét đường dẫn nước của thành Rome, có tới 433 kilômét nằm dưới lòng đất. Phần có vòm đỡ chỉ khoảng 58 kilômét. Kênh ngầm không cản trở ruộng đồng, đường sá, và quân địch cũng khó tìm ra hơn. Vòm đá chỉ để giải quyết một bài toán: làm sao vượt qua chỗ trũng mà không mất độ cao.\n\nĐộ cao rất quý, vì trọng lực là động cơ duy nhất. Đường dẫn nước của thành Nîmes ở miền nam nước Pháp cho thấy người xưa đã dè sẻn nó ra sao. Con suối chỉ cách thành phố khoảng 20 kilômét, nhưng kênh phải lượn quanh các dãy đồi tới 50 kilômét. Trung bình mỗi kilômét kênh chỉ hạ xuống 25 đến 34 xentimét, tùy theo số liệu của từng nguồn. Ở một con sông, thợ xây phải nâng dòng nước lên cao gần 49 mét. Cây cầu ấy là Pont du Gard, đến nay vẫn đứng vững.\n\nXây xong chưa phải là hết việc. Bùn cát phải được xúc đi, và người làm thường là nô lệ. Nước cứng để lại lớp cặn đá vôi, phải đục bỏ. Lại còn nạn trộm nước. Frontinus, người quản lý nguồn nước của Rome vào khoảng năm 100, từng phàn nàn về những lỗ lấy nước lén và những đường ống bị nới rộng quá mức cho phép.",
+      "deep_dive": "Kênh dốc quá thì nước bào mòn lòng kênh, còn phẳng quá thì bùn cát lắng lại. Các kỹ sư La Mã phải làm việc giữa hai giới hạn ấy với những dụng cụ đơn giản, chẳng hạn một chiếc thước thăng bằng bằng gỗ dài chừng sáu mét. Trên cầu Pont du Gard, lòng kênh chỉ hạ xuống khoảng 2,5 xentimét trên quãng dài 456 mét. Còn họ định hướng những đường hầm dài xuyên núi bằng cách nào thì đến nay vẫn chưa ai hiểu hết.\n\nKhông phải thung lũng nào cũng có cầu. Ở chỗ quá sâu, nước có thể chảy xuống một bên trong ống kín rồi dâng lên ở bên kia, gần bằng độ cao ban đầu. Những ống xi phông này thường làm bằng chì. Từ đó nảy ra một câu hỏi quen thuộc: ống chì có đầu độc dân thành Rome không? Các nhà nghiên cứu nhận thấy lượng chì trong nước máy thời ấy đủ để đo được rõ ràng, nhưng có lẽ vẫn quá thấp để gây hại nghiêm trọng. Nước hiếm khi đứng yên, và khoáng chất trong nước sớm phủ một lớp lên mặt trong của ống.\n\nLớp khoáng ấy ngày nay trở thành một kiểu nhật ký. Năm 2026, các nhà nghiên cứu ở Mainz, Đức, công bố kết quả phân tích những lớp đá vôi lấy từ mười điểm dọc đường dẫn nước của Nîmes. Có thể đọc chúng gần giống như đọc vòng năm của cây. Các lớp đá cho thấy sau mười một năm, người ta đã thêm một nguồn nước thứ hai, vào khoảng thời gian có hạn hán. Khoảng năm 150, lượng nước về thành phố giảm chừng một nửa, có lẽ vì nước được đưa ra đồng ruộng. Đến khoảng năm 270, các lớp đá ở gần thành phố dừng lại. Ở phía thượng nguồn, chúng còn tiếp tục thêm khoảng 140 năm, nghĩa là con suối không hề cạn.\n\nVì sao một thành phố lại bỏ nguồn nước của mình? Nhóm nghiên cứu cho rằng Nîmes có thể đã mất rất nhiều dân trong một trận dịch gọi là dịch Cyprianus. Họ coi đây là một khả năng, chưa phải bằng chứng. Chiến tranh và khó khăn kinh tế cũng làm đế chế lao đao trong chính những năm ấy, còn đá vôi thì không thể cho biết có bao nhiêu người ở lại để uống nước."
+    }
+  },
+  "didYouKnow": {
+    "en": "One Roman aqueduct, the Aqua Virgo, was finished in 19 BC. After many repairs, it still brings water to Rome's famous Trevi Fountain.",
+    "vi": "Aqua Virgo là một đường dẫn nước La Mã xây xong năm 19 trước Công nguyên. Sau nhiều lần sửa chữa, nó vẫn đưa nước về đài phun nước Trevi nổi tiếng ở Rome."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "aqueduct",
+        "vi": "cầu máng"
+      },
+      "meaning": {
+        "en": "A channel built to bring water from far away.",
+        "vi": "Công trình dẫn nước từ nơi xa về."
+      }
+    },
+    {
+      "term": {
+        "en": "spring",
+        "vi": "con suối"
+      },
+      "meaning": {
+        "en": "A place where water comes out of the ground.",
+        "vi": "Nơi nước từ dưới đất chảy ra thành dòng."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "trọng lực"
+      },
+      "meaning": {
+        "en": "The pull that makes things fall and water run downhill.",
+        "vi": "Lực kéo khiến đồ vật rơi xuống và nước chảy về chỗ thấp."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What made the water move toward the city?",
+        "vi": "Điều gì khiến nước chảy về thành phố?"
+      },
+      "choices": [
+        {
+          "en": "Big electric pumps",
+          "vi": "Những máy bơm điện lớn"
+        },
+        {
+          "en": "A gentle slope",
+          "vi": "Một độ dốc nhẹ"
+        },
+        {
+          "en": "Strong sea winds",
+          "vi": "Những cơn gió biển mạnh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The channel sloped down a little all the way, so the water ran downhill by itself.",
+        "vi": "Con kênh hơi dốc xuống trên suốt đường đi, nên nước tự chảy về chỗ thấp."
+      }
+    },
+    {
+      "question": {
+        "en": "Why did workers climb inside the channels?",
+        "vi": "Vì sao người thợ phải chui vào trong kênh?"
+      },
+      "choices": [
+        {
+          "en": "To chip off stony stuff",
+          "vi": "Để đục bỏ lớp cặn cứng"
+        },
+        {
+          "en": "To take a long, cool bath",
+          "vi": "Để tắm mát thật lâu"
+        },
+        {
+          "en": "To catch fish for dinner",
+          "vi": "Để bắt cá ăn tối"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The water left a hard crust on the walls. If nobody cleaned it, less and less water could pass.",
+        "vi": "Nước để lại lớp cặn cứng trên thành kênh. Nếu không ai dọn, nước chảy qua được ngày càng ít."
+      }
+    }
+  ],
+  "related": [
+    "roman-concrete",
+    "how-roman-baths-were-heated",
+    "why-bridges-stand",
+    "how-angkor-managed-water"
+  ],
+  "sources": [
+    {
+      "title": "National Geographic: Quenching Rome's thirst",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/roman-aqueducts-engineering-innovation"
+    },
+    {
+      "title": "NOVA: Watering Ancient Rome",
+      "url": "https://www.pbs.org/wgbh/nova/article/roman-aqueducts"
+    },
+    {
+      "title": "Johannes Gutenberg University Mainz: Limestone layers in the Nîmes aqueduct",
+      "url": "https://www.eurekalert.org/news-releases/1144265"
+    },
+    {
+      "title": "Pont du Gard: History",
+      "url": "https://pontdugard.fr/en/discover/history"
+    },
+    {
+      "title": "National Geographic Education: Roman Aqueducts",
+      "url": "https://education.nationalgeographic.org/resource/roman-aqueducts/"
+    },
+    {
+      "title": "Wikipedia: Roman aqueduct",
+      "url": "https://en.wikipedia.org/wiki/Roman_aqueduct"
+    },
+    {
+      "title": "Wikipedia: Pont du Gard",
+      "url": "https://en.wikipedia.org/wiki/Pont_du_Gard"
+    }
+  ]
+}
