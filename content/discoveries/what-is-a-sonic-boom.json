@@ -1,0 +1,187 @@
+{
+  "slug": "what-is-a-sonic-boom",
+  "category": "science",
+  "color": "ember",
+  "icon": "💥",
+  "title": {
+    "en": "What Is a Sonic Boom?",
+    "vi": "Tiếng nổ siêu thanh là gì?"
+  },
+  "hook": {
+    "en": "A plane that outruns its own noise drags a long boom behind it!",
+    "vi": "Máy bay bay nhanh hơn cả tiếng ồn của mình sẽ kéo theo một tiếng nổ dài!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two supersonic jets seen from above with their real shock waves, which a computer has colored orange and black",
+      "vi": "Hai máy bay siêu thanh nhìn từ trên xuống cùng sóng xung kích thật của chúng, được máy tính tô màu cam và đen"
+    },
+    "credit": "NASA/JT Heineck",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/ACD21-0016-003_F4_P4_4-15_12Hprint"
+  },
+  "guess": {
+    "question": {
+      "en": "A plane flies toward you faster than sound. What do you hear before it has passed?",
+      "vi": "Một máy bay bay về phía bạn nhanh hơn âm thanh. Trước khi nó bay qua, bạn nghe thấy gì?"
+    },
+    "choices": [
+      {
+        "en": "A very loud roar",
+        "vi": "Tiếng gầm rất to"
+      },
+      {
+        "en": "Nothing from the plane",
+        "vi": "Không nghe thấy gì từ nó"
+      },
+      {
+        "en": "A high, thin whistle",
+        "vi": "Tiếng rít cao và mảnh"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The plane is faster than its own noise! First it flies by in silence, and then comes the boom.",
+      "vi": "Máy bay nhanh hơn cả tiếng ồn của chính nó! Nó lặng lẽ bay qua trước, rồi tiếng nổ mới tới."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sound travels through the air in waves, a bit like ripples on a pond. It is very fast. But some planes are even faster!\n\nA slow plane sends its sound ahead, so you can hear it coming. A very fast plane catches up with its own sound. The waves cannot get out of the way. They pile up into one strong wave.\n\nWhen that wave reaches you, you hear it all at once. BOOM! It sounds like thunder.\n\nBut the plane has already flown past!",
+      "explorer": "On a mild day, sound covers about 343 meters every second. A plane that is faster than that is called supersonic.\n\nThink of a boat on a lake. It pushes up a wave that spreads behind it in the shape of a V. A supersonic plane does the same in the air. Its sound waves are squeezed together into a shock wave, which trails behind it like a giant cone.\n\nMany people think the boom happens once, when the plane \"breaks\" the sound barrier. In fact the plane drags the cone along for as long as it flies faster than sound. Each person hears the boom when the cone sweeps over them. A minute later, people far away hear it too.\n\nThe first pilot to fly faster than sound was Chuck Yeager, in 1947. He had two broken ribs and kept them secret from his bosses!",
+      "adult": "A sonic boom is not the noise of an engine. It is the air itself, suddenly pushed together. In front of an ordinary plane, pressure waves run ahead, and the air has time to make way. At supersonic speed there is no warning. The air has to move aside in an instant, and a shock wave forms.\n\nOften you can hear two bangs shortly after each other. One comes from the nose, where the pressure jumps up, and one from the tail, where it jumps back to normal.\n\nThe boom sweeps across the land under the plane's path like a carpet being unrolled. Usually it only gives people a fright, but strong booms can break windows. For this reason the United States banned civil supersonic flights over land in 1973. Concorde, which flew at about twice the speed of sound, was mostly used across the Atlantic.\n\nNASA wants to show that it can be done more quietly. Its test plane X-59 is very long and thin, so that the many small shock waves from nose, wings and tail do not join up into a big one. People on the ground should hear only a soft thump. In June 2026 the plane flew faster than sound for the first time. Whether the thump is really so quiet must be shown by later flights. Meanwhile, US officials have proposed replacing the old ban with a limit on noise.",
+      "deep_dive": "The shape of the shock wave follows from simple geometry. While sound from one point spreads out by one meter, a plane at Mach 2, twice the speed of sound, moves on by two. Draw many such circles along its path, and they all touch the same slanting line. The angle between this line and the path has a sine of one divided by the Mach number. At Mach 2 that makes 30 degrees. The faster the plane, the slimmer the cone.\n\nThis also tells you how late the boom arrives. If a plane passes overhead at 16 kilometers and Mach 2, it is already nearly 28 kilometers further on when you hear it. This is only a rough figure, because sound is slower in the cold air high up, which bends the waves.\n\nThe speed of sound was once feared as a wall in the sky. Near it, drag rises steeply and controls can stop responding. On October 14, 1947, Chuck Yeager flew the rocket plane Bell X-1 to Mach 1.06. Two nights earlier he had fallen from a horse and broken two ribs. He could not close the hatch with his sore arm, so a friend sawed off a piece of broom handle for him to use as a lever. The flight was not announced for almost eight months.\n\nYet people had made things faster than sound long before. The crack of a whip is a small sonic boom. A ripple runs along the whip and speeds up toward the thin end, until it is faster than sound.\n\nCould dinosaurs do it too? Researchers once proposed that some long-necked giants cracked their tails like whips. A computer model from 2022 speaks against it. The tails could swing, but probably never that fast."
+    },
+    "vi": {
+      "kids": "Âm thanh truyền trong không khí thành từng đợt sóng, hơi giống gợn nước trên mặt ao. Nó rất nhanh. Nhưng có những máy bay còn nhanh hơn!\n\nMáy bay chậm thì tiếng của nó đi trước, nên bạn nghe được nó đang tới. Máy bay cực nhanh thì đuổi kịp chính tiếng ồn của mình. Các sóng âm không kịp tránh ra. Chúng dồn lại thành một đợt sóng thật mạnh.\n\nKhi đợt sóng ấy đến chỗ bạn, bạn nghe thấy tất cả cùng một lúc. ĐÙNG! Nghe như tiếng sấm.\n\nNhưng máy bay thì đã bay qua mất rồi!",
+      "explorer": "Vào một ngày mát mẻ, âm thanh đi được khoảng 343 mét mỗi giây. Máy bay nào nhanh hơn thế thì gọi là máy bay siêu thanh.\n\nHãy nghĩ đến một chiếc thuyền trên hồ. Nó đẩy nước dâng thành sóng, tỏa ra phía sau theo hình chữ V. Máy bay siêu thanh cũng làm như vậy với không khí. Các sóng âm bị ép sát vào nhau thành một sóng xung kích, kéo dài phía sau máy bay như một chiếc nón khổng lồ.\n\nNhiều người nghĩ tiếng nổ chỉ xảy ra một lần, lúc máy bay \"phá vỡ\" bức tường âm thanh. Thật ra máy bay kéo theo chiếc nón ấy suốt thời gian nó bay nhanh hơn âm thanh. Mỗi người nghe tiếng nổ vào lúc chiếc nón quét qua chỗ mình. Một phút sau, người ở xa cũng nghe thấy.\n\nPhi công đầu tiên bay nhanh hơn âm thanh là Chuck Yeager, năm 1947. Hôm đó ông đang bị gãy hai xương sườn mà giấu cấp trên!",
+      "adult": "Tiếng nổ siêu thanh không phải là tiếng động cơ. Đó là chính không khí bị dồn ép đột ngột. Phía trước một máy bay thường, các sóng áp suất chạy trước, và không khí có đủ thời gian dạt ra. Ở tốc độ siêu thanh thì không có báo trước. Không khí phải dạt ra trong nháy mắt, và một sóng xung kích hình thành.\n\nNhiều khi ta nghe được hai tiếng nổ sát nhau. Một tiếng đến từ mũi máy bay, nơi áp suất tăng vọt, và một tiếng từ đuôi, nơi áp suất đột ngột trở lại bình thường.\n\nTiếng nổ quét qua vùng đất bên dưới đường bay như một tấm thảm được trải ra. Thường nó chỉ làm người ta giật mình, nhưng những tiếng nổ mạnh có thể làm vỡ kính cửa sổ. Vì thế, năm 1973, Mỹ cấm các chuyến bay dân dụng siêu thanh trên đất liền. Máy bay Concorde, bay nhanh gấp khoảng hai lần âm thanh, chủ yếu được dùng cho các chuyến vượt Đại Tây Dương.\n\nNASA muốn chứng minh rằng có thể bay êm hơn. Máy bay thử nghiệm X-59 của họ rất dài và mảnh, để nhiều sóng xung kích nhỏ từ mũi, cánh và đuôi không nhập lại thành một sóng lớn. Người trên mặt đất sẽ chỉ nghe thấy một tiếng \"thụp\" nhẹ. Tháng 6 năm 2026, chiếc máy bay này lần đầu tiên bay nhanh hơn âm thanh. Tiếng \"thụp\" ấy có thật sự êm như vậy không thì phải chờ các chuyến bay sau trả lời. Trong lúc đó, cơ quan chức năng của Mỹ đã đề xuất thay lệnh cấm cũ bằng một giới hạn về tiếng ồn.",
+      "deep_dive": "Hình dạng của sóng xung kích suy ra được từ hình học đơn giản. Trong lúc âm thanh từ một điểm lan ra một mét, máy bay ở Mach 2, tức là nhanh gấp hai lần âm thanh, đã đi được hai mét. Hãy vẽ nhiều vòng tròn như thế dọc đường bay, ta sẽ thấy tất cả đều tiếp xúc với cùng một đường xiên. Góc giữa đường xiên này và đường bay có sin bằng một chia cho số Mach. Ở Mach 2, góc đó là 30 độ. Máy bay càng nhanh thì chiếc nón càng thon.\n\nNhờ vậy ta cũng tính được tiếng nổ đến muộn bao nhiêu. Nếu máy bay bay qua đầu bạn ở độ cao 16 kilômét với tốc độ Mach 2, thì khi bạn nghe thấy tiếng nổ, nó đã bay xa thêm gần 28 kilômét. Đây chỉ là con số gần đúng, vì trên cao trời lạnh, âm thanh đi chậm hơn và làm sóng bị uốn cong.\n\nTốc độ âm thanh từng bị xem là một bức tường đáng sợ trên bầu trời. Ở gần tốc độ này, lực cản tăng vọt và bộ phận điều khiển có thể mất tác dụng. Ngày 14 tháng 10 năm 1947, Chuck Yeager lái chiếc máy bay tên lửa Bell X-1 đạt Mach 1,06. Hai đêm trước đó, ông ngã ngựa và gãy hai xương sườn. Tay đau nên ông không đóng nổi cửa buồng lái, thế là một người bạn cưa cho ông một mẩu cán chổi để làm đòn bẩy. Gần tám tháng sau, chuyến bay mới được công bố.\n\nThế nhưng từ rất lâu trước đó, con người đã tạo ra những thứ nhanh hơn âm thanh. Tiếng roi quất đen đét chính là một tiếng nổ siêu thanh nhỏ. Một gợn sóng chạy dọc chiếc roi, càng về phía đầu mảnh càng nhanh, cho đến khi vượt tốc độ âm thanh.\n\nKhủng long có làm được như vậy không? Từng có nhà nghiên cứu cho rằng một số loài khổng lồ cổ dài quất đuôi như quất roi. Một mô hình máy tính năm 2022 lại cho kết quả ngược lại. Đuôi của chúng có thể vung, nhưng có lẽ chẳng bao giờ nhanh đến thế."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first pilot to fly faster than sound closed his plane's hatch with a piece of broom handle. He had two broken ribs!",
+    "vi": "Phi công đầu tiên bay nhanh hơn âm thanh đã đóng cửa buồng lái bằng một mẩu cán chổi. Lúc đó ông đang gãy hai xương sườn!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sound wave",
+        "vi": "sóng âm"
+      },
+      "meaning": {
+        "en": "A push that travels through the air and that we can hear.",
+        "vi": "Rung động truyền đi trong không khí mà tai ta nghe được."
+      }
+    },
+    {
+      "term": {
+        "en": "supersonic",
+        "vi": "siêu thanh"
+      },
+      "meaning": {
+        "en": "Faster than sound.",
+        "vi": "Nhanh hơn âm thanh."
+      }
+    },
+    {
+      "term": {
+        "en": "shock wave",
+        "vi": "sóng xung kích"
+      },
+      "meaning": {
+        "en": "A very strong, sudden wave in the air.",
+        "vi": "Đợt sóng rất mạnh và đột ngột trong không khí."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a sonic boom sound like?",
+        "vi": "Tiếng nổ siêu thanh nghe giống gì?"
+      },
+      "choices": [
+        {
+          "en": "Birdsong",
+          "vi": "Tiếng chim hót"
+        },
+        {
+          "en": "Falling rain",
+          "vi": "Tiếng mưa rơi"
+        },
+        {
+          "en": "Thunder",
+          "vi": "Tiếng sấm"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Many sound waves arrive at the same moment as one strong wave.",
+        "vi": "Nhiều sóng âm đến cùng một lúc thành một đợt sóng mạnh."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the first supersonic pilot use to close the hatch?",
+        "vi": "Phi công siêu thanh đầu tiên dùng gì để đóng cửa buồng lái?"
+      },
+      "choices": [
+        {
+          "en": "A piece of broom handle",
+          "vi": "Một mẩu cán chổi"
+        },
+        {
+          "en": "A long silver spoon",
+          "vi": "Một chiếc thìa bạc dài"
+        },
+        {
+          "en": "His own left shoe",
+          "vi": "Chiếc giày bên trái của mình"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "His broken ribs hurt, so a friend made him this simple lever.",
+        "vi": "Xương sườn gãy làm ông đau, nên một người bạn làm cho ông chiếc đòn bẩy đơn giản này."
+      }
+    }
+  ],
+  "related": [
+    "how-jet-engines-work",
+    "how-music-makes-sound",
+    "how-lightning-forms",
+    "how-airplanes-stay-up"
+  ],
+  "sources": [
+    {
+      "title": "NASA: X-59 first supersonic flight",
+      "url": "https://www.nasa.gov/aeronautics/x-59-first-supersonic-flight/"
+    },
+    {
+      "title": "Smithsonian National Air and Space Museum: Bell X-1",
+      "url": "https://airandspace.si.edu/collection-objects/bell-x-1-glamorous-glennis/nasm_A19510007000"
+    },
+    {
+      "title": "Federal Aviation Administration: Supersonic flight",
+      "url": "https://www.faa.gov/supersonic"
+    },
+    {
+      "title": "Wikipedia: Sonic boom",
+      "url": "https://en.wikipedia.org/wiki/Sonic_boom"
+    },
+    {
+      "title": "Wikipedia: Chuck Yeager",
+      "url": "https://en.wikipedia.org/wiki/Chuck_Yeager"
+    },
+    {
+      "title": "Wikipedia: Whip",
+      "url": "https://en.wikipedia.org/wiki/Whip"
+    },
+    {
+      "title": "Wikipedia: Lockheed Martin X-59 Quesst",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_X-59_Quesst"
+    }
+  ]
+}
