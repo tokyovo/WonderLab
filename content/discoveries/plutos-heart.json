@@ -1,0 +1,175 @@
+{
+  "slug": "plutos-heart",
+  "category": "space",
+  "color": "berry",
+  "icon": "💗",
+  "title": {
+    "en": "Pluto's Heart",
+    "vi": "Trái tim của Sao Diêm Vương"
+  },
+  "hook": {
+    "en": "Little Pluto wears a giant heart, and in a way it even beats.",
+    "vi": "Sao Diêm Vương bé nhỏ mang một trái tim khổng lồ, và nó còn biết đập theo cách riêng."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Pluto in strengthened colors, with dark red land on the left and a big smooth pale area shaped like part of a heart",
+      "vi": "Sao Diêm Vương với màu sắc được làm đậm hơn, bên trái là vùng đất đỏ sẫm, bên phải là vùng nhạt màu, phẳng và rộng như một phần trái tim"
+    },
+    "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA19952"
+  },
+  "guess": {
+    "question": {
+      "en": "The bright left half of Pluto's heart is a huge field of ice. What is it that has frozen there?",
+      "vi": "Nửa trái sáng màu của trái tim Sao Diêm Vương là một cánh đồng băng mênh mông. Thứ gì đã đóng băng ở đó?"
+    },
+    "choices": [
+      {
+        "en": "Mostly water, like in your freezer",
+        "vi": "Chủ yếu là nước, như trong tủ lạnh"
+      },
+      {
+        "en": "Mostly nitrogen, a gas in our air",
+        "vi": "Chủ yếu là nitơ, chất khí có trong không khí"
+      },
+      {
+        "en": "Mostly milk from the Milky Way",
+        "vi": "Chủ yếu là sữa từ dải Ngân Hà"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Nitrogen makes up most of the air you breathe. On Pluto it is so cold that this gas freezes solid!",
+      "vi": "Nitơ chiếm phần lớn không khí bạn thở. Trên Sao Diêm Vương lạnh đến mức chất khí này đóng băng cứng!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Pluto is a small, icy world far from the Sun. In 2015 a spacecraft flew past and took pictures. Surprise! There was a giant heart on Pluto.\n\nThe left half of the heart is a wide, smooth field of ice. It is not water ice. It is frozen nitrogen, a gas that is in our air.\n\nBy day the Sun warms the ice a little, and some of it turns into gas. At night the gas freezes again. Day, night, day, night: it is almost like a heartbeat!",
+      "explorer": "Before the spacecraft New Horizons arrived, many people expected Pluto to be flat and dull. Instead they saw mountains of water ice, red plains and the bright heart. It was named Tombaugh Regio, after Clyde Tombaugh, who discovered Pluto in 1930.\n\nThe left half is a deep bowl, more than 1,000 kilometers wide. Its floor lies about 3 kilometers lower than the land around it. It is filled with frozen nitrogen, and no craters could be seen there. That means the surface is young.\n\nWhy? The ice is slowly moving! Warmer ice rises from below, spreads out, cools and sinks again, like very thick soup in a pot. That keeps smoothing the surface.\n\nThe heart also makes wind. When the ice turns to gas and back again, it pushes Pluto's thin air along.",
+      "adult": "How do you get a heart? Most scientists think it began with a crash. Researchers in Bern and Arizona tried out many crashes on a computer. The best match was a world about 700 kilometers wide that struck Pluto slowly and at a slant. That would explain why the bowl is long and shaped like a teardrop. Later, nitrogen collected in it, because it was the lowest place around.\n\nThis frozen gas now rules the weather. Pluto's air is about 100,000 times thinner than ours and consists mostly of nitrogen. By day a thin layer of the ice becomes gas, and at night it freezes again. The steady coming and going drives winds. According to a computer model from 2020, most of the time they blow against the direction in which Pluto turns. Such a thing is known from hardly any other place in the solar system.\n\nThe wind may even paint the land. West of the heart there are dark streaks and dark plains, perhaps because the wind carries warmth and bits of haze there.\n\nSo the heart is more than a pretty shape. The lead author of that study compared its importance for Pluto's climate to that of the oceans for ours.",
+      "deep_dive": "The western half of the heart is called Sputnik Planitia. Its surface is divided into cells about 30 kilometers across. In the middle of each one, soft nitrogen ice wells up by a few centimeters a year, and at the edges it sinks. The ice is probably 3 to 4 kilometers thick. Hills of water ice drift along on it, because water ice is lighter than nitrogen ice. They gather at the edges of the cells like driftwood.\n\nOne riddle is the position. The basin lies close to the equator, almost exactly opposite Pluto's big moon Charon. The chance of that happening by accident has been put at less than 5 percent. A hole in the ground has too little mass, so over time it should wander toward a pole. Something heavy must be hidden below that made the whole world roll until the basin ended up where it is.\n\nThere are two main ideas. In the first, the crash made the ice crust thin, and water from a buried ocean pushed up underneath. Water is denser than ice, so this adds mass. For the ocean to be liquid still, something would have to keep it warm, maybe a layer of ice with gas trapped in it.\n\nIn the second, from 2024, there is no ocean, or only a thin one. The rocky core of the body that struck Pluto did not sink to the middle. It stayed as a flat heap on top of Pluto's own core, and that is the extra weight.\n\nNew Horizons only flew past, so neither idea has been proved. A spacecraft in orbit could measure Pluto's gravity precisely and tell them apart. Until then, nobody knows for sure what lies beneath the heart."
+    },
+    "vi": {
+      "kids": "Sao Diêm Vương là một thế giới băng giá nhỏ bé, ở rất xa Mặt Trời. Năm 2015, một tàu vũ trụ bay ngang và chụp ảnh. Bất ngờ chưa! Trên đó có một trái tim khổng lồ.\n\nNửa trái của trái tim là một cánh đồng băng rộng và phẳng. Nhưng đó không phải băng nước. Đó là nitơ đóng băng, một chất khí có trong không khí của ta.\n\nBan ngày, Mặt Trời sưởi băng ấm lên một chút, và một phần hóa thành khí. Ban đêm, khí lại đóng băng. Ngày, đêm, ngày, đêm: gần giống như nhịp tim vậy!",
+      "explorer": "Trước khi tàu New Horizons đến nơi, nhiều người tưởng Sao Diêm Vương chỉ phẳng lì và tẻ nhạt. Thế mà họ thấy những ngọn núi bằng băng nước, những đồng bằng màu đỏ và một trái tim sáng. Trái tim được đặt tên là Tombaugh Regio, theo tên Clyde Tombaugh, người phát hiện ra Sao Diêm Vương năm 1930.\n\nNửa trái là một lòng chảo sâu, rộng hơn 1.000 kilômét. Đáy của nó thấp hơn vùng đất xung quanh khoảng 3 kilômét. Nó chứa đầy nitơ đóng băng, và người ta không thấy hố va chạm nào ở đó. Điều đó có nghĩa là bề mặt còn trẻ.\n\nVì sao vậy? Vì băng đang từ từ chuyển động! Băng ấm hơn dâng lên từ bên dưới, lan ra, nguội đi rồi lại chìm xuống, như nồi súp thật đặc. Nhờ vậy bề mặt luôn được làm phẳng.\n\nTrái tim còn tạo ra gió. Khi băng hóa thành khí rồi lại đóng băng, nó đẩy lớp không khí mỏng của Sao Diêm Vương chuyển động.",
+      "adult": "Trái tim ấy từ đâu mà có? Phần lớn các nhà khoa học cho rằng mọi chuyện bắt đầu bằng một cú va chạm. Các nhà nghiên cứu ở Bern và Arizona đã thử nhiều kiểu va chạm trên máy tính. Khớp nhất là một thiên thể rộng khoảng 700 kilômét đâm vào Sao Diêm Vương với tốc độ chậm và theo hướng xiên. Điều đó giải thích vì sao lòng chảo dài và có hình giọt nước. Về sau, nitơ tích tụ ở đây vì đây là chỗ thấp nhất trong vùng.\n\nGiờ đây, chính lớp khí đóng băng này chi phối thời tiết. Không khí trên Sao Diêm Vương loãng hơn của ta khoảng 100.000 lần và chủ yếu là nitơ. Ban ngày, một lớp băng mỏng hóa thành khí, ban đêm lại đóng băng. Cứ đi rồi về đều đặn như vậy, nó tạo ra gió. Theo một mô hình máy tính năm 2020, phần lớn thời gian gió thổi ngược chiều tự quay của Sao Diêm Vương. Hầu như không nơi nào khác trong hệ Mặt Trời có chuyện như vậy.\n\nGió có lẽ còn vẽ lên mặt đất. Phía tây trái tim có những vệt sẫm và đồng bằng sẫm màu, có thể vì gió mang hơi ấm và các hạt sương mù tới đó.\n\nVậy nên trái tim không chỉ là một hình đẹp mắt. Tác giả chính của nghiên cứu ấy so sánh vai trò của nó đối với khí hậu Sao Diêm Vương như vai trò của đại dương đối với khí hậu của ta.",
+      "deep_dive": "Nửa phía tây của trái tim có tên là Sputnik Planitia. Bề mặt của nó chia thành nhiều ô rộng chừng 30 kilômét. Ở giữa mỗi ô, băng nitơ mềm dâng lên với tốc độ vài xentimét mỗi năm, còn ở rìa thì chìm xuống. Lớp băng có lẽ dày 3 đến 4 kilômét. Những quả đồi bằng băng nước trôi lững lờ trên đó, vì băng nước nhẹ hơn băng nitơ. Chúng dồn lại ở rìa các ô như gỗ trôi dạt.\n\nMột câu đố là vị trí. Lòng chảo nằm gần xích đạo, gần như đối diện chính xác với mặt trăng lớn Charon. Khả năng điều này xảy ra do tình cờ được ước tính là dưới 5 phần trăm. Một chỗ trũng thì thiếu khối lượng, nên theo thời gian nó lẽ ra phải dịch dần về phía cực. Hẳn bên dưới có thứ gì đó nặng đã làm cả thiên thể xoay đi, cho đến khi lòng chảo nằm ở chỗ hiện nay.\n\nCó hai ý kiến chính. Theo ý thứ nhất, cú va chạm làm lớp vỏ băng mỏng đi, và nước từ một đại dương ngầm dâng lên bên dưới. Nước đặc hơn băng nên khối lượng ở đó tăng thêm. Để đại dương ấy đến nay còn lỏng, phải có thứ gì giữ ấm cho nó, có thể là một lớp băng ngậm khí.\n\nTheo ý thứ hai, đưa ra năm 2024, không có đại dương nào, hoặc chỉ có một lớp mỏng. Lõi đá của thiên thể đâm vào Sao Diêm Vương đã không chìm vào giữa. Nó nằm lại thành một đống bẹt trên lõi của Sao Diêm Vương, và đó chính là phần nặng thêm.\n\nNew Horizons chỉ bay ngang qua, nên chưa ý kiến nào được chứng minh. Một tàu vũ trụ bay quanh Sao Diêm Vương có thể đo chính xác lực hấp dẫn và phân biệt được hai khả năng. Cho đến lúc đó, chưa ai biết chắc có gì nằm bên dưới trái tim."
+    }
+  },
+  "didYouKnow": {
+    "en": "On Pluto one day lasts as long as about six days on Earth. So its frozen heart beats very, very slowly!",
+    "vi": "Một ngày trên Sao Diêm Vương dài bằng khoảng sáu ngày trên Trái Đất. Vì thế trái tim băng của nó đập rất, rất chậm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "nitrogen",
+        "vi": "nitơ"
+      },
+      "meaning": {
+        "en": "The gas that makes up most of our air.",
+        "vi": "Chất khí chiếm phần lớn không khí của ta."
+      }
+    },
+    {
+      "term": {
+        "en": "spacecraft",
+        "vi": "tàu vũ trụ"
+      },
+      "meaning": {
+        "en": "A machine that travels through space.",
+        "vi": "Cỗ máy bay trong vũ trụ."
+      }
+    },
+    {
+      "term": {
+        "en": "dwarf planet",
+        "vi": "hành tinh lùn"
+      },
+      "meaning": {
+        "en": "A round world that goes around the Sun but is smaller than a planet and shares its path with others.",
+        "vi": "Thiên thể tròn quay quanh Mặt Trời, nhỏ hơn hành tinh và có nhiều thiên thể khác cùng ở trên đường đi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why can the heart be said to beat?",
+        "vi": "Vì sao có thể nói trái tim ấy biết đập?"
+      },
+      "choices": [
+        {
+          "en": "Ice turns to gas by day and freezes at night",
+          "vi": "Băng hóa khí ban ngày và đóng băng ban đêm"
+        },
+        {
+          "en": "Pluto is alive and has blood",
+          "vi": "Sao Diêm Vương là sinh vật sống và có máu"
+        },
+        {
+          "en": "Drums are playing there",
+          "vi": "Ở đó có tiếng trống"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The frozen nitrogen comes and goes with every day and night.",
+        "vi": "Nitơ đóng băng rồi hóa khí theo từng ngày và đêm."
+      }
+    },
+    {
+      "question": {
+        "en": "How did we first see the heart clearly?",
+        "vi": "Lần đầu tiên ta thấy rõ trái tim ấy bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "An astronaut walked on it",
+          "vi": "Một phi hành gia đi bộ trên đó"
+        },
+        {
+          "en": "Somebody drew it on a map",
+          "vi": "Có người vẽ nó lên bản đồ"
+        },
+        {
+          "en": "A spacecraft took pictures",
+          "vi": "Một tàu vũ trụ chụp ảnh"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "New Horizons flew past Pluto in 2015 and sent back pictures.",
+        "vi": "Tàu New Horizons bay ngang Sao Diêm Vương năm 2015 và gửi ảnh về."
+      }
+    }
+  ],
+  "related": [
+    "why-pluto-is-a-dwarf-planet",
+    "triton-backward-moon",
+    "ceres-dwarf-planet",
+    "haumea-egg-shaped-world"
+  ],
+  "sources": [
+    {
+      "title": "American Geophysical Union: Pluto's icy heart makes winds blow (2020)",
+      "url": "https://news.agu.org/press-release/plutos-icy-heart-makes-winds-blow/"
+    },
+    {
+      "title": "University of Bern: How Pluto got its heart (2024)",
+      "url": "https://mediarelations.unibe.ch/media_releases/2024/media_releases_2024/how_pluto_got_its_heart/index_eng.html"
+    },
+    {
+      "title": "NASA: Pluto Facts",
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    },
+    {
+      "title": "Wikipedia: Sputnik Planitia",
+      "url": "https://en.wikipedia.org/wiki/Sputnik_Planitia"
+    }
+  ]
+}
