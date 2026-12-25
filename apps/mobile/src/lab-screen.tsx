@@ -386,6 +386,7 @@ function HintButton({ label, calling, bare, done, onPress }: {
         Animated.timing(wave, { toValue: 0, duration: 500, easing: Easing.inOut(Easing.quad), useNativeDriver: NATIVE }),
         Animated.delay(500),
       ]),
+      { iterations: 3 },
     );
     loop.start();
     return () => {

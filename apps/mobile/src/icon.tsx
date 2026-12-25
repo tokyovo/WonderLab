@@ -47,7 +47,7 @@ export type IconName = keyof typeof LINES | keyof typeof SOLIDS;
 
 const isSolid = (name: IconName): name is keyof typeof SOLIDS => name in SOLIDS;
 
-export type IconTone = keyof Pick<Palette, "ink" | "muted" | "brand" | "accent" | "ok" | "bad" | "star" | "onBrand" | "sunInk">;
+export type IconTone = keyof Pick<Palette, "ink" | "muted" | "brand" | "accent" | "ok" | "bad" | "onBrand" | "sunInk">;
 
 // Screen readers skip it, so the control that holds it needs a label of its own.
 // `filled` shows that something is on, such as the star of a saved wonder.
@@ -70,36 +70,29 @@ export function Icon({ name, size = 24, tone = "ink", filled = false }: { name: 
 }
 
 const STARS = [0, 1, 2] as const;
-// Smaller than this, only the dark outline would be seen.
-const GOLD_FROM = 24;
+// Fuller than the icon, and it fills its box. In a small star the gold needs
+// the room, and the outline only has to keep it apart from a pale page.
+const STAR = "M12 2.3 15.4 8.3 22.1 9.6 17.4 14.7 18.2 21.5 12 18.6 5.8 21.5 6.6 14.7 1.9 9.6 8.6 8.3z";
+const STAR_EDGE = 1.7;
 
 // One star to win, in gold once it is won.
 export function GoldStar({ won, size }: { won: boolean; size: number }) {
   const { star, sun } = useApp().theme.palette;
   return (
     <Svg width={size} height={size} viewBox="0 0 24 24" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
-      <Path d={LINES.star} fill={won ? sun : "none"} stroke={star} strokeWidth={2.2} strokeLinejoin="round" />
+      <Path d={STAR} fill={won ? sun : "none"} stroke={star} strokeWidth={STAR_EDGE} strokeLinejoin="round" />
     </Svg>
   );
 }
 
 // Three stars in one drawing. A star not won yet is an outline, so the count
-// does not depend on color. Big stars are gold inside the same dark outline.
+// does not depend on color.
 export function StarRow({ stars, size }: { stars: number; size: number }) {
   const { star, sun } = useApp().theme.palette;
-  const won = size < GOLD_FROM ? star : sun;
   return (
     <Svg width={size * 3} height={size} viewBox="0 0 72 24" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
       {STARS.map((at) => (
-        <Path
-          key={at}
-          d={LINES.star}
-          transform={`translate(${at * 24} 0)`}
-          fill={at < stars ? won : "none"}
-          stroke={star}
-          strokeWidth={2.2}
-          strokeLinejoin="round"
-        />
+        <Path key={at} d={STAR} transform={`translate(${at * 24} 0)`} fill={at < stars ? sun : "none"} stroke={star} strokeWidth={STAR_EDGE} strokeLinejoin="round" />
       ))}
     </Svg>
   );

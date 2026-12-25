@@ -7,10 +7,12 @@ import { Animated, PanResponder, ScrollView, View, useWindowDimensions } from "r
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
+import { showsPicture } from "./guess-picture.ts";
+import { GoldStar, StarRow } from "./icon.tsx";
 import { Medal } from "./medal.tsx";
 import { LabScreen } from "./lab-screen.tsx";
 import { useNarration } from "./listen-bar.tsx";
-import { Bob, Confetti, PopIn, useReducedMotion } from "./motion.tsx";
+import { Confetti, Land, PopIn, useReducedMotion } from "./motion.tsx";
 import { FooterBar, FooterButton, Header, useTapGuard } from "./play-parts.tsx";
 import { advance, guessResult, missedOn, missionsOf, starsFor, type Attempt, type Choice } from "./player.ts";
 import { openWonder, starsOf } from "./progress.ts";
@@ -18,7 +20,7 @@ import { proveQuestions } from "./prove.ts";
 import { Question } from "./question.tsx";
 import { PAGE_WIDTH, SPACE, type World } from "./theme.ts";
 import { StoryStage, useStageAspect } from "./story-stage.tsx";
-import { BigButton, Button, Card, Emoji, Heading, Illustration, Stars, Title, Txt } from "./ui.tsx";
+import { BigButton, Button, Card, Emoji, Heading, Illustration, Title, Txt } from "./ui.tsx";
 import { useNextStep } from "./use-next-step.ts";
 import { WonderIcon, openArticle } from "./wonder-card.tsx";
 
@@ -178,9 +180,9 @@ function GuessStep({ wonder, world, guess, onPick }: { wonder: Wonder; world: Wo
   return (
     <View style={{ gap: SPACE.lg }}>
       <View style={{ alignItems: "center", gap: SPACE.sm }}>
-        <Bob>
-          <WonderIcon icon={wonder.icon} world={world} size={104} />
-        </Bob>
+        <PopIn>
+          {showsPicture(wonder.slug) ? <Medal slug={wonder.slug} size={104} edge={world.bright} /> : <WonderIcon icon={wonder.icon} world={world} size={104} />}
+        </PopIn>
         <Title size={18} style={{ color: world.deep, textAlign: "center" }}>
           {wonder.title[locale]}
         </Title>
@@ -375,7 +377,7 @@ function Reward({
       <Title size={22} role="header" style={{ color: world.deep, textAlign: "center" }}>
         {stars === 0 ? t.rewardNone : firstTime ? t.rewardTitle : t.rewardAgain}
       </Title>
-      <PopIn delay={150}>
+      <PopIn delay={100} from={0.3}>
         <Medal slug={wonder.slug} size={184} won={stars > 0} />
       </PopIn>
       {stars === 0 ? null : (
@@ -383,9 +385,7 @@ function Reward({
           <Heading size={32} center>
             {wonder.badge[locale]}
           </Heading>
-          <PopIn delay={350}>
-            <Stars stars={stars} size={40} />
-          </PopIn>
+          <LandingStars stars={stars} />
         </>
       )}
       <View testID="reward-guess" style={{ gap: SPACE.xs }}>
@@ -415,6 +415,27 @@ function Reward({
           onPress={() => openArticle(wonder.slug)}
         />
         <Button testID="reward-home" variant="quiet" icon="home" role="link" label={t.goHome} onPress={goHome} />
+      </View>
+    </View>
+  );
+}
+
+const REWARD_STAR = 40;
+const FIRST_STAR_MS = 550;
+const NEXT_STAR_MS = 190;
+
+// The empty places are there from the start, and the won stars land in them.
+function LandingStars({ stars }: { stars: number }) {
+  const { locale } = useApp();
+  return (
+    <View testID="reward-stars" accessible accessibilityLabel={fill(UI[locale].starsLabel, { n: stars })}>
+      <StarRow stars={0} size={REWARD_STAR} />
+      <View style={{ position: "absolute", flexDirection: "row" }}>
+        {Array.from({ length: stars }, (_, at) => (
+          <Land key={at} delay={FIRST_STAR_MS + at * NEXT_STAR_MS}>
+            <GoldStar won size={REWARD_STAR} />
+          </Land>
+        ))}
       </View>
     </View>
   );
