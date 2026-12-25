@@ -1,0 +1,182 @@
+{
+  "slug": "how-camels-survive-the-desert",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🐪",
+  "title": {
+    "en": "How Camels Survive the Desert",
+    "vi": "Lạc đà sống trên sa mạc ra sao?"
+  },
+  "hook": {
+    "en": "The hump holds no water. And camels may owe it to the freezing far north.",
+    "vi": "Bướu không chứa nước. Và có thể lạc đà có bướu nhờ vùng cực bắc giá lạnh."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two one-humped camels nibbling small plants on a wide, sandy plain",
+      "vi": "Hai con lạc đà một bướu gặm cây cỏ nhỏ trên đồng cát mênh mông"
+    },
+    "credit": "Manuel Schwarz",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/111501438"
+  },
+  "guess": {
+    "question": {
+      "en": "What is inside a camel's hump?",
+      "vi": "Bên trong bướu lạc đà có gì?"
+    },
+    "choices": [
+      {
+        "en": "Fat",
+        "vi": "Mỡ"
+      },
+      {
+        "en": "Water",
+        "vi": "Nước"
+      },
+      {
+        "en": "Bones",
+        "vi": "Xương"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The hump is a lunch box. When food is short, the camel lives on the fat, and the hump droops.",
+      "vi": "Bướu giống như hộp cơm dự trữ. Khi thiếu ăn, lạc đà sống nhờ mỡ, và chiếc bướu xẹp xuống."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The desert is hot and dry. A camel does not mind! It can walk for a week or more without a drink.\n\nIs there water in its hump? No! The hump is full of fat. That is the camel's lunch box for hungry days.\n\nWhen the camel finds water at last, it drinks and drinks. More than 100 big bottles in one go!\n\nSand in the air? The camel just closes its nose. Two rows of long lashes keep its eyes safe.",
+      "explorer": "Many people believe that camels carry water in their humps. In fact, the hump is made of fat, up to 36 kilograms of it. When there is little to eat, the camel uses it up, and the hump leans over like an empty bag.\n\nSo how does it manage without water? By wasting almost none! At dawn, a camel's body can be as cool as 34 degrees Celsius. During the day it warms up to about 41 degrees. We would have a high fever, but the camel stays calm and hardly sweats.\n\nAt night, its nose takes water back out of the air it breathes out.\n\nAnd when it finally reaches a well, it can drink around 100 liters in ten minutes.\n\nHere is a surprise: camels do not come from the desert. Their ancestors lived in North America, and some even in the snowy Arctic!",
+      "adult": "A camel does not carry a secret water tank. It simply handles water more carefully than almost any other large animal.\n\nIts hump contains fat. This is an energy store for lean times, and it shrinks when the animal has to live on it. When fat is burned, some water does form. But in dry air the camel loses more by breathing in the oxygen it needs for this. As a source of water, the hump is a bad deal.\n\nThe real tricks are elsewhere. A thirsty camel lets its temperature climb during the day instead of sweating, and gives off the heat in the cool night. Its thick coat keeps the sun's heat out. A shorn camel has to sweat about 50 percent more. And at night, the nose cools the breath so much that part of the moisture stays behind.\n\nEven so, the animal dries out in the end. Most mammals die when they have lost about 15 percent of their water. Dromedaries survive more than 30 percent. Afterward they can drink enormous amounts quickly. Their red blood cells, which are oval and not round, swell without bursting.\n\nHow long a camel can last depends on heat, work and food. In winter, juicy plants may give it nearly all the water it needs.",
+      "deep_dive": "In the Canadian High Arctic, on Ellesmere Island, researchers collected about 30 small splinters of a leg bone. Protein preserved in them gave the answer in 2013: they had belonged to a camel. The animal lived there more than three million years ago, and its shin was almost 30 percent longer than that of a camel today.\n\nThe Arctic was warmer then than now, and forest grew there. Even so, winters were long and freezing, with about six months of darkness. The discoverers suggested that some famous desert features may have been useful there first. Wide, flat feet do not sink into sand, but they do not sink into snow either. And a store of fat helps an animal through half a year of poor food. This is an idea and not proof, since a piece of leg bone cannot show whether there was a hump. What is well established is that camels arose in North America and reached Asia over a land bridge.\n\nHow well their bodies suit dry country was measured in the last century. In experiments, the temperature of thirsty camels swung by up to seven degrees between night and day. Every degree of warming that an animal allows itself saves the water that it would have needed for cooling. For an animal weighing several hundred kilograms, that adds up to liters.\n\nThe nose is no less clever. When a camel breathes in cool night air, the passages inside its nose cool down. The warm breath then flows out over these cool surfaces, and water settles there. The dry lining even draws moisture out of the air. Together, this can save about 60 percent of the water that would otherwise be lost with the breath.\n\nNone of this makes a camel invulnerable. After almost three weeks without water it loses weight and appetite, and its blood shows signs of stress. It is not free of thirst. It is just very good at putting it off."
+    },
+    "vi": {
+      "kids": "Sa mạc vừa nóng vừa khô. Lạc đà chẳng ngại! Nó có thể đi cả tuần hoặc lâu hơn mà không uống ngụm nước nào.\n\nTrong bướu có nước à? Không đâu! Bướu chứa đầy mỡ. Đó là hộp cơm dự trữ cho những ngày đói.\n\nKhi tìm được nước, lạc đà uống ừng ực mãi không thôi. Một lần có thể hết hơn 100 chai nước to!\n\nGió cuốn cát bay mù mịt ư? Lạc đà chỉ cần khép mũi lại. Hai hàng lông mi dài che chở cho đôi mắt.",
+      "explorer": "Nhiều người tin rằng lạc đà chở nước trong bướu. Thật ra bướu là mỡ, có khi tới 36 kilôgam. Lúc thiếu thức ăn, lạc đà dùng dần chỗ mỡ ấy, và chiếc bướu ngả sang một bên như cái túi rỗng.\n\nVậy làm sao nó sống được khi không có nước? Nhờ gần như không lãng phí giọt nào! Lúc rạng sáng, thân nhiệt lạc đà có thể chỉ 34 độ C. Ban ngày, nó nóng dần lên khoảng 41 độ. Chúng ta mà như vậy là sốt cao rồi, còn lạc đà vẫn bình thản và hầu như không đổ mồ hôi.\n\nBan đêm, chiếc mũi còn giữ lại nước từ hơi thở ra.\n\nVà khi cuối cùng cũng đến được giếng nước, nó có thể uống khoảng 100 lít trong mười phút.\n\nCòn đây là điều bất ngờ: lạc đà không có gốc gác ở sa mạc. Tổ tiên của chúng sống ở Bắc Mỹ, có loài còn ở tận vùng Bắc Cực phủ tuyết!",
+      "adult": "Lạc đà không mang theo bể nước bí mật nào cả. Nó chỉ dùng nước dè sẻn hơn gần như mọi loài thú lớn khác.\n\nBướu của nó chứa mỡ. Đó là kho năng lượng cho những lúc thiếu thốn, và nó nhỏ dần khi con vật phải sống nhờ vào đó. Khi mỡ bị đốt thì đúng là có sinh ra nước. Nhưng trong không khí khô, để hít đủ oxy cho việc ấy, lạc đà lại mất nhiều nước hơn. Coi bướu là nguồn nước thì lỗ vốn.\n\nBí quyết thật sự nằm ở chỗ khác. Khi khát, lạc đà để thân nhiệt tăng dần trong ngày thay vì đổ mồ hôi, rồi tỏa nhiệt ra vào ban đêm mát mẻ. Bộ lông dày ngăn cái nóng của mặt trời. Lạc đà bị xén lông phải đổ mồ hôi nhiều hơn khoảng 50 phần trăm. Và ban đêm, chiếc mũi làm hơi thở nguội đi đến mức một phần hơi ẩm được giữ lại.\n\nDù vậy, rốt cuộc cơ thể vẫn khô dần. Phần lớn loài thú sẽ chết khi mất khoảng 15 phần trăm lượng nước. Lạc đà một bướu chịu được mức hơn 30 phần trăm. Sau đó, nó có thể uống một lượng khổng lồ trong thời gian ngắn. Hồng cầu của nó có hình bầu dục chứ không tròn, phồng lên mà không vỡ.\n\nLạc đà cầm cự được bao lâu còn tùy vào cái nóng, công việc và thức ăn. Mùa đông, cây cỏ mọng nước có thể cung cấp gần đủ lượng nước nó cần.",
+      "deep_dive": "Trên đảo Ellesmere thuộc vùng Bắc Cực của Canada, các nhà nghiên cứu nhặt được khoảng 30 mảnh vụn của một chiếc xương chân. Năm 2013, chất đạm còn lưu lại bên trong đã cho câu trả lời: đó là xương lạc đà. Con vật sống ở đó hơn ba triệu năm trước, và xương ống chân của nó dài hơn lạc đà ngày nay gần 30 phần trăm.\n\nBắc Cực thời ấy ấm hơn bây giờ và có rừng. Dẫu vậy, mùa đông vẫn dài và buốt giá, với khoảng sáu tháng chìm trong bóng tối. Nhóm phát hiện cho rằng một số đặc điểm nổi tiếng của loài vật sa mạc này có thể đã hữu ích từ hồi ở đó. Bàn chân to bè không lún trong cát, mà cũng không lún trong tuyết. Và kho mỡ giúp con vật vượt qua nửa năm khan hiếm thức ăn. Đây là một ý tưởng chứ không phải bằng chứng, vì một mẩu xương chân không cho biết con vật có bướu hay không. Điều đã được xác lập vững chắc là lạc đà ra đời ở Bắc Mỹ rồi sang châu Á qua một cầu đất liền.\n\nCơ thể lạc đà hợp với xứ khô đến mức nào thì đã được đo đạc từ thế kỷ trước. Trong các thí nghiệm, thân nhiệt của lạc đà khát nước chênh nhau tới bảy độ giữa đêm và ngày. Mỗi độ nóng lên mà con vật chấp nhận là một lần tiết kiệm được phần nước đáng lẽ phải dùng để làm mát. Với con vật nặng vài trăm kilôgam, con số cộng lại lên đến nhiều lít.\n\nChiếc mũi cũng tài tình không kém. Khi lạc đà hít vào không khí mát ban đêm, những đường dẫn khí trong mũi nguội đi. Sau đó hơi thở ấm đi ra qua các bề mặt mát ấy, và nước đọng lại. Lớp niêm mạc khô thậm chí còn hút thêm hơi ẩm từ không khí. Gộp lại, cách này có thể tiết kiệm khoảng 60 phần trăm lượng nước vốn sẽ mất theo hơi thở.\n\nTất cả những điều đó không khiến lạc đà trở nên bất khả chiến bại. Sau gần ba tuần thiếu nước, nó sụt cân, chán ăn, và máu có dấu hiệu căng thẳng. Không phải nó không biết khát. Nó chỉ rất giỏi trì hoãn cơn khát mà thôi."
+    }
+  },
+  "didYouKnow": {
+    "en": "A camel can close its nose! That way, no sand blows in during a storm.",
+    "vi": "Lạc đà biết khép mũi lại! Nhờ vậy, cát không bay vào khi có bão."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hump",
+        "vi": "bướu"
+      },
+      "meaning": {
+        "en": "The big bump on a camel's back.",
+        "vi": "Khối nhô cao trên lưng lạc đà."
+      }
+    },
+    {
+      "term": {
+        "en": "desert",
+        "vi": "sa mạc"
+      },
+      "meaning": {
+        "en": "A place where it hardly ever rains.",
+        "vi": "Nơi hầu như không có mưa."
+      }
+    },
+    {
+      "term": {
+        "en": "fat",
+        "vi": "mỡ"
+      },
+      "meaning": {
+        "en": "Food that the body saves for later.",
+        "vi": "Phần dự trữ mà cơ thể để dành."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a camel do when sand blows around?",
+        "vi": "Lạc đà làm gì khi cát bay mù mịt?"
+      },
+      "choices": [
+        {
+          "en": "It digs a deep hole",
+          "vi": "Đào một cái hố sâu"
+        },
+        {
+          "en": "It closes its nose",
+          "vi": "Khép mũi lại"
+        },
+        {
+          "en": "It climbs up a tree",
+          "vi": "Trèo lên cây"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It shuts its nose, and its long lashes protect its eyes.",
+        "vi": "Nó khép mũi lại, còn lông mi dài che chở cho mắt."
+      }
+    },
+    {
+      "question": {
+        "en": "How long can a camel walk without a drink?",
+        "vi": "Lạc đà có thể đi bao lâu mà không uống nước?"
+      },
+      "choices": [
+        {
+          "en": "About ten minutes",
+          "vi": "Khoảng mười phút"
+        },
+        {
+          "en": "Just one morning",
+          "vi": "Chỉ một buổi sáng"
+        },
+        {
+          "en": "A week or more",
+          "vi": "Một tuần hoặc hơn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "How long exactly depends on the heat and on what it eats.",
+        "vi": "Lâu đến đâu còn tùy trời nóng thế nào và nó ăn gì."
+      }
+    }
+  ],
+  "related": [
+    "why-polar-bears-have-black-skin",
+    "how-deserts-form",
+    "why-elephants-have-trunks"
+  ],
+  "sources": [
+    {
+      "title": "San Diego Zoo: Camel",
+      "url": "https://animals.sandiegozoo.org/animals/camel"
+    },
+    {
+      "title": "National Geographic: Arabian camel",
+      "url": "https://www.nationalgeographic.com/animals/mammals/facts/arabian-camel"
+    },
+    {
+      "title": "Animal Diversity Web, University of Michigan: Camelus dromedarius",
+      "url": "https://animaldiversity.org/accounts/Camelus_dromedarius/"
+    },
+    {
+      "title": "Mid-Pliocene deposits in the High Arctic and camel evolution (2013)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3615376/"
+    },
+    {
+      "title": "Desaturation of exhaled air in camels (1981)",
+      "url": "https://doi.org/10.1098/rspb.1981.0009"
+    },
+    {
+      "title": "Wikipedia: Camel",
+      "url": "https://en.wikipedia.org/wiki/Camel"
+    }
+  ]
+}
