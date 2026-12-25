@@ -4,6 +4,7 @@ import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
 import { askForReminders, canRemind, remindersAllowed } from "./reminder-phone.ts";
 import { reminderStatus, type ReminderAnswer } from "./reminder.ts";
+import { SwitchRow } from "./switch-row.tsx";
 import { SPACE } from "./theme.ts";
 import { Button, Card, Heading, Txt } from "./ui.tsx";
 
@@ -39,18 +40,17 @@ export function ReminderCard() {
     <Card testID="settings-reminder">
       <Heading>{t.reminder}</Heading>
       <Txt tone="muted">{t.reminderAbout}</Txt>
-      <Button
+      <SwitchRow
         testID="settings-reminder-toggle"
-        role="switch"
-        active={on}
+        on={on}
         label={on ? t.reminderOn : t.reminderOff}
-        accessibilityLabel={t.reminder}
-        onPress={() => void toggle()}
+        spoken={t.reminder}
+        onChange={() => void toggle()}
       />
       {status === "refused" || status === "blocked" ? (
         <View testID={`settings-reminder-${status}`} accessibilityLiveRegion="polite" style={{ gap: SPACE.sm }}>
           <Txt>{status === "refused" ? t.reminderRefused : t.reminderBlocked}</Txt>
-          {status === "blocked" ? <Button testID="settings-reminder-open" label={t.reminderSettings} onPress={openSettings} /> : null}
+          {status === "blocked" ? <Button testID="settings-reminder-open" icon="phone" label={t.reminderSettings} onPress={openSettings} /> : null}
         </View>
       ) : null}
     </Card>

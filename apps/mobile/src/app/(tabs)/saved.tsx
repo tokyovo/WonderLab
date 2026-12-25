@@ -3,12 +3,18 @@ import { useState } from "react";
 import { Pressable, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { UI, fill } from "../../copy.ts";
+import { GRID_GAP } from "../../grid.ts";
+import { Icon, type IconName } from "../../icon.tsx";
+import { Medal } from "../../medal.tsx";
 import { Paged, SectionTabs } from "../../page-parts.tsx";
 import { Passport } from "../../passport-card.tsx";
+import { PictureCard, PictureGrid } from "../../picture.tsx";
 import { starsOf, totalStars } from "../../progress.ts";
-import { RADIUS, SPACE } from "../../theme.ts";
-import { Button, Card, Emoji, Heading, Screen, Stars, Txt } from "../../ui.tsx";
-import { WonderIcon, openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
+import { SPACE } from "../../theme.ts";
+import { Art, Button, Card, Heading, Screen, Stars, Title, Txt } from "../../ui.tsx";
+import { useGrid } from "../../use-grid.ts";
+import { useOpened } from "../../use-opened.ts";
+import { openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { ORDERED_WONDERS, getWonder } from "../../wonders.ts";
 
 const BADGES = 6;
@@ -29,7 +35,7 @@ export default function CollectionScreen() {
   const bookmarks = state.savedSlugs.flatMap((slug) => getTopicBySlug(slug) ?? []);
   return (
     <Screen testID="screen-collection">
-      <Heading size={28}>{t.collection}</Heading>
+      <Heading size={32}>{t.tabBadges}</Heading>
       <SectionTabs
         value={section}
         onChange={setSection}
@@ -42,23 +48,22 @@ export default function CollectionScreen() {
 
       {section === "badges" ? (
         <>
-          <View testID="collection-stats" style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
-            <Stat id="badges" icon="🏅" value={earned.length} label={t.statBadges} />
-            <Stat id="stars" icon="⭐" value={totalStars(progress)} label={t.statStars} />
-            <Stat id="days" icon="🌞" value={progress.days.count} label={t.statDays} />
+          <View testID="collection-stats" style={{ flexDirection: "row", flexWrap: "wrap", columnGap: SPACE.lg }}>
+            <Stat id="badges" value={earned.length} one={t.statBadge} many={t.statBadges} />
+            <Stat id="stars" value={totalStars(progress)} one={t.statStar} many={t.statStars} />
+            <Stat id="days" value={progress.days.count} one={t.statDay} many={t.statDays} />
           </View>
 
-          <View testID="collection-badges" style={{ gap: SPACE.md }}>
-            <Heading size={20}>{t.badges}</Heading>
-            {earned.length === 0 ? <Txt tone="muted">{t.badgesNone}</Txt> : null}
+          <View testID="collection-badges" style={{ gap: SPACE.lg }}>
+            {earned.length === 0 ? <Empty icon="medal" text={t.badgesNone} /> : null}
             <Paged testID="badge-pages" list={earned} size={BADGES}>
               {(wonders) => <Badges wonders={wonders} />}
             </Paged>
           </View>
 
           {toFind.length > 0 ? (
-            <View testID="collection-to-find" style={{ gap: SPACE.md }}>
-              <Heading size={20}>{t.badgesToFind}</Heading>
+            <View testID="collection-to-find" style={{ gap: SPACE.lg }}>
+              <Heading size={22}>{t.badgesToFind}</Heading>
               <Paged testID="to-find-pages" list={toFind} size={BADGES}>
                 {(wonders) => <Badges wonders={wonders} />}
               </Paged>
@@ -69,15 +74,15 @@ export default function CollectionScreen() {
 
       {section === "saved" ? (
         <>
-          <View testID="saved-bookmarks" style={{ gap: SPACE.sm }}>
-            <Heading size={20}>{t.bookmarks}</Heading>
+          <View testID="saved-bookmarks" style={{ gap: SPACE.md }}>
+            <Heading size={22}>{t.bookmarks}</Heading>
             {bookmarks.length === 0 ? (
               <View testID="saved-bookmarks-empty">
-                <Txt tone="muted">{t.emptySaved}</Txt>
+                <Empty icon="star" text={t.emptySaved} />
               </View>
             ) : null}
             <Paged testID="bookmark-pages" list={bookmarks} size={LINES}>
-              {(topics) => topics.map((topic) => <Bookmark key={topic.slug} topic={topic} />)}
+              {(topics) => <Bookmarks topics={topics} />}
             </Paged>
           </View>
           <Words />
@@ -89,42 +94,47 @@ export default function CollectionScreen() {
   );
 }
 
+function Empty({ icon, text }: { icon: IconName; text: string }) {
+  return (
+    <Card style={{ flexDirection: "row", alignItems: "center" }}>
+      <Icon name={icon} size={32} tone="accent" />
+      <Txt style={{ flex: 1 }}>{text}</Txt>
+    </Card>
+  );
+}
+
+function Stat({ id, value, one, many }: { id: string; value: number; one: string; many: string }) {
+  const label = value === 1 ? one : many;
+  return (
+    <View testID={`stat-${id}`} accessible accessibilityLabel={`${value} ${label}`} style={{ flexDirection: "row", alignItems: "baseline", gap: SPACE.xs }}>
+      <Title size={24}>{String(value)}</Title>
+      <Txt tone="muted">{label}</Txt>
+    </View>
+  );
+}
+
 function Badges({ wonders }: { wonders: readonly Wonder[] }) {
   const { progress } = useApp().state;
+  const { cell, columns } = useGrid(94, 4);
+  // Three in a row on a phone, and six, a whole page, on a tablet.
+  // The words come first, so opening the tab stays quick.
+  const opened = useOpened();
   return (
-    <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.md }}>
+    <View style={{ flexDirection: "row", flexWrap: "wrap", columnGap: GRID_GAP, rowGap: SPACE.lg }}>
       {wonders.map((wonder) => (
-        <Badge key={wonder.slug} wonder={wonder} stars={starsOf(progress, wonder.slug)} />
+        <Badge key={wonder.slug} wonder={wonder} stars={starsOf(progress, wonder.slug)} width={cell} row={columns === 1} drawn={opened} />
       ))}
     </View>
   );
 }
 
-function Stat({ id, icon, value, label }: { id: string; icon: string; value: number; label: string }) {
-  const { theme } = useApp();
-  return (
-    <Card
-      testID={`stat-${id}`}
-      style={{ flexGrow: 1, flexBasis: theme.size(96), padding: SPACE.md, gap: 0, alignItems: "center" }}
-    >
-      <View accessible accessibilityLabel={`${label}: ${value}`} style={{ alignItems: "center" }}>
-        <Emoji size={28}>{icon}</Emoji>
-        <Txt size={24} bold>
-          {String(value)}
-        </Txt>
-        <Txt size={13} tone="muted" style={{ textAlign: "center" }}>
-          {label}
-        </Txt>
-      </View>
-    </Card>
-  );
-}
+const MEDAL = 96;
 
 // An earned badge shows its name and stars. One still to find shows the
-// wonder's title and a question mark, so it reads as an invitation.
-function Badge({ wonder, stars }: { wonder: Wonder; stars: number }) {
-  const { locale, theme } = useApp();
-  const { palette } = theme;
+// wonder's title and its faded picture, so it reads as an invitation. In a `row`
+// of its own, for large text, the words stand beside the picture.
+function Badge({ wonder, stars, width, row, drawn }: { wonder: Wonder; stars: number; width: number; row: boolean; drawn: boolean }) {
+  const { locale } = useApp();
   const t = UI[locale];
   const earned = stars > 0;
   const name = earned ? wonder.badge[locale] : wonder.title[locale];
@@ -134,49 +144,42 @@ function Badge({ wonder, stars }: { wonder: Wonder; stars: number }) {
       accessibilityRole="link"
       accessibilityLabel={earned ? `${name}, ${fill(t.starsLabel, { n: stars })}` : `${t.play}: ${name}`}
       onPress={() => openPlay(wonder.slug)}
-      style={({ pressed }) => ({
-        flexGrow: 1,
-        flexBasis: theme.size(140),
-        maxWidth: theme.size(200),
-        alignItems: "center",
-        gap: SPACE.xs,
-        padding: SPACE.md,
-        borderRadius: RADIUS.md,
-        borderWidth: 2,
-        borderStyle: earned ? "solid" : "dashed",
-        borderColor: palette.line,
-        backgroundColor: earned ? palette.card : "transparent",
-        transform: [{ scale: pressed ? 0.97 : 1 }],
-      })}
+      style={({ pressed }) => ({ width, flexDirection: row ? "row" : "column", alignItems: "center", gap: row ? SPACE.lg : SPACE.xs, transform: [{ scale: pressed ? 0.96 : 1 }] })}
     >
-      {earned ? (
-        <WonderIcon icon={wonder.icon} world={theme.world(wonder.color)} size={76} />
-      ) : (
-        <View style={{ width: 76, height: 76, borderRadius: 38, borderWidth: 3, borderColor: palette.line, alignItems: "center", justifyContent: "center" }}>
-          <Txt size={30} bold tone="muted" style={{ fontSize: 30, lineHeight: 38 }}>
-            ?
-          </Txt>
-        </View>
-      )}
-      <Txt size={15} bold style={{ textAlign: "center" }}>
-        {name}
-      </Txt>
-      {earned ? <Stars stars={stars} /> : null}
+      <Medal slug={wonder.slug} size={Math.min(MEDAL, width)} won={earned} drawn={drawn} />
+      <View style={row ? { flex: 1, alignItems: "flex-start" } : { alignItems: "center", gap: SPACE.xs }}>
+        {earned ? <Stars stars={stars} size={16} /> : null}
+        <Title size={15} tone={earned ? "ink" : "muted"} style={{ textAlign: row ? "auto" : "center" }}>
+          {name}
+        </Title>
+      </View>
     </Pressable>
   );
 }
 
-function Bookmark({ topic }: { topic: Topic }) {
+function Bookmarks({ topics }: { topics: readonly Topic[] }) {
   const { state, locale } = useApp();
-  const variant = topic.content[locale][state.prefs.level];
+  const { cell } = useGrid(118, 2);
+  const opened = useOpened();
   return (
-    <Button
-      testID={`saved-bookmark-${topic.slug}`}
-      role="link"
-      label={variant.title}
-      accessibilityLabel={`${variant.title}, ${CATEGORY_LABELS[locale][topic.category]}`}
-      onPress={() => openArticle(topic.slug)}
-    />
+    <PictureGrid>
+      {topics.map((topic) => {
+        const { title } = topic.content[locale][state.prefs.level];
+        const category = CATEGORY_LABELS[locale][topic.category];
+        return (
+          <PictureCard
+            key={topic.slug}
+            testID={`saved-bookmark-${topic.slug}`}
+            width={cell}
+            art={opened ? <Art svg={topic.illustrationSvg} /> : null}
+            title={title}
+            note={category}
+            accessibilityLabel={`${title}, ${category}`}
+            onPress={() => openArticle(topic.slug)}
+          />
+        );
+      })}
+    </PictureGrid>
   );
 }
 
@@ -184,18 +187,20 @@ function Words() {
   const { state, dispatch, locale } = useApp();
   const t = UI[locale];
   return (
-    <View testID="saved-words" style={{ gap: SPACE.sm }}>
-      <Heading size={20}>{t.myWords}</Heading>
-      {state.savedWords.length === 0 ? <Txt tone="muted">{t.emptyWords}</Txt> : null}
+    <View testID="saved-words" style={{ gap: SPACE.md }}>
+      <Heading size={22}>{t.myWords}</Heading>
+      {state.savedWords.length === 0 ? <Empty icon="book" text={t.emptyWords} /> : null}
       <Paged testID="word-pages" list={state.savedWords} size={LINES}>
         {(words) => words.map((word) => (
-          <Card key={`${word.slug}:${word.id}`} testID={`saved-word-${word.slug}-${word.id}`} style={{ flexDirection: "row", alignItems: "center" }}>
-            <View style={{ flex: 1, gap: 2 }}>
-              <Txt bold>{word.termEn}</Txt>
+          <Card key={`${word.slug}:${word.id}`} testID={`saved-word-${word.slug}-${word.id}`} style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", paddingVertical: SPACE.sm }}>
+            <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: 120 }}>
+              <Title>{word.termEn}</Title>
               <Txt tone="muted">{word.termVi}</Txt>
             </View>
             <Button
               testID={`saved-word-remove-${word.slug}-${word.id}`}
+              variant="quiet"
+              icon="trash"
               label={t.removeWord}
               accessibilityLabel={`${t.removeWord} ${locale === "vi" ? word.termVi : word.termEn}`}
               onPress={() => dispatch({ type: "removeWord", word })}

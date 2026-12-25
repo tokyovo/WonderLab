@@ -3,8 +3,9 @@ import { Pressable, TextInput, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { ANIMAL_COPY, UI } from "./copy.ts";
 import { ANIMALS, NAME_LIMIT, type Animal } from "./family.ts";
+import { Icon } from "./icon.tsx";
 import { MIN_TOUCH, RADIUS, SPACE } from "./theme.ts";
-import { Emoji, Txt } from "./ui.tsx";
+import { Emoji, Title, Txt } from "./ui.tsx";
 
 export function AnimalPicker({ value, onChange }: { value: Animal; onChange: (animal: Animal) => void }) {
   const { locale, theme, play } = useApp();
@@ -13,7 +14,7 @@ export function AnimalPicker({ value, onChange }: { value: Animal; onChange: (an
     <View
       accessibilityRole="radiogroup"
       accessibilityLabel={UI[locale].welcomeWho}
-      style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: SPACE.md }}
+      style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: SPACE.sm }}
     >
       {ANIMALS.map((animal) => {
         const chosen = animal === value;
@@ -29,18 +30,19 @@ export function AnimalPicker({ value, onChange }: { value: Animal; onChange: (an
               onChange(animal);
             }}
             style={({ pressed }) => ({
-              width: 76,
-              height: 76,
-              borderRadius: 38,
+              // Four fit in a row, also inside a card with its high contrast border.
+              width: 66,
+              height: 66,
+              borderRadius: 33,
               alignItems: "center",
               justifyContent: "center",
-              borderWidth: chosen ? 5 : 2,
+              borderWidth: chosen ? 4 : 2,
               borderColor: chosen ? palette.brand : palette.line,
               backgroundColor: chosen ? palette.sun : palette.card,
               transform: [{ scale: pressed ? 0.94 : 1 }],
             })}
           >
-            <Emoji size={40}>{ANIMAL_COPY[animal].icon}</Emoji>
+            <Emoji size={36}>{ANIMAL_COPY[animal].icon}</Emoji>
           </Pressable>
         );
       })}
@@ -54,29 +56,30 @@ export function NameField({ value, onChange }: { value: string; onChange: (name:
   const t = UI[locale];
   return (
     <View style={{ gap: SPACE.xs }}>
+      {/* The field says it to screen readers. */}
+      <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
+        <Txt bold>{t.welcomeName}</Txt>
+      </View>
       <TextInput
         testID="player-name"
         value={value}
         onChangeText={onChange}
         maxLength={NAME_LIMIT}
-        placeholder={t.welcomeName}
-        placeholderTextColor={palette.muted}
         accessibilityLabel={t.welcomeName}
         autoCorrect={false}
         style={{
           minHeight: MIN_TOUCH + 8,
           borderRadius: RADIUS.md,
           borderWidth: 2,
-          borderColor: palette.line,
+          borderColor: palette.muted,
           backgroundColor: palette.card,
           color: palette.ink,
           ...theme.face("text"),
           fontSize: theme.size(18),
-          textAlign: "center",
-          paddingHorizontal: SPACE.md,
+          paddingHorizontal: SPACE.lg,
         }}
       />
-      <Txt size={14} tone="muted" style={{ textAlign: "center" }}>
+      <Txt size={14} tone="muted">
         {t.welcomeNamePrivate}
       </Txt>
     </View>
@@ -92,7 +95,6 @@ const AGES = [
 // One tap picks the age and moves on.
 export function AgePicker({ onPick }: { onPick: (level: DepthLevel) => void }) {
   const { locale, theme, play } = useApp();
-  const { palette } = theme;
   return (
     <View style={{ gap: SPACE.md }}>
       {AGES.map(({ level, icon, key }) => (
@@ -106,23 +108,21 @@ export function AgePicker({ onPick }: { onPick: (level: DepthLevel) => void }) {
             onPick(level);
           }}
           style={({ pressed }) => ({
+            ...theme.surface,
             minHeight: 76,
             flexDirection: "row",
             alignItems: "center",
             gap: SPACE.lg,
-            paddingHorizontal: SPACE.xl,
+            paddingHorizontal: SPACE.lg,
             paddingVertical: SPACE.md,
-            borderRadius: RADIUS.md,
-            borderWidth: 2,
-            borderColor: palette.line,
-            backgroundColor: palette.card,
             transform: [{ scale: pressed ? 0.97 : 1 }],
           })}
         >
           <Emoji size={36}>{icon}</Emoji>
-          <Txt size={21} bold style={{ flex: 1 }}>
+          <Title size={21} style={{ flex: 1 }}>
             {UI[locale][key]}
-          </Txt>
+          </Title>
+          <Icon name="next" tone="muted" />
         </Pressable>
       ))}
     </View>
