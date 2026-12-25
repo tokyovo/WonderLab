@@ -1,0 +1,183 @@
+{
+  "slug": "why-onions-make-you-cry",
+  "category": "science",
+  "color": "berry",
+  "icon": "🧅",
+  "title": {
+    "en": "Why onions make you cry",
+    "vi": "Vì sao cắt hành lại cay mắt?"
+  },
+  "hook": {
+    "en": "A whole onion is harmless. Then a knife goes in, and your eyes fill with tears.",
+    "vi": "Củ hành còn nguyên thì hiền khô. Vậy mà vừa cắt vào, nước mắt đã chảy ròng ròng."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Slices of red onion showing their purple and white rings",
+      "vi": "Những lát hành tây tím với các vòng tím trắng xen nhau"
+    },
+    "credit": "Sebastian Wallroth",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_onion_rings_closeup.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A knife breaks an onion's skin, and tiny drops shoot out. How fast can the fastest ones fly?",
+      "vi": "Dao vừa làm rách vỏ hành, những giọt nước li ti bắn ra. Giọt nhanh nhất bay nhanh cỡ nào?"
+    },
+    "choices": [
+      {
+        "en": "As fast as a car on a highway",
+        "vi": "Nhanh như ô tô trên đường cao tốc"
+      },
+      {
+        "en": "As fast as a person walking",
+        "vi": "Nhanh bằng người đi bộ"
+      },
+      {
+        "en": "As fast as a bicycle",
+        "vi": "Nhanh bằng xe đạp"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Scientists measured up to 40 meters per second. That is about 144 kilometers per hour, but the drops are so tiny that they slow down very soon.",
+      "vi": "Các nhà khoa học đo được tới 40 mét mỗi giây, tức khoảng 144 km/h. Nhưng giọt nước quá nhỏ nên chậm lại rất nhanh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A whole onion can sit next to you all day and do nothing. The trouble starts with a cut.\n\nCutting breaks tiny rooms inside the onion, called cells. Things that were kept apart now mix. Together they make a new stuff that stings. It floats up to your eyes with a mist of tiny drops.\n\nYour eyes say, \"Ouch! Wash it away!\" So they make tears. You aren't sad at all. Your eyes are just taking a quick shower.",
+      "explorer": "An onion keeps its ingredients in separate places, like a kit that hasn't been put together. Some parts of a cell hold a sulfur substance. Others hold helpers called enzymes. A knife breaks the walls, everything mixes, and within moments the onion makes a stinging chemical that wasn't there before.\n\nScientists think this is how the plant defends itself. An animal that takes a bite gets an unpleasant surprise.\n\nThe chemical turns to vapor easily. It also rides on tiny drops. In 2025, researchers reported filming onions at up to 20,000 pictures a second. When a knife breaks an onion's tough skin, squeezed juice sprays out at up to 40 meters per second, much faster than the knife itself moves.\n\nNerves on the front of your eye notice the sting and call for tears, which thin the chemical and rinse it out.",
+      "adult": "Onions do not contain the substance that makes us cry. They make it on the spot. When a knife crushes the cells, an enzyme called alliinase meets a sulfur compound that had been stored apart from it. A second enzyme quickly reshapes the product into propanethial S-oxide, a liquid that evaporates easily and irritates the eye.\n\nFor years, scientists gave alliinase all the credit. In 2002 a Japanese team found the second enzyme and named it lachrymatory factor synthase, or \"tear maker.\" That opened the door to milder onions. One research group switched the enzyme off with genetic methods. Another treated seeds with radiation, then searched through the plants that grew for ones that didn't sting.\n\nPhysics plays a part too. In a 2025 study, engineers at Cornell University filmed the cut with high-speed cameras. The onion's skin resists at first, so pressure builds up in the layer beneath it. When the skin gives way, droplets burst out, some reaching more than half a meter into the air. Blunt blades and fast chopping made more droplets, and faster ones.\n\nSo the advice for adults who cook is simple: use a sharp knife and cut slowly. Chilling the onion is a popular tip, but the same study did not find that it reduced the spray.",
+      "deep_dive": "The chemistry of an onion's sting is a two-step relay. Cells store an amino acid derivative called isoalliin, kept apart from the enzyme alliinase. Damage brings them together. Alliinase splits isoalliin and releases a very reactive molecule, 1-propenyl sulfenic acid. Lachrymatory factor synthase, or LFS, then rearranges the acid into propanethial S-oxide. Its formula, C3H6OS, contains no more atoms than the acid had. Only their arrangement changes.\n\nLFS was a surprise when it was described in 2002, because textbooks had assumed that the last step needed no enzyme of its own. When researchers silenced its gene, its activity fell by as much as 1,544 times. The sulfenic acid then took other routes, and the onion built up more of different sulfur compounds. Later, Japanese researchers used beams of neon ions on seeds and selected plants with very little alliinase, which blocks the relay at its first step. These onions neither sting nor taste sharp, a reminder that tears and flavor come from the same chemistry.\n\nHow the irritant travels has only recently been measured. The 2025 study described two stages. First comes a rapid jet, driven by pressure in the squeezed layer below the skin. Then slower threads of liquid break into drops in the air. A blunt tip presses deeper before the skin splits, so it stores more energy. Droplet speeds ranged from about 1 to 40 meters per second.\n\nSome questions remain open. Chilled onions released more liquid in these tests, but onions vary so much that the authors asked for further experiments. Low temperatures might also slow the enzymes, and that could work in the other direction.\n\nAt the eye, the irritant excites nerve endings in the cornea. The answer is a flood of reflex tears, and irritation can raise tear production up to about a hundredfold. Tears of sadness have a somewhat different makeup."
+    },
+    "vi": {
+      "kids": "Một củ hành tây còn nguyên nằm cạnh bạn cả ngày cũng chẳng sao. Có dao cắt vào thì mới có chuyện.\n\nTrong củ hành có vô số \"căn phòng\" tí hon, gọi là tế bào. Dao làm vỡ các căn phòng ấy. Những thứ vốn ở riêng nay trộn vào nhau, tạo thành một chất mới rất cay. Chất ấy cùng những giọt nước li ti bay lên mắt bạn.\n\nMắt kêu lên: \"Ối, cay quá! Rửa đi thôi!\" Thế là nước mắt chảy ra. Bạn có buồn đâu, chỉ là đôi mắt đang tắm một chút thôi mà.",
+      "explorer": "Củ hành tây cất các \"nguyên liệu\" ở những chỗ khác nhau, giống như bộ đồ chơi chưa lắp. Chỗ này chứa một chất có lưu huỳnh, chỗ kia chứa những \"người thợ\" gọi là enzyme. Khi dao cắt vỡ tế bào, mọi thứ trộn lẫn, và chỉ trong chốc lát củ hành tạo ra một chất cay mắt mà trước đó không hề có.\n\nCác nhà khoa học cho rằng đây là cách cây hành tự vệ. Con vật nào lỡ cắn một miếng sẽ bị một phen nhớ đời.\n\nChất cay này rất dễ bay hơi. Nó còn đi nhờ trên những giọt nước cực nhỏ. Năm 2025, một nhóm nghiên cứu công bố kết quả quay phim cảnh cắt hành với tốc độ tới 20.000 hình mỗi giây. Lúc lớp vỏ dai của hành bị rách, phần nước bị ép bên dưới phun ra với tốc độ có khi tới 40 mét mỗi giây, nhanh hơn nhiều so với lưỡi dao.\n\nDây thần kinh ở mặt trước của mắt nhận ra chất cay và gọi nước mắt đến. Nước mắt làm loãng chất ấy rồi cuốn nó đi.",
+      "adult": "Trong củ hành tây còn nguyên không hề có chất làm ta chảy nước mắt. Củ hành chỉ tạo ra nó ngay lúc bị cắt. Khi dao làm vỡ tế bào, một enzyme tên là alliinase gặp hợp chất lưu huỳnh vốn được cất riêng. Sau đó, enzyme thứ hai nhanh chóng biến sản phẩm vừa tạo ra thành propanethial S-oxide, một chất lỏng dễ bay hơi và gây kích ứng mắt.\n\nSuốt nhiều năm, người ta tưởng một mình alliinase làm hết mọi việc. Đến năm 2002, một nhóm nhà khoa học Nhật Bản mới tìm ra enzyme thứ hai và đặt cho nó cái tên có nghĩa là \"enzyme tạo chất gây chảy nước mắt\". Phát hiện này mở đường cho những giống hành dịu hơn. Một nhóm dùng kỹ thuật di truyền để \"tắt\" enzyme đó. Nhóm khác chiếu xạ hạt giống, rồi kiên nhẫn tìm trong số cây mọc lên những cây không gây cay mắt.\n\nVật lý cũng góp phần. Trong nghiên cứu công bố năm 2025, các kỹ sư ở Đại học Cornell (Mỹ) dùng máy quay tốc độ cao để xem điều gì xảy ra khi cắt hành. Lúc đầu, lớp vỏ dai cản lưỡi dao lại, khiến áp suất ở lớp bên dưới tăng dần. Khi vỏ rách, các giọt nước bắn vọt ra, có giọt bay cao hơn nửa mét. Dao cùn và cắt nhanh làm bắn ra nhiều giọt hơn, và giọt bay cũng nhanh hơn.\n\nVì vậy, lời khuyên cho người lớn khi nấu ăn rất đơn giản: dùng dao sắc và cắt chậm rãi. Nhiều người mách nhau để hành vào tủ lạnh trước khi cắt, nhưng nghiên cứu này không thấy cách đó làm giảm lượng giọt bắn.",
+      "deep_dive": "Vị cay mắt của hành tây là kết quả của một cuộc chạy tiếp sức gồm hai chặng. Tế bào hành cất giữ một dẫn xuất của axit amin tên là isoalliin, tách riêng khỏi enzyme alliinase. Khi tế bào bị tổn thương, hai chất gặp nhau. Alliinase cắt isoalliin, giải phóng một phân tử rất dễ phản ứng là axit 1-propenyl sulfenic. Tiếp đó, enzyme thứ hai, viết tắt là LFS, sắp xếp lại axit này thành propanethial S-oxide. Công thức của nó là C3H6OS, không thêm cũng không bớt nguyên tử nào so với axit ban đầu, chỉ khác cách sắp xếp.\n\nViệc tìm ra LFS năm 2002 khá bất ngờ, vì trước đó người ta cho rằng bước cuối không cần đến một enzyme riêng. Khi các nhà nghiên cứu làm \"im lặng\" gen tạo LFS, hoạt tính của enzyme này giảm tới 1.544 lần. Axit sulfenic khi ấy rẽ sang những hướng khác, và củ hành tích thêm nhiều hợp chất lưu huỳnh khác. Về sau, một nhóm ở Nhật Bản chiếu chùm ion neon vào hạt giống rồi chọn ra những cây có rất ít alliinase, tức là chặn cuộc tiếp sức ngay từ chặng đầu. Loại hành này không làm cay mắt mà cũng chẳng còn vị hăng, vì nước mắt và hương vị vốn bắt nguồn từ cùng một chuỗi phản ứng.\n\nChất cay di chuyển ra sao thì gần đây mới đo được. Nghiên cứu năm 2025 mô tả hai giai đoạn. Đầu tiên là một tia phun rất nhanh, do áp suất trong lớp bị ép dưới vỏ. Sau đó, những sợi chất lỏng chậm hơn đứt thành giọt giữa không khí. Mũi dao cùn lún sâu hơn trước khi vỏ rách, nên tích được nhiều năng lượng hơn. Tốc độ các giọt nằm trong khoảng từ 1 đến 40 mét mỗi giây.\n\nVẫn còn những câu hỏi chưa có lời đáp. Trong thí nghiệm, hành để lạnh bắn ra nhiều nước hơn, nhưng các củ hành khác nhau quá nhiều nên nhóm tác giả cho rằng cần làm thêm thí nghiệm. Nhiệt độ thấp cũng có thể làm enzyme hoạt động chậm lại, tức là có tác dụng ngược lại.\n\nỞ mắt, chất kích ứng tác động lên các đầu dây thần kinh của giác mạc. Cơ thể đáp lại bằng nước mắt phản xạ, và khi bị kích ứng, lượng nước mắt có thể tăng tới khoảng một trăm lần. Nước mắt khi buồn thì có thành phần hơi khác."
+    }
+  },
+  "didYouKnow": {
+    "en": "Scientists have managed to grow onions that don't make people cry. But those onions lost their sharp taste too.",
+    "vi": "Các nhà khoa học đã trồng được loại hành tây không làm ai chảy nước mắt. Có điều, loại hành ấy cũng mất luôn vị hăng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "One of the tiny building blocks that every living thing is made of.",
+        "vi": "Một trong những \"viên gạch\" tí hon tạo nên mọi sinh vật."
+      }
+    },
+    {
+      "term": {
+        "en": "enzyme",
+        "vi": "enzyme"
+      },
+      "meaning": {
+        "en": "A helper made by living things that speeds up a chemical change.",
+        "vi": "Chất do cơ thể sống tạo ra, giúp các phản ứng hóa học diễn ra nhanh hơn."
+      }
+    },
+    {
+      "term": {
+        "en": "cornea",
+        "vi": "giác mạc"
+      },
+      "meaning": {
+        "en": "The clear front layer of your eye. It feels things very easily.",
+        "vi": "Lớp trong suốt ở mặt trước của mắt, rất nhạy cảm."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When does an onion make its stinging stuff?",
+        "vi": "Khi nào củ hành tạo ra chất cay mắt?"
+      },
+      "choices": [
+        {
+          "en": "While it grows in the ground",
+          "vi": "Khi còn mọc dưới đất"
+        },
+        {
+          "en": "When it lies in the kitchen",
+          "vi": "Khi nằm yên trong bếp"
+        },
+        {
+          "en": "When it is cut",
+          "vi": "Khi bị cắt"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Cutting breaks the cells. Only then can the parts mix and make the sting.",
+        "vi": "Dao làm vỡ tế bào. Lúc đó các chất mới trộn vào nhau và tạo ra chất cay."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do your eyes make tears when someone cuts an onion?",
+        "vi": "Vì sao mắt chảy nước mắt khi có người cắt hành?"
+      },
+      "choices": [
+        {
+          "en": "Because the smell makes you sad",
+          "vi": "Vì mùi hành làm bạn buồn"
+        },
+        {
+          "en": "To wash the stinging stuff away",
+          "vi": "Để rửa trôi chất cay"
+        },
+        {
+          "en": "To help you see in the dark",
+          "vi": "Để nhìn rõ hơn trong bóng tối"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The tears thin out the sting and rinse it from your eyes.",
+        "vi": "Nước mắt làm loãng chất cay và cuốn nó ra khỏi mắt."
+      }
+    }
+  ],
+  "related": [
+    "why-chili-feels-hot",
+    "how-you-taste-food",
+    "why-you-sneeze",
+    "how-your-eyes-see"
+  ],
+  "sources": [
+    {
+      "title": "University of Bristol, Molecule of the Month: Propanethial S-oxide",
+      "url": "https://www.chm.bris.ac.uk/motm/pso/psoh.htm"
+    },
+    {
+      "title": "Cornell Chronicle: How onions make cooks cry",
+      "url": "https://www.news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry"
+    },
+    {
+      "title": "arXiv: Droplet Outbursts from Onion Cutting",
+      "url": "https://arxiv.org/html/2505.06016v1"
+    },
+    {
+      "title": "Scientific Reports: Production and characterization of tearless and non-pungent onion",
+      "url": "https://www.nature.com/articles/srep23779"
+    },
+    {
+      "title": "Wikipedia: syn-Propanethial-S-oxide",
+      "url": "https://en.wikipedia.org/wiki/Syn-Propanethial-S-oxide"
+    },
+    {
+      "title": "Wikipedia: Tears",
+      "url": "https://en.wikipedia.org/wiki/Tears"
+    }
+  ]
+}
