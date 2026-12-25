@@ -58,8 +58,8 @@
     }
   },
   "didYouKnow": {
-    "en": "Guppies, which are small fish, were fooled by the circles in a test. Doves were not.",
-    "vi": "Trong một thử nghiệm, cá bảy màu bé nhỏ bị các hình tròn đánh lừa. Chim cu gáy thì không."
+    "en": "Guppies, which are small fish, were fooled by the circles in a test. With doves it was mixed: some were fooled, others were not.",
+    "vi": "Trong một thử nghiệm, cá bảy màu bé nhỏ bị các hình tròn đánh lừa. Chim cu gáy thì có con bị lừa, có con không."
   },
   "words": [
     {
@@ -126,8 +126,8 @@
       },
       "choices": [
         {
-          "en": "Hungry doves",
-          "vi": "Chim cu gáy đói bụng"
+          "en": "Cuddly toy bears",
+          "vi": "Gấu nhồi bông"
         },
         {
           "en": "Sleeping cats",
@@ -140,8 +140,8 @@
       ],
       "correct": 2,
       "why": {
-        "en": "Guppies were fooled in the test. Doves, which pick out single seeds, were not.",
-        "vi": "Cá bảy màu bị lừa trong thử nghiệm. Chim cu gáy, vốn nhặt từng hạt một, thì không."
+        "en": "Guppies, which are small fish, were fooled in a test. With doves it was mixed.",
+        "vi": "Cá bảy màu, một loài cá nhỏ, đã bị lừa trong thử nghiệm. Chim cu gáy thì có con bị lừa, có con không."
       }
     }
   ],
