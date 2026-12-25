@@ -57,7 +57,7 @@ export const whyWeDream = defineWonder({
     },
     {
       question: t("Dream waves look like awake waves. What else tells you the person is dreaming?", "Sóng lúc mơ giống lúc thức. Dấu hiệu nào khác cho biết người đó đang mơ?"),
-      choices: [t("They are running around", "Họ đang chạy nhảy"), t("Their ears turn red", "Tai họ đỏ lên"), t("Their eyes dart under closed lids", "Mắt họ đảo dưới mí mắt nhắm")],
+      choices: [t("They are running around the bedroom", "Họ chạy nhảy khắp phòng ngủ"), t("Their ears turn red", "Tai họ đỏ lên"), t("Their eyes dart under closed lids", "Mắt họ đảo dưới mí mắt nhắm")],
       correct: 2,
       why: t("REM is short for rapid eye movement. The eyes move while the body lies still.", "REM là viết tắt tiếng Anh của “mắt chuyển động nhanh”. Mắt đảo còn cơ thể thì nằm yên."),
     },

@@ -8,7 +8,7 @@ export const whyBreadRises = defineWonder({
   hook: t("Billions of tiny helpers live in the dough. Keep them cosy!", "Hàng tỉ người thợ tí hon sống trong cục bột. Hãy giữ ấm cho chúng!"),
   guess: {
     question: t("Bread dough puffs up in a warm place. What if you heat it to 70 °C to make it hurry?", "Bột bánh mì nở phồng ở chỗ ấm. Nếu làm nóng bột đến 70 °C cho nhanh thì sao?"),
-    choices: [t("It puffs up twice as fast", "Bột nở nhanh gấp đôi"), t("The helpers in it die", "Những người thợ trong bột chết"), t("It freezes solid", "Bột đông cứng lại")],
+    choices: [t("It puffs up twice as fast", "Bột nở nhanh gấp đôi bình thường"), t("The helpers in it die", "Những người thợ trong bột chết"), t("It freezes solid", "Bột đông cứng lại")],
     correct: 1,
     why: t("Yeast makes the gas in dough, and yeast is alive. At about 60 °C it dies.", "Men nở tạo ra khí trong bột, mà men là sinh vật sống. Khoảng 60 °C là men chết."),
   },

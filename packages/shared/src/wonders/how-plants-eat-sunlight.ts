@@ -8,7 +8,7 @@ export const howPlantsEatSunlight = defineWonder({
   hook: t("Be the cook inside a leaf. Can you make sugar from thin air?", "Hãy làm đầu bếp trong chiếc lá. Bạn nấu được đường từ không khí không?"),
   guess: {
     question: t("A tiny seed grows into a huge tree. Where does most of its dry wood come from?", "Hạt giống tí hon lớn thành cây khổng lồ. Phần lớn chất gỗ khô của cây đến từ đâu?"),
-    choices: [t("From the soil", "Từ đất"), t("From a gas in the air", "Từ một chất khí trong không khí"), t("From the seed itself", "Từ chính hạt giống")],
+    choices: [t("From the soil", "Từ đất"), t("From a gas in the air", "Từ không khí"), t("From the seed itself", "Từ chính hạt giống")],
     correct: 1,
     why: t("Leaves take in carbon dioxide gas and build with it. The soil gives water and only a pinch of minerals.", "Lá hút khí carbon dioxide rồi dùng nó để xây thân cây. Đất chỉ cho nước và một nhúm muối khoáng."),
   },

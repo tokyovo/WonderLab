@@ -57,13 +57,13 @@ export const howTyphoonsForm = defineWonder({
   prove: [
     {
       question: t("The wind was howling. Suddenly it is quiet and the sky clears. What should you do?", "Gió đang gào rít. Bỗng nhiên im lặng và trời quang. Bạn nên làm gì?"),
-      choices: [t("Stay inside until officials say it is over", "Ở trong nhà đến khi có thông báo bão tan"), t("Run out to play", "Chạy ra ngoài chơi"), t("Go and look at the waves", "Ra biển xem sóng")],
+      choices: [t("Stay inside and wait", "Cứ ở yên trong nhà"), t("Run out to play", "Chạy ra ngoài chơi"), t("Go and look at the waves", "Chạy ra biển xem sóng")],
       correct: 0,
-      why: t("It may be the eye. The wind comes back soon, blowing from the other side.", "Đó có thể là mắt bão. Gió sẽ sớm trở lại và thổi từ hướng ngược lại."),
+      why: t("It may be the eye. The wind comes back soon, blowing from the other side. Stay in until officials say it is over.", "Đó có thể là mắt bão. Gió sẽ sớm trở lại và thổi từ hướng ngược lại. Hãy ở trong nhà đến khi có thông báo bão tan."),
     },
     {
       question: t("Where is a typhoon most likely to grow stronger?", "Ở đâu bão dễ mạnh lên nhất?"),
-      choices: [t("Over a mountain forest", "Trên rừng núi"), t("Over warm sea with gentle high winds", "Trên biển ấm, gió trên cao nhẹ"), t("Over a cold sea", "Trên vùng biển lạnh")],
+      choices: [t("Over a mountain forest", "Trên rừng núi"), t("Over a warm sea", "Trên vùng biển ấm"), t("Over a cold sea", "Trên vùng biển lạnh")],
       correct: 1,
       why: t("Warm water feeds it, and gentle high winds let it stand up straight.", "Nước ấm nuôi bão, và gió trên cao nhẹ giúp bão không bị nghiêng."),
     },

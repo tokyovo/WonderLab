@@ -8,7 +8,7 @@ export const livingOnTheSpaceStation = defineWonder({
   hook: t("Nothing drops up here! What will hold everything in place?", "Ở đây chẳng có gì rơi xuống! Lấy gì giữ mọi thứ lại?"),
   guess: {
     question: t("Why do astronauts float on the space station?", "Vì sao phi hành gia lơ lửng trên trạm vũ trụ?"),
-    choices: [t("There is no gravity up there", "Trên đó không có trọng lực"), t("They are falling around Earth, along with the station", "Họ đang cùng trạm rơi vòng quanh Trái Đất"), t("Their suits are filled with light gas", "Bộ đồ của họ chứa khí nhẹ")],
+    choices: [t("There is no gravity up there", "Trên đó không có trọng lực"), t("They are falling around Earth", "Họ đang rơi vòng quanh Trái Đất"), t("Their suits are filled with light gas", "Bộ đồ của họ được bơm đầy khí nhẹ")],
     correct: 1,
     why: t("Gravity up there is still about 90 percent as strong. The station and everyone in it fall together, so nobody presses on the floor.", "Trọng lực trên đó vẫn mạnh bằng khoảng 90% ở mặt đất. Trạm và người cùng rơi như nhau, nên không ai đè lên sàn."),
   },
@@ -52,7 +52,7 @@ export const livingOnTheSpaceStation = defineWonder({
   prove: [
     {
       question: t("Why must astronauts sleep near a fan?", "Vì sao phi hành gia phải ngủ gần quạt thông gió?"),
-      choices: [t("The fan keeps mosquitoes away", "Quạt đuổi muỗi đi"), t("The noise helps them dream", "Tiếng quạt giúp họ mơ đẹp"), t("Their used breath would stay around their head", "Hơi thở ra sẽ quẩn quanh đầu họ")],
+      choices: [t("The fan keeps space mosquitoes away", "Quạt đuổi muỗi đi"), t("The noise helps them dream", "Tiếng quạt giúp họ mơ đẹp"), t("Used breath would stay near them", "Hơi thở ra sẽ quẩn quanh đầu họ")],
       correct: 2,
       why: t("Warm breath does not rise in orbit. Moving air must carry it off and bring fresh air.", "Trên quỹ đạo, hơi ấm không bay lên. Phải có gió đưa khí cũ đi và mang khí mới tới."),
     },

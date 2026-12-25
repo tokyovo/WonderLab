@@ -53,13 +53,13 @@ export const sonDoongCaveJungle = defineWonder({
   prove: [
     {
       question: t("Why does the jungle grow only in some parts of the cave?", "Vì sao rừng chỉ mọc ở vài chỗ trong hang?"),
-      choices: [t("Bats plant the trees there", "Dơi trồng cây ở đó"), t("The rock is softer there", "Đá ở đó mềm hơn"), t("Sunlight gets in there", "Ở đó có ánh nắng lọt vào")],
+      choices: [t("Bats plant the trees there", "Lũ dơi trồng cây ở chỗ ấy"), t("The rock is softer there", "Đá ở đó mềm hơn"), t("Sunlight gets in there", "Ở đó có ánh nắng lọt vào")],
       correct: 2,
       why: t("Green plants need light. It comes in only where the roof has fallen.", "Cây xanh cần ánh sáng. Ánh sáng chỉ vào được nơi trần hang đã sập."),
     },
     {
       question: t("Where does the mist in the cave come from?", "Sương mù trong hang từ đâu mà có?"),
-      choices: [t("Water in the air turns into tiny drops", "Hơi nước trong không khí hóa thành giọt li ti"), t("Explorers' campfires", "Khói lửa trại của nhà thám hiểm"), t("Dust from the rocks", "Bụi rơi ra từ đá")],
+      choices: [t("Water in the air", "Hơi nước trong không khí"), t("Explorers' campfires", "Khói lửa trại của nhà thám hiểm"), t("Dust from the rocks", "Bụi rơi ra từ đá")],
       correct: 0,
       why: t("When wet air cools down, some of its water turns into drops we can see.", "Khi không khí ẩm lạnh đi, một phần hơi nước hóa thành những giọt mà ta nhìn thấy được."),
     },

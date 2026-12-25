@@ -55,7 +55,7 @@ export const whyDoKnucklesCrack = defineWonder({
   prove: [
     {
       question: t("You open fizzy water and bubbles appear. How is that like a knuckle?", "Mở chai nước có ga thì bọt nổi lên. Điều đó giống khớp ngón tay ở chỗ nào?"),
-      choices: [t("Both liquids get very hot", "Cả hai chất lỏng đều nóng lên"), t("Both have sugar inside", "Cả hai đều có đường"), t("Pressure drops and gas comes out", "Áp suất giảm và khí thoát ra")],
+      choices: [t("Both liquids get as hot as boiling soup", "Cả hai chất lỏng đều nóng lên"), t("Both have sugar inside", "Cả hai đều có đường"), t("Pressure drops and gas comes out", "Áp suất giảm và khí thoát ra")],
       correct: 2,
       why: t("Gas stays hidden while the pressure is high. When the pressure drops, bubbles can form.", "Khi áp suất cao, khí nằm ẩn. Khi áp suất giảm, bọt khí hình thành được."),
     },

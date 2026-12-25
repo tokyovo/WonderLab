@@ -58,9 +58,9 @@ export const howCutsHeal = defineWonder({
     },
     {
       question: t("Why is it better not to pick a scab?", "Vì sao không nên cạy vảy?"),
-      choices: [t("It covers the new skin growing below", "Nó che cho da mới đang mọc bên dưới"), t("It is glued to the bone", "Nó dính liền với xương"), t("It will turn into a fingernail", "Nó sẽ biến thành móng tay")],
+      choices: [t("It covers the new skin growing below", "Nó che cho lớp da mới"), t("It is glued to the bone", "Nó dính liền với xương"), t("It will turn into a fingernail", "Nó sẽ biến thành móng tay")],
       correct: 0,
-      why: t("A scab is your body's own bandage. Picking it can slow the healing and leave a scar.", "Vảy là miếng băng do cơ thể tự làm. Cạy ra có thể khiến vết thương lâu lành và để lại sẹo."),
+      why: t("A scab is your body's own bandage. Picking it can slow the healing and leave a scar.", "Vảy là miếng băng do cơ thể tự làm, che cho da mới mọc bên dưới. Cạy ra có thể khiến vết thương lâu lành và để lại sẹo."),
     },
   ],
   badge: t("Repair Crew Chief", "Đội trưởng vá da"),

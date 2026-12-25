@@ -56,7 +56,7 @@ export const vaccinesTrainImmunity = defineWonder({
   prove: [
     {
       question: t("Why is the body faster the second time it meets a germ?", "Vì sao lần thứ hai gặp vi trùng, cơ thể phản ứng nhanh hơn?"),
-      choices: [t("Memory cells are ready", "Tế bào nhớ đã sẵn sàng"), t("The germ has become tired", "Vi trùng đã mệt"), t("The blood has changed color", "Máu đã đổi màu")],
+      choices: [t("Memory cells are ready", "Tế bào nhớ đã sẵn sàng"), t("The germ has become tired", "Vi trùng đã mệt lử từ lần trước"), t("The blood has changed color", "Máu đã đổi màu")],
       correct: 0,
       why: t("Memory cells already know the germ's shape, so the right defenders come quickly.", "Tế bào nhớ đã biết hình dạng của vi trùng nên đúng chiến binh sẽ ra rất nhanh."),
     },
