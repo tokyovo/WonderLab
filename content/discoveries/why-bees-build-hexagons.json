@@ -1,0 +1,186 @@
+{
+  "slug": "why-bees-build-hexagons",
+  "category": "science",
+  "color": "ember",
+  "icon": "🐝",
+  "title": {
+    "en": "Why Bees Build Hexagons",
+    "vi": "Vì sao ong xây tổ hình lục giác?"
+  },
+  "hook": {
+    "en": "Bees make perfect six-sided rooms. But that is not how the rooms begin.",
+    "vi": "Ong xây những căn phòng sáu cạnh rất đều. Nhưng lúc đầu, chúng không hề có sáu cạnh."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Honeybees walking over yellow wax cells with six sides. Some cells hold orange pollen",
+      "vi": "Ong mật bò trên những ô sáp vàng sáu cạnh. Một số ô chứa phấn hoa màu cam"
+    },
+    "credit": "David Teague/USFWS",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/bees-frame-resizedjpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A bee has just started a new wax cell. What shape is it?",
+      "vi": "Một chú ong vừa bắt đầu xây một ô sáp mới. Ô đó có hình gì?"
+    },
+    "choices": [
+      {
+        "en": "A square",
+        "vi": "Hình vuông"
+      },
+      {
+        "en": "A hexagon",
+        "vi": "Hình lục giác"
+      },
+      {
+        "en": "A circle",
+        "vi": "Hình tròn"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "New cells are round. They turn into hexagons while the comb is being built.",
+      "vi": "Ô mới xây có hình tròn. Trong lúc tổ được xây tiếp, các ô dần thành hình lục giác."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Honeybees keep their honey in tiny wax rooms called cells. Each cell has six sides. That shape is a hexagon.\n\nHere is a secret. When bees start a cell, it is round! Later its wall turns into six flat sides.\n\nWhy is six so good? Hexagons fit together with no gaps. They also need less wax than squares or triangles that hold the same amount. Bees must eat a lot of honey to make a little wax. So saving wax saves food!",
+      "explorer": "Try to cover a floor with round plates. However you push them, gaps are left between them. Squares, triangles and hexagons can cover the floor with no gaps at all.\n\nSo which of the three is best for a bee? The walls are made of wax, and wax is costly. To make one kilogram, bees must eat six kilograms of honey or more. Hexagons hold the same amount as squares or triangles but need less wall. Less wall means less wax, and more honey left to eat.\n\nYet the bees do not begin with hexagons. A brand new cell is round. As the comb grows, each cell is squeezed in by its neighbors, and flat walls appear where they meet. Most cells have six neighbors, so they get six sides. A cell with only five neighbors ends up with five!",
+      "adult": "Around 36 BC, the Roman writer Varro already had a theory about honeycomb: bees choose hexagons because they save material. It sounds obvious. Proving it took until 1999, when the mathematician Thomas Hales showed that no way of dividing a flat surface into equal areas uses less wall than a grid of regular hexagons.\n\nFor bees the saving matters. They make wax in their own bodies, and estimates say that one kilogram of it costs them six to more than eight kilograms of honey.\n\nBut bees do not draw hexagons from the start. Look at the edge of a growing comb and you will find round cells. Only later do the walls between them become flat.\n\nHow that happens is still argued about. One idea is that physics does the work: wax warmed by the bees is pulled straight where three walls meet, a bit like touching soap bubbles. Another is that the bees do it themselves, shaping the wax with jaws, legs and antennae. Heat cameras support the second idea, since the wax seemed too cool to flow.\n\nEither way, the bees must place each new cell neatly in the groove between two older ones. Without that careful start, there would be no hexagons at all.",
+      "deep_dive": "Take three shapes that tile a floor without gaps, and give each the same area. For an area of 1, the outline of a triangle is about 4.56 long, a square exactly 4, and a hexagon about 3.72. So a hexagon needs 7% less wall than a square and 18% less than a triangle. Could some odd mix of curved shapes do better? In 1999 Thomas Hales proved that none can.\n\nThat explains why hexagons are useful, but not how an insect makes them. New cells are round tubes. In 2013, a team in Cardiff interrupted bees at work and found circles among the newest cells and hexagons among older ones. They argued that warm wax flows at the point where three walls meet, and that surface tension pulls the walls straight.\n\nOthers disagree. German researchers filmed building bees with a heat camera and measured wax at 33.6 to 37.6 degrees Celsius. They believed it needs about 40 degrees to settle by itself, and they saw bees working it with jaws, legs and antennae. Paper wasps are a clue too, because they build hexagons from chewed wood, which never melts. A 2016 paper called the question open, noting that wax begins to soften close to the temperatures measured.\n\nThat paper also pointed to something simpler. The number of sides follows the number of neighbors. Pack equal circles tightly and each touches six others, so six flat walls are what you get.\n\nReal combs are not perfect either. Bees build small cells for workers and larger ones for drones, and the two grids do not line up. In 2021, researchers measured more than 12,000 cells and found that bees fill the awkward zones with cells of five or seven sides, often in pairs. They change the size step by step before the grids meet, which the team took as a sign of planning ahead."
+    },
+    "vi": {
+      "kids": "Ong mật cất mật trong những căn phòng tí hon làm bằng sáp, gọi là ô sáp. Mỗi ô có sáu cạnh. Đó là hình lục giác.\n\nCó một bí mật nhé: lúc ong mới xây, ô sáp lại có hình tròn! Về sau, vách tròn mới biến thành sáu mặt phẳng.\n\nSáu cạnh thì có gì hay? Các hình lục giác xếp khít nhau, không hở chỗ nào. Cùng chứa một lượng mật, chúng tốn ít sáp hơn hình vuông hay hình tam giác. Ong phải ăn rất nhiều mật mới làm ra được một chút sáp. Tiết kiệm sáp cũng là tiết kiệm thức ăn!",
+      "explorer": "Bạn thử lấy những chiếc đĩa tròn xếp kín sàn nhà mà xem. Xếp kiểu gì cũng còn khe hở. Còn hình vuông, hình tam giác đều và hình lục giác đều thì có thể phủ kín sàn, không hở chút nào.\n\nVậy trong ba hình ấy, hình nào có lợi nhất cho ong? Vách tổ làm bằng sáp, mà sáp thì rất \"đắt\". Muốn làm ra một ki-lô-gam sáp, đàn ong phải ăn từ sáu ki-lô-gam mật trở lên. Với cùng một sức chứa, hình lục giác cần ít vách hơn hình vuông và hình tam giác. Bớt vách là bớt sáp, và đàn ong còn nhiều mật để ăn hơn.\n\nThế nhưng ong không xây hình lục giác ngay từ đầu. Ô sáp mới tinh có hình tròn. Khi tổ lớn dần, các ô nằm sát vào nhau, và chỗ tiếp giáp trở thành vách phẳng. Phần lớn các ô có sáu ô bên cạnh nên có sáu cạnh. Ô nào chỉ có năm ô bên cạnh thì thành hình năm cạnh!",
+      "adult": "Khoảng năm 36 trước Công nguyên, học giả La Mã Varro đã nêu một cách giải thích về tổ ong: ong chọn hình lục giác vì hình này tiết kiệm vật liệu. Nghe thì hiển nhiên, nhưng mãi đến năm 1999 điều đó mới được chứng minh. Nhà toán học Thomas Hales chỉ ra rằng, khi chia một mặt phẳng thành các phần có diện tích bằng nhau, không cách nào tốn ít vách hơn lưới lục giác đều.\n\nVới loài ong, khoản tiết kiệm này rất đáng kể. Sáp do chính cơ thể ong tiết ra, và theo các ước tính, mỗi ki-lô-gam sáp tốn từ sáu đến hơn tám ki-lô-gam mật.\n\nTuy vậy, ong không tạo ra hình lục giác ngay từ đầu. Nhìn vào rìa một bánh tổ đang xây, ta sẽ thấy những ô tròn. Về sau, vách giữa các ô mới phẳng ra.\n\nChuyện đó diễn ra thế nào thì đến nay vẫn còn tranh luận. Có ý kiến cho rằng đó là công của vật lí: sáp được ong sưởi ấm sẽ bị kéo thẳng ở nơi ba vách gặp nhau, gần giống những bong bóng xà phòng dính vào nhau. Ý kiến khác cho rằng chính ong nắn sáp bằng hàm, chân và râu. Hình ảnh từ máy quay nhiệt ủng hộ ý kiến thứ hai, vì sáp có vẻ chưa đủ nóng để tự chảy.\n\nDù theo cách nào, ong vẫn phải đặt mỗi ô mới thật ngay ngắn vào khe giữa hai ô cũ. Thiếu bước khởi đầu cẩn thận ấy thì sẽ chẳng có hình lục giác nào cả.",
+      "deep_dive": "Hãy lấy ba hình có thể lát kín mặt sàn và cho chúng có diện tích bằng nhau. Nếu diện tích là 1 thì chu vi của tam giác đều khoảng 4,56, của hình vuông đúng bằng 4, còn của lục giác đều khoảng 3,72. Như vậy, hình lục giác cần ít vách hơn hình vuông 7% và ít hơn tam giác 18%. Liệu có kiểu ghép nào kì lạ hơn, với những cạnh cong chẳng hạn, mà tiết kiệm hơn nữa không? Năm 1999, Thomas Hales chứng minh là không.\n\nĐiều đó cho biết vì sao hình lục giác có lợi, chứ chưa cho biết một con côn trùng làm ra nó bằng cách nào. Ô mới xây là những ống tròn. Năm 2013, một nhóm nghiên cứu ở Cardiff (xứ Wales) cho đàn ong dừng tay giữa chừng và thấy những ô mới nhất có hình tròn, còn các ô cũ hơn đã thành lục giác. Theo họ, sáp ấm chảy ra ở điểm ba vách gặp nhau, rồi sức căng bề mặt kéo cho vách thẳng lại.\n\nNhiều người không đồng ý. Các nhà nghiên cứu Đức quay cảnh ong xây tổ bằng máy quay nhiệt và đo được sáp chỉ ở khoảng 33,6 đến 37,6 độ C. Theo họ, sáp phải nóng chừng 40 độ C mới tự định hình được, và họ thấy ong dùng hàm, chân, râu để nắn sáp. Ong giấy cũng là một gợi ý, vì chúng xây ô lục giác bằng gỗ nhai nhỏ, thứ không hề nóng chảy. Một bài báo năm 2016 coi đây vẫn là câu hỏi mở, vì sáp bắt đầu mềm ra ở nhiệt độ rất gần với mức đo được.\n\nBài báo ấy còn chỉ ra một điều đơn giản hơn: số cạnh của một ô bằng số ô nằm quanh nó. Khi xếp thật sát các hình tròn bằng nhau, mỗi hình chạm vào sáu hình khác, nên ta có sáu vách phẳng.\n\nTổ ong thật cũng không hoàn hảo. Ong xây ô nhỏ cho ong thợ và ô lớn hơn cho ong đực, mà hai loại lưới này không khớp nhau. Năm 2021, các nhà khoa học đo hơn 12.000 ô và thấy ong lấp những chỗ khó bằng ô năm cạnh và bảy cạnh, thường đi thành cặp. Chúng còn thay đổi kích thước từng chút một trước khi hai lưới gặp nhau. Nhóm nghiên cứu coi đó là dấu hiệu cho thấy ong biết tính trước."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some wasps build hexagons too, but not from wax. They chew wood into a kind of paper and build with that!",
+    "vi": "Một số loài ong bắp cày cũng xây ô lục giác, nhưng không dùng sáp. Chúng nhai gỗ thành một thứ giống như giấy rồi đem xây tổ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hexagon",
+        "vi": "hình lục giác"
+      },
+      "meaning": {
+        "en": "A flat shape with six straight sides.",
+        "vi": "Hình phẳng có sáu cạnh thẳng."
+      }
+    },
+    {
+      "term": {
+        "en": "cell",
+        "vi": "ô sáp"
+      },
+      "meaning": {
+        "en": "One small wax room in a bee's nest.",
+        "vi": "Một căn phòng nhỏ bằng sáp trong tổ ong."
+      }
+    },
+    {
+      "term": {
+        "en": "honeycomb",
+        "vi": "bánh tổ"
+      },
+      "meaning": {
+        "en": "A sheet of many wax cells joined together.",
+        "vi": "Tấm sáp gồm rất nhiều ô nối liền nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why are hexagons a smart choice for bees?",
+        "vi": "Vì sao hình lục giác là lựa chọn khéo léo của ong?"
+      },
+      "choices": [
+        {
+          "en": "They need less wax",
+          "vi": "Vì tốn ít sáp hơn"
+        },
+        {
+          "en": "They smell sweeter to other bees",
+          "vi": "Vì có mùi thơm hơn với các con ong khác"
+        },
+        {
+          "en": "They keep the rain out",
+          "vi": "Vì che được mưa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "For the same amount of honey, hexagons need less wall than squares or triangles.",
+        "vi": "Để chứa cùng một lượng mật, hình lục giác cần ít vách hơn hình vuông hay hình tam giác."
+      }
+    },
+    {
+      "question": {
+        "en": "What do some wasps use to build their hexagons?",
+        "vi": "Một số loài ong bắp cày xây ô lục giác bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Mud from a river",
+          "vi": "Bùn ở bờ sông"
+        },
+        {
+          "en": "Chewed wood",
+          "vi": "Gỗ nhai nhỏ"
+        },
+        {
+          "en": "Honey that has dried",
+          "vi": "Mật ong khô"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They chew wood until it becomes a kind of paper. They do not use wax as honeybees do.",
+        "vi": "Chúng nhai gỗ cho đến khi thành một thứ giống như giấy, chứ không dùng sáp như ong mật."
+      }
+    }
+  ],
+  "related": [
+    "why-bees-dance",
+    "how-ants-work-together",
+    "how-fibonacci-shows-in-flowers"
+  ],
+  "sources": [
+    {
+      "title": "Scientific Reports: The hexagonal shape of the honeycomb cells depends on the construction behavior of bees",
+      "url": "https://www.nature.com/articles/srep28341"
+    },
+    {
+      "title": "Frontiers in Psychology: Cognitive aspects of comb-building in the honeybee?",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00900/full"
+    },
+    {
+      "title": "Cornell University: Engineers may learn from bees for optimal honeycomb designs",
+      "url": "https://news.cornell.edu/index%2ephp/node/322071"
+    },
+    {
+      "title": "Thomas Hales: The Honeycomb Conjecture",
+      "url": "https://arxiv.org/abs/math/9906042"
+    },
+    {
+      "title": "Plus Magazine: Sagacity of bees",
+      "url": "https://plus.maths.org/content/plus-advent-calendar-door-24-sagacity-bees"
+    },
+    {
+      "title": "NOVA: Honeycombs' hexagons, a product of simple physics?",
+      "url": "https://www.pbs.org/wgbh/nova/article/honeycombs-hexagons-a-product-of-simple-physics/"
+    },
+    {
+      "title": "Wikipedia: Honeycomb",
+      "url": "https://en.wikipedia.org/wiki/Honeycomb"
+    }
+  ]
+}
