@@ -17,5 +17,11 @@
       "database_id": "caada167-023e-43de-a16a-f41a11163cce",
       "migrations_dir": "migrations"
     }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "PICTURES",
+      "bucket_name": "wonderlab-pictures"
+    }
   ]
 }
