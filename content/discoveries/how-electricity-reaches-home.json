@@ -1,0 +1,191 @@
+{
+  "slug": "how-electricity-reaches-home",
+  "category": "science",
+  "color": "sky",
+  "icon": "🔌",
+  "title": {
+    "en": "How does electricity reach your home?",
+    "vi": "Điện về đến nhà bạn thế nào?"
+  },
+  "hook": {
+    "en": "The power comes from far away, but the bits inside the wire hardly move.",
+    "vi": "Điện đến từ rất xa, nhưng các hạt trong dây gần như chẳng đi đâu cả."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A tall steel tower holds up power lines over a frosty field, with houses in the distance",
+      "vi": "Cột thép cao đỡ các đường dây điện trên cánh đồng phủ sương giá, xa xa là những ngôi nhà"
+    },
+    "credit": "allispossible.org.uk",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electricity_pylons_in_a_winter_landscape_(2110683466).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "You switch on a lamp. What do the tiny electrons in the wire do?",
+      "vi": "Bạn bật đèn. Các electron tí hon trong dây điện làm gì?"
+    },
+    "choices": [
+      {
+        "en": "Race all the way from the power station",
+        "vi": "Phóng một mạch từ nhà máy điện tới"
+      },
+      {
+        "en": "Wiggle back and forth in place",
+        "vi": "Rung qua rung lại tại chỗ"
+      },
+      {
+        "en": "Fall asleep",
+        "vi": "Ngủ thiếp đi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Electrons in home wires just shuffle to and fro. They all push together, and the push travels very fast.",
+      "vi": "Electron trong dây điện gia đình chỉ nhích qua nhích lại. Tất cả cùng đẩy nhau, và cú đẩy truyền đi rất nhanh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your lamp gets its power from a power station, maybe very far away. Wires join them, over hills and rivers.\n\nInside the wires are tiny things called electrons. Do they race to your lamp? No! They just wiggle back and forth. Each one pushes the next, like people in a long line. The push goes almost as fast as light!\n\nTall towers hold the strongest wires up high, out of reach. Electricity can kill. Never climb a tower, touch a fallen wire, or poke things into a socket.",
+      "explorer": "Electricity starts in a power station. There, something spins a big machine called a generator. It might be steam, falling water or wind. Then the power sets off along wires.\n\nFirst it passes through a transformer, which raises the voltage. You can think of voltage as how hard the electricity is pushed. A high voltage wastes less energy on a long trip. Near your town, other transformers bring the voltage down again, step by step, until it suits a home.\n\nWhat actually moves? Not much! In home wires, the current changes direction 100 or 120 times a second. The electrons shuffle one way, then the other, by less than the width of a hair. But they all shuffle together, and the signal races along at more than half the speed of light.\n\nHigh-voltage lines are deadly. Stay well away, and never fly a kite near them.",
+      "adult": "It is natural to picture electricity as water flowing from a power station to your kettle. The truth is odder. Mains current alternates, which means that it keeps reversing, 50 or 60 full cycles every second. The electrons in the wire move a tiny distance one way and then come back. None of them makes the journey. What travels is the push, at something like 70 percent of the speed of light.\n\nThe big problem is heat. Any current warms the wire it runs through, and that energy is lost. Engineers get around this with voltage. Raise the voltage ten times and you can deliver the same power with a tenth of the current, and the heating falls to a hundredth. So long lines run at 110,000 volts or more. The machine that makes this easy is the transformer: two coils of wire around an iron core, with no moving parts.\n\nVietnam has a striking example. Its first 500,000-volt line, switched on in May 1994, runs 1,487 kilometers from Hoa Binh to Ho Chi Minh City on more than 3,400 towers. An electrical signal could cover that distance in under a hundredth of a second.\n\nNear homes, more transformers lower the voltage to 220 volts in Vietnam, or about 120 in the United States. That is still enough to kill, so leave repairs to an electrician.",
+      "deep_dive": "How far does an electron in your lamp cord really go? Take a copper wire 2 millimeters thick carrying 1 ampere. With a steady current, the electrons would drift along at about 23 millionths of a meter per second, which is far slower than a snail. With alternating current, they reverse before they have covered even one millionth of a meter.\n\nThey are also darting about at random at enormous speeds, but those motions cancel out. Only the slight shared drift counts as current. There are so many free electrons in copper, about one for every atom, that a tiny shift of all of them is enough to run a heater.\n\nStranger still, the energy does not travel inside the metal. In the standard theory of electricity and magnetism, it flows through the electric and magnetic fields in the space just around the wire. The wire acts as a guide.\n\nAlternating current won its place largely because of the transformer. A changing current in one coil makes a changing magnetic field, and that field drives a current in a second coil. The ratio of turns sets the ratio of voltages. A steady current gives no change, so an ordinary transformer cannot use it. Modern electronics can convert high-voltage direct current too, and it is used for some very long lines and undersea cables.\n\nThe hardest part of running a grid is timing. It stores very little energy itself, so power must be made at almost the same rate as it is used. When millions of people start cooking, power stations must respond at once. If supply falls too far behind, parts of the network shut themselves down to avoid damage.\n\nStorage helps. As of 2020, most of the world's grid storage was simply water: pumped up to a high lake when power is plentiful, and let down through turbines when it is needed. About 70 to 80 percent of the energy comes back."
+    },
+    "vi": {
+      "kids": "Đèn nhà bạn lấy điện từ nhà máy điện, có khi ở rất xa. Dây điện nối hai nơi, băng qua đồi núi và sông ngòi.\n\nTrong dây có những hạt tí hon gọi là electron. Chúng có chạy đua đến đèn của bạn không? Không! Chúng chỉ rung qua rung lại. Hạt này đẩy hạt kia, như nhiều người đứng thành hàng dài. Cú đẩy ấy truyền đi gần nhanh bằng ánh sáng!\n\nNhững cột cao giữ dây điện mạnh nhất ở trên cao, ngoài tầm với. Điện có thể gây chết người. Đừng bao giờ trèo cột điện, chạm vào dây điện rơi hay chọc đồ vào ổ cắm.",
+      "explorer": "Điện bắt đầu từ nhà máy điện. Ở đó, có thứ gì đó làm quay một cỗ máy lớn gọi là máy phát điện. Đó có thể là hơi nước, thác nước hay gió. Rồi điện lên đường theo dây dẫn.\n\nTrước hết, nó đi qua máy biến áp để tăng điện áp. Bạn có thể hình dung điện áp là độ mạnh của sức đẩy dòng điện. Điện áp cao thì đi đường dài ít hao hơn. Đến gần nơi bạn ở, những máy biến áp khác lại hạ điện áp xuống từng bước, cho đến khi vừa với đồ dùng trong nhà.\n\nVậy thật ra cái gì di chuyển? Chẳng mấy! Trong dây điện ở nhà, dòng điện đổi chiều 100 lần mỗi giây. Các electron nhích sang bên này rồi lại nhích sang bên kia, chưa bằng bề rộng một sợi tóc. Nhưng tất cả cùng nhích một lúc, nên tín hiệu lao đi nhanh hơn một nửa tốc độ ánh sáng.\n\nĐường dây cao thế có thể làm chết người. Hãy tránh thật xa, và đừng bao giờ thả diều gần đó.",
+      "adult": "Ta dễ hình dung điện như dòng nước chảy từ nhà máy đến ấm đun nước. Sự thật lạ hơn thế. Điện lưới là dòng điện xoay chiều, nghĩa là nó đổi chiều liên tục, 50 hoặc 60 chu kỳ mỗi giây. Các electron trong dây nhích một quãng cực ngắn rồi quay lại. Không hạt nào đi hết hành trình. Thứ truyền đi là cú đẩy, với tốc độ khoảng 70 phần trăm tốc độ ánh sáng.\n\nVấn đề lớn là nhiệt. Dòng điện nào cũng làm nóng sợi dây nó chạy qua, và phần năng lượng ấy mất đi. Các kỹ sư giải quyết bằng điện áp. Tăng điện áp lên mười lần thì chỉ cần một phần mười dòng điện để tải cùng công suất, còn lượng nhiệt hao phí giảm xuống một phần trăm. Vì thế, đường dây dài thường có điện áp từ 110.000 vôn trở lên. Cỗ máy giúp làm việc đó dễ dàng là máy biến áp: hai cuộn dây quấn quanh lõi sắt, không có bộ phận nào chuyển động.\n\nViệt Nam có một ví dụ ấn tượng. Đường dây 500.000 vôn đầu tiên, đóng điện vào tháng 5 năm 1994, dài 1.487 km từ Hòa Bình đến Thành phố Hồ Chí Minh, đi trên hơn 3.400 cột. Tín hiệu điện có thể vượt quãng đường ấy trong chưa đầy một phần trăm giây.\n\nGần khu dân cư, các máy biến áp khác hạ điện áp xuống 220 vôn ở Việt Nam, hay khoảng 120 vôn ở Mỹ. Mức đó vẫn đủ gây chết người, nên hãy để thợ điện lo việc sửa chữa.",
+      "deep_dive": "Một electron trong dây đèn nhà bạn thật ra đi được bao xa? Lấy một sợi dây đồng dày 2 milimét, mang dòng điện 1 ampe. Nếu dòng điện không đổi chiều, các electron sẽ trôi với tốc độ khoảng 23 phần triệu mét mỗi giây, chậm hơn ốc sên rất nhiều. Với dòng điện xoay chiều, chúng quay đầu khi còn chưa đi nổi một phần triệu mét.\n\nChúng cũng lao đi lung tung với tốc độ rất lớn, nhưng những chuyển động ấy triệt tiêu lẫn nhau. Chỉ sự trôi nhẹ chung của tất cả mới là dòng điện. Trong đồng có rất nhiều electron tự do, cứ mỗi nguyên tử có khoảng một hạt, nên chỉ cần tất cả cùng nhích một chút là đủ chạy một chiếc lò sưởi.\n\nLạ hơn nữa, năng lượng không đi bên trong kim loại. Theo lý thuyết điện từ quen thuộc, nó truyền qua điện trường và từ trường ở khoảng không ngay sát quanh dây. Sợi dây đóng vai trò dẫn đường.\n\nDòng điện xoay chiều được ưa chuộng phần lớn nhờ máy biến áp. Dòng điện thay đổi trong cuộn dây thứ nhất tạo ra từ trường thay đổi, và từ trường ấy sinh ra dòng điện trong cuộn dây thứ hai. Tỉ số giữa số vòng dây quyết định tỉ số điện áp. Dòng điện không đổi thì không tạo ra sự thay đổi nào, nên máy biến áp thông thường không dùng được. Ngày nay, thiết bị điện tử cũng có thể chuyển đổi điện một chiều cao thế, và loại này được dùng cho một số đường dây rất dài hoặc cáp ngầm dưới biển.\n\nViệc khó nhất khi vận hành lưới điện là canh đúng thời điểm. Bản thân lưới điện hầu như không trữ được năng lượng, nên điện phải được phát ra gần như bằng đúng lượng đang dùng. Khi hàng triệu người cùng bắt đầu nấu cơm, các nhà máy phải đáp ứng ngay. Nếu nguồn cung hụt quá nhiều, một số phần của lưới sẽ tự ngắt để tránh hư hỏng.\n\nViệc tích trữ giúp ích rất nhiều. Tính đến năm 2020, phần lớn năng lượng dự trữ cho lưới điện trên thế giới chỉ đơn giản là nước: khi thừa điện thì bơm nước lên hồ cao, khi cần thì xả xuống qua tua-bin. Khoảng 70 đến 80 phần trăm năng lượng được lấy lại."
+    }
+  },
+  "didYouKnow": {
+    "en": "Vietnam's first 500,000-volt power line is 1,487 kilometers long. It opened in 1994 and joins the north to the south.",
+    "vi": "Đường dây 500.000 vôn đầu tiên của Việt Nam dài 1.487 km. Nó đóng điện năm 1994, nối miền Bắc với miền Nam."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "electron",
+        "vi": "electron"
+      },
+      "meaning": {
+        "en": "A tiny particle that carries electric charge.",
+        "vi": "Hạt tí hon mang điện tích."
+      }
+    },
+    {
+      "term": {
+        "en": "transformer",
+        "vi": "máy biến áp"
+      },
+      "meaning": {
+        "en": "A machine that raises or lowers voltage.",
+        "vi": "Thiết bị làm tăng hoặc giảm điện áp."
+      }
+    },
+    {
+      "term": {
+        "en": "voltage",
+        "vi": "điện áp"
+      },
+      "meaning": {
+        "en": "How strongly electricity is pushed along.",
+        "vi": "Độ mạnh của sức đẩy dòng điện."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why are the strongest wires held up on tall towers?",
+        "vi": "Vì sao dây điện mạnh nhất được đặt trên cột cao?"
+      },
+      "choices": [
+        {
+          "en": "So birds can see them",
+          "vi": "Để chim nhìn thấy"
+        },
+        {
+          "en": "To keep them cool in the wind",
+          "vi": "Để gió làm mát cho dây"
+        },
+        {
+          "en": "To keep them out of reach",
+          "vi": "Để không ai với tới"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Touching them, or even getting too near, can kill. Height keeps people safe.",
+        "vi": "Chạm vào hoặc chỉ đến quá gần cũng có thể chết người. Đặt trên cao thì an toàn hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Vietnam's long power line of 1994 join?",
+        "vi": "Đường dây dài năm 1994 của Việt Nam nối những nơi nào?"
+      },
+      "choices": [
+        {
+          "en": "The north and the south",
+          "vi": "Miền Bắc và miền Nam"
+        },
+        {
+          "en": "Two islands",
+          "vi": "Hai hòn đảo"
+        },
+        {
+          "en": "A house and its big garden",
+          "vi": "Ngôi nhà và khu vườn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It stretches 1,487 kilometers, on more than 3,400 towers.",
+        "vi": "Nó dài 1.487 km, đi trên hơn 3.400 cột điện."
+      }
+    }
+  ],
+  "related": [
+    "how-switches-work",
+    "how-wind-turbines-work",
+    "what-is-static-electricity",
+    "how-light-bulbs-glow"
+  ],
+  "sources": [
+    {
+      "title": "University of Illinois Physics: Electrons Moving in Conductors",
+      "url": "https://van.physics.illinois.edu/ask/listing/3341"
+    },
+    {
+      "title": "US Environmental Protection Agency: Electricity delivery",
+      "url": "https://www.epa.gov/node/102533"
+    },
+    {
+      "title": "Vietnam Electricity (EVN): 25 years of the North-South 500 kV line",
+      "url": "https://en.evn.com.vn/d6/news/25-years-of-safe-and-effective-operation-of-North-South-500kV-transmission-line-66-163-1453.aspx"
+    },
+    {
+      "title": "Christopher Baird, West Texas A&M: What is the speed of electricity?",
+      "url": "https://www.wtamu.edu/~cbaird/sq/2014/02/19/what-is-the-speed-of-electricity/"
+    },
+    {
+      "title": "Wikipedia: Drift velocity",
+      "url": "https://en.wikipedia.org/wiki/Drift_velocity"
+    },
+    {
+      "title": "Wikipedia: Electric power transmission",
+      "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+    },
+    {
+      "title": "Wikipedia: Transformer",
+      "url": "https://en.wikipedia.org/wiki/Transformer"
+    },
+    {
+      "title": "Wikipedia: Pumped-storage hydroelectricity",
+      "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "haumea-egg-shaped-world",
+  "category": "space",
+  "color": "ember",
+  "icon": "🥚",
+  "title": {
+    "en": "Haumea, the Egg-Shaped World",
+    "vi": "Haumea, thế giới hình quả trứng"
+  },
+  "hook": {
+    "en": "Planets are round like balls. So why does this little world look like an egg?",
+    "vi": "Các hành tinh đều tròn như quả bóng. Vậy sao thế giới nhỏ này lại giống quả trứng?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Artist's impression of the long, egg-shaped dwarf planet Haumea with a piece cut out, showing brown rock inside a layer of bluish ice",
+      "vi": "Hình họa sĩ vẽ hành tinh lùn Haumea dài như quả trứng, được cắt mở một phần để thấy đá nâu bên trong lớp băng xanh nhạt"
+    },
+    "credit": "NASA, ESA, CSA, Ralf Crawford (STScI)",
+    "license": "Public domain",
+    "sourceUrl": "https://science.nasa.gov/asset/hubble/haumea-interior-illustration-no-labels/"
+  },
+  "guess": {
+    "question": {
+      "en": "What stretched Haumea into the shape of an egg?",
+      "vi": "Điều gì đã kéo Haumea thành hình quả trứng?"
+    },
+    "choices": [
+      {
+        "en": "It spins very, very fast",
+        "vi": "Nó tự quay rất, rất nhanh"
+      },
+      {
+        "en": "A giant planet sat on it",
+        "vi": "Một hành tinh khổng lồ đè lên nó"
+      },
+      {
+        "en": "It grew inside a shell",
+        "vi": "Nó lớn lên bên trong một lớp vỏ trứng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Haumea turns all the way around in only four hours. Such a fast spin pulls a world out of its round shape.",
+      "vi": "Haumea quay hết một vòng chỉ trong bốn giờ. Quay nhanh như thế làm một thiên thể không còn giữ được hình tròn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Far away, beyond Neptune, there is a small icy world called Haumea. It is not round like a ball. It is long, like an egg!\n\nHaumea spins very fast. It turns all the way around in just four hours. The Earth needs a whole day for that.\n\nWhen something spins, its middle wants to fly outward. Haumea spins so fast that its whole body was stretched.\n\nIt has two little moons and a thin ring. What a funny egg!",
+      "explorer": "Haumea is a dwarf planet, like Pluto. It is so far out that sunlight needs about six hours on average to get there, and one trip around the Sun takes about 285 years.\n\nIts day, however, is very short. In the time the Earth turns once, Haumea turns about six times! No other world of its size that we know spins so quickly. That is why it is about twice as long as it is high.\n\nNo spacecraft has been there, and even the best telescopes see only a dot. So how do we know its shape? In 2017 Haumea passed in front of a star, and for a moment the star went dark. People at different places timed how long that lasted. Together the times showed how wide Haumea is.\n\nThe star also blinked shortly before and after. That gave away something nobody expected: a ring!",
+      "adult": "Gravity tries to pull every big world into a ball. Spinning works against it, most strongly at the equator. The Earth is therefore a tiny bit thicker around the middle. In Haumea the effect is extreme. It measures about 2,000 kilometers at the equator but only about half as much from pole to pole. If it turned much faster still, it could break in two.\n\nHaumea also has relatives. About a dozen icy bodies travel on similar paths and have the same kind of surface, bright with water ice. They seem to be pieces of Haumea. No other family like this is known in the Kuiper Belt, the wide zone of icy worlds beyond Neptune.\n\nFor years most people thought that one huge crash explained everything: the spin, the moons and the family. But the pieces are moving apart more gently than you would expect after such a crash. So researchers are looking for other answers. Perhaps Haumea once merged with a big moon. Or perhaps it spun itself so fast that ice flew off.\n\nIts name comes from Hawaii, where Haumea is a goddess of birth. The moons Hi'iaka and Namaka are named after two of her daughters.",
+      "deep_dive": "Imagine a skater who pulls in their arms and turns faster. According to computer models published in 2022, something like this happened inside Haumea. Heavy rock sank to the middle while light ice rose. With more of its mass near the axis, Haumea sped up until ice was flung off its surface. Those pieces became the family. Later, water soaked into the rock and turned it into clay, which takes up more room. The core swelled, and the spin slowed to what we see today.\n\nA second team, also in 2022, tells it differently. In their version Haumea and a large moon merged while Neptune was still moving outward through the young solar system. Neptune's pull then blurred the tracks of the pieces. Both stories fit many of the clues, and the question is still open.\n\nWhat is inside? In December 2026 a team published the result of 20 years of Hubble images. They had followed the two moons very precisely, because the moons' paths reveal how Haumea's gravity is spread out. A body that is the same all the way through does not fit the data. A core of rock under roughly 160 kilometers of ice fits better.\n\nThere is one more puzzle: the shape does not quite match today's spin. Perhaps Haumea once turned even faster, took on its form then, and froze solid. In that case the egg is a kind of fossil, a memory of a wilder time.\n\nUnder the ice there may once have been an ocean, warmed by the rock below. It would have lasted for perhaps hundreds of millions of years. Today it has most likely been gone for a very long time."
+    },
+    "vi": {
+      "kids": "Ở rất xa, phía ngoài Sao Hải Vương, có một thế giới băng giá nhỏ tên là Haumea. Nó không tròn như quả bóng. Nó dài dài, như quả trứng!\n\nHaumea tự quay rất nhanh. Nó quay hết một vòng chỉ trong bốn giờ. Trái Đất thì cần cả một ngày.\n\nKhi một vật quay, phần giữa của nó như muốn văng ra ngoài. Haumea quay nhanh đến nỗi cả thân mình bị kéo dài ra.\n\nNó có hai mặt trăng nhỏ và một vành đai mảnh. Quả trứng này ngộ thật!",
+      "explorer": "Haumea là một hành tinh lùn, giống như Sao Diêm Vương. Nó ở xa đến mức ánh sáng Mặt Trời trung bình phải đi khoảng sáu giờ mới tới, và nó mất chừng 285 năm để đi hết một vòng quanh Mặt Trời.\n\nThế nhưng một ngày của nó lại rất ngắn. Trong lúc Trái Đất quay được một vòng, Haumea đã quay khoảng sáu vòng! Trong số các thiên thể cỡ đó mà ta biết, không có thiên thể nào quay nhanh như vậy. Vì thế chiều dài của nó gấp khoảng hai lần chiều cao.\n\nChưa có tàu vũ trụ nào đến đó, và ngay cả kính thiên văn tốt nhất cũng chỉ thấy một chấm sáng. Vậy làm sao ta biết được hình dạng của nó? Năm 2017, Haumea đi ngang qua trước một ngôi sao, và ngôi sao tối đi trong chốc lát. Người ta ở nhiều nơi khác nhau đo xem ngôi sao bị che bao lâu. Ghép các số đo lại, họ biết được Haumea rộng chừng nào.\n\nNgôi sao còn chớp tắt ngay trước và ngay sau đó. Nhờ vậy lộ ra một điều không ai ngờ tới: một vành đai!",
+      "adult": "Lực hấp dẫn luôn cố kéo mọi thiên thể lớn thành hình cầu. Sự tự quay thì chống lại, mạnh nhất là ở xích đạo. Vì thế Trái Đất hơi phình ra một chút ở giữa. Ở Haumea, hiệu ứng này mạnh đến cực độ. Nó rộng khoảng 2.000 kilômét ở xích đạo, nhưng từ cực này đến cực kia chỉ chừng một nửa. Nếu quay nhanh hơn nhiều nữa, nó có thể vỡ làm đôi.\n\nHaumea còn có họ hàng. Khoảng một chục thiên thể băng giá đi trên những quỹ đạo tương tự và có bề mặt giống nó, sáng nhờ băng nước. Có vẻ chúng là những mảnh của Haumea. Trong vành đai Kuiper, vùng rộng lớn gồm các thiên thể băng giá phía ngoài Sao Hải Vương, người ta chưa biết gia đình nào khác như thế.\n\nNhiều năm liền, phần lớn mọi người cho rằng một cú va chạm khủng khiếp giải thích được tất cả: tốc độ quay, các mặt trăng và cả gia đình ấy. Nhưng các mảnh lại tản ra nhẹ nhàng hơn mức ta chờ đợi sau một cú va chạm như vậy. Vì thế các nhà nghiên cứu đang tìm lời giải khác. Có thể Haumea từng nhập làm một với một mặt trăng lớn. Cũng có thể nó tự quay nhanh đến mức băng văng ra ngoài.\n\nTên của nó đến từ Hawaii, nơi Haumea là nữ thần của sự sinh nở. Hai mặt trăng Hi'iaka và Namaka mang tên hai người con gái của bà.",
+      "deep_dive": "Hãy hình dung một người trượt băng thu tay lại và xoay nhanh hơn. Theo các mô hình máy tính công bố năm 2022, bên trong Haumea từng xảy ra chuyện tương tự. Đá nặng chìm vào giữa, còn băng nhẹ nổi lên. Khi khối lượng dồn về gần trục quay, Haumea quay nhanh dần cho tới lúc băng văng khỏi bề mặt. Những mảnh ấy trở thành gia đình của nó. Về sau, nước ngấm vào đá và biến đá thành đất sét, thứ chiếm nhiều chỗ hơn. Lõi phồng lên, và tốc độ quay chậm lại như ta thấy ngày nay.\n\nMột nhóm khác, cũng trong năm 2022, lại kể câu chuyện khác. Theo họ, Haumea và một mặt trăng lớn đã nhập làm một khi Sao Hải Vương còn đang dịch dần ra phía ngoài trong hệ Mặt Trời non trẻ. Sau đó, lực hút của Sao Hải Vương làm nhòa dấu vết đường đi của các mảnh. Cả hai câu chuyện đều khớp với nhiều manh mối, và câu hỏi này vẫn còn để ngỏ.\n\nBên trong nó có gì? Tháng 12 năm 2026, một nhóm nghiên cứu công bố kết quả từ 20 năm ảnh chụp của kính Hubble. Họ đã theo dõi hai mặt trăng thật chính xác, vì đường đi của chúng cho biết lực hấp dẫn của Haumea phân bố ra sao. Một thiên thể giống hệt nhau từ ngoài vào trong thì không khớp với số liệu. Một lõi đá nằm dưới lớp băng dày chừng 160 kilômét thì khớp hơn.\n\nCòn một điều khó hiểu nữa: hình dạng của nó không hoàn toàn hợp với tốc độ quay hiện nay. Có lẽ Haumea từng quay còn nhanh hơn, có hình dạng này từ lúc đó rồi đông cứng lại. Nếu vậy, quả trứng ấy giống như một hóa thạch, lưu giữ ký ức về một thời dữ dội hơn.\n\nDưới lớp băng có thể từng có một đại dương, được đá bên dưới sưởi ấm. Nó có lẽ đã tồn tại hàng trăm triệu năm. Ngày nay, nhiều khả năng nó đã biến mất từ rất lâu rồi."
+    }
+  },
+  "didYouKnow": {
+    "en": "One team that found Haumea nicknamed it Santa. For a while its two moons were called Rudolph and Blitzen, like Santa's reindeer!",
+    "vi": "Một nhóm tìm ra Haumea từng đặt biệt danh cho nó là Ông già Noel. Có thời hai mặt trăng của nó được gọi là Rudolph và Blitzen, tên hai con tuần lộc kéo xe cho ông!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dwarf planet",
+        "vi": "hành tinh lùn"
+      },
+      "meaning": {
+        "en": "A world that goes around the Sun like a planet but is smaller and shares its path with others.",
+        "vi": "Thiên thể quay quanh Mặt Trời như hành tinh, nhưng nhỏ hơn và có nhiều thiên thể khác cùng ở trên đường đi."
+      }
+    },
+    {
+      "term": {
+        "en": "equator",
+        "vi": "xích đạo"
+      },
+      "meaning": {
+        "en": "The line around the middle of a world, halfway between its poles.",
+        "vi": "Đường vòng quanh giữa một thiên thể, cách đều hai cực."
+      }
+    },
+    {
+      "term": {
+        "en": "ring",
+        "vi": "vành đai"
+      },
+      "meaning": {
+        "en": "A flat band of small pieces that circle a planet.",
+        "vi": "Dải phẳng gồm nhiều mảnh nhỏ quay quanh một hành tinh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How long does Haumea take to turn around once?",
+        "vi": "Haumea mất bao lâu để tự quay hết một vòng?"
+      },
+      "choices": [
+        {
+          "en": "About a whole month",
+          "vi": "Khoảng một tháng"
+        },
+        {
+          "en": "About four hours",
+          "vi": "Khoảng bốn giờ"
+        },
+        {
+          "en": "About ten seconds",
+          "vi": "Khoảng mười giây"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Its day is much shorter than ours, which lasts 24 hours.",
+        "vi": "Một ngày của nó ngắn hơn nhiều so với ngày 24 giờ của ta."
+      }
+    },
+    {
+      "question": {
+        "en": "What goes around Haumea?",
+        "vi": "Có gì quay quanh Haumea?"
+      },
+      "choices": [
+        {
+          "en": "Only a few airplanes",
+          "vi": "Chỉ có vài chiếc máy bay"
+        },
+        {
+          "en": "The Sun and the Earth",
+          "vi": "Mặt Trời và Trái Đất"
+        },
+        {
+          "en": "Two moons and a ring",
+          "vi": "Hai mặt trăng và một vành đai"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Little Haumea has two small moons and even a thin ring.",
+        "vi": "Haumea bé nhỏ có hai mặt trăng nhỏ và cả một vành đai mảnh."
+      }
+    }
+  ],
+  "related": [
+    "why-planets-are-round",
+    "plutos-heart",
+    "why-pluto-is-a-dwarf-planet",
+    "ceres-dwarf-planet"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Haumea",
+      "url": "https://science.nasa.gov/dwarf-planets/haumea/"
+    },
+    {
+      "title": "NASA: Hubble data helps crack egg-shaped dwarf planet's interior (2026)",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+    },
+    {
+      "title": "NASA: Origins of dwarf planet Haumea (2022)",
+      "url": "https://www.nasa.gov/solar-system/nasa-studies-origins-of-weird-solar-system-object-dwarf-planet-haumea"
+    },
+    {
+      "title": "Brigham Young University: Mystery of Haumea's formation (2022)",
+      "url": "https://physics.byu.edu/department/news/2022-05-mystery-of-haumeas-formation-solved"
+    },
+    {
+      "title": "Wikipedia: Haumea",
+      "url": "https://en.wikipedia.org/wiki/Haumea"
+    }
+  ]
+}

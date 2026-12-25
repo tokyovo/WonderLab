@@ -1,0 +1,179 @@
+{
+  "slug": "why-planets-are-round",
+  "category": "space",
+  "color": "earth",
+  "icon": "🔵",
+  "title": {
+    "en": "Why Planets Are Round",
+    "vi": "Vì sao các hành tinh hình tròn?"
+  },
+  "hook": {
+    "en": "No planet is a cube, and small space rocks look like potatoes. Who shapes them?",
+    "vi": "Chẳng có hành tinh nào hình hộp, còn đá vũ trụ nhỏ lại giống củ khoai. Ai nặn ra chúng?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Saturn's big round moon Titan behind the bright rings, with the tiny lumpy moon Epimetheus above them",
+      "vi": "Mặt trăng Titan to và tròn của Sao Thổ nằm sau vành đai sáng, phía trên là mặt trăng Epimetheus bé xíu, méo mó"
+    },
+    "credit": "NASA/JPL/Space Science Institute",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA07786"
+  },
+  "guess": {
+    "question": {
+      "en": "In the picture the big moon is round and the tiny one is lumpy. Why is the tiny one not round?",
+      "vi": "Trong ảnh, mặt trăng lớn thì tròn, mặt trăng bé thì méo. Vì sao mặt trăng bé không tròn?"
+    },
+    "choices": [
+      {
+        "en": "Somebody has bitten off a piece",
+        "vi": "Có ai đó đã cắn mất một miếng"
+      },
+      {
+        "en": "It is still too young to be round",
+        "vi": "Nó còn quá non nên chưa kịp tròn"
+      },
+      {
+        "en": "Its gravity is too weak",
+        "vi": "Lực hấp dẫn của nó quá yếu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Gravity pulls everything toward the middle. A big world pulls hard enough to make itself round, but a tiny one does not.",
+      "vi": "Lực hấp dẫn kéo mọi thứ về phía tâm. Thiên thể lớn kéo đủ mạnh để tự làm mình tròn, còn thiên thể bé thì không."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "All eight planets are round. Nobody rolled them into balls. They did it themselves!\n\nEvery planet has gravity. That is the pull that brings you back down when you jump. Gravity pulls from every side toward the middle. Bits that stick out too far are pulled in. In the end the planet is a ball.\n\nA small space rock has only a little gravity. It cannot pull itself into shape. So it stays lumpy, like a potato!",
+      "explorer": "A planet begins as dust and rocks that bump together and stick. The bigger the lump gets, the stronger its gravity becomes. It pulls on every part, always toward the center. The shape in which everything has come as close to the center as it can is a ball.\n\nBut rock is stiff and pushes back. In a small lump the rock wins, and the lump keeps its odd shape. In a big one gravity wins.\n\nSaturn's moon Epimetheus is about 116 kilometers across and looks like a potato. Its neighbor Titan is 5,150 kilometers across and beautifully round.\n\nEven planets are not perfect balls. They spin, and that makes them bulge around the middle. Saturn is the most squashed of the eight. It is about a tenth wider than it is high. The Earth is off by only 0.3 percent.",
+      "adult": "Where is the border between potato and ball? Two researchers worked it out from how strong rock and ice are. They found that the change comes at a radius of roughly 200 to 300 kilometers. The border is not sharp, though. Saturn's moon Mimas, less than 400 kilometers wide, is quite round, while the larger asteroid Vesta, at about 520 kilometers, clearly is not.\n\nBeing round even became part of the rules. In 2006 astronomers decided that a planet must be heavy enough to pull itself into a nearly round shape. Dwarf planets such as Pluto pass that test as well. They fail another one, because they have not cleared the neighborhood of their path.\n\nGravity also has a say in how high mountains can be. On Mars, where it is weaker, the volcano Olympus Mons rises more than 21 kilometers, about two and a half times as high as Mount Everest. Weak gravity is one reason. Another is that the ground there does not drift away from the hot spot that feeds the volcano.\n\nCompared with the whole planet, even such a giant is only a small bump. Mars is still a ball.",
+      "deep_dive": "Scientists call the balance behind this hydrostatic equilibrium. At every depth, the pressure from below holds up the weight of everything above. A liquid reaches this state by itself. Solid rock can resist, but only up to a point. When the weight of a tall bulge becomes greater than the strength of the rock underneath, the rock gives way.\n\nFor a spinning body the balanced shape is not a sphere but a slightly flattened one. This has a curious result on the Earth. Measured from sea level, Mount Everest is the highest mountain. Measured from the center of the Earth, however, the winner is Chimborazo in Ecuador. It stands almost on the equator, where the planet bulges, and so its top is about 2 kilometers farther from the center.\n\nWorlds can also carry an old shape around with them. Saturn's moon Iapetus is almost 1,470 kilometers wide and yet does not have the balanced shape. It has a ridge along its equator and looks a bit like a walnut. The distant dwarf planet Quaoar does not match its present spin either. It may have frozen solid when it was turning faster.\n\nThe most extreme balls in space are neutron stars, the crushed remains of dead stars. They squeeze about as much mass as the Sun has into a ball the size of a city. Their gravity is so strong that, according to a study from 2021, the highest \"mountains\" on them would be less than a millimeter tall. So the rule holds from potatoes to stars: the stronger the pull, the smoother the ball."
+    },
+    "vi": {
+      "kids": "Cả tám hành tinh đều tròn. Không ai vo chúng thành viên cả. Chúng tự làm đấy!\n\nHành tinh nào cũng có lực hấp dẫn. Đó là lực kéo bạn trở xuống khi bạn nhảy lên. Lực hấp dẫn kéo từ mọi phía về giữa. Chỗ nào nhô ra quá xa thì bị kéo vào. Cuối cùng, hành tinh thành một quả cầu.\n\nMột tảng đá vũ trụ nhỏ chỉ có chút xíu lực hấp dẫn. Nó không thể tự kéo mình cho tròn. Thế là nó cứ méo mó như củ khoai!",
+      "explorer": "Một hành tinh bắt đầu từ bụi và đá va vào nhau rồi dính lại. Khối ấy càng lớn thì lực hấp dẫn của nó càng mạnh. Lực này kéo mọi phần, luôn hướng về tâm. Hình mà trong đó mọi thứ đều ở gần tâm nhất có thể chính là hình cầu.\n\nNhưng đá thì cứng và chống lại. Ở khối nhỏ, đá thắng, nên khối ấy giữ nguyên hình thù kỳ lạ. Ở khối lớn, lực hấp dẫn thắng.\n\nEpimetheus, một mặt trăng của Sao Thổ, rộng khoảng 116 kilômét và trông như củ khoai. Titan ở gần đó rộng 5.150 kilômét và tròn trịa tuyệt đẹp.\n\nNgay cả các hành tinh cũng không tròn hoàn hảo. Chúng tự quay, và điều đó làm chúng phình ra ở giữa. Sao Thổ là hành tinh dẹt nhất trong tám hành tinh. Bề ngang của nó lớn hơn bề cao khoảng một phần mười. Trái Đất thì chỉ lệch 0,3 phần trăm.",
+      "adult": "Ranh giới giữa củ khoai và quả cầu nằm ở đâu? Hai nhà nghiên cứu đã tính ra từ độ bền của đá và băng. Họ thấy sự chuyển đổi xảy ra ở bán kính chừng 200 đến 300 kilômét. Nhưng ranh giới này không rõ rệt. Mimas, mặt trăng của Sao Thổ, rộng chưa tới 400 kilômét mà khá tròn, còn tiểu hành tinh Vesta lớn hơn, khoảng 520 kilômét, thì rõ ràng không tròn.\n\nHình tròn còn được đưa vào quy định. Năm 2006, các nhà thiên văn quyết định rằng một hành tinh phải đủ nặng để tự kéo mình thành hình gần tròn. Các hành tinh lùn như Sao Diêm Vương cũng qua được bài kiểm tra này. Chúng trượt ở một bài khác, vì chưa dọn sạch vùng quanh đường đi của mình.\n\nLực hấp dẫn còn góp phần quyết định núi có thể cao đến đâu. Trên Sao Hỏa, nơi lực này yếu hơn, núi lửa Olympus Mons cao hơn 21 kilômét, gấp khoảng hai lần rưỡi đỉnh Everest. Lực hấp dẫn yếu là một lý do. Một lý do khác là mặt đất ở đó không trôi khỏi điểm nóng nuôi ngọn núi lửa.\n\nSo với cả hành tinh, ngọn núi khổng lồ ấy vẫn chỉ là một cục u nhỏ. Sao Hỏa vẫn là một quả cầu.",
+      "deep_dive": "Các nhà khoa học gọi sự cân bằng đứng sau chuyện này là cân bằng thủy tĩnh. Ở mỗi độ sâu, áp suất từ bên dưới đỡ lấy sức nặng của mọi thứ bên trên. Chất lỏng tự đạt tới trạng thái ấy. Đá rắn thì có thể cưỡng lại, nhưng chỉ đến một mức nào đó. Khi sức nặng của một chỗ nhô cao vượt quá độ bền của lớp đá bên dưới, đá sẽ chịu thua.\n\nVới một thiên thể tự quay, hình cân bằng không phải là hình cầu mà hơi dẹt. Điều này dẫn tới một chuyện lạ trên Trái Đất. Tính từ mực nước biển, Everest là ngọn núi cao nhất. Nhưng nếu tính từ tâm Trái Đất, quán quân lại là Chimborazo ở Ecuador. Nó nằm gần sát xích đạo, nơi hành tinh phình ra, nên đỉnh của nó xa tâm hơn khoảng 2 kilômét.\n\nCó những thiên thể còn mang theo hình dạng cũ của mình. Iapetus, một mặt trăng của Sao Thổ, rộng gần 1.470 kilômét mà vẫn không có hình cân bằng. Nó có một dãy núi dài dọc xích đạo và trông hơi giống quả óc chó. Hành tinh lùn Quaoar xa xôi cũng không khớp với tốc độ quay hiện nay của nó. Có thể nó đã đông cứng từ khi còn quay nhanh hơn.\n\nNhững quả cầu cực đoan nhất trong vũ trụ là sao neutron, phần còn lại bị nén chặt của những ngôi sao đã chết. Chúng ép một khối lượng cỡ Mặt Trời vào quả cầu chỉ bằng một thành phố. Lực hấp dẫn của chúng mạnh đến mức, theo một nghiên cứu năm 2021, những \"ngọn núi\" cao nhất trên đó chưa tới một milimét. Vậy là từ củ khoai cho đến ngôi sao, quy luật vẫn đúng: lực kéo càng mạnh, quả cầu càng nhẵn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Mercury and Venus are the roundest planets. Saturn is the most squashed, because it is big and spins very fast.",
+    "vi": "Sao Thủy và Sao Kim là hai hành tinh tròn nhất. Sao Thổ dẹt nhất, vì nó to và tự quay rất nhanh."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "lực hấp dẫn"
+      },
+      "meaning": {
+        "en": "The pull that draws things toward each other.",
+        "vi": "Lực kéo các vật lại gần nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "center",
+        "vi": "tâm"
+      },
+      "meaning": {
+        "en": "The point right in the middle of a ball.",
+        "vi": "Điểm ở chính giữa quả cầu."
+      }
+    },
+    {
+      "term": {
+        "en": "equator",
+        "vi": "xích đạo"
+      },
+      "meaning": {
+        "en": "The line around the middle of a planet, halfway between its poles.",
+        "vi": "Đường vòng quanh giữa hành tinh, cách đều hai cực."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does a planet's gravity pull things?",
+        "vi": "Lực hấp dẫn của hành tinh kéo mọi thứ về đâu?"
+      },
+      "choices": [
+        {
+          "en": "Up into the sky",
+          "vi": "Lên tận trên trời cao"
+        },
+        {
+          "en": "Toward its middle",
+          "vi": "Về phía giữa của nó"
+        },
+        {
+          "en": "Around in circles",
+          "vi": "Chạy vòng vòng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The pull comes from every side toward the middle, and that makes a ball.",
+        "vi": "Lực kéo từ mọi phía về giữa, và như thế tạo thành quả cầu."
+      }
+    },
+    {
+      "question": {
+        "en": "Which planet is the most squashed?",
+        "vi": "Hành tinh nào dẹt nhất?"
+      },
+      "choices": [
+        {
+          "en": "Saturn",
+          "vi": "Sao Thổ"
+        },
+        {
+          "en": "Venus",
+          "vi": "Sao Kim"
+        },
+        {
+          "en": "Mercury",
+          "vi": "Sao Thủy"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Saturn is big and spins very fast, so it bulges around the middle.",
+        "vi": "Sao Thổ to và tự quay rất nhanh nên phình ra ở giữa."
+      }
+    }
+  ],
+  "related": [
+    "haumea-egg-shaped-world",
+    "what-is-gravity",
+    "why-planets-orbit-one-way",
+    "why-pluto-is-a-dwarf-planet"
+  ],
+  "sources": [
+    {
+      "title": "NASA Space Place: Why Are Planets Round?",
+      "url": "https://spaceplace.nasa.gov/planets-round/en/"
+    },
+    {
+      "title": "Lineweaver and Norman: The Potato Radius (arXiv)",
+      "url": "https://arxiv.org/abs/1004.1091"
+    },
+    {
+      "title": "NASA: Stunning Vistas (Epimetheus and Titan)",
+      "url": "https://science.nasa.gov/photojournal/stunning-vistas/"
+    },
+    {
+      "title": "Royal Astronomical Society: Millimetre-tall mountains on neutron stars (2021)",
+      "url": "https://ras.ac.uk/news-and-press/news/bugs-life-millimetre-tall-mountains-neutron-stars"
+    },
+    {
+      "title": "Wikipedia: Hydrostatic equilibrium",
+      "url": "https://en.wikipedia.org/wiki/Hydrostatic_equilibrium"
+    }
+  ]
+}
