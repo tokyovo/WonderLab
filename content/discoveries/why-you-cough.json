@@ -1,0 +1,187 @@
+{
+  "slug": "why-you-cough",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "😷",
+  "title": {
+    "en": "Why you cough",
+    "vi": "Vì sao bạn ho?"
+  },
+  "hook": {
+    "en": "A cough is a little explosion, and your throat sets it up in a flash.",
+    "vi": "Mỗi tiếng ho là một vụ nổ nhỏ, và cổ họng chuẩn bị nó trong nháy mắt."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child coughing into the bent elbow",
+      "vi": "Hình vẽ một em nhỏ ho vào khuỷu tay gập lại"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What happens in your throat just before a cough bursts out?",
+      "vi": "Ngay trước khi tiếng ho bật ra, chuyện gì xảy ra trong cổ họng bạn?"
+    },
+    "choices": [
+      {
+        "en": "It fills with water",
+        "vi": "Nó đầy nước"
+      },
+      {
+        "en": "A tiny door shuts",
+        "vi": "Một cánh cửa tí hon đóng lại"
+      },
+      {
+        "en": "It turns cold",
+        "vi": "Nó lạnh đi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The door closes while your muscles squeeze the air. Then it flies open, and the air shoots out.",
+      "vi": "Cửa đóng lại trong khi các cơ ép không khí. Rồi cửa bật mở và không khí phóng ra."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A crumb or some dust tickles your throat. Cough! Out it goes.\n\nFirst you take a quick breath in. Then a tiny door in your throat shuts. Your muscles squeeze, and the air is trapped. Pop! The door flies open and the air rushes out. It takes the dust with it.\n\nA cough keeps your lungs clean. Even healthy children cough about ten times a day. Cough into your elbow, so that your germs do not fly to other people!",
+      "explorer": "Your airways are lined with sticky mucus. It catches dust and germs before they get deep into your lungs. Tiny hairs, called cilia, sweep the mucus up toward your throat, and you swallow it without noticing. When that is not enough, your body coughs.\n\nSensors in the voice box and the windpipe notice that something is wrong. They send a message to the brain, and then everything happens very quickly. You breathe in. The vocal cords close like a pair of doors. The muscles of your chest and belly push, but the air cannot escape. When the doors open, it bursts out and drags mucus and dust along.\n\nIs it bad to cough? Not always. British researchers recorded 41 healthy schoolchildren for a day and a night. They coughed about 11 times on average, and one of them 34 times!\n\nCoughs also carry germs. That is why it is polite to cough into your elbow and not into your hand.",
+      "adult": "A cough is one of the body's best cleaning tools. It protects the lungs in three steps: a quick breath in, a push against a closed throat, and a sudden release. The sound you hear comes at the moment when the vocal cords spring apart.\n\nHow fast is the air? Here you can see why numbers need checking. Some pages say more than 160 kilometers per hour. The American Lung Association says close to 50 miles per hour, which is 80 kilometers per hour. When researchers filmed the coughs of 20 volunteers with a method that makes moving air visible, they measured much less: from about 8 up to 50 kilometers per hour. Part of the difference is the place. Air is fastest inside the narrowed airways and slows down as soon as it leaves the mouth.\n\nSome coughing is part of a normal day. In a British study, 41 healthy children coughed between 1 and 34 times in 24 hours. During a cold it is far more, because the lining of the airways is irritated and makes extra mucus.\n\nFor viruses, that is a free ride. Each cough sends out droplets that can carry them to the next person. An elbow or a tissue catches many of these.\n\nA cough that lasts for weeks, or comes with trouble breathing, should be looked at by a doctor. The cough itself is usually not the illness. It is a sign that something is bothering the airways.",
+      "deep_dive": "The sensors for coughing are not spread evenly. They are densest where they matter most: in the voice box, and at the point where the windpipe divides into two. Their signals travel along the vagus nerve to the brainstem, which coordinates the diaphragm, the vocal cords, and the muscles of the ribs and belly.\n\nDuring the closed phase, pressure builds up in the chest. When the vocal cords open, something surprising happens: the large airways are squeezed almost flat. That sounds like a disadvantage, but it is the trick. The same amount of air has to pass through a narrow slit, so it goes faster and tears mucus off the walls.\n\nThe vagus nerve has a small branch that leads to the ear canal. In a few people, touching it triggers a cough. Doctors know this as the ear-cough reflex, and sometimes notice it while examining ears. The brain is simply mixing up two branches of the same nerve. (Never try this yourself. Nothing belongs inside your ear.)\n\nA cough is not only a reflex, either. You can cough on purpose, and to some degree you can hold a cough back during a concert. Brain scans show that regions far above the brainstem take part, especially those for noticing an urge and for stopping an action. This matters for medicine. Many adults have a cough that goes on for more than eight weeks, sometimes with no visible cause in the lungs. Researchers now suspect that the nerves themselves, or the brain's control of them, have become too sensitive, so that even a weak trigger sets them off. Why this happens in some people and not in others is still an open question."
+    },
+    "vi": {
+      "kids": "Một mẩu vụn bánh hay hạt bụi làm cổ họng bạn ngứa ngứa. Khụ! Nó văng ra ngoài.\n\nĐầu tiên, bạn hít nhanh một hơi. Rồi một cánh cửa tí hon trong cổ họng đóng lại. Các cơ ép mạnh, không khí bị nhốt bên trong. Bụp! Cửa bật mở, không khí ùa ra và cuốn theo hạt bụi.\n\nHo giúp phổi bạn sạch sẽ. Trẻ em khỏe mạnh mỗi ngày cũng ho khoảng mười lần. Nhớ ho vào khuỷu tay để vi trùng không bay sang người khác nhé!",
+      "explorer": "Bên trong đường thở của bạn có một lớp chất nhầy dính. Nó giữ bụi và vi trùng lại trước khi chúng lọt sâu vào phổi. Những sợi lông tí hon gọi là lông chuyển quét chất nhầy lên phía cổ họng, rồi bạn nuốt đi mà chẳng hay biết. Khi như thế vẫn chưa đủ, cơ thể sẽ ho.\n\nCác cảm biến ở thanh quản và khí quản nhận ra có gì đó không ổn. Chúng báo cho não, và mọi việc diễn ra rất nhanh. Bạn hít vào. Hai dây thanh khép lại như hai cánh cửa. Cơ ngực và cơ bụng đẩy, nhưng không khí chưa thoát ra được. Khi cửa mở, không khí bật ra, kéo theo chất nhầy và bụi.\n\nHo có phải lúc nào cũng xấu không? Không hẳn. Các nhà nghiên cứu ở Anh ghi âm 41 học sinh khỏe mạnh suốt một ngày một đêm. Trung bình mỗi em ho khoảng 11 lần, có em ho tới 34 lần!\n\nKhi ho, bạn cũng làm vi trùng bay ra. Vì thế, hãy ho vào khuỷu tay, đừng ho vào bàn tay.",
+      "adult": "Ho là một trong những công cụ làm sạch tốt nhất của cơ thể. Nó bảo vệ phổi qua ba bước: hít nhanh một hơi, đẩy khi cổ họng đang đóng kín, rồi thả ra đột ngột. Tiếng ho mà bạn nghe thấy phát ra đúng lúc hai dây thanh bật mở.\n\nKhông khí phóng ra nhanh đến mức nào? Chuyện này cho thấy vì sao các con số cần được kiểm tra. Có trang viết là hơn 160 kilômét một giờ. Hiệp hội Phổi Hoa Kỳ thì viết là gần 80 kilômét một giờ. Còn khi các nhà nghiên cứu quay phim cơn ho của 20 người tình nguyện bằng một phương pháp giúp nhìn thấy luồng khí, họ đo được thấp hơn nhiều: từ khoảng 8 đến 50 kilômét một giờ. Một phần khác biệt nằm ở vị trí đo. Không khí chạy nhanh nhất trong đường thở bị bóp hẹp và chậm lại ngay khi ra khỏi miệng.\n\nHo đôi chút là chuyện bình thường trong ngày. Trong một nghiên cứu ở Anh, 41 trẻ khỏe mạnh ho từ 1 đến 34 lần trong 24 giờ. Khi bị cảm, số lần ho tăng lên nhiều, vì niêm mạc đường thở bị kích ứng và tiết thêm chất nhầy.\n\nVới virus, đó là chuyến xe miễn phí. Mỗi lần ho, những giọt nhỏ bắn ra có thể mang virus sang người khác. Khuỷu tay hoặc khăn giấy sẽ chặn được phần nhiều.\n\nNếu ho kéo dài nhiều tuần hoặc kèm khó thở thì nên đi khám bác sĩ. Bản thân cơn ho thường không phải là bệnh. Nó là dấu hiệu cho thấy có gì đó đang quấy rầy đường thở.",
+      "deep_dive": "Các cảm biến gây ho không phân bố đều. Chúng dày nhất ở những chỗ quan trọng nhất: thanh quản, và nơi khí quản chia làm hai. Tín hiệu của chúng chạy theo dây thần kinh phế vị (còn gọi là dây thần kinh lang thang) đến thân não. Từ đây, thân não phối hợp cơ hoành, dây thanh, các cơ liên sườn và cơ bụng.\n\nTrong lúc cổ họng đóng, áp suất trong lồng ngực tăng lên. Khi dây thanh mở, một điều bất ngờ xảy ra: các đường thở lớn bị ép gần như dẹt lại. Nghe có vẻ bất lợi, nhưng đó chính là mẹo hay. Cũng lượng khí ấy phải chui qua một khe hẹp, nên nó chạy nhanh hơn và giật chất nhầy khỏi thành ống.\n\nDây thần kinh phế vị có một nhánh nhỏ dẫn đến ống tai. Ở một số ít người, chạm vào đó sẽ gây ho. Bác sĩ gọi đây là phản xạ tai - ho và đôi khi nhận ra nó lúc khám tai. Chẳng qua não đã nhầm lẫn giữa hai nhánh của cùng một dây thần kinh. (Bạn đừng bao giờ tự thử. Không được đưa bất cứ thứ gì vào tai.)\n\nHo cũng không chỉ là phản xạ. Bạn có thể cố ý ho, và ở một mức nào đó, có thể nhịn ho trong buổi hòa nhạc. Ảnh chụp não cho thấy có những vùng nằm cao hơn thân não nhiều cùng tham gia, nhất là các vùng giúp nhận ra cơn thôi thúc và kìm lại một hành động. Điều này quan trọng với y học. Nhiều người lớn bị ho kéo dài hơn tám tuần, đôi khi không tìm thấy nguyên nhân nào ở phổi. Các nhà nghiên cứu nghi ngờ rằng chính dây thần kinh, hoặc cách não điều khiển chúng, đã trở nên quá nhạy, đến mức một kích thích rất nhẹ cũng đủ gây ho. Vì sao người này bị mà người kia thì không vẫn là câu hỏi chưa có lời đáp."
+    }
+  },
+  "didYouKnow": {
+    "en": "Your airways have tiny hairs that sweep mucus and dust up toward your throat all day long, like an escalator.",
+    "vi": "Trong đường thở của bạn có những sợi lông tí hon. Suốt cả ngày, chúng quét chất nhầy và bụi lên phía cổ họng, như một chiếc thang cuốn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "mucus",
+        "vi": "chất nhầy"
+      },
+      "meaning": {
+        "en": "The sticky, slimy layer inside your nose and airways.",
+        "vi": "Lớp dính, trơn bên trong mũi và đường thở."
+      }
+    },
+    {
+      "term": {
+        "en": "vocal cords",
+        "vi": "dây thanh"
+      },
+      "meaning": {
+        "en": "Two folds in your throat that open, close and make your voice.",
+        "vi": "Hai nếp gấp trong cổ họng, có thể mở, khép và tạo ra giọng nói."
+      }
+    },
+    {
+      "term": {
+        "en": "germ",
+        "vi": "vi trùng"
+      },
+      "meaning": {
+        "en": "A tiny living thing or virus that can make you ill.",
+        "vi": "Sinh vật hoặc virus tí hon có thể làm bạn bị bệnh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where should you cough?",
+        "vi": "Bạn nên ho vào đâu?"
+      },
+      "choices": [
+        {
+          "en": "Into your elbow",
+          "vi": "Vào khuỷu tay"
+        },
+        {
+          "en": "Into your hand",
+          "vi": "Vào bàn tay"
+        },
+        {
+          "en": "Up at the ceiling",
+          "vi": "Lên trần nhà"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Your elbow catches the germs, and you do not touch other people or toys with it.",
+        "vi": "Khuỷu tay chặn vi trùng lại, mà bạn lại không dùng khuỷu tay để cầm đồ chơi hay nắm tay người khác."
+      }
+    },
+    {
+      "question": {
+        "en": "What do the tiny hairs in your airways do?",
+        "vi": "Những sợi lông tí hon trong đường thở làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They keep you warm",
+          "vi": "Giữ ấm cho bạn"
+        },
+        {
+          "en": "They help you to sing",
+          "vi": "Giúp bạn hát"
+        },
+        {
+          "en": "They sweep dust and mucus upward",
+          "vi": "Quét bụi và chất nhầy lên trên"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They work all day long, and a cough helps out when there is too much to sweep.",
+        "vi": "Chúng làm việc suốt ngày. Khi có quá nhiều thứ phải quét, cơn ho sẽ giúp một tay."
+      }
+    }
+  ],
+  "related": [
+    "how-you-breathe",
+    "why-you-sneeze",
+    "how-germs-spread"
+  ],
+  "sources": [
+    {
+      "title": "American Lung Association: Cough",
+      "url": "https://www.lung.org/lung-health-diseases/warning-signs-of-lung-disease/cough"
+    },
+    {
+      "title": "Munyard and Bush 1996: How much coughing is normal?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1511564/"
+    },
+    {
+      "title": "Tang and others, PLoS ONE 2012: Airflow of coughing in volunteers",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0034818"
+    },
+    {
+      "title": "Ryan and others 2014: Arnold's nerve cough reflex",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4222929/"
+    },
+    {
+      "title": "Brown and others 2026: Physiology of chronic cough",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13447969/"
+    },
+    {
+      "title": "Wikipedia: Cough reflex",
+      "url": "https://en.wikipedia.org/wiki/Cough_reflex"
+    },
+    {
+      "title": "Wikipedia: Cough",
+      "url": "https://en.wikipedia.org/wiki/Cough"
+    },
+    {
+      "title": "Wikipedia: Mucociliary clearance",
+      "url": "https://en.wikipedia.org/wiki/Mucociliary_clearance"
+    }
+  ]
+}
