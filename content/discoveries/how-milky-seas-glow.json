@@ -1,0 +1,174 @@
+{
+  "slug": "how-milky-seas-glow",
+  "category": "strange",
+  "color": "night",
+  "icon": "🌊",
+  "title": {
+    "en": "How do milky seas glow?",
+    "vi": "Biển sữa phát sáng nhờ đâu?"
+  },
+  "hook": {
+    "en": "One dark night the whole sea turns white, from edge to edge. Satellites can see it.",
+    "vi": "Đêm tối, cả mặt biển sáng trắng đến tận chân trời. Vệ tinh cũng nhìn thấy."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "TODO",
+      "vi": "TODO"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What probably lights up a milky sea?",
+      "vi": "Thứ gì có lẽ làm biển sữa sáng lên?"
+    },
+    "choices": [
+      {
+        "en": "Lamps on fishing boats",
+        "vi": "Đèn trên thuyền cá"
+      },
+      {
+        "en": "Huge numbers of bacteria",
+        "vi": "Vô số vi khuẩn"
+      },
+      {
+        "en": "Milk from whales",
+        "vi": "Sữa của cá voi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Some sea bacteria can glow. When there are enough of them, they all shine at once.",
+      "vi": "Một số vi khuẩn biển biết phát sáng. Khi đủ đông, chúng cùng tỏa sáng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It is night. There is no Moon. A little ship sails along, and suddenly the sea turns white! It glows all the way to the edge of the sky. The sailors feel as if they are sailing over snow.\n\nThis is a milky sea. There is no milk in it. Scientists think that tiny living things called bacteria make the light. One alone is much too small to see. But when a huge crowd comes together, they all glow, night after night.\n\nEven satellites in space can see it!",
+      "explorer": "One August night in 2019, the crew of the yacht Ganesha found themselves on a white sea. They were sailing south of Java, in Indonesia. There was no Moon, yet the water shone brighter than the sky. Someone wrote in the ship's log that it felt like sailing on snow. It went on until dawn, for about eight hours.\n\nThey had crossed a milky sea without knowing it. A satellite was looking down at the same glow. It covered about 100,000 square kilometres, as big as Iceland.\n\nMost lights in the sea flash when something bumps the water. A milky sea is different. It shines steadily, even when it is calm. Scientists think the light comes from bacteria. One bacterium alone stays dark. They send out chemical signals, and when enough of them are together, they switch on.\n\nOnly one research ship has ever sampled a milky sea, by chance, in 1985.",
+      "adult": "Sailors have told of milky seas since at least the 1600s. The ocean turns pale from horizon to horizon and stays that way for hours, and the bow wave looks dark against it. For a long time it sounded like a tall tale.\n\nThen someone checked. In 1995 the steamer Lima reported glowing water off Somalia. Years later Steven Miller, who works with weather satellites, searched old night images for that date. There it was: a pale patch of roughly 15,400 square kilometres, visible on three nights running.\n\nNewer instruments made the search easier. Going through images from 2012 to 2021, his team found twelve such events. The largest lay south of Java in 2019, covered about 100,000 square kilometres and was visible for over forty nights. When the news came out, the crew of a yacht realised that they had sailed right through it.\n\nIt is not the sparkle that people see in breaking waves. That comes from plankton that flash when they are disturbed. Milky seas glow steadily, and the best explanation is bacteria that light up together once they are crowded enough. A research ship that met a milky sea by chance in 1985 did find luminous bacteria in the water.\n\nBut that is still the only scientific sampling. Researchers hope that a satellite will one day spot a new milky sea early enough for a ship to reach it.",
+      "deep_dive": "A milky sea is rare. Worldwide there may be none in one year and two in another, mostly in the north-western Indian Ocean and around Indonesia. That makes it hard to study, and most of what is known has been pieced together.\n\nFirst, the ship reports. More than 200 have been collected from the past two centuries. They agree in one important point: the light is steady. Plankton such as dinoflagellates flash for a moment when touched. Some luminous bacteria behave differently. They release signal molecules, and only when these build up, which means that many neighbours are close by, do they switch on their light. Biologists call this quorum sensing.\n\nSecond, the single sampling, by a research ship near the island of Socotra in 1985, which found Vibrio harveyi, a luminous bacterium, together with algae.\n\nThird, the satellites. A sensor on the Suomi NPP satellite can detect light millions of times fainter than daylight. To be sure that a pale patch is the sea and not cloud, moonlight or boats, researchers looked for shapes that are invisible by day, return on the following nights and drift with the currents. Between 2012 and 2021 they found twelve.\n\nThe images also hold a clue. The brightest areas lie not on top of the richest algae but beside them. Perhaps the bacteria feed on algae that are dying at the edge of a bloom.\n\nThe crew of the Ganesha added something unplanned. In a bucket of glowing water they saw steady points of light, which went dark when they stirred. That is the opposite of what ordinary sea sparkle does. It is one crew's observation, noted down afterwards, so it is a hint and not proof.\n\nWhy do bacteria shine at all? One idea is that light attracts fish, and a fish's gut is a fine home for a bacterium. Whether that explains a whole glowing sea, nobody can say yet."
+    },
+    "vi": {
+      "kids": "Đêm xuống. Trời không trăng. Một con thuyền nhỏ đang đi, bỗng mặt biển hóa trắng! Biển sáng đến tận chân trời. Các thủy thủ thấy như thuyền đang lướt trên tuyết.\n\nĐó là biển sữa. Trong biển chẳng có giọt sữa nào. Các nhà khoa học cho rằng những sinh vật tí hon tên là vi khuẩn đã tạo ra ánh sáng. Một con thì nhỏ quá, không thể thấy. Nhưng khi tụ lại thật đông, tất cả cùng tỏa sáng, đêm này qua đêm khác.\n\nNgay cả vệ tinh ngoài vũ trụ cũng nhìn thấy!",
+      "explorer": "Đêm 2 tháng 8 năm 2019, thủy thủ trên thuyền buồm Ganesha thức giấc giữa một vùng biển trắng. Họ đang đi ở phía nam đảo Java của Indonesia. Trời không trăng, thế mà mặt nước sáng hơn cả bầu trời. Có người ghi vào nhật ký rằng cứ như đang chạy thuyền trên tuyết. Cảnh ấy kéo dài đến rạng sáng, chừng tám tiếng.\n\nHọ vừa băng qua biển sữa mà không hề biết. Cùng lúc đó, một vệ tinh đang nhìn xuống chính vùng sáng ấy. Nó rộng khoảng 100.000 kilômét vuông, gần bằng một phần ba diện tích Việt Nam.\n\nPhần lớn ánh sáng trong biển chỉ lóe lên khi nước bị khuấy động. Biển sữa thì khác. Nó sáng đều, kể cả lúc biển lặng. Các nhà khoa học cho rằng ánh sáng đến từ vi khuẩn. Một con lẻ loi thì tối om. Chúng phát ra tín hiệu hóa học, và khi đủ đông, chúng cùng bật sáng.\n\nMới chỉ có một tàu nghiên cứu từng lấy được mẫu nước biển sữa, do tình cờ, vào năm 1985.",
+      "adult": "Thủy thủ đã kể về biển sữa ít nhất từ thế kỷ 17. Đại dương trắng nhạt từ chân trời này đến chân trời kia, cứ thế suốt nhiều giờ, còn sóng ở mũi tàu lại trông tối đen. Suốt một thời gian dài, chuyện nghe như bịa.\n\nRồi có người đi kiểm tra. Năm 1995, tàu hơi nước Lima báo gặp vùng nước phát sáng ngoài khơi Somalia. Nhiều năm sau, Steven Miller, người làm việc với vệ tinh thời tiết, lục lại ảnh chụp ban đêm của đúng những ngày ấy. Quả nhiên có: một mảng sáng mờ rộng chừng 15.400 kilômét vuông, thấy được ba đêm liền.\n\nThiết bị mới giúp việc tìm kiếm dễ hơn. Xem lại ảnh từ năm 2012 đến 2021, nhóm của ông tìm được mười hai lần như thế. Lần lớn nhất nằm ở phía nam Java năm 2019, rộng khoảng 100.000 kilômét vuông và thấy được trong hơn bốn mươi đêm. Khi tin này được đăng, thủy thủ một chiếc thuyền buồm mới nhận ra mình đã đi xuyên qua nó.\n\nĐây không phải ánh lấp lánh người ta hay thấy khi sóng vỗ. Thứ đó là do sinh vật phù du lóe sáng khi bị quấy động. Biển sữa sáng đều, và lời giải thích hợp lý nhất là vi khuẩn đồng loạt phát sáng khi đã đủ đông. Một tàu nghiên cứu tình cờ gặp biển sữa năm 1985 đúng là đã tìm thấy vi khuẩn phát sáng trong nước.\n\nNhưng đến nay đó vẫn là lần lấy mẫu khoa học duy nhất. Các nhà nghiên cứu hy vọng một ngày nào đó vệ tinh sẽ phát hiện biển sữa mới đủ sớm để tàu kịp đến nơi.",
+      "deep_dive": "Biển sữa rất hiếm. Trên toàn thế giới, có năm không có lần nào, có năm được hai lần, chủ yếu ở tây bắc Ấn Độ Dương và quanh Indonesia. Vì vậy rất khó nghiên cứu, và phần lớn hiểu biết phải chắp nối từ nhiều nguồn.\n\nThứ nhất là lời kể từ các con tàu. Người ta đã thu thập hơn 200 báo cáo trong hai thế kỷ qua. Chúng thống nhất ở một điểm quan trọng: ánh sáng rất đều. Sinh vật phù du như tảo hai roi chỉ lóe lên một thoáng khi bị chạm vào. Một số vi khuẩn phát sáng thì khác. Chúng tiết ra các phân tử tín hiệu, và chỉ khi tín hiệu tích tụ đủ nhiều, nghĩa là xung quanh có rất đông đồng loại, chúng mới bật sáng. Các nhà sinh học gọi đó là cảm ứng mật độ.\n\nThứ hai là lần lấy mẫu duy nhất, do một tàu nghiên cứu thực hiện gần đảo Socotra năm 1985. Họ tìm thấy vi khuẩn phát sáng Vibrio harveyi cùng với tảo.\n\nThứ ba là vệ tinh. Cảm biến trên vệ tinh Suomi NPP nhận ra được ánh sáng yếu hơn ban ngày hàng triệu lần. Để chắc rằng mảng sáng là biển chứ không phải mây, ánh trăng hay tàu thuyền, các nhà nghiên cứu tìm những hình không thấy được vào ban ngày, xuất hiện lại trong các đêm sau và trôi theo hải lưu. Từ năm 2012 đến 2021, họ tìm được mười hai lần.\n\nẢnh vệ tinh còn chứa một manh mối. Vùng sáng nhất không nằm ngay chỗ nhiều tảo nhất mà ở bên cạnh. Có lẽ vi khuẩn ăn những tảo đang chết ở rìa đợt nở hoa.\n\nThủy thủ tàu Ganesha góp thêm một điều không ai sắp đặt. Trong một xô nước phát sáng, họ thấy những đốm sáng đều, nhưng khi khuấy lên thì tối đi. Điều này ngược hẳn với ánh lấp lánh thường gặp ở biển. Đó là quan sát của một thủy thủ đoàn, được ghi lại về sau, nên chỉ là gợi ý chứ chưa phải bằng chứng.\n\nVậy vi khuẩn phát sáng để làm gì? Có ý kiến cho rằng ánh sáng thu hút cá, mà ruột cá là chỗ ở rất tốt cho vi khuẩn. Còn liệu điều đó có giải thích được cả một vùng biển phát sáng hay không thì chưa ai trả lời được."
+    }
+  },
+  "didYouKnow": {
+    "en": "A milky sea near Java in 2019 was about as big as Iceland. It could be seen from space for more than 40 nights.",
+    "vi": "Biển sữa gần đảo Java năm 2019 rộng gần bằng đất nước Iceland. Từ vũ trụ, người ta thấy nó trong hơn 40 đêm."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Very tiny living things. You need a microscope to see them.",
+        "vi": "Sinh vật cực nhỏ, phải dùng kính hiển vi mới thấy được."
+      }
+    },
+    {
+      "term": {
+        "en": "satellite",
+        "vi": "vệ tinh"
+      },
+      "meaning": {
+        "en": "A machine that circles the Earth and can take pictures of it.",
+        "vi": "Cỗ máy bay quanh Trái Đất và có thể chụp ảnh Trái Đất."
+      }
+    },
+    {
+      "term": {
+        "en": "plankton",
+        "vi": "sinh vật phù du"
+      },
+      "meaning": {
+        "en": "Small living things that drift in the sea.",
+        "vi": "Những sinh vật nhỏ trôi nổi trong biển."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did it feel like to the sailors?",
+        "vi": "Các thủy thủ có cảm giác như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Like sailing over snow",
+          "vi": "Như lướt trên tuyết"
+        },
+        {
+          "en": "Like flying in a cloud",
+          "vi": "Như bay trong mây"
+        },
+        {
+          "en": "Like driving on sand",
+          "vi": "Như chạy trên cát"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The whole sea was white, so it looked like a snowy field.",
+        "vi": "Cả mặt biển trắng xóa nên trông như cánh đồng tuyết."
+      }
+    },
+    {
+      "question": {
+        "en": "How big was the milky sea of 2019?",
+        "vi": "Biển sữa năm 2019 rộng cỡ nào?"
+      },
+      "choices": [
+        {
+          "en": "As big as a swimming pool",
+          "vi": "Bằng một bể bơi"
+        },
+        {
+          "en": "As big as a football field",
+          "vi": "Bằng một sân bóng"
+        },
+        {
+          "en": "About as big as Iceland",
+          "vi": "Gần bằng nước Iceland"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It covered about 100,000 square kilometres.",
+        "vi": "Nó phủ khoảng 100.000 kilômét vuông."
+      }
+    }
+  ],
+  "related": [
+    "glowing-oceans",
+    "how-satellites-stay-up"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Hunting milky seas by satellite",
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-milky-seas-by-satellite-149017/"
+    },
+    {
+      "title": "PNAS, 2022: Boat encounter with the 2019 Java milky sea",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9303900/"
+    },
+    {
+      "title": "Scientific Reports, 2021: Milky seas seen by satellite",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8322353/"
+    },
+    {
+      "title": "University of California: Milky seas from space",
+      "url": "https://biolum.eemb.ucsb.edu/organism/milkysea.html"
+    },
+    {
+      "title": "Wikipedia: Milky seas effect",
+      "url": "https://en.wikipedia.org/wiki/Milky_seas_effect"
+    }
+  ]
+}
