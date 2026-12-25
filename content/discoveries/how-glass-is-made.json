@@ -1,0 +1,190 @@
+{
+  "slug": "how-glass-is-made",
+  "category": "science",
+  "color": "ember",
+  "icon": "🔥",
+  "title": {
+    "en": "How glass is made",
+    "vi": "Thủy tinh được làm ra thế nào?"
+  },
+  "hook": {
+    "en": "Your window was once a glowing orange goo. Before that, it was mostly sand.",
+    "vi": "Ô cửa kính từng là một dòng chất lỏng rực cam. Trước nữa, nó gần như toàn là cát."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A glassmaker shapes a glowing orange ball of hot glass with metal tools",
+      "vi": "Người thợ dùng dụng cụ kim loại tạo hình khối thủy tinh nóng rực màu cam"
+    },
+    "credit": "Julian Herzog",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shaping_molten_glass_Wave_Murano_Glass_Murano_01.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Window glass has to be perfectly flat. How do most factories do it?",
+      "vi": "Kính cửa sổ phải phẳng lì. Phần lớn nhà máy làm thế nào?"
+    },
+    "choices": [
+      {
+        "en": "They press it with a giant iron",
+        "vi": "Là phẳng bằng bàn là khổng lồ"
+      },
+      {
+        "en": "They let it float on melted metal",
+        "vi": "Cho thủy tinh nổi trên kim loại nóng chảy"
+      },
+      {
+        "en": "They freeze it like ice on a lake",
+        "vi": "Làm nó đông lại như băng trên mặt hồ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Hot liquid glass floats on a bath of melted tin, a bit like oil on water. It spreads out flat all by itself.",
+      "vi": "Thủy tinh lỏng nổi trên bể thiếc nóng chảy, hơi giống dầu nổi trên nước. Nó tự loang ra phẳng lì."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at a window. Now think of a beach. They have something in common: sand!\n\nGlass is made mostly from sand. Workers put special sand in a giant oven with other powders. It is much hotter in there than in any kitchen oven. The sand melts into a bright orange goo, thick like honey.\n\nPeople can blow the goo into bottles or press it into bowls. As it cools, it turns hard and clear.\n\nOld bottles can go back into the oven and become new glass, again and again.",
+      "explorer": "The sand used for glass is mostly silica, the same stuff as quartz crystals. Silica alone melts at about 1,700 °C, which takes a huge amount of fuel. So glassmakers mix in soda ash, a white powder that lets the sand melt at a lower temperature. But soda has a drawback. Glass made only with soda and sand can slowly dissolve in water! Adding limestone fixes that. Broken old glass goes in too, because it saves energy.\n\nThe furnace runs at around 1,500 °C. What comes out is a glowing, sticky liquid.\n\nFor windows, factories pour it onto a bath of melted tin. Glass is lighter than tin, so it floats and spreads into a smooth, flat ribbon. Then it cools slowly in a long tunnel. If glass cools too quickly, one part shrinks before another, and it can crack.",
+      "adult": "Glass is one of the oldest materials people learned to make. The earliest known pieces are beads, thousands of years old, from the region around Mesopotamia, Syria and Egypt. They may have been lucky accidents during metalworking or pottery making.\n\nThe basic recipe has hardly changed. Silica sand forms the glass. Soda ash lowers the melting point, and limestone keeps the finished glass from dissolving in water. A little iron in the sand gives a green tint, which you can see at the edge of a thick window pane.\n\nFlat windows were the hard part. For centuries, workers blew big cylinders or spun disks and cut panes from them, so the glass was uneven. Later, factories poured plates and polished both sides, which was slow and costly. In the 1950s the British firm Pilkington made a better idea work: let the glass float on melted tin. Gravity flattens it, and both faces come out smooth. By the 1960s, factories around the world were using the method.\n\nHave you heard that glass is a slow liquid, and that old church windows are thicker at the bottom because they sagged? It is a myth. The panes were uneven from the start, and builders often seem to have set the thick edge at the bottom.",
+      "deep_dive": "What makes glass odd is not its ingredients but its structure. In a quartz crystal, silicon and oxygen atoms repeat in a regular pattern. Melting breaks that order. When the melt cools, it grows thicker and thicker, and the atoms run out of time to line up again. Close up, each silicon atom still has its usual oxygen neighbors. Farther away there is no pattern at all. This is called an amorphous solid.\n\nWater freezes at one sharp temperature. Glass does not. It stiffens over a range called the glass transition, and that range shifts a little with the speed of cooling. How to explain this transition fully is still an open question. The Nobel Prize winner Philip Anderson called it perhaps the deepest unsolved problem in the theory of solids.\n\nA modern float line turns this physics into a product. The batch melts at about 1,500 °C and meets the tin at roughly 1,000 to 1,100 °C. Tin suits the job because it is denser than glass and stays liquid without boiling. Nitrogen and hydrogen fill the space above it, so that the tin does not react with oxygen. The ribbon leaves the bath at about 600 °C, stiff enough to ride on rollers. The speed of those rollers helps set the thickness. Then comes annealing, slow cooling along a tunnel of about 100 meters, which lets stress fade before it can crack the sheet.\n\nDoes solid glass flow at all? In 2018 a team tested a copy of a medieval recipe from Westminster Abbey. They found that it flows about 16 powers of ten faster than earlier estimates. That sounds dramatic, yet the change would still be only nanometers in billions of years. No one will ever see a window sag at room temperature."
+    },
+    "vi": {
+      "kids": "Hãy nhìn ô cửa kính nhà bạn, rồi nghĩ đến bãi biển. Hai thứ ấy có điểm chung đấy: cát!\n\nThủy tinh được làm chủ yếu từ cát. Người ta cho một loại cát đặc biệt cùng vài thứ bột khác vào chiếc lò khổng lồ, nóng hơn bếp nhà mình rất, rất nhiều. Cát chảy ra thành một thứ sền sệt như mật ong, sáng rực màu cam.\n\nNgười thợ thổi nó thành chai lọ, hoặc ép thành bát. Khi nguội, nó cứng lại và trong suốt.\n\nChai lọ cũ có thể trở vào lò để thành thủy tinh mới, hết lần này đến lần khác.",
+      "explorer": "Cát dùng làm thủy tinh chủ yếu là silica, cùng chất với tinh thể thạch anh. Riêng silica phải tới khoảng 1.700 °C mới nóng chảy, tốn vô cùng nhiều nhiên liệu. Vì thế người ta trộn thêm sô-đa, một loại bột trắng giúp cát chảy ở nhiệt độ thấp hơn. Nhưng sô-đa có một nhược điểm: thủy tinh chỉ làm từ cát và sô-đa có thể tan dần trong nước! Thêm đá vôi vào là giải quyết được. Người ta còn cho cả thủy tinh vụn cũ vào lò để đỡ tốn năng lượng.\n\nLò nung nóng khoảng 1.500 °C. Thứ chảy ra là một chất lỏng dính, sáng rực.\n\nMuốn làm kính cửa sổ, nhà máy rót chất lỏng ấy lên một bể thiếc nóng chảy. Thủy tinh nhẹ hơn thiếc nên nổi lên và loang ra thành một dải phẳng lì. Sau đó, dải kính đi qua một đường hầm dài để nguội từ từ. Nếu nguội quá nhanh, chỗ này co lại trước chỗ kia, và kính có thể nứt.",
+      "adult": "Thủy tinh là một trong những vật liệu lâu đời nhất mà con người biết chế tạo. Những món đồ thủy tinh cổ nhất từng tìm thấy là các hạt chuỗi có tuổi hàng nghìn năm, ở vùng Lưỡng Hà, Syria và Ai Cập. Có thể chúng ra đời nhờ may mắn, trong lúc người xưa luyện kim hoặc làm gốm.\n\nCông thức cơ bản hầu như không thay đổi. Cát silica là thành phần chính. Sô-đa làm giảm nhiệt độ nóng chảy, còn đá vôi giữ cho thủy tinh không bị tan trong nước. Một chút sắt lẫn trong cát làm thủy tinh ngả màu xanh lục. Bạn sẽ thấy rõ điều này khi nhìn vào cạnh của một tấm kính dày.\n\nKhó nhất là làm kính phẳng. Suốt nhiều thế kỷ, thợ thủ công phải thổi những ống trụ lớn hoặc quay thủy tinh thành đĩa rồi mới cắt ra, nên kính chỗ dày chỗ mỏng. Về sau, nhà máy đúc từng tấm rồi mài bóng cả hai mặt, vừa chậm vừa tốn kém. Đến những năm 1950, hãng Pilkington của Anh thực hiện thành công một ý tưởng hay hơn: cho thủy tinh nổi trên thiếc nóng chảy. Trọng lực tự làm phẳng tấm kính, và cả hai mặt đều nhẵn bóng. Sang những năm 1960, các nhà máy khắp thế giới đã dùng cách này.\n\nBạn đã nghe chuyện thủy tinh là chất lỏng chảy rất chậm, nên kính nhà thờ cổ bị dày ở phía dưới chưa? Đó là lời đồn sai. Những tấm kính ấy vốn đã không đều ngay từ đầu, và có lẽ thợ xây thường đặt cạnh dày xuống dưới.",
+      "deep_dive": "Điều kỳ lạ của thủy tinh không nằm ở nguyên liệu mà ở cấu trúc. Trong tinh thể thạch anh, các nguyên tử silic và oxy lặp lại theo một trật tự đều đặn. Khi nóng chảy, trật tự ấy bị phá vỡ. Lúc nguội đi, chất lỏng ngày càng đặc quánh, và các nguyên tử không kịp xếp hàng trở lại. Nhìn ở khoảng cách rất gần, mỗi nguyên tử silic vẫn có những nguyên tử oxy quen thuộc bao quanh. Nhưng nhìn rộng ra thì không còn quy luật nào nữa. Chất rắn như vậy gọi là chất rắn vô định hình.\n\nNước đông đặc ở một nhiệt độ xác định. Thủy tinh thì không. Nó cứng dần trong một khoảng nhiệt độ, gọi là quá trình chuyển thủy tinh, và khoảng này xê dịch đôi chút tùy theo tốc độ làm nguội. Giải thích trọn vẹn quá trình ấy đến nay vẫn là câu hỏi mở. Philip Anderson, nhà vật lý đoạt giải Nobel, từng cho rằng đây có lẽ là bài toán sâu sắc nhất chưa có lời giải trong lý thuyết về chất rắn.\n\nDây chuyền kính nổi hiện đại biến những hiểu biết ấy thành sản phẩm. Phối liệu nóng chảy ở khoảng 1.500 °C và gặp thiếc ở khoảng 1.000 đến 1.100 °C. Thiếc phù hợp vì nặng hơn thủy tinh, lại vẫn ở thể lỏng mà không sôi. Khoảng trống phía trên bể được bơm đầy khí nitơ và hydro để thiếc không phản ứng với oxy. Dải kính rời bể ở khoảng 600 °C, khi đã đủ cứng để nằm trên các con lăn. Tốc độ của con lăn góp phần quyết định độ dày của kính. Tiếp theo là công đoạn ủ: kính nguội từ từ trong đường hầm dài khoảng 100 mét, để ứng suất bên trong mất dần trước khi kịp làm nứt tấm kính.\n\nVậy thủy tinh rắn có chảy chút nào không? Năm 2018, một nhóm nghiên cứu thử nghiệm loại thủy tinh pha theo công thức thời Trung cổ của Tu viện Westminster. Họ thấy nó chảy nhanh hơn các ước tính trước đây khoảng 10 mũ 16 lần. Nghe thật ghê gớm, nhưng dù vậy, sau hàng tỉ năm tấm kính cũng chỉ thay đổi cỡ vài nanomet. Sẽ không ai nhìn thấy cửa kính chảy xệ ở nhiệt độ phòng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Lightning can make glass too! When it strikes sand, it can melt a hollow glass tube. One found in Florida was almost five meters long.",
+    "vi": "Sét cũng làm ra thủy tinh! Khi đánh xuống cát, sét có thể nung chảy cát thành một chiếc ống rỗng bằng thủy tinh. Chiếc ống tìm thấy ở Florida (Mỹ) dài gần năm mét."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "silica",
+        "vi": "silica"
+      },
+      "meaning": {
+        "en": "The main ingredient of sand and of glass.",
+        "vi": "Thành phần chính của cát và của thủy tinh."
+      }
+    },
+    {
+      "term": {
+        "en": "furnace",
+        "vi": "lò nung"
+      },
+      "meaning": {
+        "en": "A very hot oven that can melt sand or metal.",
+        "vi": "Loại lò rất nóng, có thể làm chảy cát hoặc kim loại."
+      }
+    },
+    {
+      "term": {
+        "en": "annealing",
+        "vi": "ủ"
+      },
+      "meaning": {
+        "en": "Cooling something slowly so that it does not crack.",
+        "vi": "Làm nguội từ từ để vật không bị nứt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is glass mostly made from?",
+        "vi": "Thủy tinh được làm chủ yếu từ gì?"
+      },
+      "choices": [
+        {
+          "en": "Ice",
+          "vi": "Băng"
+        },
+        {
+          "en": "Clear plastic",
+          "vi": "Nhựa trong"
+        },
+        {
+          "en": "Sand",
+          "vi": "Cát"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Sand melts in a very hot oven. When it cools, it becomes hard, clear glass.",
+        "vi": "Cát nóng chảy trong lò rất nóng. Khi nguội, nó thành thủy tinh cứng và trong suốt."
+      }
+    },
+    {
+      "question": {
+        "en": "What in nature can turn sand into a glass tube?",
+        "vi": "Trong tự nhiên, thứ gì có thể biến cát thành ống thủy tinh?"
+      },
+      "choices": [
+        {
+          "en": "Lightning",
+          "vi": "Sét"
+        },
+        {
+          "en": "Heavy rain",
+          "vi": "Mưa lớn"
+        },
+        {
+          "en": "Ocean waves",
+          "vi": "Sóng biển"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Lightning is so hot that it melts the sand it runs through.",
+        "vi": "Sét nóng đến mức làm chảy lớp cát mà nó đi qua."
+      }
+    }
+  ],
+  "related": [
+    "how-lightning-forms",
+    "singing-sand-dunes",
+    "how-touchscreens-feel-your-finger"
+  ],
+  "sources": [
+    {
+      "title": "Corning: How Glass Is Made",
+      "url": "https://www.corning.com/worldwide/en/innovation/materials-science/glass/how-glass-made.html"
+    },
+    {
+      "title": "University of Cambridge, DoITPoMS: Do Cathedral Glasses Flow?",
+      "url": "https://www.doitpoms.ac.uk/tlplib/glass-transition/myth.php"
+    },
+    {
+      "title": "Penn State: Westminster Abbey windows shine light on a glass myth",
+      "url": "https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth"
+    },
+    {
+      "title": "Wikipedia: Glass",
+      "url": "https://en.wikipedia.org/wiki/Glass"
+    },
+    {
+      "title": "Wikipedia: Float glass",
+      "url": "https://en.wikipedia.org/wiki/Float_glass"
+    },
+    {
+      "title": "Pilkington: The Float Process",
+      "url": "https://www.pilkington.com/en/global/about/education/the-float-process"
+    },
+    {
+      "title": "Wikipedia: Fulgurite",
+      "url": "https://en.wikipedia.org/wiki/Fulgurite"
+    },
+    {
+      "title": "Wikipedia: Glass recycling",
+      "url": "https://en.wikipedia.org/wiki/Glass_recycling"
+    }
+  ]
+}
