@@ -1,0 +1,179 @@
+{
+  "slug": "how-origami-folds-space-panels",
+  "category": "science",
+  "color": "space",
+  "icon": "🛰️",
+  "title": {
+    "en": "How Origami Helps Pack for Space",
+    "vi": "Origami giúp gấp đồ lên vũ trụ"
+  },
+  "hook": {
+    "en": "A solar panel wider than a house has to fit inside a rocket. Fold it!",
+    "vi": "Tấm pin mặt trời rộng hơn cả ngôi nhà phải chui vừa tên lửa. Gấp lại thôi!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A test model of a solar array, half folded. Its golden panels twist around the middle like flower petals",
+      "vi": "Mô hình thử nghiệm của tấm pin mặt trời đang gấp dở. Các tấm màu vàng xoắn quanh tâm như cánh hoa"
+    },
+    "credit": "NASA/JPL-Caltech/BYU",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA18655"
+  },
+  "guess": {
+    "question": {
+      "en": "A small NASA test model is 14 centimeters wide when folded. How wide does it open?",
+      "vi": "Một mô hình thử nghiệm nhỏ của NASA khi gấp lại rộng 14 xăng-ti-mét. Mở ra, nó rộng bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "About 28 centimeters",
+        "vi": "Khoảng 28 xăng-ti-mét"
+      },
+      {
+        "en": "About 1.25 meters",
+        "vi": "Khoảng 1,25 mét"
+      },
+      {
+        "en": "About 20 meters",
+        "vi": "Khoảng 20 mét"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "It gets about nine times wider. The panels are wrapped around the middle, like a flower bud.",
+      "vi": "Nó rộng ra gấp khoảng chín lần. Các tấm được quấn quanh tâm, giống như một nụ hoa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Origami is the art of folding paper. You can fold a crane, a frog or a boat.\n\nEngineers fold things too! Satellites need big solar panels to make electricity from sunlight. But a rocket is narrow, so a big panel does not fit.\n\nSo NASA tried a trick from origami. The panel is folded around its middle, like a flower bud. In space, it can open wide!\n\nTry it with a sheet of paper. How small can you fold it? Can you open it again with one pull?",
+      "explorer": "Space is huge, but rockets are cramped. Everything that goes up must fit in the nose of the rocket. Solar panels should be as large as possible, because more sunlight means more power. What can you do?\n\nA team from NASA and a university in the United States asked for help from origami. They built a test model that wraps around its middle in zigzag folds. Closed, it is 14 centimeters wide. Open, it is 1.25 meters, about nine times wider! A full-size one would grow from less than 3 meters to 25 meters.\n\nThere is another famous pattern, invented by the Japanese scientist Koryo Miura. It covers a sheet with slanted boxes. Pull at two opposite ends, and the whole sheet opens in one smooth move. Push them together, and it closes again. In 1995, a sheet folded this way was tested on a Japanese satellite.",
+      "adult": "If you have ever fought with a paper road map, you know the problem. Ordinary folds cross at right angles. They must be opened one after another, in the correct order. In the 1970s, the Japanese astrophysicist Koryo Miura worked on large sheets for space and found a better pattern.\n\nHis sheet is divided into rows of parallelograms, with creases that zigzag slightly. All the folds are linked, so they move together. Pull two opposite ends and everything opens at once. Better still, each small panel stays flat while the sheet moves. That means it also works with stiff material that cannot bend, such as solar cells. One simple movement also needs fewer motors, and a motor that does not exist cannot break. In 1995, Japan sent up a satellite that tested a sheet folded in this way.\n\nNASA has tried another pattern, which origami artists call a flasher. Its panels wind around a central hub. A test model grew from 14 centimeters to 1.25 meters across. One of the people behind it, Robert Lang, is both a physicist and one of the best-known origami artists in the world.\n\nNot every panel in space is folded like this. Many use simple hinges, and some newer ones roll up like a tape measure.",
+      "deep_dive": "Paper is almost infinitely thin compared with its width. That is why a crane made of dozens of layers still works. A solar panel is not so kind. When thick plates are folded and wound around a hub, the outer layers have to travel farther than the inner ones, and soon they jam.\n\nThe team behind the NASA model solved this with mathematics. They took the ideal pattern for paper and moved its creases, so that each ring of panels leaves room for the thickness of those inside it. They also described two practical tricks. The panels may bend along their diagonals, or they can be glued to a thin sheet with carefully chosen gaps, and then the gaps act as hinges. The result was a model at one twentieth of the real size. It opened to 9.2 times its folded width. At full size, that would mean 2.7 meters in the rocket and 25 meters in orbit.\n\nThe Miura pattern has a special property known as rigid folding. All the bending happens in the creases, and every panel stays perfectly flat from start to finish. Most origami models are not like that. While you fold them, the paper between the creases quietly bends and twists. With metal or glass, that would mean a crack.\n\nFolding turns out to be powerful mathematics as well. With a ruler and a compass, you cannot divide every angle into three equal parts. That was proved long ago. With a few folds of paper, you can. On the other hand, there are questions that stay hard. Given a sheet full of creases, will it fold flat? For large patterns, no fast method is known that always gives the answer.\n\nOrigami in space is still mostly at the test stage. The Japanese sheet of 1995 was an experiment, and the NASA array was a model on the ground. Engineers are careful, for a good reason. If a panel gets stuck halfway open, there is usually nobody around to give it a tug."
+    },
+    "vi": {
+      "kids": "Origami là nghệ thuật gấp giấy. Bạn có thể gấp con hạc, con ếch hay chiếc thuyền.\n\nCác kĩ sư cũng gấp đồ đấy! Vệ tinh cần những tấm pin mặt trời thật to để biến ánh nắng thành điện. Nhưng tên lửa thì hẹp. Tấm pin to không chui vừa.\n\nThế là NASA thử một mẹo của origami. Tấm pin được gấp quanh phần giữa, giống như một nụ hoa. Ra đến vũ trụ, nó có thể xòe thật rộng!\n\nBạn thử với một tờ giấy xem. Bạn gấp nó nhỏ được đến đâu? Có thể kéo một cái là mở ra hết không?",
+      "explorer": "Vũ trụ thì mênh mông, nhưng tên lửa lại chật chội. Mọi thứ bay lên đều phải nằm gọn trong phần mũi tên lửa. Còn tấm pin mặt trời thì càng rộng càng tốt, vì đón được nhiều nắng hơn thì có nhiều điện hơn. Làm sao bây giờ?\n\nMột nhóm gồm người của NASA và một trường đại học Mỹ đã nhờ đến origami. Họ làm một mô hình thử nghiệm quấn quanh tâm bằng các nếp gấp zíc zắc. Khi gấp, nó rộng 14 xăng-ti-mét. Khi mở, nó rộng 1,25 mét, gấp khoảng chín lần! Nếu làm đúng kích thước thật, nó sẽ xòe từ chưa đến 3 mét ra 25 mét.\n\nCòn một kiểu gấp nổi tiếng khác do nhà khoa học Nhật Koryo Miura nghĩ ra. Nó chia tờ giấy thành những ô xiên. Kéo hai đầu đối diện, cả tờ mở ra chỉ bằng một động tác. Đẩy hai đầu lại, nó gập vào như cũ. Năm 1995, một tấm gấp theo kiểu này đã được thử trên một vệ tinh của Nhật.",
+      "adult": "Nếu từng vật lộn với một tấm bản đồ giấy khổ lớn, bạn sẽ hiểu ngay vấn đề. Các nếp gấp thông thường cắt nhau vuông góc. Phải mở lần lượt từng nếp, theo đúng thứ tự. Vào những năm 1970, nhà vật lí thiên văn Nhật Bản Koryo Miura nghiên cứu các tấm lớn dùng trong vũ trụ và tìm ra một kiểu gấp tốt hơn.\n\nTấm của ông được chia thành từng hàng hình bình hành, với những nếp gấp hơi zíc zắc. Mọi nếp gấp đều liên kết nên chuyển động cùng nhau. Kéo hai đầu đối diện, tất cả mở ra cùng lúc. Hay hơn nữa, từng ô nhỏ vẫn phẳng trong khi cả tấm chuyển động. Nhờ vậy, kiểu gấp này dùng được cả với vật liệu cứng không uốn cong được, như pin mặt trời. Chỉ một động tác đơn giản thì cũng cần ít động cơ hơn, mà động cơ không có thì không thể hỏng. Năm 1995, Nhật Bản phóng một vệ tinh để thử một tấm được gấp như thế.\n\nNASA thì thử một kiểu khác, được giới origami gọi là \"flasher\". Các ô của nó quấn quanh một trục ở giữa. Một mô hình thử nghiệm đã xòe từ 14 xăng-ti-mét ra 1,25 mét. Một trong những người làm ra nó, Robert Lang, vừa là nhà vật lí vừa là một trong những nghệ sĩ origami nổi tiếng nhất thế giới.\n\nKhông phải tấm pin nào trong vũ trụ cũng gấp như vậy. Nhiều tấm chỉ dùng bản lề đơn giản, còn một số loại mới hơn thì cuộn lại như thước dây.",
+      "deep_dive": "So với bề rộng của nó, tờ giấy gần như mỏng vô cùng. Vì thế, một con hạc gồm hàng chục lớp giấy vẫn gấp được. Tấm pin mặt trời thì không dễ chịu như vậy. Khi gấp những tấm dày rồi quấn quanh một trục, lớp ngoài phải đi quãng đường dài hơn lớp trong, và chẳng mấy chốc chúng kẹt cứng.\n\nNhóm làm mô hình cho NASA đã giải quyết chuyện này bằng toán học. Họ lấy kiểu gấp lí tưởng dành cho giấy rồi dời các nếp gấp đi, sao cho mỗi vòng ô chừa đủ chỗ cho bề dày của những vòng bên trong. Họ còn mô tả hai mẹo thực tế. Các ô có thể gập theo đường chéo, hoặc được dán lên một tấm màng mỏng với những khe hở tính toán cẩn thận, và chính các khe ấy đóng vai trò bản lề. Kết quả là một mô hình bằng một phần hai mươi kích thước thật. Khi mở, nó rộng gấp 9,2 lần khi gấp. Ở kích thước thật, điều đó có nghĩa là 2,7 mét khi nằm trong tên lửa và 25 mét khi lên quỹ đạo.\n\nKiểu gấp Miura có một tính chất đặc biệt gọi là gấp cứng. Mọi chuyển động gập chỉ diễn ra ở nếp gấp, còn từng ô vẫn phẳng tuyệt đối từ đầu đến cuối. Phần lớn mẫu origami không như thế. Trong lúc bạn gấp, phần giấy giữa các nếp lặng lẽ cong và vặn đi. Với kim loại hay kính, như vậy là nứt.\n\nGấp giấy hóa ra cũng là một công cụ toán học rất mạnh. Chỉ với thước và compa, ta không thể chia mọi góc thành ba phần bằng nhau. Điều đó đã được chứng minh từ lâu. Nhưng với vài nếp gấp giấy thì được. Ngược lại, có những câu hỏi vẫn rất khó. Cho một tờ giấy đầy nếp gấp, liệu nó có gập phẳng được không? Với những mẫu lớn, chưa ai biết cách nào vừa nhanh vừa luôn cho ra câu trả lời.\n\nOrigami trong vũ trụ phần lớn vẫn đang ở giai đoạn thử nghiệm. Tấm của Nhật năm 1995 là một thí nghiệm, còn tấm của NASA là mô hình trên mặt đất. Các kĩ sư thận trọng như vậy là có lí do. Nếu một tấm pin bị kẹt khi mới mở được một nửa, thường chẳng có ai ở gần đó để kéo giúp một cái."
+    }
+  },
+  "didYouKnow": {
+    "en": "One folding pattern, the Miura fold, lets you open a whole sheet by pulling just two opposite ends!",
+    "vi": "Có một kiểu gấp tên là Miura cho phép bạn mở cả tờ giấy chỉ bằng cách kéo hai đầu đối diện!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "origami",
+        "vi": "origami (nghệ thuật gấp giấy)"
+      },
+      "meaning": {
+        "en": "The art of folding paper into shapes.",
+        "vi": "Nghệ thuật gấp giấy thành các hình."
+      }
+    },
+    {
+      "term": {
+        "en": "solar panel",
+        "vi": "tấm pin mặt trời"
+      },
+      "meaning": {
+        "en": "A flat plate that turns sunlight into electricity.",
+        "vi": "Tấm phẳng biến ánh sáng mặt trời thành điện."
+      }
+    },
+    {
+      "term": {
+        "en": "satellite",
+        "vi": "vệ tinh"
+      },
+      "meaning": {
+        "en": "A machine that travels around Earth in space.",
+        "vi": "Cỗ máy bay vòng quanh Trái Đất trong vũ trụ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why must a big solar panel be folded?",
+        "vi": "Vì sao phải gấp tấm pin mặt trời lớn lại?"
+      },
+      "choices": [
+        {
+          "en": "To keep it warm",
+          "vi": "Để giữ ấm cho nó"
+        },
+        {
+          "en": "To make it prettier",
+          "vi": "Để nó đẹp hơn"
+        },
+        {
+          "en": "To fit inside a narrow rocket",
+          "vi": "Để nằm vừa trong tên lửa hẹp"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A rocket is narrow, but a panel should be large to catch lots of sunlight.",
+        "vi": "Tên lửa thì hẹp, còn tấm pin phải rộng để đón được nhiều nắng."
+      }
+    },
+    {
+      "question": {
+        "en": "What do satellites get from solar panels?",
+        "vi": "Tấm pin mặt trời cung cấp gì cho vệ tinh?"
+      },
+      "choices": [
+        {
+          "en": "Electricity",
+          "vi": "Điện"
+        },
+        {
+          "en": "Air",
+          "vi": "Không khí"
+        },
+        {
+          "en": "Water",
+          "vi": "Nước"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The panels turn sunlight into electricity.",
+        "vi": "Các tấm pin biến ánh nắng thành điện."
+      }
+    }
+  ],
+  "related": [
+    "how-tangrams-work",
+    "how-doubling-grows-huge",
+    "what-is-a-mobius-strip",
+    "why-bees-build-hexagons"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Power origami",
+      "url": "https://science.nasa.gov/photojournal/power-origami"
+    },
+    {
+      "title": "Robert Lang: Accommodating thickness in origami-based deployable arrays",
+      "url": "https://langorigami.com/publication/accommodating-thickness-in-origami-based-deployable-arrays/"
+    },
+    {
+      "title": "ISAS/JAXA: Space Flyer Unit",
+      "url": "https://www.isas.jaxa.jp/en/missions/spacecraft/past/sfu.html"
+    },
+    {
+      "title": "Wikipedia: Miura fold",
+      "url": "https://en.wikipedia.org/wiki/Miura_fold"
+    },
+    {
+      "title": "Wikipedia: Mathematics of paper folding",
+      "url": "https://en.wikipedia.org/wiki/Mathematics_of_paper_folding"
+    }
+  ]
+}
