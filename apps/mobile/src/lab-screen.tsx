@@ -40,10 +40,13 @@ const LAB_MIN = 340;
 type Box = ComponentRef<typeof View>;
 type Point = { readonly x: number; readonly y: number };
 
-export function LabScreen({ wonder, world, missions, narration, onMission, onNext, onHint }: {
+export function LabScreen({ wonder, world, missions, visiting, narration, onMission, onNext, onHint }: {
   wonder: Wonder;
   world: World;
   missions: Missions;
+  // Here to think about a missed question. The way on is back to it, and no
+  // bonus holds the child up.
+  visiting: boolean;
   narration: Narration;
   onMission: (index: Choice) => void;
   onNext: () => void;
@@ -57,7 +60,7 @@ export function LabScreen({ wonder, world, missions, narration, onMission, onNex
   const lab = useRef<Box>(null);
   const moment = useStarMoment(missions, lab);
   // The star has to land first, or the bonus would flash before the praise.
-  const bonus = useBonus(wonder, moment.landed.every(Boolean) && moment.praised === null);
+  const bonus = useBonus(wonder, !visiting, moment.landed.every(Boolean) && moment.praised === null);
   const hint = useHint(bonus.lab ?? wonder.lab, bonus.lab ? "bonus" : current);
   const words = hint.words?.[locale] ?? null;
   // "Read to me" says the bonus too.
@@ -83,7 +86,7 @@ export function LabScreen({ wonder, world, missions, narration, onMission, onNex
           </ScrollView>
         ) : null}
       </View>
-      <LabFooter won={won} hint={hint} onNext={onNext} />
+      <LabFooter won={won} visiting={visiting} hint={hint} onNext={onNext} />
       <FlyingStars flights={moment.flights} place={moment.sky} />
     </>
   );
@@ -179,7 +182,7 @@ function useWaited(key: string, ms: number): boolean {
 // One more question once the three stars are in. It earns nothing and is not
 // saved, so it may ask again on the next visit.
 type Bonus = {
-  // null when this wonder has none.
+  // null when there is none here.
   readonly text: Text | null;
   // The lab with the bonus as its mission, while it is open.
   readonly lab: Lab | null;
@@ -187,10 +190,10 @@ type Bonus = {
   readonly onTry: (input: unknown) => void;
 };
 
-function useBonus({ slug, lab }: Wonder, ready: boolean): Bonus {
+function useBonus({ slug, lab }: Wonder, offered: boolean, ready: boolean): Bonus {
   const { play } = useApp();
   const [step, setStep] = useState<Bonus["step"]>("open");
-  const asking = useMemo(() => bonusLab(slug, lab), [slug, lab]);
+  const asking = useMemo(() => (offered ? bonusLab(slug, lab) : null), [offered, slug, lab]);
   const open = ready && step === "open" ? asking : null;
   const tried = useRef<unknown>(null);
   const check = useRef(() => {});
@@ -339,7 +342,7 @@ function MissionText({ children, hidden = false }: { children: string; hidden?: 
 
 // ---- The way on ----
 
-function LabFooter({ won, hint, onNext }: { won: 0 | 1 | 2 | 3; hint: HintDesk; onNext: () => void }) {
+function LabFooter({ won, visiting, hint, onNext }: { won: 0 | 1 | 2 | 3; visiting: boolean; hint: HintDesk; onNext: () => void }) {
   const { locale, theme } = useApp();
   const t = UI[locale];
   // A bonus waits quietly. It never calls.
@@ -351,7 +354,9 @@ function LabFooter({ won, hint, onNext }: { won: 0 | 1 | 2 | 3; hint: HintDesk; 
     <View style={{ flexDirection: "row", flexWrap: theme.size(10) > 13 ? "wrap" : "nowrap", alignItems: "center", gap: SPACE.sm, paddingHorizontal: SPACE.md, paddingBottom: SPACE.sm, paddingTop: 6 }}>
       {hint.mission === null ? null : <HintButton label={hint.words ? t.hintMore : nudge ? t.hintNudge : t.hint} calling={nudge && !hint.words} bare={hint.mission === "bonus"} done={hint.words?.exact ?? false} onPress={hint.ask} />}
       <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: 150 }}>
-        {won > 0 ? (
+        {visiting ? (
+          <MainButton label={t.backToQuestion} disabled={false} onPress={onNext} />
+        ) : won > 0 ? (
           // Dark stars, because gold ones vanish on the yellow button.
           <MainButton label={`${"★".repeat(won)} ${t.findOutWhy}`} spoken={`${t.findOutWhy}, ${fill(t.starsLabel, { n: won })}`} disabled={false} onPress={onNext} />
         ) : (
