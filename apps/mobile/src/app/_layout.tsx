@@ -9,6 +9,10 @@ import { SPACE } from "../theme.ts";
 import { BigButton, Emoji, Heading, Screen, Txt } from "../ui.tsx";
 import { Welcome } from "../welcome.tsx";
 
+// The header is one line high and shares its width with the back button. At 360
+// wide the longest title still fits at this size, the phone's own scale included.
+const LARGEST_TITLE = 26;
+
 function RootStack() {
   const { family, theme, locale, retryLoad } = useApp();
   const { palette } = theme;
@@ -25,7 +29,7 @@ function RootStack() {
             <BackButton />
           </View>
         ),
-        headerTitleStyle: { ...theme.face("title"), color: palette.ink },
+        headerTitleStyle: { ...theme.face("title"), fontSize: Math.min(theme.size(20), LARGEST_TITLE / theme.phoneScale), color: palette.ink },
         headerShadowVisible: false,
         contentStyle: { backgroundColor: palette.paper },
       }}
