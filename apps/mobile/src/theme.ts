@@ -91,17 +91,27 @@ type FaceSpec = {
   // When the font files could not be loaded.
   readonly fallback: "400" | "700" | "800";
   readonly line: number;
-  // Baloo's Vietnamese capitals are taller than its line, and Android cuts what
-  // leaves the text's box. This much room on top keeps the accents on Ẳ and Ệ.
-  readonly headroom: number;
+  // From the font file, in parts of the text size: the line above and below the
+  // baseline, and how far the tallest Vietnamese capital reaches.
+  readonly up: number;
+  readonly down: number;
+  readonly reach: number;
 };
 
 const FACES: Record<Face, FaceSpec> = {
-  text: { family: "Nunito-Medium", fallback: "400", line: 1.46, headroom: 0 },
-  strong: { family: "Nunito-Bold", fallback: "700", line: 1.46, headroom: 0 },
-  title: { family: "Baloo2-Bold", fallback: "700", line: 1.25, headroom: 0.16 },
-  display: { family: "Baloo2-ExtraBold", fallback: "800", line: 1.25, headroom: 0.16 },
+  text: { family: "Nunito-Medium", fallback: "400", line: 1.46, up: 1.011, down: 0.353, reach: 1.03 },
+  strong: { family: "Nunito-Bold", fallback: "700", line: 1.46, up: 1.011, down: 0.353, reach: 1.03 },
+  title: { family: "Baloo2-Bold", fallback: "700", line: 1.25, up: 1.078, down: 0.524, reach: 1.031 },
+  display: { family: "Baloo2-ExtraBold", fallback: "800", line: 1.25, up: 1.078, down: 0.524, reach: 1.055 },
 };
+
+// Android cuts what leaves the text's box, and in a tight line the accents on Ẳ
+// and Ệ do. This much padding on top keeps them.
+export function accentRoom(face: Face, fontSize: number, lineHeight: number): number {
+  const { up, down, reach } = FACES[face];
+  const above = fontSize * up + (lineHeight - fontSize * (up + down)) / 2;
+  return Math.max(0, Math.ceil(fontSize * reach - above));
+}
 
 export type FaceStyle = { readonly fontFamily: FontFamily } | { readonly fontWeight: FaceSpec["fallback"] };
 export type TypeStyle = FaceStyle & { readonly fontSize: number; readonly lineHeight: number; readonly paddingTop: number };
@@ -119,6 +129,9 @@ export type Theme = {
   readonly highContrast: boolean;
   // Multiplies every text size; A / A+ / A++ come from the shared scale table.
   readonly size: (base: number) => number;
+  // The phone's own text size, which React Native applies when it draws. It
+  // scales a text's size and line but not its padding.
+  readonly phoneScale: number;
   readonly face: (face: Face) => FaceStyle;
   // Everything a Text needs for this face at this size, before scaling.
   readonly type: (face: Face, base: number) => TypeStyle;
@@ -127,8 +140,8 @@ export type Theme = {
   readonly world: (color: WonderColor) => World;
 };
 
-export function createTheme(options: { highContrast: boolean; fontScale: FontScale; fonts: boolean }): Theme {
-  const { highContrast, fonts } = options;
+export function createTheme(options: { highContrast: boolean; fontScale: FontScale; fonts: boolean; phoneScale: number }): Theme {
+  const { highContrast, fonts, phoneScale } = options;
   const factor = FONT_SCALE_VALUES[options.fontScale];
   const palette = highContrast ? HIGH_CONTRAST : CALM;
   const strong: World = { deep: HIGH_CONTRAST.brand, bright: HIGH_CONTRAST.ink, soft: HIGH_CONTRAST.paper };
@@ -138,11 +151,12 @@ export function createTheme(options: { highContrast: boolean; fontScale: FontSca
     palette,
     highContrast,
     size,
+    phoneScale,
     face,
     type: (name, base) => {
       const fontSize = size(base);
-      const { line, headroom } = FACES[name];
-      return { ...face(name), fontSize, lineHeight: Math.ceil(fontSize * line), paddingTop: Math.ceil(fontSize * headroom) };
+      const lineHeight = Math.ceil(fontSize * FACES[name].line);
+      return { ...face(name), fontSize, lineHeight, paddingTop: accentRoom(name, fontSize * phoneScale, lineHeight * phoneScale) };
     },
     surface: {
       backgroundColor: palette.card,

@@ -19,7 +19,7 @@ describe.each([
   { highContrast: false, least: 4.5 },
   { highContrast: true, least: 7 },
 ])("theme with high contrast $highContrast", ({ highContrast, least }) => {
-  const theme = createTheme({ highContrast, fontScale: "a", fonts: true });
+  const theme = createTheme({ highContrast, fontScale: "a", fonts: true, phoneScale: 1 });
   const { palette } = theme;
 
   it("keeps text readable on every surface", () => {
@@ -49,30 +49,34 @@ describe("type", () => {
   const FACES = ["text", "strong", "title", "display"] as const;
 
   it.each(FACES)("never puts a weight beside the %s family", (face) => {
-    const style = createTheme({ highContrast: false, fontScale: "a", fonts: true }).type(face, 16);
+    const style = createTheme({ highContrast: false, fontScale: "a", fonts: true, phoneScale: 1 }).type(face, 16);
     expect(style).toHaveProperty("fontFamily");
     expect(style).not.toHaveProperty("fontWeight");
   });
 
   it.each(FACES)("falls back to the phone's font for %s when the files did not load", (face) => {
-    const style = createTheme({ highContrast: false, fontScale: "a", fonts: false }).type(face, 16);
+    const style = createTheme({ highContrast: false, fontScale: "a", fonts: false, phoneScale: 1 }).type(face, 16);
     expect(style).toHaveProperty("fontWeight");
     expect(style).not.toHaveProperty("fontFamily");
   });
 
   // From the font files, in parts of the text size: the line above and below
-  // the baseline, and how far the tallest Vietnamese letter reaches.
+  // the baseline, and how far the tallest Vietnamese capital reaches.
   it.each([
     { face: "text", up: 1.011, down: 0.353, reach: 1.03 },
     { face: "strong", up: 1.011, down: 0.353, reach: 1.03 },
     { face: "title", up: 1.078, down: 0.524, reach: 1.031 },
     { face: "display", up: 1.078, down: 0.524, reach: 1.055 },
   ] as const)("has room for the accents of $face at every size", ({ face, up, down, reach }) => {
-    for (const fontScale of ["a", "aplus", "aplusplus"] as const)
-      for (const base of [12, 14, 16, 19, 22, 32]) {
-        const { fontSize, lineHeight, paddingTop } = createTheme({ highContrast: false, fontScale, fonts: true }).type(face, base);
-        const above = paddingTop + fontSize * up + (lineHeight - fontSize * (up + down)) / 2;
-        expect(above).toBeGreaterThanOrEqual(fontSize * reach);
-      }
+    for (const phoneScale of [1, 1.3, 2])
+      for (const fontScale of ["a", "aplus", "aplusplus"] as const)
+        for (const base of [12, 14, 16, 19, 22, 32]) {
+          const style = createTheme({ highContrast: false, fontScale, fonts: true, phoneScale }).type(face, base);
+          // What the phone draws. It leaves the padding as it is.
+          const size = style.fontSize * phoneScale;
+          const line = style.lineHeight * phoneScale;
+          const above = style.paddingTop + size * up + (line - size * (up + down)) / 2;
+          expect(above).toBeGreaterThanOrEqual(size * reach);
+        }
   });
 });
