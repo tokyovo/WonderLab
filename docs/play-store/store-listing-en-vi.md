@@ -174,9 +174,10 @@ Why "No" is accurate:
   their own Google account. We keep that on, because it saves a child's
   progress when the phone changes, and the policy says so.
 - The wonders and their articles are built into the app. The app contacts
-  the WonderLab Worker for the list of Discoveries, for a Discovery and its
-  picture when one is opened, and for a topic link that this version does not
-  contain. A request names the Discovery, never the player.
+  the WonderLab Worker for the list of Discoveries, for the small photo of
+  each card that comes on the screen, for a Discovery and its picture when one
+  is opened, and for a topic link that this version does not contain. A
+  request names the Discovery, never the player.
 - Read-aloud uses the on-device Android text-to-speech engine through
   expo-speech. The app does not record or upload audio. `app.json`
   blocks the overlay and shared-storage permissions that the Expo template
@@ -192,14 +193,17 @@ Why "No" is accurate:
   with a third party.
 
 One caveat for Nhat to know: Cloudflare sees the IP address, the user
-agent and the address asked for, which names the Discovery, in each request, and `apps/api/wrangler.jsonc` enables Workers
-observability logs. Google's Data safety guidance treats data that is
-transmitted off the device as "collected". It excludes data that is
-processed only ephemerally or kept for operational purposes such as
-security. Standard server request logs that are not used to identify or
-profile users are commonly declared as "No data collected", and the
-privacy policy discloses them. If you prefer the strictest reading,
-disable `observability` in `wrangler.jsonc` before you submit.
+agent and the address asked for, which names the Discovery, in each
+request. Since the cards have small photos, that includes the ones a child
+only scrolls past in the list, not just the ones they open. Also,
+`apps/api/wrangler.jsonc` enables Workers observability logs. Google's
+Data safety guidance treats data that is transmitted off the device as
+"collected". It excludes data that is processed only ephemerally or kept
+for operational purposes such as security. Standard server request logs
+that are not used to identify or profile users are commonly declared as
+"No data collected", and the privacy policy discloses them. If you prefer
+the strictest reading, disable `observability` in `wrangler.jsonc` before
+you submit.
 
 ## Ads
 

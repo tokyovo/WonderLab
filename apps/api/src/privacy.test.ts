@@ -33,6 +33,11 @@ describe("/privacy", () => {
     expect(PRIVACY_HTML).toContain("máy chủ của chúng tôi biết đó là bài nào");
   });
 
+  it("says in both languages that looking through the list asks our server for small photos", () => {
+    expect(PRIVACY_HTML).toContain("these requests show our server which cards came on the screen");
+    expect(PRIVACY_HTML).toContain("máy chủ của chúng tôi biết những thẻ nào đã hiện ra");
+  });
+
   it("loads nothing from outside the page", () => {
     expect(PRIVACY_HTML).not.toMatch(/<script|<link|@import|src="http/i);
   });
