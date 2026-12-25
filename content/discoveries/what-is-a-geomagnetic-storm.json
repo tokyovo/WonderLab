@@ -1,0 +1,175 @@
+{
+  "slug": "what-is-a-geomagnetic-storm",
+  "category": "space",
+  "color": "forest",
+  "icon": "🧲",
+  "title": {
+    "en": "The Storm You Cannot Feel",
+    "vi": "Cơn bão không ai cảm thấy"
+  },
+  "hook": {
+    "en": "No rain, no wind, no thunder. Yet compass needles tremble all over the world.",
+    "vi": "Không mưa, không gió, không sấm. Thế mà kim la bàn khắp thế giới run lên."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Green ribbons of southern lights above the clouds, seen from the International Space Station during a magnetic storm in 2010",
+      "vi": "Những dải cực quang xanh lục phía trên mây, chụp từ Trạm Vũ trụ Quốc tế trong một cơn bão từ năm 2010"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss023e058455"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1859 a huge magnetic storm hit the Earth. What did some telegraph workers find out?",
+      "vi": "Năm 1859, một cơn bão từ khổng lồ ập tới Trái Đất. Một số nhân viên điện báo đã phát hiện điều gì?"
+    },
+    "choices": [
+      {
+        "en": "Their messages turned into music",
+        "vi": "Tin nhắn của họ biến thành nhạc"
+      },
+      {
+        "en": "All the wires had turned to gold",
+        "vi": "Mọi sợi dây đều hóa thành vàng"
+      },
+      {
+        "en": "It worked with the batteries off",
+        "vi": "Máy vẫn chạy dù đã ngắt pin"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The storm made electricity flow in the long wires. Two operators chatted for about two hours without any battery!",
+      "vi": "Cơn bão làm dòng điện chạy trong những đường dây dài. Hai nhân viên đã nhắn tin suốt khoảng hai giờ mà chẳng cần pin!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sometimes the Sun throws a giant cloud of hot gas into space. If the cloud hits the Earth's magnetic shield, the shield shakes. That is a magnetic storm.\n\nYou do not feel it. There is no wind and no rain. But compass needles tremble, and wonderful colored lights dance in the sky.\n\nLong ago, in 1859, there was a really big one. Telegraph machines sent messages along wires. During the storm some of them worked without batteries! The storm itself made electricity in the wires.",
+      "explorer": "A cloud from the Sun usually takes a few days to reach us. The fastest need less than a day. When such a cloud arrives, it can hand over part of its energy to the Earth's magnetic field. The field wobbles, and strong electric currents flow high above the ground.\n\nThe storm of September 1859 is called the Carrington Event. The northern lights were so bright that gold miners in the Rocky Mountains got up and started to make breakfast. They thought it was morning! People saw the lights even in Cuba and Hawaii.\n\nA changing magnetic field makes electricity flow in long wires. That is why telegraph stations had sparks and even fires, and why two operators could switch off their batteries and go on writing to each other.\n\nToday we have far more wires, and satellites as well. So experts watch the Sun every day and send out warnings.",
+      "adult": "On March 13, 1989, at a quarter to three in the morning, the power went out in the Canadian province of Quebec. A magnetic storm had sent currents through the ground and into the power lines, and the safety switches shut the grid down in less than two minutes. It stayed dark for about nine hours. Afterward the power company changed its equipment, and later storms did no such harm there.\n\nA strong storm also heats the thin air high above us. The air expands, and satellites that fly low are slowed down a little and sink. The signals of navigation satellites are bent on their way, so that positions on the ground are less exact.\n\nIn May 2024 the world had its strongest storm in about twenty years. Tractors in the United States that steer by satellite drifted off their lines. Some planes flew different routes. But there was no disaster, and millions of people got a gift: auroras in places where they are hardly ever seen, such as northern India and southern Brazil.\n\nThe storm does not harm people on the ground. Pilots on high routes and astronauts have to be careful, because there can be more radiation up there.",
+      "deep_dive": "Not every cloud from the Sun causes a storm. What matters most is the direction of the magnetic field that it carries along. If it points south, opposite to the Earth's field on the side facing the Sun, the two fields can join together. Then a door opens for energy. If it points north, much less gets in. The trouble is that nobody can measure this direction well until the cloud passes the spacecraft stationed between the Earth and the Sun. Forecasters can say days ahead that something is coming, but how bad it will be becomes clear only shortly before.\n\nDuring a storm a huge ring of electric current grows around the Earth. It weakens the magnetic field at the ground slightly, and scientists use this to compare storms. NOAA, the American weather agency, rates them on a scale from G1 to G5. The storm of 2024 was a G5.\n\nCould there be worse to come? Trees remember. Fast particles from the Sun make a rare kind of carbon in the air, and trees build it into their rings. Rings from the years 774 and 775 show a sharp jump, which points to an outburst far stronger than any measured since. A few more have been found from even earlier times.\n\nIf a storm like that of 1859 came today, power could fail over large areas, and many satellites would be in trouble. Estimates of the cost range from billions to trillions of dollars, which shows how little anyone can say for sure. That is why warning time is worth so much. Even one hour helps to put satellites into a safe state and to protect the grid."
+    },
+    "vi": {
+      "kids": "Thỉnh thoảng Mặt Trời ném vào vũ trụ một đám khí nóng khổng lồ. Nếu đám khí ấy đập vào tấm khiên từ trường của Trái Đất, tấm khiên sẽ rung lên. Đó là bão từ.\n\nBạn không cảm thấy gì đâu. Chẳng có gió, cũng chẳng có mưa. Nhưng kim la bàn run lên, và những dải sáng đủ màu nhảy múa trên trời.\n\nNgày xưa, năm 1859, có một cơn bão thật lớn. Hồi ấy máy điện báo gửi tin theo dây. Trong cơn bão, vài máy vẫn chạy mà không cần pin! Chính cơn bão đã tạo ra điện trong dây.",
+      "explorer": "Một đám khí từ Mặt Trời thường mất vài ngày mới tới chỗ ta. Những đám nhanh nhất cần chưa đến một ngày. Khi đến nơi, nó có thể truyền một phần năng lượng cho từ trường Trái Đất. Từ trường dao động, và những dòng điện mạnh chạy ở rất cao trên đầu ta.\n\nCơn bão tháng 9 năm 1859 được gọi là Sự kiện Carrington. Cực quang sáng đến mức những người đào vàng ở dãy núi Rocky thức dậy và bắt đầu nấu bữa sáng. Họ tưởng trời đã sáng! Người ta thấy cực quang ở cả Cuba và Hawaii.\n\nTừ trường thay đổi làm dòng điện chạy trong các dây dài. Vì thế các trạm điện báo tóe lửa, có nơi còn cháy, và hai nhân viên có thể ngắt pin mà vẫn tiếp tục viết cho nhau.\n\nNgày nay ta có nhiều đường dây hơn hẳn, lại có cả vệ tinh. Vậy nên các chuyên gia theo dõi Mặt Trời hằng ngày và phát đi cảnh báo.",
+      "adult": "Ngày 13 tháng 3 năm 1989, lúc ba giờ kém mười lăm sáng, tỉnh Quebec của Canada mất điện. Một cơn bão từ đã đẩy dòng điện qua lòng đất vào các đường dây tải điện, và các thiết bị an toàn ngắt toàn bộ lưới điện trong chưa đầy hai phút. Bóng tối kéo dài khoảng chín giờ. Sau đó, công ty điện lực thay đổi thiết bị, và những cơn bão về sau không còn gây hại như vậy ở đó nữa.\n\nBão mạnh còn nung nóng lớp không khí loãng ở rất cao. Không khí nở ra, khiến các vệ tinh bay thấp bị chậm lại một chút và hạ dần xuống. Tín hiệu của vệ tinh định vị bị bẻ cong trên đường đi, nên vị trí đo được dưới mặt đất kém chính xác hơn.\n\nTháng 5 năm 2024, thế giới gặp cơn bão từ mạnh nhất trong khoảng hai mươi năm. Ở Mỹ, những chiếc máy kéo lái bằng vệ tinh chạy lệch khỏi luống. Vài chuyến bay phải đổi đường. Nhưng không có thảm họa nào, và hàng triệu người được tặng một món quà: cực quang xuất hiện ở những nơi hầu như chẳng bao giờ thấy, như miền bắc Ấn Độ và miền nam Brazil.\n\nBão từ không làm hại người ở dưới mặt đất. Phi công bay ở các đường bay cao và phi hành gia thì phải cẩn thận, vì trên đó có thể có nhiều bức xạ hơn.",
+      "deep_dive": "Không phải đám khí nào từ Mặt Trời cũng gây ra bão. Quan trọng nhất là hướng của từ trường mà nó mang theo. Nếu hướng ấy chỉ về phía nam, ngược với từ trường Trái Đất ở mặt đối diện Mặt Trời, hai từ trường có thể nối vào nhau. Khi đó một cánh cửa mở ra cho năng lượng tràn vào. Nếu chỉ về phía bắc, năng lượng lọt vào ít hơn nhiều. Khó ở chỗ không ai đo được rõ hướng này cho đến khi đám khí đi ngang qua các tàu vũ trụ đặt giữa Trái Đất và Mặt Trời. Người dự báo có thể nói trước vài ngày rằng sắp có chuyện, nhưng mạnh yếu ra sao thì đến sát giờ mới rõ.\n\nTrong cơn bão, một vòng dòng điện khổng lồ lớn dần quanh Trái Đất. Nó làm từ trường ở mặt đất yếu đi đôi chút, và các nhà khoa học dựa vào đó để so sánh các cơn bão. NOAA, cơ quan khí tượng của Mỹ, xếp hạng bão từ theo thang từ G1 đến G5. Cơn bão năm 2024 ở cấp G5.\n\nLiệu có thể có điều tệ hơn không? Cây cối vẫn nhớ. Các hạt bay nhanh từ Mặt Trời tạo ra một loại cacbon hiếm trong không khí, và cây đưa nó vào vòng gỗ của mình. Vòng gỗ của các năm 774 và 775 cho thấy một bước nhảy vọt, dấu hiệu của một vụ phun trào mạnh hơn hẳn mọi vụ từng đo được sau này. Người ta còn tìm thấy vài vụ nữa từ những thời xa xưa hơn.\n\nNếu một cơn bão như năm 1859 xảy ra hôm nay, nhiều vùng rộng lớn có thể mất điện, và nhiều vệ tinh sẽ gặp rắc rối. Các ước tính về thiệt hại dao động từ hàng tỉ đến hàng nghìn tỉ đô la, đủ thấy chưa ai nói chắc được điều gì. Vì vậy thời gian cảnh báo rất đáng giá. Chỉ một giờ thôi cũng giúp đưa vệ tinh vào trạng thái an toàn và bảo vệ lưới điện."
+    }
+  },
+  "didYouKnow": {
+    "en": "The storm of May 2024 did not stop at the Earth. Some days later the same region of the Sun lit up auroras all over Mars!",
+    "vi": "Cơn bão tháng 5 năm 2024 không dừng ở Trái Đất. Vài ngày sau, chính vùng ấy trên Mặt Trời còn làm cực quang bừng sáng khắp Sao Hỏa!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "magnetic storm",
+        "vi": "bão từ"
+      },
+      "meaning": {
+        "en": "A time when the Earth's magnetic field is shaken by gas from the Sun.",
+        "vi": "Khoảng thời gian từ trường Trái Đất bị khí từ Mặt Trời làm rung chuyển."
+      }
+    },
+    {
+      "term": {
+        "en": "aurora",
+        "vi": "cực quang"
+      },
+      "meaning": {
+        "en": "Colored lights in the night sky, mostly near the poles.",
+        "vi": "Ánh sáng nhiều màu trên trời đêm, chủ yếu ở gần hai cực."
+      }
+    },
+    {
+      "term": {
+        "en": "telegraph",
+        "vi": "điện báo"
+      },
+      "meaning": {
+        "en": "An old machine that sent messages through a wire.",
+        "vi": "Loại máy thời xưa gửi tin nhắn qua dây."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What sets off a big magnetic storm?",
+        "vi": "Điều gì gây ra một cơn bão từ lớn?"
+      },
+      "choices": [
+        {
+          "en": "A cloud of gas from the Sun",
+          "vi": "Một đám khí từ Mặt Trời"
+        },
+        {
+          "en": "Very heavy rain clouds",
+          "vi": "Những đám mây mưa rất nặng"
+        },
+        {
+          "en": "A full Moon in summer",
+          "vi": "Trăng tròn vào mùa hè"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The cloud hits the Earth's magnetic shield and makes it shake.",
+        "vi": "Đám khí đập vào tấm khiên từ trường của Trái Đất và làm nó rung lên."
+      }
+    },
+    {
+      "question": {
+        "en": "What might you notice during a magnetic storm?",
+        "vi": "Bạn có thể nhận ra điều gì khi có bão từ?"
+      },
+      "choices": [
+        {
+          "en": "Strong wind and hail",
+          "vi": "Gió mạnh và mưa đá"
+        },
+        {
+          "en": "Colored lights in the sky",
+          "vi": "Những dải sáng nhiều màu trên trời"
+        },
+        {
+          "en": "The ground turning cold",
+          "vi": "Mặt đất trở nên lạnh ngắt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The storm makes auroras glow, sometimes far from the poles.",
+        "vi": "Cơn bão làm cực quang bừng sáng, đôi khi ở rất xa hai cực."
+      }
+    }
+  ],
+  "related": [
+    "how-earth-magnetic-shield-works",
+    "aurora-lights",
+    "what-is-a-solar-flare",
+    "how-gps-finds-you"
+  ],
+  "sources": [
+    {
+      "title": "NOAA Space Weather Prediction Center: Geomagnetic Storms",
+      "url": "https://www.swpc.noaa.gov/phenomena/geomagnetic-storms"
+    },
+    {
+      "title": "NASA: What NASA is learning from the biggest geomagnetic storm in 20 years (2025)",
+      "url": "https://science.nasa.gov/science-research/heliophysics/what-nasa-is-learning-from-the-biggest-geomagnetic-storm-in-20-years/"
+    },
+    {
+      "title": "Hydro-Québec: The March 1989 magnetic storm",
+      "url": "https://www.hydroquebec.com/learning/notions-de-base/tempete-mars-1989.html"
+    },
+    {
+      "title": "Wikipedia: Carrington Event",
+      "url": "https://en.wikipedia.org/wiki/Carrington_Event"
+    }
+  ]
+}
