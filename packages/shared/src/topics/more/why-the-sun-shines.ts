@@ -132,9 +132,9 @@ export const whyTheSunShines = defineTopic({
         didYouKnow: "The Sun's surface is about 5,500 °C. That is cool next to its core, which is about 15 million °C.",
         quiz: {
           question: "Why must the core be so hot for fusion?",
-          choices: ["Cold protons are too heavy", "Protons repel each other and must move fast to get close", "Heat makes the protons bigger"],
+          choices: ["Cold protons are much too heavy", "Hot protons move fast enough to meet", "The heat makes the protons bigger"],
           correctIndex: 1,
-          explanation: "Fast protons can come close enough to stick in spite of the push between them.",
+          explanation: "Protons push each other away. Only very fast ones can come close enough to stick.",
         },
         previewQuestion: "How can joining tiny particles light up a whole solar system?",
         tryAtHome: {
@@ -215,9 +215,9 @@ export const whyTheSunShines = defineTopic({
         didYouKnow: "Bề mặt Mặt Trời nóng khoảng 5.500 °C. Vậy mà so với phần lõi 15 triệu °C thì vẫn là mát.",
         quiz: {
           question: "Vì sao lõi phải thật nóng thì mới có phản ứng nhiệt hạch?",
-          choices: ["Vì proton lạnh thì quá nặng", "Vì các proton đẩy nhau, phải lao thật nhanh mới đến gần được", "Vì sức nóng làm proton to ra"],
+          choices: ["Vì proton lạnh thì quá nặng, không bay nổi", "Vì proton nóng mới lao đủ nhanh", "Vì sức nóng làm proton to ra"],
           correctIndex: 1,
-          explanation: "Proton lao nhanh mới đến đủ gần để dính vào nhau, dù chúng vẫn đẩy nhau.",
+          explanation: "Các proton đẩy nhau ra. Chỉ khi lao thật nhanh, chúng mới đến đủ gần để dính vào nhau.",
         },
         previewQuestion: "Vì sao ghép những hạt bé xíu lại thắp sáng được cả hệ Mặt Trời?",
         tryAtHome: {

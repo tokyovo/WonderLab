@@ -141,13 +141,13 @@ export const whyCoffeeWakesYouUp = defineTopic({
         quiz: {
           question: "What does caffeine do in a grown-up's brain?",
           choices: [
-            "It makes brand-new sleep",
+            "It makes brand-new sleep for later",
             "It fills up the tummy so you are not tired",
-            "It sits in the sleepy chemical's spots so the sleepy message is quieter",
+            "It blocks the sleepy chemical's spots",
           ],
           correctIndex: 2,
           explanation:
-            "Caffeine looks a lot like adenosine, so it takes adenosine's spots without passing on the sleepy message.",
+            "Caffeine looks a lot like adenosine, the sleepy chemical. It takes adenosine's spots without passing on the sleepy message.",
         },
         previewQuestion: "Guess: does coffee give your body new energy, or does it hide tiredness?",
         tryAtHome: {
@@ -215,8 +215,8 @@ export const whyCoffeeWakesYouUp = defineTopic({
         quiz: {
           question: "What happens to adenosine while caffeine is working?",
           choices: [
-            "Caffeine destroys it",
-            "It keeps accumulating, but its signal is blocked",
+            "Caffeine breaks it apart",
+            "It keeps building up, unheard",
             "It is converted into usable energy",
           ],
           correctIndex: 1,
@@ -267,9 +267,9 @@ export const whyCoffeeWakesYouUp = defineTopic({
         quiz: {
           question: "Caffeine làm gì trong não người lớn?",
           choices: [
-            "Tạo ra giấc ngủ mới",
-            "Làm no bụng nên hết mệt",
-            "Chiếm chỗ của chất gây buồn ngủ để lời nhắn buồn ngủ nhỏ đi",
+            "Tạo ra giấc ngủ mới để dành cho tối",
+            "Làm no bụng nên hết cả mệt",
+            "Chiếm chỗ của chất gây buồn ngủ",
           ],
           correctIndex: 2,
           explanation:
@@ -305,7 +305,7 @@ export const whyCoffeeWakesYouUp = defineTopic({
         quiz: {
           question: "Vì sao caffeine chặn được lời nhắn của adenosine?",
           choices: [
-            "Hình dạng của nó vừa với cùng thụ thể nhưng không bật thụ thể lên",
+            "Nó vừa khít thụ thể mà không bật thụ thể",
             "Nó khiến tim bơm hết adenosine ra khỏi não",
             "Nó làm não ngừng hẳn việc tạo ra adenosine",
           ],

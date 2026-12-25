@@ -142,7 +142,7 @@ export const whyPopcornPops = defineTopic({
           "Scientists who studied very old corn cobs from Peru think people there were already eating popcorn about 6,700 years ago.",
         quiz: {
           question: "What is inside a popcorn kernel that makes it pop?",
-          choices: ["Tiny seeds", "A pocket of air", "A little bit of water"],
+          choices: ["A tiny seed that jumps", "A pocket of trapped air", "A tiny drop of water"],
           correctIndex: 2,
           explanation:
             "Heat turns the water into steam, and the steam pushes until the hull bursts open.",
@@ -179,7 +179,7 @@ export const whyPopcornPops = defineTopic({
         quiz: {
           question: "Why does a popcorn kernel pop, while most other corn just dries out?",
           choices: [
-            "Its tough hull traps steam until the pressure bursts it",
+            "Its tough hull traps the steam inside",
             "It contains much more oil than other corn",
             "It grows inside a thicker husk on the cob",
           ],
@@ -307,7 +307,7 @@ export const whyPopcornPops = defineTopic({
         quiz: {
           question: "Vì sao hạt ngô nổ thì nổ bung, còn phần lớn các loại ngô khác chỉ khô đi?",
           choices: [
-            "Vì lớp vỏ dai của nó giữ hơi nước cho tới khi áp suất phá vỡ vỏ",
+            "Vì lớp vỏ dai của nó giữ chặt hơi nước",
             "Vì nó chứa nhiều dầu hơn hẳn các loại ngô khác",
             "Vì nó mọc bên trong lớp lá bẹ dày hơn trên bắp ngô",
           ],

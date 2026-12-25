@@ -56,7 +56,7 @@ export const timeNearBlackHoles = defineCoreTopic({
         quiz: {
           question: "What is gravitational time dilation?",
           choices: [
-            "Clocks run slow in stronger gravity compared with distant clocks",
+            "Clocks run slow in strong gravity",
             "Time always speeds up near mass",
             "Only mechanical clocks are affected",
           ],
@@ -77,12 +77,12 @@ export const timeNearBlackHoles = defineCoreTopic({
         quiz: {
           question: "Why must GPS correct satellite clocks?",
           choices: [
-            "Satellites move through thicker air",
-            "Weaker gravity and orbital speed change clock rates relative to Earth",
+            "Satellites fly through thicker air than we do",
+            "Gravity and speed change their clocks",
             "Space dust magnetizes quartz",
           ],
           correctIndex: 1,
-          explanation: "Both gravitational and special-relativistic effects shift satellite clock rates.",
+          explanation: "Gravity is weaker up there and the satellites move fast. Both effects of relativity shift their clock rates relative to clocks on Earth.",
         },
       },
       deep_dive: {
@@ -163,12 +163,12 @@ export const timeNearBlackHoles = defineCoreTopic({
         quiz: {
           question: "Vì sao GPS phải chỉnh đồng hồ vệ tinh?",
           choices: [
-            "Vệ tinh bay qua không khí đặc hơn",
-            "Hấp dẫn yếu hơn và tốc độ bay làm đồng hồ vệ tinh chạy khác đồng hồ trên mặt đất",
+            "Vệ tinh bay qua lớp không khí đặc hơn",
+            "Hấp dẫn và tốc độ làm đồng hồ lệch",
             "Bụi vũ trụ làm thạch anh nhiễm từ",
           ],
           correctIndex: 1,
-          explanation: "Cả hấp dẫn lẫn tốc độ bay (theo thuyết tương đối hẹp) đều làm đồng hồ vệ tinh chạy lệch đi.",
+          explanation: "Trên đó hấp dẫn yếu hơn, và vệ tinh bay rất nhanh. Theo thuyết tương đối, cả hai điều này làm đồng hồ vệ tinh chạy khác đồng hồ trên mặt đất.",
         },
       },
       deep_dive: {

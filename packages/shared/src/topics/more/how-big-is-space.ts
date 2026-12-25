@@ -142,7 +142,7 @@ export const howBigIsSpace = defineTopic({
         didYouKnow: "NASA's Voyager 1 left Earth in 1977 and is the most distant object people have made. It may still need about 30,000 years to fly past the far edge of the icy cloud around our solar system.",
         quiz: {
           question: "Andromeda is 2.5 million light-years away. What do we see tonight?",
-          choices: ["Andromeda as it will be one day", "Andromeda exactly as it is now", "Andromeda as it was 2.5 million years ago"],
+          choices: ["Andromeda as it will look one day far ahead", "Andromeda exactly as it is right now", "Andromeda as it was long, long ago"],
           correctIndex: 2,
           explanation: "Its light needed 2.5 million years to reach our eyes, so the picture is that old.",
         },
@@ -169,7 +169,7 @@ export const howBigIsSpace = defineTopic({
         didYouKnow: "Even at about 720,000 kilometers per hour, the Sun takes roughly 230 million years to circle the Milky Way once.",
         quiz: {
           question: "Why is the observable universe wider than 27.6 billion light-years?",
-          choices: ["Light used to travel slower", "Space stretched while the light was on its way", "Galaxies push light backward"],
+          choices: ["Light used to travel much slower than now", "Space stretched as the light traveled", "Galaxies keep pushing light backward"],
           correctIndex: 1,
           explanation: "The places that sent the oldest light have been carried much farther away by the expansion of space.",
         },
@@ -266,7 +266,7 @@ export const howBigIsSpace = defineTopic({
         didYouKnow: "Dù lao đi khoảng 720.000 kilômét mỗi giờ, Mặt Trời vẫn cần chừng 230 triệu năm để đi hết một vòng quanh Ngân Hà.",
         quiz: {
           question: "Vì sao vũ trụ quan sát được rộng hơn 27,6 tỉ năm ánh sáng?",
-          choices: ["Ngày xưa ánh sáng đi chậm hơn", "Không gian giãn ra trong lúc ánh sáng đang đi", "Các thiên hà đẩy ánh sáng lùi lại"],
+          choices: ["Ngày xưa ánh sáng đi chậm hơn bây giờ", "Không gian giãn ra khi ánh sáng đang đi", "Các thiên hà cứ đẩy ánh sáng lùi lại"],
           correctIndex: 1,
           explanation: "Những nơi phát ra ánh sáng cổ nhất đã bị sự giãn nở của không gian đưa ra xa hơn rất nhiều.",
         },

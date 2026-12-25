@@ -94,23 +94,23 @@ export const howSoapWorks = defineTopic({
       question: "Guess first: why can't plain water wash grease off a plate?",
       choices: [
         "Grease is too heavy for water to lift",
-        "Oil and water don't mix, so water slides right past the grease",
+        "Water and oil don't mix",
         "Water is too cold to touch grease",
       ],
       correctIndex: 1,
       explanation:
-        "Water molecules cling to each other and leave oil out. Soap molecules have one end for water and one for oil, so they can link the two.",
+        "Water molecules cling to each other and leave oil out, so water slides right past the grease. Soap molecules have one end for water and one for oil, so they can link the two.",
     },
     vi: {
       question: "Đoán trước: vì sao chỉ dùng nước lã thì không rửa sạch được dầu mỡ trên đĩa?",
       choices: [
         "Dầu mỡ quá nặng, nước không nhấc lên nổi",
-        "Dầu và nước không hòa vào nhau, nên nước cứ trôi tuột qua lớp mỡ",
+        "Dầu và nước không hòa vào nhau",
         "Nước quá lạnh nên không chạm được vào mỡ",
       ],
       correctIndex: 1,
       explanation:
-        "Các phân tử nước chỉ thích bám lấy nhau và bỏ dầu ra ngoài. Phân tử xà phòng có một đầu ưa nước, một đầu ưa dầu, nên nối được hai thứ lại với nhau.",
+        "Các phân tử nước chỉ thích bám lấy nhau và bỏ dầu ra ngoài, nên nước cứ trôi tuột qua lớp mỡ. Phân tử xà phòng có một đầu ưa nước, một đầu ưa dầu, nên nối được hai thứ lại với nhau.",
     },
   },
   coReadPrompts: {
@@ -177,11 +177,11 @@ export const howSoapWorks = defineTopic({
           choices: [
             "A germ that lives in soap",
             "A drop of water with no soap in it",
-            "A tiny cluster of soap molecules with oily tails inside and water-loving heads outside",
+            "A tiny ball of soap molecules",
           ],
           correctIndex: 2,
           explanation:
-            "In a micelle, the tails hide from water in the middle, where grease can join them, and the heads face the water.",
+            "In a micelle, the oily tails hide from water in the middle, where grease can join them. The water-loving heads face outward.",
         },
         previewQuestion: "How can one molecule hold on to both oil and water?",
         tryAtHome: {
@@ -216,8 +216,8 @@ export const howSoapWorks = defineTopic({
           question: "Why is plain soap effective against flu viruses and coronaviruses?",
           choices: [
             "It makes the water hot enough to kill them",
-            "Its surfactants can break apart their fatty outer envelope",
-            "It contains antibiotics",
+            "It breaks open their fatty outer coat",
+            "It is full of strong antibiotics",
           ],
           correctIndex: 1,
           explanation:
@@ -239,7 +239,7 @@ export const howSoapWorks = defineTopic({
         quiz: {
           question: "Why does soap leave scum in hard water?",
           choices: [
-            "Calcium and magnesium ions bind soap into insoluble salts",
+            "It binds calcium into insoluble salts",
             "Hard water is too cold for micelles to form",
             "Hard water contains extra grease",
           ],
@@ -306,11 +306,11 @@ export const howSoapWorks = defineTopic({
           choices: [
             "Một loại vi trùng sống trong xà phòng",
             "Một giọt nước không có chút xà phòng nào",
-            "Một cụm phân tử xà phòng tí hon, đuôi ưa dầu ở trong, đầu ưa nước ở ngoài",
+            "Một cụm phân tử xà phòng tí hon",
           ],
           correctIndex: 2,
           explanation:
-            "Trong mixen, các cái đuôi trốn nước ở chính giữa, nơi dầu mỡ có thể chui vào cùng, còn các phần đầu thì quay ra phía nước.",
+            "Trong mixen, các đuôi ưa dầu trốn nước ở chính giữa, nơi dầu mỡ có thể chui vào cùng, còn các đầu ưa nước thì quay ra ngoài.",
         },
         previewQuestion: "Làm sao một phân tử có thể bám được cả dầu lẫn nước?",
         tryAtHome: {
@@ -345,8 +345,8 @@ export const howSoapWorks = defineTopic({
           question: "Vì sao xà phòng thường có tác dụng với virus cúm và virus corona?",
           choices: [
             "Vì nó làm nước nóng đến mức diệt được virus",
-            "Vì chất hoạt động bề mặt trong xà phòng có thể phá vỡ lớp vỏ chất béo bên ngoài của chúng",
-            "Vì trong xà phòng có kháng sinh",
+            "Vì nó phá vỡ lớp vỏ béo của virus",
+            "Vì trong xà phòng có kháng sinh mạnh",
           ],
           correctIndex: 1,
           explanation:
@@ -368,7 +368,7 @@ export const howSoapWorks = defineTopic({
         quiz: {
           question: "Vì sao xà phòng để lại váng khi dùng với nước cứng?",
           choices: [
-            "Ion calcium và magnesium kết hợp với xà phòng thành những muối không tan",
+            "Xà phòng gặp ion calcium thành muối không tan",
             "Nước cứng quá lạnh nên mixen không hình thành được",
             "Nước cứng chứa thêm dầu mỡ",
           ],
