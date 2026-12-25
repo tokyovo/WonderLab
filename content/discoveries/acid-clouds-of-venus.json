@@ -1,0 +1,190 @@
+{
+  "slug": "acid-clouds-of-venus",
+  "category": "space",
+  "color": "sky",
+  "icon": "☁️",
+  "title": {
+    "en": "The acid clouds of Venus",
+    "vi": "Những đám mây axit trên Sao Kim"
+  },
+  "hook": {
+    "en": "On Venus, acid drops fall from the clouds but never reach the ground.",
+    "vi": "Trên Sao Kim, giọt axit rơi khỏi mây nhưng không bao giờ chạm đất."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Swirling streaks in the clouds that cover all of Venus, seen by the Galileo spacecraft, with blue color added by computer",
+      "vi": "Những dải mây cuộn che kín Sao Kim, nhìn từ tàu Galileo, màu xanh do máy tính thêm vào"
+    },
+    "credit": "NASA/JPL",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA00072"
+  },
+  "guess": {
+    "question": {
+      "en": "Acid drops fall from the clouds of Venus. What happens to them?",
+      "vi": "Những giọt axit rơi khỏi mây Sao Kim. Chuyện gì xảy ra với chúng?"
+    },
+    "choices": [
+      {
+        "en": "They fill up lakes of acid",
+        "vi": "Chúng đổ đầy những hồ axit"
+      },
+      {
+        "en": "They freeze into yellow snow",
+        "vi": "Chúng đông lại thành tuyết vàng"
+      },
+      {
+        "en": "They dry up in the hot air",
+        "vi": "Chúng bay hơi trong không khí nóng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Venus is about 460°C at the ground. The air gets so hot on the way down that the drops turn to gas long before they land.",
+      "vi": "Mặt đất Sao Kim nóng khoảng 460°C. Càng xuống thấp không khí càng nóng, nên giọt axit hóa thành khí từ rất lâu trước khi chạm đất."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Clouds on Earth are made of water. Clouds on Venus are different. They have tiny drops of strong acid in them!\n\nThe clouds cover the whole planet, all day and all night. From the ground, you could never see a blue sky or a star.\n\nSometimes drops fall from the clouds. But Venus is very, very hot. The drops dry up in the hot air and turn into gas. So the acid rain never gets to the ground.",
+      "explorer": "Look at Venus through a telescope and you will not see any mountains or plains. You see only cloud. It wraps the entire planet in a layer more than 20 kilometers thick, and its bottom floats about 47 kilometers above the ground.\n\nThese clouds hold droplets of sulfuric acid, a strong acid that is also used in car batteries. When the droplets sink, they meet hotter and hotter air. Near the ground it is about 460°C. Long before that, the acid has turned to gas, so the surface stays bone dry.\n\nStrangely, one part of the clouds is almost comfortable. Around 53 kilometers up, it is as warm as a summer day on Earth. In 1985, two balloons from the Soviet Vega spacecraft floated there for nearly two days. They were the first aircraft to fly on another planet. Their skin had a special coating to stand up to the acid.",
+      "adult": "Venus shines so brightly in our evening sky partly because of its clouds. They bounce about three quarters of the sunlight straight back into space. What does the bouncing is not water, as on Earth, but mostly a mist of sulfuric acid.\n\nThe recipe starts with sulfur dioxide, a sharp-smelling gas that volcanoes give off. High above Venus, sunlight breaks it apart. The pieces combine with oxygen and a little water vapor to make the acid, which gathers into droplets.\n\nDroplets that grow heavy enough begin to sink. Below about 47 kilometers the air is too hot for them, and they turn back into gas. Some of that gas rises, cools, and becomes cloud again. So Venus has a kind of rain cycle that runs entirely in the sky. Nothing ever splashes on the ground, where it is about 460°C.\n\nThe middle of the clouds is milder than you might guess. Around 53 kilometers up, the temperature is between 20 and 37°C. Two Soviet balloons drifted there in 1985, sending back data for more than 46 hours.\n\nOne old puzzle remains. In ultraviolet light, dark streaks appear in the cloud tops. Something there soaks up sunlight, and after about a century of watching, nobody has proved what it is.",
+      "deep_dive": "The clouds of Venus lie between about 47 and 70 kilometers above the surface, with thinner haze over and under them. Most of the acid is made near the top. Ultraviolet light splits sulfur dioxide, and after further reactions with oxygen and scarce water vapor, sulfuric acid forms and condenses on tiny specks. The droplets merge, sink, and evaporate at the base of the clouds. Part of the vapor is carried up again and condenses once more, so the lower clouds largely live on recycled acid.\n\nTextbooks describe the droplets as concentrated acid, roughly 75 to 96 percent. That picture is now being questioned. In 2025, a team led by Rakesh Mogul went back to data from a NASA probe that fell through the clouds in 1978. Cloud particles had apparently been caught in its inlets, and they gave off gases as the probe got hotter. The team's reading is that the particles are about 60 percent water by mass, with around 20 percent acid and 20 percent iron sulfate. The water would be locked inside salts and not free to drink. Other groups still have to test this.\n\nWhere might iron come from? Perhaps from space. In 2026, researchers at Tohoku University modeled the dust of burned-up meteors drifting into the clouds. In their simulation it acts as seeds for droplets, raising cloud production by 20 to 30 percent. When the acid boils off below, the leftover grains clump into the haze that probes found under the clouds in the 1970s.\n\nThe same iron is one suspect for the unknown absorber, the material behind the dark ultraviolet streaks. It matters, because it takes in a good share of the Sun's energy that reaches Venus. Sulfur compounds and iron chloride have also been proposed. Some scientists have even wondered about microbes, but there is no convincing evidence of life there. Settling the question will probably take a new probe that samples the clouds directly."
+    },
+    "vi": {
+      "kids": "Mây ở Trái Đất làm từ nước. Mây trên Sao Kim thì khác hẳn. Trong mây có những giọt axit mạnh bé li ti!\n\nMây che kín cả hành tinh, suốt ngày lẫn đêm. Đứng dưới đất, em sẽ chẳng bao giờ thấy trời xanh hay một ngôi sao nào.\n\nĐôi khi, giọt axit rơi ra khỏi mây. Nhưng Sao Kim nóng lắm, nóng ghê gớm. Giọt axit gặp không khí nóng thì bay hơi, biến thành khí. Thế là mưa axit không bao giờ rơi tới mặt đất.",
+      "explorer": "Nhìn Sao Kim qua kính thiên văn, em sẽ không thấy ngọn núi hay đồng bằng nào. Chỉ có mây thôi. Mây bọc kín cả hành tinh thành một lớp dày hơn 20 kilômét, và đáy mây lơ lửng cách mặt đất khoảng 47 kilômét.\n\nTrong mây có những giọt axit sunfuric, một loại axit mạnh cũng được dùng trong ắc quy ô tô. Khi chìm xuống, các giọt này gặp không khí mỗi lúc một nóng hơn. Sát mặt đất, nhiệt độ lên tới khoảng 460°C. Từ rất lâu trước đó, axit đã hóa thành khí, nên mặt đất lúc nào cũng khô cong.\n\nLạ thay, có một tầng mây lại khá dễ chịu. Ở độ cao chừng 53 kilômét, trời ấm như một ngày hè ở Trái Đất. Năm 1985, hai quả bóng thám không của tàu Vega (Liên Xô) đã trôi ở đó gần hai ngày. Đó là những phương tiện đầu tiên bay trên một hành tinh khác. Vỏ bóng được phủ một lớp đặc biệt để chịu được axit.",
+      "adult": "Sao Kim, mà ta quen gọi là sao Hôm hay sao Mai, sáng rực trên bầu trời một phần là nhờ mây. Mây của nó hắt khoảng ba phần tư ánh nắng trở lại không gian. Nhưng thứ hắt sáng ấy không phải hơi nước ngưng tụ như ở Trái Đất, mà chủ yếu là một màn sương axit sunfuric.\n\nMọi chuyện bắt đầu từ lưu huỳnh đioxit, thứ khí mùi hắc mà núi lửa hay phun ra. Ở trên cao, ánh nắng phá vỡ các phân tử khí này. Các mảnh vỡ kết hợp với oxy và một ít hơi nước tạo thành axit, rồi axit tụ lại thành giọt nhỏ.\n\nGiọt nào đủ nặng thì chìm xuống. Dưới độ cao khoảng 47 kilômét, không khí quá nóng nên chúng lại hóa thành khí. Một phần khí ấy bay lên, nguội đi và trở lại thành mây. Như vậy, Sao Kim có một vòng tuần hoàn mưa diễn ra trọn vẹn trên trời. Không giọt nào rơi được xuống mặt đất, nơi nóng khoảng 460°C.\n\nLưng chừng tầng mây lại ôn hòa hơn ta tưởng. Ở độ cao chừng 53 kilômét, nhiệt độ chỉ từ 20 đến 37°C. Năm 1985, hai quả bóng thám không của Liên Xô đã trôi ở đó và gửi dữ liệu về suốt hơn 46 giờ.\n\nVẫn còn một câu đố cũ. Khi chụp bằng tia cực tím, trên đỉnh mây hiện ra những vệt tối. Có chất gì đó ở đấy đang hấp thụ ánh nắng, và sau khoảng một thế kỷ quan sát, chưa ai chứng minh được đó là chất gì.",
+      "deep_dive": "Mây của Sao Kim nằm ở độ cao từ khoảng 47 đến 70 kilômét, bên trên và bên dưới còn có những lớp mù mỏng hơn. Phần lớn axit sinh ra ở gần đỉnh mây. Tia cực tím phá vỡ lưu huỳnh đioxit, rồi qua các phản ứng tiếp theo với oxy và lượng hơi nước ít ỏi, axit sunfuric hình thành và ngưng tụ quanh những hạt bụi cực nhỏ. Các giọt nhập vào nhau, chìm xuống rồi bay hơi ở đáy mây. Một phần hơi axit được đưa trở lên và ngưng tụ lần nữa, nên tầng mây thấp chủ yếu sống nhờ axit tái sử dụng.\n\nSách vở thường viết rằng các giọt này là axit đậm đặc, khoảng 75 đến 96 phần trăm. Nay điều đó đang bị đặt dấu hỏi. Năm 2025, nhóm của Rakesh Mogul xem lại dữ liệu của một tàu thăm dò NASA đã rơi xuyên qua mây Sao Kim năm 1978. Có vẻ các hạt mây đã mắc vào cửa hút khí của tàu và nhả khí ra khi con tàu nóng dần lên. Theo cách hiểu của nhóm, nước chiếm khoảng 60 phần trăm khối lượng hạt mây, còn axit và sắt sunfat mỗi thứ khoảng 20 phần trăm. Nước này bị giữ chặt trong các muối chứ không ở dạng tự do. Các nhóm khác vẫn cần kiểm chứng kết quả đó.\n\nVậy sắt từ đâu ra? Có thể là từ vũ trụ. Năm 2026, các nhà nghiên cứu ở Đại học Tohoku, Nhật Bản lập mô hình bụi của những thiên thạch cháy rụi rơi dần vào mây. Trong mô phỏng, bụi làm hạt nhân để axit ngưng tụ, khiến lượng mây tạo ra tăng 20 đến 30 phần trăm. Khi axit bay hơi ở phía dưới, những hạt còn sót lại dính vào nhau thành lớp mù mà các tàu thăm dò đã phát hiện dưới mây từ thập niên 1970.\n\nChính sắt cũng là một \"nghi phạm\" cho chất hấp thụ bí ẩn, thứ tạo nên các vệt tối trong ảnh cực tím. Chất này quan trọng vì nó giữ lại một phần đáng kể năng lượng Mặt Trời đến với Sao Kim. Người ta còn nghĩ đến các hợp chất lưu huỳnh và sắt clorua. Một số nhà khoa học thậm chí đặt câu hỏi về vi sinh vật, nhưng chưa có bằng chứng thuyết phục nào về sự sống ở đó. Muốn có câu trả lời, có lẽ phải chờ một tàu thăm dò mới lấy mẫu mây trực tiếp."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1985, two balloons floated through the clouds of Venus for nearly two days. They were the first aircraft to fly on another planet!",
+    "vi": "Năm 1985, hai quả bóng thám không đã trôi trong mây Sao Kim gần hai ngày. Đó là những phương tiện đầu tiên bay trên một hành tinh khác!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "acid",
+        "vi": "axit"
+      },
+      "meaning": {
+        "en": "A sharp chemical. Strong acids can eat away metal and burn skin.",
+        "vi": "Một chất hóa học. Axit mạnh có thể ăn mòn kim loại và làm bỏng da."
+      }
+    },
+    {
+      "term": {
+        "en": "evaporate",
+        "vi": "bay hơi"
+      },
+      "meaning": {
+        "en": "To turn from a liquid into a gas.",
+        "vi": "Chuyển từ chất lỏng thành chất khí."
+      }
+    },
+    {
+      "term": {
+        "en": "droplet",
+        "vi": "giọt nhỏ"
+      },
+      "meaning": {
+        "en": "A very tiny drop of liquid.",
+        "vi": "Một giọt chất lỏng rất bé."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the clouds of Venus have in them?",
+        "vi": "Trong mây Sao Kim có gì?"
+      },
+      "choices": [
+        {
+          "en": "Tiny drops of strong acid",
+          "vi": "Những giọt axit mạnh li ti"
+        },
+        {
+          "en": "Smoke from forest fires",
+          "vi": "Khói cháy rừng"
+        },
+        {
+          "en": "Flakes of snow",
+          "vi": "Bông tuyết"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The droplets are sulfuric acid, made high in the air with the help of sunlight.",
+        "vi": "Đó là những giọt axit sunfuric, sinh ra trên cao nhờ có ánh nắng."
+      }
+    },
+    {
+      "question": {
+        "en": "What floated in the clouds of Venus in 1985?",
+        "vi": "Năm 1985, thứ gì đã trôi trong mây Sao Kim?"
+      },
+      "choices": [
+        {
+          "en": "A kite",
+          "vi": "Một con diều"
+        },
+        {
+          "en": "Two balloons",
+          "vi": "Hai quả bóng thám không"
+        },
+        {
+          "en": "A helicopter",
+          "vi": "Một chiếc trực thăng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They came from the two Vega spacecraft and sent back data for more than 46 hours.",
+        "vi": "Chúng do hai tàu Vega thả xuống và gửi dữ liệu về suốt hơn 46 giờ."
+      }
+    }
+  ],
+  "related": [
+    "why-venus-is-the-hottest-planet",
+    "the-long-day-on-venus",
+    "titan-lakes-of-methane"
+  ],
+  "sources": [
+    {
+      "title": "JAXA: Overview of Venus",
+      "url": "https://global.jaxa.jp/countdown/f17/overview/venus_e.html"
+    },
+    {
+      "title": "ESA: Acid clouds and lightning",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Venus_Express/Acid_clouds_and_lightning"
+    },
+    {
+      "title": "Cal Poly Pomona: Venus' cloud aerosols contain reservoirs of water and iron (2025)",
+      "url": "https://www.cpp.edu/news/content/2025/09/venus-cloud-aerosols-contain-reservoirs-of-water-and-iron/index.shtml"
+    },
+    {
+      "title": "Tohoku University: Cosmic dust and Venus's lower haze (2026)",
+      "url": "https://www.sci.tohoku.ac.jp/english/news/20260414-14213.html"
+    },
+    {
+      "title": "Venus Cloud Research: Progress and Perspectives (2025)",
+      "url": "https://arxiv.org/html/2506.06164v1"
+    },
+    {
+      "title": "NASA Science: Venus facts",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "title": "Wikipedia: Atmosphere of Venus",
+      "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Venus"
+    },
+    {
+      "title": "Wikipedia: Vega program",
+      "url": "https://en.wikipedia.org/wiki/Vega_program"
+    }
+  ]
+}
