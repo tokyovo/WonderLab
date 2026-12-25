@@ -1,0 +1,186 @@
+{
+  "slug": "the-wow-signal",
+  "category": "strange",
+  "color": "night",
+  "icon": "📡",
+  "title": {
+    "en": "The Wow! signal",
+    "vi": "Tín hiệu Wow!"
+  },
+  "hook": {
+    "en": "A telescope once heard something so odd that a scientist wrote \"Wow!\" on the paper.",
+    "vi": "Có lần kính thiên văn nghe thấy điều lạ đến mức nhà khoa học viết \"Wow!\" lên giấy."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A scan of the real computer printout from 1977: rows of numbers, with 6EQUJ5 circled in red and the word Wow! beside it",
+      "vi": "Bản quét tờ giấy in thật từ máy tính năm 1977: các hàng số, có 6EQUJ5 được khoanh đỏ và chữ Wow! viết bên cạnh"
+    },
+    "credit": "Big Ear Radio Observatory and North American AstroPhysical Observatory (NAAPO)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wow_signal.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "How many times has anyone picked up the Wow! signal?",
+      "vi": "Người ta đã bắt được tín hiệu Wow! bao nhiêu lần?"
+    },
+    "choices": [
+      {
+        "en": "Just once, in 1977",
+        "vi": "Đúng một lần, năm 1977"
+      },
+      {
+        "en": "Every year in August",
+        "vi": "Tháng 8 hằng năm"
+      },
+      {
+        "en": "Over a hundred times so far",
+        "vi": "Hơn một trăm lần cho tới nay"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Astronomers searched the same part of the sky again and again. They never found it a second time.",
+      "vi": "Các nhà thiên văn đã tìm đi tìm lại ở vùng trời ấy. Họ chưa bao giờ gặp lại nó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Some telescopes listen to the sky. They catch radio waves from space.\n\nOne summer night in 1977, a huge telescope in America caught a strong signal. It lasted a little over a minute. A few days later, a man named Jerry Ehman saw it on a long sheet of paper. He took a red pen and wrote: Wow!\n\nPeople searched for it many times. It never came back.\n\nWhat was it? Nobody knows for sure. Maybe a cold cloud of gas in space lit up for a moment. Scientists are still trying to find out.",
+      "explorer": "The telescope was called Big Ear and stood in Ohio, in the United States. It could not turn from side to side. Instead, the Earth turned it slowly past the stars. So each spot in the sky was in view for just 72 seconds.\n\nOn 15 August 1977, the numbers climbed, reached a peak and fell again, in exactly the way you would expect from a point far out in space. On the printout it read 6EQUJ5. That is not a secret message. The computer wrote strength as a single character: first 1 to 9, then A, B, C and so on. The U meant more than 30 times stronger than the usual hiss.\n\nWas it aliens? There is no proof of that. Later searches heard nothing. Something natural is possible, and so is something made by people.\n\n\"Wow!\" was simply what Jerry Ehman felt at that moment.",
+      "adult": "Jerry Ehman was a volunteer. In his free time, he went through piles of printouts by eye. If he had been less careful, perhaps nobody would have noticed the six characters.\n\nWhat he did afterward is just as impressive. He did not call it a message from aliens. For years, he looked for ordinary explanations. Was there a satellite in the way? None that was known. An airplane? That would have left a different pattern. A radio station on the ground? At this frequency, broadcasting is not allowed. For a time he thought that a piece of space junk had reflected a signal from Earth, but later he found that unlikely. Twenty years on, he wrote that the origin was still an open question for him, as there was too little data.\n\nThat is a good example for a conversation at the dinner table. \"I don't know\" is not a weak answer in science. It is an honest one, and it is where the search begins. You might ask your child: what would you need in order to be sure? Many would say: to hear it again. That is precisely what researchers say, too.\n\nBig Ear no longer exists. In 1998, it was taken down to make room for a golf course. But its old data are still being studied, and they still hold surprises.",
+      "deep_dive": "Why did the signal cause such excitement? Its frequency was close to 1,420 megahertz. Hydrogen, the most common element in the universe, gives off radio waves there. In 1959, two physicists had suggested that beings on other worlds might choose this very channel. The signal was also narrow, like a radio station and unlike most natural sources.\n\nBut there were problems. Big Ear had two receivers side by side, so a steady source should have shown up twice, about three minutes apart. It appeared only once. Later searches in the 1980s and 1990s, some with far more sensitive telescopes, found nothing.\n\nMany ideas have been put forward. In 2017, someone suggested two comets, but members of the old Big Ear team objected that they were not in the right place at the right time, and comets hardly shine at this frequency.\n\nThe newest idea comes from a team led by Abel Méndez. In data from the Arecibo telescope from 2020, they found similar narrow signals, about a hundred times weaker, that came from cold clouds of hydrogen. Perhaps such a cloud lit up in 1977 because it was hit by a burst of radiation, for instance from a magnetar, a kind of dead star with an extremely strong magnetic field. In 2025, the team also went through old printouts again and corrected the values. The signal was stronger than had been thought, and its frequency a little different.\n\nIs the riddle solved, then? One of the authors himself called the idea \"definitely a bit speculative\" when it was first presented. Nobody has yet watched a cloud flare up like that. Other researchers still consider interference made by people possible. Until something similar is caught in the act, the only certain explanation is the one on the paper: Wow!"
+    },
+    "vi": {
+      "kids": "Có những kính thiên văn không nhìn bầu trời. Chúng lắng nghe! Chúng bắt sóng vô tuyến từ vũ trụ.\n\nMột đêm hè năm 1977, một kính thiên văn khổng lồ ở Mỹ bắt được một tín hiệu mạnh. Nó kéo dài hơn một phút. Vài ngày sau, ông Jerry Ehman thấy nó trên một tờ giấy dài. Ông cầm bút đỏ và viết: Wow! Nghĩa là \"Ồ!\"\n\nNgười ta đã tìm nó nhiều lần. Nó không bao giờ trở lại.\n\nNó là gì? Chưa ai biết chắc. Có thể một đám mây khí lạnh trong vũ trụ đã lóe sáng trong chốc lát. Các nhà khoa học vẫn đang tìm hiểu.",
+      "explorer": "Kính thiên văn ấy có tên là Big Ear, nghĩa là \"Tai To\", đặt ở bang Ohio, nước Mỹ. Nó không quay sang hai bên được. Chính Trái Đất quay và đưa nó lướt chậm qua các vì sao. Vì thế, mỗi điểm trên trời chỉ nằm trong tầm của nó đúng 72 giây.\n\nNgày 15 tháng 8 năm 1977, các con số tăng dần, lên đến đỉnh rồi lại giảm, giống hệt điều ta chờ đợi ở một điểm nằm xa trong vũ trụ. Trên giấy in hiện ra 6EQUJ5. Đó không phải là mật mã. Máy tính ghi độ mạnh bằng một ký tự: đầu tiên là 1 đến 9, rồi đến A, B, C và cứ thế tiếp tục. Chữ U nghĩa là mạnh hơn tiếng rè bình thường trên 30 lần.\n\nCó phải người ngoài hành tinh không? Không có bằng chứng nào cho điều đó. Những lần tìm sau chẳng nghe thấy gì. Có thể đó là một hiện tượng tự nhiên, cũng có thể là thứ do con người tạo ra.\n\n\"Wow!\" chỉ là cảm xúc của Jerry Ehman vào lúc ấy.",
+      "adult": "Jerry Ehman là một tình nguyện viên. Lúc rảnh, ông ngồi dò từng chồng giấy in bằng mắt. Nếu ông kém cẩn thận một chút, có lẽ chẳng ai để ý đến sáu ký tự ấy.\n\nĐiều ông làm sau đó cũng đáng khâm phục không kém. Ông không tuyên bố đó là lời nhắn của người ngoài hành tinh. Suốt nhiều năm, ông tìm những cách giải thích bình thường. Có vệ tinh nào bay ngang không? Không có cái nào được biết đến. Máy bay chăng? Nó sẽ để lại dạng khác. Một đài phát trên mặt đất? Ở tần số này không ai được phép phát sóng. Có lúc ông nghĩ một mảnh rác vũ trụ đã dội lại tín hiệu từ Trái Đất, nhưng về sau ông thấy điều đó khó xảy ra. Hai mươi năm sau, ông viết rằng với ông, nguồn gốc của nó vẫn là câu hỏi để ngỏ, vì có quá ít dữ liệu.\n\nĐây là ví dụ hay để trò chuyện trong bữa cơm. Trong khoa học, \"tôi không biết\" không phải là câu trả lời yếu kém. Đó là câu trả lời trung thực, và cuộc tìm kiếm bắt đầu từ đó. Bạn có thể hỏi con: cần có gì để chắc chắn? Nhiều trẻ sẽ nói: phải nghe thấy nó lần nữa. Các nhà nghiên cứu cũng nói đúng như vậy.\n\nBig Ear nay không còn. Năm 1998, nó bị tháo dỡ để lấy chỗ mở rộng sân gôn. Nhưng dữ liệu cũ của nó vẫn được nghiên cứu và vẫn còn những điều bất ngờ.",
+      "deep_dive": "Vì sao tín hiệu ấy gây xôn xao đến thế? Tần số của nó gần 1.420 megahertz. Hydro, nguyên tố phổ biến nhất trong vũ trụ, phát ra sóng vô tuyến ở đúng chỗ này. Năm 1959, hai nhà vật lý từng cho rằng nếu có ai ở thế giới khác muốn liên lạc, họ có thể chọn chính kênh ấy. Tín hiệu lại rất hẹp, giống một đài phát thanh và khác với phần lớn nguồn tự nhiên.\n\nNhưng có những chỗ không khớp. Big Ear có hai bộ thu đặt cạnh nhau, nên một nguồn phát đều đặn đáng lẽ phải hiện ra hai lần, cách nhau khoảng ba phút. Nó chỉ hiện một lần. Những cuộc tìm kiếm trong thập niên 1980 và 1990, có lần dùng kính thiên văn nhạy hơn nhiều, không thấy gì.\n\nNhiều ý kiến đã được đưa ra. Năm 2017, có người cho rằng thủ phạm là hai sao chổi, nhưng các thành viên cũ của Big Ear phản đối: chúng không ở đúng chỗ vào đúng lúc, và sao chổi hầu như không phát sóng ở tần số này.\n\nÝ kiến mới nhất là của nhóm Abel Méndez. Trong dữ liệu năm 2020 của kính thiên văn Arecibo, họ tìm thấy những tín hiệu hẹp tương tự, yếu hơn khoảng một trăm lần, đến từ các đám mây hydro lạnh. Có lẽ năm 1977, một đám mây như thế đã lóe lên vì bị một đợt bức xạ chiếu vào, ví dụ từ một sao từ, loại sao đã chết có từ trường cực mạnh. Năm 2025, nhóm còn rà lại những tờ giấy in cũ và sửa các con số. Tín hiệu mạnh hơn người ta từng nghĩ, và tần số hơi khác.\n\nVậy câu đố đã được giải chưa? Khi ý kiến này mới được đưa ra, chính một tác giả nói rằng nó \"chắc chắn có phần suy đoán\". Chưa ai từng quan sát được một đám mây lóe lên như thế. Một số nhà nghiên cứu vẫn cho rằng có thể đó là nhiễu do con người gây ra. Chừng nào chưa bắt quả tang được điều tương tự, lời giải thích chắc chắn duy nhất vẫn là chữ trên tờ giấy: Wow!"
+    }
+  },
+  "didYouKnow": {
+    "en": "6EQUJ5 is not a code. Each character only shows how strong the signal was at that moment.",
+    "vi": "6EQUJ5 không phải là mật mã. Mỗi ký tự chỉ cho biết tín hiệu mạnh cỡ nào vào lúc ấy."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "signal",
+        "vi": "tín hiệu"
+      },
+      "meaning": {
+        "en": "Something sent or received, such as a light, a sound or a radio wave.",
+        "vi": "Thứ được gửi đi hoặc nhận về, như ánh sáng, âm thanh hay sóng vô tuyến."
+      }
+    },
+    {
+      "term": {
+        "en": "radio waves",
+        "vi": "sóng vô tuyến"
+      },
+      "meaning": {
+        "en": "Invisible waves that can carry sound and pictures.",
+        "vi": "Loại sóng vô hình có thể mang âm thanh và hình ảnh."
+      }
+    },
+    {
+      "term": {
+        "en": "telescope",
+        "vi": "kính thiên văn"
+      },
+      "meaning": {
+        "en": "A tool for studying things far out in space.",
+        "vi": "Dụng cụ để nghiên cứu những thứ ở xa trong vũ trụ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did Jerry Ehman do when he saw the signal?",
+        "vi": "Jerry Ehman làm gì khi thấy tín hiệu?"
+      },
+      "choices": [
+        {
+          "en": "He sent a rocket to look for it",
+          "vi": "Ông phóng tên lửa đi tìm nó"
+        },
+        {
+          "en": "He wrote \"Wow!\" in red",
+          "vi": "Ông viết \"Wow!\" bằng bút đỏ"
+        },
+        {
+          "en": "He threw the paper into the bin",
+          "vi": "Ông vứt tờ giấy vào thùng rác"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He was astonished, and the name stuck.",
+        "vi": "Ông quá kinh ngạc, và cái tên ấy còn mãi."
+      }
+    },
+    {
+      "question": {
+        "en": "What do we know about the cause of the signal?",
+        "vi": "Ta biết gì về nguyên nhân của tín hiệu?"
+      },
+      "choices": [
+        {
+          "en": "Aliens said it was them",
+          "vi": "Người ngoài hành tinh đã nhận"
+        },
+        {
+          "en": "It was a phone ringing in the next room",
+          "vi": "Đó là tiếng điện thoại ở phòng bên"
+        },
+        {
+          "en": "Nobody is sure yet",
+          "vi": "Chưa ai biết chắc"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A flash from a cold gas cloud is one idea. It is still being tested.",
+        "vi": "Đám mây khí lạnh lóe sáng là một ý kiến. Nó vẫn đang được kiểm tra."
+      }
+    }
+  ],
+  "related": [
+    "are-we-alone-in-space",
+    "the-golden-record-on-voyager",
+    "what-is-a-pulsar"
+  ],
+  "sources": [
+    {
+      "title": "Jerry Ehman: The Big Ear Wow! signal after 20 years",
+      "url": "http://www.bigear.org/wow20th.htm"
+    },
+    {
+      "title": "Planetary Habitability Laboratory: Arecibo Wow!",
+      "url": "https://phl.upr.edu/wow"
+    },
+    {
+      "title": "Méndez and others: An explanation for the Wow! signal",
+      "url": "https://arxiv.org/abs/2408.08513"
+    },
+    {
+      "title": "Méndez and others 2025: Revised properties of the Wow! signal",
+      "url": "https://arxiv.org/abs/2508.10657"
+    },
+    {
+      "title": "Scientific American: The Wow! signal mystery",
+      "url": "https://scientificamerican.com/article/the-wow-signal-seti-mystery-might-at-last-be-solved"
+    },
+    {
+      "title": "Wikipedia: Wow! signal",
+      "url": "https://en.wikipedia.org/wiki/Wow!_signal"
+    },
+    {
+      "title": "Wikipedia: Big Ear telescope",
+      "url": "https://en.wikipedia.org/wiki/Ohio_State_University_Radio_Observatory"
+    }
+  ]
+}
