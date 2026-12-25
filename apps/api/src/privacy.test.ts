@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { TOPICS } from "@wonderlab/shared";
+import { noDiscoveries } from "./discoveries.ts";
 import { handleRequest } from "./handler.ts";
 import { PRIVACY_HTML } from "./privacy-page.ts";
 import { memoryStore } from "./store.ts";
@@ -7,7 +8,7 @@ import { memoryStore } from "./store.ts";
 const store = memoryStore(TOPICS);
 
 function request(path: string, method = "GET"): Promise<Response> {
-  return handleRequest(new Request(`http://wonderlab.test${path}`, { method }), store);
+  return handleRequest(new Request(`http://wonderlab.test${path}`, { method }), store, noDiscoveries);
 }
 
 describe("/privacy", () => {

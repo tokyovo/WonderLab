@@ -9,6 +9,7 @@
     "dev:web": "pnpm --filter @wonderlab/web dev",
     "db:migrate": "pnpm --filter @wonderlab/api db:migrate",
     "db:seed": "pnpm --filter @wonderlab/api db:seed",
+    "db:seed:discoveries": "pnpm --filter @wonderlab/api db:seed:discoveries",
     "privacy:sync": "pnpm --filter @wonderlab/api privacy:sync",
     "typecheck": "pnpm -r typecheck",
     "content:sync": "node scripts/sync-content.mjs",
