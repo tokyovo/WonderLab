@@ -68,7 +68,7 @@ export const romanConcrete = defineWonder({
     },
     {
       question: t("Why can steel be a problem in a sea wall?", "Vì sao thép có thể gây rắc rối trong tường biển?"),
-      choices: [t("Steel floats away", "Thép nổi rồi trôi mất"), t("Rust swells and cracks the concrete", "Gỉ thép phồng lên làm nứt bê tông"), t("Fish eat the steel", "Cá ăn mất thép")],
+      choices: [t("Steel floats up and drifts out to sea", "Thép nổi lên rồi trôi mất ra biển"), t("Rust swells and cracks the concrete", "Gỉ thép phồng lên làm nứt bê tông"), t("Fish eat the steel", "Cá ăn mất thép")],
       correct: 1,
       why: t("Rust takes up more room than steel, so it pushes the concrete apart.", "Gỉ chiếm nhiều chỗ hơn thép nên đẩy bê tông nứt ra."),
     },

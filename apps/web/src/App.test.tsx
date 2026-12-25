@@ -95,7 +95,7 @@ describe("WonderLab UI", () => {
       await screen.findByRole("heading", { level: 1, name: "Why is the sky blue?" }),
     ).toBeInTheDocument();
     await user.click(
-      screen.getByRole("button", { name: "Air scatters blue light toward our eyes" }),
+      screen.getByRole("button", { name: "Air scatters blue light our way" }),
     );
     await user.click(screen.getByRole("button", { name: "Check answer" }));
     expect(await screen.findByText(/Yes. That's it./)).toBeInTheDocument();

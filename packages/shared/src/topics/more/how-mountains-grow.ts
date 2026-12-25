@@ -78,13 +78,13 @@ export const howMountainsGrow = defineTopic({
   prediction: {
     en: {
       question: "Guess first: how fast do Earth's plates usually move?",
-      choices: ["As fast as a car", "As fast as a snail", "About as fast as nails grow"],
+      choices: ["As fast as a car on a highway", "As fast as a snail in the garden", "As fast as your nails grow"],
       correctIndex: 2,
       explanation: "Plates move a few centimeters a year. Over millions of years that is far enough to build mountains.",
     },
     vi: {
       question: "Đoán trước: các mảng của Trái Đất thường di chuyển nhanh cỡ nào?",
-      choices: ["Nhanh như ô tô", "Nhanh như ốc sên", "Chậm như móng tay mọc"],
+      choices: ["Nhanh như ô tô trên đường", "Nhanh như ốc sên bò trong vườn", "Chậm như móng tay mọc"],
       correctIndex: 2,
       explanation: "Mỗi năm các mảng đi được vài centimét. Qua hàng triệu năm, chừng đó đủ để tạo nên núi.",
     },
@@ -143,12 +143,12 @@ export const howMountainsGrow = defineTopic({
         quiz: {
           question: "Why did India and Asia crumple instead of one sinking below the other?",
           choices: [
-            "Continental rock is too light to sink easily",
-            "The sea held them both up",
-            "They were moving too fast",
+            "Both are made of light rock",
+            "The deep sea held both of them up",
+            "They were moving much too fast",
           ],
           correctIndex: 0,
-          explanation: "Both are made of light continental crust, so the squeeze pushed rock upward and made it thicker.",
+          explanation: "Light continental crust does not sink easily, so the squeeze pushed rock upward and made it thicker.",
         },
         previewQuestion: "How can something as slow as a growing nail build Mount Everest?",
         tryAtHome: {
@@ -197,9 +197,9 @@ export const howMountainsGrow = defineTopic({
         quiz: {
           question: "How can erosion help lift mountain peaks?",
           choices: [
-            "Cut valleys lighten the crust, which then rebounds",
-            "Rain makes rock expand",
-            "Rivers carry new rock to the top",
+            "Carved valleys make the crust lighter",
+            "Rain soaks into the rock and makes it swell",
+            "Rivers carry new rock up to the top",
           ],
           correctIndex: 0,
           explanation: "Removing rock from valleys reduces the load. The whole block floats up a little, carrying the ridges with it.",
@@ -307,9 +307,9 @@ export const howMountainsGrow = defineTopic({
         quiz: {
           question: "Xói mòn có thể giúp nâng đỉnh núi bằng cách nào?",
           choices: [
-            "Thung lũng bị khoét làm lớp vỏ nhẹ đi rồi nảy lên",
-            "Mưa làm đá nở ra",
-            "Sông mang đá mới lên đỉnh",
+            "Khoét thung lũng làm lớp vỏ nhẹ đi",
+            "Nước mưa ngấm vào làm đá phồng to lên",
+            "Sông mang đá mới lên tận đỉnh núi",
           ],
           correctIndex: 0,
           explanation: "Đá ở thung lũng bị lấy đi nên tải trọng giảm. Cả khối vỏ nổi lên một chút và nâng các sống núi theo.",

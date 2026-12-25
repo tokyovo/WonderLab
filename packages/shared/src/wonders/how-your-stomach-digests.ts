@@ -8,9 +8,9 @@ export const howYourStomachDigests = defineWonder({
   hook: t("Mix spit, acid and tiny cutters. What happens to lunch?", "Trộn nước bọt, acid và những chiếc kéo tí hon. Bữa trưa sẽ ra sao?"),
   guess: {
     question: t("You swallow a bite of egg. What cuts up its protein in your stomach?", "Bạn nuốt một miếng trứng. Trong dạ dày, thứ gì cắt nhỏ protein của trứng?"),
-    choices: [t("Strong acid, all by itself", "Acid mạnh, một mình nó thôi"), t("Tiny teeth in the stomach", "Răng tí hon trong dạ dày"), t("Acid and a tiny cutter, as a team", "Acid và chiếc kéo tí hon, cùng làm")],
+    choices: [t("Strong acid, all by itself", "Acid mạnh, một mình nó thôi"), t("Tiny teeth in the stomach", "Răng tí hon trong dạ dày"), t("Acid and a tiny cutter", "Acid và chiếc kéo tí hon")],
     correct: 2,
-    why: t("The cutter is called pepsin. It only wakes up when there is acid around.", "Chiếc kéo ấy tên là pepsin. Nó chỉ thức dậy khi có acid ở quanh."),
+    why: t("The two work as a team. The cutter is called pepsin, and it only wakes up when there is acid around.", "Hai thứ cùng làm việc. Chiếc kéo ấy tên là pepsin, và nó chỉ thức dậy khi có acid ở quanh."),
   },
   lab: {
     engine: "mix",
@@ -66,7 +66,7 @@ export const howYourStomachDigests = defineWonder({
   prove: [
     {
       question: t("Where does most of the goodness in food pass into your blood?", "Phần lớn chất dinh dưỡng ngấm vào máu ở đâu?"),
-      choices: [t("In the stomach", "Ở dạ dày"), t("In the small intestine", "Ở ruột non"), t("In the mouth", "Ở miệng")],
+      choices: [t("In the stomach", "Ở dạ dày"), t("In the small intestine", "Ở ruột non"), t("In the mouth, while you chew", "Ở miệng, lúc đang nhai")],
       correct: 1,
       why: t("The small intestine is long and covered in tiny fingers that soak up food.", "Ruột non rất dài và phủ đầy những “ngón tay” tí hon hút chất dinh dưỡng."),
     },

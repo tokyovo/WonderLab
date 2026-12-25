@@ -1,0 +1,183 @@
+{
+  "slug": "why-smells-bring-memories",
+  "category": "human_body",
+  "color": "earth",
+  "icon": "🍰",
+  "title": {
+    "en": "Why smells bring memories",
+    "vi": "Vì sao mùi hương gợi ký ức?"
+  },
+  "hook": {
+    "en": "One sniff can take you back to a day you thought you had forgotten.",
+    "vi": "Chỉ một lần hít vào có thể đưa bạn về một ngày tưởng đã quên."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child with closed eyes smelling a warm cake and thinking of a house, a garden and a grandparent",
+      "vi": "Hình vẽ một em nhỏ nhắm mắt ngửi chiếc bánh nóng và nhớ đến ngôi nhà, khu vườn và ông bà"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Older people smelled things and told what they remembered. When were most of those memories from?",
+      "vi": "Những người lớn tuổi ngửi các mùi rồi kể lại điều họ nhớ. Phần lớn ký ức ấy có từ khi nào?"
+    },
+    "choices": [
+      {
+        "en": "From last week",
+        "vi": "Từ tuần trước"
+      },
+      {
+        "en": "From early childhood",
+        "vi": "Từ hồi còn nhỏ"
+      },
+      {
+        "en": "From their first job",
+        "vi": "Từ công việc đầu tiên"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "In that study, most smell memories came from the first ten years of life. Words and pictures brought back later times.",
+      "vi": "Trong nghiên cứu đó, phần lớn ký ức do mùi gợi ra có từ mười năm đầu đời. Từ ngữ và hình ảnh thì gợi lại những thời gian muộn hơn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sniff, sniff. Somebody is baking a cake! And suddenly you think of Grandma's kitchen.\n\nA smell can bring back a memory in a flash. Why? In your brain, the smell place has a short path to the places for feelings and for memories. So a smell and a feeling are often stored together.\n\nScientists let older people smell different things. Many of them remembered days when they were little children! What does your favorite smell make you think of?",
+      "explorer": "Fresh cut grass, sun cream, a wet dog. Some smells bring back a whole scene, along with the way you felt at the time.\n\nPart of the reason is how your brain is built. When you smell something, the message goes from your nose to the olfactory bulb at the front of the brain. From there it takes a direct route to two special areas. One, the amygdala, deals with feelings. The other, the hippocampus, helps to store memories.\n\nResearchers in Sweden tested 93 older people. Some got words, some got pictures, and some got smells. Each person told a memory that came to mind. Words and pictures mostly brought back the teenage years. Smells brought back early childhood, before the age of ten! The people also felt more strongly that they were back in that moment.\n\nTry it yourself. Smell a spice from the kitchen, close your eyes, and wait. Which picture turns up?",
+      "adult": "In 1913, the French writer Marcel Proust published a famous scene. A man dips a small cake in his tea, tastes it, and suddenly his childhood is there again, with the house, the garden, and the whole town. Since then, researchers have called this the Proust effect, and they have tried to find out whether there is anything to it.\n\nThe answer is: partly. In laboratory studies, smells often set off clearer and more emotional memories than photos do. In brain scans, areas for emotion are more active in the process. A Swedish study found that memories brought on by smells were older than those brought on by words or pictures, and that people had rarely thought about them since.\n\nThat may be an important clue. You see a photo of your old school again and again, and each time new memories attach themselves to it. A rare smell stays tied to its first occasion.\n\nBut not every experiment agrees. In 2020, a team used a science event to compare all five senses in about 400 visitors. This time, memories brought on by smells were no older than the others, and they were even a little less emotional than those from pictures. Above all, more than a third of the smells brought back nothing at all, compared with about one in eight for pictures. So smells do not work like magic. Perhaps it is because such moments are rare that they surprise us so much.",
+      "deep_dive": "How does a smell from childhood last for decades? In 2026, a team in Lyon published an experiment with mice. Young mice got to know a pleasant scent while playing in an interesting cage. As adults, they were still drawn to it. The researchers then switched off certain nerve cells in the olfactory bulb with light, cells that had been formed around the time of birth. The attraction vanished. So these early cells seem to hold part of the memory.\n\nWith age the picture changed. The memory lasted only if the animals met the scent again now and then, and it no longer depended on the early cells. Instead, the connections among areas for emotion had grown stronger. The memory had apparently moved. Whether the same happens in people is unknown, though the team also questioned more than 600 people, and most of them reported pleasant smell memories from childhood.\n\nNot everybody finds smell so special. The biophysicist Luca Turin points out that any sense can call up strong memories. What sets smell apart, in his view, is that it works like a password: it has to match exactly. Still, a 2026 review of 18 studies found that, on the whole, memories set off by smells are older and more emotional than others.\n\nThere is also a practical side. When people learn something with a certain smell in the room, they often remember it better if the same smell is there later. Psychologists call this context. And researchers are examining whether familiar scents can help people with dementia find their way back to their own stories. It is a hopeful idea, but the evidence is still thin."
+    },
+    "vi": {
+      "kids": "Hít hít. Ai đó đang nướng bánh! Thế là bỗng nhiên bạn nhớ đến gian bếp của bà.\n\nMùi hương có thể gọi ký ức về trong chớp mắt. Vì sao nhỉ? Trong não bạn, nơi lo về mùi có một lối đi ngắn đến nơi lo về cảm xúc và nơi giữ ký ức. Vì thế, mùi và cảm xúc thường được cất chung với nhau.\n\nCác nhà khoa học cho những người lớn tuổi ngửi nhiều thứ khác nhau. Nhiều người nhớ lại những ngày còn bé xíu! Mùi bạn thích nhất làm bạn nhớ đến điều gì?",
+      "explorer": "Cỏ mới cắt, kem chống nắng, chú chó bị ướt. Có những mùi gợi lại cả một khung cảnh, cùng với cảm giác của bạn lúc đó.\n\nMột phần lý do nằm ở cấu tạo của não. Khi bạn ngửi, tín hiệu đi từ mũi đến hành khứu ở phía trước não. Từ đó, nó đi thẳng đến hai vùng đặc biệt. Hạch hạnh nhân lo về cảm xúc. Hồi hải mã giúp cất giữ ký ức.\n\nCác nhà nghiên cứu ở Thụy Điển làm thí nghiệm với 93 người lớn tuổi. Người thì nhận từ ngữ, người nhận hình ảnh, người nhận mùi hương. Mỗi người kể lại một ký ức hiện ra trong đầu. Từ ngữ và hình ảnh phần lớn gợi lại tuổi thiếu niên. Còn mùi hương gợi lại tuổi thơ, trước khi lên mười! Họ cũng cảm thấy rõ hơn như đang được sống lại khoảnh khắc ấy.\n\nBạn thử xem. Hãy ngửi một loại gia vị trong bếp, nhắm mắt lại và chờ. Hình ảnh nào hiện lên?",
+      "adult": "Năm 1913, nhà văn Pháp Marcel Proust cho ra mắt một cảnh nổi tiếng. Một người đàn ông nhúng chiếc bánh nhỏ vào tách trà, nếm thử, và bỗng nhiên cả tuổi thơ hiện về, có ngôi nhà, khu vườn và cả thị trấn. Từ đó, các nhà nghiên cứu gọi đây là hiệu ứng Proust, và tìm hiểu xem chuyện này có thật không.\n\nCó, ít nhất là một phần. Trong các nghiên cứu ở phòng thí nghiệm, mùi hương thường gợi ra những ký ức rõ ràng và giàu cảm xúc hơn so với ảnh chụp. Khi chụp não, các vùng cảm xúc cũng hoạt động mạnh hơn. Một nghiên cứu ở Thụy Điển cho thấy ký ức do mùi gợi ra có từ xa xưa hơn ký ức do từ ngữ hay hình ảnh gợi ra, và người ta hiếm khi nghĩ lại về chúng.\n\nĐó có thể là một manh mối quan trọng. Bạn xem đi xem lại tấm ảnh trường cũ, và mỗi lần lại có ký ức mới gắn vào nó. Còn một mùi hiếm gặp thì vẫn gắn với lần đầu tiên.\n\nNhưng không phải thí nghiệm nào cũng cho kết quả giống nhau. Năm 2020, nhân một sự kiện khoa học, một nhóm nghiên cứu đã so sánh cả năm giác quan ở khoảng 400 khách tham quan. Lần này, ký ức do mùi gợi ra không xa xưa hơn các ký ức khác, thậm chí còn kém xúc động hơn một chút so với ký ức do hình ảnh. Đặc biệt, mùi hương hay thất bại: hơn một phần ba số lần thử chẳng gợi ra gì, trong khi với hình ảnh, con số đó là khoảng một phần tám. Vậy mùi hương không phải là phép màu. Có lẽ chính vì những khoảnh khắc ấy hiếm hoi nên chúng mới làm ta ngạc nhiên đến thế.",
+      "deep_dive": "Làm sao một mùi từ thời thơ ấu tồn tại được hàng chục năm? Năm 2026, một nhóm nghiên cứu ở Lyon, Pháp, công bố một thí nghiệm trên chuột. Chuột con được làm quen với một mùi dễ chịu trong lúc chơi ở chiếc chuồng thú vị. Khi trưởng thành, chúng vẫn bị mùi ấy cuốn hút. Sau đó, các nhà nghiên cứu dùng ánh sáng để tắt một số tế bào thần kinh trong hành khứu, những tế bào hình thành vào khoảng lúc chuột mới sinh. Sức cuốn hút biến mất. Vậy là những tế bào đầu đời này dường như giữ một phần ký ức.\n\nKhi chuột già đi, bức tranh thay đổi. Ký ức chỉ còn lại nếu thỉnh thoảng con vật gặp lại mùi đó, và nó không còn phụ thuộc vào các tế bào đầu đời nữa. Thay vào đó, các kết nối giữa những vùng cảm xúc đã mạnh lên. Có vẻ như ký ức đã dọn nhà. Ở người có như vậy không thì chưa ai biết, dù nhóm này cũng hỏi hơn 600 người và phần lớn kể rằng họ có những ký ức dễ chịu về mùi từ thời thơ ấu.\n\nKhông phải ai cũng thấy khứu giác đặc biệt đến thế. Nhà lý sinh học Luca Turin nói rằng giác quan nào cũng có thể gọi về những ký ức mạnh mẽ. Theo ông, điều làm mùi hương khác biệt là nó giống như mật khẩu: phải khớp hoàn toàn. Dù vậy, một bài tổng quan năm 2026 gộp 18 nghiên cứu cho thấy nhìn chung, ký ức do mùi gợi ra xa xưa hơn và giàu cảm xúc hơn các ký ức khác.\n\nChuyện này cũng có mặt thực tế. Khi học một điều gì trong căn phòng có mùi nhất định, người ta thường nhớ tốt hơn nếu về sau lại có đúng mùi đó. Các nhà tâm lý học gọi đây là bối cảnh. Các nhà nghiên cứu cũng đang tìm hiểu xem những mùi quen thuộc có giúp người sa sút trí tuệ tìm lại câu chuyện đời mình hay không. Đó là một ý tưởng đầy hy vọng, nhưng bằng chứng vẫn còn ít."
+    }
+  },
+  "didYouKnow": {
+    "en": "A French writer made this famous. In his book, a little cake dipped in tea brings back a whole childhood.",
+    "vi": "Một nhà văn Pháp đã làm chuyện này nổi tiếng. Trong sách của ông, một chiếc bánh nhỏ nhúng trà gọi về cả một tuổi thơ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "memory",
+        "vi": "ký ức"
+      },
+      "meaning": {
+        "en": "Something from the past that you can think of again.",
+        "vi": "Điều đã qua mà bạn có thể nhớ lại."
+      }
+    },
+    {
+      "term": {
+        "en": "to sniff",
+        "vi": "hít hít"
+      },
+      "meaning": {
+        "en": "To take short breaths through your nose to smell something.",
+        "vi": "Hít những hơi ngắn bằng mũi để ngửi mùi."
+      }
+    },
+    {
+      "term": {
+        "en": "feeling",
+        "vi": "cảm xúc"
+      },
+      "meaning": {
+        "en": "Being happy, sad, angry or scared, for example.",
+        "vi": "Chẳng hạn như vui, buồn, giận hay sợ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is close to the smell place in your brain?",
+        "vi": "Trong não, nơi lo về mùi có lối đi ngắn đến đâu?"
+      },
+      "choices": [
+        {
+          "en": "The places for feelings and memories",
+          "vi": "Nơi lo về cảm xúc và ký ức"
+        },
+        {
+          "en": "The place that wiggles your little toe",
+          "vi": "Nơi điều khiển ngón chân út"
+        },
+        {
+          "en": "A tiny kitchen",
+          "vi": "Một gian bếp tí hon"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The path between them is short, so a smell quickly wakes up feelings and memories.",
+        "vi": "Lối đi giữa chúng ngắn, nên mùi hương nhanh chóng đánh thức cảm xúc và ký ức."
+      }
+    },
+    {
+      "question": {
+        "en": "In the French book, what brings back a whole childhood?",
+        "vi": "Trong cuốn sách của Pháp, thứ gì gọi về cả một tuổi thơ?"
+      },
+      "choices": [
+        {
+          "en": "An old shoe",
+          "vi": "Một chiếc giày cũ"
+        },
+        {
+          "en": "A red balloon in the sky",
+          "vi": "Một quả bóng đỏ trên trời"
+        },
+        {
+          "en": "A cake dipped in tea",
+          "vi": "Chiếc bánh nhúng trà"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Researchers named the effect after the writer, Marcel Proust.",
+        "vi": "Các nhà nghiên cứu lấy tên nhà văn, Marcel Proust, để đặt cho hiệu ứng này."
+      }
+    }
+  ],
+  "related": [
+    "how-you-smell",
+    "how-memory-works",
+    "how-your-brain-talks"
+  ],
+  "sources": [
+    {
+      "title": "Willander and Larsson 2006: Smell your way back to childhood",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16892988/"
+    },
+    {
+      "title": "Ernst and others 2020: The Proust Machine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7854910/"
+    },
+    {
+      "title": "Harvard Gazette: How scent, emotion, and memory are intertwined",
+      "url": "https://news.harvard.edu/gazette/story/2020/02/how-scent-emotion-and-memory-are-intertwined-and-exploited/"
+    },
+    {
+      "title": "Frontiers for Young Minds: Smells and memories",
+      "url": "https://kids.frontiersin.org/articles/10.3389/frym.2022.667792"
+    },
+    {
+      "title": "Dejou and others, PLoS Biology 2026: Early-life olfactory memory",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13367741/"
+    },
+    {
+      "title": "Scientific American: How smells bring back childhood memories",
+      "url": "https://www.scientificamerican.com/article/neuroscientists-pinpoint-how-smells-bring-back-childhood-memories"
+    },
+    {
+      "title": "Psychonomic Bulletin and Review 2026: Is the Proust phenomenon fact or fiction?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13710685/"
+    }
+  ]
+}

@@ -99,7 +99,7 @@ export const howTelescopesSeeThePast = defineTopic({
         didYouKnow: "Even the Moon you see is a tiny bit old. Its light left 1.3 seconds ago.",
         quiz: {
           question: "Why do we see a star as it was years ago?",
-          choices: ["Its light took years to get here", "Telescopes are slow", "Stars never change"],
+          choices: ["Its light needs years to get here", "Telescopes are slow to switch on", "Stars never change, not even a bit"],
           correctIndex: 0,
           explanation: "The star is so far away that its light travels for years before it reaches your eye.",
         },
@@ -146,9 +146,9 @@ export const howTelescopesSeeThePast = defineTopic({
         didYouKnow: "The delay works both ways. With an impossibly good telescope, someone in the Virgo Cluster could see Earth as it was more than 50 million years ago.",
         quiz: {
           question: "Why does Webb observe in infrared?",
-          choices: ["Old galaxies only ever made infrared light", "The expansion of space has stretched light from early galaxies into infrared", "Infrared travels faster than visible light"],
+          choices: ["Old galaxies only ever made infrared light", "Early galaxies' light got stretched", "Infrared travels faster than visible light"],
           correctIndex: 1,
-          explanation: "The light left as ultraviolet and visible light. Its waves were stretched on the way.",
+          explanation: "The light left as ultraviolet and visible light. The expansion of space stretched its waves into infrared on the way.",
         },
         previewQuestion: "How can astronomers study the history of galaxies without waiting billions of years?",
       },
@@ -177,7 +177,7 @@ export const howTelescopesSeeThePast = defineTopic({
         didYouKnow: "Mặt Trăng bạn thấy cũng hơi “cũ” một chút. Ánh sáng của nó đã lên đường từ 1,3 giây trước.",
         quiz: {
           question: "Vì sao ta thấy một ngôi sao của nhiều năm về trước?",
-          choices: ["Vì ánh sáng của nó đi nhiều năm mới tới đây", "Vì kính thiên văn chạy chậm", "Vì ngôi sao không bao giờ thay đổi"],
+          choices: ["Vì ánh sáng của nó đi mất nhiều năm", "Vì kính thiên văn chạy rất chậm", "Vì ngôi sao không bao giờ thay đổi"],
           correctIndex: 0,
           explanation: "Ngôi sao ở xa đến mức ánh sáng của nó phải đi nhiều năm mới tới mắt bạn.",
         },
@@ -224,9 +224,9 @@ export const howTelescopesSeeThePast = defineTopic({
         didYouKnow: "Độ trễ có ở cả hai chiều. Nếu có một chiếc kính mạnh đến mức không tưởng, ai đó ở cụm Xử Nữ sẽ thấy Trái Đất của hơn 50 triệu năm trước.",
         quiz: {
           question: "Vì sao kính Webb quan sát bằng tia hồng ngoại?",
-          choices: ["Các thiên hà cổ chỉ phát ra tia hồng ngoại", "Không gian giãn nở đã kéo dài ánh sáng của các thiên hà sơ khai thành hồng ngoại", "Tia hồng ngoại đi nhanh hơn ánh sáng khả kiến"],
+          choices: ["Các thiên hà cổ chỉ phát ra tia hồng ngoại", "Ánh sáng thiên hà sơ khai đã bị kéo dài", "Tia hồng ngoại đi nhanh hơn ánh sáng khả kiến"],
           correctIndex: 1,
-          explanation: "Lúc rời thiên hà, đó là ánh sáng tử ngoại và khả kiến. Sóng của nó bị kéo dài dọc đường đi.",
+          explanation: "Lúc rời thiên hà, đó là ánh sáng tử ngoại và khả kiến. Không gian giãn nở đã kéo dài sóng của nó thành hồng ngoại dọc đường đi.",
         },
         previewQuestion: "Làm sao nghiên cứu lịch sử các thiên hà mà không phải chờ hàng tỉ năm?",
       },

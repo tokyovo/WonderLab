@@ -1,0 +1,180 @@
+{
+  "slug": "why-we-blush",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "😊",
+  "title": {
+    "en": "Why we blush",
+    "vi": "Vì sao ta đỏ mặt?"
+  },
+  "hook": {
+    "en": "Your cheeks can tell a secret before you say a word.",
+    "vi": "Đôi má có thể “mách lẻo” trước cả khi bạn kịp nói."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a shy child with red cheeks, holding a microphone on a stage. Two close-ups show thin blood tubes in the cheek, then wide ones.",
+      "vi": "Hình vẽ một bạn nhỏ má đỏ bừng, tay cầm micro đứng trên sân khấu. Hai ô phóng to cho thấy mạch máu ở má lúc đầu nhỏ, sau đó nở to."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Which of these can nobody do on purpose?",
+      "vi": "Việc nào dưới đây không ai cố tình làm được?"
+    },
+    "choices": [
+      {
+        "en": "Wink",
+        "vi": "Nháy mắt"
+      },
+      {
+        "en": "Smile",
+        "vi": "Mỉm cười"
+      },
+      {
+        "en": "Blush",
+        "vi": "Đỏ mặt"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "An actor can pretend to smile or look cross. Nobody can pretend to blush. It comes and goes by itself.",
+      "vi": "Diễn viên có thể giả vờ cười hay nhăn mặt, nhưng không thể giả vờ đỏ mặt. Nó tự đến rồi tự đi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Oops! You trip over in front of everyone. Your cheeks feel hot. You are blushing!\n\nWhen you feel shy or silly, blood tubes in your cheeks open wide. Warm blood rushes in, just under the skin. So your cheeks get warm, and they often turn red.\n\nYou can smile when you want to. You can't blush when you want to! That is why people trust a blush. It says, \"Oh dear, I'm sorry.\" And people are often kinder to someone who blushes.",
+      "explorer": "Being embarrassed is not dangerous. Yet your body acts a bit as if it were. It lets out adrenaline, the same helper that gets you ready to run from trouble. Your heart speeds up, and the blood vessels in your face open.\n\nThe face is a special place. It has lots of tiny blood vessels, they are wide, and they lie close to the surface. So extra blood shows quickly on the cheeks, forehead, ears and neck. On darker skin the change can be hard to see, but people all over the world blush.\n\nYou can't start a blush by trying, and you can't stop one either. Thinking \"I'm going red!\" often makes it stronger.\n\nSo is a blush just bad luck? Maybe not. When somebody makes a mistake and blushes, others tend to like and trust them more than somebody who doesn't.",
+      "adult": "Charles Darwin gave blushing a whole chapter in 1872 and said no other expression is so strange, or so human. More than 150 years later it still puzzles scientists.\n\nThe plumbing is partly understood. Embarrassment stirs up the sympathetic nervous system, and adrenaline is released. The skin of the face has more fine blood vessels than other skin, and they are wider and nearer the surface. Veins in most of the body hardly react to adrenaline, but some veins in the face do, and they relax. More blood arrives, and the cheeks warm up and redden. In darker skin the change may look like a slight darkening, or may not show at all.\n\nThen comes the odd part. Why would evolution advertise the very moment we would like to hide? One idea is that a blush works as an apology nobody can fake. In a 2009 study, volunteers read about people who had made a mistake and then rated photos of faces. Faces with a blush were mostly judged more kindly, and as more trustworthy, than the same faces without one.\n\nBeing praised, or simply being stared at, can cause a blush too. If somebody near you goes red, the friendly thing is not to point it out. Being told that you are blushing tends to make it worse.",
+      "deep_dive": "Blushing sits where feelings, nerves and blood vessels meet, and each part is only partly explained.\n\nStart with the vessels. In 1982 researchers tested small rings of human facial vein in the laboratory. Unlike a neck vein they compared it with, the facial vein carried receptors called beta receptors, and nerve signals could make it widen. They suggested, carefully, that this might drive emotional blushing. In 1997 Peter Drummond blocked those receptors in a small patch of forehead skin while people sang or did sums under pressure. The blush became weaker but did not disappear, so other signals must be involved.\n\nWhat about the mind? Darwin thought we blush when we picture what others think of us. A rival view says blushing is quicker and simpler than that, a burst of feeling at being exposed. In 2024 a team in Amsterdam tested this with karaoke. Young women aged 16 to 20 were filmed singing hard songs such as \"Let It Go\". Later, 40 of them lay in a brain scanner and watched themselves and others sing. Their cheeks warmed most when they saw themselves. Those who blushed more showed more activity in areas linked with emotion and attention, but not in the network usually tied to thinking about what others think. That fits the simpler view, although it is one study of one kind of embarrassment.\n\nThe signalling idea has gaps as well. A blush after a clear mistake makes others kinder. If it is not clear what happened, it can make people suspicious instead. And a signal that shows well on some skins and hardly at all on others is a strange signal for a whole species. Whether any other animal blushes from embarrassment is unknown."
+    },
+    "vi": {
+      "kids": "Ối! Bạn vấp ngã trước mặt bao nhiêu người. Hai má nóng ran. Bạn đang đỏ mặt đấy!\n\nKhi bạn ngượng, các ống dẫn máu ở má mở rộng ra. Máu ấm ùa đến, ngay sát dưới da. Thế là má nóng lên, và thường đỏ bừng.\n\nMuốn cười thì bạn cười được ngay. Nhưng muốn đỏ mặt thì chịu, không ai làm được! Vì vậy người ta tin một khuôn mặt đỏ. Nó như muốn nói: “Ôi, mình xin lỗi nhé.” Và mọi người thường dịu dàng hơn với ai biết đỏ mặt.",
+      "explorer": "Ngượng thì có gì nguy hiểm đâu. Vậy mà cơ thể lại phản ứng hơi giống như đang gặp nguy. Nó tiết ra adrenaline, chất vẫn giúp ta sẵn sàng bỏ chạy khi có chuyện. Tim đập nhanh hơn, còn các mạch máu trên mặt thì mở rộng.\n\nKhuôn mặt là một nơi đặc biệt. Ở đó có rất nhiều mạch máu nhỏ, chúng rộng hơn và nằm gần bề mặt da. Vì thế, máu dồn đến là thấy ngay trên má, trán, tai và cổ. Ở người có làn da sẫm màu, sự thay đổi này khó thấy hơn, nhưng khắp nơi trên thế giới ai cũng có lúc đỏ mặt.\n\nBạn không thể cố mà đỏ mặt được, và cũng không thể ra lệnh cho nó dừng. Càng nghĩ “Chết rồi, mặt mình đỏ lên rồi!” thì mặt lại càng đỏ.\n\nVậy đỏ mặt chỉ là xui xẻo thôi sao? Có lẽ không. Khi ai đó lỡ làm sai rồi đỏ mặt, người khác thường quý và tin người ấy hơn là người cứ tỉnh bơ.",
+      "adult": "Năm 1872, Charles Darwin dành hẳn một chương sách cho chuyện đỏ mặt và gọi đó là biểu cảm kỳ lạ nhất, cũng là “con người” nhất. Hơn 150 năm sau, nó vẫn làm các nhà khoa học đau đầu.\n\nPhần “đường ống” thì đã hiểu được đôi chút. Khi ta xấu hổ, hệ thần kinh giao cảm bị đánh động và adrenaline được tiết ra. Da mặt có nhiều mạch máu nhỏ hơn da ở nơi khác, mạch lại rộng hơn và nằm gần bề mặt hơn. Tĩnh mạch ở hầu hết cơ thể gần như không phản ứng với adrenaline, nhưng một số tĩnh mạch trên mặt thì có, và chúng giãn ra. Máu dồn về nhiều hơn, má nóng lên và đỏ. Ở làn da sẫm màu, có khi chỉ thấy da hơi sẫm hơn, hoặc không thấy gì.\n\nPhần lạ lùng nằm ở chỗ khác. Tại sao tiến hóa lại phơi bày đúng cái lúc ta chỉ muốn trốn đi? Có ý kiến cho rằng đỏ mặt là một lời xin lỗi không ai giả vờ được. Trong một nghiên cứu năm 2009, người tham gia đọc câu chuyện về một người mắc lỗi rồi chấm điểm ảnh khuôn mặt. Phần lớn trường hợp, khuôn mặt đỏ được đánh giá thiện cảm hơn và đáng tin hơn so với chính khuôn mặt ấy lúc không đỏ.\n\nĐược khen, hay chỉ cần bị nhìn chằm chằm, ta cũng có thể đỏ mặt. Nếu thấy ai đó đỏ mặt, cách cư xử dễ thương nhất là đừng nói ra. Bị nhắc “mặt đỏ kìa” thường chỉ làm mặt đỏ thêm.",
+      "deep_dive": "Đỏ mặt là nơi cảm xúc, dây thần kinh và mạch máu gặp nhau, và phần nào cũng mới chỉ được giải thích một nửa.\n\nTrước hết là mạch máu. Năm 1982, các nhà nghiên cứu thử nghiệm những đoạn tĩnh mạch mặt rất nhỏ của người trong phòng thí nghiệm. Khác với tĩnh mạch cổ được đem ra so sánh, tĩnh mạch mặt có loại thụ thể gọi là thụ thể beta, và tín hiệu thần kinh có thể làm nó giãn ra. Họ thận trọng nêu ý kiến rằng đây có thể là cơ chế gây đỏ mặt khi xúc động. Năm 1997, Peter Drummond chặn các thụ thể này trên một mảng da trán nhỏ trong lúc người tham gia hát hoặc làm toán dưới áp lực. Da vẫn đỏ nhưng yếu hơn, nên chắc hẳn còn những tín hiệu khác góp phần.\n\nCòn tâm trí thì sao? Darwin cho rằng ta đỏ mặt khi hình dung người khác đang nghĩ gì về mình. Quan điểm đối lập nói rằng chuyện này nhanh và đơn giản hơn: chỉ là cảm xúc bùng lên khi bị chú ý. Năm 2024, một nhóm ở Amsterdam kiểm tra điều đó bằng karaoke. Các cô gái từ 16 đến 20 tuổi được quay phim lúc hát những bài khó như “Let It Go”. Sau đó, 40 người trong số họ nằm trong máy chụp não, xem lại video của mình và của người khác. Má họ ấm lên nhiều nhất khi thấy chính mình hát. Ở những người đỏ mặt nhiều hơn, các vùng não liên quan đến cảm xúc và sự chú ý hoạt động mạnh hơn, còn mạng lưới thường gắn với việc đoán ý nghĩ người khác thì không. Kết quả này hợp với quan điểm đơn giản, dù đây mới là một nghiên cứu về một kiểu ngượng ngùng.\n\nÝ tưởng “đỏ mặt là tín hiệu” cũng còn lỗ hổng. Khi lỗi đã rõ ràng, đỏ mặt khiến người khác dễ thông cảm. Nhưng khi chưa rõ chuyện gì xảy ra, nó lại có thể làm người ta nghi ngờ. Hơn nữa, một tín hiệu nhìn rõ trên làn da này mà gần như không thấy trên làn da khác thì quả là lạ đối với cả một loài. Có con vật nào khác biết đỏ mặt vì ngượng hay không thì chưa ai biết."
+    }
+  },
+  "didYouKnow": {
+    "en": "Scientists filmed young women singing karaoke, then played the videos back to 40 of them in a brain scanner. Their cheeks warmed up most when they had to watch themselves!",
+    "vi": "Các nhà khoa học quay phim các bạn nữ hát karaoke, rồi cho 40 bạn xem lại video khi nằm trong máy chụp não. Má họ nóng lên nhiều nhất lúc phải xem chính mình hát!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "adrenaline",
+        "vi": "adrenaline"
+      },
+      "meaning": {
+        "en": "A chemical your body lets out when you are excited, scared or embarrassed.",
+        "vi": "Chất cơ thể tiết ra khi ta hồi hộp, sợ hãi hay xấu hổ."
+      }
+    },
+    {
+      "term": {
+        "en": "embarrassed",
+        "vi": "ngượng"
+      },
+      "meaning": {
+        "en": "Feeling shy or silly because others saw you make a mistake.",
+        "vi": "Thấy xấu hổ vì người khác trông thấy mình lỡ làm sai."
+      }
+    },
+    {
+      "term": {
+        "en": "blood vessel",
+        "vi": "mạch máu"
+      },
+      "meaning": {
+        "en": "A tube that carries blood around your body.",
+        "vi": "Ống dẫn máu đi khắp cơ thể."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do your cheeks get warm when you blush?",
+        "vi": "Vì sao má bạn nóng lên khi đỏ mặt?"
+      },
+      "choices": [
+        {
+          "en": "Extra blood rushes in",
+          "vi": "Máu ùa đến nhiều hơn dưới da"
+        },
+        {
+          "en": "The sun shines on your face",
+          "vi": "Mặt trời chiếu vào mặt"
+        },
+        {
+          "en": "Your cheeks are working hard",
+          "vi": "Hai má đang phải làm việc nặng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The blood tubes in your cheeks open wide, and warm blood flows in.",
+        "vi": "Các ống dẫn máu ở má mở rộng ra, và máu ấm chảy đến."
+      }
+    },
+    {
+      "question": {
+        "en": "Someone makes a mistake and blushes. How do others often feel?",
+        "vi": "Một người lỡ làm sai rồi đỏ mặt. Người khác thường thấy thế nào?"
+      },
+      "choices": [
+        {
+          "en": "They feel sleepy",
+          "vi": "Họ thấy hơi buồn ngủ"
+        },
+        {
+          "en": "They feel kinder",
+          "vi": "Họ dễ thông cảm hơn"
+        },
+        {
+          "en": "They feel hungry",
+          "vi": "Họ thấy đói bụng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A blush can't be faked, so it works like an honest “sorry”.",
+        "vi": "Không ai giả vờ đỏ mặt được, nên nó giống một lời xin lỗi thật lòng."
+      }
+    }
+  ],
+  "related": [
+    "why-we-get-goosebumps",
+    "how-your-heart-works",
+    "why-fingers-wrinkle-in-water",
+    "why-you-yawn"
+  ],
+  "sources": [
+    {
+      "title": "The Psychologist, British Psychological Society: The puzzle of blushing",
+      "url": "https://www.bps.org.uk/psychologist/puzzle-blushing"
+    },
+    {
+      "title": "Proceedings of the Royal Society B, 2024: The blushing brain",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251765/"
+    },
+    {
+      "title": "Emotion, 2009: The remedial value of blushing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19348542/"
+    },
+    {
+      "title": "Santa Clara University: Red in the face, the science of blushing",
+      "url": "https://www.scu.edu/illuminate/thought-leaders/phil-kesten/red-in-the-face-the-science-of-blushing.html"
+    },
+    {
+      "title": "Acta Physiologica Scandinavica, 1982: Neural beta-adrenergic dilatation of the facial vein in man",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6291328/"
+    },
+    {
+      "title": "Psychophysiology, 1997: The effect of adrenergic blockade on blushing and facial flushing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9090265/"
+    }
+  ]
+}

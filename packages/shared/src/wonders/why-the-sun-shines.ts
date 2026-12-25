@@ -8,7 +8,7 @@ export const whyTheSunShines = defineWonder({
   hook: t("Cook gas in a magic pot until it lights up like the Sun!", "Nấu khí trong chiếc nồi thần đến khi nó sáng như Mặt Trời!"),
   guess: {
     question: t("What keeps the Sun shining?", "Điều gì giúp Mặt Trời sáng mãi?"),
-    choices: [t("It burns like a giant campfire", "Nó cháy như đống lửa khổng lồ"), t("Tiny bits of hydrogen join together", "Những hạt hydrogen tí hon ghép lại với nhau"), t("It is full of hot lava", "Bên trong nó đầy dung nham nóng")],
+    choices: [t("It burns like a giant campfire", "Nó cháy như đống lửa khổng lồ"), t("Tiny bits of hydrogen join together", "Các hạt hydrogen ghép lại"), t("It is full of hot lava", "Bên trong nó đầy dung nham nóng")],
     correct: 1,
     why: t("There is no fire on the Sun. Deep inside, hydrogen pieces join to make helium and let out energy.", "Mặt Trời không hề có lửa. Sâu bên trong, các hạt hydrogen ghép thành helium và tỏa ra năng lượng."),
   },
@@ -50,13 +50,13 @@ export const whyTheSunShines = defineWonder({
   prove: [
     {
       question: t("Jupiter is a big ball of hydrogen too. Why doesn't it shine like a star?", "Sao Mộc cũng là quả cầu lớn chứa hydrogen. Sao nó không sáng như ngôi sao?"),
-      choices: [t("It is too far from the Sun", "Nó ở quá xa Mặt Trời"), t("Its clouds hide the light", "Mây của nó che mất ánh sáng"), t("It is too small to squeeze its center enough", "Nó quá nhỏ nên không ép đủ chặt phần tâm")],
+      choices: [t("It is too far from the Sun", "Nó ở quá xa Mặt Trời"), t("Its clouds hide the light", "Mây của nó che mất ánh sáng"), t("It is too small", "Nó còn quá nhỏ")],
       correct: 2,
-      why: t("It would take almost 1,000 Jupiters to fill the Sun. Less stuff means a weaker squeeze.", "Phải gần 1.000 Sao Mộc mới lấp đầy Mặt Trời. Ít vật chất hơn thì sức ép yếu hơn."),
+      why: t("It would take almost 1,000 Jupiters to fill the Sun. Less stuff means too weak a squeeze at the center.", "Phải gần 1.000 Sao Mộc mới lấp đầy Mặt Trời. Ít vật chất hơn thì sức ép ở phần tâm quá yếu."),
     },
     {
       question: t("Will the Sun run out of hydrogen soon?", "Mặt Trời có sắp hết hydrogen không?"),
-      choices: [t("No, it has about 5 billion years left", "Không, còn khoảng 5 tỉ năm nữa"), t("Yes, in about 100 years", "Có, khoảng 100 năm nữa"), t("It can never run out", "Nó không bao giờ hết")],
+      choices: [t("No, it has about 5 billion years left", "Không, còn khoảng 5 tỉ năm nữa"), t("Yes, in about 100 years, so buy a lamp", "Có, khoảng 100 năm nữa, nhớ sắm đèn"), t("It can never run out", "Nó không bao giờ hết")],
       correct: 0,
       why: t("The Sun is a little less than halfway through its life.", "Mặt Trời mới sống chưa đến nửa đời mình."),
     },

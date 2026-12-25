@@ -8,7 +8,7 @@ export const whatAreShootingStars = defineWonder({
   hook: t("How can a crumb of rock light up the sky?", "Làm sao một mẩu đá vụn lại thắp sáng được bầu trời?"),
   guess: {
     question: t("A shooting star flashes across the sky. How big is the rock that made it?", "Một ngôi sao băng vụt qua bầu trời. Hòn đá tạo ra nó to cỡ nào?"),
-    choices: [t("From a sand grain to a pea", "Từ hạt cát đến hạt đậu"), t("As big as a car", "To bằng chiếc ô tô"), t("As big as a house", "To bằng ngôi nhà")],
+    choices: [t("From a sand grain to a pea", "Từ hạt cát đến hạt đậu"), t("As big as a car", "To bằng chiếc ô tô"), t("As big as a two-story house", "To bằng ngôi nhà hai tầng")],
     correct: 0,
     why: t("Most are tiny. They shine because they are incredibly fast.", "Hầu hết đều bé tí. Chúng sáng được là nhờ bay cực kỳ nhanh."),
   },
@@ -57,7 +57,7 @@ export const whatAreShootingStars = defineWonder({
   prove: [
     {
       question: t("Two rocks are the same size. One flies twice as fast. How much more energy does it have?", "Hai mẩu đá to bằng nhau. Một mẩu bay nhanh gấp đôi. Năng lượng của nó gấp mấy lần?"),
-      choices: [t("The same", "Bằng nhau"), t("Twice as much", "Gấp đôi"), t("Four times as much", "Gấp bốn")],
+      choices: [t("Exactly the same amount", "Bằng nhau"), t("Twice as much", "Gấp đôi"), t("Four times as much", "Gấp bốn")],
       correct: 2,
       why: t("Energy grows with speed times speed. Two times two is four.", "Năng lượng tăng theo tốc độ nhân tốc độ. Hai nhân hai bằng bốn."),
     },

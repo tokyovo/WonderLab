@@ -40,8 +40,8 @@ export const glowingOceans = defineCoreTopic({
         quiz: {
           question: "What often makes waves sparkle blue at night?",
           choices: [
-            "Electric eels in the sand",
-            "Tiny plankton that flash when disturbed",
+            "Electric eels hiding in the sand",
+            "Tiny plankton that flash",
             "Moonlight trapped in salt",
           ],
           correctIndex: 1,
@@ -62,11 +62,11 @@ export const glowingOceans = defineCoreTopic({
           question: "What is luciferase?",
           choices: [
             "A type of glowing rock",
-            "An enzyme that helps a light-making reaction",
+            "A light-making enzyme",
             "A deep-sea submarine lamp",
           ],
           correctIndex: 1,
-          explanation: "Luciferase catalyzes the reaction that oxidizes luciferin and emits light.",
+          explanation: "Luciferase speeds up the reaction that oxidizes luciferin, and that reaction gives off light.",
         },
       },
       adult: {
@@ -104,11 +104,11 @@ export const glowingOceans = defineCoreTopic({
           question: "What triggers a typical dinoflagellate flash?",
           choices: [
             "A sudden drop in salinity only",
-            "Mechanical disturbance that starts a cellular signaling cascade",
+            "Moving water that disturbs the cell",
             "The animal swallowing moonlight",
           ],
           correctIndex: 1,
-          explanation: "Shear or contact triggers membrane signaling that fires light-emitting scintillons.",
+          explanation: "Shear or contact starts a chain of signals at the cell membrane, and light-emitting scintillons fire.",
         },
       },
     },
@@ -127,7 +127,7 @@ export const glowingOceans = defineCoreTopic({
           question: "Điều gì thường làm sóng biển lấp lánh ánh xanh vào ban đêm?",
           choices: [
             "Lươn điện trốn trong cát",
-            "Sinh vật phù du tí hon lóe sáng khi bị khuấy",
+            "Sinh vật phù du lóe sáng",
             "Ánh trăng bị giữ trong muối",
           ],
           correctIndex: 1,
@@ -148,7 +148,7 @@ export const glowingOceans = defineCoreTopic({
           question: "Luciferase là gì?",
           choices: [
             "Một loại đá phát sáng",
-            "Enzyme giúp phản ứng tạo ra ánh sáng",
+            "Enzyme giúp tạo ánh sáng",
             "Đèn tàu ngầm biển sâu",
           ],
           correctIndex: 1,
@@ -190,11 +190,11 @@ export const glowingOceans = defineCoreTopic({
           question: "Điều gì kích hoạt tia lóe điển hình của tảo hai roi?",
           choices: [
             "Chỉ một cú giảm độ mặn đột ngột",
-            "Nước xô động khởi động chuỗi tín hiệu trong tế bào",
+            "Nước xô động vào tế bào",
             "Con vật nuốt ánh trăng",
           ],
           correctIndex: 1,
-          explanation: "Lực cắt của nước hoặc va chạm tạo ra tín hiệu ở màng tế bào, làm scintillon phát sáng.",
+          explanation: "Lực cắt của nước hoặc va chạm khởi động chuỗi tín hiệu ở màng tế bào, làm scintillon phát sáng.",
         },
       },
     },
