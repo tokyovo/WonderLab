@@ -144,9 +144,9 @@ export const howMusclesGetStrong = defineTopic({
         didYouKnow: "In some muscles, the largest motor units can produce about 50 times the force of the smallest.",
         quiz: {
           question: "Why is it hard to separate strength from skill in a lifting test?",
-          choices: ["Practice also improves technique, which raises the result", "Muscles change color during the test", "Bones become heavier within days"],
+          choices: ["Practice also makes technique better", "Muscles change color during the test", "Bones become heavier within days"],
           correctIndex: 0,
-          explanation: "A better technique lets a person lift more even if the muscle itself has not changed.",
+          explanation: "A better technique lets a person lift more, even if the muscle itself has not changed.",
         },
         previewQuestion: "Do muscles have to be damaged in order to grow?",
         openQuestions: ["How much muscle damage, if any, is needed for growth?", "When are satellite cells essential for thicker fibers, and when are they not?", "Why do people respond so differently to the same training program?"],
@@ -180,7 +180,7 @@ export const howMusclesGetStrong = defineTopic({
         didYouKnow: "Khi cơ lớn lên, cơ thể không tạo ra tế bào cơ mới. Chính những sợi sẵn có dày thêm.",
         quiz: {
           question: "Vì sao ở cơ mắt, mỗi tế bào thần kinh chỉ điều khiển vài sợi cơ?",
-          choices: ["Vì mắt không cần cơ", "Để dành chỗ cho nước mắt", "Để cử động thật khéo và chính xác"],
+          choices: ["Vì mắt không cần dùng đến cơ", "Để dành chỗ chứa nước mắt", "Để cử động thật chính xác"],
           correctIndex: 2,
           explanation: "Đơn vị vận động nhỏ giúp não chỉnh lực kéo từng chút một.",
         },
@@ -199,7 +199,7 @@ export const howMusclesGetStrong = defineTopic({
         didYouKnow: "Vận động cũng làm gân chắc hơn, để gân chịu được lực kéo lớn hơn.",
         quiz: {
           question: "Điều gì giải thích phần lớn sức mạnh mà trẻ em có thêm khi luyện tập?",
-          choices: ["Số tế bào cơ tăng lên", "Dây thần kinh huy động và phối hợp cơ tốt hơn", "Xương dài ra"],
+          choices: ["Số tế bào cơ tăng lên thật nhiều", "Dây thần kinh điều khiển cơ tốt hơn", "Xương tay và xương chân dài ra"],
           correctIndex: 1,
           explanation: "Trước dậy thì, kích thước cơ thay đổi ít, còn hệ thần kinh học được rất nhiều.",
         },
@@ -213,7 +213,7 @@ export const howMusclesGetStrong = defineTopic({
         didYouKnow: "Ở một số cơ, đơn vị vận động lớn nhất có thể tạo lực gấp khoảng 50 lần đơn vị nhỏ nhất.",
         quiz: {
           question: "Vì sao trong bài kiểm tra nâng vật, khó tách sức mạnh khỏi kỹ năng?",
-          choices: ["Vì luyện tập cũng làm kỹ thuật tốt lên, giúp kết quả cao hơn", "Vì cơ đổi màu trong lúc kiểm tra", "Vì xương nặng lên chỉ sau vài ngày"],
+          choices: ["Vì luyện tập cũng làm kỹ thuật tốt lên", "Vì cơ đổi màu trong lúc kiểm tra", "Vì xương nặng lên chỉ sau vài ngày"],
           correctIndex: 0,
           explanation: "Kỹ thuật tốt hơn giúp nâng được nhiều hơn, dù bản thân bắp cơ chưa thay đổi.",
         },

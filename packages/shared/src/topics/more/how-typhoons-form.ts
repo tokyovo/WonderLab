@@ -80,7 +80,7 @@ export const howTyphoonsForm = defineTopic({
   prediction: {
     en: {
       question: "Guess first: where does a typhoon get its energy?",
-      choices: ["From warm sea water", "From lightning", "From the Moon"],
+      choices: ["From warm sea water", "From flashes of lightning", "From the full Moon"],
       correctIndex: 0,
       explanation: "Water evaporates from warm sea. When it turns into cloud, it releases the heat that drives the storm.",
     },
@@ -145,12 +145,12 @@ export const howTyphoonsForm = defineTopic({
         quiz: {
           question: "Why do typhoons rarely form right at the equator?",
           choices: [
-            "The sea there is frozen",
-            "There are no clouds there",
-            "Earth's rotation bends the wind too little there",
+            "The sea there is frozen all year long",
+            "There are never any clouds there",
+            "The wind hardly bends there",
           ],
           correctIndex: 2,
-          explanation: "Without enough bending, air flows straight in and fills the low pressure instead of spinning around it.",
+          explanation: "Earth's rotation bends the wind too little near the equator. The air flows straight in and fills the low pressure instead of spinning around it.",
         },
         previewQuestion: "How can calm, warm water turn into a spinning storm?",
         tryAtHome: {
@@ -176,12 +176,12 @@ export const howTyphoonsForm = defineTopic({
         quiz: {
           question: "Why does a typhoon usually weaken after landfall?",
           choices: [
-            "It loses its supply of warm, moist air from the sea",
-            "Earth stops rotating beneath it",
-            "Its eye gets too big to move",
+            "It loses the warm sea that feeds it",
+            "Earth stops rotating beneath the storm",
+            "Its eye grows too big for it to move",
           ],
           correctIndex: 0,
-          explanation: "Over land the evaporation that feeds the storm drops sharply, so its heat engine runs down.",
+          explanation: "Over land there is much less warm, moist air. The evaporation that feeds the storm drops sharply, so its heat engine runs down.",
         },
         previewQuestion: "Why can the quietest moment of a typhoon be a risky one?",
       },
@@ -198,12 +198,12 @@ export const howTyphoonsForm = defineTopic({
         quiz: {
           question: "What is most confidently expected of tropical cyclones in a warmer world?",
           choices: [
-            "Many more storms in every ocean",
-            "Heavier rain and a greater share of very intense storms",
-            "Storms that no longer have eyes",
+            "Many more storms in every single ocean",
+            "Heavier rain and more intense storms",
+            "Storms that no longer have any eyes",
           ],
           correctIndex: 1,
-          explanation: "Projections agree more on rainfall and the proportion of intense storms than on total numbers.",
+          explanation: "Projections agree on more rain and on a greater share of very intense storms. They agree less on the total number of storms.",
         },
         previewQuestion: "Why is it harder to forecast a typhoon's strength than its path?",
         openQuestions: [
@@ -254,12 +254,12 @@ export const howTyphoonsForm = defineTopic({
         quiz: {
           question: "Vì sao bão hiếm khi hình thành ngay tại xích đạo?",
           choices: [
-            "Biển ở đó đóng băng",
-            "Ở đó không có mây",
-            "Ở đó Trái Đất quay làm gió lệch hướng quá ít",
+            "Biển ở đó đóng băng quanh năm",
+            "Trời ở đó không bao giờ có mây",
+            "Gió ở đó gần như không bị lệch",
           ],
           correctIndex: 2,
-          explanation: "Gió không bị uốn đủ nhiều thì thổi thẳng vào vùng áp thấp và lấp đầy nó, thay vì xoáy quanh.",
+          explanation: "Gần xích đạo, Trái Đất quay làm gió lệch hướng quá ít. Gió thổi thẳng vào vùng áp thấp và lấp đầy nó, thay vì xoáy quanh.",
         },
         previewQuestion: "Làm sao mặt biển ấm và êm lại biến thành cơn bão xoáy?",
         tryAtHome: {

@@ -103,9 +103,9 @@ export const whyYouYawn = defineTopic({
         didYouKnow: "Reading about yawns can set one off. How are you doing so far?",
         quiz: {
           question: "Why do scientists doubt the oxygen idea?",
-          choices: ["Fish do not breathe", "Extra oxygen did not change how often people yawned", "Yawns are too short to measure"],
+          choices: ["Fish live without breathing at all", "Extra oxygen did not stop the yawns", "Yawns are far too short to measure"],
           correctIndex: 1,
-          explanation: "If yawns were for oxygen, breathing extra oxygen should have made people yawn less.",
+          explanation: "If yawns were for oxygen, breathing extra oxygen should have made people yawn less. They yawned just as often.",
         },
         previewQuestion: "How would you test whether yawning is about oxygen?",
         tryAtHome: {
@@ -122,9 +122,9 @@ export const whyYouYawn = defineTopic({
         didYouKnow: "In one group of mammals studied, species with larger brains tended to have longer yawns.",
         quiz: {
           question: "What is a weakness of the cold-pack experiment?",
-          choices: ["A cold pack may simply make people more awake", "Nobody yawned at all", "It was done only on rats"],
+          choices: ["The cold may simply wake people up", "Nobody in the experiment yawned at all", "It was done only on sleepy lab rats"],
           correctIndex: 0,
-          explanation: "If the cold itself wakes people up, fewer yawns may have nothing to do with brain temperature.",
+          explanation: "If the cold pack itself makes people more awake, fewer yawns may have nothing to do with brain temperature.",
         },
         previewQuestion: "What would count as good evidence that yawns cool the brain?",
       },
@@ -136,9 +136,9 @@ export const whyYouYawn = defineTopic({
         didYouKnow: "The study of yawning has its own name: chasmology.",
         quiz: {
           question: "Why are fetal yawns useful evidence?",
-          choices: ["They prove that yawns cool the brain", "They show that yawning needs sunlight", "They cannot be explained by boredom, breathing air or copying others"],
+          choices: ["They prove that yawns cool the brain", "They show that yawning needs sunlight", "A fetus cannot be bored or copy anyone"],
           correctIndex: 2,
-          explanation: "A fetus does none of those things, so none of them can be the whole story.",
+          explanation: "A fetus does not breathe air either. So boredom, breathing, and copying others cannot be the whole story.",
         },
         previewQuestion: "Which explanations of yawning survive the fact that fetuses yawn?",
         openQuestions: ["Does a yawn measurably cool the human brain, and is the change large enough to matter?", "Do yawns improve attention, or do they only accompany the change from sleepy to awake?", "Why do some people catch yawns easily while others almost never do?"],
@@ -153,7 +153,7 @@ export const whyYouYawn = defineTopic({
         didYouKnow: "Em bé biết ngáp từ khi còn trong bụng mẹ!",
         quiz: {
           question: "Khi được thở thêm oxygen, mọi người thế nào?",
-          choices: ["Hết ngáp hẳn", "Ngủ thiếp đi", "Vẫn ngáp nhiều như cũ"],
+          choices: ["Hết ngáp ngay lập tức", "Ngủ thiếp đi hết cả", "Vẫn ngáp nhiều như cũ"],
           correctIndex: 2,
           explanation: "Oxygen không tạo ra khác biệt, nên có lẽ ngáp là vì chuyện khác.",
         },
@@ -172,7 +172,7 @@ export const whyYouYawn = defineTopic({
         didYouKnow: "Đọc về cái ngáp cũng có thể làm bạn ngáp. Từ nãy đến giờ bạn thế nào rồi?",
         quiz: {
           question: "Vì sao các nhà khoa học nghi ngờ ý tưởng về oxygen?",
-          choices: ["Vì cá không thở", "Vì thở thêm oxygen không làm số lần ngáp thay đổi", "Vì cái ngáp quá ngắn, không đo được"],
+          choices: ["Vì cá sống mà không cần thở", "Vì thở thêm oxygen vẫn ngáp như cũ", "Vì cái ngáp quá ngắn, không đo được"],
           correctIndex: 1,
           explanation: "Nếu ngáp để lấy oxygen thì khi thở thêm oxygen, người ta phải ngáp ít đi.",
         },
@@ -191,9 +191,9 @@ export const whyYouYawn = defineTopic({
         didYouKnow: "Trong một nhóm thú được nghiên cứu, loài có não lớn hơn thường ngáp lâu hơn.",
         quiz: {
           question: "Thí nghiệm chườm lạnh có điểm yếu gì?",
-          choices: ["Túi chườm lạnh có thể chỉ đơn giản làm người ta tỉnh ra", "Không ai ngáp cả", "Thí nghiệm chỉ làm trên chuột"],
+          choices: ["Cái lạnh có thể chỉ làm người ta tỉnh ra", "Không ai trong thí nghiệm ngáp lấy một cái", "Thí nghiệm chỉ làm trên chuột buồn ngủ"],
           correctIndex: 0,
-          explanation: "Nếu chính cái lạnh làm người ta tỉnh, việc ngáp ít đi có thể chẳng liên quan đến nhiệt độ não.",
+          explanation: "Nếu chính túi chườm lạnh làm người ta tỉnh, việc ngáp ít đi có thể chẳng liên quan đến nhiệt độ não.",
         },
         previewQuestion: "Bằng chứng thế nào mới đủ tốt để nói rằng ngáp làm mát não?",
       },
@@ -205,9 +205,9 @@ export const whyYouYawn = defineTopic({
         didYouKnow: "Ngành nghiên cứu cái ngáp có tên riêng trong tiếng Anh: chasmology.",
         quiz: {
           question: "Vì sao cái ngáp của thai nhi là bằng chứng hữu ích?",
-          choices: ["Vì nó chứng minh ngáp làm mát não", "Vì nó cho thấy ngáp cần ánh nắng", "Vì không thể giải thích nó bằng sự buồn chán, việc thở không khí hay bắt chước"],
+          choices: ["Vì nó chứng minh ngáp làm mát não", "Vì nó cho thấy ngáp cần ánh nắng", "Vì thai nhi không biết chán hay bắt chước"],
           correctIndex: 2,
-          explanation: "Thai nhi không làm những việc đó, nên không điều nào trong số ấy là toàn bộ câu trả lời.",
+          explanation: "Thai nhi cũng chưa thở không khí. Vì vậy sự buồn chán, việc hít thở hay bắt chước đều không phải là toàn bộ câu trả lời.",
         },
         previewQuestion: "Lời giải thích nào vẫn đứng vững khi biết rằng thai nhi cũng ngáp?",
         openQuestions: ["Một cái ngáp có làm mát não người đến mức đo được không, và mức ấy có đủ để tạo ra khác biệt không?", "Ngáp giúp tập trung hơn, hay chỉ đi kèm lúc ta chuyển từ buồn ngủ sang tỉnh?", "Vì sao có người rất dễ bị lây ngáp, còn có người hầu như không bao giờ?"],

@@ -116,9 +116,9 @@ export const whyStarsTwinkle = defineTopic({
         didYouKnow: "Sirius flashes so many colors near the horizon that people sometimes report it as a UFO.",
         quiz: {
           question: "Why do planets twinkle less than stars?",
-          choices: ["Light from the parts of their small disk evens out", "They are hotter than stars", "Their light avoids the air"],
+          choices: ["They look like small disks", "They are much hotter than stars", "Their light never crosses our air"],
           correctIndex: 0,
-          explanation: "While one part of the disk dims, another brightens, so the total stays steady.",
+          explanation: "A star is just a point. On a planet's small disk, while one part dims, another brightens, so the total stays steady.",
         },
         previewQuestion: "Why would a star flash red one moment and blue the next?",
         tryAtHome: {
@@ -140,7 +140,7 @@ export const whyStarsTwinkle = defineTopic({
         didYouKnow: "Aristotle blamed twinkling on human eyesight. He thought eyes sent out beams that grew unsteady over great distances.",
         quiz: {
           question: "What does adaptive optics do?",
-          choices: ["It heats the air above the telescope", "It reshapes a mirror to cancel the blur from the air", "It takes only very short photographs"],
+          choices: ["It heats the air above the telescope", "It bends a mirror to undo the blur", "It takes only very, very short photographs"],
           correctIndex: 1,
           explanation: "The mirror takes on a shape that offsets the distortion measured with a reference star.",
         },
@@ -171,9 +171,9 @@ export const whyStarsTwinkle = defineTopic({
         didYouKnow: "Ngoài vũ trụ, các vì sao không nhấp nháy chút nào.",
         quiz: {
           question: "Điều gì làm ngôi sao nhấp nháy?",
-          choices: ["Ngôi sao bật rồi lại tắt", "Bụi trên Mặt Trăng", "Không khí chuyển động quanh Trái Đất"],
+          choices: ["Ngôi sao tự bật rồi lại tắt", "Bụi bay trên Mặt Trăng", "Không khí quanh Trái Đất"],
           correctIndex: 2,
-          explanation: "Không khí bẻ ánh sao lệch bên này, lệch bên kia trước khi tới mắt bạn.",
+          explanation: "Không khí luôn chuyển động. Nó bẻ ánh sao lệch bên này, lệch bên kia trước khi tới mắt bạn.",
         },
         previewQuestion: "Ngôi sao đang nhảy múa, hay là thứ gì khác?",
         tryAtHome: {
@@ -218,9 +218,9 @@ export const whyStarsTwinkle = defineTopic({
         didYouKnow: "Aristotle cho rằng sao nhấp nháy là do mắt người. Ông nghĩ mắt phát ra những tia sáng, và tia càng đi xa càng run rẩy.",
         quiz: {
           question: "Quang học thích nghi làm gì?",
-          choices: ["Hâm nóng không khí phía trên kính", "Đổi hình dạng gương để khử độ nhòe do không khí", "Chỉ chụp những bức ảnh cực nhanh"],
+          choices: ["Hâm nóng lớp không khí phía trên kính", "Uốn gương để khử độ nhòe", "Chỉ chụp những bức ảnh cực nhanh"],
           correctIndex: 1,
-          explanation: "Tấm gương uốn thành hình dạng bù lại độ méo đo được từ ngôi sao mốc.",
+          explanation: "Không khí làm hình ảnh bị nhòe. Tấm gương uốn thành hình dạng bù lại độ méo đo được từ ngôi sao mốc.",
         },
         previewQuestion: "Kính thiên văn trên mặt đất làm thế nào để xóa đi ảnh hưởng của không khí?",
       },
