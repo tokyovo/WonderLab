@@ -12,14 +12,11 @@
     "vi": "Người Aztec cần thêm đất trồng trọt, thế là họ tạo ra đất ngay giữa hồ."
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC BY 2.0",
-    "sourceUrl": "https://example.org"
+      "en": "Drawing of a long garden in a lake with a woven fence, corn, tomatoes and flowers. A farmer passes in a canoe, and an axolotl swims by.",
+      "vi": "Tranh vẽ một khu vườn dài giữa hồ, có hàng rào đan, ngô, cà chua và hoa. Một nông dân chèo thuyền qua, một con kỳ giông axolotl bơi gần đó."
+    }
   },
   "guess": {
     "question": {
