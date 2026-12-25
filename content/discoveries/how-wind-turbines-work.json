@@ -1,0 +1,190 @@
+{
+  "slug": "how-wind-turbines-work",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🌬️",
+  "title": {
+    "en": "How do wind turbines work?",
+    "vi": "Tua-bin gió hoạt động ra sao?"
+  },
+  "hook": {
+    "en": "They look slow and lazy. Look again at the tips!",
+    "vi": "Trông chúng chậm chạp, lười biếng. Hãy nhìn kỹ đầu cánh nhé!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Rows of tall wind turbines with three blades stand in calm blue water",
+      "vi": "Những hàng tua-bin gió ba cánh đứng giữa mặt nước xanh phẳng lặng"
+    },
+    "credit": "Denkrahm",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afsluitdijk_-_wind_turbines.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A wind turbine is turning. How fast does the tip of a blade move?",
+      "vi": "Một tua-bin gió đang quay. Đầu cánh của nó di chuyển nhanh thế nào?"
+    },
+    "choices": [
+      {
+        "en": "Slower than the wind",
+        "vi": "Chậm hơn gió"
+      },
+      {
+        "en": "Just as fast as the wind",
+        "vi": "Nhanh đúng bằng gió"
+      },
+      {
+        "en": "Much faster than the wind",
+        "vi": "Nhanh hơn gió nhiều"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "A big turbine turns slowly, but its blades are so long that the tips race around.",
+      "vi": "Tua-bin lớn quay chậm, nhưng cánh dài đến mức đầu cánh phải lao đi vun vút."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A wind turbine is a giant machine that catches the wind. The wind makes its long blades go round. Inside the top, a machine called a generator spins too, and it makes electricity.\n\nA big turbine looks slow. One turn can take six seconds. But the blades are very, very long! In those six seconds, each tip has to travel all the way around a huge circle. So the tip goes much faster than the wind itself.\n\nWhen a storm comes, the turbine stops and waits.",
+      "explorer": "How can something pushed by the wind go faster than the wind? The secret is that the blades are not simply pushed. They are shaped like airplane wings.\n\nWhen air flows over a wing, the pressure on one side drops. That creates a force called lift. It holds an airplane up. On a turbine it pulls the blade sideways, around the circle.\n\nImagine a wind of about 30 kilometers per hour and blades 50 meters long. One turn takes around six seconds. That looks calm, but the tips are racing along at almost 190 kilometers per hour!\n\nThe blades turn a shaft, and the shaft drives a generator, which makes electricity. A small wind vane on top feels where the wind comes from, and motors turn the whole head to face it. In a storm, the blades twist until the wind slides past them, and the turbine stops.",
+      "adult": "Seen from a road, a wind turbine seems to be in no hurry. Yet when a steady wind of about 30 kilometers per hour turns a rotor with 50-meter blades, the tips move at almost 190. That is around six times as fast as the wind that drives them.\n\nThis works because the blades fly rather than get shoved. Each one is a long wing. The air pressure falls on one side, and the resulting lift pulls the blade around its circle. The rotor then drives a generator, either directly or through gears that raise the speed.\n\nWhy three blades? More blades would catch a little more energy, but they cost more. Two blades would have to turn faster, which means more noise and strain. Three is the compromise the industry has settled on.\n\nSize pays off as well. Longer blades sweep a larger circle, and wind is usually stronger higher up. In October 2025 a turbine in eastern China with a rotor more than 310 meters across began feeding the grid.\n\nHow much is that in daily life? The US Geological Survey worked it out for an average American turbine built in 2020. In 46 minutes it makes as much electricity as an average American home uses in a month. That is an average, though. On a still day it makes nothing, so grids need other sources or storage too.",
+      "deep_dive": "In the summer of 1887, the Scottish professor James Blyth built a windmill with cloth sails in the garden of his holiday cottage. It charged batteries, and the batteries lit his lamps. A wind machine had already made electricity at an exhibition in Vienna in 1883, but his cottage was the first house to run on wind power. Blyth offered the extra power to light the main street of the village. The villagers said no. To them, this new power seemed devilish.\n\nA modern blade is a much stranger shape than a sail. It is thick near the middle of the rotor, thin at the end, and twisted along its length. The twist is there because each part of the blade meets the air differently. Near the center the blade moves slowly, and the wind hits it mostly from the front. At the tip the blade is moving so fast that the air seems to come from the side, almost along the circle. Every section has to be set at a small angle to the air it actually feels. If the angle is too large, the smooth flow breaks up and the lift collapses, which is called a stall.\n\nEngineers use these angles as a brake. Above a certain wind speed the generator is already giving all it can. The blades then turn slightly and let some of the wind go by. In a wind of about 90 kilometers per hour, a typical turbine turns its blades edge-on and stops to protect itself.\n\nNo turbine can take all the energy out of the wind. If it did, the air behind it would stand still and block the air that follows. The best possible share is about 59 percent, a figure known as the Betz limit. Good large turbines reach three quarters of that or slightly more, so they catch a little under half of the energy passing through their circle.\n\nAnd where does the wind get its energy? From the Sun, which warms some parts of the Earth more than others and sets the air moving. In a sense, a wind turbine is a solar machine too."
+    },
+    "vi": {
+      "kids": "Tua-bin gió là cỗ máy khổng lồ biết bắt gió. Gió làm những chiếc cánh dài quay tròn. Ở bên trong, trên đỉnh cột, một chiếc máy gọi là máy phát điện cũng quay theo và tạo ra điện.\n\nTua-bin lớn trông rất chậm. Một vòng quay có khi mất sáu giây. Nhưng cánh của nó dài ơi là dài! Trong sáu giây ấy, đầu cánh phải chạy hết một vòng tròn khổng lồ. Vì thế đầu cánh đi nhanh hơn cả gió, mà nhanh hơn rất nhiều.\n\nKhi bão đến, tua-bin dừng lại và chờ.",
+      "explorer": "Làm sao một thứ chạy nhờ gió lại nhanh hơn gió được? Bí mật là cánh tua-bin không chỉ bị gió đẩy. Chúng có hình dạng giống cánh máy bay.\n\nKhi không khí lướt qua cánh, áp suất ở một mặt giảm xuống. Điều đó sinh ra một lực gọi là lực nâng. Lực này giữ máy bay ở trên trời. Còn ở tua-bin, nó kéo cánh sang ngang, chạy theo vòng tròn.\n\nHãy tưởng tượng gió thổi khoảng 30 km/h và cánh dài 50 mét. Mỗi vòng mất chừng sáu giây. Trông thật thong thả, vậy mà đầu cánh đang lao đi với tốc độ gần 190 km/h!\n\nCánh làm quay một cái trục, trục kéo máy phát điện, và máy phát tạo ra điện. Trên đỉnh có một chong chóng nhỏ cho biết gió thổi từ hướng nào, rồi động cơ xoay cả phần đầu về phía gió. Khi có bão, các cánh tự xoay nghiêng để gió trượt qua, và tua-bin dừng lại.",
+      "adult": "Nhìn từ xa, tua-bin gió có vẻ chẳng vội vàng gì. Thế nhưng khi gió thổi đều khoảng 30 km/h làm quay những chiếc cánh dài 50 mét, đầu cánh di chuyển gần 190 km/h. Như vậy là nhanh gấp khoảng sáu lần chính cơn gió làm nó quay.\n\nĐược như vậy là vì cánh tua-bin \"bay\" chứ không chỉ bị xô đi. Mỗi cánh là một chiếc cánh máy bay rất dài. Áp suất không khí ở một mặt giảm xuống, và lực nâng sinh ra kéo cánh chạy theo vòng tròn. Sau đó rôto làm quay máy phát điện, hoặc nối trực tiếp, hoặc qua hộp số để tăng tốc độ quay.\n\nVì sao lại là ba cánh? Nhiều cánh hơn thì bắt thêm được chút năng lượng, nhưng tốn kém hơn. Hai cánh thì phải quay nhanh hơn, nên ồn hơn và chịu lực nhiều hơn. Ba cánh là giải pháp dung hòa mà cả ngành đã chọn.\n\nKích thước lớn cũng có lợi. Cánh dài quét được vòng tròn rộng hơn, và càng lên cao gió thường càng mạnh. Tháng 10 năm 2025, một tua-bin ở miền đông Trung Quốc có rôto rộng hơn 310 mét bắt đầu phát điện lên lưới.\n\nCon số ấy có nghĩa gì trong đời sống? Cục Khảo sát Địa chất Mỹ đã tính cho một tua-bin trung bình lắp ở Mỹ năm 2020. Chỉ trong 46 phút, nó làm ra lượng điện bằng một gia đình Mỹ trung bình dùng cả tháng. Nhưng đó là tính trung bình. Ngày lặng gió, nó không tạo ra chút điện nào, nên lưới điện vẫn cần nguồn khác hoặc cách tích trữ điện.",
+      "deep_dive": "Mùa hè năm 1887, giáo sư người Scotland James Blyth dựng một cối xay gió có cánh bằng vải trong vườn ngôi nhà nghỉ của mình. Nó nạp điện cho ắc quy, và ắc quy thắp sáng đèn trong nhà. Trước đó, năm 1883, một cỗ máy gió đã phát điện tại triển lãm ở Vienna, nhưng nhà của ông là ngôi nhà đầu tiên dùng điện gió. Blyth ngỏ ý tặng phần điện dư để thắp sáng con đường chính của làng. Dân làng từ chối. Họ cho rằng điện là trò của quỷ.\n\nCánh tua-bin ngày nay có hình dáng lạ hơn cánh buồm nhiều. Nó dày ở gần tâm rôto, mỏng dần về phía đầu và xoắn dọc theo chiều dài. Phải xoắn như vậy vì mỗi phần của cánh gặp không khí theo một kiểu. Gần tâm, cánh đi chậm nên gió chủ yếu thổi vào từ phía trước. Ở đầu cánh, tốc độ lớn đến mức không khí dường như ập tới từ bên cạnh, gần như dọc theo vòng quay. Mỗi đoạn cánh phải đặt nghiêng một góc nhỏ so với luồng không khí mà chính nó gặp. Nếu góc quá lớn, dòng khí êm bị vỡ ra và lực nâng sụt hẳn, gọi là hiện tượng thất tốc.\n\nCác kỹ sư dùng chính những góc này làm phanh. Khi gió vượt một tốc độ nhất định, máy phát đã chạy hết công suất. Lúc đó cánh xoay đi một chút để cho bớt gió lọt qua. Khi gió lên khoảng 90 km/h, một tua-bin điển hình xoay cạnh cánh về phía gió rồi dừng lại để tự bảo vệ.\n\nKhông tua-bin nào lấy được hết năng lượng của gió. Nếu lấy hết, không khí phía sau sẽ đứng yên và chặn luồng khí đang tới. Phần tối đa có thể lấy là khoảng 59 phần trăm, gọi là giới hạn Betz. Những tua-bin lớn và tốt đạt được ba phần tư mức đó hoặc hơn một chút, tức là bắt được gần một nửa năng lượng đi qua vòng quay của chúng.\n\nVậy gió lấy năng lượng từ đâu? Từ Mặt Trời, vì Mặt Trời sưởi ấm nơi nhiều nơi ít trên Trái Đất và làm không khí chuyển động. Nói theo một nghĩa nào đó, tua-bin gió cũng là một cỗ máy chạy bằng năng lượng mặt trời."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1887 James Blyth lit his cottage in Scotland with wind power. He offered light to the village, but people said no!",
+    "vi": "Năm 1887, James Blyth thắp sáng ngôi nhà ở Scotland bằng điện gió. Ông muốn tặng ánh sáng cho cả làng, nhưng dân làng từ chối!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "generator",
+        "vi": "máy phát điện"
+      },
+      "meaning": {
+        "en": "A machine that makes electricity when it is turned.",
+        "vi": "Cỗ máy tạo ra điện khi được làm quay."
+      }
+    },
+    {
+      "term": {
+        "en": "lift",
+        "vi": "lực nâng"
+      },
+      "meaning": {
+        "en": "The force that moving air makes on a wing.",
+        "vi": "Lực mà không khí chuyển động tạo ra trên cánh."
+      }
+    },
+    {
+      "term": {
+        "en": "rotor",
+        "vi": "rôto"
+      },
+      "meaning": {
+        "en": "The part that spins: the blades and the hub that holds them.",
+        "vi": "Phần quay tròn, gồm các cánh và phần giữa giữ cánh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a turbine do when a storm comes?",
+        "vi": "Tua-bin làm gì khi bão đến?"
+      },
+      "choices": [
+        {
+          "en": "It stops and waits",
+          "vi": "Dừng lại và chờ"
+        },
+        {
+          "en": "It spins as fast as it can",
+          "vi": "Quay nhanh hết sức"
+        },
+        {
+          "en": "It folds up like an umbrella",
+          "vi": "Gập lại như chiếc ô"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Very strong wind could damage it, so it turns its blades and stops.",
+        "vi": "Gió quá mạnh có thể làm hỏng máy, nên nó xoay cánh và dừng lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What did James Blyth do with wind power in 1887?",
+        "vi": "Năm 1887, James Blyth đã dùng điện gió để làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Drove a train",
+          "vi": "Chạy cả một đoàn tàu"
+        },
+        {
+          "en": "Lit his cottage",
+          "vi": "Thắp sáng nhà mình"
+        },
+        {
+          "en": "Cooked soup",
+          "vi": "Nấu súp"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "His windmill had cloth sails and charged batteries for the lamps.",
+        "vi": "Cối xay gió của ông có cánh bằng vải và nạp điện cho ắc quy để thắp đèn."
+      }
+    }
+  ],
+  "related": [
+    "how-solar-panels-work",
+    "how-electricity-reaches-home",
+    "how-airplanes-stay-up"
+  ],
+  "sources": [
+    {
+      "title": "Princeton University, Andlinger Center: Wind power, article 5",
+      "url": "https://acee.princeton.edu/wp-content/uploads/2019/04/AndlingerDistillate_Article5.pdf"
+    },
+    {
+      "title": "US Department of Energy: How Do Wind Turbines Work?",
+      "url": "https://www.energy.gov/eere/wind/how-do-wind-turbines-work"
+    },
+    {
+      "title": "US Department of Energy: How a Wind Turbine Works",
+      "url": "https://www.energy.gov/eere/wind/how-wind-turbine-works-text-version"
+    },
+    {
+      "title": "US Geological Survey: How many homes can an average wind turbine power?",
+      "url": "https://www.usgs.gov/faqs/how-many-homes-can-average-wind-turbine-power"
+    },
+    {
+      "title": "Xinhua: 26-megawatt offshore wind turbine sends power to the grid",
+      "url": "https://en.people.cn/n3/2025/1031/c90000-20384953.html"
+    },
+    {
+      "title": "Wikipedia: James Blyth",
+      "url": "https://en.wikipedia.org/wiki/James_Blyth_(engineer)"
+    },
+    {
+      "title": "Wikipedia: History of wind power",
+      "url": "https://en.wikipedia.org/wiki/History_of_wind_power"
+    },
+    {
+      "title": "Wikipedia: Betz's law",
+      "url": "https://en.wikipedia.org/wiki/Betz%27s_law"
+    }
+  ]
+}

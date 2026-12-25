@@ -15,6 +15,7 @@ import { useApp } from "./app-provider.tsx";
 import { ANIMAL_COPY, UI, fill } from "./copy.ts";
 import type { Animal } from "./family.ts";
 import { Icon, StarRow, type IconName } from "./icon.tsx";
+import { Press } from "./motion.tsx";
 import { MIN_TOUCH, PAGE_WIDTH, RADIUS, SPACE, type Face, type Palette } from "./theme.ts";
 
 export type Tone = keyof Pick<Palette, "ink" | "muted" | "brand" | "accent" | "ok" | "bad" | "onBrand" | "sunInk">;
@@ -150,7 +151,8 @@ export function BigButton({
   // The line color is black in high contrast, which would hide the label.
   const off = theme.highContrast ? palette.card : palette.line;
   return (
-    <Pressable
+    <Press
+      give="button"
       testID={testID}
       accessibilityRole={role}
       accessibilityLabel={accessibilityLabel ?? label}
@@ -160,7 +162,7 @@ export function BigButton({
         play("tap");
         onPress();
       }}
-      style={({ pressed }) => [
+      style={[
         styles.big,
         {
           backgroundColor: disabled ? off : palette.sun,
@@ -168,7 +170,6 @@ export function BigButton({
           borderBottomColor: disabled && !theme.highContrast ? off : palette.sunEdge,
           borderWidth: theme.highContrast ? 2 : 0,
           borderBottomWidth: 5,
-          transform: [{ translateY: pressed ? 3 : 0 }],
         },
         style,
       ]}
@@ -177,7 +178,7 @@ export function BigButton({
       <Words face="display" size={21} tone={disabled ? "ink" : "sunInk"} style={styles.label}>
         {label}
       </Words>
-    </Pressable>
+    </Press>
   );
 }
 
@@ -196,7 +197,7 @@ export function RoundButton({
   icon: IconName;
   // Shows that what it switches is on.
   filled?: boolean;
-  role?: "button" | "link";
+  role?: "button" | "link" | "switch";
   disabled?: boolean;
   onPress: () => void;
 }) {
@@ -206,7 +207,7 @@ export function RoundButton({
       testID={testID}
       accessibilityRole={role}
       accessibilityLabel={label}
-      accessibilityState={{ disabled }}
+      accessibilityState={{ disabled, checked: role === "switch" ? filled : undefined }}
       disabled={disabled}
       onPress={onPress}
       style={({ pressed }) => [theme.surface, styles.round, { opacity: disabled ? 0.4 : pressed ? 0.7 : 1 }]}

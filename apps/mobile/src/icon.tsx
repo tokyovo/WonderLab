@@ -31,7 +31,6 @@ const LINES = {
   edit: "m5 19 1-4L15.5 5.5l3 3L9 18zM13.5 7.5l3 3",
   trash: "M5 7h14M9.5 7V4.5h5V7M7 7l.8 12.5h8.4L17 7",
   mail: "M5.5 6h13A1.5 1.5 0 0 1 20 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 16.5v-9A1.5 1.5 0 0 1 5.5 6zM4.5 7.5 12 13l7.5-5.5",
-  bell: "M6 16.5c1.2-1.3 1.5-3 1.5-6a4.5 4.5 0 0 1 9 0c0 3 .3 4.7 1.5 6zM10.5 19.8h3",
   hint: "M9.5 16.5c0-1.3-.4-2-1.2-2.9a5.5 5.5 0 1 1 7.4 0c-.8.9-1.2 1.6-1.2 2.9zM10.5 20h3",
   flask: "M9 4h6M10.3 4v5.5L5.6 17.8A1.5 1.5 0 0 0 6.9 20h10.2a1.5 1.5 0 0 0 1.3-2.2L13.7 9.5V4M8 14.5h8",
   swap: "M5 9h14l-3.5-3.5M19 15H5l3.5 3.5",
@@ -48,7 +47,7 @@ export type IconName = keyof typeof LINES | keyof typeof SOLIDS;
 
 const isSolid = (name: IconName): name is keyof typeof SOLIDS => name in SOLIDS;
 
-export type IconTone = keyof Pick<Palette, "ink" | "muted" | "brand" | "accent" | "ok" | "bad" | "star" | "onBrand" | "sunInk">;
+export type IconTone = keyof Pick<Palette, "ink" | "muted" | "brand" | "accent" | "ok" | "bad" | "onBrand" | "sunInk">;
 
 // Screen readers skip it, so the control that holds it needs a label of its own.
 // `filled` shows that something is on, such as the star of a saved wonder.
@@ -57,7 +56,7 @@ export function Icon({ name, size = 24, tone = "ink", filled = false }: { name: 
   const color = theme.palette[tone];
   const solid = isSolid(name);
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
+    <Svg width={size} height={size} viewBox="0 0 24 24" style={{ flexShrink: 0 }} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
       <Path
         d={solid ? SOLIDS[name] : LINES[name]}
         fill={solid || filled ? color : "none"}
@@ -71,23 +70,29 @@ export function Icon({ name, size = 24, tone = "ink", filled = false }: { name: 
 }
 
 const STARS = [0, 1, 2] as const;
+// Fuller than the icon, and it fills its box. In a small star the gold needs
+// the room, and the outline only has to keep it apart from a pale page.
+const STAR = "M12 2.3 15.4 8.3 22.1 9.6 17.4 14.7 18.2 21.5 12 18.6 5.8 21.5 6.6 14.7 1.9 9.6 8.6 8.3z";
+const STAR_EDGE = 1.7;
+
+// One star to win, in gold once it is won.
+export function GoldStar({ won, size }: { won: boolean; size: number }) {
+  const { star, sun } = useApp().theme.palette;
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
+      <Path d={STAR} fill={won ? sun : "none"} stroke={star} strokeWidth={STAR_EDGE} strokeLinejoin="round" />
+    </Svg>
+  );
+}
 
 // Three stars in one drawing. A star not won yet is an outline, so the count
 // does not depend on color.
 export function StarRow({ stars, size }: { stars: number; size: number }) {
-  const { star } = useApp().theme.palette;
+  const { star, sun } = useApp().theme.palette;
   return (
     <Svg width={size * 3} height={size} viewBox="0 0 72 24" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
       {STARS.map((at) => (
-        <Path
-          key={at}
-          d={LINES.star}
-          transform={`translate(${at * 24} 0)`}
-          fill={at < stars ? star : "none"}
-          stroke={star}
-          strokeWidth={2.2}
-          strokeLinejoin="round"
-        />
+        <Path key={at} d={STAR} transform={`translate(${at * 24} 0)`} fill={at < stars ? sun : "none"} stroke={star} strokeWidth={STAR_EDGE} strokeLinejoin="round" />
       ))}
     </Svg>
   );

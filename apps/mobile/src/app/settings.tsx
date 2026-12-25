@@ -12,8 +12,9 @@ import { GrownUpScreen } from "../grown-up-gate.tsx";
 import { AnimalPicker, NameField } from "../player-form.tsx";
 import type { PlusState } from "../plus.ts";
 import { ReminderCard } from "../reminder-card.tsx";
+import { SwitchRow } from "../switch-row.tsx";
 import { SPACE } from "../theme.ts";
-import { Avatar, Button, Card, Heading, Screen, Txt } from "../ui.tsx";
+import { Avatar, Button, Card, Heading, Screen, Title, Txt } from "../ui.tsx";
 
 const PLUS_STATUS: Record<PlusState["kind"], UiKey> = {
   owned: "plusStatusOwned",
@@ -56,13 +57,12 @@ function Settings() {
 
       <Card testID="settings-sound">
         <Heading>{t.sound}</Heading>
-        <Button
+        <SwitchRow
           testID="settings-sound-toggle"
-          role="switch"
-          active={family.sound}
+          on={family.sound}
           label={family.sound ? t.soundOn : t.soundOff}
-          accessibilityLabel={t.sound}
-          onPress={() => dispatch({ type: "setSound", on: !family.sound })}
+          spoken={t.sound}
+          onChange={() => dispatch({ type: "setSound", on: !family.sound })}
         />
       </Card>
       <ReminderCard />
@@ -77,6 +77,8 @@ function Settings() {
 
       <Button
         testID="settings-privacy"
+        variant="quiet"
+        icon="open"
         role="link"
         label={t.privacyPolicy}
         onPress={() => void Linking.openURL(PRIVACY_POLICY_URL).catch(() => undefined)}
@@ -101,12 +103,13 @@ function PlayerRow({ profile, removable }: { profile: Profile; removable: boolea
     <View testID={`settings-${profile.id}`} style={{ gap: SPACE.md }}>
       <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", gap: SPACE.md }}>
         <Avatar animal={profile.animal} size={48} />
-        <Txt size={18} bold style={{ flex: 1 }}>
+        <Title size={18} style={{ flex: 1 }}>
           {name}
-        </Txt>
+        </Title>
         <Button
           testID={`edit-${profile.id}`}
-          variant="pill"
+          variant="quiet"
+          icon={mode.kind === "view" ? "edit" : "check"}
           label={mode.kind === "view" ? t.edit : t.done}
           accessibilityLabel={`${mode.kind === "view" ? t.edit : t.done}: ${name}`}
           onPress={() => setMode({ kind: mode.kind === "view" ? "edit" : "view" })}
@@ -116,7 +119,7 @@ function PlayerRow({ profile, removable }: { profile: Profile; removable: boolea
         <>
           <AnimalPicker value={profile.animal} onChange={(animal) => edit({ animal })} />
           <NameDraft initial={profile.name} onChange={(next) => edit({ name: next })} />
-          {removable ? <Button testID={`remove-${profile.id}`} label={t.removePlayer} onPress={() => setMode({ kind: "confirm" })} /> : null}
+          {removable ? <Button testID={`remove-${profile.id}`} icon="trash" label={t.removePlayer} onPress={() => setMode({ kind: "confirm" })} /> : null}
         </>
       ) : null}
       {mode.kind === "confirm" ? (

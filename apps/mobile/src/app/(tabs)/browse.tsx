@@ -166,7 +166,7 @@ export default function BrowseScreen() {
         ListHeaderComponent={
           <View style={{ gap: SPACE.md }} onLayout={(event) => (headerHeight.current = event.nativeEvent.layout.height)}>
             <View testID="browse-header">
-              <Heading size={30}>{t.browse}</Heading>
+              <Heading size={32}>{t.browse}</Heading>
             </View>
             <SectionTabs
               value={section}

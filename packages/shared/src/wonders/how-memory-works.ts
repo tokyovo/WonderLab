@@ -74,7 +74,7 @@ export const howMemoryWorks = defineWonder({
     { title: "Queensland Brain Institute: Where are memories stored?", url: "https://qbi.uq.edu.au/brain-basics/memory/where-are-memories-stored" },
     { title: "Smolen et al. 2016: The right time to learn", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5126970/" },
     { title: "Murre and Dros 2015: Ebbinghaus' Forgetting Curve", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4492928/" },
-    { title: "OpenStax Psychology: How Memory Functions", url: "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions" },
-    { title: "OpenStax Psychology: Problems with Memory", url: "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory" },
+    { title: "Wikipedia: Spacing effect", url: "https://en.wikipedia.org/wiki/Spacing_effect" },
+    { title: "Wikipedia: Hermann Ebbinghaus", url: "https://en.wikipedia.org/wiki/Hermann_Ebbinghaus" },
   ],
 });

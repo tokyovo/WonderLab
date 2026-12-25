@@ -72,7 +72,8 @@ export const whatAreShootingStars = defineWonder({
   together: t("Drop a marble into a tray of flour from knee height, then from shoulder height. Which one hits faster? Which one makes the bigger hole?", "Thả một viên bi vào khay bột mì từ ngang đầu gối, rồi từ ngang vai. Lần nào bi rơi nhanh hơn? Lần nào tạo hố to hơn?"),
   sources: [
     { title: "NASA: Meteors and Meteorites Facts", url: "https://science.nasa.gov/solar-system/meteors-meteorites/facts/" },
-    { title: "OpenStax Astronomy: Meteors", url: "https://openstax.org/books/astronomy-2e/pages/14-1-meteors" },
+    { title: "Wikipedia: Meteor", url: "https://en.wikipedia.org/wiki/Meteor" },
+    { title: "NASA: Tiny Meteors Leave Smoke in the Atmosphere", url: "https://www.nasa.gov/feature/goddard/2021/tiny-meteors-leave-smoke-in-atmosphere-nasa-studying-it" },
     { title: "American Meteor Society: Fireball FAQs", url: "https://www.amsmeteors.org/fireballs/faqf/" },
   ],
 });

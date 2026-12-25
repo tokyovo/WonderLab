@@ -66,7 +66,10 @@ export const whyWeDream = defineWonder({
   together: t("Put paper by your beds tonight. In the morning, draw your dreams right away, before they fade. Then swap stories.", "Tối nay hãy để giấy bút cạnh giường. Sáng dậy, cả nhà vẽ ngay giấc mơ trước khi quên, rồi kể cho nhau nghe."),
   sources: [
     { title: "NINDS: Understanding Sleep", url: "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep" },
-    { title: "OpenStax Psychology: Stages of Sleep", url: "https://openstax.org/books/psychology-2e/pages/4-3-stages-of-sleep" },
+    { title: "NICHD (NIH): What happens during sleep?", url: "https://www.nichd.nih.gov/health/topics/sleep/conditioninfo/what-happens" },
+    { title: "Wikipedia: Electroencephalography", url: "https://en.wikipedia.org/wiki/Electroencephalography" },
+    { title: "Wikipedia: Slow-wave sleep", url: "https://en.wikipedia.org/wiki/Slow-wave_sleep" },
+    { title: "Wikipedia: Dream", url: "https://en.wikipedia.org/wiki/Dream" },
     { title: "University of Iowa: Sleep and EEG", url: "https://pressbooks.uiowa.edu/inb/chapter/sleep-and-eeg/" },
   ],
 });

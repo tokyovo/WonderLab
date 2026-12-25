@@ -71,8 +71,9 @@ export const timeNearBlackHoles = defineWonder({
   badge: t("Time Traveller", "Nhà du hành thời gian"),
   together: t("Sing the same song together. One of you sings at half speed, like a clock near a black hole. Where is the other one when you finish the first line?", "Cùng hát một bài. Một người hát chậm bằng một nửa, như đồng hồ gần hố đen. Khi người đó hát xong câu đầu, người kia đã hát đến đâu?"),
   sources: [
-    { title: "OpenStax Astronomy: Black Holes", url: "https://openstax.org/books/astronomy-2e/pages/24-5-black-holes" },
-    { title: "OpenStax Astronomy: Time in General Relativity", url: "https://openstax.org/books/astronomy-2e/pages/24-4-time-in-general-relativity" },
+    { title: "NASA: Black Holes", url: "https://imagine.gsfc.nasa.gov/science/objects/black_holes1.html" },
+    { title: "Wikipedia: Black hole", url: "https://en.wikipedia.org/wiki/Black_hole" },
+    { title: "Ohio State University: GPS and Relativity", url: "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html" },
     { title: "NIST: Atomic Clocks Reveal Einstein's Relativity at a Personal Scale", url: "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale" },
     { title: "Wikipedia: Gravitational time dilation", url: "https://en.wikipedia.org/wiki/Gravitational_time_dilation" },
     { title: "Wikipedia: Schwarzschild radius", url: "https://en.wikipedia.org/wiki/Schwarzschild_radius" },

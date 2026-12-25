@@ -2,19 +2,21 @@
 import { StatusBar } from "expo-status-bar";
 import { useIsFocused } from "expo-router";
 import { useState, type ComponentRef, type ReactNode, type Ref } from "react";
-import { Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from "react-native";
+import { Animated, Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Svg, { Defs, LinearGradient, Path, Rect, Stop } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
 import { GRID_GAP } from "./grid.ts";
 import { Icon, type IconName } from "./icon.tsx";
+import { useGive } from "./motion.tsx";
 import { SPACE } from "./theme.ts";
 import { Title, Txt, styles as shared } from "./ui.tsx";
 import { useTextScale } from "./use-grid.ts";
 
 // Parts of the window: "tall" where the picture is the invitation, "low" where
-// words follow it.
-const HEADER = { tall: { wide: 0.88, high: 0.46 }, low: { wide: 0.75, high: 0.4 } } as const;
+// words follow it, and "slim" where those words are many. "none" is for a window with
+// no room for one, and keeps only the controls.
+const HEADER = { tall: { wide: 0.88, high: 0.46 }, low: { wide: 0.7, high: 0.36 }, slim: { wide: 0.5, high: 0.25 }, none: { wide: 0, high: 0 } } as const;
 const HILL = 44;
 // The phone's clock and battery are white over a picture, so it is dark there.
 const SHADE_FADE = 28;
@@ -22,7 +24,7 @@ const SHADE_FADE = 28;
 // A screen whose picture runs to the edges and ends in the paper hill. The hill
 // is the app's signature and belongs nowhere else. `controls` sit on the
 // picture, so each needs a surface of its own, as RoundButton has.
-export function PictureScreen({ testID, art, size, controls, children, scroll }: {
+export function PictureScreen({ testID, art, size, controls, children, scroll, onHeader }: {
   testID: string;
   // Anything that fills its box, such as Art.
   art: ReactNode;
@@ -30,6 +32,8 @@ export function PictureScreen({ testID, art, size, controls, children, scroll }:
   controls: ReactNode;
   children: ReactNode;
   scroll?: Ref<ComponentRef<typeof ScrollView>>;
+  // How tall the picture is, for scrolling to something under it.
+  onHeader?: (height: number) => void;
 }) {
   const { theme } = useApp();
   const { palette } = theme;
@@ -39,9 +43,10 @@ export function PictureScreen({ testID, art, size, controls, children, scroll }:
   const [header, setHeader] = useState(0);
   const [past, setPast] = useState(false);
   const { wide, high } = HEADER[size];
+  const bare = size === "none";
   return (
     <View style={{ flex: 1, backgroundColor: palette.paper }}>
-      {focused ? <StatusBar style={past ? "dark" : "light"} /> : null}
+      {focused ? <StatusBar style={past || bare ? "dark" : "light"} /> : null}
       <ScrollView
         ref={scroll}
         testID={testID}
@@ -50,17 +55,22 @@ export function PictureScreen({ testID, art, size, controls, children, scroll }:
         onScroll={({ nativeEvent }) => setPast(header > 0 && nativeEvent.contentOffset.y > header - HILL - insets.top)}
       >
         <View
-          style={{ minHeight: Math.round(Math.min(width * wide, height * high)) + insets.top, paddingBottom: HILL }}
-          onLayout={({ nativeEvent }) => setHeader(nativeEvent.layout.height)}
+          style={{ minHeight: Math.round(Math.min(width * wide, height * high)) + insets.top, paddingBottom: bare ? SPACE.sm : HILL }}
+          onLayout={({ nativeEvent }) => {
+            setHeader(nativeEvent.layout.height);
+            onHeader?.(nativeEvent.layout.height);
+          }}
         >
-          <View style={StyleSheet.absoluteFill}>{art}</View>
-          {insets.top > 0 ? <Shade height={insets.top} /> : null}
+          {bare ? null : <View style={StyleSheet.absoluteFill}>{art}</View>}
+          {insets.top > 0 && !bare ? <Shade height={insets.top} /> : null}
           <View style={[styles.controls, { paddingTop: insets.top + SPACE.md }]}>{controls}</View>
-          <View style={styles.hill}>
-            <Svg width="100%" height={HILL} viewBox="0 0 360 44" preserveAspectRatio="none">
-              <Path d="M0 26C70 2 130 4 190 18S310 40 360 12V44H0z" fill={palette.paper} />
-            </Svg>
-          </View>
+          {bare ? null : (
+            <View style={styles.hill}>
+              <Svg width="100%" height={HILL} viewBox="0 0 360 44" preserveAspectRatio="none">
+                <Path d="M0 26C70 2 130 4 190 18S310 40 360 12V44H0z" fill={palette.paper} />
+              </Svg>
+            </View>
+          )}
         </View>
         <View style={[shared.screen, { paddingTop: SPACE.xs }]}>{children}</View>
       </ScrollView>
@@ -120,17 +130,16 @@ export function PictureCard({ testID, art, title, note, mark, locked = false, wi
   children?: ReactNode;
 }) {
   const { theme } = useApp();
-  const [pressed, setPressed] = useState(false);
+  const give = useGive("card");
   const row = useTextScale() <= ROW_SCALE && width === undefined;
   return (
-    <View style={[theme.surface, styles.card, width === undefined ? null : { width }, { transform: [{ scale: pressed ? 0.98 : 1 }] }]}>
+    <Animated.View style={[theme.surface, styles.card, width === undefined ? null : { width }, give.style]}>
       <Pressable
         testID={testID}
         accessibilityRole="link"
         accessibilityLabel={accessibilityLabel}
         onPress={onPress}
-        onPressIn={() => setPressed(true)}
-        onPressOut={() => setPressed(false)}
+        {...give.handlers}
         style={[styles.face, row ? styles.row : null]}
       >
         <View style={row ? styles.rowArt : styles.tileArt}>
@@ -156,7 +165,7 @@ export function PictureCard({ testID, art, title, note, mark, locked = false, wi
         </View>
       </Pressable>
       {action ? <View style={{ borderTopWidth: theme.highContrast ? 2 : 1, borderColor: theme.palette.line }}>{action}</View> : null}
-    </View>
+    </Animated.View>
   );
 }
 

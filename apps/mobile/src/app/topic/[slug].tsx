@@ -13,28 +13,31 @@ import {
   type TopicSlug,
   type TryAtHome,
 } from "@wonderlab/shared";
-import { router, useLocalSearchParams } from "expo-router";
+import { useLocalSearchParams } from "expo-router";
 import { Stack } from "expo-router/stack";
-import { Fragment, useCallback, useEffect, useMemo, useRef, useState, type ComponentRef } from "react";
-import { Pressable, Share, View, type ScrollView } from "react-native";
+import { Fragment, useCallback, useEffect, useMemo, useState } from "react";
+import { Share, View } from "react-native";
 import { createTopicLookup, ourServer } from "../../api.ts";
 import { useAccess, useApp } from "../../app-provider.tsx";
 import { articlePause } from "../../article-pause.ts";
-import { ListenBar, useNarration } from "../../listen-bar.tsx";
-import { speakingIndex } from "../../narration.ts";
-import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.tsx";
+import { ReadingTools } from "../../controls.tsx";
 import { UI, fill } from "../../copy.ts";
 import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "../../grown-up-gate.tsx";
+import { useNarration } from "../../listen-bar.tsx";
 import { LockedWonder } from "../../locked.tsx";
-import { SectionTabs } from "../../page-parts.tsx";
+import { speakingIndex } from "../../narration.ts";
 import { PauseCard } from "../../pause-card.tsx";
-import { Body, Paragraph, Sources, type Middle } from "../../reader-parts.tsx";
+import { PictureCard } from "../../picture.tsx";
+import { AnswerRow, type AnswerMark } from "../../question.tsx";
+import { Body, Paragraph, Points, Sources, Word, type Middle } from "../../reader-parts.tsx";
+import { PlainScreen, ReadingScreen, useSections } from "../../reading-screen.tsx";
 import { fullPassport, isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { BigButton, Button, Card, Heading, Illustration, PlusBadge, Screen, Txt } from "../../ui.tsx";
+import { Art, BigButton, Button, Card, Heading, Mark, RoundButton, Screen, Title, Txt } from "../../ui.tsx";
+import { useTextScale } from "../../use-grid.ts";
 import { useLoad } from "../../use-load.ts";
 import { useOpened } from "../../use-opened.ts";
-import { openPlay, useIsOpen } from "../../wonder-card.tsx";
+import { openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
 
 const lookUp = createTopicLookup(ourServer);
@@ -50,9 +53,9 @@ export default function TopicScreen() {
 function NotFound() {
   const { locale } = useApp();
   return (
-    <Screen testID="screen-reader-not-found" edges={["bottom"]}>
+    <PlainScreen testID="screen-reader-not-found">
       <Txt>{UI[locale].notFound}</Txt>
-    </Screen>
+    </PlainScreen>
   );
 }
 
@@ -67,16 +70,16 @@ function RemoteTopic({ slug }: { slug: TopicSlug }) {
   switch (result.kind) {
     case "loading":
       return (
-        <Screen testID="screen-reader-loading" edges={["bottom"]}>
+        <PlainScreen testID="screen-reader-loading">
           <Txt tone="muted">{t.loading}</Txt>
-        </Screen>
+        </PlainScreen>
       );
     case "error":
       return (
-        <Screen testID="screen-reader-unreachable" edges={["bottom"]}>
+        <PlainScreen testID="screen-reader-unreachable">
           <Txt>{t.notInApp}</Txt>
           <Button testID="reader-retry" label={t.retry} onPress={() => setAttempt((count) => count + 1)} />
-        </Screen>
+        </PlainScreen>
       );
     case "ready":
       return result.value ? <TopicPage topic={result.value} /> : <NotFound />;
@@ -89,13 +92,8 @@ function RemoteTopic({ slug }: { slug: TopicSlug }) {
 
 function TopicPage({ topic }: { topic: Topic }) {
   const access = useAccess(topic.slug);
-  if (!useOpened()) return <Screen testID="screen-reader-opening" edges={["bottom"]}>{null}</Screen>;
-  if (access !== "locked") return <Reader topic={topic} />;
-  return (
-    <Screen testID="screen-reader-locked" edges={["bottom"]}>
-      <LockedTopic topic={topic} />
-    </Screen>
-  );
+  if (!useOpened()) return <Screen testID="screen-reader-opening">{null}</Screen>;
+  return access === "locked" ? <LockedTopic topic={topic} /> : <Reader topic={topic} />;
 }
 
 function LockedTopic({ topic }: { topic: Topic }) {
@@ -105,7 +103,8 @@ function LockedTopic({ topic }: { topic: Topic }) {
     <>
       <Stack.Screen options={{ title: variant.title }} />
       <LockedWonder
-        picture={<Illustration svg={topic.illustrationSvg} />}
+        testID="screen-reader-locked"
+        art={<Art svg={topic.illustrationSvg} />}
         title={variant.title}
         dek={variant.dek}
         question={variant.previewQuestion}
@@ -114,16 +113,11 @@ function LockedTopic({ topic }: { topic: Topic }) {
   );
 }
 
-type Section = "read" | "explore";
-
 function Reader({ topic }: { topic: Topic }) {
   const { state, dispatch, locale } = useApp();
   const { level, readingMode } = state.prefs;
   const [askedToShare, setAskedToShare] = useState(false);
-  const [comfortOpen, setComfortOpen] = useState(false);
-  const [section, setSection] = useState<Section>("read");
-  const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
-  const tabsTop = useRef(0);
+  const large = useTextScale() > 1.3;
   const t = UI[locale];
   const variant = topic.content[locale][level];
   const wonder = getWonder(topic.slug);
@@ -136,6 +130,7 @@ function Reader({ topic }: { topic: Topic }) {
     paragraphs,
     state.prefs.narrationRate,
   );
+  const { section, show, scroll, onHeader, tabs, visited } = useSections(narration.stop);
   const speaking = speakingIndex(narration.state);
   const pause = useMemo(() => articlePause(topic, level, wonder), [topic, level, wonder]);
   const middle: Middle | null =
@@ -147,88 +142,69 @@ function Reader({ topic }: { topic: Topic }) {
     dispatch({ type: "recordVisit", slug: topic.slug, level });
   }, [dispatch, topic.slug, level]);
 
-  // The voice's controls are on the reading tab, so it stops when that goes.
-  function show(next: Section) {
-    if (next === "explore") narration.stop();
-    setSection(next);
-  }
-
   // Words only: a wonderlab:// link does nothing on a phone without the app.
   function share() {
     void Share.share({ message: fill(t.shareText, { title: variant.title }) }).catch(() => undefined);
   }
 
   return (
-    <Screen testID="screen-reader" edges={["bottom"]} scroll={scroll}>
+    <ReadingScreen
+      testID="screen-reader"
+      headerID="reader-header"
+      scroll={scroll}
+      onHeader={onHeader}
+      art={<Art svg={topic.illustrationSvg} />}
+      title={variant.title}
+      dek={variant.dek}
+      controls={
+        <>
+          <RoundButton
+            testID="bookmark-toggle"
+            role="switch"
+            icon="star"
+            filled={saved}
+            label={saved ? t.savedLabel : t.save}
+            onPress={() => dispatch({ type: "toggleSaved", slug: topic.slug })}
+          />
+          <RoundButton
+            testID="share-button"
+            icon="share"
+            label={t.share}
+            onPress={() => (hasGrownUpPass() ? share() : setAskedToShare((asked) => !asked))}
+          />
+        </>
+      }
+      notice={
+        askedToShare ? (
+          <GrownUpCheck
+            onPass={() => {
+              giveGrownUpPass();
+              setAskedToShare(false);
+              share();
+            }}
+          />
+        ) : null
+      }
+      dock={
+        wonder && !askedToShare ? (
+          <BigButton
+            testID="reader-play"
+            role="link"
+            icon="play"
+            // One line at any text size, so the bar leaves room for the story.
+            label={large ? t.play : t.playThis}
+            accessibilityLabel={t.playThis}
+            onPress={() => openPlay(wonder.slug)}
+          />
+        ) : null
+      }
+    >
       <Stack.Screen options={{ title: variant.title }} />
-      <Illustration svg={topic.illustrationSvg} />
-      <View testID="reader-header" style={{ gap: SPACE.sm }}>
-        <Heading size={26}>{variant.title}</Heading>
-        <Txt size={18} tone="muted">
-          {variant.dek}
-        </Txt>
-      </View>
+      <ReadingTools narration={section === "read" ? narration : null} />
+      {tabs}
 
-      {wonder ? (
-        <BigButton
-          testID="reader-play"
-          role="link"
-          label={`${wonder.icon} ${t.playThis}`}
-          accessibilityLabel={t.playThis}
-          onPress={() => openPlay(wonder.slug)}
-        />
-      ) : null}
-
-      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
-        <Button
-          testID="bookmark-toggle"
-          role="switch"
-          label={saved ? t.savedLabel : t.save}
-          active={saved}
-          onPress={() => dispatch({ type: "toggleSaved", slug: topic.slug })}
-        />
-        <Button testID="share-button" label={t.share} onPress={() => (hasGrownUpPass() ? share() : setAskedToShare(true))} />
-        <Button
-          testID="comfort-toggle"
-          label={t.comfort}
-          active={comfortOpen}
-          role="switch"
-          onPress={() => setComfortOpen((open) => !open)}
-        />
-      </View>
-      {askedToShare ? (
-        <GrownUpCheck
-          onPass={() => {
-            giveGrownUpPass();
-            setAskedToShare(false);
-            share();
-          }}
-        />
-      ) : null}
-      {comfortOpen ? (
-        <Card>
-          <ComfortPanel />
-        </Card>
-      ) : null}
-
-      <View onLayout={(event) => (tabsTop.current = event.nativeEvent.layout.y)}>
-        <SectionTabs
-          value={section}
-          onChange={show}
-          tabs={[
-            { id: "read", label: t.sectionRead },
-            { id: "explore", label: t.sectionExplore },
-          ]}
-        />
-      </View>
-
-      {/* Both stay mounted, so an answer given on one is still there after a look at the other. */}
+      {/* Both stay mounted once seen, so an answer given on one is still there after a look at the other. */}
       <View style={{ gap: SPACE.lg, display: section === "read" ? "flex" : "none" }}>
-        <ReadingModeToggle />
-        <DepthSwitcher />
-
-        <ListenBar narration={narration} />
-
         {readingMode === "parallel" ? (
           <ParallelBody topic={topic} level={level} speaking={{ locale, index: speaking }} middle={middle} />
         ) : (
@@ -236,47 +212,42 @@ function Reader({ topic }: { topic: Topic }) {
         )}
 
         <Card testID="reader-takeaways">
-          <Heading size={18}>{t.takeaways}</Heading>
-          {variant.keyTakeaways.map((item) => (
-            <Txt key={item}>• {item}</Txt>
-          ))}
+          <Heading>{t.takeaways}</Heading>
+          <Points icon="check" items={variant.keyTakeaways} />
         </Card>
 
+        <Button testID="reader-explore" icon="next" label={t.sectionExplore} onPress={() => show("explore")} />
         {next ? (
           <Button
             testID="climb-next-level"
-            variant="primary"
+            icon="up"
             label={t.climb}
-            onPress={() => dispatch({ type: "setLevel", level: next })}
+            onPress={() => {
+              dispatch({ type: "setLevel", level: next });
+              scroll.current?.scrollTo({ y: 0, animated: false });
+            }}
           />
         ) : null}
-        <Button
-          testID="reader-explore"
-          label={`${t.sectionExplore} →`}
-          accessibilityLabel={t.sectionExplore}
-          onPress={() => {
-            show("explore");
-            scroll.current?.scrollTo({ y: tabsTop.current, animated: false });
-          }}
-        />
       </View>
 
-      <View style={{ gap: SPACE.lg, display: section === "explore" ? "flex" : "none" }}>
-        <Card testID="reader-did-you-know">
-          <Heading size={18}>{t.didYouKnow}</Heading>
-          <Txt>{variant.didYouKnow}</Txt>
-        </Card>
+      {visited ? (
+        <View style={{ gap: SPACE.lg, display: section === "explore" ? "flex" : "none" }}>
+          <Card testID="reader-did-you-know">
+            <Heading>{t.didYouKnow}</Heading>
+            <Txt>{variant.didYouKnow}</Txt>
+          </Card>
 
-        <Vocabulary topic={topic} />
-        <MythCard key={`myth:${locale}`} topic={topic} locale={locale} />
-        <LevelExtras topic={topic} locale={locale} level={level} />
-        <QuizCard key={`quiz:${locale}:${level}`} quiz={variant.quiz} />
+          <Vocabulary topic={topic} />
+          <MythCard key={`myth:${locale}`} topic={topic} locale={locale} />
+          <LevelExtras topic={topic} locale={locale} level={level} />
+          <QuizCard key={`quiz:${locale}:${level}`} quiz={variant.quiz} />
 
-        {wonder ? <Sources sources={wonder.sources} /> : null}
+          {wonder ? <Sources sources={wonder.sources} /> : null}
 
-        <Related topic={topic} onOpen={narration.stop} />
-      </View>
-    </Screen>
+          <Related topic={topic} onOpen={narration.stop} />
+        </View>
+      ) : null}
+    </ReadingScreen>
   );
 }
 
@@ -302,7 +273,7 @@ function ParallelBody({
   }));
   return (
     <View testID="reader-body-parallel" style={{ gap: SPACE.lg }}>
-      <Heading size={18}>{topic.content.vi[level].title}</Heading>
+      <Heading size={22}>{topic.content.vi[level].title}</Heading>
       {rows.map((row, index) => (
         <Fragment key={index}>
           {middle?.after === index ? middle.card : null}
@@ -336,7 +307,7 @@ function Vocabulary({ topic }: { topic: Topic }) {
   const open = topic.vocabulary.find((term) => term.id === peek);
   return (
     <Card testID="reader-vocab">
-      <Heading size={18}>{t.vocab}</Heading>
+      <Heading>{t.vocab}</Heading>
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
         {topic.vocabulary.map((term) => (
           <Button
@@ -356,26 +327,23 @@ function Vocabulary({ topic }: { topic: Topic }) {
           testID="vocab-peek"
           accessibilityLiveRegion="polite"
           style={{
-            gap: SPACE.sm,
+            gap: SPACE.md,
             padding: SPACE.md,
             borderRadius: RADIUS.sm,
-            borderWidth: theme.highContrast ? 2 : 1,
-            borderColor: theme.palette.brand,
+            borderWidth: theme.highContrast ? 2 : 0,
+            borderColor: theme.palette.line,
+            backgroundColor: theme.palette.well,
           }}
         >
-          <Txt bold>
-            {open.term.en} · {open.term.vi}
-          </Txt>
-          <Txt>{open.explanation[locale]}</Txt>
+          <Word term={open.term} meaning={open.explanation[locale]} />
           {isWordSaved(state.savedWords, { id: open.id, slug: topic.slug }) ? (
-            <View testID="vocab-saved">
-              <Txt tone="ok" bold>
-                ✓ {t.savedWord}
-              </Txt>
+            <View testID="vocab-saved" style={{ minHeight: MIN_TOUCH, justifyContent: "center" }}>
+              <Mark icon="check" label={t.savedWord} />
             </View>
           ) : (
             <Button
               testID="vocab-save"
+              icon="plus"
               label={t.saveWord}
               onPress={() =>
                 dispatch({
@@ -405,6 +373,7 @@ function MythCard({ topic, locale }: { topic: Topic; locale: Locale }) {
       </View>
       <Button
         testID="myth-flip"
+        icon="swap"
         label={side === "myth" ? t.flipMyth : t.flipBack}
         accessibilityLabel={`${side === "myth" ? t.myth : t.reality}. ${side === "myth" ? t.flipMyth : t.flipBack}`}
         onPress={() => setSide((current) => (current === "myth" ? "reality" : "myth"))}
@@ -433,14 +402,14 @@ function TryAtHomeCard({ locale, value }: { locale: Locale; value: TryAtHome }) 
   const t = UI[locale];
   return (
     <Card testID="reader-try-at-home">
-      <Txt size={13} tone="brand" bold>
-        {t.tryAtHome}
-      </Txt>
-      <Heading size={18}>{value.title}</Heading>
+      <View>
+        <Txt size={14} tone="accent" bold>
+          {t.tryAtHome}
+        </Txt>
+        <Heading>{value.title}</Heading>
+      </View>
       <Txt bold>{t.materials}</Txt>
-      {value.materials.map((item) => (
-        <Txt key={item}>• {item}</Txt>
-      ))}
+      <Points icon="check" items={value.materials} />
       <Txt bold>{t.steps}</Txt>
       {value.steps.map((step, index) => (
         <Txt key={step}>
@@ -454,10 +423,8 @@ function TryAtHomeCard({ locale, value }: { locale: Locale; value: TryAtHome }) 
 function OpenQuestions({ locale, questions }: { locale: Locale; questions: readonly string[] }) {
   return (
     <Card testID="reader-open-questions">
-      <Heading size={18}>{UI[locale].openQuestions}</Heading>
-      {questions.map((question) => (
-        <Txt key={question}>? {question}</Txt>
-      ))}
+      <Heading>{UI[locale].openQuestions}</Heading>
+      <Points icon="hint" items={questions} />
     </Card>
   );
 }
@@ -469,23 +436,29 @@ type QuizState =
   | { readonly step: "checked"; readonly choice: 0 | 1 | 2 };
 
 function QuizCard({ quiz }: { quiz: Quiz }) {
-  const { locale } = useApp();
+  const { locale, theme } = useApp();
   const [quizState, setQuizState] = useState<QuizState>({ step: "open" });
   const t = UI[locale];
   const choice = quizState.step === "open" ? null : quizState.choice;
+  const checked = quizState.step === "checked";
+  const markOf = (index: number): AnswerMark => {
+    if (!checked) return choice === index ? "chosen" : "open";
+    return index === quiz.correctIndex ? "right" : choice === index ? "wrong" : "passed";
+  };
   return (
     <Card testID="reader-quiz">
-      <Heading size={18}>{t.quiz}</Heading>
+      <Heading>{t.quiz}</Heading>
       <Txt bold>{quiz.question}</Txt>
       <View accessibilityRole="radiogroup" accessibilityLabel={quiz.question} style={{ gap: SPACE.sm }}>
         {quiz.choices.map((label, index) => (
-          <Button
+          <AnswerRow
             key={label}
             testID={`quiz-option-${index}`}
-            role="radio"
             label={label}
-            active={choice === index}
-            disabled={quizState.step === "checked"}
+            mark={markOf(index)}
+            checked={choice === index}
+            disabled={checked}
+            world={{ deep: theme.palette.brand, soft: theme.palette.well }}
             onPress={() => setQuizState({ step: "picked", choice: index as 0 | 1 | 2 })}
           />
         ))}
@@ -500,9 +473,9 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
       ) : null}
       {quizState.step === "checked" ? (
         <View testID="quiz-result" accessibilityLiveRegion="polite" style={{ gap: SPACE.xs }}>
-          <Txt bold tone={quizState.choice === quiz.correctIndex ? "ok" : "bad"}>
+          <Title size={18} tone={quizState.choice === quiz.correctIndex ? "ok" : "ink"}>
             {quizState.choice === quiz.correctIndex ? t.correct : t.incorrect}
-          </Txt>
+          </Title>
           <Txt>{quiz.explanation}</Txt>
         </View>
       ) : null}
@@ -510,7 +483,7 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
   );
 }
 
-// "Keep Exploring": three next reads, unexplored same-category first (see
+// "Keep exploring": three next reads, unexplored same-category first (see
 // getRelatedTopics). Narration is stopped before the push so speech never
 // carries over to the next topic, even if focus events arrive late.
 function Related({
@@ -520,15 +493,15 @@ function Related({
   topic: Topic;
   onOpen: () => void;
 }) {
-  const { state, locale, theme } = useApp();
+  const { state, locale } = useApp();
   const isOpen = useIsOpen();
   const t = UI[locale];
   const { explored } = fullPassport(state);
   const related = getRelatedTopics(topic.slug, TOPICS, explored);
   if (related.length === 0) return null;
   return (
-    <View testID="related-wonders-section" style={{ gap: SPACE.sm }}>
-      <Heading size={20}>{t.keepExploring}</Heading>
+    <View testID="related-wonders-section" style={{ gap: SPACE.md }}>
+      <Heading size={22}>{t.keepExploring}</Heading>
       {related.map((item) => {
         const copy = item.content[locale][state.prefs.level];
         const seen = explored.includes(item.slug);
@@ -536,41 +509,21 @@ function Related({
         const category = CATEGORY_LABELS[locale][item.category];
         const marks = [...(locked ? [t.plusBadge] : []), ...(seen ? [t.explored] : [])];
         return (
-          <Pressable
+          <PictureCard
             key={item.slug}
             testID={`related-wonder-card-${item.slug}`}
-            accessibilityRole="link"
+            art={<Art svg={item.illustrationSvg} />}
+            title={copy.title}
+            note={category}
+            locked={locked}
             accessibilityLabel={[copy.title, category, ...marks].join(", ")}
             onPress={() => {
               onOpen();
-              router.push({ pathname: "/topic/[slug]", params: { slug: item.slug } });
+              openArticle(item.slug);
             }}
-            style={({ pressed }) => ({ opacity: pressed ? 0.85 : 1, minHeight: MIN_TOUCH })}
           >
-            <Card
-              style={{
-                flexDirection: "row",
-                flexWrap: "wrap",
-                alignItems: "center",
-                gap: SPACE.md,
-                minHeight: MIN_TOUCH,
-              }}
-            >
-              <View style={{ width: theme.size(104), maxWidth: "100%" }}>
-                <Illustration svg={item.illustrationSvg} />
-              </View>
-              <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: theme.size(160), gap: SPACE.xs }}>
-                <Txt size={13} tone="muted" bold>
-                  {category}
-                  {seen ? `  ·  ✓ ${t.explored}` : ""}
-                </Txt>
-                <Txt size={18} bold>
-                  {copy.title}
-                </Txt>
-                {locked ? <PlusBadge testID={`related-wonder-plus-${item.slug}`} /> : null}
-              </View>
-            </Card>
-          </Pressable>
+            {seen ? <Mark icon="check" label={t.explored} /> : null}
+          </PictureCard>
         );
       })}
     </View>
