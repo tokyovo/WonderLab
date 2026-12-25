@@ -1,0 +1,187 @@
+{
+  "slug": "how-solar-panels-work",
+  "category": "science",
+  "color": "sky",
+  "icon": "🔆",
+  "title": {
+    "en": "How do solar panels work?",
+    "vi": "Pin mặt trời hoạt động ra sao?"
+  },
+  "hook": {
+    "en": "They love sunshine, but they do not like getting hot.",
+    "vi": "Chúng rất thích nắng, nhưng lại không thích bị nóng."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Rows of dark solar panels float on a blue-green lake, seen from above",
+      "vi": "Những dãy pin mặt trời sẫm màu nổi trên mặt hồ xanh ngọc, nhìn từ trên cao"
+    },
+    "credit": "Paulswagerman",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sand_extraction_and_Floating_Solar_Panel_Array,_Uivermeertjes,_Deest,_NL.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Two days have the same bright sunshine. On which day do solar panels make more electricity?",
+      "vi": "Hai ngày có nắng chói chang như nhau. Ngày nào pin mặt trời tạo ra nhiều điện hơn?"
+    },
+    "choices": [
+      {
+        "en": "The hot day",
+        "vi": "Ngày nóng"
+      },
+      {
+        "en": "The cold day",
+        "vi": "Ngày lạnh"
+      },
+      {
+        "en": "Exactly the same",
+        "vi": "Bằng nhau"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Panels use light, not heat. When they get hot, they work a little less well.",
+      "vi": "Pin dùng ánh sáng, không dùng nhiệt. Khi bị nóng, nó hoạt động kém đi một chút."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A solar panel turns sunlight into electricity. It has no fire, no smoke and no moving parts. It just lies there in the light!\n\nLight is made of tiny packets of energy. When they hit the dark panel, they knock tiny bits called electrons loose. The electrons run along wires, and that is electricity.\n\nYou might think that hot days are best. But panels want light, not heat! With the same sunshine, a cool panel works better than a hot one.\n\nAt night they rest.",
+      "explorer": "The dark squares on a solar panel are slices of silicon, a material that is also used for computer chips. Each slice has two layers that are slightly different. Where they meet, there is a kind of one-way slope for electrons.\n\nSunlight arrives as tiny packets called photons. When a photon hits the silicon, it can knock an electron free. The slope pushes the electron to one side. Billions upon billions of them do this, and they flow through a wire to a lamp and back again. That flow is electricity.\n\nPanels care about light, not warmth. As silicon heats up, the push behind the electrons gets weaker. So on two equally bright days, the colder one gives more power. A gentle wind helps too!\n\nClouds reduce the power, but some light still gets through. At night, homes use batteries or other power stations.",
+      "adult": "It seems obvious that solar panels should be happiest in the hottest place on Earth. In fact they work with light, and heat gets in the way. As a solar cell warms up, its voltage falls, and with it the power. A clear, cold day with a breeze suits it nicely. Hot deserts still do well, simply because they have so much sun.\n\nA test house near Washington, D.C. shows what this means for a whole year. The American standards institute NIST built it as a normal family home with panels on the roof. The first winter was harsh, and snow covered the panels on 38 days. Even so, the house finished the year having made more energy than it used. Good insulation did a large part of the work.\n\nInside a panel, light knocks electrons loose in thin slices of silicon, and a built-in electric field sends them in one direction. Nothing moves that you can see, and no fuel is burned.\n\nNot all sunlight can be used. Some of it is reflected, some passes straight through, and some only warms the panel. Good panels today turn about a fifth to a quarter of the light into electricity. The rest is not a fault that better factories can fix completely. Part of it is a limit set by nature.",
+      "deep_dive": "In 1839 Edmond Becquerel, then 19 years old, was experimenting in his father's laboratory in France. He noticed that light falling on certain materials in a liquid produced a small electric current. It took until 1954 for researchers at Bell Laboratories in the United States to show a silicon cell good enough to be practical.\n\nEarly cells were too expensive for homes, but space was different. In March 1958 the tiny satellite Vanguard 1 went into orbit with six solar cells. Its battery transmitter soon died, while the solar one kept sending until 1964. The satellite is silent now, but it is still circling, the oldest human-made object in orbit.\n\nWhy can a cell not use all the light? Silicon has a gap between the energy an electron normally has and the energy it needs to move freely. Photons of infrared light often have too little energy to lift it across, so they are lost. Blue photons have more than enough, and the extra turns into heat. When you add up these losses, a cell with a single layer can never convert more than about a third of sunlight, however well it is made.\n\nOne way around this is to stack different materials. The top layer catches the blue end, and the layers below take what passes through. With concentrated light, cells of this kind have reached more than 45 percent in the laboratory. They are costly, so they are used mainly where every gram counts, as on spacecraft.\n\nHeat hurts because of the same gap. In warm silicon, more electrons and holes meet and cancel out before they reach the wires, and the voltage drops. Some of them even give back light when they meet. That is exactly what an LED does on purpose, so a solar cell and an LED are close relatives running in opposite directions."
+    },
+    "vi": {
+      "kids": "Tấm pin mặt trời biến ánh nắng thành điện. Nó không có lửa, không có khói, cũng chẳng có gì chuyển động. Nó chỉ nằm yên dưới nắng thôi!\n\nÁnh sáng gồm những gói năng lượng tí hon. Khi đập vào tấm pin sẫm màu, chúng làm bật ra những hạt nhỏ xíu gọi là electron. Electron chạy theo dây dẫn, và đó chính là điện.\n\nBạn có nghĩ trời nóng là tốt nhất không? Pin cần ánh sáng chứ không cần nóng! Nắng như nhau thì tấm pin mát hoạt động tốt hơn tấm pin nóng.\n\nBan đêm thì chúng nghỉ.",
+      "explorer": "Những ô sẫm màu trên tấm pin mặt trời là các lát silicon, vật liệu cũng dùng để làm chip máy tính. Mỗi lát có hai lớp hơi khác nhau. Chỗ hai lớp gặp nhau giống như một con dốc một chiều dành cho electron.\n\nÁnh nắng đến dưới dạng những gói tí hon gọi là photon. Khi một photon đập vào silicon, nó có thể làm một electron bật ra. Con dốc đẩy electron về một phía. Hàng tỉ tỉ electron cùng làm thế, rồi chạy qua dây dẫn đến bóng đèn và quay trở về. Dòng chảy ấy là dòng điện.\n\nPin quan tâm đến ánh sáng, không phải hơi ấm. Khi silicon nóng lên, sức đẩy electron yếu đi. Vì vậy, nếu hai ngày sáng như nhau thì ngày lạnh cho nhiều điện hơn. Có chút gió mát cũng tốt!\n\nMây làm lượng điện giảm, nhưng vẫn có ánh sáng lọt qua. Ban đêm, nhà cửa dùng điện từ ắc quy hoặc từ các nhà máy khác.",
+      "adult": "Ai cũng dễ nghĩ pin mặt trời thích nhất là nơi nóng nhất Trái Đất. Thật ra nó làm việc với ánh sáng, còn sức nóng chỉ gây cản trở. Khi tế bào quang điện ấm lên, điện áp của nó giảm, kéo theo công suất giảm. Một ngày lạnh, trời trong, có gió nhẹ mới là lý tưởng. Sa mạc nóng vẫn cho nhiều điện, đơn giản vì ở đó quá nhiều nắng.\n\nMột ngôi nhà thử nghiệm gần thủ đô Washington của Mỹ cho thấy điều đó trong cả một năm. Viện tiêu chuẩn NIST xây nó như nhà ở bình thường của một gia đình, có pin trên mái. Mùa đông đầu tiên rất khắc nghiệt, tuyết phủ kín các tấm pin trong 38 ngày. Vậy mà hết năm, ngôi nhà vẫn tạo ra nhiều năng lượng hơn mức nó dùng. Một phần lớn công lao thuộc về lớp cách nhiệt tốt.\n\nBên trong tấm pin, ánh sáng làm electron bật ra khỏi những lát silicon mỏng, và một điện trường có sẵn đẩy chúng đi theo một chiều. Không có gì chuyển động mà mắt thấy được, cũng không đốt nhiên liệu nào.\n\nKhông phải ánh nắng nào cũng dùng được. Một phần bị phản xạ, một phần đi xuyên qua, một phần chỉ làm tấm pin nóng lên. Những tấm pin tốt ngày nay biến được khoảng một phần năm đến một phần tư ánh sáng thành điện. Phần còn lại không phải lỗi mà nhà máy nào cũng khắc phục hết được. Một phần là giới hạn do tự nhiên đặt ra.",
+      "deep_dive": "Năm 1839, Edmond Becquerel, khi ấy 19 tuổi, đang làm thí nghiệm trong phòng nghiên cứu của cha mình ở Pháp. Anh nhận thấy khi ánh sáng chiếu vào một số vật liệu đặt trong chất lỏng, một dòng điện nhỏ xuất hiện. Phải đến năm 1954, các nhà nghiên cứu ở Phòng thí nghiệm Bell của Mỹ mới trình diễn được pin silicon đủ tốt để dùng trong thực tế.\n\nNhững tấm pin đầu tiên quá đắt với các gia đình, nhưng ngoài vũ trụ thì khác. Tháng 3 năm 1958, vệ tinh nhỏ xíu Vanguard 1 bay vào quỹ đạo cùng sáu tế bào quang điện. Máy phát chạy bằng pin thường sớm tắt, còn máy phát chạy bằng năng lượng mặt trời vẫn gửi tín hiệu đến năm 1964. Nay vệ tinh đã im tiếng nhưng vẫn đang bay vòng quanh, là vật thể nhân tạo lâu đời nhất còn trên quỹ đạo.\n\nVì sao pin không dùng được hết ánh sáng? Trong silicon có một khoảng cách giữa năng lượng bình thường của electron và năng lượng nó cần để đi lại tự do. Photon hồng ngoại thường không đủ sức đẩy electron vượt qua, nên bị bỏ phí. Photon xanh thì thừa sức, và phần thừa biến thành nhiệt. Cộng những mất mát này lại, một tấm pin chỉ có một lớp không bao giờ chuyển đổi được quá khoảng một phần ba ánh nắng, dù chế tạo khéo đến đâu.\n\nMột cách vượt qua là xếp chồng nhiều vật liệu khác nhau. Lớp trên bắt phần ánh sáng xanh, các lớp dưới đón phần lọt qua. Khi dùng ánh sáng được hội tụ, loại pin này đã đạt hơn 45 phần trăm trong phòng thí nghiệm. Chúng rất đắt, nên chủ yếu dùng ở những nơi phải tính từng gam, như trên tàu vũ trụ.\n\nNhiệt gây hại cũng vì khoảng cách năng lượng ấy. Trong silicon ấm, nhiều electron và lỗ trống gặp nhau rồi triệt tiêu trước khi kịp đến dây dẫn, khiến điện áp giảm. Có cặp khi gặp nhau còn phát lại ánh sáng. Đó chính là điều mà đèn LED cố ý làm, nên pin mặt trời và đèn LED là họ hàng gần, chỉ chạy theo hai chiều ngược nhau."
+    }
+  },
+  "didYouKnow": {
+    "en": "The satellite Vanguard 1 went up in 1958 with six solar cells. It is silent now, but it still circles Earth.",
+    "vi": "Vệ tinh Vanguard 1 bay lên năm 1958 với sáu tế bào quang điện. Nay nó đã im tiếng nhưng vẫn bay quanh Trái Đất."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "silicon",
+        "vi": "silicon"
+      },
+      "meaning": {
+        "en": "A material made from sand, used in solar panels and computer chips.",
+        "vi": "Vật liệu làm từ cát, dùng trong pin mặt trời và chip máy tính."
+      }
+    },
+    {
+      "term": {
+        "en": "photon",
+        "vi": "photon"
+      },
+      "meaning": {
+        "en": "A tiny packet of light energy.",
+        "vi": "Một gói năng lượng ánh sáng tí hon."
+      }
+    },
+    {
+      "term": {
+        "en": "electron",
+        "vi": "electron"
+      },
+      "meaning": {
+        "en": "A tiny particle that carries electric charge.",
+        "vi": "Hạt tí hon mang điện tích."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does light do when it hits a solar panel?",
+        "vi": "Ánh sáng làm gì khi chiếu vào tấm pin mặt trời?"
+      },
+      "choices": [
+        {
+          "en": "It boils the water inside it",
+          "vi": "Đun sôi nước bên trong tấm pin"
+        },
+        {
+          "en": "It spins a wheel",
+          "vi": "Làm quay bánh xe"
+        },
+        {
+          "en": "It knocks electrons loose",
+          "vi": "Làm các electron bật ra"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The loose electrons run along wires. That flow is electricity.",
+        "vi": "Các electron chạy theo dây dẫn. Dòng chảy ấy chính là điện."
+      }
+    },
+    {
+      "question": {
+        "en": "What is special about the satellite Vanguard 1?",
+        "vi": "Vệ tinh Vanguard 1 có gì đặc biệt?"
+      },
+      "choices": [
+        {
+          "en": "It carried solar cells in 1958",
+          "vi": "Nó mang pin mặt trời năm 1958"
+        },
+        {
+          "en": "It landed on the Sun back in 1958",
+          "vi": "Nó đáp xuống Mặt Trời năm 1958"
+        },
+        {
+          "en": "It is made of gold",
+          "vi": "Nó làm bằng vàng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It was the first satellite with solar power, and it is still in orbit.",
+        "vi": "Đó là vệ tinh đầu tiên dùng điện mặt trời, và nay vẫn còn trên quỹ đạo."
+      }
+    }
+  ],
+  "related": [
+    "how-leds-make-light",
+    "how-electricity-reaches-home",
+    "how-wind-turbines-work",
+    "how-plants-eat-sunlight"
+  ],
+  "sources": [
+    {
+      "title": "US Department of Energy: Solar Performance and Efficiency",
+      "url": "https://www.energy.gov/eere/solar/solar-performance-and-efficiency"
+    },
+    {
+      "title": "US Department of Energy: How Does Solar Work?",
+      "url": "https://www.energy.gov/eere/solar/how-does-solar-work"
+    },
+    {
+      "title": "Penn State University: Effect of temperature on solar modules",
+      "url": "https://courses.ems.psu.edu/ae868/node/878"
+    },
+    {
+      "title": "NIST: Test house ends year with energy to spare",
+      "url": "https://www.nist.gov/news-events/news/2014/07/nist-test-house-exceeds-goal-ends-year-energy-spare"
+    },
+    {
+      "title": "Wikipedia: Vanguard 1",
+      "url": "https://en.wikipedia.org/wiki/Vanguard_1"
+    },
+    {
+      "title": "Wikipedia: Solar cell",
+      "url": "https://en.wikipedia.org/wiki/Solar_cell"
+    },
+    {
+      "title": "Wikipedia: Shockley-Queisser limit",
+      "url": "https://en.wikipedia.org/wiki/Shockley%E2%80%93Queisser_limit"
+    }
+  ]
+}
