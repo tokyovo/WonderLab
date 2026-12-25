@@ -1,0 +1,179 @@
+{
+  "slug": "why-flames-point-up",
+  "category": "science",
+  "color": "night",
+  "icon": "🕯️",
+  "title": {
+    "en": "Why do flames point up?",
+    "vi": "Vì sao ngọn lửa hướng lên trên?"
+  },
+  "hook": {
+    "en": "On a space station, a candle flame has no point at all. What shape is it?",
+    "vi": "Trên trạm vũ trụ, ngọn nến cháy chẳng có đầu nhọn. Vậy nó có hình gì?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two candle flames. On Earth, left, it is tall, yellow and pointed. In weightlessness, right, it is a small blue dome",
+      "vi": "Hai ngọn lửa nến. Bên trái là trên Trái Đất: cao, vàng và nhọn. Bên phải là khi không trọng lượng: vòm nhỏ màu xanh"
+    },
+    "credit": "NASA Glenn Research Center",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/GRC-1998-C-00485"
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists had a candle lit on a space station, where everything floats. What did the flame look like?",
+      "vi": "Các nhà khoa học cho thắp nến trên trạm vũ trụ, nơi mọi thứ đều lơ lửng. Ngọn lửa trông thế nào?"
+    },
+    "choices": [
+      {
+        "en": "Small, round and blue",
+        "vi": "Nhỏ, tròn và xanh"
+      },
+      {
+        "en": "Tall, thin and red",
+        "vi": "Cao, mảnh và đỏ"
+      },
+      {
+        "en": "Pointing down, not up",
+        "vi": "Chĩa xuống dưới"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Up there, hot air does not rise. Nothing pulls the flame into a point, so it stays round. It makes less soot too, so it looks blue.",
+      "vi": "Ở đó, không khí nóng không bay lên. Không có gì kéo ngọn lửa thành đầu nhọn nên nó tròn. Nó cũng ít muội than hơn nên có màu xanh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A candle flame is tall and pointed, like a teardrop. Why?\n\nA flame makes the air around it hot. Hot air is lighter than cool air, so it floats up. Cool air slides in below. This moving air pulls the flame into a point.\n\nOn a space station, things float, and hot air does not rise. So what happens to the flame? It turns into a small blue dome, almost like a ball!\n\nCandles are hot and can start fires. Only grown-ups should light them.",
+      "explorer": "Tilt a photo of a candle, and the flame tilts too. Tilt a real candle, and its flame still points up. How does it know which way is up?\n\nThe answer is moving air. A flame heats the air around it. Hot air spreads out and becomes lighter than the cool air nearby, so it rises. Cooler air flows in from below to fill the gap. This steady stream stretches the flame into a teardrop. It also carries hot, glowing bits of soot to the tip, and they shine yellow.\n\nNow take away \"up\". On a space station everything floats, and warm air does not rise. Astronauts have lit candles there inside special safe boxes. After a few seconds the flames lost their yellow light. They became small blue domes, about as wide as a thumbnail.",
+      "adult": "A flame has no weight that you would notice, and yet gravity gives it its shape.\n\nBurning gas is hot, and hot gas is thinner than the air around it. Gravity pulls harder on each scoop of the cool, dense air, so that air sinks and pushes the hot gas upward. The movement is called convection. It feeds the flame with fresh oxygen from below and draws it out into a point. Along the way, tiny specks of soot are swept upward, where they glow yellow.\n\nIn orbit, a spacecraft and everything in it are falling around Earth together. Nothing is pressed downward, so hot air has no reason to rise. In the 1990s, candles were lit on the Space Shuttle and on the Russian space station Mir. The flames began bright and round. Soon most turned into dim blue domes about 1.5 centimeters across.\n\nWithout a breeze of its own, such a flame has to wait for oxygen to drift in by itself. On the Shuttle, the candles sat in a box that let in little air, and they usually died in less than a minute. On Mir, a more open box was used, and one candle went on for over 45 minutes.\n\nThis matters for more than curiosity. Fire safety rules learned on Earth do not always work in a spacecraft, where nobody can simply run outside.",
+      "deep_dive": "Two kinds of motion can bring oxygen to a flame. One is convection, in which whole streams of gas flow. The other is diffusion, in which molecules wander about at random and slowly mix. On Earth, convection does most of the carrying above a candle. In orbit, diffusion has to do nearly everything.\n\nThat single change alters the flame's size, color and temperature. The hot zone becomes wide and blurry. Less soot forms and glows, so the light that remains is mostly blue. In experiments led by NASA scientists, candles on the Space Shuttle went from yellow to blue within about 10 seconds. The flames were not perfect balls. The wax below cooled them, so they looked more like domes. Shortly before going out, many of them began to pulse, about once per second.\n\nAfter one flame died on Mir, the crew switched on the lights and saw a round white cloud where it had been. It was two to three times as wide as the flame.\n\nOrbit also revealed something no one had planned to look for. A team led by Forman Williams of the University of California, San Diego, was burning drops of a liquid fuel called heptane. The visible flames went out, but the sensors showed that the drops were still burning. These \"cool flames\" could not be seen by eye. They ran at roughly 200 to 540 °C, while the ordinary flames had reached 1,200 °C or more. On Earth they last only a moment around a drop, because rising air sweeps the gases away too soon. Understanding them could help engineers design cleaner engines.\n\nOne question is still open: how do things burn in weak gravity, neither Earth's nor zero? Some materials may even burn more easily there. NASA plans a test on the Moon, before people stay there for long periods."
+    },
+    "vi": {
+      "kids": "Ngọn lửa nến cao và nhọn, trông như giọt nước. Vì sao thế nhỉ?\n\nNgọn lửa làm không khí quanh nó nóng lên. Không khí nóng nhẹ hơn không khí mát nên bay lên. Không khí mát lùa vào từ bên dưới. Dòng không khí ấy kéo ngọn lửa thành đầu nhọn.\n\nTrên trạm vũ trụ, mọi thứ lơ lửng và không khí nóng không bay lên. Vậy ngọn lửa ra sao? Nó biến thành một cái vòm nhỏ màu xanh, gần giống quả bóng!\n\nNến rất nóng và có thể gây cháy. Chỉ người lớn mới được thắp nến nhé.",
+      "explorer": "Nghiêng một tấm ảnh chụp cây nến thì ngọn lửa trong ảnh cũng nghiêng theo. Nhưng nếu nghiêng cây nến thật, ngọn lửa vẫn chỉ lên trên. Làm sao nó biết đâu là phía trên?\n\nCâu trả lời là nhờ không khí chuyển động. Ngọn lửa làm nóng không khí xung quanh. Không khí nóng nở ra, nhẹ hơn không khí mát bên cạnh nên bay lên. Không khí mát từ dưới tràn vào thế chỗ. Dòng khí đều đều ấy kéo ngọn lửa dài ra thành hình giọt nước. Nó còn cuốn những hạt muội than nóng sáng lên phía đầu ngọn lửa, tỏa ánh vàng.\n\nGiờ hãy thử bỏ \"phía trên\" đi. Trên trạm vũ trụ, mọi thứ đều lơ lửng, không khí ấm cũng không bay lên. Các phi hành gia từng thắp nến ở đó, trong những chiếc hộp an toàn đặc biệt. Sau vài giây, ngọn lửa mất ánh vàng. Nó trở thành một cái vòm xanh nhỏ, chỉ rộng cỡ móng tay cái.",
+      "adult": "Ngọn lửa nhẹ đến mức ta chẳng cảm thấy gì, vậy mà chính trọng lực lại tạo nên hình dáng của nó.\n\nKhí đang cháy rất nóng, mà khí nóng thì loãng hơn không khí xung quanh. Trọng lực kéo phần không khí mát và đặc hơn xuống mạnh hơn, nên phần này chìm xuống và đẩy khí nóng lên cao. Chuyển động ấy gọi là đối lưu. Nó đưa oxygen mới từ bên dưới vào nuôi ngọn lửa và kéo ngọn lửa thành đầu nhọn. Dọc đường, các hạt muội than li ti bị cuốn lên và phát ra ánh sáng vàng.\n\nTrên quỹ đạo, con tàu và mọi thứ bên trong cùng nhau rơi vòng quanh Trái Đất. Không có gì bị ép xuống dưới, nên không khí nóng cũng chẳng có lý do để bay lên. Trong những năm 1990, người ta đã thắp nến trên tàu con thoi của Mỹ và trên trạm vũ trụ Hòa Bình (Mir) của Nga. Lúc đầu, ngọn lửa sáng và tròn. Chẳng mấy chốc, phần lớn biến thành cái vòm xanh mờ, rộng khoảng 1,5 cm.\n\nKhông có luồng gió do chính mình tạo ra, ngọn lửa ấy phải chờ oxygen tự trôi tới. Trên tàu con thoi, nến nằm trong chiếc hộp ít thông khí nên thường tắt sau chưa đầy một phút. Trên trạm Hòa Bình, người ta dùng hộp thoáng hơn, và có cây nến cháy được hơn 45 phút.\n\nChuyện này không chỉ để thỏa trí tò mò. Những quy tắc phòng cháy trên mặt đất không phải lúc nào cũng đúng trong tàu vũ trụ, nơi chẳng ai có thể chạy ra ngoài.",
+      "deep_dive": "Có hai kiểu chuyển động đưa oxygen đến ngọn lửa. Một là đối lưu, khi cả dòng khí cùng chảy. Hai là khuếch tán, khi từng phân tử chuyển động hỗn loạn và dần dần trộn vào nhau. Trên Trái Đất, đối lưu làm phần lớn việc vận chuyển phía trên cây nến. Trên quỹ đạo, khuếch tán phải gánh gần như tất cả.\n\nChỉ một thay đổi ấy đã làm khác đi kích thước, màu sắc và nhiệt độ của ngọn lửa. Vùng nóng rộng ra và mờ nhòe. Muội than sinh ra và phát sáng ít hơn, nên ánh sáng còn lại chủ yếu là màu xanh. Trong các thí nghiệm do các nhà khoa học NASA dẫn đầu, nến trên tàu con thoi chuyển từ vàng sang xanh trong khoảng 10 giây. Ngọn lửa cũng không tròn hoàn hảo. Lớp sáp bên dưới làm nó nguội bớt, nên nó giống cái vòm hơn. Ngay trước khi tắt, nhiều ngọn lửa bắt đầu phập phồng, khoảng mỗi giây một nhịp.\n\nCó lần trên trạm Hòa Bình, sau khi lửa tắt, phi hành đoàn bật đèn lên và thấy một đám mây trắng hình cầu ở đúng chỗ đó. Nó rộng gấp hai đến ba lần ngọn lửa.\n\nQuỹ đạo còn hé lộ một điều không ai định đi tìm. Một nhóm do Forman Williams ở Đại học California, San Diego, dẫn đầu đang đốt những giọt nhiên liệu lỏng tên là heptan. Ngọn lửa nhìn thấy được đã tắt, nhưng cảm biến cho biết giọt nhiên liệu vẫn đang cháy. Mắt thường không thấy được những \"ngọn lửa mát\" này. Chúng chỉ khoảng 200 đến 540 °C, trong khi ngọn lửa bình thường trước đó đạt từ 1.200 °C trở lên. Trên mặt đất, chúng chỉ tồn tại trong chốc lát quanh giọt nhiên liệu, vì dòng khí bay lên đã cuốn các chất khí đi quá sớm. Hiểu rõ chúng có thể giúp các kỹ sư chế tạo động cơ sạch hơn.\n\nVẫn còn một câu hỏi để ngỏ: ở nơi trọng lực yếu, không mạnh như Trái Đất mà cũng không bằng không, mọi thứ cháy ra sao? Một số vật liệu có khi còn dễ cháy hơn. NASA dự định làm thí nghiệm ngay trên Mặt Trăng, trước khi con người ở lại đó lâu dài."
+    }
+  },
+  "didYouKnow": {
+    "en": "One candle on the space station Mir kept burning for more than 45 minutes with its strange, round flame.",
+    "vi": "Trên trạm vũ trụ Hòa Bình (Mir), có cây nến đã cháy hơn 45 phút với ngọn lửa tròn kỳ lạ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "trọng lực"
+      },
+      "meaning": {
+        "en": "The pull that brings things down to the ground.",
+        "vi": "Lực hút kéo mọi vật rơi xuống đất."
+      }
+    },
+    {
+      "term": {
+        "en": "soot",
+        "vi": "muội than"
+      },
+      "meaning": {
+        "en": "Tiny black specks from burning. They glow yellow when very hot.",
+        "vi": "Hạt đen li ti sinh ra khi cháy. Lúc thật nóng, chúng phát sáng màu vàng."
+      }
+    },
+    {
+      "term": {
+        "en": "space station",
+        "vi": "trạm vũ trụ"
+      },
+      "meaning": {
+        "en": "A home and laboratory for people that flies around Earth.",
+        "vi": "Ngôi nhà kiêm phòng thí nghiệm cho người ở, bay quanh Trái Đất."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "On Earth, what pulls a flame into a point?",
+        "vi": "Trên Trái Đất, cái gì kéo ngọn lửa thành đầu nhọn?"
+      },
+      "choices": [
+        {
+          "en": "The wick",
+          "vi": "Sợi bấc"
+        },
+        {
+          "en": "Hot air moving up",
+          "vi": "Không khí nóng bay lên"
+        },
+        {
+          "en": "The light in the room",
+          "vi": "Ánh sáng trong phòng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Hot air is lighter than cool air, so it rises and stretches the flame.",
+        "vi": "Không khí nóng nhẹ hơn không khí mát nên bay lên và kéo dài ngọn lửa."
+      }
+    },
+    {
+      "question": {
+        "en": "How long did one candle burn on the space station Mir?",
+        "vi": "Có cây nến trên trạm vũ trụ Hòa Bình đã cháy được bao lâu?"
+      },
+      "choices": [
+        {
+          "en": "Three seconds",
+          "vi": "Ba giây"
+        },
+        {
+          "en": "A whole year",
+          "vi": "Cả một năm"
+        },
+        {
+          "en": "More than 45 minutes",
+          "vi": "Hơn 45 phút"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Oxygen drifted in slowly and kept the small flame alive for more than 45 minutes.",
+        "vi": "Oxygen từ từ trôi vào, giữ cho ngọn lửa nhỏ cháy được hơn 45 phút."
+      }
+    }
+  ],
+  "related": [
+    "how-fire-burns",
+    "how-candles-burn",
+    "living-on-the-space-station",
+    "what-is-gravity"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Candle flame, 1g vs microgravity",
+      "url": "https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/"
+    },
+    {
+      "title": "NASA: Why NASA is studying flames in space",
+      "url": "https://science.nasa.gov/?p=426601"
+    },
+    {
+      "title": "NASA Technical Reports Server: Candle Flames in Non-Buoyant Atmospheres",
+      "url": "https://ntrs.nasa.gov/api/citations/20000005087/downloads/20000005087.pdf"
+    },
+    {
+      "title": "NASA: Great Balls of Fire",
+      "url": "https://science.nasa.gov/svs/great-balls-of-fire-101/"
+    },
+    {
+      "title": "University of California San Diego: Cool-burning flames in space",
+      "url": "https://today.ucsd.edu/story/researchers_discover_cool_burning_flames_in_space_that_could_lead_to_better"
+    }
+  ]
+}
