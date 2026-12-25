@@ -1,0 +1,187 @@
+{
+  "slug": "why-you-get-carsick",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "🚗",
+  "title": {
+    "en": "Why you get carsick",
+    "vi": "Vì sao bạn bị say xe?"
+  },
+  "hook": {
+    "en": "Your ears and your eyes are having an argument, and your tummy pays for it.",
+    "vi": "Tai và mắt bạn cãi nhau, còn cái bụng thì lãnh đủ."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a car on a bumpy road. A child reading in the back looks green and unwell, and the driver is smiling",
+      "vi": "Hình vẽ một chiếc ô tô trên đường gập ghềnh. Em nhỏ đọc sách ở ghế sau xanh cả mặt, còn người lái xe thì mỉm cười"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 1964, scientists and a group of deaf men sailed through a storm. The scientists got very seasick. The deaf men played cards. Why did they feel fine?",
+      "vi": "Năm 1964, các nhà khoa học cùng một nhóm người khiếm thính đi tàu qua cơn bão. Các nhà khoa học say sóng, còn nhóm kia vẫn ngồi chơi bài. Vì sao họ không say?"
+    },
+    "choices": [
+      {
+        "en": "They could not hear the waves",
+        "vi": "Họ không nghe thấy tiếng sóng"
+      },
+      {
+        "en": "They had not eaten anything that day",
+        "vi": "Cả ngày hôm đó họ chưa ăn chút gì"
+      },
+      {
+        "en": "Their inner ears did not work",
+        "vi": "Tai trong của họ không hoạt động"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "An illness had damaged the balance part of the inner ear. Without its signals, there was nothing to argue with their eyes.",
+      "vi": "Một căn bệnh đã làm hỏng phần giữ thăng bằng của tai trong. Không có tín hiệu từ nó thì chẳng còn gì để cãi nhau với mắt."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You read a book in the car. Your eyes look at the page and say, \"We are sitting still.\" But parts deep in your ears feel every bump and turn. They say, \"We are moving!\"\n\nYour brain does not know whom to believe. Then your tummy feels bad.\n\nOnce, some deaf men sailed through a big storm. The balance part of their ears did not work. They did not get sick at all. They played cards!\n\nDo you feel sick in the car? Look out of the front window.",
+      "explorer": "Motion sickness can happen in cars, on ships, on planes and even in front of a video game. The usual explanation is that your senses disagree. In a car, the balance organs in your inner ears notice every turn and every time the driver brakes. If your eyes are on a book or a screen, they report that nothing is moving. Your brain expected the two to match, and they do not.\n\nThe balance organs really are the key. From 1958 to 1968, a group of deaf men helped American scientists to prepare for space travel. An illness in childhood had damaged the inner ears of nearly all of them. They were spun, tipped and tossed about, and they never got motion sick.\n\nDrivers seldom get carsick, because they know what the car will do next. Passengers can help themselves by looking far ahead, not down at a page. Children suffer more often than grown-ups, so many people grow out of it.",
+      "adult": "Why would a bend in the road upset your stomach? The leading idea is sensory conflict. The brain constantly predicts what the eyes, the inner ears and the muscles should report. In a car, with your eyes on a page, the inner ears signal speeding up, braking and turning while the eyes see a world that is standing still.\n\nThe best evidence for the role of the inner ear comes from eleven deaf men linked to Gallaudet College in Washington. All but one had lost their hearing through spinal meningitis, which had also damaged their balance organs. For ten years they took part in tests for the US Navy and NASA. In 1964, ten of them sailed through a violent Atlantic storm. The research staff became so seasick that experiments had to be cancelled. The volunteers played cards.\n\nControl matters too. In one experiment, people sat in pairs on a rotating device and had exactly the same ride, but only one of them steered it. The one in control felt better. Drivers, too, are rarely carsick.\n\nWhat helps? Look at the road ahead or the horizon, and leave the book for later. Age makes a difference too. In a large survey of children, motion sickness was almost unknown in the first year of life and most common between the ages of 4 and 13. For most people it is unpleasant and harmless. Anyone who suffers a lot can ask a doctor.",
+      "deep_dive": "The conflict idea explains a great deal, but it leaves a big question: why should confused senses make anybody feel sick? In 1977, the psychologist Michel Treisman suggested that it is a false alarm. Some poisons disturb vision and balance. If an animal's senses suddenly stop agreeing, it might have eaten something dangerous, and emptying the stomach could save its life. On this view, a winding road happens to trigger an ancient defense. It is a clever story, but hard to test, and other researchers have proposed different evolutionary explanations.\n\nA more basic objection comes from Thomas Stoffregen of the University of Minnesota. Our senses hardly ever agree perfectly, he says, and most of the time we feel fine. He thinks that the real cause is losing stable control of the body. In his experiments, people stood in a room whose walls moved slightly. With their feet 5 centimeters apart, about 60 percent felt sick. With their feet 30 centimeters apart, only about 20 percent did. By watching how people swayed, he could also often predict who would feel ill before they did. Supporters of the conflict theory reply that unusual swaying may itself be a result of conflicting signals.\n\nSpace provides another test. Without weight, the crystals in the inner ear no longer press down, although the eyes still see a floor and a ceiling. Around 60 percent of Space Shuttle astronauts felt sick on their first flight.\n\nGenes also play a part, and so does habit. What no theory can do yet is predict reliably who will get sick, and when. That is becoming a practical problem. In a self-driving car, everyone is a passenger."
+    },
+    "vi": {
+      "kids": "Bạn đọc sách trên ô tô. Mắt nhìn trang giấy và bảo: \"Mình đang ngồi yên mà\". Nhưng có những bộ phận nằm sâu trong tai cảm nhận được từng cú xóc, từng khúc cua. Chúng bảo: \"Mình đang di chuyển đấy!\"\n\nNão không biết phải tin ai. Thế là bụng bạn nôn nao.\n\nNgày xưa có mấy chú khiếm thính đi tàu qua một cơn bão lớn. Bộ phận giữ thăng bằng trong tai các chú không hoạt động. Các chú chẳng say sóng chút nào. Các chú còn ngồi chơi bài!\n\nBạn bị say xe à? Hãy nhìn ra cửa kính phía trước nhé.",
+      "explorer": "Bạn có thể bị say khi đi ô tô, đi tàu, đi máy bay, thậm chí khi chơi điện tử. Cách giải thích thường gặp là các giác quan của bạn không thống nhất với nhau. Trên ô tô, cơ quan thăng bằng ở tai trong nhận ra từng khúc cua, từng lần xe phanh. Còn nếu mắt đang nhìn sách hoặc màn hình, mắt lại báo là chẳng có gì chuyển động. Não tưởng hai bên sẽ khớp nhau, nhưng không phải vậy.\n\nCơ quan thăng bằng đúng là chìa khóa. Từ năm 1958 đến 1968, một nhóm người khiếm thính giúp các nhà khoa học Mỹ chuẩn bị cho việc bay vào vũ trụ. Một căn bệnh hồi nhỏ đã làm hỏng tai trong của gần như tất cả họ. Họ bị quay tròn, lật nghiêng, lắc đủ kiểu mà không hề say.\n\nNgười lái xe ít khi bị say, vì họ biết xe sắp làm gì. Còn hành khách thì nên nhìn ra xa phía trước, đừng cúi xuống trang sách. Trẻ em hay say hơn người lớn, nên nhiều người lớn lên sẽ hết.",
+      "adult": "Vì sao một khúc cua lại làm bụng bạn khó chịu? Giả thuyết được nhắc đến nhiều nhất là xung đột giác quan. Não liên tục dự đoán xem mắt, tai trong và các cơ sẽ báo về điều gì. Khi bạn ngồi trên xe và dán mắt vào trang sách, tai trong báo xe đang tăng tốc, phanh, rẽ, còn mắt lại thấy một thế giới đứng yên.\n\nBằng chứng rõ nhất về vai trò của tai trong đến từ mười một người đàn ông khiếm thính gắn với trường Gallaudet ở Washington. Tất cả, trừ một người, mất thính lực vì bệnh viêm màng não, căn bệnh cũng làm hỏng cơ quan thăng bằng của họ. Trong mười năm, họ tham gia các thử nghiệm của Hải quân Mỹ và NASA. Năm 1964, mười người trong nhóm đi tàu qua một cơn bão dữ dội trên Đại Tây Dương. Các nhân viên nghiên cứu say sóng nặng đến mức phải hủy cả thí nghiệm. Còn các tình nguyện viên thì ngồi chơi bài.\n\nQuyền điều khiển cũng quan trọng. Trong một thí nghiệm, từng cặp người ngồi trên thiết bị quay và trải qua chuyển động y hệt nhau, nhưng chỉ một người được điều khiển. Người điều khiển thấy dễ chịu hơn. Điều đó khớp với chuyện thường ngày: tài xế hiếm khi say xe.\n\nVậy nên làm gì? Hãy nhìn con đường phía trước hoặc đường chân trời, và cất cuốn sách đi. Tuổi tác cũng có ảnh hưởng. Một cuộc khảo sát lớn cho thấy trẻ dưới một tuổi hầu như không say, còn trẻ từ 4 đến 13 tuổi thì hay say nhất. Với phần lớn mọi người, say xe tuy khó chịu nhưng vô hại. Ai bị nặng thì nên hỏi bác sĩ.",
+      "deep_dive": "Giả thuyết xung đột giác quan giải thích được nhiều điều, nhưng vẫn để lại một câu hỏi lớn: vì sao giác quan bối rối lại khiến người ta buồn nôn? Năm 1977, nhà tâm lý học Michel Treisman cho rằng đó là một báo động nhầm. Một số chất độc làm rối loạn thị giác và thăng bằng. Nếu các giác quan của một con vật bỗng nhiên không còn khớp nhau, có thể nó đã ăn phải thứ nguy hiểm, và nôn ra có thể cứu mạng nó. Theo cách nhìn này, con đường ngoằn ngoèo chỉ vô tình kích hoạt một cơ chế tự vệ cổ xưa. Câu chuyện nghe rất hay nhưng khó kiểm chứng, và các nhà nghiên cứu khác đã đưa ra những cách giải thích tiến hóa khác.\n\nMột phản bác căn bản hơn đến từ Thomas Stoffregen ở Đại học Minnesota. Ông nói rằng các giác quan của ta hầu như chẳng bao giờ khớp nhau hoàn toàn, vậy mà phần lớn thời gian ta vẫn khỏe re. Theo ông, nguyên nhân thật sự là cơ thể mất kiểm soát ổn định. Trong thí nghiệm của ông, người tham gia đứng trong căn phòng có các bức tường hơi di chuyển. Khi hai bàn chân cách nhau 5 xentimét, khoảng 60 phần trăm số người thấy buồn nôn. Khi khoảng cách là 30 xentimét, chỉ còn khoảng 20 phần trăm. Hơn nữa, chỉ cần quan sát độ lắc lư, ông thường đoán được ai sắp khó chịu trước cả khi họ cảm thấy. Phe ủng hộ thuyết xung đột đáp lại rằng chính sự lắc lư ấy có thể là hậu quả của các tín hiệu mâu thuẫn.\n\nVũ trụ là một phép thử khác. Khi không còn trọng lượng, các tinh thể trong tai trong không còn đè xuống nữa, dù mắt vẫn thấy sàn và trần. Khoảng 60 phần trăm phi hành gia tàu con thoi bị say trong chuyến bay đầu tiên.\n\nGen cũng góp phần, và thói quen cũng vậy. Điều mà chưa giả thuyết nào làm được là dự đoán chắc chắn ai sẽ say và khi nào. Đây đang trở thành một vấn đề thực tế. Trên ô tô tự lái, ai cũng là hành khách."
+    }
+  },
+  "didYouKnow": {
+    "en": "Eleven deaf men helped NASA for ten years. They never got motion sick, no matter how much the scientists spun and shook them.",
+    "vi": "Mười một người khiếm thính đã giúp NASA suốt mười năm. Dù các nhà khoa học quay và lắc thế nào, họ cũng không hề bị say."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "motion sickness",
+        "vi": "say tàu xe"
+      },
+      "meaning": {
+        "en": "Feeling sick because of movement, in a car, ship or plane.",
+        "vi": "Cảm giác nôn nao vì chuyển động khi đi ô tô, tàu hoặc máy bay."
+      }
+    },
+    {
+      "term": {
+        "en": "passenger",
+        "vi": "hành khách"
+      },
+      "meaning": {
+        "en": "Someone who rides along but does not drive.",
+        "vi": "Người ngồi trên xe mà không lái."
+      }
+    },
+    {
+      "term": {
+        "en": "deaf",
+        "vi": "khiếm thính"
+      },
+      "meaning": {
+        "en": "Not able to hear, or able to hear only very little.",
+        "vi": "Không nghe được, hoặc chỉ nghe được rất ít."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "You read in a moving car. What do your eyes tell your brain?",
+        "vi": "Bạn đọc sách trong xe đang chạy. Mắt báo gì cho não?"
+      },
+      "choices": [
+        {
+          "en": "\"We are sitting still\"",
+          "vi": "\"Mình đang ngồi yên\""
+        },
+        {
+          "en": "\"We are going too fast\"",
+          "vi": "\"Xe chạy nhanh quá\""
+        },
+        {
+          "en": "\"It is time to sleep\"",
+          "vi": "\"Đến giờ ngủ rồi\""
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The page does not seem to move, so your eyes notice no trip at all. Your ears know better.",
+        "vi": "Trang sách trông như đứng yên, nên mắt không biết là xe đang chạy. Còn tai thì biết."
+      }
+    },
+    {
+      "question": {
+        "en": "What can you do if you feel sick in a car?",
+        "vi": "Khi thấy say xe, bạn có thể làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Read a book with tiny letters",
+          "vi": "Đọc cuốn sách có chữ thật nhỏ"
+        },
+        {
+          "en": "Look out of the front window",
+          "vi": "Nhìn ra cửa kính phía trước"
+        },
+        {
+          "en": "Look at your shoes",
+          "vi": "Nhìn xuống giày"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Then your eyes can see the movement that your ears feel, and the two agree again.",
+        "vi": "Khi đó mắt thấy được chuyển động mà tai cảm nhận, và cả hai lại thống nhất với nhau."
+      }
+    }
+  ],
+  "related": [
+    "why-you-get-dizzy",
+    "how-you-keep-balance",
+    "living-on-the-space-station"
+  ],
+  "sources": [
+    {
+      "title": "Smithsonian National Air and Space Museum: How being deaf made the difference in space research",
+      "url": "https://airandspace.si.edu/stories/editorial/how-being-deaf-made-difference-space-research"
+    },
+    {
+      "title": "NASA: How 11 deaf men helped shape human spaceflight",
+      "url": "https://www.nasa.gov/history/how-11-deaf-men-helped-shape-nasas-human-spaceflight-program/"
+    },
+    {
+      "title": "MedlinePlus Genetics: Motion sickness",
+      "url": "https://medlineplus.gov/genetics/condition/motion-sickness/"
+    },
+    {
+      "title": "Scientific American: Finding balance, a theory on seasickness",
+      "url": "https://www.scientificamerican.com/article/finding-balance-seasickness/"
+    },
+    {
+      "title": "Survey of motion sickness in children, 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31087161/"
+    },
+    {
+      "title": "Rolnick and Lubow, Ergonomics 1991: Why is the driver rarely motion sick?",
+      "url": "https://doi.org/10.1080/00140139108964831"
+    },
+    {
+      "title": "Wikipedia: Gallaudet Eleven",
+      "url": "https://en.wikipedia.org/wiki/Gallaudet_Eleven"
+    },
+    {
+      "title": "Wikipedia: Motion sickness",
+      "url": "https://en.wikipedia.org/wiki/Motion_sickness"
+    }
+  ]
+}
