@@ -1,0 +1,179 @@
+{
+  "slug": "why-stars-have-colors",
+  "category": "space",
+  "color": "sky",
+  "icon": "✨",
+  "title": {
+    "en": "Why Do Stars Have Colors?",
+    "vi": "Vì sao các ngôi sao có màu?"
+  },
+  "hook": {
+    "en": "On a tap, red means hot. In the sky, red means cool!",
+    "vi": "Ở vòi nước, màu đỏ là nóng. Trên trời, màu đỏ lại là nguội!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A crowd of stars in red, orange, white and blue, packed together in the cluster Omega Centauri",
+      "vi": "Vô số ngôi sao đỏ, cam, trắng và xanh dương chen chúc trong cụm sao Omega Centauri"
+    },
+    "credit": "NASA, ESA and the Hubble SM4 ERO Team",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esahubble.org/images/heic0910g/"
+  },
+  "guess": {
+    "question": {
+      "en": "Three stars are shining: a red one, a white one and a blue one. Which is the hottest?",
+      "vi": "Có ba ngôi sao: một đỏ, một trắng, một xanh dương. Ngôi sao nào nóng nhất?"
+    },
+    "choices": [
+      {
+        "en": "The blue one",
+        "vi": "Ngôi sao xanh dương"
+      },
+      {
+        "en": "The red one",
+        "vi": "Ngôi sao đỏ"
+      },
+      {
+        "en": "The white one",
+        "vi": "Ngôi sao trắng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Blue stars are the hottest and red stars are the coolest. It is the other way round from a water tap!",
+      "vi": "Sao xanh dương nóng nhất, sao đỏ nguội nhất. Ngược hẳn với vòi nước!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look closely at the stars. They are not all white! Some are orange or red. Some are a little blue.\n\nA star's color tells us how hot it is. Red stars are the coolest. Yellow and white stars are hotter. Blue stars are the hottest of all.\n\nBut even a red star is much hotter than any oven.\n\nOur Sun is in the middle. From space, it looks white.\n\nOur eyes are not good at seeing colors in the dark. That is why many stars just look white to us.",
+      "explorer": "If you heat a piece of iron, it first glows dull red. Hotter still, it turns orange, then yellow-white. Stars follow the same rule. The color of a star shows the temperature of its surface.\n\nRed stars are the coolest, at around 2,500 degrees. The Sun is about 5,500 degrees and shines white. The hottest blue stars reach about 40,000 degrees!\n\nYou can check this with the constellation Orion. The star Betelgeuse, at one shoulder, looks orange. Rigel, at a foot, looks bluish white. Rigel is much hotter.\n\nOne color is missing. No star looks green to us. Every star sends out many colors mixed together. If the colors are in balance, our eyes see white. A star can be more red or more blue than that, but it can never send out mostly green.",
+      "adult": "Astronomers cannot dip a thermometer into a star. They do not need to, because the color gives the temperature away.\n\nAny hot, dense object glows, whether it is a stove, a lamp or a star. As it heats up, it gives off more light of every color, and the strongest part of that light moves from red toward blue. A cool star of about 2,500 degrees looks orange-red. One at 10,000 degrees looks white. At 40,000 degrees a star is bluish, and much of its light is ultraviolet, which we cannot see.\n\nSo what about the Sun? Its light is actually strongest near green. But it also sends out plenty of red, yellow and blue, and our eyes add all of that up to white. The Sun looks yellow or orange near the horizon only because the air scatters the blue away. This is also the reason nobody sees a green star: the mix always lands on red, orange, white or blue.\n\nMost stars look plain white to the eye for a simpler reason. The cells that see color need a lot of light, and starlight is faint. In a photograph the colors jump out. The picture shows part of Omega Centauri, a swarm of nearly 10 million stars. Its red stars are old giants, and the blue ones have hot cores laid bare.",
+      "deep_dive": "The link between color and temperature is one of the most useful tools in astronomy. A star's light comes close to that of an ideal glowing object, a black body. Two rules describe it. Wien's law says that the wavelength where the light peaks gets shorter as temperature rises. The Stefan-Boltzmann law says that each square meter gives off energy in proportion to the fourth power of temperature. Double the temperature and a patch of surface shines sixteen times as hard.\n\nPut these together and color begins to reveal size. A star that is cool and red but still very luminous must have an enormous surface. That is how astronomers knew about red giants long before anyone could photograph the surface of one.\n\nIn the early 1900s, women working at Harvard Observatory sorted the spectra of hundreds of thousands of stars. Annie Jump Cannon arranged them in the order still used now: O, B, A, F, G, K, M. It runs from the hottest, about 40,000 kelvins, to the coolest, around 2,500. The Sun is type G. Later it became clear that nearly all of this order comes from temperature, not from what the stars are made of.\n\nColor is not perfect evidence. Dust between the stars absorbs blue light more than red, so a distant hot star may look redder than it really is, just as the Sun does at sunset. Astronomers measure brightness through several filters and study dark lines in the spectrum to tell a cool star from a dusty view.\n\nOur eyes add a further twist. In dim light we rely mainly on rod cells, which do not sense color at all. A few cone cells do respond to the brightest stars, which is why Betelgeuse looks orange while fainter stars of the same kind just look gray."
+    },
+    "vi": {
+      "kids": "Hãy nhìn thật kỹ các ngôi sao. Không phải sao nào cũng trắng đâu! Có sao màu cam hoặc đỏ. Có sao hơi xanh dương.\n\nMàu của ngôi sao cho ta biết nó nóng cỡ nào. Sao đỏ nguội nhất. Sao vàng và sao trắng nóng hơn. Sao xanh dương nóng nhất.\n\nNhưng ngay cả sao đỏ cũng nóng hơn mọi lò nướng rất nhiều.\n\nMặt Trời của chúng ta ở khoảng giữa. Nhìn từ ngoài vũ trụ, nó có màu trắng.\n\nTrong bóng tối, mắt người nhìn màu rất kém. Vì thế nhiều ngôi sao trông chỉ trắng thôi.",
+      "explorer": "Khi bị nung, thanh sắt lúc đầu đỏ sẫm. Nóng hơn nữa, nó chuyển sang cam, rồi trắng vàng. Các ngôi sao cũng theo quy luật đó. Màu của ngôi sao cho biết nhiệt độ bề mặt của nó.\n\nSao đỏ nguội nhất, khoảng 2.500 độ. Mặt Trời khoảng 5.500 độ và có màu trắng. Những ngôi sao xanh dương nóng nhất lên tới khoảng 40.000 độ!\n\nBạn có thể kiểm tra với chòm sao Lạp Hộ, tức chàng thợ săn. Ngôi sao Betelgeuse ở một bên vai có màu cam. Ngôi sao Rigel ở bàn chân thì trắng hơi xanh. Rigel nóng hơn nhiều.\n\nCó một màu bị thiếu. Ta không thấy ngôi sao nào màu xanh lá. Mỗi ngôi sao phát ra nhiều màu trộn lẫn. Nếu các màu cân bằng, mắt ta thấy màu trắng. Ngôi sao có thể ngả đỏ hoặc ngả xanh dương, nhưng không bao giờ phát ra chủ yếu là xanh lá.",
+      "adult": "Các nhà thiên văn không thể nhúng nhiệt kế vào một ngôi sao. Họ cũng chẳng cần làm thế, vì màu sắc đã tiết lộ nhiệt độ.\n\nVật nào đặc và nóng cũng phát sáng, dù là bếp điện, bóng đèn hay ngôi sao. Càng nóng, nó càng phát ra nhiều ánh sáng ở mọi màu, và phần mạnh nhất chuyển dần từ đỏ sang xanh dương. Một ngôi sao nguội khoảng 2.500 độ trông đỏ cam. Ngôi sao 10.000 độ trông trắng. Ở 40.000 độ, ngôi sao ngả xanh, và phần lớn ánh sáng của nó là tia tử ngoại mà mắt ta không thấy.\n\nVậy còn Mặt Trời? Thật ra ánh sáng của nó mạnh nhất ở gần màu xanh lá. Nhưng nó cũng phát ra rất nhiều đỏ, vàng và xanh dương, mắt ta cộng tất cả lại thành màu trắng. Mặt Trời trông vàng hay cam khi ở gần chân trời chỉ vì không khí đã tán xạ bớt ánh sáng xanh. Đó cũng là lý do không ai thấy ngôi sao xanh lá: hỗn hợp màu luôn rơi vào đỏ, cam, trắng hoặc xanh dương.\n\nPhần lớn các ngôi sao trông chỉ có màu trắng vì một lý do đơn giản hơn. Những tế bào nhìn màu trong mắt cần nhiều ánh sáng, mà ánh sao thì rất yếu. Khi chụp ảnh, màu sắc hiện lên rõ rệt. Bức ảnh này là một phần của Omega Centauri, cụm sao có gần 10 triệu ngôi sao. Những sao đỏ là các sao khổng lồ già, còn những sao xanh dương thì để lộ phần lõi nóng.",
+      "deep_dive": "Mối liên hệ giữa màu sắc và nhiệt độ là một trong những công cụ hữu ích nhất của ngành thiên văn. Ánh sáng của ngôi sao khá giống ánh sáng của một vật phát sáng lí tưởng, gọi là vật đen tuyệt đối. Có hai định luật mô tả nó. Định luật Wien nói rằng nhiệt độ càng cao thì bước sóng nơi ánh sáng mạnh nhất càng ngắn. Định luật Stefan-Boltzmann nói rằng năng lượng mỗi mét vuông phát ra tỉ lệ với lũy thừa bậc bốn của nhiệt độ. Nhiệt độ tăng gấp đôi thì một mảng bề mặt tỏa năng lượng mạnh gấp mười sáu lần.\n\nGhép hai điều này lại, màu sắc bắt đầu cho ta biết cả kích thước. Một ngôi sao nguội và đỏ mà vẫn rất sáng thì phải có bề mặt vô cùng rộng. Nhờ vậy, các nhà thiên văn biết đến sao khổng lồ đỏ từ rất lâu trước khi có ai chụp được bề mặt của chúng.\n\nĐầu thế kỷ 20, những người phụ nữ làm việc ở Đài thiên văn Harvard đã phân loại quang phổ của hàng trăm nghìn ngôi sao. Annie Jump Cannon xếp chúng theo thứ tự mà ngày nay vẫn dùng: O, B, A, F, G, K, M. Thứ tự này đi từ nóng nhất, khoảng 40.000 kelvin, đến nguội nhất, khoảng 2.500 kelvin. Mặt Trời thuộc loại G. Về sau người ta mới rõ rằng thứ tự ấy hầu như chỉ do nhiệt độ, chứ không phải do các ngôi sao làm từ chất khác nhau.\n\nMàu sắc không phải là bằng chứng hoàn hảo. Bụi giữa các vì sao hấp thụ ánh sáng xanh nhiều hơn ánh sáng đỏ, nên một ngôi sao nóng ở xa có thể trông đỏ hơn thực tế, giống như Mặt Trời lúc hoàng hôn. Vì vậy, các nhà thiên văn đo độ sáng qua nhiều kính lọc và xem các vạch tối trong quang phổ để phân biệt ngôi sao nguội với ngôi sao bị bụi che.\n\nMắt chúng ta còn làm mọi chuyện rắc rối thêm. Trong ánh sáng yếu, ta chủ yếu nhìn bằng tế bào que, loại tế bào hoàn toàn không cảm nhận được màu. Chỉ những ngôi sao sáng nhất mới đủ sức đánh thức tế bào nón, loại tế bào nhìn được màu. Vì vậy Betelgeuse trông có màu cam, còn những sao cùng loại nhưng mờ hơn thì chỉ trông xám nhạt."
+    }
+  },
+  "didYouKnow": {
+    "en": "There are red, orange, white and blue stars, but no star shines green like grass.",
+    "vi": "Có sao đỏ, sao cam, sao trắng và sao xanh dương, nhưng không có ngôi sao nào xanh lá như màu cỏ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "temperature",
+        "vi": "nhiệt độ"
+      },
+      "meaning": {
+        "en": "How hot or cold something is.",
+        "vi": "Mức độ nóng hay lạnh của một vật."
+      }
+    },
+    {
+      "term": {
+        "en": "constellation",
+        "vi": "chòm sao"
+      },
+      "meaning": {
+        "en": "Stars that seem to make a picture in the sky.",
+        "vi": "Nhóm sao trông như tạo thành một hình trên bầu trời."
+      }
+    },
+    {
+      "term": {
+        "en": "surface",
+        "vi": "bề mặt"
+      },
+      "meaning": {
+        "en": "The outside part of something.",
+        "vi": "Phần bên ngoài của một vật."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a star's color tell us?",
+        "vi": "Màu của ngôi sao cho ta biết điều gì?"
+      },
+      "choices": [
+        {
+          "en": "What it smells like",
+          "vi": "Nó có mùi gì"
+        },
+        {
+          "en": "How hot it is",
+          "vi": "Nó nóng cỡ nào"
+        },
+        {
+          "en": "How many planets it has",
+          "vi": "Nó có bao nhiêu hành tinh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Red stars are the coolest and blue stars are the hottest.",
+        "vi": "Sao đỏ nguội nhất, còn sao xanh dương nóng nhất."
+      }
+    },
+    {
+      "question": {
+        "en": "What color is the Sun when you see it from space?",
+        "vi": "Nhìn từ ngoài vũ trụ, Mặt Trời có màu gì?"
+      },
+      "choices": [
+        {
+          "en": "Red",
+          "vi": "Đỏ"
+        },
+        {
+          "en": "Blue",
+          "vi": "Xanh dương"
+        },
+        {
+          "en": "White",
+          "vi": "Trắng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The Sun sends out all colors together, and mixed together they look white.",
+        "vi": "Mặt Trời phát ra mọi màu cùng lúc, và khi trộn lại chúng trông như màu trắng."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-red-giant",
+    "why-stars-twinkle",
+    "how-fireworks-get-colors",
+    "why-the-sky-is-blue"
+  ],
+  "sources": [
+    {
+      "title": "CSIRO Australia Telescope National Facility: The Colour of Stars",
+      "url": "https://www.atnf.csiro.au/outreach/education/senior/astrophysics/photometry_colour.html"
+    },
+    {
+      "title": "ESA: Stellar Radiation and Stellar Types",
+      "url": "https://sci.esa.int/web/education/-/35774-stellar-radiation-stellar-types"
+    },
+    {
+      "title": "Stanford Solar Center: What Color Is the Sun?",
+      "url": "https://solar-center.stanford.edu/SID/activities/GreenSun.html"
+    },
+    {
+      "title": "Astronomy magazine: Why are there no green stars?",
+      "url": "https://www.astronomy.com/science/why-are-there-no-green-stars-2/"
+    },
+    {
+      "title": "ESA/Hubble: Colourful stars galore inside Omega Centauri",
+      "url": "https://esahubble.org/images/heic0910g/"
+    }
+  ]
+}
