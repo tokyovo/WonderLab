@@ -1,0 +1,183 @@
+{
+  "slug": "how-dolphins-sleep-half-awake",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🐬",
+  "title": {
+    "en": "How Dolphins Sleep Half Awake",
+    "vi": "Cá heo ngủ mà vẫn thức một nửa"
+  },
+  "hook": {
+    "en": "If a dolphin slept the way you do, it could drown. So half its brain stays up.",
+    "vi": "Nếu ngủ như bạn, cá heo có thể chết đuối. Nên một nửa não của nó thức."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two bottlenose dolphins swimming side by side in clear blue-green water",
+      "vi": "Hai con cá heo mũi chai bơi sát bên nhau trong làn nước xanh trong"
+    },
+    "credit": "Tom Heijnen",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/189695241"
+  },
+  "guess": {
+    "question": {
+      "en": "A dolphin breathes air but lives in the sea. How does it sleep without drowning?",
+      "vi": "Cá heo thở bằng không khí nhưng sống dưới biển. Nó ngủ thế nào để không chết đuối?"
+    },
+    "choices": [
+      {
+        "en": "It climbs onto a beach each night",
+        "vi": "Đêm nào nó cũng lên bãi biển"
+      },
+      {
+        "en": "It holds one breath until morning",
+        "vi": "Nó nín thở một hơi đến sáng"
+      },
+      {
+        "en": "Half of its brain sleeps at a time",
+        "vi": "Mỗi lần chỉ một nửa não ngủ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "One half of the brain rests while the other half keeps the dolphin moving and breathing. Later they swap.",
+      "vi": "Một nửa não nghỉ, nửa kia lo việc bơi và thở. Sau đó hai nửa đổi ca cho nhau."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "When you sleep, your body breathes for you. You do not have to think about it. A dolphin does. It has to swim up and decide to take each breath.\n\nSo how can it ever sleep? Here is the trick. A dolphin's brain has two halves, just like yours. One half goes to sleep, and the other half stays awake.\n\nThe dolphin often shuts one eye and keeps the other one open. It can swim slowly and come up for air. Later, the two halves trade places.",
+      "explorer": "A dolphin is a mammal, so it has lungs and must come up for air every few minutes. It also controls each breath on purpose. If its whole brain switched off, it might not breathe in time.\n\nIn 1964, a scientist named John Lilly noticed that resting dolphins closed only one eye. He guessed that half the brain was asleep. Later, researchers in Russia measured the brain waves of bottlenose dolphins and saw it for real. One side showed the slow waves of deep sleep while the other looked awake.\n\nThe nerves cross over, so the left side of the brain goes with the right eye. When the left side sleeps, the right eye is the one that shuts.\n\nEach side gets about four hours of this sleep a day. Meanwhile the dolphin may hang still near the surface or swim slowly beside its friends.",
+      "adult": "For a person, falling asleep means letting go. Muscles relax, the senses fade and breathing runs by itself. A dolphin that let go like that would be in trouble, since its breathing is under conscious control and the air is up at the surface.\n\nIts answer is known as unihemispheric sleep, or sleep in one half of the brain. Recordings from bottlenose dolphins show slow waves on one side while the other side stays awake to steer, surface and watch. Even the temperature differs: the sleeping half cools a little. The sides take turns, and over 24 hours each gets roughly four hours.\n\nAir is probably not the only reason. An open eye can look out for sharks and keep track of companions. Gentle movement also helps a warm body hold its heat in cold water.\n\nHow alert can such an animal be? In 2012, researchers in the United States asked two dolphins to find targets by echolocation, day and night. Both worked for five days with almost no mistakes and no sign of tiring. One of them, a female, worked for 15 days. Nobody tested how much longer she could last.\n\nDreams are another matter. The sleep in which people dream most vividly, called REM sleep, has hardly been seen in dolphins at all.",
+      "deep_dive": "Sleep looks dangerous for any animal, and doubly so for one that can drown. Dolphins, and probably other whales and porpoises, handle it by resting the brain in parts.\n\nThe evidence comes from electrodes that record brain waves. In deep sleep, large groups of nerve cells fire in step and make tall, slow waves. In a resting bottlenose dolphin those waves show up in one hemisphere, while the other has the small, quick waves of an animal that is awake. Slow waves on both sides at once are rarely seen. The eye opposite the sleeping half tends to be shut, although the match is not perfect.\n\nThree explanations are usually given, and they do not exclude each other: breathing, watching for danger, and staying warm by moving. The strange thing is what is missing. REM sleep, which other mammals have and which goes with limp muscles, has scarcely been found in dolphins. Fur seals offer a useful comparison. On land they mostly sleep with the whole brain, REM included. In the water they shift toward sleep in one half. So the sea itself seems to push sleep in this direction.\n\nNewborns set off an argument. In 2005, a team reported that dolphin and killer whale calves, and their mothers, showed almost no ordinary rest in the first month after birth. That would be remarkable, since young mammals usually sleep the most. Other scientists objected that the team had judged eyes only when the animals came up to breathe, and that calves can sleep while swimming. In 2007, members of the first team wrote that any sleep in those weeks probably comes in very short pieces. How much newborn dolphins sleep has not been fully settled.\n\nDolphins are not alone in this trick. Some birds also sleep with one half of the brain, and a study of mallard ducks found that those at the edge of a group did so more often, with the open eye turned outward."
+    },
+    "vi": {
+      "kids": "Khi bạn ngủ, cơ thể tự thở giúp bạn. Bạn không cần nghĩ đến việc đó. Cá heo thì khác. Nó phải bơi lên mặt nước và tự quyết định hít từng hơi.\n\nVậy làm sao nó ngủ được? Bí quyết là thế này. Não cá heo có hai nửa, giống như não bạn. Một nửa đi ngủ, còn nửa kia vẫn thức.\n\nCá heo thường nhắm một mắt và mở mắt còn lại. Nó vẫn bơi chầm chậm và ngoi lên thở được. Lát sau, hai nửa não đổi ca cho nhau.",
+      "explorer": "Cá heo là động vật có vú, nên nó có phổi và cứ vài phút lại phải ngoi lên lấy không khí. Nó cũng phải chủ động trong từng hơi thở. Nếu cả bộ não cùng ngủ, nó có thể không kịp thở.\n\nNăm 1964, nhà khoa học John Lilly để ý thấy cá heo lúc nghỉ chỉ nhắm một mắt. Ông đoán rằng một nửa não đang ngủ. Về sau, các nhà nghiên cứu ở Nga đo sóng não của cá heo mũi chai và thấy đúng như vậy. Một bên có những sóng chậm của giấc ngủ sâu, còn bên kia vẫn như đang thức.\n\nDây thần kinh bắt chéo nhau, nên nửa não trái đi với mắt phải. Khi nửa trái ngủ thì mắt phải nhắm lại.\n\nMỗi nửa não được ngủ như vậy khoảng bốn tiếng một ngày. Trong lúc đó, cá heo có thể nằm yên gần mặt nước hoặc bơi chầm chậm bên cạnh bạn bè.",
+      "adult": "Với con người, ngủ nghĩa là buông lỏng. Cơ bắp thả ra, các giác quan mờ dần và việc thở tự diễn ra. Cá heo mà buông lỏng như thế thì nguy to, vì nó phải chủ động điều khiển hơi thở, còn không khí lại ở tận trên mặt nước.\n\nCách giải quyết của nó gọi là ngủ một bán cầu não, tức là chỉ một nửa não ngủ. Kết quả đo ở cá heo mũi chai cho thấy một bên có sóng chậm, trong khi bên kia vẫn thức để điều khiển hướng bơi, ngoi lên thở và canh chừng. Ngay cả nhiệt độ cũng khác: nửa đang ngủ hơi mát đi. Hai bên thay phiên nhau, và trong 24 giờ mỗi bên ngủ được chừng bốn tiếng.\n\nHít thở có lẽ không phải lý do duy nhất. Con mắt còn mở có thể canh chừng cá mập và dõi theo đồng bạn. Cử động nhẹ nhàng cũng giúp cơ thể giữ ấm trong nước lạnh.\n\nMột con vật như thế tỉnh táo được đến đâu? Năm 2012, các nhà nghiên cứu ở Mỹ cho hai con cá heo tìm mục tiêu bằng cách định vị tiếng vang, cả ngày lẫn đêm. Cả hai làm suốt năm ngày mà gần như không sai và không có dấu hiệu mệt mỏi. Riêng con cái làm đến 15 ngày. Không ai thử xem nó còn trụ được bao lâu nữa.\n\nCòn giấc mơ lại là chuyện khác. Giai đoạn ngủ mà con người mơ rõ nhất, gọi là giấc ngủ REM, hầu như chưa từng thấy ở cá heo.",
+      "deep_dive": "Với con vật nào thì ngủ cũng là lúc nguy hiểm, và càng nguy hiểm hơn với loài có thể chết đuối. Cá heo, và có lẽ cả các loài cá voi khác, giải quyết bằng cách cho từng phần của não nghỉ ngơi.\n\nBằng chứng đến từ những điện cực ghi lại sóng não. Trong giấc ngủ sâu, từng nhóm lớn tế bào thần kinh phát tín hiệu cùng nhịp, tạo ra những sóng cao và chậm. Ở cá heo mũi chai đang nghỉ, loại sóng này xuất hiện ở một bán cầu, còn bán cầu kia có sóng nhỏ và nhanh của con vật đang thức. Hiếm khi thấy sóng chậm ở cả hai bên cùng lúc. Con mắt ở phía đối diện với nửa não đang ngủ thường nhắm, dù không phải lúc nào cũng khớp.\n\nNgười ta thường nêu ba cách giải thích, và chúng không loại trừ nhau: để thở, để canh chừng nguy hiểm, và để giữ ấm nhờ cử động. Điều kỳ lạ là thứ còn thiếu. Giấc ngủ REM, vốn có ở các loài thú khác và đi kèm với cơ bắp mềm nhũn, hầu như chưa được tìm thấy ở cá heo. Hải cẩu lông mao cho ta một so sánh hữu ích. Khi ở trên bờ, chúng chủ yếu ngủ bằng cả bộ não, có cả giấc ngủ REM. Khi ở dưới nước, chúng chuyển dần sang ngủ một nửa. Vậy có vẻ chính môi trường biển đã đẩy giấc ngủ theo hướng này.\n\nCá heo sơ sinh từng gây ra một cuộc tranh luận. Năm 2005, một nhóm nghiên cứu báo cáo rằng cá heo con, cá voi sát thủ con và mẹ của chúng hầu như không nghỉ ngơi theo cách thông thường trong tháng đầu sau khi sinh. Nếu đúng thì thật đáng kinh ngạc, vì thú non thường ngủ nhiều nhất. Các nhà khoa học khác phản đối, cho rằng nhóm này chỉ xem mắt khi con vật ngoi lên thở, trong khi cá con có thể vừa bơi vừa ngủ. Năm 2007, nhóm đầu tiên viết rằng nếu có ngủ thì trong những tuần ấy chúng có lẽ chỉ ngủ từng giấc rất ngắn. Cá heo sơ sinh ngủ bao nhiêu thì đến nay chưa ngã ngũ hoàn toàn.\n\nKhông chỉ cá heo có bí quyết này. Một số loài chim cũng ngủ bằng một nửa não. Một nghiên cứu về vịt cổ xanh cho thấy những con ở rìa đàn làm vậy thường xuyên hơn, và con mắt còn mở hướng ra phía ngoài."
+    }
+  },
+  "didYouKnow": {
+    "en": "In a test, one dolphin kept finding targets by sound, day and night, for 15 days!",
+    "vi": "Trong một thí nghiệm, một con cá heo dùng âm thanh tìm mục tiêu suốt 15 ngày đêm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "mammal",
+        "vi": "động vật có vú"
+      },
+      "meaning": {
+        "en": "An animal with lungs that feeds its babies milk.",
+        "vi": "Con vật có phổi và nuôi con bằng sữa."
+      }
+    },
+    {
+      "term": {
+        "en": "brain wave",
+        "vi": "sóng não"
+      },
+      "meaning": {
+        "en": "A pattern of tiny electric signals made by the brain.",
+        "vi": "Những tín hiệu điện rất nhỏ do não tạo ra theo nhịp."
+      }
+    },
+    {
+      "term": {
+        "en": "hemisphere",
+        "vi": "bán cầu não"
+      },
+      "meaning": {
+        "en": "One of the two halves of the brain.",
+        "vi": "Một trong hai nửa của bộ não."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a sleeping dolphin often do with its eyes?",
+        "vi": "Khi ngủ, cá heo thường làm gì với đôi mắt?"
+      },
+      "choices": [
+        {
+          "en": "Shuts one and keeps one open",
+          "vi": "Nhắm một mắt, mở một mắt"
+        },
+        {
+          "en": "Shuts both of them tight",
+          "vi": "Nhắm chặt cả hai mắt"
+        },
+        {
+          "en": "Blinks them very fast",
+          "vi": "Chớp mắt thật nhanh"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The open eye goes with the half of the brain that is awake, so the dolphin can still look around.",
+        "vi": "Con mắt mở đi với nửa não đang thức, nhờ thế cá heo vẫn quan sát được xung quanh."
+      }
+    },
+    {
+      "question": {
+        "en": "Why can a dolphin not just breathe without thinking, as you do in bed?",
+        "vi": "Vì sao cá heo không thể cứ thế mà thở như bạn khi nằm trên giường?"
+      },
+      "choices": [
+        {
+          "en": "It breathes water like a fish",
+          "vi": "Nó thở bằng nước như cá"
+        },
+        {
+          "en": "It has to choose each breath",
+          "vi": "Nó phải chủ động hít thở"
+        },
+        {
+          "en": "It has no lungs",
+          "vi": "Nó không có phổi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A dolphin has lungs like you, but the air is at the surface. It has to be awake enough to go and get it.",
+        "vi": "Cá heo có phổi giống bạn, nhưng không khí ở trên mặt nước. Nó phải đủ tỉnh táo để lên lấy."
+      }
+    }
+  ],
+  "related": [
+    "how-whales-talk",
+    "why-we-sleep",
+    "how-bats-see-with-sound",
+    "why-narwhals-have-tusks"
+  ],
+  "sources": [
+    {
+      "title": "University of Texas Marine Science Institute: Sleeping Dolphins",
+      "url": "https://utmsi.utexas.edu/science-and-the-sea/radio-program/sleeping-dolphins/"
+    },
+    {
+      "title": "Scientific American: Meet the Animals That Literally Sleep with One Eye Open",
+      "url": "https://scientificamerican.com/article/meet-the-animals-that-literally-sleep-with-one-eye-open"
+    },
+    {
+      "title": "PLOS, via EurekAlert: Dolphins can stay alert for 15 days",
+      "url": "https://www.eurekalert.org/news-releases/758167"
+    },
+    {
+      "title": "Live Science: How Do Dolphins Sleep?",
+      "url": "https://www.livescience.com/44822-how-do-dolphins-sleep.html"
+    },
+    {
+      "title": "Nature (2006), copy at UCLA: letters on whether newborn dolphins sleep",
+      "url": "https://teams.semel.ucla.edu/sites/default/files/publications/06sleepbehaviornatureLyamin.pdf"
+    },
+    {
+      "title": "UCLA: Behavioral aspects of sleep in dolphin mothers and their calves (2007)",
+      "url": "https://teams.semel.ucla.edu/node/4323"
+    }
+  ]
+}

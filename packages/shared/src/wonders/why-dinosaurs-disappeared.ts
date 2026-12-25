@@ -53,13 +53,13 @@ export const whyDinosaursDisappeared = defineWonder({
   prove: [
     {
       question: t("A dinosaur lived very far from the crash. What was its biggest problem?", "Một con khủng long sống rất xa nơi va chạm. Vấn đề lớn nhất của nó là gì?"),
-      choices: [t("Dark, cold months with little food", "Nhiều tháng tối, lạnh và thiếu ăn"), t("The rock landing on its head", "Tảng đá rơi trúng đầu"), t("Too many birds in the sky", "Quá nhiều chim trên trời")],
+      choices: [t("Dark, cold months with little food", "Tối, lạnh và thiếu ăn"), t("The rock landing on its head", "Tảng đá rơi trúng đầu"), t("Too many birds in the sky", "Quá nhiều chim trên trời")],
       correct: 0,
-      why: t("Dust and soot spread everywhere and dimmed the Sun, so food ran short far from the crash.", "Bụi và muội lan khắp nơi, che bớt Mặt Trời, nên ở rất xa thức ăn cũng cạn dần."),
+      why: t("Dust and soot spread everywhere and dimmed the Sun, so food ran short far from the crash.", "Bụi và muội lan khắp nơi, che bớt Mặt Trời suốt nhiều tháng, nên ở rất xa thức ăn cũng cạn dần."),
     },
     {
       question: t("Which sentence is exactly right?", "Câu nào đúng hoàn toàn?"),
-      choices: [t("Every dinosaur died out", "Mọi khủng long đều tuyệt chủng"), t("All dinosaurs except some birds died out", "Mọi khủng long đều tuyệt chủng, trừ một số loài chim"), t("Pterosaurs are dinosaurs that lived", "Thằn lằn bay là khủng long sống sót")],
+      choices: [t("Every dinosaur died out", "Mọi khủng long đều tuyệt chủng"), t("All dinosaurs except some birds died out", "Khủng long tuyệt chủng, trừ một số loài chim"), t("Pterosaurs are dinosaurs that lived", "Thằn lằn bay là loài khủng long sống sót")],
       correct: 1,
       why: t("Birds are the one group of dinosaurs that made it. Pterosaurs were not dinosaurs, and they are gone.", "Chim là nhóm khủng long duy nhất vượt qua được. Thằn lằn bay không phải khủng long, và đã tuyệt chủng."),
     },

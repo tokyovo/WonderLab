@@ -1,0 +1,183 @@
+{
+  "slug": "how-reflexes-work",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "🌵",
+  "title": {
+    "en": "How reflexes work",
+    "vi": "Phản xạ hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "Your hand can jump away from danger before you know about it.",
+    "vi": "Tay bạn có thể rụt khỏi nguy hiểm trước cả khi bạn kịp biết."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a finger touching a cactus. A red signal runs to the spine and a white one runs straight back to the arm",
+      "vi": "Hình vẽ ngón tay chạm vào cây xương rồng. Một tín hiệu đỏ chạy về cột sống và một tín hiệu trắng quay lại cánh tay ngay"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Your finger touches a sharp cactus. What tells your arm to pull back?",
+      "vi": "Ngón tay bạn chạm phải gai xương rồng. Cái gì ra lệnh cho cánh tay rụt lại?"
+    },
+    "choices": [
+      {
+        "en": "Your spinal cord",
+        "vi": "Tủy sống của bạn"
+      },
+      {
+        "en": "Your brain, after it thinks",
+        "vi": "Não, sau khi suy nghĩ xong"
+      },
+      {
+        "en": "Your finger, all by itself",
+        "vi": "Ngón tay tự làm một mình"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The message only goes as far as your spinal cord, inside your back. An order comes straight back, while the news is still on its way to your brain.",
+      "vi": "Tin chỉ cần chạy tới tủy sống, nằm bên trong lưng bạn. Lệnh quay lại ngay, trong lúc tin báo vẫn còn đang trên đường lên não."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Ouch! Your finger touches a sharp cactus. Zip! Your hand is already gone.\n\nYou did not have to think about it. That quick move is called a reflex. A message ran from your finger to the spinal cord, a thick bundle of nerves inside your back. The spinal cord sent an order right away: \"Pull back!\"\n\nYour brain hears about it a moment later. Then you say \"Ouch!\" Reflexes help keep you safe. Babies have them too!",
+      "explorer": "A reflex is a fast move that your body makes without waiting for you to decide. It saves time by taking a shortcut.\n\nSay you step on a toy brick. Sensors in your skin send a message along a nerve to the spinal cord in your back. There, a go-between cell passes it to another nerve, which tells your leg muscles to lift the foot. At the same time, your other leg gets ready to carry your weight, so you do not fall over. The brain gets the news too, but the foot is already on its way up.\n\nThe most famous reflex is the knee kick. A doctor taps just below your knee, and your leg swings out. This path is even shorter, with no go-between cell. The muscle starts to work after only about 18 thousandths of a second. That is around ten times quicker than you could press a button on purpose!",
+      "adult": "If every danger had to wait for a decision, we would be hurt more often. Pressing a button when a light comes on takes about a fifth of a second. A reflex can be much faster because it is handled in the spinal cord, without asking the brain first.\n\nThe knee kick is the simplest example, and two German doctors, Wilhelm Erb and Karl Westphal, both described it in 1875. A tap below the kneecap pulls on a tendon and stretches the thigh muscle for an instant. A sensor inside the muscle notices. Its nerve connects directly to the nerve that makes the same muscle tighten, and the leg kicks. The whole trip to the spinal cord and back takes about 18 milliseconds.\n\nWhy have a reflex for being tapped on the knee? It is not really about hammers. The same circuit works all day long, without you noticing. When you sway a little, muscles stretch and pull you upright again.\n\nSome reflexes belong only to the beginning of life. Put a finger in a newborn's palm, and the tiny hand closes around it. This grip appears before birth and usually fades by about six months, as babies learn to use their hands on purpose. Doctors check reflexes like these because they show whether the nerves are working as they should.",
+      "deep_dive": "Reflex paths come in different lengths. The knee jerk has a single connection in the spinal cord, from a sensory neuron straight to a motor neuron. That makes it monosynaptic. Pulling away from something painful is polysynaptic: interneurons in the cord spread the signal to several muscles. Some make the limb bend, others tell the opposing muscles to relax, and still others cross to the other side of the body and stiffen the leg that must now hold you up.\n\nIt is tempting to picture reflexes as fixed machines, cut off from the brain. They are not. Signals coming down from the brain constantly turn them up or down. There is a neat demonstration from the 19th century: when a person clenches their teeth and pulls their hooked fingers against each other, the knee jerk often gets stronger. It is not just a distraction, because the trick works even on people who know what it is for.\n\nThe spinal cord may also be cleverer than textbooks say. In 2019, a team at Western University in Canada asked volunteers to hold one hand still while a robot nudged it. The bump turned the wrist and the elbow at the same time. A simple reflex would just undo the stretch in each muscle. Instead, the fastest responses, too quick to involve the brain, helped return the hand to its place. In other words, the spinal cord had combined information from two joints.\n\nNot every fast response is a reflex of the spinal cord. Blinking and the narrowing of your pupils in bright light are handled in the brainstem, the lowest part of the brain. And catching a ball is no reflex at all, however quick it seems. It is a skill that your brain has learned through practice."
+    },
+    "vi": {
+      "kids": "Ối! Ngón tay bạn chạm phải gai xương rồng. Vèo! Bàn tay đã rụt lại rồi.\n\nBạn chẳng cần nghĩ gì cả. Cử động nhanh ấy gọi là phản xạ. Một tin nhắn chạy từ ngón tay đến tủy sống, bó thần kinh to nằm bên trong lưng bạn. Tủy sống ra lệnh ngay: \"Rụt lại!\"\n\nMột thoáng sau, não mới biết chuyện. Lúc đó bạn mới kêu \"Ối!\". Phản xạ giúp giữ cho bạn an toàn. Em bé mới sinh cũng có phản xạ đấy!",
+      "explorer": "Phản xạ là cử động nhanh mà cơ thể thực hiện, không cần chờ bạn quyết định. Nó tiết kiệm thời gian nhờ đi đường tắt.\n\nGiả sử bạn giẫm phải một mảnh đồ chơi xếp hình. Các cảm biến trong da gửi tin theo dây thần kinh đến tủy sống ở lưng. Ở đó, một tế bào trung gian chuyển tin sang dây thần kinh khác, và dây này bảo cơ chân nhấc bàn chân lên. Cùng lúc ấy, chân kia chuẩn bị đỡ cả người để bạn khỏi ngã. Não cũng nhận được tin, nhưng bàn chân thì đã nhấc lên rồi.\n\nPhản xạ nổi tiếng nhất là cú đá đầu gối. Bác sĩ gõ nhẹ ngay dưới đầu gối, thế là cẳng chân bạn bật ra. Đường đi này còn ngắn hơn vì không qua tế bào trung gian. Cơ bắt đầu làm việc chỉ sau khoảng 18 phần nghìn giây. Như vậy là nhanh hơn chừng mười lần so với khi bạn chủ động bấm một cái nút!",
+      "adult": "Nếu gặp nguy hiểm nào cũng phải chờ quyết định, chúng ta sẽ bị thương thường xuyên hơn. Bấm nút khi thấy đèn sáng mất khoảng một phần năm giây. Phản xạ có thể nhanh hơn nhiều vì được xử lý ngay ở tủy sống mà không cần hỏi não trước.\n\nCú đá đầu gối là ví dụ đơn giản nhất. Năm 1875, hai bác sĩ người Đức là Wilhelm Erb và Karl Westphal cùng mô tả nó. Cú gõ dưới xương bánh chè kéo gân, làm cơ đùi giãn ra trong chớp mắt. Cảm biến trong cơ nhận thấy điều đó. Dây thần kinh của nó nối thẳng với dây thần kinh làm chính cơ ấy co lại, và cẳng chân đá ra. Cả chuyến đi đến tủy sống rồi quay về mất khoảng 18 mili giây.\n\nSao lại cần một phản xạ dành cho việc bị gõ vào đầu gối? Thật ra nó không sinh ra vì chiếc búa của bác sĩ. Chính mạch thần kinh ấy làm việc suốt cả ngày mà bạn không hay. Mỗi khi người bạn hơi nghiêng, cơ bị giãn ra rồi tự kéo bạn đứng thẳng lại.\n\nCó những phản xạ chỉ thuộc về buổi đầu đời. Đặt ngón tay vào lòng bàn tay một em bé sơ sinh, bàn tay nhỏ xíu sẽ nắm lấy. Kiểu nắm này có từ trước khi sinh và thường mất đi khi bé khoảng sáu tháng, lúc bé học cách chủ động dùng tay. Bác sĩ hay kiểm tra những phản xạ như vậy để biết dây thần kinh có làm việc tốt không.",
+      "deep_dive": "Các đường phản xạ dài ngắn khác nhau. Phản xạ đầu gối chỉ có một chỗ nối trong tủy sống, từ nơron cảm giác thẳng sang nơron vận động, nên được gọi là phản xạ đơn xináp. Còn khi rụt tay chân khỏi thứ gây đau, tín hiệu đi qua nhiều xináp: các nơron trung gian trong tủy sống chia tín hiệu cho nhiều cơ. Có tín hiệu làm chi gập lại, có tín hiệu bảo các cơ đối kháng thả lỏng, lại có tín hiệu bắt chéo sang bên kia cơ thể để chân còn lại duỗi cứng mà đỡ lấy bạn.\n\nTa dễ hình dung phản xạ như một cỗ máy cố định, tách biệt với não. Không phải thế. Tín hiệu từ não đi xuống liên tục khiến phản xạ mạnh lên hoặc yếu đi. Có một màn trình diễn thú vị từ thế kỷ 19: khi một người nghiến chặt răng và móc các ngón tay hai bàn tay vào nhau rồi kéo, phản xạ đầu gối thường mạnh hơn. Đó không chỉ là đánh lạc hướng, vì mẹo này vẫn có tác dụng với cả người đã biết mục đích của nó.\n\nTủy sống có lẽ cũng khôn hơn sách giáo khoa mô tả. Năm 2019, một nhóm ở Đại học Western, Canada, nhờ người tình nguyện giữ yên một bàn tay trong khi robot đẩy nhẹ vào. Cú đẩy làm xoay cổ tay và khuỷu tay cùng lúc. Nếu là phản xạ đơn giản, mỗi cơ chỉ việc chống lại độ giãn của riêng mình. Đằng này, những phản ứng nhanh nhất, nhanh đến mức não chưa kịp tham gia, lại giúp đưa bàn tay về chỗ cũ. Nói cách khác, tủy sống đã kết hợp thông tin từ hai khớp.\n\nKhông phải phản ứng nhanh nào cũng là phản xạ của tủy sống. Chớp mắt và co đồng tử khi gặp ánh sáng mạnh do thân não, phần thấp nhất của bộ não, phụ trách. Còn bắt bóng thì chẳng phải phản xạ kiểu này, dù trông có nhanh đến đâu. Đó là kỹ năng mà não học được nhờ luyện tập."
+    }
+  },
+  "didYouKnow": {
+    "en": "A newborn baby will hold on to your finger if you touch its palm. This reflex starts before birth and usually fades by about six months of age.",
+    "vi": "Nếu bạn chạm vào lòng bàn tay một em bé sơ sinh, bé sẽ nắm lấy ngón tay bạn. Phản xạ này có từ trước khi bé chào đời và thường mất đi khi bé khoảng sáu tháng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "reflex",
+        "vi": "phản xạ"
+      },
+      "meaning": {
+        "en": "A quick move your body makes without waiting for you to decide.",
+        "vi": "Cử động nhanh của cơ thể mà không cần chờ bạn quyết định."
+      }
+    },
+    {
+      "term": {
+        "en": "spinal cord",
+        "vi": "tủy sống"
+      },
+      "meaning": {
+        "en": "The thick bundle of nerves inside your backbone.",
+        "vi": "Bó thần kinh to nằm bên trong cột sống."
+      }
+    },
+    {
+      "term": {
+        "en": "sensor",
+        "vi": "cảm biến"
+      },
+      "meaning": {
+        "en": "A part that notices something, such as heat or a sharp point.",
+        "vi": "Bộ phận nhận ra điều gì đó, như hơi nóng hay vật nhọn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When does your brain find out about the cactus?",
+        "vi": "Khi nào não biết chuyện cây xương rồng?"
+      },
+      "choices": [
+        {
+          "en": "Before your hand moves",
+          "vi": "Trước khi tay cử động"
+        },
+        {
+          "en": "Never",
+          "vi": "Không bao giờ"
+        },
+        {
+          "en": "A moment later",
+          "vi": "Sau đó một thoáng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The spinal cord gives the order first. The news reaches your brain a little later.",
+        "vi": "Tủy sống ra lệnh trước. Lát sau tin mới tới não."
+      }
+    },
+    {
+      "question": {
+        "en": "What does a newborn do if you touch its palm?",
+        "vi": "Em bé sơ sinh làm gì khi bạn chạm vào lòng bàn tay bé?"
+      },
+      "choices": [
+        {
+          "en": "It waves at you",
+          "vi": "Vẫy tay chào bạn"
+        },
+        {
+          "en": "It holds on to your finger",
+          "vi": "Nắm lấy ngón tay bạn"
+        },
+        {
+          "en": "It pulls its hand away",
+          "vi": "Rụt tay lại"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "This is a reflex too. Babies have it even before they are born.",
+        "vi": "Đó cũng là một phản xạ. Các bé có nó từ trước khi chào đời."
+      }
+    }
+  ],
+  "related": [
+    "how-nerves-carry-messages",
+    "why-you-blink",
+    "why-you-sneeze"
+  ],
+  "sources": [
+    {
+      "title": "Frontiers for Young Minds: Reflexes",
+      "url": "https://kids.frontiersin.org/articles/10.3389/frym.2017.00010"
+    },
+    {
+      "title": "Western University: Spinal cords contribute to sophisticated hand function",
+      "url": "https://news.westernu.ca/2019/02/spinal-cords-contribute-sophisticated-hand-function/"
+    },
+    {
+      "title": "Wikipedia: Patellar reflex",
+      "url": "https://en.wikipedia.org/wiki/Patellar_reflex"
+    },
+    {
+      "title": "Wikipedia: Withdrawal reflex",
+      "url": "https://en.wikipedia.org/wiki/Withdrawal_reflex"
+    },
+    {
+      "title": "Wikipedia: Palmar grasp reflex",
+      "url": "https://en.wikipedia.org/wiki/Palmar_grasp_reflex"
+    },
+    {
+      "title": "Wikipedia: Mental chronometry",
+      "url": "https://en.wikipedia.org/wiki/Mental_chronometry"
+    },
+    {
+      "title": "Wikipedia: Jendrassik maneuver",
+      "url": "https://en.wikipedia.org/wiki/Jendrassik_maneuver"
+    }
+  ]
+}

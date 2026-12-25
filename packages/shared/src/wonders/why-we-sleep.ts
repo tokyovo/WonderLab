@@ -61,7 +61,7 @@ export const whyWeSleep = defineWonder({
     },
     {
       question: t("Why can a bright screen at bedtime make it harder to fall asleep?", "Vì sao nhìn màn hình sáng trước giờ ngủ lại khó ngủ hơn?"),
-      choices: [t("It uses up your dreams", "Nó dùng hết giấc mơ"), t("Its light tells the brain it's still day", "Ánh sáng báo cho não rằng trời còn sáng"), t("It makes the room colder", "Nó làm phòng lạnh đi")],
+      choices: [t("It uses up your dreams", "Nó dùng hết giấc mơ"), t("Its light tells the brain it's still day", "Ánh sáng làm não tưởng còn ban ngày"), t("It makes the room as cold as the South Pole", "Nó làm phòng ngủ lạnh như Nam Cực vậy")],
       correct: 1,
       why: t("Bright light can stop the brain releasing melatonin, its night-time signal.", "Ánh sáng mạnh có thể khiến não không tiết melatonin, tín hiệu báo đêm."),
     },

@@ -131,9 +131,9 @@ export const livingOnTheSpaceStation = defineTopic({
         didYouKnow: "The station is 109 meters from end to end, about as long as a football field.",
         quiz: {
           question: "What keeps the station from hitting the ground?",
-          choices: ["It moves sideways so fast that Earth curves away below it", "There is no gravity up there", "Its engines push up all the time"],
+          choices: ["It falls around Earth, not onto it", "There is no gravity at all up there", "Its engines push up all the time"],
           correctIndex: 0,
-          explanation: "It really is falling, but its sideways speed makes it fall around Earth instead of onto it.",
+          explanation: "The station really is falling. But it moves sideways so fast that Earth curves away below it.",
         },
         previewQuestion: "If gravity still pulls on the station, why does everything inside float?",
         tryAtHome: {
@@ -155,7 +155,7 @@ export const livingOnTheSpaceStation = defineTopic({
         didYouKnow: "Microgravity dulls the sense of taste, so spicy food is a favorite with many crews.",
         quiz: {
           question: "Why must fans run all the time on the station?",
-          choices: ["To push the station along", "To make the crew sleepy", "Because used air would collect in one place"],
+          choices: ["To push the station along its path", "To make the crew feel sleepy", "To keep the used air moving"],
           correctIndex: 2,
           explanation: "Warm breath does not rise in free fall, so exhaled carbon dioxide can form a bubble around a sleeper.",
         },
@@ -214,9 +214,9 @@ export const livingOnTheSpaceStation = defineTopic({
         didYouKnow: "Trạm dài 109 mét từ đầu này đến đầu kia, xấp xỉ một sân bóng đá.",
         quiz: {
           question: "Vì sao trạm vũ trụ không rơi xuống đất?",
-          choices: ["Nó lao ngang nhanh đến mức mặt đất cong đi bên dưới", "Trên đó không có trọng lực", "Động cơ lúc nào cũng đẩy nó lên"],
+          choices: ["Nó rơi vòng quanh Trái Đất", "Trên đó hoàn toàn không có trọng lực", "Động cơ lúc nào cũng đẩy nó lên"],
           correctIndex: 0,
-          explanation: "Trạm đang rơi thật, nhưng nhờ lao ngang rất nhanh, nó rơi vòng quanh Trái Đất chứ không rơi xuống đất.",
+          explanation: "Trạm đang rơi thật. Nhưng nó lao ngang nhanh đến mức mặt đất cong đi bên dưới, nên nó không rơi xuống đất.",
         },
         previewQuestion: "Trọng lực vẫn kéo trạm, vậy sao mọi thứ bên trong lại lơ lửng?",
         tryAtHome: {
@@ -238,7 +238,7 @@ export const livingOnTheSpaceStation = defineTopic({
         didYouKnow: "Trong môi trường vi trọng lực, vị giác kém nhạy đi, nên nhiều phi hành đoàn rất mê đồ ăn cay.",
         quiz: {
           question: "Vì sao quạt trên trạm phải chạy suốt?",
-          choices: ["Để đẩy trạm bay tới", "Để phi hành đoàn dễ ngủ", "Vì khí đã thở ra sẽ đọng lại một chỗ"],
+          choices: ["Để đẩy cả trạm bay tới phía trước", "Để phi hành đoàn dễ ngủ hơn", "Để khí thở ra không đọng lại"],
           correctIndex: 2,
           explanation: "Khi rơi tự do, hơi thở ấm không bay lên, nên khí carbon dioxide có thể tạo thành một bọng khí quanh người đang ngủ.",
         },
@@ -252,7 +252,7 @@ export const livingOnTheSpaceStation = defineTopic({
         didYouKnow: "Tám tấm pin mặt trời lớn của trạm cung cấp công suất từ 75 đến 90 kilowatt.",
         quiz: {
           question: "Vì sao một thùng hàng “không trọng lượng” vẫn khó dừng lại?",
-          choices: ["Vì khối lượng và quán tính của nó không đổi", "Vì không khí đẩy nó từ phía sau", "Vì trong trạm trọng lực mạnh hơn"],
+          choices: ["Vì khối lượng của nó không đổi", "Vì không khí đẩy nó từ phía sau", "Vì trong trạm trọng lực mạnh hơn"],
           correctIndex: 0,
           explanation: "Quán tính phụ thuộc vào khối lượng. Thùng hàng đang trôi sẽ trôi mãi cho đến khi có lực giữ lại.",
         },

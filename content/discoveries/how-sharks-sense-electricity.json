@@ -1,0 +1,183 @@
+{
+  "slug": "how-sharks-sense-electricity",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🦈",
+  "title": {
+    "en": "How Sharks Feel Electricity",
+    "vi": "Cá mập cảm nhận điện thế nào"
+  },
+  "hook": {
+    "en": "A fish hides under the sand, silent and still. The shark finds it anyway.",
+    "vi": "Con cá nằm im dưới cát. Vậy mà cá mập vẫn tìm ra."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The head of a tiger shark up close, with tiny dark dots scattered over its snout",
+      "vi": "Đầu một con cá mập hổ nhìn gần, trên mõm có nhiều chấm nhỏ li ti sẫm màu"
+    },
+    "credit": "cello caruso-turiello",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/702369930"
+  },
+  "guess": {
+    "question": {
+      "en": "A flat fish is buried in sand, so a shark cannot see it. What gives the fish away up close?",
+      "vi": "Một con cá dẹt vùi mình trong cát nên cá mập không nhìn thấy. Khi đến gần, điều gì làm lộ con cá?"
+    },
+    "choices": [
+      {
+        "en": "Tiny electric signals",
+        "vi": "Tín hiệu điện rất yếu"
+      },
+      {
+        "en": "Its shadow on the water",
+        "vi": "Cái bóng của nó trên mặt nước"
+      },
+      {
+        "en": "The bubbles it blows",
+        "vi": "Những bong bóng nó thổi ra"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Every living animal makes weak electricity when its muscles and nerves work. Sharks can feel it from close by.",
+      "vi": "Con vật sống nào cũng tạo ra dòng điện yếu khi cơ và dây thần kinh hoạt động. Ở gần, cá mập cảm nhận được."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look closely at a shark's nose. See the tiny dots? They are not freckles. They are little holes filled with jelly, and they feel electricity!\n\nEvery animal makes a tiny bit of electricity when it moves its muscles. Even a fish that lies still has a beating heart.\n\nA small shark called a catshark can find a flat fish hidden under the sand. It cannot see the fish. But when it swims very close, about as far as your hand is long, it feels the fish is there.",
+      "explorer": "Sharks have good noses, but smell only tells them roughly where food is. For the last bit, they use a sense that people do not have.\n\nThe skin around a shark's snout is dotted with hundreds of small holes, or more. Each one leads down a tube full of clear jelly to a group of sensing cells. These organs are called ampullae of Lorenzini, after an Italian doctor who described them in the 1600s. He had no idea what they were for.\n\nAbout 300 years later, scientists tested catsharks. They hid a living flatfish in a box of firm jelly under the sand. The sharks still went straight for it. When a thin plastic sheet covered the box, blocking most of the electricity, the sharks swam past. When two little electrodes copied the signal of a fish, the sharks attacked the electrodes!\n\nThe sense works only at short range, about 15 centimeters in those tests.",
+      "adult": "A shark hunts with its senses in turn. A scent may lead it from far away, but currents smear a smell around. For the final strike it needs something more exact, and that is electricity.\n\nAll living bodies give off faint electric fields as nerves fire and muscles tighten. Salt water carries these fields a short way. On a shark's head, small pores open into tubes filled with jelly, and at the bottom of each tube sit cells that react to tiny differences in voltage. They are the ampullae of Lorenzini.\n\nThe proof came from some neat experiments published in 1971. Living flatfish were shut in chambers made of agar, a seaweed jelly, and buried in sand. Catsharks and rays found them even so. With pieces of cut fish in the chamber, the animals were led astray, to the pipe where the smell came out. With plastic film over a living fish, they found nothing. And when electrodes gave off a fishlike signal, they bit at the electrodes and ignored real food close by.\n\nHammerheads may have taken this further. Their wide heads carry the pores across a broader strip, so one pass over the sand covers more ground, rather like a wide metal detector. In tests, though, they were not more sensitive than sandbar sharks of similar size.",
+      "deep_dive": "The electric sense of sharks is an ancient tool. Rays, sturgeon and lungfish have similar organs, while most other bony fish have lost them.\n\nAn ampulla of Lorenzini is a small sac of receptor cells at the end of a jelly-filled canal. The jelly conducts electricity about as well as sea water, while the canal wall resists it strongly. As a result, nearly the whole difference in voltage between the pore and the body falls across one thin layer of cells. Channels in those cells let in calcium, the cells signal the nerve, and the brain compares hundreds of canals that point in different ways.\n\nThe limits are astonishing. Early tests found responses to about one millionth of a volt per centimeter. Later work reports thresholds near five billionths. Yet the range stays short, because the field around a small animal fades very quickly with distance. In the classic catshark tests, a feeding response began at about 15 centimeters.\n\nHead shape changes how the sense is used. Young scalloped hammerheads have more pores, more closely packed, than young sandbar sharks. In a study at the University of Hawaii, both species bit at electrodes hidden under a plate, and they reacted to similarly weak fields. The advantage of the hammerhead seems to be the wider path it can search, plus sharper turns once it finds something.\n\nElectricity may also help with travel. In 2021, researchers placed 20 young bonnetheads in artificial magnetic fields. In a field like that of a place far to the south of their home, they tended to swim north. In a field from farther north, they showed no clear direction, perhaps because they had never been there. How a shark detects a magnetic field is not settled. Moving through one creates weak electric effects that the ampullae might pick up, but a separate magnetic sense is also possible."
+    },
+    "vi": {
+      "kids": "Hãy nhìn thật gần mũi cá mập. Bạn có thấy những chấm li ti không? Đó không phải tàn nhang đâu. Đó là những lỗ nhỏ chứa đầy chất keo, và chúng cảm nhận được điện!\n\nCon vật nào cũng tạo ra một chút xíu điện khi cơ của nó hoạt động. Ngay cả con cá nằm im thì tim vẫn đập.\n\nCó loài cá mập nhỏ gọi là cá nhám mèo, tìm được cả con cá dẹt đang trốn dưới cát. Nó không nhìn thấy con cá. Nhưng khi bơi đến rất gần, chỉ cách chừng một bàn tay, nó cảm thấy con cá ở đó.",
+      "explorer": "Cá mập có mũi rất thính, nhưng mùi chỉ cho nó biết thức ăn ở quanh đâu đó. Để tìm đúng chỗ, nó dùng một giác quan mà con người không có.\n\nDa quanh mõm cá mập có hàng trăm lỗ nhỏ, có khi nhiều hơn nữa. Mỗi lỗ dẫn vào một cái ống đầy chất keo trong, cuối ống là một nhóm tế bào cảm giác. Cơ quan này gọi là bóng Lorenzini, theo tên một bác sĩ người Ý đã mô tả nó từ thế kỷ 17. Khi ấy ông không hề biết nó dùng để làm gì.\n\nKhoảng 300 năm sau, các nhà khoa học làm thí nghiệm với cá nhám mèo. Họ giấu một con cá bơn còn sống trong hộp thạch đặc rồi vùi dưới cát. Cá nhám vẫn lao thẳng đến đó. Khi hộp được phủ một tấm nhựa mỏng, chặn gần hết tín hiệu điện, chúng bơi qua luôn. Khi hai điện cực nhỏ phát ra tín hiệu giống như của con cá, chúng tấn công chính điện cực!\n\nGiác quan này chỉ dùng được ở cự ly gần, khoảng 15 xentimét trong các thí nghiệm đó.",
+      "adult": "Khi đi săn, cá mập dùng lần lượt nhiều giác quan. Mùi có thể dẫn nó đến từ xa, nhưng dòng nước làm mùi loang ra khắp nơi. Muốn đớp trúng, nó cần thứ gì đó chính xác hơn, và đó là điện.\n\nMọi cơ thể sống đều phát ra điện trường yếu khi dây thần kinh và cơ hoạt động. Nước mặn truyền điện trường này đi được một quãng ngắn. Trên đầu cá mập có những lỗ nhỏ thông với các ống chứa đầy chất keo, và ở đáy mỗi ống là những tế bào phản ứng với chênh lệch điện áp cực nhỏ. Đó là các bóng Lorenzini.\n\nBằng chứng đến từ những thí nghiệm khéo léo công bố năm 1971. Người ta nhốt cá bơn còn sống trong hộp làm bằng thạch agar rồi vùi xuống cát. Cá nhám mèo và cá đuối vẫn tìm ra. Khi trong hộp chỉ có những miếng cá cắt sẵn, chúng bị lạc hướng, bơi đến chỗ cái ống có mùi thoát ra. Khi con cá sống được phủ màng nhựa, chúng không tìm thấy gì. Còn khi điện cực phát tín hiệu giống như cá, chúng cắn vào điện cực và bỏ qua thức ăn thật ở ngay bên cạnh.\n\nCá mập đầu búa có lẽ còn tận dụng tốt hơn. Cái đầu rộng giúp các lỗ trải trên một dải lớn, nên mỗi lần lướt qua đáy cát nó dò được nhiều chỗ hơn, giống như máy dò kim loại bản rộng. Tuy vậy, trong thí nghiệm, chúng không nhạy hơn loài cá mập cát có kích thước tương đương.",
+      "deep_dive": "Khả năng cảm nhận điện của cá mập là một công cụ có từ rất xa xưa. Cá đuối, cá tầm và cá phổi cũng có cơ quan tương tự, còn hầu hết các loài cá xương khác đã đánh mất nó.\n\nMột bóng Lorenzini là chiếc túi nhỏ chứa tế bào thụ cảm, nằm ở cuối một ống đầy chất keo. Chất keo dẫn điện gần giống nước biển, còn thành ống thì cản điện rất mạnh. Vì thế, gần như toàn bộ chênh lệch điện áp giữa miệng lỗ và cơ thể dồn vào một lớp tế bào mỏng. Các kênh trên tế bào mở cho canxi đi vào, tế bào báo tin cho dây thần kinh, và não so sánh tín hiệu từ hàng trăm ống hướng về nhiều phía khác nhau.\n\nĐộ nhạy của nó thật đáng kinh ngạc. Những thử nghiệm đầu tiên ghi nhận phản ứng với điện trường khoảng một phần triệu vôn trên mỗi xentimét. Về sau, có công trình báo cáo ngưỡng gần năm phần tỉ vôn. Dù vậy, tầm hoạt động vẫn ngắn, vì điện trường quanh một con vật nhỏ yếu đi rất nhanh theo khoảng cách. Trong các thí nghiệm kinh điển với cá nhám mèo, phản ứng bắt mồi bắt đầu ở khoảng 15 xentimét.\n\nHình dạng đầu quyết định cách dùng giác quan này. Cá mập đầu búa con có nhiều lỗ hơn và dày hơn so với cá mập cát con. Trong một nghiên cứu ở Đại học Hawaii, cả hai loài đều cắn vào điện cực giấu dưới tấm phẳng, và chúng phản ứng với những điện trường yếu ngang nhau. Lợi thế của cá đầu búa có vẻ là dò được một dải rộng hơn, cộng thêm khả năng ngoặt gấp khi đã phát hiện ra thứ gì đó.\n\nĐiện có thể còn giúp cá mập đi xa. Năm 2021, các nhà nghiên cứu đặt 20 con cá mập đầu xẻng còn non vào các từ trường nhân tạo. Trong từ trường giống như ở một nơi xa về phía nam nhà chúng, chúng có xu hướng bơi lên phía bắc. Trong từ trường của một nơi xa hơn về phía bắc, chúng không bơi theo hướng nào rõ rệt, có lẽ vì chưa từng đến đó. Cá mập nhận ra từ trường bằng cách nào thì chưa ngã ngũ. Khi di chuyển trong từ trường sẽ sinh ra những hiệu ứng điện rất yếu, và các bóng Lorenzini có thể cảm nhận được. Nhưng cũng có thể chúng có một giác quan từ trường riêng."
+    }
+  },
+  "didYouKnow": {
+    "en": "In one test, catsharks bit at little electrodes in the sand and ignored real pieces of fish lying nearby!",
+    "vi": "Trong một thí nghiệm, cá nhám mèo cắn vào những điện cực nhỏ dưới cát mà bỏ qua miếng cá thật nằm gần đó!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "electric signal",
+        "vi": "tín hiệu điện"
+      },
+      "meaning": {
+        "en": "A tiny bit of electricity that carries information.",
+        "vi": "Một chút điện rất nhỏ mang theo thông tin."
+      }
+    },
+    {
+      "term": {
+        "en": "electrode",
+        "vi": "điện cực"
+      },
+      "meaning": {
+        "en": "A small piece of metal that lets electricity in or out.",
+        "vi": "Mảnh kim loại nhỏ cho điện đi vào hoặc đi ra."
+      }
+    },
+    {
+      "term": {
+        "en": "prey",
+        "vi": "con mồi"
+      },
+      "meaning": {
+        "en": "An animal that another animal hunts for food.",
+        "vi": "Con vật bị con khác săn để ăn thịt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What are the tiny dots on a shark's nose?",
+        "vi": "Những chấm li ti trên mũi cá mập là gì?"
+      },
+      "choices": [
+        {
+          "en": "Freckles from the sun",
+          "vi": "Tàn nhang do nắng"
+        },
+        {
+          "en": "Old bites from fish",
+          "vi": "Vết cá cắn từ trước"
+        },
+        {
+          "en": "Holes filled with jelly",
+          "vi": "Những lỗ chứa chất keo"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Each hole leads to cells that can feel very weak electricity in the water.",
+        "vi": "Mỗi lỗ dẫn tới những tế bào cảm nhận được dòng điện rất yếu trong nước."
+      }
+    },
+    {
+      "question": {
+        "en": "Catsharks could choose between electrodes and pieces of fish nearby. What did they bite?",
+        "vi": "Cá nhám mèo có thể chọn điện cực hoặc miếng cá ở gần đó. Chúng đã cắn gì?"
+      },
+      "choices": [
+        {
+          "en": "The pieces of fish",
+          "vi": "Miếng cá"
+        },
+        {
+          "en": "The electrodes",
+          "vi": "Điện cực"
+        },
+        {
+          "en": "Nothing at all",
+          "vi": "Chẳng cắn gì cả"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The electrodes gave off a signal like a living fish. Up close, that mattered more than the smell of food.",
+        "vi": "Điện cực phát ra tín hiệu giống như cá sống. Khi ở gần, tín hiệu đó quan trọng hơn cả mùi thức ăn."
+      }
+    }
+  ],
+  "related": [
+    "how-electric-eels-shock",
+    "how-bats-see-with-sound",
+    "how-magnets-work",
+    "how-sea-turtles-find-home"
+  ],
+  "sources": [
+    {
+      "title": "Quantum Universe Institute, Netherlands: Electrosensitivity in sharks and rays",
+      "url": "https://www.quantumuniverse.nl/electrosensitivity-in-sharks-and-rays"
+    },
+    {
+      "title": "University of Texas Marine Science Institute: Ampullae of Lorenzini",
+      "url": "https://utmsi.utexas.edu/science-and-the-sea/radio-program/ampullae-of-lorenzini/"
+    },
+    {
+      "title": "American Physiological Society, via ScienceDaily: Why the hammerhead's head has its shape",
+      "url": "https://www.sciencedaily.com/releases/2002/09/020902072646.htm"
+    },
+    {
+      "title": "Cell Press, via EurekAlert: Sharks use Earth's magnetic fields",
+      "url": "https://www.eurekalert.org/news-releases/836691"
+    },
+    {
+      "title": "National Geographic: Sharks can navigate via Earth's magnetic field",
+      "url": "https://www.nationalgeographic.com/animals/article/sharks-can-navigate-via-earths-magnetic-field-study-confirms-for-the-first-time"
+    },
+    {
+      "title": "Wikipedia: Ampullae of Lorenzini",
+      "url": "https://en.wikipedia.org/wiki/Ampullae_of_Lorenzini"
+    }
+  ]
+}

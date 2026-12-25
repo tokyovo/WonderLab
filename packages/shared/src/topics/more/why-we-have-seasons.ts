@@ -170,7 +170,7 @@ export const whyWeHaveSeasons = defineTopic({
         didYouKnow: "Earth's tilt is now about 23.4 degrees and is slowly getting smaller.",
         quiz: {
           question: "What would happen if Earth's tilt grew to 24.5 degrees?",
-          choices: ["Seasons would disappear", "The year would become longer", "Differences between summer and winter would grow"],
+          choices: ["The seasons would disappear completely", "The year would become a few days longer", "Summer and winter would differ more"],
           correctIndex: 2,
           explanation: "A larger tilt moves the overhead Sun farther from the equator, which makes the seasons stronger.",
         },
@@ -253,7 +253,7 @@ export const whyWeHaveSeasons = defineTopic({
         didYouKnow: "Hiện nay trục Trái Đất nghiêng khoảng 23,4 độ, và độ nghiêng này đang giảm dần rất chậm.",
         quiz: {
           question: "Nếu độ nghiêng của Trái Đất tăng lên 24,5 độ thì sao?",
-          choices: ["Các mùa sẽ biến mất", "Một năm sẽ dài hơn", "Mùa hè và mùa đông sẽ khác nhau rõ hơn"],
+          choices: ["Các mùa sẽ dần biến mất hoàn toàn", "Một năm sẽ dài thêm vài ngày", "Mùa hè và mùa đông khác nhau rõ hơn"],
           correctIndex: 2,
           explanation: "Nghiêng nhiều hơn thì nơi Mặt Trời đứng đỉnh đầu đi xa xích đạo hơn, nên các mùa mạnh hơn.",
         },

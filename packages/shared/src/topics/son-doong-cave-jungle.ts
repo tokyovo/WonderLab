@@ -89,7 +89,7 @@ export const sonDoongCaveJungle = defineTopic({
     en: {
       question: "Guess first: how can a forest grow inside a cave?",
       choices: [
-        "Parts of the roof collapsed, letting in sunlight and rain",
+        "Part of the roof fell in and let in light",
         "The trees grow without any light",
         "Explorers planted it and lit it with lamps",
       ],
@@ -100,7 +100,7 @@ export const sonDoongCaveJungle = defineTopic({
     vi: {
       question: "Đoán trước: làm sao rừng có thể mọc bên trong hang động?",
       choices: [
-        "Một phần trần hang sập xuống, cho ánh nắng và nước mưa lọt vào",
+        "Một phần trần hang sập, ánh nắng lọt vào",
         "Cây cối mọc được mà không cần ánh sáng",
         "Các nhà thám hiểm trồng rừng rồi thắp đèn cho cây",
       ],
@@ -170,9 +170,9 @@ export const sonDoongCaveJungle = defineTopic({
         quiz: {
           question: "Why does fog form inside Sơn Đoòng?",
           choices: [
-            "The underground river boils",
-            "Warm, moist air meets cooler air and its water vapor condenses",
-            "Bats breathe out clouds",
+            "The underground river boils all day long",
+            "Warm, moist air cools and condenses",
+            "Thousands of bats breathe out clouds",
           ],
           correctIndex: 1,
           explanation:
@@ -204,7 +204,7 @@ export const sonDoongCaveJungle = defineTopic({
         quiz: {
           question: "What made the forest inside Sơn Đoòng possible?",
           choices: [
-            "Collapsed roof sections that opened skylights to sun and rain",
+            "Skylights where the roof fell in",
             "Heat rising from the underground river",
             "Plants that need no light at all",
           ],
@@ -231,11 +231,11 @@ export const sonDoongCaveJungle = defineTopic({
           choices: [
             "Photosynthesis in the doline forest",
             "Calcite precipitation on flowstone",
-            "Mixing two nearly saturated air masses at different temperatures",
+            "Mixing two nearly saturated air masses",
           ],
           correctIndex: 2,
           explanation:
-            "Saturation vapor pressure rises steeply with temperature, so a blend of two nearly saturated air masses can hold less vapor than they carried, and the excess condenses.",
+            "Take two nearly saturated air masses at different temperatures. Saturation vapor pressure rises steeply with temperature, so their blend can hold less vapor than they carried, and the excess condenses.",
         },
         previewQuestion: "What controls where fog forms inside a giant cave?",
         openQuestions: [
@@ -260,9 +260,9 @@ export const sonDoongCaveJungle = defineTopic({
         quiz: {
           question: "Điều gì cho ánh nắng lọt vào hang Sơn Đoòng?",
           choices: [
-            "Những hòn đá phát sáng",
+            "Những hòn đá tự phát sáng trong bóng tối",
             "Đèn do các nhà thám hiểm để lại",
-            "Những lỗ hổng khổng lồ nơi trần hang sập xuống",
+            "Những lỗ hổng nơi trần hang sập",
           ],
           correctIndex: 2,
           explanation:
@@ -293,13 +293,13 @@ export const sonDoongCaveJungle = defineTopic({
         quiz: {
           question: "Vì sao trong hang Sơn Đoòng có sương mù?",
           choices: [
-            "Vì nước sông ngầm sôi lên",
-            "Vì không khí ấm, ẩm gặp không khí mát hơn khiến hơi nước ngưng tụ",
-            "Vì đàn dơi thở ra mây",
+            "Vì nước sông ngầm sôi lên sùng sục",
+            "Vì không khí ấm, ẩm bị lạnh đi",
+            "Vì hàng nghìn con dơi thở ra mây",
           ],
           correctIndex: 1,
           explanation:
-            "Khi không khí ẩm lạnh đi, hơi nước vô hình trong đó biến thành những giọt nước li ti lơ lửng, chính là sương mù.",
+            "Khi không khí ấm, ẩm gặp không khí mát hơn, hơi nước vô hình trong đó ngưng thành những giọt nước li ti lơ lửng, chính là sương mù.",
         },
         previewQuestion: "Làm sao một hang động lại có thời tiết riêng?",
         tryAtHome: {
@@ -327,7 +327,7 @@ export const sonDoongCaveJungle = defineTopic({
         quiz: {
           question: "Điều gì giúp khu rừng trong hang Sơn Đoòng tồn tại?",
           choices: [
-            "Những đoạn trần hang sập xuống, mở giếng trời đón nắng và mưa",
+            "Giếng trời mở ra khi trần hang sập",
             "Hơi nóng bốc lên từ dòng sông ngầm",
             "Những loài cây không cần chút ánh sáng nào",
           ],
@@ -354,11 +354,11 @@ export const sonDoongCaveJungle = defineTopic({
           choices: [
             "Sự quang hợp của rừng dưới hố sụt",
             "Sự kết tủa calcite trên vách đá",
-            "Sự hòa trộn hai khối khí gần bão hòa ở nhiệt độ khác nhau",
+            "Hai khối khí gần bão hòa trộn vào nhau",
           ],
           correctIndex: 2,
           explanation:
-            "Áp suất hơi bão hòa tăng rất nhanh theo nhiệt độ, nên hỗn hợp của hai khối khí gần bão hòa giữ được ít hơi nước hơn tổng lượng chúng mang theo, và phần dư ngưng tụ lại.",
+            "Áp suất hơi bão hòa tăng rất nhanh theo nhiệt độ. Vì thế, khi hai khối khí gần bão hòa ở nhiệt độ khác nhau trộn lại, hỗn hợp giữ được ít hơi nước hơn tổng lượng chúng mang theo, và phần dư ngưng tụ.",
         },
         previewQuestion: "Điều gì quyết định nơi sương mù hình thành trong một hang động khổng lồ?",
         openQuestions: [

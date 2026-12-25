@@ -62,7 +62,7 @@ export const dongSonBronzeDrums = defineWonder({
     },
     {
       question: t("How do we know that Đông Sơn people used boats?", "Nhờ đâu ta biết người Đông Sơn đi thuyền?"),
-      choices: [t("They wrote it in a book", "Họ viết lại trong sách"), t("They put boats on their drums", "Họ khắc hình thuyền lên trống"), t("An old photo shows it", "Có một bức ảnh cũ")],
+      choices: [t("They wrote it in a book", "Họ viết lại trong sách"), t("They put boats on their drums", "Họ khắc hình thuyền lên trống"), t("An old photo shows them rowing", "Có bức ảnh cũ chụp họ đang chèo")],
       correct: 1,
       why: t("The pictures on the drums show us parts of their life.", "Hình trên trống cho ta thấy một phần cuộc sống của họ."),
     },

@@ -1,0 +1,176 @@
+{
+  "slug": "why-manholes-are-round",
+  "category": "science",
+  "color": "earth",
+  "icon": "🕳️",
+  "title": {
+    "en": "Why Are Many Manhole Covers Round?",
+    "vi": "Vì sao nắp cống thường tròn?"
+  },
+  "hook": {
+    "en": "A square lid can drop into its own hole. A round one cannot.",
+    "vi": "Nắp vuông có thể rơi xuống chính cái hố của nó. Nắp tròn thì không."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a square lid slipping into a square hole corner to corner, next to a round lid too wide for its round hole",
+      "vi": "Hình vẽ nắp vuông lọt xuống hố vuông theo đường chéo, bên cạnh nắp tròn quá rộng nên không lọt qua hố tròn"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Which lid can never fall through its own hole, whichever way you turn it?",
+      "vi": "Nắp nào không bao giờ rơi lọt qua hố của nó, dù xoay kiểu gì?"
+    },
+    "choices": [
+      {
+        "en": "A square one",
+        "vi": "Nắp hình vuông"
+      },
+      {
+        "en": "A round one",
+        "vi": "Nắp hình tròn"
+      },
+      {
+        "en": "A long rectangle",
+        "vi": "Nắp hình chữ nhật dài"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "A circle is equally wide in every direction. A square hole is wider from corner to corner, so a square lid can slip in.",
+      "vi": "Hình tròn rộng bằng nhau theo mọi hướng. Hố vuông thì rộng hơn theo đường chéo, nên nắp vuông có thể lọt xuống."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Under the street there are pipes and tunnels. Workers climb down to them through a hole. A heavy lid covers the hole, and in many cities that lid is round.\n\nWhy round? A square lid can be turned until it slips into its own hole. Splash! A round lid cannot do that. It is too wide, whichever way you turn it.\n\nRound lids are also easy to move. Workers can roll them like a wheel!\n\nStay away from an open hole. Only trained workers should go near one.",
+      "explorer": "Take a square and measure it from side to side. Now measure from corner to corner. The second line is much longer. That is the trouble with a square lid. Stand it up, turn it toward the corners of the hole, and it can drop straight in.\n\nA circle has no corners. It is the same width in every direction. A small rim inside the hole makes the opening a little narrower than the lid, so the lid can never get through.\n\nThere are more good reasons. A round lid fits however you turn it. It uses less metal than a square lid of the same width. And it can weigh over 90 kilograms, so rolling it is far easier than carrying it.\n\nStill, not every city agrees. In Britain, almost all of these covers are square or rectangular!",
+      "adult": "In the 1990s, Microsoft became known for asking people this in job interviews: why are manhole covers round? The company was not after one correct answer. It wanted to see how people think, and there really are several good answers.\n\nThe most famous is safety. A square is about 41 percent longer from corner to corner than from side to side, so a square lid turned the right way can fall into its hole. A circle has the same width in all directions. Resting on a slightly narrower rim, it cannot fall, however clumsily it is handled.\n\nThe others are practical. The shaft below is often a round tube, a shape that stands up well to the push of the soil around it. A round lid needs no lining up, takes less metal than a square one of equal width, and can be rolled by a worker who could never lift it. Covers in New York weigh roughly 90 to 136 kilograms.\n\nNone of this makes round the only choice. British covers are nearly always square or rectangular. With a wide enough rim, or with hinges, such lids can be safe too. The city of Nashua in the United States even had triangular ones that pointed the way the water flowed below.",
+      "deep_dive": "Is the circle the only shape that cannot fall through its own hole? Surprisingly, no. Draw a triangle with three equal sides. From each corner, draw an arc that joins the other two. The bulging triangle you get is just as wide in one direction as in any other. It is called a Reuleaux triangle, after a German engineer of the 19th century, although Leonhard Euler had studied such shapes long before him.\n\nMathematicians call these shapes curves of constant width, and there are endlessly many. They share a strange property, proved by Joseph-Émile Barbier in 1860. If two of them have the same width, they also have the same distance around, namely pi times the width. What differs is the area. The circle holds the most and the Reuleaux triangle the least, about a tenth less.\n\nSo a cover shaped like that would be safe and would even save a little metal. Why do we hardly see any? A circle is much easier to make, and it drops into place at any angle, while a bulging triangle has to be turned until it fits.\n\nSuch shapes do turn up in your pocket, though. Britain's 20 and 50 pence coins have seven gently curved sides. A machine can measure their width whichever way they roll in, and they are less likely to jam.\n\nYou could also lay a board on rollers with this shape, and it would glide along perfectly level. But they would make terrible wheels. The top stays at the same height while the center bobs up and down, so an axle would shake.\n\nThere is one job where even a round, heavy lid is not enough. The air rushing under a modern racing car can suck a cover right out of the road. Before a race on city streets, the covers are welded or locked down."
+    },
+    "vi": {
+      "kids": "Dưới lòng đường có nhiều đường ống và đường hầm. Các cô chú công nhân leo xuống đó qua một cái hố. Người ta đậy hố bằng một chiếc nắp rất nặng, và ở nhiều thành phố, chiếc nắp ấy hình tròn.\n\nVì sao lại tròn? Nắp vuông có thể bị xoay nghiêng rồi lọt xuống chính cái hố của nó. Tõm! Nắp tròn thì không thể. Xoay kiểu gì nó cũng rộng hơn miệng hố.\n\nNắp tròn còn dễ di chuyển nữa. Công nhân có thể lăn nó như lăn bánh xe!\n\nBạn nhớ tránh xa hố đang mở nhé. Chỉ những người thợ được huấn luyện mới nên đến gần.",
+      "explorer": "Lấy một hình vuông và đo từ cạnh này sang cạnh kia. Rồi đo từ góc này sang góc đối diện. Đường thứ hai dài hơn hẳn. Đó chính là rắc rối của nắp vuông. Dựng nó lên, xoay theo đường chéo của miệng hố, và nó có thể rơi tọt xuống.\n\nHình tròn không có góc. Theo hướng nào nó cũng rộng bằng nhau. Trong miệng hố có một gờ nhỏ khiến lỗ hẹp hơn nắp một chút, nên nắp tròn không bao giờ lọt qua được.\n\nCòn nhiều lí do hay khác. Nắp tròn xoay hướng nào cũng khớp. Nó tốn ít kim loại hơn nắp vuông có cùng bề rộng. Nó lại có thể nặng hơn 90 ki-lô-gam, nên lăn đi dễ hơn khiêng nhiều.\n\nDù vậy, không phải nơi nào cũng chọn hình tròn. Ở Anh, hầu hết nắp hố loại này là hình vuông hoặc hình chữ nhật!",
+      "adult": "Vào những năm 1990, Microsoft nổi tiếng vì hay hỏi người đi xin việc câu này: vì sao nắp cống lại tròn? Công ty không chờ một đáp án đúng duy nhất. Họ muốn xem người ta suy nghĩ ra sao, và quả thật có nhiều câu trả lời hợp lí.\n\nCâu trả lời nổi tiếng nhất là vì an toàn. Đường chéo của hình vuông dài hơn cạnh khoảng 41 phần trăm, nên nắp vuông xoay đúng chiều có thể rơi xuống hố. Hình tròn thì rộng như nhau theo mọi hướng. Nằm trên một gờ hẹp hơn một chút, nó không thể rơi, dù người ta có lóng ngóng đến đâu.\n\nNhững lí do khác thì rất thực tế. Phần giếng bên dưới thường là ống tròn, vì hình này chịu lực ép của đất xung quanh rất tốt. Nắp tròn không cần căn cho khớp góc, tốn ít kim loại hơn nắp vuông cùng bề rộng, và một người thợ có thể lăn nó đi dù không tài nào nhấc nổi. Nắp cống ở New York nặng khoảng 90 đến 136 ki-lô-gam.\n\nNhưng như thế không có nghĩa hình tròn là lựa chọn duy nhất. Nắp cống ở Anh gần như luôn là hình vuông hoặc hình chữ nhật. Nếu gờ đủ rộng hoặc có bản lề, những loại nắp ấy vẫn an toàn. Thành phố Nashua ở Mỹ thậm chí từng dùng nắp hình tam giác, chỉ theo hướng nước chảy bên dưới.",
+      "deep_dive": "Có phải chỉ hình tròn mới không lọt qua được hố của chính nó? Thật bất ngờ, câu trả lời là không. Hãy vẽ một tam giác đều. Từ mỗi đỉnh, vẽ một cung tròn nối hai đỉnh còn lại. Bạn được một hình tam giác phồng, đo theo hướng nào cũng rộng như nhau. Nó được gọi là tam giác Reuleaux, theo tên một kĩ sư Đức ở thế kỉ 19, dù Leonhard Euler đã nghiên cứu những hình như thế từ trước đó rất lâu.\n\nCác nhà toán học gọi chúng là đường cong có bề rộng không đổi, và có vô số hình như vậy. Chúng có chung một tính chất kì lạ, được Joseph-Émile Barbier chứng minh vào năm 1860. Nếu hai hình có cùng bề rộng thì chu vi của chúng cũng bằng nhau, và bằng số pi nhân với bề rộng. Chỉ có diện tích là khác. Hình tròn có diện tích lớn nhất, còn tam giác Reuleaux nhỏ nhất, kém khoảng một phần mười.\n\nVậy là một chiếc nắp hình tam giác phồng vẫn an toàn, lại còn tiết kiệm được chút kim loại. Vì sao ta hầu như không thấy chúng? Hình tròn dễ chế tạo hơn nhiều và đặt góc nào cũng vừa, còn tam giác phồng thì phải xoay cho đến khi khớp.\n\nTuy thế, những hình này lại có thể nằm ngay trong túi áo. Đồng 20 xu và 50 xu của Anh có bảy cạnh hơi cong. Máy có thể đo bề rộng của chúng dù đồng xu lăn vào theo hướng nào, và chúng cũng ít bị kẹt hơn.\n\nBạn còn có thể đặt một tấm ván lên những con lăn có hình dạng này, và tấm ván sẽ trượt đi thăng bằng, không hề nhấp nhô. Nhưng dùng chúng làm bánh xe thì hỏng bét. Phần đỉnh luôn giữ nguyên độ cao, còn phần tâm lại nhấp nhô lên xuống, nên trục xe sẽ rung lắc.\n\nCó một nơi mà ngay cả nắp tròn và nặng cũng chưa đủ an toàn. Luồng khí chạy dưới gầm xe đua hiện đại có thể hút bật nắp cống khỏi mặt đường. Trước mỗi cuộc đua trên đường phố, người ta phải hàn hoặc khóa chặt các nắp cống lại."
+    }
+  },
+  "didYouKnow": {
+    "en": "Britain's 50 pence coin has seven curved sides, but it is equally wide in every direction, just like a circle!",
+    "vi": "Đồng 50 xu của Anh có bảy cạnh cong, nhưng đo theo hướng nào nó cũng rộng như nhau, giống hệt hình tròn!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "manhole",
+        "vi": "hố ga (hố xuống cống)"
+      },
+      "meaning": {
+        "en": "A hole in the street that lets workers reach the pipes below.",
+        "vi": "Hố trên mặt đường để công nhân xuống chỗ đường ống bên dưới."
+      }
+    },
+    {
+      "term": {
+        "en": "width",
+        "vi": "bề rộng"
+      },
+      "meaning": {
+        "en": "How far it is from one side of something to the other.",
+        "vi": "Khoảng cách từ bên này sang bên kia của một vật."
+      }
+    },
+    {
+      "term": {
+        "en": "diagonal",
+        "vi": "đường chéo"
+      },
+      "meaning": {
+        "en": "A line from one corner of a square to the opposite corner.",
+        "vi": "Đường nối hai góc đối diện của hình vuông."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why can a round lid not fall into its hole?",
+        "vi": "Vì sao nắp tròn không rơi xuống hố của nó được?"
+      },
+      "choices": [
+        {
+          "en": "It is glued to the street",
+          "vi": "Vì nó được dán chặt vào mặt đường"
+        },
+        {
+          "en": "It floats on the air",
+          "vi": "Vì nó nổi trên không khí"
+        },
+        {
+          "en": "It is too wide every way",
+          "vi": "Vì xoay kiểu gì nó cũng quá rộng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A circle has the same width in every direction.",
+        "vi": "Hình tròn rộng bằng nhau theo mọi hướng."
+      }
+    },
+    {
+      "question": {
+        "en": "How can workers move a heavy round lid?",
+        "vi": "Công nhân có thể di chuyển chiếc nắp tròn nặng bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "They roll it like a wheel",
+          "vi": "Lăn nó như bánh xe"
+        },
+        {
+          "en": "They fold it in half",
+          "vi": "Gấp đôi nó lại"
+        },
+        {
+          "en": "They throw it",
+          "vi": "Ném nó đi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Rolling is much easier than carrying something so heavy.",
+        "vi": "Lăn dễ hơn nhiều so với khiêng một vật nặng như thế."
+      }
+    }
+  ],
+  "related": [
+    "what-is-pi",
+    "why-bees-build-hexagons",
+    "what-is-a-mobius-strip",
+    "how-tangrams-work"
+  ],
+  "sources": [
+    {
+      "title": "Live Science: Why are manhole covers round?",
+      "url": "https://www.livescience.com/32441-why-are-manhole-covers-round.html"
+    },
+    {
+      "title": "Grinnell College: Why are manhole covers round?",
+      "url": "https://grinnell.edu/news/why-are-manhole-covers-round"
+    },
+    {
+      "title": "University of Edinburgh: Applications of shapes of constant width",
+      "url": "https://www.maths.ed.ac.uk/~csangwin/howroundcom/roundness/applications.html"
+    },
+    {
+      "title": "Wikipedia: Manhole cover",
+      "url": "https://en.wikipedia.org/wiki/Manhole_cover"
+    },
+    {
+      "title": "Wikipedia: Curve of constant width",
+      "url": "https://en.wikipedia.org/wiki/Curve_of_constant_width"
+    }
+  ]
+}

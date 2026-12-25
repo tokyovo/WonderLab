@@ -101,9 +101,9 @@ export const howYouTasteFood = defineTopic({
         didYouKnow: "The “tongue map” in old schoolbooks is wrong. Every taste can be noticed all over the tongue.",
         quiz: {
           question: "What does your brain mix together to make flavor?",
-          choices: ["Only the five tastes", "Taste and hearing", "Taste, smell, touch and temperature"],
+          choices: ["Only the five basic tastes", "Taste and hearing together", "Taste, smell, and touch"],
           correctIndex: 2,
-          explanation: "Flavor is built from several senses, and smell is a very big part of it.",
+          explanation: "Flavor is built from several senses. Temperature counts too, and smell is a very big part of it.",
         },
         previewQuestion: "Why is it hard to tell chocolate from orange without your nose?",
         tryAtHome: {
@@ -120,7 +120,7 @@ export const howYouTasteFood = defineTopic({
         didYouKnow: "Taste cells and smell cells are regularly replaced throughout life. The sound-sensing cells of the inner ear are not.",
         quiz: {
           question: "Where did the tongue map come from?",
-          choices: ["Small measured differences that were later exaggerated", "A survey of professional cooks", "The first microscope pictures of taste buds"],
+          choices: ["Small differences that got exaggerated", "A survey of professional cooks", "The first microscope pictures of taste buds"],
           correctIndex: 0,
           explanation: "A 1901 study found slight differences in sensitivity, and later authors drew them as separate zones.",
         },
@@ -134,9 +134,9 @@ export const howYouTasteFood = defineTopic({
         didYouKnow: "The sweet receptor also works in your gut, where it helps the intestine sense and absorb sugar.",
         quiz: {
           question: "What did Hänig's 1901 study actually measure?",
-          choices: ["The number of papillae in each zone", "The weakest solution people could detect at each spot", "Which foods people liked best"],
+          choices: ["The number of papillae in each zone", "The weakest taste people could notice", "Which foods people around him liked best"],
           correctIndex: 1,
-          explanation: "He measured thresholds. The differences between places were small.",
+          explanation: "He measured thresholds, using weaker and weaker solutions at each spot. The differences between places were small.",
         },
         previewQuestion: "How can a chili feel hot when nothing in your mouth is hotter?",
         openQuestions: ["Should the taste of fat be counted as a sixth basic taste?", "Do the small differences in sensitivity across the tongue have any use?", "How does the brain decide that an aroma sensed in the nose belongs to food in the mouth?"],
@@ -151,7 +151,7 @@ export const howYouTasteFood = defineTopic({
         didYouKnow: "Cay không phải là vị đâu! Ớt đánh thức những dây thần kinh chuyên báo nóng.",
         quiz: {
           question: "Vì sao khi nghẹt mũi, bạn thấy món ăn nhạt đi?",
-          choices: ["Lưỡi đi ngủ mất", "Mùi thơm không lên tới mũi được", "Món ăn bị mất muối"],
+          choices: ["Chiếc lưỡi đã đi ngủ mất rồi", "Mùi thơm không lên tới mũi", "Món ăn bị rơi mất hết muối"],
           correctIndex: 1,
           explanation: "Mùi từ miệng không bay lên được chiếc mũi đang nghẹt.",
         },
@@ -170,9 +170,9 @@ export const howYouTasteFood = defineTopic({
         didYouKnow: "“Bản đồ lưỡi” trong sách cũ là sai. Mọi vị đều có thể nhận ra ở khắp lưỡi.",
         quiz: {
           question: "Não trộn những gì để tạo ra hương vị?",
-          choices: ["Chỉ năm vị cơ bản", "Vị và âm thanh", "Vị, mùi, cảm giác chạm và nóng lạnh"],
+          choices: ["Chỉ năm vị cơ bản mà thôi", "Vị của món ăn và âm thanh", "Vị, mùi và cảm giác chạm"],
           correctIndex: 2,
-          explanation: "Hương vị được dựng từ nhiều giác quan, trong đó mùi chiếm phần rất lớn.",
+          explanation: "Hương vị được dựng từ nhiều giác quan. Nóng lạnh cũng góp phần, còn mùi chiếm phần rất lớn.",
         },
         previewQuestion: "Vì sao không có mũi thì khó phân biệt sô-cô-la với cam?",
         tryAtHome: {
@@ -203,9 +203,9 @@ export const howYouTasteFood = defineTopic({
         didYouKnow: "Thụ thể vị ngọt cũng làm việc trong ruột, giúp ruột nhận biết và hấp thu đường.",
         quiz: {
           question: "Nghiên cứu năm 1901 của Hänig thật ra đo điều gì?",
-          choices: ["Số nhú lưỡi ở mỗi vùng", "Dung dịch loãng nhất mà người ta nhận ra ở từng chỗ", "Món ăn nào được yêu thích nhất"],
+          choices: ["Số nhú lưỡi ở mỗi vùng của lưỡi", "Vị nhạt nhất mà người ta nhận ra", "Món ăn nào được yêu thích nhất"],
           correctIndex: 1,
-          explanation: "Ông đo ngưỡng nhận biết. Mức chênh giữa các vị trí khá nhỏ.",
+          explanation: "Ông đo ngưỡng nhận biết bằng những dung dịch loãng dần ở từng chỗ trên lưỡi. Mức chênh giữa các vị trí khá nhỏ.",
         },
         previewQuestion: "Vì sao ăn ớt thấy nóng dù trong miệng chẳng có gì nóng hơn?",
         openQuestions: ["Có nên xem vị của chất béo là vị cơ bản thứ sáu không?", "Những khác biệt nhỏ về độ nhạy trên lưỡi có ích gì không?", "Làm sao não quyết định rằng một mùi cảm nhận trong mũi lại thuộc về thức ăn trong miệng?"],

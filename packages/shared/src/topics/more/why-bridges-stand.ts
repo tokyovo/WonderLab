@@ -65,7 +65,7 @@ export const whyBridgesStand = defineTopic({
   prediction: {
     en: {
       question: "Guess first: which piece of paper makes the stronger bridge between two books?",
-      choices: ["A flat sheet", "The same sheet folded into a zigzag", "They are equally strong"],
+      choices: ["A smooth, flat sheet of paper", "The same sheet in a zigzag", "Both are just as strong"],
       correctIndex: 1,
       explanation: "The folds make the paper taller from top to bottom, and a taller shape is much harder to bend.",
     },
@@ -102,7 +102,7 @@ export const whyBridgesStand = defineTopic({
         didYouKnow: "In the Mekong Delta, some people cross canals on a “monkey bridge” made of bamboo or tree trunks. You need good balance!",
         quiz: {
           question: "A plank bends too much over a stream. What helps?",
-          choices: ["A pier in the middle", "A wider stream", "Jumping on it"],
+          choices: ["A pier in the middle", "A much wider stream", "Jumping up and down on it"],
           correctIndex: 0,
           explanation: "A pier makes the gaps shorter, so the plank bends much less.",
         },
@@ -157,9 +157,9 @@ export const whyBridgesStand = defineTopic({
         didYouKnow: "Mỹ Thuận Bridge crosses the Tiền River, a major branch of the Mekong. It was the first bridge to join Tiền Giang and Vĩnh Long.",
         quiz: {
           question: "Why is steel placed near the bottom of a concrete beam?",
-          choices: ["To make it heavier", "To resist tension, where concrete is weak", "To keep the concrete dry"],
+          choices: ["To make the beam much heavier", "To resist the stretching there", "To keep the concrete nice and dry"],
           correctIndex: 1,
-          explanation: "The bottom edge is stretched when the beam bends, and steel handles stretching far better than concrete.",
+          explanation: "The bottom edge is stretched when the beam bends. Concrete is weak in tension, and steel handles it far better.",
         },
         previewQuestion: "Why are bridge girders tall and narrow instead of wide and flat?",
       },
@@ -255,7 +255,7 @@ export const whyBridgesStand = defineTopic({
         didYouKnow: "Cầu Mỹ Thuận bắc qua sông Tiền, một nhánh lớn của sông Mê Công. Đây là cây cầu đầu tiên nối Tiền Giang (nay thuộc Đồng Tháp) với Vĩnh Long.",
         quiz: {
           question: "Vì sao cốt thép được đặt gần đáy dầm bê tông?",
-          choices: ["Để dầm nặng hơn", "Để chịu lực kéo, chỗ bê tông yếu", "Để bê tông luôn khô"],
+          choices: ["Để cho cây dầm nặng hơn nhiều", "Để chịu lực kéo ở mép dưới", "Để bê tông lúc nào cũng khô ráo"],
           correctIndex: 1,
           explanation: "Khi dầm cong, mép dưới bị kéo căng, mà thép chịu kéo tốt hơn bê tông rất nhiều.",
         },

@@ -1,0 +1,176 @@
+{
+  "slug": "what-is-probability",
+  "category": "science",
+  "color": "berry",
+  "icon": "🎲",
+  "title": {
+    "en": "What Is Probability?",
+    "vi": "Xác suất là gì?"
+  },
+  "hook": {
+    "en": "A coin lands on heads five times in a row. It still has no memory.",
+    "vi": "Đồng xu ra mặt ngửa năm lần liền. Nhưng nó chẳng nhớ gì cả."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of all 36 pairs of two dice, stacked by their sum from 2 to 12. The pile for 7 is the tallest",
+      "vi": "Hình vẽ 36 cặp mặt của hai con xúc xắc, xếp theo tổng từ 2 đến 12. Chồng của tổng 7 cao nhất"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A coin lands on heads five times in a row. What is most likely next?",
+      "vi": "Đồng xu ra mặt ngửa năm lần liền. Lần tới, mặt nào dễ ra hơn?"
+    },
+    "choices": [
+      {
+        "en": "Tails, because it is their turn",
+        "vi": "Mặt sấp, vì đến lượt nó rồi"
+      },
+      {
+        "en": "Heads and tails are about equal",
+        "vi": "Hai mặt gần như ngang nhau"
+      },
+      {
+        "en": "Heads, because it is lucky",
+        "vi": "Mặt ngửa, vì nó đang gặp may"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The coin cannot remember its last throws. Every throw is a fresh start.",
+      "vi": "Đồng xu không thể nhớ những lần tung trước. Mỗi lần tung là một khởi đầu mới."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Will it be heads or tails? Nobody knows before the coin lands. But we can say how likely each side is. That is called probability.\n\nA coin has two sides, and each comes up about half the time.\n\nSay you get heads five times in a row. Is it the turn of tails now? No! A coin has no memory. It does not know what happened before.\n\nNow roll two dice and add up the dots. Seven comes up most often. There are many ways to make seven!",
+      "explorer": "Probability is a number for how likely something is. Zero means it cannot happen. One means it surely will. A coin landing on heads is about one half.\n\nTwo dice are more fun. They can land in 36 different ways. Only one way makes 2, which is one and one. Six ways make 7. So 7 is six times as likely as 2!\n\nYou also meet probability in the weather forecast. A 30 percent chance of rain does not mean that it will rain for 30 percent of the day. It means that on ten days like this one, your spot would get wet on about three.\n\nAnd watch out for a famous mistake. After five heads, many people feel that tails must be next. The coin does not agree. It cannot remember a thing.",
+      "adult": "In the summer of 1654, two French mathematicians wrote each other letters about a game. Two players have put money in a pot. The first to win a certain number of rounds takes it all, but they are interrupted. What is a fair way to split the pot? Blaise Pascal and Pierre de Fermat found an answer by counting how the game could have gone on. Their letters are often called the start of probability theory.\n\nThe idea behind it is simple. If all outcomes are equally likely, count the ones you want and divide by the total. Two dice give 36 outcomes, and six of them add up to 7, so the chance is 6 in 36, or one in six.\n\nOur feelings are less reliable. After a run of heads, people expect tails, as if the coin owed them something. This is called the gambler's fallacy. Over thousands of throws, the share of heads does settle near one half. But that happens because the early run is drowned out by everything after it. No throw ever makes up for an earlier one.\n\nForecasts work with chances too. A 30 percent chance of rain means three chances in ten that measurable rain will fall where you are during that period.",
+      "deep_dive": "Take the puzzle of Pascal and Fermat with small numbers. The first to win three rounds gets the pot, and each round is a fair coin toss. The game stops at 2 to 1. The player who is behind would have to win the next two rounds, and the chance of that is one half times one half, which is one quarter. So the leader should get three quarters of the pot. What counts is not the past score alone, but the futures that are still open.\n\nThere are two ways to read such a number. For a coin, probability describes what happens in the long run. For a single event, such as rain tomorrow, it says how strongly we should expect it, given what we know. A good forecaster can be tested. Of all the days given 30 percent, about 30 in 100 should turn out wet.\n\nIs a real coin exactly fair? Three mathematicians worked out from physics that a flipped coin wobbles, and so spends slightly more time with its starting side up. They predicted that it would land that way about 51 percent of the time. To test this, a large team led from the University of Amsterdam flipped coins from 46 currencies, 350,757 times in all. The coins landed on the side they had started from 50.8 percent of the time. The size of the effect differed from person to person. Heads and tails themselves came out even.\n\nSo a coin toss is not pure chance. If you knew its speed and spin exactly, you could calculate the result. We call it random because we do not know them. With atoms it seems to be different. When a single radioactive atom will decay appears to be unpredictable, even in principle.\n\nIf you want a fair toss, the cure is easy: do not let anyone see which side faces up before the call."
+    },
+    "vi": {
+      "kids": "Đồng xu sẽ ra mặt ngửa hay mặt sấp? Trước khi nó rơi xuống, không ai biết được. Nhưng ta có thể nói mỗi mặt dễ ra đến mức nào. Đó gọi là xác suất.\n\nĐồng xu có hai mặt, và mỗi mặt xuất hiện khoảng một nửa số lần tung.\n\nGiả sử bạn tung được mặt ngửa năm lần liền. Giờ đến lượt mặt sấp chăng? Không đâu! Đồng xu không có trí nhớ. Nó chẳng biết những lần trước ra sao.\n\nBây giờ hãy gieo hai con xúc xắc rồi cộng số chấm lại. Tổng bằng bảy ra nhiều nhất. Vì có nhiều cách để được bảy lắm!",
+      "explorer": "Xác suất là con số cho biết một việc dễ xảy ra đến mức nào. Số 0 nghĩa là không thể xảy ra. Số 1 nghĩa là chắc chắn xảy ra. Xác suất để đồng xu ra mặt ngửa là khoảng một phần hai.\n\nHai con xúc xắc còn thú vị hơn. Chúng có thể rơi theo 36 cách khác nhau. Chỉ có một cách để được tổng là 2, đó là một và một. Nhưng có đến sáu cách để được 7. Vậy 7 dễ ra gấp sáu lần 2!\n\nBạn cũng gặp xác suất trong bản tin thời tiết. \"Khả năng mưa 30 phần trăm\" không có nghĩa là trời sẽ mưa trong 30 phần trăm thời gian của ngày. Nó có nghĩa là cứ mười ngày giống như hôm nay thì khoảng ba ngày chỗ bạn sẽ có mưa.\n\nVà hãy cẩn thận với một lỗi rất nổi tiếng. Sau năm lần ngửa, nhiều người cảm thấy lần tới phải là sấp. Đồng xu thì không nghĩ vậy. Nó có nhớ gì đâu!",
+      "adult": "Mùa hè năm 1654, hai nhà toán học Pháp viết thư cho nhau về một trò chơi. Hai người cùng góp tiền vào một chỗ. Ai thắng đủ số ván trước thì được lấy hết, nhưng cuộc chơi bị bỏ dở giữa chừng. Chia tiền thế nào cho công bằng? Blaise Pascal và Pierre de Fermat tìm ra lời giải bằng cách đếm những diễn biến có thể xảy ra nếu cuộc chơi tiếp tục. Những lá thư ấy thường được coi là điểm khởi đầu của lí thuyết xác suất.\n\nÝ tưởng bên trong rất đơn giản. Nếu mọi kết quả đều có khả năng xảy ra như nhau, hãy đếm số kết quả bạn muốn rồi chia cho tổng số kết quả. Hai con xúc xắc cho 36 kết quả, trong đó sáu kết quả có tổng bằng 7, nên xác suất là 6 phần 36, tức một phần sáu.\n\nCảm giác của chúng ta thì kém tin cậy hơn. Sau một loạt mặt ngửa, người ta chờ mặt sấp, như thể đồng xu đang mắc nợ mình. Đó gọi là ngụy biện của con bạc. Đúng là sau hàng nghìn lần tung, tỉ lệ mặt ngửa sẽ ổn định gần một nửa. Nhưng đó là vì loạt ngửa ban đầu trở nên quá nhỏ bé so với tất cả những lần tung sau đó. Không có lần tung nào bù lại cho lần trước cả.\n\nDự báo thời tiết cũng dựa vào xác suất. Khả năng mưa 30 phần trăm nghĩa là có ba phần mười khả năng chỗ bạn sẽ có lượng mưa đo được trong khoảng thời gian đó.",
+      "deep_dive": "Thử giải câu đố của Pascal và Fermat với những con số nhỏ. Ai thắng ba ván trước thì được lấy hết tiền, và mỗi ván là một lần tung đồng xu công bằng. Cuộc chơi dừng lại khi tỉ số là 2-1. Người đang thua phải thắng cả hai ván tiếp theo, và xác suất của việc đó là một phần hai nhân một phần hai, tức một phần tư. Vậy người dẫn trước nên nhận ba phần tư số tiền. Điều quan trọng không chỉ là tỉ số đã qua, mà là những khả năng còn đang mở ra phía trước.\n\nCó hai cách hiểu một con số như thế. Với đồng xu, xác suất mô tả điều xảy ra về lâu dài. Với một sự kiện chỉ xảy ra một lần, chẳng hạn trời mưa vào ngày mai, nó cho biết ta nên chờ đợi điều đó đến mức nào, dựa trên những gì đã biết. Ta có thể kiểm tra xem người dự báo có giỏi không. Trong tất cả những ngày được báo 30 phần trăm, cứ 100 ngày thì nên có khoảng 30 ngày mưa thật.\n\nĐồng xu thật có hoàn toàn công bằng không? Ba nhà toán học dùng vật lí để tính ra rằng đồng xu khi được búng lên sẽ hơi chao đảo, nên thời gian mặt ban đầu hướng lên trên dài hơn một chút. Họ dự đoán nó sẽ rơi đúng mặt ấy khoảng 51 phần trăm số lần. Để kiểm tra, một nhóm đông người do Đại học Amsterdam (Hà Lan) dẫn đầu đã tung đồng xu của 46 loại tiền, tổng cộng 350.757 lần. Đồng xu rơi đúng mặt hướng lên lúc đầu trong 50,8 phần trăm số lần. Mức chênh lệch này khác nhau ở từng người. Còn giữa mặt ngửa và mặt sấp thì ngang nhau.\n\nNhư vậy, tung đồng xu không phải hoàn toàn là ngẫu nhiên. Nếu biết chính xác tốc độ bay và tốc độ xoay của nó, bạn có thể tính trước kết quả. Ta gọi đó là ngẫu nhiên vì ta không biết những con số ấy. Với nguyên tử thì có vẻ khác. Một nguyên tử phóng xạ sẽ phân rã vào lúc nào dường như là điều không thể đoán trước, kể cả về nguyên tắc.\n\nNếu muốn tung đồng xu cho công bằng, cách khắc phục rất dễ: đừng để ai nhìn thấy mặt nào đang hướng lên trước khi họ chọn."
+    }
+  },
+  "didYouKnow": {
+    "en": "People flipped coins 350,757 times for one study. The coins landed on the side they started from slightly more than half the time: 50.8 percent!",
+    "vi": "Trong một nghiên cứu, người ta tung đồng xu 350.757 lần. Đồng xu rơi đúng mặt hướng lên lúc đầu nhiều hơn một nửa một chút: 50,8 phần trăm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "probability",
+        "vi": "xác suất"
+      },
+      "meaning": {
+        "en": "A number that tells how likely something is.",
+        "vi": "Con số cho biết một việc dễ xảy ra đến mức nào."
+      }
+    },
+    {
+      "term": {
+        "en": "dice",
+        "vi": "xúc xắc"
+      },
+      "meaning": {
+        "en": "Small cubes with one to six dots on their sides.",
+        "vi": "Những khối vuông nhỏ có từ một đến sáu chấm trên các mặt."
+      }
+    },
+    {
+      "term": {
+        "en": "random",
+        "vi": "ngẫu nhiên"
+      },
+      "meaning": {
+        "en": "Happening in a way nobody can predict.",
+        "vi": "Xảy ra theo cách không ai đoán trước được."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which sum comes up most often with two dice?",
+        "vi": "Gieo hai con xúc xắc, tổng nào ra nhiều nhất?"
+      },
+      "choices": [
+        {
+          "en": "Seven",
+          "vi": "Bảy"
+        },
+        {
+          "en": "Two",
+          "vi": "Hai"
+        },
+        {
+          "en": "Twelve",
+          "vi": "Mười hai"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Six different pairs make seven. Only one pair makes two, and one makes twelve.",
+        "vi": "Có sáu cặp cho tổng bằng bảy. Chỉ có một cặp cho tổng bằng hai và một cặp cho tổng bằng mười hai."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is tails not due after five heads?",
+        "vi": "Vì sao sau năm lần ngửa, mặt sấp không hề dễ ra hơn?"
+      },
+      "choices": [
+        {
+          "en": "The coin gets tired",
+          "vi": "Vì đồng xu đã quá mệt rồi"
+        },
+        {
+          "en": "Heads weighs more",
+          "vi": "Vì mặt ngửa nặng hơn"
+        },
+        {
+          "en": "The coin has no memory",
+          "vi": "Vì đồng xu không có trí nhớ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Each throw starts fresh, whatever came before.",
+        "vi": "Mỗi lần tung đều bắt đầu lại từ đầu, dù trước đó ra mặt nào."
+      }
+    }
+  ],
+  "related": [
+    "why-birthdays-match",
+    "what-is-the-monty-hall-puzzle",
+    "how-doubling-grows-huge",
+    "what-is-infinity"
+  ],
+  "sources": [
+    {
+      "title": "University of Amsterdam: Heads or tails: pure chance?",
+      "url": "https://www.uva.nl/en/news/2023/heads-or-tails-pure-chance"
+    },
+    {
+      "title": "US National Weather Service: Probability of precipitation",
+      "url": "https://www.weather.gov/lmk/pops"
+    },
+    {
+      "title": "University of St Andrews: Blaise Pascal",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/"
+    },
+    {
+      "title": "The Conversation: The science of gambling fallacies",
+      "url": "https://theconversation.com/wizard-of-odds-or-even-steven-the-science-of-gambling-fallacies-25274"
+    },
+    {
+      "title": "Wikipedia: History of probability",
+      "url": "https://en.wikipedia.org/wiki/History_of_probability"
+    }
+  ]
+}

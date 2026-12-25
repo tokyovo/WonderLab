@@ -48,7 +48,7 @@ export const howDoRocketsLaunch = defineWonder({
     },
     {
       question: t("What pushes a rocket when it is already in space?", "Khi đã ở ngoài vũ trụ, cái gì đẩy tên lửa đi?"),
-      choices: [t("Its own gas shooting out", "Khí của chính nó phụt ra"), t("The air behind it", "Không khí phía sau"), t("The launch pad", "Bệ phóng")],
+      choices: [t("Its own gas shooting out", "Khí của chính nó phụt ra"), t("The air behind it, pushing hard", "Không khí phía sau đẩy nó tới"), t("The launch pad", "Bệ phóng")],
       correct: 0,
       why: t("A rocket pushes on its own gas, so it doesn't need any air.", "Tên lửa đẩy vào chính luồng khí của mình nên không cần không khí."),
     },

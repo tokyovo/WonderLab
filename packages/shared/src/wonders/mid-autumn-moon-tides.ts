@@ -8,7 +8,7 @@ export const midAutumnMoonTides = defineWonder({
   hook: t("Can you make a full Moon for the lantern festival?", "Bạn có tạo được trăng tròn cho đêm rước đèn không?"),
   guess: {
     question: t("Why does the Moon seem to change shape?", "Vì sao Mặt Trăng dường như thay đổi hình dạng?"),
-    choices: [t("Earth's shadow covers it", "Bóng Trái Đất che nó"), t("Clouds cover part of it", "Mây che mất một phần"), t("We see more or less of its sunny side", "Ta thấy nhiều hay ít phần được Mặt Trời chiếu")],
+    choices: [t("Earth's shadow slides over it every night", "Đêm nào bóng Trái Đất cũng che lên nó"), t("Clouds cover part of it", "Mây che mất một phần"), t("We see more or less of its sunny side", "Ta thấy phần sáng lúc nhiều lúc ít")],
     correct: 2,
     why: t("The Sun always lights half of the Moon. How much we see depends on where the Moon is.", "Mặt Trời luôn chiếu sáng một nửa Mặt Trăng. Ta thấy bao nhiêu là tùy vị trí của Mặt Trăng."),
   },
@@ -49,7 +49,7 @@ export const midAutumnMoonTides = defineWonder({
   prove: [
     {
       question: t("On a full Moon night, where is Earth?", "Vào đêm trăng tròn, Trái Đất ở đâu?"),
-      choices: [t("Between the Sun and the Moon", "Giữa Mặt Trời và Mặt Trăng"), t("Behind the Sun", "Phía sau Mặt Trời"), t("Behind the Moon", "Phía sau Mặt Trăng")],
+      choices: [t("Between the Sun and the Moon", "Giữa Mặt Trời và Mặt Trăng"), t("Hiding on the far side of the Sun", "Trốn tít phía sau Mặt Trời"), t("Behind the Moon", "Phía sau Mặt Trăng")],
       correct: 0,
       why: t("From there we look straight at the sunny side of the Moon.", "Từ đó ta nhìn thẳng vào nửa được chiếu sáng của Mặt Trăng."),
     },
