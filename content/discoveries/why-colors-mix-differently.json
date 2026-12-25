@@ -1,0 +1,176 @@
+{
+  "slug": "why-colors-mix-differently",
+  "category": "science",
+  "color": "ember",
+  "icon": "🎨",
+  "title": {
+    "en": "Why Do Colors Mix Differently?",
+    "vi": "Vì sao màu pha ra khác nhau?"
+  },
+  "hook": {
+    "en": "Mix all your paints and you get mud. Mix all the lights and you get white!",
+    "vi": "Trộn hết các màu sơn thì ra màu bùn. Trộn hết các màu ánh sáng thì ra màu trắng!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of two sets of circles. Red, green and blue light make white in the middle. Blue, yellow and pink paint make black",
+      "vi": "Hình vẽ hai nhóm vòng tròn. Ánh sáng đỏ, lục, lam chồng lên nhau thành màu trắng. Sơn xanh, vàng, hồng chồng lên nhau thành màu đen"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You shine a red, a green and a blue lamp on the same spot of a white wall. What do you see?",
+      "vi": "Bạn chiếu đèn đỏ, đèn xanh lá và đèn xanh dương vào cùng một chỗ trên tường trắng. Bạn thấy gì?"
+    },
+    "choices": [
+      {
+        "en": "White",
+        "vi": "Màu trắng"
+      },
+      {
+        "en": "Black",
+        "vi": "Màu đen"
+      },
+      {
+        "en": "Dark brown",
+        "vi": "Màu nâu sẫm"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Every lamp adds light, so the spot gets brighter and brighter until it looks white.",
+      "vi": "Mỗi đèn thêm một ít ánh sáng, nên chỗ đó sáng dần lên cho đến khi trông thành trắng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Lamps and paint play by different rules.\n\nA lamp adds light. Shine a red, a green and a blue lamp on one spot, and it gets very bright. It looks white!\n\nPaint does the opposite. It takes light away. Yellow paint swallows blue light. Blue paint swallows red light. Mix the two, and what is left? Mostly green!\n\nThe more paints you mix, the more light they swallow. In the end there is almost nothing left. Then your paint looks dark, like mud.",
+      "explorer": "White light is a mixture of all the colors of the rainbow. Paint does not make light of its own. It only gives back a part of the light that falls on it and swallows the rest.\n\nYellow paint gives back red, yellow and green light, but swallows blue. Blue paint gives back blue and some green, but swallows red. If you stir them together, only green gets past both of them. So blue and yellow make green.\n\nWith lamps it is the other way round. Every new lamp sends more light into your eye. Red light and green light together look yellow, and with blue light added you see white.\n\nHere is a riddle: if three colored lamps shine on a wall and you hold up your hand, what color is its shadow? There are several shadows, in different colors! Each one is a place that some of the lamps cannot reach.",
+      "adult": "At school many of us learned that red, yellow and blue are the primary colors. Painters used that rule long before anyone understood light, and it works fairly well. Yet your printer uses different inks: cyan, which is a greenish blue, magenta, which is a purplish pink, and yellow. Why?\n\nBecause each of these inks has one clear task. Cyan takes red out of white light, magenta takes out green, and yellow takes out blue. With thin or thick layers of these three, a printer can control the three parts of light that our eyes care about. A red ink could not do that, for it swallows green and blue at the same time.\n\nIn theory, all three inks on top of each other should give black. In practice they give a dark, dull brown or gray. So printers add a fourth ink, real black. It makes letters sharper, dries faster and is cheaper than using three inks at once.\n\nLook at a printed picture through a strong magnifying glass, and you will find dots. A pale pink is not a pale ink. It is made of small magenta dots with white paper between them. From a distance, your eye blends the dots and the paper. So a magazine uses both kinds of mixing: the inks take light away where they overlap, and your eye adds up what comes from neighboring dots.",
+      "deep_dive": "Physicists call the mixing of lights additive and the mixing of inks subtractive. The second word fits best for colored glass. Hold a yellow filter in front of a lamp, and it holds back the blue. Put a cyan one behind it, and it takes away the red as well. Green is what remains. If the first filter lets through half of a certain wavelength and the second also half, a quarter gets through both. So it is really multiplication rather than subtraction.\n\nPaint is more complicated. It consists of tiny colored grains. Light enters the layer, passes through some grains, bounces off others and comes out again after a journey that nobody can follow in detail. If the grains are fairly transparent, the light is filtered many times, and blue and yellow give a good green. If they are opaque, the light bounces straight off the surface. Then some spots send back blue and some yellow, and the eye takes the average. The result can be a dull gray. That is why two blues that look alike in the tube can behave quite differently on the palette.\n\nThere is a third way of mixing, somewhere in between. Paint the sectors of a disk in different colors and spin it fast. The eye cannot follow and sees a mixture. But it does not get brighter than its parts, as with lamps, nor darker, as with inks. It lies in the middle.\n\nAll three rules have the same root. Light carries a whole range of wavelengths, and mixing changes how much of each reaches the eye. The eye then boils it all down to the signals of just three kinds of cells. The colors themselves arise only there and in the brain. That is why a rule that is right for lamps can be wrong for paint, although nothing mysterious happens in either case."
+    },
+    "vi": {
+      "kids": "Đèn và sơn chơi theo hai luật khác nhau.\n\nĐèn thì thêm ánh sáng. Chiếu đèn đỏ, đèn xanh lá và đèn xanh dương vào cùng một chỗ, chỗ đó sáng rực lên. Trông nó thành màu trắng!\n\nSơn thì làm ngược lại. Nó lấy bớt ánh sáng đi. Sơn vàng nuốt mất ánh sáng xanh dương. Sơn xanh dương nuốt mất ánh sáng đỏ. Trộn hai loại sơn ấy, còn lại gì nào? Chủ yếu là màu xanh lá!\n\nCàng trộn nhiều màu sơn, ánh sáng càng bị nuốt nhiều. Cuối cùng gần như chẳng còn gì. Lúc đó sơn của bạn tối sẫm lại, trông như bùn.",
+      "explorer": "Ánh sáng trắng là hỗn hợp của mọi màu trong cầu vồng. Sơn không tự phát ra ánh sáng. Nó chỉ trả lại một phần ánh sáng chiếu vào nó và nuốt mất phần còn lại.\n\nSơn vàng trả lại ánh sáng đỏ, vàng và xanh lá, nhưng nuốt ánh sáng xanh dương. Sơn xanh dương trả lại ánh sáng xanh dương và một ít xanh lá, nhưng nuốt ánh sáng đỏ. Khuấy hai loại sơn với nhau, chỉ có màu xanh lá lọt qua được cả hai. Vì thế xanh dương pha với vàng thành xanh lá.\n\nVới đèn thì ngược lại. Mỗi ngọn đèn mới lại đưa thêm ánh sáng vào mắt bạn. Ánh sáng đỏ và xanh lá hợp lại trông thành màu vàng, thêm ánh sáng xanh dương nữa thì bạn thấy màu trắng.\n\nĐố bạn nhé: nếu ba ngọn đèn màu cùng chiếu lên tường và bạn giơ tay ra, bóng của bàn tay có màu gì? Sẽ có nhiều cái bóng với nhiều màu khác nhau! Mỗi cái bóng là một chỗ mà vài ngọn đèn không chiếu tới được.",
+      "adult": "Hồi đi học, nhiều người trong chúng ta được dạy rằng đỏ, vàng và xanh dương là ba màu cơ bản. Họa sĩ đã dùng quy tắc này từ lâu trước khi có ai hiểu về ánh sáng, và nó khá hiệu quả. Vậy mà máy in của bạn lại dùng những loại mực khác: xanh lơ, hồng cánh sen và vàng. Vì sao?\n\nVì mỗi loại mực ấy có một nhiệm vụ rõ ràng. Mực xanh lơ lấy ánh sáng đỏ ra khỏi ánh sáng trắng, mực hồng cánh sen lấy đi ánh sáng lục, còn mực vàng lấy đi ánh sáng lam. Nhờ in nhiều hay ít ba loại mực này, máy in điều khiển được đúng ba phần của ánh sáng mà mắt ta quan tâm. Mực đỏ không làm được như vậy, vì nó nuốt cả ánh sáng lục lẫn ánh sáng lam cùng một lúc.\n\nVề lí thuyết, ba loại mực chồng lên nhau phải cho ra màu đen. Trên thực tế, chúng chỉ cho một màu nâu hoặc xám xỉn. Vì vậy máy in có thêm loại mực thứ tư là mực đen thật sự. Nó làm cho chữ sắc nét hơn, khô nhanh hơn và rẻ hơn so với dùng ba loại mực cùng lúc.\n\nHãy nhìn một bức hình in qua kính lúp thật mạnh, bạn sẽ thấy những chấm nhỏ. Màu hồng nhạt không phải là mực nhạt. Nó gồm những chấm hồng cánh sen bé xíu, xen giữa là giấy trắng. Nhìn từ xa, mắt bạn hòa các chấm với nền giấy. Như vậy, một cuốn tạp chí dùng cả hai kiểu pha màu: chỗ mực chồng lên nhau thì ánh sáng bị lấy bớt, còn ánh sáng từ những chấm cạnh nhau thì được mắt cộng lại.",
+      "deep_dive": "Các nhà vật lí gọi cách pha ánh sáng là pha màu cộng, còn cách pha mực là pha màu trừ. Tên gọi thứ hai hợp nhất với kính màu. Đặt một tấm lọc vàng trước ngọn đèn, nó giữ lại ánh sáng lam. Đặt thêm một tấm màu xanh lơ phía sau, nó lấy luôn cả ánh sáng đỏ. Còn lại là màu lục. Nếu tấm lọc thứ nhất cho một nửa ánh sáng của một bước sóng nào đó đi qua, tấm thứ hai cũng cho qua một nửa, thì chỉ một phần tư lọt được qua cả hai. Vậy thật ra đây là phép nhân chứ không phải phép trừ.\n\nSơn thì phức tạp hơn. Nó gồm những hạt màu tí hon. Ánh sáng đi vào lớp sơn, xuyên qua hạt này, bật khỏi hạt kia, rồi ló ra sau một hành trình mà không ai theo dõi được từng chi tiết. Nếu các hạt khá trong, ánh sáng được lọc nhiều lần, và xanh dương pha với vàng cho màu xanh lá đẹp. Nếu các hạt đục, ánh sáng bật ngay khỏi bề mặt. Khi ấy chỗ thì trả lại màu xanh dương, chỗ thì trả lại màu vàng, và mắt lấy trung bình. Kết quả có thể là một màu xám xỉn. Vì vậy hai màu xanh trông giống nhau khi còn trong tuýp có thể cho kết quả rất khác trên bảng pha màu.\n\nCòn cách pha thứ ba, nằm ở khoảng giữa. Hãy tô các phần của một chiếc đĩa bằng nhiều màu rồi quay thật nhanh. Mắt không theo kịp và thấy một màu pha trộn. Nhưng màu ấy không sáng hơn các màu thành phần như với đèn, cũng không tối hơn như với mực. Nó nằm ở mức trung bình.\n\nCả ba quy tắc có chung một gốc. Ánh sáng mang theo cả một dải bước sóng, và việc pha trộn làm thay đổi lượng của từng bước sóng đi đến mắt. Rồi mắt rút gọn tất cả thành tín hiệu của chỉ ba loại tế bào. Màu sắc chỉ thật sự nảy sinh ở đó và trong bộ não. Vì thế, một quy tắc đúng với đèn có thể sai với sơn, dù chẳng có điều gì bí ẩn trong cả hai trường hợp."
+    }
+  },
+  "didYouKnow": {
+    "en": "A printer makes almost every color from just four inks: blue, pink, yellow and black.",
+    "vi": "Máy in tạo ra gần như mọi màu chỉ từ bốn loại mực: xanh, hồng, vàng và đen."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "swallow",
+        "vi": "nuốt"
+      },
+      "meaning": {
+        "en": "To take something in so that it is gone.",
+        "vi": "Lấy một thứ vào trong khiến nó biến mất."
+      }
+    },
+    {
+      "term": {
+        "en": "paint",
+        "vi": "sơn"
+      },
+      "meaning": {
+        "en": "Colored stuff that you put on paper or walls.",
+        "vi": "Chất có màu để vẽ lên giấy hoặc quét lên tường."
+      }
+    },
+    {
+      "term": {
+        "en": "shadow",
+        "vi": "cái bóng"
+      },
+      "meaning": {
+        "en": "A dark place where something blocks the light.",
+        "vi": "Chỗ tối vì có vật chắn mất ánh sáng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does yellow paint do with blue light?",
+        "vi": "Sơn vàng làm gì với ánh sáng xanh dương?"
+      },
+      "choices": [
+        {
+          "en": "It throws it far away",
+          "vi": "Ném nó đi thật xa"
+        },
+        {
+          "en": "It turns it into heat and music",
+          "vi": "Biến nó thành hơi nóng và tiếng nhạc"
+        },
+        {
+          "en": "It swallows it",
+          "vi": "Nuốt mất nó"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Paint takes some light away and gives back the rest. That rest is the color you see.",
+        "vi": "Sơn lấy đi một phần ánh sáng và trả lại phần còn lại. Phần còn lại ấy là màu bạn thấy."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does paint get darker when you mix many colors?",
+        "vi": "Vì sao càng trộn nhiều màu, sơn càng tối?"
+      },
+      "choices": [
+        {
+          "en": "The paint gets tired",
+          "vi": "Vì sơn bị mệt"
+        },
+        {
+          "en": "More light is swallowed",
+          "vi": "Vì nhiều ánh sáng bị nuốt hơn"
+        },
+        {
+          "en": "The brush is too old and too dirty",
+          "vi": "Vì cây cọ quá cũ và quá bẩn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Each new color takes away some more light, until almost nothing is left.",
+        "vi": "Mỗi màu thêm vào lại lấy đi một ít ánh sáng, cho đến khi gần như không còn gì."
+      }
+    }
+  ],
+  "related": [
+    "how-color-screens-mix-color",
+    "how-rainbows-form",
+    "how-your-eyes-see",
+    "why-leaves-change-color"
+  ],
+  "sources": [
+    {
+      "title": "Exploratorium: Colored shadows",
+      "url": "https://www.exploratorium.edu/snacks/colored-shadows"
+    },
+    {
+      "title": "Exploratorium: Color table",
+      "url": "https://www.exploratorium.edu/snacks/color-table"
+    },
+    {
+      "title": "Wikipedia: Color mixing",
+      "url": "https://en.wikipedia.org/wiki/Color_mixing"
+    },
+    {
+      "title": "Wikipedia: Subtractive color",
+      "url": "https://en.wikipedia.org/wiki/Subtractive_color"
+    },
+    {
+      "title": "Wikipedia: CMYK color model",
+      "url": "https://en.wikipedia.org/wiki/CMYK_color_model"
+    }
+  ]
+}
