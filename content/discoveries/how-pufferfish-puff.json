@@ -1,0 +1,186 @@
+{
+  "slug": "how-pufferfish-puff",
+  "category": "nature",
+  "color": "berry",
+  "icon": "🐡",
+  "title": {
+    "en": "How Pufferfish Puff",
+    "vi": "Cá nóc phồng to bằng cách nào?"
+  },
+  "hook": {
+    "en": "One moment a small, slow fish. Seconds later, a ball too big to bite.",
+    "vi": "Vừa mới là con cá nhỏ chậm chạp, vài giây sau đã thành quả bóng khó nuốt."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A web burrfish, a spiny relative of the pufferfish, blown up like a ball under water",
+      "vi": "Một con cá nóc gai thuộc họ cá nóc nhím, họ hàng của cá nóc, phồng tròn như quả bóng dưới nước"
+    },
+    "credit": "Robin White",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/photos/379551122"
+  },
+  "guess": {
+    "question": {
+      "en": "A pufferfish in the sea blows up like a ball. What is it full of?",
+      "vi": "Cá nóc dưới biển phồng lên như quả bóng. Bên trong nó chứa đầy thứ gì?"
+    },
+    "choices": [
+      {
+        "en": "Water",
+        "vi": "Nước"
+      },
+      {
+        "en": "Air",
+        "vi": "Không khí"
+      },
+      {
+        "en": "Food it has saved up",
+        "vi": "Thức ăn để dành"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It gulps sea water again and again and pumps it into its stretchy stomach.",
+      "vi": "Nó nuốt nước biển hết ngụm này đến ngụm khác rồi bơm vào chiếc dạ dày co giãn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A pufferfish is small and slow. A big fish swims up and opens its mouth. Oh no!\n\nGulp, gulp, gulp! The pufferfish drinks water very fast. The water goes into its stretchy tummy. The fish gets rounder and rounder, until it looks like a ball. Now little spines stick out all over it.\n\nThe big fish cannot fit the ball in its mouth, so it swims away. Then the pufferfish lets the water out and is small again.\n\nJust look, never touch! Many pufferfish are poisonous.",
+      "explorer": "Pufferfish are poor racers. When danger comes too close, they have another plan: become too big to swallow.\n\nThe fish takes a mouthful of water, shuts its mouth and pumps the water down into its stomach. Then it does this again and again, very quickly. The stomach is folded like an accordion, so it has plenty of room to open. A muscle at the entrance works like a plug and keeps the water in.\n\nRibs would be in the way, but a pufferfish has none. The skin stretches too, and the spines stand up. Some kinds grow to about three times their normal volume.\n\nPeople used to think that a puffed-up fish holds its breath. In 2014, scientists tested one kind from the Great Barrier Reef. It kept breathing through its gills the whole time!",
+      "adult": "Puffing up looks comical, but for the fish it is serious work. In one study, black-saddled pufferfish used up to five times as much oxygen as at rest. Afterward they needed more than five hours, on average, to recover fully. That is why divers should never tease one to see the show.\n\nThe same study, published in 2014, cleared up an old belief. Many experts had assumed that an inflated puffer closes its gills and takes in oxygen through its skin. Measurements in sealed tanks showed the opposite for this species. The gills went on working, and the skin contributed next to nothing.\n\nThe inflating itself is done with the mouth. Strong muscles turn it into a pump that pushes water into the stomach. In the balloonfish, a spiny cousin, the stomach can expand by 50 to 100 times, while the whole body reaches about three times its usual volume.\n\nSize is only one line of defense. Many species carry tetrodotoxin, a nerve poison that can kill a person, and ordinary cooking does not make it safe. Vietnam's food safety authority tells people not to eat pufferfish in any form. Anyone who feels unwell after eating one needs a hospital at once.",
+      "deep_dive": "How could such an odd ability evolve? The biologist Peter Wainwright compared pufferfish with their relatives and found a surprisingly modest beginning: a cough. Many fish cough to clear their mouths, squeezing water out in a burst. Triggerfish, which are related to puffers, use a stronger version to blow sand aside or flip a sea urchin over. In pufferfish the muscles work in nearly the same order, except that the water goes down into the stomach instead of out through the lips.\n\nThe body around that pump has changed far more. Ribs and pelvis are gone. The lining of the belly has folds that open up. In the skin, wavy fibers straighten as it stretches. In 2026, a team filming porcupinefish with X-rays from two directions reported, in a study not yet reviewed by other experts, that the skin around the body could more than double in length in places. Pressure in the stomach rose only in the last part of the process, much as a bag pushes back only when it is nearly full.\n\nThere seems to be a price. The biologist Elizabeth Brainerd suspects that the stomach has lost its ability to digest and now serves mainly as a water tank. The intestine would then have to do all the work of digestion.\n\nDoes the trick pay off? In an older study described by Brown University, birds caught 11 pufferfish but dropped nearly half of them when the fish began to swell. So the defense helps, though it is far from perfect.\n\nThe poison is another story. Pufferfish gather much of their tetrodotoxin through their diet, and puffers raised on controlled food can be almost free of it. The amount differs from species to species, and even between animals of the same kind, so nobody can judge the danger by looking. Some predators, including certain sharks, eat puffers regularly and seem to cope. Humans do not."
+    },
+    "vi": {
+      "kids": "Cá nóc nhỏ và bơi chậm. Một con cá to bơi tới, há miệng ra. Ôi, nguy quá!\n\nỰc, ực, ực! Cá nóc uống nước thật nhanh. Nước chảy vào cái bụng co giãn của nó. Nó tròn dần, tròn dần, cho đến khi trông như một quả bóng. Bây giờ khắp mình nó tua tủa gai nhỏ.\n\nCá to không ngậm vừa quả bóng ấy nên đành bơi đi. Thế là cá nóc nhả nước ra và nhỏ lại như cũ.\n\nEm chỉ nhìn thôi, đừng bao giờ chạm vào nhé! Nhiều loài cá nóc có độc.",
+      "explorer": "Cá nóc bơi đua rất kém. Khi nguy hiểm đến quá gần, chúng có một kế khác: trở nên to đến mức không ai nuốt nổi.\n\nCon cá ngậm một ngụm nước, khép miệng lại rồi bơm nước xuống dạ dày. Nó làm đi làm lại như thế rất nhanh. Dạ dày có nhiều nếp gấp như cây đàn xếp nên còn nhiều chỗ để nở ra. Một cơ ở lối vào hoạt động như chiếc nút, giữ cho nước không trào ra.\n\nNếu có xương sườn thì sẽ rất vướng, nhưng cá nóc không có xương sườn. Da cũng giãn ra, còn gai thì dựng lên. Có loài phồng to gấp khoảng ba lần thể tích bình thường.\n\nTrước đây người ta tưởng cá nóc nín thở khi phồng lên. Năm 2014, các nhà khoa học kiểm tra một loài ở rạn san hô Great Barrier. Hóa ra nó vẫn thở bằng mang suốt thời gian đó!",
+      "adult": "Trông thì buồn cười, nhưng với con cá, phồng mình là việc rất tốn sức. Trong một nghiên cứu, cá nóc yên ngựa đen dùng lượng oxy gấp tới năm lần lúc nghỉ. Sau đó, trung bình chúng cần hơn năm tiếng mới hồi phục hoàn toàn. Vì vậy, người đi lặn đừng bao giờ trêu cá nóc chỉ để xem nó phồng lên.\n\nCũng nghiên cứu ấy, công bố năm 2014, đã làm sáng tỏ một quan niệm cũ. Nhiều chuyên gia từng cho rằng khi phồng lên, cá nóc đóng mang và lấy oxy qua da. Kết quả đo trong bể kín cho thấy điều ngược lại ở loài này. Mang vẫn hoạt động, còn da hầu như không đóng góp gì.\n\nViệc bơm phồng do cái miệng đảm nhận. Những cơ khỏe biến miệng thành chiếc bơm đẩy nước vào dạ dày. Ở cá nóc nhím, một họ hàng nhiều gai, dạ dày có thể nở gấp 50 đến 100 lần, còn cả cơ thể đạt khoảng ba lần thể tích thường ngày.\n\nKích thước chỉ là một lớp phòng thủ. Nhiều loài mang tetrodotoxin, chất độc thần kinh có thể làm chết người, và cách nấu nướng thông thường không làm cho cá an toàn. Cục An toàn thực phẩm khuyến cáo người dân tuyệt đối không ăn cá nóc dưới bất kỳ hình thức nào. Ai thấy khó chịu sau khi ăn phải cá nóc cần đến bệnh viện ngay.",
+      "deep_dive": "Một khả năng lạ lùng như thế đã tiến hóa ra sao? Nhà sinh học Peter Wainwright so sánh cá nóc với các họ hàng của chúng và tìm thấy một khởi đầu khiêm tốn đến bất ngờ: cú ho. Nhiều loài cá biết ho để làm sạch miệng, ép nước phụt ra ngoài. Cá bò, họ hàng của cá nóc, dùng một kiểu ho mạnh hơn để thổi cát hoặc lật ngửa con nhím biển. Ở cá nóc, các cơ hoạt động theo thứ tự gần như y hệt, chỉ khác là nước đi xuống dạ dày thay vì phun ra ngoài miệng.\n\nPhần cơ thể bao quanh chiếc bơm ấy thì thay đổi nhiều hơn hẳn. Xương sườn và xương chậu đã biến mất. Lớp màng lót khoang bụng có những nếp gấp mở ra được. Trong da, các sợi lượn sóng duỗi thẳng khi da bị kéo căng. Năm 2026, một nhóm nghiên cứu quay cá nóc nhím bằng tia X từ hai hướng cho biết, trong một công trình chưa được các chuyên gia khác thẩm định, rằng có chỗ da quanh thân giãn dài hơn gấp đôi. Áp suất trong dạ dày chỉ tăng ở đoạn cuối, giống như chiếc túi chỉ căng tay khi đã gần đầy.\n\nDường như cá phải trả giá cho điều đó. Nhà sinh học Elizabeth Brainerd ngờ rằng dạ dày cá nóc đã mất khả năng tiêu hóa và nay chủ yếu là một bể chứa nước. Nếu đúng vậy, ruột phải gánh toàn bộ việc tiêu hóa.\n\nMẹo này có hiệu quả không? Trong một nghiên cứu cũ được Đại học Brown kể lại, chim bắt được 11 con cá nóc nhưng đánh rơi gần một nửa khi cá bắt đầu phồng lên. Vậy là cách phòng thủ này có ích, dù còn xa mới hoàn hảo.\n\nChất độc lại là chuyện khác. Cá nóc tích tụ phần lớn tetrodotoxin qua thức ăn, và cá nuôi bằng thức ăn được kiểm soát có thể gần như không độc. Lượng độc khác nhau giữa các loài, thậm chí giữa những con cùng loài, nên không ai có thể nhìn bằng mắt mà biết con nào nguy hiểm. Một số kẻ săn mồi, trong đó có vài loài cá mập, thường xuyên ăn cá nóc mà dường như vẫn chịu được. Con người thì không."
+    }
+  },
+  "didYouKnow": {
+    "en": "A pufferfish has no ribs, so nothing gets in the way when its tummy fills up!",
+    "vi": "Cá nóc không có xương sườn, nên chẳng có gì vướng khi bụng nó phồng lên!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "stomach",
+        "vi": "dạ dày"
+      },
+      "meaning": {
+        "en": "The bag inside the body where swallowed food goes.",
+        "vi": "Chiếc túi trong cơ thể nơi thức ăn đi vào sau khi nuốt."
+      }
+    },
+    {
+      "term": {
+        "en": "spine",
+        "vi": "gai"
+      },
+      "meaning": {
+        "en": "A hard, sharp point on an animal's skin.",
+        "vi": "Mũi nhọn và cứng trên da con vật."
+      }
+    },
+    {
+      "term": {
+        "en": "poisonous",
+        "vi": "có độc"
+      },
+      "meaning": {
+        "en": "Able to make you very sick if you eat or touch it.",
+        "vi": "Có thể làm em bị bệnh nặng nếu ăn hoặc chạm vào."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does the big fish swim away from the puffed-up pufferfish?",
+        "vi": "Vì sao con cá to bỏ đi khi cá nóc phồng lên?"
+      },
+      "choices": [
+        {
+          "en": "It feels sleepy",
+          "vi": "Nó buồn ngủ"
+        },
+        {
+          "en": "The pufferfish sings to it",
+          "vi": "Cá nóc hát cho nó nghe"
+        },
+        {
+          "en": "The ball is too big to swallow",
+          "vi": "Quả bóng to quá, khó nuốt"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A round fish covered in spines is very hard to swallow.",
+        "vi": "Một con cá tròn xoe đầy gai thì rất khó nuốt."
+      }
+    },
+    {
+      "question": {
+        "en": "Which bones does a pufferfish not have?",
+        "vi": "Cá nóc không có loại xương nào?"
+      },
+      "choices": [
+        {
+          "en": "A skull",
+          "vi": "Hộp sọ"
+        },
+        {
+          "en": "Ribs",
+          "vi": "Xương sườn"
+        },
+        {
+          "en": "A backbone",
+          "vi": "Xương sống"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Without ribs, its belly has room to swell into a ball.",
+        "vi": "Không có xương sườn, bụng nó có chỗ để phồng thành quả bóng."
+      }
+    }
+  ],
+  "related": [
+    "how-cuttlefish-hypnotize",
+    "how-clownfish-live-with-anemones",
+    "how-archerfish-shoot"
+  ],
+  "sources": [
+    {
+      "title": "Brown University: How puffer fish inflate by sucking in water",
+      "url": "https://www.brown.edu/news/2020-02-03-0"
+    },
+    {
+      "title": "University of Texas Marine Science Institute: A Swell Adaptation",
+      "url": "https://utmsi.utexas.edu/science-and-the-sea/print-article/a-swell-adaptation/"
+    },
+    {
+      "title": "Biology Letters (2014): Do pufferfish hold their breath while inflated?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4298192/"
+    },
+    {
+      "title": "Carl Zimmer: How the pufferfish got its puff",
+      "url": "https://carlzimmer.com/how-the-pufferfish-got-its-puff/"
+    },
+    {
+      "title": "Live Science: Puffed-up blowfish aren't holding their breath",
+      "url": "https://www.livescience.com/49010-pufferfish-breathe-during-inflation.html"
+    },
+    {
+      "title": "Báo Nhân Dân: Bộ Y tế khuyến cáo không ăn cá nóc",
+      "url": "https://nhandan.vn/ocop/ba-nguoi-o-can-tho-nhap-vien-sau-khi-an-ca-noc-bo-y-te-khuyen-cao-nguoi-dan-tuyet-doi-khong-su-dung-ca-noc-lam-thuc-pham-post952168.html"
+    },
+    {
+      "title": "Wikipedia: Tetraodontidae",
+      "url": "https://en.wikipedia.org/wiki/Tetraodontidae"
+    }
+  ]
+}
