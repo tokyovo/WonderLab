@@ -1,0 +1,187 @@
+{
+  "slug": "what-is-a-volcano-lightning-storm",
+  "category": "strange",
+  "color": "ember",
+  "icon": "🌋",
+  "title": {
+    "en": "The volcano that makes its own lightning",
+    "vi": "Núi lửa tự tạo ra sấm sét"
+  },
+  "hook": {
+    "en": "Fire below, lightning above. There is no ordinary storm, only a cloud of ash.",
+    "vi": "Bên dưới là lửa, bên trên là sét. Chẳng có cơn dông nào, chỉ có một đám mây tro."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "At night, glowing lava sprays from Mount Rinjani in Indonesia in 1994 while a bright lightning bolt branches beside the ash cloud",
+      "vi": "Trong đêm, dung nham đỏ rực phun ra từ núi Rinjani ở Indonesia năm 1994, bên cạnh đám mây tro là tia sét sáng chói"
+    },
+    "credit": "Oliver Spalt",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rinjani_1994.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Where does the electricity in a volcano's cloud come from?",
+      "vi": "Điện trong đám mây của núi lửa từ đâu ra?"
+    },
+    "choices": [
+      {
+        "en": "Lava pours into power lines",
+        "vi": "Dung nham chảy vào dây điện"
+      },
+      {
+        "en": "Ash grains bump together",
+        "vi": "Các hạt tro va vào nhau"
+      },
+      {
+        "en": "Sunlight stored in the rock",
+        "vi": "Ánh nắng tích lại trong đá"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Bits of ash crash into each other again and again and become electrically charged. High up, bits of ice often join in.",
+      "vi": "Các hạt tro va đập liên tục và tích điện. Ở trên cao, những mẩu băng thường cũng góp phần."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Boom! A volcano erupts. A dark cloud shoots up. And then lightning flashes inside it!\n\nThe cloud is not made of rain. It is full of ash. Ash is rock that has been broken into tiny, tiny bits.\n\nThe bits fly around wildly and bump into each other. That makes electricity, just like when you rub a balloon on your hair. When there is enough of it, lightning flashes.\n\nPeople watch volcanoes from far away. That is the safe way to do it.",
+      "explorer": "When a volcano explodes, it can hurl ash many kilometers into the sky. Sometimes the ash cloud begins to flash. This is volcanic lightning.\n\nVolcanic ash is not like the ash in a fireplace. It is made of tiny pieces of rock and glass. In the hot, wild cloud these grains crash into each other. Some take on a positive charge and others a negative one. When the difference gets too big, a giant spark jumps across.\n\nIf the cloud rises high enough, it gets very cold and ice forms. Then the volcano works much like an ordinary thundercloud, where bits of ice collide.\n\nIn January 2022 an undersea volcano in Tonga, in the Pacific Ocean, set a record. At its peak, its cloud flashed more than 2,600 times a minute. That is over 40 flashes every second!",
+      "adult": "An erupting volcano can produce a thunderstorm of its own. The cloud above it is packed with ash, which means tiny fragments of rock and glass. They break, rub and collide, and in doing so they become charged. The rising cloud separates the charges until lightning evens them out.\n\nSuch storms are nothing new. Nearly 2,000 years ago, when Vesuvius buried Pompeii, a young Roman named Pliny fled with his mother. Later he described in a letter the frightening black cloud behind them and the lightning that tore through it. Researchers have counted reports of lightning from more than 200 eruptions in history, and there were surely more.\n\nThe strongest ever measured happened on January 15, 2022. The Hunga volcano in Tonga exploded beneath shallow seawater. Vast amounts of water turned to steam and shot up together with the ash. High above, hail and very cold droplets formed and crashed into the ash. The instruments counted about 192,000 flashes, some of them 20 to 30 kilometers above the ground.\n\nVolcanic lightning is also a useful alarm. Sensors can pick it up from far away, even when a volcano lies on a remote island or is hidden by cloud. That helps to warn aircraft, for which ash is dangerous.",
+      "deep_dive": "Which matters more, ash or ice? For Bogoslof, a volcano in the sea off Alaska, researchers could look closely. It exploded 70 times in 2016 and 2017, but lightning was detected in only 32 of the explosions. When the team compared the times, a pattern appeared. The flashes began only once the cloud had risen into air cold enough for ice to form. There the volcano seems to have behaved like a severe thunderstorm.\n\nBut ice is not essential everywhere. In smaller clouds that stay low and hot, lightning flashes too, often close to the crater. There the charge seems to come from breaking and rubbing rock. Probably several processes work side by side, and their share changes as the cloud rises.\n\nTo study this without risking their lives, Corrado Cimarelli and Donald Dingwell built a small volcano in a laboratory in Munich. They put real volcanic ash into a steel vessel, let the pressure burst its lid, and filmed tiny flashes in the jet of ash.\n\nThe Tonga eruption in 2022 held another surprise. The lightning formed huge rings, up to 250 kilometers wide, that spread outward. They rode on waves in the cloud, like ripples on a pond. The lightning also showed that the eruption had gone on for at least 11 hours, much longer than people first thought.\n\nLightning leaves traces, too. Its heat can melt floating ash into tiny glass beads. And in very old volcanic layers in Turkey and Peru, researchers have found nitrates, substances that contain nitrogen in a form living things can use. They think volcanic lightning made them. Perhaps it helped supply early life in this way, but that is an idea, not something anyone has proved."
+    },
+    "vi": {
+      "kids": "Ầm! Núi lửa phun trào. Một đám mây đen vọt lên cao. Rồi tia chớp lóe lên ngay bên trong!\n\nĐám mây này không phải mây mưa. Nó chứa đầy tro. Tro là đá đã vỡ vụn thành những mẩu bé tí ti.\n\nNhững mẩu ấy bay loạn xạ và va vào nhau. Việc đó sinh ra điện, giống như khi em chà quả bóng bay lên tóc. Khi có đủ nhiều điện, tia chớp lóe sáng.\n\nNgười ta ngắm núi lửa từ rất xa. Như thế mới an toàn.",
+      "explorer": "Khi núi lửa phun nổ, nó có thể bắn tro lên cao nhiều kilômét. Đôi khi đám mây tro bắt đầu lóe sáng. Đó là sét núi lửa.\n\nTro núi lửa không giống tro trong bếp. Nó gồm những mảnh đá và thủy tinh cực nhỏ. Trong đám mây nóng và hỗn loạn, các hạt này va đập vào nhau. Hạt thì mang điện dương, hạt thì mang điện âm. Khi chênh lệch quá lớn, một tia lửa điện khổng lồ phóng qua.\n\nNếu đám mây lên đủ cao, nó gặp lạnh và băng hình thành. Khi ấy núi lửa hoạt động gần giống một đám mây dông bình thường, nơi các mẩu băng va vào nhau.\n\nTháng 1 năm 2022, một núi lửa dưới biển ở Tonga, Thái Bình Dương, đã lập kỷ lục. Lúc mạnh nhất, đám mây của nó lóe sáng hơn 2.600 lần mỗi phút. Tức là hơn 40 lần mỗi giây!",
+      "adult": "Một ngọn núi lửa đang phun có thể tự tạo ra cơn dông của riêng mình. Đám mây phía trên chứa dày đặc tro, tức là những mảnh đá và thủy tinh li ti. Chúng vỡ ra, cọ xát, va chạm và nhờ vậy mà tích điện. Dòng khí bốc lên tách các điện tích ra xa nhau, cho đến khi sét phóng qua để cân bằng lại.\n\nNhững cơn dông như vậy chẳng mới mẻ gì. Gần 2.000 năm trước, khi núi Vesuvius vùi lấp thành Pompeii, chàng thanh niên La Mã tên là Pliny cùng mẹ chạy trốn. Về sau, trong một bức thư, ông kể về đám mây đen đáng sợ sau lưng họ và những tia sét xé ngang qua nó. Các nhà nghiên cứu đã đếm được ghi chép về sét trong hơn 200 vụ phun trào trong lịch sử, và con số thật chắc chắn còn cao hơn.\n\nLần mạnh nhất từng đo được xảy ra ngày 15 tháng 1 năm 2022. Núi lửa Hunga ở Tonga phát nổ dưới làn nước biển nông. Một lượng nước khổng lồ hóa thành hơi và vọt lên cùng với tro. Ở trên cao, mưa đá và những giọt nước rất lạnh hình thành rồi va đập với tro. Máy đo đếm được khoảng 192.000 tia chớp, có tia ở độ cao 20 đến 30 kilômét.\n\nSét núi lửa còn là tín hiệu báo động hữu ích. Cảm biến có thể bắt được nó từ rất xa, kể cả khi núi lửa nằm trên hòn đảo hẻo lánh hoặc bị mây che khuất. Nhờ đó người ta kịp cảnh báo cho máy bay, vì tro núi lửa rất nguy hiểm với chúng.",
+      "deep_dive": "Tro hay băng quan trọng hơn? Với Bogoslof, một núi lửa giữa biển ngoài khơi Alaska, các nhà nghiên cứu có dịp xem xét kỹ. Nó nổ 70 lần trong hai năm 2016 và 2017, nhưng chỉ 32 lần trong số đó ghi nhận được sét. Khi so sánh thời điểm, họ nhận ra một quy luật. Sét chỉ bắt đầu khi đám mây đã lên tới vùng không khí đủ lạnh để băng hình thành. Ở đó, có vẻ núi lửa đã hoạt động như một cơn dông dữ dội.\n\nNhưng không phải nơi nào cũng cần có băng. Trong những đám mây nhỏ hơn, thấp và nóng, sét vẫn lóe lên, thường ở ngay gần miệng núi lửa. Tại đó, điện tích dường như sinh ra do đá vỡ và cọ xát. Có lẽ nhiều quá trình cùng diễn ra song song, và phần đóng góp của mỗi quá trình thay đổi khi đám mây lên cao.\n\nĐể nghiên cứu mà không phải liều mạng, Corrado Cimarelli và Donald Dingwell đã dựng một núi lửa nhỏ trong phòng thí nghiệm ở Munich. Họ cho tro núi lửa thật vào một bình thép, để áp suất làm bung nắp, và quay được những tia chớp tí hon trong luồng tro.\n\nVụ phun trào ở Tonga năm 2022 còn có một bất ngờ khác. Sét tạo thành những vòng khổng lồ, rộng tới 250 kilômét, lan dần ra ngoài. Chúng cưỡi trên những con sóng trong đám mây, giống như gợn nước trên mặt ao. Sét cũng cho thấy vụ phun trào kéo dài ít nhất 11 giờ, lâu hơn nhiều so với người ta nghĩ lúc đầu.\n\nSét cũng để lại dấu vết. Sức nóng của nó có thể làm tro bay lơ lửng chảy ra thành những hạt thủy tinh tí hon. Và trong các lớp đá núi lửa rất cổ ở Thổ Nhĩ Kỳ và Peru, các nhà nghiên cứu đã tìm thấy nitrat, chất chứa nitơ ở dạng mà sinh vật dùng được. Họ cho rằng sét núi lửa đã tạo ra chúng. Có thể nhờ vậy mà nó góp phần nuôi dưỡng sự sống thuở ban đầu, nhưng đó mới là một ý tưởng, chưa ai chứng minh được."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 2022 a volcano in Tonga caused about 192,000 flashes of lightning. No stronger lightning storm has ever been measured.",
+    "vi": "Năm 2022, một núi lửa ở Tonga gây ra khoảng 192.000 tia chớp. Chưa từng đo được cơn dông sét nào mạnh hơn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "volcanic ash",
+        "vi": "tro núi lửa"
+      },
+      "meaning": {
+        "en": "Tiny pieces of rock and glass thrown out by a volcano.",
+        "vi": "Những mảnh đá và thủy tinh li ti do núi lửa phun ra."
+      }
+    },
+    {
+      "term": {
+        "en": "eruption",
+        "vi": "phun trào"
+      },
+      "meaning": {
+        "en": "When a volcano throws out lava, ash or gas.",
+        "vi": "Khi núi lửa phun ra dung nham, tro hoặc khí."
+      }
+    },
+    {
+      "term": {
+        "en": "electric charge",
+        "vi": "điện tích"
+      },
+      "meaning": {
+        "en": "What builds up when things rub together, until a spark jumps.",
+        "vi": "Thứ tích tụ khi các vật cọ vào nhau, cho đến khi tia lửa điện phóng ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is volcanic ash made of?",
+        "vi": "Tro núi lửa làm bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Tiny bits of rock",
+          "vi": "Những mẩu đá bé xíu"
+        },
+        {
+          "en": "Burned wood and leaves",
+          "vi": "Gỗ và lá cây đã cháy"
+        },
+        {
+          "en": "Black snowflakes",
+          "vi": "Bông tuyết màu đen"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The explosion breaks rock into very fine pieces.",
+        "vi": "Vụ nổ làm đá vỡ thành những mảnh rất mịn."
+      }
+    },
+    {
+      "question": {
+        "en": "Where is it safe to watch an erupting volcano?",
+        "vi": "Ngắm núi lửa đang phun ở đâu thì an toàn?"
+      },
+      "choices": [
+        {
+          "en": "At the edge of the crater",
+          "vi": "Ngay mép miệng núi lửa"
+        },
+        {
+          "en": "Under the cloud of ash",
+          "vi": "Bên dưới đám mây tro"
+        },
+        {
+          "en": "From far away",
+          "vi": "Từ rất xa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Ash, lava and lightning are all dangerous up close.",
+        "vi": "Tro, dung nham và sét đều nguy hiểm khi ở gần."
+      }
+    }
+  ],
+  "related": [
+    "how-volcanoes-erupt",
+    "how-lightning-forms",
+    "what-is-st-elmos-fire",
+    "what-is-thundersnow"
+  ],
+  "sources": [
+    {
+      "title": "US Geological Survey: Tonga's Hunga eruption produced the most intense lightning ever recorded",
+      "url": "https://www.usgs.gov/news/science-snippet/tongas-hunga-eruption-produced-most-intense-lightning-ever-recorded"
+    },
+    {
+      "title": "US Geological Survey: Volcanic lightning at Bogoslof, Alaska",
+      "url": "https://www.usgs.gov/publications/did-ice-charging-generate-volcanic-lightning-during-2016-2017-eruption-bogoslof"
+    },
+    {
+      "title": "Scientific Reports: Volcanic lightning and melted ash (2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5780474"
+    },
+    {
+      "title": "National Geographic: First volcanic lightning created in a lab",
+      "url": "https://www.nationalgeographic.com/science/article/131213-volcano-lightning-lab-first-video"
+    },
+    {
+      "title": "York University: Pliny the Younger, Letters 6.16 and 6.20",
+      "url": "https://www.yorku.ca/pswarney/2100/pliny-6-16-20.htm"
+    },
+    {
+      "title": "ScienceAlert: Nitrates from volcanic lightning (2024)",
+      "url": "https://www.sciencealert.com/life-on-earth-may-have-been-born-in-the-chaos-of-volcanic-lightning"
+    },
+    {
+      "title": "Wikipedia: Volcanic lightning",
+      "url": "https://en.wikipedia.org/wiki/Volcanic_lightning"
+    }
+  ]
+}
