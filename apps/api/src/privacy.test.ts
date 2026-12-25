@@ -28,6 +28,11 @@ describe("/privacy", () => {
     expect(body).toContain('href="/"');
   });
 
+  it("says in both languages that opening a Discovery asks our server for it", () => {
+    expect(PRIVACY_HTML).toContain("the request shows our server which Discovery it is");
+    expect(PRIVACY_HTML).toContain("máy chủ của chúng tôi biết đó là bài nào");
+  });
+
   it("loads nothing from outside the page", () => {
     expect(PRIVACY_HTML).not.toMatch(/<script|<link|@import|src="http/i);
   });
