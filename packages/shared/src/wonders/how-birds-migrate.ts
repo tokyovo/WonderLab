@@ -54,13 +54,13 @@ export const howBirdsMigrate = defineWonder({
   prove: [
     {
       question: t("Builders cover a muddy beach where birds rest halfway. What is the danger?", "Người ta san lấp bãi bùn nơi chim nghỉ giữa đường. Điều gì đáng lo?"),
-      choices: [t("The birds cannot refuel", "Chim không có chỗ ăn lấy sức"), t("The birds get too fat", "Chim bị béo quá"), t("The birds forget how to fly", "Chim quên cách bay")],
+      choices: [t("The birds cannot refuel", "Chim không còn chỗ ăn"), t("The birds get too fat", "Chim bị béo quá"), t("The birds forget how to fly", "Chim quên mất cách bay")],
       correct: 0,
       why: t("Mud full of clams and worms is a filling station for birds.", "Bãi bùn đầy nghêu và giun chính là trạm tiếp sức của chim."),
     },
     {
       question: t("In a planetarium, scientists move the pretend stars. What do the buntings do?", "Trong nhà chiếu hình vũ trụ, nhà khoa học dời các ngôi sao giả. Chim sẻ chàm làm gì?"),
-      choices: [t("They fall asleep", "Chúng lăn ra ngủ"), t("They fly in circles forever", "Chúng bay vòng tròn mãi"), t("They turn to match the stars", "Chúng đổi hướng theo các ngôi sao")],
+      choices: [t("They fall asleep", "Chúng lăn ra ngủ"), t("They fly in circles forever", "Chúng cứ bay vòng tròn mãi"), t("They turn to match the stars", "Chúng đổi hướng theo sao")],
       correct: 2,
       why: t("The birds really were steering by the star pattern.", "Đúng là chim định hướng bằng vị trí các ngôi sao."),
     },

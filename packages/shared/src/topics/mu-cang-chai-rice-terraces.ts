@@ -136,7 +136,7 @@ export const muCangChaiRiceTerraces = defineTopic({
           choices: [
             "Farmers carry it up in buckets",
             "A big pump pushes it up the hill",
-            "It flows downhill through small gaps in the mud walls",
+            "It runs down through gaps in the walls",
           ],
           correctIndex: 2,
           explanation:
@@ -168,7 +168,7 @@ export const muCangChaiRiceTerraces = defineTopic({
         quiz: {
           question: "What does churning the soil while the field is flooded do?",
           choices: [
-            "It lets fine clay settle into a layer that slows leaks",
+            "It helps clay settle and slow leaks",
             "It warms the water for the rice",
             "It scares birds away from the seedlings",
           ],
@@ -228,7 +228,7 @@ export const muCangChaiRiceTerraces = defineTopic({
           choices: [
             "Rice roots poison the soil once the fields are left",
             "Empty terraces dry out and become too hard to erode",
-            "Bunds and channels stop being repaired, so breaches and gullies grow",
+            "Nobody repairs the walls and channels",
           ],
           correctIndex: 2,
           explanation:
@@ -291,7 +291,7 @@ export const muCangChaiRiceTerraces = defineTopic({
         quiz: {
           question: "Cày bừa đất khi ruộng đang ngập nước có tác dụng gì?",
           choices: [
-            "Giúp sét mịn lắng thành một lớp làm nước khó thấm đi",
+            "Giúp sét lắng xuống, giữ nước lại",
             "Làm nước trong ruộng ấm lên cho lúa",
             "Đuổi chim khỏi những cây mạ non",
           ],
@@ -351,7 +351,7 @@ export const muCangChaiRiceTerraces = defineTopic({
           choices: [
             "Rễ lúa làm đất nhiễm độc khi ruộng bị bỏ",
             "Ruộng bỏ hoang khô cứng lại nên khó bị xói",
-            "Bờ và mương không còn được sửa, nên chỗ vỡ và rãnh xói ngày càng lớn",
+            "Không còn ai sửa bờ và mương dẫn nước",
           ],
           correctIndex: 2,
           explanation:

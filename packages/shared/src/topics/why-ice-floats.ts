@@ -137,12 +137,12 @@ export const whyIceFloats = defineTopic({
           question: "What happens to water when it freezes into ice?",
           choices: [
             "It shrinks and gets heavier",
-            "It spreads out and takes up more room",
+            "It spreads out and grows",
             "It turns into air",
           ],
           correctIndex: 1,
           explanation:
-            "Frozen water molecules link up in rings with gaps, so ice takes up more room and floats.",
+            "Frozen water molecules link up in rings with gaps, so ice takes up more room than water and floats.",
         },
         previewQuestion: "Guess: why doesn't an ice cube sink to the bottom of your cup?",
         tryAtHome: {
@@ -178,11 +178,11 @@ export const whyIceFloats = defineTopic({
           choices: [
             "The Moon pulls the ice upward",
             "Heat from Earth's core keeps the bottom of every lake warm",
-            "Water colder than about 4 °C is less dense, so it stays at the surface and freezes there",
+            "Very cold water stays at the surface",
           ],
           correctIndex: 2,
           explanation:
-            "Below about 4 °C fresh water gets less dense, so the coldest water stays at the top, where it freezes first.",
+            "Below about 4 °C fresh water gets less dense. So the coldest water stays on top and freezes there first.",
         },
         previewQuestion: "Why does water take up more space as ice than as a liquid?",
         tryAtHome: {
@@ -241,11 +241,11 @@ export const whyIceFloats = defineTopic({
           choices: [
             "It is less dense than ordinary ice",
             "It forms only inside clouds",
-            "It packs two interpenetrating hydrogen-bonded networks and would sink in liquid water",
+            "It would sink in liquid water",
           ],
           correctIndex: 2,
           explanation:
-            "Ice VII forms at gigapascal pressures, where two separate networks interlock. That makes it far denser than liquid water.",
+            "Ice VII forms at gigapascal pressures, where two separate hydrogen-bonded networks interlock. That makes it far denser than liquid water.",
         },
         previewQuestion: "If ordinary ice floats, why would most other forms of ice sink?",
         openQuestions: [
@@ -271,7 +271,7 @@ export const whyIceFloats = defineTopic({
           question: "Nước khi đông thành đá thì sẽ thế nào?",
           choices: [
             "Co nhỏ lại và nặng hơn",
-            "Nở ra và chiếm nhiều chỗ hơn",
+            "Nở ra và to hơn",
             "Biến thành không khí",
           ],
           correctIndex: 1,
@@ -312,7 +312,7 @@ export const whyIceFloats = defineTopic({
           choices: [
             "Mặt Trăng kéo băng lên trên",
             "Hơi nóng từ lõi Trái Đất sưởi ấm đáy mọi cái hồ",
-            "Nước lạnh dưới khoảng 4 °C nhẹ hơn nên nằm lại trên mặt và đóng băng ở đó",
+            "Nước lạnh nhất nằm lại trên mặt",
           ],
           correctIndex: 2,
           explanation:
@@ -349,8 +349,8 @@ export const whyIceFloats = defineTopic({
         quiz: {
           question: "Câu nào đúng về khối lượng riêng của nước?",
           choices: [
-            "Nước ngọt đặc nhất ở gần 4 °C, chứ không phải ở điểm đóng băng",
-            "Băng đặc hơn nước lỏng",
+            "Nước ngọt đặc nhất ở khoảng 4 °C",
+            "Băng luôn đặc hơn nước lỏng",
             "Nước đặc nhất ở 0 °C, ngay trước khi đóng băng",
           ],
           correctIndex: 0,
@@ -375,11 +375,11 @@ export const whyIceFloats = defineTopic({
           choices: [
             "Nó nhẹ hơn băng thường",
             "Nó chỉ hình thành bên trong các đám mây",
-            "Nó gồm hai mạng liên kết hydrogen lồng vào nhau và sẽ chìm trong nước lỏng",
+            "Nó sẽ chìm trong nước lỏng",
           ],
           correctIndex: 2,
           explanation:
-            "Băng VII hình thành ở áp suất cỡ gigapascal, nơi hai mạng riêng rẽ đan cài vào nhau. Nhờ vậy nó đặc hơn nước lỏng rất nhiều.",
+            "Băng VII hình thành ở áp suất cỡ gigapascal, nơi hai mạng liên kết hydrogen riêng rẽ đan cài vào nhau. Nhờ vậy nó đặc hơn nước lỏng rất nhiều.",
         },
         previewQuestion: "Băng thường thì nổi, vậy vì sao hầu hết các dạng băng khác lại chìm?",
         openQuestions: [

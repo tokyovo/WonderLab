@@ -62,15 +62,15 @@ export const glowingOceans = defineWonder({
   prove: [
     {
       question: t("You sit by a sea full of this plankton at night. It is dark. What could you do to see the glow?", "Đêm, bạn ngồi bên vùng biển đầy loài tảo này mà mặt nước tối om. Làm gì để thấy sáng?"),
-      choices: [t("Wait for the Moon", "Chờ trăng lên"), t("Stir the water with a stick", "Lấy que khuấy nước"), t("Shine a torch on it", "Rọi đèn pin vào")],
+      choices: [t("Wait for the Moon", "Chờ trăng lên"), t("Stir the water with a stick", "Lấy que khuấy nước"), t("Shine a bright torch on the water", "Rọi đèn pin xuống nước")],
       correct: 1,
       why: t("Stirring bumps the plankton, and bumped plankton flash.", "Khuấy nước là chạm vào tảo, và tảo bị chạm sẽ lóe sáng."),
     },
     {
       question: t("How does a flash help plankton that is being eaten?", "Tia lóe giúp gì cho tảo khi đang bị ăn?"),
-      choices: [t("It cooks the enemy", "Nó nấu chín kẻ thù"), t("It makes the plankton swim faster", "Nó giúp tảo bơi nhanh hơn"), t("It shows the enemy to a bigger hunter", "Nó làm kẻ thù lộ ra trước kẻ săn mồi lớn hơn")],
+      choices: [t("It cooks the enemy", "Nó nấu chín kẻ thù"), t("It makes the plankton swim faster", "Nó giúp tảo bơi nhanh hơn"), t("It shows the enemy to a bigger hunter", "Nó làm kẻ thù bị lộ")],
       correct: 2,
-      why: t("It works like an alarm: now the hunter can be hunted.", "Nó giống chuông báo động: giờ kẻ đi săn lại có thể bị săn."),
+      why: t("It works like an alarm: now the hunter can be hunted.", "Nó giống chuông báo động: kẻ thù lộ ra trước một kẻ săn mồi lớn hơn, và đến lượt nó có thể bị săn."),
     },
   ],
   badge: t("Sea Light Keeper", "Người giữ ánh sáng biển"),

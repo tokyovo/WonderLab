@@ -98,24 +98,24 @@ export const howCutsHeal = defineTopic({
     en: {
       question: "Guess first: how strong is a healed scar compared with the skin that was there before?",
       choices: [
-        "Stronger than before",
-        "Weaker, at most about 80 percent as strong",
-        "Exactly as strong",
+        "Even stronger than it was before",
+        "Weaker, no matter how long you wait",
+        "Exactly as strong as before",
       ],
       correctIndex: 1,
       explanation:
-        "Scar tissue is a tough patch, but its collagen is arranged differently, so it never fully matches the original skin.",
+        "Scar tissue is a tough patch, but its collagen is arranged differently. It reaches at most about 80 percent of the strength of the original skin.",
     },
     vi: {
       question: "Đoán trước: vết sẹo đã lành chắc đến mức nào so với làn da trước đó?",
       choices: [
-        "Chắc hơn trước",
-        "Yếu hơn, tối đa chỉ khoảng 80 phần trăm",
-        "Chắc y như cũ",
+        "Còn chắc hơn cả da lúc trước",
+        "Yếu hơn, dù chờ bao lâu",
+        "Chắc y như da lúc trước",
       ],
       correctIndex: 1,
       explanation:
-        "Mô sẹo là một miếng vá khá dai, nhưng collagen trong đó được xếp khác đi, nên không bao giờ bằng hẳn làn da ban đầu.",
+        "Mô sẹo là một miếng vá khá dai, nhưng collagen trong đó được xếp khác đi. Nó chỉ chắc tối đa khoảng 80 phần trăm so với làn da ban đầu.",
     },
   },
   coReadPrompts: {
@@ -146,13 +146,13 @@ export const howCutsHeal = defineTopic({
         quiz: {
           question: "What does a scab do?",
           choices: [
-            "It makes the cut bigger",
-            "It protects the cut while new skin grows underneath",
-            "It turns into a bone",
+            "It slowly makes the cut bigger",
+            "It covers the cut like a lid",
+            "It turns into a new piece of bone",
           ],
           correctIndex: 1,
           explanation:
-            "A scab is a dried clot. It covers the cut like a natural bandage while the skin repairs itself.",
+            "A scab is a dried clot. It covers the cut like a natural bandage while new skin grows underneath.",
         },
         previewQuestion: "Guess: what is a scab made of?",
         tryAtHome: {
@@ -220,7 +220,7 @@ export const howCutsHeal = defineTopic({
           choices: [
             "They heal fastest when left open to dry",
             "They need a hard scab before they can heal at all",
-            "They resurface faster when kept moist and covered",
+            "They close faster when kept moist",
           ],
           correctIndex: 2,
           explanation:
@@ -273,9 +273,9 @@ export const howCutsHeal = defineTopic({
         quiz: {
           question: "Lớp vảy trên vết đứt có tác dụng gì?",
           choices: [
-            "Làm vết đứt to ra",
-            "Che chở vết đứt trong lúc da mới mọc bên dưới",
-            "Biến thành xương",
+            "Làm vết đứt to dần ra",
+            "Che chở cho da mới mọc",
+            "Biến thành một mẩu xương mới",
           ],
           correctIndex: 1,
           explanation:
@@ -310,7 +310,7 @@ export const howCutsHeal = defineTopic({
           "Fibrinogen, nguyên liệu làm nên sợi fibrin, lúc nào cũng trôi trong máu mà chẳng dính vào đâu. Chỉ khi có vết thương, nó mới được bật công tắc.",
         quiz: {
           question: "Tế bào nào tạo ra collagen để xây lại da?",
-          choices: ["Nguyên bào sợi", "Tiểu cầu", "Hồng cầu"],
+          choices: ["Nguyên bào sợi", "Tiểu cầu trong máu", "Hồng cầu trong máu"],
           correctIndex: 0,
           explanation:
             "Nguyên bào sợi di chuyển vào vết thương và tạo ra collagen, bộ giàn giáo protein của mô mới.",
@@ -347,7 +347,7 @@ export const howCutsHeal = defineTopic({
           choices: [
             "Chúng lành nhanh nhất khi để hở cho khô",
             "Chúng phải có lớp vảy cứng mới lành được",
-            "Chúng liền mặt nhanh hơn khi được giữ ẩm và che kín",
+            "Chúng liền nhanh hơn khi được giữ ẩm",
           ],
           correctIndex: 2,
           explanation:

@@ -104,7 +104,7 @@ export const whyLeavesChangeColor = defineTopic({
         didYouKnow: "The same kind of color that makes carrots orange is hiding in green leaves.",
         quiz: {
           question: "Where was the yellow in summer?",
-          choices: ["In the clouds", "In the roots", "Inside the green leaf"],
+          choices: ["High up in the clouds", "Down in the tree's roots", "Inside the green leaf"],
           correctIndex: 2,
           explanation: "The yellow was in the leaf, covered by green.",
         },
@@ -123,9 +123,9 @@ export const whyLeavesChangeColor = defineTopic({
         didYouKnow: "In the Harvard Forest in the United States, about 70 percent of the shrub and tree species make red pigment before their leaves fall.",
         quiz: {
           question: "What happens to chlorophyll in autumn?",
-          choices: ["It turns into wood", "It's broken down, and useful parts are saved", "It freezes solid"],
+          choices: ["It slowly turns into wood", "The tree takes it apart", "It freezes solid in the leaf"],
           correctIndex: 1,
-          explanation: "The tree takes chlorophyll apart and moves much of its nitrogen into storage.",
+          explanation: "The tree breaks chlorophyll down, saves the useful parts, and moves much of its nitrogen into storage.",
         },
         previewQuestion: "Why would a tree make a new color just before dropping its leaves?",
         tryAtHome: {
@@ -142,7 +142,7 @@ export const whyLeavesChangeColor = defineTopic({
         didYouKnow: "Vietnam's cây bàng, or tropical almond, turns red or yellow-brown before dropping its leaves in the dry season.",
         quiz: {
           question: "Which weather tends to give the brightest reds?",
-          choices: ["Sunny days and cool nights without frost", "Weeks of warm rain", "A sudden hard freeze"],
+          choices: ["Sunny days and cool nights", "Many weeks of warm, heavy rain", "A sudden hard freeze at night"],
           correctIndex: 0,
           explanation: "Bright light and cool, frost-free nights favor making anthocyanins.",
         },
@@ -156,7 +156,7 @@ export const whyLeavesChangeColor = defineTopic({
         didYouKnow: "Chlorophyll's ring looks a lot like the heme in your blood, but it holds magnesium where heme holds iron.",
         quiz: {
           question: "Which observation best fits the photoprotection hypothesis?",
-          choices: ["Carotenoids are present in summer", "Brown forms as cells die", "Sunlit leaves are often redder than shaded ones"],
+          choices: ["Carotenoids are already there in summer", "Brown appears as the leaf cells die", "Leaves in the sun are often redder"],
           correctIndex: 2,
           explanation: "If red is a sunscreen, leaves that receive more light should make more of it.",
         },
@@ -177,7 +177,7 @@ export const whyLeavesChangeColor = defineTopic({
         didYouKnow: "Loại chất màu làm củ cà rốt có màu cam cũng đang trốn trong những chiếc lá xanh.",
         quiz: {
           question: "Mùa hè, màu vàng ở đâu?",
-          choices: ["Trên mây", "Dưới rễ", "Ngay trong chiếc lá xanh"],
+          choices: ["Ở trên mây cao tít", "Ở dưới rễ, sâu trong đất", "Ở ngay trong lá xanh"],
           correctIndex: 2,
           explanation: "Màu vàng ở trong lá, nhưng bị màu xanh che mất.",
         },
@@ -196,9 +196,9 @@ export const whyLeavesChangeColor = defineTopic({
         didYouKnow: "Ở khu rừng Harvard tại Mỹ, khoảng 70% số loài cây thân gỗ tạo ra chất màu đỏ trước khi rụng lá.",
         quiz: {
           question: "Diệp lục ra sao khi mùa thu đến?",
-          choices: ["Nó biến thành gỗ", "Nó bị phá ra, phần có ích được giữ lại", "Nó đông cứng thành đá"],
+          choices: ["Nó dần dần biến thành gỗ", "Nó bị cây tháo dỡ ra", "Nó đông cứng lại trong lá"],
           correctIndex: 1,
-          explanation: "Cây tháo dỡ diệp lục và chuyển phần lớn nitrogen của nó về nơi dự trữ.",
+          explanation: "Cây phá diệp lục ra, giữ lại phần có ích và chuyển phần lớn nitrogen của nó về nơi dự trữ.",
         },
         previewQuestion: "Vì sao cây lại làm ra một màu mới ngay trước khi rụng lá?",
         tryAtHome: {
@@ -215,7 +215,7 @@ export const whyLeavesChangeColor = defineTopic({
         didYouKnow: "Cây bàng ở Việt Nam ngả đỏ hoặc vàng nâu trước khi rụng lá vào mùa khô.",
         quiz: {
           question: "Thời tiết nào thường cho sắc đỏ rực nhất?",
-          choices: ["Ngày nắng, đêm mát và không có sương giá", "Mưa ấm nhiều tuần liền", "Đóng băng đột ngột"],
+          choices: ["Ngày nắng và đêm mát mẻ", "Mưa ấm kéo dài nhiều tuần liền", "Trời đột ngột lạnh đến đóng băng"],
           correctIndex: 0,
           explanation: "Ánh sáng mạnh và đêm mát không sương giá giúp lá tạo nhiều anthocyanin.",
         },
@@ -229,7 +229,7 @@ export const whyLeavesChangeColor = defineTopic({
         didYouKnow: "Vòng phân tử của diệp lục rất giống heme trong máu bạn, chỉ khác là nó giữ magnesium ở chỗ heme giữ sắt.",
         quiz: {
           question: "Quan sát nào phù hợp nhất với giả thuyết chống nắng?",
-          choices: ["Carotenoid có mặt vào mùa hè", "Màu nâu xuất hiện khi tế bào chết", "Lá ngoài nắng thường đỏ hơn lá trong bóng râm"],
+          choices: ["Carotenoid có mặt vào mùa hè", "Màu nâu xuất hiện khi tế bào chết", "Lá ở ngoài nắng thường đỏ hơn"],
           correctIndex: 2,
           explanation: "Nếu màu đỏ là lớp chống nắng thì lá nhận nhiều ánh sáng hơn phải tạo ra nhiều hơn.",
         },

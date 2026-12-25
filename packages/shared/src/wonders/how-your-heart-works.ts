@@ -8,7 +8,7 @@ export const howYourHeartWorks = defineWonder({
   hook: t("Take the controls of a heart and feed two running legs.", "Cầm lái một trái tim và tiếp sức cho đôi chân đang chạy."),
   guess: {
     question: t("You start to run and your legs need more blood. What does your heart do?", "Bạn bắt đầu chạy, đôi chân cần nhiều máu hơn. Tim làm gì?"),
-    choices: [t("Only beats faster", "Chỉ đập nhanh hơn"), t("Beats faster and pushes out more each time", "Đập nhanh hơn và mỗi nhịp bơm nhiều hơn"), t("Stops to fill up first", "Dừng lại để chứa đầy máu đã")],
+    choices: [t("Only beats faster", "Chỉ đập nhanh hơn"), t("Beats faster and harder", "Đập nhanh và mạnh hơn"), t("Stops for a moment to fill up first", "Dừng lại để chứa đầy máu đã")],
     correct: 1,
     why: t("A heart has two tricks: more beats, and a stronger squeeze that sends out more blood each time.", "Tim có hai mẹo: đập nhiều nhịp hơn, và bóp mạnh hơn để mỗi nhịp đẩy ra nhiều máu hơn."),
   },
@@ -57,7 +57,7 @@ export const howYourHeartWorks = defineWonder({
   prove: [
     {
       question: t("Two hearts pump the same blood each minute. One beats slower. What must be true?", "Hai trái tim bơm cùng lượng máu mỗi phút. Một tim đập chậm hơn. Điều gì phải đúng?"),
-      choices: [t("The slow one is broken", "Tim đập chậm đã bị hỏng"), t("The slow one has no valves", "Tim đập chậm không có van"), t("The slow one pushes more each beat", "Tim đập chậm đẩy nhiều máu hơn mỗi nhịp")],
+      choices: [t("The slow one is broken", "Tim đập chậm đã bị hỏng mất rồi"), t("The slow one has lost all its valves", "Tim đập chậm không có van"), t("The slow one pushes more each beat", "Tim đập chậm bơm nhiều hơn mỗi nhịp")],
       correct: 2,
       why: t("Fewer beats can do the same job when each beat carries more blood.", "Ít nhịp hơn vẫn xong việc, nếu mỗi nhịp đẩy được nhiều máu hơn."),
     },

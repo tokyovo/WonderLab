@@ -8,7 +8,7 @@ export const muCangChaiRiceTerraces = defineWonder({
   hook: t("Keep a rice field wet on a steep mountain, in dry days and in storms.", "Giữ nước cho ruộng lúa trên núi dốc, cả ngày khô lẫn ngày mưa to."),
   guess: {
     question: t("Water keeps leaking down through the floor of a rice field. What do farmers do?", "Nước cứ thấm mất xuống đáy ruộng. Bà con làm gì?"),
-    choices: [t("Stir the wet soil into soft mud", "Cày bừa đất ướt cho nhuyễn thành bùn"), t("Cover the floor with stones", "Lát đá kín đáy ruộng"), t("Dig the field much deeper", "Đào ruộng sâu hơn nhiều")],
+    choices: [t("Stir the wet soil into soft mud", "Bừa đất ướt cho nhuyễn"), t("Cover the floor with stones", "Lát đá kín đáy ruộng"), t("Dig the field much deeper", "Đào ruộng sâu hơn nhiều")],
     correct: 0,
     why: t("Stirring breaks the soil into very fine bits. They settle and block the tiny holes where water leaks out.", "Bừa kỹ làm đất tơi thành hạt rất mịn. Hạt mịn lắng xuống, bịt các lỗ nhỏ khiến nước khó thấm đi."),
   },
@@ -56,13 +56,13 @@ export const muCangChaiRiceTerraces = defineWonder({
   prove: [
     {
       question: t("A big storm fills the top field. What should the farmer do?", "Mưa to làm thửa ruộng trên cùng đầy nước. Bác nông dân nên làm gì?"),
-      choices: [t("Close every gap", "Bịt kín mọi khe nước"), t("Open the gap wider", "Mở khe thoát nước rộng hơn"), t("Add more water", "Cho thêm nước vào")],
+      choices: [t("Close every gap", "Bịt kín mọi khe nước"), t("Open the gap wider", "Mở khe nước rộng hơn"), t("Add more water", "Cho thêm nước vào")],
       correct: 1,
       why: t("Extra water must have a way out, or it pushes on the wall and may break it.", "Nước thừa phải có lối ra, nếu không nó ép vào bờ và có thể làm vỡ bờ."),
     },
     {
       question: t("How does water get from the top field to the bottom one?", "Nước đi từ thửa ruộng trên cùng xuống thửa dưới cùng bằng cách nào?"),
-      choices: [t("People carry it in buckets", "Người ta gánh từng xô"), t("Buffalo drink it and walk down", "Trâu uống rồi đi xuống"), t("It flows down, step by step", "Nước chảy xuống từng bậc một")],
+      choices: [t("People carry it in buckets", "Người ta gánh xuống từng xô"), t("Buffalo drink it and walk down", "Trâu uống rồi đi xuống"), t("It flows down, step by step", "Chảy xuống từng bậc một")],
       correct: 2,
       why: t("Water flows downhill by itself. The steps just slow it down.", "Nước tự chảy xuống chỗ thấp. Các bậc ruộng chỉ làm nó chảy chậm lại."),
     },

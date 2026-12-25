@@ -91,7 +91,7 @@ export const howBatteriesWork = defineTopic({
     },
     vi: {
       question: "Đoán trước nhé: cắm một chiếc đinh mạ kẽm và một đoạn dây đồng vào quả chanh. Ta được gì?",
-      choices: ["Chẳng có gì", "Một chiếc pin yếu", "Một nam châm"],
+      choices: ["Chẳng có gì xảy ra", "Một chiếc pin yếu", "Một thỏi nam châm"],
       correctIndex: 1,
       explanation: "Hai kim loại khác nhau với nước chanh chua ở giữa tạo thành chiếc pin yếu, khoảng 0,9 vôn.",
     },
@@ -150,7 +150,7 @@ export const howBatteriesWork = defineTopic({
         didYouKnow: "Alessandro Volta's first battery, from 1800, was a pile of metal discs with cloth or card soaked in salt water between them.",
         quiz: {
           question: "Why do electrons go through your lamp and not straight across the battery?",
-          choices: ["The electrolyte blocks them", "They like light", "The wire is a magnet"],
+          choices: ["The electrolyte blocks them", "They like to run toward light", "The wire is a strong magnet"],
           correctIndex: 0,
           explanation: "The electrolyte carries ions but not electrons, so electrons must take the outside road.",
         },
@@ -196,9 +196,9 @@ export const howBatteriesWork = defineTopic({
         didYouKnow: "On 20 March 1800, Volta wrote to the Royal Society in London to describe his pile. After learning of it, William Nicholson and Anthony Carlisle used one to split water.",
         quiz: {
           question: "In a zinc–copper cell with salty water, what happens at the copper plate?",
-          choices: ["Copper dissolves quickly", "Zinc metal melts", "Hydrogen ions gain electrons and form gas"],
+          choices: ["Copper dissolves fast into the water", "Zinc metal melts from the heat", "Hydrogen ions turn into gas"],
           correctIndex: 2,
-          explanation: "The copper passes electrons to hydrogen ions, which pair up as hydrogen gas.",
+          explanation: "The copper passes electrons to hydrogen ions in the water, and they pair up as hydrogen gas.",
         },
         previewQuestion: "Why did putting carbon in place of lithium metal make batteries safer?",
         openQuestions: [
@@ -221,7 +221,7 @@ export const howBatteriesWork = defineTopic({
         didYouKnow: "Một quả chanh, một miếng kẽm và một miếng đồng cũng làm được chiếc pin yếu.",
         quiz: {
           question: "Khi nào thì các electron bắt đầu chạy?",
-          choices: ["Khi pin bị ướt", "Khi trời tối", "Khi đường đi đã nối liền"],
+          choices: ["Khi viên pin bị dính nước", "Khi trời tối và mọi người đi ngủ", "Khi đường đi đã nối liền"],
           correctIndex: 2,
           explanation: "Chúng cần một vòng khép kín. Công tắc giúp ta nối hoặc ngắt vòng đó.",
         },
@@ -249,7 +249,7 @@ export const howBatteriesWork = defineTopic({
         didYouKnow: "Chiếc pin đầu tiên của Alessandro Volta, năm 1800, là một chồng đĩa kim loại xen với vải hoặc bìa thấm nước muối.",
         quiz: {
           question: "Vì sao electron đi qua bóng đèn mà không đi thẳng qua trong lòng pin?",
-          choices: ["Vì chất điện li chặn chúng lại", "Vì chúng thích ánh sáng", "Vì dây dẫn là nam châm"],
+          choices: ["Vì chất điện li chặn chúng", "Vì chúng thích chạy tới chỗ sáng", "Vì dây dẫn là nam châm"],
           correctIndex: 0,
           explanation: "Chất điện li cho ion đi qua nhưng không cho electron, nên electron phải đi đường bên ngoài.",
         },
@@ -277,7 +277,7 @@ export const howBatteriesWork = defineTopic({
         didYouKnow: "Giải Nobel Hóa học năm 2019 được trao cho John B. Goodenough, M. Stanley Whittingham và Akira Yoshino vì các công trình về pin lithium-ion.",
         quiz: {
           question: "So với viên nhỏ, viên pin kiềm to hơn cho ta điều gì?",
-          choices: ["Điện áp cao hơn nhiều", "Cùng điện áp nhưng dùng được lâu hơn", "Dòng điện không cần mạch kín"],
+          choices: ["Điện áp cao hơn rất nhiều", "Cùng điện áp nhưng dùng lâu hơn", "Dòng điện không cần mạch kín"],
           correctIndex: 1,
           explanation: "Vật liệu quyết định điện áp. Nhiều vật liệu hơn thì cung cấp được nhiều điện lượng hơn.",
         },
@@ -295,9 +295,9 @@ export const howBatteriesWork = defineTopic({
         didYouKnow: "Ngày 20 tháng 3 năm 1800, Volta viết thư cho Hội Hoàng gia Luân Đôn để mô tả chồng pin của mình. Biết tin, William Nicholson và Anthony Carlisle liền dùng nó để tách nước thành khí.",
         quiz: {
           question: "Trong pin kẽm và đồng với nước muối, điều gì xảy ra ở tấm đồng?",
-          choices: ["Đồng tan rất nhanh", "Kẽm nóng chảy", "Ion hydrogen nhận electron và tạo thành khí"],
+          choices: ["Đồng tan rất nhanh vào nước muối", "Kẽm nóng quá nên chảy ra", "Ion hydrogen biến thành khí"],
           correctIndex: 2,
-          explanation: "Đồng chuyển electron cho ion hydrogen, rồi chúng ghép đôi thành khí hydrogen.",
+          explanation: "Tấm đồng chuyển electron cho ion hydrogen trong nước, rồi chúng ghép đôi thành khí hydrogen.",
         },
         previewQuestion: "Vì sao thay kim loại lithium bằng carbon lại giúp pin an toàn hơn?",
         openQuestions: [

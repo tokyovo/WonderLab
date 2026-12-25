@@ -55,7 +55,7 @@ export const howEvolutionWorks = defineWonder({
   prove: [
     {
       question: t("White and brown rabbits live where snow has stopped falling. Which group will probably grow?", "Thỏ trắng và thỏ nâu sống ở nơi tuyết không còn rơi nữa. Nhóm nào chắc sẽ đông lên?"),
-      choices: [t("White, because they try harder", "Thỏ trắng, vì chúng cố gắng hơn"), t("Brown, because they are harder to spot", "Thỏ nâu, vì chúng khó bị phát hiện"), t("Both, because they turn green", "Cả hai, vì chúng đổi sang màu xanh")],
+      choices: [t("White, because they try so much harder", "Thỏ trắng, vì chúng cố gắng hơn"), t("Brown, because they are harder to spot", "Thỏ nâu, vì chúng khó bị phát hiện"), t("Both, because they turn green", "Cả hai, vì chúng đổi sang màu xanh")],
       correct: 1,
       why: t("On bare ground brown fur hides better, so more brown rabbits live to have young.", "Trên đất trống, lông nâu dễ lẫn hơn, nên nhiều thỏ nâu sống sót để sinh con."),
     },

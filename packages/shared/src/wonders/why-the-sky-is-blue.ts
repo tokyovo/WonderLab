@@ -8,7 +8,7 @@ export const whyTheSkyIsBlue = defineWonder({
   hook: t("One rule paints the noon sky blue and the sunset red. Find it!", "Một quy luật làm trời trưa xanh, hoàng hôn đỏ. Tìm ra nó nhé!"),
   guess: {
     question: t("At sunset the Sun looks red. Where did its blue light go?", "Lúc hoàng hôn, Mặt Trời trông đỏ. Ánh sáng xanh của nó đi đâu mất?"),
-    choices: [t("The Sun stopped making it", "Mặt Trời ngừng tạo ra nó"), t("The sea soaked it up", "Biển đã hút hết"), t("The air bounced it away", "Không khí làm nó nảy đi nơi khác")],
+    choices: [t("The Sun stopped making it", "Mặt Trời ngừng tạo ra nó"), t("The sea soaked it up", "Biển đã hút hết"), t("The air bounced it away", "Không khí làm nó nảy đi")],
     correct: 2,
     why: t("Low sunlight crosses a lot of air. Blue light bounces off to the sides on the way.", "Khi Mặt Trời xuống thấp, ánh nắng phải xuyên qua rất nhiều không khí. Dọc đường, ánh sáng xanh nảy tứ tung."),
   },

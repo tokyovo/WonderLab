@@ -228,7 +228,7 @@ export const howPlantsEatSunlight = defineTopic({
         didYouKnow: "Sên biển Elysia chlorotica giữ lại lục lạp từ tảo nó ăn, và được ghi nhận là sống nhiều tháng nhờ chúng.",
         quiz: {
           question: "Thí nghiệm cây liễu của van Helmont đã bỏ sót điều gì?",
-          choices: ["Cây cần nước", "Đất có chất khoáng", "Không khí cung cấp carbon"],
+          choices: ["Cây cần nước để lớn lên", "Trong đất có chất khoáng", "Không khí cung cấp carbon"],
           correctIndex: 2,
           explanation: "Ông cho rằng tất cả là nhờ nước, vì thời đó chưa ai biết vai trò của carbon dioxide.",
         },

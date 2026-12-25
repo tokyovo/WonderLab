@@ -1,0 +1,186 @@
+{
+  "slug": "what-is-dark-matter",
+  "category": "space",
+  "color": "space",
+  "icon": "👻",
+  "title": {
+    "en": "What Is Dark Matter?",
+    "vi": "Vật chất tối là gì?"
+  },
+  "hook": {
+    "en": "Most of the matter in space is invisible. Nobody knows what it is!",
+    "vi": "Phần lớn vật chất trong vũ trụ là vô hình. Chưa ai biết nó là gì!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The galaxy cluster Abell 2218. Its gravity has stretched far-off galaxies into thin curved streaks",
+      "vi": "Cụm thiên hà Abell 2218. Lực hấp dẫn của nó kéo dài hình ảnh các thiên hà ở xa thành những vệt cong mảnh"
+    },
+    "credit": "NASA, ESA, and Johan Richard (Caltech, USA)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esahubble.org/images/heic0814a/"
+  },
+  "guess": {
+    "question": {
+      "en": "Picture all the matter in the universe as a cake cut into six slices. How many slices are the things we can see, like stars and planets?",
+      "vi": "Hãy coi mọi vật chất trong vũ trụ là chiếc bánh cắt làm sáu miếng. Những thứ ta thấy được, như sao và hành tinh, chiếm mấy miếng?"
+    },
+    "choices": [
+      {
+        "en": "Five slices",
+        "vi": "Tận năm miếng bánh"
+      },
+      {
+        "en": "About one slice",
+        "vi": "Khoảng một miếng"
+      },
+      {
+        "en": "Three slices",
+        "vi": "Ba miếng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Only about one! The other five slices are dark matter, which no telescope has ever seen directly.",
+      "vi": "Chỉ khoảng một thôi! Năm miếng kia là vật chất tối, thứ mà chưa kính thiên văn nào nhìn thấy trực tiếp."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Stars, planets, trees and you are all made of matter. But there is another kind of matter, and it is invisible.\n\nIt is called dark matter. It does not shine. Light goes straight through it.\n\nSo how do we know it is there? It pulls on things! Stars in a galaxy move very fast. Without extra pull, they would fly away. Something we cannot see is holding them.\n\nWhat is dark matter made of? Nobody knows yet. Maybe you will find out one day!",
+      "explorer": "In our solar system, planets far from the Sun move more slowly than planets close to it. The Sun's pull gets weaker with distance. Astronomers expected the same in galaxies: slow stars at the edge.\n\nIn the 1970s, the American astronomer Vera Rubin measured it with Kent Ford. The stars at the edge were moving just as fast as the ones further in! They should have flown off into space. Something unseen had to be pulling on them.\n\nThat something is called dark matter. It gives off no light, blocks no light and casts no shadow. We notice it only by its gravity.\n\nThere is about five times as much dark matter as ordinary matter. It is thought to be all around us too, even drifting through this room. Scientists have built very sensitive detectors to catch it. So far, none has clearly succeeded.",
+      "adult": "Dark matter is a poor name in one way. Something dark, like a lump of coal, blocks light. Dark matter lets light pass as though nothing were there. Invisible matter would be a better name.\n\nThe first strong hint came in 1933. Fritz Zwicky looked at a crowd of galaxies called the Coma Cluster and saw them moving too fast to stay together, given all the matter that could be seen. Few people took the idea seriously. In the 1970s Vera Rubin and Kent Ford found the same puzzle inside one spiral galaxy after another, and opinion changed.\n\nGravity gives us another way to look. Mass bends light, so a big cluster works like a lens. In the picture, the thin curved streaks are distant galaxies whose light was bent on its way past the cluster. The more bending, the more mass. When astronomers add it up, there is far more mass than the stars and gas can explain.\n\nToday's best estimate says that 5 percent of the universe is ordinary matter, 27 percent is dark matter, and the rest is something stranger still, called dark energy. Without the pull of dark matter, galaxies like ours might never have come together. We owe our home to something we have never seen.",
+      "deep_dive": "The case for dark matter rests on several independent clues. Galaxies spin too fast at their edges. Clusters bend light too strongly and hold on to gas that is too hot. The faint afterglow of the Big Bang carries a pattern of ripples that fits best if about 27 percent of the universe is dark matter and only 5 percent is ordinary atoms.\n\nOne famous exhibit is the Bullet Cluster, two clusters of galaxies that crashed through each other. Most of their ordinary matter is hot gas, and the gas from each side collided and slowed down. Yet lensing shows that most of the mass sailed on ahead. That is what you would expect if dark matter hardly bumps into anything, including itself.\n\nWhat could it be? Ordinary matter that is merely dim, such as planets or dead stars, does not add up. Neutrinos exist, but they are so light and fast that they would have smoothed out the clumps from which galaxies grew. The leading ideas are new particles: heavy, slow ones known as WIMPs, or extremely light ones called axions.\n\nDetectors sit deep underground, where rock shields them from cosmic rays. One of the most sensitive, LUX-ZEPLIN, lies nearly a mile down in South Dakota. In December 2025 its team reported on 417 days of data. They found signals of neutrinos from the Sun, but no sign of WIMPs.\n\nA minority of researchers suspect that we have the law of gravity wrong instead. Changed gravity can describe the spin of many galaxies surprisingly well, but it struggles with clusters and with the afterglow of the Big Bang. Most astronomers therefore think that dark matter is real. Still, until somebody catches it, we know what it does far better than what it is."
+    },
+    "vi": {
+      "kids": "Ngôi sao, hành tinh, cây cối và cả bạn đều làm từ vật chất. Nhưng còn một loại vật chất khác, và nó vô hình.\n\nNó tên là vật chất tối. Nó không phát sáng. Ánh sáng đi xuyên thẳng qua nó.\n\nVậy sao ta biết nó có thật? Vì nó có lực hút! Các ngôi sao trong thiên hà chạy rất nhanh. Nếu không có thêm lực hút, chúng sẽ văng đi mất. Có thứ gì đó ta không thấy đang giữ chúng lại.\n\nVật chất tối làm từ gì? Chưa ai biết cả. Biết đâu một ngày nào đó, chính bạn sẽ tìm ra!",
+      "explorer": "Trong hệ Mặt Trời, hành tinh ở xa Mặt Trời chạy chậm hơn hành tinh ở gần, vì càng xa thì lực hút của Mặt Trời càng yếu. Các nhà thiên văn nghĩ thiên hà cũng thế: sao ở rìa phải chạy chậm.\n\nVào thập niên 1970, nhà thiên văn người Mỹ Vera Rubin cùng Kent Ford đã đo thử. Hóa ra các ngôi sao ở rìa chạy nhanh chẳng kém những ngôi sao ở phía trong! Đáng lẽ chúng phải văng ra ngoài không gian. Hẳn phải có thứ gì vô hình đang kéo chúng lại.\n\nThứ đó được gọi là vật chất tối. Nó không phát sáng, không chắn sáng và cũng không có bóng. Ta chỉ nhận ra nó nhờ lực hấp dẫn.\n\nVật chất tối nhiều gấp khoảng năm lần vật chất thường. Người ta cho rằng nó có ở khắp quanh ta, thậm chí đang trôi qua căn phòng này. Các nhà khoa học đã chế tạo những máy dò cực nhạy để bắt nó. Đến nay chưa máy nào thành công rõ ràng.",
+      "adult": "Gọi là \"tối\" thật ra không đúng lắm. Một vật tối, như cục than, sẽ chắn ánh sáng. Còn vật chất tối để ánh sáng đi qua như thể chẳng có gì ở đó. Gọi là vật chất vô hình thì hợp hơn.\n\nDấu hiệu rõ đầu tiên xuất hiện năm 1933. Fritz Zwicky quan sát một đám đông thiên hà tên là cụm Coma và thấy chúng chạy quá nhanh. Với lượng vật chất nhìn thấy được, chúng không thể nào ở lại bên nhau. Khi ấy ít ai coi trọng ý tưởng này. Đến thập niên 1970, Vera Rubin và Kent Ford gặp lại đúng câu đố đó trong hết thiên hà xoắn ốc này đến thiên hà xoắn ốc khác, và mọi người bắt đầu đổi ý.\n\nLực hấp dẫn còn cho ta một cách nhìn khác. Khối lượng bẻ cong ánh sáng, nên một cụm thiên hà lớn hoạt động như thấu kính. Trong ảnh, những vệt cong mảnh là các thiên hà ở rất xa, có ánh sáng bị bẻ cong khi đi ngang qua cụm. Cong càng nhiều thì khối lượng càng lớn. Tính tổng lại, khối lượng ấy lớn hơn rất nhiều so với các ngôi sao và khí cộng vào.\n\nTheo ước tính tốt nhất hiện nay, 5 phần trăm vũ trụ là vật chất thường, 27 phần trăm là vật chất tối, phần còn lại là một thứ còn kỳ lạ hơn, gọi là năng lượng tối. Nếu không có lực hút của vật chất tối, những thiên hà như của chúng ta có lẽ đã không bao giờ thành hình. Ta có được mái nhà này là nhờ một thứ ta chưa từng nhìn thấy.",
+      "deep_dive": "Có nhiều manh mối độc lập cùng chỉ về vật chất tối. Rìa các thiên hà quay quá nhanh. Các cụm thiên hà bẻ cong ánh sáng quá mạnh và giữ được cả những khối khí quá nóng. Ánh sáng tàn dư của Vụ Nổ Lớn có những gợn sóng khớp nhất với một vũ trụ gồm khoảng 27 phần trăm vật chất tối và chỉ 5 phần trăm nguyên tử thông thường.\n\nMột bằng chứng nổi tiếng là cụm Viên Đạn, gồm hai cụm thiên hà đã lao xuyên qua nhau. Phần lớn vật chất thường của chúng là khí nóng, và khí của hai bên va vào nhau nên chậm lại. Thế nhưng hiệu ứng thấu kính cho thấy phần lớn khối lượng vẫn lướt tiếp về phía trước. Đó đúng là điều ta chờ đợi nếu vật chất tối hầu như không va chạm với thứ gì, kể cả với chính nó.\n\nVậy nó có thể là gì? Vật chất thường nhưng mờ tối, như hành tinh hay sao chết, cộng lại vẫn không đủ. Hạt neutrino thì có thật, nhưng quá nhẹ và quá nhanh, chúng sẽ xóa nhòa những chỗ đặc mà từ đó các thiên hà lớn lên. Hai ý tưởng được chú ý nhất đều là những loại hạt mới: hạt nặng và chậm gọi là WIMP, hoặc hạt cực nhẹ gọi là axion.\n\nCác máy dò được đặt sâu dưới lòng đất, nơi có lớp đá che chắn tia vũ trụ. Một trong những máy nhạy nhất, LUX-ZEPLIN, nằm sâu gần 1,6 kilômét ở bang South Dakota, Mỹ. Tháng 12 năm 2025, nhóm vận hành công bố kết quả của 417 ngày dữ liệu. Họ thấy tín hiệu của neutrino đến từ Mặt Trời, nhưng không thấy dấu hiệu nào của WIMP.\n\nMột số ít nhà nghiên cứu lại ngờ rằng chính định luật hấp dẫn mà ta đang dùng mới sai. Khi sửa định luật này, họ mô tả khá tốt chuyển động quay của nhiều thiên hà, nhưng lại gặp khó với các cụm thiên hà và với ánh sáng tàn dư của Vụ Nổ Lớn. Vì vậy phần lớn các nhà thiên văn cho rằng vật chất tối có thật. Dù vậy, chừng nào chưa ai bắt được nó, ta vẫn hiểu nó làm gì rõ hơn nhiều so với nó là gì."
+    }
+  },
+  "didYouKnow": {
+    "en": "In all of space, there is about five times more dark matter than the ordinary matter that makes stars, planets and people.",
+    "vi": "Tính cả vũ trụ, vật chất tối nhiều gấp khoảng năm lần vật chất thường, thứ tạo nên các ngôi sao, hành tinh và con người."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "matter",
+        "vi": "vật chất"
+      },
+      "meaning": {
+        "en": "The stuff that things are made of.",
+        "vi": "Thứ làm nên mọi vật."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "lực hấp dẫn"
+      },
+      "meaning": {
+        "en": "The pull that makes things fall and keeps planets in orbit.",
+        "vi": "Lực hút làm đồ vật rơi xuống và giữ các hành tinh bay quanh Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "galaxy",
+        "vi": "thiên hà"
+      },
+      "meaning": {
+        "en": "A huge group of stars, gas and dust held together by gravity.",
+        "vi": "Tập hợp khổng lồ gồm các ngôi sao, khí và bụi, được lực hấp dẫn giữ lại với nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How do we know dark matter is there?",
+        "vi": "Làm sao ta biết có vật chất tối?"
+      },
+      "choices": [
+        {
+          "en": "It glows at night",
+          "vi": "Nó phát sáng vào ban đêm"
+        },
+        {
+          "en": "It makes a sound",
+          "vi": "Nó phát ra tiếng"
+        },
+        {
+          "en": "It pulls on things",
+          "vi": "Nó hút các vật khác"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "We cannot see it, but its pull keeps fast stars from flying away.",
+        "vi": "Ta không thấy nó, nhưng lực hút của nó giữ các ngôi sao chạy nhanh khỏi văng đi."
+      }
+    },
+    {
+      "question": {
+        "en": "What is dark matter made of?",
+        "vi": "Vật chất tối làm từ gì?"
+      },
+      "choices": [
+        {
+          "en": "Nobody knows yet",
+          "vi": "Chưa ai biết"
+        },
+        {
+          "en": "Black dust",
+          "vi": "Bụi đen"
+        },
+        {
+          "en": "Shadows of planets",
+          "vi": "Bóng của các hành tinh"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Scientists are still searching. It is one of the biggest puzzles in science.",
+        "vi": "Các nhà khoa học vẫn đang tìm kiếm. Đây là một trong những câu đố lớn nhất của khoa học."
+      }
+    }
+  ],
+  "related": [
+    "what-is-dark-energy",
+    "what-is-gravity",
+    "what-is-the-milky-way"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Dark Matter",
+      "url": "https://science.nasa.gov/dark-matter/"
+    },
+    {
+      "title": "CERN: Dark matter",
+      "url": "https://home.cern/science/physics/dark-matter"
+    },
+    {
+      "title": "Rubin Observatory: Who was Vera Rubin?",
+      "url": "https://rubinobservatory.org/about/vera-rubin"
+    },
+    {
+      "title": "Chandra X-ray Observatory: 1E 0657-56, the Bullet Cluster",
+      "url": "https://chandra.harvard.edu/photo/2006/1e0657/"
+    },
+    {
+      "title": "ESA: Planck reveals an almost perfect Universe",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe"
+    },
+    {
+      "title": "Brown University: LZ experiment sets new record in the hunt for dark matter",
+      "url": "https://www.brown.edu/news/2025-12-08/lz-dark-matter"
+    },
+    {
+      "title": "ESA/Hubble: Abell 2218",
+      "url": "https://esahubble.org/images/heic0814a/"
+    }
+  ]
+}

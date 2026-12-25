@@ -11,6 +11,7 @@ import {
   TOPICS,
   WONDERS,
   type Category,
+  type DiscoveryCard,
   type Locale,
   type Topic,
   type TopicSummary,
@@ -168,34 +169,66 @@ function readings(query: string): readonly Match[] {
   return [(index) => bestRank(index, (text) => rankText(text.accented, typedWords, true)), plain, loose];
 }
 
-// Returns the topics that match the category and every word, best first:
+// Returns the items that match the category and every word, best first:
 // the words together in a title, then apart in a title, then together in the
 // article, then anywhere in it. Equal matches keep the loaded order.
-export function applyDiscoverFilters(
-  topics: readonly TopicSummary[],
-  filters: DiscoverFilters,
-): TopicSummary[] {
-  const inCategory = (topic: TopicSummary) => filters.category === "all" || topic.category === filters.category;
-  if (searchTokens(filters.query).length === 0) return topics.filter(inCategory);
+function search<T extends { readonly slug: string; readonly category: Category }>(
+  items: readonly T[],
+  filters: Pick<DiscoverFilters, "query" | "category">,
+  indexOf: (item: T) => SearchIndex,
+): T[] {
+  const inCategory = (item: T) => filters.category === "all" || item.category === filters.category;
+  if (searchTokens(filters.query).length === 0) return items.filter(inCategory);
   for (const match of readings(filters.query)) {
-    const found = topics.flatMap((topic) => {
-      const rank = match(indexFor(topic));
-      return rank === null ? [] : [{ topic, rank: isNamed(topic.slug, filters.query) ? -1 : rank }];
+    const found = items.flatMap((item) => {
+      const rank = match(indexOf(item));
+      return rank === null ? [] : [{ item, rank: isNamed(item.slug, filters.query) ? -1 : rank }];
     });
     // Chosen before the category, so an empty category never loosens the search.
     if (found.length > 0) {
       return found
         .sort((a, b) => a.rank - b.rank)
-        .map(({ topic }) => topic)
+        .map(({ item }) => item)
         .filter(inCategory);
     }
   }
   return [];
 }
 
+export function applyDiscoverFilters(topics: readonly TopicSummary[], filters: DiscoverFilters): TopicSummary[] {
+  return search(topics, filters, indexFor);
+}
+
+const cardIndex = new WeakMap<DiscoveryCard, SearchIndex>();
+
+function indexCard(card: DiscoveryCard): SearchIndex {
+  const indexed = cardIndex.get(card);
+  if (indexed) return indexed;
+  const index = LOCALES.map((locale) => indexText(locale, [card.title[locale]], [CATEGORY_LABELS[locale][card.category], card.hook[locale]]));
+  cardIndex.set(card, index);
+  return index;
+}
+
+// Reading one card for the search is quick, but all 900 at once are not. This
+// readies the next few and says whether any are left.
+export function prepareCards(cards: readonly DiscoveryCard[], many = 25): boolean {
+  let left = many;
+  for (const card of cards) {
+    if (cardIndex.has(card)) continue;
+    if (left-- === 0) return true;
+    indexCard(card);
+  }
+  return false;
+}
+
+// The same search over what a Discovery's card says. Its text is on the server.
+export function filterDiscoveries<T extends DiscoveryCard>(cards: readonly T[], filters: Pick<DiscoverFilters, "query" | "category">): T[] {
+  return search(cards, filters, indexCard);
+}
+
 export type CategoryCounts = Readonly<Record<CategoryFilter, number>>;
 
-export function countTopicsByCategory(topics: readonly TopicSummary[]): CategoryCounts {
+export function countTopicsByCategory(topics: readonly Pick<TopicSummary, "category">[]): CategoryCounts {
   const count = (category: Category) => topics.filter((topic) => topic.category === category).length;
   return {
     all: topics.length,

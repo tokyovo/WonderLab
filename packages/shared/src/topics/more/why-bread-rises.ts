@@ -132,9 +132,9 @@ export const whyBreadRises = defineTopic({
         didYouKnow: "Salt slows yeast down because it draws water out of the cells. It also makes the gluten stronger.",
         quiz: {
           question: "Why do bakers knead dough?",
-          choices: ["To cool it down", "To line up the gluten so that it holds gas", "To kill the yeast"],
+          choices: ["To cool it down before baking", "So the gluten can hold gas", "To kill all the yeast inside"],
           correctIndex: 1,
-          explanation: "Kneading builds a strong, stretchy web that can hold bubbles as they grow.",
+          explanation: "Kneading lines up the gluten into a strong, stretchy web that can hold bubbles as they grow.",
         },
         previewQuestion: "Why doesn't the gas simply leak out of the dough?",
         tryAtHome: {
@@ -178,9 +178,9 @@ export const whyBreadRises = defineTopic({
         didYouKnow: "The oldest known evidence of bread-making comes from a 14,500-year-old site in Jordan. That is older than farming.",
         quiz: {
           question: "Why does the crumb stay pale while the crust browns?",
-          choices: ["Its water keeps it at about 100 °C or below", "It contains no protein", "Yeast eats the brown color"],
+          choices: ["The moist inside stays cooler", "It contains no protein at all", "The yeast eats up the brown color"],
           correctIndex: 0,
-          explanation: "Browning needs a hotter, drier surface. The moist inside cannot get much above water's boiling point.",
+          explanation: "Browning needs a hot, dry surface. The water inside keeps the crumb at about 100 °C or below.",
         },
         previewQuestion: "If mixing makes the bubbles, what does yeast really do?",
         openQuestions: [
@@ -231,9 +231,9 @@ export const whyBreadRises = defineTopic({
         didYouKnow: "Muối làm men chậm lại vì nó hút nước ra khỏi tế bào men. Muối còn giúp gluten chắc hơn.",
         quiz: {
           question: "Vì sao thợ làm bánh phải nhào bột?",
-          choices: ["Để bột nguội đi", "Để gluten xếp ngay ngắn và giữ được khí", "Để giết men"],
+          choices: ["Để bột nguội bớt trước khi nướng", "Để gluten giữ được bọt khí", "Để giết hết men trong bột"],
           correctIndex: 1,
-          explanation: "Nhào bột tạo ra mạng lưới chắc và dẻo, giữ được bọt khí khi chúng lớn lên.",
+          explanation: "Nhào bột làm gluten xếp ngay ngắn thành mạng lưới chắc và dẻo, giữ được bọt khí khi chúng lớn lên.",
         },
         previewQuestion: "Vì sao khí không thoát hết ra khỏi cục bột?",
         tryAtHome: {
@@ -277,9 +277,9 @@ export const whyBreadRises = defineTopic({
         didYouKnow: "Bằng chứng cổ nhất về việc làm bánh mì được tìm thấy ở một di chỉ 14.500 năm tuổi tại Jordan. Nó còn lâu đời hơn cả nghề nông.",
         quiz: {
           question: "Vì sao ruột bánh vẫn trắng trong khi vỏ bánh ngả nâu?",
-          choices: ["Nước giữ ruột bánh ở khoảng 100 °C trở xuống", "Ruột bánh không có protein", "Men ăn hết màu nâu"],
+          choices: ["Phần ruột ẩm không đủ nóng", "Ruột bánh không hề có protein", "Men đã ăn hết màu nâu bên trong"],
           correctIndex: 0,
-          explanation: "Muốn ngả nâu, bề mặt phải nóng và khô hơn. Phần ruột ẩm không thể nóng hơn nhiều so với điểm sôi của nước.",
+          explanation: "Muốn ngả nâu, bề mặt phải thật nóng và khô. Nước giữ cho ruột bánh chỉ ở khoảng 100 °C trở xuống.",
         },
         previewQuestion: "Nếu bọt khí có từ lúc trộn bột, vậy men thực sự làm gì?",
         openQuestions: [

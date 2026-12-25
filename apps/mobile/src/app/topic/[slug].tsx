@@ -9,27 +9,26 @@ import {
   type DepthLevel,
   type Locale,
   type Quiz,
-  type Source,
   type Topic,
   type TopicSlug,
   type TryAtHome,
 } from "@wonderlab/shared";
 import { router, useLocalSearchParams } from "expo-router";
 import { Stack } from "expo-router/stack";
-import { Fragment, useCallback, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
-import { Linking, Pressable, Share, View, type ScrollView } from "react-native";
-import { createTopicLookup } from "../../api.ts";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState, type ComponentRef } from "react";
+import { Pressable, Share, View, type ScrollView } from "react-native";
+import { createTopicLookup, ourServer } from "../../api.ts";
 import { useAccess, useApp } from "../../app-provider.tsx";
 import { articlePause } from "../../article-pause.ts";
 import { ListenBar, useNarration } from "../../listen-bar.tsx";
 import { speakingIndex } from "../../narration.ts";
-import { API_BASE_URL } from "../../config.ts";
 import { ComfortPanel, DepthSwitcher, ReadingModeToggle } from "../../controls.tsx";
 import { UI, fill } from "../../copy.ts";
 import { GrownUpCheck, giveGrownUpPass, hasGrownUpPass } from "../../grown-up-gate.tsx";
 import { LockedWonder } from "../../locked.tsx";
 import { SectionTabs } from "../../page-parts.tsx";
 import { PauseCard } from "../../pause-card.tsx";
+import { Body, Paragraph, Sources, type Middle } from "../../reader-parts.tsx";
 import { fullPassport, isWordSaved } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
 import { BigButton, Button, Card, Heading, Illustration, PlusBadge, Screen, Txt } from "../../ui.tsx";
@@ -38,8 +37,7 @@ import { useOpened } from "../../use-opened.ts";
 import { openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
 
-// Browsers reject a fetch that is called as a method of another object.
-const lookUp = createTopicLookup({ baseUrl: API_BASE_URL, fetch: (input, init) => fetch(input, init) });
+const lookUp = createTopicLookup(ourServer);
 
 export default function TopicScreen() {
   const params = useLocalSearchParams<{ slug?: string }>();
@@ -282,57 +280,6 @@ function Reader({ topic }: { topic: Topic }) {
   );
 }
 
-// One body paragraph. The paragraph being read aloud gets a brand rule and a
-// card background; high contrast uses a heavier ink rule instead of tint.
-function Paragraph({
-  testID,
-  text,
-  speaking,
-  tone = "ink",
-}: {
-  testID: string;
-  text: string;
-  speaking: boolean;
-  tone?: "ink" | "brand";
-}) {
-  const { theme } = useApp();
-  const { palette } = theme;
-  return (
-    <View
-      testID={testID}
-      style={{
-        borderLeftWidth: speaking ? (theme.highContrast ? 6 : 4) : 0,
-        borderLeftColor: theme.highContrast ? palette.ink : palette.brand,
-        backgroundColor: speaking ? palette.card : "transparent",
-        paddingLeft: speaking ? SPACE.md : 0,
-        paddingVertical: speaking ? SPACE.xs : 0,
-        borderRadius: speaking ? RADIUS.sm : 0,
-      }}
-    >
-      <Txt size={18} tone={tone} bold={speaking && theme.highContrast}>
-        {text}
-      </Txt>
-    </View>
-  );
-}
-
-// A card between two paragraphs. It is not a paragraph, so read-aloud and its
-// highlight keep their numbers.
-type Middle = { readonly after: number; readonly card: ReactNode };
-
-function Body({ paragraphs, speaking, middle }: { paragraphs: readonly string[]; speaking: number | null; middle: Middle | null }) {
-  return (
-    <View testID="reader-body" style={{ gap: SPACE.md }}>
-      {paragraphs.map((paragraph, index) => (
-        <Fragment key={paragraph}>
-          {middle?.after === index ? middle.card : null}
-          <Paragraph testID={`reader-paragraph-${index}`} text={paragraph} speaking={speaking === index} />
-        </Fragment>
-      ))}
-    </View>
-  );
-}
-
 // EN and VI paragraphs paired in reading order. Bodies can differ in paragraph
 // count, so the longer side keeps its tail instead of being dropped.
 // Narration reads the interface language, so only that side highlights.
@@ -558,43 +505,6 @@ function QuizCard({ quiz }: { quiz: Quiz }) {
           </Txt>
           <Txt>{quiz.explanation}</Txt>
         </View>
-      ) : null}
-    </Card>
-  );
-}
-
-// Where the facts were checked. The pages are on the open web, so a grown-up
-// has to pass the check before one opens.
-function Sources({ sources }: { sources: readonly Source[] }) {
-  const { locale } = useApp();
-  const [asked, setAsked] = useState<string | null>(null);
-  const t = UI[locale];
-  const open = (url: string) => void Linking.openURL(url).catch(() => undefined);
-  return (
-    <Card testID="reader-sources">
-      <Heading size={18}>{t.sources}</Heading>
-      <Txt size={14} tone="muted">
-        {t.sourcesHint}
-      </Txt>
-      {sources.map((source, index) => (
-        <Button
-          key={source.url}
-          testID={`source-${index}`}
-          role="link"
-          label={`${source.title} ↗`}
-          accessibilityLabel={source.title}
-          style={{ alignItems: "flex-start" }}
-          onPress={() => (hasGrownUpPass() ? open(source.url) : setAsked(source.url))}
-        />
-      ))}
-      {asked !== null ? (
-        <GrownUpCheck
-          onPass={() => {
-            giveGrownUpPass();
-            setAsked(null);
-            open(asked);
-          }}
-        />
       ) : null}
     </Card>
   );

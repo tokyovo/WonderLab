@@ -89,19 +89,19 @@ export const phoBrothChemistry = defineTopic({
     en: {
       question: "Guess first: what gives phở broth its silky body?",
       choices: [
-        "Only salt",
-        "Collagen turning into gelatin",
-        "Food coloring",
+        "Only a lot of salt",
+        "Gelatin from the bones",
+        "Golden food coloring",
       ],
       correctIndex: 1,
-      explanation: "Long simmering turns collagen into gelatin.",
+      explanation: "Long simmering turns the collagen in bones into gelatin.",
     },
     vi: {
       question: "Đoán trước: điều gì làm nước phở sánh mượt?",
       choices: [
-        "Chỉ muối",
-        "Collagen thành gelatin",
-        "Màu thực phẩm",
+        "Chỉ cần thật nhiều muối",
+        "Gelatin từ xương",
+        "Phẩm màu vàng óng",
       ],
       correctIndex: 1,
       explanation: "Ninh lâu, collagen trong xương biến thành gelatin.",
@@ -134,12 +134,12 @@ export const phoBrothChemistry = defineTopic({
         quiz: {
           question: "What makes phở broth feel silky?",
           choices: [
-            "Only chili",
-            "Gelatin from collagen",
-            "Ice cubes",
+            "Only chili and lime",
+            "Gelatin from bones",
+            "Ice cubes in the bowl",
           ],
           correctIndex: 1,
-          explanation: "Collagen becomes gelatin during a long simmer.",
+          explanation: "Bones contain collagen. During a long simmer it becomes gelatin.",
         },
         previewQuestion: "What in the bones makes broth silky?",
         tryAtHome: {
@@ -167,12 +167,12 @@ export const phoBrothChemistry = defineTopic({
         quiz: {
           question: "What does simmering do to collagen?",
           choices: [
-            "Turns it into salt",
-            "Hydrolyzes it into gelatin",
-            "Freezes it",
+            "Turns it into grains of salt",
+            "Breaks it down into gelatin",
+            "Freezes it into tiny crystals",
           ],
           correctIndex: 1,
-          explanation: "Heat and time convert collagen into soluble gelatin.",
+          explanation: "Heat and water slowly split collagen into gelatin that dissolves in the broth.",
         },
         previewQuestion: "Why does a hard boil often cloud the pot?",
         tryAtHome: {
@@ -250,12 +250,12 @@ export const phoBrothChemistry = defineTopic({
         quiz: {
           question: "Điều gì làm nước phở sánh mượt?",
           choices: [
-            "Chỉ ớt",
-            "Gelatin từ collagen",
-            "Đá viên",
+            "Chỉ nhờ ớt và chanh",
+            "Gelatin từ xương",
+            "Đá viên thả vào bát",
           ],
           correctIndex: 1,
-          explanation: "Khi ninh lâu, collagen biến thành gelatin.",
+          explanation: "Trong xương có collagen. Khi ninh lâu, collagen biến thành gelatin.",
         },
         previewQuestion: "Trong xương có gì làm nước dùng sánh mượt?",
         tryAtHome: {
@@ -283,12 +283,12 @@ export const phoBrothChemistry = defineTopic({
         quiz: {
           question: "Ninh lâu làm gì với collagen?",
           choices: [
-            "Biến thành muối",
-            "Thủy phân collagen thành gelatin",
-            "Làm nó đông đá",
+            "Biến nó thành những hạt muối",
+            "Phân cắt nó thành gelatin",
+            "Làm nó đông cứng như nước đá",
           ],
           correctIndex: 1,
-          explanation: "Nhiệt và thời gian biến collagen thành gelatin tan trong nước.",
+          explanation: "Nhiệt và nước dần dần thủy phân collagen thành gelatin tan trong nước dùng.",
         },
         previewQuestion: "Vì sao đun sôi mạnh thường làm nước dùng bị đục?",
         tryAtHome: {
@@ -315,9 +315,9 @@ export const phoBrothChemistry = defineTopic({
         quiz: {
           question: "Nhiều mùi thơm nướng của phở bắt đầu từ đâu?",
           choices: [
-            "Trong xô đá",
+            "Từ xô đá để bên cạnh nồi",
             "Từ lúc nướng hành và gừng",
-            "Chỉ từ bánh phở",
+            "Chỉ từ bánh phở mới tráng",
           ],
           correctIndex: 1,
           explanation: "Phản ứng Maillard khi nướng tạo ra các chất có mùi thơm nướng.",

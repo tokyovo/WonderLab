@@ -1,0 +1,40 @@
+appId: com.tokyovo.wonderlab
+tags:
+  - browse
+# Runs after a failure too, so the phone is never left without a network.
+onFlowComplete:
+  - setAirplaneMode: disabled
+---
+# Discoveries come from the server. Without it the tab says so kindly, and
+# Play works as ever.
+- launchApp:
+    clearState: false
+- runFlow: subflows/start.yaml
+- setAirplaneMode: enabled
+- tapOn:
+    id: "tab-browse"
+- extendedWaitUntil:
+    visible:
+      id: "section-discoveries"
+    timeout: 30000
+- tapOn:
+    id: "section-discoveries"
+- extendedWaitUntil:
+    visible:
+      id: "discoveries-unreachable"
+    timeout: 45000
+- takeScreenshot: "24-discoveries-offline"
+- tapOn:
+    id: "discoveries-unreachable-retry"
+- extendedWaitUntil:
+    visible:
+      id: "discoveries-unreachable-retry"
+      text: "Try again"
+    timeout: 45000
+- tapOn:
+    id: "section-play"
+- runFlow:
+    file: subflows/open-lab.yaml
+    env:
+      QUERY: "popcorn"
+      SLUG: "why-popcorn-pops"

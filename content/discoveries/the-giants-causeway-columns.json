@@ -1,0 +1,186 @@
+{
+  "slug": "the-giants-causeway-columns",
+  "category": "nature",
+  "color": "earth",
+  "icon": "⬡",
+  "title": {
+    "en": "The Giant's Causeway Columns",
+    "vi": "Những cột đá ở Giant's Causeway"
+  },
+  "hook": {
+    "en": "About 40,000 stone columns fit together like tiles, and no builder ever touched them.",
+    "vi": "Khoảng 40.000 cột đá ghép khít như gạch lát, mà chẳng người thợ nào động tay vào."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Tops of many gray basalt columns packed side by side like paving stones at the Giant's Causeway, with small pools of water in some of them",
+      "vi": "Mặt trên của rất nhiều cột đá bazan xám nằm sát nhau như gạch lát ở Giant's Causeway, vài cột có vũng nước nhỏ"
+    },
+    "credit": "DeveshT",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_Basalt_Columns.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "When did the lava crack into columns?",
+      "vi": "Dung nham nứt thành cột vào lúc nào?"
+    },
+    "choices": [
+      {
+        "en": "While it was still as runny as syrup",
+        "vi": "Khi còn đang chảy lỏng"
+      },
+      {
+        "en": "When it was cold like ice",
+        "vi": "Khi đã nguội lạnh như một tảng băng"
+      },
+      {
+        "en": "When it was solid but still very hot",
+        "vi": "Khi đã cứng lại nhưng vẫn rất nóng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "In tests on similar rock, the cracks opened at about 840 to 890 degrees Celsius.",
+      "vi": "Khi thử với loại đá tương tự, vết nứt mở ra ở khoảng 840 đến 890 độ C."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On a beach in Northern Ireland, the ground looks like a giant puzzle. Thousands of stone posts stand side by side. Most of them have six sides!\n\nAn old story says a giant built them as a road over the sea. But the real builder was hot lava.\n\nLong ago, lava spread out here and turned to stone. As it cooled, it shrank a little. Mud does that too when it dries, and then it cracks. The cracks in the lava grew deeper and deeper, and they cut the rock into posts.",
+      "explorer": "The Giant's Causeway is a strange stretch of seashore in Northern Ireland. Some 40,000 columns of dark rock stand there, packed tightly together. Some reach 12 meters. The rock is basalt, which is lava that has cooled.\n\nAbout 60 million years ago, lava poured out here and formed a thick layer. It turned solid, but it was still extremely hot. As it went on cooling, it shrank. Solid rock can't stretch much, so it cracked.\n\nThe cracks started at the top and the bottom, where the lava cooled first, and crept inward. Little by little they joined into a neat pattern and split the lava into tall posts. Most have six sides, but some have four, five, seven or eight.\n\nIn the legend, the giant Finn McCool built the road so that he could fight a rival in Scotland.",
+      "adult": "Straight edges usually mean that people have been at work. At the Giant's Causeway they mean that a lava flow cooled slowly.\n\nAround 60 million years ago, runny basalt lava flooded this part of Northern Ireland. In places the solid layer is 28 meters thick. Rock takes up less room when it cools, so the lava pulled in on itself. Sideways, the wide sheet had no way to shrink as a whole. The strain grew until the rock broke.\n\nBut when did it break? In 2018, scientists at the University of Liverpool gripped samples of basalt from an Icelandic volcano in a press and let them cool. Such rock turns fully solid at about 980 degrees Celsius. The cracks came later, between 890 and 840 degrees. So the columns were cut from solid rock that was still hot enough to glow.\n\nThe first cracks at the surface meet in T shapes, as they do in dried mud. As they work their way in, the pattern shifts toward six sides, because that shape releases the strain with less cracking. It is never perfect, which is why you can also find columns with four, five, seven or eight sides.\n\nCooling speed sets the size. Slow cooling makes wide columns, and fast cooling makes thin ones.",
+      "deep_dive": "It took a long time to connect these columns with fire. They were described to the Royal Society in London in 1693. In 1739 the Dublin artist Susanna Drury painted them, and engravings of her pictures carried the strange coast to readers abroad. One appeared in the great French Encyclopédie in 1768, beside pictures of similar rock in France. In the captions there, the geologist Nicolas Desmarest became the first person to say in print that rock like this came from volcanoes.\n\nToday the main steps are clear. The cracks follow the cooling as it spreads into the rock. They don't advance smoothly. Each jump leaves a faint band across the side of a column, and by measuring the bands, researchers can estimate how quickly the lava cooled.\n\nYou can grow a small version from cornstarch and water. When a layer about a centimeter thick dries out, it splits into columns roughly a millimeter wide. Drying takes the place of cooling. At the University of Toronto, Lucas Goehring and Stephen Morris used this trick to test the rules. The faster the drying, the thinner the columns, just as with lava. They also found that a column remembers its past. Its width depends on conditions now and on the pattern above it, so one speed can go with a range of sizes.\n\nThey compared the shapes as well. Neither starch nor basalt settles into a perfect honeycomb. Both stay slightly untidy, and to the same degree.\n\nHeat leaves lava through the cracks too. Water that seeps in boils, rises as steam, and carries warmth away, which helps to cool the inside. That matters beyond this coast. Engineers who want heat from deep, hot ground need to know at what temperature rock starts to crack and lets water through."
+    },
+    "vi": {
+      "kids": "Trên một bãi biển ở Bắc Ireland, mặt đất trông như bộ xếp hình khổng lồ. Hàng nghìn cột đá đứng sát bên nhau. Phần lớn cột có sáu cạnh!\n\nChuyện xưa kể rằng một người khổng lồ đã xây chúng để làm đường đi qua biển. Nhưng người thợ thật sự là dung nham nóng bỏng.\n\nTừ rất lâu rồi, dung nham chảy tràn ở đây và hóa thành đá. Khi nguội đi, nó co lại một chút. Bùn khô cũng co lại như vậy rồi nứt ra. Những vết nứt trong dung nham cứ ăn sâu vào mãi, cắt khối đá thành từng cây cột.",
+      "explorer": "Giant's Causeway, nghĩa là \"con đường của người khổng lồ\", nằm trên bờ biển phía bắc của Bắc Ireland. Ở đó có khoảng 40.000 cột đá sẫm màu đứng chen khít nhau. Có cột cao tới 12 mét. Đây là đá bazan, tức là dung nham đã nguội.\n\nKhoảng 60 triệu năm trước, dung nham trào ra ở đây và tạo thành một lớp dày. Nó đã cứng lại nhưng vẫn còn cực kỳ nóng. Càng nguội, nó càng co lại. Đá cứng không giãn được bao nhiêu, nên nó nứt.\n\nVết nứt bắt đầu từ mặt trên và mặt dưới, nơi dung nham nguội trước, rồi ăn dần vào trong. Từng chút một, chúng nối với nhau thành hoa văn đều đặn và chẻ khối dung nham thành những cây cột cao. Phần lớn có sáu cạnh, nhưng cũng có cột bốn, năm, bảy hay tám cạnh.\n\nTruyền thuyết kể rằng người khổng lồ Finn McCool đã xây con đường này để sang Scotland đấu với một đối thủ.",
+      "adult": "Những đường cạnh thẳng tắp thường cho ta biết đã có bàn tay con người. Ở Giant's Causeway, chúng cho biết một dòng dung nham đã nguội đi từ từ.\n\nKhoảng 60 triệu năm trước, dung nham bazan loãng tràn ngập vùng này của Bắc Ireland. Có chỗ lớp đá dày tới 28 mét. Đá nguội thì chiếm ít chỗ hơn, nên khối dung nham tự co lại. Nhưng theo chiều ngang, cả lớp đá rộng mênh mông không thể cùng thu nhỏ. Sức căng tăng dần cho đến khi đá nứt toác.\n\nNhưng nó nứt vào lúc nào? Năm 2018, các nhà khoa học ở Đại học Liverpool kẹp chặt những mẫu bazan lấy từ một núi lửa ở Iceland rồi để chúng nguội dần. Loại đá này đông cứng hoàn toàn ở khoảng 980 độ C. Vết nứt đến muộn hơn, trong khoảng từ 890 xuống 840 độ. Như vậy, những cây cột được cắt ra từ đá đã rắn mà vẫn còn nóng đến mức phát sáng.\n\nNhững vết nứt đầu tiên trên bề mặt gặp nhau thành hình chữ T, như ở bùn khô. Càng ăn sâu vào trong, hoa văn càng chuyển dần sang sáu cạnh, vì hình ấy giải tỏa sức căng mà tốn ít vết nứt hơn. Nó không bao giờ hoàn hảo, nên ta vẫn gặp những cột bốn, năm, bảy hay tám cạnh.\n\nTốc độ nguội quyết định kích thước. Nguội chậm thì cột to, nguội nhanh thì cột mảnh.",
+      "deep_dive": "Phải rất lâu người ta mới nối được những cây cột này với lửa. Chúng được mô tả trước Hội Hoàng gia ở London năm 1693. Năm 1739, họa sĩ Susanna Drury ở Dublin vẽ lại cảnh này, rồi những bản khắc in từ tranh ấy đưa bờ biển lạ lùng đến với độc giả nước ngoài. Một bản xuất hiện trong bộ Bách khoa toàn thư đồ sộ của Pháp năm 1768, bên cạnh hình vẽ loại đá tương tự ở Pháp. Trong lời chú thích ở đó, nhà địa chất Nicolas Desmarest là người đầu tiên viết trên sách báo rằng loại đá này có nguồn gốc núi lửa.\n\nNgày nay, những bước chính đã rõ. Vết nứt đi theo cái nguội đang lan dần vào trong khối đá. Nó không tiến đều đều. Mỗi lần nhích tới, nó để lại một dải mờ vắt ngang thân cột. Đo các dải ấy, các nhà nghiên cứu ước tính được dung nham đã nguội nhanh đến mức nào.\n\nCó thể tạo ra một phiên bản nhỏ từ tinh bột ngô và nước. Khi một lớp bột dày khoảng một xăng-ti-mét khô đi, nó tách thành những cây cột rộng chừng một mi-li-mét. Ở đây, việc khô đi thay cho việc nguội đi. Tại Đại học Toronto, Lucas Goehring và Stephen Morris đã dùng mẹo này để kiểm tra các quy luật. Khô càng nhanh thì cột càng mảnh, giống hệt dung nham. Họ còn phát hiện cây cột biết \"nhớ\" quá khứ. Bề rộng của nó phụ thuộc vào điều kiện hiện tại và cả hoa văn ở phía trên, nên cùng một tốc độ có thể cho ra nhiều cỡ cột khác nhau.\n\nHọ cũng so sánh hình dạng. Cả tinh bột ngô lẫn bazan đều không xếp thành tổ ong hoàn hảo. Cả hai luôn hơi lộn xộn, và lộn xộn ở mức như nhau.\n\nHơi nóng còn thoát ra theo chính những vết nứt. Nước ngấm vào thì sôi lên, bốc thành hơi và mang nhiệt đi, giúp phần bên trong nguội đi. Điều này có ích ở cả những nơi khác. Các kỹ sư muốn lấy nhiệt từ lòng đất nóng cần biết đá bắt đầu nứt và cho nước đi qua ở nhiệt độ nào."
+    }
+  },
+  "didYouKnow": {
+    "en": "You can grow tiny columns like these from cornstarch and water. When a thick layer dries out, it cracks into little posts!",
+    "vi": "Tinh bột ngô hòa với nước cũng tạo ra được những cây cột tí hon như thế. Khi lớp bột dày khô đi, nó nứt thành từng cột nhỏ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "basalt",
+        "vi": "đá bazan"
+      },
+      "meaning": {
+        "en": "Dark rock made when runny lava cools.",
+        "vi": "Đá sẫm màu hình thành khi dung nham loãng nguội đi."
+      }
+    },
+    {
+      "term": {
+        "en": "lava",
+        "vi": "dung nham"
+      },
+      "meaning": {
+        "en": "Melted rock that has come out of the ground.",
+        "vi": "Đá nóng chảy đã trào lên mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "hexagon",
+        "vi": "hình lục giác"
+      },
+      "meaning": {
+        "en": "A shape with six sides.",
+        "vi": "Hình có sáu cạnh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What cut the rock into posts?",
+        "vi": "Điều gì đã cắt khối đá thành từng cột?"
+      },
+      "choices": [
+        {
+          "en": "Cracks from cooling",
+          "vi": "Vết nứt khi nguội đi"
+        },
+        {
+          "en": "Ocean waves",
+          "vi": "Sóng biển"
+        },
+        {
+          "en": "A giant with a big axe",
+          "vi": "Chiếc rìu của người khổng lồ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The lava shrank as it cooled, and it cracked deep inside.",
+        "vi": "Dung nham co lại khi nguội và nứt sâu mãi vào trong."
+      }
+    },
+    {
+      "question": {
+        "en": "How many sides do most of the posts have?",
+        "vi": "Phần lớn các cột có mấy cạnh?"
+      },
+      "choices": [
+        {
+          "en": "Three",
+          "vi": "Ba"
+        },
+        {
+          "en": "Six",
+          "vi": "Sáu"
+        },
+        {
+          "en": "Ten",
+          "vi": "Mười"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Most have six sides, though a few have more or fewer.",
+        "vi": "Đa số có sáu cạnh, dù một ít cột nhiều hơn hoặc ít hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-volcanoes-erupt",
+    "ganh-da-dia-stone-columns",
+    "how-islands-are-born"
+  ],
+  "sources": [
+    {
+      "title": "University of Liverpool: New insight into how Giant's Causeway was formed",
+      "url": "https://news.liverpool.ac.uk/2018/04/12/hot-warm-or-cold-new-insight-into-how-giants-causeway-was-formed/"
+    },
+    {
+      "title": "Goehring, Morris and Lin: Scaling of columnar joints (arXiv)",
+      "url": "https://ar5iv.labs.arxiv.org/html/cond-mat/0606221"
+    },
+    {
+      "title": "Goehring and Morris: Order and disorder in columnar joints (arXiv)",
+      "url": "https://arxiv.org/abs/cond-mat/0501015"
+    },
+    {
+      "title": "Wikipedia: Giant's Causeway",
+      "url": "https://en.wikipedia.org/wiki/Giant%27s_Causeway"
+    },
+    {
+      "title": "British Geological Survey: New discovery in the history of the Giant's Causeway",
+      "url": "https://www.bgs.ac.uk/news/scientists-make-new-discovery-in-the-history-of-the-giants-causeway/"
+    },
+    {
+      "title": "Linda Hall Library: Susanna Drury, the Causeway, and the Encyclopédie",
+      "url": "https://www.lindahall.org/experience/digital-exhibitions/vulcans-forge-and-fingals-cave/section-vi/16-susanna-drury-causeway-encyclopedie-1768"
+    },
+    {
+      "title": "Wikipedia: Columnar jointing",
+      "url": "https://en.wikipedia.org/wiki/Columnar_jointing"
+    }
+  ]
+}

@@ -243,7 +243,7 @@ export const whyMarsIsRed = defineTopic({
           question: "Why would ferrihydrite in Martian dust matter for the planet's history?",
           choices: [
             "It proves Mars has flowing rivers today",
-            "It forms readily in cool water, so it hints the iron rusted while water was present",
+            "It hints that iron rusted in water",
             "It only forms inside active volcanoes",
           ],
           correctIndex: 1,
@@ -374,7 +374,7 @@ export const whyMarsIsRed = defineTopic({
           question: "Vì sao ferrihydrit trong bụi lại quan trọng với lịch sử Sao Hỏa?",
           choices: [
             "Nó chứng minh Sao Hỏa ngày nay có sông đang chảy",
-            "Nó dễ hình thành trong nước mát, nên gợi ý sắt đã gỉ khi còn nước",
+            "Nó gợi ý sắt đã gỉ khi còn nước",
             "Nó chỉ hình thành bên trong núi lửa đang hoạt động",
           ],
           correctIndex: 1,

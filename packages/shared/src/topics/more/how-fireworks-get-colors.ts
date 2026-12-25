@@ -113,7 +113,7 @@ export const howFireworksGetColors = defineTopic({
         didYouKnow: "Table salt has sodium in it, the same metal that makes fireworks yellow.",
         quiz: {
           question: "What makes a firework green?",
-          choices: ["A metal called barium", "Green paint", "Leaves"],
+          choices: ["A metal called barium", "Green paint on the rocket", "Leaves packed inside it"],
           correctIndex: 0,
           explanation: "Barium glows green when it gets very hot.",
         },
@@ -141,7 +141,7 @@ export const howFireworksGetColors = defineTopic({
         didYouKnow: "Early fireworks came from China more than a thousand years ago. They had no reds, greens or blues. Bright colors arrived in the 1830s, when Italian makers changed the recipe.",
         quiz: {
           question: "Why does strontium always glow red and barium green?",
-          choices: ["Strontium is hotter", "Their electrons make drops of different sizes", "They are painted that way"],
+          choices: ["Strontium always burns much hotter", "Their electrons drop differently", "They are painted that way before the show"],
           correctIndex: 1,
           explanation: "The size of the energy drop sets the color of the light, and it differs from metal to metal.",
         },
@@ -169,9 +169,9 @@ export const howFireworksGetColors = defineTopic({
         didYouKnow: "The same idea works far beyond fireworks. The colors of a flame can tell a chemist which metals are in a sample.",
         quiz: {
           question: "Which effect gives gold sparks from iron?",
-          choices: ["A yellow dye", "Light bouncing off smoke", "Incandescence, glowing from heat"],
+          choices: ["A yellow dye mixed into the iron", "Light bouncing off the smoke", "The glow of very hot iron"],
           correctIndex: 2,
-          explanation: "Hot solid particles shine across many wavelengths and look golden at the right temperature.",
+          explanation: "This is incandescence. Hot solid particles shine across many wavelengths and look golden at the right temperature.",
         },
         previewQuestion: "Why do experts judge a fireworks show by its blues?",
       },
@@ -187,7 +187,7 @@ export const howFireworksGetColors = defineTopic({
         didYouKnow: "Boron carbide was long dismissed as inert. In 2011, a US Army team found that it could help to replace barium in green flames.",
         quiz: {
           question: "Why does a trace of sodium trouble makers of other colors?",
-          choices: ["Its yellow light is so strong that it can swamp them", "It cools the flame to ice", "It turns copper into iron"],
+          choices: ["Its yellow light drowns them out", "It cools the flame down to ice", "It turns the copper into iron"],
           correctIndex: 0,
           explanation: "Sodium's yellow line is very intense, so even small amounts can shift the color we see.",
         },
@@ -212,7 +212,7 @@ export const howFireworksGetColors = defineTopic({
         didYouKnow: "Muối ăn có chứa sodium (natri), đúng thứ kim loại làm pháo hoa có màu vàng.",
         quiz: {
           question: "Thứ gì làm pháo hoa có màu xanh lục?",
-          choices: ["Một kim loại tên là barium", "Sơn xanh", "Lá cây"],
+          choices: ["Kim loại tên là barium", "Sơn xanh quét ngoài vỏ", "Lá cây nhồi bên trong"],
           correctIndex: 0,
           explanation: "Barium phát sáng xanh lục khi rất nóng.",
         },
@@ -240,7 +240,7 @@ export const howFireworksGetColors = defineTopic({
         didYouKnow: "Pháo hoa ra đời ở Trung Quốc hơn một nghìn năm trước, khi ấy chưa có màu đỏ, xanh lục hay xanh lam. Màu rực rỡ chỉ xuất hiện vào những năm 1830, khi người thợ Ý đổi công thức.",
         quiz: {
           question: "Vì sao strontium luôn sáng đỏ còn barium luôn sáng xanh lục?",
-          choices: ["Vì strontium nóng hơn", "Vì electron của chúng có những bước rơi khác nhau", "Vì chúng được sơn như thế"],
+          choices: ["Vì strontium lúc nào cũng nóng hơn", "Vì electron của chúng rơi khác nhau", "Vì chúng được sơn như thế từ trước"],
           correctIndex: 1,
           explanation: "Bước rơi năng lượng quyết định màu ánh sáng, và mỗi kim loại một khác.",
         },
@@ -268,9 +268,9 @@ export const howFireworksGetColors = defineTopic({
         didYouKnow: "Ý tưởng này không chỉ dùng cho pháo hoa. Nhìn màu ngọn lửa, nhà hóa học có thể đoán được mẫu vật chứa kim loại nào.",
         quiz: {
           question: "Hiện tượng nào tạo ra tia vàng óng từ sắt?",
-          choices: ["Phẩm màu vàng", "Ánh sáng dội lại từ khói", "Sự nóng sáng, tức là phát sáng vì nóng"],
+          choices: ["Phẩm màu vàng trộn vào sắt", "Ánh sáng dội lại từ làn khói", "Sắt nóng quá nên phát sáng"],
           correctIndex: 2,
-          explanation: "Hạt rắn nóng phát sáng ở nhiều bước sóng và trông vàng óng khi ở nhiệt độ thích hợp.",
+          explanation: "Đó là sự nóng sáng. Hạt rắn nóng phát sáng ở nhiều bước sóng và trông vàng óng khi ở nhiệt độ thích hợp.",
         },
         previewQuestion: "Vì sao chuyên gia nhìn màu xanh lam để đánh giá một màn pháo hoa?",
       },
@@ -286,7 +286,7 @@ export const howFireworksGetColors = defineTopic({
         didYouKnow: "Boron carbide từng bị coi là chất trơ, chẳng để làm gì. Năm 2011, một nhóm của Lục quân Mỹ phát hiện nó có thể góp phần thay barium trong ngọn lửa xanh lục.",
         quiz: {
           question: "Vì sao chỉ một chút sodium cũng gây rắc rối cho các màu khác?",
-          choices: ["Ánh vàng của nó quá mạnh nên lấn át màu khác", "Nó làm lửa lạnh như băng", "Nó biến đồng thành sắt"],
+          choices: ["Ánh vàng của nó lấn át màu khác", "Nó làm ngọn lửa lạnh như băng", "Nó biến đồng trong pháo thành sắt"],
           correctIndex: 0,
           explanation: "Vạch vàng của sodium rất mạnh, nên một lượng nhỏ cũng làm lệch màu mà ta nhìn thấy.",
         },

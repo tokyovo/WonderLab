@@ -8,7 +8,7 @@ export const howMusclesGetStrong = defineWonder({
   hook: t("Lift a heavy box without changing the muscle at all.", "Nhấc một thùng nặng mà không cần đổi bắp cơ chút nào."),
   guess: {
     question: t("A child practices monkey bars for two months and gets stronger. What changed most?", "Một bạn nhỏ tập đu xà hai tháng và khỏe hơn. Điều gì thay đổi nhiều nhất?"),
-    choices: [t("Many new muscles grew", "Mọc thêm nhiều cơ mới"), t("The bones got lighter", "Xương nhẹ đi"), t("Brain and muscles learned to team up", "Não và cơ học cách phối hợp")],
+    choices: [t("Many new muscles grew", "Mọc thêm nhiều cơ mới"), t("The bones got lighter, like a bird's", "Xương nhẹ đi như xương chim"), t("Brain and muscles learned to team up", "Não và cơ học cách phối hợp")],
     correct: 2,
     why: t("Before the teen years, children get stronger mostly because their nerves learn to call more muscle at the right time.", "Trước tuổi dậy thì, trẻ khỏe lên chủ yếu vì dây thần kinh học được cách gọi nhiều cơ hơn, đúng lúc hơn."),
   },
@@ -56,7 +56,7 @@ export const howMusclesGetStrong = defineWonder({
   prove: [
     {
       question: t("The same arm holds an egg, then a full bucket. What does the brain change?", "Cùng một cánh tay, lúc cầm trứng, lúc xách xô nước đầy. Não thay đổi điều gì?"),
-      choices: [t("How many muscle teams it calls", "Số đội cơ được gọi"), t("The number of bones", "Số lượng xương"), t("The color of the muscle", "Màu của bắp cơ")],
+      choices: [t("How many muscle teams it calls", "Số đội cơ được gọi"), t("The number of bones in the arm", "Số lượng xương"), t("The color of the muscle", "Màu của bắp cơ")],
       correct: 0,
       why: t("Few teams make a soft pull. Many teams make a strong one.", "Ít đội thì kéo nhẹ. Nhiều đội thì kéo mạnh."),
     },

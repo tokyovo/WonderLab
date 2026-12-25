@@ -1,12 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { TOPICS } from "@wonderlab/shared";
+import { noDiscoveries } from "./discoveries.ts";
 import { handleRequest } from "./handler.ts";
 import { memoryStore } from "./store.ts";
 
 const store = memoryStore(TOPICS);
 
 async function get(path: string): Promise<Response> {
-  return handleRequest(new Request(`http://wonderlab.test${path}`), store, new Date("2026-12-20T12:00:00Z"));
+  return handleRequest(new Request(`http://wonderlab.test${path}`), store, noDiscoveries, new Date("2026-12-20T12:00:00Z"));
 }
 
 describe("API", () => {

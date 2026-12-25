@@ -1,3 +1,4 @@
+import { rightAnswerStandsOut } from "./answer-length.ts";
 import { DEPTH_LEVELS, LOCALES, isCategory, isTopicSlug, type Category, type DepthLevel, type Localized, type TopicSlug } from "./domain.ts";
 import type { Text } from "./labs/index.ts";
 import type { ParseError, ParseResult } from "./validate.ts";
@@ -165,6 +166,8 @@ export function discoveryIssues(item: Discovery): string[] {
     question.choices.forEach((choice) => long(`${name} choice`, choice, LIMITS.choice));
     long(`${name} why`, question.why, LIMITS.why);
     for (const locale of LOCALES) if (new Set(question.choices.map((choice) => choice[locale])).size < 3) issues.push(`${name} ${locale} choices repeat`);
+    for (const locale of LOCALES)
+      if (rightAnswerStandsOut(question.choices.map((choice) => choice[locale]), question.correct)) issues.push(`${name} ${locale} right answer is much longer than the others`);
   });
   if (new Set(questions.map((question) => question.correct)).size < 2) issues.push("the right answer is always in the same place");
   for (const locale of LOCALES) {
