@@ -1,0 +1,187 @@
+{
+  "slug": "how-penguins-stay-warm",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🐧",
+  "title": {
+    "en": "A Group Hug at Forty Below",
+    "vi": "Cái ôm tập thể giữa âm 40 độ"
+  },
+  "hook": {
+    "en": "Emperor penguins stand on ice all winter long. How do they not freeze?",
+    "vi": "Chim cánh cụt hoàng đế đứng trên băng suốt mùa đông. Sao chúng không bị đông cứng?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Five emperor penguins stand close together on snow. They have black heads, white bellies and yellow patches near the ears.",
+      "vi": "Năm con chim cánh cụt hoàng đế đứng sát nhau trên tuyết. Chúng có đầu đen, bụng trắng và mảng lông vàng gần tai."
+    },
+    "credit": "William A. Link, U.S. Geological Survey",
+    "license": "Public domain",
+    "sourceUrl": "https://www.usgs.gov/media/images/weddell-seal-research-erebus-bay-antarctica-15"
+  },
+  "guess": {
+    "question": {
+      "en": "Outside it is 40 degrees below zero. How warm can it get in the middle of a penguin huddle?",
+      "vi": "Bên ngoài lạnh âm 40 độ. Ở giữa đám chim cánh cụt đứng sát nhau có thể ấm đến mức nào?"
+    },
+    "choices": [
+      {
+        "en": "Still freezing cold",
+        "vi": "Vẫn lạnh cóng"
+      },
+      {
+        "en": "Cool, like a fridge",
+        "vi": "Mát như trong tủ lạnh"
+      },
+      {
+        "en": "As warm as a hot summer day",
+        "vi": "Ấm như một ngày hè nóng nực"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Up to 37 degrees Celsius has been reported! So many warm bodies heat the small space between them.",
+      "vi": "Có tài liệu ghi nhận tới 37 độ C! Rất nhiều cơ thể ấm đã sưởi nóng khoảng trống nhỏ giữa chúng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Emperor penguins live in Antarctica. In winter, it can be 40 degrees below zero!\n\nThey wear a very good coat. Smooth feathers lie on top. Under them is soft, fluffy down. The down traps warm air next to the skin.\n\nThey also share their heat. Many penguins stand close together in a huddle. The middle gets very warm. Penguins on the windy side get cold, so they walk around to the other side and join in again. That way, they take turns in the cold.",
+      "explorer": "Winter is when emperor penguins have their eggs. The mothers go back to sea to eat. Each father stays behind and keeps one egg warm on top of his feet for about two months. He eats nothing at all, so he must not waste any heat.\n\nHis coat does most of the work. Stiff outer feathers keep out wind and water. Below them, thick down holds a layer of still air, and still air is very good at keeping heat in.\n\nHis feet have a trick of their own. Warm blood going down to the feet passes close to cold blood coming back up. The heat jumps across and returns to the body. The feet stay cool, and little heat is lost to the ice.\n\nWhen the wind blows hard, the fathers form a huddle. It saves up to half of the heat that they would lose alone.",
+      "adult": "A male emperor penguin faces a hard sum. He goes without food for about 110 to 120 days, in the dark and cold, with an egg on his feet. His fat must last until his partner returns. Everything about him is built to spend that fat slowly.\n\nFeathers provide most of the insulation, about 80 to 90 percent. For years, articles said that emperors have the most densely packed feathers of any bird. When researchers finally counted, in a study published in 2015, that turned out to be wrong. A small European bird called the white-throated dipper has more than six times as many outer feathers on the same area. The penguin's real secret is a hidden layer of down growing straight from the skin.\n\nBehavior does the rest. In a tight huddle, a bird may lose only half as much heat. But a crowd packed that tightly could get stuck, with some birds always outside. Filming a colony showed how they avoid this. Every 30 to 60 seconds, the penguins take tiny steps of 5 to 10 centimeters, one after another, like a wave. The huddle stays tight and still creeps along, slowly changing its shape.",
+      "deep_dive": "In 2008, researchers pointed heat cameras at emperor penguins in Antarctica and found something odd. Under a clear sky, most of the plumage was about 4 degrees Celsius colder than the air around it. A clear polar sky is far colder still, and the feathers radiate heat toward it, just as a car roof grows frost on a cold night. In theory, the chilled feathers then pick up a little warmth from the air. The team expects almost none of it to reach the skin. What the result really shows is how little body heat leaks out through the coat.\n\nThe coat has several layers. In the 2015 study, outer feathers numbered about nine per square centimeter. Downy plumules, attached directly to the skin, were about four times as common as the fluffy side branches of the outer feathers, which had been given all the credit before. The researchers had only four birds to examine, all of which had died naturally, so the exact numbers may shift.\n\nThe huddle is a study in physics. One team filmed about 2,000 birds from a distance and measured around 21 penguins per square meter in the tightest groups. The small steps moved through the crowd at about 12 centimeters per second. The researchers compared the huddle to materials that switch between flowing and jamming, such as thick pastes.\n\nIs a huddle only for keeping warm? Probably not. Reports of the temperature inside range from above freezing to 37 degrees, while an emperor starts to feel too hot at about 20. Another study found that a few restless birds can set off a movement that breaks up a whole huddle within two minutes. The likely reason is that some penguins need to cool down. A huddle seems to work less like a blanket and more like a thermostat: birds join when they are cold and leave when they are hot."
+    },
+    "vi": {
+      "kids": "Chim cánh cụt hoàng đế sống ở Nam Cực. Mùa đông ở đó có khi lạnh đến âm 40 độ!\n\nChúng có một chiếc áo rất tốt. Lớp ngoài là lông trơn mượt. Bên dưới là lông tơ mềm và xốp. Lông tơ giữ lại không khí ấm sát da.\n\nChúng còn chia hơi ấm cho nhau. Rất nhiều con đứng sát vào nhau thành một đám đông. Ở giữa ấm lắm. Những con đứng phía có gió bị lạnh, nên chúng đi vòng sang phía bên kia rồi lại nhập vào. Như vậy, chúng thay phiên nhau chịu lạnh.",
+      "explorer": "Mùa đông chính là mùa sinh sản của chim cánh cụt hoàng đế. Chim mẹ quay ra biển kiếm ăn. Chim bố ở lại, giữ một quả trứng trên mu bàn chân cho ấm suốt khoảng hai tháng. Trong thời gian đó nó không ăn gì, nên không được phí chút hơi ấm nào.\n\nBộ lông gánh phần lớn công việc. Lớp lông cứng bên ngoài chắn gió và nước. Lớp lông tơ dày bên dưới giữ một lớp không khí đứng yên, mà không khí đứng yên thì giữ nhiệt rất tốt.\n\nĐôi chân cũng có mẹo riêng. Máu nóng chảy xuống chân đi sát bên dòng máu lạnh chảy về. Nhiệt truyền từ dòng này sang dòng kia rồi quay lại cơ thể. Nhờ vậy bàn chân luôn mát, và rất ít nhiệt bị mất xuống băng.\n\nKhi gió thổi mạnh, các ông bố đứng túm tụm lại với nhau. Làm thế, chúng giảm được tới một nửa lượng nhiệt bị mất so với khi đứng một mình.",
+      "adult": "Chim cánh cụt hoàng đế đực phải giải một bài toán khó. Nó nhịn ăn khoảng 110 đến 120 ngày, giữa bóng tối và giá lạnh, với quả trứng trên chân. Lớp mỡ của nó phải đủ dùng cho tới khi chim mẹ trở về. Mọi thứ ở nó đều nhằm tiêu lớp mỡ ấy thật chậm.\n\nBộ lông đảm nhiệm khoảng 80 đến 90 phần trăm khả năng giữ nhiệt. Suốt nhiều năm, không ít tài liệu viết rằng chim cánh cụt hoàng đế có bộ lông dày đặc nhất trong các loài chim. Đến khi các nhà khoa học thật sự ngồi đếm, trong một nghiên cứu công bố năm 2015, điều đó hóa ra không đúng. Loài lội suối họng trắng, một loài chim nhỏ ở châu Âu, có số lông ngoài trên cùng một diện tích nhiều hơn gấp sáu lần. Bí quyết thật sự của chim cánh cụt là lớp lông tơ ẩn bên dưới, mọc thẳng từ da.\n\nPhần còn lại nhờ vào cách sống. Khi đứng túm tụm thật chặt, mỗi con có thể chỉ mất một nửa lượng nhiệt. Nhưng đám đông chặt như thế dễ bị kẹt cứng, và sẽ có con phải đứng ngoài mãi. Khi quay phim một đàn, các nhà khoa học thấy cách chúng tránh điều đó. Cứ 30 đến 60 giây, chim cánh cụt lại nhích những bước nhỏ 5 đến 10 xentimét, con này nối tiếp con kia như một làn sóng. Cả đám vẫn khít chặt mà vẫn từ từ dịch chuyển và đổi hình dạng.",
+      "deep_dive": "Năm 2008, các nhà nghiên cứu dùng camera nhiệt quan sát chim cánh cụt hoàng đế ở Nam Cực và thấy một điều lạ. Khi trời quang, phần lớn bộ lông lạnh hơn không khí xung quanh khoảng 4 độ C. Bầu trời quang ở vùng cực còn lạnh hơn thế nhiều, và lông chim bức xạ nhiệt về phía bầu trời, giống như nóc ô tô bị phủ sương giá trong đêm lạnh. Về lý thuyết, lớp lông lạnh ấy sẽ nhận lại một chút hơi ấm từ không khí. Nhưng nhóm nghiên cứu cho rằng hầu như không có chút nào tới được da. Điều kết quả này thật sự cho thấy là cơ thể chim để lọt ra ngoài ít nhiệt đến mức nào.\n\nBộ lông có nhiều lớp. Trong nghiên cứu năm 2015, lông ngoài có khoảng chín chiếc trên mỗi xentimét vuông. Loại lông tơ mọc thẳng từ da nhiều gấp khoảng bốn lần những nhánh tơ mọc kèm trên lông ngoài, vốn trước đó được coi là yếu tố giữ ấm duy nhất. Các nhà khoa học chỉ có bốn con chim chết tự nhiên để khảo sát, nên con số chính xác có thể còn thay đổi.\n\nĐám đông chim cánh cụt cũng là một bài học vật lý. Một nhóm nghiên cứu quay phim từ xa đàn chim khoảng 2.000 con, và đo được chừng 21 con trên mỗi mét vuông ở những chỗ khít nhất. Các bước nhỏ lan qua đám đông với tốc độ khoảng 12 xentimét mỗi giây. Họ so sánh đám chim với những vật liệu lúc chảy lúc kẹt cứng, chẳng hạn các loại bột nhão đặc.\n\nCó phải chúng đứng túm tụm chỉ để giữ ấm? Có lẽ không hẳn. Các tài liệu ghi nhận nhiệt độ bên trong từ trên 0 độ cho tới 37 độ, trong khi chim cánh cụt hoàng đế bắt đầu thấy nóng ở khoảng 20 độ. Một nghiên cứu khác cho thấy chỉ vài con cựa quậy cũng có thể gây ra chuyển động làm cả đám tan ra trong vòng hai phút. Nguyên nhân có lẽ là một số con cần hạ nhiệt. Như vậy, đám đông ấy giống một bộ điều chỉnh nhiệt độ hơn là một tấm chăn: lạnh thì chim nhập vào, nóng thì chim tản ra."
+    }
+  },
+  "didYouKnow": {
+    "en": "Under a clear sky, the outside of a penguin's coat can be colder than the air around it. Almost all the warmth stays inside.",
+    "vi": "Khi trời quang, mặt ngoài bộ lông chim cánh cụt có thể lạnh hơn cả không khí xung quanh. Gần như toàn bộ hơi ấm được giữ lại bên trong."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "huddle",
+        "vi": "đứng túm tụm"
+      },
+      "meaning": {
+        "en": "To stand very close together in a group, for example to keep warm.",
+        "vi": "Đứng sát vào nhau thành một nhóm, chẳng hạn để giữ ấm."
+      }
+    },
+    {
+      "term": {
+        "en": "down",
+        "vi": "lông tơ"
+      },
+      "meaning": {
+        "en": "Soft, fluffy feathers close to a bird's skin.",
+        "vi": "Lớp lông mềm, xốp nằm sát da chim."
+      }
+    },
+    {
+      "term": {
+        "en": "insulation",
+        "vi": "sự cách nhiệt"
+      },
+      "meaning": {
+        "en": "Something that stops heat from getting out or in.",
+        "vi": "Việc ngăn nhiệt truyền ra ngoài hoặc truyền vào trong."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the fluffy down under a penguin's smooth feathers do?",
+        "vi": "Lớp lông tơ xốp bên dưới bộ lông trơn của chim cánh cụt để làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It traps warm air",
+          "vi": "Giữ lại không khí ấm"
+        },
+        {
+          "en": "It makes heat like a stove",
+          "vi": "Tỏa nhiệt như bếp lò"
+        },
+        {
+          "en": "It helps the penguin fly",
+          "vi": "Giúp chim cánh cụt bay"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Down does not make heat. It holds warm air next to the skin so that the heat stays in.",
+        "vi": "Lông tơ không tạo ra nhiệt. Nó giữ không khí ấm sát da để hơi ấm không thoát mất."
+      }
+    },
+    {
+      "question": {
+        "en": "What do penguins on the cold, windy side of the huddle do?",
+        "vi": "Những con đứng ở phía có gió lạnh làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They push the others over",
+          "vi": "Xô ngã những con khác"
+        },
+        {
+          "en": "They walk around and join the other side",
+          "vi": "Đi vòng sang phía bên kia rồi nhập vào"
+        },
+        {
+          "en": "They dig a hole in the ice",
+          "vi": "Đào một cái hố trong băng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The far side is out of the wind. As birds keep moving around, others take a turn at the front.",
+        "vi": "Phía bên kia khuất gió. Khi chim cứ lần lượt đi vòng, những con khác sẽ thay phiên đứng phía trước."
+      }
+    }
+  ],
+  "related": [
+    "why-flamingos-are-pink",
+    "why-we-get-goosebumps",
+    "how-refrigerators-stay-cold",
+    "why-ice-floats"
+  ],
+  "sources": [
+    {
+      "title": "Australian Antarctic Program: Emperor penguin",
+      "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+    },
+    {
+      "title": "PLOS ONE: Coordinated movements in a penguin huddle",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0020260"
+    },
+    {
+      "title": "University of Glasgow: The penguins' cold coat",
+      "url": "https://www.gla.ac.uk/news/archiveofnews/2013/march/headline_269875_en.html"
+    },
+    {
+      "title": "Scripps Institution of Oceanography: Birds of a feather",
+      "url": "https://scripps.ucsd.edu/news/research-highlight-birds-feather"
+    },
+    {
+      "title": "National Geographic: Busting myths about penguin feathers",
+      "url": "https://www.nationalgeographic.com/science/article/busting-myths-about-penguin-feathers"
+    },
+    {
+      "title": "HAL: Huddling dynamics of emperor penguins",
+      "url": "https://hal.science/hal-01253590"
+    },
+    {
+      "title": "Wikipedia: Emperor penguin",
+      "url": "https://en.wikipedia.org/wiki/Emperor_penguin"
+    }
+  ]
+}
