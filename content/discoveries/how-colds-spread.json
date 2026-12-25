@@ -1,0 +1,187 @@
+{
+  "slug": "how-colds-spread",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🤧",
+  "title": {
+    "en": "The Card Game That Tested a Cold",
+    "vi": "Ván bài thử thách cơn cảm lạnh"
+  },
+  "hook": {
+    "en": "Scientists let sick and healthy men play cards for 12 hours. Who caught a cold?",
+    "vi": "Các nhà khoa học cho người ốm và người khỏe chơi bài suốt 12 giờ. Ai bị lây cảm?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "81 small film pictures from 1894 that show a man with a mustache about to sneeze and sneezing",
+      "vi": "81 khung hình nhỏ từ cuốn phim năm 1894, cho thấy một người đàn ông có ria mép đang hắt hơi"
+    },
+    "credit": "William K. L. Dickson",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edison_Kinetoscopic_record_of_a_sneeze_-_From_a_copyrighted_photograph_by_W.K.L._Dickson._LCCN2013645051.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Healthy players sat with sick ones but could not touch their own faces. What happened?",
+      "vi": "Người khỏe ngồi cùng người ốm nhưng không thể chạm vào mặt mình. Chuyện gì xảy ra?"
+    },
+    "choices": [
+      {
+        "en": "Nobody caught a cold",
+        "vi": "Chẳng ai bị lây"
+      },
+      {
+        "en": "Only the losers did",
+        "vi": "Chỉ người thua bị lây"
+      },
+      {
+        "en": "Over half caught it",
+        "vi": "Hơn nửa số họ bị lây"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Ten of 18 got sick. So the cold must have reached them through the air.",
+      "vi": "Mười trong 18 người bị cảm. Vậy là cơn cảm hẳn đã đến với họ qua không khí."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How does a cold get from one person to another? Scientists once tried it out with a card game!\n\nMen with colds and healthy men played cards for 12 hours. Some healthy men could not touch their own faces. So the germs could not ride in on their fingers.\n\nBut more than half of them still caught a cold! The germs had come through the air.\n\nOther tests showed that hands can carry colds too. So a cold has more than one way to travel.",
+      "explorer": "You wake up with a runny nose. But how did the cold get to you? That is harder to find out than you might think!\n\nIn the 1980s, researchers invited men to a very long card game. Some had colds. Others were healthy. They played together for 12 hours. Some healthy players were kept from touching their faces, so no virus could travel from their fingers to their noses. Even so, 10 of 18 caught the cold. It must have come through the air.\n\nThen a new group used only the things that sick players had handled for hours. Not one of these 12 people got sick!\n\nSo it's all in the air? Not so fast. In an older experiment, people with colds touched the hands of healthy people. The healthy ones then touched their own noses or eyes. This time, 11 of 15 meetings spread the cold.\n\nBoth ways can work. Scientists still argue about which one matters more.",
+      "adult": "Hardly any illness is as common as the cold, and hardly any everyday question about it has been argued over for so long: does it come through the air or by way of the hands?\n\nA study from 1978 pointed to the hands. When healthy volunteers touched the hands of infected people and then their own nose or eyes, 11 of 15 contacts led to an infection. Drops in the air managed it only once in 22 attempts.\n\nNine years later, another team reached the opposite conclusion. Infected and healthy men played cards together for 12 hours. Of the healthy players who could not touch their faces, 10 out of 18 caught the cold. Among those who could move freely, it was 12 out of 18, not a significant difference. And of 12 people who only handled objects used heavily by sick players, none fell ill. At least in adults, the team concluded, the air is the main route.\n\nObjects are not harmless for that reason. In 2007, researchers examined hotel rooms where adults with colds had spent a night. About a third of the places tested, such as door handles, pens and light switches, carried traces of cold virus.\n\nToday, health services name both routes. How much each contributes probably depends on the virus and on the situation, and that is exactly what makes it so hard to measure.",
+      "deep_dive": "\"Put something on, or you'll catch a cold!\" Many families know this sentence. Is it true? Without a virus, there is no cold, however much you freeze. The more interesting question is whether being chilled makes it easier for a virus to get its way.\n\nFor a long time, the answer seemed to be no. Researchers had put cold viruses into volunteers' noses and then exposed some of them to the cold. The chilled ones did not become infected more often. In 2005, a team tried another approach. Of 180 healthy people, half had their feet chilled, and no one was given a virus. In the days that followed, 13 of the 90 chilled people reported a cold, compared with 5 of the 90 others. The authors suspect that some were already carrying a virus without noticing it, and that the chill helped it break out. But the result was only just significant and was based on what people said about themselves. One study like that is a hint, not proof.\n\nThere are other reasons why colds pile up in autumn and winter. School starts, and people spend more time together indoors. In addition, many cold viruses multiply better at 33 to 35 °C, as in a cool nose, than at 37 °C.\n\nSometimes a cold remains a mystery. In a research station in the Antarctic, 12 men had seen no one else for 17 weeks when six of them caught colds, one after another. No cause was found. Later authors suspected an object or a person who carried the virus without symptoms.\n\nAnd why don't we become immune? More than 200 types of virus can cause colds. After one is beaten, plenty of others are waiting. Children, whose defenses still have to meet most of them, have about six to eight colds a year, adults only two or three."
+    },
+    "vi": {
+      "kids": "Cảm lạnh đi từ người này sang người kia bằng cách nào? Có lần, các nhà khoa học đã thử tìm hiểu bằng một ván bài!\n\nNhững chú bị cảm và những chú khỏe mạnh chơi bài cùng nhau suốt 12 giờ. Một số chú khỏe mạnh không thể chạm tay vào mặt mình. Vậy là vi trùng không thể đi nhờ trên ngón tay.\n\nThế mà hơn một nửa số chú ấy vẫn bị cảm! Vi trùng đã đến qua không khí.\n\nNhững thử nghiệm khác cho thấy bàn tay cũng mang được cảm lạnh. Vậy là cơn cảm có nhiều hơn một con đường để đi.",
+      "explorer": "Em thức dậy, nước mũi chảy ròng ròng. Nhưng cơn cảm đã đến với em bằng cách nào? Tìm ra câu trả lời khó hơn em tưởng đấy!\n\nVào những năm 1980, các nhà nghiên cứu mời một nhóm đàn ông đến chơi một ván bài dài thật dài. Có người đang bị cảm, có người khỏe mạnh. Họ chơi cùng nhau suốt 12 giờ. Một số người khỏe bị ngăn không cho chạm tay lên mặt, nên virus không thể đi từ ngón tay vào mũi. Vậy mà 10 trong 18 người vẫn bị lây. Cơn cảm hẳn đã đến qua không khí.\n\nSau đó, một nhóm mới chỉ dùng những đồ vật mà người ốm đã cầm suốt nhiều giờ. Cả 12 người này chẳng ai bị ốm!\n\nVậy tất cả là do không khí? Khoan đã. Trong một thí nghiệm trước đó, người bị cảm chạm tay vào tay người khỏe. Người khỏe rồi chạm lên mũi hoặc mắt mình. Lần này, 11 trong 15 lần tiếp xúc đã làm lây bệnh.\n\nCả hai con đường đều có thể xảy ra. Các nhà khoa học vẫn đang tranh luận xem đường nào quan trọng hơn.",
+      "adult": "Hiếm có bệnh nào phổ biến như cảm lạnh, và cũng hiếm có câu hỏi đời thường nào về nó bị tranh cãi lâu đến thế: bệnh lây qua không khí hay qua bàn tay?\n\nMột nghiên cứu năm 1978 nghiêng về bàn tay. Khi những tình nguyện viên khỏe mạnh chạm vào tay người bệnh rồi chạm lên mũi hoặc mắt mình, 11 trong 15 lần tiếp xúc dẫn đến lây nhiễm. Trong khi đó, các giọt nhỏ trong không khí chỉ làm lây một lần trong 22 lần thử.\n\nChín năm sau, một nhóm khác đi đến kết luận ngược lại. Những người đàn ông bị cảm và khỏe mạnh cùng chơi bài suốt 12 giờ. Trong số người khỏe không thể chạm tay lên mặt, 10 trên 18 người bị lây. Ở nhóm được cử động tự do, con số là 12 trên 18, một khác biệt không có ý nghĩa thống kê. Còn trong 12 người chỉ cầm những đồ vật mà người bệnh đã dùng rất nhiều, không ai mắc bệnh. Nhóm nghiên cứu kết luận rằng, ít nhất là ở người lớn, không khí là con đường chính.\n\nKhông phải vì thế mà đồ vật vô can. Năm 2007, các nhà nghiên cứu kiểm tra những phòng khách sạn nơi người lớn bị cảm đã ngủ lại một đêm. Khoảng một phần ba số vị trí được xét nghiệm, như tay nắm cửa, bút và công tắc đèn, có dấu vết của virus cảm lạnh.\n\nNgày nay, các cơ quan y tế nêu cả hai con đường. Mỗi đường góp phần bao nhiêu có lẽ còn tùy loại virus và tùy hoàn cảnh, và chính điều đó khiến việc đo đạc khó đến vậy.",
+      "deep_dive": "\"Mặc thêm áo vào kẻo cảm lạnh!\" Nhiều gia đình quen thuộc với câu này. Nó có đúng không? Không có virus thì không có cảm lạnh, dù ta có rét đến đâu. Câu hỏi thú vị hơn là: bị nhiễm lạnh có khiến virus dễ thắng thế hơn không?\n\nSuốt một thời gian dài, câu trả lời dường như là không. Các nhà nghiên cứu từng đưa virus cảm vào mũi tình nguyện viên rồi cho một số người chịu lạnh. Những người bị lạnh không nhiễm bệnh nhiều hơn. Năm 2005, một nhóm khác thử cách khác. Trong 180 người khỏe mạnh, một nửa bị làm lạnh bàn chân, và không ai bị đưa virus vào người. Trong những ngày sau đó, 13 trên 90 người bị lạnh chân cho biết mình bị cảm, so với 5 trên 90 người ở nhóm kia. Các tác giả ngờ rằng một số người đã mang sẵn virus mà không hay biết, và cái lạnh giúp bệnh bộc phát. Nhưng kết quả này chỉ vừa đủ ý nghĩa thống kê và dựa vào lời kể của chính người tham gia. Một nghiên cứu như thế là gợi ý, chưa phải bằng chứng.\n\nCòn có những lý do khác khiến cảm lạnh dồn vào mùa thu và mùa đông ở xứ lạnh. Năm học bắt đầu, và mọi người ở trong nhà cùng nhau nhiều hơn. Thêm vào đó, nhiều virus cảm lạnh sinh sôi ở 33 đến 35 °C, như trong chiếc mũi mát, tốt hơn ở 37 °C.\n\nĐôi khi cơn cảm vẫn là một bí ẩn. Tại một trạm nghiên cứu ở Nam Cực, 12 người đàn ông đã không gặp ai khác suốt 17 tuần thì sáu người trong số họ lần lượt bị cảm. Không tìm ra nguyên nhân. Về sau có tác giả ngờ rằng thủ phạm là một đồ vật, hoặc một người mang virus mà không có triệu chứng.\n\nVậy sao ta không miễn dịch luôn? Có hơn 200 loại virus có thể gây cảm lạnh. Thắng được một loại thì vẫn còn vô số loại khác đang chờ. Trẻ em, với hệ miễn dịch còn chưa gặp phần lớn số ấy, bị cảm khoảng sáu đến tám lần mỗi năm, còn người lớn chỉ hai đến ba lần."
+    }
+  },
+  "didYouKnow": {
+    "en": "More than 200 kinds of virus can give you a cold. That is why you can catch one again and again.",
+    "vi": "Có hơn 200 loại virus có thể làm em bị cảm lạnh. Vì thế em có thể bị cảm hết lần này đến lần khác."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "experiment",
+        "vi": "thí nghiệm"
+      },
+      "meaning": {
+        "en": "A test to find out if an idea is true.",
+        "vi": "Phép thử để xem một ý tưởng có đúng không."
+      }
+    },
+    {
+      "term": {
+        "en": "volunteer",
+        "vi": "tình nguyện viên"
+      },
+      "meaning": {
+        "en": "Someone who chooses to help.",
+        "vi": "Người tự nguyện giúp đỡ."
+      }
+    },
+    {
+      "term": {
+        "en": "route",
+        "vi": "con đường"
+      },
+      "meaning": {
+        "en": "The way something travels.",
+        "vi": "Lối mà một thứ đi qua."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the men do for 12 hours?",
+        "vi": "Các chú đã làm gì suốt 12 giờ?"
+      },
+      "choices": [
+        {
+          "en": "They slept",
+          "vi": "Ngủ"
+        },
+        {
+          "en": "They played cards",
+          "vi": "Chơi bài"
+        },
+        {
+          "en": "They ran races",
+          "vi": "Chạy thi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The long game let scientists see how a cold gets around.",
+        "vi": "Ván bài dài giúp các nhà khoa học xem cảm lạnh lây ra sao."
+      }
+    },
+    {
+      "question": {
+        "en": "Why can you catch colds again and again?",
+        "vi": "Vì sao em có thể bị cảm hết lần này đến lần khác?"
+      },
+      "choices": [
+        {
+          "en": "There are many cold viruses",
+          "vi": "Có rất nhiều virus cảm"
+        },
+        {
+          "en": "The same cold hides in socks",
+          "vi": "Cơn cảm trốn trong tất"
+        },
+        {
+          "en": "Noses forget how to breathe",
+          "vi": "Mũi quên mất cách thở"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "There are over 200 kinds. After you beat one, others are still around.",
+        "vi": "Có hơn 200 loại. Em thắng được một loại thì vẫn còn những loại khác."
+      }
+    }
+  ],
+  "related": [
+    "how-germs-spread",
+    "how-viruses-copy-themselves",
+    "how-handwashing-stops-germs",
+    "why-antibiotics-fail-on-viruses"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Common cold",
+      "url": "https://www.nhs.uk/conditions/common-cold/"
+    },
+    {
+      "title": "Aerosol transmission of rhinovirus colds (1987)",
+      "url": "https://doi.org/10.1093/infdis/156.3.442"
+    },
+    {
+      "title": "Hand-to-hand transmission of colds (1978)",
+      "url": "https://doi.org/10.7326/0003-4819-88-4-463"
+    },
+    {
+      "title": "Cold virus in hotel rooms (2007)",
+      "url": "https://doi.org/10.1002/jmv.20956"
+    },
+    {
+      "title": "Cooling of the feet and colds (2005)",
+      "url": "https://doi.org/10.1093/fampra/cmi072"
+    },
+    {
+      "title": "Outbreak of colds at an Antarctic base (1973)",
+      "url": "https://doi.org/10.1017/s0022172400022920"
+    },
+    {
+      "title": "Wikipedia: Common cold",
+      "url": "https://en.wikipedia.org/wiki/Common_cold"
+    }
+  ]
+}
