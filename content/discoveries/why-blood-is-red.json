@@ -1,0 +1,183 @@
+{
+  "slug": "why-blood-is-red",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🔴",
+  "title": {
+    "en": "Why blood is red",
+    "vi": "Vì sao máu có màu đỏ?"
+  },
+  "hook": {
+    "en": "Yours is red because of iron. But some animals have blue, green or clear blood.",
+    "vi": "Máu bạn đỏ nhờ có sắt. Nhưng có loài vật máu xanh lam, xanh lục hay trong suốt."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of four drops of blood with their owners: red for a child, blue for an octopus, green for a small lizard and clear for an icefish",
+      "vi": "Hình vẽ bốn giọt máu cùng chủ của chúng: đỏ của em nhỏ, xanh lam của bạch tuộc, xanh lục của con thằn lằn nhỏ và trong suốt của cá băng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What color is the blood of an octopus?",
+      "vi": "Máu của bạch tuộc có màu gì?"
+    },
+    "choices": [
+      {
+        "en": "Blue",
+        "vi": "Xanh lam"
+      },
+      {
+        "en": "Yellow",
+        "vi": "Vàng"
+      },
+      {
+        "en": "Pink",
+        "vi": "Hồng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It carries oxygen with copper instead of iron. With oxygen on it, that turns blue.",
+      "vi": "Máu nó chở oxy bằng đồng thay vì sắt. Khi có oxy, chất ấy chuyển màu xanh lam."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Have you ever scraped your knee? Then you know that blood is red.\n\nThe red comes from tiny round cells. They are so small that you cannot see a single one. Inside them is something that holds on to oxygen, and it has a little iron in it. That is what makes them red.\n\nBut not every animal has red blood! An octopus has blue blood. Some small lizards on the island of New Guinea have green blood. And in the icy sea around Antarctica there are fish whose blood is as clear as water.",
+      "explorer": "Let a tube of blood stand for a while, and it separates. On top is a yellowish liquid. At the bottom are the red blood cells. They are what gives blood its color.\n\nRed blood cells are packed with a substance called hemoglobin. It contains iron and can grab oxygen and let go of it again. When it is loaded with oxygen, it is bright red. Without oxygen, it is dark red. So blood is never blue inside you, even though the veins on your wrist may look that way. That is because of the way light passes through skin, and the way your eyes and brain compare colors.\n\nYou have more than 20 trillion of these cells. They wear out after about four months. That is why your body makes more than two million new ones. Every second!\n\nOctopuses manage without hemoglobin. They use a substance with copper, and it is blue when it carries oxygen.",
+      "adult": "Is blood in the veins blue? It looks that way in schoolbooks and under the skin. But anyone who has given blood knows better: it is dark red. The blue impression arises in the skin. Red light travels deeper into it than blue light does, and the blood swallows part of it. So less red comes back from above a vein than from the skin next to it, and our brain makes the vein look bluish. How deep and thick the vein is also plays a part.\n\nThe red color is made by hemoglobin, which carries almost all the oxygen in the blood. At its heart are four atoms of iron. That is why the body needs iron from food. If there is too little of it, people get tired easily and may look pale. A blood test can show this. Iron tablets are for people whose doctor advises them, and they must be kept out of children's reach: taken by accident, they can be very dangerous.\n\nRed blood cells are remarkable. In humans they throw out their own nucleus while they are growing, which leaves more room for hemoglobin. They are the most common cells we have, by far: about seven out of ten cells in the body are red blood cells. Each one travels around the body for 100 to 120 days. After that, the body takes it apart and recycles the pieces.",
+      "deep_dive": "In the seas around Antarctica live the icefish, at temperatures close to freezing. At least 16 species are known. Their blood is colorless. They are the only animals with a backbone that have no hemoglobin as adults. In their genes, only remains of the building plan are left.\n\nHow do they survive? Very cold water holds more oxygen than warm water, and some of it dissolves directly in the blood. The fish also live at a slow pace. Still, their blood can carry less than a fifth as much oxygen as that of related red-blooded fish. To make up for this, they have large hearts that pump a great deal of blood, and that costs energy. Researchers who looked into it concluded that losing hemoglobin was probably no advantage at all. It was a loss the fish could live with.\n\nAnother puzzle crawls through the forests of New Guinea. Several species of small lizards have green blood. They do have red blood cells, but the color is drowned out by a green waste product called biliverdin. It forms when old blood cells are broken down. In us, such substances are passed on and removed, and too much of them causes jaundice. In these lizards, there is so much that even their muscles, bones and tongues are green. In 2018, researchers compared the genes of many species and found that green blood had arisen four separate times. This suggests that it is good for something. Perhaps it protects against parasites such as the ones that cause malaria, but this has not been proven.\n\nAnd the blue blood of octopuses and horseshoe crabs? Its copper substance does not sit in cells, but floats freely in the liquid. Per amount of blood, it usually transports oxygen less well than hemoglobin. Red, blue, green or clear: the job is the same, but nature has found more than one way to do it."
+    },
+    "vi": {
+      "kids": "Bạn đã bao giờ bị trầy đầu gối chưa? Vậy thì bạn biết máu màu đỏ rồi.\n\nMàu đỏ đến từ những tế bào tròn tí hon. Chúng nhỏ đến mức bạn không thể thấy từng tế bào. Bên trong có một chất biết giữ oxy, và trong chất ấy có một chút sắt. Chính nó làm cho chúng có màu đỏ.\n\nNhưng không phải con vật nào cũng có máu đỏ! Bạch tuộc có máu xanh lam. Vài loài thằn lằn nhỏ trên đảo New Guinea có máu xanh lục. Còn ở vùng biển băng giá quanh Nam Cực, có loài cá máu trong như nước.",
+      "explorer": "Để yên một ống máu một lúc, nó sẽ tách lớp. Phía trên là chất lỏng màu vàng nhạt. Dưới đáy là các tế bào hồng cầu. Chính chúng làm cho máu có màu.\n\nHồng cầu chứa đầy một chất gọi là hemoglobin. Chất này có sắt, biết bắt lấy oxy rồi lại thả ra. Khi chở oxy, nó đỏ tươi. Khi không có oxy, nó đỏ sẫm. Vậy máu trong người bạn không bao giờ màu xanh, dù tĩnh mạch ở cổ tay trông có vẻ thế. Đó là do cách ánh sáng đi qua da, và cách mắt cùng não bạn so sánh màu sắc.\n\nBạn có hơn 20 nghìn tỉ tế bào như vậy. Chúng hao mòn sau khoảng bốn tháng. Vì thế cơ thể bạn tạo ra hơn hai triệu tế bào mới. Mỗi giây!\n\nBạch tuộc sống không cần hemoglobin. Chúng dùng một chất chứa đồng, và chất này có màu xanh lam khi chở oxy.",
+      "adult": "Máu trong tĩnh mạch có màu xanh không? Trong sách giáo khoa và dưới da thì trông như thế. Nhưng ai từng hiến máu đều biết: nó đỏ sẫm. Cảm giác màu xanh sinh ra ở làn da. Ánh sáng đỏ đi sâu vào da hơn ánh sáng xanh và bị máu nuốt mất một phần. Từ chỗ da phía trên tĩnh mạch, ánh đỏ quay lại ít hơn so với chỗ da bên cạnh. Não ta so sánh hai chỗ và khiến tĩnh mạch trông xanh xanh. Tĩnh mạch nằm sâu hay nông, to hay nhỏ cũng có ảnh hưởng.\n\nMàu đỏ do hemoglobin tạo ra, chất chở gần như toàn bộ oxy trong máu. Ở giữa nó là bốn nguyên tử sắt. Vì thế cơ thể cần sắt từ thức ăn. Khi thiếu sắt, người ta dễ mệt và có thể trông xanh xao. Xét nghiệm máu cho biết điều này. Viên sắt chỉ dành cho người được bác sĩ khuyên dùng, và phải để xa tầm tay trẻ em: lỡ uống nhầm có thể rất nguy hiểm.\n\nHồng cầu thật đáng nể. Ở người, trong lúc lớn lên chúng tống luôn nhân của mình ra ngoài, nhờ vậy có thêm chỗ cho hemoglobin. Chúng là loại tế bào nhiều nhất mà ta có, hơn hẳn các loại khác: cứ mười tế bào trong cơ thể thì khoảng bảy là hồng cầu. Mỗi tế bào đi khắp cơ thể trong 100 đến 120 ngày. Sau đó cơ thể tháo nó ra và tái chế các mảnh.",
+      "deep_dive": "Ở vùng biển quanh Nam Cực có họ cá băng, sống trong nước gần đóng băng. Người ta đã biết ít nhất 16 loài. Máu của chúng không màu. Chúng là nhóm động vật có xương sống duy nhất không có hemoglobin khi trưởng thành. Trong gen của chúng chỉ còn sót lại vài mảnh của bản thiết kế.\n\nChúng sống bằng cách nào? Nước rất lạnh giữ được nhiều oxy hơn nước ấm, và một phần oxy hòa tan thẳng vào máu. Loài cá này cũng sống chậm rãi. Dù vậy, máu chúng chở được chưa tới một phần năm lượng oxy so với các loài cá họ hàng máu đỏ. Để bù lại, chúng có quả tim lớn bơm rất nhiều máu, và việc đó tốn năng lượng. Các nhà nghiên cứu tìm hiểu chuyện này kết luận rằng mất hemoglobin có lẽ chẳng phải là lợi thế gì. Đó là một mất mát mà loài cá này vẫn sống chung được.\n\nMột câu đố khác đang bò trong rừng New Guinea. Vài loài thằn lằn nhỏ có máu xanh lục. Chúng vẫn có hồng cầu, nhưng màu đỏ bị lấn át bởi một chất thải màu xanh gọi là biliverdin. Chất này sinh ra khi các tế bào máu già bị phân hủy. Ở người, những chất như vậy được chuyển đi và thải ra, nếu quá nhiều sẽ gây vàng da. Ở các loài thằn lằn này, nó nhiều đến mức cả cơ, xương và lưỡi cũng xanh. Năm 2018, các nhà nghiên cứu so sánh gen của nhiều loài và thấy máu xanh lục đã xuất hiện riêng rẽ bốn lần. Điều đó gợi ý rằng nó có ích cho việc gì đấy. Có thể nó giúp chống lại ký sinh trùng như loại gây bệnh sốt rét, nhưng điều này chưa được chứng minh.\n\nCòn máu xanh lam của bạch tuộc và sam biển? Chất chứa đồng của chúng không nằm trong tế bào mà trôi tự do trong chất lỏng. Tính trên cùng lượng máu, nó thường chở oxy kém hơn hemoglobin. Đỏ, xanh lam, xanh lục hay trong suốt: công việc thì như nhau, nhưng thiên nhiên đã tìm ra hơn một cách để làm."
+    }
+  },
+  "didYouKnow": {
+    "en": "Your body makes more than two million new red blood cells every single second!",
+    "vi": "Cứ mỗi giây, cơ thể bạn tạo ra hơn hai triệu tế bào hồng cầu mới!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "A tiny building block of living things.",
+        "vi": "Viên gạch tí hon xây nên mọi sinh vật."
+      }
+    },
+    {
+      "term": {
+        "en": "iron",
+        "vi": "sắt"
+      },
+      "meaning": {
+        "en": "A metal. Your body needs a tiny bit of it from food.",
+        "vi": "Một kim loại. Cơ thể cần một chút xíu sắt từ thức ăn."
+      }
+    },
+    {
+      "term": {
+        "en": "Antarctica",
+        "vi": "Nam Cực"
+      },
+      "meaning": {
+        "en": "The icy land at the bottom of the globe.",
+        "vi": "Vùng đất băng giá ở tận cùng phía nam địa cầu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes your blood red?",
+        "vi": "Điều gì làm máu bạn màu đỏ?"
+      },
+      "choices": [
+        {
+          "en": "Eating red apples and cherries",
+          "vi": "Ăn táo đỏ và quả anh đào"
+        },
+        {
+          "en": "Tiny cells with a bit of iron",
+          "vi": "Các tế bào tí hon có chút sắt"
+        },
+        {
+          "en": "The warm air in your lungs",
+          "vi": "Không khí ấm trong phổi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The iron is part of the thing that holds on to oxygen.",
+        "vi": "Sắt là một phần của chất giữ lấy oxy."
+      }
+    },
+    {
+      "question": {
+        "en": "Where do fish with clear blood live?",
+        "vi": "Loài cá có máu trong suốt sống ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In a goldfish bowl on a shelf",
+          "vi": "Trong bể cá vàng trên kệ"
+        },
+        {
+          "en": "In warm rivers in the jungle",
+          "vi": "Trong các con sông ấm giữa rừng"
+        },
+        {
+          "en": "In the icy sea around Antarctica",
+          "vi": "Ở vùng biển băng giá quanh Nam Cực"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Cold water holds a lot of oxygen, so these fish can live without red blood.",
+        "vi": "Nước lạnh giữ nhiều oxy nên loài cá này sống được mà không cần máu đỏ."
+      }
+    }
+  ],
+  "related": [
+    "how-blood-flows",
+    "what-blood-types-are",
+    "how-cuts-heal"
+  ],
+  "sources": [
+    {
+      "title": "Rodriguez and others 2018: Green blood in lizards",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5955620/"
+    },
+    {
+      "title": "Sender and others 2016: How many cells are in the body?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/"
+    },
+    {
+      "title": "Kienle and others 1996: Why do veins appear blue?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21085227/"
+    },
+    {
+      "title": "Wikipedia: Red blood cell",
+      "url": "https://en.wikipedia.org/wiki/Red_blood_cell"
+    },
+    {
+      "title": "NHS: Iron deficiency anaemia",
+      "url": "https://www.nhs.uk/conditions/iron-deficiency-anaemia/"
+    },
+    {
+      "title": "Wikipedia: Icefish",
+      "url": "https://en.wikipedia.org/wiki/Channichthyidae"
+    },
+    {
+      "title": "Wikipedia: Hemocyanin",
+      "url": "https://en.wikipedia.org/wiki/Hemocyanin"
+    }
+  ]
+}
