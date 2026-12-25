@@ -30,10 +30,10 @@ export function AnimalPicker({ value, onChange }: { value: Animal; onChange: (an
               onChange(animal);
             }}
             style={({ pressed }) => ({
-              // Four fit in a row, also inside a card.
-              width: 68,
-              height: 68,
-              borderRadius: 34,
+              // Four fit in a row, also inside a card with its high contrast border.
+              width: 66,
+              height: 66,
+              borderRadius: 33,
               alignItems: "center",
               justifyContent: "center",
               borderWidth: chosen ? 4 : 2,
