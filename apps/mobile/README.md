@@ -52,6 +52,15 @@ stars, reviews and curiosity days, and `src/paths.ts` lists the learning
 paths. Settings, Plus and web links open only after the sum in
 `src/grown-up.ts`.
 
+## Review reminder
+
+`src/reminder.ts` decides the days: at most one reminder a day at 17:00, only
+when a review is due, and none after three until the app is opened again.
+`modules/reminder` is a local Expo module that sets the alarm and shows the
+message. It uses only Android's own classes, because `expo-notifications`
+brings Firebase with it. To see what is planned on a connected phone, run
+`adb shell dumpsys alarm | grep -A3 wonderlab.REMIND`.
+
 ## Assets
 
 `assets/sounds/*.wav` come from `pnpm --filter @wonderlab/mobile sounds`, which

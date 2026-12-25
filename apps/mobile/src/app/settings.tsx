@@ -10,6 +10,7 @@ import type { Profile } from "../family.ts";
 import { GrownUpScreen } from "../grown-up-gate.tsx";
 import { AnimalPicker, NameField } from "../player-form.tsx";
 import type { PlusState } from "../plus.ts";
+import { ReminderCard } from "../reminder-card.tsx";
 import { SPACE } from "../theme.ts";
 import { Avatar, Button, Card, Heading, Screen, Txt } from "../ui.tsx";
 
@@ -63,6 +64,7 @@ function Settings() {
           onPress={() => dispatch({ type: "setSound", on: !family.sound })}
         />
       </Card>
+      <ReminderCard />
 
       <Card testID="settings-plus">
         <Heading>{t.plus}</Heading>

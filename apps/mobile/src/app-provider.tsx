@@ -26,10 +26,13 @@ import {
 import { playStoreClient } from "./plus-store.ts";
 import { createPlusController, type PlusController, type PlusState } from "./plus.ts";
 import { canOpen } from "./progress.ts";
+import { planOnPhone } from "./reminder-phone.ts";
+import { reminderNotice } from "./reminder.ts";
 import { playSound, type SoundName } from "./sound.ts";
 import { uiLocale, type AppState } from "./state.ts";
 import { removeOldCache, type KeyValueStore } from "./storage.ts";
 import { createTheme, type Theme } from "./theme.ts";
+import { getWonder } from "./wonders.ts";
 
 const store: KeyValueStore = AsyncStorage;
 
@@ -71,6 +74,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [saved, setSaved] = useState<"loading" | "ready" | "failed">("loading");
   const [dailySlug, setDailySlug] = useState(todaysSlug);
   const [day, setDay] = useState(localDay);
+  const [returns, countReturn] = useReducer((count: number) => count + 1, 0);
   const plus = useSyncExternalStore(plusController.subscribe, plusController.getState);
 
   // The splash waits for the saved Plus entitlement too, so a payer never sees
@@ -90,6 +94,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       if (status !== "active") return;
       setDailySlug(todaysSlug());
       setDay(localDay());
+      countReturn();
       void plusController.sync();
     });
     return () => {
@@ -102,6 +107,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (saved === "ready") familyStore.save(family).catch(() => undefined);
   }, [saved, family]);
+
+  // Every change and every return to the app plans the next reminders again. A
+  // family the phone could not read keeps the plan it had.
+  useEffect(() => {
+    if (saved === "ready") planOnPhone(reminderNotice(family, new Date(), getWonder));
+  }, [saved, family, returns]);
 
   const retryLoad = useCallback(() => {
     void familyStore.load().then((loaded) => {

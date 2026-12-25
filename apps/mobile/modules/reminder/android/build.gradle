@@ -1,0 +1,12 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.tokyovo.wonderlab'
+version = '1.0.0'
+
+// No dependencies on purpose: the reminder uses only what Android has built in.
+android {
+  namespace "com.tokyovo.wonderlab.reminder"
+}
