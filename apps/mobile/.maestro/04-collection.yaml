@@ -22,6 +22,13 @@ tags:
 - takeScreenshot: "11-collection"
 - scrollUntilVisible:
     element:
+      id: "section-saved"
+    direction: UP
+    timeout: 20000
+- tapOn:
+    id: "section-saved"
+- scrollUntilVisible:
+    element:
       id: "saved-bookmark-why-do-cats-purr"
     direction: DOWN
     timeout: 30000
@@ -30,6 +37,13 @@ tags:
       id: "saved-word-why-do-cats-purr-purr"
     direction: DOWN
     timeout: 30000
+- scrollUntilVisible:
+    element:
+      id: "section-passport"
+    direction: UP
+    timeout: 20000
+- tapOn:
+    id: "section-passport"
 - scrollUntilVisible:
     element:
       id: "passport-stamp-nature-earned"

@@ -34,6 +34,20 @@ tags:
 - assertNotVisible:
     id: "topic-list-empty"
 
+# The whole list comes in pages. A new search starts at its first page again.
+- scrollUntilVisible:
+    element:
+      id: "browse-pages-next"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "browse-pages-next"
+- scrollUntilVisible:
+    element: "2 / [0-9]+|Page 2 of [0-9]+"
+    direction: DOWN
+    timeout: 30000
+
 # A topic with a wonder has a Read button. One without opens its article.
 - runFlow:
     file: subflows/search.yaml
@@ -225,7 +239,15 @@ tags:
     id: "bookmark-toggle"
     text: "Saved"
 
-# Science vocabulary: peek a word and save it.
+# Science vocabulary, on the second tab: peek a word and save it.
+- scrollUntilVisible:
+    element:
+      id: "section-explore"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "section-explore"
 - scrollUntilVisible:
     element:
       id: "vocab-chip-purr"
@@ -336,6 +358,14 @@ tags:
 # A longer article pauses half way with a question from the wonder. Kids and
 # Explorer articles have no pause, so this comes last and leaves the player on
 # Everyday Adult. Flow 04 does not mind.
+- scrollUntilVisible:
+    element:
+      id: "section-read"
+    direction: UP
+    timeout: 30000
+    centerElement: true
+- tapOn:
+    id: "section-read"
 - scrollUntilVisible:
     element:
       id: "depth-adult"

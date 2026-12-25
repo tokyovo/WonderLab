@@ -6,7 +6,7 @@ import {
   summarizeTopic,
   type TopicSummary,
 } from "@wonderlab/shared";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { FlatList, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
@@ -20,6 +20,8 @@ import {
   type CategoryCounts,
   type CategoryFilter,
 } from "../../discover-filters.ts";
+import { Pager } from "../../page-parts.tsx";
+import { pageOf } from "../../pages.ts";
 import { starsWon } from "../../progress.ts";
 import { fullPassport } from "../../state.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
@@ -28,13 +30,19 @@ import { useOpened } from "../../use-opened.ts";
 import { openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { getWonder } from "../../wonders.ts";
 
+const PAGE_SIZE = 10;
+
 // Every topic, to search or browse. A topic with a wonder opens the player
 // and offers its article beside it. The rest open their article.
 export default function BrowseScreen() {
   const { state, locale, theme } = useApp();
   const { level } = state.prefs;
-  const [query, setQuery] = useState("");
-  const [category, setCategory] = useState<CategoryFilter>("all");
+  // A new search or category starts at its first page.
+  const [{ query, category, index }, setView] = useState<{ query: string; category: CategoryFilter; index: number }>({ query: "", category: "all", index: 0 });
+  const setQuery = (next: string) => setView({ query: next, category, index: 0 });
+  const setCategory = (next: CategoryFilter) => setView({ query, category: next, index: 0 });
+  const list = useRef<FlatList<TopicSummary>>(null);
+  const headerHeight = useRef(0);
   const isOpen = useIsOpen();
   const t = UI[locale];
 
@@ -52,10 +60,12 @@ export default function BrowseScreen() {
   }, [all]);
   const visible = useMemo(() => applyDiscoverFilters(all, { query, category, locale }), [all, query, category, locale]);
   const counts = useMemo(() => countTopicsByCategory(all), [all]);
-  const clearFilters = () => {
-    setQuery("");
-    setCategory("all");
+  const page = pageOf(visible, index, PAGE_SIZE);
+  const turn = (next: number) => {
+    setView({ query, category, index: next });
+    list.current?.scrollToOffset({ offset: headerHeight.current, animated: false });
   };
+  const clearFilters = () => setView({ query: "", category: "all", index: 0 });
   const surprise = () => {
     const pick = pickSurpriseTopic(
       surprisePool(visible, all, (topic) => isOpen(topic.slug)),
@@ -67,8 +77,9 @@ export default function BrowseScreen() {
   return (
     <SafeAreaView edges={["top"]} style={{ flex: 1, backgroundColor: theme.palette.paper }}>
       <FlatList
+        ref={list}
         testID="screen-browse"
-        data={opened ? visible : []}
+        data={opened ? page.items : []}
         keyExtractor={(topic) => topic.slug}
         initialNumToRender={6}
         windowSize={7}
@@ -76,7 +87,7 @@ export default function BrowseScreen() {
         contentContainerStyle={[styles.screen, { gap: SPACE.md }]}
         renderItem={({ item }) => <TopicCard topic={item} locked={!isOpen(item.slug)} />}
         ListHeaderComponent={
-          <View style={{ gap: SPACE.md }}>
+          <View style={{ gap: SPACE.md }} onLayout={(event) => (headerHeight.current = event.nativeEvent.layout.height)}>
             <View testID="browse-header">
               <Heading size={28}>{t.browse}</Heading>
             </View>
@@ -100,6 +111,7 @@ export default function BrowseScreen() {
             </View>
           </View>
         }
+        ListFooterComponent={opened ? <Pager testID="browse-pages" page={page} onTurn={turn} /> : undefined}
         ListEmptyComponent={
           opened ? (
             <Card testID="topic-list-empty">

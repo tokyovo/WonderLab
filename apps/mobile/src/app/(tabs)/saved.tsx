@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Pressable, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { UI, fill } from "../../copy.ts";
+import { Paged, SectionTabs } from "../../page-parts.tsx";
 import { Passport } from "../../passport-card.tsx";
 import { starsOf, totalStars } from "../../progress.ts";
 import { RADIUS, SPACE } from "../../theme.ts";
@@ -10,10 +11,10 @@ import { Button, Card, Emoji, Heading, Screen, Stars, Txt } from "../../ui.tsx";
 import { WonderIcon, openArticle, openPlay, useIsOpen } from "../../wonder-card.tsx";
 import { ORDERED_WONDERS, getWonder } from "../../wonders.ts";
 
-const TO_FIND = 6;
-// The newest badges. The rest wait behind a button, so 100 of them do not bury
-// the saved wonders below.
-const NEWEST = 6;
+const BADGES = 6;
+const LINES = 8;
+
+type Section = "badges" | "saved" | "passport";
 
 export default function CollectionScreen() {
   const { state, locale } = useApp();
@@ -22,63 +23,80 @@ export default function CollectionScreen() {
   const isOpen = useIsOpen();
   // Newest badge first.
   const earned = progress.finished.flatMap(({ slug }) => getWonder(slug) ?? []).reverse();
-  const [showAll, setShowAll] = useState(false);
+  const [section, setSection] = useState<Section>("badges");
   const missing = ORDERED_WONDERS.filter((wonder) => starsOf(progress, wonder.slug) === 0);
   const toFind = [...missing.filter((wonder) => isOpen(wonder.slug)), ...missing.filter((wonder) => !isOpen(wonder.slug))];
   const bookmarks = state.savedSlugs.flatMap((slug) => getTopicBySlug(slug) ?? []);
   return (
     <Screen testID="screen-collection">
       <Heading size={28}>{t.collection}</Heading>
-      <View testID="collection-stats" style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
-        <Stat id="badges" icon="🏅" value={earned.length} label={t.statBadges} />
-        <Stat id="stars" icon="⭐" value={totalStars(progress)} label={t.statStars} />
-        <Stat id="days" icon="🌞" value={progress.days.count} label={t.statDays} />
-      </View>
+      <SectionTabs
+        value={section}
+        onChange={setSection}
+        tabs={[
+          { id: "badges", icon: "🏅", label: t.tabBadges },
+          { id: "saved", icon: "⭐", label: t.savedLabel },
+          { id: "passport", icon: "🧭", label: t.sectionPassport },
+        ]}
+      />
 
-      <View testID="collection-badges" style={{ gap: SPACE.md }}>
-        <Heading size={20}>{t.badges}</Heading>
-        {earned.length === 0 ? <Txt tone="muted">{t.badgesNone}</Txt> : null}
-        <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.md }}>
-          {(showAll ? earned : earned.slice(0, NEWEST)).map((wonder) => (
-            <Badge key={wonder.slug} wonder={wonder} stars={starsOf(progress, wonder.slug)} />
-          ))}
-        </View>
-        {earned.length > NEWEST ? (
-          <Button
-            testID="badges-toggle"
-            label={showAll ? t.badgesFewer : fill(t.badgesAll, { n: earned.length })}
-            onPress={() => setShowAll(!showAll)}
-          />
-        ) : null}
-      </View>
-
-      {toFind.length > 0 ? (
-        <View testID="collection-to-find" style={{ gap: SPACE.md }}>
-          <Heading size={20}>{t.badgesToFind}</Heading>
-          <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.md }}>
-            {toFind.slice(0, TO_FIND).map((wonder) => (
-              <Badge key={wonder.slug} wonder={wonder} stars={0} />
-            ))}
+      {section === "badges" ? (
+        <>
+          <View testID="collection-stats" style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
+            <Stat id="badges" icon="🏅" value={earned.length} label={t.statBadges} />
+            <Stat id="stars" icon="⭐" value={totalStars(progress)} label={t.statStars} />
+            <Stat id="days" icon="🌞" value={progress.days.count} label={t.statDays} />
           </View>
-          {toFind.length > TO_FIND ? <Txt tone="muted">{fill(t.moreToFind, { n: toFind.length - TO_FIND })}</Txt> : null}
-        </View>
+
+          <View testID="collection-badges" style={{ gap: SPACE.md }}>
+            <Heading size={20}>{t.badges}</Heading>
+            {earned.length === 0 ? <Txt tone="muted">{t.badgesNone}</Txt> : null}
+            <Paged testID="badge-pages" list={earned} size={BADGES}>
+              {(wonders) => <Badges wonders={wonders} />}
+            </Paged>
+          </View>
+
+          {toFind.length > 0 ? (
+            <View testID="collection-to-find" style={{ gap: SPACE.md }}>
+              <Heading size={20}>{t.badgesToFind}</Heading>
+              <Paged testID="to-find-pages" list={toFind} size={BADGES}>
+                {(wonders) => <Badges wonders={wonders} />}
+              </Paged>
+            </View>
+          ) : null}
+        </>
       ) : null}
 
-      <View testID="saved-bookmarks" style={{ gap: SPACE.sm }}>
-        <Heading size={20}>{t.bookmarks}</Heading>
-        {bookmarks.length === 0 ? (
-          <View testID="saved-bookmarks-empty">
-            <Txt tone="muted">{t.emptySaved}</Txt>
+      {section === "saved" ? (
+        <>
+          <View testID="saved-bookmarks" style={{ gap: SPACE.sm }}>
+            <Heading size={20}>{t.bookmarks}</Heading>
+            {bookmarks.length === 0 ? (
+              <View testID="saved-bookmarks-empty">
+                <Txt tone="muted">{t.emptySaved}</Txt>
+              </View>
+            ) : null}
+            <Paged testID="bookmark-pages" list={bookmarks} size={LINES}>
+              {(topics) => topics.map((topic) => <Bookmark key={topic.slug} topic={topic} />)}
+            </Paged>
           </View>
-        ) : null}
-        {bookmarks.map((topic) => (
-          <Bookmark key={topic.slug} topic={topic} />
-        ))}
-      </View>
+          <Words />
+        </>
+      ) : null}
 
-      <Words />
-      <Passport />
+      {section === "passport" ? <Passport /> : null}
     </Screen>
+  );
+}
+
+function Badges({ wonders }: { wonders: readonly Wonder[] }) {
+  const { progress } = useApp().state;
+  return (
+    <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.md }}>
+      {wonders.map((wonder) => (
+        <Badge key={wonder.slug} wonder={wonder} stars={starsOf(progress, wonder.slug)} />
+      ))}
+    </View>
   );
 }
 
@@ -169,20 +187,22 @@ function Words() {
     <View testID="saved-words" style={{ gap: SPACE.sm }}>
       <Heading size={20}>{t.myWords}</Heading>
       {state.savedWords.length === 0 ? <Txt tone="muted">{t.emptyWords}</Txt> : null}
-      {state.savedWords.map((word) => (
-        <Card key={`${word.slug}:${word.id}`} testID={`saved-word-${word.slug}-${word.id}`} style={{ flexDirection: "row", alignItems: "center" }}>
-          <View style={{ flex: 1, gap: 2 }}>
-            <Txt bold>{word.termEn}</Txt>
-            <Txt tone="muted">{word.termVi}</Txt>
-          </View>
-          <Button
-            testID={`saved-word-remove-${word.slug}-${word.id}`}
-            label={t.removeWord}
-            accessibilityLabel={`${t.removeWord} ${locale === "vi" ? word.termVi : word.termEn}`}
-            onPress={() => dispatch({ type: "removeWord", word })}
-          />
-        </Card>
-      ))}
+      <Paged testID="word-pages" list={state.savedWords} size={LINES}>
+        {(words) => words.map((word) => (
+          <Card key={`${word.slug}:${word.id}`} testID={`saved-word-${word.slug}-${word.id}`} style={{ flexDirection: "row", alignItems: "center" }}>
+            <View style={{ flex: 1, gap: 2 }}>
+              <Txt bold>{word.termEn}</Txt>
+              <Txt tone="muted">{word.termVi}</Txt>
+            </View>
+            <Button
+              testID={`saved-word-remove-${word.slug}-${word.id}`}
+              label={t.removeWord}
+              accessibilityLabel={`${t.removeWord} ${locale === "vi" ? word.termVi : word.termEn}`}
+              onPress={() => dispatch({ type: "removeWord", word })}
+            />
+          </Card>
+        ))}
+      </Paged>
     </View>
   );
 }

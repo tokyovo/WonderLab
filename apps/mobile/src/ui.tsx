@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { ComponentRef, ReactNode, Ref } from "react";
 import {
   Pressable,
   ScrollView,
@@ -361,15 +361,17 @@ export function Screen({
   children,
   edges = ["top"],
   testID,
+  scroll,
 }: {
   children: ReactNode;
   edges?: readonly ("top" | "bottom")[];
   testID: string;
+  scroll?: Ref<ComponentRef<typeof ScrollView>>;
 }) {
   const { theme } = useApp();
   return (
     <SafeAreaView edges={edges} style={{ flex: 1, backgroundColor: theme.palette.paper }}>
-      <ScrollView testID={testID} contentContainerStyle={styles.screen} keyboardShouldPersistTaps="handled">
+      <ScrollView ref={scroll} testID={testID} contentContainerStyle={styles.screen} keyboardShouldPersistTaps="handled">
         {children}
       </ScrollView>
     </SafeAreaView>
