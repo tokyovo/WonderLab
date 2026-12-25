@@ -1,0 +1,179 @@
+{
+  "slug": "what-are-red-sprites",
+  "category": "strange",
+  "color": "berry",
+  "icon": "🪼",
+  "title": {
+    "en": "Red sprites above the storm",
+    "vi": "Tinh linh đỏ trên đỉnh cơn giông"
+  },
+  "hook": {
+    "en": "Some flashes happen high above the thunderclouds, and they look like giant jellyfish.",
+    "vi": "Có những tia chớp lóe lên cao tít phía trên mây giông, trông như sứa khổng lồ."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Seen from the space station at night: thin red sprites glow above a storm cloud lit white and blue by lightning",
+      "vi": "Nhìn từ trạm vũ trụ vào ban đêm: những tinh linh đỏ mảnh mai lóe lên phía trên đám mây giông được chớp rọi sáng trắng xanh"
+    },
+    "credit": "NASA/Matthew Dominick",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss071e170351"
+  },
+  "guess": {
+    "question": {
+      "en": "For years pilots reported strange flashes above storms. How was one first caught on camera, in 1989?",
+      "vi": "Nhiều năm liền, phi công kể về ánh chớp lạ trên mây giông. Năm 1989, lần đầu nó lọt vào máy quay ra sao?"
+    },
+    "choices": [
+      {
+        "en": "By accident, in a camera test",
+        "vi": "Tình cờ, khi thử máy quay"
+      },
+      {
+        "en": "By a balloon sent up into a storm",
+        "vi": "Nhờ khinh khí cầu thả vào cơn giông"
+      },
+      {
+        "en": "By an astronaut on the Moon",
+        "vi": "Nhờ phi hành gia đứng trên Mặt Trăng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Researchers in Minnesota were trying out a sensitive camera for a rocket flight. It happened to point toward a distant storm and filmed two columns of light.",
+      "vi": "Các nhà nghiên cứu ở Minnesota đang thử một máy quay rất nhạy cho chuyến bay tên lửa. Nó tình cờ hướng về một cơn giông ở xa và ghi được hai cột sáng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You know the lightning that flashes under storm clouds. But did you know that something can flash above them too?\n\nIt is called a red sprite. It glows red, and it can look like a jellyfish with long, thin arms. It is huge, wider than a big city! And it is gone faster than you can blink.\n\nSprites happen very high up, close to the edge of space. From the ground, the storm clouds usually hide them. Astronauts can look down and see them.",
+      "explorer": "Pilots flying at night sometimes spoke of odd flashes above thunderstorms. For almost a hundred years, most scientists did not take the stories very seriously.\n\nThen came a lucky accident. In July 1989, a team at the University of Minnesota was testing a camera that works in very dim light. When they looked at the recording, two columns of light stood above a faraway storm.\n\nThe flashes were named sprites, after fairy-like beings in old European tales, because they are so hard to catch. They appear about 80 kilometers up, many times higher than airplanes fly, moments after a powerful stroke of lightning. Some look like jellyfish, others like carrots or columns, and they can be tens of kilometers wide.\n\nWhy did it take so long to find them? A sprite lasts only a few thousandths of a second, and the storm below usually blocks the view.",
+      "adult": "Ordinary lightning is a thin, fiercely hot channel. A red sprite is almost the opposite: enormous, faint and cold. In that respect it is closer to the glow inside a fluorescent tube.\n\nIt starts with a strong lightning stroke, usually of a special kind that carries positive charge from the cloud to the ground. For a moment, the electric balance above the storm is upset. High overhead, where the air is extremely thin, that can be enough to make the gas light up. The upper part shines red-orange, and bluish threads may trail below it.\n\nA sprite does not shoot out of the cloud. It forms on its own, roughly between 50 and 90 kilometers above the ground, with dark sky between it and the storm. Another kind of flash, the gigantic jet, does rise from the cloud top. The two are easy to confuse. In July 2025, astronaut Nichole Ayers photographed a splendid red flash from the space station. At first it was taken for a sprite, and later it was recognized as a jet.\n\nThe first scientific recording was made only in 1989, and by chance. Since then sprites have been filmed thousands of times. People with good cameras help as well: they aim at storms far away on the horizon, and NASA collects their pictures in a project called Spritacular.",
+      "deep_dive": "The idea came before the evidence. In 1925, the physicist C. T. R. Wilson reasoned that the electric field above a thunderstorm might make the thin upper air break down and conduct. Reports of strange lights over storms go back at least to 1886. But it took a sensitive camera, tested on a clear night in Minnesota in 1989, to show that something was really there.\n\nWhy so high? The strength needed to break air down falls as the air gets thinner. When a powerful stroke suddenly removes charge from a cloud, the field it leaves behind weakens with height, but the resistance of the air drops faster. Somewhere around 80 kilometers, the field can win.\n\nWhat follows is a blur to the eye. Filmed at 10,000 frames per second, a sprite turns out to be a swarm of small glowing balls, 10 to 100 meters wide. They race downward at up to a tenth of the speed of light, and shortly afterward others move upward. Our eyes and slower cameras merge their trails into tendrils and branches.\n\nMany details are open. Sprites usually follow positive lightning, yet a few have been seen after negative strokes. Most appear within a few milliseconds, but some wait as long as 100. They may stand up to 50 kilometers to one side of the lightning that set them off. And many storms produce none at all. A detailed computer model published in 2023 has them starting from the lower edge of the ionosphere, the electrically charged layer of the upper atmosphere, but simulations still have to be compared with many more real sprites.\n\nThat explains why NASA asks the public for photographs. Every picture with an exact time and place can be matched with records of the lightning below, and rare shapes may be caught by someone who just happened to be looking the right way. That is, after all, how the whole story began."
+    },
+    "vi": {
+      "kids": "Em đã thấy chớp lóe dưới đám mây giông rồi. Nhưng em có biết phía trên mây cũng có thứ lóe sáng không?\n\nNgười ta gọi nó là tinh linh đỏ. Nó phát ánh sáng đỏ, có khi trông như con sứa với những cánh tay dài mảnh. Nó to khủng khiếp, rộng hơn cả một thành phố lớn! Và nó biến mất còn nhanh hơn một cái chớp mắt.\n\nTinh linh đỏ xuất hiện rất cao, gần tới rìa vũ trụ. Đứng dưới đất thì thường bị mây giông che mất. Còn các phi hành gia có thể nhìn xuống và thấy chúng.",
+      "explorer": "Phi công bay đêm thỉnh thoảng kể về những ánh chớp kỳ lạ phía trên mây giông. Gần một trăm năm trời, phần lớn các nhà khoa học không mấy tin những câu chuyện ấy.\n\nRồi một sự tình cờ may mắn xảy ra. Tháng 7 năm 1989, một nhóm ở Đại học Minnesota (Mỹ) đang thử chiếc máy quay có thể ghi hình trong ánh sáng rất yếu. Khi xem lại, họ thấy hai cột sáng đứng sừng sững trên một cơn giông ở xa.\n\nNhững ánh chớp này được đặt tên là tinh linh, theo tên các sinh vật nhỏ như tiên trong truyện cổ châu Âu, vì chúng rất khó bắt gặp. Chúng hiện ra ở độ cao khoảng 80 kilômét, cao gấp nhiều lần máy bay chở khách, ngay sau một tia sét mạnh. Có cái giống con sứa, có cái giống củ cà rốt hay cây cột, bề ngang có thể tới hàng chục kilômét.\n\nVì sao mãi mới tìm ra chúng? Vì mỗi tinh linh chỉ tồn tại vài phần nghìn giây, và cơn giông bên dưới thường che khuất tầm nhìn.",
+      "adult": "Tia sét thông thường là một kênh dẫn mảnh và nóng dữ dội. Tinh linh đỏ thì gần như ngược lại: khổng lồ, mờ nhạt và lạnh. Xét về mặt đó, nó giống ánh sáng trong bóng đèn huỳnh quang hơn.\n\nMọi chuyện bắt đầu từ một cú sét mạnh, thường là loại đặc biệt mang điện tích dương từ mây xuống đất. Trong khoảnh khắc, sự cân bằng điện phía trên cơn giông bị phá vỡ. Ở tít trên cao, nơi không khí cực loãng, chừng đó có thể đủ làm chất khí sáng lên. Phần trên có màu đỏ cam, phía dưới có thể rủ xuống những sợi hơi xanh.\n\nTinh linh không phóng ra từ đám mây. Nó tự hình thành ở độ cao chừng 50 đến 90 kilômét, giữa nó và cơn giông là khoảng trời tối. Một loại chớp khác, gọi là tia khổng lồ, mới thật sự vọt lên từ đỉnh mây. Hai thứ này rất dễ nhầm. Tháng 7 năm 2025, phi hành gia Nichole Ayers chụp được một ánh chớp đỏ tuyệt đẹp từ trạm vũ trụ. Lúc đầu người ta tưởng là tinh linh, sau mới nhận ra đó là tia khổng lồ.\n\nMãi đến năm 1989 mới có thước phim khoa học đầu tiên, mà lại do tình cờ. Từ đó đến nay, tinh linh đã được quay hàng nghìn lần. Người yêu nhiếp ảnh cũng góp sức: họ hướng máy về những cơn giông ở tận chân trời, và NASA thu thập ảnh của họ trong dự án mang tên Spritacular.",
+      "deep_dive": "Ý tưởng có trước bằng chứng. Năm 1925, nhà vật lý C. T. R. Wilson suy luận rằng điện trường phía trên cơn giông có thể khiến lớp không khí loãng trên cao bị đánh thủng và dẫn điện. Những lời kể về ánh sáng lạ trên mây giông thì đã có ít nhất từ năm 1886. Nhưng phải đợi đến năm 1989, một chiếc máy quay rất nhạy được đem ra thử ở Minnesota mới cho thấy ở đó thật sự có gì.\n\nVì sao lại cao đến vậy? Không khí càng loãng thì càng dễ bị điện trường đánh thủng. Khi một cú sét mạnh đột ngột lấy bớt điện tích khỏi đám mây, điện trường để lại yếu dần theo độ cao, nhưng sức chống chịu của không khí còn giảm nhanh hơn. Đến khoảng 80 kilômét, điện trường có thể thắng thế.\n\nNhững gì diễn ra sau đó quá nhanh so với mắt người. Quay ở tốc độ 10.000 hình mỗi giây, tinh linh hóa ra là một đàn quả cầu sáng nhỏ, rộng từ 10 đến 100 mét. Chúng lao xuống với tốc độ có thể tới một phần mười tốc độ ánh sáng, và ngay sau đó lại có những quả khác bay lên. Mắt ta và các máy quay chậm hơn gộp vệt sáng của chúng lại thành tua và nhánh.\n\nCòn nhiều điều chưa rõ. Tinh linh thường đi sau sét dương, nhưng cũng có vài lần xuất hiện sau sét âm. Phần lớn hiện ra trong vòng vài mili giây, song có cái chờ tới 100 mili giây. Chúng có thể nằm lệch sang bên tới 50 kilômét so với tia sét đã gây ra chúng. Và nhiều cơn giông chẳng tạo ra tinh linh nào. Trong một mô hình máy tính chi tiết công bố năm 2023, tinh linh bắt đầu từ rìa dưới của tầng điện li, lớp khí quyển mang điện ở trên cao, nhưng mô phỏng vẫn cần được đối chiếu với nhiều tinh linh thật hơn nữa.\n\nVì vậy NASA mới kêu gọi mọi người gửi ảnh. Bức ảnh nào ghi rõ giờ và địa điểm đều có thể đem so với dữ liệu về sét ở bên dưới, và những hình dạng hiếm có thể lọt vào ống kính của ai đó tình cờ nhìn đúng hướng. Suy cho cùng, toàn bộ câu chuyện này cũng bắt đầu như thế."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some red sprites look like carrots, and scientists really do call them carrot sprites!",
+    "vi": "Có những tinh linh đỏ trông như củ cà rốt, và các nhà khoa học gọi chúng đúng là tinh linh cà rốt!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sprite",
+        "vi": "tinh linh"
+      },
+      "meaning": {
+        "en": "A quick red flash high above a thunderstorm. In old tales, a small fairy-like being.",
+        "vi": "Ánh chớp đỏ rất nhanh ở cao phía trên cơn giông. Trong truyện cổ, đó là một sinh vật nhỏ như tiên."
+      }
+    },
+    {
+      "term": {
+        "en": "lightning",
+        "vi": "sét"
+      },
+      "meaning": {
+        "en": "A giant electric spark in a storm.",
+        "vi": "Tia lửa điện khổng lồ trong cơn giông."
+      }
+    },
+    {
+      "term": {
+        "en": "atmosphere",
+        "vi": "khí quyển"
+      },
+      "meaning": {
+        "en": "The layers of air around Earth.",
+        "vi": "Các lớp không khí bao quanh Trái Đất."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where do red sprites appear?",
+        "vi": "Tinh linh đỏ xuất hiện ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Deep under the sea",
+          "vi": "Sâu dưới đáy biển"
+        },
+        {
+          "en": "High above storm clouds",
+          "vi": "Cao phía trên mây giông"
+        },
+        {
+          "en": "Inside the tops of tall trees",
+          "vi": "Trong ngọn những cây cao"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They flash about 80 kilometers up, close to the edge of space.",
+        "vi": "Chúng lóe lên ở độ cao khoảng 80 kilômét, gần rìa vũ trụ."
+      }
+    },
+    {
+      "question": {
+        "en": "Which vegetable gave its name to some sprites?",
+        "vi": "Loại củ quả nào được dùng để đặt tên cho một số tinh linh?"
+      },
+      "choices": [
+        {
+          "en": "Pumpkin",
+          "vi": "Bí ngô"
+        },
+        {
+          "en": "Cucumber",
+          "vi": "Dưa chuột"
+        },
+        {
+          "en": "Carrot",
+          "vi": "Cà rốt"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A carrot sprite is a bright column with long, thin threads hanging below it.",
+        "vi": "Tinh linh cà rốt là một cột sáng, bên dưới rủ xuống những sợi dài và mảnh."
+      }
+    }
+  ],
+  "related": [
+    "how-lightning-forms",
+    "what-is-st-elmos-fire",
+    "aurora-lights",
+    "the-lightning-that-returns-every-night"
+  ],
+  "sources": [
+    {
+      "title": "NASA Earth Observatory: Elusive sprite captured from the International Space Station",
+      "url": "https://science.nasa.gov/earth/earth-observatory/elusive-sprite-captured-from-the-international-space-station-78487/"
+    },
+    {
+      "title": "NASA: Spritacular citizen science project",
+      "url": "https://www.nasa.gov/general/spritacular-nasas-new-citizen-science-project-to-capture-elusive-upper-atmospheric-electrical-phenomena-on-camera/"
+    },
+    {
+      "title": "NASA Science: Sprite or gigantic jet? (2025)",
+      "url": "https://science.nasa.gov/?p=889645"
+    },
+    {
+      "title": "arXiv: Genesis of column sprites (2023)",
+      "url": "https://arxiv.org/abs/2310.08254"
+    },
+    {
+      "title": "Wikipedia: Sprite (lightning)",
+      "url": "https://en.wikipedia.org/wiki/Sprite_(lightning)"
+    }
+  ]
+}
