@@ -1,0 +1,175 @@
+{
+  "slug": "why-dogs-wag-tails",
+  "category": "nature",
+  "color": "berry",
+  "icon": "🐕",
+  "title": {
+    "en": "Why do dogs wag their tails?",
+    "vi": "Vì sao chó vẫy đuôi?"
+  },
+  "hook": {
+    "en": "Left or right? For dogs the direction of a wag makes a difference.",
+    "vi": "Trái hay phải? Với chó, hướng vẫy đuôi cũng có khác biệt."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "TODO",
+      "vi": "TODO"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Does a wagging tail always mean a dog is happy?",
+      "vi": "Chó vẫy đuôi có phải lúc nào cũng là vui?"
+    },
+    "choices": [
+      {
+        "en": "No, it can mean other things too",
+        "vi": "Không, còn có thể là điều khác"
+      },
+      {
+        "en": "Yes, every single time",
+        "vi": "Có, lần nào cũng vậy"
+      },
+      {
+        "en": "Only when the dog is wet",
+        "vi": "Chỉ khi chó bị ướt"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "A dog can also wag when it is scared, unsure or warning you.",
+      "vi": "Chó cũng có thể vẫy đuôi khi sợ, bối rối hoặc đang cảnh cáo."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You come home. The dog runs to the door, and its tail goes swish, swish, swish! Hello, hello!\n\nA dog talks with its body, and the tail helps.\n\nA loose, wide wag often means: I am glad! But a dog may also wag when it is scared or cross. Then its body looks stiff, or the tail hangs low.\n\nSo look at the whole dog, not only the tail. Before you pet a dog you do not know, ask its person first. If you may, move slowly and gently.",
+      "explorer": "A dog hardly ever wags its tail when it is alone. A wag is a message to somebody.\n\nWhat does it say? That depends. A loose tail at middle height usually goes with a friendly mood. A tail held high can mean: I am important. A low tail, or one between the legs, shows fear. A wag can even be a warning before a bite. That is why you should look at the ears, mouth and body as well.\n\nEven the side matters. Italian researchers filmed dogs. When a dog saw its owner, the tail swung a little more to its right. When it saw a threatening dog, it swung more to the left. The two halves of the brain steer the two sides.\n\nDogs also wag much more than their wild relatives. Perhaps people liked waggers best and kept them. Perhaps wagging simply came along when dogs grew tame. Scientists are still puzzling over that.",
+      "adult": "We think we understand a wagging tail. In fact it has been studied surprisingly little.\n\nOne thing is well established: it is a social signal. Dogs seldom wag when nobody is there. The mood behind it varies, though. Joy is one possibility, uncertainty, fear and threat are others. Height, speed and the rest of the body tell more than the wag alone.\n\nA group around Giorgio Vallortigara discovered something odd in 2007. Dogs that saw their owner wagged more strongly to the right. At the sight of a dog in a threatening pose, the swing shifted to the left. In 2013 the researchers showed 43 dogs videos of others wagging. With tails swinging left, the watching dogs' hearts beat faster and they seemed more anxious. Whether the wagging dog wants to say anything with this is a different question. It may simply be a by-product of the way the brain is divided.\n\nAnd why do dogs wag more than their wild relatives? A review from 2024 offers two ideas. Either wagging came along when people chose the tamest animals, or people liked the rhythm and preferred dogs that wagged a lot. Both are hypotheses, and the authors ask for tests.\n\nFor everyday life a simple rule follows. A wag is an invitation to look more closely, not a promise. Anyone who wants to stroke a strange dog should ask first.",
+      "deep_dive": "In a Siberian experiment foxes were bred for one quality alone: they had to be tame. After 40 generations the animals came up to people, and their bodies had changed as well. The foxes had more curled tails and wagged them, although no one had selected for that.\n\nThis is one of two paths described by Silvia Leonetti, Andrea Ravignani and colleagues in 2024. Genes that make an animal gentle might also influence how the tail develops. Wagging would then be a passenger. The second path runs through our own ears and eyes. Human brains enjoy even, repeated beats. Early dog keepers may have favoured animals with a lively, regular wag, perhaps without noticing. Nobody has yet tested either idea properly, and they do not exclude each other.\n\nWhat happens at the other end, in the dog that is watching? The Italian studies on the left and right halves of the brain are elegant, but they are not the last word. In a Canadian experiment a life-size robot dog wagged in a park. Many more dogs walked up to it without stopping when its tail swung to the left. That seems to be the opposite of the Italian result. The methods differ so much that the two are hard to compare: one measured heartbeats, the other only whether dogs stopped.\n\nNew technology may help. In 2022 a team followed the tip of the tail by computer while dogs spent time with people on three days. Each dog had its own style, as steady as handwriting. From day to day the wag shifted to the right. Perhaps this is how growing trust looks.\n\nOne practical point comes from the same field. A dog with a very short tail is harder to read. Other dogs approach a long wagging tail more readily than a short one. Whoever removes part of a tail, says one of the researchers, takes away part of the dog's language."
+    },
+    "vi": {
+      "kids": "Bạn về đến nhà. Chú chó chạy ra cửa, cái đuôi phe phẩy, phe phẩy! Xin chào, xin chào!\n\nChó không biết nói, nên nó nói bằng cơ thể. Cái đuôi là một phần trong đó.\n\nĐuôi vẫy rộng và mềm thường có nghĩa: tớ vui lắm! Nhưng chó cũng có thể vẫy đuôi khi sợ hoặc bực. Lúc đó người nó trông cứng đờ, hoặc đuôi cụp xuống.\n\nVậy hãy nhìn cả chú chó, đừng chỉ nhìn cái đuôi. Muốn vuốt ve chú chó lạ, bạn phải hỏi chủ của nó trước. Nếu được, hãy làm chậm và nhẹ nhàng.",
+      "explorer": "Khi ở một mình, chó hiếm khi vẫy đuôi. Cái vẫy đuôi là lời nhắn gửi cho ai đó.\n\nNó nói gì? Còn tùy. Đuôi mềm, giơ ngang tầm thường đi cùng tâm trạng thân thiện. Đuôi giơ cao có thể nghĩa là: ta quan trọng đấy. Đuôi cụp thấp hoặc kẹp giữa hai chân cho thấy nó sợ. Vẫy đuôi thậm chí có thể là lời cảnh cáo trước khi cắn. Vì thế bạn nên nhìn cả tai, miệng và thân mình nó nữa.\n\nCả hướng vẫy cũng có ý nghĩa. Các nhà nghiên cứu Ý đã quay phim những chú chó. Khi thấy chủ, đuôi chó lệch nhiều hơn về bên phải của nó. Khi thấy một con chó có vẻ đe dọa, đuôi lệch nhiều hơn về bên trái. Hai nửa bộ não điều khiển hai bên.\n\nChó nhà còn vẫy đuôi nhiều hơn hẳn họ hàng hoang dã. Có lẽ con người thích những con hay vẫy và giữ chúng lại nuôi. Có lẽ tật vẫy đuôi chỉ đi kèm khi chó trở nên hiền. Các nhà khoa học vẫn đang đau đầu.",
+      "adult": "Ta cứ tưởng mình hiểu cái đuôi đang vẫy. Thật ra nó được nghiên cứu ít đến ngạc nhiên.\n\nCó một điều khá chắc: đó là tín hiệu xã hội. Chó ít khi vẫy đuôi lúc không có ai. Nhưng tâm trạng phía sau thì mỗi lúc mỗi khác. Niềm vui là một khả năng, bối rối, sợ hãi và đe dọa là những khả năng khác. Độ cao, tốc độ và phần còn lại của cơ thể cho biết nhiều hơn chỉ riêng cái vẫy.\n\nNăm 2007, nhóm của Giorgio Vallortigara phát hiện một chuyện lạ. Khi thấy chủ, chó vẫy lệch mạnh hơn về bên phải. Khi thấy con chó có dáng đe dọa, đuôi lệch sang trái. Năm 2013, nhóm chiếu cho 43 con chó xem phim những con khác vẫy đuôi. Khi đuôi trong phim lệch trái, tim của chó xem phim đập nhanh hơn và chúng có vẻ lo lắng hơn. Còn con chó vẫy đuôi có định nhắn điều gì không thì lại là câu hỏi khác. Có thể đó chỉ là sản phẩm phụ của việc não được chia làm hai nửa.\n\nVì sao chó nhà vẫy nhiều hơn họ hàng hoang dã? Một bài tổng quan năm 2024 đưa ra hai ý tưởng. Hoặc tật vẫy đuôi đi kèm khi con người chọn những con hiền nhất, hoặc con người thích nhịp điệu nên ưa những con vẫy nhiều. Cả hai đều là giả thuyết, và các tác giả kêu gọi kiểm chứng.\n\nTrong đời thường, có thể rút ra một quy tắc đơn giản. Cái vẫy đuôi là lời mời nhìn kỹ hơn, không phải lời hứa. Ai muốn vuốt ve chó lạ thì nên hỏi trước.",
+      "deep_dive": "Trong một thí nghiệm ở Siberia, người ta nhân giống cáo theo đúng một phẩm chất: phải hiền. Sau 40 thế hệ, các con vật tự đến gần người, và cơ thể chúng cũng thay đổi. Đuôi cong hơn, và cáo biết vẫy đuôi, dù chẳng ai chọn lọc điều đó.\n\nĐây là một trong hai con đường mà Silvia Leonetti, Andrea Ravignani và cộng sự mô tả năm 2024. Những gen làm con vật hiền đi có thể ảnh hưởng cả đến sự phát triển của đuôi. Khi ấy tật vẫy đuôi chỉ là hành khách đi nhờ. Con đường thứ hai chạy qua chính tai và mắt chúng ta. Não người thích những nhịp đều đặn, lặp lại. Những người nuôi chó đầu tiên có thể đã ưu ái những con vẫy đuôi sôi nổi, đều nhịp, mà có khi không nhận ra. Chưa ai kiểm chứng đàng hoàng ý tưởng nào, và chúng không loại trừ nhau.\n\nCòn ở đầu bên kia, con chó đang quan sát thì sao? Các nghiên cứu của Ý về hai nửa bộ não rất đẹp, nhưng chưa phải lời cuối. Trong một thí nghiệm ở Canada, con chó robot to như thật vẫy đuôi giữa công viên. Khi đuôi nó lệch trái, nhiều chó hơn hẳn đi thẳng đến mà không dừng lại. Điều này có vẻ trái ngược với kết quả của Ý. Hai cách làm khác nhau quá xa nên khó so sánh: bên này đo nhịp tim, bên kia chỉ xem chó có dừng lại hay không.\n\nCông nghệ mới có thể giúp thêm. Năm 2022, một nhóm dùng máy tính theo dõi chóp đuôi khi chó ở cùng người trong ba ngày. Mỗi con có kiểu vẫy riêng, ổn định như nét chữ. Qua từng ngày, cái vẫy lệch dần sang phải. Có lẽ lòng tin lớn dần trông như thế.\n\nLĩnh vực này còn cho một gợi ý thực tế. Con chó có đuôi quá ngắn thì khó đọc hơn. Những con chó khác dễ đến gần một cái đuôi dài đang vẫy hơn là đuôi ngắn. Theo một nhà nghiên cứu, ai cắt bớt đuôi chó là lấy đi một phần ngôn ngữ của nó."
+    }
+  },
+  "didYouKnow": {
+    "en": "Dogs hardly ever wag their tails when they are alone. A wag is for somebody.",
+    "vi": "Khi ở một mình, chó hiếm khi vẫy đuôi. Cái vẫy đuôi là dành cho ai đó."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "signal",
+        "vi": "tín hiệu"
+      },
+      "meaning": {
+        "en": "A sign that tells others something.",
+        "vi": "Dấu hiệu báo cho người khác biết điều gì đó."
+      }
+    },
+    {
+      "term": {
+        "en": "mood",
+        "vi": "tâm trạng"
+      },
+      "meaning": {
+        "en": "How somebody feels right now.",
+        "vi": "Cảm xúc của ai đó lúc này."
+      }
+    },
+    {
+      "term": {
+        "en": "tame",
+        "vi": "thuần, hiền"
+      },
+      "meaning": {
+        "en": "Not afraid of people and gentle with them.",
+        "vi": "Không sợ người và hiền lành với người."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When do dogs hardly ever wag their tails?",
+        "vi": "Khi nào chó hiếm khi vẫy đuôi?"
+      },
+      "choices": [
+        {
+          "en": "When someone comes home",
+          "vi": "Khi có người về nhà"
+        },
+        {
+          "en": "When they meet a friend",
+          "vi": "Khi gặp bạn"
+        },
+        {
+          "en": "When they are alone",
+          "vi": "Khi ở một mình"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Wagging is a kind of talking, and for that you need somebody.",
+        "vi": "Vẫy đuôi là một cách nói chuyện, mà nói chuyện thì phải có ai đó."
+      }
+    },
+    {
+      "question": {
+        "en": "You want to pet a dog you do not know. What first?",
+        "vi": "Bạn muốn vuốt chú chó lạ. Làm gì trước?"
+      },
+      "choices": [
+        {
+          "en": "Pull its tail",
+          "vi": "Kéo đuôi nó"
+        },
+        {
+          "en": "Ask its person",
+          "vi": "Hỏi chủ của nó"
+        },
+        {
+          "en": "Run towards it",
+          "vi": "Chạy ùa tới"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Its person knows whether the dog likes that.",
+        "vi": "Người chủ biết chú chó có thích hay không."
+      }
+    }
+  ],
+  "related": [
+    "how-dogs-smell-the-world",
+    "why-do-cats-purr",
+    "why-cats-eyes-glow"
+  ],
+  "sources": [
+    {
+      "title": "Leonetti and others 2024, Biology Letters",
+      "url": "https://doi.org/10.1098/rsbl.2023.0407"
+    },
+    {
+      "title": "Sapienza University of Rome: Why do dogs wag their tails?",
+      "url": "https://www.uniroma1.it/en/node/483074"
+    },
+    {
+      "title": "National Geographic: Left or right tail wags",
+      "url": "https://www.nationalgeographic.com/animals/article/left-or-right-tail-wags-elicit-different-emotional-responses-from-dogs"
+    },
+    {
+      "title": "Siniscalchi and others 2013, Current Biology",
+      "url": "https://doi.org/10.1016/j.cub.2013.09.027"
+    },
+    {
+      "title": "Wikipedia: Tail wagging by dogs",
+      "url": "https://en.wikipedia.org/wiki/Tail_wagging_by_dogs"
+    }
+  ]
+}
