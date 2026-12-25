@@ -133,11 +133,11 @@ export const singingSandDunes = defineTopic({
           choices: [
             "Wet, muddy sand",
             "Sand mixed with pebbles and shells",
-            "Very dry sand with round grains that are all about the same size",
+            "Dry sand with round, even grains",
           ],
           correctIndex: 2,
           explanation:
-            "Booming dunes need dry, smooth, evenly sized grains that can slide down together.",
+            "Booming dunes need dry, smooth grains that are all about the same size, so they can slide down together.",
         },
         previewQuestion: "Guess: can a hill of sand make music?",
         tryAtHome: {
@@ -171,7 +171,7 @@ export const singingSandDunes = defineTopic({
         quiz: {
           question: "Why does a booming dune often go quiet after rain?",
           choices: [
-            "Damp grains stick together and cannot slide freely",
+            "Damp grains stick together",
             "Rain makes the dune too cold to sing",
             "Rain washes all the sand away",
           ],
@@ -204,8 +204,8 @@ export const singingSandDunes = defineTopic({
         quiz: {
           question: "How is squeaking beach sand different from a booming dune?",
           choices: [
-            "It is lower and louder",
-            "It gives a short, higher-pitched squeak instead of a long, low hum",
+            "It is lower, louder, and lasts all day",
+            "It is a short, high squeak",
             "It only makes sound when the sand is wet",
           ],
           correctIndex: 1,
@@ -259,9 +259,9 @@ export const singingSandDunes = defineTopic({
         quiz: {
           question: "Loại cát nào hát được?",
           choices: [
-            "Cát ướt lẫn bùn",
-            "Cát lẫn sỏi và vỏ sò",
-            "Cát thật khô, hạt tròn và to gần bằng nhau",
+            "Cát ướt lẫn bùn dưới ruộng",
+            "Cát lẫn sỏi và vỏ sò ngoài bãi biển",
+            "Cát thật khô, hạt tròn, đều nhau",
           ],
           correctIndex: 2,
           explanation:
@@ -299,7 +299,7 @@ export const singingSandDunes = defineTopic({
         quiz: {
           question: "Vì sao cồn cát hát thường im lặng sau mưa?",
           choices: [
-            "Hạt cát ẩm dính vào nhau, không trượt tự do được",
+            "Hạt cát ẩm dính vào nhau",
             "Mưa làm cồn cát lạnh quá nên không hát",
             "Mưa cuốn trôi hết cát đi",
           ],
@@ -332,9 +332,9 @@ export const singingSandDunes = defineTopic({
         quiz: {
           question: "Cát kêu trên bãi biển khác cồn cát hát ở điểm nào?",
           choices: [
-            "Nó trầm hơn và to hơn",
-            "Nó chỉ kêu một tiếng ngắn và cao, chứ không ngân dài và trầm",
-            "Nó chỉ kêu khi cát ướt",
+            "Nó trầm hơn, to hơn và ngân mãi",
+            "Nó chỉ kêu một tiếng ngắn và cao",
+            "Nó chỉ kêu khi cát ướt sũng",
           ],
           correctIndex: 1,
           explanation:

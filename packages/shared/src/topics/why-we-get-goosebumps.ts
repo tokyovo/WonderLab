@@ -90,9 +90,9 @@ export const whyWeGetGoosebumps = defineTopic({
     en: {
       question: "Guess first: which of these can give people goosebumps?",
       choices: [
-        "Only feeling cold",
-        "Only being scared",
-        "Cold, fear, and even a favorite song",
+        "Only feeling very cold",
+        "Only being badly scared",
+        "Cold, fear, or a great song",
       ],
       correctIndex: 2,
       explanation:
@@ -101,9 +101,9 @@ export const whyWeGetGoosebumps = defineTopic({
     vi: {
       question: "Đoán trước: điều nào có thể làm người ta nổi da gà?",
       choices: [
-        "Chỉ khi thấy lạnh",
-        "Chỉ khi sợ hãi",
-        "Lạnh, sợ, và cả một bài hát mình yêu thích",
+        "Chỉ khi trời lạnh buốt",
+        "Chỉ khi sợ hết hồn",
+        "Lạnh, sợ, hay một bài hát hay",
       ],
       correctIndex: 2,
       explanation:
@@ -138,8 +138,8 @@ export const whyWeGetGoosebumps = defineTopic({
         quiz: {
           question: "What pulls a hair up to make a goosebump?",
           choices: [
-            "A tiny muscle next to the hair",
-            "A bone under your skin",
+            "A tiny muscle by the hair",
+            "A little bone under your skin",
             "The wind blowing on it",
           ],
           correctIndex: 0,
@@ -173,7 +173,7 @@ export const whyWeGetGoosebumps = defineTopic({
           choices: [
             "It makes the cat's skin produce more heat",
             "It lets cold air reach the skin faster",
-            "It traps a thicker layer of still air that holds in warmth",
+            "It traps a layer of warm, still air",
           ],
           correctIndex: 2,
           explanation:
@@ -211,8 +211,8 @@ export const whyWeGetGoosebumps = defineTopic({
           question: "Why are human goosebumps usually called a vestigial reflex?",
           choices: [
             "They only happen in babies",
-            "Sparse human body hair traps too little air to keep us warm",
-            "They are controlled by conscious choice",
+            "Our thin body hair barely keeps us warm",
+            "We can decide exactly when they appear",
           ],
           correctIndex: 1,
           explanation:
@@ -236,13 +236,13 @@ export const whyWeGetGoosebumps = defineTopic({
           question:
             "In the 2020 mouse study, what role did the arrector pili muscle play beyond raising hair?",
           choices: [
-            "It connected the sympathetic nerve to the hair follicle stem cells",
+            "It linked the nerve to the stem cells",
             "It produced the pigment that colors hair",
             "It replaced damaged nerve cells in the skin",
           ],
           correctIndex: 0,
           explanation:
-            "The muscle served as a bridge that linked the nerve to the stem cells, so noradrenaline could reach them and switch on hair growth.",
+            "The muscle served as a bridge between the sympathetic nerve and the hair follicle stem cells, so noradrenaline could reach them and switch on hair growth.",
         },
         previewQuestion:
           "Could a reflex that does little to keep humans warm still have a hidden job?",
@@ -303,7 +303,7 @@ export const whyWeGetGoosebumps = defineTopic({
           choices: [
             "Vì nó làm da mèo tự sinh thêm nhiệt",
             "Vì nó để gió lạnh lùa vào da nhanh hơn",
-            "Vì nó giữ một lớp không khí đứng yên dày hơn để giữ ấm",
+            "Vì nó giữ được lớp không khí ấm đứng yên",
           ],
           correctIndex: 2,
           explanation:
@@ -341,7 +341,7 @@ export const whyWeGetGoosebumps = defineTopic({
           question: "Vì sao nổi da gà ở người thường được xem là một phản xạ thoái hóa?",
           choices: [
             "Vì nó chỉ xảy ra ở trẻ sơ sinh",
-            "Vì lông người quá thưa nên giữ được rất ít không khí để giữ ấm",
+            "Vì lông người quá thưa để giữ ấm",
             "Vì mình có thể tự quyết định lúc nào nổi da gà",
           ],
           correctIndex: 1,

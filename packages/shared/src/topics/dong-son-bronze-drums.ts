@@ -96,14 +96,14 @@ export const dongSonBronzeDrums = defineTopic({
   prediction: {
     en: {
       question: "Guess first: what sits right at the center of a Đông Sơn drum's top?",
-      choices: ["A dragon", "A frog", "A star with pointed rays"],
+      choices: ["A dragon chasing its tail", "A frog calling for rain", "A star with pointed rays"],
       correctIndex: 2,
       explanation:
         "A many-rayed star sits at the center, often read as the sun. Frogs appear only on the rims of some later drums.",
     },
     vi: {
       question: "Đoán trước: chính giữa mặt trống Đông Sơn là hình gì?",
-      choices: ["Một con rồng", "Một con cóc", "Một ngôi sao nhiều cánh nhọn"],
+      choices: ["Một con rồng đang uốn lượn", "Một con cóc đang ngồi", "Một ngôi sao nhiều cánh"],
       correctIndex: 2,
       explanation:
         "Chính giữa mặt trống là ngôi sao nhiều cánh, thường được hiểu là Mặt Trời. Tượng cóc chỉ có trên rìa mặt của một số trống muộn hơn.",
@@ -136,10 +136,10 @@ export const dongSonBronzeDrums = defineTopic({
           "Bronze drums like these have been found far from Vietnam, all the way to islands in Indonesia.",
         quiz: {
           question: "What were Đông Sơn drums made of?",
-          choices: ["Bronze, a mix of copper and tin", "Wood and animal skin", "Stone"],
+          choices: ["Bronze, a mix of two metals", "Hard wood and animal skin", "One big piece of carved stone"],
           correctIndex: 0,
           explanation:
-            "Metalworkers melted copper and tin together and poured the hot metal into molds to make each drum.",
+            "Bronze is copper melted together with tin. Metalworkers poured the hot metal into molds to make each drum.",
         },
         previewQuestion: "Guess: what pictures would you find on a drum made 2,000 years ago?",
         tryAtHome: {
@@ -172,12 +172,12 @@ export const dongSonBronzeDrums = defineTopic({
           question: "Why have Đông Sơn-style drums been found as far away as Indonesia?",
           choices: [
             "They floated there on ocean currents",
-            "They were traded or given as gifts, and local workshops made their own",
+            "They were traded or given as gifts",
             "They were all made in Indonesia first",
           ],
           correctIndex: 1,
           explanation:
-            "Drums traveled along trade and exchange routes, and craftspeople in other places also cast drums in their own styles.",
+            "Drums traveled along trade and exchange routes. Workshops in other places also cast drums in their own styles.",
         },
         previewQuestion: "How can a drum tell a story without any words?",
         tryAtHome: {
@@ -210,7 +210,7 @@ export const dongSonBronzeDrums = defineTopic({
           choices: [
             "They appear on every Đông Sơn drum",
             "They prove the drums were used only to call rain",
-            "They are often linked to rain, but that meaning is an interpretation",
+            "They may be a sign of rain, but nobody knows",
           ],
           correctIndex: 2,
           explanation:
@@ -262,7 +262,7 @@ export const dongSonBronzeDrums = defineTopic({
           "Người ta đã tìm thấy những chiếc trống đồng giống thế này ở rất xa Việt Nam, tận các hòn đảo của Indonesia.",
         quiz: {
           question: "Trống Đông Sơn được làm bằng gì?",
-          choices: ["Đồng, nấu từ đồng đỏ và thiếc", "Gỗ và da thú", "Đá"],
+          choices: ["Hợp kim của đồng và thiếc", "Gỗ mít và da thú căng thật chặt", "Một khối đá lớn đẽo rỗng"],
           correctIndex: 0,
           explanation:
             "Thợ xưa nấu chảy đồng đỏ với thiếc rồi rót kim loại nóng vào khuôn để đúc nên từng chiếc trống.",
@@ -298,7 +298,7 @@ export const dongSonBronzeDrums = defineTopic({
           question: "Vì sao trống kiểu Đông Sơn lại có mặt ở tận Indonesia?",
           choices: [
             "Trống tự trôi theo dòng hải lưu",
-            "Trống được trao đổi, làm quà tặng, và các xưởng địa phương cũng tự đúc trống",
+            "Trống được trao đổi hoặc làm quà tặng",
             "Tất cả trống đều được đúc ở Indonesia trước",
           ],
           correctIndex: 1,
@@ -336,7 +336,7 @@ export const dongSonBronzeDrums = defineTopic({
           choices: [
             "Trống Đông Sơn nào cũng có tượng cóc",
             "Tượng cóc chứng minh trống chỉ dùng để cầu mưa",
-            "Tượng cóc thường được gắn với mưa, nhưng đó là một cách diễn giải",
+            "Tượng có thể gắn với mưa, nhưng chưa chắc",
           ],
           correctIndex: 2,
           explanation:

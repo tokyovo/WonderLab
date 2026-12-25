@@ -185,9 +185,9 @@ export const vietnameseWaterPuppetry = defineTopic({
         quiz: {
           question: "What does a long control pole act as?",
           choices: [
-            "A pump that pushes water",
+            "A pump that pushes water up",
             "A magnet hidden under the stage",
-            "A lever that turns small hand moves into big puppet moves",
+            "A lever that makes moves bigger",
           ],
           correctIndex: 2,
           explanation:
@@ -224,7 +224,7 @@ export const vietnameseWaterPuppetry = defineTopic({
           question: "Why can spectators on the bank rarely see the rods under the water?",
           choices: [
             "The rods are painted the same color as the sky",
-            "Murky water and strong surface reflection at low viewing angles hide them",
+            "Murky water and reflections hide them",
             "The rods are pulled out of the water between scenes",
           ],
           correctIndex: 1,
@@ -247,8 +247,8 @@ export const vietnameseWaterPuppetry = defineTopic({
         quiz: {
           question: "In the string system, what do the stakes in the pond bed do?",
           choices: [
-            "They redirect the pull of the cords, like fixed pulleys",
-            "They pump air into hollow puppets",
+            "They turn the pull of the cords",
+            "They pump air into the hollow puppets",
             "They hold the bamboo blind upright",
           ],
           correctIndex: 0,
@@ -318,9 +318,9 @@ export const vietnameseWaterPuppetry = defineTopic({
         quiz: {
           question: "Cây sào điều khiển dài hoạt động như cái gì?",
           choices: [
-            "Một cái bơm đẩy nước",
+            "Một cái bơm đẩy nước lên cao",
             "Một thỏi nam châm giấu dưới sân khấu",
-            "Một đòn bẩy, biến cử động nhỏ của tay thành chuyển động lớn của con rối",
+            "Một đòn bẩy, phóng to cử động của tay",
           ],
           correctIndex: 2,
           explanation:
@@ -357,7 +357,7 @@ export const vietnameseWaterPuppetry = defineTopic({
           question: "Vì sao khán giả trên bờ hầu như không thấy được sào dưới nước?",
           choices: [
             "Vì sào được sơn cùng màu với bầu trời",
-            "Vì nước đục và mặt nước phản chiếu mạnh khi nhìn ở góc thấp",
+            "Vì nước đục và mặt nước phản chiếu mạnh",
             "Vì sào được rút khỏi nước sau mỗi tích trò",
           ],
           correctIndex: 1,
@@ -380,7 +380,7 @@ export const vietnameseWaterPuppetry = defineTopic({
         quiz: {
           question: "Trong máy dây, những chiếc cọc dưới đáy ao có tác dụng gì?",
           choices: [
-            "Đổi hướng lực kéo của dây, giống như ròng rọc cố định",
+            "Đổi hướng lực kéo của dây",
             "Bơm không khí vào những con rối rỗng ruột",
             "Giữ cho tấm mành tre đứng thẳng",
           ],

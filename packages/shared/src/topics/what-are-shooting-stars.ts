@@ -95,9 +95,9 @@ export const whatAreShootingStars = defineTopic({
     en: {
       question: "Guess first: how big is the space speck that makes a typical shooting star?",
       choices: [
-        "About the size of a car",
-        "About the size of a house",
-        "Often about the size of a grain of sand or a small pebble",
+        "As big as a family car",
+        "As big as a house with a garden",
+        "As small as a grain of sand",
       ],
       correctIndex: 2,
       explanation:
@@ -105,7 +105,7 @@ export const whatAreShootingStars = defineTopic({
     },
     vi: {
       question: "Đoán trước: mẩu vật từ vũ trụ tạo nên một vệt sao băng thông thường to cỡ nào?",
-      choices: ["To cỡ một chiếc ô tô", "To cỡ một ngôi nhà", "Thường chỉ cỡ hạt cát hay viên sỏi nhỏ"],
+      choices: ["To cỡ một chiếc ô tô chở cả nhà", "To cỡ một ngôi nhà có vườn", "Nhỏ cỡ hạt cát hay viên sỏi"],
       correctIndex: 2,
       explanation:
         "Phần lớn sao băng sinh ra từ những hạt cát hay viên sỏi nhỏ. Chúng sáng rực như vậy là vì lao vào không khí với tốc độ hàng chục kilômét mỗi giây.",
@@ -139,13 +139,13 @@ export const whatAreShootingStars = defineTopic({
         quiz: {
           question: "What is a shooting star really?",
           choices: [
-            "A tiny bit of space rock or dust glowing in the air",
-            "A star falling down to Earth",
-            "A firework far away",
+            "A speck of space dust on fire",
+            "A real star falling down to Earth",
+            "A firework from a faraway town",
           ],
           correctIndex: 0,
           explanation:
-            "A shooting star is a speck from space that gets so hot as it rushes into the air that it glows and burns up.",
+            "A shooting star is a tiny bit of rock or dust from space. It gets so hot as it rushes into the air that it glows and burns up.",
         },
         previewQuestion: "Guess: is a shooting star really a star?",
         tryAtHome: {
@@ -202,7 +202,7 @@ export const whatAreShootingStars = defineTopic({
           question: "Why do meteor showers return on about the same dates each year?",
           choices: [
             "The Moon pulls meteors toward Earth on those nights",
-            "Earth crosses the same comet debris trail at the same point in its orbit",
+            "Earth crosses the same comet dust again",
             "Stars shed more dust in certain seasons",
           ],
           correctIndex: 1,
@@ -225,13 +225,13 @@ export const whatAreShootingStars = defineTopic({
         quiz: {
           question: "Why are meteoroid masses estimated from brightness so uncertain?",
           choices: [
-            "Only a small, poorly known fraction of the kinetic energy becomes visible light",
+            "Little of the energy becomes light",
             "Meteors are too fast for cameras to record",
             "Every meteoroid is made of pure iron",
           ],
           correctIndex: 0,
           explanation:
-            "Brightness has to be converted to mass using the luminous efficiency, which is small, depends on speed, and is not well measured.",
+            "Brightness has to be converted to mass using the luminous efficiency: the small share of kinetic energy that becomes visible light. It depends on speed and is not well measured.",
         },
         previewQuestion: "How does a grain of dust turn into a glowing streak of plasma?",
         openQuestions: [
@@ -256,13 +256,13 @@ export const whatAreShootingStars = defineTopic({
         quiz: {
           question: "Sao băng thật ra là gì?",
           choices: [
-            "Một mẩu đá hay hạt bụi nhỏ từ vũ trụ đang phát sáng trong không khí",
-            "Một ngôi sao rơi xuống Trái Đất",
+            "Một hạt bụi vũ trụ nóng rực",
+            "Một ngôi sao thật rơi xuống Trái Đất",
             "Pháo hoa bắn ở nơi rất xa",
           ],
           correctIndex: 0,
           explanation:
-            "Sao băng là một mẩu bụi từ vũ trụ nóng rực lên khi lao vào không khí, nên phát sáng rồi cháy hết.",
+            "Sao băng là một mẩu đá hay hạt bụi nhỏ từ vũ trụ. Nó nóng rực lên khi lao vào không khí, nên phát sáng rồi cháy hết.",
         },
         previewQuestion: "Đoán xem: sao băng có thật là một ngôi sao không?",
         tryAtHome: {
@@ -319,7 +319,7 @@ export const whatAreShootingStars = defineTopic({
           question: "Vì sao mưa sao băng trở lại vào khoảng cùng những ngày mỗi năm?",
           choices: [
             "Mặt Trăng kéo sao băng về phía Trái Đất vào những đêm đó",
-            "Trái Đất cắt qua cùng một dải mảnh vụn sao chổi tại cùng một điểm trên quỹ đạo",
+            "Trái Đất lại đi qua dải bụi sao chổi cũ",
             "Các ngôi sao rụng nhiều bụi hơn vào một số mùa",
           ],
           correctIndex: 1,
@@ -342,7 +342,7 @@ export const whatAreShootingStars = defineTopic({
         quiz: {
           question: "Vì sao khối lượng thiên thạch ước tính từ độ sáng lại có sai số lớn?",
           choices: [
-            "Chỉ một phần nhỏ và khó xác định của động năng biến thành ánh sáng nhìn thấy",
+            "Chỉ một phần nhỏ động năng hóa thành ánh sáng",
             "Sao băng bay quá nhanh nên máy ảnh không ghi lại được",
             "Mọi thiên thạch đều làm bằng sắt nguyên chất",
           ],

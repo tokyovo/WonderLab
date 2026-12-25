@@ -337,7 +337,7 @@ export const howDoRocketsLaunch = defineTopic({
           question: "Xung riêng đo gì?",
           choices: [
             "Lớp sơn bóng đẹp đến đâu",
-            "Chất đẩy tạo lực hiệu quả đến đâu",
+            "Chất đẩy tạo lực tốt đến đâu",
             "Động cơ gầm to đến mức nào",
           ],
           correctIndex: 1,
