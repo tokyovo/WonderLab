@@ -2,7 +2,9 @@
 //   npx tsx scripts/check-discovery.mts [--sources] [<slug> ...]
 // With no slug it checks all of them, and that every related slug exists.
 // --sources also opens every source and lists runs of eight English words that
-// match it, so copied text shows up. It needs the network.
+// match it, so copied text shows up. It needs the network. Set PAGE_TOOL to a
+// command that prints a page's text to fetch through a shared cache instead.
+import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { DEPTH_LEVELS, WONDERS, discoveryIssues, parseDiscovery, type Discovery } from "../packages/shared/src/index.ts";
 
@@ -25,28 +27,32 @@ const pageText = (html: string) =>
     .replace(/&#(\d+);/g, (_, code: string) => String.fromCodePoint(Number(code)))
     .replace(/&(\w+);/g, (all, name: string) => ENTITIES[name] ?? all);
 
+async function readPage(url: string): Promise<string> {
+  const tool = process.env.PAGE_TOOL;
+  if (tool) {
+    const run = spawnSync(tool, [url], { encoding: "utf8", maxBuffer: 50_000_000 });
+    if (run.status !== 0) throw new Error(run.stderr.trim());
+    return run.stdout;
+  }
+  const response = await fetch(url, { headers: { "user-agent": "content-research/0.1" }, signal: AbortSignal.timeout(20_000) });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  if (!/html|text/.test(response.headers.get("content-type") ?? "")) throw new Error("not a web page");
+  return pageText(await response.text());
+}
+
 async function copied(item: Discovery): Promise<string[]> {
   const english = [...DEPTH_LEVELS.map((level) => item.body.en[level]), item.didYouKnow.en, item.guess.why.en, ...item.quiz.map((question) => question.why.en)].map(plain);
   const notes: string[] = [];
   for (const { url } of item.sources) {
     try {
-      const response = await fetch(url, { headers: { "user-agent": "content-research/0.1" }, signal: AbortSignal.timeout(20_000) });
-      if (!response.ok) {
-        notes.push(`source answered ${response.status}, open it another way: ${url}`);
-        continue;
-      }
-      if (!/html|text/.test(response.headers.get("content-type") ?? "")) {
-        notes.push(`not a web page, compare by hand: ${url}`);
-        continue;
-      }
-      const page = ` ${plain(pageText(await response.text())).join(" ")} `;
+      const page = ` ${plain(await readPage(url)).join(" ")} `;
       for (const words of english)
         for (let i = 0; i + RUN <= words.length; i++) {
           const run = words.slice(i, i + RUN).join(" ");
           if (page.includes(` ${run} `)) notes.push(`same words as ${url}: "${run}"`);
         }
     } catch (error) {
-      notes.push(`could not open ${url}: ${error instanceof Error ? error.message : String(error)}`);
+      notes.push(`could not open, compare by hand: ${url}: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
   return notes;
