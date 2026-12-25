@@ -1,13 +1,12 @@
 import { Tabs } from "expo-router/js-tabs";
-import { PixelRatio, useWindowDimensions } from "react-native";
+import { PixelRatio, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
 import { UI } from "../../copy.ts";
-import { SPACE } from "../../theme.ts";
-import { Emoji } from "../../ui.tsx";
+import { Icon, type IconName } from "../../icon.tsx";
+import { RADIUS, SPACE } from "../../theme.ts";
 
-const ICON_SIZE = 22;
-const ICON_LINE = 28;
+const ICON_LINE = 32;
 const LABEL_GAP = 4;
 
 export default function TabsLayout() {
@@ -26,7 +25,7 @@ export default function TabsLayout() {
   const longest = Math.max(...[t.tabHome, t.tabBrowse, t.tabBadges].map((name) => name.length));
   const widestSize = width / 3 / (longest * 0.62) / PixelRatio.getFontScale();
   const labelSize = Math.min(theme.size(13), widestSize);
-  const labelLine = Math.ceil(labelSize * 1.4);
+  const labelLine = Math.ceil(labelSize * 1.46);
   const renderedLabelLine = Math.ceil(labelLine * PixelRatio.getFontScale());
   const paddingTop = SPACE.sm;
   const paddingBottom = SPACE.sm + insets.bottom;
@@ -35,7 +34,7 @@ export default function TabsLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: palette.brand,
+        tabBarActiveTintColor: palette.ink,
         tabBarInactiveTintColor: palette.muted,
         tabBarStyle: {
           backgroundColor: palette.card,
@@ -46,11 +45,11 @@ export default function TabsLayout() {
           paddingBottom,
         },
         tabBarItemStyle: { minHeight: 48 },
-        tabBarIconStyle: { height: ICON_LINE },
+        tabBarIconStyle: { height: ICON_LINE, width: 58 },
         tabBarLabelStyle: {
+          ...theme.face("strong"),
           fontSize: labelSize,
           lineHeight: labelLine,
-          fontWeight: "600",
           marginTop: LABEL_GAP,
         },
       }}
@@ -60,7 +59,7 @@ export default function TabsLayout() {
         options={{
           title: t.tabHome,
           tabBarButtonTestID: "tab-home",
-          tabBarIcon: () => <Emoji size={ICON_SIZE}>🚀</Emoji>,
+          tabBarIcon: ({ focused }) => <TabIcon name="home" on={focused} />,
         }}
       />
       <Tabs.Screen
@@ -68,7 +67,7 @@ export default function TabsLayout() {
         options={{
           title: t.tabBrowse,
           tabBarButtonTestID: "tab-browse",
-          tabBarIcon: () => <Emoji size={ICON_SIZE}>🔎</Emoji>,
+          tabBarIcon: ({ focused }) => <TabIcon name="search" on={focused} />,
         }}
       />
       <Tabs.Screen
@@ -76,9 +75,19 @@ export default function TabsLayout() {
         options={{
           title: t.tabBadges,
           tabBarButtonTestID: "tab-collection",
-          tabBarIcon: () => <Emoji size={ICON_SIZE}>🏅</Emoji>,
+          tabBarIcon: ({ focused }) => <TabIcon name="medal" on={focused} />,
         }}
       />
     </Tabs>
+  );
+}
+
+// The bright pill marks the tab that is open.
+function TabIcon({ name, on }: { name: IconName; on: boolean }) {
+  const { palette } = useApp().theme;
+  return (
+    <View style={{ width: 58, height: ICON_LINE, borderRadius: RADIUS.pill, alignItems: "center", justifyContent: "center", backgroundColor: on ? palette.brand : "transparent" }}>
+      <Icon name={name} tone={on ? "onBrand" : "muted"} />
+    </View>
   );
 }

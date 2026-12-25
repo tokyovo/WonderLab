@@ -8,6 +8,11 @@ export type Palette = {
   readonly ink: string;
   readonly muted: string;
   readonly line: string;
+  // A sunken strip that holds things to choose from.
+  readonly well: string;
+  // Small words that name or mark something, such as "New wonder".
+  readonly accent: string;
+  readonly star: string;
   readonly brand: string;
   readonly onBrand: string;
   readonly ok: string;
@@ -15,6 +20,8 @@ export type Palette = {
   // The one loud color: the main action, always with sunInk on it.
   readonly sun: string;
   readonly sunInk: string;
+  // The side of the sun button, which makes it stand up.
+  readonly sunEdge: string;
   readonly depth: Readonly<Record<DepthLevel, string>>;
 };
 
@@ -24,12 +31,16 @@ const CALM: Palette = {
   ink: "#231C3D",
   muted: "#615875",
   line: "#EBDCC2",
+  well: "#F3E4C8",
+  accent: "#5438B8",
+  star: "#8A5A00",
   brand: "#3A3FB0",
   onBrand: "#FFFFFF",
   ok: "#1B6E4C",
   bad: "#A33A12",
   sun: "#FFC93C",
   sunInk: "#231C3D",
+  sunEdge: "#D99A0B",
   depth: { kids: "#B8502F", explorer: "#1F7A6F", adult: "#3D5A80", deep_dive: "#6D597A" },
 };
 
@@ -39,12 +50,16 @@ const HIGH_CONTRAST: Palette = {
   ink: "#000000",
   muted: "#1A1A1A",
   line: "#000000",
+  well: "#FFFFFF",
+  accent: "#00264D",
+  star: "#000000",
   brand: "#00264D",
   onBrand: "#FFFFFF",
   ok: "#004D2C",
   bad: "#7A1500",
   sun: "#FFE27A",
   sunInk: "#000000",
+  sunEdge: "#000000",
   depth: { kids: "#8A1C00", explorer: "#004D40", adult: "#00264D", deep_dive: "#3B2454" },
 };
 
@@ -63,25 +78,85 @@ const WORLDS: Record<WonderColor, World> = {
   sky: { deep: "#1D5DB8", bright: "#5FB0FF", soft: "#E4F0FF" },
 };
 
+// Each font file is one family. A weight beside a custom family gets a fake
+// bold or the phone's font on Android, so a face never carries both.
+export type FontFamily = "Nunito-Medium" | "Nunito-Bold" | "Baloo2-Bold" | "Baloo2-ExtraBold";
+
+// text and strong are for reading. title names a thing or a part of a screen,
+// and display is for the screen's own name and its main button.
+export type Face = "text" | "strong" | "title" | "display";
+
+type FaceSpec = {
+  readonly family: FontFamily;
+  // When the font files could not be loaded.
+  readonly fallback: "400" | "700" | "800";
+  readonly line: number;
+  // Baloo's Vietnamese capitals are taller than its line, and Android cuts what
+  // leaves the text's box. This much room on top keeps the accents on Ẳ and Ệ.
+  readonly headroom: number;
+};
+
+const FACES: Record<Face, FaceSpec> = {
+  text: { family: "Nunito-Medium", fallback: "400", line: 1.46, headroom: 0 },
+  strong: { family: "Nunito-Bold", fallback: "700", line: 1.46, headroom: 0 },
+  title: { family: "Baloo2-Bold", fallback: "700", line: 1.25, headroom: 0.16 },
+  display: { family: "Baloo2-ExtraBold", fallback: "800", line: 1.25, headroom: 0.16 },
+};
+
+export type FaceStyle = { readonly fontFamily: FontFamily } | { readonly fontWeight: FaceSpec["fallback"] };
+export type TypeStyle = FaceStyle & { readonly fontSize: number; readonly lineHeight: number; readonly paddingTop: number };
+
+export type Surface = {
+  readonly backgroundColor: string;
+  readonly borderColor: string;
+  readonly borderRadius: number;
+  readonly borderWidth: number;
+  readonly borderBottomWidth: number;
+};
+
 export type Theme = {
   readonly palette: Palette;
   readonly highContrast: boolean;
   // Multiplies every text size; A / A+ / A++ come from the shared scale table.
   readonly size: (base: number) => number;
+  readonly face: (face: Face) => FaceStyle;
+  // Everything a Text needs for this face at this size, before scaling.
+  readonly type: (face: Face, base: number) => TypeStyle;
+  // Paper that lies on the page: a card, a search box, a picture's frame.
+  readonly surface: Surface;
   readonly world: (color: WonderColor) => World;
 };
 
-export function createTheme(options: { highContrast: boolean; fontScale: FontScale }): Theme {
+export function createTheme(options: { highContrast: boolean; fontScale: FontScale; fonts: boolean }): Theme {
+  const { highContrast, fonts } = options;
   const factor = FONT_SCALE_VALUES[options.fontScale];
+  const palette = highContrast ? HIGH_CONTRAST : CALM;
   const strong: World = { deep: HIGH_CONTRAST.brand, bright: HIGH_CONTRAST.ink, soft: HIGH_CONTRAST.paper };
+  const size = (base: number) => Math.round(base * factor);
+  const face = (name: Face): FaceStyle => (fonts ? { fontFamily: FACES[name].family } : { fontWeight: FACES[name].fallback });
   return {
-    palette: options.highContrast ? HIGH_CONTRAST : CALM,
-    highContrast: options.highContrast,
-    size: (base) => Math.round(base * factor),
-    world: (color) => (options.highContrast ? strong : WORLDS[color]),
+    palette,
+    highContrast,
+    size,
+    face,
+    type: (name, base) => {
+      const fontSize = size(base);
+      const { line, headroom } = FACES[name];
+      return { ...face(name), fontSize, lineHeight: Math.ceil(fontSize * line), paddingTop: Math.ceil(fontSize * headroom) };
+    },
+    surface: {
+      backgroundColor: palette.card,
+      borderColor: palette.line,
+      borderRadius: RADIUS.md,
+      borderWidth: highContrast ? 2 : 0,
+      borderBottomWidth: 2,
+    },
+    world: (color) => (highContrast ? strong : WORLDS[color]),
   };
 }
 
 export const SPACE = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24 } as const;
-export const RADIUS = { sm: 14, md: 22, pill: 999 } as const;
+export const RADIUS = { sm: 14, md: 20, pill: 999 } as const;
 export const MIN_TOUCH = 48;
+// Wider than this, lines get too long to read, so the page stays in the middle.
+export const PAGE_WIDTH = 720;

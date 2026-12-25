@@ -23,8 +23,6 @@ import { WonderIcon, openArticle } from "./wonder-card.tsx";
 
 const STEP_INDEX: Record<Attempt["step"], 0 | 1 | 2 | 3 | 4> = { guess: 0, play: 1, visit: 1, discover: 2, prove: 3, reward: 4 };
 
-export { RoundButton } from "./play-parts.tsx";
-
 export function goHome() {
   if (router.canGoBack()) router.dismissTo("/");
   else router.replace("/");

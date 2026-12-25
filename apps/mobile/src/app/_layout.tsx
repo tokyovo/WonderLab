@@ -16,7 +16,7 @@ function RootStack() {
       screenOptions={{
         headerStyle: { backgroundColor: palette.paper },
         headerTintColor: palette.brand,
-        headerTitleStyle: { color: palette.ink },
+        headerTitleStyle: { ...theme.face("title"), color: palette.ink },
         headerShadowVisible: false,
         contentStyle: { backgroundColor: palette.paper },
       }}

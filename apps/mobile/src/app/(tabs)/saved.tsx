@@ -34,9 +34,9 @@ export default function CollectionScreen() {
         value={section}
         onChange={setSection}
         tabs={[
-          { id: "badges", icon: "🏅", label: t.tabBadges },
-          { id: "saved", icon: "⭐", label: t.savedLabel },
-          { id: "passport", icon: "🧭", label: t.sectionPassport },
+          { id: "badges", label: t.tabBadges },
+          { id: "saved", label: t.savedLabel },
+          { id: "passport", label: t.sectionPassport },
         ]}
       />
 

@@ -216,8 +216,8 @@ function Reader({ topic }: { topic: Topic }) {
           value={section}
           onChange={show}
           tabs={[
-            { id: "read", icon: "📖", label: t.sectionRead },
-            { id: "explore", icon: "🔎", label: t.sectionExplore },
+            { id: "read", label: t.sectionRead },
+            { id: "explore", label: t.sectionExplore },
           ]}
         />
       </View>

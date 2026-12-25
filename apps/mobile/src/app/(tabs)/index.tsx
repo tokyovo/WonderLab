@@ -5,12 +5,12 @@ import { useApp } from "../../app-provider.tsx";
 import { ANIMAL_COPY, UI, fill } from "../../copy.ts";
 import { Bob } from "../../motion.tsx";
 import type { NextStep } from "../../next-step.ts";
-import { RoundButton } from "../../play-screen.tsx";
+
 import type { ReadyPath } from "../../paths.ts";
 import { hasStarted, starsOf } from "../../progress.ts";
 import { rememberRound } from "../../rounds.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "../../theme.ts";
-import { Avatar, BigButton, Button, Card, Emoji, Heading, Illustration, Screen, Txt } from "../../ui.tsx";
+import { Avatar, BigButton, Button, Card, Emoji, Heading, Illustration, RoundButton, Screen, Txt } from "../../ui.tsx";
 import { useNextStep } from "../../use-next-step.ts";
 import { WonderCard, openArticle, openPlay } from "../../wonder-card.tsx";
 import { READY_PATHS, getWonder } from "../../wonders.ts";
@@ -122,7 +122,7 @@ function TopBar() {
       <RoundButton
         testID="sound-toggle"
         label={family.sound ? t.soundOn : t.soundOff}
-        glyph={family.sound ? "🔊" : "🔇"}
+        icon={family.sound ? "sound" : "mute"}
         onPress={() => dispatch({ type: "setSound", on: !family.sound })}
       />
     </View>

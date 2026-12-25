@@ -70,6 +70,7 @@ export function NameField({ value, onChange }: { value: string; onChange: (name:
           borderColor: palette.line,
           backgroundColor: palette.card,
           color: palette.ink,
+          ...theme.face("text"),
           fontSize: theme.size(18),
           textAlign: "center",
           paddingHorizontal: SPACE.md,

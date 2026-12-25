@@ -149,8 +149,8 @@ export default function BrowseScreen() {
               value={section}
               onChange={setSection}
               tabs={[
-                { id: "play", icon: "🎮", label: t.play },
-                { id: "discoveries", icon: "🔭", label: t.discoveries },
+                { id: "play", label: t.play },
+                { id: "discoveries", label: t.discoveries },
               ]}
             />
             {section === "discoveries" ? <DiscoveryNews library={library} /> : null}
@@ -254,6 +254,7 @@ function SearchBox({ label, value, onChange }: { label: string; value: string; o
           color: palette.ink,
           paddingLeft: SPACE.lg,
           paddingRight: value ? 0 : SPACE.lg,
+          ...theme.face("text"),
           fontSize: theme.size(16),
         }}
       />

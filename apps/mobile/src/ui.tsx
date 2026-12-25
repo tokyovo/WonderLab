@@ -1,4 +1,4 @@
-import type { ComponentRef, ReactNode, Ref } from "react";
+import { memo, type ComponentRef, type ReactNode, type Ref } from "react";
 import {
   Pressable,
   ScrollView,
@@ -14,58 +14,55 @@ import { SvgXml } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
 import { ANIMAL_COPY, UI, fill } from "./copy.ts";
 import type { Animal } from "./family.ts";
-import { MIN_TOUCH, RADIUS, SPACE, type Palette } from "./theme.ts";
+import { Icon, StarRow, type IconName } from "./icon.tsx";
+import { MIN_TOUCH, PAGE_WIDTH, RADIUS, SPACE, type Face, type Palette } from "./theme.ts";
 
-type Tone = keyof Pick<Palette, "ink" | "muted" | "brand" | "ok" | "bad" | "onBrand" | "sunInk">;
+export type Tone = keyof Pick<Palette, "ink" | "muted" | "brand" | "accent" | "ok" | "bad" | "onBrand" | "sunInk">;
 
-export function Txt({
-  size = 16,
-  tone = "ink",
-  bold = false,
-  style,
-  children,
-  role,
-}: {
+type WordsProps = {
   size?: number;
   tone?: Tone;
-  bold?: boolean;
   style?: StyleProp<TextStyle>;
   children: ReactNode;
   role?: "header";
-}) {
+};
+
+function Words({ face, size = 16, tone = "ink", style, children, role }: WordsProps & { face: Face }) {
   const { theme } = useApp();
-  const fontSize = theme.size(size);
   return (
-    <Text
-      accessibilityRole={role}
-      style={[
-        {
-          color: theme.palette[tone],
-          fontSize,
-          lineHeight: Math.round(fontSize * 1.45),
-          fontWeight: bold ? "800" : "400",
-        },
-        style,
-      ]}
-    >
+    <Text accessibilityRole={role} style={[theme.type(face, size), { color: theme.palette[tone] }, style]}>
       {children}
     </Text>
   );
 }
 
+// Words to read.
+export function Txt({ bold = false, ...words }: WordsProps & { bold?: boolean }) {
+  return <Words face={bold ? "strong" : "text"} {...words} />;
+}
+
+// The name of a thing, such as a wonder on its card.
+export function Title({ size = 17, ...words }: WordsProps) {
+  return <Words face="title" size={size} {...words} />;
+}
+
+// The name of a screen, from 26 up, or of one of its parts.
 export function Heading({ children, size = 20, center = false }: { children: ReactNode; size?: number; center?: boolean }) {
   return (
-    <Txt size={size} bold role="header" style={{ textAlign: center ? "center" : "auto" }}>
+    <Words face={size < 26 ? "title" : "display"} size={size} role="header" style={{ textAlign: center ? "center" : "auto" }}>
       {children}
-    </Txt>
+    </Words>
   );
 }
 
 // RN widens AccessibilityRole with `| string`, so list the roles this button supports.
 type ButtonRole = "button" | "link" | "radio" | "tab" | "switch";
 
+// "primary" is filled, for the one thing a card asks for. "quiet" has no box.
+// The one main action of a screen is a BigButton.
 export function Button({
   label,
+  icon,
   onPress,
   variant = "secondary",
   active = false,
@@ -78,8 +75,9 @@ export function Button({
   testID,
 }: {
   label: string;
+  icon?: IconName;
   onPress: () => void;
-  variant?: "primary" | "secondary" | "pill";
+  variant?: "primary" | "secondary" | "pill" | "quiet";
   active?: boolean;
   role?: ButtonRole;
   accessibilityLabel?: string;
@@ -93,6 +91,7 @@ export function Button({
   const { palette } = theme;
   const fill = accent ?? palette.brand;
   const filled = variant === "primary" || active;
+  const quiet = variant === "quiet" && !filled;
   return (
     <Pressable
       testID={testID}
@@ -107,27 +106,21 @@ export function Button({
         checked: role === "radio" || role === "switch" ? active : undefined,
       }}
       style={({ pressed }) => [
+        theme.surface,
         styles.button,
+        // A thin line all around, or it would vanish on a white card.
+        theme.highContrast ? null : styles.outline,
         variant === "pill" ? styles.pill : null,
-        {
-          backgroundColor: filled ? fill : palette.card,
-          borderColor: filled ? fill : palette.line,
-          borderWidth: theme.highContrast ? 2 : 1,
-          opacity: disabled ? 0.5 : pressed ? 0.8 : 1,
-        },
+        quiet ? styles.quiet : null,
+        filled ? { backgroundColor: fill, borderColor: fill } : null,
+        { opacity: disabled ? 0.5 : pressed ? 0.8 : 1 },
         style,
       ]}
     >
-      <Text
-        style={{
-          color: filled ? palette.onBrand : palette.ink,
-          fontSize: theme.size(15),
-          fontWeight: "600",
-          textAlign: "center",
-        }}
-      >
+      {icon ? <Icon name={icon} size={theme.size(20)} tone={filled ? "onBrand" : "ink"} /> : null}
+      <Title size={16} tone={filled ? "onBrand" : "ink"} style={styles.label}>
         {label}
-      </Text>
+      </Title>
     </Pressable>
   );
 }
@@ -135,6 +128,7 @@ export function Button({
 // The chunky button for the one main action on a screen. It sinks when pressed.
 export function BigButton({
   label,
+  icon,
   onPress,
   disabled = false,
   role = "button",
@@ -143,6 +137,7 @@ export function BigButton({
   testID,
 }: {
   label: string;
+  icon?: IconName;
   onPress: () => void;
   disabled?: boolean;
   role?: "button" | "link";
@@ -170,7 +165,7 @@ export function BigButton({
         {
           backgroundColor: disabled ? off : palette.sun,
           borderColor: palette.sunInk,
-          borderBottomColor: theme.highContrast ? palette.sunInk : disabled ? off : "#D99A0B",
+          borderBottomColor: disabled && !theme.highContrast ? off : palette.sunEdge,
           borderWidth: theme.highContrast ? 2 : 0,
           borderBottomWidth: 5,
           transform: [{ translateY: pressed ? 3 : 0 }],
@@ -178,9 +173,45 @@ export function BigButton({
         style,
       ]}
     >
-      <Txt size={19} bold tone={disabled ? "ink" : "sunInk"} style={{ textAlign: "center" }}>
+      {icon ? <Icon name={icon} size={theme.size(24)} tone={disabled ? "ink" : "sunInk"} /> : null}
+      <Words face="display" size={21} tone={disabled ? "ink" : "sunInk"} style={styles.label}>
         {label}
-      </Txt>
+      </Words>
+    </Pressable>
+  );
+}
+
+// A control that is only an icon. It stands on pictures as well as on paper.
+export function RoundButton({
+  testID,
+  label,
+  icon,
+  filled = false,
+  role = "button",
+  disabled = false,
+  onPress,
+}: {
+  testID: string;
+  label: string;
+  icon: IconName;
+  // Shows that what it switches is on.
+  filled?: boolean;
+  role?: "button" | "link";
+  disabled?: boolean;
+  onPress: () => void;
+}) {
+  const { theme } = useApp();
+  return (
+    <Pressable
+      testID={testID}
+      accessibilityRole={role}
+      accessibilityLabel={label}
+      accessibilityState={{ disabled }}
+      disabled={disabled}
+      onPress={onPress}
+      style={({ pressed }) => [theme.surface, styles.round, { opacity: disabled ? 0.4 : pressed ? 0.7 : 1 }]}
+    >
+      <Icon name={icon} filled={filled} />
     </Pressable>
   );
 }
@@ -220,6 +251,7 @@ export function Avatar({ animal, size = 40 }: { animal: Animal; size?: number })
         width: size,
         height: size,
         borderRadius: size / 2,
+        flexShrink: 0,
         alignItems: "center",
         justifyContent: "center",
         backgroundColor: theme.palette.sun,
@@ -233,12 +265,8 @@ export function Avatar({ animal, size = 40 }: { animal: Animal; size?: number })
 export function Stars({ stars, size = 18 }: { stars: number; size?: number }) {
   const { locale, theme } = useApp();
   return (
-    <View accessible accessibilityLabel={fill(UI[locale].starsLabel, { n: stars })} style={{ flexDirection: "row", gap: 2 }}>
-      {[1, 2, 3].map((n) => (
-        <View key={n} style={{ opacity: n <= stars ? 1 : 0.28 }}>
-          <Emoji size={size < 30 ? theme.size(size) : size}>{n <= stars ? "⭐" : "☆"}</Emoji>
-        </View>
-      ))}
+    <View accessible accessibilityLabel={fill(UI[locale].starsLabel, { n: stars })}>
+      <StarRow stars={stars} size={size < 30 ? theme.size(size) : size} />
     </View>
   );
 }
@@ -301,14 +329,19 @@ function fillIllustration(svg: string): string {
     : svg.replace("<svg", '<svg preserveAspectRatio="xMidYMid slice"');
 }
 
+// A catalog drawing that fills the box around it.
+export const Art = memo(function Art({ svg }: { svg: string }) {
+  return (
+    <View style={styles.art} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" aria-hidden>
+      <SvgXml xml={fillIllustration(svg)} width="100%" height="100%" />
+    </View>
+  );
+});
+
 export function Illustration({ svg, aspect = 1.6 }: { svg: string; aspect?: number }) {
   return (
-    <View
-      style={[styles.illustration, { aspectRatio: aspect }]}
-      accessibilityElementsHidden
-      importantForAccessibility="no-hide-descendants"
-    >
-      <SvgXml xml={fillIllustration(svg)} width="100%" height="100%" />
+    <View style={[styles.illustration, { aspectRatio: aspect }]}>
+      <Art svg={svg} />
     </View>
   );
 }
@@ -324,18 +357,7 @@ export function Card({
 }) {
   const { theme } = useApp();
   return (
-    <View
-      testID={testID}
-      style={[
-        styles.card,
-        {
-          backgroundColor: theme.palette.card,
-          borderColor: theme.palette.line,
-          borderWidth: theme.highContrast ? 2 : 1,
-        },
-        style,
-      ]}
-    >
+    <View testID={testID} style={[theme.surface, styles.card, style]}>
       {children}
     </View>
   );
@@ -379,26 +401,34 @@ export function Screen({
 }
 
 export const styles = StyleSheet.create({
-  screen: { padding: SPACE.lg, gap: SPACE.lg, paddingBottom: SPACE.xl * 2 },
+  screen: { width: "100%", maxWidth: PAGE_WIDTH, alignSelf: "center", padding: SPACE.lg, gap: SPACE.lg, paddingBottom: SPACE.xl * 2 },
   row: { flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm },
   button: {
+    flexDirection: "row",
+    gap: SPACE.sm,
     minHeight: MIN_TOUCH,
     minWidth: MIN_TOUCH,
     paddingHorizontal: SPACE.lg,
-    paddingVertical: SPACE.sm,
+    paddingVertical: SPACE.xs,
     borderRadius: RADIUS.sm,
     alignItems: "center",
     justifyContent: "center",
   },
+  outline: { borderWidth: 1, borderBottomWidth: 2 },
+  label: { flexShrink: 1, textAlign: "center" },
   pill: { borderRadius: RADIUS.pill },
+  quiet: { backgroundColor: "transparent", borderColor: "transparent", paddingHorizontal: SPACE.xs },
+  round: { width: MIN_TOUCH, height: MIN_TOUCH, borderRadius: MIN_TOUCH / 2, alignItems: "center", justifyContent: "center" },
+  art: { width: "100%", height: "100%" },
   illustration: { width: "100%", borderRadius: RADIUS.md, overflow: "hidden" },
-  card: { borderRadius: RADIUS.md, padding: SPACE.lg, gap: SPACE.md },
+  card: { padding: SPACE.lg, gap: SPACE.md },
   big: {
+    flexDirection: "row",
+    gap: SPACE.sm,
     minHeight: 60,
     borderRadius: RADIUS.md,
-    borderBottomWidth: 5,
     paddingHorizontal: SPACE.lg,
-    paddingVertical: SPACE.sm,
+    paddingVertical: SPACE.xs,
     alignItems: "center",
     justifyContent: "center",
   },

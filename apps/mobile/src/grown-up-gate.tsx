@@ -75,6 +75,7 @@ export function GrownUpCheck({ onPass }: { onPass: () => void }) {
           borderColor: palette.brand,
           color: palette.ink,
           backgroundColor: palette.card,
+          ...theme.face("text"),
           fontSize: theme.size(20),
           textAlign: "center",
           paddingHorizontal: SPACE.md,

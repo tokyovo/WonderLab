@@ -4,8 +4,8 @@ import { Pressable, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
 import { canOpen, starsWon } from "./progress.ts";
-import { RADIUS, SPACE, type World } from "./theme.ts";
-import { Emoji, PlusBadge, Stars, Txt } from "./ui.tsx";
+import { SPACE, type World } from "./theme.ts";
+import { Emoji, PlusBadge, Stars, Title, Txt } from "./ui.tsx";
 
 // Opening takes a moment, and small children tap twice.
 const DOUBLE_TAP_MS = 700;
@@ -65,22 +65,17 @@ export function WonderCard({ wonder, testID }: { wonder: Wonder; testID?: string
       accessibilityLabel={[wonder.title[locale], wonder.hook[locale], ...marks].join(". ")}
       onPress={() => openPlay(wonder.slug)}
       style={({ pressed }) => ({
+        ...theme.surface,
         flexDirection: "row",
         alignItems: "center",
         gap: SPACE.md,
         padding: SPACE.md,
-        borderRadius: RADIUS.md,
-        borderWidth: theme.highContrast ? 2 : 1,
-        borderColor: theme.palette.line,
-        backgroundColor: theme.palette.card,
         transform: [{ scale: pressed ? 0.98 : 1 }],
       })}
     >
       <WonderIcon icon={wonder.icon} world={world} />
       <View style={{ flex: 1, gap: 2 }}>
-        <Txt size={18} bold>
-          {wonder.title[locale]}
-        </Txt>
+        <Title size={18}>{wonder.title[locale]}</Title>
         <Txt size={15} tone="muted">
           {wonder.hook[locale]}
         </Txt>
