@@ -1,0 +1,179 @@
+{
+  "slug": "how-anglerfish-make-light",
+  "category": "nature",
+  "color": "night",
+  "icon": "🎣",
+  "title": {
+    "en": "How Anglerfish Make Light",
+    "vi": "Cá cần câu phát sáng thế nào"
+  },
+  "hook": {
+    "en": "In the dark deep sea, a fish holds out a lamp. But the light is not its own.",
+    "vi": "Dưới đáy biển tối om, có con cá mang chiếc đèn. Nhưng ánh sáng đó không phải của nó."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An old drawing of a female deep-sea anglerfish with a huge toothy mouth and a thin rod on her head",
+      "vi": "Bức vẽ xưa về một con cá cần câu biển sâu cái, miệng rộng đầy răng, trên đầu có chiếc cần mảnh"
+    },
+    "credit": "G. H. Ford",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MelanocetusJohnsoniiFord.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A deep-sea anglerfish has a glowing lamp on its head. What makes the light?",
+      "vi": "Cá cần câu biển sâu có chiếc đèn phát sáng trên đầu. Thứ gì tạo ra ánh sáng?"
+    },
+    "choices": [
+      {
+        "en": "Sunlight it saved up by day",
+        "vi": "Ánh nắng nó để dành từ ban ngày"
+      },
+      {
+        "en": "Tiny living bacteria inside the lamp",
+        "vi": "Những vi khuẩn tí hon sống trong đèn"
+      },
+      {
+        "en": "Little sparks from its teeth",
+        "vi": "Tia lửa nhỏ từ hàm răng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The lamp is full of glowing bacteria. The fish gives them a home, and they give the fish a light.",
+      "vi": "Chiếc đèn chứa đầy vi khuẩn phát sáng. Cá cho chúng chỗ ở, còn chúng cho cá ánh sáng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Deep in the sea, it is always night. A female deep-sea anglerfish floats in the dark. A thin rod grows from her head, and at the tip is a glowing lamp.\n\nShe does not make the light herself. Tiny living things called bacteria live inside the lamp, and they glow.\n\nSmall animals may think the light is food. They swim closer and closer. Then her big mouth opens. Gulp!\n\nThe males have no lamp. They are tiny, and they look for a female by her smell.",
+      "explorer": "The rod on an anglerfish's head is a fin ray, one of the thin bones that hold up a fish's fins. Over a very long time it moved to the front and turned into a fishing rod. The fish can wave the glowing tip in front of its mouth.\n\nThe glow comes from bacteria packed into the tip. Living things that make their own light are called bioluminescent.\n\nWhere do the bacteria come from? Scientists compared the bacteria in seven kinds of anglerfish. If mothers passed them to their babies, each kind of fish should have its own special bacteria. Instead, six of the seven shared the same one. So young fish probably pick them up from the sea when their lamp has grown.\n\nOnly females carry the lamp. In some kinds, a male is so small that he bites onto a female and stays there for good. Their bodies grow together, and she feeds him through her blood.",
+      "adult": "An anglerfish of the deep sea hunts by waiting. Food is scarce and swimming costs energy, so the female drifts with her mouth ready and a light hanging in front of it. The light sits at the end of a changed fin ray and is made by bacteria living in a small bulb.\n\nIt is an odd partnership. The bacteria have only about half as much DNA as their free-living relatives, which usually happens to microbes that never leave their host. Yet a study led by Cornell University in 2019 found their DNA drifting in open water. The same species of bacteria turned up in six of seven kinds of fish studied, caught far apart. It seems that each young fish must find its bacteria in the sea, not get them from its mother. The bulb has a small opening, and scientists wonder if older fish release bacteria that way.\n\nThe love life of some species is stranger still. Males are dwarfs with large nostrils that help them follow a female's scent. In the most extreme kind, she can be more than 60 times as long as he is. He bites on, their skin and blood vessels join, and he lives as part of her body, supplying sperm.\n\nIn 2020, researchers explained how her body puts up with this. Species with lasting attachment have lost key parts of the immune system that would normally reject another animal's tissue.",
+      "deep_dive": "Deep-sea anglerfish, the group called Ceratioidei, live mostly in water where sunlight does not reach. The lure of the female has two parts: the illicium, a rod formed from the first ray of the back fin, and the esca, the bulb at its tip. Muscles at the base let her raise, lower and wave it.\n\nThe bulb holds bacteria related to the glowing Vibrio group. Two species are known from these fish. One has been found in only one kind of anglerfish. The other, Enterovibrio escacola, lives in several quite different families. When scientists compared family trees, those of fish and bacteria did not match, as they should if mothers had handed bacteria down for millions of years. Bacteria collected almost 20 years apart were about 99 percent identical.\n\nThat leaves a puzzle. These bacteria have shrunken genomes, about half the size of those of their free-living relatives, which normally points to a life spent entirely inside a host. But they have kept the genes needed for swimming, and their DNA turns up in sea water. Perhaps fish release them through a pore in the bulb and they survive on stored food until another fish takes them in. Nobody has shown this step by step.\n\nThen there is the matter of the males. In some species a male holds on for a while and leaves again. In others he fuses with the female for life, sharing her blood. In people, joining tissue from two bodies sets off strong rejection. A study in Science in 2020 found that anglerfish with permanent attachment largely lack the MHC genes, which label cells as \"self\" or \"not self\", and that their killer T cells work poorly or not at all. Some have lost antibodies too. Such a fish ought to fall ill easily, yet they live on. How they fight infection without those tools is an open question that interests doctors as well.\n\nLiving anglerfish are rarely seen, so much of what we know comes from preserved specimens and short videos made by deep-diving robots."
+    },
+    "vi": {
+      "kids": "Dưới biển sâu, lúc nào cũng là ban đêm. Một con cá cần câu cái trôi lơ lửng trong bóng tối. Trên đầu nó mọc ra một cái cần mảnh, đầu cần có chiếc đèn phát sáng.\n\nNó không tự làm ra ánh sáng. Bên trong đèn có những sinh vật tí hon gọi là vi khuẩn, và chính chúng phát sáng.\n\nCác con vật nhỏ có thể tưởng ánh sáng là thức ăn. Chúng bơi lại gần, gần nữa. Thế rồi cái miệng to há ra. Ngoạm!\n\nCá đực thì không có đèn. Chúng bé xíu và tìm cá cái nhờ mùi.",
+      "explorer": "Cái cần trên đầu cá cần câu vốn là một tia vây, tức là một trong những que xương mảnh nâng đỡ vây cá. Qua thời gian rất dài, nó dời lên phía trước và biến thành cần câu. Con cá có thể vẫy đầu cần phát sáng ngay trước miệng mình.\n\nÁnh sáng đến từ vi khuẩn sống dày đặc trong đầu cần. Sinh vật tự tạo ra ánh sáng như vậy gọi là sinh vật phát quang.\n\nVi khuẩn từ đâu mà có? Các nhà khoa học đã so sánh vi khuẩn ở bảy loài cá cần câu. Nếu cá mẹ truyền vi khuẩn cho con thì mỗi loài cá phải có loại vi khuẩn riêng. Thế nhưng sáu trong bảy loài lại có chung một loại. Vậy có lẽ cá con nhận vi khuẩn từ nước biển khi chiếc đèn đã mọc xong.\n\nChỉ cá cái mới mang đèn. Ở một số loài, cá đực nhỏ đến mức nó cắn vào mình cá cái rồi ở luôn đó. Cơ thể hai con dính liền nhau, và cá cái nuôi cá đực bằng máu của mình.",
+      "adult": "Cá cần câu biển sâu săn mồi bằng cách chờ đợi. Thức ăn hiếm mà bơi thì tốn sức, nên cá cái cứ trôi lơ lửng, miệng sẵn sàng, trước miệng treo một đốm sáng. Đốm sáng nằm ở đầu một tia vây đã biến đổi, do vi khuẩn sống trong một cái bầu nhỏ tạo ra.\n\nĐây là một mối quan hệ kỳ lạ. Lượng DNA của những vi khuẩn này chỉ bằng khoảng một nửa so với họ hàng sống tự do, điều thường xảy ra với những vi khuẩn không bao giờ rời vật chủ. Vậy mà năm 2019, một nghiên cứu do Đại học Cornell, Mỹ, dẫn đầu lại tìm thấy DNA của chúng trôi trong nước biển. Cùng một loài vi khuẩn có mặt ở sáu trong bảy loài cá được nghiên cứu, dù cá được bắt ở những nơi rất xa nhau. Có vẻ mỗi con cá non phải tự nhận vi khuẩn từ biển chứ không được mẹ truyền cho. Cái bầu có một lỗ nhỏ, và các nhà khoa học tự hỏi liệu cá trưởng thành có thả vi khuẩn ra qua đó không.\n\nChuyện kết đôi của một số loài còn lạ hơn. Cá đực là những chú lùn có lỗ mũi lớn để lần theo mùi của cá cái. Ở loài chênh lệch nhất, cá cái có thể dài gấp hơn 60 lần cá đực. Cá đực cắn vào cá cái, da và mạch máu của hai con nối liền, và nó sống như một phần cơ thể của cá cái, cung cấp tinh trùng.\n\nNăm 2020, các nhà nghiên cứu giải thích được vì sao cơ thể cá cái chịu được chuyện này. Những loài gắn liền suốt đời đã mất nhiều phần quan trọng của hệ miễn dịch, thứ bình thường sẽ đào thải mô của con vật khác.",
+      "deep_dive": "Cá cần câu biển sâu, thuộc nhóm Ceratioidei, chủ yếu sống ở vùng nước mà ánh sáng mặt trời không chiếu tới. Bộ phận nhử mồi của cá cái gồm hai phần: cần (illicium), hình thành từ tia đầu tiên của vây lưng, và bầu sáng (esca) ở đầu cần. Các cơ ở gốc giúp nó nâng lên, hạ xuống và vẫy qua vẫy lại.\n\nTrong bầu là những vi khuẩn có họ với nhóm Vibrio phát sáng. Người ta biết hai loài vi khuẩn sống ở cá cần câu. Một loài mới chỉ thấy ở đúng một loài cá. Loài kia, Enterovibrio escacola, sống ở nhiều họ cá khá khác nhau. Khi các nhà khoa học so sánh cây phát sinh, cây của cá và cây của vi khuẩn không khớp nhau, trong khi đáng ra phải khớp nếu cá mẹ đã truyền vi khuẩn cho con suốt hàng triệu năm. Vi khuẩn thu được cách nhau gần 20 năm vẫn giống nhau khoảng 99 phần trăm.\n\nĐiều đó để lại một câu đố. Bộ gen của các vi khuẩn này đã co lại, chỉ còn khoảng một nửa so với họ hàng sống tự do, dấu hiệu thường thấy ở những vi khuẩn cả đời sống trong vật chủ. Nhưng chúng vẫn giữ những gen cần cho việc bơi, và DNA của chúng có trong nước biển. Có thể cá thả vi khuẩn ra qua lỗ nhỏ trên bầu, rồi chúng sống nhờ chất dự trữ cho đến khi gặp con cá khác. Chưa ai chứng minh được từng bước của quá trình này.\n\nRồi đến chuyện cá đực. Ở một số loài, cá đực chỉ bám một thời gian rồi rời đi. Ở những loài khác, nó dính liền với cá cái suốt đời và dùng chung máu. Ở người, ghép mô của hai cơ thể với nhau sẽ gây phản ứng đào thải mạnh. Một nghiên cứu trên tạp chí Science năm 2020 cho thấy những loài cá cần câu gắn liền vĩnh viễn hầu như không còn gen MHC, tức các gen giúp đánh dấu tế bào là \"của mình\" hay \"không phải của mình\", và tế bào T sát thủ của chúng hoạt động rất kém hoặc không hoạt động. Một số loài còn mất cả kháng thể. Đáng ra cá như vậy phải rất dễ mắc bệnh, thế mà chúng vẫn sống. Chúng chống nhiễm trùng bằng cách nào khi thiếu những công cụ đó là câu hỏi còn bỏ ngỏ, và cả bác sĩ cũng quan tâm.\n\nNgười ta hiếm khi gặp cá cần câu còn sống, nên phần lớn hiểu biết đến từ mẫu vật ngâm trong bảo tàng và những đoạn phim ngắn do robot lặn sâu quay được."
+    }
+  },
+  "didYouKnow": {
+    "en": "In one kind of anglerfish, a female can be more than 60 times as long as a male!",
+    "vi": "Ở một loài cá cần câu, con cái có thể dài gấp hơn 60 lần con đực!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Living things so small that you need a microscope to see them.",
+        "vi": "Sinh vật nhỏ đến mức phải dùng kính hiển vi mới thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "lure",
+        "vi": "mồi nhử"
+      },
+      "meaning": {
+        "en": "Something that tricks an animal into coming closer.",
+        "vi": "Thứ dùng để dụ con vật lại gần."
+      }
+    },
+    {
+      "term": {
+        "en": "bioluminescence",
+        "vi": "phát quang sinh học"
+      },
+      "meaning": {
+        "en": "Light made by a living thing.",
+        "vi": "Ánh sáng do sinh vật sống tạo ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does a male anglerfish look for a female?",
+        "vi": "Cá cần câu đực tìm cá cái bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "He sings to her",
+          "vi": "Nó hát gọi cá cái"
+        },
+        {
+          "en": "He shines his own lamp",
+          "vi": "Nó bật chiếc đèn của mình"
+        },
+        {
+          "en": "He follows her smell",
+          "vi": "Nó lần theo mùi của cá cái"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The male has no lamp. Many males have big nostrils that help them find a female in the dark.",
+        "vi": "Cá đực không có đèn. Nhiều con có lỗ mũi lớn giúp nó tìm cá cái trong bóng tối."
+      }
+    },
+    {
+      "question": {
+        "en": "Why may small animals swim toward the glowing lamp?",
+        "vi": "Vì sao các con vật nhỏ có thể bơi về phía chiếc đèn?"
+      },
+      "choices": [
+        {
+          "en": "They may think it is food",
+          "vi": "Chúng có thể tưởng đó là thức ăn"
+        },
+        {
+          "en": "They want to get warm",
+          "vi": "Chúng muốn sưởi ấm"
+        },
+        {
+          "en": "They are lost and looking for the moon",
+          "vi": "Chúng bị lạc và đang tìm Mặt Trăng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "In dark water, a small light can look like something to eat. That is how the lamp works as bait.",
+        "vi": "Trong làn nước tối, một đốm sáng nhỏ có thể trông giống thứ ăn được. Chiếc đèn trở thành mồi nhử nhờ vậy."
+      }
+    }
+  ],
+  "related": [
+    "glowing-oceans",
+    "why-fireflies-glow",
+    "the-deepest-place-on-earth",
+    "how-clownfish-live-with-anemones"
+  ],
+  "sources": [
+    {
+      "title": "Cornell University: Study illuminates link between anglerfish, bacteria",
+      "url": "https://news.cornell.edu/node/313941"
+    },
+    {
+      "title": "eLife (2019): Deep-sea anglerfishes share a luminous symbiont acquired from the environment",
+      "url": "https://elifesciences.org/articles/47606"
+    },
+    {
+      "title": "University of Washington: How anglerfish males fuse with females",
+      "url": "https://www.washington.edu/news/?p=69716"
+    },
+    {
+      "title": "University of Texas Marine Science Institute: A Never-Ending Love Bite",
+      "url": "https://utmsi.utexas.edu/science-and-the-sea/print-article/a-never-ending-love-bite/"
+    },
+    {
+      "title": "Wikipedia: Anglerfish",
+      "url": "https://en.wikipedia.org/wiki/Anglerfish"
+    }
+  ]
+}
