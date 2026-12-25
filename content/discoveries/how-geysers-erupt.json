@@ -1,0 +1,186 @@
+{
+  "slug": "how-geysers-erupt",
+  "category": "nature",
+  "color": "berry",
+  "icon": "⛲",
+  "title": {
+    "en": "How Geysers Erupt",
+    "vi": "Vì sao mạch nước nóng phun trào?"
+  },
+  "hook": {
+    "en": "A geyser sleeps, gurgles, then shoots hot water high into the air. Then it does it again.",
+    "vi": "Nó nằm im, sôi ùng ục, rồi phóng nước nóng vọt lên trời. Lát sau lại phun nữa."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Castle Geyser in Yellowstone shooting a tall white column of water and steam from a gray rocky cone under a blue sky",
+      "vi": "Mạch Castle Geyser ở Yellowstone phun cột nước và hơi trắng cao vút từ một gò đá xám dưới bầu trời xanh"
+    },
+    "credit": "A. Falgoust, National Park Service",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Geyser_eruption_(53518340802).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Old Faithful is a famous geyser in America. What grew on top of it about 700 years ago?",
+      "vi": "Old Faithful là mạch nước phun nổi tiếng ở Mỹ. Khoảng 700 năm trước, thứ gì đã mọc trên nó?"
+    },
+    "choices": [
+      {
+        "en": "Trees",
+        "vi": "Cây gỗ"
+      },
+      {
+        "en": "Coral",
+        "vi": "San hô"
+      },
+      {
+        "en": "Rice",
+        "vi": "Lúa"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "A long drought seems to have shut it off for decades, so trees could move in.",
+      "vi": "Một đợt hạn hán dài dường như đã làm nó ngừng phun hàng chục năm, nên cây mọc được."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Whoosh! Hot water jumps out of the ground, higher than a house. It is a geyser!\n\nDeep down, the rock is very hot. Water trickles in and heats up. But the way out is narrow, and cold water sits on top like a lid. So the hot water can't get away. It gets hotter and hotter.\n\nThen some water spills out. The lid is lighter now! The hot water turns to steam and blasts everything up.\n\nThen the geyser fills up again and waits. Never go near one, because the water can burn you.",
+      "explorer": "A geyser is a hot spring that erupts. Fewer than 1,000 are known on Earth, and about half are in Yellowstone National Park in the United States. They are rare because they need three things in the same place: heat from young volcanic rock, plenty of water, and the right cracks underground.\n\nWater seeps down and meets hot rock. In an ordinary hot spring, the heated water rises and cools at the top. In a geyser, a narrow passage gets in the way. The water above presses on the water below, a bit like the lid of a pressure cooker. Squeezed like that, water can get hotter than its usual boiling point and still stay liquid.\n\nAt last some bubbles push a little water out. The pressure drops, and the superhot water flashes into steam. Up it goes! When the geyser runs out of heat or water, it stops and begins to refill.",
+      "adult": "Every geyser is a story about pressure. At sea level, water boils at 100 degrees Celsius. High in the mountains it takes less, only 86 degrees at one geyser field in Chile. Deeper down, the weight of the water above raises that limit. So water at the bottom of a geyser can be far hotter than boiling and still lie quiet.\n\nThe balance doesn't last. Heat keeps arriving from below, and bubbles of steam start to rise. They push some water out of the vent. Now there is less weight on the rest, and water that was only just liquid suddenly boils. Steam takes up vastly more room, so it throws the whole column into the air. As the pressure falls, deeper water boils too, and the eruption feeds itself until heat or water runs short.\n\nThe plumbing decides the style. A big, deep reservoir makes long eruptions and a steady rhythm. Geysers that open into a wide pool are easily upset, even by wind. Neighbors can disturb each other as well. Old Faithful keeps good time partly because it stands apart from the rest.\n\nGeysers build part of their own home. Hot water dissolves silica from the rock and leaves it at the surface as a pale crust.\n\nThey are also fragile. In New Zealand and Nevada, many geysers fell silent after people began to take heat from the ground to make energy.",
+      "deep_dive": "The basic recipe is old. In 1846 the chemist Robert Bunsen measured temperature and pressure inside the Great Geysir in Iceland, and he saw that boiling starts near the top and spreads down. The plumbing below is still being worked out.\n\nOne idea, first published in 1811, has come back to life: the bubble trap. Suppose the channel has a loop or a chamber off to the side. Steam collects under its roof and escapes a little at a time. Each burp of steam warms the water column above, until the whole column stands just short of boiling. Then a small push is enough. Michael Manga and his team at Berkeley found signs of such traps in Chile and Yellowstone, and they built a glass geyser with a loop that erupts too. Manga thinks most geysers have a trap like this, though only a few have been looked into with cameras.\n\nWhat sets the clock from outside is debated too. Earthquakes, even distant ones, can change the time between eruptions. But studies of other outside influences often contradict each other, sometimes for the same geyser.\n\nWater supply clearly matters. Scientists dated ancient wood preserved in the mound of Old Faithful. Trees can't live on an active geyser, yet these had grown there between about 1233 and 1362. The likely reason is a chain of severe droughts that starved the geyser of water for decades. Its rhythm has slowed in modern dry spells as well. If droughts get worse in a warmer climate, the most famous geyser in the world may erupt less often, or even stop.\n\nSeen this way, geysers are short-lived. Most of today's big fields took shape after the last ice age, less than 14,000 years ago. Minerals slowly clog their channels, and an earthquake can open them again or shut them down.\n\nOther worlds have jets as well. Saturn's moon Enceladus sprays water vapor and ice into space, but its engine is not the same as Yellowstone's."
+    },
+    "vi": {
+      "kids": "Phụt! Nước nóng vọt lên từ lòng đất, cao hơn cả ngôi nhà. Đó là mạch nước phun!\n\nDưới sâu, đá rất nóng. Nước rỉ xuống rồi nóng dần lên. Nhưng lối ra thì hẹp, lại có nước nguội nằm bên trên như cái nắp đậy. Thế là nước nóng không thoát được. Nó cứ nóng hơn, nóng hơn nữa.\n\nRồi một ít nước trào ra ngoài. Cái nắp nhẹ đi rồi! Nước nóng biến thành hơi và thổi tung tất cả lên cao.\n\nPhun xong, bên trong trống rỗng. Nước lại chảy vào đầy dần và chờ lần sau. Đừng bao giờ lại gần nhé, vì nước có thể làm em bị bỏng.",
+      "explorer": "Mạch nước phun là một suối nước nóng biết phun trào. Cả Trái Đất có chưa tới 1.000 mạch như vậy, và khoảng một nửa nằm ở Vườn quốc gia Yellowstone, nước Mỹ. Chúng hiếm vì cần ba thứ ở cùng một nơi: hơi nóng từ vùng núi lửa trẻ, thật nhiều nước, và những khe nứt phù hợp dưới lòng đất.\n\nNước ngấm xuống và gặp đá nóng. Ở suối nước nóng bình thường, nước nóng dâng lên rồi nguội đi trên mặt. Ở mạch nước phun, có một lối đi hẹp cản đường. Nước bên trên đè lên nước bên dưới, hơi giống nắp nồi áp suất. Bị ép như thế, nước có thể nóng hơn cả nhiệt độ sôi thông thường mà vẫn ở thể lỏng.\n\nCuối cùng, vài bong bóng đẩy một ít nước ra ngoài. Áp suất giảm, và phần nước cực nóng hóa hơi trong chớp mắt. Thế là nó phun! Khi hết nhiệt hoặc hết nước, nó dừng lại và bắt đầu đầy lên lần nữa.",
+      "adult": "Mỗi mạch nước phun là một câu chuyện về áp suất. Ở ngang mực nước biển, nước sôi ở 100 độ C. Trên núi cao thì thấp hơn, như ở một vùng mạch nước phun tại Chile chỉ cần 86 độ. Càng xuống sâu, sức nặng của cột nước bên trên càng nâng giới hạn ấy lên. Vì vậy, nước ở đáy có thể nóng hơn nhiệt độ sôi rất nhiều mà vẫn nằm im.\n\nThế cân bằng ấy không kéo dài. Nhiệt từ dưới cứ tiếp tục truyền lên, và bọt hơi bắt đầu nổi. Chúng đẩy một phần nước ra khỏi miệng. Phần còn lại bớt bị đè, nên chỗ nước vừa đủ ở thể lỏng bỗng sôi bùng lên. Hơi nước chiếm nhiều chỗ hơn gấp bội, nên nó hất cả cột nước lên không trung. Áp suất càng giảm, nước ở sâu hơn càng sôi theo, và vụ phun tự tiếp sức cho mình đến khi cạn nhiệt hoặc cạn nước.\n\nHệ thống khe rãnh bên dưới quyết định kiểu phun. Bể chứa lớn và sâu cho những đợt phun dài, nhịp đều. Những mạch mở ra thành hồ rộng thì dễ bị xáo trộn, đến gió cũng ảnh hưởng. Các mạch gần nhau còn làm phiền lẫn nhau. Old Faithful giữ nhịp tốt một phần nhờ đứng tách riêng.\n\nMạch nước phun còn tự xây một phần ngôi nhà của mình. Nước nóng hòa tan silica trong đá rồi để lại trên mặt đất thành lớp vỏ màu nhạt.\n\nChúng cũng rất mong manh. Ở New Zealand và bang Nevada của Mỹ, nhiều mạch đã im tiếng sau khi con người lấy nhiệt từ lòng đất để làm năng lượng.",
+      "deep_dive": "Công thức cơ bản đã có từ lâu. Năm 1846, nhà hóa học Robert Bunsen đo nhiệt độ và áp suất bên trong mạch Geysir lớn ở Iceland, và nhận ra rằng nước bắt đầu sôi ở gần mặt rồi lan dần xuống dưới. Còn hệ thống ngầm bên dưới thì đến nay vẫn đang được tìm hiểu.\n\nCó một ý tưởng công bố lần đầu năm 1811 nay sống lại: chiếc bẫy bọt hơi. Giả sử đường dẫn có một khúc uốn, hoặc một khoang lệch sang bên. Hơi nước tích lại dưới vòm khoang và thoát ra từng chút một. Mỗi lần \"ợ\" hơi như thế làm ấm cột nước bên trên, cho đến khi cả cột chỉ còn thiếu chút nữa là sôi. Khi ấy, một cú hích nhỏ là đủ. Michael Manga và nhóm của ông ở Đại học Berkeley đã tìm thấy dấu hiệu của những chiếc bẫy này ở Chile và Yellowstone, rồi dựng một mạch nước phun bằng thủy tinh có khúc uốn, và nó cũng phun. Manga cho rằng phần lớn mạch nước phun có chiếc bẫy như thế, dù mới chỉ vài mạch được thả máy quay xuống xem.\n\nĐiều gì từ bên ngoài chỉnh \"đồng hồ\" của chúng cũng còn gây tranh luận. Động đất, kể cả ở xa, có thể làm thay đổi khoảng cách giữa các lần phun. Nhưng nghiên cứu về những tác động khác từ bên ngoài thì thường cho kết quả trái ngược nhau, có khi ngay với cùng một mạch.\n\nNguồn nước thì rõ ràng là quan trọng. Các nhà khoa học đã xác định tuổi của gỗ cổ còn lưu lại trong gò Old Faithful. Cây không thể sống trên một mạch đang phun, vậy mà những cây này từng mọc ở đó, trong khoảng từ năm 1233 đến 1362. Nguyên nhân có lẽ là một chuỗi hạn hán khắc nghiệt khiến nó thiếu nước hàng chục năm. Trong những đợt khô hạn thời nay, nhịp phun của nó cũng chậm lại. Nếu khí hậu ấm lên làm hạn hán nặng hơn, mạch nước phun nổi tiếng nhất thế giới có thể sẽ phun thưa đi, thậm chí ngừng hẳn.\n\nNhìn như thế, mạch nước phun không sống lâu. Phần lớn những khu vực lớn ngày nay thành hình sau kỷ băng hà cuối cùng, chưa tới 14.000 năm trước. Khoáng chất làm đường dẫn tắc dần, còn một trận động đất có thể khơi thông hoặc bịt kín nó.\n\nNhững thế giới khác cũng có tia phun. Enceladus, mặt trăng của Sao Thổ, phun hơi nước và băng vào không gian, nhưng cỗ máy của nó không giống ở Yellowstone."
+    }
+  },
+  "didYouKnow": {
+    "en": "The word geyser comes from Geysir, a hot spring in Iceland that shoots up water from time to time.",
+    "vi": "Tên tiếng Anh của mạch nước phun, geyser, lấy từ Geysir, một suối nước nóng ở Iceland thỉnh thoảng lại phun lên."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "geyser",
+        "vi": "mạch nước phun"
+      },
+      "meaning": {
+        "en": "A hot spring that shoots water into the air.",
+        "vi": "Suối nước nóng phun nước lên không trung."
+      }
+    },
+    {
+      "term": {
+        "en": "steam",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water that has turned into gas.",
+        "vi": "Nước đã biến thành thể khí."
+      }
+    },
+    {
+      "term": {
+        "en": "pressure",
+        "vi": "áp suất"
+      },
+      "meaning": {
+        "en": "How hard something pushes on something else.",
+        "vi": "Sức ép của vật này lên vật khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What sits on top of the hot water like a lid?",
+        "vi": "Thứ gì nằm trên nước nóng như cái nắp đậy?"
+      },
+      "choices": [
+        {
+          "en": "A big stone",
+          "vi": "Một hòn đá to"
+        },
+        {
+          "en": "Colder water",
+          "vi": "Nước nguội hơn"
+        },
+        {
+          "en": "Ice",
+          "vi": "Băng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Its weight keeps the hot water below from turning to steam.",
+        "vi": "Sức nặng của nó giữ cho nước nóng bên dưới chưa hóa hơi được."
+      }
+    },
+    {
+      "question": {
+        "en": "What does a geyser do after it erupts?",
+        "vi": "Phun xong, mạch nước phun làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It turns into a volcano",
+          "vi": "Nó biến thành núi lửa"
+        },
+        {
+          "en": "It freezes",
+          "vi": "Nó đóng băng"
+        },
+        {
+          "en": "It fills up again",
+          "vi": "Nó đầy nước trở lại"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Water trickles back in and heats up for the next blast.",
+        "vi": "Nước lại rỉ vào và nóng dần lên cho lần phun sau."
+      }
+    }
+  ],
+  "related": [
+    "how-volcanoes-erupt",
+    "the-giants-causeway-columns",
+    "how-islands-are-born"
+  ],
+  "sources": [
+    {
+      "title": "U.S. Geological Survey: How do geysers work?",
+      "url": "https://www.usgs.gov/observatories/yvo/news/how-do-geysers-work-knowledge-gained-two-centuries-scientific-research-and"
+    },
+    {
+      "title": "U.S. Geological Survey: The complex dynamics of geyser eruptions",
+      "url": "https://www.usgs.gov/news/complex-dynamics-geyser-eruptions"
+    },
+    {
+      "title": "U.S. Geological Survey: Old Faithful shut down by a severe 13th century drought",
+      "url": "https://www.usgs.gov/publications/yellowstones-old-faithful-geyser-shut-down-severe-13th-century-drought"
+    },
+    {
+      "title": "University of California, Berkeley: Why do geysers erupt? Loops in their plumbing",
+      "url": "https://news.berkeley.edu/2015/02/24/geysers-have-loops-in-their-plumbing/"
+    },
+    {
+      "title": "Eos: Megadrought caused Old Faithful to run dry",
+      "url": "https://eos.org/research-spotlights/megadrought-caused-yellowstones-old-faithful-to-run-dry"
+    },
+    {
+      "title": "Eos: Steamy bubbles may control Old Faithful's clock",
+      "url": "https://eos.org/articles/steamy-bubbles-may-control-old-faithfuls-clock"
+    },
+    {
+      "title": "Wikipedia: Geyser",
+      "url": "https://en.wikipedia.org/wiki/Geyser"
+    }
+  ]
+}
