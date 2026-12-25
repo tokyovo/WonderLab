@@ -33,14 +33,14 @@
         "vi": "Người đó vừa nghe chuyện cười hay"
       },
       {
-        "en": "Not much. They may not like it at all",
-        "vi": "Chẳng nhiều. Có thể họ không thích chút nào"
+        "en": "Not very much",
+        "vi": "Chẳng được bao nhiêu"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "Tickling can force a laugh out of you. So always stop when someone says stop.",
-      "vi": "Cù có thể khiến người ta bật cười dù không muốn. Vì thế, khi ai đó nói dừng lại, hãy dừng ngay."
+      "en": "Tickling can force a laugh out of you, even if you do not like it at all. So always stop when someone says stop.",
+      "vi": "Cù có thể khiến người ta bật cười dù chẳng thích chút nào. Vì thế, khi ai đó nói dừng lại, hãy dừng ngay."
     }
   },
   "body": {
@@ -130,18 +130,18 @@
           "vi": "Chúng ngủ thiếp đi"
         },
         {
-          "en": "They chirp too high for us to hear",
-          "vi": "Chúng kêu chíp chíp quá cao, ta không nghe được"
+          "en": "They make high chirps",
+          "vi": "Chúng kêu chíp chíp"
         },
         {
-          "en": "They turn blue",
+          "en": "They turn bright blue",
           "vi": "Chúng đổi sang màu xanh"
         }
       ],
       "correct": 1,
       "why": {
-        "en": "Scientists need special microphones to notice it.",
-        "vi": "Các nhà khoa học cần loại micrô đặc biệt mới ghi được tiếng đó."
+        "en": "The chirps are too high for us to hear. Scientists need special microphones to notice them.",
+        "vi": "Tiếng chíp cao đến mức ta không nghe được. Các nhà khoa học cần loại micrô đặc biệt mới ghi lại được."
       }
     }
   ],

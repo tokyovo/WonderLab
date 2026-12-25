@@ -29,18 +29,18 @@
         "vi": "Họ không nghe thấy tiếng sóng"
       },
       {
-        "en": "They had not eaten anything",
-        "vi": "Họ chưa ăn gì cả"
+        "en": "They had not eaten anything that day",
+        "vi": "Cả ngày hôm đó họ chưa ăn chút gì"
       },
       {
-        "en": "The balance part of their ears did not work",
-        "vi": "Bộ phận giữ thăng bằng trong tai họ không hoạt động"
+        "en": "Their inner ears did not work",
+        "vi": "Tai trong của họ không hoạt động"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "An illness had damaged that part of the inner ear. Without its signals, there was nothing to argue with their eyes.",
-      "vi": "Một căn bệnh đã làm hỏng phần đó của tai trong. Không có tín hiệu từ nó thì chẳng còn gì để cãi nhau với mắt."
+      "en": "An illness had damaged the balance part of the inner ear. Without its signals, there was nothing to argue with their eyes.",
+      "vi": "Một căn bệnh đã làm hỏng phần giữ thăng bằng của tai trong. Không có tín hiệu từ nó thì chẳng còn gì để cãi nhau với mắt."
     }
   },
   "body": {
@@ -126,8 +126,8 @@
       },
       "choices": [
         {
-          "en": "Read a book",
-          "vi": "Đọc sách"
+          "en": "Read a book with tiny letters",
+          "vi": "Đọc cuốn sách có chữ thật nhỏ"
         },
         {
           "en": "Look out of the front window",

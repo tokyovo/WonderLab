@@ -25,8 +25,8 @@
     },
     "choices": [
       {
-        "en": "Your spinal cord, inside your back",
-        "vi": "Tủy sống, nằm bên trong lưng bạn"
+        "en": "Your spinal cord",
+        "vi": "Tủy sống của bạn"
       },
       {
         "en": "Your brain, after it thinks",
@@ -39,8 +39,8 @@
     ],
     "correct": 0,
     "why": {
-      "en": "The message only goes as far as your spinal cord. An order comes straight back, while the news is still on its way to your brain.",
-      "vi": "Tin chỉ cần chạy tới tủy sống. Lệnh quay lại ngay, trong lúc tin báo vẫn còn đang trên đường lên não."
+      "en": "The message only goes as far as your spinal cord, inside your back. An order comes straight back, while the news is still on its way to your brain.",
+      "vi": "Tin chỉ cần chạy tới tủy sống, nằm bên trong lưng bạn. Lệnh quay lại ngay, trong lúc tin báo vẫn còn đang trên đường lên não."
     }
   },
   "body": {
