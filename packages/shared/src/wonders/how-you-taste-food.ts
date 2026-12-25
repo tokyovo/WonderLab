@@ -69,6 +69,7 @@ export const howYouTasteFood = defineWonder({
     { title: "NIDCD (NIH): Taste Disorders", url: "https://www.nidcd.nih.gov/health/taste-disorders" },
     { title: "NIDCD (NIH): Smell Disorders", url: "https://www.nidcd.nih.gov/health/smell-disorders" },
     { title: "McGill University: The Tongue Map Trap", url: "https://www.mcgill.ca/oss/node/11820" },
-    { title: "OpenStax Anatomy and Physiology: Sensory Perception", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception" },
+    { title: "Nobel Prize 2021: Sensors for temperature and touch", url: "https://www.nobelprize.org/prizes/medicine/2021/press-release/" },
+    { title: "Wikipedia: Taste bud", url: "https://en.wikipedia.org/wiki/Taste_bud" },
   ],
 });

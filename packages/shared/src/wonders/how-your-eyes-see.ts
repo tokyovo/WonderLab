@@ -71,8 +71,9 @@ export const howYourEyesSee = defineWonder({
   together: t("Sit face to face in a dim room for a minute. Then a grown-up turns on the room light. Watch each other's pupils. Never look at the Sun or shine a light into anyone's eyes.", "Ngồi đối diện nhau trong phòng hơi tối một phút. Rồi người lớn bật đèn phòng lên. Quan sát đồng tử của nhau. Đừng bao giờ nhìn thẳng Mặt Trời hay chiếu đèn vào mắt ai."),
   sources: [
     { title: "National Eye Institute (NIH): How the Eyes Work", url: "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work" },
-    { title: "OpenStax College Physics: Physics of the Eye", url: "https://openstax.org/books/college-physics-2e/pages/26-1-physics-of-the-eye" },
-    { title: "OpenStax Anatomy and Physiology: Sensory Perception", url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception" },
+    { title: "University of Southern Queensland: Do we see upside down?", url: "https://www.unisq.edu.au/news/2025/05/the-conversation-curious-kids" },
+    { title: "Wikipedia: Color vision", url: "https://en.wikipedia.org/wiki/Color_vision" },
+    { title: "Wikipedia: Adaptation (eye)", url: "https://en.wikipedia.org/wiki/Adaptation_(eye)" },
     { title: "American Academy of Ophthalmology: Why are my pupils so naturally large?", url: "https://www.aao.org/eye-health/ask-ophthalmologist-q/why-are-my-pupils-large" },
   ],
 });
