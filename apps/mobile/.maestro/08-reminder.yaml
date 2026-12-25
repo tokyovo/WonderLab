@@ -48,3 +48,13 @@ tags:
       id: "settings-reminder-toggle"
       checked: false
     timeout: 20000
+
+# Below it, how the facts are checked. "Report a mistake" is not in this build,
+# because CI sets no address for it.
+- scrollUntilVisible:
+    element:
+      id: "settings-facts"
+    direction: DOWN
+    timeout: 30000
+    visibilityPercentage: 50
+- assertVisible: "How we check facts"
