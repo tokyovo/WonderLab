@@ -105,6 +105,7 @@ export {
   type Stamp,
 } from "./passport.ts";
 export * from "./labs/index.ts";
+export * from "./bonus/index.ts";
 export {
   WONDER_COLORS,
   defineWonder,
