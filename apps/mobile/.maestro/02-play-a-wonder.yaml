@@ -127,6 +127,9 @@ tags:
     visible:
       id: "mission-2-done"
     timeout: 20000
+- assertVisible:
+    id: "play-next"
+    text: "Back to the question"
 - tapOn:
     id: "play-next"
     retryTapIfNoChange: false

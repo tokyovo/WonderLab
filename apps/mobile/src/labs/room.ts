@@ -8,6 +8,8 @@ export type LabRoom = {
   readonly height: number;
   // Hears every setting, so a hint can start from where the child is.
   readonly onInput: (input: unknown) => void;
+  // Hears each try that counts: a setting left alone, a flight that ended, a check.
+  readonly onTry: (input: unknown) => void;
 };
 export const LabRoomContext = createContext<LabRoom | null>(null);
 

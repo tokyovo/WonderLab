@@ -1,6 +1,6 @@
 // The lab step: the mission on top, the lab in the room that is left, and the
 // way on below, all on one screen. It also gives hints and celebrates stars.
-import { hintFor, isDeadEnd, type Wonder } from "@wonderlab/shared";
+import { bonusLab, hintFor, isDeadEnd, missionWon, type Lab, type Text, type Wonder } from "@wonderlab/shared";
 import { useCallback, useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { AccessibilityInfo, Animated, Easing, Platform, Pressable, ScrollView, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
@@ -30,16 +30,23 @@ const HINT_WORD_MS = 900;
 const WIN_MS = 600;
 const FLIGHT_MS = 1400;
 const PRAISE_MS = 2800;
+// The last star says more, so it stays longer.
+const ALL_STARS_MS = 4500;
+// Time to read a bonus the child has already won by chance.
+const READ_MS = 3500;
 // Under this height the controls would vanish, so the page scrolls instead.
 const LAB_MIN = 340;
 
 type Box = ComponentRef<typeof View>;
 type Point = { readonly x: number; readonly y: number };
 
-export function LabScreen({ wonder, world, missions, narration, onMission, onNext, onHint }: {
+export function LabScreen({ wonder, world, missions, visiting, narration, onMission, onNext, onHint }: {
   wonder: Wonder;
   world: World;
   missions: Missions;
+  // Here to think about a missed question. The way on is back to it, and no
+  // bonus holds the child up.
+  visiting: boolean;
   narration: Narration;
   onMission: (index: Choice) => void;
   onNext: () => void;
@@ -52,21 +59,26 @@ export function LabScreen({ wonder, world, missions, narration, onMission, onNex
   const [height, setHeight] = useState(0);
   const lab = useRef<Box>(null);
   const moment = useStarMoment(missions, lab);
-  const hint = useHint(wonder, current);
+  // The star has to land first, or the bonus would flash before the praise.
+  const bonus = useBonus(wonder, !visiting, moment.landed.every(Boolean) && moment.praised === null);
+  const hint = useHint(bonus.lab ?? wonder.lab, bonus.lab ? "bonus" : current);
   const words = hint.words?.[locale] ?? null;
+  // "Read to me" says the bonus too.
+  const more = [bonus.lab ? bonus.text?.[locale] : null, words].filter(Boolean).join(" ") || null;
   useEffect(() => {
-    onHint(words);
+    onHint(more);
     return () => onHint(null);
-  }, [onHint, words]);
+  }, [onHint, more]);
   const { onInput } = hint;
-  const room = useMemo<LabRoom>(() => ({ height: Math.max(LAB_MIN, height), onInput }), [height, onInput]);
+  const { onTry } = bonus;
+  const room = useMemo<LabRoom>(() => ({ height: Math.max(LAB_MIN, height), onInput, onTry }), [height, onInput, onTry]);
 
   return (
     <>
       <Header step={1} world={world} narration={narration}>
         <StarSlots wonder={wonder} missions={missions} moment={moment} />
       </Header>
-      <MissionBar wonder={wonder} world={world} missions={missions} current={current} praised={moment.praised} hint={words} onCloseHint={hint.close} />
+      <MissionBar wonder={wonder} world={world} missions={missions} current={current} praised={moment.praised} bonus={bonus} hint={words} onCloseHint={hint.close} />
       <View ref={lab} collapsable={false} style={{ flex: 1 }} onLayout={(event) => setHeight(event.nativeEvent.layout.height)}>
         {height > 0 ? (
           <ScrollView testID="play-body" style={{ flex: 1 }} contentContainerStyle={{ minHeight: height, paddingHorizontal: SPACE.sm, justifyContent: "center" }} keyboardShouldPersistTaps="handled">
@@ -74,7 +86,7 @@ export function LabScreen({ wonder, world, missions, narration, onMission, onNex
           </ScrollView>
         ) : null}
       </View>
-      <LabFooter won={won} hint={hint} onNext={onNext} />
+      <LabFooter won={won} visiting={visiting} hint={hint} onNext={onNext} />
       <FlyingStars flights={moment.flights} place={moment.sky} />
     </>
   );
@@ -82,12 +94,13 @@ export function LabScreen({ wonder, world, missions, narration, onMission, onNex
 
 // ---- Hints ----
 
-type Told = { readonly mission: Choice; readonly key: string; readonly exact: boolean; readonly en: string; readonly vi: string };
+type Target = Choice | "bonus";
+type Told = { readonly mission: Target; readonly key: string; readonly exact: boolean; readonly en: string; readonly vi: string };
 type HintDesk = {
   readonly words: Told | null;
   readonly asked: number;
   // Changes with every star, so the waiting starts over.
-  readonly mission: Choice | null;
+  readonly mission: Target | null;
   readonly ask: () => void;
   readonly close: () => void;
   readonly onInput: (input: unknown) => void;
@@ -109,7 +122,7 @@ function useScreenReader(): boolean {
 // A hint gives a direction first, and the exact move when asked again, even
 // after it was closed. It closes with a tap, after a while, or once the child
 // has done it or has gone past it.
-function useHint({ lab }: Wonder, mission: Choice | null): HintDesk {
+function useHint(lab: Lab, mission: Target | null): HintDesk {
   const { locale } = useApp();
   const [told, setTold] = useState<Told | null>(null);
   const [asked, setAsked] = useState(0);
@@ -128,7 +141,7 @@ function useHint({ lab }: Wonder, mission: Choice | null): HintDesk {
     return () => clearTimeout(wait);
   }, [length, reader, close]);
 
-  const work = () => (mission === null || input.current === null ? null : hintFor(lab, input.current, mission));
+  const work = () => (mission === null || input.current === null ? null : hintFor(lab, input.current, mission === "bonus" ? 0 : mission));
   const tell = (exact: boolean) => {
     const hint = work();
     setTold(hint && mission !== null ? { mission, key: hint.key, exact, ...(exact ? hint.exact : hint.gentle) } : null);
@@ -164,6 +177,52 @@ function useWaited(key: string, ms: number): boolean {
   return passed === key;
 }
 
+// ---- The bonus ----
+
+// One more question once the three stars are in. It earns nothing and is not
+// saved, so it may ask again on the next visit.
+type Bonus = {
+  // null when there is none here.
+  readonly text: Text | null;
+  // The lab with the bonus as its mission, while it is open.
+  readonly lab: Lab | null;
+  readonly step: "open" | "cheer" | "done";
+  readonly onTry: (input: unknown) => void;
+};
+
+function useBonus({ slug, lab }: Wonder, offered: boolean, ready: boolean): Bonus {
+  const { play } = useApp();
+  const [step, setStep] = useState<Bonus["step"]>("open");
+  const asking = useMemo(() => (offered ? bonusLab(slug, lab) : null), [offered, slug, lab]);
+  const open = ready && step === "open" ? asking : null;
+  const tried = useRef<unknown>(null);
+  const check = useRef(() => {});
+  useEffect(() => {
+    check.current = () => {
+      if (!open || tried.current === null || !missionWon(open, tried.current, 0)) return;
+      setStep("cheer");
+      play("win");
+      buzz([0, 35, 70, 35]);
+    };
+  });
+  const onTry = useCallback((input: unknown) => {
+    tried.current = input;
+    check.current();
+  }, []);
+  // The way to the last star may have won it already.
+  useEffect(() => {
+    if (!open) return;
+    const timer = setTimeout(() => check.current(), READ_MS);
+    return () => clearTimeout(timer);
+  }, [open]);
+  useEffect(() => {
+    if (step !== "cheer") return;
+    const timer = setTimeout(() => setStep("done"), PRAISE_MS);
+    return () => clearTimeout(timer);
+  }, [step]);
+  return { text: asking?.missions[0].text ?? null, lab: open, step, onTry };
+}
+
 // ---- Missions ----
 
 // One star for each mission, always in the same place under the steps.
@@ -196,16 +255,19 @@ function StarSlots({ wonder, missions, moment }: { wonder: Wonder; missions: Mis
   );
 }
 
-function MissionBar({ wonder, world, missions, current, praised, hint, onCloseHint }: { wonder: Wonder; world: World; missions: Missions; current: Choice | null; praised: Choice | null; hint: string | null; onCloseHint: () => void }) {
+function MissionBar({ wonder, world, missions, current, praised, bonus, hint, onCloseHint }: { wonder: Wonder; world: World; missions: Missions; current: Choice | null; praised: Choice | null; bonus: Bonus; hint: string | null; onCloseHint: () => void }) {
   const { locale, theme } = useApp();
   const { palette } = theme;
   const t = UI[locale];
   const [open, setOpen] = useState(false);
   const texts = wonder.lab.missions.map((mission) => mission.text[locale]);
-  const happy = praised !== null;
+  const extra = bonus.text?.[locale] ?? null;
+  const asking = bonus.lab !== null && extra !== null;
+  const cheer = bonus.step === "cheer";
+  const happy = praised !== null || cheer;
   // The largest text needs every bit of the width and the height.
   const large = theme.size(10) > 13;
-  const line = happy ? t.starWon : current === null ? t.missionsAll : (texts[current] ?? "");
+  const line = cheer ? t.bonusWon : asking ? extra : current === null ? t.missionsAll : happy ? t.starWon : (texts[current] ?? "");
   return (
     <View style={{ zIndex: 5, paddingHorizontal: SPACE.sm, paddingVertical: 6 }}>
       <View
@@ -219,17 +281,17 @@ function MissionBar({ wonder, world, missions, current, praised, hint, onCloseHi
         <Pressable
           testID="missions-toggle"
           accessibilityRole="button"
-          accessibilityLabel={line}
+          accessibilityLabel={asking ? `${t.bonus}: ${line}` : line}
           accessibilityHint={open ? t.missionsHide : t.missionsShow}
           accessibilityState={{ expanded: open }}
           onPress={() => setOpen(!open)}
           style={{ minHeight: MIN_TOUCH, flexDirection: "row", alignItems: "center", gap: SPACE.sm, paddingHorizontal: 10, paddingVertical: 2 }}
         >
-          {large ? null : <Emoji size={20}>{happy ? "🎉" : current === null ? "⭐" : "🎯"}</Emoji>}
+          {large ? null : <Emoji size={20}>{happy ? "🎉" : asking ? "🤔" : current === null ? "⭐" : "🎯"}</Emoji>}
           <View style={{ flex: 1, justifyContent: "center" }}>
             {/* Room for the longest mission, so the lab stays put when the mission changes. */}
             <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ flexDirection: "row", overflow: "hidden", opacity: 0 }}>
-              {(large ? [line] : [...texts, t.missionsAll]).map((text, i) => <MissionText key={i} hidden>{text}</MissionText>)}
+              {(large ? [line] : [...texts, t.missionsAll, extra ?? ""]).map((text, i) => <MissionText key={i} hidden>{text}</MissionText>)}
             </View>
             <View testID="mission-now" accessibilityLiveRegion="polite" style={{ position: "absolute", left: 0, right: 0 }}>
               <MissionText>{line}</MissionText>
@@ -258,6 +320,15 @@ function MissionBar({ wonder, world, missions, current, praised, hint, onCloseHi
               <Txt size={15} bold={i === current} tone={missions[i] ? "ok" : "ink"} style={{ flex: 1, lineHeight: theme.size(20) }}>{texts[i]}</Txt>
             </View>
           ))}
+          {current === null && extra !== null ? (
+            <View testID="bonus" accessible accessibilityLabel={`${t.bonus}: ${extra}${bonus.step === "open" ? "" : `, ${t.missionDone}`}`} style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}>
+              <Emoji size={20}>{bonus.step === "open" ? "🤔" : "🎉"}</Emoji>
+              <View style={{ flex: 1 }}>
+                <Txt size={14} tone="muted">{t.bonus}</Txt>
+                <Txt size={15} bold={asking} style={{ lineHeight: theme.size(20) }}>{extra}</Txt>
+              </View>
+            </View>
+          ) : null}
         </Pressable>
       ) : null}
     </View>
@@ -271,18 +342,21 @@ function MissionText({ children, hidden = false }: { children: string; hidden?: 
 
 // ---- The way on ----
 
-function LabFooter({ won, hint, onNext }: { won: 0 | 1 | 2 | 3; hint: HintDesk; onNext: () => void }) {
+function LabFooter({ won, visiting, hint, onNext }: { won: 0 | 1 | 2 | 3; visiting: boolean; hint: HintDesk; onNext: () => void }) {
   const { locale, theme } = useApp();
   const t = UI[locale];
-  const nudge = useWaited(`${won}-${hint.asked}`, NUDGE_MS);
+  // A bonus waits quietly. It never calls.
+  const nudge = useWaited(`${won}-${hint.asked}`, NUDGE_MS) && hint.mission !== "bonus";
   const helped = useWaited(hint.asked > 0 ? "helped" : "", SKIP_AFTER_HINT_MS) && hint.asked > 0;
   const long = useWaited("lab", SKIP_MS);
   const stuck = helped || long;
   return (
     <View style={{ flexDirection: "row", flexWrap: theme.size(10) > 13 ? "wrap" : "nowrap", alignItems: "center", gap: SPACE.sm, paddingHorizontal: SPACE.md, paddingBottom: SPACE.sm, paddingTop: 6 }}>
-      {hint.mission === null ? null : <HintButton label={hint.words ? t.hintMore : nudge ? t.hintNudge : t.hint} calling={nudge && !hint.words} done={hint.words?.exact ?? false} onPress={hint.ask} />}
+      {hint.mission === null ? null : <HintButton label={hint.words ? t.hintMore : nudge ? t.hintNudge : t.hint} calling={nudge && !hint.words} bare={hint.mission === "bonus"} done={hint.words?.exact ?? false} onPress={hint.ask} />}
       <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: 150 }}>
-        {won > 0 ? (
+        {visiting ? (
+          <MainButton label={t.backToQuestion} disabled={false} onPress={onNext} />
+        ) : won > 0 ? (
           // Dark stars, because gold ones vanish on the yellow button.
           <MainButton label={`${"★".repeat(won)} ${t.findOutWhy}`} spoken={`${t.findOutWhy}, ${fill(t.starsLabel, { n: won })}`} disabled={false} onPress={onNext} />
         ) : (
@@ -293,7 +367,14 @@ function LabFooter({ won, hint, onNext }: { won: 0 | 1 | 2 | 3; hint: HintDesk; 
   );
 }
 
-function HintButton({ label, calling, done, onPress }: { label: string; calling: boolean; done: boolean; onPress: () => void }) {
+function HintButton({ label, calling, bare, done, onPress }: {
+  label: string;
+  calling: boolean;
+  // Only the bulb, so "find out why" with three stars keeps its lines and the lab its height.
+  bare: boolean;
+  done: boolean;
+  onPress: () => void;
+}) {
   const { theme, play } = useApp();
   const { palette } = theme;
   const still = useReducedMotion();
@@ -326,13 +407,13 @@ function HintButton({ label, calling, done, onPress }: { label: string; calling:
           onPress();
         }}
         style={({ pressed }) => ({
-          minHeight: 56, maxWidth: theme.size(10) > 13 ? "100%" : 132, flexDirection: "row", alignItems: "center", gap: 6, paddingHorizontal: SPACE.md, borderRadius: RADIUS.md,
+          minHeight: 56, minWidth: 56, maxWidth: theme.size(10) > 13 ? "100%" : 132, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6, paddingHorizontal: SPACE.md, borderRadius: RADIUS.md,
           borderWidth: 2, borderColor: calling || theme.highContrast ? palette.ink : palette.line,
           backgroundColor: calling ? "#FFF1C2" : palette.card, opacity: done ? 0.55 : pressed ? 0.7 : 1,
         })}
       >
         <Emoji size={22}>💡</Emoji>
-        <Txt size={15} bold style={{ flexShrink: 1, lineHeight: theme.size(19) }}>{label}</Txt>
+        {bare ? null : <Txt size={15} bold style={{ flexShrink: 1, lineHeight: theme.size(19) }}>{label}</Txt>}
       </Pressable>
     </Animated.View>
   );
@@ -377,7 +458,7 @@ function useStarMoment(missions: Missions, lab: { readonly current: Box | null }
         setLanded((old) => [old[0] || index === 0, old[1] || index === 1, old[2] || index === 2]);
       });
     });
-    later((fresh.length - 1) * 350 + PRAISE_MS, () => setPraised(null));
+    later((fresh.length - 1) * 350 + (missions.every(Boolean) ? ALL_STARS_MS : PRAISE_MS), () => setPraised(null));
   }, [missions, still, lab]);
   const [refs] = useState(() => ({
     slots: ALL.map((i) => (view: Box | null) => void (slots.current[i] = view)),

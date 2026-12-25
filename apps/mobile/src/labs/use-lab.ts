@@ -29,7 +29,7 @@ export function useLab<C, I, R, G>(
   const input = still ? (still.input as I) : chosen;
   const reading = useMemo(() => engine.read(config, input), [engine, config, input]);
   useLabSound(config, still ? null : input);
-  const onInput = useContext(LabRoomContext)?.onInput;
+  const { onInput, onTry } = useContext(LabRoomContext) ?? {};
   useEffect(() => onInput?.(input), [onInput, input]);
   const fired = useRef(new Set<number>());
   const report = useRef(onMission);
@@ -44,8 +44,9 @@ export function useLab<C, I, R, G>(
         fired.current.add(i);
         report.current(i);
       });
+      onTry?.(final);
     },
-    [engine, config, missions],
+    [engine, config, missions, onTry],
   );
   useEffect(() => {
     if (!settle || still) return;
