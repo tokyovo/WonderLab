@@ -1,0 +1,179 @@
+{
+  "slug": "why-planets-orbit-one-way",
+  "category": "space",
+  "color": "forest",
+  "icon": "🎠",
+  "title": {
+    "en": "Why Planets All Go One Way",
+    "vi": "Vì sao các hành tinh đi cùng một chiều?"
+  },
+  "hook": {
+    "en": "Eight planets, no traffic signs, and yet nobody drives the wrong way.",
+    "vi": "Tám hành tinh, chẳng có biển báo giao thông, vậy mà không ai đi ngược chiều."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A glowing disk with dark rings around the young star HL Tauri, a radio telescope picture with colors added",
+      "vi": "Chiếc đĩa sáng có những vòng tối quanh ngôi sao trẻ HL Tauri, ảnh chụp bằng kính thiên văn vô tuyến, màu được thêm vào"
+    },
+    "credit": "ALMA (ESO/NAOJ/NRAO)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.eso.org/public/images/eso1436a/"
+  },
+  "guess": {
+    "question": {
+      "en": "All the planets circle the Sun in the same direction. Why?",
+      "vi": "Mọi hành tinh đều quay quanh Mặt Trời theo cùng một chiều. Vì sao?"
+    },
+    "choices": [
+      {
+        "en": "They were all born from one spinning disk",
+        "vi": "Chúng cùng sinh ra từ một chiếc đĩa đang quay"
+      },
+      {
+        "en": "The biggest planet leads and the others follow",
+        "vi": "Hành tinh lớn nhất dẫn đầu, số còn lại đi theo"
+      },
+      {
+        "en": "A strong wind blows them around the Sun",
+        "vi": "Một cơn gió mạnh thổi chúng quanh Mặt Trời"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Before there were planets, there was a turning disk of gas and dust. The planets formed in it and kept moving the way it turned.",
+      "vi": "Trước khi có hành tinh, có một chiếc đĩa khí và bụi đang quay. Các hành tinh hình thành trong đó và cứ đi tiếp theo chiều quay của đĩa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Imagine a merry-go-round. All the horses go the same way around.\n\nThe planets do that too! All eight travel around the Sun in the same direction.\n\nLong ago there were no planets at all. There was a huge cloud of gas and dust. It fell together and became a flat, spinning disk. In the middle the Sun was born. In the disk, dust stuck together and grew into planets.\n\nThe disk was turning, so the planets turned with it. They are still going today!",
+      "explorer": "If you could look down on the solar system from high above the Sun's north pole, you would see all the planets moving counterclockwise. The Sun itself turns that way too. And the paths all lie nearly flat, like the grooves on an old record.\n\nThat is a clue about how it began. About 4.6 billion years ago a cloud of gas and dust collapsed under its own gravity. It was turning a little. As it shrank, it turned faster, just as a skater does when they pull in their arms. It flattened into a disk, and in that disk the planets grew.\n\nCan we see something like that today? Yes! The picture shows the young star HL Tauri, about 450 light-years away. The dark rings may be places where new planets are sweeping up dust.",
+      "adult": "The idea is older than you might think. Immanuel Kant described it in 1755: a cloud slowly turns, falls together and becomes flat. Pierre-Simon Laplace had a similar thought in 1796. For a long time the idea went in and out of favor. Then, from the 1980s on, astronomers found real disks around young stars, just as it predicts.\n\nWhy a disk and not a ball? Gas falling in from above and below meets in the middle and settles there. But whatever circles around the center is held back by its own motion. So the cloud gets flat, while its spin stays.\n\nNot everything in our solar system follows the rule. Halley's Comet goes around the wrong way, and so do many other comets and a few asteroids. A small one with a long Hawaiian name even shares Jupiter's path in the opposite direction, without ever crashing into it.\n\nTurning on one's own axis is a different matter. Venus spins backward, and Uranus lies on its side. A crash long ago may have knocked Uranus over, while the heavy air of Venus probably helped to turn it around. Their trips around the Sun, however, go the same way as everyone else's.",
+      "deep_dive": "Behind all this is a law of physics: the conservation of angular momentum. Without a push from outside, the total amount of spin cannot disappear. A cloud that shrinks must therefore turn faster. According to the usual estimate, our cloud became a disk about 200 times as wide as the distance from the Earth to the Sun within roughly 100,000 years.\n\nThe law also set a puzzle. The Sun holds more than 99 percent of all the mass, but the spin is somewhere else. About 98 percent of it is in the paths of the four giant planets, with Jupiter alone holding 60 percent. The young Sun must have lost its share. This was once the strongest argument against the whole idea.\n\nOur tidy system is not the only possibility. In 2010 astronomers studied 27 hot Jupiters, giant planets that circle very close to their stars. Six of them went around against the spin of their star! More than half had tilted paths. One explanation is that another planet or a companion star pulled at them for a long time until their paths tipped over. Another is that a disk can be disturbed when it meets a second cloud of gas.\n\nSo a common direction is what you would expect at birth, but later it can be lost. Our planets were lucky. They have stayed nearly flat and in step for more than four billion years. The next time you see several planets in the evening sky, notice that they stand roughly along one line. You are looking along the old disk, from the inside."
+    },
+    "vi": {
+      "kids": "Hãy tưởng tượng một vòng quay ngựa gỗ. Con ngựa nào cũng chạy cùng một chiều.\n\nCác hành tinh cũng thế! Cả tám hành tinh đi quanh Mặt Trời theo cùng một hướng.\n\nNgày xửa ngày xưa chưa hề có hành tinh. Chỉ có một đám mây khí và bụi khổng lồ. Nó sụp lại rồi thành một chiếc đĩa dẹt đang quay. Ở giữa, Mặt Trời ra đời. Trong đĩa, bụi dính vào nhau và lớn dần thành các hành tinh.\n\nĐĩa quay nên hành tinh cũng quay theo. Đến hôm nay chúng vẫn còn đi!",
+      "explorer": "Nếu được nhìn xuống hệ Mặt Trời từ thật cao phía trên cực bắc của Mặt Trời, bạn sẽ thấy mọi hành tinh đều đi ngược chiều kim đồng hồ. Chính Mặt Trời cũng tự quay theo chiều ấy. Và mọi đường đi đều gần như nằm trên một mặt phẳng, giống các rãnh trên chiếc đĩa hát cũ.\n\nĐó là manh mối cho biết mọi thứ đã bắt đầu ra sao. Khoảng 4,6 tỉ năm trước, một đám mây khí và bụi sụp lại vì lực hấp dẫn của chính nó. Nó đang quay nhè nhẹ. Càng co lại, nó quay càng nhanh, giống như người trượt băng thu tay vào. Nó dẹt đi thành chiếc đĩa, và trong đĩa ấy các hành tinh lớn lên.\n\nNgày nay ta có thấy được thứ gì như thế không? Có chứ! Bức ảnh cho thấy ngôi sao trẻ HL Tauri, cách ta khoảng 450 năm ánh sáng. Những vòng tối có thể là nơi các hành tinh mới đang gom bụi.",
+      "adult": "Ý tưởng này lâu đời hơn bạn nghĩ. Immanuel Kant đã mô tả nó năm 1755: một đám mây quay chậm, sụp lại rồi dẹt đi. Pierre-Simon Laplace cũng có suy nghĩ tương tự vào năm 1796. Trong một thời gian dài, ý tưởng ấy lúc được tin, lúc bị bỏ. Rồi từ những năm 1980, các nhà thiên văn tìm thấy những chiếc đĩa thật quanh các ngôi sao trẻ, đúng như nó dự đoán.\n\nVì sao là cái đĩa mà không phải quả cầu? Khí rơi từ phía trên và phía dưới gặp nhau ở giữa rồi lắng lại đó. Còn những gì đang chạy vòng quanh tâm thì được chính chuyển động của mình giữ lại. Thế là đám mây dẹt đi, còn chuyển động quay vẫn ở lại.\n\nKhông phải thứ gì trong hệ Mặt Trời cũng theo quy tắc này. Sao chổi Halley đi ngược chiều, nhiều sao chổi khác và một số ít tiểu hành tinh cũng vậy. Có một tiểu hành tinh nhỏ mang cái tên Hawaii rất dài còn đi chung đường với Sao Mộc theo chiều ngược lại mà không hề đâm vào nó.\n\nTự quay quanh trục của mình lại là chuyện khác. Sao Kim tự quay ngược, còn Sao Thiên Vương thì nằm nghiêng hẳn. Có thể một vụ va chạm thời xa xưa đã làm Sao Thiên Vương ngã nghiêng, còn bầu khí quyển nặng nề của Sao Kim có lẽ góp phần làm nó quay ngược. Nhưng khi đi quanh Mặt Trời, chúng vẫn cùng chiều với tất cả.",
+      "deep_dive": "Đằng sau mọi chuyện là một định luật vật lý: định luật bảo toàn mômen động lượng. Nếu không có tác động từ bên ngoài, tổng lượng quay không thể biến mất. Vì vậy, một đám mây co lại thì phải quay nhanh hơn. Theo ước tính thường gặp, đám mây của chúng ta đã trở thành chiếc đĩa rộng gấp khoảng 200 lần khoảng cách từ Trái Đất đến Mặt Trời, trong chừng 100.000 năm.\n\nĐịnh luật ấy cũng đặt ra một câu đố. Mặt Trời chiếm hơn 99 phần trăm tổng khối lượng, nhưng lượng quay lại nằm ở chỗ khác. Khoảng 98 phần trăm nằm trong chuyển động của bốn hành tinh khổng lồ, riêng Sao Mộc đã giữ 60 phần trăm. Hẳn Mặt Trời non trẻ đã mất đi phần của mình. Đây từng là lý lẽ mạnh nhất để bác bỏ cả ý tưởng này.\n\nHệ hành tinh ngăn nắp của ta không phải là khả năng duy nhất. Năm 2010, các nhà thiên văn nghiên cứu 27 \"Sao Mộc nóng\", những hành tinh khổng lồ bay rất gần ngôi sao của mình. Sáu trong số đó đi ngược chiều tự quay của ngôi sao! Hơn một nửa có quỹ đạo bị nghiêng. Một cách giải thích là có hành tinh khác hay ngôi sao đồng hành đã kéo chúng trong thời gian dài, cho đến khi quỹ đạo lật nghiêng. Một cách khác là chiếc đĩa có thể bị xáo trộn khi gặp một đám mây khí thứ hai.\n\nVậy cùng chiều là điều ta chờ đợi lúc các hành tinh ra đời, nhưng về sau nó có thể mất đi. Các hành tinh của chúng ta thật may mắn. Suốt hơn bốn tỉ năm, chúng vẫn gần như cùng một mặt phẳng và đi cùng nhịp. Lần tới, khi thấy vài hành tinh trên bầu trời buổi tối, bạn hãy để ý: chúng xếp gần như theo một đường. Bạn đang nhìn dọc theo chiếc đĩa cổ xưa, từ chính bên trong nó."
+    }
+  },
+  "didYouKnow": {
+    "en": "The Sun gobbled up more than 99 percent of the cloud. All the planets, moons and comets were made from the crumbs!",
+    "vi": "Mặt Trời đã nuốt hơn 99 phần trăm đám mây. Mọi hành tinh, mặt trăng và sao chổi đều làm từ phần vụn còn lại!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "disk",
+        "vi": "đĩa"
+      },
+      "meaning": {
+        "en": "Something round and flat, like a plate.",
+        "vi": "Vật tròn và dẹt, giống chiếc đĩa ăn."
+      }
+    },
+    {
+      "term": {
+        "en": "orbit",
+        "vi": "quỹ đạo"
+      },
+      "meaning": {
+        "en": "The path of one thing around another in space.",
+        "vi": "Đường đi của một vật quanh một vật khác trong vũ trụ."
+      }
+    },
+    {
+      "term": {
+        "en": "collapse",
+        "vi": "sụp lại"
+      },
+      "meaning": {
+        "en": "To fall in on itself.",
+        "vi": "Đổ dồn vào phía trong của chính mình."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was there before the planets?",
+        "vi": "Trước khi có các hành tinh thì có gì?"
+      },
+      "choices": [
+        {
+          "en": "A big block of ice",
+          "vi": "Một tảng băng lớn"
+        },
+        {
+          "en": "A cloud of gas and dust",
+          "vi": "Một đám mây khí và bụi"
+        },
+        {
+          "en": "A ring of fire and lava",
+          "vi": "Một vòng lửa và dung nham"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The cloud fell together and became a flat, spinning disk.",
+        "vi": "Đám mây sụp lại và trở thành chiếc đĩa dẹt đang quay."
+      }
+    },
+    {
+      "question": {
+        "en": "What was born in the middle of the disk?",
+        "vi": "Cái gì ra đời ở giữa chiếc đĩa?"
+      },
+      "choices": [
+        {
+          "en": "The Moon",
+          "vi": "Mặt Trăng"
+        },
+        {
+          "en": "Jupiter",
+          "vi": "Sao Mộc"
+        },
+        {
+          "en": "The Sun",
+          "vi": "Mặt Trời"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Most of the gas fell to the middle and became the Sun.",
+        "vi": "Phần lớn khí rơi vào giữa và trở thành Mặt Trời."
+      }
+    }
+  ],
+  "related": [
+    "why-planets-are-round",
+    "triton-backward-moon",
+    "why-uranus-rolls-on-its-side",
+    "what-is-gravity"
+  ],
+  "sources": [
+    {
+      "title": "NASA Space Place: How Did the Solar System Form?",
+      "url": "https://spaceplace.nasa.gov/solar-system-formation/en/"
+    },
+    {
+      "title": "ESO: Revolutionary ALMA image reveals planetary genesis (2014)",
+      "url": "https://www.eso.org/public/news/eso1436/"
+    },
+    {
+      "title": "ESO: Turning planetary theory upside down (2010)",
+      "url": "https://www.eso.org/public/news/eso1016/"
+    },
+    {
+      "title": "IPAC Cool Cosmos: Why do the planets all orbit in the same direction?",
+      "url": "https://coolcosmos.ipac.caltech.edu/ask/197-Why-do-the-planets-all-orbit-the-Sun-in-the-same-direction-"
+    },
+    {
+      "title": "Wikipedia: Retrograde and prograde motion",
+      "url": "https://en.wikipedia.org/wiki/Retrograde_and_prograde_motion"
+    }
+  ]
+}
