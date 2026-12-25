@@ -29,13 +29,11 @@ export type DiscoverFilters = {
 // Lowercase, strip combining marks (NFD), fold đ to d, collapse whitespace.
 // "  Sơn  Đoòng " -> "son doong".
 export function normalizeForSearch(text: string): string {
-  return text
-    .normalize("NFD")
-    .replace(/\p{M}+/gu, "")
-    .replace(/[đĐ]/g, "d")
-    .toLowerCase()
-    .replace(/\s+/g, " ")
-    .trim();
+  return withoutAccents(text).toLowerCase().replace(/\s+/g, " ").trim();
+}
+
+function withoutAccents(text: string): string {
+  return text.normalize("NFD").replace(/\p{M}+/gu, "").replace(/[đĐ]/g, "d");
 }
 
 // Normalized words separated by single spaces, punctuation dropped, padded
@@ -62,6 +60,9 @@ export function searchTokens(query: string): string[] {
 // One language's text about a topic, in the padded form above.
 type SearchText = {
   readonly title: string;
+  // The search words of a Discovery, with a bar between them so that no match
+  // runs from one into the next. A topic has none.
+  readonly words: string;
   // Everything searchable: titles, deks, bodies, vocabulary, category name.
   readonly full: string;
 };
@@ -72,7 +73,7 @@ type SearchIndex = readonly LocaleIndex[];
 function indexText(locale: Locale | null, titles: readonly string[], rest: readonly string[]): LocaleIndex {
   const text = (form: (text: string) => string): SearchText => {
     const title = form(titles.join("\n"));
-    return { title, full: title + form(rest.join("\n")) };
+    return { title, words: "", full: title + form(rest.join("\n")) };
   };
   return { locale, folded: text(wordText), accented: text(accentedText) };
 }
@@ -136,13 +137,16 @@ function containsAll(text: string, words: readonly string[]): boolean {
 
 // How well one language's text matches, 0 best, or null for no match.
 // `scattered` also accepts words that are far apart in the article.
-function rankText({ title, full }: SearchText, words: readonly string[], scattered: boolean): number | null {
+function rankText({ title, words: extra, full }: SearchText, words: readonly string[], scattered: boolean): number | null {
   const phrase = ` ${words.join(" ")}`;
   if (title.includes(`${phrase} `)) return 1;
   if (title.includes(phrase)) return 2;
   if (containsAll(title, words)) return 3;
-  if (full.includes(phrase)) return 4;
-  return scattered && containsAll(full, words) ? 5 : null;
+  if (extra.includes(`${phrase} `)) return 4;
+  if (extra.includes(phrase)) return 5;
+  if (scattered && containsAll(title + extra, words)) return 6;
+  if (full.includes(phrase)) return 7;
+  return scattered && containsAll(full, words) ? 8 : null;
 }
 
 type Match = (index: SearchIndex) => number | null;
@@ -152,10 +156,12 @@ function bestRank(index: SearchIndex, rank: (text: LocaleIndex) => number | null
   return ranks.length > 0 ? Math.min(...ranks) : null;
 }
 
-// The ways to read a query, strictest first. The first that finds anything wins.
-function readings(query: string): readonly Match[] {
-  const words = searchTokens(query);
-  const typed = accentedText(query);
+type Readings = { readonly withAccents: Match | null; readonly plain: Match; readonly loose: Match };
+
+// The ways to read a query, strictest first. `typed` and `folded` are its
+// words with and without accents, in the padded form above.
+function readings(typed: string, folded: string): Readings {
+  const words = folded.trim().split(" ");
   const typedWords = typed.trim().split(" ");
   const loose: Match = (index) => bestRank(index, (text) => rankText(text.folded, words, true));
   // Without accents a Vietnamese syllable looks like many others, so in an
@@ -164,22 +170,29 @@ function readings(query: string): readonly Match[] {
     bestRank(index, (text) =>
       text.accented.title.includes(typed) ? 0 : rankText(text.folded, words, text.locale !== "vi"),
     );
-  if (typed.trim() === words.join(" ")) return [plain, loose];
   // Accents were typed, so "cá voi" (whale) is not "cả với" (all, with).
-  return [(index) => bestRank(index, (text) => rankText(text.accented, typedWords, true)), plain, loose];
+  const withAccents: Match = (index) => bestRank(index, (text) => rankText(text.accented, typedWords, true));
+  return { withAccents: typed === folded ? null : withAccents, plain, loose };
+}
+
+function readTopics(query: string): readonly Match[] {
+  const { withAccents, plain, loose } = readings(accentedText(query), wordText(query));
+  return withAccents ? [withAccents, plain, loose] : [plain, loose];
 }
 
 // Returns the items that match the category and every word, best first:
-// the words together in a title, then apart in a title, then together in the
-// article, then anywhere in it. Equal matches keep the loaded order.
+// the words together in a title, then apart in a title, then in the search
+// words, then together in the article, then anywhere in it. Equal matches keep
+// the loaded order. The first of the `ways` that finds anything wins.
 function search<T extends { readonly slug: string; readonly category: Category }>(
   items: readonly T[],
   filters: Pick<DiscoverFilters, "query" | "category">,
   indexOf: (item: T) => SearchIndex,
+  ways: (query: string) => readonly Match[],
 ): T[] {
   const inCategory = (item: T) => filters.category === "all" || item.category === filters.category;
   if (searchTokens(filters.query).length === 0) return items.filter(inCategory);
-  for (const match of readings(filters.query)) {
+  for (const match of ways(filters.query)) {
     const found = items.flatMap((item) => {
       const rank = match(indexOf(item));
       return rank === null ? [] : [{ item, rank: isNamed(item.slug, filters.query) ? -1 : rank }];
@@ -196,7 +209,58 @@ function search<T extends { readonly slug: string; readonly category: Category }
 }
 
 export function applyDiscoverFilters(topics: readonly TopicSummary[], filters: DiscoverFilters): TopicSummary[] {
-  return search(topics, filters, indexFor);
+  return search(topics, filters, indexFor, readTopics);
+}
+
+// "Thế nào", "vì sao" and "how" are in hundreds of titles and say nothing about
+// any of them. In the index of the cards each of their words has a mark in front,
+// so "nao" finds the brain ("não") and not every "thế nào".
+const MARK = "¿";
+const QUESTIONS = "làm thế nào|như thế nào|thế nào|khi nào|nào|vì sao|tại sao|làm sao|cái gì|là gì|gì|bao nhiêu|bao lâu|bao xa|ở đâu";
+// Typed without accents. Alone, "nao" and "gi" can be other words too.
+const PLAIN_QUESTIONS = withoutAccents(QUESTIONS).split("|").filter((words) => words.includes(" "));
+const QUESTION = new RegExp(` (${[QUESTIONS, ...PLAIN_QUESTIONS, "how|why|what|when|where|who|which"].join("|")})(?= )`, "g");
+const markQuestions = (text: string) => text.replace(QUESTION, (words) => words.replaceAll(" ", ` ${MARK}`));
+
+// Small words that come with a question in English: "why is the sky blue".
+const ASKING = new RegExp(` (?:${MARK}[^ ]+|is|are|do|does|did|can|the|a|an|of|in)(?= )`, "g");
+
+function indexCardText(locale: Locale, card: DiscoveryCard): LocaleIndex {
+  const title = markQuestions(accentedText(card.title[locale]));
+  const words = (card.search?.[locale] ?? []).map(accentedText).join("|");
+  const full = title + words + markQuestions(accentedText(`${CATEGORY_LABELS[locale][card.category]}\n${card.hook[locale]}`));
+  return { locale, accented: { title, words, full }, folded: { title: withoutAccents(title), words: withoutAccents(words), full: withoutAccents(full) } };
+}
+
+const unmarked = (text: SearchText): SearchText => ({ ...text, title: text.title.replaceAll(MARK, ""), full: text.full.replaceAll(MARK, "") });
+const withoutMarks = (index: SearchIndex): SearchIndex => index.map((text) => ({ ...text, accented: unmarked(text.accented), folded: unmarked(text.folded) }));
+
+// Some write "hoả" and others "hỏa". This turns either into the other.
+function otherTonePlace(text: string): string {
+  return text
+    .normalize("NFD")
+    .replace(/(o)(\p{M}?)([ae])(\p{M}?)(?= )|(u)(\p{M}?)(y)(\p{M}?)(?= )/gu, (_, o, oTone, ae, aeTone, u, uTone, y, yTone) => (o ? o + aeTone + ae + oTone : u + yTone + y + uTone))
+    .normalize("NFC");
+}
+
+// A question word makes a match by itself only when nothing better exists, and
+// a query that finds nothing is tried again without them. Accents that were
+// typed always count: "máu" (blood) never finds "màu" (color).
+function readCards(query: string): readonly Match[] {
+  const read = (typed: string): readonly Match[] => {
+    const { withAccents, plain, loose } = readings(typed, withoutAccents(typed));
+    return withAccents ? [withAccents] : [plain, loose];
+  };
+  const typed = accentedText(query);
+  const marked = markQuestions(typed);
+  const rest = marked.replace(ASKING, "");
+  return [
+    ...[...new Set([typed, otherTonePlace(typed)])].flatMap((text) => [
+      ...read(markQuestions(text)),
+      ...read(text).map((match): Match => (index) => match(withoutMarks(index))),
+    ]),
+    ...(rest.trim() === "" || rest === marked ? [] : read(rest)),
+  ];
 }
 
 const cardIndex = new WeakMap<DiscoveryCard, SearchIndex>();
@@ -204,7 +268,7 @@ const cardIndex = new WeakMap<DiscoveryCard, SearchIndex>();
 function indexCard(card: DiscoveryCard): SearchIndex {
   const indexed = cardIndex.get(card);
   if (indexed) return indexed;
-  const index = LOCALES.map((locale) => indexText(locale, [card.title[locale]], [CATEGORY_LABELS[locale][card.category], card.hook[locale]]));
+  const index = LOCALES.map((locale) => indexCardText(locale, card));
   cardIndex.set(card, index);
   return index;
 }
@@ -221,9 +285,10 @@ export function prepareCards(cards: readonly DiscoveryCard[], many = 25): boolea
   return false;
 }
 
-// The same search over what a Discovery's card says. Its text is on the server.
+// The same search over what a Discovery's card says and its search words. Its
+// text is on the server.
 export function filterDiscoveries<T extends DiscoveryCard>(cards: readonly T[], filters: Pick<DiscoverFilters, "query" | "category">): T[] {
-  return search(cards, filters, indexCard);
+  return search(cards, filters, indexCard, readCards);
 }
 
 export type CategoryCounts = Readonly<Record<CategoryFilter, number>>;

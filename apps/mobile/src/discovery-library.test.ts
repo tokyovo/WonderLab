@@ -107,6 +107,22 @@ describe("the list", () => {
     expect(later.getState().list?.map(({ cover }) => cover)).toEqual([false, false, true]);
   });
 
+  it("keeps the search words, and still loads a list from before there were any", async () => {
+    const search = { en: ["storm", "light", "ball", "fire"], vi: ["bão", "sáng", "quả cầu", "lửa"] };
+    await start().refresh();
+    online = false;
+    const old = start();
+    await old.refresh();
+    expect(old.getState().list?.map((card) => card.search)).toEqual([undefined, undefined]);
+    published = [{ version: "v2", discovery: sampleDiscovery("ball-lightning", { search }) }];
+    online = true;
+    await start().refresh();
+    online = false;
+    const later = start();
+    await later.refresh();
+    expect(later.getState().list).toMatchObject([{ slug: "ball-lightning", search }]);
+  });
+
   it("is asked for once a minute at most, and again at once after a failure", async () => {
     const library = start();
     online = false;
