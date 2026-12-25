@@ -1,0 +1,187 @@
+{
+  "slug": "what-is-a-green-flash",
+  "category": "strange",
+  "color": "ember",
+  "icon": "🟢",
+  "title": {
+    "en": "The Sun's last wink is green",
+    "vi": "Mặt trời nháy mắt màu xanh lục"
+  },
+  "hook": {
+    "en": "Just as the Sun slips away, a dot of green light can appear for a second.",
+    "vi": "Đúng lúc mặt trời lặn hẳn, một đốm sáng xanh lục có thể lóe lên trong một giây."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two green bands float above the setting Sun, seen from Cerro Paranal in Chile",
+      "vi": "Hai dải sáng xanh lục nằm trên mặt trời đang lặn, nhìn từ núi Cerro Paranal ở Chile"
+    },
+    "credit": "G. Lombardi (glphoto.it)/ESO",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://eso.org/public/images/potw1147a/"
+  },
+  "guess": {
+    "question": {
+      "en": "The Sun is setting, and its very last bit turns green. How can that be?",
+      "vi": "Mặt trời đang lặn, và mẩu cuối cùng bỗng hóa xanh lục. Sao lại thế?"
+    },
+    "choices": [
+      {
+        "en": "Green seaweed colors the light",
+        "vi": "Rong biển nhuộm xanh ánh sáng"
+      },
+      {
+        "en": "The Sun gets cooler at night",
+        "vi": "Ban đêm mặt trời nguội đi"
+      },
+      {
+        "en": "Air splits the sunlight",
+        "vi": "Không khí tách ánh nắng ra"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Air bends green light a little more than red light. So the red part of the Sun sets first, and for a moment a bit of green is left above it.",
+      "vi": "Không khí bẻ cong ánh sáng lục nhiều hơn ánh sáng đỏ một chút. Vì thế phần đỏ lặn trước, và trong chốc lát còn sót lại một chút xanh lục ở trên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Sun is going down over the sea. Red, orange, yellow... and then, for one tiny moment, green! This is called the green flash.\n\nSunlight is made of many colors. The air bends each color a little differently. Red goes down first. Green stays a tiny bit longer. Then it is gone too.\n\nPlease do not stare at the Sun, not even in the evening. It can hurt your eyes. Photos are the safe way to see a green flash!",
+      "explorer": "If you think of the air around Earth as a huge, very weak glass prism, the green flash makes sense. When the Sun is low, its light travels a long way through the air and gets bent. Red light is bent the least and blue light the most.\n\nSo there are really many Suns, one in each color, lying almost exactly on top of each other. The red one sets first, then the yellow, then the green. Blue should come last, but the air scatters blue light in all directions, so little of it reaches us. That is why the last color is usually green.\n\nThe green edge is far too thin to notice by itself. It needs a mirage to stretch it. Then we see a green spot for a second or two.\n\nNever stare at the Sun to look for it. The Sun is still strong enough to harm your eyes a few minutes before it sets.",
+      "adult": "The name promises too much. A green flash rarely lights up the sky. Most of the time it is a small green spot on the upper edge of the Sun, and it is gone in a second or two.\n\nTwo things must work together. The first happens at every sunset. Air bends light, and it bends green a little more than red, so the Sun has a green rim at the top and a red one at the bottom. That rim is too thin to see with the naked eye.\n\nThe second is a mirage. When layers of warm and cool air lie near the horizon, they stretch the image of the Sun from top to bottom. The green rim is stretched as well, and it grows large enough to see. That is why a clear view over the sea works so well: water and air seldom have the same temperature.\n\nFor decades some people argued that the green existed only in tired eyes. Stare at something red, then look away, and you see green. But the flash also appears at sunrise, before the eye has looked at the Sun, and in the 1920s Lucien Rudaux photographed it.\n\nPhotos remain the best way to enjoy it. A minute or two too early, the Sun is still bright enough to injure the eye.",
+      "deep_dive": "Astronomer Andrew Young of San Diego State University has collected reports of green flashes for many years. He prefers the plural, because several quite different things share the name.\n\nThe most common kind appears low over water that is warmer than the air. An upside-down image of the Sun sits below the real one. Along the line where the two join, the green edge is stretched into a flat oval for a second or two. Another kind needs a layer of warm air below the eye, so it is best seen from a height. In a rarer one, the setting Sun takes the shape of an hourglass, and much of its upper half can stay green for as long as 15 seconds. Some kinds, such as flashes seen above a bank of clouds, are still not understood.\n\nRarest of all may be the green ray, a beam that seems to shoot up from the horizon. The Dutch sea captain Havinga recorded 303 observations of flashes between 1902 and 1905 and went on sailing for many years, but never saw a ray.\n\nThe eye does play a part. Someone who has stared at a red Sun becomes less sensitive to red, and a yellow stage can then look green. Young points out that this adds to the effect at sunset without being its cause.\n\nIn Antarctica the Sun can slide along the horizon instead of dropping below it. In 1934, members of Richard Byrd's expedition saw a green spot come and go for 35 minutes. Even the Moon can do it: an observer at Paranal in Chile caught a green flash from the setting full Moon.\n\nJules Verne made the sight famous with his novel The Green Ray in 1882. In it, an old Scottish legend says that whoever sees the ray can read their own heart and the hearts of others. Verne made up that legend himself."
+    },
+    "vi": {
+      "kids": "Mặt trời đang lặn xuống biển. Đỏ, cam, vàng... rồi trong một khoảnh khắc bé xíu, xanh lục! Đó gọi là tia chớp lục.\n\nÁnh nắng gồm rất nhiều màu. Không khí bẻ cong mỗi màu một kiểu hơi khác nhau. Màu đỏ lặn trước. Màu lục nán lại thêm một tẹo. Rồi nó cũng biến mất.\n\nEm đừng nhìn chằm chằm vào mặt trời nhé, kể cả lúc chiều tối. Mắt em có thể bị đau đấy. Xem ảnh là cách an toàn để ngắm tia chớp lục!",
+      "explorer": "Nếu coi lớp không khí quanh Trái Đất là một lăng kính khổng lồ nhưng rất yếu, em sẽ hiểu tia chớp lục. Khi mặt trời xuống thấp, ánh sáng của nó phải đi một quãng dài trong không khí và bị bẻ cong. Ánh sáng đỏ bị bẻ ít nhất, ánh sáng xanh lam bị bẻ nhiều nhất.\n\nVậy là thật ra có nhiều mặt trời, mỗi cái một màu, nằm gần như chồng khít lên nhau. Mặt trời đỏ lặn trước, rồi đến vàng, rồi đến lục. Đáng lẽ xanh lam phải là màu cuối, nhưng không khí làm ánh sáng lam tán xạ ra mọi hướng nên rất ít tới được mắt ta. Vì thế màu cuối cùng thường là xanh lục.\n\nViền xanh ấy quá mỏng, bình thường không ai nhận ra. Nó cần một ảo ảnh kéo giãn ra. Khi đó ta mới thấy một đốm xanh lục trong một hai giây.\n\nĐừng bao giờ nhìn chằm chằm vào mặt trời để tìm nó. Vài phút trước khi lặn, mặt trời vẫn đủ mạnh để làm hại mắt em.",
+      "adult": "Cái tên này hứa hẹn hơi quá. Tia chớp lục hiếm khi làm sáng cả bầu trời. Phần lớn nó chỉ là một đốm xanh lục nhỏ ở mép trên mặt trời và biến mất sau một hai giây.\n\nCần có hai điều cùng xảy ra. Điều thứ nhất có ở mọi buổi hoàng hôn. Không khí làm ánh sáng khúc xạ, và ánh sáng lục bị lệch nhiều hơn ánh sáng đỏ một chút, nên mặt trời có viền lục ở trên và viền đỏ ở dưới. Viền này quá mỏng, mắt thường không thấy được.\n\nĐiều thứ hai là ảo ảnh. Khi các lớp khí ấm và mát nằm gần chân trời, chúng kéo giãn hình ảnh mặt trời theo chiều dọc. Viền lục cũng bị kéo giãn theo, đủ lớn để nhìn ra. Vì vậy nơi nhìn thoáng ra biển rất hợp: nước và không khí hiếm khi có cùng nhiệt độ.\n\nSuốt mấy chục năm, có người cho rằng màu lục chỉ nằm trong đôi mắt mỏi. Nhìn lâu vào vật màu đỏ rồi quay đi, ta sẽ thấy màu lục. Nhưng tia chớp lục còn xuất hiện lúc bình minh, khi mắt chưa hề nhìn mặt trời, và vào thập niên 1920, Lucien Rudaux đã chụp được ảnh.\n\nXem ảnh vẫn là cách thưởng thức tốt nhất. Chỉ sớm hơn một hai phút thôi, mặt trời vẫn đủ sáng để làm tổn thương mắt.",
+      "deep_dive": "Nhà thiên văn Andrew Young ở Đại học Bang San Diego đã thu thập các ghi chép về tia chớp lục suốt nhiều năm. Ông thích dùng số nhiều, vì có mấy hiện tượng khá khác nhau cùng mang một tên.\n\nLoại hay gặp nhất xuất hiện sát mặt biển khi nước ấm hơn không khí. Một hình mặt trời lộn ngược nằm bên dưới mặt trời thật. Dọc theo chỗ hai hình nối vào nhau, viền lục bị kéo giãn thành một hình bầu dục dẹt trong một hai giây. Loại khác cần có lớp khí ấm nằm thấp hơn mắt người xem, nên đứng trên cao dễ thấy hơn. Ở một loại hiếm hơn, mặt trời có dạng đồng hồ cát và một phần lớn của nó hóa lục, lâu đến 15 giây. Vài loại, chẳng hạn tia chớp trên nóc một dải mây, đến nay vẫn chưa giải thích được.\n\nHiếm nhất có lẽ là tia lục, một luồng sáng như bắn thẳng lên từ chân trời. Thuyền trưởng Hà Lan Havinga ghi lại 303 lần quan sát tia chớp lục từ năm 1902 đến 1905 rồi còn đi biển thêm nhiều năm, mà chưa bao giờ thấy tia lục.\n\nMắt người cũng góp phần. Ai nhìn lâu vào mặt trời đỏ sẽ kém nhạy với màu đỏ, và khi đó giai đoạn màu vàng có thể trông thành lục. Young nhấn mạnh rằng điều này làm hiệu ứng lúc hoàng hôn rõ hơn, nhưng không phải là nguyên nhân.\n\nỞ Nam Cực, mặt trời có thể trượt dọc theo chân trời thay vì lặn xuống. Năm 1934, các thành viên đoàn thám hiểm của Richard Byrd thấy một đốm lục lúc hiện lúc tắt suốt 35 phút. Ngay cả mặt trăng cũng làm được: một người quan sát ở Paranal, Chile, đã chụp được tia chớp lục từ trăng tròn đang lặn.\n\nJules Verne làm cho cảnh tượng này nổi tiếng nhờ tiểu thuyết Tia lục năm 1882. Trong truyện có một truyền thuyết Scotland cổ, kể rằng ai thấy tia lục sẽ đọc được lòng mình và lòng người khác. Truyền thuyết ấy do chính Verne bịa ra."
+    }
+  },
+  "didYouKnow": {
+    "en": "Even the Moon can end with a green flash. An observer in Chile photographed one as the full Moon was setting.",
+    "vi": "Ngay cả mặt trăng cũng có thể lóe lên màu lục khi lặn. Một người quan sát ở Chile đã chụp được cảnh đó vào lúc trăng tròn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "green flash",
+        "vi": "tia chớp lục"
+      },
+      "meaning": {
+        "en": "A spot of green light seen for a moment above the rising or setting Sun.",
+        "vi": "Đốm sáng xanh lục hiện ra trong chốc lát phía trên mặt trời lúc mọc hoặc lặn."
+      }
+    },
+    {
+      "term": {
+        "en": "prism",
+        "vi": "lăng kính"
+      },
+      "meaning": {
+        "en": "A piece of glass that spreads white light into colors.",
+        "vi": "Khối thủy tinh tách ánh sáng trắng thành nhiều màu."
+      }
+    },
+    {
+      "term": {
+        "en": "scatter",
+        "vi": "tán xạ"
+      },
+      "meaning": {
+        "en": "To send light off in many directions.",
+        "vi": "Làm ánh sáng tỏa đi nhiều hướng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which color of the Sun goes down first?",
+        "vi": "Màu nào của mặt trời lặn trước?"
+      },
+      "choices": [
+        {
+          "en": "Green",
+          "vi": "Xanh lục"
+        },
+        {
+          "en": "Red",
+          "vi": "Đỏ"
+        },
+        {
+          "en": "Blue",
+          "vi": "Xanh lam"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Air bends red light the least, so the red part sets a moment before the green.",
+        "vi": "Không khí bẻ cong ánh sáng đỏ ít nhất, nên phần đỏ lặn trước phần lục một chút."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the safe way to see a green flash?",
+        "vi": "Cách nào an toàn để ngắm tia chớp lục?"
+      },
+      "choices": [
+        {
+          "en": "Look at photos",
+          "vi": "Xem ảnh chụp"
+        },
+        {
+          "en": "Stare at the Sun for an hour",
+          "vi": "Nhìn mặt trời suốt một giờ"
+        },
+        {
+          "en": "Look through a telescope",
+          "vi": "Nhìn qua kính thiên văn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The Sun can hurt your eyes, even when it is low. A photo cannot.",
+        "vi": "Mặt trời có thể làm hại mắt, kể cả lúc xuống thấp. Còn ảnh thì không."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-mirage",
+    "why-the-sky-is-blue",
+    "what-are-light-pillars",
+    "what-is-a-fata-morgana"
+  ],
+  "sources": [
+    {
+      "title": "European Southern Observatory: A double green flash",
+      "url": "https://eso.org/public/images/potw1147a/"
+    },
+    {
+      "title": "European Southern Observatory: Rare Moon green flash captured",
+      "url": "https://eso.org/public/images/potw1117a/"
+    },
+    {
+      "title": "San Diego State University, Andrew T. Young: Explaining green flashes",
+      "url": "https://aty.sdsu.edu/explain/explain.html"
+    },
+    {
+      "title": "San Diego State University, Andrew T. Young: Green flashes at a glance",
+      "url": "https://aty.sdsu.edu/papers/Zenit/glance.html"
+    },
+    {
+      "title": "San Diego State University, Andrew T. Young: The green ray",
+      "url": "https://aty.sdsu.edu/observing/greenray.html"
+    },
+    {
+      "title": "Wikipedia: Green flash",
+      "url": "https://en.wikipedia.org/wiki/Green_flash"
+    },
+    {
+      "title": "Wikipedia: The Green Ray",
+      "url": "https://en.wikipedia.org/wiki/The_Green_Ray"
+    }
+  ]
+}
