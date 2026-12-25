@@ -12,14 +12,11 @@
     "vi": "Người Maya có lịch 260 ngày, lịch 365 ngày, và một bộ lịch cứ thế đếm mãi."
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC BY 2.0",
-    "sourceUrl": "https://example.org"
+      "en": "Drawing of twelve cards with Maya numbers. A shell is zero, a dot is one and a bar is five.",
+      "vi": "Tranh vẽ mười hai tấm thẻ ghi số của người Maya. Vỏ sò là không, dấu chấm là một, vạch ngang là năm."
+    }
   },
   "guess": {
     "question": {
