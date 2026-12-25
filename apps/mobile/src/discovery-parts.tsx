@@ -6,17 +6,24 @@ import type { ListedDiscovery } from "./discovery-library.ts";
 import { PictureCard } from "./picture.tsx";
 import { SPACE } from "./theme.ts";
 import { Button, Card, Emoji, Heading, Mark, Txt } from "./ui.tsx";
-import { useDiscoveryPhoto } from "./use-discoveries.ts";
+import { useCardPicture } from "./use-discoveries.ts";
 import { openDiscovery } from "./wonder-card.tsx";
 
 // A Discovery in a list, as a tile when it gets a width. The whole card opens it.
-export function DiscoveryCard({ card, saved, testID, width }: { card: ListedDiscovery; saved: boolean; testID?: string; width?: number | undefined }) {
+export function DiscoveryCard({ card, saved, testID, width, onScreen = false }: {
+  card: ListedDiscovery;
+  saved: boolean;
+  testID?: string;
+  width?: number | undefined;
+  // Our server is asked for the cover only while this is true.
+  onScreen?: boolean;
+}) {
   const { locale } = useApp();
   const t = UI[locale];
   return (
     <PictureCard
       testID={testID ?? `discovery-card-${card.slug}`}
-      art={<Cover card={card} />}
+      art={<Cover card={card} onScreen={onScreen} />}
       title={card.title[locale]}
       note={card.hook[locale]}
       width={width}
@@ -28,12 +35,12 @@ export function DiscoveryCard({ card, saved, testID, width }: { card: ListedDisc
   );
 }
 
-// Its photo when the phone has it. Its icon on its own color until then, and
-// always when the picture is a drawing that gives the guess away.
-function Cover({ card }: { card: ListedDiscovery }) {
+// Its photo, or its icon on its own color until that is here. A drawing never
+// shows, because it gives the guess away.
+function Cover({ card, onScreen }: { card: ListedDiscovery; onScreen: boolean }) {
   const { theme } = useApp();
-  const photo = useDiscoveryPhoto(card.slug);
-  if (photo) return <Image source={{ uri: photo }} resizeMode="cover" resizeMethod="resize" style={{ width: "100%", height: "100%" }} accessible={false} />;
+  const { address, broken } = useCardPicture(card, onScreen);
+  if (address) return <Image testID={`discovery-cover-${card.slug}`} source={{ uri: address }} onError={broken} resizeMode="cover" resizeMethod="resize" style={{ width: "100%", height: "100%" }} accessible={false} />;
   return (
     <View style={{ width: "100%", height: "100%", alignItems: "center", justifyContent: "center", backgroundColor: theme.world(card.color).soft }}>
       <Emoji size={64}>{card.icon}</Emoji>

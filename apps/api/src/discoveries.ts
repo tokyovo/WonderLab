@@ -10,7 +10,8 @@ export type DiscoveryStore = {
   listTag(): Promise<string | null>;
   cards(): Promise<readonly StoredCard[]>;
   get(slug: string): Promise<StoredDiscovery | null>;
-  picture(slug: string, version: string): Promise<ReadableStream | Uint8Array<ArrayBuffer> | null>;
+  // A file by its name from pictureKey or coverKey.
+  picture(key: string): Promise<ReadableStream | Uint8Array<ArrayBuffer> | null>;
 };
 
 export const noDiscoveries: DiscoveryStore = { listTag: async () => null, cards: async () => [], get: async () => null, picture: async () => null };
@@ -19,6 +20,11 @@ export const noDiscoveries: DiscoveryStore = { listTag: async () => null, cards:
 // show a newer or older picture. scripts/seed-discoveries.ts writes these.
 export function pictureKey(slug: string, version: string): string {
   return `discoveries/${slug}/${version}.jpg`;
+}
+
+// The small picture for a card in the list. Drawings have none.
+export function coverKey(slug: string, version: string): string {
+  return `discoveries/${slug}/${version}-cover.jpg`;
 }
 
 const isVersion = (value: string): boolean => /^[0-9a-f]{16}$/.test(value);
@@ -43,17 +49,19 @@ export async function answerDiscoveries(path: string, url: URL, request: Request
     return json(`{"discoveries":[${cards.map((card) => `{"version":"${card.version}","card":${card.cardJson}}`).join(",")}]}`, headers);
   }
 
-  const [, slug = "", picture] = path.match(/^\/api\/discoveries\/([^/]+)(\/picture)?$/) ?? [];
+  const [, slug = "", file] = path.match(/^\/api\/discoveries\/([^/]+)(?:\/(picture|cover))?$/) ?? [];
   if (!isTopicSlug(slug)) return null;
-  if (!picture) {
+  if (!file) {
     const found = await store.get(slug);
     return found && json(`{"version":"${found.version}","discovery":${found.itemJson}}`);
   }
 
   const asked = url.searchParams.get("v");
   if (asked !== null && !isVersion(asked)) return null;
+  // The list names a version with every card, so a cover is never asked for without one.
+  if (file === "cover" && asked === null) return null;
   const version = asked ?? (await store.get(slug))?.version;
-  const body = version === undefined ? null : await store.picture(slug, version);
+  const body = version === undefined ? null : await store.picture((file === "cover" ? coverKey : pictureKey)(slug, version));
   if (!body) return null;
   return new Response(body, {
     headers: {

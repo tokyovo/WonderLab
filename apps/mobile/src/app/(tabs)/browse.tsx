@@ -8,7 +8,7 @@ import {
   type TopicSummary,
 } from "@wonderlab/shared";
 import { useFocusEffect } from "expo-router";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { FlatList, Pressable, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
@@ -28,6 +28,7 @@ import type { LibraryState, ListedDiscovery } from "../../discovery-library.ts";
 import { DiscoveryCard, Unreachable } from "../../discovery-parts.tsx";
 import { GRID_GAP } from "../../grid.ts";
 import { Icon } from "../../icon.tsx";
+import { createOnScreen, type OnScreen } from "../../on-screen.ts";
 import { Pager, SectionTabs, WordTabs } from "../../page-parts.tsx";
 import { pageOf } from "../../pages.ts";
 import { PictureCard, PictureGrid } from "../../picture.tsx";
@@ -64,6 +65,11 @@ export default function BrowseScreen() {
   const list = useRef<FlatList<Entry>>(null);
   const headerHeight = useRef(0);
   const isOpen = useIsOpen();
+  const [seen] = useState(createOnScreen);
+  // A list may not get another one of these while it is on the screen.
+  const [onSeen] = useState(() => ({ viewableItems }: { viewableItems: readonly { readonly item: Entry }[] }) => {
+    seen.set(viewableItems.flatMap(({ item }) => (item.kind === "discovery" ? [item.card.slug] : [])));
+  });
   const { cell, columns } = useGrid(118, 2);
   // Alone in its row, a card lays its picture beside its words.
   const width = columns > 1 ? cell : undefined;
@@ -149,11 +155,13 @@ export default function BrowseScreen() {
         numColumns={columns}
         {...(columns > 1 ? { columnWrapperStyle: { gap: GRID_GAP } } : {})}
         initialNumToRender={4}
+        onViewableItemsChanged={onSeen}
+        viewabilityConfig={SEEN}
         windowSize={7}
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={[styles.screen, { gap: GRID_GAP }]}
         renderItem={({ item }) =>
-          item.kind === "topic" ? <TopicCard topic={item.topic} locked={!isOpen(item.topic.slug)} width={width} /> : <DiscoveryCard card={item.card} saved={saved.has(item.card.slug)} width={width} />
+          item.kind === "topic" ? <TopicCard topic={item.topic} locked={!isOpen(item.topic.slug)} width={width} /> : <ListedCard card={item.card} saved={saved.has(item.card.slug)} width={width} seen={seen} />
         }
         ListHeaderComponent={
           <View style={{ gap: SPACE.md }} onLayout={(event) => (headerHeight.current = event.nativeEvent.layout.height)}>
@@ -195,7 +203,7 @@ export default function BrowseScreen() {
                 {today ? (
                   <View testID="discovery-today" style={{ gap: SPACE.sm }}>
                     <Heading size={22}>{t.discoveryToday}</Heading>
-                    <DiscoveryCard testID="discovery-today-card" card={today} saved={saved.has(today.slug)} />
+                    <DiscoveryCard testID="discovery-today-card" card={today} saved={saved.has(today.slug)} onScreen />
                     {visible.length > 0 ? <Heading size={22}>{t.discoveryMore}</Heading> : null}
                   </View>
                 ) : null}
@@ -216,6 +224,14 @@ export default function BrowseScreen() {
       />
     </SafeAreaView>
   );
+}
+
+// A card that only flies past in a quick scroll does not count.
+const SEEN = { itemVisiblePercentThreshold: 10, minimumViewTime: 150 };
+
+function ListedCard({ card, saved, width, seen }: { card: ListedDiscovery; saved: boolean; width: number | undefined; seen: OnScreen }) {
+  const onScreen = useSyncExternalStore(seen.subscribe, () => seen.has(card.slug));
+  return <DiscoveryCard card={card} saved={saved} width={width} onScreen={onScreen} />;
 }
 
 const NO_CARDS: readonly ListedDiscovery[] = [];

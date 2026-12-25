@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { discoveryCard, parseDiscovery, type Discovery } from "@wonderlab/shared";
+import { coverKey, pictureKey } from "../src/discoveries.ts";
 
 export type SeedItem = { readonly item: Discovery; readonly version: string };
 
@@ -29,17 +30,30 @@ export function inTurns(items: readonly SeedItem[]): SeedItem[] {
     .map(({ each }) => each);
 }
 
+export type Upload = { readonly key: string; readonly file: string };
+
+// Every picture, and a cover for each card that says it has one.
+export function uploads(items: readonly SeedItem[], pictureFile: (slug: string) => string, coverFile: (slug: string) => string): { readonly pictures: readonly Upload[]; readonly covers: readonly Upload[] } {
+  return {
+    pictures: items.map(({ item, version }) => ({ key: pictureKey(item.slug, version), file: pictureFile(item.slug) })),
+    covers: items.filter(({ item }) => discoveryCard(item).cover).map(({ item, version }) => ({ key: coverKey(item.slug, version), file: coverFile(item.slug) })),
+  };
+}
+
 // D1 refuses a longer statement. An item is about 20,000 bytes.
 const MAX_STATEMENT_BYTES = 100_000;
 
 const quote = (value: string): string => `'${value.replaceAll("'", "''")}'`;
 
 export function discoverySql(items: readonly SeedItem[]): string {
+  const cards = items.map(({ item }) => JSON.stringify(discoveryCard(item)));
   const rows = items.map(({ item, version }, order) => {
-    const row = `INSERT INTO discoveries (slug, sort_order, version, card_json, item_json) VALUES (${[quote(item.slug), order, quote(version), quote(JSON.stringify(discoveryCard(item))), quote(JSON.stringify(item))].join(", ")});`;
+    const row = `INSERT INTO discoveries (slug, sort_order, version, card_json, item_json) VALUES (${[quote(item.slug), order, quote(version), quote(cards[order]!), quote(JSON.stringify(item))].join(", ")});`;
     if (Buffer.byteLength(row) > MAX_STATEMENT_BYTES) throw new Error(`${item.slug} is too long for D1`);
     return row;
   });
-  const tag = shortHash(items.map(({ item, version }) => `${item.slug}:${version}`).join("\n"));
+  // The cards count too: a new field on them changes no version, and phones that
+  // hold the old list would never hear of it.
+  const tag = shortHash(items.map(({ version }, order) => `${version}:${cards[order]}`).join("\n"));
   return `${["DELETE FROM discoveries;", ...rows, `INSERT OR REPLACE INTO discovery_list (id, tag) VALUES (1, ${quote(tag)});`].join("\n")}\n`;
 }
