@@ -1,0 +1,187 @@
+{
+  "slug": "what-are-sun-dogs",
+  "category": "strange",
+  "color": "sky",
+  "icon": "🌤️",
+  "title": {
+    "en": "Three suns in one sky",
+    "vi": "Ba mặt trời trên một bầu trời"
+  },
+  "hook": {
+    "en": "Some days the Sun has a bright, colorful twin on each side.",
+    "vi": "Có hôm, hai bên mặt trời hiện ra hai đốm sáng nhiều màu như anh em sinh đôi."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A sun dog beside a pale ring at the South Pole. A dark disc hides the Sun itself",
+      "vi": "Mặt trời giả nằm cạnh một vòng sáng mờ ở Nam Cực. Chiếc đĩa sẫm màu che mặt trời thật"
+    },
+    "credit": "Commander John Bortniak, NOAA Corps",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halo_and_sun_dog_-_NOAA.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Two bright spots shine beside the Sun. What makes them?",
+      "vi": "Hai đốm sáng nằm hai bên mặt trời. Chúng từ đâu mà có?"
+    },
+    "choices": [
+      {
+        "en": "Two far-off stars seen in daytime",
+        "vi": "Hai ngôi sao xa hiện giữa ban ngày"
+      },
+      {
+        "en": "The Sun mirrored in the sea",
+        "vi": "Bóng mặt trời phản chiếu trên biển"
+      },
+      {
+        "en": "Tiny ice crystals in the air",
+        "vi": "Tinh thể băng li ti giữa trời"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "High, thin clouds are full of flat, six-sided bits of ice. They bend sunlight to the side, so we see a bright spot to the left, to the right, or both.",
+      "vi": "Những đám mây mỏng trên cao chứa đầy mảnh băng dẹt hình sáu cạnh. Chúng bẻ ánh nắng sang bên, nên ta thấy đốm sáng ở bên trái, bên phải hoặc cả hai bên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look, three suns! The big one in the middle is real. The two bright spots beside it are called sun dogs.\n\nThey are made by ice. High up in thin clouds float tiny bits of ice. Each one is flat and has six sides. When sunlight goes through them, it bends. Then we see a bright spot next to the Sun, often with a little red and blue.\n\nNever stare at the Sun! Stand so that a house or a tree hides it, then look to the side.",
+      "explorer": "Sun dogs can show up on a cold winter morning, but also on a hot summer day. They only need ice, and high up in the sky it is always cold enough for some.\n\nThe ice floats in thin, wispy clouds. Many of the crystals are flat plates with six sides, and they drift down lying level, like falling leaves on a calm day. Light enters one side of a plate and leaves through another. On the way it is bent by at least 22 degrees. That is why the bright spots stand at the same height as the Sun, but a good distance to the left and right.\n\nBending also splits the light into colors. The side nearest the Sun is red, and the outer side is bluish.\n\nTo find one, block the Sun with a building. Then stretch out your arm and spread your hand: a sun dog is about one hand away.",
+      "adult": "Sun dogs are far more common than most people realize. An observing guide says that in Europe and North America, someone who keeps looking can see one about twice a week. They are easy to miss, because we rightly avoid looking toward the Sun.\n\nThey are made in thin, high clouds of ice. The crystals act as tiny prisms with six sides. Flat, plate-shaped ones settle with their broad faces level, so they send light sideways, and we get one bright spot to the left and one to the right. Crystals that tumble in every direction bend light by the same angle in all directions. They draw a complete ring around the Sun, called a halo. Often you see both together, with the sun dogs sitting on or just outside the ring.\n\nThey look best when the Sun is low. As it climbs, the light passes through the plates at a slant, and the spots move farther outward.\n\nIn very cold places the crystals can float close to the ground. This glittering air is called diamond dust, and it can produce splendid displays. A bright Moon can have \"dogs\" too, although that is rare.\n\nHalos were long used to predict weather. There is some sense in that: the high clouds that make them often arrive ahead of a front.",
+      "deep_dive": "Why 22 degrees? Light that passes through two sides of a six-sided crystal, skipping one side between them, meets a prism with an angle of 60 degrees. Ice bends light in such a prism by 22 degrees at the least. Turn the crystal a little, and the bend hardly changes, so a great deal of light piles up at that angle. The edge toward the Sun is therefore sharp, while the outer side fades into a pale tail. Red light is bent the least and ends up on the inside.\n\nThe shape tells you about the ice. Large plates wobble more as they fall, and that makes a sun dog taller.\n\nThe scientific name is parhelion, from Greek for \"beside the Sun\". Aristotle mentioned two mock suns that rose with the Sun and followed it until sunset. He also noted that they stand at the side, never above or below.\n\nSuch a sight could stir people deeply. Before the Battle of Mortimer's Cross in England in 1461, three suns are said to have appeared. According to the story, the young commander Edward calmed his troops by saying that they stood for the three sons of his father. On April 20, 1535, rings and mock suns shone over Stockholm, and a church reformer had the sight painted. That picture is lost. The one that hangs in Stockholm's old cathedral was long taken for the original, until rings in its wood showed that the trees were still growing in the early 1600s. It is a copy from 1636.\n\nOther worlds have ice clouds as well. In December 2021, NASA's rover Perseverance photographed a ring around the Sun on Mars. It was the first halo of its kind seen beyond Earth. It was a ring, not a pair of sun dogs, and the crystals behind it were six-sided columns of frozen water."
+    },
+    "vi": {
+      "kids": "Nhìn kìa, ba mặt trời! Mặt trời to ở giữa là thật. Hai đốm sáng hai bên gọi là mặt trời giả.\n\nChúng do băng tạo ra đấy. Tít trên cao, trong những đám mây mỏng, có rất nhiều mảnh băng tí hon. Mảnh nào cũng dẹt và có sáu cạnh. Ánh nắng đi qua thì bị bẻ cong. Thế là em thấy một đốm sáng cạnh mặt trời, thường có chút màu đỏ và xanh.\n\nĐừng bao giờ nhìn thẳng vào mặt trời nhé! Em hãy đứng sao cho ngôi nhà hay cái cây che mặt trời đi, rồi nhìn sang bên cạnh.",
+      "explorer": "Mặt trời giả có thể xuất hiện vào sáng mùa đông giá rét, mà cũng có thể vào một ngày hè nóng nực. Nó chỉ cần có băng, mà tít trên cao thì lúc nào cũng đủ lạnh để có băng.\n\nBăng nằm trong những đám mây mỏng như sợi tơ. Nhiều tinh thể có dạng tấm dẹt sáu cạnh, rơi xuống từ từ trong tư thế nằm ngang, như chiếc lá rơi ngày lặng gió. Ánh sáng đi vào một cạnh rồi ra ở cạnh khác, và bị bẻ lệch ít nhất 22 độ. Vì vậy hai đốm sáng ở ngang tầm mặt trời nhưng cách một quãng khá xa về bên trái và bên phải.\n\nKhi bị bẻ lệch, ánh sáng còn tách thành nhiều màu. Phía gần mặt trời có màu đỏ, phía ngoài hơi xanh.\n\nMuốn tìm mặt trời giả, em hãy lấy một tòa nhà che mặt trời. Rồi duỗi thẳng tay, xòe bàn tay ra: đốm sáng cách mặt trời chừng một gang tay như thế.",
+      "adult": "Mặt trời giả hay gặp hơn nhiều người tưởng. Theo một trang hướng dẫn quan sát, ở châu Âu và Bắc Mỹ, ai chịu khó để ý có thể thấy trung bình mỗi tuần hai lần. Chúng dễ bị bỏ lỡ, vì ta vốn tránh nhìn về phía mặt trời, và tránh như thế là đúng.\n\nChúng sinh ra trong những đám mây ti mỏng, rất cao và toàn băng. Mỗi tinh thể là một lăng kính tí hon sáu cạnh. Loại dẹt như chiếc đĩa rơi xuống với mặt rộng nằm ngang nên hắt ánh sáng sang hai bên, tạo một đốm bên trái và một đốm bên phải. Loại xoay lung tung thì bẻ ánh sáng với cùng góc ấy nhưng về mọi phía. Chúng vẽ nên cả một vòng tròn quanh mặt trời, gọi là quầng. Ta thường thấy cả hai cùng lúc, với đốm sáng nằm ngay trên vòng hoặc hơi chếch ra ngoài.\n\nLúc mặt trời xuống thấp là lúc dễ thấy nhất. Mặt trời càng lên cao, ánh sáng đi qua các tấm băng càng xiên, và hai đốm càng dạt ra xa.\n\nỞ nơi rất lạnh, tinh thể băng có thể lơ lửng ngay gần mặt đất. Lớp không khí lấp lánh ấy gọi là bụi kim cương và có thể tạo ra những màn trình diễn lộng lẫy. Trăng sáng cũng có thể có \"mặt trăng giả\", tuy rất hiếm.\n\nNgày xưa người ta hay nhìn quầng để đoán thời tiết. Điều đó có phần hợp lý, vì những đám mây cao tạo ra quầng thường đến trước một khối thời tiết mới.",
+      "deep_dive": "Vì sao lại là 22 độ? Khi ánh sáng đi vào một cạnh của tinh thể sáu cạnh rồi ra ở cạnh cách đó một cạnh, nó như đi qua lăng kính có góc 60 độ. Lăng kính băng như vậy bẻ lệch ánh sáng ít nhất 22 độ. Nếu xoay nhẹ tinh thể, góc lệch hầu như không đổi, nên rất nhiều ánh sáng dồn về góc này. Vì thế mép phía mặt trời sắc nét, còn phía ngoài nhạt dần thành một vệt đuôi. Ánh sáng đỏ bị lệch ít nhất nên nằm phía trong.\n\nHình dạng đốm sáng cũng kể cho ta về băng. Những tấm băng lớn chao đảo nhiều hơn khi rơi, làm mặt trời giả trông cao hơn.\n\nTên khoa học của nó là parhelion, tiếng Hy Lạp nghĩa là \"bên cạnh mặt trời\". Aristotle từng nhắc đến hai mặt trời giả mọc cùng mặt trời thật và theo nó đến tận lúc lặn. Ông còn nhận xét rằng chúng luôn ở bên cạnh, không bao giờ ở trên hay dưới.\n\nCảnh tượng ấy có thể làm lòng người xao động. Trước trận Mortimer's Cross ở Anh năm 1461, tương truyền có ba mặt trời hiện ra. Chuyện kể rằng vị chỉ huy trẻ Edward trấn an quân lính bằng cách nói đó là hình ảnh ba người con trai của cha ông. Ngày 20 tháng 4 năm 1535, những vòng sáng và mặt trời giả hiện trên bầu trời Stockholm, và một nhà cải cách tôn giáo đã cho vẽ lại. Bức tranh ấy đã thất lạc. Bức đang treo trong nhà thờ lớn cổ của Stockholm từng được coi là bản gốc suốt một thời gian dài, cho tới khi vòng gỗ cho thấy cây lấy gỗ vẫn còn sống vào đầu thế kỷ 17. Đó là bản sao năm 1636.\n\nCác thế giới khác cũng có mây băng. Tháng 12 năm 2021, xe tự hành Perseverance của NASA chụp được một vòng sáng quanh mặt trời trên Sao Hỏa. Đó là quầng đầu tiên thuộc loại này được thấy bên ngoài Trái Đất. Nó là một chiếc vòng chứ không phải cặp mặt trời giả, do những tinh thể nước đóng băng hình cột sáu cạnh tạo nên."
+    }
+  },
+  "didYouKnow": {
+    "en": "A bright Moon can have a pair of ghostly twins too. They are called moon dogs, and they are rare.",
+    "vi": "Trăng sáng cũng có thể có cặp sinh đôi mờ ảo như thế. Chúng được gọi là mặt trăng giả và rất hiếm gặp."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sun dog",
+        "vi": "mặt trời giả"
+      },
+      "meaning": {
+        "en": "A bright spot beside the Sun, made by ice crystals in the air.",
+        "vi": "Đốm sáng cạnh mặt trời, do tinh thể băng trong không khí tạo ra."
+      }
+    },
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid whose tiny parts are lined up in a regular pattern.",
+        "vi": "Chất rắn có các hạt nhỏ xếp ngay ngắn theo một kiểu lặp lại."
+      }
+    },
+    {
+      "term": {
+        "en": "halo",
+        "vi": "quầng"
+      },
+      "meaning": {
+        "en": "A ring of light around the Sun or the Moon.",
+        "vi": "Vòng sáng bao quanh mặt trời hoặc mặt trăng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How many sides do the tiny bits of ice have?",
+        "vi": "Những mảnh băng tí hon có mấy cạnh?"
+      },
+      "choices": [
+        {
+          "en": "Six",
+          "vi": "Sáu"
+        },
+        {
+          "en": "Three",
+          "vi": "Ba"
+        },
+        {
+          "en": "Ten",
+          "vi": "Mười"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They are flat and six-sided, and light bends as it passes through.",
+        "vi": "Chúng dẹt và có sáu cạnh, ánh sáng đi qua thì bị bẻ cong."
+      }
+    },
+    {
+      "question": {
+        "en": "What is the safe way to look for a sun dog?",
+        "vi": "Tìm mặt trời giả thế nào cho an toàn?"
+      },
+      "choices": [
+        {
+          "en": "Look at the Sun for a long time",
+          "vi": "Nhìn mặt trời thật lâu"
+        },
+        {
+          "en": "Hide the Sun behind a house",
+          "vi": "Để ngôi nhà che mặt trời"
+        },
+        {
+          "en": "Use a big magnifying glass",
+          "vi": "Dùng một chiếc kính lúp to"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Staring at the Sun can hurt your eyes. Block it first, then look beside it.",
+        "vi": "Nhìn thẳng vào mặt trời có thể làm hại mắt. Hãy che nó đi rồi mới nhìn sang bên cạnh."
+      }
+    }
+  ],
+  "related": [
+    "what-are-light-pillars",
+    "what-is-a-moonbow",
+    "how-rainbows-form",
+    "what-are-noctilucent-clouds"
+  ],
+  "sources": [
+    {
+      "title": "National Weather Service: Halos, sundogs and sun pillars",
+      "url": "https://www.weather.gov/arx/why_halos_sundogs_pillars"
+    },
+    {
+      "title": "UK Met Office: Optical effects",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/optical-effects"
+    },
+    {
+      "title": "Royal Meteorological Society: Haloes and sun dogs",
+      "url": "https://www.rmets.org/metmatters/haloes-and-sun-dogs"
+    },
+    {
+      "title": "Atmospheric Optics: Sundogs",
+      "url": "https://www.atoptics.co.uk/blog/sundogs-sun-dogs-parhelia-mock-suns/"
+    },
+    {
+      "title": "NASA Technical Reports: Halo displays seen by the Perseverance rover (2022)",
+      "url": "https://ntrs.nasa.gov/citations/20220013651"
+    },
+    {
+      "title": "Wikipedia: Sun dog",
+      "url": "https://en.wikipedia.org/wiki/Sun_dog"
+    },
+    {
+      "title": "Wikipedia: Vädersolstavlan",
+      "url": "https://en.wikipedia.org/wiki/V%C3%A4dersolstavlan"
+    }
+  ]
+}
