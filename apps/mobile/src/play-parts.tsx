@@ -1,18 +1,13 @@
 // What every step of the player shares: the bar on top and the button below.
-import { router } from "expo-router";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { Pressable, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
+import { goBack } from "./back-button.tsx";
 import { UI, fill } from "./copy.ts";
 import type { IconName } from "./icon.tsx";
 import type { Narration } from "./listen-bar.tsx";
 import { PAGE_WIDTH, SPACE, type World } from "./theme.ts";
 import { BigButton, RoundButton, Txt } from "./ui.tsx";
-
-function leave() {
-  if (router.canGoBack()) router.back();
-  else router.replace("/");
-}
 
 // `children` takes the place of the step's name.
 export function Header({ step, world, narration, children }: { step: number; world: World; narration: Narration; children?: ReactNode }) {
@@ -25,7 +20,7 @@ export function Header({ step, world, narration, children }: { step: number; wor
   return (
     <View style={{ paddingHorizontal: SPACE.md, paddingTop: SPACE.xs, gap: SPACE.xs }}>
       <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}>
-        <RoundButton testID="play-close" label={t.close} icon="close" onPress={leave} />
+        <RoundButton testID="play-close" label={t.close} icon="close" onPress={goBack} />
         <View style={{ flex: 1, gap: SPACE.xs, alignItems: "center" }}>
           <View
             accessible

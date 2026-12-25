@@ -60,7 +60,7 @@ function PathHeader({ path }: { path: ReadyPath }) {
         <Emoji size={48}>{path.icon}</Emoji>
       </View>
       <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: theme.size(180), gap: SPACE.xs }}>
-        <Heading size={28}>{path.name[locale]}</Heading>
+        <Heading size={30}>{path.name[locale]}</Heading>
         <View style={{ height: 10, borderRadius: RADIUS.pill, overflow: "hidden", backgroundColor: palette.well, borderWidth: highContrast ? 1 : 0, borderColor: palette.ink }}>
           <View style={{ height: 10, width: `${(found / path.wonders.length) * 100}%`, backgroundColor: world.deep }} />
         </View>

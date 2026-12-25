@@ -1,11 +1,11 @@
 import { getTopicBySlug, type Wonder } from "@wonderlab/shared";
 import { useLocalSearchParams } from "expo-router";
-import { Stack } from "expo-router/stack";
 import { useAccess, useApp } from "../../app-provider.tsx";
 import { UI } from "../../copy.ts";
 import { LockedWonder } from "../../locked.tsx";
 import { Player } from "../../play-screen.tsx";
-import { Art, Screen, Txt } from "../../ui.tsx";
+import { PlainScreen } from "../../reading-screen.tsx";
+import { Art, Txt } from "../../ui.tsx";
 import { getWonder } from "../../wonders.ts";
 
 export default function PlayScreen() {
@@ -14,24 +14,16 @@ export default function PlayScreen() {
   const wonder = typeof slug === "string" ? getWonder(slug) : null;
   if (wonder) return <Gate key={wonder.slug} wonder={wonder} />;
   return (
-    <Screen testID="screen-play-not-found" edges={["bottom"]}>
-      <Stack.Screen options={{ headerShown: true, title: "" }} />
+    <PlainScreen testID="screen-play-not-found">
       <Txt>{UI[locale].notFound}</Txt>
-    </Screen>
+    </PlainScreen>
   );
 }
 
 function Gate({ wonder }: { wonder: Wonder }) {
   const { locale } = useApp();
   const access = useAccess(wonder.slug);
-  if (access === "open") {
-    return (
-      <>
-        <Stack.Screen options={{ headerShown: false }} />
-        <Player wonder={wonder} />
-      </>
-    );
-  }
+  if (access === "open") return <Player wonder={wonder} />;
   const picture = getTopicBySlug(wonder.slug)?.illustrationSvg;
   return (
     <LockedWonder

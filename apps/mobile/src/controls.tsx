@@ -14,8 +14,9 @@ import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
 import { Icon, type IconName } from "./icon.tsx";
 import { ListenBar, type Narration } from "./listen-bar.tsx";
+import { SwitchRow } from "./switch-row.tsx";
 import { MIN_TOUCH, RADIUS, SPACE } from "./theme.ts";
-import { Button, Card, ChoiceGroup, Txt } from "./ui.tsx";
+import { Card, ChoiceGroup, Txt } from "./ui.tsx";
 
 const MODE_LABELS: Record<ReadingMode, { label: string; spoken: string }> = {
   en: { label: "EN", spoken: "English" },
@@ -90,12 +91,12 @@ export function ComfortPanel() {
         options={FONT_SCALES.map((scale) => ({ value: scale, label: FONT_LABELS[scale] }))}
         onChange={(fontScale) => dispatch({ type: "setFontScale", fontScale })}
       />
-      <Button
-        role="switch"
+      <SwitchRow
         testID="high-contrast-toggle"
         label={t.highContrast}
-        active={state.prefs.highContrast}
-        onPress={() => dispatch({ type: "setHighContrast", on: !state.prefs.highContrast })}
+        spoken={t.highContrast}
+        on={state.prefs.highContrast}
+        onChange={() => dispatch({ type: "setHighContrast", on: !state.prefs.highContrast })}
       />
     </View>
   );

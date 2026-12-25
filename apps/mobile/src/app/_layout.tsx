@@ -1,8 +1,11 @@
 import { Stack } from "expo-router/stack";
 import { StatusBar } from "expo-status-bar";
+import { View } from "react-native";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { AppProvider, useApp } from "../app-provider.tsx";
+import { BackButton } from "../back-button.tsx";
 import { UI } from "../copy.ts";
+import { SPACE } from "../theme.ts";
 import { BigButton, Emoji, Heading, Screen, Txt } from "../ui.tsx";
 import { Welcome } from "../welcome.tsx";
 
@@ -15,7 +18,13 @@ function RootStack() {
     <Stack
       screenOptions={{
         headerStyle: { backgroundColor: palette.paper },
-        headerTintColor: palette.brand,
+        // The same way back as on the screens that lead with a picture.
+        headerBackVisible: false,
+        headerLeft: () => (
+          <View style={{ marginRight: SPACE.md }}>
+            <BackButton />
+          </View>
+        ),
         headerTitleStyle: { ...theme.face("title"), color: palette.ink },
         headerShadowVisible: false,
         contentStyle: { backgroundColor: palette.paper },

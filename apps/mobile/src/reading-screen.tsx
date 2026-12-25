@@ -1,27 +1,15 @@
 // What an article, a Discovery and a locked wonder share: the picture on top,
 // the name and a line under it, and a way back.
-import { router } from "expo-router";
 import { useRef, useState, type ComponentProps, type ComponentRef, type ReactNode, type Ref } from "react";
 import { View, useWindowDimensions, type ScrollView } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useApp } from "./app-provider.tsx";
+import { BackButton } from "./back-button.tsx";
 import { UI } from "./copy.ts";
 import { SectionTabs } from "./page-parts.tsx";
 import { PictureScreen } from "./picture.tsx";
 import { MIN_TOUCH, PAGE_WIDTH, SPACE } from "./theme.ts";
-import { Heading, RoundButton, Screen, Txt } from "./ui.tsx";
-
-function BackButton() {
-  const { locale } = useApp();
-  return (
-    <RoundButton
-      testID="reader-back"
-      icon="back"
-      label={UI[locale].back}
-      onPress={() => (router.canGoBack() ? router.back() : router.replace("/"))}
-    />
-  );
-}
+import { Heading, Screen, Txt } from "./ui.tsx";
 
 // Lower than this is half a phone, or a phone on its side.
 const SHORT = 480;
