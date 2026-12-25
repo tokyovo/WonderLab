@@ -1,0 +1,191 @@
+{
+  "slug": "what-is-the-habitable-zone",
+  "category": "space",
+  "color": "ocean",
+  "icon": "🌡️",
+  "title": {
+    "en": "What Is the Habitable Zone?",
+    "vi": "Vùng sống được là gì?"
+  },
+  "hook": {
+    "en": "Not too hot, not too cold. But being in the right place is not enough!",
+    "vi": "Không quá nóng, không quá lạnh. Nhưng ở đúng chỗ thôi thì chưa đủ!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The blue and white Earth above the bare gray ground of the Moon, seen by Apollo 8. Both are in the zone",
+      "vi": "Trái Đất xanh trắng phía trên mặt đất xám trơ trụi của Mặt Trăng, chụp từ Apollo 8. Cả hai đều ở trong vùng này"
+    },
+    "credit": "NASA/Bill Anders",
+    "license": "Public domain",
+    "sourceUrl": "https://www.nasa.gov/image-article/apollo-8-earthrise/"
+  },
+  "guess": {
+    "question": {
+      "en": "Astronomers find a planet in the habitable zone of its star. What do they know for sure?",
+      "vi": "Các nhà thiên văn tìm thấy một hành tinh nằm trong vùng sống được. Họ biết chắc điều gì?"
+    },
+    "choices": [
+      {
+        "en": "Something lives there",
+        "vi": "Có sinh vật sống ở đó"
+      },
+      {
+        "en": "It is the right distance for liquid water",
+        "vi": "Nó cách ngôi sao vừa đủ để có nước lỏng"
+      },
+      {
+        "en": "It has seas and air",
+        "vi": "Nó có biển và không khí"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "That is all! Our own Moon is in the Sun's habitable zone too, and it is a gray desert with almost no air.",
+      "vi": "Chỉ thế thôi! Mặt Trăng của ta cũng nằm trong vùng sống được của Mặt Trời, mà nó chỉ là sa mạc xám gần như không có không khí."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "All living things we know need water. Not ice, not steam, but water that flows.\n\nClose to a star, it is so hot that water boils away. Far from a star, it is so cold that water freezes. In between is a place where it can be just right. That is called the habitable zone.\n\nThe Earth is in this zone. So is the Moon! But the Moon has almost no air, so it has no seas and no life.\n\nThe right place helps. A planet needs more than that.",
+      "explorer": "Some people call it the Goldilocks zone, after the girl in the story who wanted porridge that was neither too hot nor too cold. It is the band around a star in which a planet could have liquid water on its surface.\n\nWhere the zone lies depends on the star. A hot, bright star has it far out. A small red star is so dim that you must sit very close to stay warm. The planet Proxima b goes around its red star in just 11 days, and yet it is in the zone.\n\nBut the zone is no promise. Venus lies a little too close to the Sun, and its thick air traps so much heat that it is about 465 degrees there. The Moon is in the zone, but it has almost no air to hold warmth or water. Its days are hotter than boiling water, and its nights fall to about 170 degrees below zero!",
+      "adult": "The name promises more than it means. \"Habitable zone\" sounds like a neighborhood with houses ready to move into. It describes only distance: how far from a star a rocky planet could keep liquid water on its surface, provided it has the right kind of air.\n\nThat last part is the catch. Without the gases that trap heat, the average on Earth would be about 18 degrees below zero. Our planet is pleasant because of its atmosphere, not just its address. The Moon shares our address and is a desert. Mars, near the cold edge, once had rivers, but it lost most of its air and froze.\n\nAstronomers have found a number of rocky planets in the zones of other stars. Many of them circle red dwarfs, small cool stars that are common and make planets easy to spot. Those stars can be rough company. They throw out flares, which may strip a close planet of its air. The Webb telescope is now checking one of the best candidates, TRAPPIST-1 e. After its first four looks, scientists could not yet say whether it has an atmosphere at all.\n\nLife might also hide outside the zone. Saturn's moon Enceladus is far too cold on the surface, but has an ocean of salty water under its ice.",
+      "deep_dive": "The edges of the zone come from climate models. At the inner edge, water evaporates, and since water vapor traps heat, the warming feeds itself. Eventually sunlight splits the vapor high in the air and the hydrogen escapes to space. That may well be what happened to Venus. At the outer edge, even a thick blanket of carbon dioxide no longer keeps a planet above freezing.\n\nA widely used calculation from 2013 put these limits for the Sun at 0.99 and 1.70 times the Earth's distance. Taken literally, we live close to the hot edge. The model had no clouds, though, and slow rotation, clouds and dry land can all move the line. It is better to imagine a blurry band than a fence. It moves as well: stars brighten with age, so the zone creeps outward. In about a billion years the Earth will probably be too hot.\n\nWhat could keep a planet comfortable for billions of years? On Earth, rocks and volcanoes work together like a slow thermostat. Rain washes carbon dioxide out of the air and into rock, faster when it is warm. Volcanoes give it back. Without some cycle of this sort, a planet may pass through the zone's good conditions only briefly.\n\nRed dwarf planets add their own questions. Close to the star, one side probably faces it forever, so that one half has endless day and the other endless night. Models suggest that winds could share out the heat, if there is enough air. Whether air survives the flares is what Webb is trying to find out.\n\nThe whole idea is built on life as we know it, on a planet's surface. The buried oceans of Europa and Enceladus get warmth from tides rather than from sunlight. If something lives there, the most common homes for life might lie far outside every habitable zone on our maps."
+    },
+    "vi": {
+      "kids": "Mọi sinh vật ta biết đều cần nước. Không phải băng, không phải hơi nước, mà là nước chảy được.\n\nỞ gần ngôi sao thì nóng quá, nước bốc hơi hết. Ở xa ngôi sao thì lạnh quá, nước đóng băng. Ở giữa có một nơi vừa phải. Nơi đó gọi là vùng sống được.\n\nTrái Đất ở trong vùng này. Mặt Trăng cũng vậy! Nhưng Mặt Trăng gần như không có không khí, nên nó không có biển và cũng không có sự sống.\n\nỞ đúng chỗ là điều tốt. Nhưng một hành tinh còn cần nhiều thứ hơn thế.",
+      "explorer": "Có người gọi đây là \"vùng Goldilocks\", theo tên cô bé trong truyện cổ tích thích bát cháo không nóng quá mà cũng không nguội quá. Đó là dải không gian quanh một ngôi sao, nơi hành tinh có thể có nước lỏng trên bề mặt.\n\nVùng ấy nằm ở đâu còn tùy ngôi sao. Quanh sao nóng và sáng, nó ở xa. Còn sao đỏ nhỏ thì mờ đến mức phải ngồi thật sát mới thấy ấm. Hành tinh Proxima b bay một vòng quanh ngôi sao đỏ của nó chỉ mất 11 ngày, vậy mà vẫn ở trong vùng sống được.\n\nNhưng ở trong vùng này không có nghĩa là chắc chắn. Sao Kim nằm hơi quá gần Mặt Trời, và lớp khí dày của nó giữ nhiều nhiệt đến mức ở đó nóng khoảng 465 độ. Mặt Trăng ở trong vùng, nhưng gần như không có không khí để giữ hơi ấm hay nước. Ban ngày ở đó nóng hơn nước sôi, còn ban đêm lạnh tới khoảng âm 170 độ!",
+      "adult": "Cái tên này hứa hẹn nhiều hơn ý nghĩa thật của nó. \"Vùng sống được\" nghe như một khu phố có sẵn nhà để dọn vào ở. Thật ra nó chỉ nói về khoảng cách: ở cách ngôi sao bao xa thì một hành tinh đá có thể giữ được nước lỏng trên bề mặt, với điều kiện nó có bầu khí quyển thích hợp.\n\nĐiều kiện cuối cùng ấy mới là chỗ khó. Nếu không có những chất khí giữ nhiệt, nhiệt độ trung bình của Trái Đất sẽ vào khoảng âm 18 độ. Hành tinh của ta dễ chịu nhờ bầu khí quyển, chứ không chỉ nhờ địa chỉ. Mặt Trăng ở cùng địa chỉ mà lại là sa mạc. Sao Hỏa, gần rìa lạnh, từng có sông, nhưng nó mất gần hết không khí rồi đóng băng.\n\nCác nhà thiên văn đã tìm thấy một số hành tinh đá trong vùng sống được của những ngôi sao khác. Nhiều hành tinh trong số đó quay quanh sao lùn đỏ, loại sao nhỏ và nguội, rất phổ biến và giúp ta dễ phát hiện hành tinh. Nhưng loại sao này có thể là hàng xóm khó chịu. Chúng phun ra những vụ bùng phát có thể thổi bay không khí của hành tinh ở gần. Kính Webb đang kiểm tra một trong những ứng viên sáng giá nhất, TRAPPIST-1 e. Sau bốn lần quan sát đầu tiên, các nhà khoa học vẫn chưa thể nói nó có khí quyển hay không.\n\nSự sống cũng có thể ẩn mình bên ngoài vùng này. Enceladus, mặt trăng của Sao Thổ, có bề mặt lạnh vô cùng, nhưng dưới lớp băng là cả một đại dương nước mặn.",
+      "deep_dive": "Ranh giới của vùng sống được được tính từ các mô hình khí hậu. Ở rìa trong, nước bốc hơi, mà hơi nước lại giữ nhiệt, nên càng nóng thì càng nóng thêm. Cuối cùng, ánh sáng mặt trời phân tách hơi nước ở tầng cao và khí hydro thoát ra không gian. Rất có thể đó là chuyện đã xảy ra với Sao Kim. Ở rìa ngoài, ngay cả một tấm chăn carbon dioxide dày cũng không giữ nổi hành tinh khỏi đóng băng.\n\nMột phép tính năm 2013 được dùng rộng rãi đặt hai ranh giới này, với Mặt Trời, ở 0,99 và 1,70 lần khoảng cách của Trái Đất. Hiểu đúng từng chữ thì ta đang sống sát rìa nóng. Tuy nhiên, mô hình ấy không tính đến mây, mà mây, tốc độ tự quay chậm và đất khô đều có thể làm ranh giới xê dịch. Nên hình dung nó như một dải mờ hơn là một hàng rào. Nó còn di chuyển nữa: sao càng già càng sáng, nên vùng sống được lùi dần ra ngoài. Khoảng một tỉ năm nữa, Trái Đất có lẽ sẽ quá nóng.\n\nĐiều gì giữ cho một hành tinh dễ chịu suốt hàng tỉ năm? Trên Trái Đất, đá và núi lửa cùng hoạt động như một bộ điều nhiệt chậm chạp. Mưa rửa carbon dioxide khỏi không khí và đưa vào đá, trời càng ấm thì càng nhanh. Núi lửa lại trả nó về. Nếu không có một chu trình như thế, hành tinh có thể chỉ dễ chịu trong một thời gian ngắn.\n\nCác hành tinh của sao lùn đỏ còn đặt thêm những câu hỏi riêng. Vì ở quá gần, có lẽ một mặt của chúng luôn hướng về ngôi sao, nên nửa này là ban ngày bất tận, nửa kia là đêm vĩnh viễn. Các mô hình cho thấy gió có thể san sẻ hơi ấm, nếu có đủ không khí. Không khí có sống sót qua các vụ bùng phát hay không, đó là điều kính Webb đang cố tìm hiểu.\n\nCả ý tưởng này dựa trên sự sống như ta biết, sống trên bề mặt hành tinh. Những đại dương ngầm của Europa và Enceladus được sưởi ấm nhờ thủy triều chứ không phải nhờ ánh nắng. Nếu ở đó có sinh vật, thì biết đâu những ngôi nhà phổ biến nhất của sự sống lại nằm xa bên ngoài mọi vùng sống được trên bản đồ của ta."
+    }
+  },
+  "didYouKnow": {
+    "en": "Life may not even need the zone! Saturn's icy moon Enceladus is far outside it, but it hides a salty ocean under the ice.",
+    "vi": "Có khi sự sống chẳng cần đến vùng này! Enceladus, mặt trăng băng giá của Sao Thổ, ở xa bên ngoài, nhưng giấu cả một đại dương mặn dưới lớp băng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "habitable",
+        "vi": "sống được"
+      },
+      "meaning": {
+        "en": "Good enough for something to live there.",
+        "vi": "Đủ tốt để có sinh vật sống ở đó."
+      }
+    },
+    {
+      "term": {
+        "en": "liquid",
+        "vi": "chất lỏng"
+      },
+      "meaning": {
+        "en": "Something that flows, like water or milk.",
+        "vi": "Thứ chảy được, như nước hay sữa."
+      }
+    },
+    {
+      "term": {
+        "en": "atmosphere",
+        "vi": "khí quyển"
+      },
+      "meaning": {
+        "en": "The layer of gas around a planet.",
+        "vi": "Lớp khí bao quanh một hành tinh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to water when a planet is too close to its star?",
+        "vi": "Nước sẽ ra sao khi hành tinh ở quá gần ngôi sao?"
+      },
+      "choices": [
+        {
+          "en": "It turns into milk",
+          "vi": "Nó biến thành sữa"
+        },
+        {
+          "en": "It freezes",
+          "vi": "Nó đóng băng"
+        },
+        {
+          "en": "It boils away",
+          "vi": "Nó bốc hơi hết"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Close to a star it is very hot, so water cannot stay as seas.",
+        "vi": "Gần ngôi sao rất nóng, nên nước không thể ở lại thành biển."
+      }
+    },
+    {
+      "question": {
+        "en": "The Moon is in the habitable zone. Why does it have no seas?",
+        "vi": "Mặt Trăng ở trong vùng sống được. Vì sao nó không có biển?"
+      },
+      "choices": [
+        {
+          "en": "It has almost no air",
+          "vi": "Nó gần như không có không khí"
+        },
+        {
+          "en": "It is too far from the Sun",
+          "vi": "Nó ở quá xa Mặt Trời"
+        },
+        {
+          "en": "It is too close to the Sun",
+          "vi": "Nó ở quá gần Mặt Trời"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The Moon is as far from the Sun as we are. But without air, water cannot stay on its surface.",
+        "vi": "Mặt Trăng cách Mặt Trời cũng bằng ta. Nhưng không có không khí thì nước không ở lại trên bề mặt được."
+      }
+    }
+  ],
+  "related": [
+    "what-are-exoplanets",
+    "are-we-alone-in-space",
+    "could-we-live-on-mars",
+    "how-we-find-exoplanets"
+  ],
+  "sources": [
+    {
+      "title": "NASA: What Is the Habitable Zone?",
+      "url": "https://science.nasa.gov/exoplanets/what-is-the-habitable-zone-or-goldilocks-zone/"
+    },
+    {
+      "title": "NASA: The Habitable Zone",
+      "url": "https://science.nasa.gov/exoplanets/habitable-zone/"
+    },
+    {
+      "title": "Kopparapu and colleagues: Habitable Zones Around Main-Sequence Stars (2013)",
+      "url": "https://arxiv.org/abs/1301.6674"
+    },
+    {
+      "title": "NASA: Webb Looks at Exoplanet TRAPPIST-1 e",
+      "url": "https://science.nasa.gov/missions/webb/nasa-webb-looks-at-earth-sized-habitable-zone-exoplanet-trappist-1-e/"
+    },
+    {
+      "title": "European Southern Observatory: Planet Found in Habitable Zone Around Nearest Star",
+      "url": "https://www.eso.org/public/news/eso1629/"
+    },
+    {
+      "title": "NASA: Moon Facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "title": "NASA: Venus Facts",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "title": "NASA: Enceladus",
+      "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+    }
+  ]
+}
