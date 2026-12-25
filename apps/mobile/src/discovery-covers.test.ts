@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { createDiscoveryCovers, type CoverCard } from "./discovery-covers.ts";
+import { coverBroke, coverCame, createDiscoveryCovers, stillLooking, type CoverCard, type Shown } from "./discovery-covers.ts";
 import { parseTopicSlug } from "@wonderlab/shared";
 
 const JPEG = new Uint8Array([0xff, 0xd8, 1, 2, 3, 4, 5, 6, 0xff, 0xd9]);
@@ -91,6 +91,35 @@ describe("a cover", () => {
     await covers.forget(card("moon"));
     expect(await covers.saved(card("moon"))).toBeNull();
     expect(await get(card("moon"), covers)).toHaveLength(1);
+  });
+});
+
+describe("a card whose cover can't be drawn", () => {
+  // What the card does for as long as it is on the screen.
+  async function look(draws: () => boolean): Promise<Shown> {
+    const covers = start();
+    let shown: Shown = null;
+    for (let turn = 0; turn < 10 && stillLooking(shown, "v1"); turn++) {
+      for (const address of await get(card("moon"), covers)) shown = coverCame(shown, "v1", address);
+      if (draws()) continue;
+      await covers.forget(card("moon"));
+      shown = coverBroke(shown, "v1");
+    }
+    return shown;
+  }
+
+  it("asks once more, and shows the one that comes", async () => {
+    let drawn = 0;
+    expect(await look(() => ++drawn > 1)).toMatchObject({ address: "file:///moon.v1.10.jpg" });
+    expect(asked).toHaveLength(2);
+  });
+
+  it("keeps its icon after the second bad file, until there is a new version", async () => {
+    const shown = await look(() => false);
+    expect(shown?.address).toBeNull();
+    expect(asked).toHaveLength(2);
+    expect(stillLooking(shown, "v2")).toBe(true);
+    expect(coverCame(shown, "v2", "x")).toEqual({ version: "v2", address: "x", broke: 0 });
   });
 });
 

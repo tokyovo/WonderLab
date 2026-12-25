@@ -17,6 +17,20 @@ export type DiscoveryCovers = {
   forget(card: CoverCard): Promise<void>;
 };
 
+// What one card has found. The address is null after the phone could not draw it.
+export type Shown = { readonly version: string; readonly address: string | null; readonly broke: number } | null;
+
+const brokeBefore = (shown: Shown, version: string) => (shown?.version === version ? shown.broke : 0);
+
+export const coverCame = (shown: Shown, version: string, address: string): Shown => ({ version, address, broke: brokeBefore(shown, version) });
+export const coverBroke = (shown: Shown, version: string): Shown => ({ version, address: null, broke: brokeBefore(shown, version) + 1 });
+
+// Whether a card still has to look for its cover. Android may have emptied the
+// folder, so it looks once more after a failure. After a second one the file is
+// bad, and the card keeps its icon for as long as it is there.
+export const stillLooking = (shown: Shown, version: string): boolean =>
+  shown?.version !== version || (shown.address === null && shown.broke < 2);
+
 // About 900 covers. They are in the phone's cache folder, which is not backed
 // up and which Android may empty.
 export const MAX_COVER_BYTES = 10_000_000;

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
 import { ourServer } from "./api.ts";
-import { createDiscoveryCovers } from "./discovery-covers.ts";
+import { coverBroke, coverCame, createDiscoveryCovers, stillLooking, type Shown } from "./discovery-covers.ts";
 import { coverFiles, discoveryFiles } from "./discovery-files";
 import { createDiscoveryLibrary, type LibraryState, type ListedDiscovery, type OpenedDiscovery } from "./discovery-library.ts";
 
@@ -41,19 +41,19 @@ type CardPicture = { readonly address: string | null; readonly broken: () => voi
 // vain. Null when the card has to do with its icon.
 export function useCardPicture(card: ListedDiscovery, onScreen: boolean): CardPicture {
   const { saved, server } = useDiscoveryLibrary();
-  const [found, setFound] = useState<{ readonly version: string; readonly address: string } | null>(null);
+  const [shown, setShown] = useState<Shown>(null);
   const { slug, version, cover } = card;
   // A new set comes with every change to the files, so a photo that arrives
   // while its Discovery is open is on the card when the reader comes back.
   const files = saved.has(slug) ? saved : null;
   const asks = onScreen && server === "reached";
-  const has = found?.version === version;
+  const looking = stillLooking(shown, version);
   useEffect(() => {
-    if (has) return;
+    if (!looking) return;
     let left = false;
     let stop = () => {};
     const show = (address: string) => {
-      if (!left) setFound({ version, address });
+      if (!left) setShown((was) => coverCame(was, version, address));
     };
     void (async () => {
       const mine = (await covers.saved({ slug, version, cover })) ?? (files ? await library.photo(slug) : null);
@@ -64,14 +64,10 @@ export function useCardPicture(card: ListedDiscovery, onScreen: boolean): CardPi
       left = true;
       stop();
     };
-  }, [slug, version, cover, files, asks, has]);
-  // The card keeps its icon until it is drawn anew, and then the cover is asked for again.
-  const [broken, setBroken] = useState<string | null>(null);
+  }, [slug, version, cover, files, asks, looking]);
   return {
-    address: has && broken !== version ? found.address : null,
-    broken: () => {
-      setBroken(version);
-      void covers.forget(card);
-    },
+    address: shown?.version === version ? shown.address : null,
+    // The file goes first, or the next one could be deleted in its place.
+    broken: () => void covers.forget(card).then(() => setShown((was) => coverBroke(was, version))),
   };
 }
