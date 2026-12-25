@@ -1,0 +1,182 @@
+{
+  "slug": "how-spiders-make-silk",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🕷️",
+  "title": {
+    "en": "The Liquid That Turns Into Thread",
+    "vi": "Chất lỏng hóa thành tơ"
+  },
+  "hook": {
+    "en": "A spider carries no thread at all. So where does its web come from?",
+    "vi": "Trong bụng nhện không có sợi chỉ nào. Vậy mạng nhện từ đâu ra?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A black and yellow garden spider wraps a caught insect in a wide sheet of white silk threads.",
+      "vi": "Một con nhện vườn màu đen vàng đang quấn con mồi bằng cả một dải tơ trắng."
+    },
+    "credit": "Judy Gallagher",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://www.flickr.com/photos/52450054@N04/10589362493"
+  },
+  "guess": {
+    "question": {
+      "en": "What does silk look like while it is still inside the spider?",
+      "vi": "Khi còn ở trong bụng nhện, tơ trông như thế nào?"
+    },
+    "choices": [
+      {
+        "en": "A long thread, rolled up like yarn",
+        "vi": "Một sợi dài cuộn tròn như cuộn len"
+      },
+      {
+        "en": "A thick liquid, like syrup",
+        "vi": "Một chất lỏng sánh như si rô"
+      },
+      {
+        "en": "A dry powder, like flour",
+        "vi": "Một thứ bột khô như bột mì"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Silk is stored as a thick liquid. It becomes solid only as the spider pulls it out.",
+      "vi": "Tơ được chứa ở dạng lỏng và sánh. Chỉ khi nhện kéo ra, nó mới thành sợi rắn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A spider's silk starts as a liquid. It waits inside the spider's belly, thick like syrup.\n\nThe spider does not squirt it out. It sticks one end to a leaf. Then it walks away, or drops! This pulls the liquid through a tiny tube. Out comes a strong, solid thread.\n\nWind and dust can spoil a web. Then some spiders eat it! Their bodies use the old silk to make new silk.",
+      "explorer": "Look at the back end of a spider and you will find its spinnerets. These little fingers can bend and point. Their tips have tiny hollow hairs, and each hair leads to a silk gland inside the body.\n\nThe glands hold liquid protein. When the spider walks away from a stuck end, or tugs with its legs, it pulls the liquid down a tube that gets thinner and thinner. The tube takes water out and makes the liquid slightly acidic, a bit like rain. In less than a second, it is a solid thread.\n\nOne spider can make several kinds of silk. A round web needs strong silk for the frame, stretchy silk for the spiral, and drops of glue on top. An insect hits the web, the spiral stretches, and the glue holds on.\n\nWhen a web gets dirty, some spiders eat it and use the protein again.",
+      "adult": "Spider silk is a protein, and it is stored wet. Glands in the abdomen hold a thick solution that scientists call silk dope. The trick is to keep it liquid inside the body and turn it solid at the exit, at everyday temperatures and in a fraction of a second.\n\nThe spider does this mostly by pulling, not by pushing. It fixes one end, then walks off, drops, or draws the line out with its legs. The liquid is stretched through a long duct that keeps narrowing. On the way, the duct wall removes water and makes the liquid slightly acidic. The long proteins line up, lock together and become a fiber only a few thousandths of a millimeter thick.\n\nA species may have up to eight kinds of silk gland. An orb web combines at least three products: strong frame silk, very stretchy spiral silk, and a glue that never dries into thread.\n\nFor its weight, the frame silk is stronger than steel. It is also tough, which means that it soaks up a lot of energy before it snaps.\n\nAn orb web can take about 20 meters of silk, and many are rebuilt every night. Some spiders save on the cost by eating the old web and reusing its building blocks.",
+      "deep_dive": "Silk proteins, called spidroins, are hard to store. They are packed at extreme concentrations and are eager to clump, yet they must stay liquid until the moment of spinning.\n\nPart of the answer is a chemical slope along the gland. In a golden orb weaver, researchers slid tiny electrodes into the main gland and measured a pH of 7.6 at the start and 5.7 halfway down the duct. An enzyme, carbonic anhydrase, makes the acid by turning carbon dioxide and water into bicarbonate and hydrogen ions.\n\nThe two ends of each spidroin react to this in opposite ways. One end becomes more stable and pairs up with its neighbor, so the proteins join into long chains. The other end unfolds and seeds stiff, sheet-like structures. Pulling can now travel along the linked chains, line them up and finish the fiber. The duct has also been drawing out water.\n\nThe finished thread mixes two textures. Small, ordered crystals give strength, and loose, tangled stretches between them give stretch. Together they make dragline silk tougher than Kevlar, although Kevlar can carry a bigger load before it breaks.\n\nHow the liquid gets organized is still being worked out. One idea is that spidroins gather in tiny balls, called micelles. Another is that they flow as a liquid crystal. A newer study, reported in 2026, added phosphate to natural silk dope. Two of its amino acids, arginine and tyrosine, began to hold on to each other weakly. This pushed out water and formed dense droplets called condensates. The same contacts were still there in the solid fiber.\n\nThese ideas may describe steps of one process rather than rivals. Even so, scientists in the field say that they do not yet know all the triggers. This is one reason why threads made in laboratories still fall short of what a garden spider does before breakfast."
+    },
+    "vi": {
+      "kids": "Lúc đầu, tơ nhện là chất lỏng. Nó nằm trong bụng nhện, sánh như si rô.\n\nNhện không phun tơ ra đâu. Nó dính một đầu tơ vào chiếc lá, rồi bò đi hoặc thả mình rơi xuống. Thế là chất lỏng bị kéo qua một cái ống bé xíu. Ra đến ngoài, nó đã thành sợi tơ chắc và bền!\n\nGió và bụi có thể làm hỏng mạng. Khi đó, có loài nhện ăn luôn mạng cũ! Cơ thể nó dùng tơ cũ để làm ra tơ mới.",
+      "explorer": "Ở cuối bụng nhện có mấy núm nhỏ gọi là núm tuyến tơ. Chúng cử động được như những ngón tay tí hon. Trên đầu núm có nhiều sợi lông rỗng, mỗi sợi nối với một tuyến tơ nằm trong bụng.\n\nTuyến tơ chứa đầy protein ở dạng lỏng. Nhện dính một đầu tơ lại rồi bò đi, hoặc dùng chân kéo. Chất lỏng bị kéo qua một ống dẫn càng lúc càng hẹp. Ống này hút bớt nước và làm chất lỏng hơi có tính acid, gần giống nước mưa. Chưa đầy một giây sau, chất lỏng đã thành sợi rắn.\n\nMột con nhện có thể làm ra vài loại tơ. Chiếc mạng tròn cần tơ chắc để làm khung, tơ co giãn để làm vòng xoắn, và những giọt keo dính bên trên. Côn trùng lao vào, vòng xoắn giãn ra, còn keo thì giữ chặt con mồi.\n\nKhi mạng bám bụi, có loài nhện ăn luôn mạng cũ để dùng lại protein.",
+      "adult": "Tơ nhện là protein, và được cất ở dạng lỏng. Các tuyến trong bụng nhện chứa một dung dịch rất đặc. Cái khó là phải giữ cho nó lỏng khi còn trong cơ thể, rồi làm nó rắn lại ngay ở lối ra, ở nhiệt độ bình thường và chỉ trong tích tắc.\n\nNhện làm được điều đó chủ yếu nhờ kéo chứ không phải đẩy. Nó gắn chặt một đầu tơ, rồi bò đi, thả mình xuống hoặc dùng chân rút sợi tơ ra. Chất lỏng bị kéo căng qua một ống dẫn dài và hẹp dần. Trên đường đi, thành ống rút bớt nước và làm dung dịch hơi có tính acid. Các phân tử protein dài xếp thẳng hàng, móc vào nhau và thành sợi chỉ dày vài phần nghìn milimét.\n\nMột loài nhện có thể có tới tám loại tuyến tơ. Riêng chiếc mạng tròn đã cần ít nhất ba thứ: tơ khung thật chắc, tơ xoắn co giãn rất tốt, và một loại keo không bao giờ khô thành sợi.\n\nNếu so cùng khối lượng, tơ khung bền hơn thép. Nó còn rất dai, nghĩa là hấp thụ được nhiều năng lượng trước khi đứt.\n\nMột chiếc mạng tròn có thể tốn khoảng 20 mét tơ, và nhiều loài phải giăng lại mỗi đêm. Để đỡ tốn kém, có loài ăn luôn mạng cũ rồi dùng lại nguyên liệu trong đó.",
+      "deep_dive": "Protein của tơ nhện có tên là spidroin, và cất giữ nó không hề dễ. Các phân tử này bị dồn lại rất đặc và luôn chực vón cục, vậy mà vẫn phải ở dạng lỏng cho tới đúng lúc nhả tơ.\n\nMột phần lời giải nằm ở độ acid thay đổi dọc theo tuyến tơ. Ở một loài nhện tơ vàng, các nhà khoa học đưa những điện cực tí hon vào tuyến tơ chính. Họ đo được độ pH 7,6 ở đoạn đầu và 5,7 ở giữa ống dẫn. Tính acid này do enzyme carbonic anhydrase tạo ra: nó biến khí carbon dioxide và nước thành bicarbonate và ion hydrogen.\n\nHai đầu của mỗi phân tử spidroin phản ứng với acid theo hai cách trái ngược. Một đầu trở nên bền hơn và ghép đôi với phân tử bên cạnh, nhờ đó các protein nối thành chuỗi dài. Đầu kia thì duỗi ra, làm mầm cho những cấu trúc cứng dạng tấm. Lúc này, lực kéo truyền được dọc theo cả chuỗi, xếp chúng thẳng hàng và hoàn thiện sợi tơ. Cùng lúc đó, ống dẫn cũng rút bớt nước.\n\nSợi tơ hoàn chỉnh có hai phần đan xen. Những tinh thể nhỏ, xếp trật tự, tạo độ bền. Những đoạn lỏng lẻo, rối cuộn nằm giữa chúng tạo độ co giãn. Nhờ vậy, tơ khung dai hơn cả Kevlar, loại sợi dùng làm áo chống đạn, dù Kevlar chịu được lực kéo lớn hơn trước khi đứt.\n\nChất lỏng ấy tự sắp xếp ra sao thì người ta vẫn đang tìm hiểu. Có giả thuyết cho rằng spidroin tụ thành những quả cầu tí hon gọi là micelle. Giả thuyết khác cho rằng chúng chảy như tinh thể lỏng. Trong một nghiên cứu mới, được giới thiệu năm 2026, các nhà khoa học thêm phosphate vào dung dịch tơ tự nhiên. Hai loại amino acid là arginine và tyrosine bắt đầu bám nhẹ vào nhau, đẩy nước ra và tạo thành những giọt đậm đặc. Trong sợi tơ rắn, các mối liên kết ấy vẫn còn.\n\nCó thể đây là các bước của cùng một quá trình, chứ không phải những giả thuyết loại trừ nhau. Dù vậy, giới khoa học vẫn chưa biết hết những yếu tố khởi động quá trình này. Đó là một lý do khiến sợi tơ làm trong phòng thí nghiệm vẫn chưa sánh được với tơ của một con nhện ngoài vườn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Spider silk is far thinner than a millimeter. You would have to lay about 250 to 1,000 threads side by side to make one millimeter.",
+    "vi": "Tơ nhện mảnh hơn một milimét rất nhiều. Phải xếp cạnh nhau chừng 250 đến 1.000 sợi mới được bề ngang một milimét."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "spinneret",
+        "vi": "núm tuyến tơ"
+      },
+      "meaning": {
+        "en": "A small, bendy part at the end of a spider's belly where silk comes out.",
+        "vi": "Núm nhỏ cử động được ở cuối bụng nhện, nơi tơ đi ra."
+      }
+    },
+    {
+      "term": {
+        "en": "gland",
+        "vi": "tuyến"
+      },
+      "meaning": {
+        "en": "A body part that makes a useful liquid, such as silk, sweat or spit.",
+        "vi": "Bộ phận của cơ thể tạo ra một chất cần dùng, như tơ, mồ hôi hay nước bọt."
+      }
+    },
+    {
+      "term": {
+        "en": "protein",
+        "vi": "protein (chất đạm)"
+      },
+      "meaning": {
+        "en": "A material that living things make and use to build their bodies.",
+        "vi": "Chất mà sinh vật tạo ra và dùng để xây dựng cơ thể."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does a spider get the silk out of its body?",
+        "vi": "Nhện đưa tơ ra khỏi cơ thể bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It spits the silk from its mouth",
+          "vi": "Nhổ tơ ra từ miệng"
+        },
+        {
+          "en": "It squirts the silk like a water gun",
+          "vi": "Phun tơ ra như súng nước"
+        },
+        {
+          "en": "It sticks one end down and pulls",
+          "vi": "Dính một đầu lại rồi kéo ra"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Walking away or dropping pulls the liquid out, and pulling helps it turn into thread.",
+        "vi": "Khi nhện bò đi hoặc thả mình xuống, chất lỏng bị kéo ra. Chính lực kéo giúp nó thành sợi."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do some spiders eat their old web?",
+        "vi": "Vì sao có loài nhện ăn mạng cũ của mình?"
+      },
+      "choices": [
+        {
+          "en": "To make new silk from it",
+          "vi": "Để lấy nguyên liệu làm tơ mới"
+        },
+        {
+          "en": "To hide from birds",
+          "vi": "Để trốn chim"
+        },
+        {
+          "en": "Because it tastes sweet",
+          "vi": "Vì mạng có vị ngọt"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Silk is made of protein. The spider's body can use that protein again.",
+        "vi": "Tơ làm từ protein, và cơ thể nhện có thể dùng lại chất ấy."
+      }
+    }
+  ],
+  "related": [
+    "how-silk-is-made",
+    "how-geckos-climb-walls",
+    "how-ants-work-together"
+  ],
+  "sources": [
+    {
+      "title": "Australian Museum: Silk, the spider's success story",
+      "url": "https://australian.museum/learn/animals/spiders/silk-the-spiders-success-story/"
+    },
+    {
+      "title": "PLOS Biology: Carbonic anhydrase and spider silk formation",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001921"
+    },
+    {
+      "title": "Aarhus University: Spider silk is acid",
+      "url": "https://mbg.au.dk/en/news-and-events/news-item/artikel/surt-spind-fra-edderkopper-1/"
+    },
+    {
+      "title": "Quanta Magazine: How spiders spin silk dope",
+      "url": "https://www.quantamagazine.org/how-spiders-spin-silk-dope-into-natures-toughest-material-20261028/"
+    },
+    {
+      "title": "BBC Wildlife: Why do spiders eat their own webs?",
+      "url": "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/why-do-spiders-eat-their-own-webs"
+    },
+    {
+      "title": "Wikipedia: Spider silk",
+      "url": "https://en.wikipedia.org/wiki/Spider_silk"
+    }
+  ]
+}
