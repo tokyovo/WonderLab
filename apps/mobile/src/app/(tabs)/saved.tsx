@@ -1,11 +1,12 @@
 import { CATEGORY_LABELS, getTopicBySlug, type Topic, type Wonder } from "@wonderlab/shared";
 import { useState } from "react";
-import { Pressable, View } from "react-native";
+import { View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { UI, fill } from "../../copy.ts";
 import { GRID_GAP } from "../../grid.ts";
 import { Icon, type IconName } from "../../icon.tsx";
 import { Medal } from "../../medal.tsx";
+import { Press } from "../../motion.tsx";
 import { Paged, SectionTabs } from "../../page-parts.tsx";
 import { Passport } from "../../passport-card.tsx";
 import { PictureCard, PictureGrid } from "../../picture.tsx";
@@ -139,12 +140,12 @@ function Badge({ wonder, stars, width, row, drawn }: { wonder: Wonder; stars: nu
   const earned = stars > 0;
   const name = earned ? wonder.badge[locale] : wonder.title[locale];
   return (
-    <Pressable
+    <Press
       testID={earned ? `badge-${wonder.slug}` : `badge-to-find-${wonder.slug}`}
       accessibilityRole="link"
       accessibilityLabel={earned ? `${name}, ${fill(t.starsLabel, { n: stars })}` : `${t.play}: ${name}`}
       onPress={() => openPlay(wonder.slug)}
-      style={({ pressed }) => ({ width, flexDirection: row ? "row" : "column", alignItems: "center", gap: row ? SPACE.lg : SPACE.xs, transform: [{ scale: pressed ? 0.96 : 1 }] })}
+      style={{ width, flexDirection: row ? "row" : "column", alignItems: "center", gap: row ? SPACE.lg : SPACE.xs }}
     >
       <Medal slug={wonder.slug} size={Math.min(MEDAL, width)} won={earned} drawn={drawn} />
       <View style={row ? { flex: 1, alignItems: "flex-start" } : { alignItems: "center", gap: SPACE.xs }}>
@@ -153,7 +154,7 @@ function Badge({ wonder, stars, width, row, drawn }: { wonder: Wonder; stars: nu
           {name}
         </Title>
       </View>
-    </Pressable>
+    </Press>
   );
 }
 

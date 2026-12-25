@@ -1,9 +1,10 @@
 import type { DepthLevel } from "@wonderlab/shared";
-import { Pressable, TextInput, View } from "react-native";
+import { TextInput, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { ANIMAL_COPY, UI } from "./copy.ts";
 import { ANIMALS, NAME_LIMIT, type Animal } from "./family.ts";
 import { Icon } from "./icon.tsx";
+import { Press } from "./motion.tsx";
 import { MIN_TOUCH, RADIUS, SPACE } from "./theme.ts";
 import { Emoji, Title, Txt } from "./ui.tsx";
 
@@ -19,7 +20,7 @@ export function AnimalPicker({ value, onChange }: { value: Animal; onChange: (an
       {ANIMALS.map((animal) => {
         const chosen = animal === value;
         return (
-          <Pressable
+          <Press
             key={animal}
             testID={`animal-${animal}`}
             accessibilityRole="radio"
@@ -29,7 +30,7 @@ export function AnimalPicker({ value, onChange }: { value: Animal; onChange: (an
               play("tap");
               onChange(animal);
             }}
-            style={({ pressed }) => ({
+            style={{
               // Four fit in a row, also inside a card with its high contrast border.
               width: 66,
               height: 66,
@@ -39,11 +40,10 @@ export function AnimalPicker({ value, onChange }: { value: Animal; onChange: (an
               borderWidth: chosen ? 4 : 2,
               borderColor: chosen ? palette.brand : palette.line,
               backgroundColor: chosen ? palette.sun : palette.card,
-              transform: [{ scale: pressed ? 0.94 : 1 }],
-            })}
+            }}
           >
             <Emoji size={36}>{ANIMAL_COPY[animal].icon}</Emoji>
-          </Pressable>
+          </Press>
         );
       })}
     </View>
@@ -98,7 +98,7 @@ export function AgePicker({ onPick }: { onPick: (level: DepthLevel) => void }) {
   return (
     <View style={{ gap: SPACE.md }}>
       {AGES.map(({ level, icon, key }) => (
-        <Pressable
+        <Press
           key={level}
           testID={`age-${level}`}
           accessibilityRole="button"
@@ -107,7 +107,7 @@ export function AgePicker({ onPick }: { onPick: (level: DepthLevel) => void }) {
             play("tap");
             onPick(level);
           }}
-          style={({ pressed }) => ({
+          style={{
             ...theme.surface,
             minHeight: 76,
             flexDirection: "row",
@@ -115,15 +115,14 @@ export function AgePicker({ onPick }: { onPick: (level: DepthLevel) => void }) {
             gap: SPACE.lg,
             paddingHorizontal: SPACE.lg,
             paddingVertical: SPACE.md,
-            transform: [{ scale: pressed ? 0.97 : 1 }],
-          })}
+          }}
         >
           <Emoji size={36}>{icon}</Emoji>
           <Title size={21} style={{ flex: 1 }}>
             {UI[locale][key]}
           </Title>
           <Icon name="next" tone="muted" />
-        </Pressable>
+        </Press>
       ))}
     </View>
   );

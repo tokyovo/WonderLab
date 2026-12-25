@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { Pressable, View } from "react-native";
+import { View } from "react-native";
 import { useApp } from "../app-provider.tsx";
 import { ANIMAL_COPY, UI } from "../copy.ts";
 import { freeProfileId } from "../family.ts";
-import { Icon } from "../icon.tsx";
+import { GoldStar, Icon } from "../icon.tsx";
+import { Press } from "../motion.tsx";
 import { goHome } from "../play-screen.tsx";
 import { totalStars } from "../progress.ts";
 import { SPACE } from "../theme.ts";
@@ -36,7 +37,7 @@ export default function PlayersScreen() {
         const stars = totalStars(profile.state.progress);
         const note = active ? t.playerNow : `${stars} ${stars === 1 ? t.statStar : t.statStars}`;
         return (
-          <Pressable
+          <Press
             key={profile.id}
             testID={`player-${profile.id}`}
             accessibilityRole="button"
@@ -46,27 +47,26 @@ export default function PlayersScreen() {
               dispatch({ type: "switchProfile", id: profile.id });
               goHome();
             }}
-            style={({ pressed }) => ({
+            style={{
               ...theme.surface,
               ...(active ? { borderWidth: 3, borderBottomWidth: 3, borderColor: palette.brand } : null),
               flexDirection: "row",
               alignItems: "center",
               gap: SPACE.lg,
               padding: SPACE.lg,
-              transform: [{ scale: pressed ? 0.98 : 1 }],
-            })}
+            }}
           >
             <Avatar animal={profile.animal} size={64} />
             <View style={{ flex: 1 }}>
               <Title size={21}>{name}</Title>
               <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.xs }}>
-                <Icon name={active ? "check" : "star"} size={theme.size(18)} tone={active ? "brand" : "star"} filled={!active} />
+                {active ? <Icon name="check" size={theme.size(18)} tone="brand" /> : <GoldStar won size={theme.size(18)} />}
                 <Txt tone="muted" style={{ flexShrink: 1 }}>
                   {note}
                 </Txt>
               </View>
             </View>
-          </Pressable>
+          </Press>
         );
       })}
       {freeProfileId(family) ? <Button testID="add-player" icon="plus" label={t.addPlayer} onPress={() => setAdding(true)} /> : null}

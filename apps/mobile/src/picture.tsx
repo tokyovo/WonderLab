@@ -2,12 +2,13 @@
 import { StatusBar } from "expo-status-bar";
 import { useIsFocused } from "expo-router";
 import { useState, type ComponentRef, type ReactNode, type Ref } from "react";
-import { Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from "react-native";
+import { Animated, Pressable, ScrollView, StyleSheet, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Svg, { Defs, LinearGradient, Path, Rect, Stop } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
 import { GRID_GAP } from "./grid.ts";
 import { Icon, type IconName } from "./icon.tsx";
+import { useGive } from "./motion.tsx";
 import { SPACE } from "./theme.ts";
 import { Title, Txt, styles as shared } from "./ui.tsx";
 import { useTextScale } from "./use-grid.ts";
@@ -125,17 +126,16 @@ export function PictureCard({ testID, art, title, note, mark, locked = false, wi
   children?: ReactNode;
 }) {
   const { theme } = useApp();
-  const [pressed, setPressed] = useState(false);
+  const give = useGive("card");
   const row = useTextScale() <= ROW_SCALE && width === undefined;
   return (
-    <View style={[theme.surface, styles.card, width === undefined ? null : { width }, { transform: [{ scale: pressed ? 0.98 : 1 }] }]}>
+    <Animated.View style={[theme.surface, styles.card, width === undefined ? null : { width }, give.style]}>
       <Pressable
         testID={testID}
         accessibilityRole="link"
         accessibilityLabel={accessibilityLabel}
         onPress={onPress}
-        onPressIn={() => setPressed(true)}
-        onPressOut={() => setPressed(false)}
+        {...give.handlers}
         style={[styles.face, row ? styles.row : null]}
       >
         <View style={row ? styles.rowArt : styles.tileArt}>
@@ -161,7 +161,7 @@ export function PictureCard({ testID, art, title, note, mark, locked = false, wi
         </View>
       </Pressable>
       {action ? <View style={{ borderTopWidth: theme.highContrast ? 2 : 1, borderColor: theme.palette.line }}>{action}</View> : null}
-    </View>
+    </Animated.View>
   );
 }
 

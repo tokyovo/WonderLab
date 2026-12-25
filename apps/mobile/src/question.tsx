@@ -1,9 +1,9 @@
 import type { PlayQuestion } from "@wonderlab/shared";
-import { Pressable, View } from "react-native";
+import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
 import { Icon } from "./icon.tsx";
-import { PopIn } from "./motion.tsx";
+import { Lift, PopIn, Press } from "./motion.tsx";
 import { isChoice, type Choice } from "./player.ts";
 import { RADIUS, SPACE, type World } from "./theme.ts";
 import { Button, Emoji, Heading, Title, Txt } from "./ui.tsx";
@@ -126,47 +126,47 @@ export function AnswerRow({ testID, label, spoken = label, mark, checked, disabl
   const t = UI[locale];
   const color = { open: null, passed: null, chosen: world.deep, right: palette.ok, wrong: palette.bad }[mark];
   return (
-    <Pressable
-      testID={testID}
-      accessibilityRole="radio"
-      accessibilityLabel={mark === "right" ? `${spoken}, ${t.theAnswer}` : mark === "wrong" ? `${spoken}, ${t.answerMissed}` : spoken}
-      accessibilityState={{ checked, disabled }}
-      disabled={disabled}
-      onPress={onPress}
-      style={({ pressed }) => ({
-        minHeight: 60,
-        flexDirection: "row",
-        alignItems: "center",
-        gap: SPACE.md,
-        borderRadius: RADIUS.md,
-        borderWidth: color === null ? 2 : 3,
-        // The words stay in place when the edge gets thicker.
-        margin: color === null ? 1 : 0,
-        borderColor: color ?? palette.line,
-        backgroundColor: mark === "chosen" ? world.soft : palette.card,
-        paddingHorizontal: SPACE.md,
-        paddingVertical: SPACE.sm,
-        opacity: mark === "passed" ? 0.6 : 1,
-        transform: [{ scale: pressed ? 0.97 : 1 }],
-      })}
-    >
-      <View
+    <Lift up={mark === "right" && checked} style={{ opacity: mark === "passed" ? 0.65 : 1 }}>
+      <Press
+        testID={testID}
+        accessibilityRole="radio"
+        accessibilityLabel={mark === "right" ? `${spoken}, ${t.theAnswer}` : mark === "wrong" ? `${spoken}, ${t.answerMissed}` : spoken}
+        accessibilityState={{ checked, disabled }}
+        disabled={disabled}
+        onPress={onPress}
         style={{
-          width: 26,
-          height: 26,
-          borderRadius: 13,
-          borderWidth: color === null ? 2 : 3,
-          borderColor: color ?? palette.muted,
-          backgroundColor: color ?? "transparent",
+          minHeight: 60,
+          flexDirection: "row",
           alignItems: "center",
-          justifyContent: "center",
+          gap: SPACE.md,
+          borderRadius: RADIUS.md,
+          borderWidth: color === null ? 2 : 3,
+          // The words stay in place when the edge gets thicker.
+          margin: color === null ? 1 : 0,
+          borderColor: color ?? palette.line,
+          backgroundColor: mark === "chosen" ? world.soft : palette.card,
+          paddingHorizontal: SPACE.md,
+          paddingVertical: SPACE.sm,
         }}
       >
-        {mark === "right" || mark === "wrong" ? <Icon name={mark === "right" ? "check" : "close"} size={18} tone="onBrand" /> : null}
-      </View>
-      <Txt size={17} bold style={{ flex: 1 }}>
-        {label}
-      </Txt>
-    </Pressable>
+        <View
+          style={{
+            width: 26,
+            height: 26,
+            borderRadius: 13,
+            borderWidth: color === null ? 2 : 3,
+            borderColor: color ?? palette.muted,
+            backgroundColor: color ?? "transparent",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
+          {mark === "right" || mark === "wrong" ? <Icon name={mark === "right" ? "check" : "close"} size={18} tone="onBrand" /> : null}
+        </View>
+        <Txt size={17} bold style={{ flex: 1 }}>
+          {label}
+        </Txt>
+      </Press>
+    </Lift>
   );
 }

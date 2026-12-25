@@ -6,7 +6,7 @@ import { UI, fill } from "./copy.ts";
 import { DEAL } from "./deal.ts";
 import type { Animal, NewPlayer } from "./family.ts";
 import { Medal } from "./medal.tsx";
-import { Bob, PopIn } from "./motion.tsx";
+import { PopIn } from "./motion.tsx";
 import { AgePicker, AnimalPicker, NameField } from "./player-form.tsx";
 import { RADIUS, SPACE } from "./theme.ts";
 import { BigButton, Button, Heading, Screen, Txt } from "./ui.tsx";
@@ -32,7 +32,7 @@ export function Welcome() {
   return (
     <Screen testID="welcome-language" edges={["top", "bottom"]}>
       <View style={{ alignItems: "center", gap: SPACE.lg, paddingTop: SPACE.xl, paddingBottom: SPACE.sm }}>
-        <Bob>
+        <PopIn>
           <View style={{ flexDirection: "row", alignItems: "flex-end" }}>
             {PICTURES.map(({ slug, size }, index) => (
               <View key={slug} style={{ zIndex: index === 1 ? 1 : 0, marginHorizontal: index === 1 ? -36 : 0 }}>
@@ -40,7 +40,7 @@ export function Welcome() {
               </View>
             ))}
           </View>
-        </Bob>
+        </PopIn>
         <Heading size={32} center>{t.welcome}</Heading>
         <Txt size={18} tone="muted" style={{ textAlign: "center" }}>
           {t.tagline}
