@@ -8,7 +8,7 @@ export const whyJupiterHasAGiantStorm = defineWonder({
   hook: t("Build a storm that spins for hundreds of years!", "Hãy tạo một cơn bão xoáy suốt mấy trăm năm!"),
   guess: {
     question: t("What helps Jupiter's giant red storm live so long?", "Điều gì giúp cơn bão đỏ khổng lồ trên Sao Mộc sống lâu đến thế?"),
-    choices: [t("A volcano under it keeps blowing", "Núi lửa bên dưới thổi lên mãi"), t("It is stuck on a tall mountain", "Nó mắc vào một ngọn núi cao"), t("It has no solid ground to slow it", "Bên dưới không có đất liền cản nó lại")],
+    choices: [t("A volcano under it keeps blowing", "Núi lửa bên dưới thổi lên mãi"), t("It is stuck on a tall mountain", "Nó mắc vào một ngọn núi cao"), t("It has no solid ground to slow it", "Không có đất liền cản nó")],
     correct: 2,
     why: t("Jupiter has no solid surface. A typhoon dies over land, but this storm never meets any land.", "Sao Mộc không có mặt đất rắn. Bão ở Trái Đất vào đất liền thì tan, còn cơn bão này không bao giờ gặp đất liền."),
   },

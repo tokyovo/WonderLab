@@ -60,7 +60,7 @@ export const tetLunarCalendar = defineWonder({
     },
     {
       question: t("Twelve lunar months are 11 days too short. How does the calendar catch up?", "Mười hai tháng âm bị thiếu 11 ngày. Lịch bù lại bằng cách nào?"),
-      choices: [t("It makes every day longer", "Kéo dài mỗi ngày ra"), t("It adds a whole month in some years", "Thêm hẳn một tháng vào một số năm"), t("It moves Tết to summer", "Dời Tết sang mùa hè")],
+      choices: [t("It makes every day a few minutes longer", "Kéo dài mỗi ngày ra thêm vài phút"), t("It adds a whole month in some years", "Thêm hẳn một tháng vào một số năm"), t("It moves Tết to summer", "Dời Tết sang mùa hè")],
       correct: 1,
       why: t("The leap month brings the lunar calendar back in step with the seasons.", "Tháng nhuận giúp lịch âm khớp lại với các mùa."),
     },

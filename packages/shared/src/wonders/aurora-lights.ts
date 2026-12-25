@@ -62,7 +62,7 @@ export const auroraLights = defineWonder({
   prove: [
     {
       question: t("Why do we see these lights mostly near the poles?", "Vì sao cực quang hay xuất hiện gần hai cực?"),
-      choices: [t("Earth's magnet guides particles there", "Từ trường Trái Đất dẫn các hạt tới đó"), t("The ice there makes its own light", "Băng ở đó tự phát ra ánh sáng"), t("The poles are closest to the Sun", "Hai cực ở gần Mặt Trời nhất")],
+      choices: [t("Earth's magnet guides particles there", "Từ trường dẫn các hạt tới đó"), t("The ice there makes its own light", "Băng ở đó tự phát ra ánh sáng"), t("The poles are closest to the Sun", "Hai cực ở gần Mặt Trời nhất")],
       correct: 0,
       why: t("The particles follow Earth's magnetic field, which leads down toward the poles.", "Các hạt đi theo từ trường Trái Đất, mà từ trường thì dẫn xuống phía hai cực."),
     },

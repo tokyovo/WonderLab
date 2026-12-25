@@ -8,9 +8,9 @@ export const whyPlutoIsADwarfPlanet = defineWonder({
   hook: t("Is Pluto a planet? Sort six worlds and crack the case!", "Sao Diêm Vương có phải hành tinh? Phân loại sáu thiên thể để phá án nhé!"),
   guess: {
     question: t("Pluto is round and goes around the Sun. Why is it not called a planet anymore?", "Sao Diêm Vương tròn và quay quanh Mặt Trời. Vì sao nó không còn được gọi là hành tinh?"),
-    choices: [t("Other icy worlds share its path", "Nhiều thiên thể băng đi chung đường với nó"), t("It broke into pieces", "Nó đã vỡ thành nhiều mảnh"), t("It is too cold", "Nó lạnh quá")],
+    choices: [t("Other icy worlds share its path", "Có thiên thể khác đi chung đường"), t("It broke into pieces a long time ago", "Nó đã vỡ thành nhiều mảnh từ lâu rồi"), t("It is too cold", "Nó lạnh quá")],
     correct: 0,
-    why: t("A planet must be the boss of its own path. Pluto's path is full of neighbors.", "Hành tinh phải làm chủ đường đi của mình. Đường đi của Sao Diêm Vương thì đầy hàng xóm."),
+    why: t("A planet must be the boss of its own path. Pluto's path is full of neighbors.", "Hành tinh phải làm chủ đường đi của mình. Đường đi của Sao Diêm Vương thì đầy hàng xóm băng giá."),
   },
   lab: {
     engine: "arrange",
@@ -52,13 +52,13 @@ export const whyPlutoIsADwarfPlanet = defineWonder({
   prove: [
     {
       question: t("You find a round world circling the Sun in a crowd of similar worlds. What is it?", "Bạn tìm thấy một thiên thể tròn quay quanh Mặt Trời giữa rất nhiều bạn cùng cỡ. Nó là gì?"),
-      choices: [t("A planet", "Hành tinh"), t("A moon", "Vệ tinh"), t("A dwarf planet", "Hành tinh lùn")],
+      choices: [t("A proper planet", "Hành tinh"), t("A moon", "Vệ tinh"), t("A dwarf planet", "Hành tinh lùn")],
       correct: 2,
       why: t("It is round and circles the Sun, but it has not cleared its path.", "Nó tròn và quay quanh Mặt Trời, nhưng chưa dọn sạch đường đi."),
     },
     {
       question: t("Our Moon is wider than Pluto. Why isn't the Moon a dwarf planet?", "Mặt Trăng rộng hơn Sao Diêm Vương. Vì sao nó không phải hành tinh lùn?"),
-      choices: [t("It is not round", "Nó không tròn"), t("It circles a planet", "Nó quay quanh một hành tinh"), t("It is too bright", "Nó sáng quá")],
+      choices: [t("It is not round", "Nó không tròn"), t("It circles a planet", "Nó quay quanh một hành tinh"), t("It is too bright", "Nó sáng quá, nhìn chói cả mắt")],
       correct: 1,
       why: t("Size does not decide it. A world that circles a planet is a moon.", "Kích thước không quyết định. Thiên thể quay quanh một hành tinh thì là vệ tinh."),
     },

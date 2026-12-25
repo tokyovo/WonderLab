@@ -1,0 +1,190 @@
+{
+  "slug": "how-atolls-form",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🏖️",
+  "title": {
+    "en": "How Atolls Form",
+    "vi": "Đảo san hô vòng ra đời thế nào?"
+  },
+  "hook": {
+    "en": "A ring of islands stands in the deep sea, with nothing in the middle. What was there once?",
+    "vi": "Một vòng đảo nằm giữa biển sâu mà ở giữa trống không. Trước kia có gì ở đó?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The atoll Bassas da India from space: a pale ring of coral reef around a turquoise lagoon, alone in the dark blue ocean, with small white clouds",
+      "vi": "Đảo san hô vòng Bassas da India nhìn từ vũ trụ: vành san hô nhạt màu bao quanh đầm phá xanh ngọc, nằm lẻ loi giữa đại dương xanh thẫm, có những đám mây trắng nhỏ"
+    },
+    "credit": "NASA, International Space Station crew",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss072e094988"
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists drilled deep into a coral ring in the Pacific. What did they hit under the coral?",
+      "vi": "Các nhà khoa học khoan thật sâu vào một vòng san hô ở Thái Bình Dương. Dưới lớp san hô là gì?"
+    },
+    "choices": [
+      {
+        "en": "A forest that sank long ago",
+        "vi": "Một khu rừng chìm từ xa xưa"
+      },
+      {
+        "en": "Rock from an old volcano",
+        "vi": "Đá của một núi lửa cổ"
+      },
+      {
+        "en": "Nothing but sand",
+        "vi": "Chỉ toàn cát"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The coral sits on top of a volcano that sank long ago.",
+      "vi": "San hô nằm trên đỉnh một núi lửa đã chìm từ rất lâu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look down from a plane. A ring of islands sits in the blue sea! Inside the ring is calm, shallow water. This is called an atoll.\n\nLong ago, a volcano stood there. Tiny animals called corals built a reef around it. Then the volcano went quiet and slowly sank. The corals kept building up, up, up toward the sunlight.\n\nIn the end the volcano was gone. Only the coral ring was left. Waves threw broken coral and sand on top, and that made the islands.",
+      "explorer": "An atoll is a ring of coral reef with a calm lagoon in the middle. Small, flat islands often sit along the ring. But the open sea around it can be very deep, and reef corals need sunlight to grow. So how did they get there?\n\nIn 1842, Charles Darwin suggested an answer. First, a volcano rises from the sea. Corals settle in the shallow water around its shore. Then the volcano dies and begins to sink, very slowly. The corals grow upward and stay near the light. At last the mountain disappears, and the reef still marks where its coast used to be.\n\nMore than a hundred years later, scientists tested the idea at Enewetak Atoll in the Pacific. They drilled through more than a kilometer of old reef. At the bottom they found volcanic rock.",
+      "adult": "From above, an atoll looks like the rim of a drowned crater. It isn't one. The lagoon in the middle is not the mouth of a volcano, though a volcano usually does lie far below.\n\nThe classic explanation came from Charles Darwin in 1842. He had worked out the idea in South America, before he ever saw a coral island. A volcanic island gains a fringe of coral along its shore. As the island sinks, the outer edge of the reef keeps growing, because the corals there have light and fresh sea water. The inner part falls behind, and a lagoon opens between reef and land. When the last peak goes under, only the ring is left.\n\nIt is slow work. Massive corals add between 0.3 and 2 centimeters a year, and a whole atoll may need anything from 100,000 to 30 million years.\n\nTesting the idea meant drilling. At Bikini Atoll in 1947, the crew ran out of pipe at 779 meters and was still in reef limestone. At nearby Enewetak in 1952, drills finally reached the volcanic foundation, more than a kilometer down. Corals that need sunlight can't grow at such depths, so the sea floor must have sunk beneath them.\n\nThe islands on top are much younger and very low, mostly less than 5 meters high. Waves built them from broken coral, shells and sand, and waves still move them around today.",
+      "deep_dive": "Darwin's story is in most textbooks, and part of it is beyond doubt: the volcanoes under atolls did sink. What geologists argue about is the ring itself.\n\nDarwin's explanation left out something important: sea level has gone up and down with the ice ages. In a review published in 2020, André Droxler and Stéphan Jorry gave those swings the leading role. In their view, corals and other sea creatures first built broad platforms with flat tops over the sunken volcanoes. When ice sheets grew and the sea dropped, the platforms stood in the open air. Rain is slightly acidic and slowly dissolves limestone. It ate away the middle of each platform faster than the edge and left a shape like a saucer. When the sea came back, corals settled on the raised rim and built it higher.\n\nOne of their examples is the Maldives. Under North Malé Atoll, drilling met volcanic rock at a depth of about 2.2 kilometers, roughly 55 million years old. Above it lay almost 2 kilometers of limestone. By this account, the rings we see today only began to take shape around 400,000 years ago, long after the volcanoes had vanished.\n\nDarwin's version is still widely accepted, and the two ideas share a great deal. Sinking makes room for thick reefs. Rain and changing seas may then carve the bowl.\n\nWhat happens next matters to the people who live on atolls. A study of all 101 islands of Tuvalu compared their outlines from 1971 to 2014. Although the sea rose, the total land area grew by 2.9 percent, probably because waves had thrown up new sand and coral rubble. About a quarter of the islands shrank, however. That doesn't make rising seas harmless. Storm waves can still wash over such low land. The supply of new sand depends on healthy reefs, and nobody is sure that islands can keep up if the sea rises faster."
+    },
+    "vi": {
+      "kids": "Hãy nhìn xuống từ máy bay. Có một vòng đảo nằm giữa biển xanh! Bên trong vòng là làn nước nông và êm. Đó là đảo san hô vòng.\n\nNgày xửa ngày xưa, ở đó có một núi lửa. Những con vật bé xíu tên là san hô đã xây một rạn đá quanh núi. Rồi núi lửa ngủ yên và chìm xuống từ từ. San hô cứ xây lên, lên mãi, về phía ánh nắng.\n\nCuối cùng, núi lửa biến mất. Chỉ còn lại chiếc vòng san hô. Sóng hất san hô vỡ và cát lên trên, thế là thành những hòn đảo.",
+      "explorer": "Đảo san hô vòng là một rạn san hô hình chiếc nhẫn, ở giữa có vùng nước lặng gọi là đầm phá. Dọc theo chiếc nhẫn thường có những hòn đảo nhỏ và phẳng. Nhưng biển xung quanh có thể rất sâu, mà san hô tạo rạn cần ánh nắng mới lớn được. Vậy chúng đến đó bằng cách nào?\n\nNăm 1842, Charles Darwin đưa ra một lời giải. Đầu tiên, một núi lửa nhô lên khỏi mặt biển. San hô bám vào vùng nước nông quanh bờ. Rồi núi lửa tắt và bắt đầu chìm, rất chậm. San hô mọc cao dần để ở lại gần ánh sáng. Cuối cùng ngọn núi biến mất, còn rạn san hô vẫn đánh dấu nơi từng là bờ biển.\n\nHơn một trăm năm sau, các nhà khoa học kiểm tra ý tưởng ấy ở đảo san hô vòng Enewetak, Thái Bình Dương. Họ khoan xuyên qua hơn một ki-lô-mét rạn san hô cổ. Ở dưới cùng, họ gặp đá núi lửa.",
+      "adult": "Nhìn từ trên cao, đảo san hô vòng giống như vành của một miệng núi lửa bị ngập nước. Thật ra không phải vậy. Đầm phá ở giữa không phải là miệng núi lửa, dù thường có một núi lửa nằm sâu bên dưới.\n\nLời giải thích kinh điển là của Charles Darwin, đưa ra năm 1842. Ông nghĩ ra ý tưởng này từ khi còn ở Nam Mỹ, lúc chưa hề nhìn thấy một hòn đảo san hô nào. Một hòn đảo núi lửa có dải san hô viền quanh bờ. Khi đảo chìm dần, mép ngoài của rạn vẫn tiếp tục lớn, vì san hô ở đó có ánh sáng và nước biển sạch. Phần bên trong bị tụt lại, và một đầm phá mở ra giữa rạn với đất liền. Khi đỉnh núi cuối cùng khuất dưới nước, chỉ còn lại chiếc vòng.\n\nCông việc này rất chậm. San hô dạng khối mỗi năm chỉ dày thêm từ 0,3 đến 2 xăng-ti-mét, và để thành một đảo san hô vòng có thể mất từ 100.000 đến 30 triệu năm.\n\nMuốn kiểm tra ý tưởng ấy thì phải khoan. Năm 1947, ở đảo Bikini, đội khoan hết ống khi xuống tới 779 mét mà vẫn còn trong lớp đá vôi san hô. Năm 1952, ở đảo Enewetak gần đó, mũi khoan cuối cùng cũng chạm tới nền núi lửa, sâu hơn một ki-lô-mét. San hô cần ánh nắng không thể mọc ở độ sâu như thế, vậy nên đáy biển hẳn đã chìm xuống bên dưới chúng.\n\nNhững hòn đảo bên trên trẻ hơn nhiều và rất thấp, phần lớn cao chưa tới 5 mét. Sóng đã đắp nên chúng từ san hô vỡ, vỏ sò và cát, và đến nay sóng vẫn tiếp tục xê dịch chúng.",
+      "deep_dive": "Câu chuyện của Darwin có trong hầu hết sách giáo khoa, và một phần của nó thì không còn gì phải nghi ngờ: những núi lửa bên dưới đảo san hô vòng quả thật đã chìm. Điều các nhà địa chất còn tranh luận là chính chiếc vòng.\n\nLời giải thích của Darwin bỏ sót một điều quan trọng: mực nước biển từng lên xuống theo các thời kỳ băng hà. Trong một bài tổng quan công bố năm 2020, André Droxler và Stéphan Jorry cho rằng chính những lần lên xuống ấy mới giữ vai trò chính. Theo họ, san hô và các sinh vật biển khác trước hết xây nên những nền đá rộng, đỉnh bằng phẳng, phủ trên các núi lửa đã chìm. Khi băng lan rộng và nước biển hạ xuống, các nền đá này lộ ra ngoài không khí. Nước mưa hơi có tính axit nên hòa tan đá vôi từng chút một. Phần giữa bị ăn mòn nhanh hơn phần rìa, để lại hình dạng như cái đĩa trũng. Khi biển dâng trở lại, san hô bám vào vành cao và xây nó cao thêm.\n\nMột ví dụ của họ là Maldives. Dưới đảo san hô vòng Bắc Malé, mũi khoan gặp đá núi lửa ở độ sâu khoảng 2,2 ki-lô-mét, có tuổi chừng 55 triệu năm. Bên trên là gần 2 ki-lô-mét đá vôi. Theo cách giải thích này, những chiếc vòng ta thấy ngày nay chỉ bắt đầu thành hình khoảng 400.000 năm trước, rất lâu sau khi núi lửa đã khuất dạng.\n\nCách giải thích của Darwin vẫn được chấp nhận rộng rãi, và hai ý tưởng có nhiều điểm chung. Sự chìm xuống tạo chỗ cho rạn san hô dày lên. Sau đó, mưa và mực biển thay đổi có thể đã khoét thành lòng chảo.\n\nChuyện sắp tới quan trọng với những người đang sống trên các đảo này. Một nghiên cứu về toàn bộ 101 hòn đảo của Tuvalu đã so sánh hình dáng đảo từ năm 1971 đến 2014. Dù nước biển dâng, tổng diện tích đất lại tăng 2,9 phần trăm, có lẽ vì sóng đã hất thêm cát và vụn san hô lên bờ. Tuy vậy, khoảng một phần tư số đảo bị thu nhỏ. Điều đó không có nghĩa là nước biển dâng vô hại. Sóng bão vẫn có thể tràn qua những dải đất thấp như thế. Nguồn cát mới phụ thuộc vào những rạn san hô khỏe mạnh, và chưa ai dám chắc các đảo sẽ theo kịp nếu biển dâng nhanh hơn."
+    }
+  },
+  "didYouKnow": {
+    "en": "The word atoll comes from the Maldives, a country made of 26 coral rings with more than 1,000 islands.",
+    "vi": "Từ quốc tế \"atoll\" (đảo san hô vòng) bắt nguồn từ Maldives, đất nước gồm 26 vòng san hô với hơn 1.000 hòn đảo."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "atoll",
+        "vi": "đảo san hô vòng"
+      },
+      "meaning": {
+        "en": "A ring of coral reef with shallow water inside.",
+        "vi": "Rạn san hô hình vòng, bên trong là vùng nước nông."
+      }
+    },
+    {
+      "term": {
+        "en": "lagoon",
+        "vi": "đầm phá"
+      },
+      "meaning": {
+        "en": "Calm, shallow water cut off from the open sea.",
+        "vi": "Vùng nước nông và lặng, tách khỏi biển khơi."
+      }
+    },
+    {
+      "term": {
+        "en": "reef",
+        "vi": "rạn san hô"
+      },
+      "meaning": {
+        "en": "A ridge in the sea built by corals.",
+        "vi": "Dải đá ngầm dưới biển do san hô xây nên."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is in the middle of an atoll?",
+        "vi": "Ở giữa đảo san hô vòng có gì?"
+      },
+      "choices": [
+        {
+          "en": "Calm, shallow water",
+          "vi": "Làn nước nông và êm"
+        },
+        {
+          "en": "A tall mountain",
+          "vi": "Một ngọn núi cao"
+        },
+        {
+          "en": "A big city",
+          "vi": "Một thành phố lớn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The ring of coral shelters the water inside from the big waves.",
+        "vi": "Vòng san hô che cho vùng nước bên trong khỏi sóng lớn."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the corals do while the volcano sank?",
+        "vi": "San hô làm gì khi núi lửa chìm xuống?"
+      },
+      "choices": [
+        {
+          "en": "They swam away",
+          "vi": "Chúng bơi đi nơi khác"
+        },
+        {
+          "en": "They turned into fish",
+          "vi": "Chúng biến thành cá"
+        },
+        {
+          "en": "They kept building upward",
+          "vi": "Chúng tiếp tục xây cao lên"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They stayed near the sunlight, so the ring is still there.",
+        "vi": "Chúng ở gần ánh nắng, nên chiếc vòng vẫn còn đó."
+      }
+    }
+  ],
+  "related": [
+    "how-coral-reefs-grow",
+    "how-islands-are-born",
+    "ha-long-bay-karst-towers"
+  ],
+  "sources": [
+    {
+      "title": "NOAA: How do coral reefs form?",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral04_reefs.html"
+    },
+    {
+      "title": "Eos (American Geophysical Union): Rethinking Darwin's theory of atoll formation",
+      "url": "https://eos.org/articles/rethinking-darwins-theory-of-atoll-formation"
+    },
+    {
+      "title": "Geological Society of America: Core drilling at Bikini and Eniwetok atolls",
+      "url": "https://gsa.confex.com/gsa/2006AM/webprogram/Paper110217.html"
+    },
+    {
+      "title": "The Maritime Executive: Land area of low-lying Tuvalu has increased",
+      "url": "https://maritime-executive.com/article/land-area-of-low-lying-tuvalu-has-increased"
+    },
+    {
+      "title": "Radio Free Asia: Atoll nations have kept pace with sea-level rise",
+      "url": "https://www.rfa.org/english/news/pacific/atoll-nations-01302024031041.html"
+    },
+    {
+      "title": "Wikipedia: The Structure and Distribution of Coral Reefs",
+      "url": "https://en.wikipedia.org/wiki/The_Structure_and_Distribution_of_Coral_Reefs"
+    },
+    {
+      "title": "Wikipedia: Atoll",
+      "url": "https://en.wikipedia.org/wiki/Atoll"
+    },
+    {
+      "title": "Wikipedia: Enewetak Atoll",
+      "url": "https://en.wikipedia.org/wiki/Enewetak_Atoll"
+    }
+  ]
+}

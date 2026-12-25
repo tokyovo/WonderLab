@@ -63,7 +63,7 @@ export const bloodFallsAntarctica = defineWonder({
   prove: [
     {
       question: t("You could keep all air away from the water of Blood Falls. What color would it be?", "Nếu giữ nước của Thác Máu không gặp chút không khí nào, nó sẽ có màu gì?"),
-      choices: [t("Even redder", "Đỏ hơn nữa"), t("Green", "Xanh lục"), t("It would stay clear", "Nó vẫn trong")],
+      choices: [t("Even redder than now", "Đỏ hơn cả bây giờ"), t("Green", "Xanh lục"), t("It would stay clear", "Nó vẫn trong")],
       correct: 2,
       why: t("Iron needs oxygen to rust. No air, no red.", "Sắt cần oxygen mới gỉ. Không có không khí thì không có màu đỏ."),
     },

@@ -12,13 +12,15 @@ import {
   type Locale,
   type Topic,
 } from "@wonderlab/shared";
+import { answerDiscoveries, type DiscoveryStore } from "./discoveries.ts";
 import { PRIVACY_HTML } from "./privacy-page.ts";
 import type { TopicStore } from "./store.ts";
 
 const CORS_HEADERS = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Methods": "GET, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type",
+  "Access-Control-Allow-Headers": "Content-Type, If-None-Match",
+  "Access-Control-Expose-Headers": "ETag",
 };
 
 function json(data: unknown, status = 200): Response {
@@ -99,6 +101,7 @@ function projectDetail(
 export async function handleRequest(
   request: Request,
   store: TopicStore,
+  discoveries: DiscoveryStore,
   now: Date = new Date(),
 ): Promise<Response> {
   const url = new URL(request.url);
@@ -183,6 +186,17 @@ export async function handleRequest(
         return error(404, "not_found", "Topic not found");
       }
       return json(projectDetail(topic, locale.value, level.value));
+    }
+
+    if (path === "/api/discoveries" || path.startsWith("/api/discoveries/")) {
+      const answer = await answerDiscoveries(path, url, request, discoveries);
+      if (!answer) {
+        return error(404, "not_found", "Discovery not found");
+      }
+      for (const [name, value] of Object.entries(CORS_HEADERS)) {
+        answer.headers.set(name, value);
+      }
+      return answer;
     }
 
     return error(404, "not_found", "Route not found");
