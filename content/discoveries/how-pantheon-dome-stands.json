@@ -12,14 +12,11 @@
     "vi": "Một trong những mái nhà nổi tiếng nhất thế giới có một lỗ to, và người ta cố ý làm thế."
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC BY 2.0",
-    "sourceUrl": "https://example.org"
+      "en": "Drawing of the Pantheon cut open. Sunlight falls through the hole in the dome. A dotted circle shows that a giant ball would fit inside.",
+      "vi": "Tranh vẽ đền Pantheon bị cắt ngang. Nắng rọi qua lỗ trên mái vòm. Vòng tròn chấm cho thấy một quả cầu khổng lồ sẽ vừa khít bên trong."
+    }
   },
   "guess": {
     "question": {
