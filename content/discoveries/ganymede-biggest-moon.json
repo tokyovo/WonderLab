@@ -1,0 +1,179 @@
+{
+  "slug": "ganymede-biggest-moon",
+  "category": "space",
+  "color": "space",
+  "icon": "🧲",
+  "title": {
+    "en": "Ganymede, the biggest moon",
+    "vi": "Ganymede, mặt trăng lớn nhất"
+  },
+  "hook": {
+    "en": "There is a moon bigger than the planet Mercury. It even has its own magnetic field.",
+    "vi": "Có một mặt trăng to hơn cả Sao Thủy. Nó còn có từ trường của riêng mình."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Jupiter's moon Ganymede, gray with dark patches, light stripes and bright craters, seen by the Juno spacecraft in 2021",
+      "vi": "Ganymede, mặt trăng của Sao Mộc, màu xám với mảng tối, vệt sáng và hố va chạm trắng, tàu Juno chụp năm 2021"
+    },
+    "credit": "NASA/JPL-Caltech/SwRI/MSSS",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA24681"
+  },
+  "guess": {
+    "question": {
+      "en": "Ganymede is a moon. Which of these is it bigger than?",
+      "vi": "Ganymede là một mặt trăng. Nó to hơn thiên thể nào dưới đây?"
+    },
+    "choices": [
+      {
+        "en": "The planet Mercury",
+        "vi": "Sao Thủy"
+      },
+      {
+        "en": "The planet Earth",
+        "vi": "Trái Đất"
+      },
+      {
+        "en": "The planet Mars",
+        "vi": "Sao Hỏa"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Ganymede is about 5,260 kilometers wide and Mercury about 4,880. It still counts as a moon because it goes around Jupiter, not around the Sun by itself.",
+      "vi": "Ganymede rộng khoảng 5.260 kilômét, còn Sao Thủy khoảng 4.880. Nó vẫn là mặt trăng vì bay quanh Sao Mộc chứ không tự mình bay quanh Mặt Trời."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The biggest moon around our Sun's planets is called Ganymede. It goes around the giant planet Jupiter.\n\nGanymede is even bigger than the planet Mercury! But it is still a moon, because it circles a planet.\n\nIt is made of rock and lots of ice. Deep under the ice, scientists think there is a salty ocean. And Ganymede can do something very special for a moon. It works like a giant magnet!",
+      "explorer": "If Ganymede circled the Sun on its own, we might well call it a planet. It is about 5,260 kilometers wide, larger than Mercury and one and a half times as wide as our Moon. But it goes around Jupiter, once every seven days, so a moon it is.\n\nBig does not mean heavy, though. Almost half of Ganymede is ice, and ice weighs far less than rock and iron. Mercury is smaller, yet it has more than twice as much material packed inside.\n\nIn 1996, the Galileo spacecraft discovered something no one had seen before: a moon with a magnetic field of its own. Like Earth, Ganymede has glowing lights around its poles, called auroras.\n\nThose lights gave away a secret. The way they move suggests that a salty ocean lies hidden beneath the ice.",
+      "adult": "Ganymede breaks two records at once. It is the largest moon in the solar system, wider than the planet Mercury, and the only moon known to make its own magnetic field.\n\nA magnetic field usually needs a churning, electrically conducting liquid. In Ganymede, as in Earth, that is thought to be molten iron in the core. The Galileo spacecraft detected the field in 1996. It is weak compared with Jupiter's huge one, which surrounds it, but strong enough to steer electric particles toward the poles, where they light up faint auroras.\n\nIn 2015, a team led by Joachim Saur used those lights to look inside the moon. As Jupiter turns, its magnetic field sways back and forth, and Ganymede's auroras should rock along with it by about 6 degrees. The Hubble telescope saw only about 2. Something was resisting, and the best explanation was a layer of salt water, which conducts electricity and fights the change.\n\nThe ocean may be around 100 kilometers deep, under some 150 kilometers of mostly ice. If so, it holds more water than all the seas on Earth. No one has seen it, and it is far too deep to drill.\n\nEurope's Juice spacecraft is on its way. It should reach Jupiter in 2031.",
+      "deep_dive": "Ganymede is a moon with the build of a small planet. Under its icy shell and probable ocean, it seems to have more ice, then rock, then a core of metal. Its size is a little deceptive: it is 8 percent wider than Mercury but has only 45 percent of its mass, because nearly half of it is ice.\n\nThe surface tells two stories. Old, dark regions are crowded with craters. Younger, brighter ones are crossed by bands of grooves, probably where the ice was stretched and broken long ago. The craters show that this activity ended far in the past.\n\nThe magnetic field is the hardest part to explain. A small core ought to have cooled down over 4.5 billion years, so why does its iron still churn? In May 2026, a team led by Kevin Trinh suggested that everyone may have been thinking about it the wrong way around. Perhaps Ganymede began too cold to form a core, and has been slowly warming since. Drops of iron would still be sinking to the center today, and that would do the stirring. This is a model, and the authors do not claim to have excluded the usual idea of a core that is cooling.\n\nThe evidence for the ocean is indirect, too. Jupiter's changing field creates electric currents in salt water, and these produce a second, weaker field around the moon. The Galileo spacecraft saw signs of it, and Hubble's observations of the rocking auroras backed them up. How salty and how thick the water is remains uncertain.\n\nBetter answers need a visitor that stays. Juice, launched in 2023, should arrive at Jupiter in July 2031 and settle into orbit around Ganymede at the end of 2034. No spacecraft has yet orbited the moon of another planet. From there it can measure how the ice shell bends with the tides, which would show whether there is liquid below."
+    },
+    "vi": {
+      "kids": "Trong Hệ Mặt Trời, mặt trăng lớn nhất tên là Ganymede. Nó bay quanh Sao Mộc khổng lồ.\n\nGanymede còn to hơn cả Sao Thủy đấy! Nhưng nó vẫn được gọi là mặt trăng, vì nó bay quanh một hành tinh.\n\nNó làm từ đá và rất nhiều băng. Sâu dưới lớp băng, các nhà khoa học nghĩ là có một đại dương nước mặn. Ganymede còn có một điều rất đặc biệt mà các mặt trăng khác không có. Nó giống như một cục nam châm khổng lồ!",
+      "explorer": "Nếu Ganymede tự mình bay quanh Mặt Trời thì có khi ta đã gọi nó là hành tinh. Nó rộng khoảng 5.260 kilômét, to hơn Sao Thủy và rộng gấp rưỡi Mặt Trăng của chúng ta. Nhưng cứ bảy ngày nó lại bay hết một vòng quanh Sao Mộc, nên nó là mặt trăng.\n\nTo chưa chắc đã nặng. Gần một nửa Ganymede là băng, mà băng nhẹ hơn đá và sắt rất nhiều. Sao Thủy nhỏ hơn, vậy mà lượng vật chất nén bên trong lại nhiều hơn gấp đôi.\n\nNăm 1996, tàu Galileo phát hiện một điều chưa ai từng thấy: một mặt trăng có từ trường của riêng mình. Giống như Trái Đất, quanh hai cực của Ganymede có những dải sáng gọi là cực quang.\n\nChính những dải sáng ấy đã để lộ một bí mật. Cách chúng chuyển động cho thấy có thể có một đại dương nước mặn ẩn dưới lớp băng.",
+      "adult": "Ganymede giữ cùng lúc hai kỷ lục. Nó là mặt trăng lớn nhất Hệ Mặt Trời, rộng hơn cả Sao Thủy, và là mặt trăng duy nhất ta biết tự tạo ra được từ trường.\n\nMuốn có từ trường, thường phải có một chất lỏng dẫn điện luôn khuấy động. Ở Ganymede, cũng như ở Trái Đất, người ta cho rằng đó là sắt nóng chảy trong lõi. Tàu Galileo đo được từ trường này năm 1996. So với từ trường khổng lồ của Sao Mộc bao quanh thì nó rất yếu, nhưng cũng đủ để lái các hạt mang điện về hai cực, nơi chúng thắp lên những dải cực quang mờ.\n\nNăm 2015, nhóm của Joachim Saur dùng chính những dải sáng ấy để \"nhìn\" vào bên trong. Khi Sao Mộc quay, từ trường của nó lắc qua lắc lại, và cực quang của Ganymede đáng lẽ phải lắc theo khoảng 6 độ. Kính viễn vọng Hubble chỉ thấy khoảng 2 độ. Có thứ gì đó đang cưỡng lại, và cách giải thích hợp lý nhất là một lớp nước mặn, vì nước mặn dẫn điện và chống lại sự thay đổi của từ trường.\n\nĐại dương này có thể sâu khoảng 100 kilômét, nằm dưới lớp vỏ chủ yếu là băng dày chừng 150 kilômét. Nếu đúng như vậy, nó chứa nhiều nước hơn mọi biển cả trên Trái Đất cộng lại. Chưa ai nhìn thấy nó, và nó nằm quá sâu để khoan tới.\n\nTàu Juice của châu Âu đang trên đường đi. Dự kiến tàu tới Sao Mộc vào năm 2031.",
+      "deep_dive": "Ganymede là một mặt trăng mang dáng dấp của một hành tinh nhỏ. Bên dưới lớp vỏ băng và đại dương được dự đoán, có lẽ lại là băng, rồi đến đá, trong cùng là lõi kim loại. Kích thước của nó dễ gây hiểu lầm: nó rộng hơn Sao Thủy 8% nhưng khối lượng chỉ bằng 45%, vì gần một nửa là băng.\n\nBề mặt kể hai câu chuyện. Những vùng già, tối màu thì chi chít hố va chạm. Những vùng trẻ và sáng hơn lại có từng dải rãnh song song chạy qua, có lẽ là nơi lớp băng từng bị kéo giãn và nứt vỡ. Số hố va chạm cho biết hoạt động đó đã chấm dứt từ rất xa xưa.\n\nTừ trường là phần khó giải thích nhất. Một cái lõi nhỏ đáng lẽ phải nguội đi sau 4,5 tỉ năm, vậy sao sắt trong đó vẫn còn khuấy động? Tháng 5 năm 2026, nhóm của Kevin Trinh cho rằng có thể lâu nay ta đã nghĩ ngược. Có lẽ ban đầu Ganymede quá lạnh nên chưa có lõi, rồi từ đó ấm dần lên. Những giọt sắt đến nay vẫn đang chìm về tâm, và chính chúng khuấy động phần bên trong. Đây mới là một mô hình, và nhóm tác giả không nói rằng họ đã loại bỏ được cách giải thích quen thuộc về một cái lõi đang nguội.\n\nBằng chứng về đại dương cũng là gián tiếp. Từ trường luôn thay đổi của Sao Mộc sinh ra dòng điện trong nước mặn, và dòng điện này lại tạo thêm một từ trường thứ hai yếu hơn quanh mặt trăng. Tàu Galileo đã thấy dấu hiệu của nó, và việc Hubble quan sát cực quang lắc lư càng củng cố thêm. Nước mặn đến mức nào, dày bao nhiêu thì vẫn chưa chắc chắn.\n\nMuốn biết rõ hơn, cần một vị khách chịu ở lại lâu. Tàu Juice, phóng năm 2023, dự kiến tới Sao Mộc tháng 7 năm 2031 và vào quỹ đạo quanh Ganymede cuối năm 2034. Đến nay, chưa có tàu nào từng bay quanh mặt trăng của một hành tinh khác. Từ đó, nó có thể đo xem vỏ băng phập phồng theo thủy triều ra sao, nhờ vậy sẽ biết bên dưới có chất lỏng hay không."
+    }
+  },
+  "didYouKnow": {
+    "en": "Ganymede has auroras, glowing lights around its poles, just as Earth does. The Hubble telescope has taken pictures of them.",
+    "vi": "Ganymede cũng có cực quang, những dải sáng quanh hai cực như ở Trái Đất. Kính viễn vọng Hubble đã chụp được chúng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "moon",
+        "vi": "mặt trăng"
+      },
+      "meaning": {
+        "en": "A natural object that goes around a planet.",
+        "vi": "Vật thể tự nhiên bay quanh một hành tinh."
+      }
+    },
+    {
+      "term": {
+        "en": "magnetic field",
+        "vi": "từ trường"
+      },
+      "meaning": {
+        "en": "The space around a magnet where its pull or push can be felt.",
+        "vi": "Vùng quanh nam châm, nơi có lực hút hoặc đẩy của nó."
+      }
+    },
+    {
+      "term": {
+        "en": "aurora",
+        "vi": "cực quang"
+      },
+      "meaning": {
+        "en": "Glowing light in the sky near the poles.",
+        "vi": "Ánh sáng lung linh trên trời ở gần hai cực."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why is Ganymede called a moon and not a planet?",
+        "vi": "Vì sao Ganymede được gọi là mặt trăng chứ không phải hành tinh?"
+      },
+      "choices": [
+        {
+          "en": "It is very small",
+          "vi": "Vì nó rất nhỏ"
+        },
+        {
+          "en": "It circles a planet",
+          "vi": "Vì nó bay quanh một hành tinh"
+        },
+        {
+          "en": "It has no rock inside",
+          "vi": "Vì bên trong nó không có đá"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It goes around Jupiter once every seven days. Its size does not matter for this.",
+        "vi": "Cứ bảy ngày nó bay hết một vòng quanh Sao Mộc. To hay nhỏ không quan trọng."
+      }
+    },
+    {
+      "question": {
+        "en": "What do scientists think is hidden under Ganymede's ice?",
+        "vi": "Các nhà khoa học nghĩ có gì ẩn dưới lớp băng của Ganymede?"
+      },
+      "choices": [
+        {
+          "en": "A forest",
+          "vi": "Một khu rừng"
+        },
+        {
+          "en": "A big empty cave",
+          "vi": "Một cái hang rỗng lớn"
+        },
+        {
+          "en": "A salty ocean",
+          "vi": "Một đại dương nước mặn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The way its auroras rock back and forth is a clue that salt water lies below.",
+        "vi": "Cách cực quang của nó lắc qua lắc lại là manh mối cho thấy bên dưới có nước mặn."
+      }
+    }
+  ],
+  "related": [
+    "callisto-cratered-moon",
+    "io-volcano-moon",
+    "the-hidden-ocean-of-europa",
+    "titan-lakes-of-methane"
+  ],
+  "sources": [
+    {
+      "title": "NASA Science: Ganymede facts",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    },
+    {
+      "title": "NASA: Hubble observations suggest underground ocean on Jupiter's largest moon (2015)",
+      "url": "https://science.nasa.gov/?p=25097"
+    },
+    {
+      "title": "Arizona State University: Ganymede's magnetic field and a core still forming (2026)",
+      "url": "https://news.asu.edu/b/20260506-ganymedes-magnetic-field-may-be-powered-core-still-forming-new-study-finds"
+    },
+    {
+      "title": "ESA: Juice",
+      "url": "https://www.esa.int/missions/about-us/directorates/science/juice"
+    },
+    {
+      "title": "Wikipedia: Ganymede (moon)",
+      "url": "https://en.wikipedia.org/wiki/Ganymede_(moon)"
+    }
+  ]
+}
