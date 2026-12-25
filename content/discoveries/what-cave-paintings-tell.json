@@ -1,0 +1,179 @@
+{
+  "slug": "what-cave-paintings-tell",
+  "category": "history",
+  "color": "earth",
+  "icon": "🎨",
+  "title": {
+    "en": "What cave paintings tell us",
+    "vi": "Tranh hang động kể điều gì?"
+  },
+  "hook": {
+    "en": "Who got a walking animal's legs right more often: cave painters or later artists?",
+    "vi": "Ai vẽ chân con vật đang đi đúng hơn: người trong hang hay các họa sĩ về sau?"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Picture pending",
+      "vi": "Đang chờ hình"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists checked 1,000 pictures of walking animals. Whose pictures had the fewest leg mistakes?",
+      "vi": "Các nhà khoa học kiểm tra 1.000 hình con vật đang đi. Hình của ai sai chân ít nhất?"
+    },
+    "choices": [
+      {
+        "en": "Cave painters",
+        "vi": "Người vẽ trong hang động"
+      },
+      {
+        "en": "Artists from 500 years ago",
+        "vi": "Họa sĩ sống cách đây 500 năm"
+      },
+      {
+        "en": "Artists of the last century",
+        "vi": "Họa sĩ của thế kỷ vừa qua"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Cave painters still made mistakes, but fewer than later artists. They lived by watching animals closely.",
+      "vi": "Người vẽ trong hang vẫn có sai, nhưng ít hơn các họa sĩ về sau. Họ sống nhờ quan sát con vật rất kỹ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, people painted on the walls of caves. They painted horses, bison and pigs. They looked very closely at animals, so many of their animals seem to be really walking!\n\nThey also left pictures of their hands. They put a hand on the wall and spread color around it. When the hand moved away, its shape stayed.\n\nOne hand shape in Indonesia is at least 67,800 years old. It is the oldest cave art we know. It is like a hello from long, long ago.",
+      "explorer": "Cave paintings are messages without words. What can we read in them?\n\nFirst, we learn what mattered to the painters. Large wild animals appear again and again: horses, bison, deer. In Europe, people are drawn much less often, and hands are common.\n\nSecond, we learn that they were careful observers. One study checked 1,000 pictures of four-legged animals. Cave painters got the walking legs right more often than artists of later times.\n\nThird, we learn how far back art goes. In 2026, scientists reported a hand shape on Muna, an island in Indonesia. It is at least 67,800 years old. Someone had even made the fingers look narrow and pointed, almost like claws. In another Indonesian cave, a scene with a pig and three human-like figures is at least 51,200 years old.\n\nWhat did it all mean? Nobody can ask the painters, so scientists still argue about it.",
+      "adult": "We often call cave art simple. A study published in 2012 suggests the opposite. Researchers examined 1,000 pictures and statues of walking animals and compared the legs with how animals really move. Prehistoric artists got them wrong 46 percent of the time. Artists working before the 1880s, when photographs first showed each step, were wrong about 84 percent of the time. Even later artists, with photographs to help them, were wrong more often than the cave painters.\n\nThe age of cave art keeps going back. The earliest dated example now is a hand stencil in Liang Metanduno, a cave on Muna Island in Indonesia, at least 67,800 years old. It was announced in 2026. A stencil in Maltravieso, Spain, is only a little younger and may have been made by Neanderthals, although experts disagree.\n\nMany caves in France and Spain are far younger, but famous for their skill. Lascaux was found by teenagers in 1940. It closed to visitors in 1963, because the breath, heat and moisture of 1,200 people a day were damaging the paintings. Today people visit copies instead.\n\nWhy did people paint? Ideas include hunting magic, visions of spiritual leaders, and stories. There may be no single answer, since these paintings span tens of thousands of years and many cultures.",
+      "deep_dive": "How do you date a painting made of ground rock? Radiocarbon dating can mislead when a sample is contaminated. Another way is to date what grew on top. In limestone caves, water leaves a thin skin of calcium carbonate over the paint. It holds traces of uranium, which slowly turns into thorium at a known rate. Researchers now use a laser to sample very tiny spots of that skin. The result is a minimum age: the paint must be older than the crust that covers it, and may be much older.\n\nThis is why the Muna hand is described as \"at least 67,800 years old\". It also explains the arguments. If water washes uranium out of the crust, a sample can look too old. That is one reason why claims about Neanderthal art in Spain are still debated. The oldest known drawing of any kind is not in a cave gallery at all. It is a set of lines on a small piece of rock from South Africa, about 73,000 years old.\n\nThe meaning is even harder to test. In the early 1900s, scholars wrote about hunting magic. Later, David Lewis-Williams suggested that some images came from trances of spiritual leaders. R. Dale Guthrie studied handprints and skill, and argued that many painters were young. Each idea explains some caves and leaves others unexplained.\n\nMeasuring can test smaller questions. In the walking study, chance alone would give wrong legs about 73 percent of the time. Cave painters scored 46 percent wrong, so they clearly knew something. Artists before photography scored 84 percent, worse than chance. The researchers judged leg positions only, and they assumed that the animals were meant to be walking.\n\nThere is also a warning in all of this. We see only what survived. Caves protect paint, so they may show only a small and unusual part of early art."
+    },
+    "vi": {
+      "kids": "Ngày xưa, con người vẽ lên vách hang. Họ vẽ ngựa, bò rừng và lợn rừng. Họ nhìn các con vật rất kỹ, nên nhiều con vật trong tranh trông như đang bước đi thật!\n\nHọ còn để lại hình bàn tay của mình. Họ đặt bàn tay lên vách đá rồi phủ màu xung quanh. Khi nhấc tay ra, hình bàn tay vẫn còn đó.\n\nMột hình bàn tay ở Indonesia có tuổi ít nhất là 67.800 năm. Đó là tranh hang động xưa nhất mà ta biết. Nó giống như một lời chào từ thuở rất, rất xa xưa.",
+      "explorer": "Tranh hang động là những lời nhắn không có chữ. Ta đọc được gì từ đó?\n\nThứ nhất, ta biết điều gì quan trọng với người vẽ. Những con thú lớn xuất hiện hết lần này đến lần khác: ngựa, bò rừng, hươu. Ở châu Âu, con người ít được vẽ hơn hẳn, còn hình bàn tay thì khá nhiều.\n\nThứ hai, ta biết họ quan sát rất giỏi. Một nghiên cứu đã kiểm tra 1.000 hình con vật bốn chân. Người vẽ trong hang vẽ đúng chân con vật đang đi nhiều hơn các họa sĩ đời sau.\n\nThứ ba, ta biết nghệ thuật có từ xa xưa đến mức nào. Năm 2026, các nhà khoa học công bố một hình bàn tay trên đảo Muna, Indonesia, có tuổi ít nhất là 67.800 năm. Người vẽ còn cố ý làm cho các ngón tay hẹp và nhọn lại, trông gần như móng vuốt. Trong một hang khác ở Indonesia, cảnh một con lợn rừng cùng ba hình giống người có tuổi ít nhất là 51.200 năm.\n\nTất cả những điều ấy có ý nghĩa gì? Không ai hỏi được người vẽ, nên các nhà khoa học vẫn còn tranh luận.",
+      "adult": "Ta thường cho rằng tranh hang động thật đơn sơ. Một nghiên cứu công bố năm 2012 lại cho thấy điều ngược lại. Các nhà nghiên cứu xem xét 1.000 bức tranh và tượng con vật đang đi, rồi so sánh vị trí chân với cách con vật bước đi thật. Người tiền sử vẽ sai 46 phần trăm số lần. Các nghệ sĩ trước những năm 1880, khi ảnh chụp lần đầu ghi lại từng bước chân, sai khoảng 84 phần trăm. Ngay cả nghệ sĩ về sau, dù có ảnh chụp để tham khảo, vẫn sai nhiều hơn người vẽ trong hang.\n\nTuổi của tranh hang động ngày càng lùi xa. Tác phẩm xưa nhất đã xác định được niên đại hiện nay là hình bàn tay trong hang Liang Metanduno, trên đảo Muna, Indonesia, ít nhất 67.800 năm tuổi. Phát hiện này được công bố năm 2026. Một hình bàn tay ở Maltravieso, Tây Ban Nha, chỉ trẻ hơn một chút và có thể do người Neanderthal tạo ra, nhưng các chuyên gia chưa thống nhất.\n\nNhiều hang động ở Pháp và Tây Ban Nha trẻ hơn nhiều, nhưng nổi tiếng vì nét vẽ điêu luyện. Hang Lascaux được mấy thiếu niên tìm thấy năm 1940. Đến năm 1963, hang phải đóng cửa, vì hơi thở, hơi nóng và độ ẩm của 1.200 lượt khách mỗi ngày làm hỏng tranh. Ngày nay, du khách tham quan bản sao.\n\nVì sao người xưa vẽ? Có ý kiến cho là phép thuật cầu săn bắn, có ý kiến cho là điều các thầy cúng nhìn thấy khi lên đồng, có ý kiến cho là kể chuyện. Có lẽ không có một câu trả lời duy nhất, vì những bức tranh này trải dài hàng chục nghìn năm và thuộc về nhiều nền văn hóa.",
+      "deep_dive": "Làm sao xác định tuổi của một bức tranh vẽ bằng bột đá? Phương pháp cacbon phóng xạ có thể cho kết quả sai nếu mẫu bị nhiễm bẩn. Một cách khác là đo tuổi của lớp hình thành ở bên trên. Trong hang đá vôi, nước để lại trên lớp màu một lớp canxi cacbonat rất mỏng. Lớp này chứa một chút urani, và urani biến dần thành thori với tốc độ đã biết. Ngày nay, các nhà nghiên cứu dùng tia laser để lấy mẫu ở những điểm cực nhỏ. Kết quả là tuổi tối thiểu: lớp màu phải có trước lớp vỏ phủ lên nó, và có thể xưa hơn nhiều.\n\nVì vậy người ta nói bàn tay ở Muna \"ít nhất 67.800 năm tuổi\". Điều đó cũng giải thích các cuộc tranh luận. Nếu nước cuốn bớt urani ra khỏi lớp vỏ, mẫu sẽ cho kết quả già hơn thực tế. Đó là một lý do khiến ý kiến về tranh của người Neanderthal ở Tây Ban Nha vẫn gây tranh cãi. Nét vẽ xưa nhất được biết đến lại không nằm trên vách hang. Đó là vài đường kẻ trên một mẩu đá nhỏ ở Nam Phi, khoảng 73.000 năm tuổi.\n\nÝ nghĩa của tranh còn khó kiểm chứng hơn. Đầu thế kỷ 20, các học giả viết về phép thuật săn bắn. Về sau, David Lewis-Williams cho rằng một số hình ảnh đến từ trạng thái xuất thần của các thầy cúng. R. Dale Guthrie nghiên cứu dấu tay và trình độ vẽ, rồi cho rằng nhiều người vẽ còn rất trẻ. Mỗi ý kiến giải thích được một số hang và bỏ ngỏ những hang khác.\n\nNhững câu hỏi nhỏ hơn thì có thể đo được. Trong nghiên cứu về dáng đi, nếu vẽ hú họa thì sẽ sai khoảng 73 phần trăm. Người vẽ trong hang sai 46 phần trăm, tức là họ thật sự hiểu con vật. Nghệ sĩ trước thời có ảnh chụp sai 84 phần trăm, tệ hơn cả vẽ hú họa. Các nhà nghiên cứu chỉ xét vị trí của chân, và giả định rằng con vật được vẽ là đang đi.\n\nTất cả những điều này còn kèm theo một lời nhắc. Ta chỉ thấy những gì còn sót lại. Hang động che chở cho màu vẽ, nên có lẽ chúng chỉ cho ta thấy một phần nhỏ và khác thường của nghệ thuật thuở ban đầu."
+    }
+  },
+  "didYouKnow": {
+    "en": "The famous Lascaux cave in France was damaged by the breath and heat of its visitors. It closed in 1963, and people now visit a copy.",
+    "vi": "Hang Lascaux nổi tiếng ở Pháp từng bị hư hại vì hơi thở và hơi nóng của khách tham quan. Hang đóng cửa năm 1963, nay khách đến xem bản sao."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "stencil",
+        "vi": "hình in âm"
+      },
+      "meaning": {
+        "en": "A shape left when color is spread around an object.",
+        "vi": "Hình còn lại khi phủ màu quanh một vật rồi nhấc vật ấy ra."
+      }
+    },
+    {
+      "term": {
+        "en": "ocher",
+        "vi": "đất son"
+      },
+      "meaning": {
+        "en": "Colored earth used as paint, often red or yellow.",
+        "vi": "Loại đất có màu, thường đỏ hoặc vàng, dùng để vẽ."
+      }
+    },
+    {
+      "term": {
+        "en": "replica",
+        "vi": "bản sao"
+      },
+      "meaning": {
+        "en": "A careful copy of something.",
+        "vi": "Vật được làm lại giống hệt vật gốc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How did people make hand pictures?",
+        "vi": "Người xưa tạo hình bàn tay bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "They cut hands out of leather",
+          "vi": "Cắt hình bàn tay từ da thú"
+        },
+        {
+          "en": "They spread color around a hand",
+          "vi": "Phủ màu quanh bàn tay"
+        },
+        {
+          "en": "They pressed hands into wet snow",
+          "vi": "Ấn bàn tay vào tuyết ướt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The hand covered the rock. When it moved away, a clear hand shape stayed.",
+        "vi": "Bàn tay che vách đá. Khi nhấc ra, hình bàn tay hiện lên rõ ràng."
+      }
+    },
+    {
+      "question": {
+        "en": "Why was the Lascaux cave closed?",
+        "vi": "Vì sao hang Lascaux phải đóng cửa?"
+      },
+      "choices": [
+        {
+          "en": "Bears moved into it",
+          "vi": "Gấu dọn vào hang ở"
+        },
+        {
+          "en": "The lights broke",
+          "vi": "Đèn trong hang bị hỏng"
+        },
+        {
+          "en": "Visitors harmed it",
+          "vi": "Khách làm hại tranh"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Breath and heat from many people damaged the paintings.",
+        "vi": "Hơi thở và hơi nóng của quá nhiều người làm hỏng những bức tranh."
+      }
+    }
+  ],
+  "related": [
+    "how-people-tamed-fire",
+    "who-were-the-neanderthals",
+    "how-writing-began"
+  ],
+  "sources": [
+    {
+      "title": "PLOS ONE: Cavemen were better at depicting quadruped walking than modern artists",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0049786"
+    },
+    {
+      "title": "Griffith University: Oldest known rock art, Sulawesi (2026)",
+      "url": "https://news.griffith.edu.au/?p=85777"
+    },
+    {
+      "title": "Griffith University: Oldest narrative cave art (2024)",
+      "url": "https://news.griffith.edu.au/?p=83097"
+    },
+    {
+      "title": "National Geographic: World's oldest rock art, Indonesia",
+      "url": "https://www.nationalgeographic.com/history/article/worlds-oldest-rock-art-indonesia-hand-stencil"
+    },
+    {
+      "title": "Wikipedia: Cave painting",
+      "url": "https://en.wikipedia.org/wiki/Cave_painting"
+    },
+    {
+      "title": "Wikipedia: Lascaux",
+      "url": "https://en.wikipedia.org/wiki/Lascaux"
+    }
+  ]
+}
