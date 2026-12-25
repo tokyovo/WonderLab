@@ -19,7 +19,7 @@ import { useApp } from "../app-provider.tsx";
 import { ArrangeLab } from "./arrange.tsx";
 import { FloatLab } from "./float.tsx";
 import { GrowLab } from "./grow.tsx";
-import { LabButton, say } from "./kit.tsx";
+import { LabButton, lettering, say } from "./kit.tsx";
 import { LaunchLab } from "./launch.tsx";
 import { MixLab } from "./mix.tsx";
 import { OrbitLab } from "./orbit.tsx";
@@ -62,7 +62,7 @@ function Broken({ locale, accent, onRetry }: { locale: Locale; accent: string; o
   return (
     <View testID="lab-broken" accessibilityLiveRegion="polite" style={{ gap: 14, padding: 20, borderRadius: 28, backgroundColor: theme.palette.card, borderWidth: theme.highContrast ? 2 : 1, borderColor: theme.palette.line }}>
       <Text allowFontScaling={false} style={{ fontSize: 56, textAlign: "center" }}>🙈</Text>
-      <Text style={{ color: theme.palette.ink, fontSize: theme.size(17), fontWeight: "700", textAlign: "center" }}>
+      <Text style={{ ...lettering(theme, "strong", theme.size(17)), color: theme.palette.ink, textAlign: "center" }}>
         {say(locale, "Oops! This lab tripped over. It's not your fault.", "Ối! Phòng thí nghiệm bị vấp ngã rồi. Không phải lỗi của bạn đâu.")}
       </Text>
       <LabButton testID="lab-retry" icon="🔧" label={say(locale, "Fix it and try again", "Sửa lại và thử tiếp")} fill={accent} onPress={onRetry} />
