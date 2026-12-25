@@ -1,0 +1,179 @@
+{
+  "slug": "mimas-death-star-crater",
+  "category": "space",
+  "color": "space",
+  "icon": "🎯",
+  "title": {
+    "en": "The Moon Like the Death Star",
+    "vi": "Mặt trăng giống Ngôi sao Chết"
+  },
+  "hook": {
+    "en": "A real moon looks just like a space station from a film. Who copied whom?",
+    "vi": "Một mặt trăng thật giống hệt trạm vũ trụ trong phim. Ai bắt chước ai?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The round gray moon Mimas, covered in craters, with one giant crater taking up much of its right side",
+      "vi": "Mặt trăng Mimas tròn, xám, chi chít hố va chạm, với một hố khổng lồ chiếm phần lớn phía bên phải"
+    },
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA12570"
+  },
+  "guess": {
+    "question": {
+      "en": "Saturn's moon Mimas looks like the Death Star, a space station in the film Star Wars. Why?",
+      "vi": "Mặt trăng Mimas của Sao Thổ trông giống Ngôi sao Chết, trạm vũ trụ trong phim Star Wars. Vì sao?"
+    },
+    "choices": [
+      {
+        "en": "The film makers copied the moon",
+        "vi": "Người làm phim bắt chước mặt trăng này"
+      },
+      {
+        "en": "Somebody built it to look like that",
+        "vi": "Có người xây nó cho giống phim"
+      },
+      {
+        "en": "It is only a lucky accident",
+        "vi": "Chỉ là tình cờ thôi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The film came out in 1977. Nobody saw the giant crater until a spacecraft flew past in 1980!",
+      "vi": "Phim ra rạp năm 1977. Mãi đến năm 1980, khi một tàu vũ trụ bay ngang qua, con người mới thấy cái hố khổng lồ!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Mimas is a small, icy moon of the planet Saturn. It has a giant round dent on one side.\n\nLong ago, a big space rock crashed into it. Bang! It left a hole called a crater. The crash nearly broke the moon apart.\n\nThe crater is so big that three of them in a row would reach across the whole moon. In the middle stands a mountain.\n\nMimas looks quiet and frozen. But deep under the ice, there may be a hidden sea!",
+      "explorer": "Mimas is only about 400 kilometers wide. Its giant crater measures around 130 kilometers from side to side, and the walls are about 5 kilometers high. In the middle rises a peak of 6 kilometers. If the Earth had a crater that big for its size, it would be wider than Australia!\n\nThe crater is called Herschel. William Herschel was the astronomer who first spotted Mimas, in 1789. In those days nobody knew that the crater was there. Through a telescope on the Earth, Mimas is little more than a dot.\n\nThe rock that made it must have come close to smashing the moon to pieces. On the opposite side there are long cracks. They may have been caused by the same crash, as the shaking ran through the whole moon.",
+      "adult": "Mimas is covered in craters, and that tells a story. On a lively world, lava, ice or weather wipes old craters away. Here they have stayed. So scientists long believed that Mimas was frozen right through and had not changed for ages.\n\nThen they looked at how it moves. Mimas always keeps nearly the same face toward Saturn, but it rocks to and fro a little more than a solid ball of ice should. In 2024 a team led by Valéry Lainey went through thousands of images from the spacecraft Cassini and studied its orbit too. They concluded that a sea must lie 20 to 30 kilometers below the surface.\n\nThe biggest surprise is its age. The sea seems to have formed less than 25 million years ago, long after the dinosaurs died out. It would be so young that it has not had time to crack the ice above it. Other scientists call it very likely, though not yet proven.\n\nIf a battered little moon like this one can hide a sea, there may be hidden seas in places where nobody has thought of looking.",
+      "deep_dive": "Where would the heat for a sea come from? Mimas has a slightly stretched orbit, so Saturn's pull on it grows and shrinks all the time. That kneads the ice and warms it. Something, perhaps a change in the paths of the neighboring moons, seems to have stretched the orbit further at some point in the past 10 to 15 million years. Since then the ice has been melting from below, while the orbit is slowly becoming rounder again. Once it is round enough, the heating will fade and the sea should freeze.\n\nThe evidence comes from two movements. One is the rocking, measured in 2014. It could mean either a sea or a long, egg-shaped core. The other is a slow turning of the whole orbit. Over 13 years, the point closest to Saturn drifted by only about 9 kilometers. According to Lainey's team, no solid interior can explain both.\n\nThe giant crater is a witness as well. Computer models show that ice which is too cold and stiff would have given it a different shape. If there had already been a large sea under thin ice, that would not fit either. The best match is an impact just when the ice was warm and about to melt. That would make Herschel quite young, too.\n\nNot everything is settled. A few years earlier, one study argued against a sea because the surface shows so few cracks. Researchers think a future spacecraft in orbit around Mimas could measure the heat flowing out through the ice. That would be a good test, because a sea below should give itself away by its warmth."
+    },
+    "vi": {
+      "kids": "Mimas là một mặt trăng nhỏ đầy băng của Sao Thổ. Một bên của nó có một vết lõm tròn khổng lồ.\n\nNgày xưa, một tảng đá vũ trụ lớn đâm vào đó. Rầm! Cú đâm để lại một cái hố, gọi là hố va chạm, và suýt làm mặt trăng vỡ tung.\n\nHố to đến mức chỉ cần ba cái xếp thành hàng là dài bằng cả mặt trăng. Chính giữa hố có một ngọn núi.\n\nMimas trông im lìm và đông cứng. Nhưng sâu dưới lớp băng, có thể có một biển nước đang ẩn mình!",
+      "explorer": "Mimas chỉ rộng khoảng 400 kilômét. Vậy mà cái hố khổng lồ của nó có bề ngang chừng 130 kilômét, vách cao khoảng 5 kilômét. Giữa hố nhô lên một ngọn núi cao 6 kilômét. Nếu Trái Đất có một cái hố lớn như thế so với kích thước của mình, nó sẽ rộng hơn cả nước Úc!\n\nHố mang tên Herschel, theo tên William Herschel, người phát hiện ra Mimas năm 1789. Thời ấy chưa ai biết có cái hố này. Nhìn qua kính thiên văn từ Trái Đất, Mimas chẳng khác gì một chấm nhỏ.\n\nTảng đá tạo ra hố hẳn đã suýt đập mặt trăng này thành từng mảnh. Ở phía đối diện có những khe nứt dài. Có thể chúng cũng do cú đâm ấy gây ra, khi rung chấn chạy xuyên qua cả mặt trăng.",
+      "adult": "Mimas chi chít hố va chạm, và điều đó kể cho ta một câu chuyện. Ở những nơi còn hoạt động, dung nham, băng hay thời tiết sẽ xóa dần các hố cũ. Ở đây chúng vẫn còn nguyên. Vì thế, suốt một thời gian dài, các nhà khoa học tin rằng Mimas đã đông cứng hoàn toàn và chẳng thay đổi gì từ rất lâu.\n\nRồi họ xem xét cách nó chuyển động. Mimas luôn hướng gần như cùng một mặt về phía Sao Thổ, nhưng nó lắc qua lắc lại nhiều hơn một chút so với một khối băng đặc. Năm 2024, nhóm của Valéry Lainey xem lại hàng nghìn bức ảnh do tàu Cassini chụp và nghiên cứu cả quỹ đạo của nó. Họ kết luận rằng phải có một biển nước nằm sâu 20 đến 30 kilômét dưới bề mặt.\n\nBất ngờ nhất là tuổi của biển. Có vẻ nó mới hình thành chưa đến 25 triệu năm, rất lâu sau khi khủng long tuyệt chủng. Nó trẻ đến mức chưa kịp làm nứt lớp băng bên trên. Những nhà khoa học khác cho rằng điều này rất có khả năng đúng, tuy chưa được chứng minh.\n\nNếu một mặt trăng bé nhỏ, sứt sẹo như thế này mà giấu được cả một biển nước, thì có thể còn nhiều biển ẩn ở những nơi chưa ai nghĩ đến.",
+      "deep_dive": "Nhiệt để làm tan băng từ đâu ra? Quỹ đạo của Mimas hơi dẹt, nên lực hút của Sao Thổ lên nó lúc mạnh lúc yếu. Lực ấy cứ như nhào nặn khối băng và làm nó ấm lên. Trong vòng 10 đến 15 triệu năm qua, dường như có điều gì đó, có thể là sự thay đổi đường bay của các mặt trăng láng giềng, đã làm quỹ đạo này dẹt thêm. Từ đó băng tan dần từ bên dưới, trong khi quỹ đạo lại từ từ tròn trở lại. Khi nó đủ tròn, nguồn nhiệt sẽ yếu đi và biển sẽ đóng băng.\n\nBằng chứng đến từ hai chuyển động. Thứ nhất là sự lắc lư, đo được năm 2014. Nó có thể có nghĩa là có biển, hoặc là lõi có hình thuôn dài như quả trứng. Thứ hai là cả quỹ đạo xoay đi rất chậm. Sau 13 năm, điểm gần Sao Thổ nhất chỉ dịch chuyển khoảng 9 kilômét. Theo nhóm của Lainey, không có phần ruột đặc nào giải thích được cả hai chuyển động.\n\nCái hố khổng lồ cũng là một nhân chứng. Các mô hình máy tính cho thấy băng quá lạnh và cứng sẽ tạo ra một cái hố có hình dạng khác. Nếu lúc đó đã có biển lớn dưới lớp băng mỏng thì cũng không khớp. Phù hợp nhất là cú va chạm xảy ra đúng lúc băng đã ấm và sắp tan. Như vậy hố Herschel cũng còn khá trẻ.\n\nChưa phải mọi chuyện đã ngã ngũ. Vài năm trước đó, một nghiên cứu cho rằng không có biển, vì bề mặt có quá ít vết nứt. Các nhà nghiên cứu cho rằng trong tương lai, một tàu vũ trụ bay quanh Mimas có thể đo lượng nhiệt thoát ra qua lớp băng. Đó sẽ là phép thử tốt, vì nếu có biển bên dưới thì hơi ấm sẽ làm nó lộ diện."
+    }
+  },
+  "didYouKnow": {
+    "en": "Mimas is the smallest world we know of that its own gravity has pulled into a nearly round shape.",
+    "vi": "Mimas là thiên thể nhỏ nhất ta biết mà lực hấp dẫn của chính nó đã kéo nó thành hình gần tròn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "crater",
+        "vi": "hố va chạm"
+      },
+      "meaning": {
+        "en": "A round hole made when a rock from space hits a world.",
+        "vi": "Hố tròn tạo thành khi một tảng đá từ vũ trụ đâm vào một thiên thể."
+      }
+    },
+    {
+      "term": {
+        "en": "peak",
+        "vi": "đỉnh núi"
+      },
+      "meaning": {
+        "en": "The pointed top of a mountain.",
+        "vi": "Phần nhọn trên cùng của một ngọn núi."
+      }
+    },
+    {
+      "term": {
+        "en": "frozen",
+        "vi": "đóng băng"
+      },
+      "meaning": {
+        "en": "So cold that it has turned hard like ice.",
+        "vi": "Lạnh đến mức cứng lại như đá."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What made the giant crater on Mimas?",
+        "vi": "Cái gì đã tạo ra hố khổng lồ trên Mimas?"
+      },
+      "choices": [
+        {
+          "en": "A big space rock hit it",
+          "vi": "Một tảng đá vũ trụ lớn đâm vào"
+        },
+        {
+          "en": "A giant dug it with a spade",
+          "vi": "Một người khổng lồ lấy xẻng đào"
+        },
+        {
+          "en": "Rain washed the ground away",
+          "vi": "Mưa cuốn trôi mặt đất"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A big rock crashed into the moon long ago and left the hole.",
+        "vi": "Ngày xưa một tảng đá lớn đâm vào mặt trăng này và để lại cái hố."
+      }
+    },
+    {
+      "question": {
+        "en": "What may be hidden deep under the ice?",
+        "vi": "Sâu dưới lớp băng có thể có gì?"
+      },
+      "choices": [
+        {
+          "en": "A city",
+          "vi": "Một thành phố"
+        },
+        {
+          "en": "A sea",
+          "vi": "Một biển nước"
+        },
+        {
+          "en": "A treasure chest",
+          "vi": "Một rương kho báu"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The way Mimas rocks and moves tells scientists that there may be a sea below.",
+        "vi": "Cách Mimas lắc lư và chuyển động cho các nhà khoa học biết bên dưới có thể có biển."
+      }
+    }
+  ],
+  "related": [
+    "enceladus-ice-geysers",
+    "why-the-moon-has-craters",
+    "why-planets-are-round",
+    "saturn-hexagon-storm"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Mimas",
+      "url": "https://science.nasa.gov/saturn/moons/mimas/"
+    },
+    {
+      "title": "Eos: That's No Moon, It's an Ocean World (2024)",
+      "url": "https://eos.org/articles/thats-no-moon-its-an-ocean-world"
+    },
+    {
+      "title": "Space.com: Mimas may have an ocean, and a spacecraft could find it (2025)",
+      "url": "https://www.space.com/astronomy/saturn/saturns-moon-mimas-may-have-an-ocean-and-a-future-spacecraft-could-find-it"
+    },
+    {
+      "title": "Queen Mary University of London: Mimas' surprise (2024)",
+      "url": "https://www.qmul.ac.uk/news/latest-news/2024/se/mimas-surprise-tiny-moon-holds-young-ocean-beneath-icy-shell.html"
+    },
+    {
+      "title": "Wikipedia: Mimas",
+      "url": "https://en.wikipedia.org/wiki/Mimas"
+    }
+  ]
+}
