@@ -1,0 +1,179 @@
+{
+  "slug": "what-is-a-quasar",
+  "category": "space",
+  "color": "night",
+  "icon": "🔦",
+  "title": {
+    "en": "What Is a Quasar?",
+    "vi": "Chuẩn tinh là gì?"
+  },
+  "hook": {
+    "en": "The brightest lamps in the universe are powered by its darkest things.",
+    "vi": "Ngọn đèn sáng nhất vũ trụ lại được thắp bởi thứ tối nhất."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Quasar 3C 273 shines like a bright star with four spikes. A thin pale jet lies to its upper left",
+      "vi": "Chuẩn tinh 3C 273 sáng như một ngôi sao có bốn tia. Phía trên bên trái là một luồng phụt mảnh và nhạt"
+    },
+    "credit": "ESA/Hubble & NASA",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://esahubble.org/images/potw1346a/"
+  },
+  "guess": {
+    "question": {
+      "en": "A quasar can outshine a whole galaxy of stars. What is at its center?",
+      "vi": "Chuẩn tinh có thể sáng hơn cả một thiên hà đầy sao. Ở giữa nó là gì?"
+    },
+    "choices": [
+      {
+        "en": "A giant star",
+        "vi": "Một ngôi sao khổng lồ"
+      },
+      {
+        "en": "Many stars exploding together",
+        "vi": "Nhiều ngôi sao cùng nổ một lúc"
+      },
+      {
+        "en": "A hungry black hole",
+        "vi": "Một hố đen háu ăn"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The black hole itself is dark. But the gas falling toward it gets so hot that it shines brighter than all the stars around it.",
+      "vi": "Bản thân hố đen thì tối. Nhưng khí rơi về phía nó nóng đến mức sáng hơn mọi ngôi sao xung quanh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A quasar looks like a little star. But it is not a star at all!\n\nIt is the middle of a galaxy very far away. A giant black hole sits there. Gas falls toward it and spins round and round, like water going down a drain.\n\nThe spinning gas rubs together and gets very hot. Then it shines. It can shine brighter than all the stars in its galaxy!\n\nWhen the food runs out, the quasar goes dark.",
+      "explorer": "In 1963 the astronomer Maarten Schmidt studied a strange \"star\" called 3C 273. Its light showed that it was moving away at tremendous speed and had to be extremely far off. We now know it is 2.5 billion light-years away. An ordinary star at that distance would be far too faint for the telescopes of the time. So what was it?\n\nIt was a quasar, the blazing center of a galaxy. A giant black hole sits in the middle. Gas and dust circle it in a flat disk, rub against each other and heat up until they glow.\n\nThe disk is tiny beside its galaxy, yet it can give off hundreds or even thousands of times as much light. If 3C 273 were as close as some of the stars we see at night, about 30 light-years away, it would look as bright as the Sun!",
+      "adult": "How can the darkest thing in space make the brightest light? The trick happens before anything falls in. Gas that comes near a giant black hole does not drop straight down. It swings around in a wide, flat disk. The inner parts race faster than the outer parts, and all that rubbing heats the gas to enormous temperatures.\n\nFalling into a black hole turns matter into light far better than the fusion that powers the Sun does. That is why a quasar can beat a galaxy with its billions of stars.\n\nThe brightest one found so far, announced in 2024, is called J0529-4351. It gives off as much light as 500 trillion Suns. Its black hole has the mass of 17 billion Suns and swallows about one more Sun every day. It had been in sky photos since 1980, but it was so bright that a computer took it for an ordinary star nearby.\n\nAll quasars are far away, so we see them as they were long ago. When the universe was young, galaxies had more gas and bumped into each other more often, and black holes were well fed. Today most of them are quiet, including the one in our Milky Way.",
+      "deep_dive": "The name is short for \"quasi-stellar radio source\", meaning a radio source that looks like a star. In the late 1950s, radio telescopes picked up objects that looked like faint blue stars in photographs. Their spectra made no sense until 1963, when Maarten Schmidt saw that the lines of 3C 273 were ordinary hydrogen, shifted toward red by 16 percent. The object was racing away with the expanding universe, so it had to be distant and incredibly luminous. Most quasars found since give off few radio waves, but the name stuck.\n\nTheir light also flickers within months, weeks or even days. A source cannot change its brightness much faster than light can cross it, so the shining region must be small, sometimes comparable to the solar system. Only a very massive black hole can release so much energy in so little room. Nuclear fusion of hydrogen turns 0.7 percent of the mass into energy. Matter spiraling into a black hole can release around 10 percent before it vanishes.\n\nThere is a limit to the feast. Light pushes on gas, and if a quasar becomes too bright, its own glow blows its food away. This balance, called the Eddington limit, sets how fast a black hole can normally grow. That makes some discoveries awkward. Webb and other telescopes have found black holes of hundreds of millions of Suns from the first billion years of the universe. Either they started out large, or they sometimes ate faster than the limit. Astronomers are still debating this.\n\nSome quasars also fire narrow jets of particles at nearly the speed of light. The jet of 3C 273, seen in the picture as a faint streak, is around 200,000 light-years long, wider than our galaxy. Winds and jets like these can stir up or push out the gas from which new stars would form. A black hole may be small, but it can change its whole galaxy."
+    },
+    "vi": {
+      "kids": "Chuẩn tinh trông như một ngôi sao nhỏ. Nhưng nó không phải là sao đâu!\n\nNó là phần giữa của một thiên hà ở rất xa. Ở đó có một hố đen khổng lồ. Khí rơi về phía hố đen và xoay tít, như nước xoáy xuống lỗ thoát.\n\nKhí xoay cọ xát vào nhau và nóng lên dữ dội. Thế là nó phát sáng. Nó có thể sáng hơn tất cả các ngôi sao trong thiên hà của nó!\n\nKhi hết thức ăn, chuẩn tinh sẽ tắt.",
+      "explorer": "Năm 1963, nhà thiên văn Maarten Schmidt nghiên cứu một \"ngôi sao\" kỳ lạ tên là 3C 273. Ánh sáng của nó cho thấy nó đang rời xa ta với tốc độ khủng khiếp và phải ở cực kỳ xa. Ngày nay ta biết nó cách ta 2,5 tỉ năm ánh sáng. Ở chừng đó, một ngôi sao bình thường sẽ quá mờ đối với kính thiên văn thời ấy. Vậy nó là gì?\n\nĐó là một chuẩn tinh, phần trung tâm rực cháy của một thiên hà. Ở chính giữa là một hố đen khổng lồ. Khí và bụi bay quanh nó thành một chiếc đĩa dẹt, cọ xát vào nhau và nóng lên cho đến khi phát sáng.\n\nSo với thiên hà, chiếc đĩa ấy bé tí, vậy mà nó có thể sáng gấp hàng trăm, thậm chí hàng nghìn lần. Nếu 3C 273 ở gần như vài ngôi sao ta thấy ban đêm, cách khoảng 30 năm ánh sáng, nó sẽ sáng như Mặt Trời!",
+      "adult": "Làm sao thứ tối nhất trong vũ trụ lại tạo ra ánh sáng mạnh nhất? Bí quyết nằm ở chỗ trước khi rơi vào trong. Khí đến gần một hố đen khổng lồ không rơi thẳng xuống. Nó bay vòng quanh, tạo thành chiếc đĩa rộng và dẹt. Phần bên trong chạy nhanh hơn phần bên ngoài, và sự cọ xát ấy nung khí đến nhiệt độ cực cao.\n\nKhi rơi vào hố đen, vật chất biến thành ánh sáng hiệu quả hơn nhiều so với phản ứng nhiệt hạch đang nuôi Mặt Trời. Vì thế một chuẩn tinh có thể thắng cả một thiên hà với hàng tỉ ngôi sao.\n\nChuẩn tinh sáng nhất được tìm thấy đến nay, công bố năm 2024, tên là J0529-4351. Nó tỏa sáng bằng 500 nghìn tỉ Mặt Trời. Hố đen của nó nặng bằng 17 tỉ Mặt Trời và mỗi ngày nuốt thêm khoảng một Mặt Trời nữa. Nó đã có mặt trong ảnh chụp bầu trời từ năm 1980, nhưng sáng đến mức máy tính tưởng đó là một ngôi sao bình thường ở gần.\n\nMọi chuẩn tinh đều ở rất xa, nên ta thấy chúng như hồi xa xưa. Khi vũ trụ còn trẻ, các thiên hà có nhiều khí hơn và hay va vào nhau hơn, nên các hố đen được ăn no. Ngày nay phần lớn hố đen đã yên lặng, kể cả hố đen trong Dải Ngân Hà của chúng ta.",
+      "deep_dive": "Chuẩn tinh trong tiếng Anh là \"quasar\", viết tắt của một cụm từ nghĩa là \"nguồn vô tuyến trông giống sao\". Cuối thập niên 1950, các kính thiên văn vô tuyến bắt được những vật thể mà trong ảnh chụp chỉ như những ngôi sao xanh mờ. Quang phổ của chúng thật khó hiểu, cho đến năm 1963, khi Maarten Schmidt nhận ra các vạch của 3C 273 chỉ là hydro quen thuộc, bị dịch về phía đỏ 16 phần trăm. Vật thể ấy đang lao ra xa cùng với sự giãn nở của vũ trụ, nên nó phải ở rất xa và sáng không tưởng. Phần lớn chuẩn tinh tìm được về sau phát ra rất ít sóng vô tuyến, nhưng cái tên thì vẫn được giữ.\n\nÁnh sáng của chúng còn thay đổi trong vài tháng, vài tuần, thậm chí vài ngày. Một nguồn sáng khó có thể đổi độ sáng nhanh hơn thời gian ánh sáng đi ngang qua nó, nên vùng phát sáng phải nhỏ, có khi chỉ cỡ hệ Mặt Trời. Chỉ hố đen rất nặng mới tỏa ra được nhiều năng lượng như thế trong một chỗ chật hẹp như vậy. Phản ứng nhiệt hạch của hydro biến 0,7 phần trăm khối lượng thành năng lượng. Còn vật chất xoáy vào hố đen có thể tỏa ra khoảng 10 phần trăm trước khi biến mất.\n\nBữa tiệc này cũng có giới hạn. Ánh sáng đẩy khí ra, nên nếu chuẩn tinh quá sáng, chính nó sẽ thổi bay thức ăn của mình. Điểm cân bằng ấy gọi là giới hạn Eddington, cho biết bình thường hố đen lớn nhanh được đến đâu. Vì thế có những phát hiện rất khó xử. Kính Webb và các kính khác đã tìm thấy những hố đen nặng bằng hàng trăm triệu Mặt Trời khi vũ trụ chưa đầy một tỉ năm tuổi. Hoặc chúng đã to ngay từ đầu, hoặc có lúc chúng ăn nhanh hơn giới hạn. Các nhà thiên văn vẫn đang tranh luận.\n\nMột số chuẩn tinh còn bắn ra những luồng hạt hẹp với tốc độ gần bằng ánh sáng. Luồng phụt của 3C 273, trong ảnh là một vệt mờ, dài khoảng 200.000 năm ánh sáng, dài hơn cả bề ngang thiên hà của ta. Những luồng gió và luồng phụt như thế có thể khuấy động hoặc đẩy đi lượng khí đáng lẽ tạo ra sao mới. Hố đen tuy nhỏ nhưng có thể làm thay đổi cả thiên hà của nó."
+    }
+  },
+  "didYouKnow": {
+    "en": "The black hole in the brightest quasar found so far swallows about as much matter as a whole Sun every single day!",
+    "vi": "Hố đen trong chuẩn tinh sáng nhất được tìm thấy đến nay mỗi ngày nuốt lượng vật chất bằng khoảng cả một Mặt Trời!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "quasar",
+        "vi": "chuẩn tinh"
+      },
+      "meaning": {
+        "en": "The very bright center of a far-off galaxy, lit by gas around a black hole.",
+        "vi": "Phần giữa cực sáng của một thiên hà ở xa, sáng nhờ khí quanh hố đen."
+      }
+    },
+    {
+      "term": {
+        "en": "black hole",
+        "vi": "hố đen"
+      },
+      "meaning": {
+        "en": "A place where gravity is so strong that not even light can leave.",
+        "vi": "Nơi có lực hấp dẫn mạnh đến mức ánh sáng cũng không thoát ra được."
+      }
+    },
+    {
+      "term": {
+        "en": "disk",
+        "vi": "đĩa"
+      },
+      "meaning": {
+        "en": "Something flat and round, like a plate.",
+        "vi": "Vật dẹt và tròn, như cái đĩa ăn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What part of a quasar shines?",
+        "vi": "Phần nào của chuẩn tinh phát sáng?"
+      },
+      "choices": [
+        {
+          "en": "Hot gas spinning around the black hole",
+          "vi": "Khí nóng xoay quanh hố đen"
+        },
+        {
+          "en": "The black hole itself",
+          "vi": "Chính hố đen"
+        },
+        {
+          "en": "A planet on fire",
+          "vi": "Một hành tinh đang cháy"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The gas rubs together as it spins, gets very hot and shines.",
+        "vi": "Khí cọ xát vào nhau khi xoay, nóng lên dữ dội và phát sáng."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens when a quasar's black hole has no more food?",
+        "vi": "Khi hố đen của chuẩn tinh hết thức ăn thì sao?"
+      },
+      "choices": [
+        {
+          "en": "It explodes",
+          "vi": "Nó nổ tung"
+        },
+        {
+          "en": "It turns into a star",
+          "vi": "Nó biến thành ngôi sao"
+        },
+        {
+          "en": "The quasar goes dark",
+          "vi": "Chuẩn tinh tắt sáng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The light comes from falling gas. With no gas left to fall, there is nothing to glow.",
+        "vi": "Ánh sáng đến từ khí đang rơi vào. Không còn khí thì chẳng còn gì để phát sáng."
+      }
+    }
+  ],
+  "related": [
+    "how-black-holes-were-photographed",
+    "time-near-black-holes",
+    "what-is-the-milky-way",
+    "how-telescopes-see-the-past"
+  ],
+  "sources": [
+    {
+      "title": "ESA/Hubble: Best image of bright quasar 3C 273",
+      "url": "https://esahubble.org/images/potw1346a/"
+    },
+    {
+      "title": "European Southern Observatory: Brightest and fastest-growing quasar",
+      "url": "https://www.eso.org/public/news/eso2402/"
+    },
+    {
+      "title": "NASA Hubble: Quasars",
+      "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-quasars/"
+    },
+    {
+      "title": "NASA: Hubble Takes the Closest-Ever Look at a Quasar",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-takes-the-closest-ever-look-at-a-quasar/"
+    },
+    {
+      "title": "ESA/Hubble Word Bank: Quasar",
+      "url": "https://esahubble.org/wordbank/quasar/"
+    }
+  ]
+}
