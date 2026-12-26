@@ -2,6 +2,7 @@ import { rightAnswerStandsOut } from "./answer-length.ts";
 import { DEPTH_LEVELS, LOCALES, isCategory, isTopicSlug, type Category, type DepthLevel, type Locale, type Localized, type TopicSlug } from "./domain.ts";
 import type { Text } from "./labs/index.ts";
 import type { ParseError, ParseResult } from "./validate.ts";
+import { vietnameseIssues } from "./vietnamese.ts";
 import { WONDER_COLORS, type PlayQuestion, type Source, type WonderColor } from "./wonder.ts";
 
 // A Discovery is a short illustrated read with a guess and a quiz. Unlike a
@@ -186,6 +187,14 @@ function giveaways({ title, hook, guess, search }: Discovery, locale: Locale): s
   return (search?.[locale] ?? []).filter((word) => right.includes(padded(word)) && !known.some((text) => text.includes(padded(word))));
 }
 
+// Every Vietnamese text a reader sees, with its place in the item. Search words
+// are left out: there another spelling helps, because people type it.
+function vietnameseTexts(value: unknown, path = "", inVietnamese = false): [string, string][] {
+  if (typeof value === "string") return inVietnamese ? [[path, value]] : [];
+  if (typeof value !== "object" || value === null) return [];
+  return Object.entries(value).flatMap(([key, part]) => (key === "search" ? [] : vietnameseTexts(part, path ? `${path}.${key}` : key, inVietnamese || key === "vi")));
+}
+
 // Writing rules a machine can check. The API does not enforce them.
 export function discoveryIssues(item: Discovery): string[] {
   const issues: string[] = [];
@@ -220,6 +229,7 @@ export function discoveryIssues(item: Discovery): string[] {
   if (![...hosts].some((host) => !host.endsWith("wikipedia.org"))) issues.push("at least one source must not be Wikipedia");
   if (new Set(item.sources.map((source) => source.url)).size < item.sources.length) issues.push("sources repeat");
   if (item.related.includes(item.slug) || new Set(item.related).size < item.related.length) issues.push("related repeats a slug or names itself");
+  for (const [path, text] of vietnameseTexts(item)) for (const issue of vietnameseIssues(text)) issues.push(`${path}: ${issue}`);
   if (JSON.stringify(item).includes("—")) issues.push("no long dashes");
   return issues;
 }
