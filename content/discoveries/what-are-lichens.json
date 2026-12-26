@@ -1,0 +1,195 @@
+{
+  "slug": "what-are-lichens",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🟠",
+  "title": {
+    "en": "What Are Lichens?",
+    "vi": "Địa y là gì?"
+  },
+  "hook": {
+    "en": "It looks like a splash of paint on a rock. But it is alive, and it is not alone.",
+    "vi": "Trông như vệt sơn trên đá. Nhưng nó đang sống, và nó không sống một mình."
+  },
+  "search": {
+    "en": [
+      "rock",
+      "tree bark",
+      "clean air",
+      "slow growing",
+      "symbiosis",
+      "space test",
+      "reindeer"
+    ],
+    "vi": [
+      "tảng đá",
+      "vỏ cây",
+      "không khí sạch",
+      "cộng sinh",
+      "tuần lộc",
+      "vũ trụ",
+      "mọc chậm"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A round orange patch with many small wavy lobes grows on a gray rock.",
+      "vi": "Một mảng tròn màu cam có nhiều thùy nhỏ lượn sóng mọc trên tảng đá xám."
+    },
+    "credit": "Alexis Tinker-Tsavalas (iNaturalist)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/39608962"
+  },
+  "guess": {
+    "question": {
+      "en": "What is hiding in this orange patch?",
+      "vi": "Điều gì ẩn trong mảng màu cam này?"
+    },
+    "choices": [
+      {
+        "en": "Two kinds of life that work as a team",
+        "vi": "Hai dạng sống cùng làm việc với nhau"
+      },
+      {
+        "en": "A very old kind of moss with no water in it",
+        "vi": "Một loài rêu rất cổ không chứa chút nước nào"
+      },
+      {
+        "en": "Rust from iron inside the rock",
+        "vi": "Gỉ sắt từ bên trong tảng đá"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "A fungus builds the house, and tiny green algae live inside. They make sugar from sunlight for both.",
+      "vi": "Nấm xây nhà, và những tảo lục tí hon sống bên trong. Tảo làm ra đường từ ánh nắng cho cả hai."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On rocks and tree trunks you often see gray, yellow or orange patches. Those are lichens. A lichen is not one living thing, but a team!\n\nOne partner is a fungus. It builds the house and holds on to the rock. The other partner is made of tiny algae. They live inside and make sugar from sunlight. Both of them live on it.\n\nLichens grow very slowly. Many get less than one millimeter bigger in a year. So do not scratch them off. Look at them with a magnifying glass!",
+      "explorer": "A fungus cannot make food from light. Algae can, but they dry out quickly and have nothing to hold on to. Together they manage what neither could do well alone.\n\nThe fungus weaves a house of fine threads. It gives protection from sun and wind and clings to stone or bark. Between the threads live millions of tiny algae. They catch sunlight, make sugar and share it with the fungus. This team is called a lichen.\n\nLichens live where almost nothing else grows: on bare rock, in the desert and in icy cold. When it gets too dry, they pause until it is wet again.\n\nIn 2005, researchers even sent lichens into space. For about two weeks they were exposed there without air, in bitter cold and strong radiation. Back on Earth, they went on living. The orange lichen in the picture belongs to one of the two kinds that flew.",
+      "adult": "Many people take lichens for moss, or for a disease of trees. They are neither. A lichen does not suck anything out of a tree. It only uses the bark as a place to sit, and it lives on light, rain and dust.\n\nAbout one in five known kinds of fungus lives in this way. Most have green algae as partners. Others have cyanobacteria, which are very old microbes that can also use light. Scientists name a lichen after its fungus, because the fungus decides most of its shape.\n\nTime runs differently for lichens. Many grow less than a millimeter in a year. On Baffin Island in the north of Canada there is one whose age has been estimated at 9,500 years. This is hard to measure, since two lichens can grow together and become one.\n\nBecause they have no roots, lichens take in whatever the air brings. That makes them good reporters. If the air contains a lot of sulfur dioxide, the ones that look like little bushes disappear first. Flat crusts can bear more. Where shaggy lichens hang from the branches, the air is usually clean.\n\nThey are useful in other ways too. Reindeer eat them in winter, and people have made dyes from them. On bare rock, they are among the first settlers. Very slowly, they help to turn stone into soil in which plants can grow.",
+      "deep_dive": "In 1867, the Swiss botanist Simon Schwendener claimed that lichens were not plants at all, but a fungus and an alga living together. Many of the leading experts were annoyed. At that time, people were convinced that every living thing stood on its own. Schwendener could show his evidence only under the microscope, and it took years before experiments proved him right. His idea helped to open a new field: the study of life in partnership, which is called symbiosis.\n\nBut is it really friendship? Even today, researchers argue about that. The algae get a home, shade and moisture. In return, they hand over a large part of their sugar, and the fungus quickly changes it into a form that they can no longer use. Some therefore say that the fungus keeps the algae like a farmer keeps vegetables. Others point out that the algae live in places that they could never have reached alone. Perhaps both are true, depending on the kind.\n\nIn 2016, the picture became even more colorful. A team led by Toby Spribille found yeasts, which are fungi too, in the skin of many lichens. So at least some of these teams have a third member. Bacteria live in them as well. What exactly each one does is still being studied.\n\nThis raises a practical problem. How does a team have children? The fungus can send out spores, but each spore must then find the right partner. Many lichens solve this elegantly. They let go of tiny packets in which a few algae are already wrapped in fungus threads. The wind carries them away, and the whole household moves together.\n\nLook closely at an old wall some time. What seems to be a stain may be older than your grandparents, and is really a tiny village."
+    },
+    "vi": {
+      "kids": "Trên đá và thân cây, bạn hay thấy những mảng màu xám, vàng hoặc cam. Đó là địa y. Địa y không phải là một sinh vật, mà là cả một đội!\n\nMột bạn trong đội là nấm. Nấm xây nhà và bám vào đá. Bạn kia là những tảo tí hon. Chúng sống bên trong và làm ra đường từ ánh nắng. Cả hai cùng sống nhờ đường ấy.\n\nĐịa y mọc rất chậm. Nhiều loài mỗi năm lớn chưa đến một milimét. Vì thế đừng cạo chúng đi. Hãy ngắm chúng bằng kính lúp nhé!",
+      "explorer": "Nấm không làm ra thức ăn từ ánh sáng được. Tảo thì làm được, nhưng chúng mau khô và chẳng có gì để bám. Cùng nhau, chúng làm được điều mà mỗi bên khó làm một mình.\n\nNấm dệt một ngôi nhà bằng những sợi mảnh. Ngôi nhà che nắng, chắn gió và bám chặt vào đá hay vỏ cây. Giữa các sợi có hàng triệu tảo nhỏ xíu sinh sống. Chúng đón ánh nắng, làm ra đường và chia cho nấm. Đội này được gọi là địa y.\n\nĐịa y sống ở những nơi hầu như không có gì khác mọc được: trên đá trơ, trong sa mạc và giữa giá lạnh. Khi quá khô, chúng tạm nghỉ cho đến lúc ẩm trở lại.\n\nNăm 2005, các nhà nghiên cứu còn đưa địa y vào vũ trụ. Khoảng hai tuần, chúng ở ngoài đó không có không khí, trong cái lạnh buốt và tia bức xạ mạnh. Trở về Trái Đất, chúng vẫn sống tiếp. Địa y màu cam trong ảnh thuộc một trong hai loài đã bay đi.",
+      "adult": "Nhiều người tưởng địa y là rêu, hoặc là bệnh của cây. Cả hai đều không đúng. Địa y không hút gì từ cây cả. Nó chỉ dùng vỏ cây làm chỗ ngồi, còn thì sống nhờ ánh sáng, mưa và bụi.\n\nKhoảng một phần năm số loài nấm đã biết sống theo cách này. Phần lớn có bạn là tảo lục. Số khác có bạn là vi khuẩn lam, những vi sinh vật rất cổ xưa cũng biết dùng ánh sáng. Các nhà khoa học đặt tên địa y theo loài nấm, vì nấm quyết định phần lớn hình dạng của nó.\n\nVới địa y, thời gian trôi khác hẳn. Nhiều loài mỗi năm lớn chưa đến một milimét. Trên đảo Baffin ở phía bắc Canada, có một mảng địa y được ước tính 9.500 tuổi. Điều này rất khó đo, vì hai mảng địa y có thể mọc liền vào nhau và thành một.\n\nVì không có rễ, địa y nhận mọi thứ mà không khí mang tới. Nhờ vậy chúng là những phóng viên giỏi. Nếu không khí có nhiều sulfur dioxide, những loài trông như bụi cây nhỏ biến mất trước tiên. Những loài mọc thành lớp vỏ dẹt thì chịu được hơn. Nơi nào có địa y rủ xuống như râu trên cành, không khí ở đó thường trong lành.\n\nChúng còn có ích theo những cách khác. Tuần lộc ăn địa y vào mùa đông, và con người từng dùng chúng làm thuốc nhuộm. Trên đá trơ, chúng thuộc nhóm những cư dân đầu tiên. Rất chậm rãi, chúng góp phần biến đá thành đất để cây cối mọc được.",
+      "deep_dive": "Năm 1867, nhà thực vật học Thụy Sĩ Simon Schwendener tuyên bố rằng địa y hoàn toàn không phải là cây, mà là nấm và tảo sống cùng nhau. Nhiều chuyên gia hàng đầu rất khó chịu. Thời ấy, người ta tin chắc rằng mỗi sinh vật đều sống riêng một mình. Schwendener chỉ có thể đưa ra bằng chứng dưới kính hiển vi, và phải nhiều năm sau các thí nghiệm mới chứng minh ông đúng. Ý tưởng của ông góp phần mở ra một ngành mới: nghiên cứu sự sống chung giữa các loài, gọi là cộng sinh.\n\nNhưng đó có thật là tình bạn không? Đến nay các nhà nghiên cứu vẫn còn tranh luận. Tảo được có nhà, có bóng râm và hơi ẩm. Đổi lại, chúng nộp một phần lớn số đường của mình, và nấm nhanh chóng đổi đường ấy sang dạng mà tảo không dùng được nữa. Vì vậy có người nói nấm nuôi tảo như nông dân trồng rau. Người khác lại chỉ ra rằng nhờ thế tảo sống được ở những nơi mà một mình chúng không bao giờ tới được. Có lẽ cả hai đều đúng, tùy từng loài.\n\nNăm 2016, bức tranh càng thêm nhiều màu sắc. Một nhóm do Toby Spribille dẫn đầu tìm thấy nấm men, cũng là một loại nấm, trong lớp da của nhiều loài địa y. Vậy ít nhất một số đội có thành viên thứ ba. Vi khuẩn cũng sống trong đó. Mỗi bên làm chính xác việc gì thì người ta vẫn đang nghiên cứu.\n\nTừ đó nảy ra một chuyện khó. Làm sao cả một đội sinh con được? Nấm có thể thả bào tử đi, nhưng mỗi bào tử lại phải tìm đúng bạn của mình. Nhiều loài địa y giải quyết rất khéo. Chúng thả ra những gói tí hon, bên trong đã có sẵn vài tảo được bọc trong sợi nấm. Gió mang chúng đi, và cả nhà cùng dọn đi một lượt.\n\nHôm nào bạn thử nhìn kỹ một bức tường cũ xem. Thứ trông như vết bẩn có thể còn nhiều tuổi hơn ông bà bạn, và thật ra là một ngôi làng tí hon."
+    }
+  },
+  "didYouKnow": {
+    "en": "Lichens spent about two weeks in open space without any air. Back on Earth, they went on living!",
+    "vi": "Địa y từng ở ngoài vũ trụ khoảng hai tuần, không hề có không khí. Về đến Trái Đất, chúng vẫn sống tiếp!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fungus",
+        "vi": "nấm"
+      },
+      "meaning": {
+        "en": "A living thing that is neither a plant nor an animal, like a mushroom.",
+        "vi": "Sinh vật không phải cây cũng chẳng phải con vật, như cây nấm."
+      }
+    },
+    {
+      "term": {
+        "en": "algae",
+        "vi": "tảo"
+      },
+      "meaning": {
+        "en": "Tiny living things that make sugar from light.",
+        "vi": "Những sinh vật nhỏ xíu làm ra đường từ ánh sáng."
+      }
+    },
+    {
+      "term": {
+        "en": "symbiosis",
+        "vi": "cộng sinh"
+      },
+      "meaning": {
+        "en": "When different living things live closely together.",
+        "vi": "Khi những sinh vật khác nhau sống gắn bó cùng nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the algae do in this team?",
+        "vi": "Trong đội này, tảo làm việc gì?"
+      },
+      "choices": [
+        {
+          "en": "They hold on to the rock with claws",
+          "vi": "Chúng bám vào đá bằng móng"
+        },
+        {
+          "en": "They make sugar from sunlight",
+          "vi": "Chúng làm ra đường từ ánh nắng"
+        },
+        {
+          "en": "They chase away snails and beetles",
+          "vi": "Chúng đuổi ốc sên và bọ cánh cứng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The fungus gets some of the sugar. In return it gives the algae a home.",
+        "vi": "Nấm được chia một phần đường. Đổi lại, nấm cho tảo một ngôi nhà."
+      }
+    },
+    {
+      "question": {
+        "en": "Where did lichens stay alive for about two weeks?",
+        "vi": "Địa y đã sống sót khoảng hai tuần ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In boiling soup",
+          "vi": "Trong nồi súp đang sôi"
+        },
+        {
+          "en": "Inside a glowing volcano",
+          "vi": "Bên trong ngọn núi lửa đỏ rực"
+        },
+        {
+          "en": "Out in space",
+          "vi": "Ngoài vũ trụ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "In 2005 they flew on a spacecraft. A lid opened, and they lay there without air.",
+        "vi": "Năm 2005, chúng bay trên một tàu vũ trụ. Nắp mở ra, và chúng nằm đó không có không khí."
+      }
+    }
+  ],
+  "related": [
+    "how-moss-survives-drying",
+    "how-mushrooms-connect-forests",
+    "how-soil-is-made",
+    "how-mold-grows"
+  ],
+  "sources": [
+    {
+      "title": "British Lichen Society: What is a lichen?",
+      "url": "https://britishlichensociety.org.uk/learning/what-is-a-lichen"
+    },
+    {
+      "title": "European Space Agency: Lichen survives in space",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Lichen_survives_in_space"
+    },
+    {
+      "title": "University of California Museum of Paleontology: Lichens",
+      "url": "https://ucmp.berkeley.edu/fungi/lichens/lichens.html"
+    },
+    {
+      "title": "Wikipedia: Lichen",
+      "url": "https://en.wikipedia.org/wiki/Lichen"
+    }
+  ]
+}
