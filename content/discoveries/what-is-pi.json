@@ -8,8 +8,8 @@
     "vi": "Số pi là gì?"
   },
   "hook": {
-    "en": "Every circle hides the same number. And that number never ends.",
-    "vi": "Hình tròn nào cũng giấu cùng một con số. Và con số ấy dài vô tận."
+    "en": "Computers have worked out 314 trillion digits of this number, and it still goes on.",
+    "vi": "Máy tính đã tính được 314 nghìn tỉ chữ số của số này, vậy mà vẫn chưa hết."
   },
   "search": {
     "en": [
@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "A wheel rolls exactly one turn. How far does it go?",
-      "vi": "Một bánh xe lăn đúng một vòng. Nó đi được bao xa?"
+      "en": "A bicycle wheel rolls one turn and gets a bit more than three times its own width. How far does a little coin get in one turn?",
+      "vi": "Bánh xe đạp lăn một vòng thì đi được hơn ba lần bề ngang của nó một chút. Còn đồng xu bé tí lăn một vòng thì sao?"
     },
     "choices": [
       {
-        "en": "Twice its own width",
-        "vi": "Gấp đôi bề ngang của nó"
+        "en": "Only once its own width",
+        "vi": "Chỉ được một lần bề ngang"
       },
       {
-        "en": "A bit more than three times its width",
-        "vi": "Hơn ba lần bề ngang một chút"
+        "en": "Also a bit more than three times",
+        "vi": "Cũng hơn ba lần một chút"
       },
       {
-        "en": "It depends on how big the wheel is",
-        "vi": "Còn tùy bánh xe to hay nhỏ"
+        "en": "Much more, about ten times",
+        "vi": "Nhiều hơn hẳn, tới mười lần"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Big wheel or small wheel, one turn is always about 3.14 times the width. That number is pi.",
-      "vi": "Dù bánh xe to hay nhỏ, một vòng lăn luôn dài khoảng 3,14 lần bề ngang. Con số đó là số pi."
+      "en": "Big or small, one turn is always about 3.14 times the width. That number is pi.",
+      "vi": "Dù to hay nhỏ, một vòng lăn luôn dài khoảng 3,14 lần bề ngang. Con số đó là số pi."
     }
   },
   "body": {
@@ -139,27 +139,27 @@
     },
     {
       "question": {
-        "en": "You measure a coin and a bicycle wheel. For which one is pi bigger?",
-        "vi": "Bạn đo một đồng xu và một bánh xe đạp. Số pi của vật nào lớn hơn?"
+        "en": "On which day do some people celebrate Pi Day?",
+        "vi": "Nhiều người mừng Ngày số pi vào hôm nào?"
       },
       "choices": [
         {
-          "en": "The bicycle wheel",
-          "vi": "Bánh xe đạp"
+          "en": "January 1",
+          "vi": "Ngày 1 tháng 1"
         },
         {
-          "en": "The coin",
-          "vi": "Đồng xu"
+          "en": "October 31",
+          "vi": "Ngày 31 tháng 10"
         },
         {
-          "en": "Neither one",
-          "vi": "Không vật nào"
+          "en": "March 14",
+          "vi": "Ngày 14 tháng 3"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "Pi is the same for every circle, large or small.",
-        "vi": "Mọi hình tròn, dù lớn hay nhỏ, đều có chung một số pi."
+        "en": "The date can be written 3/14, just like the first digits of pi.",
+        "vi": "Ở Mỹ, ngày này được viết là 3/14, giống ba chữ số đầu của số pi."
       }
     }
   ],

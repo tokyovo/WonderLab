@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "Neighbors on a map must have different colors. How many colors do you need for a map with 1,000 countries?",
-      "vi": "Hai nước cạnh nhau trên bản đồ phải khác màu. Bản đồ có 1.000 nước thì cần nhiều nhất mấy màu?"
+      "en": "Two countries on the map want the same color. When is that allowed?",
+      "vi": "Hai nước trên bản đồ muốn tô cùng một màu. Khi nào thì được phép?"
     },
     "choices": [
       {
-        "en": "At most 4",
-        "vi": "Nhiều nhất 4 màu"
+        "en": "When both of them are very small",
+        "vi": "Khi cả hai đều rất nhỏ"
       },
       {
-        "en": "Around 50",
-        "vi": "Khoảng 50 màu"
+        "en": "When a river runs between them",
+        "vi": "Khi có dòng sông chảy ở giữa"
       },
       {
-        "en": "All 1,000",
-        "vi": "Đủ 1.000 màu"
+        "en": "When they touch only at a corner",
+        "vi": "Khi chúng chỉ chạm nhau ở một góc"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "Four are enough for every flat map, as long as each country is in one piece.",
-      "vi": "Bốn màu là đủ cho mọi bản đồ phẳng, miễn là mỗi nước liền một mảnh."
+      "en": "Meeting at a tiny corner does not make them neighbors in this puzzle.",
+      "vi": "Trong câu đố này, chạm nhau ở một góc bé tí thì chưa phải là láng giềng."
     }
   },
   "body": {
@@ -138,27 +138,27 @@
     },
     {
       "question": {
-        "en": "When may two countries share a color?",
-        "vi": "Khi nào hai nước được phép cùng màu?"
+        "en": "You draw the map on a doughnut. How many colors may you need now?",
+        "vi": "Bạn vẽ bản đồ lên một chiếc bánh vòng. Giờ có thể cần đến mấy màu?"
       },
       "choices": [
         {
-          "en": "When they are both big",
-          "vi": "Khi cả hai đều rộng lớn"
+          "en": "Just one",
+          "vi": "Chỉ một"
         },
         {
-          "en": "When they share a long border",
-          "vi": "Khi chúng có đường biên chung thật dài"
+          "en": "Seven",
+          "vi": "Bảy"
         },
         {
-          "en": "When they touch only at a corner",
-          "vi": "Khi chúng chỉ chạm nhau ở một góc"
+          "en": "A hundred",
+          "vi": "Một trăm"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Meeting at a tiny corner does not make them neighbors in this puzzle.",
-        "vi": "Trong câu đố này, chạm nhau ở một góc bé tí thì chưa phải là láng giềng."
+        "en": "A doughnut is not flat, so four colors may not be enough there.",
+        "vi": "Bánh vòng không phẳng, nên bốn màu có thể chưa đủ."
       }
     }
   ],

@@ -1,0 +1,199 @@
+{
+  "slug": "how-albatrosses-soar",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🐦",
+  "title": {
+    "en": "How do albatrosses fly so far?",
+    "vi": "Vì sao hải âu bay được xa đến thế?"
+  },
+  "hook": {
+    "en": "Some may travel more than 120,000 kilometers in a single year.",
+    "vi": "Có con có thể bay hơn 120.000 kilômét chỉ trong một năm."
+  },
+  "search": {
+    "en": [
+      "bird",
+      "seabird",
+      "gliding",
+      "ocean",
+      "wings",
+      "wingspan",
+      "Antarctica"
+    ],
+    "vi": [
+      "chim",
+      "chim biển",
+      "bay lượn",
+      "đại dương",
+      "sải cánh",
+      "Nam Cực"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A Laysan albatross, a smaller relative of the wandering albatross, glides past with its long wings held out",
+      "vi": "Một con hải âu Laysan, họ hàng nhỏ hơn của hải âu lang thang, lướt qua với đôi cánh dài dang rộng"
+    },
+    "credit": "Michael Lusk, US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/laysan-albatross-flying"
+  },
+  "guess": {
+    "question": {
+      "en": "An albatross glides for hours. Where does most of its power come from?",
+      "vi": "Hải âu lượn hàng giờ liền. Sức đẩy của nó chủ yếu đến từ đâu?"
+    },
+    "choices": [
+      {
+        "en": "Very fast wing beats",
+        "vi": "Những cú vỗ cánh rất nhanh"
+      },
+      {
+        "en": "Wind blowing over the sea",
+        "vi": "Gió thổi trên mặt biển"
+      },
+      {
+        "en": "Jumping from wave to wave",
+        "vi": "Nhảy từ ngọn sóng này sang ngọn sóng khác"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Wind is slow near the water and faster higher up. The bird climbs and dives between the two and gains speed from the difference.",
+      "vi": "Sát mặt nước gió yếu, lên cao gió mạnh hơn. Con chim cứ vút lên rồi sà xuống giữa hai lớp gió và lấy thêm tốc độ từ sự chênh lệch đó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Meet the wandering albatross. Open its wings and they reach about 3 meters from tip to tip.\n\nThis bird rides the wind. Near the sea, the wind is slow. Higher up, it blows faster. So the albatross swoops up, turns, and slides back down. Up and down, again and again. Each time, the wind gives it a push. It hardly needs to flap at all.",
+      "explorer": "Watch a wandering albatross from a ship and you may wait a long time before it flaps. How does it stay up?\n\nIts trick is called dynamic soaring. Waves slow the wind down close to the water, so the air just above the sea moves slowly. A few meters higher, the wind is much stronger. The albatross climbs into the strong wind, turns, and dives back with the wind behind it. Then it turns again near the waves.\n\nScientists fixed tiny trackers to wandering albatrosses. One full swoop took about 15 seconds, and the bird rose to about 15 meters. In each swoop it picked up fresh energy from the wind.\n\nThere is a catch. With no wind, the trick does not work. In light winds the bird has to flap more, and on a calm sea it often just sits on the water and waits.",
+      "adult": "The wandering albatross has the longest wings of any living bird, a little over 3 meters from tip to tip on average. They are long, narrow and made for gliding, and a sheet of tendon at the shoulder holds them open with almost no work from the muscles.\n\nGood wings alone would not be enough. A glider in still air always sinks. The albatross gets its energy from a simple fact: friction slows the wind near the sea, so the air moves faster higher up. The bird climbs facing the wind, turns at the top, sweeps down with the wind, and turns again just above the waves. Engineers in Germany and biologists in France tracked this with precise satellite positioning. A single loop lasted around 15 seconds and reached a height of about 15 meters.\n\nHow cheap is it? In another study, wandering albatrosses wore heart monitors. With a good wind from the side or from behind, their hearts worked only slightly harder than those of birds sitting on land. The hard work came at take-off and landing.\n\nIt is not true that they never flap. Motion sensors on wandering albatrosses found slow flapping for between 1 and 15 percent of the time, depending on the bird. They flap more when the wind is weak or against them. The wind is their engine, and some days the engine is off.",
+      "deep_dive": "In 1883 the physicist Lord Rayleigh asked how a bird could stay up for so long without working its wings. In level flight through a steady, even wind, he argued, it could not. One way out was a wind that was not even. Over the sea that is just what a bird finds. Friction holds back the air at the surface, and wind speed climbs quickly over the first few meters.\n\nDynamic soaring uses this layer. The cycle has four parts: a climb into the wind, a turn at the top, a descent with the wind, and a turn close to the water. In 2012 a team published detailed energy measurements from free-flying wandering albatrosses. Speed over the ground swung between about 10 and nearly 30 meters a second. The bird's total energy, height and speed together, rose to several times its lowest value within one loop. Most of the gain came in the upper turn, as the bird swung from facing the wind to flying with it. Part of that energy was lost again in the lower turn, where the wind is weak, and drag used up the rest.\n\nSo the loop only just pays for itself, and the details matter. A study with motion sensors and magnetometers, published in 2023, found that wandering albatrosses often flap in the upper turn, a moment once thought to be free of flapping. They also flapped more in light winds and headwinds. Heart-rate loggers tell the same story: effort goes up with a headwind and is highest at take-off and landing.\n\nThis explains the map of their lives. Most albatrosses live in the windy belts far from the equator, because calm tropical seas are hard for them to cross. Wandering albatrosses that nest on the Kerguelen Islands ride the westerly winds after breeding and may go around Antarctica two or three times in a year.\n\nOne popular idea is still unproven. Many people assume that albatrosses sleep while they glide, but nobody has yet recorded it."
+    },
+    "vi": {
+      "kids": "Đây là hải âu lang thang. Khi dang cánh, nó rộng khoảng 3 mét từ đầu cánh này sang đầu cánh kia.\n\nLoài chim này biết cưỡi gió. Sát mặt biển, gió thổi yếu. Lên cao hơn, gió thổi mạnh. Thế là hải âu vút lên, lượn vòng, rồi trượt xuống. Cứ lên rồi lại xuống, hết lần này đến lần khác. Mỗi lần như vậy, gió lại đẩy nó đi một đoạn. Nó gần như chẳng phải vỗ cánh.",
+      "explorer": "Đứng trên tàu nhìn một con hải âu lang thang, bạn có thể phải đợi rất lâu mới thấy nó vỗ cánh. Vậy làm sao nó không rơi?\n\nBí quyết của nó gọi là bay lượn động lực. Sóng và mặt nước cản gió, nên lớp không khí sát mặt biển chuyển động chậm. Lên cao vài mét, gió mạnh hơn hẳn. Hải âu bay vút lên vùng gió mạnh, lượn vòng, rồi lao xuống xuôi theo chiều gió. Đến gần mặt sóng, nó lại đổi hướng.\n\nCác nhà khoa học đã gắn máy định vị nhỏ xíu lên hải âu lang thang. Mỗi vòng như thế kéo dài khoảng 15 giây, và con chim lên cao chừng 15 mét. Vòng nào nó cũng lấy thêm được năng lượng từ gió.\n\nNhưng không có gió thì mẹo này vô dụng. Khi gió nhẹ, nó phải vỗ cánh nhiều hơn. Lúc biển lặng, nó thường đậu luôn trên mặt nước mà chờ.",
+      "adult": "Trong các loài chim còn sống ngày nay, hải âu lang thang có sải cánh dài nhất, trung bình hơn 3 mét một chút. Đôi cánh dài và hẹp, rất hợp để lướt. Ở vai còn có một dải gân giữ cho cánh luôn dang rộng mà cơ bắp gần như không tốn sức.\n\nNhưng chỉ có cánh tốt thì chưa đủ. Trong không khí đứng yên, vật nào lượn rồi cũng hạ dần. Hải âu lấy năng lượng nhờ một điều đơn giản: ma sát làm gió sát mặt biển chậm lại, còn càng lên cao gió càng nhanh. Con chim bay ngược gió để lên cao, lượn vòng ở trên đỉnh, lao xuống xuôi gió, rồi lại đổi hướng ngay trên ngọn sóng. Một nhóm kỹ sư Đức và nhà sinh học Pháp đã đo đường bay này bằng định vị vệ tinh rất chính xác. Mỗi vòng kéo dài khoảng 15 giây và lên cao chừng 15 mét.\n\nBay như vậy tốn ít sức đến mức nào? Trong một nghiên cứu khác, hải âu lang thang được đeo máy đo nhịp tim. Khi gió thổi ngang hoặc thổi từ phía sau, tim chúng chỉ đập nhanh hơn một chút so với lúc nghỉ trên đất liền. Lúc mệt nhất là khi cất cánh và hạ cánh.\n\nNói hải âu không bao giờ vỗ cánh thì không đúng. Cảm biến chuyển động cho thấy chúng dành khoảng 1 đến 15 phần trăm thời gian để vỗ cánh chậm, tùy từng con. Gió yếu hoặc gió ngược thì chúng phải vỗ nhiều hơn. Gió chính là động cơ của chúng, và có những ngày động cơ ấy nghỉ.",
+      "deep_dive": "Năm 1883, nhà vật lý Lord Rayleigh đặt câu hỏi: làm sao một con chim có thể bay mãi mà không cần vỗ cánh? Ông lập luận rằng nếu bay ngang trong luồng gió đều thì không thể được. Một lời giải là gió không đều. Trên biển, đó đúng là điều con chim gặp phải. Ma sát giữ lớp không khí sát mặt nước lại, và chỉ trong vài mét đầu tiên, tốc độ gió đã tăng rất nhanh.\n\nKiểu bay lượn động lực tận dụng chính lớp gió này. Mỗi chu kỳ có bốn phần: bay lên ngược gió, vòng ở trên cao, hạ xuống xuôi gió, và vòng lại sát mặt nước. Năm 2012, một nhóm nghiên cứu công bố những phép đo năng lượng chi tiết trên hải âu lang thang bay tự do. Tốc độ so với mặt đất thay đổi từ khoảng 10 đến gần 30 mét mỗi giây. Tổng năng lượng của con chim, gồm cả độ cao lẫn tốc độ, tăng lên gấp mấy lần mức thấp nhất chỉ trong một vòng. Phần lớn năng lượng có được ở khúc vòng phía trên, khi con chim chuyển từ ngược gió sang xuôi gió. Một phần lại mất đi ở khúc vòng phía dưới, nơi gió yếu, và lực cản lấy nốt phần còn lại.\n\nNghĩa là mỗi vòng chỉ vừa đủ bù cho chính nó, nên từng chi tiết đều quan trọng. Một nghiên cứu dùng cảm biến chuyển động và từ kế, công bố năm 2023, cho thấy hải âu lang thang hay vỗ cánh ngay ở khúc vòng phía trên, lúc mà trước đây người ta tưởng là không cần vỗ. Chúng cũng vỗ nhiều hơn khi gió nhẹ và khi ngược gió. Máy đo nhịp tim cũng cho kết quả tương tự: gió ngược thì tốn sức hơn, còn tốn sức nhất là lúc cất cánh và hạ cánh.\n\nĐiều đó giải thích vì sao phần lớn hải âu sống ở những vùng biển lộng gió, xa xích đạo. Vùng biển nhiệt đới lặng gió rất khó vượt qua. Những con hải âu lang thang làm tổ ở quần đảo Kerguelen, sau mùa sinh sản, cưỡi gió tây và có thể bay hai đến ba vòng quanh Nam Cực trong một năm.\n\nCòn một điều chưa ai chứng minh được. Nhiều người cho rằng hải âu vừa lượn vừa ngủ, nhưng đến nay chưa có ai ghi lại được cảnh đó."
+    }
+  },
+  "didYouKnow": {
+    "en": "Wandering albatrosses from the Kerguelen Islands may fly around Antarctica two or three times in one year. That adds up to more than 120,000 kilometers.",
+    "vi": "Hải âu lang thang ở quần đảo Kerguelen có thể bay hai đến ba vòng quanh Nam Cực trong một năm. Cộng lại là hơn 120.000 kilômét."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dynamic soaring",
+        "vi": "bay lượn động lực"
+      },
+      "meaning": {
+        "en": "Gaining energy by swooping up and down between slow wind and fast wind.",
+        "vi": "Cách lấy năng lượng bằng cách lượn lên lượn xuống giữa lớp gió chậm và lớp gió nhanh."
+      }
+    },
+    {
+      "term": {
+        "en": "wingspan",
+        "vi": "sải cánh"
+      },
+      "meaning": {
+        "en": "How far it is from one wing tip to the other when the wings are open.",
+        "vi": "Khoảng cách từ đầu cánh bên này sang đầu cánh bên kia khi chim dang cánh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How far is it from wing tip to wing tip on a wandering albatross?",
+        "vi": "Sải cánh của hải âu lang thang dài khoảng bao nhiêu?"
+      },
+      "choices": [
+        {
+          "en": "About 1 meter",
+          "vi": "Khoảng 1 mét"
+        },
+        {
+          "en": "About 10 meters",
+          "vi": "Khoảng 10 mét"
+        },
+        {
+          "en": "About 3 meters",
+          "vi": "Khoảng 3 mét"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "About 3 meters is the average. No living bird has longer wings.",
+        "vi": "Trung bình là khoảng 3 mét. Không loài chim nào còn sống có sải cánh dài hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "Some wandering albatrosses fly round one continent in a year. Which one?",
+        "vi": "Có những con hải âu lang thang bay vòng quanh một châu lục trong một năm. Đó là đâu?"
+      },
+      "choices": [
+        {
+          "en": "Antarctica",
+          "vi": "Nam Cực"
+        },
+        {
+          "en": "Africa",
+          "vi": "Châu Phi"
+        },
+        {
+          "en": "Australia",
+          "vi": "Châu Úc"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Strong west winds blow around Antarctica, and the birds ride them. Some go round two or three times.",
+        "vi": "Quanh Nam Cực luôn có gió tây thổi mạnh, và chim cưỡi luồng gió ấy. Có con bay đến hai, ba vòng."
+      }
+    }
+  ],
+  "related": [
+    "how-birds-migrate",
+    "how-geese-fly-in-a-v",
+    "how-eagles-see-so-far"
+  ],
+  "sources": [
+    {
+      "title": "University of Oxford, Biology: Dynamic soaring isn't just for albatrosses",
+      "url": "https://www.biology.ox.ac.uk/node/2508051"
+    },
+    {
+      "title": "PLOS ONE: Flying at no mechanical energy cost (Sachs and others, 2012)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0041449"
+    },
+    {
+      "title": "PLOS ONE: Scaling of soaring seabirds (Sato and others, 2009)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005400"
+    },
+    {
+      "title": "Agreement on the Conservation of Albatrosses and Petrels: Dynamic soaring in wandering albatrosses",
+      "url": "https://acap.aq/latest-news/in-a-bit-of-a-flap-dynamic-soaring-in-wandering-albatrosses-gets-studied-with-biologgers"
+    },
+    {
+      "title": "Animal Diversity Web, University of Michigan: Diomedea exulans",
+      "url": "https://animaldiversity.org/accounts/Diomedea_exulans/"
+    },
+    {
+      "title": "Wikipedia: Albatross",
+      "url": "https://en.wikipedia.org/wiki/Albatross"
+    },
+    {
+      "title": "Scientific Reports: Migration of wandering albatrosses in their year off (Weimerskirch and others, 2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4352845/"
+    },
+    {
+      "title": "Proceedings of the Royal Society B: Use of wind by flying albatrosses (Weimerskirch and others, 2000)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1690761/"
+    }
+  ]
+}

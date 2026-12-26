@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "How do many self-driving cars know how far away a tree is?",
-      "vi": "Làm sao nhiều xe tự lái biết cái cây ở cách bao xa?"
+      "en": "In 2004, cars without drivers raced through a desert. How many reached the finish?",
+      "vi": "Năm 2004, xe không người lái đua trên sa mạc. Có bao nhiêu xe về đích?"
     },
     "choices": [
       {
-        "en": "They drive up and touch it",
-        "vi": "Xe chạy tới và chạm vào nó"
+        "en": "Not a single one",
+        "vi": "Không có xe nào cả"
       },
       {
-        "en": "They ask the tree's owner",
-        "vi": "Xe hỏi người chủ trồng cái cây ấy"
+        "en": "Exactly half of them",
+        "vi": "Đúng một nửa số xe"
       },
       {
-        "en": "They send out light and time it",
-        "vi": "Xe phát ra ánh sáng rồi đo thời gian"
+        "en": "All of them",
+        "vi": "Tất cả các xe"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "why": {
-      "en": "The light bounces off the tree. The sooner it is back, the closer the tree.",
-      "vi": "Ánh sáng dội lại từ cái cây. Nó quay về càng sớm thì cây càng gần."
+      "en": "It was still too hard for them. Only one year later, five cars made it!",
+      "vi": "Hồi ấy đường đua còn quá khó. Chỉ một năm sau, có năm xe làm được!"
     }
   },
   "body": {

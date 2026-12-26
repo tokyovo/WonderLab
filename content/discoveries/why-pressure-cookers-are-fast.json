@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "The first pressure cooker made one very hard thing as soft as cheese. What was it?",
-      "vi": "Chiếc nồi áp suất đầu tiên làm một thứ rất cứng trở nên mềm như phô mai. Đó là gì?"
+      "en": "Why does food cook faster in a pressure cooker?",
+      "vi": "Vì sao thức ăn trong nồi áp suất chín nhanh hơn?"
     },
     "choices": [
       {
-        "en": "Smooth stones",
-        "vi": "Những viên đá"
+        "en": "The pot shakes the food",
+        "vi": "Vì nồi lắc thức ăn"
       },
       {
-        "en": "Animal bones",
-        "vi": "Xương động vật"
+        "en": "The pot has less water",
+        "vi": "Vì nồi có ít nước hơn"
       },
       {
-        "en": "Iron nails",
-        "vi": "Mấy chiếc đinh sắt"
+        "en": "The water gets hotter",
+        "vi": "Vì nước nóng hơn"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "why": {
-      "en": "Very hot, wet steam broke down the tough stuff in the bones. Guests at a supper in London ate fish, bones and all!",
-      "vi": "Hơi nước rất nóng phá vỡ phần dai trong xương. Khách dự bữa tối ở London đã ăn cá cả xương!"
+      "en": "Trapped steam presses on the water, so it can get much hotter before it boils.",
+      "vi": "Hơi bị nhốt ép lên mặt nước, nên nước nóng hơn nhiều rồi mới sôi."
     }
   },
   "body": {
@@ -117,27 +117,27 @@
   "quiz": [
     {
       "question": {
-        "en": "Why does food cook faster in a pressure cooker?",
-        "vi": "Vì sao thức ăn trong nồi áp suất chín nhanh hơn?"
+        "en": "Who should open the lid of a hot pressure cooker?",
+        "vi": "Ai được mở nắp nồi áp suất đang nóng?"
       },
       "choices": [
         {
-          "en": "The pot shakes the food",
-          "vi": "Vì nồi lắc thức ăn"
+          "en": "Anyone who is hungry",
+          "vi": "Ai đói bụng thì mở"
         },
         {
-          "en": "The pot has less water",
-          "vi": "Vì nồi có ít nước hơn"
+          "en": "Only a grown-up",
+          "vi": "Chỉ người lớn"
         },
         {
-          "en": "The water gets hotter",
-          "vi": "Vì nước nóng hơn"
+          "en": "The youngest child",
+          "vi": "Em bé nhỏ nhất nhà"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Trapped steam presses on the water, so it can get much hotter before it boils.",
-        "vi": "Hơi bị nhốt ép lên mặt nước, nên nước nóng hơn nhiều rồi mới sôi."
+        "en": "The steam inside is very hot and strong.",
+        "vi": "Hơi trong nồi rất nóng và rất mạnh."
       }
     },
     {

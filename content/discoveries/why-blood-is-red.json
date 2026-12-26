@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "What color is the blood of an octopus?",
-      "vi": "Máu của bạch tuộc có màu gì?"
+      "en": "Your body keeps making new red blood cells. How many does it make in one second?",
+      "vi": "Cơ thể bạn luôn tạo ra tế bào hồng cầu mới. Mỗi giây được bao nhiêu?"
     },
     "choices": [
       {
-        "en": "Blue",
-        "vi": "Xanh lam"
+        "en": "About ten",
+        "vi": "Khoảng mười"
       },
       {
-        "en": "Yellow",
-        "vi": "Vàng"
+        "en": "Over two million",
+        "vi": "Hơn hai triệu"
       },
       {
-        "en": "Pink",
-        "vi": "Hồng nhạt"
+        "en": "About a thousand",
+        "vi": "Khoảng một nghìn"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "It carries oxygen with copper instead of iron. With oxygen on it, that turns blue.",
-      "vi": "Máu nó chở oxy bằng đồng thay vì sắt. Khi có oxy, chất ấy chuyển màu xanh lam."
+      "en": "They are tiny and wear out after about four months. So your body has to make new ones all the time!",
+      "vi": "Chúng bé tí và chỉ dùng được khoảng bốn tháng. Vì thế cơ thể phải tạo tế bào mới không ngừng!"
     }
   },
   "body": {

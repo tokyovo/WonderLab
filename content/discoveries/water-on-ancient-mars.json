@@ -4,28 +4,28 @@
   "color": "earth",
   "icon": "💧",
   "title": {
-    "en": "When Mars had rivers and lakes",
-    "vi": "Khi Sao Hỏa còn có sông hồ"
+    "en": "The round pebbles of Mars",
+    "vi": "Những viên sỏi tròn trên Sao Hỏa"
   },
   "hook": {
-    "en": "Smooth, round pebbles on Mars tell of a stream that dried up long ago.",
-    "vi": "Những viên sỏi tròn nhẵn trên Sao Hỏa kể về một dòng suối đã cạn từ rất lâu."
+    "en": "A robot on Mars found small stones stuck together in a rock. They looked very familiar!",
+    "vi": "Một chú robot thấy những viên đá nhỏ dính trong tảng đá trên Sao Hỏa. Trông quen lắm!"
   },
   "search": {
     "en": [
       "red planet",
-      "water",
+      "desert",
       "rover",
       "Curiosity",
-      "pebble",
+      "stone",
       "life on Mars"
     ],
     "vi": [
       "hành tinh đỏ",
-      "nước",
+      "sa mạc",
       "robot",
       "Curiosity",
-      "viên sỏi",
+      "tảng đá",
       "xe tự hành",
       "rô-bốt"
     ]
@@ -33,8 +33,8 @@
   "picture": {
     "kind": "photo",
     "alt": {
-      "en": "The broken slab of rock called Hottah on Mars, made of sand and pebbles once carried by a stream, seen by the Curiosity rover",
-      "vi": "Phiến đá vỡ mang tên Hottah trên Sao Hỏa, làm từ cát và sỏi do một dòng suối xưa mang tới, xe tự hành Curiosity chụp"
+      "en": "A broken slab of rock called Hottah on Mars, made of sand and pebbles stuck together, seen by the Curiosity rover",
+      "vi": "Phiến đá vỡ mang tên Hottah trên Sao Hỏa, gồm cát và sỏi dính chặt vào nhau, xe tự hành Curiosity chụp"
     },
     "credit": "NASA/JPL-Caltech/MSSS",
     "license": "Public domain",

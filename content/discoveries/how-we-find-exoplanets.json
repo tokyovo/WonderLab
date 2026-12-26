@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "A planet far away is too dark and too small to see. What gives most of them away?",
-      "vi": "Một hành tinh ở xa thì quá tối và quá nhỏ để thấy. Điều gì làm lộ ra phần lớn chúng?"
+      "en": "NASA's Kepler telescope searched for planets for four years. How many stars did it watch at once?",
+      "vi": "Kính thiên văn Kepler của NASA tìm hành tinh suốt bốn năm. Nó theo dõi bao nhiêu ngôi sao cùng lúc?"
     },
     "choices": [
       {
-        "en": "Their star gets a tiny bit dimmer",
-        "vi": "Ngôi sao của nó mờ đi một chút xíu"
+        "en": "About 150,000",
+        "vi": "Khoảng 150.000 ngôi sao"
       },
       {
-        "en": "They send us radio messages",
-        "vi": "Chúng gửi tin nhắn vô tuyến cho ta"
+        "en": "Only one, very closely",
+        "vi": "Chỉ một ngôi sao, nhìn thật kỹ"
       },
       {
-        "en": "They leave a trail of smoke",
-        "vi": "Chúng để lại một vệt khói"
+        "en": "About 150",
+        "vi": "Khoảng 150 ngôi sao"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "A planet crossing in front of a star blocks a little light. About three out of four known exoplanets were found like this.",
-      "vi": "Khi đi ngang trước ngôi sao, hành tinh che mất một ít ánh sáng. Khoảng ba phần tư số ngoại hành tinh đã biết được tìm ra như thế."
+      "en": "It waited for them to blink. When a planet crosses in front of its star, the star gets a tiny bit dimmer.",
+      "vi": "Nó chờ chúng nháy một cái. Khi hành tinh đi ngang trước ngôi sao của mình, ngôi sao mờ đi một chút xíu."
     }
   },
   "body": {

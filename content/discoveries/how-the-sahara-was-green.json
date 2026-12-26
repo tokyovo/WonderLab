@@ -33,38 +33,35 @@
     ]
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "Old rock painting of a giraffe with a white outline and red spots, with small red figures around it",
-      "vi": "Tranh cổ trên đá vẽ hươu cao cổ viền trắng đốm đỏ, xung quanh là những hình nhỏ màu đỏ"
-    },
-    "credit": "Roberto D'Angelo",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadrart_Acacus_1.jpg"
+      "en": "Drawing in two halves: on the left bare sand dunes, on the right the same land long ago with grass, trees, a giraffe and hippos in a lake",
+      "vi": "Hình vẽ chia hai nửa: bên trái là đồi cát trơ trụi, bên phải là vùng đất ấy ngày xưa, có cỏ, cây, hươu cao cổ và hà mã dưới hồ"
+    }
   },
   "guess": {
     "question": {
-      "en": "Long ago, someone painted a giraffe on a rock in the Sahara. Why a giraffe?",
-      "vi": "Ngày xưa, có người vẽ hươu cao cổ lên đá giữa Sahara. Vì sao lại là hươu cao cổ?"
+      "en": "Seven thousand years ago, people lived in the middle of the Sahara. How did they get their food?",
+      "vi": "Bảy nghìn năm trước, có người sống ngay giữa Sahara. Họ kiếm ăn bằng cách nào?"
     },
     "choices": [
       {
-        "en": "Giraffes like to eat sand",
-        "vi": "Hươu cao cổ thích ăn cát"
+        "en": "They fished and kept cows",
+        "vi": "Họ bắt cá và nuôi bò"
       },
       {
-        "en": "Giraffes lived there then",
-        "vi": "Hồi đó chúng sống ở đấy"
+        "en": "They waited for ships with food",
+        "vi": "Họ chờ tàu chở thức ăn đến"
       },
       {
-        "en": "The painter copied a movie",
-        "vi": "Người vẽ bắt chước một bộ phim"
+        "en": "They ate nothing but cactus",
+        "vi": "Họ chỉ ăn toàn xương rồng"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
-      "en": "The Sahara was green back then! There was grass, there were lakes, and many animals lived there.",
-      "vi": "Hồi đó Sahara xanh tươi! Có cỏ, có hồ, và rất nhiều loài vật sinh sống."
+      "en": "There was water and grass enough for fish, cows and people.",
+      "vi": "Có đủ nước và cỏ cho cá, bò và con người."
     }
   },
   "body": {
@@ -120,27 +117,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What did people in the green Sahara do?",
-        "vi": "Người sống ở Sahara xanh làm gì?"
+        "en": "Long ago, someone painted a giraffe on a rock in the Sahara. Why a giraffe?",
+        "vi": "Ngày xưa, có người vẽ hươu cao cổ lên đá giữa Sahara. Vì sao lại là hươu cao cổ?"
       },
       "choices": [
         {
-          "en": "They fished and kept cows",
-          "vi": "Họ bắt cá và nuôi bò"
+          "en": "Giraffes like to eat sand",
+          "vi": "Hươu cao cổ thích ăn cát"
         },
         {
-          "en": "They built giant snowmen and igloos",
-          "vi": "Họ đắp người tuyết và làm nhà băng"
+          "en": "Giraffes lived there then",
+          "vi": "Hồi đó chúng sống ở đấy"
         },
         {
-          "en": "They drove trucks over sand",
-          "vi": "Họ lái xe tải trên cát"
+          "en": "The painter copied a movie",
+          "vi": "Người vẽ bắt chước một bộ phim"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "why": {
-        "en": "There was water and grass enough for fish, cows and people.",
-        "vi": "Có đủ nước và cỏ cho cá, bò và con người."
+        "en": "The Sahara was green back then! There was grass, there were lakes, and many animals lived there.",
+        "vi": "Hồi đó Sahara xanh tươi! Có cỏ, có hồ, và rất nhiều loài vật sinh sống."
       }
     },
     {

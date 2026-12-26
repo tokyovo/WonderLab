@@ -8,8 +8,8 @@
     "vi": "Tai nghe chống ồn thế nào?"
   },
   "hook": {
-    "en": "To make a noisy plane quiet, these headphones play even more sound.",
-    "vi": "Muốn máy bay ồn ào bớt ồn, chiếc tai nghe này lại phát thêm âm thanh."
+    "en": "In 1986 two pilots flew around the world in a very loud plane. What helped their ears?",
+    "vi": "Năm 1986, hai phi công bay vòng quanh thế giới trên máy bay rất ồn. Nhờ gì tai đỡ ồn?"
   },
   "search": {
     "en": [
@@ -39,7 +39,7 @@
   },
   "guess": {
     "question": {
-      "en": "A plane is roaring. How do noise-cancelling headphones make it quieter?",
+      "en": "A plane is roaring. How do noise-canceling headphones make it quieter?",
       "vi": "Máy bay đang gầm ầm ầm. Tai nghe chống ồn làm nó êm đi bằng cách nào?"
     },
     "choices": [
@@ -65,8 +65,8 @@
   "body": {
     "en": {
       "kids": "How can headphones make a noisy plane quiet? They add even more sound!\n\nSound travels in waves, a bit like water. Each wave goes up and down. A tiny microphone in the headphones listens to the noise. Then the headphones play a new sound that does the opposite. When the noise goes up, the new sound goes down.\n\nUp and down together make flat. So the waves wipe each other out, and your ears hear much less.\n\nIt works best on a steady hum, like an engine. A sudden shout can still get through.",
-      "explorer": "Sound is a wave of pressure. Air gets squeezed together, then spread apart, over and over. If you could add a second wave that spreads the air just when the first one squeezes it, the two would cancel. Scientists call this destructive interference. The name sounds dangerous, but nothing breaks. It only makes things quieter.\n\nThat is the trick inside noise-cancelling headphones. A tiny microphone picks up the noise. A chip works out the opposite wave, sometimes called \"anti-noise\". The speaker plays it right next to your ear, together with your music.\n\nTiming is everything. If the opposite wave comes late, the two no longer match. That is why a steady engine hum is easy and a sudden clap is hard.\n\nNever use them near traffic. A car horn is a noise you do want to hear!",
-      "adult": "Ordinary headphones hide noise by playing louder, or block it with a snug fit. Noise-cancelling headphones do something odder: they fight sound with sound. Microphones sample the noise around you, electronics flip the wave upside down, and the speaker plays the flipped copy into your ear. Where one wave pushes, the other pulls, and most of the hum disappears.\n\nThe idea is older than you might expect. Paul Lueg, a German inventor, received an American patent for it in 1936, but the electronics of the time were not up to the job. In 1978 Amar Bose was on a flight from Europe to the United States and could hardly hear his music over the engines. According to his company, he sketched a solution before landing. Turning the sketch into a product took eleven years. In between, two prototypes went along on the Voyager, a plane that flew around the world without stopping in 1986. It was so light that it carried no insulation against the noise.\n\nDo not expect silence. The trick works well on low, steady sounds such as engines, trains and air conditioning. Voices and sudden noises are harder, so the padding has to deal with much of that. One real benefit is that you can listen at a lower volume. One real risk is missing a warning, so take them off near roads.",
+      "explorer": "Sound is a wave of pressure. Air gets squeezed together, then spread apart, over and over. If you could add a second wave that spreads the air just when the first one squeezes it, the two would cancel. Scientists call this destructive interference. The name sounds dangerous, but nothing breaks. It only makes things quieter.\n\nThat is the trick inside noise-canceling headphones. A tiny microphone picks up the noise. A chip works out the opposite wave, sometimes called \"anti-noise\". The speaker plays it right next to your ear, together with your music.\n\nTiming is everything. If the opposite wave comes late, the two no longer match. That is why a steady engine hum is easy and a sudden clap is hard.\n\nNever use them near traffic. A car horn is a noise you do want to hear!",
+      "adult": "Ordinary headphones hide noise by playing louder, or block it with a snug fit. Noise-canceling headphones do something odder: they fight sound with sound. Microphones sample the noise around you, electronics flip the wave upside down, and the speaker plays the flipped copy into your ear. Where one wave pushes, the other pulls, and most of the hum disappears.\n\nThe idea is older than you might expect. Paul Lueg, a German inventor, received an American patent for it in 1936, but the electronics of the time were not up to the job. In 1978 Amar Bose was on a flight from Europe to the United States and could hardly hear his music over the engines. According to his company, he sketched a solution before landing. Turning the sketch into a product took eleven years. In between, two prototypes went along on the Voyager, a plane that flew around the world without stopping in 1986. It was so light that it carried no insulation against the noise.\n\nDo not expect silence. The trick works well on low, steady sounds such as engines, trains and air conditioning. Voices and sudden noises are harder, so the padding has to deal with much of that. One real benefit is that you can listen at a lower volume. One real risk is missing a warning, so take them off near roads.",
       "deep_dive": "When two sound waves meet, their pressures simply add up. If they rise and fall together, the result is louder. If one is at its peak just as the other is at its lowest point, they are out of phase and cancel. For perfect silence, the second wave would need the same strength and the exact opposite shape at every moment. Real headphones only come close.\n\nWavelength explains why pitch matters. Sound covers about 340 meters per second, so a 100 hertz hum has waves more than three meters long. Across the small space beside your ear, such a wave is almost the same everywhere, and a tiny delay hardly matters. At 5,000 hertz the wave is only about seven centimeters long. Now a small error in time or position is enough to spoil the match. Sometimes it can even make things louder. High sounds are therefore left mostly to the cushions.\n\nEngineers place the microphones in two ways. In a feedforward design they sit outside and catch the noise early, which gives the chip a head start. In a feedback design they sit inside, near the ear, and check what is left over. Many modern headphones use both and are called hybrid.\n\nEarly results were already useful. An experimental earmuff built by Willard Meeker in 1957 worked between about 50 and 500 hertz and cut noise by up to 20 decibels. That means a tenth of the sound pressure.\n\nWhy not silence a whole room this way? In a large space the two waves arrive from different directions. They cancel in one spot and add up in another, so somebody a few steps away could hear more noise, not less. Beside one ear the job is far easier.\n\nSome people also notice a strange feeling of pressure in the ears. The pressure has not really changed. One explanation is that the brain misreads the missing low sounds."
     },
     "vi": {
@@ -77,7 +77,7 @@
     }
   },
   "didYouKnow": {
-    "en": "In 1986 two pilots flew around the world without stopping, in a very light and very loud plane. They took along two early pairs of noise-cancelling headphones.",
+    "en": "In 1986 two pilots flew around the world without stopping, in a very light and very loud plane. They took along two early pairs of noise-canceling headphones.",
     "vi": "Năm 1986, hai phi công bay vòng quanh thế giới không nghỉ trên một chiếc máy bay rất nhẹ và rất ồn. Họ mang theo hai chiếc tai nghe chống ồn đời đầu."
   },
   "words": [

@@ -36,27 +36,27 @@
   },
   "guess": {
     "question": {
-      "en": "About 350 years ago, a man looked at lake water through a tiny lens. What did he see?",
-      "vi": "Khoảng 350 năm trước, một người nhìn nước hồ qua một thấu kính tí hon. Ông thấy gì?"
+      "en": "Leeuwenhoek saw tiny creatures swimming in lake water. Where else did he find some?",
+      "vi": "Leeuwenhoek thấy sinh vật tí hon bơi trong nước hồ. Ông còn tìm thấy chúng ở đâu nữa?"
     },
     "choices": [
       {
-        "en": "Nothing but clear, clean water",
-        "vi": "Chẳng có gì ngoài nước trong veo"
+        "en": "Between his own teeth",
+        "vi": "Giữa kẽ răng của chính ông"
       },
       {
-        "en": "Gold dust",
-        "vi": "Bụi vàng"
+        "en": "In the flame of a candle",
+        "vi": "Trong ngọn lửa của cây nến"
       },
       {
-        "en": "Tiny living things",
-        "vi": "Những sinh vật tí hon"
+        "en": "Inside a glass bead",
+        "vi": "Bên trong một viên bi thủy tinh"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "why": {
-      "en": "Antonie van Leeuwenhoek called them \"little animals\". Nobody had known that they were there!",
-      "vi": "Antonie van Leeuwenhoek gọi chúng là \"những con vật nhỏ\". Trước đó chẳng ai biết chúng ở đấy!"
+      "en": "He looked at the white stuff between his teeth, and there they were, too!",
+      "vi": "Ông soi lớp bợn trắng giữa kẽ răng mình, và chúng cũng ở đó!"
     }
   },
   "body": {

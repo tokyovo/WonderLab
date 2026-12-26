@@ -8,8 +8,8 @@
     "vi": "Công cụ tìm kiếm tìm thế nào?"
   },
   "hook": {
-    "en": "A search engine does not run through the internet for you. It looks in its own giant list!",
-    "vi": "Công cụ tìm kiếm không chạy khắp internet vì bạn. Nó tra cuốn sổ khổng lồ của mình!"
+    "en": "There are billions of web pages. Still, the answer to your question is there at once.",
+    "vi": "Có hàng tỉ trang web. Vậy mà bạn vừa hỏi, câu trả lời đã hiện ra ngay."
   },
   "search": {
     "en": [
@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "You type in a question. Where does the search engine look?",
-      "vi": "Bạn gõ một câu hỏi. Công cụ tìm kiếm tìm ở đâu?"
+      "en": "You type in a question. When did the search engine read all those web pages?",
+      "vi": "Bạn gõ một câu hỏi. Công cụ tìm kiếm đã đọc các trang web từ lúc nào?"
     },
     "choices": [
       {
-        "en": "In every computer in the world at once",
-        "vi": "Trong mọi máy tính trên thế giới cùng lúc"
+        "en": "In that very second",
+        "vi": "Đúng vào giây phút ấy"
       },
       {
-        "en": "In a list it made beforehand",
-        "vi": "Trong danh sách nó lập sẵn từ trước"
+        "en": "Long before you asked",
+        "vi": "Từ lâu trước khi bạn hỏi"
       },
       {
-        "en": "In a big library full of paper",
-        "vi": "Trong một thư viện lớn đầy giấy"
+        "en": "While you were typing",
+        "vi": "Trong lúc bạn đang gõ"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "It collected the pages long before you asked. That is why it can answer so quickly.",
-      "vi": "Nó đã gom các trang từ lâu trước khi bạn hỏi. Nhờ vậy nó trả lời được rất nhanh."
+      "en": "It did its homework earlier and made a giant list. When you ask, it only looks in the list.",
+      "vi": "Nó đã làm bài từ trước và lập một danh sách khổng lồ. Khi bạn hỏi, nó chỉ cần tra danh sách."
     }
   },
   "body": {

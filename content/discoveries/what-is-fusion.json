@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "Where on Earth has it been hotter than the center of the Sun?",
-      "vi": "Ở đâu trên Trái Đất từng nóng hơn cả tâm Mặt Trời?"
+      "en": "In 1997 a machine in England heated thin gas. How hot did it get, compared with the center of the Sun?",
+      "vi": "Năm 1997, một cỗ máy ở Anh nung nóng khí loãng. So với tâm Mặt Trời, khí ấy nóng đến đâu?"
     },
     "choices": [
       {
-        "en": "Deep in a volcano",
-        "vi": "Trong lòng núi lửa"
+        "en": "Only about half as hot",
+        "vi": "Chỉ nóng bằng khoảng một nửa"
       },
       {
-        "en": "In a hot desert",
-        "vi": "Ở một sa mạc nóng"
+        "en": "Just as hot as the Sun's center",
+        "vi": "Nóng đúng bằng tâm Mặt Trời"
       },
       {
-        "en": "Inside a machine",
-        "vi": "Bên trong một cỗ máy"
+        "en": "About ten times hotter",
+        "vi": "Nóng gấp khoảng mười lần"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "In 1997 a machine in England heated thin gas to about 150 million °C. The center of the Sun is about 15 million °C.",
-      "vi": "Năm 1997, một cỗ máy ở Anh nung khí loãng tới khoảng 150 triệu °C. Tâm Mặt Trời nóng khoảng 15 triệu °C."
+      "en": "It reached about 150 million °C. The center of the Sun is about 15 million °C. The bits of hydrogen only join when they are very, very hot!",
+      "vi": "Khí nóng tới khoảng 150 triệu °C, còn tâm Mặt Trời khoảng 15 triệu °C. Phải nóng thật là nóng thì các hạt hydro mới chịu ghép lại!"
     }
   },
   "body": {
@@ -71,7 +71,7 @@
       "kids": "Why does the Sun shine? Deep inside, tiny bits of hydrogen crash and stick together. They turn into helium. This is called fusion, and it gives off lots of energy.\n\nPeople want to do this on Earth. But the bits push each other away! They only join when they are very, very hot.\n\nSo scientists build big machines. Strong magnets hold the hot gas so it stays off the walls. One day, fusion may help to light our homes.",
       "explorer": "Fusion means joining. When the centers of two light atoms join, they make a heavier one and let out energy. In the Sun, hydrogen becomes helium this way.\n\nIt is not easy, because these centers push each other away. They must rush at each other very fast, and that means great heat. The Sun also has a helper: its huge gravity packs the hydrogen tightly.\n\nOn Earth we have no such squeeze, so the fuel must be even hotter, about 100 million °C or more. At that heat, gas becomes plasma, and strong magnets keep it away from the walls. Many of these machines are shaped like a doughnut.\n\nAnother way is to fire 192 laser beams at a target with a tiny ball of fuel inside. In 2022 this gave more energy than the laser light brought in. But running the lasers took far more. No fusion power plant feeds our homes yet.",
       "adult": "Today's nuclear power plants split heavy atoms. Fusion does the opposite: it joins the nuclei of light ones. The new nucleus weighs slightly less than the parts that made it, and the missing mass comes out as energy.\n\nNuclei repel each other because they all carry a positive charge. The Sun overcomes this with a core at about 15 million °C and enormous pressure from its own gravity. Machines on Earth cannot press that hard, so they use more heat. In 1997 the JET machine in England reached about 150 million °C.\n\nThe fuel most researchers favor is a mix of two heavy kinds of hydrogen, deuterium and tritium. One gram holds as much energy as about 9,000 liters of oil. Deuterium can be taken from seawater. Tritium is rare and radioactive, and would have to be made from lithium inside the plant.\n\nFusion makes no greenhouse gases, and if control is lost the reaction dies out. It is not free of radioactivity, though: fast neutrons make parts of the machine radioactive, much of it for about 50 years.\n\nSo where are the power plants? In December 2022 a US laboratory got 3.15 megajoules out of a target hit by 2.05 megajoules of laser light. That was a real milestone, but the laser system needed a store of about 400 megajoules to fire. Useful electricity is still a goal, not a product.",
-      "deep_dive": "Each second the Sun turns about 620 million tonnes of hydrogen into 616 million tonnes of helium. The missing 4 million tonnes leave as energy, following Einstein's E = mc².\n\nTwo nuclei repel each other electrically until they are extremely close. Then the strong nuclear force takes over and pulls them together. Few nuclei have enough speed to climb this barrier, but quantum tunneling lets some slip through it. The Sun manages this at about 15 million °C, helped by a core some eight times denser than gold.\n\nOn Earth, three things have to be right at once: temperature, density, and how long the heat stays in. There are two main ways. A tokamak holds thin plasma in a ring-shaped magnetic field. Laser fusion squeezes a peppercorn-sized capsule so fast that the fuel burns before it can fly apart.\n\nBoth have made progress. In its last experiments, JET released 69 megajoules in five seconds from 0.2 milligrams of fuel. The US National Ignition Facility reached 8.6 megajoules from 2.08 megajoules of laser light in April 2025. In December 2026 a company in Shanghai said it had kept a plasma going for about 5.5 hours. No scientific journal has checked that result yet, and an earlier long run reached only about 10 million °C.\n\nBig problems remain. Neutrons carry off most of the energy and slowly damage the walls. Tritium, with a half-life of about 12 years, must be bred from lithium in the plant itself. And the whole plant must make more electricity than it uses, which no machine has done.\n\nITER, the giant tokamak being built in France, plans to begin research in 2034 and to use deuterium and tritium in 2039. Some companies hope to sell fusion power in the 2030s. ITER's own dates have slipped more than once, so it is wise to treat such plans with care."
+      "deep_dive": "Each second the Sun turns about 620 million metric tons of hydrogen into 616 million metric tons of helium. The missing 4 million metric tons leave as energy, following Einstein's E = mc².\n\nTwo nuclei repel each other electrically until they are extremely close. Then the strong nuclear force takes over and pulls them together. Few nuclei have enough speed to climb this barrier, but quantum tunneling lets some slip through it. The Sun manages this at about 15 million °C, helped by a core some eight times denser than gold.\n\nOn Earth, three things have to be right at once: temperature, density, and how long the heat stays in. There are two main ways. A tokamak holds thin plasma in a ring-shaped magnetic field. Laser fusion squeezes a peppercorn-sized capsule so fast that the fuel burns before it can fly apart.\n\nBoth have made progress. In its last experiments, JET released 69 megajoules in five seconds from 0.2 milligrams of fuel. The US National Ignition Facility reached 8.6 megajoules from 2.08 megajoules of laser light in April 2025. In December 2026 a company in Shanghai said it had kept a plasma going for about 5.5 hours. No scientific journal has checked that result yet, and an earlier long run reached only about 10 million °C.\n\nBig problems remain. Neutrons carry off most of the energy and slowly damage the walls. Tritium, with a half-life of about 12 years, must be bred from lithium in the plant itself. And the whole plant must make more electricity than it uses, which no machine has done.\n\nITER, the giant tokamak being built in France, plans to begin research in 2034 and to use deuterium and tritium in 2039. Some companies hope to sell fusion power in the 2030s. ITER's own dates have slipped more than once, so it is wise to treat such plans with care."
     },
     "vi": {
       "kids": "Vì sao Mặt Trời tỏa sáng? Sâu bên trong, những hạt hydro tí xíu lao vào nhau rồi dính lại. Chúng biến thành heli. Đó là phản ứng nhiệt hạch, và nó tỏa ra rất nhiều năng lượng.\n\nCon người cũng muốn làm như thế trên Trái Đất. Nhưng các hạt ấy cứ đẩy nhau ra! Phải nóng thật là nóng thì chúng mới chịu ghép lại.\n\nVì thế các nhà khoa học chế tạo những cỗ máy lớn. Nam châm thật mạnh giữ cho khí nóng không chạm vào tường. Một ngày nào đó, nhiệt hạch có thể giúp thắp sáng nhà của chúng ta.",
@@ -81,7 +81,7 @@
     }
   },
   "didYouKnow": {
-    "en": "Each second, the Sun turns about 620 million tonnes of hydrogen into helium. About 4 million tonnes of that become energy!",
+    "en": "Each second, the Sun turns about 620 million metric tons of hydrogen into helium. About 4 million metric tons of that become energy!",
     "vi": "Mỗi giây, Mặt Trời biến khoảng 620 triệu tấn hydro thành heli. Khoảng 4 triệu tấn trong số đó trở thành năng lượng!"
   },
   "words": [
