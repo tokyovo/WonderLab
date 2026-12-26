@@ -1,6 +1,6 @@
 // Search over the cards of the Discoveries, in both languages. The phone holds
 // a card for every one of them. The texts themselves are on the server.
-import { CATEGORY_LABELS, LOCALES, toOneSpelling, type DiscoveryCard, type Locale } from "@wonderlab/shared";
+import { CATEGORY_LABELS, LOCALES, toAmerican, toOneSpelling, type DiscoveryCard, type Locale } from "@wonderlab/shared";
 import { accentedText, withoutAccents, type DiscoverFilters } from "./discover-filters.ts";
 
 // "Thế nào", "vì sao" and "how" are in hundreds of titles and say nothing about
@@ -28,6 +28,30 @@ const COUNTS_BARE = new RegExp(`^ (?:${COUNTED}) (?:${BARE.join("|")}) $`);
 const COUNTS_ONE = new RegExp(`^ (?:${COUNTED}) (?!(?:người|đường|số|trai|gái) )[^ ]+ $`);
 const BARE_WORD = new RegExp(` (${BARE.join("|")})(?= )`, "g");
 
+// Some write "hoả" and others "hỏa", and the cards have both. Here the mark is
+// always on the last vowel, in the cards and in what is typed.
+function searchText(text: string): string {
+  return accentedText(text).replace(/(?:[òóỏõọ][ae]|[ùúủũụ]y)(?= )/g, (vowels) => vowels.normalize("NFD").replace(/(.)(.)(.)/u, "$1$3$2").normalize("NFC"));
+}
+
+// Words that people type and the cards do not have, and the ones they have.
+const OTHER_WORDS = ([
+  ["kính viễn vọng", "kính thiên văn"],
+  ["xe hơi", "ô tô"],
+  ["xe lửa", "tàu hỏa"],
+  ["phi cơ", "máy bay"],
+  ["phi thuyền", "tàu vũ trụ"],
+  ["nhà du hành vũ trụ", "phi hành gia"],
+  ["nhà du hành", "phi hành gia"],
+] as const).map((words) => words.map(searchText) as [string, string]);
+
+// The query as the cards would say it. The texts write "color", "DNA" and "ô tô".
+function inOurWords(query: string): string {
+  const spelled = searchText(toAmerican(toOneSpelling(query.toLowerCase())));
+  const same = withoutAccents(spelled) === spelled ? withoutAccents : (text: string) => text;
+  return OTHER_WORDS.reduce((text, [other, ours]) => text.replace(same(other), same(ours)), spelled);
+}
+
 // Each text has a space around every word. Search words have a bar between
 // them, so no match runs from one into the next.
 type Fields = { readonly title: string; readonly words: string; readonly hook: string; readonly label: string };
@@ -43,9 +67,9 @@ function indexCard(card: DiscoveryCard): CardIndex {
   if (indexed) return indexed;
   const made = LOCALES.map((locale): CardText => {
     const exact: Fields = {
-      title: markQuestions(accentedText(card.title[locale])),
-      words: (card.search?.[locale] ?? []).map(accentedText).join("|"),
-      hook: markQuestions(accentedText(card.hook[locale])),
+      title: markQuestions(searchText(card.title[locale])),
+      words: (card.search?.[locale] ?? []).map(searchText).join("|"),
+      hook: markQuestions(searchText(card.hook[locale])),
       label: accentedText(CATEGORY_LABELS[locale][card.category]),
     };
     return { locale, exact, folded: changed(exact, withoutAccents) };
@@ -201,20 +225,11 @@ function find<T extends DiscoveryCard>(cards: readonly T[], text: string, accent
   return asked.short && found.some(({ score }) => score < FIRST_START) ? found.filter(({ score }) => score < FIRST_START) : found;
 }
 
-// Some write "hoả" and others "hỏa". This turns either into the other.
-function otherTonePlace(text: string): string {
-  return text
-    .normalize("NFD")
-    .replace(/(o)(\p{M}?)([ae])(\p{M}?)(?= )|(u)(\p{M}?)(y)(\p{M}?)(?= )/gu, (_, o, oTone, ae, aeTone, u, uTone, y, yTone) => (o ? o + aeTone + ae + oTone : u + yTone + y + uTone))
-    .normalize("NFC");
-}
-
 // The first way to read the query that finds anything wins. Accents that were
 // typed count, so "máu" (blood) is not "màu" (color). Only when nothing has them
 // are they left out, for a reader who typed a wrong one.
 function findBest<T extends DiscoveryCard>(cards: readonly T[], query: string): Found<T> {
-  const typed = accentedText(query);
-  const other = otherTonePlace(typed);
+  const typed = searchText(query);
   const read = (text: string, accents: Accents): Found<T> => {
     // Before the accents go, or "đỏ" (red) would be the small word "do".
     const bare = accents === "wrong" ? withoutAccents : (same: string) => same;
@@ -236,9 +251,7 @@ function findBest<T extends DiscoveryCard>(cards: readonly T[], query: string): 
   };
   if (withoutAccents(typed) === typed) return read(typed, "any");
   const found = read(typed, "as typed");
-  if (found.length > 0) return found;
-  const moved = other === typed ? [] : read(other, "as typed");
-  return moved.length > 0 ? moved : read(typed, "wrong");
+  return found.length > 0 ? found : read(typed, "wrong");
 }
 
 // The cards that match the category and the query, best first. Equal matches
@@ -247,9 +260,8 @@ export function filterDiscoveries<T extends DiscoveryCard>(cards: readonly T[], 
   // Chosen after the search, so an empty category never loosens it.
   const inCategory = (card: T) => category === "all" || card.category === category;
   if (accentedText(query) === "") return cards.filter(inCategory);
-  // The texts write "DNA" and "ô tô". A reader may type "ADN" or "xe hơi".
-  const written = toOneSpelling(query.toLowerCase());
-  const queries = accentedText(written) === accentedText(query) ? [query] : [written, query];
+  const written = inOurWords(query);
+  const queries = written === searchText(query) ? [query] : [written, query];
   const found = queries.flatMap((each) => [...findBest(cards, each)].sort((a, b) => a.score - b.score).map(({ card }) => card));
   return [...new Set(found)].filter(inCategory);
 }

@@ -25,3 +25,13 @@ export function shelfFor({ room, least, most, gap = GRID_GAP }: { room: number; 
   const columns = Math.min(limit(room, most), Math.max(1, Math.floor((room - PEEK) / (least + gap))));
   return { columns, cell: Math.floor((room - PEEK) / columns) - gap };
 }
+
+// A wide letter of a heading, against the size of its words.
+const WIDE_LETTER = 0.62;
+
+// The largest size, up to `most`, at which no word of a heading is wider than
+// its line. A phone breaks such a word in the middle.
+export function headingFor(text: string, { most, room, scale }: { most: number; room: number; scale: number }): number {
+  const longest = Math.max(1, ...text.split(/\s+/).map((word) => word.length));
+  return Math.min(most, Math.floor(room / (longest * WIDE_LETTER * scale)));
+}
