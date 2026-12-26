@@ -1,6 +1,6 @@
 {
   "slug": "why-teeth-fall-out",
-  "category": "nature",
+  "category": "human_body",
   "color": "ember",
   "icon": "🦷",
   "title": {
@@ -9,7 +9,23 @@
   },
   "hook": {
     "en": "A lost baby tooth is short and has hardly any root. Your body dissolved it!",
-    "vi": "Chiếc răng sữa vừa rụng ngắn ngủn, gần như không có chân. Cơ thể em đã làm nó tan đi!"
+    "vi": "Chiếc răng sữa vừa rụng ngắn ngủn, gần như không có chân. Cơ thể bạn đã làm nó tan đi!"
+  },
+  "search": {
+    "en": [
+      "loose tooth",
+      "teeth",
+      "tooth fairy",
+      "wobbly tooth",
+      "new teeth"
+    ],
+    "vi": [
+      "răng lung lay",
+      "thay răng",
+      "rụng răng",
+      "răng vĩnh viễn",
+      "nhổ răng"
+    ]
   },
   "picture": {
     "kind": "photo",
@@ -54,8 +70,8 @@
       "deep_dive": "From 1958, children in and around St. Louis in the United States gave their baby teeth to science. For each one they got a button to wear. By 1970, more than 320,000 teeth had come together. The researchers were looking for strontium-90, a radioactive substance that was drifting around the world after nuclear weapons were tested in the open air. It fell on meadows, got into cows' milk, and was built into growing teeth, because the body can hardly tell it from calcium.\n\nThe teeth told a clear story. In children born in 1963, the level was about 50 times as high as in those born in 1950. The first results were published in 1961. They are said to have helped convince President John F. Kennedy to sign the treaty that ended such tests above ground for the United States, Britain, and the Soviet Union. Few teeth have ever had so much influence.\n\nThat it was possible at all is due to a peculiarity of mammals. A fish or a crocodile replaces its teeth again and again; an alligator can go through as many as 50 in a single place. Most mammals change them only once. There are exceptions. In elephants, kangaroos, and manatees, new cheek teeth move up from behind as the front ones wear out.\n\nWhy did our ancestors give up the endless supply? One idea starts with chewing. Whoever grinds food needs firmly anchored teeth and a row without gaps, and constant changing would get in the way. The price is high, for whoever loses an adult tooth gets no other. Researchers are therefore studying animals that keep making new teeth, and are trying to awaken resting tooth buds with drugs. In mice, blocking a certain protein allowed missing teeth to grow. Whether this will ever work for people is still open.\n\nUntil then, the second set has to last a lifetime. The first has done its work when it falls: it chewed, it helped with speaking, and it kept the space free."
     },
     "vi": {
-      "kids": "Lung lay, lung lay, rồi bụp! Răng sữa của em rụng rồi. Em nhìn phía dưới mà xem. Gần như chẳng có chân răng!\n\nNhưng trước kia chiếc răng có chân dài cơ. Nó bám thật chắc trong hàm em. Vậy chân răng đi đâu mất rồi?\n\nChính cơ thể em đã gặm nó đi! Những trợ thủ tí hon làm chân răng tan ra, từng chút, từng chút. Cùng lúc ấy, một chiếc răng mới to hơn đang từ dưới nhô lên.\n\nKhông còn chân, chiếc răng bắt đầu lung lay. Rồi nó rụng. Chẳng có gì bị hỏng cả. Mọi thứ diễn ra đúng như thế đấy!",
-      "explorer": "Khi rụng, chiếc răng sữa trông như một cái mũ nhỏ. Chân răng có còn kẹt trong lợi không? Không đâu. Cơ thể đã dọn sạch rồi!\n\nChuyện là thế này: dưới những chiếc răng sữa, răng vĩnh viễn đang chờ trong xương hàm. Khi một chiếc bắt đầu nhúc nhích, những tế bào đặc biệt liền vào việc. Chúng làm chân răng sữa tan dần từng chút một. Chiếc răng mất chỗ bám, lung lay, rồi một ngày kia rụng xuống, thường gần như không đau.\n\nViệc này bắt đầu lúc khoảng sáu tuổi và kéo dài đến chừng mười hai tuổi. Khi ấy, 20 chiếc răng sữa đã rụng hết.\n\nĐằng nào cũng rụng, vậy cần răng sữa làm gì? Chúng giúp em cắn và nhai. Chúng còn làm một việc khác: giữ chỗ và dẫn đường cho những chiếc răng lớn.\n\nỞ Việt Nam và Hàn Quốc, trẻ em ném răng ở hàm dưới lên mái nhà. Còn ở Pháp, một chú chuột nhỏ sẽ đến lấy răng!",
+      "kids": "Lung lay, lung lay, rồi bụp! Răng sữa của bạn rụng rồi. Bạn nhìn phía dưới mà xem. Gần như chẳng có chân răng!\n\nNhưng trước kia chiếc răng có chân dài cơ. Nó bám thật chắc trong hàm bạn. Vậy chân răng đi đâu mất rồi?\n\nChính cơ thể bạn đã gặm nó đi! Những trợ thủ tí hon làm chân răng tan ra, từng chút, từng chút. Cùng lúc ấy, một chiếc răng mới to hơn đang từ dưới nhô lên.\n\nKhông còn chân, chiếc răng bắt đầu lung lay. Rồi nó rụng. Chẳng có gì bị hỏng cả. Mọi thứ diễn ra đúng như thế đấy!",
+      "explorer": "Khi rụng, chiếc răng sữa trông như một cái mũ nhỏ. Chân răng có còn kẹt trong lợi không? Không đâu. Cơ thể đã dọn sạch rồi!\n\nChuyện là thế này: dưới những chiếc răng sữa, răng vĩnh viễn đang chờ trong xương hàm. Khi một chiếc bắt đầu nhúc nhích, những tế bào đặc biệt liền vào việc. Chúng làm chân răng sữa tan dần từng chút một. Chiếc răng mất chỗ bám, lung lay, rồi một ngày kia rụng xuống, thường gần như không đau.\n\nViệc này bắt đầu lúc khoảng sáu tuổi và kéo dài đến chừng mười hai tuổi. Khi ấy, 20 chiếc răng sữa đã rụng hết.\n\nĐằng nào cũng rụng, vậy cần răng sữa làm gì? Chúng giúp bạn cắn và nhai. Chúng còn làm một việc khác: giữ chỗ và dẫn đường cho những chiếc răng lớn.\n\nỞ Việt Nam và Hàn Quốc, trẻ em ném răng ở hàm dưới lên mái nhà. Còn ở Pháp, một chú chuột nhỏ sẽ đến lấy răng!",
       "adult": "Một chiếc răng sữa vừa rụng trông ngắn đến ngạc nhiên. Thân răng còn đó, nhưng chân răng gần như biến mất. Nó không bị gãy. Chính cơ thể đã tháo dỡ nó.\n\nCông việc này do những tế bào gọi là hủy cốt bào răng đảm nhiệm, họ hàng gần của các tế bào vẫn không ngừng tu sửa xương của chúng ta. Khi răng vĩnh viễn trồi lên, chúng làm tan chân của chiếc răng đi trước, còn những tế bào khác dọn phần xương cản đường. Khi chẳng còn gì giữ lại, chiếc răng lung lay rồi rụng, bình thường không đau và chảy rất ít máu hoặc không chảy máu. Từ khoảng sáu đến mười hai tuổi, chuyện này diễn ra 20 lần.\n\nĐiều gì phát tín hiệu bắt đầu thì đến nay chưa hiểu hết. Sức ép của chiếc răng đang tiến đến dường như có vai trò, các tín hiệu hóa học trong mô cũng vậy. Những trường hợp không có răng vĩnh viễn cho ta nhiều gợi ý. Có người bẩm sinh thiếu một chiếc, thường gặp là răng hàm nhỏ. Trong một nghiên cứu năm 2025 với 156 thiếu niên như thế, nhiều răng hàm sữa vẫn còn tại chỗ, và hơn một nửa trong số đó ở tình trạng tốt.\n\nKhắp thế giới, những chiếc răng nhỏ này được trân trọng. Theo tục lệ Việt Nam, răng ở hàm dưới được ném lên mái nhà, răng ở hàm trên thì bỏ xuống dưới sàn, kèm lời ước có hàm răng như răng chuột. Vào thế kỷ 19, có người cha hoặc người mẹ đã cho gắn răng sữa của con vào một chiếc nhẫn vàng. Ngày nay chiếc nhẫn nằm ở bảo tàng Rijksmuseum tại Amsterdam.",
       "deep_dive": "Từ năm 1958, trẻ em ở thành phố St. Louis của nước Mỹ và vùng lân cận tặng răng sữa của mình cho khoa học. Mỗi chiếc răng đổi được một chiếc huy hiệu cài áo. Đến năm 1970, đã có hơn 320.000 chiếc răng được gom lại. Các nhà nghiên cứu tìm stronti-90, một chất phóng xạ bay khắp thế giới sau những vụ thử vũ khí hạt nhân ngoài trời. Nó rơi xuống đồng cỏ, đi vào sữa bò, rồi được xây vào những chiếc răng đang lớn, vì cơ thể gần như không phân biệt được nó với canxi.\n\nNhững chiếc răng kể một câu chuyện rất rõ ràng. Ở trẻ sinh năm 1963, hàm lượng chất này cao gấp khoảng 50 lần so với trẻ sinh năm 1950. Kết quả đầu tiên được công bố năm 1961. Người ta cho rằng chúng đã góp phần thuyết phục Tổng thống John F. Kennedy ký hiệp ước chấm dứt các vụ thử như vậy trên mặt đất đối với Mỹ, Anh và Liên Xô. Hiếm có chiếc răng nào từng có ảnh hưởng lớn đến thế.\n\nSở dĩ làm được điều đó là nhờ một nét riêng của động vật có vú. Cá hay cá sấu thay răng hết lần này đến lần khác; cá sấu mõm ngắn có thể dùng tới 50 chiếc ở cùng một vị trí. Phần lớn động vật có vú chỉ thay răng một lần. Cũng có ngoại lệ. Ở voi, kănguru và lợn biển, răng hàm mới tiến từ phía sau lên khi những chiếc phía trước mòn đi.\n\nVì sao tổ tiên của ta từ bỏ nguồn răng vô tận ấy? Một ý kiến bắt đầu từ việc nhai. Muốn nghiền thức ăn thì cần răng bám chắc và một hàm răng không có kẽ hở, nên cứ thay răng liên tục sẽ gây trở ngại. Cái giá phải trả khá đắt, vì ai mất răng vĩnh viễn sẽ không mọc lại chiếc khác. Vì thế, các nhà nghiên cứu đang tìm hiểu những loài vật luôn tạo răng mới, và thử dùng thuốc để đánh thức các mầm răng đang ngủ. Ở chuột, việc chặn một loại protein nhất định đã giúp những chiếc răng bị thiếu mọc lên. Liệu cách này có bao giờ dùng được cho người hay không thì vẫn chưa rõ.\n\nTừ nay đến lúc đó, bộ răng thứ hai phải dùng cả đời. Còn bộ thứ nhất, khi rụng xuống, đã làm xong phần việc của mình: nó đã nhai, đã giúp tập nói và đã giữ chỗ."
     }
@@ -92,7 +108,7 @@
       },
       "meaning": {
         "en": "The bones that hold your teeth.",
-        "vi": "Phần xương giữ răng của em."
+        "vi": "Phần xương giữ răng của bạn."
       }
     }
   ],
@@ -144,7 +160,7 @@
       "correct": 0,
       "why": {
         "en": "The new tooth has been waiting in your jaw.",
-        "vi": "Chiếc răng mới đã chờ sẵn trong hàm em."
+        "vi": "Chiếc răng mới đã chờ sẵn trong hàm bạn."
       }
     }
   ],

@@ -1,15 +1,31 @@
 {
   "slug": "how-you-swallow",
-  "category": "nature",
+  "category": "human_body",
   "color": "space",
   "icon": "🍎",
   "title": {
     "en": "How You Swallow, Even in Space",
-    "vi": "Em nuốt thế nào, kể cả trong vũ trụ?"
+    "vi": "Bạn nuốt thế nào, kể cả trong vũ trụ?"
   },
   "hook": {
     "en": "In space, an apple doesn't fall. So how does a bite get down to the stomach?",
     "vi": "Trong vũ trụ, quả táo không rơi. Vậy miếng táo xuống dạ dày bằng cách nào?"
+  },
+  "search": {
+    "en": [
+      "throat",
+      "eating",
+      "astronaut",
+      "food pipe",
+      "esophagus"
+    ],
+    "vi": [
+      "họng",
+      "ăn uống",
+      "phi hành gia",
+      "thực quản",
+      "nắp thanh quản"
+    ]
   },
   "picture": {
     "kind": "photo",
@@ -54,15 +70,15 @@
       "deep_dive": "Why does the body allow such a risky design? Air has to get into the windpipe in front, food into the food pipe behind it, and both come through the same throat. Every swallow is therefore like a railway switch being thrown at top speed. If a crumb still gets onto the wrong track, coughing hurls it out again.\n\nThe control center sits deep in the brainstem. While it is running the swallow, chewing, breathing, and coughing are held back for a moment. We can start a swallow on purpose, but most happen without a thought. Even asleep, we swallow now and then, though much less saliva flows.\n\nResearchers can watch the process with a thin probe that measures pressure at many points along the food pipe. In one study, 15 healthy volunteers swallowed while lying flat, and again while tilted with their heads slightly lower than their feet. The wave carried the liquid to the stomach in both cases, uphill as well. The body adapted, however: the shape of the wave changed with the position. Gravity is not needed, but the body does take it into account.\n\nWe practice this skill for a long time. Babies swallow before they are born, taking in small amounts of the fluid that surrounds them. In this way, they help to regulate its quantity, and the digestive system gets some training for later.\n\nOther animals solve the problem in their own ways. In many birds, the food pipe acts largely as a slide. A stork that has caught a frog raises its beak and lets the prey glide down. A snake pulls itself over its meal with its jaws and then helps with movements of its body. In fish, whose tongues are stiff, a stream of water carries the food to the back. We humans, by contrast, have a soft, agile tongue and a pipe full of muscles. That is why an apple tastes just as good to an astronaut floating above the Earth, and arrives just as safely."
     },
     "vi": {
-      "kids": "Trên vũ trụ, quả táo lơ lửng giữa không trung. Chẳng có gì rơi xuống cả! Vậy phi hành gia có nuốt được không?\n\nCó chứ! Thức ăn đâu chỉ rơi tõm vào bụng em. Có một chiếc ống dài đi từ miệng xuống dạ dày. Ống ấy có những cơ rất khỏe.\n\nChiếc ống bóp lại ngay phía sau miếng ăn. Bóp, bóp, bóp! Nó đẩy thức ăn đi, hơi giống lúc em bóp tuýp kem đánh răng.\n\nEm còn nuốt nước bọt nữa, hết lần này đến lần khác, suốt cả ngày. Phần lớn thời gian, em chẳng hề để ý!",
-      "explorer": "Khi con người lần đầu bay vào vũ trụ hồi những năm 1960, một số chuyên gia rất lo. Trên đó chẳng có gì rơi. Liệu thức ăn có mắc lại trong họng không?\n\nKhông hề! Năm 1962, phi hành gia John Glenn bóp sốt táo từ một chiếc tuýp và nuốt ngon lành. Đó là vì nuốt không phải là để rơi. Nuốt là đẩy!\n\nĐầu tiên, lưỡi em đẩy miếng ăn ra phía sau. Phần này do em quyết định. Sau đó, mọi thứ tự chạy. Một chiếc nắp nhỏ gập xuống che khí quản, để không có gì lọt vào phổi. Trong khoảnh khắc ngắn ngủi ấy, em còn ngừng thở nữa. Rồi đến lượt thực quản. Các cơ của nó siết lại phía sau miếng ăn và giãn ra phía trước, thế là một làn sóng đưa thức ăn xuống dạ dày.\n\nNhiều loài chim lại làm khác. Chúng ngẩng mỏ lên và để thức ăn trượt xuống.",
+      "kids": "Trên vũ trụ, quả táo lơ lửng giữa không trung. Chẳng có gì rơi xuống cả! Vậy phi hành gia có nuốt được không?\n\nCó chứ! Thức ăn đâu chỉ rơi tõm vào bụng bạn. Có một chiếc ống dài đi từ miệng xuống dạ dày. Ống ấy có những cơ rất khỏe.\n\nChiếc ống bóp lại ngay phía sau miếng ăn. Bóp, bóp, bóp! Nó đẩy thức ăn đi, hơi giống lúc bạn bóp tuýp kem đánh răng.\n\nBạn còn nuốt nước bọt nữa, hết lần này đến lần khác, suốt cả ngày. Phần lớn thời gian, bạn chẳng hề để ý!",
+      "explorer": "Khi con người lần đầu bay vào vũ trụ hồi những năm 1960, một số chuyên gia rất lo. Trên đó chẳng có gì rơi. Liệu thức ăn có mắc lại trong họng không?\n\nKhông hề! Năm 1962, phi hành gia John Glenn bóp sốt táo từ một chiếc tuýp và nuốt ngon lành. Đó là vì nuốt không phải là để rơi. Nuốt là đẩy!\n\nĐầu tiên, lưỡi bạn đẩy miếng ăn ra phía sau. Phần này do bạn quyết định. Sau đó, mọi thứ tự chạy. Một chiếc nắp nhỏ gập xuống che khí quản, để không có gì lọt vào phổi. Trong khoảnh khắc ngắn ngủi ấy, bạn còn ngừng thở nữa. Rồi đến lượt thực quản. Các cơ của nó siết lại phía sau miếng ăn và giãn ra phía trước, thế là một làn sóng đưa thức ăn xuống dạ dày.\n\nNhiều loài chim lại làm khác. Chúng ngẩng mỏ lên và để thức ăn trượt xuống.",
       "adult": "Nuốt cho ta cảm giác như buông ra cho trôi. Thật ra, đó là một công việc cần độ chính xác cao.\n\nChỉ phần mở đầu là do ta điều khiển: lưỡi ép miếng ăn lên vòm miệng và đẩy ra sau. Vừa chạm vào họng, một phản xạ liền tiếp quản và không thể dừng lại nữa. Vòm miệng mềm đóng lối lên mũi. Thanh quản nâng lên, dây thanh khép lại, và một chiếc nắp gọi là nắp thanh quản gập xuống che khí quản. Hơi thở tạm ngừng. Tất cả phải ăn khớp với nhau, vì thức ăn và không khí đi qua cùng một ngã tư.\n\nTiếp theo là thực quản, dài khoảng 25 xentimét ở người lớn. Các cơ của nó co lại phía sau miếng ăn và giãn ra phía trước. Làn sóng này, gọi là nhu động, đẩy được thức ăn đi mà không cần trọng lực giúp sức. Năm 1962, John Glenn, người Mỹ đầu tiên bay quanh Trái Đất, đã thử điều đó. Một số chuyên gia từng e ngại rằng tình trạng không trọng lượng sẽ gây khó nuốt. Chuyện ấy đã không xảy ra.\n\nTa nuốt nhiều lần hơn hẳn số lần ta ăn. Trong một nghiên cứu với 141 người lớn khỏe mạnh, những người trẻ hơn nuốt nước bọt khoảng một lần mỗi phút khi nghỉ ngơi. Ở người trên 60 tuổi, số lần chỉ bằng chừng một nửa.",
       "deep_dive": "Vì sao cơ thể lại chấp nhận một thiết kế nhiều rủi ro như vậy? Không khí phải vào khí quản ở phía trước, thức ăn phải vào thực quản ở phía sau, mà cả hai đều đi qua cùng một cái họng. Vì thế, mỗi lần nuốt giống như bẻ ghi đường ray ở tốc độ tối đa. Nếu vẫn có mẩu vụn đi nhầm đường, cơn ho sẽ tống nó ra.\n\nTrung tâm điều khiển nằm sâu trong thân não. Khi nó điều khiển cú nuốt, việc nhai, thở và ho đều bị giữ lại trong giây lát. Ta có thể chủ động nuốt, nhưng phần lớn các lần nuốt diễn ra mà ta chẳng nghĩ tới. Ngay cả lúc ngủ, thỉnh thoảng ta vẫn nuốt, dù nước bọt tiết ra ít hơn nhiều.\n\nCác nhà nghiên cứu có thể theo dõi quá trình này bằng một ống dò mảnh, đo áp lực ở nhiều điểm dọc theo thực quản. Trong một nghiên cứu, 15 tình nguyện viên khỏe mạnh nuốt khi nằm phẳng, rồi nuốt khi nằm nghiêng với đầu hơi thấp hơn chân. Cả hai trường hợp, làn sóng đều đưa chất lỏng đến dạ dày, dù là đi ngược lên. Tuy nhiên, cơ thể có điều chỉnh: hình dạng của làn sóng thay đổi theo tư thế. Trọng lực không phải là thứ bắt buộc, nhưng cơ thể vẫn tính đến nó.\n\nTa đã tập kỹ năng này từ rất sớm. Em bé biết nuốt từ trước khi chào đời, uống vào từng chút chất lỏng bao quanh mình. Nhờ vậy, em bé góp phần điều hòa lượng chất lỏng ấy, còn hệ tiêu hóa thì được tập dượt cho về sau.\n\nCác loài vật khác giải quyết việc này theo cách riêng. Ở nhiều loài chim, thực quản gần như chỉ là chiếc cầu trượt. Con cò bắt được ếch thì ngẩng mỏ lên cho con mồi trượt xuống. Rắn dùng hàm kéo mình trùm qua con mồi, rồi uốn thân để đẩy tiếp. Ở cá, lưỡi cứng đơ, nên dòng nước sẽ cuốn thức ăn ra phía sau. Còn con người có chiếc lưỡi mềm, linh hoạt và một chiếc ống đầy cơ. Vì thế, với phi hành gia đang lơ lửng trên cao, quả táo vẫn ngon như ở dưới đất, và cũng đến nơi an toàn như vậy."
     }
   },
   "didYouKnow": {
     "en": "When you swallow, you stop breathing for a tiny moment. A little flap closes the way to your lungs.",
-    "vi": "Khi nuốt, em ngừng thở trong một khoảnh khắc. Một chiếc nắp nhỏ đóng lối vào phổi lại."
+    "vi": "Khi nuốt, bạn ngừng thở trong một khoảnh khắc. Một chiếc nắp nhỏ đóng lối vào phổi lại."
   },
   "words": [
     {
@@ -100,7 +116,7 @@
     {
       "question": {
         "en": "What happens to your breathing when you swallow?",
-        "vi": "Khi em nuốt, hơi thở của em thế nào?"
+        "vi": "Khi bạn nuốt, hơi thở của bạn thế nào?"
       },
       "choices": [
         {
@@ -125,7 +141,7 @@
     {
       "question": {
         "en": "What else do you swallow all day long?",
-        "vi": "Suốt cả ngày em còn nuốt gì nữa?"
+        "vi": "Suốt cả ngày bạn còn nuốt gì nữa?"
       },
       "choices": [
         {
@@ -144,7 +160,7 @@
       "correct": 1,
       "why": {
         "en": "You do it again and again, mostly without noticing.",
-        "vi": "Em nuốt hết lần này đến lần khác, thường chẳng để ý."
+        "vi": "Bạn nuốt hết lần này đến lần khác, thường chẳng để ý."
       }
     }
   ],
