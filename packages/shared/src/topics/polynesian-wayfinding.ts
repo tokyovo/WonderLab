@@ -317,7 +317,7 @@ export const polynesianWayfinding = defineTopic({
             "Một chiếc bút chì",
           ],
           steps: [
-            "Đổ vài centimét nước vào khay, rồi úp ngược chiếc cốc ở giữa làm hòn đảo.",
+            "Đổ vài xentimét nước vào khay, rồi úp ngược chiếc cốc ở giữa làm hòn đảo.",
             "Dùng bút chì gõ nhẹ lên mặt nước ở một đầu khay để tạo một hàng gợn sóng chạy ngang. Đó là sóng lừng của bạn.",
             "Quan sát chuyện gì xảy ra khi gợn sóng chạm tới hòn đảo. Có gợn uốn vòng qua đảo, có gợn dội ngược trở lại.",
             "Nhìn mặt nước ngay trước và sau hòn đảo. Ở đó các gợn sóng rối hơn hẳn. Người dẫn đường cảm nhận được những thay đổi như thế trên đại dương và biết đất liền đã ở gần.",

@@ -5,7 +5,7 @@ const both = (en: string) => ({ en, vi: `${en} (vi)` });
 const question = (correct: number) => ({ question: both("Why?"), choices: [both("a"), both("b"), both("c")], correct, why: both("Because.") });
 const levels = { kids: "Short.", explorer: "Longer.", adult: "Longer still.", deep_dive: "One.\n\nTwo." };
 
-export function sampleDiscovery(slug: string, change: Partial<Record<"category" | "title" | "hook", unknown>> = {}): Discovery {
+export function sampleDiscovery(slug: string, change: Partial<Record<"category" | "title" | "hook" | "search" | "picture", unknown>> = {}): Discovery {
   const parsed = parseDiscovery({
     slug,
     category: "strange",

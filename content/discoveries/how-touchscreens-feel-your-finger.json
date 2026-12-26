@@ -11,6 +11,24 @@
     "en": "Your phone screen does not feel a push. It feels the electricity in your touch.",
     "vi": "Màn hình điện thoại không cảm thấy bạn ấn. Nó nhận ra bạn nhờ điện."
   },
+  "search": {
+    "en": [
+      "phone",
+      "tablet",
+      "smartphone",
+      "electricity",
+      "tap",
+      "gloves"
+    ],
+    "vi": [
+      "điện thoại",
+      "máy tính bảng",
+      "vuốt",
+      "dòng điện",
+      "mặt kính",
+      "găng tay"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {

@@ -1,0 +1,211 @@
+{
+  "slug": "how-printing-changed-the-world",
+  "category": "history",
+  "color": "ocean",
+  "icon": "📖",
+  "title": {
+    "en": "How Printing Changed the World",
+    "vi": "Nghề in đã thay đổi thế giới"
+  },
+  "hook": {
+    "en": "Once upon a time, only very rich people could own a shelf full of books.",
+    "vi": "Ngày xưa, chỉ người rất giàu mới có nổi một kệ đầy sách."
+  },
+  "search": {
+    "en": [
+      "book",
+      "Gutenberg",
+      "printing press",
+      "Germany",
+      "reading",
+      "paper",
+      "letters"
+    ],
+    "vi": [
+      "sách",
+      "Gutenberg",
+      "máy in",
+      "nước Đức",
+      "đọc sách",
+      "trang giấy",
+      "con chữ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Upper half of a page from a Gutenberg Bible, about 570 years old, with black printed letters in two columns",
+      "vi": "Nửa trên một trang Kinh Thánh Gutenberg khoảng 570 năm tuổi, chữ in màu đen xếp thành hai cột"
+    },
+    "credit": "Cleveland Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://clevelandart.org/art/1968.261"
+  },
+  "guess": {
+    "question": {
+      "en": "How much could a book written by hand cost in Europe 700 years ago?",
+      "vi": "Ở châu Âu 700 năm trước, một cuốn sách chép tay có thể đắt đến mức nào?"
+    },
+    "choices": [
+      {
+        "en": "As much as a loaf of bread",
+        "vi": "Bằng giá một ổ bánh mì"
+      },
+      {
+        "en": "As much as a house",
+        "vi": "Bằng giá một ngôi nhà"
+      },
+      {
+        "en": "As much as a pair of socks",
+        "vi": "Bằng giá một đôi tất"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Someone had to write every page by hand. That took months or even years.",
+      "vi": "Phải có người chép tay từng trang một. Việc đó mất nhiều tháng, thậm chí nhiều năm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, people in Europe wrote books by hand, letter by letter. One book could take years! A historian says that a book could cost as much as a house.\n\nThen, about 570 years ago, Johannes Gutenberg in Germany built a machine. It pressed inky metal letters onto paper. When a page was set, it could print the same page again and again.\n\nNow books became cheaper. More people could buy them, and more people learned to read.",
+      "explorer": "Gutenberg was a goldsmith, so he knew how to work with metal. He cast small letters that could be put together to make words, taken apart, and used again. For the machine he had a good model: a press with a big screw. Farmers squeezed grapes with presses like that.\n\nAround 1455 his most famous work was finished, a large Bible of nearly 1,300 pages. He made about 180 copies. A writer working by hand would have needed almost three years for just one.\n\nPrinters soon set up shops in many cities. By 1500, less than fifty years later, Europe had more than ten million printed books, perhaps even twenty million.\n\nGutenberg himself did not get rich. He had borrowed a lot of money for his workshop. When he could not pay it back, the lender took him to court and got the equipment.",
+      "adult": "Printing itself was not new. In China people had carved whole pages into wood and printed from them for centuries, and in Korea there were books made with metal letters before Gutenberg was born. What he brought together was a complete system: letters that could be cast quickly and exactly alike, an oily ink that sticks to metal, and a strong press.\n\nAt first it was hard to sell the books. Few people could read Latin, and nobody needs ten copies of the same Bible. The business took off in Venice, a port with ships to everywhere. A printer there could give each captain a few copies to sell abroad.\n\nNews began to travel, too. Printers sold leaflets of a few pages, and other printers copied them in the next town. Those who could not read listened when someone read aloud at the inn.\n\nNot everybody was happy about it. Rulers and churches worried, because an idea that has been printed a thousand times is hard to stop. When Martin Luther criticized the Church in 1517, his words were in print in distant cities within weeks. In just a few years printers sold hundreds of thousands of his writings.",
+      "deep_dive": "How can we measure such a change? One way is to count. Around 30,000 different editions from before 1501 are known today, and experts estimate that at least 20,000 more have vanished completely. For the total number of copies one finds figures from ten to over twenty million, because nobody wrote down the print runs. By 1600 it was probably 150 to 200 million.\n\nPrices fell sharply. The historian Ada Palmer compares a hand-copied book of the 1300s with the price of a house. By the 1490s a printed work by the Roman author Cicero cost about a month's pay of a schoolteacher. That is still expensive, but no longer unthinkable.\n\nThere was another effect that is easy to miss. Every copy of an edition was almost the same. Two scholars in different countries could now talk about the same line on the same page, compare maps and tables, and point out mistakes. Many historians see this as one of the things that helped modern science along. Spelling became more uniform, and more and more books appeared in the languages people actually spoke, instead of in Latin.\n\nBut was it the machine that changed the world? Here it is worth being careful. In China and Korea printing was much older, but it developed along other lines. Paper, trade, schools and arguments about religion all played a part in Europe. The press did not start the Renaissance, which was already under way, but it spread its books much faster.\n\nAnd printing spread nonsense just as well as knowledge. Rumors and insults sold as easily as the truth. Readers had to learn to ask: who wrote this, and how do they know?"
+    },
+    "vi": {
+      "kids": "Ngày xưa, người châu Âu chép sách bằng tay, từng chữ một. Một cuốn sách có thể mất nhiều năm! Một nhà sử học nói rằng có cuốn đắt bằng cả ngôi nhà.\n\nRồi khoảng 570 năm trước, ông Johannes Gutenberg ở Đức làm ra một cỗ máy. Máy ép những chữ kim loại đã bôi mực lên giấy. Xếp chữ xong một trang là có thể in trang ấy hết lần này đến lần khác.\n\nThế là sách rẻ hơn. Nhiều người mua được sách hơn, và nhiều người học đọc hơn.",
+      "explorer": "Gutenberg vốn là thợ kim hoàn nên rất rành về kim loại. Ông đúc những con chữ nhỏ có thể ghép thành từ, tháo ra rồi dùng lại. Còn cỗ máy thì ông có sẵn một mẫu hay để học theo: máy ép có trục vít lớn. Nông dân vẫn dùng loại máy như thế để ép nho.\n\nKhoảng năm 1455, tác phẩm nổi tiếng nhất của ông hoàn thành: một cuốn Kinh Thánh khổ lớn dày gần 1.300 trang. Ông in chừng 180 bản. Nếu chép tay, một người phải mất gần ba năm mới xong một bản.\n\nChẳng bao lâu, thợ in mở xưởng ở nhiều thành phố. Đến năm 1500, chưa đầy năm mươi năm sau, châu Âu đã có hơn mười triệu cuốn sách in, có thể tới hai mươi triệu.\n\nRiêng Gutenberg thì không giàu lên. Ông đã vay rất nhiều tiền để mở xưởng. Khi ông không trả được nợ, người cho vay kiện ra tòa và lấy luôn các thiết bị.",
+      "adult": "Bản thân việc in ấn không phải là mới. Ở Trung Quốc, từ nhiều thế kỷ trước người ta đã khắc cả trang sách lên gỗ rồi in. Còn ở Triều Tiên đã có sách in bằng chữ kim loại từ trước khi Gutenberg ra đời. Điều ông làm được là ghép tất cả thành một hệ thống trọn vẹn: những con chữ đúc nhanh và giống hệt nhau, loại mực dầu bám được vào kim loại, và một chiếc máy ép khỏe.\n\nLúc đầu, sách rất khó bán. Ít người đọc được tiếng Latinh, và chẳng ai cần mười bản của cùng một cuốn Kinh Thánh. Nghề in chỉ thật sự phát đạt ở Venice, thành phố cảng có tàu đi khắp nơi. Thợ in ở đó có thể gửi mỗi thuyền trưởng vài bản để bán ở nước ngoài.\n\nTin tức cũng bắt đầu lan xa. Thợ in bán những tập giấy mỏng vài trang, rồi thợ in ở thành phố kế tiếp lại in theo. Ai không biết chữ thì ngồi nghe người khác đọc to trong quán trọ.\n\nKhông phải ai cũng vui vì chuyện đó. Vua chúa và nhà thờ lo lắng, vì một ý tưởng đã in ra cả nghìn bản thì khó mà ngăn lại. Khi Martin Luther phê phán Giáo hội vào năm 1517, chỉ vài tuần sau lời của ông đã được in ở những thành phố xa xôi. Trong vòng vài năm, các thợ in đã bán ra hàng trăm nghìn bản những bài viết của ông.",
+      "deep_dive": "Làm sao đo được một thay đổi như thế? Một cách là đếm. Ngày nay người ta biết khoảng 30.000 ấn bản khác nhau in trước năm 1501, và các chuyên gia ước tính ít nhất 20.000 ấn bản nữa đã biến mất hoàn toàn. Còn tổng số bản in thì có nơi ghi mười triệu, có nơi ghi hơn hai mươi triệu, vì chẳng ai ghi lại mỗi lần in bao nhiêu. Đến năm 1600, con số có lẽ là 150 đến 200 triệu.\n\nGiá sách giảm mạnh. Nhà sử học Ada Palmer so sánh một cuốn sách chép tay của thế kỷ 14 với giá một ngôi nhà. Đến thập niên 1490, bản in một tác phẩm của tác giả La Mã Cicero có giá chừng một tháng lương của thầy giáo. Vẫn còn đắt, nhưng không còn là chuyện viển vông nữa.\n\nCòn một tác động khác rất dễ bị bỏ qua. Mọi bản của cùng một lần in gần như giống hệt nhau. Hai học giả ở hai nước khác nhau giờ có thể bàn về cùng một dòng trên cùng một trang, so sánh bản đồ và bảng số, rồi chỉ ra lỗi sai. Nhiều nhà sử học coi đây là một trong những điều giúp khoa học hiện đại tiến lên. Cách viết chính tả thống nhất hơn, và ngày càng nhiều sách được in bằng thứ tiếng người ta nói hằng ngày thay vì tiếng Latinh.\n\nNhưng có phải chính cỗ máy đã thay đổi thế giới? Ở đây ta nên thận trọng. Ở Trung Quốc và Triều Tiên, nghề in có sớm hơn nhiều nhưng phát triển theo cách khác. Ở châu Âu, giấy, buôn bán, trường học và những cuộc tranh luận về tôn giáo đều góp phần. Máy in không khởi đầu thời Phục hưng, vốn đã bắt đầu từ trước, nhưng giúp sách vở của thời ấy lan đi nhanh hơn nhiều.\n\nVà nghề in lan truyền chuyện nhảm nhí cũng giỏi như lan truyền kiến thức. Tin đồn và lời thóa mạ bán chạy chẳng kém gì sự thật. Người đọc phải học cách tự hỏi: ai viết điều này, và làm sao họ biết?"
+    }
+  },
+  "didYouKnow": {
+    "en": "A writer needed almost three years to copy one Bible by hand. Gutenberg's workshop printed about 180 of them in two or three years.",
+    "vi": "Một người chép tay mất gần ba năm mới xong một cuốn Kinh Thánh. Xưởng của Gutenberg in được khoảng 180 cuốn trong hai, ba năm."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "printing press",
+        "vi": "máy in"
+      },
+      "meaning": {
+        "en": "A machine that presses inky letters onto paper.",
+        "vi": "Cỗ máy ép chữ có mực lên giấy."
+      }
+    },
+    {
+      "term": {
+        "en": "copy",
+        "vi": "bản"
+      },
+      "meaning": {
+        "en": "One of many books that all have the same text.",
+        "vi": "Một cuốn trong số nhiều cuốn có nội dung giống hệt nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "ink",
+        "vi": "mực"
+      },
+      "meaning": {
+        "en": "A colored liquid for writing and printing.",
+        "vi": "Chất lỏng có màu dùng để viết và in."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did Gutenberg's machine press onto the paper?",
+        "vi": "Máy của Gutenberg ép thứ gì lên giấy?"
+      },
+      "choices": [
+        {
+          "en": "Dried flowers and leaves",
+          "vi": "Hoa và lá đã phơi khô"
+        },
+        {
+          "en": "Warm candle wax",
+          "vi": "Sáp nến còn ấm"
+        },
+        {
+          "en": "Metal letters with ink",
+          "vi": "Chữ kim loại có mực"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The metal letters could be set into new words and used again and again.",
+        "vi": "Các con chữ kim loại có thể xếp thành từ mới và dùng đi dùng lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What happened to books after that?",
+        "vi": "Sau đó, chuyện gì xảy ra với sách?"
+      },
+      "choices": [
+        {
+          "en": "They became cheaper",
+          "vi": "Sách rẻ hơn trước"
+        },
+        {
+          "en": "They became forbidden",
+          "vi": "Sách bị cấm hoàn toàn"
+        },
+        {
+          "en": "They became much heavier",
+          "vi": "Sách nặng hơn nhiều"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "One page could be printed many times, so each book cost less.",
+        "vi": "Một trang có thể in rất nhiều lần, nên mỗi cuốn sách tốn ít tiền hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-movable-type-worked",
+    "how-paper-was-invented",
+    "how-writing-began",
+    "how-papyrus-was-made"
+  ],
+  "sources": [
+    {
+      "title": "Library of Congress: The Gutenberg Bible, a resource guide",
+      "url": "https://guides.loc.gov/gutenberg"
+    },
+    {
+      "title": "Library of Congress blog: The Library and The Good Book",
+      "url": "https://blogs.loc.gov/loc/2007/04/the-library-and-the-good-book/"
+    },
+    {
+      "title": "Cornell University Library: Gutenberg Bible",
+      "url": "https://exhibits.library.cornell.edu/Paper-exhibit/feature/gutenberg-bible"
+    },
+    {
+      "title": "History.com: 7 ways the printing press changed the world (with historian Ada Palmer)",
+      "url": "https://www.history.com/articles/printing-press-renaissance"
+    },
+    {
+      "title": "History.com: Printing press",
+      "url": "https://www.history.com/articles/printing-press"
+    },
+    {
+      "title": "Wikipedia: Printing press",
+      "url": "https://en.wikipedia.org/wiki/Printing_press"
+    },
+    {
+      "title": "Utrecht University: a researcher on the prices of handwritten books",
+      "url": "https://esh.sites.uu.nl/?p=831"
+    },
+    {
+      "title": "Wikipedia: Incunable",
+      "url": "https://en.wikipedia.org/wiki/Incunable"
+    }
+  ]
+}

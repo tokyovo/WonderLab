@@ -7,23 +7,27 @@ import { TOPICS, parseDiscovery, type Category } from "@wonderlab/shared";
 import { beforeEach, describe, expect, it } from "vitest";
 import { cloudDiscoveries } from "../src/cloud-discoveries.ts";
 import { d1Store } from "../src/d1-store.ts";
-import { pictureKey } from "../src/discoveries.ts";
+import { coverKey, pictureKey } from "../src/discoveries.ts";
 import { handleRequest } from "../src/handler.ts";
-import { discoverySql, inTurns, readDiscovery, type SeedItem } from "./discovery-rows.ts";
+import { bestFit, makeCovers } from "./covers.ts";
+import { discoveryList, discoverySql, inTurns, readDiscovery, uploads, type SeedItem } from "./discovery-rows.ts";
 
 const both = (en: string) => ({ en, vi: `${en} (vi)` });
 const question = (correct: number) => ({ question: both("Why?"), choices: [both("a"), both("b"), both("c")], correct, why: both("Because.") });
 const levels = { kids: "k", explorer: "e", adult: "a", deep_dive: "d" };
-const file = (slug: string, category: Category, title = slug) =>
+const PHOTO = { kind: "photo", alt: both("alt"), credit: "NASA", license: "Public domain", sourceUrl: "https://example.org/photo" };
+const DRAWING = { kind: "drawing", alt: both("alt") };
+const file = (slug: string, category: Category, title = slug, picture: object = DRAWING) =>
   Buffer.from(
     JSON.stringify({
       slug, category, color: "ocean", icon: "🐟", title: both(title), hook: both("It's a hook"),
-      picture: { kind: "drawing", alt: both("alt") }, guess: question(0), body: { en: levels, vi: levels }, didYouKnow: both("yes"),
+      picture, guess: question(0), body: { en: levels, vi: levels }, didYouKnow: both("yes"),
       words: [{ term: both("t"), meaning: both("m") }, { term: both("u"), meaning: both("n") }], quiz: [question(1), question(2)],
       related: ["one", "two"], sources: [1, 2, 3].map((n) => ({ title: "s", url: `https://example.org/${n}` })),
     }),
   );
 const JPEG = Buffer.from([0xff, 0xd8, 1, 2, 3]);
+const COVER = Buffer.from([0xff, 0xd8, 9]);
 const PNG = Buffer.from([0x89, 0x50, 1, 2, 3]);
 
 let db: DatabaseSync;
@@ -39,26 +43,30 @@ function d1(): D1Database {
   return { prepare } as unknown as D1Database;
 }
 
-let pictures: Map<string, Uint8Array>;
-const bucket = () => ({ get: async (key: string) => (pictures.has(key) ? { body: pictures.get(key) } : null) }) as unknown as R2Bucket;
+let files: Map<string, Uint8Array>;
+const bucket = () => ({ get: async (key: string) => (files.has(key) ? { body: files.get(key) } : null) }) as unknown as R2Bucket;
 
 function seed(items: readonly SeedItem[]) {
   db.exec(discoverySql(items));
-  for (const { item, version } of items) pictures.set(pictureKey(item.slug, version), JPEG);
+  const made = uploads(items, () => "picture", () => "cover");
+  for (const { key, file } of [...made.pictures, ...made.covers]) files.set(key, file === "cover" ? COVER : JPEG);
+  const list = discoveryList(items);
+  files.set(list.key, Buffer.from(list.json));
 }
 
 const get = (path: string, headers: Record<string, string> = {}) =>
   handleRequest(new Request(`http://wonderlab.test${path}`, { headers }), d1Store(d1()), cloudDiscoveries(d1(), bucket()));
 
 const fish = readDiscovery("fish-rain", file("fish-rain", "nature"), JPEG);
-const moon = readDiscovery("moon-made", file("moon-made", "space"), JPEG);
+// A photo, and the other is a drawing.
+const moon = readDiscovery("moon-made", file("moon-made", "space", "moon-made", PHOTO), JPEG);
 
 beforeEach(() => {
   db = new DatabaseSync(":memory:");
   const dir = new URL("../migrations/", import.meta.url);
   for (const name of readdirSync(dir).sort()) db.exec(readFileSync(new URL(name, dir), "utf8"));
   asked = [];
-  pictures = new Map();
+  files = new Map();
   seed([fish, moon]);
 });
 
@@ -81,6 +89,23 @@ describe("reading a Discovery from its files", () => {
   });
 });
 
+describe("covers", () => {
+  it("are made for photos and never for a drawing", () => {
+    const { pictures: whole, covers } = uploads([fish, moon], (slug) => `from/${slug}.jpg`, (slug) => `made/${slug}.jpg`);
+    expect(whole.map(({ key }) => key)).toEqual([pictureKey("fish-rain", fish.version), pictureKey("moon-made", moon.version)]);
+    expect(covers).toEqual([{ key: coverKey("moon-made", moon.version), file: "made/moon-made.jpg" }]);
+  });
+
+  it("take the best quality that fits, or else the smallest", () => {
+    expect(bestFit([30, 20, 12, 5], 12)).toBe(2);
+    expect(bestFit([30, 20, 19], 12)).toBe(2);
+  });
+
+  it("stop the seed with a clear message when the tool is missing", async () => {
+    await expect(makeCovers([{ photo: "a.jpg", cover: "b.jpg" }], "no-such-ffmpeg")).rejects.toThrow("need no-such-ffmpeg, and it is not on this computer");
+  });
+});
+
 describe("discoverySql", () => {
   it("refuses an item D1 could not take", () => {
     expect(() => discoverySql([readDiscovery("long", file("long", "nature", "x".repeat(60_000)), JPEG)])).toThrow("long is too long");
@@ -88,14 +113,15 @@ describe("discoverySql", () => {
 });
 
 describe("GET /api/discoveries", () => {
-  it("lists every card with its version, and reads no texts", async () => {
+  it("lists every card with its version, and costs the database one row", async () => {
     const response = await get("/api/discoveries");
-    const body = (await response.json()) as { discoveries: { version: string; card: { slug: string; hook: { en: string } } }[] };
+    const body = (await response.json()) as { discoveries: { version: string; card: { slug: string; hook: { en: string }; cover: boolean } }[] };
     expect(body.discoveries.map(({ card, version }) => [card.slug, version])).toEqual([["fish-rain", fish.version], ["moon-made", moon.version]]);
     expect(body.discoveries[0]?.card.hook.en).toBe("It's a hook");
     expect(JSON.stringify(body)).not.toContain("body");
-    expect(asked).toHaveLength(2);
-    expect(asked.join()).not.toContain("item_json");
+    expect(body.discoveries.map(({ card }) => card.cover)).toEqual([false, true]);
+    expect(response.headers.get("content-type")).toBe("application/json; charset=utf-8");
+    expect(asked).toEqual(["SELECT tag FROM discovery_list"]);
   });
 
   it("answers 304 until something in the list changes", async () => {
@@ -110,6 +136,20 @@ describe("GET /api/discoveries", () => {
     expect(asked.slice(-3)).toEqual(Array(3).fill("SELECT tag FROM discovery_list"));
     seed([readDiscovery("fish-rain", file("fish-rain", "nature", "New"), JPEG), moon]);
     expect((await get("/api/discoveries", { "if-none-match": tag })).status).toBe(200);
+  });
+
+  it("is an error when the list's file is missing, so a phone keeps the list it has", async () => {
+    files.delete(discoveryList([fish, moon]).key);
+    expect((await get("/api/discoveries")).status).toBe(500);
+  });
+
+  it("has a new tag when only a card changes, so phones hear of a new field", () => {
+    const tag = () => (db.prepare("SELECT tag FROM discovery_list").get() as { tag: string }).tag;
+    const before = tag();
+    seed([fish, moon]);
+    expect(tag()).toBe(before);
+    seed([fish, { ...moon, item: { ...moon.item, picture: { kind: "drawing", alt: both("alt") } } }]);
+    expect(tag()).not.toBe(before);
   });
 
   it("is an empty list without a tag before the first seed", async () => {
@@ -150,6 +190,36 @@ describe("GET /api/discoveries/:slug/picture", () => {
     const response = await get("/api/discoveries/moon-made/picture");
     expect(response.status).toBe(200);
     expect(response.headers.get("cache-control")).toBe("no-cache");
+  });
+});
+
+describe("GET /api/discoveries/:slug/cover", () => {
+  const cover = (slug: string, query: string, method = "GET") =>
+    handleRequest(new Request(`http://wonderlab.test/api/discoveries/${slug}/cover${query}`, { method }), d1Store(d1()), cloudDiscoveries(d1(), bucket()));
+
+  it("can be kept forever under its version, without asking the database", async () => {
+    const response = await cover("moon-made", `?v=${moon.version}`);
+    expect(response.status).toBe(200);
+    expect(response.headers.get("content-type")).toBe("image/jpeg");
+    expect(response.headers.get("x-content-type-options")).toBe("nosniff");
+    expect(response.headers.get("cache-control")).toBe("public, max-age=31536000, immutable");
+    expect(response.headers.get("access-control-allow-origin")).toBe("*");
+    expect(Buffer.from(await response.arrayBuffer())).toEqual(COVER);
+    expect(asked).toEqual([]);
+  });
+
+  it("is 404 for a drawing, which would give the guess away", async () => {
+    expect((await get(`/api/discoveries/fish-rain/picture?v=${fish.version}`)).status).toBe(200);
+    expect((await cover("fish-rain", `?v=${fish.version}`)).status).toBe(404);
+  });
+
+  it("is 404 without a version or for anything unknown", async () => {
+    for (const query of ["", "?v=", "?v=0000000000000000", "?v=../secret", `?v=${moon.version}-cover`]) expect((await cover("moon-made", query)).status).toBe(404);
+    expect((await cover("nothing-here", `?v=${moon.version}`)).status).toBe(404);
+  });
+
+  it("is only for GET", async () => {
+    for (const method of ["HEAD", "POST", "PUT", "DELETE"]) expect((await cover("moon-made", `?v=${moon.version}`, method)).status).toBe(405);
   });
 });
 

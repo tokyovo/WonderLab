@@ -1,0 +1,205 @@
+{
+  "slug": "how-asthma-tightens-airways",
+  "category": "human_body",
+  "color": "sky",
+  "icon": "🫁",
+  "title": {
+    "en": "How asthma tightens airways",
+    "vi": "Hen suyễn làm hẹp ống thở ra sao?"
+  },
+  "hook": {
+    "en": "Tiny muscles wrap around the tubes in your lungs. In asthma, they squeeze too hard.",
+    "vi": "Quanh các ống trong phổi có những cơ tí hon. Khi bị hen, chúng siết quá chặt."
+  },
+  "search": {
+    "en": [
+      "breathing",
+      "lungs",
+      "cough",
+      "wheezing",
+      "inhaler",
+      "out of breath"
+    ],
+    "vi": [
+      "khó thở",
+      "phổi",
+      "ho",
+      "khò khè",
+      "ống hít",
+      "hít thở"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of two airways cut across. The left one is wide open. In the right one the muscle ring is thick, the wall is swollen and there is slime inside",
+      "vi": "Hình vẽ hai ống thở cắt ngang. Ống bên trái mở rộng. Ở ống bên phải, vòng cơ dày, thành ống sưng và bên trong có chất nhầy"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Which animal can get asthma, too?",
+      "vi": "Con vật nào cũng có thể bị hen?"
+    },
+    "choices": [
+      {
+        "en": "A goldfish in a round bowl",
+        "vi": "Cá vàng trong bể tròn"
+      },
+      {
+        "en": "A jellyfish in the sea",
+        "vi": "Con sứa dưới biển"
+      },
+      {
+        "en": "A horse in a dusty stable",
+        "vi": "Con ngựa trong chuồng bụi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Dust from hay can make horses cough and wheeze, much like people with asthma.",
+      "vi": "Bụi từ cỏ khô có thể làm ngựa ho và thở khò khè, khá giống người bị hen."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Breathe in. Breathe out. The air flows through little tubes in your lungs.\n\nAround these tubes are tiny muscles. In people with asthma, the tubes are easily annoyed. Maybe by dust, smoke, cold air or a cat. Then the muscles squeeze. The tubes get narrow, and the air whistles as it comes out.\n\nMany children have asthma. They can run, swim and play like the others. Many use an inhaler. It brings medicine right into the lungs.\n\nIs somebody finding it hard to breathe? Get a grown-up right away!",
+      "explorer": "The airways in your lungs branch like a tree, getting thinner and thinner. In asthma, the thin ones are the problem. Their lining is often a little inflamed, even on good days. That makes them touchy.\n\nThen comes a trigger. Typical ones are a cold, dust, smoke, pollen, animal hair or exercise. Now three things happen. The muscles around the tubes tighten. The lining swells. And slime collects inside. The way through becomes narrow.\n\nBreathing out is especially hard. That is why you can often hear a whistling sound called wheezing. Coughing and a tight feeling in the chest are common, too, often at night.\n\nAsthma is not catching, and nobody is to blame for it. Doctors cannot make it go away for good, but with the right medicine most people live an active life.\n\nIf you have asthma, tell your friends and teachers where your inhaler is. And if you cannot get your breath, tell an adult at once.",
+      "adult": "Asthma is the most common long-lasting disease in children. The World Health Organization estimates that 363 million people had it in 2023. In Nha Trang, researchers followed children from birth. At the age of six, about 5 in 100 had asthma.\n\nNobody knows the exact cause. Genes play a part, and so do things in the environment, such as cigarette smoke. So one of the best things adults can do is not to smoke near children.\n\nIf a child often coughs at night, wheezes or gets out of breath when playing, have it checked by a doctor. A simple breathing test may help. Children with asthma should have a written plan that says what helps on normal days, what to do if it gets worse and when to get help. Grandparents and teachers need a copy. Which medicine is suitable, and how to use the inhaler properly, is explained by the doctor, nurse or pharmacist.\n\nAn asthma attack is an emergency if the medicine in the plan does not help, if there is no inhaler at hand, or if things get worse. Then call an ambulance.\n\nDoes asthma mean no sport? Not at all. The goal of treatment is that the child can join in. In a study of 500 top Chinese athletes in summer sports, the airways of more than a quarter narrowed after exercise, and those of about half the swimmers. That can happen without asthma, too. Yet they were top athletes.",
+      "deep_dive": "For a long time, asthma was mainly seen as an inflammation: the lining of the airways is irritated, and as a result the muscles tighten. A study in the journal Science in 2024 turned the view around and asked what the tightening itself does.\n\nThe lining of the airways is a single, tightly packed layer of cells. When the muscles squeeze the tube, there is suddenly too little room. The researchers looked at mice and at pieces of human lung tissue. In both, the squeezed layer pushed out cells, as if a crowded bus were losing passengers through the windows. So many cells were lost that holes appeared in the protective layer. Inflammation and slime followed. This might be a vicious circle: tightening damages the lining, and a damaged lining is more easily irritated.\n\nA medicine that relaxes the muscles did not prevent this damage in the experiment, although it did open the airways. When the team blocked the signal for pushing out cells, the lining stayed whole. That is not a treatment for people yet. And it is certainly no reason to leave out an inhaler, because in an attack, open airways are what counts.\n\nAsthma is not a purely human problem, either. Horses can get something very similar. In the stable, they breathe in dust from hay, with mold and bits of plants in it. According to a review from 2024, the severe form affects up to 20 percent of horses older than seven years. They cough, wheeze and get tired quickly. Less dust in the air is an important part of the help they get.\n\nThe greatest problem with asthma in the world is perhaps not a mystery of research at all. Good medicines have existed for a long time. But according to the World Health Organization, inhalers with steroids, which calm the inflammation, were available in 2023 in the public health centers of less than half of the poorer countries."
+    },
+    "vi": {
+      "kids": "Hít vào. Thở ra. Không khí chảy qua những cái ống nhỏ trong phổi bạn.\n\nQuanh các ống ấy có những cơ tí hon. Ở người bị hen, các ống rất dễ bị kích thích. Có thể vì bụi, khói, không khí lạnh hoặc một con mèo. Thế là cơ siết lại. Ống hẹp đi và không khí thở ra kêu khò khè.\n\nNhiều bạn nhỏ bị hen. Các bạn vẫn chạy, bơi và chơi như những bạn khác. Nhiều bạn dùng ống hít. Nó đưa thuốc vào thẳng trong phổi.\n\nCó ai đó thấy khó thở? Hãy gọi người lớn ngay!",
+      "explorer": "Các ống thở trong phổi chia nhánh như một cái cây, càng lúc càng nhỏ. Khi bị hen, chính những ống nhỏ gây ra vấn đề. Lớp lót của chúng thường hơi viêm, kể cả vào những ngày khỏe. Vì thế chúng rất nhạy.\n\nRồi có thứ gì đó kích thích. Hay gặp là cảm lạnh, bụi, khói, phấn hoa, lông thú hoặc vận động. Lúc này có ba chuyện xảy ra. Cơ quanh ống siết lại. Lớp lót sưng lên. Và chất nhầy đọng bên trong. Lối đi trở nên chật hẹp.\n\nThở ra là khó nhất. Vì vậy ta thường nghe tiếng rít, gọi là thở khò khè. Ho và cảm giác tức ngực cũng hay gặp, thường là vào ban đêm.\n\nHen không lây, và cũng chẳng phải lỗi của ai. Bác sĩ không thể chữa khỏi hẳn, nhưng với thuốc phù hợp, phần lớn người bệnh vẫn sống năng động.\n\nNếu bạn bị hen, hãy cho bạn bè và thầy cô biết ống hít để ở đâu. Và nếu thấy không thở nổi, hãy nói ngay với người lớn.",
+      "adult": "Hen là bệnh kéo dài phổ biến nhất ở trẻ em. Tổ chức Y tế Thế giới ước tính có 363 triệu người mắc bệnh vào năm 2023. Ở Nha Trang, các nhà nghiên cứu theo dõi một nhóm trẻ từ lúc mới sinh. Khi lên sáu, khoảng 5 trong 100 em bị hen.\n\nChưa ai biết nguyên nhân chính xác. Gen góp một phần, và những thứ trong môi trường như khói thuốc lá cũng vậy. Vì thế, một trong những điều tốt nhất người lớn có thể làm là không hút thuốc gần trẻ.\n\nNếu trẻ hay ho về đêm, thở khò khè hoặc hụt hơi khi chơi, hãy đưa đi khám. Một phép đo hơi thở đơn giản có thể giúp ích. Trẻ bị hen nên có một bản kế hoạch viết sẵn: ngày thường cần làm gì, khi nặng hơn thì làm gì, và lúc nào phải gọi giúp đỡ. Ông bà và thầy cô cũng cần có một bản. Thuốc nào phù hợp và dùng ống hít sao cho đúng thì bác sĩ, điều dưỡng hoặc dược sĩ sẽ hướng dẫn.\n\nCơn hen là trường hợp cấp cứu nếu thuốc trong kế hoạch không có tác dụng, nếu không có sẵn ống hít, hoặc nếu tình hình xấu đi. Khi đó hãy gọi cấp cứu.\n\nBị hen thì phải bỏ thể thao? Không hề. Mục tiêu của việc điều trị là để trẻ được tham gia. Trong một nghiên cứu với 500 vận động viên hàng đầu Trung Quốc ở các môn mùa hè, hơn một phần tư bị hẹp ống thở sau khi vận động, riêng môn bơi là khoảng một nửa. Điều đó cũng có thể xảy ra ở người không bị hen. Vậy mà họ vẫn là vận động viên hàng đầu.",
+      "deep_dive": "Suốt một thời gian dài, hen chủ yếu được xem là một chứng viêm: lớp lót ống thở bị kích thích, và vì thế cơ siết lại. Năm 2024, một nghiên cứu trên tạp chí Science lật ngược góc nhìn và hỏi: chính việc siết lại gây ra điều gì?\n\nLớp lót ống thở là một lớp tế bào xếp sát nhau. Khi cơ siết ống, bỗng nhiên không còn đủ chỗ. Các nhà nghiên cứu quan sát chuột và những mẩu mô phổi người. Ở cả hai, lớp tế bào bị ép đã đẩy bớt tế bào ra ngoài, như thể một chiếc xe buýt chật cứng làm rơi hành khách qua cửa sổ. Tế bào mất nhiều đến mức lớp bảo vệ bị thủng. Sau đó là viêm và chất nhầy. Đây có thể là một vòng luẩn quẩn: siết lại làm hỏng lớp lót, mà lớp lót hỏng thì càng dễ bị kích thích.\n\nTrong thí nghiệm, một loại thuốc làm giãn cơ không ngăn được hư hại này, dù nó có mở ống thở ra. Khi nhóm chặn tín hiệu đẩy tế bào, lớp lót vẫn nguyên vẹn. Đó chưa phải là cách chữa cho người. Và chắc chắn đó không phải lý do để bỏ ống hít, vì trong cơn hen, điều quan trọng là ống thở phải mở.\n\nHen cũng không phải chuyện của riêng con người. Ngựa có thể mắc một bệnh rất giống. Trong chuồng, chúng hít bụi cỏ khô lẫn nấm mốc và vụn cây. Theo một bài tổng quan năm 2024, thể nặng gặp ở tới 20 phần trăm ngựa trên bảy tuổi. Chúng ho, khò khè và mau mệt. Giảm bụi trong không khí là một phần quan trọng trong việc giúp chúng.\n\nCó lẽ vấn đề lớn nhất của bệnh hen trên thế giới lại không phải là một bí ẩn khoa học. Thuốc tốt đã có từ lâu. Nhưng theo Tổ chức Y tế Thế giới, năm 2023, ống hít chứa steroid, loại thuốc làm dịu viêm, chỉ có ở các cơ sở y tế công của chưa đến một nửa số nước nghèo hơn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Horses can get asthma, too, often from the dust in their hay.",
+    "vi": "Ngựa cũng có thể bị hen, thường là do bụi trong cỏ khô."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "lungs",
+        "vi": "phổi"
+      },
+      "meaning": {
+        "en": "The two parts in your chest that fill with air.",
+        "vi": "Hai bộ phận trong ngực chứa đầy không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "inhaler",
+        "vi": "ống hít"
+      },
+      "meaning": {
+        "en": "A small device for breathing in medicine.",
+        "vi": "Dụng cụ nhỏ để hít thuốc vào."
+      }
+    },
+    {
+      "term": {
+        "en": "to wheeze",
+        "vi": "thở khò khè"
+      },
+      "meaning": {
+        "en": "To make a whistling sound when you breathe.",
+        "vi": "Phát ra tiếng rít khi thở."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the tiny muscles do in asthma?",
+        "vi": "Khi bị hen, những cơ tí hon làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They fall fast asleep",
+          "vi": "Chúng ngủ say"
+        },
+        {
+          "en": "They squeeze the tubes",
+          "vi": "Chúng siết các ống lại"
+        },
+        {
+          "en": "They blow up like balloons",
+          "vi": "Chúng phồng lên như bóng bay"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "That leaves less room for the air.",
+        "vi": "Vì vậy không khí có ít chỗ hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "Somebody can hardly breathe. What do you do?",
+        "vi": "Có người gần như không thở được. Bạn làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Get a grown-up at once",
+          "vi": "Gọi người lớn ngay"
+        },
+        {
+          "en": "Wait and see until tomorrow",
+          "vi": "Chờ xem đến ngày mai"
+        },
+        {
+          "en": "Tell them a very long joke",
+          "vi": "Kể một câu chuyện cười thật dài"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Trouble breathing always needs quick help.",
+        "vi": "Khó thở thì luôn cần được giúp nhanh."
+      }
+    }
+  ],
+  "related": [
+    "how-allergies-start",
+    "how-your-voice-works",
+    "how-white-blood-cells-fight"
+  ],
+  "sources": [
+    {
+      "title": "World Health Organization: Asthma",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/asthma"
+    },
+    {
+      "title": "NHS: Asthma",
+      "url": "https://www.nhs.uk/conditions/asthma/"
+    },
+    {
+      "title": "National Heart, Lung, and Blood Institute (NIH): Asthma",
+      "url": "https://www.nhlbi.nih.gov/health/asthma"
+    },
+    {
+      "title": "MedlinePlus (NIH): Asthma in children",
+      "url": "https://medlineplus.gov/asthmainchildren.html"
+    },
+    {
+      "title": "Toizumi and others 2019: Asthma in children in Nha Trang",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6389945/"
+    },
+    {
+      "title": "Bagley and others 2024: Tight airways lose cells",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619646/"
+    },
+    {
+      "title": "Cao and others 2026: Airways of top athletes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13019778/"
+    },
+    {
+      "title": "Mańkowska and Witkowska 2024: Asthma in horses",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11273653/"
+    }
+  ]
+}

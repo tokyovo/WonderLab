@@ -11,6 +11,22 @@
     "en": "At night a few people hear a low hum. The person beside them hears nothing at all.",
     "vi": "Ban đêm, vài người nghe tiếng ù ù rất trầm. Người ngay bên cạnh chẳng nghe thấy gì."
   },
+  "search": {
+    "en": [
+      "strange noise",
+      "sound",
+      "night",
+      "humming",
+      "mystery"
+    ],
+    "vi": [
+      "tiếng động lạ",
+      "âm thanh",
+      "ban đêm",
+      "bí ẩn",
+      "mất ngủ"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
@@ -30,7 +46,7 @@
       },
       {
         "en": "Whales singing far out at sea",
-        "vi": "Cá voi hát ngoài khơi xa"
+        "vi": "Cá voi hát ngoài khơi"
       },
       {
         "en": "The hearers' own ears and brain",
@@ -40,7 +56,7 @@
     "correct": 2,
     "why": {
       "en": "They think the hearing system often makes the sound itself, like ringing in the ears but much lower. Real machines are behind some hums, so the case is not closed.",
-      "vi": "Họ nghĩ âm thanh thường do chính hệ thính giác tạo ra, giống ù tai nhưng trầm hơn nhiều. Cũng có những tiếng ù do máy móc thật, nên câu chuyện chưa khép lại."
+      "vi": "Họ nghĩ âm thanh thường do chính hệ thính giác tạo ra, giống ù tai nhưng trầm hơn nhiều. Cũng có những tiếng ù do máy móc thật, nên chưa ai dám kết luận chắc chắn."
     }
   },
   "body": {
@@ -52,7 +68,7 @@
     },
     "vi": {
       "kids": "Đêm khuya, cả nhà im ắng. Nhưng có một người không ngủ được. Có tiếng ù ù rất trầm, như tiếng xe tải nổ máy đậu ngoài cổng.\n\nNgười ấy nhìn ra cửa sổ. Chẳng có xe nào cả! Hỏi mọi người thì không ai nghe thấy gì.\n\nỞ nhiều nước đều có người kể chuyện như vậy. Người ta gọi đó là \"tiếng Hum\". Đôi khi, một cỗ máy lớn ở xa gây ra tiếng ấy. Nhưng nhiều khi chẳng tìm thấy máy nào. Khi đó, có thể âm thanh đến từ chính tai và não của người nghe!",
-      "explorer": "Hãy tưởng tượng suốt đêm em nghe tiếng động cơ chạy, trong khi cả nhà ai cũng bảo là yên tĩnh. Những người nghe thấy \"tiếng Hum\" kể đúng như vậy. Các nhà khoa học ước tính cứ 100 người thì có 2 đến 4 người nghe thấy một âm thanh kiểu này, thường là ở trong nhà. Ban đêm yên tĩnh thì dễ nhận ra nhất.\n\nCó những tiếng ù hóa ra là thật. Ở thành phố Windsor, Canada, một tiếng ồn trầm làm phiền người dân suốt nhiều năm. Năm 2020, khi một nhà máy thép bên kia sông ngừng hoạt động, tiếng ồn gần như biến mất. Còn ở Seattle, thủ phạm là một chiếc máy bơm dùng để dỡ hàng khỏi tàu.\n\nNhưng ở nhiều nơi, chẳng ai tìm ra cỗ máy nào. Vì vậy, trong một nghiên cứu công bố năm 2026, các nhà khoa học quay sang kiểm tra chính người nghe. Tai họ có siêu thính không? Phần lớn là không.\n\nNhóm nghiên cứu cho rằng trong nhiều trường hợp, hệ thính giác tự tạo ra âm thanh. Đó gọi là ù tai. Nhiều người biết ù tai là tiếng \"ong ong\", \"o o\" cao, nhưng có thể nó cũng là một tiếng ù thật trầm.",
+      "explorer": "Hãy tưởng tượng suốt đêm bạn nghe tiếng động cơ chạy, trong khi cả nhà ai cũng bảo là yên tĩnh. Những người nghe thấy \"tiếng Hum\" kể đúng như vậy. Các nhà khoa học ước tính cứ 100 người thì có 2 đến 4 người nghe thấy một âm thanh kiểu này, thường là ở trong nhà. Ban đêm yên tĩnh thì dễ nhận ra nhất.\n\nCó những tiếng ù hóa ra là thật. Ở thành phố Windsor, Canada, một tiếng ồn trầm làm phiền người dân suốt nhiều năm. Năm 2020, khi một nhà máy thép bên kia sông ngừng hoạt động, tiếng ồn gần như biến mất. Còn ở Seattle, thủ phạm là một chiếc máy bơm dùng để dỡ hàng khỏi tàu.\n\nNhưng ở nhiều nơi, chẳng ai tìm ra cỗ máy nào. Vì vậy, trong một nghiên cứu công bố năm 2026, các nhà khoa học quay sang kiểm tra chính người nghe. Tai họ có siêu thính không? Phần lớn là không.\n\nNhóm nghiên cứu cho rằng trong nhiều trường hợp, hệ thính giác tự tạo ra âm thanh. Đó gọi là ù tai. Nhiều người biết ù tai là tiếng \"ong ong\", \"o o\" cao, nhưng có thể nó cũng là một tiếng ù thật trầm.",
       "adult": "\"Tiếng Hum\" thật ra là hai bí ẩn mang chung một cái tên.\n\nLoại thứ nhất có thể giải được bằng sự kiên nhẫn và máy đo âm thanh. Suốt nhiều năm, người dân Windsor ở Canada phàn nàn về một tiếng rền trầm đục. Các nhà nghiên cứu lần theo và tìm ra một nhà máy thép trên hòn đảo bên kia sông, thuộc nước Mỹ. Khi nhà máy đóng cửa vào năm 2020, tiếng ồn gần như mất hẳn.\n\nLoại thứ hai kỳ lạ hơn. Một người nghe tiếng rì rầm như động cơ dầu đang nổ tại chỗ, thường là trong nhà và rõ nhất vào ban đêm, còn cả gia đình chẳng ai nghe thấy. Ước tính có 2 đến 4% dân số gặp chuyện này. Ở thị trấn Taos, bang New Mexico, nơi người ta từng khảo sát vào thập niên 1990, mỗi người nghe lại chỉ ra một độ trầm khác nhau.\n\nTháng 3 năm 2026, một nhóm trong đó có Markus Drexl công bố kết quả kiểm tra 28 người ở Đức. Hai người nghe âm trầm tốt hơn bình thường, nên có thể họ bắt được những âm rất nhỏ mà người khác bỏ qua. Phần lớn thì không. Nhóm cũng không thấy có âm trầm nào phát ra từ tai họ.\n\nKhả năng còn lại, theo các nhà nghiên cứu, thường là một dạng ù tai: âm thanh do hệ thính giác tự tạo ra dù bên ngoài không có gì. Với người nghe, âm thanh ấy hoàn toàn có thật, và 86% số người được kiểm tra thấy căng thẳng vì nó. Ai khó chịu vì một âm thanh như vậy có thể hỏi bác sĩ.",
       "deep_dive": "Làm sao điều tra một âm thanh mà có khi máy móc chẳng bao giờ ghi được? Một cách là liệt kê những gì có thể giải thích nó, rồi kiểm tra từng ý một.\n\nÝ thứ nhất: có nguồn âm bên ngoài. Quạt công nghiệp, máy bơm nhiệt, xe cộ, tàu thủy, thậm chí gió và sóng biển đều phát ra âm trầm, mà âm trầm thì truyền đi rất xa. Một số tiếng ù ở địa phương đã được lần ra tận cỗ máy. Thế nhưng ở Kokomo, bang Indiana, sau khi hai cỗ máy ồn ào được sửa, vẫn có người tiếp tục nghe thấy.\n\nÝ thứ hai: tai thính khác thường. Trong nghiên cứu năm 2026, 23 trong số 28 người tham gia có thể so tiếng ù của mình với một âm chuẩn, và giá trị ở giữa là 50 héc, gần với những nốt trầm nhất của đàn piano. Nhóm nghiên cứu đo xem quanh độ cao ấy họ nghe được âm nhỏ đến mức nào. Trừ vài trường hợp rõ rệt, kết quả đều bình thường.\n\nÝ thứ ba: tai hoạt động như một chiếc loa. Thật bất ngờ, khoảng một nửa số người có đôi tai tự phát ra những âm rất khẽ, là tác dụng phụ của cách tai trong khuếch đại âm thanh. Một chiếc micro tí hon có thể ghi lại được. Nhưng các âm này thường nằm trong khoảng 500 đến 6.000 héc, cao hơn tiếng ù rất nhiều, và các nhà nghiên cứu không tìm thấy âm nào ở vùng trầm.\n\nVậy là còn lại ù tai, khi hệ thần kinh tạo ra âm thanh dù không khí chẳng hề rung động. Nó sinh ra thế nào thì đến nay vẫn còn lâu mới hiểu hết. Nhóm tác giả cho rằng đây là lý do hợp lý trong nhiều trường hợp. Họ đi đến kết luận chủ yếu bằng cách loại trừ những ý khác, chứ không quan sát trực tiếp chứng ù tai ấy.\n\nNghiên cứu này cũng có giới hạn. Số người tham gia ít, lại đến từ một nhóm trên mạng xã hội dành cho người nghe thấy tiếng Hum, nên có thể không đại diện cho tất cả. Khoảng một phần năm số người nói rằng họ đã xác nhận được một nguồn âm bên ngoài.\n\nVì vậy, có lẽ sẽ không có một đáp án duy nhất. \"Tiếng Hum\" là tên gọi của một trải nghiệm, mà một trải nghiệm có thể có nhiều nguyên nhân."
     }
@@ -131,7 +147,7 @@
         },
         {
           "en": "Words they are thinking",
-          "vi": "Những lời họ đang nghĩ"
+          "vi": "Lời họ đang nghĩ"
         },
         {
           "en": "Songs they heard last week",

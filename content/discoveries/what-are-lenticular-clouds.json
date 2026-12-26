@@ -11,6 +11,24 @@
     "en": "The wind roars, yet this smooth, round cloud hangs still above the mountain.",
     "vi": "Gió thổi ù ù, vậy mà đám mây tròn nhẵn này cứ đứng yên trên núi."
   },
+  "search": {
+    "en": [
+      "lenticular cloud",
+      "UFO",
+      "mountain",
+      "sky",
+      "weather",
+      "wind"
+    ],
+    "vi": [
+      "mây thấu kính",
+      "UFO",
+      "vật thể bay",
+      "ngọn núi",
+      "bầu trời",
+      "thời tiết"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -108,8 +126,8 @@
           "vi": "Một con sóng lớn"
         },
         {
-          "en": "A deep hole in the ground",
-          "vi": "Một cái hố sâu dưới đất"
+          "en": "A deep hole",
+          "vi": "Một cái hố sâu"
         },
         {
           "en": "A rainbow with seven colors",
@@ -137,8 +155,8 @@
           "vi": "Phi công tàu lượn"
         },
         {
-          "en": "Drivers of big trucks",
-          "vi": "Người lái xe tải lớn"
+          "en": "Truck drivers",
+          "vi": "Tài xế xe tải"
         }
       ],
       "correct": 1,

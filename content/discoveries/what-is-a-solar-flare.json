@@ -11,6 +11,22 @@
     "en": "The Sun can flash like a giant camera. But what sets it off?",
     "vi": "Mặt Trời có thể lóe lên như một chiếc đèn chụp ảnh khổng lồ. Điều gì gây ra nó?"
   },
+  "search": {
+    "en": [
+      "solar flare",
+      "explosion",
+      "sunspot",
+      "Carrington",
+      "solar storm"
+    ],
+    "vi": [
+      "bùng phát Mặt Trời",
+      "vụ nổ",
+      "vết đen",
+      "Carrington",
+      "tia chớp"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -37,7 +53,7 @@
       },
       {
         "en": "A thunderstorm has started",
-        "vi": "Một cơn giông đã bắt đầu"
+        "vi": "Một cơn dông đã bắt đầu"
       }
     ],
     "correct": 1,

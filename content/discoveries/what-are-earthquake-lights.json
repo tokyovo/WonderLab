@@ -11,6 +11,22 @@
     "en": "Some people say the sky glowed just before an earthquake. Can that be true?",
     "vi": "Có người kể rằng bầu trời sáng lên ngay trước trận động đất. Có thật vậy không?"
   },
+  "search": {
+    "en": [
+      "earthquake",
+      "glowing sky",
+      "mystery",
+      "flash",
+      "electricity"
+    ],
+    "vi": [
+      "động đất",
+      "bầu trời",
+      "bí ẩn",
+      "tia sáng",
+      "dòng điện"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
@@ -29,8 +45,8 @@
         "vi": "Chưa, họ vẫn còn đang tranh luận"
       },
       {
-        "en": "Yes, it is always moonlight on clouds",
-        "vi": "Rồi, luôn là ánh trăng chiếu lên mây"
+        "en": "Yes, it is always moonlight",
+        "vi": "Rồi, đó luôn là ánh trăng"
       },
       {
         "en": "Yes, it is lava shining through the ground",
@@ -135,7 +151,7 @@
         },
         {
           "en": "A dentist in Japan",
-          "vi": "Một nha sĩ ở Nhật"
+          "vi": "Một nha sĩ ở Nhật Bản"
         }
       ],
       "correct": 2,

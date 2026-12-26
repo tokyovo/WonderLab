@@ -31,6 +31,60 @@ it("reads a Discovery and finds nothing wrong with it", () => {
   expect(parseDiscoveryCard(discoveryCard(parsed.value)).ok).toBe(true);
 });
 
+it("gives a card a cover for a photo, never for a drawing", () => {
+  const card = (change: object) => {
+    const parsed = parse(change);
+    if (!parsed.ok) throw new Error(JSON.stringify(parsed.errors));
+    return discoveryCard(parsed.value);
+  };
+  expect(card({}).cover).toBe(true);
+  expect(card({ picture: { kind: "drawing", alt: text("A test") } }).cover).toBe(false);
+});
+
+it("reads a card from before there were covers", () => {
+  const { slug, category, color, icon, title, hook } = good;
+  const old = { slug, category, color, icon, title, hook };
+  expect(parseDiscoveryCard(old)).toEqual({ ok: true, value: { ...old, cover: false } });
+  expect(parseDiscoveryCard({ ...old, cover: "yes" })).toMatchObject({ value: { cover: false } });
+});
+
+const search = { en: ["blood", "cheeks", "shy", "red face"], vi: ["máu", "má", "xấu hổ", "Việt Nam"] };
+
+it("carries search words to the card, and does without them", () => {
+  const parsed = parse({ search });
+  if (!parsed.ok) throw new Error(JSON.stringify(parsed.errors));
+  const card = discoveryCard(parsed.value);
+  expect(card.search).toEqual(search);
+  expect(parseDiscoveryCard(JSON.parse(JSON.stringify(card)))).toEqual({ ok: true, value: card });
+});
+
+it("still shows a card whose search words make no sense", () => {
+  const { slug, category, color, icon, title, hook } = good;
+  const old = { slug, category, color, icon, title, hook };
+  for (const words of [undefined, null, "blood", { en: search.en }, { en: ["one"], vi: ["một"] }]) expect(parseDiscoveryCard({ ...old, search: words })).toEqual({ ok: true, value: { ...old, cover: false } });
+});
+
+it.each([
+  ["only one language", { en: search.en }, "discovery.search.vi"],
+  ["too few", { ...search, en: ["blood", "shy", "face"] }, "discovery.search.en"],
+  ["too many", { ...search, en: ["1", "2", "3", "4", "5", "6", "7", "8", "9"] }, "discovery.search.en"],
+  ["an empty one", { ...search, vi: ["máu", "má", "xấu hổ", " "] }, "discovery.search.vi.3"],
+  ["one with a space around it", { ...search, vi: ["máu", "má", "xấu hổ", "mặt "] }, "discovery.search.vi.3"],
+  ["a long one", { ...search, en: ["blood", "cheeks", "shy", "w".repeat(31)] }, "discovery.search.en.3"],
+  ["the same one twice", { ...search, vi: ["máu", "má", "Máu", "xấu hổ"] }, "discovery.search.vi"],
+  ["nothing", null, "discovery.search"],
+])("refuses search words with %s", (_, words, path) => {
+  const parsed = parse({ search: words });
+  expect(parsed.ok ? [] : parsed.errors.map((error) => error.path)).toContain(path);
+});
+
+it("points out a search word that gives the guess away", () => {
+  const guess = { ...question(0), question: text("What was squeezed?"), choices: [{ en: "A nerve", vi: "Một dây thần kinh" }, { en: "The skin", vi: "Lớp da" }, { en: "A toenail", vi: "Móng chân" }] };
+  const parsed = parse({ guess, search: { en: ["Nerve", "skin", "numb", "nerves of steel"], vi: ["dây thần kinh", "da", "tê", "chân"] } });
+  if (!parsed.ok) throw new Error(JSON.stringify(parsed.errors));
+  expect(discoveryIssues(parsed.value).filter((issue) => issue.startsWith("search"))).toEqual(['search en "Nerve" gives the guess away', 'search vi "dây thần kinh" gives the guess away']);
+});
+
 it.each([
   ["a missing Vietnamese title", { title: { en: "Only English" } }, "discovery.title.vi"],
   ["a missing level", { body: { en: levels, vi: { ...levels, kids: "" } } }, "discovery.body.vi.kids"],
@@ -60,4 +114,17 @@ it("points out a right answer that is easy to spot by its length", () => {
   };
   expect(issues(long)).toHaveLength(2);
   expect(issues(even)).toEqual([]);
+});
+
+it("points out a replaced Vietnamese spelling and its place, but not in the search words", () => {
+  const issues = (change: object) => {
+    const parsed = parse(change);
+    if (!parsed.ok) throw new Error(JSON.stringify(parsed.errors));
+    return discoveryIssues(parsed.value);
+  };
+  const vi = { ...search, vi: ["rô-bốt", "má", "xấu hổ", "giông bão"] };
+  expect(issues({ search: vi })).toEqual([]);
+  expect(issues({ title: { en: "A robot", vi: "Một con rô-bốt" } })).toEqual(['title.vi: write "robot", not "rô-bốt"']);
+  expect(issues({ body: { en: levels, vi: { ...levels, kids: `${levels.kids} 3 tỷ` } } })).toEqual(['body.vi.kids: write "tỉ", not "tỷ"']);
+  expect(issues({ quiz: [question(1), { ...question(2), why: { en: "You.", vi: "Vì em cười." } }] })).toEqual([expect.stringContaining('quiz.1.why.vi: the reader is "bạn"')]);
 });

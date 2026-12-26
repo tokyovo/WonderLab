@@ -1,0 +1,204 @@
+{
+  "slug": "how-3d-vision-works",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "🦗",
+  "title": {
+    "en": "How 3D vision works",
+    "vi": "Vì sao bạn nhìn thấy 3D?"
+  },
+  "hook": {
+    "en": "Scientists glued tiny 3D glasses onto an insect to find out how it sees.",
+    "vi": "Các nhà khoa học dán kính 3D tí hon cho côn trùng để xem nó nhìn ra sao."
+  },
+  "search": {
+    "en": [
+      "eyes",
+      "3D glasses",
+      "praying mantis",
+      "3D movie",
+      "depth",
+      "insect"
+    ],
+    "vi": [
+      "mắt",
+      "kính 3D",
+      "bọ ngựa",
+      "phim 3D",
+      "côn trùng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a praying mantis wearing tiny glasses with one blue and one green lens, looking at a fly",
+      "vi": "Hình vẽ một con bọ ngựa đeo cặp kính tí hon, một tròng xanh lam và một tròng xanh lục, đang nhìn con ruồi"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A praying mantis with 3D glasses watched a film of a bug. What did it do?",
+      "vi": "Một con bọ ngựa đeo kính 3D xem phim về một con bọ. Nó làm gì?"
+    },
+    "choices": [
+      {
+        "en": "It tried to catch the bug",
+        "vi": "Nó vồ thử con bọ"
+      },
+      {
+        "en": "It hid behind the tiny screen",
+        "vi": "Nó trốn sau màn hình tí hon"
+      },
+      {
+        "en": "It fell asleep during the film",
+        "vi": "Nó ngủ quên giữa phim"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Through the glasses, the bug seemed to hover right in front of the mantis, so it struck.",
+      "vi": "Qua cặp kính, con bọ như đang lơ lửng ngay trước mặt bọ ngựa, thế là nó ra đòn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Hold up one finger. Close one eye, then the other. Your finger jumps from side to side!\n\nThat is because each eye sees from its own place. Your brain puts the two pictures together. Now it knows what is near and what is far. That is 3D vision.\n\nA praying mantis can do it as well. Scientists gave some of them tiny 3D glasses, stuck on with a little wax. Then they showed them a film of a bug. The mantis tried to catch it!",
+      "explorer": "Your eyes sit a few centimeters apart. So each of them sees the world from a slightly different place. For something close, the two pictures differ a lot. For something far away, they are almost the same. Your brain measures the difference and works out the distance. You do not notice any of this. The world simply looks deep.\n\nA 3D film uses the same trick. Two pictures are shown, and the glasses make sure that each eye gets only its own.\n\nCan animals do that? A team at Newcastle University in England built a cinema for praying mantises. The insects wore glasses with one blue and one green lens, held on with beeswax. On the screen, a bug seemed to hover right in front of them, and they struck at it. After the experiment, the glasses came off.\n\nOne eye is also good at judging distance. It uses size, shadows and which thing covers another. Painters use exactly these clues.",
+      "adult": "What are two eyes good for if both look in the same direction? In 1838, the British inventor Charles Wheatstone showed one answer in London. He drew the same object twice, once as the left eye sees it and once as the right eye does. With two mirrors he sent each drawing to the proper eye. Suddenly, two flat drawings turned into one solid thing. From the 1850s on, viewers of this kind, called stereoscopes, became a craze, and virtual reality headsets still work on the same idea.\n\nWe have to grow into this ability. In a study with babies, 3D vision showed up at an average age of 16 weeks, and within a few more weeks it had become remarkably exact. That is about the time when many babies begin to reach for things.\n\nNot everybody has it. According to one review, about 7 percent of adults under 60 cannot use the difference between their two eyes at all. Many of them get along well, because the brain knows plenty of other clues: parallel rails that seem to meet, haze, shadows, and nearby trees that rush past the train window while far hills hardly move.\n\nIf a child's eyes often point in different directions after the first few months, it is worth having them looked at. The brain learns to use both eyes together early in life.",
+      "deep_dive": "How does the brain know which spot in the left picture belongs to which spot in the right one? That is the hard part. Our brain compares details: edges, dots, patterns. It can do so even when there is nothing to recognize, only a muddle of random dots. As soon as the two muddles match, a shape jumps out of the page.\n\nThe praying mantis does it in another way. The researchers in Newcastle showed the insects dot patterns that were completely different for the left and the right eye. People can no longer see any depth in them. The mantis could, as long as something was moving. It does not ask whether the two pictures look alike. It only asks where something is changing, in both eyes at the same time. For an animal that catches only moving prey, that is enough. It is also very economical, since an insect has only a tiny brain. Engineers hope to give small robots a similar way of seeing.\n\nCuttlefish have been to the cinema, too. Researchers fitted them with colored glasses and showed them walking shrimp. When the pictures for the two eyes matched up properly, the animals struck sooner and moved a shorter way first. Their method, too, seems to differ from ours.\n\nPeople, mantises and cuttlefish are only very distantly related. That seeing with two eyes turned up several times shows how useful it is. It is not free, however. Eyes that both look forward leave a large part of the world behind the head unseen. Every animal has to strike a balance between judging distance and looking all around."
+    },
+    "vi": {
+      "kids": "Giơ một ngón tay lên. Nhắm mắt này rồi đổi sang mắt kia. Ngón tay nhảy qua nhảy lại kìa!\n\nĐó là vì mỗi mắt nhìn từ một chỗ riêng. Não bạn ghép hai hình lại với nhau. Thế là nó biết cái gì gần, cái gì xa. Đó là nhìn 3D.\n\nBọ ngựa cũng làm được như vậy. Các nhà khoa học đeo cho chúng cặp kính 3D tí hon, dán bằng một chút sáp. Rồi họ chiếu phim về một con bọ. Bọ ngựa vồ thử luôn!",
+      "explorer": "Hai mắt bạn nằm cách nhau vài xentimét. Vì vậy mỗi mắt nhìn thế giới từ một chỗ hơi khác nhau. Với vật ở gần, hai hình khác nhau nhiều. Với vật ở xa, chúng gần như giống hệt. Não đo sự khác nhau ấy rồi tính ra khoảng cách. Bạn chẳng hề hay biết. Bạn chỉ thấy thế giới có chiều sâu.\n\nPhim 3D cũng dùng mẹo này. Người ta chiếu hai hình, và cặp kính bảo đảm mỗi mắt chỉ nhận hình của mình.\n\nCon vật có làm được không? Một nhóm ở Đại học Newcastle, nước Anh, đã dựng rạp chiếu phim cho bọ ngựa. Chúng đeo kính có một tròng xanh lam và một tròng xanh lục, dán bằng sáp ong. Trên màn hình, một con bọ như lơ lửng ngay trước mặt, và chúng ra đòn vồ lấy. Xong thí nghiệm, kính lại được tháo ra.\n\nChỉ một mắt cũng đoán khoảng cách khá tốt. Nó dựa vào kích thước, bóng đổ và vật nào che vật nào. Họa sĩ dùng đúng những manh mối này.",
+      "adult": "Hai mắt cùng nhìn về một hướng thì có ích gì? Năm 1838, nhà phát minh người Anh Charles Wheatstone trình bày một câu trả lời ở London. Ông vẽ cùng một vật hai lần, một lần như mắt trái thấy, một lần như mắt phải thấy. Dùng hai tấm gương, ông đưa mỗi hình vẽ đến đúng con mắt của nó. Bỗng nhiên, hai hình phẳng biến thành một vật nổi khối. Từ những năm 1850, dụng cụ kiểu này, gọi là kính nhìn nổi, trở thành cơn sốt, và kính thực tế ảo ngày nay vẫn hoạt động theo ý tưởng ấy.\n\nTa phải lớn dần mới có khả năng này. Trong một nghiên cứu với trẻ sơ sinh, thị giác 3D xuất hiện trung bình lúc 16 tuần tuổi, và chỉ vài tuần sau đã chính xác đáng kinh ngạc. Đó cũng là khoảng thời gian nhiều em bé bắt đầu với tay lấy đồ vật.\n\nKhông phải ai cũng có khả năng này. Theo một bài tổng quan, khoảng 7 phần trăm người lớn dưới 60 tuổi hoàn toàn không dùng được sự khác nhau giữa hai mắt. Nhiều người vẫn sống thoải mái, vì não biết nhiều manh mối khác: đường ray song song như chụm lại, sương mờ, bóng đổ, hàng cây gần vụt qua cửa sổ tàu còn đồi xa gần như đứng yên.\n\nNếu sau vài tháng đầu đời mà hai mắt trẻ vẫn thường nhìn về hai hướng khác nhau, nên đưa trẻ đi khám. Não học cách dùng cả hai mắt cùng nhau từ rất sớm.",
+      "deep_dive": "Làm sao não biết điểm nào ở hình bên trái ứng với điểm nào ở hình bên phải? Đó mới là phần khó. Não ta so sánh các chi tiết: đường viền, chấm, hoa văn. Nó làm được ngay cả khi chẳng có gì để nhận ra, chỉ có một đám chấm ngẫu nhiên. Hễ hai đám chấm khớp nhau, một hình khối lập tức nổi lên khỏi trang giấy.\n\nBọ ngựa làm theo cách khác. Các nhà nghiên cứu ở Newcastle cho chúng xem những đám chấm hoàn toàn khác nhau ở mắt trái và mắt phải. Con người không còn thấy chiều sâu nữa. Bọ ngựa thì thấy, miễn là có thứ gì chuyển động. Nó không hỏi hai hình có giống nhau không. Nó chỉ hỏi chỗ nào đang thay đổi ở cả hai mắt cùng một lúc. Với con vật chỉ bắt mồi đang cử động, thế là đủ. Cách này cũng rất tiết kiệm, vì côn trùng chỉ có bộ não bé xíu. Các kỹ sư hy vọng trang bị cho robot nhỏ một cách nhìn tương tự.\n\nMực nang cũng từng đi xem phim. Các nhà nghiên cứu đeo cho chúng kính màu rồi chiếu hình tôm đang đi. Khi hình cho hai mắt khớp nhau đúng cách, chúng ra đòn sớm hơn và chỉ cần di chuyển quãng ngắn hơn. Cách của chúng dường như cũng khác của ta.\n\nNgười, bọ ngựa và mực nang chỉ là họ hàng rất xa. Việc nhìn bằng hai mắt xuất hiện nhiều lần cho thấy nó hữu ích đến đâu. Tuy vậy, nó cũng có cái giá. Hai mắt cùng nhìn về phía trước thì bỏ sót một phần lớn thế giới ở sau đầu. Loài nào cũng phải cân bằng giữa việc đoán khoảng cách và việc nhìn bao quát xung quanh."
+    }
+  },
+  "didYouKnow": {
+    "en": "Cuttlefish have worn 3D glasses as well. Scientists showed them pictures of shrimp to eat.",
+    "vi": "Mực nang cũng từng đeo kính 3D. Các nhà khoa học cho chúng xem hình những con tôm ngon."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "distance",
+        "vi": "khoảng cách"
+      },
+      "meaning": {
+        "en": "How far away something is.",
+        "vi": "Một vật ở xa bao nhiêu."
+      }
+    },
+    {
+      "term": {
+        "en": "praying mantis",
+        "vi": "bọ ngựa"
+      },
+      "meaning": {
+        "en": "An insect that folds its front legs and grabs other insects.",
+        "vi": "Loài côn trùng gập hai chân trước và vồ côn trùng khác."
+      }
+    },
+    {
+      "term": {
+        "en": "beeswax",
+        "vi": "sáp ong"
+      },
+      "meaning": {
+        "en": "The soft stuff that bees build their honeycombs from.",
+        "vi": "Chất mềm mà ong dùng để xây tổ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does your finger seem to jump when you change eyes?",
+        "vi": "Vì sao ngón tay như nhảy qua lại khi bạn đổi mắt?"
+      },
+      "choices": [
+        {
+          "en": "Your finger shakes a little",
+          "vi": "Vì ngón tay hơi run"
+        },
+        {
+          "en": "Each eye sees from its own place",
+          "vi": "Vì mỗi mắt nhìn từ một chỗ riêng"
+        },
+        {
+          "en": "One of your eyes is always asleep",
+          "vi": "Vì luôn có một mắt đang ngủ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The two eyes sit side by side, so each one has its own view.",
+        "vi": "Hai mắt nằm cạnh nhau nên mỗi mắt có góc nhìn riêng."
+      }
+    },
+    {
+      "question": {
+        "en": "How did the glasses stay on the mantis?",
+        "vi": "Kính bám trên con bọ ngựa bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "With two long rubber bands",
+          "vi": "Bằng hai sợi thun dài"
+        },
+        {
+          "en": "With a tiny hat",
+          "vi": "Bằng chiếc mũ tí hon"
+        },
+        {
+          "en": "With a little wax",
+          "vi": "Bằng một chút sáp"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It was beeswax, and the glasses came off again later.",
+        "vi": "Đó là sáp ong, và sau đó kính được tháo ra."
+      }
+    }
+  ],
+  "related": [
+    "how-your-eyes-see",
+    "how-optical-illusions-trick-you",
+    "what-is-your-blind-spot"
+  ],
+  "sources": [
+    {
+      "title": "Newcastle University 2018: New 3D vision in praying mantis",
+      "url": "https://www.ncl.ac.uk/press/articles/archive/2018/02/newformof3dvisiondiscoveredinprayingmantis/"
+    },
+    {
+      "title": "Nityananda and others 2016: A 3D cinema for insects",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4703989/"
+    },
+    {
+      "title": "Feord and others 2020: Cuttlefish use stereo vision",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6949036/"
+    },
+    {
+      "title": "Held and others 1980: Stereo vision in babies",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC350104/"
+    },
+    {
+      "title": "Chopin and others 2019: How many people have no stereo vision",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30776852/"
+    },
+    {
+      "title": "American Optometric Association: Infant vision",
+      "url": "https://www.aoa.org/healthy-eyes/eye-health-for-life/infant-vision"
+    },
+    {
+      "title": "Wikipedia: Stereoscope",
+      "url": "https://en.wikipedia.org/wiki/Stereoscope"
+    },
+    {
+      "title": "Wikipedia: Depth perception",
+      "url": "https://en.wikipedia.org/wiki/Depth_perception"
+    }
+  ]
+}

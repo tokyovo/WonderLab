@@ -2,101 +2,131 @@ import { CATEGORY_LABELS, TOPICS, categoryStamps, milestones, type Stamp } from 
 import { View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { MILESTONE_COPY, UI } from "./copy.ts";
+import { GoldStar, Icon } from "./icon.tsx";
+import { PictureGrid } from "./picture.tsx";
 import { fullPassport } from "./state.ts";
 import { RADIUS, SPACE } from "./theme.ts";
-import { Card, Heading, Txt } from "./ui.tsx";
+import { Card, Heading, Title, Txt } from "./ui.tsx";
+import { useGrid } from "./use-grid.ts";
 
 // Counts only grow and unearned stamps read as "ready when you are": nothing
 // here can be lost, broken, or missed.
 export function Passport() {
-  const { state, locale, theme } = useApp();
-  const { palette } = theme;
+  const { state, locale } = useApp();
   const t = UI[locale];
   const passport = fullPassport(state);
   const stamps = categoryStamps(passport, TOPICS);
-  const earnedMilestones = milestones(passport, state.savedWords.length);
   const stats = [
     { id: "explored", label: t.statExplored, value: passport.explored.length },
     { id: "climbed", label: t.statClimbed, value: passport.climbed.length },
     { id: "words", label: t.statWords, value: state.savedWords.length },
   ];
+  const stat = useGrid(92, 3);
   return (
-    <Card testID="passport-card">
-      <Heading size={22}>{t.passport}</Heading>
-      <Txt tone="muted">{t.passportIntro}</Txt>
-      <View style={{ flexDirection: "row", gap: SPACE.sm }}>
-        {stats.map((stat) => (
-          <View
-            key={stat.label}
-            testID={`passport-stat-${stat.id}`}
-            accessible
-            accessibilityLabel={`${stat.label}: ${stat.value}`}
-            style={{
-              flex: 1,
-              padding: SPACE.sm,
-              borderRadius: RADIUS.sm,
-              borderWidth: theme.highContrast ? 2 : 1,
-              borderColor: palette.line,
-              alignItems: "center",
-            }}
-          >
-            <Txt size={24} bold tone="brand">
-              {String(stat.value)}
-            </Txt>
-            <Txt size={12} tone="muted" style={{ textAlign: "center" }}>
-              {stat.label}
-            </Txt>
-          </View>
-        ))}
+    <View testID="passport-card" style={{ gap: SPACE.xl }}>
+      <View style={{ gap: SPACE.md }}>
+        <View>
+          <Heading size={22}>{t.passport}</Heading>
+          <Txt tone="muted">{t.passportIntro}</Txt>
+        </View>
+        <PictureGrid>
+          {stats.map(({ id, label, value }) => (
+            <View key={id} testID={`passport-stat-${id}`} accessible accessibilityLabel={`${label}: ${value}`} style={{ flexGrow: 1, flexBasis: stat.cell }}>
+              <Card style={{ flexGrow: 1, alignItems: "center", gap: 0, paddingHorizontal: SPACE.xs, paddingVertical: SPACE.sm }}>
+                <Title size={26} tone="accent">
+                  {String(value)}
+                </Title>
+                <Txt size={14} tone="muted" style={{ textAlign: "center" }}>
+                  {label}
+                </Txt>
+              </Card>
+            </View>
+          ))}
+        </PictureGrid>
       </View>
-
       <CuriosityMap stamps={stamps} />
+      <Stamps stamps={stamps} />
+      <Milestones earned={milestones(passport, state.savedWords.length)} />
+    </View>
+  );
+}
 
-      <Txt size={13} tone="muted" bold>
-        {t.stamps}
-      </Txt>
-      <View testID="passport-stamps" style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.sm }}>
-        {stamps.map((stamp) => {
-          const name = CATEGORY_LABELS[locale][stamp.category];
-          const status = stamp.earned ? t.stampEarned : t.stampWaiting;
-          return (
-            <View
-              key={stamp.category}
-              testID={`passport-stamp-${stamp.category}${stamp.earned ? "-earned" : ""}`}
-              accessible
-              accessibilityLabel={`${name}: ${status}, ${stamp.explored}/${stamp.total}`}
-              style={{
-                minWidth: 140,
-                flexGrow: 1,
-                minHeight: 48,
-                padding: SPACE.sm,
-                borderRadius: RADIUS.md,
-                borderWidth: 2,
-                borderStyle: stamp.earned ? "solid" : "dashed",
-                borderColor: stamp.earned ? palette.ok : palette.line,
-              }}
-            >
-              <Txt bold tone={stamp.earned ? "ok" : "muted"}>
-                {stamp.earned ? "✓ " : "○ "}
-                {name}
-              </Txt>
-              <Txt size={13} tone="muted">
-                {status} · {stamp.explored}/{stamp.total}
+function Stamps({ stamps }: { stamps: readonly Stamp[] }) {
+  const { locale, theme } = useApp();
+  const { palette } = theme;
+  const t = UI[locale];
+  const { cell } = useGrid(130, 2);
+  return (
+    <View style={{ gap: SPACE.md }}>
+      <Heading>{t.stamps}</Heading>
+      <View testID="passport-stamps">
+        <PictureGrid>
+          {stamps.map((stamp) => {
+            const name = CATEGORY_LABELS[locale][stamp.category];
+            const status = stamp.earned ? t.stampEarned : t.stampWaiting;
+            return (
+              <View
+                key={stamp.category}
+                testID={`passport-stamp-${stamp.category}${stamp.earned ? "-earned" : ""}`}
+                accessible
+                accessibilityLabel={`${name}: ${status}, ${stamp.explored}/${stamp.total}`}
+                style={{
+                  width: cell,
+                  minHeight: 48,
+                  padding: SPACE.md,
+                  borderRadius: RADIUS.md,
+                  borderWidth: 2,
+                  borderStyle: stamp.earned ? "solid" : "dashed",
+                  borderColor: stamp.earned ? palette.ok : palette.muted,
+                  backgroundColor: stamp.earned ? palette.card : "transparent",
+                }}
+              >
+                <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.xs }}>
+                  <Title size={16} tone={stamp.earned ? "ok" : "ink"} style={{ flexShrink: 1 }}>
+                    {name}
+                  </Title>
+                  {stamp.earned ? <Icon name="check" size={theme.size(20)} tone="ok" /> : null}
+                </View>
+                <Txt size={14} tone="muted">
+                  {status}
+                </Txt>
+                <Txt size={14} tone="muted">
+                  {`${stamp.explored}/${stamp.total}`}
+                </Txt>
+              </View>
+            );
+          })}
+        </PictureGrid>
+      </View>
+    </View>
+  );
+}
+
+function Milestones({ earned }: { earned: ReturnType<typeof milestones> }) {
+  const { locale, theme } = useApp();
+  const t = UI[locale];
+  return (
+    <View style={{ gap: SPACE.md }}>
+      {earned.map((milestone) => {
+        const { name, hint } = MILESTONE_COPY[locale][milestone.id];
+        return (
+          <View
+            key={milestone.id}
+            accessible
+            accessibilityLabel={`${name}: ${milestone.earned ? t.stampEarned : t.stampWaiting}. ${hint}`}
+            style={{ flexDirection: "row", alignItems: "center", gap: SPACE.md }}
+          >
+            <GoldStar won={milestone.earned} size={theme.size(28)} />
+            <View style={{ flex: 1 }}>
+              <Title size={16}>{name}</Title>
+              <Txt size={15} tone="muted">
+                {hint}
               </Txt>
             </View>
-          );
-        })}
-      </View>
-      {earnedMilestones.map((milestone) => {
-        const copy = MILESTONE_COPY[locale][milestone.id];
-        return (
-          <Txt key={milestone.id} tone={milestone.earned ? "ok" : "muted"}>
-            {milestone.earned ? "★ " : "☆ "}
-            {copy.name} · {copy.hint}
-          </Txt>
+          </View>
         );
       })}
-    </Card>
+    </View>
   );
 }
 
@@ -105,70 +135,54 @@ export function Passport() {
 // and dot size follows the font scale so A++ stays legible.
 function CuriosityMap({ stamps }: { stamps: readonly Stamp[] }) {
   const { locale, theme } = useApp();
-  const { palette } = theme;
   const t = UI[locale];
-  const dot = Math.max(14, theme.size(14));
-  const ring = theme.highContrast ? palette.ink : palette.brand;
+  const dot = Math.max(12, theme.size(12));
+  const ring = theme.palette.accent;
   return (
-    <View testID="curiosity-map" style={{ gap: SPACE.sm }}>
-      <Txt size={13} tone="muted" bold>
-        {t.map}
-      </Txt>
-      <Txt size={13} tone="muted">
-        {t.mapIntro}
-      </Txt>
-      {stamps.map((stamp) => {
-        const name = CATEGORY_LABELS[locale][stamp.category];
-        return (
-          <View
-            key={stamp.category}
-            testID={`map-row-${stamp.category}`}
-            accessible
-            accessibilityLabel={`${name}: ${stamp.explored}/${stamp.total} ${t.mapExplored}`}
-            style={{ gap: SPACE.xs }}
-          >
-            {/* Name and count share the top line: the name takes the free
-                width (and wraps by word at A++), the count never shrinks. */}
+    <View testID="curiosity-map" style={{ gap: SPACE.md }}>
+      <View>
+        <Heading>{t.map}</Heading>
+        <Txt tone="muted">{t.mapIntro}</Txt>
+      </View>
+      <Card>
+        {stamps.map((stamp) => {
+          const name = CATEGORY_LABELS[locale][stamp.category];
+          return (
             <View
-              style={{
-                flexDirection: "row",
-                justifyContent: "space-between",
-                alignItems: "flex-start",
-                gap: SPACE.sm,
-              }}
+              key={stamp.category}
+              testID={`map-row-${stamp.category}`}
+              accessible
+              accessibilityLabel={`${name}: ${stamp.explored}/${stamp.total} ${t.mapExplored}`}
+              style={{ gap: SPACE.xs }}
             >
-              <Txt size={14} bold style={{ flex: 1 }}>
-                {name}
-              </Txt>
-              <Txt size={13} tone="muted" style={{ flexShrink: 0 }}>
-                {stamp.explored}/{stamp.total}
-              </Txt>
+              {/* The name takes the free width and wraps at A++. The count never shrinks. */}
+              <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "baseline", gap: SPACE.sm }}>
+                <Title size={16} style={{ flex: 1 }}>
+                  {name}
+                </Title>
+                <Txt size={14} tone="muted" style={{ flexShrink: 0 }}>
+                  {`${stamp.explored}/${stamp.total}`}
+                </Txt>
+              </View>
+              <View style={{ flexDirection: "row", flexWrap: "wrap", gap: SPACE.xs }}>
+                {Array.from({ length: stamp.total }, (_, index) => (
+                  <View
+                    key={index}
+                    style={{
+                      width: dot,
+                      height: dot,
+                      borderRadius: dot / 2,
+                      borderWidth: 2,
+                      borderColor: ring,
+                      backgroundColor: index < stamp.explored ? ring : "transparent",
+                    }}
+                  />
+                ))}
+              </View>
             </View>
-            <View
-              style={{
-                flexDirection: "row",
-                flexWrap: "wrap",
-                justifyContent: "flex-start",
-                gap: SPACE.xs,
-              }}
-            >
-              {Array.from({ length: stamp.total }, (_, index) => (
-                <View
-                  key={index}
-                  style={{
-                    width: dot,
-                    height: dot,
-                    borderRadius: dot / 2,
-                    borderWidth: 2,
-                    borderColor: ring,
-                    backgroundColor: index < stamp.explored ? ring : "transparent",
-                  }}
-                />
-              ))}
-            </View>
-          </View>
-        );
-      })}
+          );
+        })}
+      </Card>
     </View>
   );
 }

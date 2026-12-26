@@ -1,6 +1,6 @@
 import { FREE_TOPIC_SLUGS, WONDERS, getTopicBySlug } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
-import { PATHS, readyPaths } from "./paths.ts";
+import { PATHS, pathCover, readyPaths } from "./paths.ts";
 import { ORDERED_WONDERS, PLUS_LABS } from "./wonders.ts";
 
 const listed = PATHS.flatMap((path) => path.slugs);
@@ -37,4 +37,21 @@ it("shows only Plus wonders on the Plus page, each a different kind of lab", () 
 it("has something free to play in every path", () => {
   const closed = PATHS.filter((path) => !path.slugs.some((slug) => FREE_TOPIC_SLUGS.includes(slug)));
   expect(closed.map((path) => path.id)).toEqual([]);
+});
+
+describe("path covers", () => {
+  const ready = readyPaths(WONDERS);
+
+  it("are pictures of their own path", () => {
+    for (const { id, cover, slugs } of PATHS) expect(slugs, id).toContain(cover);
+  });
+
+  it("never repeat a picture that is on the screen", () => {
+    for (const path of ready) {
+      expect(pathCover(path, [])).toBe(path.cover);
+      const other = pathCover(path, [path.cover, path.wonders[0].slug]);
+      expect([path.cover, path.wonders[0].slug]).not.toContain(other);
+      expect(path.slugs).toContain(other);
+    }
+  });
 });
