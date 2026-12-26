@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "Where are the eight giant machines of the Hòa Bình power station?",
-      "vi": "Tám cỗ máy khổng lồ của thủy điện Hòa Bình nằm ở đâu?"
+      "en": "The Hòa Bình dam is as tall as a building with about 40 floors. What is it mostly made of?",
+      "vi": "Đập Hòa Bình cao bằng tòa nhà khoảng 40 tầng. Nó được đắp chủ yếu bằng gì?"
     },
     "choices": [
       {
-        "en": "On boats on the lake",
-        "vi": "Trên thuyền giữa hồ"
+        "en": "Concrete and steel",
+        "vi": "Bê tông và thép"
       },
       {
-        "en": "Deep inside a hill",
-        "vi": "Sâu trong lòng núi"
+        "en": "Bricks and mortar",
+        "vi": "Gạch và vữa"
       },
       {
-        "en": "On top of the dam",
-        "vi": "Trên đỉnh con đập"
+        "en": "Rocks and clay",
+        "vi": "Đá và đất sét"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "why": {
-      "en": "Workers dug tunnels and huge rooms in the rock beside the dam. Visitors walk through a tunnel to see the machines.",
-      "vi": "Công nhân đã đào hầm và những gian phòng khổng lồ trong khối đá cạnh đập. Khách tham quan đi qua một đường hầm để xem máy."
+      "en": "Rocks make the big body of the dam. The clay in the middle keeps the water from leaking through.",
+      "vi": "Đá làm nên thân đập to lớn. Đất sét ở giữa giữ cho nước không thấm qua."
     }
   },
   "body": {
@@ -144,27 +144,27 @@
     },
     {
       "question": {
-        "en": "What is the Hòa Bình dam mostly made of?",
-        "vi": "Đập Hòa Bình được đắp chủ yếu bằng gì?"
+        "en": "Where are the eight giant machines of the Hòa Bình power station?",
+        "vi": "Tám cỗ máy khổng lồ của thủy điện Hòa Bình nằm ở đâu?"
       },
       "choices": [
         {
-          "en": "Bamboo and rope",
-          "vi": "Tre và dây thừng"
+          "en": "On boats on the lake",
+          "vi": "Trên thuyền giữa hồ"
         },
         {
-          "en": "Shiny steel",
-          "vi": "Thép sáng bóng"
+          "en": "Deep inside a hill",
+          "vi": "Sâu trong lòng núi"
         },
         {
-          "en": "Rocks and clay",
-          "vi": "Đá và đất sét"
+          "en": "On top of the dam",
+          "vi": "Trên đỉnh con đập"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Rocks make the big body of the dam. The clay in the middle keeps the water from leaking through.",
-        "vi": "Đá làm nên thân đập to lớn. Đất sét ở giữa giữ cho nước không thấm qua."
+        "en": "Workers dug tunnels and huge rooms in the rock beside the dam. Visitors walk through a tunnel to see the machines.",
+        "vi": "Công nhân đã đào hầm và những gian phòng khổng lồ trong khối đá cạnh đập. Khách tham quan đi qua một đường hầm để xem máy."
       }
     }
   ],
