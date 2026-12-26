@@ -28,11 +28,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The worn keys of a piano made in 1720. The short keys are black and the long keys are brown.",
+      "vi": "Những phím đàn đã mòn của cây piano làm năm 1720. Phím ngắn màu đen, phím dài màu nâu."
+    },
+    "credit": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Piano_MET_DP300903.jpg"
   },
   "guess": {
     "question": {
