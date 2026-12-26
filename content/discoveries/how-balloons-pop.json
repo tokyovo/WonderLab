@@ -1,0 +1,198 @@
+{
+  "slug": "how-balloons-pop",
+  "category": "science",
+  "color": "berry",
+  "icon": "🎈",
+  "title": {
+    "en": "Why do balloons go bang?",
+    "vi": "Vì sao bóng bay nổ đùng?"
+  },
+  "hook": {
+    "en": "Scientists filmed bursting balloons with 60,000 pictures every second.",
+    "vi": "Các nhà khoa học quay cảnh bóng nổ với 60.000 hình mỗi giây."
+  },
+  "search": {
+    "en": [
+      "rubber",
+      "air pressure",
+      "loud noise",
+      "high-speed camera"
+    ],
+    "vi": [
+      "cao su",
+      "áp suất",
+      "tiếng động lớn",
+      "máy quay nhanh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of five colorful balloons on strings in a blue sky.",
+      "vi": "Hình vẽ năm quả bóng bay nhiều màu buộc dây trên nền trời xanh."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What happened to a balloon that was blown up very, very tight?",
+      "vi": "Quả bóng bơm căng hết cỡ thì nổ thành thế nào?"
+    },
+    "choices": [
+      {
+        "en": "It opened with one slit",
+        "vi": "Nó rách đúng một đường"
+      },
+      {
+        "en": "It shrank back like new",
+        "vi": "Nó co lại y như mới"
+      },
+      {
+        "en": "It tore into many strips",
+        "vi": "Nó rách thành nhiều dải"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "A softer balloon opens with a single slit. In a tight one the tear splits again and again.",
+      "vi": "Bóng còn mềm chỉ rách một đường. Bóng thật căng thì vết rách cứ tách đôi mãi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A balloon is stretched rubber with squashed air inside. The rubber pulls. The air pushes.\n\nIf the rubber gets a tiny hole, the edge snaps back. The hole grows lightning fast! All the squashed air rushes out at once. It bumps the air around it, and that bump reaches your ear. BANG!\n\nBalloons are fun, but they are not for small children alone. A piece of rubber can get stuck in the throat. Never put a balloon in your mouth. Ask a grown-up to blow it up and to pick up every scrap.",
+      "explorer": "Why does a pin make a balloon burst, but not a cushion? It is because the rubber is under tension. Every bit of it is pulled from all sides. Make a hole, and one side of the pull is missing. The rubber around the hole is dragged away, and the hole grows.\n\nA piece of sticky tape changes everything. If a pin goes through the tape, there is usually no bang. The tape is not stretched, so it holds the edges of the hole together and the air just hisses out.\n\nTwo physicists in France filmed bursting balloons. A balloon with little air opened with one long slit. A very tight one was different. The tear split in two, then each new tear split again. In the end the balloon hung in strips, like the petals of a flower.\n\nSafety first: a children's hospital advises against rubber balloons for children under 8.",
+      "adult": "You notice the physics of a balloon before it is even full. The first breath is the hardest. The pressure needed is highest while the balloon is small, and it falls as the balloon grows. That is why thin modeling balloons are so stubborn and are usually filled with a pump.\n\nAs it swells, the rubber stores energy like a pulled spring. The compressed air stores some too. A small wound releases both. The skin contracts in a fraction of a second, and the air, suddenly free, expands. This sends out a pressure wave, and your ear reports it as a bang. A shiny foil balloon behaves differently because its skin hardly stretches. It is less inclined to snap back.\n\nThere is a serious side. In the United States, more children choke to death on balloons than on anything else, according to St. Louis Children's Hospital. Soft rubber molds itself to the throat and is very hard to remove. The hospital advises against latex balloons for children younger than 8. Adults should do the blowing up, watch any child who plays with a balloon, and collect all pieces as soon as one bursts. Foil balloons can be a safer choice, though not one that replaces a watchful grown-up.",
+      "deep_dive": "Sébastien Moulinet had seen a famous photograph of a balloon caught in the instant of bursting, its skin split into petals. The pattern reminded him of glass struck by a hammer. How could soft rubber break like something brittle? With Mokhtar Adda-Bedia he built a kind of half balloon: a sheet of latex, clamped over a round opening and blown up like a soap bubble. A blade started the tear. A camera taking 60,000 pictures a second did the rest.\n\nWhat decided the result was the stress in the rubber, meaning the tension divided by the thickness. Below about 1.8 megapascals there was a single slit, which simply opened. Above that value, the crack ran a little way and then forked into a Y. Each branch forked again, until the sheet was in ribbons.\n\nTheir explanation is elegant. A crack relieves stress by moving. The more stress, the faster it has to run. But it has a top speed, which they measured at about 570 meters per second. The authors suspect that this is the speed of sound in the stretched latex. When one crack is already running as fast as it can and there is still energy to get rid of, the only way out is to make a second crack.\n\nHow firm is that speed limit? Earlier experiments with highly stretched rubber found that cracks can outrun one type of sound wave in the material, the shear wave. In ordinary stiff solids this counts as the upper limit. Rubber is stretched so far that the simple rules no longer fit. Which wave sets the pace, and why, is the sort of question that a child's toy can put to a physicist.\n\nIt is more than a game. Glass struck by a hammer cracks in similar patterns. Whoever understands when one crack turns into many can judge better how things fail. And it all started with a work of art: the picture that caught Moulinet's eye was taken by the French artist Jacques Honvault."
+    },
+    "vi": {
+      "kids": "Bóng bay là lớp cao su bị kéo căng, bên trong là không khí bị nén. Cao su thì kéo vào. Không khí thì đẩy ra.\n\nNếu cao su thủng một lỗ tí xíu, mép lỗ bật ngược lại. Lỗ to ra nhanh vèo vèo! Bao nhiêu không khí bị nén ùa ra cùng lúc. Nó xô vào không khí xung quanh, và cú xô ấy chạy tới tai bạn. ĐÙNG!\n\nBóng bay rất vui, nhưng em nhỏ không được chơi một mình. Mảnh cao su có thể mắc trong cổ họng. Đừng bao giờ cho bóng vào miệng. Bạn hãy nhờ người lớn thổi bóng và nhặt hết từng mảnh vụn nhé.",
+      "explorer": "Vì sao chiếc ghim làm bóng nổ mà không làm cái gối nổ? Vì cao su đang bị kéo căng. Chỗ nào trên quả bóng cũng bị kéo từ mọi phía. Khi có lỗ, lực kéo ở một phía biến mất. Cao su quanh lỗ bị lôi ra xa, và lỗ to dần.\n\nMột miếng băng dính làm mọi chuyện khác hẳn. Nếu ghim xuyên qua băng dính thì thường không có tiếng nổ. Băng dính không bị kéo căng, nên nó giữ mép lỗ lại và không khí chỉ xì ra.\n\nHai nhà vật lý ở Pháp quay phim bóng nổ. Bóng ít hơi rách thành một đường dài. Bóng thật căng thì khác. Vết rách tách làm hai, rồi mỗi vết mới lại tách đôi. Cuối cùng quả bóng tả tơi thành dải, như cánh hoa.\n\nAn toàn là trên hết: một bệnh viện nhi khuyên không cho trẻ dưới 8 tuổi chơi bóng cao su.",
+      "adult": "Bạn cảm nhận được vật lý của quả bóng ngay từ khi nó chưa căng. Hơi thổi đầu tiên là khó nhất. Lúc bóng còn nhỏ thì cần áp suất cao nhất, bóng lớn dần thì áp suất cần đến giảm đi. Vì thế những quả bóng dài và mảnh dùng để xoắn hình rất bướng, người ta thường phải dùng bơm.\n\nKhi phồng lên, cao su tích trữ năng lượng như chiếc lò xo bị kéo. Không khí bị nén cũng tích trữ một phần. Một vết thủng nhỏ giải phóng cả hai. Lớp vỏ co lại trong tích tắc, và không khí bỗng được tự do nên nở bung ra. Nó phát ra một sóng áp suất, và tai bạn báo lại: đùng. Bóng tráng bạc thì khác, vì vỏ của nó gần như không giãn. Nó ít có xu hướng co giật lại.\n\nChuyện này cũng có mặt nghiêm túc. Theo Bệnh viện Nhi St. Louis, ở Mỹ, bóng bay là nguyên nhân hàng đầu gây tử vong do hóc ở trẻ em. Cao su mềm ôm khít cổ họng và rất khó lấy ra. Bệnh viện khuyên không cho trẻ dưới 8 tuổi chơi bóng cao su. Người lớn nên là người thổi bóng, trông chừng mọi trẻ đang chơi bóng, và nhặt hết mảnh vỡ ngay khi bóng nổ. Bóng tráng bạc có thể an toàn hơn, nhưng không thay được một người lớn để mắt tới.",
+      "deep_dive": "Sébastien Moulinet từng thấy một bức ảnh nổi tiếng chụp quả bóng đúng khoảnh khắc nổ, vỏ bóng tách thành những cánh hoa. Hình ấy làm ông nhớ đến tấm kính bị búa đập. Sao cao su mềm lại vỡ như một thứ giòn? Cùng Mokhtar Adda-Bedia, ông làm một kiểu nửa quả bóng: tấm cao su kẹp trên một lỗ tròn, thổi phồng lên như bong bóng xà phòng. Một lưỡi dao tạo vết rách đầu tiên. Phần còn lại là việc của chiếc máy quay chụp 60.000 hình mỗi giây.\n\nĐiều quyết định kết quả là ứng suất trong cao su, tức lực căng chia cho độ dày. Dưới khoảng 1,8 megapascal, chỉ có một đường rách, cứ thế mở ra. Trên mức đó, vết nứt chạy một đoạn rồi chẻ thành chữ Y. Mỗi nhánh lại chẻ tiếp, đến khi tấm cao su thành từng dải.\n\nLời giải thích của họ rất đẹp. Vết nứt giải tỏa ứng suất bằng cách chạy đi. Ứng suất càng lớn thì nó càng phải chạy nhanh. Nhưng nó có tốc độ tối đa, họ đo được khoảng 570 mét mỗi giây. Hai tác giả ngờ rằng đó là tốc độ âm thanh trong lớp cao su bị kéo căng. Khi một vết nứt đã chạy hết tốc lực mà vẫn còn năng lượng phải giải phóng, lối thoát duy nhất là sinh ra vết nứt thứ hai.\n\nGiới hạn tốc độ ấy chắc đến đâu? Những thí nghiệm trước đó với cao su kéo rất căng cho thấy vết nứt có thể chạy nhanh hơn một loại sóng âm trong vật liệu, gọi là sóng cắt. Ở chất rắn cứng thông thường, đó được coi là mức trần. Cao su thì giãn xa đến mức các quy tắc đơn giản không còn khớp. Loại sóng nào quyết định tốc độ, và vì sao, là kiểu câu hỏi mà một món đồ chơi trẻ em có thể đặt ra cho nhà vật lý.\n\nĐây không chỉ là trò chơi. Kính bị búa đập cũng nứt theo những hình tương tự. Ai hiểu được khi nào một vết nứt hóa thành nhiều vết thì đánh giá tốt hơn vì sao đồ vật hỏng. Và mọi chuyện bắt đầu từ một tác phẩm nghệ thuật: bức ảnh khiến Moulinet chú ý là của nghệ sĩ Pháp Jacques Honvault."
+    }
+  },
+  "didYouKnow": {
+    "en": "Long before rubber balloons, people blew up the bladders and guts of animals to make balloons.",
+    "vi": "Rất lâu trước khi có bóng cao su, người ta đã thổi bong bóng và ruột của con vật để làm bóng bay."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "tension",
+        "vi": "lực căng"
+      },
+      "meaning": {
+        "en": "The pull inside something that is stretched.",
+        "vi": "Lực kéo bên trong một vật bị kéo giãn."
+      }
+    },
+    {
+      "term": {
+        "en": "pressure",
+        "vi": "áp suất"
+      },
+      "meaning": {
+        "en": "How hard something, such as air, pushes on a surface.",
+        "vi": "Mức độ một thứ như không khí đẩy lên bề mặt."
+      }
+    },
+    {
+      "term": {
+        "en": "latex",
+        "vi": "mủ cao su"
+      },
+      "meaning": {
+        "en": "The stretchy rubber that many balloons are made of.",
+        "vi": "Loại cao su co giãn dùng làm nhiều loại bóng bay."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes the bang?",
+        "vi": "Tiếng nổ đùng từ đâu ra?"
+      },
+      "choices": [
+        {
+          "en": "Squashed air rushing out",
+          "vi": "Không khí bị nén ùa ra"
+        },
+        {
+          "en": "A tiny drum in the balloon",
+          "vi": "Cái trống tí hon trong bóng"
+        },
+        {
+          "en": "The color of the balloon",
+          "vi": "Màu của quả bóng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The air bumps the air around it, and the bump reaches your ear.",
+        "vi": "Nó xô vào không khí xung quanh, và cú xô ấy chạy tới tai bạn."
+      }
+    },
+    {
+      "question": {
+        "en": "A balloon has popped. What should happen to the pieces?",
+        "vi": "Bóng nổ rồi thì phải làm gì với các mảnh vụn?"
+      },
+      "choices": [
+        {
+          "en": "Chew them like gum",
+          "vi": "Nhai như kẹo cao su"
+        },
+        {
+          "en": "A grown-up picks them up",
+          "vi": "Người lớn nhặt hết đi"
+        },
+        {
+          "en": "Leave them on the floor",
+          "vi": "Cứ để trên sàn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Pieces of rubber can get stuck in a child's throat.",
+        "vi": "Mảnh cao su có thể mắc trong cổ họng trẻ em."
+      }
+    }
+  ],
+  "related": [
+    "how-rubber-comes-from-trees",
+    "how-hot-air-balloons-rise",
+    "how-slime-stretches",
+    "how-toy-bricks-click-together"
+  ],
+  "sources": [
+    {
+      "title": "Physics World: Balloon bursts approach the speed of sound",
+      "url": "https://physicsworld.com/a/balloon-bursts-approach-the-speed-of-sound/"
+    },
+    {
+      "title": "St. Louis Children's Hospital: Why latex balloons are a danger to children",
+      "url": "https://www.stlouischildrens.org/health-resources/pulse/why-are-latex-balloons-danger-children"
+    },
+    {
+      "title": "BBC Science Focus: Why do balloons go bang when they are popped?",
+      "url": "https://www.sciencefocus.com/science/why-do-balloons-go-bang-when-theyre-popped"
+    },
+    {
+      "title": "Scientific American: Stretchy balloon science",
+      "url": "https://www.scientificamerican.com/article/stretchy-balloon-science/"
+    },
+    {
+      "title": "arXiv: Cracks in rubber under tension exceed the shear wave speed",
+      "url": "https://arxiv.org/abs/cond-mat/0311422"
+    },
+    {
+      "title": "Wikipedia: Balloon",
+      "url": "https://en.wikipedia.org/wiki/Balloon"
+    },
+    {
+      "title": "Wikipedia: Toy balloon",
+      "url": "https://en.wikipedia.org/wiki/Toy_balloon"
+    }
+  ]
+}
