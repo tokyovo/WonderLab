@@ -1,0 +1,201 @@
+{
+  "slug": "how-screws-hold",
+  "category": "science",
+  "color": "ember",
+  "icon": "🔩",
+  "title": {
+    "en": "How Do Screws Hold So Tight?",
+    "vi": "Vì sao đinh vít giữ chặt đến thế?"
+  },
+  "hook": {
+    "en": "A screw is really a tiny ramp, wound around and around a metal rod.",
+    "vi": "Đinh vít thật ra là một con dốc tí hon, quấn vòng quanh một thanh kim loại."
+  },
+  "search": {
+    "en": [
+      "bolt",
+      "nut",
+      "thread",
+      "screwdriver",
+      "ramp",
+      "friction",
+      "weevil",
+      "tools"
+    ],
+    "vi": [
+      "bu lông",
+      "đai ốc",
+      "ren",
+      "tua vít",
+      "mặt phẳng nghiêng",
+      "ma sát",
+      "bọ vòi voi",
+      "dụng cụ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Shiny metal screws scattered on a white surface, with their spiral threads and cross-shaped slots clearly visible",
+      "vi": "Những chiếc đinh vít kim loại sáng bóng nằm rải rác trên nền trắng, thấy rõ đường ren xoắn và rãnh chữ thập"
+    },
+    "credit": "Gemma Stiles",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Screws_(8079455340).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Most screws tighten when you turn them clockwise. Which bicycle part is screwed on the other way?",
+      "vi": "Phần lớn đinh vít siết chặt khi xoay theo chiều kim đồng hồ. Bộ phận nào của xe đạp lại vặn ngược chiều?"
+    },
+    "choices": [
+      {
+        "en": "The left pedal",
+        "vi": "Bàn đạp trái"
+      },
+      {
+        "en": "The right pedal",
+        "vi": "Bàn đạp phải"
+      },
+      {
+        "en": "The cap on the tire valve",
+        "vi": "Nắp van lốp xe"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The rider's foot makes the end of the pedal creep around in its hole. With a normal thread, the left pedal could slowly unscrew itself.",
+      "vi": "Lực đạp chân khiến trục bàn đạp nhích dần trong lỗ. Nếu dùng ren thường, bàn đạp trái có thể tự tháo ra từ từ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look closely at a screw. Can you see the line that winds around it? That line is called the thread. It's like a tiny slide going round and round.\n\nWhen you turn the screw, the thread pulls it deeper into the wood. Turn, turn, turn! Now the wood holds it from all sides. You can't just pull it out.\n\nThere is even a beetle with a screw in its body. It's a weevil, smaller than a grain of rice. Its legs are screwed into its hips!",
+      "explorer": "Cut a long triangle out of paper and roll it around a pencil. The sloping edge now winds around the pencil like the thread of a screw. So a screw is a ramp, only rolled up.\n\nA long, gentle ramp makes it easier to lift something heavy. In the same way, many easy turns push a screw into hard wood with great force. Once it is in, friction holds it. The slope is so gentle that the screw doesn't slide back by itself.\n\nNearly all screws tighten clockwise. But look at a bicycle! The left pedal has a thread that runs the other way. Your foot pushes from a new side all the time, and that could slowly loosen a normal thread.\n\nNature has screws too. In 2011 scientists in Germany looked inside a tiny weevil from New Guinea. Its legs sit in its hips like a screw in a nut.",
+      "adult": "A screw turns a small effort into a large force. Its thread is a ramp wound around a rod, as Heron of Alexandria already explained in ancient times. With each full turn the screw moves forward by only a tiny step. Your hand travels a long way, the screw a very short one, and in exchange it pulls with much greater force.\n\nThat does not yet explain why it stays put. The answer is friction. The threads press hard against the wood or the nut, and because the slope is so gentle, the pressure alone cannot make the screw turn back. In a nail there is no such ramp, so it can be pulled straight out more easily.\n\nMost threads are right-handed. One explanation is that right-handed people can turn a screwdriver more strongly that way. An exception is found on nearly every bicycle: the left pedal. As the rider pedals, the direction of the push keeps moving around the spindle, which makes it creep in its hole. A normal thread on that side could work loose.\n\nBeetles were earlier than we were. In 2011 researchers in Karlsruhe described the hip of a weevil only about four millimeters long. The top of the leg is a screw, and the hip is its nut. They found the same joint in every weevil they examined. Weevils may have had it for about 100 million years.",
+      "deep_dive": "How gentle is the ramp? Some bicycle pedals have a thread 14 millimeters across that advances 1.25 millimeters per turn. Unroll one turn and you get a slope 44 millimeters long and only 1.25 high. Without friction the force would be multiplied about 35 times, and a wrench with a long handle adds even more. In practice friction uses up much of the effort, but that is the price of a screw that stays where it is.\n\nEngineers can choose. Screws for fastening have V-shaped threads, which press harder against their partner and create more friction. Screws that move loads, for example in a car jack, often have square or flatter threads that waste less. Bottle caps have several threads side by side, so that they close after a short twist.\n\nStrangely, holding things together was not the screw's first job. Water screws lifted water in Egypt before Archimedes described them in the 3rd century BC. By the 1st century BC there were screw presses. Only in the 15th century did screws begin to serve as fasteners in clocks. Cutting each thread by hand was slow, and screws became common only when machines took over that work in the late 18th century. Even then a nut from one workshop might not fit a bolt from another. In 1841 Joseph Whitworth proposed a design that became the British standard.\n\nThe pedal shows that a joint can loosen although nobody turns it. Metal gives a little under load, so the spindle rolls around inside its hole by tiny amounts. This turning effect can be stronger than a person with a wrench. The left-handed thread does not prevent it. It makes the same effect tighten the pedal instead."
+    },
+    "vi": {
+      "kids": "Bạn hãy nhìn thật kỹ một chiếc đinh vít. Bạn có thấy đường gờ quấn quanh nó không? Đường ấy gọi là ren. Nó giống một cầu trượt tí hon chạy vòng vòng.\n\nKhi bạn xoay đinh vít, đường ren kéo nó vào sâu trong gỗ. Xoay, xoay, xoay! Giờ thì gỗ giữ lấy nó từ mọi phía. Bạn không thể cứ thế mà rút ra được.\n\nCó cả một loài bọ mang đinh vít trong người nữa. Đó là một con bọ vòi voi, nhỏ hơn hạt gạo. Chân của nó được vặn vào hông!",
+      "explorer": "Hãy cắt một hình tam giác dài bằng giấy rồi cuộn quanh cây bút chì. Cạnh dốc của nó giờ quấn quanh bút giống hệt đường ren của đinh vít. Vậy đinh vít chính là một con dốc, chỉ có điều được cuộn lại.\n\nDốc dài và thoải giúp ta đưa vật nặng lên cao dễ hơn. Cũng thế, nhiều vòng xoay nhẹ nhàng đẩy đinh vít vào gỗ cứng với một lực rất lớn. Khi đã vào trong, ma sát giữ nó lại. Con dốc thoải đến mức đinh vít không tự trượt ngược ra được.\n\nGần như mọi đinh vít đều siết chặt theo chiều kim đồng hồ. Nhưng hãy nhìn chiếc xe đạp! Bàn đạp trái có đường ren chạy ngược lại. Chân bạn liên tục ép từ một phía mới, và điều đó có thể làm ren thường lỏng dần.\n\nThiên nhiên cũng có đinh vít. Năm 2011, các nhà khoa học ở Đức nhìn vào bên trong một con bọ vòi voi tí hon từ New Guinea. Chân nó nằm trong hông như đinh vít nằm trong đai ốc.",
+      "adult": "Đinh vít biến một chút sức thành một lực lớn. Đường ren của nó là một con dốc quấn quanh thanh tròn, như Heron xứ Alexandria đã giải thích từ thời cổ đại. Mỗi vòng xoay, đinh vít chỉ tiến lên một bước rất nhỏ. Tay bạn đi một quãng dài, đinh vít đi một quãng rất ngắn, và đổi lại nó kéo với lực lớn hơn nhiều.\n\nĐiều đó chưa giải thích vì sao nó nằm yên. Câu trả lời là ma sát. Các đường ren ép chặt vào gỗ hoặc vào đai ốc, và vì con dốc rất thoải, riêng sức ép không thể làm đinh vít quay ngược lại. Đinh thường không có con dốc như thế, nên dễ bị nhổ thẳng ra hơn.\n\nPhần lớn ren xoay theo chiều phải. Một cách giải thích là người thuận tay phải vặn tua vít theo chiều ấy khỏe hơn. Có một ngoại lệ nằm trên hầu hết xe đạp: bàn đạp trái. Khi ta đạp xe, hướng của lực ép cứ di chuyển vòng quanh trục, khiến trục nhích dần trong lỗ. Nếu bên đó dùng ren thường, nó có thể bị lỏng ra.\n\nLoài bọ đã đi trước chúng ta. Năm 2011, các nhà nghiên cứu ở Karlsruhe mô tả phần hông của một con bọ vòi voi chỉ dài khoảng bốn mi-li-mét. Đầu trên của chân là đinh vít, còn hông là đai ốc. Họ tìm thấy khớp này ở mọi con bọ vòi voi đã xem xét. Có thể chúng đã có khớp ấy từ khoảng 100 triệu năm nay.",
+      "deep_dive": "Con dốc ấy thoải đến mức nào? Một số bàn đạp xe đạp có đường ren rộng 14 mi-li-mét, mỗi vòng tiến 1,25 mi-li-mét. Trải một vòng ra, ta được con dốc dài 44 mi-li-mét mà chỉ cao 1,25 mi-li-mét. Nếu không có ma sát, lực sẽ tăng lên khoảng 35 lần, và chiếc cờ lê cán dài còn làm nó tăng thêm nữa. Trên thực tế, ma sát tiêu tốn phần lớn công sức, nhưng đó là cái giá để có một chiếc đinh vít nằm yên tại chỗ.\n\nCác kỹ sư có thể lựa chọn. Đinh vít dùng để giữ chặt có ren hình chữ V, ép mạnh hơn vào phần đối diện và tạo nhiều ma sát hơn. Loại dùng để nâng chuyển, chẳng hạn trong kích ô tô, thường có ren vuông hoặc phẳng hơn, đỡ hao sức hơn. Nắp chai có nhiều đường ren nằm cạnh nhau, nên chỉ cần vặn một đoạn ngắn là kín.\n\nLạ thay, giữ chặt đồ vật không phải là công việc đầu tiên của đinh vít. Trục vít đã đưa nước lên cao ở Ai Cập trước khi Archimedes mô tả nó vào thế kỷ 3 trước Công nguyên. Đến thế kỷ 1 trước Công nguyên đã có máy ép trục vít. Mãi tới thế kỷ 15, đinh vít mới bắt đầu được dùng để ghép các bộ phận trong đồng hồ. Cắt từng đường ren bằng tay rất chậm, và đinh vít chỉ trở nên phổ biến khi máy móc nhận lấy việc này vào cuối thế kỷ 18. Ngay cả lúc đó, đai ốc của xưởng này có khi không vừa bu lông của xưởng khác. Năm 1841, Joseph Whitworth đề xuất một kiểu ren về sau trở thành tiêu chuẩn của nước Anh.\n\nChiếc bàn đạp cho thấy một mối ghép có thể lỏng ra dù chẳng ai vặn nó. Kim loại hơi biến dạng khi chịu lực, nên trục bàn đạp lăn quanh trong lỗ từng chút rất nhỏ. Tác động xoay này có thể mạnh hơn cả một người cầm cờ lê. Ren trái không ngăn được nó, mà khiến chính tác động ấy siết chặt bàn đạp thêm."
+    }
+  },
+  "didYouKnow": {
+    "en": "For well over a thousand years people used screws to lift water and to press things. Using them to hold things together came much later!",
+    "vi": "Suốt hơn một nghìn năm, người ta dùng trục vít để đưa nước lên cao và để ép đồ. Mãi về sau đinh vít mới được dùng để giữ chặt mọi thứ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "thread",
+        "vi": "ren"
+      },
+      "meaning": {
+        "en": "the raised line that winds around a screw",
+        "vi": "đường gờ quấn quanh thân đinh vít"
+      }
+    },
+    {
+      "term": {
+        "en": "friction",
+        "vi": "ma sát"
+      },
+      "meaning": {
+        "en": "the force that slows things rubbing against each other",
+        "vi": "lực cản lại khi các vật cọ vào nhau"
+      }
+    },
+    {
+      "term": {
+        "en": "weevil",
+        "vi": "bọ vòi voi"
+      },
+      "meaning": {
+        "en": "a small beetle with a long snout",
+        "vi": "loài bọ cánh cứng nhỏ có cái vòi dài"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is a screw, if you think of it unrolled?",
+        "vi": "Nếu tưởng tượng trải đinh vít ra, ta được gì?"
+      },
+      "choices": [
+        {
+          "en": "A big round wheel",
+          "vi": "Một bánh xe tròn thật to"
+        },
+        {
+          "en": "A long, gentle ramp",
+          "vi": "Một con dốc dài và thoải"
+        },
+        {
+          "en": "A flat metal spring",
+          "vi": "Một chiếc lò xo dẹt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The thread is a sloping line wound around a rod. A paper triangle rolled around a pencil shows it nicely.",
+        "vi": "Đường ren là một đường dốc quấn quanh thanh tròn. Cuộn hình tam giác bằng giấy quanh bút chì là thấy ngay."
+      }
+    },
+    {
+      "question": {
+        "en": "What keeps a tight screw from turning back?",
+        "vi": "Điều gì giữ cho đinh vít đã siết chặt không quay ngược lại?"
+      },
+      "choices": [
+        {
+          "en": "Its shiny surface",
+          "vi": "Bề mặt sáng bóng của nó"
+        },
+        {
+          "en": "The weight of its head",
+          "vi": "Sức nặng của phần đầu"
+        },
+        {
+          "en": "Friction",
+          "vi": "Ma sát"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The threads press hard against the wood or the nut. On such a gentle slope, friction is enough to hold the screw.",
+        "vi": "Các đường ren ép chặt vào gỗ hoặc đai ốc. Trên con dốc thoải như thế, ma sát đủ sức giữ đinh vít lại."
+      }
+    }
+  ],
+  "related": [
+    "what-is-friction",
+    "how-gears-work",
+    "how-levers-lift",
+    "how-archimedes-had-ideas"
+  ],
+  "sources": [
+    {
+      "title": "Nature uses screws and nuts (Karlsruhe Institute of Technology)",
+      "url": "https://www.kit.edu/kit/english/pi_2011_7536.php"
+    },
+    {
+      "title": "Screw (simple machine) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Screw_(simple_machine)"
+    },
+    {
+      "title": "Bicycle pedal (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bicycle_pedal"
+    },
+    {
+      "title": "Precession (mechanical) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Precession_(mechanical)"
+    },
+    {
+      "title": "Biological screw joint (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Biological_screw_joint"
+    }
+  ]
+}
