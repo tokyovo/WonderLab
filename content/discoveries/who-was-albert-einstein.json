@@ -1,0 +1,183 @@
+{
+  "slug": "who-was-albert-einstein",
+  "category": "history",
+  "color": "space",
+  "icon": "🎻",
+  "title": {
+    "en": "Who was Albert Einstein?",
+    "vi": "Albert Einstein là ai?"
+  },
+  "hook": {
+    "en": "He never failed at mathematics. But he did have his best ideas while working in an office.",
+    "vi": "Ông chưa bao giờ học dốt toán. Nhưng những ý tưởng hay nhất đến khi ông còn làm việc văn phòng."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Black and white photo of Albert Einstein with curly hair playing the violin at a music stand",
+      "vi": "Ảnh đen trắng: Albert Einstein tóc xoăn đang chơi vĩ cầm trước giá nhạc"
+    },
+    "credit": "Wanda von Debschitz-Kunowski",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wanda_von_Debschitz-Kunowski_Albert_Einstein_beim_Geigenspiel_1927.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What was Einstein's job when he had his most famous ideas?",
+      "vi": "Einstein làm nghề gì khi nảy ra những ý tưởng nổi tiếng nhất?"
+    },
+    "choices": [
+      {
+        "en": "Teacher at a great university",
+        "vi": "Giảng viên một trường đại học lớn"
+      },
+      {
+        "en": "Violin player in an orchestra",
+        "vi": "Nghệ sĩ vĩ cầm trong dàn nhạc"
+      },
+      {
+        "en": "Office worker for inventions",
+        "vi": "Nhân viên phòng sáng chế"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "He checked other people's inventions for the Swiss Patent Office. He did his own research in his free time!",
+      "vi": "Ông xem xét phát minh của người khác ở Cục Sáng chế Thụy Sĩ. Còn nghiên cứu thì ông làm lúc rảnh!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "When Albert Einstein was little, he got a compass. The needle always turned to the north, as if by magic. What was pulling it? He wanted to know!\n\nSome people say he was bad at math. That is not true. He was very good at it.\n\nAs a grown-up he worked in an office. In his free time he thought about light, space and time. He found out something strange: time does not run equally fast everywhere!\n\nHe also loved to play the violin.",
+      "explorer": "Did Einstein fail at mathematics? He laughed when someone showed him that story in a newspaper. At 15 he already knew mathematics that students learn at university.\n\nHere is what may lie behind it. At 16 he tried to get into the polytechnic in Zurich, although he was younger than the others. In physics and mathematics he was excellent. In the other subjects he did not do well enough. So he went back to school for a year.\n\nAfter his studies he found no post as a teacher. He took a job in the Swiss Patent Office, checking inventions. In 1905, in his spare time, he wrote four papers that changed physics. One of them says that a moving clock ticks more slowly. We do not notice it, because the effect is tiny at everyday speeds.",
+      "adult": "In 1905 an unknown office worker of 26 sent paper after paper to a physics journal. One said that light comes in small packets. One explained why tiny grains dance in water, which helped to prove that atoms exist. One dealt with space and time, and one held the famous link between energy and mass.\n\nEinstein did not get his Nobel Prize for relativity but for the work on light. The judges still found relativity too uncertain.\n\nTen years later came his theory of gravity. In it, heavy bodies bend space and time, and even light follows the curve. In 1919 British astronomers tested this during an eclipse of the Sun. Stars close to the Sun seemed slightly shifted, as he had predicted. Almost overnight Einstein was world famous.\n\nHe was Jewish and spoke out against the Nazis. In 1933 he left Germany for good and settled in the United States. There he also spoke up for the rights of Black Americans. He called racism the country's worst disease.",
+      "deep_dive": "Who needs relativity? You do, whenever a phone shows you the way. The clocks on GPS satellites gain about 38 millionths of a second a day compared with clocks on the ground. Motion slows them a little, and the weaker gravity up there speeds them up more. Without a correction, positions would drift by about 10 kilometers every day.\n\nEinstein did not do it all alone. His friend Marcel Grossmann showed him the geometry of curved spaces that he needed for his theory of gravity. Michele Besso listened and objected; the 1905 paper on relativity thanks him. How much his first wife, the physicist Mileva Marić, contributed is something historians disagree about. Letters show that they talked about physics. No clear proof of joint authorship has been found.\n\nHe was also wrong at times. He helped to found quantum theory, but never accepted that chance rules in the world of the smallest things. He spent decades looking for a single theory of all forces, without success.\n\nHis role in the atomic bomb is often misunderstood. He did not build it. In 1939 he signed a letter warning President Roosevelt that Germany might develop such a weapon. Later he called this a great mistake, though he also gave a reason: the danger that the Germans would get it first.\n\nSome of his ideas took a century to test. In 1916 he predicted waves in space itself. In 2015 detectors in the United States felt them for the first time.\n\nAnd between all this, he and Leo Szilard patented a refrigerator with no moving parts."
+    },
+    "vi": {
+      "kids": "Hồi nhỏ, Albert Einstein được tặng một chiếc la bàn. Kim của nó lúc nào cũng quay về hướng bắc, cứ như có phép lạ. Cái gì kéo nó thế nhỉ? Cậu bé rất muốn biết!\n\nCó người bảo ông học dốt toán. Không đúng đâu. Ông giỏi toán lắm.\n\nLớn lên, ông làm việc trong văn phòng. Lúc rảnh, ông nghĩ về ánh sáng, không gian và thời gian. Ông tìm ra một điều lạ lùng: thời gian không trôi nhanh như nhau ở mọi nơi!\n\nÔng còn rất thích chơi vĩ cầm.",
+      "explorer": "Einstein có học dốt toán không? Khi có người đưa cho ông xem câu chuyện ấy trên báo, ông bật cười. Năm 15 tuổi, ông đã biết những phần toán mà sinh viên đại học mới học.\n\nCó thể câu chuyện bắt nguồn từ đây. Năm 16 tuổi, ông thi vào Trường Bách khoa Zurich, dù nhỏ tuổi hơn các thí sinh khác. Môn vật lý và toán, ông làm bài xuất sắc. Các môn còn lại thì chưa đủ điểm. Thế là ông quay lại trường phổ thông học thêm một năm.\n\nTốt nghiệp xong, ông không tìm được chỗ dạy học. Ông vào làm ở Cục Sáng chế Thụy Sĩ, xem xét các phát minh. Năm 1905, trong những lúc rảnh, ông viết bốn bài báo làm thay đổi ngành vật lý. Một bài cho biết rằng đồng hồ đang chuyển động thì chạy chậm hơn. Ta không nhận ra, vì ở tốc độ hằng ngày, sự khác biệt vô cùng nhỏ.",
+      "adult": "Năm 1905, một nhân viên văn phòng 26 tuổi chẳng ai biết tên gửi hết bài này đến bài khác cho một tạp chí vật lý. Một bài nói rằng ánh sáng gồm từng gói nhỏ. Một bài giải thích vì sao những hạt li ti nhảy múa trong nước, góp phần chứng minh nguyên tử có thật. Một bài bàn về không gian và thời gian, và một bài nêu mối liên hệ nổi tiếng giữa năng lượng và khối lượng.\n\nEinstein nhận giải Nobel không phải nhờ thuyết tương đối mà nhờ công trình về ánh sáng. Hội đồng xét giải khi ấy vẫn thấy thuyết tương đối chưa đủ chắc chắn.\n\nMười năm sau, ông đưa ra lý thuyết về trọng lực. Theo đó, vật nặng làm cong không gian và thời gian, và cả ánh sáng cũng đi theo đường cong ấy. Năm 1919, các nhà thiên văn Anh kiểm tra điều này trong một lần nhật thực. Những ngôi sao gần Mặt Trời trông như bị lệch đi một chút, đúng như ông dự đoán. Gần như chỉ sau một đêm, Einstein nổi tiếng khắp thế giới.\n\nÔng là người Do Thái và lên tiếng chống Đức Quốc xã. Năm 1933, ông rời hẳn nước Đức và định cư ở Hoa Kỳ. Ở đó, ông cũng bênh vực quyền lợi của người Mỹ da đen. Ông gọi nạn phân biệt chủng tộc là căn bệnh tệ hại nhất của đất nước này.",
+      "deep_dive": "Ai cần đến thuyết tương đối? Chính bạn, mỗi khi điện thoại chỉ đường cho bạn. Đồng hồ trên vệ tinh GPS mỗi ngày chạy nhanh hơn đồng hồ dưới đất khoảng 38 phần triệu giây. Chuyển động làm chúng chậm lại một chút, còn trọng lực yếu hơn ở trên cao khiến chúng nhanh lên nhiều hơn. Nếu không hiệu chỉnh, vị trí sẽ lệch thêm khoảng 10 km mỗi ngày.\n\nEinstein không làm tất cả một mình. Người bạn Marcel Grossmann chỉ cho ông môn hình học của không gian cong mà ông cần cho lý thuyết về trọng lực. Michele Besso lắng nghe và phản biện; bài báo về thuyết tương đối năm 1905 có lời cảm ơn ông. Người vợ đầu, nhà vật lý Mileva Marić, đóng góp đến đâu thì các nhà sử học còn bất đồng. Thư từ cho thấy hai người có trao đổi về vật lý. Chưa ai tìm được bằng chứng rõ ràng rằng họ là đồng tác giả.\n\nCũng có lúc ông sai. Ông góp phần đặt nền móng cho thuyết lượng tử, nhưng không bao giờ chấp nhận rằng sự ngẫu nhiên ngự trị trong thế giới của những thứ nhỏ nhất. Ông bỏ ra hàng chục năm đi tìm một lý thuyết chung cho mọi loại lực mà không thành công.\n\nVai trò của ông với bom nguyên tử hay bị hiểu lầm. Ông không chế tạo nó. Năm 1939, ông ký một lá thư cảnh báo Tổng thống Roosevelt rằng Đức có thể làm ra thứ vũ khí ấy. Về sau ông gọi đó là một sai lầm lớn, dù cũng nêu lý do: nguy cơ người Đức có nó trước.\n\nVài ý tưởng của ông phải chờ cả thế kỷ mới kiểm chứng được. Năm 1916, ông tiên đoán có những con sóng của chính không gian. Năm 2015, các máy dò ở Hoa Kỳ lần đầu tiên cảm nhận được chúng.\n\nVà giữa bao nhiêu việc ấy, ông cùng Leo Szilard còn đăng ký sáng chế một chiếc tủ lạnh không có bộ phận chuyển động nào."
+    }
+  },
+  "didYouKnow": {
+    "en": "Together with a friend, Einstein also invented a refrigerator!",
+    "vi": "Einstein còn cùng một người bạn phát minh ra tủ lạnh!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "relativity",
+        "vi": "thuyết tương đối"
+      },
+      "meaning": {
+        "en": "Einstein's idea that time and space depend on motion and gravity.",
+        "vi": "Ý tưởng của Einstein: thời gian và không gian phụ thuộc vào chuyển động và trọng lực."
+      }
+    },
+    {
+      "term": {
+        "en": "patent",
+        "vi": "bằng sáng chế"
+      },
+      "meaning": {
+        "en": "A paper that says who may use an invention.",
+        "vi": "Giấy chứng nhận ai được quyền dùng một phát minh."
+      }
+    },
+    {
+      "term": {
+        "en": "eclipse",
+        "vi": "nhật thực"
+      },
+      "meaning": {
+        "en": "When the Moon covers the Sun.",
+        "vi": "Lúc Mặt Trăng che khuất Mặt Trời."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What made little Albert so curious?",
+        "vi": "Thứ gì khiến cậu bé Albert tò mò đến thế?"
+      },
+      "choices": [
+        {
+          "en": "A telescope",
+          "vi": "Chiếc kính thiên văn"
+        },
+        {
+          "en": "A compass",
+          "vi": "Chiếc la bàn"
+        },
+        {
+          "en": "A music box",
+          "vi": "Chiếc hộp nhạc"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The needle turned to the north although nobody touched it.",
+        "vi": "Kim quay về hướng bắc dù chẳng ai chạm vào."
+      }
+    },
+    {
+      "question": {
+        "en": "Which of these did Einstein help to invent?",
+        "vi": "Einstein góp phần phát minh ra thứ nào sau đây?"
+      },
+      "choices": [
+        {
+          "en": "A refrigerator",
+          "vi": "Một chiếc tủ lạnh"
+        },
+        {
+          "en": "A washing machine",
+          "vi": "Một chiếc máy giặt"
+        },
+        {
+          "en": "A toaster oven",
+          "vi": "Một chiếc lò nướng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "He and a friend got a patent for it.",
+        "vi": "Ông và một người bạn đã được cấp bằng sáng chế cho nó."
+      }
+    }
+  ],
+  "related": [
+    "what-is-gravity",
+    "time-near-black-holes",
+    "how-atomic-clocks-work",
+    "who-was-isaac-newton"
+  ],
+  "sources": [
+    {
+      "title": "Nobel Prize: Albert Einstein",
+      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/"
+    },
+    {
+      "title": "American Institute of Physics: Einstein's great works",
+      "url": "https://history.aip.org/exhibits/einstein/great1.htm"
+    },
+    {
+      "title": "American Institute of Physics: World fame",
+      "url": "https://history.aip.org/exhibits/einstein/fame1.htm"
+    },
+    {
+      "title": "Time: Did Einstein flunk math?",
+      "url": "https://content.time.com/time/specials/packages/article/0,28804,1936731_1936743_1936758,00.html"
+    },
+    {
+      "title": "Ohio State University: Real-world relativity, the GPS",
+      "url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html"
+    },
+    {
+      "title": "Wikipedia: Albert Einstein",
+      "url": "https://en.wikipedia.org/wiki/Albert_Einstein"
+    }
+  ]
+}
