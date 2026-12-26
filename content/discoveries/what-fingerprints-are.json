@@ -1,0 +1,204 @@
+{
+  "slug": "what-fingerprints-are",
+  "category": "human_body",
+  "color": "earth",
+  "icon": "🫆",
+  "title": {
+    "en": "What are fingerprints?",
+    "vi": "Vân tay là gì?"
+  },
+  "hook": {
+    "en": "Tiny swirls on your fingertips, and nobody else has the same ones.",
+    "vi": "Những vòng xoáy tí hon trên đầu ngón tay, chẳng ai có giống bạn."
+  },
+  "search": {
+    "en": [
+      "fingertips",
+      "detective",
+      "police",
+      "twins",
+      "swirls",
+      "touch",
+      "hand"
+    ],
+    "vi": [
+      "dấu tay",
+      "đầu ngón tay",
+      "thám tử",
+      "công an",
+      "sinh đôi",
+      "hoa tay",
+      "căn cước"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of three fingertips in different skin colors with an arch, a loop and a whorl.",
+      "vi": "Hình vẽ ba đầu ngón tay với ba màu da khác nhau, mang vân hình cung, hình móc và hình xoáy."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Identical twins look alike. What about their fingerprints?",
+      "vi": "Hai anh em sinh đôi cùng trứng giống hệt nhau. Còn vân tay của họ thì sao?"
+    },
+    "choices": [
+      {
+        "en": "They are different",
+        "vi": "Vân tay khác nhau"
+      },
+      {
+        "en": "They are exactly the same",
+        "vi": "Vân tay giống nhau y hệt"
+      },
+      {
+        "en": "Twins have no fingerprints",
+        "vi": "Người sinh đôi không có vân tay"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The big shapes are often alike, but the small lines are different.",
+      "vi": "Hình lớn thường na ná nhau, nhưng từng đường nhỏ thì khác."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look very closely at the tip of your finger. Can you see tiny lines? Those are little ridges in your skin. They make loops, whorls or arches.\n\nYou had them before you were born. They stay the same your whole life. When you grow, they grow with you.\n\nNobody else has the same ones. Even twins who look alike have different fingerprints!\n\nTouch a window with your finger. Can you see the mark? That is a print, made of a little sweat and oil. Now find a cloth and wipe it off!",
+      "explorer": "Fingerprints are small ridges in the skin, with furrows in between. You also have such ridges on your palms, toes and the soles of your feet. There are three basic patterns. The loop is the most common, about six or seven of every ten. Then comes the whorl. The arch is rare.\n\nThe ridges begin to form in the third month before birth, and by the sixth month they are finished. Genes set the rough pattern. The fine lines depend on many small things, such as how the baby lies and grows. That is why even twins with the same genes have different prints.\n\nWhen you touch glass, sweat and oil from the ridges leave a picture. Investigators make it visible with powder.\n\nWhat are the ridges good for? They probably help you feel. When you stroke something rough, they tremble a little, and nerves in your skin pick that up. Koalas have fingerprints too!",
+      "adult": "It sounds logical that fingerprints give a better grip, like the tread on a tire. In 2009 two British researchers tested this. They pulled a sheet of dry acrylic glass along fingertips and measured. The skin behaved more like rubber, and rubber grips best with a lot of contact. But the furrows reduce the contact by a third. So on smooth, dry surfaces the ridges hardly help.\n\nIn 2020 another team looked at moisture. Skin holds best when it is slightly damp, neither dry nor wet. In the ridges there are sweat pores, and the furrows carry extra water away. This seems to keep the dampness just right. So the ridges may help with grip after all, only in a different way than people thought.\n\nFor touch, the evidence is good. In 2021 researchers recorded signals from single nerve cells in people's arms while small dots moved across their fingertips. The cells noticed details of about 0.4 millimeters, roughly the width of a single ridge.\n\nA few families have no fingerprints at all, because of a change in one gene. Their hands work well, though they often sweat less. Only at borders do they have to wait longer when a machine asks for a print. That is how the condition got its nickname: immigration delay disease.",
+      "deep_dive": "How does a pattern arise that is different every time? In 2023 a team led from Edinburgh found an answer. A ridge begins in a similar way to a hair. Skin cells receive the starting signal and grow down into the deeper layer. But then the second half of the program is missing, and instead of a hair, a ridge remains.\n\nThe arrangement comes from substances that spread through the skin. One kind tells cells to form a ridge, another holds them back. When two such players work against each other, stripes appear by themselves. The mathematician Alan Turing described this idea in 1952, and it is also used to explain the stripes of zebrafish.\n\nThe stripes spread as waves from several places on the growing finger. Where the waves meet, the type of pattern is decided. The shape of the fingertip and the timing matter, too. If one wave starts a little earlier, the lines meet somewhere else. Tiny chances like these add up. So two fingers never turn out quite the same, not even on the same hand.\n\nThis makes fingerprints useful as a sign of identity. In 1880 the Scottish doctor Henry Faulds, who worked in Tokyo, proposed catching thieves with them. Today they open telephones. But a trace at a crime scene is often smudged or incomplete, and people have to compare it. Critics point out that mistakes happen, and that nobody has measured well enough how often. The pattern may be unique, but the judgment about it is human.\n\nAnd has it been proven that no two people on Earth share a print? Strictly speaking, no, for nobody can compare all fingers. It is only that no such pair has been confirmed."
+    },
+    "vi": {
+      "kids": "Bạn nhìn thật gần đầu ngón tay của mình đi. Có thấy những đường bé xíu không? Đó là những gờ nhỏ trên da. Chúng xếp thành hình móc, hình xoáy hoặc hình cung.\n\nBạn có chúng từ trước khi chào đời. Suốt đời chúng vẫn như thế. Bạn lớn thì chúng cũng lớn theo.\n\nKhông ai có vân tay giống của bạn. Cả những cặp sinh đôi giống nhau như đúc cũng có vân tay khác nhau!\n\nThử chạm ngón tay lên cửa kính. Có thấy dấu không? Đó là dấu vân tay, từ một chút mồ hôi và dầu. Giờ thì lấy khăn lau đi nhé!",
+      "explorer": "Vân tay là những gờ nhỏ trên da, xen giữa là các rãnh. Lòng bàn tay, ngón chân và gan bàn chân của bạn cũng có những gờ như vậy. Có ba hình cơ bản. Hình móc phổ biến nhất, khoảng sáu hoặc bảy trên mười ngón. Rồi đến hình xoáy, mà ta hay gọi là hoa tay. Hình cung thì hiếm.\n\nCác gờ bắt đầu hình thành vào tháng thứ ba trước khi sinh, và đến tháng thứ sáu thì xong. Gen quyết định hình dáng chung. Còn những đường nét nhỏ tùy vào nhiều điều li ti, như em bé nằm và lớn lên ra sao. Vì thế cả những cặp sinh đôi có cùng bộ gen cũng có vân tay khác nhau.\n\nKhi bạn chạm vào kính, mồ hôi và dầu trên các gờ để lại một bức hình. Người điều tra rắc bột lên để thấy rõ nó.\n\nNhững gờ ấy để làm gì? Có lẽ chúng giúp bạn cảm nhận. Khi bạn vuốt lên vật gì ram ráp, chúng rung nhè nhẹ và dây thần kinh trong da bắt được tín hiệu. Gấu túi koala cũng có vân tay đấy!",
+      "adult": "Nghe thì hợp lý: vân tay giúp bám chắc hơn, như rãnh trên lốp xe. Năm 2009, hai nhà nghiên cứu Anh đem điều này ra thử. Họ kéo một tấm nhựa trong, khô, dọc theo đầu ngón tay rồi đo. Da xử sự giống cao su hơn, mà cao su bám tốt nhất khi tiếp xúc nhiều. Trong khi đó, các rãnh lại làm giảm một phần ba diện tích tiếp xúc. Vậy là trên bề mặt nhẵn và khô, các gờ hầu như chẳng giúp gì.\n\nNăm 2020, một nhóm khác xét đến độ ẩm. Da bám tốt nhất khi hơi ẩm, không khô cũng không ướt. Trên các gờ có lỗ mồ hôi, còn các rãnh dẫn bớt nước thừa đi. Nhờ vậy độ ẩm có vẻ luôn vừa phải. Thế thì các gờ có lẽ vẫn giúp cầm nắm, chỉ là theo cách khác với người ta tưởng.\n\nVới xúc giác thì bằng chứng khá tốt. Năm 2021, các nhà nghiên cứu ghi lại tín hiệu của từng tế bào thần kinh trên cánh tay người, trong lúc những chấm nhỏ lướt qua đầu ngón tay. Các tế bào nhận ra chi tiết cỡ 0,4 milimét, gần bằng bề rộng của một gờ.\n\nCó vài gia đình hoàn toàn không có vân tay, vì một thay đổi ở một gen. Bàn tay họ vẫn khéo léo, tuy thường ít đổ mồ hôi hơn. Chỉ ở cửa khẩu họ mới phải chờ lâu hơn, khi máy đòi lấy dấu vân tay. Vì vậy tình trạng này có biệt danh là “bệnh chậm nhập cảnh”.",
+      "deep_dive": "Làm sao một hoa văn lần nào cũng ra khác nhau? Năm 2023, một nhóm do các nhà khoa học ở Edinburgh dẫn đầu tìm được lời giải. Một gờ vân tay khởi đầu gần giống một sợi lông. Tế bào da nhận tín hiệu bắt đầu và mọc xuống lớp sâu hơn. Nhưng rồi nửa sau của chương trình bị thiếu, nên thay vì một sợi lông, chỉ có một cái gờ ở lại.\n\nCách sắp xếp là do những chất lan trong da. Một loại bảo tế bào tạo gờ, loại kia kìm chúng lại. Khi hai bên như thế đối chọi nhau, các vằn tự hiện ra. Nhà toán học Alan Turing đã mô tả ý tưởng này năm 1952, và người ta cũng dùng nó để giải thích các sọc của cá ngựa vằn.\n\nCác vằn lan ra như sóng từ vài nơi trên ngón tay đang lớn. Chỗ các con sóng gặp nhau sẽ quyết định kiểu vân. Hình dáng đầu ngón và thời điểm cũng quan trọng. Nếu một con sóng khởi hành sớm hơn chút xíu, các đường sẽ gặp nhau ở chỗ khác. Những tình cờ li ti như vậy cộng dồn lại. Thế nên không có hai ngón tay nào ra y hệt nhau, kể cả trên cùng một bàn tay.\n\nNhờ đó, vân tay có ích để nhận ra một người. Năm 1880, Henry Faulds, một bác sĩ người Scotland làm việc ở Tokyo, đề nghị dùng nó để bắt trộm. Ngày nay nó mở khóa điện thoại. Nhưng dấu vết ở hiện trường thường bị nhòe hoặc thiếu, và phải có người so sánh. Những người phê bình chỉ ra rằng sai sót vẫn xảy ra, và chưa ai đo đủ kỹ xem bao nhiêu lần. Hoa văn có thể là duy nhất, còn lời phán đoán về nó là của con người.\n\nVậy đã có bằng chứng rằng trên Trái Đất không có hai người nào trùng vân tay chưa? Nói cho chặt chẽ thì chưa, vì chẳng ai so được hết mọi ngón tay. Chỉ là chưa có cặp trùng nào được xác nhận."
+    }
+  },
+  "didYouKnow": {
+    "en": "Koalas have fingerprints too, and so do monkeys and apes.",
+    "vi": "Gấu túi koala cũng có vân tay, khỉ và vượn cũng vậy."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ridge",
+        "vi": "gờ"
+      },
+      "meaning": {
+        "en": "A raised line, like a tiny hill that goes on and on.",
+        "vi": "Đường nhô lên, như một ngọn đồi tí hon kéo dài."
+      }
+    },
+    {
+      "term": {
+        "en": "whorl",
+        "vi": "hình xoáy"
+      },
+      "meaning": {
+        "en": "A pattern of lines that go round and round.",
+        "vi": "Hoa văn gồm những đường chạy vòng quanh."
+      }
+    },
+    {
+      "term": {
+        "en": "pattern",
+        "vi": "hoa văn"
+      },
+      "meaning": {
+        "en": "Lines or shapes that are arranged in a certain way.",
+        "vi": "Những đường nét hay hình được sắp xếp theo một kiểu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which animal has fingerprints too?",
+        "vi": "Con vật nào cũng có vân tay?"
+      },
+      "choices": [
+        {
+          "en": "The goldfish",
+          "vi": "Cá vàng"
+        },
+        {
+          "en": "The earthworm in the garden",
+          "vi": "Con giun đất trong vườn"
+        },
+        {
+          "en": "The koala",
+          "vi": "Gấu túi koala"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Its prints look a lot like ours.",
+        "vi": "Vân tay của nó trông rất giống của ta."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to your fingerprints as you grow?",
+        "vi": "Khi bạn lớn lên, vân tay thay đổi thế nào?"
+      },
+      "choices": [
+        {
+          "en": "They get a new pattern every year or so",
+          "vi": "Mỗi năm lại có hoa văn mới"
+        },
+        {
+          "en": "The pattern stays the same",
+          "vi": "Hoa văn vẫn như cũ"
+        },
+        {
+          "en": "They slowly vanish",
+          "vi": "Chúng biến mất dần"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "You keep them all your life.",
+        "vi": "Bạn giữ chúng suốt đời."
+      }
+    }
+  ],
+  "related": [
+    "how-touchscreens-feel-your-finger",
+    "why-fingers-wrinkle-in-water",
+    "why-nails-grow",
+    "how-skin-protects-you"
+  ],
+  "sources": [
+    {
+      "title": "MedlinePlus Genetics: Fingerprints",
+      "url": "https://medlineplus.gov/genetics/understanding/traits/fingerprints/"
+    },
+    {
+      "title": "Glover and others 2023: How the patterns form",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36764291/"
+    },
+    {
+      "title": "Warman and Ennos 2009: Fingerprints and grip",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19525427/"
+    },
+    {
+      "title": "Yum and others 2020: Ridges and moisture",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7749313/"
+    },
+    {
+      "title": "Jarocka and others 2021: Ridges and touch",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8055081/"
+    },
+    {
+      "title": "NOVA: Koalas have fingerprints",
+      "url": "https://www.pbs.org/wgbh/nova/article/koala-fingerprints"
+    },
+    {
+      "title": "Wikipedia: Fingerprint",
+      "url": "https://en.wikipedia.org/wiki/Fingerprint"
+    }
+  ]
+}
