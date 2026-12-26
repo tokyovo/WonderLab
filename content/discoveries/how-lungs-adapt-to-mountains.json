@@ -1,0 +1,208 @@
+{
+  "slug": "how-lungs-adapt-to-mountains",
+  "category": "human_body",
+  "color": "sky",
+  "icon": "🏔️",
+  "title": {
+    "en": "How Do Lungs Adapt to Mountains?",
+    "vi": "Phổi thích nghi với núi cao ra sao?"
+  },
+  "hook": {
+    "en": "About 80 million people live more than 2,500 meters up. How does the body manage there?",
+    "vi": "Khoảng 80 triệu người sống ở nơi cao hơn 2.500 mét. Ở đó, cơ thể xoay xở ra sao?"
+  },
+  "search": {
+    "en": [
+      "Everest",
+      "altitude",
+      "oxygen",
+      "thin air",
+      "climbing",
+      "Tibet",
+      "altitude sickness"
+    ],
+    "vi": [
+      "Everest",
+      "độ cao",
+      "oxy",
+      "không khí loãng",
+      "leo núi",
+      "Tây Tạng",
+      "say độ cao"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a child with a backpack in front of two snowy mountains. A circle at the bottom holds 15 red dots for oxygen, a circle at the top only 5",
+      "vi": "Hình vẽ một bạn nhỏ đeo ba lô trước hai ngọn núi phủ tuyết. Vòng tròn dưới chân núi có 15 chấm đỏ chỉ oxygen, vòng tròn trên đỉnh chỉ có 5"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How much oxygen is in a breath on top of Mount Everest?",
+      "vi": "Trên đỉnh Everest, mỗi hơi thở có bao nhiêu oxygen?"
+    },
+    "choices": [
+      {
+        "en": "A third of a breath at the sea",
+        "vi": "Một phần ba so với ở bờ biển"
+      },
+      {
+        "en": "Just as much as at the sea",
+        "vi": "Nhiều đúng bằng ở bờ biển"
+      },
+      {
+        "en": "Twice as much as at the sea",
+        "vi": "Nhiều gấp đôi ở bờ biển"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The air up there is very thin. That is why most climbers carry oxygen in bottles.",
+      "vi": "Không khí trên đó rất loãng. Vì thế phần lớn người leo núi mang theo bình oxygen."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You need oxygen, and it comes from the air. High in the mountains, the air is thin. So every breath brings less oxygen.\n\nYour body notices this right away. You breathe faster, and your heart beats faster. That is why even a few stairs can make you puff!\n\nIf you stay for some weeks, your body builds more red blood cells. They carry oxygen to every corner of you.\n\nGo up slowly, so your body has time. If your head hurts up there or you feel sick, tell an adult at once.",
+      "explorer": "Air is a mix of gases. About a fifth of it is oxygen, at the beach as well as on a summit. But up high, less air is pressing down from above, so its particles are farther apart. At 5,000 meters, a breath brings only about half as much oxygen.\n\nFirst your body breathes faster, and the heart pumps faster. Within a few days, some water leaves the blood, so the red blood cells are packed more closely. After some weeks there are really more of them. At 4,000 meters, all this takes about a month and a half.\n\nPeople who live up high often have bigger lungs. Researchers found this even in small children at 3,440 meters.\n\nIf you go up too fast, you can get altitude sickness, with a headache, dizziness, or an upset stomach. Then climb no higher, rest, and tell an adult. If it gets worse, you have to go down.",
+      "adult": "On a mountain vacation, the first night is often the worst. The body is just getting used to less oxygen.\n\nIt starts by breathing more. This also washes carbon dioxide out of the blood, and the kidneys need days to restore the balance. At the same time, the blood becomes thicker. In one experiment, its liquid part shrank by about 10 percent in four days. New red blood cells take weeks.\n\nAltitude sickness can begin above about 2,500 meters, usually 6 to 10 hours after arriving. Signs are a headache, no appetite, nausea, tiredness, dizziness, and bad sleep. Britain's health service, the NHS, advises: do not go higher, rest, and tell someone. If it is no better after a day or gets worse, go 300 to 1,000 meters lower.\n\nGet medical help immediately and go down if someone feels very unwell, is confused or unsteady, sees or hears things that are not there, is short of breath even at rest, coughs or brings up frothy or bloody spit, has blue or gray lips, skin, tongue, or nails, or is very sleepy and hard to wake.\n\nTo prevent it: spend a few days below 2,500 meters first. From 3,000 meters on, take a rest day every three to four days. Being fit is no reason to hurry. Before a trip with children or with an illness, ask your doctor.",
+      "deep_dive": "Ten climbers gave blood for science on their way up and down Mount Everest. The results came out in 2009. Up to 7,100 meters, their blood carried as much oxygen as at sea level, because it had become so rich in hemoglobin, the red substance that holds on to oxygen. At 8,400 meters, where only four samples were taken, it was about a quarter less.\n\nAbove 8,000 meters lies what climbers call the death zone. It is generally believed that nobody can get used to it. In 1978 Reinhold Messner and Peter Habeler reached the summit of Everest without bottled oxygen, for the first time.\n\nWhoever lives high up for good has other means. In the Andes, many people have especially much hemoglobin. Too much of it can make the blood thick and lead to illness. Many Tibetans have less of it, although they live just as high. One reason is a variant of the gene EPAS1.\n\nIts history is remarkable. It comes from the Denisovans, an extinct group of humans. According to a calculation from 2021, it entered the ancestors of today's Tibetans about 48,700 years ago, though the range is wide. For a long time it was of little use. Only later, perhaps 9,000 years ago, did it begin to spread, perhaps when people settled on the high plateau for good.\n\nHow big the difference is remains open. In 2024, researchers compared Sherpas and Nepalese from lower regions during six weeks at 5,400 meters. The blood of both groups reacted in much the same way. In another study, the kidneys of Sherpas balanced the blood better.\n\nAnd the lungs? In people who grow up at high altitude, they are larger on average, already in the first years of life. In that study, however, the difference was clear only in boys."
+    },
+    "vi": {
+      "kids": "Bạn cần oxygen, và oxygen có trong không khí. Trên núi cao, không khí loãng. Vì vậy mỗi hơi thở mang về ít oxygen hơn.\n\nCơ thể bạn nhận ra ngay điều đó. Bạn thở nhanh hơn, tim cũng đập nhanh hơn. Thế nên chỉ leo vài bậc thang thôi cũng đủ thở hổn hển!\n\nNếu bạn ở lại vài tuần, cơ thể sẽ tạo thêm hồng cầu. Chúng chở oxygen đến mọi ngóc ngách trong người bạn.\n\nHãy lên cao từ từ để cơ thể có thời gian. Nếu ở trên đó bạn đau đầu hay thấy buồn nôn, hãy nói ngay với người lớn.",
+      "explorer": "Không khí là hỗn hợp nhiều chất khí. Khoảng một phần năm trong đó là oxygen, ở bờ biển hay trên đỉnh núi cũng vậy. Nhưng càng lên cao, càng ít không khí đè từ trên xuống, nên các hạt khí cách nhau xa hơn. Ở độ cao 5.000 mét, một hơi thở chỉ đem lại chừng một nửa lượng oxygen.\n\nĐầu tiên, cơ thể bạn thở nhanh hơn và tim bơm nhanh hơn. Trong vài ngày, một phần nước rời khỏi máu, nên hồng cầu nằm sát nhau hơn. Sau vài tuần thì số hồng cầu tăng lên thật sự. Ở độ cao 4.000 mét, tất cả những việc này mất khoảng một tháng rưỡi.\n\nNhững người sống trên cao thường có phổi lớn hơn. Các nhà nghiên cứu thấy điều này ngay cả ở trẻ nhỏ sống tại nơi cao 3.440 mét.\n\nNếu lên quá nhanh, bạn có thể bị say độ cao: đau đầu, chóng mặt hoặc khó chịu trong bụng. Khi đó đừng leo cao thêm, hãy nghỉ và nói với người lớn. Nếu nặng hơn thì phải đi xuống.",
+      "adult": "Trong một chuyến nghỉ trên núi, đêm đầu tiên thường khó chịu nhất. Cơ thể đang làm quen với việc có ít oxygen hơn.\n\nNó bắt đầu bằng cách thở nhiều hơn. Việc này cũng đẩy bớt khí carbonic ra khỏi máu, và thận cần nhiều ngày để lập lại cân bằng. Cùng lúc đó, máu đặc lại. Trong một thí nghiệm, phần lỏng của máu giảm khoảng 10 phần trăm sau bốn ngày. Còn hồng cầu mới thì phải mất nhiều tuần.\n\nChứng say độ cao có thể xuất hiện từ khoảng 2.500 mét trở lên, thường là 6 đến 10 giờ sau khi đến nơi. Dấu hiệu là đau đầu, chán ăn, buồn nôn, mệt mỏi, chóng mặt và khó ngủ. Cơ quan y tế công của Anh, NHS, khuyên: không lên cao thêm, nghỉ ngơi và báo cho người đi cùng. Nếu sau một ngày không đỡ hoặc nặng lên, hãy xuống thấp hơn 300 đến 1.000 mét.\n\nHãy tìm trợ giúp y tế ngay lập tức và đi xuống nếu có người thấy rất mệt, lú lẫn hoặc đi không vững, nhìn hay nghe thấy những thứ không có thật, khó thở cả khi nghỉ, bị ho hoặc khạc ra đờm có bọt hay có máu, môi, da, lưỡi hoặc móng tay tái xanh hay xám, hoặc rất buồn ngủ và khó đánh thức.\n\nĐể phòng tránh: trước hết hãy ở vài ngày tại nơi thấp hơn 2.500 mét. Từ 3.000 mét trở lên, cứ ba đến bốn ngày lại nghỉ một ngày. Khỏe mạnh không phải là lý do để vội. Trước chuyến đi cùng trẻ em hoặc khi đang có bệnh, hãy hỏi bác sĩ.",
+      "deep_dive": "Mười nhà leo núi đã cho máu để làm nghiên cứu trên đường lên và xuống Everest. Kết quả được công bố năm 2009. Lên đến 7.100 mét, máu họ vẫn chở nhiều oxygen như ở ngang mực nước biển, vì đã trở nên rất giàu hemoglobin, chất màu đỏ giữ lấy oxygen. Ở 8.400 mét, nơi chỉ lấy được bốn mẫu, lượng oxygen ít hơn khoảng một phần tư.\n\nTrên 8.000 mét là nơi dân leo núi gọi là vùng tử thần. Người ta thường cho rằng không ai có thể quen với nơi đó. Năm 1978, Reinhold Messner và Peter Habeler lần đầu tiên lên đến đỉnh Everest mà không dùng bình oxygen.\n\nNhững người sống hẳn trên cao thì có cách khác. Ở dãy Andes, nhiều người có lượng hemoglobin đặc biệt cao. Quá nhiều chất này có thể làm máu đặc lại và gây bệnh. Nhiều người Tây Tạng lại có ít hơn, dù họ sống ở nơi cao chẳng kém. Một lý do là một biến thể của gen EPAS1.\n\nLịch sử của nó thật đáng chú ý. Nó đến từ người Denisova, một nhóm người đã tuyệt chủng. Theo một phép tính năm 2021, nó đi vào tổ tiên của người Tây Tạng ngày nay khoảng 48.700 năm trước, dù khoảng sai số rất rộng. Suốt một thời gian dài, nó chẳng có ích mấy. Mãi về sau, có lẽ 9.000 năm trước, nó mới bắt đầu lan rộng, có lẽ khi con người định cư lâu dài trên cao nguyên.\n\nSự khác biệt lớn đến đâu thì vẫn chưa rõ. Năm 2024, các nhà nghiên cứu so sánh người Sherpa với người Nepal từ vùng thấp hơn trong sáu tuần ở độ cao 5.400 mét. Máu của hai nhóm phản ứng gần như nhau. Trong một nghiên cứu khác, thận của người Sherpa giữ cân bằng cho máu tốt hơn.\n\nCòn phổi thì sao? Ở những người lớn lên trên cao, phổi trung bình lớn hơn, ngay từ những năm đầu đời. Tuy vậy, trong nghiên cứu ấy, khác biệt chỉ rõ ở các bé trai."
+    }
+  },
+  "didYouKnow": {
+    "en": "La Rinconada in Peru lies up to 5,100 meters high. It is the highest larger town where people live all year round!",
+    "vi": "La Rinconada ở Peru nằm ở độ cao tới 5.100 mét. Đó là thị trấn lớn cao nhất có người sống quanh năm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "oxygen",
+        "vi": "oxygen"
+      },
+      "meaning": {
+        "en": "A gas in the air that your body needs to live.",
+        "vi": "Chất khí trong không khí mà cơ thể cần để sống."
+      }
+    },
+    {
+      "term": {
+        "en": "altitude",
+        "vi": "độ cao"
+      },
+      "meaning": {
+        "en": "How high a place is above the sea.",
+        "vi": "Một nơi cao bao nhiêu so với mặt biển."
+      }
+    },
+    {
+      "term": {
+        "en": "to adapt",
+        "vi": "thích nghi"
+      },
+      "meaning": {
+        "en": "To change so that you fit in better with a place.",
+        "vi": "Thay đổi để hợp hơn với một nơi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does your body do right away in thin air?",
+        "vi": "Khi gặp không khí loãng, cơ thể bạn làm gì ngay?"
+      },
+      "choices": [
+        {
+          "en": "It falls asleep",
+          "vi": "Lăn ra ngủ"
+        },
+        {
+          "en": "It stops the heart",
+          "vi": "Cho tim nghỉ đập"
+        },
+        {
+          "en": "It breathes faster",
+          "vi": "Thở nhanh hơn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "More breaths bring in more air. The heart beats faster, too.",
+        "vi": "Thở nhiều hơn thì lấy được nhiều không khí hơn. Tim cũng đập nhanh hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "What does your body build more of after some weeks?",
+        "vi": "Sau vài tuần, cơ thể bạn tạo thêm thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "Teeth and fingernails",
+          "vi": "Răng và móng tay"
+        },
+        {
+          "en": "Red blood cells",
+          "vi": "Hồng cầu"
+        },
+        {
+          "en": "Thick fur",
+          "vi": "Bộ lông dày"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They carry the oxygen through your body.",
+        "vi": "Chúng chở oxygen đi khắp cơ thể bạn."
+      }
+    }
+  ],
+  "related": [
+    "how-you-breathe",
+    "why-blood-is-red",
+    "how-blood-flows",
+    "how-free-divers-hold-breath"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Altitude sickness",
+      "url": "https://www.nhs.uk/conditions/altitude-sickness/"
+    },
+    {
+      "title": "New England Journal of Medicine: Oxygen in climbers on Mount Everest",
+      "url": "https://doi.org/10.1056/nejmoa0801581"
+    },
+    {
+      "title": "Pediatric Pulmonology: Lung volume in infants at high altitude",
+      "url": "https://doi.org/10.1002/ppul.22764"
+    },
+    {
+      "title": "Journal of Physiology: Plasma volume at 3500 m",
+      "url": "https://doi.org/10.1113/jp280601"
+    },
+    {
+      "title": "Journal of Applied Physiology: Sherpas at 5,400 m",
+      "url": "https://doi.org/10.1152/japplphysiol.00247.2024"
+    },
+    {
+      "title": "PNAS: The Denisovan EPAS1 haplotype in Tibetans",
+      "url": "https://doi.org/10.1073/pnas.2020803118"
+    },
+    {
+      "title": "Wikipedia: Effects of high altitude on humans",
+      "url": "https://en.wikipedia.org/wiki/Effects_of_high_altitude_on_humans"
+    },
+    {
+      "title": "Wikipedia: High-altitude adaptation in humans",
+      "url": "https://en.wikipedia.org/wiki/High-altitude_adaptation_in_humans"
+    }
+  ]
+}

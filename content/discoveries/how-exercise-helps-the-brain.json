@@ -1,0 +1,208 @@
+{
+  "slug": "how-exercise-helps-the-brain",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "🏃",
+  "title": {
+    "en": "How Does Exercise Help the Brain?",
+    "vi": "Vận động có ích gì cho não?"
+  },
+  "hook": {
+    "en": "When your legs work hard, your brain gets an extra kind of fuel!",
+    "vi": "Khi đôi chân làm việc hăng say, não được thêm một loại nhiên liệu!"
+  },
+  "search": {
+    "en": [
+      "sport",
+      "running",
+      "fitness",
+      "memory",
+      "creativity",
+      "hippocampus",
+      "PE class"
+    ],
+    "vi": [
+      "thể dục",
+      "thể thao",
+      "chạy bộ",
+      "trí nhớ",
+      "sáng tạo",
+      "hồi hải mã",
+      "đi bộ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of the same child twice. Sitting at a table there is one light bulb overhead, walking on a path there are four",
+      "vi": "Hình vẽ cùng một bạn nhỏ hai lần. Khi ngồi ở bàn, trên đầu có một bóng đèn sáng, khi đi bộ trên đường thì có bốn"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Adults looked for new uses for everyday things, first sitting, then walking. How many of 10 did better while walking?",
+      "vi": "Người lớn tìm cách dùng mới cho đồ vật hằng ngày, lúc đầu ngồi, sau đó đi bộ. Cứ 10 người thì mấy người làm tốt hơn khi đi bộ?"
+    },
+    "choices": [
+      {
+        "en": "About 2 of them",
+        "vi": "Khoảng 2 người"
+      },
+      {
+        "en": "About 5 of them",
+        "vi": "Khoảng 5 người"
+      },
+      {
+        "en": "About 8 of them",
+        "vi": "Khoảng 8 người"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "While walking, they came up with more unusual ideas, even on a treadmill indoors!",
+      "vi": "Khi đi bộ, họ nghĩ ra nhiều ý tưởng lạ hơn, kể cả khi đi trên máy trong nhà!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You need a good idea, but none will come? Get up and walk around a little!\n\nResearchers asked adults to think of new uses for ordinary things. First they sat. Then they walked. While walking, most of them had more ideas!\n\nMoving is good for your brain in other ways too. It can lift your mood and help you sleep well at night. And your working muscles make a stuff that the brain can use as fuel.\n\nSo run, dance, jump, or ride your bike. Anything that is fun counts!",
+      "explorer": "Your brain has no muscles. Still, it notices when your body moves.\n\nOne example is ideas. In a test from 2014, adults had to find unusual uses for everyday things. About 8 out of 10 did better while walking than while sitting. For puzzles with only one right answer, walking did not help most people.\n\nWhen muscles work hard, they make lactate. The blood carries it to the brain, and the brain burns it as fuel, next to its usual sugar.\n\nExercise can also improve your mood and your sleep. Both are good for learning. And many studies found that memory and attention get a little better. How much is still argued about.\n\nFor ages 5 to 18, the British health service NHS suggests about an hour of movement a day on average. Walking to school, playing tag, and dancing all count.",
+      "adult": "“Exercise makes you smart” is a sentence that sounds good on posters. What do the studies really show?\n\nThe clearest finding is one for people who are stuck. In 2014, two researchers had adults think up new uses for everyday things. While walking, 81 percent of them came up with better results than while sitting, even on a treadmill indoors. A review from 2026 with about 1,000 participants supports this. For tasks that have only one solution, however, no clear benefit was seen.\n\nWith memory and concentration, it is more complicated. A large overview from 2025 combined the results of more than 2,700 trials and found small to medium gains, with children and teenagers gaining more in memory than adults. Another team had warned two years earlier: small studies with nice results are published more often, and if you correct for that, almost nothing is left of the effect in healthy people.\n\nWhat nobody disputes is the rest. Exercise is good for the heart, muscles, and bones, and it often helps with mood and sleep. A child who has slept well and is in a good mood learns more easily.\n\nThe NHS recommends an average of at least 60 minutes a day for ages 5 to 18, and it need not be sport. For children with a disability it suggests about 20 minutes a day, in small portions if needed.",
+      "deep_dive": "How could legs talk to a brain? Several routes are being studied.\n\nOne is fuel. The brain normally lives on glucose. When muscles work hard, they release lactate, long seen as mere waste. In a study from 2025, 13 adults cycled while researchers compared the blood flowing into the brain with the blood flowing out. The more lactate there was, the more of it the brain burned, and the less sugar it used. At the highest level, lactate covered about a quarter of the need.\n\nA second route is growth. Exercise makes the body release substances that help nerve cells and small blood vessels. In 2011 this seemed to have a visible result. In 120 older adults, a region important for memory, the hippocampus, had grown by 2 percent after training, while it shrank in the comparison group. The study became famous. But in 2025, 12 studies with 774 older people were pooled, many of them ill or at risk of memory loss. No reliable growth could be found.\n\nThat is how science often goes: a striking first result, then more careful counting. It is the same with school. Pooled trials with children aged 6 to 12 point to better math results after exercise programs, but the authors themselves call the certainty low.\n\nThe effect on ideas has held up better so far. A review from 2026 covers 23 studies, most of them with students. Walking clearly helped people find many different ideas. Whether it helps to pick the best one remains unclear. Nor is it known exactly why walking works.\n\nSo a fair summary would be this: moving is certainly healthy, it probably helps thinking a little, and it is a cheap trick when ideas will not come. It does not replace practice or sleep."
+    },
+    "vi": {
+      "kids": "Bạn cần một ý tưởng hay mà nghĩ mãi không ra? Hãy đứng dậy đi vài vòng xem!\n\nCác nhà nghiên cứu nhờ người lớn nghĩ ra cách dùng mới cho những đồ vật quen thuộc. Lúc đầu họ ngồi. Sau đó họ đi bộ. Khi đi bộ, đa số nghĩ ra nhiều ý hơn hẳn!\n\nVận động còn tốt cho não theo cách khác nữa. Nó giúp bạn vui hơn và đêm ngủ ngon hơn. Khi làm việc, cơ bắp còn tạo ra một chất mà não dùng làm nhiên liệu được.\n\nVậy thì cứ chạy, nhảy múa, nhảy dây hay đạp xe nhé. Trò nào vui cũng được tính!",
+      "explorer": "Não của bạn không có cơ bắp. Thế mà nó vẫn nhận ra khi cơ thể vận động.\n\nMột ví dụ là chuyện nghĩ ra ý tưởng. Trong một thí nghiệm năm 2014, người lớn phải tìm ra những cách dùng khác thường cho đồ vật hằng ngày. Cứ 10 người thì khoảng 8 người làm tốt hơn khi đi bộ so với khi ngồi. Còn với câu đố chỉ có một đáp án, đi bộ không giúp gì cho phần lớn mọi người.\n\nKhi làm việc nặng, cơ bắp tạo ra lactat. Máu đưa chất này lên não, và não đốt nó làm nhiên liệu, bên cạnh thứ đường quen thuộc.\n\nVận động cũng có thể giúp bạn vui hơn và ngủ ngon hơn. Cả hai đều tốt cho việc học. Nhiều nghiên cứu còn thấy trí nhớ và sự tập trung khá lên một chút. Khá lên bao nhiêu thì vẫn đang tranh luận.\n\nVới lứa tuổi từ 5 đến 18, cơ quan y tế Anh NHS khuyên nên vận động trung bình khoảng một tiếng mỗi ngày. Đi bộ đến trường, chơi đuổi bắt hay nhảy múa đều được tính.",
+      "adult": "“Tập thể dục giúp thông minh hơn” là câu nghe rất hay trên áp phích. Nhưng các nghiên cứu thật sự cho thấy điều gì?\n\nKết quả rõ nhất dành cho những ai đang bí ý tưởng. Năm 2014, hai nhà nghiên cứu nhờ người lớn nghĩ ra cách dùng mới cho đồ vật hằng ngày. Khi đi bộ, 81 phần trăm số người làm tốt hơn lúc ngồi, kể cả khi đi trên máy trong nhà. Một bài tổng quan năm 2026 với khoảng 1.000 người tham gia cũng ủng hộ điều này. Tuy vậy, với bài toán chỉ có một lời giải thì không thấy ích lợi rõ ràng.\n\nVới trí nhớ và sự tập trung, câu chuyện phức tạp hơn. Một bài tổng hợp lớn năm 2025 gộp kết quả của hơn 2.700 thử nghiệm và thấy mức cải thiện từ nhỏ đến vừa, trong đó trẻ em và thiếu niên cải thiện trí nhớ nhiều hơn người lớn. Nhưng hai năm trước đó, một nhóm khác đã cảnh báo: những nghiên cứu nhỏ có kết quả đẹp thường dễ được đăng hơn, và nếu tính cả điều đó thì ở người khỏe mạnh hầu như chẳng còn tác dụng gì.\n\nPhần còn lại thì không ai cãi. Vận động tốt cho tim, cơ và xương, lại thường giúp tâm trạng và giấc ngủ. Một đứa trẻ ngủ đủ và đang vui thì học dễ vào hơn.\n\nNHS khuyên lứa tuổi từ 5 đến 18 vận động trung bình ít nhất 60 phút mỗi ngày, và không nhất thiết phải là thể thao. Với trẻ khuyết tật, cơ quan này gợi ý khoảng 20 phút mỗi ngày, có thể chia nhỏ nếu cần.",
+      "deep_dive": "Đôi chân “nói chuyện” với não bằng cách nào? Người ta đang nghiên cứu vài con đường.\n\nMột là nhiên liệu. Bình thường não sống nhờ glucozơ. Khi làm việc nặng, cơ bắp thải ra lactat, thứ mà suốt một thời gian dài chỉ bị coi là chất thải. Trong một nghiên cứu năm 2025, 13 người lớn đạp xe trong khi các nhà khoa học so sánh máu chảy vào não với máu chảy ra. Càng có nhiều lactat thì não càng đốt nhiều chất này và dùng ít đường hơn. Ở mức cao nhất, lactat đáp ứng khoảng một phần tư nhu cầu.\n\nCon đường thứ hai là sự phát triển. Khi vận động, cơ thể tiết ra những chất giúp ích cho tế bào thần kinh và mạch máu nhỏ. Năm 2011, dường như người ta đã nhìn thấy kết quả. Ở 120 người lớn tuổi, vùng não quan trọng cho trí nhớ gọi là hồi hải mã lớn thêm 2 phần trăm sau thời gian tập, còn ở nhóm so sánh thì nó teo đi. Nghiên cứu này trở nên nổi tiếng. Nhưng năm 2025, người ta gộp 12 nghiên cứu với 774 người lớn tuổi, nhiều người trong số đó có bệnh hoặc dễ bị giảm trí nhớ. Lần này không thấy mức tăng nào đáng tin cậy.\n\nKhoa học thường diễn ra như vậy: đầu tiên là một kết quả gây chú ý, sau đó là những lần đếm cẩn thận hơn. Chuyện học ở trường cũng thế. Khi gộp các thử nghiệm với trẻ từ 6 đến 12 tuổi, kết quả môn toán có vẻ tốt hơn sau các chương trình vận động, nhưng chính các tác giả nói độ chắc chắn còn thấp.\n\nTác dụng đối với ý tưởng thì đến nay đứng vững hơn. Một bài tổng quan năm 2026 xem xét 23 nghiên cứu, đa số làm với sinh viên. Đi bộ giúp người ta tìm ra nhiều ý khác nhau một cách rõ rệt. Nó có giúp chọn ra ý hay nhất không thì chưa rõ. Vì sao đi bộ lại có tác dụng, người ta cũng chưa biết chính xác.\n\nVậy nói cho công bằng thì thế này: vận động chắc chắn tốt cho sức khỏe, có lẽ giúp suy nghĩ tốt hơn một chút, và là mẹo rẻ tiền khi bí ý tưởng. Nó không thay được việc luyện tập hay giấc ngủ."
+    }
+  },
+  "didYouKnow": {
+    "en": "When 13 adults pedaled hard, up to about a quarter of their brain's fuel was lactate from the blood!",
+    "vi": "Khi 13 người lớn đạp xe thật hăng, có lúc khoảng một phần tư nhiên liệu của não là lactat trong máu!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "exercise",
+        "vi": "vận động"
+      },
+      "meaning": {
+        "en": "Moving your body so that it stays strong and well.",
+        "vi": "Cử động cơ thể để khỏe mạnh."
+      }
+    },
+    {
+      "term": {
+        "en": "fuel",
+        "vi": "nhiên liệu"
+      },
+      "meaning": {
+        "en": "Something that is burned to get energy.",
+        "vi": "Thứ được đốt để lấy năng lượng."
+      }
+    },
+    {
+      "term": {
+        "en": "mood",
+        "vi": "tâm trạng"
+      },
+      "meaning": {
+        "en": "How you feel, for example happy or grumpy.",
+        "vi": "Bạn đang thấy thế nào, chẳng hạn vui hay cáu kỉnh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What can moving during the day help with at night?",
+        "vi": "Ban ngày vận động thì ban đêm được ích gì?"
+      },
+      "choices": [
+        {
+          "en": "Sleeping well",
+          "vi": "Ngủ ngon"
+        },
+        {
+          "en": "Seeing in the dark",
+          "vi": "Nhìn được trong tối"
+        },
+        {
+          "en": "Growing new teeth",
+          "vi": "Mọc thêm răng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Exercise often helps people sleep, and it can lift the mood too.",
+        "vi": "Vận động thường giúp ngủ ngon và cũng làm bạn vui hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "What do working muscles make for the brain?",
+        "vi": "Khi làm việc, cơ bắp tạo ra gì cho não?"
+      },
+      "choices": [
+        {
+          "en": "Lots of little dreams",
+          "vi": "Những giấc mơ nho nhỏ"
+        },
+        {
+          "en": "A kind of fuel",
+          "vi": "Một loại nhiên liệu"
+        },
+        {
+          "en": "Fresh cold water",
+          "vi": "Nước mát"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It is called lactate. The blood carries it to the brain.",
+        "vi": "Chất đó gọi là lactat. Máu đưa nó lên não."
+      }
+    }
+  ],
+  "related": [
+    "how-muscles-get-strong",
+    "why-your-brain-uses-so-much-energy",
+    "how-memory-works",
+    "why-practice-works"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Physical activity for ages 5 to 18",
+      "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-children-and-young-people/"
+    },
+    {
+      "title": "Harvard Health: Regular exercise changes the brain",
+      "url": "https://www.health.harvard.edu/blog/regular-exercise-changes-brain-improve-memory-thinking-skills-201404097110"
+    },
+    {
+      "title": "Journal of Experimental Psychology: Give your ideas some legs",
+      "url": "https://doi.org/10.1037/a0036577"
+    },
+    {
+      "title": "PLOS ONE: Walking and creative thinking, a review",
+      "url": "https://doi.org/10.1371/journal.pone.0347878"
+    },
+    {
+      "title": "British Journal of Sports Medicine: Exercise, memory and thinking",
+      "url": "https://doi.org/10.1136/bjsports-2024-108589"
+    },
+    {
+      "title": "Nature Human Behaviour: Exercise and cognition, a critical review",
+      "url": "https://doi.org/10.1038/s41562-023-01554-4"
+    },
+    {
+      "title": "Medicine: Exercise and the size of the hippocampus",
+      "url": "https://doi.org/10.1097/md.0000000000046333"
+    },
+    {
+      "title": "The Journal of Physiology: Lactate as brain fuel",
+      "url": "https://doi.org/10.1113/jp289216"
+    }
+  ]
+}

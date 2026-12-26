@@ -1,0 +1,208 @@
+{
+  "slug": "why-we-forget-names",
+  "category": "human_body",
+  "color": "ocean",
+  "icon": "🏷️",
+  "title": {
+    "en": "Why Do We Forget Names?",
+    "vi": "Vì sao ta hay quên tên người khác?"
+  },
+  "hook": {
+    "en": "You know the face, the voice, even the dog. But what is that person called?",
+    "vi": "Mặt thì nhớ, giọng thì nhớ, cả con chó của họ cũng nhớ. Nhưng người ấy tên gì nhỉ?"
+  },
+  "search": {
+    "en": [
+      "name",
+      "face",
+      "memory",
+      "forgetting",
+      "tip of the tongue",
+      "remember",
+      "new friends"
+    ],
+    "vi": [
+      "tên gọi",
+      "khuôn mặt",
+      "trí nhớ",
+      "đãng trí",
+      "nhớ mặt",
+      "bạn mới",
+      "làm quen"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of the same man's picture twice, once above a name tag that says Baker and once above bread and flour. A child thinks with three question marks",
+      "vi": "Hình vẽ ảnh của cùng một người đàn ông hai lần, một ảnh có bảng tên Baker, một ảnh có bánh mì và bột. Một bạn nhỏ đang nghĩ, trên đầu có ba dấu hỏi"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Now think of faces instead. About how many faces does an adult know on average?",
+      "vi": "Giờ hãy nghĩ đến khuôn mặt. Trung bình một người lớn biết khoảng bao nhiêu khuôn mặt?"
+    },
+    "choices": [
+      {
+        "en": "About 50",
+        "vi": "Khoảng 50"
+      },
+      {
+        "en": "About 500",
+        "vi": "Khoảng 500"
+      },
+      {
+        "en": "About 5,000",
+        "vi": "Khoảng 5.000"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Family, friends, neighbors, people from TV: it adds up! For some it is only 1,000, for others up to 10,000.",
+      "vi": "Gia đình, bạn bè, hàng xóm, người trên ti vi: cộng lại nhiều lắm! Có người chỉ biết 1.000, có người biết tới 10.000."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "“Hello! I know you! You are... um...” The name is gone. This happens to everybody.\n\nA name does not tell you much. If somebody bakes bread, you can picture flour and a warm oven. But a Tom could look like anybody. So your brain has little to hold on to.\n\nIt is easier with a trick. Say the name out loud: “Hi, Mai!” Then think of a picture that goes with it. Later, ask yourself: what was her name?\n\nAnd if you forget it anyway? Just ask again, kindly. That is no shame!",
+      "explorer": "Your memory works like a net. The more threads lead to something, the easier it is to find.\n\nMany threads lead to a job. A baker gets up early, smells of bread, and wears an apron. But what leads to the name Baker? Almost nothing. In an experiment, people saw faces and learned either a name or a job for each one. The jobs were remembered better, even when it was exactly the same word!\n\nFaces, on the other hand, we are good at. Researchers estimate that adults know about 5,000 of them on average. So you often notice: I know this person! Only the name is missing.\n\nWhat helps? Repeating is good, but asking yourself is better. In a name game, people had to recall the names of the others in the group again and again. Even 11 months later, they knew more names than people who had been introduced in pairs.",
+      "adult": "It is embarrassing to stand in front of a friendly face whose name will not come. It is not a sign of rudeness. Names are a special case for memory.\n\nResearchers showed this with a neat trick. Some participants learned that the man in the picture was called Baker, and others learned that he was a baker. The word is the same, but the job was remembered better. When a team repeated this in 2005, young and older people alike forgot more names than jobs. A job is linked with images, smells, and stories. A name says almost nothing about its owner.\n\nNames that do say something stick better. In another study, older people came up with Snow White more easily than with Charlie Brown.\n\nThere is also the well-known call through the house: “Lan... no, Minh... no, you there!” In studies with more than 1,700 participants, people mostly mixed up names within the same group. A child gets the name of a brother or sister, and a friend that of another friend. The mind has found the right drawer, but it grabbed the wrong card.\n\nWhat helps with new names? Say it aloud, link it with an image, and test yourself a little later. That works better than hearing it again and again.\n\nWith age, names slip away more often. Everybody forgets things now and then. But if memory problems get in the way of daily life, a doctor should be asked.",
+      "deep_dive": "Say you know exactly who you mean. You know what she does, where you met her, perhaps even the first letter of her name. But the word itself does not come. Researchers call this a tip-of-the-tongue state. Of 51 languages looked at in one study, 45 have a phrase for it that mentions the tongue, the mouth, or the throat.\n\nThe state shows that a word is stored in at least two parts: what it means and how it sounds. Normally one leads to the other at once. With names, the path is narrow. For an ordinary word, there are usually many links and sometimes even a substitute: if you cannot think of “sofa”, you say “couch”. For a person's name there is no second word.\n\nOne idea is that the path to the sound becomes weak if it is seldom used. That would explain why names of people we have not seen for a long time are often affected, and why it happens more with age. Another idea is that similar words push themselves in front. So far there is little evidence for that one, partly because it is hard to measure.\n\nIt gets odd when the same name keeps failing. In a series of experiments, people who got stuck on a word were more likely to get stuck on it again a week later. It seems that the brain practices the dead end, too. If they found the word in the end, perhaps with the help of a few letters, this became less likely.\n\nSo do not torture yourself for minutes. Look it up, or ask, and then say it once yourself.\n\nA word on numbers: that adults know about 5,000 faces is an estimate from a study with 25 people. The range was wide, from about 1,000 to 10,000."
+    },
+    "vi": {
+      "kids": "“Chào bạn! Mình biết bạn mà! Bạn là... ơ...” Cái tên bay đâu mất rồi. Ai cũng từng bị như thế.\n\nMột cái tên chẳng kể cho ta được mấy điều. Nếu ai đó làm bánh mì, bạn hình dung ngay ra bột và lò nướng nóng hổi. Nhưng một người tên Nam thì trông thế nào cũng được. Vì vậy não chẳng có mấy chỗ để bám vào.\n\nCó mẹo này giúp dễ hơn. Hãy nói to cái tên: “Chào Mai!” Rồi nghĩ ra một hình ảnh hợp với tên ấy. Lát sau tự hỏi lại: bạn ấy tên gì nhỉ?\n\nLỡ quên thì sao? Cứ lịch sự hỏi lại thôi. Chẳng có gì phải xấu hổ cả!",
+      "explorer": "Trí nhớ của bạn giống như một tấm lưới. Càng nhiều sợi dây dẫn đến một thứ thì càng dễ tìm ra nó.\n\nCó rất nhiều sợi dây dẫn đến một nghề. Người thợ làm bánh dậy sớm, thơm mùi bánh, đeo tạp dề. Còn thứ gì dẫn đến cái tên Baker? Gần như không có gì. Trong một thí nghiệm, người tham gia xem các khuôn mặt và học tên hoặc nghề của từng người. Nghề được nhớ tốt hơn, kể cả khi đó là đúng cùng một từ!\n\nCòn với khuôn mặt thì chúng ta rất giỏi. Các nhà nghiên cứu ước tính trung bình mỗi người lớn biết khoảng 5.000 khuôn mặt. Vì thế bạn hay nhận ra ngay: mình biết người này! Chỉ thiếu mỗi cái tên.\n\nĐiều gì có ích? Lặp lại thì tốt, nhưng tự hỏi mình thì tốt hơn. Trong một trò chơi đọc tên, mọi người phải nhiều lần tự nhớ lại tên của những người khác trong nhóm. Đến 11 tháng sau, họ vẫn nhớ nhiều tên hơn những người chỉ làm quen theo từng cặp.",
+      "adult": "Thật ngượng khi đứng trước một gương mặt thân thiện mà mãi không nhớ ra tên. Đó không phải là bất lịch sự. Với trí nhớ, tên người là một trường hợp đặc biệt.\n\nCác nhà nghiên cứu đã chứng minh điều này bằng một mẹo hay. Một số người được cho biết người đàn ông trong ảnh tên là Baker, số khác được cho biết ông là “baker”, tức thợ làm bánh. Cùng một từ, nhưng nghề được nhớ tốt hơn. Khi một nhóm làm lại thí nghiệm vào năm 2005, cả người trẻ lẫn người lớn tuổi đều quên tên nhiều hơn quên nghề. Nghề gắn với hình ảnh, mùi vị và câu chuyện. Còn cái tên hầu như chẳng nói gì về chủ nhân của nó.\n\nNhững cái tên có nghĩa thì dễ nhớ hơn. Trong một nghiên cứu khác, người lớn tuổi nhớ ra tên Bạch Tuyết dễ hơn tên Charlie Brown.\n\nRồi còn tiếng gọi quen thuộc trong nhà: “Lan... à không, Minh... à không, con kia!” Trong các nghiên cứu với hơn 1.700 người, ta thường gọi nhầm tên trong cùng một nhóm. Con cái bị gọi bằng tên anh chị em, bạn này bị gọi bằng tên bạn khác. Trí nhớ đã mở đúng ngăn kéo, chỉ rút nhầm tấm thẻ.\n\nLàm sao để nhớ tên mới? Hãy nói to cái tên ấy, gắn nó với một hình ảnh, rồi lát sau tự nhớ lại. Tự kiểm tra mình hiệu quả hơn là nghe đi nghe lại.\n\nCàng lớn tuổi, ta càng hay quên tên. Thỉnh thoảng quên thì ai cũng có. Nhưng nếu chuyện trí nhớ gây trở ngại cho cuộc sống hằng ngày thì nên đi hỏi bác sĩ.",
+      "deep_dive": "Giả sử bạn biết chính xác mình đang nghĩ đến ai. Bạn biết cô ấy làm nghề gì, gặp ở đâu, có khi còn nhớ cả chữ cái đầu của tên. Nhưng chính cái tên thì không chịu ra. Tiếng Việt nói là “ở ngay đầu lưỡi”, và các nhà nghiên cứu cũng gọi như thế. Trong 51 ngôn ngữ được xem xét ở một nghiên cứu, 45 ngôn ngữ có cách nói tương tự nhắc đến lưỡi, miệng hoặc cổ họng.\n\nTrạng thái này cho thấy một từ được cất ít nhất thành hai phần: nghĩa và âm. Bình thường phần này dẫn ngay đến phần kia. Với tên người, con đường ấy rất hẹp. Một từ thông thường thì có nhiều mối nối, đôi khi còn có từ thay thế: không nhớ ra “xà phòng” thì bạn nói “xà bông”. Còn tên một người thì chẳng có từ thứ hai nào.\n\nMột ý kiến cho rằng con đường dẫn đến âm thanh yếu đi khi ít được dùng. Điều đó có thể giải thích vì sao ta hay quên tên những người lâu không gặp, và vì sao tuổi càng cao càng hay bị. Ý kiến khác cho rằng những từ na ná nhau chen lên phía trước. Đến nay còn ít bằng chứng cho ý này, một phần vì nó khó đo được.\n\nKỳ lạ nhất là khi cứ quên mãi đúng một cái tên. Trong một loạt thí nghiệm, ai đã bí ở một từ thì một tuần sau dễ lại bí ở chính từ đó. Có vẻ não cũng luyện tập cả ngõ cụt. Nếu cuối cùng họ tìm ra từ ấy, chẳng hạn nhờ gợi ý vài chữ cái, thì chuyện này ít xảy ra hơn.\n\nVậy đừng hành hạ mình suốt mấy phút liền. Hãy tra cứu hoặc hỏi, rồi tự mình nói lại một lần.\n\nNói thêm về con số: chuyện người lớn biết khoảng 5.000 khuôn mặt là ước tính từ một nghiên cứu với 25 người. Chênh lệch rất lớn, từ khoảng 1.000 đến 10.000."
+    }
+  },
+  "didYouKnow": {
+    "en": "People know about 5,000 faces on average. No wonder that some of the names get lost!",
+    "vi": "Trung bình mỗi người biết khoảng 5.000 khuôn mặt. Thảo nào có vài cái tên bị thất lạc!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "memory",
+        "vi": "trí nhớ"
+      },
+      "meaning": {
+        "en": "What your brain uses to keep things you have learned.",
+        "vi": "Thứ giúp não giữ lại những điều đã học."
+      }
+    },
+    {
+      "term": {
+        "en": "job",
+        "vi": "nghề"
+      },
+      "meaning": {
+        "en": "The work a person does.",
+        "vi": "Công việc mà một người làm."
+      }
+    },
+    {
+      "term": {
+        "en": "stranger",
+        "vi": "người lạ"
+      },
+      "meaning": {
+        "en": "A person you do not know.",
+        "vi": "Người mà bạn không quen."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why are names hard to remember?",
+        "vi": "Vì sao tên người khó nhớ?"
+      },
+      "choices": [
+        {
+          "en": "They tell us very little",
+          "vi": "Vì tên kể rất ít"
+        },
+        {
+          "en": "They are all very long",
+          "vi": "Vì tên nào cũng dài"
+        },
+        {
+          "en": "They change every week",
+          "vi": "Vì tên đổi hằng tuần"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A name gives your brain little to hold on to. A job makes you think of many things.",
+        "vi": "Cái tên cho não rất ít chỗ để bám. Còn nghề thì gợi ra nhiều thứ."
+      }
+    },
+    {
+      "question": {
+        "en": "You have just met Mai. What helps you remember her name?",
+        "vi": "Bạn vừa làm quen với Mai. Điều gì giúp bạn nhớ tên bạn ấy?"
+      },
+      "choices": [
+        {
+          "en": "Looking at her shoes",
+          "vi": "Nhìn đôi giày của Mai"
+        },
+        {
+          "en": "Saying it out loud",
+          "vi": "Nói to cái tên ấy"
+        },
+        {
+          "en": "Closing both eyes",
+          "vi": "Nhắm cả hai mắt lại"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Say it, picture something that goes with it, and ask yourself again later.",
+        "vi": "Hãy nói ra, nghĩ đến một hình ảnh hợp với tên, rồi lát sau tự hỏi lại."
+      }
+    }
+  ],
+  "related": [
+    "how-memory-works",
+    "why-practice-works",
+    "how-attention-works",
+    "how-you-learn-to-talk"
+  ],
+  "sources": [
+    {
+      "title": "UCLA, Quarterly Journal of Experimental Psychology: Memory for proper names",
+      "url": "https://castel.psych.ucla.edu/wp-content/uploads/sites/111/2016/11/QJEP2005.pdf"
+    },
+    {
+      "title": "Journals of Gerontology: Charlie Brown versus Snow White",
+      "url": "https://doi.org/10.1093/geronb/62.4.p201"
+    },
+    {
+      "title": "Journal of Experimental Psychology: The name game",
+      "url": "https://doi.org/10.1037//1076-898x.6.2.124"
+    },
+    {
+      "title": "Proceedings of the Royal Society B: How many faces do people know?",
+      "url": "https://doi.org/10.1098/rspb.2018.1319"
+    },
+    {
+      "title": "Memory & Cognition: All my children",
+      "url": "https://doi.org/10.3758/s13421-016-0613-z"
+    },
+    {
+      "title": "Psychonomic Bulletin & Review: The production effect",
+      "url": "https://doi.org/10.3758/s13423-025-02847-7"
+    },
+    {
+      "title": "Cognition: Tip-of-the-tongue states reoccur",
+      "url": "https://doi.org/10.1016/j.cognition.2015.05.019"
+    },
+    {
+      "title": "Wikipedia: Tip of the tongue",
+      "url": "https://en.wikipedia.org/wiki/Tip_of_the_tongue"
+    }
+  ]
+}
