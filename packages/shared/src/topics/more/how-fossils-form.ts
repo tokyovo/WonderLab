@@ -106,7 +106,7 @@ export const howFossilsForm = defineTopic({
       kids: {
         title: "How does a bone turn to stone?",
         dek: "Mud hides it, water fills it, and wind and rain bring it back.",
-        body: "Long ago, a dinosaur died beside a river. Its soft parts rotted away, but the bones stayed. Then mud covered them like a blanket.\n\nMore mud came, layer after layer. The layers got heavy and turned to rock.\n\nWater trickled through the bones. It left behind tiny bits of mineral, and slowly the bones became stony.\n\nMillions of years went by. The land was pushed up. Rain and wind wore the rock away. One day somebody looked down and said, \"Wow, a fossil!\"",
+        body: "Long ago, a dinosaur died beside a river. Its soft parts rotted away, but the bones stayed. Then mud covered them like a blanket.\n\nMore mud came, layer after layer. The layers got heavy and turned to rock.\n\nWater trickled through the bones. It left behind tiny bits of mineral, and slowly the bones became stony.\n\nMillions of years went by. The land was pushed up. Rain and wind wore the rock away. One day somebody looked down and said, “Wow, a fossil!”",
         keyTakeaways: [
           "Fossils need quick burying, often in mud.",
           "Water leaves minerals that make bones stony.",
@@ -171,7 +171,7 @@ export const howFossilsForm = defineTopic({
           "Remains may be filled, replaced, molded or, rarely, preserved whole.",
           "The fossil record favors hard-bodied animals that lived in water.",
         ],
-        didYouKnow: "The word fossil comes from the Latin fossilis, meaning \"dug up\".",
+        didYouKnow: "The word fossil comes from the Latin fossilis, meaning “dug up”.",
         quiz: {
           question: "Why are fossils of jungle animals scarce?",
           choices: [

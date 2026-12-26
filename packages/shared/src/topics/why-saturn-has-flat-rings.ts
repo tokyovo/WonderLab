@@ -141,7 +141,7 @@ export const whySaturnHasFlatRings = defineTopic({
           "The rings are super wide but very, very thin.",
         ],
         didYouKnow:
-          "More than 400 years ago, the astronomer Galileo was puzzled when Saturn's \"ears\" disappeared. The rings had turned edge-on to Earth, and they are so thin that they almost vanished.",
+          "More than 400 years ago, the astronomer Galileo was puzzled when Saturn's “ears” disappeared. The rings had turned edge-on to Earth, and they are so thin that they almost vanished.",
         quiz: {
           question: "What are Saturn's rings made of?",
           choices: [
