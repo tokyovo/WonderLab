@@ -1,0 +1,204 @@
+{
+  "slug": "how-centipedes-walk",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🐾",
+  "title": {
+    "en": "How a Centipede Never Trips",
+    "vi": "Vì sao rết không vấp chân?"
+  },
+  "hook": {
+    "en": "So many feet, and all of them in a hurry. Look closely and you will see a wave.",
+    "vi": "Bao nhiêu là chân, chân nào cũng vội. Nhìn kỹ, bạn sẽ thấy một làn sóng."
+  },
+  "search": {
+    "en": [
+      "legs",
+      "running",
+      "swim",
+      "venom",
+      "millipede",
+      "crawl",
+      "robot"
+    ],
+    "vi": [
+      "con rít",
+      "nhiều chân",
+      "bơi",
+      "nọc độc",
+      "cuốn chiếu",
+      "bò",
+      "robot"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of an orange-brown centipede seen from above. It walks over soil and dry leaves, and its yellow legs point in different directions.",
+      "vi": "Tranh vẽ một con rết màu nâu cam nhìn từ trên xuống. Nó bò trên đất và lá khô, những chiếc chân vàng chĩa theo các hướng khác nhau."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Centipede means “hundred feet”. Which number of legs does no grown centipede have?",
+      "vi": "Người ta hay gọi rết là con vật trăm chân. Con rết trưởng thành nào cũng không thể có bao nhiêu chân?"
+    },
+    "choices": [
+      {
+        "en": "30",
+        "vi": "30"
+      },
+      {
+        "en": "46",
+        "vi": "46"
+      },
+      {
+        "en": "100",
+        "vi": "100"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Its legs come in pairs, and the number of pairs is always odd: 15, 21, 23 ... For 100 legs it would need 50 pairs, and 50 is even.",
+      "vi": "Chân rết mọc thành cặp, và số cặp luôn là số lẻ: 15, 21, 23... Muốn có 100 chân thì phải có 50 cặp, mà 50 là số chẵn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A centipede has lots of legs. The word means “hundred feet”. But no grown centipede has exactly 100! Some have 30 legs, others have more than 300.\n\nHow does it walk without tripping? The legs do not all step at once. They take turns, one after the other. It looks like a wave running along the body.\n\nAnd if it falls into water? One big kind folds its legs against its body and swims like an eel!\n\nA centipede has venom, and its bite hurts. If you see one, step back and call a grown-up.",
+      "explorer": "Every part of a centipede's body carries one pair of legs. That makes at least 15 pairs and at most 191. Oddly, the number of pairs is always odd. That is why no centipede ends up with exactly 100 legs.\n\nWalking on so many feet takes good teamwork. Neighboring legs step one shortly after the other. In this way waves travel along the body, and enough feet are always on the ground. There is another trick: each pair is a little longer than the one in front, so the legs do not get tangled.\n\nThe house centipede is a champion. It can race up a wall at up to 40 centimeters in a second.\n\nThe legs right behind the head do not walk at all. Over time, they have turned into two sharp claws filled with venom. The centipede uses them to catch insects. That is why you should never touch one.",
+      "adult": "If you had 42 legs, how would you decide which one to move next? The centipede solves this with waves. Each leg starts its step a moment after its neighbor, so groups of raised legs travel along the body like the wave in a football stadium.\n\nThe direction depends on the family. In the big tropical centipedes, the waves run from head to tail. In others, such as the house centipede, they run forward.\n\nResearchers at Georgia Tech in Atlanta let two species run across a landscape of small blocks of different heights. One kept its usual rhythm and only became slower. The other surprised everyone: on rough ground it turned its wave around. When a leg hit a block, it simply bent and then went on with its step. Much of the work seems to be done by springy legs, not by the brain.\n\nThat interests people who build robots. A machine with many simple, flexible legs might one day cross rubble where wheels get stuck.\n\nA big centipede can even change its style completely. When Scolopendra slips into water, it lays its legs against its body and swims with snakelike curves. As soon as its feet feel the ground, it walks again.\n\nAll centipedes have venom, and the bite of a large one is very painful. So watch it from a distance, and let an adult deal with one in the house.",
+      "deep_dive": "Two puzzles make centipedes interesting to scientists: how many legs they have and how they control them.\n\nThe first is about numbers. Depending on the species, adults have 15 to 191 pairs of walking legs, and the count is always odd. Researchers found a clue in the embryos of a small centipede from the coast of Scotland. Certain genes first mark out the growing body in units of two segments. Only later does each unit split. So when evolution adds or removes segments, it does so in twos. Why the result is odd and not even is still open. The researchers point out that the venom claws are changed legs too. If you count them, the number is even.\n\nThe second is about control. A team at Tohoku University in Japan and its partners studied a large centipede that can walk and swim. They wanted to know who gives the orders: the brain, or the nerves along the body?\n\nThe answer seems to be both. The brain sends the signal “swim” down the body. But wherever a leg feels the ground, that message is overruled and the leg walks. So an animal climbing out of a pond can walk with its front half while the back half is still swimming. When the researchers put these rules into a computer model, the model behaved much like the real animal.\n\nGrowing up changes the walk as well. A house centipede hatches with only four pairs of legs. Each time it sheds its skin, more are added, until it has 15 pairs. In some kinds the mother curls around her eggs and young and keeps them clean.\n\nIt is a good lesson for engineers. Many legs do not need a giant brain. They need simple rules, some springiness, and feet that can say, “I am touching something.”"
+    },
+    "vi": {
+      "kids": "Con rết có rất nhiều chân. Người ta hay nói nó có một trăm chân. Nhưng không con rết trưởng thành nào có đúng 100 chân! Có con 30 chân, có con hơn 300 chân.\n\nNó đi thế nào mà không vấp? Các chân không bước cùng một lúc. Chúng lần lượt bước, chân này rồi đến chân kia. Trông như làn sóng chạy dọc thân.\n\nThế lỡ rơi xuống nước thì sao? Có loài rết to xếp chân sát vào thân rồi bơi như con lươn!\n\nRết có nọc độc, bị cắn thì đau lắm. Nếu thấy rết, bạn hãy lùi lại và gọi người lớn.",
+      "explorer": "Mỗi đốt thân của rết mang một cặp chân. Ít nhất là 15 cặp, nhiều nhất là 191 cặp. Lạ ở chỗ số cặp chân luôn là số lẻ. Vì vậy không con rết nào có đúng 100 chân.\n\nĐi bằng ngần ấy chân thì phải phối hợp thật giỏi. Hai chân cạnh nhau bước lệch nhau một chút. Nhờ thế, những làn sóng chạy dọc thân và lúc nào cũng có đủ chân chạm đất. Còn một mẹo nữa: cặp chân sau dài hơn cặp chân trước nó một chút, nên các chân không vướng vào nhau.\n\nRết nhà là tay đua cừ khôi. Nó phóng lên tường nhanh tới 40 xentimét mỗi giây.\n\nCặp chân ngay sau đầu thì không dùng để đi. Qua thời gian rất dài, chúng đã biến thành đôi kìm nhọn chứa nọc độc. Rết dùng chúng để bắt côn trùng. Vì thế bạn đừng bao giờ chạm vào rết.",
+      "adult": "Nếu có 42 cái chân, bạn sẽ quyết định nhấc chân nào trước? Con rết giải bài toán ấy bằng những làn sóng. Mỗi chân bắt đầu bước chậm hơn chân bên cạnh một chút, nên từng nhóm chân nhấc lên chạy dọc thân, giống như khán giả làm sóng trên sân bóng đá.\n\nSóng chạy hướng nào thì tùy nhóm loài. Ở những con rết lớn miền nhiệt đới, sóng chạy từ đầu về đuôi. Ở nhóm khác, như rết nhà, sóng chạy về phía trước.\n\nCác nhà nghiên cứu ở Viện Công nghệ Georgia, Mỹ, cho hai loài rết chạy qua một bãi khối nhỏ cao thấp khác nhau. Một loài giữ nguyên nhịp chân, chỉ chậm lại. Loài kia thì khiến mọi người bất ngờ: gặp mặt đất gồ ghề, nó đảo ngược chiều sóng. Khi chân đụng phải khối, chân chỉ cong lại rồi bước tiếp. Có vẻ phần lớn công việc là nhờ những cái chân đàn hồi, chứ không phải nhờ bộ não.\n\nĐiều đó khiến người chế tạo robot rất quan tâm. Một cỗ máy có nhiều chân đơn giản, mềm dẻo biết đâu một ngày sẽ vượt qua được đống đổ nát, nơi bánh xe bị kẹt.\n\nRết lớn còn có thể đổi hẳn kiểu di chuyển. Khi rơi xuống nước, rết Scolopendra xếp chân sát thân rồi uốn mình bơi như rắn. Chân vừa chạm đất, nó lại đi bình thường.\n\nMọi loài rết đều có nọc độc, và vết cắn của con lớn rất đau. Vì vậy bạn chỉ nên nhìn từ xa, và nếu rết vào nhà thì để người lớn lo.",
+      "deep_dive": "Có hai câu đố khiến giới khoa học chú ý đến rết: nó có bao nhiêu chân, và nó điều khiển đám chân ấy ra sao.\n\nCâu đố thứ nhất là về con số. Tùy loài, rết trưởng thành có từ 15 đến 191 cặp chân để đi, và số cặp luôn lẻ. Các nhà nghiên cứu tìm được manh mối trong phôi của một loài rết nhỏ sống ở bờ biển Scotland. Lúc đầu, một số gen chia cơ thể đang lớn thành từng đơn vị gồm hai đốt. Về sau mỗi đơn vị mới tách đôi. Vì vậy, khi tiến hóa thêm hay bớt đốt thì cũng thêm bớt hai đốt một lần. Còn vì sao kết quả lại lẻ chứ không chẵn thì vẫn chưa rõ. Họ lưu ý rằng đôi kìm độc cũng do chân biến đổi thành. Nếu tính cả đôi kìm, con số lại là chẵn.\n\nCâu đố thứ hai là về điều khiển. Một nhóm ở Đại học Tohoku, Nhật Bản, cùng các cộng sự nghiên cứu một loài rết lớn vừa biết đi vừa biết bơi. Họ muốn biết ai ra lệnh: bộ não hay các dây thần kinh dọc thân?\n\nCó vẻ là cả hai. Não gửi tín hiệu “bơi” xuống khắp cơ thể. Nhưng ở chỗ nào chân chạm đất, mệnh lệnh ấy bị gạt đi và chân chuyển sang bước. Vì thế, con rết đang bò từ ao lên có thể đi bằng nửa thân trước trong khi nửa thân sau vẫn còn bơi. Khi nhóm đưa những quy tắc này vào mô hình máy tính, mô hình cư xử khá giống con vật thật.\n\nLớn lên, dáng đi của rết cũng thay đổi. Rết nhà mới nở chỉ có bốn cặp chân. Mỗi lần lột xác, nó mọc thêm chân, cho đến khi đủ 15 cặp. Ở một số loài, rết mẹ cuộn mình quanh trứng và con, giữ cho chúng sạch sẽ.\n\nĐây là bài học hay cho các kỹ sư. Nhiều chân không có nghĩa là cần bộ não khổng lồ. Chỉ cần vài quy tắc đơn giản, chút đàn hồi, và những bàn chân biết báo: “Tôi vừa chạm vào cái gì đó.”"
+    }
+  },
+  "didYouKnow": {
+    "en": "A centipede's venom claws used to be legs! Over a very long time, the front pair changed into tools for catching food.",
+    "vi": "Đôi kìm độc của rết vốn là chân! Qua thời gian rất dài, cặp chân đầu tiên đã biến thành công cụ bắt mồi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "segment",
+        "vi": "đốt"
+      },
+      "meaning": {
+        "en": "One of the many similar parts in a row that make up a body.",
+        "vi": "Một trong nhiều phần giống nhau nối tiếp tạo thành cơ thể."
+      }
+    },
+    {
+      "term": {
+        "en": "venom",
+        "vi": "nọc độc"
+      },
+      "meaning": {
+        "en": "Poison that an animal injects by biting or stinging.",
+        "vi": "Chất độc mà con vật tiêm vào khi cắn hoặc chích."
+      }
+    },
+    {
+      "term": {
+        "en": "odd number",
+        "vi": "số lẻ"
+      },
+      "meaning": {
+        "en": "A number that cannot be split into two equal whole parts, such as 3 or 15.",
+        "vi": "Số không chia đều cho 2 được, chẳng hạn 3 hoặc 15."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a walking centipede look like?",
+        "vi": "Khi đi, chân rết trông giống cái gì?"
+      },
+      "choices": [
+        {
+          "en": "All feet jumping at once",
+          "vi": "Mọi chân cùng nhảy lên"
+        },
+        {
+          "en": "A wave along the body",
+          "vi": "Làn sóng chạy dọc thân"
+        },
+        {
+          "en": "A spinning wheel",
+          "vi": "Bánh xe quay tròn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The legs step one after the other, so a wave runs along the animal.",
+        "vi": "Các chân lần lượt bước nên có làn sóng chạy dọc thân."
+      }
+    },
+    {
+      "question": {
+        "en": "What did a centipede's venom claws use to be?",
+        "vi": "Đôi kìm độc của rết vốn là gì?"
+      },
+      "choices": [
+        {
+          "en": "A pair of legs",
+          "vi": "Một cặp chân"
+        },
+        {
+          "en": "Two long teeth",
+          "vi": "Hai chiếc răng dài"
+        },
+        {
+          "en": "Its ears",
+          "vi": "Đôi tai"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The front pair of legs slowly changed into claws with venom.",
+        "vi": "Cặp chân đầu tiên dần dần biến thành đôi kìm có nọc độc."
+      }
+    }
+  ],
+  "related": [
+    "how-scorpions-glow",
+    "how-robots-learn-to-walk",
+    "how-snakes-move-without-legs",
+    "how-jumping-spiders-see"
+  ],
+  "sources": [
+    {
+      "title": "Journal of Experimental Biology: Centipedes on rough ground",
+      "url": "https://crablab.gatech.edu/pages/publications/pdf/Diaz_et_al_2023_JEB.pdf"
+    },
+    {
+      "title": "Tohoku University: How centipedes walk and swim",
+      "url": "https://www.tohoku.ac.jp/en/press/navigating_land_and_water.html"
+    },
+    {
+      "title": "Current Biology press release: The odd number of centipede legs",
+      "url": "https://www.eurekalert.org/news-releases/659326"
+    },
+    {
+      "title": "Australian Museum: Centipedes and millipedes",
+      "url": "https://australian.museum/learn/animals/centipedes/"
+    },
+    {
+      "title": "Wikipedia: Centipede",
+      "url": "https://en.wikipedia.org/wiki/Centipede"
+    },
+    {
+      "title": "Wikipedia: Scutigera coleoptrata",
+      "url": "https://en.wikipedia.org/wiki/Scutigera_coleoptrata"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Rết",
+      "url": "https://vi.wikipedia.org/wiki/R%E1%BA%BFt"
+    }
+  ]
+}
