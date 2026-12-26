@@ -23,27 +23,27 @@
   },
   "guess": {
     "question": {
-      "en": "Who raises a baby cuckoo?",
-      "vi": "Ai nuôi chim cu cu con?"
+      "en": "A baby cuckoo hatches in a nest full of eggs. What does it do first?",
+      "vi": "Cu cu con nở ra trong một cái tổ đầy trứng. Việc đầu tiên nó làm là gì?"
     },
     "choices": [
       {
-        "en": "Its grandparents",
-        "vi": "Ông bà của nó"
+        "en": "It flies away the same day",
+        "vi": "Nó bay đi ngay trong ngày"
       },
       {
-        "en": "Birds of another kind",
-        "vi": "Chim thuộc loài khác"
+        "en": "It builds a new nest of its own",
+        "vi": "Nó tự làm một cái tổ mới"
       },
       {
-        "en": "Nobody, it is alone",
-        "vi": "Không ai cả, nó tự lo"
+        "en": "It pushes out the other eggs",
+        "vi": "Nó đẩy trứng khác ra ngoài"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "why": {
-      "en": "The mother lays her egg in a stranger's nest and flies away. The other birds do all the work.",
-      "vi": "Chim mẹ đẻ trứng vào tổ của loài khác rồi bay đi. Chim nhà người ta phải làm hết mọi việc."
+      "en": "It has never seen this done. Instinct tells it to. Then it gets all the food for itself.",
+      "vi": "Chưa ai dạy nó làm thế, đó là bản năng. Nhờ vậy nó được ăn hết phần thức ăn."
     }
   },
   "body": {
@@ -99,27 +99,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What does the baby cuckoo do after it hatches?",
-        "vi": "Cu cu con làm gì sau khi nở?"
+        "en": "Who raises a baby cuckoo?",
+        "vi": "Ai nuôi chim cu cu con?"
       },
       "choices": [
         {
-          "en": "It flies away the same day",
-          "vi": "Nó bay đi ngay trong ngày"
+          "en": "Its grandparents",
+          "vi": "Ông bà của nó"
         },
         {
-          "en": "It builds a new nest of its own",
-          "vi": "Nó tự làm một cái tổ mới"
+          "en": "Birds of another kind",
+          "vi": "Chim thuộc loài khác"
         },
         {
-          "en": "It pushes out the other eggs",
-          "vi": "Nó đẩy trứng khác ra ngoài"
+          "en": "Nobody, it is alone",
+          "vi": "Không ai cả, nó tự lo"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Then it gets all the food for itself.",
-        "vi": "Nhờ thế nó được ăn hết phần thức ăn."
+        "en": "The mother lays her egg in a stranger's nest and flies away. The other birds do all the work.",
+        "vi": "Chim mẹ đẻ trứng vào tổ của loài khác rồi bay đi. Chim nhà người ta phải làm hết mọi việc."
       }
     },
     {
