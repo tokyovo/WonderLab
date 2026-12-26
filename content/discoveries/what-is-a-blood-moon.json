@@ -1,0 +1,176 @@
+{
+  "slug": "what-is-a-blood-moon",
+  "category": "space",
+  "color": "ember",
+  "icon": "🌕",
+  "title": {
+    "en": "What is a blood moon?",
+    "vi": "Trăng máu là gì?"
+  },
+  "hook": {
+    "en": "All the sunsets and sunrises on Earth can paint the Moon red.",
+    "vi": "Mọi bình minh và hoàng hôn trên Trái Đất cùng nhuộm đỏ Mặt Trăng."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Picture pending",
+      "vi": "Đang chờ hình"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "If you stood on the Moon during a blood moon, what would Earth look like?",
+      "vi": "Nếu đứng trên Mặt Trăng lúc có trăng máu, bạn sẽ thấy Trái Đất thế nào?"
+    },
+    "choices": [
+      {
+        "en": "A dark ball with a red ring",
+        "vi": "Quả cầu tối có viền đỏ"
+      },
+      {
+        "en": "A bright blue ball",
+        "vi": "Quả cầu xanh sáng rực"
+      },
+      {
+        "en": "A big red ball with white stripes",
+        "vi": "Quả cầu đỏ to có sọc trắng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Earth hides the Sun. Only the air around its edge glows red.",
+      "vi": "Trái Đất che khuất Mặt Trời. Chỉ có lớp không khí quanh rìa sáng đỏ lên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Some nights, the full Moon slowly gets dark. Then it turns red, like a copper coin! People call it a blood moon. Nothing is wrong with the Moon, and it is safe to look at.\n\nWhat happened? Earth moved between the Sun and the Moon. Now the Moon is in Earth's shadow.\n\nBut a little sunlight still gets through the air around Earth. Air lets the red light pass, just as it does at sunset. That red light falls on the Moon and colors it.",
+      "explorer": "The proper name is a total lunar eclipse. It can only happen at full Moon, when the Sun, Earth and Moon line up. Most months they miss, because the path of the Moon is tilted by about five degrees.\n\nWhy red and not black? Sunlight is a mix of colors. When it passes through air, blue light is scattered in all directions, which is why the daytime sky looks blue. Red light travels straighter. At the edge of Earth the light crosses a very thick slice of air, so mostly red comes out the other side. The air also bends it inward, into the shadow.\n\nWithout its air, Earth would cast a shadow so dark that the Moon would nearly vanish.\n\nYou need no special glasses. A lunar eclipse is only moonlight, and everybody on the night side of Earth can watch it.",
+      "adult": "Seen from the Moon, a blood moon is an eclipse of the Sun. The dark Earth slides in front, and a thin red ring lights up around it: every sunrise and sunset in the world at that moment, all at once. In March 2025 the robot lander Blue Ghost photographed such an eclipse from the lunar surface.\n\nNo two are the same red. The color depends on how much dust and cloud hang in the air. A big volcanic eruption shortly before can change it a lot. Astronomers grade the color on a scale with five steps, from almost invisible to bright copper orange.\n\nPeople have explained the sight in many ways. The Inca told of a jaguar that was eating the Moon, and they shouted and shook spears to drive it off. In parts of China, people rang bells to scare away a creature that was biting it.\n\nThe latest one took place on March 3, 2026, and could be seen in the evening from eastern Asia. The next total lunar eclipse comes on New Year's Eve 2028. All of Asia can see it, and in Vietnam its middle falls just before midnight. There are at least two lunar eclipses of some kind each year, though many are so faint that few people notice.",
+      "deep_dive": "Earth's shadow has two parts. In the outer part, the penumbra, some of the Sun still peeks past, so the Moon only dims a little. In the inner part, the umbra, no direct sunlight arrives at all. During a total eclipse the whole Moon sits in the umbra. It takes about an hour to slide in and an hour to slide out. In March 2026, the total phase lasted 59 minutes.\n\nWhat reaches the Moon then is light that Earth's atmosphere has bent and filtered. The filter is Rayleigh scattering: molecules of air are much smaller than a wavelength of light and scatter short, blue waves far more strongly than long, red ones. Dust and ash remove still more light, so the shadow of a dusty Earth is a deeper red. In that way a lunar eclipse is a rough check on the state of our air. André Danjon's scale, from 0 to 4, puts numbers on it.\n\nEclipses do more than please the eye. The ground on the Moon suddenly loses its sunlight, and its temperature falls within hours instead of over a two-week night. NASA's Lunar Reconnaissance Orbiter runs on solar power, so its controllers switch off most of its instruments during an eclipse. One stays on: the instrument that takes the temperature of the surface. Rocks of different sizes cool at different speeds, so the readings hint at what the ground is made of.\n\nAbout three in ten lunar eclipses are total. The rest are partial, or only touch the penumbra. Since the motions are known so well, tables list them for thousands of years. The color is the part that nobody can promise in advance: it depends on the weather, dust and volcanoes of that one night."
+    },
+    "vi": {
+      "kids": "Có những đêm trăng tròn, Mặt Trăng từ từ tối đi. Rồi nó chuyển sang màu đỏ như đồng xu bằng đồng! Người ta gọi đó là trăng máu. Mặt Trăng chẳng bị làm sao cả, và em cứ yên tâm ngắm.\n\nChuyện gì đã xảy ra? Trái Đất đi vào giữa Mặt Trời và Mặt Trăng. Thế là Mặt Trăng nằm trong bóng của Trái Đất.\n\nNhưng một chút ánh nắng vẫn lọt qua lớp không khí quanh Trái Đất. Không khí cho ánh sáng đỏ đi qua, giống như lúc hoàng hôn. Ánh đỏ ấy chiếu lên Mặt Trăng và nhuộm màu cho nó.",
+      "explorer": "Tên đúng của nó là nguyệt thực toàn phần. Nó chỉ xảy ra vào lúc trăng tròn, khi Mặt Trời, Trái Đất và Mặt Trăng thẳng hàng. Phần lớn các tháng thì chúng lệch nhau, vì đường đi của Mặt Trăng nghiêng khoảng năm độ.\n\nVì sao đỏ mà không đen? Ánh nắng là hỗn hợp nhiều màu. Khi đi qua không khí, ánh sáng xanh bị tán xạ ra mọi phía, vì thế bầu trời ban ngày có màu xanh. Ánh sáng đỏ đi thẳng hơn. Ở rìa Trái Đất, ánh sáng phải xuyên qua một lớp không khí rất dày, nên ra đến bên kia chủ yếu là màu đỏ. Không khí còn bẻ cong ánh sáng vào phía trong vùng bóng.\n\nNếu không có không khí, bóng Trái Đất sẽ tối đến mức Mặt Trăng gần như biến mất.\n\nEm không cần kính đặc biệt. Nguyệt thực chỉ là ánh trăng, và ai ở nửa Trái Đất đang là ban đêm cũng xem được.",
+      "adult": "Nhìn từ Mặt Trăng, trăng máu chính là nhật thực. Trái Đất tối đen lướt qua phía trước, và một vòng đỏ mỏng sáng lên quanh nó: đó là mọi bình minh và hoàng hôn trên thế giới vào khoảnh khắc ấy, gộp lại cùng lúc. Tháng 3 năm 2025, tàu đổ bộ không người lái Blue Ghost đã chụp được một lần nhật thực như thế từ bề mặt Mặt Trăng.\n\nKhông lần nào đỏ giống lần nào. Màu sắc tùy vào lượng bụi và mây trong không khí. Một vụ núi lửa phun lớn ngay trước đó có thể làm màu khác hẳn. Các nhà thiên văn chấm màu theo thang năm bậc, từ gần như không thấy đến màu cam đồng sáng.\n\nCon người đã giải thích cảnh này theo nhiều cách. Người Inca kể rằng một con báo đốm đang ăn Mặt Trăng, nên họ hò hét và khua giáo để đuổi nó. Ở một số vùng Trung Quốc, người ta rung chuông để xua con vật đang gặm trăng.\n\nLần gần đây nhất là ngày 3 tháng 3 năm 2026, vùng Đông Á xem được vào buổi tối. Lần nguyệt thực toàn phần tiếp theo rơi đúng vào đêm giao thừa Dương lịch cuối năm 2028. Cả châu Á đều xem được, và ở Việt Nam, lúc giữa nguyệt thực là ngay trước nửa đêm. Mỗi năm có ít nhất hai lần nguyệt thực thuộc loại nào đó, dù nhiều lần mờ đến mức ít ai để ý.",
+      "deep_dive": "Bóng của Trái Đất có hai phần. Ở phần ngoài, gọi là vùng nửa tối, một phần Mặt Trời vẫn ló ra, nên Mặt Trăng chỉ mờ đi chút ít. Ở phần trong, gọi là vùng tối, không có tia nắng nào chiếu thẳng tới. Khi nguyệt thực toàn phần, cả Mặt Trăng nằm trong vùng tối. Nó mất chừng một giờ để đi vào và một giờ để đi ra. Tháng 3 năm 2026, pha toàn phần kéo dài 59 phút.\n\nThứ chạm tới Mặt Trăng lúc ấy là ánh sáng đã bị khí quyển Trái Đất bẻ cong và lọc bớt. Bộ lọc ấy là tán xạ Rayleigh: phân tử không khí nhỏ hơn bước sóng ánh sáng rất nhiều, và làm tán xạ sóng ngắn màu xanh mạnh hơn hẳn sóng dài màu đỏ. Bụi và tro lấy bớt ánh sáng thêm nữa, nên khi khí quyển nhiều bụi, bóng Trái Đất có màu đỏ thẫm hơn. Nhờ vậy, nguyệt thực là một phép thử sơ lược về tình trạng bầu không khí. Thang của André Danjon, từ 0 đến 4, biến nó thành con số.\n\nNguyệt thực không chỉ để ngắm. Mặt đất trên Mặt Trăng đột ngột mất nắng, và nhiệt độ tụt xuống trong vài giờ thay vì trong một đêm dài hai tuần. Tàu Lunar Reconnaissance Orbiter của NASA chạy bằng điện mặt trời, nên người điều khiển tắt hầu hết thiết bị trong lúc nguyệt thực. Chỉ có thiết bị đo nhiệt độ bề mặt được để chạy. Đá to và đá nhỏ nguội nhanh chậm khác nhau, nên số đo cho biết phần nào mặt đất ấy gồm những gì.\n\nKhoảng ba trong mười lần nguyệt thực là toàn phần. Còn lại là một phần, hoặc chỉ chạm vùng nửa tối. Vì các chuyển động đã được biết rất rõ, người ta lập được bảng cho hàng nghìn năm. Riêng màu sắc thì không ai hứa trước được: nó tùy vào thời tiết, bụi và núi lửa của đúng đêm hôm đó."
+    }
+  },
+  "didYouKnow": {
+    "en": "In March 2025 a robot on the Moon looked back during an eclipse. It saw a glowing ring around the dark Earth.",
+    "vi": "Tháng 3 năm 2025, một robot trên Mặt Trăng nhìn về phía ta trong lúc nguyệt thực. Nó thấy một vòng sáng quanh Trái Đất tối đen."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "eclipse",
+        "vi": "nhật thực, nguyệt thực"
+      },
+      "meaning": {
+        "en": "When one body in space moves into the shadow of another, or hides it.",
+        "vi": "Khi một thiên thể đi vào bóng của thiên thể khác, hoặc bị che khuất."
+      }
+    },
+    {
+      "term": {
+        "en": "shadow",
+        "vi": "bóng"
+      },
+      "meaning": {
+        "en": "The dark area behind something that blocks the light.",
+        "vi": "Vùng tối phía sau một vật chắn sáng."
+      }
+    },
+    {
+      "term": {
+        "en": "atmosphere",
+        "vi": "khí quyển"
+      },
+      "meaning": {
+        "en": "The layer of air around a planet.",
+        "vi": "Lớp không khí bao quanh một hành tinh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where is the Moon when it turns red?",
+        "vi": "Khi chuyển sang màu đỏ, Mặt Trăng đang ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Behind the Sun",
+          "vi": "Phía sau Mặt Trời"
+        },
+        {
+          "en": "In Earth's shadow",
+          "vi": "Trong bóng Trái Đất"
+        },
+        {
+          "en": "Inside a big red rain cloud",
+          "vi": "Trong một đám mây mưa đỏ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Earth has moved between the Sun and the Moon.",
+        "vi": "Trái Đất đã đi vào giữa Mặt Trời và Mặt Trăng."
+      }
+    },
+    {
+      "question": {
+        "en": "Is it safe to look at a blood moon?",
+        "vi": "Ngắm trăng máu có an toàn không?"
+      },
+      "choices": [
+        {
+          "en": "Only through dark glasses",
+          "vi": "Chỉ khi đeo kính râm"
+        },
+        {
+          "en": "No, never",
+          "vi": "Không, không bao giờ"
+        },
+        {
+          "en": "Yes, it is safe to look",
+          "vi": "Có, cứ yên tâm ngắm"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It is only dim moonlight. The Sun is different: never look straight at it.",
+        "vi": "Đó chỉ là ánh trăng mờ. Mặt Trời thì khác: đừng bao giờ nhìn thẳng vào nó."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-solar-eclipse",
+    "why-the-sky-is-blue",
+    "what-is-a-supermoon",
+    "the-moon-keeps-one-face"
+  ],
+  "sources": [
+    {
+      "title": "NASA: March 2026 total lunar eclipse",
+      "url": "https://science.nasa.gov/solar-system/moon/march-2026-total-lunar-eclipse-your-questions-answered/"
+    },
+    {
+      "title": "NASA: Eclipses and the Moon",
+      "url": "https://science.nasa.gov/moon/eclipses/"
+    },
+    {
+      "title": "Wikipedia: Lunar eclipse",
+      "url": "https://en.wikipedia.org/wiki/Lunar_eclipse"
+    },
+    {
+      "title": "Wikipedia: March 2026 lunar eclipse",
+      "url": "https://en.wikipedia.org/wiki/March_2026_lunar_eclipse"
+    },
+    {
+      "title": "Wikipedia: December 2028 lunar eclipse",
+      "url": "https://en.wikipedia.org/wiki/December_2028_lunar_eclipse"
+    }
+  ]
+}

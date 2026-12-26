@@ -1,0 +1,180 @@
+{
+  "slug": "what-is-a-supermoon",
+  "category": "space",
+  "color": "sky",
+  "icon": "🔭",
+  "title": {
+    "en": "What is a supermoon?",
+    "vi": "Siêu trăng là gì?"
+  },
+  "hook": {
+    "en": "The huge Moon at the horizon is a trick. Your brain makes it look big.",
+    "vi": "Mặt Trăng khổng lồ ở chân trời là trò đánh lừa. Chính não bạn làm nó to ra."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Picture pending",
+      "vi": "Đang chờ hình"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You take photos of the Moon as it rises and again when it is high. In which is it wider?",
+      "vi": "Bạn chụp Mặt Trăng lúc mới mọc và lúc lên cao. Ảnh nào trăng rộng hơn?"
+    },
+    "choices": [
+      {
+        "en": "The one where it rises, by far",
+        "vi": "Ảnh lúc mới mọc, hơn hẳn"
+      },
+      {
+        "en": "The one up high",
+        "vi": "Ảnh lúc lên cao"
+      },
+      {
+        "en": "Neither, it is the same",
+        "vi": "Bằng nhau cả"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The rising Moon only seems giant. Scientists still argue about why our brains do this.",
+      "vi": "Trăng mới mọc chỉ có vẻ khổng lồ. Các nhà khoa học vẫn tranh luận vì sao não ta lại thấy thế."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Moon does not go around us in a perfect circle. Its path is a little bit squashed. So sometimes the Moon is nearer to us, and sometimes it is farther away.\n\nWhen a full Moon comes at the near part, people call it a supermoon. It is a bit brighter than other full Moons.\n\nIs it giant? No! It is only a little wider. But try this: look at the full Moon when it has just come up. It seems huge! Now hold out your arm. Your little fingernail can cover it.",
+      "explorer": "The nearest point on the Moon's path is called perigee. On average it is about 363,300 kilometers away. The farthest, apogee, is about 405,500. The Moon passes both points once each month.\n\nBut the Moon is full only once in 29 and a half days, and that is a bit longer than one trip around Earth. So full Moon and perigee usually miss each other. They meet for a few months in a row, then drift apart again. That is why there are only three or four full supermoons in a year.\n\nHow special are they? Compared with the faintest full Moon of the year, a supermoon can be up to 14 percent wider and 30 percent brighter. You would need to see the two side by side to notice.\n\nThe sea does notice. Around a supermoon, high tides can be a little higher than usual.",
+      "adult": "The word supermoon does not come from astronomy. An astrologer, Richard Nolle, made it up in 1979 for a magazine about horoscopes. Astronomers speak of a full Moon at perigee. Even so, the popular word has stuck, and NASA now uses it too, with the note that it is not an official term.\n\nBecause the word is loose, lists differ. One common rule counts a full Moon that comes within 90 percent of its closest approach. By that rule 2026 had three: in January, November and December. The one on December 24 was the closest full Moon since 2018, at about 356,700 kilometers.\n\nAnd yet most of the \"giant Moon\" photos in the news show something else. A photographer stands far away from a tower or a hill and zooms in, so that both the building and the Moon behind it fill the frame. The Moon has not grown. The view is only magnified.\n\nThe feeling that the rising Moon is enormous is real, however, and people have wondered about it for thousands of years. It is not caused by the air. Bend over and look at it upside down between your legs, or through a paper tube, and the magic fades. It happens in the mind.",
+      "deep_dive": "Two clocks decide when a supermoon comes. The first is the month of phases, from full Moon to full Moon: about 29.5 days. The second runs from perigee to perigee and is about two days shorter. Fourteen of the first take almost exactly as long as fifteen of the second. So roughly every 14 full Moons, about 13 and a half months, the best match returns.\n\nPerigee is not a fixed distance. The Sun pulls on the Moon as well, and stretches its orbit more at some times than at others. The very closest full Moons happen when several of these cycles line up. In November 2016 the Moon came closer at full phase than it had since 1948, and that record is expected to stand until November 2034.\n\nDo the extra percent matter? The Moon's surface is not brighter in itself. It covers a slightly larger patch of sky, so more light arrives in total. Tides respond more strongly, since the tide-raising force depends on distance very steeply. They can rise a little higher than normal spring tides, and a storm at the same time could make that matter on a low coast. Claims that supermoons bring disasters such as earthquakes have been rejected by scientists.\n\nThe Moon illusion is the harder problem. A favorite explanation says that trees and houses near the horizon make us judge the Moon to be far away, and that the brain then enlarges it. The old drawing of two equal bars between railroad tracks shows a similar effect. But astronauts in orbit see the illusion as well, with no trees or houses in view. NASA's own page on it admits that there is still no complete answer."
+    },
+    "vi": {
+      "kids": "Mặt Trăng không đi quanh ta theo một vòng tròn hoàn hảo. Đường đi của nó hơi dẹt. Vì thế có lúc Mặt Trăng ở gần ta hơn, có lúc lại xa hơn.\n\nKhi trăng tròn đúng vào đoạn gần, người ta gọi đó là siêu trăng. Nó sáng hơn những đêm trăng tròn khác một chút.\n\nNó có khổng lồ không? Không! Nó chỉ rộng hơn một chút thôi. Nhưng em thử nhé: hãy ngắm trăng tròn khi vừa mọc. Trông nó to ơi là to! Giờ em duỗi thẳng tay ra. Móng ngón tay út cũng đủ che kín nó.",
+      "explorer": "Điểm gần nhất trên đường đi của Mặt Trăng gọi là cận điểm, trung bình cách ta khoảng 363.300 kilômét. Điểm xa nhất gọi là viễn điểm, khoảng 405.500 kilômét. Mỗi tháng Mặt Trăng đi qua cả hai điểm một lần.\n\nNhưng cứ 29 ngày rưỡi mới có một lần trăng tròn, lâu hơn một chút so với một vòng quanh Trái Đất. Vì vậy trăng tròn và cận điểm thường lệch nhau. Chúng gặp nhau vài tháng liền rồi lại tách ra. Do đó mỗi năm chỉ có ba hoặc bốn lần siêu trăng vào lúc trăng tròn.\n\nChúng đặc biệt đến đâu? So với lần trăng tròn mờ nhất trong năm, siêu trăng có thể rộng hơn tới 14 phần trăm và sáng hơn tới 30 phần trăm. Phải đặt hai Mặt Trăng cạnh nhau thì em mới nhận ra.\n\nBiển thì nhận ra. Vào khoảng siêu trăng, triều cường có thể cao hơn thường lệ một chút.",
+      "adult": "Từ \"siêu trăng\" không phải do ngành thiên văn đặt ra. Một nhà chiêm tinh tên là Richard Nolle nghĩ ra nó năm 1979 cho một tạp chí về tử vi. Các nhà thiên văn thì nói \"trăng tròn ở cận điểm\". Dù vậy, từ dân dã này đã bén rễ, và nay NASA cũng dùng, kèm lời ghi chú rằng đây không phải thuật ngữ chính thức.\n\nVì từ này không chặt chẽ nên các danh sách không giống nhau. Một quy tắc hay dùng là tính những lần trăng tròn nằm trong mức 90 phần trăm so với khoảng cách gần nhất. Theo đó, năm 2026 có ba lần: tháng 1, tháng 11 và tháng 12. Lần ngày 24 tháng 12 là trăng tròn gần nhất kể từ năm 2018, cách ta khoảng 356.700 kilômét.\n\nThế nhưng phần lớn ảnh \"trăng khổng lồ\" trên báo lại cho thấy một chuyện khác. Người chụp đứng rất xa một tòa tháp hay ngọn đồi rồi phóng to lên, để cả tòa tháp lẫn Mặt Trăng phía sau cùng lấp đầy khung hình. Mặt Trăng chẳng to ra. Chỉ có hình được phóng lớn.\n\nTuy vậy, cảm giác trăng mới mọc to khổng lồ là có thật, và con người đã thắc mắc về nó suốt hàng nghìn năm. Không khí không gây ra chuyện đó. Hãy cúi người nhìn ngược trăng qua hai chân, hoặc nhìn qua một ống giấy, phép màu sẽ biến mất. Nó xảy ra ở trong đầu ta.",
+      "deep_dive": "Có hai chiếc đồng hồ quyết định khi nào siêu trăng đến. Chiếc thứ nhất là tháng theo pha trăng, từ trăng tròn này đến trăng tròn sau: khoảng 29,5 ngày. Chiếc thứ hai chạy từ cận điểm này đến cận điểm sau, ngắn hơn chừng hai ngày. Mười bốn vòng của chiếc thứ nhất dài gần đúng bằng mười lăm vòng của chiếc thứ hai. Vì vậy, cứ khoảng 14 lần trăng tròn, tức chừng 13 tháng rưỡi, hai chiếc lại khớp nhau nhất.\n\nCận điểm không phải khoảng cách cố định. Mặt Trời cũng kéo Mặt Trăng, và có lúc kéo giãn quỹ đạo nhiều hơn lúc khác. Những lần trăng tròn gần nhất xảy ra khi vài chu kỳ như vậy trùng nhau. Tháng 11 năm 2016, trăng tròn đến gần ta nhất kể từ năm 1948, và kỷ lục ấy dự kiến giữ đến tháng 11 năm 2034.\n\nMấy phần trăm thêm ấy có quan trọng không? Bản thân bề mặt Mặt Trăng không sáng hơn. Nó chỉ chiếm một khoảng trời lớn hơn chút ít, nên tổng ánh sáng tới ta nhiều hơn. Thủy triều phản ứng mạnh hơn, vì lực gây thủy triều thay đổi rất nhanh theo khoảng cách. Triều có thể cao hơn triều cường bình thường một chút, và nếu đúng lúc có bão thì vùng bờ biển thấp có thể bị ảnh hưởng. Còn những lời đồn rằng siêu trăng gây ra thảm họa như động đất thì đã bị các nhà khoa học bác bỏ.\n\nẢo giác Mặt Trăng mới là bài toán khó hơn. Một cách giải thích quen thuộc nói rằng cây cối, nhà cửa gần chân trời khiến ta nghĩ Mặt Trăng ở rất xa, rồi não phóng to nó lên. Hình vẽ hai vạch bằng nhau nằm giữa đường ray xe lửa cũng gây ra hiệu ứng tương tự. Nhưng phi hành gia trên quỹ đạo cũng thấy ảo giác này, dù trước mắt chẳng có cây hay nhà nào. Chính trang của NASA về chuyện này thừa nhận rằng vẫn chưa có câu trả lời trọn vẹn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Look at the rising Moon upside down, between your legs. The giant Moon suddenly seems smaller!",
+    "vi": "Hãy cúi xuống nhìn ngược trăng mới mọc qua hai chân. Mặt Trăng khổng lồ bỗng có vẻ nhỏ lại!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "orbit",
+        "vi": "quỹ đạo"
+      },
+      "meaning": {
+        "en": "The path of one thing around another in space.",
+        "vi": "Đường đi của một vật quanh một vật khác trong vũ trụ."
+      }
+    },
+    {
+      "term": {
+        "en": "horizon",
+        "vi": "chân trời"
+      },
+      "meaning": {
+        "en": "The line where the sky seems to touch the land or sea.",
+        "vi": "Đường mà bầu trời như chạm vào đất hoặc biển."
+      }
+    },
+    {
+      "term": {
+        "en": "illusion",
+        "vi": "ảo giác"
+      },
+      "meaning": {
+        "en": "Something that looks different from what it really is.",
+        "vi": "Thứ trông khác với sự thật."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When do we get a supermoon?",
+        "vi": "Khi nào có siêu trăng?"
+      },
+      "choices": [
+        {
+          "en": "When a full Moon is near us",
+          "vi": "Khi trăng tròn ở gần ta"
+        },
+        {
+          "en": "When two Moons join together",
+          "vi": "Khi hai Mặt Trăng nhập lại"
+        },
+        {
+          "en": "When it is very cold",
+          "vi": "Khi trời rất lạnh"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The Moon's path is a little squashed, so it is sometimes nearer.",
+        "vi": "Đường đi của Mặt Trăng hơi dẹt, nên có lúc nó ở gần hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "What can cover the full Moon if you stretch out your arm?",
+        "vi": "Khi duỗi thẳng tay, thứ gì che kín được trăng tròn?"
+      },
+      "choices": [
+        {
+          "en": "Only an open umbrella",
+          "vi": "Chỉ có chiếc ô mở"
+        },
+        {
+          "en": "Your little fingernail",
+          "vi": "Móng ngón tay út"
+        },
+        {
+          "en": "A grain of salt",
+          "vi": "Một hạt muối"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Try it! Even a supermoon is smaller in the sky than it feels.",
+        "vi": "Thử mà xem! Ngay cả siêu trăng cũng nhỏ hơn ta tưởng."
+      }
+    }
+  ],
+  "related": [
+    "mid-autumn-moon-tides",
+    "what-is-a-blood-moon",
+    "the-moon-is-drifting-away",
+    "why-we-see-the-moon-by-day"
+  ],
+  "sources": [
+    {
+      "title": "NASA: What is a supermoon?",
+      "url": "https://science.nasa.gov/solar-system/moon/what-is-a-supermoon/"
+    },
+    {
+      "title": "NASA: The Moon illusion",
+      "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/"
+    },
+    {
+      "title": "National Geographic: The biggest supermoon of 2026",
+      "url": "https://www.nationalgeographic.com/science/article/december-2026-supermoon"
+    },
+    {
+      "title": "EarthSky: What is a supermoon?",
+      "url": "https://earthsky.org/space/what-is-a-supermoon"
+    },
+    {
+      "title": "Wikipedia: Supermoon",
+      "url": "https://en.wikipedia.org/wiki/Supermoon"
+    },
+    {
+      "title": "NOAA: What is a perigean spring tide?",
+      "url": "https://oceanservice.noaa.gov/facts/perigean-spring-tide.html"
+    }
+  ]
+}
