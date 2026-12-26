@@ -11,6 +11,24 @@
     "en": "Some robots feel with a camera hidden inside a soft finger!",
     "vi": "Có robot sờ đồ vật bằng một chiếc camera giấu trong ngón tay mềm!"
   },
+  "search": {
+    "en": [
+      "sensor",
+      "touch",
+      "gripper",
+      "robot arm",
+      "robot vacuum",
+      "finger"
+    ],
+    "vi": [
+      "cảm biến",
+      "xúc giác",
+      "cánh tay robot",
+      "robot hút bụi",
+      "rô-bốt",
+      "ngón tay"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {

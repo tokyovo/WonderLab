@@ -11,6 +11,26 @@
     "en": "When you brake, your speed does not just vanish. It turns into heat!",
     "vi": "Khi bạn phanh, tốc độ không tự biến mất. Nó biến thành hơi nóng!"
   },
+  "search": {
+    "en": [
+      "bike",
+      "car",
+      "friction",
+      "wheel",
+      "ABS",
+      "train",
+      "stopping distance"
+    ],
+    "vi": [
+      "xe đạp",
+      "ô tô",
+      "thắng xe",
+      "ma sát",
+      "bánh xe",
+      "tàu hỏa",
+      "khoảng cách dừng"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {

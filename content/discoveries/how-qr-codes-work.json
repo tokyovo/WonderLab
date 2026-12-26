@@ -11,6 +11,23 @@
     "en": "Part of a QR code can be dirty or torn, and your phone may still read it!",
     "vi": "Mã QR có thể bẩn hay rách một phần mà điện thoại vẫn có khi đọc được!"
   },
+  "search": {
+    "en": [
+      "scan",
+      "phone camera",
+      "squares",
+      "Japan",
+      "black and white",
+      "pattern"
+    ],
+    "vi": [
+      "quét mã",
+      "camera điện thoại",
+      "ô vuông",
+      "Nhật Bản",
+      "trắng đen"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
