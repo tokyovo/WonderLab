@@ -1,0 +1,202 @@
+{
+  "slug": "why-space-is-silent",
+  "category": "space",
+  "color": "night",
+  "icon": "🤫",
+  "title": {
+    "en": "Why Space Is So Quiet",
+    "vi": "Vì sao vũ trụ im ắng?"
+  },
+  "hook": {
+    "en": "In movies, spaceships explode with a huge bang. Would you really hear that?",
+    "vi": "Trong phim, tàu vũ trụ nổ đánh đoàng một tiếng. Ngoài đời, bạn có nghe thấy không?"
+  },
+  "search": {
+    "en": [
+      "sound",
+      "vacuum",
+      "no air",
+      "spacewalk",
+      "sound waves",
+      "Mars",
+      "noise"
+    ],
+    "vi": [
+      "âm thanh",
+      "chân không",
+      "không có không khí",
+      "sóng âm",
+      "Sao Hỏa",
+      "tiếng ồn"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An astronaut in a white suit against black space. The shiny visor mirrors another astronaut with a camera and part of the Earth",
+      "vi": "Phi hành gia mặc bộ đồ trắng giữa nền trời vũ trụ đen kịt. Kính mũ bóng như gương, soi hình một phi hành gia khác cầm máy ảnh và một phần Trái Đất"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss013e49639"
+  },
+  "guess": {
+    "question": {
+      "en": "An astronaut is floating outside the space station. Nobody is talking. What does the astronaut hear?",
+      "vi": "Một phi hành gia lơ lửng bên ngoài trạm vũ trụ. Không ai nói gì cả. Phi hành gia nghe thấy gì?"
+    },
+    "choices": [
+      {
+        "en": "The wind of space",
+        "vi": "Tiếng gió vũ trụ"
+      },
+      {
+        "en": "Nothing at all",
+        "vi": "Không nghe gì hết"
+      },
+      {
+        "en": "A humming spacesuit",
+        "vi": "Bộ đồ kêu ù ù"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Inside the suit there is air. Little fans and pumps keep it moving, and they hum all the time.",
+      "vi": "Bên trong bộ đồ có không khí. Những chiếc quạt và máy bơm nhỏ đẩy không khí đi và kêu ù ù suốt."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Clap your hands! The clap shakes the air. The shaking runs through the air into your ear, and you hear it.\n\nIn space there is almost no air. So there is nothing to shake. If a hammer hits a bolt out there, you hear nothing. Even the biggest bang would be silent!\n\nBut an astronaut's suit is full of air. Inside, fans and pumps are humming.\n\nHow do astronauts talk to each other out there? By radio. Radio waves do not need any air.",
+      "explorer": "Sound is a push that gets passed on. A bell swings, bumps the air next to it, and that air bumps the next bit, all the way to your ear. If you put a ringing bell in a glass jar and pump out the air, it gets quieter and quieter, although it is still swinging.\n\nAstronauts know this from real life. When two of them wait in the airlock before a spacewalk, you can hear their tools clanking from next door. Then the air is let out. The tools still bump together, but the clanking is gone.\n\nSound can take another road, though. It also runs through metal. When astronauts climb around outside, the people in the station hear knocking and scraping in the walls. One of them said that it sounded like ghosts dragging chains in the attic!",
+      "adult": "How empty is empty? In every cubic meter of the air we breathe, there are about ten million billion billion molecules. They constantly bump into one another, and that is how they pass sound along. Between the galaxies, there are only a few atoms in the same space. If one of them gets a push, it flies on for ages without meeting another. There is nobody to pass the message to.\n\nOn Mars, you can find out what lies between the two. Its air is very thin, and it consists mostly of carbon dioxide. The rover Perseverance took microphones along. They recorded the wind, the crackling of a laser on rock and the buzz of a small helicopter. But it was so quiet that the team once thought a microphone was broken. A sound that carries about 65 meters on the Earth fades away there after eight.\n\nThe recordings also contained a surprise. On Mars, high sounds are a little faster than low ones, 250 meters per second instead of 240. If somebody played music far away from you, the high notes would arrive first. On the Earth, that does not happen. There, all the notes in a song travel at about 343 meters per second and stay together.\n\nSo space is not a wall against sound. It is just far too empty to carry it.",
+      "deep_dive": "“There is no sound in space” is a good rule, but it is not quite right. NASA itself calls it a popular misconception, because space is not equally empty everywhere.\n\nIn the Perseus cluster, hundreds of galaxies are floating in a huge cloud of hot gas. In its middle sits a giant black hole. Matter falling toward it sets off outbursts, and these push enormous bubbles into the gas. In 2003, X-ray pictures from the Chandra telescope showed what comes of that. Ripples were running outward through the cloud, and these are real pressure waves, in other words, sound.\n\nNobody could hear it, however. The note is a B flat, 57 octaves below the middle of a piano. A piano has just over seven octaves. One single vibration takes millions of years. In 2022, NASA raised the waves by 57 and 58 octaves so that people could listen to them. That is about 144 quadrillion times higher, with 15 zeros.\n\nMany other “sounds of space” on the internet are something else. They are measurements of light, radio waves or particles that were turned into notes afterward. That can be beautiful and even useful, for example for people who cannot see the pictures. But a microphone out there would have picked up nothing.\n\nFor a sound wave, one thing matters most: how far a particle flies before it hits the next one. The wave has to be much longer than this distance. In our air, the distance is less than a thousandth of the width of a hair, so even the squeak of a bat gets through. In thin gas, the particles have to travel far, and only extremely long, deep waves survive. That is why the thin gas between the galaxies can carry the bass of a black hole but would swallow a shout at once.\n\nSilence in space is therefore not a law of nature. It is a question of how patient you are and how deep you can hear."
+    },
+    "vi": {
+      "kids": "Bạn vỗ tay thử xem! Tiếng vỗ làm không khí rung lên. Rung động ấy chạy qua không khí vào tai, thế là bạn nghe thấy.\n\nNgoài vũ trụ hầu như không có không khí. Vậy là chẳng có gì để rung. Ở đó, búa gõ vào bu lông thì bạn cũng chẳng nghe gì. Vụ nổ to nhất cũng im re!\n\nNhưng bộ đồ của phi hành gia thì đầy không khí. Bên trong, quạt và máy bơm kêu ù ù.\n\nVậy các phi hành gia nói chuyện với nhau bằng cách nào? Bằng bộ đàm. Sóng vô tuyến không cần không khí.",
+      "explorer": "Âm thanh là một cú đẩy được chuyền tay nhau. Chuông rung, đẩy lớp không khí bên cạnh, lớp ấy lại đẩy lớp kế tiếp, cứ thế tới tận tai bạn. Nếu đặt một chiếc chuông đang reo vào bình thủy tinh rồi hút hết không khí, tiếng chuông sẽ nhỏ dần, dù chuông vẫn rung.\n\nCác phi hành gia biết rõ chuyện này. Khi hai người chờ trong khoang đệm trước lúc ra ngoài, người ở phòng bên nghe tiếng dụng cụ va leng keng. Rồi không khí được xả đi. Dụng cụ vẫn va vào nhau, nhưng tiếng leng keng đã biến mất.\n\nThế nhưng âm thanh còn có một lối đi khác. Nó chạy được qua kim loại. Khi phi hành gia leo trèo bên ngoài, người trong trạm nghe thấy tiếng gõ, tiếng cọ trong vách. Có người kể nghe như ma kéo xích trên gác mái!",
+      "adult": "Trống rỗng là trống đến mức nào? Trong mỗi mét khối không khí ta thở có khoảng mười triệu tỉ tỉ phân tử. Chúng va vào nhau liên tục, và nhờ thế mà chuyền được âm thanh. Còn ở giữa các thiên hà, trong khoảng rộng y như vậy chỉ có vài nguyên tử. Một nguyên tử bị đẩy sẽ bay mãi mà chẳng gặp ai. Không có ai để chuyển lời.\n\nTrên Sao Hỏa, ta có thể biết ở khoảng giữa hai thái cực ấy thì ra sao. Không khí ở đó rất loãng, phần lớn là khí carbonic. Xe tự hành Perseverance có mang theo micro. Chúng ghi được tiếng gió, tiếng tia laser nổ lách tách trên đá và tiếng vù vù của một chiếc trực thăng nhỏ. Nhưng xung quanh yên ắng đến nỗi có lúc nhóm nghiên cứu tưởng micro bị hỏng. Một âm thanh vang xa chừng 65 mét trên Trái Đất thì ở đó chỉ tám mét đã tắt.\n\nCác bản ghi còn mang tới một bất ngờ. Trên Sao Hỏa, âm cao chạy nhanh hơn âm trầm một chút, 250 mét mỗi giây so với 240. Nếu ai đó chơi nhạc ở xa, nốt cao sẽ đến tai bạn trước. Trên Trái Đất thì không như vậy. Mọi nốt trong bài hát đều đi với tốc độ chừng 343 mét mỗi giây và luôn ở bên nhau.\n\nVậy vũ trụ không phải là bức tường chặn âm thanh. Nó chỉ quá trống để chuyền âm thanh đi.",
+      "deep_dive": "“Trong vũ trụ không có âm thanh” là một quy tắc hay, nhưng chưa hẳn đúng. Chính NASA gọi đó là một hiểu lầm phổ biến, vì vũ trụ không phải chỗ nào cũng trống như nhau.\n\nTrong cụm thiên hà Anh Tiên, hàng trăm thiên hà trôi giữa một đám mây khí nóng khổng lồ. Chính giữa là một hố đen cực lớn. Vật chất rơi về phía nó gây ra những đợt bùng phát, đẩy các bong bóng khổng lồ vào trong khí. Năm 2003, ảnh tia X của kính Chandra cho thấy điều gì xảy ra sau đó. Những gợn sóng lan ra ngoài qua đám mây, và đó là sóng áp suất thật sự, nói cách khác là âm thanh.\n\nCó điều, không ai nghe được. Đó là nốt Si giáng, thấp hơn khoảng giữa của đàn piano tới 57 quãng tám. Cả cây đàn piano chỉ có hơn bảy quãng tám một chút. Mỗi lần rung kéo dài hàng triệu năm. Năm 2022, NASA nâng các sóng ấy lên 57 và 58 quãng tám để con người nghe được. Như thế là cao hơn khoảng 144 triệu tỉ lần, một con số có 15 chữ số 0 theo sau.\n\nNhiều “âm thanh vũ trụ” khác trên mạng lại là chuyện khác. Đó là số đo về ánh sáng, sóng vô tuyến hay các hạt, về sau mới được đổi thành nốt nhạc. Cách này có thể rất đẹp và còn hữu ích, chẳng hạn cho những người không nhìn được hình ảnh. Nhưng một chiếc micro đặt ngoài đó sẽ chẳng thu được gì.\n\nVới sóng âm, điều quan trọng nhất là một hạt bay được bao xa thì đụng hạt kế tiếp. Bước sóng phải dài hơn quãng ấy nhiều lần. Trong không khí quanh ta, quãng ấy chưa bằng một phần nghìn bề rộng sợi tóc, nên cả tiếng rít của dơi cũng lọt qua. Trong khí loãng, các hạt phải bay rất xa, và chỉ những sóng cực dài, cực trầm mới sống sót. Vì vậy, lớp khí loãng giữa các thiên hà có thể mang giọng trầm của hố đen đi, nhưng sẽ nuốt chửng một tiếng hét ngay lập tức.\n\nThế nên sự im lặng của vũ trụ không phải là một định luật tự nhiên. Nó tùy vào việc bạn kiên nhẫn đến đâu và nghe được âm trầm đến mức nào."
+    }
+  },
+  "didYouKnow": {
+    "en": "Mars has a little air, so it has a little sound too. A robot there has recorded the wind with a microphone!",
+    "vi": "Sao Hỏa có một ít không khí nên cũng có một ít âm thanh. Một robot ở đó đã dùng micro ghi lại được tiếng gió!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sound wave",
+        "vi": "sóng âm"
+      },
+      "meaning": {
+        "en": "A shaking that travels through air, water or solid things.",
+        "vi": "Rung động truyền đi qua không khí, nước hoặc vật rắn."
+      }
+    },
+    {
+      "term": {
+        "en": "vacuum",
+        "vi": "chân không"
+      },
+      "meaning": {
+        "en": "A place with almost nothing in it, not even air.",
+        "vi": "Nơi gần như không có gì, kể cả không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "airlock",
+        "vi": "khoang đệm"
+      },
+      "meaning": {
+        "en": "A small room with two doors that leads from a spacecraft out into space.",
+        "vi": "Căn phòng nhỏ có hai cửa, dẫn từ tàu ra ngoài vũ trụ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why can you not hear a hammer in space?",
+        "vi": "Vì sao ngoài vũ trụ không nghe được tiếng búa?"
+      },
+      "choices": [
+        {
+          "en": "The hammer is too soft",
+          "vi": "Vì búa mềm quá"
+        },
+        {
+          "en": "There is almost no air",
+          "vi": "Vì hầu như không có không khí"
+        },
+        {
+          "en": "The stars are too loud",
+          "vi": "Vì các ngôi sao ồn ào quá mức"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Without air, there is nothing to carry the shaking to your ear.",
+        "vi": "Không có không khí thì chẳng có gì mang rung động tới tai bạn."
+      }
+    },
+    {
+      "question": {
+        "en": "What did a robot on Mars record with a microphone?",
+        "vi": "Trên Sao Hỏa, một robot đã dùng micro ghi được tiếng gì?"
+      },
+      "choices": [
+        {
+          "en": "The wind",
+          "vi": "Tiếng gió"
+        },
+        {
+          "en": "A bird",
+          "vi": "Tiếng chim"
+        },
+        {
+          "en": "Music",
+          "vi": "Tiếng nhạc"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Mars has a little air, and it can carry quiet sounds.",
+        "vi": "Sao Hỏa có một ít không khí, đủ để mang những âm thanh khẽ."
+      }
+    }
+  ],
+  "related": [
+    "how-spacesuits-work",
+    "how-radio-works",
+    "how-cold-is-space",
+    "what-does-space-smell-like"
+  ],
+  "sources": [
+    {
+      "title": "What Sounds Do Astronauts Hear During a Spacewalk?, Slate",
+      "url": "https://www.slate.com/blogs/quora/2013/10/14/what_sounds_do_astronauts_hear_during_a_spacewalk.html"
+    },
+    {
+      "title": "New NASA Black Hole Sonifications with a Remix, NASA",
+      "url": "https://www.nasa.gov/missions/chandra/new-nasa-black-hole-sonifications-with-a-remix/"
+    },
+    {
+      "title": "Perseus Cluster, Chandra X-ray Observatory",
+      "url": "https://chandra.si.edu/photo/2003/perseus/"
+    },
+    {
+      "title": "What Sounds Captured by NASA's Perseverance Rover Reveal About Mars, NASA",
+      "url": "https://www.nasa.gov/?p=96627"
+    },
+    {
+      "title": "Why Is There No Sound in Space?, New Space Economy",
+      "url": "https://newspaceeconomy.ca/2026/12/22/why-is-there-no-sound-in-space/"
+    },
+    {
+      "title": "Outer space, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Outer_space"
+    }
+  ]
+}

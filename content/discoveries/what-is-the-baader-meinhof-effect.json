@@ -1,0 +1,177 @@
+{
+  "slug": "what-is-the-baader-meinhof-effect",
+  "category": "strange",
+  "color": "berry",
+  "icon": "👀",
+  "title": {
+    "en": "What is the Baader-Meinhof effect?",
+    "vi": "Hiệu ứng Baader-Meinhof là gì?"
+  },
+  "hook": {
+    "en": "In 1994 a man wrote to his newspaper about a strange coincidence.",
+    "vi": "Năm 1994, một người viết thư cho tòa báo kể về một sự trùng hợp lạ lùng."
+  },
+  "search": {
+    "en": [
+      "frequency illusion",
+      "coincidence",
+      "new word",
+      "seeing it everywhere",
+      "brain trick"
+    ],
+    "vi": [
+      "ảo giác tần suất",
+      "trùng hợp",
+      "từ mới",
+      "thấy ở khắp nơi",
+      "đánh lừa bộ não"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of many legs on a street, where a person with red shoes has other red shoes marked by circles",
+      "vi": "Hình vẽ nhiều đôi chân trên phố, quanh một người đi giày đỏ, những đôi giày đỏ khác được khoanh tròn"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You learn a new word on Monday. By Friday you have heard it three times. What most likely changed?",
+      "vi": "Thứ Hai bạn học một từ mới. Đến thứ Sáu bạn đã nghe nó ba lần. Điều gì có lẽ đã thay đổi?"
+    },
+    "choices": [
+      {
+        "en": "Everybody started using it",
+        "vi": "Mọi người bắt đầu dùng nó"
+      },
+      {
+        "en": "Your attention",
+        "vi": "Sự chú ý của bạn"
+      },
+      {
+        "en": "Your hearing got sharper",
+        "vi": "Tai bạn thính hơn"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The word was probably around you all the time. Now that you know it, your brain no longer lets it slip by.",
+      "vi": "Có lẽ từ ấy vẫn luôn ở quanh bạn. Giờ bạn đã biết nó, bộ não không để nó trôi qua nữa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You learn a new word, say “walrus”. The next day it is on TV. Then it is in a book. Walrus, walrus, everywhere! Is the word following you?\n\nNo. Your brain has to skip most things, or it would get too full. It skipped that word before. Now it says, “Hey, I know this one!”\n\nThe same thing happens with new shoes. Buy red ones, and suddenly you see red shoes on many feet.\n\nThis trick has a long, odd name. You can also call it the frequency illusion.",
+      "explorer": "You hear about a band for the first time. A day later someone wears its shirt. Then its song plays in a shop. Spooky? Not really.\n\nEvery second, far more reaches your eyes and ears than you can think about. So your brain picks out what seems to matter. A new word, a new song or the bicycle you want to buy now counts as important, and you begin to spot it.\n\nThere is a second step. Each time you notice it, you think, “Again!” You do not count the hours in which it did not appear. So it seems to be everywhere.\n\nThe linguist Arnold Zwicky named this the frequency illusion in 2005.\n\nThe older name comes from a newspaper reader. In 1994 he wrote that he had mentioned a German group called Baader-Meinhof and then kept meeting the name.",
+      "adult": "Terry Mullen had just mentioned the Baader-Meinhof group, a West German terrorist organization that had long been out of the news. Soon the name turned up again. He told the story in a letter to a Minnesota newspaper, the Pioneer Press. Other readers had stories of their own, and the odd name stuck.\n\nThe plainer term came in 2005. Arnold Zwicky, who taught linguistics at Stanford, noticed that people who study language keep overestimating how common a new expression is. He called this the frequency illusion and suggested two causes. One is selective attention: we register what we are tuned to and miss the rest. The other is our habit of collecting hits and forgetting misses.\n\nHow well is it tested? Attention has been studied for decades. The illusion itself has been measured much less often. One careful check, published in 2022, looked at Dutch language guides from the 20th century. Their authors often claimed that some mistake was heard “very often”. Compared with collections of real texts, almost all of those claims turned out to be wrong.\n\nThe effect is harmless when it concerns shoes or words. It matters more when a worried person starts to see a danger everywhere, or when advertising has made a brand feel popular. A useful question is: did it become more common, or did I start looking? Sometimes the answer really is the first. Then it takes a count, not a feeling.",
+      "deep_dive": "Zwicky introduced the idea as one of a pair. The recency illusion is the belief that something you noticed only recently is in fact recent. The frequency illusion is the belief that something you have noticed happens all the time. He was candid enough to include himself. His own research group was convinced that their young friends used “all” to introduce quotations constantly. When they searched recordings, the rate was very low.\n\nA Dutch linguist later put both ideas to a test. From more than a century of usage guides, he collected statements such as “this is often said” and compared them with dated sources and text collections. For vocabulary, all but one of the frequency claims he could check were illusions. In grammar, most of them were, though a few were correct. The study dealt with writers of language guides, not with the general public, so it does not tell us how strong the effect is in everyday life.\n\nWhat should an experiment look like? Researchers would have to control how often something appears, make some people aware of it and then ask everyone to estimate. Memory research comes close. People judge how often they have met something partly by how easily examples come to mind, and what is fresh or meaningful comes to mind easily.\n\nIt is worth separating three situations. In the first, the world is unchanged and only your attention has shifted. In the second, the thing really has become more common, as with a new fashion. In the third, computers join in: after one search, websites show you more of the same. That is not an illusion but a filter at work, and it feels exactly like the first."
+    },
+    "vi": {
+      "kids": "Bạn học được một từ mới, chẳng hạn “hải mã”. Hôm sau bạn nghe thấy nó trên ti vi. Rồi bạn lại gặp nó trong sách. Hải mã, hải mã, ở đâu cũng hải mã! Từ ấy đang đi theo bạn à?\n\nKhông đâu. Bộ não phải bỏ qua phần lớn mọi thứ, nếu không nó sẽ quá tải. Trước đây nó đã bỏ qua từ ấy. Bây giờ nó bảo: “A, cái này mình biết!”\n\nVới đôi giày mới cũng vậy. Mua đôi màu đỏ xong, tự nhiên bạn thấy bao nhiêu người đi giày đỏ.\n\nTrò đánh lừa này có cái tên dài và lạ. Bạn cũng có thể gọi nó là ảo giác tần suất.",
+      "explorer": "Bạn vừa nghe nói đến một ban nhạc lần đầu tiên. Hôm sau có người mặc áo in tên họ. Rồi bài hát của họ vang lên trong cửa hàng. Rợn người chưa? Thật ra không có gì đâu.\n\nMỗi giây, những thứ đến với mắt và tai bạn nhiều hơn hẳn những gì bạn có thể nghĩ tới. Vì vậy bộ não chọn ra thứ có vẻ quan trọng. Một từ mới, một bài hát mới hay chiếc xe đạp bạn đang muốn mua giờ được tính là quan trọng, và bạn bắt đầu nhận ra chúng.\n\nCòn bước thứ hai. Mỗi lần gặp, bạn nghĩ: “Lại nữa!” Bạn không hề đếm những giờ mà nó không xuất hiện. Thế là nó có vẻ ở khắp nơi.\n\nNăm 2005, nhà ngôn ngữ học Arnold Zwicky đặt tên cho chuyện này là ảo giác tần suất.\n\nCái tên cũ hơn đến từ một độc giả báo. Năm 1994, ông viết rằng mình vừa nhắc đến một nhóm người Đức tên Baader-Meinhof thì cứ gặp lại cái tên ấy.",
+      "adult": "Terry Mullen vừa nhắc đến Baader-Meinhof, một tổ chức khủng bố ở Tây Đức đã lâu không còn xuất hiện trên báo chí. Chẳng bao lâu sau, ông gặp lại cái tên ấy. Mullen kể chuyện này trong một lá thư gửi tờ Pioneer Press ở bang Minnesota, nước Mỹ. Những độc giả khác cũng có chuyện tương tự, và cái tên kỳ lạ ấy được giữ lại.\n\nTên gọi dễ hiểu hơn ra đời năm 2005. Arnold Zwicky, nhà ngôn ngữ học ở Đại học Stanford, nhận thấy những người nghiên cứu ngôn ngữ cứ đánh giá quá cao mức độ phổ biến của một cách nói mới. Ông gọi đó là ảo giác tần suất và nêu hai nguyên nhân. Một là chú ý có chọn lọc: ta ghi nhận thứ mình đang để tâm và bỏ lỡ phần còn lại. Hai là thói quen nhớ những lần trúng và quên những lần trượt.\n\nHiệu ứng này đã được kiểm chứng đến đâu? Sự chú ý và cách đếm thiên lệch đã được nghiên cứu nhiều thập kỷ. Còn đo trực tiếp chính ảo giác này thì ít hơn nhiều. Một nghiên cứu kỹ lưỡng công bố năm 2022 xem lại các sách hướng dẫn tiếng Hà Lan của thế kỷ 20. Tác giả của chúng hay khẳng định rằng lỗi nào đó được nghe “rất thường xuyên”. Đối chiếu với các kho văn bản thật, gần như tất cả những khẳng định ấy đều sai.\n\nKhi chỉ liên quan đến giày dép hay từ ngữ, hiệu ứng này vô hại. Nó đáng lưu ý hơn khi một người đang lo lắng bắt đầu thấy nguy hiểm ở khắp nơi, hoặc khi quảng cáo khiến một nhãn hiệu có vẻ rất được ưa chuộng. Câu hỏi hữu ích là: thứ này thật sự nhiều lên, hay do mình bắt đầu để ý? Đôi khi đúng là nó nhiều lên thật. Muốn biết thì phải đếm, chứ không thể dựa vào cảm giác.",
+      "deep_dive": "Zwicky giới thiệu ý tưởng này theo cặp. Ảo giác mới mẻ là niềm tin rằng điều mình mới để ý gần đây thì đúng là mới xuất hiện gần đây. Ảo giác tần suất là niềm tin rằng điều mình đã để ý thì lúc nào cũng xảy ra. Ông thẳng thắn kể cả chuyện của mình. Nhóm nghiên cứu của ông tin chắc rằng bạn bè trẻ tuổi của họ dùng từ “all” để dẫn lời người khác suốt ngày. Khi tìm trong các bản ghi âm, tỉ lệ đó lại rất thấp.\n\nVề sau, một nhà ngôn ngữ học Hà Lan đem cả hai ý tưởng ra kiểm tra. Từ hơn một thế kỷ sách hướng dẫn dùng tiếng, ông gom những câu như “người ta hay nói thế này” rồi so với các nguồn có ghi ngày tháng và các kho văn bản. Về từ vựng, trong số những khẳng định kiểm tra được, tất cả trừ một đều là ảo giác. Về ngữ pháp thì phần lớn cũng vậy, tuy có vài câu đúng. Nghiên cứu này nói về người viết sách ngôn ngữ chứ không phải công chúng, nên không cho biết hiệu ứng mạnh đến đâu trong đời thường.\n\nMột thí nghiệm đúng nghĩa sẽ trông thế nào? Người nghiên cứu phải kiểm soát tần suất xuất hiện của một thứ, làm cho một số người để ý đến nó, rồi yêu cầu mọi người ước lượng. Các nghiên cứu về trí nhớ tiến khá gần đến đó. Ta đoán mình đã gặp một thứ bao nhiêu lần một phần dựa vào việc ví dụ hiện ra trong đầu dễ hay khó, mà điều còn mới hoặc có ý nghĩa thì hiện ra rất dễ.\n\nNên phân biệt ba tình huống. Thứ nhất, thế giới vẫn thế và chỉ sự chú ý của bạn thay đổi. Thứ hai, thứ ấy thật sự phổ biến hơn, như một mốt mới. Thứ ba, máy tính góp phần: chỉ sau một lần tìm kiếm, các trang web cho bạn xem thêm những thứ tương tự. Đó không phải ảo giác mà là một bộ lọc đang làm việc, nhưng cảm giác thì giống hệt tình huống thứ nhất."
+    }
+  },
+  "didYouKnow": {
+    "en": "The odd name comes from a reader's letter to an American newspaper in 1994. He kept meeting the same name.",
+    "vi": "Cái tên lạ này đến từ thư của một độc giả gửi báo Mỹ năm 1994. Ông cứ gặp đi gặp lại cùng một cái tên."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "illusion",
+        "vi": "ảo giác"
+      },
+      "meaning": {
+        "en": "When something seems true to you but is not.",
+        "vi": "Khi một điều có vẻ đúng với bạn nhưng thực ra không phải."
+      }
+    },
+    {
+      "term": {
+        "en": "coincidence",
+        "vi": "sự trùng hợp"
+      },
+      "meaning": {
+        "en": "Two things that happen together only by chance.",
+        "vi": "Hai việc xảy ra cùng nhau chỉ do ngẫu nhiên."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does your brain skip most things around you?",
+        "vi": "Vì sao bộ não bỏ qua phần lớn những thứ quanh bạn?"
+      },
+      "choices": [
+        {
+          "en": "It would get too full",
+          "vi": "Nếu không nó sẽ quá tải"
+        },
+        {
+          "en": "It is fast asleep all day",
+          "vi": "Vì nó ngủ suốt cả ngày"
+        },
+        {
+          "en": "It only likes loud things",
+          "vi": "Vì nó chỉ thích tiếng ồn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "There is far too much to see and hear. So the brain picks out what seems important.",
+        "vi": "Có quá nhiều thứ để nhìn và nghe. Vì vậy bộ não chọn ra điều có vẻ quan trọng."
+      }
+    },
+    {
+      "question": {
+        "en": "Where does the name Baader-Meinhof effect come from?",
+        "vi": "Cái tên hiệu ứng Baader-Meinhof đến từ đâu?"
+      },
+      "choices": [
+        {
+          "en": "From two brain doctors",
+          "vi": "Từ hai bác sĩ não"
+        },
+        {
+          "en": "From a brand of red shoes",
+          "vi": "Từ một hãng giày đỏ"
+        },
+        {
+          "en": "From a letter to a newspaper",
+          "vi": "Từ lá thư gửi tòa báo"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A reader had mentioned this name once and then kept meeting it. Others knew the feeling.",
+        "vi": "Một độc giả vừa nhắc đến cái tên này một lần thì cứ gặp lại nó. Nhiều người cũng từng như vậy."
+      }
+    }
+  ],
+  "related": [
+    "what-is-the-mandela-effect",
+    "why-people-see-faces-in-things",
+    "how-memory-works"
+  ],
+  "sources": [
+    {
+      "title": "Language Log, University of Pennsylvania: Just between Dr. Language and I (Zwicky, 2005)",
+      "url": "https://languagelog.ldc.upenn.edu/~myl/languagelog/archives/002386.html"
+    },
+    {
+      "title": "Language Log: 'Frequency illusion' in the OED",
+      "url": "https://languagelog.ldc.upenn.edu/nll/?p=42180"
+    },
+    {
+      "title": "Languages: Recency and frequency illusions in Dutch prescriptivism (2022)",
+      "url": "https://www.mdpi.com/2226-471X/7/1/42"
+    },
+    {
+      "title": "Wikipedia: Frequency illusion",
+      "url": "https://en.wikipedia.org/wiki/Frequency_illusion"
+    }
+  ]
+}

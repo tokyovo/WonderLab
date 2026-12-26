@@ -1,0 +1,205 @@
+{
+  "slug": "how-the-first-phone-call-by-mobile-was-made",
+  "category": "history",
+  "color": "berry",
+  "icon": "📱",
+  "title": {
+    "en": "The First Call from the Sidewalk",
+    "vi": "Cuộc gọi đầu tiên trên vỉa hè"
+  },
+  "hook": {
+    "en": "In 1973 a man walked down a street in New York, talking into something as big as a shoe.",
+    "vi": "Năm 1973, một người đi trên phố ở New York, nói vào một vật to bằng chiếc giày."
+  },
+  "search": {
+    "en": [
+      "Martin Cooper",
+      "Motorola",
+      "cell phone",
+      "DynaTAC",
+      "car phone",
+      "New York 1973",
+      "invention",
+      "battery"
+    ],
+    "vi": [
+      "Martin Cooper",
+      "Motorola",
+      "điện thoại di động",
+      "DynaTAC",
+      "điện thoại xe hơi",
+      "New York 1973",
+      "phát minh",
+      "cục pin"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two hands hold phones in front of shelves full of phones: an old, thick one with a long antenna and a flat modern one",
+      "vi": "Hai bàn tay cầm điện thoại trước những kệ đầy điện thoại: một chiếc đời cũ dày cộp có ăng ten dài, một chiếc thông minh mỏng dẹt"
+    },
+    "credit": "Umut Çolak",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Martin Cooper stood on a sidewalk with his new handheld phone. Whom did he call to show it off?",
+      "vi": "Martin Cooper đứng trên vỉa hè với chiếc điện thoại cầm tay mới. Ông gọi cho ai để khoe?"
+    },
+    "choices": [
+      {
+        "en": "His mother",
+        "vi": "Mẹ của ông"
+      },
+      {
+        "en": "The president",
+        "vi": "Tổng thống Mỹ"
+      },
+      {
+        "en": "His rival",
+        "vi": "Đối thủ của ông"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "He called Joel Engel, who worked on mobile phones at another company. Cooper wanted him to know who was first.",
+      "vi": "Ông gọi cho Joel Engel, người cũng làm điện thoại di động ở một công ty khác. Cooper muốn khoe rằng mình đã về trước."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, a phone was tied to the wall by a wire. If you wanted to talk, you had to stay there.\n\nMartin Cooper wanted a phone that you could carry. In 1973 his team built one. It was as long as a shoe and as heavy as a big bottle of water.\n\nHe took it out into the street in New York. And whom did he call? A man at another company, who was working on mobile phones too! “I'm calling you from a real handheld phone,” he told him.",
+      "explorer": "Phones without wires are older than you may think. In 1926, travelers in first class could make calls from a train between Berlin and Hamburg. From 1946, some cars in the USA had phones. But the gear weighed about 36 kilograms, and an operator had to connect every call.\n\nBig companies thought that the future was in the car. Martin Cooper of the company Motorola disagreed. People want to talk to people, he said, not to a car or a house.\n\nOn April 3, 1973, he stood on Sixth Avenue in New York with a phone that weighed 1.1 kilograms. He called Joel Engel, a rival at Bell Labs, and told him what he was holding.\n\nThe battery was the weak point. After about 30 minutes of talking it was empty, and charging took 10 hours. Cooper joked that this did not matter, because nobody could hold the phone up that long!",
+      "adult": "One of the most famous phone calls in history was a bit of showing off.\n\nIn the early 1970s two companies were fighting over the future of the telephone. The giant AT&T, with its Bell Labs, had worked out how to serve many callers at once. It was thinking mostly of phones in cars. The much smaller Motorola feared that AT&T would get the whole field. Martin Cooper and his team set out to prove that a phone could belong to a person, not to a place.\n\nThey built a working model in a few months. On April 3, 1973, just before a press conference, Cooper went out into the street and called his rival Joel Engel. It is not certain that this was the very first try. According to one report, an earlier call reached a wrong number.\n\nIt was a demonstration, not a product. There was no public network for it, and everything had to shrink. Only after ten years and a great deal of money did Motorola's DynaTAC 8000X go on sale. It weighed 790 grams and cost 3,995 dollars.\n\nBy then others had started networks too, mostly for cars. Tokyo had one in 1979, and the Nordic countries followed in 1981. So no single person invented the mobile phone. But the picture of someone walking along and talking to a person far away began on that sidewalk.",
+      "deep_dive": "Building the phone was one half of the problem. The other half was the air.\n\nRadio space is limited. When car phones started in St. Louis in 1946, there were three channels for the entire city, so only three conversations could happen at the same time. More powerful transmitters would not have helped. They would have filled an even larger area with the same three calls.\n\nThe way out came from Bell Labs. In 1947 the engineers Douglas Ring and Rae Young suggested the opposite: many weak transmitters, each covering a small patch called a cell. Two cells that are far enough apart can use the same channel without disturbing each other. When a caller moves from one cell to the next, the call must be handed over in an instant. That needed fast electronics and computers, which did not exist yet. The idea waited more than 20 years.\n\nThis makes the story of 1973 a little ironic. The network idea that made handheld phones possible came from the very rival whom Cooper teased. Bell Labs had the cells and thought of cars. Motorola had long experience with portable radios and thought of pockets. Today's phones need both.\n\nIt is also worth being careful with the word “first”. Phones on trains, in cars and in suitcases came earlier. Cooper himself talks about a phone held in the hand, and the claim is usually put as the first public call from a handheld mobile phone. Even then, someone at Motorola must have tested the thing before showing it to the press.\n\nAnd the battery? In 1973 it made up a large part of the weight. Better batteries and chips that use little power did as much for the mobile phone as any famous call. Cooper believed that a phone number should belong to a person, not to a desk or a home. In that he was right."
+    },
+    "vi": {
+      "kids": "Ngày xưa, điện thoại bị buộc vào tường bằng một sợi dây. Muốn nói chuyện, ta phải đứng yên ở đó.\n\nMartin Cooper muốn có một chiếc điện thoại mang đi được. Năm 1973, nhóm của ông làm ra nó. Nó dài bằng chiếc giày và nặng bằng một chai nước to.\n\nÔng mang nó ra phố ở New York. Ông gọi cho ai nào? Cho một người ở công ty khác, cũng đang làm điện thoại di động! Ông bảo: “Tôi đang gọi cho anh bằng một chiếc điện thoại cầm tay thật sự đây.”",
+      "explorer": "Điện thoại không dây có từ lâu hơn bạn tưởng. Năm 1926, hành khách đi toa hạng nhất đã gọi được điện thoại trên tàu hỏa giữa Berlin và Hamburg. Từ năm 1946, một số ô tô ở Mỹ có điện thoại. Nhưng bộ máy nặng khoảng 36 kilôgam, và cuộc gọi nào cũng phải nhờ nhân viên tổng đài nối giúp.\n\nCác công ty lớn nghĩ tương lai nằm trong ô tô. Martin Cooper ở công ty Motorola thì không. Ông nói người ta muốn nói chuyện với con người, chứ không phải với một chiếc xe hay một ngôi nhà.\n\nNgày 3 tháng 4 năm 1973, ông đứng trên Đại lộ số 6 ở New York, tay cầm chiếc điện thoại nặng 1,1 kilôgam. Ông gọi cho Joel Engel, một đối thủ ở Bell Labs, và kể mình đang cầm thứ gì.\n\nĐiểm yếu là cục pin. Nói chừng 30 phút là hết pin, mà sạc thì mất 10 tiếng. Cooper đùa rằng chuyện ấy chẳng sao, vì có ai giơ nổi chiếc điện thoại lâu đến thế đâu!",
+      "adult": "Một trong những cuộc gọi nổi tiếng nhất lịch sử thật ra có chút khoe khoang.\n\nĐầu thập niên 1970, hai công ty tranh nhau tương lai của điện thoại. Ông lớn AT&T, với phòng thí nghiệm Bell Labs, đã tìm ra cách phục vụ nhiều người gọi cùng lúc. Họ chủ yếu nghĩ đến điện thoại gắn trong ô tô. Motorola nhỏ hơn nhiều và lo AT&T sẽ chiếm hết. Martin Cooper cùng nhóm của mình quyết chứng minh rằng điện thoại có thể thuộc về một con người, chứ không thuộc về một chỗ.\n\nHọ làm ra một mẫu chạy được chỉ trong vài tháng. Ngày 3 tháng 4 năm 1973, ngay trước một cuộc họp báo, Cooper ra phố và gọi cho đối thủ Joel Engel. Chưa chắc đó là lần thử đầu tiên. Theo một nguồn, trước đó có một cuộc gọi bị nhầm số.\n\nĐó là buổi trình diễn, chưa phải sản phẩm. Chưa có mạng nào cho công chúng dùng, và mọi bộ phận còn phải thu nhỏ lại. Phải mất thêm mười năm và rất nhiều tiền, chiếc DynaTAC 8000X của Motorola mới được bán ra. Nó nặng 790 gam và giá 3.995 đô la.\n\nLúc ấy những nơi khác cũng đã mở mạng di động, chủ yếu cho ô tô. Tokyo có từ năm 1979, các nước Bắc Âu theo sau vào năm 1981. Vì vậy, không có một người duy nhất phát minh ra điện thoại di động. Nhưng hình ảnh một người vừa đi vừa nói chuyện với ai đó ở xa thì đã bắt đầu trên vỉa hè ấy.",
+      "deep_dive": "Làm ra chiếc điện thoại mới là một nửa bài toán. Nửa kia nằm trong không khí.\n\nSóng vô tuyến có hạn. Khi điện thoại ô tô ra đời ở St. Louis năm 1946, cả thành phố chỉ có ba kênh, nên cùng lúc chỉ diễn ra được ba cuộc nói chuyện. Dùng máy phát mạnh hơn cũng chẳng ích gì. Nó chỉ phủ ba cuộc gọi ấy lên một vùng còn rộng hơn.\n\nLối thoát đến từ Bell Labs. Năm 1947, hai kỹ sư Douglas Ring và Rae Young đề nghị làm ngược lại: dùng thật nhiều máy phát yếu, mỗi máy lo một khoảnh nhỏ gọi là ô, tiếng Anh là “cell”. Hai ô cách nhau đủ xa có thể dùng chung một kênh mà không làm phiền nhau. Khi người gọi đi từ ô này sang ô kia, cuộc gọi phải được chuyển giao trong nháy mắt. Việc đó cần linh kiện điện tử và máy tính đủ nhanh, mà khi ấy chưa có. Ý tưởng phải chờ hơn 20 năm.\n\nVì thế, câu chuyện năm 1973 có phần trớ trêu. Ý tưởng về mạng lưới giúp điện thoại cầm tay thành hiện thực lại đến từ chính đối thủ mà Cooper trêu chọc. Bell Labs có các ô và nghĩ đến ô tô. Motorola có nhiều kinh nghiệm với máy bộ đàm xách tay và nghĩ đến túi áo. Điện thoại ngày nay cần cả hai.\n\nCũng nên cẩn thận với chữ “đầu tiên”. Điện thoại trên tàu hỏa, trong ô tô hay trong va li đều có trước. Chính Cooper cũng nói về chiếc điện thoại cầm trong tay, và người ta thường gọi đây là cuộc gọi công khai đầu tiên bằng điện thoại di động cầm tay. Mà ngay cả vậy, hẳn đã có ai đó ở Motorola thử máy trước khi đem khoe với báo chí.\n\nCòn cục pin thì sao? Năm 1973, nó chiếm một phần lớn trọng lượng máy. Pin tốt hơn và những con chip ít tốn điện đã giúp điện thoại di động nhiều chẳng kém bất cứ cuộc gọi nổi tiếng nào. Cooper tin rằng một số điện thoại phải thuộc về một con người, chứ không phải một cái bàn hay một ngôi nhà. Về điều đó thì ông đã đúng."
+    }
+  },
+  "didYouKnow": {
+    "en": "You could talk on that first phone for about 30 minutes. Then the battery needed 10 hours to fill up again!",
+    "vi": "Với chiếc điện thoại đầu tiên ấy, bạn chỉ nói được khoảng 30 phút. Sau đó phải sạc pin tới 10 tiếng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "rival",
+        "vi": "đối thủ"
+      },
+      "meaning": {
+        "en": "Someone who wants to reach the same goal before you",
+        "vi": "Người cũng muốn đạt mục tiêu ấy, và muốn đến trước bạn"
+      }
+    },
+    {
+      "term": {
+        "en": "battery",
+        "vi": "pin"
+      },
+      "meaning": {
+        "en": "A part that stores electricity, so that a thing works without a wire",
+        "vi": "Bộ phận chứa điện để máy chạy mà không cần dây"
+      }
+    },
+    {
+      "term": {
+        "en": "channel",
+        "vi": "kênh"
+      },
+      "meaning": {
+        "en": "A lane for radio waves, wide enough for one talk",
+        "vi": "Một làn sóng vô tuyến, đủ cho một cuộc nói chuyện"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How big was the phone of 1973?",
+        "vi": "Chiếc điện thoại năm 1973 to cỡ nào?"
+      },
+      "choices": [
+        {
+          "en": "As big as a bed",
+          "vi": "To bằng cái giường"
+        },
+        {
+          "en": "As long as a shoe",
+          "vi": "Dài bằng chiếc giày"
+        },
+        {
+          "en": "As small as a coin",
+          "vi": "Nhỏ bằng đồng xu"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It was about 25 centimeters long and weighed 1.1 kilograms.",
+        "vi": "Nó dài khoảng 25 xentimét và nặng 1,1 kilôgam."
+      }
+    },
+    {
+      "question": {
+        "en": "What was the trouble with its battery?",
+        "vi": "Cục pin của nó có gì phiền?"
+      },
+      "choices": [
+        {
+          "en": "It was empty after half an hour",
+          "vi": "Nói nửa tiếng là hết pin"
+        },
+        {
+          "en": "It only worked when it rained",
+          "vi": "Trời mưa thì mới chạy được"
+        },
+        {
+          "en": "It played loud music all day",
+          "vi": "Nó mở nhạc ầm ĩ suốt ngày"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "After about 30 minutes of talking, it had to charge for 10 hours.",
+        "vi": "Nói khoảng 30 phút là phải sạc 10 tiếng."
+      }
+    }
+  ],
+  "related": [
+    "how-phones-find-a-tower",
+    "how-radio-works",
+    "how-batteries-recharge",
+    "how-touchscreens-feel-your-finger"
+  ],
+  "sources": [
+    {
+      "title": "First Cellular Phone Call, EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/first-cellular-phone-call"
+    },
+    {
+      "title": "1973: First Mobile Phone Call, Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2015/8/60/1973-first-mobile-phone-call-392969"
+    },
+    {
+      "title": "Martin Cooper (inventor), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)"
+    },
+    {
+      "title": "Motorola DynaTAC, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Motorola_DynaTAC"
+    },
+    {
+      "title": "History of mobile phones, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_mobile_phones"
+    },
+    {
+      "title": "Mobile Telephone Service, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mobile_Telephone_Service"
+    }
+  ]
+}

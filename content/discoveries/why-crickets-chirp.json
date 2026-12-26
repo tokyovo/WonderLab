@@ -1,0 +1,203 @@
+{
+  "slug": "why-crickets-chirp",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🎻",
+  "title": {
+    "en": "Why Crickets Chirp",
+    "vi": "Vì sao dế gáy?"
+  },
+  "hook": {
+    "en": "A cricket plays its wings like a fiddle. And its ears are in a very odd place!",
+    "vi": "Dế kéo đôi cánh như kéo đàn. Còn đôi tai của nó thì mọc ở một chỗ rất lạ!"
+  },
+  "search": {
+    "en": [
+      "insect",
+      "song",
+      "sound",
+      "night",
+      "music",
+      "grasshopper",
+      "temperature"
+    ],
+    "vi": [
+      "tiếng dế",
+      "côn trùng",
+      "ban đêm",
+      "đàn",
+      "âm thanh",
+      "châu chấu",
+      "nhiệt độ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A small, pale green tree cricket sits in a hole in a big leaf. Its head lies on the leaf, and its clear, shiny wings are spread out in the hole.",
+      "vi": "Một con dế cây nhỏ màu xanh nhạt nằm trong cái lỗ trên chiếc lá to. Đầu nó đặt trên mặt lá, đôi cánh trong, óng ánh xòe ra trong lỗ."
+    },
+    "credit": "Rob Felix, iNaturalist (cropped)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/203511918"
+  },
+  "guess": {
+    "question": {
+      "en": "A cricket chirps, and another one hears it. Where are a cricket's ears?",
+      "vi": "Một con dế gáy, con khác nghe thấy. Tai dế nằm ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "On its front legs",
+        "vi": "Ở hai chân trước"
+      },
+      {
+        "en": "Under its wings",
+        "vi": "Dưới đôi cánh"
+      },
+      {
+        "en": "On top of its head",
+        "vi": "Trên đỉnh đầu"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Each front leg has a thin skin that trembles when sound hits it, just like the drum inside your own ear.",
+      "vi": "Mỗi chân trước có một lớp màng mỏng, hễ gặp âm thanh là rung lên, giống như màng nhĩ trong tai bạn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Chirp, chirp, chirp! That is a male cricket calling. He wants a female to find him. The song also tells other males to stay away.\n\nHe does not sing with his mouth. He rubs his wings together. One wing has a row of tiny teeth, like a comb. The other has a hard edge. Zip! That makes the sound.\n\nShe hears him with her front legs, because that is where a cricket's ears are. Then she walks to the song.",
+      "explorer": "On a warm evening, the grass seems to be full of tiny fiddlers. Nearly all of them are males. Most female crickets have no tool for making sound.\n\nThe tool is on the front wings. A strong vein with a row of little pegs is the file. The hard edge of the other wing is the scraper. The cricket lifts its wings and rubs one across the other. You can copy the trick by running your thumb along a comb.\n\nEach kind of cricket has its own song, so a female can find a male of her own kind in the dark. When she comes close, he may switch to a softer song.\n\nCrickets chirp faster when it is warm. For one North American kind, the snowy tree cricket, you can even work out the temperature. Count the chirps in 8 seconds and add 5. That is roughly the temperature in degrees Celsius.",
+      "adult": "A chirping cricket has a problem. The females can hear him, but so can everyone else. That is why crickets sing from cracks and thick grass, and fall silent when they feel your footsteps.\n\nIn Hawaii, singing can be deadly. A small fly there follows the song in the dark and leaves its young on the singer. They burrow into the cricket and kill it about a week later. In the early 2000s, a new kind of male appeared on the island of Kauai. A change in the genes had given him flat wings without the parts that make sound. The fly could hardly find him. By 2014, 96 out of 100 males on Kauai were like that.\n\nA silent male has a problem of his own, since no female can hear him. He waits near a male that still sings and meets the females on their way.\n\nSoon afterward, silent males turned up on the neighboring island of Oahu. Had they traveled there? Their genes said no. The change in the wings had a different origin. Evolution had found the same answer twice, within a few years and a short distance.\n\nLater still, researchers found males whose wings looked normal but whose files had nearly gone. They are silent too, in a third way.",
+      "deep_dive": "How does an insect the size of a fingernail make itself heard across a field? For tree crickets it is a real problem of physics.\n\nWhen a wing swings forward, it presses the air in front of it together and thins the air behind it. The two sides send out opposite waves, which meet at the edge of the wing and partly cancel out. The smaller the wing is compared with the wavelength, the worse it gets. The tree cricket Oecanthus henryi has wings about 9 millimeters long and sings with waves of about 110 millimeters. Much of the effort is lost.\n\nSome males have an answer. They bite a hole into a leaf, put head and front legs through it and sing with the wings lying flat in the opening. The leaf now separates front from back, just as the box around a loudspeaker does. In 2017, researchers in Toronto, Bristol and Bangalore measured wings with lasers and calculated the best design: the largest leaf, with a hole near the middle that just fits the wings. That is roughly what the crickets make, and most manage it with their first hole. Compared with singing at the edge of a leaf, a good one can enlarge the area in which the song is heard up to four times.\n\nSurprisingly, few bother. Only 27 of 105 singing males observed in the field used a leaf in this way. Perhaps making the hole costs too much effort.\n\nTemperature sets the pace. Most kinds chirp faster the warmer it gets. A physicist, Amos Dolbear, published a formula for it in 1897. He did not say which species he had heard. Later researchers assumed that it was the snowy tree cricket. Field crickets are poorer thermometers, because age and success with females also change their rhythm."
+    },
+    "vi": {
+      "kids": "Rích, rích, rích! Đó là tiếng một con dế đực đang gọi. Nó muốn dế cái tìm đến. Tiếng gáy còn bảo những con đực khác: tránh xa ra!\n\nDế không gáy bằng miệng. Nó cọ hai cánh vào nhau. Một cánh có hàng răng nhỏ xíu như cái lược. Cánh kia có mép cứng. Rẹt! Thế là thành tiếng.\n\nDế cái nghe bằng chân trước, vì tai dế nằm ở đó. Rồi nó lần theo tiếng gáy mà đi tới.",
+      "explorer": "Vào những tối ấm trời, đám cỏ như chật kín các nhạc công tí hon. Gần như tất cả đều là dế đực. Phần lớn dế cái không có bộ phận phát ra âm thanh.\n\nNhạc cụ của dế nằm ở đôi cánh trước. Một gân cánh to có hàng gờ nhỏ xíu, giống cái giũa. Mép cứng của cánh kia là cái nạo. Dế nâng cánh lên rồi cọ cánh nọ vào cánh kia. Bạn thử miết ngón tay cái dọc theo răng lược là hiểu ngay.\n\nMỗi loài dế có điệu gáy riêng, nhờ vậy dế cái tìm được đúng con đực cùng loài trong đêm tối. Khi dế cái đến gần, con đực có thể chuyển sang điệu gáy êm hơn.\n\nTrời càng ấm, dế gáy càng nhanh. Với một loài ở Bắc Mỹ tên là dế cây tuyết, bạn còn tính được cả nhiệt độ. Hãy đếm số tiếng gáy trong 8 giây rồi cộng thêm 5. Kết quả gần đúng bằng nhiệt độ theo độ C.",
+      "adult": "Con dế đang gáy gặp một chuyện khó xử. Dế cái nghe được nó, nhưng những kẻ khác cũng nghe được. Vì thế dế thường gáy trong khe nứt, bụi cỏ rậm, và im bặt khi cảm thấy bước chân bạn.\n\nỞ Hawaii, gáy có thể mất mạng. Một loài ruồi nhỏ ở đó lần theo tiếng gáy trong đêm rồi thả ấu trùng lên con dế. Ấu trùng chui vào trong và khoảng một tuần sau thì con dế chết. Đầu những năm 2000, trên đảo Kauai xuất hiện một kiểu dế đực mới. Một thay đổi trong gen khiến cánh nó phẳng, thiếu những bộ phận tạo ra âm thanh. Ruồi khó mà tìm ra nó. Đến năm 2014, cứ 100 con dế đực ở Kauai thì 96 con như vậy.\n\nDế đực câm lại có cái khó riêng, vì chẳng dế cái nào nghe thấy nó. Nó bèn chờ gần một con đực còn biết gáy và đón dế cái trên đường đi tới.\n\nÍt lâu sau, dế câm xuất hiện trên đảo Oahu bên cạnh. Có phải chúng từ Kauai sang không? Bộ gen trả lời là không. Sự thay đổi ở cánh có nguồn gốc khác. Chỉ trong vài năm, ở hai nơi gần nhau, tiến hóa đã hai lần tìm ra cùng một lời giải.\n\nVề sau nữa, người ta còn thấy những con đực cánh trông bình thường nhưng cái “giũa” thì gần như biến mất. Chúng cũng câm, theo cách thứ ba.",
+      "deep_dive": "Làm sao một con côn trùng chỉ cỡ móng tay lại khiến cả cánh đồng nghe thấy? Với loài dế cây, đây thật sự là một bài toán vật lý.\n\nKhi cánh đập về phía trước, nó nén không khí ở mặt trước và làm loãng không khí ở mặt sau. Hai mặt phát ra hai sóng ngược nhau, gặp nhau ở mép cánh và triệt tiêu một phần. Cánh càng nhỏ so với bước sóng thì càng thiệt. Loài dế cây Oecanthus henryi có cánh dài khoảng 9 milimét, còn bước sóng tiếng gáy khoảng 110 milimét. Phần lớn công sức bị phí hoài.\n\nMột số con đực có cách giải quyết. Chúng cắn một cái lỗ trên lá, thò đầu và chân trước qua rồi gáy với đôi cánh nằm phẳng ngay miệng lỗ. Chiếc lá giờ ngăn mặt trước với mặt sau, đúng như chiếc thùng quanh loa. Năm 2017, các nhà nghiên cứu ở Toronto, Bristol và Bangalore dùng laser đo cánh dế rồi tính ra thiết kế tốt nhất: chiếc lá to nhất, với cái lỗ gần giữa lá và vừa khít đôi cánh. Dế làm gần đúng như thế, và phần lớn thành công ngay từ lỗ đầu tiên. So với khi gáy ở mép lá, một chiếc lá làm khéo có thể mở rộng vùng nghe được tiếng gáy tới bốn lần.\n\nLạ thay, ít con chịu làm. Ngoài đồng, chỉ 27 trong số 105 con đực đang gáy dùng lá theo cách này. Có lẽ khoét lỗ tốn quá nhiều công sức.\n\nNhiệt độ quyết định nhịp gáy. Phần lớn các loài gáy nhanh hơn khi trời ấm lên. Nhà vật lý Amos Dolbear công bố một công thức về chuyện này năm 1897. Ông không ghi mình đã nghe loài dế nào. Những người nghiên cứu sau này cho rằng đó là dế cây tuyết. Dế đồng là chiếc nhiệt kế kém hơn, vì tuổi tác và chuyện tìm được bạn đời hay chưa cũng làm nhịp gáy thay đổi."
+    }
+  },
+  "didYouKnow": {
+    "en": "On two islands in Hawaii, a fly hunts crickets by their song. In just a few years, many males there grew wings that make no sound. Now the fly has trouble finding them!",
+    "vi": "Trên hai hòn đảo ở Hawaii, có loài ruồi tìm dế bằng cách nghe tiếng gáy. Chỉ trong vài năm, nhiều dế đực ở đó có đôi cánh không phát ra tiếng. Giờ thì ruồi khó mà tìm ra chúng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "male",
+        "vi": "con đực"
+      },
+      "meaning": {
+        "en": "An animal that can become a father.",
+        "vi": "Con vật có thể làm bố."
+      }
+    },
+    {
+      "term": {
+        "en": "file",
+        "vi": "gân cánh như cái giũa"
+      },
+      "meaning": {
+        "en": "A row of tiny teeth on a cricket's wing.",
+        "vi": "Hàng răng nhỏ xíu trên cánh dế."
+      }
+    },
+    {
+      "term": {
+        "en": "evolution",
+        "vi": "tiến hóa"
+      },
+      "meaning": {
+        "en": "The way living things change bit by bit from parents to young, over many lives.",
+        "vi": "Quá trình sinh vật thay đổi dần dần từ đời này sang đời khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does a cricket make its chirp?",
+        "vi": "Dế tạo ra tiếng gáy bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It blows air through its nose",
+          "vi": "Thổi hơi qua mũi"
+        },
+        {
+          "en": "It drums on its belly",
+          "vi": "Gõ lên bụng mình"
+        },
+        {
+          "en": "It rubs its wings together",
+          "vi": "Cọ hai cánh vào nhau"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "One wing has tiny teeth, and the other has a hard edge that runs over them.",
+        "vi": "Một cánh có hàng răng nhỏ, cánh kia có mép cứng quẹt qua hàng răng ấy."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is it good for some crickets in Hawaii to be silent?",
+        "vi": "Vì sao với một số con dế ở Hawaii, im lặng lại có lợi?"
+      },
+      "choices": [
+        {
+          "en": "People there dislike noise",
+          "vi": "Người ở đó ghét ồn ào"
+        },
+        {
+          "en": "A fly cannot find them",
+          "vi": "Ruồi không tìm ra chúng"
+        },
+        {
+          "en": "They sleep better that way",
+          "vi": "Chúng ngủ ngon hơn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The fly listens for the song. No song, no visit from the fly.",
+        "vi": "Con ruồi dò theo tiếng gáy. Không có tiếng gáy thì ruồi cũng chẳng đến."
+      }
+    }
+  ],
+  "related": [
+    "how-cicadas-count-years",
+    "how-music-makes-sound",
+    "how-evolution-works",
+    "how-gibbons-sing"
+  ],
+  "sources": [
+    {
+      "title": "Washington State University: How do crickets make sound?",
+      "url": "https://askdruniverse.wsu.edu/2023/06/01/crickets-make-sound/"
+    },
+    {
+      "title": "The Conversation: Why don't female crickets chirp?",
+      "url": "https://theconversation.com/why-dont-female-crickets-chirp-224822"
+    },
+    {
+      "title": "The Conversation: Crickets rapidly evolved to hide from deadly flies",
+      "url": "https://theconversation.com/sound-of-silence-crickets-rapidly-evolved-to-hide-from-deadly-flies-27262"
+    },
+    {
+      "title": "University of Denver: Recurrent loss of song in a field cricket",
+      "url": "https://www.du.edu/node/66892"
+    },
+    {
+      "title": "eLife: Tree crickets optimize the acoustics of baffles",
+      "url": "https://elifesciences.org/articles/32763"
+    },
+    {
+      "title": "Wikipedia: Dolbear's law",
+      "url": "https://en.wikipedia.org/wiki/Dolbear%27s_law"
+    }
+  ]
+}

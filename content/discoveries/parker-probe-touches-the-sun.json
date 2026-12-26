@@ -1,0 +1,199 @@
+{
+  "slug": "parker-probe-touches-the-sun",
+  "category": "space",
+  "color": "ember",
+  "icon": "☀️",
+  "title": {
+    "en": "A Spacecraft That Touched the Sun",
+    "vi": "Con tàu đã chạm vào Mặt Trời"
+  },
+  "hook": {
+    "en": "It dives toward the Sun again and again, and each time it comes out alive.",
+    "vi": "Hết lần này đến lần khác, nó lao về phía Mặt Trời, rồi lần nào cũng bình an trở ra."
+  },
+  "search": {
+    "en": [
+      "Parker Solar Probe",
+      "corona",
+      "heat shield",
+      "solar wind",
+      "NASA",
+      "Venus",
+      "fastest"
+    ],
+    "vi": [
+      "Parker",
+      "nhật hoa",
+      "tấm chắn nhiệt",
+      "gió Mặt Trời",
+      "NASA",
+      "Sao Kim",
+      "nhanh nhất"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A big rocket lifts off at night in a cloud of orange smoke. It carries the Parker Solar Probe into space",
+      "vi": "Tên lửa lớn cất cánh trong đêm giữa đám khói màu cam, mang theo tàu Parker lên vũ trụ"
+    },
+    "credit": "NASA/Bill Ingalls",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ201808120017"
+  },
+  "guess": {
+    "question": {
+      "en": "The front of the Parker probe is built for 1,400 degrees Celsius. How warm is it right behind the shield?",
+      "vi": "Mặt trước của tàu Parker chịu được 1.400 độ C. Ngay phía sau tấm chắn thì ấm cỡ nào?"
+    },
+    "choices": [
+      {
+        "en": "Like a warm summer day",
+        "vi": "Như một ngày hè ấm áp"
+      },
+      {
+        "en": "Like inside a hot oven",
+        "vi": "Như bên trong lò nướng"
+      },
+      {
+        "en": "Like in red-hot lava",
+        "vi": "Như dung nham đỏ rực"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The shield is only 11.5 centimeters thick and made mostly of light foam. Behind it, the instruments sit at about 30 degrees.",
+      "vi": "Tấm chắn chỉ dày 11,5 xentimét, phần lớn là bọt nhẹ. Phía sau nó, các máy móc chỉ ở khoảng 30 độ C."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Parker Solar Probe is a small, brave spacecraft. It flies closer to the Sun than any other machine ever has.\n\nIn front it carries a big white shield. The Sun burns down on the shield. But behind it, in the shade, it is only as warm as a summer day!\n\nThe Sun has no hard ground. Around it lies a layer of very thin, hot gas. In 2021, the probe flew right through that layer. So people say that it touched the Sun!",
+      "explorer": "How do you touch something that has no surface? The Sun is a ball of hot gas, and its outer layer, the corona, reaches far into space. Where the Sun can no longer hold its gas back, its atmosphere ends. On April 28, 2021, the Parker Solar Probe crossed that border, about 13 million kilometers above the glowing disk that we see. No craft had done that before.\n\nThe gas there is more than a million degrees hot. Still, the probe does not melt. The gas is so thin that only a few particles hit it. It is a bit like in the kitchen: the air in a hot oven is hotter than boiling water, yet boiling water burns skin much faster.\n\nSunlight is the real danger. A shield of carbon foam, 11.5 centimeters thick, keeps it away.\n\nOn December 24, 2024, the probe came within 6.2 million kilometers of the Sun.",
+      "adult": "Every three months or so, a craft no heavier than a small car falls silent. The Parker Solar Probe is then rushing around the Sun at nearly 700,000 kilometers an hour, faster than anything else people have ever built. At that speed, you would get from Philadelphia to Washington in a second. For days, nobody on Earth knows how it is doing. Then a short signal arrives: all is well.\n\nDuring this time, it has to take care of itself. A radio message needs about eight minutes each way, and if sunlight reached the instruments behind the shield, they would be ruined in less than a minute. So small light sensors sit at the edge of the shadow. If one of them sees light, the probe turns back into the shade at once.\n\nGetting there was hard as well. Anything launched from the Earth shares the Earth's great speed around the Sun and misses its target. The probe had to be slowed down, and Venus did that job in seven flybys over six years.\n\nIn early December 2026, it made its 30th close pass, and NASA has extended the mission to 2029. It carries the name of Eugene Parker, who predicted the solar wind in the 1950s. He watched the launch in 2018 at the age of 91.",
+      "deep_dive": "Where does the Sun end? Physicists have a clear answer, but it is not an easy one to picture. Close to the Sun, its magnetic field holds the gas and waves can still travel back down. Farther out, the gas streams away faster than those waves can move. From there on, nothing that happens can affect the Sun anymore. This border is called the Alfvén surface, and beyond it the solar wind begins.\n\nFor a long time, nobody knew where it was. Estimates ranged from 10 to 20 times the Sun's radius. In April 2021, the Parker Solar Probe measured the change at 18.8 radii. During that one flyby, it went in and out several times. So the edge of the Sun is not smooth. It has peaks and dips, like a crumpled cloth.\n\nOnce, the probe flew through a huge structure that can also be seen from the Earth during an eclipse. Inside it was suddenly calm, almost like the eye of a storm.\n\nThe probe has also followed the trail of the switchbacks, sharp kinks in the magnetic field of the solar wind. It found that at least some of them begin near the visible surface of the Sun. They may help to answer an old question: why is the corona so much hotter than the surface below? This is still being argued about.\n\nOne instrument has to look past the shield. The Solar Probe Cup catches particles in full sunlight. Its grids are made of tungsten, and its wires run through tubes of sapphire, because ordinary cables would melt.\n\nOne day, the fuel for steering will run out. Then the plan is to turn the probe around and let the Sun shine on its instruments. They will burn. The shield, however, will probably go on circling the Sun for millions of years, a black and white disk without a ship."
+    },
+    "vi": {
+      "kids": "Parker là một con tàu vũ trụ nhỏ mà gan dạ. Nó bay gần Mặt Trời hơn mọi cỗ máy từng có.\n\nPhía trước nó mang một tấm chắn lớn màu trắng. Mặt Trời chiếu bỏng rát lên tấm chắn. Vậy mà phía sau, trong bóng râm, chỉ ấm như một ngày hè!\n\nMặt Trời không có mặt đất cứng. Quanh nó là một lớp khí rất loãng và rất nóng. Năm 2021, con tàu đã bay xuyên qua lớp khí ấy. Vì vậy người ta nói nó đã chạm vào Mặt Trời!",
+      "explorer": "Làm sao chạm vào một thứ không có bề mặt? Mặt Trời là quả cầu khí nóng, và lớp ngoài cùng của nó, gọi là nhật hoa, vươn rất xa ra vũ trụ. Tới chỗ Mặt Trời không giữ nổi khí của mình nữa thì khí quyển của nó kết thúc. Ngày 28 tháng 4 năm 2021, tàu Parker vượt qua ranh giới đó, ở cách chiếc đĩa sáng mà ta vẫn thấy khoảng 13 triệu kilômét. Trước đó chưa có con tàu nào làm được.\n\nKhí ở đó nóng hơn một triệu độ. Thế mà tàu không chảy ra. Khí loãng đến mức chỉ có ít hạt đập vào tàu. Trong bếp cũng có chuyện tương tự: không khí trong lò nướng nóng hơn nước sôi, vậy mà nước sôi làm bỏng da nhanh hơn nhiều.\n\nNguy hiểm thật sự là ánh nắng. Một tấm chắn bằng bọt carbon dày 11,5 xentimét ngăn nó lại.\n\nNgày 24 tháng 12 năm 2024, tàu chỉ còn cách Mặt Trời 6,2 triệu kilômét.",
+      "adult": "Cứ khoảng ba tháng, một con tàu chẳng nặng hơn chiếc ô tô nhỏ lại im bặt. Đó là lúc tàu Parker lao vòng qua Mặt Trời với tốc độ gần 700.000 kilômét một giờ, nhanh hơn mọi thứ con người từng làm ra. Với tốc độ ấy, đi từ Hà Nội vào Thành phố Hồ Chí Minh chỉ mất chừng sáu giây. Suốt nhiều ngày, không ai trên Trái Đất biết nó ra sao. Rồi một tín hiệu ngắn gửi về: mọi thứ vẫn ổn.\n\nTrong thời gian ấy, nó phải tự lo cho mình. Tín hiệu vô tuyến mất khoảng tám phút mới tới nơi. Mà nếu ánh nắng lọt vào các máy móc sau tấm chắn, chúng sẽ hỏng trong chưa đầy một phút. Vì vậy, ở mép vùng bóng râm có những cảm biến ánh sáng nhỏ. Hễ một cái thấy nắng, tàu lập tức xoay mình trở lại bóng râm.\n\nTới được đó cũng chẳng dễ. Vật gì phóng từ Trái Đất cũng mang theo tốc độ rất lớn của Trái Đất quanh Mặt Trời, nên sẽ bay trượt mục tiêu. Con tàu cần được hãm lại, và Sao Kim đã làm việc đó qua bảy lần tàu bay ngang trong sáu năm.\n\nĐầu tháng 12 năm 2026, tàu bay sát Mặt Trời lần thứ 30. NASA đã kéo dài nhiệm vụ đến năm 2029. Tàu mang tên Eugene Parker, người đã tiên đoán gió Mặt Trời từ những năm 1950. Năm 2018, ở tuổi 91, ông đã tận mắt xem nó được phóng lên.",
+      "deep_dive": "Mặt Trời kết thúc ở đâu? Các nhà vật lý có câu trả lời rõ ràng, chỉ là hơi khó hình dung. Ở gần Mặt Trời, từ trường giữ được khí lại, và các sóng vẫn có thể truyền ngược xuống dưới. Ra xa hơn, khí tuôn đi nhanh hơn cả những sóng ấy. Từ đó trở ra, chẳng chuyện gì xảy ra còn ảnh hưởng ngược về Mặt Trời được nữa. Ranh giới này gọi là mặt Alfvén, và bên ngoài nó là gió Mặt Trời.\n\nSuốt một thời gian dài, không ai biết nó nằm ở đâu. Người ta ước tính từ 10 đến 20 lần bán kính Mặt Trời. Tháng 4 năm 2021, tàu Parker đo được sự thay đổi ở mức 18,8 lần bán kính. Chỉ trong lần bay qua ấy, nó ra vào ranh giới này mấy lần. Vậy là rìa Mặt Trời không nhẵn. Nó chỗ nhô chỗ lõm, như tấm vải bị vò nhàu.\n\nCó lần, tàu bay xuyên qua một cấu trúc khổng lồ mà từ Trái Đất cũng nhìn thấy được khi có nhật thực. Bên trong bỗng yên ắng hẳn, gần như mắt bão.\n\nTàu còn lần theo những nếp gấp đột ngột của từ trường trong gió Mặt Trời. Nó phát hiện ít nhất một phần trong số đó bắt nguồn từ gần bề mặt mà ta nhìn thấy. Chúng có thể giúp trả lời một câu hỏi cũ: vì sao nhật hoa nóng hơn hẳn bề mặt bên dưới? Chuyện này đến nay vẫn còn tranh cãi.\n\nCó một thiết bị buộc phải ló ra ngoài tấm chắn. Nó là chiếc cốc hứng các hạt ngay giữa nắng gắt. Lưới của nó làm bằng vonfram, còn dây điện luồn trong những ống saphia, vì dây cáp thường sẽ chảy mất.\n\nMột ngày nào đó, nhiên liệu dùng để lái sẽ cạn. Theo kế hoạch, khi ấy người ta sẽ cho tàu xoay lại để Mặt Trời chiếu vào các thiết bị. Chúng sẽ cháy hỏng. Còn tấm chắn có lẽ sẽ tiếp tục quay quanh Mặt Trời hàng triệu năm nữa, một chiếc đĩa đen trắng không còn tàu."
+    }
+  },
+  "didYouKnow": {
+    "en": "Close to the Sun, the probe flies almost 200 kilometers in a single second. That makes it the fastest thing people have ever built!",
+    "vi": "Ở gần Mặt Trời, mỗi giây con tàu bay được gần 200 kilômét. Nó là vật nhanh nhất mà con người từng làm ra!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "corona",
+        "vi": "nhật hoa"
+      },
+      "meaning": {
+        "en": "The thin, very hot outer layer of the Sun.",
+        "vi": "Lớp ngoài cùng rất loãng và rất nóng của Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "probe",
+        "vi": "tàu thăm dò"
+      },
+      "meaning": {
+        "en": "A spacecraft without people that explores space.",
+        "vi": "Con tàu không có người, bay đi khám phá vũ trụ."
+      }
+    },
+    {
+      "term": {
+        "en": "solar wind",
+        "vi": "gió Mặt Trời"
+      },
+      "meaning": {
+        "en": "Tiny particles that stream away from the Sun all the time.",
+        "vi": "Những hạt tí hon lúc nào cũng tuôn ra từ Mặt Trời."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the probe fly through in 2021?",
+        "vi": "Năm 2021, con tàu bay xuyên qua thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "A ring of ice and rocks",
+          "vi": "Một chiếc vành băng và đá"
+        },
+        {
+          "en": "The Sun's thin, hot gas",
+          "vi": "Lớp khí nóng của Mặt Trời"
+        },
+        {
+          "en": "A cloud of rain",
+          "vi": "Một đám mây mưa"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "That layer belongs to the Sun, so people say the probe touched it.",
+        "vi": "Lớp khí ấy là một phần của Mặt Trời, nên người ta nói tàu đã chạm vào nó."
+      }
+    },
+    {
+      "question": {
+        "en": "Which record does the probe hold?",
+        "vi": "Con tàu này giữ kỷ lục gì?"
+      },
+      "choices": [
+        {
+          "en": "The heaviest ship ever built",
+          "vi": "Con tàu nặng nhất từ trước tới nay"
+        },
+        {
+          "en": "The oldest rocket ever built",
+          "vi": "Tên lửa cũ nhất từ trước tới nay"
+        },
+        {
+          "en": "The fastest thing ever built",
+          "vi": "Vật nhanh nhất từ trước tới nay"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The Sun's strong pull makes it race when it comes close.",
+        "vi": "Khi tới gần, sức hút rất mạnh của Mặt Trời làm nó lao vun vút."
+      }
+    }
+  ],
+  "related": [
+    "what-is-the-corona",
+    "what-is-the-solar-wind",
+    "how-gravity-assists-work",
+    "what-are-sunspots"
+  ],
+  "sources": [
+    {
+      "title": "Why Won't Parker Solar Probe Melt?, NASA",
+      "url": "https://www.nasa.gov/solar-system/traveling-to-the-sun-why-wont-parker-solar-probe-melt/"
+    },
+    {
+      "title": "NASA Enters the Solar Atmosphere for the First Time",
+      "url": "https://www.nasa.gov/solar-system/nasa-enters-the-solar-atmosphere-for-the-first-time-bringing-new-discoveries/"
+    },
+    {
+      "title": "Parker Solar Probe, NASA",
+      "url": "https://science.nasa.gov/mission/parker-solar-probe/"
+    },
+    {
+      "title": "Parker Solar Probe's 30th close pass, Cosmic Herald",
+      "url": "https://cosmicherald.com/article/parker-solar-probe-30th-perihelion-december-2026"
+    },
+    {
+      "title": "Parker Solar Probe, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Parker_Solar_Probe"
+    }
+  ]
+}

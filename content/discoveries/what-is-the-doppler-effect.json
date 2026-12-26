@@ -1,0 +1,191 @@
+{
+  "slug": "what-is-the-doppler-effect",
+  "category": "science",
+  "color": "night",
+  "icon": "🚑",
+  "title": {
+    "en": "What is the Doppler effect?",
+    "vi": "Hiệu ứng Doppler là gì?"
+  },
+  "hook": {
+    "en": "An ambulance races past. Its siren sounds higher at first, and then suddenly lower.",
+    "vi": "Xe cứu thương chạy vụt qua. Còi nghe cao trước, rồi bỗng trầm xuống."
+  },
+  "search": {
+    "en": [
+      "ambulance",
+      "siren",
+      "sound waves",
+      "police radar",
+      "race car",
+      "pitch"
+    ],
+    "vi": [
+      "xe cứu thương",
+      "còi",
+      "sóng âm",
+      "tiếng cao",
+      "xe đua",
+      "cứu hỏa",
+      "radar"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: an ambulance drives through a city at night, with rings of sound around its siren",
+      "vi": "Hình vẽ: xe cứu thương chạy trong thành phố ban đêm, quanh còi là những vòng sóng âm"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How did a scientist test this effect in 1845?",
+      "vi": "Năm 1845, một nhà khoa học đã kiểm tra hiệu ứng này bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "With barking dogs in a boat",
+        "vi": "Cho chó sủa trên thuyền"
+      },
+      {
+        "en": "With horn players on a train",
+        "vi": "Cho nhạc công thổi kèn trên tàu"
+      },
+      {
+        "en": "With a bell under a balloon",
+        "vi": "Treo chuông dưới khinh khí cầu"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "They blew one steady note while the train rushed past. Musicians beside the track listened.",
+      "vi": "Họ thổi đúng một nốt trong khi tàu chạy qua. Những nhạc công đứng cạnh đường ray lắng nghe."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Whee-oo, whee-oo! When the ambulance comes toward you, its siren sounds high. Once it has gone past, it sounds lower. But the siren is always the same! Sound comes to you in waves, like ripples on a pond. When the car drives toward you, it runs after its own waves. They get squeezed together. Squeezed waves sound high. Behind the car, they are stretched. Stretched waves sound low.\n\nPeople tested this long ago with a train and horns!\n\nAnd the people in the ambulance? They hear no change at all.",
+      "explorer": "Imagine a duck sitting on a pond and bobbing up and down. Rings spread out evenly around it. Now it swims forward while bobbing. In front of it, the rings are close together, and behind it, they are far apart. The duck is bobbing as before. Only its movement has changed the pattern.\n\nIt is the same with a siren. When many waves per second reach your ear, you hear a high tone. When there are fewer, the tone is low. If the ambulance is coming, more waves arrive per second than the siren sends out. When it drives away, there are fewer.\n\nAt the moment when it passes you, the tone slides down. The faster the car, the bigger the jump. You can hear it well with race cars and trains too.\n\nIt also works the other way around: if you ride your bike past a ringing bell, the tone changes too.",
+      "adult": "The effect is named after Christian Doppler, who was born in Salzburg in 1803, the son of a stonemason. In 1842, he gave a talk in Prague. Only five members of the learned society were there to hear it. He was not talking about sirens but about stars. He believed that their colors came from their motion: bluish when they fly toward us, reddish when they fly away.\n\nA young Dutch scientist, Christophorus Buys Ballot, had his doubts. He could not test it with light, and so he took sound. In February 1845, he put horn players on an open railroad car between Utrecht and Maarssen. But hail and snow spoiled everything. In June he tried again. This time the musicians held their note while the locomotive steamed past, and trained musicians stood beside the track. They heard the tone half a step higher when the train came, and lower when it went away.\n\nSo Doppler was right about the effect. He was wrong about the colors of the stars, though. These come mostly from their temperature.\n\nHe did not live to see his triumph. An influential colleague in Vienna attacked him publicly. Ill and disappointed, he moved to Venice and died there in 1853, at only 49 years of age.",
+      "deep_dive": "For sound, it can be calculated easily. A siren sends out 700 waves per second, and the ambulance drives at 20 meters per second, or 72 kilometers per hour. Sound itself travels at about 340 meters per second. In front of the car, the waves are squeezed by a factor of 340 to 320, so about 744 reach you every second. Behind it, there are only 661. This is a difference of about two half steps, which anyone can hear.\n\nWith light, everything is harder, because light is nearly a million times as fast as sound. Even a fast star changes its color only by a tiny bit. But in the light of stars there are fine dark lines, and their position is known exactly. If they are shifted toward blue, the star is coming closer; toward red, it is moving away. In 1868, William Huggins reported such shifts for the first time.\n\nToday, much depends on this. Astronomers find planets of other stars because these make their star wobble a little. Police radar measures how strongly a radio wave is changed when it is thrown back by a car. Doctors use ultrasound to see how fast blood flows through the heart. Weather radar shows how fast raindrops move, and thus the wind in a storm.\n\nOne thing is often confused with it. The light of very distant galaxies is also shifted toward red. But this comes mainly from the fact that space itself has been stretching while the light was traveling, and not from a motion through space."
+    },
+    "vi": {
+      "kids": "Í o, í o! Khi xe cứu thương chạy về phía bạn, tiếng còi nghe cao. Xe chạy qua rồi, tiếng còi trầm xuống. Bác tài vặn nút à?\n\nKhông, còi lúc nào cũng vậy. Âm thanh đến với bạn thành từng làn sóng, như gợn nước trên ao. Khi xe chạy về phía bạn, nó đuổi theo sóng của chính mình. Sóng bị ép sát lại. Sóng ép sát thì nghe cao. Phía sau xe, sóng bị giãn ra. Sóng giãn ra thì nghe trầm.\n\nNgày xưa, người ta đã thử điều này bằng một đoàn tàu và những người thổi kèn!\n\nCòn người ngồi trong xe? Họ chẳng nghe thấy gì thay đổi cả.",
+      "explorer": "Hãy tưởng tượng một con vịt nhấp nhô tại chỗ trên mặt ao. Những vòng sóng tỏa đều quanh nó. Bây giờ nó vừa nhấp nhô vừa bơi tới. Phía trước, các vòng sóng sát nhau; phía sau, chúng cách xa nhau. Con vịt vẫn nhấp nhô như cũ. Chỉ có chuyển động của nó làm hình sóng thay đổi.\n\nCòi xe cũng vậy. Mỗi giây có nhiều sóng tới tai thì bạn nghe âm cao. Ít sóng hơn thì âm trầm. Khi xe đang tới, số sóng đến tai bạn mỗi giây nhiều hơn số sóng còi phát ra. Khi xe đi xa, số ấy ít hơn.\n\nĐúng lúc xe chạy ngang qua, âm thanh tuột xuống. Xe càng nhanh, mức thay đổi càng lớn. Với xe đua hay tàu hỏa, bạn cũng nghe rất rõ.\n\nNgược lại cũng đúng. Nếu bạn đạp xe ngang qua một cái chuông đang reo, chính bạn là người chuyển động, và âm thanh vẫn thay đổi.",
+      "adult": "Hiệu ứng này mang tên Christian Doppler, sinh năm 1803 ở Salzburg, con một người thợ đá. Năm 1842, ông trình bày một bài nói ở Praha. Chỉ có năm thành viên của hội khoa học đến nghe. Ông không nói về còi xe mà nói về các ngôi sao. Ông tin rằng màu của chúng là do chuyển động: hơi xanh khi bay về phía ta, hơi đỏ khi bay ra xa.\n\nMột nhà khoa học trẻ người Hà Lan, Christophorus Buys Ballot, thấy nghi ngờ. Ông không thử được với ánh sáng, nên thử với âm thanh. Tháng 2 năm 1845, ông cho nhạc công thổi kèn đứng trên một toa tàu không mui chạy giữa Utrecht và Maarssen. Nhưng mưa đá và tuyết làm hỏng hết. Tháng 6, ông thử lại. Lần này các nhạc công giữ nguyên một nốt trong khi đầu máy hơi nước chạy qua, còn những nhạc công có tai nghe tốt đứng cạnh đường ray. Họ nghe nốt nhạc cao hơn nửa cung khi tàu đến, và thấp hơn khi tàu đi xa.\n\nVậy là Doppler đúng về hiệu ứng. Nhưng ông sai về màu của các ngôi sao. Màu ấy chủ yếu do nhiệt độ của chúng.\n\nÔng không kịp thấy mình được công nhận. Một đồng nghiệp có thế lực ở Viên công khai công kích ông. Ốm yếu và thất vọng, ông chuyển đến Venice và mất ở đó năm 1853, khi mới 49 tuổi.",
+      "deep_dive": "Với âm thanh, ta tính được khá dễ. Một chiếc còi phát 700 sóng mỗi giây, xe chạy 20 mét mỗi giây, tức 72 kilômét một giờ. Còn âm thanh đi khoảng 340 mét mỗi giây. Phía trước xe, sóng bị ép theo tỉ lệ 340 trên 320, nên mỗi giây có khoảng 744 sóng đến tai bạn. Phía sau chỉ còn 661. Chênh lệch ấy vào khoảng hai nửa cung, ai cũng nghe ra.\n\nVới ánh sáng thì khó hơn nhiều, vì ánh sáng nhanh hơn âm thanh gần một triệu lần. Ngay cả một ngôi sao bay nhanh cũng chỉ đổi màu một chút xíu. Nhưng trong ánh sáng của sao có những vạch tối mảnh, và vị trí của chúng đã được biết chính xác. Nếu các vạch lệch về phía xanh, ngôi sao đang đến gần; lệch về phía đỏ, nó đang đi xa. Năm 1868, William Huggins lần đầu tiên công bố những độ lệch như vậy.\n\nNgày nay, rất nhiều việc dựa vào hiệu ứng này. Các nhà thiên văn tìm ra hành tinh của những ngôi sao khác vì chúng làm ngôi sao của mình hơi lắc lư. Radar của cảnh sát đo xem sóng vô tuyến thay đổi bao nhiêu khi dội lại từ một chiếc xe. Bác sĩ dùng siêu âm để xem máu chảy qua tim nhanh thế nào. Radar thời tiết cho biết hạt mưa di chuyển nhanh ra sao, từ đó biết gió trong cơn bão.\n\nCó một điều hay bị nhầm với hiệu ứng này. Ánh sáng của những thiên hà rất xa cũng lệch về phía đỏ. Nhưng nguyên nhân chính là không gian đã giãn ra trong lúc ánh sáng đang đi, chứ không phải do thiên hà bay xuyên qua không gian."
+    }
+  },
+  "didYouKnow": {
+    "en": "The people inside an ambulance do not hear the siren change. For them it always sounds the same.",
+    "vi": "Người ngồi trong xe cứu thương không nghe thấy tiếng còi thay đổi. Với họ, còi lúc nào cũng như nhau."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "siren",
+        "vi": "còi"
+      },
+      "meaning": {
+        "en": "The loud signal of an ambulance or fire truck.",
+        "vi": "Tín hiệu kêu to của xe cứu thương hay xe cứu hỏa."
+      }
+    },
+    {
+      "term": {
+        "en": "wave",
+        "vi": "sóng"
+      },
+      "meaning": {
+        "en": "A movement that travels on, such as a ripple on water.",
+        "vi": "Chuyển động lan đi, như gợn nước trên ao."
+      }
+    },
+    {
+      "term": {
+        "en": "tone",
+        "vi": "âm"
+      },
+      "meaning": {
+        "en": "A sound that can be high or low.",
+        "vi": "Tiếng có thể cao hoặc trầm."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to the sound waves in front of a moving car?",
+        "vi": "Sóng âm phía trước chiếc xe đang chạy thì thế nào?"
+      },
+      "choices": [
+        {
+          "en": "They get squeezed",
+          "vi": "Chúng bị ép sát lại"
+        },
+        {
+          "en": "They stand still",
+          "vi": "Chúng đứng yên một chỗ"
+        },
+        {
+          "en": "They vanish",
+          "vi": "Chúng biến mất"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The car runs after its own waves.",
+        "vi": "Chiếc xe đuổi theo sóng của chính mình."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the ambulance driver hear?",
+        "vi": "Bác tài xe cứu thương nghe thấy gì?"
+      },
+      "choices": [
+        {
+          "en": "The siren gets higher and higher",
+          "vi": "Tiếng còi cao dần lên"
+        },
+        {
+          "en": "Nothing at all",
+          "vi": "Không nghe thấy gì"
+        },
+        {
+          "en": "The siren stays the same",
+          "vi": "Tiếng còi vẫn như cũ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The driver moves along with the siren.",
+        "vi": "Bác tài di chuyển cùng với chiếc còi."
+      }
+    }
+  ],
+  "related": [
+    "how-echoes-work",
+    "how-ultrasound-sees-babies",
+    "why-stars-have-colors",
+    "how-bats-see-with-sound"
+  ],
+  "sources": [
+    {
+      "title": "Physics Today: The fall and rise of the Doppler effect",
+      "url": "https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect"
+    },
+    {
+      "title": "KNMI: Buys Ballot and the Doppler effect",
+      "url": "https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden"
+    },
+    {
+      "title": "Wikipedia: Doppler effect",
+      "url": "https://en.wikipedia.org/wiki/Doppler_effect"
+    },
+    {
+      "title": "Wikipedia: Christian Doppler",
+      "url": "https://en.wikipedia.org/wiki/Christian_Doppler"
+    }
+  ]
+}

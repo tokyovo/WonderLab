@@ -3,6 +3,7 @@ import { DEPTH_LEVELS, LOCALES, isCategory, isTopicSlug, type Category, type Dep
 import type { Text } from "./labs/index.ts";
 import type { ParseError, ParseResult } from "./validate.ts";
 import { americanIssues } from "./american.ts";
+import { typesetIssues } from "./typeset.ts";
 import { vietnameseIssues } from "./vietnamese.ts";
 import { WONDER_COLORS, type PlayQuestion, type Source, type WonderColor } from "./wonder.ts";
 
@@ -230,8 +231,8 @@ export function discoveryIssues(item: Discovery): string[] {
   if (![...hosts].some((host) => !host.endsWith("wikipedia.org"))) issues.push("at least one source must not be Wikipedia");
   if (new Set(item.sources.map((source) => source.url)).size < item.sources.length) issues.push("sources repeat");
   if (item.related.includes(item.slug) || new Set(item.related).size < item.related.length) issues.push("related repeats a slug or names itself");
-  for (const [path, text] of textsIn("vi", item)) for (const issue of vietnameseIssues(text)) issues.push(`${path}: ${issue}`);
-  for (const [path, text] of textsIn("en", item)) for (const issue of americanIssues(text)) issues.push(`${path}: ${issue}`);
+  for (const [path, text] of textsIn("vi", item)) for (const issue of [...vietnameseIssues(text), ...typesetIssues(text)]) issues.push(`${path}: ${issue}`);
+  for (const [path, text] of textsIn("en", item)) for (const issue of [...americanIssues(text), ...typesetIssues(text)]) issues.push(`${path}: ${issue}`);
   if (JSON.stringify(item).includes("—")) issues.push("no long dashes");
   return issues;
 }

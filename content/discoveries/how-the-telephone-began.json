@@ -1,0 +1,203 @@
+{
+  "slug": "how-the-telephone-began",
+  "category": "history",
+  "color": "berry",
+  "icon": "☎️",
+  "title": {
+    "en": "How Did the Telephone Begin?",
+    "vi": "Điện thoại ra đời như thế nào?"
+  },
+  "hook": {
+    "en": "An early telephone sentence was about a horse that does not like cucumber salad. Why?",
+    "vi": "Có câu nói thời đầu của điện thoại kể về con ngựa không ăn nộm dưa chuột. Vì sao thế?"
+  },
+  "search": {
+    "en": [
+      "Alexander Graham Bell",
+      "Philipp Reis",
+      "phone call",
+      "voice",
+      "wire",
+      "invention",
+      "patent"
+    ],
+    "vi": [
+      "Alexander Graham Bell",
+      "Philipp Reis",
+      "cuộc gọi",
+      "giọng nói",
+      "dây điện",
+      "phát minh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a horse turns up its nose at a bowl of cucumber salad. Beside it stands an early telephone, a wooden box with a funnel to speak into. A wire leads to a coil with a needle that makes the sound",
+      "vi": "Hình vẽ: một con ngựa chê bát nộm dưa chuột. Bên cạnh là chiếc điện thoại thời đầu, hộp gỗ có phễu để nói vào. Dây điện nối sang cuộn dây có cây kim phát ra tiếng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A friend tested Philipp Reis's telephone with the sentence “The horse does not eat cucumber salad.” Why?",
+      "vi": "Một người bạn thử điện thoại của Philipp Reis bằng câu “Con ngựa không ăn nộm dưa chuột”. Vì sao?"
+    },
+    "choices": [
+      {
+        "en": "His horse was hungry",
+        "vi": "Vì ngựa của ông đang đói"
+      },
+      {
+        "en": "He wanted to sell salad",
+        "vi": "Vì ông muốn bán món nộm"
+      },
+      {
+        "en": "Nobody could guess it",
+        "vi": "Vì chẳng ai đoán được câu ấy"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Reis knew the book they read from by heart. A silly new sentence he could repeat only if the words really came through the wire.",
+      "vi": "Cuốn sách họ hay đọc thì Reis đã thuộc lòng. Còn câu ngộ nghĩnh mới toanh này, ông chỉ nhắc lại được nếu lời nói thật sự đi qua dây."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Can a wire carry your voice? In 1861 a teacher in Germany tried it. His name was Philipp Reis. He built a box to speak into. For his first model he had carved a wooden ear!\n\nA friend spoke funny sentences into it. One was: “The horse does not eat cucumber salad.” Reis listened at the other end. He understood only the beginning, about the horse!\n\nFifteen years later in America, Alexander Graham Bell called through his telephone: “Mr. Watson, come here!” And his helper came from the next room.",
+      "explorer": "Your voice makes the air tremble. A telephone turns this trembling into electricity, sends it through a wire and turns it back into sound.\n\nThe German teacher Philipp Reis copied nature. He carved an ear out of wood and stretched a thin piece of pig's gut over it as an eardrum. A knitting needle in a coil of wire made the sound at the other end. In 1861 he showed his “telephone” in Frankfurt. Music came through quite well, but speech was often unclear. Many people thought it was a toy.\n\nIn America, Alexander Graham Bell taught deaf people. Both his mother and his wife were deaf, and he thought a great deal about how sound works. On March 7, 1876 he received a patent for his invention. Three days later his helper Thomas Watson heard the first clear sentence in the room next door.",
+      "adult": "Ask who invented the telephone, and you will get different answers in different countries.\n\nIn Germany people think of Philipp Reis, who gave the device its name in 1861. In Italy many name Antonio Meucci. He lived in New York and connected his bedroom to his workshop. In 1871 he sent the patent office a notice about it, but it did not mention sending the voice by electromagnetism, and it later ran out. In 2002 the American House of Representatives honored his work.\n\nThen there is February 14, 1876. On that single day, papers from both Alexander Graham Bell and Elisha Gray reached the patent office in Washington. Bell received the patent. Soon afterwards he tested a transmitter with liquid in it that looked much like the one in Gray's papers. Had someone shown it to him? He always denied it, and historians still argue. Hundreds of challenges to his patent failed.\n\nPerhaps the question is wrong. Many people were working on the same riddle, because the telegraph had prepared the way. Bell was the one who made clear speech work, protected it and built a company around it.",
+      "deep_dive": "Why did Reis's telephone have such trouble with speech? He himself described its contact as a kind of switch: open, closed, open, closed. That gives the pitch of a tone, so a tune can be recognized. A voice is more than pitch, though. The difference between “ah” and “oh” lies in the fine shape of the wave. Bell saw that the current must not be chopped up. It has to rise and fall just as the air pressure does. He wrote down this idea before he had a machine that could do it. When the contacts of a Reis telephone happened to touch lightly, it did the same thing by accident, and then it could speak.\n\nThe first telephones linked just two places. If a hundred people want to talk to one another directly, almost five thousand lines are needed. The answer was the exchange. All lines ran to one office, where a person plugged the right two together. In Boston, boys were hired for this in 1878. They played pranks and swore at the customers. So the company took on Emma Nutt in September of that year, and for decades this was one of the jobs open to women.\n\nPeople also had to agree on what to say first. Bell liked the sailors' call “Ahoy!” Thomas Edison suggested “Hello!” in a letter in 1877, and he won.\n\nBell himself did not allow a telephone in his study, because it disturbed his work. When he was buried in 1922, the telephones of North America fell silent for one minute. Today the wire has often disappeared, and a voice travels as a stream of numbers. Yet at the beginning there is still a thin skin that trembles when someone speaks, just as in the wooden ear of 1861."
+    },
+    "vi": {
+      "kids": "Dây điện có mang được giọng nói của bạn không? Năm 1861, một thầy giáo người Đức đã thử. Thầy tên là Philipp Reis. Thầy làm một chiếc hộp để nói vào. Mẫu đầu tiên của thầy có hình cái tai bằng gỗ!\n\nMột người bạn nói vào đó những câu ngộ nghĩnh như: “Con ngựa không ăn nộm dưa chuột.” Thầy Reis nghe ở đầu bên kia. Thầy chỉ hiểu được đoạn đầu, về con ngựa!\n\nMười lăm năm sau, ở Mỹ, ông Alexander Graham Bell gọi qua máy điện thoại của mình: “Ông Watson, lại đây nào!” Thế là người phụ việc từ phòng bên sang ngay.",
+      "explorer": "Giọng nói làm không khí rung lên. Điện thoại biến sự rung ấy thành dòng điện, gửi đi theo dây, rồi biến trở lại thành âm thanh.\n\nThầy giáo người Đức Philipp Reis bắt chước tự nhiên. Ông đẽo một cái tai bằng gỗ rồi căng một miếng ruột lợn mỏng làm màng nhĩ. Ở đầu bên kia, một chiếc kim đan nằm trong cuộn dây phát ra tiếng. Năm 1861, ông trình diễn máy ở thành phố Frankfurt và gọi nó là “telephon”. Tiếng nhạc nghe khá rõ, nhưng lời nói thì hay bị méo. Nhiều người cho rằng đó chỉ là đồ chơi.\n\nỞ Mỹ, Alexander Graham Bell là thầy dạy người khiếm thính. Mẹ và vợ ông đều không nghe được, nên ông suy nghĩ rất nhiều về âm thanh. Ngày 7 tháng 3 năm 1876, ông được cấp bằng sáng chế điện thoại. Ba ngày sau, người phụ việc Thomas Watson ở phòng bên nghe rõ câu nói đầu tiên của ông.\n\nTên “telephone” ghép từ hai tiếng Hy Lạp nghĩa là “xa” và “giọng nói”. Tiếng Việt thì gọi là điện thoại, nghĩa là nói chuyện nhờ điện.",
+      "adult": "Nếu hỏi ai phát minh ra điện thoại, ở mỗi nước bạn sẽ nghe một câu trả lời khác.\n\nNgười Đức nghĩ đến Philipp Reis, người đặt tên cho chiếc máy từ năm 1861. Ở Ý, nhiều người nhắc đến Antonio Meucci. Ông sống ở New York và từng nối phòng ngủ với xưởng làm việc của mình. Năm 1871, ông gửi cho cơ quan sáng chế một bản thông báo. Nhưng trong đó không nói đến việc truyền giọng nói bằng điện từ, và về sau nó hết hạn. Năm 2002, Hạ viện Mỹ đã ghi nhận công lao của ông.\n\nRồi đến ngày 14 tháng 2 năm 1876. Chỉ trong một ngày, cả Alexander Graham Bell lẫn Elisha Gray đều nộp giấy tờ cho cơ quan sáng chế ở Washington. Bell được cấp bằng. Ít lâu sau, ông thử một bộ phát có chất lỏng, trông rất giống bộ phát trong hồ sơ của Gray. Có ai đã cho ông xem chăng? Ông luôn phủ nhận, và các nhà sử học đến nay vẫn tranh luận. Bằng sáng chế của ông bị phản đối hàng trăm lần, nhưng lần nào ông cũng thắng.\n\nCó lẽ chính câu hỏi ấy chưa đúng. Nhiều người cùng giải một bài toán, vì điện báo đã dọn sẵn đường. Bell là người làm cho lời nói nghe rõ, giữ được bản quyền và dựng nên cả một công ty.\n\nChuyện này cũng nhắc ta rằng một phát minh hiếm khi là của riêng một người.",
+      "deep_dive": "Vì sao máy của Reis khó truyền lời nói đến thế? Chính ông tả bộ phận tiếp xúc của nó như một kiểu công tắc: mở, đóng, mở, đóng. Như vậy chỉ truyền được độ cao của âm, nên ta nhận ra một điệu nhạc. Nhưng giọng nói không chỉ có độ cao. Chữ “a” khác chữ “ô” ở hình dạng tinh vi của sóng âm, tức là âm sắc. Bell hiểu rằng không được cắt vụn dòng điện. Dòng điện phải tăng giảm đúng như áp suất không khí tăng giảm. Ông viết ra ý tưởng ấy trước khi có cỗ máy làm được việc đó. Còn máy của Reis, khi hai đầu tiếp xúc tình cờ chỉ chạm nhẹ vào nhau, cũng làm được y như thế, và lúc ấy nó biết nói.\n\nNgười Việt có thể thấy điều này rất rõ. Chỉ nghe độ cao lên xuống, ta đoán được đâu là dấu sắc, đâu là dấu huyền. Nhưng muốn biết đó là “má” hay “bố” thì phải nghe đủ cả âm sắc và phụ âm.\n\nNhững chiếc điện thoại đầu tiên chỉ nối hai nơi với nhau. Nếu một trăm người muốn nói chuyện trực tiếp với nhau thì cần gần năm nghìn đường dây. Lời giải là tổng đài. Mọi đường dây đều chạy về một chỗ, ở đó có người cắm dây nối đúng hai máy. Ở Boston, năm 1878 người ta thuê các cậu bé làm việc này. Các cậu bày trò nghịch ngợm và chửi cả khách hàng. Thế là đến tháng 9 năm ấy, công ty nhận cô Emma Nutt. Suốt nhiều chục năm sau, đây là một trong những nghề mở cửa cho phụ nữ.\n\nNgười ta còn phải thống nhất xem nhấc máy lên thì nói gì. Bell thích tiếng gọi của thủy thủ: “Ahoy!” Năm 1877, Thomas Edison viết thư đề nghị dùng “Hello!”, và ông đã thắng.\n\nBản thân Bell không cho đặt điện thoại trong phòng làm việc vì nó quấy rầy ông. Khi ông được an táng năm 1922, các máy điện thoại ở Bắc Mỹ cùng im lặng một phút. Ngày nay, sợi dây nhiều khi không còn nữa, và giọng nói đi dưới dạng một dòng những con số. Nhưng ở điểm khởi đầu vẫn là một tấm màng mỏng rung lên khi có người nói, giống hệt cái tai gỗ năm 1861."
+    }
+  },
+  "didYouKnow": {
+    "en": "Bell wanted people to answer the phone with “Ahoy!”, like sailors. But “Hello!” won.",
+    "vi": "Bell muốn mọi người nhấc máy và nói “Ahoy!” như thủy thủ. Nhưng rốt cuộc tiếng “Hello!” (a lô) lại thắng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "telephone",
+        "vi": "điện thoại"
+      },
+      "meaning": {
+        "en": "A device that sends voices far away.",
+        "vi": "Máy truyền giọng nói đi xa."
+      }
+    },
+    {
+      "term": {
+        "en": "eardrum",
+        "vi": "màng nhĩ"
+      },
+      "meaning": {
+        "en": "A thin skin in the ear that trembles when sound hits it.",
+        "vi": "Lớp màng mỏng trong tai, rung lên khi có âm thanh."
+      }
+    },
+    {
+      "term": {
+        "en": "exchange",
+        "vi": "tổng đài"
+      },
+      "meaning": {
+        "en": "A place where telephone lines are connected with each other.",
+        "vi": "Nơi nối các đường dây điện thoại với nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the first model by Philipp Reis look like?",
+        "vi": "Mẫu đầu tiên của Philipp Reis có hình gì?"
+      },
+      "choices": [
+        {
+          "en": "A wooden ear",
+          "vi": "Cái tai bằng gỗ"
+        },
+        {
+          "en": "A golden fish",
+          "vi": "Con cá vàng"
+        },
+        {
+          "en": "A snowman",
+          "vi": "Người tuyết"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "He copied the human ear, even with a thin skin as an eardrum.",
+        "vi": "Ông bắt chước tai người, có cả lớp màng mỏng làm màng nhĩ."
+      }
+    },
+    {
+      "question": {
+        "en": "Which greeting did Alexander Graham Bell like on the telephone?",
+        "vi": "Alexander Graham Bell thích chào thế nào qua điện thoại?"
+      },
+      "choices": [
+        {
+          "en": "Good night!",
+          "vi": "Chúc ngủ ngon!"
+        },
+        {
+          "en": "Ahoy!",
+          "vi": "Ahoy!"
+        },
+        {
+          "en": "Cucumber!",
+          "vi": "Dưa chuột!"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It is a call that sailors use on ships.",
+        "vi": "Đó là tiếng gọi của thủy thủ trên tàu."
+      }
+    }
+  ],
+  "related": [
+    "how-the-telegraph-worked",
+    "how-morse-code-works",
+    "how-music-makes-sound",
+    "how-x-rays-were-found"
+  ],
+  "sources": [
+    {
+      "title": "Museum for Communication Frankfurt: The Horse Does Not Eat Cucumber Salad",
+      "url": "https://artsandculture.google.com/story/the-horse-does-not-eat-cucumber-salad-how-philipp-reis-invented-the-telephone/3QUB_NA1GafCLQ"
+    },
+    {
+      "title": "Deutsches Historisches Museum: Oktober 1861, Die Erfindung des Telefons",
+      "url": "https://www.dhm.de/lemo/rueckblick/oktober-1861-die-erfindung-des-telefons.html"
+    },
+    {
+      "title": "Science Museum, London: Alexander Graham Bell and the first telephone call",
+      "url": "https://www.sciencemuseum.org.uk/objects-and-stories/ahoy-alexander-graham-bell-and-first-telephone-call"
+    },
+    {
+      "title": "Silvanus P. Thompson: Philipp Reis, Inventor of the Telephone (1883)",
+      "url": "https://gutenberg.org/cache/epub/56542/pg56542-images.html"
+    },
+    {
+      "title": "Wikipedia: Alexander Graham Bell",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell"
+    },
+    {
+      "title": "Wikipedia: Antonio Meucci",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Meucci"
+    },
+    {
+      "title": "Wikipedia: Reis telephone",
+      "url": "https://en.wikipedia.org/wiki/Reis_telephone"
+    }
+  ]
+}
