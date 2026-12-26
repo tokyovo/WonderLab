@@ -141,27 +141,27 @@
     },
     {
       "question": {
-        "en": "Your drawing should get dark and soft lines. Which pencil do you take?",
-        "vi": "Bạn muốn bức vẽ có nét đậm và mềm. Bạn chọn bút nào?"
+        "en": "Pencil graphite is made of the same thing as a precious stone. Which one?",
+        "vi": "Than chì trong bút chì được tạo nên từ cùng một thứ với một loại đá quý. Đó là đá nào?"
       },
       "choices": [
         {
-          "en": "A 4B",
-          "vi": "Bút 4B"
+          "en": "Diamond",
+          "vi": "Kim cương"
         },
         {
-          "en": "A 4H",
-          "vi": "Bút 4H"
+          "en": "Ruby",
+          "vi": "Hồng ngọc"
         },
         {
-          "en": "An HB",
-          "vi": "Bút HB"
+          "en": "Emerald",
+          "vi": "Ngọc lục bảo"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "B stands for black. The higher the number in front of it, the softer and darker the pencil.",
-        "vi": "B là chữ đầu của “black”, tức là đen. Số đứng trước càng lớn thì bút càng mềm và đậm."
+        "en": "Both are carbon. Only the way the atoms hold each other is different.",
+        "vi": "Cả hai đều là cacbon. Chỉ khác ở cách các nguyên tử giữ lấy nhau."
       }
     }
   ],
