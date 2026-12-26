@@ -1,0 +1,188 @@
+{
+  "slug": "how-eagles-see-so-far",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🦅",
+  "title": {
+    "en": "How do eagles see so far?",
+    "vi": "Vì sao mắt đại bàng tinh thế?"
+  },
+  "hook": {
+    "en": "A faraway rabbit is just a dot to you. To an eagle it is much more.",
+    "vi": "Với bạn, con thỏ ở xa chỉ là một chấm. Đại bàng thì nhìn rõ hơn nhiều."
+  },
+  "search": {
+    "en": [
+      "bird",
+      "bird of prey",
+      "eyesight",
+      "vision",
+      "eyes",
+      "hunting",
+      "retina"
+    ],
+    "vi": [
+      "chim",
+      "chim săn mồi",
+      "thị lực",
+      "con mắt",
+      "săn mồi",
+      "nhìn xa",
+      "võng mạc"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A golden eagle looks straight at you with big yellow eyes",
+      "vi": "Một con đại bàng vàng nhìn thẳng về phía bạn với đôi mắt vàng to tròn"
+    },
+    "credit": "US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/golden-eagle"
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists tested the eyes of a wedge-tailed eagle. How much sharper than ours were they?",
+      "vi": "Các nhà khoa học đã thử mắt đại bàng đuôi nhọn ở Úc. Mắt nó tinh hơn mắt người bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "About twenty times",
+        "vi": "Khoảng hai mươi lần"
+      },
+      {
+        "en": "About the same as ours",
+        "vi": "Gần như bằng mắt người"
+      },
+      {
+        "en": "A little over two times",
+        "vi": "Hơn hai lần một chút"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The eagle could make out lines more than twice as fine as the finest we can see. Many websites say eight times, but the test did not show that.",
+      "vi": "Đại bàng phân biệt được những vạch mảnh hơn hai lần so với vạch mảnh nhất mà ta thấy. Nhiều trang mạng nói tám lần, nhưng phép thử không cho thấy như vậy."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "An eagle sits high in a tree. Far below, something small moves in the grass. You would see nothing. The eagle sees lunch!\n\nIts eyes are about as big as yours, but its head is much smaller. At the back of each eye are tiny cells that catch light. In an eagle they are packed very close together. More cells means a sharper picture.\n\nAn Australian eagle, the wedge-tailed eagle, sees more than twice as sharply as we do.",
+      "explorer": "How do you test the eyes of an eagle? You can't ask it to read letters from a chart. In 1985 a scientist worked with a wedge-tailed eagle, a big hunter from Australia. The test used patterns of thin stripes. If stripes are too fine, they melt into plain grey.\n\nPeople with good eyes can tell apart about 60 pairs of stripes in one small slice of their view. The eagle managed about 140. So its sight is more than twice as sharp as ours.\n\nThe secret is at the back of the eye. A small pit there, called the fovea, is packed with light-catching cells. You have one in each eye. Eagles have two.\n\nBut eagle eyes are not magic. When the light gets dim, the eagle's sharp sight fades fast.",
+      "adult": "\"Eyes like an eagle\" is a fair compliment, though the numbers that go with it are often too big. You will read that eagles see four or even eight times better than people. The best-known measurement says otherwise. In 1985 a wedge-tailed eagle in Australia was tested with fine striped patterns, and it could still tell them apart at about 140 pairs of lines per degree of view. A survey of about 600 animal species puts the human limit at about 60. That is a little more than twice as sharp, and in the survey only a few birds of prey beat human eyes at all.\n\nTwo things make it possible. First, size: an eagle weighs a few kilograms, yet its eyes are roughly as large as ours, and a bigger eye throws a bigger image onto the retina. Second, crowding: the light-sensitive cells in the fovea, the spot of sharpest sight, are packed extremely tightly.\n\nEagles also have two of these spots in each eye. The deep one looks out to the side, about 45 degrees from the beak. The shallow one looks more nearly ahead.\n\nThere is a price. In dim light the wedge-tailed eagle's sharpness dropped steeply. Birds of prey that have been tested are also worse than people at spotting something pale against a pale background. And not all of them are champions. A South American scavenger called the chimango caracara sees less sharply than we do.",
+      "deep_dive": "Sharpness of sight is measured in cycles per degree: how many pairs of black and white stripes fit into one degree of view before they blur into grey. In 1985 Lucia Reymond found the limit for a wedge-tailed eagle, Aquila audax, in two ways. In a behaviour test the bird reached between 132 and 143. From the spacing of the receptor cells and the size of the eye she calculated 140. The two methods agree well, and both come close to the limit set by the pupil itself, about 157. A 2018 survey of some 600 species puts the human limit at about 60, so the eagle has slightly more than twice our resolution.\n\nYou will still meet figures such as \"four to eight times\" on many pages, often for eagles in general. The test did not find that, and it was done with one species. Sharpness differs a lot from one bird of prey to the next.\n\nThe design has several parts. The eye is large for the bird. Its central fovea is a deep pit, and in several birds of prey the centre of that pit holds neither rods nor double cones, only the cells that serve fine detail. A second, shallower fovea lies towards the side of the retina and faces more nearly forwards.\n\nSharpness is only one part of seeing. A Harris's hawk could resolve 62 cycles per degree, about as well as a person, but it needed much stronger contrast between light and dark. In the wedge-tailed eagle, sharpness fell quickly as the light was turned down.\n\nThere are blind areas too. A study of short-toed eagles found that their two eyes together cover about 260 degrees, but the view shared by both eyes is at most about 20 degrees wide. Above and behind the head is a region where they see nothing.\n\nSo an eagle's world is not simply ours seen through binoculars. It is sharper in good light, wide open at the sides, and weaker where pale things fade into a pale background."
+    },
+    "vi": {
+      "kids": "Đại bàng đậu tít trên ngọn cây cao. Xa bên dưới, có con gì nho nhỏ động đậy trong cỏ. Bạn chẳng thấy gì cả. Còn đại bàng thì thấy bữa trưa!\n\nMắt nó to gần bằng mắt bạn, dù đầu nó nhỏ hơn nhiều. Phía sau mỗi con mắt có những tế bào li ti bắt lấy ánh sáng. Ở đại bàng, chúng xếp rất sát nhau. Càng nhiều tế bào, hình ảnh càng nét.\n\nĐại bàng đuôi nhọn ở Úc nhìn nét hơn chúng ta trên hai lần.",
+      "explorer": "Làm sao kiểm tra mắt của một con đại bàng? Ta đâu thể bảo nó đọc bảng chữ cái. Năm 1985, một nhà khoa học làm việc với đại bàng đuôi nhọn, loài chim săn mồi lớn ở Úc. Bài thử dùng những hình sọc mảnh. Khi sọc quá nhỏ, chúng nhòe vào nhau thành một màu xám.\n\nTrong một góc nhìn nhỏ, người mắt tốt phân biệt được khoảng 60 cặp sọc. Con đại bàng phân biệt được khoảng 140 cặp. Như vậy mắt nó tinh hơn mắt người trên hai lần.\n\nBí mật nằm ở phía sau con mắt. Ở đó có một chỗ lõm nhỏ gọi là hố trung tâm, dày đặc tế bào bắt sáng. Mỗi mắt người có một hố như thế. Mỗi mắt đại bàng có đến hai.\n\nNhưng mắt đại bàng không phải phép màu. Khi trời tối dần, mắt nó kém nét đi rất nhanh.",
+      "adult": "Khen ai đó \"mắt tinh như đại bàng\" thì không sai, có điều những con số đi kèm thường bị thổi phồng. Nhiều nơi viết rằng đại bàng nhìn tốt hơn người bốn lần, thậm chí tám lần. Phép đo được biết đến nhiều nhất lại cho kết quả khác. Năm 1985, ở Úc, người ta thử một con đại bàng đuôi nhọn bằng những hình sọc rất mảnh. Nó vẫn phân biệt được khoảng 140 cặp vạch trong mỗi độ của góc nhìn. Giới hạn của mắt người là khoảng 60. Như vậy là tinh hơn hai lần một chút, mà trong một bảng so sánh khoảng 600 loài vật, chỉ vài loài chim săn mồi hơn được mắt người.\n\nCó hai lý do. Thứ nhất là kích thước. Đại bàng chỉ nặng vài kilôgam mà mắt to gần bằng mắt người, và mắt càng to thì ảnh in lên võng mạc càng lớn. Thứ hai là mật độ. Ở hố trung tâm, nơi nhìn rõ nhất, các tế bào cảm nhận ánh sáng xếp cực kỳ dày.\n\nMỗi mắt đại bàng lại có hai hố như thế. Hố sâu nhìn chếch sang bên, lệch khoảng 45 độ so với mỏ. Hố nông nhìn gần như thẳng về phía trước.\n\nĐổi lại, chúng cũng chịu thiệt. Trong ánh sáng yếu, mắt đại bàng đuôi nhọn kém nét đi rất nhanh. Những loài chim săn mồi đã được thử còn thua con người khi phải nhận ra một vật nhạt màu trên nền nhạt màu. Và không phải loài nào cũng là quán quân. Caracara chimango, một loài chim ăn tạp ở Nam Mỹ, nhìn không nét bằng chúng ta.",
+      "deep_dive": "Độ tinh của mắt được đo bằng số chu kỳ trên mỗi độ, tức là có bao nhiêu cặp sọc đen trắng nằm gọn trong một độ của góc nhìn trước khi chúng nhòe thành màu xám. Năm 1985, Lucia Reymond tìm giới hạn ấy ở đại bàng đuôi nhọn (Aquila audax) bằng hai cách. Trong bài thử hành vi, con chim đạt từ 132 đến 143. Khi tính từ khoảng cách giữa các tế bào cảm quang và kích thước con mắt, bà được con số 140. Hai cách cho kết quả rất gần nhau, và đều gần chạm giới hạn mà chính con ngươi cho phép, khoảng 157. Một nghiên cứu tổng hợp năm 2018 về chừng 600 loài ghi giới hạn của mắt người là khoảng 60. Vậy đại bàng phân giải tốt hơn ta trên hai lần một chút.\n\nNhiều trang vẫn viết \"gấp bốn đến tám lần\", và thường nói chung cho mọi đại bàng. Phép thử này không cho kết quả như vậy, và nó chỉ được làm trên một loài. Giữa các loài chim săn mồi, độ tinh của mắt khác nhau rất nhiều.\n\nCon mắt ấy có nhiều chi tiết đặc biệt. Nó rất to so với thân chim. Hố trung tâm lõm sâu, và ở một số loài chim săn mồi, chính giữa hố không có tế bào que lẫn tế bào nón đôi, chỉ có những tế bào lo việc nhìn chi tiết. Hố thứ hai nông hơn, nằm lệch về một bên võng mạc và hướng về phía trước nhiều hơn.\n\nNhìn nét chỉ là một phần của việc nhìn. Một loài khác là diều Harris phân giải được 62 chu kỳ mỗi độ, ngang với người, nhưng cần độ tương phản sáng tối mạnh hơn nhiều. Ở đại bàng đuôi nhọn, độ nét giảm nhanh khi người ta hạ bớt ánh sáng.\n\nĐại bàng cũng có vùng mù. Một nghiên cứu về đại bàng ngón ngắn cho thấy hai mắt của chúng bao quát khoảng 260 độ, nhưng phần cả hai mắt cùng nhìn thấy chỉ rộng nhất chừng 20 độ. Phía trên và phía sau đầu là khoảng chúng không thấy gì.\n\nVì thế, thế giới của đại bàng không đơn giản là thế giới của ta nhìn qua ống nhòm. Nó nét hơn khi đủ sáng, rộng hơn ở hai bên, và kém hơn khi vật nhạt màu lẫn vào nền nhạt màu."
+    }
+  },
+  "didYouKnow": {
+    "en": "Each of your eyes has one tiny pit for the sharpest sight, called the fovea. An eagle has two in each eye: one looks to the side and one looks more to the front.",
+    "vi": "Mỗi mắt người có một hố nhỏ để nhìn rõ nhất, gọi là hố trung tâm. Mỗi mắt đại bàng có hai hố: một hố nhìn sang bên, một hố nhìn về phía trước."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fovea",
+        "vi": "hố trung tâm"
+      },
+      "meaning": {
+        "en": "A tiny pit at the back of the eye where sight is sharpest.",
+        "vi": "Chỗ lõm nhỏ phía sau mắt, nơi nhìn rõ nhất."
+      }
+    },
+    {
+      "term": {
+        "en": "retina",
+        "vi": "võng mạc"
+      },
+      "meaning": {
+        "en": "The layer at the back of the eye that catches light.",
+        "vi": "Lớp nằm phía sau mắt, có nhiệm vụ bắt ánh sáng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What helps an eagle's eye to make such a sharp picture?",
+        "vi": "Điều gì giúp mắt đại bàng tạo ra hình ảnh rất nét?"
+      },
+      "choices": [
+        {
+          "en": "Light-catching cells packed close together",
+          "vi": "Các tế bào bắt sáng xếp rất sát nhau"
+        },
+        {
+          "en": "A tiny lamp that shines out of each eye",
+          "vi": "Một ngọn đèn nhỏ chiếu ra từ mỗi con mắt"
+        },
+        {
+          "en": "Eyes that can pop out on long stalks",
+          "vi": "Đôi mắt thò được ra ngoài trên cuống dài"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The more light-catching cells there are in one spot, the finer the detail the eye can pick out.",
+        "vi": "Càng nhiều tế bào bắt sáng dồn vào một chỗ, mắt càng nhìn ra chi tiết nhỏ."
+      }
+    },
+    {
+      "question": {
+        "en": "How many tiny pits for the sharpest sight does an eagle have in each eye?",
+        "vi": "Mỗi mắt đại bàng có mấy hố nhỏ để nhìn rõ nhất?"
+      },
+      "choices": [
+        {
+          "en": "None",
+          "vi": "Không có"
+        },
+        {
+          "en": "Two",
+          "vi": "Hai"
+        },
+        {
+          "en": "Ten",
+          "vi": "Mười"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "One pit looks sideways and the other looks more to the front. A human eye has just one.",
+        "vi": "Một hố nhìn sang bên, một hố nhìn về phía trước. Mắt người chỉ có một hố."
+      }
+    }
+  ],
+  "related": [
+    "how-albatrosses-soar",
+    "how-jumping-spiders-see",
+    "how-owls-fly-silently"
+  ],
+  "sources": [
+    {
+      "title": "Duke University: Details that look sharp to people may be blurry to their pets",
+      "url": "https://today.duke.edu/2018/05/details-look-sharp-people-may-be-blurry-their-pets"
+    },
+    {
+      "title": "Vision Research: Spatial visual acuity of the eagle Aquila audax (Reymond, 1985)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/4090282/"
+    },
+    {
+      "title": "Proceedings of the Royal Society B: High resolution of colour vision in a diurnal raptor (Potier and others, 2018)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30158305/"
+    },
+    {
+      "title": "Brain, Behavior and Evolution: Visual fields in short-toed eagles (Martin and Katzir, 1999)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9933782/"
+    },
+    {
+      "title": "Wikipedia: Eagle eye",
+      "url": "https://en.wikipedia.org/wiki/Eagle_eye"
+    }
+  ]
+}
