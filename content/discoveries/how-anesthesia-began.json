@@ -1,0 +1,208 @@
+{
+  "slug": "how-anesthesia-began",
+  "category": "history",
+  "color": "sky",
+  "icon": "😴",
+  "title": {
+    "en": "How Did Anesthesia Begin?",
+    "vi": "Thuốc mê ra đời như thế nào?"
+  },
+  "hook": {
+    "en": "Once, patients were wide awake during operations. Then a dentist came with a glass ball.",
+    "vi": "Xưa kia, người bệnh vẫn tỉnh trong lúc mổ. Rồi một nha sĩ mang quả cầu thủy tinh đến."
+  },
+  "search": {
+    "en": [
+      "operation",
+      "surgery",
+      "pain",
+      "ether",
+      "dentist",
+      "hospital",
+      "sleep",
+      "doctor"
+    ],
+    "vi": [
+      "ca mổ",
+      "phẫu thuật",
+      "gây mê",
+      "nha sĩ",
+      "cơn đau",
+      "bệnh viện",
+      "bác sĩ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A round glass flask with three yellow sponges inside and a short tube on one side. It is an old copy of the device Morton used in 1846",
+      "vi": "Một bình thủy tinh tròn, bên trong có ba miếng bọt biển vàng, một bên có ống ngắn. Đây là bản sao cổ của dụng cụ Morton dùng năm 1846"
+    },
+    "credit": "Science Museum, London, Wellcome Images",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copy_of_Morton%27s_inhaler,_England,_1870-1920_Wellcome_L0058159.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Before 1846 most patients were awake during an operation. What did people admire most in a surgeon?",
+      "vi": "Trước năm 1846, người bệnh thường tỉnh trong lúc mổ. Người ta phục nhất điều gì ở bác sĩ mổ?"
+    },
+    "choices": [
+      {
+        "en": "Being very quick",
+        "vi": "Mổ thật nhanh"
+      },
+      {
+        "en": "Singing beautifully",
+        "vi": "Hát thật hay"
+      },
+      {
+        "en": "Having very big hands",
+        "vi": "Có bàn tay thật to"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "A short operation meant less pain. When patients could sleep, doctors could at last take their time.",
+      "vi": "Ca mổ càng ngắn thì càng đỡ đau. Khi người bệnh ngủ được, bác sĩ mới có thể làm từ tốn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Today, when somebody needs an operation, a doctor gives them special medicine. They fall into a deep sleep and feel no pain. When they wake up, it is all over!\n\nLong ago there was no such medicine. Patients were awake. So surgeons had to work very, very fast.\n\nIn 1846 a dentist named William Morton came to a hospital in Boston. A sick man breathed from Morton's glass ball and fell asleep. The surgeon took a lump from his neck. The man said it had only felt like a scratch!",
+      "explorer": "Before the 1840s an operation was the last resort. Patients were awake, and there was little to help them except alcohol or opium. Good surgeons were quick ones. Robert Liston in London was said to need only two and a half minutes to take off a leg.\n\nOn October 16, 1846, students and doctors sat in the operating hall of a hospital in Boston. The dentist William Morton was late. Then he let the patient, Gilbert Abbott, breathe a gas from a glass flask. Abbott fell asleep, and the surgeon removed a lump from his neck. \"Gentlemen, this is no humbug,\" he told the audience.\n\nThe news spread quickly. Two months later, doctors in London tried it too.\n\nBut there had been others before. In Japan, the surgeon Hanaoka Seishu put a patient to sleep with a drink made of plants in 1804. Hardly anyone outside Japan heard about it, because the country was almost closed to foreigners.",
+      "adult": "Who discovered anesthesia? Few questions in medicine have led to a more bitter quarrel.\n\nThe Japanese surgeon Hanaoka Seishu operated on a sleeping patient in 1804. The country doctor Crawford Long in the American state of Georgia used ether for an operation in 1842, but did not publish it until 1849. The dentist Horace Wells tried laughing gas and showed it in Boston in 1845. The patient groaned, and the audience shouted that it was a swindle.\n\nWilliam Morton, once Wells's partner, had better luck there on October 16, 1846. He brought ether in a glass flask with a mouthpiece that could be opened and closed. The patient slept, and the world took notice.\n\nThen the trouble began. Morton wanted a patent and gave his ether a secret-sounding name, Letheon. Many doctors were angry that someone wished to earn money from it. Wells, Long and Morton's former teacher Charles Jackson all claimed a share of the honor.\n\nThe patients profited most. Surgeons no longer had to race against pain, so they could work carefully and dare longer operations. Still, many patients died afterwards of infections. Clean operations came only later. Both discoveries together made modern surgery possible.",
+      "deep_dive": "The effect of ether was not a secret in 1846. Students had long been sniffing it at parties for fun, a foolish and dangerous game. Laughing gas was shown at fairs. In 1844 Horace Wells watched such a show and noticed that a man had hurt his leg without feeling anything. So the tools were lying around. What was missing was the thought that pain in surgery could be avoided at all.\n\nHanaoka had that thought much earlier. He had read about Hua Tuo, a Chinese physician of the second century who was said to have made patients senseless with a drink. The recipe was lost. For about twenty years Hanaoka tested mixtures of poisonous plants. His own wife took part in the tests and lost her sight. His success in 1804 had a high price, and the drink remained risky.\n\nThe early years in the West were dangerous as well. In 1848 a girl of fifteen, Hannah Greener, died after being given chloroform for a very small operation. The London doctor John Snow then studied how the amount in the air changes the effect. He insisted that a separate person should watch over the sleeping patient. That idea became a profession.\n\nThe word anesthesia, from the Greek for \"without feeling\", was suggested for the new state by the American doctor and writer Oliver Wendell Holmes in 1846.\n\nToday specialists follow heartbeat, breathing and oxygen during the whole operation. Often they combine several medicines: one for sleep, one against pain, one to relax the muscles. How exactly all of them work is still not fully known. Anesthetics disturb the signals between nerve cells, and the parts of the brain no longer work together as they do when we are awake. But why consciousness goes out, and how it finds its way back, is a question that researchers are still working on. We have used this sleep for almost two centuries without quite understanding it."
+    },
+    "vi": {
+      "kids": "Ngày nay, khi ai đó cần mổ, bác sĩ cho họ dùng một loại thuốc đặc biệt. Họ ngủ thật say và không thấy đau. Lúc tỉnh dậy thì mọi việc đã xong!\n\nNgày xưa không có loại thuốc như thế. Người bệnh vẫn tỉnh. Vì vậy bác sĩ phải mổ thật nhanh, thật nhanh.\n\nNăm 1846, nha sĩ William Morton đến một bệnh viện ở thành phố Boston nước Mỹ. Một người bệnh hít hơi từ quả cầu thủy tinh của Morton rồi ngủ thiếp đi. Bác sĩ lấy ra một khối u ở cổ anh. Tỉnh dậy, anh bảo chỉ thấy như bị cào nhẹ!",
+      "explorer": "Trước những năm 1840, mổ là cách cuối cùng, bất đắc dĩ lắm người ta mới làm. Người bệnh vẫn tỉnh, và ngoài rượu với thuốc phiện thì chẳng có gì mấy để giúp họ. Bác sĩ mổ giỏi là người mổ nhanh. Người ta kể rằng Robert Liston ở London chỉ cần hai phút rưỡi để cắt một cái chân.\n\nNgày 16 tháng 10 năm 1846, các bác sĩ và sinh viên ngồi kín phòng mổ của một bệnh viện ở Boston. Nha sĩ William Morton đến muộn. Rồi ông cho người bệnh tên là Gilbert Abbott hít một chất khí từ chiếc bình thủy tinh. Abbott ngủ thiếp đi, và bác sĩ lấy ra một khối u ở cổ anh. Bác sĩ quay lại nói với mọi người: \"Thưa các vị, đây không phải trò bịp.\"\n\nTin tức lan đi rất nhanh. Hai tháng sau, các bác sĩ ở London cũng làm thử.\n\nNhưng trước đó đã có những người khác. Ở Nhật Bản, năm 1804, bác sĩ Hanaoka Seishu cho người bệnh ngủ bằng một thứ thuốc uống làm từ cây cỏ. Bên ngoài nước Nhật hầu như không ai biết, vì khi ấy Nhật gần như đóng cửa với người nước ngoài.",
+      "adult": "Ai đã phát minh ra cách gây mê? Trong ngành y, ít câu hỏi nào gây ra cuộc cãi vã cay đắng hơn thế.\n\nBác sĩ Nhật Hanaoka Seishu mổ cho một người bệnh đang ngủ từ năm 1804. Ở một vùng quê thuộc bang Georgia nước Mỹ, bác sĩ Crawford Long dùng ê te cho một ca mổ năm 1842, nhưng mãi đến năm 1849 mới công bố. Nha sĩ Horace Wells thử khí cười và trình diễn ở Boston năm 1845. Người bệnh rên lên, thế là khán giả la ó, bảo đó là trò lừa.\n\nWilliam Morton, người từng làm chung với Wells, gặp may hơn cũng tại nơi ấy vào ngày 16 tháng 10 năm 1846. Ông mang đến ê te đựng trong bình thủy tinh, có ống ngậm mở ra đóng vào được. Người bệnh ngủ yên, và cả thế giới chú ý.\n\nRồi rắc rối bắt đầu. Morton muốn có bằng sáng chế và đặt cho ê te của mình một cái tên nghe đầy bí ẩn là Letheon. Nhiều bác sĩ tức giận vì có người muốn kiếm tiền từ chuyện này. Wells, Long và Charles Jackson, thầy cũ của Morton, đều đòi được ghi công.\n\nNgười được lợi nhất là người bệnh. Bác sĩ không còn phải chạy đua với cơn đau, nên có thể làm cẩn thận và dám mổ lâu hơn. Dù vậy, nhiều người vẫn chết sau đó vì nhiễm trùng. Phải về sau, ca mổ sạch mới ra đời. Hai phát minh ấy cộng lại đã mở đường cho ngành phẫu thuật hiện đại.",
+      "deep_dive": "Năm 1846, tác dụng của ê te không còn là bí mật. Từ lâu, có những sinh viên hít nó trong các buổi tiệc cho vui, một trò dại dột và nguy hiểm. Khí cười thì được đem ra biểu diễn trước đám đông. Năm 1844, Horace Wells xem một buổi như thế và để ý thấy có người bị thương ở chân mà không hề thấy đau. Như vậy, dụng cụ đã có sẵn cả rồi. Cái còn thiếu là ý nghĩ rằng ta có thể tránh được cơn đau khi mổ.\n\nHanaoka đã nghĩ đến điều ấy từ sớm hơn nhiều. Ông đọc về Hoa Đà, danh y Trung Quốc thế kỷ thứ 2, người được kể là đã làm cho người bệnh mất cảm giác bằng một thứ thuốc uống. Bài thuốc ấy đã thất truyền. Suốt khoảng hai mươi năm, Hanaoka thử những hỗn hợp cây cỏ có độc. Chính vợ ông cũng tham gia thử thuốc và bị mù. Thành công năm 1804 phải trả giá rất đắt, mà thứ thuốc uống ấy vẫn đầy rủi ro.\n\nNhững năm đầu ở phương Tây cũng nguy hiểm. Năm 1848, cô gái 15 tuổi Hannah Greener mất sau khi được gây mê bằng cloroform cho một ca mổ rất nhỏ. Bác sĩ John Snow ở London liền nghiên cứu xem lượng thuốc trong không khí làm thay đổi tác dụng ra sao. Ông nhấn mạnh rằng phải có một người riêng trông chừng người bệnh đang ngủ. Ý tưởng đó về sau trở thành một nghề: bác sĩ gây mê.\n\nTrong tiếng Anh, trạng thái này gọi là anesthesia, từ tiếng Hy Lạp có nghĩa là \"không cảm giác\". Người đề nghị dùng từ này vào năm 1846 là Oliver Wendell Holmes, một bác sĩ kiêm nhà văn Mỹ.\n\nNgày nay, bác sĩ gây mê theo dõi nhịp tim, hơi thở và lượng oxy trong suốt ca mổ. Họ thường phối hợp nhiều loại thuốc: thuốc giúp ngủ, thuốc giảm đau, thuốc làm mềm cơ. Chính xác từng loại thuốc hoạt động ra sao thì đến nay vẫn chưa rõ hết. Thuốc mê làm rối loạn tín hiệu giữa các tế bào thần kinh, và các vùng não không còn phối hợp với nhau như khi ta thức. Nhưng vì sao ý thức tắt đi, và nó tìm đường trở về thế nào, thì các nhà nghiên cứu vẫn đang tìm hiểu. Ta đã dùng giấc ngủ ấy gần hai thế kỷ mà chưa thật sự hiểu hết nó."
+    }
+  },
+  "didYouKnow": {
+    "en": "The old operating hall in Boston still exists. It is called the Ether Dome, and an Egyptian mummy has watched over it for many years.",
+    "vi": "Phòng mổ cũ ở Boston vẫn còn. Nó tên là Ether Dome, nghĩa là Mái vòm Ê te, và có một xác ướp Ai Cập được đặt ở đó từ nhiều năm nay."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "anesthesia",
+        "vi": "gây mê"
+      },
+      "meaning": {
+        "en": "Medicine that takes away pain, often by letting a patient sleep deeply.",
+        "vi": "Dùng thuốc để người bệnh ngủ say và không thấy đau."
+      }
+    },
+    {
+      "term": {
+        "en": "surgeon",
+        "vi": "bác sĩ phẫu thuật"
+      },
+      "meaning": {
+        "en": "A doctor who operates on people.",
+        "vi": "Bác sĩ chuyên mổ cho người bệnh."
+      }
+    },
+    {
+      "term": {
+        "en": "ether",
+        "vi": "ê te"
+      },
+      "meaning": {
+        "en": "A liquid that quickly turns to vapor. Doctors once used it for operations.",
+        "vi": "Chất lỏng dễ bay hơi. Ngày trước bác sĩ dùng nó khi mổ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the patient in Boston say afterwards?",
+        "vi": "Sau ca mổ ở Boston, người bệnh nói gì?"
+      },
+      "choices": [
+        {
+          "en": "That he had seen a dragon",
+          "vi": "Rằng anh đã thấy một con rồng"
+        },
+        {
+          "en": "That it felt like a scratch",
+          "vi": "Rằng anh thấy như bị cào nhẹ"
+        },
+        {
+          "en": "That he wanted more soup",
+          "vi": "Rằng anh muốn ăn thêm súp"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He had slept while the surgeon worked, so he hardly noticed anything.",
+        "vi": "Anh ngủ trong lúc bác sĩ mổ nên gần như không thấy gì."
+      }
+    },
+    {
+      "question": {
+        "en": "What unusual thing can you find in the old operating hall in Boston?",
+        "vi": "Trong phòng mổ cũ ở Boston có thứ gì lạ?"
+      },
+      "choices": [
+        {
+          "en": "A pirate's treasure",
+          "vi": "Kho báu cướp biển"
+        },
+        {
+          "en": "A whale's skeleton",
+          "vi": "Bộ xương cá voi"
+        },
+        {
+          "en": "An Egyptian mummy",
+          "vi": "Một xác ướp Ai Cập"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The mummy was a gift to the hospital in 1823.",
+        "vi": "Xác ướp là món quà tặng cho bệnh viện năm 1823."
+      }
+    }
+  ],
+  "related": [
+    "how-cholera-was-mapped",
+    "who-was-florence-nightingale",
+    "who-was-louis-pasteur",
+    "how-smallpox-was-ended"
+  ],
+  "sources": [
+    {
+      "title": "Harvard Gazette: Surgical anesthesia",
+      "url": "https://news.harvard.edu/gazette/story/2011/10/surgical-anesthesia"
+    },
+    {
+      "title": "PBS NewsHour: The painful story behind modern anesthesia",
+      "url": "https://www.pbs.org/newshour/health/the-painful-story-behind-modern-anesthesia"
+    },
+    {
+      "title": "National Institute of General Medical Sciences: Anesthesia",
+      "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia.aspx"
+    },
+    {
+      "title": "Wikipedia: General anaesthesia",
+      "url": "https://en.wikipedia.org/wiki/General_anaesthesia"
+    },
+    {
+      "title": "Wikipedia: Hanaoka Seishū",
+      "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+    },
+    {
+      "title": "Wikipedia: Ether Dome",
+      "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+    },
+    {
+      "title": "Wikipedia: History of general anesthesia",
+      "url": "https://en.wikipedia.org/wiki/History_of_general_anesthesia"
+    }
+  ]
+}
