@@ -39,27 +39,27 @@
   },
   "guess": {
     "question": {
-      "en": "How does this tree get its colorful stripes?",
-      "vi": "Nhờ đâu cây này có những dải màu sặc sỡ?"
+      "en": "In the Philippines, people grow this colorful tree to make something. What is it?",
+      "vi": "Ở Philippines, người ta trồng loài cây sặc sỡ này để làm ra thứ gì?"
     },
     "choices": [
       {
-        "en": "Children paint it every spring",
-        "vi": "Mỗi mùa xuân trẻ em lại tô màu cho nó"
+        "en": "Candles",
+        "vi": "Nến"
       },
       {
-        "en": "Its bark peels and changes",
-        "vi": "Vỏ cây bong ra và đổi màu"
+        "en": "Colorful paint",
+        "vi": "Màu vẽ sặc sỡ"
       },
       {
-        "en": "Rainbows rub off on it",
-        "vi": "Cầu vồng dính màu lên nó"
+        "en": "White paper",
+        "vi": "Giấy trắng"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "why": {
-      "en": "Fresh bark is green. As it gets older, it turns purple, red and orange.",
-      "vi": "Vỏ mới màu xanh lục. Càng già, vỏ càng chuyển sang tím, đỏ và cam."
+      "en": "The colors are only in the bark.",
+      "vi": "Màu sắc chỉ có ở vỏ cây."
     }
   },
   "body": {
@@ -140,27 +140,27 @@
     },
     {
       "question": {
-        "en": "What is made from this tree in the Philippines?",
-        "vi": "Ở Philippines, người ta làm gì từ cây này?"
+        "en": "How does this tree get its colorful stripes?",
+        "vi": "Nhờ đâu cây này có những dải màu sặc sỡ?"
       },
       "choices": [
         {
-          "en": "Candles",
-          "vi": "Nến"
+          "en": "Children paint it every spring",
+          "vi": "Mỗi mùa xuân trẻ em lại tô màu cho nó"
         },
         {
-          "en": "Rainbow ice cream",
-          "vi": "Kem cầu vồng"
+          "en": "Its bark peels and changes",
+          "vi": "Vỏ cây bong ra và đổi màu"
         },
         {
-          "en": "White paper",
-          "vi": "Giấy trắng"
+          "en": "Rainbows rub off on it",
+          "vi": "Cầu vồng dính màu lên nó"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "The colors are only in the bark.",
-        "vi": "Màu sắc chỉ có ở vỏ cây."
+        "en": "Fresh bark is green. As it gets older, it turns purple, red and orange.",
+        "vi": "Vỏ mới màu xanh lục. Càng già, vỏ càng chuyển sang tím, đỏ và cam."
       }
     }
   ],

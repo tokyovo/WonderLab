@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "Scientists tested bones and hair said to come from the Yeti. Whose were they mostly?",
-      "vi": "Các nhà khoa học thử những mẩu xương và lông được cho là của Yeti. Phần lớn là của ai?"
+      "en": "People had kept a tooth that was said to come from a Yeti. Which animal was it really from?",
+      "vi": "Có người cất giữ một cái răng được cho là của Yeti. Thật ra nó là của con vật nào?"
     },
     "choices": [
       {
-        "en": "Monkeys",
-        "vi": "Khỉ"
-      },
-      {
-        "en": "Bears",
+        "en": "A bear",
         "vi": "Gấu"
       },
       {
-        "en": "Mountain climbers",
-        "vi": "Người leo núi"
+        "en": "A snow leopard",
+        "vi": "Báo tuyết"
+      },
+      {
+        "en": "A dog",
+        "vi": "Chó"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "why": {
-      "en": "Bears live high up in the Himalayas. Of nine samples, eight came from bears and one from a dog.",
-      "vi": "Trên núi Himalaya cao có gấu sinh sống. Trong chín mẫu, tám mẫu là của gấu và một mẫu là của chó."
+      "en": "Scientists tested nine samples that were said to come from Yetis. Eight came from bears, and the tooth came from a dog.",
+      "vi": "Các nhà khoa học thử chín mẫu được cho là của Yeti. Tám mẫu là của gấu, còn cái răng là của chó."
     }
   },
   "body": {
@@ -117,27 +117,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What came from a dog?",
-        "vi": "Thứ nào là của một con chó?"
+        "en": "Scientists tested bones and hair said to come from the Yeti. Whose were they mostly?",
+        "vi": "Các nhà khoa học thử những mẩu xương và lông được cho là của Yeti. Phần lớn là của ai?"
       },
       "choices": [
         {
-          "en": "A stamp",
-          "vi": "Một con tem"
+          "en": "Monkeys",
+          "vi": "Khỉ"
         },
         {
-          "en": "A big footprint",
-          "vi": "Một dấu chân to"
+          "en": "Bears",
+          "vi": "Gấu"
         },
         {
-          "en": "A tooth",
-          "vi": "Một cái răng"
+          "en": "Mountain climbers",
+          "vi": "Người leo núi"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "The other samples in the test came from bears.",
-        "vi": "Những mẫu khác được thử đều là của gấu."
+        "en": "Bears live high up in the Himalayas. Of nine samples, eight came from bears and one from a dog.",
+        "vi": "Trên núi Himalaya cao có gấu sinh sống. Trong chín mẫu, tám mẫu là của gấu và một mẫu là của chó."
       }
     },
     {

@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "A big wolf pack hunts an elk. What do some of the wolves do?",
-      "vi": "Một đàn sói đông đi săn nai sừng xám. Vài con trong đàn làm gì?"
+      "en": "Why do the wolves of a pack howl?",
+      "vi": "Cả đàn sói cất tiếng hú. Để làm gì?"
     },
     "choices": [
       {
-        "en": "They dig a deep trap",
-        "vi": "Đào một cái hố bẫy"
+        "en": "To greet the Moon",
+        "vi": "Để chào Mặt Trăng"
       },
       {
-        "en": "They climb up a tree",
-        "vi": "Leo lên cây chờ sẵn"
+        "en": "To call the pack together",
+        "vi": "Để gọi cả đàn tụ họp"
       },
       {
-        "en": "They hang back",
-        "vi": "Lùi lại phía sau"
+        "en": "To scare elk out of hiding",
+        "vi": "Để dọa cho nai chạy ra"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "About four wolves are enough for an elk. Beyond that, each wolf tries less hard.",
-      "vi": "Chừng bốn con là đủ để săn nai sừng xám. Đông hơn nữa thì mỗi con bớt cố gắng."
+      "en": "A howl carries far and helps the family find each other.",
+      "vi": "Tiếng hú vang rất xa và giúp cả nhà tìm thấy nhau."
     }
   },
   "body": {
@@ -142,27 +142,27 @@
     },
     {
       "question": {
-        "en": "Why do wolves howl?",
-        "vi": "Vì sao sói hú?"
+        "en": "A big wolf pack hunts an elk. What do some of the wolves do?",
+        "vi": "Một đàn sói đông đi săn nai sừng xám. Vài con trong đàn làm gì?"
       },
       "choices": [
         {
-          "en": "To greet the Moon",
-          "vi": "Để chào Mặt Trăng"
+          "en": "They dig a deep trap",
+          "vi": "Đào một cái hố bẫy"
         },
         {
-          "en": "To call the pack",
-          "vi": "Để gọi cả đàn"
+          "en": "They climb up a tree",
+          "vi": "Leo lên cây chờ sẵn"
         },
         {
-          "en": "To make it snow",
-          "vi": "Để gọi tuyết rơi"
+          "en": "They hang back",
+          "vi": "Lùi lại phía sau"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "why": {
-        "en": "A howl carries far and helps the family find each other.",
-        "vi": "Tiếng hú vang rất xa và giúp cả nhà tìm thấy nhau."
+        "en": "About four wolves are enough for an elk. Beyond that, each wolf tries less hard.",
+        "vi": "Chừng bốn con là đủ để săn nai sừng xám. Đông hơn nữa thì mỗi con bớt cố gắng."
       }
     }
   ],
