@@ -1,0 +1,191 @@
+{
+  "slug": "how-bowerbirds-decorate",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "💙",
+  "title": {
+    "en": "Bowerbirds, the Birds That Decorate",
+    "vi": "Chim tổ lều, loài chim thích trang trí"
+  },
+  "hook": {
+    "en": "Blue feathers, blue flowers, blue bottle tops. Who collects all this, and why?",
+    "vi": "Lông xanh, hoa xanh, nắp chai xanh. Ai gom hết những thứ này, và để làm gì?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "PICTURE",
+      "vi": "PICTURE"
+    },
+    "credit": "PICTURE",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://example.org/"
+  },
+  "guess": {
+    "question": {
+      "en": "What does a male bowerbird need his decorated building for?",
+      "vi": "Chim tổ lều trống dựng căn lều trang trí để làm gì?"
+    },
+    "choices": [
+      {
+        "en": "To impress a female",
+        "vi": "Để gây ấn tượng với chim mái"
+      },
+      {
+        "en": "To keep the chicks warm",
+        "vi": "Để giữ ấm cho đàn chim con"
+      },
+      {
+        "en": "To store food for winter",
+        "vi": "Để cất thức ăn cho mùa đông"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It is a stage, not a nest. He dances there and hopes that a female will like it.",
+      "vi": "Đó là sân khấu chứ không phải cái tổ. Nó nhảy múa ở đó và mong chim mái thích."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In Australia lives a bird that loves blue. It is called the satin bowerbird.\n\nThe male puts sticks into the ground. They make two little walls with a path between them. Then he goes shopping, but without money! He brings blue feathers, blue flowers and even blue bottle tops. He lays them all out in front.\n\nNow a female comes to look. The male hops, bows and sings. Does she like it? If not, she flies on to the next one. The eggs go somewhere else, in a nest that she builds herself.",
+      "explorer": "The building of a bowerbird is called a bower. It is not a nest. It is a stage!\n\nA male satin bowerbird builds two walls of sticks on the forest floor. He paints them with a mix of chewed plants and spit. In front, he spreads out his treasures, and they should be blue: parrot feathers, flowers, clothes pegs, drinking straws. If something is missing, he may steal it from a neighbor. Some males even wreck the bowers of others.\n\nWhen a female arrives, the show begins. He bows, struts, buzzes and copies the voices of other birds.\n\nIf she likes him, they mate. Then she flies off, builds a nest in a tree and raises the chicks alone. He tidies up and waits for the next visitor.",
+      "adult": "There are 23 species of bowerbirds in Australia and New Guinea, and their tastes differ. The satin bowerbird wants blue. The great bowerbird prefers gray and white: stones, shells and bones.\n\nJohn Endler noticed something odd about those stones. The small ones lay near the entrance, and the big ones farther away. It was no accident. When he swapped them around, the males had put everything back within three days.\n\nThe female watches from inside the passage, always from the same spot. From there, the far stones look about as large as the near ones, and the floor looks smooth and even. Endler and Laura Kelley found that males with the most even patterns had the most success. Perhaps the male looks bigger that way. Perhaps the colorful things he waves about simply stand out better. Nobody knows for sure, and the study included only eight bowers that females visited.\n\nDecoration is not everything, though. In Maryland, researchers built a robot that looked like a female satin bowerbird and moved its head and wings. Some males kept up their wild dance even when she seemed frightened. Others calmed down. It was the attentive ones who did best with real females.",
+      "deep_dive": "The Vogelkop bowerbird of New Guinea is plain brown. You would hardly notice it. But the male builds a hut about one meter high and more than one and a half meters wide, with a lawn of moss in front. On the lawn he arranges flowers, fruit and shining beetle wings. Old things are replaced. If one male finds something rare, others may want it too, and fashions can develop.\n\nA plain bird with a splendid bower: this led to an old idea, namely that the bower takes over the work of beautiful feathers. A brown bird is also harder for hunters to spot. It sounds convincing, but the evidence is weak, because birds with very different bowers can have similar feathers. The satin bowerbird has both. He wears shining blue-black feathers, but only once he is about seven years old. Until then, he looks like a female.\n\nWhy blue? There are several suggestions. The color may set off his own feathers. Or it may simply have become the special color of this species. Neither has been proven. Females do not all look at the same things, either. In experiments, young ones paid more attention to the decorations, and older ones to the dance.\n\nIs it art? Endler thinks one can call it that. For him, art means that someone creates a pattern in the world in order to influence others. By that measure, bowerbirds are artists. Others are more careful. A colleague from Sydney wrote that the males do seem to consider what the female sees from her place. But which part of it matters, and why, remains open.\n\nPlastic has changed the collections. Near towns, bowers contain bottle tops and straws where feathers and flowers used to lie. For us, that is a quiet reminder of how far our waste travels. For the bird, it is just a very good blue."
+    },
+    "vi": {
+      "kids": "Ở Úc có một loài chim mê màu xanh dương. Nó thuộc họ chim tổ lều.\n\nCon trống cắm những cành khô xuống đất. Chúng thành hai bức tường nhỏ, ở giữa có lối đi. Rồi nó đi mua sắm mà không cần tiền! Nó mang về lông chim xanh, hoa xanh, cả nắp chai màu xanh nữa. Nó bày hết ra phía trước.\n\nBây giờ một con chim mái đến xem. Con trống nhảy nhót, cúi chào và hót. Chim mái có thích không? Nếu không, nó bay sang nhà khác. Còn trứng thì được đẻ ở nơi khác, trong cái tổ do chim mái tự làm.",
+      "explorer": "Công trình của chim tổ lều trông như một căn lều nhỏ. Nhưng đó không phải là tổ. Đó là một sân khấu!\n\nChim tổ lều tím trống dựng hai bức tường bằng cành khô trên nền rừng. Nó quét lên đó một thứ sơn làm từ cây cỏ nhai nát trộn với nước bọt. Phía trước, nó bày kho báu của mình, và mọi thứ nên có màu xanh dương: lông vẹt, hoa, kẹp phơi quần áo, ống hút. Thiếu món gì, nó có thể ăn trộm của hàng xóm. Có con còn phá luôn lều của con khác.\n\nKhi chim mái đến, buổi diễn bắt đầu. Con trống cúi chào, đi nghênh ngang, kêu rè rè và nhại tiếng những loài chim khác.\n\nNếu chim mái ưng ý, chúng kết đôi. Sau đó chim mái bay đi, làm tổ trên cây và một mình nuôi con. Còn con trống dọn dẹp lại và đợi vị khách tiếp theo.",
+      "adult": "Có 23 loài chim tổ lều ở Úc và New Guinea, và mỗi loài một sở thích. Chim tổ lều tím mê màu xanh dương. Chim tổ lều lớn lại chuộng màu xám và trắng: sỏi, vỏ sò và xương.\n\nJohn Endler nhận ra một điều lạ ở những viên sỏi ấy. Viên nhỏ nằm gần lối vào, còn viên to nằm xa hơn. Đó không phải tình cờ. Khi ông đổi chỗ chúng, chỉ trong vòng ba ngày, chim trống đã xếp lại đâu vào đấy.\n\nChim mái đứng trong lối đi mà nhìn ra, lúc nào cũng từ một chỗ. Từ đó, những viên ở xa trông to gần bằng những viên ở gần, và mặt sân có vẻ đều đặn. Endler và Laura Kelley thấy rằng những con trống có mặt sân đều nhất thì thành công nhất. Có lẽ nhờ vậy con trống trông to hơn. Cũng có thể những món sặc sỡ mà nó vung vẩy nổi bật hơn trên nền ấy. Không ai biết chắc, và nghiên cứu này chỉ có tám căn lều được chim mái ghé thăm.\n\nNhưng trang trí chưa phải là tất cả. Ở Maryland, Mỹ, các nhà nghiên cứu làm một con robot giống chim tổ lều tím mái, biết cử động đầu và cánh. Có những con trống cứ nhảy múa cuồng nhiệt ngay cả khi chim mái có vẻ sợ. Những con khác thì dịu lại. Chính những con biết để ý ấy lại được chim mái thật ưa thích nhất.",
+      "deep_dive": "Ở New Guinea có một loài chim tổ lều tên là Vogelkop, toàn thân màu nâu giản dị. Bạn khó mà để ý đến nó. Nhưng con trống dựng một căn lều cao khoảng một mét, rộng hơn một mét rưỡi, phía trước có bãi rêu như thảm cỏ. Trên đó, nó sắp đặt hoa, quả và những cánh bọ óng ánh. Đồ cũ thì được thay mới. Nếu một con tìm được món hiếm, những con khác có thể cũng muốn có, và thế là sinh ra mốt.\n\nChim giản dị mà lều lộng lẫy: từ đó sinh ra một ý tưởng đã có từ lâu, rằng căn lều làm thay việc của bộ lông đẹp. Con chim màu nâu cũng khó bị kẻ săn mồi phát hiện hơn. Nghe thì có lý, nhưng bằng chứng còn yếu, vì những loài có lều rất khác nhau vẫn có thể có bộ lông giống nhau. Chim tổ lều tím thì có cả hai. Nó khoác bộ lông xanh đen óng ánh, nhưng phải đến khoảng bảy tuổi mới có. Trước đó, trông nó giống hệt chim mái.\n\nVì sao lại là màu xanh dương? Có vài cách giải thích. Có thể màu ấy làm nổi bật bộ lông của chính nó. Cũng có thể đơn giản nó đã trở thành màu riêng của loài này. Chưa cách nào được chứng minh. Chim mái cũng không phải con nào cũng nhìn vào cùng một thứ. Trong các thí nghiệm, chim trẻ để ý đến đồ trang trí hơn, còn chim lớn tuổi để ý đến điệu múa.\n\nĐó có phải là nghệ thuật không? Endler cho rằng có thể gọi như vậy. Với ông, nghệ thuật nghĩa là ai đó tạo ra một hoa văn trong thế giới để tác động đến kẻ khác. Theo cách hiểu ấy, chim tổ lều là nghệ sĩ. Có người thận trọng hơn. Một đồng nghiệp ở Sydney viết rằng con trống dường như có tính đến điều chim mái nhìn thấy từ chỗ đứng của nó. Nhưng phần nào mới quan trọng, và vì sao, thì vẫn còn bỏ ngỏ.\n\nĐồ nhựa đã làm thay đổi các bộ sưu tập. Gần thị trấn, trong lều có nắp chai và ống hút, nơi trước kia là lông vũ và hoa. Với chúng ta, đó là lời nhắc lặng lẽ rằng rác của mình đi xa đến đâu. Còn với con chim, đó chỉ là một màu xanh rất đẹp."
+    }
+  },
+  "didYouKnow": {
+    "en": "Male satin bowerbirds paint the walls of their bowers. The paint is made of chewed plants and spit!",
+    "vi": "Chim tổ lều tím trống biết sơn tường lều của mình. Sơn làm từ cây cỏ nhai nát trộn với nước bọt!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "bower",
+        "vi": "căn lều tán tỉnh"
+      },
+      "meaning": {
+        "en": "A place a male bowerbird builds to impress females.",
+        "vi": "Nơi chim tổ lều trống dựng lên để gây ấn tượng với chim mái."
+      }
+    },
+    {
+      "term": {
+        "en": "courtship",
+        "vi": "sự tán tỉnh"
+      },
+      "meaning": {
+        "en": "What animals do to win a partner.",
+        "vi": "Những việc con vật làm để tìm bạn đời."
+      }
+    },
+    {
+      "term": {
+        "en": "mimic",
+        "vi": "nhại"
+      },
+      "meaning": {
+        "en": "To copy a sound or a movement.",
+        "vi": "Bắt chước một âm thanh hay một động tác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which color does the satin bowerbird like best?",
+        "vi": "Chim tổ lều tím thích màu nào nhất?"
+      },
+      "choices": [
+        {
+          "en": "Red",
+          "vi": "Đỏ rực"
+        },
+        {
+          "en": "White",
+          "vi": "Trắng tinh"
+        },
+        {
+          "en": "Blue",
+          "vi": "Xanh dương"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "He collects blue feathers, flowers and even bottle tops.",
+        "vi": "Nó gom lông chim, hoa và cả nắp chai màu xanh dương."
+      }
+    },
+    {
+      "question": {
+        "en": "Where do the eggs go?",
+        "vi": "Trứng được đẻ ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Between the two stick walls",
+          "vi": "Giữa hai bức tường cành khô"
+        },
+        {
+          "en": "In a nest the female builds",
+          "vi": "Trong tổ do chim mái làm"
+        },
+        {
+          "en": "Under a pile of bottle tops",
+          "vi": "Dưới một đống nắp chai"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The decorated place is only a stage. The nest is somewhere else.",
+        "vi": "Nơi trang trí chỉ là sân khấu. Tổ nằm ở chỗ khác."
+      }
+    }
+  ],
+  "related": [
+    "why-peacocks-have-big-tails",
+    "how-parrots-talk",
+    "how-crows-solve-puzzles",
+    "how-swiftlets-make-nests-of-spit"
+  ],
+  "sources": [
+    {
+      "title": "Australian Museum: Satin Bowerbird",
+      "url": "https://australian.museum/learn/animals/birds/satin-bowerbird/"
+    },
+    {
+      "title": "Parks Australia: Satin bowerbird",
+      "url": "https://parksaustralia.gov.au/booderee/discover/nature/birds/satin-bowerbird"
+    },
+    {
+      "title": "National Geographic: Male bowerbirds use forced perspective architecture",
+      "url": "https://www.nationalgeographic.com/science/article/male-bowerbirds-use-forced-perspective-architecture-to-get-more-sex"
+    },
+    {
+      "title": "NBC News: Bowerbirds use bachelor-pad illusions",
+      "url": "https://www.nbcnews.com/id/wbna46064195"
+    },
+    {
+      "title": "University of Maryland: Robotic female lures male bowerbirds into experiment",
+      "url": "https://enme.umd.edu/news/news_story.php?id=1377"
+    },
+    {
+      "title": "Wikipedia: Satin bowerbird",
+      "url": "https://en.wikipedia.org/wiki/Satin_bowerbird"
+    },
+    {
+      "title": "Wikipedia: Vogelkop bowerbird",
+      "url": "https://en.wikipedia.org/wiki/Vogelkop_bowerbird"
+    },
+    {
+      "title": "Wikipedia: Bowerbird",
+      "url": "https://en.wikipedia.org/wiki/Bowerbird"
+    }
+  ]
+}
