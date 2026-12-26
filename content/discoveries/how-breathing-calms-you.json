@@ -1,0 +1,201 @@
+{
+  "slug": "how-breathing-calms-you",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "🌬️",
+  "title": {
+    "en": "How slow breathing can calm you",
+    "vi": "Thở chậm giúp bình tĩnh thế nào?"
+  },
+  "hook": {
+    "en": "You cannot tell your heart what to do. But your breath can put in a word for you.",
+    "vi": "Bạn không ra lệnh được cho tim. Nhưng hơi thở có thể nói giúp bạn một lời."
+  },
+  "search": {
+    "en": [
+      "deep breath",
+      "relax",
+      "stress",
+      "upset",
+      "lungs",
+      "heartbeat"
+    ],
+    "vi": [
+      "hít thở sâu",
+      "thư giãn",
+      "căng thẳng",
+      "lo lắng",
+      "phổi",
+      "nhịp tim"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child sitting on the grass with closed eyes, breathing out slowly. A feather floats away. A red line shows heartbeats that move further apart",
+      "vi": "Hình vẽ một em bé ngồi trên cỏ, nhắm mắt và thở ra thật chậm. Chiếc lông vũ bay đi. Đường màu đỏ cho thấy các nhịp tim thưa dần"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Your heart does not beat evenly while you breathe. When does it slow down a little?",
+      "vi": "Khi bạn thở, tim không đập đều hẳn. Lúc nào nó chậm lại một chút?"
+    },
+    "choices": [
+      {
+        "en": "While you breathe in",
+        "vi": "Khi bạn hít vào"
+      },
+      {
+        "en": "While you breathe out",
+        "vi": "Khi bạn thở ra"
+      },
+      {
+        "en": "Only while you sneeze",
+        "vi": "Chỉ khi bạn hắt hơi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "On the way in, the heart speeds up a tiny bit. On the way out, it slows down again.",
+      "vi": "Khi hít vào, tim nhanh lên một chút xíu. Khi thở ra, nó chậm lại."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Are you nervous or upset? Try this. Breathe in slowly and count to three. Then breathe out slowly and count to three. Do it three times.\n\nEvery time you breathe out, your heart beats a tiny bit slower. Your body notices: “No need to run.”\n\nBreathing slowly does not make a problem disappear. But it can help you feel calmer, so that you can think.\n\nDoes it not work today? That is okay. Go to a grown-up you trust and tell them how you feel. A hug can help, too.",
+      "explorer": "Most of the things inside you run by themselves. You cannot order your stomach to hurry. Breathing is special. It also runs by itself, even while you sleep, but you can take over whenever you like.\n\nAnd your breath has a wire to your heart. When you breathe in, the heart beats a little faster. When you breathe out, a long nerve called the vagus slows it down again. The vagus is the brake that the body uses when it rests. Slow breathing gives this brake more time.\n\nThis is how the British health service describes the exercise: get comfortable, let the breath flow deep into your belly without forcing it, and count gently from one to five on the way in and again on the way out. Go on for a few minutes. If five is too long, take a smaller number.\n\nIt is easier to practice when you are calm, just as you learn to swim before you jump into deep water.",
+      "adult": "“Take a deep breath” is old advice. What do studies say? In 2023, British researchers put together the results of 12 trials with 785 adults. Those who had practiced breathing exercises felt less stress afterward than those who had not. The effect was small to medium. The researchers also pointed out that many of the trials had weaknesses.\n\nFor children, there is less research, but the exercise is simple and costs nothing. The British health service lists it as one idea among several: three slow, deep breaths together, counting to three each time. Other ideas on the same list are regular daily routines, a box into which a child can post written or drawn worries, and above all talking and listening.\n\nThat order matters. A child who is upset usually needs to feel understood first. “Just breathe!” can sound like “Stop making a fuss.” Breathing along works better than giving orders.\n\nThere are limits as well. If worries are strong, do not go away or keep a child from school, friends or sleep, a breathing exercise is not enough. Then a doctor is a good place to start.\n\nAnd it is not the answer when somebody really cannot get enough air. In an asthma attack, for example, the person needs their inhaler and quick help. If there is no inhaler, if it does not help or if things get worse, call an emergency number.",
+      "deep_dive": "Why does the heart follow the breath? When you breathe in, your chest gets wider and the pressure inside it falls. More blood flows back to the heart, and the vagus nerve eases its brake for a moment. When you breathe out, everything turns around and the brake takes hold again. Doctors see this up and down as a normal sign of a heart that reacts well.\n\nThe brain listens, too. In 2017, researchers found a group of only about 175 nerve cells in mice. They sit in the place that sets the rhythm of breathing, and they send reports to another place that keeps the brain awake and alert. When the team destroyed these cells, the mice went on breathing normally, but they became strikingly calm. So there is a wire from breathing to alertness. Whether people have the same one is likely but not proven.\n\nIt all fits so nicely that one might stop asking. Luckily, one team did not. In 2023, Guy Fincham and colleagues in Britain let 400 people do breathing exercises for about ten minutes a day over four weeks. Half of them breathed very slowly, about five and a half times a minute. The others followed the same kind of recording, but at twelve breaths a minute, which is quite ordinary. The participants did not know which group was the “real” one.\n\nThe result: both groups felt better, and equally so. The special slow rhythm had no measurable advantage. Perhaps the pause itself helps, or paying attention to the breath, or the hope that it will work. Perhaps people simply felt better after a month. This study cannot tell, because it had no group that did nothing.\n\nSo be careful with anyone who sells a magic number of breaths. A quiet moment, a comfortable rhythm and somebody to talk to are free."
+    },
+    "vi": {
+      "kids": "Bạn đang hồi hộp hay buồn bực? Thử cách này nhé. Hít vào thật chậm và đếm đến ba. Rồi thở ra thật chậm và đếm đến ba. Làm như vậy ba lần.\n\nMỗi lần bạn thở ra, tim đập chậm lại một chút xíu. Cơ thể bạn nhận ra: “Không cần phải chạy.”\n\nThở chậm không làm vấn đề biến mất. Nhưng nó có thể giúp bạn bình tĩnh hơn để suy nghĩ.\n\nHôm nay cách này không có tác dụng? Không sao cả. Hãy đến gặp một người lớn mà bạn tin tưởng và kể xem bạn thấy thế nào. Một cái ôm cũng có thể giúp bạn đấy.",
+      "explorer": "Hầu hết mọi thứ bên trong bạn tự hoạt động. Bạn không thể ra lệnh cho dạ dày làm nhanh lên. Hơi thở thì đặc biệt. Nó cũng tự chạy, kể cả khi bạn ngủ, nhưng bạn có thể tự điều khiển bất cứ lúc nào.\n\nVà hơi thở có một đường dây nối đến tim. Khi bạn hít vào, tim đập nhanh hơn một chút. Khi bạn thở ra, một dây thần kinh dài tên là dây phế vị làm nó chậm lại. Dây phế vị là chân phanh mà cơ thể dùng khi nghỉ ngơi. Thở chậm cho chân phanh này thêm thời gian.\n\nCơ quan y tế Anh hướng dẫn bài tập như sau: ngồi hoặc nằm thoải mái, để hơi thở đi sâu xuống bụng mà không gắng sức, đếm nhẹ nhàng từ một đến năm khi hít vào và đếm lại như vậy khi thở ra. Cứ thế trong vài phút. Nếu đếm đến năm quá dài, bạn chọn số nhỏ hơn.\n\nTập lúc đang bình tĩnh thì dễ hơn, cũng như bạn học bơi trước khi nhảy xuống chỗ nước sâu.",
+      "adult": "“Hít một hơi thật sâu đi” là lời khuyên đã có từ lâu. Các nghiên cứu nói gì? Năm 2023, các nhà nghiên cứu Anh gộp kết quả của 12 thử nghiệm với 785 người lớn. Những người đã tập thở thấy ít căng thẳng hơn những người không tập. Tác dụng ở mức nhỏ đến vừa. Các nhà nghiên cứu cũng nói rõ rằng nhiều thử nghiệm còn có điểm yếu.\n\nỞ trẻ em thì có ít nghiên cứu hơn, nhưng bài tập này đơn giản và không tốn tiền. Cơ quan y tế Anh coi đó là một ý trong nhiều ý: cùng nhau hít thở sâu và chậm ba lần, mỗi lần đếm đến ba. Danh sách ấy còn có việc giữ nếp sinh hoạt đều đặn, một chiếc hộp để trẻ bỏ vào những điều lo lắng đã viết hoặc vẽ ra, và trên hết là trò chuyện và lắng nghe.\n\nThứ tự này quan trọng. Một đứa trẻ đang buồn bực thường cần cảm thấy có người hiểu mình trước đã. Câu “Cứ thở đi!” nghe có thể giống như “Đừng làm ầm lên nữa”. Cùng thở với trẻ thì tốt hơn là ra lệnh.\n\nCách này cũng có giới hạn. Nếu nỗi lo quá mạnh, không chịu qua đi hoặc khiến trẻ không đi học, không gặp bạn, không ngủ được, thì tập thở là chưa đủ. Khi đó, nên bắt đầu bằng việc đi gặp bác sĩ.\n\nVà đây không phải là lời giải khi ai đó thật sự không thở đủ không khí. Chẳng hạn khi lên cơn hen, người bệnh cần ống xịt của mình và cần được giúp nhanh. Nếu không có ống xịt, xịt mà không đỡ hoặc cơn hen nặng thêm, hãy gọi cấp cứu (ở Việt Nam là số 115).",
+      "deep_dive": "Vì sao tim lại đi theo hơi thở? Khi bạn hít vào, lồng ngực nở ra và áp suất bên trong giảm xuống. Nhiều máu chảy về tim hơn, và dây phế vị nhả phanh trong giây lát. Khi bạn thở ra, mọi thứ đảo ngược và phanh lại bám. Bác sĩ coi sự lên xuống này là dấu hiệu bình thường của một trái tim phản ứng tốt.\n\nNão cũng lắng nghe. Năm 2017, các nhà nghiên cứu tìm thấy ở chuột một nhóm chỉ khoảng 175 tế bào thần kinh. Chúng nằm ở nơi tạo ra nhịp thở và gửi báo cáo đến một nơi khác, nơi giữ cho não tỉnh táo và cảnh giác. Khi nhóm nghiên cứu phá hủy các tế bào này, chuột vẫn thở bình thường nhưng trở nên bình thản lạ thường. Vậy là có một đường dây nối từ hơi thở đến sự tỉnh táo. Rất có thể con người cũng có đường dây như thế, nhưng điều đó chưa được chứng minh.\n\nMọi thứ khớp với nhau đẹp đến mức người ta dễ thôi không hỏi thêm. May mà có một nhóm vẫn hỏi. Năm 2023, Guy Fincham và các đồng nghiệp ở Anh cho 400 người tập thở khoảng mười phút mỗi ngày trong bốn tuần. Một nửa thở rất chậm, khoảng năm lần rưỡi một phút. Nửa kia nghe bản ghi âm cùng kiểu, nhưng thở mười hai lần một phút, tức là khá bình thường. Người tham gia không biết nhóm nào mới là nhóm “thật”.\n\nKết quả: cả hai nhóm đều thấy dễ chịu hơn, và dễ chịu như nhau. Nhịp thở chậm đặc biệt kia không cho thấy lợi thế nào đo được. Có lẽ chính lúc tạm nghỉ đã giúp ích, hoặc việc chú ý vào hơi thở, hoặc niềm hy vọng rằng nó sẽ hiệu quả. Cũng có thể sau một tháng thì người ta tự thấy khá hơn. Nghiên cứu này không trả lời được, vì không có nhóm nào không làm gì cả.\n\nVì vậy hãy cẩn thận với ai rao bán một con số thở thần kỳ. Một lúc yên tĩnh, một nhịp thở dễ chịu và một người để trò chuyện đều miễn phí."
+    }
+  },
+  "didYouKnow": {
+    "en": "Breathing runs by itself, even in your sleep, but you can also steer it. You cannot do that with your stomach!",
+    "vi": "Hơi thở tự chạy, kể cả khi bạn ngủ, nhưng bạn cũng điều khiển được nó. Với dạ dày thì bạn chịu thua!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "nerve",
+        "vi": "dây thần kinh"
+      },
+      "meaning": {
+        "en": "A thin cable that carries messages through your body.",
+        "vi": "Sợi dây mảnh mang tín hiệu đi trong cơ thể."
+      }
+    },
+    {
+      "term": {
+        "en": "calm",
+        "vi": "bình tĩnh"
+      },
+      "meaning": {
+        "en": "Quiet inside, not upset or in a hurry.",
+        "vi": "Yên ổn trong lòng, không buồn bực hay vội vã."
+      }
+    },
+    {
+      "term": {
+        "en": "belly",
+        "vi": "bụng"
+      },
+      "meaning": {
+        "en": "The soft front of your body that moves out when you breathe deeply.",
+        "vi": "Phần mềm phía trước cơ thể, phồng lên khi bạn hít sâu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Slow breathing does not help today. What can you do?",
+        "vi": "Hôm nay thở chậm không giúp được gì. Bạn có thể làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Hold your breath all day",
+          "vi": "Nín thở cả ngày"
+        },
+        {
+          "en": "Pretend that all is fine",
+          "vi": "Giả vờ như mọi thứ đều ổn"
+        },
+        {
+          "en": "Talk to a trusted adult",
+          "vi": "Nói với người lớn tin cậy"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Nobody has to handle big feelings alone.",
+        "vi": "Không ai phải một mình đối mặt với những cảm xúc lớn."
+      }
+    },
+    {
+      "question": {
+        "en": "What is special about breathing?",
+        "vi": "Hơi thở có gì đặc biệt?"
+      },
+      "choices": [
+        {
+          "en": "It runs by itself, but you can steer it",
+          "vi": "Nó tự chạy nhưng bạn điều khiển được"
+        },
+        {
+          "en": "It stops every night when you fall asleep",
+          "vi": "Nó dừng lại mỗi đêm khi bạn ngủ say"
+        },
+        {
+          "en": "It only works while you are sitting down",
+          "vi": "Nó chỉ hoạt động khi bạn đang ngồi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Your body breathes for you, until you take over.",
+        "vi": "Cơ thể tự thở cho bạn, đến khi bạn muốn tự điều khiển."
+      }
+    }
+  ],
+  "related": [
+    "why-hearts-race-when-scared",
+    "what-fear-does",
+    "how-you-breathe"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Breathing exercises for stress",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+    },
+    {
+      "title": "NHS: Anxiety in children",
+      "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/"
+    },
+    {
+      "title": "NHS: Asthma attacks",
+      "url": "https://www.nhs.uk/conditions/asthma/asthma-attack/"
+    },
+    {
+      "title": "Fincham 2023: Effect of breathwork on stress and mental health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/"
+    },
+    {
+      "title": "Fincham 2023: Effect of coherent breathing, a placebo-controlled trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10719279/"
+    },
+    {
+      "title": "Yackle 2017: Breathing control center neurons in mice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5505554/"
+    },
+    {
+      "title": "Wikipedia: Vagal tone",
+      "url": "https://en.wikipedia.org/wiki/Vagal_tone"
+    }
+  ]
+}

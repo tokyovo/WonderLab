@@ -1,0 +1,205 @@
+{
+  "slug": "how-hormones-send-messages",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "📨",
+  "title": {
+    "en": "How hormones send messages",
+    "vi": "Hormone đưa tin thế nào?"
+  },
+  "hook": {
+    "en": "Your body mails millions of letters without an address. They still arrive!",
+    "vi": "Cơ thể bạn gửi đi hàng triệu lá thư không địa chỉ. Vậy mà thư vẫn đến nơi!"
+  },
+  "search": {
+    "en": [
+      "insulin",
+      "adrenaline",
+      "puberty",
+      "glands",
+      "blood",
+      "messenger"
+    ],
+    "vi": [
+      "nội tiết",
+      "insulin",
+      "adrenaline",
+      "dậy thì",
+      "tuyến",
+      "máu"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing: yellow triangles drift through a blood vessel. Around it sit cells with locks of different shapes. Only the green cells, whose locks fit the triangles, light up",
+      "vi": "Hình vẽ: những hình tam giác vàng trôi trong mạch máu. Xung quanh là các tế bào có ổ khóa khác nhau. Chỉ tế bào xanh lá có ổ khóa vừa với tam giác mới sáng lên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A hormone floats past all your cells. Why do only some of them react?",
+      "vi": "Hormone trôi qua mọi tế bào của bạn. Vì sao chỉ một số tế bào phản ứng?"
+    },
+    "choices": [
+      {
+        "en": "They are the biggest ones",
+        "vi": "Chúng to nhất"
+      },
+      {
+        "en": "They have the right lock",
+        "vi": "Chúng có ổ khóa hợp với nó"
+      },
+      {
+        "en": "They happen to be awake",
+        "vi": "Chúng tình cờ đang thức giấc"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The hormone fits like a key. Cells without a matching lock simply do not notice it.",
+      "vi": "Hormone giống như chìa khóa. Tế bào nào không có ổ khóa hợp thì chẳng hề hay biết."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your body is made of many, many cells. How do they talk to each other when they are far apart?\n\nSome messages race along nerves. Others travel by blood! These messengers are called hormones. They float everywhere, from your head to your toes.\n\nBut not every cell can read them. A hormone is like a key. Only cells with the right lock take the message. The others let it swim by.\n\nHormones tell your body to grow, to get sleepy or to use the sugar from your food. A tiny bit is enough!",
+      "explorer": "Nerves are your body's telephone. The call arrives at once, but only at one place. Hormones are more like a letter to everyone. Special groups of cells, called glands, release them into the blood. Within a short time, they have been carried all around your body.\n\nEvery hormone has its own shape. On or inside certain cells sit receivers that fit this shape, a bit like a lock fits a key. When the hormone clicks into place, the cell changes what it is doing.\n\nHere is an example. After you eat rice or bread, there is a lot of sugar in your blood. The pancreas, an organ behind your stomach, sends out insulin. It tells muscles and other cells: “Take the sugar in!” When the sugar level goes down, less insulin is sent.\n\nOther hormones help you grow, make you sleepy or start the changes of puberty. Some work within seconds, others over many years.",
+      "adult": "In 1902, two researchers in London wanted to know how the pancreas finds out that food has arrived. At that time, people thought that the nerves passed on the news. William Bayliss and Ernest Starling cut these nerves in an animal and put acid into the gut, as it comes from the stomach. The pancreas still started to work. So the message had to travel through the blood. The gut had sent it!\n\nA few years later, Starling gave such messengers a name. Another scholar, W. B. Hardy, had suggested a Greek word that means “to set in motion.” Hence the name “hormone.”\n\nToday we know that far more than a few glands send letters. The heart makes a hormone that tells the kidneys to let go of salt and water. Fat tissue tells the brain how much energy is stored. Even bones and muscles join in.\n\nTiny amounts have large effects, so the body checks them all the time. It works like the thermostat of a heater. When enough of a hormone is there, the gland gets a sign to stop.\n\nSometimes a messenger is missing. In type 1 diabetes, the body can no longer make insulin, because its own defenses have attacked the cells that do it. Nobody is to blame for that, and nobody could have prevented it. People with this disease give their body the missing insulin every day and can go to school, do sports and grow up like others.",
+      "deep_dive": "How can the same letter say different things? The hormone itself carries no text. What happens depends on the cell that receives it. Adrenaline makes the heart beat faster, but it relaxes the muscles around the airways. Both cells hear the same knock on the door. Each opens a different room.\n\nThere are two ways in. Hormones that dissolve in water, such as insulin, stay outside. They dock onto a receiver in the cell's skin. This sets off a chain of signals inside, which makes the message much louder on its way. Hormones that dissolve in fat, such as estrogen or cortisol, slip through the skin of the cell. Their receivers wait inside and often go straight to the DNA, where they switch genes on or off. That takes longer, but the effect can last.\n\nA cell can also turn its volume up or down. If too much of a hormone arrives for a long time, many cells pull in some of their receivers. That is one reason why the amount in the blood alone does not tell the whole story.\n\nThe history has a small correction, too. The messenger from the gut is often called the first hormone ever found. But as early as 1894, George Oliver and Edward Schäfer had shown that something from the adrenal glands raises blood pressure. It was adrenaline. Only the word for it did not exist yet.\n\nAnd the word is getting too small. Once, a hormone was a substance from a gland that travels in the blood. But the same substances are also made by nerve cells, muscle cells and defense cells, and some act only on the cell next door. One researcher therefore suggested in 2021 that all messengers that make cells act should be called hormones, no matter which road they take.\n\nPlants have hormones as well, without any blood. One of them is a gas called ethylene. It drifts through the air and tells fruit to ripen."
+    },
+    "vi": {
+      "kids": "Cơ thể bạn gồm rất, rất nhiều tế bào. Ở xa nhau như thế, chúng nói chuyện với nhau bằng cách nào?\n\nCó những tin chạy vèo theo dây thần kinh. Có những tin lại đi theo dòng máu! Những người đưa tin ấy tên là hormone. Chúng trôi đi khắp nơi, từ đầu đến ngón chân.\n\nNhưng không phải tế bào nào cũng đọc được. Hormone giống như chiếc chìa khóa. Chỉ tế bào có ổ khóa hợp mới nhận tin. Những tế bào khác cứ để nó trôi qua.\n\nHormone bảo cơ thể bạn lớn lên, buồn ngủ hoặc dùng đường lấy từ thức ăn. Chỉ một chút xíu là đủ!",
+      "explorer": "Dây thần kinh là chiếc điện thoại của cơ thể. Cuộc gọi đến ngay, nhưng chỉ đến một nơi. Hormone thì giống lá thư gửi cho tất cả mọi người. Những nhóm tế bào đặc biệt gọi là tuyến thả hormone vào máu. Chẳng bao lâu, máu đã đưa chúng đi khắp người bạn.\n\nMỗi hormone có hình dạng riêng. Trên bề mặt hoặc bên trong một số tế bào có những bộ phận nhận tin vừa khít với hình dạng ấy, như ổ khóa vừa với chìa. Khi hormone khớp vào, tế bào liền thay đổi việc nó đang làm.\n\nĐây là một ví dụ. Sau khi bạn ăn cơm, trong máu có nhiều đường. Tuyến tụy, một cơ quan nằm sau dạ dày, gửi insulin đi. Insulin bảo cơ và những tế bào khác: “Nhận đường vào đi!” Khi lượng đường giảm, tụy gửi ít insulin hơn.\n\nNhững hormone khác giúp bạn lớn lên, làm bạn buồn ngủ hoặc mở đầu tuổi dậy thì. Có loại tác dụng trong vài giây, có loại kéo dài nhiều năm.",
+      "adult": "Năm 1902, hai nhà nghiên cứu ở London muốn biết làm sao tuyến tụy hay tin thức ăn đã đến. Hồi ấy, người ta nghĩ rằng dây thần kinh báo tin. William Bayliss và Ernest Starling cắt những dây thần kinh ấy ở một con vật, rồi đưa acid vào ruột, giống như khi thức ăn từ dạ dày xuống. Tuyến tụy vẫn bắt đầu làm việc. Vậy là thông điệp phải đi theo đường máu. Chính ruột đã gửi nó đi!\n\nVài năm sau, Starling đặt tên cho những chất đưa tin như thế. Một học giả khác, W. B. Hardy, đã gợi ý một từ Hy Lạp có nghĩa là “làm cho chuyển động”. Cái tên hormone ra đời như vậy.\n\nNgày nay ta biết không chỉ có vài tuyến gửi thư. Tim tạo ra một hormone bảo thận thải bớt muối và nước. Mô mỡ báo cho não biết trong kho còn bao nhiêu năng lượng. Ngay cả xương và cơ cũng góp tiếng.\n\nVì chỉ một lượng rất nhỏ đã có tác dụng lớn, cơ thể luôn theo dõi chúng. Nó giống bộ điều khiển nhiệt độ của máy lạnh. Khi hormone đã đủ, tuyến nhận được dấu hiệu dừng lại.\n\nĐôi khi có một chất đưa tin bị thiếu. Ở bệnh tiểu đường tuýp 1, cơ thể không còn tạo được insulin nữa, vì chính hệ miễn dịch đã tấn công những tế bào làm ra nó. Đó không phải là lỗi của ai, và cũng không ai phòng trước được. Người mắc bệnh đưa phần insulin còn thiếu vào cơ thể mỗi ngày, và vẫn có thể đi học, chơi thể thao, lớn lên như mọi người.",
+      "deep_dive": "Làm sao cùng một lá thư mà nói những điều khác nhau? Bản thân hormone không mang theo chữ nào. Chuyện gì xảy ra là tùy vào tế bào nhận nó. Adrenaline làm tim đập nhanh hơn, nhưng lại làm các cơ quanh đường thở giãn ra. Hai loại tế bào nghe cùng một tiếng gõ cửa. Mỗi bên mở một căn phòng khác.\n\nCó hai lối vào. Hormone tan trong nước, như insulin, ở lại bên ngoài. Chúng bám vào bộ phận nhận tin, gọi là thụ thể, trên màng tế bào. Từ đó, một chuỗi tín hiệu chạy vào trong, và thông điệp được khuếch đại lên nhiều lần. Hormone tan trong chất béo, như estrogen hay cortisol, thì lách qua màng tế bào. Thụ thể của chúng chờ sẵn bên trong và thường đi thẳng đến DNA để bật hoặc tắt gen. Cách này chậm hơn, nhưng tác dụng có thể kéo dài.\n\nTế bào cũng biết vặn âm lượng to hay nhỏ. Nếu quá nhiều hormone đến trong thời gian dài, nhiều tế bào sẽ rút bớt thụ thể vào. Đó là một lý do khiến lượng hormone trong máu chưa nói lên toàn bộ câu chuyện.\n\nLịch sử cũng cần sửa lại một chút. Chất đưa tin từ ruột hay được gọi là hormone đầu tiên được tìm ra. Nhưng ngay từ năm 1894, George Oliver và Edward Schäfer đã cho thấy một chất từ tuyến thượng thận làm tăng huyết áp. Đó là adrenaline. Chỉ là khi ấy chưa có từ để gọi nó.\n\nVà từ này giờ đã thành quá chật. Ngày trước, hormone là chất do một tuyến tạo ra và đi theo đường máu. Nhưng chính những chất đó cũng do tế bào thần kinh, tế bào cơ và tế bào miễn dịch làm ra, và có chất chỉ tác động đến tế bào bên cạnh. Vì vậy năm 2021, một nhà nghiên cứu đề nghị gọi mọi chất đưa tin khiến tế bào hành động là hormone, dù chúng đi theo con đường nào.\n\nCây cối cũng có hormone, dù không có máu. Một trong số đó là chất khí tên là ethylene. Nó bay trong không khí và bảo trái cây chín."
+    }
+  },
+  "didYouKnow": {
+    "en": "Bananas have a hormone, too. It is a gas! A ripe banana gives it off, and it can make green bananas nearby ripen.",
+    "vi": "Chuối cũng có hormone. Đó là một chất khí! Quả chuối chín tỏa khí này ra và có thể làm những quả xanh ở gần chín theo."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hormone",
+        "vi": "hormone"
+      },
+      "meaning": {
+        "en": "A messenger that travels through the body in the blood.",
+        "vi": "Chất đưa tin đi khắp cơ thể theo dòng máu."
+      }
+    },
+    {
+      "term": {
+        "en": "gland",
+        "vi": "tuyến"
+      },
+      "meaning": {
+        "en": "A group of cells that makes something for the body, such as hormones.",
+        "vi": "Nhóm tế bào tạo ra thứ gì đó cho cơ thể, chẳng hạn hormone."
+      }
+    },
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "The smallest living part of your body.",
+        "vi": "Phần sống nhỏ nhất của cơ thể bạn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How do hormones travel through your body?",
+        "vi": "Hormone đi khắp cơ thể bằng đường nào?"
+      },
+      "choices": [
+        {
+          "en": "Along the hair",
+          "vi": "Dọc theo sợi tóc"
+        },
+        {
+          "en": "Through the bones",
+          "vi": "Xuyên qua xương"
+        },
+        {
+          "en": "In the blood",
+          "vi": "Trong máu"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The blood takes them everywhere, from head to toe.",
+        "vi": "Máu đưa chúng đi khắp nơi, từ đầu đến chân."
+      }
+    },
+    {
+      "question": {
+        "en": "What can a ripe banana do to green ones nearby?",
+        "vi": "Quả chuối chín có thể làm gì với những quả xanh ở gần?"
+      },
+      "choices": [
+        {
+          "en": "Make them ripen",
+          "vi": "Làm chúng chín"
+        },
+        {
+          "en": "Make them smaller",
+          "vi": "Làm chúng nhỏ đi"
+        },
+        {
+          "en": "Turn them blue",
+          "vi": "Biến chúng thành màu xanh dương"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It gives off a gas that works as a hormone.",
+        "vi": "Nó tỏa ra một chất khí hoạt động như hormone."
+      }
+    }
+  ],
+  "related": [
+    "why-hearts-race-when-scared",
+    "what-is-a-body-clock",
+    "how-you-grow-taller"
+  ],
+  "sources": [
+    {
+      "title": "MedlinePlus: Hormones",
+      "url": "https://medlineplus.gov/hormones.html"
+    },
+    {
+      "title": "NHS: What is type 1 diabetes?",
+      "url": "https://www.nhs.uk/conditions/type-1-diabetes/about-type-1-diabetes/what-is-type-1-diabetes/"
+    },
+    {
+      "title": "Rehfeld 2021: Cholecystokinin and the hormone concept",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8052576/"
+    },
+    {
+      "title": "Wikipedia: Hormone",
+      "url": "https://en.wikipedia.org/wiki/Hormone"
+    },
+    {
+      "title": "Wikipedia: Endocrine system",
+      "url": "https://en.wikipedia.org/wiki/Endocrine_system"
+    },
+    {
+      "title": "Wikipedia: Ernest Starling",
+      "url": "https://en.wikipedia.org/wiki/Ernest_Starling"
+    },
+    {
+      "title": "Wikipedia: Atrial natriuretic peptide",
+      "url": "https://en.wikipedia.org/wiki/Atrial_natriuretic_peptide"
+    },
+    {
+      "title": "Wikipedia: Ethylene as a plant hormone",
+      "url": "https://en.wikipedia.org/wiki/Ethylene_(plant_hormone)"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 // Search over the cards of the Discoveries, in both languages. The phone holds
 // a card for every one of them. The texts themselves are on the server.
-import { CATEGORY_LABELS, LOCALES, type DiscoveryCard, type Locale } from "@wonderlab/shared";
+import { CATEGORY_LABELS, LOCALES, toOneSpelling, type DiscoveryCard, type Locale } from "@wonderlab/shared";
 import { accentedText, withoutAccents, type DiscoverFilters } from "./discover-filters.ts";
 
 // "Thế nào", "vì sao" and "how" are in hundreds of titles and say nothing about
@@ -247,8 +247,9 @@ export function filterDiscoveries<T extends DiscoveryCard>(cards: readonly T[], 
   // Chosen after the search, so an empty category never loosens it.
   const inCategory = (card: T) => category === "all" || card.category === category;
   if (accentedText(query) === "") return cards.filter(inCategory);
-  return [...findBest(cards, query)]
-    .sort((a, b) => a.score - b.score)
-    .map(({ card }) => card)
-    .filter(inCategory);
+  // The texts write "DNA" and "ô tô". A reader may type "ADN" or "xe hơi".
+  const written = toOneSpelling(query.toLowerCase());
+  const queries = accentedText(written) === accentedText(query) ? [query] : [written, query];
+  const found = queries.flatMap((each) => [...findBest(cards, each)].sort((a, b) => a.score - b.score).map(({ card }) => card));
+  return [...new Set(found)].filter(inCategory);
 }

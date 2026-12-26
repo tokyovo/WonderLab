@@ -1,0 +1,198 @@
+{
+  "slug": "new-horizons-meets-pluto",
+  "category": "space",
+  "color": "night",
+  "icon": "📡",
+  "title": {
+    "en": "The Long Trip to Pluto",
+    "vi": "Chuyến đi dài tới Sao Diêm Vương"
+  },
+  "hook": {
+    "en": "It flew for more than nine years to see a world that nobody had seen up close.",
+    "vi": "Nó bay hơn chín năm để ngắm một thế giới chưa ai từng thấy ở gần."
+  },
+  "search": {
+    "en": [
+      "New Horizons",
+      "dwarf planet",
+      "NASA",
+      "Kuiper belt",
+      "flyby",
+      "Charon",
+      "Tombaugh"
+    ],
+    "vi": [
+      "New Horizons",
+      "hành tinh lùn",
+      "NASA",
+      "vành đai Kuiper",
+      "Charon",
+      "Tombaugh"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Pluto from behind, a dark disk with a glowing blue ring of thin haze, photographed by New Horizons as it flew away",
+      "vi": "Sao Diêm Vương nhìn từ phía sau: chiếc đĩa tối viền quầng sương mỏng màu xanh, do tàu New Horizons chụp khi bay ra xa"
+    },
+    "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA21590"
+  },
+  "guess": {
+    "question": {
+      "en": "In July 2015, New Horizons raced past Pluto and took many pictures. How long did it take to send everything home?",
+      "vi": "Tháng 7 năm 2015, tàu New Horizons lao ngang Sao Diêm Vương và chụp rất nhiều hình. Gửi hết về nhà mất bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "One whole afternoon",
+        "vi": "Cả một buổi chiều"
+      },
+      {
+        "en": "More than a year",
+        "vi": "Hơn một năm trời"
+      },
+      {
+        "en": "About two weeks",
+        "vi": "Khoảng hai tuần"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Pluto is so far away that the radio signal is terribly weak. The ship could only send very slowly, bit by bit.",
+      "vi": "Sao Diêm Vương xa đến nỗi tín hiệu vô tuyến yếu vô cùng. Tàu chỉ gửi được thật chậm, từng chút một."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Pluto is very, very far away. The spacecraft New Horizons needed more than nine years to get there. On the way, it slept a lot to save its strength.\n\nThen the big day came. New Horizons was much too fast to stop. It rushed past Pluto and took pictures as quickly as it could.\n\nPluto has mountains of ice, a giant bright heart and blue haze!\n\nIt took more than a year to send all the pictures home. The ship is still flying, farther and farther away.",
+      "explorer": "On January 19, 2006, New Horizons left the Earth, faster than any spacecraft had at launch before it. A year later, it borrowed even more speed from Jupiter. That saved three years. For most of the way, the ship was in hibernation, a kind of sleep. Once a week, it sent a short tone: I am fine.\n\nOn July 14, 2015, it passed 12,500 kilometers above Pluto. For 22 hours it said nothing to the Earth. It needed its antenna and its cameras pointed in different directions, and it chose the cameras. Then the message came: everything had worked.\n\nA radio signal from Pluto takes four and a half hours to reach us. It arrives so faint that the ship could send only about one or two thousand bits a second. That is why the last piece of data came in October 2016, 15 months later.",
+      "adult": "Ten days before the goal, after nine years of travel, the ship suddenly went quiet. It was July 4, 2015. New Horizons had been told to do two jobs at the same time, and its main computer was overloaded. The ship did just what it had been built to do. It switched to its backup computer, stopped all its work and called for help. The engineers had to solve the problem with a delay of nine hours between question and answer. On July 7, it was back at work.\n\nA second chance was out of the question. The ship was racing along at nearly 50,000 kilometers an hour, and to stop there it would have needed far more fuel than it could carry. So every picture had been planned long before.\n\nWhat it showed was not the dull, dead ball that some had expected. There were tall mountains of water ice and, in Pluto's bright heart, a glacier of frozen nitrogen about 1,000 kilometers wide. Its surface is still being reshaped today. Looking back, the ship saw a ring of blue haze around the dark disk.\n\nOn board was a passenger of sorts. About 30 grams of the ashes of Clyde Tombaugh, who had discovered Pluto in 1930, made the trip. When a scientist had asked him for permission to visit his planet, he said that was fine, but it would be a long, cold journey.",
+      "deep_dive": "The hardest part of the flyby may have been aiming. The ship had to arrive at the right place at the right minute, or its cameras, which followed a fixed program, would have looked at empty space. In the last months, small moons that had only just been discovered caused worry too. They might have scattered dust, and at such a speed even a grain could be deadly. The team estimated the risk of losing the ship at one in 10,000 and had other routes ready.\n\nThe yield was rich. Pluto turned out to be about 2,370 kilometers across, a little larger than believed. Its atmosphere lost gas more slowly than predicted and held layers of haze. Some features suggest that liquids once flowed there, and there may still be an ocean of water deep below the ice. That has not been proven. The ship flew past just once and saw one side much better than the other.\n\nNew Horizons had one more surprise ahead. On January 1, 2019, it passed the small object Arrokoth, more than a billion kilometers beyond Pluto. No other object has been visited so far out.\n\nSince then it has become a lonely weather station. It measures dust and particles at a distance where the Sun is just a very bright star. When it woke from a record sleep of 321 days in June 2026, it was 9.5 billion kilometers from home, and its signals needed almost nine hours.\n\nIts biggest worry at present is not the cold but money. In 2026, the head of the mission said that two of its particle instruments would have to be switched off from October on, because there was no longer enough money to run them. A search for a third target has been going on for years, but by October 2026 nothing suitable had been found. The ship will leave the Kuiper belt around 2028 or 2029. Its power is slowly fading, yet it should be able to report for some years to come."
+    },
+    "vi": {
+      "kids": "Sao Diêm Vương ở xa thật là xa. Tàu vũ trụ New Horizons phải bay hơn chín năm mới tới. Dọc đường, nó ngủ rất nhiều để giữ sức.\n\nRồi ngày trọng đại cũng đến. New Horizons bay nhanh quá, không dừng lại được. Nó lao vút qua Sao Diêm Vương và chụp hình lia lịa.\n\nSao Diêm Vương có núi băng, có trái tim sáng khổng lồ và có cả màn sương xanh!\n\nPhải hơn một năm nó mới gửi hết hình về nhà. Đến giờ con tàu vẫn đang bay, mỗi lúc một xa.",
+      "explorer": "Ngày 19 tháng 1 năm 2006, New Horizons rời Trái Đất. Trước đó chưa có tàu vũ trụ nào được phóng đi nhanh như vậy. Một năm sau, nó còn mượn thêm tốc độ của Sao Mộc, nhờ thế rút ngắn được ba năm. Gần hết chặng đường, tàu ở chế độ ngủ đông. Mỗi tuần nó chỉ gửi về một tín hiệu ngắn: tôi vẫn khỏe.\n\nNgày 14 tháng 7 năm 2015, nó bay qua ở độ cao 12.500 kilômét trên Sao Diêm Vương. Suốt 22 giờ, nó không nói gì với Trái Đất. Ăng-ten và máy ảnh phải quay về những hướng khác nhau, và nó ưu tiên máy ảnh. Rồi tin báo về: mọi việc đều suôn sẻ.\n\nTín hiệu vô tuyến từ Sao Diêm Vương mất bốn tiếng rưỡi mới tới chỗ ta. Khi đến nơi, nó yếu đến mức mỗi giây tàu chỉ gửi được khoảng một, hai nghìn bit. Vì vậy, mẩu dữ liệu cuối cùng mãi đến tháng 10 năm 2016 mới về, tức là 15 tháng sau.",
+      "adult": "Mười ngày trước khi tới đích, sau chín năm bay, con tàu bỗng im bặt. Hôm đó là ngày 4 tháng 7 năm 2015. New Horizons được lệnh làm hai việc cùng lúc, khiến máy tính chính bị quá tải. Con tàu làm đúng những gì nó được thiết kế để làm: chuyển sang máy tính dự phòng, ngừng mọi việc và gọi cầu cứu. Các kỹ sư phải gỡ rối trong khi mỗi câu hỏi phải chờ chín tiếng mới có câu trả lời. Ngày 7 tháng 7, nó làm việc trở lại.\n\nKhông thể có cơ hội thứ hai. Con tàu lao đi với tốc độ gần 50.000 kilômét một giờ. Muốn dừng ở đó, nó cần nhiều nhiên liệu hơn hẳn mức có thể mang theo. Vì vậy, từng tấm hình đều được lên kế hoạch từ rất lâu.\n\nNhững gì nó cho thấy không phải là một quả cầu chết tẻ nhạt như có người từng nghĩ. Ở đó có những dãy núi cao bằng băng nước. Trong trái tim sáng của Sao Diêm Vương có một sông băng nitrogen rộng khoảng 1.000 kilômét. Bề mặt ấy đến nay vẫn đang thay đổi. Ngoảnh nhìn lại, con tàu thấy một quầng sương xanh quanh chiếc đĩa tối.\n\nTrên tàu còn có một hành khách đặc biệt. Khoảng 30 gam tro cốt của Clyde Tombaugh, người phát hiện Sao Diêm Vương năm 1930, đã đi cùng chuyến này. Ngày trước, khi một nhà khoa học xin phép ông cho ghé thăm hành tinh của ông, ông bảo cứ đi, nhưng đường xa và lạnh lắm đấy.",
+      "deep_dive": "Có lẽ phần khó nhất của chuyến bay là ngắm cho trúng. Tàu phải tới đúng chỗ, đúng phút, nếu không, máy ảnh vốn chạy theo chương trình định sẵn sẽ chụp vào khoảng không. Mấy tháng cuối, những mặt trăng nhỏ vừa mới được phát hiện cũng làm mọi người lo. Chúng có thể đã rải bụi ra xung quanh, mà với tốc độ ấy, một hạt bụi cũng có thể chí mạng. Nhóm điều khiển ước tính nguy cơ mất tàu là một phần 10.000 và đã chuẩn bị sẵn đường bay khác.\n\nThành quả rất phong phú. Sao Diêm Vương hóa ra có đường kính khoảng 2.370 kilômét, lớn hơn người ta tưởng một chút. Khí quyển của nó mất khí chậm hơn dự đoán và có nhiều lớp sương. Vài dấu vết cho thấy từng có chất lỏng chảy ở đó, và sâu dưới lớp băng có thể vẫn còn một đại dương nước. Điều này chưa được chứng minh. Con tàu chỉ bay qua một lần và nhìn một mặt rõ hơn hẳn mặt kia.\n\nNew Horizons còn một bất ngờ nữa phía trước. Ngày 1 tháng 1 năm 2019, nó bay ngang vật thể nhỏ Arrokoth, xa hơn Sao Diêm Vương trên một tỉ kilômét. Chưa có vật thể nào ở xa như thế từng được ghé thăm.\n\nTừ đó, nó trở thành một trạm quan trắc cô đơn. Nó đo bụi và các hạt ở nơi mà Mặt Trời chỉ còn là một ngôi sao rất sáng. Tháng 6 năm 2026, khi tỉnh dậy sau giấc ngủ kỷ lục 321 ngày, nó ở cách nhà 9,5 tỉ kilômét, và tín hiệu của nó mất gần chín tiếng mới tới nơi.\n\nNỗi lo lớn nhất của nó lúc này không phải cái lạnh mà là tiền. Năm 2026, người đứng đầu nhiệm vụ cho biết hai thiết bị đo hạt sẽ phải tắt từ tháng 10 vì không còn đủ kinh phí vận hành. Việc tìm mục tiêu thứ ba đã kéo dài nhiều năm, nhưng đến tháng 10 năm 2026 vẫn chưa thấy vật thể nào phù hợp. Khoảng năm 2028 hoặc 2029, con tàu sẽ ra khỏi vành đai Kuiper. Nguồn điện của nó yếu dần, song nó hẳn còn báo tin về được một số năm nữa."
+    }
+  },
+  "didYouKnow": {
+    "en": "The man who discovered Pluto went along! A little of Clyde Tombaugh's ashes flew on the ship, right past the world he had found.",
+    "vi": "Người phát hiện Sao Diêm Vương cũng đi cùng! Một ít tro cốt của ông Clyde Tombaugh ở trên tàu, bay ngang thế giới mà ông đã tìm ra."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dwarf planet",
+        "vi": "hành tinh lùn"
+      },
+      "meaning": {
+        "en": "A round world that circles the Sun but shares its path with many other objects.",
+        "vi": "Thiên thể tròn quay quanh Mặt Trời nhưng chung đường với nhiều vật thể khác."
+      }
+    },
+    {
+      "term": {
+        "en": "hibernation",
+        "vi": "ngủ đông"
+      },
+      "meaning": {
+        "en": "A long, deep rest to save energy.",
+        "vi": "Giấc nghỉ dài và sâu để tiết kiệm năng lượng."
+      }
+    },
+    {
+      "term": {
+        "en": "haze",
+        "vi": "màn sương"
+      },
+      "meaning": {
+        "en": "Tiny bits floating in the air that make it look misty.",
+        "vi": "Những hạt tí hon lơ lửng trong không khí, trông mờ mờ như sương."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why did New Horizons not stop at Pluto?",
+        "vi": "Vì sao New Horizons không dừng lại ở Sao Diêm Vương?"
+      },
+      "choices": [
+        {
+          "en": "It was afraid of the dark",
+          "vi": "Nó sợ bóng tối"
+        },
+        {
+          "en": "Pluto was not at home",
+          "vi": "Sao Diêm Vương đi vắng"
+        },
+        {
+          "en": "It was much too fast",
+          "vi": "Nó bay nhanh quá"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It had only this one chance to look, so it took pictures quickly.",
+        "vi": "Nó chỉ có một cơ hội để nhìn, nên phải chụp hình thật nhanh."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the ship do on the way to save its strength?",
+        "vi": "Dọc đường, con tàu làm gì để giữ sức?"
+      },
+      "choices": [
+        {
+          "en": "It slept a lot",
+          "vi": "Ngủ rất nhiều"
+        },
+        {
+          "en": "It ate ice",
+          "vi": "Ăn băng"
+        },
+        {
+          "en": "It flew in circles",
+          "vi": "Bay vòng vòng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Most of its machines were switched off, and it woke up from time to time.",
+        "vi": "Phần lớn máy móc được tắt đi, thỉnh thoảng nó mới thức dậy."
+      }
+    }
+  ],
+  "related": [
+    "plutos-heart",
+    "what-is-the-kuiper-belt",
+    "how-gravity-assists-work",
+    "the-golden-record-on-voyager"
+  ],
+  "sources": [
+    {
+      "title": "New Horizons, NASA",
+      "url": "https://science.nasa.gov/mission/new-horizons/"
+    },
+    {
+      "title": "New Horizons Enters Mission's Longest Hibernation Period, NASA",
+      "url": "https://science.nasa.gov/blogs/new-horizons/2025/08/22/nasas-new-horizons-enters-missions-longest-hibernation-period/"
+    },
+    {
+      "title": "New Horizons Heliospheric Science, Universe Today",
+      "url": "https://www.universetoday.com/articles/is-a-sea-change-coming-for-new-horizons-heliospheric-science"
+    },
+    {
+      "title": "New Horizons Wakes Up 5.9 Billion Miles From Earth, Gagadget",
+      "url": "https://gagadget.com/en/717855-nasas-new-horizons-wakes-up-59-billion-miles-from-earth-and-gets-straight-to-work/"
+    },
+    {
+      "title": "New Horizons, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New_Horizons"
+    }
+  ]
+}

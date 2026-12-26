@@ -1,0 +1,192 @@
+{
+  "slug": "why-some-rocks-ring",
+  "category": "strange",
+  "color": "forest",
+  "icon": "🪨",
+  "title": {
+    "en": "Why do some rocks ring like bells?",
+    "vi": "Vì sao có những tảng đá kêu như chuông?"
+  },
+  "hook": {
+    "en": "In one park in Pennsylvania, people walk the trail with a hammer in hand.",
+    "vi": "Ở một công viên bang Pennsylvania, người ta đi dạo với chiếc búa trên tay."
+  },
+  "search": {
+    "en": [
+      "ringing rocks",
+      "boulder field",
+      "Pennsylvania",
+      "stone instrument",
+      "lithophone",
+      "diabase",
+      "sound"
+    ],
+    "vi": [
+      "đàn đá",
+      "Tây Nguyên",
+      "nhạc cụ cổ",
+      "đá kêu",
+      "Raglai",
+      "âm thanh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a field of dark boulders beside a wood, with a hammer tapping one of them",
+      "vi": "Hình vẽ một bãi đá tảng sẫm màu bên bìa rừng, có chiếc búa đang gõ vào một tảng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Two boulders lie side by side. One rings, the other just goes thud. What can cause that?",
+      "vi": "Hai tảng đá nằm cạnh nhau. Một tảng kêu vang, tảng kia chỉ kêu cộp. Vì sao có thể như vậy?"
+    },
+    "choices": [
+      {
+        "en": "The quiet one is stuck tight",
+        "vi": "Tảng kêu cộp bị kẹt chặt"
+      },
+      {
+        "en": "The ringing one is hollow",
+        "vi": "Tảng kêu vang thì rỗng ruột"
+      },
+      {
+        "en": "The quiet one is still wet",
+        "vi": "Tảng kêu cộp còn đang ướt"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Something that rings has to be free to shake, like a bell on a rope. This is one reason, but not the whole story.",
+      "vi": "Vật muốn kêu vang thì phải rung được tự do, như quả chuông treo trên dây. Đây là một lý do, nhưng chưa phải tất cả."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Tap a rock with a hammer. Tock! But in a few places, some rocks go DING, like a bell.\n\nOne such place is a park in Pennsylvania, a field full of dark boulders. Some ring high, some ring low. Others only go thud.\n\nWhy? To ring, a rock must be able to shake. One that is stuck tight cannot. But nobody knows the whole answer yet.\n\nIn Vietnam, people long ago made music with stones.\n\nChips can fly into your eyes, so tap only with a grown-up and safety glasses.",
+      "explorer": "Ringing Rocks Park in Pennsylvania is a wide field of boulders with hardly a tree in it. Hit the right one with a hammer and it sounds like a bell or an anvil.\n\nThe boulders are diabase, a dark, heavy rock that was once melted deep underground. In the Ice Age, water froze in its cracks again and again and broke it into blocks.\n\nNot every block rings. One geologist compares them to church bells: a bell has to be free to move. Boulders wedged between others stay silent. The rock also seems to be under a strain inside, a bit like a tight string. Nobody has explained every ringing stone.\n\nPeople in the highlands of Vietnam used such stones long ago. They chipped long slabs until each gave its own note. This instrument is called the đàn đá. Some sets are thousands of years old.\n\nIf you ever try it, wear eye protection.",
+      "adult": "Most rocks answer a hammer with a dull knock, because cracks, pores and soft minerals swallow the vibration. To ring, a stone has to be dense and sound, and it must be able to vibrate.\n\nThe best-known ringing rocks lie in southeastern Pennsylvania. The boulders there are diabase, formed when magma pushed into older layers about 200 million years ago. During the Ice Age, frost split the exposed rock into blocks, and the fine material between them was washed out. What remained is an open pile in which many blocks touch their neighbors at only a few points.\n\nYet blocks that look alike behave differently. By one estimate, fewer than a third are “live”. In the 1960s a professor at Rutgers University sawed live and dead boulders into slices. The dead ones did not change. The live ones expanded slightly within a day, as if a pressure inside had been released. That suggests an inner strain, but it was a single, informal experiment. Geologist Brett McLaurin names several causes that work together: density, weathering, inner stress and the way a boulder is supported.\n\nA stone with a clear voice is a gift for musicians. In 1949, road workers near the village of Ndut Lieng Krak in Vietnam's Central Highlands found eleven worked slabs, up to a meter long. More sets have been found since. The đàn đá is played again today, and the old set from Bình Đa is protected as a national treasure.",
+      "deep_dive": "What does it take for a solid body to sing? It needs stiffness, so that it springs back, and low damping, so that the motion is not turned into heat at once. Steel has both. Many rocks are stiff enough, but their grains are separated by microscopic cracks that rub and eat up the energy. A fresh, fine-grained igneous rock comes closer to a metal in this respect.\n\nThe first explanation for the Pennsylvania boulders was their iron. Tests do show 9 to 12 percent iron oxide, but ordinary basalts have as much and do not ring. In 1965 the geologist Richard Faas struck some boulders in his laboratory and recorded several tones too low for human ears. What we hear, he concluded, arises when such tones combine.\n\nThe stress idea has two versions. In one, the outside of the boulder weathers, swells and puts the rock under tension. In the other, the strain dates from the time when the magma cooled deep underground and was locked in. The sawing experiment from the 1960s fits the second better, because the slices grew. If the rock had been stretched, they should have shrunk. But the work was never followed by a larger study, so the question is open.\n\nSimilar places are known in Montana, Britain and elsewhere, and not all are diabase. That speaks for a general recipe instead of one special mineral.\n\nVietnam's đàn đá show that people understood the practical side very early. The makers chose hard, fine-grained volcanic rock or schist and tuned the slabs by chipping. A longer, thicker slab gives a deeper note. Workshops with raw blocks and flakes have been found on a mountain in Khánh Sơn, in the land of the Raglai people. How old is it? Estimates for the Khánh Sơn set run from 2,000 to 5,000 years. Slabs dug up at Bình Đa, near Biên Hòa, are put at 3,500 to 4,000 years."
+    },
+    "vi": {
+      "kids": "Gõ búa vào một tảng đá. Cộp! Nhưng ở vài nơi trên Trái Đất, có những tảng đá kêu “boong”, y như chuông.\n\nMột nơi như vậy là công viên ở bang Pennsylvania, nước Mỹ. Đó là cả một bãi đầy đá tảng sẫm màu. Có tảng kêu cao, có tảng kêu trầm. Có tảng chỉ kêu cộp.\n\nVì sao? Vật nào rung được thì mới kêu vang. Tảng đá bị kẹt chặt thì không rung được. Nhưng các nhà khoa học vẫn chưa biết hết câu trả lời.\n\nỞ Việt Nam, từ rất lâu, người xưa đã làm nhạc bằng những thanh đá biết hát.\n\nVụn đá có thể bắn vào mắt, nên bạn chỉ gõ khi có người lớn và có kính bảo hộ.",
+      "explorer": "Công viên Ringing Rocks ở bang Pennsylvania là một bãi đá tảng rộng, hầu như không có cây. Gõ búa trúng tảng “đúng”, bạn sẽ nghe tiếng như chuông hay tiếng đe của thợ rèn.\n\nĐó là đá diabaz, loại đá sẫm màu, nặng, từng là đá nóng chảy sâu dưới đất. Vào kỷ băng hà, nước đóng băng trong khe nứt hết lần này đến lần khác và làm đá vỡ thành từng khối.\n\nKhông phải khối nào cũng kêu. Một nhà địa chất so sánh chúng với chuông nhà thờ: chuông phải được tự do chuyển động. Tảng nào bị chèn giữa các tảng khác thì im lặng. Đá dường như còn bị căng ở bên trong, hơi giống sợi dây đàn. Chưa ai giải thích được mọi tảng đá kêu.\n\nNgười xưa ở vùng cao Việt Nam đã dùng loại đá như thế. Họ ghè những thanh đá dài cho đến khi mỗi thanh có một nốt riêng. Nhạc cụ ấy chính là đàn đá. Có bộ đã hàng nghìn năm tuổi.\n\nNếu có dịp gõ thử, bạn nhớ đeo kính bảo hộ.",
+      "adult": "Phần lớn đá đáp lại nhát búa bằng tiếng cộp khô khốc, vì các vết nứt, lỗ rỗng và khoáng vật mềm nuốt mất rung động. Muốn ngân vang, tảng đá phải đặc, lành lặn và phải rung được.\n\nNhững tảng đá kêu nổi tiếng nhất nằm ở đông nam bang Pennsylvania, nước Mỹ. Đó là đá diabaz, hình thành khi magma chen vào các lớp đá cổ hơn khoảng 200 triệu năm trước. Trong kỷ băng hà, băng giá tách phần đá lộ ra thành từng khối, còn đất vụn ở giữa bị rửa trôi. Còn lại là một đống đá thoáng, trong đó nhiều khối chỉ chạm nhau ở vài điểm.\n\nThế nhưng những khối trông giống nhau lại cư xử khác nhau. Theo một ước tính, chưa tới một phần ba là đá “sống”. Vào thập niên 1960, một giáo sư ở Đại học Rutgers cưa đá “sống” và đá “chết” thành lát mỏng. Đá chết không thay đổi. Đá sống nở ra một chút trong vòng một ngày, như thể áp lực bên trong vừa được giải phóng. Điều đó gợi ý rằng trong đá có sức căng, nhưng đây chỉ là một thí nghiệm đơn lẻ, không chính thức. Nhà địa chất Brett McLaurin nói rằng không có một nguyên nhân duy nhất. Ông kể ra độ đặc, sự phong hóa, ứng suất bên trong và cách tảng đá được đỡ.\n\nHòn đá có giọng trong trẻo là món quà cho người chơi nhạc. Năm 1949, phu làm đường ở gần làng Ndut Liêng Krak, Tây Nguyên, tìm thấy mười một thanh đá có dấu ghè đẽo, thanh dài nhất hơn một mét. Từ đó, nhiều bộ khác được phát hiện. Ngày nay tiếng đàn đá lại vang lên, và bộ đàn đá cổ Bình Đa đã được công nhận là bảo vật quốc gia.",
+      "deep_dive": "Một vật rắn cần gì để cất tiếng? Nó cần độ cứng để bật trở lại, và cần ít tắt dần để chuyển động không biến ngay thành nhiệt. Thép có cả hai. Nhiều loại đá đủ cứng, nhưng giữa các hạt khoáng có vô số vết nứt siêu nhỏ cọ vào nhau và nuốt mất năng lượng. Đá magma còn tươi, hạt mịn thì gần với kim loại hơn về mặt này.\n\nLời giải thích đầu tiên cho đá ở Pennsylvania là sắt. Phân tích đúng là cho thấy 9 đến 12 phần trăm oxide sắt, nhưng đá bazan thông thường cũng có chừng ấy mà không kêu. Năm 1965, nhà địa chất Richard Faas gõ vài tảng trong phòng thí nghiệm và ghi được nhiều âm quá trầm đối với tai người. Theo ông, âm thanh ta nghe thấy sinh ra khi những âm ấy kết hợp với nhau.\n\nGiả thuyết về ứng suất có hai phiên bản. Theo phiên bản thứ nhất, mặt ngoài của tảng đá bị phong hóa, phồng lên và kéo căng phần đá bên trong. Theo phiên bản thứ hai, sức ép có từ lúc magma nguội đi sâu dưới đất và bị khóa lại từ đó. Thí nghiệm cưa đá hợp với phiên bản thứ hai hơn, vì các lát đá nở ra. Nếu đá bị kéo căng thì chúng phải co lại. Nhưng sau đó không có nghiên cứu nào lớn hơn, nên câu hỏi vẫn còn bỏ ngỏ.\n\nNhững nơi tương tự còn có ở bang Montana, ở Anh và một số nơi khác, và không phải nơi nào cũng là đá diabaz. Điều đó cho thấy có lẽ cần một “công thức” chung, chứ không phải một khoáng vật đặc biệt.\n\nĐàn đá Việt Nam cho thấy con người đã nắm được phần thực hành từ rất sớm. Người làm đàn chọn đá núi lửa hạt mịn, cứng, hoặc đá phiến, rồi chỉnh âm bằng cách ghè đẽo. Thanh dài và dày hơn thì cho âm trầm hơn. Trên một ngọn núi ở Khánh Sơn, quê hương của người Raglai, người ta đã tìm thấy dấu vết nơi chế tác với những khối đá và mảnh tước. Đàn đá bao nhiêu tuổi? Với bộ Khánh Sơn, các ước tính trải từ 2.000 đến 5.000 năm. Những thanh đá khai quật ở Bình Đa, gần Biên Hòa, được cho là 3.500 đến 4.000 năm tuổi."
+    }
+  },
+  "didYouKnow": {
+    "en": "Vietnam has a very old instrument made of stone slabs, the đàn đá. Eleven slabs were found by road workers in 1949.",
+    "vi": "Việt Nam có đàn đá, một nhạc cụ rất cổ làm từ các thanh đá. Năm 1949, phu làm đường tìm thấy mười một thanh."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "vibrate",
+        "vi": "rung động"
+      },
+      "meaning": {
+        "en": "To shake back and forth very quickly.",
+        "vi": "Lắc qua lắc lại rất nhanh."
+      }
+    },
+    {
+      "term": {
+        "en": "boulder",
+        "vi": "đá tảng"
+      },
+      "meaning": {
+        "en": "A very big, loose rock.",
+        "vi": "Khối đá rất to, nằm rời trên mặt đất."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What must you wear if you hit rocks with a hammer?",
+        "vi": "Khi gõ búa vào đá, bạn phải đeo gì?"
+      },
+      "choices": [
+        {
+          "en": "A warm woolen hat",
+          "vi": "Mũ len ấm"
+        },
+        {
+          "en": "A pair of flippers",
+          "vi": "Đôi chân vịt"
+        },
+        {
+          "en": "Safety glasses",
+          "vi": "Kính bảo hộ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Sharp chips can fly off a stone. A geologist gives this advice to all visitors.",
+        "vi": "Vụn đá sắc có thể bắn ra. Một nhà địa chất khuyên mọi du khách như vậy."
+      }
+    },
+    {
+      "question": {
+        "en": "What is a đàn đá?",
+        "vi": "Đàn đá là gì?"
+      },
+      "choices": [
+        {
+          "en": "A bridge made of boulders",
+          "vi": "Cây cầu làm bằng đá tảng"
+        },
+        {
+          "en": "A musical instrument of stone",
+          "vi": "Nhạc cụ làm bằng đá"
+        },
+        {
+          "en": "A hammer used by miners",
+          "vi": "Chiếc búa của thợ mỏ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Each slab gives its own note. Long thick ones sound low, short thin ones sound high.",
+        "vi": "Mỗi thanh có một nốt riêng. Thanh dài, dày kêu trầm, thanh ngắn, mỏng kêu cao."
+      }
+    }
+  ],
+  "related": [
+    "how-gongs-ring",
+    "why-wine-glasses-ring",
+    "singing-sand-dunes"
+  ],
+  "sources": [
+    {
+      "title": "Pennsylvania Geological Survey: Ringing Rocks, Bucks County",
+      "url": "https://maps.dcnr.pa.gov/publications/Default.aspx?id=937"
+    },
+    {
+      "title": "Tuổi Trẻ: Công bố bảo vật quốc gia Sưu tập đàn đá Bình Đa (2023)",
+      "url": "https://tuoitre.vn/cong-bo-bao-vat-quoc-gia-suu-tap-dan-da-binh-da-20230519123428455.htm"
+    },
+    {
+      "title": "WITF: The science and mystery of Pennsylvania's ringing rocks (2026)",
+      "url": "https://www.witf.org/2026/02/04/the-science-and-mystery-of-pennsylvanias-ringing-rocks/"
+    },
+    {
+      "title": "WHYY: Ringing Rocks Park intrigues visitors",
+      "url": "https://whyy.org/articles/ringing-rocks-park-intrigues-visitors-to-bucks-county-geological-marvel"
+    },
+    {
+      "title": "Nhân Dân: Ơi, đàn đá Khánh Sơn",
+      "url": "https://nhandan.vn/post-759836.html"
+    },
+    {
+      "title": "Wikipedia: Ringing rocks",
+      "url": "https://en.wikipedia.org/wiki/Ringing_rocks"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Đàn đá",
+      "url": "https://vi.wikipedia.org/wiki/Đàn_đá"
+    }
+  ]
+}
