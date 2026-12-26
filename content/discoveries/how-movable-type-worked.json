@@ -1,0 +1,187 @@
+{
+  "slug": "how-movable-type-worked",
+  "category": "history",
+  "color": "ember",
+  "icon": "🔠",
+  "title": {
+    "en": "How Movable Type Worked",
+    "vi": "Chữ rời dùng để in thế nào?"
+  },
+  "hook": {
+    "en": "Four hundred years before Gutenberg, someone in China had a brilliant idea.",
+    "vi": "Bốn trăm năm trước Gutenberg, ở Trung Quốc đã có người nghĩ ra một ý tuyệt hay."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Wooden case with many small boxes full of dark printing letters, all of them mirror images, in an old print shop",
+      "vi": "Khay gỗ có nhiều ô nhỏ đựng những con chữ in sẫm màu, chữ nào cũng bị ngược như soi gương, trong một xưởng in cũ"
+    },
+    "credit": "P. Hughes",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fort_Totten_State_Historic_Site_04.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What did Bi Sheng use to make his printing letters, almost 1,000 years ago?",
+      "vi": "Gần 1.000 năm trước, Tất Thăng làm những con chữ in bằng gì?"
+    },
+    "choices": [
+      {
+        "en": "Clay, baked in a fire",
+        "vi": "Đất sét nung trong lửa"
+      },
+      {
+        "en": "Ice, cut with a knife",
+        "vi": "Nước đá khắc bằng dao"
+      },
+      {
+        "en": "Gold, melted in a pot",
+        "vi": "Vàng nấu chảy trong nồi"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "He cut the signs into soft clay. The fire made them hard, a bit like a cup or a plate.",
+      "vi": "Ông khắc chữ lên đất sét mềm. Lửa làm chúng cứng lại, giống như cái chén, cái đĩa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Do you know letter stamps? Movable type works just like that!\n\nLong ago, printers in China carved a whole page into one wooden board. For the next page they needed a new board. What a lot of work!\n\nThen a man named Bi Sheng had an idea. He made many small stamps out of clay, one for each sign, and baked them hard. He lined them up, put ink on them and pressed paper on top. Afterward he took them apart and used them again for another page!",
+      "explorer": "Bi Sheng lived in the 1000s. He was an ordinary man, and we know almost nothing else about him. But the scholar Shen Kuo wrote down exactly how he worked.\n\nHe spread wax and pine resin over an iron plate. On top he set the clay signs, close together in an iron frame. Then he warmed the plate until the wax grew soft, and pressed the signs flat with a board. When the wax cooled, everything sat firmly in place. To take the page apart, he only had to warm it again.\n\nHe used two plates in turn. While one was printing, the next was being set. That was slow for two or three copies, but very fast for hundreds.\n\nLetters for printing have to be mirror images. Look at the picture! Only on paper do they come out the right way around.",
+      "adult": "If the idea was so good, why didn't it take over China at once? The reason lies in the writing. English gets by with 26 letters. Chinese has thousands of signs, and a printer needs several copies of each, more than twenty for the common ones. Making, sorting and finding them was a huge job. A carved wooden board could simply be stored and used again years later. So for most books, boards remained the better choice.\n\nStill, people kept improving the idea. Around 1300 the official Wang Zhen had more than 30,000 signs cut from wood. He laid them out on two round tables that turned. Every sign had a number. One worker called out the number, and another fetched the sign from the table.\n\nIn Korea craftsmen cast signs in metal. They pressed a wooden model into fine sand and poured molten metal into the hollow. The oldest surviving book known to have been printed with metal type comes from there. It is called Jikji, was made at a temple in 1377, and contains Buddhist teachings. Only its second volume still exists. It is kept in the National Library in Paris.",
+      "deep_dive": "The word \"oldest\" needs care here. A Korean book of rituals is said to have been printed with metal type around 1234, but no copy has survived. In 2022 researchers argued that another Buddhist text, printed in 1239, was also made with metal type. If they are right, it is 138 years older than Jikji. UNESCO's register still names Jikji.\n\nIn Germany, Johannes Gutenberg developed his own way around 1450. Did he know about Asia? Some researchers think that travelers had brought reports to Europe. Others believe that he invented it independently. So far nobody has found a document that settles it.\n\nHis method differed in important ways. He used a mold held in the hand, in which one letter after another could be cast quickly and in the same height. His metal was a mixture of lead, tin and antimony, which stayed in use for some 550 years. And he printed with a press, whereas in East Asia people laid the paper on the type and rubbed it by hand.\n\nThe alphabet helped him, too. With capitals, small letters, punctuation and joined letters his Bible needed about 300 different pieces of type. That is a lot, but nothing compared with thousands of signs.\n\nTypesetters picked letters out of flat cases by hand until machines took over the work in the late 1800s. Today a computer does it in an instant. Yet the principle has stayed: a text is made of small parts that can be put together again and again."
+    },
+    "vi": {
+      "kids": "Bạn có biết bộ con dấu hình chữ cái không? Chữ rời dùng để in cũng giống như vậy!\n\nNgày xưa, thợ in Trung Quốc khắc cả trang sách lên một tấm gỗ. Muốn in trang khác, họ phải khắc tấm gỗ mới. Mệt ơi là mệt!\n\nRồi có một người tên là Tất Thăng nảy ra ý hay. Ông làm thật nhiều con dấu nhỏ bằng đất sét, mỗi chữ một con, rồi nung cho cứng. Ông xếp chúng thành hàng, bôi mực rồi áp giấy lên. In xong, ông tháo ra và dùng lại để in trang khác!",
+      "explorer": "Tất Thăng sống vào thế kỷ 11. Ông là một người dân thường, và ngoài ra ta gần như chẳng biết gì về ông. Nhưng học giả Thẩm Quát đã ghi lại rất kỹ cách ông làm việc.\n\nÔng phết sáp và nhựa thông lên một tấm sắt. Trên đó, ông xếp các con chữ đất nung sát vào nhau trong một khung sắt. Rồi ông hơ nóng tấm sắt cho sáp mềm ra, lấy tấm ván ép cho mặt chữ thật phẳng. Khi sáp nguội, mọi con chữ nằm yên một chỗ. Muốn tháo trang chữ ra, ông chỉ cần hơ nóng lần nữa.\n\nÔng dùng hai tấm sắt thay phiên nhau. Tấm này đang in thì tấm kia được xếp chữ. Nếu chỉ in hai, ba bản thì cách này chậm, nhưng in hàng trăm bản thì rất nhanh.\n\nChữ để in phải ngược như soi trong gương. Hãy nhìn bức ảnh mà xem! Chỉ khi in lên giấy, chữ mới hiện ra đúng chiều.",
+      "adult": "Ý tưởng hay như thế, sao nó không phổ biến khắp Trung Quốc ngay? Lý do nằm ở chữ viết. Tiếng Anh chỉ cần 26 chữ cái. Còn chữ Hán có hàng nghìn chữ, mà mỗi chữ thợ in lại cần vài con giống nhau, chữ hay gặp thì cần hơn hai mươi con. Làm ra, sắp xếp rồi tìm lại chúng là cả một khối công việc khổng lồ. Trong khi đó, tấm ván khắc chỉ việc cất đi, nhiều năm sau lấy ra in tiếp. Vì vậy với phần lớn sách, ván khắc vẫn tiện hơn.\n\nDù vậy, người ta vẫn tiếp tục cải tiến. Khoảng năm 1300, một viên quan tên Vương Trinh cho khắc hơn 30.000 con chữ bằng gỗ. Ông bày chúng trên hai chiếc bàn tròn xoay được. Mỗi chữ mang một con số. Một người đọc số, người kia lấy con chữ từ trên bàn.\n\nỞ Triều Tiên, thợ thủ công đúc chữ bằng kim loại. Họ ấn mẫu chữ bằng gỗ vào cát mịn rồi rót kim loại nóng chảy vào chỗ lõm. Cuốn sách cổ nhất còn lại được biết là in bằng chữ kim loại ra đời ở đó. Nó tên là Jikji, được in tại một ngôi chùa vào năm 1377 và ghi lời dạy của đạo Phật. Ngày nay chỉ còn tập hai, được giữ ở Thư viện Quốc gia tại Paris.",
+      "deep_dive": "Chữ \"cổ nhất\" ở đây phải dùng cẩn thận. Tương truyền có một bộ sách nghi lễ của Triều Tiên được in bằng chữ kim loại vào khoảng năm 1234, nhưng không còn bản nào. Năm 2022, một nhóm nghiên cứu cho rằng một văn bản Phật giáo khác, in năm 1239, cũng dùng chữ kim loại. Nếu đúng, nó cổ hơn Jikji 138 năm. Còn danh sách của UNESCO vẫn ghi tên Jikji.\n\nỞ Đức, Johannes Gutenberg phát triển cách làm riêng vào khoảng năm 1450. Ông có biết chuyện ở châu Á không? Một số nhà nghiên cứu nghĩ rằng những người đi xa đã mang tin về châu Âu. Số khác tin rằng ông tự nghĩ ra. Đến nay chưa ai tìm thấy tài liệu nào giải đáp được.\n\nPhương pháp của ông có những điểm khác quan trọng. Ông dùng một chiếc khuôn cầm tay, nhờ đó đúc được hết con chữ này đến con chữ khác thật nhanh và cao bằng nhau. Kim loại của ông là hỗn hợp chì, thiếc và antimon, về sau được dùng suốt khoảng 550 năm. Và ông in bằng máy ép, còn ở Đông Á người ta đặt giấy lên mặt chữ rồi dùng tay chà.\n\nBảng chữ cái cũng giúp ông nhiều. Kể cả chữ hoa, chữ thường, dấu câu và những chữ ghép liền, cuốn Kinh Thánh của ông cần khoảng 300 loại con chữ. Như vậy là nhiều, nhưng chẳng thấm vào đâu so với hàng nghìn chữ Hán.\n\nThợ xếp chữ nhặt từng con chữ từ những khay phẳng bằng tay, cho đến khi máy móc làm thay vào cuối thế kỷ 19. Ngày nay máy tính làm việc đó trong chớp mắt. Nhưng nguyên tắc vẫn như cũ: một văn bản được tạo nên từ những phần nhỏ có thể ghép lại hết lần này đến lần khác."
+    }
+  },
+  "didYouKnow": {
+    "en": "Why do we say \"upper case\" and \"lower case\"? English printers kept capital letters in the upper case and small ones in the lower case.",
+    "vi": "Trong tiếng Anh, chữ hoa gọi là \"upper case\", nghĩa là \"khay trên\". Thợ in ngày xưa để chữ hoa ở khay trên, chữ thường ở khay dưới."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "type",
+        "vi": "con chữ"
+      },
+      "meaning": {
+        "en": "A small block with one letter or sign on it, used for printing.",
+        "vi": "Khối nhỏ mang một chữ, dùng để in."
+      }
+    },
+    {
+      "term": {
+        "en": "clay",
+        "vi": "đất sét"
+      },
+      "meaning": {
+        "en": "Soft earth that turns hard when it is baked.",
+        "vi": "Loại đất mềm dẻo, nung lên thì cứng."
+      }
+    },
+    {
+      "term": {
+        "en": "mirror image",
+        "vi": "hình ngược"
+      },
+      "meaning": {
+        "en": "A picture that looks the way things look in a mirror.",
+        "vi": "Hình bị đảo ngược như khi soi gương."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What could Bi Sheng do after printing a page?",
+        "vi": "In xong một trang, Tất Thăng có thể làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Eat the clay signs",
+          "vi": "Ăn những con chữ đất sét"
+        },
+        {
+          "en": "Use the signs again",
+          "vi": "Dùng lại các con chữ"
+        },
+        {
+          "en": "Plant them in a garden",
+          "vi": "Trồng chúng trong vườn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He took the page apart and set the same signs in a new order.",
+        "vi": "Ông tháo trang chữ ra rồi xếp chính các con chữ ấy theo thứ tự mới."
+      }
+    },
+    {
+      "question": {
+        "en": "What did printers in China carve before that?",
+        "vi": "Trước đó, thợ in Trung Quốc khắc chữ lên đâu?"
+      },
+      "choices": [
+        {
+          "en": "A big round stone",
+          "vi": "Một hòn đá tròn to"
+        },
+        {
+          "en": "A very thin leaf",
+          "vi": "Một chiếc lá thật mỏng"
+        },
+        {
+          "en": "A wooden board",
+          "vi": "Một tấm gỗ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They carved a whole page into one board. Every new page needed a new board.",
+        "vi": "Họ khắc cả trang lên một tấm gỗ. Mỗi trang mới lại cần một tấm mới."
+      }
+    }
+  ],
+  "related": [
+    "how-printing-changed-the-world",
+    "how-paper-was-invented",
+    "how-writing-began",
+    "how-gunpowder-was-invented"
+  ],
+  "sources": [
+    {
+      "title": "Library of Congress blog: From Jikji to Gutenberg (2023)",
+      "url": "https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/"
+    },
+    {
+      "title": "University of Utah, Marriott Library: Specimen Pages of Korean Movable Types",
+      "url": "https://blog.lib.utah.edu/book-of-the-week-specimen-pages-of-korean-movable-types/"
+    },
+    {
+      "title": "Florida State University Libraries: Early Asian Movable Type",
+      "url": "https://guides.lib.fsu.edu/hott/printing/earlyasian"
+    },
+    {
+      "title": "History.com: Printing press",
+      "url": "https://www.history.com/articles/printing-press"
+    },
+    {
+      "title": "Wikipedia: Bi Sheng",
+      "url": "https://en.wikipedia.org/wiki/Bi_Sheng"
+    },
+    {
+      "title": "Wikipedia: History of printing in East Asia",
+      "url": "https://en.wikipedia.org/wiki/History_of_printing_in_East_Asia"
+    },
+    {
+      "title": "Wikipedia: Movable type",
+      "url": "https://en.wikipedia.org/wiki/Movable_type"
+    }
+  ]
+}

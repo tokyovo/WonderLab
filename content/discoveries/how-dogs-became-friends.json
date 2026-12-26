@@ -1,0 +1,178 @@
+{
+  "slug": "how-dogs-became-friends",
+  "category": "history",
+  "color": "forest",
+  "icon": "🐕",
+  "title": {
+    "en": "How dogs became our friends",
+    "vi": "Vì sao chó thành bạn của người?"
+  },
+  "hook": {
+    "en": "Dogs lived with people before farms, before sheep, before any village.",
+    "vi": "Chó đã sống cùng người trước khi có ruộng, có cừu, có làng mạc."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A gray wolf with a dark coat looks over a snowbank in Yellowstone National Park.",
+      "vi": "Một con sói xám có bộ lông sẫm nhìn qua ụ tuyết ở Vườn quốc gia Yellowstone."
+    },
+    "credit": "NPS/Jim Peaco",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolf_(ceaf48b2-2bbd-465e-8371-c9d722b2c7a4).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Which animal was the first to live with people?",
+      "vi": "Con vật nào sống cùng con người đầu tiên?"
+    },
+    "choices": [
+      {
+        "en": "The horse",
+        "vi": "Con ngựa"
+      },
+      {
+        "en": "The dog",
+        "vi": "Con chó"
+      },
+      {
+        "en": "The cat",
+        "vi": "Con mèo"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Dogs came first, during the Ice Age. Sheep, goats and all other farm animals came thousands of years later.",
+      "vi": "Chó đến trước tiên, ngay từ kỷ băng hà. Cừu, dê và mọi vật nuôi khác đến sau đó hàng nghìn năm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Every dog, big or tiny, comes from wolves that lived long, long ago. Those wolves are gone now.\n\nSome wolves lived near people. Maybe they ate scraps from the hunt. Slowly, over many, many years, their pups' pups became dogs.\n\nAbout 14,000 years ago in Germany, a puppy got very sick. People cared for it for weeks. Later it was buried next to two people.\n\nSo people have loved dogs for a very long time!",
+      "explorer": "Dogs are the oldest animal friends we have. They joined us when everyone still lived by hunting and gathering. Farming came thousands of years later.\n\nWhere did it start? Scientists do not know yet. Early dogs looked so much like wolves that bones alone can fool experts. That is why DNA matters. In 2026, researchers reported dog DNA from bones found in Türkiye that are about 15,800 years old. Dogs from a cave in England lived about 14,300 years ago. So dogs had already spread far.\n\nHow did wolves become dogs? One idea is that calmer wolves stayed near camps to eat leftovers. Another is that hunters in icy winters had more lean meat than they could eat, and shared it. Both could be partly true.\n\nAt the site in Türkiye, dogs seem to have eaten fish, just as the people there did.",
+      "adult": "Most other animals were tamed by farmers. The dog was not. It joined people who were still moving with the herds, and that makes its story hard to trace.\n\nFor years, the oldest secure dog DNA was about 10,900 years old. In March 2026, studies in Nature pushed that back by some 5,000 years. The oldest animals came from Pınarbaşı in Türkiye, about 15,800 years old. Others lived in Gough's Cave in England about 14,300 years ago and in Switzerland about 14,200 years ago. These early dogs were closely related, although the people who kept them belonged to different cultures. The team thinks that groups may have exchanged dogs.\n\nWhy keep a hungry animal in hard times? One possibility is that dogs were good alarms. They may also have helped in the hunt. The bones do not tell us.\n\nThey do show affection, or at least care. At Bonn-Oberkassel in Germany, a young dog was buried with a man and a woman around 14,000 years ago. Its teeth show that it had been seriously ill as a puppy. It would hardly have survived unless somebody gave it water, food and warmth.\n\nToday's gray wolves are the closest living relatives of dogs. But they are cousins rather than parents: the wolves that became dogs have died out.",
+      "deep_dive": "The first dogs are hidden by a simple problem. Behavior changes before bones do. A wolf that stops fearing people leaves the same skeleton as one that does not. For decades, experts argued over skulls 30,000 years old or more from Belgium and Siberia. They had some dog-like features, yet DNA did not clearly make them dogs. They may have been unusual wolves, or early attempts that led nowhere.\n\nDNA gives a firmer test, and also a limit. The 2026 study compared old bones with more than 1,000 modern and ancient dogs and wolves. By at least 14,300 years ago, a fairly uniform dog population lived from Britain to Anatolia. Their genes were closer to those of present-day European and Middle Eastern dogs than to Arctic breeds such as huskies. So the main branches of dogs had already split. The beginning must lie further back, but estimates in earlier studies ran from 15,000 to 135,000 years ago. The authors say plainly that the time and place remain unknown.\n\nGenes from ancient wolves add another clue. All dogs studied so far are closer to ancient wolves from Asia than to those from Europe. Some dogs from the Middle East, Africa and southern Europe also carry ancestry from a second, western source. That could mean two separate beginnings that later mixed. It could also mean one beginning, followed by mating with local wolves.\n\nWhat did the friendship look like? Chemical traces in the bones from Pınarbaşı suggest that the dogs' diet included fish, which people there probably caught with nets. Very young dogs were buried near human graves. In Gough's Cave, dog and human bones were treated in similar ways after death.\n\nThese signs show closeness. They do not tell us how it felt. The honest answer to \"who chose whom?\" is that we may never know, and that both sides probably gained."
+    },
+    "vi": {
+      "kids": "Con chó nào, dù to hay bé xíu, cũng có tổ tiên là những con sói sống từ rất, rất xa xưa. Loài sói ấy nay không còn nữa.\n\nMột số con sói sống gần con người. Có lẽ chúng ăn thức ăn thừa sau mỗi cuộc săn. Dần dần, qua rất nhiều năm, con cháu của chúng trở thành chó.\n\nKhoảng 14.000 năm trước ở nước Đức, có một chú chó con bị ốm nặng. Con người chăm sóc chú suốt nhiều tuần. Về sau, chú được chôn bên cạnh hai người.\n\nVậy là con người đã yêu chó từ rất lâu rồi!",
+      "explorer": "Chó là người bạn động vật lâu đời nhất của chúng ta. Chúng đến với con người khi mọi người còn sống bằng săn bắt và hái lượm. Trồng trọt mãi hàng nghìn năm sau mới có.\n\nChuyện bắt đầu từ đâu? Các nhà khoa học chưa biết. Chó thời đầu giống sói đến mức chỉ nhìn xương thì chuyên gia cũng có thể nhầm. Vì vậy ADN rất quan trọng. Năm 2026, các nhà nghiên cứu công bố ADN chó lấy từ những mẩu xương ở Thổ Nhĩ Kỳ có tuổi khoảng 15.800 năm. Một con chó trong hang động ở nước Anh sống cách đây khoảng 14.300 năm. Nghĩa là khi ấy chó đã lan đi rất xa.\n\nSói thành chó bằng cách nào? Có ý kiến cho rằng những con sói bớt hung dữ ở lại gần trại để ăn đồ thừa. Có ý kiến khác cho rằng vào mùa đông băng giá, thợ săn có nhiều thịt nạc hơn mức họ ăn được nên chia bớt cho sói. Cả hai có thể đều đúng một phần.\n\nỞ di chỉ tại Thổ Nhĩ Kỳ, chó dường như cũng ăn cá, giống như những người sống ở đó.",
+      "adult": "Hầu hết những con vật khác được nông dân thuần hóa. Chó thì không. Chúng đến với những con người còn đang đi theo các đàn thú, vì vậy câu chuyện của chúng rất khó lần theo.\n\nNhiều năm liền, ADN chó chắc chắn và cổ nhất chỉ khoảng 10.900 năm tuổi. Tháng 3 năm 2026, các nghiên cứu trên tạp chí Nature đẩy mốc ấy lùi thêm khoảng 5.000 năm. Những con cổ nhất ở Pınarbaşı, Thổ Nhĩ Kỳ, khoảng 15.800 năm tuổi. Những con khác sống ở hang Gough, nước Anh, khoảng 14.300 năm trước, và ở Thụy Sĩ, khoảng 14.200 năm trước. Những con chó này có họ hàng gần với nhau, dù chủ của chúng thuộc các nền văn hóa khác nhau. Nhóm nghiên cứu cho rằng các nhóm người có thể đã trao đổi chó.\n\nVì sao lại nuôi một con vật háu ăn trong thời buổi khó khăn? Có thể vì chó báo động rất tốt. Có thể chúng còn giúp săn mồi. Xương không cho ta biết điều đó.\n\nNhưng xương cho thấy tình thương, hay ít ra là sự chăm sóc. Ở Bonn-Oberkassel, nước Đức, một con chó non được chôn cùng một người đàn ông và một người phụ nữ cách đây khoảng 14.000 năm. Răng của nó cho thấy lúc nhỏ nó từng bị bệnh nặng. Nó khó mà sống nổi nếu không có ai cho nước, cho ăn và giữ ấm.\n\nSói xám ngày nay là họ hàng gần nhất còn sống của chó. Nhưng chúng là anh em họ chứ không phải cha mẹ: những con sói đã trở thành chó nay đã tuyệt chủng.",
+      "deep_dive": "Những con chó đầu tiên bị che khuất bởi một vấn đề đơn giản. Tập tính thay đổi trước, xương thay đổi sau. Một con sói không còn sợ người để lại bộ xương y như con sói vẫn sợ. Suốt nhiều thập kỷ, các chuyên gia tranh cãi về những chiếc sọ hơn 30.000 năm tuổi ở Bỉ và Siberia. Chúng có vài nét giống chó, nhưng ADN không cho thấy rõ chúng là chó. Có thể đó là những con sói khác thường, hoặc là những bước khởi đầu không đi đến đâu.\n\nADN là phép thử chắc chắn hơn, nhưng cũng có giới hạn. Nghiên cứu năm 2026 so sánh xương cổ với hơn 1.000 con chó và sói, cả cổ lẫn hiện đại. Muộn nhất là 14.300 năm trước, một quần thể chó khá đồng nhất đã sống từ nước Anh đến Anatolia. Gen của chúng gần với chó châu Âu và Trung Đông ngày nay hơn là với các giống chó Bắc Cực như husky. Vậy các nhánh chính của loài chó khi đó đã tách nhau. Điểm khởi đầu phải nằm xa hơn nữa, nhưng ước tính của các nghiên cứu trước trải từ 15.000 đến 135.000 năm. Các tác giả nói thẳng rằng thời gian và địa điểm vẫn chưa biết.\n\nGen của sói cổ cho thêm một manh mối. Mọi con chó được nghiên cứu đến nay đều gần với sói cổ châu Á hơn sói cổ châu Âu. Một số chó ở Trung Đông, châu Phi và Nam Âu còn mang thêm nguồn gen thứ hai ở phía tây. Có thể đã có hai lần khởi đầu riêng rồi trộn lẫn. Cũng có thể chỉ có một lần, sau đó chó giao phối với sói địa phương.\n\nTình bạn ấy trông ra sao? Dấu vết hóa học trong xương ở Pınarbaşı gợi ý rằng thức ăn của chó có cả cá, loài cá mà người ở đó có lẽ đánh bằng lưới. Những con chó rất nhỏ được chôn gần mộ người. Ở hang Gough, xương chó và xương người được xử lý theo cách giống nhau sau khi chết.\n\nNhững dấu hiệu ấy cho thấy sự gần gũi. Chúng không kể được cảm xúc. Câu trả lời thành thật cho câu hỏi \"ai đã chọn ai?\" là có lẽ ta sẽ không bao giờ biết, và có lẽ cả hai bên đều được lợi."
+    }
+  },
+  "didYouKnow": {
+    "en": "When dogs and people spend good time together, both can release oxytocin, a body signal that helps living things feel close.",
+    "vi": "Khi chó và người vui vẻ bên nhau, cơ thể cả hai có thể tiết ra oxytocin, một chất giúp tạo cảm giác gắn bó."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "domestication",
+        "vi": "thuần hóa"
+      },
+      "meaning": {
+        "en": "Slowly changing a wild living thing over many generations of living with people.",
+        "vi": "Quá trình một loài hoang dã thay đổi dần qua nhiều thế hệ sống cùng con người."
+      }
+    },
+    {
+      "term": {
+        "en": "scraps",
+        "vi": "thức ăn thừa"
+      },
+      "meaning": {
+        "en": "Bits of food that are left over.",
+        "vi": "Những mẩu thức ăn còn lại sau bữa ăn."
+      }
+    },
+    {
+      "term": {
+        "en": "Ice Age",
+        "vi": "kỷ băng hà"
+      },
+      "meaning": {
+        "en": "A long cold time when ice covered much of the north.",
+        "vi": "Thời kỳ lạnh kéo dài, băng phủ nhiều vùng phía bắc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What animals do all dogs come from?",
+        "vi": "Tổ tiên của mọi loài chó là con gì?"
+      },
+      "choices": [
+        {
+          "en": "Wolves from long ago",
+          "vi": "Sói thời xa xưa"
+        },
+        {
+          "en": "Foxes from the desert",
+          "vi": "Cáo ở vùng sa mạc"
+        },
+        {
+          "en": "Small bears from caves",
+          "vi": "Gấu nhỏ trong hang động"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Those old wolves have died out. Today's wolves are cousins of dogs.",
+        "vi": "Loài sói cổ ấy đã tuyệt chủng. Sói ngày nay là anh em họ của chó."
+      }
+    },
+    {
+      "question": {
+        "en": "What did people do when the puppy in Germany was sick?",
+        "vi": "Khi chú chó con ở Đức bị ốm, con người đã làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They left it in the snow",
+          "vi": "Bỏ chú lại trong tuyết"
+        },
+        {
+          "en": "They gave it to the wolves",
+          "vi": "Trả chú về cho bầy sói"
+        },
+        {
+          "en": "They cared for it",
+          "vi": "Chăm sóc chú"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Without help, it would hardly have lived.",
+        "vi": "Nếu không được giúp, chú khó mà sống nổi."
+      }
+    }
+  ],
+  "related": [
+    "how-woolly-mammoths-lived",
+    "how-farming-began",
+    "why-do-cats-purr"
+  ],
+  "sources": [
+    {
+      "title": "Nature 2026: Dogs were widely distributed across western Eurasia (PDF)",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/239626/1/s41586-026-10170-x.pdf"
+    },
+    {
+      "title": "LMU Munich: Oldest dog DNA in the world",
+      "url": "https://www.lmu.de/en/newsroom/news-overview/news/oldest-dog-dna-in-world-discovered-domestication-potentially-earlier-than-thought-096b03fe.html"
+    },
+    {
+      "title": "Wikipedia: Domestication of the dog",
+      "url": "https://en.wikipedia.org/wiki/Domestication_of_the_dog"
+    },
+    {
+      "title": "Wikipedia: Bonn-Oberkassel dog",
+      "url": "https://en.wikipedia.org/wiki/Bonn%E2%80%93Oberkassel_dog"
+    },
+    {
+      "title": "Wikipedia: Human-canine bond",
+      "url": "https://en.wikipedia.org/wiki/Human%E2%80%93canine_bond"
+    }
+  ]
+}

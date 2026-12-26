@@ -1,0 +1,184 @@
+{
+  "slug": "how-roman-roads-lasted",
+  "category": "history",
+  "color": "earth",
+  "icon": "🛤️",
+  "title": {
+    "en": "The Roads That Would Not Vanish",
+    "vi": "Những con đường không chịu biến mất"
+  },
+  "hook": {
+    "en": "Some cars today still follow routes that Roman soldiers marched along.",
+    "vi": "Ngày nay, có những chiếc xe hơi vẫn chạy theo lối mà lính La Mã từng hành quân."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a Roman road cut open. Big stones lie at the bottom and gravel on top. Ditches run along both sides.",
+      "vi": "Tranh vẽ một con đường La Mã bị cắt ngang. Dưới cùng là đá to, bên trên là sỏi. Hai bên đường có rãnh nước."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What was on top of many Roman roads in Britain?",
+      "vi": "Mặt trên của nhiều con đường La Mã ở Anh được phủ bằng gì?"
+    },
+    "choices": [
+      {
+        "en": "Small stones and gravel",
+        "vi": "Đá nhỏ và sỏi"
+      },
+      {
+        "en": "Smooth white marble",
+        "vi": "Đá cẩm thạch trắng nhẵn"
+      },
+      {
+        "en": "Thick wooden planks",
+        "vi": "Những tấm ván gỗ dày"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The big flat stones in photos are real, but they were not everywhere. Many roads had a hard top of packed gravel.",
+      "vi": "Những phiến đá phẳng to trong ảnh là có thật, nhưng không phải ở đâu cũng có. Nhiều con đường chỉ có mặt sỏi nén chặt."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Roman army needed good roads. Soldiers and messengers had to travel fast, even in the rain.\n\nRain turns a dirt path into mud. So the builders made the middle of the road higher than its sides, like the back of a turtle. Rain ran off into ditches.\n\nUnder the road they packed big stones. On top they often pressed small stones and gravel. In a few places, you can still walk on Roman stones. In other places, a new road lies on top of the old one.",
+      "explorer": "When the Romans came to stay in Britain in AD 43, they needed to move soldiers, food and messages. In about a hundred years, 16,000 kilometers of roads were built there.\n\nFirst, workers dug two ditches. They piled the earth between them into a long, low bank. Next came a layer of big stones, then finer gravel, pressed down hard. The surface curved a little, so water ran off to the sides. On boggy land they laid the road on a mat of branches, so it could almost float.\n\nPeople say Roman roads were perfectly straight. They were straight in pieces. Each piece ran for a few miles, and then the road could turn to avoid a cliff or a steep hill.\n\nTall stones stood beside many roads to count the miles. One Roman mile was a thousand double steps, or about 1,480 meters.",
+      "adult": "Books often show a Roman road as a neat cake with the same four layers everywhere. Archaeologists find something messier. Builders used what lay nearby, so one stretch might have a solid stone base and the next only gravel. Even the famous Appian Way, begun in 312 BC, had a gravel surface at first. The great paving blocks came later.\n\nWhat good roads shared was a fight against water. A raised, slightly curved surface shed the rain, and ditches carried it off. That slowed the damage but did not stop it. Close to Hadrian's Wall, a Roman writing tablet records that a delivery of hides was late because the roads were in poor shape.\n\nSo the secret was not magic stone. It was repair, again and again. At one place in southern Spain, researchers put the soil under a microscope and found six road surfaces, one above another.\n\nThe route could outlive the road itself. Later people went on using the same lines between towns, and in time they put new roads over the old. In England, some Roman routes are now modern roads, while others are quiet footpaths. Their well-known names, such as Watling Street, were given long after the Romans had left.",
+      "deep_dive": "How long was the whole network? In 2025, a team led from Aarhus and Barcelona published the most detailed map so far. It shows 299,171 kilometers of road around the year 150, over 100,000 more than an earlier dataset. Part of the gain comes from better coverage of places such as North Africa and Spain. Part comes from geometry: roads in the mountains are now drawn with their bends instead of as straight lines.\n\nThe map is also honest about its gaps. For only 2.7 percent of that length is the exact position known with certainty. Almost 90 percent is known roughly, for instance because milestones prove that a road passed nearby. The remaining 7.4 percent is a reasoned guess. And because the map shows a single period, it cannot tell us how the network grew or shrank.\n\nDid the roads shape the world we live in? A team of economists laid maps of Roman roads over satellite images of lights at night. In Europe, areas that had many Roman roads tend to have more roads, more people and brighter nights today. That alone proves little, because the Romans may have built their roads where life was already good.\n\nOne twist helps. Between the fourth and sixth centuries, people in North Africa and the Middle East largely gave up carts and moved goods by camel. The paved roads were used less and less, fell apart, and did not get new roads built on top. There, the link between Roman roads and wealth today is missing. The researchers take this as a sign that what lasts is not the stone, but the habit of using a route and caring for it. Other things also differed between the regions, so the debate goes on."
+    },
+    "vi": {
+      "kids": "Quân đội La Mã cần đường tốt. Lính và người đưa tin phải đi thật nhanh, kể cả khi trời mưa.\n\nMưa xuống là đường đất hóa thành bùn. Vì thế, thợ làm đường đắp giữa đường cao hơn hai bên, giống như cái mai rùa. Nước mưa chảy xuống mương ở hai bên.\n\nBên dưới, họ xếp đá to thật chặt. Bên trên, họ thường rải đá nhỏ và sỏi rồi nén cứng. Ở một vài nơi, bạn vẫn có thể bước đi trên những viên đá La Mã. Ở những nơi khác, con đường mới nằm ngay trên con đường cũ.",
+      "explorer": "Khi sang chiếm nước Anh vào năm 43, người La Mã cần đưa lính, lương thực và thư từ đi khắp nơi. Chỉ trong khoảng một trăm năm, 16.000 kilômét đường đã được làm ở đó.\n\nĐầu tiên, thợ đào hai con mương. Đất đào lên được đắp vào giữa thành một dải đất thấp và dài. Tiếp theo là một lớp đá to, rồi đến lớp sỏi mịn hơn, nén thật cứng. Mặt đường hơi cong nên nước chảy sang hai bên. Ở vùng lầy, họ trải đường trên một lớp cành cây, để con đường gần như nổi trên bùn.\n\nNgười ta hay nói đường La Mã thẳng tắp. Thật ra nó chỉ thẳng theo từng đoạn. Mỗi đoạn dài vài kilômét, rồi con đường có thể đổi hướng để tránh vách đá hay sườn dốc.\n\nBên nhiều con đường có những cột đá để đếm dặm. Một dặm La Mã là một nghìn bước đôi, khoảng 1.480 mét.",
+      "adult": "Sách vở thường vẽ đường La Mã như một chiếc bánh gọn gàng, ở đâu cũng đủ bốn lớp như nhau. Thực tế mà các nhà khảo cổ tìm thấy lộn xộn hơn. Thợ làm đường dùng những gì có sẵn gần đó, nên đoạn này có nền đá chắc chắn, đoạn kia chỉ toàn sỏi. Ngay cả con đường Appia nổi tiếng, khởi công năm 312 trước Công nguyên, lúc đầu cũng chỉ rải sỏi. Những phiến đá lát to mãi về sau mới có.\n\nĐiểm chung của những con đường tốt là cuộc chiến với nước. Mặt đường đắp cao, hơi cong giúp nước mưa chảy đi, rồi mương dẫn nước ra xa. Cách này làm đường hỏng chậm hơn chứ không ngăn được hẳn. Ở gần bức tường Hadrian, một tấm thẻ viết thời La Mã còn ghi rằng chuyến hàng da thú đến muộn vì đường quá xấu.\n\nVậy bí quyết không phải là loại đá thần kỳ nào cả. Đó là sửa chữa, hết lần này đến lần khác. Tại một nơi ở miền nam Tây Ban Nha, các nhà nghiên cứu soi đất dưới kính hiển vi và tìm thấy sáu mặt đường nằm chồng lên nhau.\n\nTuyến đường có thể sống lâu hơn cả con đường. Người đời sau vẫn đi theo những lối cũ nối các thành phố, rồi dần dần làm đường mới đè lên trên. Ở Anh, có tuyến đường La Mã nay là đường ô tô hiện đại, có tuyến chỉ còn là lối đi bộ yên tĩnh. Những cái tên quen thuộc như Watling Street thì mãi sau khi người La Mã rời đi mới được đặt.",
+      "deep_dive": "Cả mạng lưới đường dài bao nhiêu? Năm 2025, một nhóm nghiên cứu do các nhà khoa học ở Aarhus và Barcelona dẫn đầu đã công bố tấm bản đồ chi tiết nhất từ trước đến nay. Bản đồ cho thấy 299.171 kilômét đường vào khoảng năm 150, nhiều hơn bộ dữ liệu trước đó trên 100.000 kilômét. Một phần là nhờ bổ sung những vùng như Bắc Phi và Tây Ban Nha. Một phần là do hình học: đường trên núi nay được vẽ đúng theo các khúc quanh, thay vì vẽ thành đường thẳng.\n\nTấm bản đồ cũng nói thẳng về những chỗ còn trống. Chỉ 2,7 phần trăm chiều dài có vị trí chính xác được biết chắc chắn. Gần 90 phần trăm chỉ được biết một cách tương đối, chẳng hạn vì có cột dặm chứng tỏ con đường từng chạy qua gần đó. Còn lại 7,4 phần trăm là phỏng đoán có cơ sở. Và vì chỉ thể hiện một thời kỳ, bản đồ không cho biết mạng lưới đã mở rộng hay thu hẹp ra sao.\n\nNhững con đường ấy có định hình thế giới ngày nay không? Một nhóm nhà kinh tế đã đặt bản đồ đường La Mã lên ảnh vệ tinh chụp ánh đèn ban đêm. Ở châu Âu, nơi từng có nhiều đường La Mã ngày nay thường có nhiều đường hơn, đông dân hơn và sáng đèn hơn. Chỉ riêng điều đó thì chưa chứng minh được gì nhiều, vì có thể người La Mã đã chọn làm đường ở những vùng vốn đã phát đạt.\n\nNhưng có một chi tiết giúp làm sáng tỏ. Từ thế kỷ 4 đến thế kỷ 6, người dân Bắc Phi và Trung Đông phần lớn đã bỏ xe kéo, chuyển sang chở hàng bằng lạc đà. Đường lát ngày càng ít người đi, hư hỏng dần và không có đường mới đè lên. Ở đó, mối liên hệ giữa đường La Mã và sự giàu có ngày nay không còn nữa. Theo các nhà nghiên cứu, điều này gợi ý rằng thứ tồn tại lâu dài không phải là đá, mà là thói quen sử dụng và chăm sóc một tuyến đường. Dù vậy, giữa các vùng còn nhiều khác biệt khác, nên cuộc tranh luận vẫn chưa khép lại."
+    }
+  },
+  "didYouKnow": {
+    "en": "A 2025 map shows almost 300,000 kilometers of Roman roads. But for only about 3 kilometers in every 100 do experts know the exact spot for certain.",
+    "vi": "Một bản đồ năm 2025 cho thấy gần 300.000 kilômét đường La Mã. Nhưng cứ 100 kilômét thì chỉ có khoảng 3 kilômét được biết chắc chắn vị trí chính xác."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gravel",
+        "vi": "sỏi"
+      },
+      "meaning": {
+        "en": "Many small stones, often used to cover paths and roads.",
+        "vi": "Rất nhiều viên đá nhỏ, thường dùng để rải lối đi và mặt đường."
+      }
+    },
+    {
+      "term": {
+        "en": "ditch",
+        "vi": "mương"
+      },
+      "meaning": {
+        "en": "A long, narrow hole beside a road or field that carries water away.",
+        "vi": "Rãnh dài và hẹp bên đường hay bên ruộng, giúp nước thoát đi."
+      }
+    },
+    {
+      "term": {
+        "en": "milestone",
+        "vi": "cột dặm"
+      },
+      "meaning": {
+        "en": "A stone beside a road that shows a distance.",
+        "vi": "Cột đá bên đường cho biết quãng đường đã đi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why was the middle of the road higher than its sides?",
+        "vi": "Vì sao giữa đường được đắp cao hơn hai bên?"
+      },
+      "choices": [
+        {
+          "en": "So soldiers could see far away",
+          "vi": "Để lính nhìn được thật xa"
+        },
+        {
+          "en": "So carts could go faster",
+          "vi": "Để xe kéo chạy nhanh hơn"
+        },
+        {
+          "en": "So rain could run off",
+          "vi": "Để nước mưa chảy đi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Water turns the ground into mud. A curved road sends the rain into the ditches.",
+        "vi": "Nước biến đất thành bùn. Mặt đường cong đưa nước mưa xuống mương."
+      }
+    },
+    {
+      "question": {
+        "en": "What often lies on top of an old Roman road today?",
+        "vi": "Ngày nay, thứ gì thường nằm trên con đường La Mã cũ?"
+      },
+      "choices": [
+        {
+          "en": "A row of castles",
+          "vi": "Một dãy lâu đài"
+        },
+        {
+          "en": "A newer road",
+          "vi": "Một con đường mới hơn"
+        },
+        {
+          "en": "A deep river",
+          "vi": "Một dòng sông sâu"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "People kept using the same routes, so new roads were built right over the old ones.",
+        "vi": "Người ta vẫn đi theo những lối cũ, nên đường mới được làm ngay trên đường cũ."
+      }
+    }
+  ],
+  "related": [
+    "how-roman-aqueducts-worked",
+    "roman-concrete",
+    "how-inca-roads-held",
+    "how-maps-got-better"
+  ],
+  "sources": [
+    {
+      "title": "English Heritage: Roads in Roman Britain",
+      "url": "https://www.english-heritage.org.uk/learn/story-of-england/romans/roman-roads"
+    },
+    {
+      "title": "English Heritage: How to spot a Roman road",
+      "url": "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/how-to-spot-a-roman-road"
+    },
+    {
+      "title": "Aarhus University: New map of 300,000 km of Roman roads",
+      "url": "https://cas.au.dk/en/currently/news/show/artikel/nyt-digitalt-kort-kortlaegger-300000-kilometer-romerske-veje-over-100000-mere-end-hidtil-kendt"
+    },
+    {
+      "title": "University of Jaén: Under the microscope, the Via Augusta",
+      "url": "https://ruja.ujaen.es/handle/10953/1975"
+    },
+    {
+      "title": "University of Gothenburg: Roman roads and prosperity today",
+      "url": "https://www.gu.se/en/news/roman-roads-laid-the-foundation-for-modern-day-prosperity"
+    },
+    {
+      "title": "Wikipedia: Appian Way",
+      "url": "https://en.wikipedia.org/wiki/Appian_Way"
+    },
+    {
+      "title": "Wikipedia: Roman roads",
+      "url": "https://en.wikipedia.org/wiki/Roman_roads"
+    }
+  ]
+}

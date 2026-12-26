@@ -1,0 +1,187 @@
+{
+  "slug": "how-lasers-work",
+  "category": "science",
+  "color": "forest",
+  "icon": "🔦",
+  "title": {
+    "en": "How Do Lasers Work?",
+    "vi": "Laser hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "In a laser beam, all the light waves march in step!",
+    "vi": "Trong tia laser, mọi sóng ánh sáng bước đều như một đoàn diễu hành!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two thin green laser beams rise into a dark blue starry sky, one of them from the open white dome of an observatory",
+      "vi": "Hai tia laser mảnh màu xanh lá chiếu lên bầu trời sao xanh thẫm, một tia đi ra từ mái vòm trắng đang mở của đài quan sát"
+    },
+    "credit": "NASA/GSFC/Debbie McCallum",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001957"
+  },
+  "guess": {
+    "question": {
+      "en": "What did scientists do with the green laser beams in the picture?",
+      "vi": "Các nhà khoa học làm gì với những tia laser xanh lá trong hình?"
+    },
+    "choices": [
+      {
+        "en": "Measure the way to a spacecraft at the Moon",
+        "vi": "Đo quãng đường đến tàu vũ trụ ở Mặt Trăng"
+      },
+      {
+        "en": "Light up the Moon so that people could see it better",
+        "vi": "Thắp sáng Mặt Trăng cho mọi người nhìn rõ hơn"
+      },
+      {
+        "en": "Heat the night air",
+        "vi": "Sưởi ấm không khí ban đêm"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The time that the light needs on its way tells how far it has gone.",
+      "vi": "Thời gian ánh sáng đi trên đường cho biết nó đã đi được bao xa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A flashlight sends light in all directions. A laser does not. Its light stays together in a thin, straight line.\n\nThink of children in a schoolyard. When they run around, that is like the light of a lamp. When they march in step, all the same way, that is like laser light.\n\nLasers read the stripes on your milk carton at the shop. They carry films through the internet. Strong ones even cut metal!\n\nLaser light can hurt eyes, even from a toy. So never look into it and never point it at anyone.",
+      "explorer": "The word laser is made of first letters: Light Amplification by Stimulated Emission of Radiation. To amplify means to make stronger. But how do you make light stronger?\n\nFirst you need a suitable material, such as a crystal or a gas. You feed its atoms with energy, for example with a bright flash. Now they are \"loaded\". If a bit of light passes such an atom, the atom gives off a second bit that is exactly like the first. Two become four, four become eight.\n\nTwo mirrors send the light back and forth through the material, so it keeps growing. One mirror lets a little of it out. That is the beam.\n\nBecause the beam is so narrow, it packs a lot of energy into a tiny spot. In the eye that can do harm, and you may not feel it at first. Pointing one at a plane is dangerous too, because it can dazzle the pilots.",
+      "adult": "Who invented the laser? The honest answer is a list. Albert Einstein described the basic process in 1917. In 1953 Charles Townes and his students built a forerunner in New York that amplified microwaves, the maser. Two Soviet physicists, Aleksandr Prokhorov and Nikolay Basov, worked on the same problem. These three shared the Nobel Prize in Physics in 1964.\n\nIn November 1957 a doctoral student, Gordon Gould, wrote his ideas into a notebook, had it stamped by a notary, and used the word \"laser\" in it. A year later Townes and Arthur Schawlow published their calculations. A race began. It was won by someone else: on May 16, 1960, Theodore Maiman in California got the first working laser to flash, with a small ruby and a photographer's type of flash lamp. A leading journal turned his article down.\n\nGould fought over his patents for almost thirty years and won much of what he asked for. Whether he should be called the inventor is still disputed.\n\nToday lasers sit in printers, checkout scanners and the cables of the internet. Surgeons use them on eyes, and factories cut steel with them.\n\nPointers are not toys, though. In 2025, pilots in the United States reported 10,993 cases of someone aiming a laser at an aircraft. That is about thirty a day.",
+      "deep_dive": "An electron in an atom can hold only certain amounts of energy. If it drops from a higher level to a lower one, a photon carries the difference away. In a lamp this happens at random: each atom chooses its own moment and its own direction.\n\nEinstein realized that there must also be a second way. A photon that passes an excited atom can trigger the drop, provided its energy matches. The new photon then has the same wavelength, the same direction and the same rhythm as the first. This is stimulated emission.\n\nIn ordinary matter it hardly shows. Most atoms are in the lowest state, and they swallow photons rather than doubling them. A laser needs the unusual case in which more atoms are up than down. Physicists call this population inversion. Reaching it takes a steady supply of energy, known as pumping, and a material whose atoms stay excited for long enough. In Maiman's ruby, atoms of chromium did the job, and the light had a wavelength of 694 nanometers, a deep red.\n\nThe mirrors do more than send the light back. Only waves that fit between them exactly are strengthened, and only those that travel straight along the axis stay inside. So the mirrors help to give the beam its pure color and its direction.\n\nEven the best beam spreads a little, because light is a wave. Scientists send laser pulses to mirrors that astronauts and robots left on the Moon. On arrival the beam is some 6.5 kilometers wide. Of 300,000 trillion photons in a pulse, only about one to five come back into the telescope. Still, those few are enough to time the journey very precisely.\n\nWhen May 16 comes round each year, UNESCO celebrates the International Day of Light. The date recalls Maiman's little ruby."
+    },
+    "vi": {
+      "kids": "Đèn pin tỏa ánh sáng ra mọi phía. Laser thì không. Ánh sáng của nó đi cùng nhau thành một đường thẳng và mảnh.\n\nHãy nghĩ đến các bạn nhỏ ở sân trường. Khi các bạn chạy lung tung, đó giống ánh sáng của bóng đèn. Khi các bạn bước đều, cùng một hướng, đó giống ánh sáng laser.\n\nỞ cửa hàng, laser đọc các vạch trên hộp sữa. Laser chở phim đi qua mạng internet. Laser mạnh còn cắt được cả kim loại!\n\nÁnh sáng laser có thể làm hại mắt, kể cả laser đồ chơi. Vì vậy đừng bao giờ nhìn vào nó và đừng bao giờ chiếu nó vào ai.",
+      "explorer": "\"Laser\" là từ ghép bằng các chữ cái đầu của một cụm từ tiếng Anh, nghĩa là \"khuếch đại ánh sáng bằng phát xạ kích thích\". Khuếch đại tức là làm cho mạnh lên. Nhưng làm sao để ánh sáng mạnh lên?\n\nTrước hết cần một chất thích hợp, chẳng hạn một tinh thể hay một chất khí. Người ta nạp năng lượng cho các nguyên tử của nó, ví dụ bằng một chớp đèn thật sáng. Giờ chúng đã \"đầy năng lượng\". Nếu có một hạt ánh sáng bay ngang một nguyên tử như thế, nguyên tử sẽ phát ra hạt thứ hai giống hệt hạt đầu. Hai thành bốn, bốn thành tám.\n\nHai tấm gương hắt ánh sáng qua lại trong chất ấy, nên nó cứ mạnh dần. Một tấm gương để lọt một ít ánh sáng ra ngoài. Đó chính là tia laser.\n\nVì tia rất hẹp, nó dồn nhiều năng lượng vào một đốm nhỏ xíu. Trong mắt, điều đó có thể gây hại mà lúc đầu bạn không thấy đau. Chiếu laser vào máy bay cũng nguy hiểm, vì có thể làm phi công lóa mắt.",
+      "adult": "Ai phát minh ra laser? Câu trả lời thành thật là cả một danh sách. Albert Einstein mô tả quá trình cơ bản vào năm 1917. Năm 1953, Charles Townes cùng các học trò ở New York chế tạo tiền thân của laser, một thiết bị khuếch đại vi sóng gọi là maser. Ở Liên Xô, Nikolay Basov và Aleksandr Prokhorov cũng nghiên cứu vấn đề ấy. Ba người cùng nhận giải Nobel Vật lí năm 1964.\n\nTháng 11 năm 1957, nghiên cứu sinh Gordon Gould ghi ý tưởng của mình vào một cuốn sổ, mang đi công chứng, và trong đó ông dùng chữ \"laser\". Một năm sau, Townes và Arthur Schawlow công bố các tính toán của họ. Cuộc đua bắt đầu. Người thắng lại là một người khác: ngày 16 tháng 5 năm 1960, ở California, Theodore Maiman làm cho chiếc laser đầu tiên hoạt động, với một thỏi hồng ngọc nhỏ và một loại đèn chớp của thợ chụp ảnh. Một tạp chí hàng đầu đã từ chối bài báo của ông.\n\nGould theo đuổi việc đòi bằng sáng chế gần ba mươi năm và thắng được phần lớn những gì ông yêu cầu. Có nên gọi ông là nhà phát minh hay không, đến nay vẫn còn tranh cãi.\n\nNgày nay laser có mặt trong máy in, máy quét ở quầy tính tiền và đường cáp internet. Bác sĩ dùng nó để mổ mắt, nhà máy dùng nó để cắt thép.\n\nNhưng bút laser không phải đồ chơi. Năm 2025, phi công ở Mỹ báo cáo 10.993 vụ có người chiếu laser vào máy bay. Tức là khoảng ba mươi vụ mỗi ngày.",
+      "deep_dive": "Êlectron trong nguyên tử chỉ có thể mang những mức năng lượng nhất định. Khi nó rơi từ mức cao xuống mức thấp, một phôtôn mang phần chênh lệch đi. Trong bóng đèn, việc này xảy ra ngẫu nhiên: mỗi nguyên tử tự chọn thời điểm và hướng của mình.\n\nEinstein nhận ra rằng còn phải có cách thứ hai. Một phôtôn bay ngang nguyên tử đang ở trạng thái kích thích có thể khiến êlectron rơi xuống, với điều kiện năng lượng của nó khớp. Phôtôn mới khi ấy có cùng bước sóng, cùng hướng và cùng nhịp với phôtôn đầu. Đó là phát xạ kích thích.\n\nTrong vật chất thông thường, ta hầu như không thấy hiện tượng này. Phần lớn nguyên tử ở trạng thái thấp nhất, và chúng nuốt phôtôn chứ không nhân đôi. Laser cần một tình huống khác thường: số nguyên tử ở mức trên nhiều hơn số ở mức dưới. Các nhà vật lí gọi đó là đảo lộn mật độ. Muốn đạt được, phải liên tục cấp năng lượng, gọi là bơm, và phải có chất mà nguyên tử giữ được trạng thái kích thích đủ lâu. Trong thỏi hồng ngọc của Maiman, các nguyên tử crôm làm việc ấy, và ánh sáng có bước sóng 694 nanômét, một màu đỏ thẫm.\n\nHai tấm gương không chỉ hắt ánh sáng trở lại. Chỉ những sóng vừa khít giữa hai gương mới được tăng cường, và chỉ những sóng đi thẳng dọc theo trục mới ở lại bên trong. Nhờ vậy, gương góp phần tạo cho tia laser màu sắc thuần khiết và hướng đi xác định.\n\nTia tốt nhất cũng vẫn xòe ra một chút, vì ánh sáng là sóng. Các nhà khoa học bắn xung laser đến những tấm gương mà phi hành gia và robot để lại trên Mặt Trăng. Khi đến nơi, chùm sáng rộng khoảng 6,5 kilômét. Trong 300 triệu tỉ phôtôn của một xung, chỉ chừng một đến năm hạt quay về được kính viễn vọng. Thế mà chừng ấy đã đủ để đo thời gian của chuyến đi một cách rất chính xác.\n\nMỗi năm, khi đến ngày 16 tháng 5, UNESCO kỉ niệm Ngày Quốc tế Ánh sáng. Ngày này gợi nhớ thỏi hồng ngọc nhỏ của Maiman."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first working laser flashed in 1960. At its heart was a small ruby!",
+    "vi": "Chiếc laser đầu tiên hoạt động vào năm 1960. Trái tim của nó là một thỏi hồng ngọc nhỏ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "beam",
+        "vi": "tia sáng"
+      },
+      "meaning": {
+        "en": "A line of light that goes one way.",
+        "vi": "Một dải ánh sáng đi về một hướng."
+      }
+    },
+    {
+      "term": {
+        "en": "march in step",
+        "vi": "bước đều"
+      },
+      "meaning": {
+        "en": "To walk together with the same foot at the same time.",
+        "vi": "Cùng đi với nhau, chân bước cùng một nhịp."
+      }
+    },
+    {
+      "term": {
+        "en": "ruby",
+        "vi": "hồng ngọc"
+      },
+      "meaning": {
+        "en": "A red gemstone.",
+        "vi": "Một loại đá quý màu đỏ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was at the heart of the first working laser?",
+        "vi": "Bên trong chiếc laser đầu tiên hoạt động được có gì?"
+      },
+      "choices": [
+        {
+          "en": "A candle",
+          "vi": "Một cây nến"
+        },
+        {
+          "en": "A gold coin",
+          "vi": "Một đồng tiền vàng"
+        },
+        {
+          "en": "A ruby",
+          "vi": "Một thỏi hồng ngọc"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A flash of light loaded the ruby with energy, and out came a red beam.",
+        "vi": "Một chớp sáng nạp năng lượng cho thỏi hồng ngọc, và một tia đỏ phóng ra."
+      }
+    },
+    {
+      "question": {
+        "en": "What must you never do with a laser?",
+        "vi": "Bạn không bao giờ được làm gì với laser?"
+      },
+      "choices": [
+        {
+          "en": "Talk about it",
+          "vi": "Nói chuyện về nó"
+        },
+        {
+          "en": "Point it at someone",
+          "vi": "Chiếu nó vào người khác"
+        },
+        {
+          "en": "Let it read a milk carton",
+          "vi": "Để nó đọc vạch trên hộp sữa"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Its light can hurt eyes, even if it comes from a toy.",
+        "vi": "Ánh sáng của nó có thể làm hại mắt, kể cả khi đến từ đồ chơi."
+      }
+    }
+  ],
+  "related": [
+    "how-holograms-work",
+    "how-fiber-optics-carry-light",
+    "the-moon-keeps-one-face",
+    "how-computer-chips-are-made"
+  ],
+  "sources": [
+    {
+      "title": "NASA Space Place: How does a laser work?",
+      "url": "https://spaceplace.nasa.gov/laser/en/"
+    },
+    {
+      "title": "FDA: Laser toys, how to keep kids safe",
+      "url": "https://www.fda.gov/consumers/consumer-updates/laser-toys-how-keep-kids-safe"
+    },
+    {
+      "title": "FAA: Laser strikes",
+      "url": "https://www.faa.gov/about/initiatives/lasers"
+    },
+    {
+      "title": "Wikipedia: Laser",
+      "url": "https://en.wikipedia.org/wiki/Laser"
+    },
+    {
+      "title": "Wikipedia: Theodore Maiman",
+      "url": "https://en.wikipedia.org/wiki/Theodore_Maiman"
+    },
+    {
+      "title": "Wikipedia: Gordon Gould",
+      "url": "https://en.wikipedia.org/wiki/Gordon_Gould"
+    },
+    {
+      "title": "Wikipedia: Lunar Laser Ranging experiments",
+      "url": "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments"
+    }
+  ]
+}

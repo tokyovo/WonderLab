@@ -1,0 +1,187 @@
+{
+  "slug": "how-hydro-dams-make-power",
+  "category": "science",
+  "color": "ocean",
+  "icon": "💧",
+  "title": {
+    "en": "How Dams Make Electricity",
+    "vi": "Đập nước làm ra điện thế nào?"
+  },
+  "hook": {
+    "en": "The lake behind a dam is like a giant battery, and some lakes are filled up at night!",
+    "vi": "Hồ nước sau con đập giống một cục pin khổng lồ. Có hồ còn được bơm đầy vào ban đêm!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A huge rusty propeller with curved blades, once turned by water inside a dam, now on show on the grass",
+      "vi": "Một chân vịt khổng lồ gỉ sét với các cánh cong, từng được nước làm quay trong đập, nay trưng bày trên bãi cỏ"
+    },
+    "credit": "David Ratledge",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hydroelectric_Dam_Turbine_Propeller_-_Lenoir_City,_Tennessee_-_August_3,_2014.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "At night, some water power stations switch on huge pumps. What are the pumps for?",
+      "vi": "Ban đêm, một số nhà máy thủy điện bật những máy bơm khổng lồ. Để làm gì?"
+    },
+    "choices": [
+      {
+        "en": "To wash the dirty dam",
+        "vi": "Để rửa sạch con đập"
+      },
+      {
+        "en": "To give the fish more air",
+        "vi": "Để thêm không khí cho cá"
+      },
+      {
+        "en": "To push water back uphill",
+        "vi": "Để đẩy nước lên hồ cao"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "When people sleep, less electricity is needed. Spare power lifts water to a high lake. The next day it runs down and makes electricity again.",
+      "vi": "Khi mọi người ngủ, điện dùng ít hơn. Phần điện dư đưa nước lên hồ cao. Hôm sau, nước chảy xuống và lại làm ra điện."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A dam is a big wall across a river. Water piles up behind it and makes a deep lake.\n\nNear the bottom, water rushes into a wide pipe. It pushes a big wheel with blades, called a turbine. The wheel spins around and around. It turns a machine that makes electricity!\n\nThen the water flows back into the river. It is not used up.\n\nSome power stations have two lakes, one high and one low. At night, pumps can push water back up. The high lake is like a giant battery.",
+      "explorer": "A dam turns falling water into electricity. The wall holds back a river, so the lake behind it sits higher than the river below.\n\nWater enters near the bottom of the wall and runs down a big pipe called a penstock. At the end it pushes the blades of a turbine. A shaft joins the turbine to a generator, where magnets sweep past coils of wire. That makes electricity flow. The water then goes back to the river.\n\nTwo things decide how much power you get: how much water flows, and how far it drops.\n\nSome stations also work backward. They have a high lake and a low lake. When people need little power, such as in the middle of the night, pumps lift water to the high lake. When everyone wants power, it runs down again. It costs more electricity than it gives back, but it saves power for the busy hours.",
+      "adult": "Hydropower uses gravity. A dam raises the level of a river, and the water behind it gains a height advantage that engineers call head. Water enters near the base of the dam, runs down a pipe called a penstock and turns a turbine. The turbine turns a generator, in which magnets move past coils of wire. No fuel is burned, and the water continues down the river.\n\nThe output depends on two things: how much water passes each second and how far it drops. A small stream falling from a great height can match a big river with a low dam.\n\nHydropower supplied about 14% of the world's electricity in 2025. Its great strength is control, because generators can be started and stopped very quickly. In pumped storage, a station even runs in reverse: spare electricity lifts water to an upper lake, and about 80% of that energy can be recovered later. Its operators have built a battery out of water and height.\n\nThere are costs. A reservoir can cover homes, farms and historic places, and people may have to move. Dams can block fish and change a river's temperature and flow. A long drought can cut the power. Whether a dam is worth it depends on the river, and on who gains and who loses.",
+      "deep_dive": "The energy in a reservoir is easy to estimate. Each cubic meter of water has a mass of about 1,000 kilograms, and gravity gives it about 9,800 joules for every meter it drops. If 100 cubic meters pass each second and fall 50 meters, the flow carries about 49 megawatts. The real output is lower, because of friction in the penstock and losses in the machines.\n\nThe height of the water, called head, also sets the pressure at the turbine, and so the choice of machine. With low head and a large flow, engineers often use turbines that look like a ship's propeller in a pipe, with three to six blades. With very high head and little water, they choose a Pelton wheel, where jets strike a ring of buckets.\n\nThe generator relies on an effect Michael Faraday found in 1831: a magnet moving past a wire makes a current flow. In a large generator the magnets are electromagnets mounted on the rotor.\n\nPumped storage has been used since the 1890s. Two reservoirs at different heights are linked by a turbine and a pump. About 80% of the electricity used for pumping can be recovered, so the station uses more than it makes. What it sells is timing. In 2025 the world's batteries overtook pumped storage in power, meaning how fast energy can be delivered. Pumped storage still held more energy in total.\n\nHydropower burns no fuel, but it is not free of climate effects. Methane, a strong greenhouse gas, may form in reservoirs and escape. Dams can also stop fish from migrating, change the temperature of the water and displace people. Some plants store little or no water and use the river's natural flow. They flood less land, but they give up much of the control that makes hydropower so useful."
+    },
+    "vi": {
+      "kids": "Đập là một bức tường lớn chắn ngang sông. Nước dâng lên phía sau, thành một hồ sâu.\n\nGần đáy đập, nước ào vào một ống to. Nước đẩy một bánh xe lớn có cánh, gọi là tua bin. Bánh xe quay tít và làm quay một cỗ máy tạo ra điện!\n\nSau đó nước lại chảy về sông. Nước không hề mất đi.\n\nCó nhà máy dùng hai hồ, một hồ cao và một hồ thấp. Ban đêm, máy bơm có thể đẩy nước lên lại hồ cao. Hồ cao giống như một cục pin khổng lồ.",
+      "explorer": "Đập thủy điện biến nước rơi thành điện. Thân đập chặn dòng sông, nên mặt hồ phía sau cao hơn hẳn đoạn sông phía dưới.\n\nNước đi vào gần chân đập rồi chảy xuống trong một đường ống to, tên là ống dẫn nước áp lực. Cuối ống, nước đẩy các cánh của tua bin. Một trục nối tua bin với máy phát điện. Trong máy phát, nam châm quét qua các cuộn dây và làm dòng điện chạy. Xong việc, nước lại trở về sông.\n\nCó hai điều quyết định làm ra được bao nhiêu điện: lượng nước chảy qua và độ cao mà nước rơi xuống.\n\nMột số nhà máy còn chạy được theo chiều ngược lại. Họ có một hồ cao và một hồ thấp. Khi mọi người dùng ít điện, chẳng hạn lúc nửa đêm, máy bơm đưa nước lên hồ cao. Khi ai cũng cần điện, nước lại chảy xuống. Cách này tốn nhiều điện hơn số điện thu về, nhưng để dành được điện cho giờ cao điểm.",
+      "adult": "Thủy điện khai thác trọng lực. Con đập nâng mực nước sông lên, tạo ra độ chênh mà các kỹ sư gọi là cột nước. Nước đi vào gần chân đập, chảy xuống theo ống dẫn áp lực và làm quay tua bin. Tua bin kéo máy phát điện, nơi nam châm chuyển động qua các cuộn dây. Không cần đốt nhiên liệu, và nước vẫn chảy tiếp xuống hạ lưu.\n\nCông suất phụ thuộc vào hai yếu tố: mỗi giây có bao nhiêu nước đi qua và nước rơi từ độ cao nào. Một dòng suối nhỏ đổ từ rất cao có thể cho công suất ngang một con sông lớn với con đập thấp.\n\nNăm 2025, thủy điện cung cấp khoảng 14% lượng điện của thế giới. Điểm mạnh lớn nhất là dễ điều khiển, vì các tổ máy có thể khởi động và dừng rất nhanh. Với thủy điện tích năng, nhà máy còn chạy ngược: điện dư được dùng để bơm nước lên hồ trên, và về sau có thể thu lại khoảng 80% năng lượng đó. Đó là một cục pin làm bằng nước và độ cao.\n\nCái giá phải trả cũng có. Hồ chứa có thể nhấn chìm nhà cửa, ruộng vườn, di tích, và người dân có thể phải dời đi. Đập có thể chặn đường cá, làm thay đổi nhiệt độ và dòng chảy của sông. Hạn hán kéo dài có thể làm giảm lượng điện. Một con đập có đáng xây hay không còn tùy dòng sông, và tùy ai được, ai mất.",
+      "deep_dive": "Năng lượng của một hồ chứa khá dễ ước tính. Mỗi mét khối nước có khối lượng khoảng 1.000 kilôgam, và cứ rơi xuống một mét thì trọng lực truyền cho nó khoảng 9.800 jun. Nếu mỗi giây có 100 mét khối nước rơi từ độ cao 50 mét, dòng nước mang công suất khoảng 49 megawatt. Công suất thực tế thấp hơn, vì có ma sát trong ống dẫn và tổn hao trong máy móc.\n\nĐộ cao của nước, gọi là cột nước, còn quyết định áp suất tại tua bin, và do đó quyết định loại máy. Khi cột nước thấp mà lưu lượng lớn, kỹ sư thường dùng tua bin giống chân vịt tàu thủy đặt trong ống, có từ ba đến sáu cánh. Khi cột nước rất cao mà nước ít, họ chọn tua bin Pelton, trong đó các tia nước bắn vào một vành gầu.\n\nMáy phát điện dựa trên hiện tượng Michael Faraday tìm ra năm 1831: nam châm chuyển động qua dây dẫn thì làm xuất hiện dòng điện. Trong máy phát lớn, các nam châm là nam châm điện gắn trên rôto.\n\nThủy điện tích năng đã được dùng từ thập niên 1890. Hai hồ ở hai độ cao được nối với nhau qua tua bin và máy bơm. Khoảng 80% lượng điện dùng để bơm có thể thu lại, nên nhà máy tiêu thụ nhiều hơn số điện làm ra. Thứ họ bán là thời điểm. Năm 2025, pin trên toàn thế giới đã vượt thủy điện tích năng về công suất, tức là tốc độ cung cấp năng lượng. Còn xét tổng năng lượng trữ được, thủy điện tích năng vẫn nhiều hơn.\n\nThủy điện không đốt nhiên liệu, nhưng không hẳn vô hại với khí hậu. Khí mêtan, một khí nhà kính mạnh, có thể sinh ra trong hồ chứa rồi thoát lên. Đập cũng có thể ngăn cá di cư, làm thay đổi nhiệt độ nước và khiến người dân phải dời đi. Một số nhà máy trữ rất ít hoặc không trữ nước mà dùng dòng chảy tự nhiên của sông. Chúng làm ngập ít đất hơn, nhưng bù lại mất đi phần lớn khả năng điều khiển, vốn là ưu điểm của thủy điện."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some dam turbines look like a boat's propeller sitting inside a pipe. They have three to six blades, and water pushes them around.",
+    "vi": "Có loại tua bin trong đập trông giống chân vịt tàu thủy đặt trong ống. Nó có từ ba đến sáu cánh, và nước đẩy cho cánh quay."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "turbine",
+        "vi": "tua bin"
+      },
+      "meaning": {
+        "en": "A wheel with blades that spins when water, steam or wind pushes it.",
+        "vi": "Bánh xe có cánh, quay khi được nước, hơi nước hoặc gió đẩy."
+      }
+    },
+    {
+      "term": {
+        "en": "generator",
+        "vi": "máy phát điện"
+      },
+      "meaning": {
+        "en": "A machine that turns spinning into electricity.",
+        "vi": "Máy biến chuyển động quay thành điện."
+      }
+    },
+    {
+      "term": {
+        "en": "reservoir",
+        "vi": "hồ chứa nước"
+      },
+      "meaning": {
+        "en": "A lake that people make to store water.",
+        "vi": "Hồ do con người tạo ra để trữ nước."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to the river water after it turns the wheel?",
+        "vi": "Sau khi làm quay bánh xe, nước sông đi đâu?"
+      },
+      "choices": [
+        {
+          "en": "It turns into electricity",
+          "vi": "Nó biến thành điện"
+        },
+        {
+          "en": "It flows back into the river",
+          "vi": "Nó chảy trở về sông"
+        },
+        {
+          "en": "It burns up like firewood",
+          "vi": "Nó cháy hết như củi khô"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The water only pushes the blades. It loses height, not water, so it can flow on down the river.",
+        "vi": "Nước chỉ đẩy các cánh. Nó mất độ cao chứ không mất nước, nên vẫn chảy tiếp xuống hạ lưu."
+      }
+    },
+    {
+      "question": {
+        "en": "What do some dam turbines look like?",
+        "vi": "Một số tua bin trong đập trông giống cái gì?"
+      },
+      "choices": [
+        {
+          "en": "A boat's propeller",
+          "vi": "Chân vịt tàu thủy"
+        },
+        {
+          "en": "A giant bicycle bell",
+          "vi": "Chuông xe đạp khổng lồ"
+        },
+        {
+          "en": "A long wooden ladder",
+          "vi": "Cái thang gỗ dài"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Water pushes on the slanted blades as it goes by, and that makes the turbine spin.",
+        "vi": "Nước chảy qua đẩy vào các cánh nghiêng, nhờ vậy tua bin quay."
+      }
+    }
+  ],
+  "related": [
+    "how-hoa-binh-dam-works",
+    "how-generators-work",
+    "how-batteries-work",
+    "how-magnets-work"
+  ],
+  "sources": [
+    {
+      "title": "USGS Water Science School: Hydroelectric Power, How it Works",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/hydroelectric-power-how-it-works"
+    },
+    {
+      "title": "USGS Water Science School: Hydroelectric Power Water Use",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/hydroelectric-power-water-use"
+    },
+    {
+      "title": "US Bureau of Reclamation: Hydroelectric Power (booklet)",
+      "url": "https://www.usbr.gov/power/edu/pamphlet.pdf"
+    },
+    {
+      "title": "US Department of Energy: Pumped Storage Hydropower",
+      "url": "https://www.energy.gov/eere/water/pumped-storage-hydropower"
+    },
+    {
+      "title": "US Department of Energy: Types of Hydropower Turbines",
+      "url": "https://www.energy.gov/eere/water/types-hydropower-turbines"
+    },
+    {
+      "title": "Stanford University, Understand Energy: Hydropower",
+      "url": "https://understand-energy.stanford.edu/energy-resources/renewable-energy/hydropower"
+    },
+    {
+      "title": "Ember: World electricity",
+      "url": "https://ember-energy.org/countries-and-regions/world/"
+    }
+  ]
+}

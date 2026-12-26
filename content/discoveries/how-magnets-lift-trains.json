@@ -1,0 +1,191 @@
+{
+  "slug": "how-magnets-lift-trains",
+  "category": "science",
+  "color": "sky",
+  "icon": "🚄",
+  "title": {
+    "en": "The Train That Floats on Magnets",
+    "vi": "Đoàn tàu bay trên nam châm"
+  },
+  "hook": {
+    "en": "No wheels on the rails. This train hangs in the air and races away!",
+    "vi": "Bánh xe không chạm đường ray. Đoàn tàu này lơ lửng rồi lao vun vút!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A white magnetic train with orange and blue stripes on a high concrete track in Shanghai",
+      "vi": "Tàu đệm từ màu trắng có sọc cam và xanh chạy trên đường dẫn bê tông cao ở Thượng Hải"
+    },
+    "credit": "Max Talbot-Minkin",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Transrapid_Shanghai_2012.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 2015 a floating train in Japan set a record with people on board. How fast did it go?",
+      "vi": "Năm 2015, một tàu đệm từ chở người ở Nhật lập kỷ lục. Nó chạy nhanh cỡ nào?"
+    },
+    "choices": [
+      {
+        "en": "About 600 km/h",
+        "vi": "Khoảng 600 km/h"
+      },
+      {
+        "en": "About 300 km/h",
+        "vi": "Khoảng 300 km/h"
+      },
+      {
+        "en": "About 100 km/h",
+        "vi": "Khoảng 100 km/h"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It reached 603 km/h on a test track. The best train on wheels, a French TGV, once made 574.8 km/h.",
+      "vi": "Nó đạt 603 km/h trên đường thử. Tàu chạy bằng bánh nhanh nhất là một chiếc TGV của Pháp, từng đạt 574,8 km/h."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Have you ever played with two magnets? Turn them one way, and they snap together. Turn one around, and they push apart!\n\nSome trains use this trick. Strong magnets hold the whole train up in the air. It floats just above its track. No wheels rub, so the ride is smooth.\n\nMagnets also make the train go. The ones in front pull it. The ones behind push it. Whoosh! A train like this is called a maglev. You can ride one in Shanghai, in China.",
+      "explorer": "Maglev is short for magnetic levitation, which means floating with magnets. A maglev train does not roll along rails. It hovers above a special track called a guideway.\n\nThere are two main kinds. In one, arms on the train reach around the edge of the track. Magnets on the arms pull up toward it from below, and this lifts the train. The Linimo train in Japan floats this way, only 8 millimeters up.\n\nIn the other kind, very strong magnets on the train rush past metal coils in the track walls. This makes electricity flow in the coils, and they become magnets too. They hold the train about 13 centimeters up. At low speed that does not work, so the train starts on rubber wheels.\n\nMagnets in the track also drive the train. They pull from the front and push from behind. In 2015 a Japanese maglev reached 603 km/h on a test track.",
+      "adult": "On a normal railway, steel wheels carry, guide and drive the train. A maglev hands all three jobs to magnetic fields. Nothing rubs against the track, so what mainly holds a fast one back is the air.\n\nTwo designs lead the field. The Shanghai airport line, in service for more than twenty years, uses attraction: electromagnets on the train sit below the edge of the guideway and pull themselves up toward it. Left alone, they would either slam into the track or drop away, so sensors measure the gap and the current is corrected all the time. Japan's fast test trains use superconducting magnets, cooled to around −268 °C, which create currents in coils along the walls as they pass. This design steadies itself, but only once the train is moving fast enough.\n\nThe drive works like an electric motor rolled out flat. Coils in the track make a magnetic wave that runs ahead, and the train is carried along with it.\n\nWhy are there so few lines, then? Most maglevs cannot use existing rails, and building new guideways is expensive. Speed also has its price: pushing through the air at 400 km/h takes about 2.4 times as much power as at 300. Shanghai's trains once ran at up to 431 km/h, but since 2021 they have kept to 300. The first commercial maglev, a 600-meter shuttle at Birmingham Airport in England, opened in 1984 and closed in 1995 after it became unreliable.",
+      "deep_dive": "In 1839 Samuel Earnshaw proved a stubborn rule: fixed charges alone can never hold an object still in midair, and the same goes for ordinary fixed magnets. Push one way, and it slides off another way. Every maglev is a way around that rule.\n\nThe first way is constant control. Magnets hang below a steel rail and pull upward. If the gap shrinks, the pull grows, which shrinks it further, so electronics must keep adjusting the current. The advantage is that the train floats even when standing still. The disadvantage is a tiny gap, 8 millimeters on Japan's Linimo line, so the track must be built very precisely.\n\nThe second way is motion. A magnet moving past a coil induces a current, and that current makes a field of its own. In Japan's system the coils in the side walls are wound like a figure 8. If the train sinks below their center, the lower half pushes it up and the upper half pulls. Linked coils on both sides center it as well. The gap is more than ten times bigger, but there is no lift at rest, so rubber wheels carry the train at low speed. The magnets are superconductors: when cold enough, they carry huge currents without electrical resistance.\n\nThe idea of superconducting trains goes back to two researchers at Brookhaven in the US, James Powell and Gordon Danby, who patented one in the late 1960s. Powell had thought of it while stuck in traffic.\n\nThe biggest project today is the line from Tokyo to Nagoya, planned for about 500 km/h and a trip of 40 minutes. It was meant to open in 2027. Disputes over river water and slow tunnel work delayed it, and in November 2026 the railway company said it still could not name a date. Meanwhile, in December 2025, Chinese teams reported test vehicles of about one tonne at 700 and 800 km/h. Those were short laboratory runs, not trains with passengers."
+    },
+    "vi": {
+      "kids": "Bạn đã bao giờ chơi với hai thanh nam châm chưa? Xoay kiểu này, chúng hút nhau đánh tách. Xoay ngược một thanh lại, chúng đẩy nhau ra!\n\nCó những đoàn tàu dùng đúng mẹo ấy. Nam châm rất mạnh nâng cả đoàn tàu lên không trung. Tàu lơ lửng ngay phía trên đường chạy. Không có bánh xe cọ vào ray nên tàu đi rất êm.\n\nNam châm còn làm cho tàu chạy. Nam châm phía trước thì kéo, nam châm phía sau thì đẩy. Vù! Loại tàu này gọi là tàu đệm từ. Ở Thượng Hải, Trung Quốc, bạn có thể đi thử một chuyến.",
+      "explorer": "Tàu đệm từ tiếng Anh là maglev, viết tắt của cụm từ có nghĩa là \"nâng bằng từ trường\". Tàu không lăn trên đường ray mà lơ lửng phía trên một đường chạy đặc biệt, gọi là đường dẫn.\n\nCó hai loại chính. Ở loại thứ nhất, tàu có những cánh tay vòng xuống ôm lấy mép đường dẫn. Nam châm trên cánh tay hút lên phía đường dẫn từ bên dưới, nhờ thế tàu được nâng lên. Tàu Linimo ở Nhật Bản lơ lửng theo cách này, chỉ cao 8 milimét.\n\nỞ loại thứ hai, nam châm cực mạnh trên tàu lao qua những cuộn dây kim loại gắn trong thành đường dẫn. Việc đó làm xuất hiện dòng điện trong cuộn dây, và các cuộn dây cũng trở thành nam châm. Chúng giữ tàu cao khoảng 13 xentimét. Khi chạy chậm thì cách này không có tác dụng, nên lúc khởi hành tàu lăn trên bánh cao su.\n\nNam châm trong đường dẫn còn làm tàu chạy: kéo từ phía trước và đẩy từ phía sau. Năm 2015, một tàu đệm từ của Nhật đạt 603 km/h trên đường thử.",
+      "adult": "Trên đường sắt thông thường, bánh thép vừa đỡ, vừa dẫn hướng, vừa kéo tàu đi. Tàu đệm từ giao cả ba việc đó cho từ trường. Không có gì cọ xát với đường chạy, nên thứ cản tàu nhiều nhất khi chạy nhanh là không khí.\n\nCó hai kiểu thiết kế dẫn đầu. Tuyến sân bay Thượng Hải, hoạt động đã hơn hai mươi năm, dùng lực hút: nam châm điện trên tàu nằm dưới mép đường dẫn và tự kéo mình lên. Nếu để mặc, chúng sẽ đập vào đường dẫn hoặc rơi ra, nên cảm biến phải liên tục đo khe hở và dòng điện được điều chỉnh không ngừng. Còn các tàu thử nghiệm tốc độ cao của Nhật dùng nam châm siêu dẫn, làm lạnh tới khoảng −268 °C. Khi lướt qua, chúng tạo ra dòng điện trong các cuộn dây dọc thành đường. Kiểu này tự giữ thăng bằng, nhưng chỉ khi tàu đã chạy đủ nhanh.\n\nBộ phận kéo tàu giống như một động cơ điện được trải phẳng ra. Các cuộn dây trên đường dẫn tạo ra một làn sóng từ chạy về phía trước, và đoàn tàu được cuốn theo.\n\nVậy sao lại có ít tuyến đến thế? Phần lớn tàu đệm từ không chạy được trên đường ray có sẵn, mà xây đường dẫn mới thì tốn kém. Tốc độ cũng có giá của nó: để rẽ không khí ở 400 km/h cần công suất gấp khoảng 2,4 lần so với ở 300 km/h. Tàu Thượng Hải từng chạy tới 431 km/h, nhưng từ năm 2021 chỉ giữ ở mức 300. Tuyến đệm từ thương mại đầu tiên là đường nối dài 600 mét ở sân bay Birmingham, Anh, mở năm 1984 và đóng cửa năm 1995 vì ngày càng hay trục trặc.",
+      "deep_dive": "Năm 1839, Samuel Earnshaw chứng minh một quy luật khó chịu: chỉ dùng các điện tích cố định thì không bao giờ giữ được một vật đứng yên lơ lửng, và với nam châm cố định thông thường cũng vậy. Giữ được hướng này thì vật lại trượt theo hướng khác. Mỗi loại tàu đệm từ là một cách lách qua quy luật ấy.\n\nCách thứ nhất là điều khiển liên tục. Nam châm nằm dưới thanh ray thép và hút lên trên. Khe hở hẹp lại thì lực hút tăng, khiến khe càng hẹp hơn, nên mạch điện tử phải chỉnh dòng điện không ngừng. Ưu điểm là tàu lơ lửng được cả khi đứng yên. Nhược điểm là khe hở rất nhỏ, 8 milimét trên tuyến Linimo của Nhật, nên đường dẫn phải được xây cực kỳ chính xác.\n\nCách thứ hai là chuyển động. Nam châm chạy qua cuộn dây làm xuất hiện dòng điện cảm ứng, và dòng điện này lại sinh ra từ trường riêng. Trong hệ thống của Nhật, các cuộn dây ở thành bên được quấn hình số 8. Nếu tàu hạ xuống thấp hơn tâm cuộn dây, nửa dưới đẩy tàu lên còn nửa trên hút lên. Các cuộn dây hai bên được nối với nhau nên cũng giữ tàu ở chính giữa. Khe hở lớn hơn trên mười lần, nhưng khi đứng yên thì không có lực nâng, vì vậy lúc chạy chậm tàu phải dựa vào bánh cao su. Nam châm ở đây là nam châm siêu dẫn: khi đủ lạnh, chúng mang dòng điện cực lớn mà không có điện trở.\n\nÝ tưởng về tàu siêu dẫn bắt nguồn từ hai nhà nghiên cứu ở phòng thí nghiệm Brookhaven, Mỹ: James Powell và Gordon Danby, được cấp bằng sáng chế vào cuối thập niên 1960. Powell nghĩ ra nó khi đang kẹt xe.\n\nDự án lớn nhất hiện nay là tuyến Tokyo đi Nagoya, dự kiến chạy khoảng 500 km/h và mất 40 phút. Theo kế hoạch ban đầu, tuyến này mở cửa năm 2027. Tranh cãi về nước sông và việc đào hầm chậm chạp đã làm nó trễ hẹn, và tháng 11 năm 2026 công ty đường sắt cho biết vẫn chưa thể đưa ra ngày cụ thể. Trong khi đó, tháng 12 năm 2025, các nhóm nghiên cứu Trung Quốc công bố những xe thử nặng khoảng một tấn đạt 700 và 800 km/h. Đó là những lần chạy ngắn trong phòng thí nghiệm, không phải tàu chở khách."
+    }
+  },
+  "didYouKnow": {
+    "en": "The Linimo train in Japan floats only 8 millimeters above its track. That is about as thin as a pencil!",
+    "vi": "Tàu Linimo ở Nhật Bản chỉ lơ lửng cách đường dẫn 8 milimét. Khe hở ấy chỉ dày cỡ một cây bút chì!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "maglev",
+        "vi": "tàu đệm từ"
+      },
+      "meaning": {
+        "en": "A train that floats above its track, held up by magnets.",
+        "vi": "Đoàn tàu lơ lửng phía trên đường chạy nhờ nam châm."
+      }
+    },
+    {
+      "term": {
+        "en": "guideway",
+        "vi": "đường dẫn"
+      },
+      "meaning": {
+        "en": "The special track that a floating train follows.",
+        "vi": "Đường chạy đặc biệt dành cho tàu đệm từ."
+      }
+    },
+    {
+      "term": {
+        "en": "superconductor",
+        "vi": "chất siêu dẫn"
+      },
+      "meaning": {
+        "en": "A material that, when very cold, lets electricity flow with no resistance.",
+        "vi": "Vật liệu mà khi rất lạnh sẽ cho dòng điện chạy qua không gặp điện trở."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes a maglev train go forward?",
+        "vi": "Điều gì làm cho tàu đệm từ chạy tới?"
+      },
+      "choices": [
+        {
+          "en": "Wind blowing on big sails",
+          "vi": "Gió thổi vào những cánh buồm"
+        },
+        {
+          "en": "Magnets that pull and push",
+          "vi": "Nam châm vừa kéo vừa đẩy"
+        },
+        {
+          "en": "A horse running in front",
+          "vi": "Con ngựa chạy phía trước"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Magnets in the track pull the train from the front and push it from behind.",
+        "vi": "Nam châm trong đường dẫn kéo tàu từ phía trước và đẩy từ phía sau."
+      }
+    },
+    {
+      "question": {
+        "en": "How high does the Linimo train float?",
+        "vi": "Tàu Linimo lơ lửng cao bao nhiêu?"
+      },
+      "choices": [
+        {
+          "en": "As high as a whole house",
+          "vi": "Cao bằng cả một ngôi nhà"
+        },
+        {
+          "en": "As high as a chair",
+          "vi": "Cao bằng cái ghế"
+        },
+        {
+          "en": "Only a pencil's width",
+          "vi": "Chỉ bằng thân bút chì"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The gap is just 8 millimeters. That is enough to keep the train off its track.",
+        "vi": "Khe hở chỉ có 8 milimét. Nhỏ như vậy nhưng cũng đủ để tàu không chạm đường dẫn."
+      }
+    }
+  ],
+  "related": [
+    "how-magnets-work",
+    "how-electric-motors-turn",
+    "what-is-friction",
+    "how-generators-work"
+  ],
+  "sources": [
+    {
+      "title": "US Department of Energy: How maglev works",
+      "url": "https://www.energy.gov/articles/how-maglev-works"
+    },
+    {
+      "title": "Guinness World Records: Fastest maglev train",
+      "url": "https://www.guinnessworldrecords.com/world-records/fastest-maglev-train"
+    },
+    {
+      "title": "Wikipedia: Maglev",
+      "url": "https://en.wikipedia.org/wiki/Maglev"
+    },
+    {
+      "title": "Wikipedia: SCMaglev",
+      "url": "https://en.wikipedia.org/wiki/SCMaglev"
+    },
+    {
+      "title": "Wikipedia: Shanghai maglev train",
+      "url": "https://en.wikipedia.org/wiki/Shanghai_maglev_train"
+    },
+    {
+      "title": "Railway Supply: No opening date for Tokyo to Nagoya",
+      "url": "https://www.railway.supply/jr-central-misses-year-end-goal-for-chuo-shinkansen-opening-date/"
+    },
+    {
+      "title": "Yicai Global: Maglev test records",
+      "url": "https://www.yicaiglobal.com/news/china-breaks-two-maglev-tech-lab-speed-world-records"
+    },
+    {
+      "title": "Wikipedia: Linimo",
+      "url": "https://en.wikipedia.org/wiki/Linimo"
+    }
+  ]
+}

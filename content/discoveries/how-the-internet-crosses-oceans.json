@@ -1,0 +1,188 @@
+{
+  "slug": "how-the-internet-crosses-oceans",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🌊",
+  "title": {
+    "en": "How Does the Internet Cross Oceans?",
+    "vi": "Internet vượt đại dương thế nào?"
+  },
+  "hook": {
+    "en": "A video from far away reaches you through a cable lying at the bottom of the sea!",
+    "vi": "Đoạn phim từ phương xa đến với bạn qua một sợi cáp nằm dưới đáy biển!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a cable running from a house on one shore along the sea floor to a house on the other. An octopus and fish look on, a ship sails above",
+      "vi": "Hình vẽ sợi cáp chạy từ ngôi nhà bên này, dọc đáy biển, sang ngôi nhà bờ bên kia. Bạch tuộc và cá nhìn theo, tàu chạy phía trên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How do most videos and messages get from one continent to another?",
+      "vi": "Phần lớn phim và tin nhắn đi từ châu lục này sang châu lục khác bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "Through satellites high in space",
+        "vi": "Qua vệ tinh ở trên vũ trụ"
+      },
+      {
+        "en": "Through big antennas on ships",
+        "vi": "Qua ăng-ten lớn trên tàu"
+      },
+      {
+        "en": "Through cables on the sea floor",
+        "vi": "Qua cáp nằm dưới đáy biển"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Cables carry almost everything. Satellites help in places that no cable reaches.",
+      "vi": "Cáp chở gần như tất cả. Vệ tinh giúp những nơi mà cáp chưa tới."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You watch a video from the other side of the world. How did it cross the sea? It came through a cable!\n\nThe cable lies at the very bottom, where it is dark. It is only about as thick as a garden hose. Inside are glass threads as thin as a hair. Light flashes through them, and the flashes carry your video.\n\nSometimes a ship's anchor tears a cable. Then a repair ship comes. It fishes the cable up from the deep, mends it and lowers it down again.",
+      "explorer": "Many people think that the internet comes from space. In fact, about 99 percent of the data that crosses the oceans goes through cables. In 2026, more than 600 cable systems were in use. Laid end to end, they would go around the Earth about 37 times.\n\nSpecial ships lay them. Near the coast the cable is buried, so that anchors and fishing nets do not catch it. Out in the deep sea, it simply lies on the bottom.\n\nEven so, around 200 breaks and other faults are counted every year. Is it the sharks? They have bitten a few cables, but they are not the main problem. Most damage comes from fishing gear and anchors.\n\nYou usually notice nothing. If one cable fails, the data takes another route.",
+      "adult": "The first message by cable across the Atlantic was celebrated with parades and fireworks in 1858. The cable itself was a disappointment: a single letter took about two minutes, and in September of the same year the line went dead. Not until 1866 was there a lasting connection. It managed eight words a minute.\n\nSince 1988 light has been crossing the Atlantic through glass fibers. By early 2026, more than 1.5 million kilometers of cable were in service around the world. For a long time they belonged mainly to telephone companies. Today, Google, Meta, Microsoft and Amazon are among the biggest investors.\n\nWhen a cable breaks, a ship sails to the spot, lowers a hook and searches for the end on the sea floor. On board, a new piece is joined in. Because the cable is now longer than before, the extra length is laid on the bottom in a loop.\n\nHow much depends on this became clear in Tonga. In January 2022 a volcanic eruption tore the island nation's only international cable, and it took about five weeks to restore it. Countries with several cables get off more lightly. Vietnam had five in 2023, and when one failed, people often noticed slower connections. In 2025 another large one was added.\n\nSatellites are valuable for remote places. But cables carry far more, and at much lower cost.",
+      "deep_dive": "Light in glass grows weaker. After about a hundred kilometers it needs help, and in the middle of the ocean there is no power socket. So the cable brings its own electricity. Around the fibers lies a metal conductor, fed from the stations on shore with several thousand volts. It supplies the amplifiers, which sit in the cable like beads on a string.\n\nAn amplifier contains a short piece of glass fiber with a little of the element erbium. A small laser fills the erbium atoms with energy. When a weak flash of data passes through, the atoms give off this energy as light of the same kind. The flash comes out stronger, without ever having been turned into electricity.\n\nThe deep sea is the quieter part of the route. In shallow water, people are the main danger: according to an analysis from 2026, 86 percent of faults are probably due to fishing or anchors. Nature strikes less often, but sometimes hard. In December 2006 an earthquake between Taiwan and the Philippines set off underwater landslides. They cut the cables in the strait and buried many of them in mud. Eleven ships needed 49 days for the repairs.\n\nFor this reason, good planning means more than one cable. Different routes and different landing places matter as well, for two cables in the same strait can be lost in the same night.\n\nEven light needs time. From London to New York and back, the fastest connections take just under 60 thousandths of a second. That is close to the best possible for a route that stays in the sea. Someone who wants to be faster needs a shorter way, because light in ordinary glass cannot be hurried.\n\nSo the \"cloud\" in which we store our pictures is not up in the sky. The way there may well lead along the sea floor."
+    },
+    "vi": {
+      "kids": "Bạn đang xem một đoạn phim từ bên kia Trái Đất. Nó vượt biển bằng cách nào? Nó đi qua một sợi cáp!\n\nSợi cáp nằm tận dưới đáy, nơi tối om. Nó chỉ to cỡ ống nước tưới vườn. Bên trong có những sợi thủy tinh mảnh như sợi tóc. Ánh sáng nhấp nháy chạy qua đó và mang theo đoạn phim của bạn.\n\nĐôi khi mỏ neo của tàu làm đứt cáp. Thế là một chiếc tàu sửa cáp chạy đến. Nó câu sợi cáp từ dưới sâu lên, nối lại rồi thả xuống.",
+      "explorer": "Nhiều người nghĩ internet đến từ vũ trụ. Thật ra, khoảng 99 phần trăm dữ liệu vượt đại dương đi qua cáp. Năm 2026, có hơn 600 hệ thống cáp đang hoạt động. Nếu nối tất cả lại, chúng quấn quanh Trái Đất được khoảng 37 vòng.\n\nNhững con tàu đặc biệt làm nhiệm vụ rải cáp. Gần bờ, cáp được chôn xuống để mỏ neo và lưới đánh cá không vướng phải. Ngoài biển sâu, nó chỉ nằm yên trên đáy.\n\nDù vậy, mỗi năm vẫn có khoảng 200 vụ đứt cáp và sự cố khác. Có phải tại cá mập không? Chúng từng cắn vài sợi cáp, nhưng không phải là vấn đề chính. Phần lớn hư hại là do ngư cụ và mỏ neo.\n\nThường thì bạn chẳng nhận ra gì. Nếu một sợi cáp hỏng, dữ liệu sẽ đi đường khác.",
+      "adult": "Năm 1858, bức điện đầu tiên qua cáp vượt Đại Tây Dương được ăn mừng bằng diễu hành và pháo hoa. Bản thân sợi cáp thì gây thất vọng: riêng một chữ cái đã mất khoảng hai phút, và ngay tháng 9 năm ấy đường dây ngừng hẳn. Mãi đến năm 1866 mới có một kết nối lâu bền. Nó truyền được tám từ mỗi phút.\n\nTừ năm 1988, ánh sáng vượt Đại Tây Dương trong sợi thủy tinh. Đầu năm 2026, hơn 1,5 triệu kilômét cáp đang hoạt động trên khắp thế giới. Trong một thời gian dài, chúng chủ yếu thuộc về các công ty điện thoại. Ngày nay Google, Meta, Microsoft và Amazon nằm trong số những nhà đầu tư lớn nhất.\n\nKhi cáp đứt, một con tàu chạy đến nơi, thả móc xuống và dò tìm đầu cáp dưới đáy biển. Trên tàu, người ta nối thêm một đoạn mới. Vì cáp bây giờ dài hơn trước, phần dư được đặt thành một vòng cong trên đáy.\n\nTonga cho thấy sợi cáp quan trọng đến mức nào. Tháng 1 năm 2022, một vụ phun trào núi lửa làm đứt sợi cáp quốc tế duy nhất của đảo quốc này, và phải mất khoảng năm tuần mới khôi phục được. Những nước có nhiều cáp thì đỡ khổ hơn. Năm 2023, Việt Nam có năm tuyến, và mỗi khi một tuyến gặp sự cố, người dùng thường thấy mạng chậm đi. Năm 2025 có thêm một tuyến lớn nữa.\n\nVệ tinh rất quý với những nơi xa xôi. Nhưng cáp chở được nhiều hơn hẳn, với chi phí thấp hơn nhiều.",
+      "deep_dive": "Ánh sáng đi trong thủy tinh thì yếu dần. Sau khoảng một trăm kilômét nó cần được tiếp sức, mà giữa đại dương thì không có ổ cắm điện. Vì vậy sợi cáp tự mang điện theo. Quanh các sợi quang có một lớp dẫn điện bằng kim loại, được cấp vài nghìn vôn từ các trạm trên bờ. Nó nuôi các bộ khuếch đại nằm dọc theo cáp như những hạt cườm trên sợi dây.\n\nTrong bộ khuếch đại có một đoạn sợi quang ngắn pha một ít nguyên tố erbi. Một laser nhỏ nạp năng lượng cho các nguyên tử erbi. Khi một chớp sáng dữ liệu yếu ớt đi qua, các nguyên tử nhả năng lượng ấy ra thành ánh sáng cùng loại. Chớp sáng đi ra mạnh hơn mà không hề phải biến thành điện.\n\nBiển sâu là đoạn đường yên tĩnh hơn. Ở vùng nước nông, con người là mối nguy chính: theo một phân tích năm 2026, 86 phần trăm sự cố có lẽ là do đánh cá hoặc mỏ neo. Thiên nhiên ít ra tay hơn, nhưng đôi khi rất mạnh. Tháng 12 năm 2006, một trận động đất giữa Đài Loan và Philippines gây ra những vụ lở đất ngầm. Chúng cắt đứt các tuyến cáp trong eo biển và vùi nhiều sợi dưới bùn. Mười một con tàu phải mất 49 ngày mới sửa xong.\n\nVì thế, tính toán chu đáo nghĩa là không chỉ có một sợi cáp. Các tuyến đi khác nhau và các điểm cập bờ khác nhau cũng quan trọng, bởi hai sợi cáp trong cùng một eo biển có thể mất ngay trong một đêm.\n\nNgay cả ánh sáng cũng cần thời gian. Từ London đến New York rồi quay về, những đường truyền nhanh nhất mất gần 60 phần nghìn giây. Con số ấy đã gần mức tốt nhất có thể đạt được với một tuyến chỉ đi dưới biển. Ai muốn nhanh hơn thì cần con đường ngắn hơn, vì ánh sáng trong thủy tinh thông thường không thể chạy nhanh hơn.\n\nVậy là \"đám mây\" nơi ta cất ảnh không hề ở trên trời. Đường đến đó rất có thể chạy dọc đáy biển."
+    }
+  },
+  "didYouKnow": {
+    "en": "All the sea cables in use in 2026 could wrap around the Earth about 37 times!",
+    "vi": "Tất cả cáp biển hoạt động trong năm 2026 có thể quấn quanh Trái Đất khoảng 37 vòng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cable",
+        "vi": "cáp"
+      },
+      "meaning": {
+        "en": "A thick cord that carries electricity or light.",
+        "vi": "Sợi dây to dẫn điện hoặc ánh sáng."
+      }
+    },
+    {
+      "term": {
+        "en": "anchor",
+        "vi": "mỏ neo"
+      },
+      "meaning": {
+        "en": "A heavy hook that keeps a ship in place.",
+        "vi": "Chiếc móc nặng giữ cho tàu đứng yên."
+      }
+    },
+    {
+      "term": {
+        "en": "sea floor",
+        "vi": "đáy biển"
+      },
+      "meaning": {
+        "en": "The ground at the bottom of the sea.",
+        "vi": "Phần đất nằm dưới cùng của biển."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How thick is a cable in the deep sea?",
+        "vi": "Cáp dưới biển sâu to cỡ nào?"
+      },
+      "choices": [
+        {
+          "en": "Like a garden hose",
+          "vi": "Như ống nước tưới vườn"
+        },
+        {
+          "en": "Like a train tunnel",
+          "vi": "Như đường hầm tàu hỏa"
+        },
+        {
+          "en": "Like an old tree trunk",
+          "vi": "Như thân một cây cổ thụ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The glass threads inside are even thinner, about like a hair.",
+        "vi": "Những sợi thủy tinh bên trong còn mảnh hơn nữa, chỉ cỡ sợi tóc."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens when an anchor tears a cable?",
+        "vi": "Điều gì xảy ra khi mỏ neo làm đứt cáp?"
+      },
+      "choices": [
+        {
+          "en": "Dolphins hold the ends together",
+          "vi": "Cá heo giữ hai đầu cáp lại"
+        },
+        {
+          "en": "A ship fishes it up and mends it",
+          "vi": "Một con tàu câu lên và nối lại"
+        },
+        {
+          "en": "The cable grows back on its own",
+          "vi": "Sợi cáp tự mọc liền lại"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Repair ships find the ends with hooks and join in a new piece.",
+        "vi": "Tàu sửa cáp dùng móc tìm hai đầu rồi nối thêm một đoạn mới."
+      }
+    }
+  ],
+  "related": [
+    "how-fiber-optics-carry-light",
+    "how-email-travels",
+    "how-phones-find-a-tower",
+    "how-wifi-works"
+  ],
+  "sources": [
+    {
+      "title": "International Telecommunication Union: Submarine cable resilience",
+      "url": "https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx"
+    },
+    {
+      "title": "TeleGeography: Submarine cable questions and answers",
+      "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+    },
+    {
+      "title": "TeleGeography: How many submarine cables are there?",
+      "url": "https://resources.telegeography.com/how-many-submarine-cables-are-there-anyway"
+    },
+    {
+      "title": "APNIC: Submarine cable resilience, 2026",
+      "url": "https://blog.apnic.net/2026/10/14/submarine-cable-resilience/"
+    },
+    {
+      "title": "Wikipedia: Submarine communications cable",
+      "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+    },
+    {
+      "title": "Wikipedia: Transatlantic telegraph cable",
+      "url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+    },
+    {
+      "title": "Wikipedia: Internet in Vietnam",
+      "url": "https://en.wikipedia.org/wiki/Internet_in_Vietnam"
+    },
+    {
+      "title": "Wikipedia: 2022 Hunga Tonga eruption and tsunami",
+      "url": "https://en.wikipedia.org/wiki/2022_Hunga_Tonga%E2%80%93Hunga_Ha%CA%BBapai_eruption_and_tsunami"
+    }
+  ]
+}

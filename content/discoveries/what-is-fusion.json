@@ -1,0 +1,190 @@
+{
+  "slug": "what-is-fusion",
+  "category": "science",
+  "color": "ember",
+  "icon": "🌟",
+  "title": {
+    "en": "Fusion: How to Build a Tiny Star",
+    "vi": "Nhiệt hạch: chế tạo ngôi sao tí hon"
+  },
+  "hook": {
+    "en": "Stars shine by squashing atoms together. Can we do the same on Earth?",
+    "vi": "Các ngôi sao tỏa sáng nhờ ép nguyên tử vào nhau. Ở Trái Đất ta có làm được không?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Inside the fusion machine WEST in France: a ring-shaped metal room. A worker in white stands at the right",
+      "vi": "Bên trong cỗ máy nhiệt hạch WEST ở Pháp: căn phòng kim loại hình vành khuyên, bên phải có một người mặc đồ trắng"
+    },
+    "credit": "Christophe Roux / IRFM",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Tokamak_WEST.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Where on Earth has it been hotter than the center of the Sun?",
+      "vi": "Ở đâu trên Trái Đất từng nóng hơn cả tâm Mặt Trời?"
+    },
+    "choices": [
+      {
+        "en": "Deep in a volcano",
+        "vi": "Trong lòng núi lửa"
+      },
+      {
+        "en": "In a hot desert",
+        "vi": "Ở một sa mạc nóng"
+      },
+      {
+        "en": "Inside a machine",
+        "vi": "Bên trong một cỗ máy"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "In 1997 a machine in England heated thin gas to about 150 million °C. The center of the Sun is about 15 million °C.",
+      "vi": "Năm 1997, một cỗ máy ở Anh nung khí loãng tới khoảng 150 triệu °C. Tâm Mặt Trời nóng khoảng 15 triệu °C."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Why does the Sun shine? Deep inside, tiny bits of hydrogen crash and stick together. They turn into helium. This is called fusion, and it gives off lots of energy.\n\nPeople want to do this on Earth. But the bits push each other away! They only join when they are very, very hot.\n\nSo scientists build big machines. Strong magnets hold the hot gas so it stays off the walls. One day, fusion may help to light our homes.",
+      "explorer": "Fusion means joining. When the centers of two light atoms join, they make a heavier one and let out energy. In the Sun, hydrogen becomes helium this way.\n\nIt is not easy, because these centers push each other away. They must rush at each other very fast, and that means great heat. The Sun also has a helper: its huge gravity packs the hydrogen tightly.\n\nOn Earth we have no such squeeze, so the fuel must be even hotter, about 100 million °C or more. At that heat, gas becomes plasma, and strong magnets keep it away from the walls. Many of these machines are shaped like a doughnut.\n\nAnother way is to fire 192 laser beams at a target with a tiny ball of fuel inside. In 2022 this gave more energy than the laser light brought in. But running the lasers took far more. No fusion power plant feeds our homes yet.",
+      "adult": "Today's nuclear power plants split heavy atoms. Fusion does the opposite: it joins the nuclei of light ones. The new nucleus weighs slightly less than the parts that made it, and the missing mass comes out as energy.\n\nNuclei repel each other because they all carry a positive charge. The Sun overcomes this with a core at about 15 million °C and enormous pressure from its own gravity. Machines on Earth cannot press that hard, so they use more heat. In 1997 the JET machine in England reached about 150 million °C.\n\nThe fuel most researchers favor is a mix of two heavy kinds of hydrogen, deuterium and tritium. One gram holds as much energy as about 9,000 liters of oil. Deuterium can be taken from seawater. Tritium is rare and radioactive, and would have to be made from lithium inside the plant.\n\nFusion makes no greenhouse gases, and if control is lost the reaction dies out. It is not free of radioactivity, though: fast neutrons make parts of the machine radioactive, much of it for about 50 years.\n\nSo where are the power plants? In December 2022 a US laboratory got 3.15 megajoules out of a target hit by 2.05 megajoules of laser light. That was a real milestone, but the laser system needed a store of about 400 megajoules to fire. Useful electricity is still a goal, not a product.",
+      "deep_dive": "Each second the Sun turns about 620 million tonnes of hydrogen into 616 million tonnes of helium. The missing 4 million tonnes leave as energy, following Einstein's E = mc².\n\nTwo nuclei repel each other electrically until they are extremely close. Then the strong nuclear force takes over and pulls them together. Few nuclei have enough speed to climb this barrier, but quantum tunneling lets some slip through it. The Sun manages this at about 15 million °C, helped by a core some eight times denser than gold.\n\nOn Earth, three things have to be right at once: temperature, density, and how long the heat stays in. There are two main ways. A tokamak holds thin plasma in a ring-shaped magnetic field. Laser fusion squeezes a peppercorn-sized capsule so fast that the fuel burns before it can fly apart.\n\nBoth have made progress. In its last experiments, JET released 69 megajoules in five seconds from 0.2 milligrams of fuel. The US National Ignition Facility reached 8.6 megajoules from 2.08 megajoules of laser light in April 2025. In December 2026 a company in Shanghai said it had kept a plasma going for about 5.5 hours. No scientific journal has checked that result yet, and an earlier long run reached only about 10 million °C.\n\nBig problems remain. Neutrons carry off most of the energy and slowly damage the walls. Tritium, with a half-life of about 12 years, must be bred from lithium in the plant itself. And the whole plant must make more electricity than it uses, which no machine has done.\n\nITER, the giant tokamak being built in France, plans to begin research in 2034 and to use deuterium and tritium in 2039. Some companies hope to sell fusion power in the 2030s. ITER's own dates have slipped more than once, so it is wise to treat such plans with care."
+    },
+    "vi": {
+      "kids": "Vì sao Mặt Trời tỏa sáng? Sâu bên trong, những hạt hydro tí xíu lao vào nhau rồi dính lại. Chúng biến thành heli. Đó là phản ứng nhiệt hạch, và nó tỏa ra rất nhiều năng lượng.\n\nCon người cũng muốn làm như thế trên Trái Đất. Nhưng các hạt ấy cứ đẩy nhau ra! Phải nóng thật là nóng thì chúng mới chịu ghép lại.\n\nVì thế các nhà khoa học chế tạo những cỗ máy lớn. Nam châm thật mạnh giữ cho khí nóng không chạm vào tường. Một ngày nào đó, nhiệt hạch có thể giúp thắp sáng nhà của chúng ta.",
+      "explorer": "Phản ứng nhiệt hạch còn gọi là phản ứng tổng hợp hạt nhân, tức là ghép lại. Khi hạt nhân của hai nguyên tử nhẹ ghép với nhau, chúng tạo thành một hạt nhân nặng hơn và tỏa ra năng lượng. Trong Mặt Trời, hydro biến thành heli theo cách đó.\n\nViệc này không dễ, vì các hạt nhân luôn đẩy nhau ra. Chúng phải lao vào nhau thật nhanh, nghĩa là phải cực nóng. Mặt Trời còn có một trợ thủ: lực hấp dẫn khổng lồ của nó nén hydro lại thật chặt.\n\nTrên Trái Đất không có sức nén như thế, nên nhiên liệu phải nóng hơn nữa, khoảng 100 triệu °C trở lên. Ở mức nóng ấy, khí trở thành plasma, và nam châm mạnh giữ nó không chạm vào tường. Nhiều cỗ máy loại này có hình chiếc bánh vòng.\n\nMột cách khác là bắn 192 chùm laser vào một mục tiêu chứa viên nhiên liệu tí hon. Năm 2022, cách này cho ra nhiều năng lượng hơn phần ánh sáng laser đưa vào. Nhưng để chạy dàn laser thì phải tốn nhiều hơn thế rất nhiều. Hiện chưa có nhà máy điện nhiệt hạch nào cấp điện cho nhà của chúng ta.",
+      "adult": "Các nhà máy điện hạt nhân ngày nay phân chia những nguyên tử nặng. Nhiệt hạch thì ngược lại: ghép hạt nhân của những nguyên tử nhẹ. Hạt nhân mới nhẹ hơn một chút so với các phần tạo ra nó, và phần khối lượng thiếu hụt thoát ra dưới dạng năng lượng.\n\nCác hạt nhân đẩy nhau vì đều mang điện tích dương. Mặt Trời vượt qua trở ngại này nhờ phần lõi nóng khoảng 15 triệu °C và áp suất cực lớn do chính lực hấp dẫn của nó tạo ra. Máy móc trên Trái Đất không thể nén mạnh đến thế, nên phải dùng nhiệt độ cao hơn. Năm 1997, cỗ máy JET ở Anh đạt khoảng 150 triệu °C.\n\nNhiên liệu được giới nghiên cứu ưa chuộng nhất là hỗn hợp hai loại hydro nặng, đơteri và triti. Một gam chứa năng lượng ngang với khoảng 9.000 lít dầu. Đơteri có thể lấy từ nước biển. Triti thì hiếm, có tính phóng xạ, và sẽ phải được tạo ra từ liti ngay trong nhà máy.\n\nNhiệt hạch không sinh khí nhà kính, và nếu mất kiểm soát thì phản ứng tự tắt. Tuy vậy, nó không hoàn toàn sạch phóng xạ: các nơtron nhanh khiến nhiều bộ phận của máy trở nên phóng xạ, phần lớn kéo dài khoảng 50 năm.\n\nVậy nhà máy điện đâu? Tháng 12 năm 2022, một phòng thí nghiệm ở Mỹ thu được 3,15 megajun từ một mục tiêu nhận 2,05 megajun ánh sáng laser. Đó là một cột mốc thật sự, nhưng để bắn, dàn laser cần tích trữ khoảng 400 megajun. Điện dùng được vẫn còn là mục tiêu chứ chưa phải sản phẩm.",
+      "deep_dive": "Mỗi giây, Mặt Trời biến khoảng 620 triệu tấn hydro thành 616 triệu tấn heli. Khoảng 4 triệu tấn thiếu hụt thoát ra dưới dạng năng lượng, theo công thức E = mc² của Einstein.\n\nHai hạt nhân đẩy nhau bằng lực điện cho đến khi ở cực kỳ gần nhau. Khi đó lực hạt nhân mạnh thắng thế và kéo chúng lại. Rất ít hạt nhân đủ nhanh để vượt qua hàng rào này, nhưng nhờ hiệu ứng đường hầm lượng tử, một số vẫn lọt qua được. Mặt Trời làm được điều này ở khoảng 15 triệu °C, một phần nhờ lõi đặc hơn vàng chừng tám lần.\n\nTrên Trái Đất, ba điều kiện phải cùng đạt một lúc: nhiệt độ, mật độ và thời gian giữ được nhiệt. Có hai hướng chính. Lò tokamak giữ plasma loãng trong một từ trường hình vành khuyên. Nhiệt hạch laser thì ép một viên nang cỡ hạt tiêu nhanh đến mức nhiên liệu kịp phản ứng trước khi văng ra.\n\nCả hai đều có tiến bộ. Trong những thí nghiệm cuối cùng, JET giải phóng 69 megajun trong năm giây từ 0,2 miligam nhiên liệu. Tháng 4 năm 2025, Cơ sở Đánh lửa Quốc gia của Mỹ (NIF) đạt 8,6 megajun từ 2,08 megajun ánh sáng laser. Tháng 12 năm 2026, một công ty ở Thượng Hải cho biết đã duy trì plasma suốt khoảng năm tiếng rưỡi. Kết quả này chưa được tạp chí khoa học nào thẩm định, và một lần chạy dài trước đó chỉ đạt khoảng 10 triệu °C.\n\nVẫn còn những vấn đề lớn. Nơtron mang đi phần lớn năng lượng và làm hỏng dần thành lò. Triti, với chu kỳ bán rã khoảng 12 năm, phải được tạo ra từ liti ngay trong nhà máy. Và cả nhà máy phải làm ra nhiều điện hơn lượng điện nó dùng, điều mà chưa cỗ máy nào làm được.\n\nITER, lò tokamak khổng lồ đang xây ở Pháp, dự kiến bắt đầu nghiên cứu vào năm 2034 và dùng đơteri với triti vào năm 2039. Một số công ty hy vọng bán được điện nhiệt hạch ngay trong thập niên 2030. Chính các mốc của ITER đã bị lùi hơn một lần, nên với những kế hoạch như vậy, ta nên thận trọng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Each second, the Sun turns about 620 million tonnes of hydrogen into helium. About 4 million tonnes of that become energy!",
+    "vi": "Mỗi giây, Mặt Trời biến khoảng 620 triệu tấn hydro thành heli. Khoảng 4 triệu tấn trong số đó trở thành năng lượng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fusion",
+        "vi": "nhiệt hạch"
+      },
+      "meaning": {
+        "en": "Joining the centers of light atoms to make a heavier one.",
+        "vi": "Ghép hạt nhân của các nguyên tử nhẹ thành hạt nhân nặng hơn."
+      }
+    },
+    {
+      "term": {
+        "en": "plasma",
+        "vi": "plasma"
+      },
+      "meaning": {
+        "en": "A gas so hot that its atoms have come apart into charged bits.",
+        "vi": "Chất khí nóng đến mức nguyên tử tách ra thành các hạt mang điện."
+      }
+    },
+    {
+      "term": {
+        "en": "helium",
+        "vi": "heli"
+      },
+      "meaning": {
+        "en": "A light gas. The Sun makes it from hydrogen.",
+        "vi": "Một chất khí nhẹ. Mặt Trời tạo ra nó từ hydro."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "In a fusion machine, what do the strong magnets do?",
+        "vi": "Trong cỗ máy nhiệt hạch, nam châm mạnh để làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They make the machine look pretty",
+          "vi": "Làm cho cỗ máy trông đẹp hơn"
+        },
+        {
+          "en": "They keep hot gas off the walls",
+          "vi": "Giữ khí nóng không chạm tường"
+        },
+        {
+          "en": "They pull in light from the Sun",
+          "vi": "Hút ánh sáng từ Mặt Trời vào"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Hot gas that touched the walls would cool down and hurt them. The magnets hold it in the middle.",
+        "vi": "Nếu chạm vào tường, khí nóng sẽ nguội đi và làm hỏng tường. Nam châm giữ nó lơ lửng ở giữa."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the Sun turn hydrogen into?",
+        "vi": "Mặt Trời biến hydro thành gì?"
+      },
+      "choices": [
+        {
+          "en": "Helium",
+          "vi": "Heli"
+        },
+        {
+          "en": "Water",
+          "vi": "Nước"
+        },
+        {
+          "en": "Gold",
+          "vi": "Vàng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Four bits of hydrogen end up as one bit of helium. A little mass is left over and becomes energy.",
+        "vi": "Bốn hạt hydro cuối cùng thành một hạt heli. Một chút khối lượng dôi ra và biến thành năng lượng."
+      }
+    }
+  ],
+  "related": [
+    "why-the-sun-shines",
+    "how-nuclear-power-works",
+    "what-is-radioactivity"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Sun facts",
+      "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "title": "US Department of Energy: Nuclear fusion reactions",
+      "url": "https://www.energy.gov/science/doe-explainsnuclear-fusion-reactions"
+    },
+    {
+      "title": "US Department of Energy: Deuterium-tritium fuel",
+      "url": "https://www.energy.gov/science/doe-explainsdeuterium-tritium-fusion-fuel"
+    },
+    {
+      "title": "Physics World: Hot fusion",
+      "url": "https://physicsworld.com/a/hot-fusion/"
+    },
+    {
+      "title": "Lawrence Livermore National Laboratory: Achieving fusion ignition",
+      "url": "https://lasers.llnl.gov/science/achieving-fusion-ignition"
+    },
+    {
+      "title": "UK government: JET's final record",
+      "url": "https://www.gov.uk/government/news/jets-final-tritium-experiments-yield-new-fusion-energy-record"
+    },
+    {
+      "title": "Wikipedia: Fusion power",
+      "url": "https://en.wikipedia.org/wiki/Fusion_power"
+    },
+    {
+      "title": "Singularity Hub: Longest plasma run",
+      "url": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/"
+    }
+  ]
+}
