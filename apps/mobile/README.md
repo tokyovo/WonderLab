@@ -81,6 +81,13 @@ backup, where they would push out the badges.
 about a phone: a random number of its own, the last crash and the updates that
 failed. The privacy page says so, and a test compares the two.
 
+## What's new
+
+After a big change, Home shows one card that says what is new, until somebody
+closes it. The words are in `NEWS` in `src/news.ts`, newest first, in both
+languages. Add an entry at the top when a family should hear of a change, and
+none for a small fix. People who install the app for the first time do not see it.
+
 ## Crash reports
 
 When the app crashes or something in it breaks, it can send a short report to our
