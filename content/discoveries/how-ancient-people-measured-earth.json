@@ -4,8 +4,8 @@
   "color": "ember",
   "icon": "🌍",
   "title": {
-    "en": "Measuring the Earth With a Shadow",
-    "vi": "Đo Trái Đất bằng một cái bóng"
+    "en": "How Ancient People Measured the Earth",
+    "vi": "Người xưa đo Trái Đất như thế nào?"
   },
   "hook": {
     "en": "More than 2,200 years ago, someone worked out how big the whole world is.",
@@ -116,52 +116,52 @@
   "quiz": [
     {
       "question": {
-        "en": "The angle was one fiftieth of a circle. What did he do with the distance between the towns?",
-        "vi": "Góc đo được bằng một phần năm mươi vòng tròn. Ông làm gì với quãng đường giữa hai thành phố?"
+        "en": "When does a stick in the sunshine have no shadow?",
+        "vi": "Khi nào một cây que dưới nắng không có bóng?"
       },
       "choices": [
         {
-          "en": "He added 50 to it",
-          "vi": "Cộng thêm 50"
+          "en": "When the wind blows very hard",
+          "vi": "Khi gió thổi thật mạnh"
         },
         {
-          "en": "He divided it by 50",
-          "vi": "Chia cho 50"
+          "en": "When the stick is painted white",
+          "vi": "Khi que được sơn màu trắng"
         },
         {
-          "en": "He multiplied it by 50",
-          "vi": "Nhân với 50"
+          "en": "When the sun is straight above",
+          "vi": "Khi mặt trời ở ngay trên đầu"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "The way between the towns was one fiftieth of the way around the Earth. So the full circle is 50 times as long.",
-        "vi": "Quãng đường giữa hai thành phố bằng một phần năm mươi vòng quanh Trái Đất. Vậy cả vòng dài gấp 50 lần."
+        "en": "The light then comes straight down, and the stick shades only the spot it stands on.",
+        "vi": "Khi đó nắng chiếu thẳng xuống, và cây que chỉ che đúng chỗ nó đứng."
       }
     },
     {
       "question": {
-        "en": "Why can't we say exactly how good his result was?",
-        "vi": "Vì sao ta không thể nói chính xác kết quả của ông tốt đến đâu?"
+        "en": "Why was Eratosthenes called Beta, like the second letter of the Greek alphabet?",
+        "vi": "Vì sao Eratosthenes có biệt danh là Beta, chữ cái thứ hai của tiếng Hy Lạp?"
       },
       "choices": [
         {
-          "en": "The Earth has grown since then",
-          "vi": "Trái Đất đã to ra từ hồi đó"
+          "en": "He could write only two letters",
+          "vi": "Ông chỉ biết viết hai chữ cái"
         },
         {
-          "en": "The length of his unit is unknown",
-          "vi": "Không rõ đơn vị đo của ông"
+          "en": "He was never quite the best",
+          "vi": "Ông không đứng đầu môn nào"
         },
         {
-          "en": "He never told anybody his result",
-          "vi": "Ông không kể kết quả cho ai cả"
+          "en": "He kept two camels at home",
+          "vi": "Ông nuôi hai con lạc đà ở nhà"
         }
       ],
       "correct": 1,
       "why": {
-        "en": "He measured in stadia. Scholars still argue about how many meters one stadium had.",
-        "vi": "Ông đo bằng stadia. Đến nay giới học giả vẫn tranh luận một stadion dài bao nhiêu mét."
+        "en": "He was very good at everything, but in each subject somebody else was a little better.",
+        "vi": "Môn nào ông cũng rất giỏi, nhưng ở mỗi môn lại có người giỏi hơn một chút."
       }
     }
   ],
