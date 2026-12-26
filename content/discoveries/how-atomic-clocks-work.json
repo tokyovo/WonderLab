@@ -14,7 +14,7 @@
   "search": {
     "en": [
       "time",
-      "second",
+      "exact time",
       "watch",
       "GPS",
       "satellite",
@@ -22,7 +22,7 @@
     ],
     "vi": [
       "thời gian",
-      "giây",
+      "giờ chính xác",
       "đo thời gian",
       "GPS",
       "vệ tinh",
@@ -46,15 +46,15 @@
     },
     "choices": [
       {
-        "en": "Less than one second",
+        "en": "Less than a second",
         "vi": "Chưa đến một giây"
       },
       {
-        "en": "About one hour",
-        "vi": "Khoảng một giờ"
+        "en": "Nearly half an hour",
+        "vi": "Gần nửa tiếng đồng hồ"
       },
       {
-        "en": "About one year",
+        "en": "About a whole year",
         "vi": "Khoảng một năm"
       }
     ],
