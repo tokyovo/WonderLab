@@ -9,7 +9,7 @@
   },
   "hook": {
     "en": "Some people have a real birthday only once every four years. What went wrong?",
-    "vi": "Có người bốn năm mới có một ngày sinh nhật đúng ngày. Chuyện gì vậy nhỉ?"
+    "vi": "Có người bốn năm mới được mừng sinh nhật đúng ngày một lần. Chuyện gì vậy nhỉ?"
   },
   "search": {
     "en": [
@@ -70,14 +70,14 @@
     },
     "vi": {
       "kids": "Một năm dài bao lâu? Đó là thời gian Trái Đất bay hết một vòng quanh Mặt Trời. Nó mất 365 ngày và gần sáu giờ.\n\nSáu giờ ấy ta làm gì? Ta để dành! Sau bốn năm, chúng gộp lại thành khoảng một ngày. Ta đặt ngày đó vào cuối tháng Hai. Năm có ngày 29 tháng 2 gọi là năm nhuận.\n\nNhưng như vậy hơi thừa một chút xíu. Nên thỉnh thoảng ta bỏ qua một lần. Năm 2100 sẽ không có ngày 29 tháng 2!",
-      "explorer": "Quên sáu giờ ấy đi thì có sao không? Mấy năm đầu, chẳng ai để ý. Nhưng sau 100 năm, lịch sẽ sai hơn ba tuần. Sau khoảng 700 năm, ở phương bắc, tháng Bảy sẽ rơi vào những tháng lạnh. Nhà nông không còn tin vào ngày tháng được nữa.\n\nNgười Ai Cập cổ có một năm đúng 365 ngày. Lịch của họ cứ từ từ trôi qua hết các mùa.\n\nBạn có thể tìm năm nhuận bằng một phép tính nhỏ. Lấy số năm chia cho bốn, có hết không? Nếu hết thì đó là năm nhuận, như năm 2028. Nếu năm đó tận cùng bằng 00, bạn phải thử chia cho 400 nữa. Năm 2000 thì được, năm 2100 thì không.\n\nCòn nếu bạn sinh ngày 29 tháng 2 thì sao? Mỗi năm bạn vẫn thêm một tuổi. Vào những năm không nhuận, bạn có thể mừng sinh nhật ngày 28 tháng 2 hoặc ngày 1 tháng 3.",
+      "explorer": "Quên sáu giờ ấy đi thì có sao không? Mấy năm đầu, chẳng ai để ý. Nhưng sau 100 năm, lịch sẽ sai hơn ba tuần. Sau khoảng 700 năm, ở phương bắc, tháng Bảy sẽ rơi vào mùa lạnh. Nhà nông không còn tin vào ngày tháng được nữa.\n\nNgười Ai Cập cổ có một năm đúng 365 ngày. Lịch của họ cứ từ từ trôi qua hết các mùa.\n\nBạn có thể tìm năm nhuận bằng một phép tính nhỏ. Lấy số năm chia cho bốn, có hết không? Nếu hết thì đó là năm nhuận, như năm 2028. Nếu năm đó tận cùng bằng 00, bạn phải thử chia cho 400 nữa. Năm 2000 thì được, năm 2100 thì không.\n\nCòn nếu bạn sinh ngày 29 tháng 2 thì sao? Mỗi năm bạn vẫn thêm một tuổi. Vào những năm không nhuận, bạn có thể mừng sinh nhật ngày 28 tháng 2 hoặc ngày 1 tháng 3.",
       "adult": "Quy tắc bốn năm một lần đã có hơn 2.000 năm tuổi. Julius Caesar đưa nó vào lịch La Mã. Trước khi bắt đầu, phải sắp xếp lại lịch cho đúng đã. Vì vậy năm 46 trước Công nguyên được kéo dài tới 445 ngày. Chắc hẳn người ta thấy nó dài vô tận!\n\nNhưng Trái Đất không cần thêm đúng sáu giờ. Thật ra ít hơn khoảng mười một phút. Nghe thì chẳng đáng gì. Vậy mà sau 128 năm, nó cộng lại thành cả một ngày. Đến thế kỷ 16, lịch đã lệch mười ngày so với Mặt Trời.\n\nVì thế Giáo hoàng Gregory XIII ra lệnh sửa lịch vào năm 1582. Ở Ý, Tây Ban Nha và vài nước khác, sau thứ Năm ngày 4 tháng 10 là thứ Sáu ngày 15 tháng 10. Mười ngày ấy không hề có trên lịch. Không ai mất đi chút thời gian nào trong đời, chỉ có con số nhảy vọt. Quy tắc mới cho những năm tận cùng bằng 00 giúp lịch không bị sai nhanh như trước nữa.\n\nKhông phải nước nào cũng làm theo ngay. Hy Lạp là nước cuối cùng ở châu Âu, mãi đến năm 1923 mới đổi. Thụy Điển thì rối đến mức từng có một ngày 30 tháng 2, vào năm 1712.\n\nNhân tiện, năm nhuận làm ngày sinh nhật của bạn nhảy cóc. Bình thường, mỗi năm nó dời đi một ngày trong tuần, ví dụ từ thứ Hai sang thứ Ba. Khi có ngày nhuận xen vào, nó nhảy qua một ngày. Tên tiếng Anh “leap year”, tức “năm nhảy”, có lẽ từ đó mà ra.",
-      "deep_dive": "Đằng sau năm nhuận là một bài toán không ai giải được trọn vẹn. Vòng tự quay của Trái Đất và đường bay quanh Mặt Trời chẳng liên quan gì đến nhau. Vì thế một năm không phải là một số ngày tròn, mà là khoảng 365,2422 ngày. Trong khi đó, lịch chỉ đếm được ngày trọn vẹn.\n\nVì vậy quy tắc nào cũng là một mẹo. Nếu cứ bốn năm thêm một ngày thì trung bình là 365,25 ngày, dài quá. Nếu trong 400 năm bỏ đi ba ngày nhuận, ta được 365,2425 ngày. Ý tưởng này chủ yếu là của bác sĩ người Ý Aloysius Lilius, còn nhà toán học Christopher Clavius hoàn thiện và bảo vệ nó. Phần còn sai là khoảng một ngày trong 3.000 năm. Vậy người ở tương lai xa sẽ phải tự quyết định làm gì với ngày đó.\n\nLịch âm dùng để tính ngày Tết cũng gặp rắc rối ấy, chỉ có điều lớn hơn. Mười hai tháng, tính từ trăng non đến trăng non, dài khoảng 354 ngày, ít hơn một năm bốn mùa mười một ngày. Vì thế cứ hai hoặc ba năm, người ta thêm hẳn một tháng nhuận, tổng cộng bảy lần trong 19 năm. Người Babylon đã dùng chu kỳ 19 năm này từ hơn 2.500 năm trước.\n\nCác hành tinh khác sẽ cần quy tắc riêng. Trên sao Hỏa, một năm dài khoảng 668,6 ngày sao Hỏa. Nếu có người sống ở đó và dùng cùng một mẹo, họ sẽ có nhiều năm nhuận hơn năm thường: mười năm thì sáu năm nhuận.\n\nQuy tắc của chúng ta cũng không dùng được mãi mãi. Qua hàng triệu năm, Trái Đất quay chậm dần, nên ngày dài ra, và một năm chứa được ít ngày hơn. Còn bây giờ, bạn chỉ cần nhớ một câu: chia cho bốn, và cẩn thận với những năm chẵn trăm."
+      "deep_dive": "Đằng sau năm nhuận là một bài toán không ai giải được trọn vẹn. Vòng tự quay của Trái Đất và đường bay quanh Mặt Trời chẳng liên quan gì đến nhau. Vì thế một năm không phải là một số ngày tròn, mà là khoảng 365,2422 ngày. Trong khi đó, lịch chỉ đếm được ngày trọn vẹn.\n\nVì vậy quy tắc nào cũng là một mẹo. Nếu cứ bốn năm thêm một ngày thì trung bình là 365,25 ngày, dài quá. Nếu trong 400 năm bỏ đi ba ngày nhuận, ta được 365,2425 ngày. Ý tưởng này chủ yếu là của bác sĩ người Ý Aloysius Lilius, còn nhà toán học Christopher Clavius hoàn thiện và bảo vệ nó. Phần còn sai là khoảng một ngày trong 3.000 năm. Vậy người ở tương lai xa sẽ phải tự quyết định làm gì với ngày đó.\n\nLịch âm dùng để tính ngày Tết cũng gặp rắc rối ấy, chỉ có điều lớn hơn. Mười hai tháng, tính từ trăng non đến trăng non, dài khoảng 354 ngày, ít hơn một năm bốn mùa mười một ngày. Vì thế cứ hai hoặc ba năm, người ta thêm hẳn một tháng nhuận, tổng cộng bảy lần trong 19 năm. Người Babylon đã dùng chu kỳ 19 năm này từ hơn 2.500 năm trước.\n\nCác hành tinh khác sẽ cần quy tắc riêng. Trên Sao Hỏa, một năm dài khoảng 668,6 ngày Sao Hỏa. Nếu có người sống ở đó và dùng cùng một mẹo, họ sẽ có nhiều năm nhuận hơn năm thường: mười năm thì sáu năm nhuận.\n\nQuy tắc của chúng ta cũng không dùng được mãi mãi. Qua hàng triệu năm, Trái Đất quay chậm dần, nên ngày dài ra, và một năm chứa được ít ngày hơn. Còn bây giờ, bạn chỉ cần nhớ một câu: chia cho bốn, và cẩn thận với những năm chẵn trăm."
     }
   },
   "didYouKnow": {
     "en": "On Mars, leap years would be more common than ordinary years: about six in every ten!",
-    "vi": "Trên sao Hỏa, năm nhuận sẽ nhiều hơn cả năm thường: cứ mười năm thì có khoảng sáu năm nhuận!"
+    "vi": "Trên Sao Hỏa, năm nhuận sẽ nhiều hơn cả năm thường: cứ mười năm thì có khoảng sáu năm nhuận!"
   },
   "words": [
     {
@@ -145,7 +145,7 @@
       "choices": [
         {
           "en": "On Mars",
-          "vi": "Trên sao Hỏa"
+          "vi": "Trên Sao Hỏa"
         },
         {
           "en": "In Rome",
@@ -159,7 +159,7 @@
       "correct": 0,
       "why": {
         "en": "A year on Mars has about half a day left over.",
-        "vi": "Một năm trên sao Hỏa thừa ra khoảng nửa ngày."
+        "vi": "Một năm trên Sao Hỏa thừa ra khoảng nửa ngày."
       }
     }
   ],
