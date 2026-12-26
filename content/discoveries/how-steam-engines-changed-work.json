@@ -1,0 +1,208 @@
+{
+  "slug": "how-steam-engines-changed-work",
+  "category": "history",
+  "color": "ember",
+  "icon": "⚙️",
+  "title": {
+    "en": "How Did Steam Engines Change Work?",
+    "vi": "Máy hơi nước đổi thay việc làm ra sao?"
+  },
+  "hook": {
+    "en": "The machine that changed the world began with a wet job deep under the ground.",
+    "vi": "Cỗ máy làm thay đổi thế giới khởi đầu bằng một việc ướt át sâu dưới lòng đất."
+  },
+  "search": {
+    "en": [
+      "machine",
+      "factory",
+      "coal",
+      "mine",
+      "James Watt",
+      "pump",
+      "invention",
+      "horsepower"
+    ],
+    "vi": [
+      "nhà máy",
+      "công nhân",
+      "than đá",
+      "hầm mỏ",
+      "James Watt",
+      "phát minh",
+      "mã lực"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A huge old steam engine in a museum. Two gear wheels turn a black flywheel that is much taller than a person",
+      "vi": "Một động cơ hơi nước cổ khổng lồ trong bảo tàng. Hai bánh răng làm quay chiếc bánh đà màu đen cao hơn hẳn một người"
+    },
+    "credit": "David Maciulaitis",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine,_Sydney_Powerhouse_Museum,_2014_(15240699214).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What was the first big job of steam engines, more than 300 years ago?",
+      "vi": "Hơn 300 năm trước, việc lớn đầu tiên của động cơ hơi nước là gì?"
+    },
+    "choices": [
+      {
+        "en": "Drying wet laundry",
+        "vi": "Hong khô quần áo"
+      },
+      {
+        "en": "Pumping water out of mines",
+        "vi": "Bơm nước ra khỏi hầm mỏ"
+      },
+      {
+        "en": "Turning a merry-go-round for kids",
+        "vi": "Quay đu quay cho trẻ em"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Deep coal mines filled up with water. The engines pumped day and night, so miners could dig on.",
+      "vi": "Mỏ than đào sâu thì bị ngập nước. Động cơ bơm nước lên để thợ mỏ đào tiếp."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "When water boils, it turns into steam. Steam needs much more room than water, so it can push things. People built a machine that uses this: the steam engine!\n\nIts first big job was in coal mines. The mines kept filling up with water. Horses had to pump it out, and they got tired. The steam engine did not. It only needed fire and water.\n\nLater, steam engines turned the wheels of factories. They could spin thread and grind flour, all day long.",
+      "explorer": "In 1712 a metal worker named Thomas Newcomen set up a huge engine at a coal mine in England. Water was always running into the mine, and pumping with horses was expensive. His engine pumped it out with the help of steam.\n\nIt was a hungry machine, though, and burned mountains of coal. Fifty years later James Watt had to repair a small model of it at a university in Scotland. He saw the mistake: the same cylinder was heated up and cooled down again at every stroke. So he let the steam cool in a separate container. His engine needed only about half as much coal.\n\nThen he made it turn wheels. Until then, many mills had stood beside rivers, because water drove them. Now a factory could be built almost anywhere, even in the middle of a city. More and more people left their villages to work there.",
+      "adult": "James Watt did not invent the steam engine, although that is often said. The story that he got the idea from a boiling kettle is probably a legend too. More than a hundred of Thomas Newcomen's engines were already standing at mines in Britain and abroad before Watt was born.\n\nWhat Watt changed was the price of power. His separate condenser, an idea of 1765, saved about half the coal. In 1781 came a gear that turned the up-and-down movement into rotation. Now steam could do what water wheels, wind and horses had done before.\n\nCustomers wanted to know how many horses such an engine would replace. So Watt measured what a horse can do and calculated in horsepower. The London brewer Samuel Whitbread bought an engine to take the place of his horse wheel in 1785. It worked for over a hundred years and is now in a museum in Sydney.\n\nFor many people work itself became different. Families who had spun and woven at home now went to the mill. There the machine set the pace. A farmer's day had been long as well, but it followed the sun and the seasons. In the factory it began when the bell rang.",
+      "deep_dive": "The first engines were driven by air more than by steam. Newcomen let steam into a cylinder and then sprayed in cold water. The steam shrank back into drops and left almost nothing behind it. Now the ordinary air outside pressed the piston down. That is why engineers speak of an atmospheric engine. It moved about twelve times a minute, slowly but tirelessly.\n\nAround two thousand years ago people already knew that steam can move things. The Greek engineer Hero of Alexandria described a ball that spun when steam shot out of two bent pipes. As far as we know, it never did any work. A good idea alone does not change the world. Britain in the 1700s had deep mines that were flooding, plenty of cheap coal, and craftsmen who could build large cylinders. Even so, Watt waited years before a cannon maker, John Wilkinson, was able to bore his cylinders exactly round.\n\nThe new power brought wealth, but it was shared very unevenly. Cotton mills ran for twelve hours a day and longer, and children worked in them too. A British law of 1819 forbade cotton mills to employ children under nine and limited older children to twelve hours a day. It was hardly enforced. Only the law of 1833 sent inspectors into the factories. The ten-hour day for women and young people followed in 1847, after long campaigns by the workers. Many rules that protect people at work today began with those struggles.\n\nCoal smoke darkened the cities. We now know that burning coal also adds carbon dioxide to the air and warms the climate.\n\nThe piston engine has almost disappeared from factories. Its idea is alive, however. In many power stations, coal, gas or the heat of a nuclear reactor turns water into steam. The steam drives a turbine, and the turbine drives a generator. When you switch on a lamp, there may well be steam at the other end of the line."
+    },
+    "vi": {
+      "kids": "Khi nước sôi, nó biến thành hơi. Hơi nước cần nhiều chỗ hơn nước rất nhiều, nên nó có thể đẩy đồ vật. Người ta đã chế tạo một cỗ máy dùng sức đẩy ấy: động cơ hơi nước!\n\nViệc lớn đầu tiên của nó là ở mỏ than. Hầm mỏ cứ bị ngập nước. Trước đó ngựa phải kéo máy bơm, mà ngựa thì biết mệt. Động cơ hơi nước không mệt. Nó chỉ cần lửa và nước.\n\nVề sau, động cơ hơi nước làm quay bánh xe trong nhà máy. Nó kéo sợi, xay bột suốt cả ngày.",
+      "explorer": "Năm 1712, một người thợ rèn tên là Thomas Newcomen dựng một cỗ máy khổng lồ tại mỏ than ở nước Anh. Nước cứ chảy vào hầm mỏ, mà dùng ngựa để bơm thì tốn kém. Cỗ máy của ông nhờ hơi nước mà bơm được nước ra.\n\nNhưng nó ngốn rất nhiều than. Khoảng năm mươi năm sau, James Watt phải sửa một mô hình nhỏ của cỗ máy này tại một trường đại học ở Scotland. Ông nhận ra chỗ dở: cùng một xi lanh mà mỗi lần máy chạy lại bị làm nóng rồi làm nguội. Thế là ông cho hơi nước ngưng lại trong một bình riêng. Máy của ông chỉ cần khoảng một nửa số than.\n\nRồi ông làm cho máy quay được bánh xe. Trước đó, nhiều xưởng phải nằm cạnh sông vì chạy bằng sức nước. Giờ đây nhà máy có thể xây ở hầu như bất cứ đâu, kể cả giữa thành phố. Ngày càng nhiều người rời làng quê để vào đó làm việc.",
+      "adult": "Nhiều người nói James Watt phát minh ra máy hơi nước, nhưng nói đúng ra thì ông đã cải tiến nó. Chuyện ông nảy ra ý tưởng khi nhìn ấm nước sôi có lẽ cũng chỉ là giai thoại. Trước khi Watt chào đời, hơn một trăm cỗ máy của Thomas Newcomen đã hoạt động ở các hầm mỏ trong và ngoài nước Anh.\n\nĐiều Watt làm thay đổi là giá của sức mạnh. Bình ngưng riêng, ý tưởng ông có từ năm 1765, giúp tiết kiệm khoảng một nửa số than. Năm 1781 có thêm bộ bánh răng biến chuyển động lên xuống thành chuyển động quay. Từ đó, hơi nước làm được những việc trước kia phải nhờ guồng nước, sức gió và ngựa.\n\nKhách hàng muốn biết một cỗ máy thay được bao nhiêu con ngựa. Vì thế Watt đo sức làm việc của ngựa và tính bằng mã lực, đơn vị mà ngày nay ta vẫn dùng cho xe máy, ô tô. Năm 1785, chủ xưởng bia Samuel Whitbread ở London lắp một cỗ máy để thay cho ngựa. Nó chạy hơn một trăm năm và nay nằm trong bảo tàng ở Sydney.\n\nVới nhiều người, bản thân công việc cũng khác đi. Những gia đình từng kéo sợi, dệt vải tại nhà nay đến nhà máy. Ở đó, máy móc quyết định nhịp làm việc. Ngày làm của nhà nông vốn cũng dài, nhưng thuận theo mặt trời và mùa vụ. Trong nhà máy, ngày làm bắt đầu khi chuông reo.",
+      "deep_dive": "Những cỗ máy đầu tiên chạy nhờ không khí nhiều hơn là nhờ hơi nước. Newcomen cho hơi nước vào xi lanh rồi phun nước lạnh. Hơi co lại thành giọt, để lại khoảng gần như chân không. Lúc ấy, áp suất khí quyển bên ngoài đẩy pít tông xuống. Vì vậy các kỹ sư gọi nó là động cơ khí quyển. Mỗi phút nó chạy khoảng mười hai nhịp, chậm mà không biết mệt.\n\nKhoảng hai nghìn năm trước, người ta đã biết hơi nước có thể làm đồ vật chuyển động. Hero, kỹ sư người Hy Lạp ở thành Alexandria, tả một quả cầu tự quay khi hơi phụt ra từ hai ống cong. Theo những gì ta biết, nó chưa bao giờ được dùng vào việc gì. Chỉ có ý tưởng hay thôi thì chưa đủ để thay đổi thế giới. Nước Anh thế kỷ 18 có những mỏ sâu bị ngập, có nhiều than giá rẻ, và có những người thợ đúc được xi lanh lớn. Dù vậy, Watt vẫn phải chờ nhiều năm, cho đến khi John Wilkinson, người chuyên làm súng đại bác, khoan được xi lanh thật tròn.\n\nNguồn sức mạnh mới đem lại của cải, nhưng chia rất không đều. Các nhà máy bông chạy mười hai giờ mỗi ngày hoặc hơn, và trẻ em cũng phải làm việc trong đó. Một đạo luật năm 1819 ở Anh cấm nhà máy bông thuê trẻ dưới chín tuổi và giới hạn trẻ lớn hơn ở mức mười hai giờ một ngày. Luật ấy gần như không được thi hành. Phải đến luật năm 1833 mới có thanh tra vào tận nhà máy. Năm 1847, sau những cuộc vận động lâu dài của công nhân, phụ nữ và người trẻ tuổi được làm tối đa mười giờ. Nhiều quy định bảo vệ người lao động ngày nay bắt nguồn từ những cuộc đấu tranh đó.\n\nKhói than làm đen cả thành phố. Nay ta còn biết rằng đốt than thải khí carbon dioxide vào không khí và làm khí hậu nóng lên.\n\nĐộng cơ pít tông chạy bằng hơi nước gần như đã vắng bóng trong nhà máy. Nhưng ý tưởng của nó vẫn sống. Ở nhiều nhà máy điện, kể cả nhiệt điện than tại Việt Nam, người ta đun nước thành hơi. Hơi nước làm quay tua bin, tua bin làm quay máy phát điện. Khi bạn bật đèn, rất có thể ở đầu kia đường dây đang có hơi nước."
+    }
+  },
+  "didYouKnow": {
+    "en": "Factory workers had to be on time, but alarm clocks were expensive. So some people had a special job: they tapped on bedroom windows with a long stick to wake the workers!",
+    "vi": "Công nhân phải đi làm đúng giờ mà đồng hồ báo thức thì đắt. Thế là có người làm nghề đánh thức: họ dùng cây gậy dài gõ vào cửa sổ phòng ngủ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "steam",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "The hot gas that water turns into when it boils.",
+        "vi": "Chất khí nóng mà nước biến thành khi sôi."
+      }
+    },
+    {
+      "term": {
+        "en": "mine",
+        "vi": "hầm mỏ"
+      },
+      "meaning": {
+        "en": "A deep place where people dig out coal or metal.",
+        "vi": "Nơi đào sâu dưới đất để lấy than hoặc kim loại."
+      }
+    },
+    {
+      "term": {
+        "en": "horsepower",
+        "vi": "mã lực"
+      },
+      "meaning": {
+        "en": "A measure of how strong an engine is.",
+        "vi": "Đơn vị đo sức mạnh của động cơ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the steam engine need to do its work?",
+        "vi": "Động cơ hơi nước cần gì để làm việc?"
+      },
+      "choices": [
+        {
+          "en": "Hay and carrots",
+          "vi": "Cỏ khô và cà rốt"
+        },
+        {
+          "en": "Moonlight",
+          "vi": "Ánh trăng"
+        },
+        {
+          "en": "Fire and water",
+          "vi": "Lửa và nước"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Fire boils the water, and the steam makes the machine move.",
+        "vi": "Lửa đun sôi nước, và hơi nước làm máy chuyển động."
+      }
+    },
+    {
+      "question": {
+        "en": "How were some factory workers woken up in the morning?",
+        "vi": "Buổi sáng, một số công nhân được đánh thức bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "Someone tapped on the window",
+          "vi": "Có người gõ vào cửa sổ"
+        },
+        {
+          "en": "An elephant blew its trunk",
+          "vi": "Một chú voi thổi vòi"
+        },
+        {
+          "en": "Their beds tipped over",
+          "vi": "Giường tự lật nghiêng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The waker walked from house to house with a long stick.",
+        "vi": "Người đánh thức đi từ nhà này sang nhà khác với cây gậy dài."
+      }
+    }
+  ],
+  "related": [
+    "how-trains-began",
+    "why-pressure-cookers-are-fast",
+    "how-magnets-lift-trains",
+    "how-the-telegraph-worked"
+  ],
+  "sources": [
+    {
+      "title": "Institution of Mechanical Engineers: Raising water by fire",
+      "url": "https://imeche.org/news/news-article/raising-water-by-fire"
+    },
+    {
+      "title": "American Society of Mechanical Engineers: Newcomen Engine",
+      "url": "https://www.asme.org/about-asme/engineering-history/landmarks/70-newcomen-engine"
+    },
+    {
+      "title": "National Geographic Education: Industrial Revolution and Technology",
+      "url": "https://education.nationalgeographic.org/resource/industrial-revolution-and-technology/"
+    },
+    {
+      "title": "Wikipedia: Watt steam engine",
+      "url": "https://en.wikipedia.org/wiki/Watt_steam_engine"
+    },
+    {
+      "title": "Wikipedia: Newcomen atmospheric engine",
+      "url": "https://en.wikipedia.org/wiki/Newcomen_atmospheric_engine"
+    },
+    {
+      "title": "Wikipedia: Factory Acts",
+      "url": "https://en.wikipedia.org/wiki/Factory_Acts"
+    },
+    {
+      "title": "Wikipedia: Knocker-up",
+      "url": "https://en.wikipedia.org/wiki/Knocker-up"
+    }
+  ]
+}
