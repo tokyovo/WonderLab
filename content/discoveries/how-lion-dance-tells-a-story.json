@@ -1,0 +1,192 @@
+{
+  "slug": "how-lion-dance-tells-a-story",
+  "category": "history",
+  "color": "ember",
+  "icon": "🦁",
+  "title": {
+    "en": "What story does the lion dance tell?",
+    "vi": "Điệu múa lân kể câu chuyện gì?"
+  },
+  "hook": {
+    "en": "In many places a new lion may not dance until its eyes are painted.",
+    "vi": "Nhiều nơi, con lân mới phải được chấm mắt rồi mới được múa."
+  },
+  "search": {
+    "en": [
+      "drum",
+      "New Year",
+      "costume",
+      "luck",
+      "festival"
+    ],
+    "vi": [
+      "tiếng trống",
+      "Tết",
+      "Trung thu",
+      "may mắn",
+      "lễ hội"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a red dancing lion with big eyes. Two people's legs show under the cloth, and lanterns hang above.",
+      "vi": "Hình vẽ con lân đỏ mắt to đang múa. Dưới tấm vải lộ ra chân của hai người, phía trên treo đèn lồng."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What does the lion pluck and “eat” at a shop door at New Year?",
+      "vi": "Dịp Tết, con lân hái gì để “ăn” trước cửa tiệm?"
+    },
+    "choices": [
+      {
+        "en": "A head of lettuce",
+        "vi": "Một cây xà lách"
+      },
+      {
+        "en": "A roast chicken",
+        "vi": "Một con gà quay"
+      },
+      {
+        "en": "A bowl of milk",
+        "vi": "Một bát sữa"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "There is often a red packet of lucky money tied to the lettuce.",
+      "vi": "Người ta thường buộc thêm một bao lì xì vào cây rau."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Tung, tung, cheng! Here comes the lân, the lion of the Vietnamese festivals. Under the colorful cloth are two people. One moves the head. The other is the back and the tail.\n\nA round, laughing man with a fan walks beside the lion. His name is Ông Địa. An old story says that the lion was once wild and ruined the harvest. Ông Địa gave it a magic plant to eat, and it became gentle. Now the two bring good luck from door to door.",
+      "explorer": "The lion dance is a play without words. Watch the head. The lion sways, rolls its eyes and creeps closer like a curious cat. Drums, gongs and cymbals beat along with every step.\n\nIn many cities the high point is the “plucking of the greens.” A lettuce hangs above a door, often with a red packet. The lion creeps up, tests it and finally snatches it. The dancers may have to climb on each other's shoulders. That takes long training, so please do not copy it.\n\nIn Vietnam children know the dance best from Tết Trung Thu, the Mid-Autumn Festival. It came with Chinese settlers and became part of Vietnamese life. In 2025 the lion, lân and dragon dances of the Chinese community in Ho Chi Minh City were added to Vietnam's list of national heritage.",
+      "adult": "There is something odd about the most famous animal of Chinese festivals: lions are not native to China. The dance may have come from farther west, perhaps from India or Persia, along the routes through Central Asia. Even the Chinese word for lion may have a Persian root. At the Tang court, more than a thousand years ago, five huge lions in different colors performed with 140 singers, and poets still described the dance as foreign.\n\nThe lion we see most often today belongs to the south. The southern lion has a high forehead and a horn and was shaped in Guangdong province, close to the world of martial arts schools. Emigrants carried it to Southeast Asia and beyond. That explains the low stances, the kicks and the leaps.\n\nBefore its first performance, a new lion is “awakened.” Its eyes are dotted with paint in a small ceremony, and only then can it bring blessings.\n\nIn Vietnam the dance took on a character of its own. The animal is called lân, and Ông Địa goes with it, a cheerful man with a round belly and a paper fan. He is said to be a form of Maitreya, the laughing Buddha. In the legend he does not kill the beast. He feeds it, and evil turns into good. For a children's festival, it is hard to think of a better ending.",
+      "deep_dive": "Ask ten troupes where the lion dance began and you may hear ten stories. In one, villagers drove away a monster called Nian. In another, the Qianlong Emperor saw a wonderful animal in a dream and ordered it to be brought to life. Such tales explain why the dance feels right. They do not explain when it started.\n\nThe written traces are more modest. A commentary of the third century already mentions performers of “lion acts.” A text about the temples of Luoyang describes a lion walking in front of a Buddha statue in a procession, to clear away evil spirits. Detailed descriptions come from the Tang period. In 752 a lion dance was performed in Japan, when the great temple of Tōdai-ji in Nara was inaugurated. An old wooden lion mask with a movable jaw is still kept there.\n\nThe southern lion is much younger. A Singapore encyclopedia of Chinese culture dates it to the early Qing dynasty and links it with the town of Foshan. From there came a second style. Its founder in Heshan is said to have studied how cats move, and his lion has a flatter head, a mouth like a duck's bill and the steps of a cat. The colors have meanings as well, though they differ. In Singapore, heads in yellow, red and black recall heroes from the novel Romance of the Three Kingdoms. In Ho Chi Minh City, troupes say that black stands for youth and white for old age and the highest rank.\n\nVietnam has its own surprising witness: the woodcuts of Đông Hồ village. One of them shows toads performing the dance. So the lân was familiar enough to be joked about in a cheap print for the New Year.\n\nIt is tempting to ask which version is the real one. But a dance has no original that could be kept in a glass case. It exists only while two people breathe in the same rhythm under one cloth. Every troupe that teaches children to do it makes the tradition a little older, and at the same time new."
+    },
+    "vi": {
+      "kids": "Tùng, tùng, cheng! Lân tới rồi! Dưới lớp vải sặc sỡ có hai người. Một người điều khiển cái đầu. Người kia làm lưng và đuôi.\n\nĐi bên lân là một ông bụng tròn, cười toe toét, tay phe phẩy quạt. Đó là Ông Địa. Truyện xưa kể rằng ngày trước lân rất hung dữ, hay phá mùa màng. Ông Địa cho nó ăn cỏ linh chi, thế là nó hóa hiền. Từ đó, cả hai cùng đi khắp nhà này nhà khác để mang may mắn đến.",
+      "explorer": "Múa lân là một vở kịch không lời. Hãy nhìn cái đầu. Con lân lắc lư, đảo mắt, rón rén như chú mèo tò mò. Trống, chiêng và chũm chọe hòa theo từng bước chân.\n\nỞ nhiều thành phố, đoạn hay nhất là màn “hái xanh”, hay hái lộc. Một cây xà lách treo trên cửa, thường kèm bao lì xì. Lân mon men lại gần, thử vài lần, cuối cùng chộp lấy. Có khi người múa phải đứng lên vai nhau. Muốn làm được phải tập rất lâu, nên bạn đừng bắt chước nhé.\n\nỞ Việt Nam, trẻ em quen múa lân nhất vào Tết Trung thu. Điệu múa theo chân người Hoa đến rồi trở thành một phần của đời sống người Việt. Năm 2025, nghệ thuật Lân-Sư-Rồng của người Hoa ở Thành phố Hồ Chí Minh được đưa vào danh mục di sản văn hóa phi vật thể quốc gia.",
+      "adult": "Con vật nổi tiếng nhất trong lễ hội Trung Hoa có một điều lạ: sư tử không phải loài bản địa của Trung Quốc. Điệu múa có thể đến từ phía tây, có lẽ từ Ấn Độ hay Ba Tư, theo những con đường qua Trung Á. Ngay cả từ chỉ sư tử trong tiếng Hán cũng có thể có gốc Ba Tư. Ở triều đình nhà Đường, hơn một nghìn năm trước, năm con sư tử khổng lồ khác màu biểu diễn cùng 140 ca công, và các nhà thơ vẫn tả đó là điệu múa ngoại quốc.\n\nCon lân ta hay gặp ngày nay thuộc về phương nam. Lân phương nam trán cao, có sừng, thành hình ở tỉnh Quảng Đông, gần gũi với các võ đường. Người di cư mang nó đến Đông Nam Á và xa hơn nữa. Vì thế mới có những thế đứng tấn, cú đá và bước nhảy.\n\nTrước buổi diễn đầu tiên, con lân mới được “đánh thức”. Người ta làm lễ chấm mắt cho nó, rồi nó mới ban phúc được.\n\nỞ Việt Nam, điệu múa có nét riêng. Con vật được gọi là lân, đi cùng nó là Ông Địa vui vẻ, bụng tròn, tay cầm quạt giấy. Người ta cho rằng ông là hiện thân của Phật Di Lặc hay cười. Trong truyền thuyết, ông không giết con thú. Ông cho nó ăn, và cái ác hóa thành cái thiện. Với một lễ hội của trẻ em, khó nghĩ ra cái kết nào đẹp hơn.",
+      "deep_dive": "Hỏi mười đoàn múa lân bắt đầu từ đâu, bạn có thể nghe mười câu chuyện. Trong truyện này, dân làng đuổi được con quái vật tên là Niên. Trong truyện khác, hoàng đế Càn Long nằm mơ thấy một con vật kỳ diệu rồi ra lệnh dựng lại nó. Những chuyện như thế giải thích vì sao điệu múa nghe thật hợp lý. Chúng không cho biết nó có từ khi nào.\n\nDấu vết trong sách vở thì khiêm tốn hơn. Một lời chú giải từ thế kỷ 3 đã nhắc đến người diễn “trò sư tử”. Một cuốn sách về chùa chiền ở Lạc Dương tả con sư tử đi trước tượng Phật trong đám rước để xua tà ma. Những đoạn tả kỹ thì có từ thời Đường. Năm 752, múa sư tử được biểu diễn ở Nhật Bản, khi ngôi chùa lớn Tōdai-ji ở Nara khánh thành. Ở đó vẫn còn giữ một chiếc mặt nạ sư tử cổ bằng gỗ, hàm cử động được.\n\nLân phương nam trẻ hơn nhiều. Một bách khoa thư về văn hóa người Hoa ở Singapore cho rằng nó có từ đầu thời Thanh và gắn nó với đất Phật Sơn. Từ đó sinh ra phong cách thứ hai. Người sáng lập ở Hạc Sơn được kể là đã học theo dáng đi của mèo, nên lân của ông đầu dẹt hơn, miệng như mỏ vịt, còn bước chân là của mèo. Màu sắc cũng có ý nghĩa, tuy mỗi nơi một khác. Ở Singapore, đầu lân vàng, đỏ và đen gợi nhớ các anh hùng trong Tam quốc diễn nghĩa. Ở Thành phố Hồ Chí Minh, các đoàn cho rằng màu đen là tuổi trẻ, còn màu trắng là tuổi già và vị trí cao nhất.\n\nViệt Nam có một nhân chứng bất ngờ của riêng mình: tranh khắc gỗ Đông Hồ. Có bức vẽ cảnh cóc múa lân. Vậy là lân đã quen thuộc đến mức được đem ra đùa vui trong một bức tranh Tết bình dân.\n\nTa dễ muốn hỏi phiên bản nào mới là thật. Nhưng một điệu múa không có bản gốc để cất trong tủ kính. Nó chỉ tồn tại khi hai con người cùng một nhịp thở dưới một tấm vải. Mỗi đoàn dạy trẻ em múa lân đều làm cho truyền thống già thêm một chút, và đồng thời mới lại."
+    }
+  },
+  "didYouKnow": {
+    "en": "An old Vietnamese folk picture from Đông Hồ village shows a troupe of toads doing the lion dance!",
+    "vi": "Có một bức tranh dân gian Đông Hồ vẽ cả đoàn cóc đang múa lân!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "troupe",
+        "vi": "đoàn múa"
+      },
+      "meaning": {
+        "en": "A group of performers who work together.",
+        "vi": "Nhóm người cùng tập và cùng biểu diễn."
+      }
+    },
+    {
+      "term": {
+        "en": "legend",
+        "vi": "truyền thuyết"
+      },
+      "meaning": {
+        "en": "An old story that many people tell, not known to be true.",
+        "vi": "Câu chuyện xưa nhiều người kể, không chắc có thật."
+      }
+    },
+    {
+      "term": {
+        "en": "lân",
+        "vi": "con lân"
+      },
+      "meaning": {
+        "en": "The lion-like festival animal in Vietnam.",
+        "vi": "Con vật giống sư tử trong các lễ hội ở Việt Nam."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How did Ông Địa make the wild lion gentle?",
+        "vi": "Ông Địa làm cho con lân hung dữ hóa hiền bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "He locked it in a cage",
+          "vi": "Ông nhốt nó vào chuồng"
+        },
+        {
+          "en": "He sang it to sleep",
+          "vi": "Ông hát ru nó ngủ"
+        },
+        {
+          "en": "He gave it a magic plant",
+          "vi": "Ông cho nó ăn cỏ linh chi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "That is how the old story explains why they dance together.",
+        "vi": "Truyện xưa giải thích như thế vì sao cả hai cùng múa."
+      }
+    },
+    {
+      "question": {
+        "en": "Who is under the colorful cloth of the lion?",
+        "vi": "Ai ở dưới lớp vải sặc sỡ của con lân?"
+      },
+      "choices": [
+        {
+          "en": "A real lion",
+          "vi": "Một con sư tử thật"
+        },
+        {
+          "en": "Two dancers",
+          "vi": "Hai người múa"
+        },
+        {
+          "en": "Ten drummers",
+          "vi": "Mười người đánh trống"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "One moves the head, the other is the back and the tail.",
+        "vi": "Một người điều khiển đầu, người kia làm lưng và đuôi."
+      }
+    }
+  ],
+  "related": [
+    "how-mooncakes-tell-a-story",
+    "mid-autumn-moon-tides",
+    "tet-lunar-calendar",
+    "vietnamese-water-puppetry"
+  ],
+  "sources": [
+    {
+      "title": "Nhân Dân newspaper: The art of the lân, lion and dragon dance",
+      "url": "https://special.nhandan.vn/thang-hoa-cung-nghe-thuat-mua-lan-su-rong/index.html"
+    },
+    {
+      "title": "Culturepaedia, Singapore Chinese Cultural Centre: Southern lion dance",
+      "url": "https://culturepaedia.singaporeccc.org.sg/social-practices/southern-lion-dance/"
+    },
+    {
+      "title": "Báo Hà Tĩnh newspaper: The lion dance and the wish for peace",
+      "url": "https://baohatinh.vn/dieu-lan-su-mang-uoc-vong-yen-binh-post179027.html"
+    },
+    {
+      "title": "Wikipedia: Lion dance",
+      "url": "https://en.wikipedia.org/wiki/Lion_dance"
+    },
+    {
+      "title": "Wikipedia (Vietnamese): Múa lân - sư - rồng",
+      "url": "https://vi.wikipedia.org/wiki/Múa_lân"
+    }
+  ]
+}

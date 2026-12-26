@@ -1,0 +1,196 @@
+{
+  "slug": "why-moths-circle-lights",
+  "category": "nature",
+  "color": "night",
+  "icon": "💡",
+  "title": {
+    "en": "Why Moths Circle Lights",
+    "vi": "Vì sao bướm đêm lượn quanh đèn?"
+  },
+  "hook": {
+    "en": "Around and around the lamp they go. Slow-motion films show what the moths are doing.",
+    "vi": "Bướm đêm cứ lượn mãi quanh bóng đèn. Phim quay chậm cho thấy chúng đang làm gì."
+  },
+  "search": {
+    "en": [
+      "moth",
+      "lamp",
+      "night",
+      "insect",
+      "street light",
+      "light bulb",
+      "butterfly",
+      "dragonfly"
+    ],
+    "vi": [
+      "ngài",
+      "côn trùng",
+      "ban đêm",
+      "đèn đường",
+      "bóng đèn",
+      "thiêu thân",
+      "chuồn chuồn"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "One flying insect at night, shown many times in one picture. Its white shapes form a ring just below a hanging light bulb. Two blue arrows show the direction.",
+      "vi": "Một con côn trùng bay trong đêm, được ghép nhiều lần vào một bức ảnh. Những bóng trắng của nó xếp thành vòng ngay dưới bóng đèn treo. Hai mũi tên xanh chỉ hướng bay."
+    },
+    "credit": "Samuel Fabian and colleagues, Nature Communications (cropped)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.nature.com/articles/s41467-024-44785-3"
+  },
+  "guess": {
+    "question": {
+      "en": "What does a moth keep doing while it flies around a lamp?",
+      "vi": "Khi bay quanh bóng đèn, bướm đêm cứ làm mãi một việc. Đó là việc gì?"
+    },
+    "choices": [
+      {
+        "en": "Warming its wings",
+        "vi": "Sưởi ấm đôi cánh"
+      },
+      {
+        "en": "Turning its back to the light",
+        "vi": "Quay lưng về phía đèn"
+      },
+      {
+        "en": "Steering by it like the Moon",
+        "vi": "Tưởng đèn là Mặt Trăng để dò đường"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "At night the sky used to be the brightest thing around. Back to the light meant right side up. Near a lamp, the same trick makes a moth turn and turn.",
+      "vi": "Ngày xưa, ban đêm bầu trời là nơi sáng nhất. Cứ quay lưng về phía sáng là bay đúng chiều. Gần bóng đèn, mẹo ấy lại khiến bướm đêm xoay vòng mãi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How does a moth know which way is up? At night the sky is a little brighter than the ground. So a moth keeps its back to the brightest side. Then it flies the right way up.\n\nBut then people made lamps! A moth comes close and tips its back toward the bulb. Tipping makes it turn. So it goes around and around.\n\nScientists think the moth is not in love with the lamp. It is mixed up! You can help: turn off lights you do not need.",
+      "explorer": "People have told many stories about moths and lamps. Maybe they like the heat? But cool LED lights catch them too. Maybe they think the lamp is the Moon? Then they should spiral in and hit it, and mostly they do not.\n\nSo researchers filmed insects around lights with very fast cameras, in a laboratory in London and in a forest in Costa Rica. Again and again they saw the same thing: the insects turned their backs to the light.\n\nUnder the open sky, this keeps an insect level. Next to a bulb, it goes wrong in three ways. An insect beside the lamp leans over and flies in circles. One that passes underneath climbs until it runs out of speed. One that flies over the top flips onto its back and falls.\n\nIt is not only moths. Dragonflies tipped toward the light as well, and honeybees could not keep flying when the light came from below.",
+      "adult": "“Like a moth to a flame” is an old saying, and it is probably wrong about the moth.\n\nIn 2024 a team from London and Florida published detailed measurements of how insects move in the air around lamps. They filmed wild insects in Costa Rica and put featherlight markers on moths and dragonflies in the laboratory. Hardly any flew straight at the lamp. They flew past it, sideways, with their backs tilted toward it.\n\nBacks to the brightest side: that is a reflex found in most flying insects. A small animal that twists through the air cannot easily feel which way is down. For millions of years, though, the sky was brighter than the ground, even at night. Turning your back to it was a safe bet until someone hung up a lamp.\n\nThe team tested the idea with a white sheet. With the lamp shining up at a sheet stretched overhead, the insects had a glowing ceiling, a bit like the sky, and flew along under it normally. With the sheet on the ground, they flipped over and crashed.\n\nCircling costs a moth its night. It does not feed, it gets tired, and bats and other hunters find it easily. Lights that are shaded, pointed down, dimmed or simply switched off give the night back.",
+      "deep_dive": "A reflex called the dorsal light response keeps the upper side of an insect, its dorsum, toward the brightest part of its view. Biologists have known it for a long time from insects held on a tether. What it does in free flight near a lamp was hard to see, because small, fast animals in the dark are difficult to track.\n\nThe 2024 study combined two methods. In Costa Rica, paired high-speed cameras recorded 477 clips of wild insects from ten orders. In London, motion-capture cameras followed moths and dragonflies that carried tiny markers, so that the tilt of the body could be measured. Near a bulb, common darter dragonflies and yellow underwing moths leaned over by about 45 degrees on average, instead of 12 to 14. The lean pointed to the lamp. As in an airplane, banking bends the path, and the path becomes an orbit. A computer model with this one rule produced similar loops.\n\nThe older ideas did badly. Insects that were steering by a false Moon should hold the lamp at a fixed angle and spiral in. Instead, they readily flew with it on either side. Heat cannot explain LEDs, which give off almost no warmth as radiation.\n\nTwo things remain open. Oleander hawk moths and tiny vinegar flies flew undisturbed over a light in the laboratory, and nobody knows why. And the cameras covered only a few meters. What brings insects near a lamp in the first place is another question.\n\nRadar gives a hint. In a study from Germany, also from 2024, 95 moths with small transponders were released among six street lamps, each 85 meters away. The researchers had expected most of them to fly to a lamp. Only about 4 percent did. Yet the flight paths were more winding than usual, even outside the lit area. So lamps may trap mainly those insects that happen to pass close by, while disturbing many more without anyone noticing."
+    },
+    "vi": {
+      "kids": "Làm sao bướm đêm biết bên nào là phía trên? Ban đêm, bầu trời sáng hơn mặt đất một chút. Vì thế bướm đêm luôn quay lưng về phía sáng nhất. Thế là nó bay đúng chiều.\n\nRồi con người làm ra đèn! Bướm đêm bay đến gần và nghiêng lưng về phía bóng đèn. Cứ nghiêng là bị lượn vòng. Nó nghiêng rồi lượn, nghiêng rồi lượn, hết vòng này đến vòng khác.\n\nTheo các nhà khoa học, có lẽ bướm đêm chẳng hề mê ánh đèn. Nó chỉ bị rối thôi! Bạn có thể giúp nó: hãy tắt những bóng đèn không cần dùng.",
+      "explorer": "Người ta kể nhiều chuyện về bướm đêm và ánh đèn. Hay là chúng thích hơi ấm? Nhưng đèn LED mát lạnh cũng làm chúng mắc kẹt. Hay chúng tưởng đèn là Mặt Trăng? Nếu vậy, chúng phải lượn xoáy vào rồi đâm trúng đèn, mà phần lớn lại không như thế.\n\nCác nhà nghiên cứu bèn dùng máy quay cực nhanh để quay côn trùng bay quanh đèn, trong phòng thí nghiệm ở London và trong rừng ở Costa Rica. Hết lần này đến lần khác, họ thấy cùng một điều: côn trùng quay lưng về phía ánh sáng.\n\nDưới bầu trời, thói quen này giúp côn trùng bay thăng bằng. Bên cạnh bóng đèn, nó gây ra ba kiểu rắc rối. Con bay ngang đèn thì nghiêng mình và lượn vòng. Con bay bên dưới thì ngóc lên cao cho đến khi hết đà. Con bay phía trên thì lật ngửa rồi rơi xuống.\n\nKhông chỉ có bướm đêm. Chuồn chuồn cũng nghiêng về phía đèn, còn ong mật thì không bay nổi khi ánh sáng chiếu từ dưới lên.",
+      "adult": "Người Việt có câu “như thiêu thân lao vào lửa”. Hình ảnh ấy rất hay, nhưng có lẽ chưa đúng với con thiêu thân.\n\nNăm 2024, một nhóm nghiên cứu ở London và Florida công bố những số đo chi tiết về cách côn trùng chuyển động trong không trung quanh ánh đèn. Họ quay phim côn trùng hoang dã ở Costa Rica, và gắn những mốc nhẹ như lông lên bướm đêm và chuồn chuồn trong phòng thí nghiệm. Hầu như không con nào bay thẳng vào đèn. Chúng bay ngang qua, lưng nghiêng về phía đèn.\n\nQuay lưng về phía sáng nhất là một phản xạ có ở hầu hết côn trùng biết bay. Một con vật nhỏ đang lượn lách trên không khó mà cảm nhận được đâu là phía dưới. Thế nhưng suốt hàng triệu năm, bầu trời luôn sáng hơn mặt đất, kể cả ban đêm. Quay lưng về phía trời là cách chắc ăn, cho đến khi có người treo lên một ngọn đèn.\n\nNhóm nghiên cứu thử lại ý tưởng này bằng một tấm vải trắng. Khi đèn chiếu lên tấm vải căng phía trên, côn trùng có một cái trần phát sáng hơi giống bầu trời, và chúng bay bên dưới bình thường. Khi tấm vải trải dưới đất, chúng lật nhào và rơi xuống.\n\nLượn quanh đèn khiến bướm đêm mất cả một đêm. Nó không kiếm ăn được, kiệt sức, lại dễ bị dơi và các loài săn mồi khác phát hiện. Chỉ cần che đèn, chiếu đèn xuống dưới, giảm độ sáng hoặc tắt hẳn là ta trả lại màn đêm cho chúng.",
+      "deep_dive": "Có một phản xạ giữ cho mặt lưng của côn trùng luôn hướng về phần sáng nhất trong tầm nhìn, gọi là phản xạ quay lưng về phía sáng. Các nhà sinh học biết nó từ lâu nhờ quan sát những con côn trùng bị buộc giữ lại. Nhưng khi bay tự do gần đèn thì nó hoạt động ra sao? Điều đó rất khó thấy, vì theo dõi những con vật nhỏ, bay nhanh trong bóng tối không hề dễ.\n\nNghiên cứu năm 2024 kết hợp hai cách. Ở Costa Rica, từng cặp máy quay tốc độ cao ghi lại 477 đoạn phim về côn trùng hoang dã thuộc mười bộ. Ở London, hệ thống bắt chuyển động theo dõi bướm đêm và chuồn chuồn mang những mốc tí hon, nhờ đó đo được độ nghiêng của cơ thể. Gần bóng đèn, chuồn chuồn và một loài bướm đêm cánh vàng nghiêng trung bình khoảng 45 độ, thay vì 12 đến 14 độ như lúc thường. Chúng nghiêng về phía đèn. Cũng như máy bay, hễ nghiêng cánh là đường bay cong lại, và đường cong ấy khép thành vòng. Một mô hình máy tính chỉ dùng đúng quy tắc này cũng tạo ra những vòng lượn tương tự.\n\nCác ý tưởng cũ không khớp lắm. Nếu nhầm đèn với Mặt Trăng, côn trùng phải giữ đèn ở một góc cố định rồi xoáy dần vào trong. Thực tế, chúng bay với ngọn đèn ở bên nào cũng được. Hơi nóng cũng không giải thích được đèn LED, vì loại đèn này hầu như không tỏa nhiệt ra xung quanh dưới dạng bức xạ.\n\nCòn hai điều chưa rõ. Trong phòng thí nghiệm, một loài bướm đêm tên là ngài trúc đào và loài ruồi giấm bé xíu vẫn bay bình thường phía trên đèn, và chưa ai biết vì sao. Hơn nữa, máy quay chỉ nhìn được trong phạm vi vài mét. Điều gì đưa côn trùng đến gần đèn ngay từ đầu lại là một câu hỏi khác.\n\nRadar cho ta một gợi ý. Trong một nghiên cứu ở Đức, cũng năm 2024, 95 con bướm đêm mang thiết bị phát tín hiệu nhỏ được thả giữa sáu ngọn đèn đường, mỗi ngọn cách 85 mét. Các nhà nghiên cứu cứ nghĩ phần lớn sẽ bay đến đèn. Kết quả chỉ khoảng 4 phần trăm làm thế. Dù vậy, đường bay của chúng ngoằn ngoèo hơn bình thường, kể cả ở ngoài vùng sáng. Như vậy, có lẽ đèn chủ yếu giữ chân những con tình cờ bay ngang gần đó, đồng thời làm rối thêm nhiều con khác mà không ai để ý."
+    }
+  },
+  "didYouKnow": {
+    "en": "Researchers in Germany let 95 moths with tiny radar tags fly among six street lamps. They thought most would go to a lamp. Only about 4 in every 100 did!",
+    "vi": "Ở Đức, các nhà nghiên cứu thả 95 con bướm đêm mang thẻ radar tí hon giữa sáu ngọn đèn đường. Họ tưởng phần lớn sẽ bay đến đèn. Vậy mà cứ 100 con chỉ có khoảng 4 con làm thế!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "moth",
+        "vi": "bướm đêm"
+      },
+      "meaning": {
+        "en": "A relative of butterflies. Most kinds fly at night.",
+        "vi": "Họ hàng của bướm ngày. Phần lớn các loài bay vào ban đêm. Còn gọi là ngài."
+      }
+    },
+    {
+      "term": {
+        "en": "reflex",
+        "vi": "phản xạ"
+      },
+      "meaning": {
+        "en": "Something the body does by itself, without thinking.",
+        "vi": "Việc cơ thể tự làm ngay mà không cần nghĩ."
+      }
+    },
+    {
+      "term": {
+        "en": "light pollution",
+        "vi": "ô nhiễm ánh sáng"
+      },
+      "meaning": {
+        "en": "Too much lamp light at night, which disturbs animals and people.",
+        "vi": "Tình trạng ban đêm có quá nhiều ánh đèn, gây phiền cho động vật và con người."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Before there were lamps, what helped moths fly the right way up at night?",
+        "vi": "Khi chưa có đèn, điều gì giúp bướm đêm bay đúng chiều trong đêm?"
+      },
+      "choices": [
+        {
+          "en": "The bright sky above them",
+          "vi": "Bầu trời sáng phía trên"
+        },
+        {
+          "en": "The smell of flowers below",
+          "vi": "Mùi hoa ở phía dưới"
+        },
+        {
+          "en": "The calls of other moths",
+          "vi": "Tiếng gọi của bạn cùng loài"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Even at night the sky is a little brighter than the ground, so it shows which way is up.",
+        "vi": "Ngay cả ban đêm, bầu trời vẫn sáng hơn mặt đất một chút, nên cho biết đâu là phía trên."
+      }
+    },
+    {
+      "question": {
+        "en": "95 moths flew among street lamps in Germany. How many went to a lamp?",
+        "vi": "Ở Đức, 95 con bướm đêm bay giữa những ngọn đèn đường. Bao nhiêu con bay đến đèn?"
+      },
+      "choices": [
+        {
+          "en": "Every single one",
+          "vi": "Tất cả, không trừ con nào"
+        },
+        {
+          "en": "About half of them",
+          "vi": "Khoảng một nửa"
+        },
+        {
+          "en": "Only a few",
+          "vi": "Chỉ vài con"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "About 4 in 100 did. Lamps seem to catch mostly the insects that come very close.",
+        "vi": "Cứ 100 con chỉ có khoảng 4 con. Có vẻ đèn chủ yếu giữ chân những con bay đến rất gần."
+      }
+    }
+  ],
+  "related": [
+    "why-fireflies-glow",
+    "how-bats-see-with-sound",
+    "how-monarchs-pass-on-the-way",
+    "how-dragonflies-catch-prey"
+  ],
+  "sources": [
+    {
+      "title": "Nature Communications: Why flying insects gather at artificial light",
+      "url": "https://www.nature.com/articles/s41467-024-44785-3"
+    },
+    {
+      "title": "Imperial College London: Flying insects trapped by artificial light",
+      "url": "https://www.imperial.ac.uk/news/251217/flying-insects-become-disorientated-trapped-artificial/"
+    },
+    {
+      "title": "The Conversation: Why insects circle lights at night",
+      "url": "https://theconversation.com/the-surprising-reason-why-insects-circle-lights-at-night-they-lose-track-of-the-sky-221387"
+    },
+    {
+      "title": "University of Würzburg: Streetlights and moth flight",
+      "url": "https://www.eurekalert.org/news-releases/1060683"
+    }
+  ]
+}

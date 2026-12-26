@@ -63,7 +63,7 @@ export const howMusicMakesSound = defineWonder({
     },
   ],
   badge: t("Sound Catcher", "Thợ săn âm thanh"),
-  together: t("Stretch a rubber band around an open box and pluck it gently. Now pinch it in the middle and pluck one half. What happens to the note?", "Căng một sợi dây chun quanh chiếc hộp không nắp rồi gảy nhẹ. Sau đó giữ chặt ở giữa và gảy một nửa. Nốt nhạc thay đổi thế nào?"),
+  together: t("Stretch a rubber band around an open box and pluck it gently. Now pinch it in the middle and pluck one half. What happens to the note?", "Căng một sợi dây chun (dây thun) quanh chiếc hộp không nắp rồi gảy nhẹ. Sau đó giữ chặt ở giữa và gảy một nửa. Nốt nhạc thay đổi thế nào?"),
   sources: [
     { title: "UNSW Music Acoustics: Strings, standing waves and harmonics", url: "https://phys.unsw.edu.au/jw/strings.html" },
     { title: "UNSW Music Acoustics: What is a Sound Spectrum?", url: "https://newt.phys.unsw.edu.au/jw/sound.spectrum.html" },

@@ -5,7 +5,7 @@ export const howFloatingMarketsWork = defineWonder({
   color: "ocean",
   icon: "🍍",
   title: t("Load the Market Boat", "Chất hàng lên ghe"),
-  hook: t("How many loads of pineapples can one boat carry to market?", "Một chiếc ghe chở được bao nhiêu sọt dứa ra chợ?"),
+  hook: t("How many loads of pineapples can one boat carry to market?", "Một chiếc ghe chở được bao nhiêu sọt dứa (thơm) ra chợ?"),
   guess: {
     question: t("A solid log and a hollow boat are the same size on the outside. Which carries more pineapples?", "Khúc gỗ đặc và chiếc ghe rỗng to bằng nhau. Cái nào chở được nhiều dứa hơn?"),
     choices: [t("The solid log, because it is stronger", "Khúc gỗ đặc, vì nó chắc hơn"), t("They carry the same", "Hai cái chở bằng nhau"), t("The hollow boat", "Chiếc ghe rỗng")],

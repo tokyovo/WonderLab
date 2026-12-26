@@ -58,7 +58,7 @@ export const howMemoryWorks = defineWonder({
       question: t("You have a spelling test on Friday. It's Monday. What is the best plan?", "Thứ Sáu kiểm tra chính tả, hôm nay là thứ Hai. Nên ôn thế nào?"),
       choices: [t("A little every day", "Mỗi ngày một ít"), t("Everything on Thursday night", "Dồn hết vào tối thứ Năm"), t("Read it once today", "Hôm nay đọc một lần là đủ")],
       correct: 0,
-      why: t("Short practices with days between them give the memory time to settle.", "Ôn ngắn, cách ngày, thì ký ức có thời gian bám chắc."),
+      why: t("Short practices with days between them give the memory time to settle.", "Mỗi ngày ôn một chút thì ký ức có thời gian bám chắc."),
     },
     {
       question: t("What happens in your brain when you use a memory again and again?", "Khi bạn nhớ lại một điều nhiều lần, trong não có gì thay đổi?"),

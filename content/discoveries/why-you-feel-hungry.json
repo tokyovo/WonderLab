@@ -1,0 +1,208 @@
+{
+  "slug": "why-you-feel-hungry",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🍲",
+  "title": {
+    "en": "Why you feel hungry",
+    "vi": "Vì sao bạn thấy đói?"
+  },
+  "hook": {
+    "en": "Your tummy sends a letter to your brain, and it seems to know when lunch is.",
+    "vi": "Bụng gửi một lá thư lên não, và hình như nó còn biết mấy giờ thì ăn trưa."
+  },
+  "search": {
+    "en": [
+      "rumbling tummy",
+      "stomach",
+      "lunch",
+      "empty tummy",
+      "hangry",
+      "hormone",
+      "mealtime"
+    ],
+    "vi": [
+      "bụng đói",
+      "dạ dày",
+      "bụng sôi",
+      "bữa trưa",
+      "cồn cào",
+      "hormone",
+      "giờ ăn"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child holding a rumbling tummy and thinking of a bowl of noodles. The clock says almost twelve.",
+      "vi": "Hình vẽ một bạn nhỏ ôm cái bụng sôi ùng ục, đang nghĩ đến bát mì. Đồng hồ chỉ gần mười hai giờ."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Mice have hunger cells in their brain. When does a hungry mouse's hunger alarm go quiet?",
+      "vi": "Trong não chuột có những tế bào báo đói. Khi nào chuông báo đói của con chuột đang đói im tiếng?"
+    },
+    "choices": [
+      {
+        "en": "As soon as it finds food",
+        "vi": "Ngay khi tìm thấy thức ăn"
+      },
+      {
+        "en": "After it has eaten for an hour",
+        "vi": "Sau khi ăn suốt một tiếng"
+      },
+      {
+        "en": "When it falls asleep",
+        "vi": "Khi nó ngủ thiếp đi"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The alarm went down before the first bite! Scientists were very surprised.",
+      "vi": "Chuông dịu đi trước cả miếng đầu tiên! Các nhà khoa học rất bất ngờ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Grrr! Your tummy rumbles. What does it want?\n\nWhen your stomach is empty, it makes a tiny messenger. The messenger rides in your blood up to your brain. “Food, please!” it says. Now you feel hungry.\n\nYour body also learns when you eat. Is lunch always at twelve? Then hunger often comes just before twelve.\n\nAfter you eat, the messenger goes quiet. Your full tummy tells your brain, “Thank you, that is enough.”\n\nHunger is a good helper. It looks after you!",
+      "explorer": "Hunger feels as if it lives in your stomach. But it is your brain that puts the feeling together.\n\nAn empty stomach lets a messenger called ghrelin into the blood. It reaches a small part deep in the brain that keeps watch over your needs. After a meal, there is much less ghrelin. A stretched stomach also sends signals through a long nerve: full!\n\nYour body gets used to mealtimes too. In one study, some people always had lunch about three hours after breakfast, others about six hours. In both groups, ghrelin was highest shortly before their own usual lunch.\n\nAnd the rumbling? That is your stomach and gut squeezing air and juices along. It happens after a meal as well. It is just louder when nothing is inside to muffle it.",
+      "adult": "Scientists used to imagine hunger as something like a fuel gauge. The tank runs low, the needle drops, you eat, and slowly the needle climbs again. In 2015 researchers in San Francisco watched the hunger cells in the brains of mice while the animals went about their day. The needle jumped. As soon as a hungry mouse discovered food, the cells changed over, before it had eaten a crumb. Tasty food had a stronger effect.\n\nSo these cells do not only measure what is missing. They seem to look ahead, to what is about to come. Perhaps they mainly drive an animal to search, and once the food is found, that job is done.\n\nPeople look ahead too. The hunger hormone ghrelin rises before the time when we normally eat. That may be why hunger can arrive so punctually at noon.\n\nHunger also touches the mood. In a study from Central Europe, 64 adults noted their feelings five times a day for three weeks. The hungrier they were, the more easily they became irritable. English even has a word for it: “hangry.”\n\nA child who is always hungry because there is not enough food at home should be able to tell someone, for example a teacher. That is nobody's fault, and help exists.",
+      "deep_dive": "How does a stomach talk to a brain? In several languages at once.\n\nOne is chemical. In 2001 researchers took blood from ten people 38 times in 24 hours. Before each meal, their ghrelin rose to nearly twice its level. Within an hour after eating, it was down again. The hormone acts on a region called the hypothalamus, where one group of nerve cells pushes us to eat and a neighboring group holds us back.\n\nAnother language is mechanical. When the stomach fills, stretch sensors report it to the brain through the vagus nerve. The feeling of being full takes about 5 to 20 minutes to arrive.\n\nBut who starts? For a long time ghrelin was seen as the starting whistle for a meal. A study in 2008 raised doubts. The people in it had different habits, and their ghrelin peaked before their own usual lunchtime. And when the researchers compared the curves, hunger fitted better as the thing that came first and ghrelin as the thing that followed. Perhaps the hormone is less a whistle than a sign that the body is getting ready for a meal it expects.\n\nThe mouse experiment of 2015 makes the picture stranger still. If hunger cells go quiet at the sight and smell of food, what keeps the animal eating? The researchers themselves offered several possible answers, and the question is still being worked on. And it was a study of mice. How much of it is true for people, it cannot tell us.\n\nOne thing doctors want families to know: a child who is suddenly very thirsty, pees much more than usual and is very tired needs to be seen by a doctor urgently. It can be the start of type 1 diabetes. If the child also has tummy pain, is vomiting, confused, sleepy or breathing fast and deeply, or quickly gets worse, call an ambulance."
+    },
+    "vi": {
+      "kids": "Ùng ục! Bụng bạn đang sôi. Nó muốn gì thế nhỉ?\n\nKhi dạ dày trống rỗng, nó tạo ra một người đưa thư tí hon. Người đưa thư theo dòng máu đi lên não và báo: “Cho xin ít đồ ăn!” Thế là bạn thấy đói.\n\nCơ thể còn nhớ được giờ ăn của bạn nữa. Nhà bạn luôn ăn trưa lúc mười hai giờ ư? Vậy thì cơn đói hay ghé đến ngay trước mười hai giờ.\n\nĂn xong, người đưa thư nghỉ ngơi. Cái bụng no nhắn lên não: “Cảm ơn, đủ rồi!”\n\nCơn đói là một người bạn tốt. Nó chăm sóc bạn đấy!",
+      "explorer": "Ta cứ ngỡ cơn đói nằm trong dạ dày. Thật ra chính não mới ghép nên cảm giác ấy.\n\nDạ dày trống thả vào máu một chất đưa tin tên là ghrelin. Chất này đến một vùng nhỏ nằm sâu trong não, nơi canh chừng xem cơ thể đang cần gì. Sau bữa ăn, ghrelin giảm hẳn. Dạ dày căng lên cũng gửi tín hiệu qua một dây thần kinh dài: no rồi!\n\nCơ thể còn quen với giờ ăn. Trong một nghiên cứu, có người luôn ăn trưa sau bữa sáng khoảng ba tiếng, có người khoảng sáu tiếng. Ở cả hai nhóm, ghrelin đều lên cao nhất ngay trước giờ ăn trưa quen thuộc của chính họ.\n\nCòn tiếng ùng ục thì sao? Đó là dạ dày và ruột đang co bóp, đẩy không khí và dịch đi. Ăn xong chúng vẫn làm thế. Chỉ là khi bên trong trống không, chẳng có gì chặn bớt tiếng nên nghe to hơn.",
+      "adult": "Trước đây các nhà khoa học hình dung cơn đói giống như kim báo xăng. Bình cạn, kim tụt xuống, ta ăn vào, rồi kim từ từ nhích lên. Năm 2015, các nhà nghiên cứu ở San Francisco theo dõi những tế bào báo đói trong não chuột khi chúng sinh hoạt bình thường. Chiếc kim ấy nhảy vọt. Con chuột đang đói vừa phát hiện ra thức ăn là các tế bào đổi trạng thái, dù nó chưa ăn một mẩu nào. Món càng ngon thì tác động càng mạnh.\n\nVậy là những tế bào này không chỉ đo xem đang thiếu bao nhiêu. Dường như chúng nhìn về phía trước, tới thứ sắp đến. Có lẽ việc chính của chúng là thúc con vật đi tìm, và khi tìm thấy rồi thì coi như xong việc.\n\nCon người cũng “nhìn trước” như thế. Ghrelin, hormone gây đói, tăng lên trước giờ ta thường ăn. Có thể vì vậy mà cơn đói đến đúng hẹn vào buổi trưa.\n\nCơn đói còn đụng đến tâm trạng. Trong một nghiên cứu ở Trung Âu, 64 người lớn ghi lại cảm xúc của mình năm lần mỗi ngày trong ba tuần. Càng đói, họ càng dễ cáu. Tiếng Anh có hẳn một từ cho chuyện này: “hangry”, ghép từ “đói” và “giận”.\n\nMột đứa trẻ lúc nào cũng đói vì ở nhà không đủ thức ăn cần có người để nói ra, chẳng hạn thầy cô giáo. Đó không phải lỗi của ai cả, và luôn có người sẵn lòng giúp.",
+      "deep_dive": "Dạ dày nói chuyện với não bằng cách nào? Bằng nhiều thứ tiếng cùng lúc.\n\nThứ tiếng đầu tiên là hóa học. Năm 2001, các nhà nghiên cứu lấy máu của mười người, 38 lần trong 24 giờ. Trước mỗi bữa ăn, lượng ghrelin tăng lên gần gấp đôi. Trong vòng một giờ sau khi ăn, nó lại xuống thấp. Hormone này tác động lên vùng dưới đồi trong não, nơi có một nhóm tế bào thần kinh thúc ta ăn và một nhóm bên cạnh kìm ta lại.\n\nThứ tiếng khác là cơ học. Khi dạ dày đầy lên, các cảm biến đo độ căng báo cho não qua dây thần kinh phế vị. Cảm giác no cần khoảng 5 đến 20 phút mới đến nơi.\n\nNhưng ai lên tiếng trước? Suốt một thời gian dài, ghrelin được xem như tiếng còi khai cuộc của bữa ăn. Một nghiên cứu năm 2008 khiến người ta phải nghĩ lại. Những người tham gia có thói quen khác nhau, và ghrelin của họ lên đỉnh ngay trước giờ ăn trưa quen thuộc của từng nhóm. Khi so các đường biểu diễn, cơn đói có vẻ đến trước, còn ghrelin theo sau. Có lẽ hormone này không hẳn là tiếng còi, mà là dấu hiệu cơ thể đang chuẩn bị cho bữa ăn nó chờ đợi.\n\nThí nghiệm trên chuột năm 2015 làm câu chuyện càng lạ hơn. Nếu tế bào báo đói im đi khi chuột mới thấy và ngửi thấy thức ăn, vậy điều gì khiến con vật ăn tiếp? Chính các nhà nghiên cứu đưa ra mấy cách giải thích, và câu hỏi ấy vẫn đang được tìm hiểu. Hơn nữa, đây là nghiên cứu trên chuột. Nó không cho biết ở con người thì đúng đến đâu.\n\nCó một điều bác sĩ muốn mọi gia đình biết: trẻ bỗng khát rất nhiều, đi tiểu nhiều hơn hẳn và rất mệt thì cần được khám gấp. Đó có thể là lúc bệnh tiểu đường loại 1 bắt đầu. Nếu trẻ còn đau bụng, nôn, lơ mơ, buồn ngủ hoặc thở nhanh và sâu, hay trở nặng rất nhanh, hãy gọi cấp cứu."
+    }
+  },
+  "didYouKnow": {
+    "en": "English has a word for being angry because you are hungry: hangry!",
+    "vi": "Tiếng Anh có một từ riêng cho lúc đói quá hóa cáu: “hangry”!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "stomach",
+        "vi": "dạ dày"
+      },
+      "meaning": {
+        "en": "The bag inside your belly where food goes first.",
+        "vi": "Chiếc túi trong bụng, nơi thức ăn đến đầu tiên."
+      }
+    },
+    {
+      "term": {
+        "en": "hormone",
+        "vi": "hormone"
+      },
+      "meaning": {
+        "en": "A messenger that travels in your blood.",
+        "vi": "Chất đưa tin đi theo dòng máu."
+      }
+    },
+    {
+      "term": {
+        "en": "nerve",
+        "vi": "dây thần kinh"
+      },
+      "meaning": {
+        "en": "A thin cable that carries signals through your body.",
+        "vi": "Sợi “dây cáp” mảnh truyền tín hiệu trong cơ thể."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does the empty stomach send its message?",
+        "vi": "Dạ dày trống gửi tin nhắn đến đâu?"
+      },
+      "choices": [
+        {
+          "en": "To the feet",
+          "vi": "Đến bàn chân"
+        },
+        {
+          "en": "To the ears",
+          "vi": "Đến đôi tai"
+        },
+        {
+          "en": "To the brain",
+          "vi": "Lên não"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The brain is where the feeling of hunger is made.",
+        "vi": "Cảm giác đói được tạo ra ở não."
+      }
+    },
+    {
+      "question": {
+        "en": "You always eat lunch at twelve. When does hunger often come?",
+        "vi": "Bạn luôn ăn trưa lúc mười hai giờ. Cơn đói hay đến khi nào?"
+      },
+      "choices": [
+        {
+          "en": "In the middle of the night",
+          "vi": "Lúc nửa đêm"
+        },
+        {
+          "en": "Shortly before twelve",
+          "vi": "Gần mười hai giờ"
+        },
+        {
+          "en": "Right after lunch",
+          "vi": "Ngay khi vừa ăn xong"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Your body gets used to your mealtimes.",
+        "vi": "Cơ thể quen dần với giờ ăn của bạn."
+      }
+    }
+  ],
+  "related": [
+    "why-stomachs-growl",
+    "how-nerves-carry-messages",
+    "why-your-brain-uses-so-much-energy",
+    "how-hormones-send-messages"
+  ],
+  "sources": [
+    {
+      "title": "Cleveland Clinic: Ghrelin",
+      "url": "https://my.clevelandclinic.org/health/body/22804-ghrelin"
+    },
+    {
+      "title": "Chen and others 2015: Hunger cells in mice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4373539/"
+    },
+    {
+      "title": "Frecka and Mattes 2008: Ghrelin and usual mealtimes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18187517/"
+    },
+    {
+      "title": "Cummings and others 2001: Ghrelin before meals",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11473029/"
+    },
+    {
+      "title": "Swami and others 2022: Hangry in the field",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0269629"
+    },
+    {
+      "title": "Scientific American: Why does your stomach growl?",
+      "url": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/"
+    },
+    {
+      "title": "NHS: Type 1 diabetes symptoms",
+      "url": "https://www.nhs.uk/conditions/type-1-diabetes/symptoms/"
+    },
+    {
+      "title": "Wikipedia: Hunger (physiology)",
+      "url": "https://en.wikipedia.org/wiki/Hunger_(physiology)"
+    }
+  ]
+}

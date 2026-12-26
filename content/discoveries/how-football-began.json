@@ -1,0 +1,209 @@
+{
+  "slug": "how-football-began",
+  "category": "history",
+  "color": "forest",
+  "icon": "⚽",
+  "title": {
+    "en": "The Game That Was Banned",
+    "vi": "Môn chơi từng bị cấm"
+  },
+  "hook": {
+    "en": "Today billions of people know its rules. Once, every school had different ones.",
+    "vi": "Ngày nay hàng tỉ người biết luật chơi. Ngày xưa, mỗi trường lại có một kiểu."
+  },
+  "search": {
+    "en": [
+      "soccer",
+      "goalkeeper",
+      "World Cup",
+      "cuju",
+      "England",
+      "sport",
+      "rules"
+    ],
+    "vi": [
+      "bóng đá",
+      "quả bóng",
+      "thủ môn",
+      "World Cup",
+      "xúc cúc",
+      "nước Anh",
+      "thể thao",
+      "luật chơi"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a player in a red shirt catches a brown leather ball in both hands. Behind stands a goal with two posts and no bar",
+      "vi": "Hình vẽ: một cầu thủ áo đỏ bắt quả bóng da nâu bằng hai tay. Phía sau là khung thành chỉ có hai cột, không có xà ngang"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "The football rules of 1863 allowed something that a normal player may not do today. What?",
+      "vi": "Luật bóng đá năm 1863 cho phép một việc mà cầu thủ ngày nay không được làm. Đó là việc gì?"
+    },
+    "choices": [
+      {
+        "en": "Catching the ball",
+        "vi": "Bắt bóng bằng tay"
+      },
+      {
+        "en": "Playing with two balls",
+        "vi": "Đá hai bóng một lúc"
+      },
+      {
+        "en": "Riding on a horse",
+        "vi": "Cưỡi ngựa đá bóng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Players could catch the ball, but not run with it. All use of the hands was forbidden in 1870. A year later the goalkeeper joined the rules.",
+      "vi": "Cầu thủ được bắt bóng, nhưng không được ôm bóng chạy. Năm 1870 mới cấm hẳn dùng tay. Một năm sau, luật có thêm thủ môn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "People have kicked balls for a very long time. In China they did it more than 2,000 years ago.\n\nIn old England, whole villages played against each other. The ball was a pig's bladder, blown up like a balloon. In 1314 football was banned in London. It was too noisy!\n\nLater, every school had its own rules. So who was right? In 1863 some clubs met in London and wrote down one set of rules. Players could still catch the ball, but not run with it.",
+      "explorer": "Who invented football? No single person did.\n\nIn China, more than 2,000 years ago, people played cuju. The name means “kick ball”. Soldiers used it as exercise, and emperors watched it.\n\nIn England in the Middle Ages, two villages might play against each other, with as many players as they liked. They pushed a pig's bladder full of air through the streets. In 1314 the mayor of London banned the game because of the great noise. Kings banned it again and again, and people went on playing.\n\nIn the 1800s English schools had tidier games, but each school had its own rules. When players from different schools met, they argued. On October 26, 1863, several clubs sat down in a London tavern and founded the Football Association. That December they printed one set of rules. There was no crossbar yet: a goal counted at any height.",
+      "adult": "The hardest question in 1863 was not about hands. It was about shins.\n\nA lawyer called Ebenezer Morley had written to a newspaper and suggested that football needed one association. The clubs met several times. Some wanted to keep “hacking”, which means kicking the leg of a player who carries the ball. “Hacking is the true football,” said the man from Blackheath. Others wanted it gone. In the end the rules forbade both hacking and running with the ball. Blackheath left in protest. In 1871 the clubs that liked to carry the ball founded their own union. Their game is rugby.\n\nSo one argument gave the world two sports.\n\nThe new rules looked strange by today's standards. Players could still catch the ball. There was no referee with a whistle in the text, no penalty kick and no goalkeeper. The goal was two posts with nothing on top. In 1866 a tape was stretched between them, and only later did a wooden bar become compulsory. All handling was forbidden in 1870. In 1871 one player got a special right: he could use his hands to protect his goal.\n\nEach rule answers a problem that somebody had on a muddy field. The penalty kick came in 1891, for fouls close to the goal. And in 1992 goalkeepers lost the right to pick up a pass from a teammate's foot, because too many matches had become a slow game of back and forth.",
+      "deep_dive": "Which game is the oldest? It depends on what you count.\n\nThe world football association FIFA points to cuju in China, because there is a written trace of it in a military book from the Han dynasty. In one version, players tried to send the ball through an opening without using their hands and without letting it touch the ground. Under the Song dynasty there were professional players, and old manuals describe at least 16 kinds of kick. The first balls were stuffed with feathers. Later ones were filled with air.\n\nIn Mexico and Central America people played with heavy balls of solid rubber even earlier. The oldest court found so far dates to about 1400 BC. Those players mostly used their hips.\n\nBut age is not the same as ancestry. There is no known line from cuju or the rubber ball game to the meeting in London. The rules of 1863 came out of English school games, and those grew out of the wild village matches. People in many places seem to have had the same simple idea: here is something round, so let us kick it.\n\nThe English game was not loved by everyone. Between 1314 and 1667 it was banned more than 30 times by kings and towns. That so many bans were needed tells us how well they worked.\n\nThe strangest ban is not so old. Around 1920 women's football was hugely popular in England, and one match drew about 53,000 people. In December 1921 the Football Association banned women from the grounds of its clubs. The game, it said, was not suitable for them. Many writers believe that envy of the crowds and the money played a part. Some teams carried on, partly on rugby grounds. The ban stayed for almost 50 years. When you see a full stadium at a women's World Cup today, you are also seeing what was held back for half a century."
+    },
+    "vi": {
+      "kids": "Con người đã đá bóng từ rất lâu. Ở Trung Quốc, người ta chơi trò này hơn 2.000 năm trước.\n\nỞ nước Anh ngày xưa, cả làng này đấu với cả làng kia. Quả bóng là bong bóng lợn thổi căng. Năm 1314, bóng đá bị cấm ở London. Vì ồn quá!\n\nVề sau, mỗi trường học có luật riêng. Vậy ai đúng? Năm 1863, một số câu lạc bộ họp ở London và viết ra một bộ luật chung. Khi ấy cầu thủ vẫn được bắt bóng bằng tay, nhưng không được ôm bóng chạy.",
+      "explorer": "Ai phát minh ra bóng đá? Không phải một người nào cả.\n\nỞ Trung Quốc, hơn 2.000 năm trước, người ta chơi xúc cúc, nghĩa là “đá bóng”. Binh lính chơi để rèn sức, còn hoàng đế thì ngồi xem.\n\nỞ nước Anh thời Trung cổ, hai làng có thể đấu với nhau, muốn bao nhiêu người chơi cũng được. Họ chen nhau đẩy một cái bong bóng lợn thổi căng qua các con đường. Năm 1314, thị trưởng London cấm trò này vì quá ồn ào. Các vua cũng cấm hết lần này đến lần khác, mà dân vẫn cứ chơi.\n\nVào thế kỷ 19, các trường học ở Anh chơi trật tự hơn, nhưng trường nào cũng có luật riêng. Học sinh khác trường gặp nhau là cãi nhau. Ngày 26 tháng 10 năm 1863, một số câu lạc bộ ngồi lại trong một quán rượu ở London và lập ra Hiệp hội Bóng đá. Tháng 12 năm ấy, họ in một bộ luật chung. Lúc đó khung thành chưa có xà ngang: bóng bay cao mấy cũng được tính là bàn thắng.",
+      "adult": "Câu hỏi khó nhất năm 1863 không phải là chuyện dùng tay. Đó là chuyện cái ống chân.\n\nLuật sư Ebenezer Morley đã viết thư cho một tờ báo, đề nghị lập một hiệp hội chung cho bóng đá. Các câu lạc bộ họp mấy lần liền. Một số người muốn giữ kiểu đá vào ống chân người đang ôm bóng. Đại diện câu lạc bộ Blackheath bảo đá như thế mới đúng là bóng đá. Số khác thì muốn bỏ. Cuối cùng, luật cấm cả đá ống chân lẫn ôm bóng chạy. Blackheath bỏ đi để phản đối. Năm 1871, những đội thích ôm bóng lập liên đoàn riêng. Môn của họ là bóng bầu dục.\n\nVậy là một cuộc cãi nhau đã cho thế giới hai môn thể thao.\n\nBộ luật mới trông khá lạ so với ngày nay. Cầu thủ vẫn được bắt bóng. Trong luật không có trọng tài thổi còi, không có phạt đền, cũng không có thủ môn. Khung thành chỉ là hai cây cột, bên trên không có gì. Năm 1866, người ta căng một dải băng ở giữa, mãi về sau mới bắt buộc phải có xà ngang. Năm 1870, luật cấm hẳn việc dùng tay. Năm 1871, có một cầu thủ được quyền đặc biệt: dùng tay để bảo vệ khung thành.\n\nMỗi điều luật là câu trả lời cho một rắc rối từng xảy ra trên sân bùn. Phạt đền có từ năm 1891, dành cho những lỗi ở gần khung thành. Và năm 1992, thủ môn không còn được dùng tay bắt đường chuyền về bằng chân của đồng đội, vì quá nhiều trận chỉ còn là những đường chuyền qua chuyền lại chậm chạp.",
+      "deep_dive": "Môn nào lâu đời nhất? Còn tùy bạn tính thế nào.\n\nLiên đoàn Bóng đá Thế giới FIFA nhắc đến xúc cúc của Trung Quốc, vì có dấu vết chữ viết trong một cuốn sách quân sự thời Hán. Có một kiểu chơi mà cầu thủ phải đưa bóng qua một cái lỗ, không dùng tay và không để bóng chạm đất. Thời nhà Tống đã có cầu thủ chuyên nghiệp, và sách dạy chơi thời xưa tả ít nhất 16 kiểu đá. Những quả bóng đầu tiên nhồi lông chim. Về sau, bóng được bơm hơi.\n\nỞ Mexico và Trung Mỹ, người ta còn chơi bóng cao su đặc rất nặng từ sớm hơn nữa. Sân bóng cổ nhất tìm được có từ khoảng năm 1400 trước Công nguyên. Người chơi ở đó chủ yếu dùng hông.\n\nNhưng lâu đời hơn không có nghĩa là tổ tiên. Chưa ai tìm thấy sợi dây nào nối xúc cúc hay trò bóng cao su với cuộc họp ở London. Bộ luật năm 1863 ra đời từ những trò chơi trong trường học Anh, còn các trò ấy bắt nguồn từ những trận đấu ồn ào giữa các làng. Dường như ở nhiều nơi, con người cùng nảy ra một ý rất đơn giản: có vật gì tròn tròn, đá thử xem.\n\nKhông phải ai cũng yêu môn chơi của người Anh. Từ năm 1314 đến năm 1667, vua và các thành phố đã cấm nó hơn 30 lần. Phải cấm nhiều lần đến thế, đủ biết lệnh cấm có tác dụng ra sao.\n\nLệnh cấm lạ nhất lại không xa xưa lắm. Khoảng năm 1920, bóng đá nữ rất được yêu thích ở Anh, có trận thu hút chừng 53.000 người xem. Tháng 12 năm 1921, Hiệp hội Bóng đá cấm phụ nữ dùng sân của các câu lạc bộ thành viên. Họ bảo môn này không hợp với phụ nữ. Nhiều cây bút tin rằng sự ganh tị với lượng khán giả và tiền bán vé cũng góp phần. Một số đội vẫn chơi tiếp, có khi trên sân bóng bầu dục. Lệnh cấm kéo dài gần 50 năm. Hôm nay, khi thấy một sân vận động chật kín ở World Cup nữ, bạn cũng đang nhìn thấy điều từng bị ngăn lại suốt nửa thế kỷ."
+    }
+  },
+  "didYouKnow": {
+    "en": "The oldest football we still have is more than 450 years old. It was found hidden in the roof of a castle in Scotland!",
+    "vi": "Quả bóng đá cổ nhất còn giữ được đã hơn 450 tuổi. Người ta tìm thấy nó giấu trong mái một lâu đài ở Scotland!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "bladder",
+        "vi": "bong bóng"
+      },
+      "meaning": {
+        "en": "A soft bag inside the body that holds urine",
+        "vi": "Cái túi mềm trong cơ thể, dùng để chứa nước tiểu"
+      }
+    },
+    {
+      "term": {
+        "en": "goalkeeper",
+        "vi": "thủ môn"
+      },
+      "meaning": {
+        "en": "The one player who may use hands near the goal",
+        "vi": "Cầu thủ được dùng tay ở gần khung thành"
+      }
+    },
+    {
+      "term": {
+        "en": "ban",
+        "vi": "cấm"
+      },
+      "meaning": {
+        "en": "To say that something is not allowed",
+        "vi": "Không cho phép làm một việc"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did people in old England use as a ball?",
+        "vi": "Người Anh ngày xưa dùng gì làm bóng?"
+      },
+      "choices": [
+        {
+          "en": "A frozen cabbage",
+          "vi": "Bắp cải đông cứng"
+        },
+        {
+          "en": "A pig's bladder",
+          "vi": "Bong bóng lợn"
+        },
+        {
+          "en": "A ball of wool",
+          "vi": "Cuộn len to"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Blown up, it is light and it bounces. Later it was put inside a leather cover.",
+        "vi": "Thổi căng lên, nó nhẹ và nảy được. Về sau người ta bọc thêm da bên ngoài."
+      }
+    },
+    {
+      "question": {
+        "en": "Where was the oldest football found?",
+        "vi": "Quả bóng đá cổ nhất được tìm thấy ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "At the bottom of a lake",
+          "vi": "Dưới đáy một cái hồ"
+        },
+        {
+          "en": "In a pyramid in Egypt",
+          "vi": "Trong một kim tự tháp"
+        },
+        {
+          "en": "In the roof of a castle",
+          "vi": "Trong mái một lâu đài"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It lay in Stirling Castle in Scotland until 1981. Nobody knows for sure how it got there.",
+        "vi": "Nó nằm trong lâu đài Stirling ở Scotland đến năm 1981. Không ai biết chắc vì sao nó ở đó."
+      }
+    }
+  ],
+  "related": [
+    "how-rubber-comes-from-trees",
+    "how-curve-balls-curve",
+    "how-the-olympics-began",
+    "how-chess-traveled"
+  ],
+  "sources": [
+    {
+      "title": "Origins: Cuju in China, FIFA Museum",
+      "url": "https://www.fifamuseum.com/en/explore/fifamuseumplus/blog/origins-cuju-in-china"
+    },
+    {
+      "title": "History of association football, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_association_football"
+    },
+    {
+      "title": "Medieval football, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Medieval_football"
+    },
+    {
+      "title": "Laws of the Game, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    },
+    {
+      "title": "Cuju, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cuju"
+    },
+    {
+      "title": "Football (ball), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Football_(ball)"
+    },
+    {
+      "title": "Mesoamerican ballgame, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mesoamerican_ballgame"
+    },
+    {
+      "title": "Women's association football, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Women%27s_association_football"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ export const howSilkIsMade = defineWonder({
   title: t("One Long Thread", "Một sợi tơ thật dài"),
   hook: t("Put the steps in order and turn a tiny egg into a silk scarf.", "Xếp đúng thứ tự để quả trứng bé xíu thành chiếc khăn lụa."),
   guess: {
-    question: t("A silkworm spins a cocoon as big as a peanut. What is the cocoon made of?", "Con tằm nhả tơ làm cái kén to bằng củ lạc. Cái kén ấy làm từ gì?"),
+    question: t("A silkworm spins a cocoon as big as a peanut. What is the cocoon made of?", "Con tằm nhả tơ làm cái kén to bằng củ lạc (đậu phộng). Cái kén ấy làm từ gì?"),
     choices: [t("One very long thread", "Một sợi tơ rất dài"), t("Hundreds of short threads", "Hàng trăm sợi tơ ngắn"), t("Chewed-up leaves", "Lá cây nhai nát")],
     correct: 0,
     why: t("It is one thread, often hundreds of meters long. Silk makers must keep it in one piece.", "Đó là một sợi duy nhất, thường dài mấy trăm mét. Người làm lụa phải giữ cho sợi tơ không đứt."),

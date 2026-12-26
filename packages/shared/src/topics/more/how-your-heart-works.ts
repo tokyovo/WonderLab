@@ -153,7 +153,7 @@ export const howYourHeartWorks = defineTopic({
       kids: {
         title: "Tim làm gì suốt cả ngày?",
         dek: "Tim là chiếc máy bơm nhỏ mà khỏe, chẳng nghỉ ngày nào.",
-        body: "Bạn nắm tay lại xem. Tim của bạn to cỡ đó đấy! Tim là một khối cơ, và việc của nó là đẩy máu đi khắp cơ thể.\n\nTim bóp lại, máu phun ra. Tim giãn ra, máu chảy vào. Trong tim có những cánh cửa nhỏ gọi là van, giúp máu đi đúng chiều. Khi van đóng lại, bạn nghe tiếng “thình thịch”.\n\nMáu chở oxygen (khí oxi) từ không khí bạn hít vào. Khi bạn chạy, đôi chân đòi thêm oxygen. Thế là tim đập nhanh hơn, và bóp cũng mạnh hơn nữa.",
+        body: "Bạn nắm tay lại xem. Tim của bạn to cỡ đó đấy! Tim là một khối cơ, và việc của nó là đẩy máu đi khắp cơ thể.\n\nTim bóp lại, máu phun ra. Tim giãn ra, máu chảy vào. Trong tim có những cánh cửa nhỏ gọi là van, giúp máu đi đúng chiều. Khi van đóng lại, bạn nghe tiếng “thình thịch”.\n\nMáu chở oxygen (khí oxy) từ không khí bạn hít vào. Khi bạn chạy, đôi chân đòi thêm oxygen. Thế là tim đập nhanh hơn, và bóp cũng mạnh hơn nữa.",
         keyTakeaways: ["Tim là một khối cơ to cỡ nắm tay của bạn.", "Van tim là những cánh cửa một chiều cho máu.", "Khi bạn chạy, tim đập nhanh hơn và bóp mạnh hơn."],
         didYouKnow: "Tiếng “thình thịch” chính là tiếng các van tim đóng lại, mỗi lần hai van.",
         quiz: {

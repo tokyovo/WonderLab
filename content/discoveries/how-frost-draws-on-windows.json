@@ -1,0 +1,206 @@
+{
+  "slug": "how-frost-draws-on-windows",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🪟",
+  "title": {
+    "en": "How does frost draw on windows?",
+    "vi": "Băng vẽ hoa lên cửa kính như thế nào?"
+  },
+  "hook": {
+    "en": "On icy mornings, ferns of ice grow on the glass overnight.",
+    "vi": "Qua một đêm giá buốt, trên kính mọc lên những cành dương xỉ bằng băng."
+  },
+  "search": {
+    "en": [
+      "ice",
+      "ice flowers",
+      "fern",
+      "winter",
+      "glass",
+      "Jack Frost",
+      "car window"
+    ],
+    "vi": [
+      "sương muối",
+      "hoa băng",
+      "dương xỉ",
+      "mùa đông",
+      "trời rét",
+      "Fansipan",
+      "Sa Pa"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "White ferns of ice on a window, with a snowy yard and wooden houses behind the glass",
+      "vi": "Những cành dương xỉ trắng bằng băng trên cửa kính, phía sau là sân tuyết và nhà gỗ"
+    },
+    "credit": "Milan Garbiar",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Window-frost.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What can make an ice fern on the window change direction?",
+      "vi": "Điều gì có thể làm cành băng trên kính đổi hướng?"
+    },
+    "choices": [
+      {
+        "en": "A bird singing outside",
+        "vi": "Tiếng chim hót ngoài kia"
+      },
+      {
+        "en": "The color of the curtains",
+        "vi": "Màu của rèm cửa"
+      },
+      {
+        "en": "A tiny speck of dust",
+        "vi": "Một hạt bụi tí hon"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Dust, salt and scratches change the way the ice grows. So every window gets its own picture.",
+      "vi": "Bụi, muối và vết xước làm băng mọc khác đi. Vì thế mỗi cửa kính có một bức tranh riêng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On a very cold morning, there may be white ferns and feathers on a window. Who painted them?\n\nNobody did. They are made of ice! There is water in the air, but you cannot see it. When it touches the freezing glass, it turns into ice. More and more ice joins on, and branches grow.\n\nIf the ice meets a tiny speck of dust or a scratch, it may turn another way. That is why every window has a different picture.",
+      "explorer": "Two things are needed for ice ferns: freezing cold on one side of the glass, and damp air on the other. That is why they grew on the inside of old windows. In the room, people breathed and cooked, and outside it was icy.\n\nThe water in the air does not become a drop first. It turns straight into ice. The tiny parts of water line up in a pattern with six sides, just as in a snowflake. But a snowflake can grow freely in the air. On the window, the ice has to creep across the glass.\n\nIt often starts at a scratch, a grain of dust or a streak of soap. From there, branches grow, and smaller branches grow on them. A real fern is built in a similar way: each big leaf is made of small leaves that look much like the big one.",
+      "adult": "In stories from England and America, a cheeky fellow named Jack Frost paints the windows at night. In the past, many children could see the pictures from their beds. Today they have become rare in homes. Modern windows have two or more panes with a gap between them. So the inner pane stays warmer, and no ice grows on it. If some does appear in severe cold, it is mostly at the bottom, where the window is coldest.\n\nYou are more likely to find ice ferns on a car that spent the night outside. Under a clear sky, the glass cools down more than the air around it.\n\nIn Vietnam, one needs to climb high for frost. In the night before December 21, 2026, it fell below 0 °C on the top of Fansipan, while the town of Sa Pa had 5.3 °C. In the morning, a thin white layer lay on paths, stone steps and wooden floors, the first frost there that winter. By about half past eight, it had melted away. In Vietnamese it is called “sương muối”, salt dew. It looks like salt, but it is ice.",
+      "deep_dive": "Why do ferns grow, and not simply a smooth sheet of ice? Sometimes a sheet does form. But often growth begins at a few points only: a pit in the glass, a scratch, a grain of dust. From there, the ice spreads across the cold surface. It grows fastest at its edges, not on its flat sides. So a tip that is ahead stays ahead, and side branches follow the directions that the six-sided order of the ice allows. Researchers call this tree-like growth dendritic.\n\nHow far apart the starting points are matters too. If there are many, the crystals soon bump into each other and stay small. If there are few, each has room, and single crystals can become large. So you can read a little of the history of the glass in the picture: where someone wiped it, where a streak of soap was left, where something scratched it.\n\nOne thing remains puzzling. Snow stars have straight arms. The ferns on the window, however, often bend in soft, wide curves. According to specialists in the optics of the sky, the reason for these curves is not yet clear. An everyday thing on a car window can still be an open question.\n\nMathematicians like the patterns as well. They are similar to fractals, shapes whose small parts look like the whole. So are the leaves of real ferns. That does not mean that ice and plants are related. It only shows that simple steps, repeated many times, can lead to very rich forms. In winter, a dirty old pane of glass can be more beautiful than a spotless one."
+    },
+    "vi": {
+      "kids": "Vào một buổi sáng rất lạnh, trên cửa kính có thể hiện ra những cành dương xỉ và lông vũ trắng. Ai đã vẽ chúng?\n\nChẳng có ai cả. Đó là băng! Trong không khí có nước mà bạn không nhìn thấy. Khi chạm vào tấm kính lạnh cóng, nước ấy hóa thành băng. Băng cứ nối thêm mãi, và các nhánh mọc ra.\n\nNếu gặp một hạt bụi tí hon hay một vết xước, băng có thể rẽ sang hướng khác. Vì thế mỗi cửa kính có một bức tranh khác nhau.",
+      "explorer": "Muốn có dương xỉ băng thì cần hai thứ: một bên tấm kính lạnh dưới 0 °C, còn bên kia là không khí ẩm. Vì vậy ngày xưa, ở xứ lạnh, chúng mọc ở mặt trong cửa sổ. Trong phòng có người thở và nấu nướng, còn bên ngoài thì băng giá.\n\nNước trong không khí không biến thành giọt trước. Nó hóa thẳng thành băng. Những phần nhỏ nhất của nước xếp thành hình có sáu cạnh, giống như trong bông tuyết. Nhưng bông tuyết được lớn lên tự do trong không khí. Còn băng trên cửa sổ phải bò theo mặt kính.\n\nBăng thường bắt đầu từ một vết xước, một hạt bụi hay một vệt xà phòng. Từ đó mọc ra các nhánh, rồi trên nhánh lại mọc nhánh nhỏ hơn. Cây dương xỉ thật cũng gần giống thế: mỗi lá to gồm nhiều lá nhỏ trông rất giống lá to.",
+      "adult": "Trong truyện kể ở Anh và Mỹ, có một anh chàng tinh nghịch tên Jack Frost ban đêm đi vẽ lên cửa sổ. Ngày xưa, nhiều trẻ em nằm trên giường cũng ngắm được những bức tranh ấy. Ngày nay chúng hiếm dần trong nhà. Cửa sổ hiện đại có hai lớp kính trở lên với khoảng trống ở giữa. Lớp kính trong nhờ vậy ấm hơn và băng không mọc được. Nếu trời quá rét mà vẫn có băng, thì thường là ở mép dưới, chỗ lạnh nhất của cửa.\n\nBạn dễ gặp dương xỉ băng hơn trên một chiếc ô tô đậu ngoài trời qua đêm. Dưới bầu trời quang mây, mặt kính lạnh hơn cả không khí xung quanh.\n\nỞ Việt Nam, muốn thấy băng giá thường phải lên núi cao. Rạng sáng ngày 21 tháng 12 năm 2026, nhiệt độ trên đỉnh Fansipan xuống dưới 0 °C, trong khi Sa Pa là 5,3 °C. Một lớp trắng mỏng phủ lên lối đi, bậc đá và sàn gỗ. Theo cơ quan khí tượng, đó là đợt sương muối đầu tiên của mùa đông này trên đỉnh Fansipan. Đến khoảng tám giờ rưỡi, nó đã tan. Gọi là sương muối vì trông trắng như muối, chứ thật ra đó là băng.",
+      "deep_dive": "Vì sao lại mọc ra dương xỉ mà không phải chỉ là một tấm băng phẳng? Đôi khi đúng là có tấm băng phẳng. Nhưng nhiều lúc băng chỉ bắt đầu ở vài điểm: một chỗ lõm trên kính, một vết xước, một hạt bụi. Từ đó, băng lan ra trên bề mặt lạnh. Nó lớn nhanh nhất ở các mép, không phải ở mặt phẳng. Vì thế, đầu nhánh nào đã vượt lên thì cứ vượt lên mãi, còn các nhánh bên mọc theo những hướng mà trật tự sáu cạnh của băng cho phép. Các nhà nghiên cứu gọi những hình giống cây như thế là tinh thể nhánh cây.\n\nCác điểm bắt đầu cách nhau bao xa cũng quan trọng. Nếu có nhiều điểm, các tinh thể sớm đụng nhau và chỉ nhỏ thôi. Nếu có ít điểm, tinh thể nào cũng rộng chỗ và có thể lớn thành một tinh thể to. Vậy nên nhìn bức tranh, bạn đọc được đôi chút lịch sử của tấm kính: chỗ nào có người lau, chỗ nào còn vệt xà phòng, chỗ nào từng bị cào xước.\n\nCòn một điều khó hiểu. Ngôi sao tuyết có cánh thẳng. Thế mà dương xỉ trên cửa kính thường uốn thành những đường cong rộng và mềm. Theo những người chuyên nghiên cứu quang học bầu trời, nguyên nhân của các đường cong ấy vẫn chưa rõ. Một thứ bình thường trên cửa kính ô tô vẫn có thể là câu hỏi bỏ ngỏ.\n\nCác nhà toán học cũng thích những hoa văn này. Chúng giống các fractal, tức là những hình mà phần nhỏ trông giống toàn thể. Lá dương xỉ thật cũng vậy. Điều đó không có nghĩa băng và cây là họ hàng. Nó chỉ cho thấy những bước đơn giản, lặp lại nhiều lần, có thể tạo ra những hình dạng vô cùng phong phú."
+    }
+  },
+  "didYouKnow": {
+    "en": "Frost is not frozen dew! The water in the air can turn straight into ice, without becoming a drop first.",
+    "vi": "Sương muối không phải là sương đông lại! Nước trong không khí có thể hóa thẳng thành băng mà không cần thành giọt."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "frost",
+        "vi": "sương muối"
+      },
+      "meaning": {
+        "en": "White ice that grows on cold things out of damp air.",
+        "vi": "Lớp băng trắng mọc trên vật lạnh từ không khí ẩm."
+      }
+    },
+    {
+      "term": {
+        "en": "fern",
+        "vi": "dương xỉ"
+      },
+      "meaning": {
+        "en": "A green plant with leaves made of many small leaves.",
+        "vi": "Loài cây xanh có lá gồm nhiều lá nhỏ."
+      }
+    },
+    {
+      "term": {
+        "en": "pane",
+        "vi": "tấm kính"
+      },
+      "meaning": {
+        "en": "One sheet of glass in a window.",
+        "vi": "Một lớp kính của cửa sổ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What are the white ferns on the window made of?",
+        "vi": "Những cành dương xỉ trắng trên cửa kính làm bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "White paint and glue",
+          "vi": "Sơn trắng trộn với keo"
+        },
+        {
+          "en": "Water that froze",
+          "vi": "Nước đã đóng băng"
+        },
+        {
+          "en": "Leaves from the garden",
+          "vi": "Lá cây ngoài vườn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The water comes from the air and freezes on the cold glass.",
+        "vi": "Nước từ không khí đến và đóng băng trên tấm kính lạnh."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does every window get a different picture?",
+        "vi": "Vì sao mỗi cửa kính có một bức tranh khác nhau?"
+      },
+      "choices": [
+        {
+          "en": "Dust and scratches turn the ice",
+          "vi": "Bụi và vết xước làm băng rẽ hướng"
+        },
+        {
+          "en": "Each window wishes for its own picture",
+          "vi": "Cửa kính nào cũng ước có tranh riêng"
+        },
+        {
+          "en": "Snowmen take turns painting at night",
+          "vi": "Người tuyết thay nhau vẽ ban đêm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Every pane has its own specks and scratches in its own places.",
+        "vi": "Tấm kính nào cũng có những hạt bụi và vết xước của riêng nó."
+      }
+    }
+  ],
+  "related": [
+    "why-snowflakes-have-six-sides",
+    "how-dew-forms",
+    "what-are-frost-flowers"
+  ],
+  "sources": [
+    {
+      "title": "Washington State University, Dr. Universe: Frost shapes",
+      "url": "https://askdruniverse.wsu.edu/2021/01/08/frost-make-shapes-like-flowers-ferns/"
+    },
+    {
+      "title": "Caltech: Guide to frost",
+      "url": "https://www.its.caltech.edu/~atomic/snowcrystals/frost/frost.htm"
+    },
+    {
+      "title": "Atmospheric Optics: Church window frost",
+      "url": "https://atoptics.co.uk/fz373.htm"
+    },
+    {
+      "title": "VietnamPlus: Đợt sương muối đầu tiên trên đỉnh Fansipan",
+      "url": "https://www.vietnamplus.vn/lao-cai-xuat-hien-dot-suong-muoi-dau-tien-tren-dinh-fansipan-post1155876.vnp"
+    },
+    {
+      "title": "VTC News: Đỉnh Fansipan lần đầu xuất hiện sương muối",
+      "url": "https://vtcnews.vn/nhiet-do-xuong-duoi-0-c-dinh-fansipan-lan-dau-xuat-hien-suong-muoi-ar1058813.html"
+    },
+    {
+      "title": "Wikipedia: Frost",
+      "url": "https://en.wikipedia.org/wiki/Frost"
+    },
+    {
+      "title": "Wikipedia: Jack Frost",
+      "url": "https://en.wikipedia.org/wiki/Jack_Frost"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "why-you-shiver",
+  "category": "human_body",
+  "color": "night",
+  "icon": "🥶",
+  "title": {
+    "en": "Why you shiver when you are cold",
+    "vi": "Vì sao lạnh thì run?"
+  },
+  "hook": {
+    "en": "Brrr! Your muscles are dancing without asking you, and it is a clever trick.",
+    "vi": "Brrr! Cơ bắp tự nhảy múa mà chẳng thèm hỏi bạn, và đó là một mẹo rất hay."
+  },
+  "search": {
+    "en": [
+      "winter",
+      "trembling",
+      "brown fat",
+      "muscles",
+      "fever",
+      "teeth chatter",
+      "freezing"
+    ],
+    "vi": [
+      "mùa đông",
+      "rét",
+      "mỡ nâu",
+      "cơ bắp",
+      "sốt",
+      "đánh lập cập",
+      "rùng mình"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child in a red woolly hat and a thin blue shirt, hugging themselves and trembling in the snow.",
+      "vi": "Hình vẽ một bạn nhỏ đội mũ len đỏ, mặc áo mỏng màu xanh, khoanh tay ôm người run rẩy giữa trời tuyết."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You come out of the water and tremble all over. What is your body up to?",
+      "vi": "Bạn vừa lên khỏi bể bơi và run bần bật. Cơ thể đang làm gì thế?"
+    },
+    "choices": [
+      {
+        "en": "It is shaking off the water drops",
+        "vi": "Đang rũ cho hết nước"
+      },
+      {
+        "en": "It is making heat",
+        "vi": "Đang tạo ra hơi ấm"
+      },
+      {
+        "en": "It is falling asleep",
+        "vi": "Đang sắp ngủ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Every tiny tremble of a muscle makes a bit of heat. Many trembles warm you up.",
+      "vi": "Mỗi lần cơ rung nhẹ là sinh ra một chút nhiệt. Rung thật nhiều thì bạn ấm lên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Brrr, it is cold! Your teeth go clack, clack, clack. Your arms tremble. You are not doing it on purpose.\n\nYour body is doing it for you. When muscles move, they make heat. So your body lets them shake very fast. It is like running, but standing still.\n\nYou can help it. Put on something dry and warm. Hop around. Have a warm drink.\n\nAnd if you can't get warm at all, tell an adult right away.",
+      "explorer": "Your body wants to stay at about 37 degrees Celsius inside. Sensors in your skin notice early when it gets cold and report it to the brain. First the brain saves heat: it makes the blood vessels in the skin narrow. If that is not enough, it gives the muscles an order: tremble!\n\nMuscles always give off heat when they work. When you shiver, they pull and let go again and again, about eight to ten times a second. You go nowhere, but you get warmer. Most of the heat comes from big muscles in the chest, back, neck and thighs. Your chattering teeth are only the loudest part.\n\nTiny babies are hardly able to shiver. They have another heater: brown fat. It burns to make heat without any movement.\n\nShivering is a message as well. It says: go inside, take off wet things and put on dry ones.",
+      "adult": "Shivering is work, and hard work too. It can produce up to about five times as much heat as the body does at rest. It costs energy, and it makes delicate movements difficult, as anyone knows who has tried to do up a zip with frozen fingers. Whoever can move had better do that: running makes much more heat.\n\nYou can also shiver when it is not cold at all, namely with a fever. Then the brain has set its inner thermostat higher. Suddenly normal warmth feels too cool, and the muscles heat up until the new value is reached.\n\nThere is a stubborn story that we lose almost half our heat through the head. It probably goes back to army tests in the 1950s, in which people wore warm suits but had bare heads. The head makes up about 7 percent of an adult's skin, and it loses about 7 to 10 percent of the heat. A hat is still a good idea, just like gloves.\n\nThings get serious below 35 degrees. Someone who is very cold and tired, confused or slurring words needs an ambulance. Until it comes: bring them indoors, change wet clothes for dry blankets, and give a warm, sweet drink only if they are fully awake. No hot bath and no rubbing.",
+      "deep_dive": "Shivering seems simple, but the closer researchers look, the more variety they find. With electrodes on the skin they can listen to muscles at work. They hear two patterns. One is a fine, steady tremble at eight to ten beats a second. The other comes in strong bursts, a few times a minute. In the first, enduring fibers do most of the work. In the second, fast and strong ones join in.\n\nNo two people shiver alike. Some use mainly the upper body, others the thighs. The share of bursts differs a lot as well. Surprisingly, this hardly changes how much heat is made. It does change the fuel: bursts use up more sugar, the steady tremble more fat. Scans have also shown that muscles deep in the neck are especially busy, and no electrode on the skin could have noticed that.\n\nThen there is brown fat. Its cells are packed with tiny power stations that produce heat directly, without any movement. Newborns depend on it. For a long time it was thought to disappear afterward. Since the early 2000s, scans have shown that many adults still have some near the collarbones and along the spine. How much it adds to their warmth is a subject of research.\n\nThe system has limits. If the inside of the body cools down to about 35 degrees, shivering is at its strongest. If the temperature goes on falling, it becomes weaker, and somewhere around 31 degrees or lower it stops. So when a badly chilled person no longer shivers, that is not a sign of recovery. It means that they can no longer warm up by themselves and need help at once.\n\nMost of what we know comes from tests with healthy adults. Children cool down faster, because they have more skin for each kilogram of body. That is why they need to go in and warm up sooner."
+    },
+    "vi": {
+      "kids": "Brrr, lạnh quá! Răng bạn va vào nhau lập cập. Hai tay run lên. Bạn đâu có cố ý làm thế.\n\nCơ thể đang làm giúp bạn đấy. Khi cơ bắp cử động, chúng sinh ra hơi ấm. Vì vậy cơ thể cho chúng rung thật nhanh. Giống như chạy, mà lại đứng yên một chỗ.\n\nBạn giúp nó một tay nhé. Mặc đồ khô và ấm. Nhảy tại chỗ. Uống thứ gì đó ấm ấm.\n\nNếu mãi mà không ấm lên được, hãy nói ngay với người lớn.",
+      "explorer": "Cơ thể muốn giữ bên trong ở khoảng 37 độ C. Các cảm biến trên da sớm nhận ra trời lạnh và báo lên não. Đầu tiên não tiết kiệm nhiệt: nó cho mạch máu dưới da co hẹp lại. Nếu vẫn chưa đủ, nó ra lệnh cho cơ bắp: run lên!\n\nCơ bắp cứ làm việc là tỏa nhiệt. Khi bạn run, chúng co rồi lại thả, khoảng tám đến mười lần mỗi giây. Bạn chẳng đi đâu cả mà vẫn ấm hơn. Phần lớn hơi ấm đến từ những cơ to ở ngực, lưng, cổ và đùi. Hàm răng đánh lập cập chỉ là phần ồn ào nhất thôi.\n\nEm bé sơ sinh hầu như chưa biết run. Bé có một lò sưởi khác: mỡ nâu. Loại mỡ này cháy lên để sinh nhiệt mà không cần cử động gì.\n\nCơn run còn là một lời nhắn. Nó bảo bạn: vào nhà đi, cởi đồ ướt ra và mặc đồ khô vào.",
+      "adult": "Run là làm việc, mà còn là việc nặng. Khi run, cơ thể có thể sinh nhiệt nhiều gấp khoảng năm lần lúc nghỉ ngơi. Nó tốn năng lượng và khiến ta khó làm những việc tỉ mỉ, ai từng kéo khóa áo bằng những ngón tay tê cóng đều biết. Nếu còn vận động được thì nên vận động: chạy sinh ra nhiều nhiệt hơn hẳn.\n\nCũng có lúc trời không lạnh mà ta vẫn run, đó là khi bị sốt. Lúc ấy não đã vặn chiếc máy điều nhiệt bên trong lên cao hơn. Bỗng nhiên độ ấm bình thường lại thành ra lạnh, và cơ bắp cứ đốt nóng cho tới khi đạt mức mới.\n\nCó một câu chuyện dai dẳng rằng ta mất gần một nửa nhiệt qua đầu. Có lẽ nó bắt nguồn từ những thử nghiệm của quân đội vào thập niên 1950, khi người tham gia mặc đồ ấm kín mít nhưng để đầu trần. Đầu chiếm khoảng 7 phần trăm diện tích da của người lớn, và làm mất chừng 7 đến 10 phần trăm nhiệt. Đội mũ vẫn là ý hay, cũng như đeo găng tay vậy.\n\nKhi thân nhiệt xuống dưới 35 độ thì rất nghiêm trọng. Người bị lạnh cóng mà mệt lả, lú lẫn hoặc nói líu lưỡi cần được gọi cấp cứu. Trong lúc chờ: đưa họ vào trong nhà, thay đồ ướt bằng chăn khô, và chỉ cho uống đồ ấm, ngọt nếu họ tỉnh táo hẳn. Không tắm nước nóng, không chà xát.",
+      "deep_dive": "Chuyện run tưởng đơn giản, nhưng càng nhìn kỹ, các nhà nghiên cứu càng thấy nhiều kiểu khác nhau. Nhờ những điện cực dán trên da, họ có thể “nghe” cơ bắp làm việc. Có hai kiểu nhịp. Một kiểu là rung nhẹ, đều đặn, tám đến mười nhịp mỗi giây. Kiểu kia là từng đợt mạnh, vài lần mỗi phút. Ở kiểu đầu, các sợi cơ bền bỉ làm gần hết việc. Ở kiểu sau, những sợi cơ nhanh và khỏe cùng tham gia.\n\nKhông ai run giống ai. Có người chủ yếu dùng phần thân trên, có người lại dùng đùi. Tỉ lệ các đợt mạnh cũng rất khác nhau. Lạ một điều là chuyện đó hầu như không làm thay đổi lượng nhiệt sinh ra. Cái thay đổi là nhiên liệu: những đợt mạnh dùng nhiều đường hơn, còn rung đều dùng nhiều mỡ hơn. Ảnh chụp cắt lớp còn cho thấy các cơ nằm sâu trong cổ làm việc rất hăng, điều mà không điện cực nào trên da nhận ra được.\n\nRồi còn mỡ nâu. Tế bào của nó chứa đầy những “nhà máy điện” tí hon, trực tiếp sinh nhiệt mà không cần cử động. Trẻ sơ sinh phải nhờ vào nó. Suốt một thời gian dài, người ta tưởng sau đó nó biến mất. Từ đầu những năm 2000, ảnh chụp cho thấy nhiều người lớn vẫn còn một ít ở gần xương đòn và dọc cột sống. Nó góp thêm bao nhiêu hơi ấm thì vẫn đang được nghiên cứu.\n\nHệ thống này có giới hạn. Khi bên trong cơ thể lạnh xuống khoảng 35 độ, cơn run lên mạnh nhất. Nếu nhiệt độ tiếp tục giảm, nó yếu dần, và đến khoảng 31 độ hoặc thấp hơn thì ngừng. Vì vậy, khi một người bị nhiễm lạnh nặng không còn run nữa, đó không phải là dấu hiệu hồi phục. Nó có nghĩa là họ không thể tự ấm lên được và cần giúp đỡ ngay lập tức.\n\nPhần lớn những điều ta biết đến từ các thử nghiệm với người lớn khỏe mạnh. Trẻ em mất nhiệt nhanh hơn, vì tính trên mỗi kilôgam cơ thể, các bạn có nhiều da hơn. Do đó trẻ em cần vào nhà sưởi ấm sớm hơn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Newborn babies hardly shiver. They have a special brown fat that works like a little heater.",
+    "vi": "Em bé mới sinh hầu như không run. Bé có loại mỡ nâu đặc biệt, giống như một lò sưởi nhỏ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "muscle",
+        "vi": "cơ bắp"
+      },
+      "meaning": {
+        "en": "The part of your body that pulls and makes you move.",
+        "vi": "Phần cơ thể co kéo để bạn cử động được."
+      }
+    },
+    {
+      "term": {
+        "en": "brown fat",
+        "vi": "mỡ nâu"
+      },
+      "meaning": {
+        "en": "A kind of fat that burns to keep you warm.",
+        "vi": "Loại mỡ cháy lên để giữ ấm cho bạn."
+      }
+    },
+    {
+      "term": {
+        "en": "fever",
+        "vi": "sốt"
+      },
+      "meaning": {
+        "en": "When your body makes itself hotter than usual.",
+        "vi": "Khi cơ thể tự nóng lên hơn bình thường."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What helps you when you shiver?",
+        "vi": "Khi run vì lạnh, điều gì giúp được bạn?"
+      },
+      "choices": [
+        {
+          "en": "A cold shower and an ice cream",
+          "vi": "Tắm nước lạnh rồi ăn kem"
+        },
+        {
+          "en": "Sitting very still outside",
+          "vi": "Ngồi thật yên ở ngoài trời"
+        },
+        {
+          "en": "Dry clothes and hopping",
+          "vi": "Mặc đồ khô và nhảy tại chỗ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Moving makes heat, and dry clothes keep it in.",
+        "vi": "Cử động sinh ra hơi ấm, còn đồ khô giữ hơi ấm lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What keeps a newborn baby warm from the inside?",
+        "vi": "Thứ gì giữ ấm cho em bé mới sinh từ bên trong?"
+      },
+      "choices": [
+        {
+          "en": "Brown fat",
+          "vi": "Mỡ nâu"
+        },
+        {
+          "en": "Milk teeth",
+          "vi": "Răng sữa"
+        },
+        {
+          "en": "Its loud voice",
+          "vi": "Tiếng khóc to"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It burns and makes heat.",
+        "vi": "Nó cháy lên và sinh ra nhiệt."
+      }
+    }
+  ],
+  "related": [
+    "why-you-sweat",
+    "why-we-get-goosebumps",
+    "how-fevers-help",
+    "how-the-body-handles-heat"
+  ],
+  "sources": [
+    {
+      "title": "Haman and Blondin 2017: How shivering works",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5605160/"
+    },
+    {
+      "title": "NHS: Hypothermia",
+      "url": "https://www.nhs.uk/conditions/hypothermia/"
+    },
+    {
+      "title": "Pretorius and others 2006: The head in cold water",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16614357/"
+    },
+    {
+      "title": "Live Science: Heat loss through the head",
+      "url": "https://www.livescience.com/34411-body-heat-loss-head.html"
+    },
+    {
+      "title": "Wikipedia: Shivering",
+      "url": "https://en.wikipedia.org/wiki/Shivering"
+    },
+    {
+      "title": "Wikipedia: Brown adipose tissue",
+      "url": "https://en.wikipedia.org/wiki/Brown_adipose_tissue"
+    }
+  ]
+}

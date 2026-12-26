@@ -1,0 +1,204 @@
+{
+  "slug": "why-hair-curls",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "➰",
+  "title": {
+    "en": "Why some hair curls",
+    "vi": "Vì sao có tóc xoăn?"
+  },
+  "hook": {
+    "en": "Straight as rain, wavy as the sea or round as a spring: which hair is yours?",
+    "vi": "Thẳng như mưa rơi, gợn như sóng biển hay cuộn như lò xo: tóc bạn kiểu nào?"
+  },
+  "search": {
+    "en": [
+      "curls",
+      "wavy",
+      "straight hair",
+      "head",
+      "family",
+      "braids",
+      "wool"
+    ],
+    "vi": [
+      "tóc thẳng",
+      "gợn sóng",
+      "xoắn",
+      "mái đầu",
+      "di truyền",
+      "lông cừu",
+      "tóc quăn"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of three hairs growing out of skin. The straight one comes from a straight pit, the wavy one from a slightly bent pit, the tightly curled one from a strongly bent pit.",
+      "vi": "Hình vẽ ba sợi tóc mọc lên từ da. Sợi thẳng mọc từ cái hố thẳng, sợi gợn sóng từ cái hố hơi cong, sợi xoăn tít từ cái hố cong nhiều."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Where does a curl get its shape?",
+      "vi": "Lọn tóc xoăn có hình dạng ấy từ đâu?"
+    },
+    "choices": [
+      {
+        "en": "On the pillow, while you sleep",
+        "vi": "Trên gối, trong lúc bạn ngủ"
+      },
+      {
+        "en": "Under the skin, before you see it",
+        "vi": "Dưới da, trước khi bạn thấy nó"
+      },
+      {
+        "en": "In the wind, as you run outside",
+        "vi": "Trong gió, khi bạn chạy chơi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The hair is shaped down in its tiny pit. A bent pit makes a bent hair.",
+      "vi": "Sợi tóc được tạo hình ngay trong cái hố tí hon. Hố cong thì tóc cong."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Some hair is as straight as a noodle. Some has waves like the sea. Some winds round and round like a spring. Which kind do you have?\n\nEvery hair grows in a tiny pit in the skin. If the pit is straight, a straight hair comes out. If the pit is bent, a curly hair comes out.\n\nYou get your kind of hair from your family. Curly, wavy or straight, all of them are just right.\n\nTry this: look at a curl when it is wet and again when it is dry. Does it change?",
+      "explorer": "A hair is formed while it is still soft, deep in its follicle. Researchers looked closely at follicles from different people. Those of straight hair stood in the skin like a straight tube. Those of very curly hair were curved, and at the bottom they were bent like a golf club.\n\nIt got even better. They took curved follicles into the laboratory and kept them alive in a dish. There, too, the hairs came out curved. So the plan for the curl is in the follicle itself, not in the comb or the weather.\n\nYou inherit the shape of your follicles. Several genes have a say in it, not just one. That is why brothers and sisters can have quite different hair.\n\nWater can change a hairstyle for a while. It loosens weak links inside the hair, and as the hair dries, they form again. That is why hair can dry in a new shape. But whatever grows out next follows the old plan.",
+      "adult": "People like to sort hair into a few drawers. Reality is finer. When researchers measured the hair of 2,449 people from 22 countries, they ended up with eight types, from straight to very tightly curled. They did it without sorting people by origin, just by measuring waves and curls.\n\nHow does a curl come about? In the bent bulb of a curly follicle, the two sides do not work evenly. More cells divide on one side than on the other. So the hair hardens unevenly and bends.\n\nWhich genes are behind it depends on where people come from. In people with northern European ancestry, a gene called TCHH plays a role. In a South African study it turned up as well, along with others. The full list is long and not yet complete.\n\nAnd what about the hair on your brush? Very curly hair is fragile at its bends, and it dries out more easily, because the skin's oil does not slide down a spiral as well as down a straight line. So it likes to be combed gently and with patience, and if a tight braid hurts, say so. It does not need to be “tamed”. Hair of every shape is healthy hair.",
+      "deep_dive": "Sheep helped to settle an old argument. Merino wool is curly, and there were two theories. One said that there are more cells on the outside of the bend than on the inside. The other said that the cells on the outside are longer. In 2018 researchers measured single cells in the fibers. The number was not the point. The cells on the outer side were longer, and that forces the fiber into a curve, much as a strip of two metals bends when one side gets longer. Whether human hair works in exactly the same way is still being examined.\n\nThen there is the question of why. Most wild mammals have straight hair. Tightly curled hair is something special about humans. In 2023 a team put wigs on a heated doll with sensors. It stood under lamps that imitated the sun, in a wind that could be adjusted. One wig had straight hair, one moderate curls, one tight curls. Any hair kept a good part of the sun's heat away from the scalp. The tight curls did it best. They keep the sun at a distance without lying flat on the head. So the head needs less sweat to stay cool, and that saves water.\n\nFrom this the researchers draw a careful picture. When our ancestors in Africa began to walk upright, the sun shone straight down on their heads, and their brains were growing. Tight curls might have been a built-in sunshade. A doll cannot prove what happened two million years ago, though, and hair hardly ever survives as a fossil.\n\nIf it is true, then other shapes came later, when people moved to places where the sunshade mattered less. Of the three wigs, the tight curls also let the most heat escape. In the cold, straighter hair may have been the better choice, the team says. That idea still has to be tested."
+    },
+    "vi": {
+      "kids": "Có mái tóc thẳng như sợi mì. Có mái tóc gợn sóng như mặt biển. Có mái tóc cuộn vòng vòng như lò xo. Tóc bạn thuộc kiểu nào?\n\nMỗi sợi tóc mọc trong một cái hố tí hon trên da. Hố thẳng thì mọc ra tóc thẳng. Hố cong thì mọc ra tóc xoăn.\n\nKiểu tóc của bạn là do gia đình truyền lại. Xoăn, gợn sóng hay thẳng, kiểu nào cũng tuyệt.\n\nThử nhé: nhìn một lọn tóc xoăn lúc ướt, rồi nhìn lại lúc khô. Nó có thay đổi không?",
+      "explorer": "Sợi tóc được tạo hình khi còn mềm, ở sâu trong nang tóc. Các nhà nghiên cứu đã nhìn thật kỹ nang tóc của nhiều người. Nang của tóc thẳng đứng trong da như một cái ống thẳng. Nang của tóc rất xoăn thì uốn cong, và ở đáy nó gập lại như cây gậy đánh gôn.\n\nCòn hay hơn nữa. Họ đem những nang cong vào phòng thí nghiệm và nuôi sống trong đĩa. Ở đó, tóc mọc ra vẫn cong. Vậy là bản thiết kế của lọn xoăn nằm ngay trong nang tóc, chứ không phải ở cái lược hay thời tiết.\n\nHình dạng nang tóc là do di truyền. Nhiều gen cùng góp phần, không chỉ một. Vì thế anh chị em ruột có thể có mái tóc rất khác nhau.\n\nNước có thể làm đổi kiểu tóc một lúc. Nó nới lỏng những mối nối yếu bên trong sợi tóc, và khi tóc khô, các mối nối ấy hình thành lại. Vì vậy tóc có thể khô theo dáng mới. Nhưng phần mọc ra sau đó vẫn theo bản thiết kế cũ.",
+      "adult": "Người ta thích xếp tóc vào vài ngăn kéo. Thực tế thì phong phú hơn. Khi đo tóc của 2.449 người ở 22 nước, các nhà nghiên cứu xếp được tới tám kiểu, từ thẳng đến xoăn tít. Họ không chia theo nguồn gốc con người, mà chỉ đo các gợn sóng và lọn xoăn.\n\nLọn xoăn hình thành ra sao? Trong củ tóc bị cong của nang tóc xoăn, hai bên làm việc không đều nhau. Một bên có nhiều tế bào phân chia hơn bên kia. Thế là sợi tóc cứng lại không đều và cong đi.\n\nGen nào đứng sau chuyện này thì còn tùy tổ tiên mỗi người đến từ đâu. Ở người gốc Bắc Âu, một gen tên là TCHH có vai trò. Một nghiên cứu ở Nam Phi cũng gặp lại nó, cùng với vài gen khác. Danh sách đầy đủ còn dài và chưa xong.\n\nThế còn chuyện chải tóc? Tóc rất xoăn dễ gãy ở những chỗ uốn và cũng dễ khô, vì chất dầu của da khó trượt xuống theo đường xoắn như theo đường thẳng. Do đó nó thích được chải nhẹ nhàng, kiên nhẫn, và nếu bím tóc tết chặt quá làm bạn đau thì hãy nói ngay. Nó không cần phải bị “ép vào nếp”. Tóc dáng nào cũng là tóc khỏe.",
+      "deep_dive": "Những con cừu đã giúp giải quyết một cuộc tranh cãi lâu năm. Lông cừu merino vốn xoăn, và có hai giả thuyết. Một bên nói rằng phía ngoài chỗ uốn có nhiều tế bào hơn phía trong. Bên kia nói rằng tế bào ở phía ngoài dài hơn. Năm 2018, các nhà nghiên cứu đo từng tế bào trong sợi lông. Số lượng không phải điều quyết định. Tế bào ở phía ngoài dài hơn, và điều đó buộc sợi lông cong đi, giống như một dải ghép từ hai kim loại bị cong khi một mặt dài ra. Tóc người có đúng y như vậy không thì vẫn đang được xem xét.\n\nRồi đến câu hỏi vì sao. Phần lớn thú hoang có lông thẳng. Tóc xoăn tít là nét đặc biệt của con người. Năm 2023, một nhóm đội tóc giả cho một hình nộm được sưởi nóng, gắn đầy cảm biến. Nó đứng dưới những ngọn đèn giả làm Mặt Trời, trong luồng gió có thể điều chỉnh. Một bộ tóc thẳng, một bộ xoăn vừa, một bộ xoăn tít. Tóc kiểu nào cũng chặn được khá nhiều hơi nóng của nắng. Xoăn tít chặn tốt nhất. Nó giữ nắng ở xa mà không nằm bẹp trên da đầu. Nhờ vậy, cái đầu cần ít mồ hôi hơn để giữ mát, và cơ thể tiết kiệm được nước.\n\nTừ đó, các nhà nghiên cứu vẽ nên một bức tranh dè dặt. Khi tổ tiên ta ở châu Phi bắt đầu đi thẳng người, nắng rọi thẳng xuống đỉnh đầu, trong khi bộ não đang lớn dần. Tóc xoăn tít có thể đã là chiếc ô mang sẵn trên người. Dù vậy, một hình nộm không thể chứng minh chuyện hai triệu năm trước, và tóc hầu như chẳng bao giờ thành hóa thạch.\n\nNếu đúng thế, những kiểu tóc khác đến sau, khi con người chuyển tới những nơi không còn cần chiếc ô ấy nhiều nữa. Trong ba bộ tóc giả, bộ xoăn tít cũng để thoát nhiều hơi nóng nhất. Theo nhóm nghiên cứu, ở nơi lạnh, tóc thẳng hơn có thể lại có lợi. Ý tưởng ấy còn phải được kiểm tra."
+    }
+  },
+  "didYouKnow": {
+    "en": "Scientists put wigs on a heated doll. Tight curls kept the sun's heat away best!",
+    "vi": "Các nhà khoa học đội tóc giả cho một hình nộm được sưởi nóng. Tóc xoăn tít chặn nóng tốt nhất!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "follicle",
+        "vi": "nang tóc"
+      },
+      "meaning": {
+        "en": "The tiny pit in the skin that a hair grows out of.",
+        "vi": "Cái hố tí hon trên da, nơi sợi tóc mọc lên."
+      }
+    },
+    {
+      "term": {
+        "en": "spiral",
+        "vi": "xoắn ốc"
+      },
+      "meaning": {
+        "en": "A line that winds round and round, like a spring.",
+        "vi": "Đường cuộn vòng vòng, như chiếc lò xo."
+      }
+    },
+    {
+      "term": {
+        "en": "gene",
+        "vi": "gen"
+      },
+      "meaning": {
+        "en": "A tiny instruction in your body that you get from your parents.",
+        "vi": "Một chỉ dẫn tí hon trong cơ thể, bạn nhận từ bố mẹ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What kind of pit does a curly hair grow from?",
+        "vi": "Tóc xoăn mọc lên từ cái hố như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "A square one",
+          "vi": "Hố vuông"
+        },
+        {
+          "en": "A very deep one full of water",
+          "vi": "Hố thật sâu đầy nước"
+        },
+        {
+          "en": "A bent one",
+          "vi": "Hố cong"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The hair takes on the bend of its pit.",
+        "vi": "Sợi tóc cong theo cái hố của nó."
+      }
+    },
+    {
+      "question": {
+        "en": "What wore the wigs in the sun test?",
+        "vi": "Trong thí nghiệm chống nắng, ai đội tóc giả?"
+      },
+      "choices": [
+        {
+          "en": "A heated doll",
+          "vi": "Hình nộm được sưởi nóng"
+        },
+        {
+          "en": "A brave sheep",
+          "vi": "Một chú cừu dũng cảm"
+        },
+        {
+          "en": "Two scientists",
+          "vi": "Hai nhà khoa học"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Its sensors measured how much heat got through.",
+        "vi": "Cảm biến trên nó đo xem bao nhiêu hơi nóng lọt qua."
+      }
+    }
+  ],
+  "related": [
+    "how-hair-grows",
+    "why-hair-turns-gray",
+    "how-genes-mix",
+    "why-you-look-like-your-family"
+  ],
+  "sources": [
+    {
+      "title": "Thibaut and others 2005: Hair shape and the bulb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15840091/"
+    },
+    {
+      "title": "Lasisi and others 2023: Scalp hair and the sun",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10268308/"
+    },
+    {
+      "title": "Curly hair, a review (2019)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6894537/"
+    },
+    {
+      "title": "Harland and others 2018: Why wool curls",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29572427/"
+    },
+    {
+      "title": "Loussouarn and others 2007: Eight types of hair",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17919196/"
+    },
+    {
+      "title": "American Academy of Dermatology: Hair care",
+      "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/care-african-american"
+    },
+    {
+      "title": "MedlinePlus Genetics: Hair texture",
+      "url": "https://medlineplus.gov/genetics/understanding/traits/hairtexture/"
+    }
+  ]
+}

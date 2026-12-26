@@ -30,7 +30,7 @@ export const whyDinosaursDisappeared = defineWonder({
     missions: [
       { text: t("Put 3 steps in the right place", "Đặt đúng chỗ 3 bước"), goal: { kind: "right", count: 3 } },
       { text: t("Line up all 6 dominoes", "Xếp đúng cả 6 quân domino"), goal: { kind: "all" } },
-      { text: t("Ask \"what caused this?\" and get all 6 in one check", "Tự hỏi “vì đâu mà thế?” và xếp đúng cả 6 chỉ với một lần kiểm tra"), goal: { kind: "all", maxChecks: 1 } },
+      { text: t("Ask “what caused this?” and get all 6 in one check", "Tự hỏi “vì đâu mà thế?” và xếp đúng cả 6 chỉ với một lần kiểm tra"), goal: { kind: "all", maxChecks: 1 } },
     ],
     kids: [
       { text: t("Put 2 cards in the right spot", "Đặt đúng chỗ 2 thẻ"), goal: { kind: "right", count: 2 } },

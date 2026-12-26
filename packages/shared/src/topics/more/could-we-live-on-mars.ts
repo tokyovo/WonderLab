@@ -198,7 +198,7 @@ export const couldWeLiveOnMars = defineTopic({
         didYouKnow: "Giữa trưa ở xích đạo Sao Hỏa, chân bạn có thể thấy ấm như mùa xuân còn đầu thì lạnh như mùa đông.",
         quiz: {
           question: "MOXIE đã tạo ra gì trên Sao Hỏa?",
-          choices: ["Nước", "Đất trồng", "Oxy"],
+          choices: ["Nước", "Đất trồng", "Oxygen"],
           correctIndex: 2,
           explanation: "Nó tách carbon dioxide trong khí quyển Sao Hỏa để lấy oxygen.",
         },

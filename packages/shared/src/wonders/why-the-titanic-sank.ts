@@ -51,7 +51,7 @@ export const whyTheTitanicSank = defineWonder({
     { icon: "🌊", title: t("Too many at once", "Quá nhiều khoang cùng lúc"), body: t("On 14 April 1912 the Titanic scraped an iceberg. Six parts began to fill. The front dipped, and water spilled over the tops of the walls into the next part, and the next.", "Ngày 14 tháng 4 năm 1912, tàu Titanic quệt vào một tảng băng trôi. Sáu khoang bắt đầu ngập. Mũi tàu chúi xuống, nước tràn qua đỉnh vách sang khoang kế tiếp, rồi kế tiếp nữa.") },
     { icon: "🕯️", title: t("We remember them", "Chúng ta tưởng nhớ họ"), body: t("About 1,500 people lost their lives. There were lifeboat places for only about half of those on board. A ship named Carpathia came and saved about 700 people.", "Khoảng 1.500 người đã mất. Xuồng cứu sinh chỉ đủ chỗ cho khoảng một nửa số người trên tàu. Con tàu Carpathia đến và cứu được khoảng 700 người.") },
     { icon: "🛟", title: t("Safer seas after", "Biển an toàn hơn"), body: t("Countries met and agreed on new safety rules in 1914. There had to be more lifeboats, and practice in using them. A patrol began to watch for icebergs. It still does.", "Năm 1914, các nước họp lại và thống nhất luật an toàn mới. Tàu phải có thêm xuồng cứu sinh và phải tập dùng chúng. Một đội tuần tra băng trôi ra đời và nay vẫn làm việc.") },
-    { icon: "🔬", title: t("Our model is simple", "Mô hình của ta đơn giản"), body: t("We made up the numbers. Each flooded room holds 190 kg of water, so that four are fine and five are too many, as on the real ship. Our model sinks down flat. The real ship tipped at the front, and that made the flooding worse.", "Các con số ở đây do chúng tôi tự đặt. Mỗi khoang ngập chứa 190 kg nước, để bốn khoang thì còn nổi, năm khoang là quá nhiều, giống tàu thật. Mô hình chìm xuống đều. Tàu thật thì chúi mũi, làm nước tràn vào thêm.") },
+    { icon: "🔬", title: t("Our model is simple", "Mô hình của ta đơn giản"), body: t("We made up the numbers. Each flooded room holds 190 kg of water, so that four are fine and five are too many, as on the real ship. Our model sinks down flat. The real ship tipped at the front, and that made the flooding worse.", "Các con số ở đây do chúng tôi tự đặt. Mỗi khoang ngập chứa 190 kg nước. Ngập bốn khoang thì còn nổi, năm khoang là quá nhiều, giống tàu thật. Mô hình chìm xuống đều. Tàu thật thì chúi mũi, làm nước tràn vào thêm.") },
   ],
   prove: [
     {
@@ -68,7 +68,7 @@ export const whyTheTitanicSank = defineWonder({
     },
   ],
   badge: t("Ship Safety Engineer", "Kỹ sư an toàn tàu"),
-  together: t("With a grown-up, float a plastic ice cube tray in a sink. Fill one corner cup, then the next. How does it tip?", "Cùng người lớn thả khay đá nhựa vào chậu nước. Rót đầy một ô ở góc, rồi ô kế bên. Khay nghiêng thế nào?"),
+  together: t("With a grown-up, float a plastic ice cube tray in a sink. Fill one corner cup, then the next. How does it tip?", "Cùng người lớn thả khay nhựa làm đá vào chậu nước. Rót đầy một ô ở góc, rồi ô kế bên. Khay nghiêng thế nào?"),
   sources: [
     { title: "NOAA: R.M.S. Titanic, History and Significance", url: "https://www.noaa.gov/office-of-general-counsel/gc-international-section/rms-titanic-history-and-significance" },
     { title: "Royal Museums Greenwich: RMS Titanic facts", url: "https://www.rmg.co.uk/stories/topics/rms-titanic-facts" },

@@ -1,0 +1,201 @@
+{
+  "slug": "how-chicks-breathe-in-eggs",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🐣",
+  "title": {
+    "en": "How a Chick Breathes in Its Egg",
+    "vi": "Gà con thở trong trứng thế nào?"
+  },
+  "hook": {
+    "en": "The shell is closed all around. Yet the chick inside gets fresh air. How?",
+    "vi": "Vỏ trứng kín mít bốn bề. Vậy mà gà con bên trong vẫn có không khí. Bằng cách nào?"
+  },
+  "search": {
+    "en": [
+      "hen",
+      "chicken",
+      "hatching",
+      "eggshell",
+      "oxygen",
+      "lungs"
+    ],
+    "vi": [
+      "gà mẹ",
+      "ấp trứng",
+      "trứng nở",
+      "vỏ trứng",
+      "oxy",
+      "phổi"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of an egg cut open. A yellow chick is curled up inside, and its beak points to a white bubble of air at the wide end.",
+      "vi": "Tranh vẽ một quả trứng được cắt ra. Bên trong, chú gà con màu vàng cuộn tròn, mỏ hướng về bọng khí màu trắng ở đầu to."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How does fresh air get into the egg?",
+      "vi": "Không khí vào trong trứng bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "The hen blows it in",
+        "vi": "Gà mẹ thổi vào"
+      },
+      {
+        "en": "The chick opens a little window",
+        "vi": "Gà con mở một ô cửa nhỏ"
+      },
+      {
+        "en": "Through thousands of tiny holes",
+        "vi": "Qua hàng nghìn lỗ nhỏ xíu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The shell of a hen's egg has more than 7,000 tiny holes. They are so small that you can hardly see them.",
+      "vi": "Vỏ trứng gà có hơn 7.000 lỗ tí hon. Chúng nhỏ đến mức khó mà nhìn thấy."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A chick grows inside its egg for 21 days. It needs air, just like you. But where does the air come from?\n\nThe shell looks solid. In fact, it is full of tiny holes. Fresh air creeps in, and used air creeps out. The chick does not use its lungs yet. A thin skin under the shell catches the air for it.\n\nNear the end, the chick pokes its beak into a small bubble of air in the egg. It takes its very first breath. Sometimes you can hear it peep!",
+      "explorer": "An unborn baby gets its oxygen from its mother. A chick is alone in its egg. How does it manage?\n\nThe shell of a hen's egg has more than 7,000 tiny holes called pores. Oxygen gets in through them. Under the shell lies a thin skin full of blood vessels. It takes in the oxygen, and the blood carries it to the chick. The used gas, carbon dioxide, goes out the same way. So this skin does the work of lungs.\n\nThere is also a pocket of air at the blunt end of the egg. When an egg has just been laid, it is warm. As it cools, the inside shrinks a little, and the pocket forms.\n\nAround day 20, the chick pushes its beak into this pocket. Now its lungs start to work. Then it hammers at the shell with a hard little tip on its beak, the egg tooth, until it is free.",
+      "adult": "Before it hatches, a chick breathes in two quite different ways.\n\nFor most of its 21 days in the egg, its lungs do nothing. About three days after the hen starts to warm the egg, a special skin begins to grow, the chorioallantoic membrane. Within about two weeks it is fully formed. It lies close under the shell and is packed with fine blood vessels. Oxygen drifts through the pores and into the blood, and carbon dioxide drifts out. No muscle has to move for this. The gases simply spread from where there is a lot of them to where there is less.\n\nA few days before hatching, the chick curls up with its head under its right wing and its beak pointing toward the air pocket at the blunt end. Then it breaks through the inner skin. This is the moment of its first real breath. For a while it uses both systems, the lungs and the membrane.\n\nThe air in the pocket soon gets stale. Carbon dioxide builds up, and that seems to push the chick to go on. It cracks the shell with its egg tooth, turns slowly in a circle and cuts the end off. As the membrane dries out, the lungs take over completely.\n\nIt is hard work. A newly hatched chick is wet and tired, and the first thing it does is rest.",
+      "deep_dive": "An eggshell has to do two jobs that work against each other. It must let gases through, but it must not let the egg dry out or let germs in. Water vapor escapes through the same pores as carbon dioxide. That is why people who hatch eggs in incubators watch the humidity so closely. If the air is too dry near the end, the skin inside sticks to the chick, and it can get trapped.\n\nThe membrane under the shell does more than breathe. It is formed when two skins, the chorion and the allantois, grow together. The allantois starts as a small pouch from the gut of the embryo and also stores waste. In addition, the membrane takes calcium from the shell and passes it on to the embryo, which needs it for its bones. So the chick slowly uses up a little of its own house. In many ways, the membrane is the bird's version of the placenta, which connects a human baby with its mother.\n\nThe egg also has a right way up, so to speak. The pores are more closely packed at the blunt end, where the air pocket is. This is where the head grows, with the brain and the large eyes, which need a lot of oxygen.\n\nNot all animals in eggs do it this way. Most reptile eggs have no air pocket. The young go straight from breathing through the membrane to breathing outside. The egg tooth is widespread, though. In birds and crocodiles it is a piece of hard skin, while in many lizards and snakes it is a true tooth. It disappears soon after hatching. Kiwis and the mound-building megapodes do without its help. Their chicks are so strong that they kick their way out.\n\nAnd the peeping from inside the egg? It is useful, too. It tells the parents that hatching is near, and it helps the chicks in a nest to come out at about the same time."
+    },
+    "vi": {
+      "kids": "Gà con lớn lên trong trứng suốt 21 ngày. Nó cũng cần không khí như bạn. Nhưng không khí ở đâu ra?\n\nVỏ trứng trông kín mít. Thật ra trên vỏ đầy những lỗ tí hon. Không khí mới len vào, không khí cũ len ra. Lúc này gà con chưa dùng đến phổi. Một lớp màng mỏng dưới vỏ lấy không khí giúp nó.\n\nGần đến ngày nở, gà con chọc mỏ vào một bọng khí nhỏ trong trứng. Nó hít hơi thở đầu tiên trong đời. Đôi khi bạn còn nghe được tiếng chiêm chiếp!",
+      "explorer": "Em bé trong bụng nhận oxygen từ mẹ. Còn gà con thì ở một mình trong trứng. Nó làm thế nào?\n\nVỏ trứng gà có hơn 7.000 lỗ nhỏ xíu gọi là lỗ khí. Oxygen đi vào qua những lỗ đó. Dưới lớp vỏ là một lớp màng mỏng đầy mạch máu. Màng nhận oxygen, rồi máu đưa oxygen đến gà con. Khí thải ra là carbon dioxide thì đi ra theo đúng đường ấy. Vậy là lớp màng này làm việc thay cho phổi.\n\nỞ đầu tù của quả trứng còn có một túi khí. Trứng vừa đẻ ra thì ấm. Khi trứng nguội đi, phần bên trong co lại một chút, và túi khí hình thành.\n\nKhoảng ngày thứ 20, gà con chọc mỏ vào túi khí. Lúc này phổi của nó mới bắt đầu làm việc. Sau đó, nó dùng một mẩu cứng nhỏ trên mỏ, gọi là răng trứng, gõ vào vỏ cho đến khi chui ra được.",
+      "adult": "Trước khi nở, gà con thở theo hai cách rất khác nhau.\n\nTrong phần lớn 21 ngày nằm trong trứng, phổi của nó chưa làm gì cả. Khoảng ba ngày sau khi gà mẹ bắt đầu ấp, một lớp màng đặc biệt bắt đầu phát triển, gọi là màng đệm niệu. Sau chừng hai tuần, nó hoàn thiện. Lớp màng nằm sát dưới vỏ và chi chít mạch máu nhỏ. Oxygen len qua các lỗ khí rồi vào máu, còn carbon dioxide thì đi ra. Không cơ nào phải cử động. Các chất khí chỉ đơn giản lan từ nơi có nhiều sang nơi có ít.\n\nVài ngày trước khi nở, gà con cuộn mình lại, đầu rúc dưới cánh phải, mỏ hướng về túi khí ở đầu tù. Rồi nó chọc thủng lớp màng bên trong. Đó là lúc nó hít hơi thở thật sự đầu tiên. Trong một thời gian, nó dùng cả hai cách, vừa bằng phổi vừa bằng màng.\n\nKhông khí trong túi nhanh chóng trở nên ngột ngạt. Carbon dioxide tích tụ lại, và điều đó dường như thúc gà con làm tiếp. Nó dùng răng trứng gõ nứt vỏ, xoay chầm chậm theo vòng tròn và cắt rời một đầu quả trứng. Khi lớp màng khô dần, phổi đảm nhận toàn bộ việc thở.\n\nĐó là việc rất nặng nhọc. Gà con mới nở vừa ướt vừa mệt, và việc đầu tiên nó làm là nghỉ ngơi.",
+      "deep_dive": "Vỏ trứng phải làm hai việc trái ngược nhau. Nó phải cho khí đi qua, nhưng không được để trứng khô đi hay để vi khuẩn lọt vào. Hơi nước thoát ra qua đúng những lỗ khí mà carbon dioxide đi ra. Vì vậy, người ấp trứng bằng máy phải theo dõi độ ẩm rất kỹ. Nếu không khí quá khô vào những ngày cuối, lớp màng bên trong dính vào gà con và nó có thể bị kẹt lại.\n\nLớp màng dưới vỏ không chỉ lo việc thở. Nó hình thành khi hai lớp màng, là màng đệm và niệu nang, dính liền với nhau. Niệu nang ban đầu là một túi nhỏ mọc ra từ ruột của phôi, và cũng là nơi chứa chất thải. Ngoài ra, lớp màng còn lấy calcium từ vỏ trứng chuyển cho phôi để tạo xương. Như vậy, gà con dùng dần một chút của chính ngôi nhà mình. Xét về nhiều mặt, lớp màng này là phiên bản ở loài chim của nhau thai, bộ phận nối em bé với người mẹ.\n\nQuả trứng cũng có một chiều thuận, có thể nói như vậy. Lỗ khí dày đặc hơn ở đầu tù, nơi có túi khí. Đầu của phôi lớn lên ở đó, với bộ não và đôi mắt to vốn cần rất nhiều oxygen.\n\nKhông phải con vật nào nở từ trứng cũng làm như vậy. Trứng của phần lớn các loài bò sát không có túi khí. Con non chuyển thẳng từ thở qua màng sang thở bên ngoài. Tuy vậy, răng trứng thì rất phổ biến. Ở chim và cá sấu, đó là một mẩu da cứng, còn ở nhiều loài thằn lằn và rắn thì đó là răng thật. Nó biến mất không lâu sau khi nở. Chim kiwi và các loài gà đắp ụ thì không cần nó giúp. Con non của chúng khỏe đến mức tự đạp vỡ vỏ mà ra.\n\nCòn tiếng chiêm chiếp từ trong trứng thì sao? Nó cũng có ích. Nó báo cho bố mẹ biết sắp đến lúc nở, và giúp các chú gà trong ổ chui ra gần như cùng một lúc."
+    }
+  },
+  "didYouKnow": {
+    "en": "A chick has a tiny hard tip on its beak called an egg tooth. It cracks the shell and falls off soon after hatching.",
+    "vi": "Trên mỏ gà con có một mẩu cứng nhỏ xíu gọi là răng trứng. Nó dùng để phá vỏ và rụng đi không lâu sau khi nở."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pore",
+        "vi": "lỗ khí"
+      },
+      "meaning": {
+        "en": "A tiny hole that lets gases pass through.",
+        "vi": "Lỗ nhỏ xíu cho chất khí đi qua."
+      }
+    },
+    {
+      "term": {
+        "en": "membrane",
+        "vi": "màng"
+      },
+      "meaning": {
+        "en": "A very thin skin inside a living thing.",
+        "vi": "Lớp da rất mỏng bên trong cơ thể sống."
+      }
+    },
+    {
+      "term": {
+        "en": "hatch",
+        "vi": "nở"
+      },
+      "meaning": {
+        "en": "To come out of an egg.",
+        "vi": "Chui ra khỏi trứng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does the chick take its first breath?",
+        "vi": "Gà con hít hơi thở đầu tiên ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Under its mother's wing",
+          "vi": "Dưới đôi cánh ấm của gà mẹ"
+        },
+        {
+          "en": "In a bubble of air in the egg",
+          "vi": "Trong bọng khí của quả trứng"
+        },
+        {
+          "en": "In the grass beside the nest",
+          "vi": "Trên bãi cỏ ngay cạnh tổ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Near the end, it pokes its beak into a small pocket of air.",
+        "vi": "Gần ngày nở, nó chọc mỏ vào một túi khí nhỏ."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the chick use to crack the shell?",
+        "vi": "Gà con dùng gì để phá vỏ trứng?"
+      },
+      "choices": [
+        {
+          "en": "Its egg tooth",
+          "vi": "Răng trứng"
+        },
+        {
+          "en": "Its strong tail",
+          "vi": "Cái đuôi khỏe"
+        },
+        {
+          "en": "Its loud voice",
+          "vi": "Giọng kêu to"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The egg tooth is a hard little tip on the beak.",
+        "vi": "Răng trứng là một mẩu cứng nhỏ ở trên mỏ."
+      }
+    }
+  ],
+  "related": [
+    "why-eggs-are-egg-shaped",
+    "how-cuckoos-trick-others",
+    "how-your-heart-works"
+  ],
+  "sources": [
+    {
+      "title": "The Conversation: When do baby birds begin to breathe?",
+      "url": "https://theconversation.com/i-have-always-wondered-when-do-baby-birds-begin-to-breathe-81754"
+    },
+    {
+      "title": "Poultry Extension: Avian embryo",
+      "url": "https://poultry.extension.org/articles/poultry-anatomy/avian-embryo/"
+    },
+    {
+      "title": "Scientific American: How does a chick breathe inside its shell?",
+      "url": "https://www.scientificamerican.com/article/bring-science-home-chick-breathe-inside-shell/"
+    },
+    {
+      "title": "BBC Science Focus: How do baby birds breathe inside their eggs?",
+      "url": "https://www.sciencefocus.com/nature/how-do-baby-birds-breathe-inside-their-eggs/"
+    },
+    {
+      "title": "Wikipedia: Egg tooth",
+      "url": "https://en.wikipedia.org/wiki/Egg_tooth"
+    },
+    {
+      "title": "Wikipedia: Chorioallantoic membrane",
+      "url": "https://en.wikipedia.org/wiki/Chorioallantoic_membrane"
+    },
+    {
+      "title": "Wikipedia: Bird egg",
+      "url": "https://en.wikipedia.org/wiki/Bird_egg"
+    }
+  ]
+}
