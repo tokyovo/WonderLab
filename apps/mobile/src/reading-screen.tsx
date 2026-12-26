@@ -6,10 +6,12 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useApp } from "./app-provider.tsx";
 import { BackButton } from "./back-button.tsx";
 import { UI } from "./copy.ts";
+import { headingFor } from "./grid.ts";
 import { SectionTabs } from "./page-parts.tsx";
 import { PictureScreen } from "./picture.tsx";
 import { MIN_TOUCH, PAGE_WIDTH, SPACE } from "./theme.ts";
 import { Heading, Screen, Txt } from "./ui.tsx";
+import { usePageRoom, useTextScale } from "./use-grid.ts";
 
 // Lower than this is half a phone, or a phone on its side.
 const SHORT = 480;
@@ -43,7 +45,8 @@ export function ReadingScreen({ testID, headerID, art, title, dek, credit, contr
   const { heading, picture } = fit(title, dek);
   // With so little height the story needs the picture's place.
   const short = height < SHORT && width > height;
-  const name = <Heading size={short ? 22 : heading}>{title}</Heading>;
+  const size = headingFor(title, { most: short ? 22 : heading, room: usePageRoom(), scale: useTextScale() });
+  const name = <Heading size={size}>{title}</Heading>;
   return (
     <View style={{ flex: 1, backgroundColor: theme.palette.paper, paddingBottom: insets.bottom }}>
       <PictureScreen

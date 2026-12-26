@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { GRID_GAP, gridFor, shelfFor } from "./grid.ts";
+import { GRID_GAP, gridFor, headingFor, shelfFor } from "./grid.ts";
 
 describe("gridFor", () => {
   it("puts two cards beside each other on the narrowest phone", () => {
@@ -27,5 +27,21 @@ describe("shelfFor", () => {
 
   it("holds two cards on a phone, one at A++ and three on a tablet", () => {
     expect([[344, 118], [344, 118 * 1.75], [704, 118]].map(([room, least]) => shelfFor({ room: room!, least: least!, most: 2 }).columns)).toEqual([2, 1, 3]);
+  });
+});
+
+describe("headingFor", () => {
+  const phone = { most: 30, room: 328 };
+
+  it("keeps the size when every word fits", () => {
+    expect(headingFor("How do superconductors float?", { ...phone, scale: 1 })).toBe(30);
+    expect(headingFor("Why is the sky blue at noon?", { ...phone, scale: 1.75 })).toBe(30);
+  });
+
+  it("makes a heading smaller for a word that is wider than the line", () => {
+    const size = headingFor("How do superconductors float?", { ...phone, scale: 1.75 });
+    expect(size).toBeLessThan(30);
+    // The word is 7.77 times as wide as its letters are high.
+    expect(size * 1.75 * 7.77).toBeLessThanOrEqual(328);
   });
 });
