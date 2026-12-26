@@ -107,6 +107,22 @@ describe("the list", () => {
     expect(later.getState().list?.map(({ cover }) => cover)).toEqual([false, false, true]);
   });
 
+  it("keeps the search words, and still loads a list from before there were any", async () => {
+    const search = { en: ["storm", "light", "ball", "fire"], vi: ["bão", "sáng", "quả cầu", "lửa"] };
+    await start().refresh();
+    online = false;
+    const old = start();
+    await old.refresh();
+    expect(old.getState().list?.map((card) => card.search)).toEqual([undefined, undefined]);
+    published = [{ version: "v2", discovery: sampleDiscovery("ball-lightning", { search }) }];
+    online = true;
+    await start().refresh();
+    online = false;
+    const later = start();
+    await later.refresh();
+    expect(later.getState().list).toMatchObject([{ slug: "ball-lightning", search }]);
+  });
+
   it("is asked for once a minute at most, and again at once after a failure", async () => {
     const library = start();
     online = false;
@@ -260,6 +276,10 @@ describe("space on the phone", () => {
     await open("stone-tracks", library);
     expect(library.getState().saved).toEqual(new Set(["ball-lightning", "stone-tracks"]));
     expect([...disk.keys()].some((name) => name.startsWith("ice-circles"))).toBe(false);
+    // It was still opened, now and the next time the app starts.
+    const later = start(room);
+    await later.refresh();
+    for (const each of [library, later]) expect(each.getState().opened).toEqual(new Set(["ball-lightning", "ice-circles", "stone-tracks"]));
   });
 
   it("still shows everything when the phone is full", async () => {
