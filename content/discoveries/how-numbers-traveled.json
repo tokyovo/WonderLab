@@ -1,0 +1,206 @@
+{
+  "slug": "how-numbers-traveled",
+  "category": "history",
+  "color": "berry",
+  "icon": "🔢",
+  "title": {
+    "en": "Ten Little Signs Go Around the World",
+    "vi": "Mười chữ số đi khắp thế giới"
+  },
+  "hook": {
+    "en": "Merchants, scholars and one curious boy helped them along the way.",
+    "vi": "Các nhà buôn, học giả và một cậu bé tò mò đã giúp chúng trên đường đi."
+  },
+  "search": {
+    "en": [
+      "digits",
+      "zero",
+      "Roman numerals",
+      "Fibonacci",
+      "counting",
+      "math",
+      "merchants",
+      "abacus"
+    ],
+    "vi": [
+      "chữ số",
+      "số 0",
+      "số La Mã",
+      "Fibonacci",
+      "phép tính",
+      "toán học",
+      "nhà buôn",
+      "bàn tính"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: two camels walk along a desert road past three signs. Each shows one to four in other digits: Indian, eastern Arabic and western",
+      "vi": "Hình vẽ: hai con lạc đà đi trên đường sa mạc, qua ba tấm biển. Mỗi biển ghi từ một đến bốn bằng chữ số khác: Ấn Độ, Ả Rập phía đông và phương Tây"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "The digits 1, 2, 3 are often called Arabic numerals. Where did they begin?",
+      "vi": "Các chữ số 1, 2, 3 thường được gọi là chữ số Ả Rập. Chúng bắt đầu từ đâu?"
+    },
+    "choices": [
+      {
+        "en": "In Arabia",
+        "vi": "Ở Ả Rập"
+      },
+      {
+        "en": "In Italy",
+        "vi": "Ở nước Ý"
+      },
+      {
+        "en": "In India",
+        "vi": "Ở Ấn Độ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Scholars who wrote in Arabic learned them from India and said so. Europe learned them from the Arabic world and forgot the first part.",
+      "vi": "Các học giả viết tiếng Ả Rập học chúng từ Ấn Độ và nói rõ như thế. Châu Âu học lại từ thế giới Ả Rập rồi quên mất phần đầu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Try to write the number 88 like the old Romans: LXXXVIII. That is eight letters!\n\nYou need only two signs: 88. How clever! The first 8 means eighty, and the second 8 means eight. The place tells you how much it is worth.\n\nThis idea comes from India. Scholars in the Arab world learned it and wrote books about it. Then it reached Europe.\n\nAt first many people there did not trust the new signs. But they made math so much easier that in the end almost everybody used them.",
+      "explorer": "With only ten signs, 0 to 9, you can write any number, no matter how big. The trick is the place. In 555 the same sign means five hundred, fifty and five.\n\nPeople in India worked with this system about 1,500 years ago. In the 700s it became known in Baghdad. Around 825, the scholar al-Khwarizmi wrote a book about calculating with the Indian signs. He lived in today's Iraq, and his work helped to spread them.\n\nMerchants and scholars carried the signs on to North Africa and Spain. On the way, their shapes changed. A few people in Christian Europe knew them before the year 1000, but hardly anyone used them.\n\nThen came Leonardo of Pisa, whom we call Fibonacci. He learned the signs as a boy in a port in today's Algeria, where his father worked. In 1202 he wrote a thick book that showed Italian merchants how useful they were.",
+      "adult": "Why did it take so long? Fibonacci's book was finished in 1202, but many European merchants still wrote Roman numerals more than 200 years later.\n\nOne reason is that they did not calculate in writing at all. They moved counters on a board with lines, a little like an abacus, and that worked well. Roman numerals were only for writing down the result. New signs meant new habits.\n\nAnother reason was trust. In 1299 the money changers' guild of Florence forbade its members to use the new digits in their account books. People often say that this was because a 0 can easily be turned into a 6 or a 9. That sounds sensible, but historians are not sure that it was the real reason. You may also read that the Church called the digits the work of the devil. A historian at Oxford looked for the evidence and found that this story is mostly a modern myth.\n\nWhat helped in the end was practice. Italian cities had special schools where boys learned to calculate with the new signs. When printing came in the 1400s, math books could be copied in large numbers, always with the same signs. By about 1800 the counting boards had almost disappeared from offices in Europe.\n\nThere is a small trace of the old worry. On a bank check, the amount is still written twice, once in digits and once in words.",
+      "deep_dive": "If the signs came from India and passed through Baghdad, why do numbers in Cairo look different from ours?\n\nBecause the digits split up on the way. In the east, from Egypt to Iraq, people came to write them like this: ١٢٣٤٥. In the west, in North Africa and Spain, other shapes became common, and those are the parents of 12345. In India itself, several scripts still have their own digits today. So there is one system with many sets of clothes.\n\nIn Arabic, the numbers used in Egypt are often called \"Indian numerals\". That is a better memory than the one Europe kept.\n\nThe digits also needed the right tools. The first users in the Arab world calculated on a board covered with fine dust. You wrote a digit with your finger, wiped it out and wrote the next one. The western digits even got a name from the Arabic word for dust. Around 950, the mathematician al-Uqlidisi showed how to change the methods so that they worked with pen and paper. Officials were not convinced. Some said that counting on your fingers was better, because you always have them with you.\n\nThe oldest Indian steps are hard to date. The signs for 1 to 9 grew out of the Brahmi numerals, which are more than 2,000 years old. But those had extra signs for 10, 20 and 100, and no places. The step to ten signs with places came later, in the first centuries of our era. A stone in Gwalior in India has a clear zero from the year 876, and an even older one was found in Cambodia.\n\nAbout 200 years ago the mathematician Laplace admired how simple the system is, and he saw a problem in that. It looks so easy that we no longer notice what a great invention it was. Next time you write 10, look at it for a second. Two signs, one of them for nothing, and the whole idea is in there."
+    },
+    "vi": {
+      "kids": "Bạn thử viết số 88 như người La Mã xưa: LXXXVIII. Tám chữ cái liền!\n\nCòn bạn chỉ cần hai dấu: 88. Tài chưa! Số 8 đứng trước là tám mươi, số 8 đứng sau là tám. Nhìn chỗ đứng là biết nó đáng giá bao nhiêu.\n\nÝ tưởng này đến từ Ấn Độ. Các học giả ở thế giới Ả Rập học được và viết sách về nó. Rồi nó tới châu Âu.\n\nLúc đầu, nhiều người ở đó không tin mấy ký hiệu mới. Nhưng làm toán với chúng dễ hơn hẳn, nên cuối cùng gần như ai cũng dùng.",
+      "explorer": "Chỉ với mười ký hiệu, từ 0 đến 9, bạn viết được mọi con số, to đến đâu cũng được. Bí quyết là chỗ đứng. Trong số 555, cùng một ký hiệu mà lần lượt là năm trăm, năm mươi và năm.\n\nKhoảng 1.500 năm trước, người Ấn Độ đã tính toán theo cách này. Đến thế kỷ 8, người ta biết đến nó ở Baghdad. Khoảng năm 825, học giả al-Khwarizmi viết một cuốn sách về cách tính bằng các chữ số Ấn Độ. Ông sống ở vùng nay là Iraq, và sách của ông giúp chúng lan rộng.\n\nCác nhà buôn và học giả mang chúng đi tiếp tới Bắc Phi và Tây Ban Nha. Trên đường đi, hình dáng của chúng thay đổi dần. Vài người ở châu Âu Thiên Chúa giáo đã biết đến chúng trước năm 1000, nhưng hầu như chẳng ai dùng.\n\nRồi Leonardo xứ Pisa xuất hiện, người mà ta gọi là Fibonacci. Ông học các chữ số này từ nhỏ, ở một thành phố cảng thuộc Algeria ngày nay, nơi cha ông làm việc. Năm 1202, ông viết một cuốn sách dày, cho các nhà buôn Ý thấy chúng tiện lợi thế nào.",
+      "adult": "Sao lại lâu đến thế? Fibonacci viết xong sách năm 1202, vậy mà hơn 200 năm sau nhiều nhà buôn châu Âu vẫn ghi bằng số La Mã.\n\nMột lý do là họ đâu có tính bằng cách viết. Họ di chuyển những quân đếm trên tấm bảng kẻ vạch, hơi giống bàn tính, và cách đó khá ổn. Số La Mã chỉ để ghi lại kết quả. Ký hiệu mới đòi hỏi thói quen mới.\n\nLý do khác là lòng tin. Năm 1299, phường hội đổi tiền ở Florence cấm hội viên dùng chữ số mới trong sổ sách. Người ta hay giải thích là vì số 0 rất dễ bị sửa thành số 6 hay số 9. Nghe hợp lý, nhưng các nhà sử học không chắc đó là lý do thật. Bạn cũng có thể đọc thấy chuyện Giáo hội gọi chữ số là đồ của quỷ. Một nhà sử học ở Oxford đã đi tìm bằng chứng và thấy rằng câu chuyện ấy phần lớn do người thời nay thêu dệt.\n\nRốt cuộc, chính việc học hành đã giúp chúng. Các thành phố Ý có những trường riêng, nơi các cậu bé học tính bằng ký hiệu mới. Khi nghề in ra đời vào thế kỷ 15, sách toán được in rất nhiều bản, luôn với những ký hiệu giống nhau. Đến khoảng năm 1800, bảng đếm gần như biến mất khỏi các văn phòng ở châu Âu.\n\nNỗi lo ngày xưa vẫn còn một dấu vết nhỏ. Trên tấm séc ngân hàng, số tiền vẫn được viết hai lần, một lần bằng số và một lần bằng chữ.",
+      "deep_dive": "Nếu chữ số đến từ Ấn Độ rồi đi qua Baghdad, sao các con số ở Cairo trông lại khác của chúng ta?\n\nVì chữ số đã chia đôi ngả trên đường đi. Ở phía đông, từ Ai Cập đến Iraq, người ta dần viết thế này: ١٢٣٤٥. Ở phía tây, tại Bắc Phi và Tây Ban Nha, những hình dáng khác trở nên quen thuộc, và chúng là cha mẹ của 12345. Ngay ở Ấn Độ, nhiều loại chữ viết đến nay vẫn có chữ số riêng. Vậy là chỉ có một hệ thống, nhưng nó mặc nhiều bộ quần áo.\n\nTrong tiếng Ả Rập, chữ số dùng ở Ai Cập thường được gọi là \"chữ số Ấn Độ\". Trí nhớ ấy tốt hơn trí nhớ của châu Âu.\n\nChữ số còn cần dụng cụ phù hợp. Những người đầu tiên dùng chúng ở thế giới Ả Rập tính trên một tấm bảng phủ bụi mịn. Dùng ngón tay viết một chữ số, xóa đi, rồi viết chữ số tiếp theo. Chữ số ở phía tây thậm chí được gọi theo từ \"bụi\" trong tiếng Ả Rập. Khoảng năm 950, nhà toán học al-Uqlidisi chỉ ra cách sửa phương pháp để tính được bằng bút và giấy. Các viên quan vẫn chưa tin. Có người bảo đếm trên ngón tay tốt hơn, vì lúc nào ta cũng có sẵn ngón tay.\n\nNhững bước đầu tiên ở Ấn Độ thì khó xác định thời gian. Các dấu từ 1 đến 9 lớn lên từ chữ số Brahmi, đã hơn 2.000 năm tuổi. Nhưng bộ ấy có thêm dấu riêng cho 10, 20 và 100, và chưa dùng đến chỗ đứng. Bước sang mười ký hiệu có chỗ đứng đến muộn hơn, vào những thế kỷ đầu Công nguyên. Một bia đá ở Gwalior, Ấn Độ, có số 0 rõ ràng từ năm 876, và ở Campuchia người ta tìm thấy một số 0 còn cổ hơn.\n\nKhoảng 200 năm trước, nhà toán học Laplace khâm phục hệ thống này vì nó quá đơn giản, và ông thấy chính điều đó lại gây rắc rối. Nó trông dễ đến mức ta không còn nhận ra đây là một phát minh vĩ đại. Lần tới khi viết số 10, bạn hãy nhìn nó một giây. Hai ký hiệu, trong đó một cái chỉ sự trống không, và cả ý tưởng nằm trọn ở đấy."
+    }
+  },
+  "didYouKnow": {
+    "en": "Fibonacci, the man who made our digits famous in Italy, had learned them as a boy in North Africa!",
+    "vi": "Fibonacci, người làm cho các chữ số nổi tiếng ở nước Ý, đã học chúng ở Bắc Phi từ khi còn là một cậu bé!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "digit",
+        "vi": "chữ số"
+      },
+      "meaning": {
+        "en": "One of the ten signs from 0 to 9",
+        "vi": "Một trong mười ký hiệu từ 0 đến 9"
+      }
+    },
+    {
+      "term": {
+        "en": "scholar",
+        "vi": "học giả"
+      },
+      "meaning": {
+        "en": "A person who studies and knows a lot",
+        "vi": "Người nghiên cứu và hiểu biết rất nhiều"
+      }
+    },
+    {
+      "term": {
+        "en": "merchant",
+        "vi": "nhà buôn"
+      },
+      "meaning": {
+        "en": "A person who buys and sells things",
+        "vi": "Người mua và bán hàng hóa"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "In the number 88, what does the first 8 mean?",
+        "vi": "Trong số 88, số 8 đứng trước nghĩa là bao nhiêu?"
+      },
+      "choices": [
+        {
+          "en": "Eight",
+          "vi": "Tám"
+        },
+        {
+          "en": "Eighty",
+          "vi": "Tám mươi"
+        },
+        {
+          "en": "Eight hundred",
+          "vi": "Tám trăm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The place decides. The same sign can be worth more or less.",
+        "vi": "Chỗ đứng quyết định. Cùng một ký hiệu mà có khi đáng nhiều, có khi đáng ít."
+      }
+    },
+    {
+      "question": {
+        "en": "Where did Fibonacci learn the digits as a boy?",
+        "vi": "Fibonacci học các chữ số ở đâu khi còn nhỏ?"
+      },
+      "choices": [
+        {
+          "en": "In North Africa",
+          "vi": "Ở Bắc Phi"
+        },
+        {
+          "en": "On an island in the sea",
+          "vi": "Trên một đảo xa"
+        },
+        {
+          "en": "At a school in China",
+          "vi": "Trong trường học ở Trung Quốc"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "His father worked in a port there, among merchants from many countries.",
+        "vi": "Cha ông làm việc ở một cảng tại đó, giữa các nhà buôn từ nhiều nước."
+      }
+    }
+  ],
+  "related": [
+    "what-is-zero",
+    "how-algebra-got-its-name",
+    "how-the-alphabet-traveled",
+    "how-printing-changed-the-world"
+  ],
+  "sources": [
+    {
+      "title": "Indian numerals, MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_numerals/"
+    },
+    {
+      "title": "The Arabic numeral system, MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Arabic_numerals/"
+    },
+    {
+      "title": "How the number 7 came to Europe, Swiss National Museum",
+      "url": "https://blog.nationalmuseum.ch/en/2020/03/the-mathematician-fibonacci-or-how-the-number-7-came-to-europe/"
+    },
+    {
+      "title": "Medieval Europe's satanic ciphers: on the genesis of a modern myth, University of Oxford",
+      "url": "https://ora.ox.ac.uk/objects/uuid:71f4c8ca-2b6a-4393-94dc-8d81096985bc"
+    },
+    {
+      "title": "Arabic numerals, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arabic_numerals"
+    },
+    {
+      "title": "Hindu-Arabic numeral system, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hindu%E2%80%93Arabic_numeral_system"
+    },
+    {
+      "title": "Fibonacci, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fibonacci"
+    }
+  ]
+}

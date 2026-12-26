@@ -1,0 +1,205 @@
+{
+  "slug": "how-the-web-was-invented",
+  "category": "history",
+  "color": "sky",
+  "icon": "🌐",
+  "title": {
+    "en": "The Office Where the Web Began",
+    "vi": "Căn phòng nơi web ra đời"
+  },
+  "hook": {
+    "en": "Scientists were tired of hunting for information. One of them found a way to join it up.",
+    "vi": "Các nhà khoa học mệt mỏi vì phải đi tìm thông tin. Một người nghĩ ra cách nối chúng lại."
+  },
+  "search": {
+    "en": [
+      "World Wide Web",
+      "Tim Berners-Lee",
+      "CERN",
+      "website",
+      "browser",
+      "link",
+      "internet",
+      "HTML"
+    ],
+    "vi": [
+      "World Wide Web",
+      "Tim Berners-Lee",
+      "CERN",
+      "trang web",
+      "trình duyệt",
+      "đường liên kết",
+      "internet",
+      "HTML"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A black NeXT computer from 1990 with its screen, keyboard and mouse, in a museum",
+      "vi": "Một máy tính NeXT màu đen từ năm 1990 với màn hình, bàn phím và chuột, trong viện bảo tàng"
+    },
+    "credit": "Michael Hicks",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NeXTcube_computer_(1990)_-_Computer_History_Museum.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1990 the first web server was one computer in an office. A note in red ink was stuck on it. What did it say?",
+      "vi": "Năm 1990, máy chủ web đầu tiên là một chiếc máy tính trong phòng làm việc. Trên máy dán một mẩu giấy viết mực đỏ. Giấy ghi gì?"
+    },
+    "choices": [
+      {
+        "en": "Please feed the cat",
+        "vi": "Nhớ cho mèo ăn"
+      },
+      {
+        "en": "Do not switch it off",
+        "vi": "Đừng tắt máy này"
+      },
+      {
+        "en": "Out of order",
+        "vi": "Máy đang hỏng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The whole web lived on that one machine. Without power, the web would have been gone.",
+      "vi": "Lúc ấy cả web nằm trong một chiếc máy đó. Mất điện là web cũng biến mất."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Tim Berners-Lee worked at CERN, a big science place in Switzerland. Many computers there held useful things. But every computer worked in its own way, so finding anything was hard.\n\nTim had an idea. What if pages could be joined by links? You click on a word, and a new page opens!\n\nAt first the whole web was on one computer in Tim's office. A note on it said: do not switch it off! Later CERN gave the web to everybody, for free.",
+      "explorer": "Did you know that the web and the internet are not the same? The internet is like the roads between computers. The web is something that travels on those roads: pages, joined by links.\n\nThe internet was already there in 1989. But finding things was a pain. At CERN, scientists from many countries used many kinds of computers. Tim Berners-Lee, a British scientist, remembers that it was often easier to ask people over coffee.\n\nSo he wrote down a plan. By the end of 1990 he had built the three things the web needs: a way to write pages, a program to look at them, called a browser, and a computer that hands them out, called a server.\n\nThe first website explained what the web was. In August 1991 he told people on the internet about it, and others began to build pages too.",
+      "adult": "Big inventions sometimes start with a small annoyance. At CERN, near Geneva, each computer had its own programs and its own way of logging in. Tim Berners-Lee kept writing little programs that turned one kind of information into another. Finally he asked himself: can't we just fix this problem for good?\n\nIn March 1989 he wrote a proposal. The next year he worked it out with a Belgian colleague, Robert Cailliau. The idea joined two things that already existed. One was the internet, which connects computers. The other was hypertext, text with links that lead to other text.\n\nThree simple agreements made it work. Every page gets an address, the URL. Every page is written in a shared language, HTML. And browser and server talk to each other by fixed rules, HTTP. Any computer that follows these rules can join in, whoever made it.\n\nThe web had a rival. A system called Gopher, from the University of Minnesota, also let people move through information on the internet, and in the early 1990s many expected it to win. Then in early 1993 the university announced that it would ask for money for its server software. On April 30, 1993, CERN did the opposite and gave its web software away for free. Within about a year, the web had overtaken Gopher.",
+      "deep_dive": "Was the web a flash of genius? Its inventor describes something slower. In 1980 he had already written a small program called ENQUIRE, in which each new page had to be linked to another. The word hypertext was older still, and people like Vannevar Bush, Ted Nelson and Douglas Engelbart had thought about linked documents long before.\n\nWhat was new was the size of the idea and its looseness. In earlier systems, all the documents usually lived in one place, under one control. On the web, a link can point to any page on any computer, and nobody has to ask for permission. The price is that links can break: if a page moves, its old address leads nowhere. Berners-Lee accepted that, and it is one reason why the web could grow without a center.\n\nThe first browser could also change pages, not just show them. It ran only on NeXT computers, which few people owned. So Nicola Pellow, a student at CERN, wrote a much simpler browser that showed plain lines of text and could run on almost any machine. In 1993 the browser Mosaic arrived. It had windows and was easy to install, and that brought in people who were not scientists.\n\nCERN's decision of April 30, 1993 is often called a gift to the public domain, and at first it was: anyone could use, copy and change the code. In 1994 CERN chose a slightly different way. It kept the copyright and gave everyone an open license, so that nobody could take the free software and lock it up.\n\nOne small detail shows how young it all was. The first web address was info.cern.ch, and the machine behind it stood in an office with a handwritten label: \"This machine is a server. DO NOT POWER IT DOWN!!\" Today the web runs on so many machines that no single switch could turn it off. CERN has put the first website back online, and you can still read it."
+    },
+    "vi": {
+      "kids": "Tim Berners-Lee làm việc ở CERN, một trung tâm khoa học lớn ở Thụy Sĩ. Ở đó có rất nhiều máy tính chứa những thứ bổ ích. Nhưng mỗi máy chạy một kiểu, nên tìm được gì cũng khó.\n\nTim nảy ra một ý. Nếu các trang được nối với nhau bằng đường liên kết thì sao? Bấm vào một chữ, thế là trang mới mở ra!\n\nLúc đầu, cả web nằm trong một chiếc máy tính ở phòng làm việc của Tim. Mẩu giấy trên máy ghi: đừng tắt máy này! Về sau, CERN tặng web cho tất cả mọi người, không lấy tiền.",
+      "explorer": "Bạn có biết web và internet không phải là một? Internet giống như những con đường nối các máy tính. Còn web là thứ chạy trên những con đường ấy: các trang nối với nhau bằng đường liên kết.\n\nNăm 1989, internet đã có rồi. Nhưng tìm được thứ mình cần thì rất mệt. Ở CERN, các nhà khoa học từ nhiều nước dùng đủ loại máy tính. Tim Berners-Lee, một nhà khoa học người Anh, kể rằng nhiều khi ra chỗ uống cà phê hỏi người khác còn nhanh hơn.\n\nThế là ông viết ra một kế hoạch. Đến cuối năm 1990, ông đã làm xong ba thứ mà web cần: cách để viết trang, chương trình để xem trang gọi là trình duyệt, và chiếc máy để đưa trang ra cho mọi người gọi là máy chủ.\n\nTrang web đầu tiên giải thích web là gì. Tháng 8 năm 1991, ông giới thiệu nó trên internet, và những người khác cũng bắt đầu làm trang.",
+      "adult": "Phát minh lớn đôi khi bắt đầu từ một chuyện bực mình nho nhỏ. Ở CERN, gần Geneva, mỗi máy tính có chương trình riêng và cách đăng nhập riêng. Tim Berners-Lee cứ phải viết hết chương trình nhỏ này đến chương trình nhỏ khác để đổi thông tin từ kiểu này sang kiểu kia. Cuối cùng ông tự hỏi: sao không giải quyết chuyện này một lần cho xong?\n\nTháng 3 năm 1989, ông viết một bản đề xuất. Năm sau, ông hoàn thiện nó cùng một đồng nghiệp người Bỉ, Robert Cailliau. Ý tưởng này ghép hai thứ đã có sẵn. Một là internet, thứ nối các máy tính. Hai là siêu văn bản, tức là văn bản có những đường liên kết dẫn sang văn bản khác.\n\nBa quy ước đơn giản khiến nó chạy được. Mỗi trang có một địa chỉ, gọi là URL. Mỗi trang viết bằng một ngôn ngữ chung là HTML. Trình duyệt và máy chủ nói chuyện với nhau theo luật cố định là HTTP. Máy tính nào theo đúng những quy ước ấy đều tham gia được, bất kể do ai làm ra.\n\nWeb từng có đối thủ. Hệ thống Gopher của Đại học Minnesota cũng cho phép đi lại giữa các thông tin trên internet, và đầu thập niên 1990 nhiều người tin rằng nó sẽ thắng. Rồi đầu năm 1993, trường này thông báo sẽ thu tiền phần mềm máy chủ. Ngày 30 tháng 4 năm 1993, CERN làm điều ngược lại: tặng không phần mềm web cho mọi người. Chỉ khoảng một năm sau, web đã vượt qua Gopher.",
+      "deep_dive": "Có phải web ra đời từ một tia chớp thiên tài? Người phát minh ra nó kể về một quá trình chậm hơn thế. Năm 1980, ông đã viết một chương trình nhỏ tên là ENQUIRE, trong đó mỗi trang mới phải được nối với một trang khác. Chữ \"siêu văn bản\" còn có từ trước nữa, và những người như Vannevar Bush, Ted Nelson hay Douglas Engelbart đã nghĩ tới các tài liệu nối với nhau từ lâu.\n\nCái mới nằm ở quy mô và sự thoải mái của ý tưởng. Trong các hệ thống trước đó, tài liệu thường nằm ở một nơi, do một bên quản lý. Trên web, một đường liên kết có thể trỏ tới bất kỳ trang nào trên bất kỳ máy nào, chẳng cần xin phép ai. Cái giá phải trả là liên kết có thể hỏng: trang chuyển chỗ thì địa chỉ cũ chẳng dẫn tới đâu. Berners-Lee chấp nhận điều đó, và đấy là một lý do giúp web lớn lên mà không cần một trung tâm nào.\n\nTrình duyệt đầu tiên không chỉ cho xem trang mà còn cho sửa trang. Nhưng nó chỉ chạy trên máy NeXT, loại máy ít người có. Vì vậy Nicola Pellow, một sinh viên ở CERN, viết một trình duyệt đơn giản hơn nhiều, chỉ hiện từng dòng chữ nhưng chạy được trên hầu hết các máy. Năm 1993, trình duyệt Mosaic ra mắt. Nó có cửa sổ, lại dễ cài, nên kéo theo cả những người không làm khoa học.\n\nQuyết định ngày 30 tháng 4 năm 1993 của CERN thường được gọi là món quà cho cả thế giới, và lúc đầu đúng là vậy: ai cũng được dùng, sao chép và sửa mã nguồn. Năm 1994, CERN chọn cách hơi khác. Họ giữ bản quyền và cấp cho mọi người giấy phép mở, để không ai có thể lấy phần mềm tự do rồi khóa lại làm của riêng.\n\nMột chi tiết nhỏ cho thấy mọi thứ khi ấy còn non trẻ ra sao. Địa chỉ web đầu tiên là info.cern.ch, và chiếc máy đứng sau nó đặt trong một phòng làm việc, trên có nhãn viết tay: \"Máy này là máy chủ. ĐỪNG TẮT NGUỒN!!\" Ngày nay web chạy trên nhiều máy đến mức không một công tắc nào tắt nổi. CERN đã đưa trang web đầu tiên trở lại mạng, và bạn vẫn có thể đọc nó."
+    }
+  },
+  "didYouKnow": {
+    "en": "The web almost got another name. Tim Berners-Lee also thought about \"Mine of Information\" and \"Information Mesh\".",
+    "vi": "Suýt nữa web đã mang tên khác. Tim Berners-Lee từng nghĩ đến \"Mỏ thông tin\" và \"Lưới thông tin\"."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "link",
+        "vi": "đường liên kết"
+      },
+      "meaning": {
+        "en": "A word or picture that opens another page when you click on it",
+        "vi": "Chữ hoặc hình mà khi bấm vào sẽ mở ra trang khác"
+      }
+    },
+    {
+      "term": {
+        "en": "browser",
+        "vi": "trình duyệt"
+      },
+      "meaning": {
+        "en": "The program you use to look at web pages",
+        "vi": "Chương trình dùng để xem các trang web"
+      }
+    },
+    {
+      "term": {
+        "en": "server",
+        "vi": "máy chủ"
+      },
+      "meaning": {
+        "en": "A computer that sends pages to other computers",
+        "vi": "Máy tính gửi các trang đến những máy khác"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What joins the pages of the web?",
+        "vi": "Các trang web được nối với nhau bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Glue",
+          "vi": "Keo dán"
+        },
+        {
+          "en": "Long ropes",
+          "vi": "Dây thừng dài"
+        },
+        {
+          "en": "Links",
+          "vi": "Đường liên kết"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "You click on a link, and your computer fetches the next page.",
+        "vi": "Bạn bấm vào đường liên kết, và máy tính sẽ lấy trang tiếp theo về."
+      }
+    },
+    {
+      "question": {
+        "en": "How much money did CERN ask for the web?",
+        "vi": "CERN đòi bao nhiêu tiền cho web?"
+      },
+      "choices": [
+        {
+          "en": "Nothing at all",
+          "vi": "Không đồng nào"
+        },
+        {
+          "en": "One dollar a page",
+          "vi": "Mỗi trang một đô la"
+        },
+        {
+          "en": "A million dollars",
+          "vi": "Một triệu đô la"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "In 1993 CERN let everybody use its web software for free.",
+        "vi": "Năm 1993, CERN cho mọi người dùng phần mềm web của mình miễn phí."
+      }
+    }
+  ],
+  "related": [
+    "how-the-internet-crosses-oceans",
+    "how-email-travels",
+    "how-search-engines-find",
+    "how-the-first-computers-worked"
+  ],
+  "sources": [
+    {
+      "title": "A short history of the Web, CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    },
+    {
+      "title": "The birth of the Web, CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/"
+    },
+    {
+      "title": "Licensing the Web, CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+    },
+    {
+      "title": "Answers for Young People, Tim Berners-Lee, W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/Kids.html"
+    },
+    {
+      "title": "Frequently asked questions, Tim Berners-Lee, W3C",
+      "url": "https://www.w3.org/People/Berners-Lee/FAQ.html"
+    },
+    {
+      "title": "History of the World Wide Web, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web"
+    }
+  ]
+}
