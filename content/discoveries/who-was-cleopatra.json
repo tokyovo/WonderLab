@@ -23,8 +23,8 @@
   },
   "guess": {
     "question": {
-      "en": "An old writer says Queen Cleopatra learned to do something that most rulers in her family never bothered with. What?",
-      "vi": "Một người viết sách thời xưa kể rằng Cleopatra học được một điều mà phần lớn các vua trước trong dòng họ chẳng buồn học. Điều gì?"
+      "en": "An old writer says Queen Cleopatra learned something that the rulers before her in her family had not even tried to learn. What?",
+      "vi": "Một người viết sách thời xưa kể rằng Cleopatra học được một điều mà các vua trước trong dòng họ còn chẳng thử học. Điều gì?"
     },
     "choices": [
       {
@@ -42,8 +42,8 @@
     ],
     "correct": 1,
     "why": {
-      "en": "Her family came from Greece and spoke Greek. The writer Plutarch says that most of them hardly tried to learn Egyptian.",
-      "vi": "Dòng họ bà gốc Hy Lạp và nói tiếng Hy Lạp. Plutarchus kể rằng phần lớn họ chẳng mấy khi chịu học tiếng Ai Cập."
+      "en": "Her family came from Greece and spoke Greek. The writer Plutarch says that the rulers before her had not even tried to learn Egyptian.",
+      "vi": "Dòng họ bà gốc Hy Lạp và nói tiếng Hy Lạp. Plutarchus kể rằng các vua trước bà còn chẳng thử học tiếng Ai Cập."
     }
   },
   "body": {
@@ -154,6 +154,10 @@
     "great-pyramid"
   ],
   "sources": [
+    {
+      "title": "Plutarch, Life of Antony 27 (Perseus, Tufts University)",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0007:chapter=27"
+    },
     {
       "title": "Actio Nova (journal): Cleopatra's translational power, with Plutarch's words on her languages (2021)",
       "url": "https://revistas.uam.es/actionova/article/download/14577/14513/44998"
