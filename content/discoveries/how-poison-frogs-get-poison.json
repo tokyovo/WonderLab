@@ -1,0 +1,192 @@
+{
+  "slug": "how-poison-frogs-get-poison",
+  "category": "nature",
+  "color": "berry",
+  "icon": "🐸",
+  "title": {
+    "en": "Where do poison frogs get their poison?",
+    "vi": "Ếch độc lấy chất độc từ đâu?"
+  },
+  "hook": {
+    "en": "The same kind of frog can be deadly in the forest and harmless in a zoo.",
+    "vi": "Cùng một loài ếch, ở rừng có thể chết người, ở vườn thú lại vô hại."
+  },
+  "search": {
+    "en": [
+      "dart frog",
+      "toxic",
+      "rainforest",
+      "bright colours",
+      "Colombia",
+      "amphibian",
+      "warning colours"
+    ],
+    "vi": [
+      "ếch phi tiêu",
+      "chất độc",
+      "màu sặc sỡ",
+      "rừng mưa",
+      "Colombia",
+      "màu cảnh báo",
+      "con nhái"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A bright turquoise frog with black patches, colored like the green and black poison frog, sits on a wet rock",
+      "vi": "Một con ếch màu ngọc lam có đốm đen, màu giống ếch độc xanh đen, ngồi trên tảng đá ướt"
+    },
+    "credit": "Antonio López Chacón",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://wordpress.org/photos/photo/7166b08911/"
+  },
+  "guess": {
+    "question": {
+      "en": "How does a wild poison frog become poisonous?",
+      "vi": "Nhờ đâu ếch độc hoang dã có chất độc?"
+    },
+    "choices": [
+      {
+        "en": "From the tiny animals it eats",
+        "vi": "Từ những con vật li ti nó ăn"
+      },
+      {
+        "en": "From sleeping on poisonous leaves",
+        "vi": "Từ việc ngủ trên lá cây có độc"
+      },
+      {
+        "en": "From lying in the hot sun",
+        "vi": "Từ việc phơi mình dưới nắng gắt"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Mites, ants and other small creatures carry the chemicals. The frog stores them in its skin.",
+      "vi": "Ve bét, kiến và những con vật nhỏ khác mang sẵn các chất ấy. Ếch cất chúng vào da."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at this little frog! It shines like a jewel. Its colors say: \"Do not eat me. I am poisonous!\"\n\nBut the frog does not make the poison itself. It gets it from its dinner. It eats ants and tiny mites. Some of them have bitter, poisonous stuff in them. The frog is not hurt. It keeps the poison in its skin.\n\nIn a zoo the same kind of frog eats fruit flies and crickets. Then it is not poisonous!\n\nNever touch a bright frog in the wild. Looking is enough.",
+      "explorer": "Poison frogs live in the rainforests of Central and South America. Many are no longer than your thumb, and many wear bright colors that warn hunters away.\n\nFor a long time people wondered how such a small animal makes such strong poison. The surprise is that it mostly doesn't. The frogs collect it from their food.\n\nIn 2007 scientists studied tiny mites from the forest floor in Costa Rica and Panama. They found about 80 of the chemicals called alkaloids, and 41 of them also turned up in the skin of the strawberry poison frog. Ants carry some as well.\n\nWhen a frog digests its meal, the poison is not broken down. It travels to glands in the skin. If the frog is frightened, it oozes out.\n\nFrogs born in zoos eat harmless crickets and fruit flies, so they have no poison.\n\nMost poison frogs would only make a hunter feel sick. A few are deadly. Never pick up a wild one.",
+      "adult": "A poison frog bred in a zoo is about as dangerous as a pet goldfish. The poison is not in its genes but in its lunch.\n\nIn the wild, these frogs feed on ants, mites and other tiny creatures of the forest floor, some of which contain bitter chemicals called alkaloids. In one study of mites from Costa Rica and Panama, scientists counted about 80 alkaloids, 41 of which also occur in the strawberry poison frog living beside them. The frog absorbs the chemicals and stores them in glands in its skin. When it is threatened, they come out.\n\nThe colors are part of the defense. A predator that has once tasted a bright frog may leave the next one alone.\n\nHow poisonous are they? It varies enormously. Many species mainly taste awful. The golden poison frog of Colombia is in a different league: a wild adult carries about a milligram of batrachotoxin, estimated to be enough to kill ten people or more. Emberá hunters use it on their darts. Of more than 170 species, only four are known to have been used that way.\n\nOne mother even passes the protection on. The strawberry poison frog feeds her tadpoles on unfertilized eggs, and the eggs contain alkaloids.\n\nDo not touch wild frogs. The deadliest can harm through skin contact, and frogs' own skin is delicate. Bright ones are best admired from a distance.",
+      "deep_dive": "The clue came from captivity. Wild golden poison frogs kept for up to six years lost only part of their batrachotoxin, but young ones raised from them had none that could be detected. So the frogs were getting something in the forest that they missed in the terrarium.\n\nFor most alkaloids the source has been traced to mites and ants. For batrachotoxin it has not. In 2004 researchers found the same poison in small Choresine beetles of New Guinea, where some birds, the pitohuis, carry it too. Relatives of these beetles live in Colombia and could be the source for the frogs, but that remains a guess.\n\nEating poison is one thing. Surviving it is another. Epibatidine, found in some species, acts on the receptors that nerves use to talk to muscles and to one another. A 2017 study showed that a small change in the receptor makes frogs less sensitive. The change also weakened the normal signal, and further changes had to repair that.\n\nSuch mutations do not explain everything. Tests published in 2021 showed that the nerve channels of Phyllobates frogs are still sensitive to batrachotoxin when studied alone, although the frogs themselves are not harmed. The authors suspect a \"toxin sponge\", a substance that soaks the poison up. In 2023 another team found a protein in the blood of poison frogs that binds alkaloids and may carry them.\n\nHow did all this begin? Dull-colored relatives also eat mites and ants. They were thought to contain no poison, but measurements in 2024 found small amounts. Perhaps the first step was simply being slow to get rid of it.\n\nPeople have tried to turn epibatidine into a medicine. It is a painkiller about 200 times as strong as morphine, but the dose that helps lies far too close to the dose that kills. No drug made from it is in use."
+    },
+    "vi": {
+      "kids": "Nhìn chú ếch tí hon này xem! Nó lấp lánh như viên ngọc. Màu sắc của nó nói rằng: \"Đừng ăn tôi. Tôi có độc đấy!\"\n\nNhưng ếch không tự làm ra chất độc. Nó lấy từ bữa ăn của mình. Nó ăn kiến và những con ve bét li ti. Một số con có chứa chất vừa đắng vừa độc. Ếch chẳng sao cả. Nó cất chất độc vào da.\n\nTrong vườn thú, cũng loài ếch ấy lại ăn ruồi giấm và dế. Thế là nó không còn độc nữa!\n\nBạn đừng bao giờ chạm vào ếch màu sặc sỡ ngoài tự nhiên. Ngắm thôi là đủ rồi.",
+      "explorer": "Ếch độc sống trong các khu rừng mưa ở Trung Mỹ và Nam Mỹ. Nhiều con không dài hơn ngón tay cái của bạn, và nhiều loài khoác màu rực rỡ để cảnh báo kẻ săn mồi.\n\nSuốt một thời gian dài, người ta tự hỏi làm sao con vật bé như vậy lại tạo ra chất độc mạnh đến thế. Điều bất ngờ là phần lớn chúng không hề tự tạo ra. Ếch gom chất độc từ thức ăn.\n\nNăm 2007, các nhà khoa học nghiên cứu những con ve bét li ti trên nền rừng ở Costa Rica và Panama. Họ tìm thấy khoảng 80 chất thuộc nhóm alkaloid, và 41 chất trong đó cũng có ở da của ếch độc dâu tây. Kiến cũng mang một số chất như vậy.\n\nKhi ếch tiêu hóa thức ăn, chất độc không bị phân hủy. Nó đi đến các tuyến ở da. Khi ếch hoảng sợ, chất độc rỉ ra ngoài.\n\nẾch sinh ra trong vườn thú ăn dế và ruồi giấm vô hại nên không có chất độc.\n\nPhần lớn ếch độc chỉ khiến kẻ săn mồi khó chịu. Một số ít có thể làm chết người. Bạn đừng bao giờ cầm một con ếch hoang dã.",
+      "adult": "Một con ếch độc sinh ra trong vườn thú cũng chỉ nguy hiểm cỡ một con cá vàng nuôi trong bể. Chất độc không nằm trong gen mà nằm trong bữa ăn của nó.\n\nNgoài tự nhiên, loài ếch này ăn kiến, ve bét và những con vật li ti khác trên nền rừng. Một số con mồi ấy chứa những chất đắng gọi là alkaloid. Trong một nghiên cứu về ve bét ở Costa Rica và Panama, các nhà khoa học đếm được khoảng 80 loại alkaloid, trong đó 41 loại cũng có ở ếch độc dâu tây sống ngay bên cạnh. Ếch hấp thu các chất này rồi cất vào những tuyến trên da. Khi bị đe dọa, nó tiết chúng ra.\n\nMàu sắc cũng là một phần của cách tự vệ. Kẻ săn mồi từng nếm phải một con ếch sặc sỡ có thể sẽ bỏ qua con tiếp theo.\n\nChúng độc đến mức nào? Khác nhau rất nhiều. Nhiều loài chủ yếu chỉ có vị kinh khủng. Ếch độc vàng ở Colombia thì khác hẳn: một con trưởng thành ngoài tự nhiên mang khoảng một miligam batrachotoxin, ước tính đủ giết từ mười người trở lên. Thợ săn người Emberá dùng chất này tẩm phi tiêu. Trong hơn 170 loài, chỉ có bốn loài được ghi nhận là từng được dùng như vậy.\n\nCó loài, ếch mẹ còn truyền sự bảo vệ này cho con. Ếch độc dâu tây nuôi nòng nọc bằng trứng không thụ tinh, và trong trứng có alkaloid.\n\nBạn đừng chạm vào ếch hoang dã. Loài độc nhất có thể gây hại chỉ qua tiếp xúc với da, mà da ếch cũng rất mỏng manh. Với những con sặc sỡ, tốt nhất là đứng xa mà ngắm.",
+      "deep_dive": "Manh mối đến từ những con ếch nuôi nhốt. Ếch độc vàng bắt từ rừng về, nuôi tới sáu năm, chỉ mất một phần batrachotoxin. Nhưng con của chúng, lớn lên trong bể nuôi, thì không đo được chút nào. Vậy là ở rừng ếch có được thứ gì đó mà trong bể nuôi không có.\n\nVới phần lớn alkaloid, nguồn gốc đã được lần ra là ve bét và kiến. Riêng batrachotoxin thì chưa. Năm 2004, các nhà nghiên cứu tìm thấy chính chất độc này trong loài bọ cánh cứng nhỏ thuộc chi Choresine ở New Guinea, nơi có những con chim pitohui cũng mang chất ấy. Họ hàng của loài bọ này sống ở Colombia và có thể là nguồn cung cấp cho ếch, nhưng đó vẫn chỉ là phỏng đoán.\n\nĂn được chất độc là một chuyện, sống sót lại là chuyện khác. Epibatidine, có ở một số loài, tác động lên các thụ thể mà dây thần kinh dùng để liên lạc với cơ và với nhau. Một nghiên cứu năm 2017 cho thấy chỉ một thay đổi nhỏ ở thụ thể đã làm ếch kém nhạy với chất độc. Thay đổi ấy cũng làm yếu tín hiệu bình thường, và phải có thêm những thay đổi khác để bù lại.\n\nNhưng đột biến không giải thích được tất cả. Thí nghiệm công bố năm 2021 cho thấy kênh thần kinh của nhóm ếch Phyllobates, khi xét riêng, vẫn nhạy với batrachotoxin, dù bản thân con ếch không hề hấn gì. Nhóm tác giả ngờ rằng có một \"miếng bọt biển\", tức một chất hút lấy chất độc. Năm 2023, một nhóm khác tìm thấy trong máu ếch độc một protein gắn với alkaloid và có thể vận chuyển chúng.\n\nTất cả bắt đầu ra sao? Những loài họ hàng màu xỉn cũng ăn ve bét và kiến. Trước đây người ta cho rằng chúng không có chất độc, nhưng phép đo năm 2024 tìm thấy một lượng nhỏ. Có lẽ bước đầu tiên chỉ đơn giản là thải chất độc ra chậm.\n\nNgười ta từng thử biến epibatidine thành thuốc. Nó giảm đau mạnh gấp khoảng 200 lần morphine, nhưng liều có ích lại quá gần liều gây chết. Chưa có loại thuốc nào làm từ nó được sử dụng."
+    }
+  },
+  "didYouKnow": {
+    "en": "A strawberry poison frog feeds her tadpoles on special eggs. The eggs carry a little of her poison, so the babies are protected too.",
+    "vi": "Ếch độc dâu tây mẹ nuôi nòng nọc bằng những quả trứng đặc biệt. Trong trứng có một ít chất độc của mẹ, nên con cũng được bảo vệ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "mite",
+        "vi": "ve bét"
+      },
+      "meaning": {
+        "en": "A tiny relative of spiders, often too small to see without a magnifying glass.",
+        "vi": "Họ hàng tí hon của nhện, thường nhỏ đến mức phải dùng kính lúp mới thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "alkaloid",
+        "vi": "alkaloid"
+      },
+      "meaning": {
+        "en": "One of a big family of natural chemicals. Many taste bitter and some are poisonous.",
+        "vi": "Tên chung của nhiều chất có trong tự nhiên. Nhiều chất có vị đắng, một số rất độc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why is a poison frog from a zoo usually harmless?",
+        "vi": "Vì sao ếch độc trong vườn thú thường vô hại?"
+      },
+      "choices": [
+        {
+          "en": "It has been washed",
+          "vi": "Vì đã được tắm rửa"
+        },
+        {
+          "en": "It eats different food",
+          "vi": "Vì ăn thức ăn khác"
+        },
+        {
+          "en": "It is asleep all day",
+          "vi": "Vì ngủ suốt cả ngày"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Zoo frogs eat crickets and fruit flies that carry no poison, so there is nothing to store.",
+        "vi": "Ếch trong vườn thú ăn dế và ruồi giấm không có chất độc, nên chẳng có gì để cất giữ."
+      }
+    },
+    {
+      "question": {
+        "en": "How does a strawberry poison frog protect her tadpoles?",
+        "vi": "Ếch độc dâu tây bảo vệ nòng nọc bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "She barks at hunters",
+          "vi": "Sủa đuổi kẻ săn mồi"
+        },
+        {
+          "en": "She digs a deep tunnel",
+          "vi": "Đào một đường hầm sâu"
+        },
+        {
+          "en": "She feeds them her eggs",
+          "vi": "Cho con ăn trứng của mình"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "These eggs will never hatch. They are food, and they pass on some of the mother's poison.",
+        "vi": "Những quả trứng này không bao giờ nở. Chúng là thức ăn, và truyền cho con một ít chất độc của mẹ."
+      }
+    }
+  ],
+  "related": [
+    "how-frogs-glide",
+    "how-wood-frogs-freeze",
+    "how-tadpoles-become-frogs"
+  ],
+  "sources": [
+    {
+      "title": "PNAS: Oribatid mites as a major dietary source for alkaloids in poison frogs (Saporito and others, 2007)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17502597/"
+    },
+    {
+      "title": "Smithsonian's National Zoo: Can once-poisonous frogs get their spice back?",
+      "url": "https://nationalzoo.si.edu/center-species-survival/news/after-insect-detox-can-once-poisonous-frogs-get-their-spice-back"
+    },
+    {
+      "title": "Science: Levels of batrachotoxin in poison-dart frogs (Daly and others, 1980)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6246586/"
+    },
+    {
+      "title": "Oecologia: Maternal chemical defenses in a poison frog (Brooks and others, 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36637523/"
+    },
+    {
+      "title": "eLife: Binding of poison frog alkaloids by a plasma globulin (Alvarez-Buylla and others, 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38206862/"
+    },
+    {
+      "title": "Wikipedia: Golden poison frog",
+      "url": "https://en.wikipedia.org/wiki/Golden_poison_frog"
+    }
+  ]
+}
