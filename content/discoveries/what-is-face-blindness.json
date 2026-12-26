@@ -1,0 +1,183 @@
+{
+  "slug": "what-is-face-blindness",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🙂",
+  "title": {
+    "en": "What is face blindness?",
+    "vi": "Mù mặt là gì?"
+  },
+  "hook": {
+    "en": "Your friend waves at you. You have no idea who it is.",
+    "vi": "Bạn của bạn đang vẫy tay. Vậy mà bạn không biết đó là ai."
+  },
+  "search": {
+    "en": [
+      "prosopagnosia",
+      "recognizing faces",
+      "forgetting faces",
+      "who is that",
+      "Jane Goodall",
+      "super recognizer"
+    ],
+    "vi": [
+      "không nhận ra mặt",
+      "chứng mù mặt",
+      "nhận diện khuôn mặt",
+      "quên mặt",
+      "Jane Goodall",
+      "siêu nhận diện"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of five people with the same face; one stands out by red hair, a red bag and a voice",
+      "vi": "Hình vẽ năm người có khuôn mặt giống hệt nhau, một người nổi bật nhờ tóc đỏ, túi đỏ và giọng nói"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Someone with face blindness looks at a photo of a face. What do they see?",
+      "vi": "Một người bị mù mặt nhìn vào ảnh chụp một khuôn mặt. Họ thấy gì?"
+    },
+    "choices": [
+      {
+        "en": "Only a gray blur",
+        "vi": "Chỉ một vệt xám mờ"
+      },
+      {
+        "en": "Hair, but nothing below it",
+        "vi": "Tóc, còn bên dưới trống trơn"
+      },
+      {
+        "en": "Eyes, nose and mouth, clearly",
+        "vi": "Mắt, mũi, miệng, rất rõ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Their eyes work well. The hard part comes afterward: the brain does not turn the parts into \"that is Anna\".",
+      "vi": "Mắt họ vẫn tốt. Cái khó đến sau đó: bộ não không ghép các phần ấy thành \"đây là An\"."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Think of twenty white sheep. Which one is which? Hard, isn't it?\n\nFor some people, faces are like that. They see eyes, a nose and a mouth. But they cannot tell whose face it is. This is called face blindness.\n\nSo they use other clues. They listen to the voice. They look at the hair, the walk or a red bag.\n\nThey are not rude, and they are just as clever as anyone.\n\nDo you have a friend like that? Say hi and your name. That helps a lot.",
+      "explorer": "Most people recognize a friend in a blink. For a person with face blindness, that does not work. They see every part of the face, but it does not say who this is. Doctors call it prosopagnosia.\n\nIt comes in different strengths. Some people mix up neighbors. A few do not recognize their own family in a crowd, or themselves in a photo. Most have it from childhood, and it can run in families. Others get it after a stroke or a head injury.\n\nIn 2023 Harvard researchers estimated that about 3 in 100 people have it, most of them mildly. Many do not know it. They think everybody finds faces this hard.\n\nThere is no cure, but there are good tricks: voice, hair, glasses, the way of walking. The famous chimpanzee researcher Jane Goodall had it, too.",
+      "adult": "Recognizing a face feels effortless, but it is a special skill. Certain parts of the brain, especially on the underside of the right half, respond strongly to faces and seem to take in the whole instead of a list of features. In people with prosopagnosia, this fast route does not work well. They see a face sharply and can describe it, yet it carries no name.\n\nThere are two forms. The more common one is there from early life and often runs in families. The other comes suddenly, after a stroke, a head injury or an inflammation of the brain, or slowly with some forms of dementia. Anyone who suddenly stops recognizing faces needs emergency medical help, because it may be a stroke.\n\nHow many people live with it depends on where the line is drawn. A Harvard study of 3,341 people, published in 2023, counted 31 with a marked form and 72 with a milder one, together about 3 percent. There was no clear border between \"good\" and \"bad\". Counting only the marked form, the figure is under one percent.\n\nWhat weighs on many is not the face but the misunderstanding. Walking past a colleague looks like coldness. The British health service advises telling people about it beforehand, asking close friends for help and noting voices, hairstyles or jewelry. Everyone else can help, too: say your name when you say hello, and do not ask \"Guess who I am\".",
+      "deep_dive": "The German neurologist Joachim Bodamer introduced the name in 1947, from the Greek words for face and not knowing. One of his patients, a young man with a bullet wound to the head, no longer recognized his family or his own face, but knew people by their voices and their way of walking. Earlier cases had been described in the 19th century.\n\nAt first, medicine knew the condition mainly as the result of such injuries. That many people have had the condition since childhood became widely known much later, partly because they rarely complain. Someone who has never recognized faces quickly has nothing to compare it with.\n\nWhat exactly is special about faces? One view is that the brain has a system for faces alone. Another holds that it is a system for telling apart very similar things with which we have great experience, and that faces are simply the most important example. People with prosopagnosia are the natural test. A small study from 2026 let 14 of them search among faces, cars and words. As a group, they had trouble only with faces. Looked at one by one, however, about a third were slow with cars as well. So the answer may differ from person to person.\n\nTests have their own traps. Good ones hide hair and clothing, because many people with the condition have learned to use them so well that nobody notices. A single test can also miss someone, so experts combine tests with questions about daily life.\n\nThe opposite extreme are the \"super recognizers\", first described in 2009. They are far better than most at remembering faces, and London's police have used their talent on camera images. Between the two extremes lies everyone else. Training for children and adults with prosopagnosia is being studied. So far, no method has brought lasting improvement to a whole group, but understanding on the part of others costs nothing and works at once."
+    },
+    "vi": {
+      "kids": "Bạn hãy nghĩ đến hai mươi con cừu trắng. Con nào là con nào? Khó nhỉ?\n\nVới một số người, khuôn mặt cũng giống như vậy. Họ thấy mắt, mũi và miệng. Nhưng họ không biết đó là mặt của ai. Hiện tượng này gọi là mù mặt.\n\nVì thế họ tìm những dấu hiệu khác. Họ lắng nghe giọng nói. Họ nhìn mái tóc, dáng đi hay chiếc túi màu đỏ.\n\nHọ không hề bất lịch sự, và họ cũng thông minh như mọi người.\n\nBạn có người bạn như thế không? Hãy nói: \"Chào cậu, tớ đây!\" rồi nói tên mình. Vậy là giúp được nhiều lắm.",
+      "explorer": "Phần đông mọi người nhận ra bạn mình chỉ trong chớp mắt. Với người bị mù mặt thì không được như vậy. Họ thấy rõ từng phần của khuôn mặt, nhưng khuôn mặt ấy không cho họ biết đây là ai. Bác sĩ gọi đó là chứng mất nhận thức khuôn mặt.\n\nMức độ ở mỗi người mỗi khác. Có người hay nhầm hàng xóm. Một số ít không nhận ra cả người nhà giữa đám đông, hoặc chính mình trong ảnh. Phần lớn đã có từ nhỏ, và nó có thể di truyền trong gia đình. Người khác thì bị sau đột quỵ hoặc chấn thương đầu.\n\nNăm 2023, các nhà nghiên cứu ở Đại học Harvard ước tính cứ 100 người thì khoảng 3 người mắc, phần lớn ở mức nhẹ. Nhiều người không hề biết. Họ tưởng ai cũng thấy khó nhớ mặt như mình.\n\nChưa có cách chữa, nhưng có những mẹo hay: giọng nói, mái tóc, cặp kính, dáng đi. Nhà nghiên cứu tinh tinh nổi tiếng Jane Goodall cũng bị mù mặt.",
+      "adult": "Nhận ra một khuôn mặt tưởng như chẳng tốn sức, nhưng đó là một kỹ năng đặc biệt. Một số vùng não, nhất là ở mặt dưới bán cầu phải, phản ứng mạnh với khuôn mặt và dường như thu nhận cả tổng thể chứ không phải từng đặc điểm. Ở người mắc chứng mất nhận thức khuôn mặt, con đường nhanh này hoạt động không tốt. Họ thấy khuôn mặt rõ nét và tả lại được, nhưng nó không gắn với cái tên nào.\n\nCó hai dạng. Dạng phổ biến hơn có từ nhỏ và thường gặp ở nhiều người trong cùng gia đình. Dạng kia đến đột ngột sau đột quỵ, chấn thương đầu hay viêm não, hoặc đến từ từ cùng một số bệnh sa sút trí tuệ. Ai bỗng nhiên không còn nhận ra khuôn mặt thì cần được cấp cứu ngay, vì đó có thể là đột quỵ.\n\nCó bao nhiêu người mắc còn tùy vào việc vạch ranh giới ở đâu. Một nghiên cứu của Harvard trên 3.341 người, công bố năm 2023, đếm được 31 người bị rõ rệt và 72 người bị nhẹ hơn, tổng cộng khoảng 3 phần trăm. Không có ranh giới rõ giữa \"giỏi\" và \"kém\". Nếu chỉ tính dạng rõ rệt, con số là dưới một phần trăm.\n\nĐiều khiến nhiều người nặng lòng không phải là khuôn mặt mà là sự hiểu lầm. Đi ngang đồng nghiệp mà không chào thì trông như lạnh nhạt. Cơ quan y tế Anh khuyên nên nói trước cho mọi người biết, nhờ bạn thân giúp, và ghi nhớ giọng nói, kiểu tóc hay trang sức. Những người khác cũng giúp được: hãy xưng tên khi chào, và đừng hỏi \"Đố biết tôi là ai\".",
+      "deep_dive": "Nhà thần kinh học người Đức Joachim Bodamer đưa ra tên gọi \"prosopagnosia\" năm 1947, ghép từ những chữ Hy Lạp nghĩa là \"khuôn mặt\" và \"không biết\". Một bệnh nhân của ông, một thanh niên bị đạn bắn vào đầu, không còn nhận ra người nhà hay chính mặt mình, nhưng vẫn biết ai là ai nhờ giọng nói và dáng đi. Những ca trước đó đã được mô tả từ thế kỷ 19.\n\nLúc đầu, y học biết đến chứng này chủ yếu như hậu quả của những tổn thương như thế. Mãi về sau, chuyện nhiều người mắc từ nhỏ mới được biết đến rộng rãi, một phần vì họ hiếm khi than phiền. Người chưa bao giờ nhận mặt nhanh thì không có gì để so sánh.\n\nKhuôn mặt có gì đặc biệt? Một quan điểm cho rằng não có một hệ thống dành riêng cho khuôn mặt. Quan điểm khác cho rằng đó là hệ thống dùng để phân biệt những thứ rất giống nhau mà ta quá quen thuộc, và khuôn mặt chỉ là ví dụ quan trọng nhất. Người bị mù mặt chính là phép thử tự nhiên. Một nghiên cứu nhỏ năm 2026 cho 14 người trong số họ tìm kiếm giữa các khuôn mặt, ô tô và từ ngữ. Xét cả nhóm, họ chỉ gặp khó với khuôn mặt. Nhưng xét từng người, khoảng một phần ba cũng chậm với ô tô. Vậy câu trả lời có thể khác nhau ở mỗi người.\n\nCác bài kiểm tra cũng có bẫy riêng. Bài tốt phải che tóc và quần áo, vì nhiều người mắc chứng này đã học cách dùng chúng giỏi đến mức không ai nhận ra. Một bài đơn lẻ cũng có thể bỏ sót, nên giới chuyên môn kết hợp nhiều bài với các câu hỏi về đời sống hằng ngày.\n\nỞ đầu kia của thang đo là những \"siêu nhận diện\", được mô tả lần đầu năm 2009. Họ nhớ mặt giỏi hơn hẳn phần đông mọi người, và cảnh sát London đã dùng tài năng ấy để xem hình ảnh từ camera. Nằm giữa hai cực là tất cả những người còn lại. Việc luyện tập cho trẻ em và người lớn mắc chứng này đang được nghiên cứu. Đến nay chưa có cách nào giúp cả một nhóm tiến bộ lâu dài, nhưng sự thông cảm của người xung quanh thì không tốn gì mà có tác dụng ngay."
+    }
+  },
+  "didYouKnow": {
+    "en": "Jane Goodall, famous for her work with chimpanzees, had face blindness herself. About 3 in 100 people may have it, most of them mildly.",
+    "vi": "Jane Goodall, người nổi tiếng nhờ nghiên cứu tinh tinh, cũng bị mù mặt. Cứ 100 người thì có thể khoảng 3 người mắc, phần lớn ở mức nhẹ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "recognize",
+        "vi": "nhận ra"
+      },
+      "meaning": {
+        "en": "To know who someone is when you see them.",
+        "vi": "Nhìn thấy và biết đó là ai."
+      }
+    },
+    {
+      "term": {
+        "en": "clue",
+        "vi": "dấu hiệu"
+      },
+      "meaning": {
+        "en": "A small thing that helps you find an answer.",
+        "vi": "Điều nhỏ giúp bạn tìm ra câu trả lời."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How can you help a friend who has face blindness?",
+        "vi": "Bạn có thể giúp một người bạn bị mù mặt bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "Say hello and your name",
+          "vi": "Chào và nói tên mình"
+        },
+        {
+          "en": "Let them guess who you are",
+          "vi": "Để bạn ấy đoán bạn là ai"
+        },
+        {
+          "en": "Speak very loudly to them",
+          "vi": "Nói thật to với bạn ấy"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Your name solves the riddle at once, and nobody has to feel bad.",
+        "vi": "Nghe tên là biết ngay, và không ai phải thấy ngại."
+      }
+    },
+    {
+      "question": {
+        "en": "Which clue helps people with face blindness?",
+        "vi": "Dấu hiệu nào giúp được người bị mù mặt?"
+      },
+      "choices": [
+        {
+          "en": "The shape of a nose",
+          "vi": "Hình dáng cái mũi"
+        },
+        {
+          "en": "The sound of a voice",
+          "vi": "Giọng nói"
+        },
+        {
+          "en": "The color of the lips",
+          "vi": "Màu của đôi môi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Voices, hair and the way someone walks can all show who it is.",
+        "vi": "Giọng nói, mái tóc và dáng đi đều có thể cho biết đó là ai."
+      }
+    }
+  ],
+  "related": [
+    "why-people-see-faces-in-things",
+    "what-is-phantom-limb",
+    "how-memory-works"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Prosopagnosia (face blindness)",
+      "url": "https://www.nhs.uk/conditions/face-blindness/"
+    },
+    {
+      "title": "Harvard Medical School: How common is face blindness? (2023)",
+      "url": "https://hms.harvard.edu/news/how-common-face-blindness"
+    },
+    {
+      "title": "Cortex: Visual search for faces, words and cars in developmental prosopagnosia (2026)",
+      "url": "https://doi.org/10.1016/j.cortex.2026.10.004"
+    },
+    {
+      "title": "Behavioral Sciences: Face blindness in children and current interventions (2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37622816/"
+    },
+    {
+      "title": "Wikipedia: Prosopagnosia",
+      "url": "https://en.wikipedia.org/wiki/Prosopagnosia"
+    }
+  ]
+}

@@ -46,6 +46,8 @@ describe("the names of substances", () => {
     ["Oxy già không phải là oxy.", "Oxy già không phải là oxygen."],
     ["Sắt bị oxy hóa. Hiđrô nhẹ hơn heli.", "Sắt bị oxy hóa. Hydrogen nhẹ hơn helium."],
     ["Cây nhả khí cacbonic, tức cacbon đioxit.", "Cây nhả khí carbonic, tức carbon dioxide."],
+    ["Thế kỉ 19, một kĩ sư vật lí kì lạ", "Thế kỷ 19, một kỹ sư vật lý kỳ lạ"],
+    ["Nói lí nhí về 4 tỉ hạt li ti", "Nói lí nhí về 4 tỉ hạt li ti"],
     ["Than antraxit và ADN", "Than antraxit và DNA"],
   ])("%s", (text, written) => {
     expect(toOneSpelling(text)).toBe(written);

@@ -144,27 +144,27 @@
     },
     {
       "question": {
-        "en": "What did the odd little bike of 2011 show?",
-        "vi": "Chiếc xe nhỏ kỳ lạ năm 2011 cho thấy điều gì?"
+        "en": "You want to turn right on a bike. What do you do first, without noticing?",
+        "vi": "Bạn muốn rẽ phải bằng xe đạp. Trước tiên bạn làm gì mà chẳng hề nhận ra?"
       },
       "choices": [
         {
-          "en": "Bikes need big, heavy wheels",
-          "vi": "Xe đạp cần bánh to và nặng"
+          "en": "Lean back in the saddle",
+          "vi": "Ngả người ra phía sau"
         },
         {
-          "en": "Spinning wheels are not essential",
-          "vi": "Bánh quay không phải là điều bắt buộc"
+          "en": "Steer a tiny bit to the left",
+          "vi": "Bẻ lái một chút sang trái"
         },
         {
-          "en": "An empty bike can never stay upright",
-          "vi": "Xe trống không bao giờ đứng vững"
+          "en": "Stop pedaling for a while",
+          "vi": "Ngừng đạp một lúc"
         }
       ],
       "correct": 1,
       "why": {
-        "en": "The gyroscopic effect of its wheels was canceled, and it still kept itself upright. Other things can do the job.",
-        "vi": "Tác dụng con quay của bánh xe đã bị triệt tiêu mà xe vẫn đứng vững. Những thứ khác cũng làm được việc đó."
+        "en": "The bike then leans to the right, and that is just what it needs for a right turn.",
+        "vi": "Nhờ vậy xe nghiêng sang phải, đúng như cần có để rẽ phải."
       }
     }
   ],
