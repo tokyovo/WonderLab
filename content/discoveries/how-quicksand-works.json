@@ -1,0 +1,184 @@
+{
+  "slug": "how-quicksand-works",
+  "category": "strange",
+  "color": "ember",
+  "icon": "🥾",
+  "title": {
+    "en": "How does quicksand work?",
+    "vi": "Cát lún hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "It looks like ordinary wet sand. Then you take one more step.",
+    "vi": "Trông nó y như cát ướt bình thường. Cho đến khi bạn bước thêm một bước."
+  },
+  "search": {
+    "en": [
+      "sinking sand",
+      "mud",
+      "beach safety",
+      "rescue",
+      "riverbank",
+      "tide",
+      "stuck"
+    ],
+    "vi": [
+      "cát sụt",
+      "bùn lầy",
+      "an toàn bãi biển",
+      "cứu hộ",
+      "thủy triều",
+      "mắc kẹt"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A person up to the waist in wet sand by the sea holds a rope that a rescuer on a board is pulling. A warning sign stands beside them.",
+      "vi": "Một người ngập đến thắt lưng trong cát ướt bên bờ biển, nắm sợi dây do người cứu hộ đứng trên tấm ván kéo. Bên cạnh có biển cảnh báo."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How deep can a person sink in quicksand?",
+      "vi": "Trong cát lún, một người có thể chìm sâu đến đâu?"
+    },
+    "choices": [
+      {
+        "en": "To about the waist",
+        "vi": "Đến khoảng thắt lưng"
+      },
+      {
+        "en": "Right over the head",
+        "vi": "Chìm quá đầu"
+      },
+      {
+        "en": "Only to the toes",
+        "vi": "Chỉ ngập ngón chân"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Quicksand is about twice as heavy as a body of the same size, so you float in it. But being stuck is still dangerous.",
+      "vi": "Cát lún nặng gấp khoảng hai lần một cơ thể có cùng thể tích, nên bạn sẽ nổi. Nhưng bị kẹt vẫn rất nguy hiểm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In films, quicksand swallows people whole. Real quicksand does not do that.\n\nIt is only sand with a lot of water in it. It looks firm. But step on it, and it turns soft. Your feet sink. Then the sand packs tightly around your legs, and you are stuck.\n\nYou cannot go under, because your body floats in it. Still, it is dangerous. The sea may come back!\n\nLook for warning signs. If you get stuck, stay calm, sit down, and shout for help.",
+      "explorer": "Quicksand is ordinary sand with too much water in it. The grains are stacked loosely, like a house of cards, and water fills the gaps. As long as nobody touches it, it looks solid.\n\nOne step is enough to knock the house down. The mixture turns runny and your foot goes in. Next, the sand settles into a dense layer around your leg. Now it is as thick as setting cement, and pulling the foot straight up is terribly hard.\n\nBut you do not vanish. Quicksand is about twice as dense as you are. In 2005 scientists tested this with beads as dense as a human body. They never went more than half under.\n\nThe real danger is time. On a beach the tide can come in, and the sun or the cold can harm you. So call the emergency number at once, spread your weight, and keep other people back.",
+      "adult": "Quicksand was once a favorite of adventure films, in which the villain disappears until only a hat is left. Physics does not allow it. Wet sand of this kind weighs about two grams per cubic centimeter, a human body about one. A person who holds still floats at roughly waist height.\n\nWhat makes it a trap is what happens after the first step. In 2005 Daniel Bonn and other researchers in the Netherlands and France published tests with a mix of fine sand, clay and salty water. A tiny extra stress made the mixture collapse and turn runny. Then the sand sank to the bottom and packed tightly, with the water on top. To pull a foot out quickly, water would have to get back between those grains. Bonn estimated that the force needed is comparable to lifting a car.\n\nSo people do not drown in the sand. They drown in the sea that returns while they are held, or they suffer from cold or heat. In a single June week, the British coastguard had nine reports of people stuck in mud.\n\nTheir advice is simple. Check tide times, obey warning signs, and do not take shortcuts across estuaries. If you are stuck, call the emergency number at once. Stay calm, spread your weight, move as little as possible, and do not let others wade in after you.",
+      "deep_dive": "Two kinds of quicksand should be told apart. In one, water rises from below, for example from a spring. The upward flow carries part of the weight of the grains, so they hardly press on each other. In the other, the grains were simply laid down loosely, often with some clay between them. The pile is stable until something disturbs it.\n\nThe study of 2005 dealt with the second kind. They measured how the material reacts to stress. An increase of less than one percent was enough to turn a stiff gel into something about as runny as a liquid. Within a short time the mixture separated. At the bottom lay sand so densely packed that its viscosity was far higher than before. It is this dense sand, not suction, that grips the leg.\n\nThe abstract of their paper puts both halves of the truth side by side: those who are caught find it very hard to get out, yet a human cannot be drawn in completely. The beads in the test had the density of a body, but not its shape or its fear, and panic makes things worse. Hard kicking disturbs more sand and lets the legs sink further. Slow, small movements of the legs can let water back in, but coastguards advise keeping still until help arrives.\n\nIs there quicksand in deserts? Dry sand blown into loose heaps can give way, but usually by only a few centimeters, because the air escapes and the grains lock. In 2004 a laboratory experiment with very loose, dry, fine sand made a weighted ball vanish. Whether a person could meet such a place in nature is not known.\n\nMost real quicksand is near water: at springs, on riverbanks, and on flat shores at low tide."
+    },
+    "vi": {
+      "kids": "Trong phim, cát lún nuốt chửng cả người. Cát lún thật không làm vậy.\n\nNó chỉ là cát có rất nhiều nước bên trong. Trông nó chắc chắn. Nhưng khi bạn giẫm lên, nó mềm ra và chân bạn lún xuống. Rồi cát siết chặt quanh chân, thế là bạn bị kẹt.\n\nBạn không bị chìm hẳn, vì cơ thể nổi được trong cát lún. Dù vậy, nó vẫn nguy hiểm. Nước biển có thể dâng lên!\n\nRa biển, hãy để ý biển cảnh báo. Nếu bị kẹt, bạn hãy bình tĩnh, ngồi xuống và gọi to nhờ giúp.",
+      "explorer": "Cát lún là cát bình thường nhưng chứa quá nhiều nước. Các hạt xếp lỏng lẻo như ngôi nhà bằng quân bài, và nước lấp đầy các khe hở. Chừng nào chưa ai chạm vào, trông nó vẫn rắn chắc.\n\nChỉ một bước chân là đủ làm ngôi nhà ấy sập. Hỗn hợp trở nên lỏng và chân bạn lún vào. Sau đó, cát lắng xuống thành một lớp dày đặc quanh chân. Lúc này nó đặc như xi măng sắp đông, và rút thẳng chân lên là chuyện cực kỳ khó.\n\nNhưng bạn không biến mất đâu. Khối lượng riêng của cát lún gấp khoảng hai lần cơ thể bạn. Năm 2005, các nhà khoa học thử bằng những viên bi có khối lượng riêng bằng cơ thể người. Chúng không bao giờ chìm quá một nửa.\n\nNguy hiểm thật sự là thời gian. Ở bãi biển, thủy triều có thể lên, còn nắng nóng hay giá lạnh có thể làm bạn kiệt sức. Vì vậy hãy gọi ngay số khẩn cấp, dàn đều sức nặng cơ thể, và bảo người khác đừng lại gần.",
+      "adult": "Cát lún từng là món ruột của phim phiêu lưu, trong đó kẻ xấu chìm dần đến khi chỉ còn chiếc mũ. Vật lý không cho phép điều đó. Loại cát ướt này nặng khoảng hai gam mỗi xentimét khối, còn cơ thể người chỉ khoảng một gam. Người nào giữ yên sẽ nổi ở mức ngang thắt lưng.\n\nNó trở thành cái bẫy là vì chuyện xảy ra sau bước chân đầu tiên. Năm 2005, Daniel Bonn và các đồng nghiệp ở Hà Lan và Pháp công bố thí nghiệm với hỗn hợp cát mịn, đất sét và nước mặn. Chỉ một lực rất nhỏ thêm vào đã làm hỗn hợp sụp đổ và lỏng ra. Rồi cát lắng xuống đáy, nén chặt lại, còn nước nằm bên trên. Muốn rút chân ra nhanh, nước phải chen trở lại giữa các hạt cát. Bonn ước tính lực cần thiết ngang với lực nhấc một chiếc ô tô.\n\nVì vậy người ta không chết đuối trong cát. Họ chết đuối trong nước biển dâng lên khi đang bị giữ chặt, hoặc kiệt sức vì lạnh hay nóng. Chỉ trong một tuần tháng Sáu, lực lượng tuần duyên Anh nhận chín tin báo có người mắc kẹt trong bùn.\n\nLời khuyên của họ rất đơn giản. Xem giờ thủy triều, tuân theo biển cảnh báo, đừng đi tắt qua cửa sông. Nếu bị kẹt, hãy gọi cứu hộ ngay: ở Việt Nam là số 112. Giữ bình tĩnh, dàn đều sức nặng, cử động càng ít càng tốt, và đừng để người khác lội vào theo.",
+      "deep_dive": "Nên phân biệt hai loại cát lún. Ở loại thứ nhất, nước dâng từ dưới lên, chẳng hạn từ một mạch nước ngầm. Dòng nước đi lên đỡ một phần sức nặng của các hạt, nên chúng hầu như không tì vào nhau. Ở loại thứ hai, các hạt chỉ đơn giản là được bồi đắp lỏng lẻo, thường có ít đất sét xen giữa. Khối cát ấy ổn định cho đến khi có gì đó làm xáo động.\n\nNghiên cứu năm 2005 nói về loại thứ hai. Nhóm tác giả đo xem vật liệu phản ứng ra sao khi chịu lực. Lực tăng chưa đến một phần trăm đã đủ biến một khối gel cứng thành thứ lỏng gần như nước. Chẳng bao lâu, hỗn hợp tách lớp. Dưới đáy là cát nén chặt đến mức độ nhớt cao hơn trước rất nhiều. Chính lớp cát đặc này, chứ không phải lực hút, giữ chặt lấy chân.\n\nBản tóm tắt bài báo đặt hai nửa sự thật cạnh nhau: ai đã mắc vào thì rất khó thoát ra, nhưng con người không thể bị hút xuống hoàn toàn. Những viên bi trong thí nghiệm có khối lượng riêng bằng cơ thể, nhưng không có hình dáng hay nỗi sợ của con người, mà hoảng loạn thì làm mọi thứ tệ hơn. Đạp mạnh sẽ khuấy động thêm cát và khiến chân lún sâu hơn. Cử động chân thật chậm và nhẹ có thể giúp nước len trở lại, nhưng lực lượng tuần duyên khuyên nên giữ yên chờ người đến cứu.\n\nSa mạc có cát lún không? Cát khô do gió thổi thành đống lỏng lẻo có thể lún, nhưng thường chỉ vài xentimét, vì không khí thoát ra và các hạt khóa lại. Năm 2004, trong phòng thí nghiệm, một quả bóng nặng đã biến mất trong cát khô, mịn và cực kỳ tơi. Con người có thể gặp một nơi như thế ngoài tự nhiên hay không thì chưa ai biết.\n\nPhần lớn cát lún thật nằm gần nước: ở mạch nước, bờ sông và những bãi biển phẳng lúc triều xuống."
+    }
+  },
+  "didYouKnow": {
+    "en": "Sitting down or leaning back spreads your weight over more sand, so you sink less. Coastguards say: spread your weight.",
+    "vi": "Ngồi xuống hoặc ngả ra sau giúp dàn sức nặng trên nhiều cát hơn nên bạn ít lún hơn. Tuần duyên Anh cũng khuyên dàn đều sức nặng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dense",
+        "vi": "khối lượng riêng"
+      },
+      "meaning": {
+        "en": "Heavy for its size. A stone is denser than a sponge.",
+        "vi": "Độ nặng so với kích thước. Đá có khối lượng riêng lớn hơn miếng bọt biển."
+      }
+    },
+    {
+      "term": {
+        "en": "tide",
+        "vi": "thủy triều"
+      },
+      "meaning": {
+        "en": "The daily rise and fall of the sea.",
+        "vi": "Mực nước biển lên và xuống mỗi ngày."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is quicksand made of?",
+        "vi": "Cát lún gồm những gì?"
+      },
+      "choices": [
+        {
+          "en": "Sugar and milk",
+          "vi": "Đường và sữa"
+        },
+        {
+          "en": "Sand and water",
+          "vi": "Cát và nước"
+        },
+        {
+          "en": "Snow and salt",
+          "vi": "Tuyết và muối"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Water fills the gaps between loose grains, so they can slip when you step on them.",
+        "vi": "Nước lấp đầy khe hở giữa các hạt lỏng lẻo, nên chúng trượt đi khi bạn giẫm lên."
+      }
+    },
+    {
+      "question": {
+        "en": "You are stuck in wet sand. What is a good thing to do?",
+        "vi": "Bạn bị kẹt trong cát ướt. Nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Jump up and down fast",
+          "vi": "Nhảy lên nhảy xuống thật nhanh"
+        },
+        {
+          "en": "Wait quietly for the sea",
+          "vi": "Im lặng chờ nước biển lên"
+        },
+        {
+          "en": "Stay calm and shout for help",
+          "vi": "Bình tĩnh và gọi to nhờ giúp"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Hard kicking makes you sink more. Call at once, because the tide may come in.",
+        "vi": "Đạp mạnh làm bạn lún thêm. Hãy gọi ngay, vì thủy triều có thể lên."
+      }
+    }
+  ],
+  "related": [
+    "why-sand-can-act-like-water",
+    "what-is-oobleck",
+    "how-sand-dunes-march"
+  ],
+  "sources": [
+    {
+      "title": "Nature: Liquefaction of quicksand under stress (Khaldoun and others, 2005)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16193035/"
+    },
+    {
+      "title": "National Geographic: Quicksand science, why it traps, how to escape",
+      "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape"
+    },
+    {
+      "title": "HM Coastguard: Visiting the coast? Don't become a stick in the mud",
+      "url": "https://hmcoastguard.uk/news/visiting-coast-dont-become-stick-mud"
+    },
+    {
+      "title": "Scientific American: What is quicksand?",
+      "url": "https://www.scientificamerican.com/article/what-is-quicksand/"
+    },
+    {
+      "title": "Wikipedia: Quicksand",
+      "url": "https://en.wikipedia.org/wiki/Quicksand"
+    }
+  ]
+}
