@@ -34,11 +34,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The round, scorched capsule of Vostok 5 in a museum. Yuri Gagarin flew in a ship of the same kind.",
+      "vi": "Khoang tàu Vostok 5 hình tròn, vỏ cháy sém, trong bảo tàng. Yuri Gagarin đã bay trên một con tàu cùng loại."
+    },
+    "credit": "Stolbovsky",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vostok_5_reentry_capsule_01.jpg"
   },
   "guess": {
     "question": {
