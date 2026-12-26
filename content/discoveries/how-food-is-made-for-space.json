@@ -34,11 +34,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A hand holds a tortilla with beef, cheese and tomato paste on the space station.",
+      "vi": "Một bàn tay cầm chiếc bánh tortilla có thịt bò, phô mai và sốt cà chua đặc trên trạm vũ trụ."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss042e277408"
   },
   "guess": {
     "question": {
