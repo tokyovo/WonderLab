@@ -1,0 +1,208 @@
+{
+  "slug": "how-radio-works",
+  "category": "science",
+  "color": "space",
+  "icon": "📻",
+  "title": {
+    "en": "How Does Radio Work?",
+    "vi": "Radio hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "Songs are flying through you right now, and you do not notice a thing!",
+    "vi": "Ngay lúc này, những bài hát đang bay xuyên qua người bạn mà bạn không hề hay biết!"
+  },
+  "search": {
+    "en": [
+      "music",
+      "song",
+      "antenna",
+      "radio station",
+      "loudspeaker",
+      "radio waves",
+      "FM"
+    ],
+    "vi": [
+      "bài hát",
+      "nghe nhạc",
+      "đài phát thanh",
+      "ăng-ten",
+      "sóng vô tuyến",
+      "cái loa",
+      "FM"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a tall radio tower at night. Rings of waves and colorful notes spread from it to a house with a green radio",
+      "vi": "Hình vẽ tháp phát sóng cao trong đêm. Các vòng sóng và nốt nhạc nhiều màu lan đến ngôi nhà có chiếc radio xanh"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Heinrich Hertz proved that radio waves exist. What did he say they could be used for?",
+      "vi": "Heinrich Hertz chứng minh sóng vô tuyến có thật. Ông nói chúng dùng được vào việc gì?"
+    },
+    "choices": [
+      {
+        "en": "For nothing at all",
+        "vi": "Chẳng để làm gì cả"
+      },
+      {
+        "en": "For talking to ships",
+        "vi": "Để nói chuyện với tàu thủy"
+      },
+      {
+        "en": "For music at home",
+        "vi": "Để nghe nhạc ở nhà"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "He thought it was just an experiment. A few years later, others sent messages with the waves.",
+      "vi": "Ông nghĩ đó chỉ là một thí nghiệm. Vài năm sau, người khác dùng sóng ấy để gửi tin."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Someone sings in a studio far away. How does the song get to your kitchen?\n\nA tall tower turns it into radio waves. These waves are a relative of light, but nobody can see or hear them. They race through the air and even through the walls of your home.\n\nA radio has an antenna that catches them. The radio makes its speaker shake, and the shaking makes the sound. Now you can sing along!\n\nMany stations send at the same time. When you turn the knob, you choose which one you want to hear.",
+      "explorer": "If you shake one end of a rope, a wave runs along it. In a transmitter, tiny particles called electrons are shaken back and forth in a metal rod, the antenna. That sends out radio waves in all directions, at the speed of light.\n\nWhen such a wave meets another antenna, it shakes the electrons there too, but only a little. The radio makes this faint trembling stronger and turns it into sound.\n\nHow does the music get into the wave? The transmitter changes the wave in time with the sound. In AM radio the wave becomes stronger and weaker. In FM radio it shakes a bit faster and slower. FM crackles less.\n\nEach station has its own number of shakes a second, its frequency. At 100 megahertz there are 100 million of them! Your radio responds only to the frequency you have set, much as a swing responds only to pushes in the right rhythm.",
+      "adult": "\"It's of no use whatsoever,\" Heinrich Hertz is said to have told his students in Germany. In the late 1880s he had proved with sparks that there really were waves like those that James Clerk Maxwell had calculated. He did not think of sending messages with them.\n\nOthers did, and so radio has many fathers. In France, Édouard Branly discovered in 1890 that such waves make a tube of metal filings conduct electricity. In England, Oliver Lodge showed them to large audiences. In Kolkata in 1895, Jagadish Chandra Bose rang a bell with them through two walls. In Russia, Alexander Popov built a receiver that gave warning of distant lightning.\n\nGuglielmo Marconi combined many of these ideas, and in 1895 he sent signals over several kilometers. He turned the experiment into a working system for ships and countries. In 1909 he shared the Nobel Prize in Physics with Ferdinand Braun, who had improved the transmitters. Whether Marconi really received a signal across the Atlantic in December 1901, as he announced, is something historians still argue about.\n\nAll of that was dots and dashes. The first to send a voice by radio was Reginald Fessenden. In December 1900 his words traveled about 1.6 kilometers. He later said that he had also broadcast music at Christmas in 1906, but there is little evidence for it.",
+      "deep_dive": "Radio waves belong to the same family as light and X-rays. They are simply the longest members. Their wavelengths range from the size of a football to more than the diameter of the Earth. An FM station at 100 megahertz sends waves three meters long.\n\nEvery electric charge that speeds up or slows down gives off such waves. A transmitter therefore needs nothing more than a current that keeps changing direction in an antenna. A pure, regular wave tells us nothing, though. It is only a carrier. The message lies in the changes that are pressed onto it, which engineers call modulation. The receiver takes the carrier away again, and what is left is the message. Digital radio does the same with ones and zeros.\n\nEvery change has its price. A wave that is altered no longer has just one frequency but takes up a small range around it. The more information per second, the wider the range. That is why space on the radio dial is scarce, and why states share it out by international agreement.\n\nHow far a station reaches depends on its frequency. FM waves travel more or less straight and fade away beyond the horizon. Short waves can do something remarkable. High above us, roughly 80 to 1,000 kilometers up, sunlight strips electrons from the thin air. This layer, the ionosphere, bends short waves back to the ground, from where they may be thrown up again. In several hops they can travel far around the Earth. Even a signal of a few watts, less than many light bulbs use, is sometimes heard thousands of kilometers away.\n\nIn 1879 David Edward Hughes in London had already picked up signals that were probably radio waves. Leading scientists told him that it was a familiar effect, and he gave up. Hertz would get the credit some years later."
+    },
+    "vi": {
+      "kids": "Có người đang hát trong một phòng thu ở rất xa. Làm sao bài hát đến được căn bếp nhà bạn?\n\nMột ngọn tháp cao biến nó thành sóng vô tuyến. Loại sóng này là họ hàng của ánh sáng, nhưng không ai thấy hay nghe được. Nó lao qua không khí và qua cả tường nhà bạn.\n\nRadio có ăng-ten để bắt sóng. Radio làm cho cái loa rung lên, và sự rung ấy tạo thành âm thanh. Giờ thì bạn hát theo được rồi!\n\nNhiều đài phát cùng một lúc. Khi vặn nút, bạn chọn đài mà mình muốn nghe.",
+      "explorer": "Nếu bạn lắc một đầu sợi dây thừng, một làn sóng sẽ chạy dọc theo dây. Trong máy phát, những hạt tí hon gọi là êlectron bị lắc qua lắc lại trong một thanh kim loại, tức ăng-ten. Nhờ vậy sóng vô tuyến tỏa ra mọi hướng với tốc độ ánh sáng.\n\nKhi sóng ấy gặp một ăng-ten khác, nó cũng lắc các êlectron ở đó, nhưng chỉ rất nhẹ. Radio làm cho sự rung khẽ ấy mạnh lên rồi biến nó thành âm thanh.\n\nÂm nhạc chui vào sóng bằng cách nào? Máy phát làm cho sóng thay đổi theo âm thanh. Với đài AM, sóng lúc mạnh lúc yếu. Với đài FM, sóng rung lúc nhanh hơn lúc chậm hơn một chút. Đài FM ít bị lẹt xẹt hơn.\n\nMỗi đài có số lần rung mỗi giây của riêng mình, gọi là tần số. Ở 100 megahertz, sóng rung 100 triệu lần mỗi giây! Radio chỉ đáp lại tần số mà bạn đã chọn, giống như chiếc xích đu chỉ bay cao khi được đẩy đúng nhịp.",
+      "adult": "\"Nó chẳng có ích gì cả\", người ta kể rằng Heinrich Hertz đã nói với sinh viên ở Đức như vậy. Cuối thập niên 1880, ông dùng tia lửa điện chứng minh rằng thật sự có những sóng như James Clerk Maxwell đã tính ra. Ông không nghĩ đến chuyện dùng chúng để gửi tin.\n\nNhững người khác thì có, và vì vậy radio có nhiều cha đẻ. Ở Pháp, năm 1890, Édouard Branly phát hiện rằng sóng này làm cho một ống mạt kim loại dẫn điện. Ở Anh, Oliver Lodge biểu diễn chúng trước đông đảo khán giả. Ở Kolkata, Ấn Độ, năm 1895, Jagadish Chandra Bose dùng chúng làm rung chuông qua hai bức tường. Ở Nga, Alexander Popov chế tạo một máy thu báo được sét ở xa.\n\nGuglielmo Marconi kết hợp nhiều ý tưởng ấy, và năm 1895 ông gửi được tín hiệu đi vài kilômét. Ông biến thí nghiệm thành một hệ thống dùng được cho tàu thuyền và các quốc gia. Năm 1909, ông cùng nhận giải Nobel Vật lí với Ferdinand Braun, người đã cải tiến máy phát. Tháng 12 năm 1901, Marconi có thật sự thu được tín hiệu vượt Đại Tây Dương như ông công bố hay không, đến nay các nhà sử học vẫn còn tranh luận.\n\nTất cả những thứ ấy mới chỉ là các dấu chấm và gạch. Người đầu tiên gửi được giọng nói bằng radio là Reginald Fessenden. Tháng 12 năm 1900, lời nói của ông đi được khoảng 1,6 kilômét. Về sau ông kể rằng mình còn phát nhạc vào dịp Giáng sinh năm 1906, nhưng có rất ít bằng chứng cho việc này.",
+      "deep_dive": "Sóng vô tuyến cùng họ với ánh sáng và tia X. Chúng chỉ đơn giản là những thành viên có bước sóng dài nhất. Bước sóng của chúng trải từ cỡ một quả bóng cho đến dài hơn cả đường kính Trái Đất. Đài FM ở 100 megahertz phát ra sóng dài ba mét.\n\nMọi điện tích khi nhanh lên hay chậm lại đều phát ra loại sóng này. Vì thế, máy phát chỉ cần một dòng điện liên tục đổi chiều trong ăng-ten. Thế nhưng một sóng thuần khiết, đều đặn chẳng nói với ta điều gì. Nó chỉ là sóng mang. Thông tin nằm ở những thay đổi được ghi thêm lên đó, mà kĩ sư gọi là biến điệu. Máy thu lại tách sóng mang ra, và phần còn lại chính là thông tin. Radio kĩ thuật số cũng làm như vậy với các số một và số không.\n\nMỗi thay đổi đều có cái giá của nó. Một sóng đã bị biến đổi không còn chỉ một tần số nữa mà chiếm một dải nhỏ quanh đó. Mỗi giây càng nhiều thông tin thì dải ấy càng rộng. Vì vậy chỗ trên dải tần rất khan hiếm, và các nước phải chia nhau theo thỏa thuận quốc tế.\n\nĐài phát xa được bao nhiêu tùy thuộc vào tần số. Sóng FM đi gần như thẳng và tắt dần khi qua khỏi đường chân trời. Sóng ngắn thì làm được một điều đáng kinh ngạc. Trên cao, khoảng 80 đến 1.000 kilômét, ánh nắng bứt êlectron ra khỏi lớp không khí loãng. Tầng này, gọi là tầng điện li, bẻ sóng ngắn quay về mặt đất, và từ đó sóng lại có thể bị hắt lên lần nữa. Sau vài lần nảy như thế, sóng có thể đi rất xa vòng quanh Trái Đất. Ngay cả tín hiệu chỉ vài oát, ít hơn mức nhiều bóng đèn tiêu thụ, đôi khi cũng nghe được cách xa hàng nghìn kilômét.\n\nNăm 1879, David Edward Hughes ở London đã bắt được những tín hiệu có lẽ chính là sóng vô tuyến. Các nhà khoa học hàng đầu bảo ông rằng đó chỉ là một hiện tượng đã biết, và ông bỏ cuộc. Vài năm sau, công lao ấy thuộc về Hertz."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1895 Jagadish Chandra Bose rang a bell in India with invisible waves that went through two walls!",
+    "vi": "Năm 1895, ở Ấn Độ, Jagadish Chandra Bose làm rung chuông bằng những làn sóng vô hình đi xuyên qua hai bức tường!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "antenna",
+        "vi": "ăng-ten"
+      },
+      "meaning": {
+        "en": "A metal part that sends out or catches radio waves.",
+        "vi": "Bộ phận bằng kim loại dùng để phát hoặc bắt sóng vô tuyến."
+      }
+    },
+    {
+      "term": {
+        "en": "speaker",
+        "vi": "cái loa"
+      },
+      "meaning": {
+        "en": "The part of a radio that shakes and makes the sound.",
+        "vi": "Bộ phận của radio rung lên và tạo ra âm thanh."
+      }
+    },
+    {
+      "term": {
+        "en": "station",
+        "vi": "đài phát"
+      },
+      "meaning": {
+        "en": "A place that sends out programs for everyone to hear.",
+        "vi": "Nơi phát các chương trình cho mọi người cùng nghe."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What catches the radio waves?",
+        "vi": "Thứ gì bắt sóng vô tuyến?"
+      },
+      "choices": [
+        {
+          "en": "The kitchen window",
+          "vi": "Cửa sổ bếp"
+        },
+        {
+          "en": "The antenna",
+          "vi": "Ăng-ten"
+        },
+        {
+          "en": "The knob of the radio",
+          "vi": "Cái nút của radio"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The antenna catches the waves, and the speaker makes the sound.",
+        "vi": "Ăng-ten bắt sóng, còn loa tạo ra âm thanh."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Jagadish Chandra Bose do with the waves in 1895?",
+        "vi": "Năm 1895, Jagadish Chandra Bose dùng sóng ấy để làm gì?"
+      },
+      "choices": [
+        {
+          "en": "He cooked rice",
+          "vi": "Nấu chín cơm"
+        },
+        {
+          "en": "He lit a lamp",
+          "vi": "Thắp sáng đèn"
+        },
+        {
+          "en": "He rang a bell",
+          "vi": "Rung chuông"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The waves even went through two walls before the bell rang.",
+        "vi": "Sóng còn đi xuyên qua hai bức tường rồi mới làm chuông rung."
+      }
+    }
+  ],
+  "related": [
+    "how-wifi-works",
+    "how-phones-find-a-tower",
+    "what-is-infrared",
+    "how-music-makes-sound"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Radio waves",
+      "url": "https://science.nasa.gov/ems/05_radiowaves/"
+    },
+    {
+      "title": "Nobel Prize: Guglielmo Marconi",
+      "url": "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/"
+    },
+    {
+      "title": "Nobel Prize: Ferdinand Braun",
+      "url": "https://www.nobelprize.org/prizes/physics/1909/braun/facts/"
+    },
+    {
+      "title": "Wikipedia: Invention of radio",
+      "url": "https://en.wikipedia.org/wiki/Invention_of_radio"
+    },
+    {
+      "title": "Wikipedia: Radio",
+      "url": "https://en.wikipedia.org/wiki/Radio"
+    },
+    {
+      "title": "Wikipedia: Jagadish Chandra Bose",
+      "url": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose"
+    },
+    {
+      "title": "Wikipedia: Reginald Fessenden",
+      "url": "https://en.wikipedia.org/wiki/Reginald_Fessenden"
+    },
+    {
+      "title": "Wikipedia: Skywave",
+      "url": "https://en.wikipedia.org/wiki/Skywave"
+    }
+  ]
+}

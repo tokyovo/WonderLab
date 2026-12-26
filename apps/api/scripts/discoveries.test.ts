@@ -10,7 +10,7 @@ import { d1Store } from "../src/d1-store.ts";
 import { coverKey, pictureKey } from "../src/discoveries.ts";
 import { handleRequest } from "../src/handler.ts";
 import { bestFit, makeCovers } from "./covers.ts";
-import { discoverySql, inTurns, readDiscovery, uploads, type SeedItem } from "./discovery-rows.ts";
+import { discoveryList, discoverySql, inTurns, readDiscovery, uploads, type SeedItem } from "./discovery-rows.ts";
 
 const both = (en: string) => ({ en, vi: `${en} (vi)` });
 const question = (correct: number) => ({ question: both("Why?"), choices: [both("a"), both("b"), both("c")], correct, why: both("Because.") });
@@ -43,13 +43,15 @@ function d1(): D1Database {
   return { prepare } as unknown as D1Database;
 }
 
-let pictures: Map<string, Uint8Array>;
-const bucket = () => ({ get: async (key: string) => (pictures.has(key) ? { body: pictures.get(key) } : null) }) as unknown as R2Bucket;
+let files: Map<string, Uint8Array>;
+const bucket = () => ({ get: async (key: string) => (files.has(key) ? { body: files.get(key) } : null) }) as unknown as R2Bucket;
 
 function seed(items: readonly SeedItem[]) {
   db.exec(discoverySql(items));
   const made = uploads(items, () => "picture", () => "cover");
-  for (const { key, file } of [...made.pictures, ...made.covers]) pictures.set(key, file === "cover" ? COVER : JPEG);
+  for (const { key, file } of [...made.pictures, ...made.covers]) files.set(key, file === "cover" ? COVER : JPEG);
+  const list = discoveryList(items);
+  files.set(list.key, Buffer.from(list.json));
 }
 
 const get = (path: string, headers: Record<string, string> = {}) =>
@@ -64,7 +66,7 @@ beforeEach(() => {
   const dir = new URL("../migrations/", import.meta.url);
   for (const name of readdirSync(dir).sort()) db.exec(readFileSync(new URL(name, dir), "utf8"));
   asked = [];
-  pictures = new Map();
+  files = new Map();
   seed([fish, moon]);
 });
 
@@ -111,15 +113,15 @@ describe("discoverySql", () => {
 });
 
 describe("GET /api/discoveries", () => {
-  it("lists every card with its version, and reads no texts", async () => {
+  it("lists every card with its version, and costs the database one row", async () => {
     const response = await get("/api/discoveries");
     const body = (await response.json()) as { discoveries: { version: string; card: { slug: string; hook: { en: string }; cover: boolean } }[] };
     expect(body.discoveries.map(({ card, version }) => [card.slug, version])).toEqual([["fish-rain", fish.version], ["moon-made", moon.version]]);
     expect(body.discoveries[0]?.card.hook.en).toBe("It's a hook");
     expect(JSON.stringify(body)).not.toContain("body");
     expect(body.discoveries.map(({ card }) => card.cover)).toEqual([false, true]);
-    expect(asked).toHaveLength(2);
-    expect(asked.join()).not.toContain("item_json");
+    expect(response.headers.get("content-type")).toBe("application/json; charset=utf-8");
+    expect(asked).toEqual(["SELECT tag FROM discovery_list"]);
   });
 
   it("answers 304 until something in the list changes", async () => {
@@ -134,6 +136,11 @@ describe("GET /api/discoveries", () => {
     expect(asked.slice(-3)).toEqual(Array(3).fill("SELECT tag FROM discovery_list"));
     seed([readDiscovery("fish-rain", file("fish-rain", "nature", "New"), JPEG), moon]);
     expect((await get("/api/discoveries", { "if-none-match": tag })).status).toBe(200);
+  });
+
+  it("is an error when the list's file is missing, so a phone keeps the list it has", async () => {
+    files.delete(discoveryList([fish, moon]).key);
+    expect((await get("/api/discoveries")).status).toBe(500);
   });
 
   it("has a new tag when only a card changes, so phones hear of a new field", () => {

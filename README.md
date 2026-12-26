@@ -51,7 +51,7 @@ pnpm dev
 ```
 
 `db:seed:discoveries` reads `content/discoveries`. It puts the texts in the
-local D1 and the pictures in the local R2. It also makes a small cover from
+local D1, and the pictures and the finished list in the local R2. It also makes a small cover from
 each photo for its card in the list, which needs `ffmpeg` on your computer.
 
 The API listens on `http://127.0.0.1:8787`. The web app listens on

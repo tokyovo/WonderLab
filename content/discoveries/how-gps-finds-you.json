@@ -11,6 +11,24 @@
     "en": "Your phone finds you by listening to clocks that fly through space.",
     "vi": "Điện thoại tìm ra bạn nhờ lắng nghe những chiếc đồng hồ bay trong vũ trụ."
   },
+  "search": {
+    "en": [
+      "satellite",
+      "phone",
+      "map",
+      "location",
+      "lost",
+      "atomic clock"
+    ],
+    "vi": [
+      "vệ tinh",
+      "điện thoại",
+      "bản đồ",
+      "định vị",
+      "chỉ đường",
+      "đồng hồ nguyên tử"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {

@@ -1,0 +1,204 @@
+{
+  "slug": "how-soil-is-made",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🌱",
+  "title": {
+    "en": "How is soil made?",
+    "vi": "Đất được tạo ra như thế nào?"
+  },
+  "hook": {
+    "en": "One centimeter of soil can take over 100 years.",
+    "vi": "Một xăng-ti-mét đất có thể cần hơn 100 năm."
+  },
+  "search": {
+    "en": [
+      "dirt",
+      "earthworm",
+      "garden",
+      "leaves",
+      "ground",
+      "rock"
+    ],
+    "vi": [
+      "giun đất",
+      "trồng cây",
+      "lá rụng",
+      "đá vụn",
+      "đất màu mỡ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a cut through the ground, with flowers and grass on top, then dark soil with worms and a beetle, brown soil, broken stones and solid rock",
+      "vi": "Hình vẽ: mặt cắt lòng đất, trên cùng là hoa cỏ, rồi đến đất sẫm màu có giun và bọ cánh cứng, đất nâu, đá vụn và đá cứng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How long does it take nature to make a layer of rich soil as thick as your finger?",
+      "vi": "Thiên nhiên cần bao lâu để tạo ra một lớp đất màu mỡ dày bằng ngón tay bạn?"
+    },
+    "choices": [
+      {
+        "en": "One rainy night",
+        "vi": "Một đêm mưa"
+      },
+      {
+        "en": "Exactly one summer",
+        "vi": "Đúng một mùa hè"
+      },
+      {
+        "en": "Over 100 years",
+        "vi": "Hơn 100 năm"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Rock crumbles very slowly, and dead plants must rot and mix in. That takes longer than most lives.",
+      "vi": "Đá vỡ vụn rất chậm, cây chết còn phải mục ra và trộn vào. Việc đó lâu hơn phần lớn đời người."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Pick up a bit of soil. What is it made of?\n\nPart of it was once hard rock! Rain, frost and roots broke it into tiny crumbs, very slowly.\n\nBut crumbs are not yet soil. Leaves fall down and plants die. Worms, beetles and living things too small to see eat them up. What is left is dark and soft. It mixes with the crumbs.\n\nNow there is good soil for new plants. A layer as thick as your finger can take over a hundred years!",
+      "explorer": "How does rain break a rock? Water runs into small cracks. When it freezes, it takes up about nine percent more room and pushes the crack wider. Roots push too.\n\nOn bare rock, lichens are among the first to settle. These are crusts made of a fungus and tiny algae living together. Later come mosses, grasses and trees. When they die and rot, acids form that eat away at the rock a little more. So life helps to make the ground it needs.\n\nAccording to Germany's environment agency, one centimeter of rich soil takes 100 to 300 years. In other places it can take even longer. But a single heavy rainstorm can wash it away.\n\nAnd here is something odd: about half of a typical soil is not solid at all. It is made of tiny gaps filled with water and air.",
+      "adult": "In November 1963, a volcano rose from the sea off Iceland. The new island, Surtsey, was bare lava and ash. Researchers have been watching ever since how life arrives. Mosses were found in 1967 and lichens in 1970. A few plants came by sea, but for a long time they had a hard life in the poor sand.\n\nThen gulls began to nest there in large numbers. They catch their food at sea and leave their droppings on land. Around the nests, thick grass grew up and the soil became richer. Other parts of the island are still almost bare. This shows that soil needs more than crumbled rock. It needs nutrients and life.\n\nFive things decide what a soil becomes: the rock it comes from, the climate, the living things, the shape of the land and time. At the foot of a slope the soil is often deeper, because earth slides and washes down. In the United States alone, more than 25,000 kinds of soil have been given names.\n\nIf you dig a hole, you often see layers. The dark one at the top holds the remains of plants. Below it the ground is often brown, because iron in it has reacted with oxygen, much as a nail rusts.",
+      "deep_dive": "A gram of soil can hold billions of living things, mostly microbes, and most of these are still unexplored. In 2023, researchers in Switzerland tried to work out how much of life depends on the ground. Their answer was that about 59 percent of all species need soil for at least part of their lives. The uncertainty is large, about 15 points up or down. Among fungi the share is around 90 percent, among mammals only about 4.\n\nWater keeps rearranging a soil. As rain seeps down, it carries clay, dissolved salts and dark plant matter with it and drops them deeper down. Under conifer forests on sandy ground, this can go so far that a pale, washed-out band appears below the dark top. Where the ground is always wet and lacks oxygen, the iron changes and the soil turns bluish green. Experts can read the past of a place from such colors.\n\nBecause soil forms so slowly, it matters how fast it is lost. A team led from Lancaster University in England compared measurements from 255 places in 38 countries. More than 90 percent of the conventionally farmed soils were getting thinner. For 16 percent of them, the top 30 centimeters would be gone in less than a century.\n\nYou may have heard that the world has only 60 harvests left. The same researchers say that there is no evidence for that claim. They also found good news. Where fields are kept covered with plants between harvests, or are farmed in other careful ways, soil lasts much longer, and in some places it even grows thicker."
+    },
+    "vi": {
+      "kids": "Bạn hãy nhặt một nhúm đất lên. Nó làm từ gì nhỉ?\n\nMột phần của nó từng là đá cứng! Mưa, băng giá và rễ cây làm đá vỡ ra thành những hạt li ti. Việc đó lâu ơi là lâu.\n\nNhưng hạt đá vụn thì chưa phải là đất. Lá rụng xuống, cây cỏ chết đi. Giun, bọ và những sinh vật bé đến mức không nhìn thấy ăn hết chúng. Phần còn lại sẫm màu và mềm. Nó trộn lẫn với hạt đá.\n\nThế là có đất tốt, và cây mới lại mọc lên. Một lớp đất dày bằng ngón tay có thể cần hơn một trăm năm!",
+      "explorer": "Mưa làm vỡ đá bằng cách nào? Nước chảy vào các khe nứt nhỏ. Khi đóng băng, nước chiếm thêm khoảng chín phần trăm chỗ và đẩy khe nứt rộng ra. Rễ cây cũng đẩy như vậy.\n\nTrên đá trơ trụi, địa y là một trong những loài đến ở sớm nhất. Đó là những mảng bám do nấm và tảo nhỏ xíu sống chung tạo thành. Sau đó mới đến rêu, cỏ và cây lớn. Khi chúng chết và mục đi, axit sinh ra lại ăn mòn đá thêm một chút. Vậy là sự sống góp phần tạo ra chính mảnh đất mà nó cần.\n\nTheo cơ quan môi trường của nước Đức, một xăng-ti-mét đất màu mỡ cần từ 100 đến 300 năm. Ở nơi khác có thể còn lâu hơn. Thế mà chỉ một trận mưa lớn cũng đủ cuốn trôi nó.\n\nCòn một điều lạ nữa: khoảng một nửa của một loại đất bình thường không hề rắn. Đó là những khe hở tí hon chứa nước và không khí.",
+      "adult": "Tháng 11 năm 1963, một núi lửa trồi lên khỏi mặt biển ngoài khơi Iceland. Hòn đảo mới, tên là Surtsey, chỉ có dung nham và tro trơ trụi. Từ đó đến nay, các nhà nghiên cứu vẫn theo dõi xem sự sống đến đảo ra sao. Rêu được tìm thấy năm 1967, địa y năm 1970. Vài loài cây theo sóng biển dạt vào, nhưng suốt một thời gian dài chúng sống rất chật vật trên cát nghèo dinh dưỡng.\n\nRồi mòng biển kéo đến làm tổ thật đông. Chúng bắt mồi ngoài biển và thải phân trên đất liền. Quanh các tổ chim, cỏ mọc dày lên và đất trở nên màu mỡ hơn. Những phần khác của đảo đến nay vẫn gần như trơ trụi. Điều đó cho thấy đất cần nhiều thứ hơn là đá vụn. Nó cần chất dinh dưỡng và sự sống.\n\nCó năm yếu tố quyết định một loại đất sẽ thành ra thế nào: đá gốc, khí hậu, sinh vật, địa hình và thời gian. Ở chân dốc, đất thường dày hơn vì đất từ trên trượt và trôi xuống. Chỉ riêng nước Mỹ đã có hơn 25.000 loại đất được đặt tên.\n\nNếu đào một cái hố, bạn thường sẽ thấy nhiều tầng. Tầng sẫm màu trên cùng chứa xác cây cỏ. Bên dưới, đất thường có màu nâu vì sắt trong đó đã phản ứng với oxygen, gần giống như chiếc đinh bị gỉ.",
+      "deep_dive": "Một gam đất có thể chứa hàng tỷ sinh vật, chủ yếu là vi sinh vật, và phần lớn vẫn chưa được khám phá. Năm 2023, các nhà nghiên cứu ở Thụy Sĩ thử tính xem bao nhiêu sự sống phụ thuộc vào đất. Kết quả của họ là khoảng 59 phần trăm số loài cần đến đất ít nhất trong một giai đoạn của cuộc đời. Độ bất định khá lớn, chừng 15 điểm phần trăm về cả hai phía. Với nấm, tỉ lệ này vào khoảng 90 phần trăm, còn với thú chỉ khoảng 4 phần trăm.\n\nNước không ngừng sắp xếp lại đất. Khi mưa ngấm xuống, nó mang theo sét, muối hòa tan và chất mùn sẫm màu, rồi để chúng lại ở tầng sâu hơn. Dưới rừng cây lá kim trên nền cát, quá trình này có thể mạnh đến mức xuất hiện một dải đất nhạt màu, như bị rửa trôi, ngay dưới tầng mặt sẫm. Ở nơi đất luôn ngập nước và thiếu oxygen, sắt biến đổi và đất ngả sang màu xanh lục pha lam. Nhìn những màu ấy, người có chuyên môn đọc được quá khứ của một vùng đất.\n\nVì đất hình thành chậm như vậy nên tốc độ mất đất rất đáng quan tâm. Một nhóm do Đại học Lancaster ở Anh dẫn đầu đã so sánh số liệu từ 255 địa điểm ở 38 nước. Hơn 90 phần trăm số đất canh tác theo lối thông thường đang mỏng đi. Với 16 phần trăm trong số đó, lớp 30 xăng-ti-mét trên cùng sẽ mất hết trong chưa đầy một thế kỷ.\n\nCó thể bạn từng nghe rằng thế giới chỉ còn 60 vụ thu hoạch nữa. Chính các nhà nghiên cứu này nói rằng không có bằng chứng cho điều đó. Họ cũng tìm thấy tin vui. Nơi nào ruộng được phủ cây xanh giữa các vụ, hoặc được canh tác cẩn thận theo những cách khác, đất bền lâu hơn nhiều, và có chỗ còn dày thêm."
+    }
+  },
+  "didYouKnow": {
+    "en": "About half of a typical soil is not solid. It is made of tiny gaps filled with water and air!",
+    "vi": "Khoảng một nửa của một loại đất bình thường không phải chất rắn, mà là những khe hở tí hon chứa nước và không khí!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "soil",
+        "vi": "đất"
+      },
+      "meaning": {
+        "en": "The soft ground that plants grow in.",
+        "vi": "Lớp mềm trên mặt đất, nơi cây cối mọc lên."
+      }
+    },
+    {
+      "term": {
+        "en": "root",
+        "vi": "rễ cây"
+      },
+      "meaning": {
+        "en": "The part of a plant that holds it in the ground and drinks water.",
+        "vi": "Phần giữ cây đứng vững trong đất và hút nước."
+      }
+    },
+    {
+      "term": {
+        "en": "to rot",
+        "vi": "mục"
+      },
+      "meaning": {
+        "en": "To slowly fall apart after dying, helped by tiny living things.",
+        "vi": "Phân rã dần sau khi chết, nhờ những sinh vật tí hon."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was part of the soil long ago?",
+        "vi": "Ngày xưa, một phần của đất từng là gì?"
+      },
+      "choices": [
+        {
+          "en": "Hard rock",
+          "vi": "Đá cứng"
+        },
+        {
+          "en": "Old plastic",
+          "vi": "Nhựa cũ"
+        },
+        {
+          "en": "Moon dust",
+          "vi": "Bụi Mặt Trăng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Rain, frost and roots broke the rock into tiny crumbs.",
+        "vi": "Mưa, băng giá và rễ cây đã làm đá vỡ thành những hạt li ti."
+      }
+    },
+    {
+      "question": {
+        "en": "What fills the tiny gaps in the soil?",
+        "vi": "Những khe hở tí hon trong đất chứa gì?"
+      },
+      "choices": [
+        {
+          "en": "Melted gold and silver",
+          "vi": "Vàng bạc nóng chảy"
+        },
+        {
+          "en": "Water and air",
+          "vi": "Nước và không khí"
+        },
+        {
+          "en": "Glue made by the worms",
+          "vi": "Keo do giun làm ra"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Roots and small animals need both to live.",
+        "vi": "Rễ cây và các con vật nhỏ cần cả hai để sống."
+      }
+    }
+  ],
+  "related": [
+    "how-earthworms-make-soil",
+    "how-coal-formed",
+    "how-ice-ages-happen"
+  ],
+  "sources": [
+    {
+      "title": "German Environment Agency: Soil development",
+      "url": "https://www.umweltbundesamt.de/en/topics/soil-agriculture/soil-science/soil-development"
+    },
+    {
+      "title": "Landcare Research New Zealand: How do soils form?",
+      "url": "https://soils.landcareresearch.co.nz/topics/understanding-soils/how-do-soils-form"
+    },
+    {
+      "title": "Soil Science Society of America: Soil formation",
+      "url": "https://www.soils4teachers.org/formation/"
+    },
+    {
+      "title": "Biogeosciences: Plant colonization and ecosystem development on Surtsey",
+      "url": "https://bg.copernicus.org/articles/11/5521/2014/"
+    },
+    {
+      "title": "Lancaster University: Time running out for many soils, but conservation can help",
+      "url": "https://www.lancaster.ac.uk/news/global-study-reveals-time-running-out-for-many-soils-but-conservation-measures-can-help"
+    },
+    {
+      "title": "Scientific American: More than half of Earth's species live underground",
+      "url": "https://www.scientificamerican.com/article/more-than-half-of-earths-species-live-underground/"
+    },
+    {
+      "title": "Wikipedia: Soil",
+      "url": "https://en.wikipedia.org/wiki/Soil"
+    },
+    {
+      "title": "Wikipedia: Surtsey",
+      "url": "https://en.wikipedia.org/wiki/Surtsey"
+    }
+  ]
+}
