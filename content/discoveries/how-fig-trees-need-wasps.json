@@ -32,14 +32,11 @@
     ]
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "PICTURE",
-      "vi": "PICTURE"
-    },
-    "credit": "PICTURE",
-    "license": "CC0 1.0",
-    "sourceUrl": "https://example.org/"
+      "en": "Drawing of a green fig cut in half. Inside are many tiny pink flowers and a small dark wasp. Two winged wasps fly outside.",
+      "vi": "Tranh vẽ một quả sung xanh bổ đôi. Bên trong có nhiều bông hoa hồng tí hon và một con ong nhỏ sẫm màu. Bên ngoài có hai con ong có cánh đang bay."
+    }
   },
   "guess": {
     "question": {
