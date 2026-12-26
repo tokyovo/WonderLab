@@ -1,0 +1,204 @@
+{
+  "slug": "what-is-a-solar-day",
+  "category": "space",
+  "color": "sky",
+  "icon": "🌞",
+  "title": {
+    "en": "What is a solar day?",
+    "vi": "Ngày Mặt Trời là gì?"
+  },
+  "hook": {
+    "en": "The clock says twelve noon. But the Sun often has not reached the top yet!",
+    "vi": "Đồng hồ chỉ mười hai giờ trưa. Nhưng Mặt Trời nhiều khi chưa lên đến đỉnh!"
+  },
+  "search": {
+    "en": [
+      "noon",
+      "24 hours",
+      "sundial",
+      "shadow",
+      "clock time",
+      "sidereal",
+      "sol on Mars"
+    ],
+    "vi": [
+      "giữa trưa",
+      "24 giờ",
+      "đồng hồ mặt trời",
+      "bóng nắng",
+      "giờ đồng hồ",
+      "sao Hỏa",
+      "Trái Đất quay"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing, not to scale: the Sun on the left, and the Earth shown twice on its path around it. Each time, a child on the Earth faces the Sun at noon",
+      "vi": "Hình vẽ không đúng tỉ lệ: Mặt Trời ở bên trái, Trái Đất được vẽ hai lần trên đường bay quanh Mặt Trời. Lần nào cũng có một bạn nhỏ quay về phía Mặt Trời lúc giữa trưa"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A year has 365 days. How many times does the Earth spin around in that time?",
+      "vi": "Một năm có 365 ngày. Trong thời gian đó, Trái Đất tự quay bao nhiêu vòng?"
+    },
+    "choices": [
+      {
+        "en": "365 times, once a day",
+        "vi": "365 vòng, mỗi ngày một vòng"
+      },
+      {
+        "en": "366 times, one more",
+        "vi": "366 vòng, thêm một vòng"
+      },
+      {
+        "en": "52 times, once a week",
+        "vi": "52 vòng, mỗi tuần một vòng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The Earth also travels once around the Sun, and that hides one of the spins from us.",
+      "vi": "Trái Đất còn bay một vòng quanh Mặt Trời, nên ta không nhận ra một trong các vòng quay ấy."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A solar day lasts from one noon to the next. Noon is when the Sun stands highest. That takes 24 hours.\n\nBut the Earth needs only 23 hours and 56 minutes for one full spin! Why?\n\nWhile it spins, it also moves along its path around the Sun. So it must turn a little more until the Sun is at the top again. That takes about four more minutes.\n\nIn a year of 365 days, the Earth spins 366 times!\n\nNever look straight at the Sun. Watch your shadow instead.",
+      "explorer": "Try it with a friend. Your friend is the Sun and stands still. You are the Earth. Walk in a circle around your friend and keep your face toward them the whole time. You think that you did not turn at all? Look at the walls of the room: you have faced every one of them once. Going around made you turn once.\n\nThe same thing happens to the Earth. In one year, we see the Sun come back 365 times. The trip around the Sun adds one more spin that we do not notice.\n\nYou can notice it by the stars. They come back to the same place after one full spin, so about four minutes earlier every evening. After a month, that is already two hours. That is why you see different stars in summer than in winter.",
+      "adult": "Find your own noon. On a sunny day, push a straight stick into the ground and mark the tip of its shadow every ten minutes, from about eleven to one o'clock. The shortest shadow shows you when the Sun was highest. Look only at the shadow, never at the Sun.\n\nYou will probably be surprised, because it is rarely exactly twelve. There are two reasons. First, all of Vietnam uses the same clock time, but the Sun moves across the country from east to west. In Da Nang, it stands highest about twelve minutes earlier than at the line in the west for which our clock time is made.\n\nSecond, the Sun itself is not a steady clock. The Earth's path is not a perfect circle, and its axis is tilted. So some solar days are a bit longer than others. In September, a day from noon to noon is about 21 seconds too short, in late December about 30 seconds too long. That sounds like very little. But it adds up over weeks. At the start of November, a sundial runs up to 16 minutes ahead of the clock, in February up to 14 minutes behind.\n\nThat is why our clocks follow an average. They act as if the Sun moved evenly all year. This average is exactly what we call 24 hours.",
+      "deep_dive": "People need the Sun to plan their day, and astronomers need the stars to point their telescopes. So observatories have had two kinds of clocks: one for solar time and one for star time. A star clock gains almost four minutes every day. After a year, it has run one full day ahead, and both agree again.\n\nOn other planets, the difference can be huge. Mars is easy: it spins once in 24.6 hours, and its solar day is only a little longer. Researchers who drive robots there call it a sol, and a Martian year has about 669 of them. Mercury is strange. It needs 59 Earth days for one spin, but it races around the Sun so quickly that the spin hardly catches up. From one sunrise to the next, 176 Earth days go by. That is two of its years! There, a birthday comes twice a day.\n\nAnd is an average solar day on Earth always the same length? Not quite. The Earth slows down a little over very long times and sometimes also changes its speed by tiny amounts. Atomic clocks, however, run with great regularity. That is why experts added a single second to the world's time now and then, between 1972 and 2016. This was called a leap second. Extra seconds can confuse computers. So in October 2026, countries voted for a new rule: from May 2027, the clocks may drift up to an hour from the Sun.\n\nSo the word \"day\" can mean several things: one spin of the Earth, the time from noon to noon, or 86,400 seconds of an atomic clock. In everyday life, they are nearly the same. For someone who wants to land a spacecraft on Mars or find a star with a telescope, four minutes make all the difference. In four minutes, the Earth turns by one degree, and that is two full Moons side by side."
+    },
+    "vi": {
+      "kids": "Một ngày Mặt Trời kéo dài từ trưa hôm nay đến trưa hôm sau. Giữa trưa là lúc Mặt Trời lên cao nhất. Khoảng thời gian ấy là 24 giờ.\n\nNhưng Trái Đất chỉ cần 23 giờ 56 phút để tự quay trọn một vòng! Vì sao?\n\nVừa quay, nó vừa bay trên đường đi quanh Mặt Trời. Vì thế nó phải quay thêm một chút nữa thì Mặt Trời mới lên đến đỉnh. Việc đó mất thêm khoảng bốn phút.\n\nTrong một năm 365 ngày, Trái Đất quay 366 vòng!\n\nĐừng bao giờ nhìn thẳng vào Mặt Trời. Hãy xem cái bóng của bạn.",
+      "explorer": "Hãy thử cùng một người bạn. Bạn ấy làm Mặt Trời và đứng yên. Bạn làm Trái Đất. Bạn đi một vòng quanh bạn ấy và lúc nào cũng quay mặt về phía bạn ấy. Bạn nghĩ mình không hề xoay người? Hãy nhìn các bức tường: bạn đã lần lượt quay mặt về phía từng bức một. Chỉ đi vòng quanh thôi, bạn cũng đã xoay một vòng.\n\nTrái Đất cũng vậy. Trong một năm, ta thấy Mặt Trời trở lại 365 lần. Chuyến bay quanh Mặt Trời thêm vào một vòng quay nữa mà ta không nhận ra.\n\nBạn có thể nhận ra nó nhờ các ngôi sao. Chúng trở về chỗ cũ sau đúng một vòng quay, tức là mỗi tối sớm hơn khoảng bốn phút. Sau một tháng, thế là đã sớm hơn hai giờ. Vì vậy mùa hè bạn thấy những ngôi sao khác với mùa đông.",
+      "adult": "Hãy tìm giờ trưa của riêng bạn. Vào một ngày nắng, bạn cắm một cây que thẳng xuống đất và đánh dấu đầu bóng của nó mười phút một lần, từ khoảng mười một giờ đến một giờ. Lúc bóng ngắn nhất là lúc Mặt Trời lên cao nhất. Chỉ nhìn cái bóng, đừng bao giờ nhìn Mặt Trời.\n\nCó lẽ bạn sẽ ngạc nhiên, vì hiếm khi đó là đúng mười hai giờ. Có hai lý do. Thứ nhất, cả nước Việt Nam dùng chung một giờ, nhưng Mặt Trời đi ngang đất nước từ đông sang tây. Ở Đà Nẵng, nó lên đến đỉnh sớm hơn khoảng mười hai phút so với đường kinh tuyến ở phía tây mà giờ của chúng ta tính theo.\n\nThứ hai, chính Mặt Trời cũng không phải là chiếc đồng hồ chạy đều. Đường bay của Trái Đất không tròn hoàn toàn, và trục của nó nghiêng. Vì thế có những ngày Mặt Trời dài hơn ngày khác một chút. Vào tháng Chín, khoảng thời gian từ trưa đến trưa ngắn hơn khoảng 21 giây, còn cuối tháng Mười Hai thì dài hơn khoảng 30 giây. Nghe thì rất ít. Nhưng qua nhiều tuần, nó cộng dồn lại. Đầu tháng Mười Một, đồng hồ mặt trời chạy nhanh hơn đồng hồ thường đến 16 phút, còn tháng Hai thì chậm hơn đến 14 phút.\n\nVì vậy đồng hồ của chúng ta chạy theo số trung bình. Chúng làm như thể Mặt Trời đi đều suốt cả năm. Số trung bình ấy chính là 24 giờ.",
+      "deep_dive": "Con người cần Mặt Trời để sắp xếp một ngày, còn các nhà thiên văn cần các ngôi sao để hướng kính thiên văn. Vì thế các đài thiên văn từng có hai loại đồng hồ: một chạy theo giờ Mặt Trời, một chạy theo giờ sao. Đồng hồ sao mỗi ngày chạy nhanh hơn gần bốn phút. Sau một năm, nó đã vượt trước tròn một ngày, và hai chiếc lại khớp nhau.\n\nTrên các hành tinh khác, sự chênh lệch có thể rất lớn. Sao Hỏa thì dễ: nó tự quay một vòng trong 24,6 giờ, và ngày Mặt Trời ở đó chỉ dài hơn một chút. Những nhà nghiên cứu lái robot trên ấy gọi nó là một sol, và một năm sao Hỏa có khoảng 669 sol. Sao Thủy thì kỳ lạ. Nó cần 59 ngày Trái Đất để tự quay một vòng, nhưng lại lao quanh Mặt Trời nhanh đến mức vòng quay ấy khó mà đuổi kịp. Từ lần Mặt Trời mọc này đến lần mọc sau là 176 ngày Trái Đất. Bằng hai năm của nó! Ở đó, mỗi ngày có hai lần sinh nhật.\n\nVậy một ngày Mặt Trời trung bình trên Trái Đất có luôn dài như nhau không? Không hẳn. Qua những khoảng thời gian rất dài, Trái Đất quay chậm dần, và đôi khi tốc độ của nó cũng thay đổi chút xíu. Trong khi đó, đồng hồ nguyên tử chạy cực kỳ đều. Vì vậy từ năm 1972 đến năm 2016, thỉnh thoảng các chuyên gia lại thêm đúng một giây vào giờ của cả thế giới. Đó gọi là giây nhuận. Giây thêm vào có thể làm máy tính rối. Vì vậy tháng 10 năm 2026, các nước bỏ phiếu cho một quy định mới: từ tháng 5 năm 2027, đồng hồ được phép lệch với Mặt Trời đến một giờ.\n\nNhư vậy, từ \"ngày\" có thể mang nhiều nghĩa: một vòng quay của Trái Đất, khoảng thời gian từ trưa đến trưa, hoặc 86.400 giây của đồng hồ nguyên tử. Trong đời sống, chúng gần như là một. Nhưng với ai muốn cho tàu vũ trụ đáp xuống sao Hỏa hay tìm một ngôi sao bằng kính thiên văn, bốn phút là cả một chuyện lớn. Trong bốn phút, Trái Đất quay được một độ, bằng hai lần Mặt Trăng tròn đặt cạnh nhau."
+    }
+  },
+  "didYouKnow": {
+    "en": "The stars rise about four minutes earlier every evening. After a month, that makes two hours!",
+    "vi": "Mỗi tối, các ngôi sao mọc sớm hơn khoảng bốn phút. Sau một tháng, thế là sớm hơn hai giờ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "noon",
+        "vi": "giữa trưa"
+      },
+      "meaning": {
+        "en": "The time when the Sun stands highest in the sky.",
+        "vi": "Lúc Mặt Trời lên cao nhất trên bầu trời."
+      }
+    },
+    {
+      "term": {
+        "en": "axis",
+        "vi": "trục"
+      },
+      "meaning": {
+        "en": "The line through the Earth around which it spins.",
+        "vi": "Đường thẳng xuyên qua Trái Đất mà nó quay quanh."
+      }
+    },
+    {
+      "term": {
+        "en": "sundial",
+        "vi": "đồng hồ mặt trời"
+      },
+      "meaning": {
+        "en": "A clock that shows the time with a shadow.",
+        "vi": "Loại đồng hồ chỉ giờ bằng cái bóng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How long does the Earth need for one full spin?",
+        "vi": "Trái Đất cần bao lâu để tự quay trọn một vòng?"
+      },
+      "choices": [
+        {
+          "en": "A little less than 24 hours",
+          "vi": "Ít hơn 24 giờ một chút"
+        },
+        {
+          "en": "A little more than 24 hours",
+          "vi": "Nhiều hơn 24 giờ một chút"
+        },
+        {
+          "en": "One whole year",
+          "vi": "Trọn một năm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It takes 23 hours and 56 minutes.",
+        "vi": "Nó mất 23 giờ 56 phút."
+      }
+    },
+    {
+      "question": {
+        "en": "Do the stars rise at the same time every evening?",
+        "vi": "Tối nào các ngôi sao cũng mọc cùng một giờ phải không?"
+      },
+      "choices": [
+        {
+          "en": "Yes, always at six",
+          "vi": "Phải, luôn lúc sáu giờ"
+        },
+        {
+          "en": "No, two hours later each day",
+          "vi": "Không, mỗi ngày muộn hai giờ"
+        },
+        {
+          "en": "No, a bit earlier each day",
+          "vi": "Không, mỗi ngày sớm hơn chút"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It is about four minutes a day.",
+        "vi": "Mỗi ngày sớm hơn khoảng bốn phút."
+      }
+    }
+  ],
+  "related": [
+    "why-we-have-leap-years",
+    "the-long-day-on-venus",
+    "how-atomic-clocks-work",
+    "why-we-have-seasons"
+  ],
+  "sources": [
+    {
+      "title": "NASA Space Place: How long is one day on other planets?",
+      "url": "https://spaceplace.nasa.gov/days/en/"
+    },
+    {
+      "title": "NASA: Mercury facts",
+      "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+      "title": "NASA: Mars facts",
+      "url": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+      "title": "Wikipedia: Solar time",
+      "url": "https://en.wikipedia.org/wiki/Solar_time"
+    },
+    {
+      "title": "Wikipedia: Sidereal time",
+      "url": "https://en.wikipedia.org/wiki/Sidereal_time"
+    },
+    {
+      "title": "Wikipedia: Equation of time",
+      "url": "https://en.wikipedia.org/wiki/Equation_of_time"
+    },
+    {
+      "title": "Wikipedia: Leap second",
+      "url": "https://en.wikipedia.org/wiki/Leap_second"
+    }
+  ]
+}
