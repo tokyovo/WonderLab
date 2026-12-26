@@ -56,7 +56,7 @@ export const howGermsSpread = defineWonder({
   prove: [
     {
       question: t("You need to sneeze and have no tissue. What stops germs riding on your hands?", "Bạn sắp hắt hơi mà không có khăn giấy. Làm sao để vi trùng không bám vào tay?"),
-      choices: [t("Sneeze into your elbow", "Hắt hơi vào khuỷu tay"), t("Sneeze into your palms", "Hắt hơi vào lòng bàn tay"), t("Turn towards a friend", "Quay sang phía bạn bên cạnh")],
+      choices: [t("Sneeze into your elbow", "Hắt hơi vào khuỷu tay"), t("Sneeze into your palms", "Hắt hơi vào lòng bàn tay"), t("Turn toward a friend", "Quay sang phía bạn bên cạnh")],
       correct: 0,
       why: t("You touch things with your hands all day, but hardly ever with the inside of your elbow.", "Cả ngày bạn sờ mọi thứ bằng tay, nhưng hiếm khi chạm bằng mặt trong khuỷu tay."),
     },

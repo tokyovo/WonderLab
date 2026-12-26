@@ -1,0 +1,201 @@
+{
+  "slug": "why-gyroscopes-stay-up",
+  "category": "science",
+  "color": "space",
+  "icon": "🌀",
+  "title": {
+    "en": "Why Don't Gyroscopes Fall Over?",
+    "vi": "Vì sao con quay không đổ?"
+  },
+  "hook": {
+    "en": "A spinning wheel can lean far over and still not fall. It looks like magic.",
+    "vi": "Một bánh xe đang quay có thể nghiêng hẳn đi mà vẫn không đổ. Trông như phép thuật."
+  },
+  "search": {
+    "en": [
+      "spinning top",
+      "toy",
+      "balance",
+      "space station",
+      "rotation",
+      "precession",
+      "axis",
+      "Foucault"
+    ],
+    "vi": [
+      "đồ chơi",
+      "bông vụ",
+      "thăng bằng",
+      "trạm vũ trụ",
+      "quay tròn",
+      "tiến động",
+      "trục quay",
+      "Foucault"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A toy gyroscope at rest: a metal wheel with star-shaped openings sits on an axle inside two thin metal rings",
+      "vi": "Con quay hồi chuyển đồ chơi đang nằm yên: bánh kim loại có các ô hình ngôi sao gắn trên trục, bên trong hai vòng kim loại mảnh"
+    },
+    "credit": "Eeleyeg",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyroscope_toy.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A fast-spinning bike wheel hangs from a rope tied to just one end of its axle. You let go. What does it do?",
+      "vi": "Một bánh xe đạp quay tít được treo bằng dây buộc vào chỉ một đầu trục. Bạn buông tay ra. Nó sẽ thế nào?"
+    },
+    "choices": [
+      {
+        "en": "It slowly circles around the rope",
+        "vi": "Nó từ từ đi vòng quanh sợi dây"
+      },
+      {
+        "en": "It hangs there without moving at all",
+        "vi": "Nó treo yên tại chỗ, không nhúc nhích"
+      },
+      {
+        "en": "It swings like a pendulum",
+        "vi": "Nó đung đưa như quả lắc đồng hồ"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Gravity pulls on the wheel, but because it spins, it moves sideways instead of dropping. So the axle travels slowly around the rope.",
+      "vi": "Trọng lực kéo bánh xe, nhưng vì đang quay nên nó dịch sang bên chứ không rơi xuống. Thế là trục từ từ đi vòng quanh sợi dây."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Have you ever played with a spinning top? While it spins fast, it stands on its tiny tip. When it slows down, it wobbles and falls over.\n\nA gyroscope is a toy like that. It's a wheel that spins inside a frame. You can even lean it over, and it still won't fall. Instead, it goes slowly around in a circle.\n\nThere are big spinning wheels in space too! Four of them help the space station to keep facing the right way.",
+      "explorer": "Put a pencil on its tip and it falls at once. Put a spinning top on its tip and it stands. What is the difference? The spin!\n\nWhen something spins fast, it doesn't like to change the direction of its axis. If you push it, it does something odd. It gives way to the side, not in the direction of your push. Gravity pulls the leaning top down, but the top moves sideways instead. That is why its upper end slowly draws a circle. Friction slows the spin, the circles get quicker and wider, and at last the top falls.\n\nA gyroscope is a wheel that spins inside a frame. The space station has four huge ones. When they are tilted, the whole station turns a little. That works with electricity and saves fuel.\n\nYour phone feels turns as well. It has no wheel inside, but a tiny part that vibrates.",
+      "adult": "Spinning does not switch gravity off. The stand still carries the full weight of a gyroscope. What changes is the way the wheel answers when something tries to tip it over.\n\nEvery point on the rim is already moving fast. When gravity tries to tilt the axle, it adds only a little motion in a new direction. Added together, the two do not make the wheel fall. They turn its axle sideways. Because gravity keeps pulling, the axle keeps moving to the side, and it draws a slow circle. Physicists call this precession. The slower the spin, the faster the circling, until the gyroscope finally tips over.\n\nThe French physicist Léon Foucault gave the device its name in 1852. He used one to show that the Earth turns. The wheel kept its direction while the room around it moved along with the planet. Friction left him only 8 to 10 minutes to see it.\n\nToday the International Space Station relies on four large gyroscopes, each with a wheel that turns 6,600 times a minute. Motors tilt the spinning wheels, and in return the wheels push on the station and turn it. This needs only electricity, so it saves fuel that would have to be brought up by rocket. If the wheels have taken up all they can, however, thrusters have to help.",
+      "deep_dive": "The Earth itself is a gyroscope. It bulges slightly at the equator, and because its axis is tilted, the Moon and the Sun pull unevenly on that bulge. They try to set the axis upright. Like a spinning top, the Earth gives way sideways, and its axis draws a circle in the sky in about 26,000 years. This is why Polaris has not always been the North Star and will not remain so.\n\nThe key quantity is angular momentum. It grows with the speed of the spin and with the mass, above all with mass far out at the rim. It also has a direction, along the axle. A twisting force, or torque, changes it a little every second. If the wheel is at rest, the change simply makes it tip. If it already has a large angular momentum, the small change mainly swings its direction around. The torque of gravity points sideways, at right angles to the axle, and so the axle moves sideways too.\n\nYou can feel this on a swivel chair. Hold a spinning bicycle wheel by both ends of its axle and tilt it. You and the chair begin to turn, because the total angular momentum has to stay the same. The space station does this on a much larger scale. Its gyroscopes are not maintenance-free, though. One of the first four failed after about 1.3 years.\n\nNot every gyroscope has a wheel. In phones a tiny part vibrates, and when the phone turns, the vibration is pushed slightly aside. Flies have used the same trick for far longer. Behind their wings sit two little clubs that beat in time with them and report every turn of the body. In 1714 William Derham found that flies without these clubs could not stay in the air."
+    },
+    "vi": {
+      "kids": "Bạn đã bao giờ chơi con quay chưa? Khi quay thật nhanh, nó đứng được trên cái mũi bé xíu. Khi chậm lại, nó lảo đảo rồi đổ.\n\nCon quay hồi chuyển là một món đồ chơi gần giống thế. Đó là một bánh xe quay bên trong cái khung. Bạn đặt nó nghiêng đi, nó vẫn không đổ. Nó chỉ từ từ đi thành vòng tròn.\n\nTrên vũ trụ cũng có những bánh xe quay thật to! Bốn chiếc như thế giúp trạm vũ trụ giữ đúng tư thế.",
+      "explorer": "Dựng cây bút chì trên đầu nhọn, nó đổ ngay. Dựng con quay đang quay tít trên mũi nhọn, nó đứng được. Khác nhau ở đâu? Ở chỗ nó đang quay!\n\nKhi một vật quay nhanh, nó không thích đổi hướng trục của mình. Nếu bạn đẩy nó, chuyện lạ xảy ra. Nó né sang bên chứ không đi theo hướng bạn đẩy. Trọng lực kéo con quay đang nghiêng xuống, nhưng con quay lại dịch sang bên. Vì thế đầu trên của nó từ từ vẽ thành vòng tròn. Ma sát làm nó quay chậm dần, các vòng tròn nhanh hơn và rộng hơn, và cuối cùng con quay đổ xuống.\n\nCon quay hồi chuyển là một bánh xe quay bên trong cái khung. Trạm vũ trụ có bốn chiếc rất lớn. Khi chúng bị làm nghiêng, cả trạm xoay đi một chút. Cách này chạy bằng điện nên tiết kiệm được nhiên liệu.\n\nĐiện thoại của bạn cũng cảm nhận được khi nó xoay. Bên trong không có bánh xe nào, mà có một bộ phận tí hon biết rung.",
+      "adult": "Việc quay không làm trọng lực biến mất. Giá đỡ vẫn chịu toàn bộ sức nặng của con quay hồi chuyển. Cái thay đổi là cách bánh xe phản ứng khi có gì đó muốn làm nó đổ.\n\nMỗi điểm trên vành bánh xe vốn đã chuyển động rất nhanh. Khi trọng lực muốn làm nghiêng trục, nó chỉ thêm vào một chút chuyển động theo hướng mới. Cộng hai chuyển động lại, bánh xe không đổ xuống mà trục của nó xoay sang bên. Vì trọng lực kéo liên tục nên trục cứ dịch sang bên mãi và vẽ thành một vòng tròn chậm rãi. Các nhà vật lý gọi đó là tiến động. Bánh xe quay càng chậm thì trục đi vòng càng nhanh, cho đến khi con quay đổ hẳn.\n\nNhà vật lý người Pháp Léon Foucault đặt tên cho dụng cụ này năm 1852. Ông dùng nó để chứng minh Trái Đất tự quay. Bánh xe giữ nguyên hướng, còn căn phòng xung quanh thì chuyển động cùng hành tinh. Vì ma sát, ông chỉ có 8 đến 10 phút để quan sát.\n\nNgày nay, Trạm Vũ trụ Quốc tế dựa vào bốn con quay hồi chuyển lớn, mỗi chiếc có một bánh xe quay 6.600 vòng mỗi phút. Các động cơ làm nghiêng những bánh xe đang quay, và đổi lại các bánh xe tác động lên trạm, làm nó xoay. Việc này chỉ cần điện, nên tiết kiệm được nhiên liệu vốn phải dùng tên lửa chở lên. Tuy vậy, khi các bánh xe đã nhận hết mức có thể, động cơ đẩy vẫn phải giúp sức.",
+      "deep_dive": "Chính Trái Đất cũng là một con quay. Nó hơi phình ra ở xích đạo, và vì trục của nó nghiêng, Mặt Trăng và Mặt Trời kéo chỗ phình ấy không đều. Chúng muốn dựng trục đứng thẳng lên. Giống như con quay, Trái Đất né sang bên, và trục của nó vẽ một vòng tròn trên bầu trời trong khoảng 26.000 năm. Vì thế sao Bắc Cực ngày nay không phải lúc nào cũng nằm ở hướng bắc, và sau này cũng sẽ không ở đó mãi.\n\nĐại lượng then chốt là mô men động lượng. Nó tăng theo tốc độ quay và theo khối lượng, nhất là khối lượng nằm xa ngoài vành. Nó còn có hướng, dọc theo trục. Một lực làm xoay, gọi là mô men lực, thay đổi nó từng chút một sau mỗi giây. Nếu bánh xe đứng yên, sự thay đổi ấy chỉ đơn giản làm nó đổ. Nếu bánh xe đã có mô men động lượng lớn, thay đổi nhỏ đó chủ yếu làm hướng của nó xoay đi. Mô men của trọng lực chỉ sang bên, vuông góc với trục, nên trục cũng dịch sang bên.\n\nBạn có thể cảm nhận điều này trên chiếc ghế xoay. Hãy cầm hai đầu trục của một bánh xe đạp đang quay rồi nghiêng nó đi. Bạn và cái ghế bắt đầu xoay, vì tổng mô men động lượng phải giữ nguyên. Trạm vũ trụ làm đúng như thế ở quy mô lớn hơn nhiều. Tuy nhiên, các con quay của trạm cũng có lúc hỏng. Một trong bốn chiếc đầu tiên đã hỏng sau khoảng 1,3 năm.\n\nKhông phải con quay hồi chuyển nào cũng có bánh xe. Trong điện thoại, một bộ phận tí hon rung liên tục, và khi điện thoại xoay, nhịp rung ấy bị đẩy lệch đi một chút. Loài ruồi đã dùng mẹo này từ rất lâu trước đó. Phía sau cánh của chúng có hai cái chùy nhỏ đập cùng nhịp với cánh và báo lại mọi cú xoay của cơ thể. Năm 1714, William Derham phát hiện rằng ruồi mất hai cái chùy này thì không thể bay được nữa."
+    }
+  },
+  "didYouKnow": {
+    "en": "Flies carry tiny gyroscopes! Behind their wings, two little clubs swing up and down and tell the fly whenever its body turns.",
+    "vi": "Ruồi mang theo con quay hồi chuyển tí hon! Phía sau cánh, hai cái chùy nhỏ đập lên đập xuống và báo cho ruồi biết mỗi khi thân nó xoay."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gyroscope",
+        "vi": "con quay hồi chuyển"
+      },
+      "meaning": {
+        "en": "a spinning wheel in a frame that keeps its direction",
+        "vi": "bánh xe quay trong khung, luôn giữ hướng của mình"
+      }
+    },
+    {
+      "term": {
+        "en": "axle",
+        "vi": "trục"
+      },
+      "meaning": {
+        "en": "the rod a wheel turns on",
+        "vi": "thanh tròn để bánh xe quay quanh"
+      }
+    },
+    {
+      "term": {
+        "en": "precession",
+        "vi": "tiến động"
+      },
+      "meaning": {
+        "en": "the slow circling of a spinning thing's axle",
+        "vi": "chuyển động vòng tròn chậm của trục một vật đang quay"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to a top when its spin gets slower and slower?",
+        "vi": "Chuyện gì xảy ra khi con quay quay chậm dần?"
+      },
+      "choices": [
+        {
+          "en": "It rises into the air",
+          "vi": "Nó bay lên không trung"
+        },
+        {
+          "en": "It wobbles and falls over",
+          "vi": "Nó lảo đảo rồi đổ xuống"
+        },
+        {
+          "en": "It stands even more firmly",
+          "vi": "Nó đứng càng vững hơn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Only a fast spin keeps the top up. As friction slows it, it circles more widely and finally falls.",
+        "vi": "Chỉ khi quay nhanh, con quay mới đứng được. Khi ma sát làm nó chậm lại, nó đảo rộng dần rồi đổ."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does the space station use spinning wheels to turn?",
+        "vi": "Vì sao trạm vũ trụ dùng bánh xe quay để xoay mình?"
+      },
+      "choices": [
+        {
+          "en": "They keep the station warm",
+          "vi": "Chúng giữ ấm cho trạm"
+        },
+        {
+          "en": "They make the air fresh",
+          "vi": "Chúng làm không khí trong lành"
+        },
+        {
+          "en": "They save fuel",
+          "vi": "Chúng tiết kiệm nhiên liệu"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The wheels run on electricity. Fuel for thrusters has to be brought up by rocket.",
+        "vi": "Các bánh xe chạy bằng điện. Còn nhiên liệu cho động cơ đẩy thì phải dùng tên lửa chở lên."
+      }
+    }
+  ],
+  "related": [
+    "how-bicycles-balance",
+    "what-is-inertia",
+    "living-on-the-space-station",
+    "how-gears-work"
+  ],
+  "sources": [
+    {
+      "title": "Bicycle Wheel Gyro (Exploratorium)",
+      "url": "https://www.exploratorium.edu/snacks/bicycle-wheel-gyro"
+    },
+    {
+      "title": "Space Station Control Moment Gyroscope Lessons Learned (NASA)",
+      "url": "https://ntrs.nasa.gov/citations/20100021932"
+    },
+    {
+      "title": "Gyroscope (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gyroscope"
+    },
+    {
+      "title": "Axial precession (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Axial_precession"
+    },
+    {
+      "title": "Halteres (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Halteres"
+    }
+  ]
+}

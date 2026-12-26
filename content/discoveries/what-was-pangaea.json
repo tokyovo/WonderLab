@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "The same kind of dinosaur tracks were found in Brazil and in Africa. How did dinosaurs get across?",
-      "vi": "Người ta tìm thấy dấu chân khủng long giống nhau ở Brazil và châu Phi. Khủng long đã sang đó bằng cách nào?"
+      "en": "Our continents lie far apart today. What may happen to them one day?",
+      "vi": "Ngày nay các lục địa nằm cách xa nhau. Một ngày nào đó, chúng có thể ra sao?"
     },
     "choices": [
       {
-        "en": "The lands were joined",
-        "vi": "Hai vùng đất từng liền nhau"
+        "en": "They may all come together again",
+        "vi": "Có thể lại nhập vào làm một"
       },
       {
-        "en": "They swam the whole ocean",
-        "vi": "Chúng bơi qua cả đại dương"
+        "en": "They may all sink into the sea",
+        "vi": "Có thể chìm hết xuống biển"
       },
       {
-        "en": "They sailed on icebergs",
-        "vi": "Chúng cưỡi núi băng trôi"
+        "en": "They will stay just where they are",
+        "vi": "Mãi mãi nằm yên một chỗ"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "There was no ocean in between yet. South America and Africa were still one land.",
-      "vi": "Khi ấy ở giữa chưa có đại dương. Nam Mỹ và châu Phi vẫn là một vùng đất."
+      "en": "They are still moving, very, very slowly. So one day there may be one huge land again, like Pangaea.",
+      "vi": "Chúng vẫn đang trôi, thật chậm, thật chậm. Vì thế một ngày nào đó có thể lại có một vùng đất khổng lồ như Pangaea."
     }
   },
   "body": {
@@ -70,14 +70,14 @@
     },
     "vi": {
       "kids": "Bạn hãy nhìn bản đồ. Nam Mỹ và châu Phi trông như hai mảnh ghép khớp vào nhau. Ngày xửa ngày xưa, chúng đúng là như thế!\n\nKhi những con khủng long đầu tiên xuất hiện, gần như toàn bộ đất liền trên Trái Đất là một mảng khổng lồ. Ta gọi nó là Pangaea. Bao quanh là một đại dương mênh mông.\n\nRồi đất nứt ra. Các mảnh tách xa nhau, thật chậm, thật chậm, và nước tràn vào khoảng trống. Nhờ vậy mà có các lục địa ngày nay.\n\nBây giờ chúng vẫn đang trôi. Biết đâu một ngày nào đó chúng lại gặp nhau!",
-      "explorer": "Tên Pangaea gốc tiếng Hy Lạp, có nghĩa gần như \"toàn bộ đất\". Siêu lục địa này tồn tại từ khoảng 335 đến 175 triệu năm trước. Nó trải từ gần cực này đến gần cực kia.\n\nLàm sao ta biết? Các bờ biển khớp nhau, nhưng còn có bằng chứng mạnh hơn. Một con vật ăn cỏ thân hình chắc nịch tên là Lystrosaurus không thể nào vượt đại dương. Thế mà xương của nó nằm ở Nam Phi, Ấn Độ và cả Nam Cực. Có những dãy núi cổ dừng lại ở bờ biển này rồi lại nối tiếp ở bờ bên kia.\n\nPangaea vỡ ra theo từng giai đoạn. Nam Mỹ và châu Phi còn dính nhau rất lâu. Ở Brazil và Cameroon, các nhà nghiên cứu so sánh hơn 260 dấu chân khủng long. Chúng có tuổi 120 triệu năm và rất giống nhau. Ngày nay, giữa hai nơi ấy là hơn 6.000 ki-lô-mét.",
-      "adult": "Không phải chỗ nào trên Pangaea cũng dễ sống. Phần lớn vùng bên trong cách biển hàng nghìn ki-lô-mét. Mây mưa hiếm khi vào được tới đó, nên có những sa mạc mênh mông, khi thì nóng dữ dội, khi thì lạnh cắt da. Dọc một số bờ biển lại có những mùa mưa rất lớn. Bao quanh tất cả là một đại dương khổng lồ duy nhất, tên là Panthalassa.\n\nVề nguyên tắc, một con vật có thể đi bộ từ nơi nay là Nam Cực tới nơi nay là nước Nga. Lystrosaurus đúng là đã lan rộng đến thế. Nó sống sót qua cuộc đại tuyệt chủng tồi tệ nhất mà ta biết, 252 triệu năm trước, và sau đó xương của nó nhiều hơn xương của mọi động vật có xương sống trên cạn khác.\n\nRồi đất bắt đầu rách ra. Dọc đường nứt giữa Bắc Mỹ và châu Phi, lượng đá nóng chảy khổng lồ trào lên. Nhiều nhà nghiên cứu từng nghĩ chính đợt phun trào này đã tách Pangaea. Một nghiên cứu từ Texas, công bố năm 2026, đặt dấu hỏi cho ý ấy. Có vẻ Đại Tây Dương mở ra cùng với một đợt mắc-ma thứ hai, muộn hơn khoảng 15 triệu năm.\n\nTrước tiên phía bắc tách khỏi phía nam, về sau các mảnh lại chia nhỏ tiếp. Ấn Độ lên đường trong một chuyến đi dài và cuối cùng đâm vào châu Á, đẩy dãy Himalaya nhô lên.",
-      "deep_dive": "Pangaea không phải siêu lục địa đầu tiên. Khoảng một tỷ năm trước, phần lớn đất liền dồn lại thành siêu lục địa Rodinia, và trước nữa còn có một siêu lục địa khác tên là Columbia. Có nhà nghiên cứu nhìn thấy một nhịp điệu ở đây: cứ chừng 600 triệu năm lại có một siêu lục địa mới. Càng lùi về xa, bản đồ càng kém chắc chắn, vì đáy biển và đá cổ còn lại quá ít.\n\nNgay cả Pangaea, lúc đầu cũng chưa thật trọn vẹn. Khi phần còn lại đang ghép vào nhau, những mảnh đất nay thuộc Trung Quốc và Đông Nam Á lục địa, trong đó có Việt Nam, vẫn là các vùng đất riêng trong biển ấm phía đông. Mãi khoảng 250 triệu năm trước chúng mới ghép vào.\n\nĐá lưu giữ dấu vết của những chuyến đi ấy. Khi dung nham nguội, các hạt từ tính nhỏ xíu trong đó xếp theo từ trường Trái Đất. Từ độ nghiêng của chúng, các nhà nghiên cứu tính được lúc đó khối đá cách xích đạo bao xa. Còn nó ở phía đông hay phía tây thì cách này không cho biết, nên phải nhờ tới hóa thạch, các dải núi và đường bờ biển.\n\nVậy tiếp theo sẽ ra sao? Máy tính có thể cho các mảng chạy tới tương lai, nhưng kết quả không giống nhau. Một nhóm ở Đại học Curtin, Úc, cho rằng Thái Bình Dương sẽ khép lại sau 200 đến 300 triệu năm nữa, và châu Mỹ gặp châu Á. Họ gọi vùng đất ấy là Amasia. Người khác nghĩ Đại Tây Dương sẽ co lại, đưa châu Mỹ trở về với châu Phi và châu Âu. Một nhóm do Đại học Bristol dẫn đầu đã tính khí hậu của thế giới đó. Nhiều nơi nóng hơn 40 °C, ở giữa là sa mạc, và phần lớn thú không sống nổi. Đây không phải dự báo kiểu thời tiết ngày mai. Chúng chỉ cho thấy điều có thể xảy ra nếu các mảng tiếp tục di chuyển theo những cách nhất định."
+      "explorer": "Tên Pangaea gốc tiếng Hy Lạp, có nghĩa gần như \"toàn bộ đất\". Siêu lục địa này tồn tại từ khoảng 335 đến 175 triệu năm trước. Nó trải từ gần cực này đến gần cực kia.\n\nLàm sao ta biết? Các bờ biển khớp nhau, nhưng còn có bằng chứng mạnh hơn. Một con vật ăn cỏ thân hình chắc nịch tên là Lystrosaurus không thể nào vượt đại dương. Thế mà xương của nó nằm ở Nam Phi, Ấn Độ và cả Nam Cực. Có những dãy núi cổ dừng lại ở bờ biển này rồi lại nối tiếp ở bờ bên kia.\n\nPangaea vỡ ra theo từng giai đoạn. Nam Mỹ và châu Phi còn dính nhau rất lâu. Ở Brazil và Cameroon, các nhà nghiên cứu so sánh hơn 260 dấu chân khủng long. Chúng có tuổi 120 triệu năm và rất giống nhau. Ngày nay, giữa hai nơi ấy là hơn 6.000 kilômét.",
+      "adult": "Không phải chỗ nào trên Pangaea cũng dễ sống. Phần lớn vùng bên trong cách biển hàng nghìn kilômét. Mây mưa hiếm khi vào được tới đó, nên có những sa mạc mênh mông, khi thì nóng dữ dội, khi thì lạnh cắt da. Dọc một số bờ biển lại có những mùa mưa rất lớn. Bao quanh tất cả là một đại dương khổng lồ duy nhất, tên là Panthalassa.\n\nVề nguyên tắc, một con vật có thể đi bộ từ nơi nay là Nam Cực tới nơi nay là nước Nga. Lystrosaurus đúng là đã lan rộng đến thế. Nó sống sót qua cuộc đại tuyệt chủng tồi tệ nhất mà ta biết, 252 triệu năm trước, và sau đó xương của nó nhiều hơn xương của mọi động vật có xương sống trên cạn khác.\n\nRồi đất bắt đầu rách ra. Dọc đường nứt giữa Bắc Mỹ và châu Phi, lượng đá nóng chảy khổng lồ trào lên. Nhiều nhà nghiên cứu từng nghĩ chính đợt phun trào này đã tách Pangaea. Một nghiên cứu từ Texas, công bố năm 2026, đặt dấu hỏi cho ý ấy. Có vẻ Đại Tây Dương mở ra cùng với một đợt mắc-ma thứ hai, muộn hơn khoảng 15 triệu năm.\n\nTrước tiên phía bắc tách khỏi phía nam, về sau các mảnh lại chia nhỏ tiếp. Ấn Độ lên đường trong một chuyến đi dài và cuối cùng đâm vào châu Á, đẩy dãy Himalaya nhô lên.",
+      "deep_dive": "Pangaea không phải siêu lục địa đầu tiên. Khoảng một tỉ năm trước, phần lớn đất liền dồn lại thành siêu lục địa Rodinia, và trước nữa còn có một siêu lục địa khác tên là Columbia. Có nhà nghiên cứu nhìn thấy một nhịp điệu ở đây: cứ chừng 600 triệu năm lại có một siêu lục địa mới. Càng lùi về xa, bản đồ càng kém chắc chắn, vì đáy biển và đá cổ còn lại quá ít.\n\nNgay cả Pangaea, lúc đầu cũng chưa thật trọn vẹn. Khi phần còn lại đang ghép vào nhau, những mảnh đất nay thuộc Trung Quốc và Đông Nam Á lục địa, trong đó có Việt Nam, vẫn là các vùng đất riêng trong biển ấm phía đông. Mãi khoảng 250 triệu năm trước chúng mới ghép vào.\n\nĐá lưu giữ dấu vết của những chuyến đi ấy. Khi dung nham nguội, các hạt từ tính nhỏ xíu trong đó xếp theo từ trường Trái Đất. Từ độ nghiêng của chúng, các nhà nghiên cứu tính được lúc đó khối đá cách xích đạo bao xa. Còn nó ở phía đông hay phía tây thì cách này không cho biết, nên phải nhờ tới hóa thạch, các dải núi và đường bờ biển.\n\nVậy tiếp theo sẽ ra sao? Máy tính có thể cho các mảng chạy tới tương lai, nhưng kết quả không giống nhau. Một nhóm ở Đại học Curtin, Úc, cho rằng Thái Bình Dương sẽ khép lại sau 200 đến 300 triệu năm nữa, và châu Mỹ gặp châu Á. Họ gọi vùng đất ấy là Amasia. Người khác nghĩ Đại Tây Dương sẽ co lại, đưa châu Mỹ trở về với châu Phi và châu Âu. Một nhóm do Đại học Bristol dẫn đầu đã tính khí hậu của thế giới đó. Nhiều nơi nóng hơn 40 °C, ở giữa là sa mạc, và phần lớn thú không sống nổi. Đây không phải dự báo kiểu thời tiết ngày mai. Chúng chỉ cho thấy điều có thể xảy ra nếu các mảng tiếp tục di chuyển theo những cách nhất định."
     }
   },
   "didYouKnow": {
     "en": "Matching dinosaur footprints lie in Brazil and in Cameroon. Today there are more than 6,000 kilometers between them!",
-    "vi": "Những dấu chân khủng long giống nhau nằm ở Brazil và Cameroon. Ngày nay hai nơi cách nhau hơn 6.000 ki-lô-mét!"
+    "vi": "Những dấu chân khủng long giống nhau nằm ở Brazil và Cameroon. Ngày nay hai nơi cách nhau hơn 6.000 kilômét!"
   },
   "words": [
     {

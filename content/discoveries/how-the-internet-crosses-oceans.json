@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "How do most videos and messages get from one continent to another?",
-      "vi": "Phần lớn phim và tin nhắn đi từ châu lục này sang châu lục khác bằng cách nào?"
+      "en": "Videos cross the ocean through a cable on the sea floor. How thick is it out in the deep?",
+      "vi": "Phim vượt đại dương qua sợi cáp dưới đáy biển. Ở chỗ biển sâu, cáp to cỡ nào?"
     },
     "choices": [
       {
-        "en": "Through satellites high in space",
-        "vi": "Qua vệ tinh ở trên vũ trụ"
+        "en": "Like an old tree trunk",
+        "vi": "Như thân một cây cổ thụ"
       },
       {
-        "en": "Through big antennas on ships",
-        "vi": "Qua ăng-ten lớn trên tàu"
+        "en": "Like a garden hose",
+        "vi": "Như ống nước tưới vườn"
       },
       {
-        "en": "Through cables on the sea floor",
-        "vi": "Qua cáp nằm dưới đáy biển"
+        "en": "Like a train tunnel",
+        "vi": "Như đường hầm tàu hỏa"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "Cables carry almost everything. Satellites help in places that no cable reaches.",
-      "vi": "Cáp chở gần như tất cả. Vệ tinh giúp những nơi mà cáp chưa tới."
+      "en": "The glass threads inside are even thinner, about like a hair.",
+      "vi": "Những sợi thủy tinh bên trong còn mảnh hơn nữa, chỉ cỡ sợi tóc."
     }
   },
   "body": {
@@ -116,27 +116,27 @@
   "quiz": [
     {
       "question": {
-        "en": "How thick is a cable in the deep sea?",
-        "vi": "Cáp dưới biển sâu to cỡ nào?"
+        "en": "What carries your video through the cable?",
+        "vi": "Thứ gì mang đoạn phim của bạn chạy qua sợi cáp?"
       },
       "choices": [
         {
-          "en": "Like a garden hose",
-          "vi": "Như ống nước tưới vườn"
+          "en": "Flashes of light",
+          "vi": "Ánh sáng nhấp nháy"
         },
         {
-          "en": "Like a train tunnel",
-          "vi": "Như đường hầm tàu hỏa"
+          "en": "Bubbles of air",
+          "vi": "Bong bóng không khí"
         },
         {
-          "en": "Like an old tree trunk",
-          "vi": "Như thân một cây cổ thụ"
+          "en": "Very fast fish",
+          "vi": "Đàn cá bơi thật nhanh"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "The glass threads inside are even thinner, about like a hair.",
-        "vi": "Những sợi thủy tinh bên trong còn mảnh hơn nữa, chỉ cỡ sợi tóc."
+        "en": "They flash through glass threads as thin as a hair.",
+        "vi": "Ánh sáng chạy qua những sợi thủy tinh mảnh như sợi tóc."
       }
     },
     {

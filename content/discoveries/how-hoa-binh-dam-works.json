@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "Where are the eight giant machines of the Hòa Bình power station?",
-      "vi": "Tám cỗ máy khổng lồ của thủy điện Hòa Bình nằm ở đâu?"
+      "en": "The Hòa Bình dam is as tall as a building with about 40 floors. What is it mostly made of?",
+      "vi": "Đập Hòa Bình cao bằng tòa nhà khoảng 40 tầng. Nó được đắp chủ yếu bằng gì?"
     },
     "choices": [
       {
-        "en": "On boats on the lake",
-        "vi": "Trên thuyền giữa hồ"
+        "en": "Concrete and steel",
+        "vi": "Bê tông và thép"
       },
       {
-        "en": "Deep inside a hill",
-        "vi": "Sâu trong lòng núi"
+        "en": "Bricks and mortar",
+        "vi": "Gạch và vữa"
       },
       {
-        "en": "On top of the dam",
-        "vi": "Trên đỉnh con đập"
+        "en": "Rocks and clay",
+        "vi": "Đá và đất sét"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "why": {
-      "en": "Workers dug tunnels and huge rooms in the rock beside the dam. Visitors walk through a tunnel to see the machines.",
-      "vi": "Công nhân đã đào hầm và những gian phòng khổng lồ trong khối đá cạnh đập. Khách tham quan đi qua một đường hầm để xem máy."
+      "en": "Rocks make the big body of the dam. The clay in the middle keeps the water from leaking through.",
+      "vi": "Đá làm nên thân đập to lớn. Đất sét ở giữa giữ cho nước không thấm qua."
     }
   },
   "body": {
@@ -77,7 +77,7 @@
       "kids": "Đập Hòa Bình chắn ngang sông Đà ở miền Bắc nước ta. Đập cao bằng một tòa nhà khoảng 40 tầng!\n\nCon đập là một đống đá khổng lồ. Ở giữa có đất sét để giữ nước lại.\n\nNước từ hồ làm quay tám cỗ máy khổng lồ tạo ra điện. Nhưng đứng bên ngoài thì không nhìn thấy máy đâu. Chúng trốn trong lòng núi! Khách tham quan phải đi qua một đường hầm mới tới nơi.\n\nKhi có lũ lớn, đập còn giữ bớt nước lại cho vùng phía dưới.",
       "explorer": "Đập Hòa Bình chắn ngang sông Đà, cách Hà Nội khoảng 75 kilômét về phía tây. Đập cao 128 mét. Phần lớn thân đập là đá đổ, ở giữa có lõi đất sét để nước không thấm qua.\n\nLòng sông ở đây là một bài toán khó. Dưới nước là lớp cuội sỏi dày hàng chục mét, mà nước thì dễ dàng len qua sỏi. Vì vậy, người ta phải làm thêm một bức tường chống thấm ngay bên dưới đập.\n\nCòn nhà máy thì được giấu kín. Tám tổ máy phát điện lớn đặt trong một gian hầm đào trong lòng núi, và mọi người đi vào bằng đường hầm.\n\nCông trình khởi công năm 1979 với sự giúp đỡ của Liên Xô. Những tổ máy đầu tiên chạy năm 1988, tổ máy cuối cùng chạy năm 1994. Công việc rất vất vả và nguy hiểm: 168 người đã mất trong thời gian xây dựng.\n\nĐập còn bảo vệ vùng hạ lưu, vì hồ nước có thể giữ lại một phần nước lũ.",
       "adult": "Suốt gần hai thập niên, từ 1994 đến 2012, Hòa Bình là nhà máy thủy điện lớn nhất Đông Nam Á. Thế nhưng phần quan trọng nhất của nó lại không nhìn thấy được từ bên ngoài. Tám tổ máy, mỗi tổ 240 megawatt, đặt trong một gian hầm khoét vào ngọn núi bên bờ sông Đà. Việc xây ngầm giúp nhà máy đi vào hoạt động từng bước: những tổ máy đầu tiên chạy từ tháng 12 năm 1988, trong khi công trường còn tiếp tục đến năm 1994.\n\nĐập cao 128 mét, đắp bằng đá với lõi đất sét. Đập nằm trên lòng sông toàn cuội sỏi dày hàng chục mét, nên các kỹ sư còn phải làm một lớp chống thấm bên dưới.\n\nPhát điện chỉ là một trong nhiều nhiệm vụ. Tháng 8 năm 1971, một trận lũ khủng khiếp ập xuống đồng bằng sông Hồng, và cắt những cơn lũ như thế là một mục tiêu chính của con đập. Năm 1996, khi có lúc tới 22.650 mét khối nước mỗi giây đổ về hồ, đập chỉ xả xuống khoảng 13.000 mét khối mỗi giây.\n\nCái giá phải trả rất lớn. 168 người đã hy sinh trong lúc xây dựng. Theo một ước tính được dùng rộng rãi, khoảng 58.000 người phải rời nhà cửa, phần lớn là người Mường và các dân tộc thiểu số khác.\n\nTháng 12 năm 2025, thêm hai tổ máy được khánh thành, nâng tổng công suất lên 2.400 megawatt.",
-      "deep_dive": "Hòa Bình là đập đá đổ cao 128 mét, có lõi bằng đất sét. Đá tạo nên khối thân đồ sộ, còn đất sét giữ nước. Bài toán khó hơn nằm ở bên dưới. Lòng sông Đà tại đây là một khối cuội sỏi dày hàng chục mét, nên người ta phải phụt vật liệu vào đó để tạo thành một màn chống thấm.\n\nNhà máy được đào vào ngọn núi bên cạnh đập, gồm tám tổ máy 240 megawatt, tổng cộng 1.920 megawatt. Những năm đầu, nhà máy làm ra khoảng 35 đến 40% lượng điện của cả nước. Hai tổ máy mới, khánh thành tháng 12 năm 2025, bổ sung 480 megawatt. Chúng không làm tăng nhiều sản lượng: khoảng 488 triệu kilôwatt giờ mỗi năm, so với chừng 10 tỷ của các tổ máy cũ. Giá trị chính là có thêm công suất vào giờ cao điểm, và tận dụng phần nước lũ lẽ ra phải xả bỏ.\n\nHồ chứa được khoảng 9,45 tỷ mét khối nước. Một mô hình máy tính cho thấy hồ có thể hạ đỉnh của một trận lũ như năm 1971 khoảng 1,5 mét tại Hà Nội. Vào mùa khô, đoạn sông phía dưới nay có nhiều nước hơn trước, thuận lợi cho đồng ruộng và tàu thuyền.\n\nCon đập cũng làm dòng sông thay đổi theo những cách khác. Một nghiên cứu dựa trên số liệu 50 năm cho thấy lượng phù sa trôi qua Sơn Tây, gần Hà Nội, giảm trung bình 61%, từ 119 xuống 46 triệu tấn mỗi năm. Dọc bờ biển của đồng bằng, phù sa mới lắng lại ít hơn.\n\nNhiều người đã phải gánh chịu cái giá của công trình. Trong thời gian xây dựng, 168 công nhân và chuyên gia đã mất. Số người phải di dời được ghi lại khác nhau: một bài báo khoa học nêu khoảng 58.000 người, một nguồn khác nêu gần 90.000. Các nhà nghiên cứu cho biết nhiều người trong số họ trở nên nghèo hơn, vì thời đó hầu như chưa có chính sách giúp họ gây dựng lại cuộc sống."
+      "deep_dive": "Hòa Bình là đập đá đổ cao 128 mét, có lõi bằng đất sét. Đá tạo nên khối thân đồ sộ, còn đất sét giữ nước. Bài toán khó hơn nằm ở bên dưới. Lòng sông Đà tại đây là một khối cuội sỏi dày hàng chục mét, nên người ta phải phụt vật liệu vào đó để tạo thành một màn chống thấm.\n\nNhà máy được đào vào ngọn núi bên cạnh đập, gồm tám tổ máy 240 megawatt, tổng cộng 1.920 megawatt. Những năm đầu, nhà máy làm ra khoảng 35 đến 40% lượng điện của cả nước. Hai tổ máy mới, khánh thành tháng 12 năm 2025, bổ sung 480 megawatt. Chúng không làm tăng nhiều sản lượng: khoảng 488 triệu kilôwatt giờ mỗi năm, so với chừng 10 tỉ của các tổ máy cũ. Giá trị chính là có thêm công suất vào giờ cao điểm, và tận dụng phần nước lũ lẽ ra phải xả bỏ.\n\nHồ chứa được khoảng 9,45 tỉ mét khối nước. Một mô hình máy tính cho thấy hồ có thể hạ đỉnh của một trận lũ như năm 1971 khoảng 1,5 mét tại Hà Nội. Vào mùa khô, đoạn sông phía dưới nay có nhiều nước hơn trước, thuận lợi cho đồng ruộng và tàu thuyền.\n\nCon đập cũng làm dòng sông thay đổi theo những cách khác. Một nghiên cứu dựa trên số liệu 50 năm cho thấy lượng phù sa trôi qua Sơn Tây, gần Hà Nội, giảm trung bình 61%, từ 119 xuống 46 triệu tấn mỗi năm. Dọc bờ biển của đồng bằng, phù sa mới lắng lại ít hơn.\n\nNhiều người đã phải gánh chịu cái giá của công trình. Trong thời gian xây dựng, 168 công nhân và chuyên gia đã mất. Số người phải di dời được ghi lại khác nhau: một bài báo khoa học nêu khoảng 58.000 người, một nguồn khác nêu gần 90.000. Các nhà nghiên cứu cho biết nhiều người trong số họ trở nên nghèo hơn, vì thời đó hầu như chưa có chính sách giúp họ gây dựng lại cuộc sống."
     }
   },
   "didYouKnow": {
@@ -144,27 +144,27 @@
     },
     {
       "question": {
-        "en": "What is the Hòa Bình dam mostly made of?",
-        "vi": "Đập Hòa Bình được đắp chủ yếu bằng gì?"
+        "en": "Where are the eight giant machines of the Hòa Bình power station?",
+        "vi": "Tám cỗ máy khổng lồ của thủy điện Hòa Bình nằm ở đâu?"
       },
       "choices": [
         {
-          "en": "Bamboo and rope",
-          "vi": "Tre và dây thừng"
+          "en": "On boats on the lake",
+          "vi": "Trên thuyền giữa hồ"
         },
         {
-          "en": "Shiny steel",
-          "vi": "Thép sáng bóng"
+          "en": "Deep inside a hill",
+          "vi": "Sâu trong lòng núi"
         },
         {
-          "en": "Rocks and clay",
-          "vi": "Đá và đất sét"
+          "en": "On top of the dam",
+          "vi": "Trên đỉnh con đập"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Rocks make the big body of the dam. The clay in the middle keeps the water from leaking through.",
-        "vi": "Đá làm nên thân đập to lớn. Đất sét ở giữa giữ cho nước không thấm qua."
+        "en": "Workers dug tunnels and huge rooms in the rock beside the dam. Visitors walk through a tunnel to see the machines.",
+        "vi": "Công nhân đã đào hầm và những gian phòng khổng lồ trong khối đá cạnh đập. Khách tham quan đi qua một đường hầm để xem máy."
       }
     }
   ],

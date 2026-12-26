@@ -39,27 +39,27 @@
   },
   "guess": {
     "question": {
-      "en": "A metal plate feels cold. A foam plate feels warm. You put an ice cube on each. Which cube melts first?",
-      "vi": "Đĩa kim loại sờ thấy lạnh, đĩa xốp sờ thấy ấm. Bạn đặt lên mỗi đĩa một viên đá. Viên nào tan trước?"
+      "en": "Mint feels cool in your mouth, even when it is not cold at all. How does it do that?",
+      "vi": "Bạc hà ngậm vào thấy mát, dù nó chẳng hề lạnh. Nó làm thế nào vậy?"
     },
     "choices": [
       {
-        "en": "The one on the warm foam",
-        "vi": "Viên trên chiếc đĩa xốp âm ấm"
+        "en": "It pulls out heat, as metal does",
+        "vi": "Nó hút nhiệt rất nhanh, như kim loại"
       },
       {
-        "en": "Both at the same time",
-        "vi": "Cả hai cùng lúc"
+        "en": "It switches on your cold sensors",
+        "vi": "Nó làm bật cảm biến lạnh của bạn"
       },
       {
-        "en": "The one on the cold metal",
-        "vi": "Viên trên đĩa kim loại lạnh"
+        "en": "It turns into ice on your tongue",
+        "vi": "Nó hóa thành băng trên lưỡi"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "Both plates are really just as warm as the room. Metal moves heat much faster, so it quickly passes heat to the ice.",
-      "vi": "Thật ra cả hai đĩa đều ấm bằng căn phòng. Kim loại truyền nhiệt nhanh hơn nhiều, nên viên đá nhận được nhiệt rất nhanh."
+      "en": "Something in mint, called menthol, sets off the same sensors that notice cold. So your body feels cold that is not there.",
+      "vi": "Trong bạc hà có menthol, chất làm bật đúng những cảm biến nhận ra cái lạnh. Thế là cơ thể thấy lạnh dù chẳng có gì lạnh."
     }
   },
   "body": {
@@ -140,27 +140,27 @@
     },
     {
       "question": {
-        "en": "Why does mint feel cool?",
-        "vi": "Vì sao bạc hà có vị mát?"
+        "en": "A chair with metal legs and a wooden seat stood in a room all day. What does a thermometer show?",
+        "vi": "Chiếc ghế chân kim loại, mặt gỗ ở trong phòng cả ngày. Lấy nhiệt kế đo thì thấy gì?"
       },
       "choices": [
         {
-          "en": "It is kept in the fridge",
-          "vi": "Vì nó được cất trong tủ lạnh"
+          "en": "The metal is much colder",
+          "vi": "Kim loại lạnh hơn nhiều"
         },
         {
-          "en": "It switches on your cold sensors",
-          "vi": "Vì nó làm bật cảm biến lạnh của bạn"
+          "en": "The wood is much colder",
+          "vi": "Gỗ lạnh hơn nhiều"
         },
         {
-          "en": "It turns into ice on your tongue",
-          "vi": "Vì nó hóa thành băng trên lưỡi"
+          "en": "Both are equally warm",
+          "vi": "Cả hai ấm như nhau"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "why": {
-        "en": "Menthol in mint sets off the sensors that notice cold.",
-        "vi": "Menthol trong bạc hà kích hoạt những cảm biến nhận ra cái lạnh."
+        "en": "Things in the same room end up equally warm. Only your hand thinks the metal is colder.",
+        "vi": "Để lâu trong cùng một phòng, mọi thứ ấm như nhau. Chỉ có tay bạn tưởng kim loại lạnh hơn."
       }
     }
   ],

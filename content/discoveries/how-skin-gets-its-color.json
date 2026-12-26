@@ -1,0 +1,208 @@
+{
+  "slug": "how-skin-gets-its-color",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "🎨",
+  "title": {
+    "en": "How skin gets its color",
+    "vi": "Màu da từ đâu mà có?"
+  },
+  "hook": {
+    "en": "Dark, light and everything between: your skin mixes its own paint.",
+    "vi": "Sẫm, sáng hay ở khoảng giữa: da bạn tự pha màu cho chính mình."
+  },
+  "search": {
+    "en": [
+      "melanin",
+      "pigment",
+      "brown",
+      "cells",
+      "family",
+      "genes",
+      "vitiligo"
+    ],
+    "vi": [
+      "melanin",
+      "sắc tố",
+      "nâu",
+      "tế bào",
+      "gia đình",
+      "gen",
+      "bạch biến"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of six children side by side with six different skin tones. One has freckles, one has light patches on dark skin, one wears a headscarf.",
+      "vi": "Hình vẽ sáu bạn nhỏ đứng cạnh nhau với sáu màu da khác nhau. Một bạn có tàn nhang, một bạn có những mảng sáng trên làn da sẫm, một bạn quàng khăn trùm đầu."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "One friend has dark skin, one has light skin. Who has more color-making cells?",
+      "vi": "Một bạn da sẫm, một bạn da sáng. Ai có nhiều tế bào làm màu hơn?"
+    },
+    "choices": [
+      {
+        "en": "Both have about the same",
+        "vi": "Hai bạn gần như nhau"
+      },
+      {
+        "en": "The dark-skinned friend, by far",
+        "vi": "Bạn da sẫm, nhiều hơn hẳn"
+      },
+      {
+        "en": "The light-skinned friend, by far",
+        "vi": "Bạn da sáng, nhiều hơn hẳn"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The number of cells is about the same. They just make different amounts of color!",
+      "vi": "Số tế bào gần bằng nhau. Chỉ là chúng làm ra lượng màu khác nhau!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at your hand. What color is it? Dark brown, golden, pink, or something else? Every one of these colors is a real skin color.\n\nTiny cells in your skin make the color. They make little packets of brown, like paint boxes, and hand them to the cells around them. Many big packets make skin dark. Fewer small packets make it light.\n\nEveryone has these painter cells, and about the same number of them. Isn't that nice?\n\nYour color comes from your parents and grandparents. And it is just right!",
+      "explorer": "The brown coloring in skin is called melanin. It is made by special cells deep in the top layer. Each one has long arms and serves about 40 neighbors. It gives them tiny packets full of melanin.\n\nWhat do the neighbors do with it? They push the packets over their center, where the building plan of the cell is kept. There the melanin works like a little parasol and holds back part of the harmful sunlight.\n\nWhy don't we all have the same color? Most scientists see the reason in sunlight. Our early ancestors lived in Africa under a strong sun, and dark skin protected them well. Some groups later moved to places with weak sunlight. There, lighter skin helped to make enough vitamin D.\n\nAnd some people have skin in two colors. With vitiligo, a few patches lose their melanin. You cannot catch it. It is simply one more way for skin to look.",
+      "adult": "Whoever looks for borders between skin colors will not find any. Walk in your mind from the equator to the far north, and the shades change little by little.\n\nThe number of color cells is not the reason. It is about the same in everyone. What differs is how much melanin the cells make, what kind it is, and how it is packed. In African skin the packets are the largest on average, in European skin the smallest, and in people from India, Mexico or China somewhere between.\n\nThe common explanation is a balancing act. Strong ultraviolet light destroys folate, a vitamin that babies need to develop before birth. So a lot of melanin was an advantage in the tropics. But a little of that light is needed so that the skin can make vitamin D. Where the sun is weak, lighter skin was useful. Arctic peoples show that food matters too: they get vitamin D from fish and other seafood and have stayed darker than their latitude suggests.\n\nSo skin color tells you something about the sunlight that somebody's ancestors lived under. It says nothing about what a person can do or what they are like.",
+      "deep_dive": "For a long time, researchers looked for the genes of skin color mostly in Europeans. That gave a lopsided picture. In 2017 a team published data from nearly 1,600 people in Ethiopia, Tanzania and Botswana. Within Africa alone they found an enormous range, from very dark skin to skin as light as that of some Asians.\n\nThey came across variants in several regions of the genome. Most were older than 300,000 years, and some were about a million years old. They existed before our species did. In many cases the older version was the lighter one. Perhaps our very distant ancestors were neither very dark nor very light. Under their fur, chimpanzees have light skin as well. As our forebears lost their hair and moved through open country, darker skin became important. Both directions of change have continued since.\n\nLight skin did not arise just once, either. In Europe and in East Asia, it developed largely by separate genetic routes. Skin color is therefore a poor guide to kinship: two groups can look alike and still be only distantly related.\n\nHow many genes take part? One systematic search in cells found 169. That explains why children of the same parents can have different shades, and why there are no steps on the scale.\n\nThe balance between folate and vitamin D is the leading explanation, and it fits well with maps of ultraviolet light. But it is a hypothesis about events that nobody could observe, and other influences are being discussed. One number, on the other hand, is well measured. Nearly 88 percent of human genetic diversity is found between individuals, whatever part of the world they come from. Only about 9 percent lies between continents."
+    },
+    "vi": {
+      "kids": "Bạn nhìn bàn tay mình xem. Nó màu gì? Nâu sẫm, vàng óng, hồng hào hay màu khác? Màu nào cũng là màu da thật cả.\n\nNhững tế bào tí hon trong da làm ra màu. Chúng gói màu nâu vào các gói nhỏ xíu, như những hộp màu vẽ, rồi đưa cho các tế bào xung quanh. Nhiều gói to thì da sẫm. Ít gói và gói nhỏ thì da sáng.\n\nAi cũng có những tế bào “họa sĩ” này, và số lượng gần như nhau. Hay chưa!\n\nMàu da của bạn đến từ bố mẹ và ông bà. Màu ấy hợp với bạn lắm!",
+      "explorer": "Chất màu nâu trong da có tên là melanin. Nó do những tế bào đặc biệt nằm ở đáy lớp da trên cùng làm ra. Mỗi tế bào có những cánh tay dài và phục vụ khoảng 40 hàng xóm. Nó đưa cho họ những gói tí hon chứa đầy melanin.\n\nHàng xóm dùng để làm gì? Họ đẩy các gói ấy lên che phần trung tâm, nơi cất bản thiết kế của tế bào. Ở đó melanin giống như chiếc ô nhỏ, chặn bớt phần nắng có hại.\n\nSao chúng ta không cùng một màu? Phần lớn các nhà khoa học cho rằng lý do nằm ở ánh nắng. Tổ tiên xa xưa của loài người sống ở châu Phi, dưới ánh nắng gay gắt, và làn da sẫm che chở họ rất tốt. Về sau, một số nhóm chuyển đến những nơi nắng yếu. Ở đó, da sáng hơn giúp tạo đủ vitamin D.\n\nCó người còn mang hai màu da. Ở người bị bạch biến, một vài mảng da mất melanin. Bạch biến không lây đâu. Đó chỉ là thêm một dáng vẻ nữa của làn da.",
+      "adult": "Ai đi tìm ranh giới giữa các màu da sẽ chẳng tìm thấy. Thử tưởng tượng bạn đi bộ từ xích đạo lên tận phương bắc: màu da thay đổi từng chút, từng chút một.\n\nSố tế bào làm màu không phải là lý do. Ở ai nó cũng gần như nhau. Khác nhau là ở chỗ tế bào làm ra bao nhiêu melanin, loại nào, và đóng gói ra sao. Tính trung bình, các gói ở da người châu Phi lớn nhất, ở da người châu Âu nhỏ nhất, còn ở người Ấn Độ, Mexico hay Trung Quốc thì nằm ở khoảng giữa.\n\nCách giải thích phổ biến là một phép cân bằng. Tia cực tím mạnh phá hủy folate, loại vitamin mà em bé cần để phát triển trong bụng mẹ. Vì vậy ở vùng nhiệt đới, có nhiều melanin là lợi thế. Nhưng da lại cần một ít tia ấy để tạo vitamin D. Ở nơi nắng yếu, da sáng hơn thì có lợi. Các dân tộc vùng Bắc Cực cho thấy thức ăn cũng quan trọng: họ lấy vitamin D từ cá và hải sản, nên da vẫn sẫm hơn mức người ta dự đoán theo vĩ độ.\n\nVậy nên màu da kể cho ta đôi điều về ánh nắng nơi tổ tiên một người từng sống. Nó không nói gì về việc người ấy giỏi gì hay tính tình ra sao.",
+      "deep_dive": "Suốt một thời gian dài, giới nghiên cứu tìm các gen của màu da chủ yếu ở người châu Âu. Bức tranh vì thế bị lệch. Năm 2017, một nhóm công bố dữ liệu của gần 1.600 người ở Ethiopia, Tanzania và Botswana. Chỉ riêng trong châu Phi, họ đã thấy sự đa dạng khổng lồ, từ làn da rất sẫm cho đến làn da sáng ngang với một số người châu Á.\n\nHọ gặp các biến thể ở nhiều vùng của bộ gen. Phần lớn đã hơn 300.000 năm tuổi, có cái khoảng một triệu năm. Chúng có mặt trước cả loài người chúng ta. Trong nhiều trường hợp, phiên bản cổ hơn lại là phiên bản sáng hơn. Có lẽ tổ tiên rất xa của ta không quá sẫm cũng chẳng quá sáng. Dưới bộ lông, tinh tinh cũng có làn da sáng. Khi tổ tiên ta mất dần lông và đi lại trên những vùng đất trống trải, da sẫm trở nên quan trọng. Từ đó đến nay, sự thay đổi vẫn diễn ra theo cả hai hướng.\n\nDa sáng cũng không chỉ xuất hiện một lần. Ở châu Âu và ở Đông Á, nó hình thành phần lớn theo những con đường di truyền riêng. Vì thế nhìn màu da để đoán họ hàng thì rất dễ sai: hai nhóm người trông giống nhau vẫn có thể chỉ là họ hàng xa.\n\nCó bao nhiêu gen tham gia? Một cuộc tìm kiếm có hệ thống trên tế bào đã thấy 169 gen. Điều đó giải thích vì sao con cùng bố mẹ có thể khác màu da, và vì sao thang màu này không có bậc nào rõ rệt.\n\nPhép cân bằng giữa folate và vitamin D là cách giải thích hàng đầu, và nó khớp với bản đồ tia cực tím. Nhưng đó vẫn là giả thuyết về những chuyện không ai từng chứng kiến, và người ta còn bàn đến các ảnh hưởng khác. Ngược lại, có một con số đã được đo khá kỹ. Gần 88 phần trăm sự đa dạng di truyền của loài người nằm ở khác biệt giữa từng cá nhân, dù họ đến từ đâu. Chỉ khoảng 9 phần trăm nằm ở khác biệt giữa các châu lục."
+    }
+  },
+  "didYouKnow": {
+    "en": "The color packets in your skin sit over the middle of the cells like tiny parasols.",
+    "vi": "Những gói màu trong da bạn che phía trên tâm tế bào, y như những chiếc ô tí hon."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "melanin",
+        "vi": "melanin"
+      },
+      "meaning": {
+        "en": "The brown coloring in skin, hair and eyes.",
+        "vi": "Chất tạo màu nâu trong da, tóc và mắt."
+      }
+    },
+    {
+      "term": {
+        "en": "ancestors",
+        "vi": "tổ tiên"
+      },
+      "meaning": {
+        "en": "The people in your family who lived long before you.",
+        "vi": "Những người trong dòng họ sống từ rất lâu trước bạn."
+      }
+    },
+    {
+      "term": {
+        "en": "vitamin D",
+        "vi": "vitamin D"
+      },
+      "meaning": {
+        "en": "Something your body needs for strong bones.",
+        "vi": "Chất cơ thể cần để xương chắc khỏe."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the painter cells give to their neighbors?",
+        "vi": "Tế bào “họa sĩ” đưa gì cho các tế bào hàng xóm?"
+      },
+      "choices": [
+        {
+          "en": "Drops of water",
+          "vi": "Những giọt nước"
+        },
+        {
+          "en": "Packets of color",
+          "vi": "Các gói màu"
+        },
+        {
+          "en": "Grains of sugar",
+          "vi": "Những hạt đường"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The packets are full of brown melanin.",
+        "vi": "Trong gói chứa đầy melanin màu nâu."
+      }
+    },
+    {
+      "question": {
+        "en": "Which part of the cells do the color packets shade?",
+        "vi": "Các gói màu che nắng cho phần nào của tế bào?"
+      },
+      "choices": [
+        {
+          "en": "Only the left side",
+          "vi": "Chỉ bên trái"
+        },
+        {
+          "en": "The very bottom",
+          "vi": "Phần đáy"
+        },
+        {
+          "en": "The middle",
+          "vi": "Phần giữa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The building plan of the cell is kept there.",
+        "vi": "Bản thiết kế của tế bào được cất ở đó."
+      }
+    }
+  ],
+  "related": [
+    "why-eyes-have-colors",
+    "why-skin-tans",
+    "why-you-look-like-your-family",
+    "why-freckles-form"
+  ],
+  "sources": [
+    {
+      "title": "University of Utah: Color cells in the skin",
+      "url": "https://webpath.med.utah.edu/HISTHTML/NORMAL/NORM197.html"
+    },
+    {
+      "title": "Skin pigmentation diversity, a review (2018)",
+      "url": "https://www.mdpi.com/1422-0067/19/9/2668"
+    },
+    {
+      "title": "Smithsonian: Human skin color variation",
+      "url": "https://humanorigins.si.edu/evidence/genetics/human-skin-color-variation"
+    },
+    {
+      "title": "Crawford and others 2017: Skin color genes in Africa",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5759959/"
+    },
+    {
+      "title": "Jablonski and Chaplin 2010: Skin color and UV",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3024016/"
+    },
+    {
+      "title": "University of Pennsylvania on the 2017 study",
+      "url": "https://www.sciencedaily.com/releases/2017/10/171012143324.htm"
+    },
+    {
+      "title": "NHS: Vitiligo",
+      "url": "https://www.nhs.uk/conditions/vitiligo/"
+    },
+    {
+      "title": "Wikipedia: Human skin color",
+      "url": "https://en.wikipedia.org/wiki/Human_skin_color"
+    }
+  ]
+}

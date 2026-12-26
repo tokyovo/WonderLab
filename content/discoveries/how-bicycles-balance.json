@@ -1,0 +1,199 @@
+{
+  "slug": "how-bicycles-balance",
+  "category": "science",
+  "color": "sky",
+  "icon": "🚲",
+  "title": {
+    "en": "How Does a Bicycle Stay Up?",
+    "vi": "Vì sao xe đạp không đổ?"
+  },
+  "hook": {
+    "en": "Stop a bike and it tips over. Ride it and it stays up. The reason is tricky.",
+    "vi": "Dừng lại là xe đạp đổ. Đạp đi thì nó đứng vững. Lý do khá rắc rối."
+  },
+  "search": {
+    "en": [
+      "balance",
+      "cycling",
+      "two wheels",
+      "handlebars",
+      "gyroscope",
+      "tandem",
+      "physics"
+    ],
+    "vi": [
+      "thăng bằng",
+      "đạp xe",
+      "hai bánh",
+      "tay lái",
+      "con quay hồi chuyển",
+      "ghi đông",
+      "vật lý"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two people with helmets ride a green tandem, a bicycle with two seats, along a road beside bushes",
+      "vi": "Hai người đội mũ bảo hiểm đạp chiếc xe đạp đôi màu xanh lá trên con đường cạnh những bụi cây"
+    },
+    "credit": "NASA/Ben Smegelsky",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/KSC-20190330-PH_JBS01_0063"
+  },
+  "guess": {
+    "question": {
+      "en": "You give an empty bike a good push on a flat field and let go. What do many bikes do?",
+      "vi": "Bạn đẩy mạnh một chiếc xe đạp không có người ngồi trên sân phẳng rồi buông tay. Nhiều chiếc xe sẽ làm gì?"
+    },
+    "choices": [
+      {
+        "en": "Fall over the moment you let go",
+        "vi": "Đổ ngay khi bạn buông tay"
+      },
+      {
+        "en": "Roll straight on until they hit a wall",
+        "vi": "Chạy thẳng tắp đến khi đâm vào tường"
+      },
+      {
+        "en": "Steer themselves and stay up for a while",
+        "vi": "Tự lái và đứng vững một lúc"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "When a rolling bike starts to tip, its front wheel turns toward that side. The wheels move back under the bike and it stays up until it gets too slow.",
+      "vi": "Khi chiếc xe đang lăn bắt đầu nghiêng, bánh trước tự quay về phía đó. Hai bánh lại về dưới thân xe, và xe đứng vững đến khi chạy quá chậm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Try to stand still on a bike without putting your feet down. It's hard! You tip to one side.\n\nBut when you ride, you stay up. How? You steer! If the bike leans to the left, you turn a little to the left. Then the wheels roll back under you. You do it all the time, without thinking about it.\n\nHere is something funny. Give an empty bike a good push. It can roll along on its own for a while. It even steers by itself!",
+      "explorer": "Balance a broom on your hand. When it tips, you move your hand under it. On a bike you do the same with the wheels. If you lean to the right, you steer a little to the right, and the wheels roll back under your body. With locked handlebars, riding would be almost impossible.\n\nThat's also why slow riding is so wobbly. At high speed a tiny turn of the handlebars is enough. At low speed you need big ones.\n\nBut many bikes can balance without anyone on them! If an empty bike rolls fast enough, its front wheel turns by itself toward the side to which the bike is tipping.\n\nFor a long time people thought that the spinning wheels did this, like a gyroscope. In 2011 scientists built an odd little bike in which that effect was canceled. It still stayed up! So the spinning wheels can help, but there are other ways too.",
+      "adult": "A bicycle stays up because it is constantly being caught. It begins to fall to one side, the front wheel turns to that side, and the wheels roll back under the center of mass. Riders do this without noticing. Karl von Drais, who presented his two-wheeled running machine in 1817, already knew that steering was the key to balance.\n\nMore surprising is that a bicycle can do it alone. Push an empty one fast enough and it corrects small falls by itself. This was reported as early as 1876, and for a long time two causes were named. A spinning front wheel behaves like a gyroscope: when it leans, it turns toward the lean. And because it touches the ground slightly behind the line of its steering axis, it swings around like the wheel of a shopping cart. This distance is called trail.\n\nIn 2011 researchers from the Netherlands and the United States tested both ideas. They built a machine with tiny wheels, canceled the gyroscopic effect with wheels turning the opposite way, and removed the trail. When pushed to more than about 8 kilometers an hour, it still kept itself upright. The reason lay in its weight. The front part was low and its mass sat ahead of the steering axis, so in a fall it dropped faster and turned the wheel.\n\nBoth older causes matter on ordinary bicycles. They are just not strictly necessary.",
+      "deep_dive": "In 1970 the British chemist David Jones tried to build a bicycle that nobody could ride. He mounted a second front wheel, which did not touch the ground, and spun it backward to cancel the gyroscopic effect. Without a rider this bicycle fell over. Yet Jones could still ride it easily. So two questions have to be kept apart: whether a bicycle is stable by itself, and whether a person can control it.\n\nHe then changed the steering. When he moved the front wheel about 10 centimeters forward, the empty bicycle \"crashed gratifyingly to the ground\", as he wrote. From then on, many people saw trail as the real secret.\n\nThe experiment of 2011 showed that the matter is more complicated. The team led by researchers in Delft and at Cornell used equations that describe how leaning and steering act on each other. According to these, almost any self-stable bicycle can be spoiled by changing only the trail, only the spin of the front wheel or only the position of the front mass. In many unstable designs, adjusting one of the three can also be the cure. No simple list of features has been found that every self-stable bicycle must have. What the stable ones share is that leaning makes them steer into the fall.\n\nCurves hold another surprise. To turn right, a rider first steers very briefly to the left. The wheels move out to the left, the body leans to the right, and only then does the bicycle follow the curve. This is called countersteering, and many people do it without knowing. Without the lean, the rider would be carried straight on while the wheels rolled away beneath.\n\nThere are more than a billion bicycles in the world. They were improved mostly by trial and error, and why they work so well is still not easy to say."
+    },
+    "vi": {
+      "kids": "Bạn thử ngồi yên trên xe đạp mà không chống chân xem. Khó lắm! Bạn sẽ nghiêng sang một bên ngay.\n\nNhưng khi đạp đi thì bạn không đổ. Vì sao? Vì bạn lái! Nếu xe nghiêng sang trái, bạn bẻ lái một chút sang trái. Thế là hai bánh lại lăn về dưới người bạn. Bạn làm vậy suốt mà chẳng cần nghĩ.\n\nCó chuyện này ngộ lắm. Hãy đẩy mạnh một chiếc xe không có người ngồi. Nó có thể tự chạy một lúc. Nó còn tự lái nữa!",
+      "explorer": "Bạn hãy dựng cây chổi trên lòng bàn tay. Khi nó nghiêng, bạn đưa tay theo để đỡ bên dưới. Đi xe đạp cũng vậy, chỉ khác là bạn dùng hai bánh xe. Nếu bạn nghiêng sang phải, bạn bẻ lái nhẹ sang phải, và hai bánh lăn về dưới người bạn. Nếu tay lái bị khóa cứng, gần như không ai đi nổi.\n\nĐó cũng là lý do đi chậm thì xe lảo đảo. Khi chạy nhanh, chỉ cần xoay tay lái một chút xíu là đủ. Khi chạy chậm, bạn phải xoay nhiều.\n\nNhưng nhiều chiếc xe đạp có thể giữ thăng bằng mà chẳng có ai ngồi trên! Nếu chiếc xe trống lăn đủ nhanh, bánh trước tự quay về phía xe đang nghiêng.\n\nSuốt một thời gian dài, người ta nghĩ rằng đó là nhờ bánh xe quay, giống như con quay hồi chuyển. Năm 2011, các nhà khoa học chế tạo một chiếc xe nhỏ kỳ lạ, trong đó tác dụng này bị triệt tiêu. Nó vẫn không đổ! Vậy là bánh xe quay có thể giúp, nhưng còn những cách khác nữa.",
+      "adult": "Xe đạp không đổ vì nó liên tục được đỡ lại. Nó bắt đầu ngã sang một bên, bánh trước quay về bên đó, và hai bánh lăn trở lại dưới trọng tâm. Người đi xe làm việc này mà không hề để ý. Karl von Drais, người giới thiệu chiếc xe hai bánh đẩy chân của mình năm 1817, đã biết rằng lái chính là chìa khóa để giữ thăng bằng.\n\nĐiều đáng ngạc nhiên hơn là chiếc xe có thể tự làm việc đó. Đẩy một chiếc xe trống đủ nhanh, nó sẽ tự sửa những cú nghiêng nhỏ. Chuyện này đã được ghi lại từ năm 1876, và suốt một thời gian dài người ta nêu ra hai nguyên nhân. Bánh trước đang quay hoạt động như con quay hồi chuyển: khi nghiêng, nó quay về phía nghiêng. Ngoài ra, vì bánh trước chạm đất hơi lùi về sau so với đường kéo dài của trục lái, nó tự xoay theo giống như bánh của xe đẩy siêu thị. Khoảng cách này gọi là độ lùi bánh trước.\n\nNăm 2011, các nhà nghiên cứu ở Hà Lan và Mỹ kiểm tra cả hai ý tưởng. Họ chế tạo một chiếc xe có bánh tí hon, dùng những bánh quay ngược chiều để triệt tiêu tác dụng con quay, và bỏ luôn độ lùi. Khi được đẩy nhanh hơn khoảng 8 kilômét một giờ, nó vẫn tự đứng vững. Lý do nằm ở cách phân bố khối lượng. Phần trước của xe thấp và có khối lượng nằm phía trước trục lái, nên khi ngã, nó đổ nhanh hơn và làm bánh xe quay theo.\n\nCả hai nguyên nhân cũ đều quan trọng ở xe đạp thông thường. Chỉ là chúng không bắt buộc phải có.",
+      "deep_dive": "Năm 1970, nhà hóa học người Anh David Jones thử chế tạo một chiếc xe đạp mà không ai đi được. Ông lắp thêm một bánh trước thứ hai không chạm đất và cho nó quay ngược để triệt tiêu tác dụng con quay. Không có người ngồi, chiếc xe này đổ. Thế nhưng Jones vẫn đi nó dễ dàng. Vậy là phải tách riêng hai câu hỏi: chiếc xe có tự đứng vững được không, và con người có điều khiển được nó không.\n\nSau đó ông thay đổi bộ phận lái. Khi ông dời bánh trước ra phía trước khoảng 10 xentimét, chiếc xe trống đổ sầm xuống đất, đúng như ông mong muốn. Từ đó, nhiều người coi độ lùi bánh trước mới là bí mật thật sự.\n\nThí nghiệm năm 2011 cho thấy chuyện phức tạp hơn. Nhóm nghiên cứu ở Delft và Cornell dùng các phương trình mô tả việc nghiêng và việc lái tác động lên nhau thế nào. Theo đó, gần như mọi chiếc xe tự đứng vững đều có thể bị làm hỏng chỉ bằng cách thay đổi độ lùi, hoặc độ quay của bánh trước, hoặc vị trí khối lượng phía trước. Với nhiều thiết kế không vững, chỉnh một trong ba thứ ấy cũng có thể là cách chữa. Người ta chưa tìm ra danh sách đơn giản nào gồm những đặc điểm mà mọi chiếc xe tự đứng vững đều phải có. Điểm chung của chúng là khi nghiêng, xe tự lái về phía đang ngã.\n\nVào khúc cua còn có một bất ngờ nữa. Muốn rẽ phải, người đi xe trước tiên bẻ lái rất nhanh sang trái. Hai bánh lệch ra bên trái, thân người nghiêng sang phải, và lúc đó xe mới đi theo khúc cua. Đó gọi là lái ngược, và nhiều người làm vậy mà không biết. Nếu không nghiêng, người đi xe sẽ lao thẳng tới trước trong khi hai bánh lăn đi mất bên dưới.\n\nTrên thế giới có hơn một tỉ chiếc xe đạp. Chúng được cải tiến chủ yếu nhờ thử rồi sửa, và vì sao chúng chạy tốt đến thế thì đến nay vẫn không dễ giải thích."
+    }
+  },
+  "didYouKnow": {
+    "en": "To turn right on a bike, you first steer a tiny bit to the left! That makes you lean to the right. Many riders never notice it.",
+    "vi": "Muốn rẽ phải bằng xe đạp, trước tiên bạn bẻ lái một chút xíu sang trái! Nhờ vậy bạn nghiêng sang phải. Nhiều người đi xe chẳng bao giờ nhận ra."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "balance",
+        "vi": "thăng bằng"
+      },
+      "meaning": {
+        "en": "staying up without falling to one side",
+        "vi": "trạng thái đứng vững, không ngã sang bên nào"
+      }
+    },
+    {
+      "term": {
+        "en": "center of mass",
+        "vi": "trọng tâm"
+      },
+      "meaning": {
+        "en": "the point where all the weight seems to sit",
+        "vi": "điểm mà mọi sức nặng dường như dồn vào"
+      }
+    },
+    {
+      "term": {
+        "en": "trail",
+        "vi": "độ lùi bánh trước"
+      },
+      "meaning": {
+        "en": "how far the front wheel touches the ground behind its steering line",
+        "vi": "khoảng cách bánh trước chạm đất lùi về sau so với đường trục lái"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Your bike begins to tip to the left. What do you do to stay up?",
+        "vi": "Xe của bạn bắt đầu nghiêng sang trái. Bạn làm gì để không đổ?"
+      },
+      "choices": [
+        {
+          "en": "Steer a little to the left",
+          "vi": "Bẻ lái một chút sang trái"
+        },
+        {
+          "en": "Steer sharply to the right",
+          "vi": "Bẻ lái thật mạnh sang phải"
+        },
+        {
+          "en": "Hold the handlebars still",
+          "vi": "Giữ yên tay lái"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "When you steer toward the side you are falling to, the wheels roll back under you.",
+        "vi": "Khi bạn lái về phía đang ngã, hai bánh xe sẽ lăn trở lại dưới người bạn."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the odd little bike of 2011 show?",
+        "vi": "Chiếc xe nhỏ kỳ lạ năm 2011 cho thấy điều gì?"
+      },
+      "choices": [
+        {
+          "en": "Bikes need big, heavy wheels",
+          "vi": "Xe đạp cần bánh to và nặng"
+        },
+        {
+          "en": "Spinning wheels are not essential",
+          "vi": "Bánh quay không phải là điều bắt buộc"
+        },
+        {
+          "en": "An empty bike can never stay upright",
+          "vi": "Xe trống không bao giờ đứng vững"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The gyroscopic effect of its wheels was canceled, and it still kept itself upright. Other things can do the job.",
+        "vi": "Tác dụng con quay của bánh xe đã bị triệt tiêu mà xe vẫn đứng vững. Những thứ khác cũng làm được việc đó."
+      }
+    }
+  ],
+  "related": [
+    "why-gyroscopes-stay-up",
+    "how-wheels-changed-moving",
+    "how-gears-work",
+    "what-is-inertia"
+  ],
+  "sources": [
+    {
+      "title": "Researchers explain why bicycles balance themselves (Cornell University)",
+      "url": "https://news.cornell.edu/index%2ephp/node/270218"
+    },
+    {
+      "title": "A Bicycle Built for None (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/self-stable-bike/"
+    },
+    {
+      "title": "Bicycle and motorcycle dynamics (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics"
+    },
+    {
+      "title": "Two-mass-skate bicycle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Two-mass-skate_bicycle"
+    },
+    {
+      "title": "Countersteering (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Countersteering"
+    }
+  ]
+}
