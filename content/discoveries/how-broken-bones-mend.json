@@ -1,0 +1,205 @@
+{
+  "slug": "how-broken-bones-mend",
+  "category": "human_body",
+  "color": "sky",
+  "icon": "🦴",
+  "title": {
+    "en": "How broken bones mend",
+    "vi": "Xương gãy lành lại thế nào?"
+  },
+  "hook": {
+    "en": "A broken cup stays broken. A broken bone builds itself a bridge!",
+    "vi": "Chiếc cốc vỡ thì vỡ luôn. Còn xương gãy biết tự xây cầu nối lại!"
+  },
+  "search": {
+    "en": [
+      "fracture",
+      "cast",
+      "X-ray",
+      "broken arm",
+      "skeleton",
+      "accident"
+    ],
+    "vi": [
+      "gãy tay",
+      "gãy chân",
+      "bó bột",
+      "X-quang",
+      "bộ xương",
+      "tai nạn"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing in four steps: a bone with a break and red blood in it, then a soft blue bridge, then a thick lump of bone, then a smooth bone",
+      "vi": "Hình vẽ bốn bước: xương gãy có máu đỏ ở khe, rồi chiếc cầu mềm màu xanh, rồi khối xương dày, cuối cùng là xương nhẵn"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Your body builds a first bridge across the break. What is it like?",
+      "vi": "Cơ thể xây một chiếc cầu đầu tiên qua chỗ gãy. Chiếc cầu ấy ra sao?"
+    },
+    "choices": [
+      {
+        "en": "Hard and shiny as a tooth",
+        "vi": "Cứng và bóng như răng"
+      },
+      {
+        "en": "Bendy, like your ear",
+        "vi": "Dẻo như vành tai"
+      },
+      {
+        "en": "Stringy, like a bunch of hair",
+        "vi": "Từng sợi như một chùm tóc"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The first bridge has a lot of cartilage in it. Hard bone takes its place later.",
+      "vi": "Chiếc cầu đầu tiên có nhiều sụn. Sau đó xương cứng mới thay vào chỗ của sụn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Ouch! A bone in the arm is broken. What now?\n\nA doctor makes sure the pieces lie in the right place. Often a cast holds them still. But the cast does not mend the bone. The body does that by itself!\n\nFirst, blood gathers at the break. Then the body builds a soft bridge. There is cartilage in it, the bendy stuff that gives your ears their shape.\n\nWeek by week, hard bone takes the place of the soft bridge. In the end, the bone is as strong as before.",
+      "explorer": "Why does a broken bone hurt so much? The pain has a message: keep still! A broken bone needs calm to grow together. That is why doctors often use a cast. An X-ray shows how the pieces lie.\n\nMeanwhile, the building site inside is busy. Blood fills the gap and becomes a clot. Cells move in and build a soft bridge out of fibers and cartilage. It is called a callus. Then bone builders called osteoblasts turn it into hard bone. For a while, there may be a thick lump at the break.\n\nLast come the sculptors. For months, cells remove what is too much and add what is missing. The bone gets its old shape back.\n\nIf an arm or leg is swollen or too painful to move after a fall, tell a grown-up right away. A doctor needs to look at it. If it is bent, numb or bleeding a lot, or if bone shows through the skin, it is an emergency.",
+      "adult": "When skin heals, a scar often stays behind. Bone can do better. It does not patch the gap with scar tissue. It grows real new bone, and after some years the old break may be hard to find.\n\nThe work happens in stages that overlap. First there is a blood clot. In the first two weeks or so, a soft callus of cartilage and fibers forms and holds the ends together. Over the following weeks and months, bone replaces it. After that, the bone is still being reshaped for months or even years.\n\nHow long does it take? A broken arm or wrist usually needs about 6 to 12 weeks. Children tend to be faster than adults. After the cast comes off, the arm is often stiff and weak, because it has rested for so long. That is normal, and the hospital can show you the right exercises.\n\nYou may have heard that a mended bone is stronger than before. That is a myth. The callus is thick for a time, but in the end the bone is about as strong as it was.\n\nA cast needs care, too. Do not poke anything under it, even if it itches. If fingers or toes turn blue, pale or numb, or the pain gets worse, call the doctor at once.",
+      "deep_dive": "The most important workers come from very close by. A thin skin called the periosteum covers the bone. About a week after the break, its cells start to divide and to change. Near the gap, where things still move, many of them become cartilage cells. Farther away, where it is calm, others make bone directly. Both parts grow until they meet.\n\nWhy the detour through cartilage? It can form where the ends still wobble and little oxygen arrives. Bone forms best where it is calm and well supplied with blood. So the soft callus calms the building site first. Then minerals settle in the cartilage, blood vessels grow into it, and bone cells follow. Something very similar happens in the growing bones of every child.\n\nThe first new bone is made in a hurry, and its fibers lie in a tangle. In the last stage, called remodeling, cells named osteoclasts dissolve it bit by bit. Osteoblasts lay down new bone in neat layers. This can take years.\n\nThere is a second way without any callus. If a surgeon fixes the pieces so tightly that there is almost no gap, bone can grow straight across. But complete stillness is not always best. With a cast, tiny movements can even help the callus to form. That is why doctors decide how much an arm or leg may do, and when.\n\nChildren have an extra advantage. Their bones are still growing, and as they grow, slightly crooked ones can straighten out. The weak spots are the growth plates near the ends of the bones. If one of them is hurt, doctors check it for a year or longer.\n\nMending is also very old. The skeleton of a Neanderthal known as Shanidar 1 has a healed bone in the foot and traces of several other bad injuries. He still lived to be about 35 to 45. Researchers think that he could hardly have managed that without the help of his group."
+    },
+    "vi": {
+      "kids": "Ối! Một chiếc xương ở tay bị gãy rồi. Làm sao bây giờ?\n\nBác sĩ xem các mảnh xương đã nằm đúng chỗ chưa. Thường thì tay sẽ được bó bột để giữ yên. Nhưng bột không làm lành xương. Chính cơ thể bạn tự làm việc đó!\n\nĐầu tiên, máu tụ lại ở chỗ gãy. Rồi cơ thể xây một chiếc cầu mềm. Trong đó có sụn, thứ dẻo dẻo tạo nên hình dáng vành tai của bạn.\n\nQua từng tuần, xương cứng dần thay cho chiếc cầu mềm. Cuối cùng, xương lại chắc như trước.",
+      "explorer": "Vì sao gãy xương lại đau đến thế? Cơn đau nhắn bạn một điều: nằm yên nhé! Xương gãy cần được yên thì mới liền lại được. Vì vậy bác sĩ thường bó bột. Bác sĩ cũng chụp X-quang để xem các mảnh xương nằm ra sao.\n\nTrong lúc đó, công trường bên trong rất bận rộn. Máu lấp vào khe hở rồi đông lại. Các tế bào kéo đến, dùng sợi và sụn xây một chiếc cầu mềm. Nó được gọi là can xương. Sau đó, những người thợ xây tên là tạo cốt bào biến nó thành xương cứng. Có một thời gian, chỗ gãy có thể nổi thành một cục dày.\n\nCuối cùng là đến lượt các thợ gọt giũa. Suốt nhiều tháng, có tế bào bỏ bớt chỗ thừa, có tế bào đắp thêm chỗ thiếu. Thế là xương trở về hình dáng cũ.\n\nNếu sau khi ngã, tay hoặc chân bạn sưng to hay đau đến mức không cử động được, hãy nói ngay với người lớn. Bạn cần được bác sĩ khám. Nếu tay chân bị cong, tê, chảy nhiều máu hoặc lòi xương ra ngoài da thì phải đi cấp cứu ngay.",
+      "adult": "Da lành thường để lại sẹo. Xương thì giỏi hơn. Nó không vá chỗ gãy bằng mô sẹo mà mọc ra xương mới thật sự. Vài năm sau, có khi khó mà tìm ra chỗ gãy cũ.\n\nCông việc diễn ra qua nhiều giai đoạn gối lên nhau. Trước hết là cục máu đông. Trong khoảng hai tuần đầu, một khối can mềm gồm sụn và sợi hình thành, giữ hai đầu xương lại với nhau. Trong những tuần và tháng tiếp theo, xương thay dần cho khối can ấy. Sau đó, xương còn được sửa sang hình dáng thêm nhiều tháng, thậm chí nhiều năm.\n\nMất bao lâu thì lành? Gãy cánh tay hoặc cổ tay thường cần khoảng 6 đến 12 tuần. Trẻ em thường lành nhanh hơn người lớn. Khi vừa tháo bột, tay hay bị cứng và yếu, vì đã phải nghỉ quá lâu. Đó là chuyện bình thường, và bệnh viện sẽ hướng dẫn cách tập phù hợp.\n\nCó thể bạn từng nghe rằng xương gãy lành rồi còn chắc hơn trước. Điều đó không đúng. Khối can có lúc rất dày, nhưng rốt cuộc xương chỉ chắc ngang với hồi chưa gãy.\n\nBột bó cũng cần được giữ gìn. Đừng chọc bất cứ thứ gì vào bên trong, dù ngứa đến mấy. Nếu ngón tay hay ngón chân tím tái, nhợt nhạt, tê đi, hoặc cơn đau tăng lên, hãy gọi bác sĩ ngay.",
+      "deep_dive": "Những người thợ quan trọng nhất đến từ ngay bên cạnh. Bao quanh xương là một lớp vỏ mỏng gọi là màng xương. Khoảng một tuần sau khi gãy, tế bào của màng này bắt đầu phân chia và biến đổi. Gần khe gãy, nơi vẫn còn xê dịch, nhiều tế bào trở thành tế bào sụn. Ở xa hơn, nơi yên ổn, những tế bào khác tạo xương trực tiếp. Hai phần cứ lớn dần cho đến khi gặp nhau.\n\nVì sao phải đi đường vòng qua sụn? Sụn có thể hình thành ở nơi còn xê dịch và ít oxygen. Xương thì mọc tốt nhất ở nơi yên ổn và đủ máu nuôi. Vì thế, can mềm làm cho công trường yên ổn trước đã. Sau đó, chất khoáng lắng vào sụn, mạch máu mọc vào, rồi tế bào xương theo sau. Một quá trình rất giống như vậy cũng diễn ra trong những chiếc xương đang lớn của mọi đứa trẻ.\n\nLớp xương mới đầu tiên được làm vội, các sợi của nó còn rối tung. Ở giai đoạn cuối, gọi là tái tạo xương, các hủy cốt bào hòa tan nó từng chút một. Các tạo cốt bào thì đắp xương mới thành từng lớp ngay ngắn. Việc này có thể kéo dài nhiều năm.\n\nCòn có một cách lành thứ hai không cần đến can xương. Nếu bác sĩ phẫu thuật cố định các mảnh thật khít, gần như không còn khe hở, xương có thể mọc thẳng qua chỗ gãy. Nhưng bất động hoàn toàn không phải lúc nào cũng tốt nhất. Khi bó bột, những cử động rất nhỏ thậm chí còn giúp can hình thành. Vì vậy, chính bác sĩ quyết định tay hay chân được vận động bao nhiêu và vào lúc nào.\n\nTrẻ em có thêm một lợi thế. Xương của các em còn đang lớn, và trong khi lớn, chỗ hơi cong có thể tự thẳng ra. Điểm yếu nằm ở các đĩa sụn tăng trưởng gần đầu xương. Nếu chỗ này bị tổn thương, bác sĩ sẽ theo dõi trong một năm hoặc lâu hơn.\n\nChuyện xương lành cũng đã có từ rất xa xưa. Bộ xương của một người Neanderthal được gọi là Shanidar 1 có một chiếc xương bàn chân đã liền và dấu vết của nhiều chấn thương nặng khác. Vậy mà ông vẫn sống đến khoảng 35 đến 45 tuổi. Các nhà nghiên cứu cho rằng nếu không có cả nhóm giúp đỡ, ông khó lòng làm được điều đó."
+    }
+  },
+  "didYouKnow": {
+    "en": "People often say that a mended bone is stronger than before. It is not. When everything has healed, it is about as strong as it was.",
+    "vi": "Người ta hay nói xương gãy lành rồi còn chắc hơn trước. Không phải vậy. Khi đã lành hẳn, nó chỉ chắc ngang với hồi chưa gãy thôi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cartilage",
+        "vi": "sụn"
+      },
+      "meaning": {
+        "en": "Tough, bendy tissue. It gives your ears their shape.",
+        "vi": "Mô dai và dẻo. Nhờ nó mà vành tai có hình dáng."
+      }
+    },
+    {
+      "term": {
+        "en": "callus",
+        "vi": "can xương"
+      },
+      "meaning": {
+        "en": "The new tissue that joins a broken bone together.",
+        "vi": "Phần mô mới nối liền chỗ xương gãy."
+      }
+    },
+    {
+      "term": {
+        "en": "X-ray",
+        "vi": "X-quang"
+      },
+      "meaning": {
+        "en": "A picture that shows the bones inside the body.",
+        "vi": "Loại ảnh cho thấy xương bên trong cơ thể."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Who or what mends the broken bone?",
+        "vi": "Ai hoặc cái gì làm lành chiếc xương gãy?"
+      },
+      "choices": [
+        {
+          "en": "The hard cast",
+          "vi": "Lớp bột cứng"
+        },
+        {
+          "en": "A special glue",
+          "vi": "Một loại keo đặc biệt"
+        },
+        {
+          "en": "The body itself",
+          "vi": "Chính cơ thể"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The cast only keeps the pieces still while the body works.",
+        "vi": "Bột chỉ giữ yên các mảnh xương trong lúc cơ thể làm việc."
+      }
+    },
+    {
+      "question": {
+        "en": "How strong is a bone after it has healed?",
+        "vi": "Khi đã lành hẳn, xương chắc đến mức nào?"
+      },
+      "choices": [
+        {
+          "en": "About as strong as before",
+          "vi": "Gần bằng lúc chưa gãy"
+        },
+        {
+          "en": "Twice as strong as before",
+          "vi": "Chắc gấp đôi trước kia"
+        },
+        {
+          "en": "Soft as cartilage forever",
+          "vi": "Mãi mềm như sụn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "That a mended bone becomes stronger is a myth.",
+        "vi": "Chuyện xương lành rồi còn chắc hơn là không đúng."
+      }
+    }
+  ],
+  "related": [
+    "why-bones-are-alive",
+    "why-babies-have-more-bones",
+    "how-tendons-pull"
+  ],
+  "sources": [
+    {
+      "title": "University of Southern Denmark: Why do bones break, and how do they grow back together?",
+      "url": "https://www.sdu.dk/en/om-sdu/institutter-centre/klinisk-institut/nyheder-2026/knoglebrud-hvorfor-braekker-knogler-og-hvordan-vokser-de-sammen-igen"
+    },
+    {
+      "title": "Frontiers for Young Minds: Bone healing",
+      "url": "https://kids.frontiersin.org/articles/10.3389/frym.2021.579201"
+    },
+    {
+      "title": "American Academy of Pediatrics: Children and broken bones",
+      "url": "https://healthychildren.org/English/health-issues/injuries-emergencies/Pages/Children-And-Broken-Bones.aspx"
+    },
+    {
+      "title": "NHS: Broken arm or wrist",
+      "url": "https://www.nhs.uk/conditions/broken-arm-or-wrist/"
+    },
+    {
+      "title": "McGill University: Broken bones grow back stronger, sort of",
+      "url": "https://www.mcgill.ca/oss/article/did-you-know/broken-bones-grow-back-stronger-sort"
+    },
+    {
+      "title": "Chen 2026: Fracture healing step by step",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13085506/"
+    },
+    {
+      "title": "Wikipedia: Bone healing",
+      "url": "https://en.wikipedia.org/wiki/Bone_healing"
+    },
+    {
+      "title": "Smithsonian: Shanidar 1",
+      "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/shanidar-1"
+    }
+  ]
+}

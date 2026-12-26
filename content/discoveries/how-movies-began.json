@@ -1,0 +1,207 @@
+{
+  "slug": "how-movies-began",
+  "category": "history",
+  "color": "night",
+  "icon": "🎬",
+  "title": {
+    "en": "How Did Movies Begin?",
+    "vi": "Phim ảnh ra đời như thế nào?"
+  },
+  "hook": {
+    "en": "Do all four feet of a running horse leave the ground? Twelve cameras gave the answer.",
+    "vi": "Ngựa phi có lúc nào nhấc cả bốn chân lên không? Một dãy máy ảnh đã trả lời."
+  },
+  "search": {
+    "en": [
+      "film",
+      "cinema",
+      "Lumiere",
+      "Muybridge",
+      "horse",
+      "projector",
+      "screen"
+    ],
+    "vi": [
+      "rạp chiếu",
+      "điện ảnh",
+      "Lumière",
+      "Muybridge",
+      "ngựa phi",
+      "máy chiếu",
+      "quay phim"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Old card with twelve small photos of the same galloping horse and rider, each showing the next moment. In the last one the horse stands still",
+      "vi": "Tấm bìa cổ in mười hai bức ảnh nhỏ chụp cùng một con ngựa đang phi có người cưỡi, mỗi ảnh là khoảnh khắc tiếp theo. Ở ảnh cuối, ngựa đứng yên"
+    },
+    "credit": "Eadweard Muybridge",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1895 people in Paris paid to watch some of the very first films. How long was each one?",
+      "vi": "Năm 1895, người ta mua vé xem những bộ phim đầu tiên ở Paris. Mỗi phim dài bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "A whole evening",
+        "vi": "Cả một buổi tối"
+      },
+      {
+        "en": "About an hour",
+        "vi": "Khoảng một tiếng"
+      },
+      {
+        "en": "Under a minute",
+        "vi": "Dưới một phút"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "They were very short, so ten of them were shown one after another. One just showed workers leaving a factory.",
+      "vi": "Phim rất ngắn nên người ta chiếu liền mười phim. Có phim chỉ quay cảnh công nhân ra khỏi nhà máy."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A horse gallops past. Do all its feet ever leave the ground at once? Our eyes are too slow to tell.\n\nIn 1878 the photographer Eadweard Muybridge set up a row of cameras. The horse ran by, and click, click, click! Each camera took one picture. The answer was yes: for a moment the horse is in the air!\n\nIf you look at such pictures very quickly, one after another, the horse seems to run. That is the secret of every movie. It is made of many pictures that stand still.",
+      "explorer": "Every film plays a trick on your brain. It shows still pictures, each a little different from the last. If they change fast enough, you see smooth movement.\n\nToys used this trick with drawings as early as the 1830s. Then came photos. In 1878 Eadweard Muybridge caught a horse with a row of cameras. Later, inventors built cameras that took many pictures on one long strip.\n\nIn the workshop of Thomas Edison, William Dickson developed a cabinet with a peephole. Only one person at a time could look in. In France the brothers Auguste and Louis Lumière built a machine that threw the pictures onto a screen. On December 28, 1895, about forty people paid to watch ten films in a Paris café. Each film lasted less than a minute. One showed workers leaving a factory!",
+      "adult": "Nobody can say on which day the movies were invented, because several steps were needed and many people took them.\n\nLouis Le Prince filmed his family in a garden in Leeds in 1888, seven years before the famous evening in Paris. Two years later he got on a train in France and was never seen again. So his films had little influence.\n\nEdison's company opened a parlor with peephole machines in New York in April 1894. The Lumière brothers wanted a whole audience to watch together. Their Cinématographe weighed about seven kilograms, ran without electricity by turning a handle and could do three jobs. It filmed, it copied and it projected. So an operator could film a street and then show it with the same machine.\n\nTheir operators traveled to many countries and brought back pictures of the world. The brothers themselves did not believe in a great future for their invention, and by 1905 they had given up making films. They turned to color photography.\n\nA magician took over the dreams. Georges Méliès made people vanish, and in 1902 he sent travelers to the Moon in a giant shell.",
+      "deep_dive": "Have you heard that the first audience ran away from a train? The film shows a locomotive arriving at the station of La Ciotat, and people are said to have screamed and fled to the back of the room. The story is told again and again, but it is probably a legend. The scholar Martin Loiperdinger found no reports of a panic from that time. The train was not even in the program of December 28, 1895. Still, moving pictures did make some people uneasy. The writer Maxim Gorky described in 1896 how the train seemed to rush straight at him, and then added that it was only a train of shadows.\n\nThe horse has its legend too. It is often said that the rich horse owner Leland Stanford had made a large bet about the four feet. The historian Phillip Prodger thinks this was invented later. By the way, the horse is not in the air when its legs are stretched out, as painters liked to show it. It happens when the legs are gathered under its body.\n\nWhy do we see movement at all? For a long time the answer was that each picture lingers in the eye until the next arrives. But then we would only see a blur of pictures lying on top of each other. Researchers have long argued that the brain does the main work. It compares what it sees and concludes that something has moved.\n\nGeorges Méliès told how he found his best trick by accident. His camera jammed while he was filming a street. When he later showed the film, a bus suddenly turned into a hearse. He had discovered that you can stop, change something and go on. Edison's people had used the same idea before him, but Méliès turned it into an art. Films really are made of gaps, and imagination fits nicely into them."
+    },
+    "vi": {
+      "kids": "Một con ngựa phi qua. Có lúc nào cả bốn chân nó cùng rời mặt đất không? Mắt ta chậm quá, không nhìn kịp.\n\nNăm 1878, nhà nhiếp ảnh Eadweard Muybridge xếp một dãy máy ảnh. Ngựa chạy qua, tách, tách, tách! Mỗi máy chụp một tấm. Câu trả lời là có: trong thoáng chốc, ngựa bay trên không!\n\nNếu xem những tấm ảnh ấy thật nhanh, hết tấm này đến tấm kia, ta thấy con ngựa như đang chạy. Đó là bí mật của mọi bộ phim. Phim được làm từ rất nhiều ảnh đứng yên.",
+      "explorer": "Bộ phim nào cũng đánh lừa não của bạn. Nó chiếu những bức ảnh đứng yên, tấm sau chỉ hơi khác tấm trước. Khi ảnh thay nhau đủ nhanh, bạn thấy chuyển động trơn tru.\n\nTừ những năm 1830 đã có đồ chơi dùng mẹo này với tranh vẽ. Rồi đến lượt ảnh chụp. Năm 1878, Eadweard Muybridge chụp một con ngựa bằng cả dãy máy ảnh. Về sau, người ta chế ra loại máy chụp được rất nhiều ảnh trên một dải phim dài.\n\nTrong xưởng của Thomas Edison, William Dickson làm ra chiếc tủ có lỗ nhòm, mỗi lần chỉ một người xem được. Ở Pháp, hai anh em Auguste và Louis Lumière chế ra máy chiếu hình lên màn ảnh. Ngày 28 tháng 12 năm 1895, khoảng bốn mươi người mua vé xem mười phim trong một quán cà phê ở Paris. Mỗi phim chưa đầy một phút. Có phim chỉ quay cảnh công nhân tan ca!\n\nPhim đến Việt Nam khá sớm. Ngày 28 tháng 4 năm 1899, ông Gabriel Veyre, người của hãng Lumière, chiếu phim miễn phí ở Hà Nội.",
+      "adult": "Không ai nói chắc được phim ảnh ra đời vào ngày nào, vì phải qua nhiều bước, và mỗi bước do một người khác nhau thực hiện.\n\nLouis Le Prince quay cảnh gia đình trong một khu vườn ở Leeds năm 1888, bảy năm trước buổi tối nổi tiếng ở Paris. Hai năm sau, ông lên một chuyến tàu ở Pháp rồi biến mất, không ai gặp lại nữa. Vì thế phim của ông ít có ảnh hưởng.\n\nTháng 4 năm 1894, một phòng xem phim bằng máy có lỗ nhòm của Edison mở cửa ở New York. Còn anh em Lumière muốn mọi người cùng xem một lúc. Chiếc Cinématographe của họ nặng khoảng bảy cân, quay bằng tay nên không cần điện, và làm được cả ba việc: quay phim, in phim và chiếu phim. Nhờ vậy, người thợ quay cảnh phố xong có thể chiếu lên bằng chính chiếc máy ấy.\n\nThợ quay của hãng đi nhiều nước để mang hình ảnh thế giới về, trong đó có Đông Dương. Gabriel Veyre ở Hà Nội từ tháng 4 năm 1899 đến đầu năm 1900. Còn hai anh em thì không tin phát minh của mình có tương lai. Đến năm 1905, họ thôi làm phim và chuyển sang ảnh màu.\n\nMột nhà ảo thuật tiếp tục giấc mơ ấy. Georges Méliès làm cho người biến mất trên màn ảnh, và năm 1902 ông đưa các nhà du hành lên Mặt Trăng trong một viên đạn khổng lồ.",
+      "deep_dive": "Bạn đã nghe chuyện khán giả đầu tiên bỏ chạy vì một đoàn tàu chưa? Bộ phim quay cảnh đầu máy vào ga La Ciotat, và người ta kể rằng khán giả la hét, chạy dồn về cuối phòng. Chuyện này được kể đi kể lại, nhưng có lẽ chỉ là giai thoại. Nhà nghiên cứu Martin Loiperdinger không tìm thấy bài báo nào thời ấy nói về cảnh hoảng loạn. Trong chương trình ngày 28 tháng 12 năm 1895 cũng không có phim đoàn tàu. Dù vậy, hình ảnh biết cử động quả có làm vài người rợn ngợp. Năm 1896, nhà văn Maxim Gorky tả đoàn tàu như lao thẳng vào mình, rồi nói thêm rằng đó chỉ là đoàn tàu của những cái bóng.\n\nCon ngựa cũng có giai thoại riêng. Người ta hay kể rằng ông chủ ngựa giàu có Leland Stanford đã cược một món tiền lớn về chuyện bốn chân ngựa. Nhà sử học Phillip Prodger cho rằng chuyện này do người đời sau thêm vào. Thật ra ngựa không bay lên lúc bốn chân duỗi thẳng như các họa sĩ hay vẽ. Điều đó xảy ra khi bốn chân co lại dưới bụng.\n\nVì sao ta thấy hình chuyển động? Suốt một thời gian dài, người ta giải thích rằng mỗi ảnh lưu lại trong mắt cho đến khi ảnh sau xuất hiện. Nhưng nếu chỉ có thế thì ta sẽ thấy các ảnh chồng lên nhau nhòe nhoẹt. Từ lâu, nhiều nhà nghiên cứu cho rằng não mới làm phần việc chính. Não so sánh những gì mắt thấy rồi kết luận rằng có vật vừa di chuyển.\n\nGeorges Méliès kể rằng ông tình cờ tìm ra mẹo hay nhất của mình. Máy quay bị kẹt khi ông đang quay một con phố. Lúc chiếu lại, chiếc xe khách bỗng hóa thành xe tang. Thế là ông hiểu: có thể dừng máy, thay đổi một thứ rồi quay tiếp. Người của Edison đã dùng mẹo này trước ông, nhưng Méliès biến nó thành nghệ thuật.\n\nỞ Việt Nam, năm 1923 người Pháp cùng các diễn viên Việt Nam làm phim truyện “Kim Vân Kiều”. Câu chuyện nhiều người thuộc lòng qua thơ Nguyễn Du nay hiện lên bằng ánh sáng, nhưng vẫn chưa có tiếng nói."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first films of the Lumière brothers lasted less than a minute each. One simply showed workers leaving a factory.",
+    "vi": "Những phim đầu tiên của anh em Lumière mỗi phim chưa đầy một phút. Có phim chỉ quay cảnh công nhân ra khỏi nhà máy."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "projector",
+        "vi": "máy chiếu"
+      },
+      "meaning": {
+        "en": "A machine that throws pictures onto a screen with light.",
+        "vi": "Máy dùng ánh sáng để đưa hình lên màn ảnh."
+      }
+    },
+    {
+      "term": {
+        "en": "audience",
+        "vi": "khán giả"
+      },
+      "meaning": {
+        "en": "The people who watch a show together.",
+        "vi": "Những người cùng xem một buổi diễn."
+      }
+    },
+    {
+      "term": {
+        "en": "gallop",
+        "vi": "phi nước đại"
+      },
+      "meaning": {
+        "en": "The fastest way a horse runs.",
+        "vi": "Cách chạy nhanh nhất của ngựa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the pictures by Eadweard Muybridge show about the horse?",
+        "vi": "Ảnh của Eadweard Muybridge cho thấy điều gì về con ngựa?"
+      },
+      "choices": [
+        {
+          "en": "It has five legs",
+          "vi": "Nó có năm chân"
+        },
+        {
+          "en": "Its feet all leave the ground",
+          "vi": "Có lúc cả bốn chân rời đất"
+        },
+        {
+          "en": "It closes its eyes while running",
+          "vi": "Nó nhắm mắt khi đang chạy"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "For a short moment no foot touches the ground.",
+        "vi": "Trong thoáng chốc, không chân nào chạm đất."
+      }
+    },
+    {
+      "question": {
+        "en": "What is a movie really made of?",
+        "vi": "Thật ra một bộ phim được làm bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Many still pictures",
+          "vi": "Rất nhiều ảnh đứng yên"
+        },
+        {
+          "en": "Tiny actors in the screen",
+          "vi": "Diễn viên tí hon trong màn"
+        },
+        {
+          "en": "Colored shadows of puppets",
+          "vi": "Bóng màu của những con rối"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The pictures follow one another so quickly that your brain sees them as movement.",
+        "vi": "Các ảnh nối nhau nhanh đến mức não bạn thấy thành chuyển động."
+      }
+    }
+  ],
+  "related": [
+    "how-photography-began",
+    "how-cameras-catch-light",
+    "how-your-eyes-see",
+    "how-the-telephone-began"
+  ],
+  "sources": [
+    {
+      "title": "National Science and Media Museum: A very short history of cinema",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/very-short-history-of-cinema"
+    },
+    {
+      "title": "Who's Who of Victorian Cinema: Gabriel Veyre",
+      "url": "https://www.victorian-cinema.net/veyre"
+    },
+    {
+      "title": "Wikipedia: The Horse in Motion",
+      "url": "https://en.wikipedia.org/wiki/The_Horse_in_Motion"
+    },
+    {
+      "title": "Wikipedia: Auguste and Louis Lumière",
+      "url": "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re"
+    },
+    {
+      "title": "Wikipedia: L'Arrivée d'un train en gare de La Ciotat",
+      "url": "https://en.wikipedia.org/wiki/L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat"
+    },
+    {
+      "title": "Wikipedia: Georges Méliès",
+      "url": "https://en.wikipedia.org/wiki/Georges_M%C3%A9li%C3%A8s"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Điện ảnh Việt Nam",
+      "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_%E1%BA%A3nh_Vi%E1%BB%87t_Nam"
+    }
+  ]
+}

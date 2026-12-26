@@ -1,0 +1,187 @@
+{
+  "slug": "why-sand-can-act-like-water",
+  "category": "strange",
+  "color": "earth",
+  "icon": "🏖️",
+  "title": {
+    "en": "Why can sand act like water?",
+    "vi": "Vì sao cát có thể chảy như nước?"
+  },
+  "hook": {
+    "en": "You can build a castle with it. But shake it or blow into it, and it flows.",
+    "vi": "Bạn xây được lâu đài bằng cát. Nhưng rung hoặc thổi khí vào thì nó chảy."
+  },
+  "search": {
+    "en": [
+      "earthquake",
+      "liquefaction",
+      "fluidized bed",
+      "sandbox",
+      "beach",
+      "grains",
+      "Christchurch"
+    ],
+    "vi": [
+      "động đất",
+      "hóa lỏng đất",
+      "hạt cát",
+      "bãi biển",
+      "tầng sôi",
+      "đất yếu"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A street in Christchurch, New Zealand, covered in thick gray sand and mud after an earthquake, with a traffic cone in front of a house.",
+      "vi": "Một con phố ở Christchurch, New Zealand, phủ đầy cát bùn xám sau động đất, trước một ngôi nhà có cọc tiêu giao thông."
+    },
+    "credit": "Mark Lincoln, nzraw.co.nz",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soil_liquefaction_from_the_M_6.0_13_June_2011_Christchurch_earthquake.png"
+  },
+  "guess": {
+    "question": {
+      "en": "A strong earthquake shakes loose, wet sand. What can happen to an empty tank buried in it?",
+      "vi": "Động đất mạnh làm rung lớp cát tơi, ướt. Một bể chứa rỗng chôn trong đó có thể ra sao?"
+    },
+    "choices": [
+      {
+        "en": "It turns into sand too",
+        "vi": "Nó cũng biến thành cát"
+      },
+      {
+        "en": "It rises to the surface",
+        "vi": "Nó trồi lên mặt đất"
+      },
+      {
+        "en": "It freezes in the ground",
+        "vi": "Nó đóng băng dưới đất"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "For a short time the wet sand behaves like a thick liquid. An empty tank is light, so it floats up like a boat.",
+      "vi": "Trong chốc lát, cát ướt giống một chất lỏng đặc. Bể rỗng thì nhẹ, nên nổi lên như chiếc thuyền."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sand is made of tiny grains. When they lean on each other, you can walk on them.\n\nBut push the grains apart, and the sand flows like water.\n\nIn a science show, air blows up through a box of sand. The sand bubbles like soup! A light ball floats on top. A heavy ball sinks.\n\nA strong earthquake can do it with wet sand. The ground goes soft for a short time, and houses may tilt. That is why builders check the ground first.",
+      "explorer": "Is sand a solid or a liquid? Each grain is solid. But a crowd of grains can do both.\n\nSand holds you up because its grains touch and rub. Take that away, and it runs. Blow air from below through a box of sand, and the grains are lifted a little. Now you can stir the sand like water. Light things float in it and heavy things sink. Engineers call it a fluidized bed.\n\nWater can do the same job. In loose, wet sand, the gaps are full of water. When an earthquake shakes it, the grains try to pack closer, but the water cannot escape fast enough. It pushes them apart, and firm ground turns to thick soup. This is called liquefaction.\n\nIn 2011 it happened in Christchurch, New Zealand, within seconds. Sand and mud came up in gardens and streets.\n\nNot all ground does this. Rock and dry soil do not, and engineers can test for it.",
+      "adult": "A pile of sand stands because of friction. Its weight is passed from grain to grain through countless small contacts. Loosen those contacts, and the same material flows, finds its level and lets objects float.\n\nThe harmless version is found in laboratories and factories. Air is pressed through a layer of sand from below. When the flow is strong enough to carry the weight of the grains, the layer swells and begins to bubble. Such fluidized beds are used to burn fuel evenly, to dry powders and to freeze peas one by one.\n\nThe dangerous version needs three things: loose sand or silt, water in all its gaps, and a strong shock. When an earthquake shakes the ground, the grains try to settle into a tighter packing. The water in between is squeezed and, for a while, carries the load that the grains used to carry. The ground loses its strength.\n\nIn 1964 this destroyed many buildings in Niigata, Japan. In Christchurch, New Zealand, the earthquake of February 2011 brought up around 400,000 metric tons of silt, mainly in the eastern suburbs. An engineer who studied it said that the loosest soil there liquefied within two to four seconds. Heavy buildings can sink or tilt, while empty tanks and pipes rise.\n\nThe risk can be measured and reduced. Soil can be packed down, drained or strengthened, and foundations can reach down to firmer layers. Many countries require builders to consider it.",
+      "deep_dive": "The key idea is over a hundred years old and has a dry name: effective stress. The total weight above a point in the ground is shared between the skeleton of grains and the water in the pores. Only the part carried by the grains produces friction. If the water pressure rises until it carries everything, the friction is gone, and so is the strength.\n\nThat is why loose sand is the problem and dense sand is not. Under shear, loose sand wants to shrink, which squeezes the pore water. Densely packed sand has to expand before its grains can climb over each other, which sucks water in and stiffens it. You can see this at the beach. When you step on firm wet sand, a dry-looking patch appears around your foot, because the water has been drawn into the widened gaps.\n\nThe most vulnerable deposits are young in geological terms, less than about 10,000 years old, with grains of similar size and groundwater near the surface. River plains, deltas and land reclaimed from the sea often fit the description. In San Francisco's Marina District, filled ground did badly in 1989.\n\nLiquefaction leaves traces. Pressurized water carries sand up through cracks and builds small cones known as sand volcanoes or sand boils. Geologists dig for old ones, buried under later layers, and can recognize earthquakes that no one wrote down.\n\nThere is even a small consolation. A liquid cannot pass on the sideways shaking of an earthquake. Once a layer has liquefied, less of the shaking reaches the surface. That does not outweigh the damage from sinking and sliding, but it shows how completely the ground has changed its nature. Once the water has drained away, the same sand is a solid again."
+    },
+    "vi": {
+      "kids": "Cát gồm vô số hạt tí hon. Khi các hạt tựa vào nhau, cát rất vững. Bạn đi lên được.\n\nNhưng nếu có thứ gì đẩy các hạt tách ra thì sao? Chúng trơn tuột, và cát chảy như nước.\n\nTrong một buổi biểu diễn khoa học, người ta thổi khí từ dưới lên qua một thùng cát. Cát sủi bọt như nồi súp! Quả bóng nhẹ nổi lên trên. Quả bóng nặng chìm xuống.\n\nĐộng đất mạnh cũng làm được như vậy với cát ướt. Mặt đất mềm ra trong chốc lát, và nhà có thể bị nghiêng. Vì thế thợ xây phải kiểm tra nền đất trước.",
+      "explorer": "Cát là chất rắn hay chất lỏng? Mỗi hạt cát là chất rắn. Nhưng cả một đám đông hạt cát thì có thể giống cả hai.\n\nCát đỡ được bạn vì các hạt chạm và cọ vào nhau. Không còn điều đó, cát sẽ chảy. Khi thổi khí từ dưới lên qua một thùng cát, các hạt được nâng lên một chút. Lúc này bạn khuấy cát dễ như khuấy nước. Vật nhẹ nổi, vật nặng chìm. Các kỹ sư gọi đó là tầng sôi.\n\nNước cũng làm được việc ấy. Trong cát tơi và ướt, các khe hở đầy nước. Khi động đất làm rung, các hạt muốn xếp sát hơn, nhưng nước không kịp thoát ra. Nước đẩy chúng tách nhau, và nền đất vững chắc biến thành nồi súp đặc. Hiện tượng này gọi là hóa lỏng đất.\n\nNăm 2011, chuyện đó xảy ra ở Christchurch, New Zealand, chỉ trong vài giây. Cát và bùn trào lên trong vườn và trên đường phố.\n\nKhông phải nền đất nào cũng vậy. Đá và đất khô thì không, và các kỹ sư có thể kiểm tra trước.",
+      "adult": "Một đống cát đứng được là nhờ ma sát. Sức nặng truyền từ hạt này sang hạt khác qua vô số điểm chạm nhỏ. Nới lỏng những điểm chạm ấy, cũng chính vật liệu đó sẽ chảy, tự san phẳng và để cho đồ vật nổi lên.\n\nPhiên bản vô hại có trong phòng thí nghiệm và nhà máy. Người ta ép không khí từ dưới lên qua một lớp cát. Khi luồng khí đủ mạnh để đỡ sức nặng của các hạt, lớp cát phồng lên và bắt đầu sủi bọt. Những tầng sôi như thế được dùng để đốt nhiên liệu cho đều, sấy khô bột và đông lạnh từng hạt đậu riêng rẽ.\n\nPhiên bản nguy hiểm cần ba thứ: cát hoặc bùn tơi xốp, nước lấp đầy các khe hở, và một cú rung mạnh. Khi động đất xảy ra, các hạt cố xếp sát lại với nhau. Nước ở giữa bị ép và tạm thời gánh phần sức nặng mà trước đó các hạt gánh. Nền đất mất sức chịu lực.\n\nNăm 1964, hiện tượng này phá hủy nhiều tòa nhà ở Niigata, Nhật Bản. Ở Christchurch, New Zealand, trận động đất tháng 2 năm 2011 đẩy lên khoảng 400.000 tấn bùn cát, chủ yếu ở các khu phía đông. Một kỹ sư nghiên cứu vụ này cho biết lớp đất tơi nhất ở đó hóa lỏng chỉ trong hai đến bốn giây. Nhà nặng có thể lún hoặc nghiêng, còn bể chứa và đường ống rỗng thì trồi lên.\n\nRủi ro này có thể đo và giảm bớt. Người ta đầm chặt, thoát nước hoặc gia cố đất, hay đưa móng xuống tới tầng đất chắc hơn. Nhiều nước buộc người xây dựng phải tính đến nó.",
+      "deep_dive": "Ý tưởng then chốt đã hơn một trăm tuổi và có cái tên khô khan: ứng suất hiệu dụng. Toàn bộ sức nặng phía trên một điểm trong lòng đất được chia cho bộ khung hạt và nước trong các lỗ rỗng. Chỉ phần do các hạt gánh mới tạo ra ma sát. Nếu áp suất nước tăng đến mức gánh hết tất cả, ma sát không còn, và sức chịu lực cũng không còn.\n\nVì vậy, cát tơi mới đáng lo chứ không phải cát chặt. Khi bị trượt, cát tơi có xu hướng co lại và ép nước trong lỗ rỗng. Cát xếp chặt thì phải nở ra trước đã, các hạt mới trèo qua nhau được, nên nó hút nước vào và cứng thêm. Bạn có thể thấy điều này ở bãi biển. Khi bạn giẫm lên cát ướt chắc, quanh bàn chân hiện ra một vệt trông như khô, vì nước đã bị hút vào những khe vừa nở rộng.\n\nNhững lớp đất dễ gặp chuyện nhất là đất trẻ theo nghĩa địa chất, chưa tới khoảng 10.000 năm tuổi, có các hạt cỡ gần như nhau và nước ngầm nằm gần mặt đất. Đồng bằng ven sông, châu thổ và đất lấn biển thường như vậy. Ở khu Marina của San Francisco, nền đất đắp đã chịu thiệt hại nặng năm 1989.\n\nHiện tượng hóa lỏng để lại dấu vết. Nước có áp suất cao mang cát lên qua các khe nứt và đắp thành những chóp nhỏ gọi là núi lửa cát. Các nhà địa chất đào tìm những chóp cổ bị vùi dưới các lớp đất sau này, và nhờ đó nhận ra những trận động đất không ai ghi chép.\n\nThậm chí còn có một chút an ủi. Chất lỏng không truyền được rung lắc theo phương ngang. Khi một lớp đất đã hóa lỏng, rung chấn truyền lên mặt đất sẽ giảm. Điều đó không bù được thiệt hại do lún và trượt, nhưng cho thấy nền đất đã thay đổi bản chất triệt để đến đâu. Khi nước đã thoát đi, cũng chính lớp cát ấy lại là chất rắn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Food factories blow cold air up through peas so that they float and tumble. That way each pea freezes on its own.",
+    "vi": "Nhà máy thực phẩm thổi khí lạnh từ dưới lên để đậu Hà Lan bay lơ lửng. Nhờ vậy mỗi hạt đông lạnh riêng, không dính nhau."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "friction",
+        "vi": "ma sát"
+      },
+      "meaning": {
+        "en": "The rubbing that slows things down when they slide on each other.",
+        "vi": "Sự cọ xát làm các vật chậm lại khi trượt lên nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "liquefaction",
+        "vi": "sự hóa lỏng"
+      },
+      "meaning": {
+        "en": "When solid ground behaves like a liquid for a while.",
+        "vi": "Khi nền đất rắn tạm thời giống như chất lỏng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is blown through a box of sand to make it bubble?",
+        "vi": "Người ta thổi gì qua thùng cát để cát sủi bọt?"
+      },
+      "choices": [
+        {
+          "en": "Air",
+          "vi": "Không khí"
+        },
+        {
+          "en": "Smoke",
+          "vi": "Khói"
+        },
+        {
+          "en": "Sugar",
+          "vi": "Đường"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The air lifts the grains a little, so they no longer hold on to each other.",
+        "vi": "Không khí nâng các hạt lên một chút, nên chúng không còn giữ lấy nhau."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do builders check the ground first?",
+        "vi": "Vì sao thợ xây phải kiểm tra nền đất trước?"
+      },
+      "choices": [
+        {
+          "en": "To look for buried treasure",
+          "vi": "Để tìm kho báu chôn giấu"
+        },
+        {
+          "en": "To choose a color of paint",
+          "vi": "Để chọn màu sơn cho nhà"
+        },
+        {
+          "en": "Wet sand can go soft in a quake",
+          "vi": "Vì động đất làm cát mềm ra"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "If they know about it, they can make the ground firmer or build deeper foundations.",
+        "vi": "Nếu biết trước, họ có thể gia cố đất hoặc làm móng sâu hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-quicksand-works",
+    "what-is-oobleck",
+    "singing-sand-dunes"
+  ],
+  "sources": [
+    {
+      "title": "USGS: What is liquefaction?",
+      "url": "https://www.usgs.gov/faqs/what-liquefaction"
+    },
+    {
+      "title": "RNZ: Liquefaction, lessons from the 2011 Christchurch earthquakes",
+      "url": "https://www.rnz.co.nz/news/ourchangingworld/547251/liquefaction-lessons-from-the-2011-christchurch-earthquakes"
+    },
+    {
+      "title": "Wikipedia: Soil liquefaction",
+      "url": "https://en.wikipedia.org/wiki/Soil_liquefaction"
+    },
+    {
+      "title": "Wikipedia: Fluidized bed",
+      "url": "https://en.wikipedia.org/wiki/Fluidized_bed"
+    },
+    {
+      "title": "Wikipedia: 2011 Christchurch earthquake",
+      "url": "https://en.wikipedia.org/wiki/2011_Christchurch_earthquake"
+    }
+  ]
+}

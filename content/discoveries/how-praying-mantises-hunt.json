@@ -1,0 +1,199 @@
+{
+  "slug": "how-praying-mantises-hunt",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🙏",
+  "title": {
+    "en": "How Praying Mantises Hunt",
+    "vi": "Bọ ngựa săn mồi như thế nào?"
+  },
+  "hook": {
+    "en": "It looks as if it were praying. In truth, it is waiting for lunch!",
+    "vi": "Trông nó như đang cầu nguyện. Thật ra nó đang rình bữa trưa!"
+  },
+  "search": {
+    "en": [
+      "insect",
+      "predator",
+      "front legs",
+      "green",
+      "ambush",
+      "eyes",
+      "camouflage"
+    ],
+    "vi": [
+      "côn trùng",
+      "rình mồi",
+      "chân trước",
+      "màu xanh",
+      "đôi mắt",
+      "thú săn mồi",
+      "ngụy trang"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A green praying mantis holds a fly between its folded front legs. Behind it glows a yellow flower.",
+      "vi": "Con bọ ngựa xanh giữ một con ruồi giữa hai chân trước gập lại. Phía sau là bông hoa vàng rực."
+    },
+    "credit": "Becca, iNaturalist",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/310515273"
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists showed a mantis a 3D movie with a juicy bug in it. What did the mantis do?",
+      "vi": "Các nhà khoa học chiếu cho bọ ngựa xem phim 3D có một con mồi ngon. Nó đã làm gì?"
+    },
+    "choices": [
+      {
+        "en": "It tried to grab the bug",
+        "vi": "Vươn chân ra chộp con mồi"
+      },
+      {
+        "en": "It turned its back to it",
+        "vi": "Quay lưng về phía màn hình"
+      },
+      {
+        "en": "It fell asleep on the spot",
+        "vi": "Ngủ luôn ngay tại chỗ"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The mantis wore tiny 3D glasses. The bug seemed to float right in front of it, so it struck. A flat movie left it cold.",
+      "vi": "Bọ ngựa đeo kính 3D bé xíu. Con mồi như lơ lửng ngay trước mặt nên nó liền ra đòn. Còn phim phẳng thì nó mặc kệ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A praying mantis sits very still. Its front legs are folded, as if it were praying. But it is waiting. Along comes a fly. Snap! The front legs shoot out and hold the fly tight. They are full of sharp little spikes.\n\nHow does it know when the fly is close enough? It uses both eyes together, as you do. Scientists checked this. They gave mantises tiny 3D glasses and showed them a movie. When a bug seemed to float in front of them, the mantises tried to grab it!",
+      "explorer": "A mantis does not run after its food. It sits among leaves and flowers, looks like a part of them and waits. Only its head turns, and in some kinds it can turn almost all the way to the back.\n\nIf an insect comes near, everything goes very fast. In one kind from Madagascar, the strike took between 60 and 290 thousandths of a second. The front legs unfold, reach out and snap shut like a pocketknife. Spikes on both parts keep the prey from slipping out.\n\nTo aim, the mantis must know how far away the prey is. Researchers in Newcastle, England, made a tiny cinema to test this. With beeswax they stuck little glasses on the mantises, one lens blue and one green. When a bug on the screen looked flat, the mantises did nothing. When it seemed to float in front of the screen, they struck out at it.",
+      "adult": "For a long time, the strike of a mantis was thought to be like a mousetrap. Once released, it always runs the same way. Many animals that lie in wait really do work like this. The mantis shrimp and some frogs load a kind of spring, and a spring cannot change its mind.\n\nIn 2020, two researchers in England looked more closely. They moved beads, flies and young crickets past Madagascan marbled mantises at three speeds and filmed the strikes. When the prey was fast, so was the strike. When it was slow, the mantis took more time, and sometimes it stopped in the middle, legs already raised, and only then finished the grab. In some cases it gave up altogether. The slower strikes hit just as often as the fast ones.\n\nSo the mantis watches while it strikes. That does not mean it does math, one of the researchers stressed. We do not calculate either when we catch a ball.\n\nThe hunter is also hunted. At night, bats go after flying mantises. Many species can hear the high calls of bats, which our ears miss. If the calls come faster and faster, some let themselves drop in a spiral toward the ground.\n\nAnd yes, females sometimes eat the male after mating. It is far from the rule, though. In one Chinese species, 83 percent of males got away from a meeting unharmed.",
+      "deep_dive": "Close one eye and try to touch the tips of two pencils together. It is harder than with both eyes open, because each eye sees a slightly different picture, and the brain works out distance from the difference. This is called stereo vision. Monkeys, cats, horses, owls and toads have it. Among insects, it had been shown only in mantises when the team in Newcastle reported on it in 2018.\n\nBut do mantises see in 3D the way we do? To find out, the researchers used patterns of dots, which are also used to test people. Our brain compares the details of both pictures and looks for matching parts. If the two pictures have too little in common, we lose the sense of depth.\n\nMantises did not mind. Even when the dots for the left and right eye were completely different, they judged the distance correctly, as long as something was moving in the same place for both eyes. They do not seem to ask what the pictures look like. They ask where something is changing.\n\nFor a hunter that takes only moving prey, this is enough. It would fail with a photo, but a mantis has no use for photos. The researchers think that the whole system answers a single question: is there something at the right distance to catch?\n\nThat also interests engineers. Matching two detailed pictures takes a lot of computing power. A mantis manages with a tiny brain. A small robot or drone with a weak battery might use the same shortcut. The experiments do not yet show how the nerve cells do it, and only a few of the more than 2,400 species of mantises have been tested. But they remind us that nature can solve the same problem in more than one way."
+    },
+    "vi": {
+      "kids": "Con bọ ngựa ngồi im phăng phắc. Hai chân trước gập lại như đang cầu nguyện. Nhưng thật ra nó đang rình. Một con ruồi bay tới. Phập! Hai chân trước phóng ra, giữ chặt con ruồi. Trên chân đầy những chiếc gai nhọn nhỏ xíu.\n\nLàm sao nó biết con ruồi đã đủ gần? Nó dùng cả hai mắt cùng lúc, giống như bạn. Các nhà khoa học đã kiểm tra điều này. Họ đeo cho bọ ngựa kính 3D tí hon rồi chiếu phim. Khi con mồi như lơ lửng ngay trước mặt, bọ ngựa liền vươn chân ra chộp!",
+      "explorer": "Bọ ngựa không chạy đuổi theo thức ăn. Nó ngồi giữa lá và hoa, trông như một phần của chúng, rồi chờ. Chỉ có cái đầu là xoay, và ở vài loài, đầu xoay được gần như ra tận phía sau.\n\nKhi có côn trùng đến gần, mọi chuyện diễn ra rất nhanh. Ở một loài sống tại Madagascar, cú ra đòn chỉ kéo dài từ 60 đến 290 phần nghìn giây. Hai chân trước mở ra, vươn tới rồi gập lại như con dao xếp. Gai ở cả hai phần chân giữ cho con mồi không tuột ra.\n\nMuốn chộp trúng, bọ ngựa phải biết con mồi ở cách bao xa. Để kiểm tra, các nhà nghiên cứu ở Newcastle, nước Anh, làm một rạp chiếu phim tí hon. Họ dùng sáp ong gắn cho bọ ngựa cặp kính nhỏ, một mắt màu xanh lam, một mắt màu xanh lục. Khi con mồi trên màn hình trông phẳng lì, bọ ngựa chẳng làm gì. Khi nó như lơ lửng trước màn hình, bọ ngựa ra đòn ngay.",
+      "adult": "Suốt một thời gian dài, người ta nghĩ cú ra đòn của bọ ngựa giống như chiếc bẫy chuột. Một khi đã bật thì lúc nào cũng như nhau. Nhiều con vật chuyên rình mồi đúng là hoạt động như vậy. Tôm tít và một số loài ếch nạp sẵn một thứ giống lò xo, mà lò xo thì không thể đổi ý.\n\nNăm 2020, hai nhà nghiên cứu ở Anh đã xem xét kỹ hơn. Họ cho hạt nhựa, ruồi và dế non di chuyển ngang qua trước mặt bọ ngựa vân đá Madagascar với ba tốc độ, rồi quay phim các cú ra đòn. Con mồi nhanh thì đòn cũng nhanh. Con mồi chậm thì bọ ngựa thong thả hơn, đôi khi còn dừng lại giữa chừng, chân đã giơ lên, rồi mới chộp nốt. Có lúc nó bỏ cuộc luôn. Những cú đòn chậm vẫn trúng nhiều như những cú nhanh.\n\nVậy là bọ ngựa vừa ra đòn vừa quan sát. Một nhà nghiên cứu nhấn mạnh rằng như thế không có nghĩa là nó biết làm toán. Khi bắt bóng, chúng ta cũng đâu có tính toán.\n\nKẻ đi săn cũng bị săn. Ban đêm, dơi đuổi theo những con bọ ngựa đang bay. Nhiều loài nghe được tiếng kêu rất cao của dơi mà tai người không nghe thấy. Khi tiếng kêu dồn dập hơn, vài loài thả mình rơi xoáy xuống đất.\n\nVà đúng là đôi khi con cái ăn thịt con đực sau khi giao phối. Nhưng chuyện đó không phải lúc nào cũng xảy ra. Ở một loài bọ ngựa Trung Quốc, 83 phần trăm con đực thoát được an toàn sau một lần gặp gỡ.",
+      "deep_dive": "Bạn hãy nhắm một mắt rồi thử chạm hai đầu bút chì vào nhau. Việc này khó hơn khi mở cả hai mắt, vì mỗi mắt nhìn thấy một hình hơi khác, và não dựa vào chỗ khác nhau để đoán khoảng cách. Đó gọi là thị giác lập thể. Khỉ, mèo, ngựa, cú và cóc đều có. Trong thế giới côn trùng, khi nhóm nghiên cứu ở Newcastle công bố kết quả năm 2018, khả năng này mới chỉ được chứng minh ở bọ ngựa.\n\nNhưng bọ ngựa có nhìn 3D giống chúng ta không? Để tìm hiểu, các nhà nghiên cứu dùng những mẫu hình gồm nhiều chấm, vốn cũng dùng để kiểm tra người. Não chúng ta so sánh các chi tiết trong hai hình và tìm những phần khớp nhau. Nếu hai hình có quá ít điểm chung, ta mất cảm giác về chiều sâu.\n\nBọ ngựa thì không hề gì. Ngay cả khi các chấm dành cho mắt trái và mắt phải hoàn toàn khác nhau, chúng vẫn đoán đúng khoảng cách, miễn là có thứ gì đó chuyển động ở cùng một chỗ đối với cả hai mắt. Dường như chúng không hỏi hai hình trông ra sao. Chúng hỏi chỗ nào đang thay đổi.\n\nVới một thợ săn chỉ bắt con mồi đang cử động, như thế là đủ. Trước một tấm ảnh thì cách này vô dụng, nhưng bọ ngựa cần ảnh để làm gì. Các nhà nghiên cứu cho rằng cả hệ thống này chỉ trả lời một câu hỏi duy nhất: có thứ gì ở đúng tầm chộp không?\n\nĐiều đó cũng làm các kỹ sư quan tâm. So khớp hai bức hình nhiều chi tiết đòi hỏi rất nhiều sức tính toán. Bọ ngựa làm được với bộ não tí hon. Một robot nhỏ hay máy bay không người lái có pin yếu biết đâu cũng dùng được lối tắt ấy. Các thí nghiệm chưa cho biết tế bào thần kinh làm điều đó ra sao, và mới chỉ vài loài trong hơn 2.400 loài bọ ngựa được thử. Nhưng chúng nhắc ta rằng thiên nhiên có thể giải cùng một bài toán theo nhiều cách."
+    }
+  },
+  "didYouKnow": {
+    "en": "A mantis can change its mind in the middle of a strike. If the prey is slow, it may stop for a tiny moment and then grab, or it gives up.",
+    "vi": "Bọ ngựa có thể đổi ý ngay giữa cú ra đòn. Nếu con mồi chậm, nó có thể dừng lại một thoáng rồi mới chộp, hoặc bỏ cuộc."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "prey",
+        "vi": "con mồi"
+      },
+      "meaning": {
+        "en": "An animal that is caught and eaten by another animal.",
+        "vi": "Con vật bị con khác bắt ăn thịt."
+      }
+    },
+    {
+      "term": {
+        "en": "strike",
+        "vi": "cú ra đòn"
+      },
+      "meaning": {
+        "en": "A very quick attack.",
+        "vi": "Cú tấn công rất nhanh."
+      }
+    },
+    {
+      "term": {
+        "en": "3D glasses",
+        "vi": "kính 3D"
+      },
+      "meaning": {
+        "en": "Glasses that make a movie look as if things stand out from the screen.",
+        "vi": "Loại kính khiến hình trong phim như nổi ra khỏi màn hình."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the spikes on the front legs do?",
+        "vi": "Những chiếc gai trên chân trước dùng để làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They comb the wings",
+          "vi": "Chải đôi cánh"
+        },
+        {
+          "en": "They play a loud song",
+          "vi": "Tạo ra tiếng kêu to"
+        },
+        {
+          "en": "They hold the prey tight",
+          "vi": "Giữ chặt con mồi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The legs snap shut, and the spikes keep the prey from slipping out.",
+        "vi": "Hai chân gập lại, và gai giữ cho con mồi không tuột ra."
+      }
+    },
+    {
+      "question": {
+        "en": "How does a mantis catch its food?",
+        "vi": "Bọ ngựa bắt thức ăn bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It digs a hole as a trap",
+          "vi": "Đào hố làm bẫy"
+        },
+        {
+          "en": "It waits and grabs",
+          "vi": "Ngồi rình rồi chộp"
+        },
+        {
+          "en": "It chases it for hours",
+          "vi": "Rượt đuổi hàng giờ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It sits very still until something tasty comes close.",
+        "vi": "Nó ngồi im phăng phắc cho đến khi có thứ ngon đến gần."
+      }
+    }
+  ],
+  "related": [
+    "how-dragonflies-catch-prey",
+    "how-mantis-shrimp-punch",
+    "how-stick-insects-hide",
+    "how-your-eyes-see"
+  ],
+  "sources": [
+    {
+      "title": "Newcastle University: Tiny glasses confirm 3D vision in insects",
+      "url": "https://www.ncl.ac.uk/press/articles/archive/2016/01/3dglassesformantises"
+    },
+    {
+      "title": "Newcastle University: New 3D vision discovered in praying mantis",
+      "url": "https://www.ncl.ac.uk/press/articles/archive/2018/02/newformof3dvisiondiscoveredinprayingmantis/"
+    },
+    {
+      "title": "Dryad: Prey speed influences the raptorial strike",
+      "url": "https://datadryad.org/dataset/doi:10.5061/dryad.59zw3r244"
+    },
+    {
+      "title": "Live Science: High-speed video shows a mantis strike",
+      "url": "https://livescience.com/mantis-strikes-deadly-precision-video.html"
+    },
+    {
+      "title": "Wikipedia: Mantis",
+      "url": "https://en.wikipedia.org/wiki/Mantis"
+    }
+  ]
+}
