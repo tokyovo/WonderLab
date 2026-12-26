@@ -45,27 +45,27 @@
   },
   "guess": {
     "question": {
-      "en": "On the space station everyone floats, so a bathroom scale shows nothing. How do astronauts check their bodies?",
-      "vi": "Trên trạm vũ trụ ai cũng lơ lửng, nên cân sức khỏe chẳng chỉ gì cả. Phi hành gia đo cơ thể bằng cách nào?"
+      "en": "How can you tell a raw egg from a boiled one without opening it?",
+      "vi": "Làm sao biết trứng nào sống, trứng nào đã luộc mà không cần đập ra?"
     },
     "choices": [
       {
-        "en": "They stand on a scale on the ceiling",
-        "vi": "Họ đứng lên một cái cân gắn trên trần"
+        "en": "The raw egg is always lighter",
+        "vi": "Trứng sống luôn nhẹ hơn"
       },
       {
-        "en": "Springs move them, and a machine times it",
-        "vi": "Lò xo làm họ chuyển động, máy đo lại"
+        "en": "The raw egg has a darker shell",
+        "vi": "Trứng sống có vỏ sẫm màu hơn"
       },
       {
-        "en": "They wait until they are back on Earth",
-        "vi": "Họ đợi đến khi trở về Trái Đất"
+        "en": "The raw egg is harder to spin",
+        "vi": "Trứng sống khó xoay hơn"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "why": {
-      "en": "The more there is of you, the harder it is to get you moving. That works even when you float!",
-      "vi": "Cơ thể càng nhiều chất thì càng khó làm cho chuyển động. Điều này đúng cả khi bạn đang lơ lửng!"
+      "en": "The liquid inside a raw egg doesn't turn right along with the shell. It lags behind, and that slows the egg down.",
+      "vi": "Phần lỏng trong trứng sống không quay ngay theo vỏ. Nó chậm hơn, và điều đó làm quả trứng quay chậm lại."
     }
   },
   "body": {
@@ -146,27 +146,27 @@
     },
     {
       "question": {
-        "en": "How can you tell a raw egg from a boiled one without opening it?",
-        "vi": "Làm sao biết trứng nào sống, trứng nào đã luộc mà không cần đập ra?"
+        "en": "On the space station everyone floats, so a bathroom scale shows nothing. How do astronauts check their bodies?",
+        "vi": "Trên trạm vũ trụ ai cũng lơ lửng, nên cân sức khỏe chẳng chỉ gì cả. Phi hành gia đo cơ thể bằng cách nào?"
       },
       "choices": [
         {
-          "en": "The raw egg is always lighter",
-          "vi": "Trứng sống luôn nhẹ hơn"
+          "en": "They stand on a scale on the ceiling",
+          "vi": "Họ đứng lên một cái cân gắn trên trần"
         },
         {
-          "en": "The raw egg has a darker shell",
-          "vi": "Trứng sống có vỏ sẫm màu hơn"
+          "en": "Springs move them, and a machine times it",
+          "vi": "Lò xo làm họ chuyển động, máy đo lại"
         },
         {
-          "en": "The raw egg is harder to spin",
-          "vi": "Trứng sống khó xoay hơn"
+          "en": "They wait until they are back on Earth",
+          "vi": "Họ đợi đến khi trở về Trái Đất"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "The liquid inside a raw egg doesn't turn right along with the shell. It lags behind, and that slows the egg down.",
-        "vi": "Phần lỏng trong trứng sống không quay ngay theo vỏ. Nó chậm hơn, và điều đó làm quả trứng quay chậm lại."
+        "en": "The more there is of you, the harder it is to get you moving. That works even when you float!",
+        "vi": "Cơ thể càng nhiều chất thì càng khó làm cho chuyển động. Điều này đúng cả khi bạn đang lơ lửng!"
       }
     }
   ],
