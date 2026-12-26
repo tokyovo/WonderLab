@@ -1,0 +1,192 @@
+{
+  "slug": "why-butterflies-have-colors",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🦋",
+  "title": {
+    "en": "Why are butterflies so colourful?",
+    "vi": "Vì sao cánh bướm nhiều màu đến thế?"
+  },
+  "hook": {
+    "en": "The brightest blue wings have no blue paint in them.",
+    "vi": "Đôi cánh xanh rực nhất lại không hề có sắc tố xanh."
+  },
+  "search": {
+    "en": [
+      "blue morpho",
+      "wing patterns",
+      "camouflage",
+      "iridescent",
+      "peacock butterfly",
+      "monarch",
+      "insects"
+    ],
+    "vi": [
+      "bướm xanh",
+      "hoa văn cánh",
+      "ngụy trang",
+      "óng ánh",
+      "bướm chúa",
+      "mắt giả",
+      "côn trùng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A blue morpho butterfly with open wings, bright blue in the middle and dark brown at the edges, rests on a leaf",
+      "vi": "Bướm morpho xanh xòe cánh đậu trên lá, giữa cánh xanh rực, viền cánh nâu sẫm"
+    },
+    "credit": "Rene Mensen",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Morpho_butterfly_(Morpho_peleides)_wings_open.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What makes a blue morpho butterfly look blue?",
+      "vi": "Điều gì làm bướm morpho xanh có màu xanh?"
+    },
+    "choices": [
+      {
+        "en": "Blue juice from the flowers it visits",
+        "vi": "Nước màu xanh từ những bông hoa nó đậu"
+      },
+      {
+        "en": "Tiny shapes on its wings that play with light",
+        "vi": "Những hình tí hon trên cánh làm đổi ánh sáng"
+      },
+      {
+        "en": "The blue sky shining through its thin wings",
+        "vi": "Trời xanh chiếu xuyên qua đôi cánh mỏng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Its wing scales have ridges and layers far too small to see. They send blue light back to your eyes.",
+      "vi": "Vảy cánh có những gờ và lớp nhỏ đến mức mắt không thấy được. Chúng hắt ánh sáng xanh về phía mắt bạn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A butterfly's wing is covered with thousands of tiny scales. They lie in rows, like roof tiles. Each has its own colour. Together they make a picture!\n\nSome scales are coloured like paint. But the blue morpho has a trick. Its scales have tiny shapes that bounce blue light at you.\n\nWhat are the colours for? Some help a butterfly to find a mate. Some say: \"I taste bad!\" And the peacock butterfly has big spots like eyes. When it opens its wings, a hungry bird may get a fright.",
+      "explorer": "Butterflies belong to a group of insects whose name, Lepidoptera, means \"scaly wings\". Every scale is a single flat cell, and each carries one colour, like a dot in a printed picture.\n\nThere are two ways to make colour. The first is pigment, which works like paint. Melanin gives black and brown. Other pigments give yellow and orange.\n\nThe second is structure. The blue morpho's scales have ridges and thin layers, much finer than a hair. Light bounces off each layer, and the blue waves add up. Tilt the wing and the shine changes.\n\nColours have jobs. The orange of a monarch warns birds that it tastes awful. The brown underside of a morpho hides it when it rests.\n\nPeacock butterflies flash their eyespots. In one experiment with small birds, only 1 of 34 butterflies with spots was killed. When the spots were painted over, 13 of 20 were.",
+      "adult": "Touch a butterfly's wing and a fine dust stays on your finger. The dust is the colour. It is made of scales, each a flattened cell about a twentieth of a millimetre wide, laid in overlapping rows.\n\nMany get their colour from pigments. Blue is different. Few animals can make a blue pigment, and the blue morpho of tropical America relies on architecture instead. Its scales carry rows of ridges, built up in layers like tiny shelves, above a thin, smooth film. Both reflect blue light strongly. Some of its scales also contain dark melanin, which soaks up stray light and makes the blue look deeper.\n\nWhat is all this for? Several things at once. A morpho in flight shows flashing blue above and dull brown below, which may make it hard for a bird to follow. Other butterflies use colour to recognise a partner. Monarchs advertise that they are poisonous.\n\nOne of the clearest tests concerns the European peacock butterfly, which is not poisonous at all. In 2005 researchers offered live ones to blue tits. Of 34 whose eyespots were visible, one was killed. Of 20 whose spots had been painted over, 13 were.\n\nWhether such spots work because they look like eyes, or just because they are large and startling, is still discussed.\n\nWings are best admired without touching, because the scales come off so easily.",
+      "deep_dive": "For a long time the morpho's blue was credited to the ridges on its scales alone. Seen from the side, a ridge looks like a fir tree, with thin plates of chitin separated by air. Light reflected from successive plates adds up for blue wavelengths and largely cancels for others. In 2016 researchers measured single scales from three morpho species and found that the smooth lower layer matters too. It acts as a thin film, like the skin of a soap bubble. In Morpho epistrophus, a pale species, the ridges are simple and the film plays a large part.\n\nPigment and structure often act together. In the Purple Tip butterfly, blue from structure and red from pigment mix in the same scale.\n\nHow does a wing know where to put each colour? For years, one gene called cortex seemed to be the answer. Again and again, in species after species, differences between dark and light forms were traced to the same stretch of DNA, and cortex lay inside it. In 2024 two teams showed that the gene was only a bystander. The real switch in that region is a long RNA called ivory, which is never translated into protein. A tiny piece cut from it, mir-193, turns down several pigment genes. When ivory was disabled, dark scales turned white or pale.\n\nColour is not the only task of a scale. In 2020 a study showed that wings are living tissue, with veins, nerves and scent organs that must not overheat. Scales over these parts give off heat better than the rest of the wing. Another study found that butterflies from warm climates have wings that radiate more heat than those from cool ones.\n\nSo a pattern is always a compromise between hiding, warning, courting and keeping cool. Bear in mind, too, that it did not evolve for our eyes. Many butterflies and birds also see ultraviolet, and to them a wing may carry marks that we miss."
+    },
+    "vi": {
+      "kids": "Cánh bướm phủ hàng nghìn chiếc vảy tí hon. Chúng xếp thành hàng, giống như ngói trên mái nhà. Mỗi chiếc vảy có một màu riêng. Ghép lại, chúng tạo thành cả một bức tranh!\n\nCó những chiếc vảy mang màu giống như sơn. Nhưng bướm morpho xanh thì có mẹo riêng. Vảy của nó có những hình tí hon hắt ánh sáng xanh về phía bạn. Thế là nó lấp lánh!\n\nMàu sắc để làm gì? Có màu giúp bướm tìm bạn. Có màu nói rằng: \"Tôi dở lắm, đừng ăn!\" Còn bướm mắt công có những đốm to giống như mắt. Khi nó mở cánh ra, một con chim đói có thể giật mình.",
+      "explorer": "Bướm thuộc nhóm côn trùng có tên là bộ Cánh vẩy, nghĩa là cánh có phủ vảy. Mỗi chiếc vảy là một tế bào dẹt, mang một màu, giống như một chấm mực trong bức ảnh in.\n\nCó hai cách tạo ra màu. Cách thứ nhất là sắc tố, hoạt động như sơn. Melanin cho màu đen và nâu. Các sắc tố khác cho màu vàng và cam.\n\nCách thứ hai là cấu trúc. Vảy của bướm morpho xanh có những gờ và lớp mỏng, mảnh hơn sợi tóc rất nhiều. Ánh sáng phản xạ từ từng lớp, và các sóng ánh sáng xanh cộng lại với nhau. Khi nghiêng cánh, độ óng ánh thay đổi.\n\nMàu sắc có nhiệm vụ của nó. Màu cam của bướm chúa cảnh báo chim rằng nó có vị rất tệ. Mặt dưới màu nâu của bướm morpho giúp nó ẩn mình khi đậu.\n\nBướm mắt công thì xòe những đốm mắt của mình ra. Trong một thí nghiệm với loài chim nhỏ, chỉ 1 trong 34 con bướm còn đốm mắt bị giết. Khi đốm mắt bị tô che đi, con số là 13 trong 20.",
+      "adult": "Chạm vào cánh bướm, bạn sẽ thấy một lớp bụi mịn dính trên ngón tay. Lớp bụi ấy chính là màu sắc. Đó là những chiếc vảy, mỗi chiếc là một tế bào dẹt rộng chừng một phần hai mươi mi-li-mét, xếp gối lên nhau thành hàng.\n\nNhiều chiếc vảy có màu nhờ sắc tố. Màu xanh lam thì khác. Rất ít động vật tạo được sắc tố xanh lam, nên bướm morpho xanh ở châu Mỹ nhiệt đới dựa vào kiến trúc. Vảy của nó có những hàng gờ, mỗi gờ gồm nhiều lớp như những kệ sách tí hon, nằm trên một màng mỏng nhẵn. Cả hai đều phản xạ mạnh ánh sáng xanh. Một số vảy còn chứa melanin sẫm màu, hút bớt ánh sáng thừa và làm màu xanh trông sâu hơn.\n\nTất cả những thứ này để làm gì? Để làm nhiều việc cùng lúc. Khi bay, bướm morpho để lộ mặt trên xanh lóe sáng rồi lại đến mặt dưới nâu xỉn, có lẽ vì thế mà chim khó bám theo. Nhiều loài khác dùng màu để nhận ra bạn đời. Bướm chúa thì quảng cáo rằng mình có độc.\n\nMột trong những thí nghiệm rõ ràng nhất là về bướm mắt công châu Âu, loài hoàn toàn không độc. Năm 2005, các nhà nghiên cứu thả những con bướm sống cho chim sẻ ngô xanh. Trong 34 con còn nhìn thấy đốm mắt, một con bị giết. Trong 20 con bị tô che đốm mắt, 13 con bị giết.\n\nNhững đốm ấy có tác dụng vì trông giống mắt, hay chỉ vì chúng to và gây giật mình? Điều này vẫn còn được bàn luận.\n\nNgắm cánh bướm thì tốt nhất đừng chạm vào, vì vảy rất dễ rụng.",
+      "deep_dive": "Suốt một thời gian dài, người ta cho rằng màu xanh của bướm morpho chỉ đến từ các gờ trên vảy. Nhìn ngang, mỗi gờ giống một cây thông, gồm những phiến kitin mỏng cách nhau bởi không khí. Với bước sóng xanh lam, ánh sáng phản xạ từ các phiến liên tiếp cộng lại, còn với các bước sóng khác thì phần lớn triệt tiêu nhau. Năm 2016, các nhà nghiên cứu đo từng chiếc vảy của ba loài morpho và thấy rằng lớp nhẵn bên dưới cũng quan trọng. Nó hoạt động như một màng mỏng, giống lớp màng của bong bóng xà phòng. Ở Morpho epistrophus, một loài có màu nhạt, các gờ khá đơn giản và lớp màng đóng vai trò lớn.\n\nSắc tố và cấu trúc thường phối hợp với nhau. Ở loài bướm đầu cánh tím Colotis regina, màu xanh do cấu trúc và màu đỏ do sắc tố hòa vào nhau trên cùng một chiếc vảy.\n\nLàm sao chiếc cánh biết phải đặt màu nào ở đâu? Nhiều năm liền, một gen tên là cortex có vẻ là câu trả lời. Ở hết loài này đến loài khác, sự khác nhau giữa dạng sẫm và dạng nhạt đều dẫn về cùng một đoạn ADN, và cortex nằm trong đoạn ấy. Năm 2024, hai nhóm nghiên cứu cho thấy gen này chỉ tình cờ đứng cạnh hiện trường. Công tắc thật sự trong vùng đó là một ARN dài tên là ivory, loại ARN không bao giờ được dịch mã thành protein. Một mảnh nhỏ cắt ra từ nó, mir-193, kìm bớt nhiều gen sắc tố. Khi ivory bị vô hiệu hóa, vảy sẫm chuyển sang trắng hoặc nhạt màu.\n\nTạo màu không phải nhiệm vụ duy nhất của vảy. Năm 2020, một nghiên cứu cho thấy cánh bướm là mô sống, có gân cánh, dây thần kinh và cơ quan tỏa mùi, những thứ không được để quá nóng. Vảy ở các chỗ này tỏa nhiệt tốt hơn phần còn lại của cánh. Một nghiên cứu khác nhận thấy bướm ở vùng khí hậu ấm có cánh tỏa nhiệt nhiều hơn bướm ở vùng lạnh.\n\nVậy nên mỗi hoa văn luôn là sự dung hòa giữa ẩn nấp, cảnh báo, tìm bạn đời và giữ mát. Cũng nên nhớ rằng nó không tiến hóa để cho mắt người ngắm. Nhiều loài bướm và chim còn thấy được tia cực tím, và với chúng, đôi cánh có thể mang những dấu hiệu mà ta bỏ lỡ."
+    }
+  },
+  "didYouKnow": {
+    "en": "The underside of a blue morpho is brown. When it lands and closes its wings, the bright blue seems to vanish.",
+    "vi": "Mặt dưới cánh của bướm morpho xanh có màu nâu. Khi nó đậu và khép cánh, màu xanh rực rỡ như biến mất."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pigment",
+        "vi": "sắc tố"
+      },
+      "meaning": {
+        "en": "A coloured substance, such as the one that makes hair dark.",
+        "vi": "Chất có màu, ví dụ như chất làm cho tóc sẫm màu."
+      }
+    },
+    {
+      "term": {
+        "en": "scale",
+        "vi": "vảy"
+      },
+      "meaning": {
+        "en": "A tiny flat plate. Thousands of them cover a butterfly's wing.",
+        "vi": "Miếng dẹt rất nhỏ. Cánh bướm được phủ hàng nghìn miếng như vậy."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What covers a butterfly's wings?",
+        "vi": "Cánh bướm được phủ bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Tiny scales",
+          "vi": "Vảy tí hon"
+        },
+        {
+          "en": "Soft feathers",
+          "vi": "Lông vũ mềm"
+        },
+        {
+          "en": "Thin paper",
+          "vi": "Giấy mỏng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They lie in rows like roof tiles, and each has its own colour.",
+        "vi": "Chúng xếp thành hàng như ngói, và mỗi chiếc có một màu riêng."
+      }
+    },
+    {
+      "question": {
+        "en": "What do the big spots of the peacock butterfly look like?",
+        "vi": "Những đốm to của bướm mắt công trông giống gì?"
+      },
+      "choices": [
+        {
+          "en": "Flowers",
+          "vi": "Bông hoa"
+        },
+        {
+          "en": "Raindrops",
+          "vi": "Giọt mưa"
+        },
+        {
+          "en": "Eyes",
+          "vi": "Đôi mắt"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "In a test, small birds killed far fewer butterflies when these spots could be seen.",
+        "vi": "Trong một thí nghiệm, chim nhỏ giết ít bướm hơn hẳn khi nhìn thấy những đốm này."
+      }
+    }
+  ],
+  "related": [
+    "how-caterpillars-become-butterflies",
+    "how-poison-frogs-get-poison",
+    "how-cobras-make-hoods"
+  ],
+  "sources": [
+    {
+      "title": "Journal of Comparative Physiology A: Iridescence of Morpho wing scales (Giraldo and Stavenga, 2016)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4841846/"
+    },
+    {
+      "title": "KQED: What gives the Morpho butterfly its magnificent blue?",
+      "url": "https://www.kqed.org/science/24552/what-gives-the-morpho-butterfly-its-magnificent-blue"
+    },
+    {
+      "title": "Proceedings B: Peacock butterfly defence against blue tits (Vallin and others, 2005)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16024383/"
+    },
+    {
+      "title": "Science: A microRNA is the effector gene (Tian and others, 2024)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39636974/"
+    },
+    {
+      "title": "Nature Communications: The living wings of butterflies (Tsai and others, 2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31992708/"
+    },
+    {
+      "title": "Wikipedia: Butterfly",
+      "url": "https://en.wikipedia.org/wiki/Butterfly"
+    }
+  ]
+}
