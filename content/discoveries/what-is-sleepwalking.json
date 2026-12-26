@@ -1,0 +1,208 @@
+{
+  "slug": "what-is-sleepwalking",
+  "category": "human_body",
+  "color": "night",
+  "icon": "🌙",
+  "title": {
+    "en": "What Is Sleepwalking?",
+    "vi": "Mộng du là gì?"
+  },
+  "hook": {
+    "en": "Some people get dressed and walk through the house without really waking up!",
+    "vi": "Có người mặc quần áo rồi đi khắp nhà mà chẳng hề tỉnh hẳn!"
+  },
+  "search": {
+    "en": [
+      "sleep",
+      "night",
+      "bedtime",
+      "dream",
+      "walking",
+      "deep sleep",
+      "somnambulism"
+    ],
+    "vi": [
+      "giấc ngủ",
+      "ban đêm",
+      "đi trong lúc ngủ",
+      "giấc mơ",
+      "ngủ say",
+      "miên hành",
+      "nói mớ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a child in striped pajamas standing in a dark bedroom with a blank look. A parent gently leads the child back to bed",
+      "vi": "Hình vẽ một bạn nhỏ mặc đồ ngủ kẻ sọc đứng trong phòng tối, vẻ mặt ngơ ngác. Người lớn nhẹ nhàng dắt bạn ấy về giường"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What do a sleepwalker's eyes usually look like?",
+      "vi": "Mắt của người mộng du thường thế nào?"
+    },
+    "choices": [
+      {
+        "en": "They are open",
+        "vi": "Mở"
+      },
+      {
+        "en": "They are shut tight",
+        "vi": "Nhắm nghiền"
+      },
+      {
+        "en": "They blink very fast",
+        "vi": "Chớp lia lịa"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The eyes are open, but the face looks blank. In cartoons it is often wrong!",
+      "vi": "Mắt mở, nhưng nét mặt đờ ra. Phim hoạt hình hay vẽ sai đấy!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It is night. A child gets out of bed and walks across the room. The eyes are open. But the child does not answer!\n\nThis is called sleepwalking. The body can move, but the brain is not fully awake. It happens to many children, mostly soon after they fall asleep. Most of them grow out of it.\n\nWhat can you do? Fetch a grown-up. They gently lead the sleepwalker back to bed.\n\nIn the morning the child usually knows nothing about it. Nobody does it on purpose, so please do not laugh!",
+      "explorer": "A sleepwalker sits up, gets out of bed, and maybe walks through the home. The eyes are usually open, but the face looks empty. If you ask something, you often get no real answer.\n\nIt comes from deep sleep, usually in the first part of the night. The brain wakes up only partly. The parts for moving are working, while other parts sleep on. After a few minutes most sleepwalkers go back to bed. The next day they rarely remember it.\n\nSleepwalking runs in families. Being very tired, having a fever, or feeling stressed can also bring it on.\n\nWhat helps? Adults close windows and doors and keep the floor clear. A child who sleepwalks should not sleep in the top bunk. If you see somebody sleepwalking, get an adult, who can guide them gently back to bed. A sudden wake-up can frighten and confuse them.",
+      "adult": "Awake or asleep: that sounds like a clear choice. Sleepwalkers show that it is not. They partly wake from deep sleep. They can walk, get dressed, or open doors, but they do not properly take in what is around them, and later they usually remember nothing.\n\nIt happens mostly in children. When researchers pooled 51 studies in 2016, about 5 in 100 children had walked in their sleep within a year, compared with 1 or 2 in 100 adults. The authors asked for caution, because the studies were done in very different ways.\n\nFamilies can do a lot. The British health service NHS advises keeping windows and doors closed, clearing away things to trip over, and locking up sharp objects. Stairs need a gate, and the top bunk is not a place for a sleepwalking child. Regular bedtimes and enough sleep help too.\n\nAnd in the moment itself? Lead the person calmly back to bed. Waking is not forbidden, but it should be done gently, because people who are startled out of deep sleep can be confused, scared, or angry.\n\nMost children have outgrown it by their teens and need no treatment. See a doctor if it happens often, if somebody could get hurt, or if there is great tiredness during the day or pauses in breathing at night.",
+      "deep_dive": "For a long time sleepwalking was thought of as a faulty awakening. Today many researchers see it as a mixture: parts of the brain are awake while others are in deep sleep.\n\nA first hint came in 2000. A team managed to take a brain scan of one man while he was sleepwalking. Some pathways were active, while other areas that normally light up on waking stayed quiet. One person is not much evidence. But later measurements, some with electrodes, pointed the same way. Regions for movement and feelings behave as if awake, while a network at the front and top of the brain goes on sleeping. It is needed for things such as planning and judging.\n\nIt also seems that sleepwalkers are not always without thoughts. Some of them, when asked, report short dreamlike scenes that fit what they did. So the old rule that nothing at all is going on in their minds no longer holds for everyone.\n\nGenes appear to play a part. In a study from Quebec in Canada, 1,940 children were followed over many years. Of those whose parents had never sleepwalked, about 23 in 100 did it at some time in childhood. With one sleepwalking parent it was 47, and with two it was 61. At the age of ten it was most common. These figures come from questionnaires filled in by mothers, and other studies count fewer children.\n\nWhat sets off a particular night is not known exactly. Two things seem to come together: something that makes sleep deeper, such as too little of it the night before, and something that disturbs it, such as noise or a fever. This is why the best advice is also the simplest: go to bed at regular times and sleep long enough."
+    },
+    "vi": {
+      "kids": "Đêm khuya. Một bạn nhỏ ra khỏi giường và đi ngang qua phòng. Mắt bạn ấy mở. Nhưng hỏi thì bạn ấy không trả lời!\n\nĐó gọi là mộng du. Cơ thể cử động được, nhưng não chưa tỉnh hẳn. Nhiều trẻ em bị như vậy, thường là không lâu sau khi ngủ. Phần lớn lớn lên sẽ hết.\n\nBạn có thể làm gì? Hãy gọi người lớn. Họ sẽ nhẹ nhàng dắt người mộng du về giường.\n\nSáng hôm sau, bạn nhỏ ấy thường chẳng biết gì cả. Không ai cố ý làm vậy đâu, nên đừng cười bạn ấy nhé!",
+      "explorer": "Người mộng du ngồi dậy, bước khỏi giường, có khi đi khắp nhà. Mắt họ thường mở, nhưng nét mặt đờ đẫn. Bạn hỏi gì thì họ cũng ít khi trả lời cho ra câu.\n\nChuyện này bắt đầu từ giấc ngủ sâu, thường vào phần đầu của đêm. Não chỉ tỉnh một phần. Những phần lo việc cử động đang làm việc, còn các phần khác vẫn ngủ. Sau vài phút, đa số người mộng du trở về giường. Hôm sau họ hiếm khi nhớ ra.\n\nMộng du hay gặp ở những người trong cùng gia đình. Quá mệt, bị sốt hay căng thẳng cũng có thể gây ra nó.\n\nLàm gì thì tốt? Người lớn đóng cửa sổ, cửa ra vào và dọn sàn nhà cho trống. Trẻ hay mộng du không nên nằm giường tầng trên. Nếu bạn thấy ai đó mộng du, hãy gọi người lớn để họ nhẹ nhàng dắt người ấy về giường. Bị đánh thức đột ngột, người mộng du có thể hoảng sợ và bối rối.",
+      "adult": "Thức hay ngủ, nghe như chỉ có thể chọn một. Người mộng du cho thấy không phải vậy. Họ tỉnh dậy một phần từ giấc ngủ sâu. Họ có thể đi lại, mặc quần áo hay mở cửa, nhưng không thật sự nhận biết xung quanh, và về sau thường không nhớ gì.\n\nMộng du chủ yếu gặp ở trẻ em. Năm 2016, khi gộp 51 nghiên cứu lại, các nhà khoa học thấy trong vòng một năm, cứ 100 trẻ thì khoảng 5 trẻ từng mộng du, còn ở người lớn là 1 đến 2 người. Chính nhóm tác giả khuyên nên thận trọng, vì các nghiên cứu được làm theo những cách rất khác nhau.\n\nGia đình có thể giúp được nhiều. Cơ quan y tế Anh NHS khuyên nên đóng cửa sổ và cửa ra vào, dọn những thứ dễ gây vấp ngã, cất kĩ vật sắc nhọn. Cầu thang cần có cửa chắn, và giường tầng trên không phải chỗ cho trẻ hay mộng du. Đi ngủ đúng giờ và ngủ đủ cũng có ích.\n\nCòn ngay lúc đó thì sao? Hãy bình tĩnh dắt người ấy về giường. Không phải là cấm đánh thức, nhưng phải thật nhẹ nhàng, vì người bị giật mình khỏi giấc ngủ sâu có thể bối rối, sợ hãi hoặc nổi cáu.\n\nPhần lớn trẻ hết mộng du khi đến tuổi thiếu niên và không cần chữa trị. Hãy đi khám nếu chuyện xảy ra thường xuyên, nếu có nguy cơ bị thương, hoặc nếu ban ngày rất mệt hay ban đêm có lúc ngừng thở.",
+      "deep_dive": "Suốt một thời gian dài, mộng du được coi là một lần thức giấc bị trục trặc. Ngày nay nhiều nhà nghiên cứu xem đó là trạng thái pha trộn: một số phần của não thức, trong khi các phần khác đang ngủ sâu.\n\nDấu hiệu đầu tiên có được vào năm 2000. Một nhóm nghiên cứu đã chụp được hình ảnh não của một người đàn ông đúng lúc ông mộng du. Một số đường dẫn truyền hoạt động, còn những vùng khác vốn bừng lên khi thức dậy thì vẫn im lìm. Chỉ một người thì chưa đủ làm bằng chứng. Nhưng những phép đo về sau, có khi dùng điện cực, cũng cho kết quả tương tự. Các vùng lo việc cử động và cảm xúc hoạt động như lúc thức, còn một mạng lưới ở phía trước và phía trên của não thì vẫn ngủ. Ta cần mạng lưới ấy để lên kế hoạch và phán đoán chẳng hạn.\n\nCó vẻ người mộng du cũng không phải lúc nào cũng trống rỗng trong đầu. Khi được hỏi, một số người kể lại những cảnh ngắn như trong mơ, khớp với việc họ đã làm. Vì vậy, quy tắc cũ cho rằng trong đầu họ chẳng có gì không còn đúng với tất cả mọi người.\n\nGen dường như cũng có vai trò. Một nghiên cứu ở Quebec, Canada, theo dõi 1.940 trẻ em suốt nhiều năm. Trong số trẻ có bố mẹ chưa từng mộng du, cứ 100 em thì khoảng 23 em từng mộng du lúc nhỏ. Nếu bố hoặc mẹ mộng du, con số là 47, còn nếu cả hai thì là 61. Lúc mười tuổi là hay gặp nhất. Các số liệu này lấy từ phiếu hỏi do các bà mẹ điền, và những nghiên cứu khác đếm được ít trẻ hơn.\n\nNgười ta chưa biết chính xác điều gì gây ra cơn mộng du trong một đêm cụ thể. Có vẻ hai thứ gặp nhau: một thứ làm giấc ngủ sâu hơn, như đêm trước ngủ quá ít, và một thứ quấy rầy giấc ngủ, như tiếng ồn hay cơn sốt. Vì thế lời khuyên tốt nhất cũng là lời khuyên đơn giản nhất: đi ngủ đúng giờ và ngủ đủ giấc."
+    }
+  },
+  "didYouKnow": {
+    "en": "In a study in Canada, sleepwalking was most common at the age of ten: about 13 in 100 children did it!",
+    "vi": "Theo một nghiên cứu ở Canada, mộng du hay gặp nhất lúc mười tuổi: cứ 100 trẻ thì khoảng 13 trẻ từng bị!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sleepwalking",
+        "vi": "mộng du"
+      },
+      "meaning": {
+        "en": "Getting up and moving around while still partly asleep.",
+        "vi": "Ngồi dậy, đi lại khi vẫn còn đang ngủ một phần."
+      }
+    },
+    {
+      "term": {
+        "en": "deep sleep",
+        "vi": "giấc ngủ sâu"
+      },
+      "meaning": {
+        "en": "The part of sleep from which it is hardest to wake up.",
+        "vi": "Lúc ngủ say nhất, rất khó đánh thức."
+      }
+    },
+    {
+      "term": {
+        "en": "brain",
+        "vi": "não"
+      },
+      "meaning": {
+        "en": "The organ in your head that controls your body.",
+        "vi": "Cơ quan trong đầu điều khiển cơ thể bạn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Your brother is sleepwalking. What should you do?",
+        "vi": "Em trai bạn đang mộng du. Bạn nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Shout very loudly",
+          "vi": "Hét thật to"
+        },
+        {
+          "en": "Fetch a grown-up",
+          "vi": "Gọi người lớn"
+        },
+        {
+          "en": "Turn on some music",
+          "vi": "Bật nhạc lên"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A grown-up can lead him gently back to bed. A sudden wake-up can scare him.",
+        "vi": "Người lớn sẽ nhẹ nhàng dắt em trai bạn về giường. Đánh thức đột ngột có thể làm em trai bạn sợ."
+      }
+    },
+    {
+      "question": {
+        "en": "What does a sleepwalker usually know the next morning?",
+        "vi": "Sáng hôm sau, người mộng du thường biết những gì?"
+      },
+      "choices": [
+        {
+          "en": "Every single step",
+          "vi": "Từng bước đã đi"
+        },
+        {
+          "en": "Only the way back",
+          "vi": "Chỉ lối quay về"
+        },
+        {
+          "en": "Nothing about it",
+          "vi": "Chẳng biết gì"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The brain was not fully awake, so usually no memory stays.",
+        "vi": "Não chưa tỉnh hẳn, nên thường không còn kí ức nào."
+      }
+    }
+  ],
+  "related": [
+    "why-we-sleep",
+    "why-we-dream",
+    "how-dolphins-sleep-half-awake",
+    "how-attention-works"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Sleepwalking",
+      "url": "https://www.nhs.uk/conditions/sleepwalking/"
+    },
+    {
+      "title": "Nemours KidsHealth: Sleepwalking",
+      "url": "https://kidshealth.org/en/parents/sleepwalking.html"
+    },
+    {
+      "title": "Cleveland Clinic: Sleepwalking",
+      "url": "https://my.clevelandclinic.org/health/diseases/14292-sleepwalking"
+    },
+    {
+      "title": "PLOS ONE: Prevalence of sleepwalking",
+      "url": "https://doi.org/10.1371/journal.pone.0164769"
+    },
+    {
+      "title": "JAMA Pediatrics: Childhood sleepwalking and sleep terrors",
+      "url": "https://doi.org/10.1001/jamapediatrics.2015.127"
+    },
+    {
+      "title": "Journal of Sleep Research: Disorders of arousal, the old and the new",
+      "url": "https://doi.org/10.1111/jsr.13596"
+    },
+    {
+      "title": "Journal of Sleep Research: What brings sleepwalking on",
+      "url": "https://doi.org/10.1111/jsr.70126"
+    },
+    {
+      "title": "The Lancet: SPECT during sleepwalking",
+      "url": "https://doi.org/10.1016/s0140-6736(00)02561-7"
+    }
+  ]
+}
