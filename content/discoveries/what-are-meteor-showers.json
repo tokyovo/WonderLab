@@ -1,0 +1,201 @@
+{
+  "slug": "what-are-meteor-showers",
+  "category": "space",
+  "color": "space",
+  "icon": "🌠",
+  "title": {
+    "en": "What are meteor showers?",
+    "vi": "Mưa sao băng là gì?"
+  },
+  "hook": {
+    "en": "One night in 1833, so many shooting stars fell that nobody could count them.",
+    "vi": "Một đêm năm 1833, sao băng rơi nhiều đến mức không ai đếm nổi."
+  },
+  "search": {
+    "en": [
+      "shooting stars",
+      "Perseids",
+      "Geminids",
+      "comet dust",
+      "falling star",
+      "night sky"
+    ],
+    "vi": [
+      "sao sa",
+      "sao đổi ngôi",
+      "Anh Tiên",
+      "Song Tử",
+      "sao chổi",
+      "bầu trời đêm"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A night photo. A thin white streak crosses a sky full of stars and the band of the Milky Way",
+      "vi": "Ảnh chụp ban đêm. Một vệt trắng mảnh vạch ngang bầu trời đầy sao và dải Ngân Hà"
+    },
+    "credit": "NASA/Bill Ingalls",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ202108110005"
+  },
+  "guess": {
+    "question": {
+      "en": "In a meteor shower, all the shooting stars seem to fly out of one spot in the sky. Why?",
+      "vi": "Trong mưa sao băng, mọi vệt sáng trông như bay ra từ cùng một điểm trên trời. Vì sao?"
+    },
+    "choices": [
+      {
+        "en": "They all break off one star",
+        "vi": "Chúng vỡ ra từ một ngôi sao"
+      },
+      {
+        "en": "They fly side by side",
+        "vi": "Chúng bay song song với nhau"
+      },
+      {
+        "en": "The wind blows them from there",
+        "vi": "Gió thổi chúng từ phía đó đến"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "It is a trick of the eye. The sides of a long, straight road also seem to meet far away.",
+      "vi": "Đó là do mắt ta nhìn thấy thế. Hai mép của một con đường dài và thẳng cũng như gặp nhau ở phía xa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On most nights, you can see a few shooting stars. But on some nights, there are many. That is a meteor shower!\n\nThey are not real stars. They are bits of dust, often smaller than a grain of sand. A comet flew by long ago and left a trail of dust. Now the Earth runs into it.\n\nThe bits fly side by side, like cars on a wide road. They burn up high above us and leave a streak of light.\n\nIn mid-August and mid-December, you can see the best ones.",
+      "explorer": "A comet is a lump of ice and dust. Each time it comes close to the Sun, some of its ice turns to gas and takes dust along. The dust stays behind and spreads along the comet's path. The Earth crosses such a trail on the same days each year. That is why meteor showers have dates, like birthdays.\n\nThe Perseids come in mid-August. Their dust is from comet Swift-Tuttle, which needs 133 years for one trip around the Sun. The Geminids come in mid-December. Their dust is from something that looks like an asteroid.\n\nAll the bits in a trail fly side by side. But look down a long, straight railroad: the rails seem to meet far away. In the same way, the shooting stars seem to come from one spot. The shower gets its name from the stars that you see there. The Perseids seem to come from Perseus, and the Geminids from Gemini.",
+      "adult": "You need no telescope for a meteor shower. It would only get in the way, because you want to see as much sky as possible. You need a dark place, a mat to lie on and patience. NASA says that eyes take about 30 minutes to get used to the dark. One look at a bright phone, and the waiting starts again.\n\nThe Geminids are the best choice for families. They already begin at nine or ten in the evening, and they can be seen nearly everywhere in the world. Under a perfect sky, there can be up to 150 in an hour. For the Perseids, the hours before dawn are best, with about 50 to 100. These are numbers for very dark places. In a city, you may see only the few brightest ones. The Moon can spoil the show, too, so check the calendar first.\n\nDo not worry about being hit. The bits in a shower are mostly so small that they burn up completely, high in the air.\n\nSometimes a shower turns into a storm. In November 1833, people in North America saw the sky full of streaks. One estimate says that there were over 100,000 in an hour. In the evening after it, all the stars were still in their places.",
+      "deep_dive": "Until about 1800, many scholars took meteors for something in the weather, like lightning. The storm of 1833 helped to change that. The American Denison Olmsted collected reports from many places. He noticed that the streaks all seemed to come from one point in the constellation Leo, and that the point stayed with the stars. So the cause had to be outside, in space. He thought of a cloud of particles.\n\nA generation later, the Italian astronomer Giovanni Schiaparelli compared orbits. The dust of the Perseids ran along the same path as comet Swift-Tuttle, and the November meteors shared theirs with comet Tempel-Tuttle. The link between comets and showers was found.\n\nWhy are there storms in some years and only a handful of meteors in others? A comet leaves a new, narrow trail on every visit. Most years, the Earth passes beside the dense ones. Tempel-Tuttle comes back about every 33 years, and then the chance of a storm is higher. Jupiter pulls the trails to and fro, so nobody could forecast this well for a long time. Only around 1999 did astronomers manage to calculate the single trails and give good times.\n\nSpeed matters as well. The November meteors, the Leonids, hit the air head-on, at about 70 kilometers per second. The Geminids need twice as long for the same distance, with 35 kilometers per second, and look calmer.\n\nThe Geminids still hold a riddle. Their source, Phaethon, circles the Sun in only 1.4 years and looks like a rock. It may be a comet that has lost its ice, or something in between. How a rock could lose so much dust is not settled."
+    },
+    "vi": {
+      "kids": "Đêm nào trời quang, bạn cũng có thể thấy vài sao băng. Nhưng có những đêm sao băng nhiều hơn hẳn. Đó là mưa sao băng!\n\nChúng không phải là sao thật. Đó là những hạt bụi, thường còn nhỏ hơn hạt cát. Ngày xưa, một sao chổi bay qua và để lại một dải bụi. Bây giờ Trái Đất lao vào dải bụi ấy.\n\nCác hạt bụi bay song song, như những chiếc xe trên con đường rộng. Chúng cháy hết ở rất cao trên đầu ta và để lại một vệt sáng.\n\nGiữa tháng Tám và giữa tháng Mười Hai là lúc có những trận đẹp nhất.",
+      "explorer": "Sao chổi là một khối băng lẫn bụi. Mỗi lần nó đến gần Mặt Trời, một phần băng biến thành khí và cuốn theo bụi. Bụi ở lại phía sau và rải dọc đường đi của sao chổi. Năm nào Trái Đất cũng cắt qua dải bụi ấy vào đúng những ngày đó. Vì thế mưa sao băng có ngày hẹn, giống như sinh nhật.\n\nMưa sao băng Anh Tiên đến vào giữa tháng Tám. Bụi của nó là của sao chổi Swift-Tuttle, sao chổi mất 133 năm để đi một vòng quanh Mặt Trời. Mưa sao băng Song Tử đến vào giữa tháng Mười Hai. Bụi của nó lại đến từ một vật trông giống tiểu hành tinh.\n\nMọi hạt bụi trong một dải đều bay song song. Nhưng hãy nhìn dọc theo một đường ray dài và thẳng: hai thanh ray như gặp nhau ở phía xa. Cũng như vậy, các sao băng trông như bay ra từ một điểm. Trận mưa được đặt tên theo chòm sao ở chỗ ấy. Mưa sao băng Anh Tiên trông như đến từ chòm Anh Tiên, còn Song Tử thì từ chòm Song Tử.",
+      "adult": "Muốn ngắm mưa sao băng, bạn không cần kính thiên văn. Nó chỉ thêm vướng, vì bạn cần nhìn được càng nhiều bầu trời càng tốt. Bạn cần một nơi tối, một tấm chiếu để nằm và sự kiên nhẫn. NASA cho biết mắt cần khoảng 30 phút để quen với bóng tối. Chỉ cần liếc nhìn màn hình điện thoại sáng một cái là phải chờ lại từ đầu.\n\nMưa sao băng Song Tử hợp nhất với gia đình có trẻ nhỏ. Nó bắt đầu ngay từ chín, mười giờ tối, và gần như ở đâu trên thế giới cũng thấy được. Khi bầu trời thật lý tưởng, có thể có đến 150 sao băng mỗi giờ. Với mưa sao băng Anh Tiên, đẹp nhất là mấy tiếng trước rạng sáng, khoảng 50 đến 100 vệt mỗi giờ. Đó là con số ở những nơi rất tối. Ở thành phố, có thể bạn chỉ thấy vài vệt sáng nhất. Ánh trăng cũng có thể làm hỏng buổi ngắm, nên hãy xem lịch trăng trước.\n\nĐừng lo bị rơi trúng đầu. Các hạt trong mưa sao băng hầu hết nhỏ đến mức cháy hết ở trên cao.\n\nĐôi khi mưa sao băng trở thành bão. Tháng 11 năm 1833, người dân Bắc Mỹ thấy cả bầu trời đầy vệt sáng. Có người ước tính hơn 100.000 vệt trong một giờ. Tối hôm sau, mọi ngôi sao vẫn ở nguyên chỗ cũ.",
+      "deep_dive": "Đến khoảng năm 1800, nhiều học giả vẫn coi sao băng là một hiện tượng thời tiết, giống như sét. Trận bão năm 1833 góp phần thay đổi điều đó. Ông Denison Olmsted người Mỹ thu thập lời kể từ nhiều nơi. Ông nhận thấy mọi vệt sáng dường như đến từ một điểm trong chòm sao Sư Tử, và điểm ấy di chuyển cùng các ngôi sao. Vậy nguyên nhân phải nằm ở bên ngoài, trong vũ trụ. Ông nghĩ đến một đám mây hạt bụi.\n\nMột thế hệ sau, nhà thiên văn người Ý Giovanni Schiaparelli so sánh các quỹ đạo. Bụi của mưa sao băng Anh Tiên chạy trên cùng đường với sao chổi Swift-Tuttle, còn sao băng tháng Mười Một thì chung đường với sao chổi Tempel-Tuttle. Mối liên hệ giữa sao chổi và mưa sao băng đã được tìm ra.\n\nVì sao có năm thành bão, có năm chỉ lác đác vài vệt? Mỗi lần ghé qua, sao chổi để lại một dải bụi mới và hẹp. Phần lớn các năm, Trái Đất đi bên cạnh những dải dày đặc. Khoảng 33 năm Tempel-Tuttle lại quay về, và khi đó khả năng có bão cao hơn. Sao Mộc kéo các dải bụi lệch qua lệch lại, nên rất lâu không ai dự báo được chính xác. Mãi đến khoảng năm 1999, các nhà thiên văn mới tính được từng dải và cho ra giờ giấc khá đúng.\n\nTốc độ cũng quan trọng. Sao băng tháng Mười Một, tức mưa sao băng Sư Tử, lao thẳng vào khí quyển với tốc độ khoảng 70 kilômét mỗi giây. Sao băng Song Tử bay 35 kilômét mỗi giây, mất gấp đôi thời gian cho cùng quãng đường, nên trông thong thả hơn.\n\nMưa sao băng Song Tử vẫn còn một câu đố. Nguồn của nó là Phaethon, chỉ mất 1,4 năm để quay một vòng quanh Mặt Trời và trông như một tảng đá. Có thể đó là một sao chổi đã mất hết băng, hoặc một thứ gì đó ở giữa hai loại. Làm sao một tảng đá lại mất nhiều bụi đến thế thì vẫn chưa rõ."
+    }
+  },
+  "didYouKnow": {
+    "en": "The dust of the August meteors comes from comet Swift-Tuttle. It needs 133 years to go once around the Sun!",
+    "vi": "Bụi của sao băng tháng Tám là của sao chổi Swift-Tuttle. Sao chổi này mất 133 năm để đi một vòng quanh Mặt Trời!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "meteor",
+        "vi": "sao băng"
+      },
+      "meaning": {
+        "en": "The streak of light when a bit from space burns up in the air.",
+        "vi": "Vệt sáng khi một hạt từ vũ trụ cháy trong không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "comet",
+        "vi": "sao chổi"
+      },
+      "meaning": {
+        "en": "A lump of ice and dust that travels around the Sun.",
+        "vi": "Một khối băng và bụi bay quanh Mặt Trời."
+      }
+    },
+    {
+      "term": {
+        "en": "constellation",
+        "vi": "chòm sao"
+      },
+      "meaning": {
+        "en": "Stars that people join into a picture.",
+        "vi": "Những ngôi sao được nối lại thành một hình."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What left the trail of dust that the Earth runs into?",
+        "vi": "Cái gì để lại dải bụi mà Trái Đất lao vào?"
+      },
+      "choices": [
+        {
+          "en": "A comet",
+          "vi": "Một sao chổi"
+        },
+        {
+          "en": "A rocket",
+          "vi": "Một tên lửa"
+        },
+        {
+          "en": "A volcano",
+          "vi": "Một núi lửa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It loses dust when it comes close to the Sun.",
+        "vi": "Nó mất bụi mỗi khi đến gần Mặt Trời."
+      }
+    },
+    {
+      "question": {
+        "en": "When can you see some of the best meteor showers?",
+        "vi": "Khi nào có những trận mưa sao băng đẹp nhất?"
+      },
+      "choices": [
+        {
+          "en": "Every day at noon",
+          "vi": "Giữa trưa mỗi ngày"
+        },
+        {
+          "en": "Only when it is raining",
+          "vi": "Chỉ khi trời đang mưa"
+        },
+        {
+          "en": "In August and December",
+          "vi": "Tháng 8 và tháng 12"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The Earth crosses these trails on the same days each year.",
+        "vi": "Năm nào Trái Đất cũng cắt qua các dải bụi này vào những ngày đó."
+      }
+    }
+  ],
+  "related": [
+    "what-are-shooting-stars",
+    "why-comets-have-tails",
+    "halleys-comet-returns",
+    "the-chelyabinsk-meteor"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Perseids meteor shower",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/perseids/"
+    },
+    {
+      "title": "NASA: Geminids meteor shower",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+    },
+    {
+      "title": "NASA: Meteors and meteorites",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/"
+    },
+    {
+      "title": "American Meteor Society: Meteor showers",
+      "url": "https://www.amsmeteors.org/meteor-showers/"
+    },
+    {
+      "title": "Wikipedia: Radiant (meteor shower)",
+      "url": "https://en.wikipedia.org/wiki/Radiant_(meteor_shower)"
+    },
+    {
+      "title": "Wikipedia: Leonids",
+      "url": "https://en.wikipedia.org/wiki/Leonids"
+    }
+  ]
+}
