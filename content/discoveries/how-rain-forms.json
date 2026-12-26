@@ -1,0 +1,187 @@
+{
+  "slug": "how-rain-forms",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🌧️",
+  "title": {
+    "en": "How does rain form?",
+    "vi": "Mưa hình thành như thế nào?"
+  },
+  "hook": {
+    "en": "Raindrops do not look like tears at all.",
+    "vi": "Giọt mưa chẳng hề giống giọt nước mắt."
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: three falling raindrops under a cloud, a small round one, a bigger one with a flat bottom and a very big one like a parachute, with arrows for the air pushing up",
+      "vi": "Hình vẽ: ba giọt mưa rơi dưới đám mây, giọt nhỏ thì tròn, giọt to hơn có đáy dẹt, giọt rất to giống chiếc dù, các mũi tên chỉ không khí đẩy lên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What does a big raindrop look like as it falls?",
+      "vi": "Một giọt mưa to trông như thế nào khi đang rơi?"
+    },
+    "choices": [
+      {
+        "en": "Like a hamburger bun",
+        "vi": "Giống bánh mì kẹp tròn"
+      },
+      {
+        "en": "Like a tear with a pointed tip",
+        "vi": "Giống giọt nước mắt có chóp nhọn"
+      },
+      {
+        "en": "Like a star",
+        "vi": "Giống ngôi sao"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Air pushes against the drop from below. That makes it flat at the bottom and round on top.",
+      "vi": "Không khí đẩy giọt mưa từ bên dưới. Vì thế nó dẹt ở đáy và tròn ở trên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Many people draw raindrops like tears, with a pointed top. But real raindrops do not look like that!\n\nA small raindrop is as round as a ball. A big one is flat below and round on top, like a hamburger bun. That is because the air pushes against it as it falls.\n\nWhere does rain come from? A cloud is made of tiny drops. They bump into each other and join up. When a drop gets big and heavy enough, it falls. Splash!",
+      "explorer": "A cloud drop is so small that a little rising air can hold it up. A raindrop is about 100 times as wide. To make one, around a million cloud drops have to come together!\n\nThere are two ways to do it. In warm clouds, bigger drops fall a little faster. They hit smaller ones on the way and swallow them. In cold clouds, there are ice crystals. They pull in water from the air around them, grow and fall. Lower down, where it is warm, they melt. So some of the rain on your umbrella may once have been ice.\n\nWhen a raindrop gets very large, the air presses it into a kind of parachute. Then it bursts into many small drops. That is why there are no raindrops as big as apples.",
+      "adult": "In late winter, northern Vietnam has days when the rain hardly seems to fall. This is mưa phùn, drizzle, with drops less than half a millimeter wide. Cold air from the continent shifts to the east at that time and arrives by way of the sea, where it takes up moisture. Low clouds form, and it can stay gray and damp for days. Such drops drift down at about 7 kilometers an hour, no faster than a jogger. A large raindrop comes down at more than 30.\n\nCentral Vietnam knows the opposite. In October 2025, cold air met the warm sea off Huế, and the wet air was driven against the mountains. The station on Bạch Mã measured 1,739 millimeters in 24 hours. If all that water had stayed where it fell, it would have stood as high as a grown-up. It was the most ever measured in Vietnam. According to the weather agency there, only one place in the world has had more in a day: the island of Réunion in 1966.\n\nNot all rain arrives, by the way. In dry air, some of it evaporates while still falling. Then gray veils hang below a cloud and end in the middle of the sky.",
+      "deep_dive": "How a drop looks is decided by a tug-of-war. The skin of the water, its surface tension, wants to pull it into a ball. The air rushing past presses on it from below. In drops less than about two millimeters across, the skin wins. In bigger ones the bottom becomes flat and then hollow. At around nine millimeters, the hollow blows up like a bag with a ring of water at its edge, and the drop breaks apart. The largest ones known, seen from research planes over Brazil and the Marshall Islands, were close to one centimeter. In Brazil, smoke from a big fire may have helped them grow.\n\nThe route through ice was understood thanks to a walk in the woods. The Swedish weather scientist Tor Bergeron noticed that on days above freezing, low cloud reached down to the ground between the trees. On days below freezing, it stopped at the treetops. The explanation is that water vapor settles more easily on ice than on liquid drops. The icy branches drew the vapor out of the cloud, and the drops around them dried up.\n\nThe same thing happens high in the sky. Many cloud drops stay liquid well below zero. If a few ice crystals appear among them, the crystals grow while the drops shrink. Alfred Wegener, better known for his moving continents, had already described the idea in 1911.\n\nFor a long time, people thought that raindrops have different sizes because they collide on the way down. In 2009, French researchers showed that single large drops bursting in the air can explain the mix of sizes on their own."
+    },
+    "vi": {
+      "kids": "Nhiều người vẽ giọt mưa giống giọt nước mắt, có chóp nhọn ở trên. Nhưng giọt mưa thật đâu có như vậy!\n\nGiọt mưa nhỏ thì tròn như quả bóng. Giọt mưa to thì dẹt ở dưới, tròn ở trên, giống ổ bánh mì kẹp tròn. Đó là vì không khí đẩy vào nó khi nó rơi.\n\nMưa từ đâu mà ra? Mây được làm từ những giọt nước tí hon. Chúng va vào nhau rồi nhập lại. Khi một giọt đủ to và đủ nặng, nó rơi xuống. Lộp bộp!",
+      "explorer": "Giọt nước trong mây nhỏ đến mức chỉ cần chút không khí bốc lên là giữ được nó. Giọt mưa thì rộng gấp khoảng 100 lần. Muốn có một giọt mưa, chừng một triệu giọt nước trong mây phải nhập lại với nhau!\n\nCó hai cách. Trong mây ấm, giọt to rơi nhanh hơn một chút. Trên đường đi, nó va vào các giọt nhỏ và nuốt luôn chúng. Trong mây lạnh thì có tinh thể băng. Chúng hút nước từ không khí xung quanh, lớn lên rồi rơi. Xuống thấp, nơi ấm hơn, chúng tan ra. Vậy nên một phần mưa trên chiếc ô của bạn có thể từng là băng.\n\nKhi giọt mưa quá to, không khí ép nó phồng lên như chiếc dù. Rồi nó vỡ thành nhiều giọt nhỏ. Vì thế chẳng có giọt mưa nào to bằng quả táo.",
+      "adult": "Cuối mùa đông, miền Bắc nước ta có những ngày mưa mà như không rơi. Đó là mưa phùn, với những hạt nhỏ chưa tới nửa mi-li-mét. Vào thời gian ấy, khối không khí lạnh từ lục địa lệch về phía đông, đi vòng qua biển và ngậm thêm hơi ẩm. Mây thấp hình thành, trời có thể xám xịt và ẩm ướt nhiều ngày liền. Hạt mưa phùn rơi chừng 7 ki-lô-mét một giờ, không nhanh hơn người chạy bộ thong thả. Giọt mưa to thì rơi hơn 30 ki-lô-mét một giờ.\n\nMiền Trung lại biết đến điều ngược lại. Tháng 10 năm 2025, không khí lạnh gặp vùng biển ấm ngoài khơi Huế, và khối không khí ẩm bị đẩy vào núi. Trạm đo trên đỉnh Bạch Mã ghi được 1.739 mi-li-mét trong 24 giờ. Nếu nước cứ đứng yên tại chỗ, nó sẽ cao bằng một người lớn. Đó là lượng mưa một ngày lớn nhất từng đo được ở Việt Nam. Theo Cục Khí tượng Thủy văn, trên thế giới chỉ có một nơi từng mưa nhiều hơn trong một ngày: đảo Réunion, năm 1966.\n\nNhân tiện, không phải hạt mưa nào cũng tới được mặt đất. Khi không khí khô, một phần mưa bay hơi ngay lúc đang rơi. Khi ấy, những tấm màn xám buông xuống dưới đám mây rồi kết thúc lưng chừng trời.",
+      "deep_dive": "Hình dạng của giọt mưa là kết quả của một cuộc kéo co. Lớp \"da\" của nước, tức sức căng bề mặt, muốn kéo nó thành hình cầu. Còn không khí lướt qua thì ép vào nó từ bên dưới. Với những giọt nhỏ hơn khoảng hai mi-li-mét, lớp da thắng. Ở giọt lớn hơn, phần đáy dẹt đi rồi lõm vào. Đến cỡ chín mi-li-mét, chỗ lõm phồng lên như cái túi có vành nước ở mép, và giọt mưa vỡ ra. Những giọt lớn nhất mà ta biết, quan sát được từ máy bay nghiên cứu ở Brazil và quần đảo Marshall, rộng gần một xăng-ti-mét. Ở Brazil, khói từ một đám cháy lớn có thể đã giúp chúng lớn lên.\n\nCon đường đi qua băng được hiểu ra nhờ những cuộc dạo chơi trong rừng. Nhà khí tượng Thụy Điển Tor Bergeron để ý rằng vào ngày trên 0 °C, mây thấp sà xuống tận mặt đất giữa các thân cây. Vào ngày dưới 0 °C, nó dừng lại ở ngọn cây. Lời giải thích là hơi nước bám vào băng dễ hơn bám vào giọt nước lỏng. Những cành cây phủ băng hút hơi nước khỏi mây, và các giọt nước quanh đó cạn dần.\n\nTrên trời cao cũng vậy. Nhiều giọt nước trong mây vẫn ở thể lỏng dù lạnh dưới 0 °C khá nhiều. Nếu vài tinh thể băng xuất hiện giữa chúng, tinh thể sẽ lớn lên còn giọt nước teo lại. Alfred Wegener, người nổi tiếng hơn nhờ ý tưởng các lục địa trôi dạt, đã mô tả điều này từ năm 1911.\n\nSuốt một thời gian dài, người ta nghĩ giọt mưa to nhỏ khác nhau vì chúng va chạm trên đường rơi. Năm 2009, các nhà nghiên cứu Pháp cho thấy chỉ riêng việc từng giọt lớn vỡ ra trong không khí cũng đủ giải thích sự khác nhau ấy."
+    }
+  },
+  "didYouKnow": {
+    "en": "The biggest raindrops ever measured were close to one centimeter wide. Bigger ones burst as they fall!",
+    "vi": "Những giọt mưa lớn nhất từng đo được rộng gần một xăng-ti-mét. To hơn nữa thì chúng vỡ ra khi đang rơi!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "raindrop",
+        "vi": "giọt mưa"
+      },
+      "meaning": {
+        "en": "A drop of water that falls from a cloud.",
+        "vi": "Giọt nước rơi xuống từ mây."
+      }
+    },
+    {
+      "term": {
+        "en": "drizzle",
+        "vi": "mưa phùn"
+      },
+      "meaning": {
+        "en": "Rain with very small drops.",
+        "vi": "Mưa có hạt rất nhỏ."
+      }
+    },
+    {
+      "term": {
+        "en": "to evaporate",
+        "vi": "bay hơi"
+      },
+      "meaning": {
+        "en": "To turn from water into a gas.",
+        "vi": "Chuyển từ nước thành hơi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens in a cloud before it rains?",
+        "vi": "Trong đám mây, chuyện gì xảy ra trước khi trời mưa?"
+      },
+      "choices": [
+        {
+          "en": "The drops turn to salt",
+          "vi": "Các giọt nước biến thành muối"
+        },
+        {
+          "en": "The cloud gets hungry",
+          "vi": "Đám mây bị đói"
+        },
+        {
+          "en": "Tiny drops join up",
+          "vi": "Giọt nhỏ nhập lại với nhau"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Together they get heavy enough to fall.",
+        "vi": "Nhập lại với nhau, chúng đủ nặng để rơi xuống."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to a raindrop that gets too big?",
+        "vi": "Giọt mưa quá to thì sẽ ra sao?"
+      },
+      "choices": [
+        {
+          "en": "It floats back up",
+          "vi": "Nó bay ngược lên"
+        },
+        {
+          "en": "It bursts as it falls",
+          "vi": "Nó vỡ ra khi đang rơi"
+        },
+        {
+          "en": "It turns into a fish",
+          "vi": "Nó hóa thành một con cá"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The air presses on it until it breaks into many small drops.",
+        "vi": "Không khí ép nó cho đến khi nó vỡ thành nhiều giọt nhỏ."
+      }
+    }
+  ],
+  "related": [
+    "how-clouds-form",
+    "how-hail-grows",
+    "why-petrichor-smells-of-rain"
+  ],
+  "sources": [
+    {
+      "title": "NASA: The anatomy of a raindrop",
+      "url": "https://gpm.nasa.gov/education/videos/anatomy-raindrop"
+    },
+    {
+      "title": "Penn State University: Bad rain",
+      "url": "https://personal.ems.psu.edu/~fraser/Bad/BadRain.html"
+    },
+    {
+      "title": "US Geological Survey: Precipitation and the water cycle",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/precipitation-and-water-cycle"
+    },
+    {
+      "title": "VnExpress: Lượng mưa một ngày ở Huế đứng thứ hai thế giới",
+      "url": "https://vnexpress.net/luong-mua-mot-ngay-o-hue-dung-thu-hai-the-gioi-4957093.html"
+    },
+    {
+      "title": "Báo Lào Cai: Nguyên nhân miền Bắc có nhiều ngày mưa phùn",
+      "url": "https://baolaocai.vn/nguyen-nhan-mien-bac-co-nhieu-ngay-mua-phun-nom-am-den-giua-thang-3-post397313.html"
+    },
+    {
+      "title": "BBC News: Monster raindrops delight experts",
+      "url": "https://news.bbc.co.uk/2/hi/science/nature/3898305.stm"
+    },
+    {
+      "title": "Wikipedia: Wegener, Bergeron and Findeisen process",
+      "url": "https://en.wikipedia.org/wiki/Wegener%E2%80%93Bergeron%E2%80%93Findeisen_process"
+    },
+    {
+      "title": "Wikipedia: Rain",
+      "url": "https://en.wikipedia.org/wiki/Rain"
+    }
+  ]
+}
