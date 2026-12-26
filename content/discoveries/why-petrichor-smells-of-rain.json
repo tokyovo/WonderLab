@@ -1,0 +1,197 @@
+{
+  "slug": "why-petrichor-smells-of-rain",
+  "category": "strange",
+  "color": "earth",
+  "icon": "🌧️",
+  "title": {
+    "en": "Why does rain smell so good?",
+    "vi": "Vì sao mưa có mùi thơm?"
+  },
+  "hook": {
+    "en": "The scent after a summer rain has its own name. It means something like stone blood.",
+    "vi": "Mùi thơm sau cơn mưa mùa hè có tên riêng. Nghĩa của nó gần như là máu của đá."
+  },
+  "search": {
+    "en": [
+      "petrichor",
+      "smell after rain",
+      "geosmin",
+      "summer rain",
+      "raindrops",
+      "springtail"
+    ],
+    "vi": [
+      "petrichor",
+      "mùi sau mưa",
+      "geosmin",
+      "mưa mùa hè",
+      "giọt mưa",
+      "bọ đuôi bật"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing, greatly enlarged: a raindrop sits on dry grains of soil. Air bubbles rise inside it, and tiny droplets spray out at the top",
+      "vi": "Hình vẽ phóng to nhiều lần: một giọt mưa nằm trên những hạt đất khô. Bọt khí nổi lên bên trong và các giọt li ti bắn ra phía trên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Where does the smell of rain mainly come from?",
+      "vi": "Mùi của mưa chủ yếu đến từ đâu?"
+    },
+    "choices": [
+      {
+        "en": "From the clouds",
+        "vi": "Từ những đám mây"
+      },
+      {
+        "en": "From lightning",
+        "vi": "Từ tia chớp"
+      },
+      {
+        "en": "From the ground",
+        "vi": "Từ mặt đất"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Scented substances collect in dry soil. The rain sets them free.",
+      "vi": "Các chất thơm tích tụ trong đất khô. Mưa đến giải phóng chúng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It hasn't rained for a long time. Then the first drops fall, and suddenly it smells wonderful! The scent comes from the ground.\n\nTiny living things in the soil make a substance that smells of earth. Plants give off scented oils, too. All of that collects in the dry ground.\n\nWhen a drop hits, little air bubbles form in it, like in soda. They rise and burst. Researchers think this is how the scent flies into the air and up to your nose.",
+      "explorer": "The smell after rain has a name: petrichor. Two researchers in Australia invented the word in 1964. It's made of the Greek words for stone and for the blood of the gods. From dry rocks, they had obtained a yellowish oil that smelled like rain.\n\nThere's a second scent as well, called geosmin. Bacteria in the soil make it. Your nose is amazingly good at noticing it, even in the tiniest amounts.\n\nHow does the scent get into the air? In 2015, researchers filmed drops with very fast cameras. When a drop lands on dry soil, it traps air bubbles. They rise and burst, and tiny droplets spray out. This worked best in light rain. In heavy rain, there was hardly any time for bubbles.",
+      "adult": "Long before chemists took an interest in it, perfume makers in India captured the smell of the first rain in sandalwood oil and called it earth perfume. In 1964, the Australian researchers Isabel Joy Bear and Richard Thomas gave it its scientific name. Petrichor combines the Greek word for stone with ichor, the blood of the gods.\n\nThey showed that rocks and soil collect oily substances during dry periods, many of them from plants. Moisture drives them out again. Even the damp air before a rain can be enough, which is why some people say they can smell rain coming.\n\nThe earthy note comes from geosmin, which is made by soil bacteria. People notice it in incredible dilution: on average, about ten billionths of a gram in a liter of water. That's like half a drop in an Olympic swimming pool.\n\nIn 2015, a team at MIT discovered how such substances might take off. When a drop hits porous ground, it traps air. The bubbles shoot up through the drop as in a glass of champagne, and burst. In light and moderate rain, this throws up especially many tiny droplets. The researchers suspect that they carry the scent. They can carry bacteria from the soil as well.",
+      "deep_dive": "Why would bacteria make a perfume? For a long time, geosmin was a mystery. Nearly all species of the soil bacterium Streptomyces can produce it. That suggests it must be good for something.\n\nIn 2020, a research team offered an answer. In the field, the scent attracted springtails, tiny soil animals that eat the bacteria. That sounds like a bad deal. But the bacteria only give off the scent when they're forming spores. The spores stick to the springtails' bodies or survive the trip through their guts, and so they get carried to new places. The animal gets a meal, the bacterium gets a ride.\n\nSo the smell of rain wasn't made for us. Why, then, do we notice it so well? A popular explanation says that our ancestors used it to find water. It's a lovely idea, but it hasn't been proven. What is known is that a kangaroo rat from the desert has a scent receptor for geosmin that is over a hundred times as sensitive as the human one.\n\nThe oil in the rock has a story of its own. When Bear and Thomas studied it further in 1965, they found that it slows down the sprouting of seeds and the growth of young plants. In 1964, they had already mentioned hints that cattle become restless during a drought when they smell rain.\n\nThe bubbles, finally, were discovered with high-speed cameras. The team at MIT dropped water onto 28 different surfaces, about 600 times in all. If the drop was too fast, it had no time to form bubbles. If the ground was too wet or too dry, it didn't work well either. Under the right conditions, hundreds of droplets shot out within microseconds.\n\nThat these droplets really bring the scent to our noses is, strictly speaking, still a hypothesis, as the researchers themselves say. It fits well with what everybody knows: the smell is strongest when a gentle rain falls after a long dry spell."
+    },
+    "vi": {
+      "kids": "Đã lâu trời không mưa. Rồi những giọt đầu tiên rơi xuống, và bỗng nhiên có mùi thơm dễ chịu! Mùi ấy đến từ mặt đất.\n\nTrong đất có những sinh vật tí hon tạo ra một chất mang mùi đất. Cây cối cũng tỏa ra các loại dầu thơm. Tất cả tích tụ trong đất khô.\n\nKhi giọt mưa rơi xuống, bên trong nó hiện ra những bọt khí nhỏ như trong nước ngọt có ga. Bọt nổi lên rồi vỡ. Các nhà nghiên cứu cho rằng nhờ vậy mà mùi thơm bay lên không trung, đến tận mũi bạn.",
+      "explorer": "Mùi hương sau cơn mưa có tên hẳn hoi: petrichor. Hai nhà nghiên cứu ở Úc đặt ra từ này vào năm 1964. Nó ghép từ tiếng Hy Lạp chỉ đá và máu của các vị thần. Từ những hòn đá khô, họ đã lấy được một thứ dầu màu vàng nhạt có mùi như mưa.\n\nCòn một mùi thứ hai tên là geosmin. Vi khuẩn trong đất tạo ra nó. Mũi bạn nhận ra mùi này giỏi đến kinh ngạc, dù chỉ có một lượng cực nhỏ.\n\nLàm sao mùi thơm bay lên không trung? Năm 2015, các nhà nghiên cứu quay phim giọt nước bằng máy quay siêu nhanh. Khi rơi xuống đất khô, giọt nước giữ lại những bọt khí bên dưới. Bọt nổi lên, vỡ ra và bắn tung các giọt li ti. Mưa nhẹ thì hiện tượng này rõ nhất. Mưa to thì hầu như không kịp tạo bọt.",
+      "adult": "Từ lâu trước khi giới hóa học để ý, những người làm nước hoa ở Ấn Độ đã giữ được mùi mưa đầu mùa trong dầu gỗ đàn hương và gọi đó là nước hoa của đất. Năm 1964, hai nhà nghiên cứu Úc Isabel Joy Bear và Richard Thomas đặt cho nó cái tên khoa học. Petrichor ghép từ tiếng Hy Lạp chỉ đá với ichor, máu của các vị thần.\n\nHọ cho thấy đá và đất tích tụ các chất dầu trong mùa khô, nhiều chất trong số đó đến từ thực vật. Hơi ẩm lại đẩy chúng ra. Đôi khi chỉ cần không khí ẩm trước cơn mưa là đủ, vì thế có người nói họ ngửi được mùi mưa sắp đến.\n\nMùi đất đặc trưng thì đến từ geosmin do vi khuẩn trong đất tạo ra. Con người nhận ra nó ở độ loãng khó tin: trung bình chỉ khoảng mười phần tỉ gam trong một lít nước. Chừng đó giống như nửa giọt trong cả một bể bơi Olympic.\n\nNăm 2015, một nhóm ở Viện Công nghệ Massachusetts (MIT) phát hiện cách những chất ấy có thể bay lên. Khi giọt nước chạm nền đất xốp, nó giữ lại không khí. Bọt khí vọt lên xuyên qua giọt nước như trong ly sâm panh rồi vỡ. Mưa nhẹ và mưa vừa làm bắn lên nhiều giọt li ti nhất. Nhóm nghiên cứu cho rằng chúng mang theo mùi thơm. Chúng cũng có thể mang theo vi khuẩn từ đất.",
+      "deep_dive": "Vì sao vi khuẩn lại chế ra nước hoa? Suốt một thời gian dài, geosmin là điều bí ẩn. Hầu hết các loài vi khuẩn đất Streptomyces đều tạo được chất này. Điều đó gợi ý rằng nó phải có ích lợi gì đó.\n\nNăm 2020, một nhóm nghiên cứu đưa ra lời giải. Ngoài thực địa, mùi này thu hút bọ đuôi bật, những con vật tí hon sống trong đất và ăn vi khuẩn. Nghe qua thì vi khuẩn chịu thiệt. Nhưng chúng chỉ tỏa mùi khi đang tạo bào tử. Bào tử dính vào mình bọ đuôi bật hoặc sống sót khi đi qua ruột của chúng, nhờ thế mà được đưa tới nơi ở mới. Con vật được bữa ăn, vi khuẩn được đi nhờ.\n\nVậy là mùi mưa vốn chẳng dành cho chúng ta. Thế thì vì sao ta lại nhận ra nó giỏi đến vậy? Một lời giải thích được nhiều người thích kể rằng tổ tiên ta dựa vào mùi này để tìm nước. Ý tưởng ấy rất đẹp nhưng chưa được chứng minh. Điều đã biết là loài chuột nhảy kangaroo sống ở sa mạc có thụ thể mùi nhạy với geosmin gấp hơn một trăm lần thụ thể của người.\n\nThứ dầu trong đá cũng có câu chuyện riêng. Khi nghiên cứu tiếp vào năm 1965, Bear và Thomas thấy rằng nó làm hạt giống nảy mầm chậm lại và cây non lớn chậm hơn. Ngay từ năm 1964, họ đã nhắc đến một số dấu hiệu cho thấy vào mùa hạn, đàn gia súc trở nên bồn chồn khi ngửi thấy mùi mưa.\n\nSau cùng, những bọt khí được phát hiện nhờ máy quay tốc độ cao. Nhóm ở MIT nhỏ nước xuống 28 loại bề mặt khác nhau, tổng cộng khoảng 600 lần. Giọt rơi quá nhanh thì không kịp tạo bọt. Mặt đất quá ướt hay quá khô cũng không ổn. Khi điều kiện vừa vặn, hàng trăm giọt li ti bắn ra chỉ trong vài micro giây.\n\nNói cho chặt chẽ thì việc những giọt này thật sự đưa mùi thơm đến mũi ta vẫn là giả thuyết, như chính nhóm nghiên cứu thừa nhận. Giả thuyết ấy rất khớp với điều ai cũng từng trải qua: mùi đậm nhất khi mưa nhẹ rơi xuống sau nhiều ngày khô hạn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Beets taste a little like earth because they contain geosmin, the same substance that you smell after rain.",
+    "vi": "Củ dền có vị hơi giống mùi đất vì chứa geosmin, đúng cái chất mà bạn ngửi thấy sau cơn mưa."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Tiny living things made of a single cell.",
+        "vi": "Sinh vật tí hon chỉ gồm một tế bào."
+      }
+    },
+    {
+      "term": {
+        "en": "porous",
+        "vi": "xốp"
+      },
+      "meaning": {
+        "en": "Full of tiny holes, like a sponge.",
+        "vi": "Có nhiều lỗ nhỏ li ti, giống miếng bọt biển."
+      }
+    },
+    {
+      "term": {
+        "en": "droplet",
+        "vi": "giọt li ti"
+      },
+      "meaning": {
+        "en": "A very small drop.",
+        "vi": "Giọt nước rất nhỏ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens in a raindrop when it hits dry ground?",
+        "vi": "Điều gì xảy ra trong giọt mưa khi nó rơi xuống đất khô?"
+      },
+      "choices": [
+        {
+          "en": "Air bubbles rise and burst",
+          "vi": "Bọt khí nổi lên rồi vỡ"
+        },
+        {
+          "en": "It freezes into a tiny ball",
+          "vi": "Nó đông thành viên bi nhỏ"
+        },
+        {
+          "en": "It lights up for a moment",
+          "vi": "Nó lóe sáng trong giây lát"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The drop traps air. The bubbles rise and burst, like in soda.",
+        "vi": "Giọt nước giữ lại không khí. Bọt nổi lên rồi vỡ, như trong nước ngọt có ga."
+      }
+    },
+    {
+      "question": {
+        "en": "Which vegetable contains the same earthy scent as rain?",
+        "vi": "Loại củ quả nào chứa cùng mùi đất như cơn mưa?"
+      },
+      "choices": [
+        {
+          "en": "Cucumbers",
+          "vi": "Dưa chuột"
+        },
+        {
+          "en": "Beets",
+          "vi": "Củ dền"
+        },
+        {
+          "en": "Tomatoes",
+          "vi": "Cà chua"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Beets contain geosmin, which smells of earth.",
+        "vi": "Củ dền chứa geosmin, chất có mùi đất."
+      }
+    }
+  ],
+  "related": [
+    "how-you-smell",
+    "how-perfume-spreads",
+    "how-earthworms-make-soil"
+  ],
+  "sources": [
+    {
+      "title": "MIT News: Rainfall can release aerosols, study finds (2015)",
+      "url": "https://news.mit.edu/2015/rainfall-can-release-aerosols-0114"
+    },
+    {
+      "title": "CSIRO / The Conversation: The smell of rain, how CSIRO invented a new word",
+      "url": "https://theconversation.com/the-smell-of-rain-how-csiro-invented-a-new-word-39231"
+    },
+    {
+      "title": "Nature Microbiology: Geosmin attracts a soil arthropod to Streptomyces (2020)",
+      "url": "https://doi.org/10.1038/s41564-020-0697-x"
+    },
+    {
+      "title": "Journal of Agricultural and Food Chemistry: A human receptor for geosmin (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11261619/"
+    },
+    {
+      "title": "Wikipedia: Petrichor",
+      "url": "https://en.wikipedia.org/wiki/Petrichor"
+    },
+    {
+      "title": "Wikipedia: Geosmin",
+      "url": "https://en.wikipedia.org/wiki/Geosmin"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "slug": "what-is-the-mpemba-puzzle",
+  "category": "strange",
+  "color": "sky",
+  "icon": "🧊",
+  "title": {
+    "en": "What is the Mpemba puzzle?",
+    "vi": "Câu đố Mpemba là gì?"
+  },
+  "hook": {
+    "en": "A schoolboy saw something that should be impossible. Scientists still argue about it.",
+    "vi": "Một cậu học trò thấy điều tưởng như không thể xảy ra. Giới khoa học vẫn còn tranh cãi."
+  },
+  "search": {
+    "en": [
+      "hot water freezes",
+      "ice cream",
+      "Tanzania",
+      "freezer",
+      "Aristotle",
+      "supercooling"
+    ],
+    "vi": [
+      "nước nóng đóng băng",
+      "làm kem",
+      "Tanzania",
+      "tủ đông",
+      "Aristotle",
+      "nước quá lạnh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a steaming glass of hot water and a glass of cold water stand in an icy freezer, with a question mark between them",
+      "vi": "Hình vẽ: một cốc nước nóng bốc hơi và một cốc nước lạnh đặt trong tủ đông phủ băng, ở giữa là dấu chấm hỏi"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "When does hot water freeze before cold water?",
+      "vi": "Khi nào nước nóng đóng băng trước nước lạnh?"
+    },
+    "choices": [
+      {
+        "en": "Every single time",
+        "vi": "Lần nào cũng vậy"
+      },
+      {
+        "en": "Only now and then",
+        "vi": "Chỉ thỉnh thoảng"
+      },
+      {
+        "en": "Only with salt in it",
+        "vi": "Chỉ khi có muối"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "In some experiments it happened, in many others it didn't. Chance seems to play a big part.",
+      "vi": "Có thí nghiệm thấy xảy ra, nhiều thí nghiệm khác thì không. May rủi có vẻ góp phần lớn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In 1963, Erasto Mpemba was 13 years old and went to school in Tanzania. The class was making ice cream. Erasto was in a hurry and put his mix into the freezer while it was still hot. It froze before the others!\n\nHis teacher said that was impossible. Others laughed. But Erasto kept asking until a scientist tested it with him.\n\nToday we know that it does happen now and then, but not always. Why? Researchers are still puzzling over it.",
+      "explorer": "Hot water has a longer way to go before it freezes than cold water. So it should always finish last. But in 1963, 13-year-old Erasto Mpemba saw the opposite with his ice cream mix at school in Tanzania.\n\nLater he asked a visiting physicist, Denis Osborne. The others in the room laughed at the question. Osborne didn't believe it either, but he tried it out and saw the same thing. In 1969, the two published their results together.\n\nSince then, many people have tested it again, and the results don't agree. In a 2026 study, the hot water froze first in some tries and the cold water in others. It looked like chance.\n\nPlease don't try this with hot water at home. It can scald you, and glass can crack.",
+      "adult": "Sometimes a good question is worth more than a quick answer. In 1963, Erasto Mpemba was making ice cream in cooking class in Tanzania. He skipped the cooling step, and his hot mix froze sooner than his classmates' cold ones. His physics teacher told him he must be wrong.\n\nA few years later, Mpemba asked the physicist Denis Osborne, who was giving a talk at his school. People laughed. Osborne had his doubts, too, but he went back to his lab and tested it. In 1969, the two published an article together. Since then, the effect has carried Mpemba's name.\n\nIs it real? In 2016, two researchers cooled water under strict control and looked through older measurements. Their conclusion: “somewhat sadly,” there is no solid evidence. Even a thermometer placed a little higher or lower can fake a small effect. But they measured how quickly water reaches zero degrees, not when it turns to ice.\n\nAnd that's a difference. Water can stay liquid below zero until a first ice crystal happens to form. In 2026, two other researchers froze many small samples. In a freezer at around minus 7 degrees Celsius, the hot one froze first in 41 percent of cases. When it was colder, that almost never happened. So the hot water isn't faster. It just gets lucky sometimes.",
+      "deep_dive": "The idea is ancient. Aristotle already wrote that people who wanted to cool water quickly first put it in the sun. Francis Bacon and René Descartes also believed that warmed water freezes more easily. But the puzzle got its name only after a schoolboy in Tanzania looked closely in 1963.\n\nThat it's so hard to settle is partly due to the question itself. What does “freeze first” mean? That the water reaches zero degrees? That the first ice appears? Or that everything is frozen solid? Depending on what you measure, different samples win.\n\nIn 2016, Henry Burridge and Paul Linden chose the first version, the time it takes to reach zero degrees. They found no convincing effect, “somewhat sadly.”\n\nIn 2026, Andrei Klimov and Alexei Finkelstein looked at the second version. Small sealed vials started out at 20 or 70 degrees Celsius. Water doesn't have to freeze at zero. In these tests, it only began at around minus 6 degrees, when the first tiny crystal formed by chance. If the freezer was barely colder than that, the wait was unpredictable, and the hot sample won in 41 percent of cases. Below minus 8 degrees, ice formed quickly everywhere, and the head start of the cold water almost always decided the race.\n\nA preprint from 2025 makes the matter exciting again. Its authors added substances that help ice to form. The first ice always appeared later in the hot cup. After that, though, the hot cup froze faster and deeper. So whether it “wins” depends on where you put the finish line. This work still needs further tests.\n\nIn other systems, the effect is on firmer ground. In 2020, physicists showed in a repeatable way that a tiny particle in water can settle into its cold state faster if it starts out hotter. That doesn't explain ice cream, though.\n\nWhat remains is a boy who trusted his eyes, and a physicist who checked the claim instead of laughing. Whether the effect in water is real, a matter of chance, or a question of definition is still being debated. But the way they went about it was right."
+    },
+    "vi": {
+      "kids": "Năm 1963, Erasto Mpemba 13 tuổi và đi học ở Tanzania. Hôm ấy cả lớp làm kem. Vì vội, Erasto cho hỗn hợp vào tủ đông khi còn nóng. Vậy mà nó đông trước của các bạn!\n\nThầy giáo bảo chuyện đó không thể xảy ra. Nhiều người cười. Nhưng Erasto cứ hỏi mãi, cho đến khi một nhà khoa học cùng cậu làm thử.\n\nNgày nay ta biết rằng chuyện ấy thỉnh thoảng có xảy ra, nhưng không phải lúc nào cũng vậy. Vì sao? Các nhà nghiên cứu vẫn đang tìm lời giải.",
+      "explorer": "Muốn đóng băng, nước nóng phải đi quãng đường dài hơn nước lạnh. Vì thế đáng lẽ nó luôn về đích sau. Nhưng năm 1963, cậu bé 13 tuổi Erasto Mpemba lại thấy điều ngược lại với hỗn hợp kem của mình ở trường học tại Tanzania.\n\nVề sau, cậu hỏi nhà vật lý Denis Osborne khi ông đến thăm trường. Những người khác trong phòng cười câu hỏi ấy. Osborne cũng không tin, nhưng ông làm thử và thấy đúng như vậy. Năm 1969, hai người cùng công bố kết quả.\n\nTừ đó, nhiều người đã thử lại, và các kết quả không khớp nhau. Trong một nghiên cứu năm 2026, có lần nước nóng đóng băng trước, có lần lại là nước lạnh. Trông như do may rủi.\n\nBạn đừng thử với nước nóng ở nhà nhé. Nước nóng có thể làm bỏng, còn cốc thủy tinh có thể nứt vỡ.",
+      "adult": "Đôi khi một câu hỏi hay đáng giá hơn một câu trả lời nhanh. Năm 1963, Erasto Mpemba làm kem trong giờ nấu ăn ở Tanzania. Cậu bỏ qua bước để nguội, và hỗn hợp nóng của cậu đông sớm hơn phần đã nguội của các bạn. Giáo viên vật lý nói chắc hẳn cậu đã nhầm.\n\nVài năm sau, Mpemba hỏi nhà vật lý Denis Osborne khi ông đến trường nói chuyện. Mọi người cười ồ. Osborne cũng nghi ngờ, nhưng về phòng thí nghiệm ông vẫn làm thử. Năm 1969, hai người cùng công bố một bài báo. Từ đó, hiệu ứng này mang tên Mpemba.\n\nNó có thật không? Năm 2016, hai nhà nghiên cứu làm lạnh nước trong điều kiện kiểm soát chặt chẽ và xem lại các số đo cũ. Họ kết luận, “có phần đáng buồn”, rằng không có bằng chứng vững chắc. Chỉ cần đặt nhiệt kế cao hay thấp hơn một chút là đã có thể tạo ra một hiệu ứng nhỏ không có thật. Tuy nhiên, họ đo xem nước xuống tới 0 độ nhanh đến đâu, chứ không đo lúc nước thành băng.\n\nHai chuyện ấy khác nhau. Nước có thể vẫn lỏng ở dưới 0 độ cho đến khi tinh thể băng đầu tiên tình cờ hình thành. Năm 2026, hai nhà nghiên cứu khác làm đông nhiều mẫu nước nhỏ. Trong tủ đông khoảng âm 7 độ C, mẫu nóng đóng băng trước trong 41 phần trăm trường hợp. Khi lạnh hơn nữa, chuyện đó hầu như không xảy ra. Vậy là nước nóng không nhanh hơn. Chỉ là đôi khi nó gặp may.",
+      "deep_dive": "Ý tưởng này đã có từ thời cổ đại. Aristotle từng viết rằng ai muốn làm nguội nước thật nhanh thì trước hết đem phơi nắng. Francis Bacon và René Descartes cũng tin rằng nước đã được làm ấm thì dễ đóng băng hơn. Nhưng câu đố chỉ có tên sau khi một cậu học trò ở Tanzania quan sát thật kỹ vào năm 1963.\n\nChuyện này khó phân định một phần là do chính câu hỏi. “Đóng băng trước” nghĩa là gì? Là nước xuống tới 0 độ? Là mẩu băng đầu tiên xuất hiện? Hay là toàn bộ đã đông cứng? Tùy vào việc đo cái gì mà mẫu thắng cuộc sẽ khác nhau.\n\nNăm 2016, Henry Burridge và Paul Linden chọn cách hiểu thứ nhất, tức thời gian để nước xuống tới 0 độ. Họ không tìm thấy hiệu ứng nào thuyết phục và nói thêm rằng họ lấy làm tiếc.\n\nNăm 2026, Andrei Klimov và Alexei Finkelstein xem xét cách hiểu thứ hai. Những lọ nhỏ đậy kín bắt đầu ở 20 hoặc 70 độ C. Nước không nhất thiết đóng băng ở 0 độ. Trong các thí nghiệm này, phải đến khoảng âm 6 độ nó mới bắt đầu đông, khi tinh thể tí hon đầu tiên tình cờ hình thành. Nếu tủ đông chỉ lạnh hơn mức đó một chút thì thời gian chờ rất lâu và khó đoán. Mẫu nóng thắng trong 41 phần trăm trường hợp. Dưới âm 8 độ, băng hình thành nhanh ở mọi lọ, và lợi thế xuất phát của nước lạnh hầu như luôn quyết định cuộc đua.\n\nMột bản thảo công bố năm 2025 lại khiến câu chuyện thêm hấp dẫn. Nhóm tác giả thêm những chất giúp băng dễ hình thành, nhờ đó giảm bớt yếu tố may rủi. Mẩu băng đầu tiên luôn xuất hiện muộn hơn ở cốc nóng. Nhưng sau đó, cốc nóng lại đông nhanh hơn và sâu hơn. Vậy nó có “thắng” hay không thì một lần nữa còn tùy ta đặt vạch đích ở đâu. Công trình này vẫn cần được kiểm tra thêm.\n\nỞ những hệ khác, hiệu ứng có cơ sở vững hơn. Năm 2020, các nhà vật lý chứng minh được, và lặp lại được, rằng một hạt tí hon trong nước có thể về trạng thái lạnh nhanh hơn nếu xuất phát nóng hơn. Nhưng điều đó không giải thích được chuyện cây kem.\n\nCòn lại với chúng ta là một cậu bé tin vào mắt mình và một nhà vật lý chịu kiểm tra thay vì cười nhạo. Hiệu ứng ở nước là có thật, là may rủi hay chỉ là chuyện định nghĩa thì người ta vẫn đang bàn cãi. Nhưng cách hai người ấy đi tìm câu trả lời thì hoàn toàn đúng."
+    }
+  },
+  "didYouKnow": {
+    "en": "The Greek thinker Aristotle wrote about this puzzle more than 2,000 years before Erasto Mpemba was born.",
+    "vi": "Nhà tư tưởng Hy Lạp Aristotle đã viết về câu đố này hơn 2.000 năm trước khi Erasto Mpemba ra đời."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "experiment",
+        "vi": "thí nghiệm"
+      },
+      "meaning": {
+        "en": "A test that shows whether an idea is right.",
+        "vi": "Phép thử cho biết một ý tưởng có đúng hay không."
+      }
+    },
+    {
+      "term": {
+        "en": "ice crystal",
+        "vi": "tinh thể băng"
+      },
+      "meaning": {
+        "en": "A tiny piece of ice from which more ice grows.",
+        "vi": "Mẩu băng tí hon, từ đó băng lớn dần lên."
+      }
+    },
+    {
+      "term": {
+        "en": "chance",
+        "vi": "sự ngẫu nhiên"
+      },
+      "meaning": {
+        "en": "When something happens that nobody can predict exactly.",
+        "vi": "Khi điều gì đó xảy ra mà không ai đoán trước chính xác được."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was Erasto making when he noticed the puzzle?",
+        "vi": "Erasto đang làm món gì khi phát hiện ra câu đố?"
+      },
+      "choices": [
+        {
+          "en": "Vegetable soup",
+          "vi": "Súp rau củ"
+        },
+        {
+          "en": "Lemonade",
+          "vi": "Nước chanh"
+        },
+        {
+          "en": "Ice cream",
+          "vi": "Kem"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "He put his hot ice cream mix into the freezer, and it froze before the others.",
+        "vi": "Cậu cho hỗn hợp kem còn nóng vào tủ đông và nó đông trước của các bạn."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Erasto do when others laughed at him?",
+        "vi": "Erasto làm gì khi bị người khác cười?"
+      },
+      "choices": [
+        {
+          "en": "He kept on asking",
+          "vi": "Cậu vẫn tiếp tục hỏi"
+        },
+        {
+          "en": "He left the school",
+          "vi": "Cậu bỏ học ở trường"
+        },
+        {
+          "en": "He threw it all away",
+          "vi": "Cậu đổ hết kem đi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "He asked until a scientist tested it with him.",
+        "vi": "Cậu hỏi mãi cho đến khi một nhà khoa học cùng cậu làm thử."
+      }
+    }
+  ],
+  "related": [
+    "how-water-can-boil-and-freeze-at-once",
+    "how-ice-cream-freezes",
+    "why-ice-is-slippery"
+  ],
+  "sources": [
+    {
+      "title": "Scientific Reports: Questioning the Mpemba effect (2016)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5121640/"
+    },
+    {
+      "title": "Molecules: Accidental Origin of the Mpemba Effect in Freezing (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13765033/"
+    },
+    {
+      "title": "arXiv: Specific Conditions for a Repeatable Mpemba Effect (preprint, 2025)",
+      "url": "https://arxiv.org/abs/2503.18820"
+    },
+    {
+      "title": "Nature: Exponentially faster cooling in a colloidal system (2020)",
+      "url": "https://doi.org/10.1038/s41586-020-2560-x"
+    },
+    {
+      "title": "Wikipedia: Mpemba effect",
+      "url": "https://en.wikipedia.org/wiki/Mpemba_effect"
+    },
+    {
+      "title": "Wikipedia: Erasto Mpemba",
+      "url": "https://en.wikipedia.org/wiki/Erasto_Mpemba"
+    }
+  ]
+}

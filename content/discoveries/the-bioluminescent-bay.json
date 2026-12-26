@@ -1,0 +1,202 @@
+{
+  "slug": "the-bioluminescent-bay",
+  "category": "strange",
+  "color": "night",
+  "icon": "✨",
+  "title": {
+    "en": "The Glowing Bay",
+    "vi": "Vịnh phát sáng"
+  },
+  "hook": {
+    "en": "On the island of Vieques, the sea can glow at night. But it does not always do it!",
+    "vi": "Ở đảo Vieques, nước biển biết phát sáng vào ban đêm. Nhưng không phải lúc nào cũng vậy!"
+  },
+  "search": {
+    "en": [
+      "Vieques",
+      "Puerto Rico",
+      "Mosquito Bay",
+      "glowing water",
+      "plankton",
+      "mangroves",
+      "night kayak"
+    ],
+    "vi": [
+      "Vieques",
+      "Puerto Rico",
+      "nước biển sáng",
+      "sinh vật phù du",
+      "rừng ngập mặn",
+      "chèo thuyền đêm"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: two people paddle a kayak at night. The kayak, the paddles, and three fish leave blue glowing trails in the water",
+      "vi": "Hình vẽ: hai người chèo thuyền kayak trong đêm. Chiếc thuyền, mái chèo và ba con cá để lại những vệt sáng xanh trong nước"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "When does the water in the bay light up?",
+      "vi": "Khi nào nước trong vịnh lóe sáng?"
+    },
+    "choices": [
+      {
+        "en": "When the moon shines on it",
+        "vi": "Khi có ánh trăng chiếu xuống"
+      },
+      {
+        "en": "When it gets very cold",
+        "vi": "Khi trời trở nên rất lạnh"
+      },
+      {
+        "en": "When something stirs it",
+        "vi": "Khi có thứ gì khuấy động"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Tiny creatures in the water flash when they are disturbed, by a fish or a paddle, for example.",
+      "vi": "Sinh vật tí hon trong nước lóe sáng khi bị quấy động, chẳng hạn bởi cá hay mái chèo."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On the island of Vieques there is a bay that can glow at night. When a fish swims through the water, it leaves a blue trail of light!\n\nThe light comes from tiny creatures. They are so small that you can't see them one by one. If something bumps into them, they flash very briefly. Maybe they do it to scare off enemies.\n\nIn the fall of 2026, the bay went almost dark. The tiny creatures were nearly gone. Researchers are looking for the reason.",
+      "explorer": "Mosquito Bay lies on Vieques, an island that belongs to Puerto Rico. It's considered the brightest glowing bay in the world. A gallon of its water can hold hundreds of thousands of tiny living things called dinoflagellates. Each is a single cell. When the water moves, each one flashes blue-green for about a tenth of a second.\n\nWhy so many live here has to do with the bay's shape. Its mouth is narrow, so few get washed out to sea. Mangrove trees grow all around, and their fallen leaves help feed the water.\n\nBut the light isn't guaranteed. After Hurricane Maria in 2017, the bay was dark for weeks. In September 2026, it went out again. Swimming is banned, to protect the tiny creatures.",
+      "adult": "Guides on Vieques say that on a good night, you can recognize a fish by the shape of its glow. When it rains, the whole surface sparkles. The light comes from Pyrodinium bahamense, a single-celled plankton species whose name means something like “whirling fire of the Bahamas.”\n\nGuinness World Records lists Mosquito Bay as the brightest of its kind. Two things help. The narrow mouth keeps the plankton from drifting out to sea, and the surrounding mangroves supply nutrients. Bays like this are rare, because everything has to be right at the same time.\n\nHow fragile that is became clear in 2017. Hurricane Maria poured fresh water into the bay, damaged the mangroves, and may have pushed part of the plankton out to sea. For weeks there was hardly any light. Then things turned around: in June 2018, samples showed nearly 600,000 cells per liter, several times as many as before the storm.\n\nIn 2026, the glow faded again, beginning in July. In one week at the end of September, the weekly sample contained not a single cell of the species. Soon after, a few were back. Drought, washed-up seaweed, and unusual tides are under suspicion, but nothing has been proven. By early November, no recovery had been reported. If you'd like to go, ask first how the bay is doing.",
+      "deep_dive": "Why would a single cell make light? It costs energy, and it attracts attention. That may be exactly the point. When a small crustacean grabs at the plankton, the flash could startle it. Or it works like a burglar alarm: the light shows a bigger hunter where the crustacean is. Researchers have been discussing both ideas for a long time, and they don't exclude each other.\n\nThe light itself comes from tiny compartments in the cell. If the cell is squeezed or shaken, a chemical reaction starts there, and after about a tenth of a second it's over. An inner clock makes sure that this happens at night, when a flash can be seen.\n\nFor a whole bay to glow, there must be an enormous number of cells. In 2026, a study from a similar lagoon on St. Croix tested what helps them. The researchers added either plain nutrients or old mangrove leaves to samples of water. The nutrients mainly benefited other algae. With the leaves, the share of dinoflagellates grew. So the trees on the shore are apparently part of the light show.\n\nThat's why the repair work after Hurricane Maria began on land. With almost three million dollars from the US ocean agency NOAA, helpers raised mangroves in a nursery of close to 4,000 plants. According to the agency, 84 percent of the planted trees survived.\n\nAnd yet the bay went dark in 2026, for the third time since 2000. This is a good test of how carefully we think. It's tempting to name a culprit at once: the drought, the seaweed, El Niño, the tourists. But several things changed at the same time, and a bay can't be rerun like an experiment. The biologist who counts the plankton every week advises giving the ecosystem time.\n\nThe weekly counts are the real treasure here. Without them, people would only be able to say that it used to be brighter. With them, they know when the decline began, how deep it went, and, hopefully soon, when the light returns."
+    },
+    "vi": {
+      "kids": "Trên đảo Vieques có một cái vịnh biết phát sáng vào ban đêm. Khi cá bơi qua, nó để lại một vệt sáng xanh trong nước!\n\nÁnh sáng ấy đến từ những sinh vật tí hon. Chúng nhỏ đến mức bạn không thể nhìn thấy từng con. Hễ có gì chạm vào, chúng lóe sáng trong chớp mắt. Có lẽ chúng làm thế để dọa kẻ thù.\n\nMùa thu năm 2026, vịnh gần như tối om. Những sinh vật tí hon hầu như biến mất. Các nhà nghiên cứu đang tìm nguyên nhân.",
+      "explorer": "Vịnh Mosquito nằm trên Vieques, một hòn đảo thuộc Puerto Rico. Đây được coi là vịnh phát sáng rực rỡ nhất thế giới. Chỉ bốn lít nước ở đây đã có thể chứa hàng trăm nghìn sinh vật tí hon gọi là tảo hai roi. Mỗi con chỉ là một tế bào. Khi nước chuyển động, từng con lóe lên ánh sáng xanh trong khoảng một phần mười giây.\n\nVì sao chúng tụ tập đông như vậy? Một phần là nhờ hình dạng của vịnh. Cửa vịnh hẹp nên ít con bị cuốn ra biển. Quanh bờ là rừng ngập mặn, lá rụng xuống góp phần nuôi dưỡng làn nước.\n\nNhưng không phải lúc nào vịnh cũng sáng. Sau bão Maria năm 2017, vịnh tối suốt nhiều tuần. Tháng 9 năm 2026, ánh sáng lại tắt. Ở đây cấm bơi để bảo vệ những sinh vật tí hon.",
+      "adult": "Những người dẫn đường ở Vieques kể rằng vào đêm đẹp trời, chỉ cần nhìn hình vệt sáng là đoán được đó là cá gì. Khi mưa rơi, cả mặt nước lấp lánh. Ánh sáng ấy đến từ Pyrodinium bahamense, một loài sinh vật phù du đơn bào có tên mang nghĩa gần như “ngọn lửa xoáy của Bahamas”.\n\nKỷ lục Guinness ghi nhận vịnh Mosquito là vịnh phát sáng mạnh nhất. Có hai điều giúp nó được như vậy. Cửa vịnh hẹp giữ cho sinh vật phù du không trôi ra biển, còn rừng ngập mặn xung quanh cung cấp chất dinh dưỡng. Những vịnh như thế rất hiếm, vì mọi điều kiện phải cùng lúc thuận lợi.\n\nSự cân bằng ấy mong manh ra sao thì năm 2017 đã cho thấy. Bão Maria trút nước ngọt xuống vịnh, tàn phá rừng ngập mặn và có thể đã đẩy một phần sinh vật phù du ra khơi. Suốt nhiều tuần, vịnh hầu như không sáng. Rồi tình hình đảo ngược: tháng 6 năm 2018, mẫu nước cho thấy gần 600.000 tế bào mỗi lít, gấp mấy lần trước bão.\n\nNăm 2026, ánh sáng lại yếu dần từ tháng 7. Vào một tuần cuối tháng 9, mẫu nước hằng tuần không còn lấy một tế bào nào của loài này. Ít lâu sau, một số ít đã trở lại. Hạn hán, rong biển dạt vào và thủy triều bất thường đều bị nghi ngờ, nhưng chưa có gì được chứng minh. Đến đầu tháng 11 vẫn chưa có tin vịnh hồi phục. Nếu muốn đến, bạn nên hỏi trước xem vịnh hiện ra sao.",
+      "deep_dive": "Vì sao một tế bào đơn lẻ lại phát sáng? Việc đó tốn năng lượng và còn gây chú ý. Nhưng có lẽ đó chính là mục đích. Khi một con giáp xác nhỏ vồ lấy sinh vật phù du, tia chớp có thể làm nó giật mình. Hoặc ánh sáng hoạt động như chuông báo trộm: nó chỉ cho kẻ săn mồi lớn hơn biết con giáp xác đang ở đâu. Giới nghiên cứu đã bàn về cả hai ý tưởng từ lâu, và ý này không loại trừ ý kia.\n\nBản thân ánh sáng sinh ra trong những ngăn tí hon của tế bào. Khi tế bào bị ép hay bị lắc, một phản ứng hóa học bắt đầu ở đó, và chỉ khoảng một phần mười giây sau là kết thúc. Một chiếc đồng hồ sinh học bên trong lo sao cho việc này diễn ra vào ban đêm, lúc tia chớp có thể được nhìn thấy.\n\nMuốn cả vịnh sáng lên thì phải có vô số tế bào. Năm 2026, một nghiên cứu ở đầm nước tương tự trên đảo St. Croix đã thử xem điều gì giúp chúng sinh sôi. Các nhà nghiên cứu cho vào mẫu nước hoặc chất dinh dưỡng đơn thuần, hoặc lá già của cây ngập mặn. Chất dinh dưỡng chủ yếu có lợi cho các loại tảo khác. Còn với lá cây, tỉ lệ tảo hai roi tăng lên. Như vậy, cây cối trên bờ dường như cũng góp phần vào màn trình diễn ánh sáng.\n\nVì thế, việc phục hồi sau bão Maria bắt đầu từ trên bờ. Với gần ba triệu đô la của NOAA, cơ quan đại dương Hoa Kỳ, mọi người ươm cây ngập mặn trong một vườn ươm có gần 4.000 cây. Theo cơ quan này, 84 phần trăm số cây trồng xuống đã sống.\n\nVậy mà năm 2026 vịnh vẫn tối đi, lần thứ ba kể từ năm 2000. Đây là dịp tốt để xem ta suy nghĩ cẩn thận đến đâu. Ai cũng muốn chỉ ngay ra thủ phạm: hạn hán, rong biển, El Niño, khách du lịch. Nhưng nhiều thứ đã thay đổi cùng một lúc, mà một cái vịnh thì không thể làm lại từ đầu như thí nghiệm. Nhà sinh vật học đếm sinh vật phù du hằng tuần khuyên hãy cho hệ sinh thái thời gian.\n\nNhững lần đếm hằng tuần ấy mới là kho báu thật sự. Không có chúng, người ta chỉ có thể nói rằng ngày xưa vịnh sáng hơn. Nhờ có chúng, người ta biết ánh sáng bắt đầu giảm từ khi nào, giảm đến mức nào, và hy vọng sẽ sớm biết khi nào nó trở lại."
+    }
+  },
+  "didYouKnow": {
+    "en": "When it rains on a dark night, the whole bay can sparkle, because every drop makes the tiny creatures flash.",
+    "vi": "Khi mưa rơi trong đêm tối, cả vịnh có thể lấp lánh, vì mỗi giọt mưa đều làm các sinh vật tí hon lóe sáng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "plankton",
+        "vi": "sinh vật phù du"
+      },
+      "meaning": {
+        "en": "Living things that drift in the water, many of them tiny.",
+        "vi": "Những sinh vật trôi nổi trong nước, phần nhiều rất nhỏ."
+      }
+    },
+    {
+      "term": {
+        "en": "mangrove",
+        "vi": "cây ngập mặn"
+      },
+      "meaning": {
+        "en": "A tree that can grow in salty water on the shore.",
+        "vi": "Loài cây sống được trong nước mặn ven bờ."
+      }
+    },
+    {
+      "term": {
+        "en": "bioluminescence",
+        "vi": "phát quang sinh học"
+      },
+      "meaning": {
+        "en": "Light that living things make themselves.",
+        "vi": "Ánh sáng do sinh vật tự tạo ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens when a fish swims through the bay at night?",
+        "vi": "Điều gì xảy ra khi cá bơi qua vịnh vào ban đêm?"
+      },
+      "choices": [
+        {
+          "en": "The water starts to boil",
+          "vi": "Nước bắt đầu sôi lên"
+        },
+        {
+          "en": "It leaves a trail of light",
+          "vi": "Nó để lại một vệt sáng"
+        },
+        {
+          "en": "The fish turns invisible",
+          "vi": "Con cá trở nên vô hình"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The fish bumps into tiny creatures, and they flash.",
+        "vi": "Cá chạm vào những sinh vật tí hon và chúng lóe sáng."
+      }
+    },
+    {
+      "question": {
+        "en": "What happened to the bay in the fall of 2026?",
+        "vi": "Chuyện gì xảy ra với vịnh vào mùa thu năm 2026?"
+      },
+      "choices": [
+        {
+          "en": "It went almost dark",
+          "vi": "Nó gần như tối om"
+        },
+        {
+          "en": "It froze over completely",
+          "vi": "Nó đóng băng hoàn toàn"
+        },
+        {
+          "en": "It glowed red for a week",
+          "vi": "Nó sáng đỏ suốt một tuần"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The tiny glowing creatures were nearly gone. Nobody is sure why yet.",
+        "vi": "Những sinh vật phát sáng tí hon gần như biến mất. Chưa ai biết chắc vì sao."
+      }
+    }
+  ],
+  "related": [
+    "how-milky-seas-glow",
+    "why-fireflies-glow",
+    "what-is-foxfire"
+  ],
+  "sources": [
+    {
+      "title": "NOAA: Restoration in the Vieques Bioluminescent Bay Natural Reserve",
+      "url": "https://coast.noaa.gov/states/stories/vieques-bioluminescent-bay.html"
+    },
+    {
+      "title": "NPR / KUNC: One of the world's best bioluminescent bays slowly begins to glow again (2017)",
+      "url": "https://www.kunc.org/npr-news/2017-12-27/after-maria-one-of-the-worlds-best-bioluminescent-bays-slowly-begins-to-glow-again"
+    },
+    {
+      "title": "Guinness World Records: Brightest bioluminescent bay",
+      "url": "https://www.guinnessworldrecords.com/world-records/brightest-bioluminescent-bay"
+    },
+    {
+      "title": "CNN: Paddling in Mosquito Bay",
+      "url": "https://www.cnn.com/travel/article/bioluminescent-bay-vieques-puerto-rico"
+    },
+    {
+      "title": "Journal of Phycology: Dinoflagellates and mangrove leaves in a glowing lagoon (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13485223/"
+    },
+    {
+      "title": "PuertoRico.com: Bay in Vieques loses brightness (October 2026)",
+      "url": "https://www.puertorico.com/news/bioluminescent-bay-in-vieques-loses-brightness-as-officials-investigate"
+    },
+    {
+      "title": "Wikipedia: Dinoflagellate",
+      "url": "https://en.wikipedia.org/wiki/Dinoflagellate"
+    }
+  ]
+}
