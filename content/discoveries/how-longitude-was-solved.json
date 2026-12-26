@@ -1,0 +1,183 @@
+{
+  "slug": "how-longitude-was-solved",
+  "category": "history",
+  "color": "night",
+  "icon": "⏱️",
+  "title": {
+    "en": "How longitude was solved",
+    "vi": "Bài toán kinh độ được giải thế nào?"
+  },
+  "hook": {
+    "en": "Ships got lost because nobody on board knew what time it was at home.",
+    "vi": "Tàu bè lạc đường vì trên tàu chẳng ai biết ở nhà đang là mấy giờ."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A large silver watch with a white face standing on a red cushion in a wooden box",
+      "vi": "Chiếc đồng hồ bạc cỡ lớn mặt trắng đặt trên nệm đỏ trong hộp gỗ"
+    },
+    "credit": "Racklever",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harrison%27s_Chronometer_H5.JPG"
+  },
+  "guess": {
+    "question": {
+      "en": "What helped sailors find out how far east or west they were?",
+      "vi": "Cái gì đã giúp thủy thủ biết mình đang ở xa bao nhiêu về phía đông hay phía tây?"
+    },
+    "choices": [
+      {
+        "en": "A very exact watch",
+        "vi": "Đồng hồ chạy thật đúng"
+      },
+      {
+        "en": "A very long rope",
+        "vi": "Sợi dây thừng thật dài"
+      },
+      {
+        "en": "A very loud bell",
+        "vi": "Quả chuông thật to"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The Sun is highest at a different time in each place. If you know the time at home, you can work out how far away you are.",
+      "vi": "Mỗi nơi có giờ Mặt Trời lên cao nhất khác nhau. Biết giờ ở nhà thì tính được mình đang cách nhà bao xa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, sailors on the open sea did not know how far east or west they were. Many ships hit rocks.\n\nA good clock could help. When it is noon on your ship, the clock from home may say three. So you know you are far from home!\n\nBut ships rock, and clocks went wrong. John Harrison was a carpenter. He worked for years and years. In the end he made a big watch that kept time at sea.",
+      "explorer": "On the ocean, every wave looks the same. Sailors could tell how far north or south they were by looking at the sky. How far east or west was a riddle. That is called longitude.\n\nThe key is time. Earth turns once in 24 hours, so noon comes later the farther west you go. One hour of difference means 15 degrees of longitude. You only need to know what time it is at home.\n\nBut in the 1700s no clock ran well on a rolling ship. In 1714 the British government promised a huge reward for a solution.\n\nJohn Harrison, a carpenter who had taught himself to build clocks, worked on it for decades. His fourth timekeeper looked like a big pocket watch. It lost a little time each day, but always the same amount. With that worked in, it was only five seconds off after the voyage to Jamaica in 1761.",
+      "adult": "In 1707 four British warships ran onto rocks near the Scilly Isles, and well over a thousand men died. They had not known where they were. Seven years later, Parliament offered up to 20,000 pounds to anyone who could find longitude at sea.\n\nTwo ideas competed. Astronomers wanted to use the Moon as a clock hand that moves across the stars. That took years of measuring and long sums on deck. The other idea was simple: take the time from home along. But no clock could stand the rolling, the damp and the change from cold to heat.\n\nJohn Harrison, a carpenter from the north of England, built three heavy sea clocks. The third alone took him 19 years. Then he changed course. His fourth was a watch, much bigger than a normal one, that ticked five times a second. It passed the tests on trips to Jamaica and Barbados.\n\nEven so, the money was slow to come. The judges wanted proof that others could build such a watch too. Harrison never got the official prize, but in the end he received more than 23,000 pounds in several payments.\n\nAnd the Moon? That method worked as well. For decades, sailors used both.",
+      "deep_dive": "Latitude can be read from the sky, because Earth's axis gives us two fixed points, the poles. Longitude has no such natural mark. It is a difference in time: 15 degrees for each hour, one degree every four minutes. Near the equator, four minutes of error means about 111 kilometers.\n\nBoth solutions were thought up long before they could be made to work. In 1514 Johann Werner proposed measuring the Moon's distance from certain stars. In 1530 Gemma Frisius suggested carrying a clock. For more than 200 years, the instruments were not good enough for either.\n\nThe Longitude Act of 1714 asked for an error of no more than half a degree for the full reward of 20,000 pounds. On a six-week voyage, a clock may then be wrong by only about three seconds a day. Harrison's early clock H1, tested on a trip to Lisbon in 1736, showed that it might be possible. H4 did it with a small, fast-beating balance, which is less easily disturbed than a slow one.\n\nThe quarrel that followed is often told as a hero against villains. There is more to it. After the Barbados trial of 1764, the board agreed that H4 had stayed within the limits. But it did not want to pay for a single lucky piece. It asked Harrison to explain his work and wanted copies made by others. He felt cheated, and a poor result in tests at Greenwich made things worse. In 1773, when he was about 80, Parliament granted him a last large sum.\n\nMeanwhile the lunar method had matured. The astronomer Tobias Mayer made good tables of the Moon, with help from the mathematics of Leonhard Euler, and his widow received 3,000 pounds. For years these tables were the cheaper way, since a sea watch cost a fortune. Only when other makers simplified the design, around 1800, did the timekeeper win."
+    },
+    "vi": {
+      "kids": "Ngày xưa, thủy thủ giữa biển khơi không biết mình đang ở xa bao nhiêu về phía đông hay phía tây. Nhiều con tàu đâm phải đá.\n\nMột chiếc đồng hồ tốt có thể giúp họ. Khi trên tàu là giữa trưa, đồng hồ theo giờ ở nhà có thể chỉ ba giờ. Thế là biết mình đang ở xa nhà lắm!\n\nNhưng tàu lắc lư làm đồng hồ chạy sai. John Harrison là một thợ mộc. Ông miệt mài năm này qua năm khác. Cuối cùng, ông làm được một chiếc đồng hồ lớn chạy đúng giờ trên biển.",
+      "explorer": "Giữa đại dương, con sóng nào cũng giống con sóng nào. Nhìn trời, thủy thủ biết được mình ở xa bao nhiêu về phía bắc hay phía nam. Còn về phía đông hay phía tây thì là một câu đố. Đó gọi là kinh độ.\n\nChìa khóa nằm ở thời gian. Trái Đất quay một vòng hết 24 giờ, nên càng đi về phía tây, giữa trưa càng đến muộn. Lệch nhau một giờ nghĩa là lệch 15 độ kinh. Chỉ cần biết ở nhà đang là mấy giờ.\n\nNhưng vào thế kỷ 18, chẳng đồng hồ nào chạy đúng trên con tàu lắc lư. Năm 1714, chính phủ Anh hứa một phần thưởng rất lớn cho ai giải được.\n\nJohn Harrison, một thợ mộc tự học nghề làm đồng hồ, theo đuổi việc này hàng chục năm. Chiếc thứ tư của ông trông như đồng hồ bỏ túi cỡ lớn. Mỗi ngày nó chậm một chút, nhưng ngày nào cũng chậm đều như nhau. Tính cả phần đó vào thì sau chuyến đi đến Jamaica năm 1761, nó chỉ sai có năm giây.",
+      "adult": "Năm 1707, bốn tàu chiến Anh lao vào đá gần quần đảo Scilly, hơn một nghìn người thiệt mạng. Họ đã không biết mình đang ở đâu. Bảy năm sau, Quốc hội Anh treo thưởng tới 20.000 bảng cho ai tìm được cách xác định kinh độ trên biển.\n\nCó hai ý tưởng đua với nhau. Các nhà thiên văn muốn dùng Mặt Trăng như chiếc kim đồng hồ di chuyển giữa các vì sao. Cách này đòi hỏi nhiều năm đo đạc và những phép tính dài dằng dặc trên boong. Ý tưởng kia thì đơn giản: mang theo giờ ở nhà. Nhưng không đồng hồ nào chịu nổi sóng lắc, hơi ẩm và cảnh hết lạnh lại nóng.\n\nJohn Harrison, một thợ mộc ở miền bắc nước Anh, chế tạo ba chiếc đồng hồ đi biển nặng nề. Riêng chiếc thứ ba ngốn mất 19 năm. Rồi ông đổi hướng. Chiếc thứ tư trông như đồng hồ bỏ túi nhưng to hơn nhiều, mỗi giây kêu tích tắc năm lần. Nó vượt qua các cuộc thử trong chuyến đi đến Jamaica và Barbados.\n\nVậy mà tiền thưởng đến rất chậm. Hội đồng muốn có bằng chứng rằng người khác cũng làm được chiếc đồng hồ như thế. Harrison không bao giờ nhận được giải chính thức, nhưng cộng nhiều lần chi trả, rốt cuộc ông được hơn 23.000 bảng.\n\nCòn Mặt Trăng thì sao? Cách ấy cũng thành công. Suốt mấy chục năm, thủy thủ dùng cả hai.",
+      "deep_dive": "Vĩ độ có thể đọc từ bầu trời, vì trục Trái Đất cho ta hai điểm cố định là hai cực. Kinh độ thì không có mốc tự nhiên nào như thế. Nó là sự chênh lệch thời gian: mỗi giờ 15 độ, cứ bốn phút một độ. Gần xích đạo, sai bốn phút là lệch khoảng 111 km.\n\nCả hai lời giải đều được nghĩ ra từ rất lâu trước khi làm được. Năm 1514, Johann Werner đề nghị đo khoảng cách từ Mặt Trăng đến một số ngôi sao. Năm 1530, Gemma Frisius gợi ý mang theo đồng hồ. Suốt hơn 200 năm, dụng cụ chưa đủ tốt cho cả hai cách.\n\nĐạo luật Kinh độ năm 1714 đòi hỏi sai số không quá nửa độ thì mới được trọn 20.000 bảng. Trong chuyến đi sáu tuần, đồng hồ chỉ được phép sai khoảng ba giây mỗi ngày. Chiếc H1 của Harrison, được thử trong chuyến đi Lisbon năm 1736, cho thấy điều đó có thể làm được. Còn H4 thành công nhờ bánh lắc nhỏ và lắc nhanh, ít bị xáo động hơn bánh lắc chậm.\n\nCuộc cãi vã về sau thường được kể như chuyện anh hùng chống kẻ xấu. Thật ra không đơn giản vậy. Sau lần thử ở Barbados năm 1764, hội đồng thừa nhận H4 nằm trong giới hạn cho phép. Nhưng họ không muốn trả tiền cho một món đồ may mắn duy nhất. Họ yêu cầu Harrison giải thích cách làm và muốn có bản sao do người khác chế tạo. Ông thấy mình bị lừa, và kết quả kém trong các lần thử ở Greenwich càng làm mọi chuyện căng thẳng. Năm 1773, khi ông khoảng 80 tuổi, Quốc hội trao cho ông khoản tiền lớn cuối cùng.\n\nTrong lúc ấy, phương pháp Mặt Trăng cũng hoàn thiện. Nhà thiên văn Tobias Mayer lập được những bảng tốt về Mặt Trăng, nhờ có toán học của Leonhard Euler hỗ trợ, và vợ góa của ông được nhận 3.000 bảng. Nhiều năm liền, dùng bảng rẻ hơn, vì một chiếc đồng hồ đi biển đắt kinh khủng. Mãi đến khoảng năm 1800, khi những người thợ khác đơn giản hóa thiết kế, đồng hồ mới thắng thế."
+    }
+  },
+  "didYouKnow": {
+    "en": "Harrison was a carpenter. His first clocks had wheels made of wood!",
+    "vi": "Harrison vốn là thợ mộc. Những chiếc đồng hồ đầu tiên của ông có bánh răng bằng gỗ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "longitude",
+        "vi": "kinh độ"
+      },
+      "meaning": {
+        "en": "How far east or west a place is, measured in degrees.",
+        "vi": "Số độ cho biết một nơi nằm xa bao nhiêu về phía đông hay phía tây."
+      }
+    },
+    {
+      "term": {
+        "en": "latitude",
+        "vi": "vĩ độ"
+      },
+      "meaning": {
+        "en": "How far north or south of the equator a place is.",
+        "vi": "Số độ cho biết một nơi nằm xa xích đạo bao nhiêu về phía bắc hay phía nam."
+      }
+    },
+    {
+      "term": {
+        "en": "equator",
+        "vi": "xích đạo"
+      },
+      "meaning": {
+        "en": "The line around the middle of Earth.",
+        "vi": "Đường vòng quanh chính giữa Trái Đất."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why did normal clocks go wrong at sea?",
+        "vi": "Vì sao đồng hồ thường chạy sai trên biển?"
+      },
+      "choices": [
+        {
+          "en": "Fish nibbled at them",
+          "vi": "Cá đến gặm mất"
+        },
+        {
+          "en": "The ship rocked them",
+          "vi": "Tàu lắc lư làm sai"
+        },
+        {
+          "en": "Sailors forgot to look",
+          "vi": "Thủy thủ quên nhìn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Rocking upset the clocks, so they no longer kept good time.",
+        "vi": "Tàu lắc làm đồng hồ xáo động, không còn chạy đúng nữa."
+      }
+    },
+    {
+      "question": {
+        "en": "What were the wheels in Harrison's first clocks made of?",
+        "vi": "Bánh răng trong những đồng hồ đầu tiên của Harrison làm bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Glass",
+          "vi": "Thủy tinh"
+        },
+        {
+          "en": "Gold",
+          "vi": "Vàng"
+        },
+        {
+          "en": "Wood",
+          "vi": "Gỗ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "He was a carpenter and knew wood very well.",
+        "vi": "Ông là thợ mộc nên rất hiểu gỗ."
+      }
+    }
+  ],
+  "related": [
+    "how-clocks-began",
+    "how-maps-got-better",
+    "how-magellans-crew-circled-the-world",
+    "polynesian-wayfinding"
+  ],
+  "sources": [
+    {
+      "title": "Royal Museums Greenwich: Who was John Harrison?",
+      "url": "https://www.rmg.co.uk/stories/topics/harrisons-clocks-longitude-problem"
+    },
+    {
+      "title": "Royal Museums Greenwich: What is longitude?",
+      "url": "https://www.rmg.co.uk/stories/topics/what-longitude"
+    },
+    {
+      "title": "University of St Andrews: Longitude and the Académie Royale",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Longitude1/"
+    },
+    {
+      "title": "University of St Andrews: English attack on the longitude problem",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Longitude2/"
+    },
+    {
+      "title": "Wikipedia: John Harrison",
+      "url": "https://en.wikipedia.org/wiki/John_Harrison"
+    },
+    {
+      "title": "Wikipedia: Longitude rewards",
+      "url": "https://en.wikipedia.org/wiki/Longitude_rewards"
+    }
+  ]
+}
