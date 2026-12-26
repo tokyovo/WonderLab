@@ -19,6 +19,7 @@ const SPELLINGS: readonly Spelling[] = [
   { write: "sulfuric acid", not: ["axit sunfuric", "axit sulfuric", "acid sulfuric"] },
   { write: "hydrochloric acid", not: ["axit clohiđric", "axit clohidric", "axit hydrochloric", "acid hydrochloric"] },
   { write: "amino acid", not: ["axit amin", "acid amin"] },
+  { write: "carbonic acid", not: ["axit cacbonic", "acid carbonic", "axit carbonic"] },
   { write: "lactic acid", not: ["axit lactic", "acid lactic"] },
   { write: "nitric acid", not: ["axit nitric", "acid nitric"] },
   { write: "acid", not: ["axit", "a-xít"] },
