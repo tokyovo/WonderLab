@@ -23,6 +23,9 @@ const SMALL = new RegExp(`(?<! (?:${COUNTED})(?= [a-z]+ )) (?:${MARK}[^ ]+|khôn
 // Small words that have no accent of their own. Typed alone, "cho" can be "chó" too.
 const BARE = SMALL_VI.split("|").filter((word) => withoutAccents(word) === word);
 const COUNTS_BARE = new RegExp(`^ (?:${COUNTED}) (?:${BARE.join("|")}) $`);
+// An animal or a thing with its small word. "Con người" (people) and the others
+// are words of their own.
+const COUNTS_ONE = new RegExp(`^ (?:${COUNTED}) (?!(?:người|đường|số|trai|gái) )[^ ]+ $`);
 const BARE_WORD = new RegExp(` (${BARE.join("|")})(?= )`, "g");
 
 // Each text has a space around every word. Search words have a bar between
@@ -222,8 +225,8 @@ function findBest<T extends DiscoveryCard>(cards: readonly T[], query: string): 
     // "ha long" finds the hair (lông) of a mammoth. A longer query says enough.
     const found = find(cards, marked, accents, { anywhere: rest === marked && marked.trim().split(" ").length > 2 });
     // A question also shows what its own words find, after what has all of it.
-    // So does "con cho", where one card may say "con chó" and the next just "chó".
-    if (marked.includes(MARK) || (accents === "any" && COUNTS_BARE.test(marked))) {
+    // So does "con chó", where one card may say "con chó" and the next just "chó".
+    if (marked.includes(MARK) || (accents === "as typed" && COUNTS_ONE.test(marked)) || (accents === "any" && COUNTS_BARE.test(marked))) {
       const known = new Set(found.map(({ card }) => card));
       return [...found, ...more().filter(({ card }) => !known.has(card)).map(({ card, score }) => ({ card, score: score + 4 * STEP }))];
     }

@@ -183,6 +183,11 @@ describe("filterDiscoveries", () => {
       expect(look("con khi")[0]).toBe("nazca");
     });
 
+    it("finds an animal with and without its con", () => {
+      expect(look("con chó")).toEqual(["wolves", "dogs"]);
+      expect(look("con người")).toEqual(["microscope"]);
+    });
+
     it("keeps small words small when they have their accents", () => {
       expect(look("chó")).toEqual(["dogs", "wolves"]);
       expect(look("cho sao thổ")).toEqual(["bath"]);
