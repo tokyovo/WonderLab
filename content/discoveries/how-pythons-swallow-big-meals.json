@@ -62,7 +62,7 @@
     ],
     "correct": 1,
     "why": {
-      "en": "The two halves of the lower jaw are not joined at the chin, and the soft skin between them stretches a long way. In the biggest pythons measured, it made up more than half of the opening.",
+      "en": "The left and right halves of the lower jaw are not joined at the chin, and the soft skin between them stretches a long way. In the biggest pythons measured, it made up more than half of the opening.",
       "vi": "Hai nửa hàm dưới không dính liền ở cằm, và lớp da mềm ở giữa giãn ra rất rộng. Ở những con trăn lớn nhất từng đo, da chiếm hơn nửa miệng há."
     }
   },
@@ -114,16 +114,16 @@
       },
       "choices": [
         {
-          "en": "It has two halves that can move apart",
-          "vi": "Nó có hai nửa có thể dang ra xa nhau"
+          "en": "Its two halves can move apart",
+          "vi": "Hai nửa có thể tách xa nhau"
         },
         {
-          "en": "It is made of rubber instead of real bone",
-          "vi": "Nó làm bằng cao su chứ không phải xương"
+          "en": "It is made of soft rubber",
+          "vi": "Nó làm bằng cao su mềm"
         },
         {
-          "en": "It falls off and grows back every year",
-          "vi": "Mỗi năm nó rụng đi rồi lại mọc ra"
+          "en": "It falls off once a year",
+          "vi": "Mỗi năm nó rụng một lần"
         }
       ],
       "correct": 0,
@@ -147,8 +147,8 @@
           "vi": "Bằng một cánh cửa ô tô"
         },
         {
-          "en": "As wide as a big dinner plate",
-          "vi": "Bằng một chiếc đĩa ăn cơm lớn"
+          "en": "As wide as a dinner plate",
+          "vi": "Bằng một chiếc đĩa lớn"
         }
       ],
       "correct": 2,
