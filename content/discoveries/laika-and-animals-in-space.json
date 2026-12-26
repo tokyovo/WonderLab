@@ -13,13 +13,13 @@
   },
   "search": {
     "en": [
-      "dog",
       "puppy",
       "animals",
       "cat",
       "monkey",
       "Russia",
-      "Sputnik"
+      "Sputnik",
+      "Belka"
     ],
     "vi": [
       "chó con",
@@ -147,15 +147,15 @@
       "choices": [
         {
           "en": "They came home safe",
-          "vi": "Họ về nhà an toàn"
+          "vi": "Chúng về nhà an toàn"
         },
         {
           "en": "They stayed on the Moon",
-          "vi": "Họ ở lại Mặt Trăng"
+          "vi": "Chúng ở lại Mặt Trăng"
         },
         {
           "en": "They ran away before the flight",
-          "vi": "Họ chạy trốn trước chuyến bay"
+          "vi": "Chúng chạy trốn trước chuyến bay"
         }
       ],
       "correct": 0,
