@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "What was the famous face on Mars?",
-      "vi": "Khuôn mặt nổi tiếng trên sao Hỏa là gì?"
+      "en": "Leonardo da Vinci told painters to stare at something quite ordinary, to find faces and mountains in it. At what?",
+      "vi": "Leonardo da Vinci khuyên họa sĩ nhìn thật lâu vào một thứ rất bình thường, để thấy mặt người và núi non trong đó. Đó là gì?"
     },
     "choices": [
       {
-        "en": "A statue built by Martians",
-        "vi": "Bức tượng do người sao Hỏa dựng"
+        "en": "A bowl of hot soup",
+        "vi": "Một bát canh nóng"
       },
       {
-        "en": "An astronaut's painting",
-        "vi": "Tranh phi hành gia vẽ"
+        "en": "Stained walls",
+        "vi": "Tường loang lổ"
       },
       {
-        "en": "A hill with shadows on it",
-        "vi": "Một quả đồi có bóng đổ"
+        "en": "Their own shoes",
+        "vi": "Đôi giày của mình"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "The Sun stood low. Shadows made a nose and a mouth. In sharper photos it is just a hill.",
-      "vi": "Mặt Trời ở thấp. Bóng đổ tạo thành mũi và miệng. Trong ảnh rõ hơn, nó chỉ là một quả đồi."
+      "en": "In the spots you can discover pictures. Your brain searches for faces all the time, even on a wall!",
+      "vi": "Trong các vết ố, ta có thể tìm ra hình ảnh. Não lúc nào cũng đi tìm khuôn mặt, kể cả trên một bức tường!"
     }
   },
   "body": {
@@ -142,27 +142,27 @@
     },
     {
       "question": {
-        "en": "What did Leonardo da Vinci tell painters to look at?",
-        "vi": "Leonardo da Vinci khuyên họa sĩ nhìn vào đâu?"
+        "en": "What was the famous face on Mars?",
+        "vi": "Khuôn mặt nổi tiếng trên sao Hỏa là gì?"
       },
       "choices": [
         {
-          "en": "The bright Sun",
-          "vi": "Mặt Trời chói chang"
+          "en": "A statue built by Martians",
+          "vi": "Bức tượng do người sao Hỏa dựng"
         },
         {
-          "en": "Stained walls",
-          "vi": "Tường loang lổ"
+          "en": "An astronaut's painting",
+          "vi": "Tranh phi hành gia vẽ"
         },
         {
-          "en": "Their own shoes",
-          "vi": "Đôi giày của mình"
+          "en": "A hill with shadows on it",
+          "vi": "Một quả đồi có bóng đổ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "why": {
-        "en": "In the spots you can discover pictures.",
-        "vi": "Trong các vết ố, ta có thể tìm ra hình ảnh."
+        "en": "The Sun stood low. Shadows made a nose and a mouth. In sharper photos it is just a hill.",
+        "vi": "Mặt Trời ở thấp. Bóng đổ tạo thành mũi và miệng. Trong ảnh rõ hơn, nó chỉ là một quả đồi."
       }
     }
   ],

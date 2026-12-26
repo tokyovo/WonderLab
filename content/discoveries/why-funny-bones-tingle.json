@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "You bump your elbow and a zing shoots down your arm. In English, that spot is called the funny bone. What did you hit?",
-      "vi": "Bạn va khuỷu tay và thấy tê rần chạy dọc cánh tay. Bạn vừa va trúng cái gì?"
+      "en": "The nerve in your elbow helps your fingers. It has a nickname, after people who need it a lot. Which people?",
+      "vi": "Dây thần kinh ở khuỷu tay giúp các ngón tay cử động. Nó có biệt danh đặt theo một nghề rất cần đến nó. Nghề nào?"
     },
     "choices": [
       {
-        "en": "A hollow bone",
-        "vi": "Một chiếc xương rỗng"
+        "en": "Deep-sea divers",
+        "vi": "Thợ lặn biển"
       },
       {
-        "en": "A sleepy muscle",
-        "vi": "Một bắp cơ đang ngủ"
+        "en": "Fast runners",
+        "vi": "Vận động viên chạy"
       },
       {
-        "en": "A nerve",
-        "vi": "Một dây thần kinh"
+        "en": "Musicians",
+        "vi": "Nhạc công"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "A nerve runs around your elbow with hardly anything to protect it. A bump squeezes it against the bone.",
-      "vi": "Một dây thần kinh vòng qua khuỷu tay mà gần như chẳng có gì che chở. Cú va ép nó vào xương."
+      "en": "It is sometimes called the musician's nerve. It helps your fingers make tiny, careful moves, such as playing the violin.",
+      "vi": "Nó đôi khi được gọi là dây thần kinh của nhạc công. Nhờ nó, ngón tay làm được những cử động nhỏ và khéo léo, như khi kéo đàn vĩ cầm."
     }
   },
   "body": {

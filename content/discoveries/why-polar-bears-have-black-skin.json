@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "What color is a grown-up polar bear's skin under the fur?",
-      "vi": "Dưới bộ lông, da của gấu trắng trưởng thành màu gì?"
+      "en": "A polar bear's fur looks white. What color is one single hair, really?",
+      "vi": "Bộ lông gấu trông trắng tinh. Thật ra từng sợi lông có màu gì?"
     },
     "choices": [
       {
-        "en": "White as snow",
-        "vi": "Trắng như tuyết"
+        "en": "White like milk",
+        "vi": "Trắng muốt như sữa"
       },
       {
-        "en": "Pink as a pig",
-        "vi": "Hồng như chú lợn"
+        "en": "Clear like glass",
+        "vi": "Trong như thủy tinh"
       },
       {
-        "en": "Black as coal",
-        "vi": "Đen như than"
+        "en": "Gray like smoke",
+        "vi": "Xám như khói"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "You can see it on the bear's nose: it is black, just like the skin under the fur.",
-      "vi": "Hãy nhìn mũi gấu: nó màu đen, y như làn da nằm dưới bộ lông."
+      "en": "The hairs have no color at all. They only look white, just as snow does.",
+      "vi": "Từng sợi lông chẳng có màu gì cả. Chúng chỉ trông có vẻ trắng, giống như tuyết vậy."
     }
   },
   "body": {
@@ -142,27 +142,27 @@
     },
     {
       "question": {
-        "en": "What color are the hairs of a polar bear, really?",
-        "vi": "Thật ra, lông của gấu trắng màu gì?"
+        "en": "What color is the skin of a newborn cub?",
+        "vi": "Da của gấu con mới sinh có màu gì?"
       },
       "choices": [
         {
-          "en": "White like milk",
-          "vi": "Trắng như sữa"
+          "en": "Black",
+          "vi": "Đen"
         },
         {
-          "en": "Clear like glass",
-          "vi": "Trong như thủy tinh"
+          "en": "White",
+          "vi": "Trắng"
         },
         {
-          "en": "Blue like the sky",
-          "vi": "Xanh như bầu trời"
+          "en": "Pink",
+          "vi": "Hồng"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "why": {
-        "en": "They have no color. They only look white, like snow.",
-        "vi": "Chúng không có màu. Chúng chỉ trông trắng, giống như tuyết."
+        "en": "Newborn cubs are tiny and pink. Their skin turns dark later.",
+        "vi": "Gấu con mới sinh bé xíu và có da màu hồng. Sau này da mới sẫm lại."
       }
     }
   ],
