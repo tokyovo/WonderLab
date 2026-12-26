@@ -1,0 +1,179 @@
+{
+  "slug": "who-was-marie-curie",
+  "category": "history",
+  "color": "berry",
+  "icon": "☢️",
+  "title": {
+    "en": "Who was Marie Curie?",
+    "vi": "Marie Curie là ai?"
+  },
+  "hook": {
+    "en": "She won two Nobel Prizes, and in the war she learned to drive and to fix a car.",
+    "vi": "Bà giành hai giải Nobel, và trong chiến tranh còn học lái rồi sửa cả ô tô."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Black and white photo: Marie Curie in a dark dress at the wheel of an old van",
+      "vi": "Ảnh đen trắng: Marie Curie mặc váy sẫm màu ngồi sau vô lăng một chiếc xe thùng cũ"
+    },
+    "credit": "Unknown photographer, about 1915",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marie_Curie_-_Mobile_X-Ray-Unit.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What was inside the van that Marie Curie drove in the war?",
+      "vi": "Trong chiếc xe Marie Curie lái thời chiến tranh có gì?"
+    },
+    "choices": [
+      {
+        "en": "Warm soup for the soldiers",
+        "vi": "Súp nóng cho binh lính"
+      },
+      {
+        "en": "A machine for X-ray pictures",
+        "vi": "Máy chụp tia X"
+      },
+      {
+        "en": "Letters from the soldiers' families",
+        "vi": "Thư của gia đình binh lính"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "With X-rays, doctors could see bullets and broken bones inside the body.",
+      "vi": "Nhờ tia X, bác sĩ nhìn thấy viên đạn và xương gãy bên trong cơ thể."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Marie Curie was born in Poland. Girls could not go to university there, so she went to Paris in France.\n\nWith her husband Pierre she found two new elements. One is called polonium, after Poland. The other is radium. It glowed in the dark!\n\nShe won the Nobel Prize, the most famous prize in science. Then she won it again!\n\nIn a big war she put X-ray machines into cars. She drove to the hurt soldiers, so that doctors could see their broken bones.",
+      "explorer": "In the city of Warsaw, women were not allowed to study. So Marie Skłodowska went to secret classes. She worked as a tutor to help pay for her sister's studies in Paris. Later the sister helped her. That was their deal.\n\nIn Paris she married the scientist Pierre Curie. She noticed that a certain rock gave off more rays than the uranium in it could explain. Something unknown had to be hiding there! In 1898 the two found not one new element but two: polonium and radium.\n\nAt first only the men were supposed to get the Nobel Prize of 1903. Pierre protested, and Marie got her share. In 1911 she won a second one.\n\nIn the First World War she fitted out about 20 cars with X-ray machines and learned to drive. Her daughter Irène, just 17, helped her.",
+      "adult": "Marie Curie is still the only person with Nobel Prizes in two different sciences: physics in 1903 and chemistry in 1911. The first one almost passed her by. The French academics had proposed only her husband Pierre and Henri Becquerel. When Pierre heard of it, he insisted that the work was hers too.\n\nShe was born in Warsaw in 1867 and came to Paris at 24. For her doctorate she measured the rays of minerals. One ore was far more active than its uranium could explain. So she guessed at an unknown element. To prove it, the couple worked through tons of ore in a drafty shed. Marie stirred boiling pots with an iron rod.\n\nIn 1906 Pierre was run over by a horse-drawn wagon and died. Marie took over his teaching and became the first woman to be a professor at the University of Paris. Even so, the French Academy of Sciences turned her down in 1911, and newspapers attacked her as a foreigner.\n\nIn the First World War she equipped cars with X-ray machines and trained 150 women to run them. More than a million wounded people are thought to have been examined this way.",
+      "deep_dive": "Marie Curie's most important discovery may not have been an element at all, but an idea. She measured that the strength of the rays depended only on how much uranium was there and on nothing else. So the rays had to come from the atom itself. Until then, many had thought of atoms as solid and unchangeable.\n\nShe worked with a very sensitive instrument that Pierre and his brother had developed. It showed that one uranium ore was about four times as active as uranium alone. Together with Pierre and the chemist Gustave Bémont she tracked down the cause in 1898. Isolating the metal radium took her until 1910, together with André Debierne.\n\nNobody knew how dangerous the rays were. She liked to keep a little glowing radium by her bed, and carried test tubes in her pocket. Both Curies were often tired and ill, with sore hands. Marie died in 1934 of a blood disease that was probably caused by radiation. When her grave was opened in 1995, experts found less radium than expected. They suspect the X-rays of the war years, when she worked with hardly any protection.\n\nHer notebooks are kept in lead boxes and will go on giving off rays for more than a thousand years.\n\nThe Curies did not patent their way of making radium. She said that it belonged to everyone. Historians add that the law at the time would not have let her hold a patent in her own name anyway.\n\nHer daughter Irène won a Nobel Prize too, in 1935, for making new radioactive substances. Marie did not live to see it, but she had known about the discovery."
+    },
+    "vi": {
+      "kids": "Marie Curie sinh ra ở Ba Lan. Ở đó con gái không được học đại học, nên bà sang Paris, nước Pháp.\n\nCùng chồng là Pierre, bà tìm ra hai nguyên tố mới. Một thứ tên là poloni, đặt theo tên Ba Lan. Thứ kia là radi. Nó phát sáng trong bóng tối!\n\nBà được trao giải Nobel, giải thưởng khoa học nổi tiếng nhất. Rồi bà lại được thêm lần nữa!\n\nKhi có chiến tranh lớn, bà đặt máy chụp tia X lên ô tô. Bà lái xe đến chỗ những người lính bị thương để bác sĩ nhìn thấy xương gãy của họ.",
+      "explorer": "Ở thành phố Warszawa, phụ nữ không được học đại học. Vì thế Marie Skłodowska theo học những lớp bí mật. Bà đi dạy kèm để góp tiền cho chị gái học ở Paris. Sau đó đến lượt người chị giúp lại bà. Hai chị em đã hẹn nhau như vậy.\n\nỞ Paris, bà kết hôn với nhà khoa học Pierre Curie. Bà nhận thấy một loại đá phát ra nhiều tia hơn hẳn so với lượng urani trong nó. Hẳn phải có thứ gì chưa ai biết ẩn trong đó! Năm 1898, hai người tìm ra không phải một mà là hai nguyên tố mới: poloni và radi.\n\nLúc đầu, giải Nobel năm 1903 chỉ định trao cho những người đàn ông. Pierre phản đối, và Marie được nhận phần của mình. Năm 1911, bà được trao giải lần thứ hai.\n\nTrong Thế chiến thứ nhất, bà lắp máy chụp tia X cho khoảng 20 chiếc ô tô và học lái xe. Con gái bà là Irène, mới 17 tuổi, cũng đi theo giúp mẹ.",
+      "adult": "Đến nay Marie Curie vẫn là người duy nhất có giải Nobel ở hai ngành khoa học khác nhau: vật lý năm 1903 và hóa học năm 1911. Giải đầu tiên suýt nữa thì vuột khỏi tay bà. Giới học giả Pháp chỉ đề cử chồng bà là Pierre và Henri Becquerel. Biết chuyện, Pierre kiên quyết nói rằng đó cũng là công trình của bà.\n\nBà sinh năm 1867 ở Warszawa và đến Paris năm 24 tuổi. Để làm luận án tiến sĩ, bà đo tia phát ra từ các khoáng vật. Có một loại quặng phóng xạ mạnh hơn hẳn lượng urani chứa trong nó. Bà đoán rằng trong đó có một nguyên tố chưa ai biết. Để chứng minh, hai vợ chồng xử lý hàng tấn quặng trong một nhà kho lộng gió. Marie khuấy những nồi sôi sùng sục bằng một thanh sắt.\n\nNăm 1906, Pierre bị xe ngựa cán và qua đời. Marie nhận dạy thay ông, trở thành nữ giáo sư đầu tiên của Đại học Paris. Vậy mà năm 1911, Viện Hàn lâm Khoa học Pháp vẫn từ chối bà, và báo chí công kích bà là người nước ngoài.\n\nTrong Thế chiến thứ nhất, bà trang bị máy chụp tia X cho ô tô và đào tạo 150 phụ nữ vận hành chúng. Người ta ước tính hơn một triệu thương binh đã được khám theo cách này.",
+      "deep_dive": "Khám phá quan trọng nhất của Marie Curie có lẽ không phải là một nguyên tố, mà là một ý tưởng. Bà đo được rằng độ mạnh của tia chỉ phụ thuộc vào lượng urani, ngoài ra không phụ thuộc vào gì khác. Vậy tia phải phát ra từ chính nguyên tử. Trước đó, nhiều người cho rằng nguyên tử đặc cứng và không bao giờ thay đổi.\n\nBà dùng một dụng cụ rất nhạy do Pierre và anh trai ông chế tạo. Nó cho thấy một loại quặng urani phóng xạ mạnh gấp khoảng bốn lần urani nguyên chất. Cùng Pierre và nhà hóa học Gustave Bémont, bà lần ra nguyên nhân vào năm 1898. Mãi đến năm 1910, bà cùng André Debierne mới tách được kim loại radi.\n\nKhông ai biết những tia ấy nguy hiểm đến mức nào. Bà thích để một chút radi phát sáng cạnh giường, và mang ống nghiệm trong túi áo. Cả hai vợ chồng thường xuyên mệt mỏi, ốm đau, tay bị tổn thương. Marie mất năm 1934 vì một bệnh về máu, có lẽ do phóng xạ gây ra. Khi mộ bà được mở năm 1995, các chuyên gia thấy ít radi hơn dự đoán. Họ nghi thủ phạm là tia X trong những năm chiến tranh, khi bà làm việc gần như không có gì che chắn.\n\nSổ ghi chép của bà được cất trong hộp chì và sẽ còn phát ra tia hơn một nghìn năm nữa.\n\nVợ chồng Curie không đăng ký bằng sáng chế cho cách điều chế radi. Bà nói rằng nó thuộc về tất cả mọi người. Các nhà sử học bổ sung rằng luật thời đó dù sao cũng không cho bà tự đứng tên bằng sáng chế.\n\nCon gái bà, Irène, cũng nhận giải Nobel năm 1935 nhờ tạo ra những chất phóng xạ mới. Marie không sống đến ngày ấy, nhưng bà đã kịp biết về khám phá này."
+    }
+  },
+  "didYouKnow": {
+    "en": "Marie Curie's notebooks still give off rays today. They are kept in boxes made of lead!",
+    "vi": "Đến nay sổ ghi chép của Marie Curie vẫn còn phát ra tia. Người ta cất chúng trong hộp bằng chì!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "element",
+        "vi": "nguyên tố"
+      },
+      "meaning": {
+        "en": "One of the basic materials that everything is made of.",
+        "vi": "Một trong những chất cơ bản tạo nên mọi thứ."
+      }
+    },
+    {
+      "term": {
+        "en": "radioactive",
+        "vi": "phóng xạ"
+      },
+      "meaning": {
+        "en": "Giving off invisible rays from inside its atoms.",
+        "vi": "Tự phát ra những tia vô hình từ bên trong nguyên tử."
+      }
+    },
+    {
+      "term": {
+        "en": "X-rays",
+        "vi": "tia X"
+      },
+      "meaning": {
+        "en": "Rays that pass through skin and show the bones.",
+        "vi": "Loại tia đi xuyên qua da và cho thấy xương."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is the element polonium named after?",
+        "vi": "Tên nguyên tố poloni lấy từ đâu?"
+      },
+      "choices": [
+        {
+          "en": "The North Pole",
+          "vi": "Bắc Cực"
+        },
+        {
+          "en": "A famous horse",
+          "vi": "Một con ngựa nổi tiếng"
+        },
+        {
+          "en": "The country Poland",
+          "vi": "Đất nước Ba Lan"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Marie Curie was born in Poland and never forgot it.",
+        "vi": "Marie Curie sinh ra ở Ba Lan và không bao giờ quên điều đó."
+      }
+    },
+    {
+      "question": {
+        "en": "What are her notebooks kept in today?",
+        "vi": "Ngày nay sổ ghi chép của bà được cất trong gì?"
+      },
+      "choices": [
+        {
+          "en": "Lead boxes",
+          "vi": "Hộp chì"
+        },
+        {
+          "en": "Glass jars",
+          "vi": "Lọ thủy tinh"
+        },
+        {
+          "en": "Silk bags",
+          "vi": "Túi lụa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They still give off rays, and lead stops most of them.",
+        "vi": "Chúng vẫn phát ra tia, và chì chặn được phần lớn."
+      }
+    }
+  ],
+  "related": [
+    "what-is-radioactivity",
+    "how-x-rays-see-inside",
+    "how-x-rays-were-found",
+    "how-small-is-an-atom"
+  ],
+  "sources": [
+    {
+      "title": "Nobel Prize: Women who changed science, Marie Curie",
+      "url": "https://www.nobelprize.org/womenwhochangedscience/stories/marie-curie"
+    },
+    {
+      "title": "Nobel Prize: The discovery of polonium and radium",
+      "url": "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/"
+    },
+    {
+      "title": "American Institute of Physics: Marie Curie, war duty",
+      "url": "https://history.aip.org/exhibits/curie/war1.htm"
+    },
+    {
+      "title": "The Conversation: Marie Curie and her X-ray vehicles",
+      "url": "https://theconversation.com/marie-curie-and-her-x-ray-vehicles-contribution-to-world-war-i-battlefield-medicine-83941"
+    },
+    {
+      "title": "Wikipedia: Marie Curie",
+      "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+    }
+  ]
+}
