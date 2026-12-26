@@ -34,11 +34,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The upper part of the lander Eagle flies above the Moon on its way back to Columbia. Half of the Earth shines behind it.",
+      "vi": "Phần trên của tàu đổ bộ Eagle bay phía trên Mặt Trăng để trở về tàu Columbia. Phía sau, một nửa Trái Đất đang tỏa sáng."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/6900994"
   },
   "guess": {
     "question": {
