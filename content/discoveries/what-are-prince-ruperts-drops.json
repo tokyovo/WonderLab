@@ -1,0 +1,183 @@
+{
+  "slug": "what-are-prince-ruperts-drops",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "💧",
+  "title": {
+    "en": "What are Prince Rupert's drops?",
+    "vi": "Giọt thủy tinh Hoàng tử Rupert là gì?"
+  },
+  "hook": {
+    "en": "Long ago, a king received five glass tears that nobody could explain.",
+    "vi": "Ngày xưa, một ông vua nhận được năm giọt lệ thủy tinh mà không ai giải thích nổi."
+  },
+  "search": {
+    "en": [
+      "glass drop",
+      "glassmaking",
+      "hammer",
+      "tadpole shape",
+      "Batavian tears",
+      "toughened glass",
+      "shatter"
+    ],
+    "vi": [
+      "nghề thủy tinh",
+      "mảnh vỡ",
+      "cái búa",
+      "kính cường lực",
+      "nòng nọc",
+      "vỡ vụn"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Three shiny glass drops with round heads and long thin tails, glowing with bands of color on a dark table.",
+      "vi": "Ba giọt thủy tinh sáng bóng, đầu tròn, đuôi dài và mảnh, ánh lên những dải màu trên mặt bàn tối."
+    },
+    "credit": "Michael Grogan",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prince_Ruperts_drops.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What makes the whole drop burst into powder?",
+      "vi": "Điều gì làm cả giọt thủy tinh vỡ tung thành bột?"
+    },
+    "choices": [
+      {
+        "en": "Snapping its thin tail",
+        "vi": "Bẻ gãy cái đuôi mảnh"
+      },
+      {
+        "en": "Hitting its fat head",
+        "vi": "Gõ búa vào cái đầu to"
+      },
+      {
+        "en": "Dipping it in cold water",
+        "vi": "Nhúng vào nước lạnh"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The tail is the weak spot. A crack that starts there races through the glass and splits again and again.",
+      "vi": "Đuôi là chỗ yếu. Vết nứt bắt đầu từ đó lao khắp giọt thủy tinh và tách nhánh liên tục."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "This drop of glass looks like a tadpole. It has a fat head and a long, thin tail.\n\nGlassmakers make it by letting hot, melted glass fall into cold water.\n\nThe head is amazingly strong. A hammer may not break it! But snap the thin tail, and POP! The whole drop turns to powder, faster than you can blink.\n\nBits of glass can fly into your eyes. So only experts with goggles do this. Never try it at home. Watch a film!",
+      "explorer": "Around 1660, a German prince named Rupert came to England with five strange glass drops for King Charles II. The king passed drops like these to the scientists of the Royal Society. They were puzzled.\n\nTo make one, a glassmaker lets a blob of red-hot glass fall into cold water. The outside turns hard at once. The inside is still hot. When it cools later, it wants to shrink, but the hard shell holds on. So the middle pulls inward for ever, and the shell is squeezed tight.\n\nSqueezed glass is hard to crack, because a crack needs to open. That is why the head can survive a hammer.\n\nThe tail is thin and easy to snap. A crack from there reaches the stretched middle, and the drop bursts into powder.\n\nFlying glass is dangerous. Only trained people with eye protection do this, behind a screen.",
+      "adult": "Glass has a reputation for being weak, but the glass itself is not to blame. It usually fails at its surface, where a tiny scratch opens under tension. Press the surface together, and scratches have a hard time growing.\n\nA Prince Rupert's drop does that to itself. Molten glass falls into cold water, and the skin sets while the core is still hot. As the core cools, it tries to contract and drags the skin inward. The outside ends up squeezed, the inside stretched.\n\nThe squeeze in the head is enormous. In 2016 researchers from Estonia, Britain and the United States measured it with polarized light, which turns stress into colored bands. They found up to about 700 megapascals, several thousand times the pressure of the air around us. They also found that this strong skin is thin, about a tenth of the head's width.\n\nThe tail has the same stresses but far less glass. Snap it, and a crack enters the stretched core. High-speed film from 1994 showed cracks running from tail to head at well over a kilometer per second and branching as they went.\n\nIn the 1660s the drops were a curiosity for the English court. Toughened glass rests on the same idea: a broken car side window crumbles into small, fairly blunt pieces.\n\nThe drops themselves throw sharp dust. They belong in a glass studio or a laboratory.",
+      "deep_dive": "Prince Rupert did not invent the drops. The Dutch were already making them some decades before, and glassmakers had probably noticed them long before that. What he did was carry a few to England in 1660, where the newly founded Royal Society took them up. Robert Hooke described them in his Micrographia of 1665 and got surprisingly far, although a proper theory of how cracks grow had to wait until 1920.\n\nThe details took longer still. Stress in glass is invisible, but it changes how light passes through. Between two polarizing filters, a stressed piece of glass shows bands of color. In 1994 Srinivasan Chandrasekar and Munawar Chaudhri used very fast photography to follow the fracture. A single crack speeds up in the stretched center until it reaches a critical speed of about 1,450 to 1,900 meters per second. Then it forks, and each branch forks again. That is why the result is powder rather than splinters.\n\nThe strength of the head needed a second round, together with Hillar Aben in Tallinn. Mathematics similar to that of a medical scanner turned the color bands into a map of the stress. The surface of the head is under 400 to 700 megapascals of compression. A crack that starts there tends to run along the surface instead of diving into the dangerous core.\n\nThere is a limit. Press hard enough, and the head does fail.\n\nToughened glass, patented in 1874, uses the same principle in flat sheets, cooled by jets of air in modern factories. Phone screens reach a similar goal in another way. In a chemical bath, larger atoms are pushed into the surface, and the crowding puts it under pressure."
+    },
+    "vi": {
+      "kids": "Giọt thủy tinh này trông như con nòng nọc. Nó có cái đầu to và cái đuôi dài, mảnh.\n\nThợ thủy tinh làm ra nó bằng cách để thủy tinh nóng chảy rơi vào nước lạnh.\n\nCái đầu chắc đến kinh ngạc. Lấy búa gõ vào, nó vẫn có thể còn nguyên! Nhưng chỉ cần bẻ gãy cái đuôi mảnh thì... BỐP! Cả giọt biến thành bột, nhanh hơn một cái chớp mắt.\n\nVụn thủy tinh có thể bắn vào mắt. Vì vậy, chỉ người có chuyên môn, đeo kính bảo hộ và đứng sau tấm chắn mới được làm. Bạn đừng bao giờ thử ở nhà. Xem phim là cách hay nhất!",
+      "explorer": "Khoảng năm 1660, Hoàng tử Rupert xứ Rhine mang sang Anh năm giọt thủy tinh kỳ lạ để tặng vua Charles II. Nhà vua chuyển những giọt như thế cho các nhà khoa học của Hội Hoàng gia. Họ vô cùng bối rối.\n\nĐể làm ra một giọt, người thợ thả một cục thủy tinh nóng đỏ vào nước lạnh. Bên ngoài cứng lại ngay lập tức. Bên trong vẫn còn nóng. Lúc nguội dần, phần trong muốn co lại, nhưng lớp vỏ cứng giữ nó. Thế là phần giữa cứ kéo vào mãi, còn lớp vỏ thì bị nén rất chặt.\n\nThủy tinh bị nén thì khó nứt, vì vết nứt cần phải mở ra. Nhờ vậy cái đầu chịu được nhát búa.\n\nCái đuôi mảnh thì dễ gãy. Vết nứt từ đó chạm tới phần giữa đang bị kéo căng, và cả giọt nổ tung thành bột.\n\nMảnh thủy tinh bay rất nguy hiểm. Chỉ người được đào tạo, có kính bảo vệ mắt và tấm chắn mới làm thí nghiệm này.",
+      "adult": "Thủy tinh mang tiếng là yếu, nhưng lỗi không nằm ở bản thân chất liệu. Nó thường hỏng từ bề mặt, nơi một vết xước nhỏ há ra khi bị kéo căng. Nếu bề mặt bị ép lại, vết xước rất khó lớn thêm.\n\nGiọt thủy tinh Hoàng tử Rupert tự làm điều đó với chính mình. Thủy tinh nóng chảy rơi vào nước lạnh, lớp vỏ đông cứng khi lõi còn nóng. Lõi nguội dần, cố co lại và kéo lớp vỏ vào trong. Kết quả là một giọt thủy tinh tự giằng co với mình: ngoài thì bị nén, trong thì bị kéo căng.\n\nLực nén ở phần đầu rất lớn. Năm 2016, các nhà nghiên cứu ở Estonia, Anh và Mỹ đo nó bằng ánh sáng phân cực, thứ ánh sáng biến ứng suất thành những dải màu. Họ thấy áp lực lên tới khoảng 700 megapascal, gấp mấy nghìn lần áp suất không khí quanh ta. Họ cũng thấy lớp vỏ chắc ấy khá mỏng, chỉ bằng khoảng một phần mười bề rộng của đầu.\n\nCái đuôi cũng chịu ứng suất như vậy nhưng ít thủy tinh hơn nhiều. Bẻ gãy đuôi, vết nứt đi thẳng vào phần lõi đang căng. Phim tốc độ cao năm 1994 cho thấy các vết nứt chạy từ đuôi lên đầu với tốc độ hơn một kilômét mỗi giây, vừa chạy vừa tách nhánh.\n\nVào thập niên 1660, những giọt này là vật lạ được cả cung đình Anh chú ý. Kính cường lực ngày nay cũng dựa trên ý tưởng ấy. Khi vỡ, kính cửa bên của ô tô vụn thành những mảnh nhỏ ít sắc cạnh.\n\nCòn giọt thủy tinh thì bắn ra bụi sắc. Chỗ của nó là xưởng thủy tinh hoặc phòng thí nghiệm.",
+      "deep_dive": "Hoàng tử Rupert không phải người phát minh ra những giọt thủy tinh này. Ở Hà Lan, người ta đã biết đến chúng từ đầu thế kỷ 17, và thợ thủy tinh có lẽ đã để ý từ lâu trước đó. Việc ông làm là mang vài giọt sang Anh năm 1660, nơi Hội Hoàng gia vừa thành lập đã đem chúng ra nghiên cứu. Robert Hooke mô tả chúng trong cuốn Micrographia năm 1665 và đi được khá xa, dù phải đến năm 1920 mới có lý thuyết đầy đủ về cách vết nứt lớn lên.\n\nCác chi tiết còn đến muộn hơn nữa. Ứng suất trong thủy tinh không nhìn thấy được, nhưng nó làm thay đổi cách ánh sáng đi qua. Đặt giữa hai tấm lọc phân cực, miếng thủy tinh chịu ứng suất hiện lên những dải màu. Năm 1994, Srinivasan Chandrasekar và Munawar Chaudhri dùng kỹ thuật chụp ảnh cực nhanh để theo dõi quá trình vỡ. Một vết nứt đơn lẻ tăng tốc trong phần lõi bị kéo căng cho đến khi đạt tốc độ tới hạn khoảng 1.450 đến 1.900 mét mỗi giây. Lúc đó nó chẻ đôi, rồi mỗi nhánh lại chẻ tiếp. Vì thế thứ còn lại là bột chứ không phải mảnh dài.\n\nSức bền của phần đầu cần thêm một nghiên cứu nữa, với sự tham gia của Hillar Aben ở Tallinn. Phép toán tương tự trong máy chụp cắt lớp y tế đã biến các dải màu thành bản đồ ứng suất. Bề mặt của đầu chịu nén từ 400 đến 700 megapascal. Vết nứt bắt đầu ở đó có xu hướng chạy dọc bề mặt thay vì đâm vào phần lõi nguy hiểm.\n\nNhưng cũng có giới hạn. Ép đủ mạnh thì phần đầu vẫn hỏng.\n\nKính cường lực, được cấp bằng sáng chế năm 1874, dùng cùng nguyên lý cho những tấm phẳng, và nhà máy ngày nay làm nguội chúng bằng luồng khí. Màn hình điện thoại đạt mục tiêu tương tự theo cách khác. Trong một bể hóa chất, những nguyên tử lớn hơn được đẩy vào bề mặt, và sự chen chúc ấy khiến bề mặt bị nén."
+    }
+  },
+  "didYouKnow": {
+    "en": "Prince Rupert did not invent the drops. Glassmakers knew them before him, and he only brought some to England.",
+    "vi": "Hoàng tử Rupert không phát minh ra những giọt này. Thợ thủy tinh đã biết từ trước, ông chỉ mang vài giọt sang Anh."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "molten",
+        "vi": "nóng chảy"
+      },
+      "meaning": {
+        "en": "So hot that a solid has turned into a liquid.",
+        "vi": "Nóng đến mức chất rắn đã hóa lỏng."
+      }
+    },
+    {
+      "term": {
+        "en": "stress",
+        "vi": "ứng suất"
+      },
+      "meaning": {
+        "en": "Push or pull inside a solid thing, even when it is lying still.",
+        "vi": "Lực nén hoặc kéo bên trong một vật rắn, ngay cả khi vật nằm yên."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How is a Prince Rupert's drop made?",
+        "vi": "Giọt thủy tinh Hoàng tử Rupert được làm thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Ice is carved with a knife",
+          "vi": "Lấy dao gọt nước đá"
+        },
+        {
+          "en": "Hot glass falls into cold water",
+          "vi": "Thủy tinh nóng rơi vào nước lạnh"
+        },
+        {
+          "en": "Sand is pressed into a small mold",
+          "vi": "Ép cát vào chiếc khuôn nhỏ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The cold water hardens the outside at once, while the inside stays hot for longer.",
+        "vi": "Nước lạnh làm bên ngoài cứng lại ngay, còn bên trong nóng lâu hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "What was Prince Rupert's part in the story?",
+        "vi": "Hoàng tử Rupert đã làm gì trong câu chuyện này?"
+      },
+      "choices": [
+        {
+          "en": "He melted the first one",
+          "vi": "Ông nấu ra giọt đầu tiên"
+        },
+        {
+          "en": "He broke them all in anger",
+          "vi": "Ông tức giận đập vỡ hết"
+        },
+        {
+          "en": "He took some to England",
+          "vi": "Ông mang vài giọt sang Anh"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They were a present for King Charles II, and then scientists began to study them.",
+        "vi": "Ông tặng chúng cho vua Charles II, rồi các nhà khoa học bắt đầu nghiên cứu."
+      }
+    }
+  ],
+  "related": [
+    "what-is-aerogel",
+    "what-is-oobleck",
+    "the-light-bulb-that-never-died"
+  ],
+  "sources": [
+    {
+      "title": "Purdue University: Research solves centuries-old riddle of Prince Rupert's drops",
+      "url": "https://www.purdue.edu/newsroom/releases/2017/Q2/research-solves-centuries-old-riddle-of-prince-ruperts-drops.html"
+    },
+    {
+      "title": "Purdue University: New study explains the strength of Prince Rupert's drops",
+      "url": "https://engineering.purdue.edu/CMPT/inthenews/new-atlas-pr-drops"
+    },
+    {
+      "title": "Wikipedia: Tempered glass",
+      "url": "https://en.wikipedia.org/wiki/Tempered_glass"
+    },
+    {
+      "title": "Wikipedia: Prince Rupert's drop",
+      "url": "https://en.wikipedia.org/wiki/Prince_Rupert%27s_drop"
+    }
+  ]
+}
