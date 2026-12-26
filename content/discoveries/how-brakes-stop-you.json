@@ -1,0 +1,208 @@
+{
+  "slug": "how-brakes-stop-you",
+  "category": "science",
+  "color": "ember",
+  "icon": "🛑",
+  "title": {
+    "en": "How Do Brakes Stop You?",
+    "vi": "Phanh dừng xe bằng cách nào?"
+  },
+  "hook": {
+    "en": "When you brake, your speed does not just vanish. It turns into heat!",
+    "vi": "Khi bạn phanh, tốc độ không tự biến mất. Nó biến thành hơi nóng!"
+  },
+  "search": {
+    "en": [
+      "bike",
+      "car",
+      "friction",
+      "wheel",
+      "ABS",
+      "train",
+      "stopping distance"
+    ],
+    "vi": [
+      "xe đạp",
+      "ô tô",
+      "thắng xe",
+      "ma sát",
+      "bánh xe",
+      "tàu hỏa",
+      "khoảng cách dừng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a wheel with a brake disc. A pedal pushes orange liquid through a tube to the red brake, and the disc glows warm",
+      "vi": "Hình vẽ bánh xe có đĩa phanh. Bàn đạp đẩy chất lỏng màu cam qua ống tới bộ phanh màu đỏ, và đĩa phanh nóng ửng lên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You brake hard on your bike. Where does the speed go?",
+      "vi": "Bạn đang đạp xe thì phanh gấp. Tốc độ đi đâu mất?"
+    },
+    "choices": [
+      {
+        "en": "It is stored in the bell",
+        "vi": "Nó được cất trong cái chuông"
+      },
+      {
+        "en": "It turns into heat",
+        "vi": "Nó biến thành hơi nóng"
+      },
+      {
+        "en": "It flies on ahead without you",
+        "vi": "Nó bay tiếp về phía trước, bỏ bạn lại"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Rubbing makes things warm. The brake rubs, and your motion becomes heat.",
+      "vi": "Cọ xát làm mọi thứ ấm lên. Phanh cọ xát, và chuyển động của bạn thành nhiệt."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Rub your hands together, fast and hard. They get warm!\n\nA brake works just like that. When you pull the lever on your bike, two blocks press against the wheel. They rub, and the wheel gets slower and slower. The speed turns into heat.\n\nIn a car, a foot presses a pedal. A liquid in thin tubes carries the push to all the wheels at once.\n\nAfter a long downhill ride, brakes can be very hot. Do not touch them!\n\nAnd remember: no car can stop at once. Always leave plenty of room.",
+      "explorer": "Why does a light tap with the foot stop a heavy car? The secret is a liquid. You can hardly squeeze a liquid together. If you push at one end of a full tube, the other end pushes just as well.\n\nAnd there is a trick. At the pedal the liquid is pushed by a small piston, but at the wheel it presses on a larger one. That makes the force bigger. In exchange, the large piston moves only a tiny bit. It presses two pads against a metal disc that turns with the wheel. They rub, and the disc gets hot.\n\nBut stopping takes time. First the driver has to notice the danger. At 50 kilometers an hour, the car rolls about 20 meters during that moment. Then comes the braking itself, another 14 meters or so on a dry road. That makes about 35 meters!\n\nSo never run into the street in front of a car, even if the driver has seen you.",
+      "adult": "Anyone who drives twice as fast needs not twice but about four times the distance for braking. The reason is that energy of motion grows with the square of the speed. On a dry road, a car at 50 kilometers an hour needs roughly 14 meters once the brakes grip, and at 100 about 56. Added to that is the distance covered before the driver reacts. In the rain or on snow, everything gets longer.\n\nAll this energy has to go somewhere. If a car weighing one and a half tonnes stops from 100 kilometers an hour, the brakes take up enough heat to bring about 1.7 liters of cold water to the boil. That is why the discs are made of iron and many are hollow, so that air can flow through and cool them.\n\nMalcolm Loughead patented brakes that work with liquid in 1917, and from 1921 a carmaker built them into its cars. Disc brakes were tried as early as 1902. But the copper used for them wore away quickly on the dusty roads of the time, and it took about sixty years until many cars had discs.\n\nOn long mountain roads, brakes can get so hot that they hardly work. The British highway code therefore advises a lower gear, so that the engine helps to slow the car.",
+      "deep_dive": "It sounds strange, but a wheel that stops turning is a bad brake. As long as it rolls, the rubber hardly slips on the road and holds on well. If it locks, it slides, and sliding rubber usually grips less. Above all, the driver can no longer steer: a sliding wheel goes straight on, no matter where it points.\n\nSkilled drivers used to pump the pedal quickly for this reason. The anti-lock system does it better. A sensor at each wheel measures how fast it is turning. If one suddenly slows down much more than the car can, it is about to lock. The system lets the pressure drop for a moment and builds it up again, many times a second. The driver feels a trembling in the pedal. Early versions flew in airplanes. In cars, electronic systems arrived in the 1970s.\n\nBecause so much depends on brakes, they are built so that one fault does not disable everything. In cars the liquid runs in two separate circuits. If one leaks, the other still works.\n\nThe railway found an especially clever solution. George Westinghouse patented an air brake in 1869. In his first version, compressed air pressed the brakes on. If a hose tore, there was no braking at all. So he reversed the idea: in the later version the air pressure in the pipe holds the brakes open. If the pipe breaks or the train comes apart, the pressure falls, and every car brakes by itself. Trains still work on this principle.\n\nIs it not a waste to turn all that motion into heat? It is. Electric cars and many trains therefore brake first with their motors, which then produce electricity. But that alone is not enough for a hard stop, so they still carry brakes that rub."
+    },
+    "vi": {
+      "kids": "Hãy xoa hai bàn tay vào nhau thật nhanh và mạnh. Bạn thấy gì không? Tay ấm lên!\n\nPhanh cũng làm y như thế. Khi bạn bóp tay phanh xe đạp, hai miếng phanh ép vào bánh xe. Chúng cọ xát, và bánh xe chậm dần, chậm dần. Tốc độ biến thành hơi nóng.\n\nTrong ô tô, bàn chân đạp lên bàn đạp. Một chất lỏng trong những ống mảnh truyền lực đẩy đến mọi bánh xe cùng lúc.\n\nSau khi xuống dốc dài, phanh có thể rất nóng. Đừng chạm vào nhé!\n\nVà hãy nhớ: không ô tô nào dừng lại ngay được. Luôn chừa thật nhiều khoảng cách.",
+      "explorer": "Vì sao chỉ một cú đạp nhẹ mà dừng được chiếc ô tô nặng? Bí mật nằm ở chất lỏng. Chất lỏng hầu như không thể bị ép nhỏ lại. Nếu bạn đẩy ở một đầu ống đầy chất lỏng, đầu kia cũng đẩy ra y như vậy.\n\nCòn có thêm một mẹo. Ở bàn đạp, chất lỏng được đẩy bởi pít-tông nhỏ, nhưng ở bánh xe nó ép lên pít-tông lớn hơn. Nhờ thế lực mạnh lên. Đổi lại, pít-tông lớn chỉ dịch đi một chút xíu. Nó ép hai má phanh vào một đĩa kim loại quay cùng bánh xe. Chúng cọ xát, và đĩa nóng lên.\n\nNhưng dừng xe thì cần thời gian. Đầu tiên người lái phải nhận ra nguy hiểm. Ở tốc độ 50 kilômét một giờ, trong khoảnh khắc đó xe lăn thêm khoảng 20 mét. Rồi mới đến lúc phanh, thêm chừng 14 mét nữa trên đường khô. Tổng cộng khoảng 35 mét!\n\nVì vậy đừng bao giờ chạy ra đường trước đầu xe, kể cả khi người lái đã nhìn thấy bạn.",
+      "adult": "Ai lái nhanh gấp đôi thì cần quãng đường phanh không phải gấp đôi mà gấp khoảng bốn lần. Lí do là năng lượng chuyển động tăng theo bình phương tốc độ. Trên đường khô, từ lúc phanh ăn, xe chạy 50 kilômét một giờ cần chừng 14 mét, còn xe chạy 100 cần khoảng 56 mét. Cộng thêm vào đó là quãng đường xe đi trước khi người lái kịp phản ứng. Khi trời mưa hay có tuyết, mọi thứ đều dài ra.\n\nToàn bộ năng lượng ấy phải đi đâu đó. Nếu chiếc xe nặng một tấn rưỡi dừng lại từ tốc độ 100 kilômét một giờ, phanh nhận vào lượng nhiệt đủ đun sôi khoảng 1,7 lít nước lạnh. Vì vậy đĩa phanh được làm bằng gang, và nhiều đĩa rỗng ở giữa để không khí luồn qua làm mát.\n\nMalcolm Loughead được cấp bằng sáng chế phanh dùng chất lỏng năm 1917, và từ năm 1921 đã có hãng lắp loại phanh này vào ô tô của mình. Phanh đĩa được thử từ rất sớm, năm 1902. Nhưng phần đồng dùng cho nó mòn rất nhanh trên những con đường đầy bụi thời ấy, và phải khoảng sáu mươi năm sau, phanh đĩa mới có mặt trên nhiều ô tô.\n\nTrên những con đường đèo dài, phanh có thể nóng đến mức hầu như không còn tác dụng. Vì thế bộ quy tắc giao thông của Anh khuyên về số thấp, để động cơ giúp ghìm xe lại.",
+      "deep_dive": "Nghe thì lạ, nhưng bánh xe ngừng quay lại là phanh kém. Chừng nào bánh còn lăn, cao su hầu như không trượt trên mặt đường và bám rất tốt. Nếu bánh bị bó cứng, nó trượt đi, mà cao su đang trượt thì thường bám kém hơn. Quan trọng nhất là người lái không còn điều khiển hướng được nữa: bánh xe đang trượt cứ lao thẳng, dù nó quay về hướng nào.\n\nVì vậy ngày trước, những người lái giỏi nhấp nhả bàn đạp thật nhanh. Hệ thống chống bó cứng làm việc đó tốt hơn. Cảm biến ở mỗi bánh đo xem bánh quay nhanh chừng nào. Nếu một bánh đột nhiên chậm lại nhiều hơn mức chiếc xe có thể, tức là nó sắp bị bó. Hệ thống giảm áp suất trong chốc lát rồi tăng trở lại, nhiều lần mỗi giây. Người lái cảm thấy bàn đạp rung lên. Những phiên bản đầu tiên bay cùng máy bay. Trên ô tô, hệ thống điện tử xuất hiện trong thập niên 1970.\n\nVì có quá nhiều điều phụ thuộc vào phanh, người ta chế tạo sao cho một chỗ hỏng không làm tê liệt tất cả. Trong ô tô, chất lỏng chạy trong hai mạch riêng. Nếu một mạch bị rò, mạch kia vẫn hoạt động.\n\nĐường sắt tìm ra một giải pháp đặc biệt khéo. George Westinghouse được cấp bằng sáng chế phanh khí năm 1869. Trong phiên bản đầu, khí nén ép phanh vào. Nếu ống bị rách thì không còn phanh nữa. Thế là ông đảo ngược ý tưởng: ở phiên bản sau, áp suất khí trong ống giữ cho phanh mở ra. Nếu ống vỡ hay đoàn tàu bị đứt rời, áp suất giảm, và mọi toa tự phanh lại. Tàu hỏa đến nay vẫn chạy theo nguyên lí này.\n\nBiến hết chuyển động ấy thành nhiệt chẳng phải là lãng phí sao? Đúng vậy. Vì thế ô tô điện và nhiều đoàn tàu phanh bằng động cơ trước, và khi đó động cơ sinh ra điện. Nhưng chỉ như vậy thì không đủ để dừng gấp, nên chúng vẫn mang theo loại phanh cọ xát."
+    }
+  },
+  "didYouKnow": {
+    "en": "At 50 kilometers an hour, a car can need about 35 meters to stop, even on a dry road!",
+    "vi": "Ở tốc độ 50 kilômét một giờ, ô tô có thể cần khoảng 35 mét mới dừng được, dù đường khô!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "brake",
+        "vi": "phanh"
+      },
+      "meaning": {
+        "en": "The part that makes a wheel slow down.",
+        "vi": "Bộ phận làm bánh xe chậm lại."
+      }
+    },
+    {
+      "term": {
+        "en": "to rub",
+        "vi": "cọ xát"
+      },
+      "meaning": {
+        "en": "To press on something and move back and forth.",
+        "vi": "Vừa ép vừa di chuyển qua lại trên vật gì đó."
+      }
+    },
+    {
+      "term": {
+        "en": "pedal",
+        "vi": "bàn đạp"
+      },
+      "meaning": {
+        "en": "A part that you press with your foot.",
+        "vi": "Bộ phận bạn dùng chân để đạp."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What carries the push from the pedal to a car's wheels?",
+        "vi": "Thứ gì truyền lực từ bàn đạp đến các bánh ô tô?"
+      },
+      "choices": [
+        {
+          "en": "The driver's voice",
+          "vi": "Giọng nói của người lái"
+        },
+        {
+          "en": "A row of little wooden sticks",
+          "vi": "Một hàng que gỗ nhỏ xếp nối nhau"
+        },
+        {
+          "en": "A liquid in thin tubes",
+          "vi": "Chất lỏng trong những ống mảnh"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A liquid can hardly be squeezed. So it passes the push on at once.",
+        "vi": "Chất lỏng hầu như không ép lại được. Vì vậy nó truyền lực đẩy đi ngay."
+      }
+    },
+    {
+      "question": {
+        "en": "Why should you leave room in front of a car?",
+        "vi": "Vì sao phải giữ khoảng cách trước đầu xe?"
+      },
+      "choices": [
+        {
+          "en": "It cannot stop at once",
+          "vi": "Xe không dừng ngay được"
+        },
+        {
+          "en": "It likes to be alone",
+          "vi": "Xe thích ở một mình"
+        },
+        {
+          "en": "It might splash you with paint",
+          "vi": "Xe có thể bắn sơn vào bạn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Even with good brakes a car rolls on for many meters.",
+        "vi": "Dù phanh tốt, ô tô vẫn lăn thêm nhiều mét."
+      }
+    }
+  ],
+  "related": [
+    "what-is-friction",
+    "how-seat-belts-lock",
+    "how-electric-cars-drive",
+    "how-reflexes-work"
+  ],
+  "sources": [
+    {
+      "title": "Insurance Institute for Highway Safety: Speed",
+      "url": "https://www.iihs.org/topics/speed"
+    },
+    {
+      "title": "UK Highway Code: Using the road",
+      "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+    },
+    {
+      "title": "Wikipedia: Disc brake",
+      "url": "https://en.wikipedia.org/wiki/Disc_brake"
+    },
+    {
+      "title": "Wikipedia: Hydraulic brake",
+      "url": "https://en.wikipedia.org/wiki/Hydraulic_brake"
+    },
+    {
+      "title": "Wikipedia: Braking distance",
+      "url": "https://en.wikipedia.org/wiki/Braking_distance"
+    },
+    {
+      "title": "Wikipedia: Anti-lock braking system",
+      "url": "https://en.wikipedia.org/wiki/Anti-lock_braking_system"
+    },
+    {
+      "title": "Wikipedia: Air brake (rail)",
+      "url": "https://en.wikipedia.org/wiki/Air_brake_(rail)"
+    },
+    {
+      "title": "Wikipedia: Brake fade",
+      "url": "https://en.wikipedia.org/wiki/Brake_fade"
+    }
+  ]
+}

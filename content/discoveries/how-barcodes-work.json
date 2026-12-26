@@ -1,0 +1,208 @@
+{
+  "slug": "how-barcodes-work",
+  "category": "science",
+  "color": "forest",
+  "icon": "🏷️",
+  "title": {
+    "en": "How Do Barcodes Work?",
+    "vi": "Mã vạch hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "The stripes on a juice carton do not say \"juice\". They only say a number!",
+    "vi": "Các vạch trên hộp nước ép không hề ghi \"nước ép\". Chúng chỉ ghi một con số!"
+  },
+  "search": {
+    "en": [
+      "supermarket",
+      "checkout",
+      "scanner",
+      "stripes",
+      "shopping",
+      "laser",
+      "beep"
+    ],
+    "vi": [
+      "siêu thị",
+      "máy quét",
+      "tính tiền",
+      "quầy thu ngân",
+      "mua sắm",
+      "tia laser",
+      "tiếng bíp"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a green box with an apple and a barcode. A hand scanner on the right sends a red line of light across the stripes",
+      "vi": "Hình vẽ chiếc hộp màu xanh lá có quả táo và mã vạch. Máy quét cầm tay bên phải chiếu một vệt sáng đỏ ngang qua các vạch"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What is hidden in the stripes on a carton of juice?",
+      "vi": "Điều gì giấu trong các vạch trên hộp nước ép?"
+    },
+    "choices": [
+      {
+        "en": "A small picture of the juice",
+        "vi": "Một bức hình nhỏ của nước ép"
+      },
+      {
+        "en": "Just a long number",
+        "vi": "Chỉ một con số dài"
+      },
+      {
+        "en": "The recipe",
+        "vi": "Công thức pha chế"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The computer in the store knows which product belongs to the number, and what it costs.",
+      "vi": "Máy tính của cửa hàng biết con số ấy thuộc về món nào và giá bao nhiêu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Beep! At the checkout, a light runs over black and white stripes. What does it read there?\n\nWhite throws back a lot of light. Black swallows most of it. So the scanner notices: bright, dark, bright, dark. It also notices which stripes are thick and which are thin.\n\nOut of this comes a number. Nothing more! The word \"juice\" is not in there.\n\nThe store's computer has a big list. It finds the number and knows: \"That is apple juice, and it costs this much.\" All of that takes just one beep!",
+      "explorer": "The idea came to an American on a beach. Joseph Woodland knew Morse code, which writes letters with dots and dashes. One day he pulled his fingers through the sand and saw lines, some thin and some wide. Could thin and wide lines carry a message too?\n\nIn 1952 he and his friend Bernard Silver received a patent. Their code was round, like a target. But the technology of the time was not ready: it needed a very strong lamp.\n\nLater the engineer George Laurer turned the circles into straight bars, because round codes smeared in printing. In 1974 a pack of chewing gum was the first item with this code to be scanned at a store checkout.\n\nThe stripes hold only a number. The numbers printed below them say the same thing, in case the scanner cannot read a crumpled code.",
+      "adult": "Supermarkets had a problem in the 1960s. Employees stuck a price on every single item, and at the checkout someone typed it in. The trade wanted a common sign that machines could read.\n\nThe first patent for such a code, by Joseph Woodland and Bernard Silver, dated from 1952. They sold it for 15,000 dollars. George Laurer at IBM designed the version with straight bars that became the American standard in 1973. On June 26, 1974, a pack of chewing gum for 67 cents crossed a scanner in Troy, Ohio.\n\nWhat you see is a number written in widths. A scanner sends light over the bars, and a sensor measures how much comes back. The product's name and price are not in the code. The store looks them up in its own database, so a price can be changed without printing a new package. Goods weighed in the store are an exception: their labels can contain the weight or the price.\n\nA common mistake concerns the first digits. In the international code with 13 digits, 893 stands for Vietnam and 490 to 499 for Japan. But that only shows where the company got its number. The product itself may have been made somewhere else.\n\nThe last digit is a guard. It is calculated from the others. If the scanner misreads one digit, the sum no longer works out, and there is no beep.",
+      "deep_dive": "The American product code is 95 units wide. Each of its 12 digits takes up seven units, which makes 84. The remaining eleven belong to the guard marks at the left, in the middle and at the right. These thin double lines tell the scanner where the code starts and how wide one unit is, so it does not matter whether the package is near or far.\n\nEach digit consists of two bars and two spaces. On the left half, the black units of a digit always add up to an odd number, on the right half to an even one. So the scanner knows at once if a package is upside down, and simply reads the number the other way around.\n\nThe check digit works with a small calculation. In the 13-digit code, the first digit counts once, the second three times, the third once again, and so on. The last digit is chosen so that the total can be divided by ten. Take 4 0 0 6 3 8 1 3 3 3 9 3: the sum is 89, so the check digit must be 1. If any single digit is wrong, the total no longer fits. If two neighbors are swapped, that is noticed in nine out of ten cases. It slips through only when the two differ by five, such as 1 and 6.\n\nWhy did it take more than twenty years from the patent to the checkout? The first device used a 500-watt lamp. Cheap lasers and small computers came later. And the whole trade had to agree, because a scanner is of little use if few packages carry a code, and a code is of little use without scanners.\n\nToday square codes can hold much more, such as a web address. But the old bars have a quiet strength: they carry one number, and everything else can be kept up to date somewhere else."
+    },
+    "vi": {
+      "kids": "Bíp! Ở quầy tính tiền, một tia sáng lướt qua những vạch đen trắng. Nó đọc được gì ở đó?\n\nMàu trắng hắt lại nhiều ánh sáng. Màu đen nuốt gần hết. Vì vậy máy quét nhận ra: sáng, tối, sáng, tối. Nó còn nhận ra vạch nào dày, vạch nào mỏng.\n\nTừ đó hiện ra một con số. Chỉ vậy thôi! Trong đó không hề có chữ \"nước ép\".\n\nMáy tính của cửa hàng có một danh sách lớn. Nó tìm thấy con số và biết ngay: \"Đây là nước ép táo, giá từng này.\" Tất cả chỉ trong một tiếng bíp!",
+      "explorer": "Một người Mỹ nảy ra ý tưởng này trên bãi biển. Joseph Woodland biết mã Morse, loại mã viết chữ bằng chấm và gạch. Một hôm ông kéo mấy ngón tay trên cát và nhìn thấy những đường kẻ, đường thì mảnh, đường thì rộng. Liệu đường mảnh và đường rộng có mang được lời nhắn không?\n\nNăm 1952, ông và người bạn Bernard Silver nhận bằng sáng chế. Mã của họ hình tròn, giống tấm bia tập bắn. Nhưng kĩ thuật thời ấy chưa sẵn sàng: nó cần một bóng đèn rất mạnh.\n\nVề sau, kĩ sư George Laurer đổi các vòng tròn thành vạch thẳng, vì mã tròn hay bị lem khi in. Năm 1974, một gói kẹo cao su là món hàng đầu tiên mang loại mã này được quét ở quầy tính tiền.\n\nCác vạch chỉ chứa một con số. Những chữ số in bên dưới cũng ghi đúng số ấy, phòng khi mã bị nhàu và máy không đọc được.",
+      "adult": "Vào thập niên 1960, các siêu thị Mỹ gặp một chuyện khó. Nhân viên phải dán giá lên từng món hàng, rồi ở quầy lại có người gõ giá vào máy. Ngành bán lẻ muốn có một kí hiệu chung mà máy đọc được.\n\nBằng sáng chế đầu tiên cho loại mã như vậy, của Joseph Woodland và Bernard Silver, có từ năm 1952. Họ bán nó với giá 15.000 đô la. George Laurer ở hãng IBM thiết kế phiên bản vạch thẳng, và nó trở thành tiêu chuẩn của Mỹ năm 1973. Ngày 26 tháng 6 năm 1974, một gói kẹo cao su giá 67 xu đi qua máy quét ở thành phố Troy, bang Ohio.\n\nThứ bạn nhìn thấy là một con số được viết bằng độ rộng. Máy quét chiếu sáng qua các vạch, và một cảm biến đo xem bao nhiêu ánh sáng quay về. Tên và giá của món hàng không nằm trong mã. Cửa hàng tra chúng trong cơ sở dữ liệu của mình, nên đổi giá mà không cần in lại bao bì. Hàng cân tại chỗ là ngoại lệ: nhãn của chúng có thể chứa khối lượng hoặc giá tiền.\n\nCó một hiểu lầm phổ biến về những chữ số đầu. Trong mã quốc tế 13 chữ số, 893 ứng với Việt Nam, còn 490 đến 499 ứng với Nhật Bản. Nhưng điều đó chỉ cho biết công ty đăng kí mã số ở đâu. Bản thân món hàng có thể được làm ra ở nơi khác.\n\nChữ số cuối cùng là người gác cổng. Nó được tính từ các chữ số còn lại. Nếu máy đọc sai một chữ số, phép tính không còn khớp nữa và sẽ không có tiếng bíp.",
+      "deep_dive": "Mã hàng hóa của Mỹ rộng 95 đơn vị. Mỗi chữ số trong 12 chữ số chiếm bảy đơn vị, tổng cộng là 84. Mười một đơn vị còn lại thuộc về các dấu canh ở bên trái, ở giữa và bên phải. Những cặp vạch mảnh ấy cho máy quét biết mã bắt đầu ở đâu và một đơn vị rộng chừng nào, nên món hàng ở gần hay xa đều không sao.\n\nMỗi chữ số gồm hai vạch đen và hai khoảng trắng. Ở nửa trái, số đơn vị đen của một chữ số luôn là số lẻ, ở nửa phải luôn là số chẵn. Nhờ vậy máy quét biết ngay khi món hàng bị lộn ngược, và chỉ việc đọc con số theo chiều kia.\n\nChữ số kiểm tra dựa vào một phép tính nhỏ. Trong mã 13 chữ số, chữ số thứ nhất tính một lần, chữ số thứ hai tính ba lần, chữ số thứ ba lại tính một lần, cứ thế tiếp tục. Chữ số cuối được chọn sao cho tổng chia hết cho mười. Lấy ví dụ 4 0 0 6 3 8 1 3 3 3 9 3: tổng là 89, vậy chữ số kiểm tra phải là 1. Nếu có bất kì một chữ số nào sai, tổng sẽ không còn khớp. Nếu hai chữ số cạnh nhau bị đổi chỗ, chín trên mười trường hợp sẽ bị phát hiện. Lỗi chỉ lọt qua khi hai chữ số hơn kém nhau năm, như 1 và 6.\n\nVì sao từ bằng sáng chế đến quầy tính tiền phải mất hơn hai mươi năm? Thiết bị đầu tiên dùng bóng đèn 500 oát. Tia laser rẻ và máy tính nhỏ gọn về sau mới có. Hơn nữa cả ngành phải đồng lòng, vì máy quét chẳng mấy ích lợi khi ít bao bì có mã, mà mã cũng chẳng ích gì khi không có máy quét.\n\nNgày nay, những mã hình vuông chứa được nhiều hơn hẳn, chẳng hạn một địa chỉ web. Nhưng các vạch cũ có một thế mạnh thầm lặng: chúng chỉ mang một con số, còn mọi thứ khác có thể được cập nhật ở nơi khác."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first item with today's kind of barcode to be scanned at a store checkout was a pack of chewing gum, in 1974!",
+    "vi": "Món hàng đầu tiên có loại mã vạch ngày nay được quét ở quầy tính tiền là một gói kẹo cao su, vào năm 1974!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "stripe",
+        "vi": "vạch"
+      },
+      "meaning": {
+        "en": "A long, narrow line.",
+        "vi": "Một đường dài và hẹp."
+      }
+    },
+    {
+      "term": {
+        "en": "scanner",
+        "vi": "máy quét"
+      },
+      "meaning": {
+        "en": "A device that reads signs with light.",
+        "vi": "Thiết bị đọc kí hiệu bằng ánh sáng."
+      }
+    },
+    {
+      "term": {
+        "en": "checkout",
+        "vi": "quầy tính tiền"
+      },
+      "meaning": {
+        "en": "The place in a store where you pay.",
+        "vi": "Nơi bạn trả tiền trong cửa hàng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does the scanner tell black stripes from white ones?",
+        "vi": "Làm sao máy quét phân biệt vạch đen với vạch trắng?"
+      },
+      "choices": [
+        {
+          "en": "White throws back more light",
+          "vi": "Màu trắng hắt lại nhiều ánh sáng hơn"
+        },
+        {
+          "en": "Black stripes smell different",
+          "vi": "Vạch đen có mùi khác"
+        },
+        {
+          "en": "White stripes make a quiet humming sound",
+          "vi": "Vạch trắng phát ra tiếng vo ve khe khẽ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Black swallows most of the light. So the scanner sees bright and dark.",
+        "vi": "Màu đen nuốt gần hết ánh sáng. Vì vậy máy quét thấy chỗ sáng, chỗ tối."
+      }
+    },
+    {
+      "question": {
+        "en": "How does the store know what the juice costs?",
+        "vi": "Làm sao cửa hàng biết nước ép giá bao nhiêu?"
+      },
+      "choices": [
+        {
+          "en": "The scanner weighs the juice carton",
+          "vi": "Máy quét cân hộp nước ép"
+        },
+        {
+          "en": "The price is written in the stripes",
+          "vi": "Giá tiền được viết trong các vạch"
+        },
+        {
+          "en": "Its computer looks in a list",
+          "vi": "Máy tính tra một danh sách"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The stripes give only the number. Name and price are in the computer's list.",
+        "vi": "Các vạch chỉ cho biết con số. Tên và giá nằm trong danh sách của máy tính."
+      }
+    }
+  ],
+  "related": [
+    "how-qr-codes-work",
+    "how-lasers-work",
+    "how-morse-code-works",
+    "how-search-engines-find"
+  ],
+  "sources": [
+    {
+      "title": "IBM: The UPC",
+      "url": "https://www.ibm.com/history/upc"
+    },
+    {
+      "title": "National Inventors Hall of Fame: N. Joseph Woodland",
+      "url": "https://www.invent.org/inductees/n-joseph-woodland"
+    },
+    {
+      "title": "Wikipedia: Barcode",
+      "url": "https://en.wikipedia.org/wiki/Barcode"
+    },
+    {
+      "title": "Wikipedia: Universal Product Code",
+      "url": "https://en.wikipedia.org/wiki/Universal_Product_Code"
+    },
+    {
+      "title": "Wikipedia: International Article Number",
+      "url": "https://en.wikipedia.org/wiki/International_Article_Number"
+    },
+    {
+      "title": "Wikipedia: Barcode reader",
+      "url": "https://en.wikipedia.org/wiki/Barcode_reader"
+    },
+    {
+      "title": "Wikipedia: Global Trade Item Number",
+      "url": "https://en.wikipedia.org/wiki/Global_Trade_Item_Number"
+    },
+    {
+      "title": "Wikipedia: List of GS1 country codes",
+      "url": "https://en.wikipedia.org/wiki/List_of_GS1_country_codes"
+    }
+  ]
+}

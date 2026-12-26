@@ -1,0 +1,208 @@
+{
+  "slug": "how-airbags-open-in-time",
+  "category": "science",
+  "color": "sky",
+  "icon": "🎈",
+  "title": {
+    "en": "How Do Airbags Open in Time?",
+    "vi": "Vì sao túi khí bung ra kịp lúc?"
+  },
+  "hook": {
+    "en": "An airbag can be full of gas before you have finished blinking!",
+    "vi": "Túi khí có thể căng đầy trước khi bạn kịp chớp mắt xong!"
+  },
+  "search": {
+    "en": [
+      "car crash",
+      "accident",
+      "car safety",
+      "sensor",
+      "steering wheel",
+      "crash test dummy",
+      "Mars landing"
+    ],
+    "vi": [
+      "tai nạn ô tô",
+      "va chạm",
+      "an toàn trên xe",
+      "cảm biến",
+      "vô lăng",
+      "hình nộm",
+      "Sao Hỏa"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a yellow crash test dummy with a seat belt in a car. A big white airbag has opened from the steering wheel in front of it",
+      "vi": "Hình vẽ hình nộm thử va chạm màu vàng thắt dây an toàn trong ô tô. Túi khí trắng to đã bung ra từ vô lăng trước mặt nó"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What fills an airbag so quickly?",
+      "vi": "Thứ gì làm túi khí căng lên nhanh như vậy?"
+    },
+    "choices": [
+      {
+        "en": "Gas made in a flash",
+        "vi": "Khí được tạo ra trong nháy mắt"
+      },
+      {
+        "en": "Air from the car's tires",
+        "vi": "Không khí lấy từ lốp xe"
+      },
+      {
+        "en": "Water from a hidden tank",
+        "vi": "Nước từ một bình giấu kín"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Something solid burns up in a flash and turns into a lot of gas.",
+      "vi": "Một chất rắn cháy vèo trong nháy mắt và biến thành rất nhiều khí."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Poof! In a bad crash, a big white bag jumps out of the steering wheel.\n\nThe bag was folded up small inside. A sensor feels the crash and gives a signal. Then a solid stuff burns in a flash and makes lots of gas. The bag is full before you could blink!\n\nIt catches the driver softly, like a pillow. Then the gas flows out through little holes.\n\nAn airbag is strong, so it is made for big people. Children sit safest in the back, in the right seat, with the belt on.",
+      "explorer": "Close your eyes and open them again. A blink takes at least a tenth of a second. An airbag is quicker!\n\nIt begins with sensors that notice how suddenly the car slows down. A small computer has to decide: is this a real crash, or only a bump in the road? In a crash from the front, it needs about 15 to 30 thousandths of a second for that. Then it lights a solid substance, which turns into gas. After 60 to 80 thousandths of a second the bag is full.\n\nNext, something surprising happens: the bag goes soft again. It has small holes, and when a person sinks into it, the gas flows out. A bag that stayed hard would throw them back.\n\nAn airbag does not replace the seat belt. The two work as a team. Because the bag comes out with great force, children should ride in the back, in a seat that fits them.",
+      "adult": "At 50 kilometers an hour, a car covers about one meter in the time an airbag needs to fill. That is roughly all the time there is before a person would hit the steering wheel.\n\nThe idea is older than the technology. In 1953, the American John Hetrick and the German Walter Linderer each received a patent for a cushion that would inflate in a crash. They were thinking of compressed air, but that turned out to be too slow. In the 1960s came a sensor that recognized a crash reliably, and a substance that turned into gas in an instant. From 1973, some American cars could be bought with airbags.\n\nAccording to the American insurance institute IIHS, front airbags had saved an estimated 70,000 lives in the United States by 2019. In frontal crashes, a seat belt alone halves the risk of dying. Belt and airbag together lower it by about 61 percent, an airbag alone by only 34.\n\nThe force of the bag has a dark side. Between 1990 and 2008, more than 290 people in the United States were killed by airbags in slow crashes, many of them children who were not properly secured. Since then, airbags have become gentler. One rule remains: never put a rear-facing child seat in front of an active airbag.",
+      "deep_dive": "The sensor is often a chip with a tiny weight inside. If the car brakes suddenly, the weight moves a little, and an electrical value changes. Several such sensors report from different places, and the computer compares their readings. It must not fire at a pothole and must not hesitate in a crash.\n\nIf it decides to fire, a current heats a thin wire. This lights a small charge, and that in turn lights the actual gas generator. For a long time it contained sodium azide, a salt that breaks down into nitrogen when heated. Since it is very poisonous, newer systems use other substances, such as guanidine nitrate. The bag bursts through its cover and unfolds. The white dust people see afterward is mostly cornstarch or talc, which keeps the folded fabric from sticking.\n\nWhy does a cushion help at all? The body has to lose its speed in any case. What matters is over what distance and on what area. The hard steering wheel would stop the chest within a few centimeters at one spot. The airbag spreads the force over a large area and gives way as the gas escapes, so that the braking takes longer.\n\nFrom the side there is almost no space between the person and the door. Side airbags therefore have to be in place within 10 to 20 thousandths of a second.\n\nSuch devices must work after many years without use, and that is hard to guarantee. From 2015, tens of millions of cars were recalled in the United States because the gas generators of one manufacturer could burst.\n\nThe principle has also traveled to another planet. On July 4, 1997, NASA's Pathfinder probe landed on Mars wrapped in huge airbags. It bounced across the ground until it came to rest, and then the bags were emptied and pulled in."
+    },
+    "vi": {
+      "kids": "Bụp! Khi có va chạm mạnh, một chiếc túi trắng to bật ra từ vô lăng.\n\nChiếc túi được gấp nhỏ xíu ở bên trong. Cảm biến nhận ra cú va chạm và gửi tín hiệu. Thế là một chất rắn cháy vèo và tạo ra thật nhiều khí. Túi căng đầy trước khi bạn kịp chớp mắt!\n\nNó đỡ lấy người lái thật êm, giống như chiếc gối. Rồi khí thoát ra qua những lỗ nhỏ.\n\nTúi khí bung ra rất mạnh nên được làm cho người lớn. Trẻ em ngồi ở hàng ghế sau là an toàn nhất, trên loại ghế phù hợp và có thắt dây.",
+      "explorer": "Hãy nhắm mắt rồi mở ra. Một cái chớp mắt kéo dài ít nhất một phần mười giây. Túi khí còn nhanh hơn thế!\n\nĐầu tiên, các cảm biến nhận ra xe chậm lại đột ngột đến mức nào. Một máy tính nhỏ phải quyết định: đây là va chạm thật, hay chỉ là chỗ xóc trên đường? Khi xe bị đâm từ phía trước, nó cần khoảng 15 đến 30 phần nghìn giây cho việc đó. Rồi nó đốt một chất rắn, chất này biến thành khí. Sau 60 đến 80 phần nghìn giây, túi đã căng đầy.\n\nTiếp theo là một điều bất ngờ: túi lại mềm ra. Trên túi có những lỗ nhỏ, và khi người ngả vào, khí thoát ra ngoài. Nếu túi cứ căng cứng, nó sẽ hất người ta bật trở lại.\n\nTúi khí không thay thế dây an toàn. Hai thứ làm việc như một đội. Vì túi bung ra rất mạnh, trẻ em nên ngồi phía sau, trên chiếc ghế vừa với mình.",
+      "adult": "Ở tốc độ 50 kilômét một giờ, ô tô đi được khoảng một mét trong thời gian túi khí căng đầy. Đó gần như là toàn bộ thời gian có được trước khi một người đập vào vô lăng.\n\nÝ tưởng này có trước công nghệ. Năm 1953, John Hetrick người Mỹ và Walter Linderer người Đức, mỗi người được cấp một bằng sáng chế cho chiếc đệm tự phồng lên khi va chạm. Họ nghĩ đến khí nén, nhưng hóa ra khí nén quá chậm. Đến thập niên 1960 mới có cảm biến nhận ra va chạm một cách đáng tin cậy, và có chất biến thành khí ngay tức khắc. Từ năm 1973, người ta mua được một số ô tô Mỹ có túi khí.\n\nTheo IIHS, viện nghiên cứu của ngành bảo hiểm Mỹ, tính đến năm 2019, túi khí phía trước đã cứu khoảng 70.000 người ở Mỹ. Trong các vụ đâm trực diện, riêng dây an toàn đã giảm một nửa nguy cơ tử vong. Dây an toàn cùng túi khí giảm khoảng 61 phần trăm, còn chỉ có túi khí thì giảm 34 phần trăm.\n\nSức mạnh của chiếc túi cũng có mặt tối. Từ năm 1990 đến 2008, hơn 290 người ở Mỹ thiệt mạng vì túi khí trong những vụ va chạm ở tốc độ thấp, nhiều người là trẻ em không được giữ đúng cách. Từ đó, túi khí đã được làm cho bung nhẹ hơn. Có một quy tắc vẫn giữ nguyên: không bao giờ đặt ghế trẻ em quay mặt về phía sau ở trước túi khí đang hoạt động.",
+      "deep_dive": "Cảm biến thường là một con chip, bên trong có một vật nặng tí hon. Khi xe đột ngột chậm lại, vật nặng xê dịch một chút, và một đại lượng điện thay đổi. Nhiều cảm biến như thế báo tin từ các vị trí khác nhau, rồi máy tính so sánh các số đo. Nó không được kích hoạt vì một ổ gà, và cũng không được chần chừ khi có va chạm.\n\nKhi quyết định kích hoạt, một dòng điện nung nóng sợi dây mảnh. Sợi dây đốt một lượng mồi nhỏ, rồi mồi lại đốt bộ sinh khí thật sự. Suốt một thời gian dài, trong đó có natri azua, một loại muối phân hủy thành khí nitơ khi bị nung nóng. Vì chất này rất độc, các hệ thống mới dùng chất khác, chẳng hạn guanidin nitrat. Chiếc túi phá tung nắp che và mở ra. Lớp bụi trắng người ta thấy sau đó phần lớn là bột ngô hoặc bột talc, giúp lớp vải gấp không dính vào nhau.\n\nVì sao một chiếc đệm lại có ích? Đằng nào cơ thể cũng phải mất hết tốc độ. Điều quan trọng là trên quãng đường bao xa và trên diện tích bao nhiêu. Vô lăng cứng sẽ chặn lồng ngực lại trong vài xentimét, ở đúng một chỗ. Túi khí trải lực ra một diện tích rộng và lún xuống khi khí thoát ra, nhờ vậy cơ thể chậm lại lâu hơn.\n\nỞ bên hông, giữa người và cửa xe hầu như không có khoảng trống. Vì thế túi khí bên phải vào vị trí trong vòng 10 đến 20 phần nghìn giây.\n\nNhững thiết bị như vậy phải hoạt động được sau nhiều năm nằm yên, và điều đó khó bảo đảm. Từ năm 2015, hàng chục triệu ô tô ở Mỹ bị triệu hồi vì bộ sinh khí của một nhà sản xuất có thể nổ vỡ.\n\nNguyên lí này còn đi đến một hành tinh khác. Ngày 4 tháng 7 năm 1997, tàu Pathfinder của NASA đáp xuống Sao Hỏa trong lớp túi khí khổng lồ bọc quanh. Nó nảy trên mặt đất cho đến khi nằm yên, rồi các túi được xả hết khí và kéo vào."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1997, a space probe landed on Mars wrapped in giant airbags and bounced!",
+    "vi": "Năm 1997, một tàu thăm dò đáp xuống Sao Hỏa trong lớp túi khí khổng lồ và nảy tưng tưng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "airbag",
+        "vi": "túi khí"
+      },
+      "meaning": {
+        "en": "A bag that fills with gas in a crash and catches people.",
+        "vi": "Chiếc túi căng đầy khí khi xe va chạm để đỡ lấy người."
+      }
+    },
+    {
+      "term": {
+        "en": "sensor",
+        "vi": "cảm biến"
+      },
+      "meaning": {
+        "en": "A part that notices something and reports it.",
+        "vi": "Bộ phận nhận ra điều gì đó và báo lại."
+      }
+    },
+    {
+      "term": {
+        "en": "crash",
+        "vi": "va chạm"
+      },
+      "meaning": {
+        "en": "When a car hits something hard.",
+        "vi": "Khi ô tô đâm mạnh vào vật gì đó."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does an airbag have little holes?",
+        "vi": "Vì sao túi khí có những lỗ nhỏ?"
+      },
+      "choices": [
+        {
+          "en": "So that you can look through it",
+          "vi": "Để bạn nhìn xuyên qua được"
+        },
+        {
+          "en": "So that birds can live inside",
+          "vi": "Để chim vào làm tổ bên trong"
+        },
+        {
+          "en": "So that the gas can flow out",
+          "vi": "Để khí thoát ra ngoài"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The gas leaves, and the bag becomes soft. That way it catches people gently.",
+        "vi": "Khí thoát ra và túi mềm lại. Nhờ vậy nó đỡ người thật êm."
+      }
+    },
+    {
+      "question": {
+        "en": "Where do children sit most safely in a car?",
+        "vi": "Trẻ em ngồi ở đâu trong ô tô thì an toàn nhất?"
+      },
+      "choices": [
+        {
+          "en": "In front, close to the airbag",
+          "vi": "Ở phía trước, sát túi khí"
+        },
+        {
+          "en": "In the back, in the right seat with a belt",
+          "vi": "Ở phía sau, trên ghế phù hợp, có thắt dây"
+        },
+        {
+          "en": "On the lap of a grown-up in the front",
+          "vi": "Ngồi trong lòng người lớn ở ghế trước"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Airbags come out with great force. In the back you are better protected.",
+        "vi": "Túi khí bung ra rất mạnh. Ngồi phía sau, bạn được bảo vệ tốt hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-seat-belts-lock",
+    "how-brakes-stop-you",
+    "what-is-inertia",
+    "how-reflexes-work"
+  ],
+  "sources": [
+    {
+      "title": "Insurance Institute for Highway Safety: Airbags",
+      "url": "https://www.iihs.org/topics/airbags"
+    },
+    {
+      "title": "Insurance Institute for Highway Safety: Child safety",
+      "url": "https://www.iihs.org/topics/child-safety"
+    },
+    {
+      "title": "NASA: Mars Pathfinder",
+      "url": "https://science.nasa.gov/mission/mars-pathfinder/"
+    },
+    {
+      "title": "BioNumbers, Harvard: Average duration of a single eye blink",
+      "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100706"
+    },
+    {
+      "title": "Wikipedia: Airbag",
+      "url": "https://en.wikipedia.org/wiki/Airbag"
+    },
+    {
+      "title": "Wikipedia: Sodium azide",
+      "url": "https://en.wikipedia.org/wiki/Sodium_azide"
+    },
+    {
+      "title": "Wikipedia: Accelerometer",
+      "url": "https://en.wikipedia.org/wiki/Accelerometer"
+    },
+    {
+      "title": "Wikipedia: Mars Pathfinder",
+      "url": "https://en.wikipedia.org/wiki/Mars_Pathfinder"
+    }
+  ]
+}
