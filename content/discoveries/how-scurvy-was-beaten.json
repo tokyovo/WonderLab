@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "In 1747 a ship's doctor tried six cures on sick sailors. Which one worked best?",
-      "vi": "Năm 1747, một bác sĩ trên tàu thử sáu cách chữa cho thủy thủ bị bệnh. Cách nào hiệu quả nhất?"
+      "en": "In 1747 a ship's doctor found that oranges and lemons help against scurvy. How long did the British navy take to hand out lemon juice to its ships?",
+      "vi": "Năm 1747, một bác sĩ trên tàu thấy cam và chanh vàng chữa được bệnh scorbut. Bao lâu sau hải quân Anh mới phát nước chanh cho các con tàu?"
     },
     "choices": [
       {
-        "en": "Sips of seawater",
-        "vi": "Uống nước biển"
+        "en": "About five weeks",
+        "vi": "Khoảng năm tuần"
       },
       {
-        "en": "Spoons of vinegar",
-        "vi": "Uống mấy thìa giấm"
+        "en": "About five years",
+        "vi": "Khoảng năm năm"
       },
       {
-        "en": "Oranges and lemons",
-        "vi": "Ăn cam và chanh vàng"
+        "en": "Almost 50 years",
+        "vi": "Gần 50 năm"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "The two sailors who ate fruit felt much better after only six days. Fruit has vitamin C.",
-      "vi": "Hai thủy thủ được ăn trái cây khỏe hẳn lên chỉ sau sáu ngày. Trái cây có vitamin C."
+      "en": "The lemon juice came only in 1795. For all those years, doctors held on to other ideas.",
+      "vi": "Mãi đến năm 1795 mới có nước chanh. Suốt thời gian ấy, các bác sĩ vẫn giữ những ý kiến khác."
     }
   },
   "body": {
