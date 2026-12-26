@@ -116,52 +116,52 @@
   "quiz": [
     {
       "question": {
-        "en": "Why can't a normal eraser remove ink?",
-        "vi": "Vì sao cục tẩy thường không xóa được mực?"
+        "en": "You rub out a pencil line. Where is the black dust now?",
+        "vi": "Bạn tẩy một nét bút chì. Bụi đen giờ ở đâu?"
       },
       "choices": [
         {
-          "en": "Ink is much harder than rubber",
-          "vi": "Mực cứng hơn cao su nhiều"
+          "en": "It has flown up into the air",
+          "vi": "Nó đã bay lên không trung"
         },
         {
-          "en": "Ink pushes the eraser away",
-          "vi": "Mực đẩy cục tẩy ra xa"
+          "en": "It is on the back of the paper",
+          "vi": "Nó nằm ở mặt sau tờ giấy"
         },
         {
-          "en": "Ink soaks into the paper",
-          "vi": "Mực ngấm vào trong giấy"
+          "en": "It sticks to the little crumbs",
+          "vi": "Nó dính vào những mẩu vụn"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "The wet ink carries its color between the fibers. Pencil dust only lies there loosely.",
-        "vi": "Mực ướt mang màu vào giữa các sợi giấy. Bụi bút chì thì chỉ nằm bám hờ."
+        "en": "The dust holds on to the eraser better than to paper. That is why the crumbs are gray.",
+        "vi": "Bụi bám vào cục tẩy tốt hơn vào giấy. Vì thế những mẩu vụn có màu xám."
       }
     },
     {
       "question": {
-        "en": "Why is it good that an eraser wears off?",
-        "vi": "Vì sao cục tẩy bị mòn đi lại là điều tốt?"
+        "en": "Writing from an erasable gel pen is gone. What can bring it back?",
+        "vi": "Chữ viết bằng bút gel xóa được đã biến mất. Điều gì có thể đưa nó trở lại?"
       },
       "choices": [
         {
-          "en": "The crumbs polish the paper",
-          "vi": "Vụn tẩy đánh bóng tờ giấy"
+          "en": "Shaking the paper hard",
+          "vi": "Lắc tờ giấy thật mạnh"
         },
         {
-          "en": "A clean layer comes out",
-          "vi": "Lớp sạch sẽ lộ ra"
+          "en": "The cold of a freezer",
+          "vi": "Cái lạnh của ngăn đá"
         },
         {
-          "en": "It smells nicer that way",
-          "vi": "Nhờ thế nó thơm hơn"
+          "en": "A drop of lemon juice",
+          "vi": "Một giọt nước cốt chanh"
         }
       ],
       "correct": 1,
       "why": {
-        "en": "The dirty outside rolls off with the graphite. Otherwise the eraser would soon smear.",
-        "vi": "Lớp ngoài bẩn cuộn đi cùng than chì. Nếu không, cục tẩy sẽ nhanh chóng làm lem giấy."
+        "en": "The ink was never gone. Heat had only made it invisible, and strong cold can make it show again.",
+        "vi": "Mực chưa hề mất đi. Hơi nóng chỉ làm nó vô hình, còn cái lạnh có thể khiến nó hiện lại."
       }
     }
   ],
