@@ -11,6 +11,8 @@
     "db:seed": "pnpm --filter @wonderlab/api db:seed",
     "db:seed:discoveries": "pnpm --filter @wonderlab/api db:seed:discoveries",
     "privacy:sync": "pnpm --filter @wonderlab/api privacy:sync",
+    "app-update": "pnpm --filter @wonderlab/api app-update",
+    "app-update:ask": "pnpm --filter @wonderlab/api app-update:ask",
     "typecheck": "pnpm -r typecheck",
     "content:sync": "node scripts/sync-content.mjs",
     "lint": "node scripts/sync-content.mjs --check && eslint packages/shared/src apps/api/src apps/api/scripts apps/web/src apps/mobile/src apps/mobile/scripts scripts",

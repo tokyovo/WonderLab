@@ -11,5 +11,5 @@
     "forceConsistentCasingInFileNames": true,
     "types": ["expo/types"]
   },
-  "include": ["src", "scripts", "vitest.config.mts"]
+  "include": ["src", "scripts", "app.config.ts", "vitest.config.mts"]
 }

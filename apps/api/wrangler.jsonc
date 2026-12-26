@@ -39,6 +39,10 @@
     {
       "binding": "PICTURES",
       "bucket_name": "wonderlab-discoveries"
+    },
+    {
+      "binding": "APP_UPDATES",
+      "bucket_name": "wonderlab-app-updates"
     }
   ]
 }

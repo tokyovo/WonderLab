@@ -293,6 +293,8 @@ const EN = {
   settingsFor: "Reading settings for {name}",
   privacyNote: "Names, badges and answers are saved on this phone. We never receive them.",
   version: "Version",
+  updateReady: "An update is ready. It starts the next time you open the app.",
+  updateRestart: "Restart now",
 } as const;
 
 export type UiKey = keyof typeof EN;
@@ -590,6 +592,8 @@ export const UI: Record<Locale, Record<UiKey, string>> = {
     settingsFor: "Cách đọc của {name}",
     privacyNote: "Tên, huy hiệu và câu trả lời được lưu trên máy này. Chúng tôi không bao giờ nhận được.",
     version: "Phiên bản",
+    updateReady: "Đã có bản cập nhật. Bản mới sẽ chạy khi bạn mở lại ứng dụng.",
+    updateRestart: "Khởi động lại ngay",
   },
 };
 

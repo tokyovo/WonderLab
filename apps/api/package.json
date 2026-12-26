@@ -9,6 +9,8 @@
     "db:seed": "tsx scripts/seed.ts && wrangler d1 execute wonderlab-db --local --file=.wrangler/seed.sql --yes",
     "db:seed:discoveries": "tsx scripts/seed-discoveries.ts && wrangler r2 bulk put wonderlab-discoveries --local --filename=.wrangler/discovery-pictures.json --content-type=image/jpeg && wrangler d1 execute wonderlab-db --local --file=.wrangler/discoveries.sql --yes",
     "privacy:sync": "tsx scripts/sync-privacy.ts",
+    "app-update": "tsx scripts/publish-app-update.ts",
+    "app-update:ask": "tsx scripts/ask-app-update.ts",
     "cf-typegen": "wrangler types",
     "typecheck": "wrangler types && tsc --noEmit && tsc --noEmit -p tsconfig.scripts.json",
     "lint": "eslint src scripts",

@@ -3,6 +3,7 @@
     "name": "WonderLab",
     "slug": "wonderlab",
     "version": "1.0.0",
+    "runtimeVersion": "e1f51c0a8c1fe514",
     "scheme": "wonderlab",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
@@ -29,6 +30,21 @@
         "android.permission.FOREGROUND_SERVICE_MICROPHONE"
       ]
     },
+    "updates": {
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0,
+      "enableBsdiffPatchSupport": false,
+      "codeSigningCertificate": "./certs/certificate.pem",
+      "codeSigningMetadata": {
+        "keyid": "main",
+        "alg": "rsa-v1_5-sha256"
+      },
+      "requestHeaders": {
+        "EAS-Client-ID": "",
+        "Expo-Fatal-Error": "",
+        "Expo-Recent-Failed-Update-IDs": ""
+      }
+    },
     "plugins": [
       "expo-router",
       [
@@ -48,7 +64,8 @@
           "recordAudioAndroid": false,
           "enableBackgroundPlayback": false
         }
-      ]
+      ],
+      "./plugins/backup-without-updates.js"
     ],
     "experiments": {
       "typedRoutes": false

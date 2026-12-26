@@ -47,6 +47,40 @@ the server has a new version. The files stay under 12 MB, and the ones opened
 longest ago go first. Android backs them up together with the badges, so keep
 that limit well under Android's 25 MB per app.
 
+## Updates without a new APK
+
+At each start the app opens at once with what is on the phone, and
+`expo-updates` asks our own server in the background whether there is newer
+JavaScript or pictures. A downloaded update runs from the next start on. The
+app never restarts by itself: Settings shows a button when an update waits.
+The app takes only updates signed with our key. Its certificate is
+`certs/certificate.pem`.
+
+```sh
+pnpm app-update COMMIT --dry-run    # builds and signs it, uploads nothing
+pnpm app-update COMMIT --remote     # puts it live
+pnpm app-update --back --remote     # phones go back to the update before
+pnpm app-update:ask https://wonderlab.tokyovo.workers.dev/api   # asks as a phone does
+```
+
+`runtimeVersion` in `app.json` is a hash of the native parts, made by
+`scripts/native-version.mjs`. A phone gets only updates with the same hash as
+its APK. `pnpm test` fails when a change to a native module, a permission or a
+config plugin makes the hash stale. Then run
+`pnpm --filter @wonderlab/mobile native-version --write`, and build a new APK
+before you publish: older APKs get no update of the new version.
+
+The private key is on the publishing machine only, in
+`~/.wonderlab-keys/private-key.pem`. Keep a copy somewhere safe. Without it, no
+APK that is out there can ever be updated this way again.
+
+`plugins/backup-without-updates.js` keeps downloaded updates out of Android's
+backup, where they would push out the badges.
+
+`requestHeaders` in `app.json` blanks what `expo-updates` would tell the server
+about a phone: a random number of its own, the last crash and the updates that
+failed. The privacy page says so, and a test compares the two.
+
 ## WonderLab Plus
 
 `src/plus.ts` owns the purchase state and `src/plus-store.ts` connects it

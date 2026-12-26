@@ -33,6 +33,14 @@ real Android phones. It does not run on x86_64 emulators. The
 The preview APK is signed with a debug key, so Google Play rejects it, and a
 phone with a Play Store build of the app must uninstall that build first.
 
+## Updates after the APK
+
+A phone with the app gets new JavaScript and pictures by itself. See
+"Updates without a new APK" in [the app's README](../apps/mobile/README.md).
+A new APK or AAB is needed only when the native parts change, and then
+`runtimeVersion` in `app.json` changes too. An APK keeps the server address it
+was built with.
+
 ## Build a release AAB for Google Play
 
 Run the workflow with **build_type** `release-aab`. It needs four repository

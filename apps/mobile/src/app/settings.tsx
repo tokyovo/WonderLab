@@ -1,4 +1,3 @@
-import Constants from "expo-constants";
 import { router } from "expo-router";
 import { useState } from "react";
 import { Linking, View } from "react-native";
@@ -15,6 +14,7 @@ import { ReminderCard } from "../reminder-card.tsx";
 import { SwitchRow } from "../switch-row.tsx";
 import { SPACE } from "../theme.ts";
 import { Avatar, Button, Card, Heading, Screen, Title, Txt } from "../ui.tsx";
+import { VersionLine } from "../version-line.tsx";
 
 const PLUS_STATUS: Record<PlusState["kind"], UiKey> = {
   owned: "plusStatusOwned",
@@ -83,9 +83,7 @@ function Settings() {
         label={t.privacyPolicy}
         onPress={() => void Linking.openURL(PRIVACY_POLICY_URL).catch(() => undefined)}
       />
-      <Txt size={14} tone="muted" style={{ textAlign: "center" }}>
-        {`${t.brand} · ${t.version} ${Constants.expoConfig?.version ?? ""}`}
-      </Txt>
+      <VersionLine />
     </Screen>
   );
 }

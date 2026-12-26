@@ -3,7 +3,7 @@
   "compilerOptions": {
     "noEmit": true,
     "types": ["node"],
-    "lib": ["ES2022"]
+    "lib": ["ES2024"]
   },
   "include": ["scripts", "worker-configuration.d.ts"]
 }

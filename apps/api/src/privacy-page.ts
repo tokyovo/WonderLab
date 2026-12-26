@@ -8,7 +8,8 @@
 // accounts, ads, analytics, or cookies; expo-speech / Web Speech API for
 // read-aloud; apps/mobile/modules/reminder for the reminder; Google Fonts on the
 // web app; request logs and traces off in wrangler.jsonc, which
-// scripts/request-logs.test.ts compares with this page.
+// scripts/request-logs.test.ts compares with this page; app updates, whose request
+// headers are set in apps/mobile/app.json and checked by scripts/app-update.test.ts.
 
 export const PRIVACY_HTML = `<!doctype html>
 <html lang="en">
@@ -88,7 +89,7 @@ export const PRIVACY_HTML = `<!doctype html>
 <header>
   <a class="brand" href="/">WonderLab</a>
   <h1>Privacy Policy <span lang="vi">· Chính sách quyền riêng tư</span></h1>
-  <p class="meta">Last updated: 25 December 2026 · <span lang="vi">Cập nhật lần cuối: 25 tháng 12 năm 2026</span></p>
+  <p class="meta">Last updated: 26 December 2026 · <span lang="vi">Cập nhật lần cuối: 26 tháng 12 năm 2026</span></p>
   <nav class="lang" aria-label="Language / Ngôn ngữ">
     <a href="#en" hreflang="en">English</a>
     <a href="#vi" hreflang="vi" lang="vi">Tiếng Việt</a>
@@ -97,7 +98,7 @@ export const PRIVACY_HTML = `<!doctype html>
 <main>
 <section class="policy" id="en" lang="en" aria-labelledby="en-title">
   <h2 id="en-title">English</h2>
-  <p class="meta">Last updated: 25 December 2026</p>
+  <p class="meta">Last updated: 26 December 2026</p>
   <div class="summary">
     <p><strong>In short:</strong> WonderLab has no accounts, no ads, and no analytics or tracking. We do not collect personal information. Names, settings and progress are kept on your device, and we never receive them.</p>
   </div>
@@ -125,7 +126,7 @@ export const PRIVACY_HTML = `<!doctype html>
     <li>On Android, whether WonderLab Plus is unlocked on this device.</li>
     <li>On Android, whether the review reminder is on, and the next days it may appear.</li>
   </ul>
-  <p>This information is never sent to us. The Android app also keeps files on your device so that they work without the internet: the list of Discoveries, the small photos you have seen in it, and the Discoveries you opened most recently, with their pictures. Uninstalling the Android app, clearing the app's storage, or clearing your browser's site data removes it from the device.</p>
+  <p>This information is never sent to us. The Android app also keeps files on your device so that they work without the internet: the list of Discoveries, the small photos you have seen in it, the Discoveries you opened most recently, with their pictures, and updates of the app. The part that fetches updates also makes a random number on your device, which the app never sends. Uninstalling the Android app, clearing the app's storage, or clearing your browser's site data removes it from the device.</p>
   <p>If backup is turned on in your phone's settings, Android may also save a copy of the app's data to your own Google account, so progress can return on a new phone. We cannot see that copy. You can turn backup off or delete it in your phone's Google settings.</p>
 
   <h3>Topic content and our server</h3>
@@ -135,9 +136,10 @@ export const PRIVACY_HTML = `<!doctype html>
     <li>You look through the list of Discoveries. When a card with a small photo comes on the screen and the photo is not saved on your device, the app asks for it, so these requests show our server which cards came on the screen.</li>
     <li>You open a Discovery that is not saved on your device, or that has changed. The app asks for that one Discovery and its picture, so the request shows our server which Discovery it is.</li>
     <li>You open a link to a topic that your version of the app does not contain.</li>
+    <li>You start the app while there is internet. It asks whether there is an update of the app, and downloads one if so. The request says which version you have, and nothing that tells one phone from another.</li>
     <li>You open this privacy policy.</li>
   </ul>
-  <p>The web version downloads topic content. Both use HTTPS and <code>wonderlab.tokyovo.workers.dev</code>, which runs on Cloudflare. To deliver each request, Cloudflare handles standard technical data, such as your IP address, browser or device type (user agent), and the address asked for. We keep no log of these requests: request logs and traces are turned off for our server. Cloudflare does show us usage figures for about the past month, such as how many requests failed, and when and how often each picture was read. Those figures do not say who asked. WonderLab does not use any of this data to identify you or build a profile of you. A request for a list of topics on the web includes the language and reading level, so the right text comes back. Requests never include names, bookmarks, answers, or progress. A request for a Discovery or a small photo does not say which player is reading or at which level.</p>
+  <p>The web version downloads topic content. Both use HTTPS and <code>wonderlab.tokyovo.workers.dev</code>, which runs on Cloudflare. To deliver each request, Cloudflare handles standard technical data, such as your IP address, browser or device type (user agent), and the address asked for. We keep no log of these requests: request logs and traces are turned off for our server. Cloudflare does show us usage figures for about the past month, such as how many requests failed, and when and how often each picture or update was read. Those figures do not say who asked. WonderLab does not use any of this data to identify you or build a profile of you. A request for a list of topics on the web includes the language and reading level, so the right text comes back. Requests never include names, bookmarks, answers, or progress. A request for a Discovery or a small photo does not say which player is reading or at which level.</p>
 
   <h3>Purchases</h3>
   <p>The Android app offers one optional purchase, WonderLab Plus. Google Play handles the payment under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. We never see your card or bank details. The app asks Google Play on your device whether Plus has been bought, and it does not send the answer to our server. As the seller, Tokyovo can see order records in Google Play Console, such as the order number, date, country, and amount. We use them only for refunds, support, and accounting.</p>
@@ -166,7 +168,7 @@ export const PRIVACY_HTML = `<!doctype html>
 
 <section class="policy" id="vi" lang="vi" aria-labelledby="vi-title">
   <h2 id="vi-title">Tiếng Việt</h2>
-  <p class="meta">Cập nhật lần cuối: 25 tháng 12 năm 2026</p>
+  <p class="meta">Cập nhật lần cuối: 26 tháng 12 năm 2026</p>
   <div class="summary">
     <p><strong>Tóm tắt:</strong> WonderLab không có tài khoản, không quảng cáo và không dùng công cụ phân tích hay theo dõi. Chúng tôi không thu thập thông tin cá nhân. Tên, cài đặt và tiến trình được lưu trên thiết bị của bạn, chúng tôi không bao giờ nhận được.</p>
   </div>
@@ -194,7 +196,7 @@ export const PRIVACY_HTML = `<!doctype html>
     <li>Trên Android, trạng thái mở khóa WonderLab Plus trên thiết bị này.</li>
     <li>Trên Android, lời nhắc ôn lại đang bật hay tắt và những ngày sắp tới có thể nhắc.</li>
   </ul>
-  <p>Những thông tin này không bao giờ được gửi cho chúng tôi. Ứng dụng Android còn lưu một số tệp trên thiết bị để dùng được khi không có mạng: danh sách bài Khám phá, các ảnh nhỏ bạn đã thấy trong danh sách, và những bài bạn mở gần đây nhất, kèm hình ảnh. Gỡ cài đặt ứng dụng Android, xóa dữ liệu của ứng dụng, hoặc xóa dữ liệu trang web trong trình duyệt sẽ xóa chúng khỏi thiết bị.</p>
+  <p>Những thông tin này không bao giờ được gửi cho chúng tôi. Ứng dụng Android còn lưu một số tệp trên thiết bị để dùng được khi không có mạng: danh sách bài Khám phá, các ảnh nhỏ bạn đã thấy trong danh sách, những bài bạn mở gần đây nhất, kèm hình ảnh, và các bản cập nhật của ứng dụng. Phần tải bản cập nhật còn tạo một số ngẫu nhiên trên thiết bị, và ứng dụng không bao giờ gửi số này đi. Gỡ cài đặt ứng dụng Android, xóa dữ liệu của ứng dụng, hoặc xóa dữ liệu trang web trong trình duyệt sẽ xóa chúng khỏi thiết bị.</p>
   <p>Nếu điện thoại của bạn đang bật tính năng sao lưu, Android cũng có thể lưu một bản dữ liệu của ứng dụng vào tài khoản Google của chính bạn, để tiến trình trở lại khi bạn đổi máy. Chúng tôi không xem được bản sao đó. Bạn có thể tắt sao lưu hoặc xóa bản sao trong phần cài đặt Google của điện thoại.</p>
 
   <h3>Nội dung bài đọc và máy chủ của chúng tôi</h3>
@@ -204,9 +206,10 @@ export const PRIVACY_HTML = `<!doctype html>
     <li>Bạn xem danh sách bài Khám phá. Khi một thẻ có ảnh nhỏ hiện ra trên màn hình mà ảnh đó chưa lưu trên thiết bị, ứng dụng hỏi lấy ảnh, nên qua các yêu cầu này máy chủ của chúng tôi biết những thẻ nào đã hiện ra.</li>
     <li>Bạn mở một bài Khám phá chưa lưu trên thiết bị hoặc đã được cập nhật. Ứng dụng hỏi lấy đúng bài đó và hình ảnh của bài, nên qua yêu cầu này máy chủ của chúng tôi biết đó là bài nào.</li>
     <li>Bạn mở liên kết đến một chủ đề chưa có trong phiên bản của bạn.</li>
+    <li>Bạn mở ứng dụng khi có mạng. Ứng dụng hỏi xem có bản cập nhật không và tải về nếu có. Yêu cầu này cho biết bạn đang dùng phiên bản nào và không có gì để phân biệt điện thoại này với điện thoại khác.</li>
     <li>Bạn mở trang chính sách này.</li>
   </ul>
-  <p>Bản web tải nội dung chủ đề về. Cả hai dùng HTTPS và địa chỉ <code>wonderlab.tokyovo.workers.dev</code>, chạy trên Cloudflare. Để trả lời mỗi yêu cầu, Cloudflare xử lý dữ liệu kỹ thuật thông thường, như địa chỉ IP, loại trình duyệt hoặc thiết bị (user agent) và địa chỉ được yêu cầu. Chúng tôi không lưu nhật ký các yêu cầu này: nhật ký và dấu vết yêu cầu đã được tắt trên máy chủ của chúng tôi. Cloudflare có cho chúng tôi xem số liệu sử dụng trong khoảng một tháng gần nhất, như có bao nhiêu yêu cầu bị lỗi, và mỗi hình ảnh được tải khi nào, bao nhiêu lần. Các số liệu đó không cho biết ai đã yêu cầu. WonderLab không dùng những dữ liệu này để nhận diện hay lập hồ sơ về bạn. Trên web, yêu cầu tải danh sách chủ đề có kèm ngôn ngữ và mức đọc để trả về đúng nội dung. Các yêu cầu không bao giờ kèm tên, bài đã đánh dấu, câu trả lời hay tiến trình. Yêu cầu tải một bài Khám phá hay một ảnh nhỏ không cho biết người chơi nào đang đọc hay đọc ở mức nào.</p>
+  <p>Bản web tải nội dung chủ đề về. Cả hai dùng HTTPS và địa chỉ <code>wonderlab.tokyovo.workers.dev</code>, chạy trên Cloudflare. Để trả lời mỗi yêu cầu, Cloudflare xử lý dữ liệu kỹ thuật thông thường, như địa chỉ IP, loại trình duyệt hoặc thiết bị (user agent) và địa chỉ được yêu cầu. Chúng tôi không lưu nhật ký các yêu cầu này: nhật ký và dấu vết yêu cầu đã được tắt trên máy chủ của chúng tôi. Cloudflare có cho chúng tôi xem số liệu sử dụng trong khoảng một tháng gần nhất, như có bao nhiêu yêu cầu bị lỗi, và mỗi hình ảnh hay bản cập nhật được tải khi nào, bao nhiêu lần. Các số liệu đó không cho biết ai đã yêu cầu. WonderLab không dùng những dữ liệu này để nhận diện hay lập hồ sơ về bạn. Trên web, yêu cầu tải danh sách chủ đề có kèm ngôn ngữ và mức đọc để trả về đúng nội dung. Các yêu cầu không bao giờ kèm tên, bài đã đánh dấu, câu trả lời hay tiến trình. Yêu cầu tải một bài Khám phá hay một ảnh nhỏ không cho biết người chơi nào đang đọc hay đọc ở mức nào.</p>
 
   <h3>Mua hàng</h3>
   <p>Ứng dụng Android có một lựa chọn mua không bắt buộc là WonderLab Plus. Google Play xử lý thanh toán theo <a href="https://policies.google.com/privacy?hl=vi" rel="noopener" hreflang="vi">Chính sách quyền riêng tư của Google</a>. Chúng tôi không bao giờ thấy thông tin thẻ hay tài khoản ngân hàng của bạn. Ứng dụng hỏi Google Play ngay trên thiết bị xem Plus đã được mua chưa và không gửi kết quả về máy chủ của chúng tôi. Với vai trò người bán, Tokyovo có thể xem hồ sơ đơn hàng trong Google Play Console, như mã đơn, ngày mua, quốc gia và số tiền. Chúng tôi chỉ dùng các thông tin này để hoàn tiền, hỗ trợ và làm kế toán.</p>

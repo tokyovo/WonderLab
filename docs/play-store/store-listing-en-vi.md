@@ -193,6 +193,9 @@ Why "No" is accurate:
   each card that comes on the screen, for a Discovery and its picture when one
   is opened, and for a topic link that this version does not contain. A
   request names the Discovery, never the player.
+- At each start the app also asks our Worker whether there is an update of
+  its JavaScript and pictures. The request holds the version of the app. The
+  installation number that `expo-updates` would add is blanked in `app.json`.
 - Read-aloud uses the on-device Android text-to-speech engine through
   expo-speech. The app does not record or upload audio. `app.json`
   blocks the overlay and shared-storage permissions that the Expo template
