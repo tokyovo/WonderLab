@@ -5,7 +5,7 @@
   "icon": "☁️",
   "title": {
     "en": "The acid clouds of Venus",
-    "vi": "Những đám mây axit trên Sao Kim"
+    "vi": "Những đám mây acid trên Sao Kim"
   },
   "hook": {
     "en": "The clouds of Venus hide the whole planet, and they are not made of water.",
@@ -40,12 +40,12 @@
   "guess": {
     "question": {
       "en": "Acid drops fall from the clouds of Venus. What happens to them?",
-      "vi": "Những giọt axit rơi khỏi mây Sao Kim. Chuyện gì xảy ra với chúng?"
+      "vi": "Những giọt acid rơi khỏi mây Sao Kim. Chuyện gì xảy ra với chúng?"
     },
     "choices": [
       {
         "en": "They fill up lakes of acid",
-        "vi": "Chúng đổ đầy những hồ axit"
+        "vi": "Chúng đổ đầy những hồ acid"
       },
       {
         "en": "They freeze into yellow snow",
@@ -59,7 +59,7 @@
     "correct": 2,
     "why": {
       "en": "Venus is about 460°C at the ground. The air gets so hot on the way down that the drops turn to gas long before they land.",
-      "vi": "Mặt đất Sao Kim nóng khoảng 460°C. Càng xuống thấp không khí càng nóng, nên giọt axit hóa thành khí từ rất lâu trước khi chạm đất."
+      "vi": "Mặt đất Sao Kim nóng khoảng 460°C. Càng xuống thấp không khí càng nóng, nên giọt acid hóa thành khí từ rất lâu trước khi chạm đất."
     }
   },
   "body": {
@@ -70,10 +70,10 @@
       "deep_dive": "The clouds of Venus lie between about 47 and 70 kilometers above the surface, with thinner haze over and under them. Most of the acid is made near the top. Ultraviolet light splits sulfur dioxide, and after further reactions with oxygen and scarce water vapor, sulfuric acid forms and condenses on tiny specks. The droplets merge, sink, and evaporate at the base of the clouds. Part of the vapor is carried up again and condenses once more, so the lower clouds largely live on recycled acid.\n\nTextbooks describe the droplets as concentrated acid, roughly 75 to 96 percent. That picture is now being questioned. In 2025, a team led by Rakesh Mogul went back to data from a NASA probe that fell through the clouds in 1978. Cloud particles had apparently been caught in its inlets, and they gave off gases as the probe got hotter. The team's reading is that the particles are about 60 percent water by mass, with around 20 percent acid and 20 percent iron sulfate. The water would be locked inside salts and not free to drink. Other groups still have to test this.\n\nWhere might iron come from? Perhaps from space. In 2026, researchers at Tohoku University modeled the dust of burned-up meteors drifting into the clouds. In their simulation it acts as seeds for droplets, raising cloud production by 20 to 30 percent. When the acid boils off below, the leftover grains clump into the haze that probes found under the clouds in the 1970s.\n\nThe same iron is one suspect for the unknown absorber, the material behind the dark ultraviolet streaks. It matters, because it takes in a good share of the Sun's energy that reaches Venus. Sulfur compounds and iron chloride have also been proposed. Some scientists have even wondered about microbes, but there is no convincing evidence of life there. Settling the question will probably take a new probe that samples the clouds directly."
     },
     "vi": {
-      "kids": "Mây ở Trái Đất làm từ nước. Mây trên Sao Kim thì khác hẳn. Trong mây có những giọt axit mạnh bé li ti!\n\nMây che kín cả hành tinh, suốt ngày lẫn đêm. Đứng dưới đất, bạn sẽ chẳng bao giờ thấy trời xanh hay một ngôi sao nào.\n\nĐôi khi, giọt axit rơi ra khỏi mây. Nhưng Sao Kim nóng lắm, nóng ghê gớm. Giọt axit gặp không khí nóng thì bay hơi, biến thành khí. Thế là mưa axit không bao giờ rơi tới mặt đất.",
-      "explorer": "Nhìn Sao Kim qua kính thiên văn, bạn sẽ không thấy ngọn núi hay đồng bằng nào. Chỉ có mây thôi. Mây bọc kín cả hành tinh thành một lớp dày hơn 20 kilômét, và đáy mây lơ lửng cách mặt đất khoảng 47 kilômét.\n\nTrong mây có những giọt axit sunfuric, một loại axit mạnh cũng được dùng trong ắc quy ô tô. Khi chìm xuống, các giọt này gặp không khí mỗi lúc một nóng hơn. Sát mặt đất, nhiệt độ lên tới khoảng 460°C. Từ rất lâu trước đó, axit đã hóa thành khí, nên mặt đất lúc nào cũng khô cong.\n\nLạ thay, có một tầng mây lại khá dễ chịu. Ở độ cao chừng 53 kilômét, trời ấm như một ngày hè ở Trái Đất. Năm 1985, hai quả bóng thám không của tàu Vega (Liên Xô) đã trôi ở đó gần hai ngày. Đó là những phương tiện đầu tiên bay trên một hành tinh khác. Vỏ bóng được phủ một lớp đặc biệt để chịu được axit.",
-      "adult": "Sao Kim, mà ta quen gọi là sao Hôm hay sao Mai, sáng rực trên bầu trời một phần là nhờ mây. Mây của nó hắt khoảng ba phần tư ánh nắng trở lại không gian. Nhưng thứ hắt sáng ấy không phải hơi nước ngưng tụ như ở Trái Đất, mà chủ yếu là một màn sương axit sunfuric.\n\nMọi chuyện bắt đầu từ lưu huỳnh đioxit, thứ khí mùi hắc mà núi lửa hay phun ra. Ở trên cao, ánh nắng phá vỡ các phân tử khí này. Các mảnh vỡ kết hợp với oxy và một ít hơi nước tạo thành axit, rồi axit tụ lại thành giọt nhỏ.\n\nGiọt nào đủ nặng thì chìm xuống. Dưới độ cao khoảng 47 kilômét, không khí quá nóng nên chúng lại hóa thành khí. Một phần khí ấy bay lên, nguội đi và trở lại thành mây. Như vậy, Sao Kim có một vòng tuần hoàn mưa diễn ra trọn vẹn trên trời. Không giọt nào rơi được xuống mặt đất, nơi nóng khoảng 460°C.\n\nLưng chừng tầng mây lại ôn hòa hơn ta tưởng. Ở độ cao chừng 53 kilômét, nhiệt độ chỉ từ 20 đến 37°C. Năm 1985, hai quả bóng thám không của Liên Xô đã trôi ở đó và gửi dữ liệu về suốt hơn 46 giờ.\n\nVẫn còn một câu đố cũ. Khi chụp bằng tia cực tím, trên đỉnh mây hiện ra những vệt tối. Có chất gì đó ở đấy đang hấp thụ ánh nắng, và sau khoảng một thế kỷ quan sát, chưa ai chứng minh được đó là chất gì.",
-      "deep_dive": "Mây của Sao Kim nằm ở độ cao từ khoảng 47 đến 70 kilômét, bên trên và bên dưới còn có những lớp mù mỏng hơn. Phần lớn axit sinh ra ở gần đỉnh mây. Tia cực tím phá vỡ lưu huỳnh đioxit, rồi qua các phản ứng tiếp theo với oxy và lượng hơi nước ít ỏi, axit sunfuric hình thành và ngưng tụ quanh những hạt bụi cực nhỏ. Các giọt nhập vào nhau, chìm xuống rồi bay hơi ở đáy mây. Một phần hơi axit được đưa trở lên và ngưng tụ lần nữa, nên tầng mây thấp chủ yếu sống nhờ axit tái sử dụng.\n\nSách vở thường viết rằng các giọt này là axit đậm đặc, khoảng 75 đến 96 phần trăm. Nay điều đó đang bị đặt dấu hỏi. Năm 2025, nhóm của Rakesh Mogul xem lại dữ liệu của một tàu thăm dò NASA đã rơi xuyên qua mây Sao Kim năm 1978. Có vẻ các hạt mây đã mắc vào cửa hút khí của tàu và nhả khí ra khi con tàu nóng dần lên. Theo cách hiểu của nhóm, nước chiếm khoảng 60 phần trăm khối lượng hạt mây, còn axit và sắt sunfat mỗi thứ khoảng 20 phần trăm. Nước này bị giữ chặt trong các muối chứ không ở dạng tự do. Các nhóm khác vẫn cần kiểm chứng kết quả đó.\n\nVậy sắt từ đâu ra? Có thể là từ vũ trụ. Năm 2026, các nhà nghiên cứu ở Đại học Tohoku, Nhật Bản lập mô hình bụi của những thiên thạch cháy rụi rơi dần vào mây. Trong mô phỏng, bụi làm hạt nhân để axit ngưng tụ, khiến lượng mây tạo ra tăng 20 đến 30 phần trăm. Khi axit bay hơi ở phía dưới, những hạt còn sót lại dính vào nhau thành lớp mù mà các tàu thăm dò đã phát hiện dưới mây từ thập niên 1970.\n\nChính sắt cũng là một \"nghi phạm\" cho chất hấp thụ bí ẩn, thứ tạo nên các vệt tối trong ảnh cực tím. Chất này quan trọng vì nó giữ lại một phần đáng kể năng lượng Mặt Trời đến với Sao Kim. Người ta còn nghĩ đến các hợp chất lưu huỳnh và sắt clorua. Một số nhà khoa học thậm chí đặt câu hỏi về vi sinh vật, nhưng chưa có bằng chứng thuyết phục nào về sự sống ở đó. Muốn có câu trả lời, có lẽ phải chờ một tàu thăm dò mới lấy mẫu mây trực tiếp."
+      "kids": "Mây ở Trái Đất làm từ nước. Mây trên Sao Kim thì khác hẳn. Trong mây có những giọt acid mạnh bé li ti!\n\nMây che kín cả hành tinh, suốt ngày lẫn đêm. Đứng dưới đất, bạn sẽ chẳng bao giờ thấy trời xanh hay một ngôi sao nào.\n\nĐôi khi, giọt acid rơi ra khỏi mây. Nhưng Sao Kim nóng lắm, nóng ghê gớm. Giọt acid gặp không khí nóng thì bay hơi, biến thành khí. Thế là mưa acid không bao giờ rơi tới mặt đất.",
+      "explorer": "Nhìn Sao Kim qua kính thiên văn, bạn sẽ không thấy ngọn núi hay đồng bằng nào. Chỉ có mây thôi. Mây bọc kín cả hành tinh thành một lớp dày hơn 20 kilômét, và đáy mây lơ lửng cách mặt đất khoảng 47 kilômét.\n\nTrong mây có những giọt sulfuric acid, một loại acid mạnh cũng được dùng trong ắc quy ô tô. Khi chìm xuống, các giọt này gặp không khí mỗi lúc một nóng hơn. Sát mặt đất, nhiệt độ lên tới khoảng 460°C. Từ rất lâu trước đó, acid đã hóa thành khí, nên mặt đất lúc nào cũng khô cong.\n\nLạ thay, có một tầng mây lại khá dễ chịu. Ở độ cao chừng 53 kilômét, trời ấm như một ngày hè ở Trái Đất. Năm 1985, hai quả bóng thám không của tàu Vega (Liên Xô) đã trôi ở đó gần hai ngày. Đó là những phương tiện đầu tiên bay trên một hành tinh khác. Vỏ bóng được phủ một lớp đặc biệt để chịu được acid.",
+      "adult": "Sao Kim, mà ta quen gọi là sao Hôm hay sao Mai, sáng rực trên bầu trời một phần là nhờ mây. Mây của nó hắt khoảng ba phần tư ánh nắng trở lại không gian. Nhưng thứ hắt sáng ấy không phải hơi nước ngưng tụ như ở Trái Đất, mà chủ yếu là một màn sương sulfuric acid.\n\nMọi chuyện bắt đầu từ lưu huỳnh đioxit, thứ khí mùi hắc mà núi lửa hay phun ra. Ở trên cao, ánh nắng phá vỡ các phân tử khí này. Các mảnh vỡ kết hợp với oxygen và một ít hơi nước tạo thành acid, rồi acid tụ lại thành giọt nhỏ.\n\nGiọt nào đủ nặng thì chìm xuống. Dưới độ cao khoảng 47 kilômét, không khí quá nóng nên chúng lại hóa thành khí. Một phần khí ấy bay lên, nguội đi và trở lại thành mây. Như vậy, Sao Kim có một vòng tuần hoàn mưa diễn ra trọn vẹn trên trời. Không giọt nào rơi được xuống mặt đất, nơi nóng khoảng 460°C.\n\nLưng chừng tầng mây lại ôn hòa hơn ta tưởng. Ở độ cao chừng 53 kilômét, nhiệt độ chỉ từ 20 đến 37°C. Năm 1985, hai quả bóng thám không của Liên Xô đã trôi ở đó và gửi dữ liệu về suốt hơn 46 giờ.\n\nVẫn còn một câu đố cũ. Khi chụp bằng tia cực tím, trên đỉnh mây hiện ra những vệt tối. Có chất gì đó ở đấy đang hấp thụ ánh nắng, và sau khoảng một thế kỷ quan sát, chưa ai chứng minh được đó là chất gì.",
+      "deep_dive": "Mây của Sao Kim nằm ở độ cao từ khoảng 47 đến 70 kilômét, bên trên và bên dưới còn có những lớp mù mỏng hơn. Phần lớn acid sinh ra ở gần đỉnh mây. Tia cực tím phá vỡ lưu huỳnh đioxit, rồi qua các phản ứng tiếp theo với oxygen và lượng hơi nước ít ỏi, sulfuric acid hình thành và ngưng tụ quanh những hạt bụi cực nhỏ. Các giọt nhập vào nhau, chìm xuống rồi bay hơi ở đáy mây. Một phần hơi acid được đưa trở lên và ngưng tụ lần nữa, nên tầng mây thấp chủ yếu sống nhờ acid tái sử dụng.\n\nSách vở thường viết rằng các giọt này là acid đậm đặc, khoảng 75 đến 96 phần trăm. Nay điều đó đang bị đặt dấu hỏi. Năm 2025, nhóm của Rakesh Mogul xem lại dữ liệu của một tàu thăm dò NASA đã rơi xuyên qua mây Sao Kim năm 1978. Có vẻ các hạt mây đã mắc vào cửa hút khí của tàu và nhả khí ra khi con tàu nóng dần lên. Theo cách hiểu của nhóm, nước chiếm khoảng 60 phần trăm khối lượng hạt mây, còn acid và sắt sulfate mỗi thứ khoảng 20 phần trăm. Nước này bị giữ chặt trong các muối chứ không ở dạng tự do. Các nhóm khác vẫn cần kiểm chứng kết quả đó.\n\nVậy sắt từ đâu ra? Có thể là từ vũ trụ. Năm 2026, các nhà nghiên cứu ở Đại học Tohoku, Nhật Bản lập mô hình bụi của những thiên thạch cháy rụi rơi dần vào mây. Trong mô phỏng, bụi làm hạt nhân để acid ngưng tụ, khiến lượng mây tạo ra tăng 20 đến 30 phần trăm. Khi acid bay hơi ở phía dưới, những hạt còn sót lại dính vào nhau thành lớp mù mà các tàu thăm dò đã phát hiện dưới mây từ thập niên 1970.\n\nChính sắt cũng là một \"nghi phạm\" cho chất hấp thụ bí ẩn, thứ tạo nên các vệt tối trong ảnh cực tím. Chất này quan trọng vì nó giữ lại một phần đáng kể năng lượng Mặt Trời đến với Sao Kim. Người ta còn nghĩ đến các hợp chất lưu huỳnh và sắt clorua. Một số nhà khoa học thậm chí đặt câu hỏi về vi sinh vật, nhưng chưa có bằng chứng thuyết phục nào về sự sống ở đó. Muốn có câu trả lời, có lẽ phải chờ một tàu thăm dò mới lấy mẫu mây trực tiếp."
     }
   },
   "didYouKnow": {
@@ -84,11 +84,11 @@
     {
       "term": {
         "en": "acid",
-        "vi": "axit"
+        "vi": "acid"
       },
       "meaning": {
         "en": "A sharp chemical. Strong acids can eat away metal and burn skin.",
-        "vi": "Một chất hóa học. Axit mạnh có thể ăn mòn kim loại và làm bỏng da."
+        "vi": "Một chất hóa học. Acid mạnh có thể ăn mòn kim loại và làm bỏng da."
       }
     },
     {
@@ -121,7 +121,7 @@
       "choices": [
         {
           "en": "Tiny drops of strong acid",
-          "vi": "Những giọt axit mạnh li ti"
+          "vi": "Những giọt acid mạnh li ti"
         },
         {
           "en": "Smoke from burning forests on the ground",
@@ -135,7 +135,7 @@
       "correct": 0,
       "why": {
         "en": "The droplets are sulfuric acid, made high in the air with the help of sunlight.",
-        "vi": "Đó là những giọt axit sunfuric, sinh ra trên cao nhờ có ánh nắng."
+        "vi": "Đó là những giọt sulfuric acid, sinh ra trên cao nhờ có ánh nắng."
       }
     },
     {

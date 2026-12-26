@@ -1,0 +1,205 @@
+{
+  "slug": "why-teenagers-sleep-late",
+  "category": "human_body",
+  "color": "night",
+  "icon": "😴",
+  "title": {
+    "en": "Why teenagers sleep late",
+    "vi": "Vì sao tuổi teen hay ngủ muộn, dậy muộn?"
+  },
+  "hook": {
+    "en": "Awake at midnight and half asleep at breakfast. Is that laziness?",
+    "vi": "Nửa đêm còn tỉnh, bữa sáng thì ngủ gật. Có phải là lười không?"
+  },
+  "search": {
+    "en": [
+      "bedtime",
+      "alarm clock",
+      "tired",
+      "puberty",
+      "school morning",
+      "lazy"
+    ],
+    "vi": [
+      "giờ đi ngủ",
+      "báo thức",
+      "buồn ngủ",
+      "dậy thì",
+      "buổi sáng",
+      "lười biếng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a teenager still fast asleep in bed under a green blanket. The sun is shining outside the window, and an alarm clock is ringing at seven",
+      "vi": "Hình vẽ một bạn tuổi thiếu niên vẫn ngủ say trên giường, đắp chăn màu xanh. Ngoài cửa sổ trời đã nắng, và đồng hồ báo thức đang reo lúc bảy giờ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Why do many teenagers get tired so late in the evening?",
+      "vi": "Vì sao nhiều bạn tuổi teen đến khuya mới buồn ngủ?"
+    },
+    "choices": [
+      {
+        "en": "They need no more sleep than their grandparents",
+        "vi": "Các bạn chỉ cần ngủ ít như ông bà"
+      },
+      {
+        "en": "Their inner clock runs later",
+        "vi": "Đồng hồ bên trong chạy muộn hơn"
+      },
+      {
+        "en": "Their eyes cannot close before midnight",
+        "vi": "Mắt các bạn không nhắm được trước nửa đêm"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "During puberty, the inner clock moves. The body gives its signal for sleep later than before.",
+      "vi": "Ở tuổi dậy thì, đồng hồ bên trong dịch đi. Cơ thể báo giờ ngủ muộn hơn trước."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It is seven in the morning. The alarm clock rings, but your big sister pulls the blanket over her head. Is she lazy?\n\nNo! Everybody has a clock inside the body. It tells us when to sleep. In teenagers, this clock runs later. So they do not get tired until late in the evening.\n\nBut school starts early, and they still need a lot of sleep: about eight to ten hours each night.\n\nLater, when they are grown up, the clock slowly moves back again. So be kind in the morning, and whisper!",
+      "explorer": "When it gets dark, your brain sends out a substance called melatonin. It is like a quiet message to the whole body: night is coming. In teenagers, this message goes out later than in children. Most of them are not really sleepy before eleven at night.\n\nThat would not be a problem if they could sleep in. Teenagers need about eight to ten hours. But someone who falls asleep at half past eleven and gets up at six only gets six and a half. Night after night, sleep is missing. On the weekend, many catch up and sleep until noon.\n\nOther things make it even later: homework, sports, friends and phones. Bright light in the evening tells the inner clock that it is still day.\n\nSo a teenager who yawns at breakfast is not lazy. The clock on the wall and the clock inside just do not agree.",
+      "adult": "How late is late? Researchers in the USA looked at the sleep diaries of more than 50,000 people and checked when they slept on weekends. From childhood on, the time moves later and later. It is latest at about 19 years. After that, it slowly turns around, and people get earlier again for the rest of their lives. So the change comes to an end by itself.\n\nIn Seattle, a city in the USA, people tried something simple. High schools no longer started at 7:50 but at 8:45. One might think that the students would just stay up longer. They did not. They slept about 34 minutes more on a typical day. Their grades were a bit better, too, although the study cannot prove that the extra sleep was the reason.\n\nNot every family can wait for the school to change. The British health service has advice that fits all ages: get up at the same time every day, relax for at least an hour before bed, and leave phones and television off right before sleeping. Daylight in the morning helps the inner clock as well.\n\nAnd if somebody sleeps badly for months, or is so tired that everyday life is hard? Then it is time to ask a doctor, and not to wait until it passes.",
+      "deep_dive": "Is it all the fault of the phone? The screen does play a part, but the shift is older than that. In 2009, a team including Megan Hagenauer and Mary Carskadon compared studies of humans and animals. They concluded that later sleep around puberty is probably common among mammals, and these animals have neither homework nor video games. The picture is not the same everywhere, though. In some rodents, sleep seems to move in the other direction.\n\nThere are two forces that decide when you get tired. One is the inner clock. The other is called sleep pressure: the longer you are awake, the stronger the wish to sleep. Some researchers think that this pressure builds up more slowly in teenagers, so they can hold out longer in the evening. That does not mean that they need less sleep.\n\nLight makes things more complicated. In one experiment, 39 young people sat in light of different brightness late in the evening, and their saliva was tested for melatonin. The light pushed the hormone down more strongly in those who were at the beginning or in the middle of puberty than in the older ones. So younger teenagers may be the ones who are most easily kept awake by a bright room.\n\nCould there be a good side to it? The Hadza in Tanzania live partly from hunting and gathering. Researchers measured the movements of a group at night for 20 days. In all that time, there were only 18 minutes in which everyone was asleep at once. The older ones tended to go to bed early, the younger ones late. There was nearly always somebody awake, or sleeping lightly, who could have noticed danger.\n\nIt is just an idea that night owls once protected the group, and nobody can test it in the past. But it is a friendlier way to look at the person who is still awake at midnight."
+    },
+    "vi": {
+      "kids": "Bảy giờ sáng. Đồng hồ báo thức reo, nhưng chị gái của bạn lại kéo chăn trùm kín đầu. Chị lười à?\n\nKhông phải đâu! Ai cũng có một chiếc đồng hồ bên trong cơ thể. Nó báo cho ta biết khi nào cần ngủ. Ở tuổi thiếu niên, đồng hồ này chạy muộn hơn. Vì thế đến khuya các anh chị mới buồn ngủ.\n\nNhưng trường học lại bắt đầu sớm, mà các anh chị vẫn cần ngủ nhiều: khoảng tám đến mười tiếng mỗi đêm.\n\nSau này, khi đã lớn hẳn, đồng hồ ấy từ từ quay về sớm hơn. Vậy nên buổi sáng, bạn hãy nhẹ nhàng và nói khẽ thôi nhé!",
+      "explorer": "Khi trời tối, não của bạn cho ra một chất gọi là melatonin. Nó giống như một lời nhắn khẽ gửi đến khắp cơ thể: đêm sắp đến rồi. Ở tuổi thiếu niên, lời nhắn này được gửi muộn hơn so với trẻ nhỏ. Phần lớn các bạn chưa thật sự buồn ngủ trước mười một giờ đêm.\n\nChuyện đó sẽ chẳng sao nếu các bạn được ngủ thêm buổi sáng. Tuổi này cần ngủ khoảng tám đến mười tiếng. Nhưng ai ngủ lúc mười một rưỡi và dậy lúc sáu giờ thì chỉ được sáu tiếng rưỡi. Đêm này qua đêm khác, giấc ngủ cứ bị thiếu. Cuối tuần, nhiều bạn ngủ bù đến tận trưa.\n\nCòn những thứ khác khiến giờ ngủ càng muộn hơn: bài tập, thể thao, bạn bè và điện thoại. Ánh sáng mạnh buổi tối báo cho đồng hồ bên trong rằng trời vẫn còn là ban ngày.\n\nVậy nên một bạn tuổi thiếu niên ngáp dài trong bữa sáng không phải là lười. Chỉ là đồng hồ trên tường và đồng hồ bên trong không khớp nhau.",
+      "adult": "Muộn là muộn đến mức nào? Các nhà nghiên cứu ở Mỹ đã xem nhật ký giấc ngủ của hơn 50.000 người để biết cuối tuần họ ngủ vào lúc nào. Từ thời thơ ấu trở đi, giờ ngủ cứ muộn dần. Muộn nhất là vào khoảng 19 tuổi. Sau đó, nó từ từ đảo chiều, và người ta lại ngủ sớm dần trong suốt phần đời còn lại. Vậy là sự thay đổi này tự nó sẽ kết thúc.\n\nỞ Seattle, một thành phố của Mỹ, người ta thử một cách đơn giản. Các trường trung học không vào học lúc 7 giờ 50 nữa mà lúc 8 giờ 45. Có thể bạn nghĩ học sinh sẽ chỉ thức khuya thêm. Không phải vậy. Vào một ngày bình thường, các bạn ngủ nhiều hơn khoảng 34 phút. Điểm số cũng cao hơn một chút, dù nghiên cứu không thể chứng minh nguyên nhân là do ngủ thêm.\n\nKhông phải gia đình nào cũng chờ được trường học thay đổi. Cơ quan y tế Anh có lời khuyên hợp với mọi lứa tuổi: thức dậy vào cùng một giờ mỗi ngày, thư giãn ít nhất một tiếng trước khi ngủ, và không dùng điện thoại hay xem ti vi ngay trước giờ ngủ. Ánh sáng ban ngày vào buổi sáng cũng giúp đồng hồ bên trong.\n\nCòn nếu có ai ngủ kém suốt nhiều tháng, hoặc mệt đến mức sinh hoạt hằng ngày trở nên khó khăn thì sao? Khi đó nên đi hỏi bác sĩ, đừng chờ nó tự qua.",
+      "deep_dive": "Có phải tất cả là lỗi của chiếc điện thoại? Màn hình đúng là có góp phần, nhưng sự thay đổi này có từ trước đó. Năm 2009, một nhóm trong đó có Megan Hagenauer và Mary Carskadon so sánh các nghiên cứu về người và động vật. Họ kết luận rằng việc ngủ muộn hơn quanh tuổi dậy thì có lẽ là chuyện phổ biến ở động vật có vú, mà các con vật ấy đâu có bài tập hay trò chơi điện tử. Tuy vậy, không phải loài nào cũng giống nhau. Ở một số loài gặm nhấm, giấc ngủ dường như dịch theo hướng ngược lại.\n\nCó hai lực quyết định khi nào bạn buồn ngủ. Một là đồng hồ bên trong. Lực kia gọi là áp lực ngủ: thức càng lâu, ta càng thèm ngủ. Một số nhà nghiên cứu cho rằng ở tuổi thiếu niên, áp lực này tăng chậm hơn, nên buổi tối các bạn cầm cự được lâu hơn. Điều đó không có nghĩa là các bạn cần ngủ ít hơn.\n\nÁnh sáng làm mọi chuyện rắc rối thêm. Trong một thí nghiệm, 39 bạn trẻ ngồi dưới ánh sáng mạnh yếu khác nhau lúc đêm khuya, rồi nước bọt được kiểm tra để đo melatonin. Ánh sáng làm chất này giảm mạnh hơn ở những bạn mới bắt đầu hoặc đang giữa tuổi dậy thì, so với các bạn lớn hơn. Vậy có thể chính các bạn nhỏ hơn mới dễ bị một căn phòng sáng làm cho tỉnh ngủ nhất.\n\nLiệu chuyện này có mặt tốt không? Người Hadza ở Tanzania sống một phần nhờ săn bắt và hái lượm. Các nhà nghiên cứu đo cử động ban đêm của một nhóm người trong 20 ngày. Trong suốt thời gian đó, chỉ có 18 phút là tất cả cùng ngủ. Người lớn tuổi thường đi ngủ sớm, người trẻ đi ngủ muộn. Gần như lúc nào cũng có ai đó còn thức hoặc ngủ không sâu, có thể nhận ra nguy hiểm.\n\nViệc những \"cú đêm\" từng bảo vệ cả nhóm mới chỉ là một ý tưởng, và không ai có thể kiểm tra chuyện quá khứ. Nhưng đó là một cách nhìn thân thiện hơn về người vẫn còn thức lúc nửa đêm."
+    }
+  },
+  "didYouKnow": {
+    "en": "In the USA, people sleep latest at about 19 years of age. After that, the inner clock slowly moves earlier again!",
+    "vi": "Ở Mỹ, người ta ngủ muộn nhất vào khoảng 19 tuổi. Sau đó, đồng hồ bên trong lại từ từ chạy sớm hơn!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "inner clock",
+        "vi": "đồng hồ bên trong"
+      },
+      "meaning": {
+        "en": "The part of you that knows when it is day or night.",
+        "vi": "Phần trong cơ thể biết khi nào là ngày hay đêm."
+      }
+    },
+    {
+      "term": {
+        "en": "teenager",
+        "vi": "tuổi thiếu niên"
+      },
+      "meaning": {
+        "en": "Someone between 13 and 19 years old.",
+        "vi": "Người từ 13 đến 19 tuổi."
+      }
+    },
+    {
+      "term": {
+        "en": "melatonin",
+        "vi": "melatonin"
+      },
+      "meaning": {
+        "en": "A substance that tells the body that night is coming.",
+        "vi": "Chất báo cho cơ thể rằng đêm sắp đến."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How much sleep do teenagers need each night?",
+        "vi": "Mỗi đêm, các bạn tuổi thiếu niên cần ngủ bao lâu?"
+      },
+      "choices": [
+        {
+          "en": "Two to four hours",
+          "vi": "Hai đến bốn tiếng"
+        },
+        {
+          "en": "Fourteen to sixteen hours",
+          "vi": "Mười bốn đến mười sáu tiếng"
+        },
+        {
+          "en": "Eight to ten hours",
+          "vi": "Tám đến mười tiếng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Many get less, because school starts early.",
+        "vi": "Nhiều bạn ngủ ít hơn vì trường vào học sớm."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to the inner clock when teenagers grow up?",
+        "vi": "Khi các bạn lớn hẳn, đồng hồ bên trong thay đổi thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It slowly moves earlier",
+          "vi": "Nó từ từ chạy sớm hơn"
+        },
+        {
+          "en": "It stops for good",
+          "vi": "Nó dừng hẳn"
+        },
+        {
+          "en": "It moves later every year",
+          "vi": "Mỗi năm nó một muộn hơn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It runs latest at about 19 years of age.",
+        "vi": "Nó chạy muộn nhất vào khoảng 19 tuổi."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-body-clock",
+    "why-we-sleep",
+    "how-hormones-send-messages"
+  ],
+  "sources": [
+    {
+      "title": "KidsHealth: Sleep and your teen",
+      "url": "https://kidshealth.org/en/parents/sleep-problems.html"
+    },
+    {
+      "title": "NHS: Insomnia",
+      "url": "https://www.nhs.uk/conditions/insomnia/"
+    },
+    {
+      "title": "Fischer 2017: Chronotypes in the US",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5479630/"
+    },
+    {
+      "title": "Dunster 2018: Sleepmore in Seattle",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6291308/"
+    },
+    {
+      "title": "Hagenauer 2009: Adolescent changes in the regulation of sleep",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2820578/"
+    },
+    {
+      "title": "Hagenauer 2013: Adolescent sleep patterns in humans and laboratory animals",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4780325/"
+    },
+    {
+      "title": "Crowley 2015: Light sensitivity in puberty",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4702443/"
+    },
+    {
+      "title": "Samson 2017: Night-time wakefulness in hunter-gatherers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5524507/"
+    }
+  ]
+}

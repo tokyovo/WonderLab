@@ -1,0 +1,206 @@
+{
+  "slug": "what-is-a-body-clock",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🕰️",
+  "title": {
+    "en": "What is a body clock?",
+    "vi": "Đồng hồ sinh học là gì?"
+  },
+  "hook": {
+    "en": "A clock in your head tells you when to be sleepy, and it never needs a battery.",
+    "vi": "Trong đầu bạn có chiếc đồng hồ báo giờ buồn ngủ, mà chẳng bao giờ cần pin."
+  },
+  "search": {
+    "en": [
+      "circadian",
+      "day and night",
+      "rhythm",
+      "waking up",
+      "sleepy",
+      "inner time"
+    ],
+    "vi": [
+      "nhịp sinh học",
+      "ngày và đêm",
+      "thức dậy",
+      "buồn ngủ",
+      "giờ giấc",
+      "ban đêm"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child inside a big ring with 24 marks. Above, it is day with sun, breakfast and a ball. Below, it is night with moon and stars. The child's shirt shows a small clock",
+      "vi": "Hình vẽ một em nhỏ trong vòng tròn lớn có 24 vạch. Phía trên là ban ngày với mặt trời, bữa sáng và quả bóng. Phía dưới là ban đêm có trăng sao. Trên áo em có chiếc đồng hồ nhỏ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 1729, a scientist put a plant in a dark place. Its leaves usually open by day. What did they do?",
+      "vi": "Năm 1729, một nhà khoa học đặt cái cây vào chỗ tối. Bình thường lá nó mở vào ban ngày. Lá đã làm gì?"
+    },
+    "choices": [
+      {
+        "en": "They stayed closed all the time",
+        "vi": "Lá khép suốt"
+      },
+      {
+        "en": "They turned white and fell off",
+        "vi": "Lá trắng bệch rồi rụng hết"
+      },
+      {
+        "en": "They still opened by day",
+        "vi": "Ban ngày lá vẫn mở"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The plant could not see the sun. It had its own clock inside, just as you do.",
+      "vi": "Cái cây không thấy mặt trời. Nó có đồng hồ riêng bên trong, giống như bạn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How does your body know that it is time to sleep? It has a clock inside!\n\nIt has no hands and does not tick. It is a tiny spot in your brain, made of many cells. In the evening, it makes you sleepy. In the morning, it helps you wake up.\n\nLight keeps the clock right. When your eyes see the bright day, the clock knows: it is daytime!\n\nAnimals have a clock like this, and so do plants. Some plants fold up their leaves at night, as if they were going to bed.",
+      "explorer": "In 1729, the scientist Jean-Jacques d'Ortous de Mairan wondered about a mimosa. This plant opens its leaves by day and closes them in the evening. Does it simply follow the sun? He put it in a place that was always dark. The leaves went on opening and closing at the right times. The plant had a clock of its own.\n\nPeople have one, too. The master clock sits deep in the brain, behind your eyes. It is made of thousands of nerve cells. From there, it keeps many smaller clocks in step, because nearly every part of your body has one: the liver, the muscles, the lungs.\n\nThese clocks prepare you for what is coming. Before you wake up, your body gets ready for the day. In the evening, the brain sends out melatonin, which makes you sleepy.\n\nA body clock does not run perfectly on time. That is why it has to be set every day. Light does the job, above all daylight.",
+      "adult": "In the summer of 1962, the French cave explorer Michel Siffre climbed down into a cave in the Alps, 130 meters below the ground. He took no watch. For about two months, he had no sunrise, no clock and nobody to tell him the time. He ate when he was hungry and slept when he was tired. His body kept a rhythm of its own. In a later stay of half a year in Texas, his days sometimes seemed to stretch to 48 hours.\n\nExperiments like this were brave, but not exact. In many of them, people used lamps, and lamplight pushes the clock around. In 1999, researchers published a new measurement, with the light very carefully controlled. The result was 24 hours and about 11 minutes on average. So most people have a clock that runs a little slow. Every morning, daylight pushes it back into place.\n\nMany people who are totally blind know what happens without this push. More than half of them have a clock that drifts, a bit later every day. For some weeks they sleep well at night, and then they are wide awake at midnight and tired at noon. They are not doing anything wrong. There are doctors who can help.\n\nFor everyone who can see light, the simplest help is free: go outside by day and keep the evening dim. Getting up at the same time every day helps, too.",
+      "deep_dive": "How can a cell know what time it is? The answer was found in fruit flies. There is a gene called \"period.\" At night, a protein made from it builds up in the cell. When there is a lot of it, it switches off its own gene. During the day, the protein breaks down, the gene starts again, and the round begins anew. One round takes about 24 hours. It is a bit like a tank that fills and drains. For finding out how this works, Jeffrey Hall, Michael Rosbash and Michael Young received the Nobel Prize in 2017.\n\nIn mammals, the master clock is a small spot made of thousands of nerve cells. A test with hamsters showed how important it is. Some of them were born with a clock that ran too fast. When researchers moved cells from this spot from one hamster to another, the new owner kept time like the one that the cells came from.\n\nIt works even without a brain, or without a cell. Some bacteria that live on light have a clock made of only three proteins. In 2005, researchers mixed these proteins in a test tube and added a bit of fuel. The mixture kept a daily rhythm by itself, whether it was a bit warmer or cooler.\n\nBut why have a clock at all, if one can simply look at the sun? Because it is better to be ready before something happens. In another experiment, bacteria with different clocks were grown together. Those whose clock matched the length of the artificial day pushed the others aside. A clock that fits the world is worth having.\n\nThe word for all this is \"circadian.\" It comes from Latin and means \"about a day.\" The \"about\" is the honest part."
+    },
+    "vi": {
+      "kids": "Làm sao cơ thể bạn biết đã đến giờ ngủ? Vì bên trong nó có một chiếc đồng hồ!\n\nĐồng hồ này không có kim và không kêu tích tắc. Nó là một điểm nhỏ xíu trong não, gồm rất nhiều tế bào cùng làm việc. Buổi tối, nó làm bạn buồn ngủ. Buổi sáng, nó giúp bạn thức dậy.\n\nÁnh sáng giữ cho đồng hồ chạy đúng. Khi mắt bạn thấy trời sáng, đồng hồ biết ngay: ban ngày rồi!\n\nCác con vật cũng có đồng hồ như thế, và cây cối cũng vậy. Có cây ban đêm khép lá lại, cứ như là đi ngủ.",
+      "explorer": "Năm 1729, nhà khoa học Jean-Jacques d'Ortous de Mairan tò mò về một cây trinh nữ. Cây này mở lá vào ban ngày và khép lá vào buổi tối. Có phải nó chỉ làm theo mặt trời không? Ông đặt cây vào một chỗ lúc nào cũng tối. Lá vẫn tiếp tục mở và khép đúng giờ. Cái cây có đồng hồ của riêng nó.\n\nCon người cũng có. Đồng hồ chính nằm sâu trong não, phía sau đôi mắt. Nó gồm hàng nghìn tế bào thần kinh. Từ đó, nó giữ nhịp cho nhiều đồng hồ nhỏ hơn, vì gần như bộ phận nào của cơ thể cũng có một chiếc: gan, cơ bắp, phổi.\n\nCác đồng hồ này giúp bạn chuẩn bị cho điều sắp tới. Trước khi bạn thức dậy, cơ thể đã sẵn sàng cho ngày mới. Buổi tối, não cho ra melatonin, chất làm bạn buồn ngủ.\n\nĐồng hồ sinh học không chạy đúng hoàn toàn. Vì vậy mỗi ngày nó phải được chỉnh lại. Ánh sáng làm việc đó, nhất là ánh sáng ban ngày.",
+      "adult": "Mùa hè năm 1962, nhà thám hiểm hang động người Pháp Michel Siffre leo xuống một cái hang ở dãy Alps, sâu 130 mét dưới mặt đất. Ông không mang theo đồng hồ. Trong khoảng hai tháng, ông không thấy mặt trời mọc, không có đồng hồ và không ai báo giờ cho ông. Đói thì ông ăn, mệt thì ông ngủ. Cơ thể ông vẫn giữ một nhịp riêng. Trong một lần khác ở Texas kéo dài nửa năm, có lúc một ngày của ông dường như dài đến 48 tiếng.\n\nNhững thí nghiệm như thế rất can đảm nhưng không chính xác. Trong nhiều thí nghiệm, người ta dùng đèn, mà ánh đèn làm đồng hồ sinh học xê dịch. Năm 1999, các nhà nghiên cứu công bố một phép đo mới, với ánh sáng được kiểm soát thật cẩn thận. Kết quả trung bình là 24 giờ và khoảng 11 phút. Vậy là đồng hồ của hầu hết mọi người chạy hơi chậm. Mỗi sáng, ánh sáng ban ngày lại đẩy nó về đúng chỗ.\n\nNhiều người mù hoàn toàn hiểu rõ chuyện gì xảy ra khi thiếu cú đẩy ấy. Hơn một nửa số họ có đồng hồ cứ trôi đi, mỗi ngày muộn thêm một chút. Có vài tuần họ ngủ ngon ban đêm, rồi sau đó lại tỉnh như sáo lúc nửa đêm và buồn ngủ giữa trưa. Họ không làm gì sai cả. Có những bác sĩ có thể giúp họ.\n\nVới những ai thấy được ánh sáng, cách giúp đơn giản nhất chẳng tốn tiền: ban ngày ra ngoài trời, buổi tối để đèn dịu. Thức dậy vào cùng một giờ mỗi ngày cũng có ích.",
+      "deep_dive": "Làm sao một tế bào biết được mấy giờ? Câu trả lời được tìm thấy ở ruồi giấm. Chúng có một gen tên là \"period\". Ban đêm, loại protein được làm ra từ gen này tích tụ dần trong tế bào. Khi có nhiều rồi, nó tắt chính gen của mình. Ban ngày, protein bị phân hủy, gen hoạt động trở lại, và một vòng mới bắt đầu. Mỗi vòng mất khoảng 24 giờ. Nó hơi giống một bể nước cứ đầy rồi lại cạn. Nhờ tìm ra cách hoạt động này, Jeffrey Hall, Michael Rosbash và Michael Young được trao giải Nobel năm 2017.\n\nỞ động vật có vú, đồng hồ chính là một điểm nhỏ gồm hàng nghìn tế bào thần kinh. Một thí nghiệm với chuột hamster cho thấy nó quan trọng thế nào. Có những con sinh ra đã có đồng hồ chạy quá nhanh. Khi các nhà nghiên cứu chuyển tế bào ở điểm này từ con này sang con khác, con nhận sẽ theo nhịp của con đã cho tế bào.\n\nĐồng hồ vẫn chạy được dù không có não, thậm chí không có tế bào. Một số vi khuẩn sống nhờ ánh sáng có đồng hồ chỉ gồm ba loại protein. Năm 2005, các nhà nghiên cứu trộn các protein ấy trong ống nghiệm và thêm một chút nhiên liệu. Hỗn hợp tự giữ nhịp ngày đêm, dù trời ấm hơn hay mát hơn một chút.\n\nNhưng cần gì đồng hồ, nếu chỉ việc nhìn mặt trời là biết? Vì chuẩn bị trước khi việc xảy ra thì vẫn tốt hơn. Trong một thí nghiệm khác, các vi khuẩn có đồng hồ khác nhau được nuôi chung. Nhóm có đồng hồ khớp với độ dài của ngày nhân tạo đã lấn át các nhóm còn lại. Có một chiếc đồng hồ hợp với thế giới quanh mình quả là đáng giá.\n\nTrong khoa học, những nhịp này được gọi là \"circadian\". Từ này lấy từ tiếng Latinh và có nghĩa là \"khoảng một ngày\". Chữ \"khoảng\" chính là phần thành thật nhất."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1962, Michel Siffre lived in a dark cave for about two months without a watch, to find out what his body clock would do!",
+    "vi": "Năm 1962, Michel Siffre sống khoảng hai tháng trong hang tối mà không có đồng hồ, để xem đồng hồ sinh học của mình chạy ra sao!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "body clock",
+        "vi": "đồng hồ sinh học"
+      },
+      "meaning": {
+        "en": "A part of you that knows if it is day or night.",
+        "vi": "Phần trong cơ thể biết lúc này là ngày hay đêm."
+      }
+    },
+    {
+      "term": {
+        "en": "brain",
+        "vi": "não"
+      },
+      "meaning": {
+        "en": "The part in your head that thinks and controls the body.",
+        "vi": "Phần trong đầu giúp suy nghĩ và điều khiển cơ thể."
+      }
+    },
+    {
+      "term": {
+        "en": "rhythm",
+        "vi": "nhịp"
+      },
+      "meaning": {
+        "en": "Something that repeats again and again.",
+        "vi": "Điều cứ lặp đi lặp lại đều đặn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where is the main body clock?",
+        "vi": "Đồng hồ sinh học chính nằm ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In your brain",
+          "vi": "Trong não"
+        },
+        {
+          "en": "In your stomach",
+          "vi": "Trong dạ dày"
+        },
+        {
+          "en": "In your big toe",
+          "vi": "Trong ngón chân cái"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It is a tiny spot made of many cells.",
+        "vi": "Đó là một điểm nhỏ xíu gồm rất nhiều tế bào."
+      }
+    },
+    {
+      "question": {
+        "en": "What keeps the body clock right?",
+        "vi": "Điều gì giữ cho đồng hồ sinh học chạy đúng?"
+      },
+      "choices": [
+        {
+          "en": "Sweets",
+          "vi": "Kẹo ngọt"
+        },
+        {
+          "en": "Light",
+          "vi": "Ánh sáng"
+        },
+        {
+          "en": "Loud music",
+          "vi": "Nhạc to"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Your eyes see that it is day, and the clock is set.",
+        "vi": "Mắt bạn thấy trời sáng, và đồng hồ được chỉnh lại."
+      }
+    }
+  ],
+  "related": [
+    "why-teenagers-sleep-late",
+    "what-is-jet-lag",
+    "why-we-sleep",
+    "how-hormones-send-messages"
+  ],
+  "sources": [
+    {
+      "title": "NIGMS: Circadian rhythms",
+      "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+    },
+    {
+      "title": "Nobel Prize 2017: Press release",
+      "url": "https://www.nobelprize.org/prizes/medicine/2017/press-release/"
+    },
+    {
+      "title": "Czeisler 1999: Period of the human circadian pacemaker",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10381883/"
+    },
+    {
+      "title": "Nakajima 2005: A clock of three proteins in a test tube",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15831759/"
+    },
+    {
+      "title": "Ouyang 1998: Resonating clocks in cyanobacteria",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC21132/"
+    },
+    {
+      "title": "Ralph 1990: Transplanted clock cells in hamsters",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2305266/"
+    },
+    {
+      "title": "Wikipedia: Michel Siffre",
+      "url": "https://en.wikipedia.org/wiki/Michel_Siffre"
+    },
+    {
+      "title": "Wikipedia: Non-24-hour sleep-wake disorder",
+      "url": "https://en.wikipedia.org/wiki/Non-24-hour_sleep-wake_disorder"
+    }
+  ]
+}
