@@ -1,0 +1,188 @@
+{
+  "slug": "how-smoke-alarms-smell-smoke",
+  "category": "science",
+  "color": "ember",
+  "icon": "🚨",
+  "title": {
+    "en": "How Do Smoke Alarms Notice Smoke?",
+    "vi": "Chuông báo khói nhận ra khói thế nào?"
+  },
+  "hook": {
+    "en": "A smoke alarm has no nose. Many of them notice smoke with a beam of light!",
+    "vi": "Chuông báo khói không có mũi. Nhiều chiếc nhận ra khói nhờ một tia sáng!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a smoke alarm cut open. Smoke floats in from below, and gray specks send yellow light from the beam down to a blue sensor",
+      "vi": "Hình vẽ chuông báo khói được cắt mở. Khói bay vào từ bên dưới, các hạt xám hắt ánh sáng vàng từ tia sáng xuống cảm biến màu xanh"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How do many smoke alarms notice smoke?",
+      "vi": "Nhiều chuông báo khói nhận ra khói bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "They have a tiny nose that can sniff",
+        "vi": "Chúng có chiếc mũi tí hon để ngửi"
+      },
+      {
+        "en": "Smoke makes light bounce onto a sensor",
+        "vi": "Khói làm ánh sáng bật vào cảm biến"
+      },
+      {
+        "en": "They feel the ceiling shaking",
+        "vi": "Chúng cảm thấy trần nhà rung"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Without smoke, the light passes the sensor by. Smoke throws some light to the side.",
+      "vi": "Không có khói, ánh sáng đi qua cảm biến. Khói hắt một phần ánh sáng sang bên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "BEEP! BEEP! BEEP! Who is making that noise? The smoke alarm on the ceiling!\n\nThere is a dark little room inside it. A beam of light shines through. Next to it sits a sensor, a kind of eye. It normally sees nothing, because the light goes straight past.\n\nBut when smoke floats in, the light bounces off it in all directions. Some of it hits the eye. Beep!\n\nThe alarm also watches over you while you sleep.\n\nIf it beeps, get out of the house right away. Leave your toys, and stay outside!",
+      "explorer": "Have you ever seen dust dancing in a sunbeam? You see the beam only because the dust throws light into your eyes. Many smoke alarms work in just this way. A small lamp shines past a light sensor. If smoke gets in, its tiny particles scatter the light, some of it hits the sensor, and the alarm goes off.\n\nThere is a second kind too. It contains a tiny amount of a radioactive substance, which makes the air carry a little electric current. Smoke disturbs the current, and that sets off the alarm. This is safe as long as nobody opens the device.\n\nWhy do we need a machine? Because our nose sleeps too. In a small study, smells hardly ever woke people, but a tone did.\n\nWhen the alarm goes off, there may be less than two minutes to get out. So practice two ways out with your family. Stay low if there is smoke, and never go back in.",
+      "adult": "In the late 1930s, the Swiss physicist Walter Jaeger wanted to build a device that would warn of poison gas. It did not work. Frustrated, he lit a cigarette, and suddenly the needle moved. His instrument had not noticed the gas, but it did notice the smoke. The experiment helped open the way to the smoke alarm.\n\nFor a long time such devices were large, expensive, and meant for factories. A cheap one for homes, running on a battery, was developed in the United States in 1965 by Duane Pearsall and Stanley Peterson. Mass production followed ten years later.\n\nHow much does it help? According to American figures for 2009 to 2013, about half as many people died per hundred home fires when there was a working alarm. The word \"working\" matters: an alarm without a battery is as good as none.\n\nThe American fire administration advises testing alarms once a month and replacing them after ten years. They belong inside and outside every bedroom and on every floor. If one goes off while you are cooking, open a window, but do not take out the battery.\n\nYou cannot rely on your nose. At Brown University in 2004, researchers let six young sleepers smell peppermint and a biting substance that occurs in fires. In deep sleep, nobody woke up from either one. A tone woke them almost every time.",
+      "deep_dive": "The two common kinds of smoke alarm look for different things. The optical type sends light through a dark chamber. The sensor is placed so that no direct light reaches it. Smoke particles scatter the light, and the larger they are, the better this works. Large particles come mostly from smoldering fires, for example when a sofa glows for hours without a flame.\n\nThe ionization type contains americium-241, usually about 0.3 millionths of a gram. This element is made in nuclear reactors. Its alpha particles knock electrons off air molecules, so that a weak current flows between two plates. Smoke particles catch the charged molecules, and the current drops. This type reacts somewhat faster to open flames, which produce very fine smoke.\n\nIs the radiation a danger? Alpha particles do not get through the casing, and according to the American nuclear regulator, two such devices give people in the home less in a whole year than they receive from nature in about twelve hours. The substance must not get into the body, however, so nobody should ever open an alarm. With a half-life of about 433 years, it lasts far longer than the rest of the device, which is replaced after ten years because of dust and aging electronics.\n\nSince nobody knows in advance how a fire will start, the American fire administration recommends having both types, or a device that combines them. In extensive tests, the research institute NIST found that both kinds usually gave people enough time to escape.\n\nFalse alarms are the great weak point. Steam and cooking fumes also scatter light or disturb the current. Many people then take out the battery and forget it. Newer devices with a small computer compare several signals to tell toast from a fire.\n\nThe loudest alarm does not reach everyone. For people who hear poorly, there are models with flashing lights or a pad that shakes the pillow. Research suggests that a lower tone than the usual shrill beep wakes some groups of people better."
+    },
+    "vi": {
+      "kids": "BÍP! BÍP! BÍP! Ai làm ồn thế nhỉ? Chuông báo khói trên trần nhà đấy!\n\nBên trong nó có một căn phòng tí hon tối om. Một tia sáng chiếu xuyên qua đó. Bên cạnh có một cảm biến, giống như con mắt. Bình thường nó chẳng thấy gì, vì ánh sáng đi thẳng qua.\n\nNhưng khi khói bay vào, ánh sáng gặp khói và bật ra mọi phía. Một ít rơi trúng con mắt. Bíp!\n\nChuông còn canh chừng cho bạn cả khi bạn ngủ.\n\nNếu chuông kêu, hãy ra khỏi nhà ngay. Bỏ lại đồ chơi, và ở yên bên ngoài nhé!",
+      "explorer": "Bạn đã bao giờ thấy bụi nhảy múa trong tia nắng chưa? Bạn thấy được tia nắng chỉ vì bụi hắt ánh sáng vào mắt bạn. Nhiều chuông báo khói hoạt động đúng như vậy. Một chiếc đèn nhỏ chiếu ngang qua cảm biến ánh sáng. Nếu khói lọt vào, các hạt khói tí hon làm ánh sáng tán xạ, một phần rơi vào cảm biến, và chuông reo.\n\nCòn có loại thứ hai nữa. Trong đó có một lượng rất nhỏ chất phóng xạ, làm cho không khí dẫn được một dòng điện yếu. Khói làm rối dòng điện ấy, và chuông kêu. Loại này an toàn, miễn là không ai mở nó ra.\n\nVì sao ta cần máy làm việc này? Vì mũi của ta cũng ngủ. Trong một nghiên cứu nhỏ, mùi hầu như không đánh thức được người đang ngủ, còn tiếng kêu thì có.\n\nKhi chuông reo, có thể chỉ còn chưa đến hai phút để thoát ra. Vì vậy hãy cùng gia đình tập trước hai lối thoát. Nếu có khói thì cúi thấp người, và đừng bao giờ quay lại vào nhà.",
+      "adult": "Cuối thập niên 1930, nhà vật lí Thụy Sĩ Walter Jaeger muốn chế tạo một thiết bị cảnh báo khí độc. Nó không hoạt động. Bực mình, ông châm một điếu thuốc, và đột nhiên kim đồng hồ nhúc nhích. Thiết bị của ông không nhận ra khí độc, nhưng lại nhận ra khói. Thí nghiệm ấy góp phần mở đường cho chuông báo khói.\n\nTrong một thời gian dài, những thiết bị như vậy to, đắt và chỉ dành cho nhà máy. Năm 1965, Duane Pearsall và Stanley Peterson ở Mỹ phát triển loại rẻ tiền chạy pin dùng cho gia đình. Mười năm sau, nó được sản xuất hàng loạt.\n\nNó giúp ích đến đâu? Theo số liệu của Mỹ từ năm 2009 đến 2013, tính trên một trăm vụ cháy nhà, số người chết ít hơn khoảng một nửa khi có chuông còn hoạt động. Mấy chữ \"còn hoạt động\" rất quan trọng: chuông không có pin thì cũng như không.\n\nCơ quan Phòng cháy Mỹ khuyên thử chuông mỗi tháng một lần và thay mới sau mười năm. Nên gắn chuông trong và ngoài mỗi phòng ngủ, và ở mọi tầng nhà. Nếu chuông reo khi đang nấu ăn, hãy mở cửa sổ, nhưng đừng tháo pin.\n\nTa không thể trông cậy vào mũi. Tại Đại học Brown năm 2004, các nhà nghiên cứu cho sáu người trẻ đang ngủ ngửi mùi bạc hà và một chất hăng có trong khói cháy. Khi ngủ sâu, không ai tỉnh dậy vì mùi nào cả. Tiếng kêu thì gần như lần nào cũng đánh thức được họ.",
+      "deep_dive": "Hai loại chuông báo khói phổ biến tìm những thứ khác nhau. Loại quang học chiếu ánh sáng qua một buồng tối. Cảm biến được đặt sao cho ánh sáng không chiếu thẳng tới. Các hạt khói làm tán xạ ánh sáng, và hạt càng lớn thì càng hiệu quả. Hạt lớn chủ yếu sinh ra từ những đám cháy âm ỉ, chẳng hạn khi chiếc ghế sofa âm ỉ hàng giờ mà không có ngọn lửa.\n\nLoại ion hóa chứa americi-241, thường khoảng 0,3 phần triệu gam. Nguyên tố này được tạo ra trong lò phản ứng hạt nhân. Các hạt alpha của nó đánh bật electron khỏi phân tử không khí, nhờ đó có dòng điện yếu chạy giữa hai tấm kim loại. Hạt khói bắt lấy các phân tử mang điện, và dòng điện giảm xuống. Loại này phản ứng nhanh hơn đôi chút với lửa bùng cháy, vốn tạo ra khói rất mịn.\n\nBức xạ ấy có nguy hiểm không? Hạt alpha không xuyên qua được vỏ máy. Theo Ủy ban Pháp quy Hạt nhân Mỹ, lượng bức xạ mà người trong nhà nhận từ hai thiết bị như vậy trong cả năm còn ít hơn lượng nhận từ thiên nhiên trong khoảng mười hai giờ. Tuy nhiên chất này không được lọt vào cơ thể, nên không ai được mở chuông ra. Với chu kì bán rã khoảng 433 năm, nó bền hơn phần còn lại của thiết bị rất nhiều, vì thiết bị phải thay sau mười năm do bụi và linh kiện điện tử lão hóa.\n\nVì chẳng ai biết trước đám cháy sẽ bắt đầu thế nào, Cơ quan Phòng cháy Mỹ khuyên nên có cả hai loại, hoặc một thiết bị kết hợp cả hai. Qua nhiều thử nghiệm, viện nghiên cứu NIST nhận thấy cả hai loại thường cho người ta đủ thời gian để thoát ra.\n\nBáo động nhầm là điểm yếu lớn. Hơi nước và khói nấu ăn cũng làm tán xạ ánh sáng hoặc làm rối dòng điện. Nhiều người bèn tháo pin rồi quên mất. Các thiết bị mới có máy tính nhỏ so sánh nhiều tín hiệu để phân biệt bánh mì nướng với đám cháy.\n\nChuông kêu to nhất cũng không đến được với tất cả mọi người. Với người nghe kém, có loại dùng đèn nhấp nháy hoặc tấm đệm làm rung gối. Nghiên cứu cho thấy một âm trầm hơn tiếng bíp chói tai thông thường có thể đánh thức một số nhóm người tốt hơn."
+    }
+  },
+  "didYouKnow": {
+    "en": "Your nose sleeps too! In a study, a tone woke sleeping people, but smells hardly ever did.",
+    "vi": "Mũi của bạn cũng ngủ! Trong một nghiên cứu, tiếng kêu đánh thức được người ngủ, còn mùi thì hầu như không."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "smoke",
+        "vi": "khói"
+      },
+      "meaning": {
+        "en": "The gray cloud that rises from a fire.",
+        "vi": "Đám mây xám bốc lên từ đám cháy."
+      }
+    },
+    {
+      "term": {
+        "en": "alarm",
+        "vi": "chuông báo động"
+      },
+      "meaning": {
+        "en": "A signal that warns of danger.",
+        "vi": "Tín hiệu cảnh báo có nguy hiểm."
+      }
+    },
+    {
+      "term": {
+        "en": "beam of light",
+        "vi": "tia sáng"
+      },
+      "meaning": {
+        "en": "Light that travels in a narrow line.",
+        "vi": "Ánh sáng đi theo một đường hẹp."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What should you do when the smoke alarm goes off?",
+        "vi": "Bạn nên làm gì khi chuông báo khói kêu?"
+      },
+      "choices": [
+        {
+          "en": "Get out of the house right away",
+          "vi": "Ra khỏi nhà ngay lập tức"
+        },
+        {
+          "en": "Hide under the bed and keep very quiet",
+          "vi": "Trốn dưới gầm giường và im thật im"
+        },
+        {
+          "en": "Pack all of your toys into a big bag first",
+          "vi": "Gói hết đồ chơi vào một chiếc túi to trước đã"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Smoke is dangerous and spreads quickly. Outside you are safe.",
+        "vi": "Khói nguy hiểm và lan rất nhanh. Ở bên ngoài bạn mới an toàn."
+      }
+    },
+    {
+      "question": {
+        "en": "Why can your nose not do the job at night?",
+        "vi": "Vì sao ban đêm mũi bạn không làm thay được?"
+      },
+      "choices": [
+        {
+          "en": "Smoke has no smell after dark",
+          "vi": "Trời tối thì khói không có mùi"
+        },
+        {
+          "en": "Your nose is under the blanket",
+          "vi": "Mũi bạn nằm trong chăn"
+        },
+        {
+          "en": "Smells hardly ever wake you",
+          "vi": "Mùi hầu như không đánh thức bạn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "In a study, people slept on when it smelled. A tone woke them.",
+        "vi": "Trong một nghiên cứu, người ta vẫn ngủ khi có mùi. Tiếng kêu mới đánh thức họ."
+      }
+    }
+  ],
+  "related": [
+    "how-fire-extinguishers-work",
+    "how-you-smell",
+    "what-is-radioactivity",
+    "how-half-life-works"
+  ],
+  "sources": [
+    {
+      "title": "US Fire Administration: Smoke alarms",
+      "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"
+    },
+    {
+      "title": "US Fire Administration: Home fire escape plans",
+      "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/home-fire-escape-plans/"
+    },
+    {
+      "title": "US Fire Administration: Children and fire safety",
+      "url": "https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/children/"
+    },
+    {
+      "title": "EPA: Americium in ionization smoke detectors",
+      "url": "https://www.epa.gov/radtown/americium-ionization-smoke-detectors"
+    },
+    {
+      "title": "US Nuclear Regulatory Commission: Smoke detectors",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html"
+    },
+    {
+      "title": "NIST: Performance of home smoke alarms",
+      "url": "https://www.nist.gov/publications/performance-home-smoke-alarms-analysis-response-several-available-technologies"
+    },
+    {
+      "title": "Brown University: Scents will not rouse us from slumber",
+      "url": "https://archive2.news.brown.edu/1987-2007/2003-04/03-139.html"
+    },
+    {
+      "title": "Wikipedia: Smoke detector",
+      "url": "https://en.wikipedia.org/wiki/Smoke_detector"
+    }
+  ]
+}
