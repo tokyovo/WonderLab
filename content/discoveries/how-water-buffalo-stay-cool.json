@@ -45,27 +45,27 @@
   },
   "guess": {
     "question": {
-      "en": "Why does a water buffalo lie down in the mud?",
-      "vi": "Vì sao trâu đầm mình trong bùn?"
+      "en": "Swamp buffalo dig their own mud baths. What do they dig with?",
+      "vi": "Trâu đầm lầy tự đào bồn tắm bùn cho mình. Chúng đào bằng gì?"
     },
     "choices": [
       {
-        "en": "It is looking for lost toys",
-        "vi": "Nó tìm đồ chơi bị mất"
+        "en": "With their horns",
+        "vi": "Bằng sừng"
       },
       {
-        "en": "It wants to hide its horns",
-        "vi": "Nó muốn giấu cặp sừng"
+        "en": "With their tails",
+        "vi": "Bằng đuôi"
       },
       {
-        "en": "It wants to cool down",
-        "vi": "Nó muốn làm mát người"
+        "en": "With their teeth",
+        "vi": "Bằng răng"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "why": {
-      "en": "Wet mud takes heat away as it dries.",
-      "vi": "Bùn ướt mang hơi nóng đi khi nó khô dần."
+      "en": "They push the soft ground aside with them.",
+      "vi": "Chúng dùng sừng đẩy lớp đất mềm sang bên."
     }
   },
   "body": {
@@ -121,27 +121,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What do swamp buffalo dig their mudholes with?",
-        "vi": "Trâu đầm lầy đào vũng bùn bằng gì?"
+        "en": "Why does a water buffalo lie down in the mud?",
+        "vi": "Vì sao trâu đầm mình trong bùn?"
       },
       "choices": [
         {
-          "en": "With their horns",
-          "vi": "Bằng sừng"
+          "en": "It is looking for lost toys",
+          "vi": "Nó tìm đồ chơi bị mất"
         },
         {
-          "en": "With their tails",
-          "vi": "Bằng đuôi"
+          "en": "It wants to hide its horns",
+          "vi": "Nó muốn giấu cặp sừng"
         },
         {
-          "en": "With their teeth",
-          "vi": "Bằng răng"
+          "en": "It wants to cool down",
+          "vi": "Nó muốn làm mát người"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "why": {
-        "en": "They push the soft ground aside with them.",
-        "vi": "Chúng dùng sừng đẩy lớp đất mềm sang bên."
+        "en": "Wet mud takes heat away as it dries.",
+        "vi": "Bùn ướt mang hơi nóng đi khi nó khô dần."
       }
     },
     {

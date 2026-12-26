@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "Niagara Falls is about 12,000 years old. Where was it when it began?",
-      "vi": "Thác Niagara khoảng 12.000 tuổi. Lúc mới sinh ra, nó nằm ở đâu?"
+      "en": "In 1969, engineers wanted to check the rock at Niagara Falls. What did they do?",
+      "vi": "Năm 1969, các kỹ sư muốn kiểm tra lớp đá ở thác Niagara. Họ đã làm gì?"
     },
     "choices": [
       {
-        "en": "About 11 km down the river",
-        "vi": "Khoảng 11 km về phía hạ lưu"
+        "en": "They turned off part of the waterfall",
+        "vi": "Họ \"tắt\" một phần thác nước"
       },
       {
-        "en": "In exactly the same place as now",
-        "vi": "Đúng ngay chỗ nó nằm bây giờ"
+        "en": "They let a diver down in a wooden barrel",
+        "vi": "Họ thả thợ lặn xuống trong thùng gỗ"
       },
       {
-        "en": "On top of a volcano",
-        "vi": "Trên đỉnh một núi lửa"
+        "en": "They waited until all of it froze",
+        "vi": "Họ chờ cả thác đóng băng"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "Falling water keeps breaking the cliff, so the waterfall creeps back up the river.",
-      "vi": "Nước đổ làm vách đá vỡ dần, nên thác cứ lùi ngược dòng lên phía thượng lưu."
+      "en": "A dam held the river back for months. Then they could look at the rock without the water.",
+      "vi": "Một con đập chặn nước suốt mấy tháng. Nhờ vậy họ xem được lớp đá mà không vướng nước."
     }
   },
   "body": {
