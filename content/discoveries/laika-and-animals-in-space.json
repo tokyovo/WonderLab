@@ -32,11 +32,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A stamp from Albania with a picture of Laika, a dog with folded ears, and a flying spacecraft.",
+      "vi": "Con tem của Albania vẽ cô chó Laika tai cụp và một con tàu vũ trụ đang bay."
+    },
+    "credit": "Post of Albania",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albania-stamp-shqiperia-laika-dog.jpg"
   },
   "guess": {
     "question": {
