@@ -44,27 +44,27 @@
   },
   "guess": {
     "question": {
-      "en": "How did Florence Nightingale show powerful people why so many soldiers had died?",
-      "vi": "Florence Nightingale làm cách nào để người có quyền hiểu vì sao nhiều người lính đã chết?"
+      "en": "Florence Nightingale counted how the soldiers in her war had died. What killed the most?",
+      "vi": "Florence Nightingale đếm xem lính trong cuộc chiến chết vì đâu. Điều gì giết nhiều người nhất?"
     },
     "choices": [
       {
-        "en": "With a sad song about the war",
-        "vi": "Bằng một bài hát buồn về chiến tranh"
+        "en": "Enemy bullets",
+        "vi": "Súng đạn của quân địch"
       },
       {
-        "en": "With a colorful chart like a flower",
-        "vi": "Bằng một biểu đồ màu như bông hoa"
+        "en": "Illness",
+        "vi": "Bệnh tật"
       },
       {
-        "en": "With a film from the hospital",
-        "vi": "Bằng một cuốn phim quay ở bệnh viện"
+        "en": "Hungry wolves",
+        "vi": "Bầy sói đói"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Each wedge of the chart was a month. The big blue parts were deaths from illness, and many of these could have been prevented.",
-      "vi": "Mỗi cánh của biểu đồ là một tháng. Phần màu xanh rất lớn là số người chết vì bệnh, mà nhiều bệnh trong đó có thể tránh được."
+      "en": "Illness killed far more soldiers than wounds did. That is why clean hospitals could save so many lives.",
+      "vi": "Lính chết vì bệnh nhiều hơn hẳn chết vì vết thương. Vì thế, bệnh viện sạch sẽ có thể cứu được rất nhiều người."
     }
   },
   "body": {
@@ -120,27 +120,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What did Florence find out by counting?",
-        "vi": "Nhờ đếm, Florence phát hiện ra điều gì?"
+        "en": "How did Florence Nightingale show powerful people why so many soldiers had died?",
+        "vi": "Florence Nightingale làm cách nào để người có quyền hiểu vì sao nhiều người lính đã chết?"
       },
       "choices": [
         {
-          "en": "Illness killed more soldiers than wounds did",
-          "vi": "Lính chết vì bệnh nhiều hơn chết vì vết thương"
+          "en": "With a sad song about the war",
+          "vi": "Bằng một bài hát buồn về chiến tranh"
         },
         {
-          "en": "Most soldiers had gone home without telling her",
-          "vi": "Phần lớn lính đã về nhà mà không báo cho bà"
+          "en": "With a colorful chart like a flower",
+          "vi": "Bằng một biểu đồ màu như bông hoa"
         },
         {
-          "en": "The hospital had far too many beds and blankets",
-          "vi": "Bệnh viện có quá nhiều giường và quá nhiều chăn"
+          "en": "With a film from the hospital",
+          "vi": "Bằng một cuốn phim quay ở bệnh viện"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "why": {
-        "en": "That is why clean hospitals could save so many lives.",
-        "vi": "Vì thế, bệnh viện sạch sẽ có thể cứu được rất nhiều người."
+        "en": "Each wedge of the chart was a month. The big blue parts were deaths from illness, and many of these could have been prevented.",
+        "vi": "Mỗi cánh của biểu đồ là một tháng. Phần màu xanh rất lớn là số người chết vì bệnh, mà nhiều bệnh trong đó có thể tránh được."
       }
     },
     {
