@@ -1,0 +1,209 @@
+{
+  "slug": "how-food-is-made-for-space",
+  "category": "space",
+  "color": "ember",
+  "icon": "🌮",
+  "title": {
+    "en": "How is food made for space?",
+    "vi": "Đồ ăn vũ trụ được làm thế nào?"
+  },
+  "hook": {
+    "en": "Astronauts swap bread for tortillas, and the reason is crumbs.",
+    "vi": "Phi hành gia ăn bánh tráng Mexico thay bánh mì, chỉ vì vụn bánh."
+  },
+  "search": {
+    "en": [
+      "eating",
+      "meal",
+      "astronaut",
+      "freeze-dried",
+      "snack",
+      "shrimp",
+      "coffee",
+      "Artemis"
+    ],
+    "vi": [
+      "ăn uống",
+      "bữa ăn",
+      "phi hành gia",
+      "đông khô",
+      "món ăn",
+      "bánh mì",
+      "cà phê",
+      "Artemis"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A hand holds a tortilla with beef, cheese and tomato paste on the space station.",
+      "vi": "Một bàn tay cầm chiếc bánh tortilla có thịt bò, phô mai và sốt cà chua đặc trên trạm vũ trụ."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss042e277408"
+  },
+  "guess": {
+    "question": {
+      "en": "A pilot once hid something in his spacesuit for a flight. What?",
+      "vi": "Có lần một phi công giấu một thứ trong đồ vũ trụ khi bay. Thứ gì?"
+    },
+    "choices": [
+      {
+        "en": "A beef sandwich",
+        "vi": "Bánh mì kẹp bò"
+      },
+      {
+        "en": "A pizza",
+        "vi": "Một cái pizza"
+      },
+      {
+        "en": "Some ice cream in a cone",
+        "vi": "Cây kem ốc quế"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It was John Young in 1965. His commander took a bite, and crumbs began to float.",
+      "vi": "Đó là John Young, năm 1965. Chỉ huy của ông cắn một miếng, và vụn bánh bắt đầu bay."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "What if you ate a cookie while floating? The crumbs would float too! They could get into your eyes or into the machines. So space food must not crumble. Instead of bread, astronauts eat soft, flat tortillas.\n\nMany meals look like dry little bricks in a bag. Cooks on Earth freeze the food and take almost all the water out. That makes it light, and it keeps for a long time.\n\nIn space, the astronaut squirts water into the bag and waits a bit. Dinner is ready!",
+      "explorer": "The trick with the water is called freeze-drying. First the food is frozen hard. Then it goes into a chamber, and a pump sucks out the air. Now something odd happens. When it is warmed gently, the ice does not melt. It turns straight into vapor and is pumped away. What is left keeps its shape but is dry and light.\n\nFood can also be cooked in sealed pouches at high heat, like canned food. Then no germs survive, and it needs no fridge.\n\nBefore the flight, astronauts try the dishes and give them marks. Many like strong flavors, because food tastes weaker up there. One reason may be the stuffy nose that most of them get.\n\nTortillas came along in 1985 with Rodolfo Neri Vela, the first Mexican in space. They made no crumbs, and other astronauts soon wanted them too.",
+      "adult": "Early space food was joyless. In the first years, crews squeezed puree from aluminum tubes and chewed bite-sized cubes. Yuri Gagarin had tubes of meat and one of chocolate sauce. Nobody was even sure at first that a weightless person could swallow. It turned out to be no problem.\n\nIn 1965, John Young smuggled a corned beef sandwich aboard Gemini 3. His commander, Gus Grissom, tried it, but crumbs began to come loose and it was put away. NASA scolded them, and the prank even came up at a hearing in the US Congress.\n\nToday's kitchens for space are laboratories. In Houston, NASA develops dishes, dries them, and seals them in pouches. The astronauts choose from a long menu. Agencies like to add tastes of home: before the flight of Yi So-yeon in 2008, South Korean institutes spent years and more than a million dollars on a version of kimchi that could travel.\n\nA trip to the Moon is stricter than life on a station, where cargo ships now and then bring fresh fruit. For Artemis II in April 2026 everything was packed long before launch: no fridge, no fresh food, and two flavored drinks a day per person, coffee included. The crew had a food warmer the size of a briefcase. Canada sent maple cream cookies and shrimp curry along with its astronaut, Jeremy Hansen.",
+      "deep_dive": "Three enemies decide what a space meal looks like: weight, germs and time. Freeze-drying fights the first and the last. At very low pressure, ice passes directly into vapor. This is called sublimation, and it can take out as much as 90 percent of the water in a food. Microbes cannot grow without water. They are not killed, though, so the ingredients must be clean from the start.\n\nOther methods deal with the germs. Pouches of meat or stew are heated until bacteria and enzymes are destroyed. Steaks may be treated with ionizing radiation. That needed special permission from the US food authority. Nuts or cookies fly as they are.\n\nSome foods simply do not work. Fizzy drinks are a famous case. On Earth, gas rises to the top of the stomach and comes out as a burp. Without weight, gas and liquid stay mixed, and a burp brings up both.\n\nThe next problem is Mars. Food for such a trip would have to stay safe, nourishing and pleasant for up to five years. Pleasant is not a luxury. When people are bored by their meals, they eat less, and in space that costs muscle and bone. Studies of isolated crews show that variety and shared meals keep spirits up.\n\nGrowing food on the way is one answer. The first vegetables raised in space were reportedly eaten in 1975 on a Soviet station, and small gardens have flown ever since. So far they provide a bite and some green to look at, not a dinner. For now the cooks on the ground still have to pack nearly everything."
+    },
+    "vi": {
+      "kids": "Nếu vừa trôi lơ lửng vừa ăn bánh quy thì sao? Vụn bánh cũng trôi! Chúng có thể bay vào mắt bạn hoặc chui vào máy móc. Vì thế đồ ăn vũ trụ không được rơi vụn. Thay cho bánh mì, phi hành gia ăn loại bánh dẹt và mềm của Mexico, gọi là tortilla.\n\nNhiều món trông như viên gạch khô nhỏ trong túi. Người đầu bếp ở Trái Đất làm đông món ăn rồi rút gần hết nước ra. Nhờ vậy nó nhẹ và để được lâu.\n\nNgoài vũ trụ, phi hành gia bơm nước vào túi và chờ một lát. Thế là có bữa tối!",
+      "explorer": "Mẹo rút nước ấy gọi là đông khô. Đầu tiên món ăn được làm đông cứng. Rồi nó được đưa vào buồng kín, và máy bơm hút hết không khí. Lúc này có chuyện lạ. Khi được làm ấm nhẹ, đá không tan ra. Nó biến thẳng thành hơi nước rồi bị hút đi. Phần còn lại vẫn giữ nguyên hình nhưng khô và nhẹ.\n\nĐồ ăn cũng có thể được nấu trong túi kín ở nhiệt độ cao, giống như đồ hộp. Khi ấy vi trùng không sống nổi, và chẳng cần tủ lạnh.\n\nTrước chuyến bay, các phi hành gia nếm thử món ăn rồi chấm điểm. Nhiều người thích vị đậm, vì ở trên đó ăn gì cũng thấy nhạt hơn. Một lý do có thể là chiếc mũi nghẹt mà phần lớn họ gặp phải.\n\nBánh tortilla lên vũ trụ năm 1985 cùng Rodolfo Neri Vela, người Mexico đầu tiên bay vào không gian. Nó không rơi vụn, và chẳng bao lâu các phi hành gia khác cũng muốn ăn.",
+      "adult": "Đồ ăn vũ trụ thời đầu chẳng có gì vui. Những năm ấy, phi hành đoàn bóp thức ăn nghiền từ ống nhôm và nhai những viên vuông vừa miệng. Yuri Gagarin có mấy ống thịt và một ống sốt sô cô la. Ban đầu người ta còn không chắc người không trọng lượng có nuốt được hay không. Hóa ra chẳng vấn đề gì.\n\nNăm 1965, John Young lén mang một chiếc bánh mì kẹp thịt bò muối lên tàu Gemini 3. Chỉ huy Gus Grissom ăn thử, nhưng vụn bánh bắt đầu rơi ra nên họ cất đi. NASA khiển trách hai người, và trò đùa ấy còn bị đem ra hỏi trong một phiên điều trần ở Quốc hội Mỹ.\n\nBếp nấu cho vũ trụ ngày nay là phòng thí nghiệm. Ở Houston, NASA nghĩ ra món, sấy khô rồi đóng kín vào túi. Phi hành gia chọn từ một thực đơn dài. Các nước thích thêm hương vị quê nhà: trước chuyến bay của Yi So-yeon năm 2008, các viện nghiên cứu Hàn Quốc mất mấy năm và hơn một triệu đô la để làm ra món kim chi bay được.\n\nChuyến đi Mặt Trăng thì khắt khe hơn sống trên trạm, nơi tàu hàng thỉnh thoảng mang trái cây tươi tới. Với Artemis II tháng 4 năm 2026, mọi thứ được đóng gói từ lâu trước khi phóng: không tủ lạnh, không đồ tươi, mỗi người hai phần đồ uống có vị mỗi ngày, tính cả cà phê. Phi hành đoàn có một máy hâm nóng cỡ chiếc cặp. Canada gửi theo phi hành gia Jeremy Hansen của mình bánh quy kem lá phong và cà ri tôm.",
+      "deep_dive": "Có ba kẻ thù quyết định bữa ăn vũ trụ trông ra sao: trọng lượng, vi trùng và thời gian. Đông khô chống lại kẻ thứ nhất và thứ ba. Ở áp suất rất thấp, đá chuyển thẳng thành hơi. Hiện tượng này gọi là thăng hoa, và nó có thể lấy đi tới 90 phần trăm lượng nước trong món ăn. Vi khuẩn không sinh sôi được khi thiếu nước. Nhưng chúng không bị giết, nên nguyên liệu phải sạch ngay từ đầu.\n\nNhững cách khác lo chuyện vi trùng. Túi thịt hay món hầm được đun nóng đến khi vi khuẩn và enzyme bị phá hủy. Bít tết có thể được xử lý bằng bức xạ ion hóa. Việc này cần giấy phép riêng của cơ quan quản lý thực phẩm Mỹ. Các loại hạt hay bánh quy thì cứ để nguyên mà bay.\n\nCó những món đơn giản là không hợp. Nước có ga là ví dụ nổi tiếng. Trên Trái Đất, khí nổi lên phần trên dạ dày và thoát ra thành tiếng ợ. Khi không trọng lượng, khí và nước cứ trộn vào nhau, và một cái ợ kéo lên cả hai.\n\nBài toán tiếp theo là Sao Hỏa. Đồ ăn cho chuyến đi ấy phải giữ được an toàn, đủ chất và ngon miệng suốt tới năm năm. Ngon miệng không phải chuyện xa xỉ. Khi ngán bữa ăn, người ta ăn ít đi, và ngoài vũ trụ điều đó phải trả giá bằng cơ và xương. Nghiên cứu về những nhóm người sống biệt lập cho thấy món ăn đa dạng và bữa ăn chung giúp giữ tinh thần.\n\nTrồng rau trên đường đi là một lời giải. Rau đầu tiên trồng ngoài vũ trụ được cho là đã được ăn năm 1975 trên một trạm của Liên Xô, và từ đó những khu vườn nhỏ vẫn tiếp tục bay. Đến nay chúng chỉ cho vài miếng rau và chút màu xanh để ngắm, chưa thành bữa tối. Hiện giờ, đầu bếp ở mặt đất vẫn phải gói gần như mọi thứ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Astronauts avoid fizzy drinks. Without weight, gas and liquid stay mixed in the stomach, and a burp comes up wet!",
+    "vi": "Phi hành gia tránh nước có ga. Không có trọng lượng, khí và nước trộn lẫn trong dạ dày, nên ợ một cái là có cả nước!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "freeze-dried",
+        "vi": "đông khô"
+      },
+      "meaning": {
+        "en": "Frozen first and then dried, so that almost no water is left.",
+        "vi": "Được làm đông rồi rút khô, gần như không còn nước."
+      }
+    },
+    {
+      "term": {
+        "en": "crumb",
+        "vi": "vụn bánh"
+      },
+      "meaning": {
+        "en": "A tiny piece that falls off bread or cake.",
+        "vi": "Mẩu rất nhỏ rơi ra từ bánh."
+      }
+    },
+    {
+      "term": {
+        "en": "vapor",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water in the form of a gas.",
+        "vi": "Nước ở dạng khí."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do astronauts eat tortillas?",
+        "vi": "Vì sao phi hành gia ăn tortilla?"
+      },
+      "choices": [
+        {
+          "en": "They taste like ice cream",
+          "vi": "Vì có vị như kem"
+        },
+        {
+          "en": "They glow in the dark",
+          "vi": "Vì phát sáng trong bóng tối"
+        },
+        {
+          "en": "They make no crumbs",
+          "vi": "Vì không rơi vụn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Floating crumbs could get into eyes and machines.",
+        "vi": "Vụn bánh trôi có thể bay vào mắt và máy móc."
+      }
+    },
+    {
+      "question": {
+        "en": "What must an astronaut add to a dry meal?",
+        "vi": "Phi hành gia phải thêm gì vào món ăn khô?"
+      },
+      "choices": [
+        {
+          "en": "Water",
+          "vi": "Nước"
+        },
+        {
+          "en": "Sand",
+          "vi": "Cát"
+        },
+        {
+          "en": "Fizzy lemonade",
+          "vi": "Nước chanh có ga"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Most of the water was taken out on Earth to make the food light.",
+        "vi": "Phần lớn nước đã được rút ra ở Trái Đất cho nhẹ."
+      }
+    }
+  ],
+  "related": [
+    "living-on-the-space-station",
+    "how-astronauts-use-the-toilet",
+    "what-space-does-to-the-body",
+    "yuri-gagarin-first-flight"
+  ],
+  "sources": [
+    {
+      "title": "NASA: What's on the menu for Artemis II (2026)",
+      "url": "https://www.nasa.gov/missions/artemis/artemis-2/artemis-ii-whats-on-the-menu/"
+    },
+    {
+      "title": "NASA: Space food systems",
+      "url": "https://www.nasa.gov/directorates/esdmd/hhp/space-food-systems/"
+    },
+    {
+      "title": "Canadian Space Agency: Eating in space",
+      "url": "https://www.asc-csa.gc.ca/eng/astronauts/living-in-space/eating-in-space.asp"
+    },
+    {
+      "title": "University of Minnesota Extension: Freeze-drying food",
+      "url": "https://extension.umn.edu/preserving-and-preparing/freeze-drying-food"
+    },
+    {
+      "title": "Wikipedia: Space food",
+      "url": "https://en.wikipedia.org/wiki/Space_food"
+    },
+    {
+      "title": "Wikipedia: Rodolfo Neri Vela",
+      "url": "https://en.wikipedia.org/wiki/Rodolfo_Neri_Vela"
+    },
+    {
+      "title": "Wikipedia: Gemini 3",
+      "url": "https://en.wikipedia.org/wiki/Gemini_3"
+    }
+  ]
+}
