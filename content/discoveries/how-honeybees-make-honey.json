@@ -1,0 +1,200 @@
+{
+  "slug": "how-honeybees-make-honey",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🍯",
+  "title": {
+    "en": "How Honeybees Make Honey",
+    "vi": "Ong làm mật như thế nào?"
+  },
+  "hook": {
+    "en": "Bees do not find honey in flowers. They find thin, sweet water. The rest is hard work!",
+    "vi": "Trong hoa không có sẵn mật ong, chỉ có nước ngọt loãng. Còn lại là cả một kỳ công!"
+  },
+  "search": {
+    "en": [
+      "nectar",
+      "beehive",
+      "honeycomb",
+      "flower",
+      "insect",
+      "sweet",
+      "sugar",
+      "winter food"
+    ],
+    "vi": [
+      "mật hoa",
+      "tổ ong",
+      "sáp ong",
+      "côn trùng",
+      "đồ ngọt",
+      "đường",
+      "bông hoa"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A honey bee hangs from a green stalk and reaches up to the narrow end of a purple, tube-shaped flower.",
+      "vi": "Một con ong mật bám trên cuống xanh, rướn lên phần đầu hẹp của bông hoa tím hình ống."
+    },
+    "credit": "bungelina, iNaturalist",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/220042145"
+  },
+  "guess": {
+    "question": {
+      "en": "Sweet juice from a flower is as runny as water. What do bees in the hive do again and again to thicken it?",
+      "vi": "Nước ngọt từ hoa loãng như nước lã. Trong tổ, ong làm đi làm lại việc gì để nó đặc lại?"
+    },
+    "choices": [
+      {
+        "en": "Spit it out and drink it up",
+        "vi": "Nhả ra rồi lại uống vào"
+      },
+      {
+        "en": "Stir in some yellow pollen",
+        "vi": "Trộn thêm phấn hoa vàng"
+      },
+      {
+        "en": "Carry it out into the sun",
+        "vi": "Mang ra ngoài phơi nắng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Each time a drop hangs from the bee's mouth, a little water dries away. Then she swallows it and starts over.",
+      "vi": "Mỗi lần giọt nước đọng ở miệng ong, một ít nước lại bay hơi. Rồi ong nuốt vào và làm lại từ đầu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A bee visits a flower and sips sweet juice called nectar. She has a special tummy just for carrying it. Off she flies, home to the hive!\n\nThere she passes the juice to another bee, mouth to mouth. That bee spits out a drop, drinks it up and spits it out again. Each time, a little water dries away.\n\nThen the drop goes into a tiny wax cup. Bees flap their wings above it like little fans. Now it gets thick and sticky. It is honey!",
+      "explorer": "Nectar is mostly water, often 70 to 80 percent. Honey has only about 18 percent. So making honey means, above all, getting rid of water.\n\nThe work is shared. A forager bee brings the nectar home in her honey stomach, which is separate from the stomach for her own food. Near the entrance, she hands it over to a younger hive bee. This one pushes a drop out of her mouth, lets it dry a little and swallows it again, over and over.\n\nThe bees also add something of their own. It splits the big sugar in the nectar into two smaller sugars.\n\nThen the nectar goes into the honeycomb. Many bees fan their wings, and the moving air carries off more water. When the honey is ready, they close the cell with a lid of wax.\n\nAll this is food for the winter, when no flowers bloom. A colony needs at least 10 to 20 kilograms to get through.",
+      "adult": "One pound of honey, a little less than half a kilogram, takes about 50,000 flights home with a load of nectar. A full load can weigh about half as much as the bee herself.\n\nAt home, the honey bees have three tools. The first is their mouth. Hive bees bring up small drops and swallow them again, so that water can evaporate. The second is their wings, which keep the air moving over the open cells. The third is chemistry. An enzyme from the bees splits sucrose, the ordinary sugar in your kitchen, into glucose and fructose.\n\nAll of this makes honey last. Yeast and bacteria cannot grow in it, because there is so little water that they would dry out. A lid of wax keeps moisture from the air out. That is also why a honey jar should be closed tightly.\n\nHoney is not completely free of germs, though. Some bacteria survive in it as resting spores. They do no harm to most people, but they can make a baby seriously ill. That is why children under one year should not eat honey.\n\nIf your honey turns cloudy and firm, it has not gone bad. Glucose is forming crystals. The more glucose the flowers gave, the sooner it happens. A warm water bath makes the honey runny again.",
+      "deep_dive": "Textbooks tell the story in two parts: outside, bees collect, and inside, they make honey. In 2022, researchers from Pretoria in South Africa showed that the border is not so clear.\n\nThey caught honey bees in macadamia orchards and compared what the bees carried with the nectar still in the flowers. The nectar in the honey stomachs held about twice as much sugar as the fresh nectar. In two of the four macadamia varieties, more than 70 percent of the water was already gone. In bees caught at the entrance of the hive, the nectar was more concentrated still.\n\nWhere had the water gone? The honey stomach has a waterproof lining. The team sees only one way out: while still collecting and flying, the bee brings up nectar onto her tongue and lets it dry. Nobody watched her do it in this study, so this is a conclusion and not an observation.\n\nIt pays off, but not mainly in the way you might expect. A lighter load saves some energy in flight. By the team's calculation, however, the saving in the hive is on average 35 times greater, because less water has to be driven off there. The researchers think this may be common among honey bees. Other plants and places still have to be tested.\n\nEven the raw material varies. The sugar in nectar usually makes up between 25 and 50 percent, depending on the plant. Some honey does not come from flowers at all. Bees also collect honeydew, a sweet liquid left on leaves by aphids and other insects that feed on sap.\n\nWhat remains the same is the goal. The finished honey holds more sugar than its little bit of water could normally dissolve. It is a store of energy that keeps for a very long time, as long as it stays sealed."
+    },
+    "vi": {
+      "kids": "Ong đậu lên bông hoa và hút thứ nước ngọt gọi là mật hoa. Nó có một cái bụng riêng chỉ để đựng thứ ấy. Rồi nó bay về tổ!\n\nỞ nhà, nó chuyền mật hoa cho một con ong khác, miệng kề miệng. Con ong này nhả ra một giọt, uống vào, rồi lại nhả ra. Mỗi lần như vậy, một ít nước bay hơi.\n\nSau đó, giọt mật được đặt vào chiếc cốc sáp bé xíu. Bầy ong vỗ cánh phía trên như những chiếc quạt nhỏ. Mật dần đặc lại, dính dính. Thành mật ong rồi!",
+      "explorer": "Mật hoa gần như toàn là nước, thường tới 70 đến 80 phần trăm. Mật ong chỉ còn khoảng 18 phần trăm. Vậy nên làm mật trước hết là làm cho nước bay đi.\n\nBầy ong chia nhau công việc. Ong đi kiếm ăn mang mật hoa về trong túi mật, tách riêng với dạ dày chứa thức ăn của nó. Gần cửa tổ, nó trao lại cho một con ong thợ trẻ hơn. Con này đẩy một giọt ra miệng, để khô bớt rồi nuốt vào, cứ thế lặp đi lặp lại.\n\nOng còn thêm vào một chất của riêng mình. Chất ấy tách loại đường lớn trong mật hoa thành hai loại đường nhỏ hơn.\n\nRồi mật hoa được đưa vào bánh tổ. Nhiều con ong cùng quạt cánh, luồng gió cuốn thêm nước đi. Khi mật đã chín, ong đậy ô sáp lại bằng một chiếc nắp sáp.\n\nTất cả là thức ăn cho mùa đông, khi không có hoa nở. Một đàn ong cần ít nhất 10 đến 20 kilôgam mật để qua được mùa lạnh.",
+      "adult": "Để có một pound mật ong, tức là gần nửa kilôgam, bầy ong phải chở mật hoa về tổ khoảng 50.000 chuyến. Một chuyến đầy có thể nặng chừng bằng nửa thân con ong.\n\nVề đến tổ, ong có ba dụng cụ. Thứ nhất là cái miệng. Ong thợ đẩy ra từng giọt nhỏ rồi nuốt lại để nước bay hơi. Thứ hai là đôi cánh, giữ cho không khí luôn chuyển động trên những ô chưa đậy nắp. Thứ ba là hóa học. Một loại enzym của ong tách sucrose, thứ đường bình thường trong bếp nhà bạn, thành glucose và fructose.\n\nNhờ tất cả những điều đó mà mật ong để được lâu. Nấm men và vi khuẩn không sinh sôi được, vì ít nước đến mức chúng sẽ bị khô kiệt. Nắp sáp ngăn hơi ẩm từ không khí. Đó cũng là lý do hũ mật ong nên được đậy thật kín.\n\nThế nhưng mật ong không hoàn toàn sạch vi khuẩn. Một số vi khuẩn vẫn sống sót trong đó dưới dạng bào tử ngủ yên. Với hầu hết mọi người thì không sao, nhưng chúng có thể làm em bé ốm nặng. Vì vậy trẻ dưới một tuổi không nên ăn mật ong.\n\nNếu mật ong nhà bạn đục và cứng lại thì nó không hề hỏng. Đó là glucose đang kết tinh. Loài hoa nào cho nhiều glucose thì mật càng nhanh kết tinh. Ngâm hũ trong nước ấm, mật sẽ lỏng trở lại.",
+      "deep_dive": "Sách giáo khoa thường kể câu chuyện thành hai phần: ở ngoài, ong thu gom, còn trong tổ, ong làm mật. Năm 2022, các nhà nghiên cứu ở Pretoria, Nam Phi, cho thấy ranh giới ấy không rõ ràng đến thế.\n\nHọ bắt những con ong mật trong vườn mắc ca rồi so thứ chúng đang mang với mật hoa còn trong hoa. Mật hoa trong túi mật của ong chứa lượng đường nhiều gấp khoảng hai lần mật hoa tươi. Ở hai trong bốn giống mắc ca, hơn 70 phần trăm lượng nước đã biến mất. Ở những con ong bị bắt ngay cửa tổ, mật hoa còn đặc hơn nữa.\n\nNước đã đi đâu? Túi mật có lớp lót không thấm nước. Nhóm nghiên cứu chỉ thấy một lối thoát: trong lúc còn hút mật và bay, ong đưa mật hoa lên lưỡi cho khô bớt. Trong nghiên cứu này chưa ai tận mắt thấy ong làm thế, nên đây là kết luận suy ra chứ không phải điều quan sát được.\n\nViệc ấy có lợi, nhưng không hẳn theo cách bạn nghĩ. Chở nhẹ hơn thì bay đỡ tốn sức. Tuy nhiên, theo tính toán của nhóm, phần năng lượng tiết kiệm được trong tổ trung bình lớn gấp 35 lần, vì ở đó phải làm bay hơi ít nước hơn. Các nhà nghiên cứu cho rằng chuyện này có thể phổ biến ở ong mật. Những loài cây khác và những nơi khác vẫn cần được kiểm tra.\n\nNgay cả nguyên liệu cũng không giống nhau. Đường thường chiếm từ 25 đến 50 phần trăm mật hoa, tùy loài cây. Có loại mật ong hoàn toàn không đến từ hoa. Ong còn thu gom dịch ngọt mà rệp và các côn trùng hút nhựa khác để lại trên lá.\n\nĐiều không đổi là đích đến. Mật ong thành phẩm chứa nhiều đường hơn mức mà chút nước ít ỏi trong đó bình thường có thể hòa tan. Đó là kho năng lượng giữ được rất lâu, miễn là vẫn được đậy kín."
+    }
+  },
+  "didYouKnow": {
+    "en": "It takes about 50,000 trips by bees to make a single pound of honey, a bit less than half a kilogram. Think of that the next time you lick the spoon!",
+    "vi": "Ong phải bay khoảng 50.000 chuyến mới làm ra gần nửa kilôgam mật. Lần tới liếm chiếc thìa dính mật, bạn hãy nhớ đến điều đó nhé!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "nectar",
+        "vi": "mật hoa"
+      },
+      "meaning": {
+        "en": "The sweet juice that flowers make.",
+        "vi": "Nước ngọt do hoa tiết ra."
+      }
+    },
+    {
+      "term": {
+        "en": "hive",
+        "vi": "tổ ong"
+      },
+      "meaning": {
+        "en": "The home of a honey bee colony.",
+        "vi": "Ngôi nhà của đàn ong mật."
+      }
+    },
+    {
+      "term": {
+        "en": "enzyme",
+        "vi": "enzym"
+      },
+      "meaning": {
+        "en": "A tiny helper in living things that speeds up a chemical change.",
+        "vi": "Chất trợ giúp tí hon trong cơ thể sống, khiến một biến đổi hóa học diễn ra nhanh hơn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do bees fan their wings over the honeycomb?",
+        "vi": "Vì sao ong quạt cánh phía trên bánh tổ?"
+      },
+      "choices": [
+        {
+          "en": "To chase away the flies",
+          "vi": "Để đuổi ruồi đi"
+        },
+        {
+          "en": "To make water dry away",
+          "vi": "Để nước bay hơi bớt"
+        },
+        {
+          "en": "To call the queen bee",
+          "vi": "Để gọi ong chúa đến"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Moving air carries water off. The nectar gets thicker until it is honey.",
+        "vi": "Gió cuốn hơi nước đi. Mật hoa đặc dần cho đến khi thành mật ong."
+      }
+    },
+    {
+      "question": {
+        "en": "How does a bee carry nectar home?",
+        "vi": "Ong mang mật hoa về nhà bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "In bags on its hind legs",
+          "vi": "Trong túi ở chân sau"
+        },
+        {
+          "en": "Stuck to its fuzzy back",
+          "vi": "Dính trên lưng đầy lông"
+        },
+        {
+          "en": "In a special stomach",
+          "vi": "Trong một cái bụng riêng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It is called the honey stomach. The food for the bee herself goes into another one.",
+        "vi": "Đó là túi mật. Thức ăn cho chính con ong thì nằm ở dạ dày khác."
+      }
+    }
+  ],
+  "related": [
+    "why-bees-build-hexagons",
+    "why-bees-dance",
+    "why-honey-never-spoils",
+    "how-bumblebees-fly"
+  ],
+  "sources": [
+    {
+      "title": "NC State University: How do bees make honey?",
+      "url": "https://news.ncsu.edu/2013/06/how-do-bees-make-honey"
+    },
+    {
+      "title": "University of Sussex: How bees make honey",
+      "url": "https://www.sussex.ac.uk/lasi/documents/pamphlet-howbeesmakeshoney-a4-1page-2011.pdf"
+    },
+    {
+      "title": "Mississippi State University: How is honey made?",
+      "url": "https://extension.msstate.edu/blogs/extension-for-real-life/how-honey-made"
+    },
+    {
+      "title": "University of Pretoria: Dehydrating nectar before returning to the nest",
+      "url": "https://repository.up.ac.za/handle/2263/88117?show=full"
+    },
+    {
+      "title": "Wikipedia: Honey",
+      "url": "https://en.wikipedia.org/wiki/Honey"
+    }
+  ]
+}
