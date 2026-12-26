@@ -12,11 +12,14 @@
     "vi": "Nó chỉ nhỏ bằng con chuột nhắt mà có khi còn nhiều tuổi hơn cô giáo bạn."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "A pink, wrinkled naked mole-rat next to a dark mouse of about the same size",
+      "vi": "Con chuột dũi trụi lông màu hồng, da nhăn, bên cạnh con chuột nhắt sẫm màu to gần bằng nó"
+    },
+    "credit": "Park and others, PLOS Biology (2008)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.0060013"
   },
   "guess": {
     "question": {

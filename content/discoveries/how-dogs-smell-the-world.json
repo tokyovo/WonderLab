@@ -12,11 +12,14 @@
     "vi": "Mũi chó có thêm cửa bên hông, và điều đó làm nên khác biệt."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "A shepherd dog sniffs at glass jars in a scent test",
+      "vi": "Con chó chăn cừu đang ngửi những lọ thủy tinh trong một bài thử mùi"
+    },
+    "credit": "Pinc and others, PLOS ONE (2011)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0020704"
   },
   "guess": {
     "question": {
@@ -106,7 +109,7 @@
         },
         {
           "en": "Close them for a whole day",
-          "vi": "Khép lại cả ngày"
+          "vi": "Khép chặt chúng lại cả ngày"
         },
         {
           "en": "Hear with them",
@@ -127,7 +130,7 @@
       "choices": [
         {
           "en": "It wants to eat the bark",
-          "vi": "Nó muốn ăn vỏ cây"
+          "vi": "Nó muốn gặm vỏ cây cho no"
         },
         {
           "en": "It wants to know who was there",

@@ -14,8 +14,8 @@
   "picture": {
     "kind": "drawing",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
+      "en": "A brown rat walks through a small maze towards a treat, seen from above",
+      "vi": "Con chuột nâu đi trong mê cung nhỏ để tới chỗ có phần thưởng, nhìn từ trên xuống"
     }
   },
   "guess": {
@@ -25,16 +25,16 @@
     },
     "choices": [
       {
-        "en": "To take them to the vet",
-        "vi": "Để chở chúng đi thú y"
+        "en": "To take them quickly to the vet",
+        "vi": "Để chở chúng thật nhanh đến thú y"
       },
       {
-        "en": "To see how they learn new things",
-        "vi": "Để xem chúng học điều mới ra sao"
+        "en": "To see how they learn",
+        "vi": "Để xem chúng học ra sao"
       },
       {
-        "en": "To win a car race",
-        "vi": "Để thắng cuộc đua xe"
+        "en": "To win a race",
+        "vi": "Để thắng cuộc đua"
       }
     ],
     "correct": 1,
@@ -105,12 +105,12 @@
           "vi": "Trốn tìm"
         },
         {
-          "en": "Chess",
+          "en": "Chess on a board",
           "vi": "Cờ vua"
         },
         {
           "en": "Football",
-          "vi": "Bóng đá"
+          "vi": "Bóng đá trên sân"
         }
       ],
       "correct": 0,
@@ -131,7 +131,7 @@
         },
         {
           "en": "Rats in an empty cage",
-          "vi": "Những con ở chuồng trống"
+          "vi": "Những con sống trong chuồng trống trơn"
         },
         {
           "en": "Rats with lots to explore",

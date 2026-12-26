@@ -12,11 +12,14 @@
     "vi": "Một mình bò không xử lý nổi cỏ. Nó nuôi hàng tỉ người giúp việc tí hon."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "Black and white cows rest on a green pasture",
+      "vi": "Những con bò đen trắng nằm nghỉ trên đồng cỏ xanh"
+    },
+    "credit": "lolodango",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://wordpress.org/photos/photo/4796b09d5f/"
   },
   "guess": {
     "question": {
@@ -33,8 +36,8 @@
         "vi": "Nó đang làm sạch răng"
       },
       {
-        "en": "It is talking to other cows",
-        "vi": "Nó nói chuyện với bò khác"
+        "en": "It is talking to the other cows",
+        "vi": "Nó đang nói chuyện với bò khác"
       }
     ],
     "correct": 0,
@@ -101,12 +104,12 @@
       },
       "choices": [
         {
-          "en": "Small stones",
-          "vi": "Những viên sỏi"
-        },
-        {
           "en": "Little fish",
           "vi": "Mấy con cá nhỏ"
+        },
+        {
+          "en": "Small, round stones",
+          "vi": "Những viên sỏi nhỏ và tròn"
         },
         {
           "en": "Tiny living helpers",
@@ -126,8 +129,8 @@
       },
       "choices": [
         {
-          "en": "A garden",
-          "vi": "Khu vườn"
+          "en": "A flower garden",
+          "vi": "Một khu vườn hoa"
         },
         {
           "en": "Honeycomb",

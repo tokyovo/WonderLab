@@ -12,11 +12,14 @@
     "vi": "Ngựa khóa chân lại rồi ngủ gật. Còn muốn ngủ mơ thì nó phải nằm."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "A pale horse stands still among bushes, in black and white",
+      "vi": "Con ngựa trắng đứng yên giữa bụi cây, ảnh đen trắng"
+    },
+    "credit": "Pilar Garcia",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://wordpress.org/photos/photo/37665318a1/"
   },
   "guess": {
     "question": {
@@ -25,8 +28,8 @@
     },
     "choices": [
       {
-        "en": "It leans on a friend",
-        "vi": "Nó dựa vào bạn"
+        "en": "It leans on a friend or on a tree",
+        "vi": "Nó dựa vào bạn hoặc vào thân cây"
       },
       {
         "en": "Strong bands hold its legs straight",
@@ -130,8 +133,8 @@
           "vi": "Nó cao thêm"
         },
         {
-          "en": "Its hooves stay clean",
-          "vi": "Móng nó sạch sẽ"
+          "en": "Its hooves stay nice and clean",
+          "vi": "Bộ móng của nó luôn sạch sẽ"
         },
         {
           "en": "It can run off quickly",
