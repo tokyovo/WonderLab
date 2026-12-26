@@ -1,0 +1,182 @@
+{
+  "slug": "how-goats-climb-cliffs",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🐐",
+  "title": {
+    "en": "How do goats climb cliffs?",
+    "vi": "Dê leo vách núi bằng cách nào?"
+  },
+  "hook": {
+    "en": "Their hooves can pinch, grip and brake, all at the same time.",
+    "vi": "Móng của chúng vừa kẹp, vừa bám, lại vừa phanh được."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two white mountain goats stand on a stony ridge high in the mountains",
+      "vi": "Hai con dê núi lông trắng đứng trên sống núi đầy đá ở vùng cao"
+    },
+    "credit": "Jeff Drahota, US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/mountain-goats"
+  },
+  "guess": {
+    "question": {
+      "en": "What helps mountain goats to grip smooth rock?",
+      "vi": "Điều gì giúp dê núi bám vào đá trơn?"
+    },
+    "choices": [
+      {
+        "en": "Soft pads inside the hooves",
+        "vi": "Đệm mềm bên trong móng"
+      },
+      {
+        "en": "Sticky honey on the feet",
+        "vi": "Mật ong dính ở chân"
+      },
+      {
+        "en": "Long, sharp claws like a cat's",
+        "vi": "Bộ vuốt dài và sắc như của mèo"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The pads are rubbery, a bit like the soles of climbing shoes.",
+      "vi": "Đệm này dẻo như cao su, hơi giống đế giày leo núi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look up there! A white goat is standing on a cliff. Isn't it afraid?\n\nIt has super shoes. Each hoof is split into two toes. The toes can spread and hold on to a bump. The edge of the hoof is hard, and inside there is a soft pad, a bit like rubber. That does not slip so easily.\n\nBaby goats climb on their very first day! Mum stands just below, so the little one does not fall.\n\nWe do not have hooves like that. So we stay on the path.",
+      "explorer": "On a cliff, a mountain goat is safe from most hungry animals. But how does it hold on?\n\nThe secret is in its feet. A hoof consists of two toes that move separately. They can spread apart or close on a bump in the rock like pincers. The rim is hard and digs in. Inside sits a soft, rubbery pad that grips smooth stone. Higher up the leg are two small extra claws, the dewclaws, which help to stop a slide.\n\nThen there is strength. Big shoulder muscles pull the body up, step by step.\n\nThe best-known picture comes from Italy. There Alpine ibex, a kind of wild goat, climb the steep wall of the Cingino Dam. They want to lick salt from the stones. Only females and young ones go up, because they are lighter than the big males.\n\nBy the way, the white mountain goat of North America is not a real goat, only a near relative.",
+      "adult": "Several animals go by the name of goat, and the best climbers among them are not all closely related. The ibex of the Alps is a true wild goat. The white mountain goat of the Rocky Mountains belongs to a neighbouring branch, nearer to the chamois.\n\nBoth have come to similar solutions. Their hooves are split, and the halves move independently, so that they can clamp on to small bumps. A hard outer wall gives an edge, a soft inner pad gives friction. Dewclaws above the hoof act as a brake. Ibex also have tough calluses that protect the front legs on rock.\n\nHow the body works on a slope was analysed in 2016 from a video. A mountain goat was climbing a slope of 45 degrees in the Canadian Rockies. First the hind leg stretched and pushed. Then the front leg took over: the upper arm stayed almost still against the body, and straightening the elbow lifted the animal. The elbow stayed close to its centre of gravity. It was a single goat on a single slope, so the authors speak of ideas to be tested.\n\nClimbing is worth the effort. Most predators can hardly follow, and in winter steep slopes hold less deep snow.\n\nIt is not without danger. In parts of Alaska, avalanches cause between a quarter and two thirds of all deaths among mountain goats. Good feet do not help against snow that gives way.",
+      "deep_dive": "The Cingino Dam in Piedmont is built of stone and stands about 50 metres high. Its face slopes at 57 degrees. In photographs, small brown dots stick to the wall: Alpine ibex. They have come to lick salts from the stones. People all over the world have watched the videos.\n\nWatching them shows that this is not blind daring. Only females and kids climb the dam. Adult males are far heavier and have longer legs, which seems to be a disadvantage on such a wall. Kids have been seen 49 metres up. They go up in zigzags and come down in straight lines. The size of the body decides which routes are possible.\n\nPhysically it comes down to friction and to the position of the centre of gravity. A hoof holds as long as the pull along the rock is smaller than the friction between pad and stone. Every bump that a toe can press against helps as well. And the closer the body stays to the wall, the smaller the risk of tipping backwards. This fits the video study of the mountain goat, in which the elbow stayed close to the centre of mass during the pull.\n\nKids have to learn fast. Mountain goats are born on a remote ledge, weigh about three kilograms and try to climb within hours. On steep ground the mother often stands on the downhill side of her young.\n\nSuch a specialist also depends on its cliffs. Alpine ibex had been hunted so heavily by the 19th century that fewer than 100 were left, all in the area of today's Gran Paradiso National Park in Italy. Their steep home had not protected them from rifles. All ibex now living in the Alps go back to this handful. They have been brought back to many mountains, but their genetic variety is still very small.\n\nAnd ordinary goats? They too like to go up high. In Morocco they climb into argan trees to reach the fruit."
+    },
+    "vi": {
+      "kids": "Nhìn lên tít trên kia kìa! Một con dê trắng đang đứng trên vách đá dựng đứng. Nó không sợ sao?\n\nNó có đôi giày siêu hạng. Mỗi móng tách làm hai ngón. Hai ngón xòe ra được và bám vào mấu đá. Viền móng thì cứng, còn bên trong có đệm mềm, hơi giống cao su. Nhờ vậy khó trượt hơn.\n\nDê con biết leo ngay trong ngày đầu tiên! Mẹ đứng ngay phía dưới để con khỏi ngã.\n\nChúng ta không có móng như thế. Vì vậy ta cứ đi trên đường mòn nhé.",
+      "explorer": "Trên vách đá, dê núi tránh được phần lớn thú dữ. Nhưng làm sao nó bám được?\n\nBí quyết nằm ở bàn chân. Mỗi móng gồm hai ngón cử động riêng. Chúng có thể xòe ra hoặc kẹp lấy mấu đá như cái kìm. Viền móng cứng, ghim vào đá. Bên trong là đệm mềm như cao su, bám tốt trên đá trơn. Phía trên cao hơn có hai móng phụ nhỏ gọi là móng đeo, giúp phanh lại khi bị trượt.\n\nRồi còn sức mạnh nữa. Cơ vai to khỏe kéo cả thân lên, từng bước một.\n\nHình ảnh nổi tiếng nhất đến từ nước Ý. Ở đó, dê núi Alps, một loài dê hoang, leo lên bức tường dốc của đập Cingino. Chúng muốn liếm muối trên đá. Chỉ con cái và con non leo lên, vì chúng nhẹ hơn những con đực to lớn.\n\nNhân tiện, loài dê núi lông trắng ở Bắc Mỹ không phải dê thật sự, mà chỉ là họ hàng gần.",
+      "adult": "Có nhiều con vật mang tên dê, và những tay leo núi giỏi nhất trong số đó không phải đều là họ hàng ruột thịt. Dê núi Alps là dê hoang thật sự. Dê núi lông trắng ở dãy Rocky thuộc một nhánh kế bên, gần với sơn dương Chamois hơn.\n\nCả hai đã đi đến những giải pháp giống nhau. Móng tách đôi, hai nửa cử động độc lập nên kẹp được vào mấu đá nhỏ. Thành ngoài cứng tạo cạnh sắc, đệm trong mềm tạo ma sát. Móng đeo phía trên làm nhiệm vụ phanh. Dê núi Alps còn có những mảng chai dày che chở chân trước khi cọ vào đá.\n\nCơ thể hoạt động ra sao trên dốc đã được phân tích năm 2016 từ một đoạn phim. Một con dê núi leo con dốc 45 độ ở dãy Rocky, Canada. Đầu tiên chân sau duỗi ra và đẩy. Rồi chân trước tiếp sức: cánh tay trên gần như đứng yên so với thân, và khuỷu duỗi thẳng nâng con vật lên. Khuỷu luôn ở gần trọng tâm. Đó chỉ là một con dê trên một con dốc, nên các tác giả gọi đây là những ý tưởng cần kiểm chứng.\n\nLeo trèo rất đáng công. Phần lớn thú săn mồi khó mà theo kịp, và mùa đông trên dốc đứng tuyết đọng ít hơn.\n\nNhưng việc này không phải không nguy hiểm. Ở vài vùng của Alaska, tuyết lở gây ra từ một phần tư đến hai phần ba số ca tử vong của dê núi. Bàn chân giỏi cũng chịu thua khi tuyết sụp.",
+      "deep_dive": "Đập Cingino ở vùng Piedmont xây bằng đá, cao chừng 50 mét. Mặt đập dốc 57 độ. Trong những bức ảnh chụp con đập, có các chấm nâu nhỏ bám trên tường: đó là dê núi Alps. Chúng đến để liếm muối trên đá. Người khắp thế giới đã xem những đoạn phim này.\n\nQuan sát kỹ thì thấy đây không phải là liều lĩnh mù quáng. Chỉ có con cái và con non leo lên đập. Con đực trưởng thành nặng hơn nhiều và chân dài hơn, có vẻ là bất lợi trên bức tường như thế. Người ta từng thấy dê con ở độ cao 49 mét. Chúng đi lên theo đường dích dắc và đi xuống theo đường thẳng. Kích thước cơ thể quyết định đường nào đi được.\n\nVề mặt vật lý, mọi chuyện quy về ma sát và vị trí trọng tâm. Móng còn bám chừng nào lực kéo dọc mặt đá còn nhỏ hơn ma sát giữa đệm và đá. Mỗi mấu đá mà ngón chân tì vào được cũng giúp thêm. Và thân càng sát tường thì nguy cơ ngã ngửa càng nhỏ. Điều này khớp với nghiên cứu qua phim về dê núi, trong đó khuỷu chân luôn ở gần trọng tâm khi kéo người lên.\n\nDê con phải học nhanh. Dê núi Bắc Mỹ chào đời trên một gờ đá hẻo lánh, nặng khoảng ba kilôgam, và chỉ vài giờ sau đã tập leo. Trên đất dốc, dê mẹ thường đứng ở phía dưới con.\n\nChuyên gia như thế cũng phụ thuộc vào vách núi của mình. Đến thế kỷ 19, dê núi Alps bị săn nhiều đến mức chỉ còn chưa tới 100 con, tất cả ở khu vực nay là Vườn quốc gia Gran Paradiso của Ý. Ngôi nhà dốc đứng không che chở được chúng trước súng săn. Mọi con dê núi Alps sống trên dãy Alps ngày nay đều bắt nguồn từ nhóm nhỏ ấy. Chúng đã được đưa trở lại nhiều ngọn núi, nhưng đa dạng di truyền vẫn rất thấp.\n\nCòn dê nhà thì sao? Chúng cũng thích lên cao. Ở Ma-rốc, dê trèo lên cây argan để ăn quả."
+    }
+  },
+  "didYouKnow": {
+    "en": "In Italy, wild goats called ibex climb the steep wall of a dam. They lick salt from the stones.",
+    "vi": "Ở Ý, loài dê hoang gọi là dê núi Alps leo lên bức tường dốc của một con đập để liếm muối trên đá."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hoof",
+        "vi": "móng guốc"
+      },
+      "meaning": {
+        "en": "The hard foot of a goat, a cow or a horse.",
+        "vi": "Bàn chân cứng của dê, bò hoặc ngựa."
+      }
+    },
+    {
+      "term": {
+        "en": "friction",
+        "vi": "ma sát"
+      },
+      "meaning": {
+        "en": "What keeps two surfaces from sliding on each other.",
+        "vi": "Thứ giữ cho hai bề mặt không trượt trên nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "ledge",
+        "vi": "gờ đá"
+      },
+      "meaning": {
+        "en": "A narrow shelf on a wall of rock.",
+        "vi": "Mép đá hẹp nhô ra trên vách núi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the ibex on the dam in Italy want?",
+        "vi": "Dê núi Alps leo lên con đập ở Ý để làm gì?"
+      },
+      "choices": [
+        {
+          "en": "To look at the view",
+          "vi": "Ngắm cảnh"
+        },
+        {
+          "en": "To build a nest",
+          "vi": "Làm tổ"
+        },
+        {
+          "en": "To lick salt",
+          "vi": "Liếm muối"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They lick it off the stones.",
+        "vi": "Chúng liếm muối bám trên đá."
+      }
+    },
+    {
+      "question": {
+        "en": "Where does a mother mountain goat stand on a steep slope?",
+        "vi": "Trên dốc cao, dê núi mẹ đứng ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Far away in the valley",
+          "vi": "Tận dưới thung lũng"
+        },
+        {
+          "en": "Just below her kid",
+          "vi": "Ngay phía dưới con"
+        },
+        {
+          "en": "On top of her kid",
+          "vi": "Trên lưng con"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "That way she can stop the little one from falling.",
+        "vi": "Như vậy mẹ chặn được nếu con ngã."
+      }
+    }
+  ],
+  "related": [
+    "how-horses-sleep-standing",
+    "why-cows-have-four-part-stomachs",
+    "how-cats-land-on-their-feet"
+  ],
+  "sources": [
+    {
+      "title": "US National Park Service: Mountain goats of the North Cascades",
+      "url": "https://www.nps.gov/noca/learn/nature/mountain-goats.htm"
+    },
+    {
+      "title": "Lewinson and Stefanyshyn 2016, Zoology: Climbing mechanics of a mountain goat",
+      "url": "https://doi.org/10.1016/j.zool.2016.06.001"
+    },
+    {
+      "title": "BBC Wildlife: How Alpine ibex climb",
+      "url": "https://www.discoverwildlife.com/animal-facts/mammals/alpine-ibex-climbing"
+    },
+    {
+      "title": "Wikipedia: Alpine ibex",
+      "url": "https://en.wikipedia.org/wiki/Alpine_ibex"
+    },
+    {
+      "title": "Wikipedia: Mountain goat",
+      "url": "https://en.wikipedia.org/wiki/Mountain_goat"
+    },
+    {
+      "title": "Wikipedia: Cingino Dam",
+      "url": "https://en.wikipedia.org/wiki/Cingino_Dam"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "why-skunks-stink",
+  "category": "nature",
+  "color": "night",
+  "icon": "🦨",
+  "title": {
+    "en": "Why do skunks stink?",
+    "vi": "Vì sao chồn hôi lại hôi?"
+  },
+  "hook": {
+    "en": "One small animal, no bigger than a cat, makes even a bear turn around.",
+    "vi": "Con vật chỉ to bằng con mèo mà khiến cả gấu cũng phải quay đầu."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Old ink drawing of a striped skunk with a bushy black and white tail, sniffing the ground",
+      "vi": "Tranh mực cổ vẽ con chồn hôi sọc, đuôi xù đen trắng, đang ngửi mặt đất"
+    },
+    "credit": "Louis Agassiz Fuertes, US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/striped-skunk"
+  },
+  "guess": {
+    "question": {
+      "en": "What does a skunk usually do before it sprays?",
+      "vi": "Trước khi phun, chồn hôi thường làm gì?"
+    },
+    "choices": [
+      {
+        "en": "It stamps its feet",
+        "vi": "Giậm chân"
+      },
+      {
+        "en": "It climbs a tall tree",
+        "vi": "Trèo lên cây cao"
+      },
+      {
+        "en": "It pretends to be asleep",
+        "vi": "Giả vờ ngủ say"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Stamping means: stop! A skunk warns first, because its spray is precious.",
+      "vi": "Giậm chân nghĩa là: dừng lại! Chồn hôi cảnh báo trước, vì chất phun của nó rất quý."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A skunk is only as big as a cat. But hungry animals leave it alone. Why? It has a stink weapon!\n\nUnder its tail are two little bags with a smelly, oily juice. The skunk can squirt it far, right at an enemy's face. Yuck!\n\nBut it would rather not. First it gives a warning. It lifts its tail. It stamps its feet. Stomp, stomp! Its black and white coat says it too: remember me, stay away!\n\nIf you see a skunk, stand back and let it walk off.",
+      "explorer": "A skunk does not smell bad all day. It is a clean animal. The stink is a weapon, and it is used only in an emergency.\n\nThe liquid sits in two glands under the tail. It is oily and yellow and full of sulphur compounds called thiols. Relatives of these give garlic and onions their bite. Strong muscles press it out through two small nozzles, and the skunk can hit a target about three metres away. It hurts the eyes, too.\n\nThere is only enough for five or six shots, and then refilling takes days. So a skunk prefers to warn. It lifts its tail, hisses and drums with its front feet. Its black and white fur is a warning sign as well, easy to spot even at night.\n\nMost hunters learn the lesson once and never forget it. The great horned owl does not care. Like most birds of prey, it has a poor sense of smell.",
+      "adult": "Skunks waddle through gardens at night as if they had nothing to fear, and mostly that is true. Foxes, wolves and even bears usually leave them in peace.\n\nThe reason lies in two glands beside the skunk's bottom. Each is wrapped in muscle and ends in a small nozzle that can be aimed. Rangers describe two settings: a jet, for an enemy whose position is known, and a mist, for one that is chasing it. The jet is accurate at three metres or so, and the wind can carry the smell much farther.\n\nWhat makes it unbearable are thiols, molecules that contain sulphur. Our nose is extraordinarily good at noticing them: about ten parts in a billion parts of air are enough. In the eyes the liquid burns and can blind an attacker for a short while.\n\nAnd yet spraying is the last resort. The supply lasts for five or six shots and takes up to ten days to replace. Before that, the skunk hisses, stamps and raises its tail. Biologists call its bold pattern a warning colour. It works only because enemies learn, and a pattern that stands out is easier to remember.\n\nThe great horned owl breaks the rule. It comes silently from above, smells little, and hunts skunks regularly.\n\nPeople who live among skunks know one more thing. They can carry rabies, so nobody should ever touch one, even if it looks tame or hurt.",
+      "deep_dive": "For about eighty years books gave the wrong recipe for skunk spray. In the 1890s an American chemist suggested butyl mercaptan, partly from its boiling point, and others copied the guess. Some pages still do. In 1975 two chemists looked again with better instruments and found a different molecule in first place. By 1990 William Wood had listed seven main ingredients in the liquid of the striped skunk.\n\nThree of the seven are thiols, and two of these carry most of the stench. Three others are thioacetates. They smell weaker, but water slowly splits them, and thiols are set free. That may be why a dog that seemed clean begins to stink again days later, after a bath.\n\nThe recipe differs between species. The hooded skunk, a neighbour from Mexico, has four compounds that its striped cousin lacks, while the spotted skunk has no thioacetates at all. Nobody knows why. Perhaps the mixture helps skunks to recognise their own kind. All members of the skunk family have it, and many other meat eaters have similar glands, which they use quietly, to leave scent marks. In skunks a signal has been turned into a weapon.\n\nA weapon is expensive. A skunk holds about 15 cubic centimetres and needs up to ten days to refill. An animal that sprayed at every rustle would soon stand there unarmed. This explains the long show of threats, and also the black and white coat. A signal like this pays off for both sides: the skunk saves its supply, and the fox is spared a burning face.\n\nThe system fails with hunters that cannot smell the threat. A great horned owl notices little of the stench and drops out of the dark without a sound. In a single nest people found the remains of 57 striped skunks."
+    },
+    "vi": {
+      "kids": "Chồn hôi chỉ to bằng con mèo. Thế mà thú dữ đang đói cũng tránh xa nó. Vì sao? Nó có vũ khí mùi hôi!\n\nDưới đuôi nó có hai cái túi nhỏ chứa thứ nước nhờn rất thối. Chồn hôi phun được khá xa, trúng ngay mặt kẻ thù. Eo ơi!\n\nNhưng nó không thích phun đâu. Trước tiên nó cảnh báo. Nó dựng đuôi. Nó giậm chân thình thịch! Bộ lông đen trắng cũng như muốn nói: nhớ mặt ta đấy, tránh ra!\n\nNếu gặp chồn hôi, bạn hãy đứng xa và để nó đi.",
+      "explorer": "Chồn hôi không hôi suốt ngày. Nó là con vật sạch sẽ. Mùi hôi là vũ khí, và chỉ được dùng khi khẩn cấp.\n\nChất lỏng ấy nằm trong hai tuyến dưới đuôi. Nó nhờn, màu vàng, chứa nhiều hợp chất lưu huỳnh gọi là thiol. Họ hàng của thiol tạo nên vị hăng của tỏi và hành. Cơ khỏe ép chất lỏng ra qua hai vòi nhỏ, và chồn hôi có thể bắn trúng mục tiêu cách khoảng ba mét. Dính vào mắt thì rất xót.\n\nMỗi lần nạp đầy chỉ đủ cho năm, sáu phát, rồi phải nhiều ngày mới có lại. Vì vậy chồn hôi thích cảnh báo hơn. Nó dựng đuôi, rít lên và giậm hai chân trước. Bộ lông đen trắng cũng là biển báo, ban đêm vẫn dễ thấy.\n\nPhần lớn thú săn mồi chỉ cần một bài học là nhớ mãi. Riêng cú sừng lớn thì chẳng bận tâm. Giống đa số chim săn mồi, khứu giác của nó rất kém.",
+      "adult": "Ban đêm, chồn hôi ở Bắc Mỹ lạch bạch đi qua các khu vườn như chẳng sợ gì, và phần lớn là đúng như vậy. Cáo, sói, thậm chí cả gấu thường để nó yên.\n\nLý do nằm ở hai tuyến cạnh hậu môn. Mỗi tuyến có cơ bao quanh và một vòi nhỏ có thể nhắm hướng. Các kiểm lâm viên kể rằng nó có hai chế độ: phun tia khi biết rõ kẻ thù ở đâu, và phun sương khi đang bị đuổi. Tia phun chính xác trong khoảng ba mét, còn mùi thì gió có thể đưa đi xa hơn nhiều.\n\nThứ làm người ta không chịu nổi là thiol, những phân tử có chứa lưu huỳnh. Mũi người cực kỳ nhạy với chúng: chỉ khoảng mười phần trong một tỷ phần không khí là đã ngửi thấy. Vào mắt, chất lỏng này gây bỏng rát và có thể làm kẻ tấn công mù trong chốc lát.\n\nDù vậy, phun chỉ là cách cuối cùng. Lượng dự trữ đủ cho năm, sáu phát và mất tới mười ngày để bù lại. Trước đó, chồn hôi rít, giậm chân, dựng đuôi. Các nhà sinh học gọi bộ lông nổi bật của nó là màu cảnh báo. Cách này có tác dụng vì kẻ thù biết rút kinh nghiệm, mà hoa văn nổi bật thì dễ nhớ.\n\nCú sừng lớn phá lệ. Nó lặng lẽ sà xuống từ trên cao, ngửi rất kém và thường xuyên săn chồn hôi.\n\nNgười sống gần chồn hôi còn biết thêm một điều. Chúng có thể mang bệnh dại, nên đừng bao giờ chạm vào, dù trông chúng hiền lành hay đang bị thương.",
+      "deep_dive": "Suốt khoảng tám mươi năm, sách vở ghi sai công thức của chất phun chồn hôi. Vào thập niên 1890, một nhà hóa học Mỹ đoán đó là butyl mercaptan, một phần dựa vào nhiệt độ sôi, rồi người khác cứ thế chép lại. Vài trang đến nay vẫn viết vậy. Năm 1975, hai nhà hóa học xem xét lại bằng thiết bị tốt hơn và thấy một phân tử khác mới đứng đầu. Đến năm 1990, William Wood đã liệt kê được bảy thành phần chính trong chất lỏng của chồn hôi sọc.\n\nBa trong bảy chất là thiol, và hai trong số ấy gây ra phần lớn mùi thối. Ba chất khác là thioacetate. Chúng ít mùi hơn, nhưng nước từ từ cắt chúng ra và giải phóng thiol. Có lẽ vì vậy mà con chó tưởng đã sạch lại bốc mùi vài ngày sau, khi vừa tắm xong.\n\nCông thức khác nhau giữa các loài. Chồn hôi đội mũ, một hàng xóm từ Mexico, có bốn hợp chất mà người anh em sọc không có, còn chồn hôi đốm thì hoàn toàn không có thioacetate. Chưa ai biết vì sao. Biết đâu hỗn hợp riêng giúp chồn hôi nhận ra đồng loại. Mọi thành viên họ chồn hôi đều có, và nhiều loài thú ăn thịt khác cũng mang tuyến tương tự, nhưng chỉ dùng lặng lẽ để đánh dấu mùi. Ở chồn hôi, một tín hiệu đã biến thành vũ khí.\n\nVũ khí thì tốn kém. Chồn hôi chứa khoảng 15 xentimét khối và cần tới mười ngày để nạp lại. Con nào cứ nghe sột soạt là phun thì sẽ sớm tay không. Điều đó giải thích màn dọa nạt dài dòng, và cả bộ lông đen trắng. Tín hiệu như thế có lợi cho cả hai bên: chồn hôi giữ được kho dự trữ, còn cáo thì khỏi bị rát mặt.\n\nHệ thống này vô dụng với kẻ săn mồi không ngửi thấy lời đe dọa. Cú sừng lớn hầu như không để ý đến mùi thối và lao xuống từ bóng tối không một tiếng động. Chỉ trong một cái tổ, người ta đã tìm thấy xác của 57 con chồn hôi sọc."
+    }
+  },
+  "didYouKnow": {
+    "en": "Baby skunks are born with stripes. You can see them on the skin before the fur has grown.",
+    "vi": "Chồn hôi con vừa sinh ra đã có sọc. Lông chưa mọc mà đã thấy sọc trên da."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gland",
+        "vi": "tuyến"
+      },
+      "meaning": {
+        "en": "A body part that makes a special liquid, such as sweat or spit.",
+        "vi": "Bộ phận cơ thể tạo ra một chất lỏng riêng, như mồ hôi hay nước bọt."
+      }
+    },
+    {
+      "term": {
+        "en": "sulphur",
+        "vi": "lưu huỳnh"
+      },
+      "meaning": {
+        "en": "A yellow element. Many things that contain it smell strong.",
+        "vi": "Một nguyên tố màu vàng. Nhiều chất chứa nó có mùi rất nồng."
+      }
+    },
+    {
+      "term": {
+        "en": "warning color",
+        "vi": "màu cảnh báo"
+      },
+      "meaning": {
+        "en": "A bright pattern that tells enemies: I am trouble.",
+        "vi": "Hoa văn nổi bật báo cho kẻ thù biết: đừng đụng vào ta."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where is the skunk's smelly juice kept?",
+        "vi": "Thứ nước hôi của chồn nằm ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Behind its ears",
+          "vi": "Sau hai tai"
+        },
+        {
+          "en": "In its front paws",
+          "vi": "Trong chân trước"
+        },
+        {
+          "en": "Under its tail",
+          "vi": "Dưới đuôi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Two little bags there hold enough for a few squirts.",
+        "vi": "Hai cái túi nhỏ ở đó chứa đủ cho vài lần phun."
+      }
+    },
+    {
+      "question": {
+        "en": "When does a skunk get its stripes?",
+        "vi": "Chồn hôi có sọc từ khi nào?"
+      },
+      "choices": [
+        {
+          "en": "When it is very old",
+          "vi": "Khi đã rất già"
+        },
+        {
+          "en": "It is born with them",
+          "vi": "Từ lúc mới sinh"
+        },
+        {
+          "en": "After its first swim",
+          "vi": "Sau lần bơi đầu tiên"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Every skunk has some stripes from the very start.",
+        "vi": "Con chồn hôi nào cũng có sọc ngay từ đầu."
+      }
+    }
+  ],
+  "related": [
+    "how-porcupines-defend",
+    "how-you-smell",
+    "how-hedgehogs-roll-up",
+    "how-dogs-smell-the-world"
+  ],
+  "sources": [
+    {
+      "title": "US National Park Service: Striped skunk",
+      "url": "https://www.nps.gov/articles/species-spotlight-striped-skunk.htm"
+    },
+    {
+      "title": "Texas Parks and Wildlife: Skunks",
+      "url": "https://tpwd.texas.gov/publications/nonpwdpubs/introducing_mammals/skunks"
+    },
+    {
+      "title": "Minnesota Department of Natural Resources: Striped skunk",
+      "url": "https://dnr.state.mn.us/mammals/stripedskunk.html"
+    },
+    {
+      "title": "University of Bristol, Molecule of the Month: Skunk spray",
+      "url": "https://www.chm.bris.ac.uk/motm/skunk-spray/skunkh.htm"
+    },
+    {
+      "title": "PBS NOVA: The chemistry of skunk spray",
+      "url": "https://www.pbs.org/wgbh/nova/nature/chemistry-skunk.html"
+    },
+    {
+      "title": "Wikipedia: Skunk",
+      "url": "https://en.wikipedia.org/wiki/Skunk"
+    }
+  ]
+}
