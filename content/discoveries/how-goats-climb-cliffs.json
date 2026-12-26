@@ -12,11 +12,14 @@
     "vi": "Móng của chúng vừa kẹp, vừa bám, lại vừa phanh được."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "Two white mountain goats stand on a stony ridge high in the mountains",
+      "vi": "Hai con dê núi lông trắng đứng trên sống núi đầy đá ở vùng cao"
+    },
+    "credit": "Jeff Drahota, US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/mountain-goats"
   },
   "guess": {
     "question": {
@@ -33,8 +36,8 @@
         "vi": "Mật ong dính ở chân"
       },
       {
-        "en": "Long claws like a cat's",
-        "vi": "Vuốt dài như của mèo"
+        "en": "Long, sharp claws like a cat's",
+        "vi": "Bộ vuốt dài và sắc như của mèo"
       }
     ],
     "correct": 0,

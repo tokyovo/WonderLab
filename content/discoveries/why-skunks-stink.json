@@ -12,11 +12,14 @@
     "vi": "Con vật chỉ to bằng con mèo mà khiến cả gấu cũng phải quay đầu."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "Old ink drawing of a striped skunk with a bushy black and white tail, sniffing the ground",
+      "vi": "Tranh mực cổ vẽ con chồn hôi sọc, đuôi xù đen trắng, đang ngửi mặt đất"
+    },
+    "credit": "Louis Agassiz Fuertes, US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/striped-skunk"
   },
   "guess": {
     "question": {

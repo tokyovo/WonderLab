@@ -12,11 +12,14 @@
     "vi": "Hành lang nhà nó cũng là cái bẫy, và bữa tối cứ thế rơi vào."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "A star-nosed mole with pink feelers around its nose and big digging claws",
+      "vi": "Chuột chũi mũi sao với những xúc tu hồng quanh mũi và bộ móng to để đào đất"
+    },
+    "credit": "Gerhold and others, PLOS ONE (2013)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0055001"
   },
   "guess": {
     "question": {

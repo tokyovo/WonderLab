@@ -12,11 +12,14 @@
     "vi": "Nhím gai mặc sẵn một chiếc túi ngủ, và tự kéo được dây rút."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "A hedgehog in the grass among small white flowers",
+      "vi": "Con nhím gai trên bãi cỏ giữa những bông hoa trắng nhỏ"
+    },
+    "credit": "Bigul Malayi",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://wordpress.org/photos/photo/34564fee59/"
   },
   "guess": {
     "question": {

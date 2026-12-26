@@ -12,11 +12,14 @@
     "vi": "Trông như quả thông biết đi, và nó có một mẹo rất hay."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "A pangolin covered in scales climbs along a branch",
+      "vi": "Con tê tê phủ đầy vảy đang bò trên cành cây"
+    },
+    "credit": "Frank Kohn, US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/pangolin"
   },
   "guess": {
     "question": {
@@ -105,7 +108,7 @@
           "vi": "Bộ vuốt trước rất khỏe"
         },
         {
-          "en": "Its big back teeth",
+          "en": "Its big, flat back teeth",
           "vi": "Những chiếc răng hàm to"
         },
         {
@@ -126,16 +129,16 @@
       },
       "choices": [
         {
-          "en": "Its tail",
-          "vi": "Cái đuôi"
+          "en": "Its long tail",
+          "vi": "Cái đuôi dài"
         },
         {
           "en": "Its soft tummy",
           "vi": "Cái bụng mềm"
         },
         {
-          "en": "Its back",
-          "vi": "Cái lưng"
+          "en": "Its broad back",
+          "vi": "Cái lưng rộng"
         }
       ],
       "correct": 1,

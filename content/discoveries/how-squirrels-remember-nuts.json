@@ -12,11 +12,14 @@
     "vi": "Một mùa thu, hàng nghìn chỗ giấu, mà chẳng có tấm bản đồ nào."
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "TODO",
-      "vi": "TODO"
-    }
+      "en": "A grey squirrel sits up in the grass and looks around",
+      "vi": "Con sóc xám ngồi thẳng trên bãi cỏ và nhìn quanh"
+    },
+    "credit": "Michelle Frechette",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://wordpress.org/photos/photo/3646a5916d/"
   },
   "guess": {
     "question": {
@@ -101,7 +104,7 @@
       },
       "choices": [
         {
-          "en": "It shares its nut",
+          "en": "It shares its nut fairly",
           "vi": "Nó chia hạt cho bạn"
         },
         {
@@ -130,8 +133,8 @@
           "vi": "Mỗi loại hạt có một khu riêng"
         },
         {
-          "en": "Big nuts are thrown away",
-          "vi": "Hạt to bị vứt đi"
+          "en": "Big nuts are thrown in the river",
+          "vi": "Hạt to bị vứt xuống sông"
         },
         {
           "en": "All go into one big hole",
