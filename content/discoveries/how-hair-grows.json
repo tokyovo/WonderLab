@@ -1,0 +1,204 @@
+{
+  "slug": "how-hair-grows",
+  "category": "human_body",
+  "color": "sky",
+  "icon": "💇",
+  "title": {
+    "en": "How hair grows",
+    "vi": "Tóc mọc như thế nào?"
+  },
+  "hook": {
+    "en": "Snip, snip! Why doesn't it hurt when somebody cuts your hair?",
+    "vi": "Xoẹt, xoẹt! Sao người ta cắt tóc mà bạn chẳng thấy đau?"
+  },
+  "search": {
+    "en": [
+      "haircut",
+      "head",
+      "root",
+      "shaving",
+      "keratin",
+      "strands",
+      "braids"
+    ],
+    "vi": [
+      "cắt tóc",
+      "mái đầu",
+      "chân tóc",
+      "cạo râu",
+      "keratin",
+      "sợi tóc",
+      "rụng tóc"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of three hairs in enlarged skin. Two sit deep down on a dark red bulb linked to a blood vessel. The third is resting higher up.",
+      "vi": "Hình vẽ ba sợi tóc trong lớp da phóng to. Hai sợi cắm sâu, chân là một củ đỏ sẫm nối với mạch máu. Sợi thứ ba đang nghỉ, nằm cao hơn."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Put a dot of paint on a hair, right at your head. Where is the dot after a month?",
+      "vi": "Chấm một chấm màu lên sợi tóc, sát da đầu. Một tháng sau, chấm ấy ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "Still right at your head",
+        "vi": "Vẫn nằm sát da đầu"
+      },
+      {
+        "en": "At the very tip of the hair",
+        "vi": "Lên tận ngọn sợi tóc"
+      },
+      {
+        "en": "A little way up",
+        "vi": "Xa da đầu một chút"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Hair grows from below, at the root. The old part gets moved up, about a centimeter a month.",
+      "vi": "Tóc mọc từ dưới, ở chân tóc. Phần cũ được đẩy lên, khoảng một xentimét mỗi tháng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Every hair sits in a tiny pit in your skin. At the bottom, new hair is made. It pushes out bit by bit, like a very slow noodle.\n\nThe part that you can see is not alive. That is why cutting it does not hurt. But if somebody pulls it, ouch! There are nerves around the root.\n\nIn a month, hair grows about as much as your little fingernail is wide.\n\nSome hairs fall out every day. No worry! New ones are already growing.",
+      "explorer": "You have around a hundred thousand hairs on your head. Each one grows out of a small tube in the skin, called a follicle. At the bottom sits a bulb with blood vessels. Cells divide there all the time. They fill up with tough keratin, press together, die and become hair.\n\nOn the head, a hair grows for years, about one centimeter a month. Then it rests for a few months, falls out and makes room for a new one. Most of your hairs are growing right now, and only a few are resting. Fifty to a hundred falling out each day is normal.\n\nEyelashes stop after about a month. That is why they never hang down to your chin.\n\nDoes hair grow back thicker after shaving? No. The razor only cuts the dead part. A new hair has a fine tip, but a cut one is blunt, so it feels like stubble.",
+      "adult": "How long your hair can get depends less on its speed than on its patience. On the head, a hair stays in its growing phase for up to six years or even longer, and after that it drops out, whether it has been cut or not. In eyebrows and on the arms, the phase lasts only about a month. In 2004 a Chinese woman's hair was measured at more than five and a half meters. Her follicles must have kept going for decades.\n\nThe speed differs too. A study of 2,249 young adults from all over the world found clear differences between regions, between people, and even between places on the same head. One centimeter a month is simply a handy average.\n\nThe story about shaving was tested as early as 1928. An American researcher had four men shave under strict rules and then studied the hairs. Neither thickness, color nor speed had changed.\n\nIt is normal to lose 50 to 100 hairs a day, and more for a while after an illness or great stress. If bald patches appear, or a lot of hair suddenly comes out, a doctor should look for the cause. Losing hair is nobody's fault, and it does not make anyone less.",
+      "deep_dive": "Textbooks usually describe hair growth as pushing. Cells in the bulb divide, the new ones need space, and so the finished hair is pressed upward, like toothpaste out of a tube. In 2025 a team from a cosmetics company and a London university published pictures that do not quite fit.\n\nThey kept human hair follicles alive in the laboratory and filmed single cells in three dimensions. The layer around the hair, the outer sheath, turned out to be anything but a quiet wall. Its cells moved downward in a spiral while the hair moved up. Then came the decisive test. The researchers blocked cell division, and in other follicles they cut the bulb off altogether. If hair is only pushed, it should have stopped soon. But it went on moving for many hours. When they disturbed the protein that cells use for moving, growth slowed down a lot.\n\nFrom this they conclude that the sheath helps to pull the hair out, a little like hands pulling on a rope. It is a model based on follicles in a dish, in their growing phase. Whether it works exactly like that on a living head still has to be shown. But it is a nice example of how even a hair can surprise us.\n\nThe follicle is remarkable in other ways too. It is one of the few organs that take themselves apart and rebuild themselves again and again throughout life. When a hair has finished growing, the lower part of the follicle shrinks within about two weeks. After the rest, stem cells higher up in the wall start a new round.\n\nIn many animals, the hairs do this together, and we call it molting. On human heads, each hair keeps its own calendar. That is lucky. Otherwise we would all be bald for a few months every few years."
+    },
+    "vi": {
+      "kids": "Mỗi sợi tóc nằm trong một cái hố tí hon trên da. Dưới đáy hố, tóc mới được làm ra. Nó nhích lên từng chút một, như một sợi mì cực kỳ chậm chạp.\n\nPhần tóc bạn nhìn thấy không còn sống. Vì thế cắt tóc chẳng đau. Nhưng nếu ai giật tóc thì ái! Quanh chân tóc có dây thần kinh mà.\n\nMỗi tháng, tóc dài thêm chừng bằng bề ngang móng tay út của bạn.\n\nNgày nào cũng có vài sợi rụng. Đừng lo! Tóc mới đang mọc rồi.",
+      "explorer": "Trên đầu bạn có chừng một trăm nghìn sợi tóc. Mỗi sợi mọc lên từ một cái ống nhỏ trong da, gọi là nang tóc. Dưới đáy có một cái củ với các mạch máu. Tế bào ở đó liên tục phân chia. Chúng chứa đầy keratin dai chắc, ép sát vào nhau, chết đi và thành tóc.\n\nTrên đầu, một sợi tóc mọc suốt nhiều năm, mỗi tháng khoảng một xentimét. Rồi nó nghỉ vài tháng, rụng xuống và nhường chỗ cho sợi mới. Ngay lúc này, phần lớn tóc của bạn đang mọc, chỉ một ít đang nghỉ. Mỗi ngày rụng năm mươi đến một trăm sợi là bình thường.\n\nLông mi chỉ mọc chừng một tháng là dừng. Vì vậy chúng chẳng bao giờ dài xuống tận cằm.\n\nCạo đi thì tóc mọc lại dày hơn à? Không đâu. Dao cạo chỉ cắt phần đã chết. Sợi tóc mới có ngọn mảnh, còn sợi bị cắt thì cụt đầu, nên sờ thấy lởm chởm.",
+      "adult": "Tóc bạn dài được đến đâu, điều đó phụ thuộc vào lòng kiên nhẫn của nó nhiều hơn là tốc độ. Trên đầu, một sợi tóc ở trong giai đoạn mọc đến sáu năm hoặc lâu hơn nữa, sau đó nó rụng, dù có được cắt hay không. Ở lông mày và lông tay, giai đoạn này chỉ kéo dài khoảng một tháng. Năm 2004, người ta đo tóc của một phụ nữ Trung Quốc được hơn năm mét rưỡi. Hẳn các nang tóc của bà đã làm việc bền bỉ suốt mấy chục năm.\n\nTốc độ cũng khác nhau. Một nghiên cứu trên 2.249 người trẻ khắp thế giới thấy rõ khác biệt giữa các vùng, giữa người này với người kia, thậm chí giữa các chỗ trên cùng một mái đầu. Một xentimét mỗi tháng chỉ là con số trung bình cho dễ nhớ.\n\nChuyện cạo râu tóc đã được kiểm tra từ năm 1928. Một nhà nghiên cứu Mỹ nhờ bốn người đàn ông cạo râu theo quy định nghiêm ngặt rồi xem xét từng sợi. Độ dày, màu sắc và tốc độ đều không thay đổi.\n\nMỗi ngày rụng 50 đến 100 sợi là bình thường, và có thể nhiều hơn một thời gian sau khi ốm hay căng thẳng nặng. Nếu xuất hiện những mảng trống, hoặc tóc bỗng rụng rất nhiều, nên đi khám để tìm nguyên nhân. Rụng tóc không phải lỗi của ai, và cũng chẳng làm ai kém đi chút nào.",
+      "deep_dive": "Sách giáo khoa thường mô tả tóc mọc nhờ bị đẩy. Tế bào trong củ tóc phân chia, tế bào mới cần chỗ, thế là phần tóc đã xong bị ép lên trên, như kem đánh răng trào khỏi tuýp. Năm 2025, một nhóm gồm người của một hãng mỹ phẩm và một trường đại học ở London công bố những hình ảnh không khớp hẳn với điều đó.\n\nHọ giữ cho nang tóc người sống trong phòng thí nghiệm và quay phim từng tế bào trong không gian ba chiều. Lớp bao quanh sợi tóc, gọi là bao ngoài, hóa ra không phải bức tường nằm yên. Tế bào của nó xoáy xuống dưới, trong khi sợi tóc đi lên. Rồi đến phép thử quyết định. Các nhà nghiên cứu chặn việc phân chia tế bào, còn ở những nang khác thì cắt hẳn củ tóc đi. Nếu tóc chỉ bị đẩy, đáng lẽ nó phải sớm dừng lại. Vậy mà nó vẫn đi lên thêm nhiều giờ. Khi họ làm rối loại protein mà tế bào dùng để di chuyển, tóc mọc chậm hẳn.\n\nTừ đó họ kết luận rằng lớp bao giúp kéo sợi tóc ra, hơi giống những bàn tay kéo dây thừng. Đây là một mô hình dựa trên các nang tóc nuôi trong đĩa, ở giai đoạn đang mọc. Trên một cái đầu sống có đúng y như vậy không thì còn phải chứng minh. Nhưng đó là ví dụ thú vị cho thấy đến một sợi tóc cũng làm ta ngạc nhiên được.\n\nNang tóc còn đặc biệt ở những điểm khác. Nó là một trong số ít cơ quan suốt đời cứ tự tháo dỡ rồi tự xây lại. Khi sợi tóc mọc xong, phần dưới của nang co lại trong khoảng hai tuần. Nghỉ xong, các tế bào gốc nằm cao hơn trên thành nang lại bắt đầu một vòng mới.\n\nỞ nhiều loài vật, lông làm việc này cùng một lúc, và ta gọi đó là thay lông. Trên đầu người, mỗi sợi tóc giữ một cuốn lịch riêng. Thật may. Nếu không, cứ vài năm tất cả chúng ta lại trọc đầu mất mấy tháng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Eyelashes grow for only about a month. Hair on your head can keep growing for years.",
+    "vi": "Lông mi chỉ mọc khoảng một tháng. Còn tóc trên đầu bạn có thể mọc suốt nhiều năm."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "follicle",
+        "vi": "nang tóc"
+      },
+      "meaning": {
+        "en": "The tiny pit in the skin that a hair grows out of.",
+        "vi": "Cái hố tí hon trên da, nơi sợi tóc mọc lên."
+      }
+    },
+    {
+      "term": {
+        "en": "keratin",
+        "vi": "keratin"
+      },
+      "meaning": {
+        "en": "The tough stuff that hair and nails are made of.",
+        "vi": "Chất dai chắc làm nên tóc và móng."
+      }
+    },
+    {
+      "term": {
+        "en": "root",
+        "vi": "chân tóc"
+      },
+      "meaning": {
+        "en": "The bottom end of a hair, deep in the skin.",
+        "vi": "Đầu dưới của sợi tóc, nằm sâu trong da."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why doesn't a haircut hurt?",
+        "vi": "Vì sao cắt tóc không đau?"
+      },
+      "choices": [
+        {
+          "en": "The hair you see is not alive",
+          "vi": "Phần ấy không còn sống"
+        },
+        {
+          "en": "Scissors are too small",
+          "vi": "Vì cái kéo quá nhỏ"
+        },
+        {
+          "en": "Your hair is asleep at the hairdresser's",
+          "vi": "Vì vào tiệm là tóc ngủ hết cả"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The living part sits deep in the skin.",
+        "vi": "Phần sống nằm sâu trong da."
+      }
+    },
+    {
+      "question": {
+        "en": "Which hairs stop growing after about a month?",
+        "vi": "Loại lông tóc nào mọc khoảng một tháng là dừng?"
+      },
+      "choices": [
+        {
+          "en": "The hair on your head",
+          "vi": "Tóc trên đầu"
+        },
+        {
+          "en": "Your eyelashes",
+          "vi": "Lông mi"
+        },
+        {
+          "en": "All the hairs of your body",
+          "vi": "Mọi sợi trên người"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "That is why they stay short.",
+        "vi": "Vì vậy chúng luôn ngắn."
+      }
+    }
+  ],
+  "related": [
+    "why-hair-turns-gray",
+    "why-hair-curls",
+    "why-nails-grow",
+    "why-eyebrows-exist"
+  ],
+  "sources": [
+    {
+      "title": "DermNet: How hair grows and falls out",
+      "url": "https://dermnetnz.org/topics/hair-loss"
+    },
+    {
+      "title": "American Academy of Dermatology: Hair shedding",
+      "url": "https://www.aad.org/public/diseases/hair-loss/insider/shedding"
+    },
+    {
+      "title": "Tissot and others 2025: Is hair pulled up?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12638305/"
+    },
+    {
+      "title": "Loussouarn and others 2016: Hair around the world",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27019510/"
+    },
+    {
+      "title": "Scientific American: Shaving and hair",
+      "url": "https://www.scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker/"
+    },
+    {
+      "title": "Wikipedia: Human hair growth",
+      "url": "https://en.wikipedia.org/wiki/Human_hair_growth"
+    },
+    {
+      "title": "Wikipedia: Long hair",
+      "url": "https://en.wikipedia.org/wiki/Long_hair"
+    }
+  ]
+}
