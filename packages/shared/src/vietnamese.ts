@@ -44,7 +44,7 @@ const SPELLINGS: readonly Spelling[] = [
   { write: "nitrate", not: ["nitrat"] },
   { write: "DNA", not: ["ADN"] },
   { write: "enzyme", not: ["enzym", "enzim", "en-zim"] },
-  { write: "neuron", not: ["nơron", "nơ-ron"] },
+  { write: "neuron", not: ["nơron", "nơ-ron", "nơ ron"] },
   { write: "radar", not: ["ra-đa", "ra đa"] },
   { write: "ô tô", not: ["ô-tô", "xe hơi"] },
   { write: "chuột túi", not: ["kăng-gu-ru", "căng-gu-ru"] },
