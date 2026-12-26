@@ -459,7 +459,7 @@ export const PHASE1_ENRICHMENTS: Record<string, TopicEnrichment> = {
     vocabulary: [
       vocab("rem", "REM sleep", "giấc ngủ REM", "A sleep stage with rapid eye movements, when vivid dreams are common.", "Giai đoạn ngủ mà mắt chuyển động nhanh, cũng là lúc hay có những giấc mơ sống động."),
       vocab("memory", "memory", "ký ức", "Dreams may help the brain sort and store the day's experiences.", "Giấc mơ có thể giúp não sắp xếp và lưu lại những trải nghiệm trong ngày."),
-      vocab("neuron", "neuron", "nơ-ron", "A nerve cell that carries signals in the brain.", "Tế bào thần kinh mang tín hiệu trong não."),
+      vocab("neuron", "neuron", "neuron", "A nerve cell that carries signals in the brain.", "Tế bào thần kinh mang tín hiệu trong não."),
     ],
     myth: {
       en: { myth: "Dreams happen only for a split second when you wake.", reality: "Dreams unfold during sleep, especially REM, and can last many minutes." },

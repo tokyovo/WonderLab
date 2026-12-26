@@ -335,7 +335,7 @@ export const whySaturnHasFlatRings = defineTopic({
           "Vành đai còn trẻ hay già bằng Sao Thổ vẫn đang được tranh luận, và mưa vành đai đang rút dần vật chất của chúng.",
         ],
         didYouKnow:
-          "Năm 2009, kính viễn vọng không gian Spitzer của NASA phát hiện một vành đai khổng lồ và rất mờ, nằm xa ngoài các vành chính. Vành này gắn với vệ tinh Phoebe và nghiêng khoảng 27 độ so với các vành chính.",
+          "Năm 2009, kính thiên văn không gian Spitzer của NASA phát hiện một vành đai khổng lồ và rất mờ, nằm xa ngoài các vành chính. Vành này gắn với vệ tinh Phoebe và nghiêng khoảng 27 độ so với các vành chính.",
         quiz: {
           question: "Vì sao các hạt trong vành chính của Sao Thổ không kết lại thành một vệ tinh?",
           choices: [
