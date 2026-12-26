@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "What pushes the heavy stones along?",
-      "vi": "Thứ gì đẩy những hòn đá nặng ấy đi?"
+      "en": "On cold days, ice pushes these heavy stones along. How thick is the ice?",
+      "vi": "Vào những ngày lạnh, băng đẩy những hòn đá nặng này đi. Lớp băng dày cỡ nào?"
     },
     "choices": [
       {
-        "en": "Desert foxes at night",
-        "vi": "Cáo sa mạc vào ban đêm"
+        "en": "As thick as a mattress",
+        "vi": "Dày như một tấm nệm"
       },
       {
-        "en": "Very strong earthquakes",
-        "vi": "Những trận động đất rất mạnh"
+        "en": "As tall as a house",
+        "vi": "Cao bằng một ngôi nhà"
       },
       {
-        "en": "Thin sheets of ice",
-        "vi": "Những tấm băng mỏng"
+        "en": "As thin as window glass",
+        "vi": "Mỏng như kính cửa sổ"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "On a few cold days the dry lake holds water and ice. The wind moves the ice, and the ice moves the stones.",
-      "vi": "Vào vài ngày lạnh, lòng hồ cạn có nước và băng. Gió đẩy băng, băng đẩy đá."
+      "en": "It is only a few millimetres thick, but the sheets are very wide.",
+      "vi": "Băng chỉ dày vài milimét, nhưng mỗi tấm lại rất rộng."
     }
   },
   "body": {
@@ -117,27 +117,27 @@
   "quiz": [
     {
       "question": {
-        "en": "How thick is the ice that pushes the stones?",
-        "vi": "Lớp băng đẩy đá dày cỡ nào?"
+        "en": "How long may a stone lie still before its next trip?",
+        "vi": "Một hòn đá có thể nằm im bao lâu rồi mới đi tiếp?"
       },
       "choices": [
         {
-          "en": "As thin as window glass",
-          "vi": "Mỏng như kính cửa sổ"
+          "en": "Ten years or more",
+          "vi": "Hơn mười năm"
         },
         {
-          "en": "As tall as a house",
-          "vi": "Cao bằng ngôi nhà"
+          "en": "About one hour",
+          "vi": "Khoảng một tiếng"
         },
         {
-          "en": "As thick as a soft mattress",
-          "vi": "Dày như một tấm nệm êm"
+          "en": "Just one night",
+          "vi": "Chỉ một đêm"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "It is only a few millimetres thick, but the sheets are very wide.",
-        "vi": "Băng chỉ dày vài milimét, nhưng mỗi tấm lại rất rộng."
+        "en": "It needs water, ice and wind at the same time, and that is rare.",
+        "vi": "Phải có cả nước, băng và gió cùng lúc, mà chuyện đó rất hiếm."
       }
     },
     {

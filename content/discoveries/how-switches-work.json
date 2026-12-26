@@ -37,26 +37,26 @@
   },
   "guess": {
     "question": {
-      "en": "What have people made more of than anything else?",
-      "vi": "Con người đã làm ra thứ gì nhiều nhất?"
+      "en": "People have made more of one tiny switch than of anything else. Where is it?",
+      "vi": "Có một loại công tắc tí hon được làm ra nhiều hơn mọi thứ khác. Nó nằm ở đâu?"
     },
     "choices": [
       {
-        "en": "Switches in computer chips",
-        "vi": "Công tắc trong chip máy tính"
+        "en": "In phones and computers",
+        "vi": "Trong điện thoại, máy tính"
       },
       {
-        "en": "Red bricks for building houses",
-        "vi": "Những viên gạch đỏ để xây nhà"
+        "en": "Inside glowing light bulbs",
+        "vi": "Trong bóng đèn đang sáng"
       },
       {
-        "en": "Paper clips",
-        "vi": "Kẹp giấy"
+        "en": "In the batteries of toys",
+        "vi": "Trong pin của đồ chơi"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "They are called transistors. One chip the size of a fingernail can hold billions of them!",
+      "en": "These switches are called transistors. One chip the size of a fingernail can hold billions of them!",
       "vi": "Chúng tên là bóng bán dẫn, hay transistor. Một con chip bằng móng tay có thể chứa hàng tỉ cái!"
     }
   },

@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "How does a seat belt know that the car is braking hard?",
-      "vi": "Làm sao dây an toàn biết xe đang phanh gấp?"
+      "en": "In 1959 a car company brought out today's kind of seat belt. What did it do with the idea?",
+      "vi": "Năm 1959, một hãng ô tô đưa ra loại dây an toàn ngày nay. Hãng làm gì với ý tưởng ấy?"
     },
     "choices": [
       {
-        "en": "It hears the driver shout",
-        "vi": "Nó nghe thấy tiếng người lái kêu to"
+        "en": "It kept it secret for years",
+        "vi": "Giữ bí mật suốt nhiều năm"
       },
       {
-        "en": "It can see the road ahead",
-        "vi": "Nó nhìn thấy con đường phía trước"
+        "en": "It sold it only to the police",
+        "vi": "Chỉ bán cho xe của cảnh sát"
       },
       {
-        "en": "A little weight inside swings",
-        "vi": "Một vật nặng nhỏ bên trong lắc đi"
+        "en": "It let others use it for free",
+        "vi": "Cho các hãng khác dùng miễn phí"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "When the car brakes, the weight swings forward and blocks the reel of the belt.",
-      "vi": "Khi xe phanh, vật nặng lắc về phía trước và chặn cuộn dây lại."
+      "en": "All other carmakers were allowed to build the belt too, without paying.",
+      "vi": "Mọi hãng ô tô khác đều được làm loại dây ấy mà không phải trả tiền."
     }
   },
   "body": {

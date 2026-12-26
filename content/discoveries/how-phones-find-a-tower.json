@@ -8,8 +8,8 @@
     "vi": "Điện thoại tìm trạm sóng thế nào?"
   },
   "hook": {
-    "en": "When someone calls you, many towers call out for your phone at once!",
-    "vi": "Khi có người gọi bạn, nhiều trạm sóng cùng lúc cất tiếng tìm điện thoại của bạn!"
+    "en": "Your mobile phone is really a radio, and it always looks for the tower it hears best.",
+    "vi": "Điện thoại di động thật ra là chiếc radio, luôn tìm trạm sóng mà nó nghe rõ nhất."
   },
   "search": {
     "en": [
@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "You are phoning in a moving car. What happens to the call on the way?",
-      "vi": "Bạn đang gọi điện trên ô tô đang chạy. Dọc đường, cuộc gọi ra sao?"
+      "en": "Grandma calls you. How do the towers find your phone?",
+      "vi": "Bà gọi cho bạn. Các trạm sóng tìm điện thoại của bạn bằng cách nào?"
     },
     "choices": [
       {
-        "en": "One tower stretches after you",
-        "vi": "Một trạm vươn dài theo bạn"
+        "en": "Many call out, and it answers",
+        "vi": "Nhiều trạm cùng gọi, và nó đáp lại"
       },
       {
-        "en": "It is passed from tower to tower",
-        "vi": "Nó được chuyền từ trạm này sang trạm kia"
+        "en": "Cameras on them spot you",
+        "vi": "Máy quay trên trạm nhìn thấy bạn"
       },
       {
-        "en": "The road carries your voice along",
-        "vi": "Con đường mang giọng nói của bạn đi theo"
+        "en": "Grandma's phone knows where you are",
+        "vi": "Điện thoại của bà biết bạn ở đâu"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
-      "en": "Each tower looks after only its own piece of land. Then the next one takes over, like in a relay race.",
-      "vi": "Mỗi trạm chỉ lo phần đất của mình. Rồi trạm kế tiếp nhận lấy, như trong cuộc chạy tiếp sức."
+      "en": "Many towers ask at once: \"Are you here?\" Only your phone answers.",
+      "vi": "Nhiều trạm cùng hỏi: \"Bạn có ở đây không?\" Chỉ điện thoại của bạn đáp lại."
     }
   },
   "body": {
@@ -114,27 +114,27 @@
   "quiz": [
     {
       "question": {
-        "en": "Grandma calls you. How do the towers find your phone?",
-        "vi": "Bà gọi cho bạn. Các trạm sóng tìm điện thoại của bạn bằng cách nào?"
+        "en": "You are phoning in a moving car. What happens to the call on the way?",
+        "vi": "Bạn đang gọi điện trên ô tô đang chạy. Dọc đường, cuộc gọi ra sao?"
       },
       "choices": [
         {
-          "en": "They look for you with cameras",
-          "vi": "Chúng tìm bạn bằng máy quay"
+          "en": "One tower stretches after you",
+          "vi": "Một trạm vươn dài theo bạn"
         },
         {
-          "en": "A bird shows them the way",
-          "vi": "Một chú chim chỉ đường cho chúng"
+          "en": "It is passed from tower to tower",
+          "vi": "Nó được chuyền từ trạm này sang trạm kia"
         },
         {
-          "en": "They ask by radio, and it answers",
-          "vi": "Chúng hỏi bằng sóng, và nó đáp lại"
+          "en": "The road carries your voice along",
+          "vi": "Con đường mang giọng nói của bạn đi theo"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Many towers ask at once, but only your phone answers.",
-        "vi": "Nhiều trạm cùng hỏi, nhưng chỉ điện thoại của bạn đáp lại."
+        "en": "Each tower looks after only its own piece of land. Then the next one takes over, like in a relay race.",
+        "vi": "Mỗi trạm chỉ lo phần đất của mình. Rồi trạm kế tiếp nhận lấy, như trong cuộc chạy tiếp sức."
       }
     },
     {

@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "What do red-shanked doucs eat most?",
-      "vi": "Voọc chà vá chân nâu ăn gì nhiều nhất?"
+      "en": "This monkey has a very big tummy. What is inside?",
+      "vi": "Loài khỉ này có cái bụng rất to. Bên trong có gì?"
     },
     "choices": [
       {
-        "en": "Young leaves",
-        "vi": "Lá non"
+        "en": "Water for the dry season",
+        "vi": "Nước để dành cho mùa khô"
       },
       {
-        "en": "Fish and crabs",
-        "vi": "Cá và cua"
+        "en": "A stomach with several rooms",
+        "vi": "Dạ dày có nhiều ngăn"
       },
       {
-        "en": "Mice",
-        "vi": "Chuột"
+        "en": "Air, so that it can float",
+        "vi": "Không khí để nổi trên nước"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "They pick them high in the trees and also like buds and fruit.",
-      "vi": "Chúng hái lá trên cây cao, và thích cả chồi lẫn quả."
+      "en": "Leaves are hard to digest. In the stomach, bacteria help to break them down, as in a cow.",
+      "vi": "Lá cây rất khó tiêu. Trong dạ dày, vi khuẩn lên men thức ăn dai, giống như ở bò."
     }
   },
   "body": {

@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "What did builders in Mohenjo-daro put under the streets 4,500 years ago?",
-      "vi": "4.500 năm trước, thợ xây ở Mohenjo-daro đặt gì dưới lòng đường?"
+      "en": "We call this city Mohenjo-daro. What did the people who lived there call it?",
+      "vi": "Chúng ta gọi thành phố này là Mohenjo-daro. Còn cư dân ngày xưa gọi nó là gì?"
     },
     "choices": [
       {
-        "en": "Drains for dirty water",
-        "vi": "Cống thoát nước bẩn"
+        "en": "Mohenjo-daro, just like us",
+        "vi": "Cũng là Mohenjo-daro"
       },
       {
-        "en": "Tunnels for the soldiers",
-        "vi": "Đường hầm cho binh lính"
+        "en": "The City of 700 Wells",
+        "vi": "Thành phố 700 Giếng"
       },
       {
-        "en": "Rooms full of gold",
-        "vi": "Những căn phòng đầy vàng"
+        "en": "Nobody knows",
+        "vi": "Không ai biết"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "Dirty water ran from the bathrooms into brick drains. They had covers, much like drains today.",
-      "vi": "Nước bẩn chảy từ phòng tắm ra cống xây bằng gạch. Cống có nắp đậy, rất giống cống ngày nay."
+      "en": "Mohenjo-daro is a modern name and means \"Mound of the Dead\". The writing of the old city has never been read.",
+      "vi": "Mohenjo-daro là tên do người đời sau đặt, nghĩa là \"Gò của người chết\". Chữ viết của thành phố đến nay vẫn chưa ai đọc được."
     }
   },
   "body": {

@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "Why did scientists build a tiny car for rats?",
-      "vi": "Vì sao các nhà khoa học làm chiếc xe tí hon cho chuột?"
+      "en": "Rats learned to drive a tiny car. Which ones became the best drivers?",
+      "vi": "Chuột học lái chiếc xe tí hon. Những con nào lái giỏi nhất?"
     },
     "choices": [
       {
-        "en": "To take them quickly to the vet",
-        "vi": "Để chở chúng thật nhanh đến thú y"
+        "en": "Rats with lots to explore",
+        "vi": "Những con có nhiều thứ khám phá"
       },
       {
-        "en": "To see how they learn",
-        "vi": "Để xem chúng học ra sao"
+        "en": "Rats that got the most sleep",
+        "vi": "Những con được ngủ nhiều nhất"
       },
       {
-        "en": "To win a race",
-        "vi": "Để thắng cuộc đua"
+        "en": "The biggest and strongest rats",
+        "vi": "Những con to và khỏe nhất"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
-      "en": "Driving is new for every rat, so it is a good test of learning.",
-      "vi": "Lái xe là việc mới với mọi con chuột, nên rất hợp để thử sức học."
+      "en": "They lived among things to climb and explore. That seems to be good for learning.",
+      "vi": "Chúng sống giữa nhiều đồ để leo trèo, khám phá. Điều đó dường như giúp học tốt hơn."
     }
   },
   "body": {
@@ -141,27 +141,27 @@
     },
     {
       "question": {
-        "en": "Which rats learned to drive best?",
-        "vi": "Những con chuột nào học lái giỏi nhất?"
+        "en": "How did a rat make its car roll?",
+        "vi": "Chuột làm cho xe lăn bánh bằng cách nào?"
       },
       "choices": [
         {
-          "en": "Rats that slept all day",
-          "vi": "Những con ngủ cả ngày"
+          "en": "It squeaked very loudly",
+          "vi": "Kêu chít chít thật to"
         },
         {
-          "en": "Rats in an empty cage",
-          "vi": "Những con sống trong chuồng trống trơn"
+          "en": "It touched a metal bar",
+          "vi": "Chạm vào thanh kim loại"
         },
         {
-          "en": "Rats with lots to explore",
-          "vi": "Những con có nhiều thứ khám phá"
+          "en": "It ran inside a wheel",
+          "vi": "Chạy trong một cái vòng"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Climbing and exploring seem to be good for learning.",
-        "vi": "Leo trèo và khám phá dường như giúp học tốt hơn."
+        "en": "The bars were at the front of the car. The rats found out by trying.",
+        "vi": "Các thanh ấy ở phía trước xe. Chuột thử đủ kiểu rồi tự tìm ra."
       }
     }
   ],

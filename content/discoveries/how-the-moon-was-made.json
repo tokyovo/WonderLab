@@ -9,7 +9,7 @@
   },
   "hook": {
     "en": "Our quiet Moon probably had a very loud beginning.",
-    "vi": "Mặt Trăng hiền hòa có lẽ đã ra đời trong một cú va chạm dữ dội."
+    "vi": "Mặt Trăng lặng lẽ của chúng ta có lẽ đã ra đời rất ồn ào."
   },
   "search": {
     "en": [
@@ -39,27 +39,27 @@
   },
   "guess": {
     "question": {
-      "en": "Where did the Moon probably come from?",
-      "vi": "Mặt Trăng có lẽ từ đâu mà có?"
+      "en": "Astronauts brought rocks home from the Moon. What are they like inside?",
+      "vi": "Các phi hành gia mang đá từ Mặt Trăng về. Thành phần của chúng thế nào?"
     },
     "choices": [
       {
-        "en": "Pieces thrown out by a giant crash",
-        "vi": "Từ những mảnh vỡ của một vụ va chạm khổng lồ"
+        "en": "Full of frozen water",
+        "vi": "Chứa đầy nước đóng băng"
       },
       {
-        "en": "A passing world that Earth caught",
-        "vi": "Là một thiên thể bay ngang và bị Trái Đất giữ lại"
+        "en": "Like nothing else we know",
+        "vi": "Không giống thứ gì ta từng biết"
       },
       {
-        "en": "A bubble that spun off a fast Earth",
-        "vi": "Là một mẩu văng ra khi Trái Đất quay quá nhanh"
+        "en": "A lot like rocks from Earth",
+        "vi": "Rất giống đá trên Trái Đất"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "People once took all three ideas seriously. Moon rocks brought home by astronauts fit the giant crash best.",
-      "vi": "Cả ba ý này từng được các nhà khoa học xem xét. Đá Mặt Trăng do phi hành gia mang về khớp nhất với vụ va chạm khổng lồ."
+      "en": "That is a big clue. It suggests that Earth and the Moon share the same beginnings.",
+      "vi": "Đó là một manh mối lớn. Nó cho thấy Trái Đất và Mặt Trăng có chung nguồn gốc."
     }
   },
   "body": {
@@ -115,27 +115,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What are Moon rocks like inside?",
-        "vi": "Đá Mặt Trăng có thành phần như thế nào?"
+        "en": "Where did the Moon probably come from?",
+        "vi": "Mặt Trăng có lẽ từ đâu mà có?"
       },
       "choices": [
         {
-          "en": "Just like ice",
-          "vi": "Giống hệt băng"
+          "en": "Pieces thrown out by a giant crash",
+          "vi": "Từ những mảnh vỡ của một vụ va chạm khổng lồ"
         },
         {
-          "en": "Like nothing else we know",
-          "vi": "Không giống thứ gì ta từng biết"
+          "en": "A passing world that Earth caught",
+          "vi": "Là một thiên thể bay ngang và bị Trái Đất giữ lại"
         },
         {
-          "en": "A lot like rocks from Earth",
-          "vi": "Rất giống đá trên Trái Đất"
+          "en": "A bubble that spun off a fast Earth",
+          "vi": "Là một mẩu văng ra khi Trái Đất quay quá nhanh"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "why": {
-        "en": "That is a big clue. It suggests that Earth and the Moon share the same beginnings.",
-        "vi": "Đó là một manh mối lớn. Nó cho thấy Trái Đất và Mặt Trăng có chung nguồn gốc."
+        "en": "People once took all three ideas seriously. Moon rocks brought home by astronauts fit the giant crash best.",
+        "vi": "Cả ba ý này từng được các nhà khoa học xem xét. Đá Mặt Trăng do phi hành gia mang về khớp nhất với vụ va chạm khổng lồ."
       }
     },
     {
