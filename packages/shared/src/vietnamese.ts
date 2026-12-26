@@ -68,6 +68,7 @@ const SPELLINGS: readonly Spelling[] = [
   { write: "tua bin", not: ["tua-bin", "tuabin", "tuốc bin"] },
   { write: "proton", not: ["prôtôn"] },
   { write: "electron", not: ["êlectron", "êlectrôn"] },
+  { write: "hecta", not: ["héc-ta", "héc ta", "ha-ta"] },
   { write: "chuột túi", not: ["kăng-gu-ru", "căng-gu-ru"] },
 ];
 
