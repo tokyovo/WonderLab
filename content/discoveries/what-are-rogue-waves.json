@@ -1,0 +1,201 @@
+{
+  "slug": "what-are-rogue-waves",
+  "category": "nature",
+  "color": "night",
+  "icon": "🚢",
+  "title": {
+    "en": "What are rogue waves?",
+    "vi": "Sóng quái vật là gì?"
+  },
+  "hook": {
+    "en": "Sailors told of walls of water. For a long time, scientists did not believe them.",
+    "vi": "Thủy thủ kể về những bức tường nước. Suốt một thời gian dài, giới khoa học không tin."
+  },
+  "search": {
+    "en": [
+      "giant wave",
+      "monster wave",
+      "freak wave",
+      "sailors",
+      "North Sea",
+      "storm at sea",
+      "ship"
+    ],
+    "vi": [
+      "sóng khổng lồ",
+      "sóng độc",
+      "thủy thủ",
+      "Biển Bắc",
+      "bão biển",
+      "tàu biển"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A wall of water rises behind a merchant ship in the Bay of Biscay, an old black and white photo",
+      "vi": "Một bức tường nước dựng lên phía sau con tàu buôn ở vịnh Biscay, ảnh đen trắng cũ"
+    },
+    "credit": "NOAA",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wea00800,1.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What finally convinced scientists that giant single waves exist?",
+      "vi": "Điều gì cuối cùng đã khiến các nhà khoa học tin rằng có những con sóng đơn độc khổng lồ?"
+    },
+    "choices": [
+      {
+        "en": "The dream of an old ship's captain",
+        "vi": "Giấc mơ của một thuyền trưởng già"
+      },
+      {
+        "en": "A laser on a platform at sea",
+        "vi": "Máy laser trên giàn ngoài biển"
+      },
+      {
+        "en": "A message from a clever whale",
+        "vi": "Lời nhắn từ một con cá voi thông minh"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "On January 1, 1995, it measured a wave of 25.6 meters. The waves around it were about 12 meters high.",
+      "vi": "Ngày 1 tháng 1 năm 1995, máy đo được con sóng cao 25,6 mét. Các con sóng xung quanh cao khoảng 12 mét."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sailors used to tell a scary story. Out at sea, they said, a wave can suddenly rise like a wall. It is much bigger than all the others!\n\nMany people thought: that's just a tale.\n\nThen came New Year's Day 1995. On a platform in the North Sea, a laser was measuring the waves. Suddenly one came that was more than twice as high as the others. It was as tall as a house with eight floors!\n\nSo the sailors were right. Such waves are rare. They are called rogue waves.",
+      "explorer": "When is a wave a rogue wave? When it is more than twice as high as the big waves around it. So it does not even have to be gigantic. In a calm sea, a smaller wave can be one too.\n\nSailors describe them as walls of water: steep, with a deep hollow in front. They often come from another direction than the wind and the other waves. And they do not last long.\n\nHow does something like that arise? Many wave trains cross the ocean at the same time. Some are fast, some are slow. Now and then, several crests meet at exactly the same place. For a moment, they add up to one giant. Then they run apart again. Strong currents that flow against the waves can help too, for example off the coast of South Africa.\n\nRogue waves are not tsunamis. A tsunami usually comes from an earthquake under the sea and travels far.",
+      "adult": "In 1826, the French naval officer Jules Dumont d'Urville reported waves of up to 33 meters in the Indian Ocean. Three others had seen them too. The famous scholar François Arago made fun of the report. According to the calculations of later times, a 30 meter wave could happen only once in 10,000 years.\n\nOn January 1, 1995, a storm was raging over the North Sea. On the Draupner platform, 160 kilometers off Norway, a laser pointed down at the water. At 15:24 it registered a wave of 25.6 meters, from the hollow to the crest. The larger waves around it were about 12 meters. Other instruments confirmed it, and the platform had slight damage. Now there was proof.\n\nAfter that, researchers searched more carefully. In 2000, a British research ship measured waves of up to 29.1 meters west of Scotland. Satellite radar found more than ten waves over 25 meters within three weeks, all in one part of the South Atlantic.\n\nIn November 2020, a buoy off Canada recorded a wave of 17.6 meters among waves of about six meters. Newspapers called it the most extreme rogue wave ever. That was not right. In 2004, a wave in the Black Sea had been almost four times as high as those around it.",
+      "deep_dive": "For a long time, there were two explanations. According to the first, wave crests simply meet by chance and add up. According to the second, waves steal energy from their neighbors: a small disturbance grows until one wave towers above all the others. In long, narrow water tanks, this second effect can be shown beautifully. So many researchers considered it the main cause.\n\nIn 2025, a team led by Francesco Fedele published a check with real data. For 18 years, lasers on a platform in the North Sea had measured the waves, giving about 27,500 records of half an hour each. The result: at sea, the energy theft hardly plays a role. A tank is narrow, and the energy can only go forward or back. The ocean is open, and it spreads out to the sides.\n\nInstead, two ordinary things come together. First, many waves happen to meet at one point. Second, real waves are not evenly round. Their crests are sharp and high, their hollows wide and flat. That makes a big wave about 15 to 20 percent higher still. So rogue waves need no secret force. They are rare, but they follow known rules.\n\nDoes that settle the question? Not quite. The data come from one part of the North Sea. Where strong currents flow against the waves, other effects may matter more. NOAA, the American ocean agency, still writes that exactly how and when they form is being investigated.\n\nThe goal is a warning. If patterns in the wave data show that the danger is growing, ships could avoid an area in time. The Draupner wave itself has been rebuilt as a model in a round tank in Edinburgh. For this, the researchers let waves from different directions cross each other."
+    },
+    "vi": {
+      "kids": "Ngày xưa, thủy thủ hay kể một câu chuyện rùng rợn. Họ bảo ngoài khơi có khi một con sóng bỗng dựng lên như bức tường. Nó lớn hơn hẳn mọi con sóng khác!\n\nNhiều người nghĩ: chỉ là chuyện kể thôi mà.\n\nRồi đến ngày đầu năm 1995. Trên một giàn ở Biển Bắc, máy laser đang đo sóng. Bỗng có một con sóng cao hơn gấp đôi những con khác. Nó cao bằng ngôi nhà tám tầng!\n\nVậy là thủy thủ nói đúng. Những con sóng như thế rất hiếm. Người ta gọi chúng là sóng quái vật.",
+      "explorer": "Khi nào một con sóng được coi là sóng quái vật? Khi nó cao hơn gấp đôi những con sóng lớn xung quanh. Vì thế nó không nhất thiết phải khổng lồ. Lúc biển lặng, một con sóng nhỏ hơn cũng có thể là sóng quái vật.\n\nThủy thủ tả chúng như những bức tường nước: dựng đứng, phía trước là một hõm sâu. Chúng hay đến từ hướng khác với hướng gió và hướng của các con sóng còn lại. Và chúng không kéo dài lâu.\n\nChuyện ấy xảy ra thế nào? Cùng một lúc, nhiều đoàn sóng chạy qua đại dương. Có đoàn nhanh, có đoàn chậm. Thỉnh thoảng, mấy đỉnh sóng gặp nhau ở đúng một chỗ. Trong khoảnh khắc, chúng cộng lại thành một con sóng khổng lồ. Rồi chúng lại tách ra. Những dòng biển mạnh chảy ngược chiều sóng cũng góp phần, chẳng hạn ở ngoài khơi Nam Phi.\n\nSóng quái vật không phải là sóng thần. Sóng thần thường do động đất dưới đáy biển gây ra và lan đi rất xa.",
+      "adult": "Năm 1826, sĩ quan hải quân Pháp Jules Dumont d'Urville báo cáo đã gặp những con sóng cao tới 33 mét ở Ấn Độ Dương. Có ba người nữa cùng chứng kiến. Học giả nổi tiếng François Arago đem bản báo cáo ra chế giễu. Theo cách tính của thời sau này, sóng cao 30 mét chỉ có thể xảy ra một lần trong 10.000 năm.\n\nNgày 1 tháng 1 năm 1995, bão hoành hành trên Biển Bắc. Trên giàn Draupner, cách Na Uy 160 kilômét, một máy laser chiếu thẳng xuống mặt nước. Lúc 15 giờ 24 phút, nó ghi được con sóng cao 25,6 mét, tính từ chân sóng đến đỉnh sóng. Những con sóng lớn xung quanh cao khoảng 12 mét. Các thiết bị khác cũng xác nhận, và giàn bị hư hại nhẹ. Bằng chứng đã có.\n\nTừ đó, các nhà nghiên cứu tìm kiếm kỹ hơn. Năm 2000, một tàu nghiên cứu của Anh đo được những con sóng cao tới 29,1 mét ở phía tây Scotland. Radar trên vệ tinh tìm thấy hơn mười con sóng cao trên 25 mét chỉ trong ba tuần, tất cả ở một vùng của Nam Đại Tây Dương.\n\nTháng 11 năm 2020, một phao đo ngoài khơi Canada ghi được con sóng 17,6 mét giữa những con sóng cao khoảng sáu mét. Báo chí gọi đó là sóng quái vật cực đoan nhất từ trước đến nay. Điều này không đúng. Năm 2004, ở Biển Đen từng có con sóng cao gần gấp bốn lần những con sóng quanh nó.",
+      "deep_dive": "Suốt một thời gian dài có hai cách giải thích. Cách thứ nhất: các đỉnh sóng chỉ tình cờ gặp nhau rồi cộng lại. Cách thứ hai: sóng lấy trộm năng lượng của hàng xóm, một xáo động nhỏ cứ lớn dần cho đến khi một con sóng vọt cao hơn tất cả. Trong những bể nước dài và hẹp, hiệu ứng thứ hai này hiện ra rất đẹp. Vì vậy nhiều nhà nghiên cứu coi nó là nguyên nhân chính.\n\nNăm 2025, nhóm của Francesco Fedele công bố một nghiên cứu kiểm tra bằng số liệu thật. Suốt 18 năm, máy laser trên một giàn ở Biển Bắc đã đo sóng, cho ra khoảng 27.500 bản ghi, mỗi bản dài nửa giờ. Kết quả: ngoài biển, chuyện \"lấy trộm năng lượng\" hầu như không có vai trò gì. Bể thí nghiệm thì hẹp, năng lượng chỉ có thể đi tới hoặc đi lui. Còn đại dương rộng mở, năng lượng tỏa sang hai bên.\n\nThay vào đó, hai chuyện rất bình thường cùng xảy ra. Thứ nhất, nhiều con sóng tình cờ gặp nhau ở một điểm. Thứ hai, sóng thật không tròn đều. Đỉnh của chúng nhọn và cao, còn chỗ trũng thì rộng và phẳng. Nhờ vậy, con sóng lớn còn cao thêm khoảng 15 đến 20 phần trăm nữa. Sóng quái vật không cần đến sức mạnh bí ẩn nào cả. Chúng hiếm, nhưng tuân theo những quy luật đã biết.\n\nVậy câu hỏi đã được giải quyết chưa? Chưa hẳn. Số liệu ấy đến từ một vùng của Biển Bắc. Ở nơi có dòng biển mạnh chảy ngược chiều sóng, các hiệu ứng khác có thể quan trọng hơn. NOAA, cơ quan đại dương của Mỹ, vẫn viết rằng sóng quái vật hình thành chính xác ra sao và khi nào thì còn đang được nghiên cứu.\n\nMục tiêu là cảnh báo được. Nếu số liệu sóng có dấu hiệu cho thấy nguy hiểm đang tăng, tàu thuyền có thể kịp tránh vùng đó. Con sóng Draupner cũng đã được tái hiện thu nhỏ trong một bể tròn ở Edinburgh. Để làm được, các nhà nghiên cứu cho những đoàn sóng từ nhiều hướng cắt nhau."
+    }
+  },
+  "didYouKnow": {
+    "en": "The wave measured in the North Sea on January 1, 1995 was 25.6 meters high. That is as tall as a house with eight floors!",
+    "vi": "Con sóng đo được ở Biển Bắc ngày 1 tháng 1 năm 1995 cao 25,6 mét. Nó cao bằng ngôi nhà tám tầng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "platform",
+        "vi": "giàn"
+      },
+      "meaning": {
+        "en": "A large building that stands on legs in the sea.",
+        "vi": "Công trình lớn đứng trên những cột chống giữa biển."
+      }
+    },
+    {
+      "term": {
+        "en": "laser",
+        "vi": "laser"
+      },
+      "meaning": {
+        "en": "A thin, very straight beam of light. It can be used for measuring.",
+        "vi": "Chùm sáng mảnh và rất thẳng, có thể dùng để đo."
+      }
+    },
+    {
+      "term": {
+        "en": "buoy",
+        "vi": "phao đo"
+      },
+      "meaning": {
+        "en": "A float that is fixed in one place and can measure waves.",
+        "vi": "Vật nổi được neo một chỗ, có thể dùng để đo sóng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How high is a rogue wave, compared with the big waves around it?",
+        "vi": "So với những con sóng lớn xung quanh, sóng quái vật cao thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Exactly the same",
+          "vi": "Cao y hệt"
+        },
+        {
+          "en": "Just a little bit lower",
+          "vi": "Thấp hơn một chút xíu"
+        },
+        {
+          "en": "More than twice as high",
+          "vi": "Cao hơn gấp đôi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "That is how the wave of 1995 stood out from all the others.",
+        "vi": "Nhờ thế, con sóng năm 1995 khác hẳn những con còn lại."
+      }
+    },
+    {
+      "question": {
+        "en": "Who told of giant waves long before the laser measured one?",
+        "vi": "Ai đã kể về sóng khổng lồ từ lâu, trước khi máy laser đo được?"
+      },
+      "choices": [
+        {
+          "en": "Sailors",
+          "vi": "Các thủy thủ"
+        },
+        {
+          "en": "Mountain climbers",
+          "vi": "Những người leo núi"
+        },
+        {
+          "en": "Astronauts on the Moon",
+          "vi": "Phi hành gia trên Mặt Trăng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Many people thought their stories were made up. They were not.",
+        "vi": "Nhiều người tưởng họ bịa chuyện. Hóa ra không phải."
+      }
+    }
+  ],
+  "related": [
+    "how-waves-break",
+    "how-ocean-currents-flow",
+    "how-wind-is-made"
+  ],
+  "sources": [
+    {
+      "title": "NOAA Ocean Service: What is a rogue wave?",
+      "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"
+    },
+    {
+      "title": "Popular Science: Enormous rogue waves don't come out of nowhere (2025)",
+      "url": "https://www.popsci.com/science/how-rogue-waves-work/"
+    },
+    {
+      "title": "Scientific American: Scientists might soon predict the ocean's rogue waves",
+      "url": "https://www.scientificamerican.com/article/scientists-might-soon-predict-the-oceans-rogue-waves/"
+    },
+    {
+      "title": "University of Manchester: Ocean waves grow way beyond known limits (2024)",
+      "url": "https://www.manchester.ac.uk/about/news/ocean-waves-grow-way-beyond-known-limits-new-research-finds/"
+    },
+    {
+      "title": "Wikipedia: Draupner wave",
+      "url": "https://en.wikipedia.org/wiki/Draupner_wave"
+    },
+    {
+      "title": "Wikipedia: Rogue wave",
+      "url": "https://en.wikipedia.org/wiki/Rogue_wave"
+    }
+  ]
+}

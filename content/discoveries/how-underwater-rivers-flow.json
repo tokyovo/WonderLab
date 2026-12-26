@@ -1,0 +1,201 @@
+{
+  "slug": "how-underwater-rivers-flow",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🏞️",
+  "title": {
+    "en": "How can a river flow under the sea?",
+    "vi": "Sông chảy dưới đáy biển bằng cách nào?"
+  },
+  "hook": {
+    "en": "On the floor of the Black Sea, there is a river with banks and waterfalls.",
+    "vi": "Dưới đáy Biển Đen có một dòng sông, có cả bờ lẫn thác nước."
+  },
+  "search": {
+    "en": [
+      "Black Sea",
+      "deep sea",
+      "waterfall",
+      "Bosphorus",
+      "robot submarine",
+      "Congo Canyon"
+    ],
+    "vi": [
+      "Biển Đen",
+      "biển sâu",
+      "thác nước",
+      "eo Bosphorus",
+      "tàu ngầm robot",
+      "hẻm vực"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The Bosphorus strait cuts through Istanbul, with the Black Sea at the lower left, seen from the International Space Station",
+      "vi": "Eo Bosphorus cắt ngang Istanbul, Biển Đen ở phía dưới bên trái, nhìn từ Trạm Vũ trụ Quốc tế"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss072e574770"
+  },
+  "guess": {
+    "question": {
+      "en": "A river of water flows on the floor of the Black Sea. Why does it stay down there?",
+      "vi": "Một dòng sông bằng nước chảy dưới đáy Biển Đen. Vì sao nó cứ nằm dưới đó?"
+    },
+    "choices": [
+      {
+        "en": "Its water is saltier and heavier",
+        "vi": "Nước của nó mặn hơn và nặng hơn"
+      },
+      {
+        "en": "It runs inside a pipe",
+        "vi": "Nó chảy trong đường ống"
+      },
+      {
+        "en": "Large fish hold it down with their fins",
+        "vi": "Cá lớn dùng vây giữ nó lại"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The salty water comes from the Mediterranean. It sinks below the less salty water of the Black Sea.",
+      "vi": "Nước mặn từ Địa Trung Hải tràn sang. Nó chìm xuống dưới lớp nước nhạt hơn của Biển Đen."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A river at the bottom of the sea? It really exists!\n\nIt flows in the Black Sea. Very salty water comes in from another sea. Salty water is heavy. So it sinks to the bottom and flows on there, always downhill, just like a river on land. It even has banks and little waterfalls.\n\nYou cannot see it from a boat. Scientists sent down a robot to measure it. It looked like a long torpedo and glided just above the river.",
+      "explorer": "The Black Sea is joined to the Mediterranean through narrow straits. One of them is the Bosphorus in the city of Istanbul. The water of the Mediterranean is saltier, so it is heavier. It flows through at the bottom and runs on along the floor of the Black Sea in a channel of its own.\n\nThis river is up to 35 meters deep and almost a kilometer wide. It moves at about six kilometers an hour, a little faster than you walk. Every second, 22,000 cubic meters of water flow past. On land, that would put it among the ten largest rivers in the world! After about 60 kilometers it reaches the edge of the shallow sea and spreads out in the deep.\n\nThere are channels like this in many oceans. Some are thousands of kilometers long. In most of them, water does not flow all the time. Now and then, an avalanche of mud and sand rushes through.",
+      "adult": "In 2019, Peter Talling's team anchored measuring devices in the Congo Canyon. This is a huge valley under the sea, off the mouth of the African river Congo. They wanted to know what happens down there.\n\nOn January 14, 2020, an email arrived: one device had torn loose and was floating on the surface. Over the next two days, ten more messages came. Every single one of the eleven devices had been swept away. An avalanche of mud and sand had raced through the canyon, 1,130 kilometers far. It was the longest flow of this kind ever caught by scientists. On the way it broke cables on the sea floor that carry telephone calls and internet data.\n\nThen a hunt began. The devices were drifting in the Atlantic, and their batteries were running down. With the help of passing ships, the team fished out nine of them, the last one the day before its signal would have ended.\n\nWhat had set off the avalanche? Not an earthquake, and not a storm. In the weeks and months before, the Congo had been in flood, the highest since the 1960s. The river had probably piled up sand at the edge of the canyon. A strong tide may then have given the last push. How exactly, the researchers do not know yet.",
+      "deep_dive": "Anyone who calls these currents rivers has a problem. A river on land flows through air, which hardly slows it down. A river under the sea flows through water. It should mix with it quickly, become thinner and stop. How can it travel hundreds or even thousands of kilometers?\n\nTo find out, a team sent the robot submarine Autosub3 into the current of the Black Sea. The robot was seven meters long and weighed 2.4 tonnes. It flew less than five meters above the bottom, right through the flow. In 2019 the result was published: the comparison with a river is misleading. Inside the current, the wild swirling arranges itself in such a way that it mixes less with the water above. In this respect, the current is more like a jet stream, the band of wind high up in the air.\n\nThere is another difference. In a bend, the water of a river also turns like a screw. In the current of the Black Sea, the team found that it turned in the opposite direction. This matters because the turning decides where sand is dropped. From such sand layers, geologists read what the Earth was like long ago.\n\nAll this is of practical use as well. More than 95 percent of the internet traffic between continents runs through cables on the sea floor. If you know where the currents flow, you can lay the cables more safely.\n\nWater also falls under the sea. In the Denmark Strait between Greenland and Iceland, cold, heavy water pours over a ridge and sinks about 3,500 meters. It is the largest waterfall on Earth, and from a ship you would notice nothing at all."
+    },
+    "vi": {
+      "kids": "Có dòng sông dưới đáy biển ư? Có thật đấy!\n\nNó chảy ở Biển Đen. Nước rất mặn từ một vùng biển khác tràn vào. Nước mặn thì nặng. Vì thế nó chìm xuống đáy rồi cứ chảy mãi xuống chỗ thấp hơn, y như sông trên đất liền. Nó còn có cả bờ và những thác nước nhỏ nữa.\n\nNgồi trên thuyền thì bạn không nhìn thấy nó đâu. Các nhà khoa học đã thả một con robot xuống để đo. Trông nó như quả ngư lôi dài, lướt đi ngay phía trên dòng sông.",
+      "explorer": "Biển Đen nối với Địa Trung Hải qua những eo biển hẹp. Một trong số đó là eo Bosphorus ở thành phố Istanbul. Nước Địa Trung Hải mặn hơn nên nặng hơn. Nó chảy qua ở sát đáy rồi tiếp tục chạy dọc đáy Biển Đen, trong một lòng dẫn của riêng nó.\n\nDòng sông này sâu tới 35 mét và rộng gần một kilômét. Nó chảy khoảng sáu kilômét một giờ, nhanh hơn bạn đi bộ một chút. Mỗi giây có 22.000 mét khối nước chảy qua. Nếu ở trên đất liền, nó sẽ nằm trong số mười con sông lớn nhất thế giới! Sau khoảng 60 kilômét, nó đến rìa vùng biển nông rồi tỏa ra dưới biển sâu.\n\nNhiều đại dương cũng có những lòng dẫn như vậy. Có cái dài hàng nghìn kilômét. Ở phần lớn các lòng dẫn ấy, nước không chảy suốt. Thỉnh thoảng, một trận lở bùn cát lại ào qua.",
+      "adult": "Năm 2019, nhóm của Peter Talling neo các máy đo trong hẻm vực Congo. Đó là một thung lũng khổng lồ dưới biển, ở ngoài cửa sông Congo của châu Phi. Họ muốn biết điều gì diễn ra dưới đó.\n\nNgày 14 tháng 1 năm 2020, một email gửi đến: một máy đo đã bị giật khỏi chỗ neo và đang nổi trên mặt nước. Trong hai ngày sau đó, có thêm mười tin nhắn nữa. Cả mười một máy đều đã bị cuốn đi. Một trận lở bùn cát đã lao qua hẻm vực, đi xa 1.130 kilômét. Đó là dòng chảy kiểu này dài nhất mà các nhà khoa học từng ghi nhận được. Trên đường đi, nó làm đứt những sợi cáp dưới đáy biển dùng để truyền điện thoại và dữ liệu internet.\n\nThế là cuộc săn tìm bắt đầu. Các máy đo trôi dạt trên Đại Tây Dương, pin thì cạn dần. Nhờ những con tàu đi ngang qua, nhóm nghiên cứu vớt lại được chín máy. Máy cuối cùng được vớt chỉ một ngày trước khi nó ngừng phát tín hiệu.\n\nĐiều gì đã gây ra trận lở? Không phải động đất, cũng không phải bão. Mấy tuần, mấy tháng trước đó, sông Congo có lũ, lớn nhất kể từ những năm 1960. Có lẽ con sông đã dồn cát thành đống ở mép hẻm vực. Sau đó, một đợt thủy triều mạnh có thể đã tạo cú đẩy cuối cùng. Cụ thể ra sao thì các nhà nghiên cứu còn chưa biết.",
+      "deep_dive": "Gọi những dòng chảy này là sông thì vướng một chuyện. Sông trên đất liền chảy trong không khí, mà không khí hầu như không cản nó. Sông dưới biển thì chảy trong nước. Đáng lẽ nó phải nhanh chóng hòa lẫn vào nước xung quanh, loãng dần rồi dừng lại. Vậy sao nó đi được hàng trăm, thậm chí hàng nghìn kilômét?\n\nĐể tìm hiểu, một nhóm nghiên cứu đã đưa tàu ngầm robot Autosub3 vào dòng chảy ở Biển Đen. Con robot dài bảy mét và nặng 2,4 tấn. Nó bay cách đáy chưa tới năm mét, xuyên thẳng qua dòng nước. Năm 2019, kết quả được công bố: so sánh với sông là dễ gây hiểu lầm. Bên trong dòng chảy, những cuộn xoáy hỗn loạn tự sắp xếp sao cho nó ít hòa lẫn với nước phía trên hơn. Về mặt này, dòng chảy giống dòng tia hơn, tức là dải gió mạnh ở trên cao trong không khí.\n\nCòn một điểm khác nữa. Ở khúc cong, nước sông vừa chảy vừa xoắn như đinh ốc. Trong dòng chảy ở Biển Đen, nhóm nghiên cứu thấy nước xoắn theo chiều ngược lại. Điều này quan trọng vì chiều xoắn quyết định cát lắng ở đâu. Từ những lớp cát như thế, các nhà địa chất đọc ra Trái Đất ngày xưa thế nào.\n\nTất cả những điều này cũng có ích trong thực tế. Hơn 95 phần trăm lưu lượng internet giữa các châu lục đi qua cáp dưới đáy biển. Biết dòng chảy nằm ở đâu thì đặt cáp an toàn hơn.\n\nDưới biển còn có cả thác nước. Ở eo biển Đan Mạch, giữa Greenland và Iceland, nước lạnh và nặng tràn qua một dãy núi ngầm rồi đổ xuống khoảng 3.500 mét. Đó là thác nước lớn nhất Trái Đất, vậy mà đứng trên tàu, bạn sẽ chẳng nhận ra điều gì."
+    }
+  },
+  "didYouKnow": {
+    "en": "The largest waterfall on Earth is under the sea! It lies in the Denmark Strait and drops about 3,500 meters.",
+    "vi": "Thác nước lớn nhất Trái Đất nằm dưới biển! Nó ở eo biển Đan Mạch và đổ xuống khoảng 3.500 mét."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "strait",
+        "vi": "eo biển"
+      },
+      "meaning": {
+        "en": "A narrow strip of water between two pieces of land.",
+        "vi": "Dải nước hẹp nằm giữa hai vùng đất."
+      }
+    },
+    {
+      "term": {
+        "en": "channel",
+        "vi": "lòng dẫn"
+      },
+      "meaning": {
+        "en": "A long groove in which water flows.",
+        "vi": "Rãnh dài có nước chảy bên trong."
+      }
+    },
+    {
+      "term": {
+        "en": "avalanche",
+        "vi": "trận lở"
+      },
+      "meaning": {
+        "en": "A great mass that suddenly rushes down a slope.",
+        "vi": "Một khối rất lớn bất ngờ lao xuống dốc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How did scientists measure the river in the Black Sea?",
+        "vi": "Các nhà khoa học đo dòng sông ở Biển Đen bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "They stood in it with a ruler",
+          "vi": "Đứng dưới đó với cây thước"
+        },
+        {
+          "en": "They sent down a robot",
+          "vi": "Thả một con robot xuống"
+        },
+        {
+          "en": "They asked a mermaid",
+          "vi": "Hỏi nàng tiên cá"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The robot glided just above the river and measured the water.",
+        "vi": "Con robot lướt ngay phía trên dòng sông và đo dòng nước."
+      }
+    },
+    {
+      "question": {
+        "en": "Where is the largest waterfall on Earth?",
+        "vi": "Thác nước lớn nhất Trái Đất ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In a desert",
+          "vi": "Ở sa mạc"
+        },
+        {
+          "en": "On the Moon",
+          "vi": "Trên Mặt Trăng"
+        },
+        {
+          "en": "Under the sea",
+          "vi": "Ở dưới biển"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Cold, heavy water drops about 3,500 meters in the Denmark Strait.",
+        "vi": "Ở eo biển Đan Mạch, nước lạnh và nặng đổ xuống khoảng 3.500 mét."
+      }
+    }
+  ],
+  "related": [
+    "how-ocean-currents-flow",
+    "how-whirlpools-form",
+    "how-the-internet-crosses-oceans",
+    "what-is-the-jet-stream"
+  ],
+  "sources": [
+    {
+      "title": "University of Leeds: Challenging current understanding of the deep-sea",
+      "url": "https://environment.leeds.ac.uk/see/news/article/436/challenging-current-understanding-of-the-deep-sea"
+    },
+    {
+      "title": "University of Southampton: How deep ocean floor currents can travel thousands of kilometres",
+      "url": "https://www.southampton.ac.uk/news/2019/03/ocean-currents-underwater.page"
+    },
+    {
+      "title": "NOAA Ocean Service: Where is Earth's largest waterfall?",
+      "url": "https://oceanservice.noaa.gov/facts/largest-waterfall.html"
+    },
+    {
+      "title": "Eos: River floods can trigger powerful underwater landslides",
+      "url": "https://eos.org/articles/river-floods-can-trigger-powerful-underwater-landslides"
+    },
+    {
+      "title": "Hydro International: Undersea river discovery",
+      "url": "https://www.hydro-international.com/content/news/undersea-river-discovery"
+    },
+    {
+      "title": "Live Science: Flow of vast undersea river revealed",
+      "url": "https://www.livescience.com/29613-flow-of-vast-undersea-river-revealed.html"
+    }
+  ]
+}
