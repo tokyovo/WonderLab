@@ -1,0 +1,196 @@
+{
+  "slug": "why-honey-never-spoils",
+  "category": "science",
+  "color": "ember",
+  "icon": "🍯",
+  "title": {
+    "en": "Why does honey never spoil?",
+    "vi": "Vì sao mật ong không hỏng?"
+  },
+  "hook": {
+    "en": "In a tomb in the country of Georgia, traces of honey were about 5,000 years old.",
+    "vi": "Trong một ngôi mộ ở nước Gruzia, có vết mật ong khoảng 5.000 năm tuổi."
+  },
+  "search": {
+    "en": [
+      "bees",
+      "beehive",
+      "sweet",
+      "jar",
+      "nectar",
+      "honeycomb",
+      "wax"
+    ],
+    "vi": [
+      "con ong",
+      "tổ ong",
+      "ngọt",
+      "hũ mật",
+      "mật hoa",
+      "sáp ong",
+      "em bé"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: an open jar of honey with a honey dipper, two bees and a honeycomb",
+      "vi": "Hình vẽ: hũ mật ong mở nắp có que múc mật, hai con ong và tổ ong"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What can make honey go bad after all?",
+      "vi": "Vậy điều gì có thể làm mật ong bị hỏng?"
+    },
+    "choices": [
+      {
+        "en": "Water gets in",
+        "vi": "Nước lọt vào"
+      },
+      {
+        "en": "It turns hard and white",
+        "vi": "Mật đóng cứng, trắng đục"
+      },
+      {
+        "en": "It stands in the dark",
+        "vi": "Mật để trong bóng tối"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "With more water in it, yeast can grow, and the honey starts to ferment. If it only turns hard, it is still good.",
+      "vi": "Có thêm nước, nấm men sống được và mật bắt đầu lên men. Còn nếu chỉ đóng cứng thì mật vẫn tốt."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Bread gets moldy, and milk turns sour. But a jar of honey can stand in the cupboard for years. Why?\n\nThings spoil when tiny germs grow on them. Germs need water. Honey has very little of it. It even pulls water out of the germs! They dry up. Honey is also a bit sour, and germs do not like that.\n\nBut keep the lid on! If water gets in, honey can go bad.\n\nOne important thing: babies under one year must not eat honey. It can make them very ill.",
+      "explorer": "Nectar in a flower is as thin as sugar water. Some 70 to 80 percent of it is water. Bees carry it home, pass it from mouth to mouth and put it into the honeycomb. They fan their wings until much of the water has evaporated. In finished honey, there is only about 18 percent. Then they close the cell with a lid of wax.\n\nFor microbes, honey is like a desert. There is hardly any free water in it, because the sugar holds on to it. It even pulls water out of their cells. Honey is also more acidic than most microbes can stand.\n\nBees also add something of their own, an enzyme. When honey gets a little wet, this makes a substance that harms germs.\n\nSometimes honey becomes hard and cloudy. It has not gone bad. Part of the sugar has only turned into crystals. If you put the jar in warm water, it gets runny again.",
+      "adult": "Archaeologists found it on clay pots in an ancient grave in Georgia, the country between the Black Sea and the Caspian Sea: a film of honey, 4,700 to 5,500 years old. It is considered the oldest honey ever discovered. The dead were given different kinds to take along on their journey, for example from linden blossoms and from meadow flowers.\n\nYou often read that such ancient honey can still be eaten. Better be careful with that. What has been proved is that remains of it have survived. Hardly anyone will have tried a spoonful.\n\nAnd \"never\" is only true as long as the jar is closed. Honey attracts water, even out of the air. In a damp kitchen, an open jar slowly becomes thinner at the top. When the water content rises clearly above 18 percent, yeasts that were asleep in the honey wake up. They turn sugar into alcohol and gas, and the honey foams and tastes sour.\n\nNot every germ dies in honey, either. Some bacteria form spores, a kind of resting capsule that survives almost anything. In honey they cannot grow. But in the gut of a baby, they sometimes can, and then they produce a strong poison. Older children and adults are protected by their mature digestive system. That is why the rule for babies is so strict.",
+      "deep_dive": "What counts for microbes is not how much water there is, but how much of it is free. Food scientists call this water activity. Pure water has the value 1. In honey, the value is about 0.56 to 0.62. Most of its water molecules are busy surrounding sugar. A bacterium that ends up there loses water through its cell wall by osmosis.\n\nThe second protection is acid. The pH of honey is around 3.9 on average, while many disease germs do best at about 7. The acid comes mainly from the work of glucose oxidase, an enzyme from the bees. It turns some of the grape sugar into gluconic acid. This also creates hydrogen peroxide, a substance that attacks cells.\n\nHere is a neat detail: in ripe honey, this enzyme is practically at rest, because it lacks free water. It only really gets going when honey is thinned. So it protects the honey best at the moment when the sugar is no longer strong enough to do so. For the bees, this is useful, since nectar takes a while to thicken.\n\nThere are other substances besides, and they differ from plant to plant. Honey from the manuka bush in New Zealand contains a lot of methylglyoxal, which inhibits bacteria even without peroxide. For some wounds, doctors use honey that has been specially treated so that it is free of germs. Honey from the kitchen is not meant for that.\n\nAnd the crystals? Honey contains more sugar than can stay dissolved in so little water for good. Glucose, above all, slowly separates out. This works fastest at 13 to 17 degrees. So a cool cellar is a bad place if you like your honey runny."
+    },
+    "vi": {
+      "kids": "Bánh mì thì mốc, sữa thì chua. Nhưng một hũ mật ong để trong tủ nhiều năm vẫn được. Vì sao?\n\nThức ăn hỏng khi các vi khuẩn, nấm mốc bé xíu mọc lên. Chúng cần nước. Mật ong có rất ít nước, lại giữ khư khư. Nó còn hút nước ra khỏi vi khuẩn nữa! Thế là chúng khô quắt. Mật ong cũng hơi chua, mà vi khuẩn thì không thích chua.\n\nNhưng nhớ đậy nắp nhé! Nước lọt vào thì mật có thể hỏng.\n\nMột điều quan trọng: em bé dưới một tuổi không được ăn mật ong. Bé có thể bị bệnh rất nặng.",
+      "explorer": "Mật hoa trong bông hoa loãng như nước đường. Khoảng 70 đến 80 phần trăm là nước. Ong mang về tổ, chuyền từ miệng con này sang miệng con kia rồi đặt vào lỗ tổ. Chúng quạt cánh cho nước bay hơi bớt. Trong mật ong thành phẩm chỉ còn khoảng 18 phần trăm nước. Sau đó ong đậy lỗ tổ lại bằng một nắp sáp.\n\nVới vi sinh vật, mật ong giống như sa mạc. Trong đó hầu như không có nước tự do, vì đường đã giữ lấy nước. Vi khuẩn nào rơi vào thì bị mật hút nước ra khỏi tế bào. Thêm nữa, mật ong có tính axit, chua hơn mức phần lớn vi sinh vật chịu được.\n\nOng còn góp thêm một thứ của riêng mình: một enzyme. Khi mật bị loãng ra một chút, enzyme này tạo ra một chất gây hại cho vi khuẩn.\n\nCó khi mật ong đóng cứng và đục đi. Nó không hỏng đâu. Chỉ là một phần đường đã kết tinh. Ngâm hũ mật trong nước ấm, mật lại lỏng ra.",
+      "adult": "Các nhà khảo cổ tìm thấy nó trên những chiếc bình đất nung trong một ngôi mộ cổ ở Gruzia, đất nước nằm giữa Biển Đen và biển Caspi: một lớp mật ong 4.700 đến 5.500 năm tuổi. Đây được coi là mật ong cổ nhất từng tìm thấy. Người chết được mang theo nhiều loại mật cho chuyến đi của mình, chẳng hạn mật hoa đoạn và mật hoa đồng cỏ.\n\nBạn sẽ hay đọc thấy rằng mật ong cổ như thế vẫn ăn được. Nên cẩn thận với câu này. Điều đã được chứng minh là vết tích của nó còn lại đến nay. Chắc hiếm ai đã nếm thử một thìa.\n\nVà \"không hỏng\" chỉ đúng khi hũ được đậy kín. Mật ong hút nước, hút cả hơi ẩm trong không khí. Ở nơi nồm ẩm, hũ mật để hở sẽ loãng dần ở phía trên. Khi lượng nước vượt hẳn mức 18 phần trăm, những nấm men vốn \"ngủ\" trong mật sẽ thức dậy. Chúng biến đường thành cồn và khí, làm mật sủi bọt và có vị chua.\n\nKhông phải mọi vi khuẩn đều chết trong mật ong. Một số tạo ra bào tử, một kiểu vỏ ngủ gần như chịu được mọi thứ. Trong mật, chúng không lớn lên được. Nhưng trong ruột em bé thì có khi được, và chúng tạo ra chất độc rất mạnh. Trẻ lớn và người lớn được hệ tiêu hóa đã trưởng thành bảo vệ. Vì vậy, quy tắc dành cho em bé mới nghiêm như thế.",
+      "deep_dive": "Với vi sinh vật, quan trọng không phải là có bao nhiêu nước, mà là bao nhiêu nước còn tự do. Các nhà khoa học thực phẩm gọi đó là hoạt độ nước. Nước tinh khiết có giá trị bằng 1. Ở mật ong, giá trị này khoảng 0,56 đến 0,62. Phần lớn phân tử nước trong mật đang bận vây quanh đường. Vi khuẩn rơi vào đó sẽ mất nước qua vỏ tế bào do thẩm thấu.\n\nLớp bảo vệ thứ hai là axit. Độ pH của mật ong trung bình khoảng 3,9, trong khi nhiều vi khuẩn gây bệnh phát triển tốt nhất ở khoảng 7. Axit này chủ yếu do glucose oxidase, một enzyme của ong, tạo ra. Nó biến một phần đường glucose thành axit gluconic. Việc đó đồng thời sinh ra hydro peroxit, một chất tấn công tế bào.\n\nCó một chi tiết rất hay: trong mật đã chín, enzyme này hầu như nghỉ ngơi vì thiếu nước tự do. Chỉ khi mật bị pha loãng, nó mới thật sự làm việc. Vậy là nó bảo vệ mật tốt nhất đúng vào lúc đường không còn đủ sức làm điều đó. Với ong, điều này có ích, vì mật hoa cần một thời gian mới đặc lại.\n\nNgoài ra còn có những chất khác, tùy từng loài cây. Mật từ cây bụi manuka ở New Zealand chứa nhiều methylglyoxal, chất kìm hãm vi khuẩn cả khi không có peroxit. Với một số vết thương, bác sĩ dùng loại mật đã xử lý riêng để không còn mầm bệnh. Mật ong trong bếp thì không dùng để làm việc ấy.\n\nCòn những tinh thể thì sao? Mật ong chứa nhiều đường hơn mức có thể tan mãi trong chừng ấy nước. Glucose là chất tách ra trước, từ từ từng chút. Việc này nhanh nhất ở 13 đến 17 độ C. Vì vậy, nếu thích mật lỏng, bạn đừng cất nó ở chỗ mát."
+    }
+  },
+  "didYouKnow": {
+    "en": "Honey can turn hard and cloudy. It is not spoiled: some of its sugar has only turned into crystals.",
+    "vi": "Mật ong có thể đóng cứng và đục đi. Nó không hỏng: chỉ là một phần đường đã kết tinh."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "nectar",
+        "vi": "mật hoa"
+      },
+      "meaning": {
+        "en": "The sweet juice in flowers.",
+        "vi": "Nước ngọt trong bông hoa."
+      }
+    },
+    {
+      "term": {
+        "en": "germ",
+        "vi": "mầm bệnh"
+      },
+      "meaning": {
+        "en": "A tiny living thing that can make food go bad or make you ill.",
+        "vi": "Sinh vật bé xíu có thể làm hỏng thức ăn hoặc làm bạn ốm."
+      }
+    },
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid piece with a regular shape, such as a grain of sugar.",
+        "vi": "Mẩu chất rắn có hình đều đặn, như một hạt đường."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why can't germs grow in honey?",
+        "vi": "Vì sao vi khuẩn không sống nổi trong mật ong?"
+      },
+      "choices": [
+        {
+          "en": "Honey is too yellow",
+          "vi": "Vì mật quá vàng"
+        },
+        {
+          "en": "They find too little water",
+          "vi": "Vì có quá ít nước"
+        },
+        {
+          "en": "The bees chase them away",
+          "vi": "Vì bị ong đuổi đi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Honey even pulls the water out of them.",
+        "vi": "Mật còn hút cả nước ra khỏi chúng."
+      }
+    },
+    {
+      "question": {
+        "en": "Who must not eat honey?",
+        "vi": "Ai không được ăn mật ong?"
+      },
+      "choices": [
+        {
+          "en": "Grandparents",
+          "vi": "Ông bà lớn tuổi"
+        },
+        {
+          "en": "Children at school",
+          "vi": "Trẻ em đi học"
+        },
+        {
+          "en": "Babies under one year",
+          "vi": "Bé dưới một tuổi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It can make a baby very ill.",
+        "vi": "Mật ong có thể làm em bé bị bệnh rất nặng."
+      }
+    }
+  ],
+  "related": [
+    "how-honeybees-make-honey",
+    "why-bees-build-hexagons",
+    "how-canning-keeps-food",
+    "how-sugar-is-made-from-cane"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Foods to avoid giving babies and young children",
+      "url": "https://www.nhs.uk/conditions/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/"
+    },
+    {
+      "title": "Pharmaceutics review: Honey as an antimicrobial and wound-healing material (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9414000"
+    },
+    {
+      "title": "Review: Honey and its antibacterial potential",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8071826"
+    },
+    {
+      "title": "Live Science: Does honey go bad?",
+      "url": "https://www.livescience.com/chemistry/does-honey-ever-go-bad"
+    },
+    {
+      "title": "Wikipedia: Honey",
+      "url": "https://en.wikipedia.org/wiki/Honey"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "slug": "how-fruit-ripens",
+  "category": "science",
+  "color": "forest",
+  "icon": "🍌",
+  "title": {
+    "en": "How does fruit ripen?",
+    "vi": "Quả chín như thế nào?"
+  },
+  "hook": {
+    "en": "Bananas cross the ocean green, and turn yellow just before you buy them.",
+    "vi": "Chuối vượt đại dương khi còn xanh, và chỉ ngả vàng ngay trước lúc bạn mua."
+  },
+  "search": {
+    "en": [
+      "banana",
+      "sweet",
+      "strawberry",
+      "avocado",
+      "tomato",
+      "mango",
+      "green fruit"
+    ],
+    "vi": [
+      "chuối",
+      "trái cây",
+      "ngọt",
+      "dâu tây",
+      "quả bơ",
+      "xoài",
+      "hoa quả"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A big bunch of green bananas hanging on the plant",
+      "vi": "Buồng chuối xanh còn treo trên cây"
+    },
+    "credit": "Anish Sheela",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banana_Bunch.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Farmers in Florida once put lamps in their sheds to ripen green fruit. What really did the trick?",
+      "vi": "Nông dân Florida từng đặt đèn dầu trong kho để quả xanh mau chín. Thật ra thứ gì đã làm quả chín?"
+    },
+    "choices": [
+      {
+        "en": "The warmth of the flame",
+        "vi": "Hơi ấm của ngọn lửa"
+      },
+      {
+        "en": "The light at night",
+        "vi": "Ánh sáng ban đêm"
+      },
+      {
+        "en": "A gas in the lamp smoke",
+        "vi": "Chất khí trong khói đèn"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It is called ethylene. The farmers thought that the heat did it, until a researcher checked in 1924.",
+      "vi": "Khí ấy tên là etilen. Nông dân cứ tưởng nhờ hơi nóng, cho đến khi một nhà nghiên cứu kiểm tra năm 1924."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A green banana is hard and not sweet. A few days later it is yellow, soft and sweet. Who told it to change?\n\nA gas did! It is called ethylene. You can't see it. The banana makes it by itself. The gas is like a call: \"It's time to ripen!\"\n\nOther fruit nearby hears the call too. If you put a ripe banana in a bag with a green avocado, the avocado gets soft sooner.\n\nBut strawberries do not join in. If you pick them green, they do not get any sweeter.",
+      "explorer": "When a fruit ripens, it changes in three ways at the same time. It gets a new color, it gets soft, and it gets sweet. For each of these, the fruit has helpers. Some break down the green color. Others loosen the walls between the cells. And others cut starch, which tastes floury, into sweet sugar.\n\nAll these helpers wait for a signal. It is a gas called ethylene, and the fruit makes it itself. The best part: ethylene also makes the fruit produce even more ethylene. So ripening starts slowly and then goes very fast.\n\nThe gas drifts through the air to the neighbors. That is why one ripe apple in the bowl can hurry up all the others.\n\nNot every fruit works like this. Bananas, mangoes, tomatoes and avocados go on ripening after they are picked. Strawberries, grapes and oranges do not. They have to stay on the plant until they are ready.",
+      "adult": "In the 19th century, the streets of many cities were lit with gas lamps. People noticed something strange: near leaking pipes, trees lost their leaves far too early. The Russian botanist Dimitry Neljubow studied how pea plants reacted to this gas. In 1901 the culprit had a name: ethylene, one part of the lamp gas.\n\nFruit growers had been using it for a long time without knowing. In ancient Egypt, people cut into figs so that they would ripen. In China, pears were laid in closed rooms where incense burned. Smoke contains ethylene, and an injured fruit makes some of it.\n\nBut the biggest surprise came later: in 1934, Richard Gane in England proved that ripe fruit gives off ethylene itself. The gas from the lamps works because it is the same signal that plants use among themselves.\n\nToday, bananas are harvested hard and green, and they travel in ships at about 13 degrees. That is cool enough to keep them asleep. In the country where they are sold, they go into special rooms at about 17 degrees. A little ethylene is let in, and a few days later they are yellow.",
+      "deep_dive": "Ethylene is one of the simplest molecules a living thing uses as a signal: two carbon atoms and four hydrogen atoms. It is so small that it passes easily through cells and air.\n\nIn the cell, it meets special receptors. Without ethylene, these keep the ripening switched off. You could say that they hold down a brake. When the gas arrives, the brake is released. Now genes are read which were silent before, and the cell makes new enzymes: amylases for the starch, pectinases for the cell walls and others for the green pigment. The gene for such a receptor, ETR1, was identified in 1993.\n\nIn bananas the change is enormous. When they are picked, 12 to 35 percent of their weight is starch, depending on the variety. In ripe dessert bananas, only about 1 percent may be left, and sugar can make up as much as 20 percent of the flesh. Cooking bananas keep much more of their starch, so they are less sweet.\n\nFruits like bananas, in which breathing and ethylene suddenly rise together, are called climacteric. The others, such as strawberries and grapes, hardly react this way. But the border is not sharp. There are melons of both kinds, and even grapes have places where ethylene can dock.\n\nFor the plant, all of this is about its seeds. As long as they are not ready, the fruit is hard, green and sour, and is mostly left alone. When they are ready, it shows color and becomes sweet. Animals eat it and carry the seeds away. So a ripe fruit is really an invitation."
+    },
+    "vi": {
+      "kids": "Quả chuối xanh thì cứng và không ngọt. Mấy ngày sau, nó vàng, mềm và ngọt lịm. Ai bảo nó thay đổi thế?\n\nMột chất khí đấy! Khí ấy tên là etilen. Bạn không nhìn thấy nó. Quả chuối tự tạo ra nó. Khí này giống như tiếng gọi: \"Đến lúc chín rồi!\"\n\nCác quả ở gần cũng \"nghe\" được tiếng gọi. Đặt quả chuối chín chung túi với quả bơ còn cứng, quả bơ sẽ mau mềm hơn.\n\nNhưng dâu tây thì không theo. Hái lúc còn xanh thì nó không ngọt thêm nữa.",
+      "explorer": "Khi chín, quả thay đổi ba thứ cùng lúc: đổi màu, mềm ra và ngọt lên. Mỗi việc đều có những chất giúp việc riêng. Chất này phá màu xanh. Chất kia làm lỏng vách ngăn giữa các tế bào. Lại có chất cắt tinh bột, vốn bột bột nhạt nhạt, thành đường ngọt.\n\nTất cả đều chờ một tín hiệu. Đó là một chất khí tên etilen, do chính quả tạo ra. Hay nhất là etilen lại khiến quả tạo thêm etilen. Vì thế lúc đầu quả chín từ từ, rồi sau đó chín rất nhanh.\n\nKhí này bay sang cả hàng xóm. Vì vậy, chỉ một quả táo chín trong đĩa cũng có thể giục cả đĩa chín theo.\n\nKhông phải quả nào cũng thế. Chuối, xoài, cà chua và bơ hái xuống rồi vẫn chín tiếp. Dâu tây, nho và cam thì không. Chúng phải ở trên cây cho đến khi chín.",
+      "adult": "Vào thế kỷ 19, đường phố nhiều nơi được thắp bằng đèn khí đốt. Người ta để ý thấy một chuyện lạ: gần chỗ ống bị rò, cây rụng lá quá sớm. Nhà thực vật học người Nga Dimitry Neljubow tìm hiểu xem cây đậu phản ứng thế nào với khí này. Năm 1901, thủ phạm có tên: etilen, một thành phần của khí thắp đèn.\n\nNgười trồng quả đã dùng nó từ lâu mà không biết. Ở Ai Cập cổ đại, người ta rạch quả sung cho mau chín. Ở Trung Quốc, quả lê được để trong phòng kín có đốt hương. Khói có etilen, và quả bị thương cũng tự tạo ra khí này.\n\nNhưng điều bất ngờ nhất đến sau đó: năm 1934, Richard Gane ở Anh chứng minh rằng chính quả chín tỏa ra etilen. Khí từ đèn có tác dụng vì nó đúng là tín hiệu mà cây cối vẫn dùng với nhau.\n\nNgày nay, chuối xuất khẩu được hái lúc còn cứng và xanh, rồi đi tàu ở khoảng 13 độ C. Mát như vậy thì chuối cứ \"ngủ\" yên. Đến nơi bán, chuối vào những căn phòng đặc biệt ở khoảng 17 độ C. Người ta cho vào một chút etilen, và vài ngày sau chuối vàng.",
+      "deep_dive": "Etilen là một trong những phân tử đơn giản nhất mà sinh vật dùng làm tín hiệu: hai nguyên tử cacbon và bốn nguyên tử hydro. Nó nhỏ đến mức dễ dàng đi xuyên qua tế bào và bay trong không khí.\n\nTrong tế bào, nó gặp những thụ thể đặc biệt. Khi không có etilen, các thụ thể này giữ cho quá trình chín không khởi động, giống như giữ chân trên phanh. Khí đến thì phanh được nhả ra. Lúc này, những gen vốn im lặng bắt đầu được đọc, và tế bào tạo ra enzyme mới: amylase để cắt tinh bột, pectinase để làm mềm vách tế bào, và những enzyme khác để phá màu xanh. Gen của một thụ thể như vậy, ETR1, được xác định năm 1993.\n\nỞ chuối, sự thay đổi thật lớn. Lúc hái, tinh bột chiếm 12 đến 35 phần trăm khối lượng, tùy giống. Ở chuối ăn tươi đã chín, có khi chỉ còn khoảng 1 phần trăm, còn đường có thể lên tới 20 phần trăm phần thịt quả. Các giống chuối để nấu giữ lại nhiều tinh bột hơn hẳn, nên ít ngọt hơn.\n\nNhững quả như chuối, khi chín thì hô hấp và etilen cùng tăng vọt, được gọi là quả có hô hấp bột phát. Các quả khác, như dâu tây và nho, hầu như không phản ứng kiểu ấy. Nhưng ranh giới không rõ ràng. Có loại dưa thuộc nhóm này, có loại thuộc nhóm kia, và ngay cả nho cũng có chỗ để etilen gắn vào.\n\nVới cây, tất cả là vì hạt. Khi hạt chưa sẵn sàng, quả cứng, xanh và chua, ít con nào động đến. Khi hạt đã sẵn sàng, quả khoe màu và ngọt lên. Động vật ăn quả rồi mang hạt đi xa. Vậy quả chín thật ra là một lời mời."
+    }
+  },
+  "didYouKnow": {
+    "en": "If you want an avocado to get soft sooner, put it in a paper bag with a ripe banana.",
+    "vi": "Muốn quả bơ mau mềm, hãy bỏ nó vào túi giấy cùng một quả chuối chín."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ethylene",
+        "vi": "etilen"
+      },
+      "meaning": {
+        "en": "A gas that tells many fruits to ripen.",
+        "vi": "Chất khí báo cho nhiều loại quả biết đã đến lúc chín."
+      }
+    },
+    {
+      "term": {
+        "en": "starch",
+        "vi": "tinh bột"
+      },
+      "meaning": {
+        "en": "The floury stuff in rice, potatoes and green bananas.",
+        "vi": "Chất bột trong gạo, khoai và chuối xanh."
+      }
+    },
+    {
+      "term": {
+        "en": "signal",
+        "vi": "tín hiệu"
+      },
+      "meaning": {
+        "en": "A sign that tells someone to do something.",
+        "vi": "Dấu hiệu báo cho ai đó làm một việc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to strawberries that are picked green?",
+        "vi": "Dâu tây hái lúc còn xanh thì sao?"
+      },
+      "choices": [
+        {
+          "en": "They do not get sweeter",
+          "vi": "Nó không ngọt thêm nữa"
+        },
+        {
+          "en": "They ripen in two days",
+          "vi": "Nó chín sau hai ngày"
+        },
+        {
+          "en": "They become white inside",
+          "vi": "Ruột nó biến thành trắng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Strawberries have to ripen on the plant.",
+        "vi": "Dâu tây phải chín ngay trên cây."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to an avocado in a bag with a ripe banana?",
+        "vi": "Quả bơ để chung túi với chuối chín thì sao?"
+      },
+      "choices": [
+        {
+          "en": "It turns blue",
+          "vi": "Nó hóa xanh dương"
+        },
+        {
+          "en": "It ripens sooner",
+          "vi": "Nó mau chín hơn"
+        },
+        {
+          "en": "It stays hard forever",
+          "vi": "Nó cứng mãi mãi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It reacts to the gas from the banana.",
+        "vi": "Nó phản ứng với khí tỏa ra từ quả chuối."
+      }
+    }
+  ],
+  "related": [
+    "why-apples-turn-brown",
+    "how-seeds-travel",
+    "why-leaves-change-color",
+    "why-sugar-gives-energy"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: Origin of fruit ripening",
+      "url": "https://www.scientificamerican.com/article/origin-of-fruit-ripening/"
+    },
+    {
+      "title": "Transport Geography: Banana ripening room",
+      "url": "https://transportgeography.org/contents/applications/cold-chain-logistics/banana-ripening-room/"
+    },
+    {
+      "title": "Frontiers in Plant Science: Starch degradation in banana fruit (2019)",
+      "url": "https://www.frontiersin.org/articles/10.3389/fpls.2019.00391/full"
+    },
+    {
+      "title": "Wikipedia: Ethylene (plant hormone)",
+      "url": "https://en.wikipedia.org/wiki/Ethylene_(plant_hormone)"
+    },
+    {
+      "title": "Wikipedia: Climacteric (botany)",
+      "url": "https://en.wikipedia.org/wiki/Climacteric_(botany)"
+    },
+    {
+      "title": "Wikipedia: Banana",
+      "url": "https://en.wikipedia.org/wiki/Banana"
+    }
+  ]
+}

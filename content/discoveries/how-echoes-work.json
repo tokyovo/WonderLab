@@ -1,0 +1,200 @@
+{
+  "slug": "how-echoes-work",
+  "category": "science",
+  "color": "sky",
+  "icon": "⛰️",
+  "title": {
+    "en": "How do echoes work?",
+    "vi": "Tiếng vọng từ đâu ra?"
+  },
+  "hook": {
+    "en": "Shout \"Hello!\" at a cliff, and a moment later the cliff shouts back.",
+    "vi": "Hét \"Xin chào!\" về phía vách núi, lát sau vách núi hét lại."
+  },
+  "search": {
+    "en": [
+      "mountains",
+      "cave",
+      "shouting",
+      "sound waves",
+      "sonar",
+      "canyon",
+      "reflection"
+    ],
+    "vi": [
+      "núi",
+      "hang động",
+      "tiếng vang",
+      "sóng âm",
+      "âm thanh",
+      "hét to",
+      "dội lại"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a child stands in a meadow and shouts toward a high cliff",
+      "vi": "Hình vẽ: một bạn nhỏ đứng trên đồng cỏ, hét về phía vách núi cao"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 2014, someone fired one blank shot in an empty oil tank in Scotland. How long could it be heard?",
+      "vi": "Năm 2014, có người bắn một phát đạn giấy trong bể dầu rỗng ở Scotland. Tiếng nổ còn nghe được bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "Almost two minutes",
+        "vi": "Gần hai phút"
+      },
+      {
+        "en": "About ten seconds",
+        "vi": "Khoảng mười giây"
+      },
+      {
+        "en": "More than one hour",
+        "vi": "Hơn một tiếng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It was 112 seconds, a world record. The hard walls hardly swallowed any of the sound.",
+      "vi": "Tới 112 giây, một kỷ lục thế giới. Các bức tường cứng hầu như không nuốt mất âm thanh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sound can bounce, just like a ball. You shout, and the sound flies off through the air. It hits a cliff and comes back to you. You hear your voice once more. That is an echo!\n\nThe sound needs time for the way there and back. If the wall is close, it comes back too fast for you to notice.\n\nIn your bedroom there is no echo. Bed, curtains and clothes swallow the sound. Empty halls are different. In a huge empty tank, one bang could be heard for almost two minutes!",
+      "explorer": "Sound travels about 340 meters in one second. That is fast, but not so fast that you couldn't catch it at work. If a cliff is 170 meters away, the sound needs half a second to get there and another half to return. After exactly one second, the cliff \"answers.\"\n\nYour ears can only tell two sounds apart if there is about a tenth of a second between them. So the wall has to be at least 17 meters away. If it is closer, the sound that is thrown back melts into your voice, and the room just sounds \"bigger.\"\n\nA good echo wall is large, hard and smooth, like rock or concrete. Soft things swallow sound, and rough ones scatter it in all directions.\n\nYou can even measure with an echo. Clap your hands, count the seconds until the answer comes, and multiply by 170. That gives you the distance in meters.",
+      "adult": "Perhaps you have read somewhere that the quack of a duck has no echo, and that nobody knows why. Trevor Cox, a professor of acoustics in Salford in England, wanted to know for sure. In 2003, his team brought a duck called Daisy into the laboratory. First she quacked in a room that swallows all sound, and then in one that throws all of it back. The result: of course a quack has an echo. It is just quiet, and it fades out softly, so that the echo is easily missed.\n\nCox was involved in a record as well. In northern Scotland, there are huge oil tanks inside a hill, built for the navy. They are empty now. In 2014, a blank was fired in one of them. At a deep tone, the sound could be measured for 112 seconds.\n\nStrictly speaking, this was not an echo but reverberation. With an echo, you hear the sound a second time, clearly separated. With reverberation, thousands of reflections arrive so close together that they blur into one long sound.\n\nBuilders of concert halls think hard about this. A little reverberation makes music rich and warm. For speech, there should be less of it, or the words run together. That is why there are curtains, padded seats and special panels on the walls.",
+      "deep_dive": "An echo is information. It tells you that something is there, and how far away it is. Bats and dolphins live by this: they send out calls and listen for what comes back. People first came to use the principle on a large scale at sea.\n\nIn 1912, the Titanic hit an iceberg. Shortly afterwards, inventors applied for the first patents for devices that would find obstacles by sound. In 1914, Reginald Fessenden managed to detect an iceberg about three kilometers away in this manner. An echo sounder on a ship works in the same way to this day. It sends a pulse downward and measures the time until the answer from the sea floor. In water, sound travels more than four times as fast as in air, at around 1,480 meters per second. If the echo comes back after two seconds, the sea is about 1,480 meters deep there, because the sound had to cover the distance twice. Before that, a weight on a long rope had to be let down for each single measurement.\n\nIn medicine, ultrasound does something similar. Here, the echoes come from the borders between different tissues, and a computer turns them into a picture.\n\nWhether something throws back sound also depends on its size compared with the wavelength. A deep tone has waves several meters long. It simply bends around a tree. High tones have short waves and are reflected even by small things. For this reason, bats call in very high tones, or a moth would not give them any echo at all."
+    },
+    "vi": {
+      "kids": "Âm thanh cũng biết nảy, y như quả bóng. Bạn hét lên, âm thanh bay đi trong không khí. Nó đụng vách núi rồi quay lại chỗ bạn. Thế là bạn nghe giọng mình thêm lần nữa. Đó là tiếng vọng!\n\nÂm thanh cần thời gian để đi và về. Nếu tường ở gần, nó về nhanh đến mức bạn không nhận ra. Vậy hãy đứng xa hơn nhé.\n\nTrong phòng ngủ không có tiếng vọng. Giường, rèm và quần áo nuốt hết âm thanh. Hội trường trống thì khác. Trong một bể dầu rỗng khổng lồ, chỉ một tiếng nổ mà nghe được gần hai phút!",
+      "explorer": "Mỗi giây, âm thanh đi được khoảng 340 mét. Nhanh thật, nhưng vẫn đủ chậm để bạn bắt gặp nó đang đi. Nếu vách núi cách 170 mét, âm thanh mất nửa giây để đến nơi và nửa giây nữa để quay về. Đúng một giây sau, vách núi \"trả lời\".\n\nTai bạn chỉ phân biệt được hai âm nếu chúng cách nhau khoảng một phần mười giây. Vì vậy bức tường phải cách ít nhất 17 mét. Gần hơn thì âm dội lại hòa luôn vào giọng bạn, và căn phòng chỉ nghe có vẻ \"to\" hơn thôi.\n\nBức tường cho tiếng vọng hay phải to, cứng và nhẵn, như đá hoặc bê tông. Đồ mềm thì nuốt âm thanh, còn bề mặt gồ ghề thì hắt nó đi lung tung.\n\nBạn còn đo được khoảng cách bằng tiếng vọng nữa. Vỗ tay một cái, đếm xem mấy giây thì có tiếng đáp lại, rồi nhân với 170. Kết quả là số mét.",
+      "adult": "Có lẽ bạn từng đọc ở đâu đó rằng tiếng vịt kêu không có tiếng vọng, và không ai biết vì sao. Trevor Cox, giáo sư âm học ở Salford, Anh, muốn biết cho chắc. Năm 2003, nhóm của Cox đưa một cô vịt tên Daisy vào phòng thí nghiệm. Đầu tiên Daisy kêu trong căn phòng nuốt hết âm thanh, rồi kêu trong căn phòng hắt lại toàn bộ. Kết quả: tất nhiên tiếng vịt có tiếng vọng. Chỉ là nó nhỏ và tắt dần rất êm, nên ta dễ bỏ qua.\n\nCox còn góp phần vào một kỷ lục. Ở miền bắc Scotland có những bể dầu khổng lồ nằm trong lòng đồi, xây cho hải quân. Nay chúng rỗng không. Năm 2014, người ta bắn một phát đạn giấy trong một bể. Ở âm trầm, âm thanh vẫn đo được suốt 112 giây.\n\nNói cho đúng thì đó không phải tiếng vọng mà là tiếng vang. Với tiếng vọng, bạn nghe âm thanh lần thứ hai, tách hẳn ra. Với tiếng vang, hàng nghìn âm dội lại đến sát nhau đến mức nhòe vào nhau thành một âm dài.\n\nNgười xây phòng hòa nhạc phải tính kỹ chuyện này. Một chút tiếng vang làm âm nhạc đầy đặn, ấm áp. Với lời nói thì cần ít hơn, nếu không các từ sẽ dính vào nhau. Vì thế mới có rèm, ghế bọc nệm và những tấm ốp đặc biệt trên tường.",
+      "deep_dive": "Tiếng vọng là thông tin. Nó cho biết ở đó có vật gì, và vật ấy cách bao xa. Dơi và cá heo sống nhờ điều này: chúng phát tiếng kêu rồi lắng nghe cái gì dội lại. Còn con người bắt đầu dùng nguyên lý ấy trên quy mô lớn ở ngoài biển.\n\nNăm 1912, tàu Titanic đâm vào băng trôi. Ít lâu sau, các nhà phát minh nộp đơn xin những bằng sáng chế đầu tiên cho thiết bị dò vật cản bằng âm thanh. Năm 1914, Reginald Fessenden phát hiện được một tảng băng trôi cách khoảng ba kilômét bằng cách này. Máy đo sâu trên tàu ngày nay vẫn hoạt động như thế. Nó phát một xung âm xuống dưới rồi đo thời gian đến khi đáy biển trả lời. Trong nước, âm thanh đi nhanh hơn trong không khí hơn bốn lần, khoảng 1.480 mét mỗi giây. Nếu hai giây sau tiếng vọng mới về, thì biển ở đó sâu khoảng 1.480 mét, vì âm thanh phải đi quãng đường ấy hai lần. Trước kia, mỗi lần đo là một lần phải thả vật nặng buộc dây dài xuống.\n\nTrong y học, siêu âm cũng làm việc tương tự. Ở đây, tiếng vọng đến từ ranh giới giữa các mô khác nhau, và máy tính biến chúng thành hình ảnh.\n\nMột vật có dội âm lại hay không còn tùy vào kích thước của nó so với bước sóng. Âm trầm có sóng dài vài mét. Nó cứ thế vòng qua một cái cây. Âm cao có sóng ngắn, và ngay cả vật nhỏ cũng dội nó lại. Vì vậy loài dơi kêu bằng những âm rất cao, nếu không thì một con bướm đêm sẽ chẳng cho chúng tiếng vọng nào."
+    }
+  },
+  "didYouKnow": {
+    "en": "A duck's quack does have an echo, whatever people say. It is just hard to hear.",
+    "vi": "Tiếng vịt kêu vẫn có tiếng vọng, dù nhiều người nói là không. Chỉ là khó nghe thấy thôi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "echo",
+        "vi": "tiếng vọng"
+      },
+      "meaning": {
+        "en": "A sound that comes back to you from a wall or a cliff.",
+        "vi": "Âm thanh dội từ tường hay vách núi về chỗ bạn."
+      }
+    },
+    {
+      "term": {
+        "en": "cliff",
+        "vi": "vách núi"
+      },
+      "meaning": {
+        "en": "A high, steep wall of rock.",
+        "vi": "Bức tường đá cao và dốc đứng."
+      }
+    },
+    {
+      "term": {
+        "en": "to swallow sound",
+        "vi": "nuốt âm thanh"
+      },
+      "meaning": {
+        "en": "To take in sound so that it does not bounce back.",
+        "vi": "Giữ âm thanh lại, không cho nó dội ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why is there no echo in a bedroom?",
+        "vi": "Vì sao trong phòng ngủ không có tiếng vọng?"
+      },
+      "choices": [
+        {
+          "en": "The air is too warm there",
+          "vi": "Vì không khí ở đó quá ấm"
+        },
+        {
+          "en": "Soft things swallow the sound",
+          "vi": "Vì đồ mềm nuốt âm thanh"
+        },
+        {
+          "en": "Echoes only come at night",
+          "vi": "Vì tiếng vọng chỉ có ban đêm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Beds and curtains do not send it back.",
+        "vi": "Giường và rèm không dội âm thanh lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What does sound do when it hits a cliff?",
+        "vi": "Đụng vào vách núi, âm thanh làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It falls down",
+          "vi": "Nó rơi xuống"
+        },
+        {
+          "en": "It gets stuck",
+          "vi": "Nó bị kẹt lại"
+        },
+        {
+          "en": "It bounces back",
+          "vi": "Nó dội trở về"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It bounces like a ball.",
+        "vi": "Nó nảy lại như quả bóng."
+      }
+    }
+  ],
+  "related": [
+    "how-bats-see-with-sound",
+    "how-ultrasound-sees-babies",
+    "why-whispers-travel-in-domes",
+    "how-greek-theaters-carried-sound"
+  ],
+  "sources": [
+    {
+      "title": "EBSCO Research Starters: Echo",
+      "url": "https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/echo"
+    },
+    {
+      "title": "Simon Fraser University: Handbook for Acoustic Ecology, Echo",
+      "url": "https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook5/handbook/Echo.html"
+    },
+    {
+      "title": "PolitiFact: A duck's quack echoes, but you might not hear it",
+      "url": "https://www.politifact.com/factchecks/2019/sep/10/viral-image/ducks-quack-echoes-you-might-not-hear-it"
+    },
+    {
+      "title": "Wikipedia: Inchindown oil tanks",
+      "url": "https://en.wikipedia.org/wiki/Inchindown_oil_tanks"
+    },
+    {
+      "title": "Wikipedia: Sonar",
+      "url": "https://en.wikipedia.org/wiki/Sonar"
+    },
+    {
+      "title": "Wikipedia: Speed of sound",
+      "url": "https://en.wikipedia.org/wiki/Speed_of_sound"
+    }
+  ]
+}

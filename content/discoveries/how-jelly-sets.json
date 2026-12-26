@@ -1,0 +1,196 @@
+{
+  "slug": "how-jelly-sets",
+  "category": "science",
+  "color": "berry",
+  "icon": "🍮",
+  "title": {
+    "en": "How does jelly set?",
+    "vi": "Thạch đông lại thế nào?"
+  },
+  "hook": {
+    "en": "Put fresh pineapple in your jelly, and it may never set.",
+    "vi": "Cho dứa tươi vào thạch gelatin, có khi thạch chẳng bao giờ đông."
+  },
+  "search": {
+    "en": [
+      "gummy bears",
+      "dessert",
+      "wobbly",
+      "agar",
+      "candy",
+      "laboratory",
+      "seaweed"
+    ],
+    "vi": [
+      "rau câu",
+      "kẹo dẻo",
+      "món tráng miệng",
+      "agar",
+      "dứa",
+      "rong biển",
+      "mềm"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a tall red jelly with slices of fruit in it, and small jelly cubes with green and white layers",
+      "vi": "Hình vẽ: chiếc thạch đỏ cao có lát trái cây bên trong, cạnh đó là những khối rau câu nhiều lớp xanh và trắng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Gelatin makes gummy bears chewy. What is it made from?",
+      "vi": "Gelatin làm kẹo dẻo hình gấu dai dai. Gelatin được làm từ gì?"
+    },
+    "choices": [
+      {
+        "en": "The sticky sap of trees",
+        "vi": "Nhựa cây dính"
+      },
+      {
+        "en": "The skin and bones of animals",
+        "vi": "Da và xương động vật"
+      },
+      {
+        "en": "Rice that was boiled for a week",
+        "vi": "Gạo nấu suốt một tuần"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "They contain a tough protein. Long cooking turns it into gelatin.",
+      "vi": "Trong đó có một loại chất đạm rất dai. Xử lý và nấu lên sẽ được gelatin."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Jelly wobbles, but it does not run. Yet it is almost all water! What holds the water?\n\nIn warm jelly mix float long, thin threads, much too small to see. When it cools down, the threads catch hold of one another. They make a net, and the water is caught in it.\n\nThere are two kinds of threads. Gelatin comes from the skin and bones of animals. Rau câu, a jelly people love in Vietnam, comes from seaweed.\n\nSo if you eat rau câu, you eat a little bit of sea!",
+      "explorer": "Pour hot water over gelatin powder, and it seems to disappear. But it is still there. It has come apart into long threads that swim around freely.\n\nAs the water cools, the threads move more slowly. In some places they twist around each other. Out of many such knots grows a net that reaches through the whole bowl. The water sits in the gaps and can't run away. Now the jelly is set. If you warm it, the knots come loose and it becomes liquid again. In a warm mouth, gelatin melts by itself.\n\nFresh pineapple spoils the fun. It contains a substance that cuts gelatin threads into little pieces, and short pieces cannot make a net. Kiwi and papaya can do this too. Pineapple from a can is no problem, because it was heated, and that destroys the cutter.\n\nRau câu powder comes from red seaweed. In English it is called agar. It is not a protein, so pineapple cannot cut it.",
+      "adult": "Gelatin and agar both make jelly, but they behave quite differently. Gelatin is made from collagen, the tough protein in the skin, bones and tendons of animals. Agar is a kind of long sugar chain from the walls of red seaweeds, although it does not taste sweet.\n\nThe difference shows in warm weather. A gelatin dessert goes soft on a hot day. Agar sets at about 32 to 42 degrees, so it does not even need a refrigerator. And once it is firm, it only melts at above 85 degrees. That is why rau câu holds its shape at a summer party in Vietnam.\n\nThis very thing helped medicine. In 1881, Walther Hesse was working in Germany with Robert Koch, who was looking for the germs that cause diseases. The germs were to grow on a layer of gelatin. But it melted in the warmth, and some germs simply ate it. Walther's wife, Fanny Hesse, knew agar from her kitchen. Friends of the family had brought the tip from Southeast Asia. She suggested trying it, and it worked.\n\nTo this day, laboratories all over the world grow bacteria on agar. Her name was hardly mentioned at the time.",
+      "deep_dive": "In an animal's skin, collagen is built like a rope: three long protein chains are wound around each other, and many such ropes lie side by side. To get gelatin, factories treat skins and bones with acid or alkali and then with warm water. The ropes come apart into single chains.\n\nIn warm water these chains are loose and tangled. On cooling, they remember their old form, so to speak. In short sections, three chains wind together again as they did in the skin. But a perfect rope is no longer possible, because the chains are of different lengths and lie crisscross. So one chain is wound up with other partners in several places. That is the net. Only a few percent of gelatin are enough to hold all the rest, which is water.\n\nThe joints are held together by weak forces only. A little warmth breaks them, and cooling joins them again. You can repeat this many times.\n\nIn agar, too, chains wind around each other, and then the coils lie together in bundles. This makes the joints much stronger. To pull them apart, you need far more heat than was left when they formed. So agar has two different temperatures: it sets at around 40 degrees and melts above 85. Physicists call this hysteresis.\n\nJapan tells a story about the discovery of agar powder. An innkeeper is said to have thrown seaweed jelly out into the winter night around 1658. It froze, thawed and dried, and what was left could be cooked into jelly again. Whether it really happened that way, nobody knows."
+    },
+    "vi": {
+      "kids": "Thạch rung rinh nhưng không chảy. Thế mà nó gần như toàn là nước! Cái gì giữ nước lại?\n\nTrong nước thạch còn ấm có những sợi dài và mảnh, nhỏ đến mức mắt không thấy. Khi nguội, các sợi móc vào nhau. Chúng đan thành một tấm lưới, và nước bị nhốt trong đó.\n\nCó hai loại sợi. Gelatin lấy từ da và xương động vật. Còn rau câu, món thạch bạn hay ăn, lấy từ rong biển.\n\nVậy là khi ăn rau câu, bạn đang ăn một chút biển đấy!",
+      "explorer": "Đổ nước nóng vào bột gelatin, bột dường như biến mất. Nhưng nó vẫn ở đó. Nó đã tách ra thành những sợi dài, bơi tự do trong nước.\n\nKhi nước nguội dần, các sợi chuyển động chậm lại. Ở một vài chỗ, chúng xoắn vào nhau. Rất nhiều nút xoắn như thế tạo thành tấm lưới giăng khắp bát. Nước nằm trong các mắt lưới và không chảy đi được. Thạch đã đông. Hâm nóng lên, các nút xoắn lại rời ra và thạch lại lỏng. Trong miệng ấm, gelatin tự tan.\n\nDứa tươi thì phá hỏng cuộc vui. Trong dứa có một chất cắt sợi gelatin thành từng mẩu ngắn, mà mẩu ngắn thì không đan thành lưới được. Kiwi và đu đủ cũng thế. Dứa đóng hộp thì không sao, vì nó đã được đun nóng, và sức nóng làm hỏng \"cái kéo\" ấy.\n\nBột rau câu lấy từ rong biển đỏ. Ở Việt Nam, người ta hay dùng loài rong câu chỉ vàng. Rau câu không phải chất đạm, nên dứa không cắt được nó.",
+      "adult": "Gelatin và rau câu đều làm ra thạch, nhưng tính nết rất khác nhau. Gelatin làm từ collagen, loại chất đạm dai trong da, xương và gân động vật. Rau câu, còn gọi là agar, là một kiểu chuỗi đường dài lấy từ thành tế bào của rong đỏ, dù ăn không thấy ngọt.\n\nSự khác nhau lộ ra khi trời nóng. Món thạch gelatin mềm nhũn trong ngày hè. Còn rau câu đông ở khoảng 32 đến 42 độ C, nên chẳng cần tủ lạnh cũng đông. Và khi đã đông rồi, phải trên 85 độ C nó mới chảy. Vì thế đĩa rau câu trong bữa tiệc mùa hè vẫn giữ nguyên hình dáng.\n\nChính điều này từng giúp ích cho y học. Năm 1881, Walther Hesse làm việc ở Đức cùng Robert Koch, người đang tìm các vi trùng gây bệnh. Họ muốn nuôi vi trùng trên một lớp gelatin. Nhưng lớp này bị chảy khi ấm, và có loại vi trùng còn ăn luôn nó. Fanny Hesse, vợ của Walther, quen dùng agar trong bếp. Bà biết đến nó nhờ những người quen từng sống ở Đông Nam Á. Bà gợi ý dùng thử, và cách ấy thành công.\n\nĐến nay, các phòng thí nghiệm trên khắp thế giới vẫn nuôi vi khuẩn trên agar. Còn tên của bà thì hồi đó hầu như không được nhắc tới.",
+      "deep_dive": "Trong da động vật, collagen giống như một sợi thừng: ba chuỗi chất đạm dài xoắn quanh nhau, và nhiều sợi thừng như thế nằm sát nhau. Để có gelatin, nhà máy xử lý da và xương bằng axit hoặc kiềm, rồi ngâm trong nước ấm. Các sợi thừng tách ra thành từng chuỗi riêng.\n\nTrong nước ấm, các chuỗi ấy rời rạc và rối vào nhau. Khi nguội, có thể nói chúng \"nhớ lại\" hình dạng cũ. Ở từng đoạn ngắn, ba chuỗi lại xoắn vào nhau như hồi còn trong da. Nhưng không thể thành một sợi thừng hoàn hảo nữa, vì các chuỗi dài ngắn khác nhau và nằm lộn xộn. Thế là một chuỗi xoắn với những bạn khác nhau ở nhiều chỗ. Đó chính là tấm lưới. Chỉ cần vài phần trăm gelatin là đủ giữ toàn bộ phần còn lại, tức là nước.\n\nCác chỗ nối chỉ được giữ bằng lực yếu. Hơi ấm một chút là chúng rời ra, nguội đi thì lại nối. Bạn có thể lặp lại nhiều lần.\n\nỞ agar, các chuỗi cũng xoắn vào nhau, rồi các vòng xoắn còn chụm lại thành bó. Nhờ vậy chỗ nối bền hơn nhiều. Muốn tách chúng ra, cần nóng hơn hẳn so với lúc chúng hình thành. Vì thế agar có hai nhiệt độ khác nhau: đông ở quanh 40 độ C và chảy ở trên 85 độ C. Các nhà vật lý gọi đó là hiện tượng trễ.\n\nNgười Nhật kể một câu chuyện về việc tìm ra agar khô. Khoảng năm 1658, một chủ quán trọ hắt món thạch rong biển ra ngoài trời đêm mùa đông. Nó đóng băng, tan ra rồi khô lại, và phần còn lại vẫn nấu thành thạch được. Có đúng như vậy hay không thì không ai biết chắc."
+    }
+  },
+  "didYouKnow": {
+    "en": "Laboratories grow bacteria on agar, the same seaweed jelly that is used for dessert.",
+    "vi": "Các phòng thí nghiệm nuôi vi khuẩn trên agar, cũng chính là thứ thạch rong biển dùng làm món tráng miệng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gelatin",
+        "vi": "gelatin"
+      },
+      "meaning": {
+        "en": "A powder from animal skin and bones that makes jelly.",
+        "vi": "Bột lấy từ da và xương động vật, dùng làm thạch."
+      }
+    },
+    {
+      "term": {
+        "en": "protein",
+        "vi": "chất đạm"
+      },
+      "meaning": {
+        "en": "A building block of the body, in meat, eggs and beans.",
+        "vi": "Chất xây dựng cơ thể, có trong thịt, trứng, đậu."
+      }
+    },
+    {
+      "term": {
+        "en": "seaweed",
+        "vi": "rong biển"
+      },
+      "meaning": {
+        "en": "Plant-like living things that grow in the sea.",
+        "vi": "Sinh vật giống cây, mọc ở biển."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does rau câu, the Vietnamese jelly, come from?",
+        "vi": "Rau câu được làm từ gì?"
+      },
+      "choices": [
+        {
+          "en": "Seaweed",
+          "vi": "Rong biển"
+        },
+        {
+          "en": "Fish scales",
+          "vi": "Vảy cá biển"
+        },
+        {
+          "en": "Coconut shells",
+          "vi": "Vỏ dừa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It is made from red seaweed.",
+        "vi": "Người ta lấy nó từ rong biển đỏ."
+      }
+    },
+    {
+      "question": {
+        "en": "What is jelly mostly made of?",
+        "vi": "Thạch chủ yếu là gì?"
+      },
+      "choices": [
+        {
+          "en": "Air",
+          "vi": "Không khí"
+        },
+        {
+          "en": "Sugar",
+          "vi": "Đường"
+        },
+        {
+          "en": "Water",
+          "vi": "Nước"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A fine net of threads holds the water in place.",
+        "vi": "Một tấm lưới sợi rất mảnh giữ nước lại."
+      }
+    }
+  ],
+  "related": [
+    "why-eggs-turn-solid",
+    "how-yeast-makes-bubbles",
+    "how-ice-cream-freezes",
+    "pho-broth-chemistry"
+  ],
+  "sources": [
+    {
+      "title": "McGill University: Why can't I use fresh pineapple to make Jell-O?",
+      "url": "https://www.mcgill.ca/oss/article/general-science-you-asked/why-cant-i-use-fresh-pineapple-make-jell-o"
+    },
+    {
+      "title": "Science History Institute: Fanny Angelina Hesse",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/fanny-angelina-hesse/"
+    },
+    {
+      "title": "Wikipedia: Agar",
+      "url": "https://en.wikipedia.org/wiki/Agar"
+    },
+    {
+      "title": "Wikipedia: Gelatin",
+      "url": "https://en.wikipedia.org/wiki/Gelatin"
+    },
+    {
+      "title": "Wikipedia: Fanny Hesse",
+      "url": "https://en.wikipedia.org/wiki/Fanny_Hesse"
+    }
+  ]
+}
