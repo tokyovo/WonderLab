@@ -1,0 +1,201 @@
+{
+  "slug": "the-zombie-ant-fungus",
+  "category": "strange",
+  "color": "forest",
+  "icon": "🍄",
+  "title": {
+    "en": "The zombie ant fungus",
+    "vi": "Loài nấm và “kiến xác sống”"
+  },
+  "hook": {
+    "en": "It has no brain and no legs. Still, it gets an ant to do what it needs.",
+    "vi": "Nó không có não, cũng không có chân. Vậy mà nó khiến con kiến làm điều nó cần."
+  },
+  "search": {
+    "en": [
+      "Ophiocordyceps",
+      "rainforest",
+      "parasite",
+      "spores",
+      "mind control",
+      "carpenter ant"
+    ],
+    "vi": [
+      "Ophiocordyceps",
+      "rừng mưa",
+      "ký sinh trùng",
+      "bào tử",
+      "điều khiển côn trùng",
+      "zombie"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of the rainforest floor: an ant hangs under a leaf close to the ground. A thin stalk with a small round ball grows from it, and fine spores fall down",
+      "vi": "Hình vẽ mặt đất rừng mưa: một con kiến bám dưới chiếc lá gần mặt đất. Từ con kiến mọc ra một cuống mảnh có quả cầu nhỏ, và bào tử li ti rơi xuống"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A sick ant leaves its nest high up in the trees. Where does it end up?",
+      "vi": "Một con kiến bị bệnh rời khỏi tổ trên cây cao. Cuối cùng nó ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "Under a leaf near the ground",
+        "vi": "Dưới chiếc lá gần mặt đất"
+      },
+      {
+        "en": "In a hole that it dug itself",
+        "vi": "Trong cái hố do nó tự đào"
+      },
+      {
+        "en": "On the top of the highest tree",
+        "vi": "Trên ngọn cây cao nhất"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "There, it is just warm and damp enough for the fungus to grow. In the nest, it could not ripen.",
+      "vi": "Ở đó vừa đủ ấm và ẩm để nấm mọc. Còn trong tổ thì nó không chín được."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In the rainforest lives a fungus, a relative of mushrooms. But it does not grow on wood. It grows in ants!\n\nWhen a tiny spore gets into an ant, the ant becomes sick. After some days, it leaves its nest in the trees. It climbs under a leaf near the ground and holds on tight. There it dies, and a thin stalk grows out of it. New spores fall from the stalk.\n\nPeople call this a zombie ant. But zombies are only made up. This is an illness of ants. People cannot get it!",
+      "explorer": "Why does the ant do that? For the fungus, the place matters a lot. In the nest, it cannot ripen. Researchers in the rainforest of Thailand measured where the sick ants were hanging: about 25 centimeters above the ground, under a leaf. There it is damp and not too hot.\n\nThen they did a test. They carried some of the dead ants to other places. The fungus grew worse there. So the ant had ended up at just the right spot.\n\nThe ant does not choose this place. Its illness drives it there. It is a bit like when you have to sneeze: you do not want to, but a cold makes you do it, and that helps the virus to travel. The fungus just does it in a much more complicated way.",
+      "adult": "It sounds as if the fungus sat in the head of the ant and steered it like a driver. Researchers wanted to know exactly. In 2017, they cut a sick ant into extremely thin slices, took pictures of them and had a computer put the pictures together. The fungus was almost everywhere in the body. Its cells had joined together to form nets around the muscles. But they found none in the brain!\n\nSo the fungus does not steer the brain from the inside. It probably works with substances that it gives off, and directly on the muscles. In 2019, another study looked at the jaws. The muscles there were cramped very tightly. That is why the ant does not let go of the leaf anymore, even after its death.\n\nIs this a danger to the ants as a whole? Surprisingly, not a big one. One team watched ant colonies in the rainforest for 20 months. Every single one had the fungus, but none died out from it. A colony lost about 15 ants a month. For a large one, that is something like a cold that never quite goes away.\n\nAnd we do not have to worry. An expert from the American health agency CDC was asked whether this fungus could jump to people, as in a well-known video game. His answer: no chance. Our bodies are much too warm for it, and they are built quite differently.",
+      "deep_dive": "The story is very old. In a pit in Germany, researchers found a fossil leaf that is 48 million years old. On its veins are bite marks that look just like those of sick ants today. Back then, nature there was in some ways like that of Southeast Asia today. If the researchers are right, the fungus was already playing its trick long before there were people.\n\nIt got its scientific start in 1859, when the naturalist Alfred Russel Wallace came across it. For a long time, it was thought to be a single species. Now it is clear that there are many. As a rule, each one fits only one or a few kinds of ants, as a key fits its lock. New ones are described again and again. In 2022, researchers reported on a species that was new to science, from China and Vietnam. So such ants hang in the forests of Vietnam too, and most people walk past them without noticing.\n\nThe fungus has enemies as well. Other fungi grow over it and stop it from making spores. That is one reason why it does not get out of hand. In the forest, hardly anybody is only a hunter or only prey.\n\nWhat do researchers want with it? On the one hand, they want to understand how a creature without a brain can change the behavior of another one. Nobody can explain every step yet. On the other hand, fungi make many unusual substances, and some medicines come from fungi. A relative of this group gave us a medicine that people need after getting a new organ. That does not mean that one should collect such fungi and eat them. Nobody should do that without an expert.\n\nAnd “zombie”? The word makes people curious, but it frightens some of them for no reason. It would be more exact to say: an illness that changes how an animal behaves. That is not even rare in nature."
+    },
+    "vi": {
+      "kids": "Trong rừng mưa có một loài nấm, họ hàng của những cây nấm bạn biết. Nhưng nó không mọc trên gỗ. Nó mọc trong con kiến!\n\nKhi một bào tử tí hon chui vào người kiến, con kiến bị bệnh. Sau vài ngày, nó rời tổ ở trên cây. Nó trèo xuống dưới một chiếc lá gần mặt đất và bám thật chặt. Nó chết ở đó, rồi một cuống mảnh mọc ra từ con kiến. Từ cuống ấy, bào tử mới rơi xuống.\n\nNgười ta gọi nó là “kiến xác sống”. Nhưng xác sống chỉ là chuyện tưởng tượng. Đây là một căn bệnh của kiến. Con người không thể mắc bệnh này!",
+      "explorer": "Vì sao con kiến làm vậy? Với loài nấm, chỗ ở rất quan trọng. Ở trong tổ, nó không chín được. Các nhà nghiên cứu ở rừng mưa Thái Lan đã đo xem những con kiến bệnh bám ở đâu: cách mặt đất khoảng 25 xentimét, bên dưới một chiếc lá. Ở đó ẩm và không quá nóng.\n\nSau đó họ làm một thí nghiệm. Họ mang một số con kiến đã chết sang chỗ khác. Ở những chỗ ấy, nấm mọc kém hơn. Vậy là con kiến đã đến đúng nơi thích hợp nhất.\n\nCon kiến không tự chọn nơi này. Căn bệnh đẩy nó đến đó. Hơi giống lúc bạn phải hắt hơi: bạn không muốn, nhưng cơn cảm lạnh khiến bạn làm thế, và điều đó giúp virus lan đi. Chỉ là loài nấm làm việc này theo cách phức tạp hơn nhiều.",
+      "adult": "Nghe như thể loài nấm ngồi trong đầu con kiến và lái nó như một người tài xế. Các nhà nghiên cứu muốn biết chính xác. Năm 2017, họ cắt một con kiến bệnh thành những lát cực mỏng, chụp ảnh từng lát rồi cho máy tính ghép lại. Nấm có ở gần như khắp cơ thể. Các tế bào nấm nối với nhau thành những tấm lưới quanh các cơ. Nhưng trong não thì họ không thấy tế bào nấm nào!\n\nVậy là nấm không điều khiển bộ não từ bên trong. Có lẽ nó tác động bằng những chất mà nó tiết ra, và tác động thẳng vào cơ. Năm 2019, một nghiên cứu khác xem xét bộ hàm. Các cơ ở đó co cứng rất chặt. Vì thế con kiến không nhả chiếc lá ra nữa, kể cả sau khi chết.\n\nĐiều này có nguy hiểm cho cả loài kiến không? Thật bất ngờ là không nhiều. Một nhóm nghiên cứu theo dõi các đàn kiến trong rừng mưa suốt 20 tháng. Đàn nào cũng có nấm, nhưng không đàn nào chết hết vì nó. Mỗi tháng, một đàn mất khoảng 15 con. Với một đàn lớn, chuyện đó giống như một cơn cảm lạnh chẳng bao giờ khỏi hẳn.\n\nCòn chúng ta thì không phải lo. Một chuyên gia của cơ quan y tế Mỹ CDC được hỏi liệu loài nấm này có thể lây sang người như trong một trò chơi điện tử nổi tiếng không. Ông trả lời: không có khả năng nào. Cơ thể ta quá ấm đối với nó, và được cấu tạo khác hẳn.",
+      "deep_dive": "Câu chuyện này rất xưa. Trong một mỏ đá ở Đức, các nhà nghiên cứu tìm thấy một chiếc lá hóa thạch 48 triệu năm tuổi. Trên gân lá có những vết cắn trông y như vết của kiến bệnh ngày nay. Hồi đó, thiên nhiên ở nơi ấy có những điểm giống Đông Nam Á ngày nay. Nếu các nhà nghiên cứu đúng thì loài nấm đã dùng mẹo này từ rất lâu trước khi có con người.\n\nGiới khoa học biết đến nó từ năm 1859, khi nhà tự nhiên học Alfred Russel Wallace bắt gặp nó. Suốt một thời gian dài, người ta tưởng chỉ có một loài duy nhất. Giờ thì đã rõ là có rất nhiều loài. Thường thì mỗi loài nấm chỉ hợp với một hoặc vài loài kiến, như chìa khóa hợp với ổ khóa. Người ta liên tục mô tả thêm loài mới. Năm 2022, các nhà nghiên cứu công bố một loài mới với khoa học, tìm thấy ở Trung Quốc và Việt Nam. Vậy là trong rừng Việt Nam cũng có những con kiến như thế, và phần lớn mọi người đi ngang qua mà không để ý.\n\nLoài nấm này cũng có kẻ thù. Những loại nấm khác mọc trùm lên và ngăn nó tạo bào tử. Đó là một lý do khiến nó không lan tràn quá mức. Trong rừng, hầu như chẳng ai chỉ là kẻ đi săn hay chỉ là con mồi.\n\nCác nhà nghiên cứu muốn gì ở nó? Một mặt, họ muốn hiểu làm sao một sinh vật không có não lại thay đổi được hành vi của một sinh vật khác. Đến nay chưa ai giải thích được từng bước. Mặt khác, nấm tạo ra nhiều chất lạ, và một số loại thuốc có nguồn gốc từ nấm. Một họ hàng của nhóm này đã cho ta một loại thuốc mà người được ghép tạng cần dùng. Điều đó không có nghĩa là nên hái những loại nấm như vậy để ăn. Không ai nên làm thế nếu không có chuyên gia.\n\nCòn từ “xác sống”? Từ ấy khiến người ta tò mò, nhưng cũng làm một số người sợ mà chẳng có lý do. Nói chính xác hơn thì đây là một căn bệnh làm thay đổi hành vi của con vật. Trong thiên nhiên, điều đó thậm chí không hiếm."
+    }
+  },
+  "didYouKnow": {
+    "en": "The fungus is an old trickster: a leaf with the bite marks of such ants is 48 million years old.",
+    "vi": "Loài nấm này đã dùng mẹo ấy từ rất xưa: một chiếc lá có vết cắn của những con kiến như thế đã 48 triệu năm tuổi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fungus",
+        "vi": "nấm"
+      },
+      "meaning": {
+        "en": "A living thing such as a mushroom or mold. It is neither plant nor animal.",
+        "vi": "Sinh vật như nấm rơm hay nấm mốc. Nó không phải cây, cũng không phải con vật."
+      }
+    },
+    {
+      "term": {
+        "en": "spore",
+        "vi": "bào tử"
+      },
+      "meaning": {
+        "en": "A tiny grain from which a new fungus can grow.",
+        "vi": "Hạt tí hon mà từ đó một cây nấm mới có thể mọc lên."
+      }
+    },
+    {
+      "term": {
+        "en": "nest",
+        "vi": "tổ"
+      },
+      "meaning": {
+        "en": "The place where animals live and raise their young.",
+        "vi": "Nơi các con vật ở và nuôi con."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Can people get this illness?",
+        "vi": "Con người có mắc bệnh này không?"
+      },
+      "choices": [
+        {
+          "en": "Yes, from every mushroom there is",
+          "vi": "Có, từ mọi cây nấm trong rừng"
+        },
+        {
+          "en": "Only while they are asleep",
+          "vi": "Chỉ khi họ đang ngủ say"
+        },
+        {
+          "en": "No, it is an illness of ants",
+          "vi": "Không, đây là bệnh của kiến"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The fungus fits ants. Our bodies are much too warm for it.",
+        "vi": "Loài nấm này hợp với kiến. Cơ thể ta quá ấm đối với nó."
+      }
+    },
+    {
+      "question": {
+        "en": "How do we know that the fungus did this long ago?",
+        "vi": "Làm sao ta biết loài nấm đã làm điều này từ rất xưa?"
+      },
+      "choices": [
+        {
+          "en": "A king wrote it in a book",
+          "vi": "Một ông vua đã viết trong sách"
+        },
+        {
+          "en": "A very old leaf has bite marks",
+          "vi": "Một chiếc lá rất cổ có vết cắn"
+        },
+        {
+          "en": "An old ant told a story about it",
+          "vi": "Một con kiến già đã kể lại"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The marks look just like those on leaves today.",
+        "vi": "Những vết đó trông y như trên lá cây ngày nay."
+      }
+    }
+  ],
+  "related": [
+    "how-ants-work-together",
+    "how-mushrooms-connect-forests",
+    "the-animal-that-needs-no-oxygen"
+  ],
+  "sources": [
+    {
+      "title": "Andersen 2009: The life of a dead ant",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19627240/"
+    },
+    {
+      "title": "Fredericksen 2017: The fungus in the body of the ant",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29114054/"
+    },
+    {
+      "title": "Mangold 2019: Why the ant does not let go",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31315924/"
+    },
+    {
+      "title": "Loreto 2014: Ant colonies live with the fungus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25133749/"
+    },
+    {
+      "title": "Hughes 2011: Bite marks on a fossil leaf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20719770/"
+    },
+    {
+      "title": "Scientific American: Could the zombie fungus infect people?",
+      "url": "https://www.scientificamerican.com/article/could-the-zombie-fungus-in-tvs-the-last-of-us-really-infect-people/"
+    },
+    {
+      "title": "Wikipedia: Ophiocordyceps unilateralis",
+      "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis"
+    }
+  ]
+}

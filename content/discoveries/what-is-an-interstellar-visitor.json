@@ -1,0 +1,206 @@
+{
+  "slug": "what-is-an-interstellar-visitor",
+  "category": "space",
+  "color": "ocean",
+  "icon": "☄️",
+  "title": {
+    "en": "What is an interstellar visitor?",
+    "vi": "Vị khách liên sao là gì?"
+  },
+  "hook": {
+    "en": "It came from far beyond our solar system. It will never return.",
+    "vi": "Nó đến từ nơi rất xa bên ngoài hệ Mặt Trời. Nó sẽ không bao giờ trở lại."
+  },
+  "search": {
+    "en": [
+      "Oumuamua",
+      "Borisov",
+      "3I/ATLAS",
+      "comet",
+      "asteroid",
+      "other stars",
+      "outer space"
+    ],
+    "vi": [
+      "Oumuamua",
+      "Borisov",
+      "3I/ATLAS",
+      "sao chổi",
+      "tiểu hành tinh",
+      "ngôi sao khác"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A telescope photo of a comet: a bright, hazy spot with a short tail. The stars behind it are drawn out into colored lines",
+      "vi": "Ảnh chụp sao chổi qua kính thiên văn: một đốm sáng mờ có cái đuôi ngắn. Các ngôi sao phía sau bị kéo thành những vệt màu"
+    },
+    "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/Shadow the Scientist; Image processing: J. Miller, M. Rodriguez, T.A. Rector, M. Zamani",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://noirlab.edu/public/images/noirlab2525a/"
+  },
+  "guess": {
+    "question": {
+      "en": "How do astronomers know that such an object does not belong to our Sun?",
+      "vi": "Làm sao các nhà thiên văn biết một vật như thế không thuộc về Mặt Trời của ta?"
+    },
+    "choices": [
+      {
+        "en": "It shines in a strange color",
+        "vi": "Nó có màu rất lạ"
+      },
+      {
+        "en": "It sends out radio signals",
+        "vi": "Nó phát tín hiệu vô tuyến"
+      },
+      {
+        "en": "It is too fast to be held",
+        "vi": "Nó quá nhanh, không giữ nổi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The Sun's gravity can bend its path, but it cannot catch it. So it must have come from outside.",
+      "vi": "Lực hấp dẫn của Mặt Trời bẻ cong đường bay của nó, nhưng không giữ nổi nó. Vậy nó phải đến từ bên ngoài."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Planets, moons and most comets belong to our Sun. Its gravity keeps them close, like a dog on a long leash.\n\nBut sometimes, a stranger flies through! It comes from the space between the stars. It is so fast that the Sun cannot hold it. It makes one curve and disappears forever.\n\nBy the end of 2026, people had found three of these visitors. One seemed to be a rock, the other two were comets with ice and dust.\n\nNone of them was dangerous for the Earth. They passed by very far away.",
+      "explorer": "The first visitor was discovered in 2017 by a telescope in Hawaii. It got the Hawaiian name ʻOumuamua. It was only a few hundred meters long, and it was already on its way out. Nobody ever saw its shape, only a dot of light. But the dot became brighter and dimmer again and again. So it was probably very long or very flat, and it tumbled.\n\nIn 2019, Gennady Borisov, who watches the sky as a hobby, found the second one with a telescope he had built. It was a comet with a real tail.\n\nThe third came in 2025 and is called 3I/ATLAS. The 3 stands for the third one, the I for interstellar. Near the Sun, it raced at about 250,000 kilometers per hour. That would take you from Hanoi to Ho Chi Minh City in about 17 seconds.",
+      "adult": "Where do such lumps come from? When planets are formed around a young star, a lot of rubble is left over. Large planets hurl some of it away with their gravity. It then drifts through the dark for millions or billions of years, until it happens to come close to another star, for example ours. Our solar system has surely lost many comets in the same way.\n\nʻOumuamua caused a lot of guessing. It moved away from the Sun slightly faster than gravity alone would allow, and yet no tail could be seen. Some people even talked about a spaceship. Most astronomers do not think so, because there are natural explanations. In 2023, two researchers showed one of them: on its long journey, radiation can form hydrogen inside the ice. When the Sun warms the ice, the gas escapes and gives the lump a tiny push. It cannot be seen in a telescope. Whether it really was like that, nobody can check anymore, because ʻOumuamua is too far away.\n\nWith 3I/ATLAS, there was more time. Telescopes on the ground and in space watched it for months, and even spacecraft near Mars took pictures. They saw a cloud of dust and water, as with other comets, and unusually much carbon dioxide. It never came closer to us than 270 million kilometers, almost twice as far as the Sun.\n\nIf you read headlines about aliens, ask: What was measured? Who checked it? Is there a simpler explanation?",
+      "deep_dive": "How can a few points of light in the sky reveal where something comes from? Astronomers measure the position again and again and calculate the path. Everything that belongs to the Sun moves on a closed curve, a long or a round oval. A visitor moves on an open curve, called a hyperbola. It comes in from one side, bends around the Sun and leaves in another direction, just as fast as it came.\n\nWhat makes these lumps so valuable is their material. Everything on Earth, every stone and also your body, was made from the same cloud as the Sun. A visitor was made somewhere else. It is a sample from a foreign solar system that comes to us for free. The light of 3I/ATLAS shows that its dust and ice are broadly similar to those of our own comets. So planets may be built from similar stuff elsewhere.\n\nIt may also be very old. Judging by its speed and direction, one group estimates that it is more than seven billion years old, older than the Sun. Another group says three to eleven billion. Such numbers are estimates, because nobody can hold the lump in their hands.\n\nCan we fly to one? It is hard, because the visitors are fast and are discovered late. The European Space Agency is building a probe called Comet Interceptor. It is supposed to wait in space until a suitable comet turns up. Most likely that will be a comet from the far edge of our own solar system. But if a visitor from another star happens to pass at the right place, it could have a chance.\n\nThree finds in eight years are not many. That does not mean that visitors are rare. They are small and dark, and until recently, no telescope searched the whole sky deeply enough. New telescopes will probably find more of them. Perhaps the fourth has already been found when you read this."
+    },
+    "vi": {
+      "kids": "Các hành tinh, mặt trăng và phần lớn sao chổi thuộc về Mặt Trời của chúng ta. Lực hấp dẫn của nó giữ chúng ở gần, như chú chó buộc sợi dây dài.\n\nNhưng thỉnh thoảng lại có một vị khách lạ bay qua! Nó đến từ khoảng không giữa các ngôi sao. Nó nhanh đến mức Mặt Trời không giữ nổi. Nó lượn một vòng cong rồi biến mất mãi mãi.\n\nĐến cuối năm 2026, người ta đã tìm thấy ba vị khách như thế. Một vị trông như tảng đá, hai vị kia là sao chổi có băng và bụi.\n\nKhông vị nào nguy hiểm cho Trái Đất. Chúng bay qua ở rất xa.",
+      "explorer": "Vị khách đầu tiên được một kính thiên văn ở Hawaii tìm thấy năm 2017. Nó mang cái tên tiếng Hawaii là ʻOumuamua. Nó chỉ dài vài trăm mét, và lúc đó đã đang bay ra ngoài. Chưa ai thấy được hình dạng của nó, chỉ thấy một chấm sáng. Nhưng chấm ấy cứ sáng lên rồi lại mờ đi. Vì thế có lẽ nó rất dài hoặc rất dẹt, và vừa bay vừa lộn nhào.\n\nNăm 2019, Gennady Borisov, một người ngắm sao nghiệp dư, tìm ra vị khách thứ hai bằng chiếc kính thiên văn tự làm. Đó là một sao chổi có đuôi hẳn hoi.\n\nVị thứ ba đến năm 2025, tên là 3I/ATLAS. Số 3 nghĩa là vị thứ ba, chữ I là viết tắt của “interstellar”, tức liên sao. Khi ở gần Mặt Trời, nó lao đi với tốc độ khoảng 250.000 kilômét một giờ. Với tốc độ ấy, bạn đi từ Hà Nội đến Thành phố Hồ Chí Minh chỉ mất khoảng 17 giây.",
+      "adult": "Những khối như thế từ đâu ra? Khi các hành tinh hình thành quanh một ngôi sao trẻ, rất nhiều mảnh vụn còn thừa lại. Các hành tinh lớn dùng lực hấp dẫn hất một phần trong đó ra ngoài. Rồi chúng trôi trong bóng tối hàng triệu hay hàng tỉ năm, cho đến khi tình cờ đến gần một ngôi sao khác, ví dụ ngôi sao của chúng ta. Chắc chắn hệ Mặt Trời cũng đã mất nhiều sao chổi theo cách đó.\n\nʻOumuamua làm người ta đoán già đoán non. Nó rời xa Mặt Trời nhanh hơn một chút so với khi chỉ có lực hấp dẫn, vậy mà không ai thấy cái đuôi nào. Có người còn nói đến tàu vũ trụ. Phần lớn các nhà thiên văn không nghĩ vậy, vì có những cách giải thích tự nhiên. Năm 2023, hai nhà nghiên cứu đưa ra một cách: trên chuyến đi dài, tia phóng xạ có thể tạo ra khí hydrogen trong băng. Khi Mặt Trời sưởi ấm lớp băng, khí thoát ra và đẩy nhẹ khối đá một cái. Kính thiên văn không nhìn thấy khí này. Có đúng như vậy hay không thì không ai kiểm tra được nữa, vì ʻOumuamua đã ở quá xa.\n\nVới 3I/ATLAS thì có nhiều thời gian hơn. Kính thiên văn trên mặt đất và trong vũ trụ theo dõi nó nhiều tháng, cả tàu vũ trụ ở gần sao Hỏa cũng chụp ảnh. Chúng thấy một đám mây bụi, nước và khí carbonic, như ở các sao chổi khác, nhưng khí carbonic nhiều khác thường. Lúc gần nhất, nó vẫn cách chúng ta 270 triệu kilômét, xa gần gấp đôi Mặt Trời.\n\nNếu bạn đọc thấy tít báo về người ngoài hành tinh, hãy hỏi: Người ta đã đo được gì? Ai đã kiểm tra? Có cách giải thích nào đơn giản hơn không?",
+      "deep_dive": "Làm sao vài chấm sáng trên trời lại cho biết một vật đến từ đâu? Các nhà thiên văn đo vị trí của nó nhiều lần rồi tính ra đường bay. Mọi thứ thuộc về Mặt Trời đều bay theo đường cong khép kín, một hình bầu dục dài hay gần tròn. Còn một vị khách thì bay theo đường cong mở, gọi là hypebol. Nó đến từ một phía, lượn quanh Mặt Trời rồi đi về một hướng khác, nhanh đúng như lúc đến.\n\nĐiều quý giá ở những khối này là chất liệu của chúng. Mọi thứ trên Trái Đất, từng viên đá và cả cơ thể bạn, đều được tạo ra từ cùng một đám mây với Mặt Trời. Còn vị khách thì được tạo ra ở nơi khác. Nó là một mẫu vật từ một hệ sao xa lạ, tự tìm đến ta mà không tốn đồng nào. Ánh sáng của 3I/ATLAS cho thấy bụi và băng của nó nhìn chung giống với sao chổi của chúng ta. Vậy có lẽ ở nơi khác, các hành tinh cũng được xây từ những chất tương tự.\n\nNó cũng có thể rất già. Dựa vào tốc độ và hướng bay, một nhóm ước tính nó hơn bảy tỉ năm tuổi, già hơn cả Mặt Trời. Một nhóm khác nói từ ba đến mười một tỉ năm. Những con số ấy chỉ là ước tính, vì không ai cầm được khối đá trên tay.\n\nTa có bay đến một vị khách được không? Khó lắm, vì chúng rất nhanh và thường được phát hiện muộn. Cơ quan Vũ trụ châu Âu đang chế tạo một tàu thăm dò tên là Comet Interceptor. Nó sẽ chờ sẵn trong vũ trụ cho đến khi có một sao chổi phù hợp. Nhiều khả năng đó sẽ là sao chổi từ rìa xa của chính hệ Mặt Trời. Nhưng nếu tình cờ có một vị khách từ ngôi sao khác bay qua đúng chỗ, con tàu cũng có thể có cơ hội.\n\nBa lần tìm thấy trong tám năm thì không nhiều. Điều đó không có nghĩa là các vị khách này hiếm. Chúng nhỏ và tối, và cho đến gần đây, chưa có kính thiên văn nào quét cả bầu trời đủ kỹ. Những kính thiên văn mới có lẽ sẽ tìm ra nhiều hơn. Biết đâu khi bạn đọc những dòng này, vị khách thứ tư đã được tìm thấy rồi."
+    }
+  },
+  "didYouKnow": {
+    "en": "The name ʻOumuamua is Hawaiian. It speaks of a messenger from afar who was the first to reach us.",
+    "vi": "Tên ʻOumuamua là tiếng Hawaii. Nó có nghĩa là “sứ giả từ phương xa đến đầu tiên”."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "interstellar",
+        "vi": "liên sao"
+      },
+      "meaning": {
+        "en": "Between the stars.",
+        "vi": "Ở khoảng giữa các ngôi sao."
+      }
+    },
+    {
+      "term": {
+        "en": "comet",
+        "vi": "sao chổi"
+      },
+      "meaning": {
+        "en": "A lump of ice and dust that forms a cloud and often a tail near the Sun.",
+        "vi": "Khối băng và bụi, khi đến gần Mặt Trời thì có đám mây bao quanh và thường có đuôi."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "lực hấp dẫn"
+      },
+      "meaning": {
+        "en": "The force that pulls things toward each other.",
+        "vi": "Lực kéo các vật lại gần nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How many of these visitors had been found by the end of 2026?",
+        "vi": "Đến cuối năm 2026, người ta đã tìm thấy bao nhiêu vị khách như thế?"
+      },
+      "choices": [
+        {
+          "en": "None at all",
+          "vi": "Chưa có vị nào"
+        },
+        {
+          "en": "Three",
+          "vi": "Ba vị"
+        },
+        {
+          "en": "More than a hundred",
+          "vi": "Hơn một trăm vị"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They came in 2017, 2019 and 2025.",
+        "vi": "Chúng đến vào các năm 2017, 2019 và 2025."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the name ʻOumuamua mean?",
+        "vi": "Cái tên ʻOumuamua có nghĩa là gì?"
+      },
+      "choices": [
+        {
+          "en": "A messenger from afar",
+          "vi": "Sứ giả từ phương xa"
+        },
+        {
+          "en": "A stone that sings at night",
+          "vi": "Hòn đá biết hát ban đêm"
+        },
+        {
+          "en": "The little brother of the Moon",
+          "vi": "Em trai của Mặt Trăng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The telescope that found it stands in Hawaii.",
+        "vi": "Kính thiên văn tìm ra nó nằm ở Hawaii."
+      }
+    }
+  ],
+  "related": [
+    "why-comets-have-tails",
+    "what-is-the-asteroid-belt",
+    "rogue-planets-without-a-sun",
+    "what-are-exoplanets"
+  ],
+  "sources": [
+    {
+      "title": "ESA: Comet 3I/ATLAS, frequently asked questions",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Comet_3I_ATLAS_frequently_asked_questions"
+    },
+    {
+      "title": "NASA: Comet 3I/ATLAS facts",
+      "url": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/"
+    },
+    {
+      "title": "NASA: ʻOumuamua",
+      "url": "https://science.nasa.gov/solar-system/comets/oumuamua/"
+    },
+    {
+      "title": "NASA: Comet 2I/Borisov",
+      "url": "https://science.nasa.gov/solar-system/comets/2i-borisov/"
+    },
+    {
+      "title": "NOIRLab: Growing tail of comet 3I/ATLAS",
+      "url": "https://noirlab.edu/public/news/noirlab2525/"
+    },
+    {
+      "title": "Bergner and Seligman 2023: Hydrogen and the path of ʻOumuamua",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36949336/"
+    },
+    {
+      "title": "Wikipedia: Interstellar object",
+      "url": "https://en.wikipedia.org/wiki/Interstellar_object"
+    }
+  ]
+}

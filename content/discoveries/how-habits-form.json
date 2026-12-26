@@ -1,0 +1,196 @@
+{
+  "slug": "how-habits-form",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🔁",
+  "title": {
+    "en": "How Do Habits Form?",
+    "vi": "Thói quen hình thành thế nào?"
+  },
+  "hook": {
+    "en": "“A new habit takes 21 days.” Many people say so, but studies found something else!",
+    "vi": "“21 ngày là có thói quen mới.” Nhiều người nói vậy, nhưng nghiên cứu lại thấy khác!"
+  },
+  "search": {
+    "en": [
+      "routine",
+      "daily life",
+      "21 days",
+      "brushing teeth",
+      "popcorn",
+      "self-control",
+      "psychology"
+    ],
+    "vi": [
+      "nếp sinh hoạt",
+      "21 ngày",
+      "đánh răng",
+      "bỏng ngô",
+      "tật xấu",
+      "tự giác",
+      "tâm lí học"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of three people in a movie theater. Each holds a bucket of popcorn and looks ahead without a smile",
+      "vi": "Hình vẽ ba người trong rạp chiếu phim. Ai cũng cầm một hộp bỏng ngô và nhìn thẳng, không cười"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Movie fans who always eat popcorn got a bucket that was a week old. What did they do?",
+      "vi": "Những người xem phim luôn ăn bỏng ngô được phát một hộp để đã cả tuần. Họ làm gì?"
+    },
+    "choices": [
+      {
+        "en": "They gave it back",
+        "vi": "Đem trả lại"
+      },
+      {
+        "en": "They ate as usual",
+        "vi": "Ăn như mọi khi"
+      },
+      {
+        "en": "They fed the birds",
+        "vi": "Đem cho chim ăn"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "They ate about as much as others did of fresh popcorn. The place set off the habit!",
+      "vi": "Họ ăn nhiều gần bằng những người được bỏng mới. Chính nơi chốn đã đánh thức thói quen!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Do you think hard about how to brush your teeth? Probably not. Your hand just does it. That is a habit!\n\nA habit grows when you do the same thing again and again in the same place or at the same time. Then the place gives you a sign: now!\n\nThis can be funny. At the movies, some people ate old popcorn that did not even taste good. They always ate popcorn there!\n\nDo you want a new habit? Tie it to an old one. Read one page right after brushing your teeth, every evening.",
+      "explorer": "Every habit has a trigger. It can be a place, a time, or something you have just done. You come home, and your shoes come off. You did not decide it. It just happened.\n\nIn the beginning you have to think about each step. If you repeat it often in the same situation, your brain links the two. Later the situation is enough to start the action.\n\nHow strong this can be was shown by a study in a movie theater. People who always ate popcorn there finished about as much of it when it was a week old. In a meeting room, the same kind of people left much of the stale stuff alone.\n\nAnd how long does a new habit take? There is no magic number. For health habits it was often two months or more. One person needed 4 days, another nearly a year.\n\nSo if you miss your goal after three weeks, nothing is wrong with you!",
+      "adult": "Habits save effort. Anyone who had to think through every shoelace would never leave the house on time. In a study with 105 people in Britain and Australia, participants were asked six times a day what they were doing. In about two thirds of the cases, habit had set it off. Most of the time that was fine with them, because it also matched what they wanted.\n\nThe trigger is usually the situation. Researchers in Los Angeles gave moviegoers either fresh or week-old popcorn. People who rarely ate popcorn there left most of the stale kind. Regular popcorn eaters ate about the same amount of both. When they watched clips in a meeting room, they too ate much less of the stale popcorn.\n\nThe famous 21 days come from an old self-help book, not from a measurement. A review of 20 studies on health habits found typical times of two to five months, with a range from 4 to 335 days. Simple things went faster: washing hands in a hospital became automatic within weeks, going to the gym only after months.\n\nWhat helps? Always the same moment, a small step, and a habit you chose yourself. Mornings worked better than evenings in some studies.\n\nFor a habit you want to lose, change the situation. Put the chips where you cannot see them. In the movie theater, it was even enough to eat with the other hand.",
+      "deep_dive": "A habit is more than something you do often. Researchers speak of one when a situation sets off an action without a new decision. You can test it: does the action go on even when it no longer brings anything?\n\nThis is what makes the popcorn study so neat. The reward was spoiled, and still the regulars kept eating, but only in the movie theater. When the cue was missing, or when they had to use the other hand, taste counted again. It is one study by one team, however, and it was about snacks.\n\nHow long a habit takes is hard to measure. In many studies people rate for themselves how automatic something feels. A review from 2024 found medians of 59 to 66 days and averages of 106 to 154 days. The gap arises because a few very slow cases pull the average up. More than half of the studies had a high risk of bias, and all of the participants were adults.\n\nAnother team avoided questionnaires. It let a computer search through more than 12 million visits to gyms and 40 million chances to wash hands in hospitals. When could a person's behavior be predicted well? For washing hands it took weeks, for the gym months. Again no magic number appeared.\n\nDeep in the brain, the basal ganglia are involved. They seem to keep the link between situation and action for a long time. That would explain why an old habit can return as soon as the old surroundings are back. It may therefore work better to replace a habit than only to forbid it.\n\nHow large a part of the day runs this way depends on how you ask. An older estimate said 43 percent, the newer one 65 percent. Both rest on what people report about themselves."
+    },
+    "vi": {
+      "kids": "Khi đánh răng, bạn có phải nghĩ thật kỹ không? Chắc là không. Tay bạn cứ thế làm thôi. Đó là thói quen!\n\nThói quen lớn dần khi bạn làm đi làm lại một việc ở cùng một nơi hay vào cùng một lúc. Rồi chính nơi ấy ra hiệu cho bạn: làm đi!\n\nChuyện này có khi rất buồn cười. Ở rạp chiếu phim, có người ăn bỏng ngô cũ chẳng ngon chút nào. Chỉ vì đến đó là họ luôn ăn bỏng!\n\nBạn muốn có thói quen mới à? Hãy buộc nó vào một thói quen cũ. Tối nào cũng đọc một trang sách ngay sau khi đánh răng nhé.",
+      "explorer": "Thói quen nào cũng có thứ khơi nó dậy. Đó có thể là một nơi, một thời điểm, hay việc bạn vừa làm xong. Bạn về đến nhà, thế là giày được cởi ra. Bạn đâu có quyết định gì. Nó tự xảy ra.\n\nLúc đầu bạn phải nghĩ đến từng bước. Nếu lặp lại nhiều lần trong cùng một hoàn cảnh, não sẽ nối hai thứ ấy với nhau. Về sau chỉ cần gặp hoàn cảnh đó là hành động bắt đầu.\n\nMột nghiên cứu ở rạp chiếu phim cho thấy điều này mạnh đến đâu. Những người đến rạp là ăn bỏng ngô vẫn ăn gần bằng ngần ấy dù bỏng đã để cả tuần. Còn trong phòng họp, những người như thế lại bỏ dở phần lớn bỏng cũ.\n\nVậy một thói quen mới cần bao lâu? Không có con số thần kỳ nào cả. Với thói quen tốt cho sức khỏe thì thường là hai tháng trở lên. Có người chỉ cần 4 ngày, có người mất gần một năm.\n\nCho nên nếu ba tuần rồi mà vẫn chưa quen thì bạn cũng chẳng có gì sai cả!",
+      "adult": "Thói quen giúp ta đỡ tốn sức. Nếu phải suy nghĩ về từng cái dây giày thì chẳng ai ra khỏi nhà đúng giờ. Trong một nghiên cứu với 105 người ở Anh và Úc, mỗi ngày người tham gia được hỏi sáu lần xem họ đang làm gì. Khoảng hai phần ba số lần, chính thói quen đã khởi động việc ấy. Phần lớn thời gian điều đó chẳng sao cả, vì nó cũng hợp với điều họ muốn.\n\nThứ khơi dậy thói quen thường là hoàn cảnh. Các nhà nghiên cứu ở Los Angeles phát cho khán giả bỏng ngô mới nổ hoặc bỏng đã để một tuần. Người ít khi ăn bỏng ở rạp bỏ lại phần lớn bỏng cũ. Người quen ăn bỏng thì ăn hai loại gần như nhau. Khi xem các đoạn phim trong phòng họp, chính những người quen ăn cũng ăn bỏng cũ ít hơn hẳn.\n\nCon số 21 ngày nổi tiếng đến từ một cuốn sách dạy cách sống ngày trước, không phải từ phép đo nào. Một bài tổng quan 20 nghiên cứu về thói quen sức khỏe cho thấy thời gian thường gặp là từ hai đến năm tháng, còn từng người thì dao động từ 4 đến 335 ngày. Việc đơn giản thì nhanh hơn: rửa tay trong bệnh viện thành thói quen sau vài tuần, còn đi tập ở phòng gym phải mất vài tháng.\n\nĐiều gì có ích? Luôn cùng một thời điểm, một bước nhỏ, và một thói quen do chính mình chọn. Trong vài nghiên cứu, buổi sáng hiệu quả hơn buổi tối.\n\nMuốn bỏ một thói quen thì hãy thay đổi hoàn cảnh. Cất gói bim bim ở chỗ không nhìn thấy. Ở rạp chiếu phim nọ, chỉ cần ăn bằng tay kia cũng đã đủ.",
+      "deep_dive": "Thói quen không chỉ là việc ta hay làm. Các nhà nghiên cứu gọi là thói quen khi một hoàn cảnh khởi động một hành động mà không cần quyết định lại. Có thể thử bằng cách này: hành động ấy có tiếp tục không, ngay cả khi nó chẳng còn đem lại gì?\n\nChính vì vậy mà nghiên cứu về bỏng ngô rất khéo. Phần thưởng đã bị làm hỏng, thế mà khách quen vẫn ăn, nhưng chỉ ở trong rạp. Khi thiếu tín hiệu quen thuộc, hoặc khi phải dùng tay kia, vị ngon dở lại có ý nghĩa. Tuy nhiên đây mới là một nghiên cứu của một nhóm, và chỉ nói về đồ ăn vặt.\n\nĐo xem thói quen cần bao lâu thì rất khó. Trong nhiều nghiên cứu, người tham gia tự chấm xem việc ấy đã tự động đến mức nào. Một bài tổng quan năm 2024 thấy trung vị là 59 đến 66 ngày, còn trung bình là 106 đến 154 ngày. Có khoảng cách ấy vì vài trường hợp rất chậm kéo số trung bình lên. Hơn một nửa số nghiên cứu có nguy cơ sai lệch cao, và tất cả người tham gia đều là người lớn.\n\nMột nhóm khác không dùng phiếu hỏi. Họ để máy tính lần qua hơn 12 triệu dữ liệu về phòng tập và 40 triệu dữ liệu về rửa tay trong bệnh viện. Từ khi nào có thể đoán đúng một người sẽ làm gì? Với việc rửa tay là vài tuần, với phòng tập là vài tháng. Lại một lần nữa, không có con số thần kỳ nào hiện ra.\n\nỞ sâu trong não, các hạch nền có tham gia vào việc này. Dường như chúng giữ mối nối giữa hoàn cảnh và hành động rất lâu. Điều đó có thể giải thích vì sao thói quen cũ quay lại ngay khi gặp lại khung cảnh cũ. Vì vậy, thay thói quen này bằng thói quen khác có thể hiệu quả hơn là chỉ cấm.\n\nBao nhiêu phần của một ngày trôi qua theo kiểu ấy thì còn tùy cách hỏi. Ước tính cũ nói là 43 phần trăm, ước tính mới là 65 phần trăm. Cả hai đều dựa vào lời kể của chính người tham gia."
+    }
+  },
+  "didYouKnow": {
+    "en": "In studies of health habits, one person needed only 4 days until it felt automatic, another 335 days!",
+    "vi": "Trong các nghiên cứu về thói quen sức khỏe, có người chỉ cần 4 ngày để quen, có người cần tới 335 ngày!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "habit",
+        "vi": "thói quen"
+      },
+      "meaning": {
+        "en": "Something you do again and again without thinking about it.",
+        "vi": "Việc bạn làm đi làm lại mà không cần nghĩ."
+      }
+    },
+    {
+      "term": {
+        "en": "trigger",
+        "vi": "tín hiệu khởi động"
+      },
+      "meaning": {
+        "en": "Something that sets an action going.",
+        "vi": "Thứ làm cho một hành động bắt đầu."
+      }
+    },
+    {
+      "term": {
+        "en": "to repeat",
+        "vi": "lặp lại"
+      },
+      "meaning": {
+        "en": "To do the same thing once more.",
+        "vi": "Làm lại đúng việc ấy thêm lần nữa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What can set off a habit?",
+        "vi": "Điều gì có thể khơi dậy một thói quen?"
+      },
+      "choices": [
+        {
+          "en": "A brand-new word",
+          "vi": "Một từ mới toanh"
+        },
+        {
+          "en": "A very hard sum",
+          "vi": "Một bài toán khó"
+        },
+        {
+          "en": "A familiar place",
+          "vi": "Một nơi quen thuộc"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "If you often do something in one place, the place itself becomes a sign.",
+        "vi": "Nếu hay làm một việc ở một nơi, chính nơi đó sẽ thành tín hiệu."
+      }
+    },
+    {
+      "question": {
+        "en": "How can you build a new habit?",
+        "vi": "Làm sao để tạo một thói quen mới?"
+      },
+      "choices": [
+        {
+          "en": "Tie it to an old one",
+          "vi": "Buộc nó vào thói quen cũ"
+        },
+        {
+          "en": "Do it once a year",
+          "vi": "Mỗi năm làm một lần"
+        },
+        {
+          "en": "Do it only at midnight",
+          "vi": "Chỉ làm vào lúc nửa đêm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "After brushing your teeth, for example. You already do that every day.",
+        "vi": "Chẳng hạn ngay sau khi đánh răng. Việc đó ngày nào bạn cũng làm rồi."
+      }
+    }
+  ],
+  "related": [
+    "why-practice-works",
+    "how-memory-works",
+    "how-attention-works",
+    "how-your-brain-talks"
+  ],
+  "sources": [
+    {
+      "title": "University of Southern California: Habit makes bad food too easy to swallow",
+      "url": "https://today.usc.edu/habit-makes-bad-food-too-easy-to-swallow/"
+    },
+    {
+      "title": "Healthcare: Time to form a habit, a review",
+      "url": "https://doi.org/10.3390/healthcare12232488"
+    },
+    {
+      "title": "PNAS: Habit formation in gyms and hospitals",
+      "url": "https://doi.org/10.1073/pnas.2216115120"
+    },
+    {
+      "title": "Psychology & Health: How habitual is everyday life?",
+      "url": "https://doi.org/10.1080/08870446.2025.2561149"
+    },
+    {
+      "title": "Wikipedia: Habit",
+      "url": "https://en.wikipedia.org/wiki/Habit"
+    }
+  ]
+}

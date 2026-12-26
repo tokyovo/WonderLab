@@ -1,0 +1,204 @@
+{
+  "slug": "why-songs-get-stuck",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "🎵",
+  "title": {
+    "en": "Why Do Songs Get Stuck in Your Head?",
+    "vi": "Vì sao bài hát cứ vang mãi trong đầu?"
+  },
+  "hook": {
+    "en": "It has a funny name: earworm. Luckily, no worm is involved!",
+    "vi": "Tiếng Anh gọi nó là “con sâu tai”. May là chẳng có con sâu nào!"
+  },
+  "search": {
+    "en": [
+      "earworm",
+      "music",
+      "catchy tune",
+      "melody",
+      "singing",
+      "pop song",
+      "memory"
+    ],
+    "vi": [
+      "sâu tai",
+      "âm nhạc",
+      "giai điệu",
+      "ca hát",
+      "nhạc bắt tai",
+      "ngân nga",
+      "trí nhớ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a child with colorful music notes circling around the head on a dotted loop. A pack of chewing gum lies next to the child",
+      "vi": "Hình vẽ một bạn nhỏ với những nốt nhạc nhiều màu quay vòng quanh đầu. Bên cạnh có một gói kẹo cao su"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In an experiment, what helped people have fewer songs stuck in their heads?",
+      "vi": "Trong một thí nghiệm, điều gì giúp bài hát bớt vang trong đầu?"
+    },
+    "choices": [
+      {
+        "en": "Wearing a warm hat",
+        "vi": "Đội mũ thật ấm"
+      },
+      {
+        "en": "Drinking cold milk",
+        "vi": "Uống sữa lạnh"
+      },
+      {
+        "en": "Chewing gum",
+        "vi": "Nhai kẹo cao su"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "We seem to sing along silently with our mouths. Chewing gets in the way!",
+      "vi": "Có vẻ miệng ta thầm hát theo. Khi nhai thì miệng bận mất rồi!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "La la la, and again, la la la! A little piece of a song goes round and round in your head. You did not even ask for it!\n\nThis happens to nearly everybody. Often it is a song you have just heard. It likes to come when you are bored or tired.\n\nIs it dangerous? No. Most people even like it.\n\nIf it bugs you, do something that keeps your head busy, such as a puzzle or a good book. You can also sing the song to the very end!",
+      "explorer": "You brush your teeth, and suddenly it is there: a few seconds of a song, over and over. In English this is called an earworm.\n\nIn a big survey in Finland, 9 out of 10 people said that they had one at least once a week. Usually it is music they know well and heard not long ago. A word, a place, or a person can also bring a song back.\n\nSome songs stick better than others. Researchers asked 3,000 people about pop songs. The stickiest ones were often fairly fast. Their melody was simple, but it had something special in it, such as a big jump or a note repeated many times.\n\nWhy can chewing gum help? When a song plays in your head, the parts of the brain that move your mouth seem to sing along. If your mouth is busy, that gets harder.\n\nA puzzle or a book can also push the song away.",
+      "adult": "An earworm is music that starts in your head without being asked, usually only a short piece of it. In a Finnish internet survey with almost 12,000 participants, 92 percent knew this from every week of their lives. It is not an illness. Most people find their earworms pleasant or do not mind them, and only about a third say they are bothered.\n\nThe mind seems to start playing music when it has room to spare: on the way to work, during exercise, when tired or bored. Often it takes a song heard not long ago.\n\nWhat makes a song stick? A team in London compared pop songs that many people named with songs that were just as popular but were not named. The sticky ones were on average a bit faster. Their melodies followed a familiar up and down, and yet had some unusual leaps or repetitions. This is true of Western pop music. For other kinds of music, much less is known.\n\nIf one is getting on your nerves, there is a charming tip from the University of Reading. In three experiments, people who chewed gum had fewer unwanted songs in their heads. Reading, solving a puzzle, or hearing the song to the end are said to help too, but this has been tested less well.\n\nOne more thing for parents: in a small study with young adults, music just before bed led to more earworms at night and to worse sleep.",
+      "deep_dive": "Nobody can look into a head and hear the song. So researchers ask, and the way they ask changes the answer. When people look back, they talk of earworms lasting for hours. When they press a button during the experience, a single one lasts less than ten seconds on average. It then stops and comes back.\n\nHow exact is this inner music? For a study in 2024, 30 people got messages at surprise moments during one week. Each time, they recorded themselves singing whatever was playing in their heads. About 45 percent of the recordings were in exactly the same key as the original, and 69 percent were no more than a semitone off. Hardly any of us can name a note just by hearing it, but our memory for songs is apparently much better than we think.\n\nThe gum experiments give a hint of how it works. When we imagine a melody, areas that plan the movements of speaking and singing seem to take part. Chewing keeps this system busy. Tapping a finger did not do the same job, so it is not only a matter of distraction. The effect was moderate, though, and it did not make the songs vanish.\n\nA popular explanation says that unfinished things stay in the memory longer, and that a half song therefore keeps coming back. Tests have supported this only in part. The effect of the last song heard is clearer: in several experiments it was the one most likely to return.\n\nSleep offers a surprise. In a sleep laboratory, 50 young adults heard pop songs before going to bed, some with singing and some without. The versions without words caused more earworms at night. Perhaps the brain fills in the missing part, but that is a guess.\n\nRarely, music in the head becomes a real burden that does not stop. Then it is worth talking to a doctor."
+    },
+    "vi": {
+      "kids": "La la la, rồi lại la la la! Một mẩu bài hát cứ quay vòng vòng trong đầu bạn. Mà bạn có gọi nó đến đâu!\n\nGần như ai cũng gặp chuyện này. Thường đó là bài bạn vừa nghe xong. Nó thích ghé chơi khi bạn chán hay khi bạn mệt.\n\nCó nguy hiểm không? Không đâu. Đa số mọi người còn thấy thích nữa.\n\nNếu thấy phiền, bạn hãy làm việc gì khiến đầu óc bận rộn, như chơi câu đố hay đọc một cuốn sách hay. Bạn cũng có thể hát bài đó cho đến hết!",
+      "explorer": "Bạn đang đánh răng thì bỗng nó đến: vài giây của một bài hát, lặp đi lặp lại. Tiếng Anh gọi đó là “earworm”, nghĩa là con sâu tai.\n\nTrong một cuộc khảo sát lớn ở Phần Lan, cứ 10 người thì có 9 người nói tuần nào họ cũng gặp ít nhất một lần. Thường đó là bài họ thuộc và mới nghe chưa lâu. Một từ, một nơi hay một người cũng có thể gọi bài hát trở lại.\n\nCó những bài dễ “dính” hơn bài khác. Các nhà nghiên cứu đã hỏi 3.000 người về nhạc pop. Những bài dính nhất thường khá nhanh. Giai điệu của chúng đơn giản nhưng có điểm gì đó đặc biệt, như một quãng nhảy xa hay một nốt được lặp lại nhiều lần.\n\nVì sao nhai kẹo cao su lại có ích? Khi bài hát vang trong đầu, những phần não điều khiển miệng dường như cũng hát theo. Miệng mà bận thì việc ấy khó hơn.\n\nMột câu đố hay một cuốn sách cũng có thể đẩy bài hát đi.",
+      "adult": "“Sâu tai” là đoạn nhạc tự vang lên trong đầu mà không ai gọi, thường chỉ là một mẩu ngắn. Trong một khảo sát trên mạng ở Phần Lan với gần 12.000 người, 92 phần trăm cho biết tuần nào cũng gặp. Đây không phải là bệnh. Phần lớn mọi người thấy dễ chịu hoặc chẳng bận tâm, chỉ khoảng một phần ba nói là bị làm phiền.\n\nĐầu óc dường như tự bật nhạc khi còn chỗ trống: trên đường đi làm, lúc tập thể dục, khi mệt hay khi chán. Nó thường chọn bài mới nghe cách đó không lâu.\n\nĐiều gì khiến một bài hát dễ “dính”? Một nhóm ở London so sánh những bài nhạc pop được nhiều người nhắc đến với những bài nổi tiếng tương đương mà không ai nhắc. Các bài dính trung bình nhanh hơn một chút. Giai điệu của chúng lên xuống theo lối quen thuộc, nhưng lại có vài quãng nhảy hay chỗ lặp khác thường. Điều này đúng với nhạc pop phương Tây. Với các loại nhạc khác, người ta biết ít hơn nhiều.\n\nNếu nó làm bạn khó chịu, Đại học Reading có một mẹo rất dễ thương. Trong ba thí nghiệm, người nhai kẹo cao su ít bị bài hát không mong muốn vang trong đầu hơn. Đọc sách, giải câu đố hay nghe hết cả bài cũng được cho là có ích, nhưng những cách này chưa được kiểm tra kỹ bằng.\n\nThêm một điều cho cha mẹ: trong một nghiên cứu nhỏ với người trẻ, nghe nhạc ngay trước khi ngủ khiến ban đêm nhạc vang trong đầu nhiều hơn và ngủ kém hơn.",
+      "deep_dive": "Không ai có thể nhìn vào đầu người khác mà nghe được bài hát. Vì vậy các nhà nghiên cứu phải hỏi, và cách hỏi làm thay đổi câu trả lời. Khi nhớ lại, người ta kể rằng nhạc vang trong đầu hàng giờ. Còn khi bấm nút ngay lúc đang nghe thấy, mỗi lần trung bình chưa đến mười giây. Nó dừng rồi lại quay về.\n\nThứ nhạc bên trong ấy chính xác đến đâu? Năm 2024, 30 người được liên lạc vào những lúc bất kỳ trong một tuần và được nhờ hát và ghi âm lại đoạn nhạc đang vang trong đầu. Khoảng 45 phần trăm bản ghi đúng y tông của bản gốc, và 69 phần trăm lệch không quá nửa cung. Rất ít người trong chúng ta nghe một nốt mà gọi được tên, nhưng trí nhớ về bài hát xem ra tốt hơn ta tưởng nhiều.\n\nCác thí nghiệm với kẹo cao su cho một gợi ý về cơ chế. Khi ta tưởng tượng một giai điệu, những vùng lên kế hoạch cho động tác nói và hát dường như cũng tham gia. Việc nhai làm hệ thống ấy bận rộn. Gõ ngón tay thì không có tác dụng như vậy, nên đây không chỉ là chuyện bị phân tâm. Tuy nhiên tác dụng ở mức vừa phải và không làm bài hát biến mất hẳn.\n\nMột cách giải thích phổ biến cho rằng việc dang dở thì ta nhớ lâu hơn, nên nửa bài hát cứ quay lại mãi. Các thí nghiệm chỉ ủng hộ điều này một phần. Ảnh hưởng của bài nghe sau cùng thì rõ hơn: trong vài thí nghiệm, chính bài đó dễ quay lại nhất.\n\nGiấc ngủ lại mang đến điều bất ngờ. Trong phòng nghiên cứu giấc ngủ, 50 người trẻ nghe nhạc pop trước khi đi ngủ, có bản có lời, có bản chỉ có nhạc. Bản không lời khiến nhạc vang trong đầu ban đêm nhiều hơn. Có lẽ não tự điền phần còn thiếu, nhưng đó mới là phỏng đoán.\n\nHiếm khi, nhạc trong đầu trở thành gánh nặng thật sự và không chịu dừng. Khi ấy nên nói chuyện với bác sĩ."
+    }
+  },
+  "didYouKnow": {
+    "en": "When people sang the song in their head out loud, almost half of the recordings were in exactly the right key!",
+    "vi": "Khi được nhờ hát to bài đang vang trong đầu, gần một nửa số bản ghi đúng y tông của bài gốc!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "melody",
+        "vi": "giai điệu"
+      },
+      "meaning": {
+        "en": "The notes of a song, one after the other.",
+        "vi": "Các nốt nhạc của bài hát nối tiếp nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "earworm",
+        "vi": "sâu tai"
+      },
+      "meaning": {
+        "en": "A bit of music that keeps repeating in your head.",
+        "vi": "Mẩu nhạc cứ lặp đi lặp lại trong đầu."
+      }
+    },
+    {
+      "term": {
+        "en": "to repeat",
+        "vi": "lặp lại"
+      },
+      "meaning": {
+        "en": "To happen again in the same way.",
+        "vi": "Diễn ra thêm lần nữa y như trước."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When does a song like to pop into your head?",
+        "vi": "Bài hát hay ghé vào đầu bạn khi nào?"
+      },
+      "choices": [
+        {
+          "en": "During a hard test",
+          "vi": "Khi làm bài kiểm tra khó"
+        },
+        {
+          "en": "When you are bored",
+          "vi": "Khi bạn đang chán"
+        },
+        {
+          "en": "Only when it rains",
+          "vi": "Chỉ khi trời mưa"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Songs come most easily when your head has little to do.",
+        "vi": "Khi đầu óc rảnh rỗi, bài hát dễ ghé vào nhất."
+      }
+    },
+    {
+      "question": {
+        "en": "What can you do if a song in your head bugs you?",
+        "vi": "Nếu bài hát trong đầu làm bạn khó chịu, bạn làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Do a puzzle",
+          "vi": "Chơi câu đố"
+        },
+        {
+          "en": "Shake your head hard",
+          "vi": "Lắc đầu thật mạnh"
+        },
+        {
+          "en": "Hold your ears shut",
+          "vi": "Bịt chặt hai tai"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A puzzle or a good book keeps your head busy with something else.",
+        "vi": "Câu đố hay cuốn sách hay làm đầu óc bận nghĩ chuyện khác."
+      }
+    }
+  ],
+  "related": [
+    "how-music-makes-sound",
+    "how-memory-works",
+    "how-you-hear",
+    "why-we-get-bored"
+  ],
+  "sources": [
+    {
+      "title": "Psychonomic Bulletin & Review: Involuntary musical imagery, a review",
+      "url": "https://doi.org/10.3758/s13423-020-01750-7"
+    },
+    {
+      "title": "Quarterly Journal of Experimental Psychology: Want to block earworms?",
+      "url": "https://doi.org/10.1080/17470218.2015.1034142"
+    },
+    {
+      "title": "Attention, Perception & Psychophysics: Absolute pitch in earworms",
+      "url": "https://doi.org/10.3758/s13414-024-02936-0"
+    },
+    {
+      "title": "Goldsmiths, University of London: Catchy pop hits",
+      "url": "https://www.gold.ac.uk/news/scientists-find-key-to-writing-catchy-pop-hits/"
+    },
+    {
+      "title": "Psychological Science: Bedtime music and sleep",
+      "url": "https://doi.org/10.1177/0956797621989724"
+    },
+    {
+      "title": "Scientific American: Why do songs get stuck in your head?",
+      "url": "https://www.scientificamerican.com/article/why-do-songs-get-stuck-in-your-head/"
+    },
+    {
+      "title": "Wikipedia: Earworm",
+      "url": "https://en.wikipedia.org/wiki/Earworm"
+    }
+  ]
+}

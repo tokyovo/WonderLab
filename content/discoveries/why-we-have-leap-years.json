@@ -1,0 +1,198 @@
+{
+  "slug": "why-we-have-leap-years",
+  "category": "space",
+  "color": "sky",
+  "icon": "📅",
+  "title": {
+    "en": "Why we have leap years",
+    "vi": "Vì sao có năm nhuận"
+  },
+  "hook": {
+    "en": "Some people have a real birthday only once every four years. What went wrong?",
+    "vi": "Có người bốn năm mới có một ngày sinh nhật đúng ngày. Chuyện gì vậy nhỉ?"
+  },
+  "search": {
+    "en": [
+      "February 29",
+      "calendar",
+      "366 days",
+      "Julius Caesar",
+      "leap day",
+      "seasons"
+    ],
+    "vi": [
+      "29 tháng 2",
+      "lịch dương",
+      "366 ngày",
+      "Julius Caesar",
+      "ngày nhuận",
+      "bốn mùa"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a calendar page with 29 days. The 29th is circled in yellow. Two children stand next to it with a birthday cake",
+      "vi": "Hình vẽ một tờ lịch có 29 ngày. Ngày 29 được khoanh vàng. Hai bạn nhỏ đứng bên cạnh chiếc bánh sinh nhật"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Almost every fourth year has a February 29. What about the year 2100?",
+      "vi": "Gần như cứ bốn năm lại có một ngày 29 tháng 2. Còn năm 2100 thì sao?"
+    },
+    "choices": [
+      {
+        "en": "It gets two extra days",
+        "vi": "Năm đó thêm hai ngày"
+      },
+      {
+        "en": "It has one, as always",
+        "vi": "Vẫn có như mọi lần"
+      },
+      {
+        "en": "It has to go without one",
+        "vi": "Năm đó không có"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "A day every four years is a tiny bit too much. So a few leap years are left out.",
+      "vi": "Cứ bốn năm thêm một ngày thì hơi thừa một chút. Vì vậy có vài năm nhuận bị bỏ đi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How long is a year? It is the time that the Earth needs to travel once around the Sun. That takes 365 days and almost six hours.\n\nWhat do we do with the six hours? We save them up! After four years, they make about one whole day. We put it at the end of February. A year with a February 29 is called a leap year.\n\nBut that is a tiny bit too much. So sometimes we skip one. The year 2100 will have no February 29!",
+      "explorer": "Would it be so bad to forget the six hours? In the first years, nobody would notice. But after 100 years, the calendar would be wrong by more than three weeks. After about 700 years, July would come in the cold months in the north. Farmers could no longer trust the date.\n\nThe ancient Egyptians had a year of exactly 365 days. Their calendar slowly wandered through all the seasons.\n\nYou can find a leap year with a little math. Can you divide the year by four without anything left over? Then it is a leap year, like 2028. If it ends in 00, you have to divide by 400 as well. It works for 2000, but not for 2100.\n\nAnd if you are born on February 29? You still get a year older every year. In the years in between, you can celebrate on February 28 or March 1.",
+      "adult": "The rule with the fourth year is more than 2,000 years old. Julius Caesar brought it to Rome. Before he could start, the calendar had to be put in order. That is why the year 46 BC was given 445 days. It must have felt endless!\n\nBut the Earth does not need exactly six hours more. It is about eleven minutes less. That sounds like nothing. Over 128 years, though, it adds up to a whole day. By the 16th century, the calendar was ten days behind the Sun.\n\nSo Pope Gregory XIII ordered a change in 1582. In Italy, Spain and some other countries, Thursday, October 4, was followed by Friday, October 15. Ten dates simply never happened. Nobody lost any time in their life, only the numbers jumped. The new rule for the years ending in 00 made sure that it would not go wrong so soon again.\n\nNot all countries joined in at once. Greece was the last in Europe and changed only in 1923. Sweden got so mixed up on the way that it even had a February 30 once, in 1712.\n\nBy the way, a leap year makes your birthday jump. Usually, it moves on by one weekday from year to year, for example from Monday to Tuesday. When a leap day comes in between, it leaps over one. The English name probably comes from that.",
+      "deep_dive": "Behind the leap year lies a problem that nobody can solve perfectly. The Earth's spin and its path around the Sun have nothing to do with each other. So the year is not a whole number of days, but about 365.2422. A calendar, however, can only count whole days.\n\nEvery rule is therefore a trick. With a leap day every four years, the average is 365.25 days, which is too long. If you leave out three leap days in 400 years, you get 365.2425. The idea came mainly from the Italian doctor Aloysius Lilius, and the mathematician Christopher Clavius worked it out and defended it. What is left over is about one day in 3,000 years. So people in the distant future will have to decide what to do with that day.\n\nThe lunar calendar that sets the date of Tết has the same trouble, only bigger. Twelve months from new moon to new moon make about 354 days, eleven fewer than a year of seasons. So every two or three years, a whole leap month is added, seven times in 19 years. The Babylonians already used this pattern of 19 years more than 2,500 years ago.\n\nOther planets would need their own rules. On Mars, a year lasts about 668.6 Martian days. If people lived there and used the same trick, they would have more leap years than ordinary ones: six out of ten.\n\nAnd our own rule will not last forever either. The Earth turns more slowly over millions of years, so the days get longer, and fewer of them fit into a year. For now, though, one line is enough to remember: divide by four, and be careful with the hundreds."
+    },
+    "vi": {
+      "kids": "Một năm dài bao lâu? Đó là thời gian Trái Đất bay hết một vòng quanh Mặt Trời. Nó mất 365 ngày và gần sáu giờ.\n\nSáu giờ ấy ta làm gì? Ta để dành! Sau bốn năm, chúng gộp lại thành khoảng một ngày. Ta đặt ngày đó vào cuối tháng Hai. Năm có ngày 29 tháng 2 gọi là năm nhuận.\n\nNhưng như vậy hơi thừa một chút xíu. Nên thỉnh thoảng ta bỏ qua một lần. Năm 2100 sẽ không có ngày 29 tháng 2!",
+      "explorer": "Quên sáu giờ ấy đi thì có sao không? Mấy năm đầu, chẳng ai để ý. Nhưng sau 100 năm, lịch sẽ sai hơn ba tuần. Sau khoảng 700 năm, ở phương bắc, tháng Bảy sẽ rơi vào những tháng lạnh. Nhà nông không còn tin vào ngày tháng được nữa.\n\nNgười Ai Cập cổ có một năm đúng 365 ngày. Lịch của họ cứ từ từ trôi qua hết các mùa.\n\nBạn có thể tìm năm nhuận bằng một phép tính nhỏ. Lấy số năm chia cho bốn, có hết không? Nếu hết thì đó là năm nhuận, như năm 2028. Nếu năm đó tận cùng bằng 00, bạn phải thử chia cho 400 nữa. Năm 2000 thì được, năm 2100 thì không.\n\nCòn nếu bạn sinh ngày 29 tháng 2 thì sao? Mỗi năm bạn vẫn thêm một tuổi. Vào những năm không nhuận, bạn có thể mừng sinh nhật ngày 28 tháng 2 hoặc ngày 1 tháng 3.",
+      "adult": "Quy tắc bốn năm một lần đã có hơn 2.000 năm tuổi. Julius Caesar đưa nó vào lịch La Mã. Trước khi bắt đầu, phải sắp xếp lại lịch cho đúng đã. Vì vậy năm 46 trước Công nguyên được kéo dài tới 445 ngày. Chắc hẳn người ta thấy nó dài vô tận!\n\nNhưng Trái Đất không cần thêm đúng sáu giờ. Thật ra ít hơn khoảng mười một phút. Nghe thì chẳng đáng gì. Vậy mà sau 128 năm, nó cộng lại thành cả một ngày. Đến thế kỷ 16, lịch đã lệch mười ngày so với Mặt Trời.\n\nVì thế Giáo hoàng Gregory XIII ra lệnh sửa lịch vào năm 1582. Ở Ý, Tây Ban Nha và vài nước khác, sau thứ Năm ngày 4 tháng 10 là thứ Sáu ngày 15 tháng 10. Mười ngày ấy không hề có trên lịch. Không ai mất đi chút thời gian nào trong đời, chỉ có con số nhảy vọt. Quy tắc mới cho những năm tận cùng bằng 00 giúp lịch không bị sai nhanh như trước nữa.\n\nKhông phải nước nào cũng làm theo ngay. Hy Lạp là nước cuối cùng ở châu Âu, mãi đến năm 1923 mới đổi. Thụy Điển thì rối đến mức từng có một ngày 30 tháng 2, vào năm 1712.\n\nNhân tiện, năm nhuận làm ngày sinh nhật của bạn nhảy cóc. Bình thường, mỗi năm nó dời đi một ngày trong tuần, ví dụ từ thứ Hai sang thứ Ba. Khi có ngày nhuận xen vào, nó nhảy qua một ngày. Tên tiếng Anh “leap year”, tức “năm nhảy”, có lẽ từ đó mà ra.",
+      "deep_dive": "Đằng sau năm nhuận là một bài toán không ai giải được trọn vẹn. Vòng tự quay của Trái Đất và đường bay quanh Mặt Trời chẳng liên quan gì đến nhau. Vì thế một năm không phải là một số ngày tròn, mà là khoảng 365,2422 ngày. Trong khi đó, lịch chỉ đếm được ngày trọn vẹn.\n\nVì vậy quy tắc nào cũng là một mẹo. Nếu cứ bốn năm thêm một ngày thì trung bình là 365,25 ngày, dài quá. Nếu trong 400 năm bỏ đi ba ngày nhuận, ta được 365,2425 ngày. Ý tưởng này chủ yếu là của bác sĩ người Ý Aloysius Lilius, còn nhà toán học Christopher Clavius hoàn thiện và bảo vệ nó. Phần còn sai là khoảng một ngày trong 3.000 năm. Vậy người ở tương lai xa sẽ phải tự quyết định làm gì với ngày đó.\n\nLịch âm dùng để tính ngày Tết cũng gặp rắc rối ấy, chỉ có điều lớn hơn. Mười hai tháng, tính từ trăng non đến trăng non, dài khoảng 354 ngày, ít hơn một năm bốn mùa mười một ngày. Vì thế cứ hai hoặc ba năm, người ta thêm hẳn một tháng nhuận, tổng cộng bảy lần trong 19 năm. Người Babylon đã dùng chu kỳ 19 năm này từ hơn 2.500 năm trước.\n\nCác hành tinh khác sẽ cần quy tắc riêng. Trên sao Hỏa, một năm dài khoảng 668,6 ngày sao Hỏa. Nếu có người sống ở đó và dùng cùng một mẹo, họ sẽ có nhiều năm nhuận hơn năm thường: mười năm thì sáu năm nhuận.\n\nQuy tắc của chúng ta cũng không dùng được mãi mãi. Qua hàng triệu năm, Trái Đất quay chậm dần, nên ngày dài ra, và một năm chứa được ít ngày hơn. Còn bây giờ, bạn chỉ cần nhớ một câu: chia cho bốn, và cẩn thận với những năm chẵn trăm."
+    }
+  },
+  "didYouKnow": {
+    "en": "On Mars, leap years would be more common than ordinary years: about six in every ten!",
+    "vi": "Trên sao Hỏa, năm nhuận sẽ nhiều hơn cả năm thường: cứ mười năm thì có khoảng sáu năm nhuận!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "leap year",
+        "vi": "năm nhuận"
+      },
+      "meaning": {
+        "en": "A year with one day more than usual.",
+        "vi": "Năm dài hơn bình thường một ngày."
+      }
+    },
+    {
+      "term": {
+        "en": "calendar",
+        "vi": "lịch"
+      },
+      "meaning": {
+        "en": "A list that orders the days, months and years.",
+        "vi": "Bảng xếp thứ tự ngày, tháng và năm."
+      }
+    },
+    {
+      "term": {
+        "en": "average",
+        "vi": "trung bình"
+      },
+      "meaning": {
+        "en": "What you get when you spread an amount evenly.",
+        "vi": "Con số có được khi ta chia đều ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do we need an extra day now and then?",
+        "vi": "Vì sao thỉnh thoảng ta cần thêm một ngày?"
+      },
+      "choices": [
+        {
+          "en": "February is the coldest month",
+          "vi": "Tháng Hai là tháng lạnh nhất"
+        },
+        {
+          "en": "A year is a bit longer than 365 days",
+          "vi": "Một năm dài hơn 365 ngày một chút"
+        },
+        {
+          "en": "The Moon needs one more day to grow",
+          "vi": "Mặt Trăng cần thêm một ngày để tròn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The leftover hours add up to about one day in four years.",
+        "vi": "Số giờ lẻ cộng lại thành khoảng một ngày sau bốn năm."
+      }
+    },
+    {
+      "question": {
+        "en": "Where would leap years be more common than ordinary years?",
+        "vi": "Ở đâu thì năm nhuận nhiều hơn năm thường?"
+      },
+      "choices": [
+        {
+          "en": "On Mars",
+          "vi": "Trên sao Hỏa"
+        },
+        {
+          "en": "In Rome",
+          "vi": "Ở thành phố Rome"
+        },
+        {
+          "en": "At the North Pole",
+          "vi": "Ở Bắc Cực"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A year on Mars has about half a day left over.",
+        "vi": "Một năm trên sao Hỏa thừa ra khoảng nửa ngày."
+      }
+    }
+  ],
+  "related": [
+    "tet-lunar-calendar",
+    "what-is-a-solar-day",
+    "how-calendars-began",
+    "why-we-have-seasons"
+  ],
+  "sources": [
+    {
+      "title": "NASA Space Place: What is a leap year?",
+      "url": "https://spaceplace.nasa.gov/leap-year/en/"
+    },
+    {
+      "title": "Smithsonian Air and Space Museum: The science of leap year",
+      "url": "https://airandspace.si.edu/stories/editorial/science-leap-year"
+    },
+    {
+      "title": "Wikipedia: Gregorian calendar",
+      "url": "https://en.wikipedia.org/wiki/Gregorian_calendar"
+    },
+    {
+      "title": "Wikipedia: Julian calendar",
+      "url": "https://en.wikipedia.org/wiki/Julian_calendar"
+    },
+    {
+      "title": "Wikipedia: Lunisolar calendar",
+      "url": "https://en.wikipedia.org/wiki/Lunisolar_calendar"
+    },
+    {
+      "title": "Vietnamese Wikipedia: Năm nhuận",
+      "url": "https://vi.wikipedia.org/wiki/N%C4%83m_nhu%E1%BA%ADn"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "slug": "how-telescopes-beat-the-air",
+  "category": "space",
+  "color": "night",
+  "icon": "🔭",
+  "title": {
+    "en": "How telescopes beat the air",
+    "vi": "Kính thiên văn thắng không khí"
+  },
+  "hook": {
+    "en": "Stars twinkle. That is pretty for us, but a nuisance for telescopes!",
+    "vi": "Sao lấp lánh. Ta thấy đẹp, còn kính thiên văn thì khổ!"
+  },
+  "search": {
+    "en": [
+      "twinkling",
+      "bendable mirror",
+      "sharp pictures",
+      "Hubble",
+      "astronomy",
+      "blurry stars",
+      "Chile"
+    ],
+    "vi": [
+      "lấp lánh",
+      "gương uốn cong",
+      "ảnh sắc nét",
+      "Hubble",
+      "đài quan sát",
+      "ảnh mờ",
+      "Chile"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A photo from inside the dome of a large telescope. Four orange laser beams shoot through the opening into the starry sky",
+      "vi": "Ảnh chụp từ trong mái vòm của một kính thiên văn lớn. Bốn tia laser màu cam bắn qua khe mở lên bầu trời đầy sao"
+    },
+    "credit": "ESO/F. Kamphues",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.eso.org/public/images/eso1613a/"
+  },
+  "guess": {
+    "question": {
+      "en": "Some telescopes shoot strong lasers into the night sky. What for?",
+      "vi": "Có những kính thiên văn bắn tia laser mạnh lên trời đêm. Để làm gì?"
+    },
+    "choices": [
+      {
+        "en": "To make their own star",
+        "vi": "Để tự tạo ra một ngôi sao"
+      },
+      {
+        "en": "To burn holes in the clouds",
+        "vi": "Để đốt thủng những đám mây"
+      },
+      {
+        "en": "To say hello to astronauts",
+        "vi": "Để chào các phi hành gia"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "High up, the laser makes a glowing dot. It works like a test star that shows how the air wobbles.",
+      "vi": "Ở trên cao, tia laser tạo ra một chấm sáng. Nó như một ngôi sao mẫu, cho biết không khí đang rung thế nào."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at a coin at the bottom of a pool. It seems to dance, because the water moves. Stars are like that too: the air above us moves, so they twinkle.\n\nThat makes telescope pictures blurry. But there is a trick! Some telescopes have a mirror that can bend. It bends a tiny bit, many times every second, and makes the picture sharp again.\n\nTo know how, the telescope needs a bright star nearby. If there is none, it makes its own with a laser!\n\nNever point a laser at people, animals or airplanes.",
+      "explorer": "The simplest way out is to fly above the air. That is what the Hubble Space Telescope does. But rockets are expensive, and the biggest telescopes do not fit into any of them. So the giants stay on the ground, on dry, high mountains where the air is thin and calm.\n\nThere, a computer helps. It watches a bright star. A star should be a small, still dot. If the dot trembles and spreads, the computer knows what the air is doing at that moment. Then it sends an order to a thin mirror. Little pushers behind it press here and pull there, until the dot is a dot again. If the star is sharp, everything next to it is sharp as well.\n\nAll this has to go very fast, because the air changes its mind hundreds of times per second.",
+      "adult": "The method is called adaptive optics. The American astronomer Horace Babcock had the idea in 1953. But at that time, no computer was quick enough. It only became practical in the 1990s.\n\nA bright star does not stand everywhere you want to look. So astronomers make one. About 90 kilometers above us, there is a thin layer with atoms of sodium, a metal that is also part of table salt. An orange laser with exactly the right color makes these atoms glow. From the ground, the spot looks like a small star. The Very Large Telescope in Chile shoots four such beams into the sky, each about 4,000 times as strong as an allowed laser pointer.\n\nThat is also a reason to be careful at home. Laser pointers can damage eyes and blind pilots for a moment. They are not toys, and nobody should aim them at the sky for fun.\n\nWhat is the effort good for? With sharp pictures, researchers took the first photo of a planet near another star. They also followed stars that race around the center of the Milky Way for almost 30 years. The stars circle something dark and very heavy: a black hole. For this, Reinhard Genzel and Andrea Ghez shared the Nobel Prize in Physics in 2020 with Roger Penrose.",
+      "deep_dive": "Light from a star travels through empty space for years and stays perfectly in step. The waves arrive like a flat sheet. Only in the last instant, in the air, does the sheet get crumpled, because warm and cold air bend light differently. A sensor with many tiny lenses measures the bumps, and the mirror takes on the opposite shape. When the light bounces off, the bumps cancel out and the sheet is flat again.\n\nThe mirrors for this are works of art. In Chile, the Extremely Large Telescope is being built, with a main mirror 39 meters across. Its fourth mirror, 2.4 meters wide, is less than two millimeters thin. More than 5,000 pushers can change its shape up to 1,000 times per second. According to the plan of its builders, the first scientific observations will follow at the end of 2030. Such dates often slip.\n\nThe method has limits. The laser star alone is not enough: the beam itself is shaken on its way up, so the telescope still needs a faint real star to tell where the picture is. Besides, the correction works best in a small part of the sky around the guide star. And light that the air swallows completely cannot be brought back by any mirror. That is why astronomers want both, giants on the ground and telescopes in space.\n\nThe trick has also come back down to Earth. The living eye is not a perfect lens either, and when a doctor photographs the back of it, the picture gets a little blurry. With bendable mirrors, researchers can now see single cells there, in a person who is awake. So a tool for distant stars can help to understand diseases of the eye."
+    },
+    "vi": {
+      "kids": "Bạn hãy nhìn một đồng xu dưới đáy hồ bơi. Nó như đang nhảy múa, vì nước chuyển động. Các ngôi sao cũng vậy: không khí phía trên ta chuyển động, nên chúng lấp lánh.\n\nĐiều đó làm ảnh của kính thiên văn bị mờ. Nhưng có một mẹo! Một số kính thiên văn có tấm gương uốn được. Nó uốn một chút xíu, rất nhiều lần mỗi giây, và làm ảnh nét trở lại.\n\nMuốn biết phải uốn thế nào, kính cần một ngôi sao sáng ở gần. Nếu không có, nó tự tạo ra một ngôi bằng tia laser!\n\nĐừng bao giờ chiếu laser vào người, con vật hay máy bay.",
+      "explorer": "Cách đơn giản nhất là bay lên trên lớp không khí. Kính thiên văn vũ trụ Hubble làm như vậy. Nhưng tên lửa rất đắt, và những kính thiên văn lớn nhất không nhét vừa tên lửa nào. Vì thế những người khổng lồ ấy ở lại mặt đất, trên các ngọn núi cao và khô, nơi không khí loãng và yên.\n\nỞ đó có máy tính giúp sức. Nó theo dõi một ngôi sao sáng. Ngôi sao phải là một chấm nhỏ đứng yên. Nếu cái chấm run rẩy và nhòe ra, máy tính biết ngay lúc đó không khí đang làm gì. Nó liền ra lệnh cho một tấm gương mỏng. Những que đẩy nhỏ xíu phía sau gương ấn chỗ này, kéo chỗ kia, cho đến khi cái chấm lại là một chấm. Khi ngôi sao đã nét thì mọi thứ bên cạnh nó cũng nét.\n\nTất cả phải diễn ra thật nhanh, vì không khí đổi ý hàng trăm lần mỗi giây.",
+      "adult": "Phương pháp này gọi là quang học thích nghi. Nhà thiên văn người Mỹ Horace Babcock nghĩ ra nó vào năm 1953. Nhưng thời đó không máy tính nào đủ nhanh. Mãi đến những năm 1990, nó mới dùng được trong thực tế.\n\nKhông phải chỗ nào ta muốn nhìn cũng có sẵn một ngôi sao sáng. Vậy là các nhà thiên văn tự tạo ra một ngôi. Ở độ cao khoảng 90 kilômét có một lớp mỏng chứa các nguyên tử sodium, một kim loại cũng có trong muối ăn. Tia laser màu cam, đúng màu cần thiết, làm các nguyên tử này phát sáng. Nhìn từ mặt đất, đốm sáng ấy giống một ngôi sao nhỏ. Kính Very Large Telescope ở Chile bắn lên trời bốn tia như thế, mỗi tia mạnh gấp khoảng 4.000 lần một chiếc bút laser được phép dùng.\n\nĐó cũng là lý do để ta cẩn thận ở nhà. Bút laser có thể làm hỏng mắt và làm phi công lóa mắt trong chốc lát. Nó không phải đồ chơi, và không ai nên chiếu nó lên trời cho vui.\n\nTốn công như vậy để làm gì? Nhờ ảnh nét, các nhà nghiên cứu đã chụp được bức ảnh đầu tiên của một hành tinh ở gần một ngôi sao khác. Họ cũng theo dõi suốt gần 30 năm những ngôi sao lao vun vút quanh tâm dải Ngân Hà. Các ngôi sao ấy bay quanh một thứ tối và rất nặng: một hố đen. Nhờ công trình đó, năm 2020, Reinhard Genzel và Andrea Ghez nhận giải Nobel Vật lý, cùng với Roger Penrose.",
+      "deep_dive": "Ánh sáng từ một ngôi sao đi qua khoảng không trống rỗng suốt nhiều năm mà vẫn đều tăm tắp. Các sóng đến nơi như một tờ giấy phẳng. Chỉ đến khoảnh khắc cuối cùng, trong không khí, tờ giấy mới bị nhàu, vì không khí nóng và lạnh bẻ cong ánh sáng khác nhau. Một cảm biến có nhiều thấu kính tí hon đo những chỗ lồi lõm, rồi tấm gương uốn thành hình ngược lại. Khi ánh sáng phản chiếu từ gương ra, các chỗ lồi lõm triệt tiêu nhau và tờ giấy lại phẳng.\n\nNhững tấm gương như vậy là cả một kỳ công. Ở Chile, người ta đang xây kính Extremely Large Telescope, có gương chính rộng 39 mét. Tấm gương thứ tư của nó rộng 2,4 mét nhưng mỏng chưa đến hai milimét. Hơn 5.000 que đẩy có thể đổi hình dạng của gương đến 1.000 lần mỗi giây. Theo kế hoạch của những người xây kính, các quan sát khoa học đầu tiên sẽ bắt đầu vào cuối năm 2030. Những mốc như thế thường hay bị lùi lại.\n\nPhương pháp này cũng có giới hạn. Chỉ có ngôi sao laser thì chưa đủ: chính tia laser cũng bị lắc trên đường đi lên, nên kính vẫn cần một ngôi sao thật, dù mờ, để biết ảnh nằm ở đâu. Ngoài ra, cách sửa này hiệu quả nhất trên một khoảng trời nhỏ quanh ngôi sao mẫu. Còn những ánh sáng đã bị không khí nuốt mất thì không tấm gương nào lấy lại được. Vì vậy các nhà thiên văn muốn có cả hai: những kính khổng lồ trên mặt đất và những kính trong vũ trụ.\n\nMẹo này cũng đã quay về giúp chính con người. Con mắt sống cũng không phải là một thấu kính hoàn hảo, nên khi bác sĩ chụp đáy mắt, ảnh hơi bị mờ. Nhờ gương uốn được, nay các nhà nghiên cứu nhìn thấy từng tế bào ở đó, ngay khi người ta đang thức. Vậy là một dụng cụ dành cho những ngôi sao xa lại có thể giúp hiểu các bệnh về mắt."
+    }
+  },
+  "didYouKnow": {
+    "en": "At one large telescope in Chile, the lasers switch off by themselves when an airplane comes too close to the beams.",
+    "vi": "Ở một kính thiên văn lớn tại Chile, các tia laser tự tắt khi có máy bay đến quá gần."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "telescope",
+        "vi": "kính thiên văn"
+      },
+      "meaning": {
+        "en": "A tool that makes distant things in the sky look bigger and brighter.",
+        "vi": "Dụng cụ giúp ta nhìn các vật xa trên trời to và sáng hơn."
+      }
+    },
+    {
+      "term": {
+        "en": "laser",
+        "vi": "tia laser"
+      },
+      "meaning": {
+        "en": "A very narrow, strong beam of light.",
+        "vi": "Một tia sáng rất hẹp và mạnh."
+      }
+    },
+    {
+      "term": {
+        "en": "atmosphere",
+        "vi": "khí quyển"
+      },
+      "meaning": {
+        "en": "The layer of air around the Earth.",
+        "vi": "Lớp không khí bao quanh Trái Đất."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes the stars twinkle?",
+        "vi": "Điều gì làm các ngôi sao lấp lánh?"
+      },
+      "choices": [
+        {
+          "en": "Their light goes on and off",
+          "vi": "Chúng bật tắt liên tục"
+        },
+        {
+          "en": "Birds fly past them",
+          "vi": "Chim bay ngang qua chúng"
+        },
+        {
+          "en": "The moving air above us",
+          "vi": "Không khí chuyển động"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It is like looking at a coin through moving water.",
+        "vi": "Giống như nhìn một đồng xu qua mặt nước xao động."
+      }
+    },
+    {
+      "question": {
+        "en": "How does the telescope make the picture sharp again?",
+        "vi": "Kính thiên văn làm cho ảnh nét trở lại bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It takes pictures only by day",
+          "vi": "Nó chỉ chụp ảnh ban ngày"
+        },
+        {
+          "en": "It bends a mirror a tiny bit",
+          "vi": "Nó uốn gương một chút xíu"
+        },
+        {
+          "en": "It blows the air away with fans",
+          "vi": "Nó dùng quạt thổi không khí đi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The mirror changes its shape many times every second.",
+        "vi": "Tấm gương đổi hình dạng rất nhiều lần mỗi giây."
+      }
+    }
+  ],
+  "related": [
+    "why-stars-twinkle",
+    "how-lasers-work",
+    "how-black-holes-were-photographed",
+    "what-are-exoplanets"
+  ],
+  "sources": [
+    {
+      "title": "ESO: Adaptive optics",
+      "url": "https://www.eso.org/public/teles-instr/technology/adaptive_optics/"
+    },
+    {
+      "title": "ESO: Four Laser Guide Star Facility",
+      "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/vlt-instr/4lgsf/"
+    },
+    {
+      "title": "ESO: The ELT mirror M4",
+      "url": "https://elt.eso.org/mirror/M4/"
+    },
+    {
+      "title": "NASA: Why have a telescope in space?",
+      "url": "https://science.nasa.gov/mission/hubble/overview/why-have-a-telescope-in-space/"
+    },
+    {
+      "title": "ESO: 2020 Nobel Prize in Physics",
+      "url": "https://www.eso.org/public/news/eso2017/"
+    },
+    {
+      "title": "Wikipedia: Adaptive optics",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_optics"
+    },
+    {
+      "title": "Wikipedia: Laser guide star",
+      "url": "https://en.wikipedia.org/wiki/Laser_guide_star"
+    }
+  ]
+}
