@@ -1,0 +1,201 @@
+{
+  "slug": "why-soda-fizzes",
+  "category": "science",
+  "color": "berry",
+  "icon": "🥤",
+  "title": {
+    "en": "Why does soda fizz?",
+    "vi": "Vì sao nước ngọt có ga sủi bọt?"
+  },
+  "hook": {
+    "en": "A scientist hung a bowl of water over a beer vat, and loved the taste.",
+    "vi": "Một nhà khoa học treo bát nước trên thùng ủ bia, rồi uống và thấy rất ngon."
+  },
+  "search": {
+    "en": [
+      "bubbles",
+      "fizzy drink",
+      "cola",
+      "sparkling water",
+      "shaken bottle",
+      "tongue"
+    ],
+    "vi": [
+      "bong bóng",
+      "cola",
+      "nước có ga",
+      "lon nước",
+      "lưỡi",
+      "lắc chai"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A glass of sparkling water seen from above, with many small bubbles",
+      "vi": "Ly nước có ga nhìn từ trên xuống, có rất nhiều bọt nhỏ"
+    },
+    "credit": "W.carter",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_glass_with_carbonated_water.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Soda prickles on your tongue. What causes most of the prickle?",
+      "vi": "Nước ngọt có ga làm lưỡi tê tê. Chủ yếu là do đâu?"
+    },
+    "choices": [
+      {
+        "en": "Bubbles that burst on your tongue",
+        "vi": "Bong bóng vỡ trên lưỡi"
+      },
+      {
+        "en": "Tiny grains of sugar with sharp corners",
+        "vi": "Những hạt đường bé xíu có cạnh sắc"
+      },
+      {
+        "en": "A weak acid made from the gas",
+        "vi": "Một chất chua nhẹ sinh ra từ khí"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Researchers let people drink soda where no bubbles could form. It still prickled!",
+      "vi": "Các nhà nghiên cứu cho người ta uống ở nơi bọt không thể nổi lên. Lưỡi vẫn thấy tê tê!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In every bottle of soda, a gas is hiding. You cannot see it, because it is mixed into the drink. At the factory, it was pressed in with great force. The lid keeps it there.\n\nWhen you open the bottle, it goes \"pssst!\" Now the gas wants to get out. It gathers into bubbles, and they race up to the top.\n\nAnd the prickle? On your tongue, the gas turns into a little bit of acid. That is what you feel the most, not the bubbles.",
+      "explorer": "The gas in soda is called carbon dioxide. You breathe it out yourself with every breath. Normally, only a little of it goes into water. In the factory it is pressed in hard, and the drink is cooled, because cold water holds more gas.\n\nAs long as the bottle is closed, the drink stays calm. When you turn the lid, the pressure is suddenly gone. There is now far too much gas in the drink, and it wants to come out.\n\nBut bubbles cannot start just anywhere. They need a place to begin: a scratch in the glass or a tiny fiber from a towel. Look closely, and you will see bubbles rising in a line, always from the same point.\n\nAnd if someone has shaken the bottle? Then lots of small bubbles are already floating in it. When you open it, they all grow at the same moment, and out comes a fountain. Just wait a few minutes first.",
+      "adult": "In 1767, Joseph Priestley lived next to a brewery in the English city of Leeds. Above the vats, where the beer was fermenting, lay a layer of strange air. Mice could not live in it. Priestley held water in this air and poured it back and forth. The water took on a pleasant, slightly sour taste, and he gave it to his friends to drink. It was carbon dioxide that had got into it.\n\nHe was not the very first to mix gas with water, but his instructions, printed in 1772, made the idea known. A little later, a man named Johann Jacob Schweppe began to sell such water. Flavors like ginger and lemon came afterward.\n\nWhy does it prickle? Most people would say: because of the bubbles. But researchers put people into a pressure chamber. There the gas stays in the drink and no bubbles form. The drink still had its bite. The gas is turned into a weak acid on the tongue, and this irritates the nerves that also report pain. Bubbles make the feeling a little stronger, but they are not the main thing.\n\nThat is also why flat soda tastes so sweet. The sugar was there all the time, but the bite of the acid is missing. And the acid and the sugar are the reason why dentists are not fond of soda.",
+      "deep_dive": "How much gas dissolves in a liquid depends on how hard this gas presses on it from outside. This rule was found by the English chemist William Henry in 1803. Above the soda in a closed bottle there is almost pure carbon dioxide under pressure. When it is opened, the drink suddenly meets ordinary air, with only about 0.04 percent carbon dioxide. By Henry's rule, nearly all the gas now has to leave.\n\nWhy does this not happen all at once, like an explosion? Because a new bubble has a hard start. The water must be pushed apart, and in a very tiny bubble the surface of the water pulls it together again with great force. In the middle of the liquid, bubbles almost never form on their own. They grow in places where a bit of gas is already trapped, in a scratch or in the hollow of a fiber. A bubble swells there, breaks loose and leaves a remainder behind, and the next one grows from it.\n\nCertain chewy mints have a surface with countless little pits. If one falls into a bottle of soda, there are suddenly millions of starting points. The gas shoots out and takes the drink with it.\n\nOn the tongue, an enzyme does the work. It is called carbonic anhydrase 4 and sits on the cells that taste sour things. It turns carbon dioxide and water into acid. In 2009, researchers in the United States reported on mice in which these cells were missing. Their taste nerves no longer responded to carbon dioxide. Why do animals have such a sense at all? The researchers suspect that it once warned them of food that had begun to ferment. This has not been proven."
+    },
+    "vi": {
+      "kids": "Trong mỗi chai nước ngọt có ga đều có một chất khí đang trốn. Bạn không thấy nó, vì nó đã hòa vào nước. Ở nhà máy, người ta nén nó vào rất mạnh. Cái nắp giữ nó lại.\n\nKhi bạn mở nắp, chai kêu \"xì!\" Bây giờ khí muốn thoát ra. Nó gom lại thành bọt, và bọt đua nhau nổi lên.\n\nCòn cảm giác tê tê thì sao? Trên lưỡi bạn, khí ấy biến thành một chút chất chua. Đó mới là thứ bạn cảm thấy nhiều nhất, chứ không phải bọt.",
+      "explorer": "Khí trong nước ngọt tên là cacbon đioxit. Chính bạn cũng thở nó ra trong mỗi hơi thở. Bình thường, chỉ một ít khí này tan vào nước. Nhưng nếu nén mạnh, nước chứa được nhiều hơn hẳn. Nhà máy làm đúng như thế, lại còn làm lạnh nước, vì nước lạnh giữ được nhiều khí hơn.\n\nKhi chai còn đóng kín, nước nằm yên. Vặn nắp ra, áp suất bỗng mất đi. Lúc này trong nước có quá nhiều khí, và khí muốn thoát ra.\n\nNhưng bọt không thể sinh ra ở bất cứ đâu. Nó cần một chỗ để bắt đầu: một vết xước trên cốc hay một sợi vải bé xíu. Nhìn thật kỹ, bạn sẽ thấy bọt nổi lên thành hàng, luôn từ cùng một điểm.\n\nThế nếu có ai vừa lắc chai? Khi ấy trong nước đã có sẵn rất nhiều bọt nhỏ. Bạn mở nắp, tất cả cùng lớn lên một lúc, và nước phun trào. Cứ đợi vài phút rồi hãy mở nhé.",
+      "adult": "Năm 1767, Joseph Priestley sống cạnh một nhà máy bia ở thành phố Leeds, nước Anh. Phía trên những thùng bia đang lên men có một lớp \"không khí\" kỳ lạ. Chuột không sống nổi trong đó. Priestley đưa nước vào lớp khí ấy và rót qua rót lại. Nước có vị dễ chịu, hơi chua, và Priestley đem mời bạn bè uống. Chính khí cacbon đioxit đã tan vào nước.\n\nPriestley không phải người đầu tiên hòa khí vào nước, nhưng bài hướng dẫn in năm 1772 đã làm nhiều người biết đến cách này. Ít lâu sau, một người tên Johann Jacob Schweppe bắt đầu bán loại nước ấy. Các vị như gừng và chanh có sau.\n\nVì sao lưỡi thấy tê tê? Đa số sẽ nói: vì bọt. Nhưng các nhà nghiên cứu đã đưa người thử vào buồng áp suất. Trong đó, khí nằm yên trong nước và không có bọt nào nổi lên. Thế mà nước uống vẫn \"cắn\" lưỡi. Trên lưỡi, khí biến thành một loại axit yếu, và axit này kích thích những dây thần kinh vốn cũng báo đau. Bọt làm cảm giác mạnh thêm một chút, nhưng không phải nguyên nhân chính.\n\nCũng vì vậy mà nước ngọt hết ga nghe ngọt lịm. Đường vẫn ở đó từ đầu, chỉ thiếu vị \"cắn\" của axit. Và chính axit cùng với đường là lý do các nha sĩ chẳng thích nước ngọt chút nào.",
+      "deep_dive": "Một chất khí tan vào nước nhiều hay ít là tùy khí ấy ép lên mặt nước mạnh đến đâu. Quy luật này do nhà hóa học Anh William Henry tìm ra năm 1803. Trong chai đóng kín, phía trên nước ngọt gần như chỉ có khí cacbon đioxit bị nén. Khi mở nắp, nước bỗng gặp không khí thường, chỉ chứa khoảng 0,04 phần trăm cacbon đioxit. Theo quy luật Henry, gần như toàn bộ khí phải thoát ra.\n\nVì sao khí không thoát hết ngay, như một vụ nổ? Vì bọt mới rất khó sinh ra. Nước phải bị đẩy tách ra, mà ở một cái bọt cực nhỏ, bề mặt nước lại kéo nó khép vào rất mạnh. Ở giữa lòng nước, bọt hầu như không bao giờ tự hình thành. Nó lớn lên ở nơi đã có sẵn một chút khí bị kẹt, trong vết xước hay trong lòng một sợi vải. Bọt phồng lên ở đó, tách ra, để lại một ít khí, rồi bọt tiếp theo lại lớn lên từ chỗ ấy.\n\nCó loại kẹo bạc hà dẻo mà bề mặt đầy những hố li ti. Thả một viên vào chai nước ngọt có ga, bỗng nhiên có hàng triệu điểm để bọt bắt đầu. Khí phụt ra và kéo theo cả nước.\n\nTrên lưỡi, một enzyme lo phần việc còn lại. Nó tên là carbonic anhydrase 4, nằm trên những tế bào cảm nhận vị chua. Nó biến cacbon đioxit và nước thành axit. Năm 2009, các nhà nghiên cứu ở Mỹ công bố kết quả trên những con chuột thiếu loại tế bào này. Dây thần kinh vị giác của chúng không còn phản ứng với cacbon đioxit nữa. Vì sao động vật lại có giác quan ấy? Các nhà nghiên cứu ngờ rằng ngày xưa nó báo cho chúng biết thức ăn đã bắt đầu lên men. Điều này chưa được chứng minh."
+    }
+  },
+  "didYouKnow": {
+    "en": "The gas that makes soda fizz is the same one that you breathe out: carbon dioxide.",
+    "vi": "Khí làm nước ngọt sủi bọt cũng chính là khí bạn thở ra: cacbon đioxit."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "carbon dioxide",
+        "vi": "cacbon đioxit"
+      },
+      "meaning": {
+        "en": "A gas that you breathe out and that plants need.",
+        "vi": "Chất khí bạn thở ra và cây cần để sống."
+      }
+    },
+    {
+      "term": {
+        "en": "pressure",
+        "vi": "áp suất"
+      },
+      "meaning": {
+        "en": "How hard something presses, like air in a tire.",
+        "vi": "Độ mạnh khi ép, như hơi trong lốp xe."
+      }
+    },
+    {
+      "term": {
+        "en": "acid",
+        "vi": "axit"
+      },
+      "meaning": {
+        "en": "A substance that tastes sour, like the one in lemons.",
+        "vi": "Chất có vị chua, như chất trong quả chanh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What keeps the gas in a closed bottle?",
+        "vi": "Cái gì giữ khí trong chai đóng kín?"
+      },
+      "choices": [
+        {
+          "en": "The tight lid",
+          "vi": "Nắp chai vặn chặt"
+        },
+        {
+          "en": "The color of the drink",
+          "vi": "Màu của nước ngọt"
+        },
+        {
+          "en": "The label on the bottle",
+          "vi": "Cái nhãn dán bên ngoài"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It keeps the pressure in. When you open it, the gas escapes.",
+        "vi": "Nó giữ áp suất bên trong. Mở nắp ra là khí thoát đi."
+      }
+    },
+    {
+      "question": {
+        "en": "Where else do you find the gas from soda?",
+        "vi": "Khí trong nước ngọt còn có ở đâu nữa?"
+      },
+      "choices": [
+        {
+          "en": "Only in volcanoes",
+          "vi": "Chỉ có trong núi lửa"
+        },
+        {
+          "en": "In your breath",
+          "vi": "Trong hơi thở của bạn"
+        },
+        {
+          "en": "On the Moon",
+          "vi": "Trên Mặt Trăng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "You breathe out carbon dioxide all day long.",
+        "vi": "Cả ngày bạn thở ra khí cacbon đioxit."
+      }
+    }
+  ],
+  "related": [
+    "why-baking-soda-fizzes",
+    "how-you-taste-food",
+    "how-ice-cream-freezes",
+    "why-do-knuckles-crack"
+  ],
+  "sources": [
+    {
+      "title": "UC San Diego: Scientists discover protein receptor for carbonation taste",
+      "url": "https://biology.ucsd.edu/about/news/article_101509.html"
+    },
+    {
+      "title": "PBS NewsHour: Science says seltzer",
+      "url": "https://www.pbs.org/newshour/science/science-says-seltzer"
+    },
+    {
+      "title": "Live Science: Why does soda fizz?",
+      "url": "https://www.livescience.com/32492-why-does-soda-fizz.html"
+    },
+    {
+      "title": "McGill University: Bubbling over with science",
+      "url": "https://www.mcgill.ca/oss/article/general-science/bubbling-over-science"
+    },
+    {
+      "title": "Wikipedia: Carbonated water",
+      "url": "https://en.wikipedia.org/wiki/Carbonated_water"
+    },
+    {
+      "title": "Wikipedia: Diet Coke and Mentos eruption",
+      "url": "https://en.wikipedia.org/wiki/Diet_Coke_and_Mentos_eruption"
+    }
+  ]
+}
