@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "What helped sailors find out how far east or west they were?",
-      "vi": "Cái gì đã giúp thủy thủ biết mình đang ở xa bao nhiêu về phía đông hay phía tây?"
+      "en": "In 1761 John Harrison's big watch went by ship all the way to Jamaica. How far off was it at the end?",
+      "vi": "Năm 1761, chiếc đồng hồ lớn của John Harrison đi tàu đến tận Jamaica. Đến nơi, nó sai bao nhiêu?"
     },
     "choices": [
       {
-        "en": "A very exact watch",
-        "vi": "Đồng hồ chạy thật đúng"
+        "en": "Only five seconds",
+        "vi": "Chỉ năm giây"
       },
       {
-        "en": "A very long rope",
-        "vi": "Sợi dây thật dài"
+        "en": "About five minutes",
+        "vi": "Khoảng năm phút"
       },
       {
-        "en": "A very loud bell",
-        "vi": "Quả chuông thật to"
+        "en": "About five hours",
+        "vi": "Khoảng năm giờ"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "The Sun is highest at a different time in each place. If you know the time at home, you can work out how far away you are.",
-      "vi": "Mỗi nơi có giờ Mặt Trời lên cao nhất khác nhau. Biết giờ ở nhà thì tính được mình đang cách nhà bao xa."
+      "en": "The watch lost a little time each day, but always the same amount. Once that was counted in, only five seconds were left.",
+      "vi": "Mỗi ngày đồng hồ chậm một chút, nhưng ngày nào cũng chậm đều như nhau. Tính cả phần đó vào thì chỉ còn sai năm giây."
     }
   },
   "body": {
