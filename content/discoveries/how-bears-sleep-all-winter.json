@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "What do many mother bears do in the middle of their winter sleep?",
-      "vi": "Giữa giấc ngủ đông, nhiều gấu mẹ làm gì?"
+      "en": "When a bear rests, its heart beats about 55 times a minute. How slow can it get in the winter sleep?",
+      "vi": "Lúc nghỉ ngơi, tim gấu đập khoảng 55 nhịp mỗi phút. Khi ngủ đông, nó có thể chậm đến mức nào?"
     },
     "choices": [
       {
-        "en": "Go out fishing",
-        "vi": "Ra ngoài bắt cá"
+        "en": "About 40 beats a minute",
+        "vi": "Khoảng 40 nhịp mỗi phút"
       },
       {
-        "en": "Have their babies",
-        "vi": "Sinh gấu con"
+        "en": "About 9 beats a minute",
+        "vi": "Khoảng 9 nhịp mỗi phút"
       },
       {
-        "en": "Tidy up the den",
-        "vi": "Dọn dẹp hang"
+        "en": "About 25 beats a minute",
+        "vi": "Khoảng 25 nhịp mỗi phút"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Cubs are born in the den in January or February, while it is freezing outside.",
-      "vi": "Gấu con ra đời trong hang vào tháng Một hoặc tháng Hai, khi ngoài trời lạnh buốt."
+      "en": "The body switches to saving mode. The bear then uses only a quarter of the energy it would otherwise need when resting.",
+      "vi": "Cơ thể gấu chuyển sang chế độ tiết kiệm. Khi đó, gấu chỉ dùng một phần tư năng lượng so với lúc nghỉ bình thường."
     }
   },
   "body": {
