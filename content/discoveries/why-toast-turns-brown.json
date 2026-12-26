@@ -1,0 +1,202 @@
+{
+  "slug": "why-toast-turns-brown",
+  "category": "science",
+  "color": "ember",
+  "icon": "🍞",
+  "title": {
+    "en": "From White to Gold to Black",
+    "vi": "Từ trắng sang vàng rồi đen"
+  },
+  "hook": {
+    "en": "A few minutes in the heat, and plain bread has a new color, a new smell and a new taste.",
+    "vi": "Vài phút trong hơi nóng, và lát bánh mì có màu mới, mùi mới, vị mới."
+  },
+  "search": {
+    "en": [
+      "toast",
+      "bread",
+      "Maillard reaction",
+      "toaster",
+      "browning",
+      "breakfast",
+      "roasting"
+    ],
+    "vi": [
+      "bánh mì nướng",
+      "phản ứng Maillard",
+      "máy nướng bánh",
+      "bữa sáng",
+      "hóa nâu",
+      "đường",
+      "protein"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two slices of toast on a white plate. Their edges are golden, their middles burnt black",
+      "vi": "Hai lát bánh mì nướng trên đĩa trắng. Viền bánh vàng óng, còn giữa bánh cháy đen"
+    },
+    "credit": "Sheep purple",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_pieces_of_burnt_toast.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1912 a Frenchman described the reaction that browns toast. What did he think it would be useful for?",
+      "vi": "Năm 1912, một người Pháp mô tả phản ứng làm bánh mì nướng hóa nâu. Ông nghĩ nó sẽ có ích cho việc gì?"
+    },
+    "choices": [
+      {
+        "en": "Healing the sick",
+        "vi": "Chữa bệnh"
+      },
+      {
+        "en": "Baking better cakes",
+        "vi": "Nướng bánh ngon"
+      },
+      {
+        "en": "Coloring clothes",
+        "vi": "Nhuộm quần áo"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Louis Camille Maillard was a doctor. That his discovery explains tasty food didn't strike him at first.",
+      "vi": "Louis Camille Maillard là bác sĩ. Lúc đầu ông không nhận ra khám phá của mình giải thích vì sao món ăn ngon."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Bread is soft and white. Toast is crisp and brown. What happened?\n\nBread has a little sugar and a little protein in it. You can't see them. When it gets very hot, they join together. That makes many new things! Some of them are brown. Others smell wonderful.\n\nFirst the heat has to drive the water out of the bread's outside. That is why toast gets crisp.\n\nIf the bread stays in too long, it turns black and bitter.\n\nOnly use the toaster with a grown-up. It gets very hot. Only bread goes inside!",
+      "explorer": "When you toast bread, you are running a small chemistry lab. The heat first dries the surface, because wet bread can't get much hotter than boiling water. Only then does the temperature climb to more than 150 degrees Celsius.\n\nNow sugars and the building blocks of protein react with each other. Out of a few starting materials come hundreds of new ones. Some smell of nuts, others of roasting. At the end of the chain are big brown molecules. They give the toast its color.\n\nThis is called the Maillard reaction. You also meet it in fried onions, roasted coffee and grilled meat. Boiled potatoes stay pale because the water keeps them too cool for it.\n\nIf you go on heating, the bread burns. It gets black and bitter. In dark toast there is also more of a substance called acrylamide, which experts advise us to avoid. So golden is better than dark brown!",
+      "adult": "Two things can brown food: sugar on its own and sugar together with protein. The first is caramel. For table sugar it takes about 170 degrees Celsius. The second is the Maillard reaction, and it is the main cause of the color of toast.\n\nIt is really not one reaction but a whole avalanche. A sugar joins with an amino acid, the product changes shape, falls apart, and the pieces find new partners. In this way hundreds of substances arise. Pyrazines smell toasted, furanones sweet. Which ones win depends on the temperature, the time and the ingredients. That is why coffee, bread crust and steak smell so different, although the same principle is at work.\n\nThe best range is roughly 110 to 170 degrees. If it gets much hotter, bitter flavors take over. The surface of finished toast has reached about 155 to 190 degrees. On the inside it stays far cooler, because there is still water there.\n\nBrowning also creates acrylamide, which is suspected of causing cancer. The darker the toast, the more it contains. How much that matters for people is not clear: large studies up to 2019 suggested that the amounts in food are unlikely to raise the risk. The British food agency nevertheless advises people to aim for a golden yellow color. It tastes better too.\n\nClean the crumbs out now and then, with the plug pulled out. And never poke around in a toaster with a fork.",
+      "deep_dive": "Louis Camille Maillard was not a cook but a doctor and chemist from the east of France. In 1912 he heated sugars with amino acids and saw the mixture turn brown and give off carbon dioxide. He thought of medicine, for example of diabetes. \"He didn't immediately recognize it would be important for food,\" says the researcher Vincent Monnier. Maillard went to war and fell ill. In 1919 he moved to Algiers and almost completely gave up research.\n\nFor decades nobody could say exactly what was going on in the brown mixture. In 1953 John E. Hodge, a chemist with the US Department of Agriculture, brought order into it. He studied how dried foods turn brown, and sorted the tangle into a clear scheme that is still used today.\n\nBy a detour, Maillard was right after all. The same kind of reaction takes place inside our bodies, only very slowly and at 37 degrees. Sugar in the blood attaches itself to proteins. Doctors use this to see how high someone's blood sugar has been over the past months.\n\nIt even works on the dead. In peat bogs, bodies have been found that are over two thousand years old, with brown, leathery skin and reddish hair. There, too, a Maillard reaction is thought to be involved, stretched over centuries.\n\nAnd why do people \"toast\" each other with a glass? From the 15th to the 17th century, a piece of toasted bread was often dropped into a drink to flavor it. In a play by Shakespeare, a man orders wine and adds: \"put a toast in't.\" Later the word passed from the bread to the drink, and then to the person being honored."
+    },
+    "vi": {
+      "kids": "Bánh mì thì mềm và trắng. Bánh mì nướng thì giòn và nâu. Chuyện gì đã xảy ra?\n\nTrong bánh mì có một ít đường, và có cả protein. Mắt bạn không nhìn thấy chúng. Khi thật nóng, chúng kết lại với nhau. Thế là nhiều thứ mới ra đời! Có thứ màu nâu. Có thứ thơm phức.\n\nTrước tiên, hơi nóng phải đuổi nước ra khỏi mặt ngoài của bánh. Vì vậy bánh nướng mới giòn.\n\nNếu để quá lâu, bánh sẽ hóa đen. Lúc ấy nó có vị đắng.\n\nBạn chỉ dùng máy nướng bánh khi có người lớn. Máy rất nóng, và ngoài bánh mì ra, không được cho gì vào trong!",
+      "explorer": "Khi nướng bánh mì, bạn đang điều khiển một phòng thí nghiệm hóa học nhỏ. Hơi nóng trước hết làm khô mặt bánh, vì bánh còn ướt thì không thể nóng hơn nước sôi bao nhiêu. Chỉ sau đó nhiệt độ mới leo lên trên 150 độ C.\n\nGiờ thì đường và những viên gạch xây nên protein phản ứng với nhau. Từ vài chất ban đầu sinh ra hàng trăm chất mới. Có chất thơm mùi hạt, có chất thơm mùi rang. Ở cuối chuỗi là những phân tử lớn màu nâu. Chúng cho bánh nướng màu sắc ấy.\n\nĐó là phản ứng Maillard. Bạn cũng gặp nó ở hành phi, cà phê rang và thịt nướng. Khoai luộc vẫn nhạt màu vì nước giữ cho khoai không đủ nóng.\n\nNếu cứ nướng tiếp, bánh sẽ cháy, vừa đen vừa đắng. Bánh sẫm màu còn chứa nhiều hơn một chất tên là acrylamide mà các chuyên gia khuyên nên tránh. Vậy nên vàng ươm tốt hơn nâu sẫm!",
+      "adult": "Có hai cách làm thức ăn hóa nâu: chỉ mình đường, hoặc đường cùng với protein. Cách thứ nhất cho ta caramel. Với đường ăn, cần khoảng 170 độ C. Cách thứ hai là phản ứng Maillard, và đó là nguyên nhân chính tạo nên màu của bánh mì nướng.\n\nThật ra đây không phải một phản ứng, mà là cả một trận tuyết lở. Một phân tử đường kết với một axit amin, sản phẩm đổi hình dạng, vỡ ra, rồi các mảnh lại tìm bạn mới. Cứ thế hàng trăm chất ra đời. Pyrazine có mùi bánh nướng, furanone thì ngọt. Chất nào thắng thế là tùy nhiệt độ, thời gian và nguyên liệu. Vì vậy cà phê, vỏ bánh mì và bít tết thơm khác hẳn nhau, dù cùng một nguyên lý.\n\nKhoảng tốt nhất là chừng 110 đến 170 độ. Nóng hơn nhiều thì vị đắng lấn át. Mặt bánh nướng xong đã đạt khoảng 155 đến 190 độ. Bên trong thì mát hơn hẳn, vì ở đó vẫn còn nước.\n\nKhi hóa nâu, bánh cũng sinh ra acrylamide, chất bị nghi là gây ung thư. Bánh càng sẫm càng chứa nhiều. Điều đó đáng lo đến mức nào với con người thì chưa rõ: các nghiên cứu lớn tính đến năm 2019 cho thấy lượng có trong thức ăn khó làm tăng nguy cơ. Dù vậy, cơ quan thực phẩm Anh vẫn khuyên nên nướng đến màu vàng ươm. Lời khuyên ấy dễ làm theo, mà bánh lại ngon hơn.\n\nThỉnh thoảng bạn nên rút phích cắm rồi dọn vụn bánh trong máy. Và đừng bao giờ chọc nĩa vào máy nướng bánh.",
+      "deep_dive": "Louis Camille Maillard không phải đầu bếp mà là bác sĩ kiêm nhà hóa học, quê ở miền đông nước Pháp. Năm 1912, ông đun đường với axit amin, thấy hỗn hợp hóa nâu và nhả ra khí cacbonic. Ông nghĩ đến y học, chẳng hạn bệnh tiểu đường. “Ông ấy không nhận ra ngay rằng nó quan trọng với thực phẩm”, nhà nghiên cứu Vincent Monnier nói. Maillard ra trận rồi mang bệnh. Năm 1919, ông chuyển đến Algiers và hầu như bỏ hẳn nghiên cứu.\n\nSuốt mấy chục năm, không ai nói được chính xác chuyện gì diễn ra trong hỗn hợp màu nâu ấy. Năm 1953, John E. Hodge, nhà hóa học của Bộ Nông nghiệp Mỹ, đã sắp xếp lại mọi thứ. Ông tìm hiểu vì sao thực phẩm khô hóa nâu, rồi gỡ mớ rối ấy thành một sơ đồ rõ ràng mà đến nay vẫn được dùng.\n\nĐi một vòng, hóa ra Maillard vẫn đúng. Cùng loại phản ứng ấy diễn ra trong cơ thể chúng ta, chỉ có điều rất chậm và ở 37 độ. Đường trong máu gắn vào protein. Nhờ đó, bác sĩ xem được đường huyết của một người cao đến mức nào trong mấy tháng qua.\n\nNó còn tác động lên cả người đã chết. Trong các đầm lầy than bùn, người ta tìm thấy những thi thể hơn hai nghìn năm tuổi, da nâu như da thuộc và tóc hung đỏ. Người ta cho rằng ở đó cũng có phản ứng Maillard, kéo dài suốt nhiều thế kỷ.\n\nCòn vì sao trong tiếng Anh, nâng ly chúc mừng cũng gọi là “toast”, tức bánh mì nướng? Từ thế kỷ 15 đến thế kỷ 17, người ta hay thả một miếng bánh mì nướng vào đồ uống cho thơm. Trong một vở kịch của Shakespeare, có nhân vật gọi rượu rồi dặn thêm: “bỏ một miếng bánh nướng vào đấy”. Về sau, từ này chuyển từ miếng bánh sang ly rượu, rồi sang người được chúc mừng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Hundreds of years ago, people in England dropped toasted bread into their drinks. That's why raising a glass is called a toast!",
+    "vi": "Hàng trăm năm trước, người Anh thả bánh mì nướng vào đồ uống. Vì thế trong tiếng Anh, nâng ly chúc mừng cũng gọi là “toast”!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "protein",
+        "vi": "protein"
+      },
+      "meaning": {
+        "en": "a building material that living things are made of",
+        "vi": "chất xây dựng nên cơ thể sinh vật"
+      }
+    },
+    {
+      "term": {
+        "en": "reaction",
+        "vi": "phản ứng"
+      },
+      "meaning": {
+        "en": "when substances meet and turn into new ones",
+        "vi": "khi các chất gặp nhau và biến thành chất mới"
+      }
+    },
+    {
+      "term": {
+        "en": "molecule",
+        "vi": "phân tử"
+      },
+      "meaning": {
+        "en": "a very tiny piece of a substance, made of atoms",
+        "vi": "mẩu cực nhỏ của một chất, làm từ các nguyên tử"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which two things join together when bread gets brown?",
+        "vi": "Hai thứ nào kết lại với nhau khi bánh mì hóa nâu?"
+      },
+      "choices": [
+        {
+          "en": "Salt and air",
+          "vi": "Muối và không khí"
+        },
+        {
+          "en": "Sugar and protein",
+          "vi": "Đường và protein"
+        },
+        {
+          "en": "Butter and water",
+          "vi": "Bơ và nước"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Both are already in the bread. In great heat they make brown and fragrant substances.",
+        "vi": "Cả hai có sẵn trong bánh mì. Khi thật nóng, chúng tạo ra những chất màu nâu và thơm."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does toast get crisp?",
+        "vi": "Vì sao bánh mì nướng lại giòn?"
+      },
+      "choices": [
+        {
+          "en": "The bread freezes inside",
+          "vi": "Bên trong bánh đóng băng"
+        },
+        {
+          "en": "The toaster presses it flat",
+          "vi": "Máy nướng ép bánh dẹp xuống"
+        },
+        {
+          "en": "The heat drives water out",
+          "vi": "Hơi nóng đuổi nước đi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The outside of the bread dries. Dry bread is crisp, moist bread is soft.",
+        "vi": "Mặt ngoài của bánh khô đi. Bánh khô thì giòn, bánh ẩm thì mềm."
+      }
+    }
+  ],
+  "related": [
+    "why-bread-rises",
+    "how-rice-cookers-know-when-to-stop",
+    "pho-broth-chemistry"
+  ],
+  "sources": [
+    {
+      "title": "100 years ago, Maillard taught us (WGBH)",
+      "url": "https://www.wgbh.org/news/2015-11-23/100-years-ago-maillard-taught-us-why-our-food-tastes-better-cooked"
+    },
+    {
+      "title": "What is the Maillard reaction? (BBC Science Focus)",
+      "url": "https://www.sciencefocus.com/science/what-is-the-maillard-reaction"
+    },
+    {
+      "title": "Toast (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Toast_(food)"
+    },
+    {
+      "title": "Maillard reaction (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maillard_reaction"
+    },
+    {
+      "title": "Louis Camille Maillard (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Louis_Camille_Maillard"
+    },
+    {
+      "title": "John E. Hodge (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/John_E._Hodge"
+    }
+  ]
+}
