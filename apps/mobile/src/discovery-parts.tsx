@@ -1,4 +1,5 @@
 import { CATEGORY_LABELS } from "@wonderlab/shared";
+import type { ComponentRef, Ref } from "react";
 import { Image, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
@@ -10,11 +11,14 @@ import { useCardPicture } from "./use-discoveries.ts";
 import { openDiscovery } from "./wonder-card.tsx";
 
 // A Discovery in a list, as a tile when it gets a width. The whole card opens it.
-export function DiscoveryCard({ card, saved, testID, width, onScreen = false }: {
+export function DiscoveryCard({ card, saved, testID, face, width, brief = false, onScreen = false }: {
   card: ListedDiscovery;
   saved: boolean;
   testID?: string;
+  face?: Ref<ComponentRef<typeof View>>;
   width?: number | undefined;
+  // Leaves out the line below the title. A screen reader still says it.
+  brief?: boolean;
   // Our server is asked for the cover only while this is true.
   onScreen?: boolean;
 }) {
@@ -23,9 +27,10 @@ export function DiscoveryCard({ card, saved, testID, width, onScreen = false }: 
   return (
     <PictureCard
       testID={testID ?? `discovery-card-${card.slug}`}
+      face={face}
       art={<Cover card={card} onScreen={onScreen} />}
       title={card.title[locale]}
-      note={card.hook[locale]}
+      note={brief ? undefined : card.hook[locale]}
       width={width}
       accessibilityLabel={[card.title[locale], card.hook[locale], CATEGORY_LABELS[locale][card.category], ...(saved ? [t.discoveryOnPhone] : [])].join(". ")}
       onPress={() => openDiscovery(card.slug)}

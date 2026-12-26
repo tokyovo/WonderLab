@@ -21,3 +21,19 @@ export function createOnScreen(): OnScreen {
     },
   };
 }
+
+// The card or shelf a screen reader should go to, which is not drawn yet.
+export type Awaited = { expect(slug: string | undefined): void; take(slug: string): boolean };
+
+export function createAwaited(): Awaited {
+  let awaited: string | undefined;
+  return {
+    expect: (slug) => (awaited = slug),
+    // Only once, or the card would call the reader back each time it is drawn.
+    take(slug) {
+      if (slug !== awaited) return false;
+      awaited = undefined;
+      return true;
+    },
+  };
+}

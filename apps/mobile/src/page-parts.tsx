@@ -1,12 +1,12 @@
 // What keeps long screens short: tabs for their parts, and pages for their lists.
-import { useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { Pressable, ScrollView, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
 import { gridFor } from "./grid.ts";
 import { pageOf, type Page } from "./pages.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "./theme.ts";
-import { RoundButton, Title, Txt } from "./ui.tsx";
+import { Button, RoundButton, Title, Txt } from "./ui.tsx";
 import { usePageRoom, useTextScale } from "./use-grid.ts";
 
 type Choice<Id extends string> = { readonly id: Id; readonly label: string };
@@ -73,7 +73,7 @@ const WELL = 4;
 const LETTER = 9.5;
 
 // Categories as plain words in one line that scrolls sideways. The chosen one
-// is underlined.
+// is underlined, and comes into sight when something else on the page chose it.
 export function WordTabs<Id extends string>({ testID, label, tabs, value, onChange }: {
   // Each word gets `${testID}-${id}`.
   testID: string;
@@ -83,9 +83,28 @@ export function WordTabs<Id extends string>({ testID, label, tabs, value, onChan
   onChange: (id: Id) => void;
 }) {
   const { palette } = useApp().theme;
+  const row = useRef<ComponentRef<typeof ScrollView>>(null);
+  const [places] = useState(() => new Map<Id, { readonly x: number; readonly width: number }>());
+  const window = useRef({ x: 0, width: 0 });
+  useEffect(() => {
+    const word = places.get(value);
+    const { x, width } = window.current;
+    if (!word || width === 0) return;
+    const middle = word.x + word.width / 2;
+    if (middle < x || middle > x + width) row.current?.scrollTo({ x: Math.max(0, middle - width / 2), animated: false });
+  }, [places, value]);
   return (
     <View accessibilityRole="tablist" accessibilityLabel={label}>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} keyboardShouldPersistTaps="handled" contentContainerStyle={{ gap: SPACE.lg }}>
+      <ScrollView
+        ref={row}
+        horizontal
+        scrollEventThrottle={32}
+        onScroll={({ nativeEvent }) => (window.current.x = nativeEvent.contentOffset.x)}
+        onLayout={({ nativeEvent }) => (window.current.width = nativeEvent.layout.width)}
+        showsHorizontalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={{ gap: SPACE.lg }}
+      >
         {tabs.map((tab) => {
           const on = tab.id === value;
           return (
@@ -95,6 +114,7 @@ export function WordTabs<Id extends string>({ testID, label, tabs, value, onChan
               accessibilityRole="tab"
               accessibilityLabel={tab.accessibilityLabel ?? tab.label}
               accessibilityState={{ selected: on }}
+              onLayout={({ nativeEvent }) => places.set(tab.id, nativeEvent.layout)}
               onPress={() => onChange(tab.id)}
               style={({ pressed }) => ({ minHeight: MIN_TOUCH, minWidth: MIN_TOUCH, justifyContent: "center", alignItems: "flex-start", opacity: pressed ? 0.6 : 1 })}
             >
@@ -124,6 +144,20 @@ export function Pager({ testID, page, onTurn }: { testID: string; page: Pick<Pag
         <Txt bold tone="muted">{`${index + 1} / ${count}`}</Txt>
       </View>
       <RoundButton testID={`${testID}-next`} icon="next" label={t.pageNext} disabled={index === count - 1} onPress={() => onTurn(index + 1)} />
+    </View>
+  );
+}
+
+// For a list that goes on in the same place. Nothing when all of it shows.
+export function ShowMore({ testID, shown, total, step, onMore }: { testID: string; shown: number; total: number; step: number; onMore: () => void }) {
+  const t = UI[useApp().locale];
+  if (shown >= total) return null;
+  return (
+    <View style={{ gap: SPACE.xs }}>
+      <Button testID={testID} label={fill(t.showMore, { n: Math.min(step, total - shown) })} onPress={onMore} />
+      <View testID={`${testID}-now`} style={{ alignItems: "center" }}>
+        <Txt tone="muted">{fill(t.shownOf, { n: shown, total })}</Txt>
+      </View>
     </View>
   );
 }

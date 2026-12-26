@@ -1,0 +1,202 @@
+{
+  "slug": "how-maya-counted-time",
+  "category": "history",
+  "color": "night",
+  "icon": "🗓️",
+  "title": {
+    "en": "The People With Three Calendars",
+    "vi": "Dân tộc dùng ba bộ lịch"
+  },
+  "hook": {
+    "en": "One Maya calendar had 260 days, one had 365, and a third just kept counting.",
+    "vi": "Người Maya có lịch 260 ngày, lịch 365 ngày, và một bộ lịch cứ thế đếm mãi."
+  },
+  "search": {
+    "en": [
+      "Maya",
+      "Mexico",
+      "ancient city",
+      "numbers",
+      "zero",
+      "Central America"
+    ],
+    "vi": [
+      "Maya",
+      "Mexico",
+      "thành phố cổ",
+      "năm tháng",
+      "số không",
+      "Trung Mỹ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of twelve cards with Maya numbers. A shell is zero, a dot is one and a bar is five.",
+      "vi": "Tranh vẽ mười hai tấm thẻ ghi số của người Maya. Vỏ sò là không, dấu chấm là một, vạch ngang là năm."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Two Maya calendars ran side by side. How long until they both started again on the same day?",
+      "vi": "Hai bộ lịch Maya chạy song song. Bao lâu thì chúng mới lại cùng bắt đầu vào một ngày?"
+    },
+    "choices": [
+      {
+        "en": "2 years",
+        "vi": "2 năm"
+      },
+      {
+        "en": "52 years",
+        "vi": "52 năm"
+      },
+      {
+        "en": "1,000 years",
+        "vi": "1.000 năm"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "One calendar has 260 days and the other 365. Like two wheels of different sizes, they need 52 years to line up again.",
+      "vi": "Một lịch có 260 ngày, lịch kia có 365 ngày. Giống hai bánh xe to nhỏ khác nhau, chúng mất 52 năm mới khớp lại như cũ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Maya live in Mexico and Central America. Long ago they built stone cities and watched the sky with care.\n\nThey used more than one calendar. One had 365 days, like our year. It told the time of the seasons. Another had 260 days. It was for special days and ceremonies.\n\nThe Maya wrote numbers with simple signs. A dot was one. A bar was five. A shell was zero! So two dots over a bar made seven. Can you draw the number eight?",
+      "explorer": "Think of two wheels turning together, one large and one small. That is how the Maya calendars worked.\n\nThe small wheel had 260 days. Every day had a number from 1 to 13 and one of 20 names, such as Wind, Night or Jaguar. After 13 the numbers started again, but the names went on. So it took 13 times 20 days to come back to the first pair.\n\nThe big wheel had 365 days. It had 18 months with 20 days each, which makes 360. The last five days were thought to be unlucky.\n\nTogether, the two wheels gave each day a double name. The same double name came back only after 52 years.\n\nFor longer times the Maya had a third calendar. It simply counted days, starting from a day more than 5,000 years ago. They wrote the total with dots, bars and a shell for zero.",
+      "adult": "If you were born in the Year of the Dragon, you already know the idea behind the Maya calendar. In East Asia and Vietnam, a cycle of 10 combines with a cycle of 12, and the same year name comes back after 60 years. The Maya did this with days. They combined 13 numbers with 20 names, which gives a round of 260 days for ceremonies.\n\nNext to it ran a year of 365 days. There was no leap day, so over time it slipped against the seasons by about one day every four years. The two rounds met again after 52 years. For many people, that was once in a lifetime.\n\nTo write history, that was not enough. Which of the many 52-year rounds did you mean? So stone carvers used the Long Count, a running total of days since a mythical beginning in August 3114 BC. The count goes up in steps: 20 days, 360 days, then 20 times more at each level. The largest common unit is close to 400 years.\n\nOne of these large counts ended in December 2012. Rumors spread that the Maya had foretold the end of the world. They had not. Scholars compare that day to the moment when an old car's mileage counter rolls over to zero. The car simply drives on.",
+      "deep_dive": "Millions heard about 2012, but few know how little the Maya wrote about it. Only two known inscriptions mention the day. One is a damaged stone from Tortuguero in Mexico. In 1996, two scholars suggested that it might contain a kind of prophecy, and the idea took off on the internet. The same two scholars later looked again and changed their minds. Maya writers liked to place an event in a large frame of time. The text is about dedicating a monument, and the far-off date makes that moment sound grander.\n\nThere is also direct evidence that Maya astronomers expected time to go on. At Xultun in Guatemala, archaeologists found a small room that may have been a workshop for scribes. Its walls are covered in columns of numbers, probably used to follow the Moon, Venus and Mars. Some of the sums reach beyond the year 3500.\n\nThe Maya did not invent the system alone. The two shorter calendars were shared with neighbors such as the Zapotecs. The oldest known Long Count date, probably from 36 BC, comes from Chiapa de Corzo, outside the Maya area. The latest on a monument is from the year 909, when many of the great cities were losing their power.\n\nMatching these dates with ours took decades of work. Most researchers now place the starting day on August 11, 3114 BC, while some prefer August 13. That is why you may see both December 21 and December 23 given for 2012.\n\nAnd why 260 days? Nobody is sure. It comes close to the length of a human pregnancy, but it is also simply 13 times 20, two numbers that mattered to the people of the region. Whatever the reason, the count has never stopped. In the highlands of Guatemala, many Maya communities still use it today."
+    },
+    "vi": {
+      "kids": "Người Maya sống ở Mexico và Trung Mỹ. Ngày xưa họ xây những thành phố bằng đá và quan sát bầu trời rất kỹ.\n\nHọ dùng nhiều bộ lịch cùng lúc. Một bộ có 365 ngày, giống như một năm của chúng ta. Nó cho biết mùa nào đang đến. Một bộ khác có 260 ngày, dành cho những ngày đặc biệt và lễ hội.\n\nNgười Maya viết số bằng những ký hiệu đơn giản. Một chấm là một. Một gạch là năm. Còn vỏ ốc là số không! Vậy hai chấm nằm trên một gạch là bảy. Bạn có vẽ được số tám không?",
+      "explorer": "Hãy tưởng tượng hai bánh xe cùng quay, một to một nhỏ. Lịch của người Maya chạy đúng như thế.\n\nBánh nhỏ có 260 ngày. Mỗi ngày mang một con số từ 1 đến 13 và một trong 20 cái tên, như Gió, Đêm hay Báo Đốm. Đếm đến 13 thì con số quay lại từ đầu, còn tên thì cứ chạy tiếp. Vì vậy phải mất 13 nhân 20 ngày mới gặp lại cặp đầu tiên.\n\nBánh to có 365 ngày. Nó gồm 18 tháng, mỗi tháng 20 ngày, tổng cộng 360 ngày. Năm ngày cuối bị coi là xui xẻo.\n\nHai bánh xe cùng nhau cho mỗi ngày một cái tên kép. Phải 52 năm sau, cái tên kép ấy mới trở lại.\n\nĐể tính những khoảng thời gian dài hơn, người Maya có bộ lịch thứ ba. Nó chỉ đơn giản là đếm ngày, bắt đầu từ một ngày cách đây hơn 5.000 năm. Họ ghi tổng số bằng chấm, gạch và vỏ ốc thay cho số không.",
+      "adult": "Nếu biết mình tuổi Giáp Thìn hay Ất Tỵ, bạn đã nắm được nguyên lý của lịch Maya. Mười can ghép với mười hai chi, và cứ 60 năm tên năm lại trở về như cũ. Người Maya cũng làm vậy, nhưng với ngày. Họ ghép 13 con số với 20 cái tên, thành một vòng 260 ngày dành cho nghi lễ.\n\nChạy song song với nó là một năm 365 ngày. Lịch này không có ngày nhuận, nên lâu dần nó lệch so với các mùa, cứ bốn năm lệch khoảng một ngày. Sau 52 năm, hai vòng lịch mới gặp lại nhau. Với nhiều người, cả đời chỉ có một lần.\n\nĐể ghi chép lịch sử thì như thế chưa đủ. Bạn đang nói đến vòng 52 năm nào trong bao nhiêu vòng đã qua? Vì vậy thợ khắc đá dùng Lịch Đếm Dài, tức là tổng số ngày tính từ một khởi đầu trong thần thoại, vào tháng 8 năm 3114 trước Công nguyên. Các đơn vị tăng dần: 20 ngày, 360 ngày, rồi mỗi bậc lại gấp 20 lần bậc trước. Đơn vị lớn nhất thường dùng dài gần 400 năm.\n\nMột chu kỳ lớn như thế kết thúc vào tháng 12 năm 2012. Tin đồn lan ra rằng người Maya đã báo trước ngày tận thế. Thật ra không hề có chuyện đó. Các học giả so sánh ngày ấy với lúc đồng hồ đếm quãng đường của một chiếc xe cũ quay về số không. Xe thì vẫn chạy tiếp.",
+      "deep_dive": "Hàng triệu người từng nghe chuyện năm 2012, nhưng ít ai biết người Maya viết về nó ít đến mức nào. Chỉ có hai văn khắc được biết đến là nhắc tới ngày đó. Một trong hai là tấm bia đá đã hư hại ở Tortuguero, Mexico. Năm 1996, hai học giả cho rằng trên bia có thể có một dạng lời tiên tri, và ý tưởng này lan nhanh trên internet. Về sau, chính hai người ấy xem lại và đổi ý. Người Maya khi viết thường thích đặt một sự kiện vào khung thời gian thật rộng. Bài văn khắc nói về lễ khánh thành một công trình, còn cái ngày xa xôi kia chỉ làm cho giây phút ấy thêm phần trọng đại.\n\nCũng có bằng chứng trực tiếp cho thấy các nhà thiên văn Maya tin rằng thời gian sẽ còn tiếp tục. Ở Xultun, Guatemala, các nhà khảo cổ tìm thấy một căn phòng nhỏ, có thể là nơi làm việc của những người ghi chép. Trên tường đầy những cột số, có lẽ dùng để theo dõi Mặt Trăng, sao Kim và sao Hỏa. Vài phép tính vươn tới tận sau năm 3500.\n\nNgười Maya không một mình nghĩ ra hệ thống này. Hai bộ lịch ngắn được dùng chung với các dân tộc láng giềng như người Zapotec. Ngày Đếm Dài cổ nhất được biết, có lẽ là năm 36 trước Công nguyên, tìm thấy ở Chiapa de Corzo, nằm ngoài vùng đất Maya. Ngày muộn nhất khắc trên bia đá thuộc năm 909, khi nhiều thành phố lớn đang mất dần quyền lực.\n\nĐối chiếu những ngày ấy với lịch của chúng ta là công việc kéo dài hàng chục năm. Hiện nay phần lớn nhà nghiên cứu đặt ngày khởi đầu vào 11 tháng 8 năm 3114 trước Công nguyên, một số người lại chọn ngày 13. Vì thế với năm 2012, bạn có thể gặp cả ngày 21 lẫn ngày 23 tháng 12.\n\nCòn vì sao lại là 260 ngày? Không ai biết chắc. Con số này gần bằng thời gian một người mẹ mang thai, nhưng nó cũng đơn giản là 13 nhân 20, hai con số quan trọng với cư dân trong vùng. Dù lý do là gì, việc đếm ngày chưa bao giờ dừng lại. Ở vùng cao Guatemala, nhiều cộng đồng Maya đến nay vẫn dùng bộ lịch ấy."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some people feared the world would end in 2012, when a long Maya count finished. The Maya never said so. The count just began again.",
+    "vi": "Có người từng sợ thế giới kết thúc năm 2012, khi một vòng đếm dài của người Maya khép lại. Người Maya không hề nói vậy. Vòng đếm chỉ bắt đầu lại."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "calendar",
+        "vi": "lịch"
+      },
+      "meaning": {
+        "en": "A system for counting days, months and years.",
+        "vi": "Cách đếm và sắp xếp ngày, tháng, năm."
+      }
+    },
+    {
+      "term": {
+        "en": "ceremony",
+        "vi": "nghi lễ"
+      },
+      "meaning": {
+        "en": "A special event with set words or actions, often for a god or a big day.",
+        "vi": "Dịp trang trọng có lời nói và việc làm theo lệ, thường để thờ thần hay mừng ngày lớn."
+      }
+    },
+    {
+      "term": {
+        "en": "scribe",
+        "vi": "người ghi chép"
+      },
+      "meaning": {
+        "en": "A person whose job was to write, before there were printers.",
+        "vi": "Người làm nghề viết chữ, vào thời chưa có máy in."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How did the Maya write zero?",
+        "vi": "Người Maya viết số không bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "With a star",
+          "vi": "Bằng ngôi sao"
+        },
+        {
+          "en": "With a jaguar",
+          "vi": "Bằng con báo đốm"
+        },
+        {
+          "en": "With a shell",
+          "vi": "Bằng vỏ ốc"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A dot stood for one, a bar for five and a shell for zero. With these three signs they could write any number.",
+        "vi": "Một chấm là một, một gạch là năm, vỏ ốc là không. Chỉ với ba ký hiệu này, họ viết được mọi con số."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the Maya use the 260-day calendar for?",
+        "vi": "Người Maya dùng lịch 260 ngày để làm gì?"
+      },
+      "choices": [
+        {
+          "en": "For special days",
+          "vi": "Cho những ngày đặc biệt"
+        },
+        {
+          "en": "For counting money",
+          "vi": "Để đếm tiền bạc"
+        },
+        {
+          "en": "For measuring land",
+          "vi": "Để đo đạc ruộng đất"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It told people when to hold ceremonies. The other calendar, with 365 days, followed the seasons.",
+        "vi": "Nó cho biết khi nào làm lễ. Còn lịch 365 ngày thì đi theo các mùa trong năm."
+      }
+    }
+  ],
+  "related": [
+    "tet-lunar-calendar",
+    "how-writing-began",
+    "how-inca-quipus-worked",
+    "why-we-have-seasons"
+  ],
+  "sources": [
+    {
+      "title": "Archaeology magazine: Three Maya calendars",
+      "url": "https://archaeology.org/issues/november-december-2012/collection/calendars-primer/the-maya-sense-of-time/"
+    },
+    {
+      "title": "Archaeology magazine: The calendar inscriptions",
+      "url": "https://archaeology.org/issues/november-december-2012/collection/calendar-inscriptions/the-maya-sense-of-time/"
+    },
+    {
+      "title": "National Geographic: Maya doomsday calendar explained",
+      "url": "https://www.nationalgeographic.com/science/article/111220-end-of-world-2012-maya-calendar-explained-ancient-science"
+    },
+    {
+      "title": "AAAS: Myths of the Mayan Long Count calendar",
+      "url": "https://www.aaas.org/blog/scientia/myths-mayan-long-count-calendar"
+    },
+    {
+      "title": "Wikipedia: Maya numerals",
+      "url": "https://en.wikipedia.org/wiki/Maya_numerals"
+    },
+    {
+      "title": "Wikipedia: Maya calendar",
+      "url": "https://en.wikipedia.org/wiki/Maya_calendar"
+    },
+    {
+      "title": "Wikipedia: Sexagenary cycle",
+      "url": "https://en.wikipedia.org/wiki/Sexagenary_cycle"
+    }
+  ]
+}

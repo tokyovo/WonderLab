@@ -1,0 +1,191 @@
+{
+  "slug": "the-library-of-alexandria",
+  "category": "history",
+  "color": "berry",
+  "icon": "📜",
+  "title": {
+    "en": "The Library of Alexandria",
+    "vi": "Thư viện Alexandria"
+  },
+  "hook": {
+    "en": "It wanted to own every book in the world, and it had a sly trick for getting them.",
+    "vi": "Thư viện này muốn có mọi cuốn sách trên đời, và nó có một mẹo khá ranh mãnh."
+  },
+  "search": {
+    "en": [
+      "Egypt",
+      "book",
+      "scroll",
+      "papyrus",
+      "reading",
+      "fire",
+      "scholar"
+    ],
+    "vi": [
+      "Ai Cập",
+      "cuốn sách",
+      "cuộn giấy",
+      "papyrus",
+      "đọc sách",
+      "đám cháy",
+      "học giả"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Imagined scene from the 1800s: scholars in robes read scrolls in a hall with columns. Nobody knows how the library really looked",
+      "vi": "Tranh tưởng tượng từ thế kỷ 19: các học giả mặc áo dài đọc sách cuộn trong sảnh có cột. Không ai biết thư viện thật trông ra sao"
+    },
+    "credit": "O. Von Corven",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A ship arrives with a book on board. What happened to the book, as one old writer tells us?",
+      "vi": "Một con tàu cập cảng, trên tàu có sách. Theo lời một tác giả xưa, cuốn sách ấy sẽ ra sao?"
+    },
+    "choices": [
+      {
+        "en": "The library kept it and gave back a copy",
+        "vi": "Thư viện giữ lại và trả một bản chép"
+      },
+      {
+        "en": "The harbor guards threw it into the water",
+        "vi": "Lính gác cảng ném nó xuống biển"
+      },
+      {
+        "en": "The captain had to read it out aloud",
+        "vi": "Thuyền trưởng phải đọc to cho mọi người nghe"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Copying was done by hand. The owner got the new copy, and the library kept the original!",
+      "vi": "Sách được chép bằng tay. Chủ sách nhận bản chép mới, còn thư viện giữ bản gốc!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "More than 2,200 years ago, the kings of Egypt had a big dream. They wanted to collect all the books in the world!\n\nBooks were long scrolls of papyrus then. One old writer tells us that ships in the harbor were searched for them. The library kept the books and gave back copies.\n\nClever people from many lands came to read and think there.\n\nPeople often say that one great fire destroyed the library. But most experts think it faded away slowly.",
+      "explorer": "The library stood in Alexandria, a city by the sea in Egypt. Greek kings named Ptolemy ruled there. They sent out buyers with lots of money to get books on every subject.\n\nThe library belonged to the Mouseion, the \"place of the Muses\". The Muses were the goddesses of the arts, and our word \"museum\" comes from it. But it was more like a university. The king paid the scholars, who could read, argue and do research.\n\nOne of them was Eratosthenes. Using shadows and a little math, he worked out how big the Earth is, and he came quite close!\n\nHow many scrolls were there? Nobody knows. The guesses run from 40,000 to 700,000. A long story filled many scrolls, so the number of different books was smaller.\n\nThe building has never been dug up. Nobody even knows exactly where it stood.",
+      "adult": "Who burned down the library? Three names come up again and again. In 48 BC the Roman general Julius Caesar set fire to ships in the harbor, and the flames spread. About 150 years later the writer Plutarch says that the great library burned. Others speak of 40,000 scrolls or of storehouses near the docks. But a library in Alexandria is mentioned later as well, so not everything can have been lost.\n\nNext, an angry crowd of Christians is blamed. Around 391 AD they did storm and wreck the Serapeum, a temple which had once housed a smaller sister library. Whether there were still books in it, no one can say.\n\nFinally there is the story that a Muslim ruler had the scrolls burned to heat the baths. It appears for the first time about 600 years after the event. Historians consider it an invention.\n\nWhat was it, then? Probably no single villain at all. A papyrus scroll does not last forever, especially near the damp sea. Mold, mice and insects eat it. Every book must be copied again and again. When support and money ran out, hardly anybody did this work any more. One expert calls it a \"slow fire\".",
+      "deep_dive": "How do we know anything about the library? Only from writers, and most of them lived long after its best days. The oldest source, a letter by a man who calls himself Aristeas, was written about a century after the founding, and it is partly invented. The story of the ships comes from the doctor Galen, who lived some 400 years later. He also tells how King Ptolemy borrowed the precious originals of the great Athenian plays. The king had to leave a fortune as a deposit, about 450 kilograms of precious metal. He sent back beautiful copies, kept the originals and gave up his deposit.\n\nEven the large numbers are doubtful. A papyrus expert has estimated how much room 700,000 scrolls would need. With racks like those used for wine, two good-sized rooms could have been enough. So size alone does not rule the number out. But did so many Greek books exist? We cannot check it, because the catalog is lost. The poet Callimachus made it. It was a list of authors and works, and only a few fragments are left.\n\nThe decline probably began long before Caesar. In 145 BC a new king drove many scholars out of the city. Under the Romans there was less money. After about 260 AD we hear nothing more of the old Mouseion at work. Only a later school used the name again. Between 270 and 275 there was heavy fighting in the city. Whatever remained was probably lost then.\n\nDid the world lose all its knowledge with the library? No. Scrolls were copied in many cities, and there were other libraries. Works survived when people went on copying or translating them, for example scholars in Baghdad and monks in Europe. Many others are gone, simply because nobody copied them in time.\n\nSince 2002 there has been a great new library in Alexandria, built in memory of the old one."
+    },
+    "vi": {
+      "kids": "Hơn 2.200 năm trước, các vị vua Ai Cập có một ước mơ lớn. Họ muốn gom tất cả sách trên thế giới!\n\nHồi đó, sách là những cuộn giấy papyrus dài. Một tác giả xưa kể rằng tàu trong cảng bị lục soát để tìm sách. Thư viện giữ sách lại và trả cho chủ một bản chép.\n\nNhiều người thông thái từ khắp nơi đến đó để đọc và suy nghĩ.\n\nNgười ta hay nói một trận cháy lớn đã thiêu rụi thư viện. Nhưng phần lớn chuyên gia cho rằng nó tàn lụi dần dần.",
+      "explorer": "Thư viện nằm ở Alexandria, một thành phố bên bờ biển Ai Cập. Các vị vua gốc Hy Lạp tên là Ptolemy cai trị ở đó. Họ cử người mang thật nhiều tiền đi mua sách về mọi lĩnh vực.\n\nThư viện thuộc về Mouseion, nghĩa là \"nơi của các nàng Muse\". Các nàng Muse là những nữ thần nghệ thuật, và từ \"museum\" (bảo tàng) trong tiếng Anh cũng từ đó mà ra. Nhưng nơi này giống một trường đại học hơn. Nhà vua trả lương cho các học giả để họ đọc sách, tranh luận và nghiên cứu.\n\nMột người trong số đó là Eratosthenes. Nhờ những chiếc bóng và một chút toán, ông tính được Trái Đất lớn chừng nào, và kết quả khá sát!\n\nỞ đó có bao nhiêu cuộn sách? Không ai biết. Các con số phỏng đoán đi từ 40.000 đến 700.000. Một câu chuyện dài phải chép thành nhiều cuộn, nên số tác phẩm khác nhau thì ít hơn.\n\nChưa ai khai quật được tòa nhà này. Thậm chí không ai biết chính xác nó nằm ở đâu.",
+      "adult": "Ai đã đốt thư viện? Có ba cái tên cứ được nhắc đi nhắc lại. Năm 48 trước Công nguyên, tướng La Mã Julius Caesar cho đốt tàu trong cảng và lửa lan ra. Khoảng 150 năm sau, nhà văn Plutarch viết rằng thư viện lớn đã cháy. Người khác lại nói đến 40.000 cuộn sách, hay các nhà kho gần bến tàu. Nhưng về sau vẫn có người nhắc tới một thư viện ở Alexandria, vậy không thể nào mọi thứ đã mất sạch.\n\nTiếp theo, một đám đông tín đồ Cơ Đốc giận dữ bị đổ lỗi. Đúng là vào khoảng năm 391, họ đã xông vào phá đền Serapeum, nơi từng có một thư viện nhỏ hơn, giống như thư viện em. Lúc ấy trong đền còn sách hay không thì chẳng ai nói chắc được.\n\nCuối cùng là chuyện một vị vua Hồi giáo sai đem sách đốt để đun nước cho nhà tắm. Câu chuyện này mãi khoảng 600 năm sau mới xuất hiện lần đầu. Các nhà sử học coi đó là chuyện bịa.\n\nVậy thì vì sao? Có lẽ chẳng có thủ phạm duy nhất nào. Cuộn papyrus không bền mãi, nhất là ở gần biển ẩm. Nấm mốc, chuột và côn trùng ăn dần nó. Cuốn sách nào cũng phải được chép đi chép lại. Khi sự hỗ trợ và tiền bạc cạn dần, chẳng mấy ai làm việc ấy nữa. Một chuyên gia gọi đó là \"ngọn lửa chậm\".",
+      "deep_dive": "Làm sao ta biết được về thư viện này? Chỉ nhờ các tác giả xưa, mà phần lớn họ sống rất lâu sau thời hoàng kim của nó. Nguồn cổ nhất là lá thư của một người tự xưng là Aristeas. Thư được viết khoảng một thế kỷ sau khi thư viện ra đời, và một phần là chuyện hư cấu. Chuyện những con tàu là do thầy thuốc Galen kể lại, mà ông sống sau đó chừng 400 năm. Ông còn kể rằng vua Ptolemy từng mượn bản gốc quý giá của các vở kịch lớn ở Athens. Nhà vua phải đặt cọc cả một gia tài, khoảng 450 kilôgam kim loại quý. Rồi ông gửi trả những bản chép thật đẹp, giữ lại bản gốc và chịu mất tiền cọc.\n\nNgay cả những con số lớn cũng đáng ngờ. Một chuyên gia về papyrus đã ước tính xem 700.000 cuộn sách cần bao nhiêu chỗ. Nếu xếp trên loại kệ giống kệ rượu, có thể chỉ cần hai căn phòng khá rộng. Vậy nên chỉ xét về chỗ chứa thì con số ấy không phải là không thể. Nhưng liệu có nhiều sách Hy Lạp đến thế không? Ta không kiểm tra được, vì bản danh mục đã thất lạc. Người soạn nó là nhà thơ Callimachus. Đó là danh sách các tác giả cùng tác phẩm, nay chỉ còn vài mảnh.\n\nCó lẽ thư viện đã bắt đầu suy tàn từ lâu trước thời Caesar. Năm 145 trước Công nguyên, một vị vua mới đuổi nhiều học giả ra khỏi thành phố. Dưới thời La Mã, tiền chi cho thư viện ít đi. Sau khoảng năm 260, không còn thấy ai nhắc đến hoạt động của Mouseion cũ nữa. Chỉ có một trường học về sau dùng lại cái tên ấy. Từ năm 270 đến 275, trong thành phố nổ ra những trận đánh lớn. Những gì còn sót lại có lẽ đã mất vào lúc đó.\n\nCó phải thế giới mất hết tri thức cùng với thư viện không? Không đâu. Sách được chép ở nhiều thành phố, và còn những thư viện khác. Tác phẩm nào còn đến nay là nhờ có người tiếp tục chép lại hoặc dịch lại, chẳng hạn các học giả ở Baghdad và các tu sĩ ở châu Âu. Nhiều tác phẩm khác đã mất, đơn giản vì không ai chép lại kịp.\n\nTừ năm 2002, Alexandria có một thư viện lớn mới, được xây để tưởng nhớ thư viện xưa."
+    }
+  },
+  "didYouKnow": {
+    "en": "The building has never been dug up. We know the library only from old texts, so every picture of it is imagined.",
+    "vi": "Chưa ai khai quật được tòa nhà này. Ta chỉ biết đến thư viện qua các văn bản cổ, nên bức tranh nào về nó cũng là tưởng tượng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "scroll",
+        "vi": "sách cuộn"
+      },
+      "meaning": {
+        "en": "A long strip of papyrus or paper that is rolled up.",
+        "vi": "Dải giấy papyrus hoặc giấy dài được cuộn tròn lại."
+      }
+    },
+    {
+      "term": {
+        "en": "scholar",
+        "vi": "học giả"
+      },
+      "meaning": {
+        "en": "A person who studies a subject deeply.",
+        "vi": "Người nghiên cứu sâu về một lĩnh vực."
+      }
+    },
+    {
+      "term": {
+        "en": "catalog",
+        "vi": "danh mục"
+      },
+      "meaning": {
+        "en": "An ordered list of everything in a collection.",
+        "vi": "Bản liệt kê có thứ tự mọi thứ trong một bộ sưu tập."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did books look like in the old library?",
+        "vi": "Sách trong thư viện xưa trông như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Heavy stone plates",
+          "vi": "Những tấm đá nặng"
+        },
+        {
+          "en": "Long papyrus scrolls",
+          "vi": "Những cuộn papyrus dài"
+        },
+        {
+          "en": "Small wooden boxes",
+          "vi": "Những chiếc hộp gỗ nhỏ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Papyrus grew in Egypt. It was made into sheets and rolled up.",
+        "vi": "Cây papyrus mọc ở Ai Cập. Người ta làm nó thành tờ rồi cuộn lại."
+      }
+    },
+    {
+      "question": {
+        "en": "How did the library end, as most experts think?",
+        "vi": "Theo phần lớn chuyên gia, thư viện kết thúc thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It sank in one night",
+          "vi": "Nó chìm trong một đêm"
+        },
+        {
+          "en": "Pirates carried it off",
+          "vi": "Cướp biển lấy hết sách"
+        },
+        {
+          "en": "It faded away slowly",
+          "vi": "Nó tàn lụi dần dần"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "There were fires, but also less money, damp air and scrolls that nobody copied.",
+        "vi": "Có những vụ cháy, nhưng cũng vì thiếu tiền, không khí ẩm và vì sách không còn ai chép lại."
+      }
+    }
+  ],
+  "related": [
+    "how-papyrus-was-made",
+    "the-lighthouse-of-alexandria",
+    "who-was-alexander-the-great",
+    "how-the-rosetta-stone-was-read"
+  ],
+  "sources": [
+    {
+      "title": "National Geographic: What Really Destroyed the Library of Alexandria?",
+      "url": "https://www.nationalgeographic.com/newsletters/article/library-of-alexandria-destruction-stones-bones"
+    },
+    {
+      "title": "Live Science: The rise and fall of the Great Library of Alexandria",
+      "url": "https://www.livescience.com/rise-and-fall-of-the-great-alexandria-library"
+    },
+    {
+      "title": "Wikipedia: Library of Alexandria",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+    }
+  ]
+}

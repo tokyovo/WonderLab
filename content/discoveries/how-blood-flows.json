@@ -11,6 +11,25 @@
     "en": "Your blood goes round and round, about once a minute. Someone proved it by doing sums.",
     "vi": "Máu chạy vòng quanh người, chừng một phút một vòng. Có người chứng minh nhờ làm tính."
   },
+  "search": {
+    "en": [
+      "heart",
+      "vein",
+      "artery",
+      "heartbeat",
+      "oxygen",
+      "lungs"
+    ],
+    "vi": [
+      "tim",
+      "mạch máu",
+      "tĩnh mạch",
+      "động mạch",
+      "nhịp tim",
+      "phổi",
+      "tuần hoàn"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
