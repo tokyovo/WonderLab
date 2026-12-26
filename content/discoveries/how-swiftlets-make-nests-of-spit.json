@@ -1,0 +1,191 @@
+{
+  "slug": "how-swiftlets-make-nests-of-spit",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🪺",
+  "title": {
+    "en": "Birds That Build Nests out of Spit",
+    "vi": "Chim yến xây tổ bằng nước bọt"
+  },
+  "hook": {
+    "en": "No twigs, no mud, no grass. What is this little white nest made of?",
+    "vi": "Không cành khô, không bùn, không cỏ. Chiếc tổ trắng nhỏ này làm bằng gì?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "PICTURE",
+      "vi": "PICTURE"
+    },
+    "credit": "PICTURE",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://example.org/"
+  },
+  "guess": {
+    "question": {
+      "en": "How long does a swiftlet work on its nest?",
+      "vi": "Chim yến mất bao lâu để làm xong một cái tổ?"
+    },
+    "choices": [
+      {
+        "en": "About five minutes",
+        "vi": "Khoảng năm phút"
+      },
+      {
+        "en": "One whole day",
+        "vi": "Trọn một ngày"
+      },
+      {
+        "en": "About five weeks",
+        "vi": "Khoảng năm tuần"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It adds thin threads of spit again and again. After about 35 days, the nest is ready.",
+      "vi": "Nó đắp từng sợi nước bọt mảnh, hết lớp này đến lớp khác. Sau khoảng 35 ngày thì tổ xong."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Swiftlets are small brown birds. Many of them live in caves on islands, also in Vietnam.\n\nWhen it is time for eggs, a swiftlet needs a nest. But it does not collect twigs. It uses its own spit! The spit comes out in long, sticky threads. The bird presses them onto the rock. In the air, they turn hard and white.\n\nThread by thread, a tiny bowl grows on the wall. It is big enough for two white eggs.",
+      "explorer": "Most birds build with twigs, grass or mud. The white-nest swiftlet needs nothing but its own saliva.\n\nIn the breeding season, it flies to the cave wall and leaves a sticky thread there. The thread hardens in the air. Then comes the next one, and the next. Mostly it is the male that does the work, and it takes about 35 days. In the end, a small bowl is glued to the bare rock, about six centimeters wide.\n\nDeep inside a cave, it is pitch dark. How do the birds find their own nest? They click! The sound bounces off the walls, and the echo tells them where to fly. Bats do something similar, but their calls are mostly too high for us. A swiftlet's clicks can be heard by people.",
+      "adult": "Swiftlets look like swallows, but they are not closely related to them. Their nearer relatives are the hummingbirds. They weigh about ten grams and catch insects in flight.\n\nTheir nests have made them famous, and expensive. For about 400 years, people have cooked them into soup. The best ones cost thousands of dollars a kilogram. Many people believe that they are good for the health. Others doubt that the benefits are anything special, and good proof is hard to find.\n\nIn Vietnam, the center of this trade is Khánh Hòa. In 2026, the province counted 33 islands with 173 caves where the birds nest. But today most nests no longer come from caves. All over the country, there are now almost 30,000 houses built just for swiftlets. They are dark inside like a cave, and loudspeakers play bird calls to attract them.\n\nFor the birds, the timing of the harvest matters. If a nest is taken too early, the pair has to start again or loses its eggs. If people wait until the chicks have flown, the parents simply build a new one next season.\n\nThere are other dangers, too. Illegal nets, pollution and a changing climate are a threat to the wild colonies on the islands. Researchers discussed how to protect them at a meeting in Khánh Hòa in 2025.",
+      "deep_dive": "What kind of spit can hold up a nest, two eggs and a bird? It is not like ours. The dried nest is made largely of a protein with many sugar chains attached to it. Such substances are called mucins. They also make the slime in our noses sticky. In the swiftlet, the threads harden in the air and hold on to bare rock.\n\nThere are around thirty species of swiftlets, and their nests are different. Some build with feathers, others with grass or moss, and saliva is only the glue. Two species are known for nests that people can eat, the black-nest and the white-nest swiftlet. The nest of the white-nest swiftlet, called yến hàng in Vietnamese, is nothing but saliva. Both species breed in Vietnam. Researchers found the black-nest swiftlet there for the first time in the 1980s and 1990s, on islands off Khánh Hòa, with just 65 nests in 1994.\n\nTheir second skill is even rarer. Among birds, only some swiftlets and the oilbird of South America are known to find their way by echo. A review from 2013 lists at least 16 species of swiftlets that can do it. Compared with a bat's system, theirs is coarse. The clicks are lower, so small objects are harder to detect. Swiftlets do not need it for hunting, since they catch insects by day with their eyes. They need it for the way home.\n\nThe two skills probably belong together. A bird that can navigate in total darkness can use caves that other birds avoid. And on a smooth, steep cave wall, a nest of twigs would hardly stay in place.\n\nAnd the famous red nests? Their color was long thought to come from blood. Researchers in Singapore found a different reason. Vapors from bird droppings in the cave or house react with the white nest and slowly change its color. Tests found no blood pigment in it."
+    },
+    "vi": {
+      "kids": "Chim yến là loài chim nhỏ màu nâu. Nhiều con sống trong hang trên các hòn đảo, ở Việt Nam cũng có.\n\nĐến mùa đẻ trứng, chim yến cần một cái tổ. Nhưng nó không đi nhặt cành khô. Nó dùng chính nước bọt của mình! Nước bọt chảy ra thành những sợi dài và dính. Chim gắn chúng lên vách đá. Gặp không khí, chúng cứng lại và có màu trắng.\n\nTừng sợi, từng sợi một, một cái bát tí hon hiện ra trên vách. Nó vừa đủ chỗ cho hai quả trứng trắng.",
+      "explorer": "Phần lớn các loài chim xây tổ bằng cành khô, cỏ hoặc bùn. Chim yến hàng thì chẳng cần gì ngoài nước bọt của chính mình.\n\nVào mùa sinh sản, nó bay đến vách hang và để lại đó một sợi dính. Sợi này cứng lại trong không khí. Rồi đến sợi tiếp theo, và sợi tiếp theo nữa. Phần lớn công việc do chim trống làm, và mất khoảng 35 ngày. Cuối cùng, một cái bát nhỏ rộng chừng sáu xăng-ti-mét dính chặt vào vách đá trơ trụi.\n\nSâu trong hang, trời tối đen như mực. Làm sao chim tìm được tổ của mình? Chúng kêu lách cách! Âm thanh dội vào vách, và tiếng vang cho chúng biết phải bay lối nào. Dơi cũng làm gần giống vậy, nhưng tiếng của dơi thường quá cao nên ta không nghe được. Còn tiếng lách cách của chim yến thì người nghe thấy.",
+      "adult": "Chim yến trông giống chim én, nhưng hai bên không phải họ hàng gần. Gần với chúng hơn là chim ruồi. Mỗi con chỉ nặng khoảng mười gam và bắt côn trùng khi đang bay.\n\nTổ yến làm cho chúng nổi tiếng, và cũng đắt giá. Khoảng 400 năm nay, người ta nấu tổ yến thành món súp hay món chè. Loại ngon nhất có giá hàng nghìn đô la một ki-lô-gam. Nhiều người tin rằng yến sào tốt cho sức khỏe. Người khác lại nghi ngờ rằng nó chẳng có gì đặc biệt, và bằng chứng chắc chắn thì khó tìm.\n\nỞ Việt Nam, trung tâm của nghề này là Khánh Hòa. Năm 2026, tỉnh thống kê được 33 hòn đảo với 173 hang có chim yến làm tổ. Nhưng ngày nay, phần lớn tổ yến không còn đến từ hang nữa. Cả nước hiện có gần 30.000 ngôi nhà xây riêng cho chim yến. Bên trong tối như hang, và loa phát tiếng chim để gọi chúng về.\n\nVới chim, thời điểm lấy tổ rất quan trọng. Nếu lấy quá sớm, đôi chim phải làm lại từ đầu hoặc mất trứng. Nếu người ta đợi đến khi chim non đã bay đi, chim bố mẹ chỉ việc xây tổ mới vào mùa sau.\n\nCòn có những mối nguy khác. Lưới bẫy trái phép, ô nhiễm và biến đổi khí hậu đang đe dọa các đàn yến hoang dã trên đảo. Năm 2025, các nhà nghiên cứu đã họp ở Khánh Hòa để bàn cách bảo vệ chúng.",
+      "deep_dive": "Nước bọt kiểu gì mà giữ được cả một cái tổ, hai quả trứng và một con chim? Nó không giống nước bọt của chúng ta. Tổ khô chủ yếu là một loại protein có gắn nhiều chuỗi đường. Những chất như vậy gọi là mucin. Chính chúng cũng làm cho nước mũi của ta dính. Ở chim yến, các sợi này cứng lại trong không khí và bám được vào đá trơn.\n\nCó khoảng ba mươi loài chim yến, và tổ của chúng không giống nhau. Có loài làm tổ bằng lông vũ, có loài dùng cỏ hoặc rêu, còn nước bọt chỉ là keo dán. Hai loài nổi tiếng vì có tổ ăn được là yến tổ đen và yến hàng, còn gọi là yến tổ trắng. Tổ của yến hàng hoàn toàn bằng nước bọt. Cả hai loài đều sinh sản ở Việt Nam. Các nhà nghiên cứu lần đầu ghi nhận yến tổ đen ở đây trong những năm 1980 và 1990, trên các đảo ngoài khơi Khánh Hòa, với chỉ 65 tổ vào năm 1994.\n\nTài năng thứ hai của chúng còn hiếm hơn. Trong thế giới loài chim, chỉ có một số loài yến và chim dầu ở Nam Mỹ được biết là tìm đường bằng tiếng vang. Một bài tổng quan năm 2013 liệt kê ít nhất 16 loài yến làm được việc này. So với dơi, khả năng của chúng khá thô sơ. Tiếng lách cách trầm hơn nên khó nhận ra những vật nhỏ. Chim yến không cần nó để săn mồi, vì ban ngày chúng bắt côn trùng bằng mắt. Chúng cần nó cho đường về nhà.\n\nCó lẽ hai tài năng ấy đi đôi với nhau. Con chim nào tìm được đường trong bóng tối hoàn toàn thì có thể ở trong những hang mà loài chim khác tránh xa. Và trên vách hang trơn dốc, một cái tổ bằng cành khô khó mà nằm yên một chỗ.\n\nCòn yến huyết màu đỏ nổi tiếng thì sao? Từ lâu, nhiều người tin rằng màu ấy là do máu. Các nhà nghiên cứu ở Singapore tìm ra lý do khác. Hơi bốc lên từ phân chim trong hang hoặc trong nhà yến phản ứng với tổ trắng và từ từ làm nó đổi màu. Khi xét nghiệm, người ta không tìm thấy sắc tố của máu trong đó."
+    }
+  },
+  "didYouKnow": {
+    "en": "Swiftlets click in dark caves and listen to the echo. That is how they find the way to their nests.",
+    "vi": "Chim yến kêu lách cách trong hang tối rồi lắng nghe tiếng vang. Nhờ vậy chúng tìm được đường về tổ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "saliva",
+        "vi": "nước bọt"
+      },
+      "meaning": {
+        "en": "The liquid in your mouth. Another word for spit.",
+        "vi": "Chất lỏng ở trong miệng."
+      }
+    },
+    {
+      "term": {
+        "en": "echo",
+        "vi": "tiếng vang"
+      },
+      "meaning": {
+        "en": "A sound that bounces back to you.",
+        "vi": "Âm thanh dội ngược trở lại."
+      }
+    },
+    {
+      "term": {
+        "en": "colony",
+        "vi": "đàn"
+      },
+      "meaning": {
+        "en": "A large group of animals living together.",
+        "vi": "Nhóm đông con vật cùng loài sống chung với nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the white-nest swiftlet build its nest with?",
+        "vi": "Chim yến hàng xây tổ bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Its own spit",
+          "vi": "Nước bọt của nó"
+        },
+        {
+          "en": "Mud and dry leaves",
+          "vi": "Bùn và lá khô"
+        },
+        {
+          "en": "Shells from the beach",
+          "vi": "Vỏ sò trên bãi biển"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Its spit comes out in threads that turn hard in the air.",
+        "vi": "Nước bọt chảy ra thành sợi và cứng lại trong không khí."
+      }
+    },
+    {
+      "question": {
+        "en": "How do swiftlets find their way in a dark cave?",
+        "vi": "Chim yến tìm đường trong hang tối bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "They follow the smell of flowers",
+          "vi": "Chúng lần theo mùi hoa"
+        },
+        {
+          "en": "They click and hear the echo",
+          "vi": "Chúng nghe tiếng vang"
+        },
+        {
+          "en": "They hold on to each other",
+          "vi": "Chúng bám đuôi nhau"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The echo tells them where the walls are.",
+        "vi": "Tiếng vang cho chúng biết vách hang ở đâu."
+      }
+    }
+  ],
+  "related": [
+    "how-bats-see-with-sound",
+    "how-hummingbirds-hover",
+    "how-hornbills-seal-the-nest",
+    "how-bowerbirds-decorate"
+  ],
+  "sources": [
+    {
+      "title": "Frontiers in Physiology: Echolocation in Oilbirds and swiftlets",
+      "url": "https://www.doi.org/10.3389/FPHYS.2013.00123"
+    },
+    {
+      "title": "VietNamNet: Vietnam's bird's nest industry under pressure (2026)",
+      "url": "https://vietnamnet.vn/en/vietnam-s-us-600-million-bird-s-nest-industry-under-pressure-2536230.html"
+    },
+    {
+      "title": "Sài Gòn Giải Phóng: Hội thảo khoa học bảo vệ quần thể chim yến (2025)",
+      "url": "https://www.sggp.org.vn/hoi-thao-khoa-hoc-bao-ve-phat-trien-ben-vung-quan-the-chim-yen-post822273.html"
+    },
+    {
+      "title": "National Museum of Natural History, Paris: Black-nest Swiftlet in Vietnam",
+      "url": "https://sciencepress.mnhn.fr/en/periodiques/bulletin-du-museum-national-d-histoire-naturelle-4eme-serie-section-zoologie-biologie-et-ecologie-animales/18/1-2/decouverte-de-la-salangane-nid-noir-collocalia-maxima-hume-au-vietnam-et-observations-preliminaires-sur-sa-biologie"
+    },
+    {
+      "title": "Nhân Dân: Chuyện về mùa chim yến sinh sôi",
+      "url": "https://nhandan.vn/ocop/chuyen-ve-mua-chim-yen-sinh-soi-post660445.html"
+    },
+    {
+      "title": "Wikipedia: Edible-nest swiftlet",
+      "url": "https://en.wikipedia.org/wiki/Edible-nest_swiftlet"
+    },
+    {
+      "title": "Wikipedia: Edible bird's nest",
+      "url": "https://en.wikipedia.org/wiki/Edible_bird%27s_nest"
+    },
+    {
+      "title": "Wikipedia (Vietnamese): Yến sào",
+      "url": "https://vi.wikipedia.org/wiki/Y%E1%BA%BFn_s%C3%A0o"
+    }
+  ]
+}
