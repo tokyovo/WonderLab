@@ -1,15 +1,15 @@
 {
   "slug": "how-genes-mix",
   "category": "human_body",
-  "color": "sun",
+  "color": "ember",
   "icon": "🃏",
   "title": {
     "en": "How genes get mixed",
     "vi": "Gen được pha trộn thế nào?"
   },
   "hook": {
-    "en": "Making a new person is a bit like shuffling cards. No two hands are ever the same!",
-    "vi": "Tạo ra một con người mới hơi giống xào bài. Chẳng bao giờ có hai ván bài giống nhau!"
+    "en": "Making a new person is a bit like shuffling cards. Where do all the cards come from?",
+    "vi": "Tạo ra một con người mới hơi giống xào bài. Những lá bài ấy từ đâu ra?"
   },
   "search": {
     "en": [
@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "A child gets half of the genes of each of two people. Which half?",
-      "vi": "Một đứa trẻ nhận một nửa số gen của mỗi người trong hai người. Nửa nào?"
+      "en": "Your genes lie on 23 pairs of threads. To pass them on, one thread is picked from each pair. How many ways are there to pick?",
+      "vi": "Gen của bạn nằm trên 23 cặp sợi. Khi truyền gen, mỗi cặp được chọn một sợi. Có bao nhiêu cách chọn?"
     },
     "choices": [
       {
-        "en": "Always the same half",
-        "vi": "Lúc nào cũng cùng một nửa"
+        "en": "Exactly 46 ways",
+        "vi": "Đúng 46 cách"
       },
       {
-        "en": "A new mix every time",
-        "vi": "Mỗi lần một cách trộn mới"
+        "en": "More than 8 million ways",
+        "vi": "Hơn 8 triệu cách"
       },
       {
-        "en": "The half with the strongest genes",
-        "vi": "Nửa có những gen khỏe nhất"
+        "en": "Only around two thousand ways",
+        "vi": "Chỉ khoảng hai nghìn cách"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "The genes are shuffled again for every child. That is why brothers and sisters are not copies.",
-      "vi": "Với mỗi đứa trẻ, gen lại được xáo trộn. Vì thế anh chị em không phải là bản sao của nhau."
+      "en": "Each pair offers two choices, and every new pair doubles the number. After 23 pairs, you get 8,388,608 ways!",
+      "vi": "Mỗi cặp có hai lựa chọn, và cứ thêm một cặp thì số cách lại tăng gấp đôi. Sau 23 cặp, ta có 8.388.608 cách!"
     }
   },
   "body": {
@@ -76,7 +76,7 @@
     }
   },
   "didYouKnow": {
-    "en": "With 23 pairs of threads, there are more than 8 million ways to pick one from each pair. And that is before they swap pieces!",
+    "en": "With 23 pairs of threads, there are more than 8 million ways to pick one from each pair. And that does not even count the pieces they swap!",
     "vi": "Với 23 cặp sợi, có hơn 8 triệu cách chọn mỗi cặp một sợi. Đó là chưa kể chúng còn đổi đoạn cho nhau!"
   },
   "words": [
