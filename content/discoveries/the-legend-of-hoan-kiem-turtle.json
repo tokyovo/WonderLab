@@ -44,27 +44,27 @@
   },
   "guess": {
     "question": {
-      "en": "In several old books the king does not hand the sword over. What happens instead?",
-      "vi": "Trong nhiều sách cổ, vua không hề đưa trả gươm. Vậy chuyện gì xảy ra?"
+      "en": "How much did the last turtle of this lake weigh?",
+      "vi": "Con rùa cuối cùng của hồ này nặng bao nhiêu?"
     },
     "choices": [
       {
-        "en": "The turtle snatches it",
-        "vi": "Rùa ngậm mất thanh gươm"
+        "en": "About 170 kilograms",
+        "vi": "Khoảng 170 kilôgam"
       },
       {
-        "en": "The sword turns into a fish",
-        "vi": "Gươm hóa thành con cá"
+        "en": "About 15 kilograms",
+        "vi": "Khoảng 15 kilôgam"
       },
       {
-        "en": "The king sells the sword",
-        "vi": "Vua đem bán thanh gươm"
+        "en": "About 60 kilograms",
+        "vi": "Khoảng 60 kilôgam"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "The king pointed the sword at the turtle, and it took the blade in its mouth and dived.",
-      "vi": "Vua chỉ gươm về phía rùa, rùa ngậm lấy lưỡi gươm rồi lặn mất."
+      "en": "It was more than two meters long. Its preserved body is on display in a temple by the lake.",
+      "vi": "Nó dài hơn hai mét. Tiêu bản của nó được trưng bày trong đền Ngọc Sơn bên hồ."
     }
   },
   "body": {
@@ -139,8 +139,8 @@
       ],
       "correct": 2,
       "why": {
-        "en": "The last one weighed almost 170 kilograms.",
-        "vi": "Con cuối cùng nặng gần 170 kilôgam."
+        "en": "The last one died in 2016.",
+        "vi": "Con cuối cùng chết năm 2016."
       }
     },
     {
