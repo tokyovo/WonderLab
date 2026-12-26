@@ -101,7 +101,7 @@ export const theMoonKeepsOneFace = defineCoreTopic({
       kids: {
         title: "Vì sao ta luôn thấy một mặt của Mặt Trăng?",
         dek: "Cứ đi hết một vòng quanh Trái Đất, Mặt Trăng lại tự quay đúng một vòng.",
-        body: "Mặt Trăng có tự quay đấy, nhưng theo một nhịp rất đặc biệt. Nó tự quay một vòng lâu đúng bằng lúc nó đi một vòng quanh Trái Đất.\n\nHai nhịp khớp nhau nên một mặt của Mặt Trăng luôn hướng về chúng ta. Người ta gọi đó là khóa thủy triều. Mặt xa không tối mãi đâu. Ở đó cũng có nắng. Chỉ là từ Trái Đất ta không nhìn thấy.",
+        body: "Mặt Trăng có tự quay đấy, nhưng theo một nhịp rất đặc biệt. Nó tự quay một vòng lâu đúng bằng thời gian nó đi một vòng quanh Trái Đất.\n\nHai nhịp khớp nhau nên một mặt của Mặt Trăng luôn hướng về chúng ta. Người ta gọi đó là khóa thủy triều. Mặt xa không tối mãi đâu. Ở đó cũng có nắng. Chỉ là từ Trái Đất ta không nhìn thấy.",
         keyTakeaways: [
           "Mặt Trăng có tự quay.",
           "Một vòng tự quay lâu bằng một vòng đi quanh Trái Đất.",
@@ -116,7 +116,7 @@ export const theMoonKeepsOneFace = defineCoreTopic({
             "Mặt xa luôn nằm trong bóng tối",
           ],
           correctIndex: 1,
-          explanation: "Do khóa thủy triều, Mặt Trăng tự quay một vòng lâu đúng bằng khi đi một vòng quanh Trái Đất. Vì thế một mặt luôn hướng về ta.",
+          explanation: "Do khóa thủy triều, Mặt Trăng tự quay một vòng lâu đúng bằng thời gian đi một vòng quanh Trái Đất. Vì thế một mặt luôn hướng về ta.",
         },
       },
       explorer: {

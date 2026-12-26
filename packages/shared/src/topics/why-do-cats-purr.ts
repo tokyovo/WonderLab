@@ -243,14 +243,14 @@ export const whyDoCatsPurr = defineTopic({
       kids: {
         title: "Tại sao mèo gừ gừ?",
         dek: "Tiếng gừ gừ là tiếng rù rù khe khẽ trong cổ họng mèo, phát ra cả khi hít vào lẫn khi thở ra.",
-        body: "Ghé tai lại gần một chú mèo đang nằm thư thái, mình có thể nghe thấy tiếng rù rù đều đều. Đó là tiếng gừ gừ. Mèo nhà hay gừ gừ khi cuộn tròn trong lòng người, khi dùng chân đạp đạp lên chăn, hay khi được gãi nhẹ sau tai.\n\nTiếng gừ gừ bắt nguồn từ thanh quản, nằm sâu trong cổ họng mèo. Những cơ nhỏ ở đó co vào rồi thả ra thật nhanh, làm thanh quản rung khoảng 25 lần mỗi giây. Không khí đi qua chỗ rung ấy tạo thành tiếng rù rù. Mèo gừ gừ được cả lúc hít vào lẫn lúc thở ra, nên tiếng gừ gừ gần như không ngắt quãng. Các nhà khoa học vẫn đang tìm hiểu xem chỗ rung ấy hoạt động chính xác ra sao.\n\nMèo con mới vài ngày tuổi đã biết gừ gừ. Chúng gừ gừ khi bú sữa, và mèo mẹ cũng gừ gừ đáp lại. Nhưng mèo còn gừ gừ cả khi bị đau hay đang sợ. Vì vậy, mèo gừ gừ chưa chắc là mèo đang vui. Có khi mèo chỉ muốn nói: ở gần tớ nhé.",
+        body: "Ghé tai lại gần một chú mèo đang nằm thư thái, bạn có thể nghe thấy tiếng rù rù đều đều. Đó là tiếng gừ gừ. Mèo nhà hay gừ gừ khi cuộn tròn trong lòng người, khi dùng chân đạp đạp lên chăn, hay khi được gãi nhẹ sau tai.\n\nTiếng gừ gừ bắt nguồn từ thanh quản, nằm sâu trong cổ họng mèo. Những cơ nhỏ ở đó co vào rồi thả ra thật nhanh, làm thanh quản rung khoảng 25 lần mỗi giây. Không khí đi qua chỗ rung ấy tạo thành tiếng rù rù. Mèo gừ gừ được cả lúc hít vào lẫn lúc thở ra, nên tiếng gừ gừ gần như không ngắt quãng. Các nhà khoa học vẫn đang tìm hiểu xem chỗ rung ấy hoạt động chính xác ra sao.\n\nMèo con mới vài ngày tuổi đã biết gừ gừ. Chúng gừ gừ khi bú sữa, và mèo mẹ cũng gừ gừ đáp lại. Nhưng mèo còn gừ gừ cả khi bị đau hay đang sợ. Vì vậy, mèo gừ gừ chưa chắc là mèo đang vui. Có khi mèo chỉ muốn nói: ở gần tớ nhé.",
         keyTakeaways: [
           "Tiếng gừ gừ là tiếng rù rù phát ra từ thanh quản của mèo.",
           "Mèo gừ gừ được cả khi hít vào lẫn khi thở ra.",
           "Mèo gừ gừ khi thư thái, và đôi khi cả lúc đau hay sợ.",
         ],
         didYouKnow:
-          "Mèo con mới sinh chưa nhìn thấy và chưa nghe được, nhưng tiếng gừ gừ làm người mèo mẹ rung nhẹ, có thể giúp đàn con tìm đến mẹ.",
+          "Mèo con mới sinh chưa nhìn thấy và chưa nghe được, nhưng tiếng gừ gừ làm thân mình mèo mẹ rung nhẹ, có thể giúp đàn con tìm đến mẹ.",
         quiz: {
           question: "Tiếng gừ gừ của mèo phát ra từ đâu?",
           choices: [

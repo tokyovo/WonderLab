@@ -26,7 +26,7 @@ export const howFishSauceIsMade = defineTopic({
   relatedSlugs: ["why-bread-rises", "pho-broth-chemistry", "how-you-taste-food"],
   vocabulary: [
     { id: "fermentation", term: { en: "fermentation", vi: "lên men" }, explanation: { en: "A slow change in food made by microbes and enzymes.", vi: "Sự biến đổi chậm của thức ăn nhờ vi sinh vật và enzyme." } },
-    { id: "enzyme", term: { en: "enzyme", vi: "enzim" }, explanation: { en: "A helper made by living things that speeds up one kind of chemical change.", vi: "Chất do cơ thể sống tạo ra, giúp một phản ứng hóa học diễn ra nhanh hơn." } },
+    { id: "enzyme", term: { en: "enzyme", vi: "enzyme" }, explanation: { en: "A helper made by living things that speeds up one kind of chemical change.", vi: "Chất do cơ thể sống tạo ra, giúp một phản ứng hóa học diễn ra nhanh hơn." } },
     { id: "amino-acid", term: { en: "amino acid", vi: "amino acid" }, explanation: { en: "One of the small parts that proteins are built from.", vi: "Mảnh nhỏ ghép lại thành chất đạm (protein)." } },
     { id: "halophile", term: { en: "halophile", vi: "sinh vật ưa mặn" }, explanation: { en: "A living thing that grows best where it is very salty.", vi: "Sinh vật sống tốt nhất ở nơi rất mặn." } },
     { id: "umami", term: { en: "umami", vi: "vị umami (vị ngọt thịt)" }, explanation: { en: "The savory taste of broth, mushrooms and fish sauce.", vi: "Vị đậm đà của nước dùng, nấm và nước mắm." } },
@@ -89,12 +89,12 @@ export const howFishSauceIsMade = defineTopic({
       kids: {
         title: "Cá biến thành nước mắm như thế nào?",
         dek: "Cá nhỏ, thật nhiều muối và chờ thật lâu.",
-        body: "Chấm, chấm! Có nước mắm, nem rán ngon hẳn lên. Nhưng con cá biến thành nước mắm bằng cách nào nhỉ?\n\nCác chú ngư dân bắt được những con cá cơm bé xíu. Họ trộn cá với muối ngay trên tàu. Phải thật nhiều muối: cứ ba rổ cá thì khoảng một rổ muối.\n\nRồi cá được cho vào chiếc thùng gỗ khổng lồ. Cá nằm trong đó khoảng một năm. Những người giúp việc tí hon tên là enzyme cắt cá thành các mẩu nhỏ đến mức mắt không nhìn thấy. Cuối cùng, dòng nước mắm màu nâu trong veo chảy ra từ đáy thùng.",
+        body: "Chấm, chấm! Có nước mắm, nem rán (chả giò) ngon hẳn lên. Nhưng con cá biến thành nước mắm bằng cách nào nhỉ?\n\nCác chú ngư dân bắt được những con cá cơm bé xíu. Họ trộn cá với muối ngay trên tàu. Phải thật nhiều muối: cứ ba rổ cá thì khoảng một rổ muối.\n\nRồi cá được cho vào chiếc thùng gỗ khổng lồ. Cá nằm trong đó khoảng một năm. Những trợ thủ tí hon tên là enzyme cắt cá thành các mẩu nhỏ đến mức mắt không nhìn thấy. Cuối cùng, dòng nước mắm màu nâu trong veo chảy ra từ đáy thùng.",
         keyTakeaways: ["Nước mắm làm từ cá nhỏ và muối.", "Thật nhiều muối thì cá không bị thối.", "Phải chờ khoảng một năm."],
         didYouKnow: "Có những thùng ủ nước mắm cao gần 3 mét, cao hơn cả trần nhà của nhiều gia đình!",
         quiz: { question: "Vì sao người ta cho nhiều muối đến thế?", choices: ["Để cá không bị thối", "Để cá bơi được", "Để thùng có màu trắng"], correctIndex: 0, explanation: "Mặn như thế thì vi khuẩn gây thối không lớn lên được." },
         previewQuestion: "Trong thùng, cái gì làm con cá tan dần ra?",
-        tryAtHome: { title: "Muối hút nước", materials: ["Dưa chuột thái lát", "Muối", "Hai cái đĩa"], steps: ["Xếp một nửa số dưa vào mỗi đĩa.", "Chỉ rắc muối lên một đĩa.", "Chờ 20 phút. Đĩa nào ướt hơn?"] },
+        tryAtHome: { title: "Muối hút nước", materials: ["Dưa chuột (dưa leo) thái lát", "Muối", "Hai cái đĩa"], steps: ["Xếp một nửa số dưa vào mỗi đĩa.", "Chỉ rắc muối lên một đĩa.", "Chờ 20 phút. Đĩa nào ướt hơn?"] },
       },
       explorer: {
         title: "Bên trong chiếc thùng khổng lồ",
