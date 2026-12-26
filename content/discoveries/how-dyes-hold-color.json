@@ -120,27 +120,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What was William Perkin trying to make when he found purple?",
-        "vi": "William Perkin đang định làm gì khi tìm ra màu tím?"
+        "en": "For a very long time, where did the blue for cloth like jeans come from?",
+        "vi": "Suốt một thời gian rất dài, màu xanh chàm được lấy từ đâu?"
       },
       "choices": [
         {
-          "en": "Paint for ships",
-          "vi": "Sơn cho tàu thủy"
+          "en": "From blue stones in rivers",
+          "vi": "Từ những viên đá xanh dưới sông"
         },
         {
-          "en": "Ink for schools",
-          "vi": "Mực cho học trò"
+          "en": "From the feathers of birds",
+          "vi": "Từ lông của các loài chim"
         },
         {
-          "en": "Malaria medicine",
-          "vi": "Thuốc trị sốt rét"
+          "en": "From the leaves of a plant",
+          "vi": "Từ lá của một loài cây"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "He wanted to make quinine from coal tar. That failed, but the purple stayed on silk.",
-        "vi": "Ông muốn làm quinin từ nhựa than đá. Việc đó thất bại, nhưng màu tím lại bám chắc trên lụa."
+        "en": "The color is called indigo. Today it is mostly made in factories.",
+        "vi": "Màu ấy gọi là màu chàm. Ngày nay nó chủ yếu được làm trong nhà máy."
       }
     },
     {
@@ -202,6 +202,10 @@
     {
       "title": "William Henry Perkin (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+    },
+    {
+      "title": "Reactive dye (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Reactive_dye"
     }
   ]
 }
