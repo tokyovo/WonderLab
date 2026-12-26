@@ -28,11 +28,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A golden and white pet hamster stands in a corner and looks at the camera.",
+      "vi": "Một chú hamster cưng màu vàng và trắng đứng ở góc hộp, nhìn vào máy ảnh."
+    },
+    "credit": "Marcin Chady",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syrian_hamster_named_Toffee.jpg"
   },
   "guess": {
     "question": {
