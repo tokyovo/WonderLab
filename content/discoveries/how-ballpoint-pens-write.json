@@ -119,52 +119,52 @@
   "quiz": [
     {
       "question": {
-        "en": "What does the ball do besides carrying ink to the paper?",
-        "vi": "Ngoài việc đưa mực ra giấy, viên bi còn làm gì?"
+        "en": "How does the thick ink get from the pen onto the paper?",
+        "vi": "Làm sao mực đặc trong bút ra được đến giấy?"
       },
       "choices": [
         {
-          "en": "It warms the ink up",
-          "vi": "Làm mực ấm lên"
+          "en": "Air blows it out of the pen",
+          "vi": "Không khí thổi nó ra ngoài"
         },
         {
-          "en": "It keeps the ink from drying",
-          "vi": "Giữ cho mực khỏi khô"
+          "en": "The ball turns and carries it",
+          "vi": "Viên bi xoay và mang nó ra"
         },
         {
-          "en": "It mixes different colors",
-          "vi": "Trộn các màu với nhau"
+          "en": "The paper pulls it like a magnet",
+          "vi": "Giấy hút nó như nam châm"
         }
       ],
       "correct": 1,
       "why": {
-        "en": "The ball closes the pen like a cork. Air hardly reaches the ink inside.",
-        "vi": "Viên bi đậy bút lại như cái nút chai. Không khí gần như không tới được mực bên trong."
+        "en": "The ball gets wet inside. When it rolls over the paper, the wet side comes down and leaves a line.",
+        "vi": "Ở bên trong, viên bi bị ướt. Khi nó lăn trên giấy, mặt ướt quay xuống và để lại một nét."
       }
     },
     {
       "question": {
-        "en": "Why does a normal pen soon stop when you write on a ceiling?",
-        "vi": "Vì sao bút bi thường mau hết ra mực khi bạn viết lên trần nhà?"
+        "en": "What is said to have given Bíró the idea for his pen?",
+        "vi": "Người ta kể rằng điều gì đã cho Bíró ý tưởng về cây bút?"
       },
       "choices": [
         {
-          "en": "The ball falls out of its holder",
-          "vi": "Viên bi rơi ra khỏi ổ"
+          "en": "A snail on a garden wall",
+          "vi": "Con ốc sên trên tường vườn"
         },
         {
-          "en": "The paint on the ceiling eats it",
-          "vi": "Sơn trần nhà ăn mòn bút"
+          "en": "Rain on his window pane",
+          "vi": "Mưa trên ô cửa kính nhà ông"
         },
         {
-          "en": "The ink sinks away from the ball",
-          "vi": "Mực tụt xuống, xa viên bi"
+          "en": "Marbles in a puddle",
+          "vi": "Những viên bi lăn qua vũng nước"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "Gravity pulls the ink to the lower end of the tube. Then the ball turns without getting wet.",
-        "vi": "Trọng lực kéo mực về đầu dưới của ruột bút. Khi đó viên bi xoay mà không thấm mực."
+        "en": "Children were playing with marbles. After rolling through the puddle, each one left a wet line behind.",
+        "vi": "Lũ trẻ đang chơi bi. Lăn qua vũng nước xong, viên nào cũng để lại một vệt ướt."
       }
     }
   ],
