@@ -1,0 +1,187 @@
+{
+  "slug": "how-parrots-talk",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🦜",
+  "title": {
+    "en": "How Do Parrots Talk?",
+    "vi": "Vẹt nói bằng cách nào?"
+  },
+  "hook": {
+    "en": "No lips, no vocal cords, but it says \"Hello!\" Where does the voice come from?",
+    "vi": "Không có môi, không có dây thanh, vậy mà vẹt nói \"Xin chào!\" Tiếng ấy từ đâu ra?"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "PICTURE",
+      "vi": "PICTURE"
+    },
+    "credit": "PICTURE",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://example.org/"
+  },
+  "guess": {
+    "question": {
+      "en": "Where is a parrot's voice made?",
+      "vi": "Giọng của vẹt được tạo ra ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "At the tip of its beak",
+        "vi": "Ở đầu mỏ"
+      },
+      {
+        "en": "In its bright tail feathers",
+        "vi": "Ở lông đuôi sặc sỡ"
+      },
+      {
+        "en": "Deep down in its chest",
+        "vi": "Sâu trong lồng ngực"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Birds have a voice organ called the syrinx. It sits deep in the chest, where the windpipe splits in two.",
+      "vi": "Chim có một cơ quan phát âm gọi là minh quản. Nó nằm sâu trong ngực, nơi khí quản chia đôi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "\"Hello!\" says the parrot. But it has no lips like you. How does it do that?\n\nYou make your voice in your throat. A parrot makes its voice deep in its chest. Air rushes through a small organ there, and thin skins start to shake. That makes the sound.\n\nBut why does it use our words? Parrots love to be part of a group. In the wild, they copy the calls of other parrots. A pet parrot lives with people. So the people are its flock, and it copies them!",
+      "explorer": "Put a hand on your throat and hum. You can feel your voice there. Birds do it differently. Their voice organ is called the syrinx. It lies deep in the chest, at the place where the windpipe splits into two tubes. When air flows through, thin walls begin to shake. Small muscles pull them tighter or looser, and the sound changes.\n\nMany birds are born knowing their calls. Parrots have to learn theirs. They listen, try and practice. That is why they can learn new sounds.\n\nIn nature this helps them belong. A flock shares its own calls, a bit like people who share an accent. When a parrot lives with a family, it tries to fit in there as well. It picks up \"Good morning,\" or even the sound of the doorbell.\n\nDoes it know what it is saying? Often it only knows when people use a word. But some parrots have learned much more than that.",
+      "adult": "Most animals cannot learn new sounds. Among birds, only parrots, songbirds and hummingbirds are known to do it well. Their brains have special areas for learning sounds, called the song system. In parrots, this system has a second layer around the first. In 2015, a team described this shell in nine parrot species. It has not been found in other birds, and it may be the reason why parrots are such good mimics. How it works is not yet known.\n\nFor wild parrots, copying is a social skill. Yellow-naped amazons in Costa Rica have local dialects, and birds that move to another area often take on the calls used there. A pet parrot has no other parrots to listen to. So, as the researcher Irene Pepperberg puts it, it treats the people around it as its flock.\n\nPepperberg worked for 30 years with a gray parrot named Alex. He learned about a hundred words, which is not unusual. What was unusual is how he used them. He could name objects, colors and shapes, count small numbers and say whether two things were the same or different.\n\nSome scientists were not convinced. They thought that Alex had learned to give the right answer to a signal, without using language. Pepperberg herself did not call it language either. She spoke of a code that worked in both directions.",
+      "deep_dive": "What does a parrot mean when it says, \"How are you?\" Tim Wright, who studies parrot voices, suspects that it means something like, \"Oh look, someone has come into the room.\" Parrots notice very well in which situation people say something. They are also drawn to words that come with excitement, which may be why some of them learn to swear so quickly. This is a real link between sound and situation, but it is not the same as understanding a sentence.\n\nAlex shows how far training can go. Pepperberg used two people. One asked for an object, the other named it and received it, and the parrot watched. Sometimes the helper made a mistake on purpose and got nothing. In this way Alex could see that a certain sound leads to a certain thing. When he was asked what was different about two objects that were the same, he answered \"none.\" Pepperberg saw in this a first idea of zero. Critics such as Herbert Terrace replied that something outside always guided his answers. With a single, highly trained bird, such a dispute is hard to settle.\n\nWhy did learned voices appear in evolution at all? One idea is that a call works best when the listener already knows it. In playback tests, wild parrots reacted more strongly to their own dialect. In a group of captive budgerigars, the contact calls grew more and more alike, almost like a club badge. Learning also shows off good hearing, memory and muscle control, and that might impress a partner.\n\nNot every parrot is a mimic of other species. The biologist Michael Schindlinger listened to amazon parrots from Mexico to Peru and heard them copy only their own kind, while wild gray parrots do copy other birds.\n\nTheir talent has a dark side. Because people love talking birds, many parrots were taken from the wild, and some species became rare. The voices of a wild flock, with its own dialect, cannot be replaced by birds in cages."
+    },
+    "vi": {
+      "kids": "\"Xin chào!\", con vẹt nói. Nhưng nó đâu có môi như em. Vậy nó nói bằng cách nào?\n\nGiọng của em phát ra từ cổ họng. Giọng của vẹt phát ra từ sâu trong lồng ngực. Ở đó có một bộ phận nhỏ. Khi không khí thổi qua, những màng mỏng rung lên và tạo thành tiếng.\n\nNhưng sao nó lại nói tiếng người? Vẹt rất thích sống có bầy. Trong rừng, nó bắt chước tiếng kêu của những con vẹt khác. Vẹt nuôi thì sống với người. Thế là nó coi người như bầy của mình và bắt chước theo!",
+      "explorer": "Em hãy đặt tay lên cổ rồi ngân nga một tiếng. Em sẽ thấy giọng mình rung ở đó. Chim thì khác. Cơ quan phát âm của chim gọi là minh quản. Nó nằm sâu trong ngực, ở chỗ khí quản chia thành hai ống. Khi không khí thổi qua, những thành mỏng ở đó rung lên. Các cơ nhỏ kéo chúng căng ra hay chùng lại, và âm thanh thay đổi theo.\n\nNhiều loài chim sinh ra đã biết kêu tiếng của loài mình. Vẹt thì phải học. Nó nghe, thử rồi tập đi tập lại. Vì thế nó học được cả những âm thanh mới.\n\nTrong thiên nhiên, điều này giúp nó hòa vào bầy. Mỗi bầy có tiếng kêu chung, hơi giống như người cùng quê có chung giọng nói. Khi sống với một gia đình, vẹt cũng cố hòa nhập như vậy. Nó học theo câu \"Chào buổi sáng\", hay cả tiếng chuông cửa.\n\nNó có hiểu mình nói gì không? Nhiều khi nó chỉ biết người ta dùng từ đó vào lúc nào. Nhưng cũng có những con vẹt học được nhiều hơn thế.",
+      "adult": "Phần lớn các loài vật không học được âm thanh mới. Trong các loài chim, chỉ có vẹt, chim biết hót và chim ruồi được biết là học giỏi. Não chúng có những vùng riêng để học âm thanh, gọi là hệ thống hót. Ở vẹt, hệ thống này có thêm một lớp thứ hai bao quanh lớp thứ nhất. Năm 2015, một nhóm nghiên cứu mô tả lớp vỏ ấy ở chín loài vẹt. Người ta chưa thấy nó ở các loài chim khác, và có thể nhờ nó mà vẹt bắt chước giỏi đến vậy. Nó hoạt động thế nào thì chưa ai rõ.\n\nVới vẹt hoang dã, bắt chước là một kỹ năng sống chung. Loài vẹt Amazon gáy vàng ở Costa Rica có \"giọng địa phương\", và những con chuyển đến vùng khác thường học theo tiếng kêu ở nơi mới. Vẹt nuôi thì không có con vẹt nào khác để nghe. Vì thế, theo nhà nghiên cứu Irene Pepperberg, nó coi những người xung quanh như bầy của mình.\n\nPepperberg đã làm việc suốt 30 năm với một con vẹt xám tên là Alex. Nó học được khoảng một trăm từ, con số ấy không có gì lạ. Điều lạ là cách nó dùng từ. Nó gọi được tên đồ vật, màu sắc, hình dạng, đếm được những số nhỏ và nói được hai vật giống hay khác nhau.\n\nMột số nhà khoa học không tin hẳn. Họ cho rằng Alex chỉ học cách đưa ra câu trả lời đúng khi có tín hiệu, chứ không phải dùng ngôn ngữ. Chính Pepperberg cũng không gọi đó là ngôn ngữ. Bà nói đến một thứ mật mã dùng được theo cả hai chiều.",
+      "deep_dive": "Khi vẹt nói \"Bạn khỏe không?\", nó muốn nói gì? Tim Wright, người nghiên cứu giọng của vẹt, đoán rằng câu ấy có nghĩa đại loại như: \"Ồ, có ai vừa vào phòng kìa.\" Vẹt để ý rất giỏi xem người ta nói điều gì trong hoàn cảnh nào. Chúng cũng bị thu hút bởi những từ được nói ra lúc sôi nổi, có lẽ vì vậy mà một số con học chửi bậy rất nhanh. Đây là mối liên hệ có thật giữa âm thanh và tình huống, nhưng không giống với việc hiểu cả một câu.\n\nAlex cho thấy việc huấn luyện có thể đi xa đến đâu. Pepperberg dùng hai người. Một người hỏi về món đồ, người kia gọi đúng tên và được nhận món đồ ấy, còn con vẹt thì quan sát. Thỉnh thoảng người giúp việc cố ý nói sai và không nhận được gì. Nhờ thế Alex thấy được rằng một âm nhất định sẽ mang lại một vật nhất định. Khi được hỏi hai vật giống hệt nhau thì khác nhau ở điểm nào, nó đáp \"không có\". Pepperberg xem đó là khái niệm sơ khai về số không. Những người phản biện như Herbert Terrace thì cho rằng luôn có một tác động bên ngoài dẫn dắt câu trả lời. Khi chỉ có một con chim được huấn luyện rất kỹ, cuộc tranh cãi như vậy khó ngã ngũ.\n\nVì sao khả năng học tiếng lại xuất hiện trong quá trình tiến hóa? Một giả thuyết cho rằng tiếng kêu có hiệu quả nhất khi người nghe đã quen với nó. Khi các nhà nghiên cứu phát lại tiếng ghi âm, vẹt hoang dã phản ứng mạnh hơn với \"giọng\" của vùng mình. Trong một nhóm vẹt yến phụng nuôi chung, tiếng gọi nhau ngày càng giống nhau, gần như tấm phù hiệu của một câu lạc bộ. Học giỏi còn cho thấy tai thính, trí nhớ tốt và cơ khéo léo, điều có thể gây ấn tượng với bạn tình.\n\nKhông phải loài vẹt nào cũng bắt chước loài khác. Nhà sinh học Michael Schindlinger đã nghe vẹt Amazon từ Mexico đến Peru và chỉ thấy chúng bắt chước đồng loại, trong khi vẹt xám hoang dã thì có bắt chước các loài chim khác.\n\nTài năng này cũng có mặt trái. Vì con người thích chim biết nói, rất nhiều vẹt đã bị bắt khỏi rừng, và một số loài trở nên hiếm. Tiếng nói của một bầy vẹt hoang dã, với giọng riêng của nó, không thể thay bằng những con chim trong lồng."
+    }
+  },
+  "didYouKnow": {
+    "en": "A small parakeet named Puck knew 1,728 words. In 1995 he was named the bird with the most words in the world.",
+    "vi": "Một chú vẹt yến phụng nhỏ tên là Puck biết tới 1.728 từ. Năm 1995, Puck được ghi nhận là con chim biết nhiều từ nhất thế giới."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "syrinx",
+        "vi": "minh quản"
+      },
+      "meaning": {
+        "en": "The voice organ of birds, deep in the chest.",
+        "vi": "Cơ quan phát âm của chim, nằm sâu trong ngực."
+      }
+    },
+    {
+      "term": {
+        "en": "mimic",
+        "vi": "bắt chước"
+      },
+      "meaning": {
+        "en": "To copy a sound or an action.",
+        "vi": "Làm theo một âm thanh hay hành động."
+      }
+    },
+    {
+      "term": {
+        "en": "dialect",
+        "vi": "giọng địa phương"
+      },
+      "meaning": {
+        "en": "A way of speaking or calling that belongs to one area.",
+        "vi": "Cách nói hay cách kêu riêng của một vùng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does a pet parrot copy people?",
+        "vi": "Vì sao vẹt nuôi bắt chước người?"
+      },
+      "choices": [
+        {
+          "en": "It wants to scare them",
+          "vi": "Nó muốn dọa họ"
+        },
+        {
+          "en": "They are like its flock",
+          "vi": "Nó coi họ như bầy của mình"
+        },
+        {
+          "en": "It is always very hungry",
+          "vi": "Lúc nào nó cũng đói bụng lắm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Parrots like to fit in with a group. For a pet, that group is people.",
+        "vi": "Vẹt thích hòa vào bầy. Với vẹt nuôi, bầy ấy chính là con người."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Puck the parakeet know?",
+        "vi": "Chú vẹt Puck biết những gì?"
+      },
+      "choices": [
+        {
+          "en": "The way to the moon",
+          "vi": "Đường lên mặt trăng"
+        },
+        {
+          "en": "All the songs in the world",
+          "vi": "Mọi bài hát trên đời"
+        },
+        {
+          "en": "More than a thousand words",
+          "vi": "Hơn một nghìn từ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Puck knew 1,728 words, a world record.",
+        "vi": "Puck biết 1.728 từ, một kỷ lục thế giới."
+      }
+    }
+  ],
+  "related": [
+    "how-whales-talk",
+    "how-crows-solve-puzzles",
+    "how-gibbons-sing",
+    "how-music-makes-sound"
+  ],
+  "sources": [
+    {
+      "title": "Audubon: Why do parrots talk?",
+      "url": "https://www.audubon.org/news/why-do-parrots-talk"
+    },
+    {
+      "title": "Scientific American: Why do parrots have the ability to mimic?",
+      "url": "https://www.scientificamerican.com/article/experts-parrots-mimic/"
+    },
+    {
+      "title": "PLOS ONE: Core and shell song systems unique to the parrot brain",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118496"
+    },
+    {
+      "title": "Popular Science: Why some birds talk like people",
+      "url": "https://www.popsci.com/environment/why-birds-talk/"
+    },
+    {
+      "title": "Wikipedia: Alex (parrot)",
+      "url": "https://en.wikipedia.org/wiki/Alex_(parrot)"
+    },
+    {
+      "title": "Wikipedia: Syrinx (bird anatomy)",
+      "url": "https://en.wikipedia.org/wiki/Syrinx_(bird_anatomy)"
+    },
+    {
+      "title": "Wikipedia: Parrot",
+      "url": "https://en.wikipedia.org/wiki/Parrot"
+    }
+  ]
+}
