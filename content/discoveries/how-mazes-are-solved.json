@@ -116,52 +116,52 @@
   "quiz": [
     {
       "question": {
-        "en": "When can the hand rule fail?",
-        "vi": "Khi nào quy tắc bàn tay có thể thất bại?"
+        "en": "What is a dead end in a maze?",
+        "vi": "Ngõ cụt trong mê cung là gì?"
       },
       "choices": [
         {
-          "en": "When some walls stand alone",
-          "vi": "Khi có tường đứng riêng lẻ"
+          "en": "A path that just stops",
+          "vi": "Lối đi tự nhiên bị chặn"
         },
         {
-          "en": "When there are many dead ends",
-          "vi": "Khi có quá nhiều ngõ cụt"
+          "en": "A hedge without leaves",
+          "vi": "Hàng rào không có lá"
         },
         {
-          "en": "When you use your left hand",
-          "vi": "Khi bạn dùng tay trái"
+          "en": "The door to the garden",
+          "vi": "Cánh cửa dẫn ra vườn"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "A wall that is not joined to the others is like an island. Your hand can lead you around it again and again.",
-        "vi": "Bức tường không nối với những bức khác giống như hòn đảo. Bàn tay có thể dẫn bạn đi quanh nó hết lần này đến lần khác."
+        "en": "There you have to turn around. With one hand on the wall, you find your way back out of it.",
+        "vi": "Tới đó bạn phải quay lại. Nếu luôn chạm một tay vào tường, bạn sẽ được dẫn trở ra."
       }
     },
     {
       "question": {
-        "en": "You have a map of a maze and a pencil. What quickly shows you the way?",
-        "vi": "Bạn có bản đồ mê cung và một cây bút chì. Cách nào nhanh chóng cho thấy đường đi?"
+        "en": "The first maze for laboratory rats was a copy. What was it copied from?",
+        "vi": "Mê cung đầu tiên cho chuột thí nghiệm là bản chép lại. Nó được chép từ đâu?"
       },
       "choices": [
         {
-          "en": "Measuring all the walls",
-          "vi": "Đo tất cả các bức tường"
+          "en": "The burrow of a wild rabbit",
+          "vi": "Từ hang của một con thỏ rừng"
         },
         {
-          "en": "Counting all the corners",
-          "vi": "Đếm tất cả các góc"
+          "en": "The streets of Old London",
+          "vi": "Từ đường phố London xưa"
         },
         {
-          "en": "Shading all the dead ends",
-          "vi": "Tô kín mọi ngõ cụt"
+          "en": "A hedge maze in a garden",
+          "vi": "Từ mê cung hàng rào trong vườn"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "Shade each dead end back to the last fork, again and again. The path that stays white leads through.",
-        "vi": "Tô từng ngõ cụt lùi về ngã rẽ gần nhất, cứ thế lặp lại. Lối đi còn trắng chính là đường xuyên qua mê cung."
+        "en": "It was the hedge maze at Hampton Court Palace near London.",
+        "vi": "Đó là mê cung hàng rào ở cung điện Hampton Court gần London."
       }
     }
   ],
