@@ -119,52 +119,52 @@
   "quiz": [
     {
       "question": {
-        "en": "How do you make a gecko pad let go?",
-        "vi": "Làm sao để miếng bám kiểu tắc kè buông ra?"
+        "en": "What helps a gecko hold on to smooth glass?",
+        "vi": "Điều gì giúp tắc kè bám được vào kính trơn?"
       },
       "choices": [
         {
-          "en": "Stop pulling it sideways",
-          "vi": "Thôi kéo ngang"
+          "en": "Very fine hairs under its toes",
+          "vi": "Những sợi lông rất mảnh dưới ngón chân"
         },
         {
-          "en": "Pour warm water over it",
-          "vi": "Đổ nước ấm vào"
+          "en": "Sharp claws that scratch the glass",
+          "vi": "Móng vuốt nhọn cào được vào mặt kính"
         },
         {
-          "en": "Scrape it off with a knife",
-          "vi": "Lấy dao cạo nó ra"
+          "en": "A sticky juice from its long tail",
+          "vi": "Chất nhờn dính tiết ra từ cái đuôi dài"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "The tiny hairs only grip while they are bent by a pull. Without the pull they stand up again and let go.",
-        "vi": "Các sợi lông tí hon chỉ bám khi bị kéo cong xuống. Không kéo nữa, chúng dựng lên lại và buông ra."
+        "en": "There are so many hairs that their tiny pulls add up to a strong hold.",
+        "vi": "Lông nhiều đến mức những lực hút tí xíu cộng lại thành sức bám mạnh."
       }
     },
     {
       "question": {
-        "en": "What can a real gecko do that artificial pads still can't do well?",
-        "vi": "Tắc kè thật làm được gì mà miếng bám nhân tạo vẫn chưa làm tốt?"
+        "en": "Why are suction cups useless in empty space?",
+        "vi": "Vì sao giác hút vô dụng ngoài không gian?"
       },
       "choices": [
         {
-          "en": "Hold on to clean glass",
-          "vi": "Bám vào kính sạch"
+          "en": "They get much too heavy there",
+          "vi": "Ở đó chúng trở nên quá nặng"
         },
         {
-          "en": "Carry its own weight",
-          "vi": "Mang sức nặng của mình"
+          "en": "The robots don't like them",
+          "vi": "Các robot không thích chúng"
         },
         {
-          "en": "Keep its feet clean",
-          "vi": "Tự giữ chân sạch"
+          "en": "There is no air to press on them",
+          "vi": "Không có không khí ép chúng vào"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "A gecko's toes clean themselves as it walks. Artificial pads collect dust and must be cleaned.",
-        "vi": "Ngón chân tắc kè tự sạch trong lúc đi. Miếng bám nhân tạo thì bám bụi và phải được làm sạch."
+        "en": "On Earth the air presses a suction cup against the wall. Gecko pads don't need any air.",
+        "vi": "Trên Trái Đất, không khí ép giác hút vào tường. Miếng bám kiểu tắc kè thì không cần không khí."
       }
     }
   ],
