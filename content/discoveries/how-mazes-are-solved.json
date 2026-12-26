@@ -1,0 +1,195 @@
+{
+  "slug": "how-mazes-are-solved",
+  "category": "science",
+  "color": "forest",
+  "icon": "🌀",
+  "title": {
+    "en": "How to Get Out of a Maze",
+    "vi": "Làm sao thoát khỏi mê cung?"
+  },
+  "hook": {
+    "en": "Lost between tall green hedges? Mathematicians know a way out.",
+    "vi": "Lạc giữa những hàng rào cây cao vút? Các nhà toán học biết lối ra."
+  },
+  "search": {
+    "en": [
+      "labyrinth",
+      "puzzle",
+      "dead end",
+      "hedge",
+      "Minotaur",
+      "robot mouse",
+      "lost"
+    ],
+    "vi": [
+      "mê lộ",
+      "câu đố",
+      "ngõ cụt",
+      "hàng rào cây",
+      "lạc đường",
+      "chuột robot",
+      "tìm đường"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a green hedge maze seen from above, with a red dot at the entrance and a small yellow flag at the exit",
+      "vi": "Hình vẽ một mê cung hàng rào xanh nhìn từ trên xuống, có chấm đỏ ở lối vào và lá cờ nhỏ màu vàng ở lối ra"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You stand at the entrance of a hedge maze without a map. Which trick helps in many mazes?",
+      "vi": "Bạn đứng ở lối vào một mê cung hàng rào mà không có bản đồ. Mẹo nào giúp được trong nhiều mê cung?"
+    },
+    "choices": [
+      {
+        "en": "Always walk toward the sun",
+        "vi": "Luôn đi về phía mặt trời"
+      },
+      {
+        "en": "Keep one hand on the wall",
+        "vi": "Luôn chạm một tay vào tường"
+      },
+      {
+        "en": "Turn left, then right, in turns",
+        "vi": "Lần lượt rẽ trái rồi rẽ phải"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "If all the walls hang together, your hand leads you along them until you reach the exit. You never walk in circles.",
+      "vi": "Nếu mọi bức tường đều nối liền nhau, bàn tay sẽ dẫn bạn men theo chúng tới lối ra. Bạn không bao giờ đi vòng quanh mãi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A maze has many paths. Some lead on, and some just stop. That is called a dead end. How do you find the way out?\n\nTry this trick. Put one hand on the wall. Now walk, and never let go! When you come to a dead end, your hand leads you around and back again.\n\nIt may take a long time. But in many mazes you will get out for sure!\n\nYou can try it in our picture. Your finger is the walker. Start at the red dot. Can you reach the flag?",
+      "explorer": "The easiest trick for a maze is the hand rule. Touch the wall with one hand and keep it there all the way. Imagine that the walls were one long rope. By following the rope, you must come to its end, and that is the exit.\n\nTry it with a finger in our picture. With the right hand you need 169 steps from square to square, with the left 167. The shortest way takes only 85. So the trick is safe, but it isn't fast.\n\nIt has a weak point, too. If some walls stand alone like an island, your hand may lead you around that island forever.\n\nA piece of chalk helps then. Mark every path you take. Never use a path a third time, and turn back when you meet your own marks. This plan comes from a Frenchman named Trémaux. It works in every maze with clear paths, even if it is huge.",
+      "adult": "Anyone who walks into a maze without a plan is likely to pass the same corner several times. Choosing at random works in the end, but takes very long.\n\nThe best-known plan is the hand rule: keep one hand on the wall and never let go. If all walls are connected to the outer edge, you are certain to come out. If the maze has separate blocks of wall, and you start or want to finish somewhere inside, the rule can lead you around in circles.\n\nA safer plan was invented by the Frenchman Charles Pierre Trémaux. You mark each path as you enter and leave it. New paths come first, a path with two marks is closed for good. In the worst case you walk through every passage twice, once in each direction. But you always find the exit, and the paths with a single mark then show the way back.\n\nWith a map it is easier still. Shade every dead end back to the last fork. Then shade the new dead ends that this creates. What remains white is the way through.\n\nMazes have also served science. In 1900 the psychologist Willard Small built one for rats at Clark University in the United States. He copied the plan of the hedge maze at Hampton Court near London, which was planted in the 1690s. He watched how the animals learned the way, and rats in mazes became a classic tool of psychology.",
+      "deep_dive": "For mathematicians, hedges and walls do not matter. They draw a dot for each fork and each dead end, and a line for each path between them. A maze without loops then looks like a tree with branches. There is exactly one way from any dot to any other, and the hand rule simply walks around the whole tree. As soon as there are loops, you need some kind of memory, such as chalk marks.\n\nFinding a way is one question. Finding the shortest is another. In 1959 the American Edward F. Moore described a neat method. From the entrance you note all squares that can be reached in one step, then all in two steps, then three, and so on. The numbers spread like water flooding the paths. When the flood touches the exit, its number is the length of the shortest way. The German computer pioneer Konrad Zuse had already had the idea in 1945, but his work was not published until 1972. Related methods find routes in maps and games today.\n\nRobots compete in this, too. In the Micromouse contest, first held in 1979, a small robot must find its way alone to the middle of a maze with 16 by 16 squares. It first explores and draws its own map. Then it races along the best route it has found. The fastest have done so in under four seconds. Some carry a fan that sucks them to the floor, so that they don't skid in the bends.\n\nOddly enough, the most famous maze of all may have been drawn wrongly. In the Greek legend the Minotaur lives in a labyrinth from which nobody finds the way out. But the coins of Knossos usually show a pattern with a single winding path and no forks. Nobody could get lost in that one. Many experts therefore call only such patterns labyrinths, and the ones with choices mazes."
+    },
+    "vi": {
+      "kids": "Mê cung có rất nhiều lối đi. Có lối đi tiếp được, có lối tự nhiên bị chặn lại. Đó là ngõ cụt. Làm sao tìm được đường ra?\n\nThử mẹo này nhé. Đặt một tay lên tường. Rồi cứ đi, và đừng bao giờ buông tay! Khi gặp ngõ cụt, bàn tay sẽ dẫn bạn vòng lại rồi đi ra.\n\nCó thể sẽ rất lâu. Nhưng ở nhiều mê cung, chắc chắn bạn sẽ ra được!\n\nBạn có thể thử ngay trên hình. Ngón tay bạn là người đi. Bắt đầu từ chấm đỏ. Bạn có tới được lá cờ không?",
+      "explorer": "Mẹo dễ nhất để đi mê cung là quy tắc bàn tay. Chạm một tay vào tường và giữ nguyên như thế suốt đường đi. Hãy tưởng tượng các bức tường là một sợi dây dài. Cứ lần theo sợi dây, bạn phải tới được đầu dây, và đó là lối ra.\n\nThử bằng ngón tay trên hình của chúng tôi nhé. Dùng tay phải, bạn cần 169 bước từ ô này sang ô kia, dùng tay trái cần 167 bước. Đường ngắn nhất chỉ mất 85 bước. Vậy là mẹo này chắc chắn, nhưng không nhanh.\n\nNó cũng có điểm yếu. Nếu có những bức tường đứng riêng như một hòn đảo, bàn tay có thể dẫn bạn đi quanh hòn đảo ấy mãi mãi.\n\nKhi đó, một viên phấn sẽ giúp ích. Hãy đánh dấu mọi lối bạn đi qua. Đừng bao giờ đi một lối đến lần thứ ba, và hãy quay lại khi gặp dấu của chính mình. Cách này là của một người Pháp tên là Trémaux. Nó đúng với mọi mê cung có lối đi rõ ràng, dù lớn đến đâu.",
+      "adult": "Ai bước vào mê cung mà không có kế hoạch thì rất dễ đi qua cùng một góc mấy lần. Thật ra chọn đường ngẫu nhiên rồi cũng ra được. Chỉ có điều sẽ rất lâu.\n\nKế hoạch nổi tiếng nhất là quy tắc bàn tay: đặt một tay lên tường và không bao giờ buông. Nếu mọi bức tường đều nối với rìa ngoài, chắc chắn bạn sẽ ra được. Còn nếu mê cung có những khối tường đứng riêng, mà bạn xuất phát hoặc muốn đến một chỗ ở bên trong, quy tắc này có thể khiến bạn đi vòng quanh mãi.\n\nMột người Pháp, Charles Pierre Trémaux, đã nghĩ ra cách chắc chắn hơn. Bạn đánh dấu mỗi lối đi khi vào và khi ra. Lối mới được ưu tiên trước, lối có hai dấu thì coi như đóng hẳn. Tệ nhất là bạn phải đi qua mỗi lối hai lần, mỗi chiều một lần. Nhưng bạn luôn tìm được lối ra, và khi ấy những lối chỉ có một dấu sẽ chỉ đường quay về.\n\nCó bản đồ thì còn dễ hơn nữa. Hãy tô kín từng ngõ cụt, lùi về tới ngã rẽ gần nhất. Rồi tô tiếp những ngõ cụt mới vừa sinh ra. Phần còn trắng chính là đường đi.\n\nMê cung cũng từng phục vụ khoa học. Năm 1900, nhà tâm lý học Willard Small dựng một mê cung cho chuột ở Đại học Clark, Mỹ. Ông chép lại sơ đồ mê cung hàng rào ở cung điện Hampton Court gần London, vốn được trồng vào thập niên 1690. Ông quan sát xem lũ chuột học đường đi ra sao, và từ đó chuột trong mê cung trở thành công cụ kinh điển của ngành tâm lý học.",
+      "deep_dive": "Với các nhà toán học, hàng rào hay tường không quan trọng. Họ vẽ một chấm cho mỗi ngã rẽ và mỗi ngõ cụt, rồi vẽ một đường nối cho mỗi lối đi giữa chúng. Mê cung không có vòng khép kín khi ấy trông như một cái cây có nhiều cành. Giữa hai chấm bất kỳ chỉ có đúng một đường đi, và quy tắc bàn tay đơn giản là đi vòng quanh cả cái cây. Hễ có vòng khép kín, bạn cần một dạng trí nhớ nào đó, chẳng hạn những dấu phấn.\n\nTìm được một đường đi là một chuyện. Tìm được đường ngắn nhất lại là chuyện khác. Năm 1959, một người Mỹ tên là Edward F. Moore mô tả một phương pháp rất gọn. Từ lối vào, bạn ghi lại mọi ô tới được sau một bước, rồi mọi ô sau hai bước, ba bước, cứ thế tiếp tục. Các con số lan ra như nước tràn vào các lối đi. Khi dòng nước chạm tới lối ra, con số ở đó chính là độ dài của đường ngắn nhất. Nhà tiên phong về máy tính người Đức Konrad Zuse đã nghĩ ra ý này từ năm 1945, nhưng mãi đến năm 1972 công trình của ông mới được công bố. Ngày nay, những phương pháp cùng họ giúp tìm đường trong bản đồ và trò chơi.\n\nRobot cũng thi tài ở môn này. Trong cuộc thi Micromouse, tổ chức lần đầu năm 1979, một robot nhỏ phải tự tìm đường vào giữa mê cung có 16 nhân 16 ô. Đầu tiên nó đi thăm dò và tự vẽ bản đồ. Sau đó nó phóng hết tốc lực theo con đường tốt nhất đã tìm được. Những robot nhanh nhất làm việc này trong chưa đầy bốn giây. Có con còn mang theo quạt hút để bám chặt xuống sàn, nhờ thế không bị trượt ở khúc cua.\n\nLạ thay, mê cung nổi tiếng nhất có lẽ lại bị vẽ sai. Trong truyền thuyết Hy Lạp, quái vật Minotaur sống trong một mê cung không ai tìm được đường ra. Thế nhưng trên những đồng tiền của thành Knossos thường là một hình chỉ có một lối đi ngoằn ngoèo, không hề có ngã rẽ. Chẳng ai lạc được ở đó cả. Vì vậy trong tiếng Anh, nhiều chuyên gia chỉ gọi loại hình ấy là “labyrinth”, còn loại phải chọn đường thì gọi là “maze”."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first maze for laboratory rats was copied from a royal garden: the hedge maze at Hampton Court Palace near London!",
+    "vi": "Mê cung đầu tiên cho chuột thí nghiệm được chép từ một khu vườn hoàng gia: mê cung hàng rào ở cung điện Hampton Court gần London!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dead end",
+        "vi": "ngõ cụt"
+      },
+      "meaning": {
+        "en": "a path that stops and leads nowhere",
+        "vi": "lối đi bị chặn lại, không dẫn tới đâu"
+      }
+    },
+    {
+      "term": {
+        "en": "fork",
+        "vi": "ngã rẽ"
+      },
+      "meaning": {
+        "en": "a place where a path splits in two or more",
+        "vi": "chỗ một lối đi tách thành hai hay nhiều lối"
+      }
+    },
+    {
+      "term": {
+        "en": "loop",
+        "vi": "vòng khép kín"
+      },
+      "meaning": {
+        "en": "a path that leads back to where it began",
+        "vi": "lối đi dẫn trở lại chỗ bắt đầu"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When can the hand rule fail?",
+        "vi": "Khi nào quy tắc bàn tay có thể thất bại?"
+      },
+      "choices": [
+        {
+          "en": "When some walls stand alone",
+          "vi": "Khi có tường đứng riêng lẻ"
+        },
+        {
+          "en": "When there are many dead ends",
+          "vi": "Khi có quá nhiều ngõ cụt"
+        },
+        {
+          "en": "When you use your left hand",
+          "vi": "Khi bạn dùng tay trái"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A wall that is not joined to the others is like an island. Your hand can lead you around it again and again.",
+        "vi": "Bức tường không nối với những bức khác giống như hòn đảo. Bàn tay có thể dẫn bạn đi quanh nó hết lần này đến lần khác."
+      }
+    },
+    {
+      "question": {
+        "en": "You have a map of a maze and a pencil. What quickly shows you the way?",
+        "vi": "Bạn có bản đồ mê cung và một cây bút chì. Cách nào nhanh chóng cho thấy đường đi?"
+      },
+      "choices": [
+        {
+          "en": "Measuring all the walls",
+          "vi": "Đo tất cả các bức tường"
+        },
+        {
+          "en": "Counting all the corners",
+          "vi": "Đếm tất cả các góc"
+        },
+        {
+          "en": "Shading all the dead ends",
+          "vi": "Tô kín mọi ngõ cụt"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Shade each dead end back to the last fork, again and again. The path that stays white leads through.",
+        "vi": "Tô từng ngõ cụt lùi về ngã rẽ gần nhất, cứ thế lặp lại. Lối đi còn trắng chính là đường xuyên qua mê cung."
+      }
+    }
+  ],
+  "related": [
+    "how-traffic-jams-appear",
+    "how-pythagoras-triangles-work",
+    "what-is-game-theory"
+  ],
+  "sources": [
+    {
+      "title": "Maze-solving algorithm (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maze-solving_algorithm"
+    },
+    {
+      "title": "Breadth-first search (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+    },
+    {
+      "title": "Micromouse (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Micromouse"
+    },
+    {
+      "title": "Labyrinth (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Labyrinth"
+    },
+    {
+      "title": "The first maze for rats (Clark University)",
+      "url": "https://www.clarku.edu/news/2012/06/26/a-mazing-fact-first-ever-labyrinth-for-observing-rats-was-created-at-clark-in-1900/"
+    }
+  ]
+}
