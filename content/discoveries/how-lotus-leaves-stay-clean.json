@@ -1,0 +1,207 @@
+{
+  "slug": "how-lotus-leaves-stay-clean",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🪷",
+  "title": {
+    "en": "How Lotus Leaves Stay Clean",
+    "vi": "Vì sao lá sen luôn sạch?"
+  },
+  "hook": {
+    "en": "It grows out of thick mud. Nobody washes it, and still it shines.",
+    "vi": "Mọc lên từ bùn, chẳng ai lau rửa, vậy mà lá sen vẫn sạch bong."
+  },
+  "search": {
+    "en": [
+      "raindrop",
+      "pond",
+      "mud",
+      "taro",
+      "self-cleaning",
+      "water-repellent",
+      "flower"
+    ],
+    "vi": [
+      "hoa sen",
+      "giọt nước",
+      "đầm sen",
+      "không thấm nước",
+      "lá khoai",
+      "tự làm sạch",
+      "bùn"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "PICTURE",
+      "vi": "PICTURE"
+    },
+    "credit": "PICTURE",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://example.org/"
+  },
+  "guess": {
+    "question": {
+      "en": "What would you see if you looked at a lotus leaf through a very strong microscope?",
+      "vi": "Nếu soi lá sen dưới kính hiển vi cực mạnh, bạn sẽ thấy gì?"
+    },
+    "choices": [
+      {
+        "en": "A surface as flat as glass",
+        "vi": "Bề mặt phẳng lì như gương"
+      },
+      {
+        "en": "Lots of tiny mouths",
+        "vi": "Rất nhiều cái miệng tí hon"
+      },
+      {
+        "en": "Thousands of tiny bumps",
+        "vi": "Hàng nghìn cái bướu nhỏ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The leaf is covered in tiny bumps with wax on them. Water touches only the tips, so it rolls right off.",
+      "vi": "Lá sen phủ đầy những bướu nhỏ xíu có lớp sáp. Nước chỉ chạm vào đỉnh bướu nên lăn đi ngay."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Rain falls on a lotus leaf. The drops do not spread out. They turn into shiny little balls and roll around!\n\nWhy? The leaf feels smooth to us. But it is full of tiny bumps, far too small to see. The bumps are covered in wax, and wax does not like water. So each drop sits only on the tips of the bumps.\n\nIf there is dust on the leaf, it sticks to the rolling drop. Plop! Drop and dust fall into the pond. The rain has washed the leaf.",
+      "explorer": "\"Trong đầm gì đẹp bằng sen\", asks an old Vietnamese folk verse: what in the pond is as lovely as the lotus? It lives close to the mud, the verse goes on, but does not smell of mud.\n\nThe clean leaves have a secret that only a strong microscope can show. Every square millimeter holds more than 3,000 little bumps. On top of them lies a fuzz of even smaller wax tubes. A drop of water cannot sink in between. It rests on the tips like a ball on a bed of nails, with air underneath.\n\nTilt the leaf a little, and the drop rolls away. Dust lies loosely on the tips too. It clings to the water better than to the leaf, so it rides along.\n\nOther plants can do this as well. Try it with a cabbage leaf or a taro leaf!",
+      "adult": "Pour some water onto a lotus leaf and it runs about like quicksilver. The leaf stays dry. You might think that such a surface must be extremely smooth. The opposite is true.\n\nThe German botanist Wilhelm Barthlott began to study plant surfaces with the electron microscope in the 1970s, and thousands of pictures followed. They show a landscape in miniature. A lotus leaf is covered in bumps about one or two hundredths of a millimeter high, and these are coated with tiny tubes of wax. A drop touches less than one percent of the area beneath it.\n\nIn 1997 he and Christoph Neinhuis published an experiment. They dirtied leaves with different kinds of particles and then sprinkled them with water. On water-repellent leaves, the rolling drops carried everything away, whatever the dirt was made of. They named it the \"Lotus-Effect\".\n\nSince then, engineers have copied the idea for wall paints, roof tiles and fabrics.\n\nIn Vietnam the same trick is found in a saying. \"Nước đổ lá khoai\", water poured on a taro leaf, is what people say when good advice runs off someone without leaving a trace. Taro leaves, too, have bumps and wax.",
+      "deep_dive": "Whether water spreads or forms beads is decided at the edge of the drop. Experts measure the angle at which it meets the surface. On clean glass the angle is small and the drop lies flat. Above 90 degrees, a surface counts as water-repellent. The lotus reaches about 160 degrees or more, so the drop is almost a perfect ball.\n\nWax alone cannot do that. It takes roughness at two scales: bumps of 10 to 20 thousandths of a millimeter, and on them wax tubes that are much smaller still. Air stays trapped in the gaps, and the water rests largely on air.\n\nMany plants reach similar angles, cabbage among them. What makes the lotus special is how long it lasts. In 2011, Barthlott's group compared several species. Wax is soft and rubs off. On older cabbage leaves the researchers found worn patches where water stuck. On the lotus, the bumps vary in height and stand very close together. Only the tips wear down, while the wax between them is protected. The leaf repels water until it dies in the fall.\n\nWhy does the lotus make such an effort? One reason may lie in its breathing pores. Most of them are on the upper side, because some of the leaves float on the water. That side is hit by rain and dirt, so it needs good protection.\n\nThe story also shows how slowly knowledge can travel. Barthlott had described the self-cleaning effect in German botany journals years earlier, but hardly anyone outside his field took notice. Only the article of 1997 made it famous, and since then it has been cited thousands of times.\n\nPeople in Asia had admired the clean leaf long before that. It stands for purity in Hinduism and Buddhism, and the Bhagavad Gita compares a good person to a lotus leaf that water does not cling to. The microscope did not take anything away from that picture. It only showed how rough the surface behind it is."
+    },
+    "vi": {
+      "kids": "Mưa rơi xuống lá sen. Giọt nước không loang ra. Chúng biến thành những viên bi lấp lánh, lăn qua lăn lại!\n\nVì sao vậy? Sờ vào, ta thấy lá mịn. Nhưng trên lá có đầy những bướu nhỏ xíu, mắt ta không nhìn thấy được. Các bướu phủ một lớp sáp, mà sáp thì \"ghét\" nước. Thế là giọt nước chỉ nằm trên đỉnh các bướu.\n\nNếu trên lá có bụi, bụi sẽ bám vào giọt nước đang lăn. Tõm! Nước và bụi cùng rơi xuống đầm. Mưa đã rửa sạch lá sen rồi.",
+      "explorer": "\"Trong đầm gì đẹp bằng sen.\" Câu ca dao ấy có lẽ bạn đã nghe nhiều lần. Bài ca dao còn khen sen gần bùn mà chẳng hôi tanh mùi bùn.\n\nBí mật của những chiếc lá sạch sẽ chỉ hiện ra dưới kính hiển vi thật mạnh. Mỗi milimét vuông lá có hơn 3.000 cái bướu nhỏ. Trên các bướu lại có một lớp ống sáp nhỏ hơn nữa, mịn như lông tơ. Giọt nước không lọt xuống kẽ được. Nó nằm trên các đỉnh, giống quả bóng đặt trên bàn chông, bên dưới toàn là không khí.\n\nNghiêng lá một chút là giọt nước lăn đi. Bụi cũng chỉ nằm hờ trên các đỉnh. Nó bám vào nước chắc hơn bám vào lá, nên bị nước cuốn theo.\n\nVài loài cây khác cũng làm được như thế. Bạn thử nhỏ nước lên lá bắp cải hay lá khoai nước xem!",
+      "adult": "Đổ chút nước lên lá sen, nước chạy lăng quăng như thủy ngân mà lá vẫn khô. Có thể bạn nghĩ một bề mặt như vậy phải nhẵn lắm. Sự thật lại ngược hẳn.\n\nTừ những năm 1970, nhà thực vật học người Đức Wilhelm Barthlott bắt đầu dùng kính hiển vi điện tử để xem bề mặt cây cối, rồi chụp hàng nghìn tấm ảnh. Trong ảnh hiện ra cả một vùng đồi núi thu nhỏ. Lá sen phủ đầy những bướu cao chừng một đến hai phần trăm milimét, bên ngoài bọc những ống sáp tí hon. Giọt nước chỉ chạm vào chưa đến một phần trăm diện tích bên dưới nó.\n\nNăm 1997, ông và Christoph Neinhuis công bố một thí nghiệm. Họ rắc nhiều loại hạt bẩn lên lá rồi phun nước. Trên những lá không thấm nước, các giọt nước lăn đi mang theo tất cả, bất kể chất bẩn là gì. Họ đặt tên cho hiện tượng này là \"hiệu ứng lá sen\".\n\nTừ đó, các kỹ sư bắt chước ý tưởng này để làm sơn tường, ngói lợp và vải.\n\nNgười Việt thì đã đưa chuyện này vào thành ngữ từ lâu. \"Nước đổ lá khoai\" dùng để nói về lời khuyên trôi tuột đi, chẳng để lại chút dấu vết nào. Lá khoai nước cũng có bướu nhỏ và lớp sáp như lá sen.",
+      "deep_dive": "Nước loang ra hay vo tròn là do mép giọt nước quyết định. Các chuyên gia đo góc mà mép ấy tạo với bề mặt. Trên mặt kính sạch, góc này nhỏ và giọt nước nằm bẹt. Từ 90 độ trở lên, bề mặt được coi là kị nước. Lá sen đạt khoảng 160 độ hoặc hơn, nên giọt nước gần như tròn xoe.\n\nChỉ có sáp thì chưa đủ. Bề mặt phải sần sùi ở hai cỡ: những bướu cao 10 đến 20 phần nghìn milimét, và trên bướu là những ống sáp còn nhỏ hơn nhiều. Không khí bị giữ lại trong các kẽ, nên giọt nước phần lớn nằm trên không khí.\n\nNhiều loài cây cũng đạt góc tương tự, trong đó có bắp cải. Điều đặc biệt ở lá sen là độ bền. Năm 2011, nhóm của Barthlott so sánh nhiều loài với nhau. Sáp vốn mềm, dễ bị cọ mất. Trên lá bắp cải già, họ thấy những mảng sáp đã mòn, nước dính lại ở đó. Ở lá sen, các bướu cao thấp khác nhau và mọc rất sát nhau. Chỉ phần đỉnh bị mòn, còn lớp sáp ở giữa được che chở. Chiếc lá không thấm nước cho đến khi tàn vào mùa thu.\n\nVì sao sen phải kỳ công như vậy? Một lý do có thể nằm ở các lỗ thở. Phần lớn lỗ thở nằm ở mặt trên, vì có những chiếc lá nổi ngay trên mặt nước. Mặt trên lại hứng mưa và bụi bẩn, nên cần được bảo vệ tốt.\n\nCâu chuyện này cũng cho thấy kiến thức có khi lan đi rất chậm. Nhiều năm trước đó, Barthlott đã mô tả khả năng tự làm sạch của lá trong các tạp chí thực vật học bằng tiếng Đức, nhưng ngoài ngành hầu như không ai để ý. Phải đến bài báo năm 1997 nó mới nổi tiếng, và từ đó được trích dẫn hàng nghìn lần.\n\nNgười châu Á thì đã ngưỡng mộ chiếc lá sạch từ rất lâu. Trong Ấn Độ giáo và Phật giáo, hoa sen là hình ảnh của sự thanh khiết. Kinh Bhagavad Gita ví người tốt như lá sen không vướng nước. Kính hiển vi không làm hình ảnh ấy kém đẹp đi. Nó chỉ cho ta thấy đằng sau vẻ mịn màng là một bề mặt gồ ghề đến thế nào."
+    }
+  },
+  "didYouKnow": {
+    "en": "Lotus seeds can sleep for a very long time. Some found in a dry lake in China sprouted after about 1,300 years!",
+    "vi": "Hạt sen có thể ngủ rất lâu. Có những hạt tìm thấy ở một hồ cạn tại Trung Quốc vẫn nảy mầm sau khoảng 1.300 năm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "wax",
+        "vi": "sáp"
+      },
+      "meaning": {
+        "en": "A soft, greasy material that keeps water out. Candles can be made of it.",
+        "vi": "Chất mềm, trơn, không cho nước thấm qua. Người ta dùng nó làm nến."
+      }
+    },
+    {
+      "term": {
+        "en": "microscope",
+        "vi": "kính hiển vi"
+      },
+      "meaning": {
+        "en": "A tool that makes very small things look big.",
+        "vi": "Dụng cụ giúp ta nhìn những vật rất nhỏ thành to."
+      }
+    },
+    {
+      "term": {
+        "en": "water-repellent",
+        "vi": "kị nước"
+      },
+      "meaning": {
+        "en": "Not letting water soak in or stick.",
+        "vi": "Không cho nước thấm vào hay dính lại."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to dust on a lotus leaf when it rains?",
+        "vi": "Khi trời mưa, bụi trên lá sen đi đâu?"
+      },
+      "choices": [
+        {
+          "en": "It rolls away with the drops",
+          "vi": "Lăn đi cùng giọt nước"
+        },
+        {
+          "en": "It sinks into the leaf",
+          "vi": "Thấm vào trong lá"
+        },
+        {
+          "en": "It turns into mud and stays",
+          "vi": "Hóa thành bùn, ở lại trên lá"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Dust sticks to water better than to the bumpy leaf.",
+        "vi": "Bụi bám vào nước chắc hơn bám vào chiếc lá sần."
+      }
+    },
+    {
+      "question": {
+        "en": "How long did some lotus seeds sleep before they sprouted?",
+        "vi": "Có những hạt sen ngủ bao lâu rồi mới nảy mầm?"
+      },
+      "choices": [
+        {
+          "en": "About 13 days",
+          "vi": "Khoảng 13 ngày"
+        },
+        {
+          "en": "About 1,300 years",
+          "vi": "Khoảng 1.300 năm"
+        },
+        {
+          "en": "About 13 years",
+          "vi": "Khoảng 13 năm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They were found in a dry lake in China.",
+        "vi": "Chúng được tìm thấy ở một hồ cạn tại Trung Quốc."
+      }
+    }
+  ],
+  "related": [
+    "how-geckos-climb-walls",
+    "how-soap-works",
+    "how-rice-grows-in-water",
+    "how-the-shy-plant-folds"
+  ],
+  "sources": [
+    {
+      "title": "Beilstein Journal of Nanotechnology, 2011: The lotus leaf",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3148040/fullTextXML"
+    },
+    {
+      "title": "Planta, 1997: Purity of the sacred lotus (abstract)",
+      "url": "https://agris.fao.org/search/zh/records/65df5a8790674e46e6538f59"
+    },
+    {
+      "title": "Cambridge University Press: The Barthlott effect",
+      "url": "https://cambridge.org/core/journals/quantitative-plant-biology/article/barthlott-effect/A89DE4A2EB0996F4C702CB7A5FBC7C79"
+    },
+    {
+      "title": "Wikipedia: Lotus effect",
+      "url": "https://en.wikipedia.org/wiki/Lotus_effect"
+    },
+    {
+      "title": "Wikipedia: Nelumbo nucifera",
+      "url": "https://en.wikipedia.org/wiki/Nelumbo_nucifera"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Hiệu ứng lá sen",
+      "url": "https://vi.wikipedia.org/wiki/Hi%E1%BB%87u_%E1%BB%A9ng_l%C3%A1_sen"
+    },
+    {
+      "title": "Wiktionary tiếng Việt: nước đổ lá khoai",
+      "url": "https://vi.wiktionary.org/wiki/n%C6%B0%E1%BB%9Bc_%C4%91%E1%BB%95_l%C3%A1_khoai"
+    }
+  ]
+}
