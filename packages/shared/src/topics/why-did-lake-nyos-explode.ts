@@ -56,7 +56,7 @@ export const whyDidLakeNyosExplode = defineTopic({
       term: { en: "carbon dioxide (CO₂)", vi: "khí carbon dioxide (CO₂)" },
       explanation: {
         en: "A colorless gas that we breathe out and that makes drinks fizzy. It is about one and a half times as heavy as air, so it can pool in low places.",
-        vi: "Còn gọi là khí cacbonic. Đây là chất khí không màu mà ta thở ra, cũng là khí làm nước ngọt sủi bọt. Nó nặng hơn không khí khoảng một lần rưỡi, nên có thể đọng lại ở chỗ trũng.",
+        vi: "Còn gọi là khí carbonic. Đây là chất khí không màu mà ta thở ra, cũng là khí làm nước ngọt sủi bọt. Nó nặng hơn không khí khoảng một lần rưỡi, nên có thể đọng lại ở chỗ trũng.",
       },
     },
     {
@@ -267,7 +267,7 @@ export const whyDidLakeNyosExplode = defineTopic({
       kids: {
         title: "Làm sao một cái hồ lại có thể phát nổ?",
         dek: "Sâu dưới một cái hồ ở Cameroon, rất nhiều khí bị nhốt trong nước, giống bọt ga trong chai nước ngọt còn đóng nắp.",
-        body: "Hồ Nyos là một hồ nước xanh yên ả ở Cameroon, một đất nước ở châu Phi. Hồ nằm gọn trong miệng hình cái bát của một ngọn núi lửa cũ. Sâu dưới lòng đất, núi lửa vẫn nhả ra một loại khí tên là carbon dioxide (khí cacbonic). Đó chính là khí làm nước ngọt có ga sủi bọt, và cũng là khí mà bạn thở ra mỗi ngày.\n\nKhí ấy rỉ lên đáy hồ. Ở dưới đó, cả khối nước phía trên đè xuống rất mạnh, nên khí cứ thế tan lẫn trong nước, như bọt ga trốn trong chai nước ngọt chưa mở nắp. Tầng nước sâu này gần như chẳng bao giờ trộn với lớp nước bên trên. Vậy là năm này qua năm khác, khí bị nhốt lại ngày một nhiều.\n\nNăm 1986, có điều gì đó đã khuấy động lòng hồ, và khí ùa ra cùng một lúc, giống như mở một chai nước ngọt vừa bị lắc mạnh. Khí này nặng hơn không khí nên tràn xuống các thung lũng. Thật buồn, nhiều người sống quanh đó đã qua đời, và nhiều con vật cũng chết. Ngày nay, các nhà khoa học đã đặt những đường ống dài xuống lòng hồ. Nhờ chúng, khí được thoát ra từ từ và an toàn, thành một vòi nước sủi bọt phun cao.",
+        body: "Hồ Nyos là một hồ nước xanh yên ả ở Cameroon, một đất nước ở châu Phi. Hồ nằm gọn trong miệng hình cái bát của một ngọn núi lửa cũ. Sâu dưới lòng đất, núi lửa vẫn nhả ra một loại khí tên là carbon dioxide (khí carbonic). Đó chính là khí làm nước ngọt có ga sủi bọt, và cũng là khí mà bạn thở ra mỗi ngày.\n\nKhí ấy rỉ lên đáy hồ. Ở dưới đó, cả khối nước phía trên đè xuống rất mạnh, nên khí cứ thế tan lẫn trong nước, như bọt ga trốn trong chai nước ngọt chưa mở nắp. Tầng nước sâu này gần như chẳng bao giờ trộn với lớp nước bên trên. Vậy là năm này qua năm khác, khí bị nhốt lại ngày một nhiều.\n\nNăm 1986, có điều gì đó đã khuấy động lòng hồ, và khí ùa ra cùng một lúc, giống như mở một chai nước ngọt vừa bị lắc mạnh. Khí này nặng hơn không khí nên tràn xuống các thung lũng. Thật buồn, nhiều người sống quanh đó đã qua đời, và nhiều con vật cũng chết. Ngày nay, các nhà khoa học đã đặt những đường ống dài xuống lòng hồ. Nhờ chúng, khí được thoát ra từ từ và an toàn, thành một vòi nước sủi bọt phun cao.",
         keyTakeaways: [
           "Khí carbon dioxide từ sâu dưới lòng đất rỉ lên đáy hồ Nyos.",
           "Nước sâu bị lớp nước bên trên đè xuống nên giữ được rất nhiều khí, giống chai nước ngọt còn đóng nắp.",

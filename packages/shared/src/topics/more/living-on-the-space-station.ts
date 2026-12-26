@@ -168,7 +168,7 @@ export const livingOnTheSpaceStation = defineTopic({
         keyTakeaways: ["Microgravity removes weight, while mass and inertia remain.", "Without buoyancy, air and liquids need fans, pumps and surface-tension designs.", "Raising water recovery from 94 to 98 percent cuts losses by about two thirds."],
         didYouKnow: "The station's eight large solar arrays provide 75 to 90 kilowatts of power.",
         quiz: {
-          question: "Why is a \"weightless\" crate still hard to stop?",
+          question: "Why is a “weightless” crate still hard to stop?",
           choices: ["Its mass, and so its inertia, has not changed", "Air pushes it from behind", "Gravity grows stronger inside the station"],
           correctIndex: 0,
           explanation: "Inertia depends on mass. A moving crate keeps moving until a force stops it.",

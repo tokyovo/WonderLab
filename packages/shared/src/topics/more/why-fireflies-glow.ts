@@ -102,7 +102,7 @@ export const whyFirefliesGlow = defineTopic({
       kids: {
         title: "Vì sao đom đóm phát sáng?",
         dek: "Đom đóm trộn những chất đặc biệt với không khí để tạo ra ánh sáng nhấp nháy, mát rượi.",
-        body: "Một đêm hè ấm áp, những đốm sáng nhấp nháy trên bãi cỏ. Đom đóm đấy! Thật ra đom đóm là loài bọ cánh cứng nhỏ có ngọn đèn trong bụng.\n\nTrong đèn có chất phát sáng, chất giúp việc và một ít năng lượng. Khi khí oxygen trong không khí đi vào, đèn sáng lên. Khi oxygen bị giữ lại, đèn tắt. Ánh sáng ấy không hề nóng.\n\nMỗi lần nháy là một lời nhắn. Con đực có thể nói “Tôi ở đây này!”, và con cái nháy đèn trả lời. Còn ấu trùng đom đóm phát sáng để nói “Tôi không ngon đâu!”",
+        body: "Một đêm hè ấm áp, những đốm sáng nhấp nháy trên bãi cỏ. Đom đóm đấy! Thật ra đom đóm là loài bọ cánh cứng nhỏ có ngọn đèn trong bụng.\n\nTrong đèn có chất phát sáng, chất trợ giúp và một ít năng lượng. Khi khí oxygen trong không khí đi vào, đèn sáng lên. Khi oxygen bị giữ lại, đèn tắt. Ánh sáng ấy không hề nóng.\n\nMỗi lần nháy là một lời nhắn. Con đực có thể nói “Tôi ở đây này!”, và con cái nháy đèn trả lời. Còn ấu trùng đom đóm phát sáng để nói “Tôi không ngon đâu!”",
         keyTakeaways: ["Đom đóm là loài bọ cánh cứng có đèn trong bụng.", "Khí oxygen bật ngọn đèn lên.", "Nhấp nháy giúp chúng tìm bạn đời."],
         didYouKnow: "Trứng của một số loài đom đóm cũng biết phát sáng.",
         quiz: { question: "Đom đóm cho thứ gì vào để bật đèn?", choices: ["Khí oxygen", "Nước mưa", "Ánh trăng"], correctIndex: 0, explanation: "Những thứ khác đã chờ sẵn trong đèn rồi." },
