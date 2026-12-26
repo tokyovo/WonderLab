@@ -1,0 +1,203 @@
+{
+  "slug": "how-the-panama-canal-works",
+  "category": "history",
+  "color": "ocean",
+  "icon": "🚢",
+  "title": {
+    "en": "How Does the Panama Canal Work?",
+    "vi": "Kênh đào Panama hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "Huge ships climb over a country here, and only water lifts them up.",
+    "vi": "Ở đây, tàu khổng lồ leo qua cả một đất nước, mà chỉ có nước nâng chúng lên."
+  },
+  "search": {
+    "en": [
+      "ship",
+      "lock",
+      "Atlantic",
+      "Pacific",
+      "Gatun Lake",
+      "shortcut",
+      "water lift"
+    ],
+    "vi": [
+      "tàu thủy",
+      "âu tàu",
+      "Đại Tây Dương",
+      "Thái Bình Dương",
+      "hồ Gatún",
+      "đường tắt",
+      "thang máy nước"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Old photo of a steamship with strings of flags inside a narrow lock of the Panama Canal, while small locomotives stand on the wall beside it",
+      "vi": "Ảnh cổ chụp con tàu hơi nước treo nhiều dây cờ trong âu tàu hẹp của kênh đào Panama, trên bờ tường bên cạnh có những đầu máy nhỏ"
+    },
+    "credit": "Library of Congress",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS_Ancon_entering_west_chamber_cph.3b17471u.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "The middle of the canal lies 26 meters above the sea. How do ships get up there?",
+      "vi": "Đoạn giữa kênh cao hơn mặt biển 26 mét. Tàu lên đó bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "Giant cranes pick them up",
+        "vi": "Cần cẩu khổng lồ nhấc lên"
+      },
+      {
+        "en": "They drive up on wheels",
+        "vi": "Tàu chạy lên bằng bánh xe"
+      },
+      {
+        "en": "Water lifts them in steps",
+        "vi": "Nước nâng lên từng bậc"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Water flows into a closed chamber, and the ship floats up with it.",
+      "vi": "Nước chảy vào một khoang đóng kín, và tàu nổi lên theo."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Panama is a narrow land between two oceans. Ships used to sail a very long way around South America. Now they take a shortcut: the Panama Canal.\n\nBut the middle of the canal is higher than the sea! So the ships take a water lift. A ship sails into a giant basin, and the gate closes. Water flows in, and the ship floats up, just like a duck in a bathtub.\n\nAfter a few steps the ship crosses a big lake. On the other side it goes down again the same way.",
+      "explorer": "The Panama Canal is about 80 kilometers long. It joins the Atlantic Ocean and the Pacific Ocean, so ships do not have to sail around the southern tip of South America.\n\nDigging a canal at the height of the sea through the hills would have been too much work. So the builders dammed a river instead. That made Gatun Lake, 26 meters above the sea. Stairs of water lead up to it and down from it. Each step is a chamber with gates, called a lock.\n\nNo pumps are needed to fill a lock. The water runs down from the lake through big tunnels under the floor. A chamber can be full in about ten minutes. Small locomotives on the walls hold large ships in the middle with cables. People call them mules, after the animals that once carried loads across the country.",
+      "adult": "The canal has a painful history. A French company began in 1881 under Ferdinand de Lesseps, who had led the building of the Suez Canal. He wanted a channel at sea level with no locks. But Panama has mountains, heavy rain and landslides, and tropical diseases spread among the workers. More than 22,000 people are thought to have died before the work stopped in 1889.\n\nThe United States took over in 1904. By then it was known that mosquitoes carry yellow fever and malaria. The doctor William Gorgas had standing water drained and houses protected with screens. Yellow fever disappeared, and malaria became much rarer. Even so, about 5,600 more workers died from illness and accidents. Most of them came from Caribbean islands such as Barbados, and for a long time little was said about them.\n\nThe canal opened on August 15, 1914. The United States ran it for decades, on a strip of land that it controlled. Panama has managed it alone since the end of 1999.\n\nToday, 13,000 to 14,000 ships pass through each year.",
+      "deep_dive": "Every crossing uses up something precious: fresh water. The lake fills the locks on both sides, and at the end that water flows into the sea. For one ship it is around 200 million liters. The same lake also supplies drinking water to Panama City and Colón. As long as enough rain falls, all is well. In dry years the level sinks, and the canal has to let fewer ships through or allow them less depth.\n\nLarger locks have been in use since 2016. They have wide basins at the side, into which part of the water flows when a chamber is emptied. Next time it is used again. In this way three fifths of the water in a chamber can be saved. The trick needs no pumps either, because the basins lie at different heights.\n\nThe first locks also shaped the ships of the world. Their chambers are 33.5 meters wide and 305 meters long. For many decades shipyards built vessels that just fitted, with only a little more than half a meter to spare on each side. This size got its own name, Panamax. So a concrete box in the rainforest decided how big a ship in Asia or Europe would be.\n\nThe map holds a surprise as well. You might think that a ship from the Atlantic to the Pacific travels west. But the land bends here like a lying S, and the canal runs from northwest to southeast. The Pacific entrance lies farther east than the Atlantic one.\n\nThe canal did not only connect. The lake drowned forests and villages, and people had to leave their homes. Hills became islands. On one of them, Barro Colorado, scientists have been studying the rainforest for about a century. It is one of the best explored pieces of tropical forest on Earth, right next to the giant ships."
+    },
+    "vi": {
+      "kids": "Panama là dải đất hẹp nằm giữa hai đại dương. Ngày xưa, tàu phải đi một vòng rất xa quanh Nam Mỹ. Giờ tàu có đường tắt: kênh đào Panama.\n\nNhưng đoạn giữa kênh lại cao hơn mặt biển! Thế là tàu đi \"thang máy nước\". Tàu chạy vào một cái bể khổng lồ, rồi cổng đóng lại. Nước chảy vào, tàu nổi dần lên, giống như chú vịt đồ chơi trong chậu tắm.\n\nQua mấy bậc như thế, tàu băng qua một hồ nước lớn. Sang phía bên kia, tàu lại xuống từng bậc y như vậy.",
+      "explorer": "Kênh đào Panama dài khoảng 80 cây số. Kênh nối Đại Tây Dương với Thái Bình Dương, nhờ đó tàu không phải vòng qua mũi cực nam của Nam Mỹ.\n\nĐào một con kênh ngang mực nước biển xuyên qua đồi núi thì quá vất vả. Vì thế, người ta đắp đập chặn một con sông. Nước dâng lên thành hồ Gatún, cao hơn mặt biển 26 mét. Hai đầu hồ có những \"bậc thang nước\" đi lên và đi xuống. Mỗi bậc là một khoang có cổng đóng mở, gọi là âu tàu.\n\nLàm đầy âu tàu không cần máy bơm. Nước từ hồ tự chảy xuống qua những đường hầm lớn dưới đáy. Chỉ khoảng mười phút là một khoang có thể đầy. Trên bờ tường có những đầu máy nhỏ dùng dây cáp giữ tàu lớn ở chính giữa. Người ta gọi chúng là \"con la\", theo tên loài vật ngày xưa thồ hàng băng qua xứ này.\n\nBạn có thể thử ở nhà: thả chiếc thuyền giấy vào chậu rồi rót nước từ từ. Thuyền lên cao mà chẳng cần ai nhấc.",
+      "adult": "Lịch sử con kênh có nhiều đau thương. Năm 1881, một công ty Pháp khởi công dưới sự dẫn dắt của Ferdinand de Lesseps, người từng chỉ huy việc đào kênh Suez. Ông muốn một con kênh ngang mực nước biển, không cần âu tàu. Nhưng Panama có núi, mưa lớn và đất lở, lại thêm bệnh nhiệt đới lan trong công nhân. Người ta ước tính hơn 22.000 người đã chết trước khi công việc dừng lại năm 1889.\n\nNăm 1904, nước Mỹ tiếp quản. Lúc ấy khoa học đã biết muỗi truyền bệnh sốt vàng da và sốt rét. Bác sĩ William Gorgas cho tháo cạn những vũng nước đọng và lắp lưới chắn muỗi cho nhà ở. Sốt vàng da biến mất, sốt rét giảm hẳn. Dù vậy, vẫn có thêm khoảng 5.600 công nhân chết vì bệnh tật và tai nạn. Phần lớn họ đến từ các đảo vùng Caribe như Barbados, và suốt thời gian dài ít ai nhắc đến họ.\n\nKênh mở cửa ngày 15 tháng 8 năm 1914. Mỹ điều hành kênh trong nhiều chục năm, trên dải đất do Mỹ kiểm soát. Từ cuối năm 1999, Panama tự quản lý hoàn toàn.\n\nNgày nay, mỗi năm có 13.000 đến 14.000 lượt tàu đi qua. Cách diệt muỗi bằng việc dọn nước đọng cũng chính là điều các bạn vẫn được nhắc mỗi mùa sốt xuất huyết.",
+      "deep_dive": "Mỗi chuyến tàu qua kênh đều tiêu tốn một thứ quý giá: nước ngọt. Nước hồ làm đầy các âu tàu ở cả hai phía, rồi cuối cùng chảy ra biển. Mỗi con tàu cần khoảng 200 triệu lít. Cũng chính hồ này cung cấp nước sinh hoạt cho thành phố Panama và Colón. Mưa đủ thì mọi chuyện đều ổn. Vào những năm khô hạn, mực nước hạ xuống, kênh buộc phải cho ít tàu qua hơn hoặc bắt tàu chở nhẹ đi để bớt chìm sâu.\n\nTừ năm 2016 có thêm những âu tàu lớn hơn. Bên cạnh mỗi khoang là các bể rộng. Khi xả khoang, một phần nước chảy vào bể, lần sau lại dùng tiếp. Nhờ vậy, có thể tiết kiệm ba phần năm lượng nước của một khoang. Mẹo này cũng không cần máy bơm, vì các bể nằm ở những độ cao khác nhau. Đây chính là nguyên lý bình thông nhau trong sách Vật lí: nước tự chảy cho đến khi hai bên ngang mực.\n\nNhững âu tàu đầu tiên còn quyết định cả hình dáng tàu biển. Mỗi khoang rộng 33,5 mét, dài 305 mét. Suốt nhiều chục năm, các xưởng đóng tàu làm ra những con tàu vừa khít, mỗi bên chỉ còn hở hơn nửa mét. Cỡ tàu này có tên riêng là Panamax. Thế là một chiếc hộp bê tông giữa rừng mưa lại quy định con tàu ở châu Á hay châu Âu được to đến đâu.\n\nBản đồ cũng có điều bất ngờ. Bạn có thể nghĩ rằng tàu đi từ Đại Tây Dương sang Thái Bình Dương thì phải chạy về hướng tây. Nhưng dải đất ở đây uốn cong như chữ S nằm ngang, còn kênh chạy từ tây bắc xuống đông nam. Cửa kênh phía Thái Bình Dương lại nằm lệch về phía đông hơn cửa bên Đại Tây Dương.\n\nCon kênh không chỉ nối liền. Hồ nước đã nhấn chìm rừng cây và làng mạc, nhiều người phải rời bỏ nhà cửa. Những ngọn đồi biến thành đảo. Trên một hòn đảo như thế, tên là Barro Colorado, các nhà khoa học đã nghiên cứu rừng mưa suốt khoảng một thế kỷ. Đó là một trong những khu rừng nhiệt đới được tìm hiểu kỹ nhất trên Trái Đất, nằm ngay cạnh những con tàu khổng lồ."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1928 a man named Richard Halliburton swam through the canal. He had to pay a toll just like a ship: 36 cents!",
+    "vi": "Năm 1928, ông Richard Halliburton bơi qua kênh. Ông cũng phải trả phí như một con tàu: 36 xu Mỹ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "canal",
+        "vi": "kênh đào"
+      },
+      "meaning": {
+        "en": "A waterway dug by people.",
+        "vi": "Đường nước do con người đào."
+      }
+    },
+    {
+      "term": {
+        "en": "lock",
+        "vi": "âu tàu"
+      },
+      "meaning": {
+        "en": "A chamber with gates that lifts or lowers ships with water.",
+        "vi": "Khoang có cổng, dùng nước để nâng hoặc hạ tàu."
+      }
+    },
+    {
+      "term": {
+        "en": "ocean",
+        "vi": "đại dương"
+      },
+      "meaning": {
+        "en": "A very large sea.",
+        "vi": "Vùng biển vô cùng rộng lớn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do ships cross in the middle of the canal?",
+        "vi": "Ở giữa kênh, tàu đi qua nơi nào?"
+      },
+      "choices": [
+        {
+          "en": "A big lake",
+          "vi": "Một hồ nước lớn"
+        },
+        {
+          "en": "A snowy desert",
+          "vi": "Một sa mạc tuyết"
+        },
+        {
+          "en": "A long glass tube",
+          "vi": "Một ống kính dài"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The lake lies higher than the two oceans.",
+        "vi": "Hồ này nằm cao hơn cả hai đại dương."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Richard Halliburton do in the canal in 1928?",
+        "vi": "Năm 1928, Richard Halliburton làm gì ở con kênh?"
+      },
+      "choices": [
+        {
+          "en": "He skated on it",
+          "vi": "Ông trượt băng"
+        },
+        {
+          "en": "He swam through it",
+          "vi": "Ông bơi qua kênh"
+        },
+        {
+          "en": "He drank it all up",
+          "vi": "Ông uống cạn nó"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He paid 36 cents for it, the lowest toll ever.",
+        "vi": "Ông trả 36 xu, mức phí thấp nhất từ trước đến nay."
+      }
+    }
+  ],
+  "related": [
+    "how-ships-of-steel-float",
+    "how-mosquitoes-find-you",
+    "how-the-eiffel-tower-was-built",
+    "how-steam-engines-changed-work"
+  ],
+  "sources": [
+    {
+      "title": "Panama Canal Authority: History of the Panama Canal",
+      "url": "https://pancanal.com/en/history-of-the-panama-canal/"
+    },
+    {
+      "title": "Wikipedia: Panama Canal",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal"
+    },
+    {
+      "title": "Wikipedia: Panama Canal locks",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal_locks"
+    },
+    {
+      "title": "Wikipedia: Health measures during the construction of the Panama Canal",
+      "url": "https://en.wikipedia.org/wiki/Health_measures_during_the_construction_of_the_Panama_Canal"
+    },
+    {
+      "title": "Wikipedia: Panama Canal expansion project",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal_expansion_project"
+    },
+    {
+      "title": "Wikipedia: Gatun Lake",
+      "url": "https://en.wikipedia.org/wiki/Gatun_Lake"
+    }
+  ]
+}
