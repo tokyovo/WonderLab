@@ -1,0 +1,209 @@
+{
+  "slug": "how-waves-break",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🌊",
+  "title": {
+    "en": "Why do waves break?",
+    "vi": "Vì sao sóng vỡ?"
+  },
+  "hook": {
+    "en": "A wave crosses the whole ocean. The water in it stays almost where it was.",
+    "vi": "Con sóng băng qua cả đại dương. Nhưng nước trong sóng gần như vẫn ở chỗ cũ."
+  },
+  "search": {
+    "en": [
+      "surf",
+      "beach",
+      "breaker",
+      "swell",
+      "surfing",
+      "rip current",
+      "foam"
+    ],
+    "vi": [
+      "bãi biển",
+      "sóng biển",
+      "lướt sóng",
+      "sóng lừng",
+      "dòng chảy xa bờ",
+      "bọt biển"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A surfer rides under the curling crest of a big blue wave in Tahiti",
+      "vi": "Một người lướt sóng dưới đỉnh sóng cuộn của con sóng xanh khổng lồ ở Tahiti"
+    },
+    "credit": "The Last Minute (Flickr)",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teahupoo1.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Far out at sea, a wave passes under a floating ball. What does the ball do?",
+      "vi": "Ngoài khơi xa, một con sóng đi qua dưới quả bóng đang nổi. Quả bóng sẽ làm gì?"
+    },
+    "choices": [
+      {
+        "en": "It races all the way to the beach with the wave",
+        "vi": "Lao theo con sóng vào tận bãi biển"
+      },
+      {
+        "en": "It moves in a circle, almost back to its spot",
+        "vi": "Đi một vòng rồi gần như về chỗ cũ"
+      },
+      {
+        "en": "It sinks to the bottom and stays there for good",
+        "vi": "Chìm xuống đáy rồi nằm luôn ở đó"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "A wave carries energy across the sea, but hardly any water.",
+      "vi": "Sóng mang năng lượng đi khắp biển, nhưng hầu như không mang nước theo."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A wave rolls across the sea. Does the water roll along too? No!\n\nImagine a ball floating far out. The wave lifts it up and a little forward. Then the ball sinks down and back again. In the end it is almost where it was.\n\nNear the beach, everything changes. The wave touches the bottom! It becomes slower and higher and higher. At last it is too steep. It tips over and crashes: splash! White foam runs up the sand.",
+      "explorer": "Most waves are made by the wind. It rubs over the water and pushes up small ripples. The stronger the wind, the longer it blows and the farther it can run over open water, the bigger the waves become.\n\nOut at sea, the water in a wave moves in circles. The deeper you go, the smaller the circles. At a depth of half the distance between two waves, there is almost nothing left to feel.\n\nNear the beach, the water gets shallow, and the circles hit the bottom. Now the wave slows down. The waves behind catch up, so they crowd together, and each one grows taller. When it is too steep, it breaks. Big waves break farther out, small ones closer to the beach.\n\nWatch out for rip currents! They pull swimmers out to sea. If one catches you, don't fight it. Swim along the beach first, then back at an angle.",
+      "adult": "Not every wave breaks in the same way. It depends above all on the sea floor.\n\nIf the bottom rises gently, the crest crumbles slowly, and white foam runs down the front. Such waves take a long time to break. If the bottom rises suddenly, for example at a reef, the crest shoots forward and falls in an arch. This makes the famous tube that surfers dream of. The wave gives off most of its energy in one blow. On very steep shores, the wave may hardly topple at all and simply surge up the beach.\n\nWhere do the big waves on a calm, sunny day come from? Usually from far away. A storm somewhere on the ocean has made them, and they travel on without any wind. Sailors call this swell. More than 60 years ago, the oceanographer Walter Munk wanted to know how far it can go. Helpers waited with measuring devices on islands across the Pacific, and a student waited on a beach in Alaska. The swell that arrived there had come from a storm near Heard Island, in the far south of the Indian Ocean. It had been traveling for about two weeks and had gone almost halfway around the Earth!",
+      "deep_dive": "Strictly speaking, a little water does move with the waves, because the circles do not quite close. But compared with the speed of the wave, that is very little. What travels is energy.\n\nYou can calculate from the bottom of the sea when a wave starts to change. As long as the water is deeper than half a wavelength, the wave does not notice the bottom. If two crests are 100 meters apart, that means 50 meters. When it gets shallower, the wave slows down. The time between two crests stays the same, so the crests move closer together. The energy is squeezed into a shorter stretch, and the wave has to rise. The lower part is slowed down, while the crest hurries on. In the end the crest overtakes its own foot.\n\nFor a long time, researchers mostly calculated as if waves were flat, like a drawing on paper: all moving in one direction. In the real sea, they come from several sides at once, for example in a hurricane. In 2024, a team published experiments in a round tank in Edinburgh where waves can be made from every direction. The result was a surprise. When waves meet from different sides, they can become twice as steep before they break. And some even keep growing after they have started to break. In an ordinary wave, there is no way back once it has a white cap.\n\nThis matters for wind turbines and platforms at sea. They were designed with the simpler picture in mind. The researchers warn that the highest waves could have been underestimated.\n\nSo a breaking wave is not just the end of a long journey. It is also a reminder that even something we watch every summer is not completely understood."
+    },
+    "vi": {
+      "kids": "Một con sóng lăn qua mặt biển. Nước có lăn theo không? Không đâu!\n\nBạn hãy tưởng tượng một quả bóng nổi ngoài khơi xa. Sóng nâng nó lên và đưa tới trước một chút. Rồi quả bóng hạ xuống và lùi lại. Cuối cùng, nó gần như về đúng chỗ cũ.\n\nGần bãi biển thì khác hẳn. Sóng chạm đáy rồi! Nó chậm lại và cao dần, cao dần. Đến lúc quá dốc, nó đổ nhào xuống: ầm! Bọt trắng xóa chạy lên bãi cát.",
+      "explorer": "Phần lớn sóng do gió tạo ra. Gió cọ vào mặt nước và làm nổi lên những gợn nhỏ. Gió càng mạnh, thổi càng lâu và chạy được càng xa trên mặt biển trống thì sóng càng lớn.\n\nNgoài khơi, nước trong sóng chuyển động theo vòng tròn. Càng xuống sâu, vòng tròn càng nhỏ. Ở độ sâu bằng một nửa khoảng cách giữa hai ngọn sóng, gần như không còn cảm thấy gì nữa.\n\nGần bờ, nước nông dần và những vòng tròn chạm đáy. Lúc này sóng chậm lại. Những con sóng phía sau dồn tới, đứng sát nhau hơn, và con nào cũng cao lên. Khi quá dốc, sóng vỡ. Sóng lớn vỡ ở xa bờ, sóng nhỏ vỡ gần bãi hơn.\n\nHãy cẩn thận với dòng chảy xa bờ! Nó kéo người bơi ra khơi. Nếu bị cuốn vào, bạn đừng cố bơi ngược lại nó. Hãy bơi dọc theo bờ trước, rồi mới bơi chéo vào.",
+      "adult": "Không phải con sóng nào cũng vỡ giống nhau. Điều đó phụ thuộc nhiều nhất vào đáy biển.\n\nNếu đáy thoai thoải, đỉnh sóng đổ từ từ, bọt trắng chảy xuống mặt trước. Sóng kiểu này vỡ khá lâu. Nếu đáy đột ngột nhô cao, chẳng hạn ở rạn san hô, đỉnh sóng vọt tới trước và rơi xuống thành hình vòm. Nhờ thế có chiếc \"ống sóng\" nổi tiếng mà dân lướt sóng mơ ước. Con sóng trút phần lớn năng lượng chỉ trong một cú. Ở bờ rất dốc, sóng có khi hầu như không đổ mà chỉ dâng ào lên bãi.\n\nVậy vào một ngày nắng đẹp lặng gió, những con sóng lớn từ đâu tới? Thường là từ rất xa. Một cơn bão ở đâu đó trên đại dương đã tạo ra chúng, rồi chúng cứ đi tiếp dù không còn gió. Người đi biển gọi đó là sóng lừng. Hơn 60 năm trước, nhà hải dương học Walter Munk muốn biết sóng lừng đi được bao xa. Các cộng sự mang máy đo chờ sẵn trên những hòn đảo khắp Thái Bình Dương, còn một sinh viên chờ ở bãi biển Alaska. Đợt sóng đến đó xuất phát từ một cơn bão gần đảo Heard, ở tận phía nam Ấn Độ Dương. Nó đã đi khoảng hai tuần và vượt gần nửa vòng Trái Đất!",
+      "deep_dive": "Nói cho thật chính xác thì cũng có một ít nước đi theo sóng, vì các vòng tròn không khép kín hoàn toàn. Nhưng so với tốc độ của sóng thì chẳng đáng là bao. Thứ thật sự di chuyển là năng lượng.\n\nDựa vào độ sâu, ta tính được khi nào sóng bắt đầu thay đổi. Chừng nào nước còn sâu hơn nửa bước sóng thì sóng chưa \"biết\" đến đáy. Nếu hai ngọn sóng cách nhau 100 mét, độ sâu ấy là 50 mét. Khi nước nông hơn, sóng chậm lại. Thời gian giữa hai ngọn sóng vẫn như cũ, nên các ngọn sóng xích lại gần nhau. Năng lượng bị dồn vào một quãng ngắn hơn, và sóng buộc phải cao lên. Phần dưới bị hãm lại trong khi đỉnh sóng vẫn lao tới. Cuối cùng, đỉnh sóng vượt qua chính chân của nó.\n\nSuốt một thời gian dài, các nhà nghiên cứu chủ yếu tính toán như thể sóng phẳng, giống một hình vẽ trên giấy: tất cả cùng đi về một hướng. Ở biển thật, sóng đến từ nhiều phía cùng lúc, chẳng hạn trong một cơn bão. Năm 2024, một nhóm nghiên cứu công bố các thí nghiệm trong một bể tròn ở Edinburgh, nơi có thể tạo sóng từ mọi hướng. Kết quả thật bất ngờ. Khi sóng từ nhiều phía gặp nhau, chúng có thể dốc gấp đôi rồi mới vỡ. Có con sóng còn tiếp tục lớn lên sau khi đã bắt đầu vỡ. Với sóng thông thường, một khi đỉnh đã bạc đầu thì không còn đường quay lại.\n\nĐiều này quan trọng đối với tua-bin gió và giàn khoan trên biển. Chúng được thiết kế theo cách hiểu đơn giản hơn. Nhóm nghiên cứu cảnh báo rằng những con sóng cao nhất có thể đã bị đánh giá thấp.\n\nVì vậy, một con sóng vỡ không chỉ là đoạn cuối của chuyến đi dài. Nó còn nhắc ta rằng ngay cả thứ mình ngắm mỗi mùa hè cũng chưa được hiểu hết."
+    }
+  },
+  "didYouKnow": {
+    "en": "Waves from a storm near Antarctica once traveled for about two weeks, until they reached a beach in Alaska!",
+    "vi": "Có lần, sóng từ một cơn bão gần châu Nam Cực đã đi khoảng hai tuần rồi tới tận một bãi biển ở Alaska!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "crest",
+        "vi": "đỉnh sóng"
+      },
+      "meaning": {
+        "en": "The highest part of a wave.",
+        "vi": "Phần cao nhất của con sóng."
+      }
+    },
+    {
+      "term": {
+        "en": "swell",
+        "vi": "sóng lừng"
+      },
+      "meaning": {
+        "en": "Waves that travel on far away from the storm that made them.",
+        "vi": "Sóng tiếp tục đi rất xa khỏi cơn bão đã tạo ra nó."
+      }
+    },
+    {
+      "term": {
+        "en": "energy",
+        "vi": "năng lượng"
+      },
+      "meaning": {
+        "en": "The power to move something or to change it.",
+        "vi": "Khả năng làm cho vật chuyển động hoặc thay đổi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to a wave near the beach?",
+        "vi": "Gần bãi biển, con sóng thay đổi thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It becomes slower and higher",
+          "vi": "Chậm lại và cao lên"
+        },
+        {
+          "en": "It becomes faster and flatter",
+          "vi": "Nhanh hơn và thấp hơn"
+        },
+        {
+          "en": "It turns around and swims away",
+          "vi": "Quay đầu bơi đi mất"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It touches the bottom, gets too steep and tips over.",
+        "vi": "Sóng chạm đáy, trở nên quá dốc rồi đổ xuống."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does the wave tip over at last?",
+        "vi": "Vì sao cuối cùng con sóng đổ xuống?"
+      },
+      "choices": [
+        {
+          "en": "A fish pushes it",
+          "vi": "Có con cá đẩy nó"
+        },
+        {
+          "en": "It is tired",
+          "vi": "Nó mệt"
+        },
+        {
+          "en": "It is too steep",
+          "vi": "Nó quá dốc"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It gets higher and steeper until it can no longer stand.",
+        "vi": "Nó cao lên và dốc dần đến khi không đứng vững được nữa."
+      }
+    }
+  ],
+  "related": [
+    "what-are-rogue-waves",
+    "how-wind-is-made",
+    "how-ocean-currents-flow"
+  ],
+  "sources": [
+    {
+      "title": "NOAA Ocean Service: Why does the ocean have waves?",
+      "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html"
+    },
+    {
+      "title": "University of Hawaii: Wave energy and wave changes with depth",
+      "url": "https://manoa.hawaii.edu/exploringourfluidearth/physical/waves/wave-energy-and-wave-changes-depth"
+    },
+    {
+      "title": "University of Hawaii: Wave and coast interactions",
+      "url": "https://manoa.hawaii.edu/exploringourfluidearth/physical/coastal-interactions/wave-coast-interactions"
+    },
+    {
+      "title": "Hawaii Public Radio: The most astonishing wave-tracking experiment ever",
+      "url": "https://www.hawaiipublicradio.org/2014-07-12/the-most-astonishing-wave-tracking-experiment-ever"
+    },
+    {
+      "title": "University of Manchester: Ocean waves grow way beyond known limits (2024)",
+      "url": "https://www.manchester.ac.uk/about/news/ocean-waves-grow-way-beyond-known-limits-new-research-finds/"
+    },
+    {
+      "title": "NOAA Ocean Service: What is a rip current?",
+      "url": "https://oceanservice.noaa.gov/facts/ripcurrent.html"
+    },
+    {
+      "title": "Wikipedia: Breaking wave",
+      "url": "https://en.wikipedia.org/wiki/Breaking_wave"
+    },
+    {
+      "title": "Wikipedia: Wind wave",
+      "url": "https://en.wikipedia.org/wiki/Wind_wave"
+    }
+  ]
+}
