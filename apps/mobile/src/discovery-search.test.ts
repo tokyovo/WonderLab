@@ -188,6 +188,14 @@ describe("filterDiscoveries", () => {
       expect(look("con người")).toEqual(["microscope"]);
     });
 
+    it("knows the older spelling of a word", () => {
+      const genes = discoveryCard(sampleDiscovery("genes", { title: { en: "Xx", vi: "DNA là gì?" } }));
+      const cars = discoveryCard(sampleDiscovery("cars", { title: { en: "Xx", vi: "Ô tô chạy ra sao?" } }));
+      const find = (query: string) => filterDiscoveries([genes, cars], { query, category: "all" }).map((each) => each.slug);
+      expect(find("ADN")).toEqual(["genes"]);
+      expect(find("xe hơi")).toEqual(["cars"]);
+    });
+
     it("keeps small words small when they have their accents", () => {
       expect(look("chó")).toEqual(["dogs", "wolves"]);
       expect(look("cho sao thổ")).toEqual(["bath"]);
