@@ -143,6 +143,57 @@ describe("filterDiscoveries", () => {
     });
   });
 
+  describe("typed without accents", () => {
+    const card = (slug: string, vi: string, hook: string, search?: string) =>
+      discoveryCard(sampleDiscovery(slug, { title: { en: "Xx", vi }, hook: { en: "Xx.", vi: hook }, ...(search ? { search: { en: ["x1", "x2", "x3", "x4"], vi: [search, "y1", "y2", "y3"] } } : {}) }));
+    const some = [
+      card("bath", "Cho Sao Thổ đi tắm", "Khi nước đủ rộng."),
+      card("microscope", "Kính hiển vi", "Con người nhìn rõ hơn khi có nó."),
+      card("wolves", "Sói đi săn", "Cả đàn.", "con chó"),
+      card("dogs", "Chó vẫy đuôi", "Vui hay lo?"),
+      card("nazca", "Đường Nazca", "Rất dài.", "khỉ"),
+      card("fish-rain", "Mưa cá", "Sao cá lại ở trên trời?"),
+      card("mammoths", "Voi ma mút lông xoăn", "Kỷ băng hà."),
+      card("saucers", "Đám mây như đĩa bay", "Lạ thật."),
+      card("sound", "Tiếng nổ siêu thanh", "Ầm!", "máy bay"),
+      card("salt-tree", "Loài cây toát ra muối", "Nước ở biển thì mặn."),
+      card("springs", "Suối nóng", "Có đất, có lửa, lại có động vật."),
+      card("tsunami", "Sóng thần", "Đáy biển rung.", "động đất"),
+    ];
+    const look = (query: string): string[] => filterDiscoveries(some, { query, category: "all" }).map((each) => each.slug);
+
+    it("finds what the question means, like the one with accents", () => {
+      for (const query of ["vì sao trời mưa", "vi sao troi mua"]) expect(look(query)).toEqual(["fish-rain"]);
+      for (const query of ["nước biển mặn", "nuoc bien man", "vi sao nuoc bien lai man"]) expect(look(query)).toEqual(["salt-tree"]);
+      expect(look("vi sao lai co dong dat")[0]).toBe("tsunami");
+    });
+
+    it("needs the two words of a phrase together", () => {
+      expect(look("ha long")).toEqual([]);
+      expect(look("may bay")).toEqual(["sound", "saucers"]);
+    });
+
+    it("puts another word before a small one that looks the same", () => {
+      expect(look("cho")).toEqual(["dogs", "wolves", "bath"]);
+      expect(look("khi")[0]).toBe("nazca");
+    });
+
+    it("takes what follows con for a thing", () => {
+      expect(look("con cho").slice(0, 2)).toEqual(["wolves", "dogs"]);
+      expect(look("con khi")[0]).toBe("nazca");
+    });
+
+    it("keeps small words small when they have their accents", () => {
+      expect(look("chó")).toEqual(["dogs", "wolves"]);
+      expect(look("cho sao thổ")).toEqual(["bath"]);
+    });
+
+    it("does not take the English has for ha", () => {
+      const giraffe = discoveryCard(sampleDiscovery("giraffe", { title: { en: "It has a long neck", vi: "Cổ dài" } }));
+      expect(filterDiscoveries([giraffe], { query: "ha long", category: "all" })).toEqual([]);
+    });
+  });
+
   it("gets ready a few cards at a time", () => {
     const many = Array.from({ length: 60 }, (_, i) => discoveryCard(sampleDiscovery(`card-${i}`)));
     expect([1, 2, 3, 4].map(() => prepareCards(many))).toEqual([true, true, false, false]);

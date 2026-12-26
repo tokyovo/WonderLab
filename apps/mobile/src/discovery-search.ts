@@ -14,10 +14,16 @@ const QUESTION = new RegExp(` (${[QUESTIONS, ...PLAIN_QUESTIONS, "how|why|what|w
 const markQuestions = (text: string) => text.replace(QUESTION, (words) => words.replaceAll(" ", ` ${MARK}`));
 
 // Small words that people type around the one they mean: "why do we sleep".
-const SMALL_VI = "ta|chúng|mình|bạn|tôi|em|có|là|thì|mà|và|của|cho|được|bị|lại|hay|những|các|một|con|cái|chiếc|thế|vậy|nhỉ|về";
+const SMALL_VI = "ta|chúng|mình|bạn|tôi|em|có|là|thì|mà|và|của|cho|được|bị|lại|hay|những|các|một|con|cái|chiếc|thế|vậy|nhỉ|về|khi";
 const SMALL_EN = "a|an|the|is|are|am|was|were|be|do|does|did|can|could|will|would|we|you|i|my|our|your|me|it|its|they|their|of|in|on|to|for|with|about|from|and|have|has|get|s|t|re";
 // "Không" also closes a question ("cá có ngủ không"), and elsewhere it is "not" or "air".
-const SMALL = new RegExp(` (?:${MARK}[^ ]+|không(?= $)|khong(?= $)|${SMALL_VI}|${withoutAccents(SMALL_VI)}|${SMALL_EN})(?= )`, "g");
+// What follows "con" or "cái" is a thing, so "con cho" is a dog (chó) and not "for".
+const COUNTED = "con|cái|cai|chiếc|chiec";
+const SMALL = new RegExp(`(?<! (?:${COUNTED})(?= [a-z]+ )) (?:${MARK}[^ ]+|không(?= $)|khong(?= $)|${SMALL_VI}|${withoutAccents(SMALL_VI)}|${SMALL_EN})(?= )`, "g");
+// Small words that have no accent of their own. Typed alone, "cho" can be "chó" too.
+const BARE = SMALL_VI.split("|").filter((word) => withoutAccents(word) === word);
+const COUNTS_BARE = new RegExp(`^ (?:${COUNTED}) (?:${BARE.join("|")}) $`);
+const BARE_WORD = new RegExp(` (${BARE.join("|")})(?= )`, "g");
 
 // Each text has a space around every word. Search words have a bar between
 // them, so no match runs from one into the next.
@@ -64,6 +70,8 @@ export function prepareCards(cards: readonly DiscoveryCard[], many = 25): boolea
 
 // "Cat" is as good as "cats", in both directions.
 function englishForms(word: string): string {
+  // "Ha" is no English word to make "has" of.
+  if (word.length < 3) return word;
   const forms = [word, `${word}s`, `${word}es`];
   if (word.endsWith("y")) forms.push(`${word.slice(0, -1)}ies`);
   if (word.length > 3 && word.endsWith("s")) forms.push(word.slice(0, -1));
@@ -82,6 +90,9 @@ type Asked = {
   readonly needle: string;
   // One or two letters begin far too many words.
   readonly short: boolean;
+  readonly many: number;
+  // The small Vietnamese word that this is, when it is nothing more.
+  readonly bare: string | null;
 };
 
 const MIN_WORD_START = 3;
@@ -90,12 +101,13 @@ function askedFor(text: string): Asked {
   const words = text.trim().split(" ");
   const last = words.at(-1) ?? "";
   // "Bong bóng" (balloon) is not in every text with one "bóng".
-  const repeats = new Set(words).size < words.length;
+  const different = [...new Set(words)];
+  const doubled = words.length > 1 && different.length === 1;
   const whole = (form: (word: string) => string): Finder => {
     const all = new RegExp(` ${words.map(form).join(" ")}(?= )`);
-    const apart = words.map((word) => new RegExp(` ${form(word)}(?= )`));
+    const apart = different.map((word) => new RegExp(` ${form(word)}(?= )`));
     const together = (text: string) => all.test(text);
-    return { together, each: repeats ? together : (text) => apart.every((word) => word.test(text)) };
+    return { together, each: doubled ? together : (text) => apart.every((word) => word.test(text)) };
   };
   const starts = words.map((word, i) => (i === words.length - 1 || word.length >= MIN_WORD_START ? ` ${word}` : ` ${word} `));
   const longest = words.reduce((a, b) => (b.length > a.length ? b : a));
@@ -105,6 +117,8 @@ function askedFor(text: string): Asked {
     // Without the letters that englishForms may take away.
     needle: `${withoutAccents(longest).replace(/(.{2}.*?)(?:ies|es|s|y)$/, "$1")}`,
     short: last.length < MIN_WORD_START,
+    many: words.length,
+    bare: words.length === 1 && BARE.includes(last) ? last : null,
   };
 }
 
@@ -119,14 +133,16 @@ function placeOf({ title, words, hook, label }: Fields, { together, each }: Find
 }
 
 // The same without accents, where a Vietnamese syllable looks like many others.
-// So the words count only next to each other, or all in the title or in one
-// search word.
-function placeInOne({ title, words, hook, label }: Fields, { together, each }: Finder): number | null {
+// So words next to each other come first. Apart, they count in the title or in
+// one search word, and anywhere on the card only when the query says enough.
+function placeFolded({ title, words, hook, label }: Fields, { together, each }: Finder, anywhere: boolean): number | null {
   if (together(title)) return 0;
-  if (each(title)) return 1;
-  if (together(words) || words.split("|").some(each)) return 2;
+  if (together(words)) return 2;
+  if (words.split("|").some(each)) return 3;
   if (together(hook)) return 4;
-  return together(label) ? 5 : null;
+  if (each(title)) return 5;
+  if (together(label)) return 6;
+  return anywhere && each(title + words + hook + label) ? 7 : null;
 }
 
 // "Any" is for a query without accents. "Wrong" leaves out the ones it has.
@@ -138,12 +154,22 @@ const NOWHERE: Finder["each"] = () => false;
 // these the accents as typed before other ones. Then the place decides.
 const STEP = 10;
 
-function scoreText({ locale, exact, folded }: CardText, asked: Asked, accents: Accents): number | null {
+function scoreText({ locale, exact, folded }: CardText, asked: Asked, accents: Accents, anywhere: boolean): number | null {
+  if (accents === "any" && asked.bare !== null && locale === "vi") {
+    // "Chó" in a title or a search word comes before the small word "cho".
+    const others = (text: string) => withoutAccents(text.replace(BARE_WORD, ` ${MARK}$1`));
+    const { together } = asked.whole.vi;
+    if (together(others(exact.title))) return -STEP;
+    if (together(others(exact.words))) return -STEP + 2;
+  }
+  // Vietnamese typed without accents is not what the card has, so "con" and
+  // "khi" (when) somewhere on a card are no "con khỉ" (monkey).
+  const as = (finder: Finder): Finder => (accents === "any" && locale === "vi" && asked.many > 1 ? { ...finder, each: NOWHERE } : finder);
   const tries: readonly (() => number | null)[] = [
-    () => (accents === "wrong" ? null : placeOf(exact, asked.whole[locale])),
-    () => (accents === "as typed" ? null : placeInOne(folded, asked.whole[locale])),
-    () => (accents === "wrong" ? null : placeOf(exact, asked.start)),
-    () => (accents === "any" ? placeInOne(folded, { ...asked.start, each: NOWHERE }) : null),
+    () => (accents === "wrong" ? null : placeOf(exact, as(asked.whole[locale]))),
+    () => (accents === "as typed" ? null : placeFolded(folded, asked.whole[locale], accents === "any" && anywhere)),
+    () => (accents === "wrong" ? null : placeOf(exact, as(asked.start))),
+    () => (accents === "any" ? placeFolded(folded, { ...asked.start, each: NOWHERE }, false) : null),
   ];
   for (const [step, place] of tries.entries()) {
     const found = place();
@@ -156,7 +182,7 @@ const FIRST_START = 2 * STEP;
 
 type Found<T> = readonly { readonly card: T; readonly score: number }[];
 
-function find<T extends DiscoveryCard>(cards: readonly T[], text: string, accents: Accents, marks: boolean): Found<T> {
+function find<T extends DiscoveryCard>(cards: readonly T[], text: string, accents: Accents, { marks = true, anywhere = false } = {}): Found<T> {
   const asked = askedFor(text);
   const needles = marks ? [` ${asked.needle}`] : [` ${asked.needle}`, ` ${MARK}${asked.needle}`];
   const found = cards.flatMap((card) => {
@@ -164,7 +190,7 @@ function find<T extends DiscoveryCard>(cards: readonly T[], text: string, accent
     for (const each of indexCard(card)) {
       const { title, words, hook, label } = each.folded;
       if (!needles.some((needle) => title.includes(needle) || words.includes(needle) || hook.includes(needle) || label.includes(needle))) continue;
-      const score = scoreText(marks ? each : withoutMarks(each), asked, accents);
+      const score = scoreText(marks ? each : withoutMarks(each), asked, accents, anywhere);
       if (score !== null && (best === null || score < best)) best = score;
     }
     return best === null ? [] : [{ card, score: best }];
@@ -191,15 +217,18 @@ function findBest<T extends DiscoveryCard>(cards: readonly T[], query: string): 
     const bare = accents === "wrong" ? withoutAccents : (same: string) => same;
     const marked = bare(markQuestions(text));
     const rest = bare(markQuestions(text).replace(SMALL, ""));
-    const more = rest.trim() !== "" && rest !== marked ? () => find(cards, rest, accents, true) : () => [];
-    const found = find(cards, marked, accents, true);
+    const more = rest.trim() !== "" && rest !== marked ? () => find(cards, rest, accents, { anywhere: true }) : () => [];
+    // Without accents, two words alone are a phrase and must stand together, or
+    // "ha long" finds the hair (lông) of a mammoth. A longer query says enough.
+    const found = find(cards, marked, accents, { anywhere: rest === marked && marked.trim().split(" ").length > 2 });
     // A question also shows what its own words find, after what has all of it.
-    if (marked.includes(MARK)) {
+    // So does "con cho", where one card may say "con chó" and the next just "chó".
+    if (marked.includes(MARK) || (accents === "any" && COUNTS_BARE.test(marked))) {
       const known = new Set(found.map(({ card }) => card));
       return [...found, ...more().filter(({ card }) => !known.has(card)).map(({ card, score }) => ({ card, score: score + 4 * STEP }))];
     }
     if (found.length > 0) return found;
-    const unmarked = find(cards, bare(text), accents, false);
+    const unmarked = find(cards, bare(text), accents, { marks: false });
     return unmarked.length > 0 ? unmarked : more();
   };
   if (withoutAccents(typed) === typed) return read(typed, "any");
