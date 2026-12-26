@@ -26,7 +26,8 @@ const SPELLINGS: readonly (readonly [string, string])[] = [
   ["tonne(s?)", "metric ton$1"],
   ["per cent", "percent"],
   ["petrol", "gasoline"],
-  ["(re)?analyse([sd]?)", "$1analyze$2"],
+  // Not "analyses", which is mostly the plural of analysis.
+  ["(re)?analyse(d?)", "$1analyze$2"],
   ["(\\w*(?:real|recogn|organ|vapor|vapour|ion|crystall|magnet|special|memor|apolog|pressur|steril|fertil|hypnot|neutral))is(e[sd]?|ing|ations?)", "$1iz$2"],
 ];
 

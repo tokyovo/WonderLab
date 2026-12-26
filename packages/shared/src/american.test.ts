@@ -17,6 +17,6 @@ it.each(["The brain researcher William Grey Walter", "He named him David Greybea
   expect(americanIssues(text)).toEqual([]);
 });
 
-it.each(["A surprise: the noise rises.", "Four hours, your tour, a source, the hourglass.", "A thermometer and a parameter", "The minimum exercise", "A cancellation and an excellent traveler", "It smelled like burnt powder.", "The ion is precise."])("has nothing to say about: %s", (text) => {
+it.each(["A surprise: the noise rises.", "Four hours, your tour, a source, the hourglass.", "A thermometer and a parameter", "The minimum exercise", "A cancellation and an excellent traveler", "It smelled like burnt powder.", "The ion is precise.", "Two new analyses agree."])("has nothing to say about: %s", (text) => {
   expect(americanIssues(text)).toEqual([]);
 });
