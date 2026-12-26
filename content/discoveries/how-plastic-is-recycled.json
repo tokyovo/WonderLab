@@ -1,0 +1,204 @@
+{
+  "slug": "how-plastic-is-recycled",
+  "category": "science",
+  "color": "earth",
+  "icon": "♻️",
+  "title": {
+    "en": "How Is Plastic Recycled?",
+    "vi": "Nhựa được tái chế thế nào?"
+  },
+  "hook": {
+    "en": "A machine can shine light on trash and tell which plastic is which!",
+    "vi": "Có cỗ máy chiếu ánh sáng vào rác là biết ngay đó là loại nhựa nào!"
+  },
+  "search": {
+    "en": [
+      "trash",
+      "garbage",
+      "bottle",
+      "waste",
+      "sorting",
+      "reuse",
+      "environment"
+    ],
+    "vi": [
+      "rác thải",
+      "rác nhựa",
+      "chai nhựa",
+      "phân loại rác",
+      "ve chai",
+      "môi trường",
+      "đồng nát"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of old bottles, a heap of plastic flakes and a red fleece jacket, joined by arrows. Above, a lamp shines on trash on a belt",
+      "vi": "Hình vẽ chai cũ, đống vụn nhựa và chiếc áo nỉ đỏ, nối với nhau bằng mũi tên. Phía trên, đèn chiếu vào rác trên băng chuyền"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What are many old drink bottles turned into?",
+      "vi": "Nhiều chai nước cũ được biến thành gì?"
+    },
+    "choices": [
+      {
+        "en": "Fluffy sweaters",
+        "vi": "Áo nỉ mềm"
+      },
+      {
+        "en": "Window glass",
+        "vi": "Kính cửa sổ"
+      },
+      {
+        "en": "Garden soil",
+        "vi": "Đất trồng cây"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Melted bottles can be pulled into fine threads, and the threads make fleece.",
+      "vi": "Chai nung chảy có thể kéo thành sợi mảnh, và sợi ấy dệt thành vải nỉ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You drop an empty bottle into the recycling bin. Then its journey begins!\n\nFirst the trash is sorted. A machine shines light on each piece and sees what it is made of. Puff! A blast of air blows the bottles to one side.\n\nNow they are chopped into little flakes and washed. The flakes are melted, and from them come new things. Perhaps another bottle. Perhaps threads for a fluffy sweater!\n\nBut not all plastic can be used again. That is why it is even better to fill your bottle again and again.",
+      "explorer": "Plastic is not simply plastic. The bottle, its cap, and the yogurt cup are made of different kinds, and mixed together they make a poor, crumbly material. So sorting comes first.\n\nMachines help with this. They shine invisible infrared light on the trash. Each plastic throws it back in its own way, and in a flash a jet of air pushes the piece onto the right belt. Black plastic is tricky, because it swallows the light.\n\nAfter that everything is ground into flakes and washed. In water, some kinds float and others sink, which separates bottle and cap. The clean flakes are melted and turned into something new.\n\nOn many things you can see a triangle with a number from 1 to 7. It looks like a promise that the thing will be recycled. But it only tells you the kind of plastic!\n\nHow much really gets a second life? Less than many people think: only a small part of all plastic.",
+      "adult": "Of all the plastic waste produced in the world up to 2015, about 9 percent was recycled. Around 12 percent was burned, and the rest ended up in landfills or in nature. These are estimates, but they show the scale.\n\nIt has improved only slowly. According to a study by Tsinghua University, 9.5 percent of the plastic made in 2022 came from old plastic. About 28 percent of that year's waste was sorted for recycling, but only half of this was really recycled in the end.\n\nFor some things it works far better. In the United States 8.7 percent of all plastic was recycled in 2018, but 29 percent of the bottles. Where you pay a deposit and get it back, as in several European countries, an average of 86 percent of the bottles are returned.\n\nIn Vietnam, people who go from house to house buying scrap are a familiar sight. How much is recycled there is not certain: a study by the World Bank Group arrives at 33 percent for the common plastics, while a newspaper report from 2025 names 27 percent.\n\nThe best-known product of old bottles is fleece. This gives them a second life, but at a lower quality. Each time that happens, the plastic becomes harder to use again, until one day it ends up in the trash after all.",
+      "deep_dive": "The usual method is mechanical: sort, grind, wash, melt, and press into shape. It is cheap and saves energy, but every round leaves traces. The long chains of molecules are damaged, and the plastic becomes weaker. Dyes and additives cannot be removed. Often it is therefore mixed with new material, or it becomes something simpler, such as fibers or flowerpots. This is called downcycling.\n\nMuch depends on purity. The type used for drink bottles, PET, melts at a high temperature, and even small amounts of a foreign plastic break down in it and spoil the batch. Near-infrared sensors tell the types apart, but they fail with black objects and with packaging made of several layers glued together. Yet such layers are popular, since they keep food fresh.\n\nChemical recycling goes further. It takes the chains apart into their building blocks, from which plastic as good as new can be made. In principle this would work again and again. In practice it needs a great deal of energy and clean waste, and so far it plays a small role.\n\nThen there is the economy. When oil is cheap, new plastic is cheap, and recycling pays less. During the COVID-19 pandemic this was one of the reasons why the trade in plastic waste shrank for a time.\n\nAnd the number in the triangle? It was introduced by the American plastics industry in 1988 to help with sorting. It is a code for the material and says nothing about whether anyone recycles it in your town.\n\nEven perfect recycling would not solve everything, because demand keeps growing. Specialists therefore speak of an order: first avoid, then reuse, and only then recycle."
+    },
+    "vi": {
+      "kids": "Bạn bỏ chiếc chai rỗng vào thùng rác tái chế. Thế là chuyến đi của nó bắt đầu!\n\nTrước hết, rác được phân loại. Một cỗ máy chiếu ánh sáng vào từng món và biết nó làm bằng gì. Phụt! Một luồng hơi thổi mấy cái chai sang một bên.\n\nTiếp theo, chai được băm thành vụn nhỏ và rửa sạch. Vụn nhựa được nung chảy rồi làm thành đồ mới. Có thể là một cái chai khác. Có thể là sợi để dệt áo nỉ mềm mại!\n\nNhưng không phải loại nhựa nào cũng dùng lại được. Vì thế, tốt hơn nữa là bạn cứ rót đầy chiếc bình của mình, hết lần này đến lần khác.",
+      "explorer": "Không phải nhựa nào cũng giống nhau. Cái chai, cái nắp và hộp sữa chua làm từ những loại khác nhau, trộn lẫn vào thì thành thứ vật liệu kém, dễ vụn. Vì vậy việc đầu tiên là phân loại.\n\nMáy móc giúp làm việc đó. Chúng chiếu tia hồng ngoại vô hình vào rác. Mỗi loại nhựa hắt tia này trở lại theo cách riêng, và chỉ trong chớp mắt, một luồng hơi đẩy món đồ sang đúng băng chuyền. Nhựa đen thì khó, vì nó nuốt mất ánh sáng.\n\nSau đó tất cả được nghiền thành vụn và rửa sạch. Trong nước, có loại nổi, có loại chìm, nhờ vậy tách được chai với nắp. Vụn sạch được nung chảy và làm thành thứ mới.\n\nTrên nhiều món đồ, bạn sẽ thấy một hình tam giác có số từ 1 đến 7. Trông nó như lời hứa rằng món đồ sẽ được tái chế. Nhưng nó chỉ cho biết loại nhựa mà thôi!\n\nVậy bao nhiêu nhựa thật sự có cuộc đời thứ hai? Ít hơn nhiều người nghĩ: chỉ một phần nhỏ trong tất cả.",
+      "adult": "Trong toàn bộ rác nhựa mà thế giới thải ra cho đến năm 2015, khoảng 9 phần trăm được tái chế. Khoảng 12 phần trăm bị đốt, phần còn lại nằm ở bãi chôn lấp hoặc ngoài thiên nhiên. Đây là những con số ước tính, nhưng chúng cho thấy quy mô của vấn đề.\n\nTình hình chỉ cải thiện chậm chạp. Theo một nghiên cứu của Đại học Thanh Hoa (Trung Quốc), 9,5 phần trăm lượng nhựa sản xuất năm 2022 được làm từ nhựa cũ. Khoảng 28 phần trăm rác nhựa của năm đó được phân loại để tái chế, nhưng rốt cuộc chỉ một nửa số này thật sự được tái chế.\n\nVới một số món đồ thì kết quả tốt hơn hẳn. Ở Mỹ, năm 2018 có 8,7 phần trăm rác nhựa được tái chế, nhưng riêng chai thì là 29 phần trăm. Ở những nơi người mua đặt cọc rồi được trả lại tiền, như tại một số nước châu Âu, trung bình 86 phần trăm số chai quay trở về.\n\nỞ Việt Nam, người đi mua ve chai, đồng nát là hình ảnh quen thuộc. Tỉ lệ tái chế là bao nhiêu thì chưa chắc chắn: một nghiên cứu của Nhóm Ngân hàng Thế giới đưa ra 33 phần trăm đối với các loại nhựa phổ biến, còn một bài báo năm 2025 nêu con số 27 phần trăm.\n\nSản phẩm quen thuộc nhất từ chai cũ là vải nỉ. Nhờ đó chai có cuộc đời thứ hai, nhưng chất lượng thấp hơn. Mỗi lần như vậy, nhựa lại khó dùng tiếp hơn, cho đến một ngày nó vẫn nằm trong bãi rác.",
+      "deep_dive": "Phương pháp thông thường là tái chế cơ học: phân loại, nghiền, rửa, nung chảy và ép thành hình. Cách này rẻ và tiết kiệm năng lượng, nhưng mỗi vòng đều để lại dấu vết. Các chuỗi phân tử dài bị hư hại, và nhựa yếu đi. Phẩm màu và phụ gia thì không lấy ra được. Vì vậy người ta thường trộn nó với nhựa mới, hoặc làm thành những thứ đơn giản hơn như sợi hay chậu hoa. Kiểu tái chế này gọi là tái chế giảm cấp.\n\nĐộ tinh khiết là điều quyết định. Nhựa PET dùng làm chai nước nóng chảy ở nhiệt độ cao, và chỉ một lượng nhỏ nhựa lạ phân hủy trong đó cũng làm hỏng cả mẻ. Cảm biến cận hồng ngoại phân biệt được các loại, nhưng chịu thua trước đồ màu đen và bao bì gồm nhiều lớp dán vào nhau. Thế mà bao bì nhiều lớp lại được ưa chuộng, vì giữ thực phẩm tươi lâu.\n\nTái chế hóa học đi xa hơn. Nó tháo các chuỗi ra thành từng viên gạch ban đầu, từ đó có thể làm ra nhựa tốt như mới. Về nguyên tắc, có thể lặp lại mãi. Trên thực tế, cách này cần rất nhiều năng lượng và rác phải sạch, nên đến nay vai trò của nó còn nhỏ.\n\nRồi còn chuyện kinh tế. Khi dầu rẻ, nhựa mới cũng rẻ, và việc tái chế ít lãi hơn. Trong đại dịch COVID-19, đó là một trong những lí do khiến việc buôn bán rác nhựa giảm đi một thời gian.\n\nCòn con số trong hình tam giác thì sao? Ngành nhựa Mỹ đưa nó vào sử dụng năm 1988 để giúp việc phân loại. Đó là mã của vật liệu, không hề cho biết ở nơi bạn sống có ai tái chế nó hay không.\n\nNgay cả tái chế hoàn hảo cũng không giải quyết được tất cả, vì nhu cầu cứ tăng mãi. Do đó giới chuyên môn nói đến một thứ tự: trước hết là hạn chế dùng, sau đó là dùng lại, rồi mới đến tái chế."
+    }
+  },
+  "didYouKnow": {
+    "en": "The number in the triangle on plastic only names the kind of plastic!",
+    "vi": "Con số trong hình tam giác trên đồ nhựa chỉ cho biết đó là loại nhựa nào!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sort",
+        "vi": "phân loại"
+      },
+      "meaning": {
+        "en": "To put things that belong together in groups.",
+        "vi": "Xếp những thứ cùng loại vào từng nhóm."
+      }
+    },
+    {
+      "term": {
+        "en": "flake",
+        "vi": "vụn"
+      },
+      "meaning": {
+        "en": "A small, thin, flat piece.",
+        "vi": "Mẩu nhỏ, mỏng và dẹt."
+      }
+    },
+    {
+      "term": {
+        "en": "fleece",
+        "vi": "vải nỉ"
+      },
+      "meaning": {
+        "en": "Soft, fluffy cloth that keeps you warm.",
+        "vi": "Vải mềm, xù bông, giữ ấm cho bạn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does the machine know which plastic it sees?",
+        "vi": "Làm sao máy biết đó là loại nhựa nào?"
+      },
+      "choices": [
+        {
+          "en": "It asks the bottle for its name",
+          "vi": "Nó hỏi tên cái chai"
+        },
+        {
+          "en": "It tastes a little corner",
+          "vi": "Nó nếm thử một góc"
+        },
+        {
+          "en": "It shines light on it",
+          "vi": "Nó chiếu ánh sáng vào"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Each kind of plastic throws the light back in its own way.",
+        "vi": "Mỗi loại nhựa hắt ánh sáng trở lại theo cách riêng."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to the bottles after sorting?",
+        "vi": "Sau khi phân loại, chai được làm gì?"
+      },
+      "choices": [
+        {
+          "en": "They are buried in a flower bed",
+          "vi": "Chúng được chôn trong bồn hoa"
+        },
+        {
+          "en": "They are chopped and washed",
+          "vi": "Chúng được băm nhỏ và rửa sạch"
+        },
+        {
+          "en": "They are painted gold",
+          "vi": "Chúng được sơn màu vàng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Clean little flakes are easy to melt and turn into something new.",
+        "vi": "Vụn nhỏ và sạch thì dễ nung chảy để làm thành thứ mới."
+      }
+    }
+  ],
+  "related": [
+    "how-plastic-is-made",
+    "how-washing-machines-clean",
+    "how-oil-formed",
+    "how-steel-is-made"
+  ],
+  "sources": [
+    {
+      "title": "Tsinghua University: Study of the world's plastic in 2022 (in Chinese)",
+      "url": "https://www.tsinghua.edu.cn/info/1182/118173.htm"
+    },
+    {
+      "title": "US EPA: Plastics, material-specific data",
+      "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data"
+    },
+    {
+      "title": "VnEconomy: Báo cáo của IFC về nhựa ở Việt Nam",
+      "url": "https://vneconomy.vn/kinh-te-viet-nam-dang-lang-phi-2-2-2-9-ty-usd-nam-gia-tri-vat-lieu-nhua-da-qua-su-dung.htm"
+    },
+    {
+      "title": "Đại biểu Nhân dân: Rác thải nhựa gia tăng",
+      "url": "https://daibieunhandan.vn/rac-thai-nhua-gia-tang-viet-nam-day-manh-kiem-soat-10400991.html"
+    },
+    {
+      "title": "Wikipedia: Plastic recycling",
+      "url": "https://en.wikipedia.org/wiki/Plastic_recycling"
+    },
+    {
+      "title": "Wikipedia: PET bottle recycling",
+      "url": "https://en.wikipedia.org/wiki/PET_bottle_recycling"
+    },
+    {
+      "title": "Wikipedia: Resin identification code",
+      "url": "https://en.wikipedia.org/wiki/Resin_identification_code"
+    }
+  ]
+}
