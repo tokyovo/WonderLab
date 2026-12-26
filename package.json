@@ -17,7 +17,7 @@
     "content:sync": "node scripts/sync-content.mjs",
     "lint": "node scripts/sync-content.mjs --check && eslint packages/shared/src apps/api/src apps/api/scripts apps/web/src apps/mobile/src apps/mobile/scripts scripts",
     "test": "pnpm -r test",
-    "build": "pnpm -r build",
+    "build": "pnpm --filter !@wonderlab/api -r build && pnpm --filter @wonderlab/api build",
     "verify": "node scripts/verify.mjs"
   },
   "devDependencies": {
