@@ -1,0 +1,211 @@
+{
+  "slug": "how-solar-sails-work",
+  "category": "space",
+  "color": "sky",
+  "icon": "⛵",
+  "title": {
+    "en": "How Do Solar Sails Work?",
+    "vi": "Buồm mặt trời hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "There is no wind in space, yet a few ships have sailed there.",
+    "vi": "Trong vũ trụ không có gió, vậy mà đã có vài con tàu giương buồm ở đó."
+  },
+  "search": {
+    "en": [
+      "light pressure",
+      "IKAROS",
+      "LightSail",
+      "spacecraft",
+      "sunlight",
+      "photon",
+      "Venus"
+    ],
+    "vi": [
+      "áp suất ánh sáng",
+      "IKAROS",
+      "LightSail",
+      "tàu vũ trụ",
+      "ánh nắng",
+      "photon",
+      "Sao Kim"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Artist's impression of a spacecraft with four shiny triangular sails, together forming a big square, high above the Earth",
+      "vi": "Hình họa sĩ vẽ con tàu vũ trụ có bốn cánh buồm tam giác sáng bóng ghép thành hình vuông lớn, bay cao trên Trái Đất"
+    },
+    "credit": "NASA/Aero Animation/Ben Schweighart",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/ACS3_SolarSailTurntable_right"
+  },
+  "guess": {
+    "question": {
+      "en": "In 2010, the Japanese ship IKAROS turned its huge sail without using any fuel. How?",
+      "vi": "Năm 2010, tàu IKAROS của Nhật xoay cánh buồm khổng lồ mà không tốn chút nhiên liệu nào. Bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "It pulled on long ropes at the corners",
+        "vi": "Kéo những sợi dây dài ở góc buồm"
+      },
+      {
+        "en": "It made some patches less shiny",
+        "vi": "Làm vài chỗ trên buồm bớt bóng"
+      },
+      {
+        "en": "It folded half of the sail away",
+        "vi": "Gấp một nửa cánh buồm lại"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Light pushes a shiny patch harder than a dull one. So one side of the sail got a stronger push, and the sail turned.",
+      "vi": "Ánh sáng đẩy chỗ bóng mạnh hơn chỗ mờ. Thế là một bên buồm bị đẩy mạnh hơn và cánh buồm xoay đi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Did you know that light can push? You cannot feel it, because the push is so tiny.\n\nBut in space, nothing holds you back. So people built a ship with a giant sail. It is shiny like a mirror and thinner than paper. Sunlight bounces off the sail and pushes the ship. It needs no fuel!\n\nThe ship IKAROS from Japan sailed like this past the planet Venus. Shiny patches get a bigger push than dull ones. So it made some patches dull, and the sail turned!",
+      "explorer": "Light is made of tiny packets called photons. They have no mass, but they still carry a push. When photons hit a mirror, they push it once as they arrive and once more as they bounce off.\n\nIn 2010, Japan sent out IKAROS. Its square sail was 14 meters long on each side and only 0.0075 millimeters thick. The ship spun around so that the sail opened by itself. Then the Sun began to push. The push was as strong as the weight of a tenth of a gram!\n\nThat sounds hopeless. But the Sun never takes a break. After about three years, the light had changed the ship's speed by about 400 meters per second.\n\nA sail can even fly toward the Sun. Tilt it so that the light pushes against the way you are moving. You slow down, and the Sun's gravity pulls you closer.",
+      "adult": "Every spacecraft is a bit of a sailing ship, whether it wants to be or not. On a trip to Mars, sunlight pushes an ordinary probe thousands of kilometers off its straight course, and navigators have to allow for that. A solar sail simply turns this nuisance into an engine.\n\nThe appeal is easy to see. A rocket is finished when its tank is empty. A sail works as long as the Sun shines. The difficulty is the size. The sail has to be large, extremely light and folded into a small box, and then it must open without tearing, with nobody there to help.\n\nThree flights show how far we have come. IKAROS from Japan used its sail on the way to Venus in 2010. LightSail 2, paid for by fans of space travel, circled the Earth from 2019 to 2022. At times, sunlight even lifted its orbit a little, but in the end the thin air up there won, and it burned up.\n\nNASA's test craft ACS3 opened a sail of about 80 square meters in August 2024. The booms that stretch the sail worked, which was the main goal. But one of them bent, the craft tumbled, and it could not be steered. The mission ended in March 2026. Sailing on light works, but it is still a young craft.",
+      "deep_dive": "The idea is older than the airplane. In 1610, Johannes Kepler wrote to Galileo about ships with sails made for the breezes of heaven. Comet tails always point away from the Sun, and he suspected that the Sun was the cause. In the 1860s, James Clerk Maxwell's theory of light showed that light must exert pressure. The Russian physicist Pyotr Lebedev measured it in his laboratory in 1899.\n\nHow strong is it? Near the Earth, sunlight would push a perfect square sail of 800 meters on each side with about five newtons, roughly the weight of a half-liter bottle of water. So the mass of the ship matters as much as the area of the sail. A sail twice as big helps little if it is also twice as heavy.\n\nDistance matters too. Twice as far from the Sun, the light is spread over four times the area and pushes only a quarter as hard. Beyond Jupiter, a sail gets very little. Some plans therefore begin with a dive toward the Sun, to collect speed where the light is strong.\n\nSteering needs clever tricks. A sail can be tilted, or weight can be moved inside the ship. IKAROS tested something new. At the edge of its sail were thin panels of liquid crystal, similar to those in a pocket calculator's display. Switched on or off, they reflected the light differently. Because the sail was spinning, the panels had to switch in time with it. In July 2010, the direction of the sail changed as planned. For everyday steering, however, the ship still used small gas jets.\n\nWhat could sails be good for? One could hang closer to the Sun than other probes and warn us earlier of solar storms, with light balancing gravity. A bolder plan was announced in 2016: tiny sails, pushed by huge lasers from the Earth, could fly to the nearest stars. For now, nobody knows how to build that."
+    },
+    "vi": {
+      "kids": "Bạn có biết ánh sáng cũng biết đẩy không? Bạn không cảm thấy đâu, vì nó đẩy nhẹ lắm.\n\nNhưng trong vũ trụ chẳng có gì cản lại. Thế là người ta làm một con tàu có cánh buồm khổng lồ. Buồm bóng như gương và mỏng hơn tờ giấy. Ánh nắng dội vào buồm và đẩy con tàu đi. Chẳng cần nhiên liệu gì cả!\n\nTàu IKAROS của Nhật Bản đã giương buồm như thế bay ngang Sao Kim. Chỗ bóng được đẩy mạnh hơn chỗ mờ. Thế nên tàu làm cho vài chỗ mờ đi, vậy là cánh buồm xoay!",
+      "explorer": "Ánh sáng gồm những gói tí hon gọi là photon. Chúng không có khối lượng nhưng vẫn mang theo sức đẩy. Khi gặp gương, photon đẩy gương một lần lúc tới, rồi đẩy thêm lần nữa lúc bật ra.\n\nNăm 2010, Nhật Bản phóng tàu IKAROS. Cánh buồm vuông của nó mỗi cạnh dài 14 mét mà chỉ dày 0,0075 milimét. Con tàu quay tròn để buồm tự bung ra. Rồi Mặt Trời bắt đầu đẩy. Sức đẩy ấy chỉ bằng sức nặng của một phần mười gam!\n\nNghe thật vô vọng. Nhưng Mặt Trời chẳng bao giờ nghỉ tay. Sau khoảng ba năm, ánh sáng đã làm tốc độ con tàu thay đổi chừng 400 mét mỗi giây.\n\nBuồm còn có thể đưa tàu bay về phía Mặt Trời. Chỉ cần nghiêng buồm cho ánh sáng đẩy ngược hướng bay. Tàu chậm lại, và lực hấp dẫn của Mặt Trời kéo nó vào gần hơn.",
+      "adult": "Tàu vũ trụ nào cũng là thuyền buồm một chút, dù muốn hay không. Trên đường tới Sao Hỏa, ánh nắng đẩy một con tàu bình thường lệch đi hàng nghìn kilômét, và người dẫn đường phải tính trước chuyện đó. Buồm mặt trời chỉ việc biến điều phiền toái ấy thành động cơ.\n\nCái hay thì dễ thấy. Tên lửa hết nhiên liệu là xong. Còn buồm thì chạy mãi, chừng nào Mặt Trời còn chiếu. Cái khó nằm ở kích thước. Buồm phải thật rộng, thật nhẹ, lại phải gấp gọn trong một chiếc hộp nhỏ. Rồi nó phải tự bung ra mà không rách, chẳng có ai ở đó giúp.\n\nBa chuyến bay cho thấy con người đã đi được tới đâu. IKAROS của Nhật dùng buồm trên đường tới Sao Kim năm 2010. LightSail 2, do những người yêu vũ trụ góp tiền làm, bay quanh Trái Đất từ năm 2019 đến 2022. Có lúc ánh nắng còn nâng quỹ đạo của nó lên chút ít. Nhưng cuối cùng lớp không khí loãng trên đó đã thắng, và nó bốc cháy.\n\nTàu thử nghiệm ACS3 của NASA bung cánh buồm khoảng 80 mét vuông vào tháng 8 năm 2024. Các thanh căng buồm mở ra được, đó là mục tiêu chính. Nhưng một thanh bị cong, con tàu quay lộn vòng và không lái được. Tháng 3 năm 2026, nhiệm vụ kết thúc. Giương buồm bằng ánh sáng là chuyện làm được, chỉ là nghề này hãy còn non trẻ.",
+      "deep_dive": "Ý tưởng này có trước cả máy bay. Năm 1610, Johannes Kepler viết thư cho Galileo, nhắc tới những con tàu có buồm dành cho làn gió trên trời. Đuôi sao chổi luôn hướng ra xa Mặt Trời, và ông ngờ rằng chính Mặt Trời gây ra chuyện ấy. Thập niên 1860, lý thuyết của James Clerk Maxwell cho thấy ánh sáng phải tạo ra áp suất. Năm 1899, nhà vật lý người Nga Pyotr Lebedev đo được nó trong phòng thí nghiệm.\n\nÁp suất ấy mạnh cỡ nào? Ở gần Trái Đất, nếu có cánh buồm vuông mỗi cạnh 800 mét, ánh nắng sẽ đẩy nó với lực khoảng năm niutơn, gần bằng sức nặng của chai nước nửa lít. Vì vậy, khối lượng con tàu cũng quan trọng chẳng kém diện tích buồm. Buồm rộng gấp đôi mà cũng nặng gấp đôi thì chẳng lợi được bao nhiêu.\n\nKhoảng cách cũng đáng kể. Xa Mặt Trời gấp đôi thì ánh sáng trải ra trên diện tích gấp bốn, chỉ còn đẩy mạnh bằng một phần tư. Ra ngoài Sao Mộc, buồm gần như không được đẩy mấy nữa. Vì thế có những kế hoạch bắt đầu bằng việc lao về phía Mặt Trời, để lấy tốc độ ở nơi ánh sáng còn mạnh.\n\nMuốn lái thì phải có mẹo. Có thể nghiêng buồm, hoặc dời một vật nặng trong tàu. IKAROS đã thử một cách mới. Ở mép buồm có những tấm tinh thể lỏng mỏng, tương tự loại trong màn hình máy tính bỏ túi. Khi bật hay tắt, chúng phản xạ ánh sáng khác nhau. Vì buồm đang quay, các tấm ấy phải bật tắt đúng nhịp. Tháng 7 năm 2010, hướng của buồm thay đổi đúng như dự tính. Tuy vậy, trong việc lái hằng ngày, tàu vẫn dùng các luồng khí nhỏ.\n\nBuồm mặt trời có thể dùng vào việc gì? Nó có thể đứng gần Mặt Trời hơn các tàu khác, nhờ ánh sáng cân bằng với lực hấp dẫn, để báo trước bão Mặt Trời sớm hơn. Năm 2016, người ta còn công bố một kế hoạch táo bạo hơn: những cánh buồm tí hon được các chùm laser khổng lồ từ Trái Đất đẩy tới những ngôi sao gần nhất. Hiện giờ chưa ai biết làm thế nào để chế tạo được."
+    }
+  },
+  "didYouKnow": {
+    "en": "The sail of IKAROS was so thin that more than 130 of them stacked up would be just one millimeter high!",
+    "vi": "Cánh buồm của IKAROS mỏng đến nỗi xếp hơn 130 lớp lên nhau mới cao được một milimét!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "photon",
+        "vi": "photon"
+      },
+      "meaning": {
+        "en": "The smallest packet of light.",
+        "vi": "Gói ánh sáng nhỏ nhất."
+      }
+    },
+    {
+      "term": {
+        "en": "reflect",
+        "vi": "phản xạ"
+      },
+      "meaning": {
+        "en": "To throw light back, as a mirror does.",
+        "vi": "Hắt ánh sáng trở lại, như tấm gương vẫn làm."
+      }
+    },
+    {
+      "term": {
+        "en": "orbit",
+        "vi": "quỹ đạo"
+      },
+      "meaning": {
+        "en": "The path of something that circles the Sun, a planet or a moon.",
+        "vi": "Đường đi của một vật vòng quanh Mặt Trời, một hành tinh hay một mặt trăng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What pushes a solar sail?",
+        "vi": "Thứ gì đẩy cánh buồm mặt trời?"
+      },
+      "choices": [
+        {
+          "en": "Sunlight",
+          "vi": "Ánh nắng"
+        },
+        {
+          "en": "Wind from the Earth",
+          "vi": "Gió từ Trái Đất"
+        },
+        {
+          "en": "Hot steam",
+          "vi": "Hơi nước nóng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The light bounces off the shiny sail and gives it a tiny push.",
+        "vi": "Ánh sáng dội vào cánh buồm bóng loáng và đẩy nó một chút."
+      }
+    },
+    {
+      "question": {
+        "en": "Which planet did IKAROS sail past?",
+        "vi": "Tàu IKAROS đã giương buồm bay ngang hành tinh nào?"
+      },
+      "choices": [
+        {
+          "en": "Mars",
+          "vi": "Sao Hỏa"
+        },
+        {
+          "en": "Saturn",
+          "vi": "Sao Thổ"
+        },
+        {
+          "en": "Venus",
+          "vi": "Sao Kim"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It flew by in December 2010, about half a year after its launch from Japan.",
+        "vi": "Nó bay ngang qua đó vào tháng 12 năm 2010, khoảng nửa năm sau khi được phóng từ Nhật Bản."
+      }
+    }
+  ],
+  "related": [
+    "how-ion-engines-work",
+    "why-comets-have-tails",
+    "what-is-the-solar-wind",
+    "how-gravity-assists-work"
+  ],
+  "sources": [
+    {
+      "title": "What is solar sailing?, The Planetary Society",
+      "url": "https://www.planetary.org/articles/what-is-solar-sailing"
+    },
+    {
+      "title": "Successful Attitude Control by Liquid Crystal Device, JAXA",
+      "url": "https://global.jaxa.jp/press/2010/07/20100723_ikaros_e.html"
+    },
+    {
+      "title": "Confirmation of Photon Acceleration, JAXA",
+      "url": "https://global.jaxa.jp/press/2010/07/20100709_ikaros_e.html"
+    },
+    {
+      "title": "About IKAROS, JAXA",
+      "url": "https://global.jaxa.jp/projects/sas/ikaros/"
+    },
+    {
+      "title": "LightSail, The Planetary Society",
+      "url": "https://www.planetary.org/sci-tech/lightsail"
+    },
+    {
+      "title": "ACS3 Results and Lesson Learned, Small Satellite Conference 2026",
+      "url": "https://digitalcommons.usu.edu/smallsat/2026/all2026/86/"
+    },
+    {
+      "title": "NASA tested a spacecraft pushed by sunlight, Interesting Engineering",
+      "url": "https://interestingengineering.com/videos/nasa-tested-a-spacecraft-pushed-by-sunlight-instead-of-rocket-fuel-heres-how-it-went"
+    },
+    {
+      "title": "Solar sail, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Solar_sail"
+    }
+  ]
+}
