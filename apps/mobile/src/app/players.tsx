@@ -1,12 +1,14 @@
 import { useState } from "react";
-import { Pressable, View } from "react-native";
+import { View } from "react-native";
 import { useApp } from "../app-provider.tsx";
 import { ANIMAL_COPY, UI } from "../copy.ts";
 import { freeProfileId } from "../family.ts";
+import { GoldStar, Icon } from "../icon.tsx";
+import { Press } from "../motion.tsx";
 import { goHome } from "../play-screen.tsx";
 import { totalStars } from "../progress.ts";
-import { RADIUS, SPACE } from "../theme.ts";
-import { Avatar, Button, Heading, Screen, Txt } from "../ui.tsx";
+import { SPACE } from "../theme.ts";
+import { Avatar, Button, Heading, Screen, Title, Txt } from "../ui.tsx";
 import { NewPlayerForm } from "../welcome.tsx";
 
 export default function PlayersScreen() {
@@ -28,44 +30,46 @@ export default function PlayersScreen() {
   }
   return (
     <Screen testID="screen-players" edges={["bottom"]}>
-      <Heading size={28}>{t.whoPlays}</Heading>
+      <Heading size={32}>{t.whoPlays}</Heading>
       {family.profiles.map((profile) => {
         const name = profile.name || ANIMAL_COPY[profile.animal].name[locale];
         const active = profile.id === family.activeId;
+        const stars = totalStars(profile.state.progress);
+        const note = active ? t.playerNow : `${stars} ${stars === 1 ? t.statStar : t.statStars}`;
         return (
-          <Pressable
+          <Press
             key={profile.id}
             testID={`player-${profile.id}`}
             accessibilityRole="button"
-            accessibilityLabel={active ? `${name}, ${t.playerNow}` : name}
+            accessibilityLabel={`${name}, ${note}`}
             accessibilityState={{ selected: active }}
             onPress={() => {
               dispatch({ type: "switchProfile", id: profile.id });
               goHome();
             }}
-            style={({ pressed }) => ({
+            style={{
+              ...theme.surface,
+              ...(active ? { borderWidth: 3, borderBottomWidth: 3, borderColor: palette.brand } : null),
               flexDirection: "row",
               alignItems: "center",
               gap: SPACE.lg,
               padding: SPACE.lg,
-              borderRadius: RADIUS.md,
-              borderWidth: active ? 4 : 2,
-              borderColor: active ? palette.brand : palette.line,
-              backgroundColor: palette.card,
-              transform: [{ scale: pressed ? 0.98 : 1 }],
-            })}
+            }}
           >
             <Avatar animal={profile.animal} size={64} />
             <View style={{ flex: 1 }}>
-              <Txt size={21} bold>
-                {name}
-              </Txt>
-              <Txt tone="muted">{active ? `✓ ${t.playerNow}` : `⭐ ${totalStars(profile.state.progress)}`}</Txt>
+              <Title size={21}>{name}</Title>
+              <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.xs }}>
+                {active ? <Icon name="check" size={theme.size(18)} tone="brand" /> : <GoldStar won size={theme.size(18)} />}
+                <Txt tone="muted" style={{ flexShrink: 1 }}>
+                  {note}
+                </Txt>
+              </View>
             </View>
-          </Pressable>
+          </Press>
         );
       })}
-      {freeProfileId(family) ? <Button testID="add-player" label={`＋ ${t.addPlayer}`} accessibilityLabel={t.addPlayer} onPress={() => setAdding(true)} /> : null}
+      {freeProfileId(family) ? <Button testID="add-player" icon="plus" label={t.addPlayer} onPress={() => setAdding(true)} /> : null}
     </Screen>
   );
 }

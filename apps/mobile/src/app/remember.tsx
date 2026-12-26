@@ -4,6 +4,7 @@ import { dayNumber } from "@wonderlab/shared";
 import { useApp } from "../app-provider.tsx";
 import { UI, fill } from "../copy.ts";
 import { Confetti } from "../motion.tsx";
+import { MainButton } from "../play-parts.tsx";
 import { goHome } from "../play-screen.tsx";
 import { NO_TRIES, pickAnswer, type Choice, type Tries } from "../player.ts";
 import { Question } from "../question.tsx";
@@ -28,7 +29,7 @@ export default function RememberScreen() {
           <Emoji size={96}>{round.length ? "🧠" : "🌱"}</Emoji>
           {round.length ? (
             <View accessibilityLiveRegion="polite" style={{ gap: SPACE.sm, alignItems: "center" }}>
-              <Heading size={26} center>{turn.right > 0 ? t.rememberDone : t.rememberTry}</Heading>
+              <Heading size={30} center>{turn.right > 0 ? t.rememberDone : t.rememberTry}</Heading>
               <Txt size={18} style={{ textAlign: "center" }}>
                 {fill(t.rememberScore, { n: turn.right, total: round.length })}
               </Txt>
@@ -59,7 +60,7 @@ export default function RememberScreen() {
         {`${wonder.icon} ${wonder.title[locale]} · ${fill(t.questionOf, { n: turn.index + 1, total: round.length })}`}
       </Txt>
       <Question key={turn.index} testID="prove" question={question} answer={turn.tries.answer} missed={turn.tries.missed} onPick={pick} reveal world={theme.world(wonder.color)} />
-      <BigButton
+      <MainButton
         testID="remember-next"
         label={turn.tries.answer === null ? t.pickAnswer : turn.index + 1 < round.length ? t.next : t.finish}
         disabled={turn.tries.answer === null}

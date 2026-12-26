@@ -1,0 +1,200 @@
+{
+  "slug": "what-is-a-dust-devil",
+  "category": "strange",
+  "color": "earth",
+  "icon": "🌀",
+  "title": {
+    "en": "The little whirlwind made by sunshine",
+    "vi": "Cơn lốc nhỏ sinh ra từ nắng"
+  },
+  "hook": {
+    "en": "The sky is blue and there is no storm. Yet a column of dust dances over the field.",
+    "vi": "Trời xanh, chẳng có dông. Vậy mà một cột bụi đang nhảy múa trên cánh đồng."
+  },
+  "search": {
+    "en": [
+      "dust devil",
+      "tornado",
+      "spinning",
+      "desert",
+      "wind",
+      "weather"
+    ],
+    "vi": [
+      "lốc bụi",
+      "lốc xoáy",
+      "vòi rồng",
+      "gió",
+      "thời tiết",
+      "xoay tròn"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A tall, thin column of brown dust spins over dry ground in Arizona, USA, under a clear sky",
+      "vi": "Một cột bụi nâu cao và mảnh xoáy trên mặt đất khô ở Arizona, nước Mỹ, dưới bầu trời quang"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dust_devil.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "There is no storm cloud. So what gets a dust devil going?",
+      "vi": "Không có mây dông. Vậy điều gì tạo ra lốc bụi?"
+    },
+    "choices": [
+      {
+        "en": "A passing truck",
+        "vi": "Một chiếc xe tải chạy qua"
+      },
+      {
+        "en": "Ground heated by the Sun",
+        "vi": "Mặt đất bị nắng hun nóng"
+      },
+      {
+        "en": "Water rushing under the soil",
+        "vi": "Nước chảy xiết dưới lòng đất"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Hot ground heats the air above it. That air shoots upward, more air flows in from the sides, and the whole thing starts to turn.",
+      "vi": "Đất nóng làm nóng lớp không khí bên trên. Khí ấy vọt lên, không khí khác từ hai bên ùa vào, và tất cả bắt đầu xoay."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It is a hot, sunny day. The field is dry. Suddenly dust begins to swirl! A thin brown column spins across the ground. It is a dust devil.\n\nThe Sun has made the ground very hot. Hot air rushes up, and new air flows in and turns around and around. It picks up dust, so we can see it.\n\nMost dust devils are small and soon gone. But they can throw sand in your eyes. So stay back, and watch from far away!",
+      "explorer": "A dust devil looks like a tiny tornado, but it is something different. A tornado comes from a powerful thunderstorm. A dust devil needs just the opposite: a clear sky, strong sunshine and hardly any wind.\n\nFirst the Sun heats dry ground. The air right above it becomes hot and light and breaks upward through the cooler air. Air from around it streams in to fill the space and begins to turn. As it is pulled up into a thin column, it spins faster, like a skater who pulls in both arms.\n\nDust devils are often between 150 and 300 meters high. Most last only a few minutes. As soon as cool air gets in at the bottom, it is over.\n\nThey are usually harmless, but strong ones can hurl things around. If one comes toward you, move out of its way and protect your eyes.",
+      "adult": "Sunshine alone is enough to set a whirlwind spinning. A dust devil forms when the ground is much hotter than the air above it. A pocket of hot air breaks loose and rises, and more hot air rushes in along the ground. Any small turning motion grows stronger as the column is stretched upward.\n\nThe best time is around midday on a clear day with little wind, and good places are the borders between different kinds of ground, such as a green field beside a dry dirt road.\n\nThe whirl itself is invisible. Only the dust it lifts gives it a shape. Over clean ground, one could pass by without anybody seeing it.\n\nThe US National Weather Service gives widths of 3 to 90 meters. In most places a dust devil is gone within minutes, but in the desert it may keep going for an hour or more.\n\nSerious damage is rare, yet it happens. In September 2000, a strong dust devil hit a fairground in Flagstaff, Arizona. Tents were blown down and several people were hurt. The wind may have reached 120 kilometers per hour.\n\nPeople have found many names for it. In Australia it is called a willy-willy, and in Ireland a fairy wind.",
+      "deep_dive": "Dust devils also roam another planet: Mars. They were discovered there in data from NASA's Viking probes. They work in the same way as ours, but they can grow much larger and rise several kilometers into the thin air.\n\nFor the rovers they have been both a puzzle and a help. Fine dust settles on solar panels and slowly robs a rover of its power. But dust devils have swept the panels of Spirit and Opportunity clean, and the power went up again.\n\nThey also show researchers what the wind is doing. In 2025 a team led by Valentin Bickel of the University of Bern used artificial intelligence to search more than 50,000 satellite pictures for dust devils. For about 300 of them, the team compared pictures taken seconds apart and measured how fast they moved. Winds on Mars reached up to 160 kilometers per hour. Earlier measurements on the ground had mostly stayed below 50.\n\nThe same year brought another discovery. The rover Perseverance carries a microphone. In its recordings, scientists found the crackle of electric sparks, 55 electrical events in all, 16 of them while a dust devil was passing right over the rover. Grains of dust rub against each other and become charged, much as you do when you walk over a carpet in socks and then touch a metal doorknob. The sparks are thought to be about that strong. On Earth, whirling sand gets charged too, but it seldom sparks. The thin air of Mars makes it far easier.\n\nThese small sparks could matter. They can set off chemical reactions that break down the very substances researchers look for as traces of life. Anyone searching for such traces on Mars therefore has to think about dust devils as well."
+    },
+    "vi": {
+      "kids": "Hôm nay trời nắng nóng. Cánh đồng khô cong. Bỗng nhiên bụi bắt đầu cuộn lên! Một cột nâu mảnh xoay tít trên mặt đất. Đó là lốc bụi.\n\nMặt trời đã hun mặt đất rất nóng. Khí nóng vọt lên, không khí mới ùa vào và xoay vòng vòng. Nó cuốn bụi theo nên ta mới thấy được.\n\nPhần lớn lốc bụi nhỏ và tan rất nhanh. Nhưng chúng có thể làm cát bay vào mắt bạn. Vậy hãy lùi lại và ngắm từ xa nhé!",
+      "explorer": "Lốc bụi trông như một vòi rồng tí hon, nhưng lại là chuyện khác. Vòi rồng sinh ra từ cơn dông dữ dội. Lốc bụi thì cần điều ngược lại: trời quang, nắng gắt và gần như lặng gió.\n\nĐầu tiên, mặt trời hun nóng mặt đất khô. Lớp không khí ngay bên trên trở nên nóng và nhẹ, rồi vọt lên xuyên qua lớp khí mát hơn. Không khí xung quanh tràn vào lấp chỗ trống và bắt đầu xoay. Khi bị kéo lên thành một cột mảnh, nó quay nhanh hơn, giống như vận động viên trượt băng thu hai tay lại.\n\nLốc bụi thường cao từ 150 đến 300 mét. Phần lớn chỉ kéo dài vài phút. Hễ khí mát lọt vào chân cột là nó tan.\n\nChúng thường vô hại, nhưng cơn mạnh có thể hất tung đồ vật. Nếu lốc bụi tiến về phía mình, bạn hãy tránh khỏi đường đi của nó và che mắt lại.",
+      "adult": "Chỉ cần nắng thôi cũng đủ làm nên một cơn lốc. Lốc bụi hình thành khi mặt đất nóng hơn nhiều so với không khí bên trên. Một khối khí nóng tách ra và bốc lên, khí nóng khác ùa tới dọc theo mặt đất. Chỉ cần có sẵn một chuyển động xoay nhỏ, nó sẽ mạnh dần khi cột khí bị kéo dài lên cao.\n\nThời điểm thuận lợi nhất là khoảng giữa trưa, trời quang và ít gió. Nơi dễ gặp là ranh giới giữa hai loại mặt đất, chẳng hạn một cánh đồng xanh nằm cạnh con đường đất khô.\n\nBản thân cơn lốc thì vô hình. Chính lớp bụi nó cuốn lên mới cho nó hình dạng. Trên mặt đất sạch, có khi lốc đi qua mà chẳng ai thấy.\n\nCơ quan Thời tiết Quốc gia Mỹ cho biết lốc bụi rộng từ 3 đến 90 mét. Ở phần lớn các nơi, nó tan sau vài phút, nhưng trên sa mạc nó có thể kéo dài một giờ hoặc hơn.\n\nThiệt hại nặng thì hiếm, nhưng vẫn có. Tháng 9 năm 2000, một cơn lốc bụi mạnh quét qua khu hội chợ ở Flagstaff, bang Arizona. Lều bạt bị thổi đổ và vài người bị thương. Sức gió có thể đã lên tới 120 kilômét mỗi giờ.\n\nNgười ta đặt cho nó nhiều cái tên. Ở Úc, nó được gọi là \"willy-willy\", còn ở Ireland là \"gió tiên\".",
+      "deep_dive": "Lốc bụi còn lang thang trên một hành tinh khác: Sao Hỏa. Người ta phát hiện ra chúng ở đó nhờ dữ liệu từ các tàu Viking của NASA. Chúng hoạt động giống lốc bụi ở Trái Đất, nhưng có thể lớn hơn nhiều và vươn cao vài kilômét trong bầu khí quyển loãng.\n\nVới các xe tự hành, chúng vừa là câu đố vừa là trợ thủ. Bụi mịn phủ lên tấm pin mặt trời và dần dần làm xe cạn điện. Đã có những lần lốc bụi quét sạch tấm pin của hai xe Spirit và Opportunity, và lượng điện lại tăng lên.\n\nLốc bụi còn cho các nhà nghiên cứu biết gió đang thổi ra sao. Năm 2025, nhóm của Valentin Bickel ở Đại học Bern dùng trí tuệ nhân tạo tìm lốc bụi trong hơn 50.000 ảnh vệ tinh. Với khoảng 300 cơn lốc, họ so sánh những bức ảnh chụp cách nhau vài giây để đo xem chúng di chuyển nhanh đến đâu. Gió trên Sao Hỏa có lúc đạt tới 160 kilômét mỗi giờ. Các phép đo trước đó trên mặt đất phần lớn chỉ dưới 50.\n\nCũng năm ấy còn có một phát hiện khác. Xe tự hành Perseverance mang theo micrô. Trong các bản ghi âm, giới khoa học tìm thấy tiếng lách tách của tia lửa điện, tổng cộng 55 sự kiện điện, trong đó 16 lần xảy ra khi lốc bụi đi ngay qua xe. Các hạt bụi cọ vào nhau và tích điện, gần giống như khi bạn đi tất trên thảm rồi chạm vào tay nắm cửa bằng kim loại. Tia lửa trên Sao Hỏa được cho là mạnh cỡ đó. Ở Trái Đất, cát xoáy cũng tích điện nhưng hiếm khi phóng tia lửa. Không khí loãng của Sao Hỏa khiến việc ấy dễ xảy ra hơn nhiều.\n\nNhững tia lửa nhỏ này có thể rất đáng kể. Chúng có thể gây ra phản ứng hóa học phá hủy chính những chất mà các nhà nghiên cứu tìm kiếm như dấu vết của sự sống. Vì vậy, ai đi tìm những dấu vết ấy trên Sao Hỏa cũng phải nghĩ đến cả lốc bụi."
+    }
+  },
+  "didYouKnow": {
+    "en": "There are dust devils on Mars too. They have even swept the dust off the solar panels of two rovers.",
+    "vi": "Trên Sao Hỏa cũng có lốc bụi. Chúng còn từng quét sạch bụi trên tấm pin mặt trời của hai chiếc xe tự hành."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dust devil",
+        "vi": "lốc bụi"
+      },
+      "meaning": {
+        "en": "A small whirlwind that lifts dust on a hot, clear day.",
+        "vi": "Cơn lốc nhỏ cuốn bụi lên trong ngày nắng nóng, trời quang."
+      }
+    },
+    {
+      "term": {
+        "en": "tornado",
+        "vi": "vòi rồng"
+      },
+      "meaning": {
+        "en": "A very strong whirlwind that comes from a thunderstorm.",
+        "vi": "Cơn lốc rất mạnh sinh ra từ mây dông."
+      }
+    },
+    {
+      "term": {
+        "en": "rover",
+        "vi": "xe tự hành"
+      },
+      "meaning": {
+        "en": "A robot on wheels that explores another world.",
+        "vi": "Robot có bánh xe, đi khám phá một thế giới khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "In what weather do dust devils like to form?",
+        "vi": "Lốc bụi hay xuất hiện khi thời tiết thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Cold and icy",
+          "vi": "Lạnh và có tuyết"
+        },
+        {
+          "en": "Rainy and stormy",
+          "vi": "Mưa bão"
+        },
+        {
+          "en": "Hot and sunny",
+          "vi": "Nắng và nóng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Strong sunshine heats the dry ground, and that gets the air moving.",
+        "vi": "Nắng gắt hun nóng mặt đất khô, nhờ đó không khí chuyển động."
+      }
+    },
+    {
+      "question": {
+        "en": "Why can we see a dust devil?",
+        "vi": "Vì sao ta nhìn thấy lốc bụi?"
+      },
+      "choices": [
+        {
+          "en": "It picks up dust",
+          "vi": "Nó cuốn theo bụi"
+        },
+        {
+          "en": "It glows",
+          "vi": "Nó tự phát sáng"
+        },
+        {
+          "en": "It is full of rainwater",
+          "vi": "Nó chứa đầy nước mưa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Air is invisible. The dust shows us how it spins.",
+        "vi": "Không khí thì vô hình. Bụi cho ta thấy nó đang xoay."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-waterspout",
+    "what-is-a-fire-whirl",
+    "what-is-a-mirage"
+  ],
+  "sources": [
+    {
+      "title": "US National Weather Service, Flagstaff: Dust devils in northern Arizona",
+      "url": "https://www.weather.gov/fgz/DustDevil"
+    },
+    {
+      "title": "NASA: Electric sparks in Martian dust devils (2025), on Astrobiology.com",
+      "url": "https://astrobiology.com/2025/12/03/electric-sparks-detected-by-perseverance-in-mars-dust-devils-and-storms/"
+    },
+    {
+      "title": "University of Bern: Raging winds on Mars (2025)",
+      "url": "https://mediarelations.unibe.ch/media_releases/2025/media_releases_2025/raging_winds_on_mars/index_eng.html"
+    },
+    {
+      "title": "German Aerospace Center (DLR): How fast winds sweep across Mars (2025)",
+      "url": "https://www.dlr.de/en/latest/news/2025/how-fast-winds-sweep-across-mars"
+    },
+    {
+      "title": "NASA: A dust devil on hilly terrain (Mars)",
+      "url": "https://images.nasa.gov/details/PIA21457"
+    },
+    {
+      "title": "Wikipedia: Dust devil",
+      "url": "https://en.wikipedia.org/wiki/Dust_devil"
+    }
+  ]
+}

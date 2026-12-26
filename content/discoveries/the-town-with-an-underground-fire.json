@@ -1,0 +1,193 @@
+{
+  "slug": "the-town-with-an-underground-fire",
+  "category": "strange",
+  "color": "ember",
+  "icon": "🏚️",
+  "title": {
+    "en": "The town with a fire underground",
+    "vi": "Thị trấn có lửa dưới lòng đất"
+  },
+  "hook": {
+    "en": "Under one small town a fire has burned since 1962. Nearly everybody had to leave.",
+    "vi": "Dưới một thị trấn nhỏ, lửa đã cháy từ năm 1962. Gần như mọi người phải rời đi."
+  },
+  "search": {
+    "en": [
+      "Centralia",
+      "ghost town",
+      "Pennsylvania",
+      "smoke",
+      "USA",
+      "burning"
+    ],
+    "vi": [
+      "Centralia",
+      "thị trấn ma",
+      "Pennsylvania",
+      "đám cháy",
+      "nước Mỹ",
+      "khói"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A cut through the ground: a black layer of coal burns under a cracked road, and steam rises between two houses",
+      "vi": "Hình cắt lòng đất: lớp than đen cháy bên dưới con đường nứt, hơi nước bốc lên giữa hai ngôi nhà"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What is burning under the town of Centralia?",
+      "vi": "Thứ gì đang cháy dưới thị trấn Centralia?"
+    },
+    "choices": [
+      {
+        "en": "An old oil lamp",
+        "vi": "Một ngọn đèn dầu cũ"
+      },
+      {
+        "en": "A small volcano",
+        "vi": "Một núi lửa nhỏ"
+      },
+      {
+        "en": "Coal in old mines",
+        "vi": "Than trong mỏ cũ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Coal is a black rock that burns. There is still plenty of it in the old tunnels.",
+      "vi": "Than là loại đá đen cháy được. Trong những đường hầm cũ vẫn còn rất nhiều than."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Centralia is a little town in the USA. Once it had shops, schools and more than a thousand people. Today almost nobody lives there. Why?\n\nThere is a fire under the ground! Miners used to dig coal here. Coal is a black rock that burns. In 1962 the coal in the old tunnels caught fire.\n\nPeople tried again and again to put it out. They could not. Warm steam and bad air came out of the ground, so families moved away to safe homes.\n\nThe fire is still burning today.",
+      "explorer": "In May 1962 the small town of Centralia, in Pennsylvania, wanted to tidy its rubbish dump. The dump lay in an old coal pit. Many people think that burning rubbish set fire to the coal below, although the exact cause is still argued about.\n\nUnder the town ran a maze of old mine tunnels full of coal and air. That was all the fire needed. Workers dug trenches and pumped in crushed rock, but the fire always crept past.\n\nThen came the signs. In 1979 petrol in an underground tank was found to be as hot as very hot tea, about 78 °C. The ground sank in places, and poisonous gas rose from cracks.\n\nSo the government paid people to move. More than 500 homes and businesses were bought, and nearly all were pulled down. A road was closed for good.\n\nOf 1,100 people, only a handful stayed. The fire may go on for more than 200 years.",
+      "adult": "Most fires end. The one under Centralia, Pennsylvania, has lasted since 1962 and has outlived the town above it.\n\nCentralia was built on coal. By the time the fire began, old tunnels ran everywhere beneath the streets. The usual explanation is that a rubbish dump in an abandoned pit was set alight to clean it up before a holiday, and that the flames found a hole leading to the mines. Not everybody accepts this, and the origin is still debated.\n\nEarly attempts to dig out or smother the fire were too small, too slow and stopped when the money ran out. From 1962 to 1978 the authorities spent 3.3 million dollars with little success. In 1983 a study put the cost of really extinguishing it at 663 million.\n\nBy then the danger was plain. Carbon monoxide, a poisonous gas nobody can smell, was entering homes, and the ground was giving way. In 1981 a boy fell into a hole that opened in a garden; his cousin pulled him out.\n\nMoving people was cheaper than fighting the fire. In 1984 Congress set aside 42 million dollars, and 545 homes and businesses were bought. A few residents refused to go and won the right to stay for life.\n\nToday streets run between empty, grassy plots. State officials still measure the fire. Visitors are warned off, because the ground may be hollow and the air unsafe.",
+      "deep_dive": "How can a fire burn for sixty years with no flames in sight and no one feeding it?\n\nCoal does not need to blaze. Underground, where oxygen is scarce, it smoulders: a slow, glowing kind of burning. The rock around it works like a blanket and keeps the heat in, and neither rain nor snow can reach it. Old tunnels and cracks let in just enough air. As coal burns away, the roof above sinks, and new cracks open that let in more. This is why such fires are among the most lasting on Earth. One under a hill in Australia, called Burning Mountain, is thought to be about 6,000 years old.\n\nFighting one is a race against its hidden edge. At Centralia the first contractors were not allowed to drill to find out how far the fire had spread. They dug where steam came out, opened chambers, and so let in fresh air that drove the fire onward. A second team pumped a mixture of water and crushed rock into the mines, but bitter weather froze the pipes and the money ran out. By 1983 a full solution was priced at 663 million dollars.\n\nWhat followed was as much about people as about coal. Families disagreed over how serious the risk was, and groups in the town argued with each other. Between 1985 and 1991, 545 homes and businesses were bought. In 1992 the state took over the properties that were left. Residents fought this in court for years. In 2013 an agreement allowed the last seven to stay for as long as they live. The 2020 census counted five people.\n\nEstimates of the fire's future differ, but one says that at its present pace it could last more than 250 years. The state measures it every year and has no plan on its list of actions to put it out."
+    },
+    "vi": {
+      "kids": "Centralia là một thị trấn nhỏ ở Mỹ. Ngày trước ở đây có cửa hàng, trường học và hơn một nghìn người. Bây giờ gần như không còn ai. Vì sao vậy?\n\nVì có đám cháy dưới lòng đất! Xưa kia thợ mỏ đào than ở đây. Than là loại đá đen cháy được. Năm 1962, than trong những đường hầm cũ bắt lửa.\n\nNgười ta tìm cách dập lửa hết lần này đến lần khác mà không được. Hơi nóng và khí độc thoát lên từ mặt đất, nên các gia đình dọn đến nơi ở an toàn.\n\nĐến hôm nay lửa vẫn còn cháy.",
+      "explorer": "Tháng 5 năm 1962, thị trấn nhỏ Centralia ở bang Pennsylvania muốn dọn bãi rác. Bãi rác nằm trong một hố đào than cũ. Nhiều người cho rằng rác bị đốt đã làm lớp than bên dưới bén lửa, nhưng nguyên nhân chính xác đến nay vẫn còn tranh cãi.\n\nBên dưới thị trấn là một mê cung hầm mỏ cũ, có sẵn cả than lẫn không khí. Đám cháy chỉ cần có thế. Người ta đào hào, bơm đá nghiền xuống, nhưng lửa lần nào cũng len qua được.\n\nRồi các dấu hiệu lạ xuất hiện. Năm 1979, xăng trong một bể chứa ngầm được phát hiện nóng khoảng 78 °C, như nước trà rất nóng. Mặt đất có chỗ lún xuống, khí độc bốc lên từ các vết nứt.\n\nThế là chính phủ trả tiền để người dân chuyển đi. Hơn 500 ngôi nhà và cửa hàng được mua lại, gần như tất cả bị phá bỏ. Một con đường phải đóng hẳn.\n\nTrong số 1.100 người, chỉ vài người ở lại. Đám cháy có thể còn kéo dài hơn 200 năm.",
+      "adult": "Đám cháy nào rồi cũng tắt. Nhưng đám cháy dưới thị trấn Centralia, bang Pennsylvania, đã kéo dài từ năm 1962 và sống lâu hơn cả thị trấn ở phía trên.\n\nCentralia lớn lên nhờ than. Khi lửa bùng lên, hầm mỏ cũ đã chằng chịt dưới các con phố. Theo cách giải thích thường gặp, người ta đốt bãi rác trong một hố than bỏ hoang để dọn dẹp trước ngày lễ, rồi lửa tìm được cái lỗ thông xuống mỏ. Không phải ai cũng tin như vậy, và nguồn gốc đám cháy vẫn còn tranh luận.\n\nNhững lần đào bới hoặc lấp lửa ban đầu đều quá nhỏ, quá chậm và dừng lại khi hết tiền. Từ năm 1962 đến 1978, chính quyền chi 3,3 triệu đô la mà gần như không có kết quả. Năm 1983, một nghiên cứu ước tính muốn dập tắt hẳn phải tốn 663 triệu đô la.\n\nKhi ấy mối nguy đã quá rõ. Carbon monoxide, một loại khí độc không mùi, len vào nhà, còn mặt đất thì sụt lún. Năm 1981, một cậu bé rơi xuống cái hố bất ngờ mở ra trong vườn, may mà người anh họ kéo lên được.\n\nDi dời người dân rẻ hơn chống lửa. Năm 1984, Quốc hội Mỹ dành ra 42 triệu đô la, và 545 ngôi nhà, cơ sở kinh doanh được mua lại. Vài người không chịu đi và được quyền ở lại đến cuối đời.\n\nNgày nay, những con phố chạy giữa các khoảnh đất trống mọc đầy cỏ. Cơ quan của bang vẫn theo dõi đám cháy. Du khách được khuyên không nên đến, vì dưới chân có thể rỗng và không khí có thể độc.",
+      "deep_dive": "Làm sao một đám cháy kéo dài sáu mươi năm mà chẳng thấy lửa, cũng chẳng ai tiếp củi?\n\nThan không cần cháy bùng lên. Dưới lòng đất, nơi thiếu oxygen, nó cháy âm ỉ: cháy chậm và đỏ rực mà không có ngọn lửa. Đá xung quanh giữ nhiệt như một tấm chăn, mưa hay tuyết đều không chạm tới. Hầm cũ và khe nứt đưa vào vừa đủ không khí. Than cháy hết đến đâu, trần hầm sụt đến đó, mở ra những khe nứt mới cho thêm không khí vào. Vì vậy cháy than ngầm thuộc loại đám cháy dai dẳng nhất Trái Đất. Ở Úc có một đám cháy dưới ngọn đồi tên là Burning Mountain, được cho là đã khoảng 6.000 năm tuổi.\n\nChống loại lửa này là chạy đua với một đường biên không nhìn thấy. Ở Centralia, nhóm thợ đầu tiên không được phép khoan thăm dò xem lửa đã lan tới đâu. Họ đào ở nơi có hơi bốc lên, làm thủng các khoang hầm, và không khí mới tràn vào lại đẩy lửa đi xa hơn. Nhóm thứ hai bơm nước trộn đá nghiền xuống mỏ, nhưng trời rét làm đóng băng đường ống, rồi hết kinh phí. Đến năm 1983, chi phí để giải quyết triệt để được ước tính là 663 triệu đô la.\n\nChuyện xảy ra sau đó là chuyện của con người chẳng kém gì chuyện than. Các gia đình không thống nhất được mối nguy lớn đến đâu, và nhiều nhóm trong thị trấn tranh cãi với nhau. Từ năm 1985 đến 1991, 545 ngôi nhà và cơ sở kinh doanh được mua lại. Năm 1992, bang thu hồi phần nhà đất còn lại. Người dân kiện suốt nhiều năm. Năm 2013, một thỏa thuận cho phép bảy người cuối cùng ở lại đến hết đời. Cuộc điều tra dân số năm 2020 đếm được năm người.\n\nCác dự đoán về tương lai đám cháy không giống nhau, nhưng có ước tính cho rằng với tốc độ hiện nay nó có thể kéo dài hơn 250 năm. Bang vẫn đo đạc hằng năm, và trong danh sách việc cần làm không có mục nào nói đến chuyện dập lửa."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some coal fires are far older. One under a hill in Australia, called Burning Mountain, is thought to have burned for about 6,000 years.",
+    "vi": "Có những đám cháy than còn lâu đời hơn nhiều. Dưới một ngọn đồi ở Úc tên là Burning Mountain, lửa được cho là đã cháy khoảng 6.000 năm."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "coal",
+        "vi": "than đá"
+      },
+      "meaning": {
+        "en": "A black rock that burns. It formed from plants that were buried long ago.",
+        "vi": "Loại đá đen cháy được, hình thành từ cây cối bị chôn vùi từ rất lâu."
+      }
+    },
+    {
+      "term": {
+        "en": "mine",
+        "vi": "mỏ"
+      },
+      "meaning": {
+        "en": "A place where people dig useful things out of the ground.",
+        "vi": "Nơi người ta đào lấy những thứ có ích từ lòng đất."
+      }
+    },
+    {
+      "term": {
+        "en": "smoulder",
+        "vi": "cháy âm ỉ"
+      },
+      "meaning": {
+        "en": "To burn slowly, with a glow but without flames.",
+        "vi": "Cháy chậm, đỏ rực nhưng không có ngọn lửa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why did most families leave Centralia?",
+        "vi": "Vì sao phần lớn các gia đình rời Centralia?"
+      },
+      "choices": [
+        {
+          "en": "Bad air came from the ground",
+          "vi": "Khí độc thoát lên từ đất"
+        },
+        {
+          "en": "The town was flooded by a river",
+          "vi": "Thị trấn bị sông làm ngập"
+        },
+        {
+          "en": "It snowed all year",
+          "vi": "Tuyết rơi quanh năm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The fire below sent steam and poisonous gas up through cracks.",
+        "vi": "Đám cháy bên dưới đẩy hơi nóng và khí độc lên qua các vết nứt."
+      }
+    },
+    {
+      "question": {
+        "en": "About how old is the fire in Burning Mountain?",
+        "vi": "Đám cháy ở Burning Mountain khoảng bao nhiêu tuổi?"
+      },
+      "choices": [
+        {
+          "en": "6 years",
+          "vi": "6 năm"
+        },
+        {
+          "en": "6,000 years",
+          "vi": "6.000 năm"
+        },
+        {
+          "en": "60 years",
+          "vi": "60 năm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Scientists think it has burned for about 6,000 years.",
+        "vi": "Các nhà khoa học cho rằng nó đã cháy khoảng 6.000 năm."
+      }
+    }
+  ],
+  "related": [
+    "the-door-to-hell-gas-crater",
+    "how-the-eternal-flame-falls-burns",
+    "how-volcanoes-erupt"
+  ],
+  "sources": [
+    {
+      "title": "Pennsylvania Department of Environmental Protection: Centralia chronology",
+      "url": "https://www.pa.gov/agencies/dep/programs-and-services/mining/abandoned-mine-reclamation/aml-program-information/centralia-mine-fire-resources/chronology.html"
+    },
+    {
+      "title": "Wikipedia: Centralia mine fire",
+      "url": "https://en.wikipedia.org/wiki/Centralia_mine_fire"
+    },
+    {
+      "title": "Wikipedia: Centralia, Pennsylvania",
+      "url": "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania"
+    },
+    {
+      "title": "Wikipedia: Coal-seam fire",
+      "url": "https://en.wikipedia.org/wiki/Coal-seam_fire"
+    },
+    {
+      "title": "Wikipedia: Burning Mountain",
+      "url": "https://en.wikipedia.org/wiki/Burning_Mountain"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "slug": "what-is-a-waterspout",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🌪️",
+  "title": {
+    "en": "The spinning column over the sea",
+    "vi": "Cột xoáy trên mặt biển"
+  },
+  "hook": {
+    "en": "A long gray column joins the cloud to the sea. Is the cloud drinking?",
+    "vi": "Một cột xám dài nối đám mây với mặt biển. Có phải mây đang uống nước?"
+  },
+  "search": {
+    "en": [
+      "waterspout",
+      "tornado",
+      "ocean",
+      "storm",
+      "boat",
+      "Florida"
+    ],
+    "vi": [
+      "vòi rồng",
+      "vòi rồng nước",
+      "lốc xoáy",
+      "dông bão",
+      "thuyền",
+      "Florida"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A pale column reaches from a dark cloud to the sea near Florida, with dark rings on the water around it, seen from an aircraft in 1969",
+      "vi": "Một cột trắng nhạt nối từ đám mây tối xuống mặt biển gần Florida, xung quanh là những vòng nước sẫm, nhìn từ máy bay năm 1969"
+    },
+    "credit": "Dr. Joseph Golden, NOAA",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trombe.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What is the tall column of a waterspout mostly made of?",
+      "vi": "Cột cao của vòi rồng nước chủ yếu là gì?"
+    },
+    "choices": [
+      {
+        "en": "Seawater sucked up by the cloud",
+        "vi": "Nước biển bị mây hút lên"
+      },
+      {
+        "en": "Smoke from a ship",
+        "vi": "Khói từ một con tàu"
+      },
+      {
+        "en": "Tiny drops, like a cloud",
+        "vi": "Giọt li ti, giống như mây"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The spinning air turns its own moisture into tiny drops, just like in a cloud. Only near the bottom does the wind whip up spray from the sea.",
+      "vi": "Không khí xoáy làm hơi ẩm của chính nó đọng thành giọt li ti, y như trong mây. Chỉ ở gần chân cột, gió mới làm tung bụi nước biển."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look, far out at sea! A long, thin column hangs from a cloud. It touches the water, and it is spinning.\n\nThis is a waterspout. It looks as if the cloud is drinking the sea through a straw. But it is not! The column is made of air and tiny drops, like a cloud.\n\nMost waterspouts are gone after a few minutes.\n\nThey are pretty, but the wind can knock over boats. So if you see one, stay away from the water and go indoors.",
+      "explorer": "A waterspout is a column of air spinning over a sea or a lake. It looks as if water is being pulled up to the sky, but the column is really a thin cloud. The moisture in the air turns into tiny drops, and that is what you see.\n\nThere are two kinds. One is a real tornado that happens to be over water. It comes with a violent storm. The other kind is much more common and usually weaker. It starts at the surface of the water and grows upward, under a cloud that is still growing.\n\nIn the Florida Keys, a chain of islands in the USA, they are very common. On average they are 39 meters wide there, and most last between 5 and 15 minutes.\n\nEven a weak one can damage a boat. If you see one, leave the beach and go inside.",
+      "adult": "From a distance, a waterspout looks like a cloud drinking from the sea. In fact, what we see is mostly water from the air. Inside the spinning column the pressure is lower, so water vapor turns into fine drops and draws a pale tube in the sky. Only at the foot does the wind whip up a ring of salty spray.\n\nMeteorologists tell two types apart. Tornadic waterspouts are true tornadoes over water, born from severe thunderstorms. The others are often called fair-weather waterspouts, although a storm may not be far off. They form under growing clouds when there is little wind, and they begin at the surface.\n\nA pilot can sometimes see one before anyone on a beach can. First a dark patch with a light center appears on the water. Then dark and light bands curl around it, followed by the ring of spray. Only later does the full funnel show.\n\nOnce the spray ring is there, the wind is blowing at more than 74 kilometers per hour. That is enough to be a danger to small boats. The US weather service advises sailors to steer away at a right angle to the waterspout's path, and it issues a tornado warning if one comes ashore.",
+      "deep_dive": "Why does the air spin at all? The Swiss weather service compares it to a dancer doing a pirouette. Near the water there is often a slight turning motion, for example where two winds meet. When warm, moist air rises into a growing cloud, it stretches that turning air into a tall, narrow column. Like the dancer who draws in both arms, the air turns faster and faster.\n\nBy the time you see the funnel, the whirl has already been there for a while. It was simply invisible. The funnel usually shows from the top down, although the spinning of this common type started at the bottom.\n\nMuch of what we know goes back to 1969, when researchers in the Florida Keys studied waterspouts from the air and from the ground. They documented around 400 of them. The photo above was taken there that September by Joseph Golden. The five stages described at that time, from dark spot to decay, are still used today.\n\nThe end often comes from the cloud itself. When rain begins to fall nearby, it brings cold air down with it. That cuts off the supply of warm air, and the column tilts, thins out and breaks.\n\nMuch remains hard to measure. Many waterspouts are narrower than the beam of a weather radar, so the radar cannot see them. Direct measurements of the wind inside are very rare. Forecasters therefore still depend on people who report what they see: between 2006 and 2024, over 1,400 waterspouts were reported in the Keys alone.\n\nThey are not only found in the tropics. They turn up over the Mediterranean and even over the lakes of Switzerland, mostly in late summer and early autumn, when the water is warm. In September 2026 one was filmed off Gia Lai in Vietnam, where the local weather office called it a rare sight."
+    },
+    "vi": {
+      "kids": "Nhìn kìa, tít ngoài biển! Một cột dài và mảnh thõng xuống từ đám mây. Nó chạm mặt nước và đang quay tròn.\n\nĐó là vòi rồng nước. Trông cứ như đám mây đang uống nước biển bằng ống hút. Nhưng không phải đâu! Cái cột ấy gồm không khí và những giọt nước li ti, giống như mây.\n\nPhần lớn vòi rồng nước tan đi chỉ sau vài phút.\n\nNhìn thì đẹp, nhưng gió có thể làm lật thuyền. Vì vậy nếu thấy, bạn hãy tránh xa mặt nước và vào trong nhà nhé.",
+      "explorer": "Vòi rồng nước là một cột không khí xoáy trên mặt biển hoặc mặt hồ. Trông như nước đang bị kéo lên trời, nhưng cái cột ấy thật ra là một đám mây mảnh. Hơi ẩm trong không khí đọng thành những giọt li ti, và đó là thứ bạn nhìn thấy.\n\nCó hai loại. Một loại là vòi rồng thật sự, chỉ là nó ở trên mặt nước. Nó đi cùng những cơn dông dữ dội. Loại kia phổ biến hơn nhiều và thường yếu hơn. Nó bắt đầu từ mặt nước rồi mọc dần lên, bên dưới một đám mây đang lớn.\n\nỞ Florida Keys, một chuỗi đảo của nước Mỹ, vòi rồng nước rất hay gặp. Trung bình chúng rộng 39 mét, và phần lớn kéo dài từ 5 đến 15 phút.\n\nDù yếu, chúng vẫn có thể làm hỏng thuyền. Nếu thấy vòi rồng, bạn hãy rời bãi biển và vào trong nhà.",
+      "adult": "Nhìn từ xa, ta dễ tưởng đám mây đang hút nước biển. Thực ra thứ ta thấy chủ yếu là nước từ không khí. Bên trong cột xoáy, áp suất thấp hơn nên hơi nước ngưng tụ thành những giọt mịn, vẽ thành một chiếc ống nhạt màu giữa trời. Chỉ ở chân cột, gió mới làm tung lên một vòng bụi nước mặn.\n\nCác nhà khí tượng phân biệt hai loại. Loại thứ nhất là vòi rồng thật sự trên mặt nước, sinh ra từ những cơn dông mạnh. Loại thứ hai thường được gọi là vòi rồng nước lúc trời đẹp, dù dông có thể ở không xa. Chúng hình thành dưới những đám mây đang lớn, khi trời ít gió, và bắt đầu từ mặt nước.\n\nPhi công đôi khi nhìn thấy trước cả người đứng trên bờ. Đầu tiên, trên mặt nước xuất hiện một mảng tối với tâm sáng. Rồi những dải sẫm và nhạt cuộn quanh nó, tiếp theo là vòng bụi nước. Sau đó cả chiếc phễu mới hiện rõ.\n\nKhi đã có vòng bụi nước, gió đang thổi hơn 74 kilômét mỗi giờ. Chừng ấy đủ gây nguy hiểm cho thuyền nhỏ. Cơ quan thời tiết Mỹ khuyên người đi biển lái tránh theo hướng vuông góc với đường đi của vòi rồng, và phát cảnh báo lốc xoáy nếu nó tiến vào bờ.",
+      "deep_dive": "Vì sao không khí lại xoay? Cơ quan khí tượng Thụy Sĩ so sánh nó với một vũ công đang xoay người. Sát mặt nước thường có sẵn một chuyển động xoay nhẹ, chẳng hạn ở nơi hai luồng gió gặp nhau. Khi không khí ấm và ẩm bốc lên đám mây đang lớn, nó kéo luồng khí xoay ấy thành một cột cao và hẹp. Giống như vũ công thu hai tay vào người, không khí quay mỗi lúc một nhanh.\n\nĐến khi ta thấy chiếc phễu thì cột xoáy đã có mặt được một lúc rồi. Chỉ là nó vô hình. Chiếc phễu thường hiện ra từ trên xuống, dù ở loại phổ biến này, chuyển động xoáy bắt đầu từ bên dưới.\n\nNhiều hiểu biết của chúng ta có từ năm 1969, khi các nhà nghiên cứu ở Florida Keys theo dõi vòi rồng nước từ trên không và từ mặt đất. Họ ghi nhận khoảng 400 cái. Tấm ảnh ở trên do Joseph Golden chụp tại đó vào tháng 9 năm ấy. Năm giai đoạn được mô tả hồi đó, từ đốm tối đến lúc tan, nay vẫn được dùng.\n\nKết thúc thường đến từ chính đám mây. Khi mưa bắt đầu rơi gần đó, nó kéo theo không khí lạnh xuống. Nguồn khí ấm bị cắt, cột xoáy nghiêng đi, mảnh dần rồi đứt.\n\nNhiều điều vẫn khó đo. Nhiều vòi rồng nước hẹp hơn cả chùm sóng của radar thời tiết nên radar không thấy được. Các phép đo gió trực tiếp bên trong thì rất hiếm. Vì vậy ngành dự báo vẫn phải dựa vào những người báo lại điều mình thấy: từ năm 2006 đến 2024, riêng vùng Keys đã có hơn 1.400 vòi rồng nước được báo.\n\nChúng không chỉ có ở vùng nhiệt đới. Người ta gặp chúng trên Địa Trung Hải và cả trên các hồ của Thụy Sĩ, chủ yếu vào cuối hè, đầu thu, khi nước còn ấm. Tháng 9 năm 2026, một người dân đã quay được vòi rồng ngoài khơi Gia Lai, và đài khí tượng địa phương cho biết đó là cảnh hiếm gặp ở vùng biển này."
+    }
+  },
+  "didYouKnow": {
+    "en": "In the Florida Keys, a chain of islands in the USA, more than 1,400 waterspouts were reported between 2006 and 2024.",
+    "vi": "Ở Florida Keys, một chuỗi đảo của nước Mỹ, hơn 1.400 vòi rồng nước đã được báo từ năm 2006 đến 2024."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "waterspout",
+        "vi": "vòi rồng nước"
+      },
+      "meaning": {
+        "en": "A spinning column of air over a sea or a lake.",
+        "vi": "Cột không khí xoáy trên mặt biển hoặc mặt hồ."
+      }
+    },
+    {
+      "term": {
+        "en": "funnel",
+        "vi": "phễu"
+      },
+      "meaning": {
+        "en": "A shape that is wide at the top and narrow at the bottom.",
+        "vi": "Hình rộng ở trên và hẹp ở dưới."
+      }
+    },
+    {
+      "term": {
+        "en": "water vapor",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water that floats in the air as an invisible gas.",
+        "vi": "Nước ở dạng khí vô hình trong không khí."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How long do most waterspouts last?",
+        "vi": "Phần lớn vòi rồng nước kéo dài bao lâu?"
+      },
+      "choices": [
+        {
+          "en": "A few minutes",
+          "vi": "Chỉ vài phút"
+        },
+        {
+          "en": "Several days",
+          "vi": "Mấy ngày"
+        },
+        {
+          "en": "All summer long",
+          "vi": "Suốt cả mùa hè"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They fade quickly once they run out of warm, moist air.",
+        "vi": "Hết không khí ấm và ẩm là chúng tan rất nhanh."
+      }
+    },
+    {
+      "question": {
+        "en": "You are at the beach and see a waterspout. What is the right thing to do?",
+        "vi": "Bạn đang ở biển và thấy vòi rồng nước. Làm thế nào là đúng?"
+      },
+      "choices": [
+        {
+          "en": "Swim toward it",
+          "vi": "Bơi lại gần"
+        },
+        {
+          "en": "Go into a building",
+          "vi": "Vào trong nhà"
+        },
+        {
+          "en": "Wait in a small boat",
+          "vi": "Đợi trên thuyền nhỏ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Its wind can overturn boats, and sometimes it comes ashore.",
+        "vi": "Gió của nó có thể làm lật thuyền, và đôi khi nó tiến vào bờ."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-dust-devil",
+    "what-is-a-fire-whirl",
+    "how-typhoons-form",
+    "how-lightning-forms"
+  ],
+  "sources": [
+    {
+      "title": "US National Weather Service, Key West: Waterspouts",
+      "url": "https://www.weather.gov/key/Waterspouts"
+    },
+    {
+      "title": "NOAA National Ocean Service: What is a waterspout?",
+      "url": "https://oceanservice.noaa.gov/facts/waterspout.html"
+    },
+    {
+      "title": "National Geographic Education: Waterspout",
+      "url": "https://education.nationalgeographic.org/resource/waterspout/"
+    },
+    {
+      "title": "MeteoSwiss: Waterspouts",
+      "url": "https://www.meteoswiss.admin.ch/weather/weather-and-climate-from-a-to-z/waterspouts.html"
+    },
+    {
+      "title": "University of Reading: Waterspouts explained by a weather expert (2024)",
+      "url": "https://www.reading.ac.uk/news/2024/Expert-Comment/Waterspouts-explained-by-weather-expert"
+    },
+    {
+      "title": "NBC Miami: How a waterspout really forms",
+      "url": "https://www.nbcmiami.com/weather/a-tornado-over-water-heres-how-a-waterspout-really-forms/3880434/"
+    },
+    {
+      "title": "VietnamPlus: Vòi rồng trên vùng biển Gia Lai (2026)",
+      "url": "https://www.vietnamplus.vn/voi-rong-bat-ngo-xuat-hien-tren-vung-bien-gia-lai-canh-bao-nguy-co-dong-loc-post1135794.vnp"
+    }
+  ]
+}

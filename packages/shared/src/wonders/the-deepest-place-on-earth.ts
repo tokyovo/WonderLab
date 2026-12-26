@@ -66,7 +66,7 @@ export const theDeepestPlaceOnEarth = defineWonder({
     },
   ],
   badge: t("Deep-Sea Explorer", "Nhà thám hiểm biển sâu"),
-  together: t("Draw the sea on a strip of paper 110 cm long. 1 cm is 100 meters. Mark divers at almost half a centimeter and the end of sunlight at 10 cm.", "Vẽ biển lên dải giấy dài 110 cm, mỗi 1 cm là 100 mét. Đánh dấu thợ lặn ở gần nửa centimét, và nơi hết ánh nắng ở 10 cm."),
+  together: t("Draw the sea on a strip of paper 110 cm long. 1 cm is 100 meters. Mark divers at almost half a centimeter and the end of sunlight at 10 cm.", "Vẽ biển lên dải giấy dài 110 cm, mỗi 1 cm là 100 mét. Đánh dấu thợ lặn ở gần nửa xentimét, và nơi hết ánh nắng ở 10 cm."),
   sources: [
     { title: "NOAA Ocean Exploration: How deep is the ocean?", url: "https://oceanexplorer.noaa.gov/facts/ocean-depth.html" },
     { title: "NOAA: How does pressure change with ocean depth?", url: "https://oceanservice.noaa.gov/facts/pressure.html" },

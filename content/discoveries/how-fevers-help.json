@@ -1,0 +1,206 @@
+{
+  "slug": "how-fevers-help",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🌡️",
+  "title": {
+    "en": "How fevers help",
+    "vi": "Cơn sốt giúp ích thế nào?"
+  },
+  "hook": {
+    "en": "A sick lizard cannot heat itself up. So it goes and finds a fever in the sun!",
+    "vi": "Thằn lằn ốm không tự làm mình nóng lên được. Thế là nó ra nắng tìm cơn sốt!"
+  },
+  "search": {
+    "en": [
+      "sick",
+      "temperature",
+      "germs",
+      "lizard",
+      "shivering",
+      "flu"
+    ],
+    "vi": [
+      "bị ốm",
+      "nhiệt độ",
+      "mầm bệnh",
+      "thằn lằn",
+      "ớn lạnh",
+      "cúm",
+      "nóng đầu"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a desert lizard lying on a warm rock in the sun, with a large thermometer showing a high reading",
+      "vi": "Hình vẽ một con thằn lằn sa mạc nằm trên tảng đá ấm dưới nắng, bên cạnh là chiếc nhiệt kế lớn chỉ mức cao"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A lizard has caught germs. How does it get a fever?",
+      "vi": "Một con thằn lằn bị nhiễm mầm bệnh. Nó làm sao để sốt?"
+    },
+    "choices": [
+      {
+        "en": "It goes to a warm place",
+        "vi": "Nó đi tới chỗ ấm"
+      },
+      {
+        "en": "It puts on a woolly hat",
+        "vi": "Nó đội mũ len"
+      },
+      {
+        "en": "It drinks a cup of hot tea",
+        "vi": "Nó uống một tách trà nóng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Lizards take most of their heat from outside. When they are sick, some pick a warmer spot than usual.",
+      "vi": "Thằn lằn lấy phần lớn hơi ấm từ bên ngoài. Khi ốm, có con chọn chỗ ấm hơn bình thường."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your forehead is hot. You feel tired. You have a fever!\n\nBut where does the heat come from? You make it yourself! Germs have got into your body. Your brain notices this and turns up the heat, like a heater in winter.\n\nMany germs do not like that. They grow best when you are as warm as usual. And your body's guards wake up and get to work.\n\nSo a fever is a helper. But it can feel horrible. Always tell a grown-up when you feel hot or ill. Then rest and drink a lot.",
+      "explorer": "Deep inside your brain is a small area that works like a thermostat. Normally it is set to about 37 degrees Celsius. When defense cells discover germs, they send out signals. Then the brain raises the setting.\n\nNow something odd happens. You are warm, but you feel cold! That is because your body has not reached the new setting yet. So your muscles shiver, and shivering makes heat. When the fever goes down again, it is the other way around. You feel hot and sweat until you have cooled off.\n\nAt 38 degrees or more, doctors speak of a fever. It is not a disease itself. It is a sign that your body is fighting something, often a cold or the flu.\n\nThe heat makes life harder for many germs. It also gets your defense cells going.\n\nIf you feel hot, shivery or ill, tell an adult. They can measure your temperature and look after you.",
+      "adult": "A hot child worries every parent. Yet the British health service calls a high temperature \"a natural and healthy response to infection.\" It is very common in small children and usually disappears within one to four days.\n\nWhat matters most is how the child is doing, not just the number on the thermometer. Does the child drink? Do they play now and then, and react as usual? Plenty to drink, rest and somebody who checks on them, at night too, are a good start. The health service advises against wrapping the child up thickly, and also against undressing them or sponging them down with water. For questions about medicines, ask a pharmacist or doctor, because not everything that helps adults is suitable for children.\n\nSometimes you should not wait. Get medical advice quickly if a baby under three months has 38 degrees or more, or at three to six months 39, if the fever lasts five days or longer, if there is a rash, or if the child hardly drinks. Call an ambulance if the child has trouble breathing, has a stiff neck or a rash that does not fade under a pressed glass, is very hard to wake or has a seizure for the first time.\n\nOne more thing: a child who has been sitting in a hot car or playing in blazing heat can overheat. That is not a fever. The body has not chosen this heat, and it is an emergency.",
+      "deep_dive": "Does a fever really help, or is it just an unpleasant side effect? It is hard to test this in people. In the 1970s, a group of researchers led by Matthew Kluger turned to the desert iguana, a lizard from North America. Lizards steer their body temperature mainly by moving between warm and cool places. After the researchers had injected them with bacteria, the animals developed a fever of about two degrees. Then came the crucial test. The team kept infected lizards at different fixed temperatures. In the warmth, clearly more of them survived than in the cool.\n\nZebrafish do something similar. When their body believes that a virus has attacked, they swim to warmer water. In an experiment published in 2013, fish that were not given this choice survived an infection less often. However, not every animal reacts this way. When researchers pooled 47 studies on amphibians and reptiles in 2026, the picture was clear for amphibians, but not for reptiles as a whole.\n\nFever is ancient, then. Experts estimate that it has existed among vertebrates for more than 600 million years. Something useless would hardly have lasted that long.\n\nDoes that mean you should never lower a fever? That does not follow. In 2013, researchers pooled five studies of sick children. With fever medicine, the fever did not last longer, but was over about four hours sooner on average. The studies were small in number, and three of the six they found dealt with malaria. So doctors mainly ask whether a child is suffering, and not only how high the fever is.\n\nBy the way, the famous 37 degrees come from the German doctor Carl Wunderlich, who had temperatures taken from 25,000 patients in the 19th century. Newer measurements from Britain give an average of 36.6. What is normal varies from person to person."
+    },
+    "vi": {
+      "kids": "Trán bạn nóng. Bạn thấy mệt. Bạn bị sốt rồi!\n\nNhưng hơi nóng từ đâu ra? Chính bạn làm ra đấy! Mầm bệnh đã lọt vào cơ thể. Não bạn nhận ra và vặn nóng lên, giống như bật lò sưởi vào mùa đông.\n\nNhiều mầm bệnh không thích thế. Chúng lớn nhanh nhất khi người bạn ấm như bình thường. Còn những lính gác trong cơ thể thì tỉnh dậy và bắt tay vào việc.\n\nVậy cơn sốt đang giúp bạn đấy. Nhưng nó có thể làm bạn rất khó chịu. Khi thấy nóng hoặc mệt, hãy luôn nói với người lớn. Rồi nghỉ ngơi và uống nhiều nước.",
+      "explorer": "Sâu trong não bạn có một vùng nhỏ hoạt động như bộ điều chỉnh nhiệt độ. Bình thường nó được đặt ở khoảng 37 độ C. Khi phát hiện mầm bệnh, các tế bào bảo vệ gửi tín hiệu đi. Thế là não nâng mức đặt lên.\n\nLúc này có chuyện lạ. Người bạn nóng mà bạn lại thấy lạnh! Đó là vì cơ thể chưa đạt tới mức mới. Thế là cơ bắp run lên, và run thì sinh ra nhiệt. Khi cơn sốt hạ, mọi thứ ngược lại. Bạn thấy nóng và đổ mồ hôi cho đến khi mát trở lại.\n\nTừ 38 độ trở lên, bác sĩ gọi là sốt. Bản thân nó không phải là bệnh. Nó là dấu hiệu cho thấy cơ thể đang chống lại thứ gì đó, thường là cảm lạnh hoặc cúm.\n\nHơi nóng làm nhiều mầm bệnh khó sống hơn. Nó cũng thúc các tế bào bảo vệ làm việc.\n\nNếu thấy nóng, ớn lạnh hoặc mệt, hãy nói với người lớn. Họ có thể đo nhiệt độ và chăm sóc bạn.",
+      "adult": "Con nóng sốt thì bố mẹ nào cũng lo. Thế nhưng cơ quan y tế Anh gọi nhiệt độ cao là \"phản ứng tự nhiên và lành mạnh trước nhiễm trùng\". Sốt rất thường gặp ở trẻ nhỏ và thường hết sau một đến bốn ngày.\n\nĐiều quan trọng nhất là trẻ ra sao, chứ không chỉ là con số trên nhiệt kế. Trẻ có uống nước không? Thỉnh thoảng có chơi, có phản ứng như mọi khi không? Uống nhiều nước, nghỉ ngơi và có người để mắt tới, cả ban đêm, là khởi đầu tốt. Cơ quan y tế Anh khuyên không nên ủ trẻ quá kín, cũng không nên cởi hết quần áo hay lau người bằng nước để hạ sốt. Về thuốc, hãy hỏi dược sĩ hoặc bác sĩ, vì không phải thứ gì giúp được người lớn cũng hợp với trẻ em.\n\nCó lúc không nên chờ. Hãy hỏi ý kiến bác sĩ ngay nếu bé dưới ba tháng tuổi sốt từ 38 độ, bé ba đến sáu tháng sốt từ 39 độ, nếu sốt kéo dài từ năm ngày, nếu có phát ban hoặc trẻ hầu như không uống gì. Hãy gọi cấp cứu nếu trẻ khó thở, cứng cổ, có vết ban không mờ đi khi ép ly thủy tinh lên, rất khó đánh thức hoặc lần đầu bị co giật.\n\nThêm một điều: trẻ ngồi trong xe nóng hay chơi dưới nắng gắt có thể bị quá nóng. Đó không phải là sốt. Cơ thể không tự chọn mức nóng ấy, và đây là trường hợp cấp cứu.",
+      "deep_dive": "Cơn sốt có thật sự giúp ích, hay chỉ là một tác dụng phụ khó chịu? Thật khó thử nghiệm điều này ở người. Vào những năm 1970, nhóm của nhà nghiên cứu Matthew Kluger tìm đến cự đà sa mạc, một loài thằn lằn Bắc Mỹ. Thằn lằn điều chỉnh thân nhiệt chủ yếu bằng cách đi lại giữa chỗ ấm và chỗ mát. Sau khi bị tiêm vi khuẩn, chúng sốt lên khoảng hai độ. Rồi đến phép thử quyết định. Nhóm giữ những con bị nhiễm bệnh ở các mức nhiệt cố định khác nhau. Ở chỗ ấm, số con sống sót nhiều hơn hẳn so với ở chỗ mát.\n\nCá ngựa vằn cũng làm tương tự. Khi cơ thể tưởng bị vi rút tấn công, chúng bơi tới vùng nước ấm hơn. Trong một thí nghiệm công bố năm 2013, những con không được chọn như thế ít sống sót hơn khi nhiễm bệnh. Tuy nhiên, không phải con vật nào cũng phản ứng như vậy. Năm 2026, khi các nhà nghiên cứu gộp 47 nghiên cứu về lưỡng cư và bò sát, kết quả rõ ràng ở lưỡng cư, nhưng chưa rõ ở bò sát nói chung.\n\nVậy sốt là chuyện rất cổ xưa. Các chuyên gia ước tính nó đã có ở động vật có xương sống hơn 600 triệu năm. Một thứ vô ích khó mà tồn tại lâu đến thế.\n\nVậy có phải không bao giờ nên hạ sốt? Không thể kết luận như thế. Năm 2013, các nhà nghiên cứu gộp năm nghiên cứu về trẻ bị bệnh. Khi dùng thuốc hạ sốt, cơn sốt không kéo dài hơn mà còn hết sớm hơn trung bình khoảng bốn giờ. Số nghiên cứu còn ít, và ba trong sáu nghiên cứu họ tìm được là về sốt rét. Vì vậy, bác sĩ chủ yếu xem trẻ có khó chịu không, chứ không chỉ xem sốt cao bao nhiêu.\n\nNhân tiện, con số 37 độ nổi tiếng là của bác sĩ người Đức Carl Wunderlich, người đã cho đo nhiệt độ của 25.000 bệnh nhân vào thế kỷ 19. Các phép đo mới hơn ở Anh cho mức trung bình 36,6 độ. Thế nào là bình thường thì mỗi người mỗi khác."
+    }
+  },
+  "didYouKnow": {
+    "en": "At the start of a fever you can be hot and still shiver. The shivering makes even more heat!",
+    "vi": "Lúc mới sốt, người bạn nóng mà vẫn run. Chính cơn run lại sinh thêm nhiệt!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fever",
+        "vi": "sốt"
+      },
+      "meaning": {
+        "en": "When your body makes itself hotter than usual.",
+        "vi": "Khi cơ thể tự làm mình nóng hơn bình thường."
+      }
+    },
+    {
+      "term": {
+        "en": "to shiver",
+        "vi": "run"
+      },
+      "meaning": {
+        "en": "To shake a little all over, often from cold.",
+        "vi": "Rung nhẹ khắp người, thường là vì lạnh."
+      }
+    },
+    {
+      "term": {
+        "en": "thermometer",
+        "vi": "nhiệt kế"
+      },
+      "meaning": {
+        "en": "A tool that shows how warm something is.",
+        "vi": "Dụng cụ cho biết một vật ấm đến đâu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Who turns up the heat when you have a fever?",
+        "vi": "Khi bạn sốt, ai vặn nóng lên?"
+      },
+      "choices": [
+        {
+          "en": "The blanket on your bed",
+          "vi": "Tấm chăn trên giường"
+        },
+        {
+          "en": "The germs, with tiny ovens",
+          "vi": "Mầm bệnh, bằng những cái lò tí hon"
+        },
+        {
+          "en": "Your own brain",
+          "vi": "Chính não của bạn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Your brain does it on purpose, to fight the germs.",
+        "vi": "Não cố ý làm vậy để chống lại mầm bệnh."
+      }
+    },
+    {
+      "question": {
+        "en": "What should you do when you feel hot and ill?",
+        "vi": "Khi thấy nóng và mệt, bạn nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Run around until it is gone",
+          "vi": "Chạy nhảy cho đến khi hết"
+        },
+        {
+          "en": "Tell a grown-up and rest",
+          "vi": "Nói với người lớn và nghỉ ngơi"
+        },
+        {
+          "en": "Keep it a secret from everyone",
+          "vi": "Giữ bí mật với mọi người"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Grown-ups can look after you and call a doctor if needed.",
+        "vi": "Người lớn có thể chăm sóc bạn và gọi bác sĩ khi cần."
+      }
+    }
+  ],
+  "related": [
+    "how-white-blood-cells-fight",
+    "how-germs-spread",
+    "how-antibiotics-work"
+  ],
+  "sources": [
+    {
+      "title": "NHS: High temperature in children",
+      "url": "https://www.nhs.uk/conditions/fever-in-children/"
+    },
+    {
+      "title": "MedlinePlus (NIH): Fever",
+      "url": "https://medlineplus.gov/fever.html"
+    },
+    {
+      "title": "Kluger and others 1975: Fever and survival in lizards",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1114347/"
+    },
+    {
+      "title": "Boltaña and others 2013: Fever in zebrafish",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730603/"
+    },
+    {
+      "title": "Giacometti and others 2026: Fever in amphibians and reptiles",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13730800/"
+    },
+    {
+      "title": "Purssell and While 2013: Fever medicine and recovery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23664629/"
+    },
+    {
+      "title": "Protsiv and others 2020: Body temperature over time",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6946399/"
+    },
+    {
+      "title": "Wikipedia: Fever",
+      "url": "https://en.wikipedia.org/wiki/Fever"
+    }
+  ]
+}

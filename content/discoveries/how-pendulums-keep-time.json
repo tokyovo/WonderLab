@@ -1,0 +1,198 @@
+{
+  "slug": "how-pendulums-keep-time",
+  "category": "science",
+  "color": "earth",
+  "icon": "🕰️",
+  "title": {
+    "en": "How Do Pendulums Keep Time?",
+    "vi": "Con lắc giữ nhịp thời gian thế nào?"
+  },
+  "hook": {
+    "en": "One old penny can make the most famous clock in London run faster!",
+    "vi": "Chỉ một đồng xu cũ cũng làm chiếc đồng hồ nổi tiếng nhất London chạy nhanh hơn!"
+  },
+  "search": {
+    "en": [
+      "clock",
+      "Big Ben",
+      "London",
+      "tick tock",
+      "swing",
+      "Galileo"
+    ],
+    "vi": [
+      "đồng hồ",
+      "quả lắc",
+      "Big Ben",
+      "tích tắc",
+      "đung đưa",
+      "Galileo"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a tall clock and three pendulums. Two are long, with a small and a big ball, and one is short",
+      "vi": "Hình vẽ đồng hồ tủ đứng và ba con lắc. Hai con lắc dài mang quả cầu nhỏ và to, một con lắc thì ngắn"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "The big clock of Big Ben is a tiny bit slow. How do the clock keepers help it?",
+      "vi": "Đồng hồ Big Ben chạy chậm một chút xíu. Người trông đồng hồ làm gì?"
+    },
+    "choices": [
+      {
+        "en": "They push the hands with a broom",
+        "vi": "Lấy chổi đẩy kim đồng hồ"
+      },
+      {
+        "en": "They put a coin on its pendulum",
+        "vi": "Đặt một đồng xu lên con lắc"
+      },
+      {
+        "en": "They ring the bell a bit earlier",
+        "vi": "Rung chuông sớm hơn một chút"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The coin lifts the middle of the weight a little. Then the pendulum acts as if it were shorter and swings faster!",
+      "vi": "Đồng xu làm trọng tâm nhích lên một chút. Khi đó con lắc như ngắn lại và đung đưa nhanh hơn!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Tick, tock! In some old clocks, a weight swings from side to side on a long rod. That is a pendulum.\n\nEach swing takes the same time. Even if the swing gets a little smaller, it still takes the same time! That makes a pendulum great for counting seconds.\n\nDoes a heavy weight swing faster than a light one? No! Only the length matters. A short pendulum swings quickly. A long one swings slowly.\n\nIn the clock, a wheel moves on one tooth with every swing. Tick!",
+      "explorer": "About 400 years ago, the Italian scientist Galileo studied weights on strings. He noticed something strange. A wide swing and a small swing take almost the same time. A wide one has a longer way to go, but it also moves faster.\n\nIt does not matter how heavy the weight is either. What counts is the length. A pendulum about one meter long takes one second to swing from one side to the other. Make it four times longer, and each swing takes twice as long.\n\nThen Christiaan Huygens, a scientist from the Netherlands, built a clock with a pendulum in 1656. Clocks before that were wrong by about 15 minutes a day. His kind was soon wrong by only about 15 seconds!\n\nA small part called the escapement does two jobs at each swing. It lets a wheel turn by one tooth, and it gives the pendulum a tiny push so that it never stops. That is what makes the ticking.",
+      "adult": "A story says that the student Galileo watched a lamp swinging in the cathedral of Pisa and timed it by his own pulse. It may be true, but it was his first biographer who told it. What is certain is that he studied pendulums thoroughly from 1602. At 77, already blind, he was still thinking about a clock with a pendulum. He did not live to see one.\n\nChristiaan Huygens succeeded in 1656, and for nearly three centuries nothing kept time better.\n\nThe clocks had one weakness, though. In summer they ran slow, by up to a minute a week. Metal rods grow a little in the heat, and a longer pendulum swings more slowly. Clockmakers came up with clever remedies. Some hung a jar of mercury at the bottom. When the rod grew downward, the mercury rose in its jar and made up for it.\n\nThe clock of Big Ben still has a pendulum, and its keepers adjust it with old pennies. A coin on top lifts the center of the weight very slightly, as if the pendulum had become shorter. One penny makes the clock gain 0.4 seconds a day.\n\nThe best pendulum clock of all, from the 1920s, was off by only about a second in a year. Then came quartz.",
+      "deep_dive": "The time of a swing depends on two things only: the length of the pendulum and the strength of gravity. More exactly, it grows with the square root of the length divided by gravity. The mass drops out, because a heavier bob is pulled harder but is also harder to move. On the Moon, with a sixth of our gravity, the same clock would tick about 2.5 times more slowly.\n\nThe rule about small and wide swings is only nearly true. If a pendulum swings out by 23 degrees, each swing takes one percent longer than a tiny one. That would be a quarter of an hour in a day. Huygens knew this, and he looked for the curve on which every swing takes exactly the same time. In practice it was easier to let the pendulum swing only a little.\n\nBecause gravity matters, a pendulum can also measure it. In 1671 the Frenchman Jean Richer took a clock to Cayenne, near the equator. There it ran two and a half minutes a day slower than in Paris. Isaac Newton later explained why. The spinning Earth is not a perfect ball but slightly flattened, and so gravity is weaker at the equator than near the poles.\n\nA pendulum can show that spin directly. In 1851 Léon Foucault hung a 28 kilogram weight on a wire 67 meters long in the Panthéon in Paris. Nothing turns the swing itself, or almost nothing. Yet hour after hour its line moved round, by about 11 degrees each hour. It was the floor that was turning, with the whole Earth below it. At the poles, the line would go round once in about a day. At the equator, it would not turn at all."
+    },
+    "vi": {
+      "kids": "Tích, tắc! Trong một số đồng hồ cổ, có một quả nặng đung đưa qua lại ở đầu một thanh dài. Đó là con lắc.\n\nLần đung đưa nào cũng mất chừng ấy thời gian. Kể cả khi nó đung đưa hẹp hơn một chút, thời gian vẫn như cũ! Vì thế con lắc rất hợp để đếm giây.\n\nQuả nặng có đung đưa nhanh hơn quả nhẹ không? Không! Chỉ chiều dài mới quan trọng. Con lắc ngắn đung đưa nhanh. Con lắc dài đung đưa chậm.\n\nTrong đồng hồ, cứ mỗi lần con lắc đung đưa, một bánh xe nhích thêm một răng. Tích!",
+      "explorer": "Cách đây khoảng 400 năm, nhà khoa học Ý Galileo (Ga-li-lê) nghiên cứu những quả nặng treo trên dây. Ông nhận ra một điều lạ. Đung đưa rộng hay hẹp đều mất thời gian gần như nhau. Khi đung đưa rộng, quả nặng phải đi quãng đường dài hơn, nhưng nó cũng đi nhanh hơn.\n\nQuả nặng bao nhiêu cũng không quan trọng. Điều quyết định là chiều dài. Con lắc dài khoảng một mét mất một giây để đi từ bên này sang bên kia. Làm nó dài gấp bốn lần thì mỗi lần đung đưa lâu gấp đôi.\n\nNăm 1656, nhà khoa học Hà Lan Christiaan Huygens chế tạo đồng hồ có con lắc. Đồng hồ trước đó sai khoảng 15 phút mỗi ngày. Chẳng bao lâu, loại của ông chỉ còn sai khoảng 15 giây!\n\nMột bộ phận nhỏ gọi là cơ cấu hồi làm hai việc trong mỗi lần đung đưa. Nó cho bánh xe quay thêm một răng, và đẩy nhẹ con lắc để con lắc không bao giờ dừng. Tiếng tích tắc phát ra từ đó.",
+      "adult": "Có chuyện kể rằng thời sinh viên, Galileo (Ga-li-lê) nhìn một ngọn đèn đung đưa trong nhà thờ lớn ở Pisa và đo thời gian bằng nhịp tim của mình. Có thể đó là chuyện thật, nhưng người kể lại là người đầu tiên viết tiểu sử cho ông. Điều chắc chắn là ông nghiên cứu kĩ con lắc từ năm 1602. Ở tuổi 77, khi đã mù, ông vẫn suy nghĩ về một chiếc đồng hồ dùng con lắc. Ông không kịp nhìn thấy nó ra đời.\n\nChristiaan Huygens thành công vào năm 1656, và suốt gần ba thế kỉ, không gì giữ giờ tốt hơn.\n\nTuy vậy, loại đồng hồ này có một điểm yếu. Mùa hè chúng chạy chậm, có khi tới một phút mỗi tuần. Thanh kim loại dài ra một chút khi nóng, mà con lắc dài hơn thì đung đưa chậm hơn. Thợ đồng hồ nghĩ ra những cách khắc phục rất tài tình. Có người treo một lọ thủy ngân ở đầu dưới. Khi thanh dài xuống dưới, thủy ngân dâng lên trong lọ và bù lại.\n\nĐồng hồ Big Ben đến nay vẫn dùng con lắc, và người trông coi chỉnh nó bằng những đồng xu cũ. Một đồng xu đặt lên trên làm trọng tâm nhích lên rất ít, như thể con lắc ngắn lại. Mỗi đồng xu làm đồng hồ nhanh thêm 0,4 giây một ngày.\n\nChiếc đồng hồ con lắc tốt nhất, ra đời trong những năm 1920, chỉ sai khoảng một giây trong một năm. Rồi thạch anh xuất hiện.",
+      "deep_dive": "Thời gian của một lần đung đưa chỉ phụ thuộc vào hai thứ: chiều dài con lắc và độ mạnh của trọng lực. Chính xác hơn, nó tỉ lệ với căn bậc hai của chiều dài chia cho gia tốc trọng trường. Khối lượng không còn ảnh hưởng, vì quả nặng hơn bị kéo mạnh hơn nhưng cũng khó chuyển động hơn. Trên Mặt Trăng, nơi trọng lực chỉ bằng một phần sáu ở đây, cùng chiếc đồng hồ ấy sẽ gõ nhịp chậm hơn khoảng 2,5 lần.\n\nQuy tắc về đung đưa rộng và hẹp chỉ gần đúng. Nếu con lắc lệch ra 23 độ, mỗi lần đung đưa dài hơn một phần trăm so với khi lệch rất ít. Tính cả ngày thì thành một phần tư giờ. Huygens biết điều này, và ông đi tìm đường cong mà trên đó mọi lần đung đưa đều mất đúng bằng nhau. Trong thực tế, cứ cho con lắc đung đưa thật hẹp thì dễ hơn.\n\nVì trọng lực có ảnh hưởng nên con lắc cũng đo được trọng lực. Năm 1671, một người Pháp tên là Jean Richer mang đồng hồ đến Cayenne, gần xích đạo. Ở đó nó chạy chậm hơn ở Paris hai phút rưỡi mỗi ngày. Về sau, Isaac Newton giải thích vì sao. Trái Đất tự quay không phải là quả cầu hoàn hảo mà hơi dẹt, nên trọng lực ở xích đạo yếu hơn ở gần hai cực.\n\nCon lắc còn cho ta thấy trực tiếp sự quay ấy. Năm 1851, Léon Foucault treo một quả nặng 28 kilôgam bằng sợi dây dài 67 mét trong điện Panthéon ở Paris. Không có gì làm xoay hướng đung đưa của nó, hoặc gần như không có gì. Vậy mà hết giờ này sang giờ khác, đường đung đưa cứ xoay dần, khoảng 11 độ mỗi giờ. Chính sàn nhà đang quay, cùng với cả Trái Đất bên dưới. Ở hai cực, đường ấy sẽ xoay hết một vòng trong khoảng một ngày. Ở xích đạo, nó không xoay chút nào."
+    }
+  },
+  "didYouKnow": {
+    "en": "The keepers of Big Ben's clock use old pennies. One coin on the pendulum makes it gain 0.4 seconds a day!",
+    "vi": "Người trông đồng hồ Big Ben dùng những đồng xu cũ. Đặt một đồng lên con lắc, đồng hồ nhanh thêm 0,4 giây mỗi ngày!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pendulum",
+        "vi": "con lắc"
+      },
+      "meaning": {
+        "en": "A weight that hangs down and swings from side to side.",
+        "vi": "Quả nặng treo lơ lửng và đung đưa qua lại."
+      }
+    },
+    {
+      "term": {
+        "en": "swing",
+        "vi": "đung đưa"
+      },
+      "meaning": {
+        "en": "To move from side to side while hanging.",
+        "vi": "Chuyển động qua lại trong khi đang treo."
+      }
+    },
+    {
+      "term": {
+        "en": "length",
+        "vi": "chiều dài"
+      },
+      "meaning": {
+        "en": "How long something is.",
+        "vi": "Vật đó dài bao nhiêu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which pendulum swings faster?",
+        "vi": "Con lắc nào đung đưa nhanh hơn?"
+      },
+      "choices": [
+        {
+          "en": "The heavy one",
+          "vi": "Con lắc nặng"
+        },
+        {
+          "en": "The long one",
+          "vi": "Con lắc dài"
+        },
+        {
+          "en": "The short one",
+          "vi": "Con lắc ngắn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Only the length matters, not the weight.",
+        "vi": "Chỉ chiều dài mới quan trọng, còn nặng hay nhẹ thì không."
+      }
+    },
+    {
+      "question": {
+        "en": "What does a wheel in the clock do with every swing?",
+        "vi": "Mỗi lần con lắc đung đưa, bánh xe trong đồng hồ làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It moves on one tooth",
+          "vi": "Nhích thêm một răng"
+        },
+        {
+          "en": "It falls asleep",
+          "vi": "Ngủ gật"
+        },
+        {
+          "en": "It spins back to midnight",
+          "vi": "Quay ngược về nửa đêm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "That is how the clock counts the swings. Tick, tock!",
+        "vi": "Đồng hồ đếm số lần đung đưa như thế. Tích, tắc!"
+      }
+    }
+  ],
+  "related": [
+    "how-quartz-watches-work",
+    "how-atomic-clocks-work",
+    "what-is-gravity",
+    "how-roller-coasters-stay-on"
+  ],
+  "sources": [
+    {
+      "title": "NIST: A Walk Through Time",
+      "url": "https://www.nist.gov/node/446006"
+    },
+    {
+      "title": "Rice University, The Galileo Project: Pendulum clock",
+      "url": "https://galileo.library.rice.edu/sci/instruments/pendulum.html"
+    },
+    {
+      "title": "Wikipedia: Pendulum",
+      "url": "https://en.wikipedia.org/wiki/Pendulum"
+    },
+    {
+      "title": "Wikipedia: Pendulum clock",
+      "url": "https://en.wikipedia.org/wiki/Pendulum_clock"
+    },
+    {
+      "title": "Wikipedia: Big Ben",
+      "url": "https://en.wikipedia.org/wiki/Big_Ben"
+    },
+    {
+      "title": "Wikipedia: Foucault pendulum",
+      "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+    }
+  ]
+}

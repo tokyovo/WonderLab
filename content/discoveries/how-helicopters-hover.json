@@ -1,0 +1,200 @@
+{
+  "slug": "how-helicopters-hover",
+  "category": "science",
+  "color": "sky",
+  "icon": "🚁",
+  "title": {
+    "en": "How Do Helicopters Hover?",
+    "vi": "Vì sao trực thăng đứng yên trên không?"
+  },
+  "hook": {
+    "en": "It can stand still in the air. But without its little tail rotor, it would spin!",
+    "vi": "Nó đứng yên được giữa trời. Nhưng thiếu cánh quạt nhỏ ở đuôi, nó sẽ quay tít!"
+  },
+  "search": {
+    "en": [
+      "chopper",
+      "rotor",
+      "blades",
+      "propeller",
+      "pilot",
+      "flying"
+    ],
+    "vi": [
+      "máy bay lên thẳng",
+      "cánh quạt",
+      "phi công",
+      "lực nâng",
+      "chong chóng tre"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A black helicopter hovers just above a landing pad marked with a big H. Its shadow lies below it on the ground",
+      "vi": "Một chiếc trực thăng đen bay đứng ngay trên bãi đáp có chữ H lớn. Bóng của nó in trên mặt đất"
+    },
+    "credit": "NASA/Ken Ulbrich",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/AFRC2021-0023-099"
+  },
+  "guess": {
+    "question": {
+      "en": "What is the small rotor on a helicopter's tail for?",
+      "vi": "Cánh quạt nhỏ ở đuôi trực thăng để làm gì?"
+    },
+    "choices": [
+      {
+        "en": "To stop the cabin from spinning",
+        "vi": "Để khoang lái không quay tròn"
+      },
+      {
+        "en": "To push the helicopter forward",
+        "vi": "Để đẩy trực thăng bay về phía trước"
+      },
+      {
+        "en": "To blow cool air on the engine",
+        "vi": "Để thổi mát cho động cơ"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The big rotor turns one way, so the body wants to turn the other way. The tail rotor holds it still.",
+      "vi": "Cánh quạt lớn quay một chiều nên thân máy bay muốn quay chiều ngược lại. Cánh quạt đuôi giữ nó yên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Whup, whup, whup! The big blades on top of a helicopter are wings that go around and around. They push lots of air down. The air pushes the helicopter up.\n\nIf the push up is just as strong as the weight, the helicopter stays right where it is. That is called hovering.\n\nBut there is a problem! When the big blades turn one way, the cabin wants to turn the other way. So there is a small rotor on the tail. It pushes sideways and keeps the cabin still.",
+      "explorer": "An airplane has to race forward so that air flows over its wings. A helicopter has a better trick. It keeps its body still and moves only the wings! The rotor blades are long, thin wings that turn in a circle. They pull air in from above and throw it down.\n\nThe pilot has three controls. One lever tilts all the blades at the same time, so the helicopter goes up or down. A stick tips the whole circle of blades. Then some of the push goes sideways, and the helicopter flies forward, back, left or right. Two pedals change the push of the tail rotor and turn the nose.\n\nSome helicopters have no tail rotor. They have two big rotors instead, which turn in opposite directions and cancel each other's twist.\n\nIn China, people were already playing with spinning bamboo tops that fly up more than 1,600 years ago!",
+      "adult": "Hovering looks calm from the ground. For the pilot it is hard work. A helicopter in the air has nothing to hold on to, and every puff of wind starts it drifting. Hands and feet make small corrections all the time, and each upsets something else. More lift, for example, takes more engine power. That increases the twist on the cabin, so the pedals must be moved too.\n\nThis twist follows from an old rule: every push has a push back. While the engine drives the rotor to the left, the machine around it is pushed to the right. On most helicopters, a small rotor at the end of a long tail pushes against it. The long tail works like the handle of a wrench: the farther out the push, the more it achieves.\n\nStaying in one place is also expensive. The helicopter sits in its own stream of falling air and has to keep climbing against it. Once it moves forward, the rotor meets fresh, still air and suddenly gets more lift from the same power.\n\nAnd if the engine stops? The helicopter does not drop like a stone. The pilot at once flattens the blades and lets the machine sink. Air now streams up through the rotor and keeps it turning, as with a falling maple seed. Just above the ground, the pilot uses the energy stored in the blades for a soft landing. Every helicopter pilot trains for this.",
+      "deep_dive": "To hover, a rotor has to throw air down with exactly enough force to balance the weight. It can throw a lot of air slowly or a little air fast. The first way takes much less power, and that is why helicopters have such long blades.\n\nSteering a spinning rotor is a puzzle of its own. To fly forward, the circle of blades has to tilt forward. So the angle of each blade changes during every turn, a little steeper on one side and flatter on the other. But a blade needs time to rise, and its greatest height comes about a quarter of a turn after the strongest push. The mechanism below the rotor is built to allow for that.\n\nNow try all of this on Mars. Gravity there is only about a third of ours, which helps. But the air has about one hundredth of the density of ours at sea level. The NASA helicopter Ingenuity therefore had oversized blades that made 2,400 turns or more every minute. It had two rotors, one above the other, turning in opposite directions, so it needed none on the tail.\n\nOn April 19, 2021, it made the first powered and controlled flight on another planet. At most five flights were planned. It made 72 before a blade broke during a landing in January 2024.\n\nThe highest unpowered descent on Earth was not planned at all. In 1972, the Frenchman Jean Boulet climbed to 12,440 meters. When he reduced power, the engine went out in air at minus 63 degrees and would not start again. With the rotor driven only by the air that streamed up from below, he came all the way down and landed safely."
+    },
+    "vi": {
+      "kids": "Phành phạch, phành phạch! Những cánh quạt lớn trên nóc trực thăng là những chiếc cánh cứ quay tròn mãi. Chúng đẩy thật nhiều không khí xuống dưới. Không khí đẩy trực thăng lên.\n\nNếu lực đẩy lên mạnh đúng bằng sức nặng thì trực thăng đứng nguyên một chỗ. Người ta gọi đó là bay đứng.\n\nNhưng có một rắc rối! Khi cánh quạt lớn quay một chiều, khoang lái lại muốn quay theo chiều ngược lại. Vì thế ở đuôi có một cánh quạt nhỏ. Nó đẩy sang ngang và giữ cho khoang lái đứng yên.",
+      "explorer": "Máy bay phải lao về phía trước để không khí chảy qua cánh. Trực thăng có mẹo hay hơn. Nó để yên thân mình và chỉ cho cánh chuyển động! Mỗi cánh quạt là một chiếc cánh dài và mảnh, quay thành vòng tròn. Chúng hút không khí từ phía trên và hất xuống dưới.\n\nPhi công có ba bộ phận điều khiển. Một cần gạt làm mọi cánh quạt nghiêng cùng lúc, nhờ đó trực thăng lên hoặc xuống. Một cần lái làm nghiêng cả vòng cánh quạt. Khi ấy một phần lực đẩy hướng sang bên, và trực thăng bay tới, lùi, sang trái hoặc sang phải. Hai bàn đạp thay đổi lực đẩy của cánh quạt đuôi để xoay mũi máy bay.\n\nCó loại trực thăng không có cánh quạt đuôi. Thay vào đó, chúng có hai cánh quạt lớn quay ngược chiều nhau, nên lực làm xoay thân máy bay bị triệt tiêu.\n\nỞ Trung Quốc, từ hơn 1.600 năm trước, người ta đã chơi chong chóng tre biết bay lên trời rồi đấy!",
+      "adult": "Nhìn từ mặt đất, trực thăng bay đứng trông thật thong thả. Với phi công, đó là việc vất vả. Giữa không trung, trực thăng chẳng có gì để bám, và một làn gió nhẹ cũng đủ làm nó trôi đi. Tay và chân phi công phải chỉnh liên tục, mà chỉnh cái này lại lệch cái kia. Chẳng hạn, muốn thêm lực nâng thì phải tăng công suất động cơ. Lực làm xoay khoang lái cũng tăng theo, thế là phải chỉnh cả bàn đạp.\n\nLực xoay này là một ví dụ về lực và phản lực. Động cơ làm cánh quạt quay một chiều, còn chính nó bị đẩy theo chiều ngược lại. Ở phần lớn trực thăng, một cánh quạt nhỏ ở cuối chiếc đuôi dài đẩy để chống lại. Đuôi dài có tác dụng như cán của chiếc cờ lê: đẩy càng xa trục thì càng có hiệu quả.\n\nĐứng yên một chỗ còn rất tốn sức. Trực thăng nằm giữa luồng khí đang đi xuống do chính nó tạo ra, nên phải liên tục \"leo\" ngược luồng khí ấy. Khi bay tới, cánh quạt gặp không khí mới còn đứng yên và lập tức có thêm lực nâng với cùng công suất.\n\nThế nếu động cơ ngừng thì sao? Trực thăng không rơi như hòn đá. Phi công lập tức giảm góc nghiêng của cánh quạt và để máy bay hạ xuống. Không khí giờ thổi ngược từ dưới lên qua cánh quạt và giữ cho nó tiếp tục quay, giống như hạt chò nâu xoay tròn khi rơi. Ngay trên mặt đất, phi công dùng năng lượng tích trong cánh quạt đang quay để đáp nhẹ nhàng. Phi công trực thăng nào cũng phải tập kĩ thuật này.",
+      "deep_dive": "Để bay đứng, cánh quạt phải hất không khí xuống với lực vừa đúng bằng trọng lượng. Nó có thể hất nhiều không khí một cách chậm rãi, hoặc hất ít không khí thật nhanh. Cách thứ nhất tốn ít công suất hơn nhiều, và đó là lí do cánh quạt trực thăng dài như vậy.\n\nĐiều khiển một cánh quạt đang quay là cả một bài toán. Muốn bay tới, vòng cánh quạt phải nghiêng về phía trước. Vì thế góc nghiêng của từng cánh thay đổi trong mỗi vòng quay, bên này lớn hơn một chút, bên kia nhỏ hơn. Nhưng cánh cần thời gian để nâng lên, và nó lên cao nhất chậm hơn khoảng một phần tư vòng so với lúc được đẩy mạnh nhất. Cơ cấu nằm dưới cánh quạt được chế tạo để bù cho độ trễ ấy.\n\nGiờ hãy thử làm tất cả những điều đó trên Sao Hỏa. Trọng lực ở đó chỉ bằng khoảng một phần ba Trái Đất, và điều này có lợi. Nhưng không khí ở đó chỉ đặc bằng khoảng một phần trăm không khí ở mực nước biển của chúng ta. Vì vậy chiếc trực thăng Ingenuity của NASA có cánh quạt lớn khác thường, quay từ 2.400 vòng mỗi phút trở lên. Nó có hai cánh quạt chồng lên nhau, quay ngược chiều, nên không cần cánh quạt đuôi.\n\nNgày 19 tháng 4 năm 2021, nó thực hiện chuyến bay có động cơ và có điều khiển đầu tiên trên một hành tinh khác. Kế hoạch chỉ có nhiều nhất năm chuyến. Nó đã bay 72 chuyến trước khi gãy một cánh quạt lúc hạ cánh vào tháng 1 năm 2024.\n\nLần hạ xuống không động cơ từ độ cao lớn nhất trên Trái Đất thì hoàn toàn ngoài dự tính. Năm 1972, phi công Pháp Jean Boulet lên tới 12.440 mét. Khi ông giảm công suất, động cơ tắt giữa không khí lạnh âm 63 độ C và không khởi động lại được. Chỉ nhờ luồng khí thổi từ dưới lên làm quay cánh quạt, ông hạ xuống suốt quãng đường và đáp an toàn."
+    }
+  },
+  "didYouKnow": {
+    "en": "A little NASA helicopter flew on Mars! It was built for five flights and made 72.",
+    "vi": "Một chiếc trực thăng nhỏ của NASA đã bay trên Sao Hỏa! Nó được chế tạo để bay năm chuyến, vậy mà bay tới 72 chuyến."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "hover",
+        "vi": "bay đứng"
+      },
+      "meaning": {
+        "en": "To stay in one place in the air.",
+        "vi": "Ở yên một chỗ trên không."
+      }
+    },
+    {
+      "term": {
+        "en": "rotor",
+        "vi": "cánh quạt nâng"
+      },
+      "meaning": {
+        "en": "A set of long blades that turn and hold a helicopter up.",
+        "vi": "Bộ cánh dài quay tròn, giữ cho trực thăng ở trên không."
+      }
+    },
+    {
+      "term": {
+        "en": "cabin",
+        "vi": "khoang lái"
+      },
+      "meaning": {
+        "en": "The part of a helicopter where people sit.",
+        "vi": "Phần của trực thăng nơi mọi người ngồi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which way do the big blades push the air?",
+        "vi": "Cánh quạt lớn đẩy không khí về phía nào?"
+      },
+      "choices": [
+        {
+          "en": "Up",
+          "vi": "Lên trên"
+        },
+        {
+          "en": "Forward",
+          "vi": "Ra phía trước"
+        },
+        {
+          "en": "Down",
+          "vi": "Xuống dưới"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They push air down, and the air pushes the helicopter up.",
+        "vi": "Chúng đẩy không khí xuống, và không khí đẩy trực thăng lên."
+      }
+    },
+    {
+      "question": {
+        "en": "Where else has a small helicopter flown?",
+        "vi": "Một chiếc trực thăng nhỏ còn từng bay ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "On the Sun",
+          "vi": "Trên Mặt Trời"
+        },
+        {
+          "en": "On planet Mars",
+          "vi": "Trên Sao Hỏa"
+        },
+        {
+          "en": "Under the sea",
+          "vi": "Dưới đáy biển"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It was called Ingenuity and made 72 flights there.",
+        "vi": "Nó tên là Ingenuity và đã bay 72 chuyến ở đó."
+      }
+    }
+  ],
+  "related": [
+    "how-airplanes-stay-up",
+    "why-boomerangs-come-back",
+    "how-rovers-drive-on-mars",
+    "how-jet-engines-work"
+  ],
+  "sources": [
+    {
+      "title": "Hong Kong Polytechnic University: Collective, cyclic and tail rotor",
+      "url": "https://www.polyu.edu.hk/aae/AAEVirtualLab/modules/rotorcraft/controls.html"
+    },
+    {
+      "title": "NASA: Ingenuity Mars Helicopter",
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/"
+    },
+    {
+      "title": "Wikipedia: Helicopter",
+      "url": "https://en.wikipedia.org/wiki/Helicopter"
+    },
+    {
+      "title": "Wikipedia: Autorotation",
+      "url": "https://en.wikipedia.org/wiki/Autorotation"
+    },
+    {
+      "title": "Wikipedia: Ingenuity",
+      "url": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)"
+    },
+    {
+      "title": "Wikipedia: Bamboo-copter",
+      "url": "https://en.wikipedia.org/wiki/Bamboo-copter"
+    }
+  ]
+}

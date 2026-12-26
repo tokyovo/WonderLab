@@ -1,0 +1,192 @@
+{
+  "slug": "how-ice-volcanoes-form",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🌋",
+  "title": {
+    "en": "How ice volcanoes form",
+    "vi": "Núi lửa băng hình thành ra sao?"
+  },
+  "hook": {
+    "en": "On a frozen shore, cones of ice spit out cold water. There is no fire at all.",
+    "vi": "Bên bờ hồ đóng băng, những chóp băng phun nước lạnh ngắt. Chẳng có tí lửa nào."
+  },
+  "search": {
+    "en": [
+      "frozen lake",
+      "winter",
+      "Lake Erie",
+      "North America",
+      "cold water"
+    ],
+    "vi": [
+      "hồ đóng băng",
+      "mùa đông",
+      "hồ Erie",
+      "Bắc Mỹ",
+      "chóp băng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Cones of ice on a frozen lake shore, spraying water and bits of ice into the air",
+      "vi": "Những chóp băng bên bờ hồ đóng băng, phun nước và vụn băng lên trời"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What makes an ice volcano on a lake erupt?",
+      "vi": "Núi lửa băng trên hồ phun được là nhờ đâu?"
+    },
+    "choices": [
+      {
+        "en": "Hot lava",
+        "vi": "Dung nham nóng"
+      },
+      {
+        "en": "Big waves",
+        "vi": "Sóng lớn"
+      },
+      {
+        "en": "A sleeping whale",
+        "vi": "Con cá voi đang ngủ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Waves push water under the ice. It shoots up through a hole and freezes.",
+      "vi": "Sóng đẩy nước vào dưới lớp băng. Nước phụt lên qua cái lỗ rồi đóng băng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Whoosh! Cold water shoots out of a cone of ice. It looks like a volcano, but there is no fire here.\n\nThis happens in winter beside very big lakes in North America. The edge of the lake freezes. Out in the open water, the wind makes big waves. A wave rushes under the ice and bursts up through a hole.\n\nThe spray freezes and falls down around the hole. Wave after wave, a little mountain grows!\n\nLook at one only from the shore. The ice can break.",
+      "explorer": "Lake Erie, in North America, has volcanoes. They come in winter, they are made of ice, and they throw out freezing water.\n\nYou need three things. First, ice along the shore, but open water farther out. Second, air well below zero. Third, strong wind blowing towards the land, at about 40 kilometres an hour or more, to make big waves.\n\nThe waves crash into the ice edge and run underneath it. Trapped water has only one way to go: up, through a crack or hole. Spray and slush fly out, freeze and pile up round the opening. A cone can grow in just a few hours. Some stand only knee-high. The biggest reach about 10 metres.\n\nWarm weather or storms soon break them apart, and when the whole lake freezes they go quiet.\n\nA cone sits on top of a hole above deep, icy water. That is why rangers tell everyone to stay on the shore.",
+      "adult": "An ice volcano has the right shape, the right noise and the right name. Only the heat is missing.\n\nThey appear in winter along the Great Lakes of North America, above all on the south side of two of them, Erie and Ontario. The lakes are so large that they seldom freeze right across, so a shelf of ice along the shore can lie next to open, stormy water. When the wind blows in at more than about 40 kilometres an hour, waves strike the shelf. Wherever its edge is uneven, their force is concentrated and cuts a channel. Water and slush squeeze through and are thrown into the air. They freeze, drop and build a cone with a hole in the middle.\n\nIt can happen within hours. Heights run from under a metre to around 10 metres, and because waves build over shallow ground, cones often stand in rows above hidden sandbars. A few degrees of warmth turn the process round: the spray then eats the cone away.\n\nThey are useful as well as pretty. Together with the shelf they shield the shore from winter waves, and snowy owls use them as lookout posts.\n\nThey are also dangerous. The ice around them may be thin, and anyone who falls through the opening lands in near-freezing water below a lid of ice. Parks ask visitors to admire them from land.",
+      "deep_dive": "The name causes trouble, because \"ice volcano\" is used for two quite different things.\n\nThe ones on lakes are engines driven by wind. Wind gives its energy to waves, and waves grow taller where the bottom rises. When they meet a shelf of ice, any notch in the edge gathers their energy, and the notch is worn into a V-shaped channel. At its inner end the water has nowhere to go but upwards. Every burst leaves a few centimetres of frozen spray. Sometimes the front of the channel seals itself with ice while the cone goes on erupting, fed from below.\n\nGeologists at Michigan Tech watched rows of them on Lake Superior in the 1990s. Within one row, the cones were usually evenly spaced, and the ones farther out in the lake tended to be bigger. They also described single cones that seem to push up through weak places in the ice near the shore, but they had not seen one of those in action.\n\nA useful detail is temperature. Below zero, each splash adds ice. Above zero, the same splash melts it. An ice volcano is therefore a record of a balance between waves and cold, and in mild winters it may last only days.\n\nThe other kind is found in space. On icy worlds such as Saturn's moon Enceladus or perhaps the dwarf planet Ceres, water, ammonia or methane may rise from inside and freeze at the surface. Scientists call these cryovolcanoes. They are driven by heat from within, just as volcanoes on Earth are, even though what comes out is bitterly cold.\n\nSo a lake cone looks like a volcano but does not work like one. A cryovolcano works rather like one, yet may not look like one at all. Because of that muddle, the name is disputed for the cones on the lakes. No other name has caught on."
+    },
+    "vi": {
+      "kids": "Vù! Nước lạnh phụt lên từ một chóp băng. Trông như núi lửa, nhưng ở đây chẳng có lửa.\n\nChuyện này xảy ra vào mùa đông, bên những hồ rất lớn ở Bắc Mỹ. Nước ven hồ đóng băng. Ngoài xa, gió làm nổi sóng to. Sóng ùa vào dưới lớp băng rồi phụt lên qua một cái lỗ.\n\nBụi nước đông lại và rơi xuống quanh lỗ. Hết đợt sóng này đến đợt sóng khác, một ngọn núi nhỏ mọc lên!\n\nBạn chỉ nên đứng trên bờ mà ngắm. Băng có thể vỡ đấy.",
+      "explorer": "Hồ Erie ở Bắc Mỹ có núi lửa. Chúng xuất hiện vào mùa đông, làm bằng băng và phun ra nước lạnh buốt.\n\nCần có ba điều kiện. Một là ven bờ có băng nhưng ngoài xa nước vẫn chưa đông. Hai là không khí lạnh dưới 0 độ C. Ba là gió mạnh thổi vào bờ, khoảng 40 kilômét mỗi giờ trở lên, để tạo sóng lớn.\n\nSóng đập vào mép băng rồi chui xuống bên dưới. Nước bị dồn lại chỉ còn một lối thoát: phụt lên qua khe nứt hoặc lỗ hổng. Bụi nước và băng vụn bắn ra, đông lại và chất thành đống quanh miệng lỗ. Chỉ vài giờ là có thể thành một chóp băng. Có chóp chỉ cao ngang đầu gối, còn cái lớn nhất cao chừng 10 mét.\n\nTrời ấm hoặc bão sẽ sớm phá tan chúng, và khi cả hồ đóng băng thì chúng im lặng.\n\nMỗi chóp băng nằm ngay trên một cái lỗ, bên dưới là nước sâu lạnh giá. Vì thế nhân viên công viên dặn mọi người chỉ đứng trên bờ.",
+      "adult": "Núi lửa băng có đủ hình dáng, tiếng gầm và cái tên của núi lửa. Chỉ thiếu mỗi sức nóng.\n\nChúng xuất hiện vào mùa đông quanh vùng Ngũ Đại Hồ ở Bắc Mỹ, nhất là bờ nam hồ Erie và hồ Ontario. Các hồ này lớn đến mức hiếm khi đóng băng hoàn toàn, nên dải băng ven bờ có thể nằm ngay cạnh vùng nước mở đang dậy sóng. Khi gió thổi vào mạnh hơn khoảng 40 kilômét mỗi giờ, sóng đập vào dải băng. Chỗ nào mép băng lồi lõm, sức sóng dồn vào đó và khoét thành rãnh. Nước và băng vụn bị ép qua rãnh, bắn lên không trung, đông lại, rơi xuống và đắp thành chóp có lỗ ở giữa.\n\nQuá trình này có thể chỉ mất vài giờ. Chiều cao từ chưa đầy một mét đến khoảng 10 mét. Vì sóng dâng cao ở chỗ nước nông, các chóp băng thường xếp thành hàng phía trên những bãi cát ngầm. Chỉ cần ấm lên vài độ, mọi việc đảo ngược: chính nước bắn lên lại bào mòn chóp băng.\n\nChúng không chỉ đẹp mà còn có ích. Cùng với dải băng, chúng che chắn bờ hồ khỏi sóng mùa đông, và cú tuyết dùng chúng làm chỗ đứng canh mồi.\n\nNhưng chúng cũng nguy hiểm. Băng quanh đó có thể rất mỏng, và ai rơi qua miệng lỗ sẽ rơi vào nước gần đóng băng, trên đầu là một lớp băng. Các công viên đề nghị du khách chỉ ngắm từ trên bờ.",
+      "deep_dive": "Cái tên này hay gây nhầm lẫn, vì “núi lửa băng” được dùng cho hai thứ rất khác nhau.\n\nLoại ở trên hồ là cỗ máy chạy bằng gió. Gió truyền năng lượng cho sóng, và sóng dâng cao khi đáy hồ nông dần. Khi sóng gặp dải băng, chỗ khuyết nào trên mép băng cũng gom năng lượng lại và bị khoét thành rãnh hình chữ V. Đến cuối rãnh, nước chỉ còn đường phụt lên trên. Mỗi lần phun để lại thêm vài xentimét băng. Có khi cửa rãnh phía ngoài bị băng bịt kín mà chóp vẫn tiếp tục phun nhờ nước từ bên dưới.\n\nCác nhà địa chất ở Đại học Công nghệ Michigan đã theo dõi nhiều hàng chóp băng trên hồ Superior vào thập niên 1990. Trong cùng một hàng, các chóp thường cách đều nhau, và những chóp ở xa bờ hơn thường to hơn. Họ còn mô tả những chóp đứng lẻ một mình, có vẻ trồi lên qua chỗ băng yếu gần bờ, nhưng chưa từng thấy chóp nào như vậy đang phun.\n\nMột chi tiết đáng chú ý là nhiệt độ. Dưới 0 độ C, mỗi lần nước bắn lên là thêm một lớp băng. Trên 0 độ C, cũng những giọt nước ấy lại làm băng tan. Vậy nên núi lửa băng ghi lại thế cân bằng giữa sóng và cái lạnh, và vào mùa đông ấm, nó có thể chỉ tồn tại vài ngày.\n\nLoại thứ hai ở ngoài vũ trụ. Trên những thiên thể băng giá như Enceladus, vệ tinh của Sao Thổ, hoặc có thể là hành tinh lùn Ceres, nước, amoniac hay methane có thể trào lên từ bên trong rồi đông lại trên bề mặt. Các nhà khoa học gọi chúng là núi lửa băng giá (cryovolcano). Chúng hoạt động nhờ nhiệt từ bên trong, giống núi lửa trên Trái Đất, dù thứ phun ra lạnh thấu xương.\n\nTóm lại, chóp băng trên hồ trông giống núi lửa nhưng không hoạt động như núi lửa. Còn núi lửa băng giá ngoài vũ trụ hoạt động khá giống núi lửa, nhưng chưa chắc đã có hình dáng ấy. Vì sự lẫn lộn này, việc gọi các chóp băng trên hồ là núi lửa vẫn gây tranh cãi. Thế nhưng đến nay chưa có tên nào khác được mọi người cùng dùng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Snowy owls have been seen using ice volcanoes as lookout posts. From the top of the cone, an owl can watch the water for ducks.",
+    "vi": "Có người từng thấy cú tuyết dùng núi lửa băng làm chòi canh. Từ trên đỉnh chóp băng, cú có thể nhìn ra mặt nước để tìm vịt."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "shelf ice",
+        "vi": "dải băng ven bờ"
+      },
+      "meaning": {
+        "en": "A wide edge of ice that grows out from the shore over the water.",
+        "vi": "Mép băng rộng mọc từ bờ lan ra trên mặt nước."
+      }
+    },
+    {
+      "term": {
+        "en": "slush",
+        "vi": "băng vụn"
+      },
+      "meaning": {
+        "en": "A soft mix of ice and water.",
+        "vi": "Hỗn hợp mềm gồm băng và nước."
+      }
+    },
+    {
+      "term": {
+        "en": "sandbar",
+        "vi": "bãi cát ngầm"
+      },
+      "meaning": {
+        "en": "A long hill of sand under shallow water.",
+        "vi": "Dải cát nhô cao nằm dưới vùng nước nông."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is the cone made of?",
+        "vi": "Chóp núi lửa băng làm bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Black ash",
+          "vi": "Tro bụi màu đen"
+        },
+        {
+          "en": "White sand",
+          "vi": "Cát trắng mịn"
+        },
+        {
+          "en": "Frozen spray",
+          "vi": "Nước đông lại"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Water shoots up, freezes and falls around the hole.",
+        "vi": "Nước phụt lên, đông lại và rơi xuống quanh miệng lỗ."
+      }
+    },
+    {
+      "question": {
+        "en": "Which animal uses the cones as a lookout?",
+        "vi": "Con vật nào dùng chóp băng làm chòi canh?"
+      },
+      "choices": [
+        {
+          "en": "The snowy owl",
+          "vi": "Cú tuyết"
+        },
+        {
+          "en": "The polar bear",
+          "vi": "Gấu trắng"
+        },
+        {
+          "en": "The house cat",
+          "vi": "Mèo nhà"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "From the top it can watch the water for ducks.",
+        "vi": "Từ trên cao, cú nhìn ra mặt nước để tìm vịt."
+      }
+    }
+  ],
+  "related": [
+    "how-volcanoes-erupt",
+    "why-ice-circles-spin",
+    "why-ice-floats",
+    "how-geysers-erupt"
+  ],
+  "sources": [
+    {
+      "title": "New York State Parks: Volcanoes on a Great Lake",
+      "url": "https://nystateparks.blog/2022/02/04/volcanoes-on-a-great-lake/"
+    },
+    {
+      "title": "Michigan Technological University: Ice volcanoes of Lake Superior",
+      "url": "https://www.geo.mtu.edu/volcanoes/ice/"
+    },
+    {
+      "title": "Geodiversity Education Foundation: What are ice volcanoes?",
+      "url": "https://geodiversity.ca/geo-q-a-what-are-ice-volcanoes/"
+    },
+    {
+      "title": "Wikipedia: Ice volcano",
+      "url": "https://en.wikipedia.org/wiki/Ice_volcano"
+    },
+    {
+      "title": "Wikipedia: Cryovolcano",
+      "url": "https://en.wikipedia.org/wiki/Cryovolcano"
+    }
+  ]
+}

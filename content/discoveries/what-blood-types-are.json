@@ -1,0 +1,205 @@
+{
+  "slug": "what-blood-types-are",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "🅰️",
+  "title": {
+    "en": "What blood types are",
+    "vi": "Nhóm máu là gì?"
+  },
+  "hook": {
+    "en": "Your red blood cells wear tiny tags. Gibbons and some monkeys have the same ones!",
+    "vi": "Hồng cầu của bạn đeo những chiếc nhãn tí hon. Vượn và vài loài khỉ cũng có nhãn y hệt!"
+  },
+  "search": {
+    "en": [
+      "red blood cell",
+      "doctor",
+      "hospital",
+      "donating blood",
+      "type O",
+      "Rh"
+    ],
+    "vi": [
+      "hồng cầu",
+      "truyền máu",
+      "hiến máu",
+      "bác sĩ",
+      "bệnh viện",
+      "xét nghiệm"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of four red blood cells. A has round yellow tags, B has square blue tags, AB has both, and O has none of these tags",
+      "vi": "Hình vẽ bốn tế bào hồng cầu. A có nhãn tròn màu vàng, B có nhãn vuông màu xanh, AB có cả hai, còn O không có nhãn nào trong hai loại"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Who else has blood types A and B, besides people?",
+      "vi": "Ngoài con người, ai còn có nhóm máu A và B?"
+    },
+    "choices": [
+      {
+        "en": "Apple trees",
+        "vi": "Cây táo"
+      },
+      {
+        "en": "Gibbons and some monkeys",
+        "vi": "Vượn và vài loài khỉ"
+      },
+      {
+        "en": "Plastic dinosaurs from the toy shop",
+        "vi": "Khủng long nhựa ở tiệm đồ chơi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "These tags are far older than people. Our distant ancestors in the trees already had them.",
+      "vi": "Những chiếc nhãn này có từ lâu trước loài người. Tổ tiên xa xưa của ta trên cây đã có chúng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "All blood is red. But it is not all the same!\n\nRed blood cells wear tiny tags on the outside. There are tags called A and tags called B. Some people have only A, some only B. Some have both. That is called AB. And many people have neither. That is called O.\n\nWhy does this matter? Sometimes a hurt person needs blood from somebody else. Then the doctors check first that the two kinds go together.\n\nYou cannot feel or see which type you are. But a small blood test can tell.",
+      "explorer": "The A and B tags are made of sugar. Your body knows its own tags well. If it finds foreign ones, it raises the alarm. Someone with type A has defenders in their blood that attack B. With type B, it is the other way around. People with type O can react to both, and people with AB to neither.\n\nIf blood of the wrong type gets into the body, the foreign cells stick together in clumps. That can be very dangerous. So before a transfusion, hospitals test carefully.\n\nThere is a second important tag, called Rh. If you have it, you are positive. If not, you are negative. That is where names like O+ come from.\n\nO negative red cells carry none of these tags. In an emergency, when there is no time for a test, they can be given to almost anyone.\n\nYou get your blood type from your parents, and it normally stays the same all your life.",
+      "adult": "For a long time, giving someone blood was a gamble. Sometimes it saved a life, and sometimes it killed. Nobody knew why. In 1900, the doctor Karl Landsteiner in Vienna mixed the blood of different people in test tubes. Some mixtures stayed smooth, others formed clumps. He had discovered the blood types. In 1930, he received the Nobel Prize for it.\n\nHow common the types are differs from country to country. A hospital in Hanoi evaluated the tests of more than 71,000 Vietnamese patients from 2024. About 43 percent had type O, 30 percent B, 21 percent A and only 6 percent AB. Fewer than 2 in 1,000 were Rh negative. In England, by contrast, about 14 percent of blood donors are O negative. People with rare types in Vietnam have joined clubs, and they come when somebody urgently needs their blood.\n\nIn some countries, people like to read a person's character from their blood type. Researchers checked this with surveys of more than 10,000 people in Japan and the United States. They found no connection worth mentioning. Diets that are supposed to match your blood type have not proved themselves in studies either.\n\nWhat does help is donating blood. Healthy adults can do it, and the staff check beforehand whether it is all right. In return, you often learn your blood type.",
+      "deep_dive": "Why do blood types exist at all? Wouldn't it be simpler if everyone had the same? For a long time, researchers assumed that A and B had arisen again and again in different animals. In 2012, a team compared the genes of humans, gibbons and various monkeys. The result: humans and gibbons share versions of the gene that go back to common ancestors. The difference between A and B has been passed on for many millions of years, while one species after another split off. So a person with type B can be more similar to a gibbon with type B in this one tiny piece of the genetic text than to their own neighbor with type A.\n\nFor variety to last so long, it has to be useful. A possible reason is disease. Many germs hold on to sugars on the surface of cells. If everyone had the same tags, a germ that fits them would have an easy time.\n\nMalaria gives an example. Among children in Mali, researchers compared severe cases with mild ones and with healthy children. Of the severely ill children, 21 percent had type O, but in the other two groups it was about 44 percent. In type O blood, infected cells apparently stick less to other cells and block fewer small vessels. That does not make anyone safe from malaria, though, and with other diseases, a different type may be the better one.\n\nA, B and Rh are only the best known tags. Experts now count 49 systems of blood groups. Most of them hardly matter in daily life, but they do for people who need blood regularly.\n\nEven cats have types called A, B and AB, although theirs work differently from ours. A vet checks them before a transfusion, just as a doctor does with us."
+    },
+    "vi": {
+      "kids": "Máu nào cũng đỏ. Nhưng không phải máu nào cũng giống nhau!\n\nBên ngoài hồng cầu có những chiếc nhãn tí hon. Có nhãn gọi là A và nhãn gọi là B. Có người chỉ có A, có người chỉ có B. Có người có cả hai, gọi là AB. Và nhiều người chẳng có nhãn nào trong hai loại ấy, gọi là O.\n\nVì sao điều này quan trọng? Đôi khi một người bị thương cần máu của người khác. Khi đó, bác sĩ kiểm tra trước xem hai loại máu có hợp nhau không.\n\nBạn không thể cảm thấy hay nhìn thấy mình thuộc nhóm nào. Nhưng một xét nghiệm máu nhỏ sẽ cho biết.",
+      "explorer": "Nhãn A và nhãn B được làm từ đường. Cơ thể bạn biết rõ nhãn của mình. Gặp nhãn lạ, nó báo động ngay. Trong máu người nhóm A có những chất bảo vệ chuyên tấn công B. Với người nhóm B thì ngược lại. Người nhóm O có thể phản ứng với cả hai, còn người nhóm AB thì không phản ứng với loại nào.\n\nNếu máu sai nhóm vào cơ thể, các tế bào lạ sẽ dính lại thành cục. Điều đó có thể rất nguy hiểm. Vì thế, trước khi truyền máu, bệnh viện xét nghiệm cẩn thận.\n\nCòn một nhãn quan trọng thứ hai, gọi là Rh. Có nó thì là dương, không có thì là âm. Những tên như O+ là từ đó mà ra.\n\nHồng cầu O âm không mang nhãn nào trong số này. Khi cấp cứu mà không kịp xét nghiệm, có thể truyền chúng cho gần như mọi người.\n\nBạn nhận nhóm máu từ bố mẹ, và bình thường nó không đổi suốt đời.",
+      "adult": "Suốt một thời gian dài, truyền máu là một canh bạc. Có lúc nó cứu sống, có lúc nó giết người. Chẳng ai biết vì sao. Năm 1900, bác sĩ Karl Landsteiner ở Vienna trộn máu của nhiều người khác nhau trong ống nghiệm. Có hỗn hợp vẫn mịn, có hỗn hợp vón cục. Ông đã phát hiện ra các nhóm máu. Năm 1930, ông nhận giải Nobel nhờ công trình này.\n\nMỗi nước có tỉ lệ các nhóm máu khác nhau. Một bệnh viện ở Hà Nội tổng kết xét nghiệm của hơn 71.000 bệnh nhân Việt Nam trong năm 2024. Khoảng 43 phần trăm thuộc nhóm O, 30 phần trăm nhóm B, 21 phần trăm nhóm A và chỉ 6 phần trăm nhóm AB. Chưa tới 2 trong 1.000 người có Rh âm. Trong khi đó, ở Anh, khoảng 14 phần trăm người hiến máu thuộc nhóm O âm. Người có nhóm máu hiếm ở Việt Nam đã lập câu lạc bộ, và họ đến ngay khi có ai cần gấp máu của họ.\n\nỞ vài nước, người ta thích đoán tính cách qua nhóm máu. Các nhà nghiên cứu đã kiểm tra điều này bằng khảo sát hơn 10.000 người ở Nhật Bản và Mỹ. Họ không tìm thấy mối liên hệ nào đáng kể. Các chế độ ăn được cho là hợp với nhóm máu cũng chưa chứng tỏ được gì trong nghiên cứu.\n\nĐiều có ích là hiến máu. Người lớn khỏe mạnh có thể làm việc này, và nhân viên sẽ kiểm tra trước xem có ổn không. Đổi lại, bạn thường biết được nhóm máu của mình.",
+      "deep_dive": "Vì sao lại có các nhóm máu? Ai cũng giống nhau thì chẳng đơn giản hơn sao? Suốt một thời gian dài, các nhà nghiên cứu cho rằng A và B đã xuất hiện nhiều lần riêng rẽ ở các loài khác nhau. Năm 2012, một nhóm so sánh gen của người, vượn và nhiều loài khỉ. Kết quả: người và vượn có chung những phiên bản gen bắt nguồn từ tổ tiên chung. Sự khác biệt giữa A và B đã được truyền lại suốt nhiều triệu năm, trong khi hết loài này đến loài khác tách ra. Vậy ở đúng một mẩu nhỏ xíu của bản mã di truyền, một người nhóm B có thể giống con vượn nhóm B hơn là giống người hàng xóm nhóm A của mình.\n\nSự đa dạng muốn tồn tại lâu như thế thì phải có ích. Một lý do có thể là bệnh tật. Nhiều mầm bệnh bám vào các loại đường trên bề mặt tế bào. Nếu ai cũng có nhãn giống nhau, mầm bệnh nào hợp với nhãn đó sẽ rất dễ sống.\n\nBệnh sốt rét cho ta một ví dụ. Ở Mali, các nhà nghiên cứu so sánh trẻ bệnh nặng với trẻ bệnh nhẹ và trẻ khỏe mạnh. Trong số trẻ bệnh nặng, 21 phần trăm có nhóm O, còn ở hai nhóm kia là khoảng 44 phần trăm. Trong máu nhóm O, có vẻ các tế bào nhiễm bệnh ít dính vào tế bào khác hơn và ít làm tắc các mạch nhỏ hơn. Tuy vậy, điều đó không giúp ai tránh được sốt rét, và với bệnh khác, có thể nhóm máu khác lại lợi hơn.\n\nA, B và Rh chỉ là những nhãn nổi tiếng nhất. Hiện nay các chuyên gia đếm được 49 hệ nhóm máu. Phần lớn hầu như không quan trọng trong đời thường, nhưng lại quan trọng với những người phải truyền máu đều đặn.\n\nNgay cả mèo cũng có các nhóm gọi là A, B và AB, dù chúng hoạt động khác với của ta. Bác sĩ thú y kiểm tra trước khi truyền máu, y như bác sĩ làm với con người."
+    }
+  },
+  "didYouKnow": {
+    "en": "Cats have blood types, too. Theirs are called A, B and AB.",
+    "vi": "Mèo cũng có nhóm máu. Các nhóm máu của mèo gọi là A, B và AB."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "tag",
+        "vi": "nhãn"
+      },
+      "meaning": {
+        "en": "A small label that shows what something is.",
+        "vi": "Miếng nhỏ cho biết một vật là gì."
+      }
+    },
+    {
+      "term": {
+        "en": "blood test",
+        "vi": "xét nghiệm máu"
+      },
+      "meaning": {
+        "en": "Looking closely at a few drops of blood to learn something.",
+        "vi": "Xem kỹ vài giọt máu để biết một điều gì đó."
+      }
+    },
+    {
+      "term": {
+        "en": "type",
+        "vi": "nhóm"
+      },
+      "meaning": {
+        "en": "A kind or a sort of something.",
+        "vi": "Một loại, một kiểu của thứ gì đó."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which tags does type O blood have?",
+        "vi": "Máu nhóm O có nhãn nào?"
+      },
+      "choices": [
+        {
+          "en": "Neither A nor B",
+          "vi": "Không có cả A lẫn B"
+        },
+        {
+          "en": "Both A and B together",
+          "vi": "Có cả A và B cùng lúc"
+        },
+        {
+          "en": "One that says \"open\"",
+          "vi": "Một nhãn ghi chữ \"mở\""
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "O means that both of these tags are missing.",
+        "vi": "O nghĩa là thiếu cả hai nhãn này."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do doctors check the blood type?",
+        "vi": "Vì sao bác sĩ kiểm tra nhóm máu?"
+      },
+      "choices": [
+        {
+          "en": "To find out who can run the fastest",
+          "vi": "Để biết ai chạy nhanh nhất"
+        },
+        {
+          "en": "To see who has eaten too much sugar",
+          "vi": "Để xem ai ăn quá nhiều đường"
+        },
+        {
+          "en": "So that the new blood fits the person",
+          "vi": "Để máu mới hợp với người nhận"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Blood of the wrong type can make a person very ill.",
+        "vi": "Máu sai nhóm có thể làm người ta bệnh rất nặng."
+      }
+    }
+  ],
+  "related": [
+    "why-blood-is-red",
+    "how-blood-flows",
+    "how-white-blood-cells-fight"
+  ],
+  "sources": [
+    {
+      "title": "American Red Cross: Blood types",
+      "url": "https://www.redcrossblood.org/donate-blood/blood-types.html"
+    },
+    {
+      "title": "Viet Duc University Hospital: Blood groups of patients in 2024",
+      "url": "https://tapchiyhcd.vn/index.php/yhcd/en/article/view/4999"
+    },
+    {
+      "title": "NHS Blood and Transplant: Blood types",
+      "url": "https://www.blood.co.uk/why-give-blood/blood-types/"
+    },
+    {
+      "title": "Ségurel and others 2012: Old blood groups in primates",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3494955/"
+    },
+    {
+      "title": "Rowe and others 2007: Blood group O and malaria",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2077280/"
+    },
+    {
+      "title": "Nawata 2014: Blood type and personality",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25016835/"
+    },
+    {
+      "title": "Wikipedia: Blood type",
+      "url": "https://en.wikipedia.org/wiki/Blood_type"
+    },
+    {
+      "title": "Wikipedia: ABO blood group system",
+      "url": "https://en.wikipedia.org/wiki/ABO_blood_group_system"
+    }
+  ]
+}

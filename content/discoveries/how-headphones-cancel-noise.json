@@ -11,6 +11,24 @@
     "en": "To make a noisy plane quiet, these headphones play even more sound.",
     "vi": "Muốn máy bay ồn ào bớt ồn, chiếc tai nghe này lại phát thêm âm thanh."
   },
+  "search": {
+    "en": [
+      "music",
+      "plane",
+      "sound wave",
+      "microphone",
+      "quiet",
+      "loud"
+    ],
+    "vi": [
+      "nghe nhạc",
+      "máy bay",
+      "sóng âm",
+      "micro",
+      "yên tĩnh",
+      "tiếng ồn"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
@@ -54,7 +72,7 @@
       "kids": "Làm sao tai nghe khiến chiếc máy bay ồn ào trở nên yên tĩnh? Nó phát thêm âm thanh nữa!\n\nÂm thanh truyền đi thành sóng, hơi giống sóng nước, cứ nhô lên rồi hạ xuống. Trong tai nghe có một chiếc micro tí hon chuyên nghe tiếng ồn. Rồi tai nghe phát ra một âm thanh mới, làm ngược lại hoàn toàn. Tiếng ồn nhô lên thì âm thanh mới hạ xuống.\n\nMột bên lên, một bên xuống, gộp lại thành phẳng. Thế là hai sóng xóa lẫn nhau, và tai bạn thấy êm hơn hẳn.\n\nCách này hợp nhất với tiếng ù ù đều đều như tiếng động cơ. Tiếng hét bất ngờ thì vẫn lọt vào được.",
       "explorer": "Âm thanh là sóng áp suất. Không khí bị nén lại, rồi giãn ra, cứ thế lặp đi lặp lại. Nếu ta thêm vào một sóng thứ hai, làm không khí giãn ra đúng lúc sóng thứ nhất nén lại, hai sóng sẽ triệt tiêu nhau. Hiện tượng hai sóng gặp nhau như vậy gọi là giao thoa. Chẳng có gì hỏng cả, chỉ là yên tĩnh hơn thôi.\n\nĐó chính là bí quyết của tai nghe chống ồn. Một chiếc micro tí hon thu tiếng ồn. Con chip tính ra sóng ngược lại, có người gọi vui là \"phản tiếng ồn\". Loa phát sóng ấy ngay sát tai bạn, cùng lúc với bản nhạc.\n\nQuan trọng nhất là đúng lúc. Nếu sóng ngược đến trễ, hai sóng sẽ không còn khớp nhau. Vì thế tiếng động cơ đều đều thì dễ khử, còn tiếng vỗ tay bất ngờ thì khó.\n\nĐừng bao giờ đeo loại tai nghe này khi đi gần xe cộ. Tiếng còi xe là thứ bạn cần nghe thấy!",
       "adult": "Tai nghe thường át tiếng ồn bằng cách phát to hơn, hoặc chặn nó bằng lớp đệm ôm kín tai. Tai nghe chống ồn chủ động thì làm một việc lạ hơn: lấy âm thanh trị âm thanh. Micro thu tiếng ồn xung quanh, mạch điện tử lật ngược sóng âm, rồi loa phát bản lật ngược ấy vào tai bạn. Chỗ sóng này đẩy thì sóng kia kéo, và phần lớn tiếng ù biến mất.\n\nÝ tưởng này ra đời sớm hơn bạn nghĩ. Năm 1936, nhà phát minh người Đức Paul Lueg được cấp bằng sáng chế ở Mỹ, nhưng thiết bị điện tử thời ấy chưa làm nổi. Năm 1978, trên chuyến bay từ châu Âu sang Mỹ, Amar Bose gần như không nghe được nhạc vì tiếng động cơ. Theo lời kể của công ty mang tên Bose, bản phác thảo giải pháp đã có trước khi máy bay hạ cánh. Từ bản phác thảo đến sản phẩm là mười một năm. Trong thời gian đó, hai chiếc tai nghe thử nghiệm đã theo máy bay Voyager bay vòng quanh thế giới không nghỉ vào năm 1986. Chiếc máy bay này được làm nhẹ đến mức không có lớp cách âm nào.\n\nĐừng mong sẽ im lặng tuyệt đối. Cách này hiệu quả với âm trầm và đều, như tiếng động cơ, tàu hỏa hay máy điều hòa. Giọng nói và tiếng động bất ngờ khó khử hơn, nên phải nhờ nhiều đến lớp đệm. Cái lợi rõ ràng là bạn có thể nghe nhạc ở âm lượng nhỏ hơn. Cái hại là dễ bỏ lỡ tiếng cảnh báo, nên hãy tháo tai nghe ra khi ở gần đường xe chạy.",
-      "deep_dive": "Khi hai sóng âm gặp nhau, áp suất của chúng cộng lại. Nếu cùng tăng cùng giảm, âm nghe to hơn. Nếu sóng này ở đỉnh đúng lúc sóng kia ở đáy, hai sóng ngược pha và triệt tiêu nhau. Muốn im lặng hoàn toàn, sóng thứ hai phải có cùng biên độ và hình dạng ngược hẳn ở mọi thời điểm. Tai nghe thật chỉ làm được gần như thế.\n\nBước sóng cho biết vì sao âm trầm hay bổng lại quan trọng. Âm thanh đi khoảng 340 mét mỗi giây, nên tiếng ù 100 héc có bước sóng dài hơn ba mét. Trong khoảng không nhỏ xíu bên tai, sóng dài như vậy gần như giống nhau ở mọi chỗ, và trễ một chút cũng không sao. Ở 5.000 héc, bước sóng chỉ còn khoảng bảy xăng-ti-mét. Khi đó, lệch một chút về thời gian hay vị trí là đủ làm hai sóng không còn khớp. Có lúc âm thanh còn to hơn. Vì vậy, âm cao chủ yếu do lớp đệm tai đảm nhiệm.\n\nCác kỹ sư có hai cách đặt micro. Cách thứ nhất là đặt bên ngoài để bắt tiếng ồn sớm, cho con chip thêm thời gian tính toán. Cách thứ hai là đặt bên trong, gần tai, để kiểm tra xem còn sót lại bao nhiêu tiếng ồn. Nhiều tai nghe hiện nay kết hợp cả hai.\n\nNhững thử nghiệm ban đầu đã cho kết quả đáng kể. Năm 1957, chiếc chụp tai thử nghiệm của Willard Meeker hoạt động trong khoảng từ 50 đến 500 héc và giảm được tới 20 đề-xi-ben. Nghĩa là áp suất âm chỉ còn một phần mười.\n\nSao không làm cho cả căn phòng im lặng? Trong không gian rộng, hai sóng đến từ những hướng khác nhau. Chỗ này chúng triệt tiêu, chỗ kia lại cộng vào nhau, nên người đứng cách vài bước có khi còn thấy ồn hơn. Ngay bên một chiếc tai thì dễ hơn nhiều.\n\nMột số người còn thấy tai như bị ép khi đeo. Thật ra áp suất không hề thay đổi. Có một cách giải thích là não hiểu nhầm khi các âm trầm bỗng dưng biến mất."
+      "deep_dive": "Khi hai sóng âm gặp nhau, áp suất của chúng cộng lại. Nếu cùng tăng cùng giảm, âm nghe to hơn. Nếu sóng này ở đỉnh đúng lúc sóng kia ở đáy, hai sóng ngược pha và triệt tiêu nhau. Muốn im lặng hoàn toàn, sóng thứ hai phải có cùng biên độ và hình dạng ngược hẳn ở mọi thời điểm. Tai nghe thật chỉ làm được gần như thế.\n\nBước sóng cho biết vì sao âm trầm hay bổng lại quan trọng. Âm thanh đi khoảng 340 mét mỗi giây, nên tiếng ù 100 héc có bước sóng dài hơn ba mét. Trong khoảng không nhỏ xíu bên tai, sóng dài như vậy gần như giống nhau ở mọi chỗ, và trễ một chút cũng không sao. Ở 5.000 héc, bước sóng chỉ còn khoảng bảy xentimét. Khi đó, lệch một chút về thời gian hay vị trí là đủ làm hai sóng không còn khớp. Có lúc âm thanh còn to hơn. Vì vậy, âm cao chủ yếu do lớp đệm tai đảm nhiệm.\n\nCác kỹ sư có hai cách đặt micro. Cách thứ nhất là đặt bên ngoài để bắt tiếng ồn sớm, cho con chip thêm thời gian tính toán. Cách thứ hai là đặt bên trong, gần tai, để kiểm tra xem còn sót lại bao nhiêu tiếng ồn. Nhiều tai nghe hiện nay kết hợp cả hai.\n\nNhững thử nghiệm ban đầu đã cho kết quả đáng kể. Năm 1957, chiếc chụp tai thử nghiệm của Willard Meeker hoạt động trong khoảng từ 50 đến 500 héc và giảm được tới 20 đề-xi-ben. Nghĩa là áp suất âm chỉ còn một phần mười.\n\nSao không làm cho cả căn phòng im lặng? Trong không gian rộng, hai sóng đến từ những hướng khác nhau. Chỗ này chúng triệt tiêu, chỗ kia lại cộng vào nhau, nên người đứng cách vài bước có khi còn thấy ồn hơn. Ngay bên một chiếc tai thì dễ hơn nhiều.\n\nMột số người còn thấy tai như bị ép khi đeo. Thật ra áp suất không hề thay đổi. Có một cách giải thích là não hiểu nhầm khi các âm trầm bỗng dưng biến mất."
     }
   },
   "didYouKnow": {

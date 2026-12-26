@@ -1,0 +1,202 @@
+{
+  "slug": "how-phones-find-a-tower",
+  "category": "science",
+  "color": "forest",
+  "icon": "🗼",
+  "title": {
+    "en": "How Does a Phone Find a Tower?",
+    "vi": "Điện thoại tìm trạm sóng thế nào?"
+  },
+  "hook": {
+    "en": "When someone calls you, many towers call out for your phone at once!",
+    "vi": "Khi có người gọi bạn, nhiều trạm sóng cùng lúc cất tiếng tìm điện thoại của bạn!"
+  },
+  "search": {
+    "en": [
+      "mobile phone",
+      "phone call",
+      "signal",
+      "antenna",
+      "radio waves",
+      "cell phone"
+    ],
+    "vi": [
+      "gọi điện",
+      "di động",
+      "mất sóng",
+      "ăng-ten",
+      "sóng vô tuyến",
+      "cuộc gọi"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a land map made of colorful six-sided cells, each with a radio tower. A blue car drives along a road toward a tower that sends waves",
+      "vi": "Hình vẽ vùng đất chia thành các ô sáu cạnh nhiều màu, mỗi ô có một trạm sóng. Ô tô xanh chạy về phía trạm đang phát sóng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You are phoning in a moving car. What happens to the call on the way?",
+      "vi": "Bạn đang gọi điện trên ô tô đang chạy. Dọc đường, cuộc gọi ra sao?"
+    },
+    "choices": [
+      {
+        "en": "One tower stretches after you",
+        "vi": "Một trạm vươn dài theo bạn"
+      },
+      {
+        "en": "It is passed from tower to tower",
+        "vi": "Nó được chuyền từ trạm này sang trạm kia"
+      },
+      {
+        "en": "The road carries your voice along",
+        "vi": "Con đường mang giọng nói của bạn đi theo"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Each tower looks after only its own piece of land. Then the next one takes over, like in a relay race.",
+      "vi": "Mỗi trạm chỉ lo phần đất của mình. Rồi trạm kế tiếp nhận lấy, như trong cuộc chạy tiếp sức."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A mobile phone is really a radio. It talks to a tower nearby. The tower is joined to all the other towers.\n\nEach tower looks after its own piece of land. When you ride in a car, you leave one piece and enter the next. Then one tower passes your call to another, like a stick in a relay race. You do not notice a thing!\n\nAnd if Grandma calls? Then many towers ask by radio: \"Are you here?\" Your phone answers: \"Here I am!\" And it rings.\n\nSome towers are dressed up as trees!",
+      "explorer": "Why are there so many phone towers? Because the air is crowded. On one radio channel, only so many people can talk at the same time. If a country had just one giant tower, its channels would soon be full.\n\nSo engineers divide the land into small areas called cells. Every cell has its own antennas. They send only gently, so the same channel can be used again a few cells away, by somebody else. On maps the cells are drawn as neat hexagons, like honeycomb. In real life hills and houses make them quite untidy.\n\nYour phone listens all the time to find the tower it hears best. When you move, it changes over. This is called a handover, and it often happens in the middle of a sentence.\n\nWhere the signal is weak, the phone has to \"shout\" to be heard. That uses up the battery faster.",
+      "adult": "The idea is older than you might think. On December 11, 1947, the engineer Douglas Ring at Bell Labs in the United States described in an internal memo how a country could be covered with small radio cells. More than thirty years went by before it became everyday life. Amos Joel, also at Bell Labs, developed the system that passes calls along. In 1979 Japan opened the first commercial network in Tokyo. In 1981 northern Europe had the first network for a whole country, and in 1983 the United States followed.\n\nHow close together the towers stand depends less on distance than on people. On flat land a tall mast may reach 50 to 70 kilometers. Yet in the middle of a big city there may be only 400 to 800 meters between two sites, because each can handle only a limited number of users. Some are hidden in chimneys, flag poles or plastic trees.\n\nMany people wonder whether the radio waves do harm. The National Cancer Institute in the United States writes that the evidence so far suggests that mobile phones do not cause cancer in humans. The waves warm the skin next to the phone slightly. Research goes on, and headphones keep the phone away from the head.\n\nA practical tip from the same source: with a weak signal the phone raises its power. So it is better to call where reception is good.",
+      "deep_dive": "The hardest question is not how to talk to a phone but how to know where it is. If every phone reported each time it changed cells, the network would be busy with that alone. If it never reported, a call would have to be announced across the entire country.\n\nThe solution is a compromise. Many cells together form a larger area, and each tower constantly broadcasts the code of its area. As long as the code stays the same, your phone keeps quiet. When a new code appears, it reports once. So the network knows the area but not the exact cell. If a call comes in, all towers in the area send out a short message, and only the phone in question replies. This is called paging.\n\nAnyone nearby could listen in, though, and follow a person by the number. For that reason the network gives each phone a temporary number and changes it from time to time.\n\nThen there is the matter of time. In the older GSM system, up to eight phones share a frequency by taking turns, each for about half a thousandth of a second. A phone that is far away must send a little early, so that its signal arrives exactly in its slot. The tower measures the delay and tells the phone how much earlier to start, in steps that correspond to about 550 meters. The scale ends at around 35 kilometers. Beyond that a normal GSM call was impossible, even with perfect reception.\n\nDuring a handover, there are two methods. Either the phone lets go of the old tower and grasps the new one straight away, or it holds on to both for a while. The second is safer but occupies two connections.\n\nAll of it runs without anybody pressing a button, for billions of phones, day and night."
+    },
+    "vi": {
+      "kids": "Điện thoại di động thật ra là một chiếc radio. Nó nói chuyện với một trạm sóng ở gần. Trạm này được nối với tất cả các trạm khác.\n\nMỗi trạm lo một phần đất riêng. Khi bạn đi ô tô, bạn rời phần đất này và sang phần đất khác. Lúc ấy trạm này chuyền cuộc gọi của bạn cho trạm kia, như chuyền gậy trong cuộc chạy tiếp sức. Bạn chẳng nhận ra gì cả!\n\nCòn khi bà gọi thì sao? Nhiều trạm cùng hỏi bằng sóng vô tuyến: \"Bạn có ở đây không?\" Điện thoại của bạn đáp: \"Tôi ở đây!\" Thế là chuông reo.\n\nCó trạm còn được cải trang thành cây nữa!",
+      "explorer": "Vì sao có nhiều trạm sóng đến thế? Vì khoảng không rất chật. Trên một kênh vô tuyến, chỉ một số người nhất định nói chuyện được cùng lúc. Nếu cả nước chỉ có một trạm khổng lồ, các kênh của nó sẽ đầy ngay.\n\nVì vậy các kĩ sư chia đất đai thành những vùng nhỏ gọi là ô. Mỗi ô có ăng-ten riêng. Chúng chỉ phát nhẹ, nên cách đó vài ô, người khác lại dùng được chính kênh ấy. Trên bản đồ, các ô được vẽ thành hình sáu cạnh ngay ngắn như tổ ong. Ngoài đời, đồi núi và nhà cửa làm chúng méo mó hơn nhiều.\n\nĐiện thoại của bạn luôn lắng nghe để tìm trạm nào nghe rõ nhất. Khi bạn di chuyển, nó đổi trạm. Việc này gọi là chuyển giao, và thường diễn ra ngay giữa một câu nói.\n\nỞ nơi sóng yếu, điện thoại phải \"hét\" lên để trạm nghe thấy. Như thế pin hết nhanh hơn.",
+      "adult": "Ý tưởng này có từ lâu hơn bạn tưởng. Ngày 11 tháng 12 năm 1947, kĩ sư Douglas Ring ở Bell Labs, Mỹ, viết trong một bản ghi nhớ nội bộ về cách phủ sóng cả nước bằng những ô vô tuyến nhỏ. Phải hơn ba mươi năm sau, ý tưởng mới đi vào đời sống. Amos Joel, cũng ở Bell Labs, phát triển hệ thống chuyền cuộc gọi từ ô này sang ô khác. Năm 1979, Nhật Bản mở mạng thương mại đầu tiên ở Tokyo. Năm 1981, Bắc Âu có mạng đầu tiên phủ cả một quốc gia, và đến năm 1983 thì Mỹ cũng có.\n\nCác trạm đứng gần nhau đến đâu phụ thuộc vào số người nhiều hơn là vào khoảng cách. Trên đất bằng, một cột cao có thể phủ xa 50 đến 70 kilômét. Thế nhưng giữa một thành phố lớn, hai trạm có khi chỉ cách nhau 400 đến 800 mét, vì mỗi trạm chỉ phục vụ được một số người dùng có hạn. Một số trạm được giấu trong ống khói, cột cờ hay cây nhựa.\n\nNhiều người băn khoăn liệu sóng vô tuyến có gây hại không. Viện Ung thư Quốc gia Mỹ viết rằng bằng chứng đến nay cho thấy điện thoại di động không gây ung thư ở người. Sóng chỉ làm vùng da sát điện thoại ấm lên một chút. Việc nghiên cứu vẫn tiếp tục, và dùng tai nghe thì điện thoại không áp sát đầu.\n\nMột mẹo thiết thực cũng từ nguồn này: khi sóng yếu, điện thoại tăng công suất phát. Vì vậy nên gọi ở nơi sóng tốt.",
+      "deep_dive": "Câu hỏi khó nhất không phải là nói chuyện với điện thoại thế nào, mà là làm sao biết nó ở đâu. Nếu mỗi lần đổi ô, điện thoại nào cũng báo cáo, thì riêng việc ấy đã làm mạng bận rộn suốt. Nếu nó không bao giờ báo, mỗi cuộc gọi sẽ phải được thông báo khắp cả nước.\n\nLời giải là một sự thỏa hiệp. Nhiều ô gộp thành một vùng lớn hơn, và mỗi trạm liên tục phát ra mã của vùng mình. Chừng nào mã còn như cũ, điện thoại của bạn giữ im lặng. Khi có mã mới, nó báo một lần. Như vậy mạng biết vùng nhưng không biết chính xác ô nào. Khi có cuộc gọi đến, mọi trạm trong vùng phát ra một thông báo ngắn, và chỉ đúng chiếc điện thoại được gọi trả lời. Việc này gọi là tìm gọi (paging).\n\nThế nhưng ai ở gần cũng có thể nghe lén và lần theo một người nhờ số ấy. Vì vậy mạng cấp cho mỗi điện thoại một số tạm thời và thỉnh thoảng lại đổi số.\n\nRồi còn chuyện thời gian. Trong hệ thống GSM cũ, tối đa tám điện thoại dùng chung một tần số bằng cách thay phiên nhau, mỗi máy khoảng nửa phần nghìn giây. Điện thoại ở xa phải phát sớm hơn một chút để tín hiệu đến đúng khe của mình. Trạm đo độ trễ và báo cho điện thoại biết phải bắt đầu sớm hơn bao nhiêu, theo từng nấc tương ứng với khoảng 550 mét. Thang đo kết thúc ở chừng 35 kilômét. Xa hơn nữa thì không thể gọi bằng GSM thông thường, dù sóng có tốt đến đâu.\n\nKhi chuyển giao, có hai cách làm. Hoặc điện thoại buông trạm cũ rồi bắt ngay lấy trạm mới, hoặc nó giữ cả hai trong một lúc. Cách thứ hai an toàn hơn nhưng chiếm hai đường kết nối.\n\nTất cả diễn ra mà không ai phải bấm nút nào, cho hàng tỉ chiếc điện thoại, cả ngày lẫn đêm."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some phone towers are dressed up as trees, with plastic leaves!",
+    "vi": "Có trạm sóng điện thoại được cải trang thành cây, với những chiếc lá bằng nhựa!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "tower",
+        "vi": "trạm sóng"
+      },
+      "meaning": {
+        "en": "A tall mast with antennas that talks to phones by radio.",
+        "vi": "Cột cao có ăng-ten, nói chuyện với điện thoại bằng sóng vô tuyến."
+      }
+    },
+    {
+      "term": {
+        "en": "cell",
+        "vi": "ô phủ sóng"
+      },
+      "meaning": {
+        "en": "The piece of land that one tower looks after.",
+        "vi": "Phần đất mà một trạm sóng phụ trách."
+      }
+    },
+    {
+      "term": {
+        "en": "relay race",
+        "vi": "chạy tiếp sức"
+      },
+      "meaning": {
+        "en": "A race in which runners pass a stick from one to the next.",
+        "vi": "Cuộc chạy trong đó người này chuyền gậy cho người kia."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Grandma calls you. How do the towers find your phone?",
+        "vi": "Bà gọi cho bạn. Các trạm sóng tìm điện thoại của bạn bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "They look for you with cameras",
+          "vi": "Chúng tìm bạn bằng máy quay"
+        },
+        {
+          "en": "A bird shows them the way",
+          "vi": "Một chú chim chỉ đường cho chúng"
+        },
+        {
+          "en": "They ask by radio, and it answers",
+          "vi": "Chúng hỏi bằng sóng, và nó đáp lại"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Many towers ask at once, but only your phone answers.",
+        "vi": "Nhiều trạm cùng hỏi, nhưng chỉ điện thoại của bạn đáp lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What are some phone towers dressed up as?",
+        "vi": "Một số trạm sóng được cải trang thành gì?"
+      },
+      "choices": [
+        {
+          "en": "Trees",
+          "vi": "Cây cối"
+        },
+        {
+          "en": "Elephants",
+          "vi": "Voi"
+        },
+        {
+          "en": "Snowmen",
+          "vi": "Người tuyết"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Their leaves are made of plastic. People find them prettier than bare masts.",
+        "vi": "Lá của chúng làm bằng nhựa. Nhìn như vậy đẹp hơn một cột trơ trụi."
+      }
+    }
+  ],
+  "related": [
+    "how-radio-works",
+    "how-wifi-works",
+    "how-bluetooth-connects",
+    "how-the-internet-crosses-oceans"
+  ],
+  "sources": [
+    {
+      "title": "National Cancer Institute: Cell phones and cancer risk",
+      "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/cell-phones-fact-sheet"
+    },
+    {
+      "title": "Wikipedia: Cellular network",
+      "url": "https://en.wikipedia.org/wiki/Cellular_network"
+    },
+    {
+      "title": "Wikipedia: Cell site",
+      "url": "https://en.wikipedia.org/wiki/Cell_site"
+    },
+    {
+      "title": "Wikipedia: Mobility management",
+      "url": "https://en.wikipedia.org/wiki/Mobility_management"
+    },
+    {
+      "title": "Wikipedia: Handover",
+      "url": "https://en.wikipedia.org/wiki/Handover"
+    },
+    {
+      "title": "Wikipedia: Timing advance",
+      "url": "https://en.wikipedia.org/wiki/Timing_advance"
+    },
+    {
+      "title": "Wikipedia: Douglas H. Ring",
+      "url": "https://en.wikipedia.org/wiki/Douglas_H._Ring"
+    }
+  ]
+}
