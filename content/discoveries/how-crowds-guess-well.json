@@ -141,27 +141,27 @@
     },
     {
       "question": {
-        "en": "Four guesses are sensible, one is a silly 1,000. Which number hardly changes?",
-        "vi": "Bốn câu trả lời hợp lý, một câu đùa là 1.000. Con số nào hầu như không đổi?"
+        "en": "You put all the guesses in a row, from small to big. Which one is often close to the real number?",
+        "vi": "Bạn xếp mọi con số thành hàng, từ bé đến lớn. Số nào thường gần với số thật?"
       },
       "choices": [
         {
-          "en": "The largest guess",
-          "vi": "Số lớn nhất"
+          "en": "The biggest one of all",
+          "vi": "Số lớn nhất trong hàng"
         },
         {
-          "en": "The middle guess",
-          "vi": "Số ở giữa"
+          "en": "The one in the middle",
+          "vi": "Số nằm chính giữa"
         },
         {
-          "en": "The average",
-          "vi": "Số trung bình"
+          "en": "The very first one",
+          "vi": "Số đứng đầu tiên"
         }
       ],
       "correct": 1,
       "why": {
-        "en": "In the row from small to big, the silly guess only stands at the end. The one in the middle stays where it is.",
-        "vi": "Trong hàng xếp từ bé đến lớn, số đùa chỉ đứng ở cuối. Số nằm chính giữa vẫn ở nguyên chỗ."
+        "en": "Guesses that are too big and too small balance each other, like children on a seesaw.",
+        "vi": "Những số quá lớn và quá bé cân bằng nhau, giống như các bạn nhỏ ngồi hai đầu bập bênh."
       }
     }
   ],
