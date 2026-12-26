@@ -245,22 +245,26 @@ function otherTonePlace(text: string): string {
 
 // A question word makes a match by itself only when nothing better exists, and
 // a query that finds nothing is tried again without them. Accents that were
-// typed always count: "máu" (blood) never finds "màu" (color).
+// typed count, so "máu" (blood) is not "màu" (color). Only when nothing has
+// them are they left out, for a reader who typed a wrong one.
 function readCards(query: string): readonly Match[] {
   const read = (typed: string): readonly Match[] => {
     const { withAccents, plain, loose } = readings(typed, withoutAccents(typed));
     return withAccents ? [withAccents] : [plain, loose];
   };
+  const tries = (typed: string): readonly Match[] => {
+    const marked = markQuestions(typed);
+    const rest = marked.replace(ASKING, "");
+    return [
+      ...[...new Set([typed, otherTonePlace(typed)])].flatMap((text) => [
+        ...read(markQuestions(text)),
+        ...read(text).map((match): Match => (index) => match(withoutMarks(index))),
+      ]),
+      ...(rest.trim() === "" || rest === marked ? [] : read(rest)),
+    ];
+  };
   const typed = accentedText(query);
-  const marked = markQuestions(typed);
-  const rest = marked.replace(ASKING, "");
-  return [
-    ...[...new Set([typed, otherTonePlace(typed)])].flatMap((text) => [
-      ...read(markQuestions(text)),
-      ...read(text).map((match): Match => (index) => match(withoutMarks(index))),
-    ]),
-    ...(rest.trim() === "" || rest === marked ? [] : read(rest)),
-  ];
+  return [...new Set([typed, withoutAccents(typed)])].flatMap(tries);
 }
 
 const cardIndex = new WeakMap<DiscoveryCard, SearchIndex>();
