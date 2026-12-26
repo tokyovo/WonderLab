@@ -1,0 +1,195 @@
+{
+  "slug": "what-is-oobleck",
+  "category": "strange",
+  "color": "forest",
+  "icon": "🥣",
+  "title": {
+    "en": "What is oobleck?",
+    "vi": "Oobleck là chất gì?"
+  },
+  "hook": {
+    "en": "Two things from the kitchen make a goo that cannot decide what it is.",
+    "vi": "Hai thứ trong bếp trộn lại thành một chất chẳng biết mình là gì."
+  },
+  "search": {
+    "en": [
+      "cornstarch",
+      "slime",
+      "goo",
+      "kitchen science",
+      "non-Newtonian",
+      "Dr. Seuss",
+      "experiment"
+    ],
+    "vi": [
+      "bột ngô",
+      "bột bắp",
+      "chất nhờn",
+      "thí nghiệm tại nhà",
+      "phi Newton",
+      "slime"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A thick white puddle of cornstarch and water in a black loudspeaker cone, with splashes all around it.",
+      "vi": "Vũng bột ngô trộn nước trắng đặc nằm trong lòng một chiếc loa đen, xung quanh đầy vệt bắn."
+    },
+    "credit": "Daniel Christensen",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corn_speaker.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Your hand is deep in a bowl of oobleck. What is the easiest way to get it out?",
+      "vi": "Tay bạn đang ngập trong bát oobleck. Làm sao rút ra dễ nhất?"
+    },
+    "choices": [
+      {
+        "en": "Pull as fast as you can",
+        "vi": "Giật tay thật nhanh"
+      },
+      {
+        "en": "Shake your hand hard",
+        "vi": "Lắc tay thật mạnh"
+      },
+      {
+        "en": "Move very slowly",
+        "vi": "Rút ra thật chậm"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "When you move slowly, oobleck flows out of the way like a liquid. A quick pull makes it turn stiff around your hand.",
+      "vi": "Khi bạn cử động chậm, oobleck chảy tránh ra như chất lỏng. Giật nhanh thì nó cứng lại quanh tay bạn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Oobleck is a funny goo made from cornstarch and water.\n\nLet your hand sink in slowly. It feels like thick cream. Now tap the top fast. It feels hard! Roll a ball. Then stop. It melts through your fingers.\n\nWhy? Oobleck is full of tiny grains. If you go slowly, they have time to slide past each other. If you hit it, they jam together.\n\nYou can make it with a grown-up. Afterward, put it in the trash. Never pour it down the drain, or it may clog the pipe!",
+      "explorer": "Mix about two cups of cornstarch with one cup of water and you get oobleck. It is named after a story that Dr. Seuss wrote in 1949, in which sticky green stuff falls from the sky.\n\nReal oobleck is odd in another way. Lay a spoon on it and the spoon sinks. Hit it with the same spoon and it feels solid. A moment later it is runny again.\n\nThe secret is in the crowd. The starch does not dissolve. Its grains float close together in the water, with thin films of water between them. Move slowly, and they slip past each other. Push suddenly, and the grains are squeezed until they touch and lock, like cars in a traffic jam.\n\nPeople have even run across tubs of it. As soon as they stop, they sink.\n\nTry some in a bowl at home, with an adult. Throw it in the trash afterward, because wet starch can clog a drain.",
+      "adult": "Water does not care how you treat it. Stir it gently or fast, and it stays equally thin. Isaac Newton described liquids of that kind, so the others are called non-Newtonian. Ketchup is one: it gets runnier when you shake it. Oobleck, a mix of cornstarch and water, does the opposite.\n\nFor a long time, scientists studied it by sliding one plate over a thin layer of the stuff. That showed that it thickens, but not nearly enough to carry a running adult. In 2012 two physicists at the University of Chicago tried something more like a footstep. They drove a metal rod into a deep tub and watched what happened below.\n\nUnder the rod a hard plug formed and grew quickly downward. They compared it to a snowplow: push a shovel into loose snow, and a bigger and bigger pile packs together in front of it. In the oobleck, starch grains pile up in the same way. The forces were about a hundred times larger than in the sliding tests.\n\nThe plug does not last. Once the push stops, the grains let go of each other, and the runner who pauses to wave goes down.\n\nThe researchers also learned a lesson for home cooks. Washing leftovers down the sink wrecked the plumbing of the laboratory below. A bowl of oobleck belongs in the trash.",
+      "deep_dive": "Oobleck is a dense suspension: solid grains, so small that they are measured in thousandths of a millimeter, crowded in a liquid. As long as the push is weak, a film of water keeps the grains apart, and they glide. Above a certain push, the film gives way and the surfaces rub. Friction appears, and the whole crowd can seize up.\n\nThat idea was debated for years, because the grains are hard to watch. An older view held that clusters form in the flowing liquid without real contact. In 2023 a team in Chicago tested the point with special nanoparticles that give off an electric charge when they are pressed together. At the moment the mixture thickened, the signal appeared. The authors took it as direct evidence that friction matters.\n\nImpact adds a second puzzle. If grains lock below a foot, are they packed more tightly there? In 2016 researchers looked inside with fast ultrasound. The solid front raced through the liquid, but they could detect no increase in packing. The grains had been locked by being sheared, not by being squeezed closer. This is known as shear jamming.\n\nThe snowplow picture of 2012 still helps to explain why a runner stays up. In shallow tubs there is a bonus, because the plug can reach the bottom and push back. Not everyone agreed that the mechanism was new. One expert suggested it might be the known cluster effect on a much larger scale.\n\nThere is a practical side too. Fabrics soaked in a similar fluid, with silica particles instead of starch, bend easily and stiffen when struck. In laboratory tests, Kevlar treated in this way stopped as much as thicker plain Kevlar. Similar materials are used in some protective pads."
+    },
+    "vi": {
+      "kids": "Oobleck là một chất nhão rất ngộ. Bạn làm nó từ bột ngô và nước.\n\nHãy để tay chìm xuống thật chậm. Cảm giác như kem đặc. Bây giờ gõ nhanh lên mặt. Cứng ngắc! Vo một ít thành viên tròn. Rồi thôi không vo nữa. Viên tròn chảy qua kẽ tay bạn.\n\nVì sao vậy? Trong oobleck có rất nhiều hạt li ti. Nếu bạn làm chậm, chúng có thời gian trượt qua nhau. Nếu bạn đập mạnh, chúng kẹt cứng vào nhau.\n\nBạn có thể làm oobleck cùng người lớn. Chơi xong thì bỏ vào thùng rác. Đừng bao giờ đổ xuống cống, vì ống nước có thể bị tắc!",
+      "explorer": "Trộn khoảng hai cốc bột ngô với một cốc nước, bạn sẽ có oobleck. Cái tên đến từ một cuốn sách thiếu nhi Mỹ của tác giả Dr. Seuss, in năm 1949. Trong truyện, một thứ dính nhớp màu xanh lá rơi từ trên trời xuống.\n\nOobleck thật thì lạ theo kiểu khác. Đặt chiếc thìa lên, thìa chìm. Dùng chính chiếc thìa ấy đập mạnh, bạn thấy như đập vào vật rắn. Một lát sau nó lại lỏng.\n\nBí mật nằm ở sự đông đúc. Bột ngô không tan trong nước. Các hạt lơ lửng sát bên nhau, giữa chúng chỉ có những lớp nước mỏng. Đẩy từ từ thì chúng lách qua nhau. Đẩy đột ngột thì các hạt bị ép đến khi chạm và khóa vào nhau, như xe cộ lúc kẹt đường.\n\nCó người còn chạy được qua cả một bể oobleck. Nhưng hễ dừng lại là chìm.\n\nBạn có thể thử một bát nhỏ ở nhà cùng người lớn. Xong thì bỏ vào thùng rác, vì bột ướt có thể làm tắc cống.",
+      "adult": "Nước chẳng bận tâm bạn đối xử với nó ra sao. Khuấy nhẹ hay khuấy nhanh, nó vẫn loãng như nhau. Isaac Newton đã mô tả những chất lỏng như thế, nên các chất lỏng khác được gọi là phi Newton. Tương cà là một ví dụ: lắc lên thì nó loãng ra. Oobleck, hỗn hợp bột ngô và nước, thì ngược lại.\n\nTrong một thời gian dài, các nhà khoa học nghiên cứu nó bằng cách cho một tấm phẳng trượt trên một lớp mỏng. Cách này cho thấy nó đặc lại, nhưng còn lâu mới đủ để đỡ một người lớn đang chạy. Năm 2012, hai nhà vật lý ở Đại học Chicago thử cách giống bước chân hơn. Họ đóng một thanh kim loại xuống một thùng sâu rồi theo dõi điều xảy ra bên dưới.\n\nDưới đầu thanh, một khối cứng hình thành và nhanh chóng dài xuống. Họ so sánh nó với xe ủi tuyết: đẩy cái xẻng vào tuyết xốp, đống tuyết bị nén phía trước cứ to dần. Trong oobleck, các hạt bột dồn lại theo cách tương tự. Lực đo được lớn hơn khoảng một trăm lần so với các thí nghiệm trượt.\n\nKhối cứng ấy không tồn tại lâu. Khi không còn lực đẩy, các hạt buông nhau ra, và ai đang chạy mà đứng lại vẫy tay thì sẽ chìm.\n\nNhóm nghiên cứu còn rút ra một bài học cho mọi căn bếp. Vì rửa phần thừa xuống bồn, họ đã làm hỏng đường ống của phòng thí nghiệm tầng dưới. Oobleck chơi xong nên bỏ vào thùng rác.",
+      "deep_dive": "Oobleck là một huyền phù đậm đặc: những hạt rắn, nhỏ đến mức phải đo bằng phần nghìn milimét, chen chúc trong chất lỏng. Khi lực đẩy còn yếu, một lớp nước mỏng giữ cho các hạt tách nhau và chúng lướt đi. Khi lực vượt quá một mức nào đó, lớp nước không giữ nổi nữa và bề mặt các hạt cọ vào nhau. Ma sát xuất hiện, và cả đám đông có thể kẹt cứng.\n\nÝ tưởng này được tranh luận nhiều năm, vì rất khó quan sát từng hạt. Quan điểm cũ cho rằng các hạt kết thành cụm trong dòng chảy mà không thật sự chạm nhau. Năm 2023, một nhóm ở Chicago kiểm tra điều này bằng những hạt nano đặc biệt, loại sinh ra điện tích khi bị ép vào nhau. Đúng lúc hỗn hợp đặc lại, tín hiệu xuất hiện. Nhóm tác giả coi đó là bằng chứng trực tiếp cho vai trò của ma sát.\n\nCú va đập lại đặt ra một câu đố khác. Nếu các hạt khóa vào nhau dưới bàn chân, chúng có bị nén chặt hơn không? Năm 2016, các nhà nghiên cứu nhìn vào bên trong bằng siêu âm tốc độ cao. Vùng cứng lan rất nhanh trong chất lỏng, nhưng họ không phát hiện các hạt xếp dày hơn. Chúng bị khóa vì trượt lệch lên nhau, chứ không phải vì bị ép sát lại. Hiện tượng này gọi là kẹt cứng do trượt.\n\nHình ảnh xe ủi tuyết năm 2012 vẫn giúp ta hiểu vì sao người chạy không chìm. Ở bể nông còn có thêm một lợi thế, vì khối cứng có thể chạm đáy và đẩy ngược lên. Không phải ai cũng đồng ý rằng đây là cơ chế mới. Một chuyên gia cho rằng có thể đó chỉ là hiệu ứng kết cụm đã biết, ở quy mô lớn hơn nhiều.\n\nChuyện này cũng có mặt thực dụng. Vải tẩm một chất lỏng tương tự, dùng hạt silica thay cho bột, vẫn mềm khi uốn nhưng cứng lại khi bị đánh mạnh. Trong phòng thí nghiệm, Kevlar xử lý theo cách này chặn được tương đương Kevlar thường dày hơn. Những vật liệu tương tự có mặt trong một số miếng đệm bảo hộ."
+    }
+  },
+  "didYouKnow": {
+    "en": "The name comes from a children's book by Dr. Seuss. In the story, green oobleck falls from the sky and makes a whole kingdom sticky.",
+    "vi": "Cái tên này lấy từ một cuốn sách thiếu nhi của Dr. Seuss. Trong truyện, oobleck xanh lá rơi từ trên trời, làm cả vương quốc dính nhớp."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cornstarch",
+        "vi": "bột ngô"
+      },
+      "meaning": {
+        "en": "A fine white powder made from corn. Cooks use it to thicken sauces.",
+        "vi": "Bột trắng mịn làm từ hạt ngô, dùng trong bếp để làm nước xốt sánh lại."
+      }
+    },
+    {
+      "term": {
+        "en": "suspension",
+        "vi": "huyền phù"
+      },
+      "meaning": {
+        "en": "A liquid with tiny solid grains floating in it that do not dissolve.",
+        "vi": "Chất lỏng có những hạt rắn nhỏ lơ lửng mà không tan."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do you mix with water to make oobleck?",
+        "vi": "Trộn thứ gì với nước để có oobleck?"
+      },
+      "choices": [
+        {
+          "en": "Cornstarch",
+          "vi": "Bột ngô"
+        },
+        {
+          "en": "Baking soda",
+          "vi": "Muối nở"
+        },
+        {
+          "en": "Brown sugar",
+          "vi": "Đường nâu"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Cornstarch does not dissolve. Its grains stay whole and crowd together in the water.",
+        "vi": "Bột ngô không tan. Các hạt vẫn nguyên vẹn và chen chúc trong nước."
+      }
+    },
+    {
+      "question": {
+        "en": "Where should old oobleck go?",
+        "vi": "Chơi xong, nên bỏ oobleck vào đâu?"
+      },
+      "choices": [
+        {
+          "en": "Down the kitchen sink",
+          "vi": "Đổ xuống bồn rửa bát"
+        },
+        {
+          "en": "Into the trash can",
+          "vi": "Bỏ vào thùng rác"
+        },
+        {
+          "en": "Back in the box",
+          "vi": "Cất lại vào hộp bột"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "In a pipe, the starch can settle into a hard lump and block the way.",
+        "vi": "Trong ống nước, bột có thể lắng thành cục cứng và làm tắc đường ống."
+      }
+    }
+  ],
+  "related": [
+    "how-quicksand-works",
+    "why-sand-can-act-like-water",
+    "what-is-ferrofluid"
+  ],
+  "sources": [
+    {
+      "title": "University of Chicago: Messy experiment cleans up physics mystery of cornstarch",
+      "url": "https://news.uchicago.edu/story/messy-experiment-cleans-physics-mystery-cornstarch"
+    },
+    {
+      "title": "Nature: Impact-activated solidification of dense suspensions (Waitukaitis and Jaeger, 2012)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22785316/"
+    },
+    {
+      "title": "Nature Communications: Ultrasound imaging of dense suspensions (Han and others, 2016)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27436628/"
+    },
+    {
+      "title": "University of Chicago: A better understanding of quicksand-like fluids (2023)",
+      "url": "https://news.uchicago.edu/story/better-understanding-quicksand-fluids-could-lead-future-technology"
+    },
+    {
+      "title": "Time: Geek party, how to run across a pool of goo (2012)",
+      "url": "https://time.com/archive/6935336/geek-party-how-to-run-across-a-pool-of-goo/"
+    },
+    {
+      "title": "PBS Parents: How to make oobleck",
+      "url": "https://www.pbs.org/parents/crafts-and-experiments/how-to-make-oobleck"
+    },
+    {
+      "title": "Wikipedia: Shear thickening",
+      "url": "https://en.wikipedia.org/wiki/Shear_thickening"
+    }
+  ]
+}

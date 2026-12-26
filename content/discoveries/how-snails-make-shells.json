@@ -1,0 +1,202 @@
+{
+  "slug": "how-snails-make-shells",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🐌",
+  "title": {
+    "en": "How Snails Make Their Shells",
+    "vi": "Ốc sên làm vỏ như thế nào?"
+  },
+  "hook": {
+    "en": "A snail carries its house around. But who built it?",
+    "vi": "Ốc sên cõng nhà đi khắp nơi. Nhưng ai đã xây ngôi nhà ấy?"
+  },
+  "search": {
+    "en": [
+      "spiral",
+      "garden",
+      "slime",
+      "slow",
+      "animal",
+      "spiral house",
+      "home"
+    ],
+    "vi": [
+      "xoắn ốc",
+      "khu vườn",
+      "chất nhờn",
+      "chậm chạp",
+      "con vật",
+      "nhà di động"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A small snail crawls across a striped leaf. Its brown shell shines in the sun, and its eyes sit on short stalks.",
+      "vi": "Một con ốc sên nhỏ bò trên chiếc lá có sọc. Vỏ nâu của nó bóng lên dưới nắng, hai mắt nằm trên hai cuống ngắn."
+    },
+    "credit": "Morgane Merien, iNaturalist",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/356774094"
+  },
+  "guess": {
+    "question": {
+      "en": "A baby snail has just hatched. What does it usually eat first?",
+      "vi": "Một chú ốc sên vừa nở. Thường thì nó ăn gì đầu tiên?"
+    },
+    "choices": [
+      {
+        "en": "A soft green leaf",
+        "vi": "Một chiếc lá xanh mềm"
+      },
+      {
+        "en": "A drop of milk",
+        "vi": "Một giọt sữa"
+      },
+      {
+        "en": "Its own eggshell",
+        "vi": "Vỏ trứng của mình"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The eggshell is full of calcium. The baby needs it to make its soft little shell hard.",
+      "vi": "Vỏ trứng có nhiều calcium. Ốc con cần chất ấy để chiếc vỏ mềm của mình cứng lại."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A snail does not find its shell. It is born with one! But the baby shell is soft and see-through, like thin plastic. So the first meal is usually the shell of its own egg. That helps to make the little house hard.\n\nThe snail grows, and the house grows too. The snail adds a bit at the door, again and again. Round and round it goes. Look at the very middle of the spiral: that is the baby shell!\n\nA snail cannot crawl out. The shell is part of its body.",
+      "explorer": "Your bones grow inside you. A snail wears its hard part on the outside. The builder is a thin skin called the mantle, which lies right under the shell.\n\nThe mantle lets out a mix of protein and a mineral, calcium carbonate. That is the same stuff chalk is made of. The protein makes a kind of net, and the mineral fills the gaps. New shell is added only at the edge of the opening, so the spiral gets wider with every turn. The oldest part, the baby shell, stays in the middle.\n\nFor all this the snail needs calcium from its food and the soil. If it gets too little, the shell stays thin.\n\nIf the shell gets a crack, the mantle can mend it from inside. And when it is very cold or dry, many snails pull back into the house and close the door with a sheet of dried slime. Then they wait for better weather.",
+      "adult": "People sometimes think that a snail could leave its shell, as a hermit crab does. It cannot. The snail is attached to the shell by a muscle, and parts of its body such as the heart and the lung lie inside. A slug is not a snail that has moved out. It is an animal whose shell has become tiny or has vanished over the course of evolution.\n\nWhat makes a shell so tough? Builders use a similar idea. They put steel bars into concrete, because each material makes up for the weakness of the other. In the shell, the protein plays the role of the steel. It makes up no more than about 2 percent. It also tells the mineral where and in what form to grow. How exactly it does this is still not fully understood.\n\nMost shells have three layers. Outside is a skin made mostly of protein. Below it lies the thick mineral layer. The innermost layer is smooth, and in many sea snails and mussels it shines in all colors. That is mother-of-pearl.\n\nA garden snail does not build forever. When it is fully grown, it may finish the opening with a thickened edge. From then on, the size of the house stays the same.",
+      "deep_dive": "Hold a snail shell so that the point is at the top and the opening faces you. In more than nine out of ten species, the opening is on the right. Snails that turn the other way are rare, and among garden snails they are a small sensation.\n\nIn 2016, one of these was found in London. It was given the name Jeremy, and a biologist, Angus Davison of the University of Nottingham, wanted to know whether the odd spiral runs in the family. But Jeremy had a problem. In a lefty snail, the whole body is a mirror image, so it can hardly mate with ordinary snails. Davison asked the public for help. Listeners, readers and snail farmers looked through gardens and boxes, and in the end more than 40 lefties turned up.\n\nTwo of them first took a liking to each other and ignored Jeremy. Shortly before its death in 2017, there were young after all. A batch of 56 little snails hatched, about a third of them probably Jeremy's. All of them turned to the right.\n\nThe team kept going for three years. Almost 15,000 eggs from four generations hatched. The result was published in 2020: in garden snails, a left-turning shell is usually not inherited. It comes from an accident very early in life, when the tiny animal takes shape. In some other species of snail, it does run in the family.\n\nThis matters for more than snails. Our bodies are not the same on both sides either. The heart, for instance, lies a little to the left. How a body tells left from right in the first place is one of the questions that the shell of a snail may help to answer."
+    },
+    "vi": {
+      "kids": "Ốc sên không nhặt được vỏ ở đâu cả. Nó sinh ra đã có vỏ! Nhưng chiếc vỏ bé xíu ấy còn mềm và trong suốt như ni lông mỏng. Vì vậy bữa ăn đầu tiên thường là vỏ trứng của chính nó. Nhờ thế ngôi nhà nhỏ cứng dần lên.\n\nỐc lớn thì nhà cũng lớn. Ốc xây thêm từng chút ở cửa, hết lần này đến lần khác. Cứ thế vòng này nối vòng kia. Hãy nhìn vào chính giữa đường xoắn: đó là chiếc vỏ hồi bé!\n\nỐc sên không thể chui ra khỏi vỏ. Vỏ là một phần cơ thể nó.",
+      "explorer": "Xương của bạn lớn lên bên trong cơ thể. Ốc sên thì mang phần cứng ở bên ngoài. Người thợ xây là một lớp da mỏng gọi là màng áo, nằm ngay dưới vỏ.\n\nMàng áo tiết ra một hỗn hợp gồm protein và khoáng chất calcium carbonate. Phấn viết bảng ngày xưa cũng làm từ chất này. Protein tạo thành một tấm lưới, còn khoáng chất lấp đầy các khe hở. Vỏ mới chỉ được thêm ở mép miệng vỏ, nên đường xoắn càng ra ngoài càng rộng. Phần cũ nhất, tức chiếc vỏ hồi bé, nằm ở chính giữa.\n\nĐể làm được vậy, ốc cần calcium từ thức ăn và từ đất. Nếu thiếu, vỏ sẽ mỏng.\n\nNếu vỏ bị nứt, màng áo có thể vá lại từ bên trong. Còn khi trời quá lạnh hay quá khô, nhiều loài ốc rút vào nhà và đóng cửa bằng một tấm chất nhờn khô. Rồi chúng chờ thời tiết đẹp hơn.",
+      "adult": "Có người tưởng ốc sên có thể bỏ vỏ mà đi, như con ốc mượn hồn. Không phải vậy. Ốc sên gắn với vỏ bằng một bó cơ, và những bộ phận như tim và phổi nằm ngay trong đó. Con sên trần cũng không phải là ốc sên đã dọn nhà. Đó là loài vật mà chiếc vỏ đã nhỏ đi hoặc biến mất trong quá trình tiến hóa.\n\nĐiều gì khiến vỏ ốc bền chắc đến thế? Thợ xây cũng dùng một ý tưởng tương tự. Họ đặt cốt thép vào bê tông, vì vật liệu này bù cho điểm yếu của vật liệu kia. Trong vỏ ốc, protein đóng vai cốt thép. Nó chỉ chiếm không quá khoảng 2 phần trăm. Nó còn chỉ cho khoáng chất phải lớn lên ở đâu và theo hình dạng nào. Cụ thể nó làm điều đó ra sao thì người ta vẫn chưa hiểu hết.\n\nPhần lớn vỏ có ba lớp. Ngoài cùng là lớp da chủ yếu bằng protein. Bên dưới là lớp khoáng dày. Lớp trong cùng nhẵn bóng, và ở nhiều loài ốc biển và trai, nó óng ánh đủ màu. Đó là xà cừ.\n\nỐc sên vườn không xây nhà mãi. Khi đã lớn hẳn, nó có thể hoàn thiện miệng vỏ bằng một đường viền dày. Từ đó, ngôi nhà giữ nguyên kích thước.",
+      "deep_dive": "Hãy cầm một vỏ ốc sao cho đỉnh nhọn hướng lên trên và miệng vỏ quay về phía bạn. Ở hơn chín phần mười số loài, miệng vỏ nằm bên phải. Ốc xoắn theo chiều ngược lại rất hiếm, và với ốc sên vườn thì đó là cả một sự kiện nhỏ.\n\nNăm 2016, người ta tìm thấy một con như thế ở London. Nó được đặt tên là Jeremy. Nhà sinh học Angus Davison ở Đại học Nottingham muốn biết đường xoắn lạ ấy có di truyền hay không. Nhưng Jeremy gặp rắc rối. Ở ốc xoắn trái, cả cơ thể là một hình ảnh trong gương, nên nó khó mà giao phối với ốc bình thường. Davison nhờ mọi người giúp. Thính giả, độc giả và người nuôi ốc lục tìm trong vườn và trong thùng, cuối cùng tìm được hơn 40 con ốc xoắn trái.\n\nLúc đầu, hai con trong số đó lại thích nhau và chẳng ngó ngàng gì đến Jeremy. Không lâu trước khi Jeremy chết vào năm 2017, đàn con cũng ra đời. 56 chú ốc nhỏ nở ra, có lẽ khoảng một phần ba là con của Jeremy. Tất cả đều xoắn phải.\n\nNhóm nghiên cứu tiếp tục suốt ba năm. Gần 15.000 trứng thuộc bốn thế hệ đã nở. Kết quả được công bố năm 2020: ở ốc sên vườn, vỏ xoắn trái thường không phải do di truyền. Nó đến từ một trục trặc rất sớm, khi con vật tí hon đang thành hình. Ở một số loài ốc khác thì đúng là có di truyền.\n\nChuyện này không chỉ quan trọng với loài ốc. Hai bên cơ thể chúng ta cũng không giống nhau. Chẳng hạn, tim nằm hơi lệch sang trái. Làm sao một cơ thể phân biệt được trái với phải ngay từ đầu? Đó là một trong những câu hỏi mà vỏ ốc có thể giúp trả lời."
+    }
+  },
+  "didYouKnow": {
+    "en": "When it is very dry or cold, many snails close their door. They shut the opening of the shell with a sheet of dried slime and wait.",
+    "vi": "Khi trời quá khô hoặc quá lạnh, nhiều loài ốc sên đóng cửa lại. Chúng bịt miệng vỏ bằng một tấm chất nhờn khô rồi chờ đợi."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "calcium",
+        "vi": "calcium"
+      },
+      "meaning": {
+        "en": "A mineral that makes shells, bones and teeth hard.",
+        "vi": "Khoáng chất làm cho vỏ, xương và răng cứng."
+      }
+    },
+    {
+      "term": {
+        "en": "mantle",
+        "vi": "màng áo"
+      },
+      "meaning": {
+        "en": "The thin skin under the shell that builds it.",
+        "vi": "Lớp da mỏng dưới vỏ, làm nhiệm vụ xây vỏ."
+      }
+    },
+    {
+      "term": {
+        "en": "spiral",
+        "vi": "đường xoắn ốc"
+      },
+      "meaning": {
+        "en": "A line that winds around and gets wider and wider.",
+        "vi": "Đường cuộn tròn, càng ra ngoài càng rộng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where is the oldest part of a snail's shell?",
+        "vi": "Phần cũ nhất của vỏ ốc sên nằm ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Right at the opening",
+          "vi": "Ngay ở miệng vỏ"
+        },
+        {
+          "en": "In the middle of the spiral",
+          "vi": "Ở giữa đường xoắn"
+        },
+        {
+          "en": "All around the outer edge",
+          "vi": "Khắp mép ngoài cùng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The baby shell stays in the middle. New shell is added at the opening.",
+        "vi": "Chiếc vỏ hồi bé nằm ở giữa. Vỏ mới được thêm vào ở miệng vỏ."
+      }
+    },
+    {
+      "question": {
+        "en": "What do many snails close their door with?",
+        "vi": "Nhiều loài ốc sên đóng cửa bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "Dried slime",
+          "vi": "Chất nhờn khô"
+        },
+        {
+          "en": "A small stone",
+          "vi": "Một viên đá nhỏ"
+        },
+        {
+          "en": "A folded leaf",
+          "vi": "Một chiếc lá gập"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The thin sheet keeps the snail from drying out.",
+        "vi": "Tấm mỏng ấy giữ cho ốc không bị khô."
+      }
+    }
+  ],
+  "related": [
+    "how-crabs-change-shells",
+    "how-oysters-make-pearls",
+    "how-earthworms-make-soil",
+    "how-evolution-works"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: How are seashells created?",
+      "url": "https://scientificamerican.com/article/how-are-seashells-created/"
+    },
+    {
+      "title": "Woods Hole Oceanographic Institution: How are seashells made?",
+      "url": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/how-are-seashells-made"
+    },
+    {
+      "title": "University of Nottingham: Two lefties make a right",
+      "url": "https://nottingham.ac.uk/news/two-lefties-make-a-right"
+    },
+    {
+      "title": "BBC Science Focus: Are snails born with their shells?",
+      "url": "https://www.sciencefocus.com/nature/are-snails-born-with-their-shells"
+    },
+    {
+      "title": "Wikipedia: Land snail",
+      "url": "https://en.wikipedia.org/wiki/Land_snail"
+    },
+    {
+      "title": "Wikipedia: Gastropod shell",
+      "url": "https://en.wikipedia.org/wiki/Gastropod_shell"
+    }
+  ]
+}

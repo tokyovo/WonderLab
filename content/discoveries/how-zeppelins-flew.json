@@ -8,8 +8,8 @@
     "vi": "Khí cầu Zeppelin bay thế nào?"
   },
   "hook": {
-    "en": "Longer than two football fields, and it floated in the sky! What was hidden inside?",
-    "vi": "Dài hơn hai sân bóng đá mà nổi được trên trời! Bên trong nó giấu những gì?"
+    "en": "A giant longer than a football field floated in the sky! What was hidden inside?",
+    "vi": "Một gã khổng lồ dài hơn sân bóng đá mà nổi được trên trời! Bên trong nó giấu những gì?"
   },
   "search": {
     "en": [
@@ -34,12 +34,12 @@
   "picture": {
     "kind": "photo",
     "alt": {
-      "en": "Old black and white photo of a long silver airship flying past steep mountains by the sea in Rio de Janeiro",
-      "vi": "Ảnh đen trắng xưa chụp chiếc khí cầu dài màu bạc bay ngang những ngọn núi dốc bên bờ biển Rio de Janeiro"
+      "en": "Old black and white photo of the first zeppelin, a long airship shaped like a cigar, on July 2, 1900. It floats above Lake Constance, and below it a crowd stands on a long raft",
+      "vi": "Ảnh đen trắng chụp chiếc Zeppelin đầu tiên ngày 2 tháng 7 năm 1900, thân dài như điếu xì gà. Nó bay trên hồ Constance, bên dưới có đám đông đứng trên một chiếc bè dài"
     },
-    "credit": "Jorge Kfuri",
+    "credit": "Peter Scherer",
     "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LZ_127_Graf_Zeppelin_over_Rio.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Zeppelin_ascent.jpg"
   },
   "guess": {
     "question": {
@@ -76,8 +76,8 @@
     "vi": {
       "kids": "Bạn hãy tưởng tượng một con tàu trên trời dài hơn hai sân bóng đá! Đó là khí cầu Zeppelin. Nó chở người bay trên biển, có cả giường ngủ và phòng ăn.\n\nVì sao nó nổi được? Bên trong có những túi lớn chứa khí nhẹ hơn không khí rất nhiều. Khí ấy nâng con tàu lên, giống như nâng quả bóng bay. Động cơ có cánh quạt đẩy tàu đi tới.\n\nZeppelin rất đẹp, nhưng khí trong tàu dễ cháy. Sau một tai nạn lớn năm 1937, người ta thôi đi du lịch bằng loại tàu này. Khí cầu ngày nay dùng loại khí không cháy.",
       "explorer": "Khinh khí cầu thường bay theo chiều gió. Còn bá tước Ferdinand von Zeppelin người Đức muốn có một chiếc khí cầu lái được như con thuyền. Chiếc đầu tiên của ông bay trên hồ Constance ngày 2 tháng 7 năm 1900.\n\nÝ tưởng của ông là một bộ khung bằng vòng và thanh kim loại nhẹ, bên ngoài căng vải. Khí không nằm ngay trong vỏ mà nằm trong nhiều túi riêng. Nếu một túi bị rò, các túi khác vẫn giữ tàu bay. Nhiều túi được lót bằng màng rất mỏng lấy từ ruột bò. Làm một con tàu phải cần ruột của rất nhiều con vật.\n\nChiếc Graf Zeppelin dài 236 mét, bằng khoảng hai mươi chiếc xe buýt lớn nối đuôi nhau. Tháng 8 năm 1929, nó bay vòng quanh Trái Đất trong 21 ngày, chỉ dừng lại vài lần. Hành khách ngủ trong buồng riêng và ngắm cảnh qua những ô cửa sổ lớn.\n\nKhí cầu loại này gọi là khí cầu khung cứng, khác với quả khinh khí cầu tròn mà bạn hay thấy ở lễ hội.",
-      "adult": "Hydro là chất khí nhẹ nhất. Một mét khối không khí nặng khoảng 1,2 kg, còn một mét khối hydro nhẹ hơn một phần mười chừng ấy. Chính phần chênh lệch này nâng con tàu lên, đúng theo lực đẩy Archimedes mà các bạn học ở trường. Nhưng mỗi mét khối chỉ nâng được khoảng một kilôgam, nên khí cầu phải thật lớn. Chiếc Hindenburg năm 1936 dài 245 mét, chứa 200.000 mét khối khí.\n\nHydro có một mặt nguy hiểm: rất dễ cháy. Ngày 6 tháng 5 năm 1937, Hindenburg chuẩn bị hạ cánh ở Lakehurst, gần New York. Khí rò ra và bắt lửa, có lẽ do một tia lửa điện, và con tàu bị thiêu hủy trong khoảng nửa phút. Ba mươi sáu người qua đời. Điều ít người biết là 62 trong số 97 người trên tàu đã sống sót.\n\nKhí heli không cháy, nhưng hồi ấy vừa hiếm vừa đắt. Gần như toàn bộ heli đến từ Mỹ, mà nước này không cho xuất khẩu tự do.\n\nTai nạn ấy khép lại thời hoàng kim của khí cầu. Dù sao thì máy bay cũng đang nhanh lên từng năm. Chiếc Graf Zeppelin từng thực hiện 590 chuyến bay mà không hành khách nào bị thương, nhưng từ đó cũng không chở khách nữa.",
-      "deep_dive": "Lái khí cầu cũng giống như ghi sổ thu chi, chỉ khác là tính bằng trọng lượng. Đốt nhiên liệu thì tàu nhẹ đi và muốn bốc lên cao. Xả bớt khí thì mất lực nâng, mà giữa đường không bù lại được. Những người đóng tàu Graf Zeppelin có một lời giải rất đẹp. Động cơ của nó chạy bằng một loại khí đốt nặng gần bằng không khí. Khi khí ấy được dùng hết, trọng lượng con tàu hầu như không đổi.\n\nMặt trời cũng gây rắc rối. Nắng làm khí nóng lên và nở ra. Vì thế, lớp vỏ ngoài được sơn màu bạc có trộn bột nhôm để hắt bớt hơi nóng.\n\nLịch sử khí cầu có một chương buồn. Trong Chiến tranh thế giới thứ nhất, quân đội Đức dùng Zeppelin để ném bom. Hơn năm trăm người ở Anh thiệt mạng. Đến những năm 1930, chính quyền Đức Quốc xã lại dùng những chiếc khí cầu lớn để tuyên truyền. Bản thân vị bá tước không được thấy chuyến bay vòng quanh thế giới, cũng không phải thấy phát minh của mình đi đến hồi kết. Ông mất năm 1917.\n\nCòn sự sang trọng thì sao? Trên Hindenburg có phòng ăn, phòng khách đặt một chiếc đàn piano loại nhẹ, và cả phòng hút thuốc được ngăn kín với phần còn lại của tàu. Vé đi tàu chỉ dành cho người giàu.\n\nKhí cầu chưa biến mất hẳn. Từ năm 1997, một loại mới đã bay gần hồ Constance, chỉ dài 75 mét và chứa khí heli. Du khách đi ngắm cảnh, còn các nhà khoa học thích nó vì nó có thể gần như đứng yên trên không. Nhiều kỹ sư vẫn đề nghị dùng khí cầu lớn để chở hàng nặng, vì nó không cần đường băng. Ở những vùng núi hay hải đảo xa, đó là một ý tưởng hấp dẫn. Nhưng khó khăn cũ vẫn còn nguyên: một vật to hơn cả con tàu mà lại nhẹ hơn không khí thì luôn phải nể cơn gió."
+      "adult": "Hydrogen là chất khí nhẹ nhất. Một mét khối không khí nặng khoảng 1,2 kg, còn một mét khối hydrogen nhẹ hơn một phần mười chừng ấy. Chính phần chênh lệch này nâng con tàu lên, đúng theo lực đẩy Archimedes mà các bạn học ở trường. Nhưng mỗi mét khối chỉ nâng được khoảng một kilôgam, nên khí cầu phải thật lớn. Chiếc Hindenburg năm 1936 dài 245 mét, chứa 200.000 mét khối khí.\n\nHydrogen có một mặt nguy hiểm: rất dễ cháy. Ngày 6 tháng 5 năm 1937, Hindenburg chuẩn bị hạ cánh ở Lakehurst, gần New York. Khí rò ra và bắt lửa, có lẽ do một tia lửa điện, và con tàu bị thiêu hủy trong khoảng nửa phút. Ba mươi sáu người qua đời. Điều ít người biết là 62 trong số 97 người trên tàu đã sống sót.\n\nKhí helium không cháy, nhưng hồi ấy vừa hiếm vừa đắt. Gần như toàn bộ helium đến từ Mỹ, mà nước này không cho xuất khẩu tự do.\n\nTai nạn ấy khép lại thời hoàng kim của khí cầu. Dù sao thì máy bay cũng đang nhanh lên từng năm. Chiếc Graf Zeppelin từng thực hiện 590 chuyến bay mà không hành khách nào bị thương, nhưng từ đó cũng không chở khách nữa.",
+      "deep_dive": "Lái khí cầu cũng giống như ghi sổ thu chi, chỉ khác là tính bằng trọng lượng. Đốt nhiên liệu thì tàu nhẹ đi và muốn bốc lên cao. Xả bớt khí thì mất lực nâng, mà giữa đường không bù lại được. Những người đóng tàu Graf Zeppelin có một lời giải rất đẹp. Động cơ của nó chạy bằng một loại khí đốt nặng gần bằng không khí. Khi khí ấy được dùng hết, trọng lượng con tàu hầu như không đổi.\n\nMặt Trời cũng gây rắc rối. Nắng làm khí nóng lên và nở ra. Vì thế, lớp vỏ ngoài được sơn màu bạc có trộn bột nhôm để hắt bớt hơi nóng.\n\nLịch sử khí cầu có một chương buồn. Trong Chiến tranh thế giới thứ nhất, quân đội Đức dùng Zeppelin để ném bom. Hơn năm trăm người ở Anh thiệt mạng. Đến những năm 1930, chính quyền Đức Quốc xã lại dùng những chiếc khí cầu lớn để tuyên truyền. Bản thân vị bá tước không được thấy chuyến bay vòng quanh thế giới, cũng không phải thấy phát minh của mình đi đến hồi kết. Ông mất năm 1917.\n\nCòn sự sang trọng thì sao? Trên Hindenburg có phòng ăn, phòng khách đặt một chiếc đàn piano loại nhẹ, và cả phòng hút thuốc được ngăn kín với phần còn lại của tàu. Vé đi tàu chỉ dành cho người giàu.\n\nKhí cầu chưa biến mất hẳn. Từ năm 1997, một loại mới đã bay gần hồ Constance, chỉ dài 75 mét và chứa khí helium. Du khách đi ngắm cảnh, còn các nhà khoa học thích nó vì nó có thể gần như đứng yên trên không. Nhiều kỹ sư vẫn đề nghị dùng khí cầu lớn để chở hàng nặng, vì nó không cần đường băng. Ở những vùng núi hay hải đảo xa, đó là một ý tưởng hấp dẫn. Nhưng khó khăn cũ vẫn còn nguyên: một vật to hơn cả con tàu mà lại nhẹ hơn không khí thì luôn phải nể cơn gió."
     }
   },
   "didYouKnow": {
@@ -98,7 +98,7 @@
     {
       "term": {
         "en": "hydrogen",
-        "vi": "hydro"
+        "vi": "hydrogen"
       },
       "meaning": {
         "en": "The lightest gas. It burns easily.",
@@ -108,7 +108,7 @@
     {
       "term": {
         "en": "helium",
-        "vi": "heli"
+        "vi": "helium"
       },
       "meaning": {
         "en": "A light gas that does not burn.",
@@ -164,7 +164,7 @@
       "correct": 1,
       "why": {
         "en": "Airships today use helium, which does not burn.",
-        "vi": "Khí cầu ngày nay dùng heli, loại khí không cháy."
+        "vi": "Khí cầu ngày nay dùng helium, loại khí không cháy."
       }
     }
   ],
