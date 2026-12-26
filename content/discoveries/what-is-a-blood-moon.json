@@ -30,11 +30,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The full Moon glows dark red and orange during the total eclipse of March 3, 2026, seen from New Orleans.",
+      "vi": "Trăng tròn đỏ sẫm và cam trong lần nguyệt thực toàn phần ngày 3 tháng 3 năm 2026, nhìn từ New Orleans."
+    },
+    "credit": "NASA/Michael DeMocker",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/MAF_20260303_LunarEclipse_03"
   },
   "guess": {
     "question": {

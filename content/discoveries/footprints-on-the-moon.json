@@ -34,11 +34,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A single bootprint with clear ridges, pressed into gray Moon dust.",
+      "vi": "Một dấu giày in rõ từng đường rãnh trên lớp bụi xám của Mặt Trăng."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/as11-40-5878"
   },
   "guess": {
     "question": {

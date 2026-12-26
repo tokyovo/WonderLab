@@ -34,11 +34,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The space station's toilet: a small white lid on a metal can, with a hose at the side.",
+      "vi": "Nhà vệ sinh trên trạm vũ trụ: chiếc nắp nhỏ màu trắng trên thùng kim loại, bên cạnh có ống hút."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss041e080672"
   },
   "guess": {
     "question": {

@@ -30,11 +30,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A round instrument on shiny foil on the Moon. Apollo 14 astronauts set it up to feel moonquakes.",
+      "vi": "Một thiết bị tròn đặt trên lớp lá kim loại sáng bóng ở Mặt Trăng. Phi hành gia Apollo 14 lắp nó để đo rung chấn."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/as14-67-09362"
   },
   "guess": {
     "question": {

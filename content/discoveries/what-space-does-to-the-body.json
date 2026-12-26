@@ -34,11 +34,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "An astronaut's legs on a training machine that keeps muscles and bones strong on the space station.",
+      "vi": "Đôi chân của một phi hành gia trên máy tập giúp giữ cơ và xương khỏe ở trạm vũ trụ."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss018e025456"
   },
   "guess": {
     "question": {

@@ -34,11 +34,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A spacesuit helmet close up. Its gold visor mirrors the Earth, a camera and another spacewalker.",
+      "vi": "Cận cảnh mũ của bộ đồ vũ trụ. Tấm che màu vàng phản chiếu Trái Đất, chiếc máy ảnh và một phi hành gia khác."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss013e49645"
   },
   "guess": {
     "question": {

@@ -32,11 +32,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "Thin green laser beams point toward the bright Moon at night. These were aimed at a spacecraft flying around the Moon.",
+      "vi": "Những tia laser xanh mảnh chiếu về phía Mặt Trăng sáng rực trong đêm. Chúng nhắm tới một con tàu đang bay quanh Mặt Trăng."
+    },
+    "credit": "NASA/GSFC/Debbie McCallum",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001974"
   },
   "guess": {
     "question": {

@@ -32,11 +32,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A museum model of Valentina Tereshkova's spaceship Vostok 6: a silver ball above a ring of small green tanks.",
+      "vi": "Mô hình tàu Vostok 6 của Valentina Tereshkova trong bảo tàng: quả cầu bạc phía trên một vòng bình nhỏ màu xanh lục."
+    },
+    "credit": "Retro Lenses",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spacecraft-Vostok-6.jpg"
   },
   "guess": {
     "question": {
