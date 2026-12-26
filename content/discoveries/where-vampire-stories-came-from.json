@@ -56,7 +56,7 @@
     "correct": 2,
     "why": {
       "en": "Behind the cloak he slipped through a trapdoor. The audience saw only an empty cloak fall.",
-      "vi": "Nấp sau áo choàng, anh chui xuống cửa sập. Khán giả chỉ thấy chiếc áo không rơi xuống."
+      "vi": "Nấp sau áo choàng, anh chui xuống cửa sập. Khán giả chỉ thấy chiếc áo rơi xuống, bên trong chẳng có ai."
     }
   },
   "body": {
@@ -118,7 +118,7 @@
       "choices": [
         {
           "en": "Vampires love soup",
-          "vi": "Ma cà rồng thích ăn xúp"
+          "vi": "Ma cà rồng thích ăn súp"
         },
         {
           "en": "There are no vampires",
