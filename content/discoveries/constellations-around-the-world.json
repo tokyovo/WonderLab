@@ -1,0 +1,208 @@
+{
+  "slug": "constellations-around-the-world",
+  "category": "space",
+  "color": "night",
+  "icon": "✨",
+  "title": {
+    "en": "Constellations around the world",
+    "vi": "Các chòm sao khắp thế giới"
+  },
+  "hook": {
+    "en": "The same seven stars: some people see a ladle, others a wagon or a boat.",
+    "vi": "Cùng bảy ngôi sao: có nơi thấy cái gáo, nơi khác thấy cỗ xe hay con thuyền."
+  },
+  "search": {
+    "en": [
+      "star pictures",
+      "Big Dipper",
+      "Milky Way",
+      "emu",
+      "night sky",
+      "Weaver Girl",
+      "sky stories"
+    ],
+    "vi": [
+      "Bắc Đẩu",
+      "Thần Nông",
+      "Ngưu Lang Chức Nữ",
+      "dải Ngân Hà",
+      "chim emu",
+      "bầu trời đêm",
+      "ông Ngâu bà Ngâu"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a night sky with the same seven stars shown three times: as a ladle, as a wagon and as a boat. Two children look up",
+      "vi": "Hình vẽ bầu trời đêm với cùng bảy ngôi sao được vẽ ba lần: thành cái gáo, thành cỗ xe và thành con thuyền. Hai bạn nhỏ đang ngước nhìn"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Aboriginal people in Australia see a giant emu in the sky. What is it made of?",
+      "vi": "Người bản địa Úc thấy một con chim emu khổng lồ trên trời. Nó được tạo nên từ cái gì?"
+    },
+    "choices": [
+      {
+        "en": "The brightest stars of all",
+        "vi": "Những ngôi sao sáng nhất"
+      },
+      {
+        "en": "The dark patches in between",
+        "vi": "Những mảng tối ở giữa"
+      },
+      {
+        "en": "The Moon and two planets",
+        "vi": "Mặt Trăng và hai hành tinh"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The bird is a dark shape in the bright band of the Milky Way. Clouds of dust hide the stars behind them there.",
+      "vi": "Con chim là một hình tối trên dải Ngân Hà sáng. Ở đó, những đám mây bụi che mất các ngôi sao phía sau."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look up on a clear night. All over the world, people have found pictures in the stars. But not the same ones!\n\nSeven bright stars look like a ladle to some people. Others see a wagon or a boat.\n\nAboriginal people in Australia see a giant emu, a tall bird that cannot fly. It is made of the dark patches in the bright Milky Way.\n\nThe stars in a picture only look like neighbors. Some are much farther away than others.\n\nWhat do you see up there?",
+      "explorer": "On summer evenings, farmers in Vietnam looked for Thần Nông, the god of farming. They saw a man with a winged hat in the southern sky. In the north of the country, he seemed to sit upright when the rice season began. Shortly before the harvest, he bent down low. So the farmers had a calendar in the sky.\n\nPeople in other places looked at many of the same stars. The ancient Greeks saw a scorpion with a curved tail. In Hawaii, they are the great fishhook of the hero Māui.\n\nWho is right? Everybody! Stars do not form pictures by themselves. We connect the dots.\n\nIt works because our eyes love shapes. In truth, one picture often mixes near stars with others far behind them. If you could fly to a distant star, the sky there would show you other shapes.",
+      "adult": "Some pictures tell a story. In Vietnam, many children know Ngưu Lang and Chức Nữ, the cowherd and the weaver. The two loved each other so much that they forgot their work. As a punishment, they were separated by the Ngân River, our Milky Way. Only once a year, on the seventh day of the seventh lunar month, may they meet. Their tears fall as the fine rains of that season, called mưa ngâu.\n\nYou can really see them. Chức Nữ is the bright star Vega, and Ngưu Lang is the star Altair. In a dark place, the pale band of the Milky Way runs between them. The story came from China, and it is also told in Japan and Korea, each time a little differently.\n\nAstronomers need a map that is the same for everyone. In 1922, they agreed on 88 constellations, and in 1928 they set borders for them. Since then, every point in the sky has belonged to exactly one, like the countries on a map without any gaps. Many of the names come from ancient Greece and the Near East. That does not make them better than the others. They are simply the ones that were chosen.\n\nTry it with your family: on a clear evening, invent your own picture, and give it a name and a story.",
+      "deep_dive": "Most constellations connect bright points. The emu of Aboriginal Australians works the other way around. Its head is a dark cloud next to the Southern Cross, called the Coalsack. The neck, the body and the legs follow the dark lane through the Milky Way. These places are not empty: clouds of gas and dust block the light of the stars behind them.\n\nThere is no single Aboriginal sky. Many peoples with their own languages live in Australia. In the Gamilaraay language, the emu is called Gawaargay, in Wergaia Tchingal. The Wardaman people see something else in the Coalsack: the head and shoulders of a lawman who watches whether people keep the rules. In South America, the Inca also gave names to dark shapes, among them a llama, a fox and a toad that drink from the great river in the sky.\n\nSuch pictures were often useful knowledge. The Boorong people in the southeast of Australia saw a bird called the malleefowl in the stars around Vega. When it disappeared from the evening sky in October, it was time to collect the eggs of the real bird. Vega is the same star that is a weaver in Vietnam.\n\nAnd the seven bright stars in the north? In English, they are the Big Dipper or the Plough, in German a wagon, in Malay a boat. In Vietnamese books, they are called Bắc Đẩu, a name from Chinese. But fishing people in central and southern Vietnam still know an older name, \"the big rudder\", and use it to find the way home at night.\n\nMuch of this knowledge was passed on by speaking, not by writing. When a language is no longer spoken, a whole sky can be lost with it. That is why researchers in many countries now collect these stories. In Asia and the Pacific, astronomers from fifteen regions once did so together, and Vietnam took part."
+    },
+    "vi": {
+      "kids": "Một đêm trời trong, bạn hãy ngước nhìn lên. Khắp thế giới, người ta đều tìm thấy những bức tranh trên các vì sao. Nhưng không phải cùng một bức!\n\nCó bảy ngôi sao sáng mà nơi này thấy giống cái gáo. Nơi khác lại thấy cỗ xe hay con thuyền.\n\nNgười bản địa Úc thấy một con emu khổng lồ, loài chim cao lớn không biết bay. Nó được tạo nên từ những mảng tối trên dải Ngân Hà sáng.\n\nCác ngôi sao trong một bức tranh chỉ trông như hàng xóm. Có ngôi xa hơn những ngôi khác rất nhiều.\n\nCòn bạn, bạn thấy gì trên đó?",
+      "explorer": "Những tối mùa hè, nông dân Việt Nam tìm chòm sao Thần Nông, vị thần nghề nông. Họ thấy một người đội mũ cánh chuồn trên bầu trời phía nam. Ở đồng bằng Bắc Bộ, khi bắt đầu vào vụ mùa, ông trông như ngồi thẳng. Đến lúc sắp gặt, ông cúi gập xuống. Thế là nhà nông có một cuốn lịch trên trời.\n\nNgười ở nơi khác cũng nhìn nhiều ngôi sao trong số đó. Người Hy Lạp cổ thấy một con bọ cạp có cái đuôi cong. Ở Hawaii, đó là lưỡi câu lớn của người anh hùng Māui.\n\nAi đúng? Ai cũng đúng! Các ngôi sao không tự xếp thành tranh. Chính chúng ta nối các chấm lại.\n\nLàm được vậy là vì mắt ta rất thích tìm ra hình thù. Thật ra, một bức tranh thường có cả những ngôi sao gần lẫn những ngôi ở xa tít phía sau. Nếu bạn bay được đến một ngôi sao xa, bầu trời ở đó sẽ cho bạn thấy những hình khác.",
+      "adult": "Có những bức tranh kể cả một câu chuyện. Ở Việt Nam, nhiều bạn nhỏ biết chuyện Ngưu Lang và Chức Nữ, chàng chăn trâu và nàng dệt vải. Hai người mê nhau đến nỗi quên cả công việc. Họ bị phạt phải xa nhau, mỗi người một bên sông Ngân, tức dải Ngân Hà của chúng ta. Mỗi năm họ chỉ được gặp nhau một lần, vào ngày mồng bảy tháng bảy âm lịch. Nước mắt của họ rơi xuống thành những cơn mưa nhỏ của mùa ấy, gọi là mưa ngâu.\n\nBạn có thể nhìn thấy họ thật. Chức Nữ là ngôi sao sáng Vega, còn Ngưu Lang là sao Altair. Ở nơi thật tối, dải Ngân Hà mờ nhạt chảy giữa hai ngôi sao. Câu chuyện này đến từ Trung Quốc, và cũng được kể ở Nhật Bản và Hàn Quốc, mỗi nơi hơi khác một chút.\n\nCác nhà thiên văn thì cần một tấm bản đồ chung cho mọi người. Năm 1922, họ thống nhất 88 chòm sao, và năm 1928 họ vạch ranh giới cho chúng. Từ đó, mỗi điểm trên trời thuộc về đúng một chòm, giống như các nước trên một tấm bản đồ không có khoảng trống. Nhiều tên gọi đến từ Hy Lạp cổ và vùng Cận Đông. Điều đó không có nghĩa là chúng hay hơn những tên khác. Chúng chỉ là những tên được chọn.\n\nHãy thử cùng gia đình: một tối trời trong, bạn tự nghĩ ra một bức tranh, đặt tên và kể chuyện cho nó.",
+      "deep_dive": "Phần lớn các chòm sao nối những điểm sáng với nhau. Con emu của người bản địa Úc thì ngược lại. Đầu của nó là một đám mây tối nằm cạnh chòm Nam Thập Tự, có tên là Túi Than. Cổ, thân và chân chạy theo dải tối xuyên qua dải Ngân Hà. Những chỗ ấy không hề trống rỗng: các đám mây khí và bụi chắn mất ánh sáng của những ngôi sao phía sau.\n\nKhông có một bầu trời chung cho mọi người bản địa Úc. Ở Úc có nhiều dân tộc với tiếng nói riêng. Trong tiếng Gamilaraay, con emu có tên là Gawaargay, trong tiếng Wergaia là Tchingal. Người Wardaman lại thấy một thứ khác ở Túi Than: đầu và vai của một người giữ luật, đang nhìn xem mọi người có làm đúng luật lệ không. Ở Nam Mỹ, người Inca cũng đặt tên cho các hình tối, trong đó có con lạc đà không bướu, con cáo và con cóc đang uống nước ở dòng sông lớn trên trời.\n\nNhững bức tranh như vậy thường là kiến thức rất có ích. Người Boorong ở đông nam nước Úc thấy một loài chim tên là malleefowl ở những ngôi sao quanh Vega. Khi nó biến khỏi bầu trời buổi tối vào tháng Mười, đó là lúc đi nhặt trứng của loài chim thật. Vega chính là ngôi sao mà ở Việt Nam là nàng Chức Nữ.\n\nCòn bảy ngôi sao sáng ở phía bắc? Trong tiếng Anh, chúng là cái gáo lớn hay cái cày, trong tiếng Đức là cỗ xe, trong tiếng Mã Lai là con thuyền. Sách tiếng Việt gọi chúng là Bắc Đẩu, một cái tên gốc Hán. Nhưng nhiều người đi biển ở miền Trung và miền Nam vẫn biết một cái tên dân dã hơn là \"sao Bánh lái lớn\", và nhìn nó để tìm đường về trong đêm.\n\nPhần lớn kiến thức này được truyền bằng lời kể chứ không bằng chữ viết. Khi một thứ tiếng không còn ai nói, cả một bầu trời có thể mất theo. Vì vậy ở nhiều nước, các nhà nghiên cứu đang ghi lại những câu chuyện ấy. Các nhà thiên văn ở mười lăm nước và vùng thuộc châu Á và Thái Bình Dương từng cùng nhau làm việc này, trong đó có Việt Nam."
+    }
+  },
+  "didYouKnow": {
+    "en": "Fishing people in Vietnam call the seven bright stars in the north \"the big rudder\". The stars help them find the way home at night.",
+    "vi": "Người đi biển ở Việt Nam gọi bảy ngôi sao sáng ở phía bắc là \"sao Bánh lái lớn\". Ban đêm, chúng giúp họ tìm đường về nhà."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "constellation",
+        "vi": "chòm sao"
+      },
+      "meaning": {
+        "en": "A group of stars that people see as a picture.",
+        "vi": "Một nhóm sao mà người ta nhìn thành một bức tranh."
+      }
+    },
+    {
+      "term": {
+        "en": "Milky Way",
+        "vi": "dải Ngân Hà"
+      },
+      "meaning": {
+        "en": "The pale band of very many stars across the night sky.",
+        "vi": "Dải sáng mờ gồm rất nhiều ngôi sao vắt ngang trời đêm."
+      }
+    },
+    {
+      "term": {
+        "en": "emu",
+        "vi": "chim emu"
+      },
+      "meaning": {
+        "en": "A tall bird from Australia that runs fast but cannot fly.",
+        "vi": "Loài chim cao lớn ở Úc, chạy nhanh nhưng không biết bay."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do fishing people in Vietnam call the seven bright stars in the north?",
+        "vi": "Người đi biển ở Việt Nam gọi bảy ngôi sao sáng ở phía bắc là gì?"
+      },
+      "choices": [
+        {
+          "en": "The long fishing net",
+          "vi": "Sao Lưới đánh cá"
+        },
+        {
+          "en": "The golden fish",
+          "vi": "Sao Con cá vàng"
+        },
+        {
+          "en": "The big rudder",
+          "vi": "Sao Bánh lái lớn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A rudder steers a boat, and these stars show the way.",
+        "vi": "Bánh lái giúp thuyền đi đúng hướng, còn các ngôi sao này chỉ đường."
+      }
+    },
+    {
+      "question": {
+        "en": "Are the stars in one picture really close together?",
+        "vi": "Các ngôi sao trong một bức tranh có thật sự ở gần nhau không?"
+      },
+      "choices": [
+        {
+          "en": "No, some are much farther away",
+          "vi": "Không, có ngôi xa hơn nhiều"
+        },
+        {
+          "en": "Yes, they almost touch each other",
+          "vi": "Có, chúng gần như chạm nhau"
+        },
+        {
+          "en": "Yes, they fly in a row",
+          "vi": "Có, chúng bay thành một hàng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "From the Earth, we cannot see how far away each star is.",
+        "vi": "Từ Trái Đất, ta không nhìn ra được mỗi ngôi sao cách xa bao nhiêu."
+      }
+    }
+  ],
+  "related": [
+    "polynesian-wayfinding",
+    "what-is-the-milky-way",
+    "why-the-north-star-stays-still",
+    "how-to-find-the-southern-cross"
+  ],
+  "sources": [
+    {
+      "title": "NASA Space Place: What are constellations?",
+      "url": "https://spaceplace.nasa.gov/constellations/en/"
+    },
+    {
+      "title": "Vietnamese dictionary: Thần Nông",
+      "url": "https://vtudien.com/viet-viet/dictionary/nghia-cua-tu-th%E1%BA%A7n%20n%C3%B4ng"
+    },
+    {
+      "title": "Vietnamese Wikipedia: Ngưu Lang Chức Nữ",
+      "url": "https://vi.wikipedia.org/wiki/Ng%C6%B0u_Lang_Ch%E1%BB%A9c_N%E1%BB%AF"
+    },
+    {
+      "title": "Wikipedia: Australian Aboriginal astronomy",
+      "url": "https://en.wikipedia.org/wiki/Australian_Aboriginal_astronomy"
+    },
+    {
+      "title": "Wikipedia: Big Dipper",
+      "url": "https://en.wikipedia.org/wiki/Big_Dipper"
+    },
+    {
+      "title": "Wikipedia: Coalsack Nebula",
+      "url": "https://en.wikipedia.org/wiki/Coalsack_Nebula"
+    },
+    {
+      "title": "Physics Today: Gathering Asian sky stories",
+      "url": "https://physicstoday.aip.org/news/gathering-asian-sky-stories"
+    },
+    {
+      "title": "Wikipedia: Constellation",
+      "url": "https://en.wikipedia.org/wiki/Constellation"
+    }
+  ]
+}
