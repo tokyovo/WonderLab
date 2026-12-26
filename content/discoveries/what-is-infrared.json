@@ -13,20 +13,20 @@
   },
   "search": {
     "en": [
-      "heat",
       "thermal camera",
       "TV remote",
       "snake",
-      "warmth",
-      "seeing in the dark"
+      "seeing in the dark",
+      "invisible light",
+      "night"
     ],
     "vi": [
       "camera nhiệt",
       "điều khiển tivi",
       "con rắn",
-      "hơi ấm",
-      "sức nóng",
-      "bóng tối"
+      "bóng tối",
+      "ánh sáng vô hình",
+      "ban đêm"
     ]
   },
   "picture": {
@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "A heat camera looks at a dog. Which part looks coldest?",
-      "vi": "Máy ảnh nhiệt nhìn một chú chó. Chỗ nào trông lạnh nhất?"
+      "en": "Some snakes catch mice in the dark. How do they find a mouse they cannot see?",
+      "vi": "Có loài rắn bắt chuột trong bóng tối. Không nhìn thấy, vậy nó tìm ra con chuột bằng cách nào?"
     },
     "choices": [
       {
-        "en": "Its eyes",
-        "vi": "Đôi mắt"
+        "en": "They hear its heart beating",
+        "vi": "Nghe tiếng tim chuột đập"
       },
       {
-        "en": "Its nose",
-        "vi": "Cái mũi"
+        "en": "They notice its body heat",
+        "vi": "Nhận ra hơi ấm của chuột"
       },
       {
-        "en": "Its open mouth",
-        "vi": "Cái miệng đang há"
+        "en": "They glow and light up the room",
+        "vi": "Tự phát sáng để soi đường"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "In the picture, the eyes and mouth are bright and warm, but the nose is dark and cool.",
-      "vi": "Trong hình, mắt và miệng sáng vì ấm, còn mũi thì tối vì mát."
+      "en": "Two small pits in the snake's face notice the warmth of the mouse. That warmth is infrared light!",
+      "vi": "Hai hốc nhỏ trên mặt rắn nhận ra hơi ấm tỏa ra từ con chuột. Hơi ấm ấy chính là ánh sáng hồng ngoại!"
     }
   },
   "body": {

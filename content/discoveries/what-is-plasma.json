@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "Think of all the matter we can see in the universe. What is almost all of it?",
-      "vi": "Hãy nghĩ về tất cả vật chất ta nhìn thấy được trong vũ trụ. Gần như toàn bộ là gì?"
+      "en": "A flash of lightning turns the air in its path into plasma. How hot can that air get?",
+      "vi": "Tia sét biến không khí trên đường đi của nó thành plasma. Không khí ấy có thể nóng đến đâu?"
     },
     "choices": [
       {
-        "en": "Solid rock, like Earth",
-        "vi": "Đá rắn, như Trái Đất"
+        "en": "Half as hot as the Sun's surface",
+        "vi": "Chỉ bằng nửa bề mặt Mặt Trời"
       },
       {
-        "en": "Plasma, like the stars",
-        "vi": "Plasma, như các ngôi sao"
+        "en": "Hotter than the Sun's surface",
+        "vi": "Nóng hơn bề mặt Mặt Trời"
       },
       {
-        "en": "Water and ice, like the sea",
-        "vi": "Nước và băng, như biển cả"
+        "en": "Just as hot as boiling water",
+        "vi": "Nóng như nước đang sôi"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Stars are giant balls of plasma, and there are huge numbers of them. Rocky places like Earth are the rare ones!",
-      "vi": "Ngôi sao là những quả cầu plasma khổng lồ, mà sao thì nhiều vô kể. Những nơi bằng đá như Trái Đất mới là của hiếm!"
+      "en": "It can get about five times as hot as the surface of the Sun! Give a gas that much energy, and it turns into plasma.",
+      "vi": "Nóng gấp khoảng năm lần bề mặt Mặt Trời! Khi nhận nhiều năng lượng như thế, chất khí biến thành plasma."
     }
   },
   "body": {

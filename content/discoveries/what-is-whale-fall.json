@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "How long can one dead whale feed life on the deep sea floor?",
-      "vi": "Một con cá voi chết có thể nuôi sự sống dưới đáy biển sâu bao lâu?"
+      "en": "One little worm eats whale bones, but it has no mouth. How does it do that?",
+      "vi": "Có loài giun ăn xương cá voi mà không hề có miệng. Nó ăn bằng cách nào?"
     },
     "choices": [
       {
-        "en": "For a day or two",
-        "vi": "Một hai ngày"
+        "en": "Crabs chew the bone for it",
+        "vi": "Nhờ cua nhai xương giúp"
       },
       {
-        "en": "For many years",
-        "vi": "Suốt nhiều năm"
+        "en": "It pushes roots into the bone",
+        "vi": "Cắm rễ vào trong xương"
       },
       {
-        "en": "For a million years",
-        "vi": "Một triệu năm"
+        "en": "It drinks the bone like soup",
+        "vi": "Húp xương như húp canh"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "First the meat is eaten, then tiny life uses the bones. One such place lasted more than 50 years.",
-      "vi": "Đầu tiên là phần thịt, sau đó các sinh vật nhỏ dùng đến xương. Có nơi kéo dài hơn 50 năm."
+      "en": "Its soft roots go right into the bone. So many of these worms grow there that they look like a soft carpet.",
+      "vi": "Những chiếc rễ mềm của nó ăn sâu vào xương. Giun mọc nhiều đến mức trông như một tấm thảm mềm."
     }
   },
   "body": {
