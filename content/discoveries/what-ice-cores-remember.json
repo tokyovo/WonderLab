@@ -1,0 +1,208 @@
+{
+  "slug": "what-ice-cores-remember",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "❄️",
+  "title": {
+    "en": "What does old ice remember?",
+    "vi": "Băng cổ nhớ những gì?"
+  },
+  "hook": {
+    "en": "Bubbles in old ice hold air from long, long ago.",
+    "vi": "Bong bóng trong băng cổ giữ không khí từ thuở xa xưa."
+  },
+  "search": {
+    "en": [
+      "Antarctica",
+      "ice core",
+      "snow",
+      "climate",
+      "bubble",
+      "volcano ash"
+    ],
+    "vi": [
+      "Nam Cực",
+      "lõi băng",
+      "tuyết",
+      "khí hậu",
+      "bong bóng",
+      "tro núi lửa"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A piece of ice from deep inside Greenland, with light and dark stripes, one after another",
+      "vi": "Một đoạn băng lấy từ sâu trong lòng Greenland, có các vạch sáng tối nối tiếp nhau"
+    },
+    "credit": "USGS, National Ice Core Laboratory",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GISP2D1837_crop.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What is inside the tiny bubbles in very old ice?",
+      "vi": "Bên trong những bong bóng tí hon của băng rất cổ có gì?"
+    },
+    "choices": [
+      {
+        "en": "Nothing at all",
+        "vi": "Chẳng có gì cả"
+      },
+      {
+        "en": "Very old air",
+        "vi": "Không khí rất cổ"
+      },
+      {
+        "en": "Sweet lemonade",
+        "vi": "Nước chanh ngọt"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Falling snow traps air. When the snow turns to ice, the air stays locked inside.",
+      "vi": "Tuyết rơi giữ lại không khí. Khi tuyết biến thành băng, không khí bị khóa ở bên trong."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In Antarctica, new snow falls on old snow every year. Layer upon layer, it is pressed into ice.\n\nScientists drill deep down and pull up long sticks of ice. They are called ice cores. The deeper the ice, the older it is!\n\nIn the ice there are tiny bubbles. The air in them is from long ago. There is dust in it too, and ash from volcanoes.\n\nSo the ice is like a diary of the Earth.",
+      "explorer": "How can you count years in ice? Summer snow is different from winter snow. At the poles the summer sun shines day and night and changes the top of the snow. So the ice gets stripes, a bit like the rings of a tree. Farther down the stripes are squeezed very thin, and researchers need other tricks.\n\nEach layer holds small clues. Dust tells of dry, windy times. Ash comes from volcanoes, and sometimes researchers can even say which one. The water itself tells how cold it was, because warm and cold snow are made of slightly different kinds of water.\n\nThe longest unbroken diary so far comes from Antarctica. The ice core is 2,800 meters long, and it goes back at least 1.2 million years. In the laboratory, people melt it very slowly and measure what comes out.",
+      "adult": "The ice of Greenland also kept a record of ancient Rome, although Rome lies so far away. The Romans got silver from ore that contains lead. When the ore was melted, fine lead dust rose into the air and drifted more than 4,600 kilometers to the north. There it was snowed in.\n\nA team including researchers from Oxford made more than 21,000 measurements on such ice. In good times, there was a lot of lead. When two great plagues struck the empire, the lead dropped sharply. In a way, the ice shows how busy the mines and mints were.\n\nIt also tells of an eruption that history books had missed. In layers from early 1809 there is a great deal of sulfur, about half as much as from the huge eruption of Tambora six years later. Long after, researchers found a report from Bogotá about a strange veil in front of the Sun at that time. But which mountain erupted is still a riddle. It may even have been several.\n\nA deep core is hard work. The ice is under great pressure, and some of it cracks when it comes up. It is cut into pieces and must never get warm. In a large American store, it is kept at minus 36 °C.",
+      "deep_dive": "The air in a bubble is younger than the ice around it. Fresh snow is loose, and wind and air can still pass through it. Only at a depth of roughly 60 to 115 meters are the pores closed. At a very dry place in Antarctica, the ice there is already about 2,500 years old. Anyone who compares air and temperature has to take this gap into account.\n\nWhat do the bubbles say? In the cold periods, the air held around 180 parts of carbon dioxide per million, in the warm ones around 280. The two rose and fell together with the temperature. In 2026 the figure reached about 432. In the 800,000 years covered by the earlier long core, it was never anywhere near that.\n\nThe new, longer core is meant to help with an old question. About a million years ago the rhythm of cold and warm periods slowed from around 41,000 to about 100,000 years. Did the greenhouse gases have something to do with it? The ice from that time is now being studied, and its exact age still has to be confirmed.\n\nEven older ice exists, though only in scattered pieces. At the Allan Hills in Antarctica, mountains and flowing ice bring old layers close to the surface. In 2025 a team reported ice that is six million years old. They dated it with argon, a gas from the trapped air. These pieces are like loose pages, not a whole book, but they show what the air was like when Antarctica was much warmer than today."
+    },
+    "vi": {
+      "kids": "Ở Nam Cực trời lạnh lắm. Mỗi năm, tuyết mới lại rơi lên tuyết cũ. Lớp này chồng lên lớp kia, rồi bị nén thành băng.\n\nCác nhà khoa học khoan thật sâu và kéo lên những thanh băng dài. Chúng được gọi là lõi băng. Băng càng ở sâu thì càng cổ!\n\nTrong băng có những bong bóng tí hon. Không khí trong đó có từ thời tuyết rơi thuở xa xưa. Trong băng còn có bụi và cả tro núi lửa nữa.\n\nVậy là băng giống như cuốn nhật ký của Trái Đất.",
+      "explorer": "Làm sao đếm được năm trong băng? Tuyết mùa hè khác tuyết mùa đông. Ở hai cực, mặt trời mùa hè chiếu suốt ngày đêm và làm lớp tuyết trên cùng thay đổi. Vì thế băng có các vạch, hơi giống vòng năm của cây. Càng xuống sâu, các vạch càng bị ép mỏng, và các nhà nghiên cứu phải dùng thêm cách khác.\n\nMỗi lớp cất giữ những manh mối nhỏ. Bụi kể về những thời khô hạn, nhiều gió. Tro đến từ núi lửa, đôi khi người ta còn biết được từ ngọn nào. Chính nước cũng cho biết trời lạnh đến đâu, vì tuyết lúc ấm và tuyết lúc lạnh được tạo từ những loại nước hơi khác nhau.\n\nCuốn nhật ký liền mạch dài nhất đến nay nằm ở Nam Cực. Lõi băng ấy dài 2.800 mét và kể lại ít nhất 1,2 triệu năm. Trong phòng thí nghiệm, người ta làm nó tan thật chậm rồi đo những gì chảy ra.",
+      "adult": "Băng ở Greenland còn ghi lại cả chuyện La Mã cổ đại, dù nơi ấy cách La Mã rất xa. Người La Mã lấy bạc từ loại quặng có chứa chì. Khi nung chảy quặng, bụi chì li ti bay lên và trôi hơn 4.600 kilômét về phía bắc. Ở đó, chúng bị tuyết vùi lấp.\n\nMột nhóm nghiên cứu có người của Đại học Oxford đã đo hơn 21.000 lần trên loại băng này. Vào thời thịnh vượng, băng có nhiều chì. Khi hai trận dịch lớn ập đến đế quốc, lượng chì giảm hẳn. Có thể nói, băng cho thấy các mỏ và xưởng đúc tiền bận rộn đến mức nào.\n\nBăng còn kể về một vụ phun trào mà sách sử đã bỏ sót. Trong các lớp băng đầu năm 1809 có rất nhiều lưu huỳnh, bằng khoảng một nửa vụ phun trào khủng khiếp của núi Tambora sáu năm sau đó. Mãi về sau, người ta tìm thấy ghi chép ở Bogotá về một tấm màn lạ che trước Mặt Trời vào thời gian ấy. Nhưng ngọn núi nào đã phun thì vẫn là câu đố. Thậm chí có thể là nhiều ngọn.\n\nLấy một lõi băng sâu là việc vất vả. Băng chịu áp suất rất lớn, và một phần bị nứt khi được kéo lên. Người ta cắt nó thành từng đoạn và không bao giờ được để ấm lên. Trong một kho lớn ở Mỹ, băng được giữ ở âm 36 °C.",
+      "deep_dive": "Không khí trong bong bóng trẻ hơn lớp băng quanh nó. Tuyết mới còn xốp, gió và không khí vẫn len qua được. Chỉ ở độ sâu chừng 60 đến 115 mét, các lỗ hổng mới khép kín. Tại một nơi rất khô ở Nam Cực, băng ở độ sâu ấy đã khoảng 2.500 năm tuổi. Ai so sánh không khí với nhiệt độ đều phải tính đến khoảng chênh lệch này.\n\nVậy các bong bóng nói gì? Trong những thời kỳ lạnh, cứ một triệu phần không khí có khoảng 180 phần carbon dioxide, còn trong thời kỳ ấm là khoảng 280 phần. Lượng khí ấy và nhiệt độ cùng lên, cùng xuống. Năm 2026, con số này đã lên tới khoảng 432. Trong 800.000 năm mà lõi băng dài trước đây ghi lại, chưa lúc nào nó đến gần mức đó.\n\nLõi băng mới, dài hơn, được kỳ vọng sẽ giúp trả lời một câu hỏi cũ. Khoảng một triệu năm trước, nhịp lạnh rồi ấm chậm lại, từ chừng 41.000 năm thành khoảng 100.000 năm một lần. Khí nhà kính có liên quan gì không? Phần băng của thời ấy đang được nghiên cứu, và tuổi chính xác của nó vẫn cần được xác nhận.\n\nCòn có băng cổ hơn nữa, nhưng chỉ là những mảnh rời rạc. Ở vùng Allan Hills tại Nam Cực, địa hình núi và dòng băng chảy đưa các lớp băng cổ lên gần bề mặt. Năm 2025, một nhóm nghiên cứu công bố loại băng đã sáu triệu năm tuổi. Họ xác định tuổi nhờ argon, một chất khí có trong không khí bị giữ lại. Những mảnh ấy giống các trang giấy rời chứ không phải cả cuốn sách, nhưng chúng cho biết không khí ra sao khi Nam Cực còn ấm hơn ngày nay nhiều."
+    }
+  },
+  "didYouKnow": {
+    "en": "One ice core from Antarctica is 2,800 meters long. Its oldest ice is at least 1.2 million years old!",
+    "vi": "Có một lõi băng ở Nam Cực dài tới 2.800 mét. Phần băng cổ nhất của nó ít nhất 1,2 triệu năm tuổi!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ice core",
+        "vi": "lõi băng"
+      },
+      "meaning": {
+        "en": "A long stick of ice drilled out of a thick ice sheet.",
+        "vi": "Thanh băng dài được khoan ra từ một tảng băng dày."
+      }
+    },
+    {
+      "term": {
+        "en": "layer",
+        "vi": "lớp"
+      },
+      "meaning": {
+        "en": "Something that lies flat on top of or under something else.",
+        "vi": "Phần trải ra, nằm trên hoặc nằm dưới một phần khác."
+      }
+    },
+    {
+      "term": {
+        "en": "ash",
+        "vi": "tro"
+      },
+      "meaning": {
+        "en": "Fine gray powder, for example from a volcano.",
+        "vi": "Bột mịn màu xám, ví dụ bay ra từ núi lửa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where is the oldest ice in an ice core?",
+        "vi": "Trong một lõi băng, phần băng cổ nhất nằm ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "At the very bottom",
+          "vi": "Ở dưới cùng"
+        },
+        {
+          "en": "In the middle",
+          "vi": "Ở chính giữa"
+        },
+        {
+          "en": "On top, near the fresh snow",
+          "vi": "Ở trên cùng, gần tuyết mới"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "New snow always falls on top, so the old ice lies deep down.",
+        "vi": "Tuyết mới luôn rơi lên trên, nên băng cổ nằm ở dưới sâu."
+      }
+    },
+    {
+      "question": {
+        "en": "What else do scientists find in the ice?",
+        "vi": "Các nhà khoa học còn tìm thấy gì trong băng?"
+      },
+      "choices": [
+        {
+          "en": "Fresh strawberries",
+          "vi": "Dâu tây tươi"
+        },
+        {
+          "en": "Warm water pipes",
+          "vi": "Ống dẫn nước ấm"
+        },
+        {
+          "en": "Ash from volcanoes",
+          "vi": "Tro núi lửa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Ash floats through the air, falls with the snow and is buried.",
+        "vi": "Tro bay trong không khí, rơi xuống cùng tuyết rồi bị vùi lấp."
+      }
+    }
+  ],
+  "related": [
+    "how-ice-ages-happen",
+    "how-glaciers-move",
+    "how-supervolcanoes-work"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Core questions, an introduction to ice cores",
+      "url": "https://science.nasa.gov/earth/climate-change/core-questions-an-introduction-to-ice-cores/"
+    },
+    {
+      "title": "National Snow and Ice Data Center: Ice cores and climate history",
+      "url": "https://nsidc.org/learn/ask-scientist/core-climate-history"
+    },
+    {
+      "title": "British Antarctic Survey: Over 1.2 million years of climate history",
+      "url": "https://www.bas.ac.uk/news/a-historical-moment-over-1-2-million-years-of-earths-climate-history-captured-from-an-antarctic-ice-core/"
+    },
+    {
+      "title": "University of Oxford: Lead pollution in Greenland ice",
+      "url": "https://www.classics.ox.ac.uk/node/318671"
+    },
+    {
+      "title": "Woods Hole Oceanographic Institution: Six-million-year-old ice",
+      "url": "https://www.whoi.edu/press-room/news-release/six-million-year-old-ice-discovered-in-antarctica-offers-unprecedented-window-into-a-warmer-earth"
+    },
+    {
+      "title": "Wikipedia: Ice core",
+      "url": "https://en.wikipedia.org/wiki/Ice_core"
+    },
+    {
+      "title": "Wikipedia: 1808 mystery eruption",
+      "url": "https://en.wikipedia.org/wiki/1808_mystery_eruption"
+    },
+    {
+      "title": "Wikipedia: Carbon dioxide in the atmosphere of Earth",
+      "url": "https://en.wikipedia.org/wiki/Carbon_dioxide_in_the_atmosphere_of_Earth"
+    }
+  ]
+}

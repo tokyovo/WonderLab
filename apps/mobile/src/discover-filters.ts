@@ -11,7 +11,6 @@ import {
   TOPICS,
   WONDERS,
   type Category,
-  type DiscoveryCard,
   type Locale,
   type Topic,
   type TopicSummary,
@@ -29,13 +28,11 @@ export type DiscoverFilters = {
 // Lowercase, strip combining marks (NFD), fold đ to d, collapse whitespace.
 // "  Sơn  Đoòng " -> "son doong".
 export function normalizeForSearch(text: string): string {
-  return text
-    .normalize("NFD")
-    .replace(/\p{M}+/gu, "")
-    .replace(/[đĐ]/g, "d")
-    .toLowerCase()
-    .replace(/\s+/g, " ")
-    .trim();
+  return withoutAccents(text).toLowerCase().replace(/\s+/g, " ").trim();
+}
+
+export function withoutAccents(text: string): string {
+  return text.normalize("NFD").replace(/\p{M}+/gu, "").replace(/[đĐ]/g, "d");
 }
 
 // Normalized words separated by single spaces, punctuation dropped, padded
@@ -45,7 +42,7 @@ function wordText(text: string): string {
 }
 
 // The same with accents kept, so "tim" (heart) is not "tìm" (find).
-function accentedText(text: string): string {
+export function accentedText(text: string): string {
   return padded(text.normalize("NFC").toLowerCase());
 }
 
@@ -197,33 +194,6 @@ function search<T extends { readonly slug: string; readonly category: Category }
 
 export function applyDiscoverFilters(topics: readonly TopicSummary[], filters: DiscoverFilters): TopicSummary[] {
   return search(topics, filters, indexFor);
-}
-
-const cardIndex = new WeakMap<DiscoveryCard, SearchIndex>();
-
-function indexCard(card: DiscoveryCard): SearchIndex {
-  const indexed = cardIndex.get(card);
-  if (indexed) return indexed;
-  const index = LOCALES.map((locale) => indexText(locale, [card.title[locale]], [CATEGORY_LABELS[locale][card.category], card.hook[locale]]));
-  cardIndex.set(card, index);
-  return index;
-}
-
-// Reading one card for the search is quick, but all 900 at once are not. This
-// readies the next few and says whether any are left.
-export function prepareCards(cards: readonly DiscoveryCard[], many = 25): boolean {
-  let left = many;
-  for (const card of cards) {
-    if (cardIndex.has(card)) continue;
-    if (left-- === 0) return true;
-    indexCard(card);
-  }
-  return false;
-}
-
-// The same search over what a Discovery's card says. Its text is on the server.
-export function filterDiscoveries<T extends DiscoveryCard>(cards: readonly T[], filters: Pick<DiscoverFilters, "query" | "category">): T[] {
-  return search(cards, filters, indexCard);
 }
 
 export type CategoryCounts = Readonly<Record<CategoryFilter, number>>;

@@ -1,0 +1,202 @@
+{
+  "slug": "what-is-friction",
+  "category": "science",
+  "color": "earth",
+  "icon": "🧤",
+  "title": {
+    "en": "Friction: The Force That Holds On",
+    "vi": "Ma sát: lực níu giữ mọi vật"
+  },
+  "hook": {
+    "en": "Two books can hold on to each other so tightly that a car can't part them!",
+    "vi": "Hai cuốn sách có thể bám nhau chặt đến mức ô tô cũng không tách nổi!"
+  },
+  "search": {
+    "en": [
+      "rubbing",
+      "sliding",
+      "slippery",
+      "ice",
+      "shoes",
+      "physics",
+      "grip"
+    ],
+    "vi": [
+      "cọ xát",
+      "trơn trượt",
+      "mặt băng",
+      "đôi giày",
+      "vật lý",
+      "bám chặt"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: two books with their pages slipped between each other. A magnified circle shows bumps that barely touch",
+      "vi": "Hình vẽ: hai cuốn sách có các trang xếp xen kẽ. Vòng tròn phóng to cho thấy những chỗ gồ ghề chỉ chạm nhau rất ít"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Two phone books have their pages shuffled together, one by one. Can you pull them apart by the spines?",
+      "vi": "Hai cuốn danh bạ dày được xếp xen kẽ từng trang. Nắm hai gáy sách mà kéo thì có tách ra được không?"
+    },
+    "choices": [
+      {
+        "en": "Yes, with just two fingers",
+        "vi": "Được, chỉ cần hai ngón tay"
+      },
+      {
+        "en": "No, not even a car can",
+        "vi": "Không, ô tô cũng chịu thua"
+      },
+      {
+        "en": "Yes, if two adults pull",
+        "vi": "Được, nếu có hai người lớn"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Each page grips only a little. But there are hundreds of them, and pulling squeezes them together even harder.",
+      "vi": "Mỗi trang chỉ bám một chút. Nhưng có hàng trăm trang, và càng kéo thì chúng càng bị ép chặt vào nhau."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Rub your hands together, fast. Do they feel warm? That is friction!\n\nFriction happens when two things rub or press on each other. It tries to stop them from sliding. Even smooth things have tiny bumps, and the bumps catch.\n\nFriction helps you all day. It keeps your shoes from slipping when you walk. It helps you hold a cup. On ice there is only a little friction, so your feet slide away. Whoops!",
+      "explorer": "Push a heavy box, and at first it does not move. Something is pushing back. That is friction, the force that resists when one surface slides, or tries to slide, over another.\n\nSeen up close, even a smooth table looks like a landscape of hills and valleys. When you put a book on it, only the highest hills touch. There the surfaces catch and stick. A heavier book presses more spots together, so there is more friction.\n\nWithout friction you could not walk, and nothing would stay in your hand. But friction also slows machines down, wears them out and makes them hot. That is why we put oil between moving parts.\n\nTry this: take two notebooks and lay their pages over each other, one by one, like shuffled cards. Now pull at the spines. They hold on amazingly well! With two thick phone books, even the weight of a car is not enough to part them.",
+      "adult": "Friction is the force that resists sliding between surfaces in contact. It has two faces. Static friction holds things in place, and it is usually the stronger one. Sliding friction acts once they move, and it turns motion into heat.\n\nA rolling tire is a nice example. The patch that touches the road is standing still for a moment, so static friction grips it. If the wheel locks and skids, the grip usually drops. Anti-lock brakes let the wheel turn again to win it back. The grooves in a tire push water aside, because a film of water can lift the rubber off the road.\n\nOne rule sounds wrong: for many dry solids, friction depends on how hard the surfaces are pressed together, but hardly on how large they look. The reason is that they really touch only at tiny high points. Press harder, and more of those points meet.\n\nInterleaved phone books show how far this can go. In 2016 physicists explained why they cannot be pulled apart. The pages run at a slight angle toward the spines, so pulling also squeezes the stack. The harder you pull, the tighter it grips.\n\nAll this has a price. A 2017 study estimated that about a fifth of the energy the world uses goes into overcoming friction. Better oils, coatings and bearings can save part of it. Yet nobody would want to lose friction completely. Every step, every knot and every brake depends on it.",
+      "deep_dive": "Leonardo da Vinci noted the basic rules in 1493 but never published them. Guillaume Amontons found them again in 1699, and Charles-Augustin de Coulomb refined them in 1785. Friction grows in step with the load, and it does not depend on the apparent area of contact. For sliding, speed matters little. These are good approximations rather than strict laws, and near the scale of atoms they can fail.\n\nWhy should area not matter? In 1950 Frank Philip Bowden and David Tabor gave an answer. Two solids touch only at the tips of microscopic bumps, called asperities, and this true contact area is a tiny fraction of what we see. Double the load, and the tips flatten until the true area roughly doubles. A brick lying flat has more tips in contact than one standing on end, but each is pressed less.\n\nWhat happens at those tips is more complicated: bumps deform, atoms attract each other, and particles break off. One model from 2001 compares sliding to moving a rug by pushing a wrinkle through it: small cracks travel along the boundary and heal behind themselves. Physicists still have no single theory that covers every case.\n\nThe phone books obey a neat formula. A French and Canadian team tested booklets of 24 to 200 sheets. Because the outer pages bend toward the spine, part of the pull becomes pressure on the pages below. The force rises almost exponentially with one quantity, which the team calls the Hercules number. Take out every other sheet so that the rest lie parallel, and the effect vanishes: the books slide apart easily. A rope wound around a post on a harbor quay also grips harder when it is pulled.\n\nThe science of friction, wear and lubrication has had its own name since 1966: tribology, from a Greek word for rubbing. One estimate puts friction and wear together at about 23% of the world's energy use."
+    },
+    "vi": {
+      "kids": "Bạn xoa hai bàn tay vào nhau thật nhanh xem. Có thấy ấm lên không? Đó là nhờ ma sát!\n\nMa sát xuất hiện khi hai vật cọ vào nhau hoặc ép vào nhau. Nó cố giữ không cho chúng trượt đi. Ngay cả những thứ nhẵn cũng có các chỗ gồ ghề bé xíu, và chúng mắc vào nhau.\n\nMa sát giúp bạn suốt cả ngày. Nhờ nó, giày của bạn không trượt khi bước đi. Nhờ nó, bạn cầm được cái cốc. Trên băng, ma sát chỉ còn rất ít nên chân cứ trượt đi. Ối!",
+      "explorer": "Đẩy một cái thùng nặng, lúc đầu nó không nhúc nhích. Có thứ gì đó đang chống lại bạn. Đó là lực ma sát, lực cản trở khi một bề mặt trượt hoặc sắp trượt trên một bề mặt khác.\n\nNhìn thật gần, ngay cả mặt bàn nhẵn cũng giống một vùng đất có đồi và thung lũng. Khi đặt cuốn sách lên bàn, chỉ những đỉnh đồi cao nhất chạm vào nhau. Ở đó, hai bề mặt mắc lại và dính vào nhau. Sách nặng hơn ép cho nhiều chỗ chạm nhau hơn, nên ma sát lớn hơn.\n\nKhông có ma sát, bạn không thể đi lại và chẳng cầm được vật gì. Nhưng ma sát cũng làm máy móc chạy chậm lại, mòn đi và nóng lên. Vì thế người ta tra dầu vào giữa các bộ phận chuyển động.\n\nHãy thử nhé: lấy hai cuốn vở, xếp các trang xen kẽ nhau, từng trang một. Rồi nắm hai gáy vở mà kéo. Chúng bám nhau chặt đến ngạc nhiên! Với hai cuốn danh bạ điện thoại dày, ngay cả sức nặng của một chiếc ô tô cũng không đủ để tách chúng ra.",
+      "adult": "Ma sát là lực cản trở sự trượt giữa những bề mặt tiếp xúc với nhau. Nó có hai bộ mặt. Ma sát nghỉ giữ cho vật đứng yên, và thường mạnh hơn. Ma sát trượt xuất hiện khi vật đã chuyển động, và nó biến chuyển động thành nhiệt.\n\nBánh xe đang lăn là một ví dụ hay. Phần lốp chạm mặt đường đứng yên trong khoảnh khắc đó, nên được ma sát nghỉ giữ lại. Nếu bánh bị khóa cứng và trượt đi, độ bám thường giảm xuống. Phanh chống bó cứng cho bánh quay trở lại để lấy lại độ bám. Các rãnh trên lốp gạt nước sang bên, vì một lớp nước mỏng có thể nâng cao su khỏi mặt đường.\n\nCó một quy tắc nghe như sai: với nhiều chất rắn khô, ma sát phụ thuộc vào lực ép hai bề mặt, nhưng hầu như không phụ thuộc vào việc chúng trông rộng bao nhiêu. Lý do là thật ra chúng chỉ chạm nhau ở những đỉnh nhô bé xíu. Ép mạnh hơn thì có thêm nhiều đỉnh gặp nhau.\n\nHai cuốn danh bạ xếp xen kẽ cho thấy điều này có thể đi xa đến đâu. Năm 2016, các nhà vật lý giải thích được vì sao không thể kéo chúng rời ra. Các trang giấy chạy hơi chéo về phía gáy sách, nên khi kéo, cả chồng giấy cũng bị ép lại. Càng kéo mạnh, chúng càng bám chặt.\n\nTất cả những điều này đều có giá. Một nghiên cứu năm 2017 ước tính khoảng một phần năm năng lượng thế giới sử dụng là để thắng ma sát. Dầu bôi trơn, lớp phủ và ổ trục tốt hơn có thể tiết kiệm được một phần. Nhưng chẳng ai muốn loại bỏ hoàn toàn ma sát. Mỗi bước chân, mỗi nút thắt và mỗi chiếc phanh đều nhờ đến nó.",
+      "deep_dive": "Leonardo da Vinci ghi lại những quy tắc cơ bản từ năm 1493 nhưng không bao giờ công bố. Guillaume Amontons tìm lại chúng năm 1699, và Charles-Augustin de Coulomb hoàn thiện thêm năm 1785. Lực ma sát tăng tỉ lệ với lực ép, và không phụ thuộc vào diện tích tiếp xúc nhìn thấy được. Khi trượt, tốc độ ít có ảnh hưởng. Đây là những phép gần đúng tốt chứ không phải định luật tuyệt đối, và ở gần kích thước nguyên tử chúng có thể không còn đúng.\n\nVì sao diện tích lại không quan trọng? Năm 1950, Frank Philip Bowden và David Tabor đưa ra lời giải đáp. Hai vật rắn chỉ chạm nhau ở đầu những chỗ nhô cực nhỏ, và diện tích tiếp xúc thật này chỉ là một phần rất nhỏ so với những gì ta thấy. Tăng lực ép gấp đôi, các đầu nhô bẹp xuống cho đến khi diện tích thật cũng tăng khoảng gấp đôi. Viên gạch đặt nằm có nhiều điểm chạm hơn viên gạch dựng đứng, nhưng mỗi điểm lại bị ép nhẹ hơn.\n\nĐiều xảy ra ở các điểm ấy thì phức tạp hơn: chỗ nhô bị biến dạng, các nguyên tử hút nhau, và những mảnh vụn bong ra. Một mô hình năm 2001 so sánh sự trượt với việc dịch tấm thảm bằng cách đẩy một nếp nhăn chạy qua nó: những vết nứt nhỏ chạy dọc ranh giới rồi tự liền lại phía sau. Đến nay, các nhà vật lý vẫn chưa có một lý thuyết duy nhất cho mọi trường hợp.\n\nHai cuốn danh bạ thì tuân theo một công thức gọn gàng. Một nhóm nghiên cứu Pháp và Canada đã thử những tập giấy từ 24 đến 200 tờ. Vì các trang ngoài uốn về phía gáy, một phần lực kéo biến thành lực ép lên những trang bên dưới. Lực cần thiết tăng gần như theo hàm mũ của một đại lượng mà nhóm gọi là số Hercules. Nếu rút bớt, cứ hai tờ bỏ một để các tờ còn lại nằm song song, hiệu ứng biến mất: hai tập giấy rời nhau dễ dàng. Sợi dây quấn quanh cọc ở bến cảng cũng siết chặt hơn khi bị kéo.\n\nNgành khoa học về ma sát, mài mòn và bôi trơn có tên riêng từ năm 1966: tribology, lấy từ một từ Hy Lạp có nghĩa là cọ xát. Theo một ước tính, ma sát và mài mòn cộng lại chiếm khoảng 23% năng lượng mà thế giới sử dụng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Even a table that feels smooth has bumps too small to see. When you put a book on it, the two really touch only at tiny high points!",
+    "vi": "Mặt bàn sờ thấy nhẵn vẫn có những chỗ gồ ghề nhỏ đến mức mắt không thấy. Đặt cuốn sách lên, hai bên thật ra chỉ chạm nhau ở những đỉnh nhô bé xíu!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "friction",
+        "vi": "ma sát"
+      },
+      "meaning": {
+        "en": "The force that slows or stops things that rub together.",
+        "vi": "Lực làm chậm hoặc giữ lại những vật cọ vào nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "surface",
+        "vi": "bề mặt"
+      },
+      "meaning": {
+        "en": "The outside of something, the part you can touch.",
+        "vi": "Phần ngoài cùng của một vật, chỗ ta chạm vào được."
+      }
+    },
+    {
+      "term": {
+        "en": "spine",
+        "vi": "gáy sách"
+      },
+      "meaning": {
+        "en": "The back edge of a book, where the pages are joined.",
+        "vi": "Cạnh sau của cuốn sách, nơi các trang gắn lại với nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do your feet slide on ice?",
+        "vi": "Vì sao chân bạn trượt đi trên băng?"
+      },
+      "choices": [
+        {
+          "en": "Ice pushes your feet up",
+          "vi": "Băng đẩy chân bạn lên cao"
+        },
+        {
+          "en": "Your shoes get too heavy",
+          "vi": "Giày của bạn nặng quá"
+        },
+        {
+          "en": "There is little friction",
+          "vi": "Vì ma sát rất ít"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Your shoes need friction to grip the ground. On ice there is not much of it.",
+        "vi": "Giày cần có ma sát mới bám được mặt đất. Trên băng, ma sát chỉ còn rất ít."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to your hands when you rub them together fast?",
+        "vi": "Khi bạn xoa hai tay vào nhau thật nhanh thì sao?"
+      },
+      "choices": [
+        {
+          "en": "They turn blue",
+          "vi": "Tay đổi thành màu xanh"
+        },
+        {
+          "en": "They get warm",
+          "vi": "Tay ấm lên"
+        },
+        {
+          "en": "They stick for a day",
+          "vi": "Tay dính nhau cả ngày"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Friction turns movement into heat. That is why rubbing warms cold hands.",
+        "vi": "Ma sát biến chuyển động thành nhiệt. Vì thế xoa tay làm tay lạnh ấm lên."
+      }
+    }
+  ],
+  "related": [
+    "how-magnets-lift-trains",
+    "how-geckos-climb-walls",
+    "how-electric-motors-turn"
+  ],
+  "sources": [
+    {
+      "title": "Physics Today: Why can't you separate interleaved books?",
+      "url": "https://physicstoday.aip.org/quick-study/why-cant-you-separate-interleaved-books"
+    },
+    {
+      "title": "Scientific American: Phone book friction",
+      "url": "https://www.scientificamerican.com/article/phone-book-friction/"
+    },
+    {
+      "title": "CNRS on ScienceDaily: Interleaved phone books",
+      "url": "https://sciencedaily.com/releases/2016/01/160108084429.htm"
+    },
+    {
+      "title": "Physics World: Friction riddle is cracked",
+      "url": "https://physicsworld.com/a/friction-riddle-is-cracked/"
+    },
+    {
+      "title": "Holmberg and Erdemir 2017: Friction, wear and world energy use",
+      "url": "https://sciopen.com/article/10.1007/s40544-017-0183-5"
+    },
+    {
+      "title": "Wikipedia: Friction",
+      "url": "https://en.wikipedia.org/wiki/Friction"
+    },
+    {
+      "title": "Wikipedia: Tribology",
+      "url": "https://en.wikipedia.org/wiki/Tribology"
+    }
+  ]
+}

@@ -111,8 +111,10 @@ const ROW_SCALE = 1.5;
 
 // A picture with a name, and the whole of it opens something. With a `width` it
 // is a tile in a grid, without one a row with its picture beside the words.
-export function PictureCard({ testID, art, title, note, mark, locked = false, width, accessibilityLabel, onPress, action, children }: {
+export function PictureCard({ testID, face, art, title, note, mark, locked = false, width, accessibilityLabel, onPress, action, children }: {
   testID: string;
+  // The part that opens the card, for moving a screen reader to it.
+  face?: Ref<ComponentRef<typeof View>> | undefined;
   art: ReactNode;
   title: string;
   note?: string | undefined;
@@ -135,6 +137,7 @@ export function PictureCard({ testID, art, title, note, mark, locked = false, wi
   return (
     <Animated.View style={[theme.surface, styles.card, width === undefined ? null : { width }, give.style]}>
       <Pressable
+        ref={face}
         testID={testID}
         accessibilityRole="link"
         accessibilityLabel={accessibilityLabel}

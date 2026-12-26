@@ -1,0 +1,202 @@
+{
+  "slug": "how-cameras-catch-light",
+  "category": "science",
+  "color": "berry",
+  "icon": "📷",
+  "title": {
+    "en": "How Do Cameras Catch Light?",
+    "vi": "Máy ảnh bắt ánh sáng thế nào?"
+  },
+  "hook": {
+    "en": "Two thirds of the color in your photo is worked out by the camera!",
+    "vi": "Hai phần ba màu sắc trong ảnh của bạn là do máy ảnh tự tính ra!"
+  },
+  "search": {
+    "en": [
+      "photo",
+      "picture",
+      "phone",
+      "lens",
+      "pixel",
+      "sensor"
+    ],
+    "vi": [
+      "chụp ảnh",
+      "bức hình",
+      "điện thoại",
+      "ống kính",
+      "điểm ảnh",
+      "cảm biến"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a flower photo. A big circle shows a part of it close up: a pattern of red, green and blue squares",
+      "vi": "Hình vẽ một bức ảnh bông hoa. Vòng tròn lớn phóng to một phần: các ô vuông đỏ, lục và lam xếp xen kẽ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A camera has millions of tiny light catchers. How many colors does each one measure?",
+      "vi": "Máy ảnh có hàng triệu ô bắt sáng tí hon. Mỗi ô đo được mấy màu?"
+    },
+    "choices": [
+      {
+        "en": "All the colors of the rainbow",
+        "vi": "Tất cả các màu cầu vồng"
+      },
+      {
+        "en": "Just one color",
+        "vi": "Chỉ một màu"
+      },
+      {
+        "en": "Black and white",
+        "vi": "Đen và trắng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Each one sits behind a red, a green or a blue filter. The camera asks the neighbors for the other colors.",
+      "vi": "Mỗi ô nằm sau một tấm lọc đỏ, lục hoặc lam. Máy ảnh hỏi các ô bên cạnh để biết những màu còn lại."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Behind the glass of a camera sits a small chip. It is covered with millions of tiny squares. Each square catches light and turns it into a bit of electricity. Lots of light gives a lot of electricity.\n\nBut each square sees just one color: red, green or blue! How does the camera find the other colors? It looks at the squares next door and works them out.\n\nThen millions of little squares together make one picture. That is your photo!",
+      "explorer": "A camera needs three things: a dark box, a lens and something that notices light. The lens gathers the light and makes a small picture at the back of the box. That picture is upside down!\n\nIn a phone, the back of the box is a chip called a sensor. Its surface is a grid of millions of light catchers, called pixels. Light knocks tiny electric charges loose in each one. The brighter the light, the bigger the charge.\n\nA pixel cannot tell colors apart. So each one gets a tiny colored window: red, green or blue. Behind a red window, only red light is counted.\n\nNow every pixel knows one color and lacks two. The camera's computer fills the gaps by looking at the pixels around it. It is a bit like a puzzle in which two thirds of the pieces are missing!",
+      "adult": "The dark box is far older than the photo. A Chinese text from the 4th century BC, the Mozi, already describes how light falls through a small hole and forms an upside-down picture. What was missing was a way to keep it. In 1826 or 1827 the Frenchman Nicéphore Niépce pointed such a box out of his window. The result is the oldest camera photograph that still exists. It needed at least eight hours of light, and perhaps several days.\n\nToday, light falls on a chip. In 1969 Willard Boyle and George Smith at Bell Laboratories found a way to collect charges in many small cells and read them out one after another. For this they received half of the Nobel Prize in Physics in 2009. The sensors in phones work differently: each pixel has an amplifier of its own. Several teams had tried this since the 1960s. In the 1990s Eric Fossum and his colleagues at NASA made it good enough for real cameras. They wanted small, light ones for spacecraft.\n\nThe colors come from a trick that Bryce Bayer of Kodak patented in 1976. Half of the pixels get a green filter, a quarter a red one and a quarter a blue one. Why so much green? Because our eyes are most sensitive to it. The rest is arithmetic: for every pixel, the camera estimates two of the three color values from its neighbors.",
+      "deep_dive": "A pixel is a small patch of silicon. When light strikes it, it can set an electron free. This is the photoelectric effect, which Albert Einstein explained and for which he received his Nobel Prize. While the picture is being taken, the electrons gather in the pixel like raindrops in a bucket. Then the camera measures how full each bucket is and turns the result into a number.\n\nFor a long time there were two rival ways to read the buckets. In the older one, called CCD, the charges are passed from pixel to pixel to the edge of the chip and measured there. That gives fine pictures but uses a lot of power. In the other, called CMOS, each pixel has its own amplifier and can be read directly. At first these sensors were noisy, because each amplifier added small errors. The remedy sounds simple: measure each pixel before the exposure and after it, and subtract. Fossum compared this to a shop that weighs the empty container first and then the full one. CMOS sensors can also be made like ordinary computer chips, with the rest of the electronics on the same piece of silicon. Most cameras in small devices now use them.\n\nColors are the weak spot. If the neighbors really have a similar color, the estimate is good. At a sharp edge, say a black branch against a bright sky, it can go wrong, and thin colored seams appear that were never there. So the software first looks for edges and avoids mixing colors across them.\n\nThere are other ways. Some cameras split the light and send it to three separate sensors. In others, three layers lie on top of each other, because blue, green and red light sink into silicon to different depths. Yet the simple mosaic of red, green and blue is still used in almost all everyday cameras."
+    },
+    "vi": {
+      "kids": "Sau lớp kính của máy ảnh có một con chip nhỏ. Trên chip là hàng triệu ô vuông tí hon. Mỗi ô bắt lấy ánh sáng rồi biến nó thành một chút điện. Ánh sáng càng nhiều thì điện càng nhiều.\n\nNhưng mỗi ô chỉ thấy đúng một màu: đỏ, lục hoặc lam! Vậy máy ảnh tìm những màu khác ở đâu? Nó nhìn sang các ô bên cạnh rồi tự tính ra.\n\nRồi hàng triệu ô vuông nhỏ ghép lại thành một bức hình. Đó chính là tấm ảnh của bạn!",
+      "explorer": "Máy ảnh cần ba thứ: một hộp tối, một thấu kính và một vật cảm nhận được ánh sáng. Thấu kính gom ánh sáng, tạo một hình nhỏ ở mặt sau của hộp. Hình ấy lộn ngược đấy!\n\nTrong điện thoại, mặt sau của hộp là một con chip gọi là cảm biến. Bề mặt của nó là một lưới gồm hàng triệu ô bắt sáng, gọi là điểm ảnh. Ánh sáng làm bật ra những điện tích tí hon trong từng ô. Ánh sáng càng mạnh thì điện tích càng lớn.\n\nĐiểm ảnh không phân biệt được màu. Vì thế mỗi ô được gắn một \"cửa sổ\" màu bé xíu: đỏ, lục hoặc lam. Sau cửa sổ đỏ, chỉ ánh sáng đỏ được đếm.\n\nGiờ thì mỗi điểm ảnh biết một màu và thiếu hai màu. Máy tính trong máy ảnh lấp chỗ trống bằng cách nhìn các điểm ảnh xung quanh. Cũng giống như chơi xếp hình mà thiếu mất hai phần ba số mảnh!",
+      "adult": "Chiếc hộp tối có từ lâu trước khi có ảnh chụp. Sách Mặc Tử của Trung Quốc, từ thế kỉ 4 trước Công nguyên, đã mô tả việc ánh sáng lọt qua một lỗ nhỏ và tạo thành hình lộn ngược. Điều còn thiếu là cách giữ hình ấy lại. Năm 1826 hoặc 1827, Nicéphore Niépce, người Pháp, hướng một chiếc hộp như thế ra ngoài cửa sổ nhà mình. Kết quả là bức ảnh chụp bằng máy cổ nhất còn giữ được đến nay. Nó cần ít nhất tám giờ phơi sáng, có khi đến vài ngày.\n\nNgày nay, ánh sáng rơi lên một con chip. Năm 1969, Willard Boyle và George Smith ở Phòng thí nghiệm Bell tìm ra cách gom điện tích trong nhiều ô nhỏ rồi đọc lần lượt từng ô. Nhờ đó họ nhận một nửa giải Nobel Vật lí năm 2009. Cảm biến trong điện thoại thì hoạt động khác: mỗi điểm ảnh có bộ khuếch đại riêng. Nhiều nhóm đã thử cách này từ những năm 1960. Đến những năm 1990, Eric Fossum và các đồng nghiệp ở NASA làm cho nó đủ tốt để dùng trong máy ảnh thật. Họ cần những máy ảnh nhỏ, nhẹ cho tàu vũ trụ.\n\nMàu sắc đến từ một mẹo mà Bryce Bayer của hãng Kodak được cấp bằng sáng chế năm 1976. Một nửa số điểm ảnh có tấm lọc màu lục, một phần tư màu đỏ, một phần tư màu lam. Sao lại nhiều màu lục thế? Vì mắt người nhạy nhất với màu này. Phần còn lại là tính toán: ở mỗi điểm ảnh, máy ước lượng hai trong ba giá trị màu dựa vào các ô lân cận.",
+      "deep_dive": "Điểm ảnh là một mảnh silic nhỏ. Khi ánh sáng chiếu vào, nó có thể giải phóng một electron. Đó là hiệu ứng quang điện, hiện tượng mà Albert Einstein đã giải thích và nhờ đó nhận giải Nobel. Trong lúc chụp, các electron tích lại trong điểm ảnh như những giọt mưa trong xô. Sau đó máy đo xem mỗi xô đầy đến đâu và đổi kết quả thành một con số.\n\nSuốt một thời gian dài, có hai cách đọc các xô ấy cạnh tranh với nhau. Ở cách cũ hơn, gọi là CCD, điện tích được chuyền từ điểm ảnh này sang điểm ảnh khác ra đến mép chip rồi mới đo. Cách này cho hình đẹp nhưng tốn nhiều điện. Ở cách kia, gọi là CMOS, mỗi điểm ảnh có bộ khuếch đại riêng và được đọc trực tiếp. Ban đầu các cảm biến này bị nhiễu, vì mỗi bộ khuếch đại lại thêm vào những sai số nhỏ. Cách khắc phục nghe thật đơn giản: đo từng điểm ảnh trước và sau khi phơi sáng, rồi lấy hai số trừ nhau. Fossum ví nó với cửa hàng cân hộp rỗng trước, sau đó mới cân hộp đầy. Cảm biến CMOS còn có thể sản xuất như chip máy tính thông thường, với các mạch điện tử khác nằm trên cùng một miếng silic. Hiện nay, phần lớn máy ảnh trong các thiết bị nhỏ dùng loại này.\n\nMàu sắc là điểm yếu. Nếu các ô lân cận thật sự có màu gần giống nhau thì ước lượng khá đúng. Ở đường biên sắc nét, chẳng hạn cành cây đen trên nền trời sáng, máy có thể tính sai, và những viền màu mảnh vốn không hề có lại xuất hiện. Vì vậy phần mềm tìm các đường biên trước, rồi tránh trộn màu từ bên này sang bên kia.\n\nCũng có những cách khác. Một số máy ảnh tách ánh sáng ra và đưa đến ba cảm biến riêng. Ở một số máy khác, ba lớp nằm chồng lên nhau, vì ánh sáng lam, lục và đỏ đi vào silic sâu nông khác nhau. Dù vậy, tấm khảm đơn giản gồm ba màu đỏ, lục, lam vẫn được dùng trong hầu hết máy ảnh thường ngày."
+    }
+  },
+  "didYouKnow": {
+    "en": "The oldest camera photo that still exists needed at least eight hours of light!",
+    "vi": "Bức ảnh chụp bằng máy cổ nhất còn lại đến nay cần ít nhất tám giờ phơi sáng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "chip",
+        "vi": "con chip"
+      },
+      "meaning": {
+        "en": "A small, flat piece with many tiny electric parts.",
+        "vi": "Một miếng nhỏ, dẹt, chứa rất nhiều bộ phận điện tí hon."
+      }
+    },
+    {
+      "term": {
+        "en": "electricity",
+        "vi": "điện"
+      },
+      "meaning": {
+        "en": "The power that makes lamps and phones work.",
+        "vi": "Năng lượng làm cho đèn sáng và điện thoại hoạt động."
+      }
+    },
+    {
+      "term": {
+        "en": "neighbor",
+        "vi": "láng giềng"
+      },
+      "meaning": {
+        "en": "Someone or something right next to you.",
+        "vi": "Người hoặc vật ở ngay bên cạnh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does each tiny square turn light into?",
+        "vi": "Mỗi ô vuông tí hon biến ánh sáng thành gì?"
+      },
+      "choices": [
+        {
+          "en": "A bit of electricity",
+          "vi": "Một chút điện"
+        },
+        {
+          "en": "A drop of paint",
+          "vi": "Một giọt sơn"
+        },
+        {
+          "en": "A very soft and quiet sound",
+          "vi": "Một âm thanh rất khẽ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "More light gives more electricity, and the camera can measure that.",
+        "vi": "Càng nhiều ánh sáng thì càng nhiều điện, và máy ảnh đo được điều đó."
+      }
+    },
+    {
+      "question": {
+        "en": "How does the camera find the missing colors?",
+        "vi": "Máy ảnh tìm những màu còn thiếu bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It asks you to pick them",
+          "vi": "Nhờ bạn chọn giúp"
+        },
+        {
+          "en": "It mixes real paint",
+          "vi": "Trộn sơn thật"
+        },
+        {
+          "en": "It looks at the squares nearby",
+          "vi": "Nhìn các ô bên cạnh"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The squares next door see other colors, so the camera can work out the rest.",
+        "vi": "Các ô bên cạnh thấy màu khác, nhờ vậy máy ảnh tính ra phần còn lại."
+      }
+    }
+  ],
+  "related": [
+    "how-your-eyes-see",
+    "how-color-screens-mix-color",
+    "how-computer-chips-are-made",
+    "how-telescopes-see-the-past"
+  ],
+  "sources": [
+    {
+      "title": "Nobel Prize: Physics 2009",
+      "url": "https://www.nobelprize.org/prizes/physics/2009/press-release/"
+    },
+    {
+      "title": "NASA Spinoff: CMOS sensors",
+      "url": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html"
+    },
+    {
+      "title": "Harry Ransom Center: The Niépce heliograph",
+      "url": "https://www.hrc.utexas.edu/niepce-heliograph/"
+    },
+    {
+      "title": "Wikipedia: Bayer filter",
+      "url": "https://en.wikipedia.org/wiki/Bayer_filter"
+    },
+    {
+      "title": "Wikipedia: Image sensor",
+      "url": "https://en.wikipedia.org/wiki/Image_sensor"
+    },
+    {
+      "title": "Wikipedia: Camera obscura",
+      "url": "https://en.wikipedia.org/wiki/Camera_obscura"
+    },
+    {
+      "title": "Wikipedia: View from the Window at Le Gras",
+      "url": "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras"
+    }
+  ]
+}

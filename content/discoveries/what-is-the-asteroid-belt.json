@@ -11,6 +11,24 @@
     "en": "Millions of space rocks circle there, so why is it so easy to fly through?",
     "vi": "Hàng triệu tảng đá bay ở đó, vậy sao tàu vũ trụ đi qua lại dễ dàng thế?"
   },
+  "search": {
+    "en": [
+      "space rock",
+      "Mars",
+      "Jupiter",
+      "Ceres",
+      "solar system",
+      "spaceship"
+    ],
+    "vi": [
+      "thiên thạch",
+      "đá vũ trụ",
+      "Sao Hỏa",
+      "Sao Mộc",
+      "Ceres",
+      "hệ Mặt Trời"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -24,7 +42,7 @@
   "guess": {
     "question": {
       "en": "You ride a spaceship through the asteroid belt. What do you see most of the time?",
-      "vi": "Em ngồi tàu vũ trụ bay qua vành đai tiểu hành tinh. Phần lớn thời gian em thấy gì?"
+      "vi": "Bạn ngồi tàu vũ trụ bay qua vành đai tiểu hành tinh. Phần lớn thời gian bạn thấy gì?"
     },
     "choices": [
       {
