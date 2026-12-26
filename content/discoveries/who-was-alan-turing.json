@@ -1,0 +1,179 @@
+{
+  "slug": "who-was-alan-turing",
+  "category": "history",
+  "color": "night",
+  "icon": "🔐",
+  "title": {
+    "en": "Who was Alan Turing?",
+    "vi": "Alan Turing là ai?"
+  },
+  "hook": {
+    "en": "He helped to read secret messages in the war, and once played chess as if he were a computer.",
+    "vi": "Ông góp phần đọc được những bức điện mật thời chiến, và có lần chơi cờ như thể mình là máy tính."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Black and white photo of a machine as big as a wardrobe with many rows of round drums",
+      "vi": "Ảnh đen trắng chụp cỗ máy to như tủ quần áo, có nhiều hàng trống quay hình tròn"
+    },
+    "credit": "Unknown photographer, 1945",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wartime_picture_of_a_Bletchley_Park_Bombe.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Turing wrote a chess program, but the computers of his time were too weak for it. What did he do?",
+      "vi": "Turing viết một chương trình chơi cờ, nhưng máy tính thời ấy quá yếu. Ông làm gì?"
+    },
+    "choices": [
+      {
+        "en": "He taught a dog the rules of chess",
+        "vi": "Ông dạy chó luật chơi cờ"
+      },
+      {
+        "en": "He played the computer himself",
+        "vi": "Ông tự đóng vai máy tính"
+      },
+      {
+        "en": "He threw the program away",
+        "vi": "Ông vứt chương trình đi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "He followed his own instructions on paper, step by step. Each move took about half an hour!",
+      "vi": "Ông làm theo từng bước mình đã viết ra giấy. Mỗi nước cờ mất chừng nửa tiếng!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Alan Turing loved numbers and puzzles. In a big war, the enemy sent secret messages. Nobody was supposed to be able to read them.\n\nTuring helped to build a machine as big as a wardrobe. It helped to solve the puzzle. Many people worked on it together, and they saved many lives.\n\nTuring also thought about computers before there were any. He even wrote a program for playing chess. No computer could run it yet, so he did all the steps himself, on paper!",
+      "explorer": "In the Second World War the German army wrote its messages with a machine called Enigma. It mixed up the letters in a new way every day.\n\nPolish mathematicians were the first to crack it. In 1939 they shared their secrets with Britain. Alan Turing took the idea further and designed a machine, the Bombe, that ruled out wrong settings very quickly. His colleague Gordon Welchman improved it, and thousands of people helped to run the work.\n\nTuring was a bit unusual. He wore a gas mask on his bicycle because of his hay fever, and he chained his mug to a radiator so that no one could take it.\n\nAfter the war he worked on the first computers. He asked a question that we still ask today: can a machine think?",
+      "adult": "In 1952 two men sat over a chessboard in Manchester. One of them, Alan Turing, was not allowed to think for himself. He was working through pages of rules that he had written for a computer. Each move took half an hour, and in the end his program lost.\n\nHe was used to being ahead of the machines. In 1936, at 24, he had described on paper a simple machine that could carry out any calculation if it got the right instructions. That is the basic idea of the computer.\n\nIn the war he helped to break the German Enigma code, building on the work of Polish mathematicians. Hardly anyone knew about it, because it stayed secret until long after his death.\n\nHis country treated him badly. Turing loved men, and in Britain that was a crime at the time. In 1952 he was convicted and forced to take medicine that changed his body. He died two years later, only 41 years old. The British government apologized in 2009. Since 2021 his picture has been on the 50-pound note.",
+      "deep_dive": "Did Turing win the war single-handed? No, and he would hardly have claimed it. From 1932 Marian Rejewski and his Polish colleagues read Enigma messages for years, and they passed on their knowledge just before the war. Turing's step was to search with a \"crib\", a piece of text that was likely to appear in the message. The Bombe tested settings and threw out all those that led to a contradiction. One weakness of Enigma helped: it never turned a letter into itself.\n\nGordon Welchman's improvement made the machine much faster, and Harold Keen's engineers built it. One historian estimated that reading such messages shortened the war in Europe by two years or more. Nobody can prove a number like that.\n\nTuring's deepest work is from 1936. He asked what can be calculated at all, and showed that some questions can never be answered by any machine, however fast. The American Alonzo Church reached a similar result at almost the same time.\n\nIn 1950 he turned to thinking machines. Instead of arguing about what thinking is, he suggested a game: a person exchanges written messages with a human and a machine and tries to tell which is which. Later he studied how patterns such as a leopard's spots can form from simple chemical rules.\n\nIn 1954 he was found dead at home, poisoned by cyanide. The official finding was that he took his own life. His mother believed in an accident, and some researchers think that is possible. A half-eaten apple lay beside the bed. It is often said to have been poisoned, but nobody ever tested it.\n\nHe received a royal pardon in 2013. A law of 2017 then cleared thousands of other men who had been punished for the same reason."
+    },
+    "vi": {
+      "kids": "Alan Turing mê những con số và câu đố. Trong một cuộc chiến tranh lớn, quân địch gửi cho nhau những bức điện mật. Không ai khác được phép đọc hiểu chúng.\n\nTuring góp phần làm ra một cỗ máy to như tủ quần áo. Nó giúp giải câu đố ấy. Rất nhiều người cùng làm việc, và họ đã cứu được nhiều mạng người.\n\nTuring còn nghĩ về máy tính từ khi chưa có chiếc nào. Ông viết cả một chương trình chơi cờ. Chưa máy nào chạy nổi nó, nên ông tự làm từng bước trên giấy!",
+      "explorer": "Trong Thế chiến thứ hai, quân đội Đức viết điện bằng một cỗ máy tên là Enigma. Mỗi ngày nó lại xáo trộn chữ cái theo một cách mới.\n\nCác nhà toán học Ba Lan là những người đầu tiên giải được nó. Năm 1939, họ chia sẻ bí quyết với nước Anh. Alan Turing phát triển thêm ý tưởng ấy và thiết kế cỗ máy Bombe, loại bỏ rất nhanh những cách cài đặt sai. Đồng nghiệp Gordon Welchman cải tiến nó, và hàng nghìn người cùng góp sức.\n\nTuring hơi khác người. Ông đeo mặt nạ phòng độc khi đạp xe vì bị dị ứng phấn hoa, và xích chiếc cốc của mình vào lò sưởi để khỏi ai lấy mất.\n\nSau chiến tranh, ông làm việc với những chiếc máy tính đầu tiên. Ông đặt ra câu hỏi mà đến nay ta vẫn hỏi: máy có biết suy nghĩ không?",
+      "adult": "Năm 1952, hai người đàn ông ngồi trước bàn cờ ở Manchester. Một trong hai người, Alan Turing, không được tự mình suy nghĩ. Ông lần theo những trang quy tắc đã viết cho máy tính. Mỗi nước đi mất nửa tiếng, và cuối cùng chương trình của ông thua.\n\nÔng vốn quen đi trước máy móc. Năm 1936, khi 24 tuổi, ông đã mô tả trên giấy một cỗ máy đơn giản có thể thực hiện mọi phép tính, miễn là nhận được chỉ dẫn đúng. Đó chính là ý tưởng cơ bản của máy tính.\n\nTrong chiến tranh, ông góp phần giải mã Enigma của Đức, dựa trên công trình của các nhà toán học Ba Lan. Hầu như không ai biết chuyện đó, vì nó được giữ kín đến rất lâu sau khi ông mất.\n\nĐất nước đã đối xử tệ với ông. Turing yêu đàn ông, mà thời ấy ở Anh đó là một tội. Năm 1952, ông bị kết án và bị ép dùng một loại thuốc làm thay đổi cơ thể. Hai năm sau ông qua đời, khi mới 41 tuổi. Năm 2009, chính phủ Anh xin lỗi. Từ năm 2021, chân dung ông được in trên tờ 50 bảng.",
+      "deep_dive": "Có phải một mình Turing đã thắng cuộc chiến? Không, và chắc ông cũng chẳng nhận như thế. Từ năm 1932, Marian Rejewski và các đồng nghiệp Ba Lan đã đọc được điện Enigma suốt nhiều năm, rồi trao lại hiểu biết của mình ngay trước chiến tranh. Bước tiến của Turing là tìm kiếm nhờ một đoạn văn bản có nhiều khả năng xuất hiện trong bức điện. Cỗ máy Bombe thử các cách cài đặt và loại hết những cách dẫn đến mâu thuẫn. Một điểm yếu của Enigma đã giúp họ: nó không bao giờ biến một chữ cái thành chính chữ cái đó.\n\nCải tiến của Gordon Welchman khiến cỗ máy nhanh hơn nhiều, còn nhóm kỹ sư của Harold Keen là người chế tạo. Một nhà sử học ước tính rằng nhờ đọc được những bức điện ấy, chiến tranh ở châu Âu ngắn đi từ hai năm trở lên. Không ai chứng minh được một con số như vậy.\n\nCông trình sâu sắc nhất của Turing ra đời năm 1936. Ông hỏi rốt cuộc những gì có thể tính được, và chứng minh rằng có những câu hỏi không máy nào trả lời nổi, dù nhanh đến đâu. Nhà toán học Mỹ Alonzo Church đi đến kết quả tương tự gần như cùng lúc.\n\nNăm 1950, ông chuyển sang chuyện máy biết suy nghĩ. Thay vì tranh cãi xem suy nghĩ là gì, ông đề nghị một trò chơi: một người trao đổi tin nhắn viết với một con người và một cỗ máy, rồi thử đoán bên nào là bên nào. Về sau ông nghiên cứu cách những hoa văn như đốm trên da báo có thể hình thành từ các quy tắc hóa học đơn giản.\n\nNăm 1954, người ta thấy ông đã mất tại nhà vì ngộ độc xyanua. Kết luận chính thức là ông tự kết liễu đời mình. Mẹ ông tin rằng đó là tai nạn, và một số nhà nghiên cứu cho rằng điều ấy có thể xảy ra. Cạnh giường có quả táo ăn dở. Người ta hay nói quả táo bị tẩm độc, nhưng chưa ai từng xét nghiệm nó.\n\nNăm 2013, ông được hoàng gia ân xá. Rồi một đạo luật năm 2017 xóa tội cho hàng nghìn người đàn ông khác từng bị trừng phạt vì cùng lý do."
+    }
+  },
+  "didYouKnow": {
+    "en": "Turing got a runny nose from pollen. So he rode his bicycle with a gas mask on!",
+    "vi": "Turing hay bị sổ mũi vì phấn hoa. Thế là ông đeo mặt nạ phòng độc đi xe đạp!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "code",
+        "vi": "mật mã"
+      },
+      "meaning": {
+        "en": "A way of writing that hides the meaning from others.",
+        "vi": "Cách viết giấu ý nghĩa, không cho người khác hiểu."
+      }
+    },
+    {
+      "term": {
+        "en": "computer",
+        "vi": "máy tính"
+      },
+      "meaning": {
+        "en": "A machine that follows instructions and works with data.",
+        "vi": "Cỗ máy làm theo chỉ dẫn và xử lý dữ liệu."
+      }
+    },
+    {
+      "term": {
+        "en": "pardon",
+        "vi": "ân xá"
+      },
+      "meaning": {
+        "en": "An official decision to cancel a punishment.",
+        "vi": "Quyết định chính thức xóa bỏ một hình phạt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How big was the machine that helped to read the secret messages?",
+        "vi": "Cỗ máy giúp đọc điện mật to chừng nào?"
+      },
+      "choices": [
+        {
+          "en": "Like a wardrobe",
+          "vi": "Như tủ quần áo"
+        },
+        {
+          "en": "Like a matchbox",
+          "vi": "Như bao diêm"
+        },
+        {
+          "en": "Like a football field",
+          "vi": "Như sân bóng đá"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It was taller than a grown-up and weighed about a ton.",
+        "vi": "Nó cao hơn người lớn và nặng khoảng một tấn."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Turing wear on his bicycle against pollen?",
+        "vi": "Turing đeo gì khi đạp xe để tránh phấn hoa?"
+      },
+      "choices": [
+        {
+          "en": "A woolly hat",
+          "vi": "Chiếc mũ len dày"
+        },
+        {
+          "en": "Swimming goggles",
+          "vi": "Cặp kính bơi"
+        },
+        {
+          "en": "A gas mask",
+          "vi": "Mặt nạ phòng độc"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It kept the pollen out of his nose.",
+        "vi": "Nó ngăn phấn hoa bay vào mũi ông."
+      }
+    }
+  ],
+  "related": [
+    "how-the-first-computers-worked",
+    "who-was-ada-lovelace",
+    "how-computers-learn",
+    "how-computers-count-in-two"
+  ],
+  "sources": [
+    {
+      "title": "Stanford Encyclopedia of Philosophy: Alan Turing",
+      "url": "https://plato.stanford.edu/entries/turing/"
+    },
+    {
+      "title": "Bank of England: The new 50-pound note",
+      "url": "https://www.bankofengland.co.uk/news/2021/march/the-new-50-note-unveiled"
+    },
+    {
+      "title": "University of St Andrews: Alan Turing",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/"
+    },
+    {
+      "title": "Wikipedia: Alan Turing",
+      "url": "https://en.wikipedia.org/wiki/Alan_Turing"
+    },
+    {
+      "title": "Wikipedia: Bombe",
+      "url": "https://en.wikipedia.org/wiki/Bombe"
+    }
+  ]
+}
