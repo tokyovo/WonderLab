@@ -63,9 +63,9 @@
   },
   "body": {
     "en": {
-      "kids": "In your body there is a tiny building plan. It is written in your genes.\n\nHalf of your plan comes from one person and half from another. They are the two people whose cells joined to make you. Some children live with them, and some live with other parents who love them.\n\nWhich half do you get? It is like shuffling cards. Every child gets a new mix! That is why brothers and sisters can look different.\n\nOnly identical twins get almost the same cards. Everybody else is one of a kind.",
+      "kids": "In your body there are instructions for building you. They are written in your genes.\n\nHalf of them come from one person and half from another. They are the two people whose cells joined to make you. Some children live with them, and some live with other parents who love them.\n\nWhich half do you get? It is like shuffling cards. Every child gets a new mix! That is why brothers and sisters can look different.\n\nOnly identical twins get almost the same cards. Everybody else is one of a kind.",
       "explorer": "Your genes are packed into long threads called chromosomes. Nearly every cell in your body has 46 of them, in 23 pairs. In each pair, one thread comes from one person and the other thread from a second person.\n\nIf each of those two people passed on all 46, you would have 92. So first there is a clever trick. For a new life, the body makes special cells with only 23 threads, one from each pair. Which one of each pair goes in is a matter of chance.\n\nWith 23 pairs, there are more than 8 million ways to choose! And before that happens, the two threads of a pair lie next to each other and swap some pieces. So even the threads themselves are new.\n\nWhen two such cells join, 23 and 23 make 46 again. A plan has been put together that has never existed before.",
-      "adult": "“She got her father's genes” is something people like to say. It is never quite right. Every child gets half of the chromosomes from each of the two people whose cells joined. What can be seen of them is a different matter. Many genes come in two versions that both have a say, and some versions show their effect only in certain combinations. So a child may look very much like one side and still carry just as much from the other.\n\nThis is also why something can skip a generation. A grandparent's curls can travel unseen through a straight-haired parent and turn up again in a grandchild.\n\nBrothers and sisters are said to share half of their genes. That is only an average. Researchers measured it in 4,401 pairs. Some shared only 37 percent of what can differ, others up to 62 percent. The cards are dealt anew each time, and sometimes the hands happen to be more alike.\n\nFor many families, this is just an interesting fact. For others, it touches something important. Some children were adopted, some grow up with two mothers or two fathers, and some were conceived with the help of a donor. Their genes come from somebody who may not live with them. Honest and simple answers are best here. Genes tell where the building plan came from. They do not decide who belongs together at the dinner table.",
+      "adult": "“She got her father's genes” is something people like to say. It is never quite right. Every child gets half of the chromosomes from each of the two people whose cells joined. What can be seen of them is a different matter. Many genes come in two versions that both have a say, and some versions show their effect only in certain combinations. So a child may look very much like one side and still carry just as much from the other.\n\nThis is also why something can skip a generation. A grandparent's curls can travel unseen through a straight-haired parent and turn up again in a grandchild.\n\nBrothers and sisters are said to share half of their genes. That is only an average. Researchers measured it in 4,401 pairs. Some shared only 37 percent of what can differ, others up to 62 percent. The cards are dealt anew each time, and sometimes the hands happen to be more alike.\n\nFor many families, this is just an interesting fact. For others, it touches something important. Some children were adopted, some grow up with two mothers or two fathers, and some were conceived with the help of a donor. Their genes come from somebody who may not live with them. Honest and simple answers are best here. Genes tell where the blueprint came from. They do not decide who belongs together at the dinner table.",
       "deep_dive": "The shuffling is called meiosis, and it follows a strange order. First, the cell copies all its chromosomes, although it wants to end up with fewer. Then the matching threads find each other and lie side by side. Now they break at a few places and are joined again crosswise. This is called crossing over. A thread that goes on to the next generation is therefore usually a patchwork from both grandparents on that side. After that, the cell divides twice, and each time the threads are pulled apart.\n\nWhy the effort? One reason is mechanical. The crossings hold the pairs together until they are lined up properly. When a pair is separated wrongly, a cell gets one thread too many or too few. The other reason is variety. A population whose members differ has better chances when a new disease or a new climate comes along. How much this explains is still debated among biologists, because many creatures manage well without mixing.\n\nThe math is simple. With 23 pairs, choosing one of each gives 2 to the power of 23, or 8,388,608 different possibilities. For two people together, it is that number times itself: about 70 trillion. With crossing over, the number grows beyond anything we could write down here.\n\nAnd something is added that neither side had. When cells copy three billion letters, a few mistakes slip through. In 2017, researchers in Iceland compared 1,548 people with their parents. On average, they found about 70 new changes in each person. Most have no effect that anybody can notice. So you do not just have a new mix of old cards. A few of your cards were printed just for you."
     },
     "vi": {
@@ -86,7 +86,7 @@
         "vi": "gen"
       },
       "meaning": {
-        "en": "A tiny part of the building plan in your cells.",
+        "en": "A tiny part of the blueprint in your cells.",
         "vi": "Một phần tí hon của bản thiết kế trong tế bào."
       }
     },
@@ -164,9 +164,10 @@
     }
   ],
   "related": [
-    "what-dna-does",
+    "what-makes-twins",
     "why-you-look-like-your-family",
-    "what-makes-twins"
+    "why-left-handed-people-exist",
+    "what-dna-does"
   ],
   "sources": [
     {
