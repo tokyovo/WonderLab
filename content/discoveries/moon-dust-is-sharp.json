@@ -8,8 +8,30 @@
     "vi": "Vì sao bụi Mặt Trăng sắc nhọn?"
   },
   "hook": {
-    "en": "It smelled like burnt gunpowder, and it made astronauts sneeze.",
-    "vi": "Nó có mùi như thuốc súng cháy, và làm các phi hành gia hắt hơi."
+    "en": "It damaged spacesuits, clung to everything and even made astronauts sneeze.",
+    "vi": "Nó làm hỏng đồ vũ trụ, bám vào mọi thứ và còn khiến phi hành gia hắt hơi."
+  },
+  "search": {
+    "en": [
+      "sneeze",
+      "astronaut",
+      "Apollo",
+      "spacesuit",
+      "dirt",
+      "smell",
+      "static electricity",
+      "regolith"
+    ],
+    "vi": [
+      "bụi",
+      "hắt hơi",
+      "phi hành gia",
+      "Apollo",
+      "đồ vũ trụ",
+      "mùi",
+      "tĩnh điện",
+      "regolith"
+    ]
   },
   "picture": {
     "kind": "drawing",
