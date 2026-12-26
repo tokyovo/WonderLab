@@ -1,0 +1,184 @@
+{
+  "slug": "how-water-can-boil-and-freeze-at-once",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🫧",
+  "title": {
+    "en": "How can water boil and freeze at once?",
+    "vi": "Sao nước vừa sôi vừa đóng băng được?"
+  },
+  "hook": {
+    "en": "Bubbles and ice in the same little dish: a physics class can see it.",
+    "vi": "Bọt sôi và băng trong cùng một chiếc đĩa nhỏ: lớp vật lý có thể thấy."
+  },
+  "search": {
+    "en": [
+      "triple point",
+      "boiling",
+      "ice",
+      "vacuum",
+      "phases of matter",
+      "Mars water",
+      "freeze-dried"
+    ],
+    "vi": [
+      "điểm ba",
+      "nước sôi",
+      "nước đá",
+      "chân không",
+      "thể rắn lỏng khí",
+      "Sao Hỏa"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A bowl of bubbling water with ice on top, under a glass cover joined by a hose to a pump.",
+      "vi": "Một bát nước sủi bọt có băng trên mặt, đặt dưới nắp chụp thủy tinh nối bằng ống với một chiếc máy bơm."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In this trick nobody heats the water. How is it made to boil?",
+      "vi": "Trong thí nghiệm này không ai đun nước. Làm sao nước lại sôi?"
+    },
+    "choices": [
+      {
+        "en": "Salt is stirred into it",
+        "vi": "Khuấy muối vào nước"
+      },
+      {
+        "en": "It is shaken very hard",
+        "vi": "Lắc nước thật mạnh"
+      },
+      {
+        "en": "Air is pumped away",
+        "vi": "Hút hết không khí đi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Air presses on water and helps to hold it together. With the air pumped away, even cool water can bubble.",
+      "vi": "Không khí đè lên mặt nước và giữ nước lại. Khi hút không khí đi, ngay cả nước mát cũng sủi bọt."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Boiling water is hot. Ice is cold. Can water do both at once? Yes!\n\nA scientist puts a dish of water under a strong, clear cover. A pump pulls the air out. Now nothing presses on the water. It starts to bubble, though it is not hot at all!\n\nThe bubbles carry warmth away. The water gets colder and colder. Then, snap! It turns to ice while it is still bubbling.\n\nThis needs a special pump, so only a teacher or a scientist does it.",
+      "explorer": "We learn that water boils at 100 °C and freezes at 0 °C. The first number is only true with ordinary air pressing on the water. High on a mountain, where the air is thinner, water boils sooner. On top of Mount Everest it boils at about 71 °C.\n\nNow put a dish of water in a sealed chamber and pump the air out. The pressure drops, and so does the boiling point. Soon the water bubbles at room temperature.\n\nBut turning into vapor costs energy. The fastest molecules fly off and take their heat with them, just as drying sweat cools your skin. The water left behind grows colder until ice appears, while bubbles are still rising.\n\nThe exact point where ice, water and vapor can all stay together is called the triple point. It is 0.01 °C at a pressure of about 0.6 percent of normal air.\n\nThis is a job for a laboratory. Weak containers can break under a vacuum.",
+      "adult": "Whether something is solid, liquid or gas depends on two things: how warm it is and how hard its surroundings press on it. We usually forget the second, because air pressure around us hardly changes.\n\nA vacuum pump makes it visible. As the pressure over a dish of water falls, the boiling point falls with it, until the water boils at room temperature. No one adds heat, so the energy for the vapor has to come from the water itself. It cools quickly. After a few minutes the last of the liquid freezes, sometimes with bubbles trapped in the ice.\n\nThere is one combination at which ice, liquid and vapor can live side by side without any of them winning. For pure water this triple point lies at 0.01 °C and about 612 pascals, roughly 0.6 percent of the pressure at sea level. It is so dependable that from 1954 until 2019 the kelvin was defined by it. Sealed glass cells of very pure water are still used to check good thermometers.\n\nBelow that pressure there is no ordinary liquid water at all. Ice turns straight into vapor. That is how freeze-dried coffee is made: the coffee is frozen, and in a vacuum its ice leaves without melting.\n\nThe same rule matters on Mars. The air there is so thin that pure water on the surface would freeze, evaporate or boil, depending on the place and the day.",
+      "deep_dive": "The demonstration shows two different things, and it is worth keeping them apart. The boiling dish is a process: vapor is constantly pumped away, heat is constantly lost, and the bubbles and the ice are together only for a while. The triple point is a balance. Seal ice, water and vapor in a cell without any air, let it settle, and the three can remain together as long as the temperature is held.\n\nWhy is there just one such point? Along the boiling line, liquid and vapor are in balance, so for each temperature there is one pressure. Along the melting line, the same goes for ice and liquid. Two lines cross in a point. Neither temperature nor pressure can be changed without losing at least one of the three phases.\n\nThat makes it an excellent reference. Boiling points shift with the weather, but a triple-point cell gives the same reading in Hanoi and in Paris. In 1954 the kelvin was fixed by calling the triple point of water exactly 273.16 K. Since the revision of 2019, a fixed value of the Boltzmann constant does that job. The triple point is now something to be measured, and it is still 273.16 K within about a ten-thousandth of a degree.\n\nWater has more than one triple point. Under great pressure, ice takes on other crystal forms, and three of these phases can meet as well. One example lies at −22 °C and about 2,100 times normal pressure, where ordinary ice and liquid water meet a denser form called ice III.\n\nWater is also odd in another respect. In most substances, more pressure raises the melting point. Ordinary ice melts a little more easily under pressure, because it takes up more room than the liquid. So water can be liquid slightly below its own triple-point temperature, if it is squeezed."
+    },
+    "vi": {
+      "kids": "Nước sôi thì nóng. Nước đá thì lạnh. Nước có thể vừa sôi vừa đóng băng không? Có đấy!\n\nNhà khoa học đặt một đĩa nước nhỏ vào trong chiếc nắp chụp trong suốt, thật chắc. Máy bơm hút không khí ra. Không còn không khí thì chẳng còn gì đè lên mặt nước. Thế là nước sủi bọt, dù chẳng nóng chút nào!\n\nHơi nước bay đi mang theo hơi ấm. Nước lạnh dần, lạnh dần. Rồi \"tách\"! Nó đóng băng khi vẫn còn đang sủi bọt.\n\nThí nghiệm này cần máy bơm đặc biệt và nắp chụp thật chắc. Chỉ thầy cô hoặc nhà khoa học mới làm được.",
+      "explorer": "Ta vẫn học rằng nước sôi ở 100 °C và đóng băng ở 0 °C. Con số đầu chỉ đúng khi có không khí bình thường đè lên mặt nước. Trên núi cao, không khí loãng hơn nên nước sôi sớm hơn. Trên đỉnh Everest, nước sôi ở khoảng 71 °C.\n\nBây giờ hãy đặt một đĩa nước vào buồng kín rồi hút không khí ra. Áp suất giảm, nhiệt độ sôi cũng giảm theo. Chẳng mấy chốc nước sủi bọt ngay ở nhiệt độ phòng.\n\nNhưng muốn hóa hơi thì phải tốn năng lượng. Những phân tử nhanh nhất bay đi và mang theo nhiệt, giống như mồ hôi khô đi làm da bạn mát. Phần nước còn lại lạnh dần cho đến khi băng xuất hiện, trong lúc bọt vẫn đang nổi lên.\n\nĐúng một điểm mà nước đá, nước lỏng và hơi nước có thể cùng tồn tại yên ổn được gọi là điểm ba. Đó là 0,01 °C, ở áp suất bằng khoảng 0,6 phần trăm áp suất không khí thông thường.\n\nĐây là việc của phòng thí nghiệm. Bình không đủ chắc có thể vỡ khi bị hút chân không.",
+      "adult": "Một chất ở thể rắn, lỏng hay khí phụ thuộc vào hai điều: nó ấm đến đâu và xung quanh ép lên nó mạnh đến đâu. Ta thường quên điều thứ hai, vì áp suất không khí quanh ta hầu như không đổi.\n\nMáy bơm chân không khiến điều đó lộ ra. Khi áp suất trên đĩa nước giảm, nhiệt độ sôi giảm theo, cho đến lúc nước sôi ngay ở nhiệt độ phòng. Không ai cấp nhiệt, nên năng lượng để hóa hơi phải lấy từ chính phần nước đó. Nước nguội đi rất nhanh. Sau vài phút, phần chất lỏng cuối cùng đông lại, đôi khi còn giữ bọt khí trong băng.\n\nCó một tổ hợp duy nhất mà nước đá, nước lỏng và hơi nước chung sống không ai thắng ai. Với nước tinh khiết, điểm ba này nằm ở 0,01 °C và khoảng 612 pascal, tức chừng 0,6 phần trăm áp suất ở mực nước biển. Nó đáng tin đến mức nhiều thập kỷ liền được dùng làm mốc cho thang nhiệt độ. Từ năm 1954 đến 2019, đơn vị kelvin được định nghĩa bằng điểm này. Những bình thủy tinh kín chứa nước rất tinh khiết vẫn được dùng để kiểm tra nhiệt kế loại tốt.\n\nDưới áp suất ấy thì không còn nước lỏng thông thường. Nước đá chuyển thẳng thành hơi. Cà phê sấy thăng hoa được làm như vậy: cà phê được đông lạnh, rồi trong chân không, băng rời đi mà không hề tan chảy.\n\nQuy tắc này cũng quan trọng trên Sao Hỏa. Không khí ở đó loãng đến nỗi nước tinh khiết trên bề mặt sẽ đóng băng, bay hơi hoặc sôi, tùy nơi và tùy ngày.",
+      "deep_dive": "Thí nghiệm này cho thấy hai chuyện khác nhau, và nên tách chúng ra. Đĩa nước sôi là một quá trình: hơi liên tục bị hút đi, nhiệt liên tục mất, còn bọt và băng chỉ ở bên nhau một lúc. Điểm ba thì là một trạng thái cân bằng. Hãy bịt kín nước đá, nước lỏng và hơi nước trong một bình không có không khí, chờ cho ổn định, và cả ba có thể ở cùng nhau chừng nào nhiệt độ còn được giữ nguyên.\n\nVì sao chỉ có một điểm như thế? Trên đường sôi, lỏng và hơi cân bằng với nhau, nên ứng với mỗi nhiệt độ chỉ có một áp suất. Trên đường nóng chảy, điều tương tự đúng với nước đá và nước lỏng. Hai đường cắt nhau tại một điểm. Chỉ cần đổi nhiệt độ hay áp suất là mất ít nhất một trong ba thể.\n\nVì vậy nó là mốc chuẩn tuyệt vời. Nhiệt độ sôi thay đổi theo thời tiết, còn bình điểm ba cho cùng một số đo ở Hà Nội cũng như ở Paris. Năm 1954, kelvin được ấn định bằng cách coi điểm ba của nước là đúng 273,16 K. Từ lần sửa đổi năm 2019, một giá trị cố định của hằng số Boltzmann làm việc đó. Điểm ba nay trở thành thứ phải đo, và nó vẫn là 273,16 K, sai lệch chỉ khoảng một phần mười nghìn độ.\n\nNước có nhiều điểm ba. Dưới áp suất rất lớn, băng có những dạng tinh thể khác, và ba trong số các thể này cũng có thể gặp nhau. Một ví dụ nằm ở −22 °C và khoảng 2.100 lần áp suất thường, nơi băng thông thường, băng III và nước lỏng cùng tồn tại.\n\nNước còn lạ ở một điểm nữa. Với phần đông các chất, áp suất tăng làm nhiệt độ nóng chảy tăng. Nước đá thông thường thì dễ chảy hơn một chút khi bị ép, vì nó chiếm nhiều chỗ hơn nước lỏng. Do đó, nếu bị nén, nước có thể ở thể lỏng ngay cả khi lạnh hơn điểm ba của chính nó một chút."
+    }
+  },
+  "didYouKnow": {
+    "en": "On top of Mount Everest the air is so thin that water boils at about 71 °C, not at 100 °C.",
+    "vi": "Trên đỉnh Everest, không khí loãng đến mức nước sôi ở khoảng 71 °C chứ không phải 100 °C."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "vacuum",
+        "vi": "chân không"
+      },
+      "meaning": {
+        "en": "A space with almost no air in it.",
+        "vi": "Khoảng không gian hầu như không có không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "pressure",
+        "vi": "áp suất"
+      },
+      "meaning": {
+        "en": "How hard something, such as air, pushes on a surface.",
+        "vi": "Độ mạnh mà một thứ, ví dụ không khí, đè lên một bề mặt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does the bubbling water get colder?",
+        "vi": "Vì sao nước đang sủi bọt lại lạnh đi?"
+      },
+      "choices": [
+        {
+          "en": "Someone adds ice cubes",
+          "vi": "Có người thả đá viên vào"
+        },
+        {
+          "en": "The vapor carries heat away",
+          "vi": "Hơi nước mang nhiệt đi"
+        },
+        {
+          "en": "The dish is made of snow",
+          "vi": "Chiếc đĩa làm bằng tuyết"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Turning into vapor takes energy, and that energy comes from the water left in the dish.",
+        "vi": "Hóa hơi cần năng lượng, và năng lượng đó lấy từ phần nước còn lại trong đĩa."
+      }
+    },
+    {
+      "question": {
+        "en": "At about what temperature does water boil on top of Mount Everest?",
+        "vi": "Trên đỉnh Everest, nước sôi ở khoảng bao nhiêu độ?"
+      },
+      "choices": [
+        {
+          "en": "71 °C",
+          "vi": "71 °C"
+        },
+        {
+          "en": "100 °C",
+          "vi": "100 °C"
+        },
+        {
+          "en": "129 °C",
+          "vi": "129 °C"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The air is thinner up there and presses less on the water, so it boils sooner.",
+        "vi": "Trên đó không khí loãng hơn, đè lên nước ít hơn, nên nước sôi sớm hơn."
+      }
+    }
+  ],
+  "related": [
+    "what-is-the-leidenfrost-effect",
+    "how-hot-springs-get-hot",
+    "what-is-oobleck"
+  ],
+  "sources": [
+    {
+      "title": "DESY: Vacuum demonstration experiments",
+      "url": "https://www.desy.de/school/school_lab/zeuthen_site/vacuum_lab/experiments/demonstration_experiments/index_eng.html"
+    },
+    {
+      "title": "University of Oregon: Triple point demonstration",
+      "url": "https://pages.uoregon.edu/physdemo/Thermodynamics/Matter/Triple.html"
+    },
+    {
+      "title": "University of Illinois: Water freezing under a good vacuum",
+      "url": "https://van.physics.illinois.edu/ask/listing/1597"
+    },
+    {
+      "title": "Wikipedia: Triple point",
+      "url": "https://en.wikipedia.org/wiki/Triple_point"
+    },
+    {
+      "title": "Wikipedia: Boiling point",
+      "url": "https://en.wikipedia.org/wiki/Boiling_point"
+    }
+  ]
+}

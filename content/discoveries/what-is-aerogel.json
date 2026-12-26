@@ -1,0 +1,187 @@
+{
+  "slug": "what-is-aerogel",
+  "category": "strange",
+  "color": "sky",
+  "icon": "🧱",
+  "title": {
+    "en": "What is aerogel?",
+    "vi": "Aerogel là gì?"
+  },
+  "hook": {
+    "en": "It looks like a piece of blue smoke, yet you could pick it up.",
+    "vi": "Trông như một miếng khói xanh, vậy mà cầm lên được."
+  },
+  "search": {
+    "en": [
+      "frozen smoke",
+      "insulation",
+      "light material",
+      "Stardust",
+      "silica",
+      "comet dust",
+      "insulator"
+    ],
+    "vi": [
+      "khói đông lạnh",
+      "cách nhiệt",
+      "vật liệu nhẹ",
+      "sao chổi",
+      "silica",
+      "tàu Stardust"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A red flower lying on a thin see-through blue slab, with a blue gas flame burning right under the slab.",
+      "vi": "Một bông hoa đỏ nằm trên tấm mỏng màu xanh trong mờ, ngay bên dưới là ngọn lửa ga màu xanh."
+    },
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerogelflower_(highres-version-edit).png"
+  },
+  "guess": {
+    "question": {
+      "en": "What fills most of the space in a block of aerogel?",
+      "vi": "Thứ gì chiếm gần hết chỗ trong một khối aerogel?"
+    },
+    "choices": [
+      {
+        "en": "Air",
+        "vi": "Không khí"
+      },
+      {
+        "en": "Water",
+        "vi": "Nước"
+      },
+      {
+        "en": "Glass",
+        "vi": "Thủy tinh"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "In the lightest kinds, more than 99 parts out of 100 are air. The solid part is a very fine net.",
+      "vi": "Ở những loại nhẹ nhất, hơn 99 phần trong 100 là không khí. Phần rắn chỉ là một mạng lưới cực mịn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Aerogel looks like a ghost. It is pale blue and see-through. But it feels hard and dry.\n\nThink of wobbly gelatin dessert. It is a fine net full of water. Now swap the water for air, but keep the net. That is aerogel! It is mostly air, so it weighs almost nothing.\n\nIt also stops heat well. In a NASA photo, a flower sits on aerogel above a hot flame, and the flower is fine.\n\nA space probe even used it as a soft glove. It caught dust from a comet!",
+      "explorer": "Aerogel has a nickname: frozen smoke. But it is neither frozen nor smoke. Usually it is silica, the stuff of sand and glass, built into an extremely fine sponge.\n\nIt begins as a wet gel, a bit like gelatin dessert. If you let that dry in the air, it shrinks and cracks. In 1931 the chemist Samuel Kistler found a way to swap the liquid for gas so gently that the shape stays.\n\nThe holes are so tiny that air can hardly move around in them. So heat has trouble getting through, and aerogel has kept a Mars rover warm.\n\nIn 2004 the NASA probe Stardust flew past a comet with a tray of aerogel. Dust grains hit it much faster than a bullet and were stopped without being destroyed. In 2006 they landed on Earth.\n\nOne warning: plain aerogel is brittle and irritates skin and eyes.",
+      "adult": "The story goes that aerogel began with a bet. Around 1930 the American chemist Samuel Kistler and a colleague argued over whether the liquid in a jelly could be replaced by gas without the jelly shrinking. Kistler managed it. His trick was to heat the gel under pressure until the difference between liquid and gas disappears. Then the fluid can be let out without tearing at the delicate walls.\n\nWhat remains is a skeleton of silica, the same material as glass, with pores far smaller than a hair is wide. Depending on the recipe, air makes up about 90 to 99.8 percent of the volume. In 2002 a NASA version of three milligrams per cubic centimeter entered Guinness World Records as the least dense solid. It has since lost that title to newer materials.\n\nThe fine pores also make it a superb insulator. Solid paths for heat are few and winding, and the air is trapped in spaces so small that it can hardly carry heat along. Mars rovers have used it to keep their electronics from freezing. On Earth it is worked into blankets for pipes and into some windows.\n\nIt is not a wonder material in every way. Plain silica aerogel can carry a surprising load if it is put on gently, but it shatters easily. The dust dries out skin and irritates eyes and lungs, so people who work with it wear gloves, goggles and a mask.",
+      "deep_dive": "Why does a drying gel collapse? In a pore full of liquid, the surface of the liquid is curved, and surface tension pulls the walls toward each other. The smaller the pore, the stronger the pull. In a gel with pores of some tens of nanometers, it is enough to crush the network. The solution is to avoid having a liquid surface at all. Above a certain temperature and pressure, the critical point, liquid and gas are no longer different things. Fluid in that state can be drained without ever forming a surface. Today carbon dioxide is commonly used, because its critical point lies only a little above room temperature.\n\nThe blue tint has nothing to do with dye. The silica clusters are much smaller than the wavelength of light and scatter blue more strongly than red, as the air does in the sky. Against a bright background, aerogel looks yellowish.\n\nIts best-known job was on the Stardust mission. The probe met Comet Wild 2 in 2004 at about six kilometers per second. At such a speed, a dust grain vaporizes when it strikes a solid wall. In aerogel it plows through one thin wall after another and slows down over a track that can be 200 times as long as the grain. Scientists found the grains at the ends of these tracks. More than 10,000 of them were larger than a thousandth of a millimeter.\n\nThe word aerogel now covers a whole family: carbon, metal oxides, polymers, even graphene. In 2013 Chinese researchers reported a graphene aerogel of 0.16 milligrams per cubic centimeter, not counting the air inside. That is less than the density of air itself, but it does not float away, since its pores are full of air too."
+    },
+    "vi": {
+      "kids": "Aerogel trông như một con ma. Nó xanh nhạt và nhìn xuyên qua được. Nhưng chạm vào thì thấy cứng và khô.\n\nHãy nghĩ đến thạch rau câu. Thạch là một tấm lưới cực mịn chứa đầy nước. Bây giờ lấy nước ra, cho không khí vào, mà vẫn giữ nguyên tấm lưới. Đó là aerogel! Nó gần như toàn không khí nên nhẹ tênh.\n\nNó còn chặn nhiệt rất giỏi. Trong một bức ảnh của NASA, bông hoa nằm trên miếng aerogel, bên dưới là ngọn lửa nóng, vậy mà hoa vẫn tươi.\n\nMột tàu vũ trụ còn dùng nó như chiếc găng tay mềm. Nó bắt được bụi của sao chổi!",
+      "explorer": "Aerogel có biệt danh là \"khói đông lạnh\". Nhưng nó không lạnh, cũng chẳng phải khói. Thường thì nó là silica, chất làm nên cát và thủy tinh, dựng thành một miếng bọt biển cực kỳ mịn.\n\nBan đầu nó là một khối gel ướt, hơi giống thạch. Nếu cứ để khô ngoài không khí, gel sẽ co lại và nứt. Năm 1931, nhà hóa học Samuel Kistler tìm ra cách thay chất lỏng bằng khí nhẹ nhàng đến mức hình dạng vẫn còn nguyên.\n\nCác lỗ bên trong nhỏ đến nỗi không khí gần như không di chuyển được. Vì vậy nhiệt khó đi qua, và aerogel từng giữ ấm cho xe tự hành trên Sao Hỏa.\n\nNăm 2004, tàu Stardust của NASA bay ngang một sao chổi, mang theo một khay aerogel. Các hạt bụi lao vào nhanh hơn viên đạn nhiều lần, rồi dừng lại mà không bị phá hủy. Năm 2006, chúng về tới Trái Đất.\n\nMột lưu ý: aerogel thường rất giòn, lại gây kích ứng da và mắt.",
+      "adult": "Người ta kể rằng aerogel bắt đầu từ một vụ cá cược. Khoảng năm 1930, nhà hóa học Mỹ Samuel Kistler và một đồng nghiệp tranh luận xem có thể thay chất lỏng trong thạch bằng khí mà thạch không co lại hay không. Kistler đã làm được. Mẹo của ông là đun nóng gel dưới áp suất cao cho đến khi không còn ranh giới giữa lỏng và khí. Khi đó có thể xả chất bên trong ra mà không xé rách những vách mỏng manh.\n\nThứ còn lại là một bộ khung silica, cùng chất với thủy tinh, có những lỗ nhỏ hơn bề ngang sợi tóc rất nhiều. Tùy công thức, không khí chiếm khoảng 90 đến 99,8 phần trăm thể tích. Năm 2002, một loại của NASA nặng ba miligam mỗi xentimét khối được ghi vào Kỷ lục Guinness là chất rắn có khối lượng riêng nhỏ nhất. Từ đó đến nay, danh hiệu này đã về tay những vật liệu mới hơn.\n\nNhững lỗ nhỏ cũng khiến nó cách nhiệt tuyệt vời. Đường truyền nhiệt qua phần rắn vừa ít vừa ngoằn ngoèo, còn không khí bị nhốt trong khoảng trống quá hẹp nên khó mang nhiệt đi. Xe tự hành trên Sao Hỏa đã dùng nó để giữ thiết bị điện tử khỏi đóng băng. Trên Trái Đất, nó có trong các tấm bọc đường ống và một số loại cửa sổ.\n\nNó không phải vật liệu thần kỳ về mọi mặt. Aerogel silica thường chịu được tải nặng đáng ngạc nhiên nếu đặt lên nhẹ nhàng, nhưng rất dễ vỡ vụn. Bụi của nó làm khô da, gây kích ứng mắt và phổi, nên người làm việc với nó phải đeo găng, kính và khẩu trang.",
+      "deep_dive": "Vì sao gel đang khô lại sụp xuống? Trong một lỗ chứa đầy chất lỏng, mặt chất lỏng bị cong, và sức căng bề mặt kéo các vách lại gần nhau. Lỗ càng nhỏ, lực kéo càng mạnh. Trong khối gel có những lỗ chỉ vài chục nanomét, lực đó đủ bóp nát cả mạng lưới. Cách giải quyết là không để mặt chất lỏng hình thành. Trên một nhiệt độ và áp suất nhất định, gọi là điểm tới hạn, lỏng và khí không còn là hai thứ khác nhau. Chất ở trạng thái ấy có thể được rút ra mà không bao giờ tạo thành bề mặt. Ngày nay người ta hay dùng carbon dioxide, vì điểm tới hạn của nó chỉ cao hơn nhiệt độ phòng một chút.\n\nSắc xanh của aerogel không đến từ phẩm màu. Các cụm silica nhỏ hơn nhiều so với bước sóng ánh sáng và tán xạ ánh sáng xanh mạnh hơn ánh sáng đỏ, giống như không khí trên bầu trời. Đặt trước nền sáng, nó trông hơi vàng.\n\nCông việc nổi tiếng nhất của nó là ở sứ mệnh Stardust. Con tàu gặp sao chổi Wild 2 năm 2004 với tốc độ khoảng sáu kilômét mỗi giây. Ở tốc độ đó, hạt bụi va vào tường rắn sẽ bốc hơi. Trong aerogel, nó xuyên qua hết vách mỏng này đến vách mỏng khác và chậm dần trên một vệt có thể dài gấp 200 lần chính nó. Các nhà khoa học tìm thấy hạt bụi ở cuối những vệt ấy. Hơn 10.000 hạt trong số đó lớn hơn một phần nghìn milimét.\n\nNgày nay, aerogel là tên chung của cả một họ vật liệu: carbon, oxide kim loại, polyme, thậm chí graphene. Năm 2013, các nhà nghiên cứu Trung Quốc công bố một loại aerogel graphene nặng 0,16 miligam mỗi xentimét khối, chưa tính không khí bên trong. Con số ấy nhỏ hơn khối lượng riêng của chính không khí, nhưng nó không bay đi mất, vì các lỗ của nó cũng đầy không khí."
+    }
+  },
+  "didYouKnow": {
+    "en": "NASA's Stardust probe caught comet dust in aerogel in 2004 and brought it back to Earth two years later.",
+    "vi": "Năm 2004, tàu Stardust của NASA bắt được bụi sao chổi bằng aerogel, và hai năm sau mang về Trái Đất."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "silica",
+        "vi": "silica"
+      },
+      "meaning": {
+        "en": "The material that most sand and glass is made of.",
+        "vi": "Chất chính tạo nên phần lớn cát và thủy tinh."
+      }
+    },
+    {
+      "term": {
+        "en": "insulator",
+        "vi": "chất cách nhiệt"
+      },
+      "meaning": {
+        "en": "Something that slows down heat, like a blanket or a thermos wall.",
+        "vi": "Thứ làm nhiệt đi qua chậm lại, như chăn hoặc vỏ phích nước."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did a space probe catch with aerogel?",
+        "vi": "Một tàu vũ trụ đã dùng aerogel để bắt thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "Drops of rain",
+          "vi": "Những giọt mưa"
+        },
+        {
+          "en": "Dust from a comet",
+          "vi": "Bụi của sao chổi"
+        },
+        {
+          "en": "Light from the Moon",
+          "vi": "Ánh sáng Mặt Trăng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The soft net slowed the fast grains down gently, so they were not destroyed.",
+        "vi": "Tấm lưới mềm hãm những hạt bụi lao nhanh lại từ từ, nên chúng không bị phá hủy."
+      }
+    },
+    {
+      "question": {
+        "en": "Why was the flower above the flame not burned?",
+        "vi": "Vì sao bông hoa phía trên ngọn lửa không bị cháy?"
+      },
+      "choices": [
+        {
+          "en": "The flower was made of paper",
+          "vi": "Bông hoa làm bằng giấy"
+        },
+        {
+          "en": "The flame was only painted",
+          "vi": "Ngọn lửa chỉ là hình vẽ"
+        },
+        {
+          "en": "Aerogel kept the heat back",
+          "vi": "Aerogel đã chặn nhiệt lại"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Heat can hardly get through the tiny holes. This was done by experts in a laboratory.",
+        "vi": "Nhiệt khó đi qua những lỗ tí hon. Đây là việc của chuyên gia trong phòng thí nghiệm."
+      }
+    }
+  ],
+  "related": [
+    "what-is-ferrofluid",
+    "what-are-prince-ruperts-drops",
+    "what-is-the-leidenfrost-effect"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Aerogels, thinner, lighter, stronger",
+      "url": "https://www.nasa.gov/aeronautics/aerogels-thinner-lighter-stronger/"
+    },
+    {
+      "title": "NASA Science: Stardust mission",
+      "url": "https://science.nasa.gov/mission/stardust/"
+    },
+    {
+      "title": "CNN: NASA's 'frozen smoke' named lightest solid (2002)",
+      "url": "https://edition.cnn.com/2002/TECH/space/05/09/record.gel/index.html"
+    },
+    {
+      "title": "Wikipedia: Aerogel",
+      "url": "https://en.wikipedia.org/wiki/Aerogel"
+    },
+    {
+      "title": "Wikipedia: Stardust (spacecraft)",
+      "url": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)"
+    }
+  ]
+}
