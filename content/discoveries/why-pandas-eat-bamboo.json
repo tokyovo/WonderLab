@@ -28,11 +28,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "A giant panda sits on a tree trunk at a zoo and holds leafy bamboo.",
+      "vi": "Một chú gấu trúc ngồi trên thân cây trong sở thú, tay ôm cành tre."
+    },
+    "credit": "Skip Brown, Smithsonian's National Zoo",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Panda_(Ailuropoda_melanoleuca)_Feeding_on_Bamboo_in_an_Arboreal_Perch.jpg"
   },
   "guess": {
     "question": {
