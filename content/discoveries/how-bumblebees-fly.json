@@ -1,0 +1,208 @@
+{
+  "slug": "how-bumblebees-fly",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🐝",
+  "title": {
+    "en": "How Bumblebees Fly",
+    "vi": "Ong nghệ bay như thế nào?"
+  },
+  "hook": {
+    "en": "People say a bumblebee is too fat to fly. Nobody told the bumblebee!",
+    "vi": "Người ta bảo ong nghệ quá béo nên không thể bay. Nhưng có ai nói cho nó biết đâu!"
+  },
+  "search": {
+    "en": [
+      "bee",
+      "insect",
+      "wing",
+      "flying",
+      "buzz",
+      "myth",
+      "flower",
+      "air"
+    ],
+    "vi": [
+      "côn trùng",
+      "đôi cánh",
+      "bay lượn",
+      "vo ve",
+      "không khí",
+      "bông hoa",
+      "lầm tưởng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A yellow and black bumblebee, dusted with pollen, flies toward a big pink thistle flower under a blue sky.",
+      "vi": "Một con ong nghệ vàng đen dính đầy phấn hoa đang bay tới bông hoa kế màu hồng to dưới trời xanh."
+    },
+    "credit": "USFWS Mountain-Prairie",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bumble_Bee_and_Musk_Thistle_Lake_Andes_Wetland_Management_District_South_Dakota_(52390871653).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "On a cold morning, a bumblebee cannot take off right away. What does it do first?",
+      "vi": "Vào buổi sáng lạnh, ong nghệ chưa thể cất cánh ngay. Nó làm gì trước tiên?"
+    },
+    "choices": [
+      {
+        "en": "It runs around in circles",
+        "vi": "Chạy vòng vòng cho nóng"
+      },
+      {
+        "en": "It takes a long, warm bath",
+        "vi": "Tắm nước ấm thật lâu"
+      },
+      {
+        "en": "It shivers until it is warm",
+        "vi": "Run lên cho đến khi ấm"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Its flight muscles only work when they are warm. Shivering heats them up, just as it does for you.",
+      "vi": "Cơ bay của nó chỉ hoạt động khi ấm. Run giúp cơ nóng lên, giống như khi bạn bị lạnh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A bumblebee is round and fuzzy, and its wings are small. How does it stay up?\n\nIt does not flap up and down like a bird. It swishes its wings back and forth, very, very fast: about 200 times in one second! Tiny swirls of air spin above the wings. They help to hold the bee up.\n\nIf it is cold, the bee has to wait. First it shivers and shivers. That warms up its flying muscles. Then, bzzz, off it goes!",
+      "explorer": "Have you heard that bumblebees should not be able to fly? That is a myth, and an old one. Someone once worked with stiff wings, like those of an airplane. With such wings, a bee really would drop to the ground. But a bee's wings bend, twist and never stop moving.\n\nStretch out your arm, palm down. Sweep it forward, flip your hand over and sweep it back. That is roughly what a bumblebee does, only about 200 times a second. Each sweep makes little whirlwinds above the wing. The air pressure in them is low, and that helps keep the bee up.\n\nThe muscles for this need warmth, at least 30 degrees Celsius. On a cool day, the bee makes the heat itself. It disconnects its wings, so to speak, and lets the muscles shiver. When the air is 13 degrees, this takes about five minutes. Then it is ready for the first flowers.",
+      "adult": "The famous claim goes back at least to 1934. In a book on insect flight, the French researcher Antoine Magnan reported that, by the rules used for airplanes, insects could not fly. He did not doubt the insects. He wrote that the sums did not match reality because nobody yet knew how insect wings really work. Later the story was told about bumblebees only, and as if science had proved it.\n\nToday the main points are clear. The wings do not beat up and down but sweep back and forth, turning over at each end. A small whirl of air forms along the front of the wing. Its low pressure gives far more lift than a stiff wing of the same size would.\n\nIn 2009, a team at the University of Oxford let bumblebees fly through lines of smoke and filmed them at up to 2,000 pictures a second. To their surprise, the left and right wings worked separately. That wastes energy. The researchers suspect that it makes turning easier instead, which is handy among flowers. And with sugary nectar as fuel, a bee can afford to be wasteful.\n\nWeather matters more. In a test by Imperial College London, bumblebees flew best at 25 to 27 degrees Celsius. At 15 degrees and below, many gave up within 100 meters.",
+      "deep_dive": "How much power does a bumblebee keep in reserve? Two researchers from California carried this question into the mountains of western China. At 3,250 meters they caught six males of the species Bombus impetuosus and put them one by one into a clear, sealed box. Then they pumped out air step by step, as if the box were climbing 500 meters at a time.\n\nThin air is a double problem. The wings have less to push against, and the muscles get less oxygen. Even so, all six bees could still hover at the pressure found at 7,400 meters. Three managed more than 8,000 meters, and two went beyond the height of Mount Everest. They did not beat their wings faster. They swung them farther, almost from head to tail.\n\nThat does not mean bumblebees fly over Everest. The box was kept at a mild temperature, while on the summit they would freeze. And six males of one mountain species cannot speak for more than 250 species. Still, the result shows that thin air is not what stops these bees from living higher up. Food may be.\n\nThe engine behind this is unusual. No insect nerve can fire 200 times a second. The flight muscles therefore do not wait for an order for each beat. They keep the chest vibrating like a plucked rubber band, and an occasional nerve signal is enough to keep it going.\n\nThe same muscles are the heater. The usual explanation is that they work against each other without moving the wings. But below about 15 degrees Celsius the muscles can hardly contract at all, so shivering alone cannot be the whole story. In 2017, researchers proposed that the power stations in the muscle cells first give off heat directly. How warming up really begins is still being studied."
+    },
+    "vi": {
+      "kids": "Ong nghệ tròn xoe, đầy lông tơ, còn cánh thì bé tí. Làm sao nó bay được nhỉ?\n\nNó không vỗ cánh lên xuống như chim. Nó quạt cánh ra trước rồi ra sau, nhanh thật nhanh: khoảng 200 lần trong một giây! Những xoáy gió tí hon cuộn lên phía trên cánh và giúp nâng con ong.\n\nNếu trời lạnh, ong phải chờ. Trước hết nó run, run mãi. Nhờ vậy các cơ dùng để bay ấm lên. Rồi vo ve, nó cất cánh!",
+      "explorer": "Bạn đã nghe nói rằng đáng lẽ ong nghệ không thể bay chưa? Đó là một lời đồn đã có từ lâu. Ngày xưa có người làm phép tính với đôi cánh cứng, giống cánh máy bay. Với đôi cánh như thế, con ong đúng là sẽ rơi xuống đất. Nhưng cánh ong biết uốn, biết xoay và không ngừng chuyển động.\n\nBạn hãy duỗi tay ra, lòng bàn tay úp xuống. Đưa tay về phía trước, lật bàn tay lại rồi đưa về phía sau. Ong nghệ làm gần giống vậy, chỉ có điều khoảng 200 lần mỗi giây. Mỗi lần quạt tạo ra những xoáy gió nhỏ phía trên cánh. Áp suất không khí trong đó thấp, và điều ấy giúp nâng con ong.\n\nCác cơ làm việc này cần ấm, ít nhất 30 độ C. Vào ngày mát trời, ong tự tạo ra hơi ấm. Nó như thể tháo rời đôi cánh rồi để cho cơ run lên. Khi trời 13 độ, việc này mất khoảng năm phút. Sau đó nó sẵn sàng bay đến những bông hoa đầu tiên.",
+      "adult": "Lời đồn nổi tiếng này có ít nhất từ năm 1934. Trong một cuốn sách về cách côn trùng bay, nhà nghiên cứu người Pháp Antoine Magnan kể rằng nếu áp dụng quy tắc dùng cho máy bay thì côn trùng không thể bay. Ông không hề nghi ngờ côn trùng. Ông viết rằng phép tính không khớp với thực tế vì chưa ai hiểu cánh côn trùng hoạt động ra sao. Về sau, người ta chỉ kể chuyện này về ong nghệ, và kể như thể khoa học đã chứng minh.\n\nNgày nay, những điểm chính đã rõ. Cánh ong không đập lên xuống mà quạt ra trước rồi ra sau, đến mỗi đầu lại lật một cái. Dọc theo mép trước của cánh hình thành một xoáy khí nhỏ. Áp suất thấp trong xoáy tạo ra lực nâng lớn hơn nhiều so với một cánh cứng cùng cỡ.\n\nNăm 2009, một nhóm ở Đại học Oxford cho ong nghệ bay qua những dải khói và quay phim với tốc độ tới 2.000 hình mỗi giây. Họ ngạc nhiên thấy cánh trái và cánh phải làm việc riêng rẽ. Như vậy thì tốn sức. Bù lại, các nhà nghiên cứu cho rằng ong dễ rẽ hướng hơn, rất tiện khi len lỏi giữa những bông hoa. Vả lại, với nhiên liệu là mật hoa ngọt lịm, ong có thể xài sang một chút.\n\nThời tiết mới là chuyện lớn. Trong thử nghiệm của Đại học Hoàng gia London, ong nghệ bay tốt nhất ở 25 đến 27 độ C. Từ 15 độ trở xuống, nhiều con bỏ cuộc khi chưa được 100 mét.",
+      "deep_dive": "Ong nghệ còn để dành bao nhiêu sức? Hai nhà nghiên cứu ở California mang câu hỏi này lên vùng núi miền tây Trung Quốc. Ở độ cao 3.250 mét, họ bắt sáu con đực thuộc loài Bombus impetuosus rồi cho từng con vào một chiếc hộp trong suốt, kín hơi. Sau đó họ hút bớt không khí theo từng nấc, như thể chiếc hộp mỗi lần lên cao thêm 500 mét.\n\nKhông khí loãng gây khó gấp đôi. Cánh có ít không khí để đẩy, còn cơ thì nhận được ít oxy. Vậy mà cả sáu con vẫn lơ lửng được ở áp suất ứng với độ cao 7.400 mét. Ba con vượt mức 8.000 mét, và hai con vượt cả độ cao của đỉnh Everest. Chúng không quạt cánh nhanh hơn. Chúng vung cánh rộng hơn, gần như từ đầu đến đuôi.\n\nNhư vậy không có nghĩa là ong nghệ bay qua đỉnh Everest. Chiếc hộp được giữ ở nhiệt độ dễ chịu, còn trên đỉnh núi thì ong sẽ chết cóng. Hơn nữa, sáu con đực của một loài sống trên núi không thể đại diện cho hơn 250 loài. Dù vậy, kết quả cho thấy không khí loãng không phải là thứ ngăn những con ong này sống ở nơi cao hơn. Có lẽ đó là chuyện thức ăn.\n\nĐộng cơ đằng sau tất cả cũng rất lạ. Dây thần kinh của côn trùng nói chung không thể phát tín hiệu 200 lần mỗi giây. Vì vậy cơ bay không chờ lệnh cho từng nhịp quạt. Chúng làm phần ngực rung lên như sợi dây thun được gảy, và chỉ cần thỉnh thoảng có một tín hiệu là đủ để tiếp tục.\n\nChính những cơ ấy cũng là chiếc lò sưởi. Cách giải thích quen thuộc là các cơ kéo ngược nhau mà không làm cánh chuyển động. Thế nhưng dưới khoảng 15 độ C, cơ hầu như không co được, nên chỉ run thôi thì chưa đủ để giải thích. Năm 2017, các nhà nghiên cứu cho rằng thoạt đầu, những nhà máy năng lượng trong tế bào cơ tỏa nhiệt trực tiếp. Quá trình làm ấm thật sự bắt đầu ra sao thì vẫn đang được tìm hiểu."
+    }
+  },
+  "didYouKnow": {
+    "en": "In a box with thin air, two bumblebees from the mountains of China could still fly at the air pressure found above the top of Mount Everest!",
+    "vi": "Trong chiếc hộp chứa không khí loãng, hai con ong nghệ từ vùng núi Trung Quốc vẫn bay được ở áp suất thấp hơn cả trên đỉnh Everest!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "myth",
+        "vi": "lời đồn"
+      },
+      "meaning": {
+        "en": "A story that many people believe although it is not true.",
+        "vi": "Câu chuyện nhiều người tin dù không đúng."
+      }
+    },
+    {
+      "term": {
+        "en": "air pressure",
+        "vi": "áp suất không khí"
+      },
+      "meaning": {
+        "en": "How hard the air pushes on things.",
+        "vi": "Mức độ không khí ép lên mọi vật."
+      }
+    },
+    {
+      "term": {
+        "en": "lift",
+        "vi": "lực nâng"
+      },
+      "meaning": {
+        "en": "The push that keeps something up in the air.",
+        "vi": "Lực giữ cho một vật ở trên không."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does a bumblebee move its wings?",
+        "vi": "Ong nghệ chuyển động đôi cánh ra sao?"
+      },
+      "choices": [
+        {
+          "en": "Round and round like a wheel",
+          "vi": "Quay tròn như bánh xe"
+        },
+        {
+          "en": "Back and forth, very fast",
+          "vi": "Ra trước ra sau, rất nhanh"
+        },
+        {
+          "en": "Not at all, it only glides",
+          "vi": "Không cử động, chỉ lướt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It sweeps them back and forth about 200 times a second.",
+        "vi": "Nó quạt cánh ra trước rồi ra sau khoảng 200 lần mỗi giây."
+      }
+    },
+    {
+      "question": {
+        "en": "What spins above the wings and helps to hold the bee up?",
+        "vi": "Thứ gì cuộn phía trên cánh và giúp nâng con ong?"
+      },
+      "choices": [
+        {
+          "en": "Tiny swirls of air",
+          "vi": "Những xoáy gió tí hon"
+        },
+        {
+          "en": "Little drops of water",
+          "vi": "Những giọt nước nhỏ"
+        },
+        {
+          "en": "Clouds of yellow pollen",
+          "vi": "Đám mây phấn hoa vàng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The moving wings make little whirlwinds. The pressure inside them is low, so the bee is held up.",
+        "vi": "Đôi cánh tạo ra những xoáy gió nhỏ. Áp suất bên trong thấp nên con ong được nâng lên."
+      }
+    }
+  ],
+  "related": [
+    "how-honeybees-make-honey",
+    "how-hummingbirds-hover",
+    "how-dragonflies-catch-prey",
+    "how-helicopters-hover"
+  ],
+  "sources": [
+    {
+      "title": "Bumblebee Conservation Trust: Seven bumblebee myths",
+      "url": "https://www.bumblebeeconservation.org/?p=4214"
+    },
+    {
+      "title": "Live Science: The physics-defying flight of the bumblebee",
+      "url": "https://www.livescience.com/33075-how-bees-fly.html"
+    },
+    {
+      "title": "NBC News: Bumblebee flight is not quite in sync",
+      "url": "https://www.nbcnews.com/id/wbna30875114"
+    },
+    {
+      "title": "Live Science: Bumblebees can fly higher than Mount Everest",
+      "url": "https://www.livescience.com/43114-bumble-bees-fly-higher-mount-everest.html"
+    },
+    {
+      "title": "Imperial College London: Bee flight suffers under temperature extremes",
+      "url": "https://www.imperial.ac.uk/news/228213/bee-flight-suffers-under-temperature-extremes/"
+    },
+    {
+      "title": "Snopes: Scientists once proved that bumblebees can't fly?",
+      "url": "https://www.snopes.com/fact-check/bumblebees-cant-fly/"
+    },
+    {
+      "title": "Wikipedia: Bumblebee",
+      "url": "https://en.wikipedia.org/wiki/Bumblebee"
+    }
+  ]
+}
