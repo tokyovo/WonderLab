@@ -12,11 +12,12 @@ on:
 
 jobs:
   claude:
+    # The repository is public. Only its owner and people invited to it can start
+    # Claude, so a stranger's comment does not even start a run.
     if: |
-      (github.event_name == 'issue_comment' && contains(github.event.comment.body, '@claude')) ||
-      (github.event_name == 'pull_request_review_comment' && contains(github.event.comment.body, '@claude')) ||
-      (github.event_name == 'pull_request_review' && contains(github.event.review.body, '@claude')) ||
-      (github.event_name == 'issues' && (contains(github.event.issue.body, '@claude') || contains(github.event.issue.title, '@claude')))
+      contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), (github.event.comment || github.event.review || github.event.issue).author_association) &&
+      (contains((github.event.comment || github.event.review || github.event.issue).body, '@claude') ||
+        (github.event_name == 'issues' && contains(github.event.issue.title, '@claude')))
     runs-on: ubuntu-latest
     permissions:
       contents: read
