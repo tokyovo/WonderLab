@@ -191,7 +191,7 @@ export const howMusicMakesSound = defineTopic({
       kids: {
         title: "Tiếng nhạc từ đâu ra?",
         dek: "Có thứ gì đó rung lên, không khí rung theo, và tai bạn bắt được.",
-        body: "Tưng! Bạn gảy sợi dây chun rồi nhìn thật kỹ. Sợi dây nhòe đi vì nó đang rung rất nhanh.\n\nSợi dây rung đẩy không khí ở cạnh nó. Chỗ không khí ấy lại đẩy chỗ không khí bên cạnh, cứ thế truyền mãi đến tai bạn. Thế là bạn nghe thấy tiếng!\n\nTrống thì rung mặt da. Sáo thì rung không khí ở trong ống. Giọng nói của bạn phát ra từ hai nếp nhỏ rung lên trong cổ họng.\n\nRung nhanh thì nốt cao, trong trẻo. Rung chậm thì nốt trầm, ồm ồm.",
+        body: "Tưng! Bạn gảy sợi dây chun (dây thun) rồi nhìn thật kỹ. Sợi dây nhòe đi vì nó đang rung rất nhanh.\n\nSợi dây rung đẩy không khí ở cạnh nó. Chỗ không khí ấy lại đẩy chỗ không khí bên cạnh, cứ thế truyền mãi đến tai bạn. Thế là bạn nghe thấy tiếng!\n\nTrống thì rung mặt da. Sáo thì rung không khí ở trong ống. Giọng nói của bạn phát ra từ hai nếp nhỏ rung lên trong cổ họng.\n\nRung nhanh thì nốt cao, trong trẻo. Rung chậm thì nốt trầm, ồm ồm.",
         keyTakeaways: [
           "Âm thanh nào cũng bắt đầu từ một vật đang rung.",
           "Rung nhanh cho nốt cao, rung chậm cho nốt trầm.",

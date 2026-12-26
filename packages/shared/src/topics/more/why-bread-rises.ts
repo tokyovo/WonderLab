@@ -41,7 +41,7 @@ export const whyBreadRises = defineTopic({
     {
       id: "carbon-dioxide",
       term: { en: "carbon dioxide", vi: "khí carbon dioxide" },
-      explanation: { en: "The gas that puffs up dough. You breathe it out too.", vi: "Khí làm bột phồng lên. Bạn cũng thở ra khí này. Nhiều người còn gọi nó là khí cacbonic." },
+      explanation: { en: "The gas that puffs up dough. You breathe it out too.", vi: "Khí làm bột phồng lên. Bạn cũng thở ra khí này. Nhiều người còn gọi nó là khí carbonic." },
     },
     {
       id: "gluten",

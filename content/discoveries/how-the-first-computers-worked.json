@@ -1,0 +1,209 @@
+{
+  "slug": "how-the-first-computers-worked",
+  "category": "history",
+  "color": "night",
+  "icon": "💻",
+  "title": {
+    "en": "When One Computer Filled a Room",
+    "vi": "Khi một máy tính to bằng cả căn phòng"
+  },
+  "hook": {
+    "en": "It weighed as much as five elephants and was full of glowing glass tubes.",
+    "vi": "Nó nặng bằng năm con voi, bên trong đầy những bóng thủy tinh sáng rực."
+  },
+  "search": {
+    "en": [
+      "ENIAC",
+      "Colossus",
+      "Zuse Z3",
+      "vacuum tube",
+      "programmers",
+      "electronics",
+      "1940s",
+      "giant machine"
+    ],
+    "vi": [
+      "ENIAC",
+      "Colossus",
+      "Zuse Z3",
+      "đèn điện tử",
+      "lập trình viên",
+      "điện tử",
+      "thập niên 1940",
+      "cỗ máy khổng lồ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An old photo: a man and a woman work at ENIAC, a computer whose panels of switches and cables cover the walls of a room",
+      "vi": "Ảnh cũ: một người đàn ông và một người phụ nữ làm việc bên máy ENIAC, những bảng công tắc và dây cáp phủ kín các bức tường"
+    },
+    "credit": "U.S. Army",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1945 a giant computer could do 5,000 sums in a second. How long could it take to set it up for a new job?",
+      "vi": "Năm 1945, một máy tính khổng lồ làm được 5.000 phép cộng mỗi giây. Chuẩn bị cho nó một việc mới có thể mất bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "Only a few seconds",
+        "vi": "Chỉ vài giây"
+      },
+      {
+        "en": "About one hour",
+        "vi": "Khoảng một giờ"
+      },
+      {
+        "en": "Several days",
+        "vi": "Mấy ngày liền"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "People had to walk along the machine, plug in cables and turn switches by hand. That was slow work.",
+      "vi": "Người ta phải đi dọc cỗ máy, cắm từng sợi cáp và vặn từng công tắc bằng tay. Việc đó rất lâu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, a computer called ENIAC was as big as a room. It had no screen, no mouse and no chips. Inside, thousands of glass tubes glowed.\n\nENIAC was very fast. It could do 5,000 sums in one second!\n\nBut to give it a new job, people had to plug in cables and turn switches by hand. That could take days. Six women worked out how to do it. Every day or two a tube burned out, and somebody had to find it.",
+      "explorer": "Imagine a computer 30 meters long. You could not carry it. You could only walk along it.\n\nENIAC was finished in Philadelphia, in the USA, in 1945. It weighed about 27 tons. Instead of tiny chips it had 18,000 vacuum tubes. A vacuum tube looks a bit like a light bulb. It can switch electricity on and off much faster than any moving part.\n\nThere was no keyboard and no program to load. To change the job, people moved cables and turned switches, and that could take days. Six women who were very good at math did this work. They had to learn how the machine worked by studying its plans.\n\nThe tubes got hot and broke. Later about one failed every two days, and the team learned to find the bad one within 15 minutes.",
+      "adult": "A modern computer hides its work inside a chip. In the first ones, you could stand and watch it.\n\nThe basic part is a switch that is either on or off. In 1941, Konrad Zuse in Berlin finished the Z3, which used 2,600 relays, small metal switches that click open and shut. It worked, but metal takes time to move. The Z3 ran at 5 to 10 steps a second.\n\nA vacuum tube has nothing that needs to move. It steers a stream of electrons through empty space. With tubes, ENIAC could add 5,000 times a second. The price was heat, 150 kilowatts of electricity, and tubes that burned out.\n\nENIAC was not really told what to do, it was wired to do it. A program was a pattern of cables and switch settings. Working it out on paper was hard, and setting it up could take days. The job fell to Kay McNulty, Jean Jennings, Betty Snyder, Marlyn Wescoff, Frances Bilas and Ruth Lichterman. They got to know the machine so well that they could often name the broken tube. For decades the wider world hardly knew their names.\n\nThe next big step was to keep the program in the machine's own memory, like the numbers. A small computer in Manchester, nicknamed the Baby, did that in 1948. After that, changing the job no longer meant changing the wires.",
+      "deep_dive": "Which computer was the first? The answer depends on the words you put before “computer”.\n\nZuse's Z3 of 1941 was programmable and automatic, but it was built from relays, not electronics. The British Colossus, which attacked coded messages from early 1944, was electronic and could be partly programmed, but it was made for one kind of task. ENIAC, finished in 1945, was electronic, programmable and general-purpose. The Manchester Baby ran a program from its own electronic memory on June 21, 1948. Each of them has a fair claim, and each lacks something.\n\nFor a long time the story had a hole in it, because one part was secret. Most Colossus machines were taken to pieces after the war, their engineer Tommy Flowers was ordered to destroy his records, and the public learned about them only in the 1970s. The Z3 had been destroyed in an air raid on Berlin in 1943.\n\nENIAC also shows how strange early designs could be. It did not count in twos, as computers do now. It counted in tens. Each digit was held by a ring of ten electronic stages, and pulses moved the “on” position around it, much like the wheel in a mechanical counter. Storing one digit took 36 tubes. Twenty units could each hold one ten-digit number. A full-length text message would not fit in that.\n\nReliability was the great worry: with 18,000 tubes, something was always about to fail. The engineers ran the tubes well below their limits. Most failures came while the machine was warming up or cooling down. The longest run without a fault, in 1954, was 116 hours.\n\nENIAC was paid for by the U.S. Army, which wanted tables for its guns. It worked until 1955. The Baby's idea lasted longer: in nearly every computer today, the program sits in memory next to the data. Changing its job takes no cables, only new numbers."
+    },
+    "vi": {
+      "kids": "Ngày trước, có một chiếc máy tính tên là ENIAC to bằng cả căn phòng. Nó không có màn hình, không có chuột, cũng chẳng có con chip nào. Bên trong, hàng nghìn bóng thủy tinh sáng lên.\n\nENIAC rất nhanh. Mỗi giây nó làm được 5.000 phép cộng!\n\nNhưng muốn giao việc mới cho nó, người ta phải cắm dây cáp và vặn công tắc bằng tay. Có khi mất mấy ngày. Sáu người phụ nữ đã tìm ra cách làm. Cứ một hai ngày lại có một bóng bị cháy, và phải có người đi tìm.",
+      "explorer": "Hãy tưởng tượng một máy tính dài 30 mét. Bạn không thể xách nó đi. Bạn chỉ có thể đi bộ dọc theo nó.\n\nENIAC hoàn thành năm 1945 ở Philadelphia, nước Mỹ. Nó nặng khoảng 27 tấn. Thay cho những con chip tí hon, nó có 18.000 đèn điện tử. Đèn điện tử trông hơi giống bóng đèn. Nó đóng và ngắt dòng điện nhanh hơn nhiều so với mọi bộ phận phải chuyển động.\n\nMáy không có bàn phím, cũng không có chương trình để tải vào. Muốn đổi việc, người ta phải đổi dây cáp và vặn công tắc, có khi mất mấy ngày. Sáu người phụ nữ rất giỏi toán làm việc này. Họ phải nghiên cứu các bản vẽ để hiểu cỗ máy hoạt động ra sao.\n\nĐèn nóng lên rồi hỏng. Về sau, khoảng hai ngày lại có một bóng cháy, và cả nhóm học được cách tìm ra nó trong vòng 15 phút.",
+      "adult": "Máy tính ngày nay giấu công việc của mình trong con chip. Còn với những chiếc đầu tiên, bạn có thể đứng nhìn nó làm.\n\nBộ phận cơ bản là một công tắc, hoặc bật hoặc tắt. Năm 1941, Konrad Zuse ở Berlin hoàn thành máy Z3, dùng 2.600 rơ le, tức là những công tắc kim loại nhỏ đóng mở lách cách. Máy chạy được, nhưng kim loại cần thời gian để dịch chuyển. Z3 chỉ đi được 5 đến 10 bước mỗi giây.\n\nĐèn điện tử thì không có gì phải dịch chuyển. Nó điều khiển một dòng electron bay qua khoảng chân không. Nhờ đèn điện tử, ENIAC cộng được 5.000 lần mỗi giây. Đổi lại, nó tỏa nhiệt, ngốn 150 kilôoát điện và hay cháy bóng.\n\nNgười ta không ra lệnh cho ENIAC, mà nối dây để nó làm đúng việc ấy. Một chương trình là cả một sơ đồ dây cáp và công tắc. Nghĩ ra trên giấy đã khó, lắp vào máy lại có thể mất mấy ngày. Việc đó thuộc về Kay McNulty, Jean Jennings, Betty Snyder, Marlyn Wescoff, Frances Bilas và Ruth Lichterman. Họ hiểu cỗ máy đến mức nhiều khi chỉ ra được đúng bóng đèn bị hỏng. Vậy mà suốt mấy chục năm, bên ngoài hầu như không ai biết tên họ.\n\nBước tiến lớn tiếp theo là cất chương trình ngay trong bộ nhớ của máy, giống như cất các con số. Năm 1948, một máy tính nhỏ ở Manchester có biệt danh Baby đã làm được. Từ đó, đổi việc không còn nghĩa là đổi dây.",
+      "deep_dive": "Máy tính nào là máy đầu tiên? Câu trả lời tùy vào những chữ bạn thêm vào sau hai tiếng “máy tính”.\n\nZ3 của Zuse, năm 1941, lập trình được và chạy tự động, nhưng làm bằng rơ le chứ không phải linh kiện điện tử. Colossus của Anh, dùng để giải các bức điện mật từ đầu năm 1944, là máy điện tử và lập trình được phần nào, nhưng chỉ sinh ra cho một loại việc. ENIAC, hoàn thành năm 1945, vừa là máy điện tử, vừa lập trình được, vừa làm được nhiều loại việc. Còn Baby ở Manchester chạy chương trình từ bộ nhớ điện tử của chính nó vào ngày 21 tháng 6 năm 1948. Máy nào cũng có lý do để nhận mình là đầu tiên, và máy nào cũng còn thiếu một điều gì đó.\n\nSuốt một thời gian dài, câu chuyện này bị thiếu một mảng, vì có phần được giữ kín. Sau chiến tranh, phần lớn các máy Colossus bị tháo rời. Kỹ sư Tommy Flowers được lệnh hủy hết hồ sơ của mình, và mãi đến thập niên 1970 công chúng mới biết đến chúng. Còn Z3 đã bị phá hủy trong một trận ném bom xuống Berlin năm 1943.\n\nENIAC cũng cho thấy những thiết kế thời đầu lạ lùng đến mức nào. Nó không đếm theo hệ hai như máy tính bây giờ mà đếm theo hệ mười. Mỗi chữ số được giữ bởi một vòng gồm mười nấc điện tử. Các xung điện đẩy vị trí “bật” chạy quanh vòng, giống bánh xe trong đồng hồ đếm cơ học. Giữ một chữ số tốn 36 bóng đèn. Có hai mươi khối, mỗi khối giữ được một số có mười chữ số. Chừng ấy chưa đủ chỗ cho một tin nhắn dài.\n\nNỗi lo lớn nhất là độ bền: với 18.000 bóng đèn, lúc nào cũng có thứ sắp hỏng. Các kỹ sư cho đèn chạy thấp hơn nhiều so với giới hạn của chúng. Phần lớn sự cố xảy ra khi máy đang nóng lên hoặc nguội đi. Lần chạy lâu nhất không trục trặc, năm 1954, kéo dài 116 giờ.\n\nENIAC do quân đội Mỹ trả tiền, vì họ cần các bảng tính cho pháo. Nó làm việc đến năm 1955. Ý tưởng của Baby thì sống lâu hơn: trong gần như mọi máy tính ngày nay, chương trình nằm trong bộ nhớ, ngay cạnh dữ liệu. Muốn đổi việc, không cần dây cáp nào, chỉ cần những con số mới."
+    }
+  },
+  "didYouKnow": {
+    "en": "In the 1990s, students made a copy of ENIAC on one chip. The computer that once filled a room now fit in a hand.",
+    "vi": "Vào thập niên 1990, một nhóm sinh viên làm lại ENIAC trên một con chip. Chiếc máy từng choán cả căn phòng nay nằm gọn trong lòng bàn tay."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "vacuum tube",
+        "vi": "đèn điện tử"
+      },
+      "meaning": {
+        "en": "A glass tube that switches electricity on and off",
+        "vi": "Bóng thủy tinh dùng để đóng ngắt dòng điện"
+      }
+    },
+    {
+      "term": {
+        "en": "program",
+        "vi": "chương trình"
+      },
+      "meaning": {
+        "en": "A list of steps that tells a computer what to do",
+        "vi": "Danh sách các bước chỉ cho máy tính biết phải làm gì"
+      }
+    },
+    {
+      "term": {
+        "en": "memory",
+        "vi": "bộ nhớ"
+      },
+      "meaning": {
+        "en": "The part of a computer that keeps numbers and programs",
+        "vi": "Phần của máy tính dùng để giữ các con số và chương trình"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What glowed inside ENIAC?",
+        "vi": "Thứ gì sáng lên bên trong ENIAC?"
+      },
+      "choices": [
+        {
+          "en": "Glass tubes",
+          "vi": "Bóng thủy tinh"
+        },
+        {
+          "en": "Tiny candles",
+          "vi": "Nến tí hon"
+        },
+        {
+          "en": "Fireflies",
+          "vi": "Đom đóm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "ENIAC had 18,000 vacuum tubes. They did the work that chips do today.",
+        "vi": "ENIAC có 18.000 đèn điện tử. Chúng làm công việc mà ngày nay con chip làm."
+      }
+    },
+    {
+      "question": {
+        "en": "Who worked out how to give ENIAC its jobs?",
+        "vi": "Ai đã tìm ra cách giao việc cho ENIAC?"
+      },
+      "choices": [
+        {
+          "en": "A clever robot",
+          "vi": "Một chú robot thông minh"
+        },
+        {
+          "en": "Six women",
+          "vi": "Sáu người phụ nữ"
+        },
+        {
+          "en": "A class of children",
+          "vi": "Một lớp học sinh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They studied the plans of the machine and found out which cables and switches to use.",
+        "vi": "Họ nghiên cứu bản vẽ của máy rồi tìm ra phải dùng sợi cáp nào, công tắc nào."
+      }
+    }
+  ],
+  "related": [
+    "how-computers-count-in-two",
+    "how-computer-chips-are-made",
+    "who-was-alan-turing",
+    "how-enigma-was-broken"
+  ],
+  "sources": [
+    {
+      "title": "ENIAC, Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/birth-of-the-computer/4/78"
+    },
+    {
+      "title": "The Modern History of Computing, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/computing-history/"
+    },
+    {
+      "title": "Colossus, The National Museum of Computing",
+      "url": "https://www.tnmoc.org/colossus"
+    },
+    {
+      "title": "ENIAC, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ENIAC"
+    },
+    {
+      "title": "Z3 (computer), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Z3_(computer)"
+    },
+    {
+      "title": "Colossus computer, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Colossus_computer"
+    },
+    {
+      "title": "Manchester Baby, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Manchester_Baby"
+    }
+  ]
+}

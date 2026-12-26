@@ -1,0 +1,195 @@
+{
+  "slug": "why-milk-is-white",
+  "category": "science",
+  "color": "sky",
+  "icon": "🥛",
+  "title": {
+    "en": "Why is milk white?",
+    "vi": "Vì sao sữa màu trắng?"
+  },
+  "hook": {
+    "en": "Cows eat green grass and drink clear water. What comes out is neither.",
+    "vi": "Bò ăn cỏ xanh, uống nước trong. Vậy mà thứ chảy ra chẳng xanh cũng chẳng trong."
+  },
+  "search": {
+    "en": [
+      "cow",
+      "dairy",
+      "cream",
+      "butter",
+      "light",
+      "yogurt",
+      "drink"
+    ],
+    "vi": [
+      "con bò",
+      "bơ",
+      "kem",
+      "ánh sáng",
+      "sữa chua",
+      "sữa tươi",
+      "đồ uống"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A glass and a pitcher of milk on a striped cloth, with sunflowers behind",
+      "vi": "Cốc và bình sữa đặt trên tấm khăn kẻ sọc, phía sau là hoa hướng dương"
+    },
+    "credit": "Couleur",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milk-2474993_1920.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "When nearly all the fat is taken out, milk gets a slight tint. Which color?",
+      "vi": "Khi lấy gần hết chất béo ra, sữa hơi ngả sang một màu. Màu nào?"
+    },
+    "choices": [
+      {
+        "en": "Purple",
+        "vi": "Màu tím"
+      },
+      {
+        "en": "Blue",
+        "vi": "Màu lam"
+      },
+      {
+        "en": "Green",
+        "vi": "Màu lục"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Without the big fat drops, mostly tiny balls are left, and they throw back blue light best.",
+      "vi": "Khi không còn các giọt béo to, sữa chủ yếu còn những viên tí hon, và chúng hắt ánh sáng xanh dương (màu lam) mạnh nhất."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Milk is mostly water. Water is clear. So why can't you see through milk?\n\nTiny drops of fat and even tinier balls float in it. Nobody could count them all. When light falls into the milk, it bumps into one ball, then the next and the next. It flies back out all over the place.\n\nAll the colors of light come back to your eye together. And all the colors together look white!\n\nSnow and clouds do the same trick. In milk with little fat, the white has a touch of blue.",
+      "explorer": "Sunlight looks white, but it is a mixture of all colors. A red apple swallows most of them and sends back red. Milk swallows almost nothing. It sends back everything, and that is why it looks white.\n\nTwo kinds of tiny things do the work. The larger ones are drops of fat, a few thousandths of a millimeter in size. The smaller ones are balls of protein, and about ten thousand of them in a row would make only one millimeter. Both throw the light around until it comes out again.\n\nSometimes milk is not pure white. If cows eat a lot of fresh grass, they take in the same yellow-orange substance that is found in carrots. It dissolves in the fat. So the milk looks a little creamier, and the butter turns yellow. In winter, on hay, the butter is paler.",
+      "adult": "If you let fresh milk stand, a yellowish layer of cream collects at the top. Fat is lighter than water, and the drops slowly float upward. The milk below becomes thinner and a little bluish.\n\nThat is why most milk is homogenized. A machine presses it through very narrow gaps. This breaks up the fat drops, from two to four thousandths of a millimeter to about 0.4. Such small drops stay evenly spread, and they hardly rise any more.\n\nThe other particles are called casein micelles. Each is a ball of thousands of protein molecules, held together with the help of calcium phosphate. It is a clever package: in this way, milk can carry much more calcium than plain water could, and a calf needs it for its bones. The micelles make milk white even when there is almost no fat left in it.\n\nIf milk turns sour, the balls stick together in clumps, and yogurt, curd or cheese can be made from it. A greenish-yellow liquid may be left over. Its color comes from vitamin B2, which was in the milk the whole time. The white had simply covered it up.",
+      "deep_dive": "White is not a pigment here. If you could take the ingredients of milk apart, you would find no white dye anywhere. The color is made only by light, water and the size of the particles.\n\nWhenever light passes from water into a particle of fat or protein, it is bent and deflected. This is called scattering. How strongly it happens depends on the size. Particles that are much smaller than the wavelength of light scatter blue more strongly than red. This also makes the sky blue. Larger ones, such as fat drops, scatter all colors about equally well. In whole milk, light meets so many particles that practically everything comes back. So the small differences between the colors vanish.\n\nYou can see it for yourself. Stir a little milk into a tall glass of water in a dark room and shine a flashlight through it. From the side, the liquid looks bluish. But the light that makes it straight through has lost some of its blue, and looks yellowish to pink. It is the same reason why the Sun is red in the evening: its light has a long way through the air behind it.\n\nThe same principle makes many other things white. Snow is made of clear ice crystals, a cloud of clear water droplets. They do not swallow any color either, but send the light off in all directions.\n\nSo something white does not need to contain anything white. It is enough if it contains many small, clear things that do not let light go straight on."
+    },
+    "vi": {
+      "kids": "Sữa phần lớn là nước. Nước thì trong. Vậy sao ta không nhìn xuyên qua sữa được?\n\nTrong sữa có những giọt béo tí hon và những viên còn tí hon hơn trôi lơ lửng. Nhiều đến mức không đếm nổi. Ánh sáng rơi vào sữa thì đụng viên này, rồi viên kia, viên kia nữa. Nó bật ra khắp mọi hướng.\n\nTất cả các màu của ánh sáng cùng quay về mắt bạn. Mà mọi màu gộp lại thì thành màu trắng!\n\nTuyết và mây cũng trắng nhờ mẹo ấy. Sữa ít béo thì màu trắng hơi pha chút xanh dương.",
+      "explorer": "Ánh nắng trông trắng, nhưng thật ra là mọi màu trộn lại. Quả táo đỏ “nuốt” gần hết các màu và chỉ trả lại màu đỏ. Sữa thì hầu như chẳng nuốt gì. Nó trả lại tất cả, nên trông trắng.\n\nCó hai loại hạt nhỏ xíu làm việc này. Loại to là các giọt béo, cỡ vài phần nghìn milimét. Loại nhỏ là các viên chất đạm, khoảng mười nghìn viên xếp thành hàng mới dài được một milimét. Cả hai hắt ánh sáng qua lại cho đến khi nó thoát ra ngoài.\n\nCó khi sữa không trắng tinh. Nếu bò ăn nhiều cỏ tươi, chúng nhận được chất màu vàng cam giống trong củ cà rốt. Chất này tan trong chất béo. Vì thế sữa hơi ngà, còn bơ thì vàng. Mùa đông, bò ăn cỏ khô, bơ nhạt màu hơn.",
+      "adult": "Để yên sữa tươi mới vắt, bạn sẽ thấy một lớp kem hơi vàng nổi lên trên. Chất béo nhẹ hơn nước, nên các giọt béo từ từ nổi lên. Phần sữa bên dưới loãng hơn và hơi xanh.\n\nVì thế phần lớn sữa bán ngoài cửa hàng đã được đồng hóa. Máy ép sữa qua những khe rất hẹp. Các giọt béo vỡ nhỏ ra, từ hai đến bốn phần nghìn milimét còn khoảng 0,4 phần nghìn. Giọt nhỏ như vậy phân bố đều trong sữa và hầu như không nổi lên nữa.\n\nLoại hạt còn lại có tên là micelle casein. Mỗi viên gồm hàng nghìn phân tử chất đạm, gắn với nhau nhờ calcium phosphate. Đó là một cách đóng gói khéo léo: nhờ vậy, sữa chở được nhiều calcium hơn hẳn nước thường, mà bê con thì cần calcium để làm xương. Chính các viên này khiến sữa vẫn trắng ngay cả khi gần như không còn chất béo.\n\nKhi sữa chua đi, các viên dính lại thành cục, và người ta làm được sữa chua hay phô mai. Có khi còn lại một thứ nước màu vàng hơi xanh. Màu ấy là của vitamin B2, vốn vẫn có sẵn trong sữa. Chỉ là màu trắng đã che nó đi.",
+      "deep_dive": "Màu trắng ở đây không phải do chất màu nào cả. Nếu tách riêng từng thành phần của sữa, bạn sẽ không tìm thấy chất nhuộm trắng. Màu này chỉ do ánh sáng, nước và kích thước của các hạt tạo nên.\n\nMỗi khi ánh sáng đi từ nước vào một hạt chất béo hay chất đạm, nó bị bẻ cong và lệch hướng. Hiện tượng này gọi là tán xạ. Mạnh hay yếu là tùy vào kích thước hạt. Hạt nhỏ hơn nhiều so với bước sóng ánh sáng thì tán xạ màu xanh dương mạnh hơn màu đỏ. Bầu trời xanh cũng vì lẽ ấy. Hạt to hơn, như giọt béo, tán xạ mọi màu gần như nhau. Trong sữa nguyên kem, ánh sáng gặp nhiều hạt đến mức hầu như tất cả đều quay trở ra. Những khác biệt nhỏ giữa các màu vì thế mất đi.\n\nBạn có thể tự xem. Trong phòng tối, khuấy một chút sữa vào cốc nước cao rồi chiếu đèn pin xuyên qua. Nhìn từ bên cạnh, nước hơi xanh. Còn ánh sáng đi thẳng qua cốc đã mất bớt màu xanh, nên trông vàng vàng hoặc hơi hồng. Mặt Trời buổi chiều đỏ cũng vì vậy: ánh sáng của nó đã đi một quãng dài trong không khí.\n\nNguyên lý ấy làm nhiều thứ khác có màu trắng. Tuyết gồm những tinh thể băng trong suốt, còn mây gồm những giọt nước trong suốt. Chúng cũng không nuốt màu nào, chỉ hắt ánh sáng đi khắp mọi hướng.\n\nVậy một thứ màu trắng không nhất thiết phải chứa cái gì màu trắng. Chỉ cần nó có thật nhiều hạt nhỏ trong suốt không cho ánh sáng đi thẳng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Butter is often yellower in summer. Fresh grass contains a lot of the substance that also makes carrots orange.",
+    "vi": "Mùa hè, bơ thường vàng hơn. Cỏ tươi có nhiều chất vốn cũng làm củ cà rốt có màu cam."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fat",
+        "vi": "chất béo"
+      },
+      "meaning": {
+        "en": "The oily part of food, as in butter and cream.",
+        "vi": "Phần béo trong thức ăn, như trong bơ và kem."
+      }
+    },
+    {
+      "term": {
+        "en": "scatter",
+        "vi": "tán xạ"
+      },
+      "meaning": {
+        "en": "To throw light off in many directions.",
+        "vi": "Hắt ánh sáng ra nhiều hướng."
+      }
+    },
+    {
+      "term": {
+        "en": "protein",
+        "vi": "chất đạm"
+      },
+      "meaning": {
+        "en": "A building block of the body, found in milk and eggs.",
+        "vi": "Chất xây dựng cơ thể, có trong sữa và trứng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why can't you see through milk?",
+        "vi": "Vì sao ta không nhìn xuyên qua sữa được?"
+      },
+      "choices": [
+        {
+          "en": "It is as thick as honey",
+          "vi": "Vì sữa đặc như mật ong"
+        },
+        {
+          "en": "White paint is mixed into it",
+          "vi": "Vì có pha màu trắng"
+        },
+        {
+          "en": "Tiny balls throw light back",
+          "vi": "Vì hạt nhỏ hắt ánh sáng ra"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Light bumps into them again and again.",
+        "vi": "Ánh sáng đụng vào chúng hết lần này đến lần khác."
+      }
+    },
+    {
+      "question": {
+        "en": "What else is white in the same way as milk?",
+        "vi": "Thứ gì cũng trắng theo cách giống sữa?"
+      },
+      "choices": [
+        {
+          "en": "Snow",
+          "vi": "Tuyết"
+        },
+        {
+          "en": "A mirror",
+          "vi": "Gương soi"
+        },
+        {
+          "en": "Rain",
+          "vi": "Mưa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Snow also sends all the colors back.",
+        "vi": "Tuyết cũng hắt trả mọi màu."
+      }
+    }
+  ],
+  "related": [
+    "why-the-sky-is-blue",
+    "why-eggs-turn-solid",
+    "how-oil-and-water-meet",
+    "what-is-watermelon-snow"
+  ],
+  "sources": [
+    {
+      "title": "McGill University: Why is milk white and not green?",
+      "url": "https://www.mcgill.ca/oss/article/general-science-you-asked/why-milk-white-and-not-green-grass"
+    },
+    {
+      "title": "Fonterra: Why is milk white?",
+      "url": "https://www.fonterra.com/why-is-milk-white"
+    },
+    {
+      "title": "Wikipedia: Milk",
+      "url": "https://en.wikipedia.org/wiki/Milk"
+    },
+    {
+      "title": "Wikipedia: White",
+      "url": "https://en.wikipedia.org/wiki/White"
+    }
+  ]
+}

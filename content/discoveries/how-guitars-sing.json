@@ -1,0 +1,195 @@
+{
+  "slug": "how-guitars-sing",
+  "category": "science",
+  "color": "ember",
+  "icon": "🎸",
+  "title": {
+    "en": "How do guitars sing?",
+    "vi": "Đàn ghi-ta ngân lên thế nào?"
+  },
+  "hook": {
+    "en": "Six strings are enough for a lullaby, a rock song and a whole orchestra of notes.",
+    "vi": "Chỉ sáu dây đàn mà chơi được bài hát ru, nhạc rock và biết bao nốt nhạc."
+  },
+  "search": {
+    "en": [
+      "music",
+      "strings",
+      "instrument",
+      "chords",
+      "song",
+      "wood",
+      "rock music"
+    ],
+    "vi": [
+      "âm nhạc",
+      "dây đàn",
+      "nhạc cụ",
+      "bài hát",
+      "cải lương",
+      "hợp âm"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a wooden guitar with music notes floating around it",
+      "vi": "Hình vẽ: cây đàn ghi-ta gỗ, xung quanh có những nốt nhạc bay lên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Which part of a wooden guitar makes most of the sound that you hear?",
+      "vi": "Phần nào của cây đàn gỗ tạo ra phần lớn âm thanh bạn nghe?"
+    },
+    "choices": [
+      {
+        "en": "The body's thin wooden top",
+        "vi": "Mặt gỗ mỏng của thùng đàn"
+      },
+      {
+        "en": "The strings themselves",
+        "vi": "Chính sáu dây đàn ấy"
+      },
+      {
+        "en": "The long neck",
+        "vi": "Cần đàn dài"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Strings are so thin that they slip through the air. The big wooden top pushes much more air.",
+      "vi": "Dây đàn quá mảnh nên cứ lách qua không khí. Mặt gỗ rộng đẩy được nhiều không khí hơn hẳn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Pluck a string. It trembles so fast that it looks blurry. But a string is thin. By itself it is very quiet.\n\nThe string shakes a small piece of wood, the bridge. The bridge shakes the big, thin top of the guitar. Now a large piece of wood pushes the air back and forth. That is what you hear!\n\nThick strings tremble slowly and sound low. Thin ones tremble fast and sound high. If you press a string down, the part that swings gets shorter, and the note gets higher.",
+      "explorer": "Put your hand flat on a guitar while someone plays. You feel the wood tingling. It moves only a tiny bit, too little to see, but it does so many times per second. The A string swings 110 times in one second, the highest open string about 330 times.\n\nFour things decide how high a string sounds: how heavy it is, how tightly it is stretched, how long the swinging part is, and how it swings. With the pegs, players change the tension. Tighter means higher. With their fingers, they shorten the string. The metal bars on the neck, called frets, show where. If only half of the string is left to swing, it swings twice as fast. The note is then one octave higher.\n\nAnd what is the hole for? The air inside the body swings as well. You know this from an empty bottle: blow over its mouth, and it hums. This mostly helps the low notes.",
+      "adult": "An electric guitar without an amplifier makes hardly any noise. That shows how little the strings can do alone. An acoustic guitar carries its amplifier with it, and it is made of wood.\n\nThis wooden box does not create any energy. All of it comes from the finger that plucked the string. The body only makes sure that the energy is passed on to the air more quickly. The string pulls and pushes at the bridge, and the bridge moves the top plate. In many guitars this is made of spruce and is only about 2.5 millimeters thick. Its surface is large, so it moves a lot of air.\n\nAt the same time, the plate has to hold out, for the strings pull at it with great force. That is why there are thin wooden braces on the inside. They also influence how the plate swings.\n\nThe sides hardly swing at all. The back usually rests against the player's body. You can find out for yourself what the hole does: play the low open strings and slowly push a piece of cardboard over it. The bass becomes thinner at once.\n\nIn Vietnam, there is a special guitar for cải lương theater. The wood between its frets is hollowed out. The player can press the strings deep down, so that the notes slide and tremble like a voice.",
+      "deep_dive": "A plucked string does not swing in just one way. It swings as a whole, but at the same time in halves, in thirds, in quarters and so on. Every part adds its own tone. The low A of a guitar contains not only 110 vibrations per second but also 220, 330, 440 and more. The lowest of them determines the pitch. The mixture of the others gives the sound its color.\n\nThe player controls this mixture. If you pluck near the bridge, the string gets a sharp bend, and many high tones are created: it sounds bright and hard. Above the hole it sounds rounder. If you touch the string lightly in the exact middle, you silence all the parts that need to move there. What remains is a clear tone one octave higher. Guitarists call it a harmonic.\n\nThe body has favorites, too. The air inside is springy. If a little of it is pushed in through the hole, the pressure rises and drives it out again, and it shoots a little past its goal. So it swings back and forth like a weight on a spring. This is called Helmholtz resonance, and on many guitars it lies somewhere between the low F sharp and A. The wooden top has its strongest resonance about an octave higher. Notes close to these points come out especially full.\n\nIf you sprinkle fine sand on a guitar top and make it vibrate with a pure tone, the sand jumps away from the places that swing and gathers along the lines that stay at rest. For every resonance, a different pattern appears. They are called Chladni figures, and instrument makers use them to test their wood."
+    },
+    "vi": {
+      "kids": "Gảy thử một dây đàn. Nó rung nhanh đến mức nhìn nhòe đi. Nhưng dây đàn rất mảnh. Nó hầu như không đẩy được không khí, nên tự nó kêu rất nhỏ.\n\nDây làm rung một miếng gỗ nhỏ gọi là ngựa đàn. Ngựa đàn lại làm rung mặt đàn rộng và mỏng. Thế là cả một mảng gỗ lớn đẩy không khí qua lại. Đó là thứ bạn nghe thấy!\n\nDây to rung chậm, tiếng trầm. Dây nhỏ rung nhanh, tiếng cao. Bấm ngón tay lên dây, phần dây rung ngắn lại, và nốt nhạc cao hơn.",
+      "explorer": "Áp lòng bàn tay lên cây đàn khi có người đang chơi. Bạn sẽ thấy gỗ rung tê tê. Nó chỉ nhúc nhích một chút xíu, mắt không thấy được, nhưng rất nhiều lần mỗi giây. Dây La rung 110 lần trong một giây, còn dây buông cao nhất rung khoảng 330 lần.\n\nBốn điều quyết định tiếng dây cao hay thấp: dây nặng bao nhiêu, căng đến đâu, phần rung dài bao nhiêu và nó rung kiểu nào. Người chơi vặn khóa đàn để đổi độ căng. Căng hơn thì cao hơn. Họ dùng ngón tay làm phần dây rung ngắn lại. Những thanh kim loại trên cần đàn, gọi là phím, cho biết phải bấm ở đâu. Nếu chỉ còn nửa dây rung, nó rung nhanh gấp đôi. Nốt nhạc khi đó cao hơn một quãng tám.\n\nCòn cái lỗ tròn để làm gì? Không khí trong thùng đàn cũng rung, như không khí trong chai khi bạn thổi ngang miệng chai. Nó giúp các nốt trầm nhiều nhất.",
+      "adult": "Đàn ghi-ta điện không cắm loa thì tiếng nhỏ xíu. Như vậy đủ biết một mình dây đàn làm được ít thế nào. Đàn ghi-ta thùng mang sẵn bộ khuếch đại bên mình, và bộ ấy làm bằng gỗ.\n\nChiếc thùng gỗ này không tạo ra năng lượng. Tất cả năng lượng đến từ ngón tay gảy dây. Thùng đàn chỉ giúp năng lượng truyền sang không khí nhanh hơn. Dây kéo và đẩy ngựa đàn, ngựa đàn làm mặt đàn chuyển động. Ở nhiều cây đàn, mặt đàn làm bằng gỗ vân sam và chỉ dày khoảng 2,5 milimét. Bề mặt của nó rộng, nên kéo theo được nhiều không khí.\n\nCùng lúc đó, mặt đàn phải chịu được sức kéo rất mạnh của dây. Vì vậy bên trong có những thanh gỗ mảnh để đỡ. Chúng cũng ảnh hưởng đến cách mặt đàn rung.\n\nHai bên hông hầu như không rung. Mặt sau thường tựa vào người chơi. Bạn có thể tự tìm hiểu cái lỗ tròn làm gì: gảy các dây trầm rồi từ từ đẩy miếng bìa che lỗ lại. Tiếng trầm mỏng đi ngay.\n\nViệt Nam có một loại ghi-ta đặc biệt dùng trong cải lương: ghi-ta phím lõm. Phần gỗ giữa các phím được khoét sâu xuống. Người chơi nhấn dây thật sâu, làm nốt nhạc luyến láy và rung lên, nghe gần như giọng người.",
+      "deep_dive": "Dây đàn được gảy không chỉ rung theo một kiểu. Nó rung cả dây, nhưng đồng thời cũng rung theo từng nửa, từng phần ba, từng phần tư và cứ thế. Mỗi phần góp thêm âm của mình. Nốt La trầm của ghi-ta không chỉ có 110 dao động mỗi giây, mà còn có 220, 330, 440 và hơn nữa. Âm thấp nhất quyết định độ cao của nốt. Hỗn hợp các âm còn lại tạo nên màu sắc của tiếng đàn.\n\nNgười chơi điều khiển được hỗn hợp ấy. Gảy gần ngựa đàn, dây bị gấp nhọn, sinh ra nhiều âm cao: tiếng sáng và cứng. Gảy phía trên lỗ tròn, tiếng tròn hơn. Nếu chạm nhẹ vào đúng giữa dây, bạn làm tắt mọi phần cần chuyển động ở chỗ đó. Còn lại một âm trong trẻo, cao hơn một quãng tám. Người chơi ghi-ta gọi đó là âm bồi.\n\nThùng đàn cũng có những nốt mình thích. Không khí bên trong có tính đàn hồi. Khi một ít không khí bị đẩy vào qua lỗ, áp suất tăng và đẩy nó trở ra, rồi nó lại vọt quá đà một chút. Cứ thế nó dao động qua lại như quả nặng treo trên lò xo. Đó là cộng hưởng Helmholtz, và ở nhiều cây đàn, nó nằm đâu đó giữa nốt Fa thăng trầm và La trầm. Mặt gỗ có cộng hưởng mạnh nhất ở khoảng một quãng tám cao hơn. Những nốt gần các điểm ấy nghe đặc biệt đầy đặn.\n\nNếu rắc cát mịn lên mặt đàn rồi làm nó rung bằng một âm thuần, cát sẽ nhảy khỏi những chỗ đang rung và gom lại dọc theo những đường đứng yên. Mỗi cộng hưởng cho một hoa văn khác. Chúng được gọi là hình Chladni, và thợ làm đàn dùng chúng để kiểm tra gỗ."
+    }
+  },
+  "didYouKnow": {
+    "en": "When half of a string is held still, the other half swings twice as fast. The note is one octave higher.",
+    "vi": "Nếu chỉ còn một nửa dây đàn rung, nó rung nhanh gấp đôi. Nốt nhạc cao hơn đúng một quãng tám."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "to pluck",
+        "vi": "gảy"
+      },
+      "meaning": {
+        "en": "To pull a string with a finger and let it go.",
+        "vi": "Dùng ngón tay kéo dây rồi thả ra."
+      }
+    },
+    {
+      "term": {
+        "en": "bridge",
+        "vi": "ngựa đàn"
+      },
+      "meaning": {
+        "en": "The small piece of wood where the strings meet the guitar's body.",
+        "vi": "Miếng gỗ nhỏ nơi dây đàn gắn vào thùng đàn."
+      }
+    },
+    {
+      "term": {
+        "en": "octave",
+        "vi": "quãng tám"
+      },
+      "meaning": {
+        "en": "The distance from one note to the next with the same name, such as do to do.",
+        "vi": "Khoảng cách từ một nốt đến nốt cùng tên kế tiếp, như từ đô đến đố."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does a thick string sound?",
+        "vi": "Dây đàn to cho tiếng thế nào?"
+      },
+      "choices": [
+        {
+          "en": "High",
+          "vi": "Tiếng cao"
+        },
+        {
+          "en": "Low",
+          "vi": "Tiếng trầm"
+        },
+        {
+          "en": "Silent",
+          "vi": "Không kêu"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It trembles more slowly than a thin one.",
+        "vi": "Nó rung chậm hơn dây nhỏ."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens when you press a string down on the neck?",
+        "vi": "Bấm dây xuống cần đàn thì điều gì xảy ra?"
+      },
+      "choices": [
+        {
+          "en": "The note gets higher",
+          "vi": "Nốt nhạc cao lên"
+        },
+        {
+          "en": "The note gets lower",
+          "vi": "Nốt nhạc thấp đi"
+        },
+        {
+          "en": "The guitar gets heavier",
+          "vi": "Cây đàn nặng thêm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The part that swings is now shorter.",
+        "vi": "Phần dây rung giờ ngắn hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-music-makes-sound",
+    "how-pianos-make-sound",
+    "how-speakers-make-sound",
+    "how-echoes-work"
+  ],
+  "sources": [
+    {
+      "title": "University of New South Wales: How does a guitar work?",
+      "url": "https://newt.phys.unsw.edu.au/~jw/guitarintro.html"
+    },
+    {
+      "title": "Wikipedia: Acoustic guitar",
+      "url": "https://en.wikipedia.org/wiki/Acoustic_guitar"
+    },
+    {
+      "title": "University of New South Wales: Strings, standing waves and harmonics",
+      "url": "https://newt.phys.unsw.edu.au/jw/strings.html"
+    },
+    {
+      "title": "University of New South Wales: Chladni patterns",
+      "url": "https://newt.phys.unsw.edu.au/jw/chladni.html"
+    },
+    {
+      "title": "Wikipedia: Guitar phím lõm",
+      "url": "https://en.wikipedia.org/wiki/Guitar_ph%C3%ADm_l%C3%B5m"
+    }
+  ]
+}

@@ -8,7 +8,7 @@ export const polynesianWayfinding = defineWonder({
   hook: t("No map, no compass. Can you read the sky, the waves and the birds?", "Không bản đồ, không la bàn. Bạn có đọc được trời, sóng và chim không?"),
   guess: {
     question: t("It is evening, far out at sea. A white tern has finished fishing and flies over your canoe. Where is land?", "Chiều tối, giữa biển khơi. Một chú chim nhàn trắng ăn cá xong bay ngang qua thuyền bạn. Đất liền ở đâu?"),
-    choices: [t("Where the bird came from", "Phía chú chim vừa bay tới"), t("Where the bird is going", "Phía chú chim đang bay đi"), t("The bird can't tell you", "Nhìn chim không biết được")],
+    choices: [t("Where the bird came from", "Phía sau lưng chú chim"), t("Where the bird is going", "Phía chú chim đang bay đi"), t("The bird can't tell you", "Nhìn chim không biết được")],
     correct: 1,
     why: t("White terns fly home to land to sleep. In the evening, follow the bird. In the morning, go the opposite way!", "Chim nhàn trắng bay về đất liền để ngủ. Buổi chiều, hãy đi theo chim. Buổi sáng thì đi ngược lại!"),
   },
@@ -52,7 +52,7 @@ export const polynesianWayfinding = defineWonder({
   prove: [
     {
       question: t("It is early morning. Terns fly out from land to fish. Which way is the island?", "Sáng sớm, đàn chim nhàn từ đảo bay ra biển bắt cá. Hòn đảo ở phía nào?"),
-      choices: [t("Where the birds are going", "Phía đàn chim đang bay đi"), t("Straight up", "Ngay trên đầu"), t("Where the birds came from", "Phía đàn chim vừa bay tới")],
+      choices: [t("Where the birds are going", "Phía đàn chim đang bay đi"), t("Straight up", "Ngay trên đầu"), t("Where the birds came from", "Phía sau lưng đàn chim")],
       correct: 2,
       why: t("In the morning they are leaving home, so home is behind them.", "Buổi sáng chúng rời tổ, nên tổ ở phía sau chúng."),
     },

@@ -285,7 +285,7 @@ export const midAutumnMoonTides = defineTopic({
         tryAtHome: {
           title: "Kéo giãn dây thun thành hai chỗ phồng",
           materials: [
-            "Một dây thun",
+            "Một dây thun (dây chun)",
           ],
           steps: [
             "Giữ sợi dây thun thành hình tròn.",

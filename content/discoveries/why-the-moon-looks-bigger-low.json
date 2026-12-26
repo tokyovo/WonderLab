@@ -1,0 +1,179 @@
+{
+  "slug": "why-the-moon-looks-bigger-low",
+  "category": "strange",
+  "color": "space",
+  "icon": "🌕",
+  "title": {
+    "en": "Why does the low Moon look so big?",
+    "vi": "Vì sao trăng mới mọc trông to thế?"
+  },
+  "hook": {
+    "en": "A giant orange Moon climbs over the rooftops. Later it hangs there, tiny.",
+    "vi": "Vầng trăng cam khổng lồ nhô lên sau mái nhà. Lát sau nó treo lơ lửng, bé tí."
+  },
+  "search": {
+    "en": [
+      "moon illusion",
+      "moonrise",
+      "full moon",
+      "horizon",
+      "orange moon",
+      "Ponzo illusion"
+    ],
+    "vi": [
+      "ảo ảnh Mặt Trăng",
+      "trăng mọc",
+      "trăng rằm",
+      "đường chân trời",
+      "trăng màu cam",
+      "đánh lừa thị giác"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of an orange Moon behind rooftops and a white Moon of the same size high in the sky",
+      "vi": "Hình vẽ vầng trăng cam sau những mái nhà và vầng trăng trắng cùng kích thước ở trên cao"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You take a photo of the rising Moon, and one with the same zoom when it is high. What do the photos show?",
+      "vi": "Bạn chụp trăng lúc mới mọc, rồi chụp lại cùng độ phóng khi trăng lên cao. Hai tấm ảnh cho thấy gì?"
+    },
+    "choices": [
+      {
+        "en": "Two Moons of about the same size",
+        "vi": "Hai vầng trăng gần như bằng nhau"
+      },
+      {
+        "en": "The low Moon is twice as wide",
+        "vi": "Trăng thấp rộng gấp đôi trăng cao"
+      },
+      {
+        "en": "The high Moon is twice as wide",
+        "vi": "Trăng cao rộng gấp đôi trăng thấp"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The camera is not fooled. The low Moon is even a tiny bit farther away from you, by about one and a half percent.",
+      "vi": "Máy ảnh không bị lừa. Trăng thấp thậm chí còn ở xa bạn hơn một chút xíu, khoảng một phần rưỡi trong một trăm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Wow, look at that Moon! It is coming up behind the houses, and it is huge. Later it is high in the sky, and it looks small.\n\nDid it shrink? No. Your brain is playing a trick on you.\n\nYou can test it. Hold up a pea at arm's length and close one eye. The pea hides the big Moon. Later, when the Moon is high, the pea still hides it!\n\nWhy does the brain do this? Nobody knows for sure. Even astronauts in space see the trick.",
+      "explorer": "When the full Moon rises, it can look gigantic. High overhead, the same Moon seems small. People have wondered about this for thousands of years.\n\nIt is not the air. The Moon is not closer, either. Photos with the same zoom show it equally wide in both places. The change happens in your brain.\n\nOne idea: near the horizon you see houses, trees and hills in front of the Moon. They tell your brain that it must be very far away. And something that is far away but still takes up that much space must be big!\n\nBut astronauts see the illusion as well, and there are no trees in space. So this cannot be the whole answer.\n\nWhat really does change is the color. Low light travels through more air, which scatters the blue part away. That leaves yellow and orange.",
+      "adult": "The Moon covers about half a degree of the sky, whether it has just risen or stands high above you. At the horizon it is even about 1.5 percent farther from you, because you are looking across the Earth instead of straight up. Yet a rising Moon can look enormous. NASA puts it bluntly: it is all in your head.\n\nThe best-known explanation is about distance. Streets, trees and hills lead the eye outward, so the brain places the Moon far behind them. An object that looks equally large but is thought to be farther away must be bigger, and that is how we see it. Experiments published in 1962 supported this: when observers saw the horizon Moon without the landscape, much of the effect vanished.\n\nThere is a snag. When people are asked, most say that the low Moon looks not only larger but also closer. A second idea compares sizes: next to small distant houses the disk seems big, in an empty sky it seems lost. Astronauts, who see the illusion without a landscape, fit neither idea. Researchers have not agreed on an answer.\n\nThe orange color, on the other hand, is real. Moonlight from the horizon crosses more air, and blue light is scattered away on the long path. The disk can also look slightly flattened, because the atmosphere bends light like a weak lens.\n\nAs for the giant Moons in photographs, they are made with a long lens, from far away.",
+      "deep_dive": "Early scholars looked for the cause in the air. Ptolemy, in the second century, thought of light being bent. In the 11th century Ibn al-Haytham moved the question into the mind: we judge distance by the things that lie between us and an object, and with nothing in between we get it wrong. Many modern theories still build on this thought.\n\nIt helps to separate two kinds of size. One is the angle that an object covers in your view. The other is how big you take the thing itself to be. A car at the end of the street covers a small angle, but you do not think it is a toy. With the Moon, nobody has any experience of its true size, so the brain has to rely on doubtful clues.\n\nThis is where the theories part. If the brain assumed a greater distance, the low Moon should look farther away. In studies, roughly nine out of ten people say the opposite. Defenders reply that the brain may use distance without telling us, and that we then conclude from the large size that the Moon must be near. Critics find that too convenient. One scholarly book on the subject has 19 chapters by different researchers, who reach different conclusions, and new models keep appearing.\n\nSome older ideas have lost support. It was once believed that raising the eyes makes things look smaller. Tests found only a very small effect. Bending over and looking at the Moon between your legs does weaken the illusion, perhaps because the picture is upside down.\n\nThe Moon's size in the sky does vary, but for another reason. Its path is not a perfect circle, so some full Moons are up to 14 percent wider than others. That change takes place over months, not within one evening, and without a comparison hardly anyone notices it. The illusion, which does not exist in the sky at all, impresses us far more."
+    },
+    "vi": {
+      "kids": "Ôi, trăng to quá! Trăng vừa nhô lên sau những ngôi nhà, to khổng lồ. Vài tiếng sau, trăng lên cao và trông nhỏ xíu.\n\nTrăng co lại à? Không đâu. Mặt Trăng vẫn thế. Bộ não đang đánh lừa bạn đấy.\n\nBạn thử kiểm tra nhé. Cầm một hạt đậu Hà Lan, duỗi thẳng tay và nhắm một mắt. Hạt đậu che kín vầng trăng to. Khi trăng lên cao, bạn thử lại. Vẫn hạt đậu ấy, vẫn che kín!\n\nVì sao bộ não làm vậy? Chưa ai biết chắc. Ngay cả phi hành gia trên vũ trụ cũng bị lừa như thế.",
+      "explorer": "Lúc trăng rằm mới mọc, trông nó có thể to khủng khiếp. Khi lên cao trên đầu, vẫn vầng trăng ấy lại có vẻ nhỏ. Con người đã thắc mắc chuyện này hàng nghìn năm nay.\n\nKhông phải do không khí. Mặt Trăng cũng không ở gần hơn. Ảnh chụp cùng độ phóng cho thấy trăng rộng như nhau ở cả hai chỗ. Sự thay đổi diễn ra trong não bạn.\n\nMột cách giải thích: gần đường chân trời, bạn thấy nhà cửa, cây cối và đồi núi nằm trước Mặt Trăng. Chúng báo cho não rằng trăng ở rất xa. Mà thứ gì ở xa nhưng vẫn chiếm chừng ấy chỗ thì phải to lắm!\n\nNhưng phi hành gia cũng thấy ảo ảnh này, mà trong vũ trụ thì làm gì có cây. Vậy đó chưa thể là toàn bộ câu trả lời.\n\nThứ thật sự thay đổi là màu sắc. Khi trăng thấp, ánh sáng đi qua nhiều không khí hơn và phần màu xanh bị tán xạ đi mất. Còn lại là màu vàng và cam.",
+      "adult": "Mặt Trăng chiếm khoảng nửa độ trên bầu trời, dù vừa mọc hay đã lên cao. Khi ở đường chân trời, nó thậm chí còn xa bạn hơn khoảng 1,5 phần trăm, vì bạn đang nhìn ngang qua Trái Đất chứ không nhìn thẳng lên. Vậy mà trăng mới mọc có thể trông khổng lồ. NASA nói thẳng: tất cả là ở trong đầu bạn.\n\nCách giải thích nổi tiếng nhất nói về khoảng cách. Đường sá, cây cối và đồi núi dẫn mắt ra xa, nên não đặt Mặt Trăng ở tít phía sau chúng. Một vật trông vẫn to chừng ấy mà lại được cho là ở xa hơn thì phải lớn hơn, và ta thấy nó như thế. Các thí nghiệm công bố năm 1962 ủng hộ ý này: khi người quan sát thấy trăng ở chân trời mà không thấy cảnh vật, phần lớn hiệu ứng biến mất.\n\nNhưng có chỗ vướng. Khi được hỏi, phần đông mọi người nói rằng trăng thấp không chỉ to hơn mà còn gần hơn. Ý thứ hai thì so sánh kích thước: bên những ngôi nhà nhỏ xíu ở xa, đĩa trăng có vẻ to, còn giữa bầu trời trống trải thì nó như lọt thỏm. Các phi hành gia thấy ảo ảnh này mà chẳng có cảnh vật nào, nên không hợp hẳn với ý nào cả. Giới nghiên cứu chưa thống nhất câu trả lời.\n\nMàu cam thì lại là thật. Ánh trăng từ chân trời phải xuyên qua nhiều không khí hơn, và ánh sáng xanh bị tán xạ mất trên quãng đường dài ấy. Đĩa trăng cũng có thể trông hơi dẹt, vì khí quyển bẻ cong ánh sáng như một thấu kính yếu.\n\nCòn những vầng trăng khổng lồ trong ảnh là do chụp từ rất xa bằng ống kính dài.",
+      "deep_dive": "Các học giả thời xưa tìm nguyên nhân trong không khí. Ptolemy, ở thế kỷ 2, nghĩ đến chuyện ánh sáng bị bẻ cong. Đến thế kỷ 11, Ibn al-Haytham chuyển câu hỏi vào trong trí óc: ta đoán khoảng cách nhờ những thứ nằm giữa mình và vật, và khi ở giữa chẳng có gì thì ta đoán sai. Nhiều lý thuyết hiện đại vẫn dựa trên suy nghĩ này.\n\nNên tách bạch hai loại kích thước. Một là góc mà vật chiếm trong tầm nhìn. Hai là ta cho rằng bản thân vật ấy to chừng nào. Chiếc ô tô ở cuối phố chiếm một góc nhỏ, nhưng bạn không nghĩ nó là đồ chơi. Với Mặt Trăng, không ai có kinh nghiệm về kích thước thật của nó, nên não phải dựa vào những dấu hiệu không chắc chắn.\n\nĐến đây các lý thuyết rẽ hướng. Nếu não cho rằng khoảng cách lớn hơn, thì trăng thấp phải trông xa hơn. Trong các nghiên cứu, khoảng chín trong mười người nói ngược lại. Người bênh vực đáp rằng não có thể dùng khoảng cách mà không cho ta biết, rồi từ kích thước lớn ta lại suy ra trăng phải ở gần. Người phản biện thấy lời giải thích ấy quá tiện. Một cuốn sách chuyên khảo về đề tài này có 19 chương của nhiều nhà nghiên cứu với những kết luận khác nhau, và các mô hình mới vẫn tiếp tục ra đời.\n\nVài ý cũ đã mất chỗ đứng. Người ta từng tin rằng ngước mắt lên khiến mọi vật trông nhỏ đi. Các thử nghiệm chỉ thấy tác động rất nhỏ. Cúi xuống nhìn trăng qua hai chân thì đúng là làm ảo ảnh yếu đi, có lẽ vì hình ảnh bị lộn ngược.\n\nKích thước của Mặt Trăng trên bầu trời cũng có thay đổi thật, nhưng vì lý do khác. Quỹ đạo của nó không tròn hoàn toàn, nên có lần trăng tròn rộng hơn lần khác tới 14 phần trăm. Sự thay đổi ấy diễn ra qua nhiều tháng chứ không phải trong một buổi tối, và nếu không có gì để so sánh thì hầu như chẳng ai nhận ra. Còn ảo ảnh, thứ hoàn toàn không tồn tại trên bầu trời, lại gây ấn tượng với ta hơn nhiều."
+    }
+  },
+  "didYouKnow": {
+    "en": "Astronauts in orbit see the big Moon, too, although there are no trees or houses near it in space.",
+    "vi": "Phi hành gia bay quanh Trái Đất cũng thấy trăng to, dù trong vũ trụ chẳng có cây cối hay nhà cửa nào ở gần nó."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "horizon",
+        "vi": "đường chân trời"
+      },
+      "meaning": {
+        "en": "The line where the sky seems to touch the land or sea.",
+        "vi": "Đường mà ở đó bầu trời như chạm vào mặt đất hay mặt biển."
+      }
+    },
+    {
+      "term": {
+        "en": "illusion",
+        "vi": "ảo ảnh"
+      },
+      "meaning": {
+        "en": "Something that looks different from how it really is.",
+        "vi": "Điều trông khác với sự thật."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How can you test the big Moon yourself?",
+        "vi": "Bạn có thể tự kiểm tra trăng to bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "Call out and wait for an echo",
+          "vi": "Gọi to rồi chờ tiếng vọng"
+        },
+        {
+          "en": "Cover it with a pea at arm's length",
+          "vi": "Duỗi tay dùng hạt đậu che nó"
+        },
+        {
+          "en": "Measure its shadow on the ground",
+          "vi": "Đo bóng của nó trên mặt đất"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The same pea hides the Moon when it is low and when it is high.",
+        "vi": "Vẫn một hạt đậu ấy che được trăng cả khi thấp lẫn khi cao."
+      }
+    },
+    {
+      "question": {
+        "en": "Who also sees this trick, with no houses or trees around?",
+        "vi": "Ai cũng bị đánh lừa như vậy dù xung quanh chẳng có nhà hay cây?"
+      },
+      "choices": [
+        {
+          "en": "Fish at the bottom of the sea",
+          "vi": "Cá dưới đáy biển"
+        },
+        {
+          "en": "Miners deep under the ground",
+          "vi": "Thợ mỏ sâu trong lòng đất"
+        },
+        {
+          "en": "Astronauts who fly in space",
+          "vi": "Phi hành gia bay trong vũ trụ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "That is why houses and trees alone cannot explain the illusion.",
+        "vi": "Vì thế chỉ nhà cửa và cây cối thì chưa giải thích được ảo ảnh này."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-supermoon",
+    "how-optical-illusions-trick-you",
+    "why-we-see-the-moon-by-day"
+  ],
+  "sources": [
+    {
+      "title": "NASA: The Moon illusion",
+      "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/"
+    },
+    {
+      "title": "Wikipedia: Moon illusion",
+      "url": "https://en.wikipedia.org/wiki/Moon_illusion"
+    },
+    {
+      "title": "Wikipedia: Ponzo illusion",
+      "url": "https://en.wikipedia.org/wiki/Ponzo_illusion"
+    },
+    {
+      "title": "Journal of Theoretical Biology: The Moon illusion and a model of consciousness (2020)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32827502/"
+    }
+  ]
+}

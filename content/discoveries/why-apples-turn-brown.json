@@ -1,0 +1,203 @@
+{
+  "slug": "why-apples-turn-brown",
+  "category": "science",
+  "color": "forest",
+  "icon": "🍎",
+  "title": {
+    "en": "Why do cut apples turn brown?",
+    "vi": "Vì sao táo cắt ra bị thâm?"
+  },
+  "hook": {
+    "en": "There are apples that hardly turn brown, even after you cut them.",
+    "vi": "Có loại táo cắt ra rồi mà ruột hầu như vẫn trắng."
+  },
+  "search": {
+    "en": [
+      "fruit",
+      "slices",
+      "lemon",
+      "lunch box",
+      "enzyme",
+      "avocado",
+      "potato"
+    ],
+    "vi": [
+      "trái cây",
+      "hoa quả",
+      "nước chanh",
+      "enzyme",
+      "quả bơ",
+      "khoai tây",
+      "nâu"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Slices of a yellow apple beside half an apple on a wooden board",
+      "vi": "Những lát táo vàng bên nửa quả táo trên tấm thớt gỗ"
+    },
+    "credit": "Leslie Seaton",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cut_apples_(8167952946).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What else gets its brown color in the same way as a cut apple?",
+      "vi": "Thứ gì cũng có màu nâu theo đúng cách của miếng táo cắt?"
+    },
+    "choices": [
+      {
+        "en": "Burnt toast",
+        "vi": "Bánh mì nướng"
+      },
+      {
+        "en": "Caramel",
+        "vi": "Caramel"
+      },
+      {
+        "en": "Black tea",
+        "vi": "Trà đen"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Tea makers crush the green leaves on purpose, so that they turn brown in the air. Toast and caramel need heat.",
+      "vi": "Người làm trà cố ý vò dập lá xanh để lá thâm lại trong không khí. Bánh mì nướng và caramel thì cần nhiệt."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You cut an apple, go and play, and come back. Now it is brown! Is it bad?\n\nNo. An apple is made of tiny rooms called cells. In every cell are little boxes, and different things are kept in them. The knife breaks the boxes open. Everything runs together, and air comes in too. Then the apple makes a brown color.\n\nThe same thing happens in tea leaves. People crush them on purpose. That is how black tea gets dark!\n\nA little lemon juice helps the apple to stay white for longer.",
+      "explorer": "A whole apple is white inside, and a cut one turns brown in a few minutes. So it needs the cut. But it also needs the air.\n\nIn the cells of the apple there is a helper substance, an enzyme. It is kept apart from certain other substances in the apple. When the knife, or a fall from the tree, breaks the cells, they meet. With oxygen from the air, the enzyme changes these substances, and brown pigments form.\n\nProbably the brown is good for the apple: some of the new substances seem to keep out insects and germs, a bit like a bandage. For you, a brown slice is not dangerous.\n\nYou can slow it down. Lemon juice is so sour that the enzyme hardly works any more. If you put the slices in water, less air gets to them. And a short time in boiling water destroys the enzyme completely, but then the apple is cooked.",
+      "adult": "The culprit has a long name: polyphenol oxidase, or PPO for short. It is found in nearly all plants. In a living leaf or fruit, it sits in one part of the cell, while the polyphenols it works on are stored in another. As long as the walls between them hold, nothing happens.\n\nNot every apple turns brown equally fast. It depends on how much PPO and how many polyphenols the variety contains, and also on the weather and on how ripe the apple is.\n\nPeople have learned to use this reaction. Black tea is made from the same plant as green tea. For green tea, the fresh leaves are heated at once, so that the enzyme stops. For black tea, they are rolled and crushed, and they lie in the air until they are dark. Cocoa beans and raisins get part of their brown in this way too.\n\nIn other places it is a nuisance, because people do not like to buy brown fruit, and a lot of it is thrown away. A Canadian company therefore changed the genes of apples so that they make less than a tenth of the usual PPO. These apples have been on sale in the United States since 2017, already cut into slices. Food authorities in both countries judged them to be as safe as other apples.",
+      "deep_dive": "What exactly happens at the cut? In a living apple cell, PPO sits in tiny parts such as the chloroplasts, while the polyphenols are kept in a kind of storage bubble, the vacuole. The knife tears both open. PPO contains copper atoms. With their help, it takes oxygen from the air and attaches it to polyphenols. This creates so-called quinones. They themselves have hardly any color, but they are very eager to react. They link up with proteins and with each other to form large molecules, and these are brown. So the enzyme only starts the process. The rest goes by itself.\n\nThis explains the tricks used in the kitchen. PPO works best when its surroundings are hardly sour. In something as acid as lemon juice, it comes almost to a stop. The juice also contains vitamin C, which food makers add against browning too. Heat destroys the enzyme for good. Sugar syrup and water keep oxygen away.\n\nResearchers believe that browning is a defense. In potatoes, for example, the enzyme helps against insects that nibble at them. That fits with where it is found: there is a lot of it in the peel and in the first one or two millimeters below. But its role in plants is not fully understood, and it may have other jobs as well.\n\nThe brown pigments belong to a large family, the melanins. Related substances color hair, feathers and human skin. In mushrooms and insects, too, they are made with enzymes similar to PPO. So a piece of fruit on your plate is doing something that is very old in nature."
+    },
+    "vi": {
+      "kids": "Bạn cắt quả táo, chạy đi chơi rồi quay lại. Táo thâm mất rồi! Nó hỏng à?\n\nKhông đâu. Quả táo gồm vô số căn phòng tí hon gọi là tế bào. Trong mỗi phòng có những chiếc hộp nhỏ, đựng những thứ khác nhau. Con dao làm vỡ các hộp ấy. Mọi thứ chảy lẫn vào nhau, không khí cũng lọt vào. Thế là táo tạo ra màu nâu.\n\nLá trà cũng vậy. Người ta cố ý vò dập lá. Nhờ thế trà đen mới sẫm màu!\n\nMột chút nước chanh giúp táo trắng được lâu hơn.",
+      "explorer": "Quả táo nguyên thì ruột trắng, cắt ra vài phút là thâm. Vậy là phải có vết cắt. Nhưng cũng phải có cả không khí nữa.\n\nTrong tế bào táo có một chất trợ giúp gọi là enzyme. Bình thường, nó bị ngăn cách với một số chất khác trong quả. Khi con dao, hay một cú rơi từ trên cây, làm vỡ tế bào, chúng gặp nhau. Cùng với oxygen trong không khí, enzyme biến đổi các chất ấy, và màu nâu hình thành.\n\nCó lẽ màu nâu có ích cho quả táo. Một số chất mới dường như giúp ngăn côn trùng và vi khuẩn, hơi giống một miếng băng. Còn với bạn, miếng táo thâm không nguy hiểm.\n\nBạn có thể làm chậm việc này. Nước chanh chua đến mức enzyme gần như không làm việc nổi. Ngâm miếng táo trong nước thì ít không khí chạm tới hơn. Nhúng nước sôi một lát thì enzyme hỏng hẳn, nhưng khi ấy táo cũng chín mất.",
+      "adult": "Thủ phạm có một cái tên dài: polyphenol oxidase, gọi tắt là PPO. Hầu như cây nào cũng có. Trong lá hay quả còn sống, nó nằm ở một phần của tế bào, còn các polyphenol mà nó tác động lại được cất ở phần khác. Chừng nào các vách ngăn còn nguyên thì chẳng có gì xảy ra.\n\nKhông phải quả táo nào cũng thâm nhanh như nhau. Điều đó tùy vào giống táo có bao nhiêu PPO và polyphenol, tùy cả thời tiết và độ chín của quả.\n\nCon người đã học cách tận dụng phản ứng này. Trà đen làm từ cùng một loài cây với trà xanh. Muốn có trà xanh, người ta làm nóng lá tươi ngay để enzyme ngừng lại. Muốn có trà đen, người ta vò dập lá rồi để trong không khí đến khi sẫm màu. Hạt ca cao và nho khô cũng có một phần màu nâu nhờ cách ấy.\n\nỞ những chỗ khác thì đây là chuyện phiền phức, vì ít ai muốn mua quả bị thâm, và rất nhiều quả bị bỏ đi. Vì vậy, một công ty ở Canada đã thay đổi gen của táo để nó tạo ra chưa đến một phần mười lượng PPO thông thường. Loại táo này được bán ở Mỹ từ năm 2017, đã cắt sẵn thành miếng. Cơ quan thực phẩm của cả hai nước đánh giá nó an toàn như các loại táo khác.",
+      "deep_dive": "Chính xác thì điều gì diễn ra ở vết cắt? Trong tế bào táo còn sống, PPO nằm ở những bộ phận nhỏ như lục lạp, còn polyphenol được cất trong một thứ giống túi chứa, gọi là không bào. Con dao xé toạc cả hai. PPO có chứa nguyên tử đồng. Nhờ đồng, nó lấy oxygen từ không khí và gắn vào polyphenol. Từ đó sinh ra những chất gọi là quinone. Bản thân quinone hầu như không có màu, nhưng rất dễ phản ứng. Chúng nối với chất đạm và nối với nhau thành những phân tử lớn, và những phân tử này có màu nâu. Vậy là enzyme chỉ khởi động. Phần còn lại tự diễn ra.\n\nĐiều này giải thích các mẹo trong bếp. PPO làm việc tốt nhất khi xung quanh hầu như không chua. Gặp thứ chua như nước chanh, nó gần như ngừng lại. Nước chanh còn có vitamin C, chất mà nhà máy thực phẩm cũng dùng để chống thâm. Nhiệt phá hỏng enzyme mãi mãi. Nước đường và nước lã thì ngăn oxygen.\n\nCác nhà nghiên cứu cho rằng thâm lại là một cách tự vệ. Chẳng hạn ở khoai tây, enzyme này giúp chống lại côn trùng gặm củ. Điều đó hợp với chỗ nó có mặt: vỏ khoai và lớp thịt dày một, hai milimét ngay dưới vỏ chứa rất nhiều enzyme này. Nhưng vai trò của nó trong cây vẫn chưa được hiểu hết, và có thể nó còn có những việc khác nữa.\n\nCác chất màu nâu ấy thuộc một họ lớn, gọi là melanin. Những chất cùng họ tạo màu cho tóc, lông chim và da người. Ở nấm và côn trùng, chúng cũng được tạo ra nhờ những enzyme giống PPO. Vậy là miếng táo trên đĩa của bạn đang làm một việc đã có từ rất lâu trong thiên nhiên."
+    }
+  },
+  "didYouKnow": {
+    "en": "Avocados, potatoes and bananas turn brown in the same way as apples.",
+    "vi": "Quả bơ, khoai tây và chuối cũng bị thâm theo đúng cách của táo."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "The smallest living building block of plants and animals.",
+        "vi": "Đơn vị sống nhỏ nhất của cây và động vật."
+      }
+    },
+    {
+      "term": {
+        "en": "enzyme",
+        "vi": "enzyme"
+      },
+      "meaning": {
+        "en": "A helper in living things that speeds up changes.",
+        "vi": "Chất giúp các biến đổi trong cơ thể sống diễn ra nhanh hơn."
+      }
+    },
+    {
+      "term": {
+        "en": "oxygen",
+        "vi": "oxygen"
+      },
+      "meaning": {
+        "en": "The gas in the air that we need to breathe.",
+        "vi": "Khí trong không khí mà ta cần để thở."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What helps an apple slice to stay white for longer?",
+        "vi": "Cách nào giúp miếng táo trắng được lâu hơn?"
+      },
+      "choices": [
+        {
+          "en": "Lots of sunshine",
+          "vi": "Phơi thật nhiều nắng"
+        },
+        {
+          "en": "Lemon juice",
+          "vi": "Rưới nước chanh"
+        },
+        {
+          "en": "A second cut across",
+          "vi": "Cắt thêm một nhát nữa"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The sour juice slows down the change.",
+        "vi": "Nước chua làm việc thâm lại chậm đi."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the knife do to the apple?",
+        "vi": "Con dao làm gì với quả táo?"
+      },
+      "choices": [
+        {
+          "en": "It breaks tiny cells open",
+          "vi": "Làm vỡ các tế bào nhỏ xíu"
+        },
+        {
+          "en": "It leaves brown rust behind on the fruit",
+          "vi": "Để lại gỉ sắt màu nâu trên quả"
+        },
+        {
+          "en": "It makes the apple warm",
+          "vi": "Làm quả táo nóng lên"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Then things that were kept apart run together.",
+        "vi": "Khi đó, những thứ vốn bị ngăn cách chảy lẫn vào nhau."
+      }
+    }
+  ],
+  "related": [
+    "how-tea-gets-its-color",
+    "how-fruit-ripens",
+    "why-leaves-change-color",
+    "how-canning-keeps-food"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: Why do cut apples turn brown?",
+      "url": "https://www.scientificamerican.com/article/experts-why-cut-apples-turn-brown/"
+    },
+    {
+      "title": "University of Wisconsin-Madison: Why do apple slices turn brown?",
+      "url": "https://news.wisc.edu/curiosities-why-do-apple-slices-turn-brown"
+    },
+    {
+      "title": "Science Learning Hub: The science of tea",
+      "url": "https://www.sciencelearn.org.nz/resources/1661-the-science-of-tea"
+    },
+    {
+      "title": "Wikipedia: Polyphenol oxidase",
+      "url": "https://en.wikipedia.org/wiki/Polyphenol_oxidase"
+    },
+    {
+      "title": "Wikipedia: Food browning",
+      "url": "https://en.wikipedia.org/wiki/Food_browning"
+    },
+    {
+      "title": "Wikipedia: Arctic Apples",
+      "url": "https://en.wikipedia.org/wiki/Arctic_Apples"
+    }
+  ]
+}

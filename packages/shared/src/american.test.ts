@@ -6,6 +6,7 @@ it.each([
   ["Coloured vapour drifts towards the centre.", "Colored vapor drifts toward the center."],
   ["Scientists realised it and reanalysed the odours.", "Scientists realized it and reanalyzed the odors."],
   ["Two tonnes, 13 per cent of the petrol.", "Two metric tons, 13 percent of the gasoline."],
+  ["A three-storey house, ten storeys high.", "A three-story house, ten stories high."],
   ["Noise-cancelling, sulphuric, anticlockwise.", "Noise-canceling, sulfuric, counterclockwise."],
 ])("writes %s the American way", (british, american) => {
   expect(toAmerican(british)).toBe(american);

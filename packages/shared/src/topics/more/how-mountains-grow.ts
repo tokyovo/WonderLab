@@ -96,7 +96,7 @@ export const howMountainsGrow = defineTopic({
       "What else grows too slowly for us to see?",
     ],
     vi: [
-      "Con đã từng đứng ở nơi cao nhất là đâu? Từ đó con nhìn thấy gì?",
+      "Nơi cao nhất con từng đứng là đâu? Từ đó con nhìn thấy gì?",
       "Nếu đẩy tấm thảm từ hai đầu thì chuyện gì xảy ra? Nó giống ngọn núi ở điểm nào?",
       "Còn thứ gì lớn lên chậm đến mức mình không nhìn thấy?",
     ],
@@ -275,7 +275,7 @@ export const howMountainsGrow = defineTopic({
       adult: {
         title: "Vì sao những ngọn núi cao nhất vẫn là một cuộc giằng co",
         dek: "Va chạm làm vỏ Trái Đất dày lên, lực nổi giữ nó cao, còn xói mòn bào nó xuống.",
-        body: "Những dãy núi cao nhất đánh dấu nơi các mảng tiến lại gần nhau. Khi một đại dương khép lại, hai lục địa gặp nhau. Vỏ lục địa dày và nhẹ nên không bên nào dễ chìm. Nó bị ép, uốn nếp và chồng lên nhau dọc theo các đứt gãy.\n\nChính độ dày tăng thêm là bí quyết của chiều cao. Vỏ Trái Đất nổi trên lớp manti đặc hơn, gần giống khúc gỗ nổi trên nước. Khối càng dày thì càng nhô cao, đồng thời ăn sâu hơn xuống dưới. Dưới Himalaya và Tây Tạng, lớp vỏ dày khoảng 75 kilômét, gần gấp đôi mức trung bình.\n\nNúi cao lên nhanh cỡ nào? Câu trả lời tùy vào nơi đo và cách đo. Hội Địa chất Luân Đôn cho biết Himalaya được nâng hơn 1 xentimét mỗi năm, trong khi xói mòn hạ thấp núi với tốc độ gần như vậy. Các phép đo GPS gần Everest cho kết quả khoảng 3 milimét mỗi năm, với sai số lớn. Dù theo cách nào, đỉnh núi hôm nay vẫn là hiệu số giữa hai con số lớn.\n\nKhi lực ép không còn, xói mòn chiếm ưu thế. Dãy Appalachia, hình thành từ 500 đến 300 triệu năm trước, nay chỉ còn độ cao khiêm tốn.\n\nĐỉnh cao nhất Việt Nam, Fansipan, cao 3.147 mét, có đá hơn 200 triệu năm tuổi. Về sau, ảnh hưởng từ xa của vụ va chạm Himalaya đã nâng dãy Hoàng Liên Sơn cao thêm. Một cảnh quan trẻ có thể được tạc từ những khối đá rất già.",
+        body: "Những dãy núi cao nhất đánh dấu nơi các mảng tiến lại gần nhau. Khi một đại dương khép lại, hai lục địa gặp nhau. Vỏ lục địa dày và nhẹ nên không bên nào dễ chìm. Nó bị ép, uốn nếp và chồng lên nhau dọc theo các đứt gãy.\n\nChính độ dày tăng thêm là bí quyết của chiều cao. Vỏ Trái Đất nổi trên lớp manti đặc hơn, gần giống khúc gỗ nổi trên nước. Khối càng dày thì càng nhô cao, đồng thời ăn sâu hơn xuống dưới. Dưới Himalaya và Tây Tạng, lớp vỏ dày khoảng 75 kilômét, gần gấp đôi mức trung bình.\n\nNúi cao lên nhanh cỡ nào? Câu trả lời tùy vào nơi đo và cách đo. Hội Địa chất London cho biết Himalaya được nâng hơn 1 xentimét mỗi năm, trong khi xói mòn hạ thấp núi với tốc độ gần như vậy. Các phép đo GPS gần Everest cho kết quả khoảng 3 milimét mỗi năm, với sai số lớn. Dù theo cách nào, đỉnh núi hôm nay vẫn là hiệu số giữa hai con số lớn.\n\nKhi lực ép không còn, xói mòn chiếm ưu thế. Dãy Appalachia, hình thành từ 500 đến 300 triệu năm trước, nay chỉ còn độ cao khiêm tốn.\n\nĐỉnh cao nhất Việt Nam, Fansipan, cao 3.147 mét, có đá hơn 200 triệu năm tuổi. Về sau, ảnh hưởng từ xa của vụ va chạm Himalaya đã nâng dãy Hoàng Liên Sơn cao thêm. Một cảnh quan trẻ có thể được tạc từ những khối đá rất già.",
         keyTakeaways: [
           "Lớp vỏ dày lên nổi cao hơn, nhờ đó giữ được những dãy núi cao.",
           "Độ cao của đỉnh núi là phần nâng lên trừ đi phần xói mòn.",

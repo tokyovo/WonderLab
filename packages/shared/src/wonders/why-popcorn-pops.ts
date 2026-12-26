@@ -6,7 +6,7 @@ export const whyPopcornPops = defineWonder({
   color: "ember",
   icon: "🍿",
   title: t("Pop the Kernel", "Hạt ngô nổ bụp"),
-  hook: t("How hot must a tiny kernel get before it goes pop?", "Hạt ngô bé xíu phải nóng đến đâu mới nổ bụp?"),
+  hook: t("How hot must a tiny kernel get before it goes pop?", "Hạt ngô (bắp) bé xíu phải nóng đến đâu mới nổ bụp?"),
   guess: {
     question: t("Water in an open pot boils at 100 °C. When does a popcorn kernel pop?", "Nước trong nồi mở nắp sôi ở 100 °C. Hạt ngô nổ khi nào?"),
     choices: [t("At about 60 °C", "Khoảng 60 °C"), t("At 100 °C, when water boils", "Ở 100 °C, lúc nước sôi"), t("At about 180 °C", "Khoảng 180 °C")],
