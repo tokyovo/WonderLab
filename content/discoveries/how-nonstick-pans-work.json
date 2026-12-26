@@ -116,52 +116,52 @@
   "quiz": [
     {
       "question": {
-        "en": "How does the slippery coat stay on the metal?",
-        "vi": "Làm sao lớp phủ trơn nằm yên được trên kim loại?"
+        "en": "Why should nobody poke around in such a pan with a sharp fork?",
+        "vi": "Vì sao không nên dùng nĩa nhọn trong loại chảo này?"
       },
       "choices": [
         {
-          "en": "The rough metal gives it a hold",
-          "vi": "Kim loại nhám cho nó chỗ bám"
+          "en": "It scratches the smooth coat",
+          "vi": "Nĩa làm xước lớp áo trơn"
         },
         {
-          "en": "Small magnets pull it down",
-          "vi": "Nam châm nhỏ hút nó xuống"
+          "en": "It makes the pan too cold",
+          "vi": "Nĩa làm chảo nguội mất"
         },
         {
-          "en": "It is sewn on at the edge",
-          "vi": "Nó được khâu vào ở mép chảo"
+          "en": "It turns the egg green",
+          "vi": "Nĩa làm quả trứng hóa xanh"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "The metal is first made rough. A special undercoat flows into the pits and holds the slippery layers above it.",
-        "vi": "Kim loại được làm nhám trước. Một lớp lót đặc biệt chảy vào các hốc và giữ các lớp trơn bên trên."
+        "en": "Where the coat is scratched, food sticks again. A wooden spoon is better.",
+        "vi": "Chỗ nào lớp áo bị xước thì thức ăn lại dính. Thìa gỗ thì tốt hơn."
       }
     },
     {
       "question": {
-        "en": "What should nobody do with such a pan?",
-        "vi": "Không nên làm gì với loại chảo này?"
+        "en": "What did Colette Grégoire's husband use Teflon for, before there were pans with it?",
+        "vi": "Trước khi có chảo Teflon, chồng bà Colette Grégoire dùng chất này làm gì?"
       },
       "choices": [
         {
-          "en": "Stir with a wooden spoon",
-          "vi": "Đảo bằng thìa gỗ"
+          "en": "To make his shoes shine",
+          "vi": "Để đánh bóng đôi giày của mình"
         },
         {
-          "en": "Leave it empty on high heat",
-          "vi": "Để chảo không trên lửa lớn"
+          "en": "To keep his fishing line untangled",
+          "vi": "Để dây câu cá không bị rối"
         },
         {
-          "en": "Cook with a little oil in it",
-          "vi": "Nấu với một ít dầu trong chảo"
+          "en": "To paint the walls of his house",
+          "vi": "Để sơn tường ngôi nhà của mình"
         }
       ],
       "correct": 1,
       "why": {
-        "en": "An empty pan gets far too hot. Then the coating breaks down and gives off harmful fumes.",
-        "vi": "Chảo không sẽ nóng quá mức. Khi đó lớp phủ phân hủy và tỏa ra khói có hại."
+        "en": "She saw how smooth it was and had the idea of putting it on her cooking pans.",
+        "vi": "Bà thấy chất ấy trơn, nên nảy ra ý tưởng phủ nó lên chảo nấu ăn."
       }
     }
   ],
