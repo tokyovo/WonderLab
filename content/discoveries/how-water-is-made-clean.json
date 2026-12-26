@@ -1,0 +1,208 @@
+{
+  "slug": "how-water-is-made-clean",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🚰",
+  "title": {
+    "en": "How Is Water Made Clean?",
+    "vi": "Nước được làm sạch ra sao?"
+  },
+  "hook": {
+    "en": "Sand, a pinch of powder, and tiny helpers can turn brown river water clear!",
+    "vi": "Cát, một nhúm bột và những trợ thủ tí hon có thể biến nước sông đục ngầu thành trong veo!"
+  },
+  "search": {
+    "en": [
+      "tap water",
+      "drinking water",
+      "germs",
+      "filter",
+      "chlorine",
+      "river",
+      "well"
+    ],
+    "vi": [
+      "nước máy",
+      "nước uống",
+      "vi khuẩn",
+      "lọc nước",
+      "phèn chua",
+      "clo",
+      "nước giếng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of three tanks. In the first, dirt sinks out of brown water, in the second, water seeps through sand, and in the third it is clear",
+      "vi": "Hình vẽ ba bể nước. Ở bể đầu, chất bẩn lắng xuống trong nước nâu, ở bể thứ hai, nước ngấm qua cát, và ở bể thứ ba, nước trong veo"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "On top of the sand in some water filters lies a layer of slime. What is it?",
+      "vi": "Trong một số bể lọc, trên mặt cát có một lớp nhớt. Đó là gì?"
+    },
+    "choices": [
+      {
+        "en": "Old soap from the bathtub",
+        "vi": "Xà phòng cũ từ bồn tắm"
+      },
+      {
+        "en": "Tiny helpers that are alive",
+        "vi": "Những sinh vật tí hon"
+      },
+      {
+        "en": "Green paint that has peeled off",
+        "vi": "Sơn xanh bị bong ra"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The living layer catches and eats much of what should not be in the water.",
+      "vi": "Lớp sinh vật sống này bắt và ăn nhiều thứ không nên có trong nước."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "River water can be brown and full of tiny bits of dirt. How does it get clean?\n\nFirst a special powder goes in. It makes the bits stick together. They grow into flakes, get heavy, and sink to the bottom.\n\nNext the water seeps through sand, which catches the rest.\n\nNow it looks clear. But it can still hold germs, too small to see! So something is added that kills them, or a special light shines on it.\n\nThat is why you should never drink from a river, even if it sparkles.",
+      "explorer": "Water in a river carries mud, leaves, and living things that can make you sick. A waterworks takes them out one after the other. First, a powder such as alum is stirred in. The grains of mud, which otherwise repel each other, now clump together and sink. After that the water trickles through sand.\n\nThere is also a slow kind of sand filter with a surprise. In the first weeks a slimy layer grows on top of the sand, full of bacteria and other tiny creatures. They catch and eat much of what drifts by. So it is mostly the slime that does the cleaning, and not the sand!\n\nAt the end come the germs. A little chlorine kills them, or ultraviolet light harms them so badly that they can no longer multiply.\n\nAt home there is another way: a grown-up brings the water to a boil. Do not drink water you have filtered yourself. Clear does not mean clean!",
+      "adult": "In 1804 the owner of a bleachery in Paisley, Scotland, built a sand filter and sold the water he did not need. In 1829 a London water company filtered its supply for a whole district. That germs in the water can cause disease was not yet known.\n\nDuring a cholera outbreak in London in 1854, the doctor John Snow noticed that the sick had drunk from one particular pump. He persuaded the local council to remove the handle. The outbreak was probably already fading, but his work helped to show that water can carry disease. In 1897 the English town of Maidstone treated its entire water with chlorine, and in 1905 Lincoln used it to fight typhoid.\n\nIn Vietnam, many families know a simple version of the first step. During floods, the advice is about one gram of alum for 20 liters of cloudy water. After half an hour the mud has settled. The clear water on top must then still be disinfected and boiled.\n\nSafe water is not a matter of course everywhere. According to the World Health Organization, 2.1 billion people had no safely managed drinking water in 2024. Contaminated water causes about 505,000 deaths from diarrhea each year.",
+      "deep_dive": "Fine particles of clay can float for days. They are so small that the push of the water molecules keeps them moving, and most carry a negative charge, so they repel one another. Aluminum or iron salts cancel this charge. With gentle stirring the particles collide, stick, and form flakes that are heavy enough to sink. This is known as coagulation and flocculation.\n\nThen comes filtration. In the rapid sand filters of large cities, the gaps between the grains are bigger than many of the particles. They are held back anyway because they cling to the grains on the way down. The slow sand filter relies on biology. In the top few millimeters a living film of bacteria, fungi, single-celled creatures, and insect larvae develops within 10 to 20 days. This type needs hardly any energy, but a lot of space.\n\nMembranes are a newer option. Those used for drinking water can hold back practically all particles larger than 0.2 thousandths of a millimeter, among them parasites that chlorine hardly harms.\n\nDisinfection is the last barrier. Chlorine has one great advantage: a small amount remains in the water and protects it on its way through the pipes. The disadvantage is that it reacts with remains of plants and forms by-products, some of which are considered harmful in larger amounts. This is why waterworks try to remove as much as possible beforehand. Ultraviolet light leaves nothing behind. It damages the genetic material of the germs. A first plant ran in Marseille in 1910, but broke down too often.\n\nEvery step has gaps, and this is why there are several of them in a row. What one lets through, the next should catch. Groundwater from deep down often needs much less. Soil and rock have already filtered it, sometimes for hundreds of years."
+    },
+    "vi": {
+      "kids": "Nước sông có khi màu nâu, đầy những hạt bụi bẩn li ti. Làm sao để nó sạch?\n\nĐầu tiên, người ta cho vào một loại bột đặc biệt. Bột làm các hạt bẩn dính vào nhau. Chúng lớn thành từng cụm, nặng dần rồi chìm xuống đáy.\n\nTiếp theo, nước ngấm qua cát. Thứ gì còn lơ lửng sẽ bị giữ lại ở đó.\n\nBây giờ nước trông trong veo. Nhưng trong nước vẫn có thể có mầm bệnh nhỏ đến mức không nhìn thấy! Vì vậy người ta cho thêm chất diệt mầm bệnh, hoặc chiếu vào đó một loại ánh sáng đặc biệt.\n\nThế nên bạn đừng bao giờ uống nước sông, dù nó có lấp lánh đến mấy.",
+      "explorer": "Nước sông mang theo bùn, lá cây và những sinh vật có thể làm bạn ốm. Nhà máy nước lấy chúng ra lần lượt từng thứ một. Đầu tiên, người ta khuấy vào một loại bột, chẳng hạn phèn chua. Các hạt bùn vốn đẩy nhau, giờ lại dính thành cụm và lắng xuống. Tiếp đến, nước chảy qua cát.\n\nCó một kiểu bể lọc cát chậm chứa điều bất ngờ. Trong những tuần đầu, trên mặt cát mọc lên một lớp nhớt, đầy vi khuẩn và các sinh vật tí hon khác. Chúng bắt và ăn nhiều thứ trôi qua. Thế nên việc làm sạch chủ yếu là nhờ lớp nhớt ấy, chứ không phải nhờ cát!\n\nCuối cùng là mầm bệnh. Một chút clo giết chết chúng, hoặc tia cực tím làm chúng hư hại đến mức không sinh sôi được nữa.\n\nỞ nhà còn một cách khác: người lớn đun sôi nước. Bạn đừng uống nước do mình tự lọc. Trong chưa chắc đã sạch!",
+      "adult": "Năm 1804, chủ một xưởng tẩy vải ở Paisley, Scotland, dựng một bể lọc cát rồi bán phần nước mình không dùng hết. Năm 1829, một công ty nước ở London lọc nước cho cả một khu vực. Khi ấy người ta chưa biết vi trùng trong nước có thể gây bệnh.\n\nTrong một đợt dịch tả ở London năm 1854, bác sĩ John Snow nhận thấy những người bệnh đã uống nước từ cùng một chiếc máy bơm công cộng. Ông thuyết phục được chính quyền tháo tay bơm. Có lẽ lúc đó dịch đã bắt đầu lắng xuống, nhưng công trình của ông góp phần cho thấy nước có thể truyền bệnh. Năm 1897, thị trấn Maidstone ở Anh xử lí toàn bộ nước bằng clo, và năm 1905, thành phố Lincoln dùng clo để chống bệnh thương hàn.\n\nỞ Việt Nam, nhiều gia đình quen với cách làm đơn giản của bước đầu tiên, gọi là đánh phèn. Vào mùa lũ, hướng dẫn thường gặp là dùng khoảng một gam phèn chua cho 20 lít nước đục. Sau nửa giờ, bùn đã lắng xuống. Phần nước trong bên trên vẫn phải được khử trùng rồi đun sôi.\n\nKhông phải nơi nào cũng có sẵn nước an toàn. Theo Tổ chức Y tế Thế giới, năm 2024 có 2,1 tỉ người chưa được dùng nước uống quản lí an toàn. Nước nhiễm bẩn gây ra khoảng 505.000 ca tử vong do tiêu chảy mỗi năm.",
+      "deep_dive": "Những hạt sét mịn có thể lơ lửng nhiều ngày liền. Chúng nhỏ đến mức cú va chạm của các phân tử nước cũng đủ làm chúng chuyển động không ngừng, và phần lớn mang điện tích âm nên đẩy nhau. Muối nhôm hoặc muối sắt làm trung hòa điện tích này. Khi khuấy nhẹ, các hạt va vào nhau, dính lại và tạo thành những bông cặn đủ nặng để chìm. Quá trình ấy gọi là keo tụ và tạo bông.\n\nSau đó đến khâu lọc. Trong bể lọc cát nhanh ở các thành phố lớn, khe hở giữa các hạt cát lớn hơn nhiều hạt bẩn. Thế mà chúng vẫn bị giữ lại, vì chúng bám vào hạt cát trên đường đi xuống. Bể lọc cát chậm thì dựa vào sinh học. Trong vài milimét trên cùng, một màng sống gồm vi khuẩn, nấm, sinh vật đơn bào và ấu trùng côn trùng hình thành sau 10 đến 20 ngày. Loại bể này hầu như không cần năng lượng, nhưng chiếm nhiều diện tích.\n\nMàng lọc là lựa chọn mới hơn. Loại dùng cho nước uống có thể giữ lại hầu như mọi hạt lớn hơn 0,2 phần nghìn milimét, trong đó có những kí sinh trùng mà clo khó tiêu diệt.\n\nKhử trùng là hàng rào cuối cùng. Clo có một ưu điểm lớn: một lượng nhỏ vẫn còn trong nước và bảo vệ nước trên đường đi qua các ống dẫn. Nhược điểm là nó phản ứng với tàn dư thực vật và tạo ra sản phẩm phụ, trong đó có những chất bị coi là có hại nếu hàm lượng lớn. Vì thế nhà máy nước cố loại bỏ càng nhiều càng tốt từ trước. Tia cực tím thì không để lại gì. Nó làm hỏng vật chất di truyền của mầm bệnh. Năm 1910, một nhà máy thử nghiệm đã chạy ở Marseille nhưng hay trục trặc.\n\nBước nào cũng có kẽ hở, nên người ta đặt nhiều bước nối tiếp nhau. Thứ mà bước này để lọt thì bước sau phải bắt được. Nước ngầm ở dưới sâu thường cần xử lí ít hơn nhiều. Đất và đá đã lọc nó từ trước, có khi suốt hàng trăm năm."
+    }
+  },
+  "didYouKnow": {
+    "en": "A slow sand filter needs 10 to 20 days until its cleaning slime has grown!",
+    "vi": "Bể lọc cát chậm cần 10 đến 20 ngày để lớp nhớt làm sạch nước mọc lên!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "germ",
+        "vi": "mầm bệnh"
+      },
+      "meaning": {
+        "en": "A tiny living thing that can make you sick.",
+        "vi": "Sinh vật tí hon có thể làm bạn ốm."
+      }
+    },
+    {
+      "term": {
+        "en": "filter",
+        "vi": "lọc"
+      },
+      "meaning": {
+        "en": "To hold back dirt while water runs through.",
+        "vi": "Giữ chất bẩn lại khi nước chảy qua."
+      }
+    },
+    {
+      "term": {
+        "en": "sink",
+        "vi": "chìm"
+      },
+      "meaning": {
+        "en": "To go down to the bottom of the water.",
+        "vi": "Đi xuống tận đáy nước."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the powder do in the brown water?",
+        "vi": "Trong nước nâu, thứ bột ấy làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It gives the water a sweet taste",
+          "vi": "Nó làm cho nước có vị ngọt"
+        },
+        {
+          "en": "It paints the water blue",
+          "vi": "Nó nhuộm nước thành màu xanh"
+        },
+        {
+          "en": "It makes the dirt stick together",
+          "vi": "Nó làm hạt bẩn dính vào nhau"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Stuck together, the bits are heavy enough to sink.",
+        "vi": "Khi dính vào nhau, các hạt đủ nặng để chìm xuống."
+      }
+    },
+    {
+      "question": {
+        "en": "Why should you not drink clear river water?",
+        "vi": "Vì sao bạn không nên uống nước sông dù nó trong?"
+      },
+      "choices": [
+        {
+          "en": "It can hold germs you cannot see",
+          "vi": "Có thể có mầm bệnh không nhìn thấy"
+        },
+        {
+          "en": "It belongs to the fish and they get angry",
+          "vi": "Nước đó là của cá, chúng sẽ giận"
+        },
+        {
+          "en": "It makes your teeth blue",
+          "vi": "Nó làm răng bạn xanh lè"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Germs are far too small for your eyes. Clear does not mean clean.",
+        "vi": "Mầm bệnh nhỏ quá, mắt không thấy được. Trong chưa chắc đã sạch."
+      }
+    }
+  ],
+  "related": [
+    "how-toilets-flush",
+    "why-water-boils",
+    "how-washing-machines-clean",
+    "how-soap-works"
+  ],
+  "sources": [
+    {
+      "title": "World Health Organization: Drinking-water",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+    },
+    {
+      "title": "US EPA: Emergency disinfection of drinking water",
+      "url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+    },
+    {
+      "title": "VietnamPlus: Xử lý môi trường và nước sinh hoạt sau bão lũ",
+      "url": "https://www.vietnamplus.vn/nhung-cach-xu-ly-moi-truong-va-nuoc-sinh-hoat-sau-bao-l%c5%a9-post976155.vnp"
+    },
+    {
+      "title": "Wikipedia: Water purification",
+      "url": "https://en.wikipedia.org/wiki/Water_purification"
+    },
+    {
+      "title": "Wikipedia: Slow sand filter",
+      "url": "https://en.wikipedia.org/wiki/Slow_sand_filter"
+    },
+    {
+      "title": "Wikipedia: Water chlorination",
+      "url": "https://en.wikipedia.org/wiki/Water_chlorination"
+    },
+    {
+      "title": "Wikipedia: Ultraviolet germicidal irradiation",
+      "url": "https://en.wikipedia.org/wiki/Ultraviolet_germicidal_irradiation"
+    },
+    {
+      "title": "Wikipedia: John Snow",
+      "url": "https://en.wikipedia.org/wiki/John_Snow"
+    }
+  ]
+}
