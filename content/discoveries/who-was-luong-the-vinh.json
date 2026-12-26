@@ -1,0 +1,198 @@
+{
+  "slug": "who-was-luong-the-vinh",
+  "category": "history",
+  "color": "earth",
+  "icon": "📐",
+  "title": {
+    "en": "Who was Lương Thế Vinh?",
+    "vi": "Lương Thế Vinh là ai?"
+  },
+  "hook": {
+    "en": "How do you weigh an elephant with a small scale? One tale has the answer.",
+    "vi": "Làm sao cân một con voi khi chỉ có chiếc cân nhỏ? Có câu chuyện kể về việc ấy."
+  },
+  "search": {
+    "en": [
+      "mathematics",
+      "math",
+      "top scholar",
+      "Trạng Lường",
+      "Nam Định",
+      "measuring"
+    ],
+    "vi": [
+      "Trạng Lường",
+      "toán học",
+      "trạng nguyên",
+      "đo lường",
+      "Nam Định",
+      "cân voi"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of an elephant standing on a wide wooden boat. A white line on the hull marks how deep it sits in the water, and a heap of stones waits on the bank next to a small scale.",
+      "vi": "Hình vẽ con voi đứng trên chiếc thuyền gỗ rộng. Một vạch trắng trên mạn thuyền đánh dấu mực nước, trên bờ có đống đá và một chiếc cân nhỏ."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "He came first in the kingdom's hardest exam. What did the king tell him four years later?",
+      "vi": "Ông đỗ đầu kỳ thi khó nhất nước. Bốn năm sau, nhà vua nói gì với ông?"
+    },
+    "choices": [
+      {
+        "en": "You study too little!",
+        "vi": "Khanh học chưa tiến bộ!"
+      },
+      {
+        "en": "You may be the next king!",
+        "vi": "Khanh sẽ nối ngôi ta!"
+      },
+      {
+        "en": "Never touch a book again!",
+        "vi": "Khanh đừng đọc sách nữa!"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The old chronicle notes it for the year 1467: the king scolded two scholars, and he was one of them.",
+      "vi": "Sử cũ chép ở năm 1467: vua trách hai vị quan học hành không tiến, trong đó có ông."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "More than 500 years ago, Lương Thế Vinh was a famous scholar in Vietnam. He came first in the biggest exam of all.\n\nA story says that he once had to weigh an elephant. He led it onto a boat and drew a line where the water reached. Then the elephant got off. Stones were loaded until the boat sank to the same line. He weighed the stones one by one and added them up!\n\nAnd even so, the king once told him to study harder.",
+      "explorer": "Lương Thế Vinh came from a village in Nam Định, in northern Vietnam. In 1463, in his early twenties, he took first place in the highest exam in the kingdom. People nicknamed him Trạng Lường. \"Trạng\" is a top scholar, and \"lường\" means to measure.\n\nMany tales are told about him. As a boy, he is said to have played ball with a pomelo, a fruit bigger than a grapefruit. It rolled into a narrow, deep hole, and no arm could reach it. The boy poured in water, and the pomelo floated up.\n\nIn another tale he measures how thick a sheet of paper is. One sheet is much too thin for a ruler. So he measured the whole book and divided by the number of sheets.\n\nNobody knows if these stories are true. But the methods work. Take a book and a ruler and try it.",
+      "adult": "What do the old records say about him? The great chronicle of Vietnam does not mention an elephant. It says that he came first in 1463, and that in 1467 the king scolded him and another scholar for making no progress in their studies. King Lê Thánh Tông was strict with his best people. Yet in 1480, he had Lương Thế Vinh draft an important letter to the Chinese court.\n\nThe elephant is interesting for another reason. In China, the very same story is told about a boy named Cao Chong, who lived more than a thousand years earlier. Perhaps a good story traveled and attached itself to a man known for being clever.\n\nThe trick rests on a real law of nature. How deep a boat sinks depends on the weight it carries. If it sinks to the same line twice, it carried the same weight twice, whether elephant or stones. Even today, people read the marks on a ship's hull to work out how much cargo is on board.",
+      "deep_dive": "Many books say that Lương Thế Vinh wrote the first math book of Vietnam, the \"Đại thành toán pháp,\" or Great Compendium of Mathematical Methods. Alexei Volkov, a historian of mathematics, looked closely at the handwritten copies that survive. The name Lương Thế Vinh is on the first page. But in the text itself he found nothing to prove that this man wrote it. Later copyists may have added both the title and the name.\n\nThat does not mean he was bad at math. It shows something else: once a person is famous, clever things tend to stick to the name. To check, you go back to the oldest copy and ask where it says so, and since when.\n\nThere are also rhymes for learning math that are said to be his. One of them explains the area of a trapezoid: add the top side to the bottom side, then multiply by half the height. A rhyme is easier to remember than a formula, and you can say it aloud while you measure a field.\n\nNumbers were not his only interest. He is said to have loved chèo, the folk theater of northern Vietnam, and to have written a book about it. And in 1484, when the court put up the first stone steles for successful scholars at the Temple of Literature in Hanoi, he was one of the men chosen to write the texts.\n\nNow think about it: if you had no boat, how would you weigh the elephant?"
+    },
+    "vi": {
+      "kids": "Hơn 500 năm trước, nước ta có ông Lương Thế Vinh học rất giỏi. Ông đỗ trạng nguyên, tức là đứng đầu kỳ thi lớn nhất.\n\nNgười ta kể rằng có lần ông phải cân một con voi. Ông cho voi lên thuyền rồi vạch một vạch ở mực nước. Voi xuống, ông xếp đá lên đến khi thuyền chìm đúng vạch ấy. Cân từng hòn đá rồi cộng lại là xong!\n\nGiỏi như thế mà ông vẫn bị vua nhắc: phải học chăm hơn!",
+      "explorer": "Lương Thế Vinh quê ở làng Cao Hương, vùng Nam Định. Năm 1463, khi mới ngoài hai mươi tuổi, ông đỗ trạng nguyên. Dân gian quen gọi ông là Trạng Lường, vì \"lường\" nghĩa là đo lường.\n\nCó rất nhiều chuyện kể về tài của ông. Chuyện kể hồi nhỏ, ông và các bạn chơi bóng bằng quả bưởi. Bưởi lăn xuống một cái hố hẹp và sâu, tay không với tới. Cậu bé Vinh đổ nước vào hố, thế là bưởi nổi lên.\n\nChuyện khác kể ông đo độ dày của một tờ giấy. Một tờ thì mỏng quá, thước nào đo được? Ông đo cả quyển sách rồi chia cho số tờ.\n\nĐó là giai thoại, tức là chuyện truyền miệng, không ai chắc có thật. Nhưng cách làm thì đúng. Bạn cứ lấy một quyển sách và cây thước ra thử xem.",
+      "adult": "Sử cũ nói gì về Lương Thế Vinh? Đại Việt sử ký toàn thư không hề nhắc tới con voi. Sách ghi rằng năm 1463 ông đỗ đầu, và năm 1467 vua Lê Thánh Tông trách ông cùng một người nữa vì việc học không tiến bộ. Vị vua ấy rất nghiêm với các quan học giỏi. Nhưng năm 1480, chính ông lại được giao soạn lá thư quan trọng gửi triều đình nhà Minh.\n\nCòn chuyện cân voi thì thú vị theo cách khác. Ở Trung Quốc, người ta kể đúng chuyện ấy về cậu bé Tào Xung, sống trước ông hơn một nghìn năm. Có lẽ một câu chuyện hay đã đi từ nơi này sang nơi khác rồi gắn vào một người nổi tiếng thông minh.\n\nMẹo ấy dựa trên một định luật có thật. Thuyền chìm sâu bao nhiêu là tùy theo sức nặng nó chở. Hai lần chìm đến cùng một vạch thì hai lần chở nặng như nhau, dù trên thuyền là voi hay là đá. Ngày nay, người ta vẫn đọc vạch mớn nước trên thân tàu để biết tàu chở bao nhiêu hàng.",
+      "deep_dive": "Nhiều sách viết rằng Lương Thế Vinh là tác giả cuốn sách toán đầu tiên của Việt Nam, \"Đại thành toán pháp\". Nhà nghiên cứu lịch sử toán học Alexei Volkov đã xem lại những bản chép tay còn giữ được. Tên Lương Thế Vinh có ở trang đầu. Nhưng trong phần nội dung, ông không thấy điều gì chứng tỏ sách do chính Lương Thế Vinh viết. Có thể người đời sau, khi chép lại, đã ghi thêm cả nhan đề lẫn tên tác giả.\n\nNhư vậy không có nghĩa là Lương Thế Vinh không giỏi toán. Nó chỉ cho thấy một điều: khi ai đó đã nổi tiếng, nhiều thứ hay ho dễ được gắn vào tên người ấy. Cách kiểm tra là quay về bản cũ nhất và hỏi: chỗ nào ghi như vậy, ghi từ bao giờ?\n\nDân gian còn truyền những câu vè dạy toán được cho là của ông. Ví dụ, cách tính diện tích hình thang được đặt thành thơ: cộng cạnh trên với cạnh dưới, rồi nhân với một nửa chiều cao. Có vần có điệu thì dễ nhớ hơn công thức nhiều.\n\nÔng cũng không chỉ biết có tính toán. Ông được kể là người mê chèo và viết sách về nghệ thuật này. Năm 1484, khi triều đình dựng những tấm bia tiến sĩ đầu tiên ở Văn Miếu, ông là một trong những người được giao soạn văn bia. Có thể tới Hà Nội mà nhìn những tấm bia ấy.\n\nBạn thử nghĩ xem: nếu không có thuyền, bạn sẽ cân con voi bằng cách nào?"
+    }
+  },
+  "didYouKnow": {
+    "en": "In one tale, he gets a pomelo out of a deep hole by pouring in water until it floats.",
+    "vi": "Có chuyện kể ông lấy quả bưởi dưới hố sâu bằng cách đổ nước cho bưởi nổi lên."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "scholar",
+        "vi": "học giả"
+      },
+      "meaning": {
+        "en": "A person who studies and knows a lot.",
+        "vi": "Người học rộng, hiểu biết nhiều."
+      }
+    },
+    {
+      "term": {
+        "en": "anecdote",
+        "vi": "giai thoại"
+      },
+      "meaning": {
+        "en": "A short tale about a famous person, perhaps not true.",
+        "vi": "Chuyện truyền miệng về người nổi tiếng, chưa chắc có thật."
+      }
+    },
+    {
+      "term": {
+        "en": "cargo",
+        "vi": "hàng hóa"
+      },
+      "meaning": {
+        "en": "The goods that a ship carries.",
+        "vi": "Những thứ con tàu chở đi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "In the story, what was weighed in place of the elephant?",
+        "vi": "Trong câu chuyện, thứ gì được đem cân thay con voi?"
+      },
+      "choices": [
+        {
+          "en": "Water in jars",
+          "vi": "Những chum nước"
+        },
+        {
+          "en": "Sacks of rice from the field",
+          "vi": "Các bao gạo lấy ngoài đồng"
+        },
+        {
+          "en": "A pile of stones",
+          "vi": "Những hòn đá"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They pushed the boat down to the same line.",
+        "vi": "Đá làm thuyền chìm đúng đến vạch cũ."
+      }
+    },
+    {
+      "question": {
+        "en": "How did the pomelo get out of the deep hole?",
+        "vi": "Quả bưởi ra khỏi hố sâu bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "A dog fetched it",
+          "vi": "Chó tha lên"
+        },
+        {
+          "en": "It floated up on water",
+          "vi": "Nổi lên theo nước"
+        },
+        {
+          "en": "Friends dug it out with spades",
+          "vi": "Các bạn dùng xẻng đào lên"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He filled the hole with water.",
+        "vi": "Ông đổ nước đầy hố."
+      }
+    }
+  ],
+  "related": [
+    "the-temple-of-literature",
+    "how-calendars-began",
+    "who-was-nguyen-trai",
+    "who-was-hai-thuong-lan-ong"
+  ],
+  "sources": [
+    {
+      "title": "Complete Annals of Đại Việt, vol. 12 (in Chinese)",
+      "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E5%8D%81%E4%BA%8C"
+    },
+    {
+      "title": "Complete Annals of Đại Việt, vol. 13 (in Chinese)",
+      "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8/%E6%9C%AC%E7%B4%80%E5%8D%B7%E4%B9%8B%E5%8D%81%E4%B8%89"
+    },
+    {
+      "title": "Alexei Volkov: Toán pháp đại thành (PDF)",
+      "url": "https://www.nomfoundation.org/Conf2006/Volkov_math_treatises.pdf"
+    },
+    {
+      "title": "Đại Đoàn Kết: Trạng Lường",
+      "url": "https://daidoanket.vn/trang-luong-tri-tue-toa-bong-may-tram-nam-10072071.html"
+    },
+    {
+      "title": "Wikipedia: Cao Chong",
+      "url": "https://en.wikipedia.org/wiki/Cao_Chong"
+    },
+    {
+      "title": "Wikipedia: Lương Thế Vinh",
+      "url": "https://vi.wikipedia.org/wiki/L%C6%B0%C6%A1ng_Th%E1%BA%BF_Vinh"
+    }
+  ]
+}
