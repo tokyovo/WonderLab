@@ -1,0 +1,187 @@
+{
+  "slug": "why-pee-is-yellow",
+  "category": "nature",
+  "color": "sky",
+  "icon": "💛",
+  "title": {
+    "en": "Why Pee Is Yellow",
+    "vi": "Vì sao nước tiểu màu vàng?"
+  },
+  "hook": {
+    "en": "The yellow in your pee was once red. It comes from your blood!",
+    "vi": "Màu vàng trong nước tiểu của em từng là màu đỏ. Nó đến từ máu đấy!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Old painting: a bearded man kneels in a dark room in front of a round glass vessel that glows brightly",
+      "vi": "Tranh cổ: một người đàn ông râu dài quỳ trong căn phòng tối, trước chiếc bình thủy tinh tròn đang phát sáng rực"
+    },
+    "credit": "Joseph Wright of Derby, 1771",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_The_Alchemist.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Where does the yellow color in pee come from?",
+      "vi": "Màu vàng của nước tiểu từ đâu ra?"
+    },
+    "choices": [
+      {
+        "en": "From old, worn-out blood cells",
+        "vi": "Từ những tế bào máu đã già"
+      },
+      {
+        "en": "From lemons and yellow bananas",
+        "vi": "Từ chanh và chuối chín vàng"
+      },
+      {
+        "en": "From sunshine on your skin",
+        "vi": "Từ nắng chiếu lên da"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Your body takes old red blood cells apart. What is left of their color turns yellow.",
+      "vi": "Cơ thể tháo rời các tế bào hồng cầu già. Phần màu còn lại chuyển thành vàng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Why is pee yellow, and not blue or green? The answer is in your blood!\n\nYour blood is red because of tiny red blood cells. After about four months, they are old and tired. Your body takes them apart and makes new ones.\n\nA bit of their color is left over. Little bacteria in your belly change it, and it turns yellow. Your kidneys send it out with your pee.\n\nIf you drink a lot, your pee is very light. If you drink only a little, it gets darker yellow.",
+      "explorer": "Look into the toilet and you'll see something that used to be blood! Don't worry, that's completely normal.\n\nYour red blood cells carry oxygen through your body for about 100 to 120 days. Then they are worn out, and your body takes them apart. The red dye in them is changed step by step: first it turns green, then yellowish orange. You can see this on your own skin when a bruise changes color!\n\nThe orange stuff travels to your gut. There, bacteria turn it into something new, which becomes a yellow dye called urobilin. Part of it ends up in your kidneys, and from there in your pee. A close relative of this dye makes poop brown.\n\nWater decides how strong the color is. After a lot of drinking, the dye is thinned out and your pee is pale. In the morning, it is often darker.",
+      "adult": "The color of urine has been known since time began, yet one important step in its making remained unexplained until 2024.\n\nIt starts with the red blood cells. In adults, about 2.4 million new ones are formed every second, and just as many old ones have to be cleared away after 100 to 120 days. The body breaks down their red pigment, first into a green substance and then into yellowish orange bilirubin. The liver passes this on to the gut with the bile.\n\nBacteria take over there. They convert bilirubin into a colorless substance, from which the yellow dye urobilin is formed. But which tool do they use? A team in the United States compared the genes of many gut bacteria and found the enzyme responsible. They named it BilR. In 1,801 samples from healthy adults, it was missing in only 0.1 percent.\n\nHow strong the yellow looks depends mainly on how much water is in the urine. According to Britain's health service, the NHS, clear to pale yellow is usual. After the night or a hot day, it is darker. Some foods color it as well: beetroot turns it pink in some people, which looks alarming but is harmless.",
+      "deep_dive": "In Hamburg around 1669, a man collected urine by the barrel. Hennig Brand was an alchemist, and like many of his kind, he was looking for the philosopher's stone, which was supposed to turn ordinary metal into gold. An old recipe book claimed that urine could turn metals into silver, and Brand tried out hundreds of mixtures.\n\nHe boiled it down, heated the residue until it was red hot, and suddenly glowing vapors filled the vessel. What dripped out burst into flames, and even when it had cooled, it shone pale green in the dark. Brand hadn't found gold but phosphorus, a new chemical element. He is thought to have used about 5,700 liters of urine for just 120 grams. At first he kept the process secret, and later he sold it for 200 thalers. A century later, the painter Joseph Wright turned a scene like this into a famous picture.\n\nThe yellow, however, had nothing to do with it. It comes from heme, the part of the blood pigment that holds the iron. For a long time, scientists knew that gut bacteria must be involved in converting it, but not which enzyme did the work. The gap was only closed in 2024.\n\nThe discovery matters for more than curiosity. Many newborns turn yellowish for a while because too much bilirubin collects in their bodies. The researchers noticed that the bacterial enzyme is often missing in the first months of life, precisely when this jaundice is most common. By the end of the first year, it is present in most babies. The team suspects a strong connection, though other causes play a part as well, such as a liver that is still maturing.\n\nSo a glance into the toilet shows teamwork: blood cells supply the raw material, the liver prepares it, bacteria finish it, and the kidneys deliver it."
+    },
+    "vi": {
+      "kids": "Vì sao nước tiểu màu vàng mà không phải xanh dương hay xanh lá? Câu trả lời nằm trong máu của em!\n\nMáu em đỏ là nhờ những tế bào hồng cầu tí hon. Sau khoảng bốn tháng, chúng già và mệt. Cơ thể tháo rời chúng ra và làm những tế bào mới.\n\nMột chút màu của chúng còn sót lại. Vi khuẩn nhỏ xíu trong bụng em biến đổi nó, thế là nó thành màu vàng. Rồi thận đưa nó ra ngoài cùng nước tiểu.\n\nNếu em uống nhiều nước, nước tiểu rất nhạt. Nếu em uống ít, nó vàng đậm hơn.",
+      "explorer": "Nhìn vào bồn cầu, em sẽ thấy một thứ từng là máu! Đừng lo, chuyện đó hoàn toàn bình thường.\n\nHồng cầu của em chở oxy đi khắp cơ thể trong khoảng 100 đến 120 ngày. Sau đó chúng già cỗi, và cơ thể tháo rời chúng ra. Chất màu đỏ bên trong được biến đổi từng bước: đầu tiên thành xanh lục, rồi thành vàng cam. Em có thể thấy điều này ngay trên da mình khi một vết bầm đổi màu!\n\nChất màu cam ấy đi xuống ruột. Ở đó, vi khuẩn biến nó thành một chất mới, rồi chất này trở thành chất màu vàng tên là urobilin. Một phần đến thận, rồi từ thận vào nước tiểu. Một \"người họ hàng\" gần của chất màu này làm cho phân có màu nâu.\n\nMàu đậm hay nhạt là do nước quyết định. Khi em uống nhiều, chất màu bị pha loãng nên nước tiểu nhạt. Buổi sáng, nước tiểu thường đậm màu hơn.",
+      "adult": "Màu của nước tiểu thì ai cũng biết từ thuở nào, vậy mà một bước quan trọng trong quá trình tạo ra nó mãi đến năm 2024 mới được giải thích.\n\nMọi chuyện bắt đầu từ hồng cầu. Ở người lớn, mỗi giây có khoảng 2,4 triệu hồng cầu mới ra đời, và sau 100 đến 120 ngày, cũng chừng ấy hồng cầu già phải được dọn đi. Cơ thể phân giải sắc tố đỏ của chúng, trước hết thành một chất màu xanh lục, rồi thành bilirubin màu vàng cam. Gan chuyển chất này xuống ruột cùng với mật.\n\nĐến đây, vi khuẩn tiếp quản. Chúng biến bilirubin thành một chất không màu, và từ chất đó hình thành chất màu vàng urobilin. Nhưng chúng dùng công cụ nào? Một nhóm nghiên cứu ở Mỹ so sánh gen của nhiều loài vi khuẩn đường ruột và tìm ra enzyme chịu trách nhiệm. Họ đặt tên cho nó là BilR. Trong 1.801 mẫu của người lớn khỏe mạnh, chỉ 0,1 phần trăm là không có enzyme này.\n\nMàu vàng đậm hay nhạt chủ yếu tùy vào lượng nước trong nước tiểu. Theo cơ quan y tế NHS của Anh, trong suốt đến vàng nhạt là bình thường. Sau một đêm ngủ hay một ngày nóng, màu sẽ đậm hơn. Một số món ăn cũng nhuộm màu: củ dền làm nước tiểu của một số người hóa hồng, trông đáng sợ nhưng vô hại.",
+      "deep_dive": "Khoảng năm 1669 ở Hamburg, có một người đàn ông gom nước tiểu hết thùng này đến thùng khác. Hennig Brand là nhà giả kim, và như nhiều đồng nghiệp, ông đi tìm hòn đá phù thủy, thứ được cho là có thể biến kim loại thường thành vàng. Một cuốn sách công thức cũ nói rằng nước tiểu có thể biến kim loại thành bạc, thế là Brand thử hàng trăm cách pha trộn.\n\nÔng đun cạn nước tiểu, nung phần cặn đến đỏ rực, và bỗng nhiên hơi sáng rực tràn ngập bình. Chất nhỏ giọt ra bùng cháy, và ngay cả khi đã nguội, nó vẫn tỏa ánh xanh nhạt trong bóng tối. Brand không tìm thấy vàng mà tìm thấy phốtpho, một nguyên tố hóa học mới. Người ta cho rằng ông đã dùng khoảng 5.700 lít nước tiểu để có được vỏn vẹn 120 gam. Ban đầu ông giữ kín cách làm, về sau mới bán lại với giá 200 đồng thaler. Một thế kỷ sau, họa sĩ Joseph Wright đưa một cảnh như thế vào bức tranh nổi tiếng của mình.\n\nThế nhưng màu vàng chẳng liên quan gì đến chuyện đó. Nó đến từ heme, phần giữ sắt trong sắc tố máu. Suốt thời gian dài, giới khoa học biết rằng vi khuẩn đường ruột hẳn phải tham gia biến đổi chất này, nhưng không biết enzyme nào làm việc ấy. Mãi đến năm 2024, khoảng trống này mới được lấp.\n\nKhám phá này không chỉ để thỏa trí tò mò. Nhiều trẻ sơ sinh bị vàng da một thời gian vì quá nhiều bilirubin tích lại trong cơ thể. Các nhà nghiên cứu nhận thấy enzyme của vi khuẩn thường vắng mặt trong những tháng đầu đời, đúng vào lúc chứng vàng da này hay gặp nhất. Đến cuối năm đầu tiên, phần lớn các bé đã có nó. Nhóm nghiên cứu cho rằng có mối liên hệ chặt chẽ, dù còn những nguyên nhân khác góp phần, chẳng hạn lá gan còn đang hoàn thiện.\n\nVậy là chỉ một cái liếc vào bồn cầu cũng cho thấy cả một sự hợp tác: hồng cầu cung cấp nguyên liệu, gan sơ chế, vi khuẩn hoàn thiện, còn thận thì giao hàng."
+    }
+  },
+  "didYouKnow": {
+    "en": "Long ago, Hennig Brand boiled lots of pee to find gold. Instead, he found something that glows in the dark!",
+    "vi": "Ngày xưa, Hennig Brand đun rất nhiều nước tiểu để tìm vàng. Thay vào đó, ông tìm ra một chất phát sáng trong bóng tối!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "blood cell",
+        "vi": "tế bào máu"
+      },
+      "meaning": {
+        "en": "A tiny part of your blood.",
+        "vi": "Một phần bé tí của máu."
+      }
+    },
+    {
+      "term": {
+        "en": "color",
+        "vi": "màu"
+      },
+      "meaning": {
+        "en": "Red, yellow or blue, for example.",
+        "vi": "Ví dụ như đỏ, vàng hay xanh."
+      }
+    },
+    {
+      "term": {
+        "en": "glow",
+        "vi": "phát sáng"
+      },
+      "meaning": {
+        "en": "To shine softly in the dark.",
+        "vi": "Tỏa sáng dịu dàng trong bóng tối."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does your pee look like when you drink a lot?",
+        "vi": "Khi em uống nhiều nước, nước tiểu trông thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Dark brown",
+          "vi": "Nâu đậm"
+        },
+        {
+          "en": "Very light",
+          "vi": "Rất nhạt"
+        },
+        {
+          "en": "Bright green",
+          "vi": "Xanh lè"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The extra water thins out the yellow color.",
+        "vi": "Lượng nước thêm vào làm loãng màu vàng."
+      }
+    },
+    {
+      "question": {
+        "en": "What was Hennig Brand looking for in pee?",
+        "vi": "Hennig Brand tìm gì trong nước tiểu?"
+      },
+      "choices": [
+        {
+          "en": "Salt",
+          "vi": "Muối"
+        },
+        {
+          "en": "Fish",
+          "vi": "Cá"
+        },
+        {
+          "en": "Gold",
+          "vi": "Vàng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "He didn't find any. But he discovered a glowing substance called phosphorus.",
+        "vi": "Ông chẳng tìm thấy vàng. Nhưng ông khám phá ra một chất phát sáng tên là phốtpho."
+      }
+    }
+  ],
+  "related": [
+    "what-kidneys-do",
+    "what-the-liver-does",
+    "how-good-bacteria-help",
+    "how-matches-light"
+  ],
+  "sources": [
+    {
+      "title": "Nature Microbiology: The enzyme behind the yellow (2024)",
+      "url": "https://doi.org/10.1038/s41564-023-01549-x"
+    },
+    {
+      "title": "NHS: Smelly urine",
+      "url": "https://www.nhs.uk/symptoms/smelly-urine/"
+    },
+    {
+      "title": "Beetroot and red urine (1993)",
+      "url": "https://doi.org/10.1097/00008571-199312000-00004"
+    },
+    {
+      "title": "Wikipedia: Urobilin",
+      "url": "https://en.wikipedia.org/wiki/Urobilin"
+    },
+    {
+      "title": "Wikipedia: Red blood cell",
+      "url": "https://en.wikipedia.org/wiki/Red_blood_cell"
+    },
+    {
+      "title": "Wikipedia: Hennig Brand",
+      "url": "https://en.wikipedia.org/wiki/Hennig_Brand"
+    },
+    {
+      "title": "Wikipedia: The Alchemist Discovering Phosphorus",
+      "url": "https://en.wikipedia.org/wiki/The_Alchemist_Discovering_Phosphorus"
+    }
+  ]
+}

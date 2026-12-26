@@ -1,0 +1,188 @@
+{
+  "slug": "what-the-liver-does",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🏭",
+  "title": {
+    "en": "What Your Liver Does",
+    "vi": "Gan của em làm gì?"
+  },
+  "hook": {
+    "en": "Grandpa is 80. His liver is only about three. How can that be?",
+    "vi": "Ông đã 80 tuổi mà gan của ông chỉ chừng ba tuổi. Sao lại thế nhỉ?"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing in three steps: a whole liver, a small piece that grows, and a whole liver again, with a calendar below",
+      "vi": "Hình vẽ ba bước: lá gan nguyên vẹn, một mảnh nhỏ đang lớn lên, rồi lại một lá gan nguyên vẹn, bên dưới là tờ lịch"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What can your liver do that your other inner organs can't?",
+      "vi": "Gan làm được điều gì mà các cơ quan khác bên trong em không làm được?"
+    },
+    "choices": [
+      {
+        "en": "Glow in the dark",
+        "vi": "Phát sáng trong bóng tối"
+      },
+      {
+        "en": "Grow back",
+        "vi": "Mọc lại như cũ"
+      },
+      {
+        "en": "Hold its breath",
+        "vi": "Nín thở thật lâu"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Even if a big part is missing, a healthy liver can grow back within weeks.",
+      "vi": "Dù mất đi một phần lớn, lá gan khỏe mạnh vẫn có thể lớn lại sau vài tuần."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On your right side, behind your ribs, sits a big, dark red helper: your liver.\n\nIt works like a factory. It clears poisons out of your blood. It stores sugar and gives it back when you need energy. It also makes a juice called bile, which helps with fatty food.\n\nAnd it can do a magic trick! If a piece of a healthy liver is missing, it grows back.\n\nIt is always making new cells, too. So even a grandpa's liver is only about three years old!",
+      "explorer": "Which organ in your belly is the heaviest? It's the liver! In adults, it weighs about 1.5 kilograms and sits on the right, behind the lower ribs.\n\nIt has an incredible number of jobs, up to 500 of them. It clears poisons from the blood. It stores sugar and passes it on when your muscles and brain need energy. It keeps a supply of vitamins. And it makes bile, a greenish juice that breaks fat into tiny drops.\n\nBut the best part is something else: the liver can grow back. Doctors make use of this. A healthy adult can give more than half of their liver to a sick person. After only four to six weeks, the rest is working almost like a whole one again!\n\nThe Greeks told a story about a liver that grows back. In it, an eagle eats some of the hero Prometheus's liver by day, and every night it is whole again.",
+      "adult": "No matter how old you are, your liver is hardly out of its toddler years.\n\nIn 2022, researchers determined the age of human liver cells with a trick. Nuclear weapons tests in the 1950s and 60s released radioactive carbon into the air. Since then, its share has been falling year by year, and every new cell stores a little of it, like a date stamp. The result: whether the person was young or old, the liver kept renewing itself, and on average it was less than three years old.\n\nThis constant renewal suits an organ that comes into contact with a great deal. The liver breaks down harmful substances, builds proteins for the blood, stores sugar and vitamins, and produces bile for digesting fat. Experts list up to 500 tasks. No machine can take over all of them.\n\nIt can also replace what is lost. When a living person donates part of their liver, surgeons may remove 55 to 70 percent. Within four to six weeks, the remainder is almost fully functional again. The operation carries risks, though, and so donors are chosen carefully. The ability has its limits as well: if the liver is damaged again and again, scars form in place of healthy tissue.",
+      "deep_dive": "Long before anyone knew what the liver does, people believed it could tell the future. In Babylon, priests examined the livers of sacrificed sheep, and clay models helped them to learn the signs. The Etruscans in Italy did something similar. In 1877, a bronze sheep's liver from around 100 BC was found in a field near Piacenza. Its surface is divided into sections bearing the names of gods, like a map of the heavens.\n\nThe most famous liver belongs to a legend. Because Prometheus stole fire for humankind, Zeus had him chained to a rock. An eagle ate from his liver by day, and by night it grew back. Did the Greeks know about this ability? The question comes up again and again, but there is no proof. The liver was also considered the seat of the emotions, so there would have been other reasons to choose it.\n\nToday, regrowth saves lives. In 1989, a team led by Silvano Raia in São Paulo reported the first successful transplant of part of a liver from a living donor. In Chicago, a two-year-old child received a piece of the mother's liver a few months later. For small children in particular, this was a breakthrough, since a piece of an adult liver is big enough for them.\n\nHow does the organ know when to stop? After the operation, the first genes are switched on within hours, and mature liver cells begin to divide. Messenger substances drive them on, and others put on the brakes once the right size has been reached. The details are still being studied. It is known that around a tenth of the liver can be enough to build it up again.\n\nIts stores are impressive as well. According to estimates, the supply of vitamin A lasts one to two years, and that of vitamin B12 as long as three to five. The sugar reserve, by contrast, is small: about 100 grams, which have to be topped up again and again."
+    },
+    "vi": {
+      "kids": "Ở bên phải người em, phía sau xương sườn, có một người giúp việc to lớn màu đỏ sẫm: lá gan.\n\nGan làm việc như một nhà máy. Nó dọn chất độc ra khỏi máu. Nó cất giữ đường và đưa ra khi em cần năng lượng. Nó còn làm ra một thứ nước gọi là mật, giúp tiêu hóa đồ ăn có mỡ.\n\nGan còn biết làm ảo thuật nữa! Nếu lá gan khỏe mạnh bị mất một mảnh, nó sẽ lớn trở lại.\n\nLúc nào gan cũng tạo ra tế bào mới. Vì thế, ngay cả gan của ông cũng chỉ chừng ba tuổi thôi!",
+      "explorer": "Cơ quan nào trong bụng em nặng nhất? Chính là gan! Ở người lớn, gan nặng khoảng 1,5 kilôgam và nằm bên phải, phía sau những xương sườn dưới.\n\nGan có nhiều việc đến khó tin, lên tới 500 việc. Nó dọn chất độc khỏi máu. Nó cất giữ đường rồi chuyển đi khi cơ bắp và não cần năng lượng. Nó dự trữ vitamin. Và nó làm ra mật, thứ dịch màu xanh vàng giúp chia mỡ thành những giọt li ti.\n\nNhưng điều tuyệt nhất lại là chuyện khác: gan có thể lớn trở lại. Các bác sĩ tận dụng điều này. Một người lớn khỏe mạnh có thể tặng hơn nửa lá gan của mình cho người bệnh. Chỉ sau bốn đến sáu tuần, phần còn lại đã làm việc gần như một lá gan nguyên vẹn!\n\nNgười Hy Lạp xưa có câu chuyện về một lá gan mọc lại. Trong truyện, ban ngày đại bàng ăn gan của người anh hùng Prometheus, và cứ mỗi đêm, lá gan lại lành lặn như cũ.",
+      "adult": "Dù bạn bao nhiêu tuổi, lá gan của bạn cũng chỉ vừa qua tuổi tập đi.\n\nNăm 2022, các nhà nghiên cứu xác định tuổi của tế bào gan người bằng một mẹo hay. Những vụ thử vũ khí hạt nhân trong thập niên 1950 và 1960 đã thải cacbon phóng xạ vào không khí. Từ đó, tỷ lệ của nó giảm dần qua từng năm, và mỗi tế bào mới đều giữ lại một chút, như một con dấu ngày tháng. Kết quả: dù người đó trẻ hay già, gan vẫn không ngừng tự đổi mới, và tính trung bình chưa đến ba tuổi.\n\nSự đổi mới liên tục ấy rất hợp với một cơ quan phải tiếp xúc với đủ thứ. Gan phân giải chất có hại, tạo protein cho máu, dự trữ đường và vitamin, và tiết mật để tiêu hóa chất béo. Giới chuyên môn kể ra tới 500 nhiệm vụ. Chưa có máy móc nào làm thay được tất cả.\n\nGan còn bù lại được phần đã mất. Khi một người còn sống hiến một phần gan, bác sĩ phẫu thuật có thể cắt đi 55 đến 70 phần trăm. Trong vòng bốn đến sáu tuần, phần còn lại đã hoạt động gần như đầy đủ. Tuy vậy, ca mổ có rủi ro, nên người hiến được lựa chọn cẩn thận. Khả năng này cũng có giới hạn: nếu gan bị tổn thương hết lần này đến lần khác, sẹo sẽ hình thành thay cho mô khỏe mạnh.",
+      "deep_dive": "Rất lâu trước khi có ai biết gan làm gì, người ta đã tin rằng nó có thể báo trước tương lai. Ở Babylon, các thầy tế xem xét gan của những con cừu hiến tế, và các mô hình bằng đất sét giúp họ học cách đọc dấu hiệu. Người Etrusca ở Ý cũng làm tương tự. Năm 1877, người ta tìm thấy một lá gan cừu bằng đồng có từ khoảng năm 100 trước Công nguyên trên cánh đồng gần Piacenza. Bề mặt của nó được chia thành nhiều ô mang tên các vị thần, như một tấm bản đồ bầu trời.\n\nLá gan nổi tiếng nhất thuộc về một truyền thuyết. Vì Prometheus đánh cắp lửa cho loài người, thần Zeus sai xích chàng vào tảng đá. Ban ngày, một con đại bàng đến ăn gan chàng, ban đêm lá gan mọc lại. Liệu người Hy Lạp có biết đến khả năng này của gan? Câu hỏi ấy cứ được nêu lên mãi, nhưng không có bằng chứng. Thời đó gan cũng được coi là nơi chứa đựng cảm xúc, nên họ có thể chọn nó vì những lý do khác.\n\nNgày nay, khả năng lớn lại của gan cứu sống nhiều người. Năm 1989, nhóm của Silvano Raia ở São Paulo báo cáo ca ghép thành công đầu tiên một phần gan từ người hiến còn sống. Vài tháng sau, ở Chicago, một em bé hai tuổi được nhận một mảnh gan của mẹ mình. Đây là bước đột phá, đặc biệt với trẻ nhỏ, vì một mảnh gan người lớn là đủ lớn cho các em.\n\nLàm sao gan biết lúc nào phải dừng? Sau ca mổ, những gen đầu tiên được bật lên chỉ trong vài giờ, và các tế bào gan trưởng thành bắt đầu phân chia. Có những chất truyền tin thúc chúng tiến lên, và những chất khác hãm lại khi gan đã đạt kích thước phù hợp. Các chi tiết vẫn đang được nghiên cứu. Người ta biết rằng chỉ khoảng một phần mười lá gan cũng có thể đủ để dựng lại toàn bộ.\n\nKho dự trữ của gan cũng rất ấn tượng. Theo ước tính, lượng vitamin A trong gan đủ dùng một đến hai năm, còn vitamin B12 thì tới ba đến năm năm. Ngược lại, kho đường khá nhỏ: chừng 100 gam, phải bổ sung thường xuyên."
+    }
+  },
+  "didYouKnow": {
+    "en": "In Italy, someone found an ancient sheep's liver made of bronze in a field. It is covered with the names of gods!",
+    "vi": "Trên một cánh đồng ở Ý, người ta tìm thấy lá gan cừu cổ xưa bằng đồng. Trên đó khắc đầy tên các vị thần!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "liver",
+        "vi": "gan"
+      },
+      "meaning": {
+        "en": "A big organ that cleans blood and stores energy.",
+        "vi": "Cơ quan lớn làm sạch máu và dự trữ năng lượng."
+      }
+    },
+    {
+      "term": {
+        "en": "organ",
+        "vi": "cơ quan"
+      },
+      "meaning": {
+        "en": "A body part with its own job, like the heart.",
+        "vi": "Bộ phận cơ thể có việc riêng, như trái tim."
+      }
+    },
+    {
+      "term": {
+        "en": "poison",
+        "vi": "chất độc"
+      },
+      "meaning": {
+        "en": "Something that can harm your body.",
+        "vi": "Thứ có thể gây hại cho cơ thể."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the bile made by your liver help with?",
+        "vi": "Mật do gan làm ra giúp em việc gì?"
+      },
+      "choices": [
+        {
+          "en": "Loud singing",
+          "vi": "Hát thật to"
+        },
+        {
+          "en": "Curly hair",
+          "vi": "Làm tóc xoăn"
+        },
+        {
+          "en": "Fatty food",
+          "vi": "Đồ ăn có mỡ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Bile is a juice that helps your body with fat.",
+        "vi": "Mật là thứ nước giúp cơ thể xử lý chất béo."
+      }
+    },
+    {
+      "question": {
+        "en": "About how old is a grandpa's liver?",
+        "vi": "Lá gan của một người ông chừng bao nhiêu tuổi?"
+      },
+      "choices": [
+        {
+          "en": "About three years",
+          "vi": "Khoảng ba tuổi"
+        },
+        {
+          "en": "About eighty years",
+          "vi": "Khoảng tám mươi tuổi"
+        },
+        {
+          "en": "About a thousand years",
+          "vi": "Khoảng một nghìn tuổi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The liver keeps making new cells, so it stays young.",
+        "vi": "Gan không ngừng tạo tế bào mới nên trẻ mãi."
+      }
+    }
+  ],
+  "related": [
+    "what-kidneys-do",
+    "why-pee-is-yellow",
+    "how-cuts-heal",
+    "why-sugar-gives-energy"
+  ],
+  "sources": [
+    {
+      "title": "Cell Systems: How the human liver renews itself (2022)",
+      "url": "https://doi.org/10.1016/j.cels.2022.05.001"
+    },
+    {
+      "title": "NIDDK: Your digestive system and how it works",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works"
+    },
+    {
+      "title": "Wikipedia: Liver",
+      "url": "https://en.wikipedia.org/wiki/Liver"
+    },
+    {
+      "title": "Wikipedia: Liver regeneration",
+      "url": "https://en.wikipedia.org/wiki/Liver_regeneration"
+    },
+    {
+      "title": "Wikipedia: Liver transplantation",
+      "url": "https://en.wikipedia.org/wiki/Liver_transplantation"
+    },
+    {
+      "title": "Wikipedia: Prometheus",
+      "url": "https://en.wikipedia.org/wiki/Prometheus"
+    },
+    {
+      "title": "Wikipedia: Bomb pulse",
+      "url": "https://en.wikipedia.org/wiki/Bomb_pulse"
+    },
+    {
+      "title": "Wikipedia: Liver of Piacenza",
+      "url": "https://en.wikipedia.org/wiki/Liver_of_Piacenza"
+    }
+  ]
+}
