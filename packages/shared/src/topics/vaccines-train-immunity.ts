@@ -106,34 +106,34 @@ export const vaccinesTrainImmunity = defineCoreTopic({
     },
     vi: {
       kids: {
-        title: "Vaccine huấn luyện hệ miễn dịch thế nào?",
-        dek: "Vaccine là buổi tập dượt cho đội bảo vệ của cơ thể.",
-        body: "Hệ miễn dịch giúp cơ thể chống lại vi trùng. Vaccine cho cơ thể xem một mảnh vô hại hoặc một dạng đã yếu của vi trùng. Có loại thì đưa bản hướng dẫn để cơ thể tự tạo ra một mảnh vô hại.\n\nNhờ bản xem trước ấy, hệ miễn dịch được tập và ghi nhớ. Sau này, nếu vi trùng thật tới, cơ thể nhận ra nhanh hơn và chống lại mạnh hơn. Vì thế vaccine có thể giúp ta không bị bệnh rất nặng.",
+        title: "Vắc xin huấn luyện hệ miễn dịch thế nào?",
+        dek: "Vắc xin là buổi tập dượt cho đội bảo vệ của cơ thể.",
+        body: "Hệ miễn dịch giúp cơ thể chống lại vi trùng. Vắc xin cho cơ thể xem một mảnh vô hại hoặc một dạng đã yếu của vi trùng. Có loại thì đưa bản hướng dẫn để cơ thể tự tạo ra một mảnh vô hại.\n\nNhờ bản xem trước ấy, hệ miễn dịch được tập và ghi nhớ. Sau này, nếu vi trùng thật tới, cơ thể nhận ra nhanh hơn và chống lại mạnh hơn. Vì thế vắc xin có thể giúp ta không bị bệnh rất nặng.",
         keyTakeaways: [
-          "Vaccine cho hệ miễn dịch xem trước vi trùng mà vẫn an toàn.",
+          "Vắc xin cho hệ miễn dịch xem trước vi trùng mà vẫn an toàn.",
           "Cơ thể tạo ra các tế bào nhớ.",
           "Nhờ nhớ được, cơ thể chống lại nhanh hơn khi vi trùng thật tới.",
         ],
-        didYouKnow: "Chữ vaccine đến từ vacca, tiếng Latin nghĩa là con bò. Ngày xưa, người ta dùng bệnh đậu bò để phòng bệnh đậu mùa.",
+        didYouKnow: "Chữ vắc xin đến từ vacca, tiếng Latinh nghĩa là con bò. Ngày xưa, người ta dùng bệnh đậu bò để phòng bệnh đậu mùa.",
         quiz: {
-          question: "Vaccine giúp cơ thể làm gì?",
+          question: "Vắc xin giúp cơ thể làm gì?",
           choices: [
             "Quên hết cách chống lại vi trùng",
             "Tập trước với một loại vi trùng",
             "Thay hết máu của một người",
           ],
           correctIndex: 1,
-          explanation: "Vaccine giúp hệ miễn dịch ghi nhớ, nên khi vi trùng tới thì cơ thể đã sẵn sàng.",
+          explanation: "Vắc xin giúp hệ miễn dịch ghi nhớ, nên khi vi trùng tới thì cơ thể đã sẵn sàng.",
         },
       },
       explorer: {
-        title: "Vaccine và trí nhớ miễn dịch",
+        title: "Vắc xin và trí nhớ miễn dịch",
         dek: "Kháng nguyên giúp tế bào B và tế bào T tập luyện, tạo ra kháng thể mà không gây cả trận bệnh.",
-        body: "Vaccine đưa vào cơ thể một kháng nguyên, tức là phân tử mà hệ miễn dịch nhận ra được. Các tế bào trình diện kháng nguyên đưa nó cho tế bào T xem. Tế bào T hỗ trợ giúp tế bào B tạo ra kháng thể. Một số tế bào B và T trở thành tế bào nhớ, sống được nhiều năm.\n\nCó vài loại vaccine. Có loại dùng vi trùng đã bất hoạt. Có loại dùng vi trùng sống đã làm yếu. Loại khác chỉ dùng một protein, hoặc dùng mRNA, bản hướng dẫn để tế bào tạo ra protein của virus trong thời gian ngắn. Tất cả đều nhằm giúp cơ thể ghi nhớ mà không phải chịu mối nguy của bệnh thật.\n\nSau khi tiêm, nếu gặp mầm bệnh thật, cơ thể phản ứng nhanh và mạnh hơn. Đó là miễn dịch thích ứng đang làm việc.",
+        body: "Vắc xin đưa vào cơ thể một kháng nguyên, tức là phân tử mà hệ miễn dịch nhận ra được. Các tế bào trình diện kháng nguyên đưa nó cho tế bào T xem. Tế bào T hỗ trợ giúp tế bào B tạo ra kháng thể. Một số tế bào B và T trở thành tế bào nhớ, sống được nhiều năm.\n\nCó vài loại vắc xin. Có loại dùng vi trùng đã bất hoạt. Có loại dùng vi trùng sống đã làm yếu. Loại khác chỉ dùng một protein, hoặc dùng mRNA, bản hướng dẫn để tế bào tạo ra protein của virus trong thời gian ngắn. Tất cả đều nhằm giúp cơ thể ghi nhớ mà không phải chịu mối nguy của bệnh thật.\n\nSau khi tiêm, nếu gặp mầm bệnh thật, cơ thể phản ứng nhanh và mạnh hơn. Đó là miễn dịch thích ứng đang làm việc.",
         keyTakeaways: [
           "Kháng nguyên là thứ để hệ miễn dịch tập nhận ra.",
           "Tế bào nhớ B và T giúp cơ thể phòng thủ nhanh hơn ở lần sau.",
-          "Các loại vaccine khác nhau cùng dạy hệ miễn dịch một bài học.",
+          "Các loại vắc xin khác nhau cùng dạy hệ miễn dịch một bài học.",
         ],
         didYouKnow: "Năm 1796, Edward Jenner thử dùng đậu bò để phòng bệnh đậu mùa.",
         quiz: {
@@ -148,30 +148,30 @@ export const vaccinesTrainImmunity = defineCoreTopic({
         },
       },
       adult: {
-        title: "Vaccine huấn luyện hệ miễn dịch ra sao",
+        title: "Vắc xin huấn luyện hệ miễn dịch ra sao",
         dek: "Cơ thể gặp kháng nguyên trong tầm kiểm soát để ghi nhớ mà không phải trải qua cả trận bệnh.",
-        body: "Vaccine có hiệu quả vì miễn dịch thích ứng biết ghi nhớ. Khi gặp kháng nguyên, các tế bào lympho vốn chưa từng thấy nó nhân lên thành tế bào hiệu ứng và tế bào nhớ. Kháng thể có thể vô hiệu hóa mầm bệnh. Tế bào T gây độc có thể diệt những tế bào bị nhiễm. Tế bào nhớ sống lâu và phản ứng nhanh hơn khi gặp lại kháng nguyên.\n\nMột số vaccine có thêm chất bổ trợ. Chất này làm tín hiệu báo động của miễn dịch bẩm sinh mạnh lên, báo cho miễn dịch thích ứng biết rằng kháng nguyên này quan trọng. Vaccine mRNA mang bản hướng dẫn chứ không mang virus sống. Tế bào tạo ra một protein của virus và trưng các mảnh của nó ra, sau đó mRNA bị phân hủy. Vaccine vector virus và vaccine tiểu đơn vị protein đi đường khác nhưng tới cùng một đích.\n\nKhông vaccine nào hoàn hảo. Khả năng bảo vệ có thể giảm dần, biến thể có thể tránh được một số kháng thể, và vẫn có những tác dụng phụ hiếm gặp. Với nhiều bệnh, khi đông người được tiêm chủng, bệnh cũng ít lây hơn, nhờ đó bảo vệ cả những người không tiêm được. Với mỗi người, lợi ích cốt lõi vẫn là trí nhớ miễn dịch.",
+        body: "Vắc xin có hiệu quả vì miễn dịch thích ứng biết ghi nhớ. Khi gặp kháng nguyên, các tế bào lympho vốn chưa từng thấy nó nhân lên thành tế bào hiệu ứng và tế bào nhớ. Kháng thể có thể vô hiệu hóa mầm bệnh. Tế bào T gây độc có thể diệt những tế bào bị nhiễm. Tế bào nhớ sống lâu và phản ứng nhanh hơn khi gặp lại kháng nguyên.\n\nMột số vắc xin có thêm chất bổ trợ. Chất này làm tín hiệu báo động của miễn dịch bẩm sinh mạnh lên, báo cho miễn dịch thích ứng biết rằng kháng nguyên này quan trọng. Vắc xin mRNA mang bản hướng dẫn chứ không mang virus sống. Tế bào tạo ra một protein của virus và trưng các mảnh của nó ra, sau đó mRNA bị phân hủy. Vắc xin vector virus và vắc xin tiểu đơn vị protein đi đường khác nhưng tới cùng một đích.\n\nKhông vắc xin nào hoàn hảo. Khả năng bảo vệ có thể giảm dần, biến thể có thể tránh được một số kháng thể, và vẫn có những tác dụng phụ hiếm gặp. Với nhiều bệnh, khi đông người được tiêm chủng, bệnh cũng ít lây hơn, nhờ đó bảo vệ cả những người không tiêm được. Với mỗi người, lợi ích cốt lõi vẫn là trí nhớ miễn dịch.",
         keyTakeaways: [
-          "Vaccine giúp cơ thể tạo ra tế bào lympho nhớ và kháng thể.",
-          "Các công nghệ vaccine khác nhau nhưng cùng một mục tiêu huấn luyện.",
+          "Vắc xin giúp cơ thể tạo ra tế bào lympho nhớ và kháng thể.",
+          "Các công nghệ vắc xin khác nhau nhưng cùng một mục tiêu huấn luyện.",
           "Đôi khi cần tiêm nhắc lại vì miễn dịch giảm dần và có biến thể.",
         ],
         didYouKnow: "Đậu mùa là bệnh đầu tiên ở người bị xóa sổ, phần lớn nhờ tiêm chủng.",
         quiz: {
-          question: "Vaccine mRNA đưa vào cơ thể thứ gì?",
+          question: "Vắc xin mRNA đưa vào cơ thể thứ gì?",
           choices: [
             "Một virus sống hoàn chỉnh có thể gây bệnh",
             "Bản hướng dẫn tạo một protein của virus",
             "Kháng sinh diệt vi khuẩn trong ruột",
           ],
           correctIndex: 1,
-          explanation: "Tế bào làm theo bản hướng dẫn tạm thời ấy trong thời gian ngắn. Vaccine không chứa virus sống gây bệnh.",
+          explanation: "Tế bào làm theo bản hướng dẫn tạm thời ấy trong thời gian ngắn. Vắc xin không chứa virus sống gây bệnh.",
         },
       },
       deep_dive: {
-        title: "Miễn dịch học vaccine, từ kháng nguyên đến trí nhớ",
+        title: "Miễn dịch học vắc xin, từ kháng nguyên đến trí nhớ",
         dek: "Trung tâm mầm, sự trưởng thành ái lực, tế bào T hỗ trợ và những chỉ số cho biết cơ thể đã được bảo vệ.",
-        body: "Sau khi tiêm, tế bào tua mang kháng nguyên tới hạch bạch huyết. Ở đó, tế bào T CD4 hỗ trợ nang và tế bào B gặp nhau trong các trung tâm mầm. Nhờ siêu đột biến soma và chọn lọc, kháng thể gắn với kháng nguyên ngày càng chặt hơn. Tương bào tiết ra kháng thể. Tế bào B nhớ và các tương bào sống lâu là lực lượng dự trữ của miễn dịch dịch thể. Tế bào T CD8 góp sức khi kháng nguyên được trình diện trên MHC I, điều đặc biệt quan trọng với mầm bệnh sống bên trong tế bào và với một số vaccine phòng virus.\n\nMiễn dịch bẩm sinh quyết định phản ứng mạnh hay yếu. Các thụ thể nhận dạng mẫu phát hiện chất bổ trợ hoặc tín hiệu nguy hiểm đi kèm vaccine, rồi bật tín hiệu đồng kích thích. Không có những tín hiệu ấy, kháng nguyên đứng một mình có thể bị bỏ qua, thậm chí khiến cơ thể dung nạp nó. Hạt nano lipid chứa mRNA vừa đưa bản hướng dẫn, vừa kích thích miễn dịch bẩm sinh.\n\nCác chỉ số cho biết cơ thể đã được bảo vệ khác nhau tùy bệnh. Với một số virus, hiệu giá kháng thể trung hòa cho phép dự đoán khả năng bảo vệ. Với những bệnh khác, phản ứng của tế bào T lại quan trọng. Lần gặp kháng nguyên đầu tiên để lại dấu ấn miễn dịch, đôi khi gọi là “original antigenic sin”, và dấu ấn ấy ảnh hưởng đến phản ứng với mũi nhắc. Vì thế, ngành vaccine học hiện đại không chỉ xem mũi tiêm có an toàn không, mà còn đo nhánh miễn dịch nào được huấn luyện và trí nhớ ấy kéo dài bao lâu.",
+        body: "Sau khi tiêm, tế bào tua mang kháng nguyên tới hạch bạch huyết. Ở đó, tế bào T CD4 hỗ trợ nang và tế bào B gặp nhau trong các trung tâm mầm. Nhờ siêu đột biến soma và chọn lọc, kháng thể gắn với kháng nguyên ngày càng chặt hơn. Tương bào tiết ra kháng thể. Tế bào B nhớ và các tương bào sống lâu là lực lượng dự trữ của miễn dịch dịch thể. Tế bào T CD8 góp sức khi kháng nguyên được trình diện trên MHC I, điều đặc biệt quan trọng với mầm bệnh sống bên trong tế bào và với một số vắc xin phòng virus.\n\nMiễn dịch bẩm sinh quyết định phản ứng mạnh hay yếu. Các thụ thể nhận dạng mẫu phát hiện chất bổ trợ hoặc tín hiệu nguy hiểm đi kèm vắc xin, rồi bật tín hiệu đồng kích thích. Không có những tín hiệu ấy, kháng nguyên đứng một mình có thể bị bỏ qua, thậm chí khiến cơ thể dung nạp nó. Hạt nano lipid chứa mRNA vừa đưa bản hướng dẫn, vừa kích thích miễn dịch bẩm sinh.\n\nCác chỉ số cho biết cơ thể đã được bảo vệ khác nhau tùy bệnh. Với một số virus, hiệu giá kháng thể trung hòa cho phép dự đoán khả năng bảo vệ. Với những bệnh khác, phản ứng của tế bào T lại quan trọng. Lần gặp kháng nguyên đầu tiên để lại dấu ấn miễn dịch, đôi khi gọi là “original antigenic sin”, và dấu ấn ấy ảnh hưởng đến phản ứng với mũi nhắc. Vì thế, ngành vắc xin học hiện đại không chỉ xem mũi tiêm có an toàn không, mà còn đo nhánh miễn dịch nào được huấn luyện và trí nhớ ấy kéo dài bao lâu.",
         keyTakeaways: [
           "Sau khi tiêm, các trung tâm mầm giúp kháng thể ngày càng gắn chặt hơn.",
           "Miễn dịch bẩm sinh và chất bổ trợ giúp khởi động phản ứng thích ứng mạnh.",

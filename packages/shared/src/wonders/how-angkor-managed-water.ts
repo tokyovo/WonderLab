@@ -55,7 +55,7 @@ export const howAngkorManagedWater = defineWonder({
   prove: [
     {
       question: t("Your canal works well. Then a storm makes the water four times as deep. What happens to its speed?", "Kênh đang chảy tốt thì bão đến, nước sâu gấp bốn lần. Tốc độ dòng nước sẽ ra sao?"),
-      choices: [t("It goes up", "Nhanh lên"), t("It stays the same", "Giữ nguyên"), t("The water stops", "Nước ngừng chảy")],
+      choices: [t("It goes up", "Chảy nhanh hơn"), t("It stays the same", "Giữ nguyên"), t("The water stops", "Nước ngừng chảy")],
       correct: 0,
       why: t("In deep water, less of the flow rubs against the bottom and sides, so it runs faster.", "Nước càng sâu thì phần bị đáy và bờ kênh cản lại càng ít, nên chảy nhanh hơn."),
     },
