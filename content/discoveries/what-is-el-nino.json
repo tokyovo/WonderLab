@@ -1,0 +1,206 @@
+{
+  "slug": "what-is-el-nino",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🌡️",
+  "title": {
+    "en": "What is El Niño?",
+    "vi": "El Niño là gì?"
+  },
+  "hook": {
+    "en": "When one sea gets a fever, the weather changes far away.",
+    "vi": "Khi một vùng biển nóng lên, thời tiết ở rất xa cũng đổi theo."
+  },
+  "search": {
+    "en": [
+      "La Niña",
+      "Pacific",
+      "warm sea",
+      "Peru",
+      "drought",
+      "flood",
+      "climate"
+    ],
+    "vi": [
+      "La Niña",
+      "Thái Bình Dương",
+      "biển ấm",
+      "hạn hán",
+      "xâm nhập mặn",
+      "nắng nóng",
+      "Peru"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A satellite map of the Pacific Ocean in October 1997: a white and red tongue of high, warm water reaches from South America along the equator",
+      "vi": "Bản đồ vệ tinh Thái Bình Dương tháng 10 năm 1997: một dải nước ấm, cao, màu trắng và đỏ kéo dài từ Nam Mỹ dọc theo xích đạo"
+    },
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA26099"
+  },
+  "guess": {
+    "question": {
+      "en": "What does the name El Niño mean?",
+      "vi": "Tên El Niño nghĩa là gì?"
+    },
+    "choices": [
+      {
+        "en": "The hot sea",
+        "vi": "Biển nóng"
+      },
+      {
+        "en": "The little boy",
+        "vi": "Cậu bé"
+      },
+      {
+        "en": "The big storm of the south",
+        "vi": "Cơn bão lớn phương nam"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "It is Spanish. Fishermen thought of the Christ child, because the warm water often came around Christmas.",
+      "vi": "Đó là tiếng Tây Ban Nha. Ngư dân nghĩ tới Chúa Hài Đồng, vì nước ấm hay đến vào dịp Giáng sinh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Pacific is the biggest ocean on Earth. Usually, wind pushes its warm water toward Asia.\n\nBut every few years, this wind gets weak. Then the warm water flows back toward South America. The sea there gets warmer than usual. This is called El Niño.\n\nWarm water needs more room than cold water. So the sea even stands a little higher there!\n\nThe warm sea changes the wind and the rain. In some countries it rains too much, in others too little. El Niño is Spanish and means \"the little boy\".",
+      "explorer": "Why does a sea have the name of a little boy? Fishermen in South America noticed long ago that the water was sometimes unusually warm, often around Christmas. So they named it after the Christ child: El Niño de Navidad.\n\nFor the fishermen, it was bad news. Normally, cold water rises from the deep there. It is full of nutrients. Tiny floating algae feed on them, fish feed on the algae, and bigger animals feed on the fish. In El Niño, less cold water comes up. Then everyone in this chain gets less to eat.\n\nEl Niño comes every two to seven years, but not on a fixed timetable. It usually lasts nine to twelve months.\n\nThere is an opposite too. When the wind is stronger than usual and the sea there gets colder, it is called La Niña, \"the little girl\".",
+      "adult": "As this text is being written, in December 2026, an El Niño is under way. The American weather service announced it in June. By the end of November, an important part of the Pacific was about 2.4 °C warmer than usual. That sounds like little, but it is an enormous amount of heat. Weather services call the event very strong and expect it to weaken in spring 2027.\n\nWhat does that mean for Vietnam? The national weather center expected a December that was warmer than usual. There can still be cold spells, but shorter ones. Less rain is expected in central and southern Vietnam. In the Mekong Delta, there is another worry. If less fresh water comes down the river, salty sea water pushes farther inland. That harms rice and fruit trees.\n\nBut El Niño does not decide everything. It makes some kinds of weather more likely, as if someone had put a weight inside a dice. The weather services stress that no effect is certain at any one place. Even in a dry year, heavy rain can cause floods. That is why people prepare for both and follow the forecasts.",
+      "deep_dive": "In normal years, the Pacific is not level. The trade winds push warm water westward along the equator. So the sea near Indonesia stands about half a meter higher than near Peru. In the west, the warm layer is roughly 140 meters deep, in the east only about 30. That is why cold deep water can easily reach the surface off South America.\n\nIn 1969, the meteorologist Jacob Bjerknes described how sea and air drive each other. If the trade winds weaken, warm water spreads to the east. There it warms the air, which rises and brings rain clouds. But the winds blow because of the difference between the warm west and the cool east. If this difference shrinks, the winds become even weaker, and still more warm water flows east. A small disturbance can grow in this way. After about a year, enough warm water has usually drained away from the equator, and the cycle turns around.\n\nSatellites can watch the beginning. When the wind in the west weakens or even turns for a while, a flat, broad swell of warm water starts to travel along the equator. It is hundreds of kilometers wide but only a few to a dozen or so centimeters high. In the spring of 2026, such waves reached South America, and by mid-May the sea off Peru was more than 15 centimeters higher than usual.\n\nWhy one El Niño becomes strong and another stays weak is hard to predict. Even in December 2026, the experts could only give probabilities for the coming months. How global warming will change El Niño is also still being studied."
+    },
+    "vi": {
+      "kids": "Thái Bình Dương là đại dương lớn nhất Trái Đất. Bình thường, gió đẩy nước ấm của nó về phía châu Á.\n\nNhưng cứ vài năm một lần, gió này yếu đi. Khi ấy nước ấm chảy ngược về phía Nam Mỹ. Biển ở đó ấm hơn bình thường. Người ta gọi đó là El Niño.\n\nNước ấm cần nhiều chỗ hơn nước lạnh. Vì thế mặt biển ở đó còn cao lên một chút nữa!\n\nBiển ấm làm gió và mưa thay đổi. Có nước mưa quá nhiều, có nước lại quá ít. El Niño là tiếng Tây Ban Nha, nghĩa là \"cậu bé\".",
+      "explorer": "Vì sao biển lại mang tên một cậu bé? Từ lâu, ngư dân Nam Mỹ nhận thấy có những lúc nước biển ấm khác thường, hay vào dịp Giáng sinh. Họ bèn đặt tên theo Chúa Hài Đồng: El Niño de Navidad.\n\nVới ngư dân, đó là tin buồn. Bình thường, ở vùng biển ấy nước lạnh từ dưới sâu trồi lên. Nước này giàu chất dinh dưỡng. Tảo li ti trôi nổi sống nhờ chúng, cá ăn tảo, rồi những con vật lớn hơn ăn cá. Khi có El Niño, nước lạnh trồi lên ít hơn. Thế là cả chuỗi đều thiếu thức ăn.\n\nEl Niño đến sau mỗi hai đến bảy năm, nhưng không theo lịch cố định. Nó thường kéo dài chín đến mười hai tháng.\n\nCũng có hiện tượng ngược lại. Khi gió mạnh hơn bình thường và biển ở đó lạnh đi, người ta gọi là La Niña, nghĩa là \"cô bé\".",
+      "adult": "Lúc bài này được viết, tháng 12 năm 2026, một đợt El Niño đang diễn ra. Cơ quan thời tiết Mỹ công bố nó từ tháng 6. Đến cuối tháng 11, một vùng quan trọng của Thái Bình Dương nóng hơn trung bình nhiều năm khoảng 2,4 °C. Nghe thì ít, nhưng đó là một lượng nhiệt khổng lồ. Các cơ quan khí tượng xếp đợt này vào loại rất mạnh và dự báo nó sẽ yếu đi vào mùa xuân 2027.\n\nVới Việt Nam, điều đó có nghĩa gì? Trung tâm Dự báo Khí tượng Thủy văn quốc gia dự báo tháng 12 ấm hơn trung bình nhiều năm. Vẫn có thể có những đợt rét đậm, nhưng ngắn hơn. Trung Bộ và Nam Bộ có thể ít mưa hơn. Ở Đồng bằng sông Cửu Long còn có một nỗi lo khác. Khi nước ngọt từ thượng nguồn đổ về ít đi, nước mặn từ biển lấn sâu vào đất liền. Lúa và vườn cây ăn trái đều bị ảnh hưởng.\n\nNhưng El Niño không quyết định tất cả. Nó chỉ làm cho vài kiểu thời tiết dễ xảy ra hơn, giống như có ai gắn thêm vật nặng vào con xúc xắc. Các cơ quan khí tượng nhấn mạnh rằng không phải nơi nào cũng chắc chắn bị hạn. Ngay cả trong năm khô, mưa lớn vẫn có thể gây lũ. Vì vậy người ta chuẩn bị cho cả hai và theo dõi các bản tin dự báo.",
+      "deep_dive": "Vào năm bình thường, mặt Thái Bình Dương không hề bằng phẳng. Gió tín phong đẩy nước ấm về phía tây dọc theo xích đạo. Vì thế, mặt biển gần Indonesia cao hơn gần Peru khoảng nửa mét. Ở phía tây, lớp nước ấm dày chừng 140 mét, còn ở phía đông chỉ khoảng 30 mét. Đó là lý do nước lạnh dưới sâu dễ dàng trồi lên mặt biển ngoài khơi Nam Mỹ.\n\nNăm 1969, nhà khí tượng Jacob Bjerknes mô tả cách biển và không khí thúc đẩy lẫn nhau. Nếu gió tín phong yếu đi, nước ấm lan về phía đông. Ở đó nó sưởi ấm không khí, không khí bốc lên và tạo mây mưa. Nhưng gió thổi được là nhờ chênh lệch giữa phía tây ấm và phía đông mát. Chênh lệch này giảm thì gió lại càng yếu, và nước ấm lại càng chảy về phía đông. Một xáo trộn nhỏ có thể lớn dần theo cách ấy. Sau chừng một năm, nước ấm ở vùng xích đạo thường đã vơi đi nhiều, và vòng quay đổi chiều.\n\nVệ tinh theo dõi được lúc khởi đầu. Khi gió ở phía tây yếu đi hoặc có lúc đổi chiều, một gợn nước ấm rộng và thấp bắt đầu di chuyển dọc xích đạo. Nó rộng hàng trăm kilômét nhưng chỉ cao vài xentimét đến hơn chục xentimét. Mùa xuân 2026, những con sóng như vậy đã tới Nam Mỹ, và đến giữa tháng 5, mặt biển ngoài khơi Peru cao hơn bình thường hơn 15 xentimét.\n\nVì sao đợt El Niño này mạnh mà đợt kia lại yếu thì rất khó đoán trước. Ngay trong tháng 12 năm 2026, các chuyên gia cũng chỉ đưa ra được xác suất cho những tháng sắp tới. Trái Đất nóng lên sẽ làm El Niño thay đổi thế nào cũng là điều đang được nghiên cứu."
+    }
+  },
+  "didYouKnow": {
+    "en": "In May 2026, warm water made the sea off Peru stand more than 15 centimeters higher than usual!",
+    "vi": "Tháng 5 năm 2026, nước ấm làm mặt biển ngoài khơi Peru cao hơn bình thường hơn 15 xentimét!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "equator",
+        "vi": "xích đạo"
+      },
+      "meaning": {
+        "en": "The line around the middle of the Earth.",
+        "vi": "Đường tưởng tượng vòng quanh giữa Trái Đất."
+      }
+    },
+    {
+      "term": {
+        "en": "trade winds",
+        "vi": "gió tín phong"
+      },
+      "meaning": {
+        "en": "Steady winds near the equator that blow from the east.",
+        "vi": "Gió thổi đều từ phía đông ở gần xích đạo."
+      }
+    },
+    {
+      "term": {
+        "en": "nutrients",
+        "vi": "chất dinh dưỡng"
+      },
+      "meaning": {
+        "en": "Things that living beings need to grow.",
+        "vi": "Những chất mà sinh vật cần để lớn lên."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "In El Niño years the sea near Peru gets warm. What else happens to it?",
+        "vi": "Vào năm El Niño, biển gần Peru ấm lên. Còn chuyện gì nữa xảy ra với nó?"
+      },
+      "choices": [
+        {
+          "en": "The water turns sweet",
+          "vi": "Nước hóa ngọt"
+        },
+        {
+          "en": "It freezes at night",
+          "vi": "Ban đêm nó đóng băng"
+        },
+        {
+          "en": "It stands a little higher",
+          "vi": "Mặt biển cao lên một chút"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Warm water takes up more room. In May 2026 the sea there stood more than 15 centimeters higher than usual.",
+        "vi": "Nước ấm chiếm nhiều chỗ hơn. Tháng 5 năm 2026, mặt biển ở đó cao hơn bình thường hơn 15 xentimét."
+      }
+    },
+    {
+      "question": {
+        "en": "What gets weak when El Niño begins?",
+        "vi": "Điều gì yếu đi khi El Niño bắt đầu?"
+      },
+      "choices": [
+        {
+          "en": "The wind over the Pacific",
+          "vi": "Gió trên Thái Bình Dương"
+        },
+        {
+          "en": "The light of the Sun",
+          "vi": "Ánh sáng của Mặt Trời"
+        },
+        {
+          "en": "The salt in the sea water",
+          "vi": "Vị mặn của nước biển"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Usually this wind pushes warm water toward Asia. When it gets weak, the water flows back.",
+        "vi": "Bình thường gió này đẩy nước ấm về phía châu Á. Khi gió yếu, nước ấm chảy ngược lại."
+      }
+    }
+  ],
+  "related": [
+    "how-ocean-currents-flow",
+    "how-monsoons-work",
+    "how-wind-is-made"
+  ],
+  "sources": [
+    {
+      "title": "NOAA National Ocean Service: What are El Niño and La Niña?",
+      "url": "https://oceanservice.noaa.gov/facts/ninonina.html"
+    },
+    {
+      "title": "NASA: Sea level satellite observes El Niño precursor",
+      "url": "https://science.nasa.gov/photojournal/international-sea-level-satellite-observes-el-nino-precursor/"
+    },
+    {
+      "title": "NOAA Climate Prediction Center: ENSO discussion, December 2026",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    },
+    {
+      "title": "Nhân Dân: El Nino rất mạnh, cảnh báo nguy cơ hạn hán",
+      "url": "https://nhandan.vn/el-nino-rat-manh-canh-bao-nguy-co-han-han-xam-nhap-man-dau-nam-2027-post1006786.html"
+    },
+    {
+      "title": "Cục Khí tượng Thủy văn: El Nino và nguy cơ xâm nhập mặn",
+      "url": "https://vnmha.mae.gov.vn/el-nino-rat-manh-viet-nam-doi-mat-nguy-co-han-han-va-xam-nhap-man-mua-kho-20262027-18902.htm"
+    },
+    {
+      "title": "Live Science: Wave of warm water crosses the Pacific",
+      "url": "https://www.livescience.com/planet-earth/nasa-satellite-captures-wave-of-warm-water-hundreds-of-miles-long-that-signals-a-devastatingly-strong-el-nino"
+    },
+    {
+      "title": "Wikipedia: El Niño and La Niña",
+      "url": "https://en.wikipedia.org/wiki/El_Niño"
+    }
+  ]
+}

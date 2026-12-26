@@ -1,0 +1,199 @@
+{
+  "slug": "how-the-eiffel-tower-was-built",
+  "category": "history",
+  "color": "ember",
+  "icon": "🗼",
+  "title": {
+    "en": "How Was the Eiffel Tower Built?",
+    "vi": "Tháp Eiffel được xây như thế nào?"
+  },
+  "hook": {
+    "en": "It is made of 18,000 iron pieces and was put together like a giant building kit.",
+    "vi": "Tháp gồm 18.000 mảnh sắt, ghép lại với nhau như một bộ xếp hình khổng lồ."
+  },
+  "search": {
+    "en": [
+      "Paris",
+      "France",
+      "iron",
+      "rivet",
+      "Gustave Eiffel",
+      "landmark",
+      "world's fair"
+    ],
+    "vi": [
+      "Paris",
+      "nước Pháp",
+      "đinh tán",
+      "sắt rèn",
+      "Gustave Eiffel",
+      "công trình",
+      "hội chợ thế giới"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Colored print from 1889 of the red-brown Eiffel Tower standing among gardens and the halls of the world's fair, with the river Seine behind it",
+      "vi": "Bức in màu năm 1889 vẽ tháp Eiffel màu nâu đỏ đứng giữa vườn cây và các gian nhà của hội chợ thế giới, phía sau là sông Seine"
+    },
+    "credit": "Unknown artist, ULB Darmstadt",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exposition_Universelle_de_Paris_1889_-_Universit%C3%A4ts-_und_Landesbibliothek_Darmstadt.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "The Eiffel Tower is 300 meters of iron. How long did it take to build?",
+      "vi": "Tháp Eiffel là 300 mét sắt. Người ta xây nó trong bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "About two weeks",
+        "vi": "Khoảng hai tuần"
+      },
+      {
+        "en": "Just over two years",
+        "vi": "Hơn hai năm"
+      },
+      {
+        "en": "Nearly fifty years",
+        "vi": "Gần năm mươi năm"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The pieces came ready made from the factory, so the work on site went fast.",
+      "vi": "Các mảnh được làm sẵn ở xưởng, nên việc lắp ráp tại chỗ rất nhanh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Eiffel Tower in Paris is made of iron. It has about 18,000 pieces! They were made in a factory and carried to the building site. There, workers put them together like a giant toy kit.\n\nGlowing hot metal pins held the pieces together. They are called rivets. When a rivet cools, it shrinks and pulls everything tight.\n\nIn 1889 the tower was ready. It was 300 meters high, taller than any other building in the world. It took only a little more than two years!",
+      "explorer": "In 1889 Paris held a great world's fair, and it was to have a tower like no other. Two engineers in the company of Gustave Eiffel, Maurice Koechlin and Émile Nouguier, had the first idea.\n\nWork began in January 1887. Every piece was drawn and calculated before it was made. If one did not fit, it went back to the factory. A team of four was needed for each rivet on the tower: one heated it, one held it, one shaped the head and one hit it with a heavy hammer. There are 2.5 million rivets, but most were set in the factory.\n\nThe hardest moment came when the four leaning legs had to meet at the first floor. They rested on boxes full of sand. By letting out a little sand, the builders could lower the heavy iron very gently until the holes lined up.",
+      "adult": "Why does the tower have this shape? The answer is the wind. At a height of 300 meters it pushes hard, and the higher it hits, the more it tries to tip the tower over. That is why the legs stand wide apart at the bottom and curve inward toward the top. Eiffel said that the edges followed from the calculation, and that this was what made them beautiful.\n\nNot everyone agreed. In February 1887 well-known artists and writers published a protest in a newspaper. They called the tower useless and monstrous. Eiffel replied by asking whether engineers were not allowed to care about beauty.\n\nThe open framework is astonishingly light. If you melted all 7,300 metric tons of iron and poured it over the square between the feet, the layer would be only about six centimeters thick.\n\nIt was not supposed to stay forever. Eiffel was allowed to earn money with the tower for twenty years, and after that the city could take it down. What saved it was a new invention: radio. A mast 300 meters high was perfect for sending messages far away.",
+      "deep_dive": "Iron gets longer in the sun. On a hot day the side facing the sun expands more than the shady side, and the top leans away by up to 18 centimeters. Nobody notices, because it happens slowly. The builders had to deal with such small differences too. Under each leg there were hydraulic presses strong enough to lift hundreds of metric tons. Together with the sand boxes they allowed corrections of a few millimeters, before the legs were joined for good in March 1888.\n\nThe precision began on paper. Workshop drawings filled thousands of sheets, and the pieces were marked out to within a tenth of a millimeter, according to the company that runs the tower. Eiffel's people had learned this from railway bridges high above river valleys. In a sense, the tower is a bridge pier without a bridge.\n\nThe metal is not steel but puddled iron, which contains hardly any carbon. Workers stirred it by hand while it was molten. Its great enemy is rust, so the tower has to be painted again and again. The paint alone weighs about sixty metric tons.\n\nBuilding at such a height was dangerous. Eiffel had movable walkways, railings and screens put up. As far as is known, one worker died, which was very few for a site of that time.\n\nAnd who invented it? The tower carries the name of the man who owned the company, took the financial risk and defended the plan. But the first sketch came from Maurice Koechlin, and the architect Stephen Sauvestre added the decorative arches at its feet. For 41 years no building was higher. Then, in 1930, the Chrysler Building in New York overtook it. With its antennas the tower now measures 330 meters."
+    },
+    "vi": {
+      "kids": "Tháp Eiffel ở Paris làm bằng sắt. Tháp có khoảng 18.000 mảnh! Các mảnh được làm trong xưởng rồi chở đến công trường. Ở đó, thợ ghép chúng lại như một bộ đồ chơi khổng lồ.\n\nNhững chiếc đinh kim loại nung đỏ giữ các mảnh dính chặt với nhau. Đó là đinh tán. Khi nguội đi, đinh co lại và siết mọi thứ thật chặt.\n\nNăm 1889, tháp hoàn thành. Tháp cao 300 mét, cao hơn mọi tòa nhà trên thế giới lúc đó. Vậy mà người ta chỉ xây hơn hai năm một chút thôi!",
+      "explorer": "Năm 1889, Paris mở một hội chợ thế giới thật lớn, và người ta muốn có một ngọn tháp chưa từng thấy. Hai kỹ sư trong công ty của Gustave Eiffel là Maurice Koechlin và Émile Nouguier nghĩ ra ý tưởng đầu tiên.\n\nCông việc bắt đầu vào tháng 1 năm 1887. Mảnh nào cũng được vẽ và tính toán trước khi làm. Mảnh nào không khớp thì phải gửi trả về xưởng. Mỗi chiếc đinh tán lắp trên tháp cần một nhóm bốn người: một người nung, một người giữ, một người tạo hình mũ đinh, một người quai búa. Cả tháp có 2,5 triệu đinh tán, nhưng phần lớn đã được tán sẵn trong xưởng.\n\nLúc khó nhất là khi bốn chân tháp nghiêng phải gặp nhau ở tầng một. Chúng tựa trên những chiếc hộp đựng đầy cát. Chỉ cần cho chảy ra một ít cát, thợ có thể hạ khối sắt nặng xuống thật êm, cho đến khi các lỗ đinh khớp nhau.\n\nTháp cao 300 mét, bằng khoảng một trăm tầng nhà xếp chồng lên nhau.",
+      "adult": "Vì sao tháp có hình dáng ấy? Câu trả lời là gió. Ở độ cao 300 mét, gió thổi rất mạnh, và gió đập vào chỗ càng cao thì càng dễ làm tháp đổ. Vì thế chân tháp dang rộng ở dưới rồi cong dần vào khi lên cao. Eiffel nói rằng các cạnh cong ấy là kết quả của phép tính, và chính điều đó làm cho chúng đẹp.\n\nKhông phải ai cũng đồng ý. Tháng 2 năm 1887, nhiều nghệ sĩ và nhà văn nổi tiếng đăng thư phản đối trên báo. Họ gọi ngọn tháp là vô ích và quái dị. Eiffel hỏi lại: chẳng lẽ kỹ sư thì không được quan tâm đến cái đẹp?\n\nBộ khung thưa ấy nhẹ đến kinh ngạc. Nếu nấu chảy cả 7.300 tấn sắt rồi đổ lên khoảng đất vuông giữa bốn chân, lớp sắt chỉ dày khoảng sáu xentimét.\n\nBan đầu, tháp không được xây để đứng mãi. Eiffel được phép thu tiền từ tháp trong hai mươi năm, sau đó thành phố có thể tháo dỡ. Một phát minh mới đã cứu nó: vô tuyến điện. Cột cao 300 mét là nơi tuyệt vời để phát tín hiệu đi xa.\n\nỞ Việt Nam, nhiều người tưởng cầu Long Biên cũng do Eiffel thiết kế. Thật ra, cầu ấy là của một công ty Pháp khác, tên là Daydé & Pillé.",
+      "deep_dive": "Sắt dài ra khi phơi nắng. Ngày nóng, phía tháp hướng về mặt trời nở nhiều hơn phía trong bóng râm, nên đỉnh tháp ngả về phía ngược lại, có khi tới 18 xentimét. Chẳng ai nhận ra vì nó diễn ra rất chậm. Hiện tượng này gọi là sự nở vì nhiệt, giống như khe hở ở đầu các thanh ray mà sách Vật lí hay nhắc tới. Thợ xây tháp cũng phải tính đến những sai lệch nhỏ như thế. Dưới mỗi chân tháp có những máy ép thủy lực đủ sức nâng hàng trăm tấn. Cùng với các hộp cát, chúng cho phép chỉnh từng milimét, trước khi bốn chân được nối hẳn với nhau vào tháng 3 năm 1888.\n\nSự chính xác bắt đầu từ trên giấy. Bản vẽ cho xưởng dày hàng nghìn tờ, và theo công ty quản lý tháp, các mảnh được vạch dấu chính xác đến một phần mười milimét. Người của Eiffel đã học được điều đó khi làm những cây cầu xe lửa bắc cao qua thung lũng. Có thể nói, ngọn tháp là một trụ cầu không có cầu.\n\nKim loại ở đây không phải là thép mà là sắt rèn, gần như không chứa carbon. Thợ phải dùng tay khuấy khi nó đang nóng chảy. Kẻ thù lớn nhất của nó là gỉ, nên tháp cứ phải sơn đi sơn lại. Riêng lớp sơn đã nặng khoảng sáu mươi tấn.\n\nLàm việc trên cao như vậy rất nguy hiểm. Eiffel cho lắp lối đi di động, lan can và tấm chắn. Theo những gì ta biết, có một công nhân thiệt mạng, con số rất thấp so với các công trường thời ấy.\n\nVậy ai là người nghĩ ra ngọn tháp? Tháp mang tên người chủ công ty, người chịu rủi ro về tiền bạc và bảo vệ dự án. Nhưng bản phác thảo đầu tiên là của Maurice Koechlin, còn kiến trúc sư Stephen Sauvestre thêm vào những vòm cong trang trí ở chân tháp. Suốt 41 năm, không tòa nhà nào cao hơn. Đến năm 1930, tòa Chrysler ở New York mới vượt qua. Tính cả ăng-ten, ngày nay tháp cao 330 mét."
+    }
+  },
+  "didYouKnow": {
+    "en": "When the sun shines on one side of the tower, the iron there gets a little longer. The top then leans to the shady side, sometimes as far as 18 centimeters!",
+    "vi": "Khi nắng chiếu vào một phía, sắt ở phía ấy dài ra một chút. Đỉnh tháp liền ngả sang phía không có nắng, có khi tới 18 xentimét!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "rivet",
+        "vi": "đinh tán"
+      },
+      "meaning": {
+        "en": "A metal pin that is hammered flat to hold pieces together.",
+        "vi": "Đinh kim loại được đập bẹt đầu để giữ chặt các mảnh."
+      }
+    },
+    {
+      "term": {
+        "en": "engineer",
+        "vi": "kỹ sư"
+      },
+      "meaning": {
+        "en": "A person who plans machines, bridges or buildings.",
+        "vi": "Người tính toán và thiết kế máy móc, cầu đường, nhà cửa."
+      }
+    },
+    {
+      "term": {
+        "en": "factory",
+        "vi": "xưởng"
+      },
+      "meaning": {
+        "en": "A place where many things are made.",
+        "vi": "Nơi làm ra nhiều đồ vật."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What holds the iron pieces of the tower together?",
+        "vi": "Thứ gì giữ các mảnh sắt của tháp dính với nhau?"
+      },
+      "choices": [
+        {
+          "en": "Rivets",
+          "vi": "Đinh tán"
+        },
+        {
+          "en": "Glue",
+          "vi": "Keo dán"
+        },
+        {
+          "en": "Ropes",
+          "vi": "Dây thừng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They were put in hot, and they pulled tight as they cooled.",
+        "vi": "Đinh được lắp khi còn nóng, lúc nguội thì siết lại rất chặt."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the tower do when the sun shines on one side?",
+        "vi": "Khi nắng chiếu vào một phía, tháp làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It starts to melt",
+          "vi": "Nó bắt đầu chảy ra"
+        },
+        {
+          "en": "It turns bright green",
+          "vi": "Nó đổi sang màu xanh"
+        },
+        {
+          "en": "It leans a little",
+          "vi": "Nó hơi ngả đi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The warm iron gets longer on the sunny side.",
+        "vi": "Phía có nắng, sắt ấm lên và dài ra."
+      }
+    }
+  ],
+  "related": [
+    "why-bridges-stand",
+    "how-long-bien-bridge-was-built",
+    "why-iron-rusts",
+    "how-iron-was-first-made"
+  ],
+  "sources": [
+    {
+      "title": "Eiffel Tower on Google Arts & Culture: The Construction of the Eiffel Tower",
+      "url": "https://artsandculture.google.com/story/the-construction-of-the-eiffel-tower-tour-eiffel/UgWBgIpO0RsA8A?hl=en"
+    },
+    {
+      "title": "Linda Hall Library: Scientist of the Day, Gustave Eiffel",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/gustave-eiffel/"
+    },
+    {
+      "title": "American Society of Civil Engineers: Eiffel Tower",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/eiffel-tower"
+    },
+    {
+      "title": "Wikipedia: Eiffel Tower",
+      "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Cầu Long Biên",
+      "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Long_Bi%C3%AAn"
+    }
+  ]
+}

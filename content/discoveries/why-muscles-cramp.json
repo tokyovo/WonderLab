@@ -1,0 +1,197 @@
+{
+  "slug": "why-muscles-cramp",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "⚡",
+  "title": {
+    "en": "Why muscles cramp",
+    "vi": "Vì sao bị chuột rút?"
+  },
+  "hook": {
+    "en": "Ouch! In the middle of the night, your calf turns as hard as a stone.",
+    "vi": "Ối! Đang đêm, bắp chân bạn bỗng cứng như đá."
+  },
+  "search": {
+    "en": [
+      "leg cramp",
+      "calf",
+      "night",
+      "charley horse",
+      "stretching",
+      "salt"
+    ],
+    "vi": [
+      "vọp bẻ",
+      "bắp chân",
+      "co cứng cơ",
+      "ban đêm",
+      "giãn cơ",
+      "muối"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a lower leg, twice. Above, yellow nerve signals rush in and the calf is red and hard. Below, the toes are pulled toward the shin and the calf is calm",
+      "vi": "Hình vẽ hai lần một cẳng chân. Ở trên, nhiều tín hiệu thần kinh màu vàng, bắp chân đỏ và cứng. Ở dưới, các ngón chân được kéo về phía ống chân và bắp chân dịu lại"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A cramp holds your calf tight. Who keeps telling the muscle to squeeze?",
+      "vi": "Bắp chân bị chuột rút co cứng lại. Ai cứ bảo cơ phải co?"
+    },
+    "choices": [
+      {
+        "en": "The bone in the leg",
+        "vi": "Chiếc xương ở chân"
+      },
+      {
+        "en": "Your own nerves",
+        "vi": "Dây thần kinh của bạn"
+      },
+      {
+        "en": "The cold air outside",
+        "vi": "Khí lạnh bên ngoài"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Nerves send the signal to squeeze. In a cramp they fire on and on, although you do not want it.",
+      "vi": "Dây thần kinh gửi lệnh co cơ. Khi chuột rút, chúng cứ phát lệnh liên tục dù bạn không muốn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You are asleep. Suddenly your calf hurts and feels as hard as a stone. That is a cramp!\n\nMuscles squeeze when nerves tell them to. Usually you are the boss. In a cramp, the nerves keep calling \"Squeeze! Squeeze!\" although you want to rest.\n\nIt feels bad, but it usually passes soon and does no harm. You can help. Pull your toes toward your shin. That makes the calf long again. Or stand up and rub the sore spot.\n\nIf cramps come often, tell a grown-up.",
+      "explorer": "A cramp is a muscle that tightens by itself and does not let go. Most cramps sit in the calf. They can come while you rest or sleep, and also during sport. Some last only seconds, others up to ten minutes. The spot may stay sore until the next day.\n\nWho gives the order? Nerves from your spinal cord make the muscle squeeze. Normally, sensors keep the balance. Some of them say \"go,\" others say \"that is enough.\" When a muscle is very tired, this balance can tip, and the \"go\" signals win. At least that is one important idea.\n\nStretching helps to switch the cramp off. The muscle gets long, the sensors in the tendon report \"enough,\" and the nerves calm down. For your calf, pull your toes up toward your shin.\n\nAn older idea says that sweating is to blame, because you lose water and salt. There is some truth in that, too. But it cannot explain why a leg cramps in bed.",
+      "adult": "\"Drink more, then you will not get cramps.\" Many people have heard that. It is only half the story.\n\nThe idea is about 100 years old. In coal mines, on steamships and in steel mills, people worked in great heat and got terrible cramps. They sweated a lot and drank plain water. When they got water with a little salt instead, the cramps became much rarer. So for hard work in the heat, the advice made sense.\n\nBut then researchers examined people who did sport for hours. After a long triathlon, 43 of about 210 athletes had cramps. They had not lost more water or salts than the others. They had raced faster, and many had had cramps before. That fits better with tired muscles whose nerves get out of balance.\n\nSo today there are two ideas, and neither explains everything. Perhaps there are simply different kinds of cramps.\n\nWhat can you do? Stretch the muscle gently, massage it, stand on the leg. Most cramps end without any help. Calf stretches may prevent some of them. If cramps last longer than ten minutes, often disturb your sleep, or if your legs are also numb or swollen, see a doctor. Cramps at night are more common in older people, but teenagers know them, too.",
+      "deep_dive": "How do you study something that comes when it wants? Cramps are famously unpredictable. In the laboratory, researchers therefore make small ones on purpose. Volunteers tense a muscle hard while it is already short, or weak electric pulses excite the nerve that leads to a foot muscle.\n\nSuch experiments point to the spinal cord. That is where the nerve cells sit that give the muscle its final order. They listen to two kinds of sensors. Spindles inside the muscle report when it gets longer and drive the nerve cells on. Tiny organs in the tendon report strong pull and slow them down. The researcher Martin Schwellnus and colleagues suggested that tiredness upsets this balance: more drive, less brake. It also fits that cramps come easily when a muscle is already short, for then the tendon hardly pulls and the brake stays quiet. This is the case in bed, when your toes point down.\n\nOne of the oddest experiments used pickle juice. Volunteers got a cramp in the foot and then drank a small glass of either water or pickle juice. With water, the cramp lasted about 134 seconds, with pickle juice only about 85. After five minutes, almost nothing in their blood had changed. So the salt could not have reached the muscle in time. The researchers suspect that the sharp taste sets off a reflex in the mouth and throat, and that this calms the nerve cells. But the group was small, and in another small study the difference was not clear.\n\nThe salt idea has not lost completely, either. In newer tests, people who had sweated a lot in a sauna cramped more easily. Those who drank water with salts after exercise sometimes did better than those with plain water.\n\nA review in 2019 therefore ended without a winner. Different cramps may have different causes, and nobody can yet predict who will get one, or when. What is certain is that stretching usually helps. So the best trick needs no pickles at all."
+    },
+    "vi": {
+      "kids": "Bạn đang ngủ. Bỗng nhiên bắp chân đau nhói và cứng như đá. Đó là chuột rút!\n\nCơ co lại khi dây thần kinh ra lệnh. Bình thường, bạn là người chỉ huy. Khi bị chuột rút, dây thần kinh cứ gọi: \"Co đi! Co đi!\" dù bạn chỉ muốn nghỉ.\n\nKhó chịu thật, nhưng thường nó qua nhanh và không gây hại gì. Bạn có thể tự giúp mình. Hãy kéo các ngón chân về phía ống chân để bắp chân duỗi dài ra. Hoặc đứng dậy và xoa chỗ đau.\n\nNếu hay bị chuột rút, hãy nói với người lớn nhé.",
+      "explorer": "Chuột rút, nhiều nơi gọi là vọp bẻ, là khi một cơ tự co cứng lại và không chịu buông ra. Nó hay xảy ra nhất ở bắp chân. Bạn có thể bị khi đang nghỉ, khi đang ngủ, và cả khi chơi thể thao. Có lần chỉ vài giây, có lần đến mười phút. Chỗ ấy có thể còn đau đến hôm sau.\n\nAi ra lệnh vậy? Dây thần kinh từ tủy sống làm cho cơ co lại. Bình thường, các cảm biến giữ cho mọi thứ cân bằng. Có loại báo \"co đi\", có loại báo \"đủ rồi\". Khi cơ quá mệt, sự cân bằng ấy có thể bị lệch, và tín hiệu \"co đi\" thắng thế. Ít nhất thì đó là một giả thuyết quan trọng.\n\nKéo giãn giúp tắt cơn chuột rút. Cơ dài ra, cảm biến ở gân báo \"đủ rồi\", và dây thần kinh dịu xuống. Với bắp chân, bạn hãy kéo các ngón chân về phía ống chân.\n\nMột giả thuyết cũ hơn thì đổ tại mồ hôi, vì bạn mất nước và muối. Ý này cũng đúng một phần. Nhưng nó không giải thích được vì sao nằm trên giường mà chân vẫn bị chuột rút.",
+      "adult": "\"Uống nhiều nước vào thì không bị chuột rút.\" Nhiều người từng nghe câu này. Nó chỉ đúng một nửa.\n\nÝ tưởng ấy đã có khoảng 100 năm nay. Trong các mỏ than, trên tàu hơi nước và ở nhà máy thép, người ta làm việc trong cái nóng khủng khiếp và bị chuột rút rất nặng. Họ đổ nhiều mồ hôi rồi uống nước lã. Khi được uống nước pha một ít muối, họ ít bị chuột rút hẳn. Vậy là với việc nặng dưới trời nóng, lời khuyên này có lý.\n\nNhưng rồi các nhà nghiên cứu đã theo dõi những người chơi thể thao liền nhiều giờ. Sau một cuộc thi ba môn phối hợp đường dài, 43 trong khoảng 210 vận động viên bị chuột rút. Họ không hề mất nhiều nước hay muối hơn những người khác. Họ thi đấu với tốc độ nhanh hơn, và nhiều người trước đó đã từng bị. Điều này hợp hơn với ý kiến cho rằng cơ quá mệt làm thần kinh mất cân bằng.\n\nVì thế ngày nay có hai giả thuyết, và chưa giả thuyết nào giải thích được tất cả. Có lẽ đơn giản là có nhiều kiểu chuột rút khác nhau.\n\nBạn có thể làm gì? Nhẹ nhàng kéo giãn cơ, xoa bóp, hoặc đứng dậy trên chân ấy. Phần lớn các cơn chuột rút tự hết. Tập giãn bắp chân đều đặn có thể giúp phòng bớt. Nếu cơn chuột rút kéo dài hơn mười phút, hay làm bạn mất ngủ, hoặc chân còn bị tê hay sưng, hãy đi khám. Chuột rút ban đêm thường gặp hơn ở người lớn tuổi, nhưng thiếu niên cũng bị.",
+      "deep_dive": "Làm sao nghiên cứu một thứ muốn đến lúc nào thì đến? Chuột rút nổi tiếng là khó đoán. Vì vậy trong phòng thí nghiệm, các nhà nghiên cứu cố ý tạo ra những cơn nhỏ. Người tình nguyện gồng thật mạnh một cơ đang ở thế ngắn, hoặc những xung điện yếu kích thích dây thần kinh dẫn đến một cơ ở bàn chân.\n\nNhững thí nghiệm ấy đều dẫn về tủy sống. Đó là nơi có các tế bào thần kinh ra lệnh cuối cùng cho cơ. Chúng lắng nghe hai loại cảm biến. Các thoi cơ nằm trong cơ báo tin khi cơ bị kéo dài và thúc các tế bào thần kinh làm việc. Những cơ quan nhỏ xíu trong gân báo tin khi lực kéo mạnh và hãm chúng lại. Nhà nghiên cứu Martin Schwellnus và các đồng nghiệp cho rằng sự mệt mỏi phá vỡ thế cân bằng này: thúc nhiều hơn, hãm ít đi. Giả thuyết ấy cũng hợp với việc chuột rút dễ xảy ra khi cơ đang ở thế ngắn, vì lúc đó gân hầu như không bị kéo và chiếc phanh im lặng. Khi bạn nằm trên giường mà mũi chân duỗi xuống thì đúng là như vậy.\n\nMột trong những thí nghiệm kỳ lạ nhất dùng nước ngâm dưa chuột muối. Người tình nguyện bị gây chuột rút ở bàn chân rồi uống một ly nhỏ, hoặc nước lọc, hoặc nước dưa muối. Với nước lọc, cơn chuột rút kéo dài khoảng 134 giây, còn với nước dưa muối chỉ khoảng 85 giây. Sau năm phút, trong máu họ hầu như chưa có gì thay đổi. Vậy muối không thể kịp đến chỗ cơ. Các nhà nghiên cứu ngờ rằng vị chua gắt gây ra một phản xạ ở miệng và cổ họng, làm dịu các tế bào thần kinh. Nhưng số người thử còn ít, và trong một nghiên cứu nhỏ khác, sự khác biệt lại không rõ.\n\nGiả thuyết về muối cũng chưa thua hẳn. Trong những thử nghiệm mới hơn, người đã đổ nhiều mồ hôi trong phòng xông hơi dễ bị chuột rút hơn. Sau khi vận động, người uống nước có pha các loại muối đôi khi đỡ hơn người uống nước thường.\n\nVì vậy, một bài tổng hợp năm 2019 kết thúc mà không có bên nào thắng. Các cơn chuột rút khác nhau có thể có nguyên nhân khác nhau, và chưa ai đoán trước được ai sẽ bị, bị lúc nào. Điều chắc chắn hơn là kéo giãn cơ thường có tác dụng. Thế nên mẹo hay nhất chẳng cần đến dưa muối."
+    }
+  },
+  "didYouKnow": {
+    "en": "In one small experiment, pickle juice ended a foot cramp faster than water did. The salt had not even had time to reach the muscle!",
+    "vi": "Trong một thí nghiệm nhỏ, nước dưa chuột muối làm hết chuột rút ở bàn chân nhanh hơn nước lọc. Muối trong đó còn chưa kịp đến chỗ cơ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cramp",
+        "vi": "chuột rút"
+      },
+      "meaning": {
+        "en": "When a muscle squeezes by itself and hurts.",
+        "vi": "Khi một cơ tự co cứng lại và gây đau."
+      }
+    },
+    {
+      "term": {
+        "en": "spinal cord",
+        "vi": "tủy sống"
+      },
+      "meaning": {
+        "en": "The thick bundle of nerves inside your back.",
+        "vi": "Bó dây thần kinh lớn nằm trong lưng bạn."
+      }
+    },
+    {
+      "term": {
+        "en": "tendon",
+        "vi": "gân"
+      },
+      "meaning": {
+        "en": "A strong cord that ties a muscle to a bone.",
+        "vi": "Sợi dây chắc nối cơ với xương."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Your calf cramps. What can you do?",
+        "vi": "Bắp chân bạn bị chuột rút. Bạn có thể làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Hold your breath and count",
+          "vi": "Nín thở và đếm"
+        },
+        {
+          "en": "Point your toes far down",
+          "vi": "Duỗi mũi chân thật thẳng xuống"
+        },
+        {
+          "en": "Pull your toes to your shin",
+          "vi": "Kéo ngón chân về phía ống chân"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "That makes the calf muscle long again.",
+        "vi": "Làm vậy, cơ bắp chân lại duỗi dài ra."
+      }
+    },
+    {
+      "question": {
+        "en": "In the small experiment, which drink ended the cramp faster?",
+        "vi": "Trong thí nghiệm nhỏ, thức uống nào làm hết chuột rút nhanh hơn?"
+      },
+      "choices": [
+        {
+          "en": "Pickle juice",
+          "vi": "Nước dưa chuột muối"
+        },
+        {
+          "en": "Plain water",
+          "vi": "Nước lọc bình thường"
+        },
+        {
+          "en": "Warm milk",
+          "vi": "Sữa ấm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Perhaps the sharp taste calms the nerves.",
+        "vi": "Có lẽ vị chua gắt làm dịu các dây thần kinh."
+      }
+    }
+  ],
+  "related": [
+    "why-muscles-get-sore",
+    "how-tendons-pull",
+    "why-feet-fall-asleep"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Leg cramps",
+      "url": "https://www.nhs.uk/conditions/leg-cramps/"
+    },
+    {
+      "title": "Maughan and Shirreffs 2019: Muscle cramping during exercise",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6901412/"
+    },
+    {
+      "title": "Schwellnus 2011: Cramps in 210 Ironman triathletes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21148567/"
+    },
+    {
+      "title": "Miller 2010: Pickle juice and electrically induced cramps",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19997012/"
+    },
+    {
+      "title": "MedlinePlus: Muscle cramps",
+      "url": "https://medlineplus.gov/ency/article/003193.htm"
+    },
+    {
+      "title": "Wikipedia: Cramp",
+      "url": "https://en.wikipedia.org/wiki/Cramp"
+    }
+  ]
+}

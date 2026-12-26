@@ -1,0 +1,204 @@
+{
+  "slug": "how-skin-protects-you",
+  "category": "human_body",
+  "color": "sky",
+  "icon": "🧱",
+  "title": {
+    "en": "How skin protects you",
+    "vi": "Da bảo vệ bạn thế nào?"
+  },
+  "hook": {
+    "en": "You wear a raincoat, a wall and an alarm all day long. It even repairs itself.",
+    "vi": "Cả ngày bạn mặc trên người áo mưa, bức tường và chuông báo động. Nó còn tự vá được."
+  },
+  "search": {
+    "en": [
+      "body",
+      "germs",
+      "epidermis",
+      "touch",
+      "cut",
+      "waterproof",
+      "sweat"
+    ],
+    "vi": [
+      "cơ thể",
+      "vi khuẩn",
+      "biểu bì",
+      "xúc giác",
+      "vết xước",
+      "chống nước",
+      "mồ hôi"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of skin cut open and hugely enlarged: flat cells like bricks on top, plump living cells below, then blood vessels, a nerve and a sweat tube. Rain and germs bounce off.",
+      "vi": "Hình vẽ lát cắt của da phóng rất to: trên cùng là các tế bào dẹt xếp như gạch, bên dưới là tế bào sống căng tròn, rồi đến mạch máu, dây thần kinh và ống mồ hôi. Nước mưa và vi trùng bị bật ra."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Stroke the back of your hand. What are you touching on the very outside?",
+      "vi": "Bạn hãy vuốt mu bàn tay. Lớp ngoài cùng mà bạn chạm vào là gì?"
+    },
+    "choices": [
+      {
+        "en": "A thin film of blood",
+        "vi": "Một lớp máu mỏng"
+      },
+      {
+        "en": "Cells that are dead",
+        "vi": "Những tế bào đã chết"
+      },
+      {
+        "en": "Tiny grains of sand",
+        "vi": "Những hạt cát li ti"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Flat, dry, dead cells form a tough wall. They guard the living cells below!",
+      "vi": "Các tế bào khô, dẹt và đã chết ghép thành bức tường chắc. Chúng che chở tế bào sống bên dưới!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your skin is like a clever suit. It keeps water in and germs out. It tells you what is hot, cold, soft or prickly.\n\nThe outside is a wall of flat, dry cells. They are dead! But they are not useless. They lie close together, like bricks.\n\nDeep down, new cells are born all the time. They slowly move up. When they reach the top, they become bricks too. The old ones fall off.\n\nSo your skin is always making itself new.",
+      "explorer": "Think of a brick wall. The bricks are flat, dead cells full of a tough stuff called keratin. The mortar between them is fat. This top layer has only about 15 to 20 rows and is thinner than a sheet of paper on most of your body. On your palms and soles it is thicker, because they work hard.\n\nUnder the wall, living cells keep dividing. A new cell needs some weeks to climb to the top. There it does guard duty and then drops off. You do not notice, because it is far too small to see.\n\nFurther down there are nerves that feel touch, warmth and pain, blood vessels, and glands that make sweat to cool you.\n\nAnd if something breaks through, for example a thorn? Then guard cells in the skin raise the alarm.",
+      "adult": "It sounds like a contradiction: the part of us that we show to the world is dead. Yet that is exactly what makes it a good shield. Dead cells cannot fall ill, and a virus needs living cells to multiply.\n\nThe wall works in both directions. It keeps germs and dirt out, but also water in. Without it we would dry out.\n\nThe surface has a defense that nobody sees: it is slightly acidic. Researchers tested the forearms of 330 people and estimated a natural value a little below 5. That suits the bacteria that normally live there and that do us no harm. Soap pushes the value up, and even plain tap water does so for some hours. Then the skin settles down again. Washing hands is still right, of course.\n\nSkin also reports what is going on, cools us with sweat, and makes vitamin D in sunlight.\n\nSmall scratches it can manage alone. Clean them and cover them with a plaster. If a cut becomes red and swollen, hurts more and more, or oozes pus, have a doctor look at it soon. If bleeding will not stop, call for emergency help.",
+      "deep_dive": "How can a wall be tight while its bricks are constantly moving? For a long time this was a real puzzle. Skin cells travel upward all their lives, and each one must let go of its neighbors and take hold of new ones. There ought to be gaps.\n\nIn 2016 a team watched living skin cells of mammals in three dimensions. The cells in the sealing layer have a special shape: a flattened body with 14 faces. Lord Kelvin had described that form in the 19th century, when he was looking for a way to fill space without gaps. Because of it, a rising cell can build a new seal with its neighbors before the old one opens.\n\nHigher up, the cells give up their lives. They lose their nucleus, fill with keratin and swap their outer skin for a hard envelope. Fats such as ceramides and cholesterol fill the space between. The finished layer measures only 10 to 40 thousandths of a millimeter.\n\nHow many cells do we lose? On the forearm, about 1,300 per square centimeter every hour have been counted. Figures for the whole body differ widely from source to source, so be careful with neat numbers. The same goes for the famous sentence that skin is the largest organ. It holds for weight in most lists. But if you count surface, the lining of the gut is larger than the 1.5 to 2 square meters of an adult's skin.\n\nAnd skin is not empty land. Around a thousand species of bacteria have been found on human skin. Dry forearms, oily foreheads and damp armpits are as different for them as desert and rain forest are for us."
+    },
+    "vi": {
+      "kids": "Làn da giống như một bộ áo rất thông minh. Nó giữ nước ở trong và chặn vi trùng ở ngoài. Nó cho bạn biết thứ gì nóng, lạnh, mềm hay châm chích.\n\nBên ngoài là bức tường gồm những tế bào khô và dẹt. Chúng đã chết rồi! Nhưng không hề vô dụng. Chúng nằm sát nhau như những viên gạch.\n\nỞ dưới sâu, tế bào mới liên tục ra đời. Chúng từ từ đi lên. Lên đến nơi, chúng cũng thành gạch. Những viên cũ thì rơi ra.\n\nVậy là da bạn lúc nào cũng đang tự làm mới mình.",
+      "explorer": "Hãy nghĩ đến một bức tường gạch. Gạch là những tế bào dẹt đã chết, chứa đầy một chất dai chắc tên là keratin. Vữa ở giữa là chất béo. Lớp trên cùng này chỉ có chừng 15 đến 20 hàng, và ở phần lớn cơ thể nó mỏng hơn một tờ giấy. Ở lòng bàn tay và gan bàn chân thì dày hơn, vì những chỗ ấy phải làm việc nhiều.\n\nDưới bức tường, các tế bào sống không ngừng phân chia. Một tế bào mới cần vài tuần để leo lên đến đỉnh. Ở đó nó đứng gác, rồi rơi ra. Bạn không để ý, vì nó nhỏ đến mức mắt không thấy được.\n\nSâu hơn nữa là các dây thần kinh cảm nhận sự va chạm, hơi ấm và cơn đau, là mạch máu, và những tuyến tiết mồ hôi để làm mát cho bạn.\n\nNếu có thứ gì chọc thủng tường, chẳng hạn một cái gai thì sao? Khi đó các tế bào canh gác trong da sẽ báo động.",
+      "adult": "Nghe thì ngược đời: phần cơ thể ta phô ra với thế giới lại là phần đã chết. Nhưng chính điều đó khiến nó thành tấm khiên tốt. Tế bào chết không thể bị ốm, còn virus thì cần tế bào sống mới sinh sôi được.\n\nBức tường này có tác dụng cả hai chiều. Nó chặn vi trùng và bụi bẩn ở ngoài, và cũng giữ nước ở trong. Không có nó, ta sẽ bị khô kiệt.\n\nBề mặt da còn một lớp phòng thủ không ai nhìn thấy: nó hơi chua, tức là có tính acid nhẹ. Các nhà nghiên cứu đo cẳng tay của 330 người và ước tính độ pH tự nhiên thấp hơn 5 một chút. Mức ấy hợp với những vi khuẩn vẫn sống trên da mà không gây hại gì. Xà phòng làm độ pH tăng lên, ngay cả nước máy cũng vậy, trong vài giờ. Rồi da lại trở về như cũ. Dĩ nhiên, rửa tay vẫn là việc nên làm.\n\nDa còn báo cho ta biết chuyện gì đang diễn ra, làm mát bằng mồ hôi, và tạo ra vitamin D khi có nắng.\n\nNhững vết xước nhỏ, da tự lo được. Bạn chỉ cần rửa sạch rồi dán băng lại. Nếu vết thương sưng đỏ, càng lúc càng đau hoặc chảy mủ, hãy đi khám sớm. Nếu máu chảy mãi không cầm, phải gọi cấp cứu.",
+      "deep_dive": "Làm sao một bức tường vẫn kín khi gạch của nó cứ di chuyển mãi? Suốt một thời gian dài, đây là câu đố thật sự. Tế bào da cả đời đi ngược lên trên, và mỗi tế bào phải buông những hàng xóm cũ để bám vào hàng xóm mới. Đáng lẽ phải có kẽ hở chứ.\n\nNăm 2016, một nhóm nghiên cứu quan sát tế bào da sống của động vật có vú trong không gian ba chiều. Tế bào ở lớp “niêm kín” có hình dạng đặc biệt: một khối dẹt có 14 mặt. Huân tước Kelvin đã mô tả hình khối này từ thế kỷ 19, khi ông tìm cách lấp đầy không gian mà không để hở. Nhờ hình dạng ấy, tế bào đang đi lên có thể dựng mối nối mới với hàng xóm trước khi mối nối cũ mở ra.\n\nLên cao hơn, tế bào từ bỏ sự sống. Chúng mất nhân, chứa đầy keratin và thay lớp màng bằng một lớp vỏ cứng. Các chất béo như ceramide và cholesterol lấp vào khoảng giữa. Lớp tường hoàn chỉnh chỉ dày 10 đến 40 phần nghìn milimét.\n\nTa mất đi bao nhiêu tế bào? Trên cẳng tay, người ta từng đếm được khoảng 1.300 tế bào rơi ra trên mỗi xentimét vuông mỗi giờ. Con số cho cả cơ thể thì mỗi nơi nói một khác, nên hãy cẩn thận với những con số quá đẹp. Câu nói quen thuộc rằng da là cơ quan lớn nhất cũng vậy. Xét về khối lượng thì phần lớn danh sách đều đồng ý. Nhưng nếu tính diện tích, lớp lót trong ruột còn rộng hơn 1,5 đến 2 mét vuông da của người lớn.\n\nVà da không phải vùng đất trống. Người ta đã tìm thấy khoảng một nghìn loài vi khuẩn trên da người. Với chúng, cẳng tay khô ráo, vầng trán bóng dầu và vùng nách ẩm ướt khác nhau như sa mạc với rừng mưa đối với chúng ta."
+    }
+  },
+  "didYouKnow": {
+    "en": "Your skin is a little bit sour! Harmless bacteria that live there like it that way.",
+    "vi": "Da bạn hơi chua một chút đấy! Những vi khuẩn vô hại sống ở đó lại thích như vậy."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "The smallest living building block of your body.",
+        "vi": "Viên gạch sống nhỏ nhất xây nên cơ thể."
+      }
+    },
+    {
+      "term": {
+        "en": "keratin",
+        "vi": "keratin"
+      },
+      "meaning": {
+        "en": "A tough material in skin, hair and nails.",
+        "vi": "Chất dai chắc có trong da, tóc và móng."
+      }
+    },
+    {
+      "term": {
+        "en": "germs",
+        "vi": "vi trùng"
+      },
+      "meaning": {
+        "en": "Tiny living things that can make you ill.",
+        "vi": "Những sinh vật tí hon có thể làm bạn bị ốm."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where are new skin cells born?",
+        "vi": "Tế bào da mới ra đời ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Deep down in the skin",
+          "vi": "Ở dưới sâu trong da"
+        },
+        {
+          "en": "On top of the skin",
+          "vi": "Ngay trên mặt da"
+        },
+        {
+          "en": "Inside your bones",
+          "vi": "Ở trong xương"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "From there they slowly move up to the surface.",
+        "vi": "Từ đó chúng từ từ đi lên bề mặt."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the surface of your skin taste like to bacteria?",
+        "vi": "Với vi khuẩn, bề mặt da bạn có vị gì?"
+      },
+      "choices": [
+        {
+          "en": "Very sweet, like honey",
+          "vi": "Rất ngọt, như mật ong"
+        },
+        {
+          "en": "Hot, like chili",
+          "vi": "Cay, như ớt"
+        },
+        {
+          "en": "A little sour",
+          "vi": "Hơi chua"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Skin is slightly acidic, and that suits the harmless ones.",
+        "vi": "Da có tính acid nhẹ, rất hợp với những vi khuẩn vô hại."
+      }
+    }
+  ],
+  "related": [
+    "how-cuts-heal",
+    "how-white-blood-cells-fight",
+    "how-good-bacteria-help",
+    "why-polar-bears-have-black-skin"
+  ],
+  "sources": [
+    {
+      "title": "Cleveland Clinic: Skin",
+      "url": "https://my.clevelandclinic.org/health/body/10978-skin"
+    },
+    {
+      "title": "DermNet: How skin is built",
+      "url": "https://dermnetnz.org/topics/the-structure-of-normal-skin"
+    },
+    {
+      "title": "Yokouchi and others 2016: Cell shape and the skin seal",
+      "url": "https://elifesciences.org/articles/19593"
+    },
+    {
+      "title": "Lambers and others 2006: Skin surface pH",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18489300/"
+    },
+    {
+      "title": "NHS: Cuts and grazes",
+      "url": "https://www.nhs.uk/conditions/cuts-and-grazes/"
+    },
+    {
+      "title": "Wikipedia: Stratum corneum",
+      "url": "https://en.wikipedia.org/wiki/Stratum_corneum"
+    },
+    {
+      "title": "Wikipedia: Human skin",
+      "url": "https://en.wikipedia.org/wiki/Human_skin"
+    }
+  ]
+}

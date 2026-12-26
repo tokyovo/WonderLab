@@ -1,0 +1,210 @@
+{
+  "slug": "why-snowflakes-have-six-sides",
+  "category": "nature",
+  "color": "sky",
+  "icon": "❄️",
+  "title": {
+    "en": "Why do snowflakes have six sides?",
+    "vi": "Vì sao bông tuyết có sáu cạnh?"
+  },
+  "hook": {
+    "en": "Everybody says that no two are alike. Someone checked.",
+    "vi": "Ai cũng bảo chẳng có hai bông nào giống nhau. Có người đã kiểm tra."
+  },
+  "search": {
+    "en": [
+      "ice crystal",
+      "winter",
+      "star",
+      "hexagon",
+      "twins",
+      "Bentley",
+      "Kepler"
+    ],
+    "vi": [
+      "tuyết rơi",
+      "tinh thể băng",
+      "mùa đông",
+      "ngôi sao",
+      "lục giác",
+      "sinh đôi",
+      "Fansipan"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A real snowflake seen very close, a star with six broad arms on a dark background",
+      "vi": "Một bông tuyết thật nhìn rất gần, hình ngôi sao sáu cánh to bản trên nền sẫm"
+    },
+    "credit": "Alexey Kljatov",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macro_photo_of_snowflake.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Can two snowflakes look the same?",
+      "vi": "Hai bông tuyết có thể trông giống hệt nhau không?"
+    },
+    "choices": [
+      {
+        "en": "No, there is a law against it",
+        "vi": "Không, có luật cấm chuyện đó"
+      },
+      {
+        "en": "Yes, all of them look the same",
+        "vi": "Có, bông nào cũng giống nhau"
+      },
+      {
+        "en": "Yes, small simple ones can",
+        "vi": "Có, những bông nhỏ, đơn giản"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Tiny simple crystals can look alike. Big ones with many branches almost surely never do.",
+      "vi": "Tinh thể nhỏ, đơn giản có thể giống nhau. Bông to nhiều nhánh thì gần như chắc chắn là không."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A snowflake begins as a tiny bit of ice in a cloud. Water in the air sticks to it, and it grows.\n\nIn ice, the smallest parts of water always line up in a pattern with six sides. So the little crystal gets six corners. From each corner an arm can grow. A star!\n\nPeople say that no two snowflakes are alike. For big, fancy ones, that is almost surely true. But small, simple ones can look the same. And in a laboratory, a scientist has even grown twins.",
+      "explorer": "How does one arm know what the others are doing? It does not! Each arm grows by itself. But the whole snowflake is tiny, so all six arms are in the same air at the same moment. If it gets colder, it gets colder for all of them. So they grow in nearly the same way.\n\nAs it falls, the flake is blown about in the cloud. It passes through colder and warmer, wetter and drier places. No other flake takes quite the same path. That is why the fancy ones all look different.\n\nBut do not let the pretty pictures fool you. Most snow crystals are lopsided, broken or stuck together. A perfect star is rare.\n\nAnd snow is not really white. Each crystal is clear, like glass. A heap of them throws light in all directions, and that looks white to us.",
+      "adult": "In 1611, the astronomer Johannes Kepler gave a friend an unusual New Year's present: a little book about the six corners of snow. Kepler suspected that it had to do with how tiny balls can be packed closely together. It was a clever idea, long before anyone could look inside ice.\n\nIn Vermont, in the United States, a farm boy named Wilson Bentley fell in love with snow. In 1885, he fixed a camera to a microscope and managed to photograph single crystals before they melted. He caught them on black velvet. Over the years he took thousands of pictures. His fame helped to spread the idea that no two are alike.\n\nThe physicist Kenneth Libbrecht in California looked at it more closely. It depends on what \"alike\" means. Two crystals of a few water molecules can be exactly the same. Simple small plates can look the same under a microscope. But a large star can grow in so many ways that no match is likely, even in the lifetime of the universe. Unless one helps: in the laboratory, Libbrecht let two seeds grow side by side in the same air, and they became twins.\n\nSnow sometimes falls in Vietnam too, for example on Fansipan, where it was -3 °C on January 7, 2026.",
+      "deep_dive": "Not all snow crystals are stars. The shape depends surprisingly strongly on the temperature. Just below freezing, around -2 °C, thin plates form. Near -5 °C they are slim columns and needles instead. Around -15 °C come the large, thin stars that everyone draws. And below -30 °C, columns appear again. If a crystal drifts from one zone into another, it may become a column with a plate on each end, like a tiny spool of thread.\n\nResearchers have known this pattern for more than 75 years. Why a few degrees make such a difference was a riddle for just as long. Libbrecht grows crystals in the laboratory to find out. At -15 °C, a small ledge forms at the edge of the crystal. A sharper ledge grows faster, and by growing faster it becomes sharper still. So the plate becomes as thin as a razor blade. Why this happens on different faces at different temperatures is something even Libbrecht cannot fully explain yet.\n\nThe arms do not copy one another either. In fernlike stars, the six main branches match, but the small side branches often sit at irregular places on each of them.\n\nThe famous six is therefore more of a tendency than a duty. According to studies, fewer than one crystal in a thousand has the ideal shape. Now and then there are even flakes with twelve arms. The order of the ice, with its six sides, still shines through in them, because twelve is two times six."
+    },
+    "vi": {
+      "kids": "Bông tuyết bắt đầu từ một mẩu băng tí hon trong mây. Nước trong không khí bám vào và nó lớn lên.\n\nTrong băng, những phần nhỏ nhất của nước luôn xếp thành hình có sáu cạnh. Vì vậy tinh thể nhỏ có sáu góc. Từ mỗi góc có thể mọc ra một cánh. Thế là thành ngôi sao sáu cánh!\n\nNgười ta hay nói không có hai bông tuyết nào giống nhau. Với những bông to và cầu kỳ, gần như chắc chắn là đúng. Nhưng những bông nhỏ, đơn giản thì có thể trông giống nhau. Trong phòng thí nghiệm, một nhà khoa học còn nuôi được cả cặp sinh đôi nữa.",
+      "explorer": "Làm sao một cánh biết các cánh khác đang làm gì? Nó có biết đâu! Cánh nào tự lớn cánh ấy. Nhưng cả bông tuyết rất nhỏ, nên cùng một lúc, sáu cánh đều ở trong cùng một chỗ không khí. Trời lạnh hơn thì cả sáu cùng lạnh hơn. Vì thế chúng lớn lên gần như giống nhau.\n\nKhi rơi, bông tuyết bị gió thổi tới thổi lui trong mây. Nó đi qua những chỗ lạnh hơn, ấm hơn, ẩm hơn, khô hơn. Không bông nào đi đúng con đường của bông khác. Vì vậy, những bông cầu kỳ đều khác nhau.\n\nNhưng đừng để các bức ảnh đẹp đánh lừa. Phần lớn tinh thể tuyết bị lệch, gãy hoặc dính vào nhau. Ngôi sao hoàn hảo rất hiếm.\n\nTuyết cũng không thật sự màu trắng. Từng tinh thể trong suốt như thủy tinh. Cả đống tinh thể hắt ánh sáng ra mọi phía, nên ta thấy màu trắng.",
+      "adult": "Năm 1611, nhà thiên văn Johannes Kepler tặng một người bạn món quà năm mới khác thường: cuốn sách nhỏ viết về sáu góc của bông tuyết. Kepler ngờ rằng điều đó liên quan tới cách những quả cầu nhỏ xếp khít vào nhau. Đó là một ý rất thông minh, từ rất lâu trước khi có người nhìn được vào bên trong băng.\n\nỞ bang Vermont, Mỹ, có một cậu bé nông dân tên Wilson Bentley mê tuyết. Năm 1885, Bentley gắn máy ảnh vào kính hiển vi và chụp được từng tinh thể trước khi chúng tan. Tuyết được hứng trên tấm nhung đen. Qua nhiều năm, Bentley chụp hàng nghìn bức. Tiếng tăm ấy góp phần lan truyền ý nghĩ rằng không có hai bông tuyết nào giống nhau.\n\nNhà vật lý Kenneth Libbrecht ở California xem xét kỹ hơn. Còn phải xem \"giống nhau\" nghĩa là gì. Hai tinh thể chỉ gồm vài phân tử nước có thể giống hệt nhau. Những phiến nhỏ đơn giản có thể trông như nhau dưới kính hiển vi. Nhưng một ngôi sao lớn có quá nhiều cách để lớn lên, nên khó mà có bông trùng khớp, dù chờ hết tuổi của vũ trụ. Trừ khi có người giúp: trong phòng thí nghiệm, Libbrecht cho hai mầm băng lớn lên cạnh nhau trong cùng một luồng không khí, và chúng thành cặp sinh đôi.\n\nỞ Việt Nam đôi khi cũng có tuyết, chẳng hạn trên đỉnh Fansipan. Ngày 7 tháng 1 năm 2026, nhiệt độ ở đó xuống tới -3 °C.",
+      "deep_dive": "Không phải tinh thể tuyết nào cũng là ngôi sao. Hình dạng của chúng phụ thuộc vào nhiệt độ nhiều đến bất ngờ. Ngay dưới 0 °C, khoảng -2 °C, có những phiến mỏng. Gần -5 °C lại là những cột và cây kim mảnh mai. Quanh -15 °C là những ngôi sao to, mỏng mà ai cũng vẽ. Còn dưới -30 °C, các cột lại xuất hiện. Nếu một tinh thể trôi từ vùng này sang vùng khác, nó có thể thành một cái cột có hai phiến ở hai đầu, trông như ống chỉ tí hon.\n\nCác nhà nghiên cứu biết quy luật này đã hơn 75 năm. Vì sao chỉ vài độ mà khác nhau đến thế thì cũng là câu đố suốt ngần ấy năm. Libbrecht nuôi tinh thể trong phòng thí nghiệm để tìm hiểu. Ở -15 °C, một gờ nhỏ hình thành ở mép tinh thể. Gờ càng sắc thì lớn càng nhanh, mà lớn càng nhanh thì lại càng sắc. Thế là phiến băng mỏng như lưỡi dao cạo. Vì sao ở mỗi nhiệt độ, chuyện này lại xảy ra trên những mặt khác nhau thì chính Libbrecht cũng chưa giải thích được trọn vẹn.\n\nCác cánh cũng không hề chép lại nhau. Ở những ngôi sao hình lá dương xỉ, sáu nhánh chính giống nhau, nhưng các nhánh phụ nhỏ mọc ở những chỗ không đều trên từng nhánh.\n\nVậy con số sáu nổi tiếng giống một xu hướng hơn là một điều bắt buộc. Theo các nghiên cứu, chưa tới một phần nghìn số tinh thể có hình dạng lý tưởng. Thỉnh thoảng còn có bông tuyết mười hai cánh. Dù vậy, trật tự sáu cạnh của băng vẫn hiện ra ở đó, vì mười hai là hai lần sáu."
+    }
+  },
+  "didYouKnow": {
+    "en": "Fewer than one in a thousand snowflakes is a perfect star with six matching arms!",
+    "vi": "Trong một nghìn bông tuyết, chưa tới một bông là ngôi sao hoàn hảo với sáu cánh giống nhau!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid whose smallest parts are lined up in a regular pattern.",
+        "vi": "Chất rắn có các phần nhỏ nhất xếp theo trật tự đều đặn."
+      }
+    },
+    {
+      "term": {
+        "en": "snowflake",
+        "vi": "bông tuyết"
+      },
+      "meaning": {
+        "en": "A crystal of ice that falls from a cloud, or several stuck together.",
+        "vi": "Tinh thể băng rơi từ mây xuống, hoặc nhiều tinh thể dính vào nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "hexagon",
+        "vi": "hình lục giác"
+      },
+      "meaning": {
+        "en": "A shape with six sides and six corners.",
+        "vi": "Hình có sáu cạnh và sáu góc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How many corners does the little ice crystal have at first?",
+        "vi": "Lúc đầu, tinh thể băng nhỏ có mấy góc?"
+      },
+      "choices": [
+        {
+          "en": "Three",
+          "vi": "Ba góc"
+        },
+        {
+          "en": "Six",
+          "vi": "Sáu góc"
+        },
+        {
+          "en": "One hundred",
+          "vi": "Một trăm góc"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The smallest parts of water line up with six sides in ice.",
+        "vi": "Trong băng, những phần nhỏ nhất của nước xếp thành hình sáu cạnh."
+      }
+    },
+    {
+      "question": {
+        "en": "Where have people grown twin snowflakes?",
+        "vi": "Người ta đã nuôi được bông tuyết sinh đôi ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In a laboratory",
+          "vi": "Trong phòng thí nghiệm"
+        },
+        {
+          "en": "Inside a volcano",
+          "vi": "Trong lòng núi lửa"
+        },
+        {
+          "en": "At the bottom of the sea",
+          "vi": "Dưới đáy biển sâu"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "There, two crystals can grow side by side in the same air.",
+        "vi": "Ở đó, hai tinh thể có thể lớn lên cạnh nhau trong cùng một luồng không khí."
+      }
+    }
+  ],
+  "related": [
+    "how-clouds-form",
+    "how-frost-draws-on-windows",
+    "what-are-snow-rollers"
+  ],
+  "sources": [
+    {
+      "title": "Caltech: Is it really true that no two snowflakes are alike?",
+      "url": "https://www.its.caltech.edu/~atomic/snowcrystals/alike/alike.htm"
+    },
+    {
+      "title": "Caltech: Frequently asked questions about snow crystals",
+      "url": "https://www.its.caltech.edu/~atomic/snowcrystals/faqs/faqs.htm"
+    },
+    {
+      "title": "SnowCrystals.com: Snowflake science",
+      "url": "https://www.snowcrystals.com/science/science.html"
+    },
+    {
+      "title": "Caltech: Snowflake science",
+      "url": "https://www.caltech.edu/about/news/snowflake-science-2023"
+    },
+    {
+      "title": "Thể thao & Văn hóa: Băng tuyết bao phủ đỉnh Fansipan",
+      "url": "https://thethaovanhoa.vn/hinh-anh-bang-tuyet-bao-phu-dinh-fansipan-20260107081308889.htm"
+    },
+    {
+      "title": "Wikipedia: Snowflake",
+      "url": "https://en.wikipedia.org/wiki/Snowflake"
+    },
+    {
+      "title": "Wikipedia: Wilson Bentley",
+      "url": "https://en.wikipedia.org/wiki/Wilson_Bentley"
+    },
+    {
+      "title": "Wikipedia: Johannes Kepler",
+      "url": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    }
+  ]
+}

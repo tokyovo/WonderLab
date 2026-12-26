@@ -1,0 +1,204 @@
+{
+  "slug": "how-sunscreen-works",
+  "category": "human_body",
+  "color": "sky",
+  "icon": "🧴",
+  "title": {
+    "en": "How sunscreen works",
+    "vi": "Kem chống nắng làm việc thế nào?"
+  },
+  "hook": {
+    "en": "You rub it in, it disappears, and still it is hard at work. What is it doing?",
+    "vi": "Xoa lên là biến mất, vậy mà nó vẫn làm việc chăm chỉ. Nó đang làm gì thế?"
+  },
+  "search": {
+    "en": [
+      "sunblock",
+      "lotion",
+      "beach",
+      "SPF",
+      "summer",
+      "UV rays",
+      "swimming"
+    ],
+    "vi": [
+      "thoa da",
+      "bãi biển",
+      "SPF",
+      "mùa hè",
+      "tia cực tím",
+      "đi bơi",
+      "cháy nắng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a child in a sun hat on a beach with dabs of white cream on the cheeks. Next to the child is a big orange bottle marked 30.",
+      "vi": "Hình vẽ một bạn nhỏ đội mũ rộng vành trên bãi biển, hai má chấm kem trắng. Bên cạnh là chai kem to màu cam ghi số 30."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What does sunscreen do with most of the harmful rays?",
+      "vi": "Kem chống nắng làm gì với phần lớn tia có hại?"
+    },
+    "choices": [
+      {
+        "en": "It throws them back like a mirror",
+        "vi": "Hắt chúng trở lại như gương"
+      },
+      {
+        "en": "It swallows them up",
+        "vi": "Nuốt lấy chúng"
+      },
+      {
+        "en": "It paints them blue",
+        "vi": "Nhuộm chúng thành màu xanh"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Tiny bits in the cream soak up the rays and turn them into a little bit of warmth.",
+      "vi": "Những hạt bé xíu trong kem hút lấy tia nắng rồi biến chúng thành chút hơi ấm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sunlight feels lovely. But some of its rays can burn your skin. You cannot see them.\n\nSunscreen is full of tiny ray catchers. When a harmful ray arrives, they swallow it. It turns into a tiny bit of warmth.\n\nThe catchers wash off when you swim or sweat. A towel rubs them away too. So ask a grown-up to put on more, again and again.\n\nAnd don't forget your ears and feet! A hat, a T-shirt and shade help even better together with the cream.",
+      "explorer": "Many people think that white sunscreen works like a mirror. A researcher measured it. The white mineral powders in it, zinc oxide and titanium dioxide, throw back only about 5 percent of the harmful ultraviolet light. Most of it they absorb and turn into heat, far too little for you to feel. Other sunscreens use different substances, but the trick is the same.\n\nWhat does the number on the bottle mean? It is called the sun protection factor, SPF for short. With SPF 30, about 3 out of 100 burning rays still get through, if the layer is thick enough.\n\nAnd that \"if\" matters. Most people use too little. Put it on half an hour before you go out and once more just before. Repeat it every two hours, and right after swimming, drying off or sweating.\n\nNo cream stops everything. So shade, clothes and a hat come first.",
+      "adult": "A sunscreen is a crowd of molecules with one talent: they take in ultraviolet light and give the energy away as heat. The mineral kinds do much the same. Their white color comes from visible light, which they do reflect strongly. That made them look like tiny mirrors, but for ultraviolet light they are more like sponges.\n\nThe factor is measured in a laboratory with a thick, even layer. It says how much more ultraviolet light it takes to redden the skin. SPF 30 filters out about 97 percent of UVB. Double the number does not mean double the protection, because there is not much left to filter.\n\nIn daily life other things matter more. An adult needs six to eight teaspoons for the whole body, and hardly anyone uses that much. The British health service recommends at least SPF 30 with good UVA protection, a second layer before leaving, and fresh cream every two hours. The bottle should not be past its date.\n\nIt also warns against a trap: do not stay in the sun longer because you are wearing cream. Babies under six months belong out of strong direct sun altogether. For everyone else the order is shade, clothing, hat, and sunscreen for the skin that is still showing.",
+      "deep_dive": "People protected their skin long before there were tubes. The Bajau, who live on the sea around the Philippines, Malaysia and Indonesia, make a paste called burak from water weeds, rice and spices. In Myanmar, many people wear thanaka, a pale yellow paste of ground bark. In the northwest of Madagascar it is masonjoany, made from ground wood, which is an ornament as well.\n\nModern sunscreen could develop only after somebody knew what to protect against. In 1889 the Swedish scientist Erik Johan Widmark showed that it is ultraviolet light that burns the skin, not the heat of the sun. Several inventors sold creams in the 1930s. In 1946 the chemist Franz Greiter brought out a glacier cream for mountaineers. By today's measure, its factor is estimated at about 2. In 1974 he helped the sun protection factor to its breakthrough, building on calculations by others.\n\nThe factor mainly describes UVB, the light that causes sunburn. UVA reaches deeper and leaves no quick warning on the skin. That is why the label should promise protection against both.\n\nHow mineral powders work was misunderstood for a long time. In a study published in 2016, zinc oxide and titanium dioxide reflected on average only 4 to 5 percent of ultraviolet light. That alone would be worth less than SPF 2. The rest of the protection comes from absorption: a light particle hands its energy to an electron in the crystal, which then loses it again as heat.\n\nOne question is still open. Small amounts of some filters pass through the skin into the blood. American authorities have asked manufacturers for more data on this. That alone does not mean that harm has been found. Two old filters did lose their place on the list in 2026, because their risks were judged greater than their benefits, but no sunscreen on sale was known to contain them. The authorities still advise people to use sunscreen, because the damage done by the sun is well proven. Anyone who prefers to be careful can choose a mineral product, or simply cover more skin with cloth."
+    },
+    "vi": {
+      "kids": "Nắng thật dễ chịu. Nhưng trong nắng có những tia làm bỏng da. Mắt bạn không nhìn thấy chúng.\n\nKem chống nắng chứa đầy những “tay bắt tia” tí hon. Tia có hại vừa tới là chúng nuốt luôn. Tia ấy biến thành một chút xíu hơi ấm.\n\nKhi bạn bơi hay đổ mồ hôi, chúng trôi đi mất. Khăn tắm cũng chùi mất chúng. Vì thế bạn nhớ nhờ người lớn bôi lại, bôi lại nhiều lần nhé.\n\nĐừng quên hai tai và bàn chân! Có thêm mũ, áo và bóng râm thì kem càng giúp được nhiều hơn.",
+      "explorer": "Nhiều người nghĩ kem chống nắng màu trắng hoạt động như tấm gương. Một nhà nghiên cứu đã đo thử. Hai loại bột khoáng trắng trong kem, kẽm oxide và titan dioxit, chỉ hắt lại chừng 5 phần trăm tia cực tím có hại. Phần lớn còn lại bị chúng hút vào và biến thành nhiệt, ít đến mức bạn không cảm thấy. Các loại kem khác dùng chất khác, nhưng mẹo thì vẫn vậy.\n\nCon số trên chai nghĩa là gì? Đó là chỉ số chống nắng, viết tắt là SPF. Với SPF 30, cứ 100 tia gây bỏng thì khoảng 3 tia vẫn lọt qua, nếu lớp kem đủ dày.\n\nChữ “nếu” ấy rất quan trọng. Phần lớn mọi người bôi quá ít. Bạn nên bôi trước khi ra ngoài nửa tiếng, rồi bôi thêm lần nữa ngay trước khi đi. Cứ hai tiếng bôi lại một lần, và bôi ngay sau khi bơi, lau người hay đổ mồ hôi.\n\nKhông loại kem nào chặn được tất cả. Vì vậy bóng râm, quần áo và mũ vẫn phải đi trước.",
+      "adult": "Kem chống nắng là một đám đông phân tử có chung một tài lẻ: nhận tia cực tím rồi thải năng lượng đi dưới dạng nhiệt. Loại chứa bột khoáng cũng làm gần như vậy. Chúng có màu trắng là vì hắt lại rất nhiều ánh sáng nhìn thấy được. Do đó người ta tưởng chúng là những tấm gương tí hon, nhưng với tia cực tím thì chúng giống miếng bọt biển hơn.\n\nChỉ số được đo trong phòng thí nghiệm, với một lớp kem dày và đều. Nó cho biết cần thêm bao nhiêu tia cực tím thì da mới đỏ lên. SPF 30 lọc được khoảng 97 phần trăm tia UVB. Chỉ số tăng gấp đôi không có nghĩa là được bảo vệ gấp đôi, vì phần còn lại để lọc đâu còn bao nhiêu.\n\nNgoài đời, những chuyện khác quan trọng hơn. Người lớn cần sáu đến tám thìa cà phê kem cho cả cơ thể, mà hầu như chẳng ai bôi nhiều thế. Cơ quan y tế Anh khuyên dùng ít nhất SPF 30 kèm khả năng chống tia UVA tốt, bôi hai lượt trước khi ra ngoài và cứ hai giờ bôi lại. Kem phải còn hạn dùng.\n\nHọ còn nhắc đến một cái bẫy: đừng vì đã bôi kem mà ở ngoài nắng lâu hơn. Em bé dưới sáu tháng tuổi thì không nên ở dưới nắng gắt chút nào. Với tất cả những người còn lại, thứ tự là bóng râm, quần áo, mũ, rồi mới đến kem cho phần da còn hở.",
+      "deep_dive": "Từ rất lâu trước khi có những tuýp kem, con người đã biết che chở làn da. Người Bajau sống trên biển quanh Philippines, Malaysia và Indonesia làm ra burak, một loại bột nhão từ rong, gạo và gia vị. Ở Myanmar, nhiều người thoa thanaka, thứ bột vàng nhạt mài từ vỏ cây. Ở miền tây bắc Madagascar thì có masonjoany làm từ gỗ mài, vừa để chống nắng vừa để trang điểm.\n\nKem chống nắng hiện đại chỉ có thể ra đời khi người ta biết mình cần chống cái gì. Năm 1889, nhà khoa học Thụy Điển Erik Johan Widmark chứng minh rằng chính tia cực tím làm bỏng da, chứ không phải sức nóng của mặt trời. Trong những năm 1930, đã có vài nhà phát minh bán kem. Năm 1946, nhà hóa học Franz Greiter tung ra loại kem sông băng dành cho người leo núi. Theo cách đo ngày nay, chỉ số của nó được ước tính chừng 2. Đến năm 1974, ông góp phần đưa chỉ số chống nắng SPF vào sử dụng rộng rãi, dựa trên những tính toán của người đi trước.\n\nChỉ số này chủ yếu nói về UVB, loại tia gây cháy nắng. Tia UVA vào sâu hơn mà không để lại lời cảnh báo sớm nào trên da. Vì vậy, nhãn chai cần ghi rõ là chống được cả hai.\n\nCách làm việc của bột khoáng từng bị hiểu sai rất lâu. Trong một nghiên cứu đăng năm 2016, kẽm oxide và titan dioxit trung bình chỉ hắt lại 4 đến 5 phần trăm tia cực tím. Nếu chỉ có thế, chúng chưa đáng được SPF 2. Phần bảo vệ còn lại là nhờ hấp thụ: hạt ánh sáng trao năng lượng cho một electron trong tinh thể, rồi electron ấy lại nhả năng lượng ra thành nhiệt.\n\nVẫn còn một câu hỏi bỏ ngỏ. Một lượng nhỏ của vài chất lọc tia có thể ngấm qua da vào máu. Cơ quan quản lý của Mỹ đã yêu cầu các hãng cung cấp thêm dữ liệu. Riêng điều đó không có nghĩa là người ta đã tìm thấy tác hại. Năm 2026, hai chất lọc cũ bị đưa ra khỏi danh sách vì rủi ro được cho là lớn hơn lợi ích, nhưng theo họ biết thì không loại kem nào đang bán còn chứa chúng. Họ vẫn khuyên dùng kem chống nắng, vì tác hại của nắng thì đã được chứng minh rõ. Ai muốn cẩn thận hơn có thể chọn loại bột khoáng, hoặc đơn giản là mặc đồ che kín hơn."
+    }
+  },
+  "didYouKnow": {
+    "en": "One of the first modern sun creams, made for climbers, had a protection factor of only about 2, experts estimate.",
+    "vi": "Một trong những loại kem chống nắng hiện đại đầu tiên, làm cho người leo núi, ước tính chỉ có chỉ số khoảng 2."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "absorb",
+        "vi": "hấp thụ"
+      },
+      "meaning": {
+        "en": "To soak something up, like a sponge does.",
+        "vi": "Hút vào, như miếng bọt biển hút nước."
+      }
+    },
+    {
+      "term": {
+        "en": "SPF",
+        "vi": "SPF"
+      },
+      "meaning": {
+        "en": "The number on the bottle that shows how well it stops sunburn.",
+        "vi": "Con số trên chai cho biết kem ngừa cháy nắng tốt đến đâu."
+      }
+    },
+    {
+      "term": {
+        "en": "ultraviolet light",
+        "vi": "tia cực tím"
+      },
+      "meaning": {
+        "en": "Invisible sunlight that can burn skin.",
+        "vi": "Phần ánh nắng vô hình có thể làm bỏng da."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do you need to do after swimming?",
+        "vi": "Bơi xong, bạn cần làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Put on fresh sunscreen",
+          "vi": "Bôi lại kem chống nắng"
+        },
+        {
+          "en": "Lie in the sun without a towel",
+          "vi": "Nằm phơi nắng mà không cần khăn"
+        },
+        {
+          "en": "Paint your towel white",
+          "vi": "Sơn khăn tắm thành màu trắng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Water and towels take the cream away.",
+        "vi": "Nước và khăn đã lấy mất lớp kem."
+      }
+    },
+    {
+      "question": {
+        "en": "The old sun cream for climbers: how strong was it?",
+        "vi": "Loại kem ngày xưa cho người leo núi mạnh cỡ nào?"
+      },
+      "choices": [
+        {
+          "en": "About factor 100",
+          "vi": "Khoảng chỉ số 100"
+        },
+        {
+          "en": "About factor 30",
+          "vi": "Khoảng chỉ số 30"
+        },
+        {
+          "en": "About factor 2",
+          "vi": "Khoảng chỉ số 2"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Today, health services recommend at least 30.",
+        "vi": "Ngày nay, cơ quan y tế khuyên dùng ít nhất 30."
+      }
+    }
+  ],
+  "related": [
+    "why-skin-tans",
+    "how-skin-protects-you",
+    "how-skin-gets-its-color",
+    "why-the-sun-shines"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Sunscreen and sun safety",
+      "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/"
+    },
+    {
+      "title": "Skin Cancer Foundation: Sunscreen",
+      "url": "https://www.skincancer.org/skin-cancer-prevention/sun-protection/sunscreen/"
+    },
+    {
+      "title": "Cole and others 2016: Mineral sunscreens absorb UV",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26431814/"
+    },
+    {
+      "title": "American Academy of Dermatology: Sunscreen facts",
+      "url": "https://www.aad.org/media/stats-sunscreen"
+    },
+    {
+      "title": "FDA: Sunscreen",
+      "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun"
+    },
+    {
+      "title": "Vinmec: Sunburn in children (Vietnamese)",
+      "url": "https://www.vinmec.com/vie/bai-viet/xu-ly-chay-nang-o-tre-em-vi"
+    },
+    {
+      "title": "Wikipedia: Sunscreen",
+      "url": "https://en.wikipedia.org/wiki/Sunscreen"
+    }
+  ]
+}

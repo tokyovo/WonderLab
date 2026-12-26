@@ -1,0 +1,204 @@
+{
+  "slug": "how-washing-machines-clean",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🧺",
+  "title": {
+    "en": "How Do Washing Machines Clean?",
+    "vi": "Máy giặt làm sạch bằng cách nào?"
+  },
+  "hook": {
+    "en": "A washing machine lifts your clothes up and lets them flop down, over and over!",
+    "vi": "Máy giặt nhấc quần áo của bạn lên rồi thả cho rơi bịch xuống, hết lần này đến lần khác!"
+  },
+  "search": {
+    "en": [
+      "laundry",
+      "dirty clothes",
+      "soap",
+      "detergent",
+      "stain",
+      "socks",
+      "spin"
+    ],
+    "vi": [
+      "giặt đồ",
+      "giặt quần áo",
+      "xà phòng",
+      "bột giặt",
+      "vết bẩn",
+      "quần áo bẩn",
+      "vắt khô"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a washing machine with a round window. A shirt, a sock and trousers tumble inside in soapy water",
+      "vi": "Hình vẽ chiếc máy giặt có cửa tròn. Áo, tất và quần đang nhào lộn bên trong, giữa nước xà phòng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A machine washes with hot water. What takes the most energy?",
+      "vi": "Máy giặt đang giặt bằng nước nóng. Việc nào tốn nhiều năng lượng nhất?"
+    },
+    "choices": [
+      {
+        "en": "Turning the heavy drum",
+        "vi": "Quay cái lồng giặt nặng"
+      },
+      {
+        "en": "Playing the song at the end",
+        "vi": "Phát bài nhạc lúc giặt xong"
+      },
+      {
+        "en": "Heating the water",
+        "vi": "Đun nóng nước"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "In the US, heating is said to take about 90 percent. Cool washing saves a lot.",
+      "vi": "Ở Mỹ, người ta tính việc đun nước chiếm khoảng 90 phần trăm. Giặt nước lạnh tiết kiệm nhiều."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your shirt is full of mud and sauce. Into the machine!\n\nWater runs in, and soap too. Then the drum turns. It lifts the shirt up, and flop, it falls down again. Up, flop, up, flop! Each time water squeezes through the cloth and carries dirt away. The soap grabs the grease that water alone cannot hold.\n\nAt the end the drum spins very fast. The clothes press against the wall, and the water flies out through little holes.\n\nNever climb into a washing machine, not even when you play hide and seek!",
+      "explorer": "Long ago, washing clothes could take a whole day. People carried water, heated it over a fire, rubbed, beat, rinsed, and wrung everything out by hand. A machine does the same jobs, only in another way.\n\nIn a machine with a door in front, paddles in the drum lift the clothes and drop them. This bends the cloth again and again and pushes soapy water through it. The soap has tiny particles with two different ends. One end likes water, the other likes grease. They surround the grease and carry it off.\n\nThen comes the spin. The drum may turn 20 times in one second. The clothes would like to fly straight on, but the wall holds them in a circle. The water finds the holes in the wall and is gone.\n\nIn space there is no washing machine. On the space station, astronauts wear their clothes until they are too dirty, and then the clothes go out with the trash.",
+      "adult": "Who invented the electric washing machine? Nobody knows. An American named Alva Fisher is often mentioned, but there was at least one patent before his, and newspapers were already writing about such machines in 1904. Hand-turned ones are much older. An English patent dates from 1691, and in 1767 a German scholar, Jacob Christian Schäffer, published his design. The first automatic one for the home came out in 1937.\n\nIn 1959 Herbert Sinner, a chemist from Germany, summed up what makes laundry clean. Four things matter: chemistry, temperature, movement, and time. If you use less of one, you need more of another. This is why eco programs run so long. They wash at a lower temperature and make up for it with time.\n\nIt pays off, because the heating eats up most of the energy. For the United States, the Energy Star program puts it at about 90 percent for a washing machine. According to the program, cold water generally does a good job, except with oily stains.\n\nOne problem remains unsolved. Fleece and other synthetic fabrics lose tiny plastic threads in the wash. One study estimated that an average load can release more than 700,000 of them. Some of them pass into rivers and the sea.",
+      "deep_dive": "Water alone is a poor cleaner. Its molecules hold together firmly, so that it does not wet greasy fibers well. Detergents contain surfactants, molecules with a head that likes water and a tail that avoids it. The tails stick into the grease, the heads point outward, and with the movement of the drum the grease breaks up into tiny droplets, each wrapped in surfactant. These small balls, called micelles, float away with the water instead of settling on the cloth again.\n\nOther ingredients take care of other kinds of dirt. Enzymes cut up proteins such as blood, egg, or milk. Otto Röhm introduced them for laundry in 1913, but only much later, with robust enzymes from bacteria, did they become common. Bleach removes the color from tea or fruit stains. Builders bind the calcium in hard water, which would otherwise get in the way of the surfactants. For a long time phosphates were used for this, until it turned out that they fertilize lakes and rivers and upset their balance.\n\nThe mechanical part differs by machine. In top loaders an agitator or a disk moves the clothes through a full tub. In front loaders gravity does the work: paddles lift the clothes, and they fall. For this the laundry only has to be soaked, so these machines manage with less water.\n\nIn the spin, home machines usually reach 1,000 to 1,400 turns a minute. At 1,200 turns, clothes at the wall of a drum half a meter across are pressed outward about 400 times as hard as their own weight. The more water is driven out here, the less a dryer has to evaporate.\n\nSpace agencies are working on the problem from scratch. A NASA paper from 2022 estimates that without washing, each person would need around 210 kilograms of clothes for a trip to Mars. A washing machine there would have to get by with very little water and recover nearly all of it."
+    },
+    "vi": {
+      "kids": "Áo của bạn dính đầy bùn và nước sốt. Cho vào máy giặt thôi!\n\nNước chảy vào, có cả xà phòng nữa. Rồi lồng giặt quay. Nó nhấc chiếc áo lên, và bịch, áo lại rơi xuống. Lên, bịch, lên, bịch! Mỗi lần như thế, nước len qua lớp vải và cuốn vết bẩn đi. Xà phòng thì tóm lấy dầu mỡ mà nước không tự kéo ra được.\n\nCuối cùng lồng giặt quay thật nhanh. Quần áo ép sát vào thành, còn nước bắn ra ngoài qua những cái lỗ nhỏ.\n\nĐừng bao giờ chui vào máy giặt, kể cả khi chơi trốn tìm nhé!",
+      "explorer": "Ngày xưa, giặt quần áo có thể mất cả một ngày. Người ta gánh nước, đun trên bếp lửa, rồi vò, đập, xả và vắt, tất cả bằng tay. Máy giặt cũng làm những việc ấy, chỉ là theo cách khác.\n\nỞ máy có cửa phía trước, các gờ trong lồng giặt nhấc quần áo lên rồi thả xuống. Nhờ vậy vải bị uốn đi uốn lại và nước xà phòng bị ép xuyên qua. Trong xà phòng có những hạt tí hon với hai đầu khác nhau. Một đầu thích nước, đầu kia thích dầu mỡ. Chúng vây quanh dầu mỡ rồi mang nó đi.\n\nSau đó là lúc vắt. Lồng giặt có thể quay 20 vòng trong một giây. Quần áo muốn bay thẳng đi, nhưng thành lồng giữ chúng lại theo vòng tròn. Nước thì tìm được các lỗ trên thành và thoát ra.\n\nTrong vũ trụ không có máy giặt. Trên trạm vũ trụ, phi hành gia mặc quần áo đến khi quá bẩn, rồi quần áo bị bỏ đi cùng với rác.",
+      "adult": "Ai đã phát minh ra máy giặt chạy điện? Không ai biết. Người ta hay nhắc đến Alva Fisher, một người Mỹ, nhưng đã có ít nhất một bằng sáng chế được cấp trước ông, và báo chí đã viết về loại máy này từ năm 1904. Máy quay tay còn lâu đời hơn nhiều. Một bằng sáng chế của Anh có từ năm 1691, và năm 1767, học giả người Đức Jacob Christian Schäffer công bố bản thiết kế của mình. Chiếc máy giặt tự động đầu tiên cho gia đình ra đời năm 1937.\n\nĐiều gì làm cho quần áo sạch đã được nhà hóa học Đức Herbert Sinner tóm tắt vào năm 1959. Có bốn yếu tố: hóa chất, nhiệt độ, chuyển động và thời gian. Bớt yếu tố này thì phải thêm yếu tố kia. Đó là lí do chế độ giặt tiết kiệm chạy rất lâu. Máy giặt ở nhiệt độ thấp hơn và lấy thời gian bù vào.\n\nLàm vậy rất đáng, vì việc đun nước ngốn phần lớn năng lượng. Với nước Mỹ, chương trình Energy Star đưa ra con số khoảng 90 phần trăm cho một chiếc máy giặt. Cũng theo chương trình này, nước lạnh nhìn chung giặt vẫn tốt, trừ các vết dầu mỡ.\n\nCòn một vấn đề chưa giải quyết được. Vải nỉ và các loại vải tổng hợp khác bị rụng những sợi nhựa li ti khi giặt. Một nghiên cứu ước tính một mẻ giặt trung bình có thể thải ra hơn 700.000 sợi. Một phần trong số đó trôi ra sông và biển.",
+      "deep_dive": "Nước không thôi thì tẩy rửa khá kém. Các phân tử của nó bám chặt lấy nhau, nên nước khó thấm vào những sợi vải dính dầu mỡ. Bột giặt chứa chất hoạt động bề mặt, tức là những phân tử có một đầu ưa nước và một đuôi kị nước. Phần đuôi cắm vào dầu mỡ, phần đầu hướng ra ngoài, và nhờ lồng giặt chuyển động, dầu mỡ vỡ ra thành những giọt li ti, mỗi giọt được bọc trong chất hoạt động bề mặt. Những quả cầu nhỏ ấy, gọi là mixen, trôi theo nước chứ không bám trở lại vải.\n\nCác thành phần khác lo cho những loại vết bẩn khác. Enzyme cắt nhỏ protein trong máu, trứng hay sữa. Otto Röhm đưa enzyme vào việc giặt giũ từ năm 1913, nhưng mãi về sau, khi có những enzyme bền lấy từ vi khuẩn, chúng mới trở nên phổ biến. Chất tẩy trắng làm mất màu vết trà hay vết trái cây. Chất làm mềm nước giữ lấy calcium trong nước cứng, nếu không calcium sẽ cản trở chất hoạt động bề mặt. Suốt một thời gian dài, người ta dùng photphat cho việc này, cho đến khi biết rằng chúng bón phân cho sông hồ và làm mất cân bằng ở đó.\n\nPhần cơ học thì tùy loại máy. Ở máy cửa trên, một trục khuấy hoặc mâm xoay đẩy quần áo đi trong thùng đầy nước. Ở máy cửa trước, trọng lực làm việc đó: các gờ nhấc quần áo lên, rồi chúng rơi xuống. Muốn vậy, quần áo chỉ cần thấm đẫm nước, nên loại máy này dùng ít nước hơn.\n\nKhi vắt, máy gia đình thường đạt 1.000 đến 1.400 vòng mỗi phút. Ở 1.200 vòng, quần áo sát thành một chiếc lồng rộng nửa mét bị ép ra ngoài mạnh gấp khoảng 400 lần trọng lượng của chính chúng. Ở bước này nước văng ra càng nhiều thì máy sấy càng đỡ phải làm bay hơi.\n\nCác cơ quan vũ trụ đang giải lại bài toán này từ đầu. Một báo cáo của NASA năm 2022 ước tính nếu không giặt giũ, mỗi người sẽ cần khoảng 210 kilôgam quần áo cho một chuyến đi Sao Hỏa. Máy giặt ở đó sẽ phải xoay xở với rất ít nước và thu hồi gần như toàn bộ."
+    }
+  },
+  "didYouKnow": {
+    "en": "There is no washing machine on the space station. Very dirty clothes are thrown away!",
+    "vi": "Trên trạm vũ trụ không có máy giặt. Quần áo quá bẩn thì bị bỏ đi!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "drum",
+        "vi": "lồng giặt"
+      },
+      "meaning": {
+        "en": "The round part that turns with the clothes in it.",
+        "vi": "Phần tròn quay cùng với quần áo bên trong."
+      }
+    },
+    {
+      "term": {
+        "en": "grease",
+        "vi": "dầu mỡ"
+      },
+      "meaning": {
+        "en": "Slippery fat, for example from food.",
+        "vi": "Chất béo trơn, ví dụ từ thức ăn."
+      }
+    },
+    {
+      "term": {
+        "en": "spin",
+        "vi": "vắt"
+      },
+      "meaning": {
+        "en": "To turn very fast so that water flies out.",
+        "vi": "Quay thật nhanh để nước văng ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How does the water leave the clothes at the end?",
+        "vi": "Cuối cùng, nước rời khỏi quần áo bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "A big sponge inside drinks it up",
+          "vi": "Một miếng bọt biển lớn hút hết"
+        },
+        {
+          "en": "It flies out through little holes",
+          "vi": "Nó bắn ra qua những cái lỗ nhỏ"
+        },
+        {
+          "en": "Someone wrings it out",
+          "vi": "Có người vắt bằng tay"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The drum spins so fast that the water shoots out to the side.",
+        "vi": "Lồng giặt quay nhanh đến mức nước văng ra phía ngoài."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does the machine need soap?",
+        "vi": "Vì sao máy giặt cần xà phòng?"
+      },
+      "choices": [
+        {
+          "en": "Soap grabs the grease",
+          "vi": "Xà phòng tóm lấy dầu mỡ"
+        },
+        {
+          "en": "Soap makes the drum turn",
+          "vi": "Xà phòng làm lồng giặt quay"
+        },
+        {
+          "en": "Soap paints the clothes",
+          "vi": "Xà phòng sơn màu quần áo"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Water alone cannot hold grease. One end of a soap particle can.",
+        "vi": "Nước không tự giữ được dầu mỡ. Một đầu của hạt xà phòng thì giữ được."
+      }
+    }
+  ],
+  "related": [
+    "how-soap-works",
+    "how-electric-motors-turn",
+    "what-is-inertia",
+    "how-water-is-made-clean"
+  ],
+  "sources": [
+    {
+      "title": "Energy Star (US EPA): Clothes washers",
+      "url": "https://www.energystar.gov/products/clothes_washers"
+    },
+    {
+      "title": "NASA: Clothes cleaning research for space exploration",
+      "url": "https://ntrs.nasa.gov/citations/20220006013"
+    },
+    {
+      "title": "Wikipedia: Washing machine",
+      "url": "https://en.wikipedia.org/wiki/Washing_machine"
+    },
+    {
+      "title": "Wikipedia: Laundry detergent",
+      "url": "https://en.wikipedia.org/wiki/Laundry_detergent"
+    },
+    {
+      "title": "Wikipedia: Surfactant",
+      "url": "https://en.wikipedia.org/wiki/Surfactant"
+    },
+    {
+      "title": "Wikipedia: Sinner's circle",
+      "url": "https://en.wikipedia.org/wiki/Sinner%27s_circle"
+    },
+    {
+      "title": "Wikipedia: Microplastics",
+      "url": "https://en.wikipedia.org/wiki/Microplastics"
+    }
+  ]
+}

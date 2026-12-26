@@ -1,0 +1,206 @@
+{
+  "slug": "how-clouds-form",
+  "category": "nature",
+  "color": "sky",
+  "icon": "☁️",
+  "title": {
+    "en": "How do clouds form?",
+    "vi": "Mây hình thành như thế nào?"
+  },
+  "hook": {
+    "en": "Clouds look fluffy and light. Try putting one on the scales!",
+    "vi": "Mây trông xốp và nhẹ tênh. Thử đặt mây lên cân xem!"
+  },
+  "search": {
+    "en": [
+      "sky",
+      "water vapor",
+      "cumulus",
+      "fluffy",
+      "white cloud"
+    ],
+    "vi": [
+      "bầu trời",
+      "hơi nước",
+      "mây trắng",
+      "mây tích",
+      "mây đen"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "White and gray fluffy clouds in a blue sky",
+      "vi": "Những đám mây bông trắng và xám trên nền trời xanh"
+    },
+    "credit": "LiCheng Shih",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cumulus_humilis_clouds_(38786085925).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "How heavy is the water in one fluffy white cloud?",
+      "vi": "Nước trong một đám mây bông trắng nặng bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "It weighs nothing at all",
+        "vi": "Nó chẳng nặng chút nào"
+      },
+      {
+        "en": "Like one full bathtub",
+        "vi": "Bằng một bồn tắm đầy"
+      },
+      {
+        "en": "Like 100 elephants",
+        "vi": "Bằng 100 con voi"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The drops are tiny, but there are very, very many of them. Rising air helps to keep them up.",
+      "vi": "Các giọt nước bé tí, nhưng nhiều vô kể. Không khí bốc lên giúp giữ chúng trên cao."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A cloud looks as soft as cotton. But it is made of water! The drops are so tiny that you cannot see one alone.\n\nThere is water in the air around you too. You cannot see it. When the air rises, it gets colder. Then the water turns into tiny drops. Each drop starts on a tiny speck, such as dust or salt from the sea.\n\nAll the drops together can be as heavy as 100 elephants! Yet the cloud floats, because the drops are so small and the air pushes up.",
+      "explorer": "The water in the air is called water vapor. It is a gas, and it is invisible. The white cloud you see is no longer vapor. It is made of drops or ice crystals.\n\nWhy does it get cold up there? Rising air spreads out, because less air presses on it from above. Air that spreads out cools down. If it gets cold enough, the vapor turns into drops.\n\nFor that, the vapor likes to have something to settle on. Dust, pollen, smoke and sea salt all work. Every cloud drop has such a speck inside, at least at the start.\n\nScientists worked out how much water a fluffy cloud holds if it is one kilometer wide, long and high. In each cubic meter there is only about half a gram. In the whole cloud, that makes around 500,000 kilograms.",
+      "adult": "You may have learned that warm air \"holds\" more water than cold air, like a sponge that is wrung out as it cools. Weather teachers at Penn State University call that wrong. Air has no holes for water to sit in. The water would behave almost the same if the air were not there.\n\nWhat really happens is a kind of traffic. Water molecules leave each drop all the time, and others arrive. In the warmth, many have enough energy to escape. When it cools, fewer leave than land, and the drop grows. A cloud is a place where arrivals are winning.\n\nClouds got their names from a man who made medicines. In 1802, Luke Howard from London proposed Latin words for their shapes: cumulus for heaps, stratus for layers, cirrus for fine curls. Lamarck in France had tried it too, but Howard's names caught on. The poet Goethe liked them so much that he wrote poems for Howard. We still use the names today.\n\nSeen from space, our planet is a cloudy place. According to satellite measurements, about two thirds of the Earth is covered by clouds at any moment.",
+      "deep_dive": "The specks matter more than one might think. A typical one measures about a ten-thousandth of a millimeter, a cloud drop two hundredths, a raindrop two millimeters. In very clean air without specks, water vapor can be cooled well below freezing and still stay vapor for hours. The first tiny droplets evaporate again before they can grow, unless there is a surface to help.\n\nDifferent specks behave differently. Sea salt and sulfate attract water easily, while soot does so less well. In every cubic centimeter of air there are roughly 100 to 1,000 specks that can start a drop. This is why dust, fires and factories can change the clouds.\n\nFor the climate, clouds work in two directions. Low, thick clouds throw sunlight back into space and cool the ground. High, thin ones let most of the sunlight through but hold back heat from below, so they warm it. Taken together over the whole globe, the cooling is stronger.\n\nWhat will clouds do as the planet warms? This is one of the largest uncertainties in climate research, and two studies from 2026 show why. One finds that low clouds around the world have decreased since 2003, which lets in more sunlight and adds to the warming. The other looks at the tropics since 1979 and finds slightly more low cloud there, which would slow the warming down. They cover different areas and different years, and measuring thin, moving clouds over decades with changing satellites is hard. So the question is not settled yet."
+    },
+    "vi": {
+      "kids": "Mây trông mềm như bông. Nhưng mây làm từ nước đấy! Các giọt nước bé đến mức bạn không thể nhìn thấy từng giọt.\n\nTrong không khí quanh bạn cũng có nước, chỉ là không nhìn thấy. Khi không khí bốc lên cao, nó lạnh đi. Lúc đó nước biến thành những giọt tí hon. Mỗi giọt bắt đầu từ một hạt li ti, chẳng hạn hạt bụi hay hạt muối biển.\n\nTất cả các giọt gộp lại có thể nặng bằng 100 con voi! Vậy mà mây vẫn lơ lửng, vì giọt nước quá nhỏ và không khí đẩy chúng lên.",
+      "explorer": "Nước trong không khí gọi là hơi nước. Nó là chất khí và không nhìn thấy được. Còn đám mây trắng bạn thấy thì không còn là hơi nước nữa. Đó là những giọt nước hoặc tinh thể băng.\n\nVì sao trên cao lại lạnh? Không khí bốc lên thì nở ra, vì phía trên có ít không khí đè xuống hơn. Khi nở ra, nó lạnh đi. Nếu đủ lạnh, hơi nước ngưng tụ thành giọt.\n\nMuốn vậy, hơi nước cần có chỗ để bám. Bụi, phấn hoa, khói và muối biển đều được. Mỗi giọt nước trong mây, ít nhất là lúc mới sinh ra, đều có một hạt như thế bên trong.\n\nCác nhà khoa học đã tính thử lượng nước trong một đám mây bông dài, rộng và cao một kilômét. Mỗi mét khối chỉ có khoảng nửa gam nước. Nhưng cả đám mây thì có chừng 500.000 kilôgam.",
+      "adult": "Có thể bạn từng học rằng không khí nóng \"chứa\" được nhiều nước hơn không khí lạnh, giống như miếng bọt biển bị vắt khi nguội đi. Các giảng viên khí tượng ở Đại học bang Pennsylvania, Mỹ, nói rằng điều đó sai. Không khí chẳng có lỗ nào cho nước chui vào. Nếu không có không khí, nước vẫn cư xử gần như y hệt.\n\nThật ra, đây là chuyện kẻ đến người đi. Lúc nào cũng có các phân tử nước rời khỏi giọt nước, và có những phân tử khác bay tới. Khi ấm, nhiều phân tử đủ năng lượng để thoát ra. Khi lạnh, số rời đi ít hơn số bám vào, và giọt nước lớn lên. Mây là nơi mà bên đến đang thắng.\n\nNgười đặt tên cho mây lại là một người làm thuốc. Năm 1802, Luke Howard ở London đề xuất những từ Latinh để gọi hình dạng mây: cumulus là mây tích, chất thành đống, stratus là mây tầng, trải thành lớp, còn cirrus là mây ti, như những sợi tơ. Ở Pháp, Lamarck cũng từng thử, nhưng tên của Howard mới được mọi người dùng. Nhà thơ Goethe thích đến mức làm thơ tặng Howard. Ngày nay ta vẫn dùng các tên ấy.\n\nNhìn từ vũ trụ, hành tinh của ta nhiều mây lắm. Theo số đo của vệ tinh, lúc nào cũng có khoảng hai phần ba Trái Đất bị mây che.",
+      "deep_dive": "Các hạt li ti quan trọng hơn ta tưởng. Một hạt điển hình chỉ cỡ một phần mười nghìn milimét, giọt nước trong mây cỡ hai phần trăm milimét, còn giọt mưa là hai milimét. Trong không khí rất sạch, không có hạt nào, hơi nước có thể lạnh xuống dưới mức đóng băng khá xa mà vẫn là hơi suốt nhiều giờ. Những giọt nhỏ đầu tiên bay hơi mất trước khi kịp lớn, trừ khi có một bề mặt để bám.\n\nMỗi loại hạt một tính nết. Muối biển và sulfate hút nước dễ dàng, còn muội than thì kém hơn. Trong mỗi xentimét khối không khí có chừng 100 đến 1.000 hạt có thể sinh ra một giọt nước. Vì thế bụi, đám cháy và nhà máy có thể làm mây thay đổi.\n\nVới khí hậu, mây tác động theo hai chiều. Mây thấp và dày hắt ánh nắng trở lại vũ trụ, làm mặt đất mát đi. Mây cao và mỏng thì cho phần lớn ánh nắng lọt qua nhưng giữ lại hơi nóng từ bên dưới, nên làm mặt đất ấm lên. Tính chung lại, phần làm mát mạnh hơn.\n\nKhi hành tinh nóng lên, mây sẽ thế nào? Đây là một trong những điều khó chắc chắn nhất của ngành nghiên cứu khí hậu, và hai nghiên cứu năm 2026 cho thấy vì sao. Một nghiên cứu thấy rằng từ năm 2003, mây thấp trên toàn cầu giảm đi, khiến nắng lọt xuống nhiều hơn và Trái Đất nóng thêm. Nghiên cứu kia xem xét vùng nhiệt đới từ năm 1979 và thấy mây thấp ở đó tăng nhẹ, điều có thể làm sự nóng lên chậm lại. Hai bên xét những vùng khác nhau, những năm khác nhau, mà đo thứ mây mỏng luôn trôi suốt nhiều thập kỷ bằng các vệ tinh thay đổi liên tục thì rất khó. Câu hỏi này chưa có lời đáp cuối cùng."
+    }
+  },
+  "didYouKnow": {
+    "en": "About two thirds of the Earth is covered by clouds at any moment!",
+    "vi": "Lúc nào cũng có khoảng hai phần ba Trái Đất được mây che phủ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "water vapor",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water as a gas in the air. You cannot see it.",
+        "vi": "Nước ở dạng khí trong không khí. Ta không nhìn thấy nó."
+      }
+    },
+    {
+      "term": {
+        "en": "to condense",
+        "vi": "ngưng tụ"
+      },
+      "meaning": {
+        "en": "To turn from a gas into drops.",
+        "vi": "Chuyển từ thể khí thành những giọt lỏng."
+      }
+    },
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid with a regular shape, such as a tiny piece of ice.",
+        "vi": "Chất rắn có hình dạng đều đặn, ví dụ một mẩu băng tí hon."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does each cloud drop start on?",
+        "vi": "Mỗi giọt nước trong mây bắt đầu từ đâu?"
+      },
+      "choices": [
+        {
+          "en": "A soft feather from a bird",
+          "vi": "Một cái lông chim mềm mại"
+        },
+        {
+          "en": "A tiny speck of dust",
+          "vi": "Một hạt bụi li ti"
+        },
+        {
+          "en": "A bit of cotton",
+          "vi": "Một mẩu bông"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Water in the air settles on specks that are too small to see.",
+        "vi": "Nước trong không khí bám vào những hạt nhỏ đến mức không nhìn thấy."
+      }
+    },
+    {
+      "question": {
+        "en": "How much of the Earth is under clouds?",
+        "vi": "Bao nhiêu phần Trái Đất nằm dưới mây?"
+      },
+      "choices": [
+        {
+          "en": "About two thirds",
+          "vi": "Khoảng hai phần ba"
+        },
+        {
+          "en": "Only the mountain tops",
+          "vi": "Chỉ các đỉnh núi cao"
+        },
+        {
+          "en": "Every single place, always",
+          "vi": "Mọi nơi, lúc nào cũng vậy"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Satellites look down on the Earth and measure the clouds.",
+        "vi": "Vệ tinh nhìn xuống Trái Đất và đo lượng mây."
+      }
+    }
+  ],
+  "related": [
+    "how-rain-forms",
+    "how-fog-forms",
+    "what-are-mammatus-clouds"
+  ],
+  "sources": [
+    {
+      "title": "US Geological Survey: How much does a cloud weigh?",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-does-a-cloud-weigh"
+    },
+    {
+      "title": "UCAR Center for Science Education: How clouds form",
+      "url": "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"
+    },
+    {
+      "title": "Penn State University: Bad clouds",
+      "url": "https://personal.ems.psu.edu/~fraser/Bad/BadClouds.html"
+    },
+    {
+      "title": "NASA Earth Observatory: Cloudy Earth",
+      "url": "https://science.nasa.gov/earth/earth-observatory/cloudy-earth-85843/"
+    },
+    {
+      "title": "ScienceAlert: This is how much a cloud weighs",
+      "url": "https://www.sciencealert.com/this-is-how-much-a-cloud-weighs"
+    },
+    {
+      "title": "Atmospheric Chemistry and Physics: Emerging low-cloud feedback",
+      "url": "https://acp.copernicus.org/articles/26/4153/2026/"
+    },
+    {
+      "title": "NASA Goddard Institute: Satellite record of low clouds",
+      "url": "https://www.giss.nasa.gov/pubs/abs/ce01300f.html"
+    },
+    {
+      "title": "Wikipedia: Cloud condensation nuclei",
+      "url": "https://en.wikipedia.org/wiki/Cloud_condensation_nuclei"
+    }
+  ]
+}

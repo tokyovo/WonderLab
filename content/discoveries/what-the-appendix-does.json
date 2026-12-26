@@ -1,0 +1,208 @@
+{
+  "slug": "what-the-appendix-does",
+  "category": "human_body",
+  "color": "ocean",
+  "icon": "🩺",
+  "title": {
+    "en": "What does the appendix do?",
+    "vi": "Ruột thừa để làm gì?"
+  },
+  "hook": {
+    "en": "For a long time, people thought this little tube was good for nothing.",
+    "vi": "Suốt một thời gian dài, người ta tưởng cái ống nhỏ này chẳng để làm gì."
+  },
+  "search": {
+    "en": [
+      "tummy ache",
+      "gut",
+      "appendicitis",
+      "operation",
+      "hospital",
+      "bowel",
+      "belly"
+    ],
+    "vi": [
+      "đau bụng",
+      "đường ruột",
+      "viêm ruột thừa",
+      "phẫu thuật",
+      "bệnh viện",
+      "ruột già",
+      "cái bụng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of the bowels inside a belly. An arrow points to a small purple tube at the start of the large bowel, on the person's right side.",
+      "vi": "Hình vẽ ruột ở trong bụng. Mũi tên chỉ vào một ống nhỏ màu tím ở đầu ruột già, phía bên phải của cơ thể."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What may the appendix be useful for?",
+      "vi": "Ruột thừa có thể có ích cho việc gì?"
+    },
+    "choices": [
+      {
+        "en": "Storing fruit seeds you swallow",
+        "vi": "Cất hạt trái cây bạn lỡ nuốt"
+      },
+      {
+        "en": "Making your tummy rumble",
+        "vi": "Làm cho bụng kêu ùng ục"
+      },
+      {
+        "en": "Giving good bacteria a place to hide",
+        "vi": "Cho vi khuẩn tốt một chỗ trốn"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Many researchers think so. When a bad tummy bug washes the bowel empty, helpers may survive in there.",
+      "vi": "Nhiều nhà nghiên cứu nghĩ vậy. Khi bệnh tiêu chảy cuốn sạch ruột, những kẻ giúp việc có thể sống sót ở đó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Deep in your belly, on the right side, hangs a tiny tube. It is about as long as a finger, and closed at the end. That is your appendix.\n\nWhat is it for? For a long time nobody knew. Now many researchers think that it is a hiding place. Good bacteria live there, and they help your tummy.\n\nSometimes the appendix gets sick. Then the belly hurts more and more. Tell an adult right away! A doctor can take it out, and you can live well without it.",
+      "explorer": "The appendix is a thin tube, on average nine centimeters long. It hangs from the first part of the large bowel, at the lower right of your belly. Food does not have to pass through it.\n\nFor more than a hundred years it was thought to be a useless leftover. Then researchers looked more closely. Its wall is full of cells of the body's defenses. And inside lives a layer of good bacteria. When a nasty bug causes diarrhea and washes out the bowel, some of them could survive in the appendix and move back in. The idea is good, but it is not fully proven yet.\n\nIf the appendix gets inflamed, the belly often hurts around the navel first. Hours later the pain moves to the lower right and gets stronger. Tell an adult at once, because then a doctor is needed quickly. An operation usually takes about an hour, and you sleep through it.",
+      "adult": "Darwin saw the appendix as the shrunken rest of a larger bowel section in which our ancestors digested leaves. That made it the standard example of something we no longer need. And you really can manage without it. The NHS, the British health service, says plainly that removing it does no harm.\n\nBut not needed is not the same as useless. In 2007 a team at an American university proposed that it is a \"safe house\" for bacteria: a quiet dead end where they survive when diarrhea empties the bowel. One hint came in 2023 from the records of 1,251 monkeys and other primates in captivity. Species with an appendix had severe diarrhea less often, above all when they were young.\n\nWhat matters most in daily life is recognizing appendicitis. Typically the pain begins in the middle of the belly and moves after hours to the lower right. It gets worse with coughing, moving or pressing. In young children it can be quite different. Belly pain that keeps getting worse, does not go away or moves to the lower right should be checked by a doctor the same day. Severe pain, confusion, trouble breathing or very pale, blotchy skin is an emergency. If the appendix bursts, the pain may ease for a short time, but the danger grows.\n\nTreated in time, most people are well again within one or two weeks.",
+      "deep_dive": "How can you tell whether an organ has a purpose? One way is to look at its family tree. If the appendix were just a leftover, it should have appeared once and then slowly vanished. Researchers compared hundreds of mammals and found something else. It arose independently about thirty times, for example in some rodents, in rabbits and in certain marsupials, and it was seldom lost again. That would be odd for something without any use. Yet they found no common reason, neither in the diet nor in the way of life.\n\nTests in people are difficult. Nobody has an appendix removed just for science. So doctors compare patients. In 2021 a hospital examined the data of 1,580 people with a dangerous bowel infection. Those who no longer had an appendix were more often severely ill, but they did not die more often. Other studies have come to different results. And a comparison like this cannot show the cause, since the groups may differ in other ways as well.\n\nThe history of the operation is adventurous. In London in 1735 a surgeon named Claudius Amyand treated an eleven-year-old boy. In his appendix, which had slipped into a hernia, there was a pin that he had swallowed. Amyand removed it, without any anesthetic, for there was none yet. The boy went home a month later.\n\nIn 1961 the Soviet doctor Leonid Rogozov fell ill in Antarctica. He was the only doctor at the station, and he knew the signs. So he numbed his belly and operated on himself. Colleagues passed him the instruments and held a mirror. He survived.\n\nToday it is one of the most common emergency operations in the world, done under full anesthetic. The little tube has gone from useless to interesting. But when it becomes inflamed, doctors usually still say goodbye to it."
+    },
+    "vi": {
+      "kids": "Sâu trong bụng bạn, ở bên phải, có một cái ống tí hon treo lủng lẳng. Nó dài chừng một ngón tay và bịt kín ở đầu. Đó là ruột thừa.\n\nNó để làm gì? Suốt một thời gian dài chẳng ai biết. Giờ đây nhiều nhà nghiên cứu cho rằng đó là một chỗ trốn. Vi khuẩn tốt sống ở đó, và chúng giúp ích cho bụng bạn.\n\nĐôi khi ruột thừa bị bệnh. Lúc ấy bụng đau mỗi lúc một nhiều. Hãy nói ngay với người lớn! Bác sĩ có thể cắt nó đi, và không có nó bạn vẫn sống khỏe.",
+      "explorer": "Ruột thừa là một cái ống mảnh, trung bình dài chín xentimét. Nó treo ở đoạn đầu của ruột già, phía dưới bên phải bụng bạn. Thức ăn không cần đi qua đó.\n\nHơn một trăm năm, người ta coi nó là phần thừa vô dụng. Cái tên tiếng Việt cũng nói lên điều đó. Rồi các nhà nghiên cứu nhìn kỹ hơn. Thành của nó đầy những tế bào bảo vệ cơ thể. Bên trong lại có một lớp vi khuẩn tốt sinh sống. Khi một mầm bệnh gây tiêu chảy và cuốn sạch ruột, một số vi khuẩn tốt có thể sống sót trong ruột thừa rồi dọn về chỗ cũ. Ý tưởng này hay, nhưng chưa được chứng minh trọn vẹn.\n\nKhi ruột thừa bị viêm, thường thì bắt đầu đau quanh rốn. Sau vài giờ, cơn đau chuyển xuống phía dưới bên phải và nặng thêm. Hãy nói ngay với người lớn, vì khi đó cần gặp bác sĩ thật nhanh. Ca mổ thường mất khoảng một tiếng, và bạn sẽ ngủ suốt lúc đó.",
+      "adult": "Darwin coi ruột thừa là phần teo lại của một đoạn ruột lớn hơn, nơi tổ tiên ta từng tiêu hóa lá cây. Thế là nó trở thành ví dụ quen thuộc cho những thứ ta không còn cần đến. Mà quả thật, thiếu nó ta vẫn sống được. Cơ quan y tế Anh (NHS) nói thẳng rằng cắt bỏ nó không gây hại.\n\nNhưng không cần đến chưa hẳn là vô dụng. Năm 2007, một nhóm ở một trường đại học Mỹ đưa ra ý tưởng rằng đó là “ngôi nhà an toàn” cho vi khuẩn: một ngõ cụt yên tĩnh, nơi chúng sống sót khi tiêu chảy làm ruột trống rỗng. Năm 2023, có thêm một gợi ý từ hồ sơ của 1.251 con khỉ và các loài linh trưởng khác được nuôi. Những loài có ruột thừa ít bị tiêu chảy nặng hơn, nhất là lúc còn nhỏ.\n\nTrong đời thường, điều quan trọng nhất là nhận ra viêm ruột thừa. Điển hình là cơn đau bắt đầu ở giữa bụng, sau vài giờ chuyển xuống phía dưới bên phải. Ho, cử động hay ấn vào thì đau hơn. Ở trẻ nhỏ, dấu hiệu có thể khác hẳn. Đau bụng cứ tăng dần, không hết hoặc chuyển xuống dưới bên phải thì cần đi khám ngay trong ngày. Đau dữ dội, lú lẫn, khó thở hoặc da tái nhợt, nổi vằn thì phải đi cấp cứu. Nếu ruột thừa vỡ, cơn đau có thể dịu đi trong chốc lát, nhưng nguy hiểm lại tăng lên.\n\nNếu được chữa kịp thời, phần lớn mọi người khỏe lại sau một đến hai tuần.",
+      "deep_dive": "Làm sao biết một cơ quan có ích hay không? Một cách là nhìn vào cây gia phả của nó. Nếu ruột thừa chỉ là phần sót lại, đáng lẽ nó xuất hiện một lần rồi dần dần biến mất. Các nhà nghiên cứu so sánh hàng trăm loài thú và thấy điều khác. Nó đã xuất hiện độc lập chừng ba mươi lần, chẳng hạn ở một số loài gặm nhấm, ở thỏ và ở vài loài thú có túi, và hiếm khi mất đi. Với một thứ chẳng có ích gì thì như vậy thật lạ. Tuy thế, họ không tìm ra lý do chung nào, cả trong thức ăn lẫn trong lối sống.\n\nThử nghiệm trên người thì khó. Chẳng ai cắt ruột thừa chỉ vì khoa học. Vì vậy bác sĩ so sánh các bệnh nhân. Năm 2021, một bệnh viện xem lại dữ liệu của 1.580 người bị một bệnh nhiễm trùng ruột nguy hiểm. Những người không còn ruột thừa hay bị nặng hơn, nhưng không tử vong nhiều hơn. Có những nghiên cứu khác lại cho kết quả khác. Và kiểu so sánh này không chỉ ra được nguyên nhân, vì các nhóm có thể còn khác nhau ở những điểm khác.\n\nLịch sử của ca mổ này đầy phiêu lưu. Năm 1735 ở London, bác sĩ phẫu thuật Claudius Amyand chữa cho một cậu bé mười một tuổi. Trong ruột thừa của cậu, vốn đã tụt vào một chỗ thoát vị, có một chiếc đinh ghim mà cậu từng nuốt. Amyand cắt bỏ nó mà không có thuốc mê, vì thời đó chưa có. Một tháng sau, cậu bé về nhà.\n\nNăm 1961, bác sĩ Liên Xô Leonid Rogozov đổ bệnh ở Nam Cực. Ông là bác sĩ duy nhất của trạm, và ông biết rõ các dấu hiệu. Thế là ông tiêm thuốc tê vào bụng rồi tự mổ cho mình. Đồng nghiệp đưa dụng cụ và cầm gương giúp. Ông đã sống sót.\n\nNgày nay, đây là một trong những ca mổ cấp cứu phổ biến nhất thế giới, và bệnh nhân được gây mê hoàn toàn. Cái ống nhỏ đã đi từ chỗ vô dụng đến chỗ thú vị. Nhưng khi nó bị viêm, bác sĩ thường vẫn nói lời chia tay với nó."
+    }
+  },
+  "didYouKnow": {
+    "en": "Rabbits have an appendix too, and so do some other animals.",
+    "vi": "Thỏ cũng có ruột thừa, và vài loài vật khác cũng vậy."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "appendix",
+        "vi": "ruột thừa"
+      },
+      "meaning": {
+        "en": "A thin tube that hangs from the large bowel.",
+        "vi": "Cái ống mảnh treo ở ruột già."
+      }
+    },
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Living things that are too small to see. Many of them help us.",
+        "vi": "Những sinh vật nhỏ đến mức không nhìn thấy. Nhiều loại giúp ích cho ta."
+      }
+    },
+    {
+      "term": {
+        "en": "inflamed",
+        "vi": "bị viêm"
+      },
+      "meaning": {
+        "en": "Hot, swollen and sore, because the body is fighting something.",
+        "vi": "Nóng, sưng và đau, vì cơ thể đang chống lại điều gì đó."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How long is the appendix?",
+        "vi": "Ruột thừa dài chừng nào?"
+      },
+      "choices": [
+        {
+          "en": "About as long as a finger",
+          "vi": "Chừng một ngón tay"
+        },
+        {
+          "en": "As long as your leg",
+          "vi": "Bằng cả chân bạn"
+        },
+        {
+          "en": "As small as a grain of salt",
+          "vi": "Nhỏ như hạt muối"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It is a little tube with a closed end.",
+        "vi": "Đó là cái ống nhỏ bịt kín ở đầu."
+      }
+    },
+    {
+      "question": {
+        "en": "Your belly hurts more and more. What should you do?",
+        "vi": "Bụng bạn đau mỗi lúc một nhiều. Bạn nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Keep it a secret",
+          "vi": "Giữ kín chuyện ấy"
+        },
+        {
+          "en": "Tell an adult right away",
+          "vi": "Nói ngay với người lớn"
+        },
+        {
+          "en": "Jump up and down a lot",
+          "vi": "Nhảy lên nhảy xuống"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A doctor can find out what is wrong and help.",
+        "vi": "Bác sĩ sẽ tìm ra nguyên nhân và giúp bạn."
+      }
+    }
+  ],
+  "related": [
+    "how-good-bacteria-help",
+    "how-white-blood-cells-fight",
+    "why-stomachs-growl",
+    "why-you-have-a-belly-button"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Appendicitis",
+      "url": "https://www.nhs.uk/conditions/appendicitis/"
+    },
+    {
+      "title": "Tâm Anh Hospital: Appendicitis (in Vietnamese)",
+      "url": "https://tamanhhospital.vn/viem-ruot-thua/"
+    },
+    {
+      "title": "Bollinger and others 2007: A safe house",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17936308/"
+    },
+    {
+      "title": "Appendix and diarrhea in primates (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10517977/"
+    },
+    {
+      "title": "Gut infection after appendix removal (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8649559/"
+    },
+    {
+      "title": "Function and evolution of the appendix (2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35363436/"
+    },
+    {
+      "title": "Wikipedia: Appendix",
+      "url": "https://en.wikipedia.org/wiki/Appendix_(anatomy)"
+    },
+    {
+      "title": "Wikipedia: Appendectomy",
+      "url": "https://en.wikipedia.org/wiki/Appendectomy"
+    }
+  ]
+}
