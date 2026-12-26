@@ -11,6 +11,26 @@
     "en": "Anyone can close this lock. Only one person can open it.",
     "vi": "Ai cũng khóa được ổ khóa này. Nhưng chỉ một người mở được nó."
   },
+  "search": {
+    "en": [
+      "code",
+      "encryption",
+      "password",
+      "padlock",
+      "math",
+      "internet",
+      "RSA"
+    ],
+    "vi": [
+      "mật mã",
+      "mã hóa",
+      "mật khẩu",
+      "ổ khóa",
+      "toán học",
+      "mạng internet",
+      "RSA"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
