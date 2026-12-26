@@ -174,14 +174,18 @@ These answers match the policy at `/privacy`
 
 | Play Console question | Answer |
 | --- | --- |
-| Does your app collect or share any of the required user data types? | **No** |
-| Data collected | **No data collected** |
+| Does your app collect or share any of the required user data types? | **Yes**, one: crash logs |
+| Data collected | **App info and performance > Crash logs** |
+| Crash logs: collected, shared or both? | **Collected** only. Sentry stores them for us, and Google does not count a service provider as sharing. |
+| Crash logs: processed ephemerally? | **No** |
+| Crash logs: required, or can users choose? | **Users can choose.** Off until a grown-up turns it on in Settings. |
+| Crash logs: why? | **App functionality** (finding and fixing crashes) |
 | Data shared with third parties | **No data shared with third parties** |
-| Is all of the user data collected by your app encrypted in transit? | Not asked once you answer "No" above. All traffic uses HTTPS anyway. |
-| Do you provide a way for users to request that their data is deleted? | Not asked, because nothing is collected. Uninstalling the app removes all local data. |
+| Is all of the user data collected by your app encrypted in transit? | **Yes** |
+| Do you provide a way for users to request that their data is deleted? | **No.** A report says nothing about who sent it, so we cannot find one person's reports. All are deleted after 90 days at most. |
 | Account creation | The app does not let users create an account |
 
-Why "No" is accurate:
+Why nothing else is collected:
 
 - Player names, badges, answers, settings and saved topics live in
   AsyncStorage on the device. The app never sends them to us or to anyone
@@ -204,7 +208,11 @@ Why "No" is accurate:
   off until a grown-up turns it on. `apps/mobile/modules/reminder` asks for
   two permissions, `POST_NOTIFICATIONS` and `RECEIVE_BOOT_COMPLETED`, and
   adds no library. There is no push service, Firebase or exact alarm.
-- The app has no ads, analytics, crash-reporting or attribution SDKs.
+- The app has no ads, analytics or attribution SDKs. Its one SDK that sends
+  anything is Sentry's, for crash reports. `apps/mobile/src/crash-report.ts`
+  and `modules/crash-reports` build each report from a short list of fields:
+  the error, the place in our code, the time, and the versions of the app and
+  of Android. No device model and no identifier.
 - WonderLab Plus uses Google Play Billing through `expo-iap`. The app
   reads the purchase on the device and sends it nowhere. It does not use
   the library's optional hosted receipt check, which would share data
@@ -223,8 +231,8 @@ What our server keeps, for Nhat to know before sending the form:
 - Google counts data as "collected" when the app sends it off the device. Its
   help page is not consistent about data used only to answer a request and
   held only in memory. One part says to put it in the form, where it is then
-  not shown on Google Play. Another says to leave it out. "No" follows the
-  second. The page is
+  not shown on Google Play. Another says to leave it out. The answers above
+  follow the second for everything but crash logs. The page is
   <https://support.google.com/googleplay/android-developer/answer/10787469>.
 - This is true only once the Worker with these settings is deployed. The
   release checklist has the step.

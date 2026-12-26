@@ -149,7 +149,7 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
       `wonderlab.tokyovo.workers.dev`. `wrangler.jsonc` calls it
       `wonderlab`, in the tokyovo.assistant account. Its Observability settings must show logs, traces and issues off, and no
       Logpush or Tail Worker. Logs stored before that stay for up to 7 days.
-- [ ] **Data safety**: "No" to collecting or sharing any user data. The
+- [ ] **Data safety**: "Yes" to one thing, crash logs, and "No" to all else. The
       answers and what our server keeps are in the listing doc.
 - [ ] Government apps, financial features, health, news: **No**.
 
