@@ -1,0 +1,203 @@
+{
+  "slug": "how-photography-began",
+  "category": "history",
+  "color": "earth",
+  "icon": "📷",
+  "title": {
+    "en": "How Did Photography Begin?",
+    "vi": "Nhiếp ảnh ra đời như thế nào?"
+  },
+  "hook": {
+    "en": "A busy street in Paris looks empty in this old photo. Where did all the people go?",
+    "vi": "Con phố Paris đông đúc mà trong ảnh cổ lại vắng tanh. Mọi người đâu cả rồi?"
+  },
+  "search": {
+    "en": [
+      "camera",
+      "picture",
+      "Daguerre",
+      "Paris",
+      "portrait",
+      "silver",
+      "daguerreotype"
+    ],
+    "vi": [
+      "chụp ảnh",
+      "máy ảnh",
+      "Daguerre",
+      "Paris",
+      "chân dung",
+      "ảnh cổ",
+      "Đặng Huy Trứ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Very old photograph of a wide street in Paris with rows of trees and tall houses. It looks empty, but at the lower right a tiny man stands with one leg raised",
+      "vi": "Bức ảnh rất cổ chụp một đại lộ ở Paris với hàng cây và những ngôi nhà cao. Phố trông vắng tanh, chỉ có một người bé xíu đứng co một chân ở góc dưới bên phải"
+    },
+    "credit": "Louis Daguerre",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre_(unmirrored).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Around 1838 Louis Daguerre photographed a street full of people and carriages. Why does it look empty?",
+      "vi": "Khoảng năm 1838, Louis Daguerre chụp một con phố đầy người và xe. Vì sao trong ảnh lại vắng tanh?"
+    },
+    "choices": [
+      {
+        "en": "Everyone hid from the camera",
+        "vi": "Ai cũng trốn chiếc máy ảnh"
+      },
+      {
+        "en": "The picture took minutes to make",
+        "vi": "Chụp một tấm mất mấy phút"
+      },
+      {
+        "en": "Someone rubbed the people out",
+        "vi": "Có người đã xóa họ đi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Those who walked on were gone before the plate noticed them. A man who stood still can be seen.",
+      "vi": "Ai đi qua thì đi mất trước khi tấm kim loại kịp ghi lại. Người đứng yên thì hiện lên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "This is one of the oldest photos in the world. Louis Daguerre took it in Paris, around 1838. The street was full of people and horses. But where are they?\n\nHis camera was very slow. It needed several minutes for one picture! Everybody who walked past was too fast and left no trace.\n\nLook closely. One little man can be seen. It seems that he was having his boots cleaned. So he stood still long enough. He probably never knew that he was in a photo!",
+      "explorer": "For a long time people knew how to throw a picture onto a wall with a dark box and a small hole. But the picture vanished when the light was gone. How could you hold on to it?\n\nThe Frenchman Nicéphore Niépce managed it in the 1820s with a kind of tar that hardens in light. One picture took many hours or even days. His partner Louis Daguerre found a faster way. He used a copper plate with a shiny layer of silver and made it sensitive to light with special fumes. Now a few minutes were enough.\n\nIn August 1839 the French state gave the method to the world as a gift. Soon there were portrait studios in many cities. The customers had to sit completely still. Some studios even used a holder behind the head. That is one reason why people in old photos look so serious!",
+      "adult": "Two inventions of photography became known in the same year, 1839, and they were very different.\n\nDaguerre's pictures were made on silver-coated plates. They were wonderfully sharp, but each was a single piece. To get another, you had to photograph the photograph. If you tilt such a plate, it shines like a mirror, and the picture turns from light to dark.\n\nThe English scholar William Henry Fox Talbot worked with paper. His first result looked odd: bright things were dark and dark things bright. But when he put this negative onto another sensitive sheet and let light through, everything was right again. He could repeat that as often as he liked. His negative of a window, made in August 1835, is the oldest known one that survives. Film photography used this idea for well over a century.\n\nOthers soon found surprising uses. From 1843 the botanist Anna Atkins put seaweed directly onto treated paper in the sun. The plants left white shapes on a deep blue ground. Her book on British algae contained hundreds of such pictures, and she needed no camera for them at all.",
+      "deep_dive": "Who was the first person in a photograph? The man with the boots on the Boulevard du Temple is widely considered the earliest who can still be seen. Some doubts remain. Perhaps what looks like the boot cleaner is a water pump. Another plate of Daguerre's may be older and seems to show people lying on the ground. Hippolyte Bayard said that he had photographed himself in 1837, but those pictures are lost.\n\nThe original of the famous street scene is almost lost too. Daguerre had sent it to the king of Bavaria. It was damaged over the years, and an attempt to clean it ruined it. Fortunately it had been copied in the 1930s. What we see today is that copy.\n\nThe secret of the shorter time lay in the invisible. Light does not have to finish the picture. It only has to begin it, by changing a few grains of silver salt. Chemistry then brings out the hidden image. For this Daguerre used mercury vapor. It is very poisonous, and many photographers of that time breathed it in. Talbot found a different way to develop his hidden images in 1840.\n\nFor decades photography remained a craft for people with patience, chemicals and heavy boxes. That changed in 1888 with George Eastman's Kodak camera. It was sold with a roll of film inside. When the film was full, you sent the whole camera to the factory. \"You press the button, we do the rest,\" said the advertisement.\n\nPeople had hoped that a photo could not lie, since light itself had drawn it. The empty street shows how wrong that was from the start. Everything in the picture is real, and yet it tells something untrue: on that morning, the Boulevard du Temple was crowded."
+    },
+    "vi": {
+      "kids": "Đây là một trong những bức ảnh cổ nhất thế giới. Ông Louis Daguerre chụp nó ở Paris vào khoảng năm 1838. Lúc ấy phố đầy người và ngựa. Vậy họ đâu cả rồi?\n\nMáy ảnh của ông rất chậm. Chụp một tấm phải mất mấy phút! Ai đi ngang qua cũng nhanh quá nên không để lại dấu vết gì.\n\nBạn hãy nhìn thật kỹ. Có một người bé xíu đấy! Hình như chú ấy đang được đánh giày. Vì thế chú đứng yên đủ lâu. Chắc chú chẳng hề biết mình được chụp ảnh!",
+      "explorer": "Từ lâu, người ta đã biết dùng một chiếc hộp tối có lỗ nhỏ để chiếu hình lên tường. Nhưng hết ánh sáng thì hình cũng biến mất. Làm sao giữ được nó lại?\n\nÔng Nicéphore Niépce người Pháp làm được điều đó vào những năm 1820, nhờ một loại nhựa đường cứng lại khi gặp ánh sáng. Mỗi tấm phải phơi nhiều giờ, có khi mấy ngày. Người cộng sự Louis Daguerre tìm ra cách nhanh hơn. Ông dùng một tấm đồng phủ lớp bạc sáng bóng, rồi xông hơi hóa chất để nó nhạy với ánh sáng. Giờ thì chỉ cần vài phút.\n\nTháng 8 năm 1839, nước Pháp tặng phương pháp này cho cả thế giới. Chẳng bao lâu, nhiều thành phố có hiệu chụp chân dung. Khách phải ngồi im phăng phắc. Có hiệu còn dùng cả giá đỡ phía sau đầu. Đó là một lý do vì sao người trong ảnh cổ trông nghiêm thế!\n\nỞ Hà Nội, năm 1869, một vị quan tên là Đặng Huy Trứ mở hiệu ảnh \"Cảm Hiếu Đường\". Ông được xem là ông tổ nghề ảnh của Việt Nam.",
+      "adult": "Trong cùng một năm 1839, thế giới biết đến hai cách chụp ảnh rất khác nhau.\n\nẢnh của Daguerre nằm trên tấm kim loại phủ bạc. Ảnh nét tuyệt vời, nhưng mỗi tấm chỉ có một bản. Muốn có thêm bản nữa thì phải chụp lại chính tấm ảnh ấy. Khi nghiêng tấm ảnh, nó sáng loáng như gương, và hình đổi từ sáng sang tối.\n\nWilliam Henry Fox Talbot, một học giả người Anh, thì dùng giấy. Kết quả đầu tiên trông rất lạ: chỗ sáng hóa tối, chỗ tối hóa sáng. Nhưng khi đặt tấm âm bản ấy lên một tờ giấy nhạy sáng khác rồi cho ánh sáng chiếu qua, mọi thứ lại đúng như thật. Ông có thể in bao nhiêu bản cũng được. Tấm âm bản chụp một khung cửa sổ vào tháng 8 năm 1835 của ông là âm bản cổ nhất còn lại mà ta biết. Ảnh chụp bằng phim đã dùng ý tưởng này suốt hơn một thế kỷ.\n\nNhiều người nhanh chóng nghĩ ra những cách dùng bất ngờ. Từ năm 1843, nhà thực vật học Anna Atkins đặt thẳng rong biển lên giấy đã tẩm hóa chất rồi phơi nắng. Rong để lại hình trắng trên nền xanh thẫm. Cuốn sách về tảo nước Anh của bà có hàng trăm bức như thế mà chẳng cần đến máy ảnh.\n\nỞ Việt Nam, Đặng Huy Trứ mở hiệu ảnh tại phố Thanh Hà, Hà Nội, ngày 14 tháng 3 năm 1869. Ông vốn là quan triều Nguyễn, từng được cử ra nước ngoài và để ý học hỏi những nghề mới.",
+      "deep_dive": "Ai là người đầu tiên có mặt trong một bức ảnh? Người đàn ông đứng đánh giày trên đại lộ Temple được nhiều người coi là người sớm nhất mà ta còn nhìn thấy. Nhưng vẫn còn vài điểm nghi ngờ. Có thể cái trông giống người đánh giày thật ra là một máy bơm nước. Một tấm khác của Daguerre có lẽ còn cổ hơn, trong đó hình như có người nằm trên mặt đất. Còn Hippolyte Bayard nói rằng ông đã tự chụp mình từ năm 1837, nhưng những tấm ấy đã thất lạc.\n\nBản gốc của cảnh phố nổi tiếng này cũng gần như không còn. Daguerre từng gửi nó cho vua xứ Bavaria. Qua năm tháng, nó hư hại dần, rồi một lần lau chùi làm hỏng hẳn. May thay, người ta đã chụp lại nó vào những năm 1930. Hình ta xem ngày nay chính là từ bản chụp lại ấy.\n\nBí quyết rút ngắn thời gian nằm ở thứ mắt không thấy. Ánh sáng không cần làm xong bức ảnh. Nó chỉ cần bắt đầu, bằng cách làm biến đổi vài hạt muối bạc. Sau đó, hóa chất làm hình ẩn hiện ra, gọi là hiện hình. Daguerre dùng hơi thủy ngân. Chất này rất độc, và nhiều thợ ảnh thời ấy đã hít phải. Năm 1840, Talbot tìm ra một cách khác để làm hiện hình ảnh ẩn trên giấy.\n\nSuốt mấy chục năm, chụp ảnh vẫn là nghề của những người kiên nhẫn, có hóa chất và những chiếc hộp nặng nề. Năm 1888, máy ảnh Kodak của George Eastman làm thay đổi điều đó. Khi mua, máy đã có sẵn cuộn phim. Chụp hết phim thì gửi cả máy về nhà máy. Quảng cáo viết: \"Bạn bấm nút, phần còn lại để chúng tôi lo.\"\n\nNgười ta từng mong ảnh không biết nói dối, vì chính ánh sáng vẽ nên nó. Con phố vắng cho thấy điều đó sai ngay từ đầu. Mọi thứ trong ảnh đều có thật, vậy mà bức ảnh lại kể một điều không đúng: sáng hôm ấy, đại lộ Temple rất đông người."
+    }
+  },
+  "didYouKnow": {
+    "en": "Anna Atkins made hundreds of pictures of seaweed without a camera. She laid the plants on special paper in the sun!",
+    "vi": "Anna Atkins làm hàng trăm bức ảnh rong biển mà không cần máy ảnh. Bà đặt rong lên một loại giấy đặc biệt rồi đem phơi nắng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "photograph",
+        "vi": "bức ảnh"
+      },
+      "meaning": {
+        "en": "A picture made by light.",
+        "vi": "Hình được tạo ra nhờ ánh sáng."
+      }
+    },
+    {
+      "term": {
+        "en": "portrait",
+        "vi": "ảnh chân dung"
+      },
+      "meaning": {
+        "en": "A picture that shows a person.",
+        "vi": "Bức ảnh hay tranh vẽ một người."
+      }
+    },
+    {
+      "term": {
+        "en": "negative",
+        "vi": "âm bản"
+      },
+      "meaning": {
+        "en": "A picture in which light and dark are swapped.",
+        "vi": "Hình có chỗ sáng và chỗ tối bị đổi cho nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why can we see one man in the old photo of the street?",
+        "vi": "Vì sao ta nhìn thấy một người trong bức ảnh phố cổ?"
+      },
+      "choices": [
+        {
+          "en": "He wore a glowing coat",
+          "vi": "Vì chú mặc áo phát sáng"
+        },
+        {
+          "en": "He was as tall as a house",
+          "vi": "Vì chú cao bằng ngôi nhà"
+        },
+        {
+          "en": "He stood still for a while",
+          "vi": "Vì chú đứng yên một lúc"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "He seems to have had his boots cleaned, so he hardly moved.",
+        "vi": "Có lẽ chú đang được đánh giày nên hầu như không cử động."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Anna Atkins put on the paper in the sun?",
+        "vi": "Anna Atkins đặt thứ gì lên giấy rồi phơi nắng?"
+      },
+      "choices": [
+        {
+          "en": "Seaweed",
+          "vi": "Rong biển"
+        },
+        {
+          "en": "Butter",
+          "vi": "Bơ"
+        },
+        {
+          "en": "Snow",
+          "vi": "Tuyết"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The plants kept the light away, so white shapes were left on the blue paper.",
+        "vi": "Rong che mất ánh sáng, nên trên giấy xanh còn lại những hình màu trắng."
+      }
+    }
+  ],
+  "related": [
+    "how-cameras-catch-light",
+    "how-movies-began",
+    "how-x-rays-were-found",
+    "how-your-eyes-see"
+  ],
+  "sources": [
+    {
+      "title": "Harry Ransom Center, University of Texas: The Niépce Heliograph",
+      "url": "https://www.hrc.utexas.edu/niepce-heliograph/"
+    },
+    {
+      "title": "National Science and Media Museum: A history of photography",
+      "url": "https://www.scienceandmediamuseum.org.uk/objects-and-stories/history-photography"
+    },
+    {
+      "title": "Wikipedia: Boulevard du Temple (photograph)",
+      "url": "https://en.wikipedia.org/wiki/Boulevard_du_Temple_(photograph)"
+    },
+    {
+      "title": "Wikipedia: Daguerreotype",
+      "url": "https://en.wikipedia.org/wiki/Daguerreotype"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Đặng Huy Trứ",
+      "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Huy_Tr%E1%BB%A9"
+    },
+    {
+      "title": "Wikipedia: Kodak",
+      "url": "https://en.wikipedia.org/wiki/Kodak"
+    }
+  ]
+}
