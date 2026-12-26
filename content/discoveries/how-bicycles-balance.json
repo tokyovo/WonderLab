@@ -8,8 +8,8 @@
     "vi": "Vì sao xe đạp không đổ?"
   },
   "hook": {
-    "en": "Stop a bike and it tips over. Ride it and it stays up. Why is trickier than you think.",
-    "vi": "Dừng lại là xe đạp đổ. Đạp đi thì nó đứng vững. Lý do rắc rối hơn bạn tưởng."
+    "en": "Stop a bike and it tips over. Ride it and it stays up. The reason is tricky.",
+    "vi": "Dừng lại là xe đạp đổ. Đạp đi thì nó đứng vững. Lý do khá rắc rối."
   },
   "search": {
     "en": [
@@ -44,7 +44,7 @@
   "guess": {
     "question": {
       "en": "You give an empty bike a good push on a flat field and let go. What do many bikes do?",
-      "vi": "Bạn đẩy mạnh một chiếc xe đạp không người lái trên sân phẳng rồi buông tay. Nhiều chiếc xe sẽ làm gì?"
+      "vi": "Bạn đẩy mạnh một chiếc xe đạp không có người ngồi trên sân phẳng rồi buông tay. Nhiều chiếc xe sẽ làm gì?"
     },
     "choices": [
       {
@@ -76,8 +76,8 @@
     "vi": {
       "kids": "Bạn thử ngồi yên trên xe đạp mà không chống chân xem. Khó lắm! Bạn sẽ nghiêng sang một bên ngay.\n\nNhưng khi đạp đi thì bạn không đổ. Vì sao? Vì bạn lái! Nếu xe nghiêng sang trái, bạn bẻ lái một chút sang trái. Thế là hai bánh lại lăn về dưới người bạn. Bạn làm vậy suốt mà chẳng cần nghĩ.\n\nCó chuyện này ngộ lắm. Hãy đẩy mạnh một chiếc xe không có người ngồi. Nó có thể tự chạy một lúc. Nó còn tự lái nữa!",
       "explorer": "Bạn hãy dựng cây chổi trên lòng bàn tay. Khi nó nghiêng, bạn đưa tay theo để đỡ bên dưới. Đi xe đạp cũng vậy, chỉ khác là bạn dùng hai bánh xe. Nếu bạn nghiêng sang phải, bạn bẻ lái nhẹ sang phải, và hai bánh lăn về dưới người bạn. Nếu tay lái bị khóa cứng, gần như không ai đi nổi.\n\nĐó cũng là lý do đi chậm thì xe lảo đảo. Khi chạy nhanh, chỉ cần xoay tay lái một chút xíu là đủ. Khi chạy chậm, bạn phải xoay nhiều.\n\nNhưng nhiều chiếc xe đạp có thể giữ thăng bằng mà chẳng có ai ngồi trên! Nếu chiếc xe trống lăn đủ nhanh, bánh trước tự quay về phía xe đang nghiêng.\n\nSuốt một thời gian dài, người ta nghĩ rằng đó là nhờ bánh xe quay, giống như con quay hồi chuyển. Năm 2011, các nhà khoa học chế tạo một chiếc xe nhỏ kỳ lạ, trong đó tác dụng này bị triệt tiêu. Nó vẫn không đổ! Vậy là bánh xe quay có thể giúp, nhưng còn những cách khác nữa.",
-      "adult": "Xe đạp không đổ vì nó liên tục được đỡ lại. Nó bắt đầu ngã sang một bên, bánh trước quay về bên đó, và hai bánh lăn trở lại dưới trọng tâm. Người đi xe làm việc này mà không hề để ý. Karl von Drais, người giới thiệu chiếc xe hai bánh đẩy chân của mình năm 1817, đã biết rằng lái chính là chìa khóa để giữ thăng bằng.\n\nĐiều đáng ngạc nhiên hơn là chiếc xe có thể tự làm việc đó. Đẩy một chiếc xe trống đủ nhanh, nó sẽ tự sửa những cú nghiêng nhỏ. Chuyện này đã được ghi lại từ năm 1876, và suốt một thời gian dài người ta nêu ra hai nguyên nhân. Bánh trước đang quay hoạt động như con quay hồi chuyển: khi nghiêng, nó quay về phía nghiêng. Ngoài ra, vì bánh trước chạm đất hơi lùi về sau so với đường kéo dài của trục lái, nó tự xoay theo giống như bánh của xe đẩy siêu thị. Khoảng cách này gọi là độ lùi bánh trước.\n\nNăm 2011, các nhà nghiên cứu ở Hà Lan và Mỹ kiểm tra cả hai ý tưởng. Họ chế tạo một chiếc xe có bánh tí hon, dùng những bánh quay ngược chiều để triệt tiêu tác dụng con quay, và bỏ luôn độ lùi. Khi được đẩy nhanh hơn khoảng 8 ki-lô-mét một giờ, nó vẫn tự đứng vững. Lý do nằm ở cách phân bố khối lượng. Phần trước của xe thấp và có khối lượng nằm phía trước trục lái, nên khi ngã, nó đổ nhanh hơn và làm bánh xe quay theo.\n\nCả hai nguyên nhân cũ đều quan trọng ở xe đạp thông thường. Chỉ là chúng không bắt buộc phải có.",
-      "deep_dive": "Năm 1970, nhà hóa học người Anh David Jones thử chế tạo một chiếc xe đạp mà không ai đi được. Ông lắp thêm một bánh trước thứ hai không chạm đất và cho nó quay ngược để triệt tiêu tác dụng con quay. Không có người ngồi, chiếc xe này đổ. Thế nhưng Jones vẫn đi nó dễ dàng. Vậy là phải tách riêng hai câu hỏi: chiếc xe có tự đứng vững được không, và con người có điều khiển được nó không.\n\nSau đó ông thay đổi bộ phận lái. Khi ông dời bánh trước ra phía trước khoảng 10 xen-ti-mét, chiếc xe trống đổ sầm xuống đất, đúng như ông mong muốn. Từ đó, nhiều người coi độ lùi bánh trước mới là bí mật thật sự.\n\nThí nghiệm năm 2011 cho thấy chuyện phức tạp hơn. Nhóm nghiên cứu ở Delft và Cornell dùng các phương trình mô tả việc nghiêng và việc lái tác động lên nhau thế nào. Theo đó, gần như mọi chiếc xe tự đứng vững đều có thể bị làm hỏng chỉ bằng cách thay đổi độ lùi, hoặc độ quay của bánh trước, hoặc vị trí khối lượng phía trước. Với nhiều thiết kế không vững, chỉnh một trong ba thứ ấy cũng có thể là cách chữa. Người ta chưa tìm ra danh sách đơn giản nào gồm những đặc điểm mà mọi chiếc xe tự đứng vững đều phải có. Điểm chung của chúng là khi nghiêng, xe tự lái về phía đang ngã.\n\nVào khúc cua còn có một bất ngờ nữa. Muốn rẽ phải, người đi xe trước tiên bẻ lái rất nhanh sang trái. Hai bánh lệch ra bên trái, thân người nghiêng sang phải, và lúc đó xe mới đi theo khúc cua. Đó gọi là lái ngược, và nhiều người làm vậy mà không biết. Nếu không nghiêng, người đi xe sẽ lao thẳng tới trước trong khi hai bánh lăn đi mất bên dưới.\n\nTrên thế giới có hơn một tỷ chiếc xe đạp. Chúng được cải tiến chủ yếu nhờ thử rồi sửa, và vì sao chúng chạy tốt đến thế thì đến nay vẫn không dễ giải thích."
+      "adult": "Xe đạp không đổ vì nó liên tục được đỡ lại. Nó bắt đầu ngã sang một bên, bánh trước quay về bên đó, và hai bánh lăn trở lại dưới trọng tâm. Người đi xe làm việc này mà không hề để ý. Karl von Drais, người giới thiệu chiếc xe hai bánh đẩy chân của mình năm 1817, đã biết rằng lái chính là chìa khóa để giữ thăng bằng.\n\nĐiều đáng ngạc nhiên hơn là chiếc xe có thể tự làm việc đó. Đẩy một chiếc xe trống đủ nhanh, nó sẽ tự sửa những cú nghiêng nhỏ. Chuyện này đã được ghi lại từ năm 1876, và suốt một thời gian dài người ta nêu ra hai nguyên nhân. Bánh trước đang quay hoạt động như con quay hồi chuyển: khi nghiêng, nó quay về phía nghiêng. Ngoài ra, vì bánh trước chạm đất hơi lùi về sau so với đường kéo dài của trục lái, nó tự xoay theo giống như bánh của xe đẩy siêu thị. Khoảng cách này gọi là độ lùi bánh trước.\n\nNăm 2011, các nhà nghiên cứu ở Hà Lan và Mỹ kiểm tra cả hai ý tưởng. Họ chế tạo một chiếc xe có bánh tí hon, dùng những bánh quay ngược chiều để triệt tiêu tác dụng con quay, và bỏ luôn độ lùi. Khi được đẩy nhanh hơn khoảng 8 kilômét một giờ, nó vẫn tự đứng vững. Lý do nằm ở cách phân bố khối lượng. Phần trước của xe thấp và có khối lượng nằm phía trước trục lái, nên khi ngã, nó đổ nhanh hơn và làm bánh xe quay theo.\n\nCả hai nguyên nhân cũ đều quan trọng ở xe đạp thông thường. Chỉ là chúng không bắt buộc phải có.",
+      "deep_dive": "Năm 1970, nhà hóa học người Anh David Jones thử chế tạo một chiếc xe đạp mà không ai đi được. Ông lắp thêm một bánh trước thứ hai không chạm đất và cho nó quay ngược để triệt tiêu tác dụng con quay. Không có người ngồi, chiếc xe này đổ. Thế nhưng Jones vẫn đi nó dễ dàng. Vậy là phải tách riêng hai câu hỏi: chiếc xe có tự đứng vững được không, và con người có điều khiển được nó không.\n\nSau đó ông thay đổi bộ phận lái. Khi ông dời bánh trước ra phía trước khoảng 10 xentimét, chiếc xe trống đổ sầm xuống đất, đúng như ông mong muốn. Từ đó, nhiều người coi độ lùi bánh trước mới là bí mật thật sự.\n\nThí nghiệm năm 2011 cho thấy chuyện phức tạp hơn. Nhóm nghiên cứu ở Delft và Cornell dùng các phương trình mô tả việc nghiêng và việc lái tác động lên nhau thế nào. Theo đó, gần như mọi chiếc xe tự đứng vững đều có thể bị làm hỏng chỉ bằng cách thay đổi độ lùi, hoặc độ quay của bánh trước, hoặc vị trí khối lượng phía trước. Với nhiều thiết kế không vững, chỉnh một trong ba thứ ấy cũng có thể là cách chữa. Người ta chưa tìm ra danh sách đơn giản nào gồm những đặc điểm mà mọi chiếc xe tự đứng vững đều phải có. Điểm chung của chúng là khi nghiêng, xe tự lái về phía đang ngã.\n\nVào khúc cua còn có một bất ngờ nữa. Muốn rẽ phải, người đi xe trước tiên bẻ lái rất nhanh sang trái. Hai bánh lệch ra bên trái, thân người nghiêng sang phải, và lúc đó xe mới đi theo khúc cua. Đó gọi là lái ngược, và nhiều người làm vậy mà không biết. Nếu không nghiêng, người đi xe sẽ lao thẳng tới trước trong khi hai bánh lăn đi mất bên dưới.\n\nTrên thế giới có hơn một tỉ chiếc xe đạp. Chúng được cải tiến chủ yếu nhờ thử rồi sửa, và vì sao chúng chạy tốt đến thế thì đến nay vẫn không dễ giải thích."
     }
   },
   "didYouKnow": {
@@ -128,7 +128,7 @@
           "vi": "Bẻ lái một chút sang trái"
         },
         {
-          "en": "Steer hard to the right",
+          "en": "Steer sharply to the right",
           "vi": "Bẻ lái thật mạnh sang phải"
         },
         {
@@ -157,7 +157,7 @@
           "vi": "Bánh quay không phải là điều bắt buộc"
         },
         {
-          "en": "An empty bike can never stay up",
+          "en": "An empty bike can never stay upright",
           "vi": "Xe trống không bao giờ đứng vững"
         }
       ],
