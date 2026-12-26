@@ -11,6 +11,24 @@
     "en": "\"Mr. Clock\" once had his own seat on a flight around the world!",
     "vi": "\"Ngài Đồng Hồ\" từng có ghế riêng trên chuyến bay vòng quanh thế giới!"
   },
+  "search": {
+    "en": [
+      "time",
+      "second",
+      "watch",
+      "GPS",
+      "satellite",
+      "cesium"
+    ],
+    "vi": [
+      "thời gian",
+      "giây",
+      "đo thời gian",
+      "GPS",
+      "vệ tinh",
+      "xesi"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {

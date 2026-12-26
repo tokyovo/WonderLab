@@ -64,6 +64,7 @@ type ButtonRole = "button" | "link" | "radio" | "tab" | "switch";
 // "primary" is filled, for the one thing a card asks for. "quiet" has no box.
 // The one main action of a screen is a BigButton.
 export function Button({
+  ref,
   label,
   icon,
   onPress,
@@ -77,6 +78,8 @@ export function Button({
   style,
   testID,
 }: {
+  // For moving a screen reader to it.
+  ref?: Ref<ComponentRef<typeof View>>;
   label: string;
   icon?: IconName;
   onPress: () => void;
@@ -97,6 +100,7 @@ export function Button({
   const quiet = variant === "quiet" && !filled;
   return (
     <Pressable
+      ref={ref}
       testID={testID}
       onPress={onPress}
       disabled={disabled}

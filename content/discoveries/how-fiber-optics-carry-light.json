@@ -1,0 +1,198 @@
+{
+  "slug": "how-fiber-optics-carry-light",
+  "category": "science",
+  "color": "ocean",
+  "icon": "🧵",
+  "title": {
+    "en": "How Can Light Travel Through a Thread?",
+    "vi": "Ánh sáng đi trong sợi chỉ thế nào?"
+  },
+  "hook": {
+    "en": "Your favorite film may have raced to you as light inside a glass hair!",
+    "vi": "Bộ phim bạn thích có thể đã lao đến chỗ bạn trong sợi thủy tinh mảnh như tóc!"
+  },
+  "search": {
+    "en": [
+      "internet",
+      "cable",
+      "optical fiber",
+      "laser",
+      "glass",
+      "doctor"
+    ],
+    "vi": [
+      "internet",
+      "cáp quang",
+      "sợi quang",
+      "laser",
+      "thủy tinh",
+      "bác sĩ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a bundle of thin glass threads spreading like a fountain. At the tip of each thread shines a colored dot of light",
+      "vi": "Hình vẽ một bó sợi thủy tinh mảnh xòe ra như đài phun nước. Đầu mỗi sợi có một đốm sáng nhiều màu"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Light goes straight. So how does it get around a bend in a glass thread?",
+      "vi": "Ánh sáng đi thẳng. Vậy làm sao nó qua được chỗ cong của sợi thủy tinh?"
+    },
+    "choices": [
+      {
+        "en": "It melts a tiny hole",
+        "vi": "Nó làm chảy một lỗ nhỏ"
+      },
+      {
+        "en": "Someone pushes it",
+        "vi": "Có người đẩy nó"
+      },
+      {
+        "en": "It bounces off the inside",
+        "vi": "Nó dội vào thành bên trong"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Inside the thread, the light bounces from side to side, all the way to the other end.",
+      "vi": "Bên trong sợi, ánh sáng dội từ bên này sang bên kia, cứ thế cho đến đầu kia."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Under many streets lie threads of glass. Each one is about as thin as a hair. Light races through them!\n\nAt one end, a tiny laser blinks very, very fast. The light bounces along inside the thread, even around corners. At the other end, a little eye sees the blinking and turns it back into words, songs and films.\n\nLight is so quick that a message can cross an ocean before you finish saying \"hello\".\n\nDoctors use glass threads as well. With them they can look into a stomach!",
+      "explorer": "Have you ever dived and looked up at the water's surface from the side? It can shine like a mirror. The same thing happens in glass. If light hits the edge at a flat angle, none of it gets out. It is thrown back completely.\n\nAn optical fiber uses this trick. In the middle is a core of very clear glass. Around it lies a second kind of glass, in which light moves slightly faster. At the border between the two, the light turns back, again and again.\n\nAround 1841 Daniel Colladon showed people something similar: light that followed a curved jet of water.\n\nTo send a message, a laser flashes in a code of \"on\" and \"off\". Many colors can travel in the same fiber at once without disturbing each other. That way one single thread carries huge numbers of calls, pictures and films at the same time.",
+      "adult": "According to the Nobel committee, thin threads of glass carry almost all the world's phone and data traffic. In the 1960s that seemed out of the question. After only 20 meters, hardly any light was left in the fibers of that time.\n\nCharles Kao, who was born in Shanghai and worked in England, looked for the reason together with George Hockham. In the mid-1960s they concluded that the glass itself was not to blame, but the dirt in it. With extremely pure glass, they calculated, light should travel a hundred kilometers. In 1970 the first such fiber was made in the United States. Kao received half of the Nobel Prize in Physics in 2009.\n\nFibers already had another job by then. In the 1950s Bram van Heel in the Netherlands, and Harold Hopkins and Narinder Singh Kapany in London, sent pictures through bundles of thousands of fibers. Soon doctors used such bundles to look into the stomach.\n\nCompared with copper wire, glass has several advantages. It carries far more data and does not conduct electricity, so lightning and nearby power lines do not disturb it. Thieves who are after copper leave it alone.\n\nOne thing cannot be improved much: the speed. In glass, light covers around 200,000 kilometers a second, two thirds of its speed in empty space. A call from New York to Sydney is therefore always delayed by at least 80 thousandths of a second.",
+      "deep_dive": "Whether light leaves a material depends on the angle and on the refractive index, a number that says how much the material slows light down. In a typical long-distance fiber the core has an index of about 1.4475 and the cladding around it one of 1.444. This tiny difference is enough, provided the light runs almost parallel to the fiber. Beyond the critical angle it is reflected totally. A silver mirror always swallows a little. Total reflection does not.\n\nIn the thinnest cores the picture of bouncing rays is no longer accurate. There the light travels as a single wave, a \"mode\", and a noticeable part of it actually runs in the cladding. That has an advantage: in a wide core, some rays take longer paths than others, so short pulses smear out. With a single mode they stay sharp.\n\nWhat remains is the loss through scattering. The atoms in glass are not neatly ordered, and the tiny irregularities scatter light, blue much more strongly than infrared. It is the same effect that makes the sky blue. For this reason, long links use infrared light with a wavelength of about 1,550 nanometers. In a very good fiber, some 71 percent is still there after 10 kilometers. After 50 kilometers it is about 18 percent. So amplifiers are needed along the way. They pass the light through a special piece of fiber that works like a laser and makes the signal stronger.\n\nEngineers now pack more paths into one fiber. In 2025 a team led by the Japanese institute NICT reported sending 1.02 petabits a second over 1,808 kilometers, through a fiber with 19 cores. A petabit is a million billion bits, or about 125,000 bits for every person on Earth, in a single second."
+    },
+    "vi": {
+      "kids": "Dưới nhiều con đường có những sợi thủy tinh. Mỗi sợi chỉ mảnh cỡ sợi tóc. Ánh sáng lao vun vút trong đó!\n\nỞ một đầu, một chiếc laser tí hon nhấp nháy cực kì nhanh. Ánh sáng dội qua dội lại bên trong sợi, qua cả những khúc quanh. Ở đầu kia, một con mắt nhỏ xíu nhìn thấy những chớp ấy và biến chúng trở lại thành chữ, bài hát và phim.\n\nÁnh sáng nhanh đến mức một tin nhắn có thể vượt đại dương trước khi bạn nói xong hai tiếng \"xin chào\".\n\nBác sĩ cũng dùng sợi thủy tinh. Nhờ nó, họ nhìn được vào trong dạ dày!",
+      "explorer": "Bạn đã bao giờ lặn xuống rồi nhìn xiên lên mặt nước chưa? Nó có thể sáng như gương. Trong thủy tinh cũng vậy. Nếu ánh sáng đến mép ở góc rất xiên, không chút nào lọt ra ngoài. Nó bị hắt trở lại hoàn toàn. Hiện tượng ấy gọi là phản xạ toàn phần.\n\nSợi quang dùng đúng mẹo này. Ở giữa là lõi bằng thủy tinh rất trong. Bao quanh lõi là một loại thủy tinh khác, nơi ánh sáng đi nhanh hơn một chút. Tại ranh giới giữa hai loại, ánh sáng quay lại, hết lần này đến lần khác.\n\nKhoảng năm 1841, Daniel Colladon cho mọi người xem một điều tương tự: ánh sáng đi theo một tia nước uốn cong.\n\nĐể gửi tin, một chiếc laser chớp theo mã \"sáng\" và \"tắt\". Nhiều màu có thể đi cùng lúc trong một sợi mà không làm phiền nhau. Nhờ vậy, chỉ một sợi đã chở được vô số cuộc gọi, hình ảnh và phim cùng một lúc.",
+      "adult": "Theo Ủy ban Nobel, những sợi thủy tinh mảnh chở gần như toàn bộ điện thoại và dữ liệu của thế giới. Vào thập niên 1960, điều đó tưởng như không thể. Chỉ sau 20 mét, trong các sợi thời ấy hầu như chẳng còn chút ánh sáng nào.\n\nCharles Kao (Cao Côn), sinh ở Thượng Hải và làm việc tại Anh, cùng George Hockham đi tìm nguyên nhân. Giữa thập niên 1960, họ kết luận rằng lỗi không nằm ở bản thân thủy tinh mà ở tạp chất trong đó. Theo tính toán của họ, với thủy tinh cực kì tinh khiết, ánh sáng có thể đi một trăm kilômét. Năm 1970, sợi đầu tiên như vậy được làm ra ở Mỹ. Năm 2009, Kao nhận một nửa giải Nobel Vật lí.\n\nKhi ấy sợi quang vốn đã có một công việc khác. Trong thập niên 1950, Bram van Heel ở Hà Lan, cùng Harold Hopkins và Narinder Singh Kapany ở London, truyền được hình ảnh qua những bó hàng nghìn sợi. Chẳng bao lâu, bác sĩ dùng những bó như thế để soi dạ dày.\n\nSo với dây đồng, thủy tinh có nhiều ưu điểm. Nó chở được nhiều dữ liệu hơn hẳn và không dẫn điện, nên sét và đường dây điện gần đó không gây nhiễu. Kẻ trộm đồng cũng chẳng để ý đến nó.\n\nCó một thứ khó cải thiện thêm: tốc độ. Trong thủy tinh, ánh sáng đi khoảng 200.000 kilômét mỗi giây, bằng hai phần ba tốc độ của nó trong chân không. Vì thế cuộc gọi từ New York đến Sydney luôn bị trễ ít nhất 80 phần nghìn giây.",
+      "deep_dive": "Ánh sáng có thoát ra khỏi một chất hay không tùy thuộc vào góc tới và chiết suất, con số cho biết chất ấy làm ánh sáng chậm lại bao nhiêu. Trong một sợi quang đường dài điển hình, lõi có chiết suất khoảng 1,4475, còn lớp vỏ bao quanh là 1,444. Khác biệt nhỏ xíu ấy đã đủ, miễn là ánh sáng chạy gần như song song với sợi. Vượt quá góc tới hạn, nó bị phản xạ toàn phần. Gương tráng bạc bao giờ cũng nuốt mất một ít ánh sáng. Phản xạ toàn phần thì không.\n\nTrong những lõi mảnh nhất, hình dung các tia sáng dội qua dội lại không còn đúng nữa. Ở đó ánh sáng truyền đi như một sóng duy nhất, gọi là một \"mode\", và một phần đáng kể của nó thật ra chạy trong lớp vỏ. Điều này có lợi: trong lõi rộng, một số tia đi đường dài hơn tia khác, nên những xung ngắn bị nhòe ra. Với một mode duy nhất, chúng vẫn sắc nét.\n\nPhần còn lại là hao hụt do tán xạ. Các nguyên tử trong thủy tinh không xếp ngay ngắn, và những chỗ không đều tí hon làm tán xạ ánh sáng, ánh sáng lam mạnh hơn hồng ngoại rất nhiều. Đó cũng là hiệu ứng khiến bầu trời có màu xanh. Vì vậy các tuyến dài dùng ánh sáng hồng ngoại có bước sóng khoảng 1.550 nanômét. Trong một sợi rất tốt, sau 10 kilômét vẫn còn chừng 71 phần trăm. Sau 50 kilômét còn khoảng 18 phần trăm. Vì thế dọc đường phải có bộ khuếch đại. Chúng cho ánh sáng đi qua một đoạn sợi đặc biệt hoạt động như laser và làm tín hiệu mạnh lên.\n\nHiện nay các kĩ sư tìm cách xếp nhiều đường đi hơn vào một sợi. Năm 2025, một nhóm do viện NICT của Nhật Bản dẫn đầu công bố đã truyền 1,02 petabit mỗi giây qua 1.808 kilômét, trong một sợi có 19 lõi. Một petabit là một triệu tỉ bit, tức khoảng 125.000 bit cho mỗi người trên Trái Đất, chỉ trong một giây."
+    }
+  },
+  "didYouKnow": {
+    "en": "Light can follow a curved jet of water. Daniel Colladon showed this trick about 1841!",
+    "vi": "Ánh sáng có thể đi theo một tia nước uốn cong. Daniel Colladon đã biểu diễn trò này vào khoảng năm 1841!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fiber",
+        "vi": "sợi quang"
+      },
+      "meaning": {
+        "en": "A very thin thread. Here it is made of glass.",
+        "vi": "Một sợi rất mảnh. Ở đây nó làm bằng thủy tinh."
+      }
+    },
+    {
+      "term": {
+        "en": "bounce",
+        "vi": "dội lại"
+      },
+      "meaning": {
+        "en": "To hit something and spring back, like a ball.",
+        "vi": "Chạm vào vật gì đó rồi bật trở lại, như quả bóng."
+      }
+    },
+    {
+      "term": {
+        "en": "message",
+        "vi": "tin nhắn"
+      },
+      "meaning": {
+        "en": "Words or pictures that you send to someone.",
+        "vi": "Chữ hoặc hình bạn gửi cho người khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How thick is one of these glass threads?",
+        "vi": "Mỗi sợi thủy tinh này dày cỡ nào?"
+      },
+      "choices": [
+        {
+          "en": "About like a hair",
+          "vi": "Cỡ một sợi tóc"
+        },
+        {
+          "en": "About like a pencil",
+          "vi": "Cỡ một cây bút chì"
+        },
+        {
+          "en": "About like your arm",
+          "vi": "Cỡ cánh tay bạn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Many thin threads together make up a cable.",
+        "vi": "Nhiều sợi mảnh gộp lại thành một dây cáp."
+      }
+    },
+    {
+      "question": {
+        "en": "What sends the message into the thread?",
+        "vi": "Thứ gì gửi tin nhắn vào trong sợi thủy tinh?"
+      },
+      "choices": [
+        {
+          "en": "A small water pump",
+          "vi": "Một máy bơm nước nhỏ"
+        },
+        {
+          "en": "A blinking laser",
+          "vi": "Một chiếc laser nhấp nháy"
+        },
+        {
+          "en": "A loud trumpet",
+          "vi": "Một chiếc kèn thật to"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The laser blinks very fast, and at the other end the blinking becomes words and pictures.",
+        "vi": "Laser nhấp nháy rất nhanh, và ở đầu kia những chớp ấy trở thành chữ và hình."
+      }
+    }
+  ],
+  "related": [
+    "how-the-internet-crosses-oceans",
+    "how-lasers-work",
+    "what-is-infrared",
+    "how-wifi-works"
+  ],
+  "sources": [
+    {
+      "title": "Nobel Prize: Press release, Physics 2009",
+      "url": "https://www.nobelprize.org/prizes/physics/2009/press-release/"
+    },
+    {
+      "title": "NICT: World record in transmission capacity and distance",
+      "url": "https://www.eurekalert.org/news-releases/1085495"
+    },
+    {
+      "title": "Wikipedia: Optical fiber",
+      "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+    },
+    {
+      "title": "Wikipedia: Fiber-optic communication",
+      "url": "https://en.wikipedia.org/wiki/Fiber-optic_communication"
+    },
+    {
+      "title": "Wikipedia: Total internal reflection",
+      "url": "https://en.wikipedia.org/wiki/Total_internal_reflection"
+    },
+    {
+      "title": "Wikipedia: Jean-Daniel Colladon",
+      "url": "https://en.wikipedia.org/wiki/Jean-Daniel_Colladon"
+    }
+  ]
+}
