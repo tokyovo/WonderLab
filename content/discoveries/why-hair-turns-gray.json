@@ -1,0 +1,200 @@
+{
+  "slug": "why-hair-turns-gray",
+  "category": "human_body",
+  "color": "night",
+  "icon": "👵",
+  "title": {
+    "en": "Why hair turns gray",
+    "vi": "Vì sao tóc bạc?"
+  },
+  "hook": {
+    "en": "Grandma's hair is not painted silver. It is just missing something.",
+    "vi": "Tóc bà không phải nhuộm bạc đâu. Nó chỉ thiếu mất một thứ."
+  },
+  "search": {
+    "en": [
+      "grandparents",
+      "old age",
+      "white hair",
+      "melanin",
+      "stress",
+      "color",
+      "growing older"
+    ],
+    "vi": [
+      "ông bà",
+      "tuổi già",
+      "tóc trắng",
+      "melanin",
+      "căng thẳng",
+      "tóc sâu",
+      "tóc muối tiêu"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a grandmother with silver hair in a bun and a child with short black hair, side by side and smiling.",
+      "vi": "Hình vẽ người bà tóc bạc búi cao và một bạn nhỏ tóc đen ngắn, hai bà cháu ngồi cạnh nhau mỉm cười."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A black hair is already long. How can it become a white one?",
+      "vi": "Một sợi tóc đen đã mọc dài. Nó thành tóc trắng bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "New hair without color grows in",
+        "vi": "Phần tóc mới mọc lên không có màu"
+      },
+      {
+        "en": "It slowly fades in the sunshine every day",
+        "vi": "Nó bạc dần vì phơi nắng hằng ngày"
+      },
+      {
+        "en": "The color drips out at night",
+        "vi": "Ban đêm màu nhỏ giọt ra hết"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The grown part keeps its color. It is the new hair, coming from the root, that has none.",
+      "vi": "Phần đã mọc vẫn giữ màu. Chính phần tóc mới từ chân tóc đi lên mới không có màu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at Grandpa's or Grandma's hair. Is it silver, white, or still dark?\n\nEvery hair grows out of a tiny pit in the skin. In that pit live little painters. They put color into the hair as it grows: black, brown, red or blond.\n\nAfter many years, the painters get fewer. In some pits there are none left. Then the hair grows without color. It looks white.\n\nWhite hairs mixed with dark ones look gray. It does not hurt, and it is not an illness. It happens to almost everybody who gets old enough.",
+      "explorer": "There is no gray paint in hair. What we call gray is usually a mixture: some hairs still have their color, others are white. From a distance your eye blends them.\n\nThe color comes from melanin, the same substance that colors skin. Special cells at the bottom of each hair hand it over while the hair is growing. For every new hair, fresh color cells are needed. They come from a small supply, the stem cells. This supply runs out earlier than the supply for the hair itself. So the hair goes on growing, but without color.\n\nWhen does it begin? For many people in their thirties, for some earlier, for others much later. Mostly it is decided by what they inherited from their parents.\n\nCan you turn white overnight from fright? The part of a hair that has already grown is dead and keeps its color. So a whole head cannot simply change in one night.",
+      "adult": "You may have heard the rule: at 50, half the people have half their hair gray. Researchers checked it with 4,192 volunteers from around the world. It turned out to be exaggerated. Between 45 and 65, about three quarters had some gray hair, but on average it was only about a quarter of the head. People with roots in Asia or Africa usually started later than people with roots in Europe.\n\nThe timing lies mostly in the genes. No vitamin pill stops it, unless someone truly lacks something.\n\nAnd stress? In 2021 a team in New York looked at single hairs from 14 people. A hair is like a diary, because each centimeter was made in a different month. The team found hairs that had turned white and later grew dark again. In one person, five hairs got their color back at the time of a relaxing holiday. That was a surprise, since graying had been thought of as a one-way street.\n\nBut don't expect a cure. Such hairs are rare: it took two and a half years to find the 14 people. And the effect seems to work only in hairs that are just at the tipping point. Gray hair is not a fault that needs repair.",
+      "deep_dive": "A hair follicle keeps two kinds of stem cells. One kind makes the hair, the other makes the cells that color it. In most people the second kind gives up first. Why?\n\nIn 2023 researchers followed the color stem cells in living mice with a microscope, over many rounds of hair growth. The cells turned out to be wanderers. They move back and forth between two compartments of the follicle, and depending on the place they mature or become young again. In older follicles, more and more of them got stuck in the wrong compartment. They were still there, but they no longer took part. So the hair stayed without color. If this is also true for humans, gray hair would be less a matter of dead cells than of cells that are trapped.\n\nAnother study with mice, from 2020, looked at stress. Severe stress made nerves near the follicle release a signal substance. The resting color stem cells all woke up at once, matured and moved away. After that, the supply was empty for good.\n\nThat does not fit well with the human hairs that regained their color. Perhaps the two describe different situations: a violent stress in a mouse on the one hand, everyday strain in a person on the other. The authors of the human study suggest a threshold. With age, each hair slowly approaches a limit. Shortly before it, a hard time can push the hair over, and a quiet time can let it slip back. In a five-year-old, stress would hardly do anything, because the limit is still far away.\n\nFourteen people are few, and the match with their memories of good and bad weeks is not proof. But the method is clever. It turns a hair into a calendar that can be read backward."
+    },
+    "vi": {
+      "kids": "Bạn nhìn tóc ông hay tóc bà xem. Tóc bạc, tóc trắng hay vẫn còn đen?\n\nMỗi sợi tóc mọc lên từ một cái hố tí hon trên da. Trong hố có những “thợ sơn” bé xíu. Tóc mọc đến đâu, họ tô màu đến đó: đen, nâu, đỏ hay vàng.\n\nSau nhiều năm, thợ sơn ít dần. Có hố chẳng còn ai. Thế là tóc mọc lên không có màu. Nó trông trắng tinh.\n\nTóc trắng lẫn với tóc đen thì nhìn thành màu xám. Tóc bạc không đau và không phải là bệnh. Gần như ai sống đủ lâu cũng sẽ có.",
+      "explorer": "Trong tóc chẳng có màu xám nào cả. Cái ta gọi là tóc hoa râm thường là một hỗn hợp: có sợi còn màu, có sợi đã trắng. Nhìn từ xa, mắt bạn trộn chúng vào nhau.\n\nMàu tóc đến từ melanin, chính là chất tạo màu cho da. Những tế bào đặc biệt ở đáy mỗi sợi tóc trao melanin cho nó khi nó đang mọc. Mỗi lần mọc sợi mới lại cần tế bào màu mới. Chúng đến từ một kho dự trữ nhỏ, gọi là tế bào gốc. Kho này cạn sớm hơn kho dùng để làm ra chính sợi tóc. Vậy nên tóc vẫn mọc, chỉ là không có màu.\n\nKhi nào thì bắt đầu? Với nhiều người là ngoài ba mươi tuổi, có người sớm hơn, có người muộn hơn nhiều. Phần lớn là do di truyền từ bố mẹ.\n\nSợ quá có bạc trắng đầu sau một đêm không? Phần tóc đã mọc ra là phần chết và vẫn giữ màu. Vì thế cả mái đầu không thể đổi màu chỉ trong một đêm.",
+      "adult": "Có thể bạn từng nghe quy tắc này: ở tuổi 50, một nửa số người có một nửa mái đầu bạc. Các nhà nghiên cứu đã kiểm tra trên 4.192 tình nguyện viên khắp thế giới. Hóa ra nói vậy là quá lời. Từ 45 đến 65 tuổi, khoảng ba phần tư có tóc bạc, nhưng trung bình chỉ chừng một phần tư mái đầu. Người gốc Á hoặc gốc Phi thường bạc muộn hơn người gốc Âu.\n\nSớm hay muộn phần lớn nằm ở gen. Không viên vitamin nào chặn được, trừ khi người đó thật sự thiếu chất gì.\n\nThế còn căng thẳng? Năm 2021, một nhóm ở New York xem xét từng sợi tóc của 14 người. Sợi tóc giống như cuốn nhật ký, vì mỗi xentimét được làm ra trong một tháng khác nhau. Họ tìm thấy những sợi đã trắng rồi về sau lại mọc ra màu sẫm. Ở một người, năm sợi tóc có màu trở lại đúng vào dịp đi nghỉ thảnh thơi. Đó là điều bất ngờ, vì trước đây người ta coi bạc tóc là con đường một chiều.\n\nNhưng đừng mong có thuốc chữa. Những sợi như vậy rất hiếm: phải mất hai năm rưỡi mới tìm được 14 người ấy. Và hình như chuyện này chỉ xảy ra với những sợi đang ở đúng ranh giới. Tóc bạc không phải là lỗi hỏng cần sửa.",
+      "deep_dive": "Mỗi nang tóc giữ hai loại tế bào gốc. Một loại làm ra tóc, loại kia làm ra những tế bào tô màu cho tóc. Ở phần lớn mọi người, loại thứ hai bỏ cuộc trước. Tại sao?\n\nNăm 2023, các nhà nghiên cứu dùng kính hiển vi theo dõi tế bào gốc tạo màu ở chuột sống qua nhiều vòng mọc lông. Hóa ra chúng là những kẻ lang thang. Chúng đi qua đi lại giữa hai ngăn của nang lông, và tùy chỗ mà trưởng thành hay trẻ lại. Ở những nang già, ngày càng nhiều tế bào bị kẹt trong ngăn không đúng. Chúng vẫn ở đó, nhưng không tham gia nữa. Vậy là lông mọc ra không có màu. Nếu ở người cũng như thế, thì tóc bạc không hẳn vì tế bào đã chết, mà vì tế bào bị mắc kẹt.\n\nMột nghiên cứu khác trên chuột, năm 2020, tìm hiểu về căng thẳng. Căng thẳng dữ dội khiến các dây thần kinh gần nang lông tiết ra một chất báo tin. Các tế bào gốc tạo màu đang nghỉ đều thức dậy cùng một lúc, trưởng thành rồi bỏ đi. Sau đó, kho dự trữ trống rỗng mãi mãi.\n\nĐiều này không khớp lắm với những sợi tóc người đã có màu trở lại. Có lẽ hai nghiên cứu nói về hai tình huống khác nhau: một bên là cú sốc mạnh ở chuột, một bên là những vất vả thường ngày ở người. Các tác giả của nghiên cứu trên người đưa ra ý tưởng về một ngưỡng. Theo tuổi tác, mỗi sợi tóc tiến dần đến một giới hạn. Khi đã ở sát đó, một quãng thời gian khó khăn có thể đẩy nó vượt qua, còn một quãng yên bình có thể để nó lùi lại. Ở một em bé năm tuổi, căng thẳng hầu như chẳng làm được gì, vì giới hạn còn ở rất xa.\n\nMười bốn người là ít, và việc trùng khớp với trí nhớ của họ về những tuần vui buồn chưa phải là bằng chứng. Nhưng phương pháp này thật khéo. Nó biến một sợi tóc thành cuốn lịch có thể đọc ngược về quá khứ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Gray hair is mostly a mix of white hairs and dark hairs. Your eye blends them together.",
+    "vi": "Tóc hoa râm phần lớn là tóc trắng xen lẫn tóc đen. Chính mắt bạn đã trộn chúng lại."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "melanin",
+        "vi": "melanin"
+      },
+      "meaning": {
+        "en": "The stuff that gives hair and skin their color.",
+        "vi": "Chất tạo màu cho tóc và da."
+      }
+    },
+    {
+      "term": {
+        "en": "stem cell",
+        "vi": "tế bào gốc"
+      },
+      "meaning": {
+        "en": "A cell that can make new cells again and again.",
+        "vi": "Tế bào có thể làm ra tế bào mới nhiều lần."
+      }
+    },
+    {
+      "term": {
+        "en": "inherit",
+        "vi": "di truyền"
+      },
+      "meaning": {
+        "en": "To get something from your parents before you are born.",
+        "vi": "Được bố mẹ truyền lại từ trước khi sinh ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Who puts color into a growing hair?",
+        "vi": "Ai tô màu cho sợi tóc đang mọc?"
+      },
+      "choices": [
+        {
+          "en": "The hairdresser and a brush",
+          "vi": "Bác thợ cắt tóc và cây cọ"
+        },
+        {
+          "en": "Tiny painter cells",
+          "vi": "Những tế bào “thợ sơn”"
+        },
+        {
+          "en": "The wind",
+          "vi": "Ngọn gió"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They sit at the bottom of the hair.",
+        "vi": "Chúng ở dưới đáy sợi tóc."
+      }
+    },
+    {
+      "question": {
+        "en": "What makes hair look gray?",
+        "vi": "Vì sao mái tóc trông thành màu xám?"
+      },
+      "choices": [
+        {
+          "en": "Dust in the hair",
+          "vi": "Bụi bám trên tóc"
+        },
+        {
+          "en": "Gray paint inside each hair",
+          "vi": "Màu xám nằm trong mỗi sợi"
+        },
+        {
+          "en": "White and dark hairs mixed",
+          "vi": "Tóc trắng xen với tóc đen"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "From far away, your eye blends them.",
+        "vi": "Nhìn từ xa, mắt bạn trộn chúng lại."
+      }
+    }
+  ],
+  "related": [
+    "how-hair-grows",
+    "how-skin-gets-its-color",
+    "why-we-age",
+    "why-hair-curls"
+  ],
+  "sources": [
+    {
+      "title": "MedlinePlus: Aging changes in hair",
+      "url": "https://medlineplus.gov/ency/article/004005.htm"
+    },
+    {
+      "title": "Rosenberg and others 2021: Hairs that regain color",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8219384/"
+    },
+    {
+      "title": "Sun and others 2023: Color stem cells in mice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10132989/"
+    },
+    {
+      "title": "Zhang and others 2020: Stress and gray hair in mice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7184936/"
+    },
+    {
+      "title": "Panhard and others 2012: Gray hair around the world",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22716034/"
+    },
+    {
+      "title": "Wikipedia: Canities subita",
+      "url": "https://en.wikipedia.org/wiki/Canities_subita"
+    }
+  ]
+}
