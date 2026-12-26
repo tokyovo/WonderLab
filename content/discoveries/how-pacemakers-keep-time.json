@@ -1,0 +1,208 @@
+{
+  "slug": "how-pacemakers-keep-time",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "💓",
+  "title": {
+    "en": "How Do Pacemakers Keep Time?",
+    "vi": "Máy tạo nhịp tim giữ nhịp ra sao?"
+  },
+  "hook": {
+    "en": "An engineer put the wrong part into a device. It gave him a brilliant idea!",
+    "vi": "Một kĩ sư lắp nhầm linh kiện vào máy. Nhờ thế ông nảy ra một ý tưởng tuyệt vời!"
+  },
+  "search": {
+    "en": [
+      "heartbeat",
+      "slow heart",
+      "heart surgery",
+      "pulse",
+      "battery",
+      "electric signal",
+      "medical device"
+    ],
+    "vi": [
+      "nhịp tim",
+      "tim đập chậm",
+      "mổ tim",
+      "mạch đập",
+      "pin",
+      "tín hiệu điện",
+      "thiết bị y tế"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a smiling man with gray hair. A small device sits under the skin near his collarbone, and a blue wire leads from it to his heart",
+      "vi": "Hình vẽ một người đàn ông tóc bạc mỉm cười. Một thiết bị nhỏ nằm dưới da gần xương đòn, có sợi dây xanh nối xuống tim"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Arne Larsson was the first person to get a pacemaker inside his body. How many did he have in his long life?",
+      "vi": "Arne Larsson là người đầu tiên được đặt máy tạo nhịp vào trong cơ thể. Cả đời dài của ông, ông đã dùng bao nhiêu chiếc?"
+    },
+    "choices": [
+      {
+        "en": "Only one",
+        "vi": "Chỉ một chiếc"
+      },
+      {
+        "en": "26 of them",
+        "vi": "26 chiếc"
+      },
+      {
+        "en": "About 1,000",
+        "vi": "Khoảng 1.000 chiếc"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The early ones soon stopped working and were replaced. He lived to be 86!",
+      "vi": "Những chiếc đầu tiên mau hỏng và được thay. Ông sống đến 86 tuổi!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your heart has its own drummer. It is a tiny spot that says again and again: \"Now!\" Then the heart pumps.\n\nIn some people this drummer is too slow or skips a beat. A pacemaker can help. It is a small device under the skin near the shoulder. It listens to the heart. If a beat is missing, it sends a tiny electric signal: \"Now!\"\n\nYou cannot see this from outside. People with a pacemaker go to work, ride bikes, and play with their grandchildren. Some children have one, too.",
+      "explorer": "Put your hand on your chest. Every beat begins with a small electric signal in the heart itself. It comes from a spot only about 15 millimeters long, the sinus node.\n\nIf the signal comes too slowly, or gets stuck on the way, the heart pumps too little blood. The person gets tired or dizzy. Then doctors can put in a pacemaker. It is a small case with a battery and a tiny computer. It lies under the skin below the collarbone. Thin wires run through a vein into the heart.\n\nThe device does not simply drum along. It listens. As long as the heart beats well, most pacemakers stay quiet. Only when a beat is late do they help out. Some notice when the person is running and then speed up.\n\nThe newest ones have no wires at all. They are about as big as a large pill and sit right inside the heart.",
+      "adult": "In the late 1950s, the American engineer Wilson Greatbatch was building a device to record heart sounds. By mistake he reached for the wrong resistor. The circuit began to give steady pulses, and he realized: a heart could use that. At the time, the devices for this were as big as a television set and painful. Two years later, his version fit into the body.\n\nIn Sweden, a team had been a little earlier. On October 8, 1958, Åke Senning put in a pacemaker that Rune Elmqvist had built. It failed after three hours, and the next one after two days. But the patient, Arne Larsson, lived until 2001, with 26 pacemakers one after another.\n\nToday it is a common procedure that takes about an hour, usually with only the chest numbed. The battery lasts about 6 to 15 years, depending on the device. After that, the small case is exchanged, and the wires can often stay.\n\nWhat changes in daily life? Less than many people fear. Most activities are possible again after a while. Doctors advise against sports with hard body contact and against strong magnets. A cell phone should be kept about 15 centimeters away from the device. At the airport, you show your pacemaker card and ask to be searched by hand, not with a hand-held detector.\n\nIf you have questions about your own heart, your heart clinic is the right place.",
+      "deep_dive": "A heart is stubborn. It does not need a command from the brain in order to beat. In the wall of the right atrium lies the sinus node, about 15 millimeters long and 1 millimeter thick. Its cells charge themselves up and discharge, 60 to 100 times a minute at rest. Nerves only make them faster or slower.\n\nThe signal runs over the atria, waits for a moment at a kind of gate, and then reaches the big chambers. If the node becomes tired or the gate is blocked, the beat gets out of step. This is where the pacemaker comes in. With one wire it looks after one chamber, with two it keeps the atrium and the chamber in the right order, and with three it lets both sides of a weak heart pump together.\n\nThe hard part was the electricity. The first Swedish devices had to be charged from outside. Greatbatch used batteries, and later he developed a lithium battery that lasted longer. In between, there were stranger ideas: from 1969 on, researchers tested pacemakers with a little plutonium, whose heat gave electricity.\n\nWires remain the weak spot, because they move with every heartbeat for years. That is why devices without wires are interesting, especially for the young, who move a lot. In a small report from 2026, five young people with a median age of 15 received such devices, two each, working together. There were no complications in just over a year. That is a good start, but five people are few.\n\nSome people need help for only a few days, for instance after heart surgery. For them, a team presented a pacemaker in 2025 that is only a few millimeters in size and dissolves in the body. A patch on the skin controls it with light. It has worked in animals and in human heart models. Whether it proves itself in patients must still be tested."
+    },
+    "vi": {
+      "kids": "Tim bạn có tay trống của riêng mình. Đó là một điểm bé xíu cứ hô đi hô lại: \"Nào!\" Thế là tim bơm máu.\n\nỞ một số người, tay trống này đánh quá chậm hoặc bỏ mất nhịp. Khi ấy máy tạo nhịp có thể giúp. Đó là một thiết bị nhỏ nằm dưới da gần vai. Nó lắng nghe trái tim. Nếu thiếu một nhịp, nó gửi một tín hiệu điện tí xíu: \"Nào!\"\n\nNhìn từ bên ngoài thì khó mà thấy. Người có máy tạo nhịp vẫn đi làm, đạp xe và chơi với các cháu. Một số bạn nhỏ cũng có máy như thế.",
+      "explorer": "Hãy đặt tay lên ngực. Mỗi nhịp đập đều bắt đầu bằng một tín hiệu điện nhỏ ngay trong tim. Nó phát ra từ một điểm chỉ dài khoảng 15 milimét, gọi là nút xoang.\n\nNếu tín hiệu đến quá chậm hoặc bị kẹt giữa đường, tim bơm được quá ít máu. Người ấy sẽ mệt hoặc chóng mặt. Khi đó bác sĩ có thể đặt máy tạo nhịp. Đó là một chiếc hộp nhỏ có pin và một máy tính tí hon. Nó nằm dưới da, bên dưới xương đòn. Những sợi dây mảnh đi theo tĩnh mạch vào tim.\n\nMáy không chỉ gõ trống theo. Nó lắng nghe. Chừng nào tim còn đập tốt, phần lớn các máy đều im lặng. Chỉ khi một nhịp đến muộn, chúng mới ra tay. Có loại còn nhận ra người đeo đang chạy và tăng nhịp lên.\n\nLoại mới nhất không có dây nào cả. Chúng chỉ to bằng một viên thuốc lớn và nằm ngay trong tim.",
+      "adult": "Cuối những năm 1950, kĩ sư người Mỹ Wilson Greatbatch đang làm một thiết bị ghi tiếng tim. Ông lấy nhầm một điện trở. Mạch điện bắt đầu phát ra những xung đều đặn, và ông chợt nhận ra: trái tim cần đúng thứ này. Thời đó, máy dùng cho việc ấy to bằng chiếc ti vi và gây đau. Hai năm sau, chiếc máy của ông đã nằm gọn trong cơ thể.\n\nỞ Thụy Điển, một nhóm đã đi trước một chút. Ngày 8 tháng 10 năm 1958, Åke Senning đặt chiếc máy tạo nhịp do Rune Elmqvist chế tạo. Nó hỏng sau ba giờ, chiếc tiếp theo hỏng sau hai ngày. Nhưng bệnh nhân Arne Larsson đã sống đến năm 2001, với lần lượt 26 chiếc máy.\n\nNgày nay đây là một thủ thuật phổ biến, kéo dài khoảng một giờ, thường chỉ gây tê ở ngực. Pin dùng được khoảng 6 đến 15 năm, tùy loại máy. Sau đó người ta thay chiếc hộp nhỏ, còn dây dẫn thường có thể giữ lại.\n\nCuộc sống hằng ngày thay đổi ra sao? Ít hơn nhiều người lo sợ. Sau một thời gian, phần lớn hoạt động lại làm được như trước. Bác sĩ khuyên tránh các môn thể thao va chạm mạnh và tránh nam châm mạnh. Điện thoại nên để cách máy khoảng 15 xentimét. Ở sân bay, hãy đưa thẻ máy tạo nhịp ra và đề nghị được kiểm tra bằng tay, không dùng máy dò cầm tay.\n\nNếu bạn có thắc mắc về trái tim của mình, phòng khám tim mạch là nơi nên hỏi.",
+      "deep_dive": "Trái tim rất bướng bỉnh. Nó không cần mệnh lệnh từ não mới đập. Trong thành tâm nhĩ phải có nút xoang, dài khoảng 15 milimét và dày 1 milimét. Các tế bào của nó tự nạp điện rồi phóng điện, 60 đến 100 lần mỗi phút khi nghỉ ngơi. Dây thần kinh chỉ làm chúng nhanh lên hoặc chậm lại.\n\nTín hiệu chạy qua hai tâm nhĩ, chờ một thoáng ở một nơi giống như cánh cổng, rồi mới đến các tâm thất lớn. Nếu nút xoang mệt mỏi hoặc cánh cổng bị chặn, nhịp đập sẽ lạc đi. Máy tạo nhịp vào cuộc ở chính chỗ này. Với một dây, nó chăm lo cho một buồng tim. Với hai dây, nó giữ cho tâm nhĩ và tâm thất đúng thứ tự. Với ba dây, nó giúp hai bên của một trái tim yếu cùng bơm một lúc.\n\nPhần khó nằm ở nguồn điện. Những chiếc máy Thụy Điển đầu tiên phải sạc từ bên ngoài. Greatbatch dùng pin, và về sau ông phát triển loại pin lithi bền hơn. Giữa chừng còn có những ý tưởng lạ hơn: từ năm 1969, các nhà nghiên cứu thử máy tạo nhịp chứa một chút plutoni, lấy nhiệt của nó để tạo ra điện.\n\nDây dẫn vẫn là điểm yếu, vì suốt nhiều năm chúng phải cử động theo từng nhịp tim. Vì thế những chiếc máy không dây rất đáng chú ý, nhất là với người trẻ hay vận động. Trong một báo cáo nhỏ năm 2026, năm người trẻ với tuổi trung vị là 15 được đặt máy loại này, mỗi người hai chiếc cùng phối hợp. Trong hơn một năm không có biến chứng nào. Đó là khởi đầu tốt, nhưng năm người thì vẫn còn ít.\n\nCó người chỉ cần trợ giúp trong vài ngày, chẳng hạn sau khi mổ tim. Dành cho họ, năm 2025 một nhóm đã giới thiệu chiếc máy tạo nhịp chỉ cỡ vài milimét và tự tan trong cơ thể. Một miếng dán trên da điều khiển nó bằng ánh sáng. Nó đã hoạt động ở động vật và ở các mô hình tim người. Nó có tốt với bệnh nhân hay không thì còn phải thử nghiệm thêm."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first pacemaker inside a body worked for only three hours. Today the battery often lasts for many years!",
+    "vi": "Chiếc máy tạo nhịp đầu tiên trong cơ thể chỉ chạy được ba giờ. Ngày nay pin thường dùng được nhiều năm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pacemaker",
+        "vi": "máy tạo nhịp"
+      },
+      "meaning": {
+        "en": "A small device that helps the heart beat in time.",
+        "vi": "Thiết bị nhỏ giúp tim đập đúng nhịp."
+      }
+    },
+    {
+      "term": {
+        "en": "sinus node",
+        "vi": "nút xoang"
+      },
+      "meaning": {
+        "en": "The spot in the heart where each beat begins.",
+        "vi": "Điểm trong tim nơi mỗi nhịp đập bắt đầu."
+      }
+    },
+    {
+      "term": {
+        "en": "signal",
+        "vi": "tín hiệu"
+      },
+      "meaning": {
+        "en": "A sign that tells something what to do.",
+        "vi": "Dấu hiệu báo cho một vật biết phải làm gì."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a pacemaker send to the heart?",
+        "vi": "Máy tạo nhịp gửi gì đến tim?"
+      },
+      "choices": [
+        {
+          "en": "A tiny electric signal",
+          "vi": "Một tín hiệu điện tí xíu"
+        },
+        {
+          "en": "Fresh air from outside",
+          "vi": "Không khí từ bên ngoài"
+        },
+        {
+          "en": "A little warm soup",
+          "vi": "Một chút súp ấm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The signal says: \"Now!\" Then the heart pumps.",
+        "vi": "Tín hiệu ấy bảo: \"Nào!\" Thế là tim bơm máu."
+      }
+    },
+    {
+      "question": {
+        "en": "When does the pacemaker help out?",
+        "vi": "Khi nào máy tạo nhịp ra tay?"
+      },
+      "choices": [
+        {
+          "en": "When it is raining",
+          "vi": "Khi trời đổ mưa"
+        },
+        {
+          "en": "When the heart is happy",
+          "vi": "Khi trái tim vui"
+        },
+        {
+          "en": "When a beat is missing",
+          "vi": "Khi thiếu một nhịp"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It listens to the heart and steps in when a beat does not come.",
+        "vi": "Nó lắng nghe trái tim và ra tay khi một nhịp không đến."
+      }
+    }
+  ],
+  "related": [
+    "how-your-heart-works",
+    "how-blood-flows",
+    "how-organ-transplants-work",
+    "how-batteries-work"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Pacemaker implantation",
+      "url": "https://www.nhs.uk/conditions/pacemaker-implantation/"
+    },
+    {
+      "title": "Cleveland Clinic: Pacemaker",
+      "url": "https://my.clevelandclinic.org/health/treatments/17360-permanent-pacemaker"
+    },
+    {
+      "title": "National Heart, Lung, and Blood Institute: Pacemakers",
+      "url": "https://www.nhlbi.nih.gov/health/pacemakers"
+    },
+    {
+      "title": "Lemelson-MIT: Wilson Greatbatch",
+      "url": "https://lemelson.mit.edu/resources/wilson-greatbatch"
+    },
+    {
+      "title": "Nature: Millimetre-scale bioresorbable systems",
+      "url": "https://doi.org/10.1038/s41586-025-08726-4"
+    },
+    {
+      "title": "Pacing and Clinical Electrophysiology: Leadless pacemakers in the young",
+      "url": "https://doi.org/10.1111/pace.70085"
+    },
+    {
+      "title": "Wikipedia: Artificial cardiac pacemaker",
+      "url": "https://en.wikipedia.org/wiki/Artificial_cardiac_pacemaker"
+    },
+    {
+      "title": "Wikipedia: Sinoatrial node",
+      "url": "https://en.wikipedia.org/wiki/Sinoatrial_node"
+    }
+  ]
+}
