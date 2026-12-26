@@ -1,0 +1,200 @@
+{
+  "slug": "how-dragonflies-catch-prey",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🎯",
+  "title": {
+    "en": "How Dragonflies Catch Prey",
+    "vi": "Chuồn chuồn bắt mồi thế nào?"
+  },
+  "hook": {
+    "en": "It sits quite still. A tiny fly goes by. The next half second is worth filming!",
+    "vi": "Nó đậu im phăng phắc. Một con ruồi bé xíu bay qua. Nửa giây sau đó rất đáng xem!"
+  },
+  "search": {
+    "en": [
+      "dragonfly",
+      "insect",
+      "hunter",
+      "wings",
+      "flying",
+      "pond",
+      "mosquito",
+      "eyes"
+    ],
+    "vi": [
+      "côn trùng",
+      "săn mồi",
+      "cánh mỏng",
+      "bay lượn",
+      "ao hồ",
+      "muỗi",
+      "mắt kép"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An orange dragonfly in the air, seen from the side, with four clear wings spread and its legs tucked under its body. The background is plain green.",
+      "vi": "Một con chuồn chuồn màu cam đang bay, nhìn từ bên cạnh. Bốn cánh trong suốt dang rộng, chân thu dưới thân. Phía sau là nền xanh mờ."
+    },
+    "credit": "Basile Morin",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dragonfly_in_flight,_in_Laos.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In a test, dragonflies hunted small flies more than 3,000 times. How often did they get the fly?",
+      "vi": "Trong một thử nghiệm, chuồn chuồn săn ruồi nhỏ hơn 3.000 lần. Chúng bắt trúng bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "9 times out of 10",
+        "vi": "10 lần trúng 9"
+      },
+      {
+        "en": "5 times out of 10",
+        "vi": "10 lần trúng 5"
+      },
+      {
+        "en": "1 time out of 10",
+        "vi": "10 lần trúng 1"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "They do not chase from behind. They fly to the place where the fly is about to be, and they come from below, where it does not notice them.",
+      "vi": "Chúng không đuổi theo sau. Chúng bay đến chỗ con ruồi sắp tới, lại bay từ phía dưới lên nên con mồi không kịp nhận ra."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A dragonfly sits on a stem and looks around. A small fly comes past. Off goes the dragonfly!\n\nIt does not chase the fly from behind. It flies to the spot where the fly will be next. It comes from below, so the fly does not notice. Then it holds its legs like a basket, and the fly drops in. All this takes about half a second.\n\nIn one test with small flies, dragonflies caught about nine out of ten!",
+      "explorer": "Many hunters run after their food. A dragonfly does something smarter: it cuts the corner. While the fly is still on its way, the dragonfly is already heading for the place where the two of them will meet.\n\nTo do that, it has to look ahead in time. Researchers in the United States stuck tiny shiny dots on dragonflies and filmed them with fast cameras. The dragonflies turned and tilted even when the prey flew straight on. They were lining themselves up for the catch, below the fly, where it was unlikely to spot them.\n\nA dragonfly's legs are not much good for walking. In the air they are perfect, though. Held together, they form a basket with bristles.\n\nIn a large outdoor cage, nine dragonflies hunted fruit flies more than 3,000 times. On average they caught 92 out of 100.",
+      "adult": "Try to catch a ball while you are spinning around. Your eyes lose it at once. A hunting dragonfly has this problem in every chase, because it twists its whole body to get underneath its prey. So how does it keep the target in sight?\n\nResearchers in the United States found the answer with the kind of motion capture used for animated films. They put reflecting dots on the head, body and wings, then offered a fruit fly or a bead on a string. The dragonfly turned its head against the movement of its own body, and it did so too early for a simple reaction. Its brain must have worked out in advance what the body was about to do. The prey stayed fixed in the sharpest part of the eye, so that any surprise move showed up at once.\n\nPlanning and reacting together had been shown before only in animals with a backbone, such as us when we reach for a cup.\n\nThe method pays off. In a big outdoor enclosure, nine spangled skimmers caught 92 percent of the fruit flies released in front of them. The same dragonfly had better and worse days. And fruit flies are small and slow, so the number says little about hunting larger, faster insects in the wild.",
+      "deep_dive": "For a long time, the hunting flight of a dragonfly looked like a simple rule. Keep the prey at a constant angle while you close in, and the two paths must cross. Guided missiles do it, and so do people running for a ball. The rule needs no forecast at all, only a steady look at the target.\n\nIn 2014, a team at the Janelia Research Campus showed that this cannot be the whole story. It filmed dragonflies with reflecting markers on head, body and wings while they chased fruit flies, or a bead moved by pulleys whose path could be set exactly. Much of the steering did not answer the prey at all. The dragonfly also turned to bring its body into line with the prey's flight path, so that it arrived from below.\n\nEach of those turns makes the image of the prey jump, just as the view swings when you turn your head. The dragonfly cancels this before it happens. Its head counter-rotates so quickly that the signal cannot come from the eyes. It must come from an inner model that predicts both the insect's own movement and that of the prey. Vision is then free for one job: noticing anything the model did not expect.\n\nThe eyes that do this job are large. In one big species, each has almost 24,000 facets.\n\nYoung dragonflies hunt in a completely different way. They live under water, some for years, with a folded lower jaw that shoots out to grab prey. Textbooks said that water pressure drove the strike. In 2021, a team in Kiel calculated that muscles alone are too weak for it and found two tiny catapults instead, tightened by muscle and released together. The researchers built a robot to test the idea, and it worked.\n\nHow a brain so small stores a model of its own body is still being studied."
+    },
+    "vi": {
+      "kids": "Chuồn chuồn đậu trên cọng cỏ và nhìn quanh. Một con ruồi nhỏ bay qua. Vút! Chuồn chuồn lao đi.\n\nNó không đuổi theo sau con ruồi. Nó bay thẳng đến chỗ con ruồi sắp tới. Nó bay từ dưới lên nên con ruồi chẳng để ý. Rồi nó khum chân lại như cái giỏ, thế là con ruồi rơi tọt vào. Tất cả chỉ mất khoảng nửa giây.\n\nTrong một thử nghiệm với ruồi nhỏ, cứ mười con thì chuồn chuồn bắt được khoảng chín con!",
+      "explorer": "Nhiều loài săn mồi chạy đuổi theo thức ăn. Chuồn chuồn khôn hơn: nó đón đầu. Khi con ruồi còn đang bay, chuồn chuồn đã hướng tới nơi hai bên sẽ gặp nhau.\n\nMuốn vậy, nó phải đoán trước được điều sắp xảy ra. Các nhà nghiên cứu ở Mỹ dán những chấm phản chiếu tí hon lên chuồn chuồn rồi quay phim bằng máy quay rất nhanh. Ngay cả khi con mồi bay thẳng, chuồn chuồn vẫn xoay và nghiêng mình. Nó đang vào đúng tư thế để bắt, ở phía dưới con ruồi, nơi khó bị phát hiện.\n\nChân chuồn chuồn chẳng mấy khi dùng để đi. Nhưng khi bay thì chúng rất được việc: chụm lại là thành một chiếc giỏ có gai.\n\nTrong một chiếc lồng lớn ngoài trời, chín con chuồn chuồn săn ruồi giấm hơn 3.000 lần. Trung bình cứ 100 con ruồi, chúng bắt được 92 con.",
+      "adult": "Bạn thử vừa xoay người vừa bắt một quả bóng xem. Mắt bạn mất dấu quả bóng ngay. Lần nào đi săn, chuồn chuồn cũng gặp khó khăn ấy, vì nó phải vặn cả mình để luồn xuống dưới con mồi. Vậy làm sao nó vẫn nhìn theo được?\n\nCác nhà nghiên cứu ở Mỹ tìm ra câu trả lời nhờ kỹ thuật bắt chuyển động vẫn dùng để làm phim hoạt hình. Họ dán chấm phản quang lên đầu, thân và cánh, rồi thả một con ruồi giấm hoặc kéo một hạt cườm trên dây. Chuồn chuồn xoay đầu ngược với chuyển động của thân mình, và xoay sớm đến mức không thể chỉ là phản ứng. Hẳn là não nó đã tính trước cơ thể sắp làm gì. Con mồi luôn nằm yên trong vùng nhìn rõ nhất của mắt, nên hễ nó đổi hướng bất ngờ là bị thấy ngay.\n\nTrước đó, người ta mới chỉ chứng minh được kiểu vừa tính trước vừa phản ứng này ở động vật có xương sống, chẳng hạn khi ta với tay lấy cái cốc.\n\nCách săn này rất hiệu quả. Trong một khu nuôi rộng ngoài trời, chín con chuồn chuồn bắt được 92 phần trăm số ruồi giấm thả trước mặt chúng. Cùng một con cũng có ngày giỏi, ngày kém. Mà ruồi giấm thì nhỏ và chậm, nên con số này chưa nói được nhiều về việc săn những côn trùng to và nhanh hơn ngoài thiên nhiên.",
+      "deep_dive": "Suốt một thời gian dài, người ta nghĩ đường bay săn mồi của chuồn chuồn tuân theo một quy tắc đơn giản. Cứ giữ con mồi ở một góc không đổi trong lúc tiến lại gần thì hai đường bay ắt sẽ cắt nhau. Tên lửa dẫn đường làm thế, người chạy theo bắt bóng cũng làm thế. Quy tắc này không cần dự đoán gì, chỉ cần nhìn mục tiêu cho đều.\n\nNăm 2014, một nhóm ở Viện nghiên cứu Janelia cho thấy câu chuyện không chỉ có vậy. Họ quay phim những con chuồn chuồn mang chấm phản quang trên đầu, thân và cánh khi chúng đuổi theo ruồi giấm, hoặc theo một hạt cườm do ròng rọc kéo với đường đi được định sẵn. Phần lớn động tác lái không hề nhằm đáp lại con mồi. Chuồn chuồn còn xoay để đưa thân mình thẳng hàng với đường bay của con mồi, sao cho áp sát từ phía dưới.\n\nMỗi lần xoay như vậy, hình ảnh con mồi sẽ nhảy đi chỗ khác, giống như cảnh vật lướt qua khi bạn quay đầu. Chuồn chuồn triệt tiêu điều đó trước khi nó xảy ra. Đầu nó xoay ngược lại nhanh đến mức tín hiệu không thể đến từ mắt. Tín hiệu ấy phải đến từ một mô hình bên trong não, dự đoán cả chuyển động của chính nó lẫn của con mồi. Nhờ vậy, mắt chỉ còn một việc: phát hiện những gì mô hình chưa lường trước.\n\nĐôi mắt làm việc đó rất lớn. Ở một loài to, mỗi mắt có gần 24.000 mắt nhỏ.\n\nChuồn chuồn non săn mồi theo cách khác hẳn. Chúng sống dưới nước, có loài tới vài năm, và có hàm dưới gập lại, phóng vụt ra để tóm con mồi. Sách vở từng viết rằng áp lực nước đẩy chiếc hàm ấy. Năm 2021, một nhóm ở thành phố Kiel, nước Đức, tính ra rằng chỉ riêng cơ bắp thì quá yếu. Họ tìm thấy hai chiếc máy bắn đá tí hon, được cơ kéo căng rồi bật ra cùng lúc. Họ chế tạo một con robot để thử ý tưởng này, và nó hoạt động được.\n\nLàm thế nào một bộ não nhỏ như vậy chứa được mô hình về chính cơ thể mình? Điều đó vẫn đang được nghiên cứu."
+    }
+  },
+  "didYouKnow": {
+    "en": "A baby dragonfly lives under water and cannot fly. It has a folded lower jaw that shoots out like a grabbing arm. Big ones even catch tadpoles and small fish.",
+    "vi": "Chuồn chuồn con sống dưới nước và chưa biết bay. Hàm dưới của nó gập lại, khi cần thì phóng ra như cánh tay để tóm mồi. Con lớn còn bắt được cả nòng nọc và cá nhỏ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "prey",
+        "vi": "con mồi"
+      },
+      "meaning": {
+        "en": "An animal that another animal hunts and eats.",
+        "vi": "Con vật bị con vật khác săn và ăn thịt."
+      }
+    },
+    {
+      "term": {
+        "en": "nymph",
+        "vi": "ấu trùng chuồn chuồn"
+      },
+      "meaning": {
+        "en": "A young dragonfly that lives in water and has no wings yet.",
+        "vi": "Chuồn chuồn còn non, sống dưới nước và chưa có cánh."
+      }
+    },
+    {
+      "term": {
+        "en": "predict",
+        "vi": "dự đoán"
+      },
+      "meaning": {
+        "en": "To work out what will probably happen next.",
+        "vi": "Tính trước điều gì có thể sắp xảy ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does a dragonfly fly when it hunts?",
+        "vi": "Khi săn mồi, chuồn chuồn bay đến đâu?"
+      },
+      "choices": [
+        {
+          "en": "Close behind the fly",
+          "vi": "Sát phía sau con ruồi"
+        },
+        {
+          "en": "High above the fly",
+          "vi": "Tít phía trên con ruồi"
+        },
+        {
+          "en": "Where the fly will be next",
+          "vi": "Đến chỗ con ruồi sắp tới"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It works out where the fly is going and meets it there.",
+        "vi": "Nó đoán con ruồi sẽ bay đến đâu rồi đón ở đó."
+      }
+    },
+    {
+      "question": {
+        "en": "How does a baby dragonfly grab its food?",
+        "vi": "Chuồn chuồn con tóm thức ăn bằng gì?"
+      },
+      "choices": [
+        {
+          "en": "With its long tail",
+          "vi": "Bằng cái đuôi dài"
+        },
+        {
+          "en": "With a jaw that shoots out",
+          "vi": "Bằng chiếc hàm phóng ra"
+        },
+        {
+          "en": "With a sticky net",
+          "vi": "Bằng tấm lưới dính"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The jaw is folded under its head. In a split second it springs forward.",
+        "vi": "Chiếc hàm gập dưới đầu. Chỉ trong nháy mắt, nó bật ra phía trước."
+      }
+    }
+  ],
+  "related": [
+    "how-mosquitoes-find-you",
+    "how-praying-mantises-hunt",
+    "how-eagles-see-so-far",
+    "how-tadpoles-become-frogs"
+  ],
+  "sources": [
+    {
+      "title": "Howard Hughes Medical Institute: Dragonflies on the hunt",
+      "url": "https://www.hhmi.org/node/1425"
+    },
+    {
+      "title": "Society for Integrative and Comparative Biology: Aerial predation in dragonflies",
+      "url": "https://sicb.org/?p=25375"
+    },
+    {
+      "title": "Kiel University: How dragonfly larvae catch prey",
+      "url": "https://idw-online.de/en/news761570"
+    },
+    {
+      "title": "U.S. National Park Service: Flying jewels",
+      "url": "https://www.nps.gov/articles/000/nature-watch-flying-jewels-living-flashes-of-light.htm"
+    },
+    {
+      "title": "Wikipedia: Dragonfly",
+      "url": "https://en.wikipedia.org/wiki/Dragonfly"
+    }
+  ]
+}
