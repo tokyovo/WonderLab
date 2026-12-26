@@ -107,27 +107,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What was stuck in the tail of the duck-billed dinosaur?",
-        "vi": "Cái gì mắc trong đuôi con khủng long mỏ vịt?"
+        "en": "How do we know that the duck-billed dinosaur got away?",
+        "vi": "Sao ta biết con khủng long mỏ vịt đã chạy thoát?"
       },
       "choices": [
         {
-          "en": "A tooth",
-          "vi": "Một chiếc răng"
+          "en": "Its bone had begun to heal",
+          "vi": "Xương của nó đã bắt đầu lành"
         },
         {
-          "en": "A sharp stone",
-          "vi": "Một hòn đá nhọn"
+          "en": "Its footprints lead to a river",
+          "vi": "Dấu chân của nó dẫn ra bờ sông"
         },
         {
-          "en": "A broken branch",
-          "vi": "Một cành cây gãy"
+          "en": "It grew a new and longer tail",
+          "vi": "Nó mọc ra cái đuôi mới dài hơn"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "T. rex bit it and lost a tooth. The bone healed around it.",
-        "vi": "Khủng long bạo chúa cắn nó rồi để lại chiếc răng. Xương lành lại quanh chiếc răng ấy."
+        "en": "Only a living animal can heal. So it was still alive after the bite.",
+        "vi": "Chỉ con vật còn sống thì vết thương mới lành. Vậy là sau cú cắn, nó vẫn sống."
       }
     },
     {
