@@ -1,0 +1,188 @@
+{
+  "slug": "how-car-engines-work",
+  "category": "science",
+  "color": "ember",
+  "icon": "🚙",
+  "title": {
+    "en": "How Do Car Engines Work?",
+    "vi": "Động cơ ô tô hoạt động ra sao?"
+  },
+  "hook": {
+    "en": "In a gasoline car, about a hundred tiny explosions can happen every second!",
+    "vi": "Trong ô tô chạy xăng, mỗi giây có thể có khoảng một trăm vụ nổ tí hon!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of an engine cylinder in four steps: air and fuel flow in, are squeezed, burn with a flash and leave as gray gas",
+      "vi": "Hình vẽ một xi lanh động cơ qua bốn bước: không khí và nhiên liệu đi vào, bị nén lại, cháy lóe sáng rồi thoát ra thành khí xám"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What pushes a gasoline car forward?",
+      "vi": "Điều gì đẩy ô tô chạy xăng tiến lên?"
+    },
+    "choices": [
+      {
+        "en": "A strong wind from the exhaust pipe",
+        "vi": "Luồng gió mạnh từ ống xả"
+      },
+      {
+        "en": "A very big spring under the seat",
+        "vi": "Một cái lò xo rất to dưới ghế"
+      },
+      {
+        "en": "Many small fires inside the engine",
+        "vi": "Nhiều đám cháy nhỏ trong động cơ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Each little fire makes hot gas. The gas needs room and pushes a metal part away.",
+      "vi": "Mỗi đám cháy nhỏ tạo ra khí nóng. Khí cần chỗ nên đẩy một bộ phận kim loại đi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Brrrm! What is happening under the hood?\n\nThe engine has thick metal tubes. In each one a piston goes up and down.\n\nA mist of gasoline and air comes in. The piston squeezes it. Then there is a spark, and bang! The mist burns in a flash. The hot gas pushes the piston down hard.\n\nThis pushing turns a rod, and the rod turns the wheels. Bang, bang, bang, a hundred times a second!\n\nAt the end, exhaust comes out at the back. It is poisonous. So never play near a running engine.",
+      "explorer": "When you ride a bicycle, your legs go up and down, and the wheels go round. An engine does the same, only its \"legs\" are pistons.\n\nEach piston works in four steps. First it goes down and sucks in air with fine drops of gasoline. Second, it goes up and squeezes everything together. Third, a spark lights the mixture, and the hot gas throws the piston down. Fourth, it goes up again and pushes out the burned gas. Then everything starts over.\n\nOnly the third step gives power. That is why most cars have several pistons that take turns.\n\nAt 3,000 turns a minute, four pistons make 100 little explosions every second. You do not hear them one by one, just a hum.\n\nExhaust contains a poisonous gas that nobody can smell. For this reason an engine must never run in a closed garage.",
+      "adult": "In a steam engine, the fire burns outside the cylinder. In 1860 Étienne Lenoir in Paris had success with an engine in which gas burned inside. Nicolaus Otto in Cologne worked on the idea for years. In 1876 he and his colleagues finished an engine that first squeezed the mixture and then lit it. This rhythm in four strokes still drives most gasoline cars.\n\nIn 1886 Carl Benz presented a three-wheeled car in Mannheim. Hardly anybody wanted it. So in August 1888 his wife Bertha set out with two of her sons, without telling him. It was about 106 kilometers to Pforzheim. She cleaned a blocked fuel line with her hat pin, bought fuel in a pharmacy, and had a cobbler nail leather onto the worn brakes. On steep hills the boys had to push. The trip made the car known.\n\nGasoline carries a great deal of energy, but the engine wastes most of it. According to the American environmental agency, only 16 to 25 percent goes into moving the car. The rest is mainly heat.\n\nAnd there is the exhaust. Burning one liter of gasoline produces about 2.3 kilograms of carbon dioxide, although the liter itself weighs only about three quarters of a kilogram. That is no mistake: most of the weight is oxygen that the engine took from the air.",
+      "deep_dive": "Why does the mixture have to be squeezed at all? A gas that is burned in a small space becomes hotter and has farther to expand. It can therefore give more of its energy to the piston. The more strongly it is compressed, the better the engine uses the fuel.\n\nBut there is a limit. Squeezing also makes the mixture hot, and if it lights by itself too early, the pressure strikes the piston at the wrong moment. The engine knocks and can be damaged. That is why there are different grades of gasoline, which resist this to different degrees.\n\nRudolf Diesel turned the problem into a principle in the 1890s. His engine squeezes only air, and so strongly that it becomes very hot. The fuel is sprayed in afterward and catches fire without a spark. Such engines use their fuel especially well and drive trucks and ships.\n\nThe crankshaft turns the up and down into rotation. A piston gives power only during one of its four strokes, that is, once in every two turns. A heavy flywheel carries it through the other three. With several cylinders, the power strokes follow one another so closely that the engine runs smoothly.\n\nBecause it works well only within a certain range of speeds, there is a gearbox. It also needs cooling, oil against friction, and valves that open and close at exactly the right time, thousands of times a minute.\n\nExhaust from modern cars is far cleaner than it used to be. According to the American energy department, soot and nitrogen oxides fell by more than 99 percent within about thirty years. Catalytic converters contribute to this. Against carbon dioxide they do not help, because it is not dirt but the normal result of burning anything that contains carbon. It can be reduced only by burning less, or by driving with something else."
+    },
+    "vi": {
+      "kids": "Brừm! Chuyện gì đang xảy ra dưới nắp xe vậy?\n\nTrong động cơ có những ống kim loại dày. Trong mỗi ống, một pít-tông chạy lên chạy xuống, hơi giống cái bơm.\n\nMột làn sương gồm xăng và không khí đi vào. Pít-tông ép nó lại. Rồi một tia lửa lóe lên, và bùm! Làn sương cháy trong nháy mắt. Khí nóng đẩy mạnh pít-tông xuống.\n\nCú đẩy ấy làm quay một cái trục, và trục làm quay bánh xe. Bùm, bùm, bùm, một trăm lần mỗi giây!\n\nCuối cùng, khí thải bay ra ở phía sau. Khí ấy rất độc. Vì vậy đừng bao giờ chơi gần xe đang nổ máy nhé.",
+      "explorer": "Khi bạn đạp xe, chân bạn đi lên đi xuống, còn bánh xe thì quay tròn. Động cơ cũng làm như vậy, chỉ có điều \"chân\" của nó là các pít-tông.\n\nMỗi pít-tông làm việc theo bốn bước. Một, nó đi xuống và hút không khí lẫn những giọt xăng rất nhỏ vào. Hai, nó đi lên và ép tất cả lại. Ba, một tia lửa đốt hỗn hợp, và khí nóng hất pít-tông xuống. Bốn, nó lại đi lên và đẩy khí đã cháy ra ngoài. Rồi mọi thứ bắt đầu lại.\n\nChỉ bước thứ ba mới sinh ra lực. Vì vậy phần lớn ô tô có vài pít-tông thay phiên nhau.\n\nKhi máy quay 3.000 vòng mỗi phút, bốn pít-tông tạo ra 100 vụ nổ nhỏ mỗi giây. Bạn không nghe được từng tiếng mà chỉ nghe tiếng rền.\n\nKhí thải có một chất khí độc mà không ai ngửi thấy được. Vì thế tuyệt đối không được nổ máy xe trong nhà để xe đóng kín.",
+      "adult": "Trong động cơ hơi nước, lửa cháy ở bên ngoài xi lanh. Năm 1860, Étienne Lenoir ở Paris thành công với loại động cơ có khí cháy ngay bên trong. Nicolaus Otto ở Köln nghiên cứu ý tưởng này suốt nhiều năm. Năm 1876, ông và các cộng sự hoàn thành động cơ ép hỗn hợp lại trước rồi mới đốt. Nhịp làm việc bốn kì ấy đến nay vẫn chạy phần lớn ô tô dùng xăng.\n\nNăm 1886, Carl Benz giới thiệu chiếc xe ba bánh ở Mannheim. Hầu như chẳng ai muốn mua. Thế là tháng 8 năm 1888, vợ ông là Bertha lên đường cùng hai con trai mà không báo cho chồng. Đường đến Pforzheim dài khoảng 106 kilômét. Bà dùng ghim cài mũ thông ống dẫn nhiên liệu bị tắc, mua nhiên liệu ở hiệu thuốc, và nhờ thợ giày đóng da lên bộ phanh đã mòn. Gặp dốc đứng, hai cậu con trai phải xuống đẩy. Chuyến đi khiến chiếc xe trở nên nổi tiếng.\n\nXăng chứa rất nhiều năng lượng, nhưng động cơ lãng phí phần lớn. Theo Cơ quan Bảo vệ Môi trường Mỹ, chỉ 16 đến 25 phần trăm được dùng để đẩy xe đi. Phần còn lại chủ yếu là nhiệt.\n\nRồi còn khí thải. Đốt một lít xăng sinh ra khoảng 2,3 kilôgam khí cacbonic, dù bản thân lít xăng chỉ nặng chừng ba phần tư kilôgam. Không có gì nhầm lẫn ở đây: phần lớn khối lượng ấy là oxy mà động cơ lấy từ không khí.",
+      "deep_dive": "Vì sao phải ép hỗn hợp lại? Khí cháy trong khoảng không gian nhỏ sẽ nóng hơn và có thể giãn ra được nhiều hơn. Nhờ vậy nó trao được nhiều năng lượng hơn cho pít-tông. Ép càng mạnh, động cơ càng tận dụng nhiên liệu tốt.\n\nNhưng có một giới hạn. Ép cũng làm hỗn hợp nóng lên, và nếu nó tự bốc cháy quá sớm, áp suất sẽ đánh vào pít-tông sai thời điểm. Động cơ kêu gõ lách cách và có thể bị hỏng. Vì vậy có nhiều loại xăng khác nhau, với khả năng chống hiện tượng này khác nhau.\n\nTrong thập niên 1890, Rudolf Diesel biến vấn đề ấy thành nguyên lí. Động cơ của ông chỉ ép không khí, và ép mạnh đến mức không khí rất nóng. Sau đó nhiên liệu mới được phun vào và tự bốc cháy mà không cần tia lửa. Loại động cơ này tận dụng nhiên liệu đặc biệt tốt, được dùng cho xe tải và tàu thủy.\n\nTrục khuỷu biến chuyển động lên xuống thành chuyển động quay. Pít-tông chỉ sinh lực ở một trong bốn kì, tức là cứ hai vòng quay mới có một lần. Một bánh đà nặng giúp nó đi qua ba kì còn lại. Khi có nhiều xi lanh, các kì sinh lực nối nhau sát đến mức động cơ chạy êm.\n\nVì chỉ làm việc tốt trong một khoảng tốc độ nhất định, động cơ cần có hộp số. Nó còn cần làm mát, cần dầu để giảm ma sát, và cần các van đóng mở thật đúng lúc, hàng nghìn lần mỗi phút.\n\nKhí thải của ô tô hiện đại sạch hơn trước rất nhiều. Theo Bộ Năng lượng Mỹ, bồ hóng và các oxit nitơ đã giảm hơn 99 phần trăm trong khoảng ba mươi năm. Bộ chuyển đổi xúc tác góp phần vào việc này. Nhưng với khí cacbonic thì nó không giúp được, vì đó không phải chất bẩn mà là kết quả bình thường khi đốt bất cứ thứ gì có cacbon. Muốn giảm, chỉ có cách đốt ít đi, hoặc chạy xe bằng thứ khác."
+    }
+  },
+  "didYouKnow": {
+    "en": "On the first long car trip, in 1888, Bertha Benz fixed the engine with her hat pin!",
+    "vi": "Trong chuyến đi xa đầu tiên bằng ô tô, năm 1888, bà Bertha Benz đã sửa máy bằng chiếc ghim cài mũ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "piston",
+        "vi": "pít-tông"
+      },
+      "meaning": {
+        "en": "A metal part that slides up and down in a tube.",
+        "vi": "Bộ phận kim loại trượt lên xuống trong ống."
+      }
+    },
+    {
+      "term": {
+        "en": "spark",
+        "vi": "tia lửa"
+      },
+      "meaning": {
+        "en": "A tiny, hot flash of light.",
+        "vi": "Đốm sáng nhỏ xíu và rất nóng."
+      }
+    },
+    {
+      "term": {
+        "en": "exhaust",
+        "vi": "khí thải"
+      },
+      "meaning": {
+        "en": "The used gas that comes out of an engine.",
+        "vi": "Khí đã dùng thoát ra khỏi động cơ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What lights the mist of gasoline and air?",
+        "vi": "Thứ gì đốt cháy làn sương xăng và không khí?"
+      },
+      "choices": [
+        {
+          "en": "A spark",
+          "vi": "Một tia lửa"
+        },
+        {
+          "en": "A candle",
+          "vi": "Một ngọn nến"
+        },
+        {
+          "en": "The hot sun",
+          "vi": "Mặt trời nóng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The spark comes at just the right moment, when the piston has squeezed the mist.",
+        "vi": "Tia lửa đến đúng lúc pít-tông vừa ép làn sương lại."
+      }
+    },
+    {
+      "question": {
+        "en": "Why must you not play near a running engine?",
+        "vi": "Vì sao không được chơi gần xe đang nổ máy?"
+      },
+      "choices": [
+        {
+          "en": "Because the engine is sleeping",
+          "vi": "Vì động cơ đang ngủ"
+        },
+        {
+          "en": "Because the exhaust is poisonous",
+          "vi": "Vì khí thải rất độc"
+        },
+        {
+          "en": "Because you would make it far too cold",
+          "vi": "Vì bạn sẽ làm nó lạnh quá mức"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Exhaust contains gases that make you ill, even if you do not smell them.",
+        "vi": "Khí thải có những chất khí làm bạn bị bệnh, dù bạn không ngửi thấy."
+      }
+    }
+  ],
+  "related": [
+    "how-electric-cars-drive",
+    "how-steam-engines-changed-work",
+    "how-gears-work",
+    "how-brakes-stop-you"
+  ],
+  "sources": [
+    {
+      "title": "US Department of Energy: Internal combustion engine basics",
+      "url": "https://www.energy.gov/eere/vehicles/articles/internal-combustion-engine-basics"
+    },
+    {
+      "title": "EPA: Greenhouse gas emissions from a typical passenger vehicle",
+      "url": "https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle"
+    },
+    {
+      "title": "EPA: Electric vehicle myths",
+      "url": "https://www.epa.gov/greenvehicles/electric-vehicle-myths"
+    },
+    {
+      "title": "EPA: Carbon monoxide",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-air-quality"
+    },
+    {
+      "title": "Wikipedia: Four-stroke engine",
+      "url": "https://en.wikipedia.org/wiki/Four-stroke_engine"
+    },
+    {
+      "title": "Wikipedia: Nicolaus Otto",
+      "url": "https://en.wikipedia.org/wiki/Nicolaus_Otto"
+    },
+    {
+      "title": "Wikipedia: Bertha Benz",
+      "url": "https://en.wikipedia.org/wiki/Bertha_Benz"
+    },
+    {
+      "title": "Wikipedia: Diesel engine",
+      "url": "https://en.wikipedia.org/wiki/Diesel_engine"
+    }
+  ]
+}
