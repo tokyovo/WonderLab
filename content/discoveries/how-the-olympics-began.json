@@ -1,0 +1,183 @@
+{
+  "slug": "how-the-olympics-began",
+  "category": "history",
+  "color": "sky",
+  "icon": "🏃",
+  "title": {
+    "en": "How the Olympics Began",
+    "vi": "Thế vận hội bắt đầu ra sao?"
+  },
+  "hook": {
+    "en": "The oldest list of winners starts with a man who had quite an ordinary job.",
+    "vi": "Danh sách người thắng cuộc cổ nhất mở đầu bằng một người làm nghề rất bình thường."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The ancient stadium of Olympia in Greece: a long clay track with a stone starting line between green slopes",
+      "vi": "Sân vận động cổ ở Olympia, Hy Lạp: đường chạy dài bằng đất nện, có vạch xuất phát bằng đá, hai bên là bờ cỏ xanh"
+    },
+    "credit": "dronepicr",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Olympia_Stadium_in_Greece_(51224128585).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Koroibos is the first Olympic winner whose name we know. What was his job, as the story goes?",
+      "vi": "Koroibos là người thắng Olympic đầu tiên mà ta biết tên. Theo lời kể, ông làm nghề gì?"
+    },
+    "choices": [
+      {
+        "en": "He was a soldier",
+        "vi": "Ông là người lính"
+      },
+      {
+        "en": "He was a cook",
+        "vi": "Ông là đầu bếp"
+      },
+      {
+        "en": "He was a prince",
+        "vi": "Ông là hoàng tử"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Old Greek writers say that a cook from the nearby town of Elis won the race.",
+      "vi": "Các tác giả Hy Lạp xưa kể rằng một đầu bếp ở thành Elis gần đó đã thắng cuộc chạy."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago in Greece, people met every four years at a place called Olympia. They came to honor Zeus, their highest god.\n\nAt first there was only one contest: a short, fast race! The runners dashed along the track once, and it was over. Old stories say that a cook named Koroibos won.\n\nThere was no gold medal. The winner got a wreath made of olive leaves. But back home he was a hero.\n\nLater more sports were added, such as wrestling, jumping and chariot races.",
+      "explorer": "The race was called the stadion. It was about 192 meters long, one length of the track. Our word \"stadium\" comes from it.\n\nAccording to tradition, Koroibos won in the year 776 BC. For a long time nothing but the sprint was on the program. Then came longer races, wrestling, boxing, chariot races, and the pentathlon with five sports: running, long jump, discus, javelin and wrestling.\n\nMessengers traveled through Greece before the games and announced a truce. People often think that all wars stopped then. That is not quite right. The truce was meant to let athletes and visitors travel safely.\n\nOnly free Greek men and boys could compete. Girls had a race of their own at Olympia, in honor of the goddess Hera. Yet women could become Olympic winners. The first was Cynisca, a princess from Sparta. Her horses won the chariot race, and the prize went to the owner, not the driver.",
+      "adult": "How did it really begin? The Greeks told different tales. In one, a hero named Heracles raced with his brothers. In another, young Pelops won a chariot race against a king. None of these is history. They show, however, that the games were a religious feast from the start. Sacrifices to Zeus were at least as important as sport.\n\nThe year 776 BC is found in many books, but it stands on shaky ground. It comes from a list of winners that a man named Hippias put together more than three hundred years later. The oldest names on it are doubtful. Historians who have studied the lists trust them only from the 500s BC on. Some experts think that big games started only around 700 BC. Others point to bronze tripods found at Olympia, perhaps early prizes, and believe that the contests are older than tradition says.\n\nThe athletes ran and wrestled naked. The Greeks were proud of this custom, which seemed strange to other peoples. Why they did it, they did not know for sure themselves. One story says that a runner lost his loincloth and won.\n\nCheating happened as well. Athletes had to swear to Zeus that they would play fair. Those who were caught had to pay, and statues of Zeus were put up with the money.",
+      "deep_dive": "For the Greeks the games were also a calendar. Every city had its own way of counting years, which was confusing. So historians began to say, for example, \"in the third year of the 80th Olympiad\". An Olympiad was the four years from one festival to the next. That is one reason why the lists of winners were kept so carefully, and why later scholars tried hard to fill in the beginning.\n\nWhen did it all end? One usually reads that the Roman emperor Theodosius banned the games in 393 AD because they honored the old gods. That is the date of the last games for which there is a written record. Finds suggest, though, that some contests went on after that. The end may have come only under his grandson, Theodosius II, when the temple of Zeus burned down. Earthquakes shook the place later, and in time it disappeared under as much as eight meters of mud and sand. Whether rivers or huge waves from the sea brought them is still debated.\n\nIn 1896 the games were revived in Athens. The founder, Pierre de Coubertin, admired ancient Greece, but he and others changed a lot. The five rings date from 1913. The marathon was a new idea in 1896, and the torch relay was first run in 1936. Medals of gold, silver and bronze for the first three places came in 1904. In Olympia only the winner counted. For second place there was nothing.\n\nAnd the old spirit of fairness? Even then it had its limits. In the year 67 the Roman emperor Nero took part in the chariot race. He fell out of his chariot and did not reach the finish, yet the judges declared him the winner. After his death the result was struck from the list."
+    },
+    "vi": {
+      "kids": "Ngày xưa ở Hy Lạp, cứ bốn năm một lần, mọi người lại tụ họp ở một nơi tên là Olympia. Họ đến để tôn vinh Zeus, vị thần cao nhất của họ.\n\nLúc đầu chỉ có một môn thi: chạy một đoạn ngắn thật nhanh! Người chạy lao một mạch dọc đường đua là xong. Chuyện xưa kể rằng một đầu bếp tên Koroibos đã thắng.\n\nKhông có huy chương vàng đâu. Người thắng được đội vòng lá ô liu. Nhưng về đến quê nhà, ông là người hùng.\n\nVề sau có thêm nhiều môn khác như vật, nhảy xa và đua xe ngựa.",
+      "explorer": "Cuộc chạy ấy tên là stadion. Nó dài khoảng 192 mét, đúng bằng chiều dài đường chạy. Từ \"stadium\" trong tiếng Anh, nghĩa là sân vận động, bắt nguồn từ đó.\n\nTheo truyền thống, Koroibos thắng vào năm 776 trước Công nguyên. Suốt một thời gian dài, chương trình chỉ có mỗi môn chạy ngắn. Rồi mới có các cuộc chạy dài hơn, môn vật, quyền Anh, đua xe ngựa và năm môn phối hợp gồm chạy, nhảy xa, ném đĩa, ném lao và vật.\n\nTrước đại hội, sứ giả đi khắp Hy Lạp để loan báo lệnh đình chiến. Nhiều người tưởng rằng mọi cuộc chiến đều dừng lại lúc đó. Không hẳn vậy. Lệnh này nhằm giúp vận động viên và khách xem đi lại an toàn.\n\nChỉ đàn ông và con trai Hy Lạp tự do mới được thi. Các cô gái có cuộc chạy riêng ở Olympia để tôn vinh nữ thần Hera. Vậy mà vẫn có phụ nữ thắng ở Olympic. Người đầu tiên là Cynisca, công chúa xứ Sparta. Ngựa của bà về nhất trong cuộc đua xe, mà giải thưởng thì trao cho chủ ngựa chứ không trao cho người đánh xe.",
+      "adult": "Thật ra đại hội bắt đầu thế nào? Người Hy Lạp kể nhiều chuyện khác nhau. Chuyện này nói người anh hùng Heracles chạy đua với các em trai. Chuyện kia nói chàng Pelops thắng một nhà vua trong cuộc đua xe ngựa. Không chuyện nào là lịch sử. Nhưng chúng cho thấy ngay từ đầu, đại hội là một lễ hội tôn giáo. Việc dâng lễ vật cho thần Zeus quan trọng ít nhất cũng bằng thể thao.\n\nNăm 776 trước Công nguyên có trong rất nhiều sách, nhưng cơ sở của nó khá lung lay. Con số này lấy từ danh sách người thắng cuộc do ông Hippias soạn ra hơn ba trăm năm sau đó. Những cái tên cổ nhất trong đó rất đáng ngờ. Các nhà sử học nghiên cứu danh sách này chỉ tin vào nó từ thế kỷ 6 trước Công nguyên trở đi. Một số chuyên gia cho rằng các đại hội lớn chỉ bắt đầu vào khoảng năm 700 trước Công nguyên. Số khác chỉ vào những chiếc vạc ba chân bằng đồng thanh tìm thấy ở Olympia, có thể là giải thưởng thời đầu, và tin rằng các cuộc thi còn cổ hơn lời kể.\n\nCác vận động viên chạy và vật mà không mặc quần áo. Người Hy Lạp tự hào về phong tục này, còn các dân tộc khác thì thấy lạ lùng. Vì sao có phong tục ấy, chính họ cũng không biết chắc. Có chuyện kể rằng một người chạy bị tuột khố rồi thắng cuộc.\n\nGian lận cũng có. Vận động viên phải thề trước thần Zeus rằng sẽ thi đấu công bằng. Ai bị bắt quả tang thì phải nộp phạt, và tiền ấy dùng để dựng tượng thần Zeus.",
+      "deep_dive": "Với người Hy Lạp, đại hội còn là một cuốn lịch. Mỗi thành phố có cách đếm năm riêng, nên rất rối. Vì vậy các nhà sử học bắt đầu ghi, chẳng hạn, \"năm thứ ba của kỳ Olympiad thứ 80\". Một Olympiad là khoảng bốn năm từ lễ hội này đến lễ hội sau. Đó là một lý do khiến danh sách người thắng cuộc được giữ gìn kỹ đến thế, và khiến các học giả đời sau cố điền cho đủ phần mở đầu.\n\nMọi chuyện kết thúc khi nào? Ta thường đọc thấy rằng hoàng đế La Mã Theodosius cấm đại hội vào năm 393 vì nó tôn vinh các vị thần cũ. Đó là năm của kỳ đại hội cuối cùng còn được ghi chép. Tuy nhiên, các hiện vật cho thấy vài cuộc thi vẫn tiếp tục sau đó. Có thể mãi đến thời cháu nội ông là Theodosius II, khi đền thờ Zeus bị cháy, đại hội mới thật sự chấm dứt. Về sau, nơi này bị động đất tàn phá, rồi dần biến mất dưới lớp bùn cát dày có chỗ tới tám mét. Bùn cát do sông hay do sóng thần mang đến thì vẫn còn tranh luận.\n\nNăm 1896, đại hội được khôi phục ở Athens. Người sáng lập, Pierre de Coubertin, rất ngưỡng mộ Hy Lạp cổ đại, nhưng ông và những người khác đã thay đổi nhiều thứ. Năm vòng tròn có từ năm 1913. Cuộc chạy marathon là ý tưởng mới của năm 1896, còn lễ rước đuốc lần đầu diễn ra năm 1936. Huy chương vàng, bạc, đồng cho ba người đứng đầu có từ năm 1904. Ở Olympia ngày xưa, chỉ người thắng mới được tính. Về nhì thì chẳng được gì.\n\nCòn tinh thần công bằng ngày xưa thì sao? Ngay thời ấy, nó cũng có giới hạn. Năm 67, hoàng đế La Mã Nero tham gia cuộc đua xe ngựa. Ông ngã khỏi xe và không về tới đích, vậy mà trọng tài vẫn tuyên bố ông thắng. Sau khi ông chết, kết quả ấy bị xóa khỏi danh sách."
+    }
+  },
+  "didYouKnow": {
+    "en": "The winners at ancient Olympia did not get medals. They got a wreath of olive leaves, and nobody got a prize for second place.",
+    "vi": "Người thắng ở Olympia ngày xưa không được huy chương. Họ được đội vòng lá ô liu, còn người về nhì thì không có giải gì."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "wreath",
+        "vi": "vòng lá"
+      },
+      "meaning": {
+        "en": "A ring of leaves or flowers that is worn on the head.",
+        "vi": "Vòng kết bằng lá hoặc hoa để đội lên đầu."
+      }
+    },
+    {
+      "term": {
+        "en": "truce",
+        "vi": "đình chiến"
+      },
+      "meaning": {
+        "en": "A time when people agree not to fight.",
+        "vi": "Khoảng thời gian các bên đồng ý không đánh nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "Olympiad",
+        "vi": "kỳ Olympiad"
+      },
+      "meaning": {
+        "en": "The four years from one Olympic festival to the next.",
+        "vi": "Khoảng bốn năm giữa hai kỳ đại hội."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did a winner at ancient Olympia get?",
+        "vi": "Người thắng ở Olympia ngày xưa được gì?"
+      },
+      "choices": [
+        {
+          "en": "A bag of silver coins",
+          "vi": "Một túi đầy tiền bạc"
+        },
+        {
+          "en": "A big shiny gold cup",
+          "vi": "Chiếc cúp vàng sáng bóng"
+        },
+        {
+          "en": "A wreath of olive leaves",
+          "vi": "Vòng lá ô liu"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The leaves came from the olive tree. Being the winner was the real honor.",
+        "vi": "Vòng được kết từ lá cây ô liu. Vinh dự lớn nhất chính là được làm người thắng cuộc."
+      }
+    },
+    {
+      "question": {
+        "en": "What was the only contest at first?",
+        "vi": "Lúc đầu chỉ có môn thi nào?"
+      },
+      "choices": [
+        {
+          "en": "A short, fast race",
+          "vi": "Chạy ngắn thật nhanh"
+        },
+        {
+          "en": "A swimming race",
+          "vi": "Bơi đua dưới nước"
+        },
+        {
+          "en": "A game with a ball",
+          "vi": "Trò chơi với bóng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The runners dashed along the track once. More sports were added later.",
+        "vi": "Người chạy lao một mạch dọc đường đua. Các môn khác mãi sau mới có."
+      }
+    }
+  ],
+  "related": [
+    "how-the-parthenon-tricks-eyes",
+    "how-greek-theaters-carried-sound",
+    "who-was-alexander-the-great",
+    "great-pyramid"
+  ],
+  "sources": [
+    {
+      "title": "University of California, Irvine: The Olympics, then and now",
+      "url": "https://www.humanities.uci.edu/news/olympics-then-and-now"
+    },
+    {
+      "title": "International Olympic Committee: What is the origin of the Olympic Games?",
+      "url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-origin-of-the-olympic-games"
+    },
+    {
+      "title": "Tufts University, Perseus: When did the ancient games begin and when did they end?",
+      "url": "https://www.perseus.tufts.edu/Olympics/faq11.html"
+    },
+    {
+      "title": "Penn Museum, Expedition: Boycotts, Bribes and Fines",
+      "url": "https://www.penn.museum/sites/expedition/boycotts-bribes-and-fines/"
+    },
+    {
+      "title": "History.com: The Olympic Games",
+      "url": "https://www.history.com/articles/olympic-games"
+    },
+    {
+      "title": "Wikipedia: Ancient Olympic Games",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+    }
+  ]
+}

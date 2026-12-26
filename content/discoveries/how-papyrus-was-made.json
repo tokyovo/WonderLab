@@ -1,0 +1,179 @@
+{
+  "slug": "how-papyrus-was-made",
+  "category": "history",
+  "color": "forest",
+  "icon": "📜",
+  "title": {
+    "en": "How Papyrus Was Made",
+    "vi": "Giấy papyrus được làm ra thế nào?"
+  },
+  "hook": {
+    "en": "Before paper, people in Egypt wrote on a water plant taller than a house door.",
+    "vi": "Trước khi có giấy, người Ai Cập viết lên một loài cây nước cao hơn cả cánh cửa nhà."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Painting from an Egyptian tomb: one man carries a bundle of papyrus stems, another sits and peels one. A modern artist copied it.",
+      "vi": "Tranh trong một ngôi mộ Ai Cập: một người vác bó thân cây papyrus, người kia ngồi bóc vỏ. Một họa sĩ thời nay đã chép lại tranh này."
+    },
+    "credit": "Hugh R. Hopgood, The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/544592"
+  },
+  "guess": {
+    "question": {
+      "en": "A papyrus sheet is made of many thin plant strips. What holds them together?",
+      "vi": "Một tờ papyrus gồm nhiều dải cây mỏng. Thứ gì giữ chúng dính với nhau?"
+    },
+    "choices": [
+      {
+        "en": "Honey from wild bees",
+        "vi": "Mật của ong rừng"
+      },
+      {
+        "en": "The plant's own juice",
+        "vi": "Nhựa của chính cây đó"
+      },
+      {
+        "en": "Hundreds of tiny stitches",
+        "vi": "Hàng trăm mũi khâu tí hon"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Pressed together while still wet, the strips stick to each other. The juice inside the stem works like glue.",
+      "vi": "Khi ép lúc còn ướt, các dải cây dính chặt vào nhau. Nhựa trong thân cây có tác dụng như keo."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, people in Egypt had no paper. They made their own writing sheets from papyrus, a tall plant that grows in water.\n\nFirst they peeled the green stem. Inside it is white and soft. They cut this into thin strips.\n\nThey laid the strips side by side. Then they put a second layer across the first one, and pressed hard. The plant's own juice made the strips stick together.\n\nWhen the sheet was dry, it was ready to write on!",
+      "explorer": "Papyrus is a water plant with stems that can grow four or five meters tall. In ancient Egypt it stood thick along the Nile, and people used nearly all of it. They made boats, baskets, sandals and rope, and they even ate parts of it.\n\nFor a writing sheet only the soft inside of the stem was good enough. Workers cut it into thin strips and laid them out in two layers, one going across the other. Then they pressed the damp layers until they stuck. The sheet was dried and rubbed smooth with a stone.\n\nAbout twenty sheets, pasted edge to edge, made a roll. Scribes wrote on it with a rush stem that they had chewed into a small brush. Their black ink was soot mixed with water and plant gum.\n\nLook at a papyrus closely and you can see the crossed lines of the plant!",
+      "adult": "The oldest papyri with writing that we know of are about 4,500 years old. They were found in 2013 near the Red Sea. One is the logbook of Merer, who led a crew of about forty boatmen. It lists how they carried blocks of limestone to Giza, where the Great Pyramid was being built. An even older piece of papyrus lay in a wooden box in a tomb at Saqqara.\n\nEgyptians wrote mostly on papyrus for over three thousand years, and ships carried it all around the Mediterranean. It was fairly cheap, but it had weak points. It cracked when folded, so long texts were kept as rolls. In damp places it grew moldy. That is why most of the papyri we have come from the dry sand of Egypt.\n\nTwo rivals slowly pushed it aside. Parchment, made from animal skin, lasted longer in damp places, and it did not depend on one plant from one country. From about 300 AD on, the most important books were made of parchment. Later the Islamic world brought in paper, which cost less. Some people held on for a long time. The popes still used papyrus for some letters in the eleventh century.\n\nOne trace is left in our own language: the English word \"paper\" comes from \"papyrus\".",
+      "deep_dive": "We do not know the exact recipe of the ancient Egyptians. Tomb paintings show parts of the work, and the Roman writer Pliny described it in the first century AD. But that was the Roman age, thousands of years after the first papyrus. So researchers test ideas by making sheets themselves.\n\nSome points are still open. Were the stems sliced into strips, or was the inside peeled off in one long ribbon, like unrolling a carpet? Both have been suggested. Were the strips soaked for days first, or only kept damp? Soaking seems to help them stick, but nobody can prove that it was done. Most descriptions say that the plant's juice was the only glue inside a sheet. Others think that a paste may have been used as well. Between the sheets of a roll, paste was certainly used.\n\nWe know more about quality. Pliny lists several grades. The finest sheets were about 25 centimeters wide, smooth and white. The worst were narrow and rough, and were used for wrapping.\n\nPapyrus can last for thousands of years if it stays dry, or if something strange happens to it. In 79 AD, Mount Vesuvius buried a villa with a library in the Roman town of Herculaneum. The heat turned about 1,800 scrolls and pieces into black lumps of carbon. For centuries, opening them meant destroying them. In June 2026 a team announced that it had read all the surviving text of one rolled scroll without touching its pages. They scanned it with strong X-rays, flattened the pages in a computer, and trained software to find the faint ink. It is a work about how to live well, probably from the Stoic school. Only the lower part of about twenty columns is left. Hundreds of other rolls are still closed."
+    },
+    "vi": {
+      "kids": "Ngày xưa, người Ai Cập chưa có giấy. Họ tự làm tờ để viết từ cây papyrus, một loài cây cao mọc dưới nước.\n\nĐầu tiên, họ bóc lớp vỏ xanh của thân cây. Bên trong là phần ruột trắng và mềm. Họ cắt ruột cây thành những dải mỏng.\n\nHọ xếp các dải cạnh nhau. Rồi họ đặt lớp thứ hai nằm ngang lên lớp thứ nhất và ép thật mạnh. Nhựa của chính cây làm các dải dính vào nhau.\n\nTờ papyrus khô rồi là viết được ngay!",
+      "explorer": "Papyrus, còn gọi là cây cói giấy, là loài cây nước có thân cao tới bốn, năm mét. Ở Ai Cập cổ đại, nó mọc dày ven sông Nin, và người ta dùng gần như mọi phần của cây. Họ đóng thuyền, đan giỏ, làm dép, bện dây, thậm chí còn ăn được vài phần.\n\nMuốn làm tờ để viết thì chỉ dùng được phần ruột mềm của thân. Người thợ cắt ruột thành dải mỏng, xếp thành hai lớp, lớp nọ nằm ngang lớp kia. Sau đó họ ép hai lớp còn ẩm cho đến khi dính chặt. Tờ papyrus được phơi khô rồi mài nhẵn bằng một viên đá.\n\nKhoảng hai mươi tờ dán nối mép vào nhau thì thành một cuộn. Người chép chữ viết bằng một cọng cói đã nhai cho tơi ra như cây cọ nhỏ. Mực đen là muội than trộn với nước và nhựa cây.\n\nNhìn thật gần một tờ papyrus, bạn sẽ thấy những đường sợi đan chéo của cây!",
+      "adult": "Những tờ papyrus có chữ cổ nhất mà ta biết đã khoảng 4.500 năm tuổi. Chúng được tìm thấy năm 2013 ở gần Biển Đỏ. Trong đó có cuốn sổ ghi chép của Merer, người chỉ huy một đội khoảng bốn mươi thợ thuyền. Sổ ghi lại việc họ chở những khối đá vôi tới Giza, nơi Đại Kim tự tháp đang được xây. Một mẩu papyrus còn cổ hơn nữa nằm trong chiếc hộp gỗ ở một ngôi mộ tại Saqqara.\n\nSuốt hơn ba nghìn năm, papyrus là vật liệu viết chính của Ai Cập và được chở đi khắp vùng Địa Trung Hải. Nó khá rẻ, nhưng cũng có nhược điểm. Gấp lại thì nó nứt, nên những văn bản dài phải để thành cuộn. Ở nơi ẩm, nó bị mốc. Vì vậy phần lớn papyrus còn đến nay được tìm thấy trong cát khô của Ai Cập.\n\nRồi hai đối thủ dần đẩy lùi nó. Giấy da làm từ da thú chịu ẩm tốt hơn và không phụ thuộc vào một loài cây của một xứ sở. Từ khoảng năm 300 trở đi, những cuốn sách quan trọng nhất được làm bằng giấy da. Về sau, thế giới Hồi giáo mang đến loại giấy rẻ hơn. Có người vẫn giữ thói quen cũ rất lâu. Đến thế kỷ 11, các giáo hoàng còn dùng papyrus cho một số bức thư.\n\nNgày nay, dấu vết của nó còn nằm trong tiếng Anh: từ \"paper\", nghĩa là giấy, bắt nguồn từ \"papyrus\".",
+      "deep_dive": "Ta không biết chính xác công thức của người Ai Cập cổ. Tranh trong các ngôi mộ cho thấy vài công đoạn, và nhà văn La Mã Pliny đã mô tả cách làm vào thế kỷ 1. Nhưng đó đã là thời La Mã, hàng nghìn năm sau tờ papyrus đầu tiên. Vì thế các nhà nghiên cứu phải tự tay làm thử để kiểm tra từng giả thuyết.\n\nMột số điểm vẫn còn bỏ ngỏ. Người xưa thái thân cây thành dải, hay lóc phần ruột ra thành một băng dài như trải một tấm thảm cuộn? Cả hai cách đều đã được nêu ra. Các dải có được ngâm nhiều ngày không, hay chỉ cần giữ ẩm? Ngâm nước có vẻ giúp chúng dính tốt hơn, nhưng không ai chứng minh được người xưa đã làm thế. Phần lớn tài liệu viết rằng nhựa cây là chất keo duy nhất bên trong một tờ. Có người lại cho rằng có thể họ dùng thêm hồ dán. Còn giữa các tờ của một cuộn thì chắc chắn có hồ.\n\nVề chất lượng thì ta biết rõ hơn. Pliny kể ra nhiều hạng. Hạng tốt nhất rộng khoảng 25 xentimét, trắng và mịn. Hạng kém nhất vừa hẹp vừa thô, chỉ dùng để gói đồ.\n\nPapyrus có thể tồn tại hàng nghìn năm nếu luôn khô ráo, hoặc nếu gặp một chuyện lạ lùng. Năm 79, núi lửa Vesuvius chôn vùi một biệt thự có thư viện ở thị trấn La Mã Herculaneum. Sức nóng biến khoảng 1.800 cuộn và mảnh thành những cục than đen. Suốt nhiều thế kỷ, mở chúng ra nghĩa là phá hủy chúng. Tháng 6 năm 2026, một nhóm nghiên cứu thông báo đã đọc được toàn bộ phần chữ còn sót lại của một cuộn chưa mở mà không hề chạm vào trang nào. Họ chụp nó bằng tia X mạnh, trải phẳng các trang trong máy tính, rồi huấn luyện phần mềm tìm những vết mực rất mờ. Đó là một tác phẩm bàn về cách sống tốt, có lẽ thuộc trường phái Khắc kỷ. Cuộn này chỉ còn phần dưới của khoảng hai mươi cột chữ. Hàng trăm cuộn khác vẫn đang đóng kín."
+    }
+  },
+  "didYouKnow": {
+    "en": "The English word \"paper\" comes from \"papyrus\". But real paper is made in a different way: plant fibers are mashed in water first.",
+    "vi": "Từ \"paper\" trong tiếng Anh, nghĩa là giấy, bắt nguồn từ \"papyrus\". Nhưng giấy thật được làm theo cách khác: sợi cây phải được nghiền nát trong nước trước."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "papyrus",
+        "vi": "papyrus (cói giấy)"
+      },
+      "meaning": {
+        "en": "A tall water plant, and the writing sheets made from it.",
+        "vi": "Một loài cây cao mọc dưới nước, và cả tờ để viết làm từ cây đó."
+      }
+    },
+    {
+      "term": {
+        "en": "scribe",
+        "vi": "người chép chữ"
+      },
+      "meaning": {
+        "en": "Someone whose job was to read and write for others.",
+        "vi": "Người làm nghề đọc và viết cho người khác."
+      }
+    },
+    {
+      "term": {
+        "en": "scroll",
+        "vi": "cuộn sách"
+      },
+      "meaning": {
+        "en": "A long sheet that is rolled up instead of bound as a book.",
+        "vi": "Tờ dài được cuộn lại chứ không đóng thành quyển."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which part of the plant became the writing sheet?",
+        "vi": "Phần nào của cây trở thành tờ để viết?"
+      },
+      "choices": [
+        {
+          "en": "The soft inside of the stem",
+          "vi": "Phần ruột mềm của thân"
+        },
+        {
+          "en": "The big green leaves on top",
+          "vi": "Những chiếc lá to trên ngọn"
+        },
+        {
+          "en": "The roots under the water",
+          "vi": "Bộ rễ nằm dưới nước"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The green skin was peeled off. The white inside was cut into thin strips.",
+        "vi": "Lớp vỏ xanh được bóc đi. Phần ruột trắng được cắt thành dải mỏng."
+      }
+    },
+    {
+      "question": {
+        "en": "How were the two layers of strips laid?",
+        "vi": "Hai lớp dải cây được xếp thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Rolled up into little balls",
+          "vi": "Vo lại thành từng viên nhỏ"
+        },
+        {
+          "en": "Tied together in thick knots",
+          "vi": "Buộc với nhau thành nút dày"
+        },
+        {
+          "en": "One going across the other",
+          "vi": "Lớp nọ nằm ngang lớp kia"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The strips of the second layer lie across the first. Then both are pressed.",
+        "vi": "Các dải của lớp thứ hai nằm ngang lên lớp thứ nhất. Sau đó cả hai được ép lại."
+      }
+    }
+  ],
+  "related": [
+    "how-paper-was-invented",
+    "how-writing-began",
+    "great-pyramid",
+    "how-pompeii-was-buried"
+  ],
+  "sources": [
+    {
+      "title": "University of Michigan Papyrus Collection: Papyrus Making 101",
+      "url": "https://apps.lib.umich.edu/files/collections/papyrus/exhibits/papyrus_making/slides.html"
+    },
+    {
+      "title": "University of Michigan: Papyrus, the paper of the ancient world",
+      "url": "https://apps.lib.umich.edu/files/collections/papyrus/exhibits/diversity/papyrus.html"
+    },
+    {
+      "title": "Vesuvius Challenge: An entire Herculaneum scroll has been read (2026)",
+      "url": "https://scrollprize.org/firstscroll"
+    },
+    {
+      "title": "Wikipedia: Papyrus",
+      "url": "https://en.wikipedia.org/wiki/Papyrus"
+    },
+    {
+      "title": "Wikipedia: Diary of Merer",
+      "url": "https://en.wikipedia.org/wiki/Diary_of_Merer"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "the-antikythera-machine",
+  "category": "history",
+  "color": "night",
+  "icon": "⚙️",
+  "title": {
+    "en": "The Antikythera Machine",
+    "vi": "Cỗ máy Antikythera"
+  },
+  "hook": {
+    "en": "Divers brought up a green lump from an old wreck. Inside it were gear wheels.",
+    "vi": "Thợ lặn vớt lên một cục kim loại xanh từ con tàu đắm. Bên trong có bánh răng."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Largest piece of the Antikythera mechanism: green, corroded bronze with a big four-spoked gear wheel",
+      "vi": "Mảnh lớn nhất của cỗ máy Antikythera: đồng thanh bị gỉ xanh, có bánh răng lớn với bốn nan hoa"
+    },
+    "credit": "Marsyas, edited by Cornischong",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Mechanissem_w.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "The machine is about 2,100 years old. What was it for?",
+      "vi": "Cỗ máy này khoảng 2.100 năm tuổi. Nó dùng để làm gì?"
+    },
+    "choices": [
+      {
+        "en": "To steer the ship",
+        "vi": "Để lái con tàu"
+      },
+      {
+        "en": "To play music",
+        "vi": "Để phát ra tiếng nhạc"
+      },
+      {
+        "en": "To follow the sky",
+        "vi": "Để theo dõi bầu trời"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "You turned a handle, and pointers showed the Sun, the Moon and coming eclipses.",
+      "vi": "Khi quay tay cầm, các kim chỉ vị trí Mặt Trời, Mặt Trăng và những lần nhật thực, nguyệt thực sắp tới."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "More than 100 years ago, divers found an old shipwreck near the Greek island of Antikythera. It was full of statues, jewels and glass.\n\nThere was also an ugly green lump. Then someone noticed a gear wheel in it!\n\nIt was a machine for following the sky. You turned a handle, and the gears moved. Pointers showed where the Sun and the Moon were. The machine could even tell when an eclipse might come.\n\nIt is about as big as a shoebox.",
+      "explorer": "The machine was made of bronze and sat in a wooden case. Today it is broken into many pieces, which you can see in a museum in Athens. The pieces contain 30 gear wheels. The largest is 13 centimeters wide, and its teeth were cut by hand.\n\nOn the front, pointers moved around a circle with the signs of the zodiac. A little ball, half dark, turned to show the shape of the Moon. On the back were dials for the months and for eclipses. A small dial even showed which sports festivals were due that year, Olympia among them!\n\nThere was writing all over it, too, a kind of user's guide.\n\nAfter the ship sank, the knowledge seems to have been lost. We know of no other machine with so many gears until clockmakers in Europe built great astronomical clocks in the 1300s. That is why the find surprised everyone so much.",
+      "adult": "How do you look into a lump of metal without breaking it? With X-rays. In 2005 a team of researchers had the pieces scanned that way. The computer showed the inside layer by layer: hidden gears and faint writing under the crust. From this the team concluded that there were once at least 35 gears, five more than we can see today.\n\nThe secret of the machine is counting teeth. When a wheel with 20 teeth drives one with 40, the second turns half as fast. The Greek makers chose the numbers so that the pointers kept pace with the sky. For example, 235 months from new moon to new moon take almost exactly as long as 19 years. One spiral on the back has 235 sections for this reason.\n\nAnother spiral has 223 sections. After 223 of these months, a bit more than 18 years, eclipses repeat in a similar order. That rule was first found by sky watchers in Babylon.\n\nWho built the machine? No name is written on it. Some think of the island of Rhodes. Others thought of Archimedes' city, Syracuse, but a study from 2017 found that the calendar on the machine does not match that city. Even the date is debated. The museum says 150 to 100 BC, while some researchers favor about 200 BC. The ship went down later, around 70 to 60 BC.",
+      "deep_dive": "The cleverest part concerns the Moon. It does not move across the sky at an even speed, because its path is an ellipse. When it is closer to the Earth, it runs faster. The Greeks knew this from observation, though not the reason. In the machine, one gear drives another through a pin that slides in a slot. The two gears turn around slightly different points. So the pointer speeds up and slows down, just like the real Moon.\n\nMuch is still open. A large part of the machine is missing. Inscriptions mention the planets, but no gears for them have been identified for certain. In 2021 a team in London proposed a complete design with all five planets known at the time. It fits the surviving parts and texts, but it remains a model.\n\nThe outer ring on the front has a row of small holes. For a long time it was believed that there were 365 of them, one for each day of the year. Only part of the ring exists. In 2024 astronomers in Glasgow used statistics made for gravitational waves to work out the missing part. They got 354 or 355 holes, which fits a year of twelve moon months. Two other teams found similar numbers.\n\nDid the machine work at all? A computer study from 2025 found that the wheels would have jammed if they had really been as uneven as measured today. The authors themselves add a warning, however. After 2,000 years in the sea the metal is badly corroded. The original was probably more exact, because who would build something so complicated that did not run?\n\nThe machine can hardly have been the only one. The Roman writer Cicero tells of a sphere made by Archimedes that imitated the Sun, the Moon and the planets. Bronze was valuable and was usually melted down. This one was saved by a shipwreck."
+    },
+    "vi": {
+      "kids": "Hơn 100 năm trước, thợ lặn tìm thấy một xác tàu cổ gần đảo Antikythera của Hy Lạp. Trong tàu đầy tượng, trang sức và đồ thủy tinh.\n\nCó cả một cục kim loại xanh xấu xí. Rồi có người nhận ra trong đó có một bánh răng!\n\nĐó là cỗ máy để theo dõi bầu trời. Ta quay tay cầm thì các bánh răng chuyển động. Những chiếc kim chỉ xem Mặt Trời và Mặt Trăng đang ở đâu. Cỗ máy còn cho biết khi nào có thể xảy ra nhật thực hay nguyệt thực.\n\nNó chỉ to cỡ một hộp giày.",
+      "explorer": "Cỗ máy làm bằng đồng thanh, đặt trong một hộp gỗ. Ngày nay nó đã vỡ thành nhiều mảnh, và bạn có thể xem chúng ở một bảo tàng tại Athens. Các mảnh vỡ chứa 30 bánh răng. Chiếc lớn nhất rộng 13 xentimét, răng của nó được cắt bằng tay.\n\nỞ mặt trước, những chiếc kim quay quanh một vòng tròn có các cung hoàng đạo. Một quả cầu nhỏ, nửa tối nửa sáng, xoay để cho thấy hình dạng của Mặt Trăng. Mặt sau có các mặt số chỉ tháng và chỉ nhật thực, nguyệt thực. Một mặt số nhỏ còn cho biết năm ấy có những đại hội thể thao nào, trong đó có Olympia!\n\nKhắp cỗ máy còn có chữ khắc, giống như một bản hướng dẫn sử dụng.\n\nSau khi con tàu chìm, hiểu biết này dường như bị thất truyền. Ta không biết cỗ máy nào khác có nhiều bánh răng đến thế, mãi cho tới khi thợ đồng hồ châu Âu làm ra những chiếc đồng hồ thiên văn lớn vào thế kỷ 14. Vì vậy, phát hiện này khiến ai cũng kinh ngạc.",
+      "adult": "Làm sao nhìn vào bên trong một cục kim loại mà không phá vỡ nó? Hãy dùng tia X. Năm 2005, một nhóm nghiên cứu quét các mảnh vỡ theo cách đó. Máy tính cho thấy phần bên trong theo từng lớp: những bánh răng bị che khuất và những dòng chữ mờ dưới lớp gỉ. Từ đó, nhóm kết luận rằng ngày xưa có ít nhất 35 bánh răng, hơn số ta còn thấy ngày nay năm chiếc.\n\nBí mật của cỗ máy nằm ở việc đếm răng. Khi bánh răng 20 răng kéo bánh răng 40 răng, bánh thứ hai quay chậm bằng một nửa. Những người thợ Hy Lạp chọn số răng sao cho các kim đi đúng nhịp với bầu trời. Chẳng hạn, 235 tháng tính từ trăng non này đến trăng non kế tiếp dài gần đúng bằng 19 năm. Vì thế một đường xoắn ốc ở mặt sau được chia thành 235 ô.\n\nMột đường xoắn ốc khác có 223 ô. Sau 223 tháng như vậy, tức là hơn 18 năm một chút, nhật thực và nguyệt thực lặp lại theo thứ tự tương tự. Quy luật ấy do những người quan sát bầu trời ở Babylon tìm ra trước.\n\nAi đã làm ra cỗ máy? Trên đó không ghi tên ai. Có người nghĩ đến đảo Rhodes. Người khác từng nghĩ đến Syracuse, thành phố của Archimedes, nhưng một nghiên cứu năm 2017 cho thấy lịch trên cỗ máy không khớp với thành phố ấy. Ngay cả niên đại cũng còn tranh cãi. Bảo tàng ghi là 150 đến 100 trước Công nguyên, còn một số nhà nghiên cứu nghiêng về khoảng năm 200 trước Công nguyên. Con tàu thì chìm muộn hơn, vào khoảng năm 70 đến 60 trước Công nguyên.",
+      "deep_dive": "Phần khéo léo nhất liên quan đến Mặt Trăng. Mặt Trăng không đi trên bầu trời với tốc độ đều, vì đường đi của nó là hình elip. Khi ở gần Trái Đất hơn, nó chạy nhanh hơn. Người Hy Lạp biết điều này nhờ quan sát, dù chưa biết nguyên nhân. Trong cỗ máy, một bánh răng kéo một bánh răng khác bằng cái chốt trượt trong một khe. Hai bánh răng quay quanh hai điểm hơi lệch nhau. Nhờ thế, chiếc kim lúc nhanh lúc chậm, y như Mặt Trăng thật.\n\nCòn nhiều điều chưa rõ. Một phần lớn của cỗ máy đã mất. Chữ khắc có nhắc đến các hành tinh, nhưng chưa ai xác định chắc chắn được bánh răng nào dành cho chúng. Năm 2021, một nhóm ở London đề xuất bản thiết kế đầy đủ với cả năm hành tinh mà người thời đó đã biết. Nó khớp với các mảnh vỡ và chữ khắc, nhưng vẫn chỉ là một mô hình.\n\nVành ngoài ở mặt trước có một dãy lỗ nhỏ. Suốt thời gian dài, người ta tin rằng có 365 lỗ, mỗi lỗ ứng với một ngày trong năm. Thật ra chỉ một phần của vành còn lại. Năm 2024, các nhà thiên văn ở Glasgow dùng phép thống kê vốn dành cho sóng hấp dẫn để tính phần đã mất. Họ được kết quả 354 hoặc 355 lỗ, khớp với một năm gồm mười hai tháng theo Mặt Trăng. Hai nhóm khác cũng tìm ra con số gần như vậy.\n\nVậy cỗ máy có chạy được không? Một nghiên cứu bằng máy tính năm 2025 cho thấy các bánh răng sẽ bị kẹt nếu chúng thật sự không đều như số đo ngày nay. Tuy nhiên, chính các tác giả cũng nhắc ta phải thận trọng. Sau 2.000 năm dưới biển, kim loại đã bị ăn mòn nặng. Bản gốc có lẽ chính xác hơn, vì ai lại làm ra một thứ phức tạp đến thế mà không chạy được?\n\nKhó có thể tin đây là cỗ máy duy nhất. Nhà văn La Mã Cicero kể về một quả cầu do Archimedes làm, mô phỏng Mặt Trời, Mặt Trăng và các hành tinh. Đồng thanh rất quý nên thường bị nung chảy để dùng lại. Cỗ máy này còn sót lại là nhờ một vụ đắm tàu."
+    }
+  },
+  "didYouKnow": {
+    "en": "The machine has a small dial for sports festivals. It showed in which year the games at Olympia and other places were held.",
+    "vi": "Cỗ máy có một mặt số nhỏ dành cho các đại hội thể thao. Nó cho biết năm nào có thi đấu ở Olympia và những nơi khác."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gear",
+        "vi": "bánh răng"
+      },
+      "meaning": {
+        "en": "A wheel with teeth that turns other wheels.",
+        "vi": "Bánh xe có răng, khi quay thì làm các bánh khác quay theo."
+      }
+    },
+    {
+      "term": {
+        "en": "bronze",
+        "vi": "đồng thanh"
+      },
+      "meaning": {
+        "en": "A metal made of copper with a little tin.",
+        "vi": "Kim loại làm từ đồng pha thêm một ít thiếc."
+      }
+    },
+    {
+      "term": {
+        "en": "eclipse",
+        "vi": "nhật thực, nguyệt thực"
+      },
+      "meaning": {
+        "en": "When the Moon hides the Sun, or when the Earth's shadow falls on the Moon.",
+        "vi": "Nhật thực là khi Mặt Trăng che Mặt Trời. Nguyệt thực là khi bóng Trái Đất phủ lên Mặt Trăng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where was the machine found?",
+        "vi": "Người ta tìm thấy cỗ máy ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In a shipwreck",
+          "vi": "Trong một xác tàu đắm"
+        },
+        {
+          "en": "Inside a big pyramid",
+          "vi": "Bên trong kim tự tháp"
+        },
+        {
+          "en": "Under an old school",
+          "vi": "Dưới một ngôi trường cổ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Divers found the wreck near the Greek island of Antikythera.",
+        "vi": "Thợ lặn đã tìm thấy xác tàu gần đảo Antikythera của Hy Lạp."
+      }
+    },
+    {
+      "question": {
+        "en": "How did you make the machine move?",
+        "vi": "Làm thế nào để cỗ máy chuyển động?"
+      },
+      "choices": [
+        {
+          "en": "With hot steam",
+          "vi": "Dùng hơi nước nóng"
+        },
+        {
+          "en": "With a handle",
+          "vi": "Quay tay cầm"
+        },
+        {
+          "en": "With a waterwheel",
+          "vi": "Dùng bánh xe nước"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "You turned a handle, and all the gears moved together.",
+        "vi": "Khi quay tay cầm, tất cả bánh răng cùng chuyển động."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-solar-eclipse",
+    "how-archimedes-had-ideas",
+    "how-the-olympics-began",
+    "tet-lunar-calendar"
+  ],
+  "sources": [
+    {
+      "title": "University of Glasgow: Gravitational wave researchers cast new light on Antikythera mechanism mystery",
+      "url": "https://www.gla.ac.uk/news/headline_1086643_en.html"
+    },
+    {
+      "title": "Woan and Bayley: An improved calendar ring hole-count for the Antikythera mechanism",
+      "url": "https://arxiv.org/abs/2403.00040"
+    },
+    {
+      "title": "Szigety and Arenas: The Impact of Triangular-Toothed Gears on the Functionality of the Antikythera Mechanism",
+      "url": "https://arxiv.org/abs/2504.00327"
+    },
+    {
+      "title": "Museum label, National Archaeological Museum, Athens (photo by Gary Todd)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_The_Antikythera_Mechanism_(27869161744).jpg"
+    },
+    {
+      "title": "Wikipedia: Antikythera mechanism",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    }
+  ]
+}

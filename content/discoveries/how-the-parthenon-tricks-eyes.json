@@ -1,0 +1,183 @@
+{
+  "slug": "how-the-parthenon-tricks-eyes",
+  "category": "history",
+  "color": "earth",
+  "icon": "🏛️",
+  "title": {
+    "en": "The Hidden Curves of the Parthenon",
+    "vi": "Những đường cong ẩn của đền Parthenon"
+  },
+  "hook": {
+    "en": "This famous temple looks perfectly straight. Lay a ruler on it, and you get a surprise.",
+    "vi": "Ngôi đền nổi tiếng này trông thẳng tắp. Đặt thước vào mà xem, bạn sẽ bất ngờ đấy."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Old photo of the Parthenon in Athens: a temple ruin with a row of eight tall columns on stone steps",
+      "vi": "Ảnh cũ chụp đền Parthenon ở Athens: tàn tích ngôi đền với hàng tám cột cao đứng trên bậc đá"
+    },
+    "credit": "Frédéric Boissonnas, The Cleveland Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://clevelandart.org/art/2021.56"
+  },
+  "guess": {
+    "question": {
+      "en": "You stand on the long floor of the temple and look along its edge. What shape is it?",
+      "vi": "Bạn đứng trên nền dài của ngôi đền và nhìn dọc theo mép nền. Nó có hình gì?"
+    },
+    "choices": [
+      {
+        "en": "It is perfectly flat",
+        "vi": "Nó phẳng hoàn toàn"
+      },
+      {
+        "en": "It dips in the middle",
+        "vi": "Nó trũng xuống ở giữa"
+      },
+      {
+        "en": "It rises in the middle",
+        "vi": "Nó nhô lên ở giữa"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The floor is like a very flat hill. If you put a book at one end, you cannot see it from the other!",
+      "vi": "Nền đền giống như một ngọn đồi rất thoải. Đặt cuốn sách ở đầu này, đứng ở đầu kia sẽ không thấy!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Parthenon is a big temple in Athens, in Greece. It is almost 2,500 years old. It looks as straight as a ruler. But it is not!\n\nThe floor is not flat. It rises a little in the middle, like a very low hill.\n\nThe columns are not straight either. They lean inward a tiny bit, and they are slightly fat around the belly.\n\nThe builders did all this on purpose. Why? Experts are still arguing about it!",
+      "explorer": "The Parthenon was built for the goddess Athena. The work on the building took only about nine years. That is amazing, because hardly any two stones are exactly alike!\n\nThe long side of the floor measures almost 70 meters. In the middle it is about ten centimeters higher than at the ends. The columns lean toward the inside, and in the lower half they swell by a couple of centimeters. The columns at the corners are a little thicker than the others.\n\nYou hardly notice any of this. Researchers only proved it in the 1800s, when they measured the temple very exactly. The curves are cut into the stones, so they are no accident.\n\nToday a team is repairing the temple. For them it is a huge puzzle with about 70,000 pieces, and each piece fits in only one place.",
+      "adult": "Why would anyone build a crooked temple with so much effort? The oldest answer comes from the Roman architect Vitruvius, who lived about 400 years later. Long straight lines, he says, seem to sag in the middle. A small bulge upward corrects this, so the floor looks flat. But is there such an optical illusion here at all? In 2026 the mathematician Alain Goriely published his calculations: it is either missing or too small to notice.\n\nJeffrey Hurwit, an expert on Greek art, is not convinced either. Did the Greeks want the temple to look perfectly straight at all? He believes the opposite. The swelling makes a column look as if it were straining under its load, like a muscle. In that way the marble seems almost alive.\n\nOther researchers give a simple, practical reason: rain runs off a curved floor. Perhaps several reasons are true at once.\n\nThe builders of the Parthenon did not invent these curves. They are found on Greek temples that were already 100 years old at the time. But on the Parthenon they are combined especially finely.\n\nOne more thing would surprise us: the white marble was partly painted in bright colors.",
+      "deep_dive": "How do you draw a curve that is almost straight? To draw the swelling of a Parthenon column with a compass at full size, you would need a radius of well over a kilometer. For a long time nobody knew how the masons did it. Then a German researcher looked closely at a temple in Didyma, in today's Turkey. It was started about 150 years after the Parthenon and never finished. In slanting light he saw fine lines scratched into the wall. They were a building plan! The masons had drawn the column at its full width, but sixteen times shorter. In this squeezed drawing the curve is strong and easy to draw with a compass. For each height they could read off how thick the stone had to be. Whether the builders in Athens worked in the same way is not certain. There the walls were polished at the end, and any lines would have vanished.\n\nAnother popular idea has not stood up so well. Many books say that the front of the Parthenon follows the golden ratio, about 1.618 to 1. The claim was first made in 1854, more than 2,000 years after the temple was built. Most experts today no longer believe it. A simpler ratio fits better: 9 to 4. The floor is 69.5 meters long and 30.9 meters wide. The spacing of the columns and their thickness are close to the same ratio.\n\nFor the restorers, the curves are hard work. In the early 1900s stones were put back in the wrong places, since they looked alike. The team had to take them out again. For about 500 blocks of the inner walls, the search for the right spot took five years. A computer was tried as well, but in the end human eyes and paper cards solved the puzzle."
+    },
+    "vi": {
+      "kids": "Parthenon là một ngôi đền lớn ở Athens, Hy Lạp. Nó gần 2.500 năm tuổi. Trông nó thẳng như kẻ bằng thước. Nhưng thật ra không phải vậy!\n\nNền đền không phẳng. Ở giữa, nó hơi nhô lên, giống một ngọn đồi rất thấp.\n\nCác cột cũng không thẳng. Chúng hơi nghiêng vào trong một chút xíu, và phần bụng hơi phình ra.\n\nNhững người thợ cố ý làm như vậy. Vì sao? Các chuyên gia vẫn còn đang tranh cãi!",
+      "explorer": "Đền Parthenon được xây để thờ nữ thần Athena. Phần xây dựng chỉ mất khoảng chín năm. Thật đáng nể, vì hầu như không có hai khối đá nào giống hệt nhau!\n\nCạnh dài của nền đền gần 70 mét. Ở giữa, nó cao hơn hai đầu khoảng mười xentimét. Các cột nghiêng vào phía trong, và nửa dưới của cột phình ra chừng vài xentimét. Những cột ở góc thì to hơn các cột khác một chút.\n\nBạn hầu như không nhận ra những điều này. Mãi đến thế kỷ 19, khi đo ngôi đền thật chính xác, các nhà nghiên cứu mới chứng minh được. Độ cong nằm ngay trong từng khối đá được đẽo, nên đây không phải là ngẫu nhiên.\n\nNgày nay, một nhóm chuyên gia đang trùng tu ngôi đền. Với họ, đây là bộ xếp hình khổng lồ gồm khoảng 70.000 mảnh, và mỗi mảnh chỉ khớp vào đúng một chỗ.",
+      "adult": "Sao lại có người tốn nhiều công sức để xây một ngôi đền không thẳng? Câu trả lời cổ nhất là của Vitruvius, kiến trúc sư La Mã sống sau đó khoảng 400 năm. Theo ông, những đường thẳng dài trông như bị võng xuống ở giữa. Làm cho nó hơi vồng lên thì nền sẽ trông phẳng. Nhưng ở đây có thật sự xảy ra ảo giác thị giác như vậy không? Năm 2026, nhà toán học Alain Goriely công bố kết quả tính toán: ảo giác ấy hoặc không có, hoặc quá nhỏ nên không thể nhận ra.\n\nJeffrey Hurwit, chuyên gia về nghệ thuật Hy Lạp, cũng không tin lắm. Liệu người Hy Lạp có thật sự muốn ngôi đền trông thẳng tắp không? Ông nghĩ ngược lại. Chỗ phình ra khiến chiếc cột trông như đang gồng lên dưới sức nặng, giống một bắp thịt. Nhờ vậy, khối đá cẩm thạch gần như có sức sống.\n\nCác nhà nghiên cứu khác đưa ra một lý do đơn giản và thực tế: nước mưa chảy khỏi mặt nền cong. Cũng có thể nhiều lý do cùng đúng.\n\nNhững người xây Parthenon không phát minh ra các đường cong này. Chúng có trên những ngôi đền Hy Lạp mà vào thời đó đã 100 năm tuổi. Nhưng ở Parthenon, chúng được kết hợp đặc biệt tinh tế.\n\nCòn một điều nữa sẽ làm ta ngạc nhiên: đá cẩm thạch trắng ngày xưa có những phần được sơn màu rực rỡ.",
+      "deep_dive": "Làm sao vẽ được một đường cong gần như thẳng? Muốn dùng compa vẽ chỗ phình của cột Parthenon ở kích thước thật, bán kính phải dài hơn một kilômét nhiều. Suốt một thời gian dài, không ai biết những người thợ đá đã làm cách nào. Rồi một nhà nghiên cứu Đức quan sát kỹ một ngôi đền ở Didyma, thuộc Thổ Nhĩ Kỳ ngày nay. Đền này được khởi công sau Parthenon khoảng 150 năm và không bao giờ hoàn thành. Dưới ánh sáng chiếu xiên, ông thấy những đường mảnh khắc trên tường. Đó là một bản vẽ xây dựng! Người thợ vẽ chiếc cột đúng bề ngang thật, nhưng chiều cao rút ngắn mười sáu lần. Trong bản vẽ bị ép lại ấy, đường cong hiện rõ và dễ vẽ bằng compa. Ở mỗi độ cao, họ đọc được khối đá phải dày bao nhiêu. Những người thợ ở Athens có làm như vậy không thì chưa chắc. Ở đó, tường được mài nhẵn vào lúc cuối, nên nếu có đường vẽ nào thì cũng đã biến mất.\n\nMột ý tưởng được nhiều người thích khác lại không đứng vững. Nhiều sách nói rằng mặt trước đền Parthenon theo đúng tỉ lệ vàng, khoảng 1,618 trên 1. Mãi đến năm 1854 mới có người nói như vậy lần đầu, hơn 2.000 năm sau khi ngôi đền được xây. Ngày nay, phần lớn chuyên gia không còn tin điều đó. Một tỉ lệ đơn giản hơn lại khớp hơn: 9 trên 4. Nền đền dài 69,5 mét và rộng 30,9 mét. Khoảng cách giữa các cột so với độ dày của cột cũng gần với tỉ lệ ấy.\n\nVới những người trùng tu, các đường cong khiến công việc rất vất vả. Đầu thế kỷ 20, nhiều khối đá bị đặt lại sai chỗ vì trông giống nhau. Nhóm hiện nay phải gỡ chúng ra. Riêng khoảng 500 khối của các bức tường bên trong, việc tìm đúng vị trí đã mất năm năm. Họ cũng thử dùng máy tính, nhưng cuối cùng chính mắt người và những tấm thẻ giấy mới giải được câu đố."
+    }
+  },
+  "didYouKnow": {
+    "en": "Hardly any two stones of the Parthenon are exactly the same, so each one fits in only one place.",
+    "vi": "Ở đền Parthenon, hầu như không có hai khối đá nào giống hệt nhau, nên mỗi khối chỉ khớp vào đúng một chỗ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "temple",
+        "vi": "đền"
+      },
+      "meaning": {
+        "en": "A building where people honor a god or goddess.",
+        "vi": "Công trình nơi người ta thờ thần linh."
+      }
+    },
+    {
+      "term": {
+        "en": "column",
+        "vi": "cột"
+      },
+      "meaning": {
+        "en": "A tall, round support that holds up a roof.",
+        "vi": "Trụ tròn, cao, dùng để đỡ mái."
+      }
+    },
+    {
+      "term": {
+        "en": "optical illusion",
+        "vi": "ảo giác thị giác"
+      },
+      "meaning": {
+        "en": "When your eyes and brain see something that is not really so.",
+        "vi": "Khi mắt và não nhìn thấy điều không đúng với thực tế."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is special about the columns?",
+        "vi": "Các cột có gì đặc biệt?"
+      },
+      "choices": [
+        {
+          "en": "They lean inward a little",
+          "vi": "Chúng hơi nghiêng vào trong"
+        },
+        {
+          "en": "They are made of solid gold",
+          "vi": "Chúng làm bằng vàng ròng"
+        },
+        {
+          "en": "They are hollow like straws",
+          "vi": "Chúng rỗng như ống hút"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They also swell slightly. You hardly notice it with the naked eye.",
+        "vi": "Chúng còn hơi phình ra nữa. Mắt thường khó nhận thấy."
+      }
+    },
+    {
+      "question": {
+        "en": "Was the curved floor a mistake?",
+        "vi": "Nền đền bị cong có phải là do làm sai không?"
+      },
+      "choices": [
+        {
+          "en": "Yes, an earthquake bent it",
+          "vi": "Đúng, động đất làm cong nó"
+        },
+        {
+          "en": "No, it was made on purpose",
+          "vi": "Không, người ta cố ý làm vậy"
+        },
+        {
+          "en": "Yes, the ruler was broken",
+          "vi": "Đúng, vì thước đo bị gãy"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The curve is cut into the stones. Experts only argue about the reason.",
+        "vi": "Độ cong nằm trong từng khối đá được đẽo. Chuyên gia chỉ còn tranh cãi về lý do."
+      }
+    }
+  ],
+  "related": [
+    "how-the-olympics-began",
+    "how-greek-theaters-carried-sound",
+    "how-your-eyes-see",
+    "great-pyramid"
+  ],
+  "sources": [
+    {
+      "title": "NOVA, PBS: The Glorious Parthenon, interview with Jeffrey Hurwit",
+      "url": "https://www.pbs.org/wgbh/nova/parthenon/hurwit.html"
+    },
+    {
+      "title": "NOVA, PBS: Secrets of the Parthenon, transcript",
+      "url": "https://www.pbs.org/wgbh/nova/transcripts/3502_partheno.html"
+    },
+    {
+      "title": "Acropolis Restoration Service: Morphology of Ancient Temples",
+      "url": "https://learnmore.ancienttemple.ysma.gr/morphology-of-ancient-temples/?lang=en"
+    },
+    {
+      "title": "Goriely: The illusion of illusions: There are no optical corrections in the Parthenon",
+      "url": "https://arxiv.org/abs/2510.16831"
+    },
+    {
+      "title": "Scientific American: Mathematician reveals the truth behind the Parthenon’s optical illusion",
+      "url": "https://www.scientificamerican.com/article/mathematician-reveals-the-truth-behind-the-parthenons-optical-illusion/"
+    },
+    {
+      "title": "Wikipedia: Parthenon",
+      "url": "https://en.wikipedia.org/wiki/Parthenon"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "how-greek-theaters-carried-sound",
+  "category": "history",
+  "color": "earth",
+  "icon": "🎭",
+  "title": {
+    "en": "How Greek Theaters Carried Sound",
+    "vi": "Nhà hát Hy Lạp truyền âm thanh"
+  },
+  "hook": {
+    "en": "Guidebooks praise the amazing sound at Epidaurus. In 2017 researchers put it to the test.",
+    "vi": "Sách du lịch ca ngợi âm thanh kỳ diệu ở Epidaurus. Năm 2017, các nhà khoa học đã thử lại."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The ancient theater of Epidaurus in Greece: curved rows of stone seats rise around a round stage, with tiny visitors",
+      "vi": "Nhà hát cổ Epidaurus ở Hy Lạp: các hàng ghế đá uốn cong dâng cao quanh sân khấu tròn, du khách trông bé xíu"
+    },
+    "credit": "George E. Koronaios",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_the_Great_Theatre_of_Epidaurus_on_23_May_2019.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A coin drops on the stage at Epidaurus. How far up could people hear what it was?",
+      "vi": "Một đồng xu rơi trên sân khấu Epidaurus. Ngồi đến đâu thì còn nghe ra đó là đồng xu?"
+    },
+    "choices": [
+      {
+        "en": "Only in the very first row",
+        "vi": "Chỉ ở hàng ghế đầu tiên"
+      },
+      {
+        "en": "Up to about halfway",
+        "vi": "Đến khoảng giữa khán đài"
+      },
+      {
+        "en": "All the way to the last row",
+        "vi": "Lên tận hàng ghế cuối cùng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Many guidebooks promise the last row. The measurements said about halfway, which is still quite good!",
+      "vi": "Nhiều sách du lịch hứa rằng nghe được ở hàng cuối. Kết quả đo cho thấy chỉ đến khoảng giữa, mà vậy cũng khá lắm rồi!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The old Greeks had no microphones. Yet thousands of people could follow a play! How did they do it?\n\nThey built their theaters on the slope of a hill. The seats rise like stairs in a big curve. So nobody blocks the sound for the people behind.\n\nThe stone is hard, and the voice bounces off it. That makes it stronger.\n\nCan you hear a coin drop in the last row? Researchers tested it. No, only about halfway up! But a loud, clear voice reaches everyone.",
+      "explorer": "One of the most famous Greek theaters stands at Epidaurus. It is more than 2,300 years old and has seats for up to 14,000 people. The last of its 55 rows is almost 60 meters from the stage.\n\nTour guides like to drop a coin or tear a piece of paper there. People say that you can hear it at the very top. In 2017 a team from the Netherlands published more than 10,000 measurements from three old theaters. The coin could be recognized only up to about the middle rows, and a whisper only in the front row.\n\nIs the theater bad, then? Not at all! When somebody spoke very loudly and clearly, people could understand it well even in the last row, without any electricity.\n\nThe actors were all men, and they wore masks. In front of them a chorus sang and danced. Its place was called the orchestra, which means \"dancing place\".",
+      "adult": "What makes the sound at Epidaurus so good? People have suggested many things: the wind, the actors' masks, even the rhythm of the Greek language.\n\nThe simplest reason is the shape. On the steep slope, the sound travels straight to every listener. Shortly after it come reflections from the hard floor, from the seats and, in ancient times, from the wall of the stage building. They arrive so quickly that our ears do not notice an echo. We just hear a fuller, louder voice. Since there is no roof, the sound does not hang in the air for long, and the words stay clear. The place is also quiet, far away from any big city.\n\nWere the masks a kind of megaphone? That idea was put forward in the 1960s. Other researchers point out that the mouth opening was rather small, so they doubt it. One mask maker believes that the mask made the actor's own head resonate. It is hard to check, because we know the masks mostly from pictures on vases.\n\nThe Dutch team called the sound good, but nothing special. They measured the theater as it stands today, though. The stage building, which once helped the voices, is a ruin.",
+      "deep_dive": "In 2007 two researchers offered a surprising explanation: the seats themselves. The rows of stone form a regular pattern of steps. According to their computer model, this pattern holds back low sounds below about 500 hertz, such as the murmur of a crowd. Higher sounds are thrown back to the audience. An actor's voice contains low parts, too, but the brain can fill in what is missing. It does the same when you listen to a tiny speaker.\n\nThe story went around the world. Then other scientists put microphones in the theater, and their results did not fit so well. They found no strong loss below 500 hertz. A Finnish group built its own computer model, which agreed better with these measurements. In its view, the seats do help, but in a different way. Each step is about 37 centimeters high. A surface of this size reflects sound waves well only if they are not much longer than about twice its height. That is true for tones above roughly 460 hertz, and many sounds that let us tell vowels apart lie there. Some low tones of a man's voice are strengthened as well.\n\nSo the seat rows matter, but experts still disagree about exactly how. The builders themselves left no explanation. They knew nothing of hertz, and probably learned by trying things out from one theater to the next.\n\nA Greek travel writer named Pausanias admired Epidaurus in Roman times. He praised its beauty and harmony. Perhaps that is a hint. A theater was built for the eyes as much as for the ears, and the Greek word \"theatron\" means \"a place for seeing\"."
+    },
+    "vi": {
+      "kids": "Người Hy Lạp xưa không có micro. Vậy mà hàng nghìn người vẫn theo dõi được một vở kịch! Họ làm cách nào nhỉ?\n\nHọ xây nhà hát trên sườn đồi. Các hàng ghế dâng cao như bậc thang, uốn thành một vòng cung lớn. Nhờ vậy, không ai che mất âm thanh của người ngồi sau.\n\nĐá rất cứng nên giọng nói dội lại, nghe to hơn.\n\nĐồng xu rơi thì hàng cuối có nghe thấy không? Các nhà nghiên cứu đã thử. Không, chỉ đến khoảng giữa khán đài thôi! Nhưng giọng nói to và rõ thì ai cũng nghe được.",
+      "explorer": "Một trong những nhà hát Hy Lạp nổi tiếng nhất nằm ở Epidaurus. Nó hơn 2.300 năm tuổi và chứa được tới 14.000 người. Hàng cuối cùng trong 55 hàng ghế cách sân khấu gần 60 mét.\n\nHướng dẫn viên ở đó thích thả một đồng xu hay xé một tờ giấy. Người ta bảo rằng ngồi tận trên cùng vẫn nghe thấy. Năm 2017, một nhóm nghiên cứu Hà Lan công bố hơn 10.000 phép đo ở ba nhà hát cổ. Tiếng đồng xu chỉ nhận ra được đến khoảng các hàng ghế giữa, còn tiếng thì thầm thì chỉ hàng đầu mới nghe.\n\nVậy là nhà hát này dở sao? Không hề! Khi có người nói thật to và rõ, hàng ghế cuối vẫn nghe hiểu tốt mà chẳng cần đến điện.\n\nDiễn viên đều là đàn ông và họ đeo mặt nạ. Phía trước họ có một dàn đồng ca vừa hát vừa múa. Chỗ của dàn đồng ca gọi là \"orchestra\", nghĩa là \"chỗ để múa\".",
+      "adult": "Điều gì làm cho âm thanh ở Epidaurus hay đến vậy? Người ta đã nêu ra nhiều lý do: gió, mặt nạ của diễn viên, thậm chí cả nhịp điệu của tiếng Hy Lạp.\n\nLý do đơn giản nhất là hình dáng. Trên sườn dốc, âm thanh truyền thẳng đến từng người nghe. Ngay sau đó là các âm phản xạ từ nền sân cứng, từ ghế đá, và vào thời xưa còn từ bức tường của nhà sân khấu. Chúng đến nhanh tới mức tai ta không nhận ra tiếng vang. Ta chỉ thấy giọng nói đầy hơn, to hơn. Vì không có mái nên âm thanh không ngân lâu trong không khí, nhờ thế lời nói vẫn rõ. Nơi này lại yên tĩnh, xa các thành phố lớn.\n\nMặt nạ có phải là một kiểu loa không? Ý kiến ấy được nêu ra vào những năm 1960. Các nhà nghiên cứu khác chỉ ra rằng lỗ miệng trên mặt nạ khá nhỏ, nên họ nghi ngờ. Một nghệ nhân làm mặt nạ thì tin rằng mặt nạ khiến chính đầu của diễn viên cộng hưởng. Chuyện này khó kiểm tra, vì ta biết đến mặt nạ chủ yếu qua hình vẽ trên bình gốm.\n\nNhóm Hà Lan kết luận rằng âm thanh ở đây tốt, nhưng không có gì đặc biệt. Tuy vậy, họ đo nhà hát như hiện trạng ngày nay. Nhà sân khấu từng giúp giọng nói vang xa giờ chỉ còn là phế tích.",
+      "deep_dive": "Năm 2007, hai nhà nghiên cứu đưa ra một lời giải thích bất ngờ: chính là các hàng ghế. Những hàng ghế đá tạo thành các bậc đều đặn. Theo mô hình máy tính của họ, các bậc này giữ lại những âm trầm dưới khoảng 500 héc, chẳng hạn tiếng rì rầm của đám đông. Các âm cao hơn thì được dội về phía khán giả. Giọng diễn viên cũng có phần âm trầm, nhưng não của ta có thể tự bù vào chỗ thiếu. Não cũng làm như vậy khi ta nghe một chiếc loa tí hon.\n\nCâu chuyện này lan khắp thế giới. Rồi các nhà khoa học khác đặt micro trong nhà hát, và kết quả không khớp lắm. Họ không thấy các âm dưới 500 héc bị yếu đi nhiều. Một nhóm Phần Lan dựng mô hình máy tính riêng, và mô hình này khớp với các phép đo hơn. Theo họ, ghế đá đúng là có giúp, nhưng theo cách khác. Mỗi bậc cao khoảng 37 xentimét. Một bề mặt cỡ ấy chỉ phản xạ tốt những sóng âm không dài hơn nhiều so với hai lần chiều cao của nó. Đó là các âm trên khoảng 460 héc, và nhiều âm giúp ta phân biệt các nguyên âm nằm trong vùng này. Một số âm trầm trong giọng đàn ông cũng được làm mạnh lên.\n\nNhư vậy, các hàng ghế có vai trò, nhưng chính xác ra sao thì các chuyên gia vẫn chưa thống nhất. Những người xây nhà hát không để lại lời giải thích nào. Họ chưa biết héc là gì, và có lẽ họ học được bằng cách thử dần từ nhà hát này đến nhà hát khác.\n\nVào thời La Mã, một người Hy Lạp chuyên viết về các chuyến đi tên là Pausanias rất thán phục Epidaurus. Ông khen vẻ đẹp và sự hài hòa của nó. Có lẽ đó là một gợi ý. Nhà hát được xây cho mắt cũng nhiều như cho tai, và từ \"theatron\" trong tiếng Hy Lạp nghĩa là \"nơi để xem\"."
+    }
+  },
+  "didYouKnow": {
+    "en": "The word \"orchestra\" once meant \"dancing place\". It was the round floor in a Greek theater where the chorus sang and danced.",
+    "vi": "Từ \"orchestra\" (dàn nhạc) ngày xưa nghĩa là \"chỗ để múa\". Đó là khoảng sân tròn trong nhà hát Hy Lạp, nơi dàn đồng ca hát và múa."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "chorus",
+        "vi": "dàn đồng ca"
+      },
+      "meaning": {
+        "en": "A group that sings, speaks or dances together in a play.",
+        "vi": "Nhóm người cùng hát, cùng nói hoặc cùng múa trong một vở kịch."
+      }
+    },
+    {
+      "term": {
+        "en": "reflection",
+        "vi": "sự phản xạ"
+      },
+      "meaning": {
+        "en": "When sound or light bounces back from a surface.",
+        "vi": "Hiện tượng âm thanh hoặc ánh sáng gặp một bề mặt rồi dội lại."
+      }
+    },
+    {
+      "term": {
+        "en": "hertz",
+        "vi": "héc"
+      },
+      "meaning": {
+        "en": "The unit for how many times something swings in one second. High tones have many hertz.",
+        "vi": "Đơn vị cho biết một vật dao động bao nhiêu lần trong một giây. Âm càng cao thì số héc càng lớn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where did the Greeks like to build their theaters?",
+        "vi": "Người Hy Lạp hay xây nhà hát ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Deep in a cave",
+          "vi": "Sâu trong hang động"
+        },
+        {
+          "en": "On a flat beach",
+          "vi": "Trên bãi biển phẳng"
+        },
+        {
+          "en": "On a hillside",
+          "vi": "Trên sườn đồi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "On a slope the seats rise like stairs, so the sound reaches every row.",
+        "vi": "Trên sườn dốc, ghế dâng cao như bậc thang, nên âm thanh đến được mọi hàng."
+      }
+    },
+    {
+      "question": {
+        "en": "What did \"orchestra\" mean in a Greek theater?",
+        "vi": "Trong nhà hát Hy Lạp, \"orchestra\" nghĩa là gì?"
+      },
+      "choices": [
+        {
+          "en": "A dancing place",
+          "vi": "Chỗ để múa"
+        },
+        {
+          "en": "A box of masks",
+          "vi": "Hộp đựng mặt nạ"
+        },
+        {
+          "en": "A loud trumpet",
+          "vi": "Chiếc kèn thật to"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It was the round floor where the chorus sang and danced.",
+        "vi": "Đó là khoảng sân tròn nơi dàn đồng ca hát và múa."
+      }
+    }
+  ],
+  "related": [
+    "how-music-makes-sound",
+    "how-the-olympics-began",
+    "how-the-parthenon-tricks-eyes"
+  ],
+  "sources": [
+    {
+      "title": "Eindhoven University of Technology: Superb acoustics Greek theaters proven mythical",
+      "url": "https://cursor.tue.nl/en/news/2017/oktober/superb-acoustics-greek-theaters-proven-mythical"
+    },
+    {
+      "title": "Archaeology Magazine: Scientists Evaluate Acoustics of Ancient Greek Theaters",
+      "url": "https://archaeology.org/news/2017/11/13/171113-greek-theater-sounds/"
+    },
+    {
+      "title": "Georgia Institute of Technology: Seats Helped Ancient Greeks Hear From Back Row",
+      "url": "https://hg.gatech.edu/node/72238"
+    },
+    {
+      "title": "Aalto University: Acoustics of Epidaurus",
+      "url": "https://research.cs.aalto.fi/acoustics/virtual-acoustics/research/room-acoustics-and-physics/75-epidaurus.html"
+    },
+    {
+      "title": "Wikipedia: Ancient Theatre of Epidaurus",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Theatre_of_Epidaurus"
+    },
+    {
+      "title": "Wikipedia: Theatre of ancient Greece",
+      "url": "https://en.wikipedia.org/wiki/Theatre_of_ancient_Greece"
+    }
+  ]
+}
