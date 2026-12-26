@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "Keep splitting a cat, a cake and the Moon into smaller bits. How many kinds of tiniest matter bits do you end up with?",
-      "vi": "Cứ chia nhỏ mãi con mèo, cái bánh và Mặt Trăng. Cuối cùng còn lại mấy loại hạt vật chất nhỏ nhất?"
+      "en": "Your body is built from many kinds of atoms. Which kind do you have the most of?",
+      "vi": "Cơ thể bạn được ghép từ nhiều loại nguyên tử. Loại nào có nhiều nhất?"
     },
     "choices": [
       {
-        "en": "Millions of kinds",
-        "vi": "Hàng triệu loại"
+        "en": "Gold",
+        "vi": "Vàng"
       },
       {
-        "en": "About a hundred kinds",
-        "vi": "Khoảng một trăm loại"
+        "en": "Hydrogen",
+        "vi": "Hydrogen"
       },
       {
-        "en": "Just three kinds",
-        "vi": "Chỉ ba loại"
+        "en": "Iron",
+        "vi": "Sắt"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "There are about a hundred kinds of atoms. But every atom is built from only three things: up quarks, down quarks and electrons.",
-      "vi": "Có khoảng một trăm loại nguyên tử. Nhưng nguyên tử nào cũng chỉ được ghép từ ba thứ: quark lên, quark xuống và electron."
+      "en": "About 6 in every 10 of your atoms are hydrogen. Much of it is in the water inside you.",
+      "vi": "Cứ 10 nguyên tử trong người bạn thì khoảng 6 là hydrogen. Phần nhiều nằm trong nước của cơ thể."
     }
   },
   "body": {
@@ -139,27 +139,27 @@
     },
     {
       "question": {
-        "en": "Which kind of atom does your body have the most of?",
-        "vi": "Cơ thể bạn có nhiều nguyên tử loại nào nhất?"
+        "en": "Gold and air are very different. What makes them different?",
+        "vi": "Vàng và không khí khác hẳn nhau. Vì sao lại khác?"
       },
       "choices": [
         {
-          "en": "Gold",
-          "vi": "Vàng"
+          "en": "Gold is made of tiny golden bits",
+          "vi": "Bên trong vàng có những hạt màu vàng"
         },
         {
-          "en": "Hydrogen",
-          "vi": "Hydrogen"
+          "en": "The same bits, put together differently",
+          "vi": "Cũng những hạt ấy, nhưng ghép kiểu khác"
         },
         {
-          "en": "Iron",
-          "vi": "Sắt"
+          "en": "Air is not made of anything at all",
+          "vi": "Không khí chẳng được làm từ thứ gì"
         }
       ],
       "correct": 1,
       "why": {
-        "en": "About 6 in every 10 of your atoms are hydrogen. Much of it is in the water inside you.",
-        "vi": "Cứ 10 nguyên tử trong người bạn thì khoảng 6 là hydrogen. Phần nhiều nằm trong nước của cơ thể."
+        "en": "Up quarks, down quarks and electrons are enough for both. Only the way they are put together changes.",
+        "vi": "Cả hai chỉ cần quark lên, quark xuống và electron. Khác nhau là ở cách ghép."
       }
     }
   ],

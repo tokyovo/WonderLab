@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "You throw one ball straight sideways. At the same moment a friend lets one drop from the same height. Which lands first?",
-      "vi": "Bạn ném một quả bóng ngang về phía trước. Cùng lúc đó, một người bạn buông rơi quả khác từ cùng độ cao. Quả nào chạm đất trước?"
+      "en": "Almost all the air was pumped out of a huge room. Then a bowling ball and a feather were dropped. What happened?",
+      "vi": "Người ta hút gần hết không khí khỏi một căn phòng khổng lồ, rồi thả quả bóng bowling và chiếc lông chim. Chuyện gì xảy ra?"
     },
     "choices": [
       {
-        "en": "Both at the same time",
-        "vi": "Cả hai cùng một lúc"
+        "en": "They fell side by side",
+        "vi": "Chúng rơi song song bên nhau"
       },
       {
-        "en": "The one that just drops",
-        "vi": "Quả được buông rơi"
+        "en": "The bowling ball landed first",
+        "vi": "Quả bóng chạm đất trước"
       },
       {
-        "en": "The one you throw",
-        "vi": "Quả mà bạn ném"
+        "en": "The feather hung in the air",
+        "vi": "Chiếc lông lơ lửng giữa phòng"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "Flying sideways doesn't stop a ball from falling. Gravity pulls both down in the same way, so on flat ground they land together.",
-      "vi": "Bay ngang không làm quả bóng ngừng rơi. Trọng lực kéo cả hai xuống như nhau, nên trên mặt đất phẳng chúng chạm đất cùng lúc."
+      "en": "Earth pulls everything down in the same way. Only the air holds a feather back, and here there was almost none.",
+      "vi": "Trái Đất kéo mọi vật rơi xuống như nhau. Chỉ có không khí giữ chiếc lông lại, mà ở đây gần như chẳng còn không khí."
     }
   },
   "body": {

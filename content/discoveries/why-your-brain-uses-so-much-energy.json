@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "Whose brain uses the most energy?",
-      "vi": "Não của ai dùng nhiều năng lượng nhất?"
+      "en": "You do a really hard math test. How much more energy does your brain use than when you rest?",
+      "vi": "Bạn làm một bài toán thật khó. So với lúc nghỉ, não dùng thêm bao nhiêu năng lượng?"
     },
     "choices": [
       {
-        "en": "A five-year-old child",
-        "vi": "Một em bé năm tuổi"
+        "en": "Only a little more",
+        "vi": "Chỉ thêm một chút"
       },
       {
-        "en": "A grown-up doing hard math",
-        "vi": "Một người lớn đang giải toán khó"
+        "en": "Twice as much",
+        "vi": "Nhiều gấp đôi"
       },
       {
-        "en": "A grown-up who is asleep",
-        "vi": "Một người lớn đang ngủ"
+        "en": "Ten times as much",
+        "vi": "Nhiều gấp mười lần"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "Around age five, a brain burns about twice as much sugar as the brain of a grown-up.",
-      "vi": "Khoảng năm tuổi, não đốt lượng đường gấp khoảng hai lần não người lớn."
+      "en": "Only about 5 percent more! Your brain works hard even when you rest. It looks after your breathing and your heartbeat.",
+      "vi": "Chỉ thêm khoảng 5 phần trăm! Ngay cả khi bạn nghỉ, não vẫn làm việc: nó lo cho hơi thở và nhịp tim."
     }
   },
   "body": {

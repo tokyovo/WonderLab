@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "Who is the giant in the fog?",
-      "vi": "Gã khổng lồ trong sương là ai?"
+      "en": "Two friends stand side by side and look into the fog. Around whose head does each one see a rainbow ring?",
+      "vi": "Hai người bạn đứng cạnh nhau nhìn vào màn sương. Mỗi người thấy vòng cầu vồng quanh đầu ai?"
     },
     "choices": [
       {
-        "en": "Your own shadow",
-        "vi": "Chính cái bóng của bạn"
+        "en": "Around both of their heads",
+        "vi": "Quanh đầu của cả hai bạn"
       },
       {
-        "en": "A very tall climber",
-        "vi": "Một nhà leo núi rất cao"
+        "en": "Only around their own",
+        "vi": "Chỉ quanh đầu mình"
       },
       {
-        "en": "A bear standing up",
-        "vi": "Một con gấu đứng thẳng"
+        "en": "Only around their friend's",
+        "vi": "Chỉ quanh đầu bạn kia"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "The Sun behind you throws your shadow onto the fog in front. Wave, and the giant waves back!",
-      "vi": "Mặt Trời sau lưng in bóng bạn lên màn sương phía trước. Bạn vẫy tay, gã khổng lồ cũng vẫy lại!"
+      "en": "The drops send the light back to your own eyes, so everyone gets their own ring.",
+      "vi": "Giọt nước hắt ánh sáng về đúng mắt bạn, nên mỗi người có một vòng riêng."
     }
   },
   "body": {
@@ -138,27 +138,27 @@
     },
     {
       "question": {
-        "en": "Two friends stand side by side. Where does each one see the ring?",
-        "vi": "Hai người bạn đứng cạnh nhau. Mỗi người thấy vòng sáng ở đâu?"
+        "en": "Who is the giant in the fog?",
+        "vi": "Gã khổng lồ trong sương là ai?"
       },
       "choices": [
         {
-          "en": "Around both of their heads",
-          "vi": "Quanh đầu của cả hai bạn"
+          "en": "Your own shadow",
+          "vi": "Chính cái bóng của bạn"
         },
         {
-          "en": "Around their own head",
-          "vi": "Quanh đầu của chính mình"
+          "en": "A very tall climber",
+          "vi": "Một nhà leo núi rất cao"
         },
         {
-          "en": "Around the Sun",
-          "vi": "Quanh Mặt Trời"
+          "en": "A bear standing up",
+          "vi": "Một con gấu đứng thẳng"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "why": {
-        "en": "The drops send the light back to your own eyes, so everyone gets their own ring.",
-        "vi": "Giọt nước hắt ánh sáng về đúng mắt bạn, nên mỗi người có một vòng riêng."
+        "en": "The Sun behind you throws your shadow onto the fog in front. Wave, and the giant waves back!",
+        "vi": "Mặt Trời sau lưng in bóng bạn lên màn sương phía trước. Bạn vẫy tay, gã khổng lồ cũng vẫy lại!"
       }
     }
   ],

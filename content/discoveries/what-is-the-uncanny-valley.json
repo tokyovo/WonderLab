@@ -8,8 +8,8 @@
     "vi": "Thung lũng kỳ lạ là gì?"
   },
   "hook": {
-    "en": "A tin robot is cute. A robot that looks almost human can feel odd. Why is that?",
-    "vi": "Robot sắt tây thì dễ thương. Robot gần giống hệt người lại thấy là lạ. Vì sao?"
+    "en": "What does a valley have to do with robots? A robot builder in Japan drew the answer.",
+    "vi": "Thung lũng thì liên quan gì đến robot? Một người chế tạo robot ở Nhật đã vẽ ra điều đó."
   },
   "search": {
     "en": [
@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "Which robot do many people find a little strange?",
-      "vi": "Robot nào khiến nhiều người thấy hơi kỳ lạ?"
+      "en": "The man who thought of this valley gave robot builders a tip. What was it?",
+      "vi": "Người nghĩ ra thung lũng này có lời khuyên cho những ai chế tạo robot. Ông khuyên gì?"
     },
     "choices": [
       {
-        "en": "One shaped like a tin can",
-        "vi": "Loại trông như lon thiếc"
+        "en": "Make robots look just like people",
+        "vi": "Hãy làm robot giống hệt người thật"
       },
       {
-        "en": "One that looks almost human",
-        "vi": "Loại trông gần giống người"
+        "en": "Robots need not look human to be loved",
+        "vi": "Robot không cần giống người vẫn đáng yêu"
       },
       {
-        "en": "One with wheels and a lamp",
-        "vi": "Loại có bánh xe và cái đèn"
+        "en": "Give every robot a great big smile",
+        "vi": "Robot nào cũng phải cười thật tươi"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "It is nearly right, but not quite. Our brain notices the small mistakes.",
-      "vi": "Nó gần đúng, nhưng chưa hẳn. Não ta nhận ra những lỗi nhỏ."
+      "en": "When a robot is almost human but not quite, many people feel that something is odd. A tin robot with round eyes is easy to like.",
+      "vi": "Khi robot gần giống người mà chưa giống hẳn, nhiều người thấy là lạ. Còn chú robot sắt tây mắt tròn thì ai cũng dễ mến."
     }
   },
   "body": {

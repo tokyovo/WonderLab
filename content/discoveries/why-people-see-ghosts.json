@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "In a dark room, a coat on a hook looks like a ghost. What helps best?",
-      "vi": "Trong phòng tối, chiếc áo treo trông như con ma. Cách nào hay nhất?"
+      "en": "Visitors walked through an old palace and noted everything strange. Who felt the most strange things?",
+      "vi": "Nhiều người đi qua một cung điện cổ và ghi lại mọi điều kỳ lạ. Ai thấy nhiều điều lạ nhất?"
     },
     "choices": [
       {
-        "en": "Turning on the light and looking",
-        "vi": "Bật đèn lên và nhìn cho rõ"
+        "en": "People who believed in ghosts",
+        "vi": "Người tin là có ma"
       },
       {
-        "en": "Never going into the room again",
-        "vi": "Không bao giờ vào phòng đó nữa"
+        "en": "People with very sharp ears",
+        "vi": "Người có đôi tai rất thính"
       },
       {
-        "en": "Giving the coat a biscuit",
-        "vi": "Mời chiếc áo ăn bánh quy"
+        "en": "People in a great hurry",
+        "vi": "Người đang rất vội"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "With light, your brain gets better information. Then the ghost turns back into a coat.",
-      "vi": "Có ánh sáng, não nhận được thông tin rõ hơn. Thế là con ma lại hóa thành chiếc áo."
+      "en": "When you see little, your brain guesses. If it already has a ghost story in mind, a dark corner quickly turns into a ghost!",
+      "vi": "Khi nhìn không rõ, não phải đoán. Nếu trong đầu đã có sẵn chuyện ma, một góc tối dễ hóa thành con ma!"
     }
   },
   "body": {

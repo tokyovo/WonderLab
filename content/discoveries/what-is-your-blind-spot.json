@@ -8,8 +8,8 @@
     "vi": "Điểm mù của mắt là gì?"
   },
   "hook": {
-    "en": "Each of your eyes has a hole in its picture. You can make a star vanish there.",
-    "vi": "Hình trong mỗi mắt bạn có một lỗ trống. Bạn có thể làm ngôi sao biến mất ở đó."
+    "en": "There is a gap in what each of your eyes sees. Why have you never noticed?",
+    "vi": "Hình ảnh trong mỗi mắt bạn có một lỗ trống. Vì sao bạn chưa từng nhận ra?"
   },
   "search": {
     "en": [
@@ -18,7 +18,7 @@
       "magic trick",
       "brain",
       "retina",
-      "octopus"
+      "nerve"
     ],
     "vi": [
       "đôi mắt",
@@ -26,7 +26,7 @@
       "ảo thuật",
       "não",
       "võng mạc",
-      "bạch tuộc"
+      "dây thần kinh"
     ]
   },
   "picture": {
@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "Close your left eye and look at the cross. Move slowly closer. What happens to the star?",
-      "vi": "Nhắm mắt trái và nhìn dấu cộng. Từ từ tiến lại gần. Ngôi sao sẽ ra sao?"
+      "en": "Each of your eyes has a small spot that cannot see. Which animal has no such spot?",
+      "vi": "Mỗi mắt bạn có một chỗ nhỏ không nhìn thấy gì. Con vật nào không có chỗ như thế?"
     },
     "choices": [
       {
-        "en": "It turns from red to green",
-        "vi": "Đổi từ đỏ sang xanh"
+        "en": "The squirrel",
+        "vi": "Con sóc"
       },
       {
-        "en": "It starts to spin",
-        "vi": "Bắt đầu quay tròn"
+        "en": "The octopus",
+        "vi": "Bạch tuộc"
       },
       {
-        "en": "It vanishes",
-        "vi": "Biến mất"
+        "en": "The dog",
+        "vi": "Con chó nhà"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "At one distance, the star lands on the spot where your eye cannot see. Your brain covers the gap with paper and lines.",
-      "vi": "Ở một khoảng cách nhất định, ngôi sao rơi vào chỗ mắt không nhìn thấy. Não bạn lấp khoảng trống bằng giấy và dòng kẻ."
+      "en": "Its eye is built the other way around, so no hole is needed.",
+      "vi": "Mắt nó cấu tạo ngược lại nên không cần lỗ trống."
     }
   },
   "body": {
@@ -139,27 +139,27 @@
     },
     {
       "question": {
-        "en": "Which animal has no blind spot?",
-        "vi": "Con vật nào không có điểm mù?"
+        "en": "Close your left eye and look at the cross. Move slowly closer. What happens to the star?",
+        "vi": "Nhắm mắt trái và nhìn dấu cộng. Từ từ tiến lại gần. Ngôi sao sẽ ra sao?"
       },
       "choices": [
         {
-          "en": "The squirrel",
-          "vi": "Con sóc"
+          "en": "It turns from red to green",
+          "vi": "Đổi từ đỏ sang xanh"
         },
         {
-          "en": "The octopus",
-          "vi": "Bạch tuộc"
+          "en": "It starts to spin",
+          "vi": "Bắt đầu quay tròn"
         },
         {
-          "en": "The dog",
-          "vi": "Con chó nhà"
+          "en": "It vanishes",
+          "vi": "Biến mất"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "why": {
-        "en": "Its eye is built the other way around, so no hole is needed.",
-        "vi": "Mắt nó cấu tạo ngược lại nên không cần lỗ trống."
+        "en": "At one distance, the star lands on the spot where your eye cannot see. Your brain covers the gap with paper and lines.",
+        "vi": "Ở một khoảng cách nhất định, ngôi sao rơi vào chỗ mắt không nhìn thấy. Não bạn lấp khoảng trống bằng giấy và dòng kẻ."
       }
     }
   ],

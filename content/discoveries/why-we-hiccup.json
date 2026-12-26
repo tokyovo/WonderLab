@@ -16,17 +16,17 @@
       "hiccups",
       "diaphragm",
       "breathing",
-      "baby",
       "fizzy drink",
-      "muscle"
+      "muscle",
+      "throat"
     ],
     "vi": [
       "nấc cụt",
       "cơ hoành",
       "hít thở",
-      "em bé",
       "nước ngọt có ga",
-      "lá phổi"
+      "lá phổi",
+      "cổ họng"
     ]
   },
   "picture": {
@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "What makes the “hic” sound?",
-      "vi": "Tiếng “hức” khi nấc từ đâu mà ra?"
+      "en": "Who hiccups the most?",
+      "vi": "Ai hay nấc nhất?"
     },
     "choices": [
       {
-        "en": "A bubble popping in your tummy",
-        "vi": "Một bong bóng khí vỡ trong bụng"
+        "en": "New babies",
+        "vi": "Em bé mới sinh"
       },
       {
-        "en": "Your heart skipping a beat",
-        "vi": "Tim lỡ mất một nhịp"
+        "en": "Teenagers who play sport",
+        "vi": "Các anh chị tuổi teen chơi thể thao"
       },
       {
-        "en": "A gap in your throat snapping shut",
-        "vi": "Một khe nhỏ trong cổ họng đóng sập lại"
+        "en": "Very old people",
+        "vi": "Các cụ già"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "why": {
-      "en": "Air rushes in, then your vocal cords close with a snap. That sudden stop is the sound.",
-      "vi": "Không khí vừa ùa vào thì hai dây thanh khép lại đánh “sập”. Cú chặn đột ngột ấy tạo ra tiếng nấc."
+      "en": "Newborns hiccup more than anyone, and babies start before they are born.",
+      "vi": "Trẻ sơ sinh nấc nhiều hơn tất cả mọi người, và đã nấc từ khi còn trong bụng mẹ."
     }
   },
   "body": {
@@ -139,27 +139,27 @@
     },
     {
       "question": {
-        "en": "Who hiccups the most?",
-        "vi": "Ai hay nấc nhất?"
+        "en": "What makes the “hic” sound?",
+        "vi": "Tiếng “hức” khi nấc từ đâu mà ra?"
       },
       "choices": [
         {
-          "en": "New babies",
-          "vi": "Em bé mới sinh"
+          "en": "A bubble popping in your tummy",
+          "vi": "Một bong bóng khí vỡ trong bụng"
         },
         {
-          "en": "Teenagers who play sport",
-          "vi": "Các anh chị tuổi teen chơi thể thao"
+          "en": "Your heart skipping a beat",
+          "vi": "Tim lỡ mất một nhịp"
         },
         {
-          "en": "Very old people",
-          "vi": "Các cụ già"
+          "en": "A gap in your throat snapping shut",
+          "vi": "Một khe nhỏ trong cổ họng đóng sập lại"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "why": {
-        "en": "Newborns hiccup more than anyone, and babies start before they are born.",
-        "vi": "Trẻ sơ sinh nấc nhiều hơn tất cả mọi người, và đã nấc từ khi còn trong bụng mẹ."
+        "en": "Air rushes in, then your vocal cords close with a snap. That sudden stop is the sound.",
+        "vi": "Không khí vừa ùa vào thì hai dây thanh khép lại đánh “sập”. Cú chặn đột ngột ấy tạo ra tiếng nấc."
       }
     }
   ],

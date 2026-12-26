@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "How does a river make ice so perfectly round?",
-      "vi": "Dòng sông làm cách nào để băng tròn xoe như thế?"
+      "en": "One ice circle on a river in Canada was a giant. How wide was it?",
+      "vi": "Từng có một đĩa băng khổng lồ trên sông ở Canada. Nó rộng chừng nào?"
     },
     "choices": [
       {
-        "en": "Hungry fish nibble the edges",
-        "vi": "Đàn cá rỉa quanh mép băng"
+        "en": "As wide as a bus is long",
+        "vi": "Bằng chiều dài một chiếc xe buýt"
       },
       {
-        "en": "People cut it with a saw",
-        "vi": "Có người lấy cưa cắt"
+        "en": "As wide as a whole big city",
+        "vi": "Bằng cả một thành phố lớn"
       },
       {
-        "en": "It turns and rubs its edges",
-        "vi": "Băng vừa xoay vừa cọ mép"
+        "en": "Wider than a football pitch",
+        "vi": "Hơn cả chiều dài sân bóng đá"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "As the ice turns, it bumps and rubs against the ice around it. The corners wear away.",
-      "vi": "Khi xoay, đĩa băng va và cọ vào băng xung quanh. Các góc cạnh mòn dần đi."
+      "en": "It was wider than a football pitch is long. Swirling water can turn even a plate of ice as big as that!",
+      "vi": "Nó rộng hơn cả chiều dài sân bóng đá. Nước xoáy làm xoay được cả một đĩa băng to như thế!"
     }
   },
   "body": {
