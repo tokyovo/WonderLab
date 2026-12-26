@@ -32,11 +32,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The Moon's south pole from above, put together from many spacecraft pictures. Dark shadows fill the craters in the middle.",
+      "vi": "Cực nam Mặt Trăng nhìn từ trên cao, ghép từ nhiều ảnh do tàu vũ trụ chụp. Bóng tối phủ các hố ở giữa."
+    },
+    "credit": "NASA/JPL/USGS",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA00001"
   },
   "guess": {
     "question": {
