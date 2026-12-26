@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "Saturn has a wide, faint ring around it that a small moon keeps making. What is this ring made of?",
-      "vi": "Sao Thổ có một vành đai rộng và mờ, do một mặt trăng nhỏ liên tục tạo ra. Vành đai ấy làm bằng gì?"
+      "en": "Enceladus is one of the whitest worlds we know. What keeps it so white?",
+      "vi": "Enceladus là một trong những nơi trắng nhất mà ta biết. Nhờ đâu nó luôn trắng như vậy?"
     },
     "choices": [
       {
-        "en": "Smoke from fiery volcanoes",
-        "vi": "Khói từ núi lửa đang cháy"
+        "en": "Thick white clouds wrap around it",
+        "vi": "Mây trắng dày bao quanh nó"
       },
       {
-        "en": "Tiny bits of frozen spray",
-        "vi": "Những hạt nước phun bị đóng băng"
+        "en": "It is covered with white salt",
+        "vi": "Khắp nơi trên nó phủ muối trắng"
       },
       {
-        "en": "Broken pieces of a spaceship",
-        "vi": "Mảnh vỡ của một phi thuyền"
+        "en": "Fresh snow keeps falling on it",
+        "vi": "Tuyết mới cứ rơi phủ lên nó"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "why": {
-      "en": "The moon Enceladus sprays out water. It freezes into tiny grains, and some of them spread out into a ring around Saturn!",
-      "vi": "Mặt trăng Enceladus phun nước ra ngoài. Nước đóng băng thành hạt tí hon, và một phần tỏa ra thành vành đai quanh Sao Thổ!"
+      "en": "Most of the frozen spray falls back like snow and covers the moon again and again.",
+      "vi": "Phần lớn hạt nước đóng băng rơi trở lại như tuyết, phủ lên mặt trăng hết lần này đến lần khác."
     }
   },
   "body": {
@@ -142,27 +142,27 @@
     },
     {
       "question": {
-        "en": "Why does Enceladus stay so white?",
-        "vi": "Vì sao Enceladus luôn trắng như vậy?"
+        "en": "Saturn has a wide, faint ring around it that a small moon keeps making. What is this ring made of?",
+        "vi": "Sao Thổ có một vành đai rộng và mờ, do một mặt trăng nhỏ liên tục tạo ra. Vành đai ấy làm bằng gì?"
       },
       "choices": [
         {
-          "en": "Somebody painted it white",
-          "vi": "Có người sơn cho nó"
+          "en": "Smoke from fiery volcanoes",
+          "vi": "Khói từ núi lửa đang cháy"
         },
         {
-          "en": "It is full of milk",
-          "vi": "Bên trong nó toàn sữa"
+          "en": "Tiny bits of frozen spray",
+          "vi": "Những hạt nước phun bị đóng băng"
         },
         {
-          "en": "Fresh ice falls on it",
-          "vi": "Băng mới phủ lên nó"
+          "en": "Broken pieces of a spaceship",
+          "vi": "Mảnh vỡ của một phi thuyền"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "why": {
-        "en": "Most of the frozen spray falls back like snow and covers the moon again and again.",
-        "vi": "Phần lớn hạt nước đóng băng rơi trở lại như tuyết, phủ lên mặt trăng hết lần này đến lần khác."
+        "en": "The moon Enceladus sprays out water. It freezes into tiny grains, and some of them spread out into a ring around Saturn!",
+        "vi": "Mặt trăng Enceladus phun nước ra ngoài. Nước đóng băng thành hạt tí hon, và một phần tỏa ra thành vành đai quanh Sao Thổ!"
       }
     }
   ],
