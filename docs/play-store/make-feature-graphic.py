@@ -3,7 +3,7 @@
 
     python3 docs/play-store/make-feature-graphic.py SOURCE_DIR
 
-SOURCE_DIR is the folder capture-screens.cjs writes. The three pictures are cut
+SOURCE_DIR is the folder capture-screens.mjs writes. The three pictures are cut
 from its English screens, where they carry no words.
 
 Needs Pillow and fontTools. The fonts are the app's own. The script checks every

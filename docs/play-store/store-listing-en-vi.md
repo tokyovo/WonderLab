@@ -141,8 +141,8 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| full-en | 1966 | 4000 |
-| full-vi | 2042 | 4000 |
+| full-en | 2051 | 4000 |
+| full-vi | 2113 | 4000 |
 
 ## Graphics
 
@@ -150,7 +150,7 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 | --- | --- | --- |
 | App icon, 512×512 PNG | `docs/play-store/app-icon-512.png`, downscaled from `apps/mobile/assets/icon.png` (1024×1024) | Ready |
 | Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py <captures folder>` |
-| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/en/` and `screenshots/vi/` (8 files each, 1080×1920, 9:16, in the order of their numbers) | Rebuild with `capture-screens.cjs`, then `make-screenshots.py <captures folder>` |
+| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/en/` and `screenshots/vi/` (8 files each, 1080×1920, 9:16, in the order of their numbers) | Rebuild with `capture-screens.mjs`, then `make-screenshots.py <captures folder>` |
 
 The English set goes with en-US and en-AU, the Vietnamese set with vi. Play asks
 for alt text of at most 140 characters with each picture:

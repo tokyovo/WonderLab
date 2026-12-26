@@ -3,7 +3,7 @@
 
     python3 docs/play-store/make-screenshots.py SOURCE_DIR
 
-SOURCE_DIR holds en/NAME.png and vi/NAME.png as capture-screens.cjs writes
+SOURCE_DIR holds en/NAME.png and vi/NAME.png as capture-screens.mjs writes
 them: real screens, 1080 wide. Each is scaled down whole under a headline in
 its own language, with the other language on the line below. The words may take
 no more than a fifth of the picture, and no phone is drawn around the screen:

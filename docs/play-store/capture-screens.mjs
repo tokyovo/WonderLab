@@ -1,6 +1,6 @@
 // Takes the raw phone screens for the Google Play pictures, in English and Vietnamese.
 //
-//   node docs/play-store/capture-screens.cjs PREVIEW_URL OUT_DIR
+//   node docs/play-store/capture-screens.mjs PREVIEW_URL OUT_DIR
 //
 // PREVIEW_URL serves a browser build of apps/mobile. The repo has no such build
 // of its own: the store, the sound and the reminder need stand-ins. The labs are
@@ -10,13 +10,13 @@
 //
 // Every picture is 1080 wide: a 360 x 668 screen, which is a 360 x 800 phone
 // without its status and navigation bars. make-screenshots.py frames them.
-const { chromium } = require("playwright");
-const fs = require("node:fs");
-const path = require("node:path");
+import fs from "node:fs";
+import path from "node:path";
+import { chromium } from "playwright";
 
 const [BASE, OUT] = process.argv.slice(2);
 if (!BASE || !OUT) {
-  console.error("Usage: capture-screens.cjs PREVIEW_URL OUT_DIR");
+  console.error("Usage: capture-screens.mjs PREVIEW_URL OUT_DIR");
   process.exit(1);
 }
 

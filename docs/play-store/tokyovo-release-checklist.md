@@ -121,7 +121,7 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
       8. `08-penguins.png`: Penguin lab, no ads and no accounts
 
       The alt text for each is in the listing file. Each picture is 1080×1920
-      (9:16). `capture-screens.cjs` takes the screens and
+      (9:16). `capture-screens.mjs` takes the screens and
       `python3 docs/play-store/make-screenshots.py SOURCE_DIR` frames them.
       `python3 docs/play-store/check-listing.py` checks their sizes along
       with the listing text.
