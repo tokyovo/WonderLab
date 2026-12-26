@@ -62,6 +62,12 @@ const SPELLINGS: readonly Spelling[] = [
   { write: "neuron", not: ["nơron", "nơ-ron", "nơ ron"] },
   { write: "radar", not: ["ra-đa", "ra đa"] },
   { write: "ô tô", not: ["ô-tô", "xe hơi"] },
+  // Our own Sun. Other suns, gods, stones, false suns and solar panels stay small.
+  { write: "Mặt Trời", not: ["mặt trời"], except: ["pin mặt trời", "điện mặt trời", "năng lượng mặt trời", "mặt trời giả", "thần mặt trời", "đĩa mặt trời", "đá mặt trời", "mặt trời khác", "một mặt trời", "hai mặt trời", "những mặt trời", "các mặt trời", "nhiều mặt trời"] },
+  { write: "magma", not: ["mắc-ma", "mắc ma", "macma"] },
+  { write: "tua bin", not: ["tua-bin", "tuabin", "tuốc bin"] },
+  { write: "proton", not: ["prôtôn"] },
+  { write: "electron", not: ["êlectron", "êlectrôn"] },
   { write: "chuột túi", not: ["kăng-gu-ru", "căng-gu-ru"] },
 ];
 
