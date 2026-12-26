@@ -15,7 +15,6 @@
     "en": [
       "fire",
       "candle",
-      "hot air",
       "astronaut",
       "space station",
       "teardrop"
@@ -23,7 +22,6 @@
     "vi": [
       "cây nến",
       "đốt lửa",
-      "không khí nóng",
       "phi hành gia",
       "trạm vũ trụ"
     ]
@@ -40,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "Scientists had a candle lit on a space station, where everything floats. What did the flame look like?",
-      "vi": "Các nhà khoa học cho thắp nến trên trạm vũ trụ, nơi mọi thứ đều lơ lửng. Ngọn lửa trông thế nào?"
+      "en": "On Earth, what pulls a flame into a point?",
+      "vi": "Trên Trái Đất, cái gì kéo ngọn lửa thành đầu nhọn?"
     },
     "choices": [
       {
-        "en": "Small, round and blue",
-        "vi": "Nhỏ, tròn và xanh"
+        "en": "The wick inside it",
+        "vi": "Sợi bấc ở bên trong"
       },
       {
-        "en": "Tall, thin and red",
-        "vi": "Cao, mảnh và đỏ rực"
+        "en": "Hot air moving up",
+        "vi": "Không khí nóng bay lên"
       },
       {
-        "en": "Pointing down, not up",
-        "vi": "Chĩa xuống dưới"
+        "en": "The light in the room",
+        "vi": "Ánh sáng đèn trong phòng"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "Up there, hot air does not rise. Nothing pulls the flame into a point, so it stays round. It makes less soot too, so it looks blue.",
-      "vi": "Ở đó, không khí nóng không bay lên. Không có gì kéo ngọn lửa thành đầu nhọn nên nó tròn. Nó cũng ít muội than hơn nên có màu xanh."
+      "en": "Hot air is lighter than cool air, so it rises and stretches the flame.",
+      "vi": "Không khí nóng nhẹ hơn không khí mát nên bay lên và kéo dài ngọn lửa."
     }
   },
   "body": {
@@ -116,27 +114,27 @@
   "quiz": [
     {
       "question": {
-        "en": "On Earth, what pulls a flame into a point?",
-        "vi": "Trên Trái Đất, cái gì kéo ngọn lửa thành đầu nhọn?"
+        "en": "Scientists had a candle lit on a space station, where everything floats. What did the flame look like?",
+        "vi": "Các nhà khoa học cho thắp nến trên trạm vũ trụ, nơi mọi thứ đều lơ lửng. Ngọn lửa trông thế nào?"
       },
       "choices": [
         {
-          "en": "The wick",
-          "vi": "Sợi bấc"
+          "en": "Small, round and blue",
+          "vi": "Nhỏ, tròn và xanh"
         },
         {
-          "en": "Hot air moving up",
-          "vi": "Không khí nóng bay lên"
+          "en": "Tall, thin and red",
+          "vi": "Cao, mảnh và đỏ rực"
         },
         {
-          "en": "The light in the room",
-          "vi": "Ánh sáng đèn trong phòng"
+          "en": "Pointing down, not up",
+          "vi": "Chĩa xuống dưới"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "why": {
-        "en": "Hot air is lighter than cool air, so it rises and stretches the flame.",
-        "vi": "Không khí nóng nhẹ hơn không khí mát nên bay lên và kéo dài ngọn lửa."
+        "en": "Up there, hot air does not rise. Nothing pulls the flame into a point, so it stays round. It makes less soot too, so it looks blue.",
+        "vi": "Ở đó, không khí nóng không bay lên. Không có gì kéo ngọn lửa thành đầu nhọn nên nó tròn. Nó cũng ít muội than hơn nên có màu xanh."
       }
     },
     {

@@ -40,35 +40,35 @@
   },
   "guess": {
     "question": {
-      "en": "What do red-shanked doucs eat most?",
-      "vi": "Voọc chà vá chân nâu ăn gì nhiều nhất?"
+      "en": "This monkey has a very big tummy. What is inside?",
+      "vi": "Loài khỉ này có cái bụng rất to. Bên trong có gì?"
     },
     "choices": [
       {
-        "en": "Young leaves",
-        "vi": "Lá non"
+        "en": "Water for the dry season",
+        "vi": "Nước để dành cho mùa khô"
       },
       {
-        "en": "Fish and crabs",
-        "vi": "Cá và cua"
+        "en": "A stomach with several rooms",
+        "vi": "Dạ dày có nhiều ngăn"
       },
       {
-        "en": "Mice",
-        "vi": "Chuột"
+        "en": "Air, so that it can float",
+        "vi": "Không khí để nổi trên nước"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "They pick them high in the trees and also like buds and fruit.",
-      "vi": "Chúng hái lá trên cây cao, và thích cả chồi lẫn quả."
+      "en": "Leaves are hard to digest. In the stomach, bacteria help to break them down, as in a cow.",
+      "vi": "Lá cây rất khó tiêu. Trong dạ dày, vi khuẩn lên men thức ăn dai, giống như ở bò."
     }
   },
   "body": {
     "en": {
-      "kids": "High in the trees of Vietnam something colourful is moving. It is a monkey! It seems to wear red stockings, white sleeves and a white beard. It is a red-shanked douc.\n\nDoucs climb, leap and sleep up there. They hardly ever come down.\n\nTheir favourite food is young leaves. Leaves are hard to digest, so the douc has a big tummy with several rooms.\n\nSadly few doucs are left. Forests were cut down and people hunted them. Today many people help to protect them. If you see one, just watch quietly.",
-      "explorer": "Grey body, dark red lower legs, white forearms, a golden face with a long white beard: hardly any other monkey is as colourful as the red-shanked douc. It lives only in Vietnam, Laos and a corner of Cambodia.\n\nIt spends most of its life in the treetops. From branch to branch it can leap up to six metres, arms stretched above its head, and land on its feet. The long tail helps it to balance, but it cannot grip with it.\n\nDoucs eat mostly leaves, and also buds, fruit, seeds and flowers. In their stomach, which has several parts, bacteria ferment the tough food, as in a cow.\n\nThey live in groups that change. Smaller families go looking for food during the day and often meet again to sleep.\n\nThe species is critically endangered. One good place to see it is the Son Tra peninsula, right next to the big city of Da Nang.",
-      "adult": "Da Nang has more than a million inhabitants, beach hotels and dense traffic. At its edge rises the wooded Son Tra peninsula, and in the crowns of its trees sit some of the rarest monkeys in the world.\n\nRed-shanked doucs are leaf eaters. In the wild about four fifths of their food is leaves and buds, most of them young. Their stomach has several chambers in which bacteria break down fibre. That takes time, and so the animals rest a lot, about a third of the day in one study. A douc on a branch with a round belly is not fat. It is digesting.\n\nThey are calm with one another. Fights are rare and short. They speak with their faces: a stare is a threat, an open mouth with bared teeth can calm things down. Families split up during the day and come together at night.\n\nThe species is critically endangered. It was hunted for meat and traditional medicine, and sold as a pet. Forest was lost through war, logging, fields and towns.\n\nSon Tra gives reason for hope. When resorts were planned there in 2016, thousands of people signed a protest, and the project was stopped. The organisation GreenViet counted about 1,300 doucs in 2017; a later count, not yet published when it was reported, gave more than 2,000.\n\nVisitors can help by staying on the road, keeping their distance and not feeding them.",
-      "deep_dive": "What does a douc eat when nobody serves it leaves? In 2016 an international team compared gut bacteria from red-shanked doucs in the wild, in a sanctuary and in zoos. The result was a staircase. Wild animals had their own typical bacteria. In zoos many of these were missing, and types of bacteria that are common in modern humans had moved in. Animals in the sanctuary lay in between. The main reason seemed to be the food: less fibre and fewer kinds of plants. The researchers saw a parallel to people who change to a Western lifestyle. For zoos it is a practical hint: what is on the menu decides who lives in the gut.\n\nIn the wild, a band has on average about 18 members, divided into units of six or seven. During the morning the units go their own way, and overnight they join up. Biologists call this fission and fusion. It probably reduces quarrels over food. On Son Tra, researchers recorded slightly more joining than splitting.\n\nChildren are the acrobats. Young doucs swing by their arms for about a third of their movements, adult males only for a tenth. The heavier the body, the more they walk and leap.\n\nHow many are left? That is not easy to say. The largest population is thought to live in central Laos, around the Nakai-Nam Theun protected area. In Vietnam the animals are scattered over isolated patches of forest. A peninsula such as Son Tra is an island for them. A family needs at least about 12 hectares, and if groups cannot mix with others for generations, relatives mate and the population becomes weaker. Protecting the forest is therefore only the first step.\n\nOne name for the douc is \"queen of primates\". Another, \"costumed ape\", is wrong: it is a monkey with a tail. But anyone who has seen one in the evening light above Da Nang understands how people came up with it."
+      "kids": "High in the trees of Vietnam something colorful is moving. It is a monkey! It seems to wear red stockings, white sleeves and a white beard. It is a red-shanked douc.\n\nDoucs climb, leap and sleep up there. They hardly ever come down.\n\nTheir favorite food is young leaves. Leaves are hard to digest, so the douc has a big tummy with several rooms.\n\nSadly few doucs are left. Forests were cut down and people hunted them. Today many people help to protect them. If you see one, just watch quietly.",
+      "explorer": "Gray body, dark red lower legs, white forearms, a golden face with a long white beard: hardly any other monkey is as colorful as the red-shanked douc. It lives only in Vietnam, Laos and a corner of Cambodia.\n\nIt spends most of its life in the treetops. From branch to branch it can leap up to six meters, arms stretched above its head, and land on its feet. The long tail helps it to balance, but it cannot grip with it.\n\nDoucs eat mostly leaves, and also buds, fruit, seeds and flowers. In their stomach, which has several parts, bacteria ferment the tough food, as in a cow.\n\nThey live in groups that change. Smaller families go looking for food during the day and often meet again to sleep.\n\nThe species is critically endangered. One good place to see it is the Son Tra peninsula, right next to the big city of Da Nang.",
+      "adult": "Da Nang has more than a million inhabitants, beach hotels and dense traffic. At its edge rises the wooded Son Tra peninsula, and in the crowns of its trees sit some of the rarest monkeys in the world.\n\nRed-shanked doucs are leaf eaters. In the wild about four fifths of their food is leaves and buds, most of them young. Their stomach has several chambers in which bacteria break down fiber. That takes time, and so the animals rest a lot, about a third of the day in one study. A douc on a branch with a round belly is not fat. It is digesting.\n\nThey are calm with one another. Fights are rare and short. They speak with their faces: a stare is a threat, an open mouth with bared teeth can calm things down. Families split up during the day and come together at night.\n\nThe species is critically endangered. It was hunted for meat and traditional medicine, and sold as a pet. Forest was lost through war, logging, fields and towns.\n\nSon Tra gives reason for hope. When resorts were planned there in 2016, thousands of people signed a protest, and the project was stopped. The organization GreenViet counted about 1,300 doucs in 2017; a later count, not yet published when it was reported, gave more than 2,000.\n\nVisitors can help by staying on the road, keeping their distance and not feeding them.",
+      "deep_dive": "What does a douc eat when nobody serves it leaves? In 2016 an international team compared gut bacteria from red-shanked doucs in the wild, in a sanctuary and in zoos. The result was a staircase. Wild animals had their own typical bacteria. In zoos many of these were missing, and types of bacteria that are common in modern humans had moved in. Animals in the sanctuary lay in between. The main reason seemed to be the food: less fiber and fewer kinds of plants. The researchers saw a parallel to people who change to a Western lifestyle. For zoos it is a practical hint: what is on the menu decides who lives in the gut.\n\nIn the wild, a band has on average about 18 members, divided into units of six or seven. During the morning the units go their own way, and overnight they join up. Biologists call this fission and fusion. It probably reduces quarrels over food. On Son Tra, researchers recorded slightly more joining than splitting.\n\nChildren are the acrobats. Young doucs swing by their arms for about a third of their movements, adult males only for a tenth. The heavier the body, the more they walk and leap.\n\nHow many are left? That is not easy to say. The largest population is thought to live in central Laos, around the Nakai-Nam Theun protected area. In Vietnam the animals are scattered over isolated patches of forest. A peninsula such as Son Tra is an island for them. A family needs at least about 12 hectares, and if groups cannot mix with others for generations, relatives mate and the population becomes weaker. Protecting the forest is therefore only the first step.\n\nOne name for the douc is \"queen of primates\". Another, \"costumed ape\", is wrong: it is a monkey with a tail. But anyone who has seen one in the evening light above Da Nang understands how people came up with it."
     },
     "vi": {
       "kids": "Trên cây cao ở Việt Nam có thứ gì đó nhiều màu đang chuyển động. Một chú khỉ! Trông như nó đi tất đỏ, mặc áo tay trắng và để râu trắng. Đó là voọc chà vá chân nâu.\n\nVoọc leo trèo, nhảy nhót và ngủ trên đó. Chúng rất ít khi xuống đất.\n\nMón khoái khẩu của chúng là lá non. Lá khó tiêu, nên voọc có cái bụng to với nhiều ngăn.\n\nBuồn thay, voọc không còn nhiều. Rừng bị chặt, voọc bị săn bắt. Ngày nay nhiều người đang giúp bảo vệ chúng. Nếu gặp, bạn hãy lặng lẽ ngắm thôi nhé.",
@@ -78,7 +78,7 @@
     }
   },
   "didYouKnow": {
-    "en": "A red-shanked douc can leap about six metres from tree to tree. That is longer than a car.",
+    "en": "A red-shanked douc can leap about six meters from tree to tree. That is longer than a car.",
     "vi": "Voọc chà vá chân nâu có thể nhảy xa khoảng sáu mét từ cây này sang cây kia. Xa hơn cả chiều dài một chiếc ô tô."
   },
   "words": [
@@ -125,7 +125,7 @@
           "vi": "Bằng cây bút chì"
         },
         {
-          "en": "About six metres",
+          "en": "About six meters",
           "vi": "Khoảng sáu mét"
         },
         {

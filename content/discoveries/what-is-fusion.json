@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "Where on Earth has it been hotter than the center of the Sun?",
-      "vi": "Ở đâu trên Trái Đất từng nóng hơn cả tâm Mặt Trời?"
+      "en": "In 1997 a machine in England heated thin gas. How hot did it get, compared with the center of the Sun?",
+      "vi": "Năm 1997, một cỗ máy ở Anh nung nóng khí loãng. So với tâm Mặt Trời, khí ấy nóng đến đâu?"
     },
     "choices": [
       {
-        "en": "Deep in a volcano",
-        "vi": "Trong lòng núi lửa"
+        "en": "Only about half as hot",
+        "vi": "Chỉ nóng bằng khoảng một nửa"
       },
       {
-        "en": "In a hot desert",
-        "vi": "Ở một sa mạc nóng"
+        "en": "Just as hot as the Sun's center",
+        "vi": "Nóng đúng bằng tâm Mặt Trời"
       },
       {
-        "en": "Inside a machine",
-        "vi": "Bên trong một cỗ máy"
+        "en": "About ten times hotter",
+        "vi": "Nóng gấp khoảng mười lần"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "In 1997 a machine in England heated thin gas to about 150 million °C. The center of the Sun is about 15 million °C.",
-      "vi": "Năm 1997, một cỗ máy ở Anh nung khí loãng tới khoảng 150 triệu °C. Tâm Mặt Trời nóng khoảng 15 triệu °C."
+      "en": "It reached about 150 million °C. The center of the Sun is about 15 million °C. The bits of hydrogen only join when they are very, very hot!",
+      "vi": "Khí nóng tới khoảng 150 triệu °C, còn tâm Mặt Trời khoảng 15 triệu °C. Phải nóng thật là nóng thì các hạt hydro mới chịu ghép lại!"
     }
   },
   "body": {

@@ -8,8 +8,8 @@
     "vi": "Đèn LED phát sáng thế nào?"
   },
   "hook": {
-    "en": "Inside most white LED lamps hides a bright blue light.",
-    "vi": "Bên trong hầu hết đèn LED trắng có giấu một ánh sáng xanh rực."
+    "en": "The part that shines is as small as a grain of sand, and it lasts for years.",
+    "vi": "Phần phát sáng chỉ bé như hạt cát, vậy mà dùng được nhiều năm."
   },
   "search": {
     "en": [
@@ -37,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "A lamp shines white. What color does the tiny LED chip inside usually make?",
-      "vi": "Chiếc đèn sáng màu trắng. Con chip LED tí hon bên trong thường phát ra màu gì?"
+      "en": "An LED lamp uses much less electricity than an old bulb. Why?",
+      "vi": "Đèn LED tốn ít điện hơn bóng đèn cũ rất nhiều. Vì sao?"
     },
     "choices": [
       {
-        "en": "White",
-        "vi": "Trắng"
+        "en": "It soaks up sunlight during the day",
+        "vi": "Ban ngày nó hút sẵn ánh nắng"
       },
       {
-        "en": "Green",
-        "vi": "Xanh lá"
+        "en": "It needs no hot, glowing wire",
+        "vi": "Nó không cần sợi dây nóng rực"
       },
       {
-        "en": "Blue",
-        "vi": "Xanh dương"
+        "en": "Its glass is much thicker",
+        "vi": "Lớp vỏ của nó dày hơn nhiều"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "The chip makes blue light. A yellow coating changes some of it to other colors, and together they look white.",
-      "vi": "Con chip phát ánh sáng xanh dương. Lớp phủ màu vàng đổi một phần thành màu khác, hòa lại trông như trắng."
+      "en": "Old bulbs waste most of their energy as heat. An LED turns much more of it into light.",
+      "vi": "Bóng đèn cũ phí phần lớn năng lượng thành nhiệt. LED biến được nhiều hơn hẳn thành ánh sáng."
     }
   },
   "body": {
@@ -113,27 +113,27 @@
   "quiz": [
     {
       "question": {
-        "en": "Why does an LED use less electricity than an old bulb?",
-        "vi": "Vì sao đèn LED tốn ít điện hơn bóng đèn cũ?"
+        "en": "A lamp shines white. What color does the tiny LED chip inside usually make?",
+        "vi": "Chiếc đèn sáng màu trắng. Con chip LED tí hon bên trong thường phát ra màu gì?"
       },
       "choices": [
         {
-          "en": "It needs no hot, glowing wire",
-          "vi": "Nó không cần sợi dây nóng rực"
+          "en": "White",
+          "vi": "Trắng"
         },
         {
-          "en": "It is painted bright white all over",
-          "vi": "Nó được sơn trắng từ trong ra ngoài"
+          "en": "Green",
+          "vi": "Xanh lá"
         },
         {
-          "en": "It only works at night",
-          "vi": "Nó chỉ chạy vào ban đêm"
+          "en": "Blue",
+          "vi": "Xanh dương"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "why": {
-        "en": "Old bulbs waste most of their energy as heat. An LED turns much more of it into light.",
-        "vi": "Bóng đèn cũ phí phần lớn năng lượng thành nhiệt. LED biến được nhiều hơn hẳn thành ánh sáng."
+        "en": "The chip makes blue light. A yellow coating changes some of it to other colors, and together they look white.",
+        "vi": "Con chip phát ánh sáng xanh dương. Lớp phủ màu vàng đổi một phần thành màu khác, hòa lại trông như trắng."
       }
     },
     {

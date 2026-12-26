@@ -36,27 +36,27 @@
   },
   "guess": {
     "question": {
-      "en": "You spin around and stop. What is still moving inside you?",
-      "vi": "Bạn xoay vòng rồi dừng lại. Trong người bạn, cái gì vẫn còn chuyển động?"
+      "en": "After a lot of spinning, one of these groups feels dizzy for a shorter time. Which one?",
+      "vi": "Sau khi xoay nhiều vòng, nhóm nào dưới đây hết chóng mặt nhanh hơn?"
     },
     "choices": [
       {
-        "en": "The liquid in your ears",
-        "vi": "Chất lỏng trong tai"
+        "en": "People with small ears",
+        "vi": "Người có đôi tai nhỏ"
       },
       {
-        "en": "Your brain, turning in your head",
-        "vi": "Bộ não đang quay trong đầu"
+        "en": "People who hold their breath",
+        "vi": "Người biết nín thở"
       },
       {
-        "en": "The air in your lungs",
-        "vi": "Không khí trong phổi"
+        "en": "Ballet dancers",
+        "vi": "Diễn viên ba lê"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "Little curved tubes in your ears are filled with liquid. It keeps going for a while after you stop, and that fools your brain.",
-      "vi": "Trong tai bạn có những ống cong nhỏ chứa đầy chất lỏng. Khi bạn dừng, nó vẫn chảy thêm một lúc và đánh lừa não."
+      "en": "They have practiced turning for years. Scientists think their brains have learned to listen less to their ears.",
+      "vi": "Họ đã tập xoay nhiều năm. Các nhà khoa học cho rằng não họ đã học được cách bớt nghe theo tai."
     }
   },
   "body": {
@@ -137,27 +137,27 @@
     },
     {
       "question": {
-        "en": "Who feels dizzy for a shorter time after spinning?",
-        "vi": "Sau khi xoay vòng, ai hết chóng mặt nhanh hơn?"
+        "en": "You spin around and stop. What is still moving inside you?",
+        "vi": "Bạn xoay vòng rồi dừng lại. Trong người bạn, cái gì vẫn còn chuyển động?"
       },
       "choices": [
         {
-          "en": "Ballet dancers",
-          "vi": "Diễn viên ba lê"
+          "en": "The liquid in your ears",
+          "vi": "Chất lỏng trong tai"
         },
         {
-          "en": "People who are asleep",
-          "vi": "Người đang ngủ"
+          "en": "Your brain, turning in your head",
+          "vi": "Bộ não đang quay trong đầu"
         },
         {
-          "en": "People with cold ears",
-          "vi": "Người bị lạnh tai"
+          "en": "The air in your lungs",
+          "vi": "Không khí trong phổi"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "They have practiced turning for years, and their brains have got used to it.",
-        "vi": "Họ đã tập xoay nhiều năm nên não đã quen."
+        "en": "Little curved tubes in your ears are filled with liquid. It keeps going for a while after you stop, and that fools your brain.",
+        "vi": "Trong tai bạn có những ống cong nhỏ chứa đầy chất lỏng. Khi bạn dừng, nó vẫn chảy thêm một lúc và đánh lừa não."
       }
     }
   ],

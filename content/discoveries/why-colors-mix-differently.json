@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "You shine a red, a green and a blue lamp on the same spot of a white wall. What do you see?",
-      "vi": "Bạn chiếu đèn đỏ, đèn xanh lá và đèn xanh dương vào cùng một chỗ trên tường trắng. Bạn thấy gì?"
+      "en": "A printer can print almost every color. How many different inks does it need?",
+      "vi": "Máy in tạo ra được gần như mọi màu. Nó cần bao nhiêu loại mực?"
     },
     "choices": [
       {
-        "en": "White",
-        "vi": "Màu trắng"
+        "en": "About a hundred",
+        "vi": "Khoảng một trăm"
       },
       {
-        "en": "Black",
-        "vi": "Màu đen"
+        "en": "Exactly twenty",
+        "vi": "Đúng hai mươi"
       },
       {
-        "en": "Dark brown",
-        "vi": "Màu nâu sẫm"
+        "en": "Just four",
+        "vi": "Chỉ bốn loại"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "why": {
-      "en": "Every lamp adds light, so the spot gets brighter and brighter until it looks white.",
-      "vi": "Mỗi đèn thêm một ít ánh sáng, nên chỗ đó sáng dần lên cho đến khi trông thành trắng."
+      "en": "Blue, pink, yellow and black are enough. Each colored ink swallows a part of the light, and what is left makes the color you see.",
+      "vi": "Xanh, hồng, vàng và đen là đủ. Mỗi loại mực màu nuốt đi một phần ánh sáng, phần còn lại tạo nên màu bạn thấy."
     }
   },
   "body": {

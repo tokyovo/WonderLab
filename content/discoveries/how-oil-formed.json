@@ -16,14 +16,12 @@
       "gasoline",
       "petrol",
       "fuel",
-      "plastic",
       "dinosaur",
       "underground"
     ],
     "vi": [
       "xăng",
       "nhiên liệu",
-      "nhựa",
       "khủng long",
       "lòng đất"
     ]
@@ -40,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "Oil comes from things that once lived. What were most of them?",
-      "vi": "Dầu mỏ đến từ những sinh vật từng sống. Phần lớn chúng là gì?"
+      "en": "Fuel for cars is made from oil. What else is?",
+      "vi": "Xăng cho ô tô được làm ra từ dầu mỏ. Còn thứ gì nữa?"
     },
     "choices": [
       {
-        "en": "Huge dinosaurs",
-        "vi": "Khủng long khổng lồ"
+        "en": "Glass marbles",
+        "vi": "Những viên bi thủy tinh"
       },
       {
-        "en": "Woolly mammoths",
-        "vi": "Voi ma mút lông xù"
+        "en": "Plastic toys",
+        "vi": "Đồ chơi bằng nhựa"
       },
       {
-        "en": "Tiny sea life",
-        "vi": "Sinh vật biển tí hon"
+        "en": "Pots made of clay",
+        "vi": "Nồi bằng đất nung"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "Most of it comes from plankton and algae, so small that you would need a microscope to see many of them.",
-      "vi": "Phần lớn đến từ sinh vật phù du và tảo, nhiều loài nhỏ đến mức phải dùng kính hiển vi mới thấy."
+      "en": "Some of the oil ends up in plastic. So a plastic toy began as very old sea life!",
+      "vi": "Một phần dầu mỏ trở thành nhựa. Vậy là món đồ chơi nhựa bắt đầu từ sự sống của biển xưa!"
     }
   },
   "body": {

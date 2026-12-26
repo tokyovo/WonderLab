@@ -4,12 +4,12 @@
   "color": "ember",
   "icon": "🪢",
   "title": {
-    "en": "The Empire That Wrote in Knots",
-    "vi": "Đế chế ghi sổ bằng nút thắt"
+    "en": "The Secret of the Inca Strings",
+    "vi": "Bí mật những sợi dây của người Inca"
   },
   "hook": {
-    "en": "The Inca ran a huge empire without pen or paper. They used string.",
-    "vi": "Người Inca cai quản một đế chế rộng lớn không cần giấy bút. Họ dùng dây."
+    "en": "Fewer than 1,400 of these old bundles of string are left in the whole world.",
+    "vi": "Cả thế giới nay chỉ còn chưa tới 1.400 chùm dây cổ như thế này."
   },
   "search": {
     "en": [
@@ -18,7 +18,8 @@
       "rope",
       "South America",
       "Andes",
-      "ancient people"
+      "ancient people",
+      "number"
     ],
     "vi": [
       "quipu",
@@ -26,7 +27,8 @@
       "nút dây",
       "Nam Mỹ",
       "dãy Andes",
-      "bí ẩn"
+      "bí ẩn",
+      "con số"
     ]
   },
   "picture": {

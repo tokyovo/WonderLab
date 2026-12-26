@@ -1,0 +1,197 @@
+{
+  "slug": "moonquakes",
+  "category": "space",
+  "color": "night",
+  "icon": "🫨",
+  "title": {
+    "en": "Does the Moon have earthquakes?",
+    "vi": "Mặt Trăng có động đất không?"
+  },
+  "hook": {
+    "en": "A quake on Earth is usually over in a minute. On the Moon it can go on for an hour.",
+    "vi": "Động đất thường chỉ rung chưa đầy một phút. Trên Mặt Trăng có khi rung cả giờ."
+  },
+  "search": {
+    "en": [
+      "shaking",
+      "tremor",
+      "Apollo",
+      "cliff",
+      "fault",
+      "seismometer"
+    ],
+    "vi": [
+      "rung lắc",
+      "địa chấn",
+      "Apollo",
+      "vách đá",
+      "đứt gãy",
+      "địa chấn kế"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A round instrument on shiny foil on the Moon. Apollo 14 astronauts set it up to feel moonquakes.",
+      "vi": "Một thiết bị tròn đặt trên lớp lá kim loại sáng bóng ở Mặt Trăng. Phi hành gia Apollo 14 lắp nó để đo rung chấn."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/as14-67-09362"
+  },
+  "guess": {
+    "question": {
+      "en": "The Moon has small cliffs that run for kilometers. What made them?",
+      "vi": "Mặt Trăng có những vách đá nhỏ dài hàng kilômét. Vì sao có chúng?"
+    },
+    "choices": [
+      {
+        "en": "Rivers cut them long ago",
+        "vi": "Ngày xưa sông đã cắt nên"
+      },
+      {
+        "en": "A comet dragged its tail there",
+        "vi": "Đuôi sao chổi quệt qua đó"
+      },
+      {
+        "en": "The Moon is shrinking",
+        "vi": "Mặt Trăng đang co lại"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The Moon is slowly cooling, and cooling things shrink. Its hard skin breaks and one side slides up.",
+      "vi": "Mặt Trăng nguội dần, mà vật nguội đi thì co lại. Lớp vỏ cứng nứt ra, một bên trượt lên trên bên kia."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sometimes the Moon shakes! We call it a moonquake.\n\nHow do we know? Astronauts left machines there that feel shaking. The machines listened for years and sent the news home by radio.\n\nWhy does it shake? One reason is that the Moon is getting smaller. It is slowly cooling, and it shrinks a tiny bit, like a grape that turns into a raisin. A grape's skin wrinkles. The Moon's hard skin cracks instead!\n\nA strong moonquake can shake for a very long time, much longer than a quake on Earth.",
+      "explorer": "Between 1969 and 1972, astronauts from five Apollo landings set up instruments called seismometers. Four of them kept working until 1977. They showed that the Moon is not completely quiet.\n\nThere are several kinds of moonquakes. Deep ones start hundreds of kilometers down, where the pull of Earth stretches and squeezes the Moon. Some come from rocks that crash into it. Very small ones happen when the ground warms up after a freezing night.\n\nThe strongest are the shallow ones. The instruments recorded 28 of them, and the biggest reached about magnitude 5. That is strong enough to damage buildings, if there were any.\n\nWhy do they last so long? The upper crust of the Moon is broken by billions of years of impacts. Shaking bounces around in all those cracks. There is also little to soak it up, because the inside of the Moon is colder and stiffer than the inside of Earth.",
+      "adult": "Earthquakes mostly happen where great plates of crust push against each other. The Moon has no such plates, so its quakes were a surprise to many when the first records came in.\n\nOne cause turned out to be shrinking. The interior has been cooling since the Moon was born. Over the last few hundred million years this has made it about 50 meters slimmer. A brittle crust cannot shrink gently. It snaps, and one slab is pushed over the next. The result is a low cliff, usually tens of meters high and a few kilometers long. A NASA spacecraft has photographed more than 3,500 of them, and the last Apollo crew drove their rover up one.\n\nAre these faults still moving? In 2019, a team went back to the old Apollo records with a new method and found that 8 of the 28 shallow quakes lay close to such cliffs. They think it very likely that the faults caused them. It is good evidence, but it rests on only four instruments, all on the side that faces us.\n\nThe question is now a practical one. In a study published in November 2026, engineers made the first model of ground shaking designed for the Moon. Strong shaking there can reach more than 1,000 kilometers, and in the Apollo records it lasted about 54 minutes on average. Anybody who plans a building near the south pole will want to know that.",
+      "deep_dive": "Four small stations, switched off in 1977, still supply nearly everything we know about shaking on the Moon. What they caught falls into groups. The deep moonquakes, around 700 to 1,000 kilometers down, are weak and come in clusters. They follow the tides that Earth raises in the rock. The shallow ones are rare, only 28 in about eight years, but far stronger. Other signals came from impacts and from the ground heating up and cooling down each lunar day.\n\nThese signals did more than count quakes. Waves bend and bounce when they cross from one layer into another, so they work like an X-ray. In 2011 a team used the old recordings to argue that the Moon has a solid inner core about 240 kilometers in radius, wrapped in a liquid shell.\n\nThe records are strange to an earthquake expert. A quake on Earth gives sharp, clear pulses. On the Moon the signal swells slowly and then fades over a long time, because the shattered upper crust scatters the waves in every direction. That also blurs the details that scientists would like to read.\n\nThe link between shallow quakes and shrinking is not the whole answer. The 2019 study found that six of its eight quakes struck when the Moon was near its farthest point from Earth, which hints that Earth's pull helps to set off faults that are already under stress. Its authors gave the chance of a mere coincidence as less than 4 percent. Even the depth is unsure: one NASA page gives 20 to 30 kilometers for the shallow quakes, while the guide to the Apollo data says only that they lie in the upper 100.\n\nMore instruments would settle a lot. India's Chandrayaan-3 lander recorded one possible moonquake in August 2023. China's Chang'e 7 is to carry a seismometer to the south pole region, but its launch was put off from August 2026 to 2027. Until such data arrive, designers of a lunar base must work with recordings that are half a century old."
+    },
+    "vi": {
+      "kids": "Đôi khi Mặt Trăng cũng rung lắc! Người ta gọi đó là động đất trên Mặt Trăng.\n\nLàm sao ta biết? Các phi hành gia đã để lại ở đó những chiếc máy cảm nhận được rung động. Chúng lắng nghe suốt nhiều năm và gửi tin về nhà bằng sóng vô tuyến.\n\nVì sao lại rung? Một lý do là Mặt Trăng đang nhỏ lại. Nó nguội dần và co đi một chút, như quả nho khô lại. Vỏ nho thì nhăn nheo. Còn lớp vỏ cứng của Mặt Trăng thì nứt ra!\n\nMột trận mạnh có thể rung rất lâu, lâu hơn nhiều so với động đất trên Trái Đất.",
+      "explorer": "Từ năm 1969 đến 1972, phi hành gia của năm chuyến Apollo đã đặt trên Mặt Trăng những thiết bị gọi là địa chấn kế. Bốn trong số đó hoạt động đến tận năm 1977. Chúng cho thấy Mặt Trăng không hoàn toàn yên tĩnh.\n\nCó nhiều loại động đất trên Mặt Trăng. Loại sâu bắt đầu ở hàng trăm kilômét bên dưới, nơi lực hút của Trái Đất kéo giãn rồi ép Mặt Trăng lại. Có loại do đá từ vũ trụ đâm vào. Loại rất nhỏ xảy ra khi mặt đất ấm lên sau một đêm giá buốt.\n\nMạnh nhất là loại nông. Các máy ghi được 28 trận như vậy, trận lớn nhất khoảng 5 độ. Chừng ấy đủ làm hỏng nhà cửa, nếu ở đó có nhà.\n\nVì sao chúng kéo dài đến thế? Lớp vỏ phía trên của Mặt Trăng đã nứt vỡ vì hàng tỉ năm va chạm. Rung động dội qua dội lại trong những vết nứt ấy. Cũng có rất ít thứ làm nó tắt đi, vì bên trong Mặt Trăng lạnh và cứng hơn bên trong Trái Đất.",
+      "adult": "Động đất phần lớn xảy ra ở nơi các mảng vỏ khổng lồ xô vào nhau. Mặt Trăng không có những mảng như thế, nên khi số liệu đầu tiên gửi về, chuyện nó rung lắc là một phát hiện bất ngờ.\n\nMột nguyên nhân hóa ra là sự co lại. Bên trong Mặt Trăng nguội dần từ khi nó ra đời. Trong vài trăm triệu năm gần đây, nó đã \"gầy\" đi khoảng 50 mét. Lớp vỏ giòn không thể co lại nhẹ nhàng. Nó gãy ra, và mảng này bị đẩy chồm lên mảng kia. Kết quả là một vách đá thấp, thường cao vài chục mét và dài vài kilômét. Một tàu vũ trụ của NASA đã chụp được hơn 3.500 vách như vậy, và phi hành đoàn Apollo cuối cùng từng lái xe vượt lên một vách.\n\nCác đứt gãy ấy còn hoạt động không? Năm 2019, một nhóm nghiên cứu phân tích lại số liệu Apollo cũ bằng phương pháp mới và thấy 8 trong 28 trận động đất nông nằm gần những vách đá này. Họ cho rằng rất có thể chính các đứt gãy gây ra chúng. Đó là bằng chứng tốt, nhưng chỉ dựa trên bốn thiết bị, tất cả đều ở nửa hướng về phía chúng ta.\n\nNay câu hỏi này đã trở thành chuyện thực tế. Trong một nghiên cứu công bố tháng 11 năm 2026, các kỹ sư lập mô hình rung lắc mặt đất đầu tiên dành riêng cho Mặt Trăng. Rung mạnh ở đó có thể lan xa hơn 1.000 kilômét, và theo số liệu Apollo thì kéo dài trung bình khoảng 54 phút. Ai định xây nhà gần cực nam hẳn sẽ muốn biết điều đó.",
+      "deep_dive": "Bốn trạm nhỏ, đã tắt từ năm 1977, đến nay vẫn cung cấp gần như mọi điều ta biết về rung động trên Mặt Trăng. Những gì chúng ghi được chia thành vài nhóm. Động đất sâu, ở khoảng 700 đến 1.000 kilômét bên dưới, thì yếu và hay xảy ra thành cụm. Chúng đi theo nhịp thủy triều mà Trái Đất gây ra trong đá. Loại nông thì hiếm, chỉ 28 trận trong khoảng tám năm, nhưng mạnh hơn nhiều. Những tín hiệu khác đến từ va chạm và từ mặt đất nóng lên, lạnh đi trong mỗi ngày Mặt Trăng.\n\nNhững tín hiệu này không chỉ để đếm số trận. Sóng bị bẻ cong và dội lại khi đi từ lớp này sang lớp khác, nên chúng giống như tia X. Năm 2011, một nhóm nghiên cứu dùng các bản ghi cũ để nêu rằng Mặt Trăng có lõi trong rắn, bán kính khoảng 240 kilômét, bọc trong một lớp lỏng.\n\nVới chuyên gia động đất, các bản ghi này rất lạ. Một trận động đất trên Trái Đất cho những xung rõ và gọn. Trên Mặt Trăng, tín hiệu dâng lên từ từ rồi tắt dần rất lâu, vì lớp vỏ vỡ vụn phía trên làm sóng tán ra mọi hướng. Điều đó cũng làm nhòe những chi tiết mà các nhà khoa học muốn đọc.\n\nMối liên hệ giữa động đất nông và sự co lại chưa phải là toàn bộ câu trả lời. Nghiên cứu năm 2019 thấy sáu trong tám trận xảy ra khi Mặt Trăng ở gần điểm xa Trái Đất nhất, gợi ý rằng lực hút của Trái Đất góp phần làm trượt những đứt gãy vốn đã căng sẵn. Các tác giả tính rằng khả năng chỉ là trùng hợp chưa đến 4 phần trăm. Ngay cả độ sâu cũng chưa chắc: một trang của NASA ghi động đất nông ở 20 đến 30 kilômét, còn tài liệu hướng dẫn số liệu Apollo chỉ nói chúng nằm trong 100 kilômét trên cùng.\n\nCó thêm thiết bị thì nhiều điều sẽ sáng tỏ. Tàu đổ bộ Chandrayaan-3 của Ấn Độ ghi được một trận có thể là động đất trên Mặt Trăng vào tháng 8 năm 2023. Hằng Nga 7 của Trung Quốc sẽ mang một địa chấn kế đến vùng cực nam, nhưng việc phóng đã bị hoãn từ tháng 8 năm 2026 sang năm 2027. Trong khi chờ số liệu ấy, người thiết kế căn cứ Mặt Trăng vẫn phải dựa vào những bản ghi đã nửa thế kỷ tuổi."
+    }
+  },
+  "didYouKnow": {
+    "en": "Over the last few hundred million years, the Moon has become about 50 meters slimmer. That is the length of an Olympic swimming pool!",
+    "vi": "Trong vài trăm triệu năm gần đây, Mặt Trăng đã \"gầy\" đi khoảng 50 mét, bằng chiều dài một hồ bơi Olympic!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "moonquake",
+        "vi": "động đất trên Mặt Trăng"
+      },
+      "meaning": {
+        "en": "A shaking of the ground on the Moon.",
+        "vi": "Sự rung lắc của mặt đất trên Mặt Trăng."
+      }
+    },
+    {
+      "term": {
+        "en": "seismometer",
+        "vi": "địa chấn kế"
+      },
+      "meaning": {
+        "en": "A machine that feels and records shaking.",
+        "vi": "Máy cảm nhận và ghi lại rung động."
+      }
+    },
+    {
+      "term": {
+        "en": "fault",
+        "vi": "đứt gãy"
+      },
+      "meaning": {
+        "en": "A crack in rock where one side slips past the other.",
+        "vi": "Vết nứt trong đá, nơi bên này trượt so với bên kia."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How do we know that the Moon shakes?",
+        "vi": "Làm sao ta biết Mặt Trăng rung lắc?"
+      },
+      "choices": [
+        {
+          "en": "We can hear it at night from the beach",
+          "vi": "Ban đêm đứng ở bãi biển là nghe thấy"
+        },
+        {
+          "en": "Machines left there felt it",
+          "vi": "Máy móc để lại ở đó cảm nhận được"
+        },
+        {
+          "en": "The Moon turns green",
+          "vi": "Mặt Trăng chuyển sang màu xanh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Apollo astronauts set up the machines, and they sent their data home by radio.",
+        "vi": "Các phi hành gia Apollo đặt máy, rồi máy gửi số liệu về bằng sóng vô tuyến."
+      }
+    },
+    {
+      "question": {
+        "en": "What is happening to the Moon as it cools?",
+        "vi": "Khi nguội đi, Mặt Trăng thay đổi thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It grows a tail",
+          "vi": "Nó mọc đuôi"
+        },
+        {
+          "en": "It shrinks a little and cracks",
+          "vi": "Nó co lại và nứt ra"
+        },
+        {
+          "en": "It gets rounder and softer",
+          "vi": "Nó tròn hơn và mềm hơn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Its hard skin cannot wrinkle like a raisin, so it breaks.",
+        "vi": "Lớp vỏ cứng không nhăn như nho khô được nên nó gãy."
+      }
+    }
+  ],
+  "related": [
+    "why-do-earthquakes-happen",
+    "mercury-is-shrinking",
+    "why-the-moon-has-craters",
+    "how-apollo-landed-on-the-moon"
+  ],
+  "sources": [
+    {
+      "title": "NASA: What are moonquakes?",
+      "url": "https://science.nasa.gov/moon/moonquakes"
+    },
+    {
+      "title": "NASA: Shrinking Moon may be generating moonquakes (2019)",
+      "url": "https://www.nasa.gov/news-release/shrinking-moon-may-be-generating-moonquakes/"
+    },
+    {
+      "title": "EurekAlert (Seismological Society of America): Ground motion model for moonquakes (2026)",
+      "url": "https://www.eurekalert.org/news-releases/1152367"
+    },
+    {
+      "title": "Wikipedia: Lunar seismology",
+      "url": "https://en.wikipedia.org/wiki/Lunar_seismology"
+    },
+    {
+      "title": "Wikipedia: Chang'e 7",
+      "url": "https://en.wikipedia.org/wiki/Chang%27e_7"
+    }
+  ]
+}

@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "In a storm at night, the tip of a ship's mast glows blue. What is it?",
-      "vi": "Đêm dông bão, đỉnh cột buồm phát ánh sáng xanh. Đó là gì?"
+      "en": "Long ago, sailors saw this blue glow on their mast in a storm. How did many of them feel?",
+      "vi": "Ngày xưa, giữa đêm dông, thủy thủ thấy ánh sáng xanh này trên cột buồm. Nhiều người cảm thấy thế nào?"
     },
     "choices": [
       {
-        "en": "Burning wood at the top",
-        "vi": "Gỗ đang cháy trên đỉnh"
+        "en": "Afraid of a ghost ship",
+        "vi": "Sợ gặp tàu ma"
       },
       {
-        "en": "Tiny glowing sea animals",
-        "vi": "Sinh vật biển phát sáng"
+        "en": "Safer than before",
+        "vi": "Yên lòng hơn"
       },
       {
-        "en": "Air lit by electricity",
-        "vi": "Không khí sáng vì điện"
+        "en": "Angry at the captain",
+        "vi": "Giận thuyền trưởng"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "Under a storm cloud, electricity crowds around sharp tips and makes the air there glow, much like the gas in a neon sign. It looks like fire, but it is not.",
-      "vi": "Dưới mây dông, điện dồn về những đầu nhọn và làm không khí ở đó phát sáng, gần giống khí trong đèn nê-ông. Trông như lửa nhưng không phải lửa."
+      "en": "They named it after St. Elmo, the saint who watched over sailors, and took it as a good sign. Really it is electricity that makes the air glow.",
+      "vi": "Họ gọi nó theo tên thánh Elmo, vị thánh che chở cho người đi biển, và coi đó là điềm lành. Thật ra chính điện làm không khí phát sáng."
     }
   },
   "body": {

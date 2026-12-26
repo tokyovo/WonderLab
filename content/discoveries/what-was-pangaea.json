@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "The same kind of dinosaur tracks were found in Brazil and in Africa. How did dinosaurs get across?",
-      "vi": "Người ta tìm thấy dấu chân khủng long giống nhau ở Brazil và châu Phi. Khủng long đã sang đó bằng cách nào?"
+      "en": "Our continents lie far apart today. What may happen to them one day?",
+      "vi": "Ngày nay các lục địa nằm cách xa nhau. Một ngày nào đó, chúng có thể ra sao?"
     },
     "choices": [
       {
-        "en": "The lands were joined",
-        "vi": "Hai vùng đất từng liền nhau"
+        "en": "They may all come together again",
+        "vi": "Có thể lại nhập vào làm một"
       },
       {
-        "en": "They swam the whole ocean",
-        "vi": "Chúng bơi qua cả đại dương"
+        "en": "They may all sink into the sea",
+        "vi": "Có thể chìm hết xuống biển"
       },
       {
-        "en": "They sailed on icebergs",
-        "vi": "Chúng cưỡi núi băng trôi"
+        "en": "They will stay just where they are",
+        "vi": "Mãi mãi nằm yên một chỗ"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "There was no ocean in between yet. South America and Africa were still one land.",
-      "vi": "Khi ấy ở giữa chưa có đại dương. Nam Mỹ và châu Phi vẫn là một vùng đất."
+      "en": "They are still moving, very, very slowly. So one day there may be one huge land again, like Pangaea.",
+      "vi": "Chúng vẫn đang trôi, thật chậm, thật chậm. Vì thế một ngày nào đó có thể lại có một vùng đất khổng lồ như Pangaea."
     }
   },
   "body": {

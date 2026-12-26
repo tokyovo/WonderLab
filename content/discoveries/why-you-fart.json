@@ -1,0 +1,203 @@
+{
+  "slug": "why-you-fart",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "💨",
+  "title": {
+    "en": "Why You Fart",
+    "vi": "Vì sao bạn xì hơi?"
+  },
+  "hook": {
+    "en": "Kings do it, teachers do it, you do it. And almost all of it has no smell!",
+    "vi": "Vua cũng xì, cô giáo cũng xì, bạn cũng xì. Mà hầu hết chẳng có mùi gì!"
+  },
+  "search": {
+    "en": [
+      "gas",
+      "beans",
+      "passing gas",
+      "smell",
+      "toot",
+      "herring"
+    ],
+    "vi": [
+      "đánh rắm",
+      "hạt đậu",
+      "mùi hôi",
+      "cá trích"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Hundreds of dried beans, grayish pink with brown stripes",
+      "vi": "Hàng trăm hạt đậu khô màu hồng xám có sọc nâu"
+    },
+    "credit": "IndustriousFrog",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ojo_de_Cabra_beans.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "How much of the gas in a fart is stinky?",
+      "vi": "Trong một cái xì hơi, bao nhiêu phần khí có mùi?"
+    },
+    "choices": [
+      {
+        "en": "Every bit of it",
+        "vi": "Toàn bộ chỗ khí"
+      },
+      {
+        "en": "About half of it",
+        "vi": "Khoảng một nửa"
+      },
+      {
+        "en": "Just a tiny bit",
+        "vi": "Chỉ một tí xíu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "More than 99 parts in 100 have no smell. Just a trace of sulfur gas makes the stink.",
+      "vi": "Hơn 99 phần trong 100 không có mùi. Chỉ một chút khí chứa lưu huỳnh gây ra mùi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Pffft! Everybody farts. Kings, teachers, and you, too!\n\nWhere does the gas come from? You swallow some of it when you eat. The rest is made by tiny helpers in your belly. They are called bacteria. They munch on food that you can't digest, such as parts of beans. While they eat, gas bubbles up.\n\nAnd the smell? It comes from just a tiny bit of the gas. Almost all of it has no smell at all!\n\nFarting is normal. It means your little helpers are busy.",
+      "explorer": "Pffft! Was that you? No problem. People pass gas about 8 to 14 times a day on average, and even 25 times still counts as normal.\n\nThere are two ways for gas to get into your gut. First, you swallow air with every meal. What you don't burp out can travel all the way down. Second, there are trillions of bacteria living in your large intestine. They eat what you can't digest, for example certain sugars in beans. As they do this, they make gas, much like yeast in bread dough.\n\nMore than 99 percent of it is completely odorless. The stink comes from tiny amounts of gases containing sulfur. One of them also gives rotten eggs their smell!\n\nEven fish let out bubbles from their rear ends. Herring make a rapid ticking sound this way, mostly at night. Researchers suspect that it has to do with keeping company, but nobody knows for sure.",
+      "adult": "Hardly any subject is as embarrassing and at the same time as well measured.\n\nIn 1991, British researchers collected the gas of ten healthy volunteers for 24 hours. The participants ate as usual, plus a portion of baked beans. The result: between about half a liter and one and a half liters a day, with no difference between women and men. After meals it was more, and during sleep it was less, but it never quite stopped.\n\nPart of it is swallowed air. The larger part is produced by bacteria in the large intestine as they break down fiber and other things that we cannot digest ourselves. When the volunteers went without fiber for two days, the amount fell to less than a third.\n\nSo why the smell? More than 99 percent of the gas is odorless. In 1998, a team had two judges sniff samples from 16 people and rate them. The stronger the smell, the more hydrogen sulfide was in the sample, the gas known from rotten eggs. Other sulfur compounds joined in, in traces that our noses pick up easily.\n\nAccording to the American health institute NIDDK, anything up to 25 times a day is considered normal.",
+      "deep_dive": "Three of the ten volunteers in the 1991 study had something the others didn't: methane. This gas is not made by just any gut resident, but by archaea, single-celled organisms that look like bacteria yet form a group of their own. Not everyone has enough of them. All ten, on the other hand, produced hydrogen, which made up the largest share on average.\n\nThe hydrogen shows how close the connection with food is. It arises when microbes ferment carbohydrates. Without fiber, it disappeared almost completely, while around 200 milliliters of other gas remained each day, probably mostly nitrogen from swallowed air. A bean dish is therefore above all a feast for the residents. Beans contain chains of sugar for which we lack the right enzymes. They pass through the small intestine undamaged and are only taken apart farther down.\n\nThe noise has a simple explanation, too. The escaping gas makes the opening vibrate, in much the same way as air makes the vocal cords vibrate.\n\nPeople have been laughing about it for a very long time. What may be the oldest recorded joke in the world, from Sumer around 1900 BC, is said to be about a fart. Japanese artists painted entire scrolls showing fart contests. And from 1892, a trained baker named Joseph Pujol filled the Moulin Rouge theater in Paris as \"Le Pétomane\". He imitated thunder and cannon fire with his behind and blew out candles. His secret was no special diet: he was reportedly able to draw in air and let it out again, so he did not depend on gas from his gut at all.\n\nIn the case of herring, science is still puzzled. In 2004, researchers described rapid series of ticks lasting up to almost eight seconds. In Atlantic herring, video showed bubbles leaving the body near the anus at the same time. Feeding did not change how often this happened, so it is probably not digestive gas. But the more fish there were together, the more each one ticked. Whether they are really talking to one another is an open question."
+    },
+    "vi": {
+      "kids": "Bủm! Ai cũng xì hơi cả. Vua này, cô giáo này, và cả bạn nữa!\n\nKhí ấy từ đâu ra? Một phần bạn nuốt vào khi ăn. Phần còn lại do những người giúp việc tí hon trong bụng bạn làm ra. Đó là vi khuẩn. Chúng nhai những thứ bạn không tiêu hóa được, chẳng hạn một số phần của hạt đậu. Trong lúc chúng ăn, khí sủi lên.\n\nCòn mùi thì sao? Mùi chỉ đến từ một tí xíu khí thôi. Gần như toàn bộ phần còn lại chẳng có mùi gì!\n\nXì hơi là chuyện bình thường. Nó có nghĩa là những người giúp việc tí hon của bạn đang bận rộn.",
+      "explorer": "Bủm! Bạn vừa xì hơi đấy à? Không sao cả. Trung bình mỗi ngày người ta xì hơi khoảng 8 đến 14 lần, và đến 25 lần vẫn được coi là bình thường.\n\nKhí vào ruột bạn theo hai đường. Thứ nhất, bữa nào bạn cũng nuốt không khí. Phần nào không ợ ra được có thể đi một mạch xuống dưới. Thứ hai, trong ruột già của bạn có hàng nghìn tỉ vi khuẩn sinh sống. Chúng ăn những gì bạn không tiêu hóa được, ví dụ một số loại đường trong hạt đậu. Trong lúc ăn, chúng tạo ra khí, giống như men làm nở bột bánh mì.\n\nHơn 99 phần trăm lượng khí ấy hoàn toàn không mùi. Mùi hôi đến từ những lượng rất nhỏ khí chứa lưu huỳnh. Một trong số đó cũng chính là thứ làm trứng thối bốc mùi!\n\nNgay cả cá cũng thả bong bóng từ phía sau. Cá trích tạo ra tiếng lách tách rất nhanh theo cách này, chủ yếu vào ban đêm. Các nhà nghiên cứu đoán rằng nó liên quan đến việc giữ đàn, nhưng chưa ai biết chắc.",
+      "adult": "Hiếm có đề tài nào vừa khiến người ta ngượng ngùng, vừa được đo đạc kỹ như đề tài này.\n\nNăm 1991, các nhà nghiên cứu Anh thu gom khí của mười tình nguyện viên khỏe mạnh suốt 24 giờ. Họ ăn uống như thường lệ, thêm một phần đậu hầm sốt cà chua. Kết quả: mỗi ngày từ khoảng nửa lít đến một lít rưỡi, nữ và nam không khác nhau. Sau bữa ăn thì nhiều hơn, lúc ngủ thì ít đi, nhưng không bao giờ dừng hẳn.\n\nMột phần là không khí nuốt vào. Phần lớn hơn do vi khuẩn trong ruột già tạo ra khi chúng phân giải chất xơ và những thứ khác mà ta không tự tiêu hóa được. Khi các tình nguyện viên không ăn chất xơ trong hai ngày, lượng khí giảm xuống chưa đầy một phần ba.\n\nVậy mùi ở đâu ra? Hơn 99 phần trăm lượng khí không có mùi. Năm 1998, một nhóm nghiên cứu nhờ hai giám khảo ngửi các mẫu khí của 16 người rồi chấm điểm. Mùi càng nặng thì trong mẫu càng có nhiều hydro sunfua, loại khí quen thuộc ở trứng thối. Các hợp chất lưu huỳnh khác cũng góp phần, chỉ với lượng rất nhỏ mà mũi ta vẫn dễ dàng nhận ra.\n\nTheo viện y tế NIDDK của Mỹ, xì hơi đến 25 lần mỗi ngày vẫn được coi là bình thường.",
+      "deep_dive": "Ba trong số mười tình nguyện viên của nghiên cứu năm 1991 có một thứ mà những người khác không có: khí metan. Loại khí này không phải cư dân nào trong ruột cũng làm ra được, mà do cổ khuẩn tạo ra, những sinh vật đơn bào trông giống vi khuẩn nhưng thuộc một nhóm riêng. Không phải ai cũng có đủ nhiều cổ khuẩn. Trong khi đó, cả mười người đều tạo ra hydro, loại khí tính trung bình chiếm phần lớn nhất.\n\nKhí hydro cho thấy mối liên hệ với thức ăn chặt chẽ đến mức nào. Nó sinh ra khi vi sinh vật lên men các chất bột đường. Khi không có chất xơ, hydro biến mất gần như hoàn toàn, còn lại khoảng 200 mililít khí khác mỗi ngày, có lẽ chủ yếu là nitơ từ không khí nuốt vào. Vì vậy, một món đậu trước hết là bữa tiệc dành cho các cư dân trong ruột. Hạt đậu chứa những chuỗi đường mà ta thiếu enzyme thích hợp để cắt. Chúng đi qua ruột non gần như nguyên vẹn và chỉ bị tháo rời ở đoạn dưới.\n\nTiếng kêu cũng có lời giải thích đơn giản. Khí thoát ra làm cho lối ra rung lên, gần giống cách không khí làm rung dây thanh.\n\nCon người đã cười về chuyện này từ rất lâu. Câu chuyện cười có lẽ cổ nhất còn được ghi lại, từ vùng Sumer khoảng năm 1900 trước Công nguyên, được cho là nói về xì hơi. Các họa sĩ Nhật Bản vẽ hẳn những cuộn tranh dài về các cuộc thi xì hơi. Và từ năm 1892, một người vốn học nghề làm bánh tên là Joseph Pujol đã khiến nhà hát Moulin Rouge ở Paris chật kín khán giả với nghệ danh \"Le Pétomane\". Ông dùng phần sau của mình bắt chước tiếng sấm, tiếng đại bác và thổi tắt nến. Bí quyết của ông không phải là chế độ ăn đặc biệt: người ta kể rằng ông có thể hút không khí vào rồi thả ra, nên chẳng cần đến khí trong ruột.\n\nVề cá trích, khoa học vẫn còn bối rối. Năm 2004, các nhà nghiên cứu mô tả những tràng tiếng lách tách dồn dập kéo dài tới gần tám giây. Ở cá trích Đại Tây Dương, video cho thấy cùng lúc đó có bong bóng thoát ra gần hậu môn. Cho ăn hay không cũng chẳng làm thay đổi tần suất, nên có lẽ đó không phải khí tiêu hóa. Nhưng càng nhiều cá ở cùng nhau, mỗi con càng phát ra nhiều tiếng hơn. Chúng có thật sự trò chuyện với nhau hay không, câu hỏi ấy vẫn còn bỏ ngỏ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Joseph Pujol was famous in Paris for farting on stage. He could even blow out a candle that way!",
+    "vi": "Joseph Pujol nổi tiếng ở Paris nhờ xì hơi trên sân khấu. Ông còn thổi tắt được cả nến!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gas",
+        "vi": "khí"
+      },
+      "meaning": {
+        "en": "Something like air that can float and bubble.",
+        "vi": "Thứ giống không khí, có thể bay và sủi bọt."
+      }
+    },
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Tiny living things, far too small to see.",
+        "vi": "Những sinh vật bé xíu, nhỏ đến mức không nhìn thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "digest",
+        "vi": "tiêu hóa"
+      },
+      "meaning": {
+        "en": "To break food down so your body can use it.",
+        "vi": "Phân nhỏ thức ăn để cơ thể dùng được."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Who makes gas in your belly?",
+        "vi": "Ai tạo ra khí trong bụng bạn?"
+      },
+      "choices": [
+        {
+          "en": "Tiny bacteria",
+          "vi": "Vi khuẩn tí hon"
+        },
+        {
+          "en": "A little fan",
+          "vi": "Chiếc quạt nhỏ"
+        },
+        {
+          "en": "Your bones",
+          "vi": "Xương của bạn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They eat what you can't digest and make gas.",
+        "vi": "Chúng ăn những gì bạn không tiêu hóa được và tạo ra khí."
+      }
+    },
+    {
+      "question": {
+        "en": "What could Joseph Pujol do with his farts?",
+        "vi": "Joseph Pujol làm được gì bằng cách xì hơi?"
+      },
+      "choices": [
+        {
+          "en": "Fly across the city of Paris",
+          "vi": "Bay ngang thành phố Paris"
+        },
+        {
+          "en": "Blow out a candle",
+          "vi": "Thổi tắt một cây nến"
+        },
+        {
+          "en": "Bake a loaf of bread",
+          "vi": "Nướng một ổ bánh mì"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He showed it on stage, and people came to laugh.",
+        "vi": "Ông biểu diễn trên sân khấu, và mọi người đến xem để cười."
+      }
+    }
+  ],
+  "related": [
+    "why-you-burp",
+    "how-good-bacteria-help",
+    "why-stomachs-growl",
+    "how-your-stomach-digests"
+  ],
+  "sources": [
+    {
+      "title": "NIDDK: Symptoms and causes of gas in the digestive tract",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes"
+    },
+    {
+      "title": "Gut: Normal gas production in volunteers (1991)",
+      "url": "https://doi.org/10.1136/gut.32.6.665"
+    },
+    {
+      "title": "Gut: Which gases cause the smell (1998)",
+      "url": "https://doi.org/10.1136/gut.43.1.100"
+    },
+    {
+      "title": "Biology Letters: The sounds of herring (2004)",
+      "url": "https://doi.org/10.1098/rsbl.2003.0107"
+    },
+    {
+      "title": "Wikipedia: Flatulence",
+      "url": "https://en.wikipedia.org/wiki/Flatulence"
+    },
+    {
+      "title": "Wikipedia: Flatulence humor",
+      "url": "https://en.wikipedia.org/wiki/Flatulence_humor"
+    },
+    {
+      "title": "Wikipedia: Le Pétomane",
+      "url": "https://en.wikipedia.org/wiki/Le_P%C3%A9tomane"
+    }
+  ]
+}

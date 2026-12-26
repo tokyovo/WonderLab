@@ -1,0 +1,192 @@
+{
+  "slug": "how-geese-fly-in-a-v",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🪿",
+  "title": {
+    "en": "Why do geese fly in a V?",
+    "vi": "Vì sao ngỗng trời bay thành chữ V?"
+  },
+  "hook": {
+    "en": "Each wing leaves a swirl of air behind it. The next bird can use it.",
+    "vi": "Mỗi đôi cánh để lại phía sau một luồng khí xoáy. Con chim bay sau biết tận dụng nó."
+  },
+  "search": {
+    "en": [
+      "bird",
+      "migration",
+      "flock",
+      "formation",
+      "wild goose",
+      "wings",
+      "ibis"
+    ],
+    "vi": [
+      "chim",
+      "di cư",
+      "đàn chim",
+      "đội hình",
+      "đôi cánh",
+      "mũi tên",
+      "cò quăm"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Three Canada geese fly in a slanting line, one behind the other, against evening clouds",
+      "vi": "Ba con ngỗng Canada bay thành hàng chéo, con nọ sau con kia, trên nền mây chiều"
+    },
+    "credit": "Anna Blades, US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/canada-geese-flying"
+  },
+  "guess": {
+    "question": {
+      "en": "In a V, each goose flies behind another and off to one side. What does it find there?",
+      "vi": "Trong đội hình chữ V, mỗi con ngỗng bay phía sau và lệch sang một bên. Ở đó có gì hay?"
+    },
+    "choices": [
+      {
+        "en": "Air that is moving up",
+        "vi": "Không khí đang dâng lên"
+      },
+      {
+        "en": "Warm breath from the bird ahead",
+        "vi": "Hơi thở ấm của con bay trước"
+      },
+      {
+        "en": "Insects to eat on the way",
+        "vi": "Côn trùng để ăn dọc đường"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Air curls off a flapping wing. Just past the wing tip it moves up, and that gives the next bird a little lift. Straight behind, the air moves down.",
+      "vi": "Không khí cuộn lại sau cánh chim. Ngay ngoài đầu cánh, nó dâng lên và nâng con bay sau một chút. Còn ngay phía sau thân chim, không khí lại đi xuống."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look up! Wild geese are flying in a big V.\n\nWhen a goose flaps, its wings push air down. But just past each wing tip, the air curls up. The next goose flies there, behind and to the side. The rising air gives it a tiny lift.\n\nSo why not fly right behind? There the air is moving down. That would make flying harder.\n\nNobody gets a lift at the very front. Birds called ibises share that job. They take turns!",
+      "explorer": "On autumn days you may see geese cross the sky in a long V. Why do they bother to line up?\n\nEvery flap leaves swirls in the air. Right behind a bird, the air sinks. A little to the side, past the wing tip, it rises. A bird that flies in the rising part gets some lift for free.\n\nTo see how birds do this, scientists put tiny recorders on young ibises, large birds with curved beaks that also fly in a V. The ibises sat in just the right place, about a meter back and a meter to the side. They even flapped at the right moment, so that their wing tips followed the same wavy path as the wing tips in front.\n\nGeese may not be so exact. Photos of pink-footed geese showed many of them a bit too far out. The V may help them in another way too: each goose can see its neighbors.",
+      "adult": "Ask why geese fly in a V and most answers are about saving energy. That is probably right, but the story is less tidy than it sounds.\n\nThe physics is clear. A flapping wing pushes air down, and at its tip the air rolls up into a spinning trail. Directly behind the bird the air sinks. Beyond the wing tips it rises. A follower that keeps a wing in the rising air needs less effort to stay up.\n\nThe proof that birds really gain came from other species. In 2001 researchers trained great white pelicans to fly in formation and measured their heartbeats. The hearts of the birds in formation beat more slowly than those of birds flying alone. In 2014 a team in Britain and Austria fitted recorders to young northern bald ibises. The birds not only kept to the best positions but also timed their wing beats to stay in the rising air.\n\nAnd geese? In 1994 biologists photographed 54 groups of pink-footed geese from directly below. On average, the birds did not hold the ideal spacing. The estimated saving was 14 percent of the power spent on lift, and perhaps only about 2 percent of all the power used in flight.\n\nSo there may be a second reason. In a slanted line every goose has a clear view of the bird ahead. That makes it easier to keep together and avoid bumping. The two reasons do not exclude each other.",
+      "deep_dive": "The idea that a V saves energy is more than a century old. In 1914 an aerodynamics researcher named Wieselsberger pointed out that the vortices trailing from wing tips push air upwards on their outer side, and that a following bird could use this. In 1970 a calculation suggested that 25 birds in a V could fly up to 71 percent farther than one bird alone. That number is still quoted a lot. It is a theoretical best case, not a measurement.\n\nMeasurements came slowly. Cutts and Speakman photographed 54 skeins of pink-footed geese from underneath in 1994. From the gaps between wing tips they worked out a mean saving of 14 percent of induced power, the part that goes into producing lift. That was less than a third of what was possible, and once every other cost of flying was counted, perhaps only 2.4 percent. The geese tended to fly a little too far out. That may be a safe choice, because a bird that strays too far in meets sinking air.\n\nIn 2014 ibises showed how good the trick can be. Loggers recorded the position and every flap of young northern bald ibises as they followed a microlight aircraft on migration. In the V, each follower's wing tip traced nearly the same path through the air as the wing tip ahead. When a bird ended up directly behind another, its flapping switched to the opposite rhythm, which may reduce the harm done by the sinking air. How the birds sense all this is not known.\n\nThen there is the question of fairness, since the leader gets no lift from anyone. In the same ibis flock, birds matched the time they spent in front with the time they spent profiting behind, and pairs often swapped places. That was seen in ibises. It should not be assumed for geese.\n\nSome modeling also warns that energy alone may not explain the lines. A 2023 study, not yet reviewed when it was posted, found that they made sense only when avoiding collisions or keeping a comfortable view was added."
+    },
+    "vi": {
+      "kids": "Nhìn lên trời kìa! Đàn ngỗng trời đang bay thành một chữ V thật to.\n\nKhi vỗ cánh, ngỗng đẩy không khí xuống dưới. Nhưng ngay ngoài đầu cánh, không khí lại cuộn lên. Con ngỗng tiếp theo bay đúng vào chỗ đó, phía sau và lệch sang bên. Không khí dâng lên nâng nó một chút xíu.\n\nSao không bay ngay sau lưng nhau? Vì ở đó không khí đi xuống, bay sẽ mệt hơn.\n\nCon bay đầu tiên chẳng được ai nâng. Loài chim tên là cò quăm chia nhau việc ấy. Chúng thay phiên nhau bay đầu!",
+      "explorer": "Vào mùa thu, ở nhiều nước phương Bắc, người ta thấy ngỗng trời bay qua thành hình chữ V thật dài. Sao chúng phải xếp hàng như vậy?\n\nMỗi cú vỗ cánh để lại những xoáy khí. Ngay phía sau con chim, không khí chìm xuống. Lệch sang bên một chút, ngoài đầu cánh, không khí lại dâng lên. Con nào bay vào chỗ không khí dâng thì được nâng miễn phí.\n\nĐể xem chim làm điều này ra sao, các nhà khoa học gắn máy ghi nhỏ xíu lên những con cò quăm non, loài chim lớn mỏ cong cũng bay thành chữ V. Chúng ở đúng chỗ tốt nhất, lùi lại khoảng một mét và lệch sang bên khoảng một mét. Chúng còn vỗ cánh đúng lúc, để đầu cánh lượn theo đúng đường mà đầu cánh con trước vừa đi qua.\n\nNgỗng có lẽ không chính xác bằng. Ảnh chụp ngỗng chân hồng cho thấy nhiều con bay hơi xa ra ngoài, chưa đúng chỗ khí dâng mạnh nhất. Có lẽ chữ V còn giúp chúng theo cách khác: con nào cũng nhìn thấy bạn bay bên cạnh.",
+      "adult": "Hỏi vì sao ngỗng trời bay thành chữ V, phần lớn câu trả lời là để đỡ tốn sức. Có lẽ đúng, nhưng câu chuyện không gọn gàng như ta tưởng.\n\nPhần vật lý thì rõ ràng. Cánh chim đẩy không khí xuống, và ở đầu cánh, không khí cuộn lại thành một vệt xoáy kéo dài. Ngay sau lưng con chim, không khí chìm xuống. Phía ngoài đầu cánh, không khí dâng lên. Con bay sau giữ được một bên cánh trong vùng khí dâng thì sẽ tốn ít sức hơn để ở trên cao.\n\nBằng chứng cho thấy chim thật sự được lợi lại đến từ các loài khác. Năm 2001, các nhà nghiên cứu huấn luyện bồ nông trắng bay theo đội hình rồi đo nhịp tim của chúng. Tim những con bay trong đội hình đập chậm hơn tim những con bay một mình. Năm 2014, một nhóm ở Anh và Áo gắn máy ghi lên những con cò quăm đầu trọc phương Bắc còn non. Chúng không chỉ giữ đúng vị trí tốt nhất mà còn canh nhịp vỗ cánh để luôn ở trong vùng khí dâng.\n\nCòn ngỗng thì sao? Năm 1994, các nhà sinh học chụp ảnh 54 đàn ngỗng chân hồng từ ngay bên dưới. Tính trung bình, chúng không giữ khoảng cách lý tưởng. Mức tiết kiệm ước tính là 14 phần trăm phần công suất dùng để tạo lực nâng, và có thể chỉ khoảng 2 phần trăm tổng công suất khi bay.\n\nVì thế có thể còn lý do thứ hai. Khi bay thành hàng chéo, con ngỗng nào cũng nhìn rõ con phía trước. Nhờ vậy cả đàn dễ đi cùng nhau và không va vào nhau. Hai lý do này không loại trừ nhau.",
+      "deep_dive": "Ý tưởng cho rằng chữ V giúp tiết kiệm năng lượng đã có hơn một thế kỷ. Năm 1914, một nhà nghiên cứu khí động lực học tên là Wieselsberger chỉ ra rằng các xoáy khí kéo theo từ đầu cánh đẩy không khí lên ở phía ngoài, và con chim bay sau có thể tận dụng. Năm 1970, một phép tính cho kết quả: 25 con chim bay hình chữ V có thể đi xa hơn một con bay lẻ tới 71 phần trăm. Con số ấy đến nay vẫn hay được nhắc lại. Nhưng đó là trường hợp tốt nhất trên lý thuyết, không phải kết quả đo.\n\nPhép đo đến chậm hơn nhiều. Năm 1994, Cutts và Speakman chụp 54 đàn ngỗng chân hồng từ phía dưới. Từ khoảng cách giữa các đầu cánh, họ tính ra mức tiết kiệm trung bình là 14 phần trăm công suất cảm ứng, tức phần công suất dùng để tạo lực nâng. Như vậy chưa bằng một phần ba mức có thể đạt được, và nếu tính trên tổng công suất thì có khi chỉ là 2,4 phần trăm. Ngỗng thường bay hơi xa ra ngoài. Có thể đó là cách chọn an toàn, vì lấn vào trong quá thì gặp ngay vùng khí chìm.\n\nNăm 2014, cò quăm cho thấy mẹo này có thể đạt đến mức nào. Máy ghi lưu lại vị trí và từng cú vỗ cánh của những con cò quăm đầu trọc phương Bắc còn non khi chúng bay di cư theo một chiếc máy bay siêu nhẹ. Trong đội hình chữ V, đầu cánh con bay sau vạch gần đúng đường mà đầu cánh con trước vừa đi. Khi một con rơi vào vị trí ngay sau lưng con khác, nhịp vỗ của nó đảo ngược lại, có thể nhờ thế mà bớt bị luồng khí chìm cản trở. Chim cảm nhận mọi thứ đó bằng cách nào thì chưa ai biết.\n\nCòn chuyện công bằng nữa, vì con dẫn đầu chẳng được ai nâng. Trong chính đàn cò quăm ấy, thời gian mỗi con bay đầu tương xứng với thời gian nó được hưởng lợi ở phía sau, và từng cặp thường xuyên đổi chỗ cho nhau. Điều này được thấy ở cò quăm. Ta không nên suy ra rằng ngỗng cũng vậy.\n\nMột số mô hình còn nhắc rằng chỉ riêng năng lượng có thể chưa đủ để giải thích. Một nghiên cứu đăng năm 2023, lúc ấy chưa qua bình duyệt, cho thấy các hàng chim chỉ hợp lý khi tính thêm việc tránh va chạm hoặc giữ tầm nhìn thoải mái."
+    }
+  },
+  "didYouKnow": {
+    "en": "A group of young ibises learned to fly in a V without any older birds to copy. They were following a person in a tiny aircraft.",
+    "vi": "Có một đàn cò quăm non tự học bay thành chữ V mà không có con lớn nào để bắt chước. Lúc ấy chúng đang bay theo một người lái chiếc máy bay bé xíu."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "upwash",
+        "vi": "luồng khí dâng"
+      },
+      "meaning": {
+        "en": "Air that moves up just outside the wing tips of a flying bird.",
+        "vi": "Không khí đi lên ở ngay phía ngoài đầu cánh của con chim đang bay."
+      }
+    },
+    {
+      "term": {
+        "en": "migration",
+        "vi": "di cư"
+      },
+      "meaning": {
+        "en": "A long journey that animals make at certain times of the year.",
+        "vi": "Chuyến đi dài của động vật vào những thời điểm nhất định trong năm."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why is it hard to fly straight behind another goose?",
+        "vi": "Vì sao bay ngay sau lưng con ngỗng khác lại mệt hơn?"
+      },
+      "choices": [
+        {
+          "en": "The feathers in front smell bad",
+          "vi": "Lông của con phía trước có mùi khó chịu"
+        },
+        {
+          "en": "It is too dark to see anything there",
+          "vi": "Ở đó quá tối nên chẳng nhìn thấy gì cả"
+        },
+        {
+          "en": "The air there is moving down",
+          "vi": "Không khí ở đó đang đi xuống"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Wings push air down to hold the bird up, so a follower straight behind has to fly in sinking air.",
+        "vi": "Cánh đẩy không khí xuống để nâng con chim, nên con bay ngay sau lưng phải bay trong luồng khí chìm."
+      }
+    },
+    {
+      "question": {
+        "en": "Some young ibises had no older birds to copy. Whom did they follow in the air?",
+        "vi": "Có đàn cò quăm non không có con lớn nào để bắt chước. Chúng bay theo ai trên trời?"
+      },
+      "choices": [
+        {
+          "en": "A flock of wild geese",
+          "vi": "Một đàn ngỗng trời"
+        },
+        {
+          "en": "A person in a tiny aircraft",
+          "vi": "Một người lái máy bay nhỏ"
+        },
+        {
+          "en": "A kite on a long string",
+          "vi": "Một con diều có dây rất dài"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The team was teaching the birds their old migration route. The ibises worked out the V by themselves.",
+        "vi": "Nhóm nghiên cứu đang dạy chim đường di cư ngày xưa. Còn cách bay thành chữ V thì chúng tự học lấy."
+      }
+    }
+  ],
+  "related": [
+    "how-birds-migrate",
+    "how-albatrosses-soar",
+    "how-eagles-see-so-far"
+  ],
+  "sources": [
+    {
+      "title": "Nature: Upwash exploitation and downwash avoidance in ibis formation flight (Portugal and others, 2014)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24429637/"
+    },
+    {
+      "title": "Journal of Experimental Biology: Energy savings in formation flight of pink-footed geese (Cutts and Speakman, 1994)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9317742/"
+    },
+    {
+      "title": "PNAS: Matching times of leading and following in ibis (Voelkl and others, 2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4343164/"
+    },
+    {
+      "title": "Nature: Energy saving in flight formation (Weimerskirch and others, 2001)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11607019/"
+    },
+    {
+      "title": "National Geographic: Birds that fly in a V formation use an amazing trick",
+      "url": "https://www.nationalgeographic.com/science/article/birds-that-fly-in-a-v-formation-use-an-amazing-trick"
+    },
+    {
+      "title": "Wikipedia: V formation",
+      "url": "https://en.wikipedia.org/wiki/V_formation"
+    }
+  ]
+}

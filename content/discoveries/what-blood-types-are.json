@@ -8,8 +8,8 @@
     "vi": "Nhóm máu là gì?"
   },
   "hook": {
-    "en": "Your red blood cells wear tiny tags. Gibbons and some monkeys have the same ones!",
-    "vi": "Hồng cầu của bạn đeo những chiếc nhãn tí hon. Vượn và vài loài khỉ cũng có nhãn y hệt!"
+    "en": "All blood is red, but it is not all the same. Your red blood cells wear tiny tags.",
+    "vi": "Máu nào cũng đỏ, nhưng không phải máu nào cũng giống nhau. Hồng cầu đeo nhãn tí hon đấy!"
   },
   "search": {
     "en": [
@@ -43,16 +43,16 @@
     },
     "choices": [
       {
-        "en": "Apple trees",
-        "vi": "Cây táo"
+        "en": "No other animal at all",
+        "vi": "Không loài vật nào cả"
       },
       {
         "en": "Gibbons and some monkeys",
         "vi": "Vượn và vài loài khỉ"
       },
       {
-        "en": "Plastic dinosaurs from the toy shop",
-        "vi": "Khủng long nhựa ở tiệm đồ chơi"
+        "en": "Only bees and ants",
+        "vi": "Chỉ có ong và kiến"
       }
     ],
     "correct": 1,

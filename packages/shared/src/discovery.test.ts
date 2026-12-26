@@ -128,3 +128,13 @@ it("points out a replaced Vietnamese spelling and its place, but not in the sear
   expect(issues({ body: { en: levels, vi: { ...levels, kids: `${levels.kids} 3 tỷ` } } })).toEqual(['body.vi.kids: write "tỉ", not "tỷ"']);
   expect(issues({ quiz: [question(1), { ...question(2), why: { en: "You.", vi: "Vì em cười." } }] })).toEqual([expect.stringContaining('quiz.1.why.vi: the reader is "bạn"')]);
 });
+
+it("points out a British spelling and its place, but not in the search words", () => {
+  const issues = (change: object) => {
+    const parsed = parse(change);
+    if (!parsed.ok) throw new Error(JSON.stringify(parsed.errors));
+    return discoveryIssues(parsed.value);
+  };
+  expect(issues({ search: { ...search, en: ["colour", "cheeks", "shy", "grey"] } })).toEqual([]);
+  expect(issues({ title: { en: "A grey cat", vi: "Con mèo xám" } })).toEqual(['title.en: write "gray", not "grey"']);
+});
