@@ -1,6 +1,6 @@
 {
   "slug": "how-handwashing-stops-germs",
-  "category": "nature",
+  "category": "human_body",
   "color": "ocean",
   "icon": "🚰",
   "title": {
@@ -10,6 +10,23 @@
   "hook": {
     "en": "Scientists put germs on people's hands, then tested warm and cool water.",
     "vi": "Các nhà khoa học bôi vi khuẩn lên tay người ta, rồi thử nước ấm và nước mát."
+  },
+  "search": {
+    "en": [
+      "soap",
+      "germ",
+      "clean",
+      "towel",
+      "hygiene",
+      "Semmelweis"
+    ],
+    "vi": [
+      "xà phòng",
+      "vi trùng",
+      "vệ sinh",
+      "lau khô tay",
+      "Semmelweis"
+    ]
   },
   "picture": {
     "kind": "photo",
@@ -54,7 +71,7 @@
       "deep_dive": "In the 1840s, the General Hospital in Vienna had two maternity clinics, and one of them had a terrible reputation. In the first, about one mother in ten died of childbed fever. In the second, it was fewer than four in a hundred. Women begged not to be sent to the first clinic. Some even preferred to give birth on the street, and strangely enough, they fell ill less often.\n\nThe young doctor Ignaz Semmelweis wanted to know why. The first clinic trained medical students, the second midwives. In 1847, a friend and colleague died after being cut with a scalpel during an autopsy, and his body showed the same signs as those of the mothers. Semmelweis drew a bold conclusion. The students came straight from the autopsy room, and something invisible was traveling on their hands. The midwives did no autopsies.\n\nHe ordered everyone to wash their hands in a solution of chlorinated lime. He chose it because it was best at removing the smell. Deaths in the first clinic fell by about 90 percent.\n\nIt sounds like a triumph, but it was not one. The idea that germs cause disease was not yet accepted, so Semmelweis could not explain his success. Some doctors were offended by the idea that their own hands could bring death, and some made fun of him. He grew bitter, was taken to an asylum in 1865, and died there two weeks later, aged 47. Only when Louis Pasteur's work had established germs as the cause of infections did his observation make sense to everyone.\n\nToday the question is no longer whether handwashing helps, but how much and against what. Reviews of many trials show fewer cases of diarrhea and fewer respiratory infections. For flu confirmed by a test, however, the few studies available could not show a clear benefit. So clean hands are a strong protection, but not a shield against everything."
     },
     "vi": {
-      "kids": "Ui, nước mát quá! Nước mát có rửa trôi được vi trùng không nhỉ?\n\nCác nhà khoa học cũng muốn biết. Họ bôi vi khuẩn vô hại lên tay mọi người. Có người rửa bằng nước ấm. Có người rửa bằng nước mát. Ai cũng dùng xà phòng.\n\nBất ngờ chưa! Nước mát rửa cũng tốt y như vậy.\n\nThế còn lau khô tay thì sao? Việc đó quan trọng lắm! Tay ướt truyền vi trùng nhiều hơn tay khô rất nhiều. Nước giúp vi trùng nhảy từ da em sang thứ em chạm vào.\n\nVậy là chiếc khăn sạch cũng góp phần rửa tay đấy!",
+      "kids": "Ui, nước mát quá! Nước mát có rửa trôi được vi trùng không nhỉ?\n\nCác nhà khoa học cũng muốn biết. Họ bôi vi khuẩn vô hại lên tay mọi người. Có người rửa bằng nước ấm. Có người rửa bằng nước mát. Ai cũng dùng xà phòng.\n\nBất ngờ chưa! Nước mát rửa cũng tốt y như vậy.\n\nThế còn lau khô tay thì sao? Việc đó quan trọng lắm! Tay ướt truyền vi trùng nhiều hơn tay khô rất nhiều. Nước giúp vi trùng nhảy từ da bạn sang thứ bạn chạm vào.\n\nVậy là chiếc khăn sạch cũng góp phần rửa tay đấy!",
       "explorer": "Nước ấm cho ta cảm giác sạch hơn. Nhưng có thật vậy không? Các nhà nghiên cứu đã thử với 20 tình nguyện viên.\n\nHọ bôi vi khuẩn vô hại lên tay các tình nguyện viên. Sau đó, mọi người rửa bằng xà phòng, khi thì với nước ấm như nước tắm, khi thì với nước mát chỉ 15 °C. Kết quả thật bất ngờ: nhiệt độ không tạo ra khác biệt rõ rệt. Loại xà phòng diệt khuẩn đặc biệt cũng không hơn xà phòng thường. Còn xoa tay lâu hơn thì có ích trong một phần thử nghiệm.\n\nRửa xong rồi thì sao? Một nhóm khác tìm hiểu chuyện gì xảy ra khi ta chạm vào thứ khác. Bàn tay ướt để lại khoảng 68.000 vi khuẩn trên da. Sau khi lau kỹ bằng khăn và hong khô bằng máy, chỉ còn 140! Vi trùng di chuyển rất dễ trong nước.\n\nVì thế, khóa vòi nước lại vẫn chưa phải là rửa xong. Chiếc khăn làm một phần việc mà chẳng mấy ai nhắc tới.",
       "adult": "Muốn tay sạch có cần nước nóng không? Nhiều người nghĩ là có. Một nghiên cứu năm 2017 lại cho thấy điều khác. Hai mươi tình nguyện viên được bôi vi khuẩn vô hại lên tay rồi rửa bằng xà phòng. Nước ở 15 hay 38 °C không tạo ra khác biệt đáng kể. Xà phòng diệt khuẩn cũng không hơn xà phòng thường. Tuy vậy, ở một phần của nghiên cứu, xoa xà phòng trong 20 giây loại bỏ được nhiều vi khuẩn hơn hẳn so với 5 giây. Một số chuyên gia vẫn thích nước ấm vừa, và có thể đơn giản là người ta chịu rửa lâu hơn khi thấy dễ chịu.\n\nMột bước hay bị bỏ qua lại có tác động lớn hơn nhiều trong một nghiên cứu khác: lau khô. Năm 1997, các nhà nghiên cứu đếm xem có bao nhiêu vi khuẩn đi từ bàn tay vừa rửa sang thứ được chạm vào kế tiếp. Với bàn tay còn ướt, khoảng 68.000 vi khuẩn sang được da của người khác. Sau khi dùng khăn và máy sấy tay, chỉ còn 140, tức giảm 99,8 phần trăm.\n\nTất cả những điều đó giúp gì cho sức khỏe? Một bài tổng hợp các thử nghiệm có đối chứng cho thấy những chương trình khuyến khích rửa tay ở nhà trẻ và trường học ngăn được khoảng một phần ba số đợt tiêu chảy ở các nước giàu hơn. Một bài tổng hợp khác, về các nước thu nhập thấp và trung bình, ghi nhận số ca nhiễm trùng đường hô hấp giảm khoảng 17 phần trăm.\n\nĐó là hiệu quả đáng nể đối với xà phòng, nước, một chiếc khăn và 20 giây, khoảng thời gian mà cơ quan y tế Anh khuyên dùng.",
       "deep_dive": "Vào những năm 1840, Bệnh viện Đa khoa Viên có hai khoa sản, và một trong hai khoa ấy mang tiếng rất xấu. Ở khoa thứ nhất, cứ khoảng mười bà mẹ thì một người chết vì sốt hậu sản. Ở khoa thứ hai, con số này chưa tới bốn phần trăm. Phụ nữ van xin đừng bị đưa vào khoa thứ nhất. Có người thà sinh con ngoài đường, và lạ thay, họ lại ít mắc bệnh hơn.\n\nBác sĩ trẻ Ignaz Semmelweis muốn biết vì sao. Khoa thứ nhất đào tạo sinh viên y, khoa thứ hai đào tạo nữ hộ sinh. Năm 1847, một người bạn đồng nghiệp của ông qua đời sau khi bị dao mổ làm bị thương trong lúc khám nghiệm tử thi, và thi thể người ấy có những dấu hiệu giống hệt các bà mẹ kia. Semmelweis đi đến một kết luận táo bạo. Sinh viên đến thẳng từ phòng khám nghiệm tử thi, và có thứ gì đó vô hình đi theo trên tay họ. Còn các nữ hộ sinh thì không khám nghiệm tử thi.\n\nÔng yêu cầu mọi người rửa tay bằng dung dịch clorua vôi. Ông chọn chất này vì nó khử mùi tốt nhất. Số ca tử vong ở khoa thứ nhất giảm khoảng 90 phần trăm.\n\nNghe như một chiến thắng, nhưng không phải vậy. Khi ấy, ý tưởng rằng vi trùng gây bệnh chưa được chấp nhận, nên Semmelweis không giải thích được thành công của mình. Có những bác sĩ thấy bị xúc phạm trước ý nghĩ rằng chính tay mình có thể mang đến cái chết, và có người còn chế giễu ông. Ông ngày càng cay đắng, bị đưa vào nhà thương điên năm 1865 và qua đời ở đó hai tuần sau, khi mới 47 tuổi. Chỉ đến khi công trình của Louis Pasteur xác lập rằng vi trùng là nguyên nhân gây nhiễm trùng, mọi người mới hiểu được quan sát của ông.\n\nNgày nay, câu hỏi không còn là rửa tay có ích hay không, mà là có ích đến đâu và chống lại bệnh gì. Các bài tổng hợp từ nhiều thử nghiệm cho thấy số ca tiêu chảy và nhiễm trùng đường hô hấp giảm xuống. Nhưng với bệnh cúm được xác nhận bằng xét nghiệm, số ít nghiên cứu hiện có chưa chứng minh được lợi ích rõ ràng. Vậy tay sạch là sự bảo vệ tốt, nhưng không phải tấm khiên chống được mọi thứ."
@@ -72,7 +89,7 @@
       },
       "meaning": {
         "en": "Not able to hurt you.",
-        "vi": "Không gây hại cho em."
+        "vi": "Không gây hại cho bạn."
       }
     },
     {
@@ -82,7 +99,7 @@
       },
       "meaning": {
         "en": "The foam that soap makes when you rub.",
-        "vi": "Lớp bọt hiện ra khi em xoa xà phòng."
+        "vi": "Lớp bọt hiện ra khi bạn xoa xà phòng."
       }
     },
     {

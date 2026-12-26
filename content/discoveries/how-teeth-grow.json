@@ -1,15 +1,30 @@
 {
   "slug": "how-teeth-grow",
-  "category": "nature",
+  "category": "human_body",
   "color": "sky",
   "icon": "🦷",
   "title": {
     "en": "Your Teeth Remember Your Birthday",
-    "vi": "Răng em nhớ ngày em chào đời"
+    "vi": "Răng bạn nhớ ngày bạn chào đời"
   },
   "hook": {
     "en": "Teeth grow in thin layers, day by day, and one line marks when you were born.",
-    "vi": "Răng lớn lên từng lớp mỏng mỗi ngày, và có một vạch ghi lại lúc em chào đời."
+    "vi": "Răng lớn lên từng lớp mỏng mỗi ngày, và có một vạch ghi lại lúc bạn chào đời."
+  },
+  "search": {
+    "en": [
+      "baby teeth",
+      "enamel",
+      "dentist",
+      "tooth",
+      "birth line"
+    ],
+    "vi": [
+      "răng sữa",
+      "men răng",
+      "mọc răng",
+      "nha sĩ"
+    ]
   },
   "picture": {
     "kind": "photo",
@@ -24,26 +39,26 @@
   "guess": {
     "question": {
       "en": "When do your very first teeth start to form?",
-      "vi": "Những chiếc răng đầu tiên của em bắt đầu hình thành khi nào?"
+      "vi": "Những chiếc răng đầu tiên của bạn bắt đầu hình thành khi nào?"
     },
     "choices": [
       {
         "en": "When you first eat an apple",
-        "vi": "Khi em ăn quả táo đầu tiên"
+        "vi": "Khi bạn ăn quả táo đầu tiên"
       },
       {
         "en": "Before you are born",
-        "vi": "Trước khi em ra đời"
+        "vi": "Trước khi bạn ra đời"
       },
       {
         "en": "On your first birthday",
-        "vi": "Đúng ngày em tròn một tuổi"
+        "vi": "Đúng ngày bạn tròn một tuổi"
       }
     ],
     "correct": 1,
     "why": {
       "en": "They begin to form deep in the gums while you are still in your mother's belly.",
-      "vi": "Chúng bắt đầu hình thành sâu trong lợi khi em còn ở trong bụng mẹ."
+      "vi": "Chúng bắt đầu hình thành sâu trong lợi khi bạn còn ở trong bụng mẹ."
     }
   },
   "body": {
@@ -54,15 +69,15 @@
       "deep_dive": "The X-ray shows the jaws of a boy who is eight and a half. At first glance, he seems to have far too many teeth. Between and below the roots of the baby teeth, adult teeth are waiting, some of them only finished crowns without any root. This is how a tooth is built: from the chewing surface toward the root. It often sets out on its way into the mouth before the root is complete.\n\nThe schedule is astonishingly long. The first baby teeth begin to form about six to eight weeks into pregnancy, and hard tissue follows from around week 14. The first adult teeth are laid down before birth too, around the twentieth week. For many children the first tooth breaks through at about six months, but the range is wide. Some babies are even born with one. In the end there are 20 baby teeth, later up to 32 adult ones.\n\nHow does a tooth know the way out? It sounds simple, but it has puzzled researchers for generations. One old theory said that the growing root pushes the tooth up. Another relied on a kind of hammock beneath the tooth, a band of tissue that a scientist had seen under the microscope. It later turned out to have been created by the preparation of the sample. Today many experts think that the fibers and cells around the root, which later hold the tooth in place, provide the main force. A newer idea gives a role to the pressure of biting, which is spread through the jaw. The matter is not settled.\n\nThe daily lines raise another question: how does a cell deep in the jaw know that a day has passed? Apparently by the body's internal clock. In enamel-building cells, clock genes switch on and off in a rhythm of about 24 hours. The same kind of clock helps to control when you get sleepy. In teeth, it leaves a record that can still be read after a thousand years."
     },
     "vi": {
-      "kids": "Những chiếc răng đầu tiên của em đã bắt đầu lớn từ trước khi em chào đời! Chúng nấp sâu trong lợi, bé xíu và mềm.\n\nMỗi ngày, những người thợ tí hon trong cơ thể em đắp thêm một lớp thật mỏng. Ngày qua ngày, chiếc răng to hơn và cứng hơn.\n\nRồi đến ngày em ra đời. Một thay đổi thật lớn! Những người thợ để lại một vạch đặc biệt trong răng. Soi gương thì em không thấy đâu. Nhưng các nhà khoa học nhìn thấy nó bằng kính hiển vi.\n\nVậy là trong răng sữa của em có ghi ngày em chào đời đấy!",
-      "explorer": "Thân cây có những vòng cho biết số năm. Răng em cũng có thứ gần giống vậy, chỉ là mịn hơn nhiều: chúng cho biết từng ngày!\n\nMọi chuyện bắt đầu từ trước khi sinh. Khoảng tuần thứ sáu đến thứ tám của thai kỳ, những chiếc răng sữa đầu tiên bắt đầu hình thành trong chiếc hàm bé xíu. Về sau, các tế bào đặc biệt xây lớp cứng màu trắng bên ngoài, gọi là men răng. Chúng làm việc theo nhịp hằng ngày và để lại một vạch mờ cho mỗi ngày.\n\nVào ngày chào đời, mọi thứ đều thay đổi đối với em bé. Những tế bào thợ xây phản ứng lại, và một vạch đậm hơn được để lại. Các nhà khoa học gọi nó là đường sơ sinh. Chỉ khi cắt răng thành lát rất mỏng rồi đặt dưới kính hiển vi, người ta mới thấy nó.\n\nRăng lớn từ ngọn xuống: thân răng trước, chân răng sau. Khi men răng làm xong, các tế bào thợ xây biến mất. Vì thế men răng không thể mọc lại.",
+      "kids": "Những chiếc răng đầu tiên của bạn đã bắt đầu lớn từ trước khi bạn chào đời! Chúng nấp sâu trong lợi, bé xíu và mềm.\n\nMỗi ngày, những người thợ tí hon trong cơ thể bạn đắp thêm một lớp thật mỏng. Ngày qua ngày, chiếc răng to hơn và cứng hơn.\n\nRồi đến ngày bạn ra đời. Một thay đổi thật lớn! Những người thợ để lại một vạch đặc biệt trong răng. Soi gương thì bạn không thấy đâu. Nhưng các nhà khoa học nhìn thấy nó bằng kính hiển vi.\n\nVậy là trong răng sữa của bạn có ghi ngày bạn chào đời đấy!",
+      "explorer": "Thân cây có những vòng cho biết số năm. Răng bạn cũng có thứ gần giống vậy, chỉ là mịn hơn nhiều: chúng cho biết từng ngày!\n\nMọi chuyện bắt đầu từ trước khi sinh. Khoảng tuần thứ sáu đến thứ tám của thai kỳ, những chiếc răng sữa đầu tiên bắt đầu hình thành trong chiếc hàm bé xíu. Về sau, các tế bào đặc biệt xây lớp cứng màu trắng bên ngoài, gọi là men răng. Chúng làm việc theo nhịp hằng ngày và để lại một vạch mờ cho mỗi ngày.\n\nVào ngày chào đời, mọi thứ đều thay đổi đối với em bé. Những tế bào thợ xây phản ứng lại, và một vạch đậm hơn được để lại. Các nhà khoa học gọi nó là đường sơ sinh. Chỉ khi cắt răng thành lát rất mỏng rồi đặt dưới kính hiển vi, người ta mới thấy nó.\n\nRăng lớn từ ngọn xuống: thân răng trước, chân răng sau. Khi men răng làm xong, các tế bào thợ xây biến mất. Vì thế men răng không thể mọc lại.",
       "adult": "Răng có một cuốn nhật ký. Các tế bào tạo men răng làm việc theo nhịp hằng ngày, và mỗi ngày để lại một vạch mảnh. Khoảng mỗi tuần một lần lại có thêm một vạch đậm hơn. Dưới kính hiển vi, một lát răng mỏng trông hơi giống mặt cắt thân cây, chỉ khác là các vòng tính bằng ngày chứ không phải bằng năm.\n\nTrong số đó có một vạch đặc biệt. Nó hình thành lúc chào đời, khi em bé đột nhiên phải tự thở, tự bú và tự giữ ấm. Phần men phía trong đường sơ sinh này được tạo ra trước khi sinh, phần phía ngoài được tạo ra sau đó. Đường này có ở răng sữa và ở một phần của răng hàm vĩnh viễn thứ nhất, vì lúc ấy những răng này cũng đã đang được xây dựng.\n\nVới các nhà khảo cổ, đây là cả một kho báu. Năm 2024, một nhóm nghiên cứu xem xét 34 chiếc răng sữa lấy từ những ngôi mộ đầu thời Trung cổ ở Ý. Nhờ đếm và đo các vạch, họ tính được răng trẻ em lớn nhanh đến đâu cách đây hơn một nghìn năm. Những căng thẳng lớn, chẳng hạn một trận ốm, cũng để lại dấu vết.\n\nThế nhưng cuốn nhật ký có trang cuối. Khi men răng hoàn tất, các tế bào làm ra nó chết đi. Thứ còn lại là chất cứng nhất trong cơ thể, khoảng 96 phần trăm là khoáng chất, nhưng không có gì sống bên trong. Xương gãy có thể lành. Men răng thì không thể mọc lại mảnh đã mất.",
       "deep_dive": "Tấm phim X-quang cho thấy hàm của một cậu bé tám tuổi rưỡi. Thoạt nhìn, cậu dường như có quá nhiều răng. Giữa và bên dưới chân những chiếc răng sữa, răng vĩnh viễn đang chờ, vài chiếc mới chỉ xong phần thân mà chưa có chân. Răng được xây như thế đó: từ mặt nhai về phía chân răng. Nhiều khi nó lên đường vào khoang miệng trước cả lúc chân răng hoàn thành.\n\nLịch trình này dài đến kinh ngạc. Những chiếc răng sữa đầu tiên bắt đầu hình thành vào khoảng tuần thứ sáu đến thứ tám của thai kỳ, còn mô cứng xuất hiện từ khoảng tuần thứ 14. Mầm răng vĩnh viễn đầu tiên cũng có từ trước khi sinh, vào khoảng tuần thứ 20. Ở nhiều bé, chiếc răng đầu tiên nhú lên lúc chừng sáu tháng tuổi, nhưng mỗi bé một khác. Có bé vừa sinh ra đã có răng. Cuối cùng, ta có 20 răng sữa, rồi sau này tối đa 32 răng vĩnh viễn.\n\nLàm sao chiếc răng biết đường mà trồi lên? Nghe thì đơn giản, nhưng câu hỏi này đã làm nhiều thế hệ nhà nghiên cứu đau đầu. Một thuyết cũ cho rằng chân răng khi mọc dài đã đẩy răng lên. Một thuyết khác dựa vào thứ giống như chiếc võng nằm dưới răng, một dải mô mà một nhà khoa học từng thấy dưới kính hiển vi. Về sau người ta phát hiện dải mô ấy chỉ do cách xử lý mẫu tạo ra. Ngày nay, nhiều chuyên gia cho rằng các sợi và tế bào quanh chân răng, những thứ về sau giữ răng đứng vững, tạo ra lực chính. Một ý tưởng mới hơn cho rằng lực cắn lan truyền trong xương hàm cũng có vai trò. Vấn đề này vẫn chưa ngã ngũ.\n\nNhững vạch hằng ngày lại gợi ra một câu hỏi khác: làm sao một tế bào nằm sâu trong hàm biết rằng một ngày đã trôi qua? Có vẻ là nhờ đồng hồ bên trong cơ thể. Ở tế bào tạo men, các gen đồng hồ bật rồi tắt theo nhịp khoảng 24 giờ. Loại đồng hồ này cũng góp phần quyết định khi nào ta buồn ngủ. Còn ở răng, nó để lại những ghi chép mà một nghìn năm sau vẫn đọc được."
     }
   },
   "didYouKnow": {
     "en": "The white outside of your teeth is called enamel. It is the hardest stuff in your whole body!",
-    "vi": "Lớp trắng bên ngoài răng gọi là men răng. Đó là thứ cứng nhất trong cả cơ thể em!"
+    "vi": "Lớp trắng bên ngoài răng gọi là men răng. Đó là thứ cứng nhất trong cả cơ thể bạn!"
   },
   "words": [
     {
@@ -100,7 +115,7 @@
     {
       "question": {
         "en": "What did the builders leave when you were born?",
-        "vi": "Những người thợ để lại gì khi em ra đời?"
+        "vi": "Những người thợ để lại gì khi bạn ra đời?"
       },
       "choices": [
         {
@@ -125,7 +140,7 @@
     {
       "question": {
         "en": "What is the hardest stuff in your body?",
-        "vi": "Thứ gì cứng nhất trong cơ thể em?"
+        "vi": "Thứ gì cứng nhất trong cơ thể bạn?"
       },
       "choices": [
         {

@@ -1,15 +1,32 @@
 {
   "slug": "what-kidneys-do",
-  "category": "nature",
+  "category": "human_body",
   "color": "sky",
   "icon": "🫘",
   "title": {
     "en": "What Your Kidneys Do",
-    "vi": "Thận của em làm gì?"
+    "vi": "Thận của bạn làm gì?"
   },
   "hook": {
     "en": "Two small beans in your body clean a bathtub full of liquid. Every single day!",
     "vi": "Hai hạt đậu nhỏ trong người lọc sạch cả bồn tắm chất lỏng. Ngày nào cũng thế!"
+  },
+  "search": {
+    "en": [
+      "kidney",
+      "pee",
+      "blood",
+      "urine",
+      "dialysis",
+      "transplant"
+    ],
+    "vi": [
+      "quả thận",
+      "nước tiểu",
+      "lọc máu",
+      "chạy thận",
+      "ghép thận"
+    ]
   },
   "picture": {
     "kind": "drawing",
@@ -51,8 +68,8 @@
       "deep_dive": "The first machine that could stand in for a kidney was built from odds and ends. In 1943, the Netherlands was under German occupation, and materials were scarce. The young doctor Willem Kolff made do with what he could find: sausage casings, beverage cans, parts of a washing machine. The patient's blood ran through the thin casings, which were surrounded by a cleaning fluid. Waste could pass through the skin of the casing, but blood cells couldn't.\n\nThe first attempts were unable to save the patients. In 1945, a 67-year-old woman was brought to him in a coma. After eleven hours on the machine, she woke up. After the war, Kolff gave away the five machines he had built to hospitals around the world and sent a set of his plans to Boston.\n\nIt was in Boston, too, that the next step was taken. On December 23, 1954, a team led by Joseph Murray transferred a kidney from Ronald Herrick to his brother Richard. The two were identical twins, which is why Richard's body didn't treat the new organ as an intruder. He lived for another eight years. Murray later received the Nobel Prize. Today, the donor and recipient no longer have to be related, because medicines hold back the body's defenses.\n\nThat a healthy person can give away a kidney at all shows how much reserve there is in the system. Doctors examine donors carefully beforehand, however, as one kidney has to do the work of two from then on.\n\nNo machine has yet been able to match the original. Dialysis replaces the filtering, but not the fine work in the tubules, where sugar and most of the salts are brought back. There, countless tiny pumps in the cell walls are at work around the clock. More than half of the water returns in the very first section. The rest is adjusted later, according to need: if you have drunk a lot, more is let through, and if you are thirsty, the kidneys hold on to it."
     },
     "vi": {
-      "kids": "Em có hai quả thận. Chúng trông như hạt đậu, mỗi quả to bằng nắm tay. Chúng nằm phía sau lưng, ngay dưới xương sườn.\n\nViệc của thận là làm sạch máu. Suốt ngày suốt đêm, máu chảy qua thận. Thận phân loại: thứ tốt được ở lại, chất thải phải đi ra.\n\nỞ người lớn, mỗi ngày thận lọc nhiều bằng cả một bồn tắm! Gần như tất cả quay lại cơ thể. Chỉ còn thừa chừng một chai nhỏ. Đó là gì nhỉ? Nước tiểu đấy!",
-      "explorer": "Cơ thể em lúc nào cũng tạo ra chất thải. Ai đi đổ rác đây? Hai quả thận của em!\n\nChúng có hình hạt đậu và to khoảng bằng nắm tay. Trong mỗi quả có chừng một triệu bộ lọc tí hon. Máu chảy vào, bộ lọc cho nước và những thứ nhỏ đi qua. Những thứ lớn, như tế bào máu, ở lại trong máu.\n\nNhưng khoan đã: cùng với chất thải, rất nhiều thứ tốt cũng lọt qua. Vì thế còn có bước thứ hai. Mỗi bộ lọc nối với một chiếc ống mảnh, và ở đó cơ thể lấy lại những gì mình cần: gần như toàn bộ nước, cả đường và chất khoáng nữa.\n\nCông việc ấy chẳng ít đâu. Ở người lớn, mỗi ngày có khoảng 140 lít được lọc, gần bằng một bồn tắm đầy. Chỉ một đến hai lít trong số đó thành nước tiểu. Ở trẻ em thì ít hơn.\n\nVậy nên khi đi tiểu, em đang bỏ đi phần còn lại sau cả cuộc phân loại ấy.",
+      "kids": "Bạn có hai quả thận. Chúng trông như hạt đậu, mỗi quả to bằng nắm tay. Chúng nằm phía sau lưng, ngay dưới xương sườn.\n\nViệc của thận là làm sạch máu. Suốt ngày suốt đêm, máu chảy qua thận. Thận phân loại: thứ tốt được ở lại, chất thải phải đi ra.\n\nỞ người lớn, mỗi ngày thận lọc nhiều bằng cả một bồn tắm! Gần như tất cả quay lại cơ thể. Chỉ còn thừa chừng một chai nhỏ. Đó là gì nhỉ? Nước tiểu đấy!",
+      "explorer": "Cơ thể bạn lúc nào cũng tạo ra chất thải. Ai đi đổ rác đây? Hai quả thận của bạn!\n\nChúng có hình hạt đậu và to khoảng bằng nắm tay. Trong mỗi quả có chừng một triệu bộ lọc tí hon. Máu chảy vào, bộ lọc cho nước và những thứ nhỏ đi qua. Những thứ lớn, như tế bào máu, ở lại trong máu.\n\nNhưng khoan đã: cùng với chất thải, rất nhiều thứ tốt cũng lọt qua. Vì thế còn có bước thứ hai. Mỗi bộ lọc nối với một chiếc ống mảnh, và ở đó cơ thể lấy lại những gì mình cần: gần như toàn bộ nước, cả đường và chất khoáng nữa.\n\nCông việc ấy chẳng ít đâu. Ở người lớn, mỗi ngày có khoảng 140 lít được lọc, gần bằng một bồn tắm đầy. Chỉ một đến hai lít trong số đó thành nước tiểu. Ở trẻ em thì ít hơn.\n\nVậy nên khi đi tiểu, bạn đang bỏ đi phần còn lại sau cả cuộc phân loại ấy.",
       "adult": "Nếu phải dọn tủ, bạn có vứt hết mọi thứ ra ngoài rồi khiêng những món tốt trở vào không? Thận làm việc đúng theo cách đó.\n\nMỗi quả thận có khoảng một triệu đơn vị lọc gọi là nephron. Ở phần đầu, một búi mạch máu tí hon, áp lực đẩy nước và các phân tử nhỏ ra khỏi máu. Tế bào máu và các protein lớn ở lại. Ở người lớn, lượng lọc mỗi ngày lên tới khoảng 140 đến 180 lít, tùy nguồn số liệu. Được như vậy là vì cùng một lượng máu ấy đi qua thận nhiều lần mỗi ngày.\n\nỞ phần thứ hai, một ống nhỏ và mảnh, cơ thể lấy lại gần như tất cả: nước, chất khoáng, toàn bộ đường. Phần còn lại là một đến hai lít nước tiểu, mang theo chất thải và lượng axit dư thừa.\n\nNghe thì lòng vòng, nhưng cách này cho phép điều chỉnh rất tinh. Lấy lại thứ này nhiều hơn một chút, thứ kia ít đi một chút, thận giữ cho thành phần của máu luôn vừa phải.\n\nThận còn những nhiệm vụ khác nữa. Chúng tiết ra các hormone giúp kiểm soát huyết áp, kích thích tạo hồng cầu và giữ cho xương chắc khỏe. Người ta chỉ nhận ra thận làm nhiều việc đến mức nào khi chúng suy yếu: lúc ấy phải có máy lọc máu thay, thường là ba lần mỗi tuần, mỗi lần vài giờ.",
       "deep_dive": "Chiếc máy đầu tiên có thể làm thay việc của quả thận được lắp từ đủ thứ đồ linh tinh. Năm 1943, Hà Lan đang bị Đức chiếm đóng, vật liệu khan hiếm. Vị bác sĩ trẻ Willem Kolff xoay xở với những gì tìm được: vỏ xúc xích, lon nước uống, các bộ phận máy giặt. Máu của người bệnh chảy qua lớp vỏ xúc xích mỏng, bên ngoài là dung dịch lọc. Chất thải lọt qua được lớp vỏ ấy, còn tế bào máu thì không.\n\nNhững lần thử đầu tiên không cứu được người bệnh. Năm 1945, một phụ nữ 67 tuổi được đưa đến trong tình trạng hôn mê. Sau mười một giờ chạy máy, bà tỉnh lại. Chiến tranh kết thúc, Kolff đem tặng năm chiếc máy mình đã làm cho các bệnh viện trên thế giới và gửi một bộ bản vẽ đến Boston.\n\nBước tiến tiếp theo cũng diễn ra ở Boston. Ngày 23 tháng 12 năm 1954, nhóm của Joseph Murray ghép một quả thận của Ronald Herrick cho người anh em Richard. Hai người là anh em sinh đôi cùng trứng, vì vậy cơ thể Richard không coi cơ quan mới là kẻ xâm nhập. Ông sống thêm tám năm nữa. Sau này Murray được trao giải Nobel. Ngày nay, người cho và người nhận không còn phải là họ hàng, vì đã có thuốc kìm bớt hệ miễn dịch.\n\nViệc một người khỏe mạnh có thể cho đi một quả thận cho thấy hệ thống này có nhiều dự trữ đến mức nào. Tuy vậy, bác sĩ luôn kiểm tra người cho rất kỹ, vì từ đó về sau một quả thận phải làm việc của hai quả.\n\nCho đến nay, chưa có chiếc máy nào sánh được với bản gốc. Máy thay được việc lọc, nhưng không thay được công đoạn tinh vi trong các ống thận, nơi đường và phần lớn muối được đưa trở lại. Ở đó, vô số chiếc bơm tí hon trên màng tế bào làm việc suốt ngày đêm. Hơn một nửa lượng nước quay về ngay ở đoạn đầu tiên. Phần còn lại được điều chỉnh sau, tùy nhu cầu: nếu ta uống nhiều, thận cho đi qua nhiều hơn, còn khi ta khát, thận giữ nước lại."
     }
@@ -97,7 +114,7 @@
     {
       "question": {
         "en": "What do your kidneys look like?",
-        "vi": "Thận của em trông giống gì?"
+        "vi": "Thận của bạn trông giống gì?"
       },
       "choices": [
         {

@@ -1,15 +1,31 @@
 {
   "slug": "why-you-need-water",
-  "category": "nature",
+  "category": "human_body",
   "color": "ocean",
   "icon": "💧",
   "title": {
     "en": "Why You Need Water",
-    "vi": "Vì sao em cần nước?"
+    "vi": "Vì sao bạn cần nước?"
   },
   "hook": {
     "en": "Your brain is wet, your muscles are wet. But your bones, too?",
-    "vi": "Não em ướt, cơ bắp em ướt. Nhưng cả xương cũng ướt ư?"
+    "vi": "Não bạn ướt, cơ bắp bạn ướt. Nhưng cả xương cũng ướt ư?"
+  },
+  "search": {
+    "en": [
+      "thirst",
+      "drinking",
+      "eight glasses",
+      "sweat",
+      "dehydration"
+    ],
+    "vi": [
+      "khát nước",
+      "uống nước",
+      "tám cốc nước",
+      "mồ hôi",
+      "mất nước"
+    ]
   },
   "picture": {
     "kind": "photo",
@@ -24,7 +40,7 @@
   "guess": {
     "question": {
       "en": "How much of your bones is water?",
-      "vi": "Trong xương của em có bao nhiêu nước?"
+      "vi": "Trong xương của bạn có bao nhiêu nước?"
     },
     "choices": [
       {
@@ -54,10 +70,10 @@
       "deep_dive": "How does the body notice that it is running dry? It measures how salty the blood is. When water is lost, the salts become more concentrated, and water is drawn out of the cells, which then shrink a little. In a few spots in the brain that are in especially close contact with the blood, there are nerve cells that respond to precisely this. They trigger thirst, and at the same time, a hormone tells the kidneys to hold back water.\n\nDrinking brings a surprise. Relief comes long before the water has reached the blood. According to preliminary research, the brain works with a forecast: signals from the mouth and throat report that something is on its way, and the thirst fades. Only later does a second system check whether it was really enough.\n\nWhat goes out has to come back in, through drinks and food. Around two thirds of our water is inside the cells, and the rest is in the blood and between the cells. In babies, the share is particularly high, but by the first birthday it has dropped to about 65 percent.\n\nNowhere is it clearer how valuable each drop is than on the International Space Station. There is no tap and no rain up there, so the station collects moisture from the air, including sweat and breath, and it processes urine. NASA reports that 98 percent of the water can be recovered in this way. \"The crew is not drinking urine,\" one engineer stressed. According to the engineer, the result is cleaner than what we drink on Earth. A colleague put it this way: out of 100 pounds of water, two are lost, and the rest just keeps going around and around.\n\nSo a journey through space and a day at school have something in common. In both cases, water is constantly slipping away, and in both cases somebody has to make sure that it is topped up. On Earth, thirst usually takes care of that."
     },
     "vi": {
-      "kids": "Em có biết hơn một nửa cơ thể em là nước không? Nước có trong máu, trong não và trong cơ bắp. Ngay cả xương cứng của em cũng có gần một phần ba là nước!\n\nCơ thể cần nước suốt cả ngày. Nước chở chất dinh dưỡng đến mọi ngóc ngách trong người em. Khi em nóng, nước thoát ra thành mồ hôi và làm em mát.\n\nEm mất nước khi đổ mồ hôi, khi đi tiểu, và cả khi thở nữa. Vì thế em phải nạp lại. Làm sao em biết lúc nào cần uống? Não sẽ bảo em: \"Khát quá!\"",
-      "explorer": "Hơn một nửa cơ thể em là nước. Vậy sao khi đi em không kêu óc ách nhỉ? Vì phần lớn nước nằm bên trong những tế bào tí hon của em!\n\nPhổi em có khoảng 83 phần trăm là nước, cơ bắp 79 phần trăm, còn não 73 phần trăm. Ngay cả xương cũng chứa gần một phần ba.\n\nNước là dịch vụ giao hàng của cơ thể. Nó chở đường và oxy trong máu, rồi đưa chất thải đến thận. Khi thành mồ hôi, nước làm em mát, còn quanh não, nước như một tấm đệm.\n\nCó thể em từng nghe rằng ai cũng phải uống tám cốc nước mỗi ngày. Năm 2002, một nhà nghiên cứu đi tìm công trình chứng minh điều đó, và chẳng có công trình nào cả! Em cần bao nhiêu còn tùy vào vóc người, thời tiết và việc em chạy nhảy nhiều hay ít. Sữa, canh và trái cây cũng đem theo nước nữa.",
+      "kids": "Bạn có biết hơn một nửa cơ thể bạn là nước không? Nước có trong máu, trong não và trong cơ bắp. Ngay cả xương cứng của bạn cũng có gần một phần ba là nước!\n\nCơ thể cần nước suốt cả ngày. Nước chở chất dinh dưỡng đến mọi ngóc ngách trong cơ thể bạn. Khi bạn nóng, nước thoát ra thành mồ hôi và làm bạn mát.\n\nBạn mất nước khi đổ mồ hôi, khi đi tiểu, và cả khi thở nữa. Vì thế bạn phải nạp lại. Làm sao bạn biết lúc nào cần uống? Não sẽ bảo bạn: \"Khát quá!\"",
+      "explorer": "Hơn một nửa cơ thể bạn là nước. Vậy sao khi đi bạn không kêu óc ách nhỉ? Vì phần lớn nước nằm bên trong những tế bào tí hon của bạn!\n\nPhổi bạn có khoảng 83 phần trăm là nước, cơ bắp 79 phần trăm, còn não 73 phần trăm. Ngay cả xương cũng chứa gần một phần ba.\n\nNước là dịch vụ giao hàng của cơ thể. Nó chở đường và oxy trong máu, rồi đưa chất thải đến thận. Khi thành mồ hôi, nước làm bạn mát, còn quanh não, nước như một tấm đệm.\n\nCó thể bạn từng nghe rằng ai cũng phải uống tám cốc nước mỗi ngày. Năm 2002, một nhà nghiên cứu đi tìm công trình chứng minh điều đó, và chẳng có công trình nào cả! Bạn cần bao nhiêu còn tùy vào vóc người, thời tiết và việc bạn chạy nhảy nhiều hay ít. Sữa, canh và trái cây cũng đem theo nước nữa.",
       "adult": "\"Mỗi ngày tám cốc nước\" là một trong những quy tắc sức khỏe nổi tiếng nhất. Năm 2002, nhà sinh lý học Heinz Valtin đi tìm bằng chứng cho quy tắc này. Kết quả khiến người ta phải tỉnh ra: không có lấy một nghiên cứu khoa học nào ủng hộ nó đối với người lớn khỏe mạnh sống ở vùng khí hậu ôn hòa.\n\nNhư thế không có nghĩa là nước không quan trọng. Khoảng 60 phần trăm cơ thể người lớn là nước, còn ở trẻ sơ sinh, con số ấy lên tới 78 phần trăm. Nước hòa tan chất dinh dưỡng, mang chất thải đi, làm mát qua mồ hôi và làm đệm cho não.\n\nChỉ có điều, nhu cầu của mỗi người rất khác nhau. Năm 2022, một nhóm nghiên cứu quốc tế công bố số đo của 5.604 người ở 23 quốc gia, từ em bé tám ngày tuổi đến một người 96 tuổi. Họ uống nước có chất đánh dấu vô hại, nhờ đó có thể theo dõi cơ thể thay nước nhanh đến đâu. Tuổi tác, vóc người, vận động, nắng nóng và độ ẩm đều có ảnh hưởng. Một con số duy nhất không thể hợp với tất cả mọi người.\n\nNHS của Anh đưa ra mức sáu đến tám cốc như một gợi ý chung, nhưng họ tính cả những đồ uống khác, và nói rằng khi trời nóng người ta cần nhiều hơn. Thức ăn cũng góp phần. Một dấu hiệu đơn giản cho thấy ta uống đủ là nước tiểu có màu vàng nhạt.",
-      "deep_dive": "Cơ thể nhận ra mình đang cạn nước bằng cách nào? Nó đo độ mặn của máu. Khi mất nước, muối trở nên đậm đặc hơn, và nước bị kéo ra khỏi tế bào khiến chúng co lại đôi chút. Ở một vài điểm trong não tiếp xúc đặc biệt gần với máu, có những tế bào thần kinh phản ứng với đúng điều này. Chúng gây ra cảm giác khát, và cùng lúc đó, một hormone báo cho thận giữ nước lại.\n\nViệc uống nước đem đến một bất ngờ. Cảm giác dễ chịu đến từ rất lâu trước khi nước vào được trong máu. Theo những nghiên cứu ban đầu, não làm việc với dự báo: tín hiệu từ miệng và họng báo rằng có thứ đang trên đường tới, và cơn khát dịu đi. Mãi sau đó, hệ thống thứ hai mới kiểm tra xem như vậy đã thật sự đủ chưa.\n\nCái gì đi ra thì phải được đưa trở vào, qua đồ uống và thức ăn. Khoảng hai phần ba lượng nước của ta nằm bên trong tế bào, phần còn lại ở trong máu và giữa các tế bào. Ở trẻ sơ sinh, tỷ lệ nước đặc biệt cao, nhưng đến sinh nhật đầu tiên đã giảm xuống khoảng 65 phần trăm.\n\nKhông đâu cho thấy rõ giá trị của từng giọt nước hơn Trạm Vũ trụ Quốc tế. Trên đó không có vòi nước, cũng chẳng có mưa, vì vậy trạm thu gom hơi ẩm trong không khí, kể cả từ mồ hôi và hơi thở, và xử lý cả nước tiểu. NASA cho biết bằng cách này có thể thu hồi 98 phần trăm lượng nước. \"Phi hành đoàn không uống nước tiểu\", một kỹ sư nhấn mạnh. Theo kỹ sư này, nước thu được còn sạch hơn thứ nước ta uống trên Trái Đất. Một đồng nghiệp giải thích thế này: cứ 100 phần nước thì mất đi hai phần, số còn lại cứ quay vòng mãi.\n\nVậy là một chuyến bay vào vũ trụ và một ngày đi học có điểm giống nhau. Ở cả hai nơi, nước không ngừng thất thoát, và phải có ai đó lo bù lại. Trên Trái Đất, thường thì cơn khát đảm nhận việc này."
+      "deep_dive": "Cơ thể nhận ra mình đang cạn nước bằng cách nào? Nó đo độ mặn của máu. Khi mất nước, muối trở nên đậm đặc hơn, và nước bị kéo ra khỏi tế bào khiến chúng co lại đôi chút. Ở một vài điểm trong não tiếp xúc đặc biệt gần với máu, có những tế bào thần kinh phản ứng với đúng điều này. Chúng gây ra cảm giác khát, và cùng lúc đó, một hormone báo cho thận giữ nước lại.\n\nViệc uống nước đem đến một bất ngờ. Cảm giác dễ chịu đến từ rất lâu trước khi nước vào được trong máu. Theo những nghiên cứu ban đầu, não làm việc với dự báo: tín hiệu từ miệng và họng báo rằng có thứ đang trên đường tới, và cơn khát dịu đi. Mãi sau đó, hệ thống thứ hai mới kiểm tra xem như vậy đã thật sự đủ chưa.\n\nCái gì đi ra thì phải được đưa trở vào, qua đồ uống và thức ăn. Khoảng hai phần ba lượng nước của ta nằm bên trong tế bào, phần còn lại ở trong máu và giữa các tế bào. Ở trẻ sơ sinh, tỉ lệ nước đặc biệt cao, nhưng đến sinh nhật đầu tiên đã giảm xuống khoảng 65 phần trăm.\n\nKhông đâu cho thấy rõ giá trị của từng giọt nước hơn Trạm Vũ trụ Quốc tế. Trên đó không có vòi nước, cũng chẳng có mưa, vì vậy trạm thu gom hơi ẩm trong không khí, kể cả từ mồ hôi và hơi thở, và xử lý cả nước tiểu. NASA cho biết bằng cách này có thể thu hồi 98 phần trăm lượng nước. \"Phi hành đoàn không uống nước tiểu\", một kỹ sư nhấn mạnh. Theo kỹ sư này, nước thu được còn sạch hơn thứ nước ta uống trên Trái Đất. Một đồng nghiệp giải thích thế này: cứ 100 phần nước thì mất đi hai phần, số còn lại cứ quay vòng mãi.\n\nVậy là một chuyến bay vào vũ trụ và một ngày đi học có điểm giống nhau. Ở cả hai nơi, nước không ngừng thất thoát, và phải có ai đó lo bù lại. Trên Trái Đất, thường thì cơn khát đảm nhận việc này."
     }
   },
   "didYouKnow": {
@@ -82,7 +98,7 @@
       },
       "meaning": {
         "en": "Water that comes out of your skin and cools you.",
-        "vi": "Nước thoát ra từ da và làm em mát."
+        "vi": "Nước thoát ra từ da và làm bạn mát."
       }
     },
     {
@@ -100,7 +116,7 @@
     {
       "question": {
         "en": "How does your body lose water?",
-        "vi": "Cơ thể em mất nước khi nào?"
+        "vi": "Cơ thể bạn mất nước khi nào?"
       },
       "choices": [
         {
@@ -119,7 +135,7 @@
       "correct": 2,
       "why": {
         "en": "You even lose a little when you breathe.",
-        "vi": "Ngay cả khi thở, em cũng mất một ít nước."
+        "vi": "Ngay cả khi thở, bạn cũng mất một ít nước."
       }
     },
     {
