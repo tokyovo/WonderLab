@@ -41,27 +41,27 @@
   },
   "guess": {
     "question": {
-      "en": "A supervolcano called Toba erupted in Indonesia long ago. What is there today?",
-      "vi": "Ngày xưa, siêu núi lửa Toba ở Indonesia từng phun trào. Ngày nay ở đó có gì?"
+      "en": "Long ago a supervolcano called Toba erupted in Indonesia. What do people do there today?",
+      "vi": "Ngày xưa, siêu núi lửa Toba ở Indonesia từng phun trào. Ngày nay người ta làm gì ở đó?"
     },
     "choices": [
       {
-        "en": "A very tall, pointed mountain",
-        "vi": "Một ngọn núi rất cao và nhọn"
+        "en": "They stay far away from it",
+        "vi": "Họ tránh thật xa nơi ấy"
       },
       {
-        "en": "A huge lake with an island",
-        "vi": "Một hồ rất lớn có hòn đảo"
+        "en": "They live there and go fishing",
+        "vi": "Họ sống ở đó và đi đánh cá"
       },
       {
-        "en": "A river of glowing lava",
-        "vi": "Một dòng dung nham đỏ rực"
+        "en": "They dig for gold in the ash",
+        "vi": "Họ đào vàng trong lớp tro"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "So much melted rock blew out that the ground sank in. Water filled the hollow.",
-      "vi": "Đá nóng chảy phun ra nhiều đến mức mặt đất sụp xuống. Nước đổ đầy chỗ trũng ấy."
+      "en": "The eruption left a huge hollow, and water filled it. Now it is a beautiful lake.",
+      "vi": "Lần phun trào ấy để lại một chỗ trũng mênh mông, rồi nước đổ đầy. Giờ đây nó là một hồ nước xinh đẹp."
     }
   },
   "body": {

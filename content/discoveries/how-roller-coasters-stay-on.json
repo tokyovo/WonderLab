@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "What keeps a roller coaster train from jumping off its rails?",
-      "vi": "Nhờ đâu tàu lượn siêu tốc không nhảy ra khỏi đường ray?"
+      "en": "What kind of engine do most roller coaster trains carry?",
+      "vi": "Phần lớn tàu lượn siêu tốc mang theo loại động cơ nào?"
     },
     "choices": [
       {
-        "en": "Very strong glue on the wheels",
-        "vi": "Keo dính cực mạnh trên bánh xe"
+        "en": "A small electric motor",
+        "vi": "Một động cơ điện nhỏ"
       },
       {
-        "en": "More wheels under the rails",
-        "vi": "Có thêm bánh xe dưới thanh ray"
+        "en": "None at all",
+        "vi": "Chẳng có động cơ nào"
       },
       {
-        "en": "The people hold on very tight",
-        "vi": "Mọi người bám thật chặt"
+        "en": "A noisy jet engine",
+        "vi": "Động cơ phản lực ầm ĩ"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Wheels roll on top of the rail, beside it and under it. The train hugs the rail from three sides!",
-      "vi": "Bánh xe lăn phía trên, bên cạnh và cả phía dưới thanh ray. Con tàu ôm lấy ray từ ba phía!"
+      "en": "From the top of the first hill, they just roll. The height gives them their speed.",
+      "vi": "Từ trên đỉnh dốc đầu tiên, chúng cứ thế lăn xuống. Độ cao cho chúng tốc độ."
     }
   },
   "body": {

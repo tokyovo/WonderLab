@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "How do many smoke alarms notice smoke?",
-      "vi": "Nhiều chuông báo khói nhận ra khói bằng cách nào?"
+      "en": "You have a nose. Why do you need a smoke alarm at night?",
+      "vi": "Bạn đã có mũi rồi. Vì sao ban đêm vẫn cần chuông báo khói?"
     },
     "choices": [
       {
-        "en": "They have a tiny nose that can sniff",
-        "vi": "Chúng có chiếc mũi tí hon để ngửi"
+        "en": "Smoke has no smell in the dark",
+        "vi": "Trong bóng tối, khói không có mùi"
       },
       {
-        "en": "Smoke makes light bounce onto a sensor",
-        "vi": "Khói làm ánh sáng bật vào cảm biến"
+        "en": "Smells hardly ever wake you",
+        "vi": "Mùi hầu như không đánh thức bạn"
       },
       {
-        "en": "They feel the ceiling shaking",
-        "vi": "Chúng cảm thấy trần nhà rung"
+        "en": "Your nose is too warm in bed",
+        "vi": "Nằm trên giường, mũi bạn ấm quá"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "Without smoke, the light passes the sensor by. Smoke throws some light to the side.",
-      "vi": "Không có khói, ánh sáng đi qua cảm biến. Khói hắt một phần ánh sáng sang bên."
+      "en": "Your nose sleeps too! In a study, people slept on when it smelled. A tone woke them.",
+      "vi": "Mũi của bạn cũng ngủ! Trong một nghiên cứu, người ta vẫn ngủ khi có mùi. Tiếng kêu mới đánh thức họ."
     }
   },
   "body": {
@@ -139,27 +139,27 @@
     },
     {
       "question": {
-        "en": "Why can your nose not do the job at night?",
-        "vi": "Vì sao ban đêm mũi bạn không làm thay được?"
+        "en": "What should you do with your family before there is ever a fire?",
+        "vi": "Bạn nên cùng gia đình làm gì từ trước, khi chưa có cháy?"
       },
       "choices": [
         {
-          "en": "Smoke has no smell after dark",
-          "vi": "Trời tối thì khói không có mùi"
+          "en": "Choose a good hiding place",
+          "vi": "Chọn sẵn chỗ trốn thật kĩ"
         },
         {
-          "en": "Your nose is under the blanket",
-          "vi": "Mũi bạn nằm trong chăn"
+          "en": "Turn the alarm off at night",
+          "vi": "Tắt chuông mỗi khi đi ngủ"
         },
         {
-          "en": "Smells hardly ever wake you",
-          "vi": "Mùi hầu như không đánh thức bạn"
+          "en": "Practice two ways out",
+          "vi": "Tập sẵn hai lối thoát"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "In a study, people slept on when it smelled. A tone woke them.",
-        "vi": "Trong một nghiên cứu, người ta vẫn ngủ khi có mùi. Tiếng kêu mới đánh thức họ."
+        "en": "There may be less than two minutes to get out. It helps if you know the way.",
+        "vi": "Khi cháy, có thể chỉ còn chưa đến hai phút để thoát ra. Biết đường rồi thì nhanh hơn."
       }
     }
   ],

@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "What does a platypus use to find a shrimp in dark water?",
-      "vi": "Trong nước tối, thú mỏ vịt tìm con tôm bằng gì?"
+      "en": "The platypus has caught a shrimp under water. What does it do with it?",
+      "vi": "Thú mỏ vịt vừa bắt được con tôm dưới nước. Nó làm gì với con tôm?"
     },
     "choices": [
       {
-        "en": "Its very sharp eyes",
-        "vi": "Đôi mắt rất tinh"
+        "en": "It gulps it down right there",
+        "vi": "Nuốt chửng ngay tại chỗ"
       },
       {
-        "en": "Its tail, which taps on every stone",
-        "vi": "Cái đuôi gõ vào từng hòn đá"
+        "en": "It hides it under a stone",
+        "vi": "Giấu nó dưới một hòn đá"
       },
       {
-        "en": "Its bill, which feels electricity",
-        "vi": "Cái mỏ cảm nhận được điện"
+        "en": "It keeps it in its cheeks",
+        "vi": "Giữ nó trong má"
       }
     ],
     "correct": 2,
     "why": {
-      "en": "When a shrimp moves, its muscles give off a tiny bit of electricity. The bill can feel it.",
-      "vi": "Khi con tôm cử động, cơ của nó phát ra chút điện tí xíu. Cái mỏ cảm nhận được."
+      "en": "It eats only at the top of the water. Grown platypuses have no teeth, so they grind their meal between hard pads.",
+      "vi": "Nó ngoi lên mặt nước rồi mới ăn. Thú mỏ vịt trưởng thành không có răng, nên nó nghiền thức ăn giữa những tấm sừng cứng."
     }
   },
   "body": {
@@ -114,27 +114,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What does a platypus do with its eyes under water?",
-        "vi": "Dưới nước, thú mỏ vịt làm gì với đôi mắt?"
+        "en": "What does a platypus use to find a shrimp in dark water?",
+        "vi": "Trong nước tối, thú mỏ vịt tìm con tôm bằng gì?"
       },
       "choices": [
         {
-          "en": "It shuts them",
-          "vi": "Nhắm lại"
+          "en": "Its very sharp eyes",
+          "vi": "Đôi mắt rất tinh"
         },
         {
-          "en": "It lights them up",
-          "vi": "Thắp sáng lên"
+          "en": "Its tail, which taps on every stone",
+          "vi": "Cái đuôi gõ vào từng hòn đá"
         },
         {
-          "en": "It rolls them",
-          "vi": "Đảo tròn"
+          "en": "Its bill, which feels electricity",
+          "vi": "Cái mỏ cảm nhận được điện"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "why": {
-        "en": "It closes its ears and nose as well. The bill does the work.",
-        "vi": "Nó bịt cả tai và mũi. Cái mỏ lo hết mọi việc."
+        "en": "When a shrimp moves, its muscles give off a tiny bit of electricity. The bill can feel it.",
+        "vi": "Khi con tôm cử động, cơ của nó phát ra chút điện tí xíu. Cái mỏ cảm nhận được."
       }
     },
     {

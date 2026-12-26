@@ -15,14 +15,12 @@
     "en": [
       "baby star",
       "night sky",
-      "gravity",
       "hydrogen",
       "Webb telescope"
     ],
     "vi": [
       "ngôi sao",
       "bầu trời đêm",
-      "lực hấp dẫn",
       "hydro",
       "kính Webb"
     ]
@@ -39,27 +37,27 @@
   },
   "guess": {
     "question": {
-      "en": "What does a star start out as?",
-      "vi": "Lúc khởi đầu, một ngôi sao là gì?"
+      "en": "What turns a cold, dark cloud into a hot star?",
+      "vi": "Điều gì biến một đám mây lạnh và tối thành ngôi sao nóng rực?"
     },
     "choices": [
       {
-        "en": "A ball of fire",
-        "vi": "Một quả cầu lửa"
+        "en": "Its own gravity squeezes it",
+        "vi": "Lực hấp dẫn ép nó lại"
       },
       {
-        "en": "A chip off an older star",
-        "vi": "Một mảnh vỡ của ngôi sao già"
+        "en": "A nearby star sets it on fire",
+        "vi": "Ngôi sao bên cạnh đốt nó cháy"
       },
       {
-        "en": "A cold, dark cloud",
-        "vi": "Một đám mây lạnh và tối"
+        "en": "Lightning strikes inside it",
+        "vi": "Sét đánh ở bên trong nó"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "why": {
-      "en": "Stars form inside clouds of gas and dust. One such cloud is about 257 degrees below zero!",
-      "vi": "Sao hình thành bên trong những đám mây khí và bụi. Có đám mây lạnh tới khoảng âm 257 độ C!"
+      "en": "Gravity pulls a lump in the cloud tighter and tighter. As it gets squeezed, it heats up.",
+      "vi": "Lực hấp dẫn kéo một chỗ vón trong đám mây co vào, mỗi lúc một chặt. Càng bị ép, nó càng nóng lên."
     }
   },
   "body": {
@@ -115,27 +113,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What pulls a lump of gas together to make a star?",
-        "vi": "Cái gì kéo khối khí co lại để tạo thành sao?"
+        "en": "Where can you see a star nursery without a telescope?",
+        "vi": "Ở đâu có một vườn ươm sao mà bạn thấy được không cần kính thiên văn?"
       },
       "choices": [
         {
-          "en": "Gravity",
-          "vi": "Lực hấp dẫn"
+          "en": "Behind the Moon",
+          "vi": "Phía sau Mặt Trăng"
         },
         {
-          "en": "Wind",
-          "vi": "Gió"
+          "en": "In Orion's sword",
+          "vi": "Trong chòm sao Lạp Hộ"
         },
         {
-          "en": "A magnet",
-          "vi": "Nam châm"
+          "en": "Right beside the Sun",
+          "vi": "Ngay bên cạnh Mặt Trời"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "why": {
-        "en": "Gravity squeezes the lump tighter and tighter, and the middle heats up.",
-        "vi": "Lực hấp dẫn ép khối khí mỗi lúc một chặt, và phần giữa nóng dần lên."
+        "en": "It is called the Orion Nebula and looks like a small fuzzy patch.",
+        "vi": "Đó là Tinh vân Lạp Hộ. Nó trông như một đốm mờ nhỏ."
       }
     },
     {

@@ -38,27 +38,27 @@
   },
   "guess": {
     "question": {
-      "en": "What did researchers hide in a robot's finger so that it can feel?",
-      "vi": "Các nhà nghiên cứu giấu gì trong ngón tay robot để nó sờ được?"
+      "en": "A robot vacuum rolls up to the stairs and stops just in time. How did it know?",
+      "vi": "Robot hút bụi chạy tới đầu cầu thang rồi dừng lại vừa kịp. Sao nó biết?"
     },
     "choices": [
       {
-        "en": "A small camera",
-        "vi": "Một camera nhỏ"
+        "en": "Its light finds no floor below",
+        "vi": "Ánh sáng nó chiếu không gặp sàn"
       },
       {
-        "en": "A real human nerve",
-        "vi": "Một dây thần kinh thật của người"
+        "en": "It hears an echo from downstairs",
+        "vi": "Nó nghe tiếng vọng từ tầng dưới"
       },
       {
-        "en": "A tiny spoon",
-        "vi": "Một cái thìa tí hon"
+        "en": "It feels a cool wind from below",
+        "vi": "Nó thấy gió mát thổi từ dưới lên"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "The camera watches how the soft rubber gets dented. So the robot knows what it is holding.",
-      "vi": "Camera nhìn miếng cao su mềm bị lõm vào thế nào. Nhờ vậy robot biết mình đang cầm gì."
+      "en": "A sensor on its belly shines invisible light down. Without a floor, hardly any light comes back.",
+      "vi": "Cảm biến dưới bụng chiếu ánh sáng vô hình xuống. Không có sàn thì hầu như chẳng có ánh sáng quay về."
     }
   },
   "body": {
@@ -139,27 +139,27 @@
     },
     {
       "question": {
-        "en": "Why does the robot vacuum stop at the top of the stairs?",
-        "vi": "Vì sao robot hút bụi dừng lại ở đầu cầu thang?"
+        "en": "One of the first robots that could look around was named Shakey. Why?",
+        "vi": "Một trong những robot đầu tiên biết nhìn quanh tên là Shakey. Vì sao?"
       },
       "choices": [
         {
-          "en": "It hears somebody calling its name",
-          "vi": "Nó nghe có người gọi tên mình"
+          "en": "It was afraid of people",
+          "vi": "Nó rất sợ người lạ"
         },
         {
-          "en": "It is afraid of the dark",
-          "vi": "Nó sợ bóng tối"
+          "en": "It mixed milkshakes",
+          "vi": "Nó biết pha sữa lắc"
         },
         {
-          "en": "Its sensor finds no floor",
-          "vi": "Cảm biến không thấy sàn"
+          "en": "It wobbled a lot",
+          "vi": "Nó rung lắc rất nhiều"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "The sensor on its belly shines light down. Without a floor, hardly any light comes back.",
-        "vi": "Cảm biến dưới bụng chiếu sáng xuống. Không có sàn thì hầu như chẳng có ánh sáng quay về."
+        "en": "It shook so much that the name was perfect for it.",
+        "vi": "Shakey nghĩa là \"hay rung\". Cái tên ấy thật hợp với nó."
       }
     }
   ],
