@@ -1,0 +1,175 @@
+{
+  "slug": "the-raining-frogs-story",
+  "category": "strange",
+  "color": "earth",
+  "icon": "🐸",
+  "title": {
+    "en": "The story of the raining frogs",
+    "vi": "Chuyện mưa ếch"
+  },
+  "hook": {
+    "en": "After the rain, tiny toads are hopping everywhere. Did they fall from the sky?",
+    "vi": "Sau cơn mưa, cóc tí hon nhảy khắp nơi. Chúng từ trên trời rơi xuống ư?"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing: it is raining. Many tiny toads hop from a pond across a path, around the feet of someone in yellow rubber boots",
+      "vi": "Hình vẽ: trời đang mưa. Rất nhiều chú cóc tí hon nhảy từ ao băng qua đường, quanh chân một người đi ủng vàng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Suddenly there are toads everywhere after the rain. Where do most of them come from?",
+      "vi": "Sau mưa bỗng có cóc khắp nơi. Phần lớn chúng từ đâu đến?"
+    },
+    "choices": [
+      {
+        "en": "From a rain cloud",
+        "vi": "Từ một đám mây mưa"
+      },
+      {
+        "en": "From a pond nearby",
+        "vi": "Từ một cái ao gần đó"
+      },
+      {
+        "en": "From under the beds",
+        "vi": "Từ dưới gầm giường"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Baby toads often leave their pond all at once.",
+      "vi": "Cóc con thường rời ao cùng một lúc."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It has been raining. You step outside, and everything is hopping! Hundreds of tiny toads are sitting on the path. Did they fall from the sky?\n\nPeople used to tell stories like that. But look over at the pond. Up to now, tadpoles were swimming there. They all grew legs at almost the same time.\n\nNow they want to go to the forest. They like it when it is wet, because their skin must not dry out.\n\nSo they all set off together. Watch your step, little toads!",
+      "explorer": "In Florida in 2004, a hurricane brought so much rain that a deep pond formed in a dry place. At night, spadefoot toads came and laid their eggs. Such a pond is good for tadpoles, because no fish live in it. But it dries out again. The tadpoles have to hurry!\n\nAfter about three weeks, they were finished toads, only about one centimeter long. Then it rained again, and millions set off at once. A museum in Florida described them as a carpet unrolling across the ground. In four days, the carpet moved more than 350 meters.\n\nAnyone who had not seen the pond would have been puzzled. Yesterday there was nothing, today there are toads everywhere, and it has just rained. It is easy to think: they fell with the rain!\n\nThis could be one reason for the old stories. But it does not explain every one of them.",
+      "adult": "Stories about raining frogs are old. In 1625, they were reported from Tournai in Belgium. In 1794, French soldiers told of toads falling in heavy rain near Lille. In 1987, people in England spoke of small pink frogs. And in 2005, residents of a town in Serbia said they had seen countless frogs falling.\n\nWhat should we make of that? For many reports, the likeliest explanation is simple: nothing fell at all. The animals were already on the ground, and the rain brought them out. Hardly anybody looks at the grass before a storm. Afterward, everybody does.\n\nOther witnesses, however, are sure that they saw the animals in the air. A strong whirlwind could perhaps carry small, light animals along. This has been suggested for a long time, but no scientist has ever observed it. So this part stays open.\n\nYou can turn this into a good conversation with your child. What did the person really see? Frogs on the ground, or frogs in the air? Was there a pond nearby? Those are detective questions, and they work for many strange stories.\n\nIf you meet a crowd of little toads yourselves, simply stand still and look at the ground before you step. Do not take any home. They need their own damp hiding places. And if you do touch one, wash your hands afterward.",
+      "deep_dive": "Why do so many young toads leave the water at the same time? Much of it has to do with the start. Spadefoot toads wait for a big rain. Then the males call at the new pond, the females come, and the eggs are laid within a few nights. In Florida, each rope of eggs held 2,000 to 2,500 of them. Whoever starts together and grows equally fast also arrives together.\n\nIt is a race against the sun. If the pond dries out too early, all the tadpoles are lost. Spadefoot toads are among the fastest in this race. Tree frogs from the same region needed six to eight weeks.\n\nA crowd may also protect. Birds, snakes and other hunters can only eat so much at once. When thousands set off on the same day, many get through. For toads, this is a likely advantage, but nobody measured it at the pond in Florida.\n\nSomething similar happens in other places. In Houston in Texas, young Gulf Coast toads as small as a penny turn up almost every year after heavy rain. A keeper from the zoo there described how they leave the pond in whole sheets. Then they move on and spread out. For a story, that is perfect: they come with the rain, and hardly anybody sees them leave.\n\nAs early as the beginning of the 19th century, the physicist André-Marie Ampère thought about frog rain. He knew that frogs and toads sometimes roam the land in large numbers. He suggested that strong winds might pick them up and carry them away. So he connected the two ideas, the crowd on the ground and the flight through the air. The first half can be seen at ponds today. The second half still lacks good evidence.\n\nSeeing such a crowd is a piece of luck. According to the museum in Florida, about a third of all the frog and toad species in the world were threatened at the time, often because their ponds and forests had disappeared. A path full of little toads therefore means something good: somewhere nearby, there is still a pond that works."
+    },
+    "vi": {
+      "kids": "Trời vừa mưa xong. Bạn bước ra ngoài, và mọi thứ đang nhảy tưng tưng! Hàng trăm chú cóc tí hon ngồi trên đường. Chúng từ trên trời rơi xuống ư?\n\nNgày xưa người ta hay kể như thế. Nhưng hãy nhìn ra ao kìa. Mới đây nòng nọc còn bơi ở đó. Gần như cùng lúc, tất cả đều mọc chân.\n\nGiờ chúng muốn vào rừng. Chúng thích lúc trời ướt, vì da chúng không được để khô.\n\nThế là cả đàn cùng lên đường. Đi cẩn thận nhé, các chú cóc nhỏ!",
+      "explorer": "Năm 2004 ở Florida, một cơn bão mang đến nhiều mưa đến nỗi một cái ao sâu hiện ra ở nơi vốn khô ráo. Ban đêm, loài cóc chân xẻng kéo đến đẻ trứng. Ao như thế rất tốt cho nòng nọc, vì không có cá. Nhưng rồi ao sẽ cạn. Nòng nọc phải nhanh lên!\n\nSau khoảng ba tuần, chúng đã thành cóc, chỉ dài chừng một xentimét. Rồi trời lại mưa, và hàng triệu con lên đường cùng lúc. Một bảo tàng ở Florida tả chúng như tấm thảm trải dần ra trên mặt đất. Trong bốn ngày, tấm thảm ấy đi được hơn 350 mét.\n\nAi không thấy cái ao thì hẳn sẽ ngơ ngác. Hôm qua chẳng có gì, hôm nay cóc ở khắp nơi, mà trời lại vừa mưa. Thế là dễ nghĩ ngay: chúng rơi xuống cùng với mưa!\n\nĐây có thể là một lý do sinh ra những câu chuyện ngày xưa. Nhưng nó không giải thích được mọi câu chuyện.",
+      "adult": "Chuyện mưa ếch đã có từ lâu. Năm 1625, người ta kể chuyện này ở Tournai, nước Bỉ. Năm 1794, lính Pháp kể rằng cóc rơi trong cơn mưa lớn gần Lille. Năm 1987, người dân ở Anh nói về những chú ếch nhỏ màu hồng. Và năm 2005, cư dân một thị trấn ở Serbia nói rằng họ đã thấy vô số ếch rơi xuống.\n\nTa nên nghĩ sao về những chuyện ấy? Với nhiều câu chuyện, lời giải thích hợp lý nhất rất đơn giản: chẳng có gì rơi xuống cả. Những con vật ấy vốn đã ở dưới đất, mưa chỉ khiến chúng chui ra. Trước cơn giông, hầu như chẳng ai nhìn xuống cỏ. Sau cơn giông thì ai cũng nhìn.\n\nNhưng có những nhân chứng khác quả quyết rằng họ đã thấy chúng trên không. Một cơn gió xoáy mạnh có lẽ cuốn theo được những con vật nhỏ và nhẹ. Người ta đã nêu ý kiến này từ lâu, nhưng chưa nhà khoa học nào quan sát được. Vì vậy phần này vẫn còn bỏ ngỏ.\n\nBạn có thể biến chuyện này thành một cuộc trò chuyện hay với con. Người kể đã thật sự thấy gì? Ếch ở dưới đất hay ếch ở trên không? Gần đó có ao không? Đó là những câu hỏi của thám tử, và chúng dùng được cho nhiều câu chuyện lạ.\n\nNếu chính bạn gặp một đàn cóc con, hãy đứng yên và nhìn xuống đất trước khi bước. Đừng mang con nào về nhà. Chúng cần những chỗ trú ẩm ướt của riêng mình. Còn nếu lỡ chạm vào, hãy rửa tay sau đó.",
+      "deep_dive": "Vì sao nhiều cóc con rời khỏi nước cùng một lúc như thế? Phần lớn là do lúc khởi đầu. Cóc chân xẻng chờ một trận mưa lớn. Khi ấy con đực gọi bạn bên cái ao mới, con cái tìm đến, và trứng được đẻ chỉ trong vài đêm. Ở Florida, mỗi dây trứng chứa 2.000 đến 2.500 quả. Ai xuất phát cùng nhau và lớn nhanh như nhau thì cũng về đích cùng nhau.\n\nĐó là một cuộc chạy đua với mặt trời. Nếu ao cạn quá sớm, toàn bộ nòng nọc sẽ chết. Cóc chân xẻng thuộc nhóm nhanh nhất trong cuộc đua này. Nhái cây ở cùng vùng cần đến sáu hoặc tám tuần.\n\nĐi cả đàn có lẽ cũng là một cách tự bảo vệ. Chim, rắn và những kẻ săn mồi khác mỗi lần chỉ ăn được chừng ấy. Khi hàng nghìn con lên đường trong cùng một ngày, nhiều con sẽ thoát. Với cóc, đây có thể là một lợi thế, nhưng ở cái ao tại Florida thì không ai đo điều này.\n\nChuyện tương tự cũng xảy ra ở nơi khác. Ở Houston, bang Texas, gần như năm nào sau mưa lớn cũng xuất hiện những con cóc non nhỏ bằng đồng xu. Một người chăm sóc cóc ở vườn thú tại đó kể rằng chúng rời ao thành từng mảng lớn. Sau một thời gian, chúng tản ra và dường như biến mất. Với một câu chuyện kể thì thật hoàn hảo: chúng đến cùng cơn mưa, và chẳng ai thấy chúng đi.\n\nNgay từ đầu thế kỷ 19, nhà vật lý André-Marie Ampère đã suy nghĩ về mưa ếch. Ông biết rằng đôi khi ếch và cóc kéo nhau đi khắp nơi thành đàn rất đông. Ông cho rằng gió mạnh có thể cuốn chúng lên và mang đi xa. Như vậy ông đã nối hai ý lại với nhau: đàn đông trên mặt đất và chuyến bay trên không. Nửa đầu thì ngày nay ta vẫn thấy được bên những cái ao. Còn nửa sau thì đến giờ vẫn thiếu bằng chứng tốt.\n\nGặp được một đàn như thế là một điều may mắn. Theo bảo tàng ở Florida, khi ấy khoảng một phần ba số loài ếch và cóc trên thế giới đang bị đe dọa, thường là vì ao và rừng của chúng đã biến mất. Vì vậy, một con đường đầy cóc con báo một tin vui: đâu đó gần đây vẫn còn một cái ao khỏe mạnh."
+    }
+  },
+  "didYouKnow": {
+    "en": "In Florida, millions of baby toads once hopped off together. The crowd looked like a carpet unrolling.",
+    "vi": "Ở Florida, từng có hàng triệu chú cóc con cùng nhau lên đường. Cả đàn trông như một tấm thảm đang trải ra."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "tadpole",
+        "vi": "nòng nọc"
+      },
+      "meaning": {
+        "en": "A baby frog or toad that still lives in water and has a tail.",
+        "vi": "Ếch hoặc cóc con còn sống dưới nước và có đuôi."
+      }
+    },
+    {
+      "term": {
+        "en": "pond",
+        "vi": "ao"
+      },
+      "meaning": {
+        "en": "A small area of still water.",
+        "vi": "Vùng nước nhỏ và lặng."
+      }
+    },
+    {
+      "term": {
+        "en": "damp",
+        "vi": "ẩm"
+      },
+      "meaning": {
+        "en": "A little bit wet.",
+        "vi": "Hơi ướt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do little toads like to set off when it is wet?",
+        "vi": "Vì sao cóc con thích lên đường khi trời ướt?"
+      },
+      "choices": [
+        {
+          "en": "They want to wash their feet",
+          "vi": "Vì chúng muốn rửa chân"
+        },
+        {
+          "en": "The rain carries them along",
+          "vi": "Vì mưa cuốn chúng đi"
+        },
+        {
+          "en": "Their skin must not dry out",
+          "vi": "Vì da không được khô"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "That is why damp weather is best for the trip.",
+        "vi": "Vì thế thời tiết ẩm ướt là tốt nhất cho chuyến đi."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the toads in Florida look like?",
+        "vi": "Đàn cóc ở Florida trông giống cái gì?"
+      },
+      "choices": [
+        {
+          "en": "Like a carpet",
+          "vi": "Một tấm thảm"
+        },
+        {
+          "en": "Like a tall tower",
+          "vi": "Một ngọn tháp cao"
+        },
+        {
+          "en": "Like a snowman",
+          "vi": "Một người tuyết"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It unrolled slowly across the ground.",
+        "vi": "Nó trải dần ra trên mặt đất."
+      }
+    }
+  ],
+  "related": [
+    "how-fish-can-rain-from-the-sky",
+    "the-spider-rain",
+    "what-is-red-rain"
+  ],
+  "sources": [
+    {
+      "title": "San Diego Zoo: Frog and toad",
+      "url": "https://animals.sandiegozoo.org/animals/frog-and-toad"
+    },
+    {
+      "title": "Florida Museum: Heavy rains lead to toad and frog population explosion",
+      "url": "https://www.floridamuseum.ufl.edu/science/heavy-rains-lead-to-toad-frog-population-explosion"
+    },
+    {
+      "title": "KEDT: Why millions of tiny toadlets appear in Houston",
+      "url": "https://www.kedt.org/texas-news/2026-06-18/toad-takeover-why-millions-of-tiny-toadlets-appear-in-houston-during-the-summer"
+    },
+    {
+      "title": "BBC Wildlife: Raining frogs",
+      "url": "https://www.discoverwildlife.com/animal-facts/amphibians/raining-frogs"
+    },
+    {
+      "title": "Wikipedia: Rain of animals",
+      "url": "https://en.wikipedia.org/wiki/Rain_of_animals"
+    }
+  ]
+}
