@@ -1,0 +1,198 @@
+{
+  "slug": "how-yeast-makes-bubbles",
+  "category": "science",
+  "color": "ember",
+  "icon": "🍞",
+  "title": {
+    "en": "The Tiny Bakers in the Packet",
+    "vi": "Những thợ bánh tí hon trong gói"
+  },
+  "hook": {
+    "en": "The brown crumbs in the packet look dead. Add warm water and sugar, and they wake up!",
+    "vi": "Mấy hạt nâu trong gói trông như đã chết. Cho nước ấm và đường vào, chúng tỉnh dậy!"
+  },
+  "search": {
+    "en": [
+      "yeast",
+      "fungus",
+      "fermentation",
+      "dough",
+      "microscope",
+      "budding",
+      "bread"
+    ],
+    "vi": [
+      "nấm men",
+      "men nở",
+      "lên men",
+      "kính hiển vi",
+      "bột bánh",
+      "bánh mì",
+      "vi sinh vật"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Under the microscope: three oval yeast cells, gray and shiny. On two of them a small round bud is growing",
+      "vi": "Dưới kính hiển vi: ba tế bào nấm men hình bầu dục màu xám, óng ánh. Trên hai tế bào đang mọc một chồi tròn nhỏ"
+    },
+    "credit": "Masur",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:S_cerevisiae_under_DIC_microscopy.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In summer, wild yeast lives on ripe grapes. Researchers in Italy found where it can spend the winter. Where?",
+      "vi": "Mùa hè, nấm men hoang sống trên nho chín. Các nhà nghiên cứu ở Ý đã tìm ra nơi nó có thể qua mùa đông. Ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "In the gut of wasps",
+        "vi": "Trong ruột ong bắp cày"
+      },
+      {
+        "en": "In warm bird nests",
+        "vi": "Trong tổ chim ấm áp"
+      },
+      {
+        "en": "Deep in the snow",
+        "vi": "Sâu dưới lớp tuyết"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Wasps eat grapes and swallow yeast. In spring the queens pass it on to their young with the food.",
+      "vi": "Ong ăn nho và nuốt luôn nấm men. Mùa xuân, ong chúa truyền nó cho con non qua thức ăn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Yeast is alive! It is a fungus, too small to see without a microscope.\n\nIn the packet it is dry and asleep. In warm, wet dough it wakes up and is hungry. It eats sugar. When it eats, it gives off gas. The gas makes bubbles, and the dough grows bigger and bigger.\n\nHow does yeast get babies? A little bump grows on its side. The bump gets bigger and then drops off. Now there are two!\n\nIn the hot oven the yeast dies. But its bubbles stay in the bread as little holes.",
+      "explorer": "One yeast cell is all by itself a whole living thing. It has no mouth and no belly. It takes in sugar through its skin and gets energy from it. What is left over are carbon dioxide and alcohol. The gas puffs up the dough. The alcohol is mostly driven out by the heat of the oven.\n\nTo multiply, the cell grows a bud. When the bud is big enough, it splits off. If there is plenty of food, this goes quickly, and soon there are millions.\n\nIn nature, yeast likes sweet things: tree sap, grape skins, fruit that has fallen down. But it can't fly. Researchers in Italy found out that wasps help. They looked into the guts of hornets and paper wasps and found 17 kinds of baker's yeast there. In honeybees they found none. The yeast even lived through the winter in sleeping wasps!",
+      "adult": "Whoever bakes with yeast keeps a pet for a few hours. Baker's yeast is a fungus made of single cells. It wants what we want: warmth, moisture and something sweet. The flour provides it, because enzymes in the dough break starch down into sugar.\n\nWith enough oxygen, yeast burns sugar completely, as we do, and multiplies well. In dough the oxygen is soon gone. Then it switches to fermentation. This yields less energy, but it works without air. It leaves behind carbon dioxide and alcohol. It was Louis Pasteur who showed around 1857 that living yeast is responsible for this. Many chemists of his time had thought it was simply decay.\n\nYeast is patient as well. When times are bad, it shuts down almost everything and waits. That is why dried yeast keeps for so long in the cupboard. In laboratories it is stored at minus 80 degrees and grows again after years. Heat is another matter. Water that is too hot kills it, and so does the oven.\n\nWhere does it live when nobody is baking? On oak bark, on ripe fruit and, as Irene Stefanini and Leonardo Dapporto found in Italy, in social wasps. Queens carry the cells through the winter and feed them to their larvae in spring. Annoying as wasps may be at the table, they seem to have helped keep the baker's most important helper going.",
+      "deep_dive": "At least 1,500 species of yeast are known, and they are not all closely related. \"Yeast\" describes a way of life: a fungus that gets by as a single cell. The English word goes back to an old root for foaming and bubbling. In Egypt there are drawings of bakeries 4,000 years old. For almost all of that time, bakers worked with a living thing without knowing it. They kept back a little of the old dough and added it to the new one, and the magic went on.\n\nFor science, yeast is a stroke of luck. It is harmless, cheap and grows overnight. Above all, it is closer to us than it looks. Like ours, its cells have a nucleus, and many of its proteins do the same jobs as in humans. Much of what we know about how cells divide was first found in yeast. In 1996 it became the first organism with a cell nucleus whose entire genetic material had been read.\n\nIt can also be given new tasks. If you put the right gene into yeast, it makes a substance it has never made before. The vaccine against hepatitis B is produced like this. The yeast makes only one protein from the shell of the virus. That can't make anybody ill, but the immune system learns to recognize it. So the same helper that raises bread also protects newborn babies from a dangerous liver disease.\n\nThe study with the wasps shows how much is still open. The researchers fed queens with yeast that glows green. After three months of winter rest, most of them still had living cells in their gut, and the glow turned up again in their larvae. Whether other animals do this too is not yet clear."
+    },
+    "vi": {
+      "kids": "Men làm bánh là sinh vật sống đấy! Nó là một loại nấm, nhưng nhỏ đến mức phải có kính hiển vi mới thấy.\n\nTrong gói, nó khô và ngủ yên. Vào bột ấm và ướt, nó tỉnh dậy và thấy đói. Nó ăn đường. Khi ăn, nó nhả ra khí. Khí tạo thành bong bóng, và khối bột cứ phồng to mãi.\n\nNấm men sinh con thế nào? Một cục nhỏ mọc ra bên cạnh nó. Cục ấy lớn dần rồi tách ra. Thế là thành hai!\n\nTrong lò nóng, nấm men chết. Nhưng bong bóng của nó vẫn ở lại trong bánh, thành những lỗ nhỏ.",
+      "explorer": "Chỉ một tế bào nấm men thôi đã là một sinh vật trọn vẹn. Nó không có miệng, cũng chẳng có bụng. Nó hút đường qua lớp vỏ và lấy năng lượng từ đó. Thứ còn thừa là khí cacbonic và cồn. Khí làm khối bột phồng lên. Còn cồn thì phần lớn bị hơi nóng của lò đuổi đi.\n\nĐể sinh sôi, tế bào mọc ra một cái chồi. Khi đủ lớn, chồi tách ra. Nếu có nhiều thức ăn, việc này diễn ra rất nhanh, và chẳng mấy chốc đã có hàng triệu tế bào.\n\nTrong thiên nhiên, nấm men thích đồ ngọt: nhựa cây, vỏ nho, trái cây rụng. Nhưng nó không biết bay. Các nhà nghiên cứu ở Ý phát hiện ra ong bắp cày giúp nó. Họ xem bên trong ruột ong bắp cày và ong giấy, và tìm thấy 17 chủng men làm bánh. Ở ong mật thì không có. Nấm men thậm chí sống qua cả mùa đông trong những con ong đang ngủ!",
+      "adult": "Ai làm bánh với men là đang nuôi thú cưng trong vài giờ. Men làm bánh là một loại nấm gồm những tế bào đơn lẻ. Nó muốn những thứ mà chúng ta cũng muốn: hơi ấm, độ ẩm và chút gì đó ngọt. Bột mì cung cấp điều ấy, vì các enzym trong bột cắt tinh bột thành đường.\n\nKhi có đủ oxy, nấm men đốt đường đến cùng giống như chúng ta và sinh sôi rất khỏe. Trong khối bột, oxy hết rất nhanh. Khi ấy nó chuyển sang lên men. Cách này cho ít năng lượng hơn, nhưng không cần không khí. Thứ để lại là khí cacbonic và cồn. Chính Louis Pasteur vào khoảng năm 1857 đã chứng minh rằng việc này do nấm men sống gây ra. Nhiều nhà hóa học thời ông tưởng đó chỉ là sự phân rã.\n\nNấm men cũng rất kiên nhẫn. Khi gặp lúc khó khăn, nó tắt gần hết mọi hoạt động và chờ. Vì vậy men khô để được rất lâu trong tủ bếp. Trong phòng thí nghiệm, người ta giữ nó ở âm 80 độ C, và nhiều năm sau nó vẫn mọc lại. Với nhiệt thì khác. Nước quá nóng sẽ giết nó, lò nướng cũng vậy.\n\nKhi chẳng ai làm bánh thì nó sống ở đâu? Trên vỏ cây sồi, trên trái cây chín, và như Irene Stefanini cùng Leonardo Dapporto tìm ra ở Ý, trong cơ thể những loài ong bắp cày sống thành đàn. Ong chúa mang các tế bào men qua mùa đông rồi mớm cho ấu trùng vào mùa xuân. Ong bắp cày có thể gây phiền bên bàn ăn, nhưng dường như chúng đã góp phần giữ gìn người giúp việc quan trọng nhất của thợ làm bánh.",
+      "deep_dive": "Người ta đã biết ít nhất 1.500 loài nấm men, và không phải loài nào cũng có họ gần với nhau. “Nấm men” là tên gọi một lối sống: loài nấm chỉ cần một tế bào là đủ. Từ tiếng Anh “yeast” bắt nguồn từ một gốc từ cổ có nghĩa là sủi bọt. Ở Ai Cập có những bức vẽ tiệm bánh đã 4.000 năm tuổi. Gần như suốt quãng thời gian đó, thợ bánh làm việc với một sinh vật sống mà không hề hay biết. Họ giữ lại một ít bột cũ rồi trộn vào mẻ mới, và phép màu cứ thế tiếp diễn.\n\nVới khoa học, nấm men là một vận may. Nó vô hại, rẻ và lớn nhanh chỉ sau một đêm. Trên hết, nó gần với chúng ta hơn vẻ ngoài. Tế bào của nó cũng có nhân như của ta, và nhiều protein của nó làm cùng việc như ở người. Nhiều điều ta biết về cách tế bào phân chia được tìm ra đầu tiên ở nấm men. Năm 1996, nó trở thành sinh vật có nhân tế bào đầu tiên được đọc toàn bộ vật chất di truyền.\n\nNó còn nhận được những nhiệm vụ mới. Nếu đưa đúng gen vào, nấm men sẽ làm ra một chất mà nó chưa từng làm. Vắc-xin viêm gan B được sản xuất như vậy. Nấm men chỉ làm ra một protein ở lớp vỏ của virus. Thứ ấy không thể khiến ai mắc bệnh, nhưng hệ miễn dịch học được cách nhận ra nó. Thế là chính người giúp việc làm bánh phồng lên cũng bảo vệ trẻ sơ sinh khỏi một bệnh gan nguy hiểm.\n\nNghiên cứu về ong bắp cày cho thấy còn bao điều chưa rõ. Các nhà nghiên cứu cho ong chúa ăn loại nấm men phát sáng xanh. Sau ba tháng ngủ đông, phần lớn vẫn có tế bào sống trong ruột, và ánh sáng xanh lại xuất hiện ở ấu trùng của chúng. Các loài vật khác có làm được như vậy không thì vẫn chưa rõ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Yeast can sleep in a freezer at minus 80 degrees Celsius for years. Warm it up and feed it, and it starts to grow again!",
+    "vi": "Nấm men có thể ngủ nhiều năm trong tủ đông ở âm 80 độ C. Được làm ấm và cho ăn, nó lại bắt đầu lớn lên!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "yeast",
+        "vi": "nấm men"
+      },
+      "meaning": {
+        "en": "a tiny fungus made of a single cell",
+        "vi": "loài nấm tí hon chỉ có một tế bào"
+      }
+    },
+    {
+      "term": {
+        "en": "fermentation",
+        "vi": "lên men"
+      },
+      "meaning": {
+        "en": "when tiny living things change sugar without needing air",
+        "vi": "khi sinh vật tí hon biến đổi đường mà không cần không khí"
+      }
+    },
+    {
+      "term": {
+        "en": "bud",
+        "vi": "chồi"
+      },
+      "meaning": {
+        "en": "a small bump that grows into a new yeast cell",
+        "vi": "cục nhỏ lớn dần thành một tế bào nấm men mới"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does yeast eat in the dough?",
+        "vi": "Trong khối bột, nấm men ăn gì?"
+      },
+      "choices": [
+        {
+          "en": "Salt",
+          "vi": "Muối"
+        },
+        {
+          "en": "Sugar",
+          "vi": "Đường"
+        },
+        {
+          "en": "Air",
+          "vi": "Khí"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It gets its energy from sugar. The gas that is left over makes the dough rise.",
+        "vi": "Nó lấy năng lượng từ đường. Chất khí thừa ra làm khối bột phồng lên."
+      }
+    },
+    {
+      "question": {
+        "en": "How does one yeast cell become two?",
+        "vi": "Một tế bào nấm men thành hai bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "It lays a round egg",
+          "vi": "Đẻ một quả trứng tròn"
+        },
+        {
+          "en": "It breaks in the oven",
+          "vi": "Vỡ đôi trong lò nướng"
+        },
+        {
+          "en": "A bump grows and drops off",
+          "vi": "Mọc cục nhỏ rồi tách ra"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "This is called budding. In the picture you can see two cells that are just doing it.",
+        "vi": "Cách này gọi là nảy chồi. Trong hình, bạn thấy hai tế bào đang làm đúng như vậy."
+      }
+    }
+  ],
+  "related": [
+    "why-bread-rises",
+    "why-baking-soda-fizzes",
+    "how-soy-sauce-is-brewed"
+  ],
+  "sources": [
+    {
+      "title": "Getting to know the fungus that causes the bubbles in your bread (BakeryandSnacks)",
+      "url": "https://www.bakeryandsnacks.com/Article/2020/07/13/Getting-to-know-the-single-celled-fungus-that-causes-the-bubbles-in-your-bread"
+    },
+    {
+      "title": "You can thank wasps for your bread, beer and wine (National Geographic)",
+      "url": "https://www.nationalgeographic.com/science/article/you-can-thank-wasps-for-your-bread-beer-and-wine"
+    },
+    {
+      "title": "Yeast (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yeast"
+    },
+    {
+      "title": "Saccharomyces cerevisiae (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saccharomyces_cerevisiae"
+    },
+    {
+      "title": "Hepatitis B vaccine (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hepatitis_B_vaccine"
+    }
+  ]
+}
