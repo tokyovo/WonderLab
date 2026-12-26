@@ -11,6 +11,25 @@
     "en": "Solid, liquid, gas... and a strange one that hides inside many screens.",
     "vi": "Rắn, lỏng, khí... và một trạng thái kỳ lạ nằm trong rất nhiều màn hình."
   },
+  "search": {
+    "en": [
+      "solid",
+      "liquid",
+      "gas",
+      "ice",
+      "water",
+      "steam",
+      "molecule"
+    ],
+    "vi": [
+      "chất rắn",
+      "chất lỏng",
+      "chất khí",
+      "nước đá",
+      "hơi nước",
+      "phân tử"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {

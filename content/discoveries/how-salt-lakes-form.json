@@ -1,0 +1,207 @@
+{
+  "slug": "how-salt-lakes-form",
+  "category": "nature",
+  "color": "berry",
+  "icon": "🧂",
+  "title": {
+    "en": "How do salt lakes form?",
+    "vi": "Hồ nước mặn hình thành thế nào?"
+  },
+  "hook": {
+    "en": "Fresh rivers fill it, yet the lake is salty.",
+    "vi": "Sông nước ngọt đổ vào, vậy mà hồ lại mặn chát."
+  },
+  "search": {
+    "en": [
+      "Great Salt Lake",
+      "Utah",
+      "salty water",
+      "river",
+      "sea",
+      "brine shrimp"
+    ],
+    "vi": [
+      "Hồ Muối Lớn",
+      "muối",
+      "nước biển",
+      "sông",
+      "nước Mỹ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Seen from space: a lake split by a straight line, blue on one side and dark red on the other, with white salty ground around it",
+      "vi": "Nhìn từ không gian: một hồ bị chia đôi bởi đường thẳng, bên xanh lam, bên đỏ sẫm, quanh hồ là đất trắng muối"
+    },
+    "credit": "NASA, Alexander Gerst",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss040e043230"
+  },
+  "guess": {
+    "question": {
+      "en": "Three rivers flow into the Great Salt Lake in the USA. How does the water get out again?",
+      "vi": "Ba con sông chảy vào Hồ Muối Lớn ở Mỹ. Nước thoát ra khỏi hồ bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "Through a tunnel to the sea",
+        "vi": "Qua một đường hầm ra biển"
+      },
+      {
+        "en": "Mostly up into the air",
+        "vi": "Chủ yếu bay lên không khí"
+      },
+      {
+        "en": "Thirsty camels drink it",
+        "vi": "Lạc đà khát nước uống hết"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "No river leaves the lake. The sun turns the water into vapor, and the salt has to stay behind.",
+      "vi": "Không con sông nào chảy ra khỏi hồ. Mặt Trời làm nước bốc hơi, còn muối thì ở lại."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Rain falls on the mountains. It runs over rocks and washes out a tiny bit of salt. You cannot taste it. The rivers carry it down.\n\nMost lakes have a river going out, so the salt moves on to the sea. But some lakes have no way out! There, water can leave only by drying up into the air.\n\nSalt cannot fly. It stays in the lake. Every year a little more comes in. After a very long time, the lake can be saltier than the sea.",
+      "explorer": "Every river carries dissolved salt, even if its water tastes fresh. Rain picks it up from soil and rock. Most rivers end in the sea. Some end in a hollow in a dry land, where no river leads out again.\n\nThe Great Salt Lake in Utah is such a place. Three rivers flow in and none flows out. The sun takes the water away, but the salt remains. Each year the rivers bring about two million tons more.\n\nThe lake is what is left of a giant from the last ice age, Lake Bonneville, which was over 300 meters deep and held fresh water. When the climate became warmer and drier, the giant shrank and its salt was squeezed into less and less water.\n\nFish cannot live in most of the lake, but tiny brine shrimp can, and millions of birds come to eat.",
+      "adult": "A salt lake is a balance between two streams, one of water coming in and one of vapor going out. If a wet year brings more water, the lake simply spreads until its surface is large enough to evaporate the extra. In a dry year it draws back. That is why salt lakes change their size so much more than other lakes.\n\nSalty does not always mean very salty. The Caspian Sea, the largest inland water on Earth, has about a third of the salt of the ocean. At the other end is Don Juan Pond in Antarctica. Nearly half of what is in it is salt, and it stays liquid even at minus 50 °C.\n\nPeople can upset the balance. In 1960 the Aral Sea in Central Asia was the fourth-largest lake in the world. Then its rivers were led onto fields. By 2007 only a tenth of it was left, and the fishing boats lay on dry sand. The northern part shows that some of this can be repaired. A dam finished in 2005 holds the water back there. The level rose, the salt became less and the fish returned.\n\nThe Great Salt Lake is shrinking too. In 1987 it covered about 8,500 square kilometers. At its lowest, in November 2022, only about 2,100 were left. Utah has set itself the goal of filling it up again.",
+      "deep_dive": "If salt comes in every year and never leaves, why are such lakes not solid salt by now? In 1961, the American water scientist Walter Langbein compared many of them. He found that the water holds much less salt than the rivers must have delivered over the ages. Some of it settles on the bottom or is left behind on the shore. In the long run, a lake can reach a kind of balance in which it loses about as much salt as it gains. According to his figures, closed lakes range from less than one percent salt to more than 25.\n\nFrom space, the Great Salt Lake shows how quickly the balance reacts. In the 1950s a railway embankment was built straight across it. Almost all the rivers enter south of the line. The northern part gets hardly any fresh water, so it became much saltier, and other microbes and algae took over. Seen from above, one side is blue-green and the other reddish.\n\nLife in strong brine needs special tricks. Brine shrimp cope with up to 25 percent salt, where fish cannot follow them. When conditions get bad, they lay eggs with a tough shell that can rest for two years or so until things improve. As many as 12 million waterbirds a year depend on the lake and its wetlands.\n\nWhen a salt lake shrinks, it leaves more than an empty shore. Wind lifts fine dust from the dry bed and carries it into towns. In Utah, scientists are studying what this dust may do to people's health. The water in the rivers is wanted by farms, factories and cities as well, so saving such a lake is above all a question of sharing. By one estimate, the lake stands more than three meters lower than it would if nobody took water from its rivers."
+    },
+    "vi": {
+      "kids": "Mưa rơi trên núi. Nước chảy qua đá và cuốn theo một chút xíu muối. Bạn nếm cũng không thấy mặn đâu. Sông mang chỗ muối ấy đi xuống.\n\nPhần lớn hồ có sông chảy ra, nên muối lại đi tiếp ra biển. Nhưng có những hồ không có lối ra! Ở đó, nước chỉ thoát được bằng cách bay hơi lên không khí.\n\nMuối thì không biết bay. Nó ở lại trong hồ. Năm nào cũng có thêm một ít muối đến. Sau một thời gian rất dài, nước hồ có thể mặn hơn cả nước biển.",
+      "explorer": "Con sông nào cũng mang theo muối hòa tan, dù nếm chẳng thấy mặn. Mưa lấy muối ấy từ đất và đá. Phần lớn sông đổ ra biển. Một số lại kết thúc ở vùng trũng giữa xứ khô hạn, nơi không có con sông nào chảy ra nữa.\n\nHồ Muối Lớn ở bang Utah, Mỹ, là một nơi như thế. Ba con sông chảy vào, không con sông nào chảy ra. Mặt Trời lấy nước đi, còn muối ở lại. Mỗi năm các con sông mang thêm khoảng hai triệu tấn.\n\nHồ này là phần sót lại của một hồ khổng lồ thời kỷ băng hà, hồ Bonneville, sâu hơn 300 mét và chứa nước ngọt. Khi khí hậu ấm và khô hơn, hồ khổng lồ co lại, muối dồn vào lượng nước ngày một ít.\n\nCá không sống nổi ở phần lớn hồ, nhưng những con artemia bé tí, họ hàng của tôm, thì sống được, và hàng triệu con chim kéo đến ăn chúng.",
+      "adult": "Hồ nước mặn là thế cân bằng giữa hai dòng: nước chảy vào và hơi nước bay đi. Năm mưa nhiều, nước vào nhiều hơn, hồ cứ thế lan rộng cho tới khi mặt hồ đủ lớn để bốc hơi hết phần dư. Năm khô hạn, hồ lại co về. Vì vậy hồ mặn thay đổi kích thước nhiều hơn hẳn các hồ khác.\n\nMặn không phải lúc nào cũng là rất mặn. Biển Caspi, vùng nước nội địa lớn nhất Trái Đất, chỉ mặn bằng khoảng một phần ba đại dương. Ở đầu bên kia là hồ Don Juan ở Nam Cực. Gần một nửa những gì có trong hồ là muối, và nước không đóng băng ngay cả khi lạnh âm 50 °C.\n\nCon người có thể phá vỡ thế cân bằng. Năm 1960, biển Aral ở Trung Á là hồ lớn thứ tư thế giới. Rồi nước sông bị dẫn vào đồng ruộng. Đến năm 2007 chỉ còn một phần mười, thuyền cá nằm trơ trên cát khô. Phần phía bắc cho thấy vẫn có thể sửa chữa được đôi chút. Một con đập hoàn thành năm 2005 giữ nước lại ở đó. Mực nước dâng lên, độ mặn giảm và cá đã trở về.\n\nHồ Muối Lớn cũng đang thu nhỏ. Năm 1987, hồ rộng khoảng 8.500 ki-lô-mét vuông. Lúc cạn nhất, vào tháng 11 năm 2022, hồ chỉ còn khoảng 2.100. Bang Utah đặt mục tiêu làm hồ đầy trở lại.",
+      "deep_dive": "Nếu muối năm nào cũng vào mà không bao giờ ra, sao những hồ này chưa biến thành một khối muối đặc? Năm 1961, nhà thủy văn Mỹ Walter Langbein so sánh nhiều hồ như vậy. Ông nhận thấy lượng muối trong nước ít hơn nhiều so với lượng mà sông hẳn đã mang tới qua bao thời đại. Một phần lắng xuống đáy hoặc nằm lại trên bờ. Về lâu dài, hồ có thể đạt tới một thế cân bằng, trong đó lượng muối mất đi gần bằng lượng nhận vào. Theo số liệu của ông, các hồ kín có độ mặn từ dưới một phần trăm đến hơn 25 phần trăm.\n\nNhìn từ không gian, Hồ Muối Lớn cho thấy thế cân bằng ấy phản ứng nhanh đến đâu. Vào thập niên 1950, người ta đắp một con đê đường sắt thẳng băng qua hồ. Hầu như mọi con sông đều đổ vào phía nam con đê. Phần phía bắc gần như không có nước ngọt nên mặn hơn hẳn, và những loài vi sinh vật, tảo khác chiếm chỗ. Từ trên cao, một bên có màu xanh lam lục, bên kia lại ngả đỏ.\n\nSống trong nước mặn đậm đặc cần những mánh riêng. Artemia chịu được nước có tới 25 phần trăm muối, nơi cá không thể theo vào. Khi điều kiện xấu đi, chúng đẻ trứng có vỏ cứng, có thể nằm nghỉ chừng hai năm chờ ngày tốt hơn. Mỗi năm có tới 12 triệu con chim nước dựa vào hồ và vùng đất ngập nước quanh hồ.\n\nKhi một hồ mặn co lại, thứ để lại không chỉ là bờ hồ trống trải. Gió cuốn bụi mịn từ đáy hồ khô bay vào các thị trấn. Ở Utah, các nhà khoa học đang tìm hiểu xem bụi này ảnh hưởng thế nào đến sức khỏe con người. Nước sông thì nông trại, nhà máy và thành phố cũng cần, nên cứu một hồ như thế trước hết là chuyện chia sẻ. Theo một ước tính, mực nước hồ hiện thấp hơn đến trên ba mét so với khi không ai lấy nước từ các con sông."
+    }
+  },
+  "didYouKnow": {
+    "en": "Don Juan Pond in Antarctica is so salty that its water does not freeze even at minus 50 °C!",
+    "vi": "Hồ Don Juan ở Nam Cực mặn đến mức nước không đóng băng ngay cả khi lạnh âm 50 °C!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "evaporate",
+        "vi": "bay hơi"
+      },
+      "meaning": {
+        "en": "To turn from liquid water into invisible vapor in the air.",
+        "vi": "Biến từ nước lỏng thành hơi nước không nhìn thấy trong không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "dissolved",
+        "vi": "hòa tan"
+      },
+      "meaning": {
+        "en": "Spread so finely in water that you cannot see it.",
+        "vi": "Tan đều trong nước đến mức không nhìn thấy nữa."
+      }
+    },
+    {
+      "term": {
+        "en": "brine",
+        "vi": "nước muối đậm đặc"
+      },
+      "meaning": {
+        "en": "Very salty water.",
+        "vi": "Nước rất mặn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does the salt in the rivers come from?",
+        "vi": "Muối trong sông từ đâu mà có?"
+      },
+      "choices": [
+        {
+          "en": "Rocks and soil",
+          "vi": "Đá và đất"
+        },
+        {
+          "en": "Fish tears",
+          "vi": "Nước mắt cá"
+        },
+        {
+          "en": "Spilled soup",
+          "vi": "Canh bị đổ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Rain washes a tiny bit out of the rocks as it runs down the mountains.",
+        "vi": "Mưa chảy xuống núi, cuốn theo một chút xíu muối từ đá."
+      }
+    },
+    {
+      "question": {
+        "en": "What is special about Don Juan Pond?",
+        "vi": "Hồ Don Juan có gì đặc biệt?"
+      },
+      "choices": [
+        {
+          "en": "Its water is as sweet as sugar",
+          "vi": "Nước hồ ngọt như đường"
+        },
+        {
+          "en": "Whales jump in it every day",
+          "vi": "Ngày nào cũng có cá voi nhảy"
+        },
+        {
+          "en": "It does not freeze easily",
+          "vi": "Nước rất khó đóng băng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A lot of salt keeps water liquid far below zero.",
+        "vi": "Nhiều muối giúp nước vẫn lỏng dù lạnh dưới 0 độ rất nhiều."
+      }
+    }
+  ],
+  "related": [
+    "why-the-sea-is-salty",
+    "why-the-dead-sea-floats-you",
+    "how-salt-is-harvested"
+  ],
+  "sources": [
+    {
+      "title": "Utah Geological Survey: Great Salt Lake and ancient Lake Bonneville",
+      "url": "https://geology.utah.gov/popular/great-salt-lake/"
+    },
+    {
+      "title": "US Geological Survey: Salinity and hydrology of closed lakes",
+      "url": "https://pubs.usgs.gov/publication/pp412"
+    },
+    {
+      "title": "Utah Division of Wildlife Resources: Great Salt Lake water levels",
+      "url": "https://wildlife.utah.gov/gslep/waterlevels"
+    },
+    {
+      "title": "State of Utah: Great Salt Lake",
+      "url": "https://greatsaltlake.utah.gov/"
+    },
+    {
+      "title": "Wikipedia: Great Salt Lake",
+      "url": "https://en.wikipedia.org/wiki/Great_Salt_Lake"
+    },
+    {
+      "title": "Wikipedia: Aral Sea",
+      "url": "https://en.wikipedia.org/wiki/Aral_Sea"
+    },
+    {
+      "title": "Wikipedia: Don Juan Pond",
+      "url": "https://en.wikipedia.org/wiki/Don_Juan_Pond"
+    },
+    {
+      "title": "Wikipedia: Artemia",
+      "url": "https://en.wikipedia.org/wiki/Artemia"
+    }
+  ]
+}

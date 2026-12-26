@@ -1,0 +1,204 @@
+{
+  "slug": "how-half-life-works",
+  "category": "science",
+  "color": "night",
+  "icon": "⏳",
+  "title": {
+    "en": "Half-Life: The Clock Inside Atoms",
+    "vi": "Chu kỳ bán rã: đồng hồ của nguyên tử"
+  },
+  "hook": {
+    "en": "Half of them change, then half of the rest. Nobody knows which atom is next!",
+    "vi": "Một nửa biến đổi, rồi một nửa của phần còn lại. Không ai biết sắp tới lượt ai!"
+  },
+  "search": {
+    "en": [
+      "radioactive",
+      "uranium",
+      "carbon dating",
+      "how old",
+      "radiation"
+    ],
+    "vi": [
+      "phóng xạ",
+      "urani",
+      "cacbon 14",
+      "đo tuổi",
+      "xương cổ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: three trays of dots with clocks between them. In each new tray only half as many dots still glow",
+      "vi": "Hình vẽ: ba khay chấm tròn, giữa các khay có đồng hồ. Mỗi khay sau chỉ còn một nửa số chấm phát sáng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You have 100 radioactive atoms. After one half-life, about 50 are left. And after two?",
+      "vi": "Có 100 nguyên tử phóng xạ. Sau một chu kỳ bán rã còn khoảng 50. Sau hai chu kỳ thì sao?"
+    },
+    "choices": [
+      {
+        "en": "None are left",
+        "vi": "Không còn cái nào"
+      },
+      {
+        "en": "About 25 are left",
+        "vi": "Còn khoảng 25"
+      },
+      {
+        "en": "All 100 come back",
+        "vi": "Đủ 100 trở lại"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Each half-life takes half of what is still there, not half of the first pile. So 100 becomes 50, then 25, then about 12.",
+      "vi": "Mỗi chu kỳ lấy đi một nửa số đang còn, không phải một nửa số ban đầu. Vì thế 100 còn 50, rồi 25, rồi khoảng 12."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Some atoms change into other atoms. We call them radioactive. But when will it happen?\n\nNobody can tell for just one atom. For a big pile, though, there is a rule. Say you start with 100 atoms. After some time, about 50 have changed. Wait just as long again, and only about 25 are left. That waiting time is called the half-life.\n\nSome kinds are quick, and some are very slow. Scientists use slow ones as a clock. They can tell how old a bone is!",
+      "explorer": "Radioactive atoms change into other atoms. No one can say when a single atom will do it. It may be in a second or in a thousand years. But a large crowd of the same atoms is easy to predict.\n\nThe time it takes for half of them to change is called the half-life. After one half-life, about half are left. After two, a quarter. After three, an eighth. Every step takes the same time, but removes fewer atoms.\n\nEach kind of atom has its own half-life. For iodine-131 it is 8 days. For carbon-14 it is about 5,730 years, and for uranium-238 it is 4.5 billion years.\n\nThat makes a useful clock. Plants and animals take in a little carbon-14 while they live. When they die, no more comes in, and what they have slowly changes. By measuring how much is left, scientists can work out how long ago a tree was cut or an animal died.",
+      "adult": "The half-life of a radioactive material is the time in which half of its atoms change into something else. The word can mislead. Two half-lives do not finish the job: they leave a quarter, and three leave an eighth. The amount shrinks quickly at first and then ever more slowly.\n\nBehind this lies pure chance. An unstable atom does not grow old. However long it has existed, it has the same 50% chance of changing during the next half-life. One atom is unpredictable, but with billions of them the result is wonderfully regular.\n\nHalf-lives range from tiny parts of a second to many times the age of the universe. That matters in practice. Technetium-99m, used in many medical scans, has a half-life of 6 hours, so about 94% of it has changed after one day. Among wastes, materials with short half-lives are fierce but fade soon, while those with long ones give off less at any moment but last for ages.\n\nThe most famous clock is carbon-14, with a half-life of about 5,730 years. The body of Ötzi, the man found in the ice of the Alps, was dated to about 5,300 years ago. That fits with a little over half of his carbon-14 still being there. Beyond roughly 50,000 to 60,000 years too little remains to measure well, and for rocks scientists use slower clocks such as uranium.",
+      "deep_dive": "Ernest Rutherford worked out the idea in the early 1900s. In any short moment, each unstable atom has a fixed chance of decaying, whatever its age. So the number of decays depends on how many atoms are still there, and that gives a curve that halves again and again: 1/2, 1/4, 1/8. After ten half-lives, about one part in a thousand is left.\n\nIt is a rule about averages. Start with four atoms, and after one half-life you may have two, but also three, one, or none. With billions of billions of atoms, such as in a speck of dust, the chance differences become too small to notice.\n\nThe same number tells us how strong a source is. For equal numbers of atoms, a half-life ten times shorter means ten times as many decays per second. This is why used reactor fuel is most intense at the start and why some of it still needs guarding for thousands of years.\n\nDating turns the rule around: measure what is left and work out the time. With carbon-14 there is a catch. It forms high in the air when cosmic rays strike, and the amount has not always been the same. So laboratories correct their results with samples of known age, such as tree rings. Willard Libby, who led the work on the method in the late 1940s, received the 1960 Nobel Prize in Chemistry. For rocks, geologists use uranium-238, which has a half-life of 4.5 billion years and ends up as lead.\n\nSome half-lives are so long that nobody noticed them. Bismuth, a heavy metal, was thought to be fully stable until 2003, when a French team saw it decay. Its half-life is more than a billion times the age of the universe. For everyday purposes it is not radioactive at all."
+    },
+    "vi": {
+      "kids": "Có những nguyên tử biến thành nguyên tử khác. Ta gọi chúng là nguyên tử phóng xạ. Nhưng khi nào thì chúng biến đổi?\n\nVới chỉ một nguyên tử, không ai biết trước. Nhưng với cả một đống lớn thì có quy luật. Giả sử lúc đầu có 100 nguyên tử. Sau một thời gian, khoảng 50 cái đã biến đổi. Chờ thêm đúng chừng ấy thời gian nữa, chỉ còn khoảng 25 cái. Khoảng thời gian chờ đó gọi là chu kỳ bán rã.\n\nCó loại nhanh, có loại rất chậm. Các nhà khoa học dùng loại chậm làm đồng hồ. Nhờ vậy họ biết một khúc xương bao nhiêu tuổi!",
+      "explorer": "Nguyên tử phóng xạ biến thành nguyên tử khác. Không ai nói trước được một nguyên tử riêng lẻ sẽ biến đổi lúc nào. Có thể là một giây nữa, cũng có thể là một nghìn năm nữa. Nhưng cả một đám đông nguyên tử cùng loại thì lại dễ đoán.\n\nThời gian để một nửa số nguyên tử biến đổi gọi là chu kỳ bán rã. Sau một chu kỳ, còn lại khoảng một nửa. Sau hai chu kỳ, còn một phần tư. Sau ba chu kỳ, còn một phần tám. Mỗi bước dài như nhau, nhưng số nguyên tử mất đi thì ít dần.\n\nMỗi loại nguyên tử có chu kỳ bán rã riêng. Iốt-131 là 8 ngày. Cacbon-14 là khoảng 5.730 năm, còn urani-238 là 4,5 tỷ năm.\n\nNhờ thế ta có một chiếc đồng hồ rất hữu ích. Khi còn sống, cây cối và động vật thu vào một ít cacbon-14. Khi chết, chúng không nhận thêm nữa, và phần đang có biến đổi dần. Đo xem còn lại bao nhiêu, các nhà khoa học tính được cái cây bị đốn hay con vật chết từ bao lâu.",
+      "adult": "Chu kỳ bán rã của một chất phóng xạ là khoảng thời gian để một nửa số nguyên tử của nó biến thành thứ khác. Cái tên này dễ gây hiểu lầm. Hai chu kỳ không làm chất đó hết sạch: vẫn còn một phần tư, và sau ba chu kỳ còn một phần tám. Lượng chất giảm nhanh lúc đầu, rồi chậm dần.\n\nĐằng sau quy luật này là sự ngẫu nhiên hoàn toàn. Nguyên tử không bền không hề già đi. Dù đã tồn tại bao lâu, trong chu kỳ tiếp theo nó vẫn có đúng 50% khả năng biến đổi. Một nguyên tử thì không thể đoán trước, nhưng với hàng tỷ nguyên tử, kết quả lại đều đặn đến kinh ngạc.\n\nChu kỳ bán rã có thể chỉ là một phần rất nhỏ của giây, cũng có thể dài gấp nhiều lần tuổi vũ trụ. Điều đó có ý nghĩa trong thực tế. Tecneti-99m, chất dùng trong nhiều kỹ thuật chụp y học, có chu kỳ 6 giờ, nên sau một ngày khoảng 94% đã biến đổi. Với chất thải cũng vậy: loại có chu kỳ ngắn phát tia rất mạnh nhưng chóng tàn, còn loại có chu kỳ dài thì mỗi lúc phát ra ít hơn nhưng kéo dài rất lâu.\n\nChiếc đồng hồ nổi tiếng nhất là cacbon-14, với chu kỳ khoảng 5.730 năm. Thi thể Ötzi, người được tìm thấy trong băng trên dãy Alps, được xác định có niên đại khoảng 5.300 năm. Điều đó ứng với việc lượng cacbon-14 của ông nay còn hơn một nửa một chút. Quá chừng 50.000 đến 60.000 năm thì phần còn lại quá ít để đo cho tốt, và với đá, người ta dùng những đồng hồ chậm hơn như urani.",
+      "deep_dive": "Ernest Rutherford tìm ra quy luật này vào những năm đầu thế kỷ 20. Trong mỗi khoảnh khắc ngắn, mỗi nguyên tử không bền có một xác suất phân rã cố định, bất kể nó đã bao nhiêu tuổi. Do đó số phân rã phụ thuộc vào số nguyên tử đang còn, và ta có một đường cong cứ giảm một nửa rồi lại một nửa: 1/2, 1/4, 1/8. Sau mười chu kỳ, chỉ còn khoảng một phần nghìn.\n\nĐây là quy luật về giá trị trung bình. Nếu bắt đầu với bốn nguyên tử, sau một chu kỳ có thể còn hai, nhưng cũng có thể còn ba, một, hoặc không còn cái nào. Với hàng tỷ tỷ nguyên tử, như trong một hạt bụi, những chênh lệch do may rủi trở nên quá nhỏ để nhận ra.\n\nCũng con số ấy cho biết một nguồn mạnh đến đâu. Với cùng số nguyên tử, chu kỳ ngắn hơn mười lần nghĩa là mỗi giây có số phân rã nhiều gấp mười. Vì vậy nhiên liệu hạt nhân đã dùng phát tia mạnh nhất lúc đầu, và cũng vì vậy một phần của nó vẫn phải được canh giữ hàng nghìn năm.\n\nXác định niên đại là đi ngược quy luật này: đo phần còn lại rồi tính ra thời gian. Với cacbon-14, có một điều rắc rối. Nó hình thành trên cao trong khí quyển do tia vũ trụ, và lượng của nó không phải lúc nào cũng như nhau. Vì thế các phòng thí nghiệm hiệu chỉnh kết quả bằng những mẫu đã biết tuổi, chẳng hạn vòng gỗ của cây. Willard Libby, người dẫn dắt việc xây dựng phương pháp vào cuối thập niên 1940, nhận giải Nobel Hóa học năm 1960. Với đá, các nhà địa chất dùng urani-238, có chu kỳ 4,5 tỷ năm và cuối cùng trở thành chì.\n\nCó những chu kỳ dài đến mức không ai nhận ra. Bitmut, một kim loại nặng, từng được coi là hoàn toàn bền cho đến năm 2003, khi một nhóm nhà khoa học ở Pháp phát hiện nó phân rã. Chu kỳ của nó dài hơn một tỷ lần tuổi vũ trụ. Trong đời sống hằng ngày, có thể coi như nó không hề phóng xạ."
+    }
+  },
+  "didYouKnow": {
+    "en": "The metal bismuth is radioactive, but so slowly that nobody saw it until 2003. Its half-life is over a billion times the age of the universe!",
+    "vi": "Kim loại bitmut có tính phóng xạ, nhưng chậm đến mức mãi năm 2003 mới có người phát hiện. Chu kỳ bán rã của nó dài hơn một tỷ lần tuổi vũ trụ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "half-life",
+        "vi": "chu kỳ bán rã"
+      },
+      "meaning": {
+        "en": "The time in which half of the radioactive atoms change.",
+        "vi": "Thời gian để một nửa số nguyên tử phóng xạ biến đổi."
+      }
+    },
+    {
+      "term": {
+        "en": "radioactive",
+        "vi": "phóng xạ"
+      },
+      "meaning": {
+        "en": "Made of atoms that can suddenly change and give off energy.",
+        "vi": "Gồm những nguyên tử có thể bỗng nhiên biến đổi và phát ra năng lượng."
+      }
+    },
+    {
+      "term": {
+        "en": "carbon-14",
+        "vi": "cacbon-14"
+      },
+      "meaning": {
+        "en": "A rare kind of carbon atom that slowly changes into nitrogen.",
+        "vi": "Loại nguyên tử cacbon hiếm, biến dần thành nitơ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What can scientists find out with slow radioactive atoms?",
+        "vi": "Nhờ các nguyên tử phóng xạ biến đổi chậm, nhà khoa học biết được gì?"
+      },
+      "choices": [
+        {
+          "en": "How old a bone is",
+          "vi": "Khúc xương bao nhiêu tuổi"
+        },
+        {
+          "en": "What a dog is thinking",
+          "vi": "Con chó đang nghĩ gì"
+        },
+        {
+          "en": "Who will win a race",
+          "vi": "Ai sẽ thắng cuộc đua"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The half-life never changes, so it works like a clock. By measuring how many are left, scientists can work out how much time has passed.",
+        "vi": "Chu kỳ bán rã luôn như nhau nên dùng được như đồng hồ. Đo xem còn lại bao nhiêu, người ta tính được đã bao lâu trôi qua."
+      }
+    },
+    {
+      "question": {
+        "en": "Why did nobody notice for so long that bismuth is radioactive?",
+        "vi": "Vì sao rất lâu không ai biết bitmut có tính phóng xạ?"
+      },
+      "choices": [
+        {
+          "en": "It hides under the sea",
+          "vi": "Nó trốn dưới đáy biển"
+        },
+        {
+          "en": "It is always invisible",
+          "vi": "Nó luôn luôn vô hình"
+        },
+        {
+          "en": "It changes so slowly",
+          "vi": "Nó biến đổi quá chậm"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Only very few of its atoms change in a year, even in a big lump. It took special instruments to catch them.",
+        "vi": "Trong một năm, chỉ có rất ít nguyên tử biến đổi, dù là cả một khối to. Phải có thiết bị đặc biệt mới bắt được."
+      }
+    }
+  ],
+  "related": [
+    "what-is-radioactivity",
+    "how-nuclear-power-works",
+    "how-fossils-form",
+    "how-small-is-an-atom"
+  ],
+  "sources": [
+    {
+      "title": "US EPA: Radioactive decay",
+      "url": "https://www.epa.gov/radiation/radioactive-decay"
+    },
+    {
+      "title": "US Geological Survey: Radiometric time scale",
+      "url": "https://pubs.usgs.gov/gip/geotime/radiometric.html"
+    },
+    {
+      "title": "University of Chicago: What is carbon-14 dating?",
+      "url": "https://news.uchicago.edu/explainer/what-is-carbon-14-dating"
+    },
+    {
+      "title": "Wikipedia: Ernest Rutherford",
+      "url": "https://en.wikipedia.org/wiki/Ernest_Rutherford"
+    },
+    {
+      "title": "Wikipedia: Half-life",
+      "url": "https://en.wikipedia.org/wiki/Half-life"
+    },
+    {
+      "title": "Wikipedia: Radioactive decay",
+      "url": "https://en.wikipedia.org/wiki/Radioactive_decay"
+    },
+    {
+      "title": "Wikipedia: Bismuth-209",
+      "url": "https://en.wikipedia.org/wiki/Bismuth-209"
+    },
+    {
+      "title": "Wikipedia: Technetium-99m",
+      "url": "https://en.wikipedia.org/wiki/Technetium-99m"
+    }
+  ]
+}

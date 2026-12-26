@@ -1,0 +1,204 @@
+{
+  "slug": "how-electric-motors-turn",
+  "category": "science",
+  "color": "berry",
+  "icon": "🌀",
+  "title": {
+    "en": "What Makes an Electric Motor Spin?",
+    "vi": "Điều gì làm động cơ điện quay?"
+  },
+  "hook": {
+    "en": "Fans, toy cars, washing machines: inside each one, magnets play a chasing game!",
+    "vi": "Quạt, ô tô đồ chơi, máy giặt: bên trong đều có nam châm chơi trò đuổi bắt!"
+  },
+  "search": {
+    "en": [
+      "fan",
+      "toy car",
+      "magnet",
+      "electricity",
+      "washing machine",
+      "Faraday"
+    ],
+    "vi": [
+      "cái quạt",
+      "ô tô đồ chơi",
+      "nam châm",
+      "dòng điện",
+      "máy giặt",
+      "mô tơ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Close-up of the turning part of a small motor: green wire wound between stacked metal plates on a shaft",
+      "vi": "Ảnh cận cảnh phần quay của một động cơ nhỏ: dây xanh quấn giữa các lá kim loại xếp chồng trên một trục"
+    },
+    "credit": "Dave Ruske",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Armature_Stack_(55300542663).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "How much of the world's electricity goes into turning motors?",
+      "vi": "Bao nhiêu phần điện của thế giới được dùng để làm quay các động cơ?"
+    },
+    "choices": [
+      {
+        "en": "Almost none of it",
+        "vi": "Hầu như không đáng kể"
+      },
+      {
+        "en": "About half of it",
+        "vi": "Khoảng một nửa"
+      },
+      {
+        "en": "All of it, every day",
+        "vi": "Toàn bộ, ngày nào cũng vậy"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Motors run pumps, fans, fridges and factories. Experts put their share at about 53%, a little over half.",
+      "vi": "Động cơ chạy máy bơm, quạt, tủ lạnh và nhà máy. Các chuyên gia ước tính chúng dùng khoảng 53%, hơn một nửa một chút."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "What is inside a fan or a toy car? A motor! It turns electricity into spinning.\n\nHere is the trick. When electricity runs through a coil of wire, the coil becomes a magnet. Next to it sits another magnet. The two pull and push, so the coil turns.\n\nJust before it can stop, the electricity flips around. Now the coil has to turn again. Flip, turn, flip, turn! It goes so fast that you see only a blur.",
+      "explorer": "An electric motor turns electricity into movement. The secret is that electricity and magnetism belong together. When a current flows through a wire, the wire gets a magnetic field. Wind the wire into a coil, and you have a magnet you can switch on and off.\n\nIn a simple motor, the coil sits on a shaft between fixed magnets. Its north side is pulled toward the south side of the fixed magnet, so it swings around. If nothing changed, it would stop there. But at that moment a small part called a commutator turns the current around. North becomes south, and the coil has to go on.\n\nThe part that stands still is called the stator. The part that turns is the rotor.\n\nMichael Faraday built what is often called the first electric motor in 1821. It was just a wire that circled around a magnet. It did no useful work, but it showed the way.",
+      "adult": "A magnetic field pushes sideways on a wire that carries a current. Most electric motors are clever ways to turn that push into steady rotation.\n\nIn a simple battery motor, a coil spins between fixed magnets. Twice per turn, a rotating switch called the commutator reverses the current, so the coil never settles. The contacts that feed it, the brushes, rub, spark and wear out. Many newer machines, from computer fans to electric cars, leave them out and let electronics do the switching.\n\nMotors plugged into the wall can work without any switch, because the grid's alternating current changes direction by itself. Fed into several coils, it makes a magnetic field that travels round and round, and the rotor follows it.\n\nMotors are also efficient. Brushless ones usually turn more than 85% of the electrical energy into motion. According to US government figures, about 60 to 65% of the energy an electric car takes from the wall reaches the road. The share can pass 80% when braking is counted, because then the motor works as a generator and sends energy back to the battery.\n\nWe hardly notice motors, yet they are everywhere: in fridges, elevators, water pumps and factories. An international expert group estimates that motor systems use about 53% of the world's electricity. Better motors, pumps and fans are therefore one of the quiet ways to save a great deal of energy.",
+      "deep_dive": "In 1820 Hans Christian Ørsted found that a current creates a magnetic field. A year later, Michael Faraday made use of it in a London basement, at the Royal Institution. He let a stiff wire hang into a cup of mercury with a magnet in the middle. When current flowed, the wire circled the magnet. (Mercury is poisonous, so this is no experiment for home.)\n\nWho built the first real motor depends on what you count. Ányos Jedlik in Hungary made spinning electromagnets in the late 1820s but reported them only decades later. Moritz Jacobi built a motor with notable power in 1834. By 1838 an improved one could move a boat carrying 14 people over a broad river. In the US, Thomas Davenport patented a motor in 1837 and used his motors to run a printing press.\n\nThe force behind them all acts at right angles both to the current and to the magnetic field. On a coil, the two sides are pushed in opposite directions, and this pair of forces makes it turn.\n\nIn the 1880s Galileo Ferraris and Nikola Tesla independently found a design without brushes, the induction motor. Coils around the outside carry alternating currents that are out of step, so their combined field rotates. This moving field induces currents in the rotor, which turn it into a magnet and drag it along. The rotor must always lag slightly behind. If it caught up, the field would no longer move past it, the currents would vanish, and so would the force. Engineers call the difference slip.\n\nA motor and a generator are basically the same machine. Feed in current, and it turns; turn it, and it gives current. Heinrich Lenz showed this in 1838 by running a generator as a motor. Sizes range from the tiny motors in watches to giants of more than 100 megawatts, used for example to pump water uphill in storage plants."
+    },
+    "vi": {
+      "kids": "Bên trong cái quạt hay chiếc ô tô đồ chơi có gì? Một động cơ! Nó biến điện thành chuyển động quay.\n\nMẹo là thế này. Khi điện chạy qua một cuộn dây, cuộn dây trở thành nam châm. Bên cạnh nó có một nam châm khác. Hai bên hút nhau, đẩy nhau, thế là cuộn dây quay.\n\nNgay khi nó sắp dừng lại, dòng điện đổi chiều. Cuộn dây lại phải quay tiếp. Đổi chiều, quay, đổi chiều, quay! Nó quay nhanh đến mức bạn chỉ thấy một vệt mờ.",
+      "explorer": "Động cơ điện biến điện năng thành chuyển động. Bí mật là điện và từ luôn đi với nhau. Khi dòng điện chạy qua dây dẫn, quanh dây xuất hiện từ trường. Quấn dây thành cuộn, ta có một nam châm bật tắt được.\n\nTrong một động cơ đơn giản, cuộn dây gắn trên trục, nằm giữa các nam châm cố định. Phía cực bắc của cuộn dây bị hút về cực nam của nam châm cố định, nên nó xoay đi. Nếu không có gì thay đổi, nó sẽ dừng ở đó. Nhưng đúng lúc ấy, một bộ phận nhỏ gọi là cổ góp đảo chiều dòng điện. Cực bắc hóa thành cực nam, và cuộn dây lại phải quay tiếp.\n\nPhần đứng yên gọi là stato. Phần quay gọi là rôto.\n\nNăm 1821, Michael Faraday chế tạo thiết bị thường được coi là động cơ điện đầu tiên. Đó chỉ là một sợi dây chạy vòng quanh một nam châm. Nó chưa làm được việc gì có ích, nhưng đã mở ra con đường.",
+      "adult": "Từ trường tác dụng một lực đẩy ngang lên dây dẫn có dòng điện. Phần lớn động cơ điện là những cách khéo léo để biến lực đẩy đó thành chuyển động quay đều đặn.\n\nTrong động cơ đơn giản chạy pin, một cuộn dây quay giữa các nam châm cố định. Mỗi vòng quay, một công tắc xoay gọi là cổ góp đảo chiều dòng điện hai lần, nên cuộn dây không bao giờ dừng lại ở vị trí cân bằng. Chổi than, bộ phận tiếp điện cho nó, bị cọ xát, tóe tia lửa và mòn dần. Nhiều máy móc mới, từ quạt máy tính đến ô tô điện, bỏ hẳn chổi than và để mạch điện tử lo việc đổi chiều.\n\nĐộng cơ cắm điện lưới có thể chạy mà không cần công tắc nào, vì dòng điện xoay chiều tự đổi chiều. Đưa vào nhiều cuộn dây, nó tạo ra một từ trường chạy vòng quanh, và rôto quay theo.\n\nĐộng cơ điện còn có hiệu suất cao. Loại không chổi than thường biến hơn 85% điện năng thành chuyển động. Theo số liệu của chính phủ Mỹ, khoảng 60 đến 65% năng lượng mà ô tô điện lấy từ ổ cắm đến được mặt đường. Tính cả lúc phanh, tỷ lệ này có thể vượt 80%, vì khi đó động cơ làm việc như máy phát và trả năng lượng về pin.\n\nTa ít để ý đến động cơ, nhưng chúng có ở khắp nơi: trong tủ lạnh, thang máy, máy bơm nước và nhà máy. Một nhóm chuyên gia quốc tế ước tính các hệ thống động cơ dùng khoảng 53% lượng điện của thế giới. Vì vậy, động cơ, máy bơm và quạt tốt hơn là một cách lặng lẽ để tiết kiệm rất nhiều năng lượng.",
+      "deep_dive": "Năm 1820, Hans Christian Ørsted phát hiện dòng điện sinh ra từ trường. Một năm sau, dưới tầng hầm của Viện Hoàng gia ở London, Michael Faraday đã tận dụng điều đó. Ông thả một sợi dây cứng vào cốc thủy ngân có nam châm đặt ở giữa. Khi có dòng điện, sợi dây chạy vòng quanh nam châm. (Thủy ngân rất độc, nên đây không phải thí nghiệm để làm ở nhà.)\n\nAi chế tạo động cơ thật sự đầu tiên? Còn tùy cách tính. Ányos Jedlik ở Hungary làm ra những nam châm điện biết quay vào cuối thập niên 1820 nhưng mấy chục năm sau mới công bố. Moritz Jacobi chế tạo một động cơ có công suất đáng kể năm 1834. Đến năm 1838, một chiếc cải tiến đã đưa con thuyền chở 14 người qua một con sông rộng. Ở Mỹ, Thomas Davenport được cấp bằng sáng chế năm 1837 và dùng động cơ của mình để chạy máy in.\n\nLực làm quay tất cả các động cơ ấy vuông góc với cả dòng điện lẫn từ trường. Ở một cuộn dây, hai cạnh bị đẩy về hai phía ngược nhau, và cặp lực này làm nó quay.\n\nTrong thập niên 1880, Galileo Ferraris và Nikola Tesla, độc lập với nhau, tìm ra một kiểu không cần chổi than: động cơ cảm ứng, còn gọi là động cơ không đồng bộ. Các cuộn dây bao quanh bên ngoài mang những dòng điện xoay chiều lệch pha nhau, nên từ trường tổng hợp của chúng quay tròn. Từ trường quay này gây ra dòng điện cảm ứng trong rôto, biến rôto thành nam châm và kéo nó theo. Rôto luôn phải chậm hơn một chút. Nếu đuổi kịp, từ trường sẽ không còn quét qua nó nữa, dòng điện biến mất và lực cũng mất theo. Kỹ sư gọi độ chênh lệch ấy là độ trượt.\n\nĐộng cơ và máy phát điện về cơ bản là cùng một loại máy. Cho dòng điện vào thì nó quay, làm nó quay thì nó cho dòng điện. Heinrich Lenz chứng minh điều này năm 1838 khi cho một máy phát chạy như động cơ. Kích cỡ thì đủ loại, từ động cơ tí hon trong đồng hồ đến những cỗ máy khổng lồ trên 100 megawatt, chẳng hạn loại dùng để bơm nước lên cao ở các nhà máy thủy điện tích năng."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1838 a motor built by Moritz Jacobi took 14 people over a broad river by boat!",
+    "vi": "Năm 1838, động cơ do Moritz Jacobi chế tạo đã đưa một con thuyền chở 14 người qua một con sông rộng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "motor",
+        "vi": "động cơ"
+      },
+      "meaning": {
+        "en": "A machine that turns electricity into movement.",
+        "vi": "Máy biến điện năng thành chuyển động."
+      }
+    },
+    {
+      "term": {
+        "en": "coil",
+        "vi": "cuộn dây"
+      },
+      "meaning": {
+        "en": "Wire wound round and round many times.",
+        "vi": "Dây dẫn được quấn nhiều vòng."
+      }
+    },
+    {
+      "term": {
+        "en": "rotor",
+        "vi": "rôto"
+      },
+      "meaning": {
+        "en": "The part of a motor that turns.",
+        "vi": "Phần quay của động cơ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to a coil when electricity runs through it?",
+        "vi": "Khi có điện chạy qua, cuộn dây trở thành gì?"
+      },
+      "choices": [
+        {
+          "en": "It becomes a magnet",
+          "vi": "Nam châm"
+        },
+        {
+          "en": "It turns into ice",
+          "vi": "Nước đá"
+        },
+        {
+          "en": "It grows much longer",
+          "vi": "Sợi dây dài hơn nhiều"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "An electric current always has a magnetic field around it. A coil makes that field stronger.",
+        "vi": "Quanh dòng điện luôn có từ trường. Khi dây được quấn thành cuộn, từ trường ấy mạnh hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Jacobi's motor move in 1838?",
+        "vi": "Năm 1838, động cơ của Jacobi làm chuyển động vật gì?"
+      },
+      "choices": [
+        {
+          "en": "A flying balloon",
+          "vi": "Một quả khinh khí cầu"
+        },
+        {
+          "en": "A toy train",
+          "vi": "Một đoàn tàu đồ chơi"
+        },
+        {
+          "en": "A boat with people",
+          "vi": "Một con thuyền chở người"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "There were 14 people on board. That showed that motors could do real work.",
+        "vi": "Con thuyền chở 14 người qua một con sông rộng. Điều đó cho thấy động cơ có thể làm việc thật sự."
+      }
+    }
+  ],
+  "related": [
+    "how-generators-work",
+    "how-magnets-lift-trains",
+    "what-is-friction"
+  ],
+  "sources": [
+    {
+      "title": "National MagLab: DC motor",
+      "url": "https://nationalmaglab.org/magnet-academy/watch-play/interactive-tutorials/dc-motor/"
+    },
+    {
+      "title": "Royal Institution: Faraday's motor",
+      "url": "https://www.rigb.org/explore-science/explore/collection/michael-faradays-electric-magnetic-rotation-apparatus-motor"
+    },
+    {
+      "title": "Karlsruhe Institute of Technology: The invention of the electric motor",
+      "url": "https://www.eti.kit.edu/english/1376.php"
+    },
+    {
+      "title": "IEA 4E: Electric motor systems",
+      "url": "https://www.iea-4e.org/emsa/"
+    },
+    {
+      "title": "US Department of Energy: Energy use of electric cars",
+      "url": "https://www.energy.gov/eere/vehicles/articles/fotw-1045-september-3-2018-77-82-energy-put-electric-car-used-move-car-down"
+    },
+    {
+      "title": "Wikipedia: Electric motor",
+      "url": "https://en.wikipedia.org/wiki/Electric_motor"
+    },
+    {
+      "title": "Wikipedia: Induction motor",
+      "url": "https://en.wikipedia.org/wiki/Induction_motor"
+    }
+  ]
+}
