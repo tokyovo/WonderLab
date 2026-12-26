@@ -43,27 +43,27 @@
   },
   "guess": {
     "question": {
-      "en": "In El Niño years the sea near Peru gets warm. What else happens to it?",
-      "vi": "Vào năm El Niño, biển gần Peru ấm lên. Còn chuyện gì nữa xảy ra với nó?"
+      "en": "What does the name El Niño mean?",
+      "vi": "Tên El Niño nghĩa là gì?"
     },
     "choices": [
       {
-        "en": "The water turns sweet",
-        "vi": "Nước hóa ngọt"
+        "en": "The hot sea",
+        "vi": "Biển nóng"
       },
       {
-        "en": "It freezes at night",
-        "vi": "Ban đêm nó đóng băng"
+        "en": "The little boy",
+        "vi": "Cậu bé"
       },
       {
-        "en": "It stands a little higher",
-        "vi": "Mặt biển cao lên một chút"
+        "en": "The big storm of the south",
+        "vi": "Cơn bão lớn phương nam"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "Warm water takes up more room. In May 2026 the sea there stood more than 15 centimeters higher than usual.",
-      "vi": "Nước ấm chiếm nhiều chỗ hơn. Tháng 5 năm 2026, mặt biển ở đó cao hơn bình thường hơn 15 xentimét."
+      "en": "It is Spanish. Fishermen thought of the Christ child, because the warm water often came around Christmas.",
+      "vi": "Đó là tiếng Tây Ban Nha. Ngư dân nghĩ tới Chúa Hài Đồng, vì nước ấm hay đến vào dịp Giáng sinh."
     }
   },
   "body": {
@@ -119,27 +119,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What does the name El Niño mean?",
-        "vi": "Tên El Niño nghĩa là gì?"
+        "en": "In El Niño years the sea near Peru gets warm. What else happens to it?",
+        "vi": "Vào năm El Niño, biển gần Peru ấm lên. Còn chuyện gì nữa xảy ra với nó?"
       },
       "choices": [
         {
-          "en": "The hot sea",
-          "vi": "Biển nóng"
+          "en": "The water turns sweet",
+          "vi": "Nước hóa ngọt"
         },
         {
-          "en": "The little boy",
-          "vi": "Cậu bé"
+          "en": "It freezes at night",
+          "vi": "Ban đêm nó đóng băng"
         },
         {
-          "en": "The big storm of the south",
-          "vi": "Cơn bão lớn phương nam"
+          "en": "It stands a little higher",
+          "vi": "Mặt biển cao lên một chút"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "why": {
-        "en": "It is Spanish. Fishermen thought of the Christ child, because the warm water often came around Christmas.",
-        "vi": "Đó là tiếng Tây Ban Nha. Ngư dân nghĩ tới Chúa Hài Đồng, vì nước ấm hay đến vào dịp Giáng sinh."
+        "en": "Warm water takes up more room. In May 2026 the sea there stood more than 15 centimeters higher than usual.",
+        "vi": "Nước ấm chiếm nhiều chỗ hơn. Tháng 5 năm 2026, mặt biển ở đó cao hơn bình thường hơn 15 xentimét."
       }
     },
     {
