@@ -1,0 +1,203 @@
+{
+  "slug": "how-x-rays-were-found",
+  "category": "history",
+  "color": "night",
+  "icon": "💍",
+  "title": {
+    "en": "How Were X-Rays Found?",
+    "vi": "Tia X được tìm ra như thế nào?"
+  },
+  "hook": {
+    "en": "A screen glowed in a dark room, though the glass tube was wrapped up. Nobody knew why.",
+    "vi": "Ống thủy tinh đã bọc kín mà tấm giấy trong phòng tối vẫn sáng lên. Chẳng ai hiểu vì sao."
+  },
+  "search": {
+    "en": [
+      "Röntgen",
+      "bones",
+      "hand",
+      "ring",
+      "invisible light",
+      "Nobel Prize",
+      "photograph"
+    ],
+    "vi": [
+      "bàn tay",
+      "bộ xương",
+      "chiếc nhẫn",
+      "chụp ảnh",
+      "Röntgen",
+      "giải Nobel",
+      "phòng tối"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "One of the first X-ray pictures, from December 1895: the bones of a hand, with a dark round ring on one finger",
+      "vi": "Một trong những tấm ảnh X-quang đầu tiên, chụp tháng 12 năm 1895: xương của một bàn tay, trên một ngón có chiếc nhẫn sẫm màu"
+    },
+    "credit": "Wilhelm Röntgen",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1895 Wilhelm Röntgen photographed a hand with his new rays. Whose hand was it?",
+      "vi": "Năm 1895, Wilhelm Röntgen dùng tia mới để chụp một bàn tay. Đó là tay của ai?"
+    },
+    "choices": [
+      {
+        "en": "A king's",
+        "vi": "Của một nhà vua"
+      },
+      {
+        "en": "A gorilla's",
+        "vi": "Của một con khỉ đột"
+      },
+      {
+        "en": "His wife's",
+        "vi": "Của vợ ông"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Anna Bertha Röntgen held her hand still. Her bones and her ring showed up in the picture.",
+      "vi": "Bà Anna Bertha Röntgen giữ yên bàn tay. Xương và chiếc nhẫn của bà hiện lên trong ảnh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "One evening in 1895, Wilhelm Röntgen sat in a dark room in Germany. He was trying out a glass tube with electricity in it. He had covered it with black cardboard.\n\nSuddenly something glowed across the room! It was a screen with special paint. Invisible rays had come through the cardboard and lit it up.\n\nRöntgen asked his wife, Anna Bertha, to hold her hand still. The rays made a picture. It showed her bones, and her ring too! He called them X-rays.",
+      "explorer": "On November 8, 1895, the German scientist Wilhelm Röntgen was working with a glass tube that had almost no air in it. When electricity ran through it, it glowed. He had wrapped it in black cardboard, so the room was dark. And yet a painted screen up to two meters away began to shine.\n\nSomething had to be passing through the cardboard. For weeks he tested it and told hardly anyone. Paper, wood and even aluminum let the rays through. Lead stopped them. Bones stopped more than skin did.\n\nIn December he made a picture of his wife's hand. You can see her finger bones and a ring. Since he did not know what the rays were, he named them X, like the unknown number in math.\n\nOn New Year's Day he mailed his report to other scientists. A few days later a newspaper in Vienna told the story, and soon the whole world was talking about it.",
+      "adult": "Röntgen was not the first person to make X-rays. He was the first to understand that there was something new to study.\n\nMany laboratories had tubes like his. In 1890 two men in Philadelphia found strange round shadows on photographic plates that had been lying near such a tube. They could not explain them and put them away. Only in 1896 did they realize that they had made an X-ray picture of two coins by accident.\n\nRöntgen, on the other hand, stopped everything else when he saw his screen shine. He ate and slept in the laboratory for weeks. On December 28, 1895, he handed in a sober report without pictures.\n\nThe photographs he put in letters to a few colleagues. One of them showed the hand to dinner guests in Vienna. A guest borrowed it for his father, who edited a newspaper. On January 5 it was front-page news, though the paper spelled Röntgen's name wrong.\n\nThen a craze began. People feared that the rays would look through their clothes, and a London company advertised underwear that was supposed to stop X-rays. Doctors meanwhile were using them to find needles and bullets.",
+      "deep_dive": "How fast can a discovery change the world? Within weeks of the first reports, physicists everywhere repeated the experiment. They could, because the parts were already on their shelves, and because Röntgen refused to take out a patent. He thought that his findings belonged to everyone.\n\nIn Manchester the physicist Arthur Schuster complained that doctors kept bringing him patients. He spent most of three mornings searching for a needle in a dancer's foot. In Montreal the rays showed a bullet that had been stuck in a man's leg for weeks. In the spring of 1896 the British army took X-ray machines along on a campaign to the Nile. By the end of that year, more than a thousand books and articles had appeared.\n\nNobody knew yet what the rays really were. The answer came in 1912, when Max von Laue and his colleagues sent them through a crystal and obtained a regular pattern of spots. X-rays are light of a very short wavelength.\n\nNor did people know that they could do harm. You feel nothing when they pass through you, so experimenters held their own hands into the beam again and again. Clarence Dally, who tested tubes for Thomas Edison, fell ill from it and died in 1904. By then Edison had given up his work on X-rays. Rules, lead screens and measuring devices grew out of such bitter experience.\n\nRöntgen himself stayed shy. In 1901 he received the first Nobel Prize in Physics, but gave no Nobel lecture. After the First World War, rising prices ate up his savings. He died in 1923, and most of his scientific letters were burned or otherwise destroyed, as he had wished. So we know the famous evening mainly from what he told others. In German and many other languages the rays carry his name to this day, although he himself always preferred the plain letter X."
+    },
+    "vi": {
+      "kids": "Một buổi tối năm 1895 ở nước Đức, ông Wilhelm Röntgen ngồi trong phòng tối. Ông đang thử một ống thủy tinh có dòng điện chạy qua. Ông đã bọc kín ống bằng bìa đen.\n\nBỗng có thứ gì đó phát sáng ở đằng kia! Đó là một tấm giấy phết chất đặc biệt. Những tia không nhìn thấy được đã xuyên qua lớp bìa và làm nó sáng lên.\n\nRöntgen nhờ vợ là bà Anna Bertha giữ yên bàn tay. Các tia tạo ra một bức ảnh. Trong ảnh có xương tay của bà, có cả chiếc nhẫn nữa! Ông gọi chúng là tia X.",
+      "explorer": "Ngày 8 tháng 11 năm 1895, nhà khoa học Đức Wilhelm Röntgen làm việc với một ống thủy tinh gần như không có không khí. Khi có dòng điện chạy qua, ống phát sáng. Ông đã bọc nó bằng bìa đen nên căn phòng tối om. Vậy mà một tấm giấy phết hóa chất đặt cách đó đến hai mét vẫn sáng lên.\n\nChắc chắn có thứ gì đó đang xuyên qua lớp bìa. Suốt nhiều tuần, ông thử đi thử lại mà hầu như không kể với ai. Giấy, gỗ và cả nhôm đều để tia đi qua. Chì thì chặn lại. Xương chặn nhiều hơn da thịt.\n\nTháng 12, ông chụp bàn tay của vợ. Trong ảnh thấy rõ xương ngón tay và một chiếc nhẫn. Vì chưa biết đó là tia gì, ông gọi chúng là X, giống như số chưa biết trong bài toán tìm x.\n\nĐúng ngày đầu năm mới 1896, ông gửi bài báo cáo cho các nhà khoa học khác. Vài ngày sau, một tờ báo ở thành phố Vienna đăng tin, và chẳng bao lâu cả thế giới đều bàn tán.",
+      "adult": "Röntgen không phải người đầu tiên tạo ra tia X. Ông là người đầu tiên hiểu rằng ở đây có một điều mới mẻ cần nghiên cứu.\n\nNhiều phòng thí nghiệm cũng có loại ống như của ông. Năm 1890, hai người ở thành phố Philadelphia nước Mỹ thấy những cái bóng tròn kỳ lạ trên mấy tấm kính ảnh từng để gần một chiếc ống như thế. Họ không giải thích được nên cất đi. Mãi đến năm 1896 họ mới hiểu ra rằng mình đã tình cờ chụp ảnh X-quang hai đồng xu.\n\nRöntgen thì khác. Khi thấy tấm giấy phát sáng, ông gác hết mọi việc. Nhiều tuần liền ông ăn ngủ ngay trong phòng thí nghiệm. Ngày 28 tháng 12 năm 1895, ông nộp một bản báo cáo ngắn gọn, không kèm hình.\n\nCòn ảnh thì ông bỏ vào thư gửi vài đồng nghiệp. Một người trong số đó đem ảnh bàn tay ra cho khách ăn tối ở Vienna xem. Một vị khách mượn về cho cha mình, vốn là chủ bút một tờ báo. Ngày 5 tháng 1, tin lên trang nhất, dù tờ báo viết sai cả tên Röntgen.\n\nThế là cơn sốt bùng lên. Người ta sợ tia X nhìn xuyên quần áo, và một công ty ở London quảng cáo đồ lót chống tia X. Trong khi đó, các bác sĩ đã dùng tia này để tìm kim và đầu đạn nằm trong cơ thể.",
+      "deep_dive": "Một phát minh có thể thay đổi thế giới nhanh đến mức nào? Chỉ vài tuần sau những tin đầu tiên, các nhà vật lý khắp nơi đã làm lại thí nghiệm. Họ làm được vì dụng cụ vốn có sẵn trên kệ, và vì Röntgen không chịu xin bằng sáng chế. Ông cho rằng những gì mình tìm ra là của chung mọi người.\n\nỞ thành phố Manchester nước Anh, nhà vật lý Arthur Schuster than rằng các bác sĩ cứ dẫn người bệnh đến phòng thí nghiệm của ông. Ông mất gần ba buổi sáng chỉ để tìm một cây kim trong bàn chân một vũ công. Ở Montreal, Canada, tia X cho thấy viên đạn đã nằm trong chân một người đàn ông suốt nhiều tuần. Mùa xuân năm 1896, quân đội Anh mang theo máy X-quang trong chuyến hành quân đến sông Nile. Đến cuối năm ấy, hơn một nghìn cuốn sách và bài báo về tia X đã ra đời.\n\nLúc đó chưa ai biết rõ bản chất của tia X. Câu trả lời đến vào năm 1912, khi Max von Laue và các cộng sự chiếu tia X qua một tinh thể và thu được những chấm xếp đều đặn. Tia X là sóng điện từ giống như ánh sáng, nhưng có bước sóng ngắn hơn rất nhiều.\n\nNgười ta cũng chưa biết rằng chúng có thể gây hại. Khi tia đi qua, ta không cảm thấy gì, nên những người làm thí nghiệm cứ đưa tay mình vào chùm tia hết lần này đến lần khác. Clarence Dally, người thử ống cho nhà phát minh Thomas Edison, đã mắc bệnh vì thế và mất năm 1904. Trước đó, Edison đã bỏ hẳn việc nghiên cứu tia X. Các quy định an toàn, tấm chắn bằng chì và máy đo ngày nay đều ra đời từ những bài học đau xót như vậy.\n\nBản thân Röntgen vẫn là người kín đáo. Năm 1901, ông nhận giải Nobel Vật lý đầu tiên nhưng không đọc diễn văn Nobel. Sau Thế chiến thứ nhất, vật giá leo thang làm tiêu tan số tiền ông dành dụm. Ông mất năm 1923. Theo ý nguyện của ông, phần lớn thư từ khoa học đã bị hủy. Vì thế, chúng ta biết về buổi tối nổi tiếng ấy chủ yếu qua lời ông kể với người khác. Ở Việt Nam, ta nói tia X hoặc chụp X-quang, còn trong tiếng Đức và nhiều thứ tiếng khác, tia này mang tên Röntgen. Riêng ông thì lúc nào cũng thích chữ X giản dị hơn."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1896 a company in London sold underwear that was supposed to be X-ray proof. People were afraid that others could look through their clothes!",
+    "vi": "Năm 1896, một công ty ở London bán đồ lót được quảng cáo là chống được tia X. Người ta sợ bị nhìn xuyên qua quần áo!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ray",
+        "vi": "tia"
+      },
+      "meaning": {
+        "en": "Light or energy that travels in a straight line.",
+        "vi": "Ánh sáng hoặc năng lượng truyền đi theo đường thẳng."
+      }
+    },
+    {
+      "term": {
+        "en": "laboratory",
+        "vi": "phòng thí nghiệm"
+      },
+      "meaning": {
+        "en": "A room where scientists test their ideas.",
+        "vi": "Căn phòng nơi các nhà khoa học thử nghiệm ý tưởng."
+      }
+    },
+    {
+      "term": {
+        "en": "patent",
+        "vi": "bằng sáng chế"
+      },
+      "meaning": {
+        "en": "A paper that says only the inventor may sell an invention for some years.",
+        "vi": "Giấy cho phép riêng người phát minh được bán phát minh của mình trong một số năm."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What had Röntgen put around the glass tube?",
+        "vi": "Röntgen đã bọc gì quanh ống thủy tinh?"
+      },
+      "choices": [
+        {
+          "en": "Black cardboard",
+          "vi": "Bìa đen"
+        },
+        {
+          "en": "A warm scarf",
+          "vi": "Khăn len ấm"
+        },
+        {
+          "en": "Green leaves",
+          "vi": "Lá cây xanh"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The cardboard kept the light in. Still, something came through and lit up the screen.",
+        "vi": "Lớp bìa giữ ánh sáng lại. Vậy mà vẫn có thứ xuyên qua, làm tấm giấy sáng lên."
+      }
+    },
+    {
+      "question": {
+        "en": "What did a London company sell to people who were afraid of X-rays?",
+        "vi": "Một công ty ở London đã bán gì cho những người sợ tia X?"
+      },
+      "choices": [
+        {
+          "en": "Magic candles",
+          "vi": "Nến thần"
+        },
+        {
+          "en": "Special underwear",
+          "vi": "Đồ lót đặc biệt"
+        },
+        {
+          "en": "Glass umbrellas",
+          "vi": "Ô bằng thủy tinh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It was meant to keep people from looking through the clothes.",
+        "vi": "Người ta mua vì sợ bị nhìn xuyên qua quần áo."
+      }
+    }
+  ],
+  "related": [
+    "how-x-rays-see-inside",
+    "how-cameras-catch-light",
+    "how-anesthesia-began",
+    "how-photography-began"
+  ],
+  "sources": [
+    {
+      "title": "Nobel Prize: Wilhelm Conrad Röntgen, biographical",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/biographical/"
+    },
+    {
+      "title": "Nobel Prize: A helping hand from the media",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/perspectives/"
+    },
+    {
+      "title": "NASA Science: X-rays",
+      "url": "https://science.nasa.gov/ems/11_xrays/"
+    },
+    {
+      "title": "Wikipedia: X-ray crystallography",
+      "url": "https://en.wikipedia.org/wiki/X-ray_crystallography"
+    },
+    {
+      "title": "Wikipedia: Wilhelm Röntgen",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+    },
+    {
+      "title": "Wikipedia: X-ray",
+      "url": "https://en.wikipedia.org/wiki/X-ray"
+    }
+  ]
+}

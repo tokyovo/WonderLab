@@ -135,7 +135,7 @@ export const auroraLights = defineCoreTopic({
       explorer: {
         title: "Cực quang, gió Mặt Trời và không khí phát sáng",
         dek: "Các hạt mang điện đi theo đường sức từ vào tầng khí quyển trên cao.",
-        body: "Mặt Trời liên tục thổi ra gió Mặt Trời, gồm các hạt electron và proton. Khi gió ấy mạnh lên, hoặc khi vật chất từ một vụ phun trào nhật hoa ập tới, sẽ có nhiều hạt hơn đi vào từ quyển, tức vùng từ trường bao quanh Trái Đất.\n\nTừ trường dẫn các hạt mang điện dọc theo đường sức về hai vành cực quang quanh hai cực. Ở đó, chúng va vào oxygen và nitrogen ở độ cao 100 đến 300 km. Va chạm đẩy electron trong các nguyên tử ấy lên mức năng lượng cao hơn. Khi trở về mức cũ, electron phát ra photon, tức hạt ánh sáng.\n\nOxy có thể phát sáng xanh lục hoặc đỏ. Nitrogen góp thêm màu xanh lam và tím. Các tấm rèm chuyển động vì dòng hạt bay tới và từ trường luôn thay đổi.",
+        body: "Mặt Trời liên tục thổi ra gió Mặt Trời, gồm các hạt electron và proton. Khi gió ấy mạnh lên, hoặc khi vật chất từ một vụ phun trào nhật hoa ập tới, sẽ có nhiều hạt hơn đi vào từ quyển, tức vùng từ trường bao quanh Trái Đất.\n\nTừ trường dẫn các hạt mang điện dọc theo đường sức về hai vành cực quang quanh hai cực. Ở đó, chúng va vào oxygen và nitrogen ở độ cao 100 đến 300 km. Va chạm đẩy electron trong các nguyên tử ấy lên mức năng lượng cao hơn. Khi trở về mức cũ, electron phát ra photon, tức hạt ánh sáng.\n\nOxygen có thể phát sáng xanh lục hoặc đỏ. Nitrogen góp thêm màu xanh lam và tím. Các tấm rèm chuyển động vì dòng hạt bay tới và từ trường luôn thay đổi.",
         keyTakeaways: [
           "Các hạt trong gió Mặt Trời cấp năng lượng cho hầu hết cực quang.",
           "Va chạm truyền năng lượng cho các khí trên cao, rồi chúng phát sáng.",

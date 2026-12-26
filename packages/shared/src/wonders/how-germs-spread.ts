@@ -36,7 +36,7 @@ export const howGermsSpread = defineWonder({
       { text: t("Clean hands are not enough. Make 95% of everything clean", "Chỉ sạch tay thì chưa đủ. Hãy làm sạch 95% mọi thứ"), goal: { kind: "share", of: 2, atLeast: 0.95 } },
     ],
     kids: [
-      { text: t("Skip washing. Watch hand germs spread", "Thử không rửa tay, xem vi trùng sinh sôi"), goal: { kind: "share", of: 0, atLeast: 0.45 } },
+      { text: t("Skip washing. Watch hand germs spread", "Thử không rửa tay, xem vi trùng lan ra"), goal: { kind: "share", of: 0, atLeast: 0.45 } },
       { text: t("Wash every germ off the hands", "Rửa sạch hết vi trùng trên tay"), goal: { kind: "gone", of: 0 } },
       { text: t("Clean nearly everything, even the toys", "Làm sạch gần hết, cả đồ chơi nữa"), goal: { kind: "share", of: 2, atLeast: 0.9 } },
     ],

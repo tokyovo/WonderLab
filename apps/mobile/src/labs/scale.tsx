@@ -29,7 +29,7 @@ export function ScaleLab({ lab, locale, accent, onMission }: LabProps<LabOf<"sca
   const object = config.objects[reading.nearest];
   const size = describePower(config.measure, reading.close && object ? object.power : input.power, locale);
   const about = (o: ScaleConfig["objects"][number]) => `${o.icon} ${o.name[locale]}. ${o.note[locale]}`;
-  const nothing = (at: string) => say(locale, `${at}. Nothing here. Keep zooming!`, `${at}. Chưa có gì. Cứ zoom tiếp nhé!`);
+  const nothing = (at: string) => say(locale, `${at}. Nothing here. Keep zooming!`, `${at}. Chưa có gì. Cứ đi tiếp nhé!`);
   const status = reading.close && object ? about(object) : nothing(size);
   const sizes = useMemo(
     () => longest(Array.from({ length: Math.round((max - min) / SCALE_STEP) + 1 }, (_, i) => describePower(config.measure, min + i * SCALE_STEP, locale)), 1),

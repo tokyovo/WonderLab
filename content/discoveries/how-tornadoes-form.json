@@ -1,0 +1,206 @@
+{
+  "slug": "how-tornadoes-form",
+  "category": "nature",
+  "color": "night",
+  "icon": "🌪️",
+  "title": {
+    "en": "How do tornadoes form?",
+    "vi": "Vòi rồng hình thành như thế nào?"
+  },
+  "hook": {
+    "en": "A tornado looks like a finger from the sky. But is it?",
+    "vi": "Vòi rồng trông như ngón tay thò từ trời xuống. Có đúng thế không?"
+  },
+  "search": {
+    "en": [
+      "twister",
+      "storm",
+      "whirlwind",
+      "wind",
+      "funnel",
+      "supercell",
+      "shelter"
+    ],
+    "vi": [
+      "lốc xoáy",
+      "cơn lốc",
+      "dông lốc",
+      "gió mạnh",
+      "bão",
+      "Gia Lai",
+      "siêu ổ dông"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A gray tornado reaches from a dark storm cloud to the ground, with a cloud of dust around its foot",
+      "vi": "Vòi rồng màu xám nối từ mây dông tối sẫm xuống mặt đất, quanh chân có đám bụi"
+    },
+    "credit": "Daphne Zaras, NOAA",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_tornado_near_Anadarko,_Oklahoma,_on_May_3,_1999.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A fast radar watched four tornadoes being born. Where did the spinning start?",
+      "vi": "Một radar rất nhanh đã theo dõi bốn vòi rồng ra đời. Chúng bắt đầu xoáy từ đâu?"
+    },
+    "choices": [
+      {
+        "en": "Near the ground",
+        "vi": "Gần mặt đất"
+      },
+      {
+        "en": "High up in the cloud",
+        "vi": "Tít trên cao trong đám mây"
+      },
+      {
+        "en": "Deep under the ground",
+        "vi": "Sâu dưới lòng đất"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "In all four, the spin was not first seen up in the sky. Scientists still want to check more tornadoes.",
+      "vi": "Ở cả bốn lần, vòng xoáy không bắt đầu từ trên trời. Các nhà khoa học vẫn muốn kiểm tra thêm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A tornado is air that spins very, very fast. It reaches from a storm cloud down to the ground.\n\nYou cannot see wind. You see the tornado because it carries tiny water drops and dust.\n\nIt looks as if it grows down from the cloud. But researchers watched four tornadoes with a very fast radar. The spinning began near the ground!\n\nIs a tornado coming? Then go inside a strong house, down to the lowest floor, far away from windows. Grown-ups will help you.",
+      "explorer": "Strong tornadoes mostly come from a special kind of thunderstorm. Inside it, the rising air turns like a slow carousel. Such a storm is called a supercell. But most supercells never make a tornado. Why does one do it and the next one does not? The storm laboratory of the United States says it honestly: we do not fully understand it yet.\n\nWhat should people do? The American storm center says: go to the lowest floor, into a small room in the middle without windows. Get low and protect your head. And leave the windows shut! Some people used to think they should open them so that the house would not burst. That is wrong, and it costs time.\n\nIn Vietnam, experts give similar advice. If dark clouds and strong wind come up, go into a solid building, not into a shed or a tent.",
+      "adult": "On May 3, 1999, a mobile radar near the towns of Bridge Creek and Moore in Oklahoma measured wind of about 512 kilometers an hour in a tornado. That was above the ground. How fast it blows right at the bottom is hard to say, because strong tornadoes destroy the instruments.\n\nThe United States counts about 1,200 tornadoes a year. But they occur in many parts of the world. In Vietnam they are called “vòi rồng”, the dragon's spout. Meteorologists there say they are usually only some tens to hundreds of meters wide, last a very short time and are mostly noticed over open country such as fields. On September 12, 2026, people in Mỹ Đức on the coast of Gia Lai saw one over the sea.\n\nWhy can nobody say the day before where one will strike? A typhoon is huge and lives for days, so satellites can follow it. A tornado is too small and too quick for that. Forecasters can only warn that a storm is strong enough to produce one. That is why it matters to know in advance where the safest place in your home is, and to take warnings seriously.",
+      "deep_dive": "For decades, one picture was in many people's minds: rotation develops up in the cloud and works its way down to the ground. There was evidence for it. In an older study, about two thirds of the tornadoes seemed to form in this way. But the radar used in that study looked at each part of the sky only once every five minutes.\n\nJana Houser, then at Ohio University, and colleagues used a mobile radar that returned every 30 seconds. In December 2018, Houser presented four tornadoes. None had begun its rotation up in the sky. And they came into being within 30 to 90 seconds, too quickly for a slow radar to catch.\n\nThe best case was El Reno in Oklahoma in 2013. By luck, the radar stood on a small rise and could look down to about 15 meters above the ground. Even so, a storm chaser's photo showed a funnel at the ground minutes before the radar noticed it. Houses, trees and poles usually block the view of this lowest layer.\n\nFour cases are few, as Houser said too. But if it is often like this, it matters for warnings. Whoever waits for a sign up at the height of the cloud would always see it a little late.\n\nWhat starts the rotation is a second question. Field campaigns point to the edge of the cool air that sinks in the storm and wraps around the rotating part. Differences in temperature there seem to play a role. But as few as one supercell in five produces a tornado. What the others lack is still being studied, with radars on trucks, among other things. That is work for trained teams, not for people who just want to look."
+    },
+    "vi": {
+      "kids": "Vòi rồng là không khí xoáy rất, rất nhanh. Nó nối từ mây dông xuống tận mặt đất.\n\nTa không nhìn thấy gió. Ta thấy vòi rồng vì nó cuốn theo những giọt nước li ti và bụi.\n\nTrông như nó mọc từ đám mây xuống. Nhưng các nhà nghiên cứu đã theo dõi bốn vòi rồng bằng một radar rất nhanh. Vòng xoáy lại bắt đầu ở gần mặt đất!\n\nNếu có vòi rồng, bạn hãy vào nhà chắc chắn, xuống tầng thấp nhất và tránh xa cửa sổ. Người lớn sẽ giúp bạn.",
+      "explorer": "Những vòi rồng mạnh phần lớn sinh ra từ một loại mây dông đặc biệt. Bên trong nó, luồng khí bốc lên cứ quay tròn như chiếc đu quay chậm. Người ta gọi đó là siêu ổ dông. Nhưng phần lớn siêu ổ dông chẳng bao giờ tạo ra vòi rồng. Vì sao ổ dông này có mà ổ dông kia không? Phòng thí nghiệm dông bão của Mỹ nói rất thật: chúng tôi chưa hiểu hết.\n\nKhi có vòi rồng thì nên làm gì? Trung tâm dự báo dông bão của Mỹ khuyên: xuống tầng thấp nhất, vào một phòng nhỏ ở giữa nhà, không có cửa sổ. Cúi thấp người và che đầu. Và cứ để cửa sổ đóng! Trước đây có người nghĩ phải mở cửa sổ để nhà khỏi nổ tung. Điều đó sai, lại còn mất thời gian.\n\nỞ Việt Nam, các chuyên gia khuyên: thấy mây đen, gió lạnh và mạnh thì vào nhà kiên cố, đóng chặt cửa, đừng trú trong nhà để xe hay lều tạm.",
+      "adult": "Ngày 3 tháng 5 năm 1999, một radar di động gần Bridge Creek và Moore ở bang Oklahoma đo được gió khoảng 512 kilômét một giờ trong một vòi rồng. Đó là ở phía trên mặt đất. Còn sát đất gió mạnh bao nhiêu thì khó nói, vì vòi rồng mạnh phá hỏng cả máy đo.\n\nMỗi năm nước Mỹ ghi nhận khoảng 1.200 vòi rồng. Nhưng chúng xuất hiện ở nhiều nơi trên thế giới, cả ở Việt Nam. Theo các chuyên gia của Trung tâm Dự báo Khí tượng Thủy văn quốc gia, vòi rồng ở nước ta chỉ rộng vài chục đến vài trăm mét, tồn tại rất ngắn và thường xuất hiện ở nơi trống trải như cánh đồng. Trưa ngày 12 tháng 9 năm 2026, người dân Mỹ Đức ở Gia Lai nhìn thấy một vòi rồng ngoài biển, điều hiếm gặp ở vùng này.\n\nVì sao không ai báo trước được một ngày rằng vòi rồng sẽ đến đâu? Bão thì rất lớn và sống nhiều ngày, nên vệ tinh theo dõi được. Vòi rồng thì quá nhỏ và quá nhanh. Người dự báo chỉ có thể cảnh báo rằng một cơn dông đủ mạnh để sinh ra vòi rồng. Vì vậy, nên biết trước chỗ nào trong nhà an toàn nhất, và đừng coi nhẹ các bản tin cảnh báo.",
+      "deep_dive": "Suốt mấy chục năm, nhiều người có chung một hình dung: vòng xoáy hình thành trên mây rồi lan dần xuống đất. Điều đó cũng có bằng chứng. Trong một nghiên cứu cũ, khoảng hai phần ba số vòi rồng có vẻ hình thành như thế. Nhưng radar dùng trong nghiên cứu ấy cứ năm phút mới nhìn lại mỗi khoảng trời một lần.\n\nJana Houser, khi đó ở Đại học Ohio, cùng các đồng nghiệp dùng một radar di động cứ 30 giây quét lại một lần. Tháng 12 năm 2018, Houser trình bày về bốn vòi rồng. Không vòi rồng nào bắt đầu xoáy từ trên trời. Hơn nữa, chúng thành hình chỉ trong 30 đến 90 giây, quá nhanh để radar chậm bắt kịp.\n\nTrường hợp rõ nhất là ở El Reno, bang Oklahoma, năm 2013. May mắn là radar đứng trên một chỗ đất hơi cao và nhìn được xuống tới khoảng 15 mét trên mặt đất. Dù vậy, bức ảnh của một người săn bão cho thấy cái phễu ở sát đất vài phút trước khi radar phát hiện ra. Nhà cửa, cây cối và cột điện thường che khuất lớp không khí thấp nhất này.\n\nBốn trường hợp là ít, chính Houser cũng nói thế. Nhưng nếu chuyện này thường xảy ra thì nó rất quan trọng với việc cảnh báo. Ai chờ dấu hiệu ở tầm cao của đám mây thì lúc nào cũng thấy muộn một chút.\n\nĐiều gì khởi đầu vòng xoáy lại là câu hỏi khác. Các đợt khảo sát ngoài trời cho thấy cần chú ý tới rìa của khối không khí mát chìm xuống trong cơn dông và quấn quanh phần đang quay. Chênh lệch nhiệt độ ở đó dường như có vai trò. Nhưng có thể chỉ một phần năm số siêu ổ dông sinh ra vòi rồng. Những ổ dông còn lại thiếu điều gì thì người ta vẫn đang nghiên cứu, chẳng hạn bằng radar đặt trên xe tải. Đó là việc của những nhóm được đào tạo, không phải của người đi xem."
+    }
+  },
+  "didYouKnow": {
+    "en": "Only about one in five supercells, the storms that make the strongest tornadoes, may produce one at all!",
+    "vi": "Có thể chỉ khoảng một phần năm số siêu ổ dông, loại dông tạo ra những vòi rồng mạnh nhất, thật sự sinh ra vòi rồng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "tornado",
+        "vi": "vòi rồng"
+      },
+      "meaning": {
+        "en": "Air that spins very fast between a storm cloud and the ground.",
+        "vi": "Không khí xoáy rất nhanh giữa mây dông và mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "supercell",
+        "vi": "siêu ổ dông"
+      },
+      "meaning": {
+        "en": "A strong thunderstorm whose rising air turns.",
+        "vi": "Ổ dông mạnh có luồng khí bốc lên quay tròn."
+      }
+    },
+    {
+      "term": {
+        "en": "radar",
+        "vi": "radar"
+      },
+      "meaning": {
+        "en": "A device that sends out radio waves and hears them come back, to find rain and wind.",
+        "vi": "Máy phát sóng vô tuyến rồi thu sóng dội lại để tìm mưa và gió."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where should you go when a tornado comes?",
+        "vi": "Khi có vòi rồng, nên đi đâu?"
+      },
+      "choices": [
+        {
+          "en": "To a big window with a good view",
+          "vi": "Tới cửa sổ lớn để nhìn cho rõ"
+        },
+        {
+          "en": "To the lowest floor, away from windows",
+          "vi": "Xuống tầng thấp nhất, xa cửa sổ"
+        },
+        {
+          "en": "Onto the roof of the house",
+          "vi": "Lên mái nhà"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "There you are best protected from things that fly through the air.",
+        "vi": "Ở đó, bạn được che chở tốt nhất khỏi những thứ bay trong gió."
+      }
+    },
+    {
+      "question": {
+        "en": "Why can we see a tornado, although wind is invisible?",
+        "vi": "Gió vô hình, vậy vì sao ta nhìn thấy vòi rồng?"
+      },
+      "choices": [
+        {
+          "en": "Somebody painted the wind gray",
+          "vi": "Có người đã sơn gió thành màu xám"
+        },
+        {
+          "en": "The Moon shines on it",
+          "vi": "Mặt Trăng chiếu vào nó"
+        },
+        {
+          "en": "It carries drops and dust",
+          "vi": "Nó cuốn theo giọt nước và bụi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The drops and the dust show us where the air is spinning.",
+        "vi": "Giọt nước và bụi cho ta thấy không khí đang xoáy ở đâu."
+      }
+    }
+  ],
+  "related": [
+    "how-typhoons-form",
+    "how-hail-grows",
+    "how-lightning-forms"
+  ],
+  "sources": [
+    {
+      "title": "NOAA National Severe Storms Laboratory: Tornado basics",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/"
+    },
+    {
+      "title": "NOAA National Severe Storms Laboratory: Types of tornadoes",
+      "url": "https://www.nssl.noaa.gov/education/svrwx101/tornadoes/types/"
+    },
+    {
+      "title": "NOAA Storm Prediction Center: Tornado safety",
+      "url": "https://www.spc.noaa.gov/faq/tornado/safety.html"
+    },
+    {
+      "title": "Live Science: The weird way tornadoes form",
+      "url": "https://www.livescience.com/64309-weird-way-tornadoes-form.html"
+    },
+    {
+      "title": "SGGP: Vì sao không thể dự báo được vòi rồng?",
+      "url": "https://www.sggp.org.vn/vi-sao-khong-the-du-bao-duoc-voi-rong-post815494.html"
+    },
+    {
+      "title": "VietnamPlus: Vòi rồng trên vùng biển Gia Lai",
+      "url": "https://www.vietnamplus.vn/voi-rong-bat-ngo-xuat-hien-tren-vung-bien-gia-lai-canh-bao-nguy-co-dong-loc-post1135794.vnp"
+    },
+    {
+      "title": "Báo Quảng Ninh: Cách phòng tránh lốc xoáy",
+      "url": "https://baoquangninh.vn/chuyen-gia-ly-giai-hien-tuong-loc-xoay-trong-bao-so-10-va-khuyen-cao-cach-phong-tranh-post3377894.html"
+    }
+  ]
+}

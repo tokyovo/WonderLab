@@ -1,6 +1,6 @@
 // Search over the cards of the Discoveries, in both languages. The phone holds
 // a card for every one of them. The texts themselves are on the server.
-import { CATEGORY_LABELS, LOCALES, type DiscoveryCard, type Locale } from "@wonderlab/shared";
+import { CATEGORY_LABELS, LOCALES, toOneSpelling, type DiscoveryCard, type Locale } from "@wonderlab/shared";
 import { accentedText, withoutAccents, type DiscoverFilters } from "./discover-filters.ts";
 
 // "Thế nào", "vì sao" and "how" are in hundreds of titles and say nothing about
@@ -23,6 +23,9 @@ const SMALL = new RegExp(`(?<! (?:${COUNTED})(?= [a-z]+ )) (?:${MARK}[^ ]+|khôn
 // Small words that have no accent of their own. Typed alone, "cho" can be "chó" too.
 const BARE = SMALL_VI.split("|").filter((word) => withoutAccents(word) === word);
 const COUNTS_BARE = new RegExp(`^ (?:${COUNTED}) (?:${BARE.join("|")}) $`);
+// An animal or a thing with its small word. "Con người" (people) and the others
+// are words of their own.
+const COUNTS_ONE = new RegExp(`^ (?:${COUNTED}) (?!(?:người|đường|số|trai|gái) )[^ ]+ $`);
 const BARE_WORD = new RegExp(` (${BARE.join("|")})(?= )`, "g");
 
 // Each text has a space around every word. Search words have a bar between
@@ -222,8 +225,8 @@ function findBest<T extends DiscoveryCard>(cards: readonly T[], query: string): 
     // "ha long" finds the hair (lông) of a mammoth. A longer query says enough.
     const found = find(cards, marked, accents, { anywhere: rest === marked && marked.trim().split(" ").length > 2 });
     // A question also shows what its own words find, after what has all of it.
-    // So does "con cho", where one card may say "con chó" and the next just "chó".
-    if (marked.includes(MARK) || (accents === "any" && COUNTS_BARE.test(marked))) {
+    // So does "con chó", where one card may say "con chó" and the next just "chó".
+    if (marked.includes(MARK) || (accents === "as typed" && COUNTS_ONE.test(marked)) || (accents === "any" && COUNTS_BARE.test(marked))) {
       const known = new Set(found.map(({ card }) => card));
       return [...found, ...more().filter(({ card }) => !known.has(card)).map(({ card, score }) => ({ card, score: score + 4 * STEP }))];
     }
@@ -244,8 +247,9 @@ export function filterDiscoveries<T extends DiscoveryCard>(cards: readonly T[], 
   // Chosen after the search, so an empty category never loosens it.
   const inCategory = (card: T) => category === "all" || card.category === category;
   if (accentedText(query) === "") return cards.filter(inCategory);
-  return [...findBest(cards, query)]
-    .sort((a, b) => a.score - b.score)
-    .map(({ card }) => card)
-    .filter(inCategory);
+  // The texts write "DNA" and "ô tô". A reader may type "ADN" or "xe hơi".
+  const written = toOneSpelling(query.toLowerCase());
+  const queries = accentedText(written) === accentedText(query) ? [query] : [written, query];
+  const found = queries.flatMap((each) => [...findBest(cards, each)].sort((a, b) => a.score - b.score).map(({ card }) => card));
+  return [...new Set(found)].filter(inCategory);
 }

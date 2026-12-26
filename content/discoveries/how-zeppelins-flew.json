@@ -1,0 +1,207 @@
+{
+  "slug": "how-zeppelins-flew",
+  "category": "history",
+  "color": "sky",
+  "icon": "🎈",
+  "title": {
+    "en": "How Did Zeppelins Fly?",
+    "vi": "Khí cầu Zeppelin bay thế nào?"
+  },
+  "hook": {
+    "en": "A giant longer than a football field floated in the sky! What was hidden inside?",
+    "vi": "Một gã khổng lồ dài hơn sân bóng đá mà nổi được trên trời! Bên trong nó giấu những gì?"
+  },
+  "search": {
+    "en": [
+      "airship",
+      "blimp",
+      "hydrogen",
+      "helium",
+      "Hindenburg",
+      "gas bag",
+      "flying giant"
+    ],
+    "vi": [
+      "khinh khí cầu",
+      "hydro",
+      "heli",
+      "Hindenburg",
+      "khí cầu khung cứng",
+      "túi khí",
+      "bá tước"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Old black and white photo of the first zeppelin, a long airship shaped like a cigar, on July 2, 1900. It floats above Lake Constance, and below it a crowd stands on a long raft",
+      "vi": "Ảnh đen trắng chụp chiếc Zeppelin đầu tiên ngày 2 tháng 7 năm 1900, thân dài như điếu xì gà. Nó bay trên hồ Constance, bên dưới có đám đông đứng trên một chiếc bè dài"
+    },
+    "credit": "Peter Scherer",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Zeppelin_ascent.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What were the gas bags inside many zeppelins lined with?",
+      "vi": "Túi khí bên trong nhiều chiếc Zeppelin được lót bằng gì?"
+    },
+    "choices": [
+      {
+        "en": "Thin skin from cow gut",
+        "vi": "Màng mỏng từ ruột bò"
+      },
+      {
+        "en": "Thick sheets of iron",
+        "vi": "Những tấm sắt dày"
+      },
+      {
+        "en": "Leaves from banana trees",
+        "vi": "Lá của cây chuối"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "This skin is very light and thin, and yet it holds gas well.",
+      "vi": "Lớp màng này rất nhẹ và mỏng mà vẫn giữ khí rất tốt."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Imagine a ship in the sky, longer than two football fields! That was a zeppelin. It carried people high above the sea, with beds and a dining room.\n\nWhy did it float? Inside were big bags of gas that is much lighter than air. The gas lifted the ship, just as it lifts a party balloon. Engines with propellers pushed it forward.\n\nZeppelins were beautiful, but their gas could burn easily. After a bad accident in 1937, people stopped traveling in them. Airships today use a gas that cannot burn.",
+      "explorer": "A balloon goes where the wind blows. The German count Ferdinand von Zeppelin wanted an airship that could be steered like a boat. His first one flew over Lake Constance on July 2, 1900.\n\nHis idea was a skeleton of light metal rings and beams with cloth stretched over it. The gas was not in the shell itself but in many separate bags inside. If one leaked, the others still held the ship up. Many of these bags were lined with very thin skin from the gut of cattle. It took the guts of a huge number of animals for a single ship.\n\nThe Graf Zeppelin was 236 meters long. In August 1929 it flew around the whole Earth in 21 days, with only a few stops. Passengers slept in cabins and looked out of large windows.",
+      "adult": "Hydrogen is the lightest gas there is. A cubic meter of air weighs about 1.2 kilograms, and the same amount of hydrogen less than a tenth of that. The difference is what lifts the ship. But one cubic meter lifts only about one kilogram, so an airship has to be enormous. The Hindenburg of 1936 was 245 meters long and held 200,000 cubic meters of gas.\n\nHydrogen has a dangerous side: it burns very easily. On May 6, 1937 the Hindenburg came in to land at Lakehurst near New York. Leaking gas caught fire, probably because of an electric spark, and the ship was destroyed in about half a minute. Thirty-six people died. It is less well known that 62 of the 97 people on board survived.\n\nHelium does not burn, but at that time it was rare and expensive, and nearly all of it came from the United States, which did not allow it to be exported freely.\n\nThe accident ended the great age of airships. Airplanes were getting faster every year anyway. The Graf Zeppelin, which had made 590 flights without injuring a passenger, never carried travelers again.",
+      "deep_dive": "Steering an airship means keeping accounts of weight. Burn fuel, and the ship becomes lighter and wants to climb. Let gas out, and you lose lift that you cannot get back on the way. The builders of the Graf Zeppelin had an elegant answer. Its engines ran on a gas that weighed about as much as air. When it was used up, the weight of the ship hardly changed.\n\nThe sun also caused trouble. It warmed the gas and made it expand. That is why the outer cover was painted with a silvery coat that contained aluminum powder. It threw back part of the heat.\n\nThe history has a dark chapter. During the First World War the German military used zeppelins to drop bombs. More than five hundred people were killed in Britain. In the 1930s the Nazi government used the big airships for its propaganda. The count himself saw neither the flight around the world nor the end of his invention. He died in 1917.\n\nAnd the luxury? Aboard the Hindenburg there was a dining room, a lounge with a lightweight piano, and even a smoking room, strictly sealed off from the rest of the ship. A ticket was something for rich people.\n\nAirships have not quite disappeared. Since 1997 a new kind has been flying near Lake Constance, only 75 meters long and filled with helium. Tourists travel in it, and scientists use it because it can hang almost still in the air. Engineers keep suggesting large airships for heavy loads, since they need no runway. The old difficulty is still there, though: whatever is bigger than a ship and lighter than air is at the mercy of the wind."
+    },
+    "vi": {
+      "kids": "Bạn hãy tưởng tượng một con tàu trên trời dài hơn hai sân bóng đá! Đó là khí cầu Zeppelin. Nó chở người bay trên biển, có cả giường ngủ và phòng ăn.\n\nVì sao nó nổi được? Bên trong có những túi lớn chứa khí nhẹ hơn không khí rất nhiều. Khí ấy nâng con tàu lên, giống như nâng quả bóng bay. Động cơ có cánh quạt đẩy tàu đi tới.\n\nZeppelin rất đẹp, nhưng khí trong tàu dễ cháy. Sau một tai nạn lớn năm 1937, người ta thôi đi du lịch bằng loại tàu này. Khí cầu ngày nay dùng loại khí không cháy.",
+      "explorer": "Khinh khí cầu thường bay theo chiều gió. Còn bá tước Ferdinand von Zeppelin người Đức muốn có một chiếc khí cầu lái được như con thuyền. Chiếc đầu tiên của ông bay trên hồ Constance ngày 2 tháng 7 năm 1900.\n\nÝ tưởng của ông là một bộ khung bằng vòng và thanh kim loại nhẹ, bên ngoài căng vải. Khí không nằm ngay trong vỏ mà nằm trong nhiều túi riêng. Nếu một túi bị rò, các túi khác vẫn giữ tàu bay. Nhiều túi được lót bằng màng rất mỏng lấy từ ruột bò. Làm một con tàu phải cần ruột của rất nhiều con vật. Loại có khung như thế gọi là khí cầu khung cứng, khác với quả khinh khí cầu tròn mà bạn hay thấy ở lễ hội.\n\nChiếc Graf Zeppelin dài 236 mét, bằng khoảng hai mươi chiếc xe buýt lớn nối đuôi nhau. Tháng 8 năm 1929, nó bay vòng quanh Trái Đất trong 21 ngày, chỉ dừng lại vài lần. Hành khách ngủ trong buồng riêng và ngắm cảnh qua những ô cửa sổ lớn.",
+      "adult": "Hydrogen là chất khí nhẹ nhất. Một mét khối không khí nặng khoảng 1,2 kg, còn một mét khối hydrogen nhẹ hơn một phần mười chừng ấy. Chính phần chênh lệch này nâng con tàu lên, đúng theo lực đẩy Archimedes mà các bạn học ở trường. Nhưng mỗi mét khối chỉ nâng được khoảng một kilôgam, nên khí cầu phải thật lớn. Chiếc Hindenburg năm 1936 dài 245 mét, chứa 200.000 mét khối khí.\n\nHydrogen có một mặt nguy hiểm: rất dễ cháy. Ngày 6 tháng 5 năm 1937, Hindenburg chuẩn bị hạ cánh ở Lakehurst, gần New York. Khí rò ra và bắt lửa, có lẽ do một tia lửa điện, và con tàu bị thiêu hủy trong khoảng nửa phút. Ba mươi sáu người qua đời. Điều ít người biết là 62 trong số 97 người trên tàu đã sống sót.\n\nKhí helium không cháy, nhưng hồi ấy vừa hiếm vừa đắt. Gần như toàn bộ helium đến từ Mỹ, mà nước này không cho xuất khẩu tự do.\n\nTai nạn ấy khép lại thời hoàng kim của khí cầu. Dù sao thì máy bay cũng đang nhanh lên từng năm. Chiếc Graf Zeppelin từng thực hiện 590 chuyến bay mà không hành khách nào bị thương, nhưng từ đó cũng không chở khách nữa.",
+      "deep_dive": "Lái khí cầu cũng giống như ghi sổ thu chi, chỉ khác là tính bằng trọng lượng. Đốt nhiên liệu thì tàu nhẹ đi và muốn bốc lên cao. Xả bớt khí thì mất lực nâng, mà giữa đường không bù lại được. Những người đóng tàu Graf Zeppelin có một lời giải rất đẹp. Động cơ của nó chạy bằng một loại khí đốt nặng gần bằng không khí. Khi khí ấy được dùng hết, trọng lượng con tàu hầu như không đổi.\n\nMặt Trời cũng gây rắc rối. Nắng làm khí nóng lên và nở ra. Vì thế, lớp vỏ ngoài được sơn màu bạc có trộn bột nhôm để hắt bớt hơi nóng.\n\nLịch sử khí cầu có một chương buồn. Trong Chiến tranh thế giới thứ nhất, quân đội Đức dùng Zeppelin để ném bom. Hơn năm trăm người ở Anh thiệt mạng. Đến những năm 1930, chính quyền Đức Quốc xã lại dùng những chiếc khí cầu lớn để tuyên truyền. Bản thân vị bá tước không được thấy chuyến bay vòng quanh thế giới, cũng không phải thấy phát minh của mình đi đến hồi kết. Ông mất năm 1917.\n\nCòn sự sang trọng thì sao? Trên Hindenburg có phòng ăn, phòng khách đặt một chiếc đàn piano loại nhẹ, và cả phòng hút thuốc được ngăn kín với phần còn lại của tàu. Vé đi tàu chỉ dành cho người giàu.\n\nKhí cầu chưa biến mất hẳn. Từ năm 1997, một loại mới đã bay gần hồ Constance, chỉ dài 75 mét và chứa khí helium. Du khách đi ngắm cảnh, còn các nhà khoa học thích nó vì nó có thể gần như đứng yên trên không. Nhiều kỹ sư vẫn đề nghị dùng khí cầu lớn để chở hàng nặng, vì nó không cần đường băng. Ở những vùng núi hay hải đảo xa, đó là một ý tưởng hấp dẫn. Nhưng khó khăn cũ vẫn còn nguyên: một vật to hơn cả con tàu mà lại nhẹ hơn không khí thì luôn phải nể cơn gió."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1929 the airship Graf Zeppelin flew around the whole Earth in 21 days!",
+    "vi": "Năm 1929, khí cầu Graf Zeppelin bay vòng quanh Trái Đất trong 21 ngày!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "airship",
+        "vi": "khí cầu"
+      },
+      "meaning": {
+        "en": "A flying ship that floats with light gas and has engines.",
+        "vi": "Con tàu bay nổi nhờ khí nhẹ và có động cơ."
+      }
+    },
+    {
+      "term": {
+        "en": "hydrogen",
+        "vi": "hydrogen"
+      },
+      "meaning": {
+        "en": "The lightest gas. It burns easily.",
+        "vi": "Chất khí nhẹ nhất. Nó rất dễ cháy."
+      }
+    },
+    {
+      "term": {
+        "en": "helium",
+        "vi": "helium"
+      },
+      "meaning": {
+        "en": "A light gas that does not burn.",
+        "vi": "Một chất khí nhẹ và không cháy."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why did a zeppelin float in the air?",
+        "vi": "Vì sao Zeppelin nổi được trên không?"
+      },
+      "choices": [
+        {
+          "en": "Birds carried it",
+          "vi": "Có đàn chim nâng nó"
+        },
+        {
+          "en": "It hung from a cloud",
+          "vi": "Nó treo vào đám mây"
+        },
+        {
+          "en": "It held very light gas",
+          "vi": "Nó chứa khí rất nhẹ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The gas inside was much lighter than the air around the ship.",
+        "vi": "Khí bên trong nhẹ hơn không khí xung quanh rất nhiều."
+      }
+    },
+    {
+      "question": {
+        "en": "What was the trouble with the gas in the old zeppelins?",
+        "vi": "Khí trong những chiếc Zeppelin ngày xưa có gì nguy hiểm?"
+      },
+      "choices": [
+        {
+          "en": "It turned people blue",
+          "vi": "Nó làm người hóa xanh"
+        },
+        {
+          "en": "It could burn easily",
+          "vi": "Nó rất dễ cháy"
+        },
+        {
+          "en": "It was as heavy as lead",
+          "vi": "Nó nặng như chì"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Airships today use helium, which does not burn.",
+        "vi": "Khí cầu ngày nay dùng helium, loại khí không cháy."
+      }
+    }
+  ],
+  "related": [
+    "how-hot-air-balloons-rise",
+    "how-the-wright-brothers-flew",
+    "how-airplanes-stay-up",
+    "how-ships-of-steel-float"
+  ],
+  "sources": [
+    {
+      "title": "Deutsches Historisches Museum: Ferdinand von Zeppelin",
+      "url": "https://www.dhm.de/lemo/biografie/ferdinand-zeppelin"
+    },
+    {
+      "title": "Airships.net: The Hindenburg Disaster",
+      "url": "https://www.airships.net/hindenburg/disaster/"
+    },
+    {
+      "title": "Airships.net: LZ-127 Graf Zeppelin",
+      "url": "https://www.airships.net/lz127-graf-zeppelin/"
+    },
+    {
+      "title": "Wikipedia: Zeppelin",
+      "url": "https://en.wikipedia.org/wiki/Zeppelin"
+    },
+    {
+      "title": "Wikipedia: LZ 127 Graf Zeppelin",
+      "url": "https://en.wikipedia.org/wiki/LZ_127_Graf_Zeppelin"
+    },
+    {
+      "title": "Wikipedia: Goldbeater's skin",
+      "url": "https://en.wikipedia.org/wiki/Goldbeater%27s_skin"
+    },
+    {
+      "title": "Wikipedia: Zeppelin NT",
+      "url": "https://en.wikipedia.org/wiki/Zeppelin_NT"
+    }
+  ]
+}

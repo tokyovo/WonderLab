@@ -292,7 +292,7 @@ export const howBatteriesWork = defineTopic({
           "Trong pin kẽm và đồng với nước muối, đồng chủ yếu là bề mặt để tạo khí hydrogen.",
           "Nhờ xen cài, điện cực lithium-ion chịu được hàng trăm lần sạc.",
         ],
-        didYouKnow: "Ngày 20 tháng 3 năm 1800, Volta viết thư cho Hội Hoàng gia Luân Đôn để mô tả chồng pin của mình. Biết tin, William Nicholson và Anthony Carlisle liền dùng nó để tách nước thành khí.",
+        didYouKnow: "Ngày 20 tháng 3 năm 1800, Volta viết thư cho Hội Hoàng gia London để mô tả chồng pin của mình. Biết tin, William Nicholson và Anthony Carlisle liền dùng nó để tách nước thành khí.",
         quiz: {
           question: "Trong pin kẽm và đồng với nước muối, điều gì xảy ra ở tấm đồng?",
           choices: ["Đồng tan rất nhanh vào nước muối", "Kẽm nóng quá nên chảy ra", "Ion hydrogen biến thành khí"],

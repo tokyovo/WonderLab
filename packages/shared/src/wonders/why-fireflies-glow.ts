@@ -21,7 +21,7 @@ export const whyFirefliesGlow = defineWonder({
       baseColor: "#24343D",
       ingredients: [
         { icon: "🟡", name: t("Glow fuel (luciferin)", "Chất phát sáng (luciferin)") },
-        { icon: "🔧", name: t("Helper (luciferase)", "Chất giúp việc (luciferase)") },
+        { icon: "🔧", name: t("Helper (luciferase)", "Chất trợ giúp (luciferase)") },
         { icon: "🦠", name: t("Germs from a dirty spoon", "Vi khuẩn từ chiếc thìa bẩn") },
         { icon: "🔋", name: t("Energy pack (ATP)", "Gói năng lượng (ATP)") },
         { icon: "💨", name: t("Oxygen", "Khí oxygen") },
@@ -32,7 +32,7 @@ export const whyFirefliesGlow = defineWonder({
         { needs: [0, 1, 2, 4], name: t("It glows! The germs brought their own energy packs. Caught!", "Sáng rồi! Vi khuẩn tự mang gói năng lượng đến. Tóm được nhé!"), effect: "glow", color: "#A8F06A" },
         { needs: [0, 1, 2, 3, 4], name: t("It glows, but would it glow without the germs too?", "Có sáng, nhưng không có vi khuẩn thì đèn cũng sáng mà?"), effect: "glow", color: "#E2F58A" },
         { needs: [0, 1, 4], name: t("Dark. No energy anywhere here", "Tối om. Ở đây chẳng có chút năng lượng nào"), effect: "calm", color: "#2B3C45" },
-        { needs: [0, 3, 4], name: t("Dark. Without the helper, nothing gets going", "Tối om. Thiếu chất giúp việc thì chẳng có gì xảy ra"), effect: "calm", color: "#3A3F2E" },
+        { needs: [0, 3, 4], name: t("Dark. Without the helper, nothing gets going", "Tối om. Thiếu chất trợ giúp thì chẳng có gì xảy ra"), effect: "calm", color: "#3A3F2E" },
         { needs: [1, 3, 4], name: t("Dark. There is no fuel to light up", "Tối om. Không có chất nào để phát sáng"), effect: "calm", color: "#2A3340" },
       ],
       otherwise: t("Still dark. Something is missing or in the way.", "Vẫn tối. Còn thiếu hoặc thừa thứ gì đó."),
@@ -58,7 +58,7 @@ export const whyFirefliesGlow = defineWonder({
     { icon: "🧊", title: t("Light without heat", "Sáng mà không nóng"), body: t("An old-style light bulb wastes most of its energy as heat. A firefly's glow makes hardly any. That is lucky, because the lamp is inside its body!", "Bóng đèn dây tóc kiểu cũ phí phần lớn năng lượng thành hơi nóng. Ánh sáng đom đóm hầu như không tỏa nhiệt. May thật, vì ngọn đèn nằm ngay trong bụng nó!") },
     { icon: "💌", title: t("Winking for love", "Nháy đèn tìm bạn"), body: t("Every kind of flashing firefly has its own pattern. Often a male flashes as he flies. A female sitting below answers with a flash of her own.", "Mỗi loài đom đóm nhấp nháy theo một kiểu riêng. Thường thì con đực vừa bay vừa nháy. Con cái đậu bên dưới nháy đèn trả lời.") },
     { icon: "🐸", title: t("Don't eat me", "Đừng ăn tôi"), body: t("Baby fireflies glow too. Many fireflies taste nasty or are poisonous. The light tells hunters: “You won't like me!”", "Ấu trùng đom đóm cũng phát sáng. Nhiều loài đom đóm có vị rất tệ hoặc có độc. Ánh sáng nhắn kẻ săn mồi: “Tôi không ngon đâu!”") },
-    { icon: "🧪", title: t("A firefly in the kitchen", "Đom đóm trong nhà bếp"), body: t("All living cells carry ATP, the energy pack. Food factories wipe a table, then add firefly helper. More light means more leftovers or germs.", "Mọi tế bào sống đều mang gói năng lượng ATP. Nhà máy thực phẩm quệt mặt bàn rồi thêm chất giúp việc của đom đóm. Càng sáng thì càng còn nhiều vụn thức ăn hoặc vi khuẩn.") },
+    { icon: "🧪", title: t("A firefly in the kitchen", "Đom đóm trong nhà bếp"), body: t("All living cells carry ATP, the energy pack. Food factories wipe a table, then add firefly helper. More light means more leftovers or germs.", "Mọi tế bào sống đều mang gói năng lượng ATP. Nhà máy thực phẩm quệt mặt bàn rồi thêm chất trợ giúp của đom đóm. Càng sáng thì càng còn nhiều vụn thức ăn hoặc vi khuẩn.") },
   ],
   prove: [
     {
