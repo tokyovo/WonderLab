@@ -11,6 +11,24 @@
     "en": "One illness was more dangerous to sailors than storms. The cure was in the fruit bowl.",
     "vi": "Có một căn bệnh khiến thủy thủ sợ hơn cả bão. Thuốc chữa lại nằm trong đĩa trái cây."
   },
+  "search": {
+    "en": [
+      "sailors",
+      "vitamin C",
+      "sickness",
+      "James Lind",
+      "ship's doctor",
+      "bleeding gums"
+    ],
+    "vi": [
+      "vitamin C",
+      "thủy thủ",
+      "bệnh trên tàu",
+      "James Lind",
+      "chảy máu chân răng",
+      "bác sĩ"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -29,10 +47,10 @@
     "choices": [
       {
         "en": "Sips of seawater",
-        "vi": "Uống vài ngụm nước biển"
+        "vi": "Uống nước biển"
       },
       {
-        "en": "Spoonfuls of vinegar",
+        "en": "Spoons of vinegar",
         "vi": "Uống mấy thìa giấm"
       },
       {

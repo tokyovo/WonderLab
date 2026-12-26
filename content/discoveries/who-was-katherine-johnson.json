@@ -11,6 +11,25 @@
     "en": "An astronaut would not take off until she had checked the computer's numbers.",
     "vi": "Một phi hành gia không chịu cất cánh cho đến khi bà kiểm tra xong các con số của máy tính."
   },
+  "search": {
+    "en": [
+      "NASA",
+      "Hidden Figures",
+      "John Glenn",
+      "mathematician",
+      "rocket",
+      "Apollo"
+    ],
+    "vi": [
+      "NASA",
+      "Hidden Figures",
+      "John Glenn",
+      "nhà toán học nữ",
+      "tên lửa",
+      "Apollo",
+      "phép tính"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -32,12 +51,12 @@
         "vi": "Có người tính lại bằng tay"
       },
       {
-        "en": "Two more computers did the same sums",
+        "en": "Two more computers did the sums",
         "vi": "Cho hai máy khác tính lại"
       },
       {
         "en": "Nobody checked, they just hoped",
-        "vi": "Không ai kiểm tra cả, chỉ biết hy vọng thôi"
+        "vi": "Không ai kiểm tra cả"
       }
     ],
     "correct": 0,

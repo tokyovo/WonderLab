@@ -11,6 +11,26 @@
     "en": "People say money does not grow on trees. In old mints it looked as if it did!",
     "vi": "Người ta bảo tiền không mọc trên cây. Vậy mà ở xưởng đúc xưa, trông đúng là như thế!"
   },
+  "search": {
+    "en": [
+      "money",
+      "metal",
+      "bronze",
+      "mint",
+      "mold",
+      "China",
+      "Vietnam"
+    ],
+    "vi": [
+      "tiền đồng",
+      "kim loại",
+      "đồng thanh",
+      "xưởng đúc",
+      "khuôn đúc",
+      "Trung Quốc",
+      "Việt Nam"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
@@ -105,7 +125,7 @@
           "vi": "Để xâu vào dây"
         },
         {
-          "en": "To look through at the stars",
+          "en": "To look at the stars",
           "vi": "Để nhìn sao qua đó"
         },
         {

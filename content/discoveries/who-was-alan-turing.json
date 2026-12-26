@@ -11,6 +11,24 @@
     "en": "He helped to read secret messages in the war, and once played chess like a computer.",
     "vi": "Ông góp phần đọc điện mật thời chiến, và có lần chơi cờ như thể mình là máy tính."
   },
+  "search": {
+    "en": [
+      "Enigma",
+      "code breaker",
+      "artificial intelligence",
+      "World War II",
+      "computer",
+      "Bletchley Park"
+    ],
+    "vi": [
+      "Enigma",
+      "giải mật mã",
+      "trí tuệ nhân tạo",
+      "Thế chiến thứ hai",
+      "cờ vua",
+      "điện mật"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -28,8 +46,8 @@
     },
     "choices": [
       {
-        "en": "He taught a dog the rules of chess",
-        "vi": "Ông dạy chó luật chơi cờ"
+        "en": "He taught a dog to play",
+        "vi": "Ông dạy chó chơi cờ"
       },
       {
         "en": "He played the computer himself",
@@ -130,7 +148,7 @@
       "choices": [
         {
           "en": "A woolly hat",
-          "vi": "Chiếc mũ len dày"
+          "vi": "Chiếc mũ len to"
         },
         {
           "en": "Swimming goggles",

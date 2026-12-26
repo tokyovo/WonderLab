@@ -11,6 +11,25 @@
     "en": "At twelve she dug a sea monster out of a cliff. Later she solved a smelly riddle.",
     "vi": "Mười hai tuổi, cô bé đào được quái vật biển ở vách đá. Về sau, cô giải một câu đố có mùi."
   },
+  "search": {
+    "en": [
+      "fossil",
+      "dinosaur",
+      "ichthyosaur",
+      "plesiosaur",
+      "seashells",
+      "skeleton",
+      "woman scientist"
+    ],
+    "vi": [
+      "hóa thạch",
+      "khủng long",
+      "thằn lằn cá",
+      "thằn lằn cổ rắn",
+      "bộ xương",
+      "nhà khoa học nữ"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -137,7 +156,7 @@
           "vi": "Sét đánh vào cái cây"
         },
         {
-          "en": "She found her first fossil",
+          "en": "She found a fossil",
           "vi": "Cô bé tìm ra hóa thạch"
         }
       ],

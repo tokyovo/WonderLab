@@ -11,6 +11,24 @@
     "en": "In this photo he reads calmly under giant sparks. It is a clever trick!",
     "vi": "Trong ảnh, ông bình thản đọc sách dưới tia lửa điện khổng lồ. Một mẹo rất khéo đấy!"
   },
+  "search": {
+    "en": [
+      "electricity",
+      "Edison",
+      "inventor",
+      "lightning",
+      "electric motor",
+      "wireless"
+    ],
+    "vi": [
+      "dòng điện",
+      "Edison",
+      "nhà phát minh",
+      "tia sét",
+      "động cơ điện",
+      "bồ câu"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -36,7 +54,7 @@
         "vi": "Không, hai ảnh chụp chồng lên nhau"
       },
       {
-        "en": "No, someone painted the sparks",
+        "en": "No, the sparks are painted",
         "vi": "Không, tia lửa là do người ta vẽ thêm vào"
       }
     ],
@@ -109,7 +127,7 @@
         },
         {
           "en": "A steam train",
-          "vi": "Một đoàn tàu hơi nước"
+          "vi": "Một đoàn tàu hỏa"
         },
         {
           "en": "A little boat",

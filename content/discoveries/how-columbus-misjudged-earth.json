@@ -11,6 +11,25 @@
     "en": "He did not prove that Earth is round. He got its size badly wrong!",
     "vi": "Ông không hề chứng minh Trái Đất tròn. Ông còn tính sai bét kích thước của nó!"
   },
+  "search": {
+    "en": [
+      "America",
+      "1492",
+      "explorer",
+      "voyage",
+      "ships",
+      "Taíno",
+      "round Earth"
+    ],
+    "vi": [
+      "châu Mỹ",
+      "1492",
+      "nhà thám hiểm",
+      "tàu buồm",
+      "người Taíno",
+      "Trái Đất tròn"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
@@ -26,7 +45,7 @@
     "choices": [
       {
         "en": "They thought Earth was flat",
-        "vi": "Họ nghĩ Trái Đất phẳng"
+        "vi": "Họ tưởng đất phẳng"
       },
       {
         "en": "They feared sea monsters",

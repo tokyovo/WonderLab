@@ -11,6 +11,24 @@
     "en": "Ships got lost because nobody on board knew what time it was at home.",
     "vi": "Tàu bè lạc đường vì trên tàu chẳng ai biết ở nhà đang là mấy giờ."
   },
+  "search": {
+    "en": [
+      "navigation",
+      "sailors",
+      "lost at sea",
+      "John Harrison",
+      "map",
+      "east and west"
+    ],
+    "vi": [
+      "đi biển",
+      "thủy thủ",
+      "lạc đường",
+      "John Harrison",
+      "bản đồ",
+      "hàng hải"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -33,7 +51,7 @@
       },
       {
         "en": "A very long rope",
-        "vi": "Sợi dây thừng thật dài"
+        "vi": "Sợi dây thật dài"
       },
       {
         "en": "A very loud bell",
@@ -112,8 +130,8 @@
           "vi": "Tàu lắc lư làm sai"
         },
         {
-          "en": "Sailors forgot to look",
-          "vi": "Thủy thủ quên nhìn"
+          "en": "Sailors fell asleep",
+          "vi": "Thủy thủ ngủ quên"
         }
       ],
       "correct": 1,

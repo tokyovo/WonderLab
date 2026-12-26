@@ -11,6 +11,25 @@
     "en": "The apple did not hit him on the head. What it did was much more interesting.",
     "vi": "Quả táo không hề rơi trúng đầu ông. Điều nó làm được còn thú vị hơn nhiều."
   },
+  "search": {
+    "en": [
+      "apple",
+      "gravity",
+      "rainbow",
+      "prism",
+      "telescope",
+      "England"
+    ],
+    "vi": [
+      "quả táo",
+      "trọng lực",
+      "lực hấp dẫn",
+      "cầu vồng",
+      "lăng kính",
+      "kính thiên văn",
+      "nước Anh"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -109,7 +128,7 @@
         },
         {
           "en": "Only yellow light",
-          "vi": "Chỉ có ánh sáng vàng"
+          "vi": "Chỉ ánh sáng vàng"
         },
         {
           "en": "All the rainbow colors",
