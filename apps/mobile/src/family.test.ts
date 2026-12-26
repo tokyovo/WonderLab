@@ -57,7 +57,7 @@ describe("family", () => {
     const { profiles, activeId, welcomed, sound } = family;
     const saved10 = { profiles, activeId, welcomed, sound };
     const loaded = parseFamily(JSON.stringify(saved10), null, "en");
-    expect(loaded).toEqual(family);
+    expect(loaded).toEqual({ ...family, newsSeen: null });
     expect(loaded.reminder).toBe(false);
     const on = run(loaded, { type: "setReminder", on: true });
     expect(parseFamily(serializeFamily(on), null, "en")).toEqual(on);

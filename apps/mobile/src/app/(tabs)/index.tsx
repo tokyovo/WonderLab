@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { Pressable, View } from "react-native";
 import { useApp } from "../../app-provider.tsx";
 import { ANIMAL_COPY, UI, fill, type UiKey } from "../../copy.ts";
+import { NewsCard } from "../../news-card.tsx";
 import type { NextStep } from "../../next-step.ts";
 import { Paged } from "../../page-parts.tsx";
 import { pathCover, type ReadyPath } from "../../paths.ts";
@@ -32,6 +33,8 @@ export default function HomeScreen() {
   return (
     <PictureScreen testID="screen-home" size="tall" art={<Picture slug={heroSlug} />} controls={<TopBar />}>
       <Hero next={next} />
+
+      <NewsCard />
 
       {due > 0 ? (
         <Invitation

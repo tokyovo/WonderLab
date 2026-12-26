@@ -2,6 +2,7 @@
 // accounts, and nothing here is sent anywhere.
 import type { DepthLevel, Locale } from "@wonderlab/shared";
 import { asRecord, parseJson } from "./json.ts";
+import { isNewsId, newestNews } from "./news.ts";
 import { DEFAULT_PREFS, DEFAULT_STATE, parseAppState, parseState, reducer, type Action, type AppState } from "./state.ts";
 
 export const FAMILY_KEY = "wonderlab.family.v1";
@@ -32,6 +33,9 @@ export type Family = {
   readonly reminder: boolean;
   // Null until a grown-up has touched the switch: see crashReportsOn().
   readonly crashReports: boolean | null;
+  // The newest entry of NEWS that was closed on this phone. Null for a family
+  // from before there was news.
+  readonly newsSeen: string | null;
 };
 
 export type NewPlayer = {
@@ -51,6 +55,7 @@ export type FamilyAction =
   | { readonly type: "setSound"; readonly on: boolean }
   | { readonly type: "setReminder"; readonly on: boolean }
   | { readonly type: "setCrashReports"; readonly on: boolean }
+  | { readonly type: "closeNews" }
   | { readonly type: "hydrate"; readonly family: Family };
 
 const cleanName = (name: string) => name.trim().slice(0, NAME_LIMIT);
@@ -75,6 +80,7 @@ export function newFamily(locale: Locale): Family {
     sound: true,
     reminder: false,
     crashReports: null,
+    newsSeen: null,
   };
 }
 
@@ -101,7 +107,8 @@ export function familyReducer(family: Family, action: FamilyAction): Family {
     case "hydrate":
       return action.family;
     case "welcome":
-      return { ...family, profiles: [createProfile("p1", action.player)], activeId: "p1", welcomed: true };
+      // To somebody who starts today everything is new, so nothing is news.
+      return { ...family, profiles: [createProfile("p1", action.player)], activeId: "p1", welcomed: true, newsSeen: newestNews() };
     case "addProfile": {
       const id = freeProfileId(family);
       if (id === null) return family;
@@ -124,6 +131,8 @@ export function familyReducer(family: Family, action: FamilyAction): Family {
       return { ...family, reminder: action.on };
     case "setCrashReports":
       return { ...family, crashReports: action.on };
+    case "closeNews":
+      return { ...family, newsSeen: newestNews() };
     default: {
       const active = activeProfile(family);
       const state = reducer(active.state, action);
@@ -168,6 +177,7 @@ export function parseFamily(raw: string | null, legacyRaw: string | null, device
       sound: record.sound !== false,
       reminder: record.reminder === true,
       crashReports: typeof record.crashReports === "boolean" ? record.crashReports : null,
+      newsSeen: isNewsId(record.newsSeen) ? record.newsSeen : null,
     };
   }
   const fresh = newFamily(deviceLocale);
