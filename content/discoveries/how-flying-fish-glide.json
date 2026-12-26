@@ -17,14 +17,14 @@
       "wings",
       "ocean",
       "jump",
-      "tail"
+      "fins"
     ],
     "vi": [
       "cá bay",
       "cá ngừ",
       "đại dương",
       "nhảy khỏi nước",
-      "đuôi cá"
+      "vây cá"
     ]
   },
   "picture": {
@@ -39,27 +39,27 @@
   },
   "guess": {
     "question": {
-      "en": "A flying fish stays in the air for many seconds. How does it do that?",
-      "vi": "Cá chuồn ở trên không được nhiều giây liền. Nó làm thế nào?"
+      "en": "A flying fish sinks low over the waves. How does it get a new push?",
+      "vi": "Cá chuồn xuống thấp gần mặt sóng. Làm sao nó có thêm sức đẩy?"
     },
     "choices": [
       {
-        "en": "It flaps its fins like a bird",
-        "vi": "Nó vỗ vây như chim"
+        "en": "It wiggles its tail in the water",
+        "vi": "Nó quẫy đuôi dưới nước"
       },
       {
-        "en": "It spreads its fins and glides",
-        "vi": "Nó xòe vây và lượn đi"
+        "en": "It flaps its fins as hard as it can",
+        "vi": "Nó vỗ vây thật mạnh như chim"
       },
       {
-        "en": "It fills itself with hot air",
-        "vi": "Nó bơm đầy khí nóng vào người"
+        "en": "It waits for the next gust of wind",
+        "vi": "Nó đợi một cơn gió khác thổi tới"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "why": {
-      "en": "The fins are held stiff and wide like wings. All the push comes from the tail.",
-      "vi": "Vây được xòe rộng và giữ yên như đôi cánh. Toàn bộ sức đẩy đến từ cái đuôi."
+      "en": "The tail works like a small motor in the water while the body stays in the air.",
+      "vi": "Chiếc đuôi hoạt động như động cơ nhỏ dưới nước, còn thân vẫn ở trên không."
     }
   },
   "body": {
@@ -115,27 +115,27 @@
   "quiz": [
     {
       "question": {
-        "en": "What does a flying fish do when it sinks low over the waves?",
-        "vi": "Khi xuống thấp gần mặt sóng, cá chuồn làm gì?"
+        "en": "A flying fish stays in the air for many seconds. How does it do that?",
+        "vi": "Cá chuồn ở trên không được nhiều giây liền. Nó làm thế nào?"
       },
       "choices": [
         {
-          "en": "It wiggles its tail in the water",
-          "vi": "Quẫy đuôi dưới nước"
+          "en": "It flaps its fins like a bird",
+          "vi": "Nó vỗ vây như chim"
         },
         {
-          "en": "It calls a bird to carry it",
-          "vi": "Gọi chim đến chở đi"
+          "en": "It spreads its fins and glides",
+          "vi": "Nó xòe vây và lượn đi"
         },
         {
-          "en": "It climbs onto a wave to rest",
-          "vi": "Trèo lên ngọn sóng để nghỉ"
+          "en": "It fills itself with hot air",
+          "vi": "Nó bơm đầy khí nóng vào người"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "why": {
-        "en": "The tail works like a small motor in the water while the body stays in the air.",
-        "vi": "Chiếc đuôi hoạt động như động cơ nhỏ dưới nước, còn thân vẫn ở trên không."
+        "en": "The fins are held stiff and wide like wings. All the push comes from the tail.",
+        "vi": "Vây được xòe rộng và giữ yên như đôi cánh. Toàn bộ sức đẩy đến từ cái đuôi."
       }
     },
     {
