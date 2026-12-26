@@ -107,3 +107,6 @@ Coding agents follow
 [`.cursor/rules/pstack-wonderlab.mdc`](.cursor/rules/pstack-wonderlab.mdc).
 Install [`pstack`](https://github.com/cursor/plugins/tree/main/pstack) with
 `/add-plugin pstack` in Cursor.
+
+A crash of the app can become a GitHub issue and a draft fix by itself. See
+[docs/crash-fixes.md](docs/crash-fixes.md).

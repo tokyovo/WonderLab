@@ -2,6 +2,12 @@ name: Mobile E2E (Android + Maestro)
 
 on:
   workflow_dispatch:
+  # From crash-fixes.yml, with a patch of the same run to test.
+  workflow_call:
+    inputs:
+      patch_sha256:
+        type: string
+        required: true
   pull_request:
     paths:
       - "apps/mobile/**"
@@ -14,9 +20,13 @@ on:
       - "packages/shared/**"
       - ".github/workflows/mobile-e2e.yml"
 
+# A called run has the caller's ref, so it gets a group of its own.
 concurrency:
-  group: mobile-e2e-${{ github.ref }}
+  group: mobile-e2e-${{ inputs.patch_sha256 || github.ref }}
   cancel-in-progress: true
+
+permissions:
+  contents: read
 
 jobs:
   android-e2e:
@@ -26,21 +36,40 @@ jobs:
       ARTIFACTS_DIR: ${{ github.workspace }}/e2e-artifacts
       APK_PATH: apps/mobile/android/app/build/outputs/apk/release/app-release.apk
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1 # v4
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
-          cache: pnpm
+          # What a patch leaves behind must not reach later runs of main.
+          cache: ${{ !inputs.patch_sha256 && 'pnpm' || '' }}
 
-      - uses: actions/setup-java@v4
+      - name: Fetch the patch
+        if: inputs.patch_sha256
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: crash-fix
+          path: ${{ runner.temp }}/crash-fix
+
+      - name: Apply the patch
+        if: inputs.patch_sha256
+        env:
+          PATCH_FILE: ${{ runner.temp }}/crash-fix/crash-fix.patch
+          PATCH_SHA256: ${{ inputs.patch_sha256 }}
+        run: node scripts/crash-fixes/patch.mts
+
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
         with:
           distribution: temurin
           java-version: 17
 
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+        with:
+          cache-read-only: ${{ github.ref != 'refs/heads/main' || inputs.patch_sha256 != '' }}
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
@@ -86,7 +115,7 @@ jobs:
         # The emulator can hang while it shuts down after a failure. Stop it here
         # so the artifacts still upload long before the job limit.
         timeout-minutes: 35
-        uses: reactivecircus/android-emulator-runner@v2
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
           api-level: 34
           arch: x86_64
@@ -117,7 +146,7 @@ jobs:
 
       - name: Upload E2E artifacts
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: android-e2e-artifacts
           path: |
