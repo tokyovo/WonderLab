@@ -1,0 +1,188 @@
+{
+  "slug": "what-are-snow-rollers",
+  "category": "strange",
+  "color": "sky",
+  "icon": "🍩",
+  "title": {
+    "en": "What are snow rollers?",
+    "vi": "Cuộn tuyết tự lăn là gì?"
+  },
+  "hook": {
+    "en": "Giant snowballs in an empty field, and not one footprint. Who rolled them?",
+    "vi": "Những cuộn tuyết to giữa đồng vắng, không một dấu chân. Ai đã lăn chúng?"
+  },
+  "search": {
+    "en": [
+      "snowball",
+      "snowman",
+      "winter",
+      "field",
+      "doughnut",
+      "Idaho"
+    ],
+    "vi": [
+      "quả cầu tuyết",
+      "người tuyết",
+      "mùa đông",
+      "cánh đồng",
+      "bánh vòng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Rolled-up cylinders of snow on a white field, each with a track behind it",
+      "vi": "Những cuộn tuyết tròn trên cánh đồng trắng, sau mỗi cuộn có một vệt dài"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Who rolls a snow roller across a field?",
+      "vi": "Ai lăn cuộn tuyết qua cánh đồng?"
+    },
+    "choices": [
+      {
+        "en": "A hungry fox",
+        "vi": "Con cáo đói bụng"
+      },
+      {
+        "en": "A snow plough",
+        "vi": "Chiếc xe ủi tuyết"
+      },
+      {
+        "en": "The wind",
+        "vi": "Gió"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Wind lifts the edge of sticky snow and rolls it up like a carpet.",
+      "vi": "Gió hất mép lớp tuyết dính lên rồi cuộn nó lại như cuộn thảm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You wake up and look at a snowy field. It is full of big white rolls! There are no footprints. Did a ghost make snowballs?\n\nNo, it was the wind! The wind pushed a bit of sticky snow. The bit rolled over and picked up more snow. It grew fatter and fatter, just like when you make a snowman.\n\nMany snow rollers have a hole in the middle, so they look like doughnuts. Behind each one you can see the track where it rolled.",
+      "explorer": "On a March evening in 2009, Tim Tevebaugh was on the way home through the hills of Idaho, in the United States. In the morning the hay fields had looked ordinary. Now they were dotted with rolls of snow, some about 60 centimetres tall.\n\nThey were snow rollers, and nobody had made them. You need a kind of layer cake. At the bottom lies ice or powdery snow that nothing sticks to. On top lies a thin layer of fresh snow, just wet enough to cling to itself. Then comes a strong wind. It peels up a piece and pushes it along, and the piece winds itself up like a rug.\n\nDry snow falls apart. Soggy snow turns to mush. And a wind that is too strong smashes the rolls.\n\nThe first, inner turns are thin and weak. Often they blow away and leave a hole: a snow doughnut!",
+      "adult": "Snow rollers look like the work of bored children who vanished without leaving footprints. In fact the weather builds them alone, but only when it gets four things right at the same time.\n\nThe ground must be smooth and open, with an icy crust or dry powder that new snow will not stick to. On top there must be a thin layer of loose, damp snow close to melting point. The temperature must hold it there, sticky but not slushy. And the wind must blow hard, at around 50 kilometres an hour by one estimate, without being so strong that it tears the rolls apart.\n\nThen a flap of snow lifts, tips over and starts to roll. With each turn it picks up another layer, exactly as the base of a snowman does, and leaves a groove behind. It stops when it grows too heavy for the wind. Because the wind pushes along a broad front, the result is a cylinder rather than a ball.\n\nMost are only some centimetres across. The United States National Weather Service recorded a field of far larger ones in Idaho in March 2009, about 45 centimetres high, with the biggest around 60.\n\nGravity can do the job too. A lump that drops from a tree onto a steep slope may roll itself up on the way down. That is one reason hilly country sees them more often.",
+      "deep_dive": "Rolling a snowball takes a push, a sticky surface and something slippery below. A snow roller needs the same, without hands.\n\nStart with the layers. If the fresh snow sticks to what is underneath, nothing moves, so the base must be ice or dry powder. The fresh layer must be thin, or the wind cannot lift it, and it must be damp. Snow near its melting point has a film of water around its grains, and that film glues them together. A few degrees colder and the grains are dry and slide apart. A few degrees warmer and the layer slumps.\n\nNext comes the wind. It needs a rough spot, a small lump or a curled edge, to grip. Once a piece has flipped over, it stands higher than the snow around it and catches more wind, so rolling makes further rolling easier. At the same time it grows heavier with every turn. Somewhere those two effects balance, and the roller stops.\n\nThe hollow centre is a leftover from the start. The first turns are small, thin and loosely wound. Wind can blow them out, and what remains looks like a doughnut or a Swiss roll. That is why people also call them snow doughnuts or snow bales.\n\nIt is hard to say how rare they really are. Many sources call them very rare. But they form in open country, sometimes overnight, and melt or crumble soon afterwards, so some must come and go without being seen. Reports have come from the United States, Canada, Britain, Germany and the Czech Republic, among other places.\n\nDescriptions of size also need care. Several websites say rollers can be as big as a car. The rolls that the National Weather Service wrote about after the Idaho event, with grass stems in the photographs to compare them with, were at most around 60 centimetres. That is still a respectable snowball for a pair of hands that does not exist."
+    },
+    "vi": {
+      "kids": "Bạn thức dậy và nhìn ra cánh đồng tuyết. Ở đó đầy những cuộn trắng to tướng! Chẳng có dấu chân nào. Hay là ma nặn tuyết?\n\nKhông, đó là gió! Gió đẩy một miếng tuyết dính. Miếng tuyết lật mình rồi kéo thêm tuyết. Nó béo dần, béo dần, y như khi người ta lăn tuyết làm người tuyết.\n\nNhiều cuộn tuyết có lỗ ở giữa, nên trông như bánh vòng. Phía sau mỗi cuộn còn có vệt dài chỉ đường nó đã lăn.",
+      "explorer": "Một buổi chiều tháng 3 năm 2009, Tim Tevebaugh lái xe đi làm về ở bang Idaho, nước Mỹ. Buổi sáng, đồng cỏ trông vẫn bình thường. Giờ thì khắp nơi là những cuộn tuyết, có cuộn cao khoảng 60 xentimét.\n\nĐó là cuộn tuyết tự lăn, chẳng ai làm ra chúng cả. Muốn có chúng, mặt đất phải giống chiếc bánh nhiều tầng. Dưới cùng là băng hoặc tuyết bột khô, thứ không dính vào đâu. Bên trên là một lớp tuyết mới thật mỏng, vừa đủ ướt để tự dính vào nhau. Rồi phải có gió mạnh. Gió bóc một mảnh lên, đẩy đi, và mảnh tuyết tự cuộn lại như tấm thảm.\n\nTuyết khô quá thì rã ra. Ướt quá thì thành cháo. Gió mạnh quá thì cuộn tuyết vỡ tan.\n\nNhững vòng đầu tiên ở trong cùng mỏng và yếu. Chúng thường bị thổi bay, để lại một cái lỗ. Thế là có bánh vòng bằng tuyết!",
+      "adult": "Cuộn tuyết tự lăn trông như trò của lũ trẻ rảnh rỗi rồi biến mất không để lại dấu chân. Thật ra thời tiết tự làm lấy, nhưng chỉ khi có đủ bốn điều cùng một lúc.\n\nMặt đất phải phẳng và trống, phủ lớp băng cứng hoặc tuyết bột khô mà tuyết mới không bám vào. Bên trên cần một lớp mỏng tuyết xốp, ẩm, gần đến độ tan. Nhiệt độ phải giữ cho lớp ấy dính mà không nhão. Và gió phải thổi mạnh, theo một ước tính là khoảng 50 kilômét mỗi giờ, nhưng không mạnh đến mức xé tan cuộn tuyết.\n\nKhi đó một mép tuyết bị hất lên, lật xuống và bắt đầu lăn. Mỗi vòng lại cuốn thêm một lớp, đúng như khi ta lăn thân người tuyết, và để lại một rãnh phía sau. Nó dừng khi đã quá nặng so với sức gió. Vì gió đẩy đều trên cả bề ngang, thứ tạo thành là một ống trụ chứ không phải quả cầu.\n\nPhần lớn chỉ rộng vài xentimét. Cơ quan Thời tiết Quốc gia Mỹ từng ghi lại cả một cánh đồng cuộn tuyết lớn hơn nhiều ở Idaho vào tháng 3 năm 2009, cao chừng 45 xentimét, cuộn to nhất khoảng 60.\n\nTrọng lực cũng làm được việc này. Một cục tuyết rơi từ cây xuống dốc đứng có thể tự cuộn lại khi lăn xuống. Đó là một lý do vùng đồi núi hay gặp hơn.",
+      "deep_dive": "Muốn lăn một quả cầu tuyết, ta cần lực đẩy, bề mặt dính và thứ gì đó trơn ở bên dưới. Cuộn tuyết tự lăn cũng cần đúng những thứ ấy, chỉ thiếu bàn tay.\n\nTrước hết là các lớp. Nếu tuyết mới bám vào lớp bên dưới thì chẳng có gì nhúc nhích, nên nền phải là băng hoặc tuyết bột khô. Lớp tuyết mới phải mỏng, nếu không gió không nhấc nổi, và phải ẩm. Khi gần đến độ tan, quanh các hạt tuyết có một màng nước, và màng này dán chúng vào nhau. Lạnh hơn vài độ, hạt tuyết khô và trượt rời ra. Ấm hơn vài độ, cả lớp nhão xuống.\n\nTiếp theo là gió. Gió cần một chỗ gồ, một cục nhỏ hay một mép cong để bám vào. Khi một mảnh đã lật lên, nó nhô cao hơn tuyết xung quanh và hứng nhiều gió hơn, nên càng lăn càng dễ lăn tiếp. Đồng thời, mỗi vòng lại khiến nó nặng thêm. Đến lúc hai tác động ấy cân bằng, cuộn tuyết dừng lại.\n\nLỗ rỗng ở giữa là dấu vết của lúc bắt đầu. Những vòng đầu tiên nhỏ, mỏng và cuốn lỏng. Gió có thể thổi bay chúng, phần còn lại trông như bánh vòng hoặc bánh bông lan cuộn. Vì thế tiếng Anh còn gọi chúng là “bánh vòng tuyết” hay “kiện tuyết”.\n\nKhó nói chúng thật sự hiếm đến đâu. Nhiều nguồn viết là rất hiếm. Nhưng chúng hình thành ở nơi đồng trống, có khi vào ban đêm, rồi tan hoặc vỡ không lâu sau đó, nên hẳn có những cuộn xuất hiện và biến mất mà không ai thấy. Người ta đã ghi nhận chúng ở Mỹ, Canada, Anh, Đức, Cộng hòa Séc và một số nơi khác.\n\nVới kích thước cũng nên cẩn thận. Vài trang mạng viết rằng cuộn tuyết có thể to bằng ô tô. Còn những cuộn mà Cơ quan Thời tiết Quốc gia Mỹ mô tả sau sự kiện ở Idaho, có cọng cỏ trong ảnh để so sánh, cao nhất chỉ khoảng 60 xentimét. Với một đôi tay không hề tồn tại, thế cũng đã là cừ lắm rồi."
+    }
+  },
+  "didYouKnow": {
+    "en": "If the wind blows too hard, there are no snow rollers at all. It breaks them to pieces before they can grow.",
+    "vi": "Nếu gió thổi quá mạnh thì chẳng có cuộn tuyết nào cả. Gió làm chúng vỡ tan trước khi kịp lớn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cylinder",
+        "vi": "ống trụ"
+      },
+      "meaning": {
+        "en": "A shape like a tin can or a roll of paper.",
+        "vi": "Hình giống lon nước hoặc cuộn giấy."
+      }
+    },
+    {
+      "term": {
+        "en": "powder snow",
+        "vi": "tuyết bột"
+      },
+      "meaning": {
+        "en": "Dry, loose snow that does not stick together.",
+        "vi": "Tuyết khô, tơi, không dính vào nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "trọng lực"
+      },
+      "meaning": {
+        "en": "The pull that makes things fall and roll downhill.",
+        "vi": "Lực kéo khiến mọi vật rơi xuống và lăn xuống dốc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do many snow rollers look like?",
+        "vi": "Nhiều cuộn tuyết trông giống cái gì?"
+      },
+      "choices": [
+        {
+          "en": "Doughnuts",
+          "vi": "Bánh vòng"
+        },
+        {
+          "en": "Pyramids",
+          "vi": "Kim tự tháp"
+        },
+        {
+          "en": "Umbrellas",
+          "vi": "Cái ô"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The thin inner part blows away and leaves a hole.",
+        "vi": "Phần mỏng ở trong cùng bị thổi bay, để lại một cái lỗ."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens if the wind is far too strong?",
+        "vi": "Gió mạnh quá thì sao?"
+      },
+      "choices": [
+        {
+          "en": "The rolls start to glow",
+          "vi": "Cuộn tuyết phát sáng"
+        },
+        {
+          "en": "The rolls break apart",
+          "vi": "Cuộn tuyết vỡ ra"
+        },
+        {
+          "en": "The rolls turn to stone",
+          "vi": "Cuộn tuyết hóa đá"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The wind has to be strong, but not so strong that it breaks the snow.",
+        "vi": "Gió phải đủ mạnh để lăn tuyết, nhưng đủ nhẹ để không làm vỡ nó."
+      }
+    }
+  ],
+  "related": [
+    "why-snowflakes-have-six-sides",
+    "how-wind-is-made",
+    "what-are-penitentes"
+  ],
+  "sources": [
+    {
+      "title": "National Weather Service, Spokane: Snow rollers on the Camas Prairie",
+      "url": "https://www.weather.gov/otx/Snow_Rollers_on_the_Camas_Prairie-March312009"
+    },
+    {
+      "title": "National Geographic: Why snow is forming donut-shape spirals in Canada",
+      "url": "https://www.nationalgeographic.com/news/2018/02/snow-rollers-wind-phenomenon-ottawa-canada-spd/"
+    },
+    {
+      "title": "CBS Pittsburgh: Hey Ray, snow rollers",
+      "url": "https://www.cbsnews.com/pittsburgh/news/hey-ray-snow-rollers"
+    },
+    {
+      "title": "Wikipedia: Snow roller",
+      "url": "https://en.wikipedia.org/wiki/Snow_roller"
+    }
+  ]
+}

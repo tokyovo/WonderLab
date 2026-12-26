@@ -4,10 +4,16 @@
   "main": "src/index.ts",
   "compatibility_date": "2026-12-20",
   "compatibility_flags": ["nodejs_compat"],
+  // The privacy page says that we keep no log of requests. A stored log, trace or
+  // issue can hold the address asked for, so all three are off. Each is written
+  // out, because Cloudflare turns logs on for a new Worker that says nothing.
   "observability": {
-    "enabled": true,
+    "enabled": false,
     "traces": {
-      "enabled": true
+      "enabled": false
+    },
+    "issues": {
+      "enabled": false
     }
   },
   "d1_databases": [

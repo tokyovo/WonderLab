@@ -1,0 +1,198 @@
+{
+  "slug": "how-quartz-watches-work",
+  "category": "science",
+  "color": "space",
+  "icon": "⌚",
+  "title": {
+    "en": "How Do Quartz Watches Work?",
+    "vi": "Đồng hồ thạch anh chạy thế nào?"
+  },
+  "hook": {
+    "en": "Inside your watch, a crystal smaller than a grain of rice is trembling!",
+    "vi": "Trong đồng hồ của bạn, một tinh thể nhỏ hơn hạt gạo đang rung lên bần bật!"
+  },
+  "search": {
+    "en": [
+      "clock",
+      "crystal",
+      "battery",
+      "time",
+      "second",
+      "chip"
+    ],
+    "vi": [
+      "đồng hồ đeo tay",
+      "tinh thể",
+      "pin",
+      "kim giây",
+      "thời gian",
+      "con chip"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a wristwatch. A close-up shows the quartz crystal inside, shaped like a tiny fork with two trembling prongs",
+      "vi": "Hình vẽ đồng hồ đeo tay. Phần phóng to là tinh thể thạch anh bên trong, giống chiếc nĩa tí hon có hai nhánh đang rung"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A tiny crystal trembles inside many watches. How often does it move to and fro in one second?",
+      "vi": "Trong nhiều đồng hồ có một tinh thể tí hon đang rung. Mỗi giây nó rung bao nhiêu lần?"
+    },
+    "choices": [
+      {
+        "en": "About 10 times",
+        "vi": "Khoảng 10 lần"
+      },
+      {
+        "en": "About 300 times",
+        "vi": "Khoảng 300 lần"
+      },
+      {
+        "en": "Over 32,000 times",
+        "vi": "Hơn 32.000 lần"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It is exactly 32,768 times. The watch counts them all, and then the second hand moves one step.",
+      "vi": "Chính xác là 32.768 lần. Đồng hồ đếm đủ chừng ấy rồi kim giây mới nhích một bước."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Many watches have a secret helper inside. It is a tiny crystal of quartz, a clear stone.\n\nThe crystal is cut like a little fork with two prongs. The battery gives it a bit of electricity. Then the prongs shake to and fro, super fast and very evenly.\n\nThey shake 32,768 times every second! That is so fast that you cannot see or hear it.\n\nA chip in the watch counts the shakes. When it gets to 32,768, one second is over. Tick! The second hand jumps ahead.",
+      "explorer": "Quartz is one of the most common minerals on Earth. The sand on many beaches is mostly made of it. But it has a surprising talent. If you bend a quartz crystal, it makes a little electricity. And if you give it electricity, it bends!\n\nWatchmakers use both. A battery makes the crystal tremble, and the trembling sends back electric pulses with a perfectly steady beat.\n\nIn most watches the crystal looks like a tiny tuning fork, only a few millimeters long. It beats 32,768 times a second. That number was not chosen by chance. Halve it 15 times and you get exactly 1. So a simple chip can turn the fast beat into one tick per second.\n\nThe first quartz clock was built in 1927. The first quartz watch went on sale in Tokyo on Christmas Day in 1969. It cost as much as a car!",
+      "adult": "Every clock needs something that repeats itself evenly, and something that counts. In a grandfather clock, a pendulum does the first job. In a quartz watch, it is a sliver of crystal that swings 32,768 times a second, nearly three billion times a day.\n\nThe brothers Jacques and Pierre Curie discovered the effect behind it in 1880. They pressed on certain crystals, among them quartz and even cane sugar, and measured an electric charge. Soon after, they showed that it also works the other way round.\n\nAt first this was a curiosity for laboratories. Then radio stations needed something to keep them on their wavelength, and quartz did it well. In 1927 engineers at Bell Laboratories in the United States built a clock around such a crystal. It took more than forty years to shrink the idea to the size of a wrist. The Seiko Astron of 1969 cost 450,000 yen, about as much as a medium-sized car. A hundred were sold in the first week.\n\nToday a cheap quartz watch is typically off by up to 15 seconds in a month, better than most mechanical ones. It helps if you wear it. The crystal is made to be at its best close to body warmth, and your wrist keeps it at an even temperature.\n\nAnd why does the second hand jump instead of gliding? Each step costs power. One a second saves the battery.",
+      "deep_dive": "Why does quartz of all things respond to electricity? In its crystal, silicon and oxygen atoms are arranged in spirals without a center of symmetry. The silicon carries some positive charge and the oxygen some negative. Press the crystal, and the two kinds of charge are shifted by slightly different amounts. One side becomes positive and the other negative. This is called the piezoelectric effect.\n\nA crystal, like a bell, has its own favorite tone. It depends on the shape and size. A small circuit feeds the vibration at just the right moments, and the crystal in turn sets the rhythm of the circuit. Because quartz loses very little energy as it swings, it holds its tone with great purity.\n\nThe number 32,768 is a compromise. A slower crystal would be too large for a watch, and we could hear it whine. A faster one would drain the battery. It also had to be a power of two, because the chip divides the beat by two again and again, 15 times in a row.\n\nNo crystal comes out perfect. Many makers therefore use a trick. They let the crystal run slightly too fast on purpose. The factory compares each watch with an exact clock and programs the chip to leave out a few beats at regular intervals.\n\nQuartz clocks were good enough to serve as the official time standard of the United States until the 1960s. In the laboratory they were wrong by only about three seconds in a year. But every crystal is a little different, and it ages. For something better, people had to turn to things that are all exactly alike: atoms."
+    },
+    "vi": {
+      "kids": "Nhiều chiếc đồng hồ có một người giúp việc bí mật ở bên trong. Đó là một tinh thể thạch anh tí hon, một loại đá trong suốt.\n\nTinh thể được cắt giống chiếc nĩa nhỏ có hai nhánh. Pin truyền cho nó một chút điện. Thế là hai nhánh rung qua rung lại, cực nhanh và rất đều.\n\nChúng rung 32.768 lần mỗi giây! Nhanh đến mức bạn không nhìn thấy, cũng chẳng nghe thấy.\n\nMột con chip trong đồng hồ đếm số lần rung. Đếm đến 32.768 là vừa hết một giây. Tích! Kim giây nhảy lên một bước.",
+      "explorer": "Thạch anh là một trong những khoáng vật phổ biến nhất trên Trái Đất. Phần lớn cát ở nhiều bãi biển là thạch anh. Nhưng nó có một tài lẻ đáng ngạc nhiên. Nếu ta uốn cong một tinh thể thạch anh, nó sinh ra một chút điện. Còn nếu cho điện vào, nó lại cong đi!\n\nNgười làm đồng hồ dùng cả hai điều ấy. Pin làm tinh thể rung, và khi rung, tinh thể gửi trả lại những xung điện với nhịp hoàn toàn đều đặn.\n\nTrong phần lớn đồng hồ, tinh thể trông như một chiếc âm thoa tí hon, chỉ dài vài milimét. Nó đập 32.768 nhịp mỗi giây. Con số này không phải chọn bừa. Chia đôi nó 15 lần, ta được đúng 1. Nhờ vậy, một con chip đơn giản cũng biến được nhịp cực nhanh ấy thành mỗi giây một tiếng tích.\n\nChiếc đồng hồ thạch anh đầu tiên được chế tạo năm 1927. Chiếc đồng hồ đeo tay thạch anh đầu tiên được bán ở Tokyo đúng ngày Giáng sinh năm 1969. Giá của nó bằng cả một chiếc ô tô!",
+      "adult": "Đồng hồ nào cũng cần một thứ lặp lại đều đặn và một thứ để đếm. Ở đồng hồ quả lắc, con lắc làm việc thứ nhất. Ở đồng hồ thạch anh, đó là một mẩu tinh thể mảnh dao động 32.768 lần mỗi giây, gần ba tỉ lần mỗi ngày.\n\nHai anh em Jacques và Pierre Curie phát hiện ra hiệu ứng đằng sau nó vào năm 1880. Họ ép lên một số tinh thể, trong đó có thạch anh và cả đường mía, rồi đo được điện tích. Ít lâu sau, họ chứng minh rằng chiều ngược lại cũng đúng.\n\nLúc đầu, đây chỉ là chuyện lạ trong phòng thí nghiệm. Rồi các đài phát thanh cần một thứ giữ cho họ đúng bước sóng của mình, và thạch anh làm việc đó rất tốt. Năm 1927, các kĩ sư của Phòng thí nghiệm Bell ở Mỹ chế tạo một chiếc đồng hồ dựa trên loại tinh thể này. Phải mất hơn bốn mươi năm mới thu nhỏ được ý tưởng ấy cho vừa cổ tay. Chiếc Seiko Astron năm 1969 có giá 450.000 yên, ngang một chiếc ô tô cỡ trung. Một trăm chiếc được bán ngay trong tuần đầu.\n\nNgày nay, một chiếc đồng hồ thạch anh rẻ tiền thường chỉ sai tối đa 15 giây mỗi tháng, tốt hơn phần lớn đồng hồ cơ. Bạn đeo nó thường xuyên thì càng tốt. Tinh thể được chế tạo để chạy chuẩn nhất ở gần nhiệt độ cơ thể, và cổ tay bạn giữ cho nó ấm đều.\n\nThế sao kim giây lại nhảy từng bước chứ không lướt đi? Vì mỗi bước đều tốn điện. Mỗi giây một bước thì đỡ hao pin.",
+      "deep_dive": "Vì sao lại chính là thạch anh phản ứng với điện? Trong tinh thể của nó, các nguyên tử silicon và oxygen xếp thành những đường xoắn ốc không có tâm đối xứng. Silicon mang một phần điện tích dương, oxygen mang một phần điện tích âm. Khi ép tinh thể, hai loại điện tích dịch chuyển những khoảng hơi khác nhau. Một mặt trở nên dương, mặt kia trở nên âm. Đó gọi là hiệu ứng áp điện.\n\nGiống như chuông, mỗi tinh thể có một âm riêng mà nó ưa thích. Âm ấy phụ thuộc vào hình dạng và kích thước. Một mạch điện nhỏ tiếp sức cho dao động vào đúng thời điểm, còn tinh thể lại quyết định nhịp của mạch điện. Vì thạch anh mất rất ít năng lượng khi dao động nên nó giữ âm của mình vô cùng chuẩn.\n\nCon số 32.768 là một sự dung hòa. Tinh thể chậm hơn sẽ quá to so với chiếc đồng hồ, và ta sẽ nghe thấy nó rít lên. Tinh thể nhanh hơn thì làm hao pin. Ngoài ra, con số ấy phải là một lũy thừa của hai, vì con chip chia đôi nhịp hết lần này đến lần khác, liền 15 lần.\n\nKhông tinh thể nào làm ra đã hoàn hảo. Vì vậy nhiều nhà sản xuất dùng một mẹo. Họ cố ý để tinh thể chạy hơi nhanh. Nhà máy so từng chiếc với một đồng hồ chính xác, rồi lập trình cho chip bỏ bớt vài nhịp sau những khoảng thời gian đều nhau.\n\nĐồng hồ thạch anh đủ tốt để làm chuẩn thời gian chính thức của Mỹ cho đến những năm 1960. Trong phòng thí nghiệm, chúng chỉ sai khoảng ba giây mỗi năm. Nhưng mỗi tinh thể đều hơi khác nhau và đều già đi. Muốn có thứ tốt hơn, con người phải tìm đến những vật giống hệt nhau: nguyên tử."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first quartz watch went on sale on Christmas Day in 1969. It cost as much as a car!",
+    "vi": "Chiếc đồng hồ đeo tay thạch anh đầu tiên được bán đúng ngày Giáng sinh năm 1969. Giá của nó bằng cả một chiếc ô tô!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "quartz",
+        "vi": "thạch anh"
+      },
+      "meaning": {
+        "en": "A hard, often clear stone that is also found in sand.",
+        "vi": "Loại đá cứng, thường trong suốt, có cả trong cát."
+      }
+    },
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid thing whose tiny parts are lined up in a neat pattern.",
+        "vi": "Vật rắn có các hạt nhỏ li ti xếp theo trật tự đều đặn."
+      }
+    },
+    {
+      "term": {
+        "en": "battery",
+        "vi": "pin"
+      },
+      "meaning": {
+        "en": "A small store of electricity.",
+        "vi": "Vật nhỏ dự trữ điện."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What shape is the crystal in most quartz watches?",
+        "vi": "Tinh thể trong phần lớn đồng hồ thạch anh có hình gì?"
+      },
+      "choices": [
+        {
+          "en": "A fork with two prongs",
+          "vi": "Chiếc nĩa có hai nhánh"
+        },
+        {
+          "en": "A ball with a hole in it",
+          "vi": "Quả cầu có lỗ ở giữa"
+        },
+        {
+          "en": "A star with five points",
+          "vi": "Ngôi sao năm cánh"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Its two prongs shake to and fro very evenly.",
+        "vi": "Hai nhánh của nó rung qua rung lại rất đều."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the chip in the watch do?",
+        "vi": "Con chip trong đồng hồ làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It warms up the battery",
+          "vi": "Làm ấm pin"
+        },
+        {
+          "en": "It counts the shakes",
+          "vi": "Đếm số lần rung"
+        },
+        {
+          "en": "It polishes the crystal",
+          "vi": "Đánh bóng tinh thể"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "After 32,768 shakes it knows that one second has passed.",
+        "vi": "Sau 32.768 lần rung, nó biết một giây đã trôi qua."
+      }
+    }
+  ],
+  "related": [
+    "how-pendulums-keep-time",
+    "how-atomic-clocks-work",
+    "how-batteries-work",
+    "how-touchscreens-feel-your-finger"
+  ],
+  "sources": [
+    {
+      "title": "NIST: A Walk Through Time",
+      "url": "https://www.nist.gov/node/446006"
+    },
+    {
+      "title": "NIST: Clocks from pendulums to atoms",
+      "url": "https://www.nist.gov/node/1559476"
+    },
+    {
+      "title": "Wikipedia: Quartz clock",
+      "url": "https://en.wikipedia.org/wiki/Quartz_clock"
+    },
+    {
+      "title": "Wikipedia: Crystal oscillator",
+      "url": "https://en.wikipedia.org/wiki/Crystal_oscillator"
+    },
+    {
+      "title": "Wikipedia: Piezoelectricity",
+      "url": "https://en.wikipedia.org/wiki/Piezoelectricity"
+    },
+    {
+      "title": "Wikipedia: Astron (wristwatch)",
+      "url": "https://en.wikipedia.org/wiki/Astron_(wristwatch)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Changes made for WonderLab to the fonts in this folder
+
+Both families are under the SIL Open Font License 1.1 (OFL-Baloo2.txt and
+OFL-Nunito.txt) and so are these modified versions. Neither declares a Reserved
+Font Name. apps/mobile/scripts/cut-fonts.py makes the files.
+
+Baloo 2, version 1.700, https://github.com/EkType/Baloo2
+Nunito, version 3.602, https://github.com/googlefonts/nunito
+
+2026-12-25
+- Fixed the variable fonts at one weight per file: Baloo 2 at 700 and 800,
+  Nunito at 500 and 700.
+- Kept only the Latin and Vietnamese letters, and removed the hinting.
+- Baloo 2: made the space and the no-break space 30 percent wider, from 200 to
+  260 units, so that short Vietnamese words do not run together.

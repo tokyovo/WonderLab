@@ -1,0 +1,203 @@
+{
+  "slug": "how-braille-is-read",
+  "category": "human_body",
+  "color": "earth",
+  "icon": "⠃",
+  "title": {
+    "en": "How braille is read",
+    "vi": "Chữ nổi được đọc như thế nào?"
+  },
+  "hook": {
+    "en": "Six little dots are enough for every book in the world. A boy of 15 worked it out.",
+    "vi": "Sáu chấm nhỏ là đủ cho mọi cuốn sách trên đời. Một cậu bé 15 tuổi đã nghĩ ra."
+  },
+  "search": {
+    "en": [
+      "blind",
+      "dots",
+      "fingertips",
+      "touch",
+      "reading",
+      "Louis Braille",
+      "alphabet"
+    ],
+    "vi": [
+      "người mù",
+      "khiếm thị",
+      "chữ braille",
+      "chấm nổi",
+      "đầu ngón tay",
+      "đọc sách",
+      "Louis Braille"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a fingertip gliding over raised dots. The seven groups of dots spell the word braille",
+      "vi": "Hình vẽ đầu ngón tay lướt trên các chấm nổi. Bảy nhóm chấm ghép thành chữ braille"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Braille letters are made of raised dots. How many dots does one letter have at most?",
+      "vi": "Chữ nổi ghép từ các chấm nhô lên. Một chữ cái có nhiều nhất mấy chấm?"
+    },
+    "choices": [
+      {
+        "en": "Forty",
+        "vi": "Bốn mươi"
+      },
+      {
+        "en": "Fifteen",
+        "vi": "Mười lăm"
+      },
+      {
+        "en": "Six",
+        "vi": "Sáu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Six dots fit under a fingertip. That is why you can feel a whole letter with one touch.",
+      "vi": "Sáu chấm nằm gọn dưới đầu ngón tay. Nhờ vậy, chỉ chạm một lần là nhận ra cả chữ cái."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Can you read in the dark, under your blanket? If you know braille, you can!\n\nBraille is made of little bumps on paper. You do not look at them. You glide over them with your fingertip. One dot is an A. Two dots, one above the other, are a B.\n\nMany blind people read this way. They read stories, letters and even music.\n\nLouis Braille worked it out in France, about 200 years ago. He was blind himself, and he was only 15 years old. That is why it is called braille.",
+      "explorer": "Look at a domino with a six on it: two columns with three dots each. That is the basic pattern of braille. For every letter, some of the dots are raised and the others are left out. This gives 63 different patterns, enough for letters, numbers, punctuation and music.\n\nEach pattern is no bigger than a fingertip. Readers do not press on it. They move lightly along the line. Skilled readers take in about ten letters a second!\n\nVietnamese has its own braille as well. The marks that show the tone, such as those in \"à\" and \"ả,\" get their own pattern. It comes right before the vowel.\n\nToday, braille is not found only on paper. Some devices connect to a phone or a computer. Little pins rise and sink, and a new line appears under the fingers.",
+      "adult": "Louis Braille was three when he hurt his eye with a tool in his father's workshop. The wound became infected, and at five he was blind. He was a bright boy, and at ten he was allowed to attend a school for blind children in Paris. The books there had ordinary letters pressed into thick paper. Tracing them with a finger took forever.\n\nThen the school was introduced to another idea. Charles Barbier had invented a script of raised dots, with up to twelve for each sound. Louis liked the dots but found the system too complicated. A fingertip cannot feel twelve dots at once. He tinkered for years, cut the number to six and gave each letter its own pattern. By 1824, at the age of 15, he had essentially finished.\n\nHis fellow pupils loved it. Now they could not only read, but also write by themselves. The school took longer to be convinced. It officially adopted the script in 1854, two years after its inventor had died.\n\nDo we still need braille, now that phones can read aloud? Yes. If you only listen, you do not learn how a word is spelled or where a comma goes. Children who learn braille early have better chances at school and at work later. It is simply their way of reading and writing, and sighted friends and family can learn it, too.",
+      "deep_dive": "What happens in the brain when a finger reads? The signals from the fingertip first reach the area for touch, as expected. But in people who have been blind since childhood, an area at the back of the head lights up in the scanner as well. In sighted people, it processes what the eyes see.\n\nIs it really needed for reading, or is it just humming along? A sad case gave a clue. A woman who had been blind from birth and read braille very well had a stroke that damaged this very area on both sides. Afterwards, she could still feel things with her fingers as before. But she could no longer read braille.\n\nFor a long time, researchers thought that such a change was possible only in people who cannot see. In 2016, a team in Poland tested this. Twenty-nine sighted adults, most of them teachers or students working with blind people, learned to read braille by touch for nine months. They managed about six words a minute on average, which is a slow start. Yet even in them, a part of the brain that normally recognizes written words had joined in. When the researchers briefly disturbed this area with a magnetic pulse, the participants made more mistakes.\n\nSo perhaps this area is not so much for seeing as for reading, no matter which sense delivers the letters.\n\nAnd do blind people have more sensitive fingers? One study compared 57 blind and 89 sighted people. A single light tap was felt equally well by both groups. The difference showed when several touches followed each other very quickly. People who had been blind from birth and read braille could keep them apart better. That is just what is needed when ten letters a second run under a fingertip. The study suggests that it is not the skin that is special, but the speed at which the brain sorts out what it feels."
+    },
+    "vi": {
+      "kids": "Bạn có đọc sách được trong bóng tối, dưới tấm chăn không? Nếu biết chữ nổi thì được!\n\nChữ nổi gồm những chấm nhỏ nhô lên trên giấy. Bạn không nhìn chúng. Bạn lướt đầu ngón tay lên trên. Một chấm là chữ A. Hai chấm, chấm này trên chấm kia, là chữ B.\n\nNhiều người mù đọc theo cách này. Họ đọc truyện, đọc thư và cả bản nhạc.\n\nLouis Braille nghĩ ra nó ở nước Pháp, khoảng 200 năm trước. Ông cũng bị mù, và khi ấy mới 15 tuổi. Vì thế người ta gọi nó là chữ braille.",
+      "explorer": "Bạn hãy nhìn một quân đô-mi-nô có mặt sáu chấm: hai cột, mỗi cột ba chấm. Đó là khuôn cơ bản của chữ nổi. Với mỗi chữ cái, một số chấm nhô lên, số còn lại bỏ trống. Như vậy có 63 mẫu khác nhau, đủ cho chữ cái, chữ số, dấu câu và cả nốt nhạc.\n\nMỗi mẫu không to hơn đầu ngón tay. Người đọc không ấn mạnh. Họ lướt nhẹ dọc theo dòng. Người đọc giỏi nhận ra khoảng mười chữ cái mỗi giây!\n\nTiếng Việt cũng có chữ nổi riêng. Các dấu thanh, như trong \"à\" và \"ả\", có mẫu chấm của mình. Mẫu ấy đứng ngay trước nguyên âm.\n\nNgày nay chữ nổi không chỉ có trên giấy. Có những thiết bị nối với điện thoại hay máy tính. Các chốt nhỏ nhô lên rồi hạ xuống, và một dòng mới hiện ra dưới ngón tay.",
+      "adult": "Louis Braille lên ba khi bị một dụng cụ trong xưởng của cha làm bị thương ở mắt. Vết thương nhiễm trùng, và đến năm tuổi thì cậu mù hẳn. Cậu rất sáng dạ, nên mười tuổi được vào học một trường dành cho trẻ mù ở Paris. Sách ở đó in chữ cái thông thường dập nổi trên giấy dày. Dò từng chữ bằng ngón tay thì lâu vô cùng.\n\nRồi nhà trường được giới thiệu một ý tưởng khác. Charles Barbier đã nghĩ ra lối viết bằng chấm nổi, mỗi âm có tới mười hai chấm. Louis thích các chấm nhưng thấy cách này quá phức tạp. Đầu ngón tay không thể cảm nhận mười hai chấm cùng lúc. Cậu mày mò nhiều năm, giảm xuống còn sáu chấm và cho mỗi chữ cái một mẫu riêng. Đến năm 1824, ở tuổi 15, cậu về cơ bản đã hoàn thành.\n\nBạn học của cậu rất thích. Giờ đây họ không chỉ đọc mà còn tự viết được. Nhà trường thì mất nhiều thời gian hơn mới bị thuyết phục. Đến năm 1854, hai năm sau khi người phát minh qua đời, trường mới chính thức dùng lối chữ này.\n\nĐiện thoại nay biết đọc thành tiếng, vậy còn cần chữ nổi không? Có. Nếu chỉ nghe, ta không học được một từ viết thế nào hay dấu phẩy đặt ở đâu. Trẻ học chữ nổi từ sớm có nhiều cơ hội hơn ở trường và khi đi làm sau này. Đó đơn giản là cách đọc và viết của các em, và người thân, bạn bè sáng mắt cũng có thể học.",
+      "deep_dive": "Chuyện gì xảy ra trong não khi ngón tay đọc chữ? Tín hiệu từ đầu ngón tay trước hết đến vùng xúc giác, đúng như ta nghĩ. Nhưng ở những người mù từ nhỏ, một vùng phía sau đầu cũng sáng lên trên máy quét. Ở người sáng mắt, vùng này xử lý những gì mắt thấy.\n\nNó có thật sự cần cho việc đọc không, hay chỉ hoạt động theo thôi? Một trường hợp đáng buồn cho ta gợi ý. Một phụ nữ mù từ lúc sinh ra và đọc chữ nổi rất giỏi bị đột quỵ, làm tổn thương đúng vùng này ở cả hai bên. Sau đó, bà vẫn cảm nhận được đồ vật bằng ngón tay như trước. Nhưng bà không còn đọc được chữ nổi nữa.\n\nSuốt một thời gian dài, các nhà nghiên cứu nghĩ rằng sự thay đổi như vậy chỉ có ở người không nhìn thấy. Năm 2016, một nhóm ở Ba Lan kiểm tra điều này. Hai mươi chín người lớn sáng mắt, phần lớn là giáo viên hoặc sinh viên ngành giáo dục người mù, học đọc chữ nổi bằng tay trong chín tháng. Trung bình họ đọc được khoảng sáu từ mỗi phút, một khởi đầu chậm. Vậy mà ngay ở họ, một phần não vốn nhận ra chữ viết cũng đã tham gia. Khi các nhà nghiên cứu làm nhiễu vùng này trong chốc lát bằng xung từ, người tham gia mắc nhiều lỗi hơn.\n\nVậy có lẽ vùng này không hẳn để nhìn mà để đọc, bất kể giác quan nào đưa chữ đến.\n\nCòn ngón tay người mù có nhạy hơn không? Một nghiên cứu so sánh 57 người mù với 89 người sáng mắt. Một cú chạm nhẹ đơn lẻ thì hai nhóm cảm nhận như nhau. Khác biệt lộ ra khi nhiều cú chạm nối tiếp nhau rất nhanh. Những người mù bẩm sinh và đọc chữ nổi tách chúng ra tốt hơn. Đó đúng là điều cần có khi mười chữ cái mỗi giây chạy dưới đầu ngón tay. Nghiên cứu này gợi ý rằng điều đặc biệt không nằm ở làn da, mà ở tốc độ não sắp xếp những gì nó cảm thấy."
+    }
+  },
+  "didYouKnow": {
+    "en": "There is braille for music, too. Louis Braille himself played the organ and the cello.",
+    "vi": "Cũng có chữ nổi cho âm nhạc. Chính Louis Braille chơi đàn organ và đàn cello."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "braille",
+        "vi": "chữ nổi"
+      },
+      "meaning": {
+        "en": "Writing made of small raised dots that you read by touch.",
+        "vi": "Loại chữ gồm các chấm nhỏ nhô lên, đọc bằng cách sờ."
+      }
+    },
+    {
+      "term": {
+        "en": "blind",
+        "vi": "mù"
+      },
+      "meaning": {
+        "en": "Not able to see, or able to see only very little.",
+        "vi": "Không nhìn thấy, hoặc chỉ nhìn thấy rất ít."
+      }
+    },
+    {
+      "term": {
+        "en": "fingertip",
+        "vi": "đầu ngón tay"
+      },
+      "meaning": {
+        "en": "The very end of your finger.",
+        "vi": "Phần tận cùng của ngón tay."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How do you read braille?",
+        "vi": "Người ta đọc chữ nổi bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "By feeling dots with a fingertip",
+          "vi": "Sờ các chấm bằng đầu ngón tay"
+        },
+        {
+          "en": "By holding the paper up to the light",
+          "vi": "Giơ tờ giấy lên trước ánh sáng"
+        },
+        {
+          "en": "By listening to the paper rustle",
+          "vi": "Nghe tiếng giấy sột soạt"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The dots stick out of the paper a little, so fingers can feel them.",
+        "vi": "Các chấm nhô lên khỏi giấy một chút nên ngón tay sờ thấy."
+      }
+    },
+    {
+      "question": {
+        "en": "Who worked out braille?",
+        "vi": "Ai đã nghĩ ra chữ nổi?"
+      },
+      "choices": [
+        {
+          "en": "An old king who loved puzzles",
+          "vi": "Một ông vua già mê câu đố"
+        },
+        {
+          "en": "A blind boy of fifteen",
+          "vi": "Một cậu bé mù mười lăm tuổi"
+        },
+        {
+          "en": "A bookseller with too many books",
+          "vi": "Một người bán sách có quá nhiều sách"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "His name was Louis Braille, and he went to school in Paris.",
+        "vi": "Cậu tên là Louis Braille và học ở Paris."
+      }
+    }
+  ],
+  "related": [
+    "how-sign-languages-work",
+    "how-your-eyes-see",
+    "what-is-your-blind-spot"
+  ],
+  "sources": [
+    {
+      "title": "RNIB: The invention of braille",
+      "url": "https://www.rnib.org.uk/braille-and-other-tactile-codes-portal-braille-past-present-and-future/invention-braille"
+    },
+    {
+      "title": "Siuda-Krzywicka and others 2016: Sighted braille readers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4805536/"
+    },
+    {
+      "title": "Bhattacharjee and others 2010: Fast touch in braille readers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3449316/"
+    },
+    {
+      "title": "Hamilton and others 2000: Braille after a stroke",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10674462/"
+    },
+    {
+      "title": "Wikipedia: Louis Braille",
+      "url": "https://en.wikipedia.org/wiki/Louis_Braille"
+    },
+    {
+      "title": "Wikipedia: Braille",
+      "url": "https://en.wikipedia.org/wiki/Braille"
+    },
+    {
+      "title": "Wikipedia: Vietnamese Braille",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese_Braille"
+    }
+  ]
+}

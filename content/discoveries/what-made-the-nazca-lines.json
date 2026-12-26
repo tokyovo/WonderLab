@@ -1,0 +1,195 @@
+{
+  "slug": "what-made-the-nazca-lines",
+  "category": "strange",
+  "color": "ember",
+  "icon": "🐒",
+  "title": {
+    "en": "What made the Nazca Lines?",
+    "vi": "Ai vẽ những đường Nazca?"
+  },
+  "hook": {
+    "en": "A monkey, a spider and a hummingbird lie drawn in a desert, each bigger than a house.",
+    "vi": "Con khỉ, con nhện, con chim ruồi được vẽ trên sa mạc, con nào cũng to hơn ngôi nhà."
+  },
+  "search": {
+    "en": [
+      "Peru",
+      "desert",
+      "giant drawing",
+      "hummingbird",
+      "spider",
+      "monkey",
+      "mystery"
+    ],
+    "vi": [
+      "Peru",
+      "sa mạc",
+      "hình vẽ khổng lồ",
+      "chim ruồi",
+      "con nhện",
+      "con khỉ",
+      "bí ẩn"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A giant hummingbird drawn in pale lines on brown desert ground, seen from above",
+      "vi": "Con chim ruồi khổng lồ vẽ bằng những vệt sáng màu trên nền sa mạc nâu, nhìn từ trên cao"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How did people draw such big pictures in the desert?",
+      "vi": "Người xưa vẽ những hình khổng lồ trên sa mạc bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "They poured white paint",
+        "vi": "Họ đổ sơn trắng"
+      },
+      {
+        "en": "They moved dark stones",
+        "vi": "Họ dọn đá sẫm màu"
+      },
+      {
+        "en": "They planted long hedges",
+        "vi": "Họ trồng hàng rào dài"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Under the dark stones the ground is pale. Where people took stones away, a light line appeared.",
+      "vi": "Dưới lớp đá sẫm là đất sáng màu. Dọn đá đi, một vệt sáng hiện ra."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In a dry desert in Peru, somebody drew a monkey. It is longer than a football pitch is wide! There is a spider too, and a hummingbird.\n\nPeople made them long, long ago, about 2,000 years back. They had no planes and no paint. So how did they do it?\n\nThe desert is covered with dark stones. Under the stones, the ground is pale. The people took stones away, and a light line appeared.\n\nIt almost never rains there. That is why we can still see the lines today.",
+      "explorer": "From the ground you might walk right over it. From above it is a giant hummingbird, about 93 metres long. This is the Nazca desert in Peru, where people drew lines, shapes and animals on the earth itself.\n\nThe method was simple. Sun and air have turned the stones on top reddish brown. Clear them away, and lighter ground shows. Stakes were found at the ends of some lines, so perhaps cords kept them straight. In modern times a small team copied one of the biggest figures with simple tools. No flying machine was needed!\n\nMost were made by the Nazca people, up to about 2,000 years ago.\n\nWhy did they do it? Nobody left a note. Many researchers think that people walked along the lines in ceremonies, perhaps to ask for water in one of the driest places on Earth.\n\nNew ones keep turning up. In 2022 and 2023 a team helped by a computer found 303 more pictures.",
+      "adult": "The Nazca Lines are often sold as an unsolvable riddle. Half of the riddle was solved long ago. We know how they were made; what we still argue about is why.\n\nThe desert plain in southern Peru is covered with stones that have weathered to a rusty brown. Take them away and pale ground appears underneath. By clearing a shallow path and leaving the stones beside it, people could draw with the desert itself. Stakes found at the ends of some lines suggest that cords guided the straight ones. In 1982 an American investigator laid out a full-size copy of one of the largest figures with sticks, string and a few helpers. The dry, still climate did the rest and preserved the work.\n\nMost of it is credited to the Nazca people, who lived there from around 2,000 years ago, and some to people before them.\n\nScholars once saw a calendar in the lines, pointing to the rising and setting of the Sun. Later studies found too little evidence for that as a general rule. Today many researchers link them to ritual: people may have walked them as sacred paths, perhaps asking for water.\n\nThe count is still growing. In 2024 a Japanese team with IBM reported 303 figures found in six months with the help of artificial intelligence. Most are small, worn and close to old footpaths, and mainly show people and tamed animals.",
+      "deep_dive": "It helps to stop thinking of the Nazca Lines as one thing. The plain holds straight lines that run for kilometres, huge trapezoids, big animals drawn in outline, and hundreds of small figures that few visitors ever hear about.\n\nThe technique is shared. Surface stones carry a dark, rusty coating. Moving them exposes lighter soil. For the famous animals, workers cleared a narrow path that forms the outline. For most of the small figures they worked in relief instead, arranging areas of stone and bare ground.\n\nIn 2024 a team led by Masato Sakai of Yamagata University used this difference to ask about purpose. They trained a computer model on aerial photographs, even though only a few hundred examples were known. It proposed 47,410 spots, people narrowed these to 1,309, and walking the desert confirmed 303 new figures. That raised the number of known picture-like figures from 430 to 733.\n\nWith so many on the map, two patterns appeared. The large outline figures, 90 metres long on average, mostly show wild animals and lie close to the network of straight lines and trapezoids. The authors think whole communities made and used them for ceremonies. The small ones, about 9 metres, mostly show humans or things connected with humans, such as llamas. They lie on average 43 metres from winding trails, near enough to be seen by somebody walking past. They may have shared information between small groups.\n\nThese are interpretations, not proof. The same paper lists at least five families of ideas about the lines, from calendars to water to art.\n\nAnd the visitors from space? That story became famous in the 1960s. It explains nothing that stones, stakes and patience cannot. The pictures are not even invisible from the ground everywhere, since some can be made out from nearby hills."
+    },
+    "vi": {
+      "kids": "Trên một sa mạc khô cằn ở Peru, có ai đó đã vẽ một con khỉ. Nó dài hơn cả chiều ngang sân bóng đá! Ở đó còn có con nhện và con chim ruồi nữa.\n\nNgười ta vẽ chúng từ rất lâu rồi, khoảng 2.000 năm trước. Họ không có máy bay, cũng chẳng có sơn. Vậy họ làm thế nào?\n\nSa mạc phủ đầy đá sẫm màu. Bên dưới lớp đá, mặt đất lại sáng màu. Người xưa dọn đá đi, thế là hiện ra một vệt sáng.\n\nỞ đó gần như không bao giờ mưa. Nhờ vậy, ngày nay ta vẫn còn nhìn thấy những đường vẽ.",
+      "explorer": "Đứng dưới đất, có khi bạn bước ngang qua mà chẳng nhận ra. Nhìn từ trên cao, đó là một con chim ruồi khổng lồ dài khoảng 93 mét. Đây là sa mạc Nazca ở Peru, nơi người xưa vẽ đường thẳng, hình khối và muông thú ngay trên mặt đất.\n\nCách làm rất đơn giản. Nắng và không khí khiến lớp đá phía trên ngả màu nâu đỏ. Dọn đá đi, nền đất sáng hơn lộ ra. Ở đầu một số đường, người ta tìm thấy cọc gỗ, nên có thể người xưa đã căng dây giữa các cọc để vẽ cho thẳng. Thời nay, một nhóm nhỏ đã vẽ lại được một trong những hình lớn nhất chỉ bằng dụng cụ thô sơ. Chẳng cần đến máy bay!\n\nPhần lớn các hình là của người Nazca, có hình đã khoảng 2.000 năm tuổi.\n\nHọ vẽ để làm gì? Không ai để lại lời nhắn. Nhiều nhà nghiên cứu cho rằng người ta đi dọc theo các đường này trong nghi lễ, có lẽ để cầu nước ở một trong những nơi khô hạn nhất Trái Đất.\n\nHình mới vẫn tiếp tục được tìm ra. Trong hai năm 2022 và 2023, một nhóm nghiên cứu nhờ máy tính trợ giúp đã phát hiện thêm 303 hình.",
+      "adult": "Những đường Nazca thường được quảng cáo như một câu đố không lời giải. Thật ra một nửa câu đố đã được giải từ lâu. Ta biết chúng được làm thế nào, còn vì sao thì vẫn đang tranh luận.\n\nĐồng bằng sa mạc ở miền nam Peru phủ đầy đá đã ngả màu gỉ sắt. Nhặt đá đi thì nền đất sáng màu bên dưới hiện ra. Chỉ cần dọn một lối nông và để đá sang hai bên, người xưa đã có thể vẽ bằng chính sa mạc. Những chiếc cọc tìm thấy ở đầu vài đường cho thấy có lẽ họ căng dây để vẽ thẳng. Năm 1982, một nhà điều tra người Mỹ đã vẽ lại đúng kích thước một trong những hình lớn nhất, chỉ bằng que, dây và vài người phụ giúp. Khí hậu khô và lặng gió lo phần còn lại, giữ cho hình vẽ không bị xóa mất.\n\nPhần lớn được cho là của người Nazca, sống ở đây từ khoảng 2.000 năm trước, một số do những người đến trước họ tạo ra.\n\nTừng có học giả coi đây là bộ lịch, chỉ hướng Mặt Trời mọc và lặn. Các nghiên cứu sau đó cho thấy có quá ít bằng chứng để coi đó là quy luật chung. Ngày nay nhiều nhà nghiên cứu gắn chúng với nghi lễ: có thể người ta đi trên đó như đi trên lối thiêng, có lẽ để cầu nước.\n\nCon số vẫn đang tăng. Năm 2024, một nhóm Nhật Bản cùng IBM công bố 303 hình tìm được trong sáu tháng nhờ trí tuệ nhân tạo. Phần lớn là hình nhỏ, đã mờ, nằm gần các lối mòn cổ, chủ yếu vẽ người và vật nuôi.",
+      "deep_dive": "Muốn hiểu những đường Nazca, trước hết đừng coi chúng là một thứ duy nhất. Trên đồng bằng này có những đường thẳng chạy dài hàng kilômét, những hình thang khổng lồ, những con thú lớn vẽ bằng nét viền, và hàng trăm hình nhỏ mà ít du khách nào nghe nói tới.\n\nKỹ thuật thì giống nhau. Đá trên mặt có lớp áo sẫm màu gỉ sắt. Dời đá đi, lớp đất sáng hơn lộ ra. Với những con thú nổi tiếng, người thợ dọn một lối hẹp làm nét viền. Với phần lớn hình nhỏ, họ lại làm kiểu phù điêu, xếp xen kẽ mảng đá và mảng đất trống.\n\nNăm 2024, nhóm của Masato Sakai ở Đại học Yamagata dùng chính sự khác biệt này để tìm hiểu mục đích. Họ huấn luyện một mô hình máy tính bằng ảnh chụp từ trên không, dù chỉ có vài trăm hình mẫu. Máy đề xuất 47.410 điểm, con người lọc còn 1.309 điểm, rồi đi bộ ra sa mạc xác nhận được 303 hình mới. Nhờ đó, số hình vẽ đã biết tăng từ 430 lên 733.\n\nKhi bản đồ đã dày như vậy, hai quy luật hiện ra. Các hình viền lớn, dài trung bình 90 mét, chủ yếu vẽ thú hoang và nằm gần mạng lưới đường thẳng cùng hình thang. Các tác giả cho rằng cả cộng đồng đã cùng làm và dùng chúng trong nghi lễ. Các hình nhỏ, khoảng 9 mét, chủ yếu vẽ người hoặc những thứ gắn với con người như lạc đà không bướu. Chúng cách các lối mòn quanh co trung bình 43 mét, đủ gần để người đi ngang nhìn thấy. Có lẽ chúng dùng để chia sẻ thông tin giữa các nhóm nhỏ.\n\nĐây là cách diễn giải chứ chưa phải bằng chứng chắc chắn. Chính bài báo ấy liệt kê ít nhất năm nhóm ý kiến về các đường vẽ, từ lịch, nước cho đến nghệ thuật.\n\nThế còn người ngoài hành tinh? Chuyện này nổi tiếng từ thập niên 1960. Nó chẳng giải thích thêm được điều gì mà đá, cọc và lòng kiên nhẫn không làm nổi. Hơn nữa, không phải hình nào cũng vô hình khi đứng dưới đất, vì một số hình có thể nhìn thấy từ những ngọn đồi gần đó."
+    }
+  },
+  "didYouKnow": {
+    "en": "Computers now help to find Nazca pictures. In 2024 scientists reported 303 new ones. Many are small, faint and close to old footpaths, and show people or animals.",
+    "vi": "Ngày nay máy tính cũng giúp tìm hình Nazca. Năm 2024, các nhà khoa học công bố 303 hình mới. Nhiều hình nhỏ, mờ, nằm gần lối mòn cổ, vẽ người hoặc con vật."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "geoglyph",
+        "vi": "hình vẽ trên đất"
+      },
+      "meaning": {
+        "en": "A big picture or line made on the ground with stones or earth.",
+        "vi": "Hình hoặc đường nét lớn được tạo trên mặt đất bằng đá hoặc đất."
+      }
+    },
+    {
+      "term": {
+        "en": "ritual",
+        "vi": "nghi lễ"
+      },
+      "meaning": {
+        "en": "Things people do in a special order for a belief or a celebration.",
+        "vi": "Những việc làm theo trình tự riêng vì niềm tin hoặc dịp lễ."
+      }
+    },
+    {
+      "term": {
+        "en": "trapezoid",
+        "vi": "hình thang"
+      },
+      "meaning": {
+        "en": "A shape with four sides, two of them running side by side.",
+        "vi": "Hình có bốn cạnh, trong đó có hai cạnh song song với nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why can we still see the lines today?",
+        "vi": "Vì sao ngày nay ta vẫn thấy các đường vẽ?"
+      },
+      "choices": [
+        {
+          "en": "They glow in the dark",
+          "vi": "Chúng phát sáng ban đêm"
+        },
+        {
+          "en": "They are under glass",
+          "vi": "Chúng nằm dưới kính"
+        },
+        {
+          "en": "It almost never rains",
+          "vi": "Ở đó hầu như không mưa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Rain would wash the lines away, but this desert is very dry.",
+        "vi": "Mưa sẽ xóa mất đường vẽ, nhưng sa mạc này rất khô."
+      }
+    },
+    {
+      "question": {
+        "en": "What helped scientists find 303 more pictures?",
+        "vi": "Nhờ đâu các nhà khoa học tìm thêm được 303 hình?"
+      },
+      "choices": [
+        {
+          "en": "Computers",
+          "vi": "Máy tính"
+        },
+        {
+          "en": "Trained dogs",
+          "vi": "Chó nghiệp vụ"
+        },
+        {
+          "en": "An old treasure map",
+          "vi": "Bản đồ kho báu cổ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "A computer picked likely spots in photos from above. Then people walked there to check.",
+        "vi": "Máy tính chọn những chỗ đáng ngờ trên ảnh chụp từ cao. Sau đó người ta đi bộ đến kiểm tra."
+      }
+    }
+  ],
+  "related": [
+    "how-machu-picchu-was-built",
+    "great-pyramid",
+    "how-stones-sail-across-the-desert"
+  ],
+  "sources": [
+    {
+      "title": "PNAS, 2024: AI-accelerated Nazca survey",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208"
+    },
+    {
+      "title": "National Geographic: Nasca lines",
+      "url": "https://www.nationalgeographic.com/history/article/nasca-lines"
+    },
+    {
+      "title": "Popular Science: The Nazca lines are ingenious",
+      "url": "https://www.popsci.com/story/science/nazca-lines-theory/"
+    },
+    {
+      "title": "Wikipedia: Nazca lines",
+      "url": "https://en.wikipedia.org/wiki/Nazca_lines"
+    },
+    {
+      "title": "Science Frontiers, 1983: a full-size copy of the Nazca condor",
+      "url": "https://science-frontiers.com/sf028/sf028p02.htm"
+    }
+  ]
+}

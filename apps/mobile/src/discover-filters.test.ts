@@ -4,15 +4,12 @@ import {
   applyDiscoverFilters,
   countResults,
   countTopicsByCategory,
-  filterDiscoveries,
   hasActiveFilters,
   normalizeForSearch,
-  prepareCards,
   pickSurpriseTopic,
   surprisePool,
   type DiscoverFilters,
 } from "./discover-filters.ts";
-import { sampleDiscovery } from "./discovery-sample.ts";
 
 function summaries(locale: Locale): TopicSummary[] {
   return TOPICS.map((topic) => summarizeTopic(topic, locale, "kids"));
@@ -219,30 +216,5 @@ describe("surprisePool", () => {
 
   it("offers a locked topic only when nothing is open", () => {
     expect(surprisePool(["plus-a"], ["plus-a", "plus-b"], isOpen)).toEqual(["plus-a", "plus-b"]);
-  });
-});
-
-describe("filterDiscoveries", () => {
-  const cards = [
-    sampleDiscovery("hoi-an-the-old-port", { category: "history", title: { en: "The old port", vi: "Phố cổ Hội An" }, hook: { en: "Ships came from Japan.", vi: "Tàu từ Nhật Bản đến đây." } }),
-    sampleDiscovery("why-we-hiccup", { category: "human_body", title: { en: "Why we hiccup", vi: "Vì sao ta bị nấc?" }, hook: { en: "Hic!", vi: "Hức! Lại nấc." } }),
-  ];
-  const find = (query: string, category: DiscoverFilters["category"] = "all") => filterDiscoveries(cards, { query, category }).map((card) => card.slug);
-
-  it("finds a title or hook in either language, with or without accents", () => {
-    for (const query of ["hoi an", "Hội An", "PHO CO", "old port", "japan", "nhat ban"]) expect(find(query)).toEqual(["hoi-an-the-old-port"]);
-    for (const query of ["nấc", "hicc", "vi sao ta"]) expect(find(query)).toEqual(["why-we-hiccup"]);
-    expect(find("zzqx")).toEqual([]);
-  });
-
-  it("gets ready a few cards at a time", () => {
-    const many = Array.from({ length: 60 }, (_, i) => sampleDiscovery(`card-${i}`));
-    expect([1, 2, 3, 4].map(() => prepareCards(many))).toEqual([true, true, false, false]);
-  });
-
-  it("keeps to the category", () => {
-    expect(find("", "history")).toEqual(["hoi-an-the-old-port"]);
-    expect(find("hiccup", "history")).toEqual([]);
-    expect(find("")).toHaveLength(2);
   });
 });

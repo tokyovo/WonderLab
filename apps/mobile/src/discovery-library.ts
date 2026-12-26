@@ -26,6 +26,8 @@ export type LibraryState = {
   readonly server: "unknown" | "reached" | "unreachable";
   readonly asking: boolean;
   readonly saved: ReadonlySet<string>;
+  // Every one that was ever opened on this phone, also when it had to make room.
+  readonly opened: ReadonlySet<string>;
 };
 
 export type OpenedDiscovery =
@@ -41,6 +43,9 @@ export type DiscoveryLibrary = {
   refresh(): Promise<void>;
   // Shows a saved copy at once, then whatever is newer. Never rejects.
   open(slug: string, show: (opened: OpenedDiscovery) => void): Promise<void>;
+  // What a card may show: the photo of a saved one, when it is on the phone.
+  // Null for our drawings too, because those give the guess away.
+  photo(slug: string): Promise<string | null>;
 };
 
 // No slug has an underscore, so these can't meet an item's files.
@@ -90,7 +95,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
   maxBytes?: number;
   now?: () => number;
 }): DiscoveryLibrary {
-  let state: LibraryState = { list: null, server: "unknown", asking: false, saved: new Set() };
+  let state: LibraryState = { list: null, server: "unknown", asking: false, saved: new Set(), opened: new Set() };
   let tag: string | null = null;
   // Oldest first.
   let opened: readonly string[] = [];
@@ -123,7 +128,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
       tag = parsed?.whole && typeof sent === "string" ? sent : null;
       opened = Array.isArray(order) ? order.filter((slug): slug is string => typeof slug === "string") : [];
       const saved = all.flatMap(({ name }) => (name === itemFile(slugOf(name)) && isTopicSlug(slugOf(name)) ? [slugOf(name)] : []));
-      set({ list: parsed?.list ?? null, saved: new Set(saved) });
+      set({ list: parsed?.list ?? null, saved: new Set(saved), opened: new Set([...opened, ...saved]) });
     })());
   }
 
@@ -178,6 +183,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
 
   function markOpened(slug: string): Promise<unknown> {
     opened = [...opened.filter((each) => each !== slug), slug];
+    set({ opened: new Set([...state.opened, slug]) });
     return inTurn(() => files.write(OPENED, JSON.stringify(opened)));
   }
 
@@ -275,6 +281,12 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
     if (picture !== null) show({ kind: "ready", ...item, picture });
   }
 
+  async function photo(slug: string): Promise<string | null> {
+    await start();
+    const saved = await readSaved(slug);
+    return saved?.item.discovery.picture.kind === "photo" ? saved.picture : null;
+  }
+
   return {
     getState: () => state,
     subscribe(listener) {
@@ -283,5 +295,6 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
     },
     refresh,
     open,
+    photo,
   };
 }

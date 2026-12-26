@@ -1,7 +1,8 @@
 import { rightAnswerStandsOut } from "./answer-length.ts";
-import { DEPTH_LEVELS, LOCALES, isCategory, isTopicSlug, type Category, type DepthLevel, type Localized, type TopicSlug } from "./domain.ts";
+import { DEPTH_LEVELS, LOCALES, isCategory, isTopicSlug, type Category, type DepthLevel, type Locale, type Localized, type TopicSlug } from "./domain.ts";
 import type { Text } from "./labs/index.ts";
 import type { ParseError, ParseResult } from "./validate.ts";
+import { vietnameseIssues } from "./vietnamese.ts";
 import { WONDER_COLORS, type PlayQuestion, type Source, type WonderColor } from "./wonder.ts";
 
 // A Discovery is a short illustrated read with a guess and a quiz. Unlike a
@@ -16,17 +17,26 @@ export type DiscoveryPicture =
 
 export type DiscoveryWord = { readonly term: Text; readonly meaning: Text };
 
-// What a list needs. The phone holds one of these for every Discovery.
-export type DiscoveryCard = {
+type DiscoveryFace = {
   readonly slug: TopicSlug;
   readonly category: Category;
   readonly color: WonderColor;
   readonly icon: string;
   readonly title: Text;
   readonly hook: Text;
+  // What a reader might type to find this, beyond the title. Nobody sees these
+  // words, and none may give the guess away. Not every item has them yet.
+  readonly search?: SearchWords;
 };
 
-export type Discovery = DiscoveryCard & {
+export type SearchWords = Localized<readonly string[]>;
+
+// What a list needs. The phone holds one of these for every Discovery. `cover`
+// says that our server has a small picture for the card. Only photos get one:
+// a drawing shows how the thing works, which gives the guess away.
+export type DiscoveryCard = DiscoveryFace & { readonly cover: boolean };
+
+export type Discovery = DiscoveryFace & {
   readonly picture: DiscoveryPicture;
   readonly guess: PlayQuestion;
   // Paragraphs are separated by a blank line.
@@ -78,7 +88,16 @@ class Reader {
       why: this.text(why, `${path}.why`),
     };
   }
-  card(value: Fields, path: string): DiscoveryCard {
+  searchWords(value: unknown, path: string): SearchWords {
+    const words = this.record(value, path);
+    const read = (locale: Locale) => {
+      const list = this.list(words[locale], `${path}.${locale}`, 4, 8).map((word, i) => this.is(word, isSearchWord, `${path}.${locale}.${i}`, `1 to ${MAX_SEARCH_WORD} characters with no space around them`));
+      if (new Set(list.map((word) => String(word).normalize("NFC").toLowerCase())).size < list.length) this.bad(`${path}.${locale}`, "repeats a word");
+      return list;
+    };
+    return { en: read("en"), vi: read("vi") };
+  }
+  face(value: Fields, path: string): DiscoveryFace {
     return {
       slug: this.is(value.slug, isTopicSlug, `${path}.slug`, "a kebab-case slug"),
       category: this.is(value.category, isCategory, `${path}.category`, "a category"),
@@ -105,12 +124,19 @@ class Reader {
   }
 }
 
+const MAX_SEARCH_WORD = 30;
+const isSearchWord = (value: unknown): value is string => isWords(value) && value === value.trim() && value.length <= MAX_SEARCH_WORD;
 const isColor = (value: unknown): value is WonderColor => (WONDER_COLORS as readonly unknown[]).includes(value);
 const isLicense = (value: unknown): value is PictureLicense => (PICTURE_LICENSES as readonly unknown[]).includes(value);
 
 export function parseDiscoveryCard(value: unknown, path = "card"): ParseResult<DiscoveryCard> {
   const read = new Reader();
-  return read.done(read.card(read.record(value, path), path));
+  const fields = read.record(value, path);
+  // Lists saved before there were covers do not say, and have none. Search words
+  // that make no sense are left out: the card is still good without them.
+  const words = new Reader();
+  const search = words.searchWords(fields.search, `${path}.search`);
+  return read.done({ ...read.face(fields, path), ...(words.errors.length ? {} : { search }), cover: fields.cover === true });
 }
 
 export function parseDiscovery(value: unknown, path = "discovery"): ParseResult<Discovery> {
@@ -124,7 +150,8 @@ export function parseDiscovery(value: unknown, path = "discovery"): ParseResult<
     }),
   ) as Discovery["body"];
   return read.done({
-    ...read.card(fields, path),
+    ...read.face(fields, path),
+    ...(fields.search === undefined ? {} : { search: read.searchWords(fields.search, `${path}.search`) }),
     picture: read.picture(fields.picture, `${path}.picture`),
     guess: read.question(fields.guess, `${path}.guess`),
     body,
@@ -142,14 +169,31 @@ export function parseDiscovery(value: unknown, path = "discovery"): ParseResult<
   });
 }
 
-export function discoveryCard({ slug, category, color, icon, title, hook }: Discovery): DiscoveryCard {
-  return { slug, category, color, icon, title, hook };
+export function discoveryCard({ slug, category, color, icon, title, hook, search, picture }: Discovery): DiscoveryCard {
+  return { slug, category, color, icon, title, hook, ...(search ? { search } : {}), cover: picture.kind === "photo" };
 }
 
 // English words at each level, the same lengths as the articles.
 const WORDS: Record<DepthLevel, readonly [number, number]> = { kids: [55, 95], explorer: [110, 165], adult: [170, 245], deep_dive: [250, 360] };
 const LIMITS = { title: 40, hook: 90, choice: 80, why: 220, didYouKnow: 260 } as const;
 export const countWords = (text: string): number => text.split(/\s+/).filter(Boolean).length;
+
+// Search words that are in the right answer of the guess, and that a reader has
+// not met yet in the title, the hook, the question or a wrong answer.
+function giveaways({ title, hook, guess, search }: Discovery, locale: Locale): string[] {
+  const padded = (text: string) => ` ${text.normalize("NFC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+  const right = padded(guess.choices[guess.correct][locale]);
+  const known = [title, hook, guess.question, ...guess.choices.filter((_, i) => i !== guess.correct)].map((text) => padded(text[locale]));
+  return (search?.[locale] ?? []).filter((word) => right.includes(padded(word)) && !known.some((text) => text.includes(padded(word))));
+}
+
+// Every Vietnamese text a reader sees, with its place in the item. Search words
+// are left out: there another spelling helps, because people type it.
+function vietnameseTexts(value: unknown, path = "", inVietnamese = false): [string, string][] {
+  if (typeof value === "string") return inVietnamese ? [[path, value]] : [];
+  if (typeof value !== "object" || value === null) return [];
+  return Object.entries(value).flatMap(([key, part]) => (key === "search" ? [] : vietnameseTexts(part, path ? `${path}.${key}` : key, inVietnamese || key === "vi")));
+}
 
 // Writing rules a machine can check. The API does not enforce them.
 export function discoveryIssues(item: Discovery): string[] {
@@ -160,6 +204,7 @@ export function discoveryIssues(item: Discovery): string[] {
   long("title", item.title, LIMITS.title);
   long("hook", item.hook, LIMITS.hook);
   long("didYouKnow", item.didYouKnow, LIMITS.didYouKnow);
+  for (const locale of LOCALES) for (const word of giveaways(item, locale)) issues.push(`search ${locale} "${word}" gives the guess away`);
   const questions = [item.guess, ...item.quiz];
   questions.forEach((question, i) => {
     const name = i === 0 ? "guess" : `quiz ${i}`;
@@ -184,6 +229,7 @@ export function discoveryIssues(item: Discovery): string[] {
   if (![...hosts].some((host) => !host.endsWith("wikipedia.org"))) issues.push("at least one source must not be Wikipedia");
   if (new Set(item.sources.map((source) => source.url)).size < item.sources.length) issues.push("sources repeat");
   if (item.related.includes(item.slug) || new Set(item.related).size < item.related.length) issues.push("related repeats a slug or names itself");
+  for (const [path, text] of vietnameseTexts(item)) for (const issue of vietnameseIssues(text)) issues.push(`${path}: ${issue}`);
   if (JSON.stringify(item).includes("—")) issues.push("no long dashes");
   return issues;
 }

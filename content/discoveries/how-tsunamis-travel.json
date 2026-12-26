@@ -1,0 +1,197 @@
+{
+  "slug": "how-tsunamis-travel",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🌊",
+  "title": {
+    "en": "How do tsunamis travel?",
+    "vi": "Sóng thần di chuyển thế nào?"
+  },
+  "hook": {
+    "en": "Out at sea it is as fast as a jet, and almost nobody sees it.",
+    "vi": "Ngoài khơi, nó nhanh như máy bay phản lực mà gần như không ai nhìn thấy."
+  },
+  "search": {
+    "en": [
+      "giant wave",
+      "earthquake",
+      "ocean",
+      "beach",
+      "sea floor",
+      "natural disaster"
+    ],
+    "vi": [
+      "sóng lớn",
+      "động đất",
+      "đại dương",
+      "bãi biển",
+      "đáy biển",
+      "thiên tai"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing, not to scale: the sea floor jumps up, a low wave passes under a ship, and near the shore the whole sea rises",
+      "vi": "Hình vẽ không theo tỉ lệ: đáy biển nhô lên, sóng thấp lướt qua dưới con tàu, gần bờ thì cả mặt biển dâng cao"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A tsunami passes under a ship in the deep ocean. What do the sailors notice?",
+      "vi": "Một cơn sóng thần đi qua bên dưới con tàu giữa đại dương sâu. Các thủy thủ thấy gì?"
+    },
+    "choices": [
+      {
+        "en": "Usually nothing at all",
+        "vi": "Thường chẳng thấy gì"
+      },
+      {
+        "en": "A wall of water ahead",
+        "vi": "Một bức tường nước"
+      },
+      {
+        "en": "The ship starts spinning",
+        "vi": "Con tàu quay tít"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "In deep water the wave is rarely more than a meter high, and very long. The ship rises and sinks so gently that nobody feels it.",
+      "vi": "Ở vùng nước sâu, sóng hiếm khi cao quá một mét nhưng lại rất dài. Con tàu nhô lên hạ xuống nhẹ đến mức không ai nhận ra."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "When the sea floor suddenly jumps in an earthquake, it pushes the water above it. That push travels away as a tsunami.\n\nFar out at sea, a tsunami is as fast as a jet plane. But it is very low. It can pass under a ship and the sailors do not even notice!\n\nNear the land, the water gets shallow. The wave slows down and grows taller.\n\nIs the ground shaking hard at the beach? Is the sea running away? Go to high ground right away with your grown-ups.",
+      "explorer": "Wind only stirs the top of the sea. A tsunami moves all of it, from the surface down to the bottom.\n\nMost tsunamis begin with a strong earthquake under the sea. A huge piece of the sea floor jerks up or down, and all the water above it moves too. Long waves then spread out in every direction.\n\nIn deep water they race along at more than 800 kilometers per hour. Yet they are rarely higher than a meter, so ships hardly feel them. Close to the coast, the sea gets shallow and the front of the wave slows to the speed of a car. The water behind is still coming fast. It piles up, and the wave grows.\n\nA tsunami is not one wave but many. The next may arrive five minutes or even two hours later, and it can be bigger. That is why people must stay on high ground until officials say it is safe.",
+      "adult": "Films show a tsunami as a giant curling breaker. Real ones rarely look like that. Most arrive like a tide that rises far too fast and does not stop, pushing on inland with the whole ocean behind it.\n\nWhat makes them so strong is their length. An ordinary wave is around a hundred meters from crest to crest. For a tsunami in deep water it can be hundreds of kilometers. So it is no wonder that sailors miss it. On July 30, 2025, a satellite crossed a tsunami in the Pacific about 70 minutes after a great earthquake. It measured a wave a little over 45 centimeters high, stretched across the open sea.\n\nToday, instruments on the sea floor feel the change in pressure as such a wave goes by. Warning centers use them to work out when it will reach each coast. If the earthquake is close, though, there may be only minutes, and nature gives the first warning: strong or long shaking, a roar from the sea, or water pulling back and leaving the bottom bare.\n\nKnowing this saves lives. In December 2004, a ten-year-old girl on a beach in Thailand saw the sea draw back and froth. She had just learned about tsunamis in geography class. She told her parents, and the beach was cleared in time.",
+      "deep_dive": "The speed of a tsunami follows a simple rule. Multiply the depth of the water by the strength of gravity and take the square root. In water 5,000 meters deep, that gives about 220 meters per second, or 800 kilometers per hour. At a depth of 10 meters it is only about 36 kilometers per hour.\n\nThis rule holds for waves that are much longer than the sea is deep. A tsunami is so long that even the ocean is shallow for it, which is why it feels the bottom everywhere. As the front slows, the back catches up. The wave gets shorter, and its energy is squeezed into less water, so the height must grow.\n\nThe same rule decides which coast is reached first. In the great Indian Ocean tsunami of 2004, the waves reached Thailand after about two hours, although Sri Lanka lies much farther away and was hit at about the same time. The sea off Thailand is shallow, so the waves were slower there. About 16 hours after the earthquake, the water rose by 1.5 meters in South Africa, 8,500 kilometers away.\n\nNot every tsunami comes from an earthquake. Landslides, volcanoes and even sudden changes in air pressure can start one. In 1958 a mass of rock fell into Lituya Bay in Alaska. The water rushed up the opposite slope and stripped away trees to a height of 524 meters. Waves of this kind can be enormous close by, but they usually fade quickly.\n\nMemory can be as valuable as instruments. The island of Simeulue in Indonesia lies very close to where the 2004 earthquake began. People there still told stories of a tsunami in 1907. When the ground shook, they ran for the hills. Of about 70,000 islanders, only seven are reported to have died."
+    },
+    "vi": {
+      "kids": "Khi động đất làm đáy biển bất ngờ nhô lên, nó đẩy cả khối nước ở phía trên. Cú đẩy ấy lan đi thành sóng thần.\n\nỞ ngoài khơi xa, sóng thần chạy nhanh như máy bay phản lực. Nhưng nó rất thấp. Nó có thể lướt qua dưới một con tàu mà các thủy thủ chẳng hề hay biết!\n\nGần đến bờ, biển nông dần. Sóng chậm lại và cao lên.\n\nBạn đang ở bãi biển mà thấy đất rung mạnh? Hay thấy nước biển rút đi thật xa? Hãy cùng người lớn chạy ngay lên chỗ cao.",
+      "explorer": "Gió chỉ làm mặt biển gợn sóng. Còn sóng thần làm chuyển động cả khối nước, từ mặt biển xuống tận đáy.\n\nPhần lớn sóng thần bắt đầu từ một trận động đất mạnh dưới biển. Một mảng đáy biển rộng lớn bật lên hoặc sụt xuống, và toàn bộ nước bên trên chuyển động theo. Từ đó, những con sóng rất dài lan ra mọi hướng.\n\nỞ vùng nước sâu, chúng lao đi hơn 800 km/h. Vậy mà chúng hiếm khi cao quá một mét, nên tàu bè hầu như không cảm thấy gì. Gần bờ, biển nông dần, đầu sóng chậm lại chỉ còn bằng tốc độ ô tô. Nước phía sau vẫn đang ập tới. Nước dồn lại, và sóng dâng cao.\n\nSóng thần không phải một con sóng mà là nhiều con sóng. Con sóng sau có thể đến sau năm phút, cũng có thể sau hai tiếng, và có khi còn lớn hơn. Vì vậy, mọi người phải ở yên trên chỗ cao cho đến khi cơ quan chức năng báo an toàn.",
+      "adult": "Trong phim, sóng thần thường là một con sóng khổng lồ cuộn tròn. Sóng thần thật hiếm khi như thế. Phần lớn chúng ập đến giống như thủy triều lên quá nhanh mà không chịu dừng, cứ tràn mãi vào đất liền, phía sau là cả đại dương đang đẩy tới.\n\nSức mạnh của sóng thần nằm ở chiều dài. Với sóng bình thường, từ đỉnh này sang đỉnh kia chừng một trăm mét. Với sóng thần ở vùng nước sâu, khoảng cách ấy có thể là hàng trăm kilômét. Chẳng trách các thủy thủ không nhận ra. Ngày 30 tháng 7 năm 2025, một vệ tinh bay ngang qua một cơn sóng thần ở Thái Bình Dương khoảng 70 phút sau trận động đất lớn. Nó đo được con sóng cao hơn 45 xentimét một chút, trải dài trên mặt biển.\n\nNgày nay, các máy đo đặt dưới đáy biển cảm nhận được áp suất thay đổi khi một con sóng như vậy đi qua. Trung tâm cảnh báo nhờ đó tính ra lúc nào sóng tới từng bờ biển. Nhưng nếu động đất ở gần, có khi chỉ còn vài phút, và thiên nhiên chính là nơi báo tin đầu tiên: đất rung mạnh hoặc rung lâu, tiếng ầm ầm từ biển, hay nước rút xa để lộ cả đáy.\n\nBiết những điều này có thể cứu mạng người. Tháng 12 năm 2004, trên một bãi biển ở Thái Lan, một bé gái mười tuổi thấy nước biển rút đi và sủi bọt. Em vừa học về sóng thần trong giờ địa lý. Em báo cho bố mẹ, và mọi người kịp rời khỏi bãi biển.",
+      "deep_dive": "Tốc độ của sóng thần tuân theo một quy tắc đơn giản. Lấy độ sâu của nước nhân với gia tốc trọng trường, rồi lấy căn bậc hai. Ở nơi biển sâu 5.000 mét, kết quả là khoảng 220 mét mỗi giây, tức khoảng 800 km/h. Ở nơi chỉ sâu 10 mét, tốc độ còn khoảng 36 km/h.\n\nQuy tắc này đúng với những con sóng có chiều dài lớn hơn độ sâu của biển rất nhiều. Sóng thần dài đến mức với nó, cả đại dương cũng là nông, nên ở đâu nó cũng \"chạm\" đáy. Khi phần đầu chậm lại, phần sau đuổi kịp. Sóng ngắn đi, năng lượng bị dồn vào một khối nước nhỏ hơn, nên sóng buộc phải cao lên.\n\nQuy tắc ấy còn quyết định sóng đến nơi nào trước. Trong trận sóng thần Ấn Độ Dương năm 2004, sóng tới Thái Lan sau khoảng hai giờ, gần như cùng lúc với Sri Lanka, dù Sri Lanka ở xa hơn nhiều. Vùng biển ngoài khơi Thái Lan nông nên sóng ở đó chậm hơn. Khoảng 16 giờ sau động đất, nước biển dâng thêm 1,5 mét ở Nam Phi, cách đó 8.500 kilômét.\n\nKhông phải sóng thần nào cũng do động đất. Sạt lở, núi lửa, thậm chí áp suất không khí thay đổi đột ngột cũng có thể gây ra. Năm 1958, một khối đá lớn rơi xuống vịnh Lituya ở Alaska. Nước tràn lên sườn núi đối diện, cuốn sạch cây cối tới độ cao 524 mét. Những con sóng kiểu này có thể vô cùng lớn ở gần đó, nhưng thường yếu đi rất nhanh.\n\nKý ức cũng quý như máy móc. Đảo Simeulue của Indonesia nằm rất gần nơi bắt đầu trận động đất năm 2004. Người dân ở đó vẫn kể cho nhau nghe về trận sóng thần năm 1907. Khi mặt đất rung chuyển, họ chạy ngay lên đồi. Trong khoảng 70.000 người trên đảo, theo ghi nhận chỉ có bảy người thiệt mạng."
+    }
+  },
+  "didYouKnow": {
+    "en": "The word tsunami is Japanese. It means harbor wave!",
+    "vi": "Tsunami, tên quốc tế của sóng thần, là một từ tiếng Nhật. Nó có nghĩa là sóng ở bến cảng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "tsunami",
+        "vi": "sóng thần"
+      },
+      "meaning": {
+        "en": "Very long, strong waves, mostly started by an earthquake under the sea.",
+        "vi": "Những con sóng rất dài và mạnh, phần lớn do động đất dưới biển gây ra."
+      }
+    },
+    {
+      "term": {
+        "en": "sea floor",
+        "vi": "đáy biển"
+      },
+      "meaning": {
+        "en": "The ground at the bottom of the sea.",
+        "vi": "Phần đất đá nằm dưới cùng của biển."
+      }
+    },
+    {
+      "term": {
+        "en": "shallow",
+        "vi": "nông"
+      },
+      "meaning": {
+        "en": "Not deep.",
+        "vi": "Không sâu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to a tsunami near the land?",
+        "vi": "Khi đến gần bờ, sóng thần thay đổi thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It turns to ice",
+          "vi": "Nó đóng thành băng"
+        },
+        {
+          "en": "It slows and grows taller",
+          "vi": "Nó chậm lại và cao lên"
+        },
+        {
+          "en": "It flies up into the clouds",
+          "vi": "Nó bay lên tận mây"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The water is shallow there, so the wave slows down and piles up.",
+        "vi": "Ở đó nước nông, nên sóng chậm lại và dồn cao lên."
+      }
+    },
+    {
+      "question": {
+        "en": "The sea suddenly runs far away from the beach. What should you do?",
+        "vi": "Nước biển bỗng rút đi thật xa. Bạn nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Run out to pick up shells",
+          "vi": "Chạy ra nhặt vỏ sò"
+        },
+        {
+          "en": "Sit down and wait",
+          "vi": "Ngồi xuống chờ"
+        },
+        {
+          "en": "Go to high ground at once",
+          "vi": "Lên chỗ cao ngay"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It can be the sign of a tsunami. Get away from the sea and stay up there.",
+        "vi": "Đó có thể là dấu hiệu của sóng thần. Hãy rời xa biển và ở lại trên cao."
+      }
+    }
+  ],
+  "related": [
+    "why-do-earthquakes-happen",
+    "the-deepest-place-on-earth",
+    "how-continents-drift"
+  ],
+  "sources": [
+    {
+      "title": "US National Weather Service, Tsunami Warning Centers: Tsunami questions and answers",
+      "url": "https://www.tsunami.gov/?page=tsunamiFAQ"
+    },
+    {
+      "title": "US Geological Survey: What are tsunamis?",
+      "url": "https://www.usgs.gov/faqs/what-are-tsunamis"
+    },
+    {
+      "title": "NASA: SWOT satellite measures Pacific tsunami, 2025",
+      "url": "https://science.nasa.gov/photojournal/swot-satellite-measures-pacific-tsunami"
+    },
+    {
+      "title": "Wikipedia: Tsunami",
+      "url": "https://en.wikipedia.org/wiki/Tsunami"
+    },
+    {
+      "title": "Wikipedia: 2004 Indian Ocean earthquake and tsunami",
+      "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+    },
+    {
+      "title": "Wikipedia: Simeulue",
+      "url": "https://en.wikipedia.org/wiki/Simeulue"
+    }
+  ]
+}

@@ -248,8 +248,8 @@ export const howBigIsSpace = defineTopic({
           title: "Hệ Mặt Trời thu nhỏ trong khu phố",
           materials: ["Một viên phấn hoặc hòn sỏi nhỏ", "Thước dây, hoặc đếm bước chân", "Giấy và bút chì"],
           steps: [
-            "Quy ước 1 centimét là quãng đường từ Trái Đất đến Mặt Trời, tức 150 triệu km.",
-            "Chấm một chấm thật nhỏ trên mặt đất làm Mặt Trời, rồi đánh dấu Trái Đất cách đó 1 centimét.",
+            "Quy ước 1 xentimét là quãng đường từ Trái Đất đến Mặt Trời, tức 150 triệu km.",
+            "Chấm một chấm thật nhỏ trên mặt đất làm Mặt Trời, rồi đánh dấu Trái Đất cách đó 1 xentimét.",
             "Theo tỉ lệ này, ngôi sao kế tiếp ở xa khoảng 2,7 kilômét. Cùng người lớn mở bản đồ, tìm một nơi cách nhà chừng ấy.",
           ],
         },

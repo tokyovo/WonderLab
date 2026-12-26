@@ -1,17 +1,13 @@
 // What every step of the player shares: the bar on top and the button below.
-import { router } from "expo-router";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { Pressable, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
+import { goBack } from "./back-button.tsx";
 import { UI, fill } from "./copy.ts";
+import type { IconName } from "./icon.tsx";
 import type { Narration } from "./listen-bar.tsx";
-import { MIN_TOUCH, SPACE, type World } from "./theme.ts";
-import { BigButton, Txt } from "./ui.tsx";
-
-function leave() {
-  if (router.canGoBack()) router.back();
-  else router.replace("/");
-}
+import { PAGE_WIDTH, SPACE, type World } from "./theme.ts";
+import { BigButton, RoundButton, Txt } from "./ui.tsx";
 
 // `children` takes the place of the step's name.
 export function Header({ step, world, narration, children }: { step: number; world: World; narration: Narration; children?: ReactNode }) {
@@ -24,7 +20,7 @@ export function Header({ step, world, narration, children }: { step: number; wor
   return (
     <View style={{ paddingHorizontal: SPACE.md, paddingTop: SPACE.xs, gap: SPACE.xs }}>
       <View style={{ flexDirection: "row", alignItems: "center", gap: SPACE.sm }}>
-        <RoundButton testID="play-close" label={t.close} glyph="✕" onPress={leave} />
+        <RoundButton testID="play-close" label={t.close} icon="close" onPress={goBack} />
         <View style={{ flex: 1, gap: SPACE.xs, alignItems: "center" }}>
           <View
             accessible
@@ -57,7 +53,7 @@ export function Header({ step, world, narration, children }: { step: number; wor
         <RoundButton
           testID="play-listen"
           label={playing ? t.stop : t.readToMe}
-          glyph={playing ? "■" : "🔊"}
+          icon={playing ? "stop" : "sound"}
           onPress={() => {
             setAsked(true);
             if (playing) narration.stop();
@@ -74,40 +70,13 @@ export function Header({ step, world, narration, children }: { step: number; wor
   );
 }
 
-export function RoundButton({ testID, label, glyph, onPress }: { testID: string; label: string; glyph: string; onPress: () => void }) {
-  const { theme } = useApp();
-  return (
-    <Pressable
-      testID={testID}
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      onPress={onPress}
-      style={({ pressed }) => ({
-        width: MIN_TOUCH,
-        height: MIN_TOUCH,
-        borderRadius: MIN_TOUCH / 2,
-        alignItems: "center",
-        justifyContent: "center",
-        backgroundColor: theme.palette.card,
-        borderWidth: theme.highContrast ? 2 : 1,
-        borderColor: theme.palette.line,
-        opacity: pressed ? 0.7 : 1,
-      })}
-    >
-      <Txt size={20} bold style={{ fontSize: 20, lineHeight: 26 }}>
-        {glyph}
-      </Txt>
-    </Pressable>
-  );
-}
-
-export type FooterAction = { readonly testID?: string; readonly label: string; readonly spoken?: string | undefined; readonly disabled: boolean; readonly onPress: () => void };
+export type FooterAction = { readonly testID?: string; readonly label: string; readonly icon?: IconName; readonly spoken?: string | undefined; readonly disabled: boolean; readonly onPress: () => void };
 
 // The main button of a step. Until it can be pressed it is only a line of
 // words, so nobody mistakes it for something to tap.
-export function MainButton({ testID = "play-next", label, spoken, disabled, onPress }: FooterAction) {
+export function MainButton({ testID = "play-next", label, icon, spoken, disabled, onPress }: FooterAction) {
   const { theme } = useApp();
-  if (!disabled) return <BigButton testID={testID} label={label} accessibilityLabel={spoken} onPress={onPress} />;
+  if (!disabled) return <BigButton testID={testID} label={label} {...(icon ? { icon } : {})} accessibilityLabel={spoken} onPress={onPress} />;
   return (
     <Pressable
       testID={testID}
@@ -124,11 +93,17 @@ export function MainButton({ testID = "play-next", label, spoken, disabled, onPr
   );
 }
 
+export function FooterBar({ children }: { children: ReactNode }) {
+  return (
+    <View style={{ width: "100%", maxWidth: PAGE_WIDTH, alignSelf: "center", paddingHorizontal: SPACE.lg, paddingBottom: SPACE.md, paddingTop: SPACE.sm }}>{children}</View>
+  );
+}
+
 export function FooterButton(action: FooterAction) {
   return (
-    <View style={{ paddingHorizontal: SPACE.lg, paddingBottom: SPACE.md, paddingTop: SPACE.sm }}>
+    <FooterBar>
       <MainButton {...action} />
-    </View>
+    </FooterBar>
   );
 }
 

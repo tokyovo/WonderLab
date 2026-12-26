@@ -4,7 +4,7 @@ import { useApp } from "./app-provider.tsx";
 import { UI } from "./copy.ts";
 import { isSumRight, makeSum } from "./grown-up.ts";
 import { MIN_TOUCH, RADIUS, SPACE } from "./theme.ts";
-import { BigButton, Card, Emoji, Heading, Screen, Txt } from "./ui.tsx";
+import { BigButton, Card, Emoji, Heading, Screen, Title, Txt } from "./ui.tsx";
 
 // One right answer opens every grown-up page for two minutes, so a parent
 // going from Settings to Plus is asked once.
@@ -54,9 +54,9 @@ export function GrownUpCheck({ onPass }: { onPass: () => void }) {
         </View>
       ) : null}
       <View testID="grown-up-sum" accessible accessibilityLabel={`${sum.a} × ${sum.b}`}>
-        <Txt size={32} bold style={{ textAlign: "center" }}>
+        <Title size={34} style={{ textAlign: "center" }}>
           {`${sum.a} × ${sum.b} = ?`}
-        </Txt>
+        </Title>
       </View>
       <TextInput
         testID="grown-up-answer"
@@ -75,6 +75,7 @@ export function GrownUpCheck({ onPass }: { onPass: () => void }) {
           borderColor: palette.brand,
           color: palette.ink,
           backgroundColor: palette.card,
+          ...theme.face("text"),
           fontSize: theme.size(20),
           textAlign: "center",
           paddingHorizontal: SPACE.md,

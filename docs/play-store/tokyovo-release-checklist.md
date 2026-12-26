@@ -108,22 +108,21 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
 - [ ] Add translations for **en-AU** (same text) and **vi**.
 - [ ] Upload the app icon `docs/play-store/app-icon-512.png` and the
       feature graphic `docs/play-store/feature-graphic-1024x500.png`.
-- [ ] Upload the eight phone screenshots from `docs/play-store/screenshots/`,
-      in this order:
-      1. `05-lab.png`: Rocket lab, three stars
-      2. `18-popcorn.png`: Popcorn lab at the pop
-      3. `20-fur.png`: Goosebumps lab, played in the picture
-      4. `19-story.png`: Story card with the lab in it
-      5. `07-reward.png`: Badge and stars
-      6. `02-home-en.png`: Home, English
-      7. `03-home-vi.png`: Home, Vietnamese
-      8. `21-penguins.png`: Penguin lab, no ads and no accounts
+- [ ] Upload the eight phone screenshots of each language, in the order of
+      their numbers: `docs/play-store/screenshots/en/` for en-US and en-AU,
+      `docs/play-store/screenshots/vi/` for vi.
+      1. `01-rocket.png`: Rocket lab, three stars
+      2. `02-popcorn.png`: Popcorn lab at the pop
+      3. `03-home.png`: Home with Today's Wonder
+      4. `04-story.png`: Story card about goosebumps
+      5. `05-article.png`: Volcano article with its four levels
+      6. `06-badges.png`: Badges
+      7. `07-path.png`: Wonders of Vietnam path
+      8. `08-penguins.png`: Penguin lab, no ads and no accounts
 
-      Each file is 1080×1920 (9:16, ratio 1.78), inside Play's limits for
-      phone screenshots: each side 320–3840 px and the long side at most 2×
-      the short side. The raw 1080×2400 emulator captures (2.22:1) would be
-      rejected. `python3 docs/play-store/make-screenshots.py SOURCE_DIR`
-      rebuilds them from the `screenshots` folder of an E2E artifact.
+      The alt text for each is in the listing file. Each picture is 1080×1920
+      (9:16). `capture-screens.mjs` takes the screens and
+      `python3 docs/play-store/make-screenshots.py SOURCE_DIR` frames them.
       `python3 docs/play-store/check-listing.py` checks their sizes along
       with the listing text.
 - [ ] **Store settings**: category **Education**, contact email
@@ -145,8 +144,14 @@ Use the text and assets from [`store-listing-en-vi.md`](store-listing-en-vi.md).
 - [ ] **Target audience and content**: choose 6–8, 9–12 and 13–15, and
       answer the Families policy questions. The reasons are in the listing
       doc.
+- [ ] **Request logs are off**, before you send the Data safety form. Deploy
+      the Worker. In the Cloudflare dashboard, open the Worker that answers at
+      `wonderlab.mr-nhatvo.workers.dev`. `wrangler.jsonc` calls it
+      `wonderlab-api`, so check that you have the right one. Its
+      Observability settings must show logs, traces and issues off, and no
+      Logpush or Tail Worker. Logs stored before that stay for up to 7 days.
 - [ ] **Data safety**: "No" to collecting or sharing any user data. The
-      answers and the caveat about server logs are in the listing doc.
+      answers and what our server keeps are in the listing doc.
 - [ ] Government apps, financial features, health, news: **No**.
 
 ### 4d. Closed testing release

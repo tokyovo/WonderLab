@@ -13,7 +13,7 @@ tags:
       QUERY: "dinosaurs"
       SLUG: "why-dinosaurs-disappeared"
 - tapOn:
-    id: "topic-play-why-dinosaurs-disappeared"
+    id: "topic-card-why-dinosaurs-disappeared"
 - extendedWaitUntil:
     visible:
       id: "guess-0"

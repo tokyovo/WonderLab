@@ -1,0 +1,209 @@
+{
+  "slug": "how-nuclear-power-works",
+  "category": "science",
+  "color": "sky",
+  "icon": "⚛️",
+  "title": {
+    "en": "How Nuclear Power Works",
+    "vi": "Điện hạt nhân hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "Big white clouds rise from these towers. But nothing in there is on fire!",
+    "vi": "Những đám mây trắng bốc lên từ tháp. Nhưng bên trong chẳng có gì đang cháy!"
+  },
+  "search": {
+    "en": [
+      "atom",
+      "uranium",
+      "power plant",
+      "electricity",
+      "radiation",
+      "nuclear reactor"
+    ],
+    "vi": [
+      "nguyên tử",
+      "urani",
+      "nhà máy điện",
+      "phóng xạ",
+      "năng lượng",
+      "lò phản ứng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two huge curved towers beside a blue river, with a white cloud rising from one of them",
+      "vi": "Hai tòa tháp cong khổng lồ bên dòng sông xanh, một tháp có đám mây trắng bốc lên"
+    },
+    "credit": "David Ratledge",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Watts_Bar_Nuclear_Plant_Cooling_Towers_(2)_-_Rhea_County,_Tennessee_-_March_15,_2015.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What is the white cloud above this nuclear power plant?",
+      "vi": "Đám mây trắng phía trên nhà máy điện hạt nhân này là gì?"
+    },
+    "choices": [
+      {
+        "en": "Water, like a real cloud",
+        "vi": "Nước, như mây trên trời"
+      },
+      {
+        "en": "Smoke from burning coal",
+        "vi": "Khói từ than đang cháy"
+      },
+      {
+        "en": "Dust from broken rocks",
+        "vi": "Bụi từ đá bị nghiền vụn"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The tower cools warm water. Some of it turns to vapor and drifts away as a cloud. This water never touches the nuclear fuel.",
+      "vi": "Tháp làm nguội nước ấm. Một phần nước bốc hơi rồi bay đi thành mây. Nước này không hề chạm vào nhiên liệu hạt nhân."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Everything is made of tiny bits called atoms. Some atoms, like those in the metal uranium, can split in two. When they split, they give off heat.\n\nIn a nuclear power plant, lots of atoms split. The heat boils water, like a giant kettle! The steam spins a wheel, and the wheel turns a machine that makes electricity.\n\nThe used fuel gives off radiation, and too much of that can hurt people. So the fuel is kept behind thick walls, and workers watch it carefully.",
+      "explorer": "A nuclear power plant makes heat without a fire. Its fuel is uranium, pressed into pellets about as big as a fingertip.\n\nWhen a tiny particle called a neutron hits a uranium atom, the atom can split. This is called fission. It gives off heat and more neutrons, which can split more atoms. That is a chain reaction. Control rods soak up neutrons to slow it down or stop it.\n\nThe heat turns water into steam, and the steam spins a turbine joined to a generator.\n\nThe good side: one pellet can give about as much electricity as a ton of coal, and no smoke comes out. The hard side: the used fuel is strongly radioactive, which means it gives off rays that can harm living things. It must be guarded for a very long time. Big accidents have been few, but a bad one can force many people to leave their homes.",
+      "adult": "At heart, a nuclear plant is a way to boil water. Neutrons split uranium atoms, the split atoms release heat and more neutrons, and the reaction carries on. Control rods that absorb neutrons keep it steady. The heat makes steam, which drives a turbine and a generator. The white plume over a cooling tower is only water.\n\nNuclear plants made 8.9% of the world's electricity in 2025. They give off no carbon dioxide while running, and they need little fuel: one small pellet matches about a ton of coal. When deaths from accidents and air pollution are both counted, one widely used estimate finds over 99% fewer deaths than from coal for the same electricity.\n\nThe dangers are of a different kind. At Chernobyl in 1986, a reactor was destroyed and 30 workers died within months. Thousands of people who were children then later developed thyroid cancer, many of them probably because of the radiation, and more than 300,000 people had to move. At Fukushima in 2011, a tsunami knocked out the cooling, and tens of thousands were evacuated.\n\nUsed fuel stays dangerous for many thousands of years, and most of it still sits in temporary storage. New plants also cost a great deal. Countries weigh all this differently, and some have changed their minds.",
+      "deep_dive": "When a neutron splits a uranium nucleus, two smaller nuclei fly apart, along with heat and a few new neutrons. Water in most reactors does two jobs: it carries the heat away, and it slows the neutrons, which keeps the chain reaction going. Control rods absorb neutrons and set the pace.\n\nThere are two common designs. In a pressurized water reactor, the core water is kept under such pressure that it does not boil. It heats a second loop of water, which becomes steam, and the two never mix. In a boiling water reactor, the core water itself turns to steam.\n\nA reactor cannot be switched off like a lamp. The broken nuclei are radioactive and go on giving off heat. Right after shutdown this is about 6.5% of full power, and after a day about 0.4%. That is still a lot, so cooling must never fail. At Fukushima in 2011 the reactors shut down when the earthquake struck, but the tsunami cut the power for cooling, and three cores overheated and partly melted.\n\nHow much harm have accidents done? United Nations scientists link many of the more than 6,000 thyroid cancers found by 2005 in people exposed as children to Chernobyl. For the wider population, they say, any increase in cancer would be hard to detect, so estimates of the final toll differ.\n\nWaste is the other long question. Used fuel cools in pools, then goes into steel and concrete casks. In October 2026 Finland gave the first license to run a permanent store for used fuel, deep in bedrock, though it had not yet opened. Its operator expects the fuel to need about 100,000 years to become no more radioactive than uranium ore.\n\nVietnam stopped its plans in 2016 for economic reasons, then took them up again. In March 2026 it signed an agreement with Russia for two reactors in the Ninh Thuận area."
+    },
+    "vi": {
+      "kids": "Mọi thứ đều được tạo nên từ những hạt bé xíu gọi là nguyên tử. Một số nguyên tử, như trong kim loại urani, có thể vỡ làm đôi. Khi vỡ, chúng tỏa nhiệt.\n\nTrong nhà máy điện hạt nhân, rất nhiều nguyên tử vỡ ra. Nhiệt làm nước sôi, như một chiếc ấm khổng lồ! Hơi nước làm quay bánh xe, bánh xe kéo cỗ máy tạo ra điện.\n\nNhiên liệu dùng rồi phát ra tia phóng xạ, nhiều quá sẽ hại người. Vì thế nhiên liệu được giữ sau những bức tường dày, và luôn có người canh chừng cẩn thận.",
+      "explorer": "Nhà máy điện hạt nhân tạo ra nhiệt mà không cần đốt lửa. Nhiên liệu là urani, ép thành những viên to cỡ đầu ngón tay.\n\nKhi một hạt tí hon gọi là nơtron đập vào nguyên tử urani, nguyên tử có thể vỡ ra. Đó là phản ứng phân hạch. Nó tỏa nhiệt và phóng ra thêm nơtron, rồi các nơtron này lại làm vỡ những nguyên tử khác. Ta gọi đó là phản ứng dây chuyền. Các thanh điều khiển hút bớt nơtron để phản ứng chậm lại hoặc dừng hẳn.\n\nNhiệt biến nước thành hơi, và hơi nước làm quay tua bin nối với máy phát điện.\n\nMặt tốt: một viên nhiên liệu cho lượng điện gần bằng một tấn than, mà không có khói. Mặt khó: nhiên liệu đã dùng có tính phóng xạ mạnh, nghĩa là phát ra những tia có thể gây hại cho sinh vật. Nó phải được canh giữ rất lâu. Những tai nạn lớn chỉ xảy ra vài lần, nhưng một tai nạn như thế có thể khiến nhiều người phải rời bỏ nhà cửa.",
+      "adult": "Xét cho cùng, nhà máy điện hạt nhân là một cách để đun sôi nước. Nơtron làm vỡ hạt nhân urani, các hạt nhân vỡ tỏa nhiệt và phóng thêm nơtron, nhờ vậy phản ứng tiếp diễn. Những thanh điều khiển hấp thụ nơtron giữ cho phản ứng ổn định. Nhiệt tạo ra hơi nước, hơi nước kéo tua bin và máy phát điện. Cột mây trắng trên tháp làm mát chỉ là nước.\n\nNăm 2025, điện hạt nhân chiếm 8,9% lượng điện của thế giới. Khi vận hành, nhà máy không thải khí cacbonic, và cần rất ít nhiên liệu: một viên nhỏ tương đương khoảng một tấn than. Nếu tính cả tai nạn lẫn ô nhiễm không khí, một ước tính được dùng rộng rãi cho thấy số người chết thấp hơn điện than trên 99% với cùng lượng điện.\n\nMối nguy của nó thuộc loại khác. Ở Chernobyl năm 1986, một lò phản ứng bị phá hủy và 30 công nhân chết trong vòng vài tháng. Hàng nghìn người khi ấy còn là trẻ em về sau mắc ung thư tuyến giáp, nhiều ca có lẽ do phóng xạ, và hơn 300.000 người phải chuyển đi nơi khác. Ở Fukushima năm 2011, sóng thần làm hỏng hệ thống làm mát, và hàng chục nghìn người phải sơ tán.\n\nNhiên liệu đã dùng còn nguy hiểm suốt hàng nghìn, hàng vạn năm, và phần lớn vẫn đang nằm trong kho tạm. Xây nhà máy mới cũng rất tốn kém. Mỗi nước cân nhắc những điều này một cách khác nhau, và có nước đã đổi ý.",
+      "deep_dive": "Khi một nơtron làm vỡ hạt nhân urani, hai hạt nhân nhỏ hơn văng ra, kèm theo nhiệt và vài nơtron mới. Trong phần lớn lò phản ứng, nước làm hai việc: mang nhiệt đi và làm chậm nơtron, nhờ đó phản ứng dây chuyền được duy trì. Các thanh điều khiển hấp thụ nơtron và quyết định nhịp độ của phản ứng.\n\nCó hai kiểu lò phổ biến. Trong lò nước áp lực, nước ở vùng hoạt được nén mạnh đến mức không sôi. Nó đun nóng một vòng nước thứ hai, vòng này mới biến thành hơi, và hai vòng nước không bao giờ trộn vào nhau. Trong lò nước sôi, chính nước ở vùng hoạt biến thành hơi.\n\nKhông thể tắt lò phản ứng như tắt một bóng đèn. Những hạt nhân vỡ có tính phóng xạ và tiếp tục tỏa nhiệt. Ngay sau khi dừng lò, lượng nhiệt này bằng khoảng 6,5% công suất tối đa, sau một ngày còn khoảng 0,4%. Chừng đó vẫn rất nhiều, nên việc làm mát không được phép gián đoạn. Ở Fukushima năm 2011, các lò đã tự dừng khi động đất xảy ra, nhưng sóng thần cắt mất nguồn điện làm mát, khiến ba vùng hoạt quá nóng và nóng chảy một phần.\n\nCác tai nạn đã gây hại đến mức nào? Các nhà khoa học của Liên Hợp Quốc cho rằng nhiều ca trong số hơn 6.000 ca ung thư tuyến giáp, được ghi nhận đến năm 2005 ở những người bị nhiễm xạ khi còn nhỏ, là do Chernobyl. Với phần dân cư còn lại, theo họ, khó mà phát hiện được số ca ung thư tăng thêm, vì vậy các ước tính về tổng thiệt hại rất khác nhau.\n\nChất thải là câu hỏi dài hơi còn lại. Nhiên liệu đã dùng được làm nguội trong bể nước, rồi chuyển vào các thùng thép và bê tông. Tháng 10 năm 2026, Phần Lan cấp giấy phép vận hành đầu tiên cho một kho chứa vĩnh viễn nhiên liệu đã dùng, nằm sâu trong đá, dù kho khi đó chưa mở cửa. Đơn vị vận hành dự tính phải mất khoảng 100.000 năm thì độ phóng xạ của nhiên liệu mới giảm về ngang quặng urani.\n\nViệt Nam dừng kế hoạch điện hạt nhân năm 2016 vì lý do kinh tế, rồi khởi động lại. Tháng 3 năm 2026, nước ta ký hiệp định với Nga về việc xây hai lò phản ứng ở khu vực Ninh Thuận."
+    }
+  },
+  "didYouKnow": {
+    "en": "On a very cold day in Pennsylvania, the warm, wet air from a nuclear plant's towers made its own snow. It fell in a narrow band.",
+    "vi": "Một ngày rất lạnh ở bang Pennsylvania (Mỹ), hơi ẩm bốc lên từ tháp của nhà máy điện hạt nhân đã tạo ra tuyết, rơi thành một dải hẹp."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "atom",
+        "vi": "nguyên tử"
+      },
+      "meaning": {
+        "en": "A tiny piece of matter. Everything around you is made of atoms.",
+        "vi": "Hạt vô cùng nhỏ tạo nên mọi vật quanh ta."
+      }
+    },
+    {
+      "term": {
+        "en": "fission",
+        "vi": "phân hạch"
+      },
+      "meaning": {
+        "en": "The splitting of the center of a big atom, which gives off heat.",
+        "vi": "Hiện tượng hạt nhân của một nguyên tử lớn vỡ ra và tỏa nhiệt."
+      }
+    },
+    {
+      "term": {
+        "en": "radiation",
+        "vi": "tia phóng xạ"
+      },
+      "meaning": {
+        "en": "Here: invisible rays from some materials. A lot of them can harm living things.",
+        "vi": "Những tia vô hình phát ra từ một số chất. Nhiều quá có thể gây hại cho sinh vật."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the heat from splitting atoms do in the power plant?",
+        "vi": "Trong nhà máy, nhiệt từ các nguyên tử vỡ ra dùng để làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It lights the lamps directly",
+          "vi": "Thắp sáng đèn trực tiếp"
+        },
+        {
+          "en": "It melts big blocks of ice",
+          "vi": "Làm tan những tảng băng lớn"
+        },
+        {
+          "en": "It boils water to make steam",
+          "vi": "Đun sôi nước để tạo hơi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The steam spins a wheel called a turbine, and the turbine turns a machine that makes electricity.",
+        "vi": "Hơi nước làm quay bánh xe gọi là tua bin, và tua bin kéo cỗ máy tạo ra điện."
+      }
+    },
+    {
+      "question": {
+        "en": "What did wet air from a nuclear plant's towers make on a cold day?",
+        "vi": "Vào một ngày lạnh, hơi ẩm từ tháp của nhà máy điện hạt nhân đã tạo ra gì?"
+      },
+      "choices": [
+        {
+          "en": "A rainbow at night",
+          "vi": "Cầu vồng ban đêm"
+        },
+        {
+          "en": "Snow",
+          "vi": "Tuyết"
+        },
+        {
+          "en": "A sandstorm",
+          "vi": "Bão cát"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The warm, wet air met very cold air above the towers. The water in it froze and fell as snow.",
+        "vi": "Hơi ấm và ẩm gặp không khí rất lạnh phía trên tháp. Nước trong đó đóng băng rồi rơi xuống thành tuyết."
+      }
+    }
+  ],
+  "related": [
+    "what-is-radioactivity",
+    "how-half-life-works",
+    "what-is-fusion",
+    "how-small-is-an-atom"
+  ],
+  "sources": [
+    {
+      "title": "US Nuclear Regulatory Commission: What is nuclear energy?",
+      "url": "https://www.nrc.gov/reading-rm/basic-ref/students/what-is-nuclear-energy.html"
+    },
+    {
+      "title": "US Department of Energy: How does a nuclear reactor work?",
+      "url": "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work"
+    },
+    {
+      "title": "US EPA RadTown: Nuclear power plants",
+      "url": "https://www.epa.gov/radtown/nuclear-power-plants"
+    },
+    {
+      "title": "UNSCEAR (United Nations): The Chernobyl accident",
+      "url": "https://www.unscear.org/unscear/en/areas-of-work/chernobyl.html"
+    },
+    {
+      "title": "US Nuclear Regulatory Commission: Fukushima Dai-ichi",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/japan-events"
+    },
+    {
+      "title": "Our World in Data: Safest sources of energy",
+      "url": "https://ourworldindata.org/safest-sources-of-energy"
+    },
+    {
+      "title": "IEEE Spectrum: Steam from cooling towers spawns snowfall",
+      "url": "https://spectrum.ieee.org/a-different-kind-of-nuclear-winter-steam-from-cooling-towers-spawns-snowfall"
+    },
+    {
+      "title": "Al Jazeera: Finland's permanent nuclear waste repository (2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/23/finland-nearing-opening-of-worlds-first-permanent-nuclear-waste-repository"
+    }
+  ]
+}

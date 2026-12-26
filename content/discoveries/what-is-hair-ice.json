@@ -1,0 +1,192 @@
+{
+  "slug": "what-is-hair-ice",
+  "category": "strange",
+  "color": "forest",
+  "icon": "🧊",
+  "title": {
+    "en": "What is hair ice?",
+    "vi": "Băng tóc là gì?"
+  },
+  "hook": {
+    "en": "A dead branch has grown soft white hair in the night. Touch it and it melts.",
+    "vi": "Cành cây chết mọc tóc trắng mềm mượt trong đêm. Chạm vào là nó tan."
+  },
+  "search": {
+    "en": [
+      "forest",
+      "winter",
+      "frost",
+      "branch",
+      "white hair",
+      "dead wood"
+    ],
+    "vi": [
+      "rừng",
+      "mùa đông",
+      "sương giá",
+      "cành cây khô",
+      "sợi băng",
+      "tóc trắng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Fine, silky white threads of ice growing out of a dead beech branch",
+      "vi": "Những sợi băng trắng mảnh và mượt mọc ra từ một cành dẻ gai đã chết"
+    },
+    "credit": "D. Hofmann, G. Preuss and C. Mätzler, in Biogeosciences (2015)",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://bg.copernicus.org/articles/12/4261/2015/"
+  },
+  "guess": {
+    "question": {
+      "en": "Who helps the wood to grow hair made of ice?",
+      "vi": "Ai giúp khúc gỗ mọc “tóc” bằng băng?"
+    },
+    "choices": [
+      {
+        "en": "A small spider",
+        "vi": "Một chú nhện nhỏ"
+      },
+      {
+        "en": "A fungus in the wood",
+        "vi": "Nấm trong gỗ"
+      },
+      {
+        "en": "A bird with its nest",
+        "vi": "Chú chim đang làm tổ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Scientists killed the fungus in some wood. After that the wood grew no more ice hair.",
+      "vi": "Các nhà khoa học diệt nấm trong một số khúc gỗ. Sau đó gỗ không mọc tóc băng nữa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On a cold morning in the woods, a dead branch has white hair! It is soft and shiny, like the hair of a very old wizard.\n\nIt is not hair. It is ice! Each thread is thinner than your own hair.\n\nThe branch has a helper: a fungus, a relative of the mushrooms. It lives inside the wood. Water comes out of the wood and freezes, and the fungus helps the ice to stay in long, thin threads.\n\nWhen the Sun warms it, the hair melts away.",
+      "explorer": "Some mornings a rotten branch on the forest floor wears a white wig. Every strand is ice, up to 20 centimetres long and only about 0.02 millimetres thick. That is several times thinner than human hair.\n\nThis is hair ice, and it is choosy. It needs damp dead wood from trees with broad leaves, humid air and a temperature just under zero. Bark does not grow it, only bare wood.\n\nMore than a hundred years ago the scientist Alfred Wegener noticed the ice and also a fungus on the wood. Did the two belong together? In 2015 researchers in Germany and Switzerland showed that he was right. A fungus called Exidiopsis effusa was in every piece of hair-ice wood they looked at. When they killed it with hot water, the wood grew only a plain crust of ice.\n\nThe hair grows from the root, just like yours. New ice forms next to the wood and pushes the older ice out.",
+      "adult": "Alfred Wegener is famous for saying that continents drift. During the First World War he also puzzled over a stick. In the winter of 1916 to 1917, in the Vosges mountains, he saw tufts of ice as fine as silk growing out of dead branches. He suspected a fungus. It took almost a hundred years to prove.\n\nHair ice grows on rotting wood from broad-leaved trees, on humid nights just below freezing, and mostly between 45 and 55 degrees north. Strands reach 20 centimetres in length and keep their curls for hours, sometimes days.\n\nThat is odd. Close to melting point, small ice crystals normally merge quickly into larger ones. Something must be stopping them.\n\nIn 2015 a German and Swiss team tested wood in a garden shed. Fungus-killing chemicals or hot water put an end to the hair, though the same amount of ice still formed, now as a crust. One species, Exidiopsis effusa, was present in every sample, and in more than half it was the only fungus they found.\n\nSo the fungus does not make the ice. It styles it. The authors think it adds a substance to the water that keeps the thin strands from merging. In the melted hair they found broken-down lignin, the stuff that makes wood stiff, but could not yet say whether this was the secret ingredient.",
+      "deep_dive": "Hair ice is the work of two partners, and it took careful tests to tell their jobs apart.\n\nThe first partner is physics. Water sits in the fine pores of the wood. When the surface cools to just under zero, a thin film stays liquid between wood and ice, and suction draws more water from the pores towards the place where it freezes. New ice is added at the bottom and lifts the older ice away. This is called ice segregation. It happens in frozen soil as well, and it needs no living thing.\n\nThe second partner is a fungus. To find out what it contributes, researchers compared healthy wood with wood that had been heated or treated with fungicide. Both warmed and cooled in nearly the same way and both produced similar amounts of ice. So the fungus gives off hardly any heat and does not speed up freezing. The difference lay in form. With a living fungus the ice came out as separate hairs, each rooted at the end of a wood ray, one of the tiny channels that run outwards through the trunk. Without it there was only a crust.\n\nKeeping the shape is the harder half of the trick. Near zero, ice crystals tend to reorganise: big ones grow and small ones vanish. A bundle of hairs a hundredth or two of a millimetre thick ought to blur within a short time. Because it does not, the authors propose a recrystallisation inhibitor, a substance that sticks to the crystals and blocks the change. Some fish and plants protect themselves with proteins of that kind.\n\nNobody has yet caught the molecule. The melted hair contained several thousand different compounds, most of them related to broken-down lignin. The paper ends by saying that more work is needed to learn what they do.\n\nWhether the fungus gains anything is unknown too. One outside expert suggested that ice might help it to collect water."
+    },
+    "vi": {
+      "kids": "Một sáng mùa đông lạnh giá trong rừng, cành cây khô bỗng có tóc trắng! Tóc mềm và óng ả, như tóc của một ông phù thủy già ơi là già.\n\nĐó không phải là tóc. Đó là băng! Mỗi sợi còn mảnh hơn cả tóc của bạn.\n\nCành cây có một người giúp việc: một loại nấm, họ hàng của những cây nấm bạn hay thấy. Nấm sống trong gỗ. Nước từ gỗ rỉ ra rồi đông lại, và nấm giúp băng giữ được dáng những sợi dài, thật mảnh.\n\nKhi nắng lên, mái tóc tan mất.",
+      "explorer": "Có những buổi sáng, một cành cây mục trong rừng đội mái tóc giả trắng toát. Mỗi sợi đều là băng, dài tới 20 xentimét mà chỉ dày khoảng 0,02 milimét. Như vậy là mảnh hơn phần lớn tóc người vài lần.\n\nĐó là băng tóc, và nó rất kén chọn. Nó cần gỗ mục ẩm của cây lá rộng, không khí ẩm và nhiệt độ chỉ hơi dưới 0 độ C. Nó không mọc trên vỏ cây, chỉ mọc trên phần gỗ trần.\n\nHơn một trăm năm trước, nhà khoa học Alfred Wegener để ý thấy băng này và cả một loại nấm trên gỗ. Ông tự hỏi hai thứ có liên quan với nhau không. Năm 2015, các nhà nghiên cứu ở Đức và Thụy Sĩ chứng minh rằng ông đoán đúng. Khúc gỗ băng tóc nào họ xem cũng có loài nấm Exidiopsis effusa. Khi họ dùng nước nóng diệt nấm, gỗ chỉ còn mọc một lớp vỏ băng bình thường.\n\nBăng tóc mọc từ gốc, y như tóc bạn. Băng mới hình thành sát mặt gỗ và đẩy phần băng cũ ra ngoài.",
+      "adult": "Alfred Wegener nổi tiếng vì cho rằng các lục địa trôi dạt. Trong những năm Thế chiến thứ nhất, ông còn băn khoăn về một khúc cây. Mùa đông 1916 sang 1917, ở vùng núi Vosges, ông thấy những chùm băng mịn như tơ mọc ra từ cành khô. Ông ngờ rằng do nấm. Phải gần một trăm năm sau điều này mới được chứng minh.\n\nBăng tóc mọc trên gỗ mục của cây lá rộng, vào những đêm ẩm chỉ hơi dưới 0 độ C, chủ yếu trong khoảng 45 đến 55 độ vĩ bắc. Sợi băng dài tới 20 xentimét và giữ được nếp cong nhiều giờ, đôi khi nhiều ngày.\n\nĐiều đó khá lạ. Ở nhiệt độ gần tan, các tinh thể băng nhỏ thường nhanh chóng nhập lại thành tinh thể lớn. Hẳn phải có gì đó ngăn chúng.\n\nNăm 2015, một nhóm người Đức và Thụy Sĩ thử nghiệm với các khúc gỗ trong nhà kho ngoài vườn. Thuốc diệt nấm hoặc nước nóng làm tóc băng biến mất, dù lượng băng tạo ra vẫn như cũ, chỉ là thành một lớp vỏ. Loài nấm Exidiopsis effusa có mặt trong mọi mẫu, và ở hơn một nửa số mẫu, đó là loài nấm duy nhất họ tìm thấy.\n\nVậy nấm không làm ra băng. Nó “tạo kiểu” cho băng. Các tác giả cho rằng nấm thêm vào nước một chất giữ cho các sợi mảnh không nhập vào nhau. Trong nước băng tóc tan ra, họ tìm thấy lignin đã bị phân hủy, chất vốn làm gỗ cứng, nhưng chưa thể khẳng định đó có phải là bí quyết hay không.",
+      "deep_dive": "Băng tóc là sản phẩm của hai cộng sự, và phải thử nghiệm cẩn thận mới tách được việc của từng bên.\n\nCộng sự thứ nhất là vật lý. Nước nằm trong những lỗ rất nhỏ của gỗ. Khi bề mặt lạnh xuống hơi dưới 0 độ C, giữa gỗ và băng vẫn còn một màng nước lỏng, và lực hút kéo thêm nước từ các lỗ gỗ tới chỗ đang đông. Băng mới thêm vào ở phía dưới và nâng băng cũ lên. Hiện tượng này gọi là băng tách lớp. Nó cũng xảy ra trong đất đóng băng và chẳng cần sinh vật nào.\n\nCộng sự thứ hai là nấm. Để biết nấm góp phần gì, các nhà nghiên cứu so sánh gỗ bình thường với gỗ đã đun nóng hoặc xử lý thuốc diệt nấm. Cả hai ấm lên và lạnh đi gần như nhau, lượng băng tạo ra cũng tương đương. Vậy nấm hầu như không tỏa nhiệt và không làm nước đông nhanh hơn. Khác biệt nằm ở hình dạng. Khi nấm còn sống, băng mọc thành từng sợi riêng, mỗi sợi bắt đầu từ đầu một tia gỗ, tức một trong những rãnh nhỏ chạy từ trong ra ngoài thân cây. Không có nấm thì chỉ còn lớp vỏ băng.\n\nGiữ được hình dạng mới là nửa khó hơn. Gần 0 độ C, tinh thể băng có xu hướng sắp xếp lại: hạt lớn to thêm, hạt nhỏ biến mất. Một chùm sợi chỉ dày một hai phần trăm milimét đáng lẽ sẽ nhòe đi khá nhanh. Vì nó không nhòe, các tác giả cho rằng có một chất ức chế tái kết tinh, bám vào tinh thể và chặn sự thay đổi. Một số loài cá và cây cũng tự bảo vệ bằng những protein kiểu này.\n\nChưa ai tìm ra phân tử đó. Nước băng tóc tan chứa vài nghìn hợp chất khác nhau, phần lớn liên quan đến lignin đã phân hủy. Bài báo kết lại rằng cần nghiên cứu thêm để biết chúng làm gì.\n\nNấm có được lợi gì không thì cũng chưa rõ. Một chuyên gia ngoài nhóm gợi ý rằng băng có thể giúp nấm gom nước."
+    }
+  },
+  "didYouKnow": {
+    "en": "Alfred Wegener, who said that the continents move, was also the first scientist to study hair ice. He guessed that a fungus was behind it, and he was right.",
+    "vi": "Alfred Wegener, người nói rằng các lục địa di chuyển, cũng là nhà khoa học đầu tiên nghiên cứu băng tóc. Ông đoán do nấm gây ra, và ông đã đúng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fungus",
+        "vi": "nấm"
+      },
+      "meaning": {
+        "en": "A living thing that is neither plant nor animal. Mushrooms are fungi.",
+        "vi": "Sinh vật không phải thực vật cũng không phải động vật."
+      }
+    },
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid whose tiny parts are lined up in a regular pattern.",
+        "vi": "Chất rắn có các phần tử rất nhỏ xếp thành hàng lối đều đặn."
+      }
+    },
+    {
+      "term": {
+        "en": "humid",
+        "vi": "ẩm"
+      },
+      "meaning": {
+        "en": "Air is humid when it holds a lot of water.",
+        "vi": "Không khí ẩm là không khí chứa nhiều hơi nước."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does hair ice grow?",
+        "vi": "Băng tóc mọc ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "On dead wood",
+          "vi": "Trên gỗ khô chết"
+        },
+        {
+          "en": "On old men's chins",
+          "vi": "Trên cằm các cụ già"
+        },
+        {
+          "en": "On green grass",
+          "vi": "Trên cỏ xanh"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The fungus that shapes the ice lives inside dead wood.",
+        "vi": "Loài nấm tạo hình cho băng sống trong gỗ của cành cây đã chết."
+      }
+    },
+    {
+      "question": {
+        "en": "What else did Alfred Wegener say?",
+        "vi": "Alfred Wegener còn nói điều gì nữa?"
+      },
+      "choices": [
+        {
+          "en": "The Moon is made of ice",
+          "vi": "Mặt Trăng làm bằng băng"
+        },
+        {
+          "en": "Trees can walk at night",
+          "vi": "Cây biết đi vào ban đêm"
+        },
+        {
+          "en": "The continents move",
+          "vi": "Các lục địa di chuyển"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "He is best known for that idea, but he studied hair ice too.",
+        "vi": "Ông nổi tiếng nhất vì ý tưởng ấy, nhưng ông cũng nghiên cứu băng tóc."
+      }
+    }
+  ],
+  "related": [
+    "how-mushrooms-connect-forests",
+    "what-are-frost-flowers",
+    "why-ice-floats"
+  ],
+  "sources": [
+    {
+      "title": "Biogeosciences, 2015: Evidence for biological shaping of hair ice",
+      "url": "https://bg.copernicus.org/articles/12/4261/2015/"
+    },
+    {
+      "title": "Eos: Fungus, physics explain weird tresses of ice",
+      "url": "https://eos.org/articles/fungus-physics-explain-weird-tresses-of-ice"
+    },
+    {
+      "title": "University of Alaska Fairbanks: Hair ice enlivens an extended fall",
+      "url": "https://www.uaf.edu/news/hair-ice-enlivens-an-extended-fall.php"
+    },
+    {
+      "title": "Wikipedia: Hair ice",
+      "url": "https://en.wikipedia.org/wiki/Hair_ice"
+    }
+  ]
+}

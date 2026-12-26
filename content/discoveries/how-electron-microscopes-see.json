@@ -1,0 +1,197 @@
+{
+  "slug": "how-electron-microscopes-see",
+  "category": "science",
+  "color": "ember",
+  "icon": "🪲",
+  "title": {
+    "en": "How Do Electron Microscopes See?",
+    "vi": "Kính hiển vi điện tử nhìn thế nào?"
+  },
+  "hook": {
+    "en": "To photograph a tiny insect, scientists may dress it in gold!",
+    "vi": "Để chụp ảnh một con côn trùng bé xíu, có khi người ta mạ vàng cho nó!"
+  },
+  "search": {
+    "en": [
+      "gold",
+      "insect",
+      "tiny things",
+      "magnify",
+      "crystal",
+      "atom"
+    ],
+    "vi": [
+      "mạ vàng",
+      "côn trùng",
+      "phóng to",
+      "vật tí hon",
+      "tinh thể",
+      "nguyên tử"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A gray picture of an iron crystal with many flat sides, like a cut gem. It grew inside a rock from the Moon",
+      "vi": "Ảnh màu xám chụp một tinh thể sắt có nhiều mặt phẳng, giống viên đá quý đã mài. Nó lớn lên bên trong một hòn đá Mặt Trăng"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/S72-55208"
+  },
+  "guess": {
+    "question": {
+      "en": "What color are the pictures that come out of an electron microscope?",
+      "vi": "Hình từ kính hiển vi điện tử hiện ra có màu gì?"
+    },
+    "choices": [
+      {
+        "en": "Only gray",
+        "vi": "Chỉ có màu xám"
+      },
+      {
+        "en": "All the colors of the rainbow",
+        "vi": "Đủ các màu cầu vồng"
+      },
+      {
+        "en": "Pink",
+        "vi": "Màu hồng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The microscope does not use light, so it sees no colors. People often add them later on a computer.",
+      "vi": "Kính này không dùng ánh sáng nên không thấy màu. Người ta thường tô màu sau trên máy tính."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Some things are too small even for a good microscope. Light cannot show them. So scientists use something else: electrons! These are tiny bits that are found in every atom.\n\nThe microscope shoots a thin beam of electrons at a thing. The beam moves across it line by line, as you do when you read. A computer turns this into a picture.\n\nThe pictures are gray, because there is no light in them. Often the thing gets a very thin coat of gold first.\n\nEven crystals too small to see look like mountains!",
+      "explorer": "Light comes in waves, and very small things slip through between them, so to speak. Electrons can help. They are much smaller than atoms, and they behave like waves too, but like much, much shorter ones.\n\nGlass lenses are no use here. Instead, magnets bend the beam of electrons and gather it into a fine point. This point runs over the object line by line. Wherever it hits, it knocks out other electrons. A detector counts them: many make a bright dot, few make a dark one. Dot by dot, a picture grows.\n\nThe object usually sits in a chamber without air, because air would get in the way of the electrons. It has to be dry, and often it gets a thin coat of gold.\n\nThe crystal in the picture comes from the Moon. More than 300 like it would fit side by side in one millimeter!",
+      "adult": "In 1931 two researchers in Berlin, Max Knoll and his student Ernst Ruska, sent a beam of electrons through two magnetic coils and got an enlarged picture. It was only a modest beginning. But by 1933 Ruska had an instrument that saw more than any light microscope. The Nobel Prize for it took a little longer. It came in 1986, when he was 79 years old.\n\nThere are two main kinds. In one, the beam passes right through a very thin slice, much as light does in a school microscope. It shows the inside of things. In the other, a fine beam scans the surface line by line and measures the electrons that come back. That gives the famous pictures of flies' heads and pollen that look so solid you want to touch them. They can be enlarged more than 500,000 times.\n\nThe price is high. In most of these microscopes the object must stand a vacuum, so it has to be dry or frozen. Dried insects, feathers and shells manage this well, soft living things do not. A thin film of gold is often added.\n\nAnd the bright colors you may know from magazines? They are not real. The instrument measures only how many electrons arrive at each point, and that gives shades of gray. Everything else is painted in afterward, often to make different parts easier to tell apart.",
+      "deep_dive": "Every microscope that works with waves is limited by the length of those waves. Visible light measures a few hundred nanometers from crest to crest. Electrons, too, have a wavelength, as quantum physics discovered in the 1920s, and the faster they are, the shorter it is. In an electron microscope it can be more than 100,000 times shorter than that of light.\n\nSo you might expect it to show details 100,000 times finer. It does not, and the lenses are to blame. Magnetic lenses have errors that cannot be polished away as in glass. For decades, people therefore had to be content with far less than theory allowed. Only around the turn of the century did extra magnets, steered by computers, begin to correct the errors. Today the best instruments separate points less than 0.05 nanometers apart. Single atoms stand side by side like eggs in a box.\n\nFor biology there was another obstacle. The beam destroys delicate molecules, and the vacuum pulls the water out of them. Jacques Dubochet found a way out in the early 1980s: he cooled water so quickly that it had no time to form ice crystals and turned solid like glass. Joachim Frank developed methods to combine many blurry pictures into one sharp shape in three dimensions. Richard Henderson showed that this way of seeing could reach down to atoms. The three received the Nobel Prize in Chemistry in 2017. The method has revealed, for example, the surface of the Zika virus.\n\nRuska shared his own prize with two men who did without lenses altogether. Gerd Binnig and Heinrich Rohrer let an extremely fine needle glide just above a surface. A tiny electric current shows how close it is. This microscope does not look at all. It feels, a little like a finger reading Braille."
+    },
+    "vi": {
+      "kids": "Có những thứ nhỏ đến mức kính hiển vi tốt cũng chịu thua. Ánh sáng không cho ta thấy chúng được. Thế là các nhà khoa học dùng thứ khác: electron! Đó là những hạt tí hon có trong mọi nguyên tử.\n\nKính hiển vi điện tử bắn một chùm electron rất mảnh vào vật. Chùm ấy quét qua vật theo từng hàng, giống như khi bạn đọc sách. Máy tính biến kết quả thành một bức hình.\n\nHình có màu xám vì trong đó không có ánh sáng. Thường thì người ta phủ lên vật một lớp vàng cực mỏng trước đã.\n\nNgay cả những tinh thể bé đến mức mắt không thấy cũng trông như ngọn núi!",
+      "explorer": "Ánh sáng là sóng, và những vật rất nhỏ có thể nói là lọt qua giữa các con sóng ấy. Electron có thể giúp ta. Chúng nhỏ hơn nguyên tử rất nhiều và cũng có tính chất sóng, nhưng là sóng ngắn hơn rất, rất nhiều.\n\nThấu kính thủy tinh chẳng có ích gì ở đây. Thay vào đó, nam châm bẻ hướng chùm electron và gom nó thành một điểm thật nhỏ. Điểm ấy quét qua vật theo từng hàng. Chạm đến đâu, nó làm bật ra những electron khác ở đó. Một đầu dò đếm chúng: nhiều thì thành chấm sáng, ít thì thành chấm tối. Từng chấm một, bức hình hiện dần ra.\n\nVật thường được đặt trong một buồng không có không khí, vì không khí sẽ cản đường electron. Vật phải khô, và hay được phủ một lớp vàng mỏng.\n\nTinh thể trong hình đến từ Mặt Trăng. Hơn 300 tinh thể như thế xếp cạnh nhau mới dài một milimét!",
+      "adult": "Năm 1931, hai nhà nghiên cứu ở Berlin là Max Knoll và học trò Ernst Ruska cho một chùm electron đi qua hai cuộn dây từ và thu được một hình phóng to. Đó mới là bước khởi đầu khiêm tốn. Nhưng đến năm 1933, Ruska đã có một thiết bị nhìn rõ hơn mọi kính hiển vi quang học. Giải Nobel cho công trình này thì đến muộn hơn một chút. Mãi năm 1986 ông mới nhận giải, khi đã 79 tuổi.\n\nCó hai loại chính. Ở loại thứ nhất, chùm electron đi xuyên qua một lát cắt rất mỏng, gần giống ánh sáng trong kính hiển vi ở trường học. Nó cho thấy bên trong của vật. Ở loại thứ hai, một chùm rất mảnh quét bề mặt theo từng hàng và đo số electron bật trở lại. Nhờ vậy ta có những bức ảnh nổi tiếng về đầu ruồi và hạt phấn hoa, trông nổi khối đến mức chỉ muốn đưa tay chạm vào. Chúng có thể được phóng to hơn 500.000 lần.\n\nCái giá phải trả cũng cao. Trong phần lớn các kính này, vật phải chịu được chân không, nên phải khô hoặc đông lạnh. Côn trùng khô, lông chim và vỏ ốc chịu được dễ dàng, còn sinh vật mềm đang sống thì không. Người ta thường phủ thêm một lớp vàng mỏng.\n\nThế còn những màu sắc rực rỡ bạn từng thấy trên tạp chí? Chúng không có thật. Thiết bị chỉ đo xem có bao nhiêu electron đến từ mỗi điểm, và kết quả là các sắc độ xám. Mọi thứ khác được tô thêm về sau, thường là để dễ phân biệt các phần khác nhau.",
+      "deep_dive": "Mọi kính hiển vi dùng sóng đều bị giới hạn bởi độ dài của sóng ấy. Ánh sáng nhìn thấy có bước sóng vài trăm nanômét. Electron cũng có bước sóng, như vật lí lượng tử phát hiện vào những năm 1920, và electron càng nhanh thì bước sóng càng ngắn. Trong kính hiển vi điện tử, bước sóng ấy có thể ngắn hơn của ánh sáng trên 100.000 lần.\n\nVì thế ta dễ nghĩ rằng nó sẽ cho thấy những chi tiết nhỏ hơn 100.000 lần. Thực tế không được như vậy, và lỗi nằm ở thấu kính. Thấu kính từ có những sai lệch không thể mài đi như với thủy tinh. Suốt nhiều thập kỉ, người ta đành bằng lòng với kết quả kém xa mức lí thuyết cho phép. Chỉ đến khoảng đầu thế kỉ 21, những nam châm bổ sung do máy tính điều khiển mới bắt đầu sửa được các sai lệch ấy. Ngày nay, những thiết bị tốt nhất phân biệt được hai điểm cách nhau chưa đến 0,05 nanômét. Từng nguyên tử hiện ra cạnh nhau như trứng xếp trong vỉ.\n\nVới sinh học, còn một trở ngại nữa. Chùm electron phá hủy các phân tử mỏng manh, còn chân không thì hút hết nước của chúng. Đầu những năm 1980, Jacques Dubochet tìm ra lối thoát: ông làm lạnh nước nhanh đến mức nó không kịp tạo thành tinh thể băng mà đông cứng lại như thủy tinh. Joachim Frank phát triển các phương pháp ghép nhiều hình mờ thành một hình khối ba chiều sắc nét. Richard Henderson chứng minh rằng cách nhìn này có thể đạt đến mức nguyên tử. Ba người nhận giải Nobel Hóa học năm 2017. Chẳng hạn, phương pháp này đã cho thấy bề mặt của virus Zika.\n\nRuska nhận giải của mình cùng với hai người chẳng cần đến thấu kính nào. Gerd Binnig và Heinrich Rohrer cho một mũi kim cực nhọn lướt ngay trên bề mặt vật. Một dòng điện tí hon cho biết mũi kim ở gần đến đâu. Loại kính hiển vi này không hề nhìn. Nó sờ, hơi giống ngón tay đọc chữ nổi Braille."
+    }
+  },
+  "didYouKnow": {
+    "en": "Electron microscope pictures start out gray. The bright colors in many books were added later!",
+    "vi": "Hình từ kính hiển vi điện tử lúc đầu có màu xám. Màu sắc rực rỡ trong nhiều cuốn sách là do người ta tô thêm!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "electron",
+        "vi": "electron"
+      },
+      "meaning": {
+        "en": "A tiny bit of matter that is found in every atom.",
+        "vi": "Hạt tí hon có trong mọi nguyên tử."
+      }
+    },
+    {
+      "term": {
+        "en": "beam",
+        "vi": "chùm tia"
+      },
+      "meaning": {
+        "en": "A thin, straight stream, like the light of a flashlight.",
+        "vi": "Một luồng mảnh và thẳng, như ánh đèn pin."
+      }
+    },
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid thing whose tiny parts sit in neat rows.",
+        "vi": "Vật rắn có các hạt tí hon xếp thành hàng ngay ngắn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does this microscope use instead of light?",
+        "vi": "Kính hiển vi này dùng gì thay cho ánh sáng?"
+      },
+      "choices": [
+        {
+          "en": "Loud music",
+          "vi": "Tiếng nhạc to"
+        },
+        {
+          "en": "Warm water",
+          "vi": "Nước ấm"
+        },
+        {
+          "en": "Electrons",
+          "vi": "Electron"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A thin beam of electrons moves across the thing line by line.",
+        "vi": "Một chùm electron mảnh quét qua vật theo từng hàng."
+      }
+    },
+    {
+      "question": {
+        "en": "What do things often get before their picture is taken?",
+        "vi": "Trước khi chụp hình, vật thường được phủ gì?"
+      },
+      "choices": [
+        {
+          "en": "A thick layer of chocolate",
+          "vi": "Một lớp sô cô la thật dày"
+        },
+        {
+          "en": "A thin coat of gold",
+          "vi": "Một lớp vàng mỏng"
+        },
+        {
+          "en": "A wool coat",
+          "vi": "Một lớp len"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The coat of gold is very thin and helps to make a good picture.",
+        "vi": "Lớp vàng rất mỏng và giúp hình chụp được rõ."
+      }
+    }
+  ],
+  "related": [
+    "how-microscopes-see-small",
+    "how-small-is-an-atom",
+    "how-lenses-bend-light",
+    "how-germs-spread"
+  ],
+  "sources": [
+    {
+      "title": "Nobel Prize: Physics 1986",
+      "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/"
+    },
+    {
+      "title": "Nobel Prize: Chemistry 2017",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2017/press-release/"
+    },
+    {
+      "title": "NASA: Iron crystals in a Moon rock",
+      "url": "https://images.nasa.gov/details/S72-55208"
+    },
+    {
+      "title": "Wikipedia: Electron microscope",
+      "url": "https://en.wikipedia.org/wiki/Electron_microscope"
+    },
+    {
+      "title": "Wikipedia: Scanning electron microscope",
+      "url": "https://en.wikipedia.org/wiki/Scanning_electron_microscope"
+    }
+  ]
+}

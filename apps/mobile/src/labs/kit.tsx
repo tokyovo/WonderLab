@@ -13,7 +13,7 @@ import {
 } from "react-native";
 import Svg, { G } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { MIN_TOUCH } from "../theme.ts";
+import { accentRoom, MIN_TOUCH, type Face, type Theme } from "../theme.ts";
 import { buzz, interpolate, mapTo, NATIVE, useHold, useValue, type Num } from "./motion.ts";
 import { LabRoomContext, useStill } from "./room.ts";
 import { formatNumber, formatStep, longest, say, widest, withUnit } from "./words.ts";
@@ -97,6 +97,14 @@ export function lightColor(nm: number): string {
 export const visibleColor = (unit: string): ((value: number) => string) | undefined =>
   unit === "nm" ? lightColor : unit === "THz" ? (value) => lightColor(299_792 / value) : undefined;
 
+// The app's letters for the words in a lab. A set line gets room for the accents
+// on top. The signs ↺ ▼ ✓ ✗ are not in our fonts, so they keep the phone's.
+export function lettering(theme: Theme, face: Face, fontSize: number, lineHeight?: number): TextStyle {
+  const letters = { ...theme.face(face), fontSize };
+  if (lineHeight === undefined) return letters;
+  return { ...letters, lineHeight, paddingTop: accentRoom(face, fontSize * theme.phoneScale, lineHeight * theme.phoneScale) };
+}
+
 // Words that change while a child drags. The box is always as tall as the
 // longest of `options` needs, so nothing below it moves under the finger.
 // The negative margin lays the hidden texts over each other.
@@ -174,7 +182,7 @@ export function LabFrame({ scene, status, statuses = [], onReset, locale, childr
     <>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
         <View style={{ flex: 1, minHeight: theme.size(short ? 40 : 46), justifyContent: "center" }}>
-          <Steady testID="lab-status" live options={statuses} style={{ color: palette.ink, fontSize: theme.size(short ? 16 : 17), lineHeight: theme.size(short ? 20 : 23), fontWeight: "700" }}>{status}</Steady>
+          <Steady testID="lab-status" live options={statuses} style={{ ...lettering(theme, "strong", theme.size(short ? 16 : 17), theme.size(short ? 20 : 23)), color: palette.ink }}>{status}</Steady>
         </View>
         <Pressable
           testID="lab-reset"
@@ -208,7 +216,7 @@ export function Reading({ options = [], children }: { options?: readonly string[
   if (useStill()) return null;
   return (
     <View aria-hidden importantForAccessibility="no-hide-descendants" style={{ backgroundColor: NIGHT, paddingHorizontal: 16, paddingTop: 9, paddingBottom: 8 }}>
-      <Steady testID="lab-reading" options={options} style={{ color: "#fff", fontSize: theme.size(15), lineHeight: theme.size(20), fontWeight: "700" }}>{children}</Steady>
+      <Steady testID="lab-reading" options={options} style={{ ...lettering(theme, "strong", theme.size(15), theme.size(20)), color: "#fff" }}>{children}</Steady>
     </View>
   );
 }
@@ -338,7 +346,7 @@ export function Tag({ x, y, w = 120, align = "center", tone = "light", size = 13
   // In a small picture the words stay readable, so they need more of its width.
   // A sample on the Plus page is only half as wide, so there they may be tiny.
   const tiny = useStill() && k < 0.6;
-  const text: TextStyle = { fontSize: k < 1 ? Math.max(base * k, Math.min(base, tiny ? 9 : 13)) : base * k, fontWeight: "700", color: tone === "light" ? INK : "#fff", textAlign: align };
+  const text: TextStyle = { ...lettering(theme, "strong", k < 1 ? Math.max(base * k, Math.min(base, tiny ? 9 : 13)) : base * k), color: tone === "light" ? INK : "#fff", textAlign: align };
   const spill = useSpill();
   const room = align === "left" ? W + spill - x - 4 : align === "right" ? x + spill - 4 : W + spill * 2 - 8;
   const wide = k < 1 ? Math.max(w, Math.min(w / k, room)) : w;
@@ -483,6 +491,7 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
   const { theme } = useApp();
   const { palette, highContrast } = theme;
   const { fits } = useSnug();
+  const words = theme.size(small ? 14 : 16);
   const hold = useHold(onHold ?? onPress);
   // Fading a button makes its words unreadable, so a disabled one goes plain and dashed.
   const colour = disabled ? palette.paper : (fill ?? palette.paper);
@@ -510,7 +519,7 @@ export function LabButton({ label, icon, onPress, onHold, testID, fill, selected
       })}
     >
       {icon ? <Text allowFontScaling={false} style={{ fontSize: 24, lineHeight: 30, opacity: disabled ? 0.45 : 1 }}>{icon}</Text> : null}
-      {label ? <Text style={{ flexShrink: 1, color: disabled ? palette.muted : inkOn(colour), fontWeight: "800", fontSize: theme.size(small ? 14 : 16), textAlign: "center" }}>{label}</Text> : null}
+      {label ? <Text style={{ ...lettering(theme, "title", words, Math.ceil(words * 1.25)), flexShrink: 1, color: disabled ? palette.muted : inkOn(colour), textAlign: "center" }}>{label}</Text> : null}
     </Pressable>
   );
 }
@@ -557,13 +566,14 @@ export function Slider({ id, name, icon, value, text, widestText = text, min, ma
   const size = short ? 30 : tight ? 34 : 40;
   // A long name needs the whole width, or its value would take a second line.
   const between = tight && !(short && name.length + widestText.length > 24);
-  const line = short ? { lineHeight: theme.size(18) } : null;
+  const line = short ? theme.size(18) : undefined;
+  const valueLetters = lettering(theme, "strong", theme.size(short ? 14 : 15), line);
   const words = (
     <View pointerEvents="none" style={{ flexDirection: "row", flexWrap: "wrap", justifyContent: "space-between", columnGap: short ? 6 : 12 }}>
-      <Text style={[{ color: palette.ink, fontSize: theme.size(short ? 13 : tight ? 14 : 15), fontWeight: "700", flexShrink: 1 }, line]}>{icon ? `${icon} ${name}` : name}</Text>
+      <Text style={{ ...lettering(theme, "strong", theme.size(short ? 13 : tight ? 14 : 15), line), color: palette.ink, flexShrink: 1 }}>{icon ? `${icon} ${name}` : name}</Text>
       <View style={{ marginLeft: "auto" }}>
-        <Text aria-hidden importantForAccessibility="no" style={{ height: 0, opacity: 0, fontSize: theme.size(short ? 14 : 15), fontWeight: "800" }}>{widestText}</Text>
-        <Text testID={`${id}-value`} style={[{ color: palette.ink, fontSize: theme.size(short ? 14 : 15), fontWeight: "800", textAlign: "right" }, line]}>{text}</Text>
+        <Text aria-hidden importantForAccessibility="no" style={{ ...valueLetters, paddingTop: 0, height: 0, opacity: 0 }}>{widestText}</Text>
+        <Text testID={`${id}-value`} style={{ ...valueLetters, color: palette.ink, textAlign: "right" }}>{text}</Text>
       </View>
     </View>
   );
@@ -632,7 +642,7 @@ export function Nudge({ id, sign, spoken, disabled, onPress }: { id: string; sig
       onPressOut={hold.stop}
       style={({ pressed }) => ({ width: MIN_TOUCH, height: MIN_TOUCH, borderRadius: 16, alignItems: "center", justifyContent: "center", backgroundColor: palette.paper, borderWidth: highContrast ? 2 : 1, borderStyle: disabled ? "dashed" : "solid", borderColor: disabled ? palette.muted : palette.line, transform: [{ scale: pressed ? 0.9 : 1 }] })}
     >
-      <Text allowFontScaling={false} style={{ color: disabled ? palette.muted : palette.ink, fontSize: 26, lineHeight: 30, fontWeight: "800" }}>{sign}</Text>
+      <Text allowFontScaling={false} style={{ ...theme.face("strong"), color: disabled ? palette.muted : palette.ink, fontSize: 26, lineHeight: 30 }}>{sign}</Text>
     </Pressable>
   );
 }

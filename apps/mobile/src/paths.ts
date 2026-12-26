@@ -9,6 +9,8 @@ export type LearningPath = {
   readonly color: WonderColor;
   readonly name: Text;
   readonly slugs: readonly string[];
+  // The one of its slugs whose picture stands for the path.
+  readonly cover: string;
 };
 
 export const PATHS: readonly LearningPath[] = [
@@ -17,6 +19,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🚀",
     color: "space",
     name: t("Rockets and Planets", "Tên lửa và hành tinh"),
+    cover: "why-saturn-has-flat-rings",
     slugs: [
       "how-do-rockets-launch",
       "mid-autumn-moon-tides",
@@ -37,6 +40,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🌊",
     color: "ocean",
     name: t("Water and Oceans", "Nước và đại dương"),
+    cover: "how-ships-of-steel-float",
     slugs: [
       "why-ice-floats",
       "why-is-the-ocean-blue",
@@ -55,6 +59,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🏮",
     color: "ember",
     name: t("Wonders of Vietnam", "Kỳ diệu Việt Nam"),
+    cover: "tet-lunar-calendar",
     slugs: [
       "tet-lunar-calendar",
       "pho-broth-chemistry",
@@ -75,6 +80,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "💪",
     color: "berry",
     name: t("Your Amazing Body", "Cơ thể kỳ diệu"),
+    cover: "how-your-heart-works",
     slugs: [
       "why-we-get-goosebumps",
       "how-you-taste-food",
@@ -95,6 +101,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🧠",
     color: "night",
     name: t("Brain and Sleep", "Bộ não và giấc ngủ"),
+    cover: "why-we-dream",
     slugs: [
       "why-we-get-deja-vu",
       "how-memory-works",
@@ -108,6 +115,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🐾",
     color: "forest",
     name: t("Clever Animals", "Động vật tài ba"),
+    cover: "how-chameleons-change-color",
     slugs: [
       "why-do-cats-purr",
       "why-bees-dance",
@@ -127,6 +135,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🌱",
     color: "forest",
     name: t("How Life Grows", "Sự sống lớn lên"),
+    cover: "how-seeds-travel",
     slugs: [
       "how-plants-eat-sunlight",
       "why-leaves-change-color",
@@ -141,6 +150,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🌋",
     color: "earth",
     name: t("Restless Earth", "Trái Đất chuyển mình"),
+    cover: "how-volcanoes-erupt",
     slugs: [
       "why-do-earthquakes-happen",
       "how-volcanoes-erupt",
@@ -156,6 +166,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🌈",
     color: "sky",
     name: t("Light, Color and Sound", "Ánh sáng, màu sắc, âm thanh"),
+    cover: "how-rainbows-form",
     slugs: [
       "why-the-sky-is-blue",
       "how-music-makes-sound",
@@ -169,6 +180,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🍿",
     color: "ember",
     name: t("Everyday Magic", "Phép màu quanh ta"),
+    cover: "how-airplanes-stay-up",
     slugs: [
       "why-popcorn-pops",
       "how-soap-works",
@@ -184,6 +196,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "🏛️",
     color: "earth",
     name: t("Builders and Inventors", "Nhà xây dựng và phát minh"),
+    cover: "great-pyramid",
     slugs: [
       "roman-concrete",
       "great-pyramid",
@@ -199,6 +212,7 @@ export const PATHS: readonly LearningPath[] = [
     icon: "✨",
     color: "night",
     name: t("Stars and Big Mysteries", "Sao và bí ẩn lớn"),
+    cover: "how-telescopes-see-the-past",
     slugs: [
       "what-are-shooting-stars",
       "why-stars-twinkle",
@@ -219,4 +233,11 @@ export function readyPaths(wonders: readonly Wonder[], paths: readonly LearningP
     const [first, ...rest] = path.slugs.flatMap((slug) => bySlug.get(slug) ?? []);
     return first ? [{ ...path, wonders: [first, ...rest] as const }] : [];
   });
+}
+
+// The wonder whose picture goes on a path's card. The same picture never shows
+// twice on a screen, so a path whose cover is `shown` already takes another.
+export function pathCover({ cover, wonders }: ReadyPath, shown: readonly string[]): string {
+  const slugs: readonly string[] = wonders.map((wonder) => wonder.slug);
+  return [cover, ...slugs].find((slug) => slugs.includes(slug) && !shown.includes(slug)) ?? wonders[0].slug;
 }

@@ -1,0 +1,204 @@
+{
+  "slug": "how-jet-engines-work",
+  "category": "science",
+  "color": "ember",
+  "icon": "✈️",
+  "title": {
+    "en": "How Do Jet Engines Work?",
+    "vi": "Động cơ phản lực hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "There is a roaring fire inside, yet most of the air never goes near it!",
+    "vi": "Bên trong là ngọn lửa gầm rú, vậy mà phần lớn không khí chẳng hề đi qua lửa!"
+  },
+  "search": {
+    "en": [
+      "airplane",
+      "turbine",
+      "fan",
+      "fuel",
+      "airliner",
+      "flying"
+    ],
+    "vi": [
+      "máy bay",
+      "tua bin",
+      "quạt",
+      "nhiên liệu",
+      "ngọn lửa"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A model of a new jet engine in a NASA wind tunnel. The blades of the fan spin in the big round opening at the front",
+      "vi": "Mô hình một động cơ phản lực mới trong hầm gió của NASA. Quạt đang quay trong miệng tròn lớn phía trước"
+    },
+    "credit": "NASA/GRC/Bridget Caswell",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/GRC-2015-C-04209"
+  },
+  "guess": {
+    "question": {
+      "en": "The jet engine of a big airliner sucks in a huge amount of air. Where does most of it go?",
+      "vi": "Động cơ của máy bay chở khách lớn hút vào rất nhiều không khí. Phần lớn đi đâu?"
+    },
+    "choices": [
+      {
+        "en": "Straight into the hot fire",
+        "vi": "Vào thẳng ngọn lửa nóng"
+      },
+      {
+        "en": "Around the fire and out the back",
+        "vi": "Vòng qua lửa rồi ra phía sau"
+      },
+      {
+        "en": "Into the cabin for the people",
+        "vi": "Vào khoang cho hành khách thở"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The fire turns a giant fan. The fan blows most of the air past the fire, and that gives most of the push.",
+      "vi": "Lửa làm quay chiếc quạt khổng lồ. Quạt thổi phần lớn không khí vòng qua lửa, và chính nó đẩy máy bay nhiều nhất."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at the front of a jet engine. There is a giant fan! It spins very fast and sucks in air.\n\nSome of the air is squeezed tight. Fuel is sprayed in, and it burns with a hot, roaring flame. The hot gas rushes out of the back. On its way it turns a wheel, and the wheel keeps the big fan spinning.\n\nBut most of the air just flows around the fire. The fan blows it out of the back.\n\nAir goes backward, and the plane goes forward. Whoosh!",
+      "explorer": "A jet engine does four jobs, one behind the other: suck, squeeze, burn and blow.\n\nFirst the fan pulls air in. Then many rows of spinning blades squeeze a part of this air into a small space. Next, fuel is sprayed in and burns. The hot gas wants to spread out, so it shoots out of the back. The engine throws gas backward, and the gas pushes the engine forward.\n\nBut who turns the fan? The hot gas does! Before it leaves, it blows through a kind of windmill called a turbine. The turbine sits on the same rod as the blades in front and keeps them going.\n\nIn a big airliner, only a small part of the air goes through the fire. The rest flows around it and gives most of the push.\n\nThe first jet plane flew in Germany in August 1939. Its first real flight lasted only six minutes.",
+      "adult": "Early jet engines sent all their air through the fire and shot it out in a thin, very fast stream. That works, but it wastes fuel and makes a terrible noise. It is better to push a lot of air gently than a little air violently.\n\nSo the engines of modern airliners are mostly fan. In the middle sits the hot core, where air is compressed, mixed with fuel and burned. The hot gas drives turbines, and they turn the compressor and the big fan. The fan blows most of the air through a wide channel around the core. This cool stream provides most of the thrust.\n\nThe largest of these engines is the GE9X, made for the Boeing 777X. Its fan is about 3.4 meters across, as high as two adults standing on each other's shoulders. Around ten times as much air flows past the core as through it. In a test in 2017 it reached a record push of 597 kilonewtons, enough to hold up about 60 tonnes.\n\nWhat about birds? Engines must pass tests for that too, often with blocks of gelatin instead of real animals. If a big bird flies in, the engine does not have to keep running. But it must shut down safely, and airliners have at least one more.",
+      "deep_dive": "The hardest place in a jet engine is just behind the flame. There, the first row of turbine blades spins in gas of around 1,370 degrees Celsius. This gas can be hotter than the melting point of the metal that the blades are made of. At the same time, the blades are pulled outward with enormous force.\n\nThey survive thanks to several tricks. Cooler air from the compressor flows through channels inside each blade and comes out through tiny holes. It then lies over the surface like a thin protective film. A ceramic coating keeps more heat away. And the metal itself is special. Ordinary metal consists of many small crystals, and under heat and tension it slowly gives way along their borders. So the best blades are grown as one single crystal, without any borders at all.\n\nWhy go to such trouble? The hotter the gas and the higher the pressure, the more work an engine gets out of its fuel. The GE9X squeezes air to about 61 times the pressure it had at the front.\n\nThe other half of the story is the fan. Thrust depends on how much air you move and by how much you speed it up. The energy you need grows with the square of the speed. Moving twice the air at half the speed gives the same push for half the energy. That is why the fans have become bigger and bigger.\n\nThe jet engine has two fathers. Frank Whittle in Britain and Hans von Ohain in Germany worked on it at the same time. Von Ohain's engine flew first, on August 27, 1939, in the Heinkel He 178. Days later the Second World War began, and the first jets in service were built for war."
+    },
+    "vi": {
+      "kids": "Hãy nhìn phía trước động cơ phản lực. Có một chiếc quạt khổng lồ! Nó quay rất nhanh và hút không khí vào.\n\nMột phần không khí bị nén thật chặt. Nhiên liệu được phun vào rồi cháy thành ngọn lửa nóng rực, gầm rú. Khí nóng lao ra phía sau. Trên đường đi, nó làm quay một bánh xe, và bánh xe này giữ cho chiếc quạt lớn quay mãi.\n\nNhưng phần lớn không khí chỉ chảy vòng qua ngọn lửa. Quạt thổi nó ra phía sau.\n\nKhông khí đi về phía sau, máy bay tiến về phía trước. Vù!",
+      "explorer": "Động cơ phản lực làm bốn việc nối tiếp nhau: hút, nén, đốt và xả.\n\nĐầu tiên, quạt hút không khí vào. Sau đó, nhiều hàng cánh quay nén một phần không khí này vào một khoảng nhỏ. Tiếp theo, nhiên liệu được phun vào và cháy. Khí nóng muốn nở ra nên phụt mạnh ra phía sau. Động cơ đẩy khí về phía sau, còn khí đẩy động cơ về phía trước.\n\nNhưng cái gì làm quay chiếc quạt? Chính là khí nóng! Trước khi thoát ra, nó thổi qua một thứ giống như cối xay gió, gọi là tuabin. Tuabin nằm trên cùng một trục với các cánh phía trước và giữ cho chúng quay.\n\nỞ máy bay chở khách lớn, chỉ một phần nhỏ không khí đi qua lửa. Phần còn lại chảy vòng bên ngoài và tạo ra phần lớn lực đẩy.\n\nChiếc máy bay phản lực đầu tiên cất cánh ở Đức vào tháng 8 năm 1939. Chuyến bay thật sự đầu tiên của nó chỉ kéo dài sáu phút.",
+      "adult": "Các động cơ phản lực thời đầu cho toàn bộ không khí đi qua lửa rồi phụt ra thành một luồng hẹp và cực nhanh. Cách này chạy được, nhưng tốn nhiên liệu và ồn khủng khiếp. Đẩy nhẹ thật nhiều không khí thì lợi hơn là đẩy thật mạnh một ít không khí.\n\nVì thế, động cơ của máy bay chở khách ngày nay chủ yếu là quạt. Ở giữa là phần lõi nóng, nơi không khí được nén, trộn với nhiên liệu rồi đốt cháy. Khí nóng làm quay các tuabin, và tuabin làm quay máy nén cùng chiếc quạt lớn. Quạt thổi phần lớn không khí qua một ống rộng bao quanh lõi. Chính luồng khí mát này tạo ra phần lớn lực đẩy.\n\nLớn nhất trong số đó là động cơ GE9X, chế tạo cho máy bay Boeing 777X. Quạt của nó có đường kính khoảng 3,4 mét, cao bằng hai người lớn đứng trên vai nhau. Lượng không khí đi vòng ngoài nhiều gấp khoảng mười lần lượng đi qua lõi. Trong một lần thử năm 2017, nó đạt lực đẩy kỉ lục 597 kilôniutơn, đủ để nâng khoảng 60 tấn.\n\nCòn chim trời thì sao? Động cơ cũng phải qua các bài thử về chuyện này, thường dùng những khối gelatin thay cho chim thật. Nếu một con chim lớn bay vào, động cơ không bắt buộc phải chạy tiếp. Nhưng nó phải ngừng một cách an toàn, và máy bay chở khách còn ít nhất một động cơ nữa.",
+      "deep_dive": "Chỗ khắc nghiệt nhất trong động cơ phản lực nằm ngay sau ngọn lửa. Ở đó, hàng cánh tuabin đầu tiên quay trong luồng khí nóng khoảng 1.370 độ C. Luồng khí này có thể nóng hơn cả nhiệt độ nóng chảy của kim loại làm ra cánh. Cùng lúc ấy, các cánh còn bị kéo ra ngoài với một lực khổng lồ.\n\nChúng trụ được nhờ nhiều mẹo. Không khí mát hơn lấy từ máy nén chạy trong các rãnh bên trong mỗi cánh rồi thoát ra qua những lỗ nhỏ xíu. Nó phủ lên bề mặt cánh như một lớp màng mỏng che chở. Một lớp gốm phủ ngoài ngăn bớt nhiệt. Bản thân kim loại cũng rất đặc biệt. Kim loại thường gồm vô số tinh thể nhỏ, và khi vừa nóng vừa bị kéo căng, nó biến dạng dần dọc theo ranh giới giữa các tinh thể. Vì thế những cánh tốt nhất được nuôi thành một tinh thể duy nhất, hoàn toàn không có ranh giới nào.\n\nSao phải kì công đến vậy? Khí càng nóng và áp suất càng cao thì động cơ càng lấy được nhiều công từ nhiên liệu. Động cơ GE9X nén không khí tới áp suất gấp khoảng 61 lần so với ở cửa vào.\n\nNửa còn lại của câu chuyện là chiếc quạt. Lực đẩy phụ thuộc vào việc ta đẩy bao nhiêu không khí và làm nó nhanh thêm bao nhiêu. Còn năng lượng phải tốn thì tăng theo bình phương tốc độ. Đẩy lượng không khí gấp đôi với tốc độ bằng một nửa cho cùng lực đẩy mà chỉ tốn một nửa năng lượng. Đó là lí do quạt ngày càng lớn.\n\nĐộng cơ phản lực có hai người cha. Frank Whittle ở Anh và Hans von Ohain ở Đức cùng nghiên cứu nó trong một thời kì. Động cơ của von Ohain bay trước, ngày 27 tháng 8 năm 1939, trên chiếc Heinkel He 178. Vài ngày sau, Chiến tranh thế giới thứ hai bùng nổ, và những máy bay phản lực đầu tiên được đưa vào sử dụng là để phục vụ chiến tranh."
+    }
+  },
+  "didYouKnow": {
+    "en": "The first jet plane took off in 1939. Its first real flight lasted only six minutes!",
+    "vi": "Chiếc máy bay phản lực đầu tiên cất cánh năm 1939. Chuyến bay thật sự đầu tiên của nó chỉ kéo dài sáu phút!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fan",
+        "vi": "quạt"
+      },
+      "meaning": {
+        "en": "The big wheel of blades at the front that pulls air in.",
+        "vi": "Bánh xe lớn gắn nhiều cánh ở phía trước, hút không khí vào."
+      }
+    },
+    {
+      "term": {
+        "en": "fuel",
+        "vi": "nhiên liệu"
+      },
+      "meaning": {
+        "en": "Something that is burned to make heat or to drive an engine.",
+        "vi": "Chất được đốt để tạo nhiệt hoặc làm động cơ chạy."
+      }
+    },
+    {
+      "term": {
+        "en": "turbine",
+        "vi": "tuabin"
+      },
+      "meaning": {
+        "en": "A wheel with blades that is turned by rushing gas or water.",
+        "vi": "Bánh xe có nhiều cánh, quay nhờ khí hoặc nước chảy mạnh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What sits at the front of the engine?",
+        "vi": "Phía trước động cơ có gì?"
+      },
+      "choices": [
+        {
+          "en": "A giant fan",
+          "vi": "Chiếc quạt khổng lồ"
+        },
+        {
+          "en": "A big lamp",
+          "vi": "Một chiếc đèn lớn"
+        },
+        {
+          "en": "A big water tank",
+          "vi": "Một bể nước lớn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It spins very fast and sucks in air.",
+        "vi": "Nó quay rất nhanh và hút không khí vào."
+      }
+    },
+    {
+      "question": {
+        "en": "Air shoots out of the back. Which way does the plane go?",
+        "vi": "Không khí phụt ra sau. Máy bay đi về phía nào?"
+      },
+      "choices": [
+        {
+          "en": "Backward too",
+          "vi": "Cũng lùi về sau"
+        },
+        {
+          "en": "Around in circles",
+          "vi": "Quay vòng tròn"
+        },
+        {
+          "en": "It moves forward",
+          "vi": "Tiến về phía trước"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The engine pushes the air back, and the air pushes the engine forward.",
+        "vi": "Động cơ đẩy không khí về phía sau, còn không khí đẩy động cơ về phía trước."
+      }
+    }
+  ],
+  "related": [
+    "how-airplanes-stay-up",
+    "how-do-rockets-launch",
+    "how-helicopters-hover",
+    "what-is-a-sonic-boom"
+  ],
+  "sources": [
+    {
+      "title": "NASA Glenn Research Center: How does a jet engine work?",
+      "url": "https://www.grc.nasa.gov/www/k-12/UEET/StudentSite/engines.html"
+    },
+    {
+      "title": "Wikipedia: Turbofan",
+      "url": "https://en.wikipedia.org/wiki/Turbofan"
+    },
+    {
+      "title": "Wikipedia: General Electric GE9X",
+      "url": "https://en.wikipedia.org/wiki/General_Electric_GE9X"
+    },
+    {
+      "title": "Wikipedia: Turbine blade",
+      "url": "https://en.wikipedia.org/wiki/Turbine_blade"
+    },
+    {
+      "title": "Wikipedia: Heinkel He 178",
+      "url": "https://en.wikipedia.org/wiki/Heinkel_He_178"
+    },
+    {
+      "title": "Wikipedia: Hans von Ohain",
+      "url": "https://en.wikipedia.org/wiki/Hans_von_Ohain"
+    },
+    {
+      "title": "Wikipedia: Bird strike",
+      "url": "https://en.wikipedia.org/wiki/Bird_strike"
+    }
+  ]
+}
