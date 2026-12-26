@@ -1,0 +1,199 @@
+{
+  "slug": "why-the-north-star-stays-still",
+  "category": "space",
+  "color": "night",
+  "icon": "🌟",
+  "title": {
+    "en": "Why the North Star stays still",
+    "vi": "Vì sao sao Bắc Cực đứng yên"
+  },
+  "hook": {
+    "en": "All night long, the stars wander across the sky. One hardly moves at all.",
+    "vi": "Suốt đêm, các vì sao đi ngang bầu trời. Có một ngôi gần như không nhúc nhích."
+  },
+  "search": {
+    "en": [
+      "Polaris",
+      "pole star",
+      "finding north",
+      "Big Dipper",
+      "compass",
+      "Earth's axis",
+      "star trails"
+    ],
+    "vi": [
+      "Polaris",
+      "tìm hướng bắc",
+      "Bắc Đẩu",
+      "la bàn",
+      "trục Trái Đất",
+      "định hướng",
+      "sao trên biển"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A night photo with a very long exposure. The stars have drawn circles around one point in the sky, next to the round dome of a large telescope",
+      "vi": "Ảnh chụp ban đêm phơi sáng rất lâu. Các ngôi sao vẽ thành những vòng tròn quanh một điểm trên trời, bên cạnh mái vòm của một kính thiên văn lớn"
+    },
+    "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/T. Matsopoulos",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://noirlab.edu/public/images/iotw2506a/"
+  },
+  "guess": {
+    "question": {
+      "en": "You travel from Hanoi south to Ho Chi Minh City. What does the North Star do?",
+      "vi": "Bạn đi từ Hà Nội vào Thành phố Hồ Chí Minh. Sao Bắc Cực sẽ thế nào?"
+    },
+    "choices": [
+      {
+        "en": "It shines twice as brightly",
+        "vi": "Nó sáng gấp đôi"
+      },
+      {
+        "en": "It stays just as high",
+        "vi": "Nó vẫn cao như cũ"
+      },
+      {
+        "en": "It stands lower in the sky",
+        "vi": "Nó xuống thấp hơn"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The farther south you go, the lower it stands. South of the equator, it is gone.",
+      "vi": "Càng đi về phía nam, bạn thấy nó càng thấp. Qua khỏi xích đạo thì không còn thấy nữa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "At night, the stars seem to travel across the sky. But one stays in its place: the North Star.\n\nSit on a spinning chair and look up at the ceiling. Everything turns in circles. Only the spot right above your head stays still.\n\nThe Earth is like that chair. It turns, and we turn with it. The North Star stands almost exactly above the North Pole.\n\nSo it always shows where north is. In Vietnam, you find it low in the sky. The farther south you go, the lower it stands.",
+      "explorer": "Many people think that the North Star is the brightest of all stars. It is not! Many others are brighter. It is famous only because of its place.\n\nThis is how you find it. Look for the seven stars of the Big Dipper. In the evening, that is easiest around April. Take the two stars at the front of the bowl, draw a line through them and make it five times as long. There it is.\n\nHow high should you look? Stretch out your arm and make a fist. A fist covers about ten degrees of the sky. In Hanoi, the North Star stands about two fists above the horizon. In Ho Chi Minh City, it is only about one fist, so houses and trees often hide it. A beach or a field with a free view to the north is a good place.",
+      "adult": "The height of the North Star tells you something useful: how far north you are. At the North Pole, it stands right above your head. At the equator, it lies on the horizon. In between, its height in degrees is almost the same as your latitude. Hanoi lies about 21 degrees north, and that is how high the star stands there.\n\nFor sailors, this was a gift. On the open sea, there are no signposts. But whoever could measure the height of this one star knew how far north the ship was. And whoever sailed toward it was sailing north. Unlike a compass needle, the star shows true north, the direction to the pole around which the Earth turns.\n\nSouth of the equator, it disappears below the horizon. No bright star stands above the South Pole. People there use the Southern Cross to find the way.\n\nDoes the North Star really stand still? Not quite. It is a little less than one degree away from the exact point. So it draws a tiny circle every day, so small that you do not notice it.\n\nYou can test it with a phone or a camera that takes long exposures. Set it up firmly, point it north, and leave it for a while. The stars become curved lines. The closer they are to the North Star, the smaller their circles.",
+      "deep_dive": "Being the North Star is a job for a limited time. The Earth's axis wobbles slowly, like the axis of a spinning top. One full round takes about 26,000 years. During that time, the axis points to one star after another, and often to no bright star at all.\n\nAbout 5,000 years ago, a faint star called Thuban stood close to the pole, even closer than ours does today. Five hundred years ago, Polaris, our North Star, was still about three degrees off. Around the year 2100, it will come closest. After that, it will slowly move away again. In about 12,000 years, bright Vega will be near the pole, as it was about 14,000 years ago.\n\nThe star itself is worth a look too. Polaris is a giant, about 46 times as wide as the Sun. It swells and shrinks a little every few days, and its brightness changes slightly. Stars of this kind are called Cepheids. Astronomers use them to measure great distances, and Polaris is the closest one to us. Two smaller stars belong to it as well. You can see one of them in a telescope.\n\nHow far away is it? Two space telescopes gave somewhat different answers, about 430 and about 450 light-years. So the light that you see tonight set out more than 400 years ago.\n\nFrom Vietnam, you do not need any of this to use it. Look north, about one to two fists above the horizon, for a medium-bright star that stands alone. Look again two hours later. If the others have moved and this one has not, you have found it."
+    },
+    "vi": {
+      "kids": "Ban đêm, các ngôi sao trông như đang đi ngang bầu trời. Nhưng có một ngôi đứng yên tại chỗ: sao Bắc Cực.\n\nBạn hãy ngồi lên ghế xoay và nhìn lên trần nhà. Mọi thứ đều quay vòng. Chỉ có điểm ngay trên đầu bạn là đứng yên.\n\nTrái Đất cũng giống cái ghế ấy. Nó quay, và chúng ta quay theo. Sao Bắc Cực nằm gần như đúng phía trên Bắc Cực.\n\nVì thế nó luôn chỉ cho ta hướng bắc. Ở Việt Nam, bạn thấy nó ở thấp trên bầu trời. Càng đi về phía nam, nó càng thấp.",
+      "explorer": "Nhiều người tưởng sao Bắc Cực là ngôi sao sáng nhất. Không phải đâu! Có nhiều ngôi sao khác sáng hơn. Nó nổi tiếng chỉ nhờ chỗ đứng của mình.\n\nCách tìm nó như sau. Bạn hãy tìm bảy ngôi sao của nhóm Bắc Đẩu, trông như cái gáo. Vào buổi tối, dễ thấy nhất là khoảng tháng Tư. Lấy hai ngôi sao ở thành ngoài của cái gáo, kẻ một đường qua chúng rồi kéo dài gấp năm lần. Nó ở đó.\n\nPhải nhìn cao đến đâu? Bạn duỗi thẳng tay và nắm tay lại. Một nắm tay che khoảng mười độ của bầu trời. Ở Hà Nội, sao Bắc Cực cao hơn đường chân trời khoảng hai nắm tay. Ở Thành phố Hồ Chí Minh, nó chỉ cao khoảng một nắm tay, nên nhà cửa và cây cối thường che mất. Một bãi biển hay cánh đồng thoáng về phía bắc là chỗ ngắm tốt.",
+      "adult": "Độ cao của sao Bắc Cực cho bạn biết một điều có ích: bạn đang ở xa về phía bắc đến đâu. Ở Bắc Cực, nó nằm ngay trên đầu bạn. Ở xích đạo, nó nằm sát đường chân trời. Ở khoảng giữa, độ cao của nó tính bằng độ gần đúng bằng vĩ độ nơi bạn đứng. Hà Nội nằm ở khoảng 21 độ vĩ bắc, và ở đó ngôi sao cũng cao chừng ấy độ.\n\nVới người đi biển, đó là một món quà. Ngoài khơi không có biển chỉ đường. Nhưng ai đo được độ cao của ngôi sao này thì biết tàu đang ở xa về phía bắc đến đâu. Còn ai lái tàu về phía nó thì đang đi về hướng bắc. Khác với kim la bàn, ngôi sao chỉ đúng hướng bắc thật, tức hướng về cực mà Trái Đất quay quanh.\n\nỞ phía nam xích đạo, nó khuất dưới đường chân trời. Phía trên Nam Cực không có ngôi sao sáng nào. Người ở đó dùng chòm Nam Thập Tự để tìm đường.\n\nSao Bắc Cực có đứng yên thật không? Không hẳn. Nó lệch khỏi điểm chính xác gần một độ. Vì thế mỗi ngày nó vẽ một vòng tròn tí hon, nhỏ đến mức bạn không nhận ra.\n\nBạn có thể thử bằng điện thoại hay máy ảnh chụp được phơi sáng lâu. Đặt máy thật chắc, hướng về phía bắc và để yên một lúc. Các ngôi sao sẽ thành những đường cong. Càng gần sao Bắc Cực, vòng tròn càng nhỏ.",
+      "deep_dive": "Làm sao Bắc Cực là một công việc có thời hạn. Trục Trái Đất lắc lư chậm chạp, giống trục của một con quay. Một vòng trọn vẹn mất khoảng 26.000 năm. Trong thời gian đó, trục lần lượt chỉ về ngôi sao này đến ngôi sao khác, và nhiều khi chẳng chỉ vào ngôi sao sáng nào.\n\nKhoảng 5.000 năm trước, một ngôi sao mờ tên là Thuban nằm sát cực, còn gần hơn cả sao Bắc Cực ngày nay. Năm trăm năm trước, Polaris, tức sao Bắc Cực của chúng ta, vẫn còn lệch khoảng ba độ. Đến khoảng năm 2100, nó sẽ ở gần nhất. Sau đó nó lại từ từ rời xa. Khoảng 12.000 năm nữa, sao Vega sáng rực sẽ ở gần cực, như đã từng ở đó khoảng 14.000 năm trước.\n\nBản thân ngôi sao này cũng rất đáng tìm hiểu. Polaris là một ngôi sao khổng lồ, rộng gấp khoảng 46 lần Mặt Trời. Cứ vài ngày, nó lại phồng ra rồi co lại một chút, và độ sáng cũng thay đổi nhẹ. Những ngôi sao kiểu này gọi là sao Cepheid. Các nhà thiên văn dùng chúng để đo những khoảng cách rất lớn, và Polaris là ngôi gần chúng ta nhất. Nó còn có hai ngôi sao nhỏ hơn đi cùng. Một trong hai ngôi ấy có thể nhìn thấy qua kính thiên văn.\n\nNó cách ta bao xa? Hai kính thiên văn vũ trụ cho câu trả lời hơi khác nhau: khoảng 430 và khoảng 450 năm ánh sáng. Vậy ánh sáng bạn thấy tối nay đã lên đường từ hơn 400 năm trước.\n\nỞ Việt Nam, bạn không cần biết hết những điều này mới dùng được nó. Hãy nhìn về phía bắc, cao hơn chân trời khoảng một đến hai nắm tay, và tìm một ngôi sao sáng vừa phải đứng một mình. Hai giờ sau, bạn nhìn lại. Nếu những ngôi khác đã dời chỗ mà ngôi này thì không, bạn đã tìm thấy nó."
+    }
+  },
+  "didYouKnow": {
+    "en": "The North Star is not the brightest star in the sky. Many other stars are brighter!",
+    "vi": "Sao Bắc Cực không phải là ngôi sao sáng nhất trên trời. Có nhiều ngôi sao khác sáng hơn!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pole",
+        "vi": "cực"
+      },
+      "meaning": {
+        "en": "One of the two points around which the Earth turns.",
+        "vi": "Một trong hai điểm mà Trái Đất quay quanh."
+      }
+    },
+    {
+      "term": {
+        "en": "horizon",
+        "vi": "đường chân trời"
+      },
+      "meaning": {
+        "en": "The line where the sky and the land or sea seem to meet.",
+        "vi": "Đường mà bầu trời như chạm vào mặt đất hay mặt biển."
+      }
+    },
+    {
+      "term": {
+        "en": "equator",
+        "vi": "xích đạo"
+      },
+      "meaning": {
+        "en": "The line around the middle of the Earth, between the two poles.",
+        "vi": "Đường vòng quanh giữa Trái Đất, nằm giữa hai cực."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do the stars seem to travel across the sky at night?",
+        "vi": "Vì sao ban đêm các ngôi sao trông như đi ngang bầu trời?"
+      },
+      "choices": [
+        {
+          "en": "The Earth turns",
+          "vi": "Trái Đất quay"
+        },
+        {
+          "en": "The wind pushes them",
+          "vi": "Gió đẩy chúng"
+        },
+        {
+          "en": "They run from the Moon",
+          "vi": "Chúng chạy trốn Mặt Trăng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "We turn with the Earth, as if on a spinning chair.",
+        "vi": "Ta quay cùng Trái Đất, như ngồi trên ghế xoay."
+      }
+    },
+    {
+      "question": {
+        "en": "Is the North Star the brightest star in the sky?",
+        "vi": "Sao Bắc Cực có phải là ngôi sao sáng nhất trên trời không?"
+      },
+      "choices": [
+        {
+          "en": "Yes, by far",
+          "vi": "Phải, sáng hơn hẳn"
+        },
+        {
+          "en": "No, many are brighter",
+          "vi": "Không, nhiều ngôi sáng hơn"
+        },
+        {
+          "en": "Only in winter, when it snows",
+          "vi": "Chỉ vào mùa đông, khi có tuyết"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It is famous for its place, not for its light.",
+        "vi": "Nó nổi tiếng nhờ chỗ đứng, không phải nhờ ánh sáng."
+      }
+    }
+  ],
+  "related": [
+    "how-to-find-the-southern-cross",
+    "constellations-around-the-world",
+    "polynesian-wayfinding",
+    "what-is-a-solar-day"
+  ],
+  "sources": [
+    {
+      "title": "NASA: What is the North Star and how do you find it?",
+      "url": "https://science.nasa.gov/solar-system/what-is-the-north-star-and-how-do-you-find-it/"
+    },
+    {
+      "title": "NOIRLab: Star trails above Gemini North",
+      "url": "https://noirlab.edu/public/images/iotw2506a/"
+    },
+    {
+      "title": "timeanddate: Measuring the sky by hand",
+      "url": "https://www.timeanddate.com/astronomy/measuring-the-sky-by-hand.html"
+    },
+    {
+      "title": "Wikipedia: Pole star",
+      "url": "https://en.wikipedia.org/wiki/Pole_star"
+    },
+    {
+      "title": "Wikipedia: Polaris",
+      "url": "https://en.wikipedia.org/wiki/Polaris"
+    }
+  ]
+}

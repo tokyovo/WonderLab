@@ -1,0 +1,201 @@
+{
+  "slug": "the-animal-that-needs-no-oxygen",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🐠",
+  "title": {
+    "en": "An animal that needs no oxygen?",
+    "vi": "Con vật không cần oxygen?"
+  },
+  "hook": {
+    "en": "People, whales, ants: they all need it. Did researchers find an exception?",
+    "vi": "Người, cá voi, kiến: ai cũng cần nó. Các nhà nghiên cứu đã tìm ra một ngoại lệ ư?"
+  },
+  "search": {
+    "en": [
+      "Henneguya",
+      "parasite",
+      "breathing",
+      "mitochondria",
+      "jellyfish family",
+      "tiny creature"
+    ],
+    "vi": [
+      "Henneguya",
+      "ký sinh trùng",
+      "hô hấp",
+      "ty thể",
+      "họ hàng của sứa",
+      "sinh vật tí hon"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a red salmon in a river. A large circle shows, much enlarged, what is hidden in its flesh: tiny blue creatures with two thin tails",
+      "vi": "Hình vẽ một con cá hồi đỏ dưới sông. Một vòng tròn lớn phóng to những gì ẩn trong thịt cá: các sinh vật xanh tí hon có hai chiếc đuôi mảnh"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "This tiny animal seems to do without oxygen. Where does it live?",
+      "vi": "Con vật tí hon này dường như không cần oxygen. Nó sống ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "In the flesh of salmon",
+        "vi": "Trong thịt cá hồi"
+      },
+      {
+        "en": "On the top of high mountains",
+        "vi": "Trên đỉnh những ngọn núi cao"
+      },
+      {
+        "en": "In the sand of hot deserts",
+        "vi": "Trong cát sa mạc nóng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "It is a parasite: it lives inside another animal. There, it probably gets everything that it needs.",
+      "vi": "Nó là ký sinh trùng, tức là sống bên trong con vật khác. Ở đó, có lẽ nó có đủ mọi thứ nó cần."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You breathe in, and oxygen from the air goes into your body. You need it for running, playing and thinking. Almost all animals need it.\n\nBut in the flesh of some salmon lives something tiny. Its name is Henneguya. It is so small that you can only see it with a microscope. And it is an animal, a distant relative of the jellyfish!\n\nResearchers read its building plan. The part for using oxygen was missing! So it seems to live without it. How does it do that? Nobody knows exactly yet.",
+      "explorer": "In almost every one of your cells, there are tiny power plants. They are called mitochondria. With the help of oxygen, they turn food into energy. They even have a small building plan of their own.\n\nIn 2020, a team looked for this plan in Henneguya. They searched and searched. In a close relative, they found it right away with the same method. In Henneguya, there was nothing. Many other instructions for using oxygen were missing too, or they were broken.\n\nSo it was not that somebody had looked badly. This animal really seems to have lost its power plants, or at least the part that uses oxygen.\n\nWhat does it live on? Perhaps it takes ready-made energy from the fish. That is a guess and has not been shown.",
+      "adult": "Henneguya has a complicated life. First, it lives in a salmon, for years, packed into small white lumps in the flesh. When the salmon dies after laying its eggs in the river, the tiny spores get into the water. Next, researchers think, comes a worm at the bottom of the river. In the worm, the parasite would change its shape and then reach young salmon again. Nobody has watched the whole journey yet.\n\nOne spore is about ten micrometers long. A hundred of them in a row would be as long as one millimeter. It has two thin tails and two capsules with a rolled-up thread. These capsules give away its family: jellyfish have very similar ones for stinging. But everything else that you know from a jellyfish has been lost: mouth, stomach, nerves and muscles.\n\nThis is not a mistake of nature. A parasite lives in the middle of its food. Whatever it does not need any more can disappear over time without doing it any harm. Deep in the flesh of the fish, there may be little oxygen anyway.\n\nDoes it make people sick? According to fish experts at Oregon State University, it does not harm people or pets, and the salmon do not seem to suffer much either. It just does not look nice. If you ever see something strange in your food, show it to an adult.",
+      "deep_dive": "The headlines said: “The first animal that does not breathe!” What was really found? The researchers read the genetic material and saw that the genes for using oxygen are missing. From that, they conclude that the animal cannot use oxygen. This is a strong argument, because without a building plan there is no machine. But as far as we could find, nobody has yet measured it in a living Henneguya. And it is an open question where its energy comes from. Some single-celled creatures without oxygen have other ways of making energy, but it has not been shown that Henneguya uses one of them.\n\nIt is not the first candidate, either. In 2010, researchers reported on tiny animals from the bottom of the Mediterranean Sea, more than 3,000 meters deep, called loriciferans. There lies a lake of very salty water without any oxygen. The animals seemed to live there. Another team went to such salt lakes in 2011 and looked again. It found no signs of living animals in the deepest layer that it could sample. Perhaps dead animals had only sunk down there, and bacteria inside them made them seem alive. The matter has not been settled.\n\nRelatives of Henneguya are now being studied as well. In 2026, a team described a species from a freshwater fish. Its young stages have normal power plants. In the ripe spores, the inner folds that are needed for breathing are gone. Perhaps the loss happened step by step: first a rest during one part of life, then forever. That is only an idea so far.\n\nWhy is that important? In school, people learn that animals need oxygen. For millions of species, that is right. But now there seems to be at least one that breaks the rule, and it was not found on a distant planet, but in a fish that people had known for a long time."
+    },
+    "vi": {
+      "kids": "Bạn hít vào, và oxygen trong không khí đi vào cơ thể. Bạn cần nó để chạy, để chơi và để suy nghĩ. Gần như mọi con vật đều cần nó.\n\nNhưng trong thịt của một số con cá hồi có một thứ tí hon sinh sống. Tên nó là Henneguya. Nó nhỏ đến mức phải có kính hiển vi mới thấy được. Và nó là một con vật, họ hàng xa của sứa!\n\nCác nhà nghiên cứu đã đọc bản thiết kế của nó. Phần dùng để sử dụng oxygen không có ở đó! Vậy là nó dường như sống mà không cần oxygen. Nó làm thế nào? Chưa ai biết chính xác.",
+      "explorer": "Trong gần như mọi tế bào của bạn có những nhà máy điện tí hon. Chúng tên là ty thể. Nhờ oxygen, chúng biến thức ăn thành năng lượng. Chúng thậm chí có một bản thiết kế nhỏ của riêng mình.\n\nNăm 2020, một nhóm nghiên cứu tìm bản thiết kế này ở Henneguya. Họ tìm đi tìm lại. Ở một loài họ hàng gần, họ dùng đúng cách ấy và tìm thấy ngay. Còn ở Henneguya thì không có gì. Nhiều chỉ dẫn khác để sử dụng oxygen cũng bị thiếu, hoặc đã hỏng.\n\nVậy không phải là do người ta tìm chưa kỹ. Con vật này dường như thật sự đã mất nhà máy điện của mình, hoặc ít nhất là phần sử dụng oxygen.\n\nNó sống nhờ gì? Có thể nó lấy năng lượng làm sẵn từ con cá. Đó chỉ là phỏng đoán, chưa được chứng minh.",
+      "adult": "Henneguya có một cuộc đời phức tạp. Đầu tiên, nó sống trong cá hồi, suốt nhiều năm, nằm gọn trong những cục trắng nhỏ ở thịt cá. Khi cá hồi chết sau khi đẻ trứng ở sông, các bào tử tí hon thoát ra nước. Tiếp theo, các nhà nghiên cứu cho rằng đến lượt một loài giun ở đáy sông. Trong con giun, ký sinh trùng có lẽ đổi hình dạng, rồi lại đến với những con cá hồi non. Chưa ai theo dõi được trọn hành trình ấy.\n\nMột bào tử dài khoảng mười micrômét. Một trăm bào tử xếp thành hàng sẽ dài bằng một milimét. Nó có hai chiếc đuôi mảnh và hai cái nang chứa sợi chỉ cuộn lại. Những cái nang này để lộ gia đình của nó: sứa cũng có loại rất giống để chích. Nhưng mọi thứ khác mà bạn biết ở con sứa thì đã mất: miệng, dạ dày, dây thần kinh và cơ.\n\nĐây không phải là lỗi của thiên nhiên. Ký sinh trùng sống ngay giữa thức ăn của mình. Những gì nó không còn cần nữa có thể biến mất dần mà không gây hại gì cho nó. Vả lại, sâu trong thịt cá có thể cũng chẳng có nhiều oxygen.\n\nNó có làm người ta bị bệnh không? Theo các chuyên gia về cá ở Đại học Bang Oregon, nó không gây hại cho người hay thú cưng, và cá hồi dường như cũng không khổ sở mấy. Chỉ là trông không đẹp mắt. Nếu có khi nào bạn thấy thứ gì lạ trong đồ ăn, hãy đưa cho người lớn xem.",
+      "deep_dive": "Báo chí viết: “Con vật đầu tiên không thở!” Thật ra người ta đã tìm thấy gì? Các nhà nghiên cứu đọc bộ gen và thấy thiếu những gen dùng để sử dụng oxygen. Từ đó họ kết luận con vật này không thể dùng oxygen. Đây là lý lẽ mạnh, vì không có bản thiết kế thì không có cỗ máy. Nhưng theo những gì chúng tôi tìm được, chưa ai đo điều đó ở một con Henneguya còn sống. Và năng lượng của nó đến từ đâu vẫn là câu hỏi mở. Một số sinh vật đơn bào sống không có oxygen có những cách khác để tạo năng lượng, nhưng chưa ai chứng minh rằng Henneguya dùng một trong các cách đó.\n\nNó cũng không phải ứng viên đầu tiên. Năm 2010, các nhà nghiên cứu kể về những con vật tí hon ở đáy Địa Trung Hải, sâu hơn 3.000 mét, tên là loricifera. Ở đó có một hồ nước rất mặn hoàn toàn không có oxygen. Các con vật này dường như sống ở đấy. Năm 2011, một nhóm khác đến những hồ mặn như vậy và xem lại. Trong lớp sâu nhất mà họ lấy mẫu được, họ không thấy dấu hiệu nào của động vật còn sống. Có thể xác các con vật chỉ chìm xuống đó, và vi khuẩn bên trong khiến chúng trông như còn sống. Chuyện này vẫn chưa ngã ngũ.\n\nGiờ đây, họ hàng của Henneguya cũng đang được nghiên cứu. Năm 2026, một nhóm nghiên cứu mô tả một loài sống ở cá nước ngọt. Khi còn non, nó có nhà máy điện bình thường. Ở các bào tử chín, những nếp gấp bên trong cần cho việc hô hấp đã biến mất. Có thể sự mất mát diễn ra từng bước: ban đầu chỉ nghỉ trong một giai đoạn của cuộc đời, rồi về sau mất hẳn. Đến nay đó mới chỉ là một ý tưởng.\n\nVì sao điều này quan trọng? Ở trường, ta học rằng động vật cần oxygen. Với hàng triệu loài, điều đó đúng. Nhưng giờ đây dường như có ít nhất một loài phá vỡ quy tắc ấy, và nó không được tìm thấy ở một hành tinh xa xôi, mà trong một loài cá con người đã biết từ lâu."
+    }
+  },
+  "didYouKnow": {
+    "en": "Henneguya has two thin tails. It lives in fish, and it does not make people sick.",
+    "vi": "Henneguya có hai chiếc đuôi mảnh. Nó sống trong cá và không làm con người bị bệnh."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "oxygen",
+        "vi": "oxygen"
+      },
+      "meaning": {
+        "en": "A gas in air and water that almost all animals need.",
+        "vi": "Chất khí trong không khí và trong nước mà gần như mọi con vật đều cần."
+      }
+    },
+    {
+      "term": {
+        "en": "parasite",
+        "vi": "ký sinh trùng"
+      },
+      "meaning": {
+        "en": "A living thing that lives on or in another and feeds on it.",
+        "vi": "Sinh vật sống trên hoặc trong một sinh vật khác và ăn nhờ nó."
+      }
+    },
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "One of the tiny building blocks of every living thing.",
+        "vi": "Viên gạch tí hon tạo nên mọi sinh vật."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which animal is a distant relative of Henneguya?",
+        "vi": "Con vật nào là họ hàng xa của Henneguya?"
+      },
+      "choices": [
+        {
+          "en": "The dragonfly",
+          "vi": "Con chuồn chuồn"
+        },
+        {
+          "en": "The hedgehog",
+          "vi": "Con nhím"
+        },
+        {
+          "en": "The jellyfish",
+          "vi": "Con sứa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Both have tiny capsules with a rolled-up thread inside.",
+        "vi": "Cả hai đều có những cái nang tí hon chứa sợi chỉ cuộn lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What was missing when researchers read its building plan?",
+        "vi": "Khi đọc bản thiết kế của nó, các nhà nghiên cứu thấy thiếu gì?"
+      },
+      "choices": [
+        {
+          "en": "The part for its two tails",
+          "vi": "Phần tạo ra hai chiếc đuôi"
+        },
+        {
+          "en": "The part for using oxygen",
+          "vi": "Phần để sử dụng oxygen"
+        },
+        {
+          "en": "The part for living in fish",
+          "vi": "Phần để sống trong cá"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "That is why they think that it lives without oxygen.",
+        "vi": "Vì thế họ cho rằng nó sống mà không cần oxygen."
+      }
+    }
+  ],
+  "related": [
+    "how-jellyfish-live-without-brains",
+    "the-immortal-hydra",
+    "tardigrades-in-space"
+  ],
+  "sources": [
+    {
+      "title": "Yahalomi 2020: An animal without a mitochondrial genome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32094163/"
+    },
+    {
+      "title": "Oregon State University: Henneguya salminicola",
+      "url": "https://fishpathogens.net/pathogen/henneguya-salminicola"
+    },
+    {
+      "title": "Woods Hole Oceanographic Institution: Can animals thrive without oxygen?",
+      "url": "https://www.whoi.edu/press-room/news-release/can-animals-thrive-without-oxygen/"
+    },
+    {
+      "title": "Danovaro 2010: Animals in a sea basin without oxygen",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20370908/"
+    },
+    {
+      "title": "National Human Genome Research Institute: Mitochondria",
+      "url": "https://www.genome.gov/genetics-glossary/Mitochondria"
+    },
+    {
+      "title": "Capodifoglio 2026: Mitochondria in Henneguya piaractus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42302954/"
+    },
+    {
+      "title": "Wikipedia: Myxozoa",
+      "url": "https://en.wikipedia.org/wiki/Myxozoa"
+    }
+  ]
+}
