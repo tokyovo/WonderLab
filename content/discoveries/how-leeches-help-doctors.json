@@ -1,0 +1,198 @@
+{
+  "slug": "how-leeches-help-doctors",
+  "category": "nature",
+  "color": "berry",
+  "icon": "🏥",
+  "title": {
+    "en": "How Leeches Help Doctors",
+    "vi": "Đỉa giúp bác sĩ như thế nào?"
+  },
+  "hook": {
+    "en": "Eek, a leech! But in some hospitals, people are glad to see one.",
+    "vi": "Eo ôi, con đỉa! Vậy mà ở vài bệnh viện, người ta lại mừng khi thấy nó."
+  },
+  "search": {
+    "en": [
+      "blood",
+      "hospital",
+      "medicine",
+      "worm",
+      "surgeon",
+      "pond",
+      "sucker"
+    ],
+    "vi": [
+      "máu",
+      "bệnh viện",
+      "y học",
+      "phẫu thuật",
+      "con vật hút máu",
+      "ao hồ"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A slim, striped medicinal leech lies under water beside a brown leaf and green plants.",
+      "vi": "Một con đỉa y tế mảnh, có sọc, nằm dưới nước cạnh chiếc lá nâu và những cây xanh."
+    },
+    "credit": "ajott, iNaturalist",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/38344230"
+  },
+  "guess": {
+    "question": {
+      "en": "When do some doctors today still use a leech?",
+      "vi": "Ngày nay, khi nào một số bác sĩ vẫn dùng đến đỉa?"
+    },
+    "choices": [
+      {
+        "en": "When a person has a bad cold",
+        "vi": "Khi ai đó bị cảm nặng"
+      },
+      {
+        "en": "When a child has a loose tooth",
+        "vi": "Khi một bạn nhỏ có răng lung lay"
+      },
+      {
+        "en": "After sewing a finger back on",
+        "vi": "Sau khi khâu nối lại ngón tay"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Fresh blood flows into the finger, but sometimes it cannot get out. The leech drinks the old blood and makes room.",
+      "vi": "Máu mới chảy vào ngón tay, nhưng đôi khi không thoát ra được. Đỉa hút bớt máu cũ và nhường chỗ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A leech is a worm that drinks blood. Yuck? Some doctors are glad to have it!\n\nIf a finger comes off in an accident, doctors can often sew it back on. Blood flows in, but sometimes it cannot get out. The finger swells and turns purple. So the doctors put on a leech. It drinks the old blood, and there is room for fresh blood. When the leech is full, it drops off by itself.\n\nIt hardly hurts. Leech spit makes the skin numb! These leeches come from special farms, not from a pond.",
+      "explorer": "The medicinal leech has a sucker at each end and three little jaws lined with tiny teeth. When it bites, two things in its spit are useful. One makes the skin numb. The other, called hirudin, keeps the blood from clotting.\n\nThat is just what surgeons need at times. When they sew a finger back on, they have to join tiny blood vessels. Mostly this works. But sometimes the veins, which carry the blood away, do not do their job yet. Blood collects in the finger, and without fresh blood the finger could die.\n\nThen a leech is set on it. It drinks for 30 to 40 minutes and lets go. The little bite goes on bleeding slowly for a while. This keeps the blood moving until new veins have grown.\n\nSuch leeches are raised on farms and used only once. Never try this yourself. It is a job for a hospital.",
+      "adult": "For more than two thousand years, doctors used leeches against almost everything. They believed that people fell ill because they had too much blood. In 1831, a single hospital in Manchester, England, used 50,000 leeches a year. We know today that this did not cure fevers or bad moods, and doctors no longer do it. So many leeches were caught that they became rare. Some of the earliest laws to protect an animal were made for them.\n\nIn the 1970s, leeches came back, but for a very different reason. Surgeons had learned to sew the finest blood vessels together under a microscope. Sometimes blood flowed into the attached part and did not get out. The leech turned out to be the right tool.\n\nWhat it drinks is not even the most important thing. Its spit keeps the bite open, so that blood seeps out slowly for some time. In that way the tissue gets fresh blood, and the body gains time to grow new veins.\n\nLeeches are used only in special cases. A bite can become infected, so doctors may give medicine against germs, and they watch how much blood is lost. Not every finger can be saved. Even so, in 2004 the United States officially approved leeches as a medical device.",
+      "deep_dive": "Who exactly is working in the hospital? For a long time everyone was sure it was Hirudo medicinalis, the European medicinal leech. That was the name on the package, and that was the species approved in the United States.\n\nIn 2007, a team at a museum in New York looked more closely. The researchers examined the genes of leeches from the wild, from farms and from laboratories. The surprise was complete. The animals from the farms belonged to a different species, Hirudo verbana. And the wild ones in Europe were not one species but at least three. Hundreds of studies may have been carried out with an animal that had the wrong name. For protecting nature this matters, too. If there are three species, all three need help.\n\nLeeches can also help where no doctor is around. In the rainforests of Vietnam live mammals that hardly anyone ever gets to see. Researchers from Copenhagen had an idea. Whoever drinks blood carries traces of its host. In a test, the DNA of a goat could still be found in leeches four months after their meal.\n\nSo the team collected land leeches in a Vietnamese rainforest. That was easy, because the leeches come to people on their own. In 21 of 25 animals they found the DNA of local mammals. Among them was the Annamite striped rabbit, which science has known only since the 1990s. Cameras had watched for it in the same area for 2,000 nights without a single picture. A handful of leeches gave it away.\n\nThe method has limits. A leech tells you that a rabbit was there, but not how many rabbits there are, and DNA can only be recognized if it is already on file."
+    },
+    "vi": {
+      "kids": "Đỉa là một loài giun hút máu. Ghê quá phải không? Vậy mà có bác sĩ lại mừng vì có nó!\n\nNếu ngón tay bị đứt trong tai nạn, bác sĩ thường có thể khâu nối lại. Khi ấy máu chảy vào, nhưng đôi khi không tìm được đường ra. Ngón tay sưng lên và tím lại. Thế là bác sĩ đặt một con đỉa lên. Nó hút máu cũ, nhường chỗ cho máu mới. Khi no, đỉa tự rơi ra.\n\nGần như không đau đâu. Nước bọt của đỉa làm da tê đi! Những con đỉa này được nuôi ở trại riêng, không phải bắt dưới ao.",
+      "explorer": "Đỉa y tế có giác hút ở cả hai đầu và ba cái hàm nhỏ mọc đầy răng tí hon. Khi nó cắn, trong nước bọt có hai thứ hữu ích. Một thứ làm da tê đi. Thứ kia, gọi là hirudin, giữ cho máu không đông lại.\n\nĐó chính là điều đôi khi các bác sĩ phẫu thuật cần. Khi khâu nối ngón tay, họ phải nối những mạch máu nhỏ xíu. Phần lớn đều thành công. Nhưng đôi khi các tĩnh mạch, tức đường dẫn máu đi ra, chưa làm việc được. Máu ứ lại trong ngón tay, và nếu thiếu máu mới, ngón tay có thể chết.\n\nKhi ấy người ta đặt một con đỉa lên. Nó hút trong 30 đến 40 phút rồi nhả ra. Vết cắn nhỏ còn rỉ máu thêm một lúc. Nhờ vậy máu tiếp tục lưu thông cho đến khi tĩnh mạch mới mọc ra.\n\nNhững con đỉa này được nuôi trong trại và chỉ dùng một lần. Bạn đừng bao giờ tự thử nhé. Đó là việc của bệnh viện.",
+      "adult": "Suốt hơn hai nghìn năm, thầy thuốc dùng đỉa để chữa gần như mọi thứ bệnh. Họ tin rằng người ta ốm vì có quá nhiều máu. Năm 1831, chỉ riêng một bệnh viện ở Manchester, nước Anh, đã dùng 50.000 con đỉa trong một năm. Ngày nay ta biết rằng cách đó không chữa được sốt hay tâm trạng buồn bực, và bác sĩ không làm thế nữa. Người ta bắt nhiều đến mức đỉa trở nên hiếm. Một số luật bảo vệ động vật sớm nhất đã ra đời vì chúng.\n\nVào những năm 1970, đỉa trở lại, nhưng vì một lý do hoàn toàn khác. Các bác sĩ phẫu thuật đã học được cách khâu nối những mạch máu nhỏ nhất dưới kính hiển vi. Đôi khi máu chảy vào phần vừa nối mà không thoát ra được. Hóa ra đỉa lại là công cụ phù hợp.\n\nLượng máu đỉa hút thậm chí không phải là điều quan trọng nhất. Nước bọt của nó giữ cho vết cắn không khép miệng, nên máu còn rỉ ra từ từ một thời gian. Nhờ vậy phần mô ấy nhận được máu mới, và cơ thể có thêm thời gian để mọc tĩnh mạch mới.\n\nĐỉa chỉ được dùng trong những trường hợp đặc biệt. Vết cắn có thể bị nhiễm trùng, nên bác sĩ có thể cho thuốc chống vi khuẩn và theo dõi lượng máu mất đi. Không phải ngón tay nào cũng cứu được. Dù vậy, năm 2004, Mỹ đã chính thức công nhận đỉa là một thiết bị y tế.",
+      "deep_dive": "Chính xác thì con vật nào đang làm việc trong bệnh viện? Suốt một thời gian dài, ai cũng tin chắc đó là Hirudo medicinalis, loài đỉa y tế châu Âu. Trên bao bì ghi tên ấy, và nước Mỹ cũng cấp phép cho loài ấy.\n\nNăm 2007, một nhóm ở một bảo tàng tại New York đã xem xét gen của đỉa ngoài tự nhiên, trong trại nuôi và trong phòng thí nghiệm. Kết quả thật bất ngờ. Đỉa trong trại thuộc về một loài khác, Hirudo verbana. Còn đỉa hoang ở châu Âu không phải một loài mà ít nhất là ba. Có lẽ hàng trăm nghiên cứu đã được làm trên một con vật mang sai tên. Với việc bảo vệ thiên nhiên, điều này cũng quan trọng. Nếu có ba loài thì cả ba đều cần được giúp đỡ.\n\nĐỉa còn giúp được cả ở nơi không có bác sĩ. Trong những khu rừng mưa ở Việt Nam có những loài thú mà hầu như chẳng ai nhìn thấy. Các nhà nghiên cứu từ Copenhagen nảy ra một ý. Con vật nào hút máu thì mang theo dấu vết của vật chủ. Trong một thử nghiệm, bốn tháng sau bữa ăn, người ta vẫn tìm thấy ADN của dê trong mình đỉa.\n\nThế là nhóm nghiên cứu đi bắt vắt, loài đỉa sống trên cạn, trong một khu rừng mưa ở Việt Nam. Việc này rất dễ, vì vắt tự tìm đến người. Trong 21 trên 25 con, họ tìm thấy ADN của thú địa phương. Trong đó có thỏ vằn Trường Sơn, loài mà khoa học chỉ mới biết đến từ những năm 1990. Máy ảnh đã rình nó ở chính khu vực ấy suốt 2.000 đêm mà không chụp được tấm nào. Vậy mà chỉ một nhúm vắt đã làm lộ tung tích của nó.\n\nCách này cũng có giới hạn. Con vắt cho biết ở đó từng có thỏ, nhưng không cho biết có bao nhiêu con. Và người ta chỉ nhận ra ADN nếu nó đã có sẵn trong hồ sơ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Leech spit is clever stuff. It makes the skin numb, so the bite hardly hurts, and it keeps the blood runny while the leech drinks.",
+    "vi": "Nước bọt của đỉa rất lợi hại. Nó làm da tê đi nên vết cắn gần như không đau, và giữ cho máu lỏng trong lúc đỉa hút."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "vein",
+        "vi": "tĩnh mạch"
+      },
+      "meaning": {
+        "en": "A tube in the body that carries blood back to the heart.",
+        "vi": "Ống trong cơ thể đưa máu trở về tim."
+      }
+    },
+    {
+      "term": {
+        "en": "surgeon",
+        "vi": "bác sĩ phẫu thuật"
+      },
+      "meaning": {
+        "en": "A doctor who operates on people.",
+        "vi": "Bác sĩ chuyên mổ cho người bệnh."
+      }
+    },
+    {
+      "term": {
+        "en": "to clot",
+        "vi": "đông máu"
+      },
+      "meaning": {
+        "en": "When blood gets thick and closes a wound.",
+        "vi": "Khi máu đặc lại và bịt kín vết thương."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does a leech bite hardly hurt?",
+        "vi": "Vì sao vết đỉa cắn gần như không đau?"
+      },
+      "choices": [
+        {
+          "en": "Its spit makes the skin numb",
+          "vi": "Nước bọt của nó làm da tê đi"
+        },
+        {
+          "en": "It has no teeth at all",
+          "vi": "Nó chẳng có chiếc răng nào"
+        },
+        {
+          "en": "It only bites sleeping people",
+          "vi": "Nó chỉ cắn người đang ngủ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "There is something in the spit that switches off the pain for a while.",
+        "vi": "Trong nước bọt có một chất làm mất cảm giác đau một lúc."
+      }
+    },
+    {
+      "question": {
+        "en": "Where do the leeches in the hospital come from?",
+        "vi": "Đỉa trong bệnh viện lấy từ đâu?"
+      },
+      "choices": [
+        {
+          "en": "From the nearest pond",
+          "vi": "Từ cái ao gần nhất"
+        },
+        {
+          "en": "From special leech farms",
+          "vi": "Từ trại nuôi đỉa riêng"
+        },
+        {
+          "en": "From the toy shop",
+          "vi": "Từ cửa hàng đồ chơi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They are raised there and are clean. Each one is used only once.",
+        "vi": "Chúng được nuôi sạch sẽ ở đó. Mỗi con chỉ dùng một lần."
+      }
+    }
+  ],
+  "related": [
+    "how-cuts-heal",
+    "how-your-heart-works",
+    "how-mosquitoes-find-you",
+    "how-earthworms-make-soil"
+  ],
+  "sources": [
+    {
+      "title": "Sydney Children's Hospitals: Leech therapy factsheet",
+      "url": "https://www.schn.health.nsw.gov.au/node/310"
+    },
+    {
+      "title": "University Hospitals: How leeches can save limbs",
+      "url": "https://www.uhhospitals.org/blog/articles/2020/03/how-leeches-can-save-lives-and-limbs-for-some-patients"
+    },
+    {
+      "title": "National Science Foundation: Medicinal leeches misclassified",
+      "url": "https://www.eurekalert.org/news-releases/541443"
+    },
+    {
+      "title": "University of Copenhagen: Tracking mammals with leeches",
+      "url": "https://www.eurekalert.org/news-releases/509813"
+    },
+    {
+      "title": "Wikipedia: Hirudo medicinalis",
+      "url": "https://en.wikipedia.org/wiki/Hirudo_medicinalis"
+    }
+  ]
+}
