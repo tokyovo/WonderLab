@@ -17,10 +17,8 @@ import { UI, discoveryCount, fill, wonderCount } from "../../copy.ts";
 import {
   applyDiscoverFilters,
   countTopicsByCategory,
-  filterDiscoveries,
   hasActiveFilters,
   pickSurpriseTopic,
-  prepareCards,
   prepareSearch,
   surprisePool,
   type CategoryCounts,
@@ -28,6 +26,7 @@ import {
 } from "../../discover-filters.ts";
 import type { LibraryState, ListedDiscovery } from "../../discovery-library.ts";
 import { DiscoveryCard, Unreachable } from "../../discovery-parts.tsx";
+import { filterDiscoveries, prepareCards } from "../../discovery-search.ts";
 import { DiscoveryShelf, shelfKey } from "../../discovery-shelf.tsx";
 import { focusOn } from "../../focus.ts";
 import { GRID_GAP } from "../../grid.ts";
