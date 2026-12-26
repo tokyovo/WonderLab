@@ -1,0 +1,192 @@
+{
+  "slug": "how-tadpoles-become-frogs",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "🐸",
+  "title": {
+    "en": "How does a tadpole become a frog?",
+    "vi": "Nòng nọc biến thành ếch thế nào?"
+  },
+  "hook": {
+    "en": "Its tail does not drop off. The frog's body takes it back in.",
+    "vi": "Đuôi không hề rụng. Chính cơ thể con ếch hấp thu lại chiếc đuôi."
+  },
+  "search": {
+    "en": [
+      "frogspawn",
+      "life cycle",
+      "metamorphosis",
+      "froglet",
+      "pond",
+      "toad",
+      "gills"
+    ],
+    "vi": [
+      "trứng ếch",
+      "vòng đời",
+      "biến thái",
+      "ếch con",
+      "con cóc",
+      "ao hồ",
+      "mang"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two brown speckled tadpoles with long flat tails swim among the leaves of a pond",
+      "vi": "Hai con nòng nọc màu nâu lấm chấm, đuôi dài và dẹt, bơi giữa đám lá trong ao"
+    },
+    "credit": "Thomas Tetzner, US Fish and Wildlife Service",
+    "license": "Public domain",
+    "sourceUrl": "https://www.fws.gov/media/tadpoles"
+  },
+  "guess": {
+    "question": {
+      "en": "What happens to a tadpole's tail?",
+      "vi": "Chuyện gì xảy ra với cái đuôi nòng nọc?"
+    },
+    "choices": [
+      {
+        "en": "It falls off and sinks",
+        "vi": "Rụng ra rồi chìm xuống"
+      },
+      {
+        "en": "The body takes it in",
+        "vi": "Cơ thể hấp thu dần"
+      },
+      {
+        "en": "It splits into two legs",
+        "vi": "Tách thành hai chân"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The tail gets shorter day by day. Its cells are broken down, and the body clears them away from the inside.",
+      "vi": "Đuôi ngắn lại từng ngày. Các tế bào của đuôi bị phá vỡ, và cơ thể dọn chúng đi từ bên trong."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Plip! A tiny tadpole wriggles out of its egg. It looks like a little fish. It has a tail for swimming and gills for breathing in water.\n\nIt eats and eats, mostly tiny plants. Then its body starts to change. First, two back legs grow. Next, two front legs pop out. Inside, lungs grow, so it can breathe air.\n\nWhat about the tail? It shrinks and shrinks until it is gone. It does not fall off! The body takes it in.\n\nNow a small frog can hop out onto the land.",
+      "explorer": "Most frogs start life as an egg in water. Out comes a tadpole, with a tail and gills but no legs.\n\nMany tadpoles scrape up algae and soft bits of dead plants. That food is hard to digest, so they have a very long gut, curled up like a spring. You can often see it through the skin of the belly.\n\nThen a chemical signal begins to rise in the blood: thyroid hormone. The back legs answer first, and they grow. Later the front legs appear, the mouth widens and the lungs take over from the gills. The long gut becomes short, ready for a diet of insects. While this goes on, many tadpoles stop eating.\n\nThe tail changes last. Its cells die in an orderly way and are cleared up, until nothing is left.\n\nHow long does it all take? Some desert toads are ready in as little as 8 days. An American bullfrog may need 1 to 3 years.",
+      "adult": "Turning from a tadpole into a frog means rebuilding almost everything while staying alive. A plant-eating swimmer with gills has to become a meat-eating jumper with lungs.\n\nOne hormone runs the project. In 1912 a scientist called Gudernatsch fed tadpoles extracts of mammal thyroid glands, and they began to transform. We now know that thyroid hormone switches genes on throughout the body.\n\nThe clever part is the order. The tail must not vanish before the legs can push. In the African clawed frog, the species most studied, the hind legs respond even to a low level of the hormone, so they grow early. The tail reacts only when the level is high, near the end. Then its muscle cells break themselves down, and cleaning cells carry off the remains. A tail more than twice the length of the trunk disappears within days.\n\nInside, the change is just as large. The long spiral gut of the plant eater is replaced by a short one, and in many species the animal stops eating while the work goes on.\n\nTadpoles can also adjust the timetable. When their pond was drying out, the tadpoles of a European spadefoot toad in one experiment shortened their time in the water by 30 percent on average. The price was a smaller toad with shorter legs.\n\nNot every frog follows the plan. Some species skip the swimming stage and hatch from the egg as tiny frogs.",
+      "deep_dive": "Metamorphosis poses a problem of control. A single signal in the blood reaches every cell at the same time, yet legs must grow, a tail must die and a gut must be rebuilt, each on its own schedule.\n\nPart of the answer lies in how sensitive each tissue is. Thyroid hormone comes mostly as T4, which an enzyme converts into the more active T3. Cells then need receptors, proteins that sit on DNA and switch genes on when the hormone binds. In the clawed frog Xenopus laevis, the budding hind limbs have plenty of one receptor, called alpha, at an early stage. They respond to a trickle of hormone. The tail has little receptor and little of the enzyme until late, when both climb steeply. Only then does it answer. When researchers removed the gene for the other receptor, beta, in a related species, the tail was slow to shrink.\n\nBefore any hormone is present the receptor does the opposite. It holds the growth genes down, which stops legs from starting too soon.\n\nTail loss is not simply decay. Enzymes cut the scaffolding between cells, muscle cells undergo programmed death, and scavenger cells swallow the debris. The same basic process shapes the fingers of a human embryo. Thyroid hormone matters for our own development too, especially around birth, and this is one reason why biologists study tadpoles.\n\nStress hormones speed things up. In a drying pond, spadefoot tadpoles raise their levels of corticosterone and thyroid hormone together. The faster change strains their cells and yields smaller young.\n\nSize at the end can surprise. The paradoxical frog of South America has a tadpole up to 27 centimeters long, which turns into a frog only a quarter to a third as long.\n\nBecause the whole process depends on hormones, some pollutants can disturb it. In laboratory tests, perchlorate, a chemical that blocks the thyroid, delayed the change."
+    },
+    "vi": {
+      "kids": "Tách! Một chú nòng nọc tí hon chui ra khỏi trứng. Trông nó như con cá nhỏ. Nó có đuôi để bơi và có mang để thở dưới nước.\n\nNó ăn suốt ngày, phần lớn là những cây cỏ li ti. Rồi cơ thể nó bắt đầu thay đổi. Trước hết, hai chân sau mọc ra. Tiếp đó, hai chân trước ló ra. Bên trong, phổi lớn dần để nó thở được không khí.\n\nCòn cái đuôi thì sao? Nó ngắn dần, ngắn dần cho đến khi biến mất. Đuôi không rụng đâu nhé! Cơ thể hấp thu lại đấy.\n\nGiờ thì một chú ếch con đã có thể nhảy lên bờ.",
+      "explorer": "Phần lớn các loài ếch bắt đầu cuộc đời là một quả trứng trong nước. Từ trứng nở ra nòng nọc, một tay bơi có đuôi, có mang và chưa có chân.\n\nNhiều loài nòng nọc cạo tảo và những mẩu cây mục để ăn. Thức ăn ấy khó tiêu, nên ruột chúng rất dài, cuộn lại như lò xo. Thường ta có thể nhìn thấy ruột qua lớp da bụng.\n\nRồi một tín hiệu hóa học tăng dần trong máu, đó là hormone tuyến giáp. Chân sau đáp lại trước tiên và mọc ra. Sau đó chân trước xuất hiện, miệng rộng ra, phổi thay thế cho mang. Đoạn ruột dài trở nên ngắn, sẵn sàng cho những bữa ăn côn trùng. Trong lúc ấy, nhiều con nòng nọc ngừng ăn hẳn.\n\nĐuôi thay đổi sau cùng. Các tế bào của đuôi chết đi theo trật tự và được dọn sạch, cho đến khi không còn gì nhô ra nữa.\n\nTất cả mất bao lâu? Có loài cóc sa mạc chỉ cần 8 ngày. Còn ếch bò Mỹ có thể phải mất từ 1 đến 3 năm.",
+      "adult": "Từ nòng nọc thành ếch nghĩa là xây lại gần như mọi thứ mà vẫn phải sống. Một tay bơi ăn thực vật, thở bằng mang, phải trở thành kẻ nhảy nhót ăn thịt, thở bằng phổi.\n\nMột loại hormone điều khiển cả công trình. Năm 1912, nhà khoa học Gudernatsch cho nòng nọc ăn chiết xuất tuyến giáp của thú, và chúng bắt đầu biến đổi. Ngày nay ta biết hormone tuyến giáp bật các gen trên khắp cơ thể.\n\nĐiều khéo léo nằm ở thứ tự. Đuôi không được biến mất trước khi chân đủ sức đạp nước. Ở ếch có vuốt châu Phi, loài được nghiên cứu nhiều nhất, chân sau phản ứng ngay cả khi lượng hormone còn thấp, nên mọc sớm. Đuôi chỉ phản ứng khi lượng hormone lên cao, vào gần cuối. Khi đó các tế bào cơ của đuôi tự phân hủy, và những tế bào dọn dẹp mang phần còn lại đi. Chiếc đuôi dài hơn hai lần thân mình biến mất chỉ trong vài ngày.\n\nBên trong, thay đổi cũng lớn không kém. Đoạn ruột dài, xoắn ốc của kẻ ăn thực vật được thay bằng đoạn ruột ngắn. Ở nhiều loài, con vật ngừng ăn trong khi công việc này diễn ra.\n\nNòng nọc còn điều chỉnh được thời gian biểu. Trong một thí nghiệm, khi nước cạn dần, nòng nọc một loài cóc chân xẻng châu Âu rút ngắn thời gian sống dưới nước trung bình 30 phần trăm. Cái giá phải trả là con cóc nhỏ hơn và chân ngắn hơn.\n\nKhông phải loài ếch nào cũng theo đúng lộ trình ấy. Một số loài bỏ qua giai đoạn bơi lội, từ trứng nở thẳng ra ếch con.",
+      "deep_dive": "Biến thái đặt ra một bài toán về điều khiển. Cùng một tín hiệu trong máu đến với mọi tế bào cùng lúc, vậy mà chân phải mọc, đuôi phải chết, ruột phải xây lại, mỗi thứ theo một lịch riêng.\n\nMột phần lời giải nằm ở độ nhạy của từng mô. Hormone tuyến giáp chủ yếu ở dạng T4, và một loại enzyme biến nó thành T3, dạng hoạt động mạnh hơn. Tế bào còn cần thụ thể, tức những protein nằm trên DNA và bật gen lên khi hormone gắn vào. Ở loài ếch có vuốt Xenopus laevis, mầm chân sau có sẵn nhiều thụ thể loại alpha từ rất sớm. Chúng đáp lại ngay cả khi hormone chỉ nhỏ giọt. Đuôi có ít thụ thể và ít enzyme cho đến giai đoạn muộn, khi cả hai tăng vọt. Đến lúc đó nó mới trả lời. Khi các nhà nghiên cứu loại bỏ gen của thụ thể còn lại, loại beta, ở một loài họ hàng, chiếc đuôi co ngắn rất chậm.\n\nKhi chưa có hormone, thụ thể làm điều ngược lại. Nó kìm các gen tăng trưởng, không cho chân mọc quá sớm.\n\nMất đuôi không đơn thuần là thối rữa. Enzyme cắt phần khung nâng đỡ giữa các tế bào, tế bào cơ chết theo chương trình, rồi các tế bào thực bào nuốt mảnh vụn. Quá trình cơ bản ấy cũng tạo hình các ngón tay của phôi người. Hormone tuyến giáp cũng quan trọng cho sự phát triển của chính chúng ta, nhất là quanh lúc chào đời, và đó là một lý do khiến các nhà sinh học nghiên cứu nòng nọc.\n\nHormone căng thẳng đẩy nhanh mọi việc. Trong vũng nước đang cạn, nòng nọc cóc chân xẻng tăng cả corticosterone lẫn hormone tuyến giáp. Biến đổi nhanh hơn làm tế bào chịu nhiều áp lực và cho ra những con non nhỏ hơn.\n\nKích thước cuối cùng có khi gây bất ngờ. Nòng nọc của ếch nghịch lý ở Nam Mỹ dài tới 27 xentimét, nhưng con ếch chỉ dài bằng một phần tư đến một phần ba.\n\nVì toàn bộ quá trình phụ thuộc vào hormone, một số chất ô nhiễm có thể làm nó rối loạn. Trong thí nghiệm, perchlorate, một chất cản trở tuyến giáp, đã làm quá trình biến đổi chậm lại."
+    }
+  },
+  "didYouKnow": {
+    "en": "The paradoxical frog of South America shrinks as it grows up. Its tadpole can be 27 centimeters long, but the grown frog is under 8.",
+    "vi": "Ếch nghịch lý ở Nam Mỹ càng lớn càng nhỏ lại. Nòng nọc của nó có thể dài 27 xentimét, còn ếch trưởng thành chưa đến 8."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "metamorphosis",
+        "vi": "biến thái"
+      },
+      "meaning": {
+        "en": "A big change in body shape as an animal grows up.",
+        "vi": "Sự thay đổi lớn về hình dạng cơ thể khi con vật lớn lên."
+      }
+    },
+    {
+      "term": {
+        "en": "gills",
+        "vi": "mang"
+      },
+      "meaning": {
+        "en": "The parts that fish and tadpoles use to breathe in water.",
+        "vi": "Cơ quan giúp cá và nòng nọc thở dưới nước."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which legs does a tadpole grow first?",
+        "vi": "Nòng nọc mọc chân nào trước?"
+      },
+      "choices": [
+        {
+          "en": "The back legs",
+          "vi": "Hai chân sau"
+        },
+        {
+          "en": "The front legs",
+          "vi": "Hai chân trước"
+        },
+        {
+          "en": "All four at once",
+          "vi": "Cả bốn chân cùng lúc"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The back legs react to the body's signal early on. The front legs show up later.",
+        "vi": "Hai chân sau đáp lại tín hiệu của cơ thể từ rất sớm. Hai chân trước xuất hiện sau."
+      }
+    },
+    {
+      "question": {
+        "en": "What is odd about the paradoxical frog?",
+        "vi": "Ếch nghịch lý có gì lạ?"
+      },
+      "choices": [
+        {
+          "en": "It never has any legs",
+          "vi": "Nó không bao giờ có chân"
+        },
+        {
+          "en": "It lives on snowy peaks",
+          "vi": "Nó sống trên núi tuyết"
+        },
+        {
+          "en": "It is bigger as a tadpole",
+          "vi": "Lúc là nòng nọc, nó to hơn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The tadpole can grow to 27 centimeters. It then shrinks into a frog of quite ordinary size.",
+        "vi": "Nòng nọc có thể dài tới 27 xentimét. Sau đó nó thu nhỏ lại thành con ếch cỡ bình thường."
+      }
+    }
+  ],
+  "related": [
+    "how-wood-frogs-freeze",
+    "how-caterpillars-become-butterflies",
+    "how-axolotls-regrow-legs"
+  ],
+  "sources": [
+    {
+      "title": "Frontiers in Endocrinology: Tail resorption during metamorphosis in Xenopus tadpoles (Yaoita, 2019)",
+      "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2019.00143/full"
+    },
+    {
+      "title": "PLOS ONE: Tadpoles responding to pond drying (Gomez-Mestre and others, 2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24358352/"
+    },
+    {
+      "title": "Animal Diversity Web, University of Michigan: American bullfrog",
+      "url": "https://animaldiversity.org/accounts/Lithobates_catesbeianus/"
+    },
+    {
+      "title": "Wikipedia: Frog",
+      "url": "https://en.wikipedia.org/wiki/Frog"
+    },
+    {
+      "title": "Wikipedia: Tadpole",
+      "url": "https://en.wikipedia.org/wiki/Tadpole"
+    },
+    {
+      "title": "Wikipedia: Paradoxical frog",
+      "url": "https://en.wikipedia.org/wiki/Paradoxical_frog"
+    }
+  ]
+}
