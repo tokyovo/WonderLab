@@ -32,11 +32,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "The dark shape of an airplane passes in front of a big golden supermoon over Washington in December 2017.",
+      "vi": "Bóng đen của một chiếc máy bay lướt qua trước siêu trăng vàng rực trên bầu trời Washington, tháng 12 năm 2017."
+    },
+    "credit": "NASA/Bill Ingalls",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/NHQ201712030003"
   },
   "guess": {
     "question": {
