@@ -1,0 +1,184 @@
+{
+  "slug": "how-color-screens-mix-color",
+  "category": "science",
+  "color": "space",
+  "icon": "📱",
+  "title": {
+    "en": "How Do Screens Mix Colors?",
+    "vi": "Màn hình pha màu thế nào?"
+  },
+  "hook": {
+    "en": "The yellow lemon on your phone has no yellow lamps in it at all!",
+    "vi": "Quả chanh vàng trên điện thoại chẳng hề có chiếc đèn vàng nào!"
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a lemon on a phone. A big circle shows the screen close up: only red and green stripes shine in the yellow part",
+      "vi": "Hình vẽ quả chanh vàng trên điện thoại. Vòng tròn phóng to màn hình: ở chỗ màu vàng chỉ có các vạch đỏ và xanh lá sáng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A phone shows a bright yellow lemon. Which lights are shining there?",
+      "vi": "Điện thoại hiện một quả chanh vàng tươi. Ở đó những đèn màu nào đang sáng?"
+    },
+    "choices": [
+      {
+        "en": "Lots of tiny yellow lights",
+        "vi": "Rất nhiều đèn vàng tí hon"
+      },
+      {
+        "en": "White lights behind yellow paint",
+        "vi": "Đèn trắng sau lớp sơn vàng"
+      },
+      {
+        "en": "Red and green ones",
+        "vi": "Đèn đỏ và đèn xanh lá"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Red and green light together look just like yellow. Your eyes cannot tell the difference!",
+      "vi": "Ánh sáng đỏ và xanh lá trộn lại trông y như màu vàng. Mắt bạn không phân biệt được!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A screen is made of tiny lights. They are so small that you cannot see them one by one. And there are just three kinds: red, green and blue.\n\nHow can that make every color? By mixing! Red and green light together look yellow. Red and blue make pink. If all three shine, you see white. If none shine, you see black.\n\nThe trick works because of your eyes. They have three kinds of color helpers. The screen tickles them just as a real lemon would!",
+      "explorer": "Look at a picture on a screen, and you see thousands of colors. But the screen has only three: red, green and blue. They sit side by side in tiny groups called pixels. From where you sit, the three lights of a pixel melt into one dot of color.\n\nRed and green together look yellow. That seems odd, because the rainbow has a real yellow of its own. Why can we not see the difference?\n\nIn the back of your eye are three kinds of cells for color, called cones. One kind reacts most to the red end of the rainbow, one to the middle and one to the blue end. Yellow light wakes up the first two. So does a mix of red and green light. Your brain gets the same message both times.\n\nBy changing how bright each of the three lights is, a screen can make about 16 million mixtures!",
+      "adult": "A screen fools the eye in the friendliest way. In nature, the light from a lemon contains many different wavelengths. The screen copies none of that. It sends out only as much red and green as it takes to give your eye the same impression. Specialists call two such lights, different in make-up but equal to the eye, metamers.\n\nIn 1802 the English scientist Thomas Young suggested that the eye has just three kinds of receivers for color. George Palmer had published something similar 25 years before. In 1861 James Clerk Maxwell had an object photographed through a red, a green and a blue filter and then threw the three pictures onto one spot. The colors were back.\n\nToday's screens do it in two main ways. In one, a white lamp shines from behind all the time. In front of it are tiny shutters made of liquid crystal, and in front of those red, green and blue filters. In the other, called OLED, each little dot gives off its own light. Switched off, it is truly black, while on the first kind a little light always slips through.\n\nFor each of the three colors there are usually 256 steps, from dark to bright. That makes 256 times 256 times 256 mixtures, or almost 17 million. Our eyes can tell more than a million colors apart.",
+      "deep_dive": "Each kind of cone in your eye reacts to a broad range of wavelengths, only not equally strongly. What it sends on is just one thing: how strongly it was excited. Which wavelength did it is lost. So from the whole rich mixture of wavelengths that enters the eye, three numbers remain. All light that produces the same three numbers looks the same. That is why three lamps are enough.\n\nAlmost enough, at least. No mixture of three lamps can reach every color that we can see. Very pure colors, such as the green of a laser, lie outside the range. That is why makers keep looking for purer reds, greens and blues. One way is to use quantum dots, crystals so small that their size decides the color of their light. Some televisions have added a fourth dot, for instance a yellow or a white one.\n\nIn the classic liquid-crystal screen, the work is done by filters that let through only light that swings in one direction. Two of them stand behind each other, turned so that together they would block everything. Between them lie long molecules arranged like a spiral staircase. They turn the light, so that it gets through the second filter as well. A small voltage makes the molecules stand up, the light is no longer turned, and the dot goes dark. In between, every shade is possible.\n\nCameras and screens belong together. A camera measures red, green and blue, and a screen gives them back. What the lemon was really like, wavelength by wavelength, neither of them knows. The colors are made to suit human eyes. Many birds have four kinds of cones, and most mammals only two. For them, nobody has tuned the mixture."
+    },
+    "vi": {
+      "kids": "Màn hình được làm từ những chiếc đèn tí hon. Chúng nhỏ đến mức bạn không nhìn thấy từng cái một. Mà chỉ có đúng ba loại: đỏ, xanh lá và xanh dương.\n\nLàm sao từ đó ra được đủ màu? Nhờ pha trộn! Ánh sáng đỏ và xanh lá trộn lại trông thành màu vàng. Đỏ và xanh dương thành màu hồng. Cả ba cùng sáng thì bạn thấy màu trắng. Không đèn nào sáng thì bạn thấy màu đen.\n\nMẹo này thành công là nhờ mắt bạn. Trong mắt có ba loại tế bào giúp nhìn màu. Màn hình đánh thức chúng y như một quả chanh thật!",
+      "explorer": "Nhìn một bức hình trên màn hình, bạn thấy hàng nghìn màu. Vậy mà màn hình chỉ có ba màu: đỏ, xanh lá và xanh dương. Chúng nằm cạnh nhau thành từng nhóm tí hon, gọi là điểm ảnh. Nhìn từ chỗ bạn ngồi, ba ngọn đèn của một điểm ảnh hòa thành một chấm màu.\n\nĐỏ và xanh lá trộn lại trông thành màu vàng. Nghe thật lạ, vì cầu vồng vốn có màu vàng thật của riêng nó. Sao ta không nhận ra sự khác nhau?\n\nỞ phía sau mắt bạn có ba loại tế bào cảm nhận màu, gọi là tế bào nón. Một loại nhạy nhất với phía đỏ của cầu vồng, một loại với phần giữa, một loại với phía xanh dương. Ánh sáng vàng đánh thức hai loại đầu. Hỗn hợp ánh sáng đỏ và xanh lá cũng vậy. Cả hai lần, bộ não nhận được cùng một tin nhắn.\n\nChỉ cần thay đổi độ sáng của ba ngọn đèn, màn hình tạo được khoảng 16 triệu cách pha!",
+      "adult": "Màn hình là một cỗ máy đánh lừa mắt, theo cách dễ thương nhất. Trong tự nhiên, ánh sáng từ quả chanh gồm rất nhiều bước sóng khác nhau. Màn hình không hề sao chép điều đó. Nó chỉ phát ra lượng ánh sáng đỏ và lục vừa đủ để mắt bạn có cùng cảm giác. Hai loại ánh sáng như vậy, khác nhau về thành phần nhưng giống nhau đối với mắt, được giới chuyên môn gọi là cặp màu đồng sắc dị phổ.\n\nNăm 1802, nhà khoa học Anh Thomas Young cho rằng mắt chỉ có ba loại bộ phận thu nhận màu sắc. George Palmer đã công bố điều tương tự 25 năm trước đó. Năm 1861, James Clerk Maxwell đem ý tưởng về ba màu ra thử. Ông cho chụp một vật qua kính lọc đỏ, lục và lam, rồi chiếu ba bức hình chồng lên cùng một chỗ. Màu sắc hiện trở lại.\n\nMàn hình ngày nay làm việc này theo hai cách chính. Ở cách thứ nhất, một nguồn sáng trắng luôn chiếu từ phía sau. Phía trước nó là những cửa chớp tí hon bằng tinh thể lỏng, rồi đến các tấm lọc đỏ, lục, lam. Ở cách thứ hai, gọi là OLED, mỗi chấm nhỏ tự phát sáng. Nó cũng có thể tắt hẳn. Vì thế màu đen ở đó đen thật sự, còn ở loại thứ nhất luôn có một chút ánh sáng lọt qua.\n\nMỗi màu trong ba màu thường có 256 mức từ tối đến sáng. Như vậy có 256 nhân 256 nhân 256 cách pha, tức gần 17 triệu. Mắt ta phân biệt được hơn một triệu màu.",
+      "deep_dive": "Mỗi loại tế bào nón trong mắt phản ứng với cả một dải bước sóng rộng, chỉ là mạnh yếu khác nhau. Nó chỉ gửi đi một thông tin duy nhất: nó bị kích thích mạnh đến đâu. Bước sóng nào gây ra thì không còn biết nữa. Như vậy, từ cả một hỗn hợp phong phú các bước sóng đi vào mắt, rốt cuộc chỉ còn lại ba con số. Mọi thứ ánh sáng cho ra cùng ba con số ấy đều trông giống nhau. Vì thế ba ngọn đèn là đủ.\n\nNói đúng hơn là gần đủ. Không cách pha nào từ ba ngọn đèn đạt tới được mọi màu mà ta nhìn thấy. Những màu rất thuần, như màu lục của tia laser, nằm ngoài phạm vi đó. Vì vậy các nhà sản xuất luôn tìm kiếm màu đỏ, lục, lam thuần khiết hơn. Một cách là dùng chấm lượng tử, những tinh thể nhỏ đến mức kích thước của chúng quyết định màu ánh sáng phát ra. Một số tivi còn thêm chấm thứ tư, chẳng hạn màu vàng hoặc trắng.\n\nTrong màn hình tinh thể lỏng kiểu cổ điển, công việc do những tấm lọc chỉ cho ánh sáng dao động theo một phương đi qua đảm nhận. Hai tấm như thế đặt trước sau, xoay sao cho nếu chỉ có chúng thì mọi ánh sáng đều bị chặn. Nằm giữa là các phân tử dài xếp như cầu thang xoắn. Chúng xoay phương dao động của ánh sáng, nhờ vậy ánh sáng qua được cả tấm thứ hai. Một điện áp nhỏ làm các phân tử dựng đứng lên, ánh sáng không còn bị xoay nữa và chấm ấy tối đi. Ở khoảng giữa, sắc độ nào cũng có thể tạo ra.\n\nMáy ảnh và màn hình là một cặp. Máy ảnh đo đỏ, lục, lam, còn màn hình trả lại đúng ba thứ ấy. Quả chanh thật ra thế nào, xét theo từng bước sóng, thì cả hai đều không biết. Màu sắc ở đây được pha cho vừa mắt người. Nhiều loài chim có bốn loại tế bào nón, còn đa số thú chỉ có hai. Chẳng ai chỉnh công thức pha màu ấy cho chúng cả."
+    }
+  },
+  "didYouKnow": {
+    "en": "On some phones, the black parts of a picture are dots that are switched off!",
+    "vi": "Ở một số điện thoại, phần màu đen của hình chính là những chấm đang tắt!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pixel",
+        "vi": "điểm ảnh"
+      },
+      "meaning": {
+        "en": "One tiny dot of a picture on a screen.",
+        "vi": "Một chấm tí hon của hình trên màn hình."
+      }
+    },
+    {
+      "term": {
+        "en": "mix",
+        "vi": "pha trộn"
+      },
+      "meaning": {
+        "en": "To put things together so that they become one.",
+        "vi": "Cho các thứ vào với nhau để thành một."
+      }
+    },
+    {
+      "term": {
+        "en": "screen",
+        "vi": "màn hình"
+      },
+      "meaning": {
+        "en": "The flat part of a phone or TV that shows pictures.",
+        "vi": "Phần phẳng của điện thoại hay tivi để hiện hình."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which three colors does a screen use?",
+        "vi": "Màn hình dùng ba màu nào?"
+      },
+      "choices": [
+        {
+          "en": "Yellow, pink and black",
+          "vi": "Vàng, hồng phấn và đen"
+        },
+        {
+          "en": "Red, green and blue",
+          "vi": "Đỏ, xanh lá, xanh dương"
+        },
+        {
+          "en": "Orange, white and brown",
+          "vi": "Cam, trắng và nâu sẫm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "All the other colors are made by mixing these three lights.",
+        "vi": "Mọi màu khác đều được pha từ ba loại ánh sáng này."
+      }
+    },
+    {
+      "question": {
+        "en": "What do you see if all three lights shine?",
+        "vi": "Nếu cả ba đèn cùng sáng, bạn thấy màu gì?"
+      },
+      "choices": [
+        {
+          "en": "White",
+          "vi": "Trắng"
+        },
+        {
+          "en": "Black",
+          "vi": "Đen"
+        },
+        {
+          "en": "Brown",
+          "vi": "Nâu"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Red, green and blue light together look white to us.",
+        "vi": "Ánh sáng đỏ, xanh lá và xanh dương hợp lại trông thành màu trắng."
+      }
+    }
+  ],
+  "related": [
+    "why-colors-mix-differently",
+    "how-cameras-catch-light",
+    "how-your-eyes-see",
+    "how-rainbows-form"
+  ],
+  "sources": [
+    {
+      "title": "Exploratorium: Colored shadows",
+      "url": "https://www.exploratorium.edu/snacks/colored-shadows"
+    },
+    {
+      "title": "NASA: Visible light",
+      "url": "https://science.nasa.gov/ems/09_visiblelight/"
+    },
+    {
+      "title": "Wikipedia: RGB color model",
+      "url": "https://en.wikipedia.org/wiki/RGB_color_model"
+    },
+    {
+      "title": "Wikipedia: Liquid-crystal display",
+      "url": "https://en.wikipedia.org/wiki/Liquid-crystal_display"
+    },
+    {
+      "title": "Wikipedia: OLED",
+      "url": "https://en.wikipedia.org/wiki/OLED"
+    },
+    {
+      "title": "Wikipedia: Trichromacy",
+      "url": "https://en.wikipedia.org/wiki/Trichromacy"
+    },
+    {
+      "title": "Wikipedia: Young and Helmholtz theory",
+      "url": "https://en.wikipedia.org/wiki/Young%E2%80%93Helmholtz_theory"
+    }
+  ]
+}
