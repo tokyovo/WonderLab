@@ -31,10 +31,7 @@ const BARE_WORD = new RegExp(` (${BARE.join("|")})(?= )`, "g");
 // Some write "hoả" and others "hỏa", and the cards have both. Here the mark is
 // always on the last vowel, in the cards and in what is typed.
 function searchText(text: string): string {
-  return accentedText(text)
-    .normalize("NFD")
-    .replace(/(o)(\p{M})([ae])(?= )|(u)(\p{M})(y)(?= )/gu, (_, o, oTone, ae, u, uTone, y) => (o ? o + ae + oTone : u + y + uTone))
-    .normalize("NFC");
+  return accentedText(text).replace(/(?:[òóỏõọ][ae]|[ùúủũụ]y)(?= )/g, (vowels) => vowels.normalize("NFD").replace(/(.)(.)(.)/u, "$1$3$2").normalize("NFC"));
 }
 
 // Words that people type and the cards do not have, and the ones they have.
