@@ -1,0 +1,206 @@
+{
+  "slug": "how-computer-chips-are-made",
+  "category": "science",
+  "color": "sky",
+  "icon": "🔬",
+  "title": {
+    "en": "How Are Computer Chips Made?",
+    "vi": "Chip máy tính được làm ra sao?"
+  },
+  "hook": {
+    "en": "The brain of a phone begins as sand, and light draws the pattern on it!",
+    "vi": "Bộ não của điện thoại khởi đầu từ cát, và ánh sáng vẽ hoa văn lên nó!"
+  },
+  "search": {
+    "en": [
+      "phone",
+      "microchip",
+      "factory",
+      "silicon",
+      "electronics",
+      "dust"
+    ],
+    "vi": [
+      "điện thoại",
+      "vi mạch",
+      "nhà máy",
+      "silic",
+      "bán dẫn",
+      "hạt bụi"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a worker in a white suit, hood and mask holding a big round disc covered with many small colorful chips",
+      "vi": "Hình vẽ người thợ mặc bộ đồ trắng, đội mũ trùm và đeo khẩu trang, cầm đĩa tròn lớn phủ đầy những con chip nhỏ nhiều màu"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What does a computer chip begin as?",
+      "vi": "Chip máy tính khởi đầu từ thứ gì?"
+    },
+    "choices": [
+      {
+        "en": "As sand",
+        "vi": "Từ cát"
+      },
+      {
+        "en": "As wood",
+        "vi": "Từ gỗ"
+      },
+      {
+        "en": "As sugar",
+        "vi": "Từ đường"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Silicon is won from a special sand. It is melted and becomes a big shiny crystal.",
+      "vi": "Silic được lấy từ một loại cát đặc biệt. Nó được nấu chảy rồi trở thành một tinh thể lớn sáng bóng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Inside every phone there is a chip. It is small and flat, and it does the thinking.\n\nA chip begins as sand! From a special sand, people make a shiny material called silicon. It is cut into thin round discs. Then light draws tiny patterns on the discs, layer upon layer. At the end the disc is cut into many chips.\n\nEven one speck of dust can spoil a chip. That is why the workers wear white suits from head to toe. People call them bunny suits!",
+      "explorer": "On a chip the size of your fingernail there are billions of switches. They are far smaller than anything a hand could build. So how do they get there?\n\nFirst, silicon is melted and formed into one big crystal. A saw slices it into round discs, thinner than a millimeter. They are called wafers, just like the crispy biscuits.\n\nThen comes the trick with light. The disc gets a coating that changes where light falls on it. Light shines through a pattern, and the pattern appears on the disc, much smaller than the original. What is not needed is etched away. This is repeated again and again, up to a hundred layers high.\n\nIt takes hundreds of steps and up to four months. The air in the factory is about 10,000 times cleaner than outside. Robots carry the discs from machine to machine.",
+      "adult": "Who invented the chip? Historians do not agree on one name. In 1952 the British engineer Geoffrey Dummer described the idea of putting a whole circuit into one block. On September 12, 1958, Jack Kilby at Texas Instruments showed the first working example. It was made of germanium, and tiny gold wires still ran from part to part. A few months later, Robert Noyce at Fairchild found a way to put the connections directly onto silicon. For this he built on a process by his colleague Jean Hoerni, and Kurt Lehovec contributed a method to separate the parts from each other. In 2000 half of the physics Nobel Prize went to Kilby, \"for his part in the invention\". Noyce had died in 1990.\n\nSince then the switches have shrunk enormously. A red blood cell is about 7,000 nanometers wide, a flu virus around 100. Many details on modern chips measure only a few dozen nanometers.\n\nNames such as \"2 nanometers\" should not be taken literally, though. They no longer describe any actual part of the chip, but a new generation.\n\nFor the finest layers, special machines are needed. As of November 2026, a single company sells them, ASML in the Netherlands. They matter so much that the United States urged the Dutch government to limit their sale to China. According to news reports from 2025, China has since built a prototype of its own.",
+      "deep_dive": "The starting point is extremely pure silicon. Fewer than about one atom in a billion may be the wrong kind. A small seed crystal is dipped into the melt at more than 1,400 degrees and slowly drawn upward while turning. Silicon attaches itself, atom by atom, in the same order. The result is one single crystal, as thick as a dinner plate is wide.\n\nSilicon is a semiconductor. By itself it conducts poorly. If a few boron or phosphorus atoms are added at chosen places, it conducts there much better. From such zones, transistors are built: switches in which a small voltage decides whether current flows.\n\nLithography sets the pattern. The finer the lines, the shorter the wavelength of the light should be. The most modern machines use extreme ultraviolet light at 13.5 nanometers. No ordinary lamp produces it. Instead, a laser hits a flying droplet of molten tin, thinner than a hair, twice: the first pulse flattens it, the second turns it into a glowing plasma. Since air and glass swallow this light, everything takes place in a vacuum, and mirrors do the work of lenses.\n\nAfter exposure come etching, coating, cleaning and polishing, then the next layer. Each one must sit on the one below with an accuracy of nanometers. The lowest layers hold the transistors. Above them lie many levels of fine metal wires that connect them.\n\nNot every chip on a disc works. A single flaw can make one useless, so every chip is tested, and the good ones are separated and packed. Small chips have an advantage here, because a speck then spoils only a small area.\n\nHow far this has come is shown by a figure from 2026: the largest graphics processor, made up of several chips and used for artificial intelligence, was said to have 336 billion transistors. That is about forty for every person on Earth."
+    },
+    "vi": {
+      "kids": "Trong chiếc điện thoại nào cũng có chip. Nó nhỏ, dẹt và lo việc suy nghĩ.\n\nCon chip khởi đầu từ cát! Từ một loại cát đặc biệt, người ta làm ra chất sáng bóng gọi là silic. Silic được cắt thành những đĩa tròn mỏng. Rồi ánh sáng vẽ những hoa văn tí hon lên đĩa, hết lớp này đến lớp khác. Cuối cùng, chiếc đĩa được cắt thành nhiều con chip.\n\nChỉ một hạt bụi cũng có thể làm hỏng chip. Vì vậy, người thợ mặc đồ trắng kín từ đầu đến chân. Người ta gọi đó là bộ đồ thỏ!",
+      "explorer": "Trên một con chip cỡ móng tay có hàng tỉ công tắc. Chúng nhỏ hơn rất nhiều so với bất cứ thứ gì bàn tay làm được. Vậy chúng vào đó bằng cách nào?\n\nTrước hết, silic được nấu chảy và tạo thành một tinh thể lớn. Người ta cưa nó thành những đĩa tròn mỏng chưa tới một milimét. Trong tiếng Anh, chúng có tên là wafer, giống như bánh xốp.\n\nTiếp theo là mẹo dùng ánh sáng. Đĩa được phủ một lớp chất biến đổi ở chỗ có ánh sáng chiếu vào. Ánh sáng đi qua một khuôn hoa văn, và hoa văn ấy hiện lên đĩa, nhỏ hơn bản gốc nhiều. Phần không cần thì bị ăn mòn đi. Việc này lặp đi lặp lại, chồng lên tới cả trăm lớp.\n\nTất cả gồm hàng trăm bước và kéo dài đến bốn tháng. Không khí trong nhà máy sạch hơn ngoài trời khoảng 10.000 lần. Robot chở các đĩa từ máy này sang máy khác.",
+      "adult": "Ai phát minh ra con chip? Các nhà sử học không thống nhất về một cái tên. Năm 1952, kĩ sư người Anh Geoffrey Dummer nêu ý tưởng đặt cả một mạch điện vào trong một khối. Ngày 12 tháng 9 năm 1958, Jack Kilby ở hãng Texas Instruments trình diễn mẫu đầu tiên hoạt động được. Nó làm bằng gecmani, và giữa các bộ phận vẫn còn những sợi dây vàng tí hon. Vài tháng sau, Robert Noyce ở hãng Fairchild tìm ra cách đặt các đường nối ngay trên silic. Ông dựa vào một quy trình của đồng nghiệp Jean Hoerni, còn Kurt Lehovec góp phương pháp cách li các bộ phận với nhau. Năm 2000, Kilby nhận một nửa giải Nobel Vật lí vì phần đóng góp của ông vào phát minh ra mạch tích hợp. Noyce đã mất năm 1990.\n\nTừ đó đến nay, các công tắc đã thu nhỏ đi rất nhiều. Một tế bào hồng cầu rộng khoảng 7.000 nanômét, một virus cúm khoảng 100. Nhiều chi tiết trên chip hiện đại chỉ vài chục nanômét.\n\nTuy vậy, không nên hiểu theo nghĩa đen những cái tên như \"2 nanômét\". Chúng không còn chỉ một bộ phận có thật nào trên chip, mà chỉ một thế hệ mới.\n\nNhững lớp tinh vi nhất cần đến loại máy đặc biệt. Tính đến tháng 11 năm 2026, chỉ một công ty bán loại máy này, đó là ASML ở Hà Lan. Chúng quan trọng đến mức Mỹ đã thúc giục chính phủ Hà Lan hạn chế bán cho Trung Quốc. Theo tin báo chí năm 2025, Trung Quốc sau đó đã chế tạo một nguyên mẫu của riêng mình.",
+      "deep_dive": "Khởi đầu là silic cực kì tinh khiết. Trong khoảng một tỉ nguyên tử, không được có quá một nguyên tử lạ. Một mầm tinh thể nhỏ được nhúng vào khối silic nóng chảy ở hơn 1.400 độ, rồi vừa xoay vừa được kéo lên thật chậm. Silic bám vào, từng nguyên tử một, theo đúng trật tự ấy. Kết quả là một tinh thể duy nhất, đường kính ngang một chiếc đĩa ăn lớn.\n\nSilic là chất bán dẫn. Tự nó dẫn điện kém. Nếu thêm một ít nguyên tử bo hoặc photpho vào những chỗ đã chọn, nó dẫn điện ở đó tốt hơn nhiều. Từ những vùng như vậy, người ta tạo nên tranzito: những công tắc mà một điện áp nhỏ quyết định dòng điện có chạy qua hay không.\n\nHoa văn được tạo bằng kĩ thuật quang khắc. Đường nét càng mảnh thì bước sóng ánh sáng càng phải ngắn. Những cỗ máy hiện đại nhất dùng tia cực tím cực ngắn, bước sóng 13,5 nanômét. Không bóng đèn thông thường nào tạo ra được nó. Thay vào đó, một tia laser bắn hai lần vào giọt thiếc nóng chảy đang bay, mảnh hơn sợi tóc: xung thứ nhất làm giọt thiếc bẹt ra, xung thứ hai biến nó thành plasma phát sáng. Vì không khí và thủy tinh nuốt mất loại ánh sáng này, mọi việc diễn ra trong chân không, và gương làm thay việc của thấu kính.\n\nSau khi chiếu sáng là ăn mòn, phủ lớp, làm sạch và đánh bóng, rồi đến lớp tiếp theo. Mỗi lớp phải khớp với lớp bên dưới chính xác đến cỡ nanômét. Những lớp dưới cùng chứa tranzito. Bên trên là nhiều tầng dây kim loại mảnh nối chúng với nhau.\n\nKhông phải con chip nào trên đĩa cũng chạy được. Một khuyết tật duy nhất có thể làm hỏng cả con chip, nên chip nào cũng được kiểm tra, còn những con tốt được tách ra và đóng gói. Chip nhỏ có lợi thế ở đây, vì một hạt bụi chỉ làm hỏng một diện tích nhỏ.\n\nMột con số của năm 2026 cho thấy ngành này đã tiến xa đến đâu: bộ xử lí đồ họa lớn nhất, ghép từ nhiều chip và dùng cho trí tuệ nhân tạo, được cho là có 336 tỉ tranzito. Như vậy là khoảng bốn mươi cái cho mỗi người trên Trái Đất."
+    }
+  },
+  "didYouKnow": {
+    "en": "The white suits in a chip factory are called bunny suits!",
+    "vi": "Bộ đồ trắng trong nhà máy làm chip có biệt danh là bộ đồ thỏ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "chip",
+        "vi": "chip"
+      },
+      "meaning": {
+        "en": "A small flat piece of silicon full of tiny switches.",
+        "vi": "Miếng silic nhỏ, dẹt, chứa đầy công tắc tí hon."
+      }
+    },
+    {
+      "term": {
+        "en": "silicon",
+        "vi": "silic"
+      },
+      "meaning": {
+        "en": "A shiny material won from sand.",
+        "vi": "Chất sáng bóng được lấy từ cát."
+      }
+    },
+    {
+      "term": {
+        "en": "layer",
+        "vi": "lớp"
+      },
+      "meaning": {
+        "en": "One thin sheet lying on top of another.",
+        "vi": "Một tấm mỏng nằm chồng lên tấm khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do the workers wear white suits from head to toe?",
+        "vi": "Vì sao người thợ mặc đồ trắng kín từ đầu đến chân?"
+      },
+      "choices": [
+        {
+          "en": "Because it is snowing there",
+          "vi": "Vì trong đó có tuyết rơi"
+        },
+        {
+          "en": "So that rabbits like them",
+          "vi": "Để thỏ yêu quý họ"
+        },
+        {
+          "en": "To keep dust off the chips",
+          "vi": "Để bụi không rơi vào chip"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Hair and clothes lose tiny specks all the time. One speck can spoil a chip.",
+        "vi": "Tóc và quần áo luôn rơi ra những hạt li ti. Chỉ một hạt cũng có thể làm hỏng chip."
+      }
+    },
+    {
+      "question": {
+        "en": "What draws the tiny patterns on the discs?",
+        "vi": "Thứ gì vẽ những hoa văn tí hon lên đĩa?"
+      },
+      "choices": [
+        {
+          "en": "A sharp pencil",
+          "vi": "Bút chì nhọn"
+        },
+        {
+          "en": "Light",
+          "vi": "Ánh sáng"
+        },
+        {
+          "en": "A trained ant",
+          "vi": "Chú kiến"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Light can draw lines much finer than any pencil.",
+        "vi": "Ánh sáng vẽ được những đường mảnh hơn nhiều so với bút chì."
+      }
+    }
+  ],
+  "related": [
+    "how-computers-count-in-two",
+    "how-flash-memory-remembers",
+    "how-lasers-work",
+    "what-is-ultraviolet"
+  ],
+  "sources": [
+    {
+      "title": "The Nobel Prize: Jack Kilby, facts",
+      "url": "https://www.nobelprize.org/prizes/physics/2000/kilby/facts/"
+    },
+    {
+      "title": "ASML: How microchips are made",
+      "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made"
+    },
+    {
+      "title": "ASML: Microchip basics",
+      "url": "https://www.asml.com/en/technology/all-about-microchips/microchip-basics"
+    },
+    {
+      "title": "Wikipedia: Invention of the integrated circuit",
+      "url": "https://en.wikipedia.org/wiki/Invention_of_the_integrated_circuit"
+    },
+    {
+      "title": "Wikipedia: Extreme ultraviolet lithography",
+      "url": "https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography"
+    },
+    {
+      "title": "Wikipedia: Semiconductor device fabrication",
+      "url": "https://en.wikipedia.org/wiki/Semiconductor_device_fabrication"
+    },
+    {
+      "title": "Wikipedia: 2 nm process",
+      "url": "https://en.wikipedia.org/wiki/2_nm_process"
+    },
+    {
+      "title": "Wikipedia: Transistor count",
+      "url": "https://en.wikipedia.org/wiki/Transistor_count"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "slug": "how-supervolcanoes-work",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🌋",
+  "title": {
+    "en": "What is a supervolcano?",
+    "vi": "Siêu núi lửa là gì?"
+  },
+  "hook": {
+    "en": "You could stand in one and never notice.",
+    "vi": "Bạn có thể đứng ngay trong nó mà không hề hay biết."
+  },
+  "search": {
+    "en": [
+      "volcano",
+      "Toba",
+      "Indonesia",
+      "eruption",
+      "magma",
+      "caldera"
+    ],
+    "vi": [
+      "Toba",
+      "Indonesia",
+      "phun trào",
+      "magma",
+      "dung nham",
+      "miệng núi lửa"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A height map of Lake Toba, a long dark lake with a large island, ringed by orange highlands",
+      "vi": "Bản đồ độ cao vùng hồ Toba: hồ dài sẫm màu có hòn đảo lớn ở giữa, quanh hồ là vùng cao màu cam"
+    },
+    "credit": "Batholith, with height data from NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Toba_(SRTM).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A supervolcano called Toba erupted in Indonesia long ago. What is there today?",
+      "vi": "Ngày xưa, siêu núi lửa Toba ở Indonesia từng phun trào. Ngày nay ở đó có gì?"
+    },
+    "choices": [
+      {
+        "en": "A very tall, pointed mountain",
+        "vi": "Một ngọn núi rất cao và nhọn"
+      },
+      {
+        "en": "A huge lake with an island",
+        "vi": "Một hồ rất lớn có hòn đảo"
+      },
+      {
+        "en": "A river of glowing lava",
+        "vi": "Một dòng dung nham đỏ rực"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "So much melted rock blew out that the ground sank in. Water filled the hollow.",
+      "vi": "Đá nóng chảy phun ra nhiều đến mức mặt đất sụp xuống. Nước đổ đầy chỗ trũng ấy."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Do you picture a tall, pointed mountain when you hear the word volcano? The biggest ones do not look like that at all.\n\nA supervolcano is a volcano that once had a giant eruption. So much melted rock blew out that the ground above had nothing to rest on. It sank down and left a huge hollow.\n\nIn Indonesia, water filled a hollow like that. Now it is a beautiful lake called Toba. People live there and go fishing!\n\nEruptions that big are very, very rare.",
+      "explorer": "Ordinary volcanoes often build mountains. Supervolcanoes do the opposite. They leave a hole.\n\nDeep below, melted rock called magma collects in a wide, flat layer. Over a very long time, pressure grows. If the roof breaks, gas and magma burst out all around the edge. Then the ground in the middle drops into the emptied space. The hollow it leaves is called a caldera.\n\nThe word supervolcano is used when one eruption threw out more than 1,000 cubic kilometers of rock and ash. Toba, on the Indonesian island of Sumatra, did that about 74,000 years ago. Its caldera is about 100 kilometers long. Today it holds the largest lake in Indonesia.\n\nThe last eruption of this size was at Taupō in New Zealand, over 25,000 years ago. That hollow has a lake too. Scientists watch such places closely with instruments.",
+      "adult": "A supervolcano is easy to miss. There may be no cone at all, only a very wide basin with a lake or a forest in it. For geologists the name depends on the past. At least once, the volcano must have thrown out more than 1,000 cubic kilometers of material. Most of its other eruptions may have been far smaller.\n\nToba in Sumatra is the largest known case of the last two million years. About 74,000 years ago it threw out at least 2,800 cubic kilometers. Ash settled over the whole of India. Afterwards the emptied ground caved in. Later, fresh magma pushed part of the lake floor up again by at least 450 meters. That raised block is now Samosir, the big island in the lake.\n\nYellowstone in the United States has had three huge eruptions, the first 2.1 million years ago. Films like to show the next one. The US Geological Survey is calmer. Its scientists are not convinced that Yellowstone will ever have another eruption of that kind. The magma under the park is mostly solid, with only about 5 to 15 percent melted. A study in 2025 found it spread over separate pockets, none of them ready to erupt.\n\nWhat Yellowstone has had since the last giant eruption, 640,000 years ago, is about 80 far smaller ones, mostly lava flows. So visitors come for the hot springs, and instruments keep listening.",
+      "deep_dive": "What did the Toba eruption do to people? For years, one idea was famous. Sunlight was blocked, the world turned cold for several years, and only a few thousand humans were left alive. Our genes do show that human numbers were once low.\n\nBut the evidence has become more mixed. At Pinnacle Point on the coast of South Africa, almost 9,000 kilometers from the volcano, researchers found glass splinters too small to see without a microscope. Their chemistry matched Toba. In the same layers lay stone tools and traces of fires. People were living there when the glass fell, and afterwards there were more signs of life, not fewer. Near the volcano it must have been terrible. How hard other regions were hit is still debated, and the low numbers in our genes may have another cause.\n\nEven the size of the eruption is uncertain. A common figure is 2,800 cubic kilometers. A later estimate gives 3,800, and others run from 2,000 to 6,000.\n\nHow often does this happen? Researchers have found traces of at least 60 eruptions of this class in Earth's whole history, and the list is not complete. For Yellowstone, dividing the time between its three great eruptions gives a chance of about 1 in 730,000 per year. The US Geological Survey warns that two gaps are far too few for a real forecast.\n\nBefore any such eruption, most scientists would expect clear warnings: swarms of strong earthquakes and ground that rises quickly in many places. The build-up should be noticeable for weeks, perhaps for months or years. Nobody has ever watched it happen, though. The last supereruption was long before people began to write."
+    },
+    "vi": {
+      "kids": "Khi nghe đến núi lửa, bạn có hình dung ra một ngọn núi cao và nhọn không? Những núi lửa lớn nhất lại chẳng hề giống thế.\n\nSiêu núi lửa là núi lửa từng có một lần phun trào khổng lồ. Đá nóng chảy phun ra nhiều đến mức mặt đất ở trên không còn gì đỡ. Đất sụp xuống, để lại một chỗ trũng mênh mông.\n\nỞ Indonesia, nước đã đổ đầy một chỗ trũng như vậy. Giờ đây nó là hồ Toba xinh đẹp. Người ta sống quanh hồ và đi đánh cá!\n\nNhững lần phun lớn như thế cực kỳ hiếm.",
+      "explorer": "Núi lửa bình thường hay đắp nên những ngọn núi. Siêu núi lửa thì ngược lại, nó để lại một cái hố.\n\nDưới sâu, đá nóng chảy gọi là mắc-ma tụ lại thành một lớp rộng và dẹt. Trải qua thời gian rất dài, áp suất tăng dần. Nếu phần nóc vỡ ra, khí và mắc-ma bùng lên ở khắp vòng ngoài. Rồi mặt đất ở giữa sụp xuống khoảng trống vừa bị rút hết. Chỗ trũng ấy gọi là hõm chảo núi lửa.\n\nNgười ta gọi là siêu núi lửa khi một lần phun tung ra hơn 1.000 kilômét khối đá và tro. Toba, trên đảo Sumatra của Indonesia, đã làm như thế cách đây khoảng 74.000 năm. Hõm chảo của nó dài chừng 100 kilômét. Ngày nay ở đó là hồ lớn nhất Indonesia.\n\nLần phun gần đây nhất cỡ ấy là ở Taupō, New Zealand, hơn 25.000 năm trước. Chỗ trũng đó cũng có một cái hồ. Các nhà khoa học luôn dùng máy móc theo dõi những nơi như vậy.",
+      "adult": "Siêu núi lửa rất dễ bị bỏ qua. Có khi chẳng có ngọn núi nào, chỉ là một lòng chảo rất rộng với hồ nước hay cánh rừng bên trong. Với các nhà địa chất, cái tên này tùy thuộc vào quá khứ. Ít nhất một lần, núi lửa đó phải tung ra hơn 1.000 kilômét khối vật chất. Phần lớn những lần phun khác của nó có thể nhỏ hơn nhiều.\n\nToba ở Sumatra là trường hợp lớn nhất được biết trong hai triệu năm qua. Khoảng 74.000 năm trước, nó phun ra ít nhất 2.800 kilômét khối. Tro phủ khắp Ấn Độ. Sau đó, phần đất bị rút rỗng sụp xuống. Về sau, mắc-ma mới lại đẩy một phần đáy hồ nhô lên ít nhất 450 mét. Khối đất nhô lên ấy nay là Samosir, hòn đảo lớn giữa hồ.\n\nYellowstone ở Mỹ từng có ba lần phun khổng lồ, lần đầu cách đây 2,1 triệu năm. Phim ảnh rất thích kể về lần kế tiếp. Cục Khảo sát Địa chất Mỹ thì bình tĩnh hơn. Các nhà khoa học ở đây không chắc Yellowstone sẽ còn lần phun nào như vậy nữa. Mắc-ma dưới công viên phần lớn đã đông cứng, chỉ khoảng 5 đến 15 phần trăm còn chảy lỏng. Một nghiên cứu năm 2025 cho thấy phần chảy lỏng này nằm trong những túi tách rời, chưa túi nào có thể phun trào.\n\nTừ lần phun khổng lồ gần nhất, 640.000 năm trước, Yellowstone chỉ có khoảng 80 lần phun nhỏ hơn nhiều, chủ yếu là dung nham chảy. Vì thế du khách vẫn đến ngắm suối nước nóng, còn máy móc vẫn lặng lẽ lắng nghe lòng đất.",
+      "deep_dive": "Vụ phun trào Toba đã ảnh hưởng đến con người thế nào? Suốt nhiều năm, một giả thuyết rất nổi tiếng cho rằng ánh nắng bị che khuất, thế giới lạnh đi trong vài năm, và chỉ còn vài nghìn người sống sót. Gen của chúng ta đúng là cho thấy đã có thời loài người rất ít.\n\nNhưng bằng chứng ngày càng nhiều chiều. Ở Pinnacle Point, trên bờ biển Nam Phi, cách núi lửa gần 9.000 kilômét, các nhà nghiên cứu tìm thấy những mảnh thủy tinh nhỏ đến mức phải dùng kính hiển vi mới thấy. Thành phần hóa học của chúng khớp với Toba. Trong cùng những lớp đất ấy có công cụ đá và dấu vết bếp lửa. Khi thủy tinh rơi xuống, đã có người sống ở đó, và sau đó dấu vết sinh hoạt còn nhiều hơn chứ không ít đi. Ở gần núi lửa, hẳn mọi thứ rất khủng khiếp. Những vùng khác bị nặng đến đâu thì vẫn còn tranh luận, và việc loài người từng ít đi có thể do nguyên nhân khác.\n\nNgay cả độ lớn của vụ phun cũng chưa chắc chắn. Con số thường gặp là 2.800 kilômét khối. Một ước tính về sau cho 3.800, còn các ước tính khác nằm trong khoảng 2.000 đến 6.000.\n\nChuyện này xảy ra bao lâu một lần? Trong toàn bộ lịch sử Trái Đất, các nhà nghiên cứu đã tìm thấy dấu vết của ít nhất 60 vụ phun cỡ này, và danh sách vẫn chưa đầy đủ. Với Yellowstone, nếu lấy trung bình thời gian giữa ba lần phun lớn thì khả năng mỗi năm là khoảng 1 phần 730.000. Cục Khảo sát Địa chất Mỹ nhắc rằng chỉ có hai khoảng cách thì quá ít để dự báo thật sự.\n\nPhần lớn các nhà khoa học cho rằng trước một vụ phun như vậy sẽ có dấu hiệu rõ ràng: động đất mạnh dồn dập, mặt đất nhô lên nhanh ở nhiều nơi. Có thể nhận ra chúng trước nhiều tuần, thậm chí nhiều tháng hay nhiều năm. Có điều chưa ai từng chứng kiến tận mắt. Lần siêu phun trào gần nhất xảy ra từ rất lâu trước khi con người biết viết."
+    }
+  },
+  "didYouKnow": {
+    "en": "Glass splinters from Toba flew almost 9,000 kilometers, all the way to South Africa. People were living there!",
+    "vi": "Những mảnh thủy tinh li ti từ Toba bay gần 9.000 kilômét, đến tận Nam Phi. Khi ấy đã có người sống ở đó!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "magma",
+        "vi": "mắc-ma"
+      },
+      "meaning": {
+        "en": "Melted rock under the ground.",
+        "vi": "Đá nóng chảy nằm dưới lòng đất."
+      }
+    },
+    {
+      "term": {
+        "en": "caldera",
+        "vi": "hõm chảo núi lửa"
+      },
+      "meaning": {
+        "en": "A wide hollow left when a volcano's roof sinks in.",
+        "vi": "Chỗ trũng rộng để lại khi phần nóc núi lửa sụp xuống."
+      }
+    },
+    {
+      "term": {
+        "en": "eruption",
+        "vi": "phun trào"
+      },
+      "meaning": {
+        "en": "When melted rock, ash or gas bursts out of a volcano.",
+        "vi": "Khi đá nóng chảy, tro hoặc khí bùng ra từ núi lửa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does a supervolcano leave a hollow?",
+        "vi": "Vì sao siêu núi lửa để lại một chỗ trũng?"
+      },
+      "choices": [
+        {
+          "en": "Rain washes it away",
+          "vi": "Mưa cuốn nó đi mất"
+        },
+        {
+          "en": "The wind digs a hole",
+          "vi": "Gió đào thành hố"
+        },
+        {
+          "en": "The ground sinks in",
+          "vi": "Mặt đất sụp xuống"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The melted rock below is gone, so nothing holds the ground up.",
+        "vi": "Đá nóng chảy bên dưới đã phun hết, nên không còn gì đỡ mặt đất."
+      }
+    },
+    {
+      "question": {
+        "en": "How far did bits of glass from Toba fly?",
+        "vi": "Những mảnh thủy tinh từ Toba bay xa đến đâu?"
+      },
+      "choices": [
+        {
+          "en": "To South Africa",
+          "vi": "Đến Nam Phi"
+        },
+        {
+          "en": "To the next village",
+          "vi": "Đến làng bên cạnh"
+        },
+        {
+          "en": "To the Moon",
+          "vi": "Đến Mặt Trăng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Scientists found them there, in the same layers as old stone tools.",
+        "vi": "Các nhà khoa học tìm thấy chúng ở đó, cùng lớp đất với những công cụ đá cổ."
+      }
+    }
+  ],
+  "related": [
+    "how-volcanoes-erupt",
+    "how-hot-springs-get-hot",
+    "how-geysers-erupt"
+  ],
+  "sources": [
+    {
+      "title": "Oregon State University, Volcano World: Toba",
+      "url": "https://volcano.oregonstate.edu/toba"
+    },
+    {
+      "title": "US Geological Survey: Questions About Supervolcanoes",
+      "url": "https://www.usgs.gov/volcanoes/yellowstone/questions-about-supervolcanoes"
+    },
+    {
+      "title": "US Geological Survey: How big is the magma chamber under Yellowstone?",
+      "url": "https://www.usgs.gov/faqs/how-big-magma-chamber-under-yellowstone"
+    },
+    {
+      "title": "University of Wollongong: Ancient humans flourished through supervolcano eruption",
+      "url": "https://www.uow.edu.au/media/2018/ancient-humans-flourished-through-supervolcano-eruption.php"
+    },
+    {
+      "title": "The Conversation, on ScienceDaily, 2026: How humans came through the Toba eruption",
+      "url": "https://sciencedaily.com/releases/2026/05/260510234711.htm"
+    },
+    {
+      "title": "Wikipedia: Youngest Toba eruption",
+      "url": "https://en.wikipedia.org/wiki/Youngest_Toba_eruption"
+    },
+    {
+      "title": "Wikipedia: Lake Toba",
+      "url": "https://en.wikipedia.org/wiki/Lake_Toba"
+    },
+    {
+      "title": "Wikipedia: Supervolcano",
+      "url": "https://en.wikipedia.org/wiki/Supervolcano"
+    }
+  ]
+}

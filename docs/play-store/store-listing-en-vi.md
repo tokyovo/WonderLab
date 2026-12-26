@@ -141,8 +141,8 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 
 | Field | Code points | Limit |
 | --- | --- | --- |
-| full-en | 1966 | 4000 |
-| full-vi | 2042 | 4000 |
+| full-en | 2051 | 4000 |
+| full-vi | 2113 | 4000 |
 
 ## Graphics
 
@@ -150,7 +150,22 @@ WonderLab do Tokyovo phát hành. Có câu hỏi hoặc ý tưởng cho chủ đ
 | --- | --- | --- |
 | App icon, 512×512 PNG | `docs/play-store/app-icon-512.png`, downscaled from `apps/mobile/assets/icon.png` (1024×1024) | Ready |
 | Feature graphic, 1024×500 PNG | `docs/play-store/feature-graphic-1024x500.png` | This folder; rebuild with `make-feature-graphic.py <captures folder>` |
-| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/` (8 files, 1080×1920, 9:16, in the order `make-screenshots.py` lists them) | Rebuild from an Android test run with `make-screenshots.py <captures folder>` |
+| Phone screenshots, 2 to 8 | `docs/play-store/screenshots/en/` and `screenshots/vi/` (8 files each, 1080×1920, 9:16, in the order of their numbers) | Rebuild with `capture-screens.mjs`, then `make-screenshots.py <captures folder>` |
+
+The English set goes with en-US and en-AU, the Vietnamese set with vi. Play asks
+for alt text of at most 140 characters with each picture:
+
+| File | English | Vietnamese |
+| --- | --- | --- |
+| `01-rocket.png` | Rocket lab: the rocket has passed the edge of space and won three stars. | Thí nghiệm tên lửa: tên lửa đã vượt ranh giới vũ trụ và giành ba sao. |
+| `02-popcorn.png` | Popcorn lab: at 190 °C the pot is full of popped corn. | Thí nghiệm bỏng ngô: ở 190 °C, nồi đầy bỏng đã nổ. |
+| `03-home.png` | Home with Today's Wonder, a sleeping cat, and a Play button. | Trang Nhà với Kỳ diệu hôm nay, một chú mèo đang ngủ và nút Chơi. |
+| `04-story.png` | A picture card explains how tiny muscles raise the hairs on your skin. | Thẻ hình giải thích cơ tí hon kéo lông trên da dựng lên thế nào. |
+| `05-article.png` | A volcano article with its four reading levels, from Kids to Deep Dive. | Bài viết về núi lửa với bốn mức đọc, từ Thiếu nhi đến Đào sâu. |
+| `06-badges.png` | Badges page with nine picture badges and their stars. | Trang Huy hiệu với chín huy hiệu hình và số sao. |
+| `07-path.png` | The Wonders of Vietnam path, with Tết, phở and water puppets. | Lộ trình Kỳ diệu Việt Nam, có Tết, phở và múa rối nước. |
+| `08-penguins.png` | Iceberg lab: five penguins stand on a block of floating ice. | Thí nghiệm băng trôi: năm chú chim cánh cụt đứng trên tảng băng nổi. |
+| Feature graphic | WonderLab, with pictures of a cat, popcorn and penguins from the app. | WonderLab, với hình mèo, bỏng ngô và chim cánh cụt trong ứng dụng. |
 
 ## Data safety answers
 

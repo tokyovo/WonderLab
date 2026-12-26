@@ -26,6 +26,8 @@ export type LibraryState = {
   readonly server: "unknown" | "reached" | "unreachable";
   readonly asking: boolean;
   readonly saved: ReadonlySet<string>;
+  // Every one that was ever opened on this phone, also when it had to make room.
+  readonly opened: ReadonlySet<string>;
 };
 
 export type OpenedDiscovery =
@@ -93,7 +95,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
   maxBytes?: number;
   now?: () => number;
 }): DiscoveryLibrary {
-  let state: LibraryState = { list: null, server: "unknown", asking: false, saved: new Set() };
+  let state: LibraryState = { list: null, server: "unknown", asking: false, saved: new Set(), opened: new Set() };
   let tag: string | null = null;
   // Oldest first.
   let opened: readonly string[] = [];
@@ -126,7 +128,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
       tag = parsed?.whole && typeof sent === "string" ? sent : null;
       opened = Array.isArray(order) ? order.filter((slug): slug is string => typeof slug === "string") : [];
       const saved = all.flatMap(({ name }) => (name === itemFile(slugOf(name)) && isTopicSlug(slugOf(name)) ? [slugOf(name)] : []));
-      set({ list: parsed?.list ?? null, saved: new Set(saved) });
+      set({ list: parsed?.list ?? null, saved: new Set(saved), opened: new Set([...opened, ...saved]) });
     })());
   }
 
@@ -181,6 +183,7 @@ export function createDiscoveryLibrary({ files, server, maxBytes = MAX_BYTES, no
 
   function markOpened(slug: string): Promise<unknown> {
     opened = [...opened.filter((each) => each !== slug), slug];
+    set({ opened: new Set([...state.opened, slug]) });
     return inTurn(() => files.write(OPENED, JSON.stringify(opened)));
   }
 
