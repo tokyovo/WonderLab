@@ -41,8 +41,8 @@
   },
   "guess": {
     "question": {
-      "en": "Enceladus is as white as snow. What keeps it so white?",
-      "vi": "Enceladus trắng như tuyết. Nhờ đâu nó luôn trắng như vậy?"
+      "en": "Enceladus is one of the whitest worlds we know. What keeps it so white?",
+      "vi": "Enceladus là một trong những nơi trắng nhất mà ta biết. Nhờ đâu nó luôn trắng như vậy?"
     },
     "choices": [
       {
@@ -54,8 +54,8 @@
         "vi": "Khắp nơi trên nó phủ muối trắng"
       },
       {
-        "en": "Its own spray snows back down",
-        "vi": "Nước nó phun ra rơi lại như tuyết"
+        "en": "Fresh snow keeps falling on it",
+        "vi": "Tuyết mới cứ rơi phủ lên nó"
       }
     ],
     "correct": 2,
