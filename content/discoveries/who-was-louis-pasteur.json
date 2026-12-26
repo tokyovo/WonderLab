@@ -1,0 +1,205 @@
+{
+  "slug": "who-was-louis-pasteur",
+  "category": "history",
+  "color": "ember",
+  "icon": "🧫",
+  "title": {
+    "en": "Who Was Louis Pasteur?",
+    "vi": "Louis Pasteur là ai?"
+  },
+  "hook": {
+    "en": "He was not a doctor. Yet frightened families brought their children to him.",
+    "vi": "Ông không phải bác sĩ. Vậy mà nhiều gia đình lo sợ đã đưa con đến tìm ông."
+  },
+  "search": {
+    "en": [
+      "germs",
+      "microbe",
+      "rabies",
+      "vaccine",
+      "milk",
+      "scientist",
+      "France",
+      "broth"
+    ],
+    "vi": [
+      "vi trùng",
+      "vi khuẩn",
+      "bệnh dại",
+      "vắc xin",
+      "chó cắn",
+      "sữa",
+      "nhà khoa học",
+      "Pháp"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Painting of a man with a grey beard in a dark suit. He stands in his laboratory and looks closely at a glass bottle in his hand",
+      "vi": "Tranh vẽ một người đàn ông râu bạc, mặc áo vest tối màu. Ông đứng trong phòng thí nghiệm và chăm chú nhìn chiếc lọ thủy tinh trên tay"
+    },
+    "credit": "Albert Edelfelt",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Pasteur boiled broth in a bottle with a long, bent neck. It stayed clear. What kept the germs out?",
+      "vi": "Pasteur đun nước dùng trong bình cổ dài và cong. Nước cứ trong mãi. Cái gì đã chặn vi trùng?"
+    },
+    "choices": [
+      {
+        "en": "The dust stuck in the bent neck",
+        "vi": "Bụi mắc lại ở chỗ cổ bình cong"
+      },
+      {
+        "en": "The bottle was kept in the snow",
+        "vi": "Chiếc bình được để trong tuyết"
+      },
+      {
+        "en": "A cork closed the bottle tightly",
+        "vi": "Có nút bần đậy kín chiếc bình"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Air could still get in. But germs ride on dust, and the dust stuck to the wall of the bent neck.",
+      "vi": "Không khí vẫn vào được. Nhưng vi trùng bám theo bụi, mà bụi thì dính lại ở thành cổ bình cong."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Why does soup go bad? About 160 years ago many people thought that tiny living things simply appear in it by themselves. Louis Pasteur, a scientist in France, did not think so.\n\nHe boiled broth in a glass bottle with a long, bent neck. Air could get in. But dust got stuck in the bend. The broth stayed clear! Then he tilted the bottle so that the broth touched the dust. Soon it was full of tiny life.\n\nSo the germs had come in with the dust.",
+      "explorer": "Louis Pasteur was born in France in 1822. His father made leather. As a boy he loved to draw. Later he became a chemist, not a doctor.\n\nMakers of wine wanted to know why some of it turned sour. Pasteur looked and found tiny living things at work. He showed that gentle heating kills those that spoil the wine. Today milk is treated in a similar way, and the method carries his name: pasteurizing.\n\nThen he turned to diseases. In July 1885 a boy of nine, Joseph Meister, was brought to him. A dog that probably had rabies had bitten him many times. Rabies is a deadly illness, and there was no cure. Pasteur had a new vaccine, but he had tried it only on animals. He asked two doctors for advice. Then one of them gave the boy the injections, day after day.\n\nJoseph stayed healthy. When he was grown up, he worked at the institute that carries Pasteur's name.",
+      "adult": "Louis Pasteur changed medicine without ever having studied it. He was a chemist who began with crystals, moved on to wine, beer and vinegar, and ended with deadly diseases. What joined these subjects was one idea: living things too small to see cause fermentation, decay and many illnesses.\n\nHe was not the first to say so. But he was very good at designing experiments that everybody could understand. In 1881 he had a group of farm animals vaccinated against anthrax in front of the public. The vaccinated sheep lived. Those without the vaccine died.\n\nThe case of Joseph Meister in 1885 was a gamble. Pasteur had no license to treat people and might have been taken to court. Doctors stood by him, and one of them, Jacques-Joseph Grancher, gave the injections. Within about a year some 2,500 people had been treated in Paris.\n\nOut of this grew the Pasteur Institute, opened in 1888. Only three years later, in 1891, Albert Calmette set up a branch in Saigon, the first one outside France.\n\nRabies is still with us. It is spread mostly by dogs, and once the illness breaks out, it is practically always fatal. But it can be prevented. After a bite, the World Health Organization says, wash the wound at once with soap and water for at least 15 minutes and go to a doctor quickly.",
+      "deep_dive": "In 1878 Pasteur, already a national hero, quietly told his family never to show his laboratory notebooks to anyone. They obeyed for almost a century. When historians could finally read them, they met a more complicated man than the one on the monuments.\n\nTake the famous anthrax trial of 1881. Pasteur let the public believe that he had weakened the germs with air, his own method. In fact his team had used a chemical. A rival, the veterinarian Jean-Joseph Henri Toussaint, had already worked with a similar approach. The vaccine did its job, but the report hid something that the rival should have been credited with. Before the treatment of Joseph Meister, too, Pasteur claimed to have tested the rabies vaccine successfully on fifty dogs. According to the historian Gerald Geison, the notebooks show far fewer. Other scholars have defended Pasteur, pointing to the enormous pressure and to the results.\n\nNor did he work alone. Émile Roux, a doctor, developed the drying of infected rabbit tissue on which the rabies vaccine was based. Charles Chamberland and others did much of the daily work, especially after a stroke in 1868 had left Pasteur partly paralyzed on his left side.\n\nNone of this makes the science wrong. Boiled broth in the bent-necked bottles stayed clear as long as nobody tilted them. The idea that germs come from other germs, and not out of nothing, has held. The surgeon Joseph Lister used it to make operations safer. Pasteur also gave vaccines their general name, in honor of Edward Jenner, who had used cowpox against smallpox. The Latin word for cow is vacca.\n\nThe Pasteur Institute became the model for a whole network. In Vietnam his name lives on in the institutes of Ho Chi Minh City and Nha Trang. The history of science needs both stories: what Pasteur found and how he behaved while finding it."
+    },
+    "vi": {
+      "kids": "Vì sao canh để lâu lại bị thiu? Khoảng 160 năm trước, nhiều người nghĩ rằng những sinh vật tí hon tự nhiên xuất hiện trong canh. Louis Pasteur, một nhà khoa học người Pháp, không nghĩ vậy.\n\nÔng đun sôi nước dùng trong một chiếc bình thủy tinh có cổ dài và cong. Không khí vẫn vào được. Nhưng bụi thì mắc lại ở chỗ cong. Nước dùng cứ trong mãi! Rồi ông nghiêng bình cho nước chạm vào chỗ bụi ấy. Chẳng bao lâu, trong nước đầy những sinh vật tí hon.\n\nVậy là vi trùng đã theo bụi mà vào.",
+      "explorer": "Louis Pasteur sinh ở Pháp năm 1822. Cha ông làm nghề thuộc da. Hồi nhỏ, ông rất thích vẽ. Lớn lên, ông trở thành nhà hóa học chứ không phải bác sĩ.\n\nNhững người làm rượu vang muốn biết vì sao có mẻ rượu bị chua. Pasteur tìm hiểu và thấy có những sinh vật tí hon gây ra chuyện đó. Ông chứng minh rằng chỉ cần đun nóng nhẹ là diệt được những con làm hỏng rượu. Ngày nay sữa cũng được xử lý theo cách tương tự. Cách làm này mang tên ông: thanh trùng kiểu Pasteur.\n\nSau đó ông chuyển sang nghiên cứu bệnh tật. Tháng 7 năm 1885, cậu bé Joseph Meister 9 tuổi được đưa đến gặp ông. Em bị một con chó, rất có thể là chó dại, cắn nhiều vết. Bệnh dại làm chết người, và khi ấy không có cách chữa. Pasteur có một loại vắc xin mới, nhưng ông mới chỉ thử trên động vật. Ông hỏi ý kiến hai bác sĩ. Rồi một trong hai người tiêm cho cậu bé, hết ngày này sang ngày khác.\n\nJoseph vẫn khỏe mạnh. Lớn lên, cậu làm việc ngay tại viện nghiên cứu mang tên Pasteur.",
+      "adult": "Louis Pasteur làm thay đổi ngành y mà chưa từng học y. Ông là nhà hóa học, khởi đầu với các tinh thể, chuyển sang rượu vang, bia và giấm, rồi cuối cùng đến những căn bệnh chết người. Nối tất cả lại là một ý tưởng: những sinh vật nhỏ đến mức mắt không thấy được gây ra sự lên men, sự thối rữa và nhiều loại bệnh.\n\nÔng không phải là người đầu tiên nói như thế. Nhưng ông rất giỏi nghĩ ra những thí nghiệm mà ai cũng hiểu được. Năm 1881, ông cho tiêm vắc xin phòng bệnh than cho một nhóm gia súc trước mắt công chúng. Những con cừu được tiêm thì sống. Những con không được tiêm thì chết.\n\nCa của Joseph Meister năm 1885 là một việc liều lĩnh. Pasteur không có giấy phép chữa bệnh và có thể bị đưa ra tòa. Các bác sĩ đứng về phía ông, và một người trong số họ, Jacques-Joseph Grancher, là người tiêm. Chỉ trong khoảng một năm, chừng 2.500 người đã được điều trị ở Paris.\n\nTừ đó Viện Pasteur ra đời, mở cửa năm 1888. Chỉ ba năm sau, năm 1891, Albert Calmette lập một viện ở Sài Gòn. Đó là Viện Pasteur đầu tiên nằm ngoài nước Pháp.\n\nBệnh dại đến nay vẫn còn. Bệnh lây chủ yếu do chó, và một khi đã phát bệnh thì hầu như không ai qua khỏi. Nhưng bệnh có thể phòng được. Tổ chức Y tế Thế giới khuyên: nếu bị chó cắn, hãy rửa ngay vết thương bằng xà phòng và nước ít nhất 15 phút, rồi nhanh chóng đến cơ sở y tế.",
+      "deep_dive": "Năm 1878, khi đã là anh hùng của nước Pháp, Pasteur lặng lẽ dặn gia đình đừng bao giờ cho ai xem các cuốn sổ ghi chép trong phòng thí nghiệm của ông. Gia đình giữ lời gần một thế kỷ. Khi các nhà sử học rốt cuộc được đọc, họ gặp một con người phức tạp hơn nhiều so với bức tượng đài.\n\nHãy lấy cuộc thử nghiệm bệnh than nổi tiếng năm 1881 làm ví dụ. Pasteur để cho mọi người tin rằng ông làm yếu vi khuẩn bằng không khí, theo phương pháp riêng của mình. Thật ra nhóm của ông đã dùng một hóa chất. Một đối thủ là bác sĩ thú y Jean-Joseph Henri Toussaint đã đi theo hướng tương tự từ trước. Vắc xin có tác dụng thật, nhưng bản báo cáo đã giấu đi phần công lao đáng ra thuộc về người khác. Trước khi chữa cho Joseph Meister cũng vậy, Pasteur nói đã thử thành công vắc xin dại trên 50 con chó. Theo nhà sử học Gerald Geison, sổ ghi chép cho thấy con số ít hơn nhiều. Có những học giả khác bênh vực Pasteur, nhắc đến áp lực to lớn lúc ấy và kết quả ông đạt được.\n\nÔng cũng không làm việc một mình. Bác sĩ Émile Roux là người phát triển cách làm khô mô thỏ nhiễm bệnh, cơ sở của vắc xin dại. Charles Chamberland và nhiều người khác gánh phần lớn công việc hằng ngày, nhất là từ khi cơn đột quỵ năm 1868 khiến Pasteur bị liệt một phần nửa người bên trái.\n\nNhững điều đó không làm cho khoa học của ông sai đi. Nước dùng đun sôi trong bình cổ cong vẫn trong, chừng nào chưa ai nghiêng bình. Ý tưởng rằng vi trùng sinh ra từ vi trùng, chứ không phải từ hư không, đã đứng vững. Bác sĩ phẫu thuật Joseph Lister dựa vào đó để làm cho các ca mổ an toàn hơn. Pasteur cũng là người dùng chữ vắc xin làm tên chung, để tưởng nhớ Edward Jenner, người đã dùng bệnh đậu bò để chống đậu mùa. Trong tiếng Latinh, vacca nghĩa là con bò cái.\n\nViện Pasteur trở thành khuôn mẫu cho cả một mạng lưới. Ở Việt Nam, tên ông gắn với các viện ở Thành phố Hồ Chí Minh và Nha Trang. Lịch sử khoa học cần cả hai câu chuyện: Pasteur đã tìm ra điều gì, và ông đã cư xử ra sao trong lúc đi tìm."
+    }
+  },
+  "didYouKnow": {
+    "en": "Young Pasteur was good at drawing people. Pictures that he made as a teenager still hang in the Pasteur Institute in Paris.",
+    "vi": "Hồi trẻ, Pasteur vẽ người rất khéo. Những bức tranh ông vẽ ở tuổi thiếu niên nay vẫn treo trong Viện Pasteur ở Paris."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "germ",
+        "vi": "vi trùng"
+      },
+      "meaning": {
+        "en": "A living thing too small to see. Some germs make us ill.",
+        "vi": "Sinh vật nhỏ đến mức mắt không thấy được. Một số loại làm ta bị bệnh."
+      }
+    },
+    {
+      "term": {
+        "en": "vaccine",
+        "vi": "vắc xin"
+      },
+      "meaning": {
+        "en": "Something that teaches the body to fight an illness before it starts.",
+        "vi": "Thứ giúp cơ thể tập chống lại một căn bệnh trước khi bệnh xảy ra."
+      }
+    },
+    {
+      "term": {
+        "en": "rabies",
+        "vi": "bệnh dại"
+      },
+      "meaning": {
+        "en": "A deadly illness that spreads through bites of sick animals, mostly dogs.",
+        "vi": "Bệnh chết người, lây qua vết cắn của con vật mắc bệnh, phần lớn là chó."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happened when Pasteur tilted the bottle?",
+        "vi": "Khi Pasteur nghiêng chiếc bình thì chuyện gì xảy ra?"
+      },
+      "choices": [
+        {
+          "en": "The broth turned into a block of ice",
+          "vi": "Nước dùng đông thành một cục đá"
+        },
+        {
+          "en": "The glass changed its color",
+          "vi": "Thủy tinh đổi sang màu khác"
+        },
+        {
+          "en": "Tiny life grew in the broth",
+          "vi": "Trong nước có sinh vật tí hon"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The broth touched the dust in the neck, and germs were sitting on it.",
+        "vi": "Nước chạm vào bụi trong cổ bình, mà trên bụi có vi trùng."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Pasteur like to do when he was young?",
+        "vi": "Hồi trẻ, Pasteur thích làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Sail around the world",
+          "vi": "Đi thuyền vòng quanh thế giới"
+        },
+        {
+          "en": "Draw pictures of people",
+          "vi": "Vẽ tranh chân dung"
+        },
+        {
+          "en": "Train dogs for the circus",
+          "vi": "Dạy chó làm xiếc"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Some of his pictures still hang in the institute in Paris.",
+        "vi": "Một số bức tranh của ông vẫn treo trong viện nghiên cứu ở Paris."
+      }
+    }
+  ],
+  "related": [
+    "how-germs-spread",
+    "vaccines-train-immunity",
+    "who-was-alexandre-yersin",
+    "how-smallpox-was-ended"
+  ],
+  "sources": [
+    {
+      "title": "Science History Institute: Louis Pasteur",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/louis-pasteur/"
+    },
+    {
+      "title": "Science History Institute, Distillations: Does Louis Pasteur Still Matter?",
+      "url": "https://www.sciencehistory.org/stories/magazine/does-louis-pasteur-still-matter/"
+    },
+    {
+      "title": "Institut Pasteur: History",
+      "url": "https://www.pasteur.fr/en/institut-pasteur/history"
+    },
+    {
+      "title": "World Health Organization: Rabies",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/rabies"
+    },
+    {
+      "title": "Wikipedia: Louis Pasteur",
+      "url": "https://en.wikipedia.org/wiki/Louis_Pasteur"
+    },
+    {
+      "title": "Wikipedia: Joseph Meister",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Meister"
+    }
+  ]
+}
