@@ -1,0 +1,205 @@
+{
+  "slug": "how-babies-grow-before-birth",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "👶",
+  "title": {
+    "en": "How babies grow before birth",
+    "vi": "Em bé lớn lên thế nào trước khi sinh?"
+  },
+  "hook": {
+    "en": "From a dot to a baby with fingernails in nine months. And you did it, too!",
+    "vi": "Từ một chấm nhỏ thành em bé có cả móng tay chỉ trong chín tháng. Bạn cũng từng làm thế!"
+  },
+  "search": {
+    "en": [
+      "pregnant",
+      "belly",
+      "womb",
+      "newborn",
+      "nine months",
+      "ultrasound"
+    ],
+    "vi": [
+      "mang thai",
+      "bụng mẹ",
+      "sinh nở",
+      "mang bầu",
+      "trẻ sơ sinh",
+      "siêu âm"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a sleeping baby curled up in the womb, floating in fluid. A soft cord runs from its belly to the dark red placenta on the wall",
+      "vi": "Hình vẽ một em bé cuộn tròn ngủ trong tử cung, nổi trong chất lỏng. Sợi dây mềm nối từ bụng bé đến nhau thai màu đỏ sẫm trên thành"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Before birth, babies float in a special water and drink a little of it. What can they notice there?",
+      "vi": "Trước khi sinh, em bé nổi trong một loại nước và nuốt một ít. Bé có thể nhận ra gì trong đó?"
+    },
+    "choices": [
+      {
+        "en": "The color of the sky",
+        "vi": "Màu của bầu trời"
+      },
+      {
+        "en": "The smell of flowers in the garden",
+        "vi": "Mùi hoa ở ngoài vườn"
+      },
+      {
+        "en": "What the mother has eaten",
+        "vi": "Mẹ đã ăn món gì"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Flavors from food get into this water. In a study, babies whose mothers drank carrot juice liked carrots better later.",
+      "vi": "Hương vị thức ăn đi vào nước này. Trong một nghiên cứu, mẹ uống nước cà rốt thì sau này con thích cà rốt hơn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Once, you were smaller than a poppy seed!\n\nEvery baby begins as one tiny cell. The cell becomes two, then four, then many, many more. They build a heart, arms, legs and a little nose.\n\nThe baby grows in the womb. That is a special place inside a mother's belly. It is warm there, and the baby floats in water. Food and oxygen come through a soft cord. Your belly button shows where it was!\n\nAfter about nine months, the baby is big enough. It is born and takes its first breath.",
+      "explorer": "It all starts when a cell from each of two people joins and becomes one. A few days later, there is a little ball of cells. It settles in the womb and begins to grow.\n\nIn week four of the pregnancy, it is as big as a poppy seed. Soon a tiny heart is beating. In week eight, the hands still look like small paddles. By about week twelve, the baby is as long as your finger and can soon make a fist.\n\nThe baby does not need to eat or breathe. An organ called the placenta passes on food and oxygen from the mother's blood. The cord carries them to the baby's belly.\n\nAfter about 20 weeks, the baby can hear. It listens to its mother's voice. It kicks, sleeps and sucks its thumb.\n\nAt the end, the womb, which is a strong muscle, squeezes and pushes the baby out. Sometimes doctors help with an operation. Then the baby cries for the first time!",
+      "adult": "\"How did I get into your belly?\" Sooner or later, many children ask this. A short and true answer is enough: a tiny cell from each of two people joined, and a baby grew. In some families, the baby grew in the belly of another woman, and the parents were waiting for it outside. That belongs to the story, too.\n\nDoctors count about 40 weeks for a pregnancy. They start with the mother's last period, so the baby itself is about two weeks younger than the calendar says. In the first ten weeks, everything is laid out: brain, heart, arms and legs, eyes and ears. After that, it is mostly about growing and practicing. The baby swallows, moves its chest as if it were breathing, and opens its eyes from about week 28.\n\nThe placenta is an organ that exists only for this time. It is about as wide as a dinner plate and weighs half a kilogram. The blood of mother and child flows past each other there without mixing. Oxygen and food go in one direction, waste in the other. After the birth, it is no longer needed and comes out as well.\n\nNot every baby waits until the end. In Britain, about 8 out of 100 are born before week 37. Many of them need extra help at first. And sometimes a pregnancy ends without a baby that can live. That is sad, and usually nobody did anything wrong.",
+      "deep_dive": "What does somebody learn who has not even been born yet? More than people thought for a long time. In 1980, two researchers gave newborns a pacifier with a built-in switch. If a baby sucked in one rhythm, it heard its own mother reading. With another rhythm, it heard a different woman. The babies soon found out how it worked, and they chose their mother's voice more often. They were only just born. They probably knew the voice from before.\n\nIn 2013, another team went a step further. During pregnancy, babies were played different versions of a word again and again. After the birth, the researchers measured the brain waves of the babies. Those who had heard the recording reacted to small changes in the word, others hardly did. The more often it had been played, the clearer the difference.\n\nThis may even be heard in their crying. In 2009, researchers recorded 60 newborns in their first days, 30 from French families and 30 from German ones. The French babies cried more often with a melody that rises, the German ones with a melody that falls. The two languages have a similar tune. It was one study with a small number of babies, but the idea is charming: we may begin to practice our language with our very first cry.\n\nTaste is part of it, too. In one experiment, some mothers drank carrot juice several times a week during the last months. Months later, their babies made fewer unhappy faces over carrot porridge than babies whose mothers had only had water.\n\nNone of this means that parents should run a school for the belly. A normal day is quite enough: voices, footsteps, laughter, lunch. The baby is already listening in."
+    },
+    "vi": {
+      "kids": "Ngày xưa, có lúc bạn còn nhỏ hơn cả hạt vừng (hạt mè)!\n\nEm bé nào cũng bắt đầu từ một tế bào tí hon. Tế bào ấy thành hai, rồi thành bốn, rồi thành rất, rất nhiều. Chúng tạo nên trái tim, tay chân và cái mũi xinh.\n\nEm bé lớn lên trong tử cung. Đó là một nơi đặc biệt trong bụng mẹ. Ở đó ấm áp, và em bé nổi trong nước. Thức ăn và oxy đến qua một sợi dây mềm. Rốn của bạn chính là chỗ sợi dây ấy ngày trước!\n\nSau khoảng chín tháng, em bé đủ lớn. Bé chào đời và hít hơi thở đầu tiên.",
+      "explorer": "Mọi chuyện bắt đầu khi hai tế bào, mỗi tế bào từ một người, hợp lại thành một. Vài ngày sau đã có một quả cầu nhỏ gồm nhiều tế bào. Nó bám vào tử cung và bắt đầu lớn.\n\nỞ tuần thứ tư của thai kỳ, nó chỉ bằng một hạt mè. Chẳng bao lâu, một trái tim tí hon đã đập. Đến tuần thứ tám, bàn tay trông vẫn như mái chèo nhỏ. Khoảng tuần thứ mười hai, em bé dài bằng ngón tay của bạn và sắp biết nắm tay lại.\n\nEm bé chưa cần ăn hay thở. Một cơ quan tên là nhau thai chuyển thức ăn và oxy từ máu của mẹ sang. Dây rốn mang chúng đến bụng em bé.\n\nSau khoảng 20 tuần, em bé nghe được. Bé nghe giọng nói của mẹ. Bé đạp, ngủ và mút ngón tay.\n\nCuối cùng, tử cung, vốn là một khối cơ rất khỏe, co bóp và đẩy em bé ra ngoài. Đôi khi bác sĩ giúp bằng một ca mổ. Rồi em bé cất tiếng khóc đầu tiên!",
+      "adult": "\"Con vào bụng mẹ bằng cách nào?\" Sớm hay muộn, nhiều trẻ sẽ hỏi như vậy. Một câu trả lời ngắn và đúng là đủ: hai tế bào tí hon, mỗi tế bào từ một người, hợp lại, và một em bé lớn lên. Ở một số gia đình, em bé lớn lên trong bụng một người phụ nữ khác, còn cha mẹ chờ đón bé ở bên ngoài. Điều đó cũng là một phần của câu chuyện.\n\nBác sĩ tính một thai kỳ khoảng 40 tuần. Họ đếm từ kỳ kinh cuối của người mẹ, nên bản thân em bé nhỏ hơn con số trên lịch khoảng hai tuần. Trong mười tuần đầu, mọi thứ được hình thành: não, tim, tay chân, mắt và tai. Những tuần sau đó chủ yếu là lớn lên và tập luyện. Em bé nuốt, cử động ngực như đang thở, và mở mắt từ khoảng tuần thứ 28.\n\nNhau thai là một cơ quan chỉ có mặt trong quãng thời gian này. Nó rộng cỡ một chiếc đĩa ăn và nặng nửa kilôgam. Ở đó, máu của mẹ và của con chảy sát bên nhau mà không trộn lẫn. Oxy và thức ăn đi về một phía, chất thải đi về phía kia. Sau khi sinh, nhau thai không còn cần nữa và cũng ra ngoài.\n\nKhông phải em bé nào cũng chờ đến ngày cuối. Ở Anh, khoảng 8 trên 100 em bé chào đời trước tuần 37. Nhiều bé lúc đầu cần được chăm sóc thêm. Và đôi khi một thai kỳ kết thúc mà không có em bé nào sống được. Đó là chuyện buồn, và thường chẳng ai làm gì sai cả.",
+      "deep_dive": "Một người còn chưa ra đời thì học được gì? Nhiều hơn người ta từng nghĩ trong suốt thời gian dài. Năm 1980, hai nhà nghiên cứu cho trẻ sơ sinh ngậm núm vú giả có gắn công tắc. Nếu bé mút theo một nhịp, bé nghe tiếng mẹ mình đọc truyện. Với nhịp khác, bé nghe một người phụ nữ khác. Các bé nhanh chóng tìm ra cách làm, và chọn giọng mẹ thường xuyên hơn. Lúc ấy các bé chỉ vừa chào đời. Có lẽ các bé đã quen giọng nói này từ trước.\n\nNăm 2013, một nhóm khác tiến thêm một bước. Trong thai kỳ, các bé được nghe đi nghe lại nhiều phiên bản của một từ. Sau khi sinh, các nhà nghiên cứu đo sóng não của các bé. Những bé từng nghe đoạn ghi âm phản ứng với những thay đổi nhỏ trong từ ấy, những bé khác thì hầu như không. Đoạn ghi âm được bật càng nhiều, sự khác biệt càng rõ.\n\nCó khi ta còn nghe được điều này trong tiếng khóc. Năm 2009, các nhà nghiên cứu ghi âm 60 trẻ sơ sinh trong những ngày đầu đời, 30 bé từ gia đình Pháp và 30 bé từ gia đình Đức. Các bé Pháp hay khóc với giai điệu đi lên, các bé Đức hay khóc với giai điệu đi xuống. Hai thứ tiếng ấy cũng có ngữ điệu tương tự. Đây chỉ là một nghiên cứu với ít em bé, nhưng ý tưởng thật dễ thương: có lẽ ta bắt đầu tập tiếng mẹ đẻ ngay từ tiếng khóc đầu tiên.\n\nVị giác cũng góp phần. Trong một thí nghiệm, một số bà mẹ uống nước cà rốt vài lần mỗi tuần trong những tháng cuối. Nhiều tháng sau, con của họ ít nhăn mặt với cháo cà rốt hơn so với con của những bà mẹ chỉ uống nước lọc.\n\nTất cả những điều này không có nghĩa là cha mẹ nên mở lớp học cho cái bụng. Một ngày bình thường là quá đủ: tiếng nói, tiếng bước chân, tiếng cười, bữa trưa. Em bé đang lắng nghe rồi."
+    }
+  },
+  "didYouKnow": {
+    "en": "Babies can hear long before they are born. As newborns, they already like their mother's voice better than a stranger's.",
+    "vi": "Em bé nghe được từ rất lâu trước khi chào đời. Vừa sinh ra, bé đã thích giọng mẹ hơn giọng người lạ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "womb",
+        "vi": "tử cung"
+      },
+      "meaning": {
+        "en": "The place inside a mother's belly where a baby grows.",
+        "vi": "Nơi trong bụng mẹ, chỗ em bé lớn lên."
+      }
+    },
+    {
+      "term": {
+        "en": "cord",
+        "vi": "dây rốn"
+      },
+      "meaning": {
+        "en": "The soft tube that brings food and oxygen to the baby.",
+        "vi": "Ống mềm mang thức ăn và oxy đến cho em bé."
+      }
+    },
+    {
+      "term": {
+        "en": "placenta",
+        "vi": "nhau thai"
+      },
+      "meaning": {
+        "en": "An organ that passes food from the mother to the baby.",
+        "vi": "Cơ quan chuyển thức ăn từ mẹ sang em bé."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does your belly button show you?",
+        "vi": "Rốn cho bạn biết điều gì?"
+      },
+      "choices": [
+        {
+          "en": "Where the soft cord was",
+          "vi": "Chỗ của dây rốn ngày trước"
+        },
+        {
+          "en": "How much you have eaten today",
+          "vi": "Hôm nay bạn đã ăn bao nhiêu"
+        },
+        {
+          "en": "How tall you are going to be",
+          "vi": "Sau này bạn cao bao nhiêu"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Through this cord, you got food and oxygen before you were born.",
+        "vi": "Qua sợi dây này, bạn nhận thức ăn và oxy trước khi chào đời."
+      }
+    },
+    {
+      "question": {
+        "en": "Whose voice do newborn babies like best?",
+        "vi": "Trẻ sơ sinh thích giọng của ai nhất?"
+      },
+      "choices": [
+        {
+          "en": "A stranger's voice",
+          "vi": "Giọng người lạ"
+        },
+        {
+          "en": "Their mother's voice",
+          "vi": "Giọng của mẹ"
+        },
+        {
+          "en": "The voice of a parrot",
+          "vi": "Giọng của con vẹt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They already heard it in the womb.",
+        "vi": "Các bé đã nghe giọng ấy từ trong bụng mẹ."
+      }
+    }
+  ],
+  "related": [
+    "how-genes-mix",
+    "what-makes-twins",
+    "why-babies-have-more-bones"
+  ],
+  "sources": [
+    {
+      "title": "MedlinePlus: Fetal development",
+      "url": "https://medlineplus.gov/ency/article/002398.htm"
+    },
+    {
+      "title": "NHS: Miscarriage",
+      "url": "https://www.nhs.uk/conditions/miscarriage/"
+    },
+    {
+      "title": "NHS: Premature labour and birth",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/premature-labour-and-birth/"
+    },
+    {
+      "title": "Mennella 2001: Flavor learning before birth",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1351272/"
+    },
+    {
+      "title": "DeCasper 1980: Newborns prefer their mothers' voices",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7375928/"
+    },
+    {
+      "title": "Partanen 2013: Learning speech before birth",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3773755/"
+    },
+    {
+      "title": "Mampe 2009: Newborns' cry melody",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19896378/"
+    },
+    {
+      "title": "Wikipedia: Placenta",
+      "url": "https://en.wikipedia.org/wiki/Placenta"
+    }
+  ]
+}
