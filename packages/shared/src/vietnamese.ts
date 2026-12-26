@@ -78,7 +78,6 @@ const SPELLINGS: readonly Spelling[] = [
   { write: "Mê Công", not: ["Mê Kông", "Mê Kong", "Mekong"] },
   { write: "mô men", not: ["mômen", "mô-men"] },
   { write: "khí carbonic", not: ["khí cacbonic", "khí các-bô-níc"] },
-  { write: "tritium", not: ["triti"] },
   { write: "photon", not: ["phôtôn"] },
   { write: "neutron", not: ["nơtron", "nơtrôn"] },
   { write: "RNA", not: ["ARN"] },

@@ -1,0 +1,205 @@
+{
+  "slug": "what-dinosaurs-ate-and-pooped",
+  "category": "nature",
+  "color": "earth",
+  "icon": "💩",
+  "title": {
+    "en": "What dinosaurs ate and pooped",
+    "vi": "Khủng long ăn gì và ị ra gì"
+  },
+  "hook": {
+    "en": "Dinosaur poop can turn to stone. One piece is longer than a five-year-old's legs!",
+    "vi": "Phân khủng long có thể hóa đá. Có cục còn dài hơn đôi chân của bạn năm tuổi!"
+  },
+  "search": {
+    "en": [
+      "droppings",
+      "fossil dung",
+      "coprolite",
+      "dinosaur food",
+      "stomach",
+      "bones"
+    ],
+    "vi": [
+      "phân hóa thạch",
+      "đi vệ sinh",
+      "thức ăn của khủng long",
+      "dạ dày",
+      "xương vụn",
+      "hóa thạch"
+    ]
+  },
+  "guess": {
+    "question": {
+      "en": "Big plant-eating dinosaurs left droppings full of rotten wood. What else was inside?",
+      "vi": "Khủng long lớn ăn thực vật để lại những bãi phân đầy gỗ mục. Trong đó còn có gì nữa?"
+    },
+    "choices": [
+      {
+        "en": "Feathers of small birds",
+        "vi": "Lông của chim nhỏ"
+      },
+      {
+        "en": "Shells of crab-like animals",
+        "vi": "Vỏ của con vật giống cua"
+      },
+      {
+        "en": "Bones of baby dinosaurs",
+        "vi": "Xương khủng long con"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The animals lived in the rotten logs. A mouthful of wood came with a crunchy extra.",
+      "vi": "Những con vật ấy sống trong gỗ mục. Ăn một miếng gỗ là được thêm một món giòn rụm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How do we know what dinosaurs ate? One good way is to look at their poop!\n\nPoop is soon gone. But sometimes mud covered it quickly, and after a very long time it became stone. Don't worry, it does not smell anymore.\n\nScientists cut the stone into thin slices and look at them under a microscope. In a huge piece, probably from T. rex, they found lots of crushed bone. So it ate the bones as well!\n\nBig plant eaters swallowed rotten wood. Crab-like animals lived in it, and their shells came out again.",
+      "explorer": "A piece of fossil poop is called a coprolite. Three questions come first. Is it really poop? Who made it? And what is inside?\n\nThe biggest one known from a meat eater comes from South Dakota. It is 67.5 centimeters long and full of bits of bone. It probably came from T. rex, but nobody was there to watch.\n\nPlant eaters are harder. Their poop rarely turns to stone. In Utah, though, scientists found big lumps of it, 75 million years old. They were made of wood that had already been rotting, with pieces of shell from crab-like animals in between. Perhaps duck-billed dinosaurs were after those animals.\n\nDung was food as well. Tiny tunnels show that dung beetles were busy in it, just as they are today.\n\nOnce in a while, a last meal is still inside a skeleton. In Canada, a young relative of T. rex had the legs of two baby dinosaurs in its stomach.",
+      "adult": "Teeth show what an animal could eat. Droppings show what it really ate. That makes coprolites, as fossil dung is called, so valuable, and it leads to surprises.\n\nThe best-known surprise comes from Karen Chin of the University of Colorado. In 2017 she and two colleagues described large coprolites from Utah, from a time about 75 million years ago. They consist mostly of conifer wood that fungi had already softened. Scattered in it are thick pieces of the shell of crustaceans. The animals that left them were large plant eaters, probably duck-billed or horned dinosaurs. The team thinks that this was a seasonal food, not the daily menu, and that the protein and calcium may have been useful when eggs had to be made. That part is a guess.\n\nDung of meat eaters is found more often, because the bone in it helps it to turn to stone. A piece from Canada, described in 1998, was between 30 and 50 percent bone and was most likely left by T. rex.\n\nIf somebody at your table giggles about this topic, use the chance. Ask what a scientist in the far future could learn from our waste. Which foods leave seeds, which leave bones, and which leave nothing at all? It is real research, and it makes eating corn much more interesting.",
+      "deep_dive": "How can a stone prove that it was once dung? No single sign is enough. Researchers look for chopped remains of food, for the right chemistry and for the traces of other animals that used it. Meat-eater dung is rich in calcium and phosphorus from digested bone, and these minerals harden quickly. In plant-eater dung from Montana and Utah, burrows of dung beetles gave the decisive hint, since nobody digs into a log and packs the tunnel with dung.\n\nThe next question is who made it, and the honest answer is often a probability. The coprolite described by Karen Chin and colleagues in 1998 was more than twice as large as any known from a meat eater before. Size, age and place pointed to a tyrannosaur. A name on a museum label should be read in that way.\n\nWhen there are many samples, single guesses matter less. In 2024, a team led by Martin Qvarnström in Uppsala published a study of more than 500 fossil remains of digestion from Poland: dung, stomach contents and vomit. They come from about 230 to 200 million years ago, when dinosaurs were changing from small side characters to rulers of the land. With strong X-rays from a synchrotron, the team could look inside without cutting. They saw beetles, half fish, chewed bones and tree ferns. In dung of early long-necked plant eaters there was charcoal. Perhaps the animals swallowed it because ferns can be poisonous and charcoal binds poisons. Over time, the droppings became larger and more varied. From this the authors read a rise in several steps, helped by a changing climate and by animals that were not fussy eaters.\n\nStomach contents are rarer, but they name both the eater and the eaten. A Gorgosaurus from Alberta, described in 2023, died at an age of five to seven years. In its body lay the hind legs of two young Citipes, a birdlike dinosaur. One pair was more digested than the other, so there had been two meals. Grown-up tyrannosaurs hunted much bigger prey. In other words, the young and the old of one species lived like two different hunters."
+    },
+    "vi": {
+      "kids": "Làm sao ta biết khủng long ăn gì? Có một cách rất hay: xem phân của chúng!\n\nPhân thì mềm và chẳng mấy chốc là tan mất. Nhưng đôi khi bùn phủ lên thật nhanh, và sau một thời gian rất dài, nó biến thành đá. Đừng lo, nó hết mùi rồi.\n\nCác nhà khoa học cắt hòn đá thành lát mỏng rồi soi dưới kính hiển vi. Trong một cục thật to, có lẽ của khủng long bạo chúa, họ thấy rất nhiều xương bị nghiền vụn. Vậy là nó ăn luôn cả xương!\n\nNhững con to ăn thực vật thì nuốt gỗ mục. Trong gỗ có những con vật giống cua, và vỏ của chúng cũng theo phân ra ngoài.",
+      "explorer": "Phân hóa thạch có tên khoa học là coprolite. Có ba câu hỏi phải trả lời trước. Đây có đúng là phân không? Con nào thải ra? Và trong đó có gì?\n\nCục phân lớn nhất của loài ăn thịt từng biết đến nằm ở bang Nam Dakota, Mỹ. Nó dài 67,5 xentimét và đầy mẩu xương. Có lẽ đó là của khủng long bạo chúa, nhưng đâu có ai đứng đó mà nhìn.\n\nPhân của loài ăn thực vật thì khó tìm hơn, vì hiếm khi hóa đá. Vậy mà ở bang Utah, các nhà khoa học tìm thấy những khối lớn 75 triệu năm tuổi. Chúng gồm toàn gỗ đã mục sẵn, lẫn với mảnh vỏ của những con vật giống cua. Có thể khủng long mỏ vịt đi tìm chính những con vật ấy.\n\nPhân cũng là thức ăn. Những đường hầm tí xíu cho thấy bọ hung từng làm việc trong đó, y như ngày nay.\n\nThỉnh thoảng, bữa ăn cuối cùng vẫn còn nằm trong bộ xương. Ở Canada, một họ hàng còn non của khủng long bạo chúa có chân của hai con khủng long bé trong dạ dày.",
+      "adult": "Răng cho biết một con vật có thể ăn gì. Phân cho biết nó thật sự đã ăn gì. Vì thế phân hóa thạch rất quý, và cũng hay gây bất ngờ.\n\nBất ngờ nổi tiếng nhất đến từ Karen Chin ở Đại học Colorado. Năm 2017, bà cùng hai đồng nghiệp mô tả những khối phân lớn ở bang Utah, có tuổi khoảng 75 triệu năm. Phần lớn là gỗ cây lá kim đã bị nấm làm mềm từ trước. Rải rác bên trong là những mảnh vỏ dày của động vật giáp xác. Chủ nhân là những loài lớn ăn thực vật, có lẽ là khủng long mỏ vịt hoặc khủng long có sừng. Nhóm cho rằng đây là món ăn theo mùa chứ không phải thực đơn hằng ngày, và chất đạm cùng calcium có thể có ích vào lúc cơ thể phải tạo trứng. Phần sau này chỉ là phỏng đoán.\n\nPhân của loài ăn thịt được tìm thấy nhiều hơn, vì xương trong đó giúp nó dễ hóa đá. Một khối ở Canada, được mô tả năm 1998, có tới 30 đến 50 phần trăm là xương, và nhiều khả năng do khủng long bạo chúa để lại.\n\nNếu ở bàn ăn có ai khúc khích cười vì chuyện này, bạn hãy tận dụng ngay. Hỏi xem một nhà khoa học ở tương lai xa sẽ biết được gì từ chất thải của chúng ta. Món nào để lại hạt, món nào để lại xương, món nào chẳng để lại gì? Đó là nghiên cứu thật đấy, và nhờ nó mà ăn bắp ngô cũng thú vị hơn hẳn.",
+      "deep_dive": "Làm sao một hòn đá chứng minh được rằng nó từng là phân? Không dấu hiệu nào đủ nếu đứng một mình. Các nhà nghiên cứu tìm mẩu thức ăn bị cắt vụn, thành phần hóa học phù hợp và dấu vết của những con vật khác từng dùng đến nó. Phân của loài ăn thịt giàu calcium và phosphorus từ xương đã tiêu hóa, mà các khoáng chất này cứng lại rất nhanh. Với phân của loài ăn thực vật ở Montana và Utah, chính đường hầm của bọ hung cho manh mối quyết định, vì chẳng ai đào vào khúc gỗ rồi nhét đầy phân vào đó.\n\nCâu hỏi tiếp theo là con nào thải ra, và câu trả lời trung thực thường chỉ là khả năng. Khối phân mà Karen Chin và đồng nghiệp mô tả năm 1998 to hơn gấp đôi mọi khối của loài ăn thịt từng biết trước đó. Kích thước, tuổi và địa điểm đều chỉ về phía họ khủng long bạo chúa. Khi đọc tên trên nhãn ở bảo tàng, ta nên hiểu theo cách đó.\n\nKhi có nhiều mẫu, từng phỏng đoán riêng lẻ bớt quan trọng đi. Năm 2024, nhóm do Martin Qvarnström ở Uppsala đứng đầu công bố nghiên cứu về hơn 500 dấu tích tiêu hóa hóa thạch ở Ba Lan: phân, thức ăn trong bụng và chất nôn. Chúng có tuổi khoảng 230 đến 200 triệu năm, đúng lúc khủng long từ vai phụ nhỏ bé trở thành kẻ thống trị mặt đất. Nhờ tia X rất mạnh từ máy synchrotron, nhóm nhìn được bên trong mà không cần cắt. Họ thấy bọ cánh cứng, những nửa con cá, xương bị nhai và dương xỉ thân gỗ. Trong phân của những loài cổ dài ăn thực vật thời đầu còn có than. Có thể chúng nuốt than vì dương xỉ dễ có độc, mà than thì giữ chất độc lại. Theo thời gian, các khối phân to dần và đa dạng dần. Từ đó, các tác giả suy ra sự trỗi dậy qua nhiều bước, nhờ khí hậu thay đổi và nhờ những con vật không kén ăn.\n\nThức ăn còn trong bụng thì hiếm hơn, nhưng cho biết tên của cả kẻ ăn lẫn kẻ bị ăn. Một con Gorgosaurus ở Alberta, được mô tả năm 2023, chết lúc năm đến bảy tuổi. Trong bụng nó có chân sau của hai con Citipes non, một loài khủng long giống chim. Một cặp chân đã tiêu hóa nhiều hơn cặp kia, tức là hai bữa khác nhau. Con trưởng thành của nhóm này thì săn con mồi to hơn nhiều. Nói cách khác, con non và con già của cùng một loài sống như hai kẻ săn mồi khác hẳn nhau."
+    }
+  },
+  "didYouKnow": {
+    "en": "Two hundred years ago, the fossil hunter Mary Anning noticed strange stones in the bellies of sea reptile skeletons. They were poop, with fish bones inside.",
+    "vi": "Hai trăm năm trước, người săn hóa thạch Mary Anning để ý thấy những hòn đá lạ trong bụng các bộ xương bò sát biển. Đó là phân, bên trong có xương cá."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "coprolite",
+        "vi": "phân hóa thạch"
+      },
+      "meaning": {
+        "en": "Poop that has turned to stone.",
+        "vi": "Phân đã hóa thành đá."
+      }
+    },
+    {
+      "term": {
+        "en": "microscope",
+        "vi": "kính hiển vi"
+      },
+      "meaning": {
+        "en": "A tool that makes tiny things look big.",
+        "vi": "Dụng cụ phóng to những thứ tí hon."
+      }
+    },
+    {
+      "term": {
+        "en": "crustacean",
+        "vi": "động vật giáp xác"
+      },
+      "meaning": {
+        "en": "An animal with a hard shell and many legs, such as a crab or a shrimp.",
+        "vi": "Con vật có vỏ cứng và nhiều chân, như cua, tôm."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was in the huge piece of poop that probably came from T. rex?",
+        "vi": "Trong cục phân to có lẽ của khủng long bạo chúa có gì?"
+      },
+      "choices": [
+        {
+          "en": "Crushed bones",
+          "vi": "Xương vụn"
+        },
+        {
+          "en": "Grass and flowers",
+          "vi": "Cỏ và hoa"
+        },
+        {
+          "en": "Nothing but mud",
+          "vi": "Chỉ toàn là bùn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "T. rex bit right through bones and swallowed the pieces.",
+        "vi": "Khủng long bạo chúa cắn vỡ xương rồi nuốt luôn các mảnh."
+      }
+    },
+    {
+      "question": {
+        "en": "Where did Mary Anning find the strange stones?",
+        "vi": "Mary Anning tìm thấy những hòn đá lạ ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "In the nests of old birds",
+          "vi": "Trong tổ của những con chim"
+        },
+        {
+          "en": "Near a sleeping volcano",
+          "vi": "Gần một ngọn núi lửa đang ngủ"
+        },
+        {
+          "en": "In the bellies of skeletons",
+          "vi": "Trong bụng các bộ xương"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They were the last meals of animals that swam in the sea.",
+        "vi": "Đó là những bữa ăn cuối của các con vật từng bơi dưới biển."
+      }
+    }
+  ],
+  "related": [
+    "how-t-rex-really-lived",
+    "how-long-neck-dinosaurs-ate",
+    "how-fossils-form",
+    "how-dinosaurs-raised-their-babies"
+  ],
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A long, lumpy gray-brown stone on a white tray. It is fossil dung of a meat-eating dinosaur from Canada. The striped ruler is 15 centimeters long.",
+      "vi": "Một hòn đá dài, sần sùi, màu nâu xám đặt trên khay trắng. Đó là phân hóa thạch của một loài khủng long ăn thịt ở Canada. Thước sọc dài 15 xentimét."
+    },
+    "credit": "United States Geological Survey",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coprolite.jpg"
+  },
+  "sources": [
+    {
+      "title": "Chin, Feldmann and Tashman 2017: Consumption of crustaceans by megaherbivorous dinosaurs",
+      "url": "https://doi.org/10.1038/s41598-017-11538-w"
+    },
+    {
+      "title": "U.S. Geological Survey: A king-sized theropod coprolite",
+      "url": "https://www.usgs.gov/publications/a-king-sized-theropod-coprolite"
+    },
+    {
+      "title": "Uppsala University: Fossil dung reveals clues to dinosaur success story",
+      "url": "https://www.uu.se/en/news/2024/2024-11-28-fossil-dung-reveals-clues-to-dinosaur-success-story"
+    },
+    {
+      "title": "University of Calgary: What is for dinner?",
+      "url": "https://ucalgary.ca/news/whats-dinner-ucalgary-paleontologist-finds-out-through-remarkable-specimen"
+    },
+    {
+      "title": "Guinness World Records: Largest coprolite from a carnivore",
+      "url": "https://www.guinnessworldrecords.com/world-records/78871-largest-coprolite-fossilised-excrement-from-a-carnivore"
+    },
+    {
+      "title": "University of Colorado: Inquiry: Dinosaur diets",
+      "url": "https://www.colorado.edu/coloradan/2016/03/01/inquiry-dinosaur-diets"
+    },
+    {
+      "title": "Wikipedia: Coprolite",
+      "url": "https://en.wikipedia.org/wiki/Coprolite"
+    }
+  ]
+}
