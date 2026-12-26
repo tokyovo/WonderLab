@@ -1,0 +1,206 @@
+{
+  "slug": "how-gravity-assists-work",
+  "category": "space",
+  "color": "forest",
+  "icon": "🪃",
+  "title": {
+    "en": "How Do Planets Give Spaceships a Push?",
+    "vi": "Hành tinh giúp tàu vũ trụ tăng tốc?"
+  },
+  "hook": {
+    "en": "Some spaceships visit the wrong planet first, and they do it on purpose.",
+    "vi": "Có tàu vũ trụ ghé qua hành tinh khác trước rồi mới tới đích, mà là cố ý đấy."
+  },
+  "search": {
+    "en": [
+      "gravity assist",
+      "slingshot",
+      "Voyager",
+      "Jupiter",
+      "Europa Clipper",
+      "flyby",
+      "momentum"
+    ],
+    "vi": [
+      "hỗ trợ hấp dẫn",
+      "Voyager",
+      "Sao Mộc",
+      "bay ngang qua",
+      "lực hấp dẫn",
+      "Europa Clipper"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Jupiter with its brown and white stripes and the Great Red Spot, photographed by the passing Cassini spacecraft",
+      "vi": "Sao Mộc với những dải nâu, trắng và Vết Đỏ Lớn, do tàu Cassini chụp khi bay ngang qua"
+    },
+    "credit": "NASA/JPL/Space Science Institute",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA04866"
+  },
+  "guess": {
+    "question": {
+      "en": "Voyager 2 flew past the giant planet Jupiter and left with much more speed. What happened to Jupiter?",
+      "vi": "Tàu Voyager 2 bay ngang Sao Mộc khổng lồ rồi rời đi, nhanh hơn trước rất nhiều. Còn Sao Mộc thì sao?"
+    },
+    "choices": [
+      {
+        "en": "It began to spin faster",
+        "vi": "Nó tự quay nhanh hơn"
+      },
+      {
+        "en": "Nothing at all changed",
+        "vi": "Nó chẳng thay đổi gì"
+      },
+      {
+        "en": "It got a tiny bit slower",
+        "vi": "Nó chậm đi một tí xíu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Nothing is free, not even in space. The speed came from Jupiter, but Jupiter is so heavy that nobody could ever notice.",
+      "vi": "Trong vũ trụ cũng chẳng có gì cho không. Tốc độ ấy lấy từ Sao Mộc, nhưng Sao Mộc nặng đến nỗi không ai nhận ra được."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Imagine a train rushing toward you. You throw a soft ball at its front. Bonk! The ball comes back much faster than you threw it. The train gave it some of its speed.\n\nPlanets rush through space too. When a spaceship flies close behind a moving planet, the planet pulls it along. Then the ship swings away, faster than before!\n\nThe planet slows down, but only by a teeny tiny bit.\n\nThe ship Voyager 2 did this at Jupiter, at Saturn and at Uranus.",
+      "explorer": "Spaceships cannot carry endless fuel. So they borrow speed from planets. This trick is called a gravity assist.\n\nA ship falls toward a planet and gets faster. On the way out, the planet pulls it back, and it loses that extra speed again. So where is the gain? The planet itself is moving around the Sun. While the ship swings around it, it is dragged along a little. Seen from the Sun, it leaves faster than it came.\n\nIn 1977, two Voyager spacecraft set off. Their rockets were strong enough to reach Jupiter, but no farther. Jupiter threw them on to Saturn. Voyager 2 then went on to Uranus and Neptune. It took 12 years. Without the planets' help, the trip to Neptune would have taken about 30.\n\nThe trick also works in reverse. Fly past the other side, and the planet slows you down.",
+      "adult": "On December 3, 2026, a spacecraft that had left home two years earlier came back for a moment. Europa Clipper shot past the Earth at a height of about 3,200 kilometers. It took some speed with it and headed for Jupiter, where it should arrive in April 2030.\n\nGoing to Mars and back past the Earth sounds like a detour. But without these visits, the six-ton craft would have needed more fuel or many more years. Fuel is heavy, and it takes still more fuel to lift it. Borrowing from planets costs only patience.\n\nHow much is there to gain? Picture a ball thrown at 30 kilometers an hour toward a train that comes at 50. The driver sees the ball arrive at 80 and bounce off at 80. But the train itself is moving. So a person on the platform sees the ball fly back at 130. A spacecraft does not bounce, of course. Gravity simply bends its path.\n\nSometimes the aim is to lose speed. Mars slowed Europa Clipper from 24.5 to 22.5 kilometers per second in March 2025, to set up the meeting with the Earth. Probes to Mercury also had to brake this way, because the Sun's pull makes everything that falls inward race.\n\nThe great art is timing. Every planet has to be in the right place on the right day.",
+      "deep_dive": "A gravity assist seems to break a basic law. How can a spacecraft gain energy without burning anything? The answer lies in who is watching.\n\nSeen from the planet, nothing is gained. A craft falls in, speeds up, swings around and climbs out again at the same speed it arrived with. Only its direction has changed. Seen from the Sun, however, the planet is racing along its orbit, and that motion has to be added. Turn the craft's path so that it points more nearly the way the planet is going, and the two motions add up. When Europa Clipper passed the Earth in December 2026, it came and left at about 11.6 kilometers per second as seen from here. Around the Sun, its speed grew from about 35.5 to about 39 kilometers per second.\n\nThe energy comes from the planet, which also feels the pull of the craft. If a craft of one ton gains one kilometer per second at Jupiter, the planet's own speed drops by a number that starts with a zero, a point and 24 more zeros. No instrument could measure that.\n\nWhere you pass decides what you get. Cross behind the planet, and you gain. Cross in front, and you lose. Galileo flew in front of Jupiter's moon Io to slow down, so that it needed less fuel to stay at Jupiter.\n\nThe idea grew slowly. Several thinkers had described parts of it by the 1920s. In the early 1960s, the student Michael Minovitch worked on such paths at a NASA laboratory. In 1964, Gary Flandro found that the four giant planets would soon stand in a helpful pattern, one that comes back only about every 175 years. The Voyagers left just in time.\n\nThere are limits. The planet must be on the way, and each target needs its own launch window. A trip with many visits can also take years longer than a direct one."
+    },
+    "vi": {
+      "kids": "Hãy tưởng tượng một đoàn tàu đang lao về phía bạn. Bạn ném một quả bóng mềm vào đầu tàu. Bộp! Quả bóng bật lại nhanh hơn hẳn lúc bạn ném. Đoàn tàu đã cho nó một phần tốc độ.\n\nCác hành tinh cũng lao đi trong vũ trụ. Khi một con tàu bay sát phía sau hành tinh đang chạy, hành tinh kéo nó đi theo. Rồi con tàu vòng ra xa, nhanh hơn trước!\n\nCòn hành tinh thì chậm lại, nhưng chỉ một tí tẹo thôi.\n\nTàu Voyager 2 đã làm thế ở Sao Mộc, Sao Thổ và Sao Thiên Vương.",
+      "explorer": "Tàu vũ trụ không thể mang theo vô số nhiên liệu. Vì vậy, chúng mượn tốc độ của các hành tinh. Mẹo này gọi là hỗ trợ hấp dẫn.\n\nKhi rơi về phía một hành tinh, con tàu bay nhanh dần. Lúc đi ra, hành tinh lại kéo nó về, thế là phần tốc độ thêm ấy mất đi. Vậy nó được lợi ở đâu? Chính hành tinh cũng đang chạy quanh Mặt Trời. Trong lúc vòng qua, con tàu bị kéo theo một chút. Nếu đứng từ Mặt Trời mà nhìn, tàu rời đi nhanh hơn lúc tới.\n\nNăm 1977, hai tàu Voyager lên đường. Tên lửa của chúng chỉ đủ sức đưa tới Sao Mộc. Sao Mộc đã \"ném\" chúng tới Sao Thổ. Voyager 2 còn đi tiếp tới Sao Thiên Vương và Sao Hải Vương. Cả chuyến mất 12 năm. Không có các hành tinh giúp, bay tới Sao Hải Vương sẽ mất khoảng 30 năm.\n\nMẹo này dùng ngược lại cũng được. Bay qua phía bên kia thì hành tinh sẽ làm tàu chậm lại.",
+      "adult": "Ngày 3 tháng 12 năm 2026, một con tàu rời nhà từ hai năm trước đã ghé về trong chốc lát. Europa Clipper lướt qua Trái Đất ở độ cao khoảng 3.200 kilômét. Nó lấy thêm tốc độ rồi thẳng tiến tới Sao Mộc, dự kiến đến nơi vào tháng 4 năm 2030.\n\nBay tới Sao Hỏa rồi lại vòng về Trái Đất, nghe như đi đường vòng. Nhưng nếu không có những lần ghé này, con tàu nặng sáu tấn sẽ cần nhiều nhiên liệu hơn hoặc phải bay lâu hơn nhiều năm. Nhiên liệu thì nặng, và muốn chở nó lên lại cần thêm nhiên liệu nữa. Mượn sức hành tinh thì chỉ tốn lòng kiên nhẫn.\n\nMượn được bao nhiêu? Hãy hình dung một quả bóng ném đi với tốc độ 30 kilômét một giờ, về phía đoàn tàu đang chạy tới với tốc độ 50. Người lái tàu thấy quả bóng lao đến với tốc độ 80 rồi bật ra cũng 80. Nhưng chính đoàn tàu đang chạy. Vì vậy, người đứng ở sân ga thấy quả bóng bay ngược lại với tốc độ 130. Tất nhiên tàu vũ trụ không đập vào đâu cả. Lực hấp dẫn chỉ bẻ cong đường bay của nó.\n\nĐôi khi người ta lại muốn giảm tốc. Tháng 3 năm 2025, Sao Hỏa hãm Europa Clipper từ 24,5 xuống 22,5 kilômét mỗi giây để chuẩn bị cho cuộc gặp với Trái Đất. Các tàu đi Sao Thủy cũng phải phanh kiểu này, vì sức hút của Mặt Trời khiến mọi vật rơi vào trong đều lao rất nhanh.\n\nKhó nhất là canh thời gian. Hành tinh nào cũng phải ở đúng chỗ vào đúng ngày.",
+      "deep_dive": "Hỗ trợ hấp dẫn trông như trái với một định luật cơ bản. Làm sao tàu vũ trụ có thêm năng lượng mà chẳng đốt gì? Câu trả lời tùy vào chỗ ta đứng nhìn.\n\nĐứng từ hành tinh mà nhìn thì chẳng được thêm gì. Con tàu rơi vào, nhanh lên, vòng qua rồi leo ra với đúng tốc độ lúc đến. Chỉ có hướng bay thay đổi. Nhưng đứng từ Mặt Trời mà nhìn, hành tinh đang lao đi trên quỹ đạo, nên phải cộng cả chuyển động ấy vào. Nếu đường bay của tàu được bẻ cho gần với hướng đi của hành tinh, hai chuyển động sẽ cộng lại. Khi Europa Clipper bay qua Trái Đất tháng 12 năm 2026, từ đây ta thấy nó đến và đi đều khoảng 11,6 kilômét mỗi giây. Còn tính quanh Mặt Trời, tốc độ của nó tăng từ khoảng 35,5 lên khoảng 39 kilômét mỗi giây.\n\nNăng lượng ấy lấy từ hành tinh, vì hành tinh cũng bị con tàu kéo lại. Nếu một con tàu nặng một tấn nhanh thêm một kilômét mỗi giây nhờ Sao Mộc, thì tốc độ của Sao Mộc giảm đi một con số bắt đầu bằng số không, dấu phẩy, rồi 24 số không nữa. Không máy móc nào đo nổi.\n\nBay qua phía nào sẽ quyết định kết quả. Vòng qua phía sau hành tinh thì nhanh thêm. Vòng qua phía trước thì chậm lại. Tàu Galileo từng bay qua phía trước Io, một mặt trăng của Sao Mộc, để giảm tốc, nhờ đó tốn ít nhiên liệu hơn khi ở lại quanh Sao Mộc.\n\nÝ tưởng này lớn lên từ từ. Đến những năm 1920, vài người đã mô tả được từng phần của nó. Đầu những năm 1960, sinh viên Michael Minovitch nghiên cứu những đường bay như thế tại một phòng thí nghiệm của NASA. Năm 1964, Gary Flandro nhận ra bốn hành tinh khổng lồ sắp đứng ở vị trí rất thuận lợi, khoảng 175 năm mới có một lần. Hai tàu Voyager đã lên đường vừa kịp lúc.\n\nCách này cũng có giới hạn. Hành tinh phải nằm trên đường đi, và mỗi điểm đến chỉ có những dịp phóng riêng. Chuyến đi ghé nhiều nơi còn có thể dài hơn đường thẳng nhiều năm."
+    }
+  },
+  "didYouKnow": {
+    "en": "In December 2026, the spacecraft Europa Clipper flew back past our own Earth to pick up speed. Now it is on its way to Jupiter!",
+    "vi": "Tháng 12 năm 2026, tàu Europa Clipper bay ngược về ngang qua chính Trái Đất của chúng ta để lấy thêm tốc độ. Giờ nó đang trên đường tới Sao Mộc!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "lực hấp dẫn"
+      },
+      "meaning": {
+        "en": "The pull between all things. Heavy things like planets pull the most.",
+        "vi": "Lực hút giữa mọi vật. Những vật nặng như hành tinh thì hút mạnh nhất."
+      }
+    },
+    {
+      "term": {
+        "en": "orbit",
+        "vi": "quỹ đạo"
+      },
+      "meaning": {
+        "en": "The path of something that circles the Sun, a planet or a moon.",
+        "vi": "Đường đi của một vật vòng quanh Mặt Trời, một hành tinh hay một mặt trăng."
+      }
+    },
+    {
+      "term": {
+        "en": "spacecraft",
+        "vi": "tàu vũ trụ"
+      },
+      "meaning": {
+        "en": "A machine built to fly in space, with or without people.",
+        "vi": "Cỗ máy được làm ra để bay trong vũ trụ, có người hoặc không."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where should a spaceship fly to get faster?",
+        "vi": "Muốn nhanh hơn, tàu vũ trụ nên bay ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "Straight through the planet's middle",
+          "vi": "Xuyên thẳng qua giữa hành tinh"
+        },
+        {
+          "en": "Close behind the moving planet",
+          "vi": "Sát phía sau hành tinh đang chạy"
+        },
+        {
+          "en": "Far away from every planet",
+          "vi": "Thật xa mọi hành tinh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "There the planet pulls the ship along with it.",
+        "vi": "Ở đó, hành tinh kéo con tàu đi theo nó."
+      }
+    },
+    {
+      "question": {
+        "en": "Which planet did Europa Clipper fly past in December 2026?",
+        "vi": "Tháng 12 năm 2026, tàu Europa Clipper bay ngang qua hành tinh nào?"
+      },
+      "choices": [
+        {
+          "en": "The Earth",
+          "vi": "Trái Đất"
+        },
+        {
+          "en": "Neptune",
+          "vi": "Sao Hải Vương"
+        },
+        {
+          "en": "Mercury",
+          "vi": "Sao Thủy"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It came back near its own home to get faster and then flew on toward Jupiter.",
+        "vi": "Nó quay về gần nhà để lấy thêm tốc độ rồi bay tiếp tới Sao Mộc."
+      }
+    }
+  ],
+  "related": [
+    "what-is-gravity",
+    "the-golden-record-on-voyager",
+    "how-ion-engines-work",
+    "cassini-grand-finale"
+  ],
+  "sources": [
+    {
+      "title": "A Gravity Assist Primer, NASA",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/"
+    },
+    {
+      "title": "Basics of Space Flight, chapter 4, NASA",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter4-1/"
+    },
+    {
+      "title": "Voyager: Planetary Voyage, NASA",
+      "url": "https://science.nasa.gov/mission/voyager/planetary-voyage/"
+    },
+    {
+      "title": "Europa Clipper Uses Mars to Go the Distance, NASA",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-uses-mars-to-go-the-distance/"
+    },
+    {
+      "title": "Europa Clipper Earth Flyby, NASA",
+      "url": "https://science.nasa.gov/mission/europa-clipper/earth-flyby/"
+    },
+    {
+      "title": "Europa Clipper's Earth flyby, SciQuest",
+      "url": "https://sciquest.org/europa-clipper-earth-flyby-gravity-assist/"
+    },
+    {
+      "title": "Gravity assist, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gravity_assist"
+    }
+  ]
+}

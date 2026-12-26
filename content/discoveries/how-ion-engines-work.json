@@ -1,0 +1,203 @@
+{
+  "slug": "how-ion-engines-work",
+  "category": "space",
+  "color": "ocean",
+  "icon": "💠",
+  "title": {
+    "en": "How Do Ion Engines Work?",
+    "vi": "Động cơ ion hoạt động ra sao?"
+  },
+  "hook": {
+    "en": "No fire, no roar. This engine only glows blue, and it can run for years.",
+    "vi": "Không lửa, không gầm rú. Động cơ này chỉ tỏa sáng xanh, mà chạy được nhiều năm."
+  },
+  "search": {
+    "en": [
+      "Dawn",
+      "xenon",
+      "BepiColombo",
+      "spacecraft",
+      "electric",
+      "thruster",
+      "Ceres"
+    ],
+    "vi": [
+      "Dawn",
+      "xenon",
+      "BepiColombo",
+      "tàu vũ trụ",
+      "điện",
+      "lực đẩy",
+      "Ceres"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An ion engine being tested in a dark vacuum chamber, with a pale blue beam streaming out of a round opening",
+      "vi": "Động cơ ion đang được thử trong buồng chân không tối, một luồng sáng xanh nhạt tỏa ra từ miệng tròn"
+    },
+    "credit": "NASA/JPL",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA04247"
+  },
+  "guess": {
+    "question": {
+      "en": "The spacecraft Dawn flew billions of kilometers with ion engines. How hard did one engine push at full power?",
+      "vi": "Tàu Dawn bay hàng tỉ kilômét bằng động cơ ion. Khi chạy hết sức, một động cơ đẩy mạnh cỡ nào?"
+    },
+    "choices": [
+      {
+        "en": "Like a sheet of paper lying on your hand",
+        "vi": "Như tờ giấy nằm trên tay bạn"
+      },
+      {
+        "en": "Like a racing car speeding up at the start",
+        "vi": "Như xe đua vọt đi lúc xuất phát"
+      },
+      {
+        "en": "Like a jumbo jet roaring down a runway",
+        "vi": "Như máy bay lớn đang chạy đà"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The push is tiny. But in space nothing rubs against the ship, so a tiny push that never stops adds up to great speed.",
+      "vi": "Sức đẩy ấy bé xíu. Nhưng trong vũ trụ chẳng có gì cọ vào tàu, nên cú đẩy bé xíu mà không ngừng sẽ dồn thành tốc độ rất lớn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Big rockets roar and spit fire. An ion engine makes no fire at all. It just glows blue.\n\nIt uses a gas called xenon and electricity from the Sun. The electricity shoots tiny bits of the gas out of the back, super fast. That pushes the spaceship forward.\n\nThe push is very weak. A sheet of paper on your hand presses about as hard! But the engine pushes day after day after day. In empty space, nothing slows the ship down. So it gets faster and faster.",
+      "explorer": "An ion is an atom that has lost or gained a tiny charged part. Because it is charged, electricity can push it. That is the whole secret.\n\nInside the engine, the gas xenon is turned into ions. At the back there are two metal grids full of small holes. A strong voltage between them pulls the ions through and fires them into space. They leave seven to ten times as fast as the hot gas of an ordinary rocket.\n\nFast bits give more push for the same weight of fuel. The spacecraft Dawn needed only about three thousandths of a gram of xenon each second. But so little gas also means a weak push. Speeding up from zero to about 100 kilometers an hour would take Dawn four days!\n\nSo nobody can take off from the Earth this way. First a normal rocket has to lift the ship into space.",
+      "adult": "On November 21, 2026, after eight years of travel, the European and Japanese mission BepiColombo went into orbit around Mercury. Ion engines had done much of the quiet work on the way. Oddly, they were often used to brake. Anything that flies toward the Sun is pulled in and gets faster, so the hard part of reaching Mercury is slowing down.\n\nTheir strength is thrift. A normal rocket burns its fuel, and the energy hidden in that fuel limits how fast the gas can leave. An ion engine takes its energy from somewhere else, usually from solar panels. It can therefore throw out its gas much faster and needs far less of it. BepiColombo's panels had an area of 42 square meters.\n\nThe price is time. The push is so soft that it must go on for months. And if the power is short, the plan suffers. In 2024, BepiColombo's engines could no longer run at full strength. The team found a new route, which took 11 months longer.\n\nNASA's Dawn showed what such patience can do. It went into orbit around the asteroid Vesta in 2011, left again and reached the dwarf planet Ceres in 2015. It was the first spacecraft to orbit two different worlds beyond the Earth.",
+      "deep_dive": "Every rocket works by throwing something backward. The push depends on two things: how much is thrown each second, and how fast. Chemical rockets throw a lot at moderate speed. Ion engines throw very little at enormous speed. Over a whole trip, the second way needs much less mass, which matters because every kilogram has to be carried along.\n\nWhy xenon? It hardly reacts with anything, so it does not attack the engine. It can be stored tightly: in Dawn's tank it was one and a half times as dense as water. And its atoms are heavy, so each one gives a good push. Dawn carried 425 kilograms of it.\n\nThere is one more trick. If only positive ions flew away, the ship itself would become negatively charged and would pull them back. So a second small device adds electrons to the beam, and the gas leaves neutral.\n\nThe idea is old. The American rocket pioneer Robert Goddard wrote about electric engines in 1906. A working one was built at a NASA laboratory in 1959, still with mercury as its fuel. In 1964, a similar engine ran in space for 31 minutes. The Soviet Union chose another design, the Hall thruster, which holds electrons in a magnetic field and needs no grids. It flew on Soviet satellites from 1972. Today, both kinds are common on satellites.\n\nThe numbers add up in a surprising way. One of Dawn's engines pushed with only 0.09 newtons. Yet the plan was to run them for more than 2,000 days. NASA expected the total change in speed to match that of the whole rocket that had carried Dawn into space.\n\nIon engines have clear limits. They work well only in a vacuum, since air would stop such a faint push. Far from the Sun, solar panels give little power. And they cannot make quick turns. For a sudden brake at a planet, ships still like to carry a chemical engine as well."
+    },
+    "vi": {
+      "kids": "Tên lửa lớn gầm vang và phun lửa. Động cơ ion thì chẳng có lửa gì cả. Nó chỉ tỏa ánh sáng xanh.\n\nNó dùng một loại khí tên là xenon và điện lấy từ ánh nắng. Điện bắn những hạt khí tí hon ra phía sau, nhanh ơi là nhanh. Nhờ vậy con tàu được đẩy tới trước.\n\nSức đẩy ấy rất yếu, chỉ bằng một tờ giấy đè lên tay bạn thôi! Nhưng động cơ cứ đẩy hết ngày này sang ngày khác. Trong khoảng không trống rỗng, chẳng có gì hãm con tàu lại. Thế là nó bay mỗi lúc một nhanh.",
+      "explorer": "Ion là nguyên tử đã mất hoặc nhận thêm một hạt mang điện tí hon. Vì ion mang điện nên có thể dùng điện để đẩy nó. Bí quyết chỉ có vậy.\n\nTrong động cơ, khí xenon được biến thành ion. Phía sau có hai tấm lưới kim loại đầy lỗ nhỏ. Điện áp cao giữa hai tấm lưới hút các ion qua lỗ rồi bắn chúng ra ngoài. Chúng bay ra nhanh gấp bảy đến mười lần khí nóng của tên lửa thông thường.\n\nHạt bay càng nhanh thì cùng một lượng nhiên liệu càng đẩy được nhiều. Tàu Dawn mỗi giây chỉ cần khoảng ba phần nghìn gam xenon. Nhưng ít khí như vậy thì sức đẩy cũng yếu. Để tăng tốc từ đứng yên lên khoảng 100 kilômét một giờ, Dawn phải mất bốn ngày!\n\nVì thế, không ai cất cánh khỏi Trái Đất bằng cách này được. Trước hết phải có tên lửa thường đưa tàu lên vũ trụ đã.",
+      "adult": "Ngày 21 tháng 11 năm 2026, sau tám năm bay, tàu BepiColombo của châu Âu và Nhật Bản đã vào quỹ đạo quanh Sao Thủy. Trên đường đi, động cơ ion đã lặng lẽ gánh nhiều phần việc. Lạ ở chỗ chúng thường được dùng để phanh. Vật gì bay về phía Mặt Trời cũng bị hút vào và nhanh dần lên, nên muốn tới Sao Thủy thì khó nhất lại là giảm tốc.\n\nĐiểm mạnh của chúng là tiết kiệm. Tên lửa thường đốt nhiên liệu, và năng lượng chứa trong nhiên liệu quyết định khí phụt ra nhanh tới đâu. Động cơ ion lấy năng lượng từ chỗ khác, thường là từ pin mặt trời. Nhờ vậy nó phóng khí ra nhanh hơn nhiều và tốn ít khí hơn hẳn. Các tấm pin của BepiColombo rộng tới 42 mét vuông.\n\nCái giá phải trả là thời gian. Sức đẩy nhẹ đến nỗi phải kéo dài hàng tháng trời. Và khi thiếu điện thì kế hoạch cũng lỡ dở. Năm 2024, động cơ của BepiColombo không chạy được hết sức nữa. Nhóm điều khiển phải tìm đường bay mới, dài thêm 11 tháng.\n\nTàu Dawn của NASA cho thấy lòng kiên nhẫn ấy làm được gì. Nó vào quỹ đạo quanh tiểu hành tinh Vesta năm 2011, rồi rời đi và tới hành tinh lùn Ceres năm 2015. Đó là tàu vũ trụ đầu tiên bay quanh hai thiên thể khác nhau ngoài Trái Đất.",
+      "deep_dive": "Tên lửa nào cũng hoạt động bằng cách ném một thứ gì đó về phía sau. Sức đẩy tùy vào hai điều: mỗi giây ném bao nhiêu và ném nhanh đến đâu. Tên lửa hóa học ném rất nhiều với tốc độ vừa phải. Động cơ ion ném rất ít với tốc độ cực lớn. Tính cả chuyến đi, cách thứ hai tốn ít khối lượng hơn hẳn. Điều này rất quan trọng, vì mỗi kilôgam đều phải chở theo.\n\nVì sao chọn xenon? Nó hầu như không phản ứng với chất nào nên không ăn mòn động cơ. Nó có thể nén rất chặt: trong bình của tàu Dawn, nó đặc gấp rưỡi nước. Nguyên tử của nó lại nặng, nên mỗi nguyên tử cho một cú đẩy khá tốt. Dawn mang theo 425 kilôgam khí này.\n\nCòn một mẹo nữa. Nếu chỉ có ion dương bay đi, con tàu sẽ tích điện âm và hút chúng quay lại. Vì vậy, một bộ phận nhỏ thứ hai thêm electron vào luồng khí, để khí bay ra trung hòa về điện.\n\nÝ tưởng này đã có từ lâu. Robert Goddard, nhà tiên phong về tên lửa người Mỹ, viết về động cơ điện từ năm 1906. Năm 1959, một phòng thí nghiệm của NASA chế tạo được chiếc chạy thật, khi ấy còn dùng thủy ngân. Năm 1964, một động cơ tương tự chạy 31 phút trong vũ trụ. Liên Xô chọn một kiểu khác là động cơ Hall, dùng từ trường giữ các electron và không cần lưới. Từ năm 1972, nó đã bay trên các vệ tinh Liên Xô. Ngày nay, cả hai kiểu đều phổ biến trên vệ tinh.\n\nNhững con số cộng lại thật bất ngờ. Một động cơ của Dawn chỉ đẩy với lực 0,09 niutơn. Thế nhưng theo kế hoạch, chúng sẽ chạy hơn 2.000 ngày. NASA tính rằng tổng tốc độ thêm được sẽ ngang với cả chiếc tên lửa đã đưa Dawn lên vũ trụ.\n\nĐộng cơ ion cũng có những giới hạn rõ ràng. Chúng chỉ làm việc tốt trong chân không, vì không khí sẽ chặn đứng cú đẩy yếu ớt ấy. Ở xa Mặt Trời, pin mặt trời cho rất ít điện. Và chúng không thể đổi hướng nhanh. Muốn phanh gấp khi tới một hành tinh, tàu thường vẫn mang thêm động cơ hóa học."
+    }
+  },
+  "didYouKnow": {
+    "en": "Dawn had such a gentle engine that speeding up like a car on a highway would take it four whole days. Then it just kept going!",
+    "vi": "Động cơ của tàu Dawn đẩy nhẹ đến nỗi muốn chạy nhanh như ô tô trên đường cao tốc phải mất tròn bốn ngày. Rồi nó cứ thế nhanh lên mãi!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ion",
+        "vi": "ion"
+      },
+      "meaning": {
+        "en": "An atom with an electric charge.",
+        "vi": "Nguyên tử mang điện."
+      }
+    },
+    {
+      "term": {
+        "en": "xenon",
+        "vi": "xenon"
+      },
+      "meaning": {
+        "en": "A heavy gas that hardly reacts with anything. There is a tiny amount of it in the air.",
+        "vi": "Loại khí nặng, hầu như không phản ứng với chất nào. Trong không khí có một chút xíu."
+      }
+    },
+    {
+      "term": {
+        "en": "vacuum",
+        "vi": "chân không"
+      },
+      "meaning": {
+        "en": "A space with almost nothing in it, not even air.",
+        "vi": "Khoảng không hầu như chẳng có gì, kể cả không khí."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does an ion engine shoot out of its back?",
+        "vi": "Động cơ ion bắn thứ gì ra phía sau?"
+      },
+      "choices": [
+        {
+          "en": "Hot smoke",
+          "vi": "Khói nóng cuồn cuộn"
+        },
+        {
+          "en": "Drops of water",
+          "vi": "Những giọt nước"
+        },
+        {
+          "en": "Tiny bits of gas",
+          "vi": "Những hạt khí tí hon"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Electricity makes the bits of xenon gas fly out super fast.",
+        "vi": "Điện làm các hạt khí xenon bay vọt ra cực nhanh."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does the ship keep getting faster?",
+        "vi": "Vì sao con tàu cứ nhanh dần lên?"
+      },
+      "choices": [
+        {
+          "en": "Its engine grows bigger",
+          "vi": "Động cơ của nó to ra"
+        },
+        {
+          "en": "The engine never stops pushing",
+          "vi": "Động cơ đẩy mãi không ngừng"
+        },
+        {
+          "en": "A strong wind blows it along",
+          "vi": "Có gió mạnh thổi nó đi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "In empty space nothing slows the ship down, so every little push counts.",
+        "vi": "Trong khoảng không trống rỗng, chẳng có gì hãm tàu lại, nên cú đẩy nhỏ nào cũng có ích."
+      }
+    }
+  ],
+  "related": [
+    "how-solar-sails-work",
+    "how-gravity-assists-work",
+    "how-do-rockets-launch",
+    "how-rockets-land-again"
+  ],
+  "sources": [
+    {
+      "title": "Dawn: Ion Propulsion System, NASA",
+      "url": "https://science.nasa.gov/mission/dawn/technology/ion-propulsion/"
+    },
+    {
+      "title": "BepiColombo arrives at Mercury, German Aerospace Center (DLR)",
+      "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-arrives-at-mercury-next-the-two-orbiters-separate"
+    },
+    {
+      "title": "BepiColombo's arrival at Mercury, European Space Agency",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    },
+    {
+      "title": "Dawn (spacecraft), Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dawn_(spacecraft)"
+    },
+    {
+      "title": "Ion thruster, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ion_thruster"
+    },
+    {
+      "title": "BepiColombo, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BepiColombo"
+    }
+  ]
+}
