@@ -5,11 +5,11 @@
   "icon": "🪼",
   "title": {
     "en": "Red sprites above the storm",
-    "vi": "Tinh linh đỏ trên đỉnh cơn giông"
+    "vi": "Tinh linh đỏ trên đỉnh cơn dông"
   },
   "hook": {
     "en": "Some flashes happen high above the thunderclouds, and they look like giant jellyfish.",
-    "vi": "Có những tia chớp lóe lên cao tít phía trên mây giông, trông như sứa khổng lồ."
+    "vi": "Có những tia chớp lóe lên cao tít phía trên mây dông, trông như sứa khổng lồ."
   },
   "search": {
     "en": [
@@ -26,14 +26,15 @@
       "bầu trời",
       "con sứa",
       "ánh sáng đỏ",
-      "phi công"
+      "phi công",
+      "cơn giông"
     ]
   },
   "picture": {
     "kind": "photo",
     "alt": {
       "en": "Seen from the space station at night: thin red sprites glow above a storm cloud lit white and blue by lightning",
-      "vi": "Nhìn từ trạm vũ trụ vào ban đêm: những tinh linh đỏ mảnh mai lóe lên phía trên đám mây giông được chớp rọi sáng trắng xanh"
+      "vi": "Nhìn từ trạm vũ trụ vào ban đêm: những tinh linh đỏ mảnh mai lóe lên phía trên đám mây dông được chớp rọi sáng trắng xanh"
     },
     "credit": "NASA/Matthew Dominick",
     "license": "Public domain",
@@ -42,7 +43,7 @@
   "guess": {
     "question": {
       "en": "For years pilots reported strange flashes above storms. How was one first caught on camera, in 1989?",
-      "vi": "Nhiều năm liền, phi công kể về ánh chớp lạ trên mây giông. Năm 1989, lần đầu nó lọt vào máy quay ra sao?"
+      "vi": "Nhiều năm liền, phi công kể về ánh chớp lạ trên mây dông. Năm 1989, lần đầu nó lọt vào máy quay ra sao?"
     },
     "choices": [
       {
@@ -51,7 +52,7 @@
       },
       {
         "en": "By a balloon sent up into a storm",
-        "vi": "Nhờ khinh khí cầu thả vào cơn giông"
+        "vi": "Nhờ khinh khí cầu thả vào cơn dông"
       },
       {
         "en": "By an astronaut on the Moon",
@@ -61,7 +62,7 @@
     "correct": 0,
     "why": {
       "en": "Researchers in Minnesota were trying out a sensitive camera for a rocket flight. It happened to point toward a distant storm and filmed two columns of light.",
-      "vi": "Các nhà nghiên cứu ở Minnesota đang thử một máy quay rất nhạy cho chuyến bay tên lửa. Nó tình cờ hướng về một cơn giông ở xa và ghi được hai cột sáng."
+      "vi": "Các nhà nghiên cứu ở Minnesota đang thử một máy quay rất nhạy cho chuyến bay tên lửa. Nó tình cờ hướng về một cơn dông ở xa và ghi được hai cột sáng."
     }
   },
   "body": {
@@ -72,10 +73,10 @@
       "deep_dive": "The idea came before the evidence. In 1925, the physicist C. T. R. Wilson reasoned that the electric field above a thunderstorm might make the thin upper air break down and conduct. Reports of strange lights over storms go back at least to 1886. But it took a sensitive camera, tested in Minnesota in 1989, to show that something was really there.\n\nWhy so high? The strength needed to break air down falls as the air gets thinner. When a powerful stroke suddenly removes charge from a cloud, the field it leaves behind weakens with height, but the resistance of the air drops faster. Somewhere around 80 kilometers, the field can win.\n\nWhat follows is a blur to the eye. Filmed at 10,000 frames per second, a sprite turns out to be a swarm of small glowing balls, 10 to 100 meters wide. They race downward at up to a tenth of the speed of light, and shortly afterward others move upward. Our eyes and slower cameras merge their trails into tendrils and branches.\n\nMany details are open. Sprites usually follow positive lightning, yet a few have been seen after negative strokes. Most appear within a few milliseconds, but some wait as long as 100. They may stand up to 50 kilometers to one side of the lightning that set them off. And many storms produce none at all. A detailed computer model published in 2023 has them starting from the lower edge of the ionosphere, the electrically charged layer of the upper atmosphere, but simulations still have to be compared with many more real sprites.\n\nThat explains why NASA asks the public for photographs. Every picture with an exact time and place can be matched with records of the lightning below, and rare shapes may be caught by someone who just happened to be looking the right way. That is, after all, how the whole story began."
     },
     "vi": {
-      "kids": "Bạn đã thấy chớp lóe dưới đám mây giông rồi. Nhưng bạn có biết phía trên mây cũng có thứ lóe sáng không?\n\nNgười ta gọi nó là tinh linh đỏ. Nó phát ánh sáng đỏ, có khi trông như con sứa với những cánh tay dài mảnh. Nó to khủng khiếp, rộng hơn cả một thành phố lớn! Và nó biến mất còn nhanh hơn một cái chớp mắt.\n\nTinh linh đỏ xuất hiện rất cao, gần tới rìa vũ trụ. Đứng dưới đất thì thường bị mây giông che mất. Còn các phi hành gia có thể nhìn xuống và thấy chúng.",
-      "explorer": "Phi công bay đêm thỉnh thoảng kể về những ánh chớp kỳ lạ phía trên mây giông. Gần một trăm năm trời, phần lớn các nhà khoa học không mấy tin những câu chuyện ấy.\n\nRồi một sự tình cờ may mắn xảy ra. Tháng 7 năm 1989, một nhóm ở Đại học Minnesota (Mỹ) đang thử chiếc máy quay có thể ghi hình trong ánh sáng rất yếu. Khi xem lại, họ thấy hai cột sáng đứng sừng sững trên một cơn giông ở xa.\n\nNhững ánh chớp này được đặt tên là tinh linh, theo tên các sinh vật nhỏ như tiên trong truyện cổ châu Âu, vì chúng rất khó bắt gặp. Chúng hiện ra ở độ cao khoảng 80 kilômét, cao gấp nhiều lần máy bay chở khách, ngay sau một tia sét mạnh. Có cái giống con sứa, có cái giống củ cà rốt hay cây cột, bề ngang có thể tới hàng chục kilômét.\n\nVì sao mãi mới tìm ra chúng? Vì mỗi tinh linh chỉ tồn tại vài phần nghìn giây, và cơn giông bên dưới thường che khuất tầm nhìn.",
-      "adult": "Tia sét thông thường là một kênh dẫn mảnh và nóng dữ dội. Tinh linh đỏ thì gần như ngược lại: khổng lồ, mờ nhạt và lạnh. Xét về mặt đó, nó giống ánh sáng trong bóng đèn huỳnh quang hơn.\n\nMọi chuyện bắt đầu từ một cú sét mạnh, thường là loại đặc biệt mang điện tích dương từ mây xuống đất. Trong khoảnh khắc, sự cân bằng điện phía trên cơn giông bị phá vỡ. Ở tít trên cao, nơi không khí cực loãng, chừng đó có thể đủ làm chất khí sáng lên. Phần trên có màu đỏ cam, phía dưới có thể rủ xuống những sợi hơi xanh.\n\nTinh linh không phóng ra từ đám mây. Nó tự hình thành ở độ cao chừng 50 đến 90 kilômét, giữa nó và cơn giông là khoảng trời tối. Một loại chớp khác, gọi là tia khổng lồ, mới thật sự vọt lên từ đỉnh mây. Hai thứ này rất dễ nhầm. Tháng 7 năm 2025, phi hành gia Nichole Ayers chụp được một ánh chớp đỏ tuyệt đẹp từ trạm vũ trụ. Lúc đầu người ta tưởng là tinh linh, sau mới nhận ra đó là tia khổng lồ.\n\nMãi đến năm 1989 mới có thước phim khoa học đầu tiên, mà lại do tình cờ. Từ đó đến nay, tinh linh đã được quay hàng nghìn lần. Người yêu nhiếp ảnh cũng góp sức: họ hướng máy về những cơn giông ở tận chân trời, và NASA thu thập ảnh của họ trong dự án mang tên Spritacular.",
-      "deep_dive": "Ý tưởng có trước bằng chứng. Năm 1925, nhà vật lý C. T. R. Wilson suy luận rằng điện trường phía trên cơn giông có thể khiến lớp không khí loãng trên cao bị đánh thủng và dẫn điện. Những lời kể về ánh sáng lạ trên mây giông thì đã có ít nhất từ năm 1886. Nhưng phải đợi đến năm 1989, một chiếc máy quay rất nhạy được đem ra thử ở Minnesota mới cho thấy ở đó thật sự có gì.\n\nVì sao lại cao đến vậy? Không khí càng loãng thì càng dễ bị điện trường đánh thủng. Khi một cú sét mạnh đột ngột lấy bớt điện tích khỏi đám mây, điện trường để lại yếu dần theo độ cao, nhưng sức chống chịu của không khí còn giảm nhanh hơn. Đến khoảng 80 kilômét, điện trường có thể thắng thế.\n\nNhững gì diễn ra sau đó quá nhanh so với mắt người. Quay ở tốc độ 10.000 hình mỗi giây, tinh linh hóa ra là một đàn quả cầu sáng nhỏ, rộng từ 10 đến 100 mét. Chúng lao xuống với tốc độ có thể tới một phần mười tốc độ ánh sáng, và ngay sau đó lại có những quả khác bay lên. Mắt ta và các máy quay chậm hơn gộp vệt sáng của chúng lại thành tua và nhánh.\n\nCòn nhiều điều chưa rõ. Tinh linh thường đi sau sét dương, nhưng cũng có vài lần xuất hiện sau sét âm. Phần lớn hiện ra trong vòng vài mili giây, song có cái chờ tới 100 mili giây. Chúng có thể nằm lệch sang bên tới 50 kilômét so với tia sét đã gây ra chúng. Và nhiều cơn giông chẳng tạo ra tinh linh nào. Trong một mô hình máy tính chi tiết công bố năm 2023, tinh linh bắt đầu từ rìa dưới của tầng điện li, lớp khí quyển mang điện ở trên cao, nhưng mô phỏng vẫn cần được đối chiếu với nhiều tinh linh thật hơn nữa.\n\nVì vậy NASA mới kêu gọi mọi người gửi ảnh. Bức ảnh nào ghi rõ giờ và địa điểm đều có thể đem so với dữ liệu về sét ở bên dưới, và những hình dạng hiếm có thể lọt vào ống kính của ai đó tình cờ nhìn đúng hướng. Suy cho cùng, toàn bộ câu chuyện này cũng bắt đầu như thế."
+      "kids": "Bạn đã thấy chớp lóe dưới đám mây dông rồi. Nhưng bạn có biết phía trên mây cũng có thứ lóe sáng không?\n\nNgười ta gọi nó là tinh linh đỏ. Nó phát ánh sáng đỏ, có khi trông như con sứa với những cánh tay dài mảnh. Nó to khủng khiếp, rộng hơn cả một thành phố lớn! Và nó biến mất còn nhanh hơn một cái chớp mắt.\n\nTinh linh đỏ xuất hiện rất cao, gần tới rìa vũ trụ. Đứng dưới đất thì thường bị mây dông che mất. Còn các phi hành gia có thể nhìn xuống và thấy chúng.",
+      "explorer": "Phi công bay đêm thỉnh thoảng kể về những ánh chớp kỳ lạ phía trên mây dông. Gần một trăm năm trời, phần lớn các nhà khoa học không mấy tin những câu chuyện ấy.\n\nRồi một sự tình cờ may mắn xảy ra. Tháng 7 năm 1989, một nhóm ở Đại học Minnesota (Mỹ) đang thử chiếc máy quay có thể ghi hình trong ánh sáng rất yếu. Khi xem lại, họ thấy hai cột sáng đứng sừng sững trên một cơn dông ở xa.\n\nNhững ánh chớp này được đặt tên là tinh linh, theo tên các sinh vật nhỏ như tiên trong truyện cổ châu Âu, vì chúng rất khó bắt gặp. Chúng hiện ra ở độ cao khoảng 80 kilômét, cao gấp nhiều lần máy bay chở khách, ngay sau một tia sét mạnh. Có cái giống con sứa, có cái giống củ cà rốt hay cây cột, bề ngang có thể tới hàng chục kilômét.\n\nVì sao mãi mới tìm ra chúng? Vì mỗi tinh linh chỉ tồn tại vài phần nghìn giây, và cơn dông bên dưới thường che khuất tầm nhìn.",
+      "adult": "Tia sét thông thường là một kênh dẫn mảnh và nóng dữ dội. Tinh linh đỏ thì gần như ngược lại: khổng lồ, mờ nhạt và lạnh. Xét về mặt đó, nó giống ánh sáng trong bóng đèn huỳnh quang hơn.\n\nMọi chuyện bắt đầu từ một cú sét mạnh, thường là loại đặc biệt mang điện tích dương từ mây xuống đất. Trong khoảnh khắc, sự cân bằng điện phía trên cơn dông bị phá vỡ. Ở tít trên cao, nơi không khí cực loãng, chừng đó có thể đủ làm chất khí sáng lên. Phần trên có màu đỏ cam, phía dưới có thể rủ xuống những sợi hơi xanh.\n\nTinh linh không phóng ra từ đám mây. Nó tự hình thành ở độ cao chừng 50 đến 90 kilômét, giữa nó và cơn dông là khoảng trời tối. Một loại chớp khác, gọi là tia khổng lồ, mới thật sự vọt lên từ đỉnh mây. Hai thứ này rất dễ nhầm. Tháng 7 năm 2025, phi hành gia Nichole Ayers chụp được một ánh chớp đỏ tuyệt đẹp từ trạm vũ trụ. Lúc đầu người ta tưởng là tinh linh, sau mới nhận ra đó là tia khổng lồ.\n\nMãi đến năm 1989 mới có thước phim khoa học đầu tiên, mà lại do tình cờ. Từ đó đến nay, tinh linh đã được quay hàng nghìn lần. Người yêu nhiếp ảnh cũng góp sức: họ hướng máy về những cơn dông ở tận chân trời, và NASA thu thập ảnh của họ trong dự án mang tên Spritacular.",
+      "deep_dive": "Ý tưởng có trước bằng chứng. Năm 1925, nhà vật lý C. T. R. Wilson suy luận rằng điện trường phía trên cơn dông có thể khiến lớp không khí loãng trên cao bị đánh thủng và dẫn điện. Những lời kể về ánh sáng lạ trên mây dông thì đã có ít nhất từ năm 1886. Nhưng phải đợi đến năm 1989, một chiếc máy quay rất nhạy được đem ra thử ở Minnesota mới cho thấy ở đó thật sự có gì.\n\nVì sao lại cao đến vậy? Không khí càng loãng thì càng dễ bị điện trường đánh thủng. Khi một cú sét mạnh đột ngột lấy bớt điện tích khỏi đám mây, điện trường để lại yếu dần theo độ cao, nhưng sức chống chịu của không khí còn giảm nhanh hơn. Đến khoảng 80 kilômét, điện trường có thể thắng thế.\n\nNhững gì diễn ra sau đó quá nhanh so với mắt người. Quay ở tốc độ 10.000 hình mỗi giây, tinh linh hóa ra là một đàn quả cầu sáng nhỏ, rộng từ 10 đến 100 mét. Chúng lao xuống với tốc độ có thể tới một phần mười tốc độ ánh sáng, và ngay sau đó lại có những quả khác bay lên. Mắt ta và các máy quay chậm hơn gộp vệt sáng của chúng lại thành tua và nhánh.\n\nCòn nhiều điều chưa rõ. Tinh linh thường đi sau sét dương, nhưng cũng có vài lần xuất hiện sau sét âm. Phần lớn hiện ra trong vòng vài mili giây, song có cái chờ tới 100 mili giây. Chúng có thể nằm lệch sang bên tới 50 kilômét so với tia sét đã gây ra chúng. Và nhiều cơn dông chẳng tạo ra tinh linh nào. Trong một mô hình máy tính chi tiết công bố năm 2023, tinh linh bắt đầu từ rìa dưới của tầng điện li, lớp khí quyển mang điện ở trên cao, nhưng mô phỏng vẫn cần được đối chiếu với nhiều tinh linh thật hơn nữa.\n\nVì vậy NASA mới kêu gọi mọi người gửi ảnh. Bức ảnh nào ghi rõ giờ và địa điểm đều có thể đem so với dữ liệu về sét ở bên dưới, và những hình dạng hiếm có thể lọt vào ống kính của ai đó tình cờ nhìn đúng hướng. Suy cho cùng, toàn bộ câu chuyện này cũng bắt đầu như thế."
     }
   },
   "didYouKnow": {
@@ -90,7 +91,7 @@
       },
       "meaning": {
         "en": "A quick red flash high above a thunderstorm. In old tales, a small fairy-like being.",
-        "vi": "Ánh chớp đỏ rất nhanh ở cao phía trên cơn giông. Trong truyện cổ, đó là một sinh vật nhỏ như tiên."
+        "vi": "Ánh chớp đỏ rất nhanh ở cao phía trên cơn dông. Trong truyện cổ, đó là một sinh vật nhỏ như tiên."
       }
     },
     {
@@ -100,7 +101,7 @@
       },
       "meaning": {
         "en": "A giant electric spark in a storm.",
-        "vi": "Tia lửa điện khổng lồ trong cơn giông."
+        "vi": "Tia lửa điện khổng lồ trong cơn dông."
       }
     },
     {
@@ -127,7 +128,7 @@
         },
         {
           "en": "High above storm clouds",
-          "vi": "Cao phía trên mây giông"
+          "vi": "Cao phía trên mây dông"
         },
         {
           "en": "Inside the tops of tall trees",
