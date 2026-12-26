@@ -1,0 +1,196 @@
+{
+  "slug": "why-whispers-travel-in-domes",
+  "category": "science",
+  "color": "violet",
+  "icon": "🤫",
+  "title": {
+    "en": "Why do whispers travel in domes?",
+    "vi": "Vì sao mái vòm nghe được lời thì thầm?"
+  },
+  "hook": {
+    "en": "In a cathedral in London, two people 30 meters apart can tell each other secrets.",
+    "vi": "Trong một nhà thờ lớn ở London, hai người cách nhau 30 mét vẫn thì thầm được với nhau."
+  },
+  "search": {
+    "en": [
+      "London",
+      "St Paul's",
+      "church",
+      "secret",
+      "sound",
+      "architecture",
+      "quiet voice"
+    ],
+    "vi": [
+      "London",
+      "nhà thờ",
+      "bí mật",
+      "âm thanh",
+      "nói khẽ",
+      "kiến trúc",
+      "hành lang"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: two people sit far apart on a round balcony high up under a dome",
+      "vi": "Hình vẽ: hai người ngồi cách xa nhau trên ban công hình tròn dưới mái vòm"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Someone whispers on one side. Which way does the whisper take to the other side?",
+      "vi": "Ai đó thì thầm ở một bên. Lời thì thầm sang bên kia bằng đường nào?"
+    },
+    "choices": [
+      {
+        "en": "Straight through the middle",
+        "vi": "Đi thẳng qua khoảng giữa"
+      },
+      {
+        "en": "Down over the floor",
+        "vi": "Chạy dưới sàn nhà"
+      },
+      {
+        "en": "Along the curved wall",
+        "vi": "Men theo bức tường cong"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The curved wall keeps turning the sound back, so it follows the circle.",
+      "vi": "Tường cong cứ bẻ hướng âm thanh trở lại, nên nó đi theo vòng tròn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "High up in St Paul's Cathedral in London, there is a round balcony. If you whisper close to the wall, somebody far away on the other side can hear you. But they must hold an ear to the wall!\n\nHow? A sound normally spreads out in all directions and gets weak. But here it runs into the round wall. The wall sends it on, again and again. So it creeps around the circle like a marble along the edge of a bowl.\n\nIn the middle of the room, you hear nothing.",
+      "explorer": "The balcony is called the Whispering Gallery. It runs around the inside of the big dome, about 30 meters above the floor.\n\nWhen you speak in a meadow, your voice spreads like a growing ball. Twice as far away, there is only a quarter of the sound left for each ear. That is why a whisper dies away quickly.\n\nAlong the round wall, things are different. Sound that leaves almost parallel to the wall hits it at a very flat angle and is thrown forward. A little later it hits the wall again. In this way it stays in a narrow strip near the wall and does not get lost in the big room. So much more of it arrives.\n\nThe wall must be smooth and hard for this. Curtains would swallow the whisper. There are such places in other countries too, for example the Echo Wall in Beijing and the Gol Gumbaz, a tomb in India.",
+      "adult": "For a long time, people thought that the dome gathered the sound like a mirror and sent it exactly to the opposite side. If that were so, the whisper could be heard there but not at places in between. Around 1878, the English physicist Lord Rayleigh looked into the matter. In fact, you can hear the whisper anywhere along the wall. His explanation: the sound does not jump across, but clings to the wall and travels around.\n\nIt also gets weaker more slowly. In the open air, the strength falls with the square of the distance. Along the wall, by Rayleigh's reasoning, it falls only in step with the distance. After ten meters, that already makes a big difference.\n\nIf you clap your hands in the gallery, you can hear four echoes in a row. The sound runs around the circle several times.\n\nIt works with other shapes too, though in another way. An ellipse has two special points. What is said at one of them is collected by the walls at the other. In many science museums, there are two big dishes facing each other that do the same thing. In that case, the sound really does travel through the middle.",
+      "deep_dive": "Rayleigh returned to the subject in 1910 and 1914. This time he did not think in rays but in waves. He was able to show that waves on the inside of a curved wall can form a kind of guided strip. Close to the wall they are strong, and toward the center they quickly fade away. Flames, which flicker in strong sound, were used to trace this. Such waves have been called whispering-gallery waves ever since.\n\nHow narrow the strip is depends on the wavelength. A whisper contains many high, hissing sounds with short waves. They stick closer to the wall than the deep tones of a normal voice. That helps a whisper on its way, and it is also why the listener should hold an ear right up to the stone.\n\nSuch waves only fit into the circle in certain ways. If a whole number of waves goes around exactly once, they strengthen each other. This is called resonance, and it is similar to an organ pipe, which also accepts only certain notes.\n\nThat sounds like a curiosity from an old building. But the same thing works with light. If you send light into a tiny glass ball, it can run around just below the surface a great many times before it is lost. If only a little changes at the edge, for example because a molecule settles there, the resonance shifts by a tiny amount. Researchers use this to build extremely sensitive sensors and small lasers.\n\nEven the whole Earth can vibrate in this way. So what began with a whisper beneath a dome is today a tool in laboratories."
+    },
+    "vi": {
+      "kids": "Trên cao trong Nhà thờ Thánh Paul ở London có một ban công hình tròn. Bạn ghé miệng sát tường rồi thì thầm, một người ở tận phía bên kia vẫn nghe được. Nhưng người ấy phải áp tai vào tường nhé!\n\nLời thì thầm làm thế nào vậy? Bình thường, âm thanh tỏa ra mọi hướng rồi yếu đi rất nhanh. Còn ở đây, nó đụng vào bức tường tròn. Tường đẩy nó đi tiếp một đoạn, rồi lại một đoạn nữa. Thế là nó bò quanh vòng tròn, như viên bi lăn theo thành bát.\n\nĐứng ở giữa thì chẳng nghe thấy gì.",
+      "explorer": "Ban công ấy tên là Hành lang Thì thầm. Muốn lên đó, bạn phải leo 259 bậc thang. Nó chạy vòng quanh bên trong mái vòm lớn, cao khoảng 30 mét so với nền nhà.\n\nKhi bạn nói giữa đồng cỏ, giọng nói lan ra như một quả bóng to dần. Đứng xa gấp đôi, mỗi tai chỉ còn nhận được một phần tư âm thanh. Vì vậy tiếng thì thầm tắt rất nhanh.\n\nDọc bức tường tròn thì khác. Âm thanh đi gần như song song với tường sẽ chạm tường ở một góc rất nghiêng và bị hắt về phía trước. Lát sau nó lại chạm tường. Cứ thế, nó ở lại trong một dải hẹp sát tường chứ không lạc vào khoảng không rộng lớn. Nhờ vậy phần đến nơi còn nhiều hơn hẳn.\n\nMuốn thế, tường phải nhẵn và cứng. Rèm vải sẽ nuốt mất tiếng thì thầm. Nước khác cũng có những nơi như vậy, chẳng hạn Bức tường Hồi âm ở Thiên Đàn, Bắc Kinh, và lăng mộ Gol Gumbaz ở Ấn Độ.",
+      "adult": "Suốt một thời gian dài, người ta nghĩ mái vòm gom âm thanh như một tấm gương rồi gửi đúng sang phía đối diện. Nếu vậy thì chỉ ở đó mới nghe được lời thì thầm, còn những chỗ ở giữa thì không. Khoảng năm 1878, nhà vật lý người Anh Lord Rayleigh tìm hiểu chuyện này. Thật ra, đứng ở bất cứ chỗ nào dọc tường cũng nghe được. Ông giải thích: âm thanh không nhảy qua khoảng trống, mà bám vào tường và đi vòng quanh.\n\nNó cũng yếu đi chậm hơn. Ngoài trời, độ mạnh của âm giảm theo bình phương khoảng cách. Dọc theo tường, theo lập luận của Rayleigh, nó chỉ giảm theo khoảng cách. Sau mười mét, khác biệt đã rất lớn.\n\nVỗ tay một cái trong hành lang, bạn nghe được bốn tiếng vọng liên tiếp. Âm thanh chạy quanh vòng tròn mấy lượt.\n\nNhững hình dạng khác cũng làm được, nhưng theo cách khác. Hình elip có hai điểm đặc biệt. Lời nói ở điểm này được các bức tường gom lại ở điểm kia. Nhiều bảo tàng khoa học có hai chiếc chảo lớn quay mặt vào nhau, cũng hoạt động như vậy. Trong trường hợp ấy thì âm thanh đi qua khoảng giữa thật.",
+      "deep_dive": "Rayleigh trở lại với đề tài này vào các năm 1910 và 1914. Lần này ông không nghĩ theo tia mà nghĩ theo sóng. Ông chứng minh được rằng ở mặt trong của một bức tường cong, sóng có thể tạo thành một dải được dẫn đi. Sát tường thì sóng mạnh, càng vào giữa thì càng tắt nhanh. Người ta đã dùng ngọn lửa, thứ lung lay khi gặp âm thanh mạnh, để dò điều này. Từ đó, loại sóng này được gọi là sóng hành lang thì thầm.\n\nDải ấy hẹp đến đâu là tùy bước sóng. Tiếng thì thầm có nhiều âm cao, xì xào, với bước sóng ngắn. Chúng bám sát tường hơn những âm trầm của giọng nói thường. Điều đó giúp lời thì thầm đi xa, và cũng là lý do người nghe nên áp tai sát vào đá.\n\nNhững sóng như thế chỉ vừa với vòng tròn theo một số cách nhất định. Nếu đúng một số nguyên lần bước sóng khép kín một vòng, chúng làm mạnh lẫn nhau. Đó là cộng hưởng, giống như ống đàn organ chỉ nhận một số nốt nhất định.\n\nNghe thì tưởng chỉ là chuyện lạ của một tòa nhà cổ. Nhưng với ánh sáng cũng như vậy. Chiếu ánh sáng vào một viên bi thủy tinh tí hon, nó có thể chạy vòng ngay dưới bề mặt rất nhiều lượt rồi mới mất đi. Chỉ cần ở rìa có chút thay đổi, chẳng hạn một phân tử đậu vào, cộng hưởng sẽ lệch đi một chút xíu. Các nhà nghiên cứu dùng điều này để làm những cảm biến cực nhạy và những tia laser nhỏ.\n\nNgay cả Trái Đất cũng có thể rung theo kiểu ấy. Vậy là điều bắt đầu từ một lời thì thầm dưới mái vòm nay đã thành công cụ trong phòng thí nghiệm."
+    }
+  },
+  "didYouKnow": {
+    "en": "If you clap your hands once in the Whispering Gallery, you can hear four echoes.",
+    "vi": "Vỗ tay một cái trong Hành lang Thì thầm, bạn có thể nghe bốn tiếng vọng."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dome",
+        "vi": "mái vòm"
+      },
+      "meaning": {
+        "en": "A round roof like half a ball.",
+        "vi": "Mái nhà tròn như nửa quả bóng."
+      }
+    },
+    {
+      "term": {
+        "en": "to whisper",
+        "vi": "thì thầm"
+      },
+      "meaning": {
+        "en": "To speak very quietly, almost without a voice.",
+        "vi": "Nói rất khẽ, gần như không ra tiếng."
+      }
+    },
+    {
+      "term": {
+        "en": "cathedral",
+        "vi": "nhà thờ lớn"
+      },
+      "meaning": {
+        "en": "A very big and important church.",
+        "vi": "Nhà thờ rất to và quan trọng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What must the listener on the other side do?",
+        "vi": "Người nghe ở phía bên kia phải làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Hold an ear to the wall",
+          "vi": "Áp tai vào tường"
+        },
+        {
+          "en": "Look up at the ceiling",
+          "vi": "Nhìn lên trần nhà"
+        },
+        {
+          "en": "Stand in the middle",
+          "vi": "Đứng ở giữa phòng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The whisper is strongest close to the wall.",
+        "vi": "Sát tường là chỗ tiếng thì thầm rõ nhất."
+      }
+    },
+    {
+      "question": {
+        "en": "What happens to a sound in the open air?",
+        "vi": "Ở ngoài trời, âm thanh thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It becomes a song",
+          "vi": "Nó biến thành bài hát"
+        },
+        {
+          "en": "It soon gets weak",
+          "vi": "Nó mau yếu đi"
+        },
+        {
+          "en": "It never stops",
+          "vi": "Nó không bao giờ tắt"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It spreads out in all directions.",
+        "vi": "Nó tỏa ra mọi hướng."
+      }
+    }
+  ],
+  "related": [
+    "how-echoes-work",
+    "how-greek-theaters-carried-sound",
+    "how-guitars-sing",
+    "what-is-the-doppler-effect"
+  ],
+  "sources": [
+    {
+      "title": "University of Alberta: 3D resonances and whispering gallery modes",
+      "url": "https://sites.ualberta.ca/~ameldrum/science/science3a.html"
+    },
+    {
+      "title": "Acoustics (journal): Revisiting the acoustics of St Paul's Cathedral (2025)",
+      "url": "https://doi.org/10.3390/acoustics7030049"
+    },
+    {
+      "title": "Wikipedia: Whispering gallery",
+      "url": "https://en.wikipedia.org/wiki/Whispering_gallery"
+    },
+    {
+      "title": "Wikipedia: Whispering-gallery wave",
+      "url": "https://en.wikipedia.org/wiki/Whispering-gallery_wave"
+    },
+    {
+      "title": "Wikipedia: St Paul's Cathedral",
+      "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral"
+    }
+  ]
+}
