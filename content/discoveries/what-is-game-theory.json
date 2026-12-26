@@ -116,52 +116,52 @@
   "quiz": [
     {
       "question": {
-        "en": "What is the safest plan in rock paper scissors?",
-        "vi": "Kế hoạch an toàn nhất khi chơi oẳn tù tì là gì?"
+        "en": "One child cuts the cake, the other chooses first. Why is that fair?",
+        "vi": "Một bạn cắt bánh, bạn kia được chọn trước. Vì sao như thế lại công bằng?"
       },
       "choices": [
         {
-          "en": "Choose at random each time",
-          "vi": "Mỗi lần chọn thật ngẫu nhiên"
+          "en": "The one with the knife cuts carefully",
+          "vi": "Bạn cầm dao sẽ cắt thật cẩn thận"
         },
         {
-          "en": "Always start with rock",
-          "vi": "Lần nào cũng mở đầu bằng búa"
+          "en": "The cake gets bigger while they wait",
+          "vi": "Bánh to ra trong lúc các bạn chờ"
         },
         {
-          "en": "Repeat whatever just won",
-          "vi": "Lặp lại kiểu vừa thắng xong"
+          "en": "The first one always gets the cherry",
+          "vi": "Bạn chọn trước luôn được quả anh đào"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "If you have a habit, your friend can use it against you. Nobody can predict a random choice.",
-        "vi": "Nếu bạn có thói quen, người kia có thể lợi dụng. Còn lựa chọn ngẫu nhiên thì không ai đoán được."
+        "en": "Nobody wants to be left with the small piece. So the cutter makes both pieces the same.",
+        "vi": "Chẳng ai muốn nhận miếng bé. Vì thế người cắt sẽ chia hai miếng bằng nhau."
       }
     },
     {
       "question": {
-        "en": "What does the program tit for tat do after its friendly first move?",
-        "vi": "Sau nước đi đầu thân thiện, chương trình “ăn miếng trả miếng” làm gì?"
+        "en": "Why does the robot hand in Tokyo always win at rock paper scissors?",
+        "vi": "Vì sao bàn tay robot ở Tokyo chơi oẳn tù tì lần nào cũng thắng?"
       },
       "choices": [
         {
-          "en": "It is always nice",
-          "vi": "Lúc nào cũng tử tế"
+          "en": "It can read people's thoughts",
+          "vi": "Nó đọc được suy nghĩ của người"
         },
         {
-          "en": "It attacks every time",
-          "vi": "Lần nào cũng tấn công"
+          "en": "It has three hands to play with",
+          "vi": "Nó có tới ba bàn tay để chơi"
         },
         {
-          "en": "It copies the other",
-          "vi": "Làm theo đối phương"
+          "en": "It sees your hand very quickly",
+          "vi": "Nó nhìn thấy tay bạn cực nhanh"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "If the other player was kind, it is kind. If the other was mean, it hits back once and is then ready to be friends again.",
-        "vi": "Đối phương tử tế thì nó tử tế. Đối phương chơi xấu thì nó đánh trả một lần, rồi lại sẵn sàng làm bạn."
+        "en": "A very fast camera sees what your hand is doing, and the robot reacts at once.",
+        "vi": "Máy quay cực nhanh thấy tay bạn đang làm gì, và robot ra đòn ngay."
       }
     }
   ],
