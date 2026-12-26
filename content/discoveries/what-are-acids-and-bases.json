@@ -65,7 +65,7 @@
     "correct": 1,
     "why": {
       "en": "Acids turn the plant color red. Soap and other bases turn it blue or green.",
-      "vi": "Acid làm sắc tố của cây hóa đỏ. Xà phòng và các bazơ khác làm nó hóa xanh."
+      "vi": "Acid làm sắc tố của cây hóa đỏ. Xà phòng và các base khác làm nó hóa xanh."
     }
   },
   "body": {
@@ -76,10 +76,10 @@
       "deep_dive": "For a long time acids were recognized by their taste, which is not a method to be recommended. A better way came from lichens. The dye litmus, obtained from them, turns red in acid and blue in bases. It was already used by a doctor around the year 1300, and strips of litmus paper are still found in every chemistry classroom.\n\nBut what is an acid? In 1884 the Swede Svante Arrhenius said: something that sets hydrogen ions free in water. In 1923 Johannes Brønsted and Thomas Lowry each found a wider answer. An acid gives away a proton, a base accepts it. So it is about a relationship, not about a fixed property. Water can do both, depending on its partner.\n\nThe pH scale has to do with beer. In 1909 Søren Sørensen was working at the Carlsberg Laboratory in Copenhagen, which belonged to a brewery. Instead of tiny numbers with many zeros, he wrote down only the power of ten. He never explained what the letter p stands for, and people still argue about it.\n\nPlants play their own game with it. The pigments in purple cabbage, called anthocyanins, change their shape when hydrogen ions are added or removed. Then they absorb a different part of the light. Hydrangeas are odder. On acidic soil many of them bloom blue, on alkaline soil pink, exactly the opposite of cabbage. The reason is aluminum. Only in acidic soil does it dissolve so well that the roots can take it up, and in the petals it joins the pigment and makes it blue. Gardeners who want blue flowers therefore don't dye them, they make the soil more acidic."
     },
     "vi": {
-      "kids": "Quả chanh thì chua. Giấm cũng chua. Những thứ như thế gọi là acid.\n\nRồi có những thứ ngược lại, gọi là bazơ. Xà phòng là một ví dụ. Bazơ thường cho cảm giác trơn trơn.\n\nLàm sao biết cái nào là cái nào? Nhờ nước bắp cải tím đấy! Nhỏ chút chanh vào, nó hóa đỏ hồng. Nhỏ nước xà phòng vào, nó hóa xanh lam hoặc xanh lục.\n\nĐừng bao giờ nếm thử để tìm hiểu nhé! Có những acid và bazơ làm bỏng da. Các chất tẩy rửa thì chỉ người lớn mới được dùng.",
-      "explorer": "Nước lọc, nước chanh và nước xà phòng trông đều ướt và vô hại như nhau. Vậy mà chúng rất khác nhau. Trong acid có rất nhiều hạt hydrogen tí hon mang điện chạy qua chạy lại. Trong bazơ thì có rất ít.\n\nMột chất chua hay “xà phòng” đến đâu có thể đọc trên thang pH. Thang này thường đi từ 0 đến 14. Nước tinh khiết ở chính giữa, tức là 7. Giấm nằm giữa 2 và 3. Thuốc tẩy thì trên 12. Mỗi bậc nghĩa là gấp mười lần! Vậy một chất có pH 5 có tính acid gấp một trăm lần nước tinh khiết.\n\nCó những loài cây cho ta thấy điều đó bằng màu sắc. Bắp cải tím là một, hoa đậu biếc cũng vậy. Trà hoa đậu biếc màu xanh được nhiều người Việt yêu thích. Vắt chút chanh vào, trà hóa tím!\n\nAcid mạnh và bazơ mạnh đều nguy hiểm. Chúng ăn mòn da và mắt. Vì thế bạn đừng bao giờ nghịch chất tẩy rửa.",
-      "adult": "Chữ “acid” nghe thật đáng sợ, nhưng bạn mang nó ngay trong người. Mỗi ngày dạ dày tiết ra khoảng một lít rưỡi dịch vị, có độ pH từ 1 đến 3. Như thế là chua ít nhất cũng bằng giấm. Nó giúp tiêu hóa chất đạm và diệt nhiều mầm bệnh. Một lớp chất nhầy bảo vệ dạ dày khỏi chính dịch vị của mình.\n\nĐiều quyết định là hydrogen. Acid nhả ra ion hydrogen, còn bazơ nhận lấy chúng. Khi hai bên gặp nhau với lượng vừa đủ, chúng trung hòa nhau, tạo thành nước và một loại muối. Đó là điều xảy ra khi thuốc chữa ợ nóng phát huy tác dụng.\n\nThang pH đo xem có bao nhiêu ion như thế đang di chuyển. Mỗi bậc nghĩa là gấp mười lần. Nước chảy ra từ một mỏ than cũ có thể có pH bằng 2. Nghĩa là nó có tính acid gấp 100.000 lần nước trung tính, và hầu như không loài cá nào sống nổi. Nước mưa vốn đã hơi có tính acid, khoảng 5,6, vì nó hòa tan khí carbonic trong không khí.\n\nMáu của bạn nhạy cảm hơn nhiều. Nó phải luôn ở gần mức 7,4. Phổi và thận lo việc này suốt ngày đêm, và chẳng cần nước chanh hay chế độ ăn đặc biệt nào giúp sức.\n\nTrong nhà bếp, đừng bao giờ trộn các chất tẩy rửa với nhau. Chẳng hạn, thuốc tẩy gặp chất tẩy có acid sẽ sinh ra khí clo độc. Đây là một trong số ít kiến thức hóa học mà ai cũng nên thuộc lòng.",
-      "deep_dive": "Suốt một thời gian dài, người ta nhận ra acid nhờ nếm, một cách chẳng nên làm theo chút nào. Cách tốt hơn đến từ địa y. Chất màu quỳ lấy từ địa y hóa đỏ trong acid và hóa xanh trong bazơ. Khoảng năm 1300, một thầy thuốc đã dùng đến nó, và đến nay phòng hóa học nào cũng có những mẩu giấy quỳ.\n\nNhưng acid là gì? Năm 1884, nhà khoa học Thụy Điển Svante Arrhenius nói: đó là chất giải phóng ion hydrogen trong nước. Năm 1923, Johannes Brønsted và Thomas Lowry, mỗi người một cách, tìm ra câu trả lời rộng hơn. Acid cho đi một proton, bazơ nhận lấy proton ấy. Như vậy đây là chuyện quan hệ, chứ không phải một tính chất cố định. Nước có thể làm cả hai vai, tùy vào chất đi cùng.\n\nThang pH có dính dáng tới bia. Năm 1909, Søren Sørensen làm việc tại Phòng thí nghiệm Carlsberg ở Copenhagen, vốn thuộc về một hãng bia. Thay vì những con số li ti với nhiều số 0, ông chỉ ghi số mũ của mười. Chữ p nghĩa là gì thì ông không hề giải thích, và đến nay người ta vẫn còn tranh cãi.\n\nCây cối có trò chơi riêng với chuyện này. Các sắc tố trong bắp cải tím, gọi là anthocyanin, đổi hình dạng khi được thêm hay bớt ion hydrogen. Khi ấy chúng hấp thụ một phần khác của ánh sáng. Hoa cẩm tú cầu còn lạ hơn. Trên đất chua, nhiều cây nở hoa xanh lam, trên đất kiềm thì nở hoa hồng, tức là ngược hẳn với bắp cải. Lý do là nhôm. Chỉ trong đất chua, nhôm mới tan đủ nhiều để rễ hút được, rồi vào cánh hoa nó kết hợp với sắc tố và làm hoa hóa xanh. Vì vậy, người làm vườn muốn có hoa xanh thì không nhuộm hoa, mà làm cho đất chua hơn."
+      "kids": "Quả chanh thì chua. Giấm cũng chua. Những thứ như thế gọi là acid.\n\nRồi có những thứ ngược lại, gọi là base. Xà phòng là một ví dụ. Base thường cho cảm giác trơn trơn.\n\nLàm sao biết cái nào là cái nào? Nhờ nước bắp cải tím đấy! Nhỏ chút chanh vào, nó hóa đỏ hồng. Nhỏ nước xà phòng vào, nó hóa xanh lam hoặc xanh lục.\n\nĐừng bao giờ nếm thử để tìm hiểu nhé! Có những acid và base làm bỏng da. Các chất tẩy rửa thì chỉ người lớn mới được dùng.",
+      "explorer": "Nước lọc, nước chanh và nước xà phòng trông đều ướt và vô hại như nhau. Vậy mà chúng rất khác nhau. Trong acid có rất nhiều hạt hydrogen tí hon mang điện chạy qua chạy lại. Trong base thì có rất ít.\n\nMột chất chua hay “xà phòng” đến đâu có thể đọc trên thang pH. Thang này thường đi từ 0 đến 14. Nước tinh khiết ở chính giữa, tức là 7. Giấm nằm giữa 2 và 3. Thuốc tẩy thì trên 12. Mỗi bậc nghĩa là gấp mười lần! Vậy một chất có pH 5 có tính acid gấp một trăm lần nước tinh khiết.\n\nCó những loài cây cho ta thấy điều đó bằng màu sắc. Bắp cải tím là một, hoa đậu biếc cũng vậy. Trà hoa đậu biếc màu xanh được nhiều người Việt yêu thích. Vắt chút chanh vào, trà hóa tím!\n\nAcid mạnh và base mạnh đều nguy hiểm. Chúng ăn mòn da và mắt. Vì thế bạn đừng bao giờ nghịch chất tẩy rửa.",
+      "adult": "Chữ “acid” nghe thật đáng sợ, nhưng bạn mang nó ngay trong người. Mỗi ngày dạ dày tiết ra khoảng một lít rưỡi dịch vị, có độ pH từ 1 đến 3. Như thế là chua ít nhất cũng bằng giấm. Nó giúp tiêu hóa chất đạm và diệt nhiều mầm bệnh. Một lớp chất nhầy bảo vệ dạ dày khỏi chính dịch vị của mình.\n\nĐiều quyết định là hydrogen. Acid nhả ra ion hydrogen, còn base nhận lấy chúng. Khi hai bên gặp nhau với lượng vừa đủ, chúng trung hòa nhau, tạo thành nước và một loại muối. Đó là điều xảy ra khi thuốc chữa ợ nóng phát huy tác dụng.\n\nThang pH đo xem có bao nhiêu ion như thế đang di chuyển. Mỗi bậc nghĩa là gấp mười lần. Nước chảy ra từ một mỏ than cũ có thể có pH bằng 2. Nghĩa là nó có tính acid gấp 100.000 lần nước trung tính, và hầu như không loài cá nào sống nổi. Nước mưa vốn đã hơi có tính acid, khoảng 5,6, vì nó hòa tan khí carbonic trong không khí.\n\nMáu của bạn nhạy cảm hơn nhiều. Nó phải luôn ở gần mức 7,4. Phổi và thận lo việc này suốt ngày đêm, và chẳng cần nước chanh hay chế độ ăn đặc biệt nào giúp sức.\n\nTrong nhà bếp, đừng bao giờ trộn các chất tẩy rửa với nhau. Chẳng hạn, thuốc tẩy gặp chất tẩy có acid sẽ sinh ra khí chlorine độc. Đây là một trong số ít kiến thức hóa học mà ai cũng nên thuộc lòng.",
+      "deep_dive": "Suốt một thời gian dài, người ta nhận ra acid nhờ nếm, một cách chẳng nên làm theo chút nào. Cách tốt hơn đến từ địa y. Chất màu quỳ lấy từ địa y hóa đỏ trong acid và hóa xanh trong base. Khoảng năm 1300, một thầy thuốc đã dùng đến nó, và đến nay phòng hóa học nào cũng có những mẩu giấy quỳ.\n\nNhưng acid là gì? Năm 1884, nhà khoa học Thụy Điển Svante Arrhenius nói: đó là chất giải phóng ion hydrogen trong nước. Năm 1923, Johannes Brønsted và Thomas Lowry, mỗi người một cách, tìm ra câu trả lời rộng hơn. Acid cho đi một proton, base nhận lấy proton ấy. Như vậy đây là chuyện quan hệ, chứ không phải một tính chất cố định. Nước có thể làm cả hai vai, tùy vào chất đi cùng.\n\nThang pH có dính dáng tới bia. Năm 1909, Søren Sørensen làm việc tại Phòng thí nghiệm Carlsberg ở Copenhagen, vốn thuộc về một hãng bia. Thay vì những con số li ti với nhiều số 0, ông chỉ ghi số mũ của mười. Chữ p nghĩa là gì thì ông không hề giải thích, và đến nay người ta vẫn còn tranh cãi.\n\nCây cối có trò chơi riêng với chuyện này. Các sắc tố trong bắp cải tím, gọi là anthocyanin, đổi hình dạng khi được thêm hay bớt ion hydrogen. Khi ấy chúng hấp thụ một phần khác của ánh sáng. Hoa cẩm tú cầu còn lạ hơn. Trên đất chua, nhiều cây nở hoa xanh lam, trên đất kiềm thì nở hoa hồng, tức là ngược hẳn với bắp cải. Lý do là nhôm. Chỉ trong đất chua, nhôm mới tan đủ nhiều để rễ hút được, rồi vào cánh hoa nó kết hợp với sắc tố và làm hoa hóa xanh. Vì vậy, người làm vườn muốn có hoa xanh thì không nhuộm hoa, mà làm cho đất chua hơn."
     }
   },
   "didYouKnow": {
@@ -93,18 +93,18 @@
         "vi": "acid"
       },
       "meaning": {
-        "en": "a substance that gives off hydrogen ions, like lemon juice",
-        "vi": "chất nhả ra ion hydrogen, như nước chanh"
+        "en": "A substance that gives off hydrogen ions, like lemon juice",
+        "vi": "Chất nhả ra ion hydrogen, như nước chanh"
       }
     },
     {
       "term": {
         "en": "base",
-        "vi": "bazơ"
+        "vi": "base"
       },
       "meaning": {
-        "en": "the opposite of an acid, like soapy water",
-        "vi": "chất ngược lại với acid, như nước xà phòng"
+        "en": "The opposite of an acid, like soapy water",
+        "vi": "Chất ngược lại với acid, như nước xà phòng"
       }
     },
     {
@@ -113,8 +113,8 @@
         "vi": "độ pH"
       },
       "meaning": {
-        "en": "a number that tells how acidic something is",
-        "vi": "con số cho biết một chất có tính acid đến đâu"
+        "en": "A number that tells how acidic something is",
+        "vi": "Con số cho biết một chất có tính acid đến đâu"
       }
     }
   ],
@@ -122,7 +122,7 @@
     {
       "question": {
         "en": "Which of these is a base?",
-        "vi": "Thứ nào trong số này là bazơ?"
+        "vi": "Thứ nào trong số này là base?"
       },
       "choices": [
         {
