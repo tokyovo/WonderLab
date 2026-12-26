@@ -116,52 +116,52 @@
   "quiz": [
     {
       "question": {
-        "en": "The short sides of a right triangle are 6 and 8. How long is the longest side?",
-        "vi": "Hai cạnh ngắn của một tam giác vuông dài 6 và 8. Cạnh dài nhất dài bao nhiêu?"
+        "en": "The two smaller squares have 9 and 16 tiles. How many does the biggest square have?",
+        "vi": "Hai hình vuông nhỏ có 9 và 16 ô gạch. Hình vuông to nhất có bao nhiêu ô?"
       },
       "choices": [
         {
-          "en": "14",
-          "vi": "14"
+          "en": "20",
+          "vi": "20"
         },
         {
-          "en": "12",
-          "vi": "12"
+          "en": "30",
+          "vi": "30"
         },
         {
-          "en": "10",
-          "vi": "10"
+          "en": "25",
+          "vi": "25"
         }
       ],
       "correct": 2,
       "why": {
-        "en": "6 times 6 is 36 and 8 times 8 is 64. Together that is 100, and 10 times 10 is 100.",
-        "vi": "6 nhân 6 là 36, 8 nhân 8 là 64. Cộng lại được 100, mà 10 nhân 10 cũng là 100."
+        "en": "9 and 16 make 25. The two smaller squares together are exactly as big as the biggest one.",
+        "vi": "9 với 16 là 25. Hai hình vuông nhỏ cộng lại đúng bằng hình to nhất."
       }
     },
     {
       "question": {
-        "en": "What do historians know about Egyptians making right angles with a 12-part rope?",
-        "vi": "Các nhà sử học biết gì về việc người Ai Cập tạo góc vuông bằng dây chia 12 đoạn?"
+        "en": "For which triangles does this rule always work?",
+        "vi": "Quy tắc này luôn đúng với những tam giác nào?"
       },
       "choices": [
         {
-          "en": "No evidence for it survives",
-          "vi": "Không còn bằng chứng nào"
+          "en": "Those with a square corner",
+          "vi": "Tam giác có một góc vuông"
         },
         {
-          "en": "The ropes are in a museum",
-          "vi": "Những sợi dây nằm trong bảo tàng"
+          "en": "Those with three equal sides",
+          "vi": "Tam giác có ba cạnh bằng nhau"
         },
         {
-          "en": "Pythagoras wrote about it",
-          "vi": "Pythagoras đã viết về việc đó"
+          "en": "Those that are very small",
+          "vi": "Tam giác thật là bé"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "The rope trick really works, but that Egyptians used it was only suggested by a historian in 1882.",
-        "vi": "Mẹo dùng dây đúng là có hiệu quả, nhưng việc người Ai Cập dùng nó chỉ là gợi ý của một nhà sử học năm 1882."
+        "en": "A square corner is called a right angle. You can find one on every page of a book.",
+        "vi": "Góc giống như góc quyển sách gọi là góc vuông. Trang sách nào cũng có."
       }
     }
   ],
