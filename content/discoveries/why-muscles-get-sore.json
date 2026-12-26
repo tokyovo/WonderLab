@@ -1,0 +1,205 @@
+{
+  "slug": "why-muscles-get-sore",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🦵",
+  "title": {
+    "en": "Why muscles get sore",
+    "vi": "Vì sao cơ bắp đau nhức?"
+  },
+  "hook": {
+    "en": "You played all day and felt great. So why do your legs ache a day later?",
+    "vi": "Hôm qua chơi cả ngày vẫn khỏe. Sao hôm nay hai chân lại ê ẩm?"
+  },
+  "search": {
+    "en": [
+      "aching legs",
+      "exercise",
+      "sport",
+      "hiking",
+      "lactic acid",
+      "running"
+    ],
+    "vi": [
+      "đau chân",
+      "mỏi chân",
+      "tập thể dục",
+      "thể thao",
+      "leo núi",
+      "axit lactic"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing: two children hike over a hill. One climbs up. The other walks down, and the front of the thigh glows red",
+      "vi": "Hình vẽ: hai bạn nhỏ đi bộ qua một ngọn đồi. Một bạn leo lên. Bạn kia đi xuống, mặt trước đùi sáng đỏ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You hike up a hill and down again. What makes your legs sorest the next day?",
+      "vi": "Bạn leo lên đồi rồi đi xuống. Phần nào làm chân đau nhất vào hôm sau?"
+    },
+    "choices": [
+      {
+        "en": "Walking up",
+        "vi": "Lúc đi lên"
+      },
+      {
+        "en": "Resting at the top",
+        "vi": "Lúc nghỉ trên đỉnh"
+      },
+      {
+        "en": "Walking down",
+        "vi": "Lúc đi xuống"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Going down, your thigh muscles work like brakes. They are pulled long while they work.",
+      "vi": "Khi đi xuống, cơ đùi làm việc như chiếc phanh. Nó vừa gồng vừa bị kéo dài ra."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "You hiked up a big hill and down again. It was fun! But the next day, your legs say: ouch.\n\nWalking up made you puff. But walking down made your legs sore! On the way down, the muscles in your thighs work like brakes. They get tiny hurts, much too small to see.\n\nYour body starts to repair them right away. While it works, the muscles feel stiff and sore. After a few days, it is over.\n\nThe next hill will probably hurt less. Your muscles have learned!",
+      "explorer": "Muscles can work in two ways. When you lift a bag, the muscle in your upper arm gets shorter. When you lower the bag slowly, the same muscle still works, but it gets longer. It brakes.\n\nThis braking is what makes muscles sore, above all when they are not used to it. Going down stairs, running downhill or landing after jumps are good examples. Tiny parts inside the muscle are damaged, and the body starts to repair them. The nerves in the muscle become more sensitive as well. So a light press can hurt.\n\nThe ache does not come at once. It is strongest one to three days later. Then it fades by itself.\n\nHere is good news: children seem to get less sore than adults. In one test, boys and men did the same hard leg exercise. The men were sore for up to four days, the boys for only two.",
+      "adult": "Perhaps your sports teacher told you that sore muscles come from lactic acid. Many people still say so. But the timing does not fit. After hard exercise, the lactic acid is back to normal in about an hour. The ache only comes later, often on the next day.\n\nThere was even a neat test of this. People ran on a treadmill for 45 minutes, once on the level and once slightly downhill. On the level, their lactic acid rose, but they did not get sore. Downhill it never rose, and yet their legs ached afterward.\n\nWhat helps? Mostly time. Gentle movement can ease the ache for a while. Stretching before or after sport hardly makes a difference, as a review of twelve studies shows. The best protection is to start small. After one round of new exercise, muscles are better protected for several weeks, even if that first round was easy.\n\nNormal soreness comes slowly and is gone after about a week. A sudden, sharp pain while you are moving is something else. Then it is better to stop, and to have it checked if it does not pass. If muscles are extremely sore, swollen or weak, or if the urine turns dark, see a doctor right away. That is rare, but it needs treatment.",
+      "deep_dive": "The scientific name is delayed onset muscle soreness, or DOMS for short. In 1902, the physiologist Theodore Hough already suspected small tears in the muscle. Today we can say more exactly where they are.\n\nA muscle fiber is made of countless tiny units in a row. In each one, two kinds of protein threads slide into each other and pull. If the muscle is stretched while it pulls, some of these units give way and tear out of line. The connective tissue around the fibers suffers, too. In the hours that follow, repair cells and messenger substances arrive.\n\nBut damage alone does not explain the pain. How sore somebody feels does not match well with how much damage there is. That is why researchers now look more closely at the nerves. In rats that did unusual braking exercise, the muscles made more of a substance called nerve growth factor over the next two days. When it was blocked, the muscles became less sensitive to pressure. A review from 2026 describes soreness as a mix of several things: tiny damage, repair, irritable nerves and the way the brain handles their messages. How much each part counts is still being studied.\n\nAlso open is why the first round protects so well. Perhaps the nerves share out the work better. Perhaps the tissue between the fibers becomes tougher. Perhaps the repair crew reacts more calmly the second time. Probably it is a bit of everything.\n\nAnd why are children less affected? In the few studies that compared them with adults, they had less damage after the same kind of exercise. Their muscles and tendons are more stretchy, and that may be one reason.\n\nSo an aching leg mostly tells you one thing: this exercise was new to you. The same hike two weeks later will probably hurt much less."
+    },
+    "vi": {
+      "kids": "Bạn đã leo lên một ngọn đồi cao rồi đi xuống. Vui quá! Nhưng hôm sau, đôi chân kêu lên: đau quá.\n\nLúc đi lên, bạn thở hổn hển. Nhưng chính lúc đi xuống mới làm chân bạn đau! Khi xuống dốc, cơ đùi làm việc như chiếc phanh. Trong cơ có những chỗ bị tổn thương tí xíu, nhỏ đến mức mắt không thấy được.\n\nCơ thể bắt tay vào sửa ngay. Trong lúc sửa, cơ bạn thấy cứng và ê ẩm. Vài ngày sau là hết.\n\nLần leo đồi sau có lẽ sẽ đỡ đau hơn. Cơ bắp của bạn đã quen rồi đấy!",
+      "explorer": "Cơ bắp có hai cách làm việc. Khi bạn nhấc chiếc túi lên, cơ ở cánh tay trên co ngắn lại. Khi bạn từ từ hạ túi xuống, vẫn cơ ấy làm việc, nhưng nó dài ra. Nó đang phanh.\n\nChính kiểu phanh này làm cơ đau nhức, nhất là khi cơ chưa quen. Đi xuống cầu thang, chạy xuống dốc hay tiếp đất sau khi nhảy đều như vậy. Những phần nhỏ xíu trong cơ bị tổn thương, và cơ thể bắt đầu sửa chữa. Các dây thần kinh trong cơ cũng trở nên nhạy hơn. Vì thế chỉ ấn nhẹ thôi cũng có thể đau.\n\nCơn đau không đến ngay. Nó mạnh nhất vào khoảng một đến ba ngày sau. Rồi nó tự dịu đi.\n\nCó một tin vui: trẻ em dường như ít bị đau nhức hơn người lớn. Trong một thử nghiệm, các cậu bé và những người đàn ông cùng tập một bài nặng cho chân. Người lớn đau đến bốn ngày, còn các cậu bé chỉ hai ngày.",
+      "adult": "Có thể thầy cô thể dục từng bảo bạn rằng cơ đau là do lactic acid. Đến nay nhiều người vẫn nói vậy. Nhưng thời gian lại không khớp. Sau khi vận động mạnh, chỉ khoảng một giờ là lượng lactic acid đã trở về bình thường. Còn cơn đau thì đến muộn hơn, thường là hôm sau.\n\nĐã có một thử nghiệm rất hay về chuyện này. Người ta chạy 45 phút trên máy, một lần trên mặt phẳng, một lần hơi dốc xuống. Khi chạy trên mặt phẳng, lactic acid tăng lên nhưng họ không bị đau cơ. Khi chạy xuống dốc, nó không hề tăng, vậy mà sau đó chân họ lại đau nhức.\n\nĐiều gì giúp đỡ đau? Chủ yếu là thời gian. Vận động nhẹ có thể làm dịu cơn đau một lúc. Giãn cơ trước hay sau khi tập hầu như không thay đổi gì, theo một bài tổng hợp mười hai nghiên cứu. Cách phòng tốt nhất là bắt đầu từ ít. Chỉ sau một buổi tập động tác mới, dù nhẹ, cơ đã được bảo vệ tốt hơn trong vài tuần.\n\nĐau nhức bình thường thì đến từ từ và hết sau khoảng một tuần. Đau nhói đột ngột khi đang vận động lại là chuyện khác. Khi đó nên dừng lại, và nếu không hết đau thì đi khám. Nếu cơ đau dữ dội, sưng hoặc yếu hẳn, hay nước tiểu sẫm màu, hãy đến bác sĩ ngay. Trường hợp này hiếm nhưng cần được điều trị.",
+      "deep_dive": "Tên khoa học của hiện tượng này là đau cơ khởi phát muộn, tiếng Anh viết tắt là DOMS. Ngay từ năm 1902, nhà sinh lý học Theodore Hough đã nghi rằng trong cơ có những vết rách nhỏ. Ngày nay ta biết rõ hơn chúng nằm ở đâu.\n\nMột sợi cơ gồm vô số đơn vị tí hon xếp thành hàng. Trong mỗi đơn vị, hai loại sợi protein trượt vào nhau và tạo ra lực kéo. Nếu cơ bị kéo dài ra đúng lúc nó đang gồng, một số đơn vị sẽ chịu không nổi và lệch khỏi hàng. Mô liên kết quanh các sợi cơ cũng bị ảnh hưởng. Trong những giờ sau đó, các tế bào sửa chữa và những chất truyền tin kéo đến.\n\nNhưng chỉ tổn thương thôi thì chưa giải thích được cơn đau. Mức độ đau của một người không khớp lắm với mức độ tổn thương. Vì vậy các nhà nghiên cứu đang xem kỹ hơn các dây thần kinh. Ở những con chuột cống tập kiểu phanh mà chúng chưa quen, trong hai ngày sau đó cơ tạo ra nhiều hơn một chất gọi là yếu tố tăng trưởng thần kinh. Khi chất này bị chặn lại, cơ bớt nhạy với sức ấn. Một bài tổng hợp năm 2026 mô tả đau cơ là sự kết hợp của nhiều thứ: tổn thương nhỏ, quá trình sửa chữa, dây thần kinh dễ bị kích thích và cách não xử lý tín hiệu của chúng. Mỗi phần góp bao nhiêu thì vẫn đang được nghiên cứu.\n\nCũng chưa rõ vì sao buổi tập đầu tiên lại bảo vệ cơ tốt đến thế. Có thể thần kinh chia việc cho các sợi cơ khéo hơn. Có thể mô nằm giữa các sợi cơ trở nên dai hơn. Cũng có thể lần thứ hai, đội sửa chữa phản ứng bình tĩnh hơn. Nhiều khả năng là mỗi thứ một ít.\n\nCòn vì sao trẻ em ít bị hơn? Trong số ít nghiên cứu so sánh với người lớn, các em bị tổn thương ít hơn sau cùng một kiểu bài tập. Cơ và gân của trẻ em co giãn tốt hơn, và đó có thể là một lý do.\n\nVì vậy, đôi chân ê ẩm chủ yếu cho bạn biết một điều: bài tập này còn mới với bạn. Hai tuần sau, nếu bạn đi lại đúng quãng đường ấy, có lẽ chân sẽ đỡ đau hơn nhiều."
+    }
+  },
+  "didYouKnow": {
+    "en": "Many people blame lactic acid for sore muscles. But it is gone about an hour after exercise, long before the ache begins.",
+    "vi": "Nhiều người đổ tại lactic acid làm đau cơ. Nhưng chất này tan hết chỉ khoảng một giờ sau khi tập, rất lâu trước khi cơn đau bắt đầu."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "muscle",
+        "vi": "cơ"
+      },
+      "meaning": {
+        "en": "Tissue that can pull and so moves your body.",
+        "vi": "Loại mô có thể co lại để làm cơ thể cử động."
+      }
+    },
+    {
+      "term": {
+        "en": "lactic acid",
+        "vi": "lactic acid"
+      },
+      "meaning": {
+        "en": "A substance that muscles make when they work very hard.",
+        "vi": "Chất mà cơ tạo ra khi phải làm việc rất nặng."
+      }
+    },
+    {
+      "term": {
+        "en": "nerve",
+        "vi": "dây thần kinh"
+      },
+      "meaning": {
+        "en": "A line that carries messages between body and brain.",
+        "vi": "Đường dây đưa tin giữa cơ thể và não."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do muscles feel sore the day after?",
+        "vi": "Vì sao hôm sau cơ thấy ê ẩm?"
+      },
+      "choices": [
+        {
+          "en": "Tiny hurts are being repaired",
+          "vi": "Vết thương tí xíu đang lành"
+        },
+        {
+          "en": "The muscles have run out of blood",
+          "vi": "Trong cơ không còn chút máu nào"
+        },
+        {
+          "en": "The bones have become longer",
+          "vi": "Xương vừa dài ra thêm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The repair takes a few days. Then the ache is over.",
+        "vi": "Việc sửa chữa mất vài ngày. Sau đó là hết đau."
+      }
+    },
+    {
+      "question": {
+        "en": "How soon after exercise is the lactic acid gone?",
+        "vi": "Sau khi tập bao lâu thì lactic acid tan hết?"
+      },
+      "choices": [
+        {
+          "en": "After about a week",
+          "vi": "Khoảng một tuần"
+        },
+        {
+          "en": "After about an hour",
+          "vi": "Khoảng một giờ"
+        },
+        {
+          "en": "It never goes away",
+          "vi": "Không bao giờ hết"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "That is why it cannot be to blame for an ache on the next day.",
+        "vi": "Vì thế nó không thể là thủ phạm của cơn đau hôm sau."
+      }
+    }
+  ],
+  "related": [
+    "why-muscles-cramp",
+    "how-tendons-pull",
+    "how-broken-bones-mend"
+  ],
+  "sources": [
+    {
+      "title": "Houston Methodist: Is lactic acid buildup really what causes muscle soreness?",
+      "url": "https://www.houstonmethodist.org/blog/articles/2021/oct/is-lactic-acid-buildup-really-what-causes-muscle-soreness-after-a-workout/"
+    },
+    {
+      "title": "Schwane 1983: Is lactic acid related to delayed-onset muscle soreness?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27409551/"
+    },
+    {
+      "title": "Jemni 2026: Rethinking delayed onset muscle soreness",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13627368/"
+    },
+    {
+      "title": "Murase 2010: Bradykinin and nerve growth factor in muscle soreness",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6632252/"
+    },
+    {
+      "title": "Lin 2017: Muscle damage in girls and women",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5760894/"
+    },
+    {
+      "title": "Cochrane: Stretching and muscle soreness",
+      "url": "https://www.cochrane.org/CD004577"
+    },
+    {
+      "title": "Cleveland Clinic: Rhabdomyolysis",
+      "url": "https://my.clevelandclinic.org/health/diseases/21184-rhabdomyolysis"
+    },
+    {
+      "title": "Wikipedia: Delayed onset muscle soreness",
+      "url": "https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "slug": "why-hearts-race-when-scared",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "💓",
+  "title": {
+    "en": "Why hearts race when we are scared",
+    "vi": "Vì sao tim đập nhanh khi sợ?"
+  },
+  "hook": {
+    "en": "Boom! A balloon bursts, and your heart gallops. What is it in such a hurry for?",
+    "vi": "Bùm! Quả bóng bay nổ, tim bạn phi như ngựa. Nó vội đi đâu thế?"
+  },
+  "search": {
+    "en": [
+      "heartbeat",
+      "fear",
+      "fright",
+      "adrenaline",
+      "pulse",
+      "nervous"
+    ],
+    "vi": [
+      "nhịp tim",
+      "hồi hộp",
+      "giật mình",
+      "adrenaline",
+      "lo lắng",
+      "sợ hãi"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a startled child. Next to a bursting balloon, the heart beats hard. Two small yellow glands above the kidneys send out yellow dots of adrenaline",
+      "vi": "Hình vẽ một em bé giật mình vì quả bóng bay nổ. Tim đập mạnh. Hai tuyến nhỏ màu vàng nằm trên hai quả thận thả ra những chấm vàng là adrenaline"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Something frightens you. Why does your heart beat faster?",
+      "vi": "Có gì đó làm bạn sợ. Vì sao tim đập nhanh hơn?"
+    },
+    "choices": [
+      {
+        "en": "It is trying to warm up your cold hands",
+        "vi": "Tim muốn sưởi ấm đôi tay lạnh"
+      },
+      {
+        "en": "It wants to make a noise",
+        "vi": "Tim muốn gây ra tiếng động"
+      },
+      {
+        "en": "It gets you ready to run",
+        "vi": "Tim giúp bạn sẵn sàng chạy"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Your muscles might need a lot of fuel in a moment. The heart sends it ahead with the blood.",
+      "vi": "Lát nữa cơ bắp có thể cần nhiều nhiên liệu. Tim bơm máu mang nhiên liệu đến trước."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Boom! A balloon bursts behind you. Your heart goes boom-boom-boom.\n\nYour body thinks: \"Danger! Maybe we have to run!\" So it gets ready, all by itself. Your heart pumps faster and sends more blood to your muscles. Now your legs could run really fast.\n\nThen you see that it was only a balloon. After a while, your heart calms down again.\n\nA racing heart feels strange. But it is your body trying to help you. Grown-ups know this feeling, too!",
+      "explorer": "It starts in your brain. When something looks or sounds dangerous, a signal shoots along your nerves to the heart: faster! It also goes to two small glands that sit on top of your kidneys like little hats. They squirt a messenger called adrenaline into your blood.\n\nAdrenaline wakes up the whole body. The heart beats harder and faster. The tubes in your lungs get wider, so you can take in more air. The liver gives out sugar, which is fuel for your muscles. You may get sweaty hands and a funny feeling in your stomach, too.\n\nAll this is so quick that you jump before you know what scared you.\n\nYour heart does the same when you are happy and excited, for example before a race or a birthday party. The body gets ready for something big. Whether that feels bad or good depends a lot on what you think is going on.",
+      "adult": "The researcher Walter Cannon gave this reaction its famous name more than 100 years ago: fight or flight. For an animal that meets a hungry lion, a second can decide everything. It is better to start the engine too often than once too late.\n\nThe heart is ruled by two sets of nerves. One works like the gas pedal of a car, the other like the brake. When you rest, the brake is always pressed a little. In a fright, the body lets go of the brake and steps on the gas. Adrenaline from the glands above the kidneys keeps the speed up.\n\nHow strong is the effect? Researchers in Portugal measured 31 skydivers. In the less experienced ones, the pulse rose from 102 beats a minute at rest to 157 around the jump. But those who had jumped many times reached about 150 as well. Their hearts had not learned to stay calm. They had probably learned to live with it.\n\nA pounding heart after a fright is normal and passes. The British health service says that a heart that suddenly feels strange is common and usually harmless. If it keeps coming back or lasts longer than a few minutes, a doctor should take a look. If it does not stop, or if there is chest pain, trouble breathing, fainting or feeling faint, call an emergency number at once.",
+      "deep_dive": "For a long time, adrenaline was the star of this story. But the first beats of a fright come too fast for a messenger that has to travel in the blood. They are the work of nerves that end directly at the heart's pacemaker, a small group of cells that sets the beat. The brake is the vagus nerve. The accelerator is a bundle of nerves from the spinal cord. Adrenaline comes a bit later and makes the effect last.\n\nAnd there may be a third player that nobody expected: bone. In 2019, a team of researchers reported that mice, rats and people quickly release a substance called osteocalcin from their bones after a stressful event. It seems to loosen the brake. Rats and mice without adrenal glands still showed the reaction, and so did patients whose glands no longer worked. The team thinks that a skeleton is not only for standing, but also for getting away. Other groups still have to test how important this is in daily life.\n\nWhat does a racing heart do to our feelings? In 2014, the researcher Alison Wood Brooks let adults sing karaoke, give speeches and solve math problems. Before that, some told themselves to calm down. Others said out loud: \"I am excited!\" The second group felt more excited and did better. The heart may beat just as fast. What changed was the story they told about it. These were adults with ordinary stage fright, however, not people in real danger or with a serious fear.\n\nThe alarm is made for short moments. If worries keep it ringing day after day, that is tiring for the whole body. Children who are often afraid, sleep badly or no longer want to do things they used to like should not have to handle that alone. An adult they trust can help, and so can a doctor. That is what they are there for."
+    },
+    "vi": {
+      "kids": "Bùm! Một quả bóng bay nổ sau lưng bạn. Tim bạn đập thình thịch, thình thịch.\n\nCơ thể bạn nghĩ: \"Nguy hiểm! Có khi phải chạy!\" Thế là nó tự chuẩn bị. Tim bơm nhanh hơn và đưa nhiều máu hơn đến cơ bắp. Bây giờ đôi chân bạn có thể chạy thật nhanh.\n\nRồi bạn thấy đó chỉ là quả bóng bay. Một lúc sau, tim lại dịu xuống.\n\nTim đập dồn dập thì cảm giác hơi lạ. Nhưng đó là cơ thể đang cố giúp bạn. Người lớn cũng biết cảm giác này đấy!",
+      "explorer": "Mọi chuyện bắt đầu từ não. Khi có gì đó trông hay nghe có vẻ nguy hiểm, một tín hiệu phóng theo dây thần kinh đến tim: nhanh lên! Tín hiệu cũng chạy đến hai tuyến nhỏ nằm trên hai quả thận như hai chiếc mũ tí hon. Chúng phun vào máu một chất đưa tin tên là adrenaline.\n\nAdrenaline đánh thức cả cơ thể. Tim đập mạnh và nhanh hơn. Các ống dẫn khí trong phổi mở rộng để bạn hít được nhiều không khí hơn. Gan thả đường ra làm nhiên liệu cho cơ bắp. Có khi tay bạn còn đổ mồ hôi và bụng thấy nôn nao.\n\nTất cả nhanh đến mức bạn nhảy dựng lên trước khi kịp biết điều gì làm mình sợ.\n\nTim cũng đập như thế khi bạn vui và háo hức, chẳng hạn trước một cuộc thi chạy hay một bữa tiệc sinh nhật. Cơ thể đang sẵn sàng cho một điều lớn lao. Cảm giác ấy dễ chịu hay khó chịu còn tùy nhiều vào việc bạn nghĩ chuyện gì đang diễn ra.",
+      "adult": "Hơn 100 năm trước, nhà nghiên cứu Walter Cannon đã đặt cho phản ứng này một cái tên nổi tiếng: chiến đấu hay bỏ chạy. Với một con vật gặp sư tử đói, một giây có thể quyết định tất cả. Thà nổ máy thừa nhiều lần còn hơn chậm một lần.\n\nTim chịu sự điều khiển của hai nhóm dây thần kinh. Một nhóm giống chân ga của ô tô, nhóm kia giống chân phanh. Khi bạn nghỉ ngơi, chân phanh luôn được nhấn nhẹ. Khi hoảng sợ, cơ thể nhả phanh và đạp ga. Adrenaline từ hai tuyến phía trên thận giúp giữ tốc độ ấy.\n\nTác dụng mạnh đến đâu? Các nhà nghiên cứu ở Bồ Đào Nha đã đo 31 người nhảy dù. Ở những người ít kinh nghiệm hơn, nhịp tim tăng từ 102 lần một phút lúc nghỉ lên 157 lần quanh lúc nhảy. Nhưng những người đã nhảy nhiều lần cũng lên đến khoảng 150. Tim họ không học được cách bình tĩnh. Có lẽ họ đã học được cách sống chung với nó.\n\nTim đập thình thịch sau khi giật mình là bình thường và sẽ qua đi. Cơ quan y tế Anh cho biết cảm giác tim đập khác lạ là chuyện hay gặp và thường vô hại. Nếu nó cứ quay lại hoặc kéo dài hơn vài phút, nên đi khám bác sĩ. Nếu nó không dừng, hoặc kèm theo đau ngực, khó thở, choáng váng hay ngất, hãy gọi cấp cứu ngay (ở Việt Nam là số 115).",
+      "deep_dive": "Trong một thời gian dài, adrenaline là ngôi sao của câu chuyện này. Nhưng những nhịp đập đầu tiên khi hoảng sợ đến quá nhanh so với một chất phải đi theo đường máu. Chúng là việc của những dây thần kinh nối thẳng đến bộ phận tạo nhịp của tim, một nhóm nhỏ tế bào giữ nhịp đập. Chân phanh là dây thần kinh phế vị. Chân ga là một bó dây thần kinh đi ra từ tủy sống. Adrenaline đến muộn hơn một chút và làm tác dụng kéo dài.\n\nVà có thể còn một nhân vật thứ ba không ai ngờ tới: xương. Năm 2019, một nhóm nghiên cứu cho biết chuột nhắt, chuột cống và người đều nhanh chóng thả từ xương ra một chất tên là osteocalcin sau một chuyện căng thẳng. Chất này dường như làm lỏng chân phanh. Những con chuột không có tuyến thượng thận vẫn phản ứng như vậy, và cả những bệnh nhân có tuyến này không còn hoạt động cũng thế. Nhóm nghiên cứu cho rằng bộ xương không chỉ để đứng, mà còn để chạy thoát. Các nhóm khác vẫn cần kiểm tra xem điều này quan trọng đến đâu trong đời sống hằng ngày.\n\nTim đập nhanh ảnh hưởng thế nào đến cảm xúc? Năm 2014, nhà nghiên cứu Alison Wood Brooks cho người lớn hát karaoke, phát biểu và giải toán. Trước đó, một số người tự nhủ phải bình tĩnh. Những người khác nói to: \"Tôi đang háo hức!\" Nhóm thứ hai thấy háo hức hơn và làm tốt hơn. Tim có thể vẫn đập nhanh như thế. Điều thay đổi là câu chuyện họ tự kể về nó. Tuy vậy, đây là những người lớn hồi hộp bình thường trước đám đông, không phải người đang gặp nguy hiểm thật hay mắc nỗi sợ nặng.\n\nChuông báo động này được tạo ra cho những khoảnh khắc ngắn. Nếu lo lắng làm nó reo hết ngày này sang ngày khác, cả cơ thể sẽ mệt mỏi. Những trẻ hay sợ hãi, ngủ không ngon hoặc không còn muốn làm những việc mình từng thích thì không nên phải tự xoay xở một mình. Một người lớn mà các em tin tưởng có thể giúp, và bác sĩ cũng vậy. Họ ở đó chính là để giúp."
+    }
+  },
+  "didYouKnow": {
+    "en": "Your heart also races when you are happy and excited. The body uses the same get-ready program for a party and for a fright.",
+    "vi": "Tim bạn cũng đập nhanh khi bạn vui và háo hức. Cơ thể chuẩn bị cho bữa tiệc cũng giống như khi bị giật mình."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "adrenaline",
+        "vi": "adrenaline"
+      },
+      "meaning": {
+        "en": "A messenger in the blood that wakes up your whole body.",
+        "vi": "Chất đưa tin trong máu, đánh thức cả cơ thể."
+      }
+    },
+    {
+      "term": {
+        "en": "pulse",
+        "vi": "nhịp tim"
+      },
+      "meaning": {
+        "en": "How many times your heart beats in a minute.",
+        "vi": "Số lần tim đập trong một phút."
+      }
+    },
+    {
+      "term": {
+        "en": "gland",
+        "vi": "tuyến"
+      },
+      "meaning": {
+        "en": "A small body part that makes messengers and other useful things.",
+        "vi": "Bộ phận nhỏ tạo ra chất đưa tin và những thứ có ích khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does the heart send more blood when you are scared?",
+        "vi": "Khi bạn sợ, tim đưa nhiều máu hơn đến đâu?"
+      },
+      "choices": [
+        {
+          "en": "To the muscles",
+          "vi": "Đến cơ bắp"
+        },
+        {
+          "en": "To the hair",
+          "vi": "Đến mái tóc"
+        },
+        {
+          "en": "To the fingernails",
+          "vi": "Đến móng tay"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Muscles need a lot of blood when you run.",
+        "vi": "Khi bạn chạy, cơ bắp cần rất nhiều máu."
+      }
+    },
+    {
+      "question": {
+        "en": "When does your heart race as well?",
+        "vi": "Tim bạn còn đập nhanh vào lúc nào nữa?"
+      },
+      "choices": [
+        {
+          "en": "When you are sound asleep",
+          "vi": "Khi bạn ngủ thật say"
+        },
+        {
+          "en": "When you are excited",
+          "vi": "Khi bạn háo hức"
+        },
+        {
+          "en": "When you read quietly",
+          "vi": "Khi bạn ngồi đọc yên lặng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Happy excitement also gets your body ready.",
+        "vi": "Niềm háo hức cũng làm cơ thể sẵn sàng."
+      }
+    }
+  ],
+  "related": [
+    "what-fear-does",
+    "how-breathing-calms-you",
+    "how-your-heart-works"
+  ],
+  "sources": [
+    {
+      "title": "Harvard Health: Understanding the stress response",
+      "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response"
+    },
+    {
+      "title": "NHS: Heart palpitations",
+      "url": "https://www.nhs.uk/conditions/heart-palpitations/"
+    },
+    {
+      "title": "NHS: Anxiety in children",
+      "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/"
+    },
+    {
+      "title": "Machado 2022: Heart rate of skydivers in the first jump of the day",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9099924/"
+    },
+    {
+      "title": "Berger 2019: Mediation of the acute stress response by the skeleton",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6834912/"
+    },
+    {
+      "title": "Brooks 2014: Reappraising pre-performance anxiety as excitement",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24364682/"
+    },
+    {
+      "title": "Wikipedia: Fight-or-flight response",
+      "url": "https://en.wikipedia.org/wiki/Fight-or-flight_response"
+    },
+    {
+      "title": "Wikipedia: Heart rate",
+      "url": "https://en.wikipedia.org/wiki/Heart_rate"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "slug": "how-the-wright-brothers-flew",
+  "category": "history",
+  "color": "sky",
+  "icon": "🛩️",
+  "title": {
+    "en": "How Did the Wright Brothers Fly?",
+    "vi": "Anh em nhà Wright đã bay thế nào?"
+  },
+  "hook": {
+    "en": "Two brothers dreamed of flying. On a windy beach in 1903 they were ready to try.",
+    "vi": "Hai anh em mơ được bay. Năm 1903, trên một bãi biển lộng gió, họ sẵn sàng thử sức."
+  },
+  "search": {
+    "en": [
+      "airplane",
+      "plane",
+      "aircraft",
+      "flight",
+      "Kitty Hawk",
+      "pilot",
+      "glider"
+    ],
+    "vi": [
+      "máy bay",
+      "tàu lượn",
+      "Orville",
+      "Wilbur",
+      "Kitty Hawk",
+      "phi công",
+      "chuyến bay"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Old photo of a sandy beach: the Wright brothers' airplane with two long wings has just left the ground, one man lies on the lower wing and another stands beside it",
+      "vi": "Ảnh cổ chụp bãi cát: chiếc máy bay hai tầng cánh của anh em Wright vừa rời mặt đất, một người nằm trên cánh dưới, một người đứng bên cạnh"
+    },
+    "credit": "John T. Daniels",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "How long did the very first flight on December 17, 1903 last?",
+      "vi": "Chuyến bay đầu tiên ngày 17 tháng 12 năm 1903 kéo dài bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "A whole morning",
+        "vi": "Cả một buổi sáng"
+      },
+      {
+        "en": "About half an hour",
+        "vi": "Chừng nửa tiếng"
+      },
+      {
+        "en": "Only 12 seconds",
+        "vi": "Chỉ 12 giây"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It was tiny, but the airplane lifted off by its own power and was steered by a person.",
+      "vi": "Ngắn thế thôi, nhưng máy bay tự cất cánh bằng sức máy và có người lái."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Wilbur and Orville Wright were brothers. They repaired and built bicycles. But they dreamed of flying!\n\nFirst they flew a kite. Then they built gliders, which are planes without an engine. They practiced on a windy, sandy beach. Often things went wrong, and they tried again.\n\nOn December 17, 1903, their airplane had an engine. Orville lay down flat on the wing. The machine rolled, lifted off and flew! After 12 seconds it landed on the sand. They flew three more times that morning.",
+      "explorer": "Other people had built wings before, and some had strong engines too. What did the Wright brothers do differently? They wanted to learn how to steer first.\n\nWilbur watched birds and noticed that they twist the tips of their wings to tilt to one side. So the brothers built wings that could be twisted with cables. The pilot lay on his stomach and moved them with his hips.\n\nThey tested their gliders at Kitty Hawk, where the wind is strong and the sand is soft. When the wings lifted less than expected, they built a wooden box with a fan, a wind tunnel, and tried out small model wings.\n\nOn December 17, 1903, Orville flew 36 meters in 12 seconds. The fourth flight that day, with Wilbur, was 260 meters long. Then a gust rolled the empty plane over, and it never flew again.",
+      "adult": "The brothers had no university degree and no rich sponsor. They paid for their experiments with their bicycle shop. What they had was a method.\n\nThey split the riddle into parts: wings, engine and control. Others had begun with the engine. The Wrights thought control was the part that was missing. The pioneer Otto Lilienthal had steered his gliders by shifting his body, and in 1896 he died after a fall. So they needed something better.\n\nThey solved it step by step: a kite in 1899, then three gliders. In 1901 the wings gave much less lift than the known tables promised. In their wind tunnel they measured many small wings with balances they had made themselves. The glider of 1902 made hundreds of flights.\n\nNo engine maker they asked could deliver one light enough. Their mechanic Charles Taylor built one in about six weeks. The propellers were their cleverest idea. A propeller, they thought, is really a wing that turns.\n\nKatharine, their sister, ran much of the business at home while they were away. Later, when the brothers showed their airplane in Europe, she became famous there too.",
+      "deep_dive": "Were they really the first? It depends on what you count. People had flown in balloons since 1783. Lilienthal had glided about two thousand times. Clément Ader said that he had made a short hop with a steam engine in 1890, but he could not steer. For NASA, the morning at Kitty Hawk was the first time that a machine heavier than air, with an engine, kept flying and could be controlled. In Brazil many people honor Alberto Santos-Dumont instead. In 1906 he flew in front of a crowd in Paris, and his plane took off on wheels, while the Flyer had started from a rail on the ground.\n\nThe Flyer was difficult to fly. Its elevator was in front, and the machine reacted nervously, so that it rose and sank like a boat in waves. A strong headwind helped it take off. Seen from the air around it, it was much faster than seen from the ground: on the first flight it moved over the sand at only about 11 kilometers an hour.\n\nThe next two years were almost more important than that morning. On a meadow near Dayton the brothers learned to fly curves. In October 1905 Wilbur stayed in the air for almost 40 minutes. Yet few people believed it, partly because the brothers kept their machine secret while they waited for a patent and a buyer. Only in 1908, when Wilbur flew in France, did the doubters fall silent.\n\nThe same year brought a sad day. A propeller broke while Orville was flying with an army officer, Thomas Selfridge. Selfridge died, and Orville was badly hurt. Flying became safer because people studied each accident closely.\n\nThe famous photo was taken by John T. Daniels, a member of the lifesaving crew on the beach. Orville had set up the camera, and Daniels only had to squeeze a rubber bulb. Often it is said that he had never used a camera before."
+    },
+    "vi": {
+      "kids": "Wilbur và Orville Wright là hai anh em. Họ sửa và đóng xe đạp. Nhưng họ mơ được bay!\n\nĐầu tiên, họ thả một chiếc diều. Rồi họ đóng tàu lượn, tức là máy bay không có động cơ. Họ tập ở một bãi cát lộng gió. Nhiều lần bị hỏng, họ lại làm lại.\n\nNgày 17 tháng 12 năm 1903, máy bay của họ đã có động cơ. Orville nằm sấp trên cánh. Máy chạy, nhấc lên và bay! Sau 12 giây, nó đáp xuống cát. Sáng hôm ấy họ còn bay thêm ba lần nữa.",
+      "explorer": "Trước đó đã có người làm ra cánh, có người còn có động cơ rất khỏe. Vậy anh em nhà Wright làm khác ở chỗ nào? Họ muốn học cách lái trước đã.\n\nWilbur ngắm chim bay và thấy chúng vặn đầu cánh để nghiêng mình. Thế là hai anh em làm đôi cánh có thể vặn được bằng dây cáp. Người lái nằm sấp và dùng hông để điều khiển.\n\nHọ thử tàu lượn ở Kitty Hawk, nơi gió mạnh và cát mềm. Khi cánh nâng yếu hơn dự tính, họ đóng một chiếc hộp gỗ có quạt thổi, gọi là hầm gió, để thử những mẫu cánh nhỏ.\n\nNgày 17 tháng 12 năm 1903, Orville bay được 36 mét trong 12 giây. Chuyến thứ tư trong ngày, do Wilbur lái, dài gần 260 mét. Sau đó một cơn gió giật lật nhào chiếc máy bay đang để không, và nó không bao giờ bay lại nữa.\n\nBạn thử chạy 36 mét xem. Có khi bạn còn về đích nhanh hơn chuyến bay đầu tiên ấy!",
+      "adult": "Hai anh em không có bằng đại học, cũng chẳng có nhà tài trợ giàu có. Tiền thử nghiệm lấy từ cửa hàng xe đạp. Cái họ có là phương pháp.\n\nHọ chia bài toán thành từng phần: cánh, động cơ và điều khiển. Người khác bắt đầu từ động cơ. Anh em Wright thì cho rằng thứ còn thiếu là điều khiển. Người đi trước là Otto Lilienthal lái tàu lượn bằng cách nghiêng người, và năm 1896 ông qua đời sau một cú rơi. Vậy phải có cách tốt hơn.\n\nHọ đi từng bước: một chiếc diều năm 1899, rồi ba chiếc tàu lượn. Năm 1901, lực nâng của cánh thấp hơn hẳn con số trong các bảng tính có sẵn. Trong hầm gió, họ dùng những chiếc cân tự chế để đo rất nhiều mẫu cánh nhỏ. Chiếc tàu lượn năm 1902 bay được hàng trăm lần.\n\nHọ hỏi mấy hãng động cơ, nhưng không hãng nào có loại đủ nhẹ. Người thợ máy Charles Taylor đã tự làm một chiếc trong khoảng sáu tuần. Ý tưởng tài tình nhất nằm ở cánh quạt. Họ nghĩ: cánh quạt thật ra là một chiếc cánh biết quay.\n\nỞ nhà, cô em gái Katharine lo nhiều việc của cửa hàng khi hai anh đi vắng. Về sau, khi hai anh em bay biểu diễn ở châu Âu, cô cũng nổi tiếng theo.\n\nCâu chuyện của họ là một bài học về cách làm khoa học: chia nhỏ vấn đề, đo đạc, rồi mới thử thật.",
+      "deep_dive": "Họ có thật sự là người đầu tiên không? Điều đó tùy vào cách ta tính. Con người đã bay bằng khí cầu từ năm 1783. Lilienthal đã lượn khoảng hai nghìn lần. Clément Ader kể rằng năm 1890 ông đã nhấc máy bay lên được một quãng ngắn bằng động cơ hơi nước, nhưng không lái được. NASA mô tả buổi sáng ở Kitty Hawk là lần đầu tiên một máy nặng hơn không khí, có động cơ, bay được liên tục và có điều khiển. Còn ở Brazil, nhiều người tôn vinh Alberto Santos-Dumont. Năm 1906, ông bay trước đám đông ở Paris, và máy bay của ông cất cánh bằng bánh xe, trong khi chiếc Flyer xuất phát từ một thanh ray đặt trên mặt đất.\n\nChiếc Flyer rất khó lái. Bánh lái độ cao nằm ở phía trước, máy phản ứng quá nhạy nên cứ nhấp nhô như thuyền gặp sóng. Gió ngược mạnh giúp nó cất cánh. So với không khí quanh nó, máy bay khá nhanh, nhưng so với mặt đất thì chậm: ở chuyến đầu, nó chỉ lướt trên bãi cát với tốc độ khoảng 11 km/h.\n\nHai năm sau đó gần như còn quan trọng hơn cả buổi sáng ấy. Trên một đồng cỏ gần Dayton, hai anh em học cách bay vòng. Tháng 10 năm 1905, Wilbur ở trên không gần 40 phút. Nhưng ít người tin, một phần vì họ giữ kín cỗ máy trong lúc chờ bằng sáng chế và người mua. Mãi đến năm 1908, khi Wilbur bay ở Pháp, những người nghi ngờ mới chịu im lặng.\n\nCũng năm ấy có một ngày buồn. Một cánh quạt bị gãy khi Orville đang bay cùng sĩ quan Thomas Selfridge. Selfridge qua đời, còn Orville bị thương nặng. Bay trở nên an toàn hơn là nhờ người ta nghiên cứu kỹ từng tai nạn.\n\nBức ảnh nổi tiếng do John T. Daniels chụp. Ông thuộc đội cứu nạn trên bãi biển. Orville đã đặt sẵn máy ảnh, Daniels chỉ việc bóp quả bóng cao su. Người ta hay kể rằng trước đó ông chưa từng cầm máy ảnh.\n\nBạn cũng có thể làm như hai anh em: gấp vài chiếc máy bay giấy, mỗi lần chỉ đổi một chi tiết, rồi ghi lại chiếc nào bay xa nhất."
+    }
+  },
+  "didYouKnow": {
+    "en": "The brothers got a flying toy with a rubber band from their father when they were boys. They built bigger copies of it!",
+    "vi": "Hồi nhỏ, hai anh em được bố cho một món đồ chơi bay chạy bằng dây chun. Họ còn tự làm những chiếc lớn hơn!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "glider",
+        "vi": "tàu lượn"
+      },
+      "meaning": {
+        "en": "A plane that flies without an engine.",
+        "vi": "Máy bay bay được mà không cần động cơ."
+      }
+    },
+    {
+      "term": {
+        "en": "engine",
+        "vi": "động cơ"
+      },
+      "meaning": {
+        "en": "The part that gives a machine its power.",
+        "vi": "Bộ phận tạo sức mạnh cho máy."
+      }
+    },
+    {
+      "term": {
+        "en": "wind tunnel",
+        "vi": "hầm gió"
+      },
+      "meaning": {
+        "en": "A box or tube with blowing air for testing wings.",
+        "vi": "Hộp hoặc ống có gió thổi để thử cánh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the Wright brothers build and repair for a living?",
+        "vi": "Anh em nhà Wright kiếm sống bằng nghề đóng và sửa thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "Pianos",
+          "vi": "Đàn dương cầm"
+        },
+        {
+          "en": "Bicycles",
+          "vi": "Xe đạp"
+        },
+        {
+          "en": "Submarines",
+          "vi": "Tàu ngầm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The money from their bicycle shop paid for their experiments.",
+        "vi": "Tiền từ cửa hàng xe đạp giúp họ làm thí nghiệm."
+      }
+    },
+    {
+      "question": {
+        "en": "How did Orville fly on the first flight?",
+        "vi": "Trong chuyến bay đầu tiên, Orville ở tư thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Lying on the wing",
+          "vi": "Nằm sấp trên cánh"
+        },
+        {
+          "en": "Sitting on a horse",
+          "vi": "Ngồi trên lưng ngựa"
+        },
+        {
+          "en": "Hanging from a balloon",
+          "vi": "Treo dưới quả bóng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Lying flat, he offered less resistance to the wind.",
+        "vi": "Nằm sấp thì người ít cản gió hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-airplanes-stay-up",
+    "how-kites-fly",
+    "how-zeppelins-flew",
+    "how-ingenuity-flew-on-mars"
+  ],
+  "sources": [
+    {
+      "title": "National Air and Space Museum: 1903 Wright Flyer",
+      "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000"
+    },
+    {
+      "title": "NASA: 115 Years Ago, Wright Brothers Make History at Kitty Hawk",
+      "url": "https://www.nasa.gov/history/115-years-ago-wright-brothers-make-history-at-kitty-hawk/"
+    },
+    {
+      "title": "Wikipedia: Wright brothers",
+      "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+    },
+    {
+      "title": "Wikipedia: Wright Flyer",
+      "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+    },
+    {
+      "title": "Wikipedia: Alberto Santos-Dumont",
+      "url": "https://en.wikipedia.org/wiki/Alberto_Santos-Dumont"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "slug": "how-the-telegraph-worked",
+  "category": "history",
+  "color": "sky",
+  "icon": "⚡",
+  "title": {
+    "en": "How Did the Telegraph Work?",
+    "vi": "Điện báo hoạt động như thế nào?"
+  },
+  "hook": {
+    "en": "Before 1858 news needed about ten days to cross the ocean. Then came a very long wire.",
+    "vi": "Trước năm 1858, tin tức mất chừng mười ngày để vượt đại dương. Rồi một sợi dây ra đời."
+  },
+  "search": {
+    "en": [
+      "telegram",
+      "message",
+      "wire",
+      "cable",
+      "electricity",
+      "Atlantic",
+      "news"
+    ],
+    "vi": [
+      "bức điện",
+      "tin nhắn",
+      "dây điện",
+      "cáp ngầm",
+      "Đại Tây Dương",
+      "đánh dây thép"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Old print of a telegraph machine by Wheatstone: a wooden box with a crank and a round dial with letters, numbers and little buttons around it",
+      "vi": "Bức in xưa vẽ máy điện báo của Wheatstone: hộp gỗ có tay quay và mặt tròn ghi chữ cái, chữ số, xung quanh là những nút bấm nhỏ"
+    },
+    "credit": "Wellcome Collection",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Components_of_the_electromechanical_telegraph_network._Proce_Wellcome_V0025510.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In France, around 1794, news raced from Paris to Lille in minutes, without electricity. How?",
+      "vi": "Khoảng năm 1794, tin từ Paris đến Lille chỉ mất vài phút mà không cần điện. Bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "People shouted through giant pipes",
+        "vi": "Người ta hét qua những ống khổng lồ"
+      },
+      {
+        "en": "Trained parrots carried it",
+        "vi": "Vẹt được huấn luyện mang tin đi"
+      },
+      {
+        "en": "Towers waved wooden arms",
+        "vi": "Các tòa tháp vẫy cánh tay gỗ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Each tower copied the signs of the one before. It worked only when people could see well.",
+      "vi": "Tháp sau làm theo dấu hiệu của tháp trước. Cách này chỉ dùng được khi trời quang."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Today a message flies around the world in a second. Long ago, a rider on a horse had to bring it.\n\nThen people found out that electricity runs through a wire, very, very fast! They stretched wires from town to town. At one end somebody pressed a key. At the other end a needle moved or something clicked.\n\nThe clicks did not say words. They were a code. A helper turned them into letters and wrote them on paper. That was a telegram!",
+      "explorer": "A telegraph is really a long switch. When the key is pressed, electricity flows through the wire. At the far end the current makes a piece of iron magnetic for a moment. The magnet pulls a small lever, and it clicks.\n\nIn Britain, William Cooke and Charles Wheatstone used needles that pointed to letters. Their telegraph worked beside a railway from 1838. In America, Samuel Morse and Alfred Vail sent short and long signals. On May 24, 1844, a famous message ran from Washington to Baltimore, 61 kilometers away.\n\nSoon ships laid cables on the sea floor. In 1858 one crossed the Atlantic Ocean. Queen Victoria sent greetings to the American president. Her 98 words needed about 16 hours! After three weeks the cable was dead. Only in 1866 did a better one last.",
+      "adult": "The idea was older than the machine. In 1774 a scientist in Geneva sent signals between two rooms with a separate wire for every letter. Another inventor let bubbles rise in glass tubes to show the letters. It worked, but who would pay for twenty-six wires between two cities?\n\nThe solution was to use fewer wires and a cleverer code. Cooke and Wheatstone's first instrument had five needles. Anyone who could read could use it, but it needed many wires, and their insulation failed. Later a single needle had to do. In the end a single wire was enough, because the ground itself can carry the current back.\n\nThe telegraph and the railway grew up together. Wires ran along the tracks, and stations could tell each other whether the line was clear. In 1845 it helped to catch a man wanted for murder. He was sitting in a train to London, but his description was faster than he was.\n\nBorders were harder to cross than rivers. In Strasbourg in 1852, a French clerk wrote each telegram on a form and handed it across the table to a German colleague, who translated it and sent it on. In 1865 twenty states agreed on common rules in Paris. Their union still exists and today deals with radio, satellites and the internet.",
+      "deep_dive": "A cable under the ocean is much harder than a wire on poles. Salt water surrounds it, and the cable behaves like a long, narrow container that has to be filled with charge and emptied again for each signal. A short, sharp pulse goes in, and a faint, slow swelling comes out. That is why the cable of 1858, when it worked badly, needed about two minutes for a single letter.\n\nTwo men quarreled about the cure. Wildman Whitehouse, a doctor who had taught himself electricity, wanted to push harder and used very high voltage. The physicist William Thomson wanted to listen better. He built an instrument in which a tiny mirror with a magnet turned and threw a spot of light on a scale. Even the weakest current could then be seen. The high voltage is thought to have finished off the cable, although it had been badly made and stored as well. New York had celebrated with a hundred cannon shots. Three weeks later there was silence.\n\nThe cable of 1866, laid by the giant ship Great Eastern, carried eight words a minute and kept working. A letter by ship had needed about twelve days from London to New York. Now prices and news traveled in minutes. This changed trade, newspapers, diplomacy and war. Colonial powers used the wires as well, to rule distant countries more tightly.\n\nWhat happened to the telegraph? Telephones, radio and the internet took over its work piece by piece. Yet the principle remained. Each email is chopped into on and off signals, and nearly all data between the continents still travels through cables on the sea floor. They carry light instead of electric current. The dream of 1858 is not dead. It has only become a great deal faster."
+    },
+    "vi": {
+      "kids": "Ngày nay, một tin nhắn bay vòng quanh thế giới chỉ trong một giây. Ngày xưa, phải có người cưỡi ngựa mang tin đi.\n\nRồi người ta phát hiện ra dòng điện chạy trong dây dẫn, nhanh ơi là nhanh! Họ kéo dây từ thành phố này sang thành phố khác. Ở đầu này, một người bấm phím. Ở đầu kia, cây kim nhúc nhích hoặc có tiếng lách cách.\n\nTiếng lách cách ấy không phải lời nói mà là những dấu hiệu. Có người dịch chúng thành chữ rồi chép ra giấy. Đó là một bức điện báo!",
+      "explorer": "Điện báo thật ra giống một cái công tắc có sợi dây rất dài. Khi bấm phím, dòng điện chạy qua dây. Ở đầu bên kia, dòng điện làm một miếng sắt trở thành nam châm trong chốc lát. Nam châm hút cái cần nhỏ, thế là có tiếng \"tách\".\n\nỞ Anh, William Cooke và Charles Wheatstone dùng những cây kim chỉ vào chữ cái. Máy của họ hoạt động dọc một tuyến đường sắt từ năm 1838. Ở Mỹ, Samuel Morse và Alfred Vail gửi những tín hiệu ngắn và dài. Ngày 24 tháng 5 năm 1844, một bức điện nổi tiếng được gửi từ Washington đến Baltimore, cách nhau 61 cây số.\n\nChẳng bao lâu, tàu thủy đã rải cáp dưới đáy biển. Năm 1858, một sợi cáp vượt Đại Tây Dương. Nữ hoàng Victoria gửi lời chúc đến tổng thống Mỹ. Bức điện 98 từ ấy mất khoảng 16 giờ! Sau ba tuần, sợi cáp hỏng hẳn. Mãi đến năm 1866 mới có sợi cáp tốt hơn, dùng được lâu.\n\nỞ nước ta, đường dây điện báo đầu tiên nối Sài Gòn với Biên Hòa từ năm 1862.",
+      "adult": "Ý tưởng có trước cỗ máy khá lâu. Năm 1774, một nhà khoa học ở Geneva truyền được tín hiệu giữa hai căn phòng, mỗi chữ cái dùng riêng một sợi dây. Một người khác thì cho bọt khí nổi lên trong các ống thủy tinh để báo chữ. Cách ấy dùng được, nhưng ai chịu bỏ tiền kéo hai mươi sáu sợi dây giữa hai thành phố?\n\nLời giải là bớt dây đi và nghĩ ra mã khéo hơn. Chiếc máy đầu tiên của Cooke và Wheatstone có năm cây kim. Ai biết đọc cũng dùng được, nhưng nó cần nhiều dây, mà lớp cách điện thì mau hỏng. Về sau chỉ còn một cây kim. Rốt cuộc, mỗi đường chỉ cần một sợi dây, vì dòng điện có thể trở về qua mặt đất.\n\nĐiện báo và đường sắt lớn lên cùng nhau. Dây chạy dọc đường ray, và các ga báo cho nhau biết đường có trống không. Năm 1845, nhờ điện báo mà người ta bắt được một kẻ bị truy nã vì tội giết người. Hắn đang ngồi trên tàu đi London, nhưng lời mô tả hình dáng hắn còn đến nơi sớm hơn.\n\nỞ Nam Kỳ, người Pháp khánh thành đường dây Sài Gòn đi Biên Hòa ngày 27 tháng 3 năm 1862. Bức điện đầu tiên đến nơi sau hai phút. Họ kéo dây trước hết là để điều quân, giữa lúc nghĩa quân Trương Định, Nguyễn Trung Trực đang nổi dậy. Về sau dân ta gọi bưu điện là \"nhà dây thép\".\n\nVượt biên giới còn khó hơn vượt sông. Năm 1865, hai mươi nước họp ở Paris để thống nhất quy định chung. Tổ chức ấy đến nay vẫn còn, lo cả việc vô tuyến, vệ tinh và mạng internet.",
+      "deep_dive": "Cáp dưới đại dương khó làm hơn dây trên cột rất nhiều. Nước mặn bao quanh nó, và sợi cáp giống như một bình chứa vừa dài vừa hẹp, mỗi tín hiệu lại phải nạp đầy điện tích rồi xả ra. Một xung ngắn và gọn đi vào, ở đầu kia chỉ còn một gợn yếu ớt, chậm chạp. Vì thế, những lúc chạy kém, sợi cáp năm 1858 cần khoảng hai phút cho một chữ cái.\n\nCó hai người tranh cãi về cách chữa. Wildman Whitehouse, một bác sĩ tự học về điện, muốn đẩy mạnh hơn nên dùng điện áp rất cao. Nhà vật lý William Thomson thì muốn lắng nghe tinh hơn. Ông làm một dụng cụ có tấm gương tí hon gắn nam châm. Khi có dòng điện, gương xoay và hắt một đốm sáng lên thang đo. Nhờ vậy, dòng điện yếu đến đâu cũng nhìn thấy được. Nhiều người cho rằng chính điện áp cao đã làm hỏng sợi cáp, dù bản thân nó cũng được chế tạo và cất giữ rất ẩu. New York đã bắn một trăm phát đại bác ăn mừng. Ba tuần sau, tất cả im lặng.\n\nSợi cáp năm 1866 do con tàu khổng lồ Great Eastern rải xuống truyền được tám từ mỗi phút và dùng được lâu dài. Trước đó, một lá thư đi tàu thủy từ London đến New York mất chừng mười hai ngày. Giờ đây giá cả và tin tức chỉ mất vài phút. Thương mại, báo chí, ngoại giao và cả chiến tranh đều thay đổi theo.\n\nCác nước đi chiếm thuộc địa cũng dùng dây điện báo để cai trị chặt hơn. Năm 1871, người Pháp đặt cáp ngầm từ Vũng Tàu đến Singapore, và cuối tháng 7 năm ấy, Sài Gòn trao đổi bức điện đầu tiên với nước Pháp. Trong vòng mười năm, 6.600 cây số dây đã được mắc ở miền Nam.\n\nRồi điện báo đi đâu mất? Điện thoại, vô tuyến và internet lần lượt làm thay việc của nó. Nhưng nguyên lý thì còn nguyên. Mỗi thư điện tử đều được cắt thành những tín hiệu có và không, và gần như toàn bộ dữ liệu giữa các châu lục vẫn đi qua cáp dưới đáy biển. Chỉ khác là trong cáp ngày nay có ánh sáng chạy thay cho dòng điện. Giấc mơ năm 1858 không chết. Nó chỉ chạy nhanh hơn rất nhiều."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1858 a queen sent a telegram of 98 words across the ocean. It took about 16 hours, because work on the cable interrupted it. Sent back as a check, the same words took only 67 minutes!",
+    "vi": "Năm 1858, một nữ hoàng gửi bức điện 98 từ qua đại dương. Phải mất khoảng 16 giờ, vì việc sửa cáp làm gián đoạn. Khi gửi ngược lại để kiểm tra, bức điện ấy chỉ mất 67 phút!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "telegram",
+        "vi": "bức điện"
+      },
+      "meaning": {
+        "en": "A short message sent by telegraph and written on paper.",
+        "vi": "Tin nhắn ngắn gửi bằng điện báo rồi chép ra giấy."
+      }
+    },
+    {
+      "term": {
+        "en": "cable",
+        "vi": "dây cáp"
+      },
+      "meaning": {
+        "en": "A thick, well-wrapped wire.",
+        "vi": "Sợi dây to được bọc kín bên ngoài."
+      }
+    },
+    {
+      "term": {
+        "en": "code",
+        "vi": "mã"
+      },
+      "meaning": {
+        "en": "Signs that stand for letters or words.",
+        "vi": "Những dấu hiệu thay cho chữ hoặc từ."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How did a message travel through the telegraph wire?",
+        "vi": "Tin nhắn chạy qua dây điện báo nhờ cái gì?"
+      },
+      "choices": [
+        {
+          "en": "With electricity",
+          "vi": "Nhờ dòng điện"
+        },
+        {
+          "en": "With water",
+          "vi": "Nhờ dòng nước"
+        },
+        {
+          "en": "With tiny wheels",
+          "vi": "Nhờ bánh xe tí hon"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Someone pressed a key, and the electricity raced through the wire.",
+        "vi": "Khi có người bấm phím, dòng điện chạy vụt qua dây."
+      }
+    },
+    {
+      "question": {
+        "en": "How long did the queen's telegram of 1858 take?",
+        "vi": "Bức điện của nữ hoàng năm 1858 mất bao lâu?"
+      },
+      "choices": [
+        {
+          "en": "About one second",
+          "vi": "Khoảng một giây"
+        },
+        {
+          "en": "About 16 hours",
+          "vi": "Khoảng 16 giờ"
+        },
+        {
+          "en": "About 100 years",
+          "vi": "Khoảng 100 năm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The signals were weak, and work on the cable interrupted them for hours.",
+        "vi": "Tín hiệu rất yếu, lại bị gián đoạn nhiều giờ vì việc sửa cáp."
+      }
+    }
+  ],
+  "related": [
+    "how-morse-code-works",
+    "how-the-telephone-began",
+    "what-is-a-geomagnetic-storm",
+    "how-trains-began"
+  ],
+  "sources": [
+    {
+      "title": "International Telecommunication Union: Overview of ITU's History",
+      "url": "https://www.itu.int/en/history/Pages/ITUsHistory.aspx"
+    },
+    {
+      "title": "International Telecommunication Union: Pre-1865 International Telegraph Agreements",
+      "url": "https://www.itu.int/en/history/Pages/Pre1865Agreements.aspx"
+    },
+    {
+      "title": "Thời báo Kinh tế Sài Gòn: Nhà dây thép ngày ấy",
+      "url": "https://thesaigontimes.vn/nha-day-thep-ngay-ay/"
+    },
+    {
+      "title": "Cambridge University Press: Wildman Whitehouse, William Thomson, and the First Atlantic Cable",
+      "url": "https://www.cambridge.org/core/product/28CC0EE56CCC49F8170F92A364BBBEF9/core-reader"
+    },
+    {
+      "title": "Science Museum: Sending messages across the Atlantic",
+      "url": "https://blog.sciencemuseum.org.uk/sending-messages-across-the-atlantic-156-years-on-from-the-first-transatlantic-cable"
+    },
+    {
+      "title": "Wikipedia: Electrical telegraph",
+      "url": "https://en.wikipedia.org/wiki/Electrical_telegraph"
+    },
+    {
+      "title": "Wikipedia: Transatlantic telegraph cable",
+      "url": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable"
+    },
+    {
+      "title": "Wikipedia: Optical telegraph",
+      "url": "https://en.wikipedia.org/wiki/Optical_telegraph"
+    }
+  ]
+}

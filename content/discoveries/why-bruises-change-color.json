@@ -1,0 +1,200 @@
+{
+  "slug": "why-bruises-change-color",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "🟣",
+  "title": {
+    "en": "Why bruises change color",
+    "vi": "Vì sao vết bầm đổi màu?"
+  },
+  "hook": {
+    "en": "Bump! Now your knee has a rainbow, and it paints itself a new color every few days.",
+    "vi": "Cốp! Đầu gối bạn có hẳn một cầu vồng, cứ vài ngày lại tự tô màu mới."
+  },
+  "search": {
+    "en": [
+      "blue mark",
+      "black eye",
+      "knee",
+      "blood",
+      "fall",
+      "purple",
+      "bump"
+    ],
+    "vi": [
+      "bầm tím",
+      "đầu gối",
+      "máu",
+      "té ngã",
+      "màu tím",
+      "bị va đập",
+      "thâm"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of two knees in shorts. One has a bruise with purple, green and yellow rings. Beside it, four dots show red, purple, green and yellow.",
+      "vi": "Hình vẽ hai đầu gối dưới chiếc quần đùi. Một bên có vết bầm với các vòng tím, xanh lá và vàng. Bên cạnh là bốn chấm tròn màu đỏ, tím, xanh lá và vàng."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A bruise turns green. What is going on under the skin?",
+      "vi": "Vết bầm chuyển sang màu xanh lá. Dưới da đang có chuyện gì?"
+    },
+    "choices": [
+      {
+        "en": "The clean-up crew is at work",
+        "vi": "Đội dọn dẹp đang làm việc"
+      },
+      {
+        "en": "Grass got under the skin",
+        "vi": "Cỏ đã lọt vào dưới da"
+      },
+      {
+        "en": "The bruise is getting much worse",
+        "vi": "Vết bầm đang nặng hơn nhiều"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Your body takes the spilled blood apart. The leftovers are green first and then yellow.",
+      "vi": "Cơ thể đang tháo rời chỗ máu bị đổ ra. Phần còn lại có màu xanh lá rồi thành vàng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Ouch, you bumped your knee! Soon there is a dark spot. That is a bruise.\n\nTiny blood pipes under your skin have broken. A little blood has spilled out. It cannot get out through your skin, so you see it as a red, blue or purple spot.\n\nNow the clean-up crew arrives. Special cells eat the spilled blood. Bit by bit the spot turns green, then yellow. And one day it is gone.\n\nA cold cloth right after the bump feels good. If it hurts a lot, tell an adult.",
+      "explorer": "Blood is red because of a substance called hemoglobin, which carries oxygen. When you bump yourself hard, tiny blood vessels under the skin tear and blood leaks out. Within a day or two it looks blue, purple or almost black.\n\nThen white blood cells come to tidy up. They swallow the spilled blood and take the hemoglobin apart. First they make a green substance out of it, then a yellow one. Some iron is left, and that looks golden brown. Most bruises are gone after about two weeks. On dark skin you may see purple, dark brown or black instead of blue.\n\nWhat helps? Wrap something cold in a towel and hold it on the spot for up to 15 minutes. Put your leg up.\n\nShow it to an adult if it is very swollen, if you can't move properly, or if you get bruises and don't know why. And if somebody hurt you, tell an adult you trust. It is not your fault.",
+      "adult": "A bruise is a chemistry lab under the skin. The red hemoglobin that has leaked out is broken down in steps. The first product, biliverdin, is green. The next, bilirubin, is yellow. Iron stored on the spot adds a brown tone. It is the same yellow that colors the skin of many newborn babies with jaundice.\n\nAs a rough guide, a bruise is reddish at first and blue or purple after a day or two. After five to ten days it is green or yellow, and then light brown. But that is an average, not a timetable. Depth, place, skin tone and the force of the blow all play a part, and often several colors can be seen side by side.\n\nTreatment is simple: cold in a towel for up to 15 minutes at a time in the first two days, rest, and the leg or arm up.\n\nSee a doctor if a bruise has not gone after two weeks, if there is a lump or great pain, if a joint will not move, or if an eye is affected and you cannot see well. The same goes for bruises that appear often or without a reason. They may point to a problem with blood clotting.",
+      "deep_dive": "Can you read from the color how old a bruise is? Many books say so, and in court it can matter a great deal, for example when somebody has been hurt. So researchers have checked.\n\nIn 2005 a team went through everything that had been published on bruises in children. Out of 167 studies, just three were careful enough to use. The result was sobering. Green, yellow and brown were more common in older bruises, and red or blue in fresh ones. But any color could turn up at almost any time. Some studies saw yellow after one day, others only after two. When doctors guessed the age, fewer than four in ten were right to within a day.\n\nA few years later, experts who do this for a living were put to the test. Volunteers were given bruises on the upper arm with a small suction pump. Every day a photo was taken until nothing could be seen. Fifteen specialists then looked at 132 pictures without knowing the dates. Typically they were out by about 26 hours. They did best with bruises less than half a day old. Since the oldest bruise was only about nine days old, that is quite a lot.\n\nWhy is it so hard? The steps from red to green to yellow are fixed by chemistry, but their speed is not. It depends on how much blood there is, how deep it lies and how quickly cells arrive to clear it. In addition, the layers of skin above it act as a filter, and every skin has its own color.\n\nSo a bruise tells a true story, but not a precise one. It says: something broke here, and it is being repaired. What happened, and when, has to come from the person who has the bruise. That is one more reason to listen carefully when a child talks about it."
+    },
+    "vi": {
+      "kids": "Ái, bạn va đầu gối rồi! Một lúc sau, ở đó có một đốm sẫm màu. Đấy là vết bầm.\n\nNhững ống dẫn máu tí hon dưới da đã bị vỡ. Một ít máu tràn ra ngoài. Máu không chui qua da được, nên bạn thấy nó thành đốm đỏ, xanh hay tím.\n\nGiờ thì đội dọn dẹp tới. Những tế bào đặc biệt ăn hết chỗ máu đổ ra. Dần dần, đốm ấy chuyển sang xanh lá, rồi vàng. Và một ngày kia, nó biến mất.\n\nVừa va xong, áp chiếc khăn mát lên thì dễ chịu lắm. Nếu đau nhiều, bạn hãy nói với người lớn.",
+      "explorer": "Máu đỏ là nhờ một chất tên là huyết sắc tố, chất chuyên chở oxygen. Khi bạn va mạnh, các mạch máu li ti dưới da bị rách và máu rỉ ra. Chỉ sau một hai ngày, chỗ đó trông xanh, tím hoặc gần như đen.\n\nRồi các tế bào bạch cầu đến dọn dẹp. Chúng nuốt chỗ máu đổ ra và tháo rời huyết sắc tố. Đầu tiên chúng biến nó thành một chất màu xanh lá, sau đó thành một chất màu vàng. Còn lại một ít sắt, trông nâu vàng. Phần lớn vết bầm biến mất sau khoảng hai tuần. Trên da sẫm, bạn có thể thấy màu tím, nâu sẫm hay đen thay vì xanh.\n\nLàm gì cho đỡ? Bọc thứ gì đó lạnh vào khăn rồi áp lên chỗ đau, lâu nhất là 15 phút. Gác chân lên cao.\n\nHãy cho người lớn xem nếu chỗ đó sưng to, nếu bạn không cử động được như thường, hoặc nếu bạn cứ bị bầm mà không hiểu vì sao. Và nếu có ai làm bạn đau, hãy kể với một người lớn mà bạn tin cậy. Đó không phải lỗi của bạn.",
+      "adult": "Vết bầm là một phòng thí nghiệm hóa học nằm dưới da. Huyết sắc tố màu đỏ rỉ ra ngoài được phân hủy theo từng bước. Sản phẩm đầu tiên, biliverdin, có màu xanh lá. Chất tiếp theo, bilirubin, có màu vàng. Phần sắt cất lại tại chỗ thêm vào một sắc nâu. Đó cũng chính là màu vàng trên da nhiều em bé sơ sinh bị vàng da.\n\nNói đại khái thì vết bầm lúc đầu đỏ, sau một hai ngày thành xanh hoặc tím. Sau năm đến mười ngày, nó có màu xanh lá hay vàng, rồi nâu nhạt. Nhưng đó là mức trung bình, chứ không phải thời khóa biểu. Độ sâu, vị trí, màu da và lực va đập đều có ảnh hưởng, và ta thường thấy nhiều màu nằm cạnh nhau.\n\nCách chăm sóc rất đơn giản: trong hai ngày đầu, chườm lạnh qua lớp khăn, mỗi lần không quá 15 phút, nghỉ ngơi, kê cao tay hoặc chân.\n\nHãy đi khám nếu sau hai tuần vết bầm chưa hết, nếu có cục cứng hoặc đau dữ dội, nếu khớp không cử động được, hoặc nếu bầm ở mắt mà nhìn không rõ. Nếu vết bầm xuất hiện thường xuyên hay không rõ lý do thì cũng vậy. Chúng có thể báo hiệu trục trặc về đông máu.",
+      "deep_dive": "Nhìn màu có đoán được vết bầm đã bao lâu không? Nhiều cuốn sách nói là được, và trước tòa, chuyện này có khi rất hệ trọng, chẳng hạn khi có người bị đánh. Vì thế giới nghiên cứu đã kiểm tra.\n\nNăm 2005, một nhóm xem lại mọi công trình đã đăng về vết bầm ở trẻ em. Trong 167 nghiên cứu, chỉ có ba nghiên cứu đủ cẩn thận để dùng. Kết quả làm người ta phải tỉnh ra. Xanh lá, vàng và nâu hay gặp hơn ở vết bầm cũ, đỏ và xanh tím hay gặp ở vết mới. Nhưng màu nào cũng có thể xuất hiện vào gần như bất cứ lúc nào. Có nghiên cứu thấy màu vàng sau một ngày, có nghiên cứu phải sau hai ngày. Khi các bác sĩ đoán tuổi vết bầm, chưa đến bốn phần mười đoán đúng trong khoảng sai lệch một ngày.\n\nVài năm sau, đến lượt những chuyên gia làm nghề này được thử tài. Người ta dùng một máy hút nhỏ tạo vết bầm trên bắp tay của các tình nguyện viên. Ngày nào cũng chụp một tấm ảnh cho đến khi không còn thấy gì. Mười lăm chuyên gia xem 132 bức ảnh mà không biết ngày chụp. Họ thường đoán lệch khoảng 26 giờ. Họ đoán tốt nhất với những vết bầm chưa đầy nửa ngày. Vết bầm lâu nhất cũng chỉ chừng chín ngày, nên lệch như thế là khá nhiều.\n\nSao lại khó đến vậy? Các bước từ đỏ sang xanh lá rồi vàng thì do hóa học quy định, nhưng tốc độ thì không. Nó tùy vào lượng máu nhiều hay ít, nằm sâu đến đâu và các tế bào đến dọn nhanh hay chậm. Thêm nữa, các lớp da phía trên giống như một tấm kính lọc, mà mỗi làn da lại có màu riêng.\n\nVậy là vết bầm kể một câu chuyện thật, nhưng không chính xác từng chi tiết. Nó nói: ở đây có thứ bị vỡ, và đang được sửa. Còn chuyện gì đã xảy ra, vào lúc nào, thì phải nghe từ chính người mang vết bầm. Đó là thêm một lý do để lắng nghe thật kỹ khi một đứa trẻ kể về nó."
+    }
+  },
+  "didYouKnow": {
+    "en": "Even experts cannot tell exactly how old a bruise is just by looking at its color.",
+    "vi": "Ngay cả chuyên gia cũng không thể chỉ nhìn màu mà biết chính xác vết bầm đã bao lâu."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "blood vessel",
+        "vi": "mạch máu"
+      },
+      "meaning": {
+        "en": "A tiny pipe that carries blood around your body.",
+        "vi": "Ống nhỏ dẫn máu đi khắp cơ thể."
+      }
+    },
+    {
+      "term": {
+        "en": "hemoglobin",
+        "vi": "huyết sắc tố"
+      },
+      "meaning": {
+        "en": "The red substance in blood that carries oxygen.",
+        "vi": "Chất đỏ trong máu, chuyên chở oxygen."
+      }
+    },
+    {
+      "term": {
+        "en": "white blood cells",
+        "vi": "bạch cầu"
+      },
+      "meaning": {
+        "en": "Cells that fight germs and clean up.",
+        "vi": "Những tế bào chống vi trùng và dọn dẹp."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What breaks under your skin when you get a bruise?",
+        "vi": "Khi bạn bị bầm, thứ gì dưới da bị vỡ?"
+      },
+      "choices": [
+        {
+          "en": "A big bone in your knee",
+          "vi": "Khúc xương to ở đầu gối"
+        },
+        {
+          "en": "Tiny blood pipes",
+          "vi": "Những ống máu tí hon"
+        },
+        {
+          "en": "A drop of paint",
+          "vi": "Một giọt màu vẽ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A little blood spills out and shines through the skin.",
+        "vi": "Một ít máu tràn ra và hiện lên qua lớp da."
+      }
+    },
+    {
+      "question": {
+        "en": "Who cleans up the spilled blood?",
+        "vi": "Ai dọn chỗ máu bị đổ ra?"
+      },
+      "choices": [
+        {
+          "en": "Soap and water",
+          "vi": "Xà phòng và nước"
+        },
+        {
+          "en": "A very small spider",
+          "vi": "Một con nhện rất nhỏ"
+        },
+        {
+          "en": "Special cells",
+          "vi": "Những tế bào đặc biệt"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They eat it up bit by bit.",
+        "vi": "Chúng ăn dần từng chút một."
+      }
+    }
+  ],
+  "related": [
+    "how-cuts-heal",
+    "why-blood-is-red",
+    "how-white-blood-cells-fight",
+    "how-scars-form"
+  ],
+  "sources": [
+    {
+      "title": "Maguire and others 2005: Can you age bruises?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1720275/"
+    },
+    {
+      "title": "Pilling and others 2010: Experts guess the age of bruises",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20211455/"
+    },
+    {
+      "title": "Nemours KidsHealth: Bruises",
+      "url": "https://kidshealth.org/en/kids/bruise.html"
+    },
+    {
+      "title": "Cleveland Clinic: Bruises",
+      "url": "https://my.clevelandclinic.org/health/diseases/15235-bruises"
+    },
+    {
+      "title": "Vinmec: Yellow bruises (Vietnamese)",
+      "url": "https://www.vinmec.com/vie/bai-viet/xu-ly-vet-bam-vang-tren-da-vi"
+    },
+    {
+      "title": "Wikipedia: Bruise",
+      "url": "https://en.wikipedia.org/wiki/Bruise"
+    }
+  ]
+}
