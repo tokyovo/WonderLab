@@ -1,0 +1,206 @@
+{
+  "slug": "how-cold-is-space",
+  "category": "space",
+  "color": "ocean",
+  "icon": "🌡️",
+  "title": {
+    "en": "How Cold Is Space?",
+    "vi": "Vũ trụ lạnh đến mức nào?"
+  },
+  "hook": {
+    "en": "In movies, people out there turn to ice in a second. But is that right?",
+    "vi": "Trong phim, ai ra ngoài đó cũng hóa đá trong một giây. Có đúng thế không?"
+  },
+  "search": {
+    "en": [
+      "temperature",
+      "vacuum",
+      "minus 270 degrees",
+      "freezing",
+      "thermos",
+      "Moon crater",
+      "sunlight"
+    ],
+    "vi": [
+      "nhiệt độ",
+      "chân không",
+      "âm 270 độ",
+      "đóng băng",
+      "bình giữ nhiệt",
+      "ánh nắng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The space station against black space, with silvery modules, brown solar wings and two groups of long white panels",
+      "vi": "Trạm vũ trụ giữa nền trời đen, có các khoang màu bạc, cánh pin mặt trời màu nâu và hai cụm tấm dài màu trắng"
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss066e080360"
+  },
+  "guess": {
+    "question": {
+      "en": "The space station has long white panels on the outside. What are they for?",
+      "vi": "Bên ngoài trạm vũ trụ có những tấm dài màu trắng. Chúng dùng để làm gì?"
+    },
+    "choices": [
+      {
+        "en": "They catch falling stars",
+        "vi": "Để hứng sao băng"
+      },
+      {
+        "en": "They get rid of heat",
+        "vi": "Để thải bớt hơi nóng"
+      },
+      {
+        "en": "They keep the wind away",
+        "vi": "Để chắn gió vũ trụ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Machines and people make heat, and it does not leave by itself. The panels send it out into space.",
+      "vi": "Máy móc và con người tỏa nhiệt, mà nhiệt không tự thoát đi. Các tấm này đưa nhiệt ra ngoài vũ trụ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Far away from all the stars, it is terribly cold: about minus 270 degrees Celsius!\n\nBut near the Earth, the Sun is shining. In the sunlight, things get hotter than boiling water. In the shade, they get icy.\n\nAnd here is the funny part. In space, warm things cool down slowly! There is almost no air to carry the heat away. It is like in a thermos bottle that keeps your cocoa warm.\n\nThat is why the space station can easily get too hot. It has big white panels that send the heat away.",
+      "explorer": "On the Earth, a cold wind steals your heat. Air touches your skin, warms up and drifts away, and new cold air follows. In space there is no wind and almost no air. Heat can leave in only one way: as invisible rays, the kind you feel coming from a warm stove.\n\nThat takes time. So nobody would turn to ice in a second out there. Without a suit, the missing air would be the danger, and it would be deadly long before the cold.\n\nThe people who build spacecraft often have a different worry: how do we get rid of the heat? On the space station, computers, lamps and people warm things up all the time. Pipes filled with ammonia collect this heat and carry it to the white panels outside. The panels can turn, so that they do not get too much sunshine.",
+      "adult": "Strictly speaking, empty space has no temperature. Temperature describes how strongly tiny particles jiggle, and where there are no particles, nothing jiggles. What does have a temperature is a thing that you put there: a stone, a glove, a space station. It keeps warming up or cooling down until it takes in as much radiation as it gives off.\n\nSo everything depends on the place. Our Moon shows this best, because it is as far from the Sun as we are but has no air to even things out. Near its equator, the ground reaches about 120 degrees Celsius at noon. At the bottom of Hermite, a crater near the north pole, the Sun never shines. There, a NASA probe measured minus 249 degrees in 2009. According to NASA, no colder place has been measured in the solar system.\n\nEngineers use this for their own purposes. Shiny foil throws sunlight back. White surfaces take in little light but give off heat well. The station's main cooling system can get rid of 70 kilowatts, as much as several dozen electric heaters give off. Its ammonia must not get too cold, however, because it freezes at minus 77 degrees. So there are heaters in the cooling system, too!\n\nWhoever asks how cold space is should therefore ask back: in the sunshine or in the shade?",
+      "deep_dive": "Why minus 270 degrees, and not even colder? Because the universe still glows a little. The light that was set free 380,000 years after the Big Bang came from gas at around 3,000 degrees. Since then, space has grown about 1,100 times larger in every direction, and the light has cooled by the same factor. What is left are microwaves that match a temperature of 2.7 kelvins, or 2.7 degrees above absolute zero.\n\nIn 1964, Arno Penzias and Robert Wilson picked up this radiation with an antenna in New Jersey, without having looked for it. It reaches every corner. A stone that drifts between the galaxies for long enough ends up at 2.7 kelvins, but not lower, because the glow keeps warming it.\n\nYet there is a place that is even colder. In the Boomerang Nebula, a dying star is blowing gas into space at tremendous speed. Gas that spreads out quickly cools down, as you can feel on a spray can after using it for a while. There, it has reached about one kelvin. It is the coldest natural place that we know of. The glow of the Big Bang is slowly warming it up again.\n\nThe opposite exists too, and it is just as confusing. Around the Sun and between the galaxies there is gas at millions of degrees. Would you burn in it? Not because of the gas. Its particles race around, so it is hot. But there are so few of them that they would hardly pass on any heat. You know this from the kitchen: you can put your hand into a hot oven for a moment, but not into boiling water, although the water is cooler. How hot something is and how much heat it can give you are two different questions.\n\nAs the universe goes on growing, the background glow will keep cooling. It will get closer and closer to absolute zero, but there is no day on which it arrives there."
+    },
+    "vi": {
+      "kids": "Ở nơi thật xa, cách hết mọi vì sao, trời lạnh khủng khiếp: khoảng âm 270 độ C!\n\nNhưng gần Trái Đất thì có Mặt Trời chiếu. Dưới nắng, đồ vật nóng hơn cả nước sôi. Trong bóng râm, chúng lạnh buốt như băng.\n\nChuyện ngộ nhất là đây. Trong vũ trụ, đồ nóng nguội rất chậm! Hầu như không có không khí để mang hơi nóng đi. Giống như chiếc bình giữ nhiệt giữ cho sữa của bạn luôn ấm vậy.\n\nVì thế, trạm vũ trụ rất dễ bị nóng quá. Nó có những tấm lớn màu trắng để đưa hơi nóng ra ngoài.",
+      "explorer": "Trên Trái Đất, gió lạnh cuỗm mất hơi ấm của bạn. Không khí chạm vào da, ấm lên rồi trôi đi, và lớp không khí lạnh mới lại tràn tới. Trong vũ trụ không có gió, cũng gần như không có không khí. Nhiệt chỉ thoát được bằng một cách: thành những tia vô hình, giống như hơi nóng bạn cảm thấy khi đứng gần bếp lò.\n\nViệc đó cần thời gian. Vì vậy, ở ngoài đó chẳng ai hóa đá trong một giây cả. Nếu không có bộ đồ vũ trụ, nguy hiểm nằm ở chỗ thiếu không khí, và điều đó gây chết người từ rất lâu trước khi cái lạnh kịp làm gì.\n\nNgười chế tạo tàu vũ trụ lại thường lo chuyện khác: làm sao thải bớt nhiệt đây? Trên trạm vũ trụ, máy tính, đèn và con người lúc nào cũng tỏa nhiệt. Những đường ống chứa amoniac gom nhiệt lại, đưa ra các tấm trắng bên ngoài. Các tấm này xoay được để khỏi bị nắng chiếu quá nhiều.",
+      "adult": "Nói cho chính xác, khoảng không trống rỗng không có nhiệt độ. Nhiệt độ cho biết các hạt tí hon rung động mạnh đến đâu, mà nơi không có hạt nào thì chẳng có gì rung. Thứ có nhiệt độ là vật ta đặt vào đó: một hòn đá, một chiếc găng tay, một trạm vũ trụ. Nó cứ nóng lên hoặc nguội đi cho đến khi lượng bức xạ nhận vào bằng lượng bức xạ tỏa ra.\n\nVậy nên tất cả tùy vào chỗ đứng. Mặt Trăng cho thấy điều này rõ nhất, vì nó cách Mặt Trời cũng xa như ta nhưng không có không khí để điều hòa. Gần xích đạo của nó, giữa trưa mặt đất nóng tới khoảng 120 độ C. Còn ở đáy Hermite, một hố va chạm gần cực bắc, Mặt Trời không bao giờ chiếu tới. Năm 2009, một tàu thăm dò của NASA đo được ở đó âm 249 độ. Theo NASA, trong hệ Mặt Trời chưa đo được nơi nào lạnh hơn.\n\nCác kỹ sư biết tận dụng điều đó. Lá kim loại bóng hắt ánh nắng trở lại. Bề mặt trắng hấp thụ ít ánh sáng nhưng tỏa nhiệt tốt. Hệ thống làm mát chính của trạm có thể thải 70 kilôoát, bằng nhiệt của vài chục chiếc máy sưởi điện. Tuy vậy, amoniac bên trong không được lạnh quá, vì nó đông đặc ở âm 77 độ. Thế là trong hệ thống làm mát lại có cả máy sưởi!\n\nVậy ai hỏi vũ trụ lạnh bao nhiêu thì nên hỏi lại một câu: ngoài nắng hay trong bóng râm?",
+      "deep_dive": "Vì sao là âm 270 độ mà không lạnh hơn nữa? Vì vũ trụ vẫn còn hơi phát sáng. Ánh sáng được giải phóng 380.000 năm sau Vụ Nổ Lớn đến từ khối khí nóng chừng 3.000 độ. Từ đó đến nay, không gian đã nở rộng khoảng 1.100 lần theo mọi hướng, và ánh sáng cũng nguội đi bấy nhiêu lần. Phần còn lại là vi sóng, ứng với nhiệt độ 2,7 kelvin, tức là 2,7 độ trên độ không tuyệt đối.\n\nNăm 1964, Arno Penzias và Robert Wilson bắt được bức xạ này bằng một ăng-ten ở bang New Jersey, dù họ không hề đi tìm nó. Nó có mặt ở mọi ngóc ngách. Một hòn đá trôi đủ lâu giữa các thiên hà rồi sẽ có nhiệt độ 2,7 kelvin, nhưng không thấp hơn, vì ánh sáng tàn dư kia cứ sưởi cho nó.\n\nThế mà có một nơi còn lạnh hơn. Trong tinh vân Boomerang, một ngôi sao đang chết thổi khí ra không gian với tốc độ ghê gớm. Khí giãn ra nhanh thì lạnh đi, như bạn cảm thấy ở bình xịt sau khi xịt một lúc. Ở đó, khí đã xuống tới khoảng một kelvin. Đó là nơi lạnh nhất trong tự nhiên mà ta biết. Ánh sáng còn lại của Vụ Nổ Lớn đang từ từ làm nó ấm lên.\n\nĐiều ngược lại cũng có, và cũng dễ gây bối rối không kém. Quanh Mặt Trời và giữa các thiên hà có những đám khí nóng hàng triệu độ. Bạn có bị khí ấy đốt cháy không? Không phải vì khí. Các hạt của nó lao vun vút nên nó nóng. Nhưng chúng thưa thớt đến mức hầu như chẳng truyền được bao nhiêu nhiệt. Trong bếp cũng vậy: bạn có thể đưa tay vào lò nướng nóng một thoáng, nhưng không thể nhúng tay vào nước sôi, dù nước sôi không nóng bằng lò. Một vật nóng bao nhiêu và nó truyền cho bạn được bao nhiêu nhiệt là hai câu hỏi khác nhau.\n\nVũ trụ càng nở ra thì ánh sáng tàn dư càng nguội đi. Nó sẽ tiến gần mãi tới độ không tuyệt đối, nhưng sẽ không có ngày nào nó tới hẳn nơi ấy."
+    }
+  },
+  "didYouKnow": {
+    "en": "A dark crater on the Moon is as cold as minus 249 degrees Celsius. The Sun never shines into it!",
+    "vi": "Một hố tối trên Mặt Trăng lạnh tới âm 249 độ C. Mặt Trời không bao giờ chiếu vào đó!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "radiation",
+        "vi": "bức xạ"
+      },
+      "meaning": {
+        "en": "Energy that travels as rays, such as light or the warmth of a stove.",
+        "vi": "Năng lượng truyền đi dưới dạng tia, như ánh sáng hay hơi nóng từ bếp lò."
+      }
+    },
+    {
+      "term": {
+        "en": "ammonia",
+        "vi": "amoniac"
+      },
+      "meaning": {
+        "en": "A strong-smelling substance that can carry heat well.",
+        "vi": "Chất có mùi rất hắc, chở nhiệt tốt."
+      }
+    },
+    {
+      "term": {
+        "en": "absolute zero",
+        "vi": "độ không tuyệt đối"
+      },
+      "meaning": {
+        "en": "The lowest temperature there can be, about minus 273 degrees Celsius.",
+        "vi": "Nhiệt độ thấp nhất có thể có, khoảng âm 273 độ C."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why do warm things cool down slowly in space?",
+        "vi": "Vì sao trong vũ trụ đồ nóng nguội chậm?"
+      },
+      "choices": [
+        {
+          "en": "The stars warm them",
+          "vi": "Vì được các ngôi sao sưởi ấm"
+        },
+        {
+          "en": "They are wrapped in wool",
+          "vi": "Vì được bọc trong len"
+        },
+        {
+          "en": "There is almost no air",
+          "vi": "Vì hầu như không có không khí"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Air would carry the heat away. Without it, heat can only leave as rays.",
+        "vi": "Không khí sẽ mang nhiệt đi. Không có nó, nhiệt chỉ thoát được thành tia."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is one crater on the Moon so very cold?",
+        "vi": "Vì sao có một hố trên Mặt Trăng lạnh đến thế?"
+      },
+      "choices": [
+        {
+          "en": "The Sun never shines into it",
+          "vi": "Vì Mặt Trời không chiếu tới"
+        },
+        {
+          "en": "It is full of ice cream",
+          "vi": "Vì trong đó đầy kem lạnh"
+        },
+        {
+          "en": "A cold wind blows there",
+          "vi": "Vì có gió lạnh thổi qua"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It is near the Moon's north pole, and its rim always casts a shadow.",
+        "vi": "Nó nằm gần cực bắc của Mặt Trăng, và vành hố luôn che bóng xuống."
+      }
+    }
+  ],
+  "related": [
+    "what-is-absolute-zero",
+    "how-spacesuits-work",
+    "what-is-the-big-bang",
+    "how-james-webb-sees-heat"
+  ],
+  "sources": [
+    {
+      "title": "Ask Us Space Physics: Heat and Temperature, NASA Goddard",
+      "url": "https://cosmicopia.gsfc.nasa.gov/qa_sp_ht.html"
+    },
+    {
+      "title": "Active Thermal Control System Overview, NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf"
+    },
+    {
+      "title": "Hermite Crater, NASA",
+      "url": "https://science.nasa.gov/?p=301490"
+    },
+    {
+      "title": "Temperature Variation on the Moon, NASA",
+      "url": "https://science.nasa.gov/wp-content/uploads/2024/01/lrolitho7temperaturevariation27may2014.pdf"
+    },
+    {
+      "title": "How cold is space?, Space.com",
+      "url": "https://www.space.com/how-cold-is-space"
+    },
+    {
+      "title": "Boomerang Nebula, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boomerang_Nebula"
+    },
+    {
+      "title": "Cosmic microwave background, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background"
+    }
+  ]
+}
