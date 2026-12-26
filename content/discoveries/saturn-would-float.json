@@ -4,11 +4,11 @@
   "color": "ocean",
   "icon": "🛁",
   "title": {
-    "en": "Saturn in the Bath",
+    "en": "Saturn in the Bathtub",
     "vi": "Cho Sao Thổ đi tắm"
   },
   "hook": {
-    "en": "Saturn is as heavy as 95 Earths. What if you put it in a gigantic bath?",
+    "en": "Saturn is as heavy as 95 Earths. What if you put it in a gigantic bathtub?",
     "vi": "Sao Thổ nặng bằng 95 Trái Đất. Nếu thả nó vào một bồn tắm khổng lồ thì sao?"
   },
   "search": {
@@ -40,7 +40,7 @@
   },
   "guess": {
     "question": {
-      "en": "Imagine a bath bigger than a planet. You put Saturn in the water. What happens?",
+      "en": "Imagine a bathtub bigger than a planet. You put Saturn in the water. What happens?",
       "vi": "Hãy tưởng tượng một bồn tắm to hơn cả hành tinh. Bạn thả Sao Thổ vào nước. Chuyện gì xảy ra?"
     },
     "choices": [
@@ -65,9 +65,9 @@
   },
   "body": {
     "en": {
-      "kids": "Saturn is a huge planet. You could fit nine Earths in a row across it!\n\nBut Saturn is not made of rock like our Earth. It is mostly hydrogen and helium. Those are the two lightest stuffs there are.\n\nA stone is small but heavy, so it sinks. A big log is light for its size, so it floats. Saturn is like the log.\n\nIf there were a bath big enough, Saturn would float in it. No other planet that goes around our Sun could do that.",
-      "explorer": "Does something float? How heavy it is does not decide that. What counts is how heavy it is for its size. Scientists call this density.\n\nOne liter of water weighs one kilogram. If you could mix all of Saturn together and pour out one liter, it would weigh only about 700 grams. A liter of the Earth would weigh 5.5 kilograms!\n\nThat is because the Earth is made of rock and metal, while Saturn is mostly hydrogen and helium.\n\nJupiter is made of the same light stuff. So would it float as well? No! Jupiter is only a little wider than Saturn but holds more than three times as much material. Its own gravity squeezes it so hard that a liter of Jupiter weighs 1.3 kilograms. It would sink.",
-      "adult": "Saturn's average density is 0.69 grams per cubic centimeter, and water has a density of 1. So Saturn is about 30 percent less dense than water, and also clearly less dense than ice, which has 0.92.\n\nHow would it sit in the water? A floating thing pushes aside as much water as it weighs. So about 69 percent of Saturn would be under the surface and 31 percent above it. Pictures that show the planet bobbing on top like a beach ball are wrong.\n\n“Average” is an important word here. The outermost layers are thin gas. Farther in, the hydrogen is squeezed until it becomes liquid, and deeper still it behaves like a metal. In the middle there is plenty of ice and rock. That part alone would sink at once.\n\nThere is one more catch. Where would you put the bath? All that water would have a mighty gravity of its own. So the floating planet is a picture in the mind. It is useful because it shows how light Saturn is for its size, but nobody could ever try it out.",
+      "kids": "Saturn is a huge planet. You could fit nine Earths in a row across it!\n\nBut Saturn is not made of rock like our Earth. It is mostly hydrogen and helium. Those are the two lightest materials there are.\n\nA stone is small but heavy, so it sinks. A big log is light for its size, so it floats. Saturn is like the log.\n\nIf there were a bathtub big enough, Saturn would float in it. No other planet that goes around our Sun could do that.",
+      "explorer": "Will something float? That does not depend on how heavy it is. What counts is how heavy it is for its size. Scientists call this density.\n\nOne liter of water weighs one kilogram. If you could mix all of Saturn together and pour out one liter, it would weigh only about 700 grams. A liter of the Earth would weigh 5.5 kilograms!\n\nThat is because the Earth is made of rock and metal, while Saturn is mostly hydrogen and helium.\n\nJupiter is made of the same light stuff. So would it float as well? No! Jupiter is only a little wider than Saturn but holds more than three times as much material. Its own gravity squeezes it so hard that a liter of Jupiter weighs 1.3 kilograms. It would sink.",
+      "adult": "Saturn's average density is 0.69 grams per cubic centimeter, and water has a density of 1. So Saturn is about 30 percent less dense than water, and also clearly less dense than ice, at 0.92.\n\nHow would it sit in the water? A floating thing pushes aside as much water as it weighs. So about 69 percent of Saturn would be under the surface and 31 percent above it. Pictures that show the planet bobbing on top like a beach ball are wrong.\n\n“Average” is an important word here. The outermost layers are thin gas. Farther in, the hydrogen is squeezed until it becomes liquid, and deeper still it behaves like a metal. In the middle there is plenty of ice and rock. That part alone would sink at once.\n\nThere is one more catch. Where would you put the bathtub? All that water would have mighty gravity of its own. So the floating planet is a picture in the mind. It is useful because it shows how light Saturn is for its size, but nobody could ever try it out.",
       "deep_dive": "What would really happen if somebody tried? The physicist Rhett Allain has worked it through. For Saturn to float, the water would have to be about six Earths deep. To get a sea like that with a nearly flat surface, you would need a ball of water more than half as wide as the Sun. The pressure in its center would be enormous, perhaps enough to start nuclear fusion, so your sea might turn into a kind of star. And Saturn would not stay in one piece. It has no skin to hold it together, only its own gravity. The stronger pull of the giant sea would make the heavy middle sink, and the light gas would be left above the waves as air.\n\nSo the statement “Saturn would float” is really a statement about average density. That number comes from two measurements. The mass is found from the pull that Saturn has on its moons and on spacecraft. The size is measured directly. Even the shape matters. Saturn turns once in less than 11 hours, and this makes it bulge: across the equator it is about 10 percent wider than from pole to pole.\n\nWhat is hidden inside? Waves in the rings have given a clue. Saturn trembles very slightly, and its changing gravity stirs patterns in the rings, a little like an earthquake recorder. In 2021 two astronomers at Caltech used these patterns and found that Saturn seems to have no hard, clearly bounded core. Instead, ice and rock are mixed with hydrogen, more and more toward the middle, in a “fuzzy” zone that reaches across about 60 percent of the planet's width.\n\nThe light planet therefore has a heavy heart. Its center holds many times as much ice and rock as there is material in the whole Earth. Only because the wide outer layers are so light does the average fall below that of water."
     },
     "vi": {
@@ -116,7 +116,7 @@
   "quiz": [
     {
       "question": {
-        "en": "Why would Saturn float in a giant bath?",
+        "en": "Why would Saturn float in a giant bathtub?",
         "vi": "Vì sao Sao Thổ sẽ nổi trong một bồn tắm khổng lồ?"
       },
       "choices": [
@@ -160,7 +160,7 @@
       ],
       "correct": 1,
       "why": {
-        "en": "They are the two lightest stuffs there are, much lighter than rock.",
+        "en": "They are the two lightest materials there are, much lighter than rock.",
         "vi": "Đó là hai chất nhẹ nhất, nhẹ hơn đá rất nhiều."
       }
     }
