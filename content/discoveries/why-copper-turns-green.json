@@ -1,0 +1,210 @@
+{
+  "slug": "why-copper-turns-green",
+  "category": "science",
+  "color": "forest",
+  "icon": "🗽",
+  "title": {
+    "en": "Why Does Copper Turn Green?",
+    "vi": "Vì sao đồng chuyển sang màu xanh?"
+  },
+  "hook": {
+    "en": "The Statue of Liberty is wearing a green coat that nobody painted!",
+    "vi": "Tượng Nữ thần Tự do khoác chiếc áo xanh mà chẳng ai sơn lên cả!"
+  },
+  "search": {
+    "en": [
+      "Statue of Liberty",
+      "New York",
+      "metal",
+      "roof",
+      "patina",
+      "rust",
+      "statue"
+    ],
+    "vi": [
+      "Nữ thần Tự do",
+      "New York",
+      "kim loại",
+      "gỉ đồng",
+      "mái đồng",
+      "tượng đồng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The green Statue of Liberty on its stone base, on a small island under gray clouds",
+      "vi": "Tượng Nữ thần Tự do màu xanh trên bệ đá, đứng trên hòn đảo nhỏ dưới những đám mây xám"
+    },
+    "credit": "NPS Photo",
+    "license": "Public domain",
+    "sourceUrl": "https://www.nps.gov/stli/index.htm"
+  },
+  "guess": {
+    "question": {
+      "en": "What color was the Statue of Liberty when it was new, in 1886?",
+      "vi": "Khi còn mới, vào năm 1886, tượng Nữ thần Tự do có màu gì?"
+    },
+    "choices": [
+      {
+        "en": "Brown like an old coin",
+        "vi": "Màu nâu như đồng xu cũ"
+      },
+      {
+        "en": "White like fresh snow",
+        "vi": "Màu trắng như tuyết mới"
+      },
+      {
+        "en": "Green, just like today",
+        "vi": "Màu xanh y như ngày nay"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Its skin is copper. The green came later, all by itself.",
+      "vi": "Lớp vỏ của tượng bằng đồng. Màu xanh đến sau, tự nó xuất hiện."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Statue of Liberty stands on an island in New York. It is as green as mint. But it was not always!\n\nWhen it was new, it was brown like a coin. Its skin is made of copper. Rain, sea air, and time changed the copper. First it got darker. Then, after many years, a thin green layer grew on it.\n\nPeople wanted to paint it over. But the green layer is good! It protects the copper underneath, like a coat.\n\nDo not lick green copper. The green stuff is a little poisonous.",
+      "explorer": "New copper shines reddish. But copper does not stay like that. Oxygen from the air turns it brown, then darker and darker.\n\nOutdoors it goes on. Rain brings water, the sea brings salt, and smoke from factories brings sulfur. Together they slowly change the outermost layer of the copper. What forms is green or blue-green and is called patina.\n\nIt is a bit like rust, but with a big difference. Rust crumbles away and lets the iron be eaten up. Patina clings tightly and shields the metal below. That is why old copper roofs can last so long.\n\nNot all copper turns green, though. A copper coin in a dry drawer simply gets brown. Without rain, salt, or dirty air there is hardly anything to make it green.\n\nThe skin of the statue is only about as thick as two pennies. And yet it has been standing in the sea wind since 1886!",
+      "adult": "When the Statue of Liberty was unveiled on October 28, 1886, it was a dull copper brown. In the years after 1900, green patches began to spread over it. When it was completely green is not certain. Some accounts say 1906, others only around 1920.\n\nMany people thought the color was a kind of disease. In 1906 there was money to have the statue painted, inside and out. The public protested. Army engineers examined the green layer and found that it did no harm but protected the copper, and that it even made the statue beautiful. So it was only painted inside.\n\nThe layer, called patina or verdigris, is a mixture of copper compounds. Which ones they are depends on the surroundings. In cities with a lot of coal smoke, sulfates form. Near the sea there are also chlorides, and in clean country air mostly carbonates. In damp places by the coast it goes faster than in dry regions inland.\n\nWhen the statue was restored in the 1980s, holes in the skin had to be mended. New copper would have shone out like a patch. So the workers used pieces from an old copper roof that had already turned the right green.\n\nThe green was once a popular paint as well. It is slightly poisonous, and for a long time that did not stop artists from using it.",
+      "deep_dive": "Copper is a fairly calm metal. It does not react with pure water, and in dry air it only forms a thin skin of oxide, first reddish and then dark brown. For it to become green, more has to come together: moisture, oxygen, and substances from the air such as sulfur dioxide, salt, or carbon dioxide.\n\nA film of water settles on the metal. Copper dissolves in it in tiny amounts, combines with the dissolved substances, and separates out again as a solid. Layer by layer, minerals grow that are also found in nature. In city air a typical one is brochantite, a copper sulfate that ranges from emerald to blackish green. In sheltered places its relative antlerite is more common. By the sea, chlorides are added. So a statue can have different greens on its different sides.\n\nWhy does this layer protect, while rust does not? It is dense, sticks firmly, and hardly dissolves in water. Once it is closed, water and oxygen reach the metal only slowly. Rust takes up more room than the iron it was made from, breaks open, and keeps exposing new metal.\n\nPatina is not indestructible, however. Bronze, a mixture of copper and tin, forms a similar layer, but on ancient bronzes that lay in salty soil, chlorides can keep eating into the metal. Museums call this bronze disease and keep such pieces very dry.\n\nArchitects value the green so much that they do not always want to wait. Copper sheets can be bought that have been turned green in the factory. Left to nature, it takes years by the sea and decades inland, and on a dry wall that rain never reaches, the copper may simply stay brown.\n\nIn the case of the Statue of Liberty, the real danger was somewhere else: inside. Where the copper skin touched the iron frame, the two metals and the damp sea air worked like a battery, and the iron rusted."
+    },
+    "vi": {
+      "kids": "Tượng Nữ thần Tự do đứng trên một hòn đảo ở New York. Tượng có màu xanh như lá bạc hà. Nhưng không phải lúc nào cũng vậy đâu!\n\nKhi còn mới, tượng có màu nâu như đồng xu. Lớp vỏ của tượng làm bằng đồng. Mưa, gió biển và thời gian đã làm đồng thay đổi. Lúc đầu nó sẫm lại. Rồi sau nhiều năm, một lớp xanh mỏng mọc lên trên.\n\nCó người muốn sơn đè lên. Nhưng lớp xanh ấy có ích lắm! Nó che chở cho đồng bên dưới, giống như chiếc áo khoác.\n\nĐừng liếm đồng đã bị xanh nhé. Thứ màu xanh ấy hơi độc đấy.",
+      "explorer": "Đồng mới có màu đỏ óng ánh. Nhưng nó không giữ mãi màu ấy. Oxy trong không khí làm nó hóa nâu, rồi ngày càng sẫm.\n\nỞ ngoài trời, chuyện còn tiếp diễn. Mưa mang nước đến, biển mang muối đến, khói nhà máy mang lưu huỳnh đến. Tất cả cùng nhau từ từ biến đổi lớp ngoài cùng của đồng. Thứ hình thành có màu xanh lá hoặc xanh lơ, thường gọi là gỉ đồng.\n\nNó hơi giống gỉ sắt, nhưng có một khác biệt lớn. Gỉ sắt vụn ra và để cho sắt bị ăn hết. Gỉ đồng thì bám chặt và che chở cho kim loại bên dưới. Vì vậy những mái nhà bằng đồng có thể bền rất lâu.\n\nTuy nhiên, không phải đồng nào cũng hóa xanh. Một đồng xu bằng đồng nằm trong ngăn kéo khô ráo chỉ ngả nâu thôi. Không có mưa, muối hay không khí bẩn thì hầu như chẳng có gì làm nó xanh.\n\nLớp vỏ của bức tượng chỉ dày chừng bằng hai đồng xu một xu của Mỹ. Vậy mà nó đã đứng giữa gió biển từ năm 1886!",
+      "adult": "Khi được khánh thành ngày 28 tháng 10 năm 1886, tượng Nữ thần Tự do có màu nâu đồng xỉn. Những năm sau 1900, các mảng xanh bắt đầu lan ra. Tượng xanh hoàn toàn từ bao giờ thì chưa chắc chắn. Có tài liệu nói là năm 1906, có tài liệu lại nói mãi đến khoảng năm 1920.\n\nNhiều người cho rằng màu ấy là một thứ bệnh. Năm 1906, đã có sẵn tiền để sơn bức tượng cả trong lẫn ngoài. Dân chúng phản đối. Các kĩ sư quân đội xem xét lớp xanh và nhận thấy nó không gây hại mà còn bảo vệ đồng, thậm chí làm bức tượng đẹp hơn. Thế là người ta chỉ sơn bên trong.\n\nLớp gỉ đồng này là hỗn hợp của nhiều hợp chất đồng. Đó là những chất nào thì tùy môi trường xung quanh. Ở thành phố nhiều khói than, muối sunfat hình thành. Gần biển có thêm clorua, còn nơi thôn quê không khí trong lành thì chủ yếu là cacbonat. Ở vùng ven biển ẩm ướt, quá trình này nhanh hơn ở vùng khô ráo trong đất liền.\n\nKhi bức tượng được trùng tu vào thập niên 1980, người ta phải vá các lỗ trên lớp vỏ. Đồng mới sẽ lộ rõ như miếng vá. Vì vậy thợ dùng những tấm lấy từ một mái đồng cũ đã ngả đúng màu xanh ấy.\n\nMàu xanh này từng là một loại màu vẽ được ưa chuộng. Nó hơi độc, nhưng suốt một thời gian dài điều đó không ngăn được các họa sĩ dùng nó.",
+      "deep_dive": "Đồng là kim loại khá trầm tính. Nó không phản ứng với nước tinh khiết, và trong không khí khô chỉ tạo ra một lớp oxit mỏng, ban đầu hơi đỏ rồi thành nâu sẫm. Muốn hóa xanh thì phải có nhiều thứ hơn cùng lúc: hơi ẩm, oxy và các chất trong không khí như lưu huỳnh đioxit, muối hay khí cacbonic.\n\nMột màng nước đọng trên mặt kim loại. Đồng tan vào đó với lượng rất nhỏ, kết hợp với các chất hòa tan rồi tách ra trở lại thành chất rắn. Từng lớp từng lớp, những khoáng vật vốn cũng có trong tự nhiên mọc dần lên. Trong không khí thành phố, tiêu biểu là brochantit, một loại đồng sunfat có màu từ lục bảo đến lục đen. Ở những chỗ khuất, họ hàng của nó là antlerit thường gặp hơn. Gần biển thì có thêm clorua. Vì vậy một bức tượng có thể mang nhiều sắc xanh khác nhau ở các phía.\n\nVì sao lớp này bảo vệ được, còn gỉ sắt thì không? Nó đặc khít, bám chắc và hầu như không tan trong nước. Một khi lớp này đã phủ kín, nước và oxy chỉ đến được kim loại rất chậm. Gỉ sắt thì chiếm nhiều chỗ hơn phần sắt sinh ra nó, nứt vỡ và liên tục để lộ kim loại mới.\n\nNhưng gỉ đồng không phải là bất khả xâm phạm. Đồng thanh, hỗn hợp của đồng và thiếc, cũng tạo ra lớp tương tự, nhưng ở những món đồ đồng thanh cổ từng nằm trong đất mặn, clorua có thể tiếp tục ăn sâu vào kim loại. Các bảo tàng gọi đó là bệnh đồng thanh và giữ những hiện vật như vậy ở nơi thật khô.\n\nGiới kiến trúc sư chuộng màu xanh này đến mức không phải lúc nào cũng muốn chờ. Có thể mua những tấm đồng đã được làm cho hóa xanh ngay tại nhà máy. Nếu để tự nhiên, quá trình này mất nhiều năm ở gần biển và hàng chục năm trong đất liền, còn trên bức tường khô mà mưa không bao giờ hắt tới, đồng có khi chỉ mãi một màu nâu.\n\nVới tượng Nữ thần Tự do, mối nguy thật sự nằm ở chỗ khác: bên trong. Ở nơi lớp vỏ đồng chạm vào khung sắt, hai kim loại cùng với không khí biển ẩm hoạt động như một viên pin, và sắt đã bị gỉ."
+    }
+  },
+  "didYouKnow": {
+    "en": "The copper skin of the Statue of Liberty is only about as thick as two pennies!",
+    "vi": "Lớp vỏ đồng của tượng Nữ thần Tự do chỉ dày chừng bằng hai đồng một xu của Mỹ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "copper",
+        "vi": "đồng"
+      },
+      "meaning": {
+        "en": "A reddish-brown metal.",
+        "vi": "Kim loại màu nâu đỏ."
+      }
+    },
+    {
+      "term": {
+        "en": "layer",
+        "vi": "lớp"
+      },
+      "meaning": {
+        "en": "Something thin that covers a thing.",
+        "vi": "Thứ mỏng phủ lên một vật."
+      }
+    },
+    {
+      "term": {
+        "en": "protect",
+        "vi": "bảo vệ"
+      },
+      "meaning": {
+        "en": "To keep something safe.",
+        "vi": "Giữ cho một thứ được an toàn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the green layer do for the statue?",
+        "vi": "Lớp màu xanh giúp gì cho bức tượng?"
+      },
+      "choices": [
+        {
+          "en": "It makes the statue glow at night",
+          "vi": "Nó làm tượng phát sáng ban đêm"
+        },
+        {
+          "en": "It protects the copper",
+          "vi": "Nó bảo vệ lớp đồng"
+        },
+        {
+          "en": "It feeds the birds",
+          "vi": "Nó làm thức ăn cho chim"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The layer sits tight and keeps water and air away from the metal.",
+        "vi": "Lớp này bám chặt, ngăn nước và không khí chạm vào kim loại."
+      }
+    },
+    {
+      "question": {
+        "en": "What changed the color of the statue?",
+        "vi": "Điều gì đã làm bức tượng đổi màu?"
+      },
+      "choices": [
+        {
+          "en": "A painter with a big ladder",
+          "vi": "Một thợ sơn có cái thang to"
+        },
+        {
+          "en": "Green light from ships",
+          "vi": "Ánh sáng xanh từ tàu thuyền"
+        },
+        {
+          "en": "Rain, sea air, and time",
+          "vi": "Mưa, gió biển và thời gian"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Water, salt, and other things in the air slowly change the copper.",
+        "vi": "Nước, muối và các chất khác trong không khí từ từ làm đồng biến đổi."
+      }
+    }
+  ],
+  "related": [
+    "why-iron-rusts",
+    "why-gold-never-rusts",
+    "how-steel-is-made",
+    "how-paint-sticks"
+  ],
+  "sources": [
+    {
+      "title": "US National Park Service: Statue statistics",
+      "url": "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm"
+    },
+    {
+      "title": "History.com: The Statue of Liberty wasn't always green",
+      "url": "https://www.history.com/news/statue-of-liberty-green-color-change"
+    },
+    {
+      "title": "Snopes: Statue of Liberty different color",
+      "url": "https://www.snopes.com/fact-check/statue-liberty-different-color/"
+    },
+    {
+      "title": "Wikipedia: Statue of Liberty",
+      "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+    },
+    {
+      "title": "Wikipedia: Patina",
+      "url": "https://en.wikipedia.org/wiki/Patina"
+    },
+    {
+      "title": "Wikipedia: Verdigris",
+      "url": "https://en.wikipedia.org/wiki/Verdigris"
+    },
+    {
+      "title": "Wikipedia: Brochantite",
+      "url": "https://en.wikipedia.org/wiki/Brochantite"
+    },
+    {
+      "title": "Wikipedia: Copper",
+      "url": "https://en.wikipedia.org/wiki/Copper"
+    }
+  ]
+}
