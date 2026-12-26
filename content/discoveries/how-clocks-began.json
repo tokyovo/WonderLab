@@ -1,0 +1,210 @@
+{
+  "slug": "how-clocks-began",
+  "category": "history",
+  "color": "space",
+  "icon": "🕰️",
+  "title": {
+    "en": "Water, Smoke and Ticking Wheels",
+    "vi": "Nước, khói và bánh răng tích tắc"
+  },
+  "hook": {
+    "en": "How do you know the time at night, when there is no Sun and nobody has a watch?",
+    "vi": "Ban đêm không có Mặt Trời, cũng chẳng ai có đồng hồ. Làm sao biết mấy giờ?"
+  },
+  "search": {
+    "en": [
+      "sundial",
+      "water clock",
+      "hour",
+      "tower",
+      "incense",
+      "shadow",
+      "time",
+      "minute"
+    ],
+    "vi": [
+      "đồng hồ nước",
+      "đồng hồ mặt trời",
+      "giờ",
+      "tháp",
+      "nhang",
+      "cái bóng",
+      "thời gian",
+      "phút"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a stone tower cut open. Inside are two gear wheels, a swinging bar, a heavy weight on a rope and a ringing bell on top. There is no dial",
+      "vi": "Hình vẽ: một tháp đá bổ dọc. Bên trong có hai bánh răng, một thanh ngang, quả nặng treo dây và chuông đang vang trên đỉnh. Không có mặt số"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Many of the first big clocks with wheels, around the year 1300, lacked something. What was it?",
+      "vi": "Khoảng năm 1300, nhiều chiếc đồng hồ bánh răng lớn đầu tiên thiếu một thứ. Đó là gì?"
+    },
+    "choices": [
+      {
+        "en": "A dial with hands",
+        "vi": "Mặt số và kim"
+      },
+      {
+        "en": "A weight to pull",
+        "vi": "Quả nặng để kéo"
+      },
+      {
+        "en": "A bell to ring",
+        "vi": "Chuông để đánh"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "They did not show the time. They rang it! People far away in the fields could hear the bell.",
+      "vi": "Chúng không chỉ giờ mà đánh chuông báo giờ! Người ở tận ngoài đồng cũng nghe được."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, people in Egypt watched a shadow. It moved with the Sun and showed the time of day.\n\nBut what about the night? They let water drip out of a pot. When the water was low, much time had passed.\n\nIn China, people burned incense. When it had burned down to a mark, some time was over.\n\nThen came big clocks with wheels in towers. Many had no face at all. They just rang a bell: ding, dong! Everyone in town could hear it.",
+      "explorer": "The oldest clocks had no moving parts. A stick in the Sun throws a shadow, and the shadow moves. Egyptians made small shadow clocks about 3,500 years ago.\n\nA shadow is no help at night or under clouds. So they also used water clocks: stone pots with a small hole near the bottom. Marks on the inside showed how many hours had dripped away. The Greeks later called such a clock \"water thief\".\n\nIn China and Japan, people burned incense along a path of powder. Some incense clocks changed their smell from hour to hour, so you could tell the time with your nose.\n\nAround 1300, clocks with wheels appeared in Europe. A heavy weight pulled on a rope, and a swinging bar let the wheels turn only one small step at a time. Tick, tock. These clocks hung in towers and rang bells. The English word \"clock\" comes from an old word for \"bell\".",
+      "adult": "What does every clock need? Two things: something that happens again and again at the same speed, and a way to count it.\n\nWith water the first part is difficult. A full pot drips fast, because the water presses down hard. When it is nearly empty, it drips slowly. The Egyptians helped themselves with sloping walls. The Greeks fed the pot from a second one, so that the water level stayed the same. In the courts of Athens, a water clock limited how long a person could speak.\n\nThere was another problem, and it was not the clock's fault. For most of history an hour was not always the same length. People divided the daylight into twelve parts, in summer and in winter. So a summer hour was long and a winter hour was short.\n\nA clock with wheels cannot do that easily. It turns at the same speed all year. Today all hours are equal, and we hardly remember that it was ever different.\n\nThese early clocks were poor timekeepers. Their speed changed with the push of the weight and with every bit of rust or dirt between the wheels. The big jump came in 1656, when Christiaan Huygens in the Netherlands built a clock with a pendulum. It was wrong by less than one minute a day, and no clock had managed that before.",
+      "deep_dive": "In the cathedral of Salisbury in England stands an iron frame full of wheels. It has no dial. It strikes the hours, and it is often called the oldest working clock in the world, from about 1386.\n\nIs it? The date comes from a document of that year. But some experts think that this machine looks more like work from later centuries. In 1993 clock experts met and even took a vote. Most of them believed in 1386, and about one in three did not. There are rivals too, for example in Beauvais in France and Chioggia in Italy. And important parts of the Salisbury clock were changed long ago and rebuilt in 1956. \"The oldest\" is a title that is hard to prove.\n\nAnother famous clock is gone completely. In China, around 1090, the official Su Song built a tower about 12 meters high. A great water wheel turned it, one scoop at a time, with a stop between the steps. It moved a model of the sky and showed the time with little figures and bells. When invaders took the city in 1127, they carried the clock away. People tried to put it together again and failed.\n\nSo were the wheels of Europe a Chinese idea? That is possible, but nobody has shown it. The Chinese machine was driven by water, and the European clocks by a falling weight with a swinging bar.\n\nWhat the tower bells did is clearer. In a town with a clock, work, markets and meetings could begin at the same time for everybody. Before, the day had followed the Sun. Now it followed a sound.\n\nThe word itself keeps the memory. In Latin, \"clocca\" means bell. When you ask in English what the clock says, you are really asking about a bell. Vietnamese keeps an even older memory: \"đồng hồ\" comes from Chinese words for a copper pot, the pot of a water clock."
+    },
+    "vi": {
+      "kids": "Ngày xưa, người Ai Cập nhìn một cái bóng. Bóng di chuyển theo Mặt Trời và cho biết đang là lúc nào trong ngày.\n\nThế còn ban đêm? Họ cho nước nhỏ giọt ra khỏi một cái bình. Khi nước cạn dần, nghĩa là đã lâu lắm rồi.\n\nỞ Trung Quốc, người ta đốt nhang. Nhang cháy đến một vạch là biết đã qua bao lâu.\n\nRồi những chiếc đồng hồ bánh răng thật to xuất hiện trên tháp. Nhiều chiếc không hề có mặt số. Chúng chỉ đánh chuông: binh, boong! Cả thành phố đều nghe thấy.",
+      "explorer": "Những chiếc đồng hồ cổ nhất không có bộ phận nào chuyển động. Cắm một cây que dưới nắng, nó sẽ có bóng, và cái bóng ấy di chuyển. Khoảng 3.500 năm trước, người Ai Cập đã làm những chiếc đồng hồ bóng nhỏ.\n\nBan đêm hay khi nhiều mây thì cái bóng chẳng giúp được gì. Vì vậy họ còn dùng đồng hồ nước: bình đá có một lỗ nhỏ gần đáy. Các vạch bên trong cho biết mấy giờ đã nhỏ giọt trôi đi. Về sau, người Hy Lạp gọi loại đồng hồ này là \"kẻ trộm nước\".\n\nỞ Trung Quốc và Nhật Bản, người ta đốt bột nhang rải thành đường. Có loại mỗi giờ tỏa một mùi khác nhau, nên bạn có thể biết giờ bằng mũi.\n\nKhoảng năm 1300, đồng hồ bánh răng xuất hiện ở châu Âu. Một quả nặng kéo sợi dây, còn một thanh ngang đung đưa chỉ cho bánh răng nhích từng bước nhỏ. Tích, tắc. Đồng hồ đặt trên tháp và đánh chuông. Từ \"clock\" trong tiếng Anh vốn bắt nguồn từ một từ cổ nghĩa là \"chuông\".",
+      "adult": "Đồng hồ nào cũng cần gì? Hai thứ: một việc cứ lặp lại với tốc độ như nhau, và một cách để đếm nó.\n\nVới nước, điều thứ nhất rất khó. Bình đầy thì nước ép mạnh nên nhỏ nhanh. Gần cạn thì nhỏ chậm. Người Ai Cập xử lý bằng cách làm thành bình nghiêng. Người Hy Lạp dùng thêm một bình thứ hai để rót vào, sao cho mực nước luôn như nhau. Ở tòa án Athens, đồng hồ nước giới hạn thời gian mỗi người được nói.\n\nCòn một rắc rối nữa, mà không phải lỗi của đồng hồ. Trong phần lớn lịch sử, một giờ không phải lúc nào cũng dài bằng nhau. Người ta chia thời gian ban ngày thành mười hai phần, mùa hè cũng vậy, mùa đông cũng vậy. Thế nên một giờ mùa hè thì dài, một giờ mùa đông thì ngắn.\n\nĐồng hồ bánh răng khó mà làm được như thế. Quanh năm nó quay với cùng một tốc độ. Ngày nay giờ nào cũng dài như giờ nào, và ta gần như quên rằng trước kia từng khác.\n\nNhững chiếc đồng hồ đầu tiên này chạy không chính xác. Tốc độ của chúng thay đổi theo sức kéo của quả nặng và theo từng chút gỉ sét hay bụi bẩn giữa các bánh răng. Bước nhảy lớn đến vào năm 1656, khi Christiaan Huygens ở Hà Lan làm ra chiếc đồng hồ có con lắc. Mỗi ngày nó sai chưa đến một phút, điều mà trước đó chưa đồng hồ nào làm được.",
+      "deep_dive": "Trong nhà thờ lớn Salisbury ở Anh có một khung sắt đầy bánh răng. Nó không có mặt số. Nó đánh chuông báo giờ, và thường được gọi là chiếc đồng hồ còn chạy cổ nhất thế giới, có từ khoảng năm 1386.\n\nCó đúng vậy không? Con số ấy lấy từ một văn bản của năm đó. Nhưng một số chuyên gia thấy cỗ máy này giống sản phẩm của những thế kỷ sau hơn. Năm 1993, các chuyên gia đồng hồ họp lại và thậm chí còn bỏ phiếu. Phần lớn tin vào năm 1386, còn khoảng một phần ba thì không. Nó cũng có đối thủ, như ở Beauvais nước Pháp hay Chioggia nước Ý. Thêm nữa, những bộ phận quan trọng của đồng hồ Salisbury đã bị thay từ xưa, rồi được làm lại năm 1956. Danh hiệu \"cổ nhất\" rất khó chứng minh.\n\nMột chiếc đồng hồ nổi tiếng khác thì đã mất hẳn. Ở Trung Quốc, khoảng năm 1090, viên quan Tô Tụng dựng một tòa tháp cao chừng 12 mét. Một bánh xe nước lớn làm nó quay, từng gàu một, giữa hai bước lại dừng. Nó làm chuyển động một mô hình bầu trời và báo giờ bằng những hình người nhỏ và tiếng chuông. Năm 1127, quân xâm lược chiếm kinh thành và chở đồng hồ đi. Người ta thử lắp lại mà không thành.\n\nVậy bánh răng châu Âu có phải là ý tưởng của Trung Quốc không? Có thể lắm, nhưng chưa ai chứng minh được. Cỗ máy Trung Quốc chạy bằng nước, còn đồng hồ châu Âu chạy nhờ quả nặng rơi xuống và thanh ngang đung đưa.\n\nTiếng chuông trên tháp đã làm được gì thì rõ hơn. Ở thành phố có đồng hồ, việc làm, chợ búa và các cuộc họp có thể bắt đầu cùng lúc cho mọi người. Trước kia, một ngày đi theo Mặt Trời. Bây giờ, nó đi theo một âm thanh.\n\nNgay cả từ ngữ cũng còn giữ ký ức. Trong tiếng Latinh, \"clocca\" nghĩa là chuông, và từ đó mới có chữ \"clock\" của tiếng Anh. Tiếng Việt giữ một ký ức còn xưa hơn: \"đồng hồ\" gốc là chữ Hán, nghĩa là cái bình bằng đồng, tức là bình của đồng hồ nước."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some old clocks in China told the time by smell. Each hour, a different kind of incense began to burn!",
+    "vi": "Có loại đồng hồ xưa ở Trung Quốc báo giờ bằng mùi. Cứ mỗi giờ lại đến lượt một loại nhang khác cháy!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "incense",
+        "vi": "nhang"
+      },
+      "meaning": {
+        "en": "Something that burns slowly and smells good",
+        "vi": "Thứ cháy chậm và tỏa mùi thơm"
+      }
+    },
+    {
+      "term": {
+        "en": "shadow",
+        "vi": "bóng"
+      },
+      "meaning": {
+        "en": "The dark shape behind something that stands in the light",
+        "vi": "Hình tối phía sau một vật đứng trong ánh sáng"
+      }
+    },
+    {
+      "term": {
+        "en": "dial",
+        "vi": "mặt số"
+      },
+      "meaning": {
+        "en": "The round part of a clock with the numbers",
+        "vi": "Phần tròn có các con số của đồng hồ"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How could some clocks in China tell the hour?",
+        "vi": "Một số đồng hồ ở Trung Quốc báo giờ bằng cách nào?"
+      },
+      "choices": [
+        {
+          "en": "By their color",
+          "vi": "Bằng màu sắc"
+        },
+        {
+          "en": "By their smell",
+          "vi": "Bằng mùi"
+        },
+        {
+          "en": "By their weight",
+          "vi": "Bằng cân nặng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Different incense burned one after the other. A new smell meant a new hour.",
+        "vi": "Các loại nhang cháy lần lượt. Mùi mới nghĩa là giờ mới."
+      }
+    },
+    {
+      "question": {
+        "en": "What did people in Egypt use to measure time at night?",
+        "vi": "Người Ai Cập dùng gì để đo thời gian ban đêm?"
+      },
+      "choices": [
+        {
+          "en": "A singing bird",
+          "vi": "Con chim biết hót"
+        },
+        {
+          "en": "A sleeping cat",
+          "vi": "Con mèo đang ngủ"
+        },
+        {
+          "en": "Dripping water",
+          "vi": "Nước nhỏ giọt"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The lower the water in the pot, the later it was.",
+        "vi": "Nước trong bình càng cạn thì đêm càng khuya."
+      }
+    }
+  ],
+  "related": [
+    "how-pendulums-keep-time",
+    "how-calendars-began",
+    "how-gears-work",
+    "how-atomic-clocks-work"
+  ],
+  "sources": [
+    {
+      "title": "A Walk Through Time: Early Clocks, NIST",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-early-clocks"
+    },
+    {
+      "title": "A Walk Through Time: A Revolution in Timekeeping, NIST",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution"
+    },
+    {
+      "title": "Clock, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Clock"
+    },
+    {
+      "title": "Salisbury Cathedral clock, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Salisbury_Cathedral_clock"
+    },
+    {
+      "title": "Incense clock, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Incense_clock"
+    },
+    {
+      "title": "Hour, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hour"
+    },
+    {
+      "title": "Su Song, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Su_Song"
+    },
+    {
+      "title": "đồng hồ, Wiktionary",
+      "url": "https://en.wiktionary.org/wiki/%C4%91%E1%BB%93ng_h%E1%BB%93"
+    }
+  ]
+}

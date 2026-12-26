@@ -1,0 +1,206 @@
+{
+  "slug": "how-noodles-spread",
+  "category": "history",
+  "color": "ember",
+  "icon": "🍜",
+  "title": {
+    "en": "The Long Journey of the Noodle",
+    "vi": "Chuyến đi dài của sợi mì"
+  },
+  "hook": {
+    "en": "Phở, spaghetti, ramen, instant noodles: who had the idea first?",
+    "vi": "Phở, mì Ý, ramen, mì gói: ai nghĩ ra trước nhỉ?"
+  },
+  "search": {
+    "en": [
+      "pasta",
+      "spaghetti",
+      "ramen",
+      "phở",
+      "Marco Polo",
+      "China",
+      "Italy",
+      "wheat"
+    ],
+    "vi": [
+      "mì Ý",
+      "spaghetti",
+      "ramen",
+      "phở",
+      "Marco Polo",
+      "Trung Quốc",
+      "nước Ý",
+      "bột mì"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: deep under the grass, a clay bowl lies upside down and covers a heap of yellow noodles. A brush and a trowel wait beside it",
+      "vi": "Hình vẽ: sâu dưới lớp cỏ, một cái bát đất nung úp ngược che đống mì vàng. Bên cạnh là chổi và bay của nhà khảo cổ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 2005 archaeologists reported noodles that were 4,000 years old. How had they lasted so long?",
+      "vi": "Năm 2005, các nhà khảo cổ công bố tìm thấy mì 4.000 năm tuổi. Vì sao nó còn được đến vậy?"
+    },
+    "choices": [
+      {
+        "en": "They were frozen in ice",
+        "vi": "Mì đông cứng trong băng"
+      },
+      {
+        "en": "The bowl was upside down",
+        "vi": "Cái bát bị úp ngược"
+      },
+      {
+        "en": "They were kept in honey",
+        "vi": "Mì được ngâm mật ong"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The bowl lay under three meters of earth, turned over like a lid. That kept the noodles from rotting away.",
+      "vi": "Cái bát úp như một chiếc nắp dưới ba mét đất. Nhờ vậy mì không bị mục hết."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A long, long time ago, a flood of mud covered a village in China. A bowl of noodles was left behind, turned over on the floor.\n\n4,000 years later, archaeologists lifted the bowl. There lay the noodles, thin and yellow!\n\nNoodles are easy to love. In Vietnam, phở noodles are made of rice. In Italy, pasta is made of wheat. In Japan, people slurp ramen.\n\nDid one cook teach all the others? Probably not. Flour, water, and a good idea can meet in many kitchens.",
+      "explorer": "The oldest noodles we know come from Lajia, a village on the Yellow River in China. About 4,000 years ago, a sudden flood of mud buried it. Under an upside-down bowl, archaeologists found long, thin, yellow noodles.\n\nAfter that, there is a long gap. The next clear trace is a Chinese book that is almost 2,000 years old. By then noodles made of wheat were popular.\n\nIn the south of China, rice grew better than wheat, so people made noodles of rice. Rice noodles became loved all over Southeast Asia, also in Vietnam.\n\nFurther west, people made strings of dough too. Arab traders and travelers knew \"itriyya\", which was dried. Dry noodles are light and keep for a long time. In 1154 a geographer wrote that a town in Sicily made huge amounts of it and sent it out by ship to many countries.",
+      "adult": "You may have heard that Marco Polo brought noodles from China to Italy. It is a famous story, and it is almost certainly wrong.\n\nMarco Polo came home to Venice in 1295. But in 1154, a hundred years before he was born, the geographer al-Idrisi described Trabia in Sicily. There were large buildings where people made itriyya, dough in the shape of strings, and it was shipped to Christian and Muslim countries. So Italy had pasta long before Marco Polo packed his bags.\n\nWhere did Italy get it from? Most historians think of the Arab world, which was closely linked to Sicily. A dictionary from the 800s explains itriyya as strings of wheat dough that are dried before cooking. Even older texts from the Middle East mention boiled dough.\n\nAnd China? Noodles there are older. But nobody has found a chain of finds that connects the bowl of Lajia with a plate of spaghetti. Perhaps the idea traveled along the trade roads. Perhaps it was born more than once.\n\nThe materials are different too. Italian pasta is mostly made of hard wheat. Chinese cooks pull soft wheat dough into long strings by hand. Other noodles are cut with a knife or pressed through holes. Some are made from rice or from beans. The shape is the same, but the craft behind it is not.",
+      "deep_dive": "The bowl of Lajia is famous, and it is also an argument.\n\nThe team that studied it in 2005 looked at tiny grains of starch and tiny pieces of plant husk. They decided that the noodles were made of two kinds of millet. That sounded right, because millet was the main grain of the region. But then other scientists went into the kitchen and tried it. Dough made only of millet breaks when you pull it. Perhaps something else was mixed in, such as barley or wheat. Perhaps the noodles were pressed through holes. Or perhaps the grains that were tested came from the soil and not from the noodles. The find is real. The recipe is open.\n\nEven the story of the village has changed. For years people said that an earthquake and the flooding Yellow River had destroyed it together. Newer studies speak of sudden floods and mud from the nearby hills.\n\nThe later history is easier to follow. In the Middle Ages, noodles changed how Italians ate. A long wooden spike was used to pick up slippery pasta, until people noticed that a fork with several points worked better. In a tale from the 1300s, the writer Boccaccio dreamed of a mountain of grated cheese, with cooks on top who rolled macaroni down to the hungry people below.\n\nThe biggest jump came in 1958. In Japan, Momofuku Ando fried cooked noodles in hot oil. The water inside turned to steam and escaped, and it left tiny holes. Hot water can run back in through these holes, and in a few minutes the noodles are soft again. By 2018 the world ate about 103 billion servings of instant noodles a year. More than 5 billion of them were eaten in Vietnam, which is more than 50 for each person.\n\nSo the noodle has traveled by camel, ship and truck. But it still starts the same way: with flour, water and somebody who is hungry."
+    },
+    "vi": {
+      "kids": "Ngày xửa ngày xưa, một trận lũ bùn phủ kín một ngôi làng ở Trung Quốc. Có một bát mì bị bỏ lại, úp ngược dưới sàn.\n\n4.000 năm sau, các nhà khảo cổ nhấc cái bát lên. Mì vẫn còn đó, sợi mảnh, màu vàng!\n\nAi mà chẳng thích món sợi. Ở Việt Nam, bánh phở làm từ gạo. Ở Ý, mì làm từ lúa mì. Ở Nhật, người ta húp ramen xì xụp.\n\nCó phải một người đầu bếp đã dạy cho tất cả? Chắc là không. Bột, nước và một ý hay có thể gặp nhau ở nhiều căn bếp.",
+      "explorer": "Món mì cổ nhất mà ta biết đến từ Lạt Gia, một ngôi làng bên sông Hoàng Hà, Trung Quốc. Khoảng 4.000 năm trước, một trận lũ bùn bất ngờ chôn vùi nơi này. Dưới một cái bát úp ngược, các nhà khảo cổ thấy những sợi mì vàng, mảnh và dài.\n\nSau đó là một khoảng trống rất dài. Dấu vết rõ ràng tiếp theo là một cuốn sách Trung Quốc gần 2.000 năm tuổi. Lúc ấy, mì làm từ lúa mì đã được ưa chuộng.\n\nỞ miền nam Trung Quốc, lúa gạo dễ trồng hơn lúa mì, nên người ta làm sợi từ gạo. Bún, phở và các loại sợi gạo được yêu thích khắp Đông Nam Á, trong đó có Việt Nam.\n\nXa hơn về phía tây, người ta cũng làm những sợi bột. Người Ả Rập có món \"itriyya\" phơi khô. Mì khô thì nhẹ và để được lâu. Năm 1154, một nhà địa lý viết rằng có thị trấn ở đảo Sicilia làm rất nhiều món này rồi chở bằng tàu đi nhiều nước.",
+      "adult": "Có thể bạn từng nghe rằng Marco Polo mang mì từ Trung Quốc về Ý. Chuyện này rất nổi tiếng, và gần như chắc chắn là sai.\n\nMarco Polo về tới Venezia năm 1295. Nhưng từ năm 1154, một trăm năm trước khi ông ra đời, nhà địa lý al-Idrisi đã tả thị trấn Trabia ở đảo Sicilia. Ở đó có những tòa nhà lớn làm itriyya, tức là bột kéo thành sợi, rồi chở đi các nước Thiên Chúa giáo lẫn Hồi giáo. Vậy là nước Ý đã có mì từ lâu trước khi Marco Polo xếp hành lý.\n\nThế người Ý học từ đâu? Phần lớn các nhà sử học nghĩ đến thế giới Ả Rập, vốn gắn bó với Sicilia. Một cuốn từ điển từ thế kỷ 9 giải thích itriyya là những sợi bột mì được phơi khô trước khi nấu. Những văn bản còn xưa hơn ở Trung Đông cũng nhắc đến món bột luộc.\n\nCòn Trung Quốc? Mì ở đó lâu đời hơn. Nhưng chưa ai tìm được chuỗi dấu vết nào nối cái bát ở Lạt Gia với đĩa spaghetti. Có thể ý tưởng đã đi theo các con đường buôn bán. Cũng có thể nó ra đời nhiều lần.\n\nNguyên liệu cũng khác nhau. Mì Ý chủ yếu làm từ lúa mì cứng. Đầu bếp Trung Quốc dùng tay kéo bột mì mềm thành những sợi dài. Có loại được cắt bằng dao, có loại được ép qua lỗ. Có sợi làm từ gạo, có sợi làm từ đậu. Hình dáng giống nhau, nhưng tay nghề đằng sau thì khác.",
+      "deep_dive": "Bát mì ở Lạt Gia rất nổi tiếng, và cũng gây tranh cãi.\n\nNhóm nghiên cứu năm 2005 đã soi những hạt tinh bột và mảnh vỏ hạt li ti. Họ kết luận mì được làm từ hai loại kê. Nghe hợp lý, vì kê là lương thực chính của vùng này. Nhưng rồi những nhà khoa học khác vào bếp làm thử. Bột chỉ có kê thì kéo là đứt. Có lẽ người xưa đã trộn thêm thứ gì đó, như lúa mạch hay lúa mì. Có lẽ mì được ép qua lỗ. Hoặc cũng có thể những hạt đem xét nghiệm là từ đất, không phải từ mì. Bát mì là thật. Còn công thức thì vẫn để ngỏ.\n\nNgay cả câu chuyện về ngôi làng cũng đã thay đổi. Nhiều năm liền, người ta nói động đất và lũ sông Hoàng Hà cùng lúc phá hủy nó. Các nghiên cứu mới hơn lại nói đến lũ quét và bùn từ những ngọn đồi gần đó.\n\nChặng sau thì dễ theo dõi hơn. Vào thời Trung cổ, món mì làm thay đổi cách ăn của người Ý. Họ từng dùng một que gỗ dài để xiên những sợi mì trơn tuột, rồi nhận ra chiếc nĩa nhiều răng tiện hơn. Trong một truyện từ thế kỷ 14, nhà văn Boccaccio mơ về một ngọn núi phô mai bào, trên đỉnh có các đầu bếp lăn mì ống xuống cho những người đói bụng bên dưới.\n\nBước nhảy lớn nhất đến vào năm 1958. Ở Nhật Bản, Momofuku Ando đem mì đã nấu chín chiên trong dầu nóng. Nước bên trong hóa thành hơi rồi thoát ra, để lại những lỗ li ti. Nước nóng lại chui vào theo những lỗ ấy, và chỉ vài phút sau mì mềm trở lại. Đến năm 2018, mỗi năm thế giới ăn khoảng 103 tỉ suất mì ăn liền. Riêng Việt Nam ăn hơn 5 tỉ suất, tức là hơn 50 suất mỗi người.\n\nVậy là sợi mì đã đi bằng lạc đà, bằng tàu và bằng xe tải. Nhưng khởi đầu của nó vẫn vậy: bột, nước và một người đang đói."
+    }
+  },
+  "didYouKnow": {
+    "en": "Instant noodles were invented in Japan in 1958. Their secret: they are fried in oil first, and that makes them dry!",
+    "vi": "Mì ăn liền ra đời ở Nhật Bản năm 1958. Bí quyết là chiên mì trong dầu trước, nhờ thế mì khô đi!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "archaeologist",
+        "vi": "nhà khảo cổ"
+      },
+      "meaning": {
+        "en": "A person who studies old things found in the ground",
+        "vi": "Người nghiên cứu những vật cổ nằm dưới đất"
+      }
+    },
+    {
+      "term": {
+        "en": "flour",
+        "vi": "bột"
+      },
+      "meaning": {
+        "en": "Grain that has been ground into powder",
+        "vi": "Hạt được xay thật mịn"
+      }
+    },
+    {
+      "term": {
+        "en": "wheat",
+        "vi": "lúa mì"
+      },
+      "meaning": {
+        "en": "A plant whose grains are used for bread and pasta",
+        "vi": "Loài cây có hạt dùng làm bánh mì và mì"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What are phở noodles made of?",
+        "vi": "Bánh phở làm từ gì?"
+      },
+      "choices": [
+        {
+          "en": "Rice",
+          "vi": "Gạo"
+        },
+        {
+          "en": "Potatoes",
+          "vi": "Khoai tây"
+        },
+        {
+          "en": "Seaweed",
+          "vi": "Rong biển"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Rice grows well where it is warm and wet, as in Vietnam.",
+        "vi": "Cây lúa mọc tốt ở nơi ấm và nhiều nước như Việt Nam."
+      }
+    },
+    {
+      "question": {
+        "en": "What makes instant noodles dry?",
+        "vi": "Nhờ đâu mì ăn liền khô được?"
+      },
+      "choices": [
+        {
+          "en": "Sleeping in the freezer",
+          "vi": "Nằm trong tủ đông"
+        },
+        {
+          "en": "Hanging on a tree",
+          "vi": "Treo trên cây"
+        },
+        {
+          "en": "Frying in oil",
+          "vi": "Chiên trong dầu"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The hot oil drives the water out. In a bowl of hot water, it comes back in.",
+        "vi": "Dầu nóng đuổi nước ra ngoài. Khi chế nước sôi, nước lại chui vào."
+      }
+    }
+  ],
+  "related": [
+    "how-marco-polo-traveled",
+    "how-rice-was-tamed",
+    "pho-broth-chemistry",
+    "how-chopsticks-began"
+  ],
+  "sources": [
+    {
+      "title": "4,000-Year-Old Noodles Found in China, National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/4-000-year-old-noodles-found-in-china"
+    },
+    {
+      "title": "Noodle, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Noodle"
+    },
+    {
+      "title": "Lajia, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lajia"
+    },
+    {
+      "title": "Pasta, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pasta"
+    },
+    {
+      "title": "Rice noodles, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rice_noodles"
+    },
+    {
+      "title": "Instant noodles, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Instant_noodles"
+    },
+    {
+      "title": "Fork, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fork"
+    }
+  ]
+}
