@@ -1,0 +1,179 @@
+{
+  "slug": "who-was-isaac-newton",
+  "category": "history",
+  "color": "forest",
+  "icon": "🍎",
+  "title": {
+    "en": "Who was Isaac Newton?",
+    "vi": "Isaac Newton là ai?"
+  },
+  "hook": {
+    "en": "The apple did not hit him on the head. What it did was much more interesting.",
+    "vi": "Quả táo không hề rơi trúng đầu ông. Điều nó làm được còn thú vị hơn nhiều."
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Replica of Newton's small telescope, a brown tube resting on a wooden ball and stand",
+      "vi": "Bản làm lại chiếc kính thiên văn nhỏ của Newton: ống màu nâu tựa trên quả cầu gỗ có đế"
+    },
+    "credit": "The Science Museum UK",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newton_telescope_replica_1668.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What do a falling apple and the Moon have in common?",
+      "vi": "Quả táo rơi và Mặt Trăng có điểm gì giống nhau?"
+    },
+    "choices": [
+      {
+        "en": "Earth pulls on both",
+        "vi": "Trái Đất kéo cả hai"
+      },
+      {
+        "en": "Both are hollow inside",
+        "vi": "Cả hai đều rỗng ruột"
+      },
+      {
+        "en": "Both give off their own light",
+        "vi": "Cả hai đều tự phát sáng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "That was Newton's great idea. The same pull brings the apple down and keeps the Moon from flying away.",
+      "vi": "Đó là ý tưởng lớn của Newton. Cùng một lực kéo quả táo xuống và giữ Mặt Trăng không bay đi mất."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Isaac Newton lived in England more than 300 years ago. One day he saw an apple fall in the garden. It did not land on his head. That part was made up later!\n\nBut he wondered: why does an apple always fall straight down? And does Earth pull on the Moon as well?\n\nYes, it does! We call this pull gravity.\n\nNewton also played with sunlight. He showed that white light is made of all the colors of the rainbow.",
+      "explorer": "In 1665 a terrible sickness, the plague, came to England. The university in Cambridge closed, and a young man named Isaac Newton went home to his mother's farm. There he thought about light, numbers and falling things.\n\nAs an old man he told a friend about it over tea in a garden. He had seen an apple fall and asked himself why it always drops straight down, never sideways or up. Earth must be pulling it. Does that pull reach as far as the Moon? It does, and it keeps the Moon on its path.\n\nAn apple on the head? He never said that.\n\nIt was no flash of genius, either. He needed about 20 more years until his theory was finished. His famous book came out in 1687.",
+      "adult": "Newton himself told the apple story, but only when he was old. In 1726 he sat under apple trees with his friend William Stukeley and remembered a question from long ago: why does an apple always fall toward the middle of Earth? Nobody at the time wrote that it had hit his head.\n\nThe question came up in the plague years 1665 to 1667, which he spent mostly at home in Woolsthorpe. In that time he also laid foundations for a new kind of mathematics, and used glass prisms to show that white light is a mix of colors.\n\nHis theory of gravity was far from complete, though. In 1679 Robert Hooke's letters gave him an important push. In 1684 the astronomer Edmond Halley asked him about the paths of planets, urged him to write it all down and paid for the printing. The Principia appeared in 1687. One law now covered apples, moons, tides and comets.\n\nNewton could be hard to deal with. He quarreled with Hooke for decades, and with the German scholar Leibniz over who had first invented calculus. Today both are given credit.",
+      "deep_dive": "Which Newton would you like to meet? There are several.\n\nThere is the experimenter, who built the first working telescope with a mirror and pressed a tool against his own eye to learn about color. He nearly lost his sight. Please never copy that.\n\nThere is the mathematician of the Principia. Its central idea is that every body attracts every other. The pull grows with their masses and shrinks with the square of the distance: twice as far away, a quarter as strong. With this he could work out orbits, explain the tides and show that Earth is slightly flattened. What gravity actually is, he said openly, he did not know.\n\nThere is the secret seeker. Newton spent years on alchemy and on hidden dates in the Bible, and wrote huge amounts about them. Hardly any of it was printed in his lifetime. At that time there was no clear border between alchemy and chemistry.\n\nAnd there is the official. In 1696 he went to the Royal Mint in London, and he ran it until he died. He hunted people who made false coins, sometimes in disguise in taverns, and questioned witnesses more than 100 times. The penalties were cruel, up to death.\n\nHe did not work from nothing. Kepler had described the paths of the planets and Galileo falling bodies. Hooke had suggested important ideas, and Flamsteed supplied measurements of the sky. Newton himself wrote that he had seen further by standing on the shoulders of giants. The picture was already an old one.\n\nThe apple tree still stands in Woolsthorpe. A storm blew it over about 200 years ago, but it grew again from its roots."
+    },
+    "vi": {
+      "kids": "Isaac Newton sống ở nước Anh hơn 300 năm trước. Một hôm, ông thấy quả táo rơi trong vườn. Nó không rơi trúng đầu ông đâu. Đoạn đó là người ta bịa thêm về sau!\n\nNhưng ông tự hỏi: vì sao quả táo lúc nào cũng rơi thẳng xuống? Trái Đất có kéo cả Mặt Trăng không nhỉ?\n\nCó đấy! Lực kéo ấy gọi là trọng lực.\n\nNewton còn mày mò với ánh nắng. Ông cho thấy ánh sáng trắng gồm đủ các màu của cầu vồng.",
+      "explorer": "Năm 1665, một căn bệnh khủng khiếp là dịch hạch lan khắp nước Anh. Trường đại học ở Cambridge đóng cửa, và chàng trai Isaac Newton về nhà, ở trang trại của mẹ. Ở đó ông suy nghĩ về ánh sáng, về những con số và những vật rơi.\n\nKhi đã già, ông kể lại chuyện ấy với một người bạn lúc uống trà trong vườn. Ông từng thấy quả táo rơi và tự hỏi vì sao nó luôn rơi thẳng xuống, chẳng bao giờ bay ngang hay bay lên. Hẳn là Trái Đất kéo nó. Lực kéo ấy có với tới Mặt Trăng không? Có, và nó giữ Mặt Trăng đi đúng đường.\n\nCòn quả táo rơi trúng đầu? Ông chưa bao giờ nói thế.\n\nĐó cũng không phải một tia chớp thiên tài. Ông cần thêm khoảng 20 năm nữa mới hoàn thành lý thuyết. Cuốn sách nổi tiếng của ông ra đời năm 1687.",
+      "adult": "Chuyện quả táo là do chính Newton kể, nhưng mãi đến khi ông đã già. Năm 1726, ông ngồi dưới gốc táo cùng người bạn William Stukeley và nhớ lại một câu hỏi thuở xưa: vì sao quả táo luôn rơi về phía tâm Trái Đất? Thời ấy không ai viết rằng nó rơi trúng đầu ông.\n\nCâu hỏi nảy ra trong những năm dịch hạch, từ 1665 đến 1667, khi ông chủ yếu ở nhà tại Woolsthorpe. Cũng trong thời gian đó, ông đặt nền móng cho một ngành toán học mới, và dùng lăng kính cho thấy ánh sáng trắng là hỗn hợp của nhiều màu.\n\nTuy vậy, lý thuyết về trọng lực còn lâu mới xong. Năm 1679, những bức thư của Robert Hooke đã thúc đẩy ông rất nhiều. Năm 1684, nhà thiên văn Edmond Halley đến hỏi ông về đường đi của các hành tinh, giục ông viết hết ra và trả tiền in sách. Cuốn Principia ra mắt năm 1687. Từ đó, một định luật chung áp dụng cho cả quả táo, mặt trăng, thủy triều lẫn sao chổi.\n\nNewton không phải người dễ gần. Ông cãi nhau với Hooke suốt mấy chục năm, rồi tranh cãi với học giả người Đức Leibniz xem ai phát minh ra phép tính vi tích phân trước. Ngày nay, cả hai đều được ghi công.",
+      "deep_dive": "Bạn muốn gặp Newton nào? Có đến mấy ông Newton lận.\n\nCó một Newton thích thí nghiệm, người chế tạo chiếc kính thiên văn dùng gương đầu tiên hoạt động được, và từng ấn một dụng cụ vào mắt mình để tìm hiểu về màu sắc. Ông suýt mù. Xin đừng bao giờ bắt chước.\n\nCó một Newton nhà toán học, tác giả cuốn Principia. Ý chính của sách là mọi vật đều hút lẫn nhau. Lực hút tăng theo khối lượng và giảm theo bình phương khoảng cách: xa gấp đôi thì lực chỉ còn một phần tư. Nhờ đó ông tính được quỹ đạo, giải thích được thủy triều và cho thấy Trái Đất hơi dẹt. Còn trọng lực thật ra là gì, ông thẳng thắn nói mình không biết.\n\nCó một Newton đi tìm điều bí ẩn. Ông bỏ ra nhiều năm cho thuật giả kim và những mốc thời gian ẩn trong Kinh Thánh, viết về chúng rất nhiều. Hầu như không trang nào được in khi ông còn sống. Thời ấy, giữa giả kim và hóa học chưa có ranh giới rõ ràng.\n\nVà có một Newton làm quan chức. Năm 1696, ông đến làm ở Xưởng đúc tiền Hoàng gia tại London, rồi điều hành nơi này cho đến khi mất. Ông truy lùng kẻ làm tiền giả, có lúc cải trang vào quán rượu, và thẩm vấn nhân chứng hơn 100 lần. Hình phạt thời đó rất tàn nhẫn, nặng nhất là tử hình.\n\nÔng không bắt đầu từ con số không. Kepler đã mô tả đường đi của các hành tinh, Galileo đã mô tả vật rơi. Hooke gợi ra những ý quan trọng, còn Flamsteed cung cấp số đo về bầu trời. Chính Newton viết rằng ông nhìn được xa hơn là nhờ đứng trên vai những người khổng lồ. Hình ảnh ấy vốn đã có từ xưa.\n\nCây táo vẫn còn đứng ở Woolsthorpe. Khoảng 200 năm trước, một cơn bão quật ngã nó, nhưng từ bộ rễ, cây lại mọc lên."
+    }
+  },
+  "didYouKnow": {
+    "en": "Later Newton looked after England's coins. To catch people who made false money, he put on a disguise!",
+    "vi": "Về sau, Newton trông coi việc đúc tiền của nước Anh. Để bắt kẻ làm tiền giả, ông đã cải trang!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "trọng lực"
+      },
+      "meaning": {
+        "en": "The pull that brings things down to the ground.",
+        "vi": "Lực kéo mọi vật rơi xuống đất."
+      }
+    },
+    {
+      "term": {
+        "en": "prism",
+        "vi": "lăng kính"
+      },
+      "meaning": {
+        "en": "A piece of glass that spreads white light into colors.",
+        "vi": "Khối thủy tinh tách ánh sáng trắng thành nhiều màu."
+      }
+    },
+    {
+      "term": {
+        "en": "plague",
+        "vi": "dịch hạch"
+      },
+      "meaning": {
+        "en": "A dangerous illness that once killed very many people.",
+        "vi": "Căn bệnh nguy hiểm từng làm rất nhiều người chết."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is white light made of?",
+        "vi": "Ánh sáng trắng gồm những gì?"
+      },
+      "choices": [
+        {
+          "en": "Tiny bits of chalk",
+          "vi": "Bụi phấn li ti"
+        },
+        {
+          "en": "Only yellow light",
+          "vi": "Chỉ có ánh sáng vàng"
+        },
+        {
+          "en": "All the rainbow colors",
+          "vi": "Đủ màu của cầu vồng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "A piece of glass can spread sunlight into its colors.",
+        "vi": "Một khối thủy tinh có thể tách ánh nắng ra thành các màu."
+      }
+    },
+    {
+      "question": {
+        "en": "Whom did Newton try to catch in disguise?",
+        "vi": "Newton cải trang để bắt ai?"
+      },
+      "choices": [
+        {
+          "en": "Apple thieves in his garden",
+          "vi": "Kẻ trộm táo trong vườn"
+        },
+        {
+          "en": "People who made false money",
+          "vi": "Kẻ làm tiền giả"
+        },
+        {
+          "en": "Pirates on the high seas",
+          "vi": "Cướp biển ngoài khơi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He worked at the place where England's coins were made.",
+        "vi": "Ông làm việc ở nơi đúc tiền của nước Anh."
+      }
+    }
+  ],
+  "related": [
+    "what-is-gravity",
+    "who-was-galileo",
+    "how-coins-were-made",
+    "how-rainbows-form"
+  ],
+  "sources": [
+    {
+      "title": "National Trust: History of Woolsthorpe Manor",
+      "url": "https://www.nationaltrust.org.uk/visit/nottinghamshire-lincolnshire/woolsthorpe-manor/history-of-woolsthorpe-manor"
+    },
+    {
+      "title": "The Newton Project, Oxford: His life and work at a glance",
+      "url": "https://www.newtonproject.ox.ac.uk/his-life-and-work-at-a-glance"
+    },
+    {
+      "title": "The Newton Project, Oxford: Stukeley's memoir of Newton",
+      "url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/OTHE00001"
+    },
+    {
+      "title": "University of St Andrews: Isaac Newton",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/"
+    },
+    {
+      "title": "Wikipedia: Isaac Newton",
+      "url": "https://en.wikipedia.org/wiki/Isaac_Newton"
+    }
+  ]
+}
