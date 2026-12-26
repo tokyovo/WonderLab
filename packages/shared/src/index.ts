@@ -131,6 +131,7 @@ export {
   type DiscoveryWord,
   type PictureLicense,
 } from "./discovery.ts";
+export { guessHints, type GuessHint } from "./guess-hints.ts";
 export {
   REVIEW_GAPS_DAYS,
   answerReview,
