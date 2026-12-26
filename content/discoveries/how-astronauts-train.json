@@ -34,11 +34,14 @@
     ]
   },
   "picture": {
-    "kind": "drawing",
+    "kind": "photo",
     "alt": {
-      "en": "Picture pending",
-      "vi": "Đang chờ hình"
-    }
+      "en": "An astronaut in a white spacesuit practices underwater in a deep blue pool, with a diver close by.",
+      "vi": "Một phi hành gia mặc đồ vũ trụ trắng luyện tập dưới nước trong bể sâu xanh ngắt, bên cạnh là một thợ lặn."
+    },
+    "credit": "NASA/Mark Sowa",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/jsc2007e026261"
   },
   "guess": {
     "question": {
