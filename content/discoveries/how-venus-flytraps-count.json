@@ -1,0 +1,202 @@
+{
+  "slug": "how-venus-flytraps-count",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🌱",
+  "title": {
+    "en": "The Plant That Can Count",
+    "vi": "Cái cây biết đếm"
+  },
+  "hook": {
+    "en": "It has no brain and no muscles. Yet its leaves can catch a fly!",
+    "vi": "Nó không có não, cũng chẳng có cơ bắp. Vậy mà lá của nó bắt được ruồi!"
+  },
+  "search": {
+    "en": [
+      "Venus flytrap",
+      "carnivorous plant",
+      "insect",
+      "trap",
+      "Carolina",
+      "swamp",
+      "leaf"
+    ],
+    "vi": [
+      "cây bắt ruồi",
+      "cây ăn thịt",
+      "cây ăn sâu bọ",
+      "bẫy kẹp",
+      "côn trùng",
+      "đầm lầy"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "PICTURE",
+      "vi": "PICTURE"
+    },
+    "credit": "PICTURE",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://example.org/"
+  },
+  "guess": {
+    "question": {
+      "en": "An ant touches one hair inside the trap, just once. What does the trap do?",
+      "vi": "Một con kiến chạm vào một sợi lông trong bẫy, chỉ một lần. Chiếc bẫy làm gì?"
+    },
+    "choices": [
+      {
+        "en": "It snaps shut at once",
+        "vi": "Sập lại ngay lập tức"
+      },
+      {
+        "en": "Nothing at all",
+        "vi": "Không làm gì cả"
+      },
+      {
+        "en": "It sprays sticky juice",
+        "vi": "Phun ra chất dính"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "It waits. Only if there is a second touch soon after does it close. A single raindrop cannot fool it.",
+      "vi": "Nó chờ. Phải có lần chạm thứ hai ngay sau đó, bẫy mới sập. Nhờ thế, một giọt mưa không lừa được nó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A Venus flytrap is a plant that eats insects. Its leaves look like little open mouths.\n\nInside are tiny hairs. A fly walks in and touches a hair. That is one. The plant waits. The fly touches again. That is two. Snap! The trap closes.\n\nThe fly wriggles and touches the hairs again and again. Three, four, five! Now the plant knows: this is real food. It makes juices that slowly turn the fly into a meal.\n\nWhy does it need flies? The wet ground where it lives has too little food for plants.",
+      "explorer": "Shutting a trap costs a plant energy. It would be silly to do that for every raindrop or falling leaf. So the Venus flytrap counts.\n\nEach half of the trap has three or four stiff hairs. The first touch sends an electric signal through the leaf, but nothing moves. The plant \"remembers\" the touch for about half a minute. If a second one comes in that time, the trap closes in about a tenth of a second. If not, the count starts again.\n\nThe trap does not begin to digest yet. A trapped insect struggles and keeps bumping into the hairs. From about the fifth signal on, the plant makes juices that break down its catch. After about ten days, the trap opens again, and only an empty shell is left.\n\nIn the wild, this plant grows only in North and South Carolina in the United States.",
+      "adult": "Venus flytraps grow in wet, sandy ground that contains few nutrients. They make their sugar from sunlight like other plants, but they get extra minerals from animals. For that they have turned the ends of their leaves into traps.\n\nThe trigger is a small set of hairs. When one is bent, an electric pulse runs across the trap. One pulse has no visible effect. A second within roughly 20 to 30 seconds makes the two halves flip from bulging outward to bulging inward, and the trap is shut.\n\nIt has only begun to count, though. In 2016 a team led by Rainer Hedrich in Würzburg, Germany, showed what happens next. A captured insect panics and keeps setting off pulses. After about five of them, glands start to make digestive juice. The more pulses, the more of the pumps that take up nutrients are built. So the plant measures how lively, and probably how big, its meal is.\n\nHow can a leaf remember? In 2020, researchers bred flytraps that glow when calcium rises inside their cells. Each touch sends a wave of calcium over the leaf, and it fades within about a minute. If the next wave arrives in time, the two add up and cross a limit.\n\nIf you own one, do not tease it. Closing for nothing wastes its strength.",
+      "deep_dive": "\"Counting\" sounds like thinking, but the flytrap needs no brain for it. It uses chemistry with a built-in clock.\n\nA bent hair produces an electric pulse, much like the signals in our nerves. With each pulse the calcium level in the trap's cells jumps up, reaches its peak within seconds and then sinks. After about a minute it has largely gone. If a second pulse comes early enough, its calcium is added to what is left, and a threshold is crossed. If it comes later, the total stays below the line and the leaf stays open. In one test, a late second touch failed to close the trap, but a third shortly after it did.\n\nWhat happens later works through a hormone called jasmonate, which many plants use when insects chew on them. The flytrap seems to have turned an alarm into a dinner bell. As the hormone rises, the trap seals itself tightly and becomes a kind of stomach. Researchers played \"insect\" with up to 60 pulses in an hour, and genes for enzymes and transport proteins answered in step with the number.\n\nSometimes a fault teaches the most. At a plant fair, Sönke Scherzer came across a flytrap that did not close at the second touch. The team named it Dyscalculia, after the difficulty some people have with numbers. Its electric pulses are normal. The problem lies in reading the calcium signal.\n\nOne question remains: does the plant eat the very insects that pollinate it? In 2018, a group from North Carolina State University compared visitors to the flowers with the prey in more than 200 traps. The three most important pollinators, a small bee and two beetles, were never in the traps. The flowers stand on tall stalks, high above the danger.\n\nThe wild plants depend on us. They need open ground that burns from time to time, and two thirds of all known plants live in just three populations. Digging them up is a serious crime in North Carolina."
+    },
+    "vi": {
+      "kids": "Cây bắt ruồi là loài cây ăn côn trùng. Lá của nó trông như những cái miệng nhỏ đang há ra.\n\nBên trong có mấy sợi lông tí xíu. Một con ruồi bò vào, chạm phải sợi lông. Một! Cây vẫn chờ. Ruồi lại chạm lần nữa. Hai! Phập, bẫy sập lại.\n\nCon ruồi giãy giụa, cứ chạm vào lông mãi. Ba, bốn, năm! Lúc này cây đã biết: đây là thức ăn thật. Nó tiết ra chất lỏng, từ từ biến con ruồi thành bữa ăn.\n\nSao cây lại cần ruồi? Vì vùng đất ướt nơi nó sống có quá ít chất nuôi cây.",
+      "explorer": "Mỗi lần sập bẫy, cây tốn năng lượng. Cứ có giọt mưa hay chiếc lá rơi vào mà cũng sập thì thật phí. Vì vậy cây bắt ruồi biết đếm.\n\nMỗi nửa chiếc bẫy có ba, bốn sợi lông cứng. Lần chạm đầu tiên gửi một tín hiệu điện chạy khắp lá, nhưng chưa có gì nhúc nhích. Cây \"nhớ\" lần chạm ấy trong khoảng nửa phút. Nếu trong lúc đó có lần chạm thứ hai, bẫy sập lại chỉ trong khoảng một phần mười giây. Nếu không, cây đếm lại từ đầu.\n\nSập rồi, cây vẫn chưa tiêu hóa ngay. Con mồi vùng vẫy và liên tục đụng vào lông. Từ khoảng tín hiệu thứ năm trở đi, cây mới tiết dịch phân hủy con mồi. Chừng mười ngày sau, bẫy mở ra, chỉ còn lại lớp vỏ rỗng.\n\nNgoài tự nhiên, loài cây này chỉ mọc ở hai bang Bắc Carolina và Nam Carolina của nước Mỹ.",
+      "adult": "Cây bắt ruồi mọc trên đất cát ẩm ướt, rất nghèo dinh dưỡng. Nó vẫn tạo đường từ ánh nắng như mọi cây xanh, nhưng phải lấy thêm khoáng chất từ động vật. Để làm được vậy, phần đầu lá của nó đã biến thành bẫy.\n\nBộ phận khởi động là vài sợi lông. Khi một sợi bị uốn cong, một xung điện chạy qua chiếc bẫy. Chỉ một xung thì chưa thấy gì. Nếu có xung thứ hai trong vòng chừng 20 đến 30 giây, hai nửa lá đang phồng ra ngoài sẽ lật thành cong vào trong, và bẫy khép lại.\n\nNhưng cây mới chỉ bắt đầu đếm. Năm 2016, nhóm của Rainer Hedrich ở Würzburg, Đức, cho biết chuyện gì diễn ra tiếp theo. Con mồi hoảng loạn, liên tục tạo ra xung điện. Sau khoảng năm xung, các tuyến trong lá bắt đầu tiết dịch tiêu hóa. Càng nhiều xung, cây càng làm ra nhiều \"máy bơm\" để hút chất dinh dưỡng. Như vậy, cây đo được con mồi khỏe đến đâu, và có lẽ cả lớn nhỏ ra sao.\n\nLàm sao một chiếc lá nhớ được? Năm 2020, các nhà nghiên cứu tạo ra những cây bắt ruồi phát sáng khi lượng canxi trong tế bào tăng lên. Mỗi lần chạm gửi một đợt sóng canxi lan khắp lá rồi phai đi trong khoảng một phút. Nếu đợt sóng sau đến kịp, hai đợt cộng lại và vượt ngưỡng.\n\nNếu nhà bạn trồng cây này, đừng trêu nó. Sập bẫy vô ích làm cây phí sức.",
+      "deep_dive": "Nói \"biết đếm\" thì nghe như cây biết suy nghĩ, nhưng cây bắt ruồi chẳng cần đến não. Nó dùng hóa học, kèm một chiếc đồng hồ có sẵn bên trong.\n\nSợi lông bị uốn cong tạo ra một xung điện, khá giống tín hiệu trong dây thần kinh của ta. Theo mỗi xung, lượng canxi trong tế bào của bẫy vọt lên, đạt đỉnh sau vài giây rồi giảm. Khoảng một phút sau, nó gần như tan hết. Nếu xung thứ hai đến đủ sớm, lượng canxi mới cộng vào phần còn lại và vượt qua một ngưỡng. Nếu đến muộn, tổng số vẫn dưới ngưỡng và lá vẫn mở. Trong một thí nghiệm, lần chạm thứ hai đến trễ không làm bẫy sập, nhưng lần thứ ba ngay sau đó thì có.\n\nCác bước tiếp theo nhờ một hoóc-môn tên là jasmonat, thứ mà nhiều loài cây dùng khi bị côn trùng gặm. Có vẻ cây bắt ruồi đã biến chuông báo động thành chuông gọi ăn cơm. Khi hoóc-môn tăng, bẫy khép thật kín và trở thành một kiểu dạ dày. Các nhà nghiên cứu đóng vai \"con mồi\", tạo tới 60 xung trong một giờ, và các gen làm ra enzym cùng protein vận chuyển hoạt động mạnh dần theo số xung.\n\nĐôi khi một lỗi hỏng lại dạy ta nhiều nhất. Ở một hội chợ cây cảnh, Sönke Scherzer gặp một cây bắt ruồi không chịu sập khi chạm lần hai. Nhóm đặt tên nó là Dyscalculia, theo tên chứng khó học toán ở người. Xung điện của cây vẫn bình thường. Trục trặc nằm ở khâu \"đọc\" tín hiệu canxi.\n\nCòn một câu hỏi: cây có ăn luôn những côn trùng thụ phấn cho mình không? Năm 2018, một nhóm ở Đại học Bang Bắc Carolina so sánh côn trùng ghé thăm hoa với con mồi trong hơn 200 chiếc bẫy. Ba loài thụ phấn quan trọng nhất, gồm một loài ong nhỏ và hai loài bọ cánh cứng, không hề có trong bẫy. Hoa mọc trên cuống dài, cao hơn hẳn chỗ nguy hiểm.\n\nCây hoang dã còn trông cậy vào con người. Chúng cần những khoảng đất trống thỉnh thoảng có lửa cháy qua, và hai phần ba số cây đã biết chỉ nằm trong ba quần thể. Ở Bắc Carolina, đào trộm cây này là trọng tội."
+    }
+  },
+  "didYouKnow": {
+    "en": "Its white flowers stand on tall stalks, far above the traps. The bees that help the plant were not found among its victims!",
+    "vi": "Hoa trắng của nó mọc trên cuống dài, cao hơn hẳn những chiếc bẫy. Loài ong giúp cây thụ phấn không hề có trong số con mồi!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "digest",
+        "vi": "tiêu hóa"
+      },
+      "meaning": {
+        "en": "To break food down so that a body or plant can use it.",
+        "vi": "Phân hủy thức ăn để cơ thể hoặc cây dùng được."
+      }
+    },
+    {
+      "term": {
+        "en": "signal",
+        "vi": "tín hiệu"
+      },
+      "meaning": {
+        "en": "A message that makes something happen.",
+        "vi": "Thông điệp khiến một việc xảy ra."
+      }
+    },
+    {
+      "term": {
+        "en": "pollinate",
+        "vi": "thụ phấn"
+      },
+      "meaning": {
+        "en": "To carry pollen from flower to flower so that seeds can grow.",
+        "vi": "Mang phấn hoa từ hoa này sang hoa khác để cây kết hạt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does this plant catch insects?",
+        "vi": "Vì sao cây này bắt côn trùng?"
+      },
+      "choices": [
+        {
+          "en": "To clean the air around it",
+          "vi": "Để làm sạch không khí"
+        },
+        {
+          "en": "Because the buzzing is too loud",
+          "vi": "Vì chúng vo ve ồn ào quá"
+        },
+        {
+          "en": "Its soil has too little plant food",
+          "vi": "Vì đất có quá ít chất nuôi cây"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It grows on poor, wet ground. Insects give it what the soil lacks.",
+        "vi": "Nó mọc trên đất ướt nghèo dinh dưỡng. Côn trùng cho nó những chất đất thiếu."
+      }
+    },
+    {
+      "question": {
+        "en": "Where are the flowers of a Venus flytrap?",
+        "vi": "Hoa của cây bắt ruồi ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "High above the traps",
+          "vi": "Trên cao, xa bẫy"
+        },
+        {
+          "en": "Inside the traps",
+          "vi": "Bên trong bẫy"
+        },
+        {
+          "en": "Under the ground",
+          "vi": "Dưới lòng đất"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Tall stalks keep the flowers and their visitors away from the traps.",
+        "vi": "Cuống dài giữ cho hoa và khách ghé thăm ở xa những chiếc bẫy."
+      }
+    }
+  ],
+  "related": [
+    "how-pitcher-plants-trap",
+    "how-the-shy-plant-folds",
+    "how-plants-eat-sunlight",
+    "how-nerves-carry-messages"
+  ],
+  "sources": [
+    {
+      "title": "University of Würzburg: How the Venus flytrap counts",
+      "url": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/how-the-venus-flytrap-counts"
+    },
+    {
+      "title": "University of Würzburg: Mutant with counting disability",
+      "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/news-archive/detail/news/mutant-with-counting-disability/"
+    },
+    {
+      "title": "Current Biology, 2016: The Venus flytrap counts prey-induced action potentials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4751343/"
+    },
+    {
+      "title": "North Carolina State University: Venus flytraps don't eat their pollinators",
+      "url": "https://www.eurekalert.org/news-releases/867358"
+    },
+    {
+      "title": "U.S. Fish and Wildlife Service: Venus flytrap, 2023",
+      "url": "https://fws.gov/press-release/2023-07/successful-protection-and-management-efforts-keep-venus-flytrap-endangered"
+    },
+    {
+      "title": "Wikipedia: Venus flytrap",
+      "url": "https://en.wikipedia.org/wiki/Venus_flytrap"
+    }
+  ]
+}
