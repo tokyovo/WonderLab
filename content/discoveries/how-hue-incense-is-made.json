@@ -117,27 +117,27 @@
   "quiz": [
     {
       "question": {
-        "en": "Why are the incense bundles in Thủy Xuân so colorful today?",
-        "vi": "Vì sao ngày nay những bó hương ở Thủy Xuân sặc sỡ như vậy?"
+        "en": "What is the thin stick inside the incense made of?",
+        "vi": "Que nhỏ bên trong cây hương làm bằng gì?"
       },
       "choices": [
         {
-          "en": "To please the visitors",
-          "vi": "Để khách tham quan thích"
+          "en": "Bamboo",
+          "vi": "Tre"
         },
         {
-          "en": "To keep mosquitoes away",
-          "vi": "Để xua muỗi quanh nhà"
+          "en": "Straw",
+          "vi": "Rơm"
         },
         {
-          "en": "To show how old they are",
-          "vi": "Để cho biết hương mấy tuổi"
+          "en": "Paper",
+          "vi": "Giấy"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "In the past, incense was brown with a dark red foot. The many colors came with the tourists.",
-        "vi": "Ngày trước hương chỉ có màu nâu và chân đỏ sẫm. Nhiều màu là để thu hút du khách."
+        "en": "Bamboo is split into thin sticks and dried in the sun. The fragrant dough goes around them.",
+        "vi": "Tre được chẻ thành que mảnh rồi phơi nắng. Bột thơm được se bên ngoài."
       }
     },
     {
