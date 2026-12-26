@@ -1,0 +1,182 @@
+{
+  "slug": "how-mummies-were-made",
+  "category": "history",
+  "color": "earth",
+  "icon": "⚱️",
+  "title": {
+    "en": "How mummies were made",
+    "vi": "Xác ướp được làm thế nào?"
+  },
+  "hook": {
+    "en": "Scientists sniffed very old mummies, and the smell was rather nice!",
+    "vi": "Các nhà khoa học ngửi thử xác ướp cổ, và mùi lại khá dễ chịu!"
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The painted wooden coffin of an Egyptian named Senbi, with two eyes and rows of hieroglyphs on its side.",
+      "vi": "Quan tài gỗ sơn màu của một người Ai Cập tên Senbi, bên hông có vẽ đôi mắt và những hàng chữ tượng hình."
+    },
+    "credit": "Cleveland Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://clevelandart.org/art/1914.716"
+  },
+  "guess": {
+    "question": {
+      "en": "What did the ancient Egyptians use to dry a body before wrapping it?",
+      "vi": "Người Ai Cập cổ đại dùng gì để làm khô thi thể trước khi quấn vải?"
+    },
+    "choices": [
+      {
+        "en": "Hot steam",
+        "vi": "Hơi nước nóng"
+      },
+      {
+        "en": "A kind of salt",
+        "vi": "Một loại muối"
+      },
+      {
+        "en": "Dry leaves",
+        "vi": "Lá cây khô"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "A natural salt called natron pulled the water out. Things that are very dry do not rot easily.",
+      "vi": "Một loại muối tự nhiên tên là natron hút hết nước ra. Thứ gì rất khô thì khó bị thối rữa."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The ancient Egyptians believed in a life after death. They thought a person would still need their body there. So they took great care of it.\n\nHelpers dried the body with a special salt. Then they rubbed it with oils that smelled nice. Last, they wrapped it in long strips of linen cloth. The whole job took up to 70 days!\n\nAnimals became mummies too: cats, dogs and birds called ibises. More than one million animal mummies have been found!",
+      "explorer": "A mummy is a body whose skin or other soft parts have lasted for a very long time. Usually tiny living things such as bacteria break a body down. They need water. Take the water away, and the body can last.\n\nIn early Egypt, hot dry sand sometimes did this by itself. Later, specially trained priests did the work. They took out the organs that spoil fastest and kept several of them in jars. They covered the body with natron, a salt from dry lake beds. It soaks up water. After weeks of drying came oils, resins and many layers of linen.\n\nThe heart mattered most, because Egyptians believed that people think with it. They pictured the heart being weighed against a feather after death. Only a good person's heart passed the test.\n\nNot everyone could pay for the full treatment. Many poor people were simply wrapped in cloth and buried in the desert.",
+      "adult": "Egyptians left few instructions for making mummies. Much of what we know came from Greek visitors, above all Herodotus in the fifth century BC. Today chemistry fills the gaps.\n\nIn 2016, archaeologists at Saqqara, near Cairo, discovered an embalming workshop about 2,500 years old. Many jars still carried labels, and some had instructions for use. In 2023, researchers analyzed residues in 31 vessels. Different recipes served the head, the bandages and the washing. They held oils and resins from juniper, cypress and cedar, animal fat, beeswax and bitumen from the Dead Sea. The great surprise was dammar and elemi, resins from trees of the tropical forests. Dammar grows no nearer than southern India, so Egyptian funerals were tied to very long trade routes.\n\nThe embalmers knew what worked. Several of these substances fight bacteria and keep insects away.\n\nThey also began early. Tests on a body from about 3600 BC found linen, conifer resin and plant extracts, long before the pyramids.\n\nIn 2025, a team studied the scent of nine mummified bodies in Cairo with instruments and trained human noses. The main notes were woody, spicy and sweet. The researchers worked with Egyptian colleagues and stressed respect. A mummy, after all, is a person whom somebody once mourned.",
+      "deep_dive": "Decay is chemistry carried out by living things. Bacteria and the body's own enzymes break tissue down. Making a mummy means stopping them, and nature and people have found several ways: dry heat, cold, salt, smoke and resin.\n\nEgypt's best known method used natron, a natural mix of sodium salts collected at places such as Wadi Natrun. It absorbs water, and when damp it becomes alkaline, which bacteria dislike. The number 70 appears often, but not always with the same meaning. Herodotus wrote of 70 days in the salt. Other accounts give up to 70 days for the whole process, including the wrapping.\n\nHerodotus described three price levels. The most expensive included removing the brain and the organs. The cheapest was little more than cleaning and salt. Practices also changed over more than three thousand years, so no single recipe is \"the\" Egyptian one. The Saqqara jars also settled an old quarrel. Scholars had argued for a century whether the \"cedar\" in Herodotus was really juniper. The jars held both.\n\nEgypt was not first. The Chinchorro people on the coast of Chile and Peru prepared their dead about 7,000 years ago. In 2025, a study reported something older still: bones from graves in southern China and Southeast Asia, some more than 10,000 years old, bore marks of gentle heat and soot. The authors, who compared them with customs still alive in Papua, think the dead were dried over smoky fires. Only bones survive, so whether to call them mummies depends on the definition.\n\nScans now let researchers look inside without unwrapping anything. That matters. European aristocrats once bought mummies and unwrapped them to entertain guests, and painters used a brown color made from ground mummies. The 2025 team took the opposite path and agreed on respectful rules with Egyptian colleagues first."
+    },
+    "vi": {
+      "kids": "Người Ai Cập cổ đại tin rằng sau khi chết còn có một cuộc sống khác. Họ nghĩ ở đó người ta vẫn cần đến thân thể của mình. Vì thế họ chăm sóc nó rất cẩn thận.\n\nNhững người thợ làm khô thi thể bằng một loại muối đặc biệt. Rồi họ xoa các loại dầu thơm. Cuối cùng, họ quấn quanh bằng những dải vải lanh dài. Tất cả mất đến 70 ngày!\n\nĐộng vật cũng được ướp xác: mèo, chó và loài chim tên là cò quăm. Người ta đã tìm thấy hơn một triệu xác ướp động vật!",
+      "explorer": "Xác ướp là thi thể mà da hoặc các phần mềm khác còn lại sau một thời gian rất dài. Thông thường, những sinh vật tí hon như vi khuẩn sẽ phân hủy cơ thể. Chúng cần nước. Lấy hết nước đi thì cơ thể có thể tồn tại lâu.\n\nỞ Ai Cập thời đầu, cát nóng và khô đôi khi tự làm được việc này. Về sau, các thầy tế được đào tạo riêng đảm nhận công việc. Họ lấy ra những cơ quan dễ hỏng nhất và giữ một số trong các chiếc bình. Họ phủ natron, một loại muối lấy từ lòng hồ cạn, lên thi thể. Nó hút nước rất mạnh. Sau nhiều tuần làm khô là đến dầu, nhựa cây và nhiều lớp vải lanh.\n\nTrái tim là quan trọng nhất, vì người Ai Cập tin rằng con người suy nghĩ bằng tim. Họ hình dung sau khi chết, trái tim được đặt lên cân với một chiếc lông vũ. Chỉ trái tim của người tốt mới vượt qua.\n\nKhông phải ai cũng trả nổi chi phí cho cách làm đầy đủ. Nhiều người nghèo chỉ được quấn vải rồi chôn ở sa mạc.",
+      "adult": "Người Ai Cập để lại rất ít chỉ dẫn về cách ướp xác. Phần lớn hiểu biết của chúng ta đến từ những du khách Hy Lạp, nhất là Herodotus ở thế kỷ 5 trước Công nguyên. Ngày nay, hóa học lấp dần các khoảng trống.\n\nNăm 2016, các nhà khảo cổ ở Saqqara, gần Cairo, phát hiện một xưởng ướp xác khoảng 2.500 năm tuổi. Nhiều chiếc bình vẫn còn nhãn, một số có cả chỉ dẫn sử dụng. Năm 2023, các nhà nghiên cứu phân tích cặn trong 31 chiếc bình. Đầu, băng vải và việc tắm rửa có công thức riêng. Trong đó có dầu và nhựa của cây bách xù, bách và tuyết tùng, mỡ động vật, sáp ong và nhựa đường từ Biển Chết. Bất ngờ lớn nhất là nhựa dammar và elemi, lấy từ cây rừng nhiệt đới. Nơi gần nhất có dammar là miền nam Ấn Độ, nên tang lễ ở Ai Cập gắn với những tuyến buôn bán rất dài.\n\nNgười ướp xác biết thứ gì có tác dụng. Nhiều chất trong số này chống vi khuẩn và xua côn trùng.\n\nHọ cũng bắt đầu từ rất sớm. Xét nghiệm một thi thể khoảng năm 3600 trước Công nguyên cho thấy có vải lanh, nhựa cây lá kim và chiết xuất thực vật, rất lâu trước các kim tự tháp.\n\nNăm 2025, một nhóm nghiên cứu mùi của chín thi thể ướp ở Cairo bằng máy đo và bằng mũi của những người được huấn luyện. Mùi chính là mùi gỗ, mùi gia vị và mùi ngọt. Nhóm làm việc cùng đồng nghiệp Ai Cập và nhấn mạnh sự tôn trọng. Suy cho cùng, xác ướp là một con người mà ai đó từng thương tiếc.",
+      "deep_dive": "Thối rữa là hóa học do sinh vật sống thực hiện. Vi khuẩn và chính enzim của cơ thể phân hủy các mô. Ướp xác nghĩa là chặn chúng lại, và thiên nhiên cùng con người đã có nhiều cách: nóng khô, lạnh, muối, khói và nhựa cây.\n\nPhương pháp nổi tiếng nhất của Ai Cập dùng natron, hỗn hợp muối natri tự nhiên lấy ở những nơi như Wadi Natrun. Nó hút nước, và khi ẩm thì có tính kiềm, thứ mà vi khuẩn không ưa. Con số 70 hay được nhắc đến, nhưng không phải lúc nào cũng cùng một nghĩa. Herodotus viết rằng thi thể nằm trong muối 70 ngày. Các mô tả khác nói cả quá trình, gồm việc quấn vải, mất đến 70 ngày.\n\nHerodotus mô tả ba mức giá. Mức đắt nhất gồm cả việc lấy não và nội tạng. Mức rẻ nhất chỉ hơn việc làm sạch và ướp muối một chút. Cách làm cũng thay đổi trong hơn ba nghìn năm, nên không có công thức nào là công thức duy nhất của Ai Cập. Những chiếc bình ở Saqqara còn khép lại một cuộc tranh cãi cũ. Suốt một thế kỷ, giới học giả bàn xem \"tuyết tùng\" trong sách Herodotus có thật ra là bách xù hay không. Trong bình có cả hai.\n\nAi Cập không phải nơi đầu tiên. Người Chinchorro ở bờ biển Chile và Peru đã xử lý thi thể người chết từ khoảng 7.000 năm trước. Năm 2025, một nghiên cứu công bố điều còn xưa hơn: xương trong các ngôi mộ ở miền nam Trung Quốc và Đông Nam Á, một số hơn 10.000 năm tuổi, mang dấu vết của nhiệt nhẹ và muội khói. Các tác giả so sánh với phong tục vẫn còn ở Papua và cho rằng người chết đã được hong khô trên lửa khói. Vì chỉ còn lại xương, có gọi đó là xác ướp hay không còn tùy định nghĩa.\n\nMáy quét ngày nay giúp nhìn vào bên trong mà không phải tháo lớp vải nào. Điều đó rất quan trọng. Giới quý tộc châu Âu từng mua xác ướp về tháo vải để mua vui cho khách, còn họa sĩ dùng một loại màu nâu làm từ xác ướp nghiền. Nhóm nghiên cứu năm 2025 làm ngược lại: họ cùng đồng nghiệp Ai Cập thống nhất cách làm tôn trọng ngay từ đầu."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 2025, trained sniffers studied nine mummies in Cairo. They described the smell as woody, spicy and sweet.",
+    "vi": "Năm 2025, những người ngửi mùi được huấn luyện nghiên cứu chín xác ướp ở Cairo. Họ tả đó là mùi gỗ, mùi gia vị và mùi ngọt."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "mummy",
+        "vi": "xác ướp"
+      },
+      "meaning": {
+        "en": "A body that has been kept from rotting for a very long time.",
+        "vi": "Thi thể được giữ không bị thối rữa trong thời gian rất dài."
+      }
+    },
+    {
+      "term": {
+        "en": "natron",
+        "vi": "natron"
+      },
+      "meaning": {
+        "en": "A natural salt that soaks up water.",
+        "vi": "Loại muối tự nhiên hút nước rất mạnh."
+      }
+    },
+    {
+      "term": {
+        "en": "linen",
+        "vi": "vải lanh"
+      },
+      "meaning": {
+        "en": "Cloth made from the flax plant.",
+        "vi": "Vải dệt từ sợi cây lanh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did they wrap around the body at the end?",
+        "vi": "Cuối cùng, người ta quấn gì quanh thi thể?"
+      },
+      "choices": [
+        {
+          "en": "Paper",
+          "vi": "Giấy"
+        },
+        {
+          "en": "Linen cloth",
+          "vi": "Vải lanh"
+        },
+        {
+          "en": "Soft sheepskin",
+          "vi": "Da cừu mềm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Long strips of linen went around in many layers.",
+        "vi": "Những dải vải lanh dài được quấn thành nhiều lớp."
+      }
+    },
+    {
+      "question": {
+        "en": "How did the mummies in Cairo smell to the trained sniffers?",
+        "vi": "Nhóm người ngửi mùi thấy xác ướp ở Cairo có mùi thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Woody, spicy and sweet",
+          "vi": "Mùi gỗ, gia vị và ngọt"
+        },
+        {
+          "en": "Like fish and old cheese",
+          "vi": "Như cá và phô mai cũ"
+        },
+        {
+          "en": "They had no smell at all",
+          "vi": "Hoàn toàn không có mùi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Much of the pleasant smell may come from the oils and resins of the embalmers.",
+        "vi": "Mùi dễ chịu ấy có thể phần nhiều đến từ dầu và nhựa cây của người ướp xác."
+      }
+    }
+  ],
+  "related": [
+    "who-was-tutankhamun",
+    "how-the-sphinx-was-carved",
+    "how-hieroglyphs-worked"
+  ],
+  "sources": [
+    {
+      "title": "UCL via EurekAlert: The smell of mummified bodies (2025)",
+      "url": "https://www.eurekalert.org/news-releases/1073141"
+    },
+    {
+      "title": "University of York: Mummification, traces of a global network (2023)",
+      "url": "https://york.ac.uk/news-and-events/news/2023/research/mummification%E2%80%93traces-of-a-global-network"
+    },
+    {
+      "title": "Live Science: World's oldest mummies were smoke-dried (2025)",
+      "url": "https://livescience.com/archaeology/worlds-oldest-mummies-were-smoke-dried-10-000-years-ago-in-china-and-southeast-asia-researchers-find"
+    },
+    {
+      "title": "Scientific American: Substances used to embalm mummies (2023)",
+      "url": "https://www.scientificamerican.com/article/surprising-chemicals-were-used-to-embalm-egyptian-mummies/"
+    },
+    {
+      "title": "Wikipedia: Ancient Egyptian funerary practices",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_funerary_practices"
+    },
+    {
+      "title": "Wikipedia: Mummy",
+      "url": "https://en.wikipedia.org/wiki/Mummy"
+    }
+  ]
+}
