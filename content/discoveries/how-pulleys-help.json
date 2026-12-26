@@ -1,0 +1,203 @@
+{
+  "slug": "how-pulleys-help",
+  "category": "science",
+  "color": "ocean",
+  "icon": "⛵",
+  "title": {
+    "en": "How Do Pulleys Make Lifting Easy?",
+    "vi": "Ròng rọc giúp ta nâng vật thế nào?"
+  },
+  "hook": {
+    "en": "A wheel, a rope, and suddenly you are much stronger.",
+    "vi": "Một bánh xe, một sợi dây, và bỗng nhiên bạn khỏe hơn hẳn."
+  },
+  "search": {
+    "en": [
+      "rope",
+      "sailing ship",
+      "crane",
+      "flagpole",
+      "Archimedes",
+      "simple machine",
+      "warship"
+    ],
+    "vi": [
+      "sợi dây",
+      "thuyền buồm",
+      "cần cẩu",
+      "cột cờ",
+      "Archimedes",
+      "máy cơ đơn giản",
+      "tàu chiến"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A white pulley block with ropes hangs beside the wooden mast of a sailing ship, under a blue sky",
+      "vi": "Một chiếc ròng rọc màu trắng với những sợi dây treo cạnh cột buồm gỗ của con thuyền, dưới bầu trời xanh"
+    },
+    "credit": "Joe Mabel",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adventuress_-_rope_and_rigging_16.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Around 1800, sailors on a big sailing warship pulled everything by rope. How many pulleys did such a ship need?",
+      "vi": "Khoảng năm 1800, thủy thủ trên tàu chiến buồm lớn kéo mọi thứ bằng dây. Mỗi con tàu như vậy cần bao nhiêu ròng rọc?"
+    },
+    "choices": [
+      {
+        "en": "About 10",
+        "vi": "Khoảng 10"
+      },
+      {
+        "en": "About 1,000",
+        "vi": "Khoảng 1.000"
+      },
+      {
+        "en": "About 100",
+        "vi": "Khoảng 100"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The heavy sails and guns had to be moved by hand, and ropes ran everywhere. So a big warship needed around a thousand pulleys!",
+      "vi": "Những cánh buồm và khẩu pháo nặng đều phải kéo bằng tay, dây chạy khắp nơi. Vì thế một tàu chiến lớn cần cỡ một nghìn ròng rọc!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How does a flag get to the top of a tall pole? Nobody has to climb! There is a little wheel up there with a rope around it. You pull down, and the flag goes up.\n\nA wheel with a rope is called a pulley. One pulley turns your pull around.\n\nIf you use several pulleys together, something great happens. The rope goes up and down many times, and each piece of rope carries a bit of the weight. Then you could lift something very heavy!\n\nBut you have to pull a lot of rope.",
+      "explorer": "A pulley is a wheel with a groove for a rope. A single one, fixed at the top of a flagpole, does not make you stronger. It only changes the direction: you pull down, the flag goes up.\n\nThe magic begins when a pulley hangs on the load and moves along with it. Now two parts of the rope share the weight, so you need only about half the force. With four parts, it is about a quarter. The price is more rope. To lift the load by one meter, you must pull four meters.\n\nTry this trick from a NASA class. Two friends hold broomsticks half a meter apart. Tie a rope to one stick and loop it around both sticks five or six times. Now pull. Your friends can't keep the sticks apart! Watch your fingers, and put the rope around the sticks only.\n\nOld sailing ships were full of pulleys. A big warship around 1800 needed about a thousand of them.",
+      "adult": "Pulleys do two different jobs. A fixed pulley changes the direction of a pull, which is handy because pulling down is easier than hauling up. A moving pulley, attached to the load, shares the weight between several parts of the rope. If four parts of rope hold the load, each carries a quarter. That is all you have to pull, apart from friction. In return you pull in four times as much rope.\n\nA set of pulleys with a rope threaded through them is called a block and tackle. Sailing ships depended on it. Around 1800 a large British warship needed about a thousand pulley blocks, and the navy ordered over 100,000 a year, all made by hand.\n\nThat demand helped to change how things are made. Between 1803 and 1805, machines designed by Marc Isambard Brunel were installed at the naval dockyard in Portsmouth. Each did one step and passed the work on. In 1808 they turned out 130,000 blocks. Ten men, it was said, could now do the work of 110 craftsmen. It was one of the first places where metal machines made things in large numbers.\n\nYou still meet pulleys every day. They sit in cranes, in many elevators and at the top of flagpoles.",
+      "deep_dive": "An old writer tells the most famous pulley story. According to Plutarch, Archimedes boasted to King Hiero of Syracuse that he could move any weight. The king asked for proof. So Archimedes chose a loaded ship that many men could hardly drag out of the dock. Sitting at a distance, he pulled gently on a rope, and the ship slid toward him as smoothly as if it were at sea. Plutarch wrote this about three hundred years later. Other ancient authors describe a different machine, and historians doubt many of the details.\n\nThe principle, though, is sound. In an ideal tackle the rope pulls equally hard all along its length. Count the parts of rope that hold the moving block, and you know how many times your pull is multiplied. Energy is not gained. Half the force always means twice the distance.\n\nIn practice friction spoils the sum. The rope bends stiffly and the wheels rub on their pins, so each extra pulley helps a little less than the rule promises. Shipbuilders therefore cared a great deal about good blocks. In the Portsmouth machines, the wheel of each block was given a metal lining so that it would wear less against its pin.\n\nPulleys are much older than that. They were known in Egypt and Mesopotamia almost 4,000 years ago. The Romans built cranes around them. Their simplest type had three pulleys, and one worker at the winch is thought to have been able to raise about 150 kilograms. Larger ones used sets of five pulleys, and in some of them people walked inside a big wheel to wind up the rope.\n\nThe block machines at Portsmouth ran for a remarkably long time. Production finally stopped only in the 1960s."
+    },
+    "vi": {
+      "kids": "Làm sao lá cờ lên được tận đỉnh cột cao? Chẳng ai phải trèo cả! Trên đó có một bánh xe nhỏ với sợi dây vắt qua. Bạn kéo xuống, lá cờ đi lên.\n\nBánh xe có sợi dây vắt qua gọi là ròng rọc. Một ròng rọc giúp đổi chiều kéo của bạn.\n\nNếu dùng nhiều ròng rọc cùng lúc thì còn hay hơn nữa. Sợi dây chạy lên chạy xuống nhiều lần, và mỗi đoạn dây đỡ một phần sức nặng. Khi ấy, ngay cả bạn cũng nâng được vật rất nặng!\n\nCó điều, bạn phải kéo thật nhiều dây.",
+      "explorer": "Ròng rọc là một bánh xe có rãnh để luồn dây. Nếu chỉ có một chiếc gắn chặt trên đỉnh cột cờ, nó không làm bạn khỏe hơn. Nó chỉ đổi chiều: bạn kéo xuống, lá cờ đi lên.\n\nĐiều kỳ diệu bắt đầu khi ròng rọc treo vào vật nặng và di chuyển theo vật. Lúc này hai đoạn dây cùng chia nhau sức nặng, nên bạn chỉ cần khoảng một nửa lực. Nếu có bốn đoạn dây thì chỉ cần khoảng một phần tư. Cái giá là phải kéo nhiều dây hơn. Muốn nâng vật lên một mét, bạn phải kéo bốn mét dây.\n\nHãy thử trò này, lấy từ một lớp học của NASA. Hai người bạn cầm hai cán chổi, cách nhau nửa mét. Buộc dây vào một cán rồi quấn qua lại cả hai cán năm, sáu vòng. Giờ thì kéo. Hai bạn kia không thể giữ hai cán chổi xa nhau! Cẩn thận kẹp ngón tay, và chỉ quấn dây quanh cán chổi thôi nhé.\n\nTàu buồm ngày xưa có rất nhiều ròng rọc. Một tàu chiến lớn khoảng năm 1800 cần tới cỡ một nghìn chiếc.",
+      "adult": "Ròng rọc làm hai việc khác nhau. Ròng rọc cố định đổi chiều lực kéo, rất tiện vì kéo xuống dễ hơn là kéo ngược lên. Ròng rọc động, gắn vào vật nặng, thì chia sức nặng cho nhiều đoạn dây. Nếu có bốn đoạn dây đỡ vật, mỗi đoạn chịu một phần tư. Đó cũng là toàn bộ lực bạn cần kéo, chưa kể ma sát. Đổi lại, bạn phải thu về số dây dài gấp bốn lần.\n\nMột bộ ròng rọc có dây luồn qua gọi là pa lăng. Tàu buồm sống nhờ nó. Khoảng năm 1800, một tàu chiến lớn của Anh cần khoảng một nghìn ròng rọc, và hải quân đặt hơn 100.000 chiếc mỗi năm, tất cả đều làm bằng tay.\n\nNhu cầu ấy góp phần thay đổi cách con người sản xuất. Từ năm 1803 đến 1805, những cỗ máy do Marc Isambard Brunel thiết kế được lắp đặt tại xưởng tàu hải quân ở Portsmouth. Mỗi máy làm một công đoạn rồi chuyển sang máy kế tiếp. Năm 1808, chúng cho ra 130.000 chiếc. Người ta nói rằng giờ đây mười người làm được việc của 110 thợ thủ công. Đây là một trong những nơi đầu tiên dùng máy móc bằng kim loại để sản xuất hàng loạt.\n\nNgày nay bạn vẫn gặp ròng rọc hằng ngày. Chúng nằm trong cần cẩu, trong nhiều thang máy và trên đỉnh cột cờ.",
+      "deep_dive": "Câu chuyện nổi tiếng nhất về ròng rọc do một tác giả thời xưa kể lại. Theo Plutarch, Archimedes khoe với vua Hiero ở Syracuse rằng ông có thể dịch chuyển bất cứ vật nặng nào. Nhà vua muốn thấy tận mắt. Archimedes bèn chọn một con tàu chở đầy hàng mà cả đám đông cũng khó lôi ra khỏi bến. Ngồi từ xa, ông nhẹ nhàng kéo sợi dây, và con tàu lướt về phía ông êm như đang ở trên biển. Plutarch viết điều này khoảng ba trăm năm sau. Các tác giả cổ khác lại tả một loại máy khác, và giới sử học nghi ngờ nhiều chi tiết.\n\nDù vậy, nguyên lý thì đúng. Trong một pa lăng lý tưởng, sợi dây kéo mạnh như nhau trên suốt chiều dài. Hãy đếm số đoạn dây giữ khối ròng rọc di động, bạn sẽ biết sức kéo của mình được nhân lên bao nhiêu lần. Năng lượng thì không tăng thêm. Lực giảm một nửa thì quãng đường luôn dài gấp đôi.\n\nTrên thực tế, ma sát làm phép tính kém đẹp đi. Sợi dây cứng, khó uốn, còn bánh xe thì cọ vào trục, nên mỗi ròng rọc thêm vào lại giúp ít hơn một chút so với quy tắc. Vì thế người đóng tàu rất coi trọng ròng rọc tốt. Ở Portsmouth, bánh xe của mỗi chiếc được lót kim loại để đỡ bị mòn khi quay quanh trục.\n\nRòng rọc còn có từ xa xưa hơn nhiều. Người Ai Cập và Lưỡng Hà đã biết đến nó gần 4.000 năm trước. Người La Mã dùng nó để làm cần cẩu. Loại đơn giản nhất có ba ròng rọc, và người ta cho rằng một người quay tời có thể nâng khoảng 150 ki-lô-gam. Loại lớn hơn dùng từng bộ năm ròng rọc, và ở một số chiếc, người ta đi bộ bên trong một bánh xe khổng lồ để cuốn dây lên.\n\nNhững cỗ máy làm ròng rọc ở Portsmouth chạy lâu đến đáng nể. Mãi đến thập niên 1960, việc sản xuất mới dừng hẳn."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1808 new machines in Portsmouth, England, made 130,000 pulley blocks in one year. All of them were for the ships of the navy!",
+    "vi": "Năm 1808, những cỗ máy mới ở Portsmouth, nước Anh, làm ra 130.000 chiếc ròng rọc trong một năm. Tất cả đều dành cho tàu của hải quân!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pulley",
+        "vi": "ròng rọc"
+      },
+      "meaning": {
+        "en": "a wheel with a groove that a rope runs over",
+        "vi": "bánh xe có rãnh để sợi dây chạy qua"
+      }
+    },
+    {
+      "term": {
+        "en": "block and tackle",
+        "vi": "pa lăng"
+      },
+      "meaning": {
+        "en": "a set of pulleys with one rope running through them",
+        "vi": "một bộ ròng rọc có một sợi dây luồn qua"
+      }
+    },
+    {
+      "term": {
+        "en": "load",
+        "vi": "tải trọng"
+      },
+      "meaning": {
+        "en": "the thing that is being lifted or pulled",
+        "vi": "vật được nâng lên hoặc kéo đi"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the single pulley at the top of a flagpole do?",
+        "vi": "Chiếc ròng rọc duy nhất trên đỉnh cột cờ làm việc gì?"
+      },
+      "choices": [
+        {
+          "en": "It makes the flag lighter",
+          "vi": "Nó làm lá cờ nhẹ đi"
+        },
+        {
+          "en": "It keeps the wind away",
+          "vi": "Nó chắn gió cho lá cờ"
+        },
+        {
+          "en": "It turns your pull around",
+          "vi": "Nó đổi chiều kéo của bạn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "You pull down and the flag goes up. A single fixed pulley changes the direction, but it does not make you stronger.",
+        "vi": "Bạn kéo xuống thì lá cờ đi lên. Một ròng rọc cố định chỉ đổi chiều chứ không làm bạn khỏe hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "Four parts of a rope hold a box. You want to lift it 1 meter. How much rope must you pull?",
+        "vi": "Có bốn đoạn dây đỡ một cái thùng. Bạn muốn nâng nó lên 1 mét. Bạn phải kéo bao nhiêu mét dây?"
+      },
+      "choices": [
+        {
+          "en": "4 meters",
+          "vi": "4 mét"
+        },
+        {
+          "en": "1 meter",
+          "vi": "1 mét"
+        },
+        {
+          "en": "A quarter of a meter",
+          "vi": "Một phần tư mét"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Each of the four parts must get 1 meter shorter, so you pull in 4 meters. That is the price for needing less strength.",
+        "vi": "Mỗi đoạn trong bốn đoạn đều phải ngắn đi 1 mét, nên bạn kéo về 4 mét. Đó là cái giá để đỡ tốn sức."
+      }
+    }
+  ],
+  "related": [
+    "how-levers-lift",
+    "how-elevators-stay-safe",
+    "how-archimedes-had-ideas",
+    "how-ships-of-steel-float"
+  ],
+  "sources": [
+    {
+      "title": "Portsmouth Block Mills (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portsmouth_Block_Mills"
+    },
+    {
+      "title": "Tug of War (NASA Glenn Research Center)",
+      "url": "https://www.grc.nasa.gov/www/K-12/Summer_Training/KaeAvenueES/TUG_OF_WAR.html"
+    },
+    {
+      "title": "Powerful Pulleys (TeachEngineering)",
+      "url": "https://teachengineering.org/lessons/view/cub_simple_lesson05"
+    },
+    {
+      "title": "Plutarch, Life of Marcellus (MIT Classics)",
+      "url": "https://classics.mit.edu/Plutarch/marcellu.html"
+    },
+    {
+      "title": "Pulley (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pulley"
+    },
+    {
+      "title": "Crane (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Crane_(machine)"
+    }
+  ]
+}
