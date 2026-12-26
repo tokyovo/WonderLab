@@ -1,0 +1,192 @@
+{
+  "slug": "what-is-the-zodiacal-light",
+  "category": "space",
+  "color": "night",
+  "icon": "🌌",
+  "title": {
+    "en": "What is the zodiacal light?",
+    "vi": "Ánh sáng hoàng đạo là gì?"
+  },
+  "hook": {
+    "en": "A rock star once left his studies of this glow. He came back to them 33 years later.",
+    "vi": "Một ngôi sao nhạc rock bỏ dở việc nghiên cứu quầng sáng này. 33 năm sau, ông quay lại."
+  },
+  "search": {
+    "en": [
+      "false dawn",
+      "night glow",
+      "cone",
+      "comet",
+      "night sky",
+      "Brian May"
+    ],
+    "vi": [
+      "bình minh giả",
+      "quầng sáng",
+      "bầu trời đêm",
+      "sao chổi",
+      "chân trời",
+      "Brian May"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A night photo from the La Silla observatory in Chile. A tall, pale cone of light rises from the horizon into a sky full of stars",
+      "vi": "Ảnh chụp ban đêm ở đài thiên văn La Silla, Chile. Một hình nón sáng nhạt và cao vươn lên từ chân trời giữa bầu trời đầy sao"
+    },
+    "credit": "Zdeněk Bardon (bardon.cz)/ESO",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zodiacal_light_at_La_SIlla_(zod_light_dk154).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "Long after sunset, a pale cone of light can stand in a very dark sky. What is shining there?",
+      "vi": "Mặt trời lặn đã lâu mà trên bầu trời thật tối vẫn có một hình nón sáng nhạt. Cái gì đang sáng ở đó?"
+    },
+    "choices": [
+      {
+        "en": "High clouds above the sea",
+        "vi": "Mây cao trên mặt biển"
+      },
+      {
+        "en": "The lamps of a city far away",
+        "vi": "Đèn của một thành phố xa"
+      },
+      {
+        "en": "Dust between the planets",
+        "vi": "Bụi giữa các hành tinh"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Tiny grains float around the Sun, far away from the Earth. Sunlight falls on them, and they glow.",
+      "vi": "Những hạt bụi tí hon trôi quanh Mặt Trời, cách xa Trái Đất. Ánh nắng chiếu vào làm chúng sáng lên."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Sun went down a long time ago. The sky is black and full of stars. But over there, a pale cone of light stands on the horizon!\n\nIt is not a cloud, and not a city. It is dust in space.\n\nBetween the planets float very many tiny grains. Most are too small to see one by one. But the Sun shines on all of them together, and so they glow softly.\n\nYou need a very dark place to see this light, far from street lamps. Even moonlight hides it!",
+      "explorer": "The space between the planets is not quite empty. Tiny grains of dust drift there, most of them smaller than the dot at the end of this sentence. Together they form a huge flat cloud around the Sun, shaped a bit like a pancake.\n\nFrom the Earth, we look into this pancake from the inside. When the Sun has just gone down far enough, its light still reaches the dust high above us. We see a pale cone that leans over the place where the Sun went down.\n\nIt is called the zodiacal light, because it lies along the path of the zodiac, the band of sky where the Sun, the Moon and the planets move.\n\nThe best times are around March and September. In the northern half of the world, which includes Vietnam, look west about 90 minutes after sunset in spring, or east before dawn in fall. You need a clear sky without the Moon and without city lights.",
+      "adult": "Many people have seen the zodiacal light without knowing it. They took it for the last bit of evening, or for the lamps of a town behind the hills. One thing helps to tell the difference: it is never pink. Evening colors are made in the air, but this light comes from far outside it.\n\nShortly before morning, it can look as if the day is starting too early. In Islam, the times of prayer depend on the dawn, so people had to look closely. Muslim tradition has a name for the wrong light: the false dawn. The true dawn follows later, as a bright line along the horizon.\n\nIn the 1680s, the astronomers Giovanni Domenico Cassini and Nicolas Fatio de Duillier studied the glow in Europe, and dust around the Sun became the explanation.\n\nAlmost 300 years later, a student in London measured how this dust moves. In 1974, he stopped, because his band was doing rather well. The band was Queen, and the student was the guitarist Brian May. He returned to the university in 2006 and finished his thesis in 2007.\n\nIf you want to look for yourself, drive far out of the city on a night without a Moon, together with adults. Give your eyes time to get used to the dark.",
+      "deep_dive": "The grains are small: from about 10 to 300 micrometers, so the largest ones are a third of a millimeter wide. They do not stay where they are. Sunlight slows them down a tiny bit all the time, and they spiral slowly toward the Sun. Without new supply, the cloud would disappear in the end. So somewhere, dust must be made again and again.\n\nBut where? For a long time, astronomers thought of two sources: the tails of active comets and crashes between asteroids. A computer model from 2010 pointed to something else. According to it, more than 85 percent comes from comets that belong to Jupiter's neighborhood and break apart from time to time. Most of them are nearly asleep and hardly have a tail.\n\nThen came a surprise. The Juno spacecraft was on its way to Jupiter when dust grains hit it at high speed and knocked off tiny splinters. Its cameras noticed them. From the places where this happened, a team concluded that much of the dust might come from Mars. Other researchers are not convinced. Dust detectors on several other spacecraft found no sign that Mars is an important source, and nobody has shown how so much dust could leave the planet. Comets are still the main suspects.\n\nThere is a second, even weaker glow. It lies exactly opposite the Sun, high in the sky at midnight. Its German name is \"Gegenschein,\" which means \"counter-shine.\" There, the grains are lit from the front, like the full Moon, so they look a little brighter than the dust around them.\n\nAnd if you ever see the cone itself: you are looking at the dust of our own solar system, seen from the inside."
+    },
+    "vi": {
+      "kids": "Mặt Trời đã lặn từ lâu. Bầu trời đen thẫm và đầy sao. Vậy mà ở đằng kia, một hình nón sáng nhạt đứng trên đường chân trời!\n\nĐó không phải là mây, cũng không phải thành phố. Đó là bụi trong vũ trụ.\n\nGiữa các hành tinh có vô số hạt bụi tí hon đang trôi. Phần lớn nhỏ đến mức không thể nhìn thấy từng hạt. Nhưng Mặt Trời chiếu vào tất cả cùng một lúc, thế là chúng sáng lên dịu dịu.\n\nMuốn thấy ánh sáng này, bạn phải đến một nơi thật tối, xa đèn đường. Ngay cả Mặt Trăng cũng quá sáng đối với nó!",
+      "explorer": "Khoảng không giữa các hành tinh không hẳn là trống rỗng. Ở đó có những hạt bụi tí hon trôi lơ lửng, phần lớn còn nhỏ hơn dấu chấm ở cuối câu này. Cùng nhau, chúng tạo thành một đám mây dẹt khổng lồ quanh Mặt Trời, hơi giống một chiếc bánh xèo.\n\nTừ Trái Đất, ta nhìn chiếc bánh ấy từ bên trong. Khi Mặt Trời đã xuống đủ sâu, ánh sáng của nó vẫn chiếu tới lớp bụi ở rất cao phía trên. Ta thấy một hình nón sáng nhạt nghiêng trên chỗ Mặt Trời vừa lặn.\n\nNó được gọi là ánh sáng hoàng đạo, vì nó nằm dọc theo hoàng đạo, dải trời nơi Mặt Trời, Mặt Trăng và các hành tinh đi qua.\n\nThời gian đẹp nhất là quanh tháng Ba và tháng Chín. Ở nửa phía bắc của Trái Đất, trong đó có Việt Nam, mùa xuân bạn hãy nhìn về phía tây khoảng 90 phút sau khi Mặt Trời lặn, còn mùa thu thì nhìn về phía đông trước lúc rạng sáng. Trời phải quang, không có trăng và không có ánh đèn thành phố.",
+      "adult": "Nhiều người đã từng thấy ánh sáng hoàng đạo mà không hề biết. Họ tưởng đó là chút ánh chiều còn sót lại, hoặc ánh đèn của một thị trấn sau dãy đồi. Có một điều giúp phân biệt: nó không bao giờ có màu hồng. Màu của hoàng hôn được tạo ra trong không khí, còn ánh sáng này đến từ rất xa bên ngoài.\n\nLúc gần sáng, nó có thể làm ta tưởng ngày đã bắt đầu sớm hơn. Trong đạo Hồi, giờ cầu nguyện phụ thuộc vào lúc bình minh, nên người ta phải quan sát thật kỹ. Truyền thống Hồi giáo có tên riêng cho ánh sáng dễ nhầm này: bình minh giả. Bình minh thật đến sau, như một vệt sáng dọc theo chân trời.\n\nVào những năm 1680, hai nhà thiên văn Giovanni Domenico Cassini và Nicolas Fatio de Duillier nghiên cứu quầng sáng này ở châu Âu, và bụi quanh Mặt Trời trở thành lời giải thích.\n\nGần 300 năm sau, một sinh viên ở London đo xem lớp bụi này chuyển động ra sao. Năm 1974, anh dừng lại vì ban nhạc của anh đang khá thành công. Đó là ban nhạc Queen, và chàng sinh viên ấy là tay ghi-ta Brian May. Năm 2006, ông trở lại trường đại học và hoàn thành luận án vào năm 2007.\n\nNếu muốn tự mình tìm, bạn hãy cùng người lớn đi thật xa thành phố vào một đêm không trăng. Hãy để mắt có thời gian quen với bóng tối.",
+      "deep_dive": "Các hạt bụi này rất nhỏ: từ khoảng 10 đến 300 micromét, nghĩa là hạt lớn nhất chỉ rộng một phần ba milimét. Chúng không đứng yên một chỗ. Ánh sáng Mặt Trời liên tục hãm chúng lại từng chút một, và chúng từ từ xoáy vào phía Mặt Trời. Nếu không có bụi mới bù vào, cuối cùng đám mây sẽ biến mất. Vậy ở đâu đó, bụi phải được tạo ra hết lần này đến lần khác.\n\nNhưng ở đâu? Suốt một thời gian dài, các nhà thiên văn nghĩ đến hai nguồn: đuôi của những sao chổi đang hoạt động và những vụ va chạm giữa các tiểu hành tinh. Một mô hình máy tính năm 2010 lại chỉ sang hướng khác. Theo mô hình này, hơn 85 phần trăm bụi đến từ những sao chổi thuộc họ Sao Mộc, thỉnh thoảng lại vỡ ra. Phần lớn chúng gần như đang ngủ và hầu như không có đuôi.\n\nRồi một điều bất ngờ xảy ra. Tàu Juno đang trên đường đến Sao Mộc thì bị những hạt bụi đâm vào với tốc độ cao, làm bắn ra các mảnh vụn tí hon. Máy ảnh trên tàu nhận thấy chúng. Từ những nơi xảy ra chuyện này, một nhóm nghiên cứu kết luận rằng phần lớn bụi có thể đến từ Sao Hỏa. Các nhà nghiên cứu khác chưa bị thuyết phục. Máy dò bụi trên nhiều con tàu khác không thấy dấu hiệu nào cho thấy Sao Hỏa là nguồn quan trọng, và chưa ai chỉ ra được làm sao nhiều bụi đến thế thoát khỏi hành tinh này. Sao chổi vẫn là \"nghi phạm\" chính.\n\nCòn có một quầng sáng thứ hai, yếu hơn nữa. Nó nằm đúng phía đối diện với Mặt Trời, trên cao vào lúc nửa đêm. Tên tiếng Đức của nó là \"Gegenschein\", nghĩa là \"ánh sáng đối diện\". Ở đó, các hạt bụi được chiếu từ phía trước, giống như Trăng tròn, nên trông sáng hơn một chút so với bụi xung quanh.\n\nVà nếu có ngày bạn thấy được hình nón ấy, hãy nhớ: bạn đang nhìn lớp bụi của chính hệ Mặt Trời chúng ta, từ bên trong."
+    }
+  },
+  "didYouKnow": {
+    "en": "The guitarist Brian May of the band Queen wrote his thesis about this dust. He began in 1970 and finished in 2007!",
+    "vi": "Tay ghi-ta Brian May của ban nhạc Queen viết luận án về lớp bụi này. Ông bắt đầu năm 1970 và hoàn thành năm 2007!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "horizon",
+        "vi": "đường chân trời"
+      },
+      "meaning": {
+        "en": "The line where the sky seems to touch the ground.",
+        "vi": "Đường mà bầu trời như chạm vào mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "dust",
+        "vi": "bụi"
+      },
+      "meaning": {
+        "en": "Very tiny grains that can float.",
+        "vi": "Những hạt rất nhỏ có thể trôi lơ lửng."
+      }
+    },
+    {
+      "term": {
+        "en": "planet",
+        "vi": "hành tinh"
+      },
+      "meaning": {
+        "en": "A big round world that moves around a star.",
+        "vi": "Một thế giới to và tròn quay quanh một ngôi sao."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where can you see this light best?",
+        "vi": "Ở đâu dễ thấy ánh sáng này nhất?"
+      },
+      "choices": [
+        {
+          "en": "Under a bright street lamp",
+          "vi": "Dưới một ngọn đèn đường sáng"
+        },
+        {
+          "en": "In a very dark place",
+          "vi": "Ở một nơi thật tối"
+        },
+        {
+          "en": "In a room with a big window",
+          "vi": "Trong phòng có cửa sổ lớn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The glow is so weak that lamps and even the Moon hide it.",
+        "vi": "Quầng sáng này yếu đến mức ánh đèn và cả ánh trăng cũng che mất nó."
+      }
+    },
+    {
+      "question": {
+        "en": "What was the job of Brian May, who studied this dust?",
+        "vi": "Brian May, người từng nghiên cứu lớp bụi này, làm nghề gì?"
+      },
+      "choices": [
+        {
+          "en": "He played guitar in a band",
+          "vi": "Chơi ghi-ta trong ban nhạc"
+        },
+        {
+          "en": "He flew to the Moon and back",
+          "vi": "Bay lên Mặt Trăng rồi trở về"
+        },
+        {
+          "en": "He was a cook on a big ship",
+          "vi": "Nấu ăn trên một con tàu lớn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "His band is called Queen. He also became a doctor of astrophysics.",
+        "vi": "Ban nhạc của ông tên là Queen. Ông còn là tiến sĩ vật lý thiên văn."
+      }
+    }
+  ],
+  "related": [
+    "what-are-meteor-showers",
+    "why-comets-have-tails",
+    "why-planets-orbit-one-way"
+  ],
+  "sources": [
+    {
+      "title": "ESO: Zodiacal light at La Silla",
+      "url": "https://www.eso.org/public/images/zod_light_dk154/"
+    },
+    {
+      "title": "EarthSky: Zodiacal light, or false dusk",
+      "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-zodiacal-light-or-false-dusk/"
+    },
+    {
+      "title": "Wikipedia: Zodiacal light",
+      "url": "https://en.wikipedia.org/wiki/Zodiacal_light"
+    },
+    {
+      "title": "Wikipedia: Brian May",
+      "url": "https://en.wikipedia.org/wiki/Brian_May"
+    }
+  ]
+}
