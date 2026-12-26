@@ -1,0 +1,199 @@
+{
+  "slug": "how-leafcutter-ants-farm",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🍃",
+  "title": {
+    "en": "How Leafcutter Ants Farm",
+    "vi": "Kiến cắt lá làm nông thế nào?"
+  },
+  "hook": {
+    "en": "Bits of leaves are marching through the forest. Who is carrying them, and why?",
+    "vi": "Những mẩu lá đang diễu hành trong rừng. Ai vác chúng, và để làm gì?"
+  },
+  "search": {
+    "en": [
+      "ants",
+      "garden",
+      "rainforest",
+      "insects",
+      "jungle",
+      "nest",
+      "farmer"
+    ],
+    "vi": [
+      "con kiến",
+      "khu vườn",
+      "rừng mưa",
+      "côn trùng",
+      "tổ kiến",
+      "nông dân",
+      "trồng trọt"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two reddish ants carry pieces of green leaf that are much bigger than they are. A third ant walks behind.",
+      "vi": "Hai con kiến màu nâu đỏ vác những mẩu lá xanh to hơn mình nhiều. Con thứ ba đi phía sau."
+    },
+    "credit": "Jake Nitta, iNaturalist",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/142039850"
+  },
+  "guess": {
+    "question": {
+      "en": "The ants have a garden deep under the ground. What grows there?",
+      "vi": "Kiến có một khu vườn sâu dưới lòng đất. Trong vườn mọc thứ gì?"
+    },
+    "choices": [
+      {
+        "en": "Tiny heads of lettuce",
+        "vi": "Rau xà lách tí hon"
+      },
+      {
+        "en": "A fungus they can eat",
+        "vi": "Một loại nấm ăn được"
+      },
+      {
+        "en": "Sweet red berries",
+        "vi": "Quả mọng đỏ và ngọt"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The ants cannot live on leaves. They give the leaves to a fungus, a relative of mushrooms, and then eat the fungus.",
+      "vi": "Kiến không sống bằng lá được. Chúng đem lá nuôi một loại nấm, rồi ăn nấm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Snip, snap! Leafcutter ants cut pieces out of leaves. They carry them home in a long line, like little green sails.\n\nBut they do not eat the leaves! Down in the nest they have a garden. It is dark there, and a pale fungus grows in it, a bit like mushrooms. The ants chew the leaves into bits and feed the fungus. Then they eat the fungus.\n\nLook, a tiny ant is riding on that leaf! It is the guard. It chases away nasty flies.",
+      "explorer": "Leafcutter ants live in the warm parts of the Americas. There are more than 40 species, and a big nest can hold millions of ants. All of them depend on one crop: a fungus that grows in rooms under the ground.\n\nDifferent ants do different jobs. Foragers cut leaves and carry them home. Tiny ants often ride along on the leaf. They keep off small flies that try to lay their eggs on the heads of the busy carriers. In the nest, gardeners tend the fungus. They lick it clean and pull out anything that does not belong, just like weeding.\n\nEvery farm makes trash, too. Special workers bring old leaves and dead ants to a dump. They touch many germs there, so they stay away from the garden and the queen.\n\nIf a kind of leaf is bad for the fungus, the ants notice and stop bringing it.",
+      "adult": "People have been farming for thousands of years. Ants began about 50 million years ago. The first ant farmers fed their fungus with bits of dead plants and insect droppings. Only in the last 8 to 12 million years did some of them turn to cutting fresh leaves.\n\nIt pays off, because the fungus can do something the ants cannot. It breaks down the tough parts of the leaves. In return, it gets food, a safe room and round-the-clock care. By now it is found only with the ants. It grows little swollen tips that seem to serve just one purpose, which is to be eaten.\n\nA new farm starts with a single queen. Before she leaves home, she puts a little fungus into her mouth. She digs a hole, plants her starter and lays her eggs. Most queens fail. In some species only 2 or 3 out of 100 found a colony that lasts.\n\nThe trip for leaves is dangerous as well. In Brazil, researchers collected more than 21,000 ants from the trails of one species. About 5 in every 100 had the young of flies growing inside them.\n\nFor human farmers, the ants can be a plague. Some species can strip a whole orange or lemon tree in less than a day.",
+      "deep_dive": "Farmers know the trouble. If you grow only one crop, one disease can wipe out everything. The gardens of leafcutter ants have such an enemy, a fungus called Escovopsis that feeds on their crop. How have the ants kept it in check for so long?\n\nOne part of the answer is hard work. Gardeners lick off foreign spores and carry infected pieces to the dump. Another part is living on their skin. Many ants carry bacteria that make substances against the pest, and some look as if they had been dusted with sugar. The bacteria harm the enemy but not the crop. People use related bacteria as a source of many antibiotics.\n\nThis raises a question. Germs in hospitals often become resistant to a drug within years. The enemy in the ant garden, it seems, has not managed to do so in all this time. Perhaps the reason is that the ants use several defenses at once. Nobody knows for sure.\n\nThere is also a completely different way to look at such a nest. The science writer Ed Yong compared it to a cow. A cow grinds up grass and lets tiny creatures in its stomach do the digesting. In the ant nest, the fungus is the stomach. The ants even supply something like spit. They eat fungus from the lower part of the garden, and substances from it pass through their bodies unharmed. With their droppings, these land on the fresh leaves at the top. There they start to break the leaves down and make plant poisons harmless.\n\nSo where does one living thing end and the next begin? The ants would starve without the fungus, and the fungus is lost without the ants."
+    },
+    "vi": {
+      "kids": "Xoẹt, xoẹt! Kiến cắt lá cắt từng mẩu lá. Chúng xếp hàng dài vác lá về nhà, trông như những cánh buồm xanh bé xíu.\n\nNhưng chúng không ăn lá! Dưới tổ, chúng có một khu vườn. Ở đó tối om, và có một loại nấm nhạt màu mọc lên. Kiến nhai lá thành vụn để nuôi nấm. Rồi chúng ăn nấm.\n\nNhìn kìa, một con kiến tí hon đang cưỡi trên chiếc lá! Nó là lính gác. Nó đuổi những con ruồi xấu tính đi.",
+      "explorer": "Kiến cắt lá sống ở những vùng ấm áp của châu Mỹ. Có hơn 40 loài, và một tổ lớn có thể có hàng triệu con. Tất cả đều sống nhờ một thứ cây trồng duy nhất: loại nấm mọc trong những căn phòng dưới lòng đất.\n\nMỗi nhóm kiến có một việc riêng. Kiến kiếm ăn cắt lá và vác về nhà. Những con tí hon thường cưỡi theo trên lá. Chúng xua đi loài ruồi nhỏ muốn đẻ trứng lên đầu những con đang bận vác. Trong tổ, kiến làm vườn chăm sóc nấm. Chúng liếm cho nấm sạch và nhổ bỏ mọi thứ lạ, hệt như nhổ cỏ dại.\n\nNông trại nào cũng có rác. Có những con kiến chuyên đem lá cũ và kiến chết ra bãi rác. Ở đó chúng chạm vào nhiều mầm bệnh, nên chúng tránh xa khu vườn và kiến chúa.\n\nNếu một loại lá làm hại nấm, đàn kiến sẽ nhận ra và không mang về nữa.",
+      "adult": "Con người làm nông đã hàng nghìn năm. Kiến thì bắt đầu từ khoảng 50 triệu năm trước. Những con kiến nông dân đầu tiên nuôi nấm bằng mẩu cây khô và phân côn trùng. Mãi đến 8 đến 12 triệu năm gần đây, một số mới chuyển sang cắt lá tươi.\n\nViệc này rất đáng công, vì nấm làm được điều mà kiến không thể. Nó phân hủy những phần dai cứng của lá. Đổi lại, nó có thức ăn, có chỗ ở an toàn và được chăm sóc suốt ngày đêm. Đến nay người ta chỉ còn tìm thấy loại nấm này ở chỗ kiến. Nó mọc ra những đầu sợi nhỏ phồng lên, dường như chỉ có một công dụng duy nhất là để bị ăn.\n\nMột nông trại mới bắt đầu từ một con kiến chúa. Trước khi rời nhà, nó ngậm một chút nấm trong miệng. Nó đào hang, trồng mẩu nấm giống rồi đẻ trứng. Phần lớn kiến chúa thất bại. Ở vài loài, cứ 100 con thì chỉ 2 đến 3 con lập được một đàn lâu bền.\n\nChuyến đi lấy lá cũng đầy nguy hiểm. Ở Brazil, các nhà nghiên cứu bắt hơn 21.000 con kiến trên đường đi của một loài. Cứ 100 con thì khoảng 5 con có ấu trùng ruồi đang lớn lên trong người.\n\nVới nông dân, loài kiến này có thể là tai họa. Vài loài có thể vặt trụi cả một cây cam hay cây chanh trong chưa đầy một ngày.",
+      "deep_dive": "Nông dân nào cũng hiểu nỗi lo này. Nếu chỉ trồng một loại cây, một thứ bệnh có thể quét sạch tất cả. Khu vườn của kiến cắt lá cũng có một kẻ thù như thế, loại nấm tên là Escovopsis chuyên ăn cây trồng của chúng. Làm sao kiến chặn được nó suốt bao lâu nay?\n\nMột phần câu trả lời là chăm chỉ. Kiến làm vườn liếm sạch bào tử lạ và đem những mẩu bị bệnh ra bãi rác. Phần khác thì sống ngay trên da chúng. Nhiều con kiến mang trên mình loại vi khuẩn tạo ra chất chống lại kẻ thù, có con trông như được rắc đường. Vi khuẩn này hại kẻ thù mà không hại nấm trồng. Con người cũng lấy nhiều loại thuốc kháng sinh từ những vi khuẩn họ hàng của chúng.\n\nĐiều này gợi ra một câu hỏi. Mầm bệnh trong bệnh viện thường kháng thuốc chỉ sau vài năm. Còn kẻ thù trong vườn kiến dường như vẫn chưa làm được điều đó suốt ngần ấy thời gian. Có lẽ vì kiến dùng nhiều cách phòng thủ cùng một lúc. Chưa ai biết chắc.\n\nCũng có một cách nhìn hoàn toàn khác về tổ kiến này. Nhà báo khoa học Ed Yong so sánh nó với một con bò. Con bò nghiền cỏ rồi để những sinh vật tí hon trong dạ dày tiêu hóa giúp. Trong tổ kiến, nấm chính là cái dạ dày. Kiến thậm chí còn cung cấp một thứ giống như nước bọt. Chúng ăn nấm ở phần dưới của khu vườn, và một số chất từ nấm đi qua cơ thể kiến mà không bị phá hủy. Theo phân kiến, những chất này rơi lên lớp lá tươi ở trên cùng. Ở đó chúng bắt đầu phân hủy lá và làm chất độc của cây trở nên vô hại.\n\nVậy một sinh vật kết thúc ở đâu và sinh vật khác bắt đầu từ đâu? Không có nấm, kiến sẽ chết đói. Không có kiến, nấm cũng chẳng sống nổi."
+    }
+  },
+  "didYouKnow": {
+    "en": "When a young queen leaves home, she takes a bit of the garden along in her mouth. With it she plants a garden of her own!",
+    "vi": "Khi rời tổ, kiến chúa trẻ ngậm theo một chút nấm trong miệng. Nhờ đó nó trồng được khu vườn của riêng mình!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fungus",
+        "vi": "nấm"
+      },
+      "meaning": {
+        "en": "A living thing that is neither plant nor animal, such as a mushroom or mold.",
+        "vi": "Sinh vật không phải cây cũng không phải con vật, như nấm rơm hay nấm mốc."
+      }
+    },
+    {
+      "term": {
+        "en": "colony",
+        "vi": "đàn"
+      },
+      "meaning": {
+        "en": "A large group of animals that live and work together.",
+        "vi": "Nhóm rất đông con vật cùng sống và làm việc với nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "crop",
+        "vi": "cây trồng"
+      },
+      "meaning": {
+        "en": "What a farmer grows to eat or sell.",
+        "vi": "Thứ nông dân trồng để ăn hoặc bán."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does a tiny ant ride on the leaf?",
+        "vi": "Vì sao một con kiến tí hon cưỡi trên chiếc lá?"
+      },
+      "choices": [
+        {
+          "en": "It is too lazy to walk",
+          "vi": "Vì nó lười đi bộ"
+        },
+        {
+          "en": "It wants to see the view",
+          "vi": "Vì nó muốn ngắm cảnh"
+        },
+        {
+          "en": "It keeps flies away",
+          "vi": "Để xua ruồi đi"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Small flies try to lay eggs on the carrier. The little guard drives them off.",
+        "vi": "Có loài ruồi nhỏ muốn đẻ trứng lên con kiến đang vác lá. Lính gác tí hon đuổi chúng đi."
+      }
+    },
+    {
+      "question": {
+        "en": "What does a young queen take with her when she leaves home?",
+        "vi": "Kiến chúa trẻ mang theo gì khi rời tổ?"
+      },
+      "choices": [
+        {
+          "en": "A piece of the garden",
+          "vi": "Một chút nấm trong vườn"
+        },
+        {
+          "en": "A big green leaf to eat",
+          "vi": "Một chiếc lá xanh thật to"
+        },
+        {
+          "en": "Her very best worker",
+          "vi": "Con kiến thợ giỏi nhất"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "She carries it in her mouth. It is the start of her new farm.",
+        "vi": "Nó ngậm trong miệng. Đó là khởi đầu cho nông trại mới."
+      }
+    }
+  ],
+  "related": [
+    "how-ants-work-together",
+    "how-termites-build-towers",
+    "how-mushrooms-connect-forests",
+    "how-plants-eat-sunlight"
+  ],
+  "sources": [
+    {
+      "title": "American Society for Microbiology: The leaf-cutter ant's 50 million years of farming",
+      "url": "https://asm.org/articles/2017/september/the-leaf-cutter-ant-s-50-million-years-of-farming"
+    },
+    {
+      "title": "National Geographic: How leafcutter ants evolved from farmers into cows",
+      "url": "https://www.nationalgeographic.com/science/article/how-leafcutter-ants-evolved-from-farmers-into-cows"
+    },
+    {
+      "title": "Arizona State University: Leafcutter ant castes",
+      "url": "https://askabiologist.asu.edu/leafcutter-castes"
+    },
+    {
+      "title": "PLOS ONE: Parasitism of the leaf-cutting ant Atta laevigata",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099092"
+    },
+    {
+      "title": "Wikipedia: Leafcutter ant",
+      "url": "https://en.wikipedia.org/wiki/Leafcutter_ant"
+    }
+  ]
+}
