@@ -1,0 +1,208 @@
+{
+  "slug": "how-steel-is-made",
+  "category": "science",
+  "color": "ember",
+  "icon": "🏗️",
+  "title": {
+    "en": "How Is Steel Made?",
+    "vi": "Thép được làm ra như thế nào?"
+  },
+  "hook": {
+    "en": "Bridges and spoons begin as red, rusty rock from the ground!",
+    "vi": "Cầu và thìa đều bắt đầu từ thứ đá đỏ như gỉ sắt nằm dưới đất!"
+  },
+  "search": {
+    "en": [
+      "iron",
+      "metal",
+      "ore",
+      "furnace",
+      "melting",
+      "factory",
+      "blast furnace"
+    ],
+    "vi": [
+      "sắt",
+      "kim loại",
+      "quặng sắt",
+      "lò cao",
+      "luyện kim",
+      "nấu chảy",
+      "nhà máy"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a huge pot in a steelworks pouring glowing liquid metal. Sparks fly, red ore lies on the left and hot bars on the right",
+      "vi": "Hình vẽ chiếc nồi khổng lồ trong nhà máy thép đang rót kim loại lỏng rực sáng. Tia lửa bắn tung, bên trái là quặng đỏ, bên phải là những thanh thép nóng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What does soft iron need a pinch of to become hard steel?",
+      "vi": "Sắt mềm cần thêm một chút gì để thành thép cứng?"
+    },
+    "choices": [
+      {
+        "en": "Sugar",
+        "vi": "Đường"
+      },
+      {
+        "en": "Gold dust",
+        "vi": "Bụi vàng"
+      },
+      {
+        "en": "Carbon",
+        "vi": "Cacbon"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Carbon is what coal is mostly made of. A tiny bit makes iron much stronger.",
+      "vi": "Than đá chủ yếu gồm cacbon. Chỉ một chút cũng làm sắt cứng hơn nhiều."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Bridges, trains, and spoons are made of steel. But you cannot find steel in the ground.\n\nWhat you can find is iron ore, a heavy rock, often red like rust. It goes into a tower full of fire. There it gets so hot that iron runs out like glowing soup!\n\nThis iron has too much carbon in it and breaks easily. So a strong jet of oxygen is blown in. It burns most of the carbon. Only a pinch stays, and that makes the steel tough.\n\nOld steel can be melted and used again!",
+      "explorer": "Iron ore is iron that is tied to oxygen, a bit like rust. To get the metal, you have to pull the oxygen away. This happens in a tall tower, the blast furnace.\n\nOre, limestone, and coke, which is baked coal, go in at the top, and hot air at the bottom. The burning coke makes a gas that grabs the oxygen from the ore. Liquid iron collects at the bottom.\n\nIt is not steel yet. It has picked up a lot of carbon from the coke, and that makes it brittle. In the next vessel a lance shoots in pure oxygen, faster than sound. The carbon burns, and the metal gets even hotter, up to about 1,700 degrees Celsius. After 20 minutes the blowing is over. Now there is just enough carbon left.\n\nIt can also be done without ore. In an electric furnace old cars and cans are melted by a kind of giant lightning. Steel can be used again and again.",
+      "adult": "People made iron long before they could melt it. They heated ore in charcoal fires and hammered the spongy lump into shape. Iron melts only at about 1,540 degrees Celsius, too hot for early furnaces. In China, however, people were already casting liquid iron in about the 5th century BC.\n\nSteel remained expensive until the 19th century. In 1856 the Englishman Henry Bessemer patented a surprisingly simple idea: blow air through the liquid iron. You might expect this to cool it. In fact the carbon in it burns and heats the metal further. The American William Kelly claimed to have had the same idea earlier, which is disputed. Later, pure oxygen replaced air.\n\nIn 2025 the world produced about 1.85 billion metric tons of steel. Roughly 70 percent came from oxygen converters, and 30 percent from electric furnaces, which mainly melt scrap.\n\nSteel has a heavy footprint. The coke takes the oxygen from the ore and becomes carbon dioxide in the process. The industry causes around 7 percent of the greenhouse gases released by humans. One way out is to use hydrogen in place of coke. The waste product would then be water. Such plants are being built, but the hydrogen has to be made with clean electricity, and that is still expensive.",
+      "deep_dive": "Steel is iron with between 0.02 and 2.14 percent carbon. That such a small addition has such an effect lies in the structure of the metal. In pure iron the atoms form a regular lattice, and under load whole layers can slide over one another. The metal bends. Carbon atoms sit in the gaps between the iron atoms and get in the way of the sliding. Too many of them, however, make the metal brittle.\n\nIn a blast furnace there are two streams. Ore, coke, and limestone sink slowly from above, while hot gas rises from below. At the top, at a few hundred degrees, carbon monoxide begins to take oxygen from the ore. Farther down it gets hotter, and the rest of the oxygen goes. The limestone binds the stony remains into slag, which floats on the iron and can be drawn off.\n\nIn the converter it is the other way around: now oxygen is wanted. It hits the melt at supersonic speed and burns carbon and other impurities. The heat this gives off is enough to melt added scrap as well. Up to 400 tons become steel in less than 40 minutes. In the old open-hearth furnaces it took 10 to 12 hours.\n\nAfter that the fine work begins. Chromium, nickel, or manganese are added, depending on the purpose. With at least 11 percent chromium, a thin layer of oxide protects the surface, and the steel is stainless. Even the speed of cooling counts. If glowing steel is cooled very quickly, the carbon has no time to move. The lattice is distorted, and the steel becomes extremely hard, but also more fragile. For blades this is useful, for bridges it would be dangerous.\n\nSo there is not one steel but thousands, and what sets them apart is often just a few atoms in a hundred, and the way they were cooled."
+    },
+    "vi": {
+      "kids": "Thép rất cứng. Cầu, tàu hỏa và thìa đều làm từ thép. Nhưng bạn không thể đào được thép dưới đất đâu.\n\nThứ đào được là quặng sắt. Đó là loại đá nặng, thường có màu đỏ như gỉ. Người ta cho nó vào một cái tháp đầy lửa. Trong đó nóng đến mức sắt chảy ra như nồi súp rực sáng!\n\nSắt này có quá nhiều cacbon nên dễ gãy. Vì thế người ta thổi một luồng oxy thật mạnh vào. Oxy đốt cháy phần lớn cacbon. Chỉ còn lại một chút, và chút ấy làm cho thép dẻo dai.\n\nThép cũ có thể nấu chảy để dùng lại đấy!",
+      "explorer": "Quặng sắt là sắt gắn chặt với oxy, hơi giống gỉ sắt. Muốn lấy được kim loại, ta phải kéo oxy ra. Việc này diễn ra trong một cái tháp cao, gọi là lò cao.\n\nQuặng, đá vôi và than cốc (than đá đã nung) được đổ vào từ trên. Không khí nóng được thổi vào từ dưới. Than cốc cháy tạo ra một chất khí giật lấy oxy khỏi quặng. Sắt lỏng dồn xuống đáy lò.\n\nĐó chưa phải là thép. Sắt đã nhận quá nhiều cacbon từ than cốc nên giòn, dễ gãy. Ở lò tiếp theo, một chiếc ống phun oxy tinh khiết vào, nhanh hơn cả âm thanh. Cacbon cháy, và kim loại còn nóng thêm, đến khoảng 1.700 độ C. Sau 20 phút thì thổi xong. Lúc này chỉ còn lại lượng cacbon vừa đủ.\n\nCũng có cách không cần đến quặng. Trong lò điện, ô tô cũ và vỏ hộp được nấu chảy bằng một thứ như tia sét khổng lồ. Thép có thể dùng đi dùng lại nhiều lần.",
+      "adult": "Con người đã làm ra sắt từ rất lâu trước khi nấu chảy được nó. Họ nung quặng trong lửa than củi rồi dùng búa rèn khối sắt xốp thành hình. Sắt chỉ nóng chảy ở khoảng 1.540 độ C, quá nóng đối với các lò thời đầu. Thế nhưng ở Trung Quốc, người ta đã đúc sắt lỏng từ khoảng thế kỉ 5 trước Công nguyên.\n\nThép vẫn đắt đỏ cho đến thế kỉ 19. Năm 1856, Henry Bessemer, một người Anh, được cấp bằng sáng chế cho một ý tưởng đơn giản đến bất ngờ: thổi không khí xuyên qua sắt lỏng. Ta cứ ngỡ như thế sẽ làm sắt nguội đi. Thật ra cacbon trong sắt bốc cháy và làm kim loại nóng thêm. William Kelly, một người Mỹ, tuyên bố đã nghĩ ra điều này trước, nhưng chuyện đó còn gây tranh cãi. Về sau, oxy tinh khiết thay cho không khí.\n\nNăm 2025, thế giới sản xuất khoảng 1,85 tỉ tấn thép. Khoảng 70 phần trăm đến từ lò thổi oxy, và 30 phần trăm từ lò điện, loại lò chủ yếu nấu lại thép phế liệu.\n\nThép để lại gánh nặng lớn cho môi trường. Than cốc lấy oxy khỏi quặng rồi biến thành khí cacbonic. Ngành thép gây ra khoảng 7 phần trăm lượng khí nhà kính do con người thải ra. Một lối thoát là dùng hydro thay cho than cốc. Khi đó thứ thải ra sẽ là nước. Những nhà máy như vậy đang được xây dựng, nhưng hydro phải được làm ra bằng điện sạch, và việc đó vẫn còn đắt.",
+      "deep_dive": "Thép là sắt có từ 0,02 đến 2,14 phần trăm cacbon. Một lượng nhỏ như thế mà có tác dụng lớn là do cấu trúc của kim loại. Trong sắt nguyên chất, các nguyên tử xếp thành mạng đều đặn, và khi chịu lực, cả lớp nguyên tử có thể trượt lên nhau. Kim loại bị uốn cong. Nguyên tử cacbon nằm trong các khe giữa những nguyên tử sắt và cản trở sự trượt ấy. Nhưng nếu quá nhiều cacbon, kim loại lại trở nên giòn.\n\nTrong lò cao có hai dòng ngược nhau. Quặng, than cốc và đá vôi từ trên chìm dần xuống, còn khí nóng từ dưới bốc lên. Ở phía trên, nơi nhiệt độ vài trăm độ, khí cacbon monoxit bắt đầu lấy oxy khỏi quặng. Càng xuống dưới càng nóng, và phần oxy còn lại cũng bị lấy đi. Đá vôi kết hợp với phần đá thừa thành xỉ, thứ nổi trên mặt sắt lỏng và có thể tháo ra ngoài.\n\nTrong lò thổi thì ngược lại: giờ đây người ta lại cần oxy. Oxy lao vào kim loại lỏng nhanh hơn âm thanh, đốt cháy cacbon và các tạp chất khác. Nhiệt tỏa ra đủ để nấu chảy cả thép phế liệu cho thêm vào. Có thể biến tới 400 tấn thành thép trong chưa đầy 40 phút. Với loại lò bằng ngày xưa, việc này mất 10 đến 12 giờ.\n\nSau đó mới đến phần tinh chỉnh. Tùy mục đích, người ta thêm crom, niken hoặc mangan. Khi có ít nhất 11 phần trăm crom, một lớp oxit mỏng bảo vệ bề mặt, và thép trở thành thép không gỉ. Ngay cả tốc độ làm nguội cũng quan trọng. Nếu thép nóng đỏ bị làm nguội thật nhanh, cacbon không kịp di chuyển. Mạng tinh thể bị méo, thép trở nên cực cứng nhưng cũng dễ gãy hơn. Với lưỡi dao thì điều đó có ích, còn với cây cầu thì sẽ nguy hiểm.\n\nVậy nên không chỉ có một loại thép mà có hàng nghìn loại, và điều làm chúng khác nhau thường chỉ là vài nguyên tử trong một trăm, cùng cách chúng được làm nguội."
+    }
+  },
+  "didYouKnow": {
+    "en": "In a steelworks, oxygen shoots into the liquid iron faster than sound!",
+    "vi": "Trong nhà máy thép, oxy phun vào sắt lỏng nhanh hơn cả âm thanh!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ore",
+        "vi": "quặng"
+      },
+      "meaning": {
+        "en": "Rock that has metal in it.",
+        "vi": "Đá có chứa kim loại."
+      }
+    },
+    {
+      "term": {
+        "en": "steel",
+        "vi": "thép"
+      },
+      "meaning": {
+        "en": "Iron with a little carbon. It is very strong.",
+        "vi": "Sắt có thêm chút cacbon. Nó rất cứng."
+      }
+    },
+    {
+      "term": {
+        "en": "brittle",
+        "vi": "giòn"
+      },
+      "meaning": {
+        "en": "Hard, but quick to break.",
+        "vi": "Cứng nhưng dễ gãy."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is iron ore?",
+        "vi": "Quặng sắt là gì?"
+      },
+      "choices": [
+        {
+          "en": "Old spoons in a box",
+          "vi": "Thìa cũ trong hộp"
+        },
+        {
+          "en": "A heavy rock",
+          "vi": "Một loại đá nặng"
+        },
+        {
+          "en": "A tree with hard wood",
+          "vi": "Một cây có gỗ cứng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Iron hides in the rock, tied to oxygen. Great heat sets it free.",
+        "vi": "Sắt ẩn trong đá, gắn chặt với oxy. Sức nóng lớn giải phóng nó."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is oxygen blown into the liquid iron?",
+        "vi": "Vì sao người ta thổi oxy vào sắt lỏng?"
+      },
+      "choices": [
+        {
+          "en": "To burn most of the carbon",
+          "vi": "Để đốt bớt cacbon"
+        },
+        {
+          "en": "To make it smell nice",
+          "vi": "Để nó có mùi thơm"
+        },
+        {
+          "en": "To turn it blue",
+          "vi": "Để nó thành màu xanh"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Too much carbon makes the metal break easily.",
+        "vi": "Quá nhiều cacbon làm kim loại dễ gãy."
+      }
+    }
+  ],
+  "related": [
+    "why-iron-rusts",
+    "how-ships-of-steel-float",
+    "how-magnets-work",
+    "how-steam-engines-changed-work"
+  ],
+  "sources": [
+    {
+      "title": "USGS: Iron and steel statistics and information",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/iron-and-steel-statistics-and-information"
+    },
+    {
+      "title": "World Steel Association: Crude steel production 2025",
+      "url": "https://worldsteel.org/?p=67670"
+    },
+    {
+      "title": "EUWID: Scrap use in global steel production 2025",
+      "url": "https://www.euwid-recycling.com/news/markets/scrap-use-in-global-steel-production-rises-in-2025-190626/"
+    },
+    {
+      "title": "Wikipedia: Steel",
+      "url": "https://en.wikipedia.org/wiki/Steel"
+    },
+    {
+      "title": "Wikipedia: Blast furnace",
+      "url": "https://en.wikipedia.org/wiki/Blast_furnace"
+    },
+    {
+      "title": "Wikipedia: Basic oxygen steelmaking",
+      "url": "https://en.wikipedia.org/wiki/Basic_oxygen_steelmaking"
+    },
+    {
+      "title": "Wikipedia: Electric arc furnace",
+      "url": "https://en.wikipedia.org/wiki/Electric_arc_furnace"
+    },
+    {
+      "title": "Wikipedia: Direct reduced iron",
+      "url": "https://en.wikipedia.org/wiki/Direct_reduced_iron"
+    }
+  ]
+}

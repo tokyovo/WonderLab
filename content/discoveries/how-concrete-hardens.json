@@ -1,0 +1,208 @@
+{
+  "slug": "how-concrete-hardens",
+  "category": "science",
+  "color": "earth",
+  "icon": "🏗️",
+  "title": {
+    "en": "How Does Concrete Harden?",
+    "vi": "Bê tông cứng lại như thế nào?"
+  },
+  "hook": {
+    "en": "One dam was tested after 60 years, and its concrete was still getting stronger!",
+    "vi": "Có con đập được kiểm tra sau 60 năm, và bê tông của nó vẫn đang chắc thêm!"
+  },
+  "search": {
+    "en": [
+      "cement",
+      "building",
+      "sand",
+      "mixer truck",
+      "dam",
+      "bridge",
+      "construction site"
+    ],
+    "vi": [
+      "xi măng",
+      "xây nhà",
+      "cát",
+      "xe trộn",
+      "đập nước",
+      "cây cầu",
+      "công trường"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a mixer truck pouring concrete into a box with steel bars. A round close-up shows stones held by tiny needles",
+      "vi": "Hình vẽ xe trộn đổ bê tông vào khuôn có các thanh thép. Hình phóng to cho thấy đá được giữ bởi những chiếc kim li ti"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What does fresh concrete need so that it can get hard?",
+      "vi": "Bê tông mới đổ cần gì để cứng lại?"
+    },
+    "choices": [
+      {
+        "en": "Strong wind",
+        "vi": "Gió mạnh"
+      },
+      {
+        "en": "Plenty of water",
+        "vi": "Đủ nước"
+      },
+      {
+        "en": "Very loud noise",
+        "vi": "Tiếng ồn thật to"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Concrete does not dry hard. The cement in it joins up with water and turns to stone.",
+      "vi": "Bê tông không cứng nhờ khô đi. Xi măng trong đó kết hợp với nước rồi hóa cứng như đá."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Concrete starts out like thick gray porridge. Soon it is as hard as stone! How?\n\nMix sand, small stones, water, and a gray powder called cement. Cement and water make a glue. The glue grows tiny needles. They hold the sand and stones tight.\n\nConcrete does not get hard by drying. It needs the water! Builders often keep new concrete wet for days.\n\nNever touch wet concrete. It can burn your skin, even though it does not feel hot.",
+      "explorer": "Many people think concrete hardens because it dries, like mud. But that is wrong! If it dries out too soon, it stops getting stronger.\n\nThe secret is in the cement, a fine gray powder. When it meets water, the two react with each other. Tiny leaves and needles grow out of the grains of cement. They get tangled up and grip the sand and stones. In the end the whole thing is like one single rock.\n\nThat is why builders cover fresh concrete or spray it with water. Concrete can even harden at the bottom of a river!\n\nAfter about four weeks it has reached most of its strength. But it goes on hardening quietly, often for years.\n\nLeave the mixing to grown-ups with gloves and goggles. Wet cement attacks the skin and can cause bad burns.",
+      "adult": "Concrete is a simple recipe: sand, gravel, water, and cement. After water, it is the substance that people use most in the world. The clever part is the cement. To make it, limestone and clay are heated to about 1,450 °C, and the lumps that form are ground to a fine powder.\n\nWhen water is added, the powder does not simply dissolve. It reacts, and new minerals grow that contain the water. These form the glue that holds everything together. So concrete does not harden because water leaves it, but because water becomes part of it. If it dries out too early, the reaction stops, and the concrete stays weaker and can crack.\n\nAfter four weeks it has usually reached more than 90 percent of its final strength. The rest can take years or even decades.\n\nConcrete can bear a great deal of pressure but tears easily when it is pulled. That is why steel bars are placed inside before it is poured.\n\nIts weak point is the climate. In 2018, making cement caused nearly 8 percent of the carbon dioxide that people released worldwide. Part of it comes from the fuel, and part out of the limestone itself.\n\nWet cement is strongly alkaline. It can burn the skin badly, so it is not something for children to play with.",
+      "deep_dive": "When engineers planned Hoover Dam in the United States, they had a problem that sounds odd: the concrete would get too hot. The reaction between cement and water gives off heat. In a thin wall it escapes quickly. In a giant block it is trapped. The engineers calculated that a dam poured in one piece would have needed 125 years to cool down, and that it would have cracked on the way.\n\nSo they built it out of many columns, in layers about one and a half meters high. Thin steel pipes ran through every block. First river water flowed through them, then chilled water from a cooling plant. The first concrete was poured in June 1933, the last in May 1935. When cores were drilled out in 1995, tests showed that the concrete had slowly gone on gaining strength.\n\nWhat happens in the mixture? The most important ingredients of cement are calcium silicates. In water they release calcium, and the liquid becomes strongly alkaline. For a few hours little seems to happen, and that is the time in which concrete can be moved and poured. Then the reaction picks up speed. A substance called calcium silicate hydrate settles on the grains. Under the electron microscope it looks like crumpled foils and fine needles. It is the real glue of concrete, and its exact structure is still being studied.\n\nThe thicker this coating gets, the harder it is for water to reach the cement inside. The reaction becomes slower and slower, but it does not stop as long as there is moisture and unused cement. That explains why old concrete can still gain strength.\n\nThe amount of water is a balancing act. The cement needs some to react. But too much makes the finished concrete weaker, and too little makes the mixture so stiff that it can hardly be worked. So the mixture that is easiest to pour is not always the best one."
+    },
+    "vi": {
+      "kids": "Lúc đầu, bê tông giống như nồi cháo đặc màu xám. Chẳng bao lâu nó đã cứng như đá! Làm sao được thế?\n\nNgười ta trộn cát, đá nhỏ, nước và một thứ bột xám gọi là xi măng. Xi măng gặp nước thì thành keo. Trong keo mọc ra những chiếc kim li ti. Chúng giữ chặt cát và đá.\n\nBê tông không cứng nhờ khô đi đâu. Nó cần nước đấy! Thợ xây thường giữ cho bê tông mới luôn ướt suốt nhiều ngày.\n\nĐừng bao giờ chạm vào bê tông ướt nhé. Nó có thể làm bỏng da, dù sờ vào không thấy nóng.",
+      "explorer": "Nhiều người nghĩ bê tông cứng lại vì khô đi, giống như bùn. Nhưng không phải vậy! Nếu khô quá sớm, nó sẽ ngừng chắc thêm.\n\nBí mật nằm ở xi măng, một thứ bột xám rất mịn. Khi gặp nước, xi măng và nước phản ứng với nhau. Từ các hạt xi măng mọc ra những chiếc lá và chiếc kim li ti. Chúng đan vào nhau, bám lấy cát và đá. Cuối cùng, tất cả như một tảng đá duy nhất.\n\nVì vậy thợ xây che phủ bê tông mới hoặc tưới nước cho nó. Bê tông thậm chí còn cứng lại được dưới đáy sông!\n\nSau khoảng bốn tuần, nó đã đạt gần hết độ bền của mình. Nhưng nó vẫn lặng lẽ cứng thêm, nhiều khi suốt nhiều năm.\n\nViệc trộn hãy để người lớn có găng tay và kính bảo hộ làm. Xi măng ướt ăn da và có thể gây bỏng nặng.",
+      "adult": "Bê tông có công thức đơn giản: cát, sỏi, nước và xi măng. Sau nước, đây là thứ con người dùng nhiều nhất trên thế giới. Chỗ tài tình nằm ở xi măng. Để làm ra nó, người ta nung đá vôi và đất sét đến khoảng 1.450 °C, rồi nghiền những cục tạo thành ra bột mịn.\n\nKhi thêm nước, bột ấy không chỉ đơn giản là tan ra. Nó phản ứng, và những khoáng chất mới mọc lên, giữ nước ở bên trong. Chúng chính là chất keo gắn mọi thứ lại. Như vậy, bê tông cứng không phải vì nước bay đi mà vì nước trở thành một phần của nó. Nếu khô quá sớm, phản ứng dừng lại, bê tông yếu hơn và có thể nứt.\n\nSau bốn tuần, bê tông thường đạt hơn 90% độ bền cuối cùng. Phần còn lại có thể mất nhiều năm, thậm chí hàng chục năm.\n\nBê tông chịu nén rất giỏi nhưng dễ đứt gãy khi bị kéo. Vì vậy người ta đặt sẵn các thanh thép bên trong trước khi đổ, gọi là cốt thép.\n\nĐiểm yếu của nó là khí hậu. Năm 2018, việc sản xuất xi măng gây ra gần 8% lượng khí cacbonic do con người thải ra trên toàn thế giới. Một phần đến từ nhiên liệu, một phần thoát ra từ chính đá vôi.\n\nXi măng ướt có tính kiềm mạnh. Nó có thể làm bỏng da nặng, nên không phải là thứ để trẻ em nghịch.",
+      "deep_dive": "Khi lên kế hoạch xây đập Hoover ở Hoa Kỳ, các kĩ sư gặp một vấn đề nghe rất lạ: bê tông sẽ quá nóng. Phản ứng giữa xi măng và nước tỏa ra nhiệt. Ở một bức tường mỏng, nhiệt thoát đi nhanh. Trong một khối khổng lồ, nó bị giữ lại. Các kĩ sư tính ra rằng nếu đổ liền một khối, con đập sẽ cần 125 năm mới nguội, và nó sẽ nứt trong thời gian đó.\n\nVì vậy họ xây đập từ nhiều cột, mỗi lớp cao khoảng một mét rưỡi. Trong mỗi khối có những ống thép mỏng chạy qua. Ban đầu nước sông chảy trong ống, sau đó là nước được làm lạnh từ một nhà máy lạnh. Mẻ bê tông đầu tiên được đổ vào tháng 6 năm 1933, mẻ cuối vào tháng 5 năm 1935. Năm 1995, người ta khoan lấy mẫu lõi, và kết quả thử cho thấy bê tông vẫn từ từ chắc thêm.\n\nChuyện gì xảy ra trong hỗn hợp? Thành phần quan trọng nhất của xi măng là các canxi silicat. Gặp nước, chúng giải phóng canxi, và chất lỏng trở nên có tính kiềm mạnh. Trong vài giờ dường như chẳng có gì mấy xảy ra, và đó là lúc có thể vận chuyển và đổ bê tông. Rồi phản ứng tăng tốc. Một chất gọi là canxi silicat hiđrat bám lên các hạt. Dưới kính hiển vi điện tử, nó trông như những lá mỏng nhàu nát và những chiếc kim mảnh. Đó mới là chất keo thật sự của bê tông, và cấu trúc chính xác của nó đến nay vẫn được nghiên cứu.\n\nLớp phủ này càng dày thì nước càng khó đến được phần xi măng bên trong. Phản ứng chậm dần, nhưng không dừng hẳn chừng nào còn hơi ẩm và còn xi măng chưa dùng hết. Vì thế bê tông cũ vẫn có thể chắc thêm.\n\nLượng nước là một bài toán cân bằng. Xi măng cần nước để phản ứng. Nhưng nhiều nước quá thì bê tông làm ra sẽ yếu hơn, còn ít nước quá thì hỗn hợp đặc đến mức khó mà thi công. Vì vậy hỗn hợp dễ đổ nhất không phải lúc nào cũng là hỗn hợp tốt nhất."
+    }
+  },
+  "didYouKnow": {
+    "en": "Poured all in one go, Hoover Dam would have needed 125 years to cool down, its engineers calculated!",
+    "vi": "Các kĩ sư tính rằng nếu đổ bê tông liền một mạch, đập Hoover sẽ phải mất 125 năm mới nguội!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cement",
+        "vi": "xi măng"
+      },
+      "meaning": {
+        "en": "A gray powder that turns into stone glue with water.",
+        "vi": "Bột xám gặp nước thì thành keo gắn đá."
+      }
+    },
+    {
+      "term": {
+        "en": "dam",
+        "vi": "đập nước"
+      },
+      "meaning": {
+        "en": "A big wall that holds back a river.",
+        "vi": "Bức tường lớn chắn dòng sông lại."
+      }
+    },
+    {
+      "term": {
+        "en": "glue",
+        "vi": "keo"
+      },
+      "meaning": {
+        "en": "Something sticky that holds things together.",
+        "vi": "Chất dính giữ các vật lại với nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What holds the sand and stones in concrete together?",
+        "vi": "Thứ gì giữ cát và đá trong bê tông dính vào nhau?"
+      },
+      "choices": [
+        {
+          "en": "Nails and string",
+          "vi": "Đinh và dây"
+        },
+        {
+          "en": "Sticky honey",
+          "vi": "Mật ong dính"
+        },
+        {
+          "en": "Cement and water",
+          "vi": "Xi măng và nước"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Together they make a glue full of tiny needles.",
+        "vi": "Chúng cùng nhau tạo thành chất keo đầy những chiếc kim li ti."
+      }
+    },
+    {
+      "question": {
+        "en": "Why should you never touch wet concrete?",
+        "vi": "Vì sao đừng bao giờ chạm vào bê tông ướt?"
+      },
+      "choices": [
+        {
+          "en": "It can burn your skin",
+          "vi": "Nó có thể làm bỏng da"
+        },
+        {
+          "en": "It is as cold as ice",
+          "vi": "Nó lạnh buốt như băng đá"
+        },
+        {
+          "en": "It smells of old fish",
+          "vi": "Nó có mùi cá ươn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Wet cement attacks skin, even though it does not feel hot.",
+        "vi": "Xi măng ướt ăn da, dù sờ vào không thấy nóng."
+      }
+    }
+  ],
+  "related": [
+    "roman-concrete",
+    "how-steel-is-made",
+    "how-bricks-are-fired",
+    "how-glue-sticks"
+  ],
+  "sources": [
+    {
+      "title": "US Bureau of Reclamation: Hoover Dam, concrete",
+      "url": "https://www.usbr.gov/lc/hooverdam/history/essays/concrete.html"
+    },
+    {
+      "title": "University of Illinois: Scientific principles of concrete",
+      "url": "https://matse1.matse.illinois.edu/concrete/prin.html"
+    },
+    {
+      "title": "UK Health and Safety Executive: Cement",
+      "url": "https://www.hse.gov.uk/construction/healthrisks/hazardous-substances/cement.htm"
+    },
+    {
+      "title": "Wikipedia: Concrete",
+      "url": "https://en.wikipedia.org/wiki/Concrete"
+    },
+    {
+      "title": "Wikipedia: Cement",
+      "url": "https://en.wikipedia.org/wiki/Cement"
+    },
+    {
+      "title": "Wikipedia: Portland cement",
+      "url": "https://en.wikipedia.org/wiki/Portland_cement"
+    },
+    {
+      "title": "Wikipedia: Calcium silicate hydrate",
+      "url": "https://en.wikipedia.org/wiki/Calcium_silicate_hydrate"
+    },
+    {
+      "title": "Wikipedia: Hoover Dam",
+      "url": "https://en.wikipedia.org/wiki/Hoover_Dam"
+    }
+  ]
+}
