@@ -61,9 +61,9 @@ export const howFishSauceIsMade = defineWonder({
     },
     {
       question: t("What cuts the fish protein into tasty little bits?", "Thứ gì cắt chất đạm của cá thành mẩu nhỏ ngon lành?"),
-      choices: [t("A very sharp knife", "Một con dao thật sắc"), t("Boiling water", "Nước sôi"), t("Enzymes", "Enzim")],
+      choices: [t("A very sharp knife", "Một con dao thật sắc"), t("Boiling water", "Nước sôi"), t("Enzymes", "Enzyme")],
       correct: 2,
-      why: t("Enzymes from the fish and from germs do the cutting, slowly, all year long.", "Enzyme có trong cá và của vi khuẩn cắt dần dần, suốt cả năm."),
+      why: t("Enzymes from the fish and from germs do the cutting, slowly, all year long.", "Enzyme của cá và của vi khuẩn cắt dần dần, suốt cả năm."),
     },
   ],
   badge: t("Barrel Keeper", "Người giữ thùng mắm"),

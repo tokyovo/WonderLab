@@ -1,0 +1,204 @@
+{
+  "slug": "how-droughts-begin",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🏜️",
+  "title": {
+    "en": "How droughts begin",
+    "vi": "Hạn hán bắt đầu như thế nào?"
+  },
+  "hook": {
+    "en": "A storm comes with a bang. A drought comes on tiptoe.",
+    "vi": "Bão đến ầm ầm. Còn hạn hán thì rón rén đến."
+  },
+  "search": {
+    "en": [
+      "dry",
+      "no rain",
+      "heat",
+      "river",
+      "salt water",
+      "farmer",
+      "Mekong Delta",
+      "well"
+    ],
+    "vi": [
+      "khô hạn",
+      "nắng nóng",
+      "thiếu nước",
+      "xâm nhập mặn",
+      "nước ngầm",
+      "đồng bằng sông Cửu Long",
+      "giếng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A small boat passes a high cliff at Lake Mead in the USA. The lower rock is white: the lake once covered it.",
+      "vi": "Chiếc thuyền nhỏ chạy qua vách đá cao ở hồ Mead, nước Mỹ. Phần đá phía dưới màu trắng: trước kia nước hồ ngập đến đó."
+    },
+    "credit": "USGS",
+    "license": "Public domain",
+    "sourceUrl": "https://www.usgs.gov/media/images/drought-effect"
+  },
+  "guess": {
+    "question": {
+      "en": "After a drought, rain falls again. How long does the water deep underground need, on average, to come back?",
+      "vi": "Sau hạn hán, trời lại mưa. Trung bình phải mất bao lâu nước sâu dưới đất mới đầy trở lại?"
+    },
+    "choices": [
+      {
+        "en": "About three days",
+        "vi": "Khoảng ba ngày"
+      },
+      {
+        "en": "About three weeks",
+        "vi": "Khoảng ba tuần"
+      },
+      {
+        "en": "About three years",
+        "vi": "Khoảng ba năm"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The rain has to trickle slowly through the ground. In a study of 600 wells in the USA, it took three years on average.",
+      "vi": "Nước mưa phải thấm từ từ qua lòng đất. Một nghiên cứu ở 600 cái giếng tại Mỹ cho thấy trung bình mất ba năm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A drought does not start with a bang. The rain just stays away, day after day.\n\nFirst the ground dries out. Then streams and lakes shrink. The water deep underground goes down last. When the rain returns, that water may need years to come back!\n\nWhen a river is low, salty sea water can creep up into it. Farmers in the Mekong Delta know this well.\n\nPeople prepare by storing rain and saving water. You can help: turn off the tap while you brush your teeth.",
+      "explorer": "When did the drought begin? Hardly anybody can name the day. A drought is not something that happens. It is something that does not happen: rain.\n\nOften, a stubborn area of high pressure is to blame. Under it, the air sinks, and few rain clouds can grow. If it stays for weeks, the top layer of soil dries out first. Plants feel that at once. Rivers and lakes follow later, and the water deep underground last of all.\n\nDry ground can even make things worse. Normally, water evaporates from soil and leaves and helps to form new clouds. If the ground is dry, this moisture is missing.\n\nIn the Mekong Delta, the rivers run low in the dry season. Then salt water from the sea moves up into rivers and canals. Rice does not like that. So some farmers grow rice when the water is fresh, and raise shrimp in the same field when it is salty.",
+      "adult": "Experts call drought a creeping phenomenon. In the 1980s, researchers counted more than 150 different definitions of it. That is no wonder, because a month without rain is normal in one place and a disaster in another. What counts is always how much less water there is than usual.\n\nThe lack moves through the landscape in steps. First, rain is missing. Then the soil has no water for crops. After that, rivers and reservoirs sink, and at the very end the groundwater does. In the United States, a team looked at 30 years of measurements from 600 wells. On average, it took about two years for a lack of rain to show up in the groundwater. Once the rain was back, the wells needed another three years to recover. Where a lot of water is pumped, it can take even longer.\n\nThat is why people should start saving water before the well is empty, and why it pays to let rain soak into the ground.\n\nIn the Mekong Delta, drought has a second face. If too little fresh water comes down the river, salt water pushes far inland. Farmers and engineers watch the salt level and close gates in the canals in time. Others have switched to rice and shrimp in turn. In An Giang, this is now done on more than 100,000 hectares. That takes knowledge, courage and good neighbors, because the water flows from one field to the next.",
+      "deep_dive": "Why does the weather sometimes get stuck? Rain needs two things, moist air and something that makes it rise. Under strong high pressure, the air sinks instead. It warms up and dries out. Such a pattern can hold for weeks. In the tropics, the great seesaw in the Pacific plays a part, too. In El Niño or La Niña years, the rain moves elsewhere, and some regions wait for it in vain.\n\nOnce the land is dry, it can feed its own drought. An American researcher put it in a few words: dry soils make for dry skies. A team in Europe followed the moisture of the 40 largest droughts of recent times. In dry regions, a drought upwind could cut the rainfall farther along by more than 15 percent. The dryness was carried on by the wind, so to speak.\n\nThere is also a fast kind. In a flash drought, heat, sun and wind suck the soil dry within a short time, even if there was plenty of water before. Such events are hard to predict, and research on them is in full swing.\n\nWhat will happen next? In a warmer world, more water evaporates, and in many regions, droughts are expected to become more frequent or stronger. It will not be the same everywhere, and people are not helpless. Better forecasts, wells that are allowed to rest, hardier crops and stored rain all make a difference.\n\nThe Mekong Delta shows how closely things are linked. Salt in the fields does not depend on rain alone. The level of the sea matters, and so do dams far upstream and the sinking of the land. A single farmer cannot solve that. Many people along the whole river can work on it together."
+    },
+    "vi": {
+      "kids": "Hạn hán không ập đến ầm ầm. Chỉ là ngày này qua ngày khác, mưa không tới.\n\nĐầu tiên mặt đất khô đi. Rồi suối và hồ cạn bớt. Nước sâu dưới lòng đất hạ xuống sau cùng. Khi mưa trở lại, có thể phải nhiều năm nước ấy mới đầy như trước!\n\nKhi sông cạn, nước mặn từ biển có thể lấn ngược vào sông. Bà con ở đồng bằng sông Cửu Long biết rất rõ điều này.\n\nNgười ta chuẩn bị bằng cách trữ nước mưa và tiết kiệm nước. Bạn cũng giúp được đấy: hãy khóa vòi nước trong lúc đánh răng.",
+      "explorer": "Hạn hán bắt đầu từ hôm nào? Hầu như không ai chỉ ra được ngày cụ thể. Bởi hạn hán không phải là một việc xảy ra. Nó là một việc không xảy ra: trời không mưa.\n\nThủ phạm thường là một vùng áp cao lì lợm. Bên dưới nó, không khí chìm xuống nên khó có mây mưa. Nếu nó nằm lại nhiều tuần, lớp đất mặt sẽ khô trước tiên. Cây cối cảm thấy ngay. Sông hồ cạn sau, và cuối cùng mới đến nước sâu dưới lòng đất.\n\nĐất khô thậm chí còn làm mọi chuyện nặng thêm. Bình thường, nước bốc hơi từ đất và lá cây, góp phần tạo mây mới. Nếu đất khô thì thiếu mất lượng ẩm ấy.\n\nỞ đồng bằng sông Cửu Long, mùa khô nước sông xuống thấp. Khi đó nước mặn từ biển lấn vào sông và kênh rạch. Cây lúa không chịu được mặn. Vì vậy, có nơi bà con trồng lúa khi nước ngọt, rồi nuôi tôm ngay trên ruộng ấy khi nước mặn.",
+      "adult": "Giới chuyên môn gọi hạn hán là hiện tượng đến từ từ. Vào những năm 1980, các nhà nghiên cứu đếm được hơn 150 định nghĩa khác nhau về nó. Cũng dễ hiểu, vì một tháng không mưa là chuyện thường ở nơi này nhưng lại là tai họa ở nơi khác. Điều quan trọng luôn là nước ít hơn bình thường bao nhiêu.\n\nSự thiếu hụt đi qua vùng đất theo từng bước. Đầu tiên là thiếu mưa. Rồi đất không còn nước cho cây trồng. Sau đó sông và hồ chứa hạ thấp, và cuối cùng là nước ngầm. Ở Mỹ, một nhóm nghiên cứu đã xem số đo trong 30 năm của 600 cái giếng. Trung bình phải khoảng hai năm, việc thiếu mưa mới lộ ra ở nước ngầm. Khi mưa trở lại, các giếng cần thêm ba năm nữa để hồi phục. Nơi nào bơm nhiều nước thì có thể còn lâu hơn.\n\nVì thế, nên tiết kiệm nước từ trước khi giếng cạn, và nên để nước mưa thấm xuống đất.\n\nỞ đồng bằng sông Cửu Long, hạn hán còn có một gương mặt thứ hai. Nếu nước ngọt từ thượng nguồn về quá ít, nước mặn sẽ tiến sâu vào đất liền. Bà con và các kỹ sư theo dõi độ mặn để kịp đóng cống trên kênh. Nhiều người khác chuyển sang luân phiên một vụ lúa, một vụ tôm. Ở An Giang, cách làm này nay đã có trên hơn 100.000 hecta. Việc ấy cần hiểu biết, lòng can đảm và cả tình làng nghĩa xóm, vì nước chảy từ ruộng nhà này sang ruộng nhà kia.",
+      "deep_dive": "Vì sao có lúc thời tiết như bị kẹt lại? Muốn có mưa phải đủ hai thứ: không khí ẩm và một sức đẩy đưa nó lên cao. Dưới vùng áp cao mạnh, không khí lại chìm xuống. Nó nóng lên và khô đi. Tình trạng ấy có thể kéo dài nhiều tuần. Ở vùng nhiệt đới, chiếc bập bênh khổng lồ của Thái Bình Dương cũng góp phần. Vào những năm El Niño hay La Niña, mưa dời đi nơi khác, và có vùng cứ chờ mãi mà không thấy.\n\nMột khi đất đã khô, nó có thể tự nuôi cơn hạn của mình. Một nhà nghiên cứu người Mỹ nói gọn: đất khô thì trời cũng khô. Một nhóm ở châu Âu đã lần theo hơi ẩm của 40 đợt hạn lớn nhất thời gian gần đây. Ở các vùng khô, hạn hán ở phía đầu gió có thể làm lượng mưa phía cuối gió giảm hơn 15 phần trăm. Có thể nói gió đã chở cái khô đi tiếp.\n\nCòn có một loại hạn đến rất nhanh, gọi là hạn chớp nhoáng. Nắng nóng và gió hút cạn nước trong đất chỉ trong thời gian ngắn, dù trước đó nước còn dồi dào. Loại này rất khó dự báo và đang được nghiên cứu nhiều.\n\nRồi đây sẽ ra sao? Khi thế giới ấm lên, nước bốc hơi nhiều hơn, và ở nhiều vùng, hạn hán được dự đoán sẽ thường xuyên hoặc mạnh hơn. Không phải nơi nào cũng giống nhau, và con người không bó tay. Dự báo tốt hơn, những cái giếng được nghỉ ngơi, giống cây chịu hạn và nước mưa dự trữ đều có ích.\n\nĐồng bằng sông Cửu Long cho thấy mọi thứ gắn với nhau chặt đến mức nào. Muối trên ruộng không chỉ phụ thuộc vào mưa. Mực nước biển cũng có vai trò, cùng với các con đập ở thượng nguồn và việc đất đang lún xuống. Một nông dân không thể một mình giải quyết. Nhưng nhiều người dọc theo cả dòng sông có thể cùng nhau làm."
+    }
+  },
+  "didYouKnow": {
+    "en": "In very dry years, old stones appear in some rivers of Europe. People carved the year of the drought into them. The oldest date on one stone is 1616!",
+    "vi": "Vào những năm rất khô, có những tảng đá cổ hiện ra dưới vài con sông ở châu Âu. Người xưa đã khắc lên đó năm xảy ra hạn hán. Có tảng còn đọc được năm 1616!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "groundwater",
+        "vi": "nước ngầm"
+      },
+      "meaning": {
+        "en": "Water that fills the gaps in soil and rock under the ground.",
+        "vi": "Nước nằm trong các kẽ hở của đất đá dưới lòng đất."
+      }
+    },
+    {
+      "term": {
+        "en": "to evaporate",
+        "vi": "bốc hơi"
+      },
+      "meaning": {
+        "en": "To turn from a liquid into an invisible gas.",
+        "vi": "Chuyển từ chất lỏng thành khí mà mắt không thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "high pressure",
+        "vi": "áp cao"
+      },
+      "meaning": {
+        "en": "Weather with sinking air and few clouds.",
+        "vi": "Kiểu thời tiết có không khí chìm xuống và ít mây."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What can creep into a river near the sea when it runs low?",
+        "vi": "Khi con sông gần biển cạn nước, thứ gì có thể lấn vào?"
+      },
+      "choices": [
+        {
+          "en": "Hot sand from the beach",
+          "vi": "Cát nóng trên bãi biển"
+        },
+        {
+          "en": "Salty sea water",
+          "vi": "Nước mặn từ biển"
+        },
+        {
+          "en": "Ice from the mountains",
+          "vi": "Băng từ trên núi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Usually the river pushes the sea back. If there is little fresh water, the salt water moves inland.",
+        "vi": "Bình thường nước sông đẩy nước biển ra. Khi nước ngọt ít đi, nước mặn sẽ tiến vào đất liền."
+      }
+    },
+    {
+      "question": {
+        "en": "What did people in Europe carve into stones in the river?",
+        "vi": "Người xưa ở châu Âu đã khắc gì lên đá dưới sông?"
+      },
+      "choices": [
+        {
+          "en": "The year of the drought",
+          "vi": "Năm xảy ra hạn hán"
+        },
+        {
+          "en": "The names of all the fish",
+          "vi": "Tên của mọi loài cá"
+        },
+        {
+          "en": "A map to a treasure",
+          "vi": "Bản đồ kho báu"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The stones can only be seen when the river is very low. They remind people of earlier dry years.",
+        "vi": "Chỉ khi nước sông rất thấp mới thấy những tảng đá này. Chúng nhắc người ta nhớ những năm khô hạn trước kia."
+      }
+    }
+  ],
+  "related": [
+    "how-floods-feed-fields",
+    "what-is-el-nino",
+    "how-angkor-managed-water",
+    "how-cacti-store-water"
+  ],
+  "sources": [
+    {
+      "title": "Drought.gov (NOAA): Drought basics",
+      "url": "https://www.drought.gov/what-is-drought/drought-basics"
+    },
+    {
+      "title": "University of California, Riverside: Groundwater recovery after drought",
+      "url": "https://www.sciencedaily.com/releases/2021/09/210930082352.htm"
+    },
+    {
+      "title": "UN News: In the Mekong Delta, a push to grow food with saltwater",
+      "url": "https://news.un.org/en/story/2026/10/1168545"
+    },
+    {
+      "title": "Harvard Forest: Intense rainfall and future droughts",
+      "url": "https://harvardforest.fas.harvard.edu/notes/new-research-from-harvard-forest-reveals-how-intense-rainfall"
+    },
+    {
+      "title": "Schumacher et al. 2022: Drought self-propagation in drylands",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612615"
+    },
+    {
+      "title": "Wikipedia: Hunger stone",
+      "url": "https://en.wikipedia.org/wiki/Hunger_stone"
+    }
+  ]
+}

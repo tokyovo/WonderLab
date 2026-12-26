@@ -1,0 +1,203 @@
+{
+  "slug": "why-caramel-tastes-good",
+  "category": "science",
+  "color": "ember",
+  "icon": "🍮",
+  "title": {
+    "en": "Why does caramel taste so good?",
+    "vi": "Vì sao caramel ngon thế?"
+  },
+  "hook": {
+    "en": "Caramel smells like butter, even when there is no butter in it.",
+    "vi": "Caramel thơm mùi bơ, dù bên trong chẳng có chút bơ nào."
+  },
+  "search": {
+    "en": [
+      "sugar",
+      "candy",
+      "sweet",
+      "brown",
+      "flan",
+      "cooking",
+      "burnt sugar"
+    ],
+    "vi": [
+      "đường",
+      "kẹo",
+      "ngọt",
+      "bánh flan",
+      "nước hàng",
+      "thịt kho",
+      "nấu ăn"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A round caramel custard on a white plate, with dark brown caramel running down its sides",
+      "vi": "Bánh flan tròn trên đĩa trắng, lớp caramel nâu sẫm chảy xuống quanh thành bánh"
+    },
+    "credit": "snowpea&bokchoi",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crème_caramel_1.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "You heat plain white sugar until it turns brown. How many different substances are in it then?",
+      "vi": "Đun đường trắng cho đến khi ngả nâu. Lúc này trong đó có bao nhiêu chất khác nhau?"
+    },
+    "choices": [
+      {
+        "en": "Only one, because it is still just sugar",
+        "vi": "Chỉ một, vì nó vẫn là đường thôi"
+      },
+      {
+        "en": "About a dozen",
+        "vi": "Khoảng một chục"
+      },
+      {
+        "en": "At least 4,000",
+        "vi": "Ít nhất 4.000"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Researchers in Germany counted them with a very precise scale for molecules. Almost all of them formed in the heat.",
+      "vi": "Các nhà nghiên cứu ở Đức đếm được nhờ một loại cân phân tử rất chính xác. Hầu hết chúng sinh ra khi đun nóng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "White sugar is simply sweet. But when it gets very hot, something wonderful happens.\n\nFirst it turns liquid. Then it turns yellow, then golden brown. And suddenly the kitchen smells good!\n\nIn the heat, the tiny building blocks of the sugar break apart. The pieces join up again in new ways. So thousands of new substances are made. Some smell like butter, some taste sour, some bitter. Together they taste like caramel.\n\nCareful: melted sugar is much hotter than boiling water. Only grown-ups make it.",
+      "explorer": "You need only one ingredient for caramel: sugar. Heat does everything else.\n\nSugar is made of tiny particles called molecules. At about 155 degrees, they begin to fall apart. Water escapes as steam. The leftover pieces find new partners. In this way, thousands of substances form that were not there before. Light ones float up into your nose: that is the smell. Large ones stay in the pan and give the brown color.\n\nOne of the new substances is called diacetyl. It smells like butter, although no butter was ever near the pan.\n\nBut you have to stop in time. From about 190 degrees on, caramel becomes very dark and bitter. Then hardly anything sweet is left.\n\nIn Vietnam, cooks make dark caramel for braised pork and fish. It is called nước hàng, and it gives the sauce its deep brown color. And at the bottom of a flan, there is caramel too.",
+      "adult": "What exactly is in caramel? For a long time, nobody could say, because there is such a jumble of substances. In the German city of Bremen, Nikolai Kuhnert and Agnieszka Golon examined it with a device that weighs molecules very precisely. Molecules with different weights can be told apart that way. They found at least 4,000 different substances. Of the original sugar, only about a tenth was left.\n\nThis explains why caramel tastes more interesting than sugar. Sugar is just sweet. Caramel is sweet, sour and bitter at once, and it has a smell. The cook controls the mixture with time and temperature: light caramel is mild and sweet, dark caramel is strong and bitter.\n\nDo not confuse caramel with the crust on bread or on roasted meat. That gets brown too, but by another reaction, which also needs building blocks of protein. It is named after the French chemist Louis Camille Maillard. In many dishes both happen side by side.\n\nYou also meet caramel where you would not expect it. As a coloring, it makes cola, many soy sauces and some cookies brown. For that, sugar is heated until it is hardly sweet at all.",
+      "deep_dive": "At what temperature does sugar melt? You would think that this had been settled long ago. But if you look it up, you find very different numbers. For a long time, people blamed impurities or inexact thermometers.\n\nAt the University of Illinois, Shelly Schmidt and Joo Won Lee did not believe it. They noticed that the result depended on how fast they heated the sugar. A real melting point does not do that. Ice melts at zero degrees, whether you warm it slowly or quickly, and afterward it is still water. So the two looked at what was in the liquid sugar. As soon as it began to flow, they found the first broken pieces. In 2011 they announced: sugar does not really melt, it falls apart. They called it “apparent melting”.\n\nThis has a practical side. If sugar falls apart at no fixed temperature, then time counts as well. You can hold it at a lower heat for longer. According to Schmidt, more of the pleasant flavors can be made that way, and fewer of the burnt and bitter ones.\n\nWhat happens in the pan can be described roughly. Table sugar splits into glucose and fructose. These lose water. Then small, light molecules form, which you can smell, and long chains, which are brown. The exact paths are so tangled that chemists still do not know them all.\n\nWhy does it need so much heat? As long as there is plenty of water in the pan, the temperature stays near 100 degrees, too low for caramel. Only when the water has boiled off does it climb. That is also what makes liquid caramel so dangerous: it is far hotter than boiling water. In the kitchen, this is a job for grown-ups."
+    },
+    "vi": {
+      "kids": "Đường trắng chỉ có vị ngọt thôi. Nhưng khi thật nóng, điều kỳ diệu xảy ra.\n\nĐầu tiên, đường chảy lỏng ra. Rồi nó ngả vàng, rồi thành nâu óng. Và bỗng nhiên cả bếp thơm lừng!\n\nKhi nóng lên, những mảnh ghép bé xíu của đường vỡ ra. Các mảnh ấy lại ghép với nhau theo kiểu mới. Thế là hàng nghìn chất mới ra đời. Có chất thơm như bơ, có chất chua, có chất đắng. Tất cả hòa lại thành vị caramel.\n\nCẩn thận nhé: đường nấu chảy nóng hơn nước sôi rất nhiều. Chỉ người lớn mới được nấu.",
+      "explorer": "Làm caramel chỉ cần một nguyên liệu: đường. Phần còn lại là việc của nhiệt.\n\nĐường gồm những hạt rất nhỏ gọi là phân tử. Ở khoảng 155 độ C, chúng bắt đầu vỡ ra. Nước thoát đi thành hơi. Các mảnh còn lại tìm “bạn” mới để ghép. Thế là xuất hiện hàng nghìn chất trước đó chưa hề có. Chất nhẹ bay lên mũi bạn: đó là mùi thơm. Chất nặng ở lại trong chảo và tạo ra màu nâu.\n\nMột trong các chất mới tên là diacetyl. Nó thơm mùi bơ, dù chẳng có miếng bơ nào ở gần chảo.\n\nNhưng phải dừng đúng lúc. Từ khoảng 190 độ C trở lên, caramel trở nên rất sẫm và đắng. Khi đó hầu như không còn vị ngọt nữa.\n\nBạn đã ăn thịt kho hay cá kho chưa? Màu nâu đẹp của nước kho là nhờ nước hàng, chính là caramel sẫm màu. Lớp nước nâu trên chiếc bánh flan cũng là caramel đấy.",
+      "adult": "Trong caramel chính xác có những gì? Suốt một thời gian dài không ai trả lời được, vì các chất trong đó quá lộn xộn. Ở thành phố Bremen của Đức, Nikolai Kuhnert và Agnieszka Golon nghiên cứu caramel bằng một thiết bị cân phân tử cực kỳ chính xác. Nhờ đó có thể phân biệt các phân tử nặng nhẹ khác nhau. Họ tìm thấy ít nhất 4.000 chất. Lượng đường ban đầu chỉ còn lại khoảng một phần mười.\n\nĐiều này giải thích vì sao vị caramel thú vị hơn vị đường. Đường chỉ ngọt. Còn caramel vừa ngọt, vừa chua, vừa đắng, lại có mùi thơm. Người nấu quyết định tỉ lệ ấy bằng thời gian và nhiệt độ: caramel nhạt màu thì dịu và ngọt, caramel sẫm thì đậm và đắng.\n\nĐừng nhầm caramel với lớp vỏ nâu trên bánh mì hay thịt nướng. Chúng cũng ngả nâu, nhưng nhờ một phản ứng khác, cần thêm những mảnh ghép của chất đạm. Phản ứng ấy mang tên nhà hóa học Pháp Louis Camille Maillard. Trong nhiều món ăn, cả hai cùng xảy ra.\n\nBạn còn gặp caramel ở những chỗ không ngờ tới. Khi làm chất tạo màu, nó nhuộm nâu nước cola, nhiều loại nước tương và một số bánh quy. Để có màu ấy, người ta đun đường đến khi gần như hết ngọt.",
+      "deep_dive": "Đường nóng chảy ở bao nhiêu độ? Bạn sẽ nghĩ chuyện này người ta biết từ lâu rồi. Nhưng thử tra mà xem, mỗi nơi ghi một con số khác nhau. Suốt nhiều năm, người ta đổ lỗi cho đường lẫn tạp chất hoặc cho nhiệt kế thiếu chính xác.\n\nỞ Đại học Illinois, Shelly Schmidt và Joo Won Lee không tin như vậy. Họ nhận thấy kết quả phụ thuộc vào việc đun nhanh hay đun chậm. Nhiệt độ nóng chảy thật sự thì không như thế. Nước đá tan ở 0 độ C, dù bạn làm ấm nhanh hay chậm, và tan xong nó vẫn là nước. Vì thế hai người kiểm tra xem trong đường lỏng có gì. Ngay khi đường bắt đầu chảy, họ đã thấy những mảnh vỡ đầu tiên. Năm 2011, họ công bố: đường không thật sự nóng chảy mà bị phân hủy. Họ gọi đó là “nóng chảy biểu kiến”, tức là chỉ trông giống như nóng chảy.\n\nPhát hiện này có ích trong thực tế. Nếu đường không phân hủy ở một nhiệt độ cố định thì thời gian cũng quan trọng. Ta có thể giữ đường ở mức nóng thấp hơn trong thời gian lâu hơn. Theo Schmidt, cách này tạo ra nhiều hương vị dễ chịu hơn và ít vị khét, đắng hơn.\n\nCó thể mô tả sơ lược những gì diễn ra trong chảo. Đường ăn tách thành glucose và fructose. Chúng mất nước. Sau đó hình thành những phân tử nhỏ, nhẹ mà ta ngửi thấy, và những chuỗi dài có màu nâu. Các bước cụ thể rối rắm đến mức các nhà hóa học vẫn chưa biết hết.\n\nVì sao phải nóng đến thế? Chừng nào trong chảo còn nhiều nước, nhiệt độ chỉ quanh 100 độ C, quá thấp để thành caramel. Chỉ khi nước đã bay hết, nhiệt độ mới tăng tiếp. Vì thế caramel lỏng rất nguy hiểm: nó nóng hơn nước sôi rất nhiều. Trong bếp, đây là việc của người lớn."
+    }
+  },
+  "didYouKnow": {
+    "en": "When caramel is done, only about a tenth of the sugar is left. The heat has turned the rest into something new!",
+    "vi": "Khi caramel đã xong, chỉ còn khoảng một phần mười lượng đường. Phần kia đã bị nhiệt biến thành chất khác!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "molecule",
+        "vi": "phân tử"
+      },
+      "meaning": {
+        "en": "A tiny particle that a substance is made of.",
+        "vi": "Hạt rất nhỏ tạo nên một chất."
+      }
+    },
+    {
+      "term": {
+        "en": "steam",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water that has become a gas because of heat.",
+        "vi": "Nước đã hóa thành khí vì nóng."
+      }
+    },
+    {
+      "term": {
+        "en": "bitter",
+        "vi": "đắng"
+      },
+      "meaning": {
+        "en": "A taste like that of very dark chocolate.",
+        "vi": "Vị như của sô cô la đen."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do you need to turn sugar into caramel?",
+        "vi": "Cần gì để biến đường thành caramel?"
+      },
+      "choices": [
+        {
+          "en": "A lot of heat",
+          "vi": "Nhiệt độ thật cao"
+        },
+        {
+          "en": "A night in the freezer",
+          "vi": "Một đêm trong ngăn đá"
+        },
+        {
+          "en": "Brown paint",
+          "vi": "Màu vẽ nâu"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "In the heat, the sugar breaks apart and new substances form.",
+        "vi": "Khi nóng lên, đường vỡ ra và các chất mới hình thành."
+      }
+    },
+    {
+      "question": {
+        "en": "Why should only grown-ups make caramel?",
+        "vi": "Vì sao chỉ người lớn mới nên nấu caramel?"
+      },
+      "choices": [
+        {
+          "en": "Because children do not like it",
+          "vi": "Vì trẻ con không thích ăn"
+        },
+        {
+          "en": "Because it is so hot",
+          "vi": "Vì nó rất nóng"
+        },
+        {
+          "en": "Because it takes a whole year",
+          "vi": "Vì phải nấu suốt một năm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Melted sugar is much hotter than boiling water.",
+        "vi": "Đường nấu chảy nóng hơn nước sôi rất nhiều."
+      }
+    }
+  ],
+  "related": [
+    "how-chocolate-is-made",
+    "how-sugar-is-made-from-cane",
+    "how-you-taste-food",
+    "why-sugar-gives-energy"
+  ],
+  "sources": [
+    {
+      "title": "Chemeurope: Jacobs researchers reveal the sweet secret of caramel",
+      "url": "https://www.chemeurope.com/en/news/137460/sticky-stuff-jacobs-researchers-reveal-the-sweet-secret-of-caramel.html"
+    },
+    {
+      "title": "University of Illinois: Sugar doesn't melt, it decomposes (2011)",
+      "url": "https://www.eurekalert.org/news-releases/765988"
+    },
+    {
+      "title": "Encyclopedia.com: Caramelization",
+      "url": "https://www.encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/caramelization"
+    },
+    {
+      "title": "CooksInfo: Caramelization",
+      "url": "https://www.cooksinfo.com/caramelization"
+    },
+    {
+      "title": "Wikipedia: Caramelization",
+      "url": "https://en.wikipedia.org/wiki/Caramelization"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Caramel",
+      "url": "https://vi.wikipedia.org/wiki/Caramel"
+    }
+  ]
+}

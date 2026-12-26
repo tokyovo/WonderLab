@@ -1,0 +1,208 @@
+{
+  "slug": "how-attention-works",
+  "category": "human_body",
+  "color": "sky",
+  "icon": "🔦",
+  "title": {
+    "en": "How does attention work?",
+    "vi": "Sự chú ý hoạt động thế nào?"
+  },
+  "hook": {
+    "en": "Can you really do two hard things at once? Your brain has a trick!",
+    "vi": "Bạn có thật sự làm được hai việc khó cùng lúc không? Não có một mẹo đấy!"
+  },
+  "search": {
+    "en": [
+      "focus",
+      "concentration",
+      "multitasking",
+      "distraction",
+      "noticing",
+      "school",
+      "gorilla"
+    ],
+    "vi": [
+      "tập trung",
+      "xao nhãng",
+      "làm hai việc",
+      "để ý",
+      "học bài",
+      "khỉ đột",
+      "quan sát"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of four people in white shirts passing basketballs. Between them stands a person in a gorilla costume",
+      "vi": "Hình vẽ bốn người áo trắng chuyền bóng rổ. Đứng giữa họ là một người mặc bộ đồ khỉ đột"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "People counted ball passes in a video. A person dressed as a gorilla walked through. How many saw it?",
+      "vi": "Người xem đếm số lần chuyền bóng trong một đoạn phim. Một người hóa trang thành khỉ đột đi ngang qua. Bao nhiêu người thấy?"
+    },
+    "choices": [
+      {
+        "en": "Nearly everybody",
+        "vi": "Gần như tất cả"
+      },
+      {
+        "en": "Only about half",
+        "vi": "Chỉ khoảng một nửa"
+      },
+      {
+        "en": "Nobody at all",
+        "vi": "Không một ai cả"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The others were so busy counting that they missed it!",
+      "vi": "Những người còn lại mải đếm đến mức không hề nhận ra!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your eyes and ears take in a lot. That would be too much for your brain! So it picks something out. This is called attention.\n\nThink of a flashlight in a dark room. Where the light falls, you see everything well. The rest stays dark.\n\nThat is why people can miss big things. In a test they counted ball passes, and half of them did not see a person in a gorilla costume!\n\nYou can point your flashlight yourself. Put the phone away, look, and listen. And on the street, always look out for cars!",
+      "explorer": "Right now, thousands of things are reaching your senses: the feel of your socks, a hum in the room, these letters. You notice only a few of them. Your brain chooses.\n\nSometimes you choose on purpose, for instance when you search for a red sock. Sometimes something grabs you, such as a loud bang. Both kinds work together all the time.\n\nThe price is that you miss other things. In a famous video, people were asked to count ball passes. A person in a gorilla costume walked right through. About half of the viewers did not notice.\n\nAnd two things at once? Walking and talking goes well, because you hardly need to think about walking. But for two tasks that need thinking, the brain mostly switches back and forth. That takes time and leads to mistakes.\n\nSo do your homework first and chat afterward. You will finish sooner!",
+      "adult": "We believe that we see what is in front of us. Experiments say otherwise. In the best-known one, viewers count the passes in a basketball video. When a person in a gorilla costume walks through the scene, about half of them do not notice.\n\nBeing an expert is no protection. In 2013, 24 radiologists looked for tiny spots in pictures of lungs. Researchers had put a small gorilla into one of the pictures, 48 times as big as such a spot. Twenty of the 24 did not mention it, although most of those had looked straight at it. They were not careless. They were searching for something else.\n\nSo attention is a selection. That is useful, because without it we would drown in stimuli. But it also means that a person who is on the phone in traffic can look at something and still not take it in. In one study, people walking while on a call were the least likely to notice a clown on a unicycle.\n\nWith two demanding tasks, the brain mostly jumps between them. Each jump costs time, and mistakes become more common.\n\nWhat helps children concentrate? One task at a time, few things lying around, and breaks. Older children manage longer than younger ones, and everybody lasts longer with something they enjoy. If a child finds it very hard to pay attention in many situations for a long time, it is worth asking a doctor.",
+      "deep_dive": "In the 1950s, the British scientist Colin Cherry asked how we manage to follow one voice at a noisy party. He played two different texts to people, one to each ear, and had them repeat one of them aloud. They could do it well, but of the other text they took in very little.\n\nIs everything else thrown away, then? Not completely. In 2023, researchers put 50 people in a virtual café. While they listened to somebody at their table, a waiter in the background called out orders, and sometimes their own names. Most did not look up. Yet their brains and their skin reacted to the name. Earlier studies of this had not agreed with each other.\n\nScientists are taking a new look at the gorilla, too. Those who missed it were long called “blind” to it. But a large set of experiments from 2025 looked more closely. People who said that they had noticed nothing could still guess, better than chance, where the unexpected object had been and what color it had. Something had gotten through, just not into awareness, or not firmly enough to be reported.\n\nAnd if you know the trick? Then you see the gorilla. In a new version of the video, however, the curtain changed color and a player left the scene. People who knew the old video were no better at noticing that than others.\n\nIn the brain, a network at the front and top helps steer attention. It does not shine steadily like a lamp. Measurements show that it pulses, about three to eight times a second. Between the pulses there seem to be short moments in which switching to something else is easier. Exactly how this helps us in everyday life is still being studied."
+    },
+    "vi": {
+      "kids": "Mắt bạn thấy rất nhiều thứ. Tai bạn nghe rất nhiều thứ. Não mà nhận hết thì quá tải mất! Vì thế nó chọn ra một vài thứ. Đó gọi là sự chú ý.\n\nHãy tưởng tượng một chiếc đèn pin trong phòng tối. Ánh đèn chiếu vào đâu, bạn thấy rõ chỗ đó. Phần còn lại vẫn tối om.\n\nVì vậy người ta có thể bỏ lỡ cả những thứ rất to. Trong một thí nghiệm, họ mải đếm số lần chuyền bóng, và một nửa không thấy một người mặc đồ khỉ đột!\n\nBạn có thể tự lái chiếc đèn pin của mình. Cất điện thoại đi, nhìn và lắng nghe. Còn khi ra đường, lúc nào cũng phải để ý xe cộ nhé!",
+      "explorer": "Ngay lúc này, hàng nghìn thứ đang tìm đến các giác quan của bạn: đôi tất dưới chân, tiếng rì rì trong phòng, những chữ cái này. Bạn chỉ nhận ra vài thứ. Não đã chọn giúp bạn.\n\nCó khi bạn chủ động chọn, chẳng hạn lúc tìm chiếc tất màu đỏ. Có khi một thứ gì đó tự thu hút bạn, như một tiếng nổ to. Hai kiểu ấy luôn phối hợp với nhau.\n\nCái giá phải trả là bạn bỏ lỡ những thứ khác. Trong một đoạn phim nổi tiếng, người xem được yêu cầu đếm số lần chuyền bóng. Một người mặc đồ khỉ đột đi thẳng qua giữa cảnh. Khoảng một nửa số người xem không nhận ra.\n\nCòn làm hai việc cùng lúc thì sao? Vừa đi vừa nói chuyện thì dễ, vì bạn hầu như không phải nghĩ đến việc đi. Nhưng với hai việc đều cần suy nghĩ, não chủ yếu nhảy qua nhảy lại. Như thế vừa tốn thời gian vừa dễ sai.\n\nVậy hãy làm bài tập trước rồi hẵng nhắn tin. Bạn sẽ xong sớm hơn!",
+      "adult": "Ta cứ tưởng mình thấy hết những gì ở trước mắt. Các thí nghiệm lại nói khác. Trong thí nghiệm nổi tiếng nhất, người xem đếm số lần chuyền bóng trong một đoạn phim bóng rổ. Khi một người mặc đồ khỉ đột đi ngang qua, khoảng một nửa số người không nhận ra.\n\nLà chuyên gia cũng không tránh được. Năm 2013, 24 bác sĩ chẩn đoán hình ảnh tìm những đốm rất nhỏ trên ảnh chụp phổi. Các nhà nghiên cứu đã đặt vào một tấm ảnh hình con khỉ đột nhỏ, to gấp 48 lần một đốm như thế. Hai mươi trong số 24 người không nhắc đến nó, dù phần lớn trong số này đã nhìn thẳng vào đó. Họ không hề cẩu thả. Họ đang tìm một thứ khác.\n\nVậy chú ý chính là chọn lọc. Điều đó có ích, vì nếu không ta sẽ chìm trong vô vàn kích thích. Nhưng nó cũng có nghĩa là người đang gọi điện giữa đường có thể nhìn vào một vật mà vẫn không nhận ra. Trong một nghiên cứu, người vừa đi vừa gọi điện là nhóm ít nhận ra chú hề đi xe một bánh nhất.\n\nVới hai việc đều khó, não chủ yếu nhảy từ việc này sang việc kia. Mỗi lần nhảy đều tốn thời gian, và lỗi sai cũng nhiều hơn.\n\nĐiều gì giúp trẻ tập trung? Mỗi lúc một việc, ít đồ đạc bày quanh, và có giờ nghỉ. Trẻ lớn tập trung được lâu hơn trẻ nhỏ, và ai cũng bền bỉ hơn với việc mình thích. Nếu suốt một thời gian dài trẻ rất khó chú ý trong nhiều hoàn cảnh, nên hỏi ý kiến bác sĩ.",
+      "deep_dive": "Vào những năm 1950, nhà khoa học Anh Colin Cherry đặt câu hỏi: làm sao ta theo được một giọng nói giữa bữa tiệc ồn ào? Ông cho người tham gia nghe hai đoạn văn khác nhau, mỗi tai một đoạn, và nhờ họ đọc to lại một trong hai. Họ làm tốt, nhưng đoạn kia thì gần như chẳng thu nhận được gì.\n\nVậy mọi thứ khác bị vứt bỏ hết ư? Không hẳn. Năm 2023, các nhà nghiên cứu đưa 50 người vào một quán cà phê ảo. Trong khi họ nghe người cùng bàn nói chuyện, nhân viên ở phía sau gọi tên các món, thỉnh thoảng gọi đúng tên của họ. Đa số không ngẩng lên. Thế nhưng não và da của họ có phản ứng với cái tên ấy. Các nghiên cứu trước đó về chuyện này từng không khớp nhau.\n\nChuyện con khỉ đột cũng đang được bàn lại. Từ lâu, những ai không thấy nó bị coi là “mù” trước nó. Nhưng một loạt thí nghiệm lớn năm 2025 đã hỏi kỹ hơn. Khi được hỏi vật lạ đã ở đâu và có màu gì, những người nói mình không thấy gì vẫn đoán đúng nhiều hơn mức ngẫu nhiên. Có thứ gì đó đã lọt qua, chỉ là chưa vào tới ý thức, hoặc chưa đủ rõ để kể lại.\n\nNếu đã biết trước mẹo này thì sao? Khi ấy bạn sẽ thấy con khỉ đột. Tuy nhiên trong một phiên bản mới của đoạn phim, tấm rèm đổi màu và một người chơi rời đi. Những ai đã biết đoạn phim cũ cũng không giỏi nhận ra điều đó hơn người khác.\n\nTrong não, một mạng lưới ở phía trước và phía trên giúp điều khiển sự chú ý. Nó không chiếu đều đều như ngọn đèn. Các phép đo cho thấy nó nhấp nháy khoảng ba đến tám lần mỗi giây. Giữa các nhịp dường như có những khoảnh khắc ngắn mà việc chuyển sang thứ khác dễ dàng hơn. Điều này giúp ta thế nào trong đời thường thì vẫn đang được nghiên cứu."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some babies notice their own name among other voices when they are only five months old!",
+    "vi": "Có những em bé mới năm tháng tuổi đã nhận ra tên mình giữa những giọng nói khác!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "attention",
+        "vi": "sự chú ý"
+      },
+      "meaning": {
+        "en": "Turning your mind to one thing and not to others.",
+        "vi": "Hướng đầu óc vào một điều mà bỏ qua những điều khác."
+      }
+    },
+    {
+      "term": {
+        "en": "to concentrate",
+        "vi": "tập trung"
+      },
+      "meaning": {
+        "en": "To keep your attention on one thing.",
+        "vi": "Giữ sự chú ý vào một việc."
+      }
+    },
+    {
+      "term": {
+        "en": "sense",
+        "vi": "giác quan"
+      },
+      "meaning": {
+        "en": "One of the ways you take in the world, such as seeing.",
+        "vi": "Một cách bạn nhận biết thế giới, như nhìn hay nghe."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is attention like?",
+        "vi": "Sự chú ý giống thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "A bucket with a hole",
+          "vi": "Cái xô bị thủng"
+        },
+        {
+          "en": "A stone in the sand",
+          "vi": "Hòn đá trong cát"
+        },
+        {
+          "en": "A flashlight in the dark",
+          "vi": "Đèn pin trong đêm"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Where it points, you notice a lot. The rest stays dark.",
+        "vi": "Nó chiếu vào đâu, bạn nhận ra nhiều thứ ở đó. Phần còn lại vẫn tối."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does your brain pick things out?",
+        "vi": "Vì sao não phải chọn lọc?"
+      },
+      "choices": [
+        {
+          "en": "Everything would be too much",
+          "vi": "Vì nhận hết thì quá tải"
+        },
+        {
+          "en": "It wants to fall asleep",
+          "vi": "Vì nó muốn ngủ thiếp đi"
+        },
+        {
+          "en": "Your eyes are too small",
+          "vi": "Vì đôi mắt bạn quá nhỏ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Eyes and ears bring in far more than you can think about.",
+        "vi": "Mắt và tai đem vào nhiều thứ hơn hẳn mức bạn nghĩ kịp."
+      }
+    }
+  ],
+  "related": [
+    "why-we-get-bored",
+    "how-habits-form",
+    "why-time-seems-to-speed-up",
+    "what-is-the-baader-meinhof-effect"
+  ],
+  "sources": [
+    {
+      "title": "Psychological Science: The invisible gorilla strikes again",
+      "url": "https://doi.org/10.1177/0956797613479386"
+    },
+    {
+      "title": "i-Perception: Monkeying around with the gorillas in our midst",
+      "url": "https://doi.org/10.1068/i0386"
+    },
+    {
+      "title": "eLife: Sensitivity to visual features in inattentional blindness",
+      "url": "https://doi.org/10.7554/elife.100337"
+    },
+    {
+      "title": "The Journal of Neuroscience: Own name in a virtual café",
+      "url": "https://doi.org/10.1523/jneurosci.1731-22.2023"
+    },
+    {
+      "title": "Trends in Cognitive Sciences: A rhythmic theory of attention",
+      "url": "https://doi.org/10.1016/j.tics.2018.11.009"
+    },
+    {
+      "title": "Wikipedia: Inattentional blindness",
+      "url": "https://en.wikipedia.org/wiki/Inattentional_blindness"
+    },
+    {
+      "title": "Wikipedia: Attention",
+      "url": "https://en.wikipedia.org/wiki/Attention"
+    },
+    {
+      "title": "Wikipedia: Cocktail party effect",
+      "url": "https://en.wikipedia.org/wiki/Cocktail_party_effect"
+    }
+  ]
+}

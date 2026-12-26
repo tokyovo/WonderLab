@@ -1,0 +1,200 @@
+{
+  "slug": "why-eggs-turn-solid",
+  "category": "science",
+  "color": "ember",
+  "icon": "🥚",
+  "title": {
+    "en": "Why do eggs turn solid?",
+    "vi": "Vì sao trứng luộc lại đặc?"
+  },
+  "hook": {
+    "en": "Butter and chocolate melt in the heat. An egg does the opposite.",
+    "vi": "Bơ và sô cô la gặp nóng thì chảy ra. Trứng thì ngược lại."
+  },
+  "search": {
+    "en": [
+      "boiled egg",
+      "yolk",
+      "egg white",
+      "breakfast",
+      "cooking",
+      "protein",
+      "fried egg"
+    ],
+    "vi": [
+      "trứng gà",
+      "lòng đỏ",
+      "lòng trắng",
+      "trứng rán",
+      "bữa sáng",
+      "nấu ăn",
+      "chất đạm"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a boiled egg cut in half on a blue plate, with a brown egg and an egg in a red egg cup beside it",
+      "vi": "Hình vẽ: quả trứng luộc cắt đôi trên đĩa xanh, bên cạnh là một quả trứng nâu và một quả trong chiếc cốc đỏ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists made cooked egg white liquid and clear again. What did they use at the end?",
+      "vi": "Các nhà khoa học làm lòng trắng trứng luộc trở lại lỏng và trong. Cuối cùng họ dùng đến thứ gì?"
+    },
+    "choices": [
+      {
+        "en": "A freezer colder than the South Pole",
+        "vi": "Tủ đông lạnh hơn Nam Cực"
+      },
+      {
+        "en": "A tube that spins very fast",
+        "vi": "Chiếc ống quay rất nhanh"
+      },
+      {
+        "en": "A strong magnet",
+        "vi": "Nam châm cực mạnh"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "First a chemical loosened the lumps. Then the spinning pulled the threads apart.",
+      "vi": "Đầu tiên, một hóa chất làm rã các cục đông. Sau đó, ống quay kéo các sợi rối tách nhau ra."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "An egg is runny. Boil it, and it gets firm. Why?\n\nTiny balls of thread float in the egg, far too small to see. In the heat, the balls come undone. Now the long threads bump into each other, stick together and get into a tangle. The water is caught between them. So the egg becomes firm.\n\nIf you let the egg cool down, the tangle stays a tangle. It never gets runny again by itself. But in a lab, a fast-spinning tube helped make egg white runny again!",
+      "explorer": "Egg white is mostly water, about nine tenths. The rest is almost all protein. These proteins are long chains, neatly folded up into little balls. They swim past one another, so the egg white is runny.\n\nHeat makes everything jiggle. At about 60 degrees, the first balls open up. Their chains now have loose, sticky places, and they catch hold of other chains. More and more of them join in, until there is a net all through the egg white. Light can no longer get through easily, so it looks white.\n\nThe yolk needs a little more heat. It gets thick at about 65 degrees and firm at about 70.\n\nA chocolate bar can melt and set as often as you like, because its parts do not change. In the egg, the chains get new connections. Cooling down does not undo them.\n\nSmall children should eat eggs that are cooked until they are firm. Raw eggs can contain germs that make you sick.",
+      "adult": "If you cook an egg for too long, you may find a gray-green ring around the yolk. It looks bad, but it is harmless. The white contains sulfur, and the yolk contains iron. In great heat, the two meet at the edge of the yolk and form a dark substance. If you cool the egg quickly in cold water, there is usually no ring.\n\nWhite and yolk do not get firm at the same temperature, and cooks make use of this. In Japan, eggs are bathed in water of about 70 degrees, the kind that comes from hot springs. The yolk sets, but the white stays soft, just the opposite of a normal soft-boiled egg. The white is only completely firm at about 85 degrees.\n\nHeat is not the only way. If you whip egg white, you pull the protein chains apart as well. They gather around the air bubbles and hold them. That is how foam is made for meringues. A strong acid like lemon juice also makes egg white cloudy.\n\nBut be careful: of all these ways, only cooking kills the germs. In raw or runny eggs there can be salmonella. That is why food safety offices advise that small children, pregnant women, old people and people with weak immune systems should eat only eggs that are cooked through.",
+      "deep_dive": "You cannot unboil an egg, people say. Since 2015, that is no longer quite true. Gregory Weiss of the University of California in Irvine and a team from Australia did it, at least with the egg white.\n\nThey were interested in one of its proteins, lysozyme. In raw egg white, its chain is folded in one exact way, and only then does it work. Heat gives the chain so much energy that the weak bonds holding the shape break. Unfolded, it exposes places that avoid water. These stick to similar places on neighboring chains, and a white clump forms.\n\nThe researchers boiled egg white for 20 minutes at 90 degrees. Then they dissolved it in a solution with urea, a substance that also occurs in urine. It loosens the clumps, but it leaves the chains stretched out and useless. For folding them again, there was a machine from Colin Raston's laboratory in Australia: a slanted glass tube that spins about 5,000 times a minute. The liquid spreads on its wall into a very thin film. In it, the chains are pulled and let go, again and again, until they snap back into their old shape. That took minutes. The usual methods can take days.\n\nYou could not eat this egg anymore. But that was not the point. Many medicines consist of proteins that are produced in cells, and there they often clump together just as in a boiled egg. If the clumps can be rescued, less is wasted. The method did not work equally well for every protein: a much larger one from bacteria needed extra help."
+    },
+    "vi": {
+      "kids": "Trứng sống thì lỏng. Luộc lên, nó đặc lại. Vì sao trứng không chảy ra như bơ?\n\nTrong trứng có những cuộn chỉ tí hon trôi lơ lửng, nhỏ đến mức mắt không thấy. Khi nóng, các cuộn chỉ bung ra. Những sợi dài va vào nhau, dính lấy nhau rồi rối tung. Nước bị kẹt ở giữa. Thế là trứng đặc lại.\n\nĐể trứng nguội đi, mớ rối vẫn là mớ rối. Trứng luộc không bao giờ tự lỏng lại được. Nhưng trong phòng thí nghiệm, người ta đã làm lòng trắng lỏng lại, nhờ một chiếc ống quay rất nhanh!",
+      "explorer": "Lòng trắng trứng phần lớn là nước, khoảng chín phần mười. Phần còn lại hầu hết là chất đạm. Các chất đạm này là những chuỗi dài, gấp gọn thành từng viên nhỏ. Chúng trôi qua lại bên nhau, nên lòng trắng lỏng và trong.\n\nKhi nóng, mọi thứ đều rung động mạnh. Ở khoảng 60 độ C, những viên đầu tiên bung ra. Các chuỗi giờ có những chỗ hở dễ dính, và chúng bám vào chuỗi khác. Ngày càng nhiều chuỗi nhập cuộc, cho đến khi thành một tấm lưới khắp lòng trắng. Ánh sáng khó đi xuyên qua. Vì thế chất lỏng trong veo hóa thành màu trắng.\n\nLòng đỏ cần nóng hơn một chút. Nó sánh lại ở khoảng 65 độ C và đặc hẳn ở khoảng 70 độ C.\n\nThanh sô cô la chảy ra rồi đông lại bao nhiêu lần cũng được, vì các thành phần của nó không đổi. Trong trứng thì các chuỗi đã nối với nhau theo kiểu mới. Để nguội cũng không gỡ ra được.\n\nNhân tiện, trẻ nhỏ nên ăn trứng nấu chín kỹ. Trứng sống có thể có vi khuẩn gây bệnh.",
+      "adult": "Luộc trứng quá lâu, có khi bạn thấy một viền xanh xám quanh lòng đỏ. Trông hơi ghê, nhưng nó vô hại. Lòng trắng có lưu huỳnh, lòng đỏ có sắt. Khi rất nóng, hai chất gặp nhau ở rìa lòng đỏ và tạo thành một chất sẫm màu. Thả trứng ngay vào nước lạnh thì thường không bị viền này.\n\nLòng trắng và lòng đỏ không đặc lại ở cùng một nhiệt độ, và đầu bếp biết tận dụng điều đó. Ở Nhật, người ta ngâm trứng trong nước khoảng 70 độ C, đúng như nước suối nóng. Lòng đỏ đặc lại mà lòng trắng vẫn mềm, ngược hẳn với trứng lòng đào thông thường. Phải đến khoảng 85 độ C, lòng trắng mới đặc hoàn toàn.\n\nKhông phải chỉ có nhiệt mới làm được việc này. Khi đánh bông lòng trắng, bạn cũng kéo các chuỗi đạm bung ra. Chúng quây quanh các bọt khí và giữ bọt lại. Nhờ thế mới có lớp bông trắng để làm bánh. Chất chua mạnh như nước chanh cũng làm lòng trắng đục đi.\n\nNhưng cẩn thận: trong các cách này, chỉ có nấu chín mới diệt được vi khuẩn. Trứng sống hoặc còn lỏng có thể có khuẩn salmonella. Vì thế, các cơ quan an toàn thực phẩm khuyên trẻ nhỏ, phụ nữ mang thai, người già và người có sức đề kháng yếu chỉ nên ăn trứng đã chín kỹ.",
+      "deep_dive": "Người ta hay nói trứng đã luộc thì không thể “luộc ngược” lại. Từ năm 2015, câu này không còn đúng hẳn. Gregory Weiss ở Đại học California tại Irvine cùng một nhóm ở Úc đã làm được, ít nhất là với lòng trắng.\n\nHọ quan tâm đến một chất đạm trong đó, tên là lysozyme. Trong lòng trắng sống, chuỗi của nó gấp theo đúng một kiểu, và chỉ như thế nó mới hoạt động. Nhiệt cho chuỗi nhiều năng lượng đến mức các liên kết yếu giữ hình dạng bị đứt. Khi bung ra, nó để lộ những chỗ “sợ nước”. Những chỗ này dính vào chỗ tương tự trên chuỗi bên cạnh, và một khối trắng hình thành.\n\nCác nhà nghiên cứu nấu lòng trắng 20 phút ở 90 độ C. Sau đó họ hòa nó vào dung dịch có urea, một chất cũng có trong nước tiểu. Urea làm rã các cục đông, nhưng để lại những chuỗi duỗi thẳng, chẳng dùng được. Để gấp chúng lại, họ dùng một cỗ máy từ phòng thí nghiệm của Colin Raston ở Úc: một ống thủy tinh đặt nghiêng, quay khoảng 5.000 vòng mỗi phút. Chất lỏng dàn lên thành ống thành một lớp cực mỏng. Trong lớp ấy, các chuỗi bị kéo ra rồi thả lại, hết lần này đến lần khác, cho đến khi bật về hình dạng cũ. Việc này chỉ mất vài phút. Cách thông thường có thể mất nhiều ngày.\n\nQuả trứng ấy thì không ăn được nữa. Nhưng ăn không phải là mục đích. Nhiều loại thuốc là chất đạm được sản xuất trong tế bào, và ở đó chúng hay vón cục giống như trong trứng luộc. Nếu cứu được các cục vón ấy, ta đỡ lãng phí hơn. Cách này không hiệu quả như nhau với mọi chất đạm: một chất đạm lớn hơn nhiều, lấy từ vi khuẩn, phải nhờ thêm trợ giúp."
+    }
+  },
+  "didYouKnow": {
+    "en": "Egg white is about nine tenths water. A fine tangle of threads is enough to make it firm.",
+    "vi": "Lòng trắng trứng có đến khoảng chín phần mười là nước. Chỉ một mớ sợi rất mảnh cũng đủ làm nó đặc lại."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "protein",
+        "vi": "chất đạm"
+      },
+      "meaning": {
+        "en": "A building block of the body, found in eggs, meat and beans.",
+        "vi": "Chất xây dựng cơ thể, có trong trứng, thịt, đậu."
+      }
+    },
+    {
+      "term": {
+        "en": "yolk",
+        "vi": "lòng đỏ"
+      },
+      "meaning": {
+        "en": "The yellow part inside an egg.",
+        "vi": "Phần màu vàng bên trong quả trứng."
+      }
+    },
+    {
+      "term": {
+        "en": "germ",
+        "vi": "vi khuẩn gây bệnh"
+      },
+      "meaning": {
+        "en": "A tiny living thing that can make you sick.",
+        "vi": "Sinh vật bé xíu có thể làm bạn ốm."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to the threads in an egg when it is boiled?",
+        "vi": "Khi luộc trứng, những sợi tí hon bên trong ra sao?"
+      },
+      "choices": [
+        {
+          "en": "They burn up",
+          "vi": "Chúng cháy hết"
+        },
+        {
+          "en": "They turn into water",
+          "vi": "Chúng biến thành nước"
+        },
+        {
+          "en": "They get tangled",
+          "vi": "Chúng rối vào nhau"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The balls come undone, and the threads stick together.",
+        "vi": "Các cuộn chỉ bung ra, các sợi dính lấy nhau."
+      }
+    },
+    {
+      "question": {
+        "en": "What is egg white mostly made of?",
+        "vi": "Lòng trắng trứng chủ yếu là gì?"
+      },
+      "choices": [
+        {
+          "en": "Water",
+          "vi": "Nước"
+        },
+        {
+          "en": "Fat",
+          "vi": "Chất béo"
+        },
+        {
+          "en": "Eggshell powder",
+          "vi": "Bột vỏ trứng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "About nine tenths of it is water.",
+        "vi": "Khoảng chín phần mười là nước."
+      }
+    }
+  ],
+  "related": [
+    "why-milk-is-white",
+    "how-jelly-sets",
+    "why-eggs-are-egg-shaped",
+    "how-vietnamese-coffee-drips"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: \"Unboiled\" egg untangles a knotty protein problem",
+      "url": "https://www.scientificamerican.com/article/unboiled-egg-untangles-a-knotty-protein-problem"
+    },
+    {
+      "title": "Australian Academy of Science: How (and why) to unboil an egg",
+      "url": "https://curious.science.org.au/node/1082"
+    },
+    {
+      "title": "University of Nebraska-Lincoln: How to avoid the green ring",
+      "url": "https://food.unl.edu/how-avoid-green-ring-hard-boiled-egg-yolks/"
+    },
+    {
+      "title": "FDA: What you need to know about egg safety",
+      "url": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety"
+    },
+    {
+      "title": "Wikipedia: Boiled egg",
+      "url": "https://en.wikipedia.org/wiki/Boiled_egg"
+    },
+    {
+      "title": "Wikipedia: Egg white",
+      "url": "https://en.wikipedia.org/wiki/Egg_white"
+    }
+  ]
+}

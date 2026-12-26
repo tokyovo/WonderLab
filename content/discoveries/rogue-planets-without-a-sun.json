@@ -1,0 +1,198 @@
+{
+  "slug": "rogue-planets-without-a-sun",
+  "category": "space",
+  "color": "night",
+  "icon": "🪐",
+  "title": {
+    "en": "Rogue planets without a sun",
+    "vi": "Hành tinh lang thang"
+  },
+  "hook": {
+    "en": "No sunrise, no summer, no year: some planets drift alone through the dark.",
+    "vi": "Không bình minh, không mùa hè: có những hành tinh một mình trôi trong bóng tối."
+  },
+  "search": {
+    "en": [
+      "free-floating",
+      "lonely planet",
+      "exoplanet",
+      "gravity lens",
+      "Roman telescope",
+      "dark worlds"
+    ],
+    "vi": [
+      "không có mặt trời",
+      "ngoại hành tinh",
+      "thấu kính hấp dẫn",
+      "kính Roman",
+      "thế giới tối",
+      "trôi tự do"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing: a dark planet floats in space in front of a distant star. A bright ring of light shines around the planet. A child watches with a telescope",
+      "vi": "Hình vẽ: một hành tinh tối trôi trong vũ trụ, ngay trước một ngôi sao xa. Quanh hành tinh có một vòng sáng rực. Một bạn nhỏ đang ngắm bằng kính thiên văn"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "These planets give off almost no light. How do astronomers notice them?",
+      "vi": "Những hành tinh này gần như không phát sáng. Các nhà thiên văn nhận ra chúng bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "They hear the planet humming",
+        "vi": "Họ nghe thấy chúng kêu o o"
+      },
+      {
+        "en": "The planet leaves a long trail",
+        "vi": "Chúng để lại một vệt dài"
+      },
+      {
+        "en": "A star behind them flares up",
+        "vi": "Ngôi sao phía sau bừng sáng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The planet's gravity bends the light of a distant star like a magnifying glass. For a short time, the star looks brighter.",
+      "vi": "Lực hấp dẫn của hành tinh bẻ cong ánh sáng của ngôi sao xa như kính lúp. Trong chốc lát, ngôi sao trông sáng hơn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Earth has the Sun. It gives us light, warmth, day and night. But some planets have no sun at all!\n\nThey drift alone through space, and on them it is always night. They are called rogue planets. Many of them probably lost their star when they were young: other planets pushed them out.\n\nThey are dark, so it is very hard to see them. But sometimes, one passes in front of a distant star. Then the star looks brighter for a short time!\n\nThere are probably very many of them in our galaxy.",
+      "explorer": "Imagine a playground with a merry-go-round. If big children spin it wildly, a small one can fly off. Something similar happens around a young star. Several planets circle there, and some come too close to each other. Their gravity pulls and tugs, and in the end one may fly out into the dark.\n\nBut not every rogue planet was thrown out. Some may have formed all alone from a small cloud of gas, almost like a little star.\n\nHow do you find something dark in the dark? Gravity bends light. When a planet passes exactly in front of a star, it gathers the starlight like a magnifying glass. With a small planet, that lasts only a few hours and never comes back. That is why telescopes watch millions of stars again and again and wait for one to light up.",
+      "adult": "How many are there? A team from Japan, New Zealand and the United States counted such flashes for nine years. From the few that they found, they estimated that there could be about twenty rogue planets for every star in our galaxy. That would be trillions! The number is uncertain, because only a handful of small ones have been found so far. But it seems that small rogue planets are more common than large ones. That makes sense: light planets are easier to throw out.\n\nIn January 2026, researchers reported that they had weighed one for the first time. They were lucky, because telescopes on the ground and one far out in space saw the same flash at slightly different times. From that, they could work out the distance and the mass: about one fifth of Jupiter, or roughly like Saturn. It was probably born beside a star and was thrown out later. It is also possible that it still has a star, only extremely far away.\n\nDo we have to worry that one will come our way? No. Space is so empty that even trillions of planets hardly ever meet anything. One astronomer put the chance at one in a billion for the next thousand years. That is a rough estimate, but it shows how unlikely it is.",
+      "deep_dive": "You might think that a planet without a sun must be frozen solid. On the outside, that is probably true for most of them. But planets also have their own warmth. In the Earth, it comes partly from the time of its birth and partly from radioactive atoms that slowly decay. Usually, this heat escapes into space. In 1998, the researcher David Stevenson calculated what would happen if a planet like the Earth had a very thick layer of hydrogen around it. It would keep the heat in like a blanket, perhaps so well that there could be liquid water, an ocean in eternal night. Nobody has seen such a world. It is an idea with good calculations behind it, not a discovery.\n\nSome rogue planets are so young that they still glow. One of them is Cha 1107-7626, about 620 light-years away and five to ten times as heavy as Jupiter. A disk of gas and dust circles it. In August 2025, astronomers saw it suddenly swallow about eight times as much as a few months before: six billion tons per second. Such bursts were known only from young stars. So the line between a planet and a star is blurry here, and researchers argue about what to call these objects.\n\nThe best time for finding them may just be starting. On August 30, 2026, the Roman space telescope was launched. It will watch a huge number of stars near the center of the Milky Way. Before the launch, a team calculated that it could find about 400 rogue planets that are as light as the Earth. Whether that is right, we will know in a few years.\n\nOne thing is already clear: our idea of a planet has changed. For a long time, a planet was something that belonged to a sun. Now it looks as if most planets might be on their own."
+    },
+    "vi": {
+      "kids": "Trái Đất có Mặt Trời. Mặt Trời cho ta ánh sáng, hơi ấm, ngày và đêm. Nhưng có những hành tinh chẳng có Mặt Trời nào cả!\n\nChúng một mình trôi trong vũ trụ, và ở đó lúc nào cũng là đêm. Người ta gọi chúng là hành tinh lang thang. Có lẽ nhiều hành tinh đã mất ngôi sao của mình từ khi còn trẻ: các hành tinh khác đã đẩy chúng ra ngoài.\n\nChúng tối nên rất khó nhìn thấy. Nhưng đôi khi, có một hành tinh đi ngang trước một ngôi sao xa. Lúc đó, ngôi sao trông sáng hơn trong chốc lát!\n\nCó lẽ trong thiên hà của chúng ta có rất nhiều hành tinh như vậy.",
+      "explorer": "Hãy tưởng tượng một chiếc đu quay ở sân chơi. Nếu các bạn lớn quay thật mạnh, một bạn nhỏ có thể bị văng ra. Quanh một ngôi sao trẻ cũng gần như vậy. Có mấy hành tinh cùng bay ở đó, và vài hành tinh đến quá gần nhau. Lực hấp dẫn của chúng giằng co, hất qua hất lại, và cuối cùng có thể một hành tinh bay văng vào bóng tối.\n\nNhưng không phải hành tinh lang thang nào cũng bị hất ra. Có thể một số đã tự hình thành một mình từ một đám mây khí nhỏ, gần giống một ngôi sao tí hon.\n\nLàm sao tìm được một vật tối trong bóng tối? Lực hấp dẫn bẻ cong ánh sáng. Khi một hành tinh đi ngang đúng trước một ngôi sao, nó gom ánh sao lại như kính lúp. Với một hành tinh nhỏ, việc đó chỉ kéo dài vài giờ và không bao giờ lặp lại. Vì thế các kính thiên văn cứ nhìn đi nhìn lại hàng triệu ngôi sao và chờ một ngôi bừng sáng.",
+      "adult": "Có bao nhiêu hành tinh như thế? Một nhóm từ Nhật Bản, New Zealand và Mỹ đã đếm những lần bừng sáng ấy suốt chín năm. Từ số ít tìm được, họ ước tính trong thiên hà của ta, cứ mỗi ngôi sao có thể có khoảng hai mươi hành tinh lang thang. Vậy là hàng nghìn tỉ! Con số này chưa chắc chắn, vì đến nay mới tìm thấy vài hành tinh nhỏ. Nhưng có vẻ hành tinh lang thang nhỏ nhiều hơn loại lớn. Điều đó cũng hợp lý: hành tinh nhẹ dễ bị hất văng hơn.\n\nTháng 1 năm 2026, các nhà nghiên cứu báo rằng lần đầu tiên họ đã “cân” được một hành tinh như vậy. Họ gặp may, vì các kính thiên văn trên mặt đất và một kính ở rất xa trong vũ trụ cùng thấy một lần bừng sáng, chỉ lệch nhau một chút về thời gian. Từ đó, họ tính ra khoảng cách và khối lượng của nó: khoảng một phần năm Sao Mộc, tức gần bằng Sao Thổ. Có lẽ nó ra đời bên một ngôi sao rồi sau mới bị hất ra. Cũng có thể nó vẫn còn một ngôi sao, chỉ là ở cực kỳ xa.\n\nTa có phải sợ một hành tinh như thế lao đến chỗ mình không? Không. Vũ trụ trống trải đến mức dù có hàng nghìn tỉ hành tinh, chúng cũng hầu như chẳng gặp phải thứ gì. Một nhà thiên văn cho rằng trong một nghìn năm tới, khả năng đó chỉ là một phần tỉ. Đó là ước tính thô, nhưng cho thấy chuyện này khó xảy ra đến đâu.",
+      "deep_dive": "Có lẽ bạn nghĩ một hành tinh không có Mặt Trời thì phải đóng băng hoàn toàn. Ở bên ngoài, với phần lớn các hành tinh này, chắc đúng là như vậy. Nhưng hành tinh cũng có hơi ấm của riêng mình. Trong Trái Đất, hơi ấm ấy một phần còn lại từ lúc nó ra đời, một phần đến từ các nguyên tử phóng xạ phân rã chậm chạp. Thường thì nhiệt này thoát ra vũ trụ. Năm 1998, nhà nghiên cứu David Stevenson tính thử xem điều gì xảy ra nếu một hành tinh giống Trái Đất có một lớp khí hydrogen thật dày bao quanh. Lớp khí ấy sẽ giữ nhiệt như một tấm chăn, có lẽ tốt đến mức có thể có nước lỏng, một đại dương trong đêm vĩnh cửu. Chưa ai nhìn thấy một thế giới như vậy. Đó là một ý tưởng được tính toán cẩn thận, chưa phải là một phát hiện.\n\nCó những hành tinh lang thang còn trẻ đến mức vẫn đang phát sáng. Một trong số đó là Cha 1107-7626, cách ta khoảng 620 năm ánh sáng và nặng gấp năm đến mười lần Sao Mộc. Quanh nó có một chiếc đĩa khí và bụi. Tháng 8 năm 2025, các nhà thiên văn thấy nó đột nhiên nuốt nhiều gấp khoảng tám lần so với vài tháng trước: sáu tỉ tấn mỗi giây. Trước đó người ta chỉ biết những đợt bùng phát như vậy ở các ngôi sao trẻ. Vì thế ở đây ranh giới giữa hành tinh và ngôi sao trở nên mờ nhạt, và các nhà nghiên cứu vẫn tranh luận nên gọi những vật này là gì.\n\nCó thể thời kỳ tốt nhất để tìm chúng chỉ mới bắt đầu. Ngày 30 tháng 8 năm 2026, kính thiên văn vũ trụ Roman được phóng lên. Nó sẽ theo dõi rất nhiều ngôi sao ở gần tâm dải Ngân Hà. Trước khi phóng, một nhóm nghiên cứu đã tính rằng nó có thể tìm ra khoảng 400 hành tinh lang thang nhẹ như Trái Đất. Có đúng không thì vài năm nữa ta sẽ biết.\n\nMột điều đã rõ: cách ta hiểu về hành tinh đã thay đổi. Suốt một thời gian dài, hành tinh là thứ thuộc về một mặt trời. Giờ thì có vẻ như phần lớn các hành tinh có thể đang sống một mình."
+    }
+  },
+  "didYouKnow": {
+    "en": "On a rogue planet, there is no year and no summer, because it does not travel around any star.",
+    "vi": "Trên một hành tinh lang thang không có năm, cũng không có mùa hè, vì nó không bay quanh ngôi sao nào."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "planet",
+        "vi": "hành tinh"
+      },
+      "meaning": {
+        "en": "A large, round world, usually one that travels around a star.",
+        "vi": "Một thế giới lớn và tròn, thường bay quanh một ngôi sao."
+      }
+    },
+    {
+      "term": {
+        "en": "galaxy",
+        "vi": "thiên hà"
+      },
+      "meaning": {
+        "en": "A huge group of stars, gas and dust held together by gravity.",
+        "vi": "Tập hợp khổng lồ gồm sao, khí và bụi, được lực hấp dẫn giữ lại với nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "lực hấp dẫn"
+      },
+      "meaning": {
+        "en": "The force that pulls things toward each other.",
+        "vi": "Lực kéo các vật lại gần nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How did many rogue planets probably lose their star?",
+        "vi": "Có lẽ nhiều hành tinh lang thang đã mất ngôi sao của mình như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Other planets pushed them out",
+          "vi": "Các hành tinh khác đẩy chúng ra"
+        },
+        {
+          "en": "Their star was switched off one day",
+          "vi": "Một ngày nọ, ngôi sao bị tắt đi"
+        },
+        {
+          "en": "They ran out of water and air",
+          "vi": "Chúng hết nước và không khí"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "When planets come too close, gravity can hurl one away.",
+        "vi": "Khi các hành tinh đến quá gần nhau, lực hấp dẫn có thể hất văng một hành tinh."
+      }
+    },
+    {
+      "question": {
+        "en": "Why is there no year on a rogue planet?",
+        "vi": "Vì sao trên hành tinh lang thang không có năm?"
+      },
+      "choices": [
+        {
+          "en": "It is too cold for calendars",
+          "vi": "Ở đó quá lạnh để làm lịch"
+        },
+        {
+          "en": "It travels around no star",
+          "vi": "Nó không bay quanh ngôi sao nào"
+        },
+        {
+          "en": "It stands completely still",
+          "vi": "Nó đứng yên hoàn toàn"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A year is one trip around a star.",
+        "vi": "Một năm là một vòng bay quanh một ngôi sao."
+      }
+    }
+  ],
+  "related": [
+    "what-are-exoplanets",
+    "how-we-find-exoplanets",
+    "what-is-an-interstellar-visitor",
+    "how-lenses-bend-light"
+  ],
+  "sources": [
+    {
+      "title": "NASA: The Roman telescope and rogue planets",
+      "url": "https://www.nasa.gov/missions/roman-space-telescope/new-study-reveals-nasas-roman-could-find-400-earth-mass-rogue-planets/"
+    },
+    {
+      "title": "ESO: Rogue planet found growing at record rate",
+      "url": "https://www.eso.org/public/news/eso2516/"
+    },
+    {
+      "title": "Dong 2026: A free-floating planet with the mass of Saturn",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41477875/"
+    },
+    {
+      "title": "NASA: Types of exoplanets",
+      "url": "https://exoplanets.nasa.gov/what-is-an-exoplanet/planet-types/overview/"
+    },
+    {
+      "title": "Wikipedia: Rogue planet",
+      "url": "https://en.wikipedia.org/wiki/Rogue_planet"
+    },
+    {
+      "title": "Wikipedia: Roman Space Telescope",
+      "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "why-pandas-eat-bamboo",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🐼",
+  "title": {
+    "en": "Why do pandas eat bamboo?",
+    "vi": "Vì sao gấu trúc ăn tre?"
+  },
+  "hook": {
+    "en": "A panda can spend more than half the day eating.",
+    "vi": "Có con gấu trúc ngồi ăn hơn nửa ngày."
+  },
+  "search": {
+    "en": [
+      "bear",
+      "China",
+      "thumb",
+      "animal diet",
+      "forest animal"
+    ],
+    "vi": [
+      "gấu",
+      "Trung Quốc",
+      "ngón cái",
+      "món ăn của thú",
+      "thú rừng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A giant panda sits on a tree trunk at a zoo and holds leafy bamboo.",
+      "vi": "Một chú gấu trúc ngồi trên thân cây trong sở thú, tay ôm cành tre."
+    },
+    "credit": "Skip Brown, Smithsonian's National Zoo",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Panda_(Ailuropoda_melanoleuca)_Feeding_on_Bamboo_in_an_Arboreal_Perch.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "How much of the bamboo it eats can a panda really digest?",
+      "vi": "Gấu trúc tiêu hóa được bao nhiêu phần số tre nó ăn?"
+    },
+    "choices": [
+      {
+        "en": "Nearly all of it",
+        "vi": "Gần như toàn bộ số tre"
+      },
+      {
+        "en": "About half of it",
+        "vi": "Khoảng một nửa"
+      },
+      {
+        "en": "Less than a fifth",
+        "vi": "Chưa tới một phần năm"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The rest leaves its body as poop, so a panda has to eat a huge amount.",
+      "vi": "Phần còn lại thành phân ra ngoài, nên gấu trúc phải ăn thật nhiều."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A panda is a bear. Long, long ago, the panda family ate meat and berries. Then they changed to bamboo.\n\nBamboo is a clever choice. It grows all around in the panda's forest. And it can't run away!\n\nBut a panda's belly is still made like a meat eater's belly. Most of the bamboo goes straight through and comes out as poop. So the panda sits down and eats, and eats, and eats. It holds each stem with a special bump on its wrist, like a thumb.",
+      "explorer": "Look inside a giant panda and you would expect a meat eater. It is a bear, its ancestors ate meat, and its gut is short and straight. Many plant eaters have special stomachs or helpful bacteria for tough leaves and stems. Pandas have few such helpers. Of all the bamboo they swallow, only about 17 percent gets digested.\n\nSo why choose it? In a panda's mountain forest, bamboo is plentiful, and nobody has to chase it. The price is time. Pandas spend from 10 to 16 hours a day finding food and eating it.\n\nTheir bodies did change in some ways. They have large back teeth and strong jaws for crushing stems. They also have a false thumb. It is really a wrist bone that has grown large, and it presses the bamboo against the paw. Counting it, a panda has six fingers on each front paw!",
+      "adult": "Giant pandas are bears that became vegetarians without rebuilding their insides. Their jaws, teeth and paws are suited to bamboo. Their gut, their digestive enzymes and even many of the bacteria inside them still look like those of a carnivore. In one study at a breeding center in Chengdu, the droppings were full of undigested bamboo pieces.\n\nIn 2019, a team from Australia and China offered a new way to look at this puzzle. They followed what pandas ate and what their bodies took in. About half of the energy came from protein, a share similar to that of wolves and feral cats. Seen through its nutrients, bamboo is less of a leap from meat than it seems.\n\nBamboo is also there when little else is. It is common in these forests, although it brings one danger. All the bamboo of one kind may flower and die in the same period, so pandas need at least two kinds within reach.\n\nTo live on such poor food, pandas save energy. They avoid steep slopes, keep mostly to themselves, and use remarkably little energy in a day for a mammal.\n\nA count published in 2015 estimated 1,864 pandas in the wild. In 2016 their status improved from endangered to vulnerable. Their future still depends on forests with enough bamboo.",
+      "deep_dive": "When did the switch happen? Fossils give two different clues. Remains of early relatives suggest that pandas ate many kinds of food about seven million years ago and lived only on plants from around two million years ago. Yet a wrist bone found at Shuitangba, in the Chinese province of Yunnan, points to an early taste for bamboo. It is six to seven million years old, belonged to an ancestor called Ailurarctos, and already formed a false thumb.\n\nOddly, that ancient thumb was longer than the one pandas have now. You might expect millions of years of bamboo dinners to stretch it. The researchers offer an explanation. A panda walks on the same paw it eats with. A long bone sticking out would get in the way under a heavy animal. The modern version is short, with a hook at the tip, which grips well and still lets the paw carry weight. The team calls it a compromise between eating and walking.\n\nThe genes hold another clue. Pandas have lost a working receptor for umami, the savory taste common in meat. It is tempting to say that they gave up meat because it stopped tasting good. But the order of events matters, and the loss was probably a result of the new diet, not its cause.\n\nBamboo even contains poison. Raw bamboo carries cyanide compounds, and a panda takes in a small dose every day. Its body turns most of the cyanide into something less harmful and gets rid of it in urine.\n\nIs the panda badly designed, then? That depends on what you measure. It digests bamboo poorly, but it draws a rich share of protein from it by eating a great deal and letting it pass quickly. Scientists behind the 2019 study wrote that the change of diet was “likely more superficial than assumed.” An animal does not have to be perfect. It has to manage well enough, in one place, with what grows there."
+    },
+    "vi": {
+      "kids": "Gấu trúc là một loài gấu. Ngày xửa ngày xưa, họ hàng nhà gấu trúc ăn cả thịt lẫn quả mọng. Rồi chúng đổi sang ăn tre.\n\nTre là một lựa chọn khôn ngoan. Trong rừng của gấu trúc, đâu đâu cũng có tre. Mà tre thì không biết chạy trốn!\n\nNhưng bụng gấu trúc vẫn giống bụng của thú ăn thịt. Phần lớn tre đi thẳng qua bụng rồi ra ngoài thành phân. Vì thế gấu trúc cứ ngồi ăn, ăn nữa, ăn mãi. Nó giữ từng thân tre bằng một cục xương nhô ra ở cổ tay, trông như ngón cái.",
+      "explorer": "Nhìn vào bên trong một con gấu trúc lớn, bạn sẽ tưởng đó là thú ăn thịt. Nó thuộc họ gấu, tổ tiên nó ăn thịt, còn ruột nó thì ngắn và thẳng. Nhiều loài ăn cỏ có dạ dày đặc biệt hoặc vi khuẩn giúp xử lý lá và thân cây cứng. Gấu trúc có rất ít những trợ thủ như vậy. Nó chỉ tiêu hóa được khoảng 17 phần trăm số tre nuốt vào.\n\nVậy sao nó lại chọn tre? Trong khu rừng núi của gấu trúc, tre mọc rất nhiều, mà chẳng cần phải rượt đuổi. Cái giá phải trả là thời gian. Mỗi ngày gấu trúc mất từ 10 đến 16 tiếng để tìm thức ăn và ăn.\n\nCơ thể nó cũng đã thay đổi đôi chút. Nó có răng hàm to và bộ hàm khỏe để nghiền thân tre. Nó còn có một ngón cái giả. Thật ra đó là một xương cổ tay đã to ra, dùng để ép thân tre vào bàn chân. Tính cả ngón này thì mỗi bàn chân trước của gấu trúc có sáu ngón!",
+      "adult": "Gấu trúc lớn là loài gấu chuyển sang ăn chay mà chưa kịp sửa lại bên trong. Hàm, răng và bàn chân của chúng đã hợp với tre. Còn ruột, men tiêu hóa và cả nhiều loại vi khuẩn trong bụng thì vẫn giống của thú ăn thịt. Trong một nghiên cứu tại trung tâm nhân giống ở Thành Đô, phân gấu trúc đầy những mẩu tre chưa tiêu.\n\nNăm 2019, một nhóm nhà khoa học Úc và Trung Quốc đưa ra cách nhìn mới về câu đố này. Họ theo dõi gấu trúc ăn gì và cơ thể chúng hấp thụ được gì. Khoảng một nửa năng lượng đến từ chất đạm, tỉ lệ gần với chó sói và mèo hoang. Xét về dưỡng chất, đổi từ thịt sang tre không phải bước nhảy quá xa như ta tưởng.\n\nTre lại có sẵn khi những món khác khan hiếm. Loài cây này mọc nhiều trong rừng của gấu trúc, nhưng cũng kèm một mối nguy. Tất cả tre cùng một loài có thể ra hoa rồi chết trong cùng một đợt, nên gấu trúc cần ít nhất hai loài tre trong tầm đi lại.\n\nSống bằng thức ăn nghèo như vậy, gấu trúc phải tiết kiệm sức. Chúng tránh dốc đứng, thường ở một mình, và mỗi ngày tiêu tốn ít năng lượng đến lạ so với các loài thú khác.\n\nMột đợt kiểm đếm công bố năm 2015 ước tính có 1.864 con gấu trúc ngoài tự nhiên. Năm 2016, tình trạng của chúng được chuyển từ nguy cấp lên mức nhẹ hơn là sẽ nguy cấp. Tương lai của chúng vẫn tùy vào những cánh rừng đủ tre.",
+      "deep_dive": "Gấu trúc đổi món từ bao giờ? Hóa thạch đưa ra hai manh mối khác nhau. Di cốt của những họ hàng cổ cho thấy khoảng bảy triệu năm trước gấu trúc còn ăn đủ thứ, và chỉ sống hoàn toàn bằng thực vật từ khoảng hai triệu năm trước. Thế nhưng một chiếc xương cổ tay tìm thấy ở Shuitangba, tỉnh Vân Nam, Trung Quốc, lại cho thấy chúng thích tre từ sớm hơn. Mẩu xương ấy có tuổi từ sáu đến bảy triệu năm, thuộc về một tổ tiên tên là Ailurarctos, và đã có dáng một ngón cái giả.\n\nLạ ở chỗ, ngón cái cổ xưa ấy lại dài hơn ngón của gấu trúc ngày nay. Bạn có thể nghĩ rằng hàng triệu năm ăn tre phải làm nó dài thêm. Các nhà nghiên cứu giải thích thế này. Gấu trúc đi bằng chính bàn chân nó dùng để ăn. Một mẩu xương dài chìa ra sẽ rất vướng dưới thân hình nặng nề. Ngón ngày nay ngắn, đầu có móc, vừa giữ tre chắc vừa để bàn chân chịu được sức nặng. Nhóm nghiên cứu gọi đó là sự thỏa hiệp giữa ăn và đi.\n\nBộ gen giữ một manh mối khác. Gấu trúc đã mất thụ thể cảm nhận vị umami, tức vị ngọt đậm thường có trong thịt. Ta dễ kết luận rằng chúng bỏ thịt vì thịt không còn ngon. Nhưng chuyện nào xảy ra trước mới quan trọng, và việc mất vị giác này có lẽ là kết quả của món ăn mới chứ không phải nguyên nhân.\n\nTre còn có cả chất độc. Tre sống chứa các hợp chất xyanua, và ngày nào gấu trúc cũng nuốt vào một lượng nhỏ. Cơ thể nó biến phần lớn xyanua thành chất ít hại hơn rồi thải ra theo nước tiểu.\n\nVậy có phải gấu trúc được tạo ra vụng về không? Còn tùy bạn đo cái gì. Nó tiêu hóa tre rất kém, nhưng nhờ ăn thật nhiều và cho thức ăn đi qua thật nhanh, nó vẫn lấy được khá nhiều chất đạm. Nhóm nghiên cứu năm 2019 viết rằng sự thay đổi này có lẽ chỉ ở bề ngoài nhiều hơn người ta vẫn nghĩ. Một loài vật không cần phải hoàn hảo. Nó chỉ cần xoay xở đủ tốt, ở một nơi, với những gì mọc ở đó."
+    }
+  },
+  "didYouKnow": {
+    "en": "A newborn panda weighs only about 90 to 130 grams. Its mother is around 800 times heavier!",
+    "vi": "Gấu trúc mới sinh chỉ nặng khoảng 90 đến 130 gam. Mẹ nó nặng gấp khoảng 800 lần!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "digest",
+        "vi": "tiêu hóa"
+      },
+      "meaning": {
+        "en": "To break food down so that the body can use it.",
+        "vi": "Phân nhỏ thức ăn để cơ thể dùng được."
+      }
+    },
+    {
+      "term": {
+        "en": "false thumb",
+        "vi": "ngón cái giả"
+      },
+      "meaning": {
+        "en": "A large wrist bone that helps a panda hold bamboo.",
+        "vi": "Chiếc xương cổ tay to giúp gấu trúc giữ thân tre."
+      }
+    },
+    {
+      "term": {
+        "en": "carnivore",
+        "vi": "thú ăn thịt"
+      },
+      "meaning": {
+        "en": "An animal that lives mostly on meat.",
+        "vi": "Con vật sống chủ yếu bằng thịt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the panda family eat long ago?",
+        "vi": "Ngày xưa họ hàng nhà gấu trúc ăn gì?"
+      },
+      "choices": [
+        {
+          "en": "Meat and berries",
+          "vi": "Thịt và quả mọng"
+        },
+        {
+          "en": "Only fish and seaweed",
+          "vi": "Chỉ cá và rong biển"
+        },
+        {
+          "en": "Rice and corn",
+          "vi": "Lúa gạo và ngô"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They changed to bamboo later.",
+        "vi": "Về sau chúng mới đổi sang ăn tre."
+      }
+    },
+    {
+      "question": {
+        "en": "What does a panda use like a thumb?",
+        "vi": "Gấu trúc dùng gì như ngón cái?"
+      },
+      "choices": [
+        {
+          "en": "A long claw on its back foot",
+          "vi": "Một cái móng dài ở chân sau"
+        },
+        {
+          "en": "A bump on its wrist",
+          "vi": "Cục xương nhô ở cổ tay"
+        },
+        {
+          "en": "The tip of its tail",
+          "vi": "Chóp đuôi của nó"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It helps the panda hold bamboo stems.",
+        "vi": "Nó giúp gấu trúc giữ thân tre."
+      }
+    }
+  ],
+  "related": [
+    "why-bamboo-grows-so-fast",
+    "how-koalas-eat-poison",
+    "why-cows-have-four-part-stomachs",
+    "how-good-bacteria-help"
+  ],
+  "sources": [
+    {
+      "title": "Smithsonian's National Zoo: Giant panda",
+      "url": "https://nationalzoo.si.edu/animals/giant-panda"
+    },
+    {
+      "title": "University of Sydney: For giant pandas, bamboo is vegetarian meat",
+      "url": "https://sydney.edu.au/news-opinion/news/2019/05/03/for-giant-pandas--bamboo-is-vegetarian--meat-.html"
+    },
+    {
+      "title": "Natural History Museum of Los Angeles County: Eating bamboo? It's all in the wrist",
+      "url": "https://nhm.org/stories/eating-bamboo-its-all-wrist"
+    },
+    {
+      "title": "CBS News: Panda poop reveals they're bad at digesting bamboo",
+      "url": "https://www.cbsnews.com/news/panda-poop-reveals-theyre-bad-at-digesting-bamboo"
+    },
+    {
+      "title": "Wikipedia: Giant panda",
+      "url": "https://en.wikipedia.org/wiki/Giant_panda"
+    }
+  ]
+}

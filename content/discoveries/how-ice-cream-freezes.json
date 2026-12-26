@@ -1,0 +1,196 @@
+{
+  "slug": "how-ice-cream-freezes",
+  "category": "science",
+  "color": "sky",
+  "icon": "🍦",
+  "title": {
+    "en": "Why is ice cream so soft?",
+    "vi": "Vì sao kem mềm chứ không cứng?"
+  },
+  "hook": {
+    "en": "People made ice cream long before there were freezers.",
+    "vi": "Người ta đã làm kem từ rất lâu trước khi có tủ đông."
+  },
+  "search": {
+    "en": [
+      "cold",
+      "dessert",
+      "milk",
+      "scoop",
+      "ice and salt",
+      "summer",
+      "freezer"
+    ],
+    "vi": [
+      "lạnh",
+      "món tráng miệng",
+      "sữa",
+      "mùa hè",
+      "đá và muối",
+      "kem que",
+      "tủ lạnh"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: an ice cream cone with a yellow and a pink scoop",
+      "vi": "Hình vẽ: cây kem ốc quế có một viên vàng và một viên hồng"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Look at a big scoop of ice cream. What is about half of it made of?",
+      "vi": "Nhìn một viên kem thật to. Khoảng một nửa viên kem ấy là gì?"
+    },
+    "choices": [
+      {
+        "en": "Air",
+        "vi": "Không khí"
+      },
+      {
+        "en": "Sugar",
+        "vi": "Đường"
+      },
+      {
+        "en": "Frozen butter",
+        "vi": "Bơ đông lạnh"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Lots of tiny bubbles are stirred in while it freezes. That makes it light and soft.",
+      "vi": "Rất nhiều bọt khí li ti được đánh vào trong lúc kem đông. Nhờ vậy kem nhẹ và mềm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "If you put juice in the freezer, you get a hard block. Why is ice cream so soft, then?\n\nThe trick is stirring. While the sweet milk gets cold, a paddle turns round and round in it. It beats in air, in lots of tiny bubbles. And it keeps the ice crystals very small. Your tongue cannot feel them.\n\nThe sugar helps too. Because of it, some of the water never freezes hard.\n\nSo in your scoop there is ice, milk, sugar and a great deal of air!",
+      "explorer": "Ice cream is really a frozen foam. About half of the space in the tub is filled with air. Without it, a scoop would be hard and heavy.\n\nAs the machine freezes the mixture, it has two jobs. It beats in tiny air bubbles, and it scrapes the ice off the cold wall again and again. That way no big crystals can grow. The crystals in good ice cream are thinner than a hair. If they get bigger, the ice cream feels sandy or icy.\n\nYou may know this from home. If a tub of ice cream melts a little and freezes again, it tastes rough afterward. The melted water does not make new little crystals. It freezes onto the old ones, and they get bigger.\n\nSugar is not only there for the taste. Sugar water freezes at a lower temperature than plain water. So part of the mixture stays liquid even in the freezer, and you can push a spoon into it.",
+      "adult": "How do you freeze cream when you have nothing colder than ice? For a long time, that was a riddle. Cream does not get firm in plain ice, because it freezes only below zero degrees, and melting ice stays at zero.\n\nThe answer was salt. If you mix salt with crushed ice, the ice begins to melt, although nobody has warmed it. Melting takes heat, and the mixture takes that heat from itself and from everything around it. It becomes much colder than zero degrees. In Europe, cooks used this from the 17th century on. They put a metal pot of cream into a bucket of ice and salt.\n\nIt was tiring, because somebody had to keep stirring the cream. In 1843, Nancy Johnson of Philadelphia received a patent for a machine with a crank. The crank turned a paddle in the pot, and the ice and salt sat around it. Many machines later worked in the same way.\n\nOne warning: ice with salt is so cold that it can injure the skin in a short time, much like a burn. Never hold it in your hand or press it against your skin. If you want to make ice cream this way, do it with a grown-up and thick gloves.",
+      "deep_dive": "The food scientist Douglas Goff in Canada has studied ice cream for decades, even under an electron microscope. There, a scoop looks like a small landscape. The air bubbles are the largest, about 20 to 30 thousandths of a millimeter wide. Between them lie ice crystals of 10 to 20 thousandths. The fat droplets are much smaller still. And around everything flows a thick syrup of sugar and water that has not frozen.\n\nThis syrup decides how soft the ice cream is. When water freezes, the sugar is left behind. What remains is therefore sweeter and sweeter, and it freezes at lower and lower temperatures. So there is no single freezing point. As the freezer gets colder, a little more water turns to ice each time, but never all of it.\n\nThe enemy of ice cream is changing temperature. Each time the freezer warms a little, the outside of the crystals melts. When it gets cold again, the water settles on the crystals that are left. After many such changes, there are fewer crystals, but larger ones. Makers slow this down with thickeners, for example from the seeds of the carob tree. They make the syrup so thick that water moves only slowly.\n\nIf you go far enough down, to about minus 30 degrees, the syrup becomes a kind of glass: solid, but without crystals. Then almost nothing moves anymore. Ice cream can be stored for a very long time in this state.\n\nBy the way, with salt the ice bath can reach about minus 21 degrees at best. Then salt water freezes as well."
+    },
+    "vi": {
+      "kids": "Cho nước trái cây vào ngăn đá, bạn sẽ được một cục cứng ngắc. Vậy sao kem lại mềm?\n\nBí quyết là khuấy. Trong lúc sữa ngọt lạnh dần, một cánh khuấy quay mãi, quay mãi. Nó đánh không khí vào thành vô số bọt li ti. Nó cũng giữ cho các tinh thể đá thật nhỏ. Lưỡi của bạn không cảm thấy chúng.\n\nĐường cũng giúp một tay. Nhờ đường, một phần nước không bao giờ đông cứng.\n\nThế nên trong viên kem có đá, sữa, đường và rất nhiều không khí!",
+      "explorer": "Kem thật ra là một thứ bọt đông lạnh. Khoảng một nửa chỗ trong hộp kem là không khí. Không có nó, viên kem sẽ vừa cứng vừa nặng.\n\nTrong khi làm đông hỗn hợp, máy làm kem có hai nhiệm vụ. Nó đánh vào những bọt khí li ti, và nó liên tục cạo lớp đá bám trên thành lạnh. Nhờ vậy, không tinh thể nào lớn lên được. Tinh thể đá trong kem ngon mảnh hơn sợi tóc. Nếu chúng to hơn, kem ăn sẽ lạo xạo hoặc dăm đá.\n\nCó thể bạn đã gặp chuyện này ở nhà. Hộp kem chảy ra một chút rồi đông lại thì ăn không còn mịn nữa. Phần nước tan ra không tạo thành tinh thể nhỏ mới. Nó bám vào những tinh thể cũ, làm chúng to thêm.\n\nĐường không chỉ để cho ngọt. Nước đường đông ở nhiệt độ thấp hơn nước thường. Vì thế, ngay trong ngăn đá, một phần của kem vẫn lỏng, và bạn có thể ấn thìa vào.",
+      "adult": "Làm sao làm đông kem sữa khi trong tay không có gì lạnh hơn nước đá? Suốt một thời gian dài, đó là câu đố khó. Đặt trong đá thường, kem sữa không đông được, vì nó chỉ đông khi lạnh dưới 0 độ C, mà đá đang tan thì luôn ở 0 độ.\n\nCâu trả lời là muối. Khi trộn muối với đá đập nhỏ, đá bắt đầu tan dù chẳng ai làm nóng. Muốn tan thì phải có nhiệt, và hỗn hợp lấy nhiệt ấy từ chính nó và mọi thứ xung quanh. Nó trở nên lạnh hơn 0 độ rất nhiều. Ở châu Âu, các đầu bếp dùng cách này từ thế kỷ 17. Họ đặt nồi kim loại đựng kem sữa vào xô đá trộn muối.\n\nViệc này rất mệt, vì phải có người khuấy kem liên tục. Năm 1843, Nancy Johnson ở Philadelphia (Mỹ) nhận bằng sáng chế cho một chiếc máy có tay quay. Tay quay làm cánh khuấy quay trong nồi, còn đá và muối nằm xung quanh. Nhiều máy làm kem về sau cũng hoạt động như vậy.\n\nMột lời cảnh báo: đá trộn muối lạnh đến mức có thể làm da bị thương rất nhanh, giống như bị bỏng. Đừng bao giờ cầm trong tay hay áp lên da. Nếu muốn thử làm kem theo cách này, hãy làm cùng người lớn và đeo găng tay dày.",
+      "deep_dive": "Nhà khoa học thực phẩm Douglas Goff ở Canada đã nghiên cứu kem suốt nhiều năm, có khi bằng cả kính hiển vi điện tử. Dưới kính, viên kem trông như một vùng đất thu nhỏ. To nhất là các bọt khí, rộng khoảng 20 đến 30 phần nghìn milimét. Xen giữa là những tinh thể đá cỡ 10 đến 20 phần nghìn milimét. Các giọt chất béo còn nhỏ hơn nhiều. Và bao quanh tất cả là lớp nước đường sánh đặc chưa đông.\n\nLớp nước đường này quyết định kem mềm đến đâu. Khi nước đông lại, đường bị bỏ lại. Phần còn lỏng vì thế ngọt dần lên, và nhiệt độ đông của nó cứ thấp dần. Vậy là kem không có một điểm đông cố định. Tủ càng lạnh thì càng nhiều nước thành đá, nhưng không bao giờ là tất cả.\n\nKẻ thù của kem là nhiệt độ lên xuống thất thường. Mỗi lần tủ ấm lên một chút, lớp ngoài của các tinh thể tan ra. Khi lạnh lại, nước bám vào những tinh thể còn sót. Sau nhiều lần như thế, số tinh thể ít đi nhưng to hơn. Nhà sản xuất làm chậm quá trình này bằng chất làm đặc, chẳng hạn lấy từ hạt cây carob. Chất ấy làm nước đường đặc đến mức nước chỉ di chuyển rất chậm.\n\nNếu hạ lạnh hơn nữa, tới khoảng âm 30 độ C, lớp nước đường trở thành một dạng thủy tinh: rắn nhưng không có tinh thể. Lúc này hầu như không gì di chuyển được nữa. Ở trạng thái ấy, kem có thể để được rất lâu.\n\nNhân tiện, thùng đá trộn muối lạnh nhất cũng chỉ đến khoảng âm 21 độ C. Lạnh hơn nữa thì chính nước muối cũng đông."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1843, Nancy Johnson got a patent for an ice cream machine with a crank. You had to turn it by hand!",
+    "vi": "Năm 1843, Nancy Johnson nhận bằng sáng chế cho máy làm kem có tay quay. Phải quay bằng tay đấy!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid with a regular shape, like a snowflake.",
+        "vi": "Chất rắn có hình dạng đều đặn, như bông tuyết."
+      }
+    },
+    {
+      "term": {
+        "en": "foam",
+        "vi": "bọt"
+      },
+      "meaning": {
+        "en": "Lots of bubbles close together.",
+        "vi": "Rất nhiều bong bóng nhỏ sát nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "patent",
+        "vi": "bằng sáng chế"
+      },
+      "meaning": {
+        "en": "A paper that says who invented something.",
+        "vi": "Giấy chứng nhận ai là người phát minh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why must ice cream be stirred while it freezes?",
+        "vi": "Vì sao phải khuấy kem trong lúc làm đông?"
+      },
+      "choices": [
+        {
+          "en": "To make it warmer",
+          "vi": "Để kem ấm lên"
+        },
+        {
+          "en": "So the ice crystals stay small",
+          "vi": "Để tinh thể đá không to lên"
+        },
+        {
+          "en": "So that nobody falls asleep",
+          "vi": "Để người làm khỏi buồn ngủ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Small crystals feel smooth on the tongue, big ones feel rough.",
+        "vi": "Tinh thể nhỏ thì mịn trên lưỡi, tinh thể to thì lạo xạo."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Nancy Johnson's machine have?",
+        "vi": "Máy của Nancy Johnson có gì?"
+      },
+      "choices": [
+        {
+          "en": "A crank to turn by hand",
+          "vi": "Một tay quay để quay bằng tay"
+        },
+        {
+          "en": "A big electric freezer inside",
+          "vi": "Một tủ đông chạy điện lớn bên trong"
+        },
+        {
+          "en": "A little steam engine",
+          "vi": "Một động cơ hơi nước nhỏ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The crank moved the paddle in the pot.",
+        "vi": "Tay quay làm cánh khuấy quay trong nồi."
+      }
+    }
+  ],
+  "related": [
+    "why-ice-cream-gives-brain-freeze",
+    "how-salt-is-harvested",
+    "what-is-the-mpemba-puzzle",
+    "why-ice-floats"
+  ],
+  "sources": [
+    {
+      "title": "Physics World: A physicist's guide to ice cream",
+      "url": "https://physicsworld.com/a/a-physicists-guide-to-ice-cream-the-complex-science-behind-one-of-the-worlds-most-popular-desserts/"
+    },
+    {
+      "title": "Wikipedia: Ice cream",
+      "url": "https://en.wikipedia.org/wiki/Ice_cream"
+    },
+    {
+      "title": "Wikipedia: Ice cream maker",
+      "url": "https://en.wikipedia.org/wiki/Ice_cream_maker"
+    },
+    {
+      "title": "Wikipedia: Freezing-point depression",
+      "url": "https://en.wikipedia.org/wiki/Freezing-point_depression"
+    },
+    {
+      "title": "Wikipedia: Salt and ice challenge",
+      "url": "https://en.wikipedia.org/wiki/Salt_and_ice_challenge"
+    }
+  ]
+}

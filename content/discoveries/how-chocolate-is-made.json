@@ -1,0 +1,204 @@
+{
+  "slug": "how-chocolate-is-made",
+  "category": "science",
+  "color": "earth",
+  "icon": "🍫",
+  "title": {
+    "en": "How is chocolate made?",
+    "vi": "Sô cô la được làm ra thế nào?"
+  },
+  "hook": {
+    "en": "In old Mexico, one bean from this tree bought a large tomato.",
+    "vi": "Ở Mexico ngày xưa, một hạt của cây này mua được một quả cà chua to."
+  },
+  "search": {
+    "en": [
+      "cocoa",
+      "candy",
+      "dessert",
+      "Mexico",
+      "Aztec",
+      "beans",
+      "Switzerland"
+    ],
+    "vi": [
+      "ca cao",
+      "kẹo",
+      "đồ ngọt",
+      "Mexico",
+      "người Aztec",
+      "Tây Nguyên",
+      "Thụy Sĩ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a cocoa tree with red and yellow fruits, an open fruit with white pulp, brown beans and a chocolate bar",
+      "vi": "Hình vẽ: cây ca cao có quả đỏ và vàng, một quả bổ đôi có cùi trắng, vài hạt nâu và thanh sô cô la"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Fresh cocoa beans do not taste like chocolate at all. What do farmers do with them first?",
+      "vi": "Hạt ca cao tươi chẳng có chút vị sô cô la nào. Đầu tiên người nông dân làm gì với hạt?"
+    },
+    "choices": [
+      {
+        "en": "They leave them in a heap for days",
+        "vi": "Ủ hạt thành đống suốt mấy ngày"
+      },
+      {
+        "en": "They cook them in milk and sugar",
+        "vi": "Nấu hạt với sữa và đường"
+      },
+      {
+        "en": "They keep them on ice for a month",
+        "vi": "Ướp hạt trong đá lạnh cả tháng"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "In the warm heap, tiny living things feed on the fruit pulp. This starts the chocolate taste.",
+      "vi": "Trong đống ủ ấm nóng, những sinh vật bé xíu ăn lớp cùi quả. Nhờ vậy, vị sô cô la bắt đầu hình thành."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Chocolate grows on a tree! Well, almost. The cocoa tree has big fruits. Inside are beans in white, sweet pulp. But the beans taste bitter.\n\nSo farmers put the beans in a heap and cover them with leaves. There they rest for about a week. Tiny living things, too small to see, eat the pulp. The heap gets warm, and the beans turn brown.\n\nThen the beans are dried in the sun and roasted. Now they smell like chocolate! They are ground up, and sugar is added.",
+      "explorer": "The fruit of the cocoa tree is about as long as a hand or longer, and it is full of beans. If you bit into a fresh one, you would be disappointed. It is bitter and does not taste like chocolate at all.\n\nThe taste has to be made. After the harvest, the beans lie in heaps or wooden boxes for five to seven days, together with their sweet pulp. Yeasts and bacteria eat the pulp, and the heap heats up. This is called fermentation. Inside the beans, the first building blocks of the chocolate taste form.\n\nNext come the sun and the oven. When the beans are roasted, they turn dark and begin to smell good. The shells come off, and the rest is ground into a paste. Sugar goes in, and often milk powder.\n\nNow the paste is stirred, for hours or even for days. That makes it smooth. Cocoa grows in Vietnam too, in the Mekong Delta and the Central Highlands.",
+      "adult": "For most of its history, chocolate was a drink. The Maya and the Aztecs roasted cocoa beans, ground them and stirred them into water. It was bitter, and it foamed. The beans were so precious that people paid with them. According to a price list from Tlaxcala in Mexico, written in 1545, a large tomato cost one bean and a good turkey hen a hundred. Some people even made fake beans, out of wax for example.\n\nThe bar in your hand is much younger. In 1847, the English maker Joseph Fry mixed cocoa powder with cocoa butter, the fat of the bean, and got a firm chocolate. But it was still gritty.\n\nThis changed in Switzerland in 1879. Rodolphe Lindt stirred chocolate for days in a machine with a stone roller. It came out smooth, and sour smells had disappeared into the air. People like to say that somebody simply forgot to switch the machine off over the weekend. It is a nice story, but nobody can prove it.\n\nChocolate also has a sad side. In earlier times, enslaved people had to work on cocoa plantations. And today, many children in West Africa still do hard work on cocoa farms, because their families earn too little. Many people are trying to change that.",
+      "deep_dive": "A cocoa bean is a seed, and its taste is meant to put animals off. How does such a bitter thing become chocolate?\n\nThe first step happens on the farm. The pulp around the beans contains sugar. In the heap, yeasts turn it into alcohol, and bacteria turn that into acetic acid, the acid in vinegar. The heap grows hot. Heat and acid kill the seed, so it can no longer sprout. Now substances meet inside it that were kept apart before. Proteins and sugars break up into smaller pieces. These have no chocolate taste yet, but they are what it is made from. Without this step, roasting would not help much.\n\nRoasting at 105 to 150 degrees does the rest. The pieces react with one another, and hundreds of scents form. The sharp smell of vinegar largely disappears. Later, during the long stirring called conching, still more of it escapes.\n\nThe last secret is not in the taste but in the crystals. Cocoa butter can set in six different ways. Only one of them, called form V, makes chocolate shiny, lets it break with a crack and melts on the tongue. Makers get it by cooling the chocolate, warming it a little and cooling it again. This is called tempering. The melting point of form V is given as about 30 to 34 degrees, depending on the study. In any case that is just below the temperature of your body.\n\nIf chocolate gets too warm, it may later have a whitish coating. Usually that is only fat which has moved to the surface and formed new crystals there. It looks like mold, but it is not."
+    },
+    "vi": {
+      "kids": "Sô cô la mọc trên cây! À, gần như thế. Cây ca cao có quả to. Bên trong là những hạt nằm trong lớp cùi trắng, ngọt. Nhưng hạt thì đắng.\n\nVì vậy, người nông dân gom hạt thành đống rồi phủ lá lên. Hạt nằm đó khoảng một tuần. Những sinh vật bé xíu, mắt thường không thấy, ăn lớp cùi. Đống hạt nóng dần lên, và hạt chuyển sang màu nâu.\n\nSau đó, hạt được phơi nắng rồi rang lên. Bây giờ mới thơm mùi sô cô la! Người ta nghiền hạt ra và cho thêm đường.",
+      "explorer": "Quả ca cao dài cỡ một bàn tay hoặc hơn, bên trong đầy hạt. Nếu cắn thử một hạt tươi, bạn sẽ thất vọng. Nó đắng và chẳng có vị sô cô la gì cả.\n\nVị ấy phải được tạo ra. Sau khi thu hoạch, hạt được ủ thành đống hoặc trong thùng gỗ từ năm đến bảy ngày, cùng với lớp cùi ngọt. Nấm men và vi khuẩn ăn lớp cùi, đống hạt nóng lên. Quá trình này gọi là lên men, giống như khi ủ bột bánh mì hay làm sữa chua. Bên trong hạt, những nguyên liệu đầu tiên của vị sô cô la hình thành.\n\nTiếp theo là nắng và lò rang. Khi rang, hạt sẫm màu dần và bắt đầu thơm. Người ta bỏ vỏ, nghiền phần còn lại thành một khối sánh đặc, rồi thêm đường và thường cả sữa bột.\n\nKhối sô cô la ấy còn được khuấy nhiều giờ, có khi nhiều ngày, để trở nên mịn màng. Việt Nam cũng trồng ca cao, chẳng hạn ở Đồng bằng sông Cửu Long và Tây Nguyên.",
+      "adult": "Trong phần lớn lịch sử của mình, sô cô la là một thứ đồ uống. Người Maya và người Aztec rang hạt ca cao, nghiền nhỏ rồi khuấy vào nước. Thức uống ấy đắng và nhiều bọt. Hạt ca cao quý đến mức được dùng làm tiền. Theo một bảng giá viết năm 1545 ở Tlaxcala, Mexico, một quả cà chua to giá một hạt, một con gà tây mái ngon giá một trăm hạt. Có người còn làm hạt giả, chẳng hạn bằng sáp.\n\nThanh sô cô la bạn cầm trên tay thì trẻ hơn nhiều. Năm 1847, Joseph Fry ở Anh trộn bột ca cao với bơ ca cao, tức là chất béo của hạt, và làm ra sô cô la rắn. Nhưng nó vẫn còn lạo xạo.\n\nMọi chuyện thay đổi ở Thụy Sĩ năm 1879. Rodolphe Lindt khuấy sô cô la nhiều ngày trong một cỗ máy có con lăn bằng đá. Sô cô la trở nên mịn, còn mùi chua thì bay đi. Người ta hay kể rằng có ai đó quên tắt máy suốt cuối tuần. Chuyện nghe rất hay, nhưng không ai chứng minh được.\n\nSô cô la cũng có một mặt buồn. Ngày trước, những người bị bắt làm nô lệ phải lao động trong các đồn điền ca cao. Còn ngày nay, nhiều trẻ em ở Tây Phi vẫn phải làm việc nặng nhọc trên nông trại ca cao, vì gia đình kiếm được quá ít tiền. Nhiều người đang cố gắng thay đổi điều đó.",
+      "deep_dive": "Hạt ca cao là hạt giống, và vị đắng của nó khiến các con vật không muốn nhai. Làm sao một thứ đắng như thế lại thành sô cô la?\n\nBước đầu tiên diễn ra ngay ở nông trại. Lớp cùi quanh hạt có đường. Trong đống ủ, nấm men biến đường thành cồn, rồi vi khuẩn biến cồn thành acetic acid, tức là chất chua trong giấm. Đống ủ nóng lên. Nhiệt và acid làm hạt chết, không nảy mầm được nữa. Lúc này, những chất vốn bị ngăn cách bên trong hạt gặp nhau. Chất đạm và đường vỡ thành những mảnh nhỏ hơn. Chúng chưa có vị sô cô la, nhưng là nguyên liệu để tạo ra vị ấy. Thiếu bước này thì có rang cũng không thơm được bao nhiêu.\n\nPhần còn lại là nhờ việc rang ở 105 đến 150 độ C. Các mảnh nhỏ phản ứng với nhau, và hàng trăm chất thơm hình thành. Mùi giấm gắt gần như bay hết. Về sau, trong công đoạn khuấy rất lâu gọi là conching, mùi chua còn thoát đi thêm.\n\nBí mật cuối cùng không nằm ở vị mà ở tinh thể. Bơ ca cao có thể đông lại theo sáu kiểu khác nhau. Chỉ một kiểu, gọi là dạng V, làm cho sô cô la bóng đẹp, bẻ kêu “tách” và tan trong miệng. Muốn có dạng này, người ta làm nguội sô cô la, hâm ấm lại một chút rồi làm nguội lần nữa. Nhiệt độ nóng chảy của dạng V được ghi là khoảng 30 đến 34 độ C, tùy nghiên cứu. Dù sao thì mức đó cũng chỉ thấp hơn thân nhiệt của bạn một chút.\n\nỞ xứ nóng như Việt Nam, sô cô la dễ bị chảy, và sau đó có thể phủ một lớp trắng nhạt. Thường đó chỉ là chất béo đã trồi lên mặt và kết thành tinh thể mới. Trông giống mốc, nhưng không phải mốc."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1545, one cocoa bean bought a large tomato in Tlaxcala, Mexico. A good turkey hen cost a hundred beans.",
+    "vi": "Năm 1545, ở Tlaxcala, Mexico, một hạt ca cao mua được một quả cà chua to. Một con gà tây mái ngon giá một trăm hạt."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fermentation",
+        "vi": "lên men"
+      },
+      "meaning": {
+        "en": "When yeasts or bacteria change food, as in yogurt.",
+        "vi": "Khi nấm men hay vi khuẩn làm thức ăn biến đổi, như trong sữa chua."
+      }
+    },
+    {
+      "term": {
+        "en": "pulp",
+        "vi": "cùi"
+      },
+      "meaning": {
+        "en": "The soft part of a fruit around its seeds.",
+        "vi": "Phần mềm của quả bao quanh hạt."
+      }
+    },
+    {
+      "term": {
+        "en": "roast",
+        "vi": "rang"
+      },
+      "meaning": {
+        "en": "To heat something dry until it turns brown.",
+        "vi": "Làm chín bằng hơi nóng, không cho nước, đến khi ngả màu nâu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do fresh cocoa beans taste like?",
+        "vi": "Hạt ca cao tươi có vị gì?"
+      },
+      "choices": [
+        {
+          "en": "Sweet as sugar",
+          "vi": "Ngọt như đường"
+        },
+        {
+          "en": "Salty",
+          "vi": "Mặn"
+        },
+        {
+          "en": "Bitter",
+          "vi": "Đắng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Only the white pulp around the beans is sweet.",
+        "vi": "Chỉ lớp cùi trắng quanh hạt mới ngọt."
+      }
+    },
+    {
+      "question": {
+        "en": "What did people in old Mexico use cocoa beans for, besides drinking?",
+        "vi": "Ở Mexico ngày xưa, ngoài để uống, hạt ca cao còn dùng làm gì?"
+      },
+      "choices": [
+        {
+          "en": "As money",
+          "vi": "Làm tiền"
+        },
+        {
+          "en": "As earplugs",
+          "vi": "Làm nút bịt tai"
+        },
+        {
+          "en": "As wheels for toy cars",
+          "vi": "Làm bánh xe đồ chơi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "One bean bought a large tomato, a hundred bought a hen.",
+        "vi": "Một hạt mua được quả cà chua to, một trăm hạt mua được con gà mái."
+      }
+    }
+  ],
+  "related": [
+    "how-yeast-makes-bubbles",
+    "why-caramel-tastes-good",
+    "how-sugar-is-made-from-cane",
+    "how-chinampas-fed-a-city"
+  ],
+  "sources": [
+    {
+      "title": "Australian Academy of Science: How to make chocolate",
+      "url": "https://curious.science.org.au/node/989"
+    },
+    {
+      "title": "Institute of Food Technologists: How dark chocolate is processed",
+      "url": "https://www.ift.org/news-and-publications/food-technology-magazine/issues/2016/april/columns/processing-how-dark-chocolate-is-processed"
+    },
+    {
+      "title": "Cornell University Library: When money grew on trees",
+      "url": "https://exhibits.library.cornell.edu/chocolate-food-of-the-gods/feature/when-money-grew-on-trees"
+    },
+    {
+      "title": "Nature Communications: Tempering of cocoa butter and chocolate (2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8408162"
+    },
+    {
+      "title": "Wikipedia: Cocoa bean",
+      "url": "https://en.wikipedia.org/wiki/Cocoa_bean"
+    },
+    {
+      "title": "Wikipedia: History of chocolate",
+      "url": "https://en.wikipedia.org/wiki/History_of_chocolate"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Ca cao",
+      "url": "https://vi.wikipedia.org/wiki/Ca_cao"
+    }
+  ]
+}

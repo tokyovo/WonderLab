@@ -1,0 +1,198 @@
+{
+  "slug": "the-chelyabinsk-meteor",
+  "category": "space",
+  "color": "space",
+  "icon": "☄️",
+  "title": {
+    "en": "The Chelyabinsk meteor",
+    "vi": "Thiên thạch Chelyabinsk"
+  },
+  "hook": {
+    "en": "One icy morning in 2013, something brighter than the Sun raced across the sky.",
+    "vi": "Một sáng băng giá năm 2013, có thứ gì đó sáng hơn cả Mặt Trời lao ngang bầu trời."
+  },
+  "search": {
+    "en": [
+      "Russia",
+      "fireball",
+      "explosion",
+      "asteroid",
+      "space rock",
+      "shock wave"
+    ],
+    "vi": [
+      "nước Nga",
+      "quả cầu lửa",
+      "vụ nổ",
+      "tiểu hành tinh",
+      "sao băng",
+      "sóng xung kích"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a snowy town in the early morning. A glowing fireball races across the sky and leaves a thick white trail behind it",
+      "vi": "Hình vẽ một thành phố phủ tuyết lúc sáng sớm. Một quả cầu lửa sáng rực lao ngang bầu trời, để lại vệt khói trắng dày"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "A rock from space blew up high above a city. About 1,500 people were hurt. By what?",
+      "vi": "Một tảng đá từ vũ trụ nổ tung trên bầu trời thành phố. Khoảng 1.500 người bị thương. Vì cái gì?"
+    },
+    "choices": [
+      {
+        "en": "Hot stones that fell down",
+        "vi": "Đá nóng rơi xuống"
+      },
+      {
+        "en": "A fire in the streets",
+        "vi": "Đám cháy trên đường phố"
+      },
+      {
+        "en": "Glass from windows",
+        "vi": "Kính cửa sổ"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Many people went to the window to look. Then the pressure wave came and broke the glass.",
+      "vi": "Nhiều người ra cửa sổ nhìn. Rồi sóng xung kích ập đến và làm vỡ kính."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On a cold morning in 2013, people in the Russian city of Chelyabinsk saw a flash. A ball of fire raced across the sky!\n\nIt was a rock from space, about as big as a house. High up in the air, it burst.\n\nAt first it was quiet. More than two minutes later came a huge bang. Windows broke all over the city, and the glass cut many people. Luckily, nobody died.\n\nSo remember: after a big flash, do not run to the window. Go away from the glass and wait!",
+      "explorer": "It was February 15, 2013, about 20 minutes past nine. The rock was about 18 meters wide and flew at more than 18 kilometers per second. At that speed, you would get across all of Vietnam, from north to south, in about a minute and a half.\n\nThe air in front could not move away fast enough. It was pressed together and glowed. More than 20 kilometers above the ground, the rock broke into pieces and gave off a huge amount of energy.\n\nLight is faster than sound. That is why the flash came at once, but the pressure wave took more than two minutes. In that time, many people stood at the window and wondered about the white trail.\n\nA teacher named Yulia Karbysheva did not know what the flash was. But she told her 44 students to get under their desks, away from the windows. Then the glass burst. The teacher was hurt, but not one of the children had a cut.",
+      "adult": "Why did nobody warn the city? The rock came from the direction of the Sun. Telescopes on the ground cannot look there: by day, the sky is too bright. So the first ones to notice it were people on their way to work and school. Many had cameras in their cars, and their videos went around the world. Thanks to them, researchers could work out the path of the rock.\n\nOn the same day, astronomers were waiting for a different asteroid, which was going to pass close by the Earth. It did so about 16 hours later, exactly as calculated. The two had nothing to do with each other. They came from different directions.\n\nAbout 1,500 people went to a doctor. Most had cuts from glass, and some had something like a sunburn. More than 7,000 buildings were damaged, in the middle of a freezing winter.\n\nWhat can a family learn from this? If there is a sudden, very bright flash in the sky, do not look into it, and do not go to the window. Move away from the glass, get under a table and wait for a few minutes. The bang comes later. Such an event is very rare, but this rule also helps with other explosions.\n\nOnly small pieces reached the ground, and one large one. It made a hole six meters wide in the ice of a lake.",
+      "deep_dive": "The rock weighed roughly 10,000 metric tons, about as much as the Eiffel Tower. Its energy was equal to about 440,000 tons of explosives. Why was the damage not much worse? It came in at a shallow angle and broke apart high in the thin air. Most of the energy stayed up there. A team led by Peter Brown compared the damage with older formulas, which came from tests with bombs. The formulas had predicted more than really happened. On the other hand, the team thinks that rocks of this size may hit more often than people had believed.\n\nHow often? One estimate says that an object about 20 meters wide bursts in the air somewhere on Earth about every 60 years. Often, that is over the sea or over empty land. Chelyabinsk was the largest such event since 1908, when an explosion over Siberia flattened a forest near the Tunguska River.\n\nDivers brought the largest piece up from the lake in the fall of 2013. It weighed about 650 kilograms. The meteorites are of a common stony kind. Dark veins run through them, a sign that their parent body had suffered hard blows long before.\n\nAnd the blind spot near the Sun? A telescope in space can help. NASA is building NEO Surveyor, which will look for the heat of asteroids instead of their light, and it can search closer to the Sun. The launch was planned for 2027. It is meant above all for larger asteroids, so even afterward, a small one can surprise us. That is one more reason to remember the rule about the window."
+    },
+    "vi": {
+      "kids": "Một buổi sáng lạnh giá năm 2013, người dân thành phố Chelyabinsk ở Nga thấy trời lóe sáng. Một quả cầu lửa lao ngang bầu trời!\n\nĐó là một tảng đá từ vũ trụ, to cỡ một ngôi nhà. Ở trên rất cao, nó vỡ tung.\n\nLúc đầu, mọi thứ im lặng. Hơn hai phút sau, một tiếng nổ thật lớn vang lên. Cửa sổ khắp thành phố vỡ, và mảnh kính làm nhiều người bị thương. May là không ai thiệt mạng.\n\nVậy bạn hãy nhớ: sau một tia chớp sáng rất lớn, đừng chạy ra cửa sổ. Hãy tránh xa cửa kính và chờ!",
+      "explorer": "Hôm đó là ngày 15 tháng 2 năm 2013, khoảng chín giờ hai mươi phút sáng. Tảng đá rộng khoảng 18 mét và bay hơn 18 kilômét mỗi giây. Với tốc độ ấy, bạn sẽ đi hết chiều dài Việt Nam, từ bắc xuống nam, trong khoảng một phút rưỡi.\n\nKhông khí không kịp tránh đường. Nó bị nén lại và nóng rực lên. Ở độ cao hơn 20 kilômét, tảng đá vỡ thành nhiều mảnh và tỏa ra một năng lượng khổng lồ.\n\nÁnh sáng nhanh hơn âm thanh. Vì thế ánh chớp đến ngay lập tức, còn sóng xung kích phải mất hơn hai phút. Trong lúc đó, nhiều người đứng bên cửa sổ và thắc mắc về vệt khói trắng.\n\nCô giáo Yulia Karbysheva không biết ánh chớp ấy là gì. Nhưng cô bảo 44 học sinh của mình chui xuống gầm bàn, tránh xa cửa sổ. Rồi kính vỡ tung. Cô giáo bị thương, nhưng không một học sinh nào bị kính cứa.",
+      "adult": "Vì sao không ai báo trước cho thành phố? Tảng đá bay đến từ phía Mặt Trời. Kính thiên văn trên mặt đất không nhìn về phía đó được: ban ngày trời quá sáng. Vì thế những người đầu tiên nhận ra nó lại là người đang trên đường đi làm, đi học. Nhiều người có máy quay trong ô tô, và các đoạn phim của họ lan khắp thế giới. Nhờ đó, các nhà nghiên cứu tính ra được đường bay của tảng đá.\n\nCũng trong ngày hôm ấy, các nhà thiên văn đang chờ một tiểu hành tinh khác, sẽ bay ngang gần Trái Đất. Nó đến sau khoảng 16 giờ, đúng như đã tính. Hai vật này không liên quan gì đến nhau. Chúng đến từ hai hướng khác nhau.\n\nKhoảng 1.500 người phải đi khám. Phần lớn bị kính cứa, một số người bị như cháy nắng. Hơn 7.000 tòa nhà hư hại, ngay giữa mùa đông băng giá.\n\nGia đình bạn có thể học được gì từ chuyện này? Nếu trên trời bỗng lóe lên ánh sáng rất mạnh, đừng nhìn thẳng vào nó và đừng ra cửa sổ. Hãy tránh xa cửa kính, chui xuống gầm bàn và chờ vài phút. Tiếng nổ đến sau. Chuyện như vậy rất hiếm, nhưng quy tắc này cũng có ích với những vụ nổ khác.\n\nChỉ những mảnh nhỏ và một mảnh lớn rơi được xuống đất. Mảnh lớn ấy tạo ra một cái lỗ rộng sáu mét trên mặt băng của một cái hồ.",
+      "deep_dive": "Tảng đá nặng khoảng 10.000 tấn, gần bằng tháp Eiffel. Năng lượng của nó bằng khoảng 440.000 tấn thuốc nổ. Vì sao thiệt hại không nặng hơn nhiều? Nó bay vào theo góc rất xiên và vỡ ra ở trên cao, nơi không khí loãng. Phần lớn năng lượng ở lại trên đó. Nhóm của Peter Brown đã so sánh thiệt hại với các công thức cũ, vốn rút ra từ những vụ thử bom. Các công thức ấy dự đoán thiệt hại lớn hơn thực tế. Mặt khác, nhóm cho rằng những tảng đá cỡ này có thể lao vào Trái Đất thường xuyên hơn người ta từng nghĩ.\n\nThường xuyên đến mức nào? Theo một ước tính, cứ khoảng 60 năm lại có một vật rộng chừng 20 mét nổ trong không khí ở đâu đó trên Trái Đất. Nhiều khi đó là trên biển hoặc nơi hoang vắng. Vụ Chelyabinsk là vụ lớn nhất thuộc loại này kể từ năm 1908, khi một vụ nổ ở Siberia làm đổ rạp cả khu rừng gần sông Tunguska.\n\nMùa thu năm 2013, thợ lặn đưa mảnh lớn nhất từ đáy hồ lên. Nó nặng khoảng 650 kilôgam. Các mảnh này thuộc một loại thiên thạch đá thường gặp. Trong đó có những đường vân sẫm màu, dấu hiệu cho thấy khối đá mẹ đã từng chịu những cú va đập mạnh từ rất lâu trước đó.\n\nCòn điểm mù gần Mặt Trời thì sao? Một kính thiên văn trong vũ trụ có thể giúp được. NASA đang chế tạo NEO Surveyor, kính này sẽ tìm hơi nóng của tiểu hành tinh thay vì ánh sáng của chúng, và có thể tìm ở gần Mặt Trời hơn. Ngày phóng được dự kiến vào năm 2027. Nó chủ yếu nhằm tìm các tiểu hành tinh lớn hơn, nên sau này một tảng đá nhỏ vẫn có thể làm ta bất ngờ. Thêm một lý do để nhớ quy tắc về cửa sổ."
+    }
+  },
+  "didYouKnow": {
+    "en": "A large piece of the rock fell into a frozen lake and made a hole six meters wide in the ice!",
+    "vi": "Một mảnh lớn của tảng đá rơi xuống mặt hồ đóng băng và tạo ra một cái lỗ rộng sáu mét!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "meteor",
+        "vi": "sao băng"
+      },
+      "meaning": {
+        "en": "The light of a piece from space that flies through the air.",
+        "vi": "Ánh sáng của một mảnh từ vũ trụ bay qua không khí."
+      }
+    },
+    {
+      "term": {
+        "en": "pressure wave",
+        "vi": "sóng xung kích"
+      },
+      "meaning": {
+        "en": "A strong push of air that comes from an explosion.",
+        "vi": "Luồng khí đẩy rất mạnh từ một vụ nổ."
+      }
+    },
+    {
+      "term": {
+        "en": "asteroid",
+        "vi": "tiểu hành tinh"
+      },
+      "meaning": {
+        "en": "A lump of rock or metal that circles the Sun.",
+        "vi": "Khối đá hoặc kim loại bay quanh Mặt Trời."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "You see a huge flash in the sky. What should you do?",
+        "vi": "Bạn thấy một ánh chớp cực lớn trên trời. Bạn nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Run to the window to look",
+          "vi": "Chạy ra cửa sổ để nhìn"
+        },
+        {
+          "en": "Stay away from the glass",
+          "vi": "Tránh xa cửa kính"
+        },
+        {
+          "en": "Go out and pick up stones",
+          "vi": "Ra ngoài để nhặt đá"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The bang can come minutes later and break the windows.",
+        "vi": "Tiếng nổ có thể đến sau vài phút và làm vỡ cửa sổ."
+      }
+    },
+    {
+      "question": {
+        "en": "Where did a large piece of the rock land?",
+        "vi": "Một mảnh lớn của tảng đá rơi xuống đâu?"
+      },
+      "choices": [
+        {
+          "en": "In a frozen lake",
+          "vi": "Xuống một hồ đóng băng"
+        },
+        {
+          "en": "On top of a high tower",
+          "vi": "Lên đỉnh một tòa tháp cao"
+        },
+        {
+          "en": "In a hot desert",
+          "vi": "Xuống một sa mạc nóng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It broke through the ice and sank into the mud.",
+        "vi": "Nó xuyên thủng lớp băng và chìm vào bùn."
+      }
+    }
+  ],
+  "related": [
+    "biggest-meteorite-on-earth",
+    "what-are-meteor-showers",
+    "how-the-tunguska-blast-happened",
+    "how-nasa-pushed-an-asteroid"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Meteors and meteorites, facts",
+      "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+    },
+    {
+      "title": "NASA CNEOS: The Chelyabinsk fireball",
+      "url": "https://cneos.jpl.nasa.gov/news/fireball_130301.html"
+    },
+    {
+      "title": "Popova 2013: Chelyabinsk airburst, damage and meteorites",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24200813/"
+    },
+    {
+      "title": "Brown 2013: A 500-kiloton airburst over Chelyabinsk",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24196713/"
+    },
+    {
+      "title": "NASA: NEO Surveyor",
+      "url": "https://science.nasa.gov/mission/neo-surveyor/"
+    },
+    {
+      "title": "Wikipedia: Chelyabinsk meteor",
+      "url": "https://en.wikipedia.org/wiki/Chelyabinsk_meteor"
+    }
+  ]
+}

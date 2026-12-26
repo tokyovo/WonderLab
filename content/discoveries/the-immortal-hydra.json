@@ -1,0 +1,198 @@
+{
+  "slug": "the-immortal-hydra",
+  "category": "strange",
+  "color": "forest",
+  "icon": "💧",
+  "title": {
+    "en": "Is the hydra immortal?",
+    "vi": "Thủy tức có bất tử không?"
+  },
+  "hook": {
+    "en": "It lives in ponds, has no brain, and does not seem to grow old.",
+    "vi": "Nó sống trong ao, không có não, và dường như không già đi."
+  },
+  "search": {
+    "en": [
+      "pond animal",
+      "never aging",
+      "stem cells",
+      "polyp",
+      "tentacles",
+      "Greek monster"
+    ],
+    "vi": [
+      "hydra",
+      "động vật trong ao",
+      "không lão hóa",
+      "tế bào gốc",
+      "xúc tu",
+      "quái vật Hy Lạp"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing of a pond under water, much enlarged. Green hydras with long, thin arms stand on a stone. A small one is growing out of the side of the largest",
+      "vi": "Hình vẽ phóng to cảnh dưới nước trong ao. Những con thủy tức màu xanh có tua dài và mảnh đứng trên hòn đá. Một con nhỏ đang mọc ra từ thân con lớn nhất"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What happens when a hydra is cut in two?",
+      "vi": "Chuyện gì xảy ra khi một con thủy tức bị cắt làm đôi?"
+    },
+    "choices": [
+      {
+        "en": "Both halves turn into plants",
+        "vi": "Hai nửa biến thành cây"
+      },
+      {
+        "en": "The halves swim back together",
+        "vi": "Hai nửa bơi lại dính vào nhau"
+      },
+      {
+        "en": "Each half becomes a whole one",
+        "vi": "Mỗi nửa thành một con mới"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "After a few days, there are two hydras. The top grows a new foot, and the bottom grows a new head.",
+      "vi": "Sau vài ngày, có hai con thủy tức. Nửa trên mọc chân mới, nửa dưới mọc đầu mới."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In ponds and slow streams lives an animal that is no longer than your fingernail. It looks like a tiny tube with arms. It is a hydra.\n\nIf a hydra is cut in two, each half grows into a whole hydra!\n\nAnd there is something else. People get older and weaker, and so do dogs. Researchers watched hydras for many years. They did not get weaker at all.\n\nSo can they never die? They can! Fish eat them, and they die when the pond dries out. They just do not seem to grow old.",
+      "explorer": "A hydra stands with its foot on a plant or a stone and waits. Its arms hang in the water like fishing lines. They are covered with tiny stinging cells. When a water flea bumps into them, the cells shoot out threads, and the hydra pulls its meal into its mouth. It has no brain, only a net of nerves.\n\nIf there is enough to eat, a small bump grows on its side. The bump gets arms and a mouth, and after a few days, a young hydra lets go.\n\nIts body is a construction site that never closes. Cells in the middle keep dividing. They push the older cells outward, to the ends of the arms and to the foot, and there they fall off. So a hydra is always made of fresh parts, like a bicycle on which somebody keeps replacing everything.",
+      "adult": "How can you test whether an animal gets old? You need many of them and a lot of patience. In 1998, the researcher Daniel Martínez reported on hydras that he had watched for four years. Hardly any had died, and they kept having young. That was surprising, because small animals usually live only for a short time.\n\nOthers doubted it: were four years enough? So a larger team went on. In 2015, it published the results for 2,256 hydras in two laboratories. Some groups were already 41 years old. The animals were safe in the laboratory. The result: the risk of dying was tiny, and it did not rise with age. With people, it goes up year after year.\n\nSo the headlines said “immortal.” But that word promises too much. It means only that these hydras did not become weaker, as long as somebody took good care of them. In a pond, most of them do not live long. They are eaten, starve or dry out.\n\nIt is also not true for all hydras. One kind, the brown hydra, changes when the water gets cold. It then makes eggs or sperm, and afterward it grows weak within a few weeks and dies. So growing old can be switched on in one kind, while its close relative stays young.",
+      "deep_dive": "The first person to study hydras carefully was a teacher. Around 1740, Abraham Trembley lived in the Netherlands and taught two small boys. The three of them often fished in the ponds near the house, and in the glass he saw little green tubes. Were they plants or animals? He cut one in two, because he thought that only a plant could survive that. Both halves became whole again, and yet they moved like animals. It was a sensation. He even made one with seven heads and called it Hydra, after the monster from the Greek stories.\n\nToday, we know more. Even a clump of single, mixed-up hydra cells can sort itself out and form a new animal. The secret lies in the stem cells, cells that can divide again and again and become different kinds of cells. Hydras have a very large share of them. One gene, called FoxO, plays an important part in this. When researchers turned it down, the animals grew more slowly, but they did not die of old age. So there must be more to it.\n\nCan we learn from this how people could live forever? Be careful with such promises. Our bodies are built quite differently. A hydra has only two thin layers of cells and no brain, no heart and no bones. It can throw away old parts and build new ones. We cannot simply replace our brain. We have not found a study in which anything from a hydra made people live longer.\n\nWhat remains is still exciting. For a long time, many experts believed that every animal must grow old after it has had young ones. The hydra shows that this is not a law of nature. How long could one really live? Nobody knows, because the study is younger than many of the people who read about it."
+    },
+    "vi": {
+      "kids": "Trong ao và những dòng suối chảy chậm có một con vật không dài hơn móng tay bạn. Nó trông như một cái ống tí hon có nhiều cánh tay. Đó là thủy tức.\n\nNếu một con thủy tức bị cắt làm đôi, mỗi nửa sẽ mọc thành một con mới hoàn chỉnh!\n\nCòn một điều nữa. Con người già đi và yếu đi, con chó cũng vậy. Các nhà nghiên cứu theo dõi thủy tức suốt nhiều năm. Chúng không hề yếu đi.\n\nVậy chúng không bao giờ chết à? Có chứ! Cá ăn chúng, và chúng chết khi ao cạn. Chỉ là chúng dường như không già đi.",
+      "explorer": "Thủy tức bám chân vào cây hay hòn đá rồi chờ đợi. Các tua của nó buông trong nước như dây câu. Trên tua có đầy những tế bào chích tí hon. Khi một con bọ nước chạm vào, các tế bào bắn ra những sợi chỉ, và thủy tức kéo bữa ăn vào miệng. Nó không có não, chỉ có một mạng lưới dây thần kinh.\n\nNếu có đủ thức ăn, một cục nhỏ mọc lên ở bên thân nó. Cục ấy mọc tua, mọc miệng, và sau vài ngày, một con thủy tức con tách ra.\n\nCơ thể nó là một công trường không bao giờ đóng cửa. Các tế bào ở giữa thân cứ phân chia mãi. Chúng đẩy các tế bào già hơn ra phía ngoài, đến đầu tua và xuống chân, rồi rụng đi ở đó. Vì thế thủy tức lúc nào cũng gồm những bộ phận mới, như chiếc xe đạp mà có người cứ thay dần từng món.",
+      "adult": "Làm sao kiểm tra được một con vật có già đi hay không? Cần có thật nhiều con và rất nhiều kiên nhẫn. Năm 1998, nhà nghiên cứu Daniel Martínez kể về những con thủy tức mà ông theo dõi suốt bốn năm. Hầu như không con nào chết, và chúng vẫn sinh con như trước. Điều đó thật bất ngờ, vì các con vật nhỏ thường chỉ sống một thời gian ngắn.\n\nCó người nghi ngờ: bốn năm đã đủ chưa? Thế là một nhóm lớn hơn làm tiếp. Năm 2015, họ công bố kết quả của 2.256 con thủy tức ở hai phòng thí nghiệm. Có những nhóm đã được 41 tuổi. Trong phòng thí nghiệm, chúng được an toàn. Kết quả: nguy cơ chết rất nhỏ, và không tăng theo tuổi. Ở con người, nguy cơ ấy tăng lên qua từng năm.\n\nVậy là báo chí viết “bất tử”. Nhưng từ đó hứa hẹn quá nhiều. Nó chỉ có nghĩa là những con thủy tức này không yếu đi, chừng nào còn có người chăm sóc chu đáo. Trong ao, phần lớn chúng không sống lâu. Chúng bị ăn thịt, bị đói hoặc bị khô.\n\nĐiều này cũng không đúng với mọi loài thủy tức. Có một loài, thủy tức nâu, thay đổi khi nước trở lạnh. Lúc đó nó tạo ra trứng hoặc tinh trùng, rồi yếu đi trong vài tuần và chết. Vậy là ở một loài, sự già đi có thể được “bật” lên, còn loài họ hàng gần của nó thì vẫn trẻ.",
+      "deep_dive": "Người đầu tiên nghiên cứu kỹ loài thủy tức là một thầy giáo. Khoảng năm 1740, Abraham Trembley sống ở Hà Lan và dạy học cho hai cậu bé. Ba thầy trò hay ra ao gần nhà câu cá, và trong cốc nước ông thấy những cái ống nhỏ màu xanh. Chúng là cây hay là con vật? Ông cắt một cái làm đôi, vì nghĩ rằng chỉ có cây mới sống nổi như vậy. Cả hai nửa đều mọc lại đầy đủ, vậy mà chúng lại di chuyển như động vật. Chuyện đó gây chấn động. Ông còn tạo ra một con có bảy đầu và gọi nó là Hydra, theo tên quái vật trong truyện Hy Lạp.\n\nNgày nay ta biết nhiều hơn. Ngay cả một nhúm tế bào thủy tức rời rạc, bị trộn lẫn, cũng có thể tự sắp xếp lại và tạo thành một con mới. Bí quyết nằm ở tế bào gốc, những tế bào có thể phân chia mãi và trở thành nhiều loại tế bào khác nhau. Ở thủy tức, chúng chiếm một phần rất lớn. Một gen tên là FoxO giữ vai trò quan trọng trong việc này. Khi các nhà nghiên cứu làm gen này yếu đi, các con vật lớn chậm hơn, nhưng chúng không chết già. Vậy chắc phải còn điều gì khác nữa.\n\nTừ đây ta có học được cách để con người sống mãi không? Hãy cẩn thận với những lời hứa như thế. Cơ thể chúng ta được xây dựng khác hẳn. Thủy tức chỉ có hai lớp tế bào mỏng, không có não, không có tim, không có xương. Nó có thể bỏ đi các phần cũ và xây phần mới. Còn ta thì không thể cứ thế mà thay não. Chúng tôi chưa tìm thấy nghiên cứu nào cho thấy thứ gì đó từ thủy tức giúp con người sống lâu hơn.\n\nDù vậy, những gì còn lại vẫn rất thú vị. Suốt một thời gian dài, nhiều chuyên gia tin rằng con vật nào cũng phải già đi sau khi đã sinh con. Thủy tức cho thấy đó không phải là luật của tự nhiên. Vậy một con thật sự có thể sống bao lâu? Không ai biết, vì cuộc nghiên cứu ấy còn trẻ hơn nhiều người đang đọc về nó."
+    }
+  },
+  "didYouKnow": {
+    "en": "The hydra is named after a monster from an old Greek story. When one of its heads was cut off, it grew back.",
+    "vi": "Hydra, tên khoa học của thủy tức, là tên một quái vật trong truyện Hy Lạp cổ. Khi bị chặt đầu, nó lại mọc ra đầu mới."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "One of the tiny building blocks of every living thing.",
+        "vi": "Viên gạch tí hon tạo nên mọi sinh vật."
+      }
+    },
+    {
+      "term": {
+        "en": "tentacle",
+        "vi": "tua (xúc tu)"
+      },
+      "meaning": {
+        "en": "A long, soft arm for feeling and catching.",
+        "vi": "Cánh tay dài và mềm để dò tìm và bắt mồi."
+      }
+    },
+    {
+      "term": {
+        "en": "immortal",
+        "vi": "bất tử"
+      },
+      "meaning": {
+        "en": "Never dying.",
+        "vi": "Không bao giờ chết."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Can a hydra die?",
+        "vi": "Thủy tức có chết được không?"
+      },
+      "choices": [
+        {
+          "en": "Yes, a fish can eat it",
+          "vi": "Có, cá có thể ăn nó"
+        },
+        {
+          "en": "No, nothing can harm it",
+          "vi": "Không, không gì hại được nó"
+        },
+        {
+          "en": "Only on its hundredth birthday",
+          "vi": "Chỉ vào đúng ngày nó 100 tuổi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It does not seem to grow old, but it is not safe from danger.",
+        "vi": "Nó dường như không già đi, nhưng vẫn gặp nguy hiểm như mọi con vật."
+      }
+    },
+    {
+      "question": {
+        "en": "Where does the name hydra come from?",
+        "vi": "Cái tên hydra đến từ đâu?"
+      },
+      "choices": [
+        {
+          "en": "From the king of a cold country",
+          "vi": "Từ ông vua của một xứ lạnh"
+        },
+        {
+          "en": "From a monster in a Greek story",
+          "vi": "Từ một quái vật trong truyện Hy Lạp"
+        },
+        {
+          "en": "From a kind of green vegetable soup",
+          "vi": "Từ tên một món canh rau xanh"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Its heads grew back, a bit like the parts of the hydra.",
+        "vi": "Đầu của nó mọc lại được, hơi giống các bộ phận của thủy tức."
+      }
+    }
+  ],
+  "related": [
+    "the-jellyfish-that-grows-young",
+    "the-sea-slug-that-uses-sunlight",
+    "how-jellyfish-live-without-brains",
+    "the-fish-that-came-back-the-coelacanth"
+  ],
+  "sources": [
+    {
+      "title": "Schaible 2015: Constant mortality over age in Hydra",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26644561/"
+    },
+    {
+      "title": "Martínez 1998: Lack of aging in hydra",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9615920/"
+    },
+    {
+      "title": "Marami-Zonouz 2026: Aging in Hydra oligactis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42504596/"
+    },
+    {
+      "title": "Zhukovsky 2025: How a hydra finds its shape again",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40700142/"
+    },
+    {
+      "title": "Wikipedia: Hydra (genus)",
+      "url": "https://en.wikipedia.org/wiki/Hydra_(genus)"
+    },
+    {
+      "title": "Embryo Project (Arizona State University): Abraham Trembley",
+      "url": "https://embryo.asu.edu/pages/abraham-trembley-1710-1784"
+    }
+  ]
+}

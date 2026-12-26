@@ -4,7 +4,7 @@
   "color": "forest",
   "icon": "🏹",
   "title": {
-    "en": "How Archerfish Shoot",
+    "en": "How archerfish shoot",
     "vi": "Cá mang rổ bắn nước thế nào"
   },
   "hook": {
@@ -118,7 +118,7 @@
     {
       "question": {
         "en": "How does an archerfish make its water gun?",
-        "vi": "Cá mang rổ làm \"súng nước\" bằng gì?"
+        "vi": "Cá mang rổ làm “súng nước” bằng gì?"
       },
       "choices": [
         {
@@ -169,7 +169,8 @@
   "related": [
     "how-pistol-shrimp-snap",
     "how-mantis-shrimp-punch",
-    "how-octopuses-think"
+    "how-octopuses-think",
+    "how-lenses-bend-light"
   ],
   "sources": [
     {

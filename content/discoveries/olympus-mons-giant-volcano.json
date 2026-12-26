@@ -9,7 +9,7 @@
   },
   "hook": {
     "en": "The biggest volcano known is on Mars. From its slope, you could never see it whole.",
-    "vi": "Núi lửa lớn nhất ta biết nằm trên Sao Hỏa. Đứng trên sườn, bạn không thể thấy trọn nó."
+    "vi": "Núi lửa lớn nhất ta biết ở trên Sao Hỏa. Đứng trên sườn, bạn không thể thấy trọn ngọn núi."
   },
   "search": {
     "en": [
@@ -65,7 +65,7 @@
   },
   "body": {
     "en": {
-      "kids": "The biggest volcano we know of is not on Earth. It is on Mars! Its name is Olympus Mons.\n\nIt is more than twice as tall as Mount Everest. It is also very, very wide. On Earth, it would take up about as much room as the whole of Italy.\n\nBut it is not steep. Its sides slope gently, like a giant upside-down plate. Lava ran down again and again, and each layer made the volcano a little bigger.",
+      "kids": "The biggest volcano we know of is not on Earth. It is on Mars! Its name is Olympus Mons.\n\nIt is more than twice as tall as Mount Everest. It is also very, very wide. On Earth, it would take up about as much room as all of Italy.\n\nBut it is not steep. Its sides slope gently, like a giant upside-down plate. Lava ran down again and again, and each layer made the volcano a little bigger.",
       "explorer": "Picture a mountain 600 kilometers across. A car on a highway would need about six hours to get from one side to the other. That is Olympus Mons on Mars, the largest volcano in the solar system. It rises some 22 kilometers above the plains around it, about two and a half times the height of Everest.\n\nIt grew from runny lava, which spreads out in thin sheets instead of piling up steeply. That makes it a shield volcano, like the ones in Hawaii.\n\nSo why did it get so much bigger than Hawaii? On Earth, the rocky plates of the crust move slowly. Hawaii's volcanoes get carried away from the hot spot that feeds them, and a new island starts to grow. The crust of Mars stays put. Lava kept coming up in the same place for an enormously long time, and all of it piled onto one mountain.",
       "adult": "If you hiked up Olympus Mons, you might never notice that you were on a mountain. Its sides rise only about 5 meters for every 100 meters you walk. Mars is also a small planet, so the horizon is only some 3 kilometers away. The volcano stretches far beyond it in every direction.\n\nFrom space, it is unmistakable. The base is about 600 kilometers wide, and the top stands around 22 kilometers above the plains. NASA has also given 27, since the answer depends on where you start measuring. A cliff surrounds much of the volcano, up to 9 kilometers high in places, probably left by giant landslides.\n\nTwo things helped it grow. First, the crust of Mars does not slide around the way Earth's plates do. In Hawaii, the moving sea floor spreads lava over a chain of islands. On Mars, a single spot sat over the heat source and collected everything. Second, gravity there is only about a third as strong as ours, so a mountain can grow taller before its own weight pulls it down.\n\nIn 2024, scientists reported a surprise at the summit. On cold mornings, a film of water frost thinner than a sheet of paper forms in the great pits at the top, and it is gone a few hours after sunrise.",
       "deep_dive": "Olympus Mons holds nearly a hundred times as much rock as Mauna Loa in Hawaii, itself a giant among Earth's volcanoes. It is made of countless overlapping lava flows, and its summit is a nest of at least six pits. Each formed when a chamber of molten rock emptied and the roof caved in.\n\nWhen did it last erupt? No one has a rock sample, so ages come from counting craters: the fewer there are, the younger the surface. In 2004, a team using Europe's Mars Express estimated that the floors of the summit pits are 100 to 200 million years old, while some flows on the western side could be only about 2.4 million years old. For a planet that is 4.5 billion years old, that is yesterday, and the team suggested the volcano may not be finished. Others are careful, because landslides or drifting sand can also wipe out craters and make old ground look fresh.\n\nThe cliff at the foot is another puzzle. Many researchers explain it by huge collapses of the volcano's edge. In 2023, a French-led group proposed that it resembles the coast of a volcanic island, formed where lava ran into water. In that case, the young volcano may have stood in an ocean about 3.8 billion years ago. The idea is disputed. The mountain's own weight has bent the crust, and later uplift may have changed the height of the slopes.\n\nThe frost seen in 2024 was unexpected too, as the volcano is near the equator, where noon sunshine should prevent it. The researchers think winds moving over the summit create a small, cold climate inside the pits. The layer is about a hundredth of a millimeter thick. Even so, across several volcanoes it adds up to an estimated 150,000 tons of water, moving between ground and air every day in the cold seasons."
@@ -166,10 +166,10 @@
     }
   ],
   "related": [
-    "why-mars-is-red",
     "the-grand-canyon-of-mars",
     "io-volcano-moon",
-    "could-we-live-on-mars"
+    "why-mars-is-red",
+    "how-everest-was-climbed"
   ],
   "sources": [
     {

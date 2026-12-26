@@ -4,7 +4,7 @@
   "color": "sky",
   "icon": "🛗",
   "title": {
-    "en": "How Do Elevators Stay Safe?",
+    "en": "How do elevators stay safe?",
     "vi": "Vì sao thang máy an toàn?"
   },
   "hook": {
@@ -66,7 +66,7 @@
     "en": {
       "kids": "An elevator is a little room that rides up and down in a tall shaft. Strong steel cables hold it. There are several of them, and each one alone could carry the full elevator!\n\nOn the other end of the cables hangs a heavy weight. When the room goes up, the weight goes down, like a seesaw.\n\nWhat if the elevator goes too fast? Then strong jaws grab the rails and stop it.\n\nIf an elevator ever gets stuck, stay calm, press the alarm button and wait for help.",
       "explorer": "Long ago, people were afraid of elevators. If the rope broke, the platform crashed down. In 1854 the American inventor Elisha Otis found a dramatic way to change their minds. At a big fair in New York he stood on a platform high in the air and had the rope cut with an axe. The crowd held its breath. The platform fell a few inches and stopped!\n\nHis trick was a strong spring from a wagon. The pull of the rope kept it bent. Without the pull, it snapped open and hooked into the rails at the sides.\n\nToday, most elevators hang from several steel cables. A device watches the speed. If the cab goes down too fast, brakes under it clamp onto the rails. The motor has a brake as well. Electricity holds it open, so when the power fails, it closes all by itself!",
-      "adult": "The most surprising part of an elevator is the one you never see. At the other end of the cables hangs a counterweight. It weighs as much as the cab with a bit less than half a full load of passengers. This way the motor only has to move the difference, not the whole weight.\n\nIt also leads to a strange result. If nothing held an almost empty elevator, it would not fall down. It would fall up! The counterweight is heavier, so it would sink and pull the cab toward the roof. Engineers take this seriously. The classic safety brake under the cab only works on the way down, and accidents of this kind did happen. So rules in many places now demand extra protection for the way up.\n\nThe cables themselves are rarely the problem. Usually there are between two and six, more in very tall buildings, and each one alone can hold a full cab and a quarter more. Under the cab sit the clamps that grab the rails, and at the bottom of the shaft there are springs or oil cushions.\n\nThe first safe elevator for passengers went into service in a New York store in 1857. It helped to change our cities. Before that, the rich lived near the ground and poorer people climbed the stairs. Later, the top floor with its view became the most wanted one.",
+      "adult": "The most surprising part of an elevator is the one you never see. At the other end of the cables hangs a counterweight. It weighs as much as the cab with a bit less than half a full load of passengers. This way the motor only has to move the difference, not the whole weight.\n\nIt also leads to a strange result. If nothing held an almost empty elevator, it would not fall down. It would fall up! The counterweight is heavier, so it would sink and pull the cab toward the roof. Engineers take this seriously. The classic safety brake under the cab only works on the way down, and accidents of this kind did happen. So rules in many places now demand extra protection for the way up.\n\nThe cables themselves are rarely the problem. Usually there are between two and six, more in very tall buildings, and each one alone can hold a full cab and a quarter more. Under the cab sit the clamps that grab the rails, and at the bottom of the shaft there are springs or oil cushions.\n\nThe first safe elevator for passengers went into service in a New York store in 1857. It helped to change our cities. Before that, the rich lived near the ground and poorer people climbed the stairs. Later, the top floor with its view became the most desirable one.",
       "deep_dive": "The idea behind safe elevators is called fail-safe. A machine should be built so that a fault makes it stop, not run away. The motor brake is a fine example. A spring presses it shut. Only an electric current can hold it open. If the power goes out or a wire breaks, there is nothing left to fight the spring, and the brake closes. The dangerous state needs energy, the safe state needs none.\n\nOtis used the same thought in 1854. The weight hanging on the rope held his spring bent, so the loss of the rope itself set off the catch. He was not the first to have such an idea. In 1845 the architect Gaetano Genovese had built an elevator for the royal palace at Caserta in Italy, in which a steel spring would push out a beam if the cords broke. But Otis knew how to show it to the world.\n\nModern cabs carry a speed limiter. If the cab goes down faster than it should, clamps squeeze the guide rails. They must be strong but not too strong. An instant stop would hurt the people inside.\n\nVery tall buildings bring another difficulty: the steel cables become too heavy. With every extra meter they mostly carry themselves. One Finnish company has developed a flat rope with a core of carbon fiber, made for shafts up to one kilometer high.\n\nSpeed has grown as well. One elevator in the Shanghai Tower has climbed at 1,230 meters a minute, nearly 74 kilometers per hour. That is a long way from the hoist that, according to the Roman writer Vitruvius, Archimedes built more than 2,200 years ago."
     },
     "vi": {
@@ -166,9 +166,9 @@
   ],
   "related": [
     "how-roller-coasters-stay-on",
-    "how-pendulums-keep-time",
-    "what-is-gravity",
-    "why-bridges-stand"
+    "how-pulleys-help",
+    "how-brakes-stop-you",
+    "how-the-eiffel-tower-was-built"
   ],
   "sources": [
     {

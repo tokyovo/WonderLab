@@ -1,0 +1,205 @@
+{
+  "slug": "the-lake-that-turns-animals-to-stone",
+  "category": "strange",
+  "color": "ember",
+  "icon": "🦩",
+  "title": {
+    "en": "The lake that turns animals to stone?",
+    "vi": "Hồ nước biến động vật thành đá?"
+  },
+  "hook": {
+    "en": "The photos looked like magic. The true story is stranger, and pinker.",
+    "vi": "Những bức ảnh trông như phép thuật. Chuyện thật còn lạ hơn, và hồng hơn."
+  },
+  "search": {
+    "en": [
+      "Lake Natron",
+      "Tanzania",
+      "Africa",
+      "flamingo",
+      "Medusa",
+      "bat"
+    ],
+    "vi": [
+      "hồ Natron",
+      "Tanzania",
+      "châu Phi",
+      "hồng hạc",
+      "con dơi",
+      "hóa đá"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Pale pink flamingos wading in shallow water at the muddy edge of Lake Natron, with green reeds and dry hills behind them",
+      "vi": "Những con hồng hạc màu hồng nhạt lội trong nước nông ở mép bùn hồ Natron, phía sau là lau sậy xanh và đồi khô"
+    },
+    "credit": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamingos_at_Lake_Natron_(9)_(28551601446).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "The birds in the photos looked like stone. What had happened?",
+      "vi": "Những con chim trong ảnh trông như bằng đá. Chuyện gì đã xảy ra?"
+    },
+    "choices": [
+      {
+        "en": "They froze on a cold night",
+        "vi": "Chúng đông cứng trong đêm lạnh"
+      },
+      {
+        "en": "The lake turned them to rock",
+        "vi": "Hồ đã biến chúng thành đá"
+      },
+      {
+        "en": "Salt had dried on dead birds",
+        "vi": "Muối khô bám lên chim đã chết"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The birds were already dead. Salts from the lake had dried on them like a hard white coat.",
+      "vi": "Những con chim ấy đã chết từ trước. Muối của hồ khô lại trên mình chúng như một lớp áo trắng cứng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In Africa there is a red lake with a scary story. People say it turns animals to stone!\n\nIs that true? No. A photographer found dead birds and bats on the shore. Salt from the lake had dried on them like a white coat. He set them up as if they were alive and took pictures.\n\nReal, living flamingos love this lake! They build mud nests far out on it, and huge numbers of chicks hatch there. The water can burn skin, so hyenas stay away.",
+      "explorer": "Lake Natron in Tanzania became famous in 2013. Photos showed birds and bats that were gray all over and stiff as statues. Soon people said that the lake turns animals to stone.\n\nThe photographer, Nick Brandt, told a different story himself. He had found the animals dead on the shore and placed them as if they were alive. They weren't stone. The water is full of soda and salt, and when it dries, it leaves a hard crust on everything.\n\nThe water is harsh and can burn skin and eyes. But for lesser flamingos it is the best nursery in the world. They build nests of mud far out on the salt crust, and hardly any hyena or jackal dares to cross. About three out of four lesser flamingos on Earth nest at this one lake.",
+      "adult": "In Greek myth, one look from Medusa turned the living to stone. In 2013, a lake in Tanzania seemed to have the same power. Nick Brandt's photographs showed birds and bats, gray and rigid as statues.\n\nBrandt had never claimed magic. He had come across the dead animals on the shore of Lake Natron and posed them himself. How they died isn't certain. He suspects that birds mistake the mirror-like surface for sky and crash into it. The geologist Thure Cerling considered natural causes more likely. There are few predators around, so bodies stay where they are, and when the water level falls, they are covered with salts. He also doubted the word “calcified”: the lake contains almost no calcium. The crust is probably sodium carbonate, better known as soda.\n\nThe lake is certainly harsh. Measured pH values range from about 9 to 11.5, enough to burn skin and eyes. Yet it is far from dead. Microbes that love salt color it orange and red, small fish live in it, and around 75 percent of the world's lesser flamingos nest here. That is exactly why conservationists are watching closely. Plans to mine the soda have come up again and again, most recently in 2025. They were withdrawn after protests, but the lake still has no complete, permanent protection.",
+      "deep_dive": "Until 1954, nobody in science knew where East Africa's lesser flamingos had their young. Then the ornithologist Leslie Brown noticed that an enormous flock had vanished from Lake Bogoria in Kenya. He searched from a small plane and found more than half a million birds on Lake Natron. Out on the salt crust stood thousands of mud cones, about 30 centimeters high, each with a hollow for a single egg.\n\nBrown wanted to see them up close and set out on foot. He got stuck in the caustic mud, crawled back to the shore, and had burns on his feet so bad that he had to stay in bed for several weeks.\n\nWhat nearly cost him his feet protects the nests. Hyenas, jackals, and stray dogs avoid the mud. Marabou storks, however, come by air, and the lake itself isn't gentle to the chicks: sometimes salt hardens around their legs like shackles until they can no longer walk.\n\nThe nursery works only when the water level is right. If it is too low, predators can walk across. If it is too high, the nesting place stays under water. It can take ten years or more for everything to fit together.\n\nAnd the “stone” animals? The substance that coats them has a long history with dead bodies. Natron, a natural mixture made up mostly of soda, was what the ancient Egyptians used to dry out mummies. It draws water from the tissue and makes life hard for bacteria. The Egyptians dug theirs in a valley in Egypt, not in Tanzania, but the lake bears the name of the same salt. So the photos don't show a curse. They show very old chemistry, on a shore where few animals come to clear things away."
+    },
+    "vi": {
+      "kids": "Ở châu Phi có một hồ nước màu đỏ với câu chuyện nghe rợn người. Người ta bảo hồ biến động vật thành đá!\n\nCó thật không? Không đâu. Một nhiếp ảnh gia tìm thấy những con chim và con dơi đã chết trên bờ. Muối của hồ khô lại trên mình chúng như chiếc áo trắng. Ông đặt chúng đứng như còn sống rồi chụp ảnh.\n\nCòn hồng hạc sống thật thì mê hồ này lắm! Chúng đắp tổ bằng bùn ở tít ngoài xa, và rất nhiều chim non nở ra ở đó. Nước hồ có thể làm bỏng da nên linh cẩu chẳng dám tới.",
+      "explorer": "Hồ Natron ở Tanzania nổi tiếng khắp thế giới vào năm 2013. Trong ảnh là những con chim, con dơi xám ngắt từ đầu đến chân, cứng đờ như tượng. Thế là người ta đồn rằng hồ này biến động vật thành đá.\n\nChính nhiếp ảnh gia Nick Brandt lại kể khác. Ông tìm thấy những con vật đã chết trên bờ hồ rồi đặt chúng vào tư thế như còn sống. Chúng không phải là đá. Nước hồ chứa rất nhiều soda và muối, khi khô đi sẽ để lại một lớp vỏ cứng trên mọi thứ.\n\nNước ở đây rất gắt, có thể làm bỏng da và mắt. Nhưng với loài hồng hạc nhỏ, đây lại là nơi nuôi con tốt nhất thế giới. Chúng đắp tổ bùn ở tít ngoài xa, trên lớp vỏ muối, nơi hầu như không con linh cẩu hay chó rừng nào dám băng qua. Cứ bốn con hồng hạc nhỏ trên Trái Đất thì khoảng ba con làm tổ ở chính hồ này.",
+      "adult": "Trong thần thoại Hy Lạp, chỉ một ánh nhìn của Medusa là người sống hóa đá. Năm 2013, một hồ nước ở Tanzania dường như cũng có quyền năng ấy. Những bức ảnh của Nick Brandt cho thấy chim và dơi xám ngắt, cứng đờ như tượng.\n\nBrandt chưa bao giờ nói đó là phép thuật. Ông bắt gặp những con vật đã chết bên bờ hồ Natron rồi tự tay tạo dáng cho chúng. Chúng chết vì sao thì không ai biết chắc. Ông ngờ rằng chim tưởng mặt hồ phẳng như gương là bầu trời nên lao thẳng xuống. Nhà địa chất Thure Cerling thì cho rằng nhiều khả năng chúng chết tự nhiên. Quanh hồ có ít thú ăn thịt nên xác cứ nằm lại đó, và khi mực nước hạ xuống, muối bám kín lấy chúng. Ông cũng không đồng tình với cách nói “hóa vôi”, vì hồ hầu như không có calcium. Lớp vỏ ấy có lẽ là sodium carbonate, tức soda.\n\nHồ này đúng là khắc nghiệt. Độ pH đo được dao động từ khoảng 9 đến 11,5, đủ làm bỏng da và mắt. Thế nhưng nó không hề chết. Các vi sinh vật ưa mặn nhuộm hồ thành màu cam và đỏ, có loài cá nhỏ sống trong hồ, và khoảng 75 phần trăm số hồng hạc nhỏ của cả thế giới làm tổ tại đây. Chính vì thế, giới bảo tồn luôn để mắt tới nơi này. Kế hoạch khai thác soda cứ được nêu lên hết lần này đến lần khác, gần đây nhất là năm 2025. Các kế hoạch ấy đã được rút lại sau làn sóng phản đối, nhưng hồ vẫn chưa được bảo vệ trọn vẹn và lâu dài.",
+      "deep_dive": "Mãi đến năm 1954, giới khoa học vẫn không biết hồng hạc nhỏ ở Đông Phi sinh con ở đâu. Rồi nhà điểu học Leslie Brown nhận ra một đàn chim khổng lồ đã biến mất khỏi hồ Bogoria ở Kenya. Ông đi tìm bằng một chiếc máy bay nhỏ và thấy hơn nửa triệu con chim trên hồ Natron. Trên lớp vỏ muối ngoài xa là hàng nghìn ụ bùn hình nón, cao khoảng 30 xentimét, trên đỉnh mỗi ụ có một chỗ lõm vừa cho một quả trứng.\n\nBrown muốn nhìn tận nơi nên đi bộ ra. Ông bị mắc kẹt trong lớp bùn ăn da, phải bò trở lại bờ, và hai bàn chân bỏng nặng đến mức ông phải nằm trên giường suốt mấy tuần.\n\nThứ suýt lấy mất đôi chân ông lại là thứ che chở cho những chiếc tổ. Linh cẩu, chó rừng và chó hoang đều tránh lớp bùn ấy. Nhưng cò già Marabou thì bay tới được, và bản thân hồ cũng chẳng dịu dàng gì với chim non: đôi khi muối đóng cứng quanh chân chúng như chiếc cùm, cho đến khi chúng không đi nổi nữa.\n\nNơi ấp nở này chỉ ổn khi mực nước vừa phải. Nước cạn quá, thú săn mồi có thể đi bộ sang. Nước cao quá, chỗ làm tổ chìm trong nước. Có khi phải mười năm hoặc lâu hơn, mọi điều kiện mới khớp với nhau.\n\nThế còn những con vật “bằng đá”? Chất phủ lên chúng vốn có mối duyên lâu đời với xác chết. Natron, một hỗn hợp tự nhiên mà phần lớn là soda, chính là thứ người Ai Cập cổ đại dùng để làm khô xác ướp. Nó hút nước ra khỏi mô và khiến vi khuẩn khó sống. Người Ai Cập đào natron ở một thung lũng tại Ai Cập chứ không phải ở Tanzania, nhưng hồ này mang chính tên của loại muối ấy. Vậy nên những bức ảnh kia không cho thấy một lời nguyền nào. Chúng cho thấy một phản ứng hóa học rất xưa, trên một bờ hồ hiếm có con vật nào đến dọn dẹp."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1954, a bird expert tried to walk to the flamingo nests. The mud burned his feet so badly that he had to stay in bed for weeks!",
+    "vi": "Năm 1954, một chuyên gia về chim thử đi bộ ra chỗ tổ hồng hạc. Bùn làm chân ông bỏng nặng đến nỗi phải nằm giường mấy tuần liền!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "soda",
+        "vi": "soda"
+      },
+      "meaning": {
+        "en": "A white, salty powder found in some lakes. Not the drink!",
+        "vi": "Một thứ bột trắng, vị mặn, có ở một số hồ. Không phải nước ngọt đâu nhé!"
+      }
+    },
+    {
+      "term": {
+        "en": "crust",
+        "vi": "lớp vỏ"
+      },
+      "meaning": {
+        "en": "A hard layer on the outside of something.",
+        "vi": "Lớp cứng bọc bên ngoài một vật."
+      }
+    },
+    {
+      "term": {
+        "en": "photographer",
+        "vi": "nhiếp ảnh gia"
+      },
+      "meaning": {
+        "en": "A person whose job is taking pictures.",
+        "vi": "Người làm nghề chụp ảnh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which animals raise their chicks on this lake?",
+        "vi": "Loài nào nuôi con trên hồ này?"
+      },
+      "choices": [
+        {
+          "en": "Flamingos",
+          "vi": "Hồng hạc"
+        },
+        {
+          "en": "Penguins",
+          "vi": "Chim cánh cụt"
+        },
+        {
+          "en": "Ostriches",
+          "vi": "Đà điểu"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Flamingos build nests of mud far out on the lake.",
+        "vi": "Hồng hạc đắp tổ bằng bùn ở tít ngoài xa trên hồ."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do hyenas stay away from the nests?",
+        "vi": "Vì sao linh cẩu không dám đến gần tổ?"
+      },
+      "choices": [
+        {
+          "en": "The flamingos are too loud",
+          "vi": "Hồng hạc kêu to quá"
+        },
+        {
+          "en": "The water can burn skin",
+          "vi": "Nước có thể làm bỏng da"
+        },
+        {
+          "en": "They are afraid of pink",
+          "vi": "Chúng sợ màu hồng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The water and mud are harsh, so the nests out there are safer.",
+        "vi": "Nước và bùn rất gắt, nên tổ ở ngoài đó an toàn hơn."
+      }
+    }
+  ],
+  "related": [
+    "how-lakes-turn-pink",
+    "how-mummies-were-made",
+    "the-rose-colored-lake-hillier",
+    "why-flamingos-are-pink"
+  ],
+  "sources": [
+    {
+      "title": "National Geographic: \"Calcified\" birds and bats",
+      "url": "https://www.nationalgeographic.com/animals/article/131003-calcified-birds-bats-africa-lake-natron-tanzania-animals-science"
+    },
+    {
+      "title": "Live Science: Lake that turns animals to stone? Not quite",
+      "url": "https://www.livescience.com/40135-photographer-rick-brandt-lake-natron.html"
+    },
+    {
+      "title": "Scientific Reports: Lake Natron's mudflats (2019)",
+      "url": "https://doi.org/10.1038/s41598-019-39935-3"
+    },
+    {
+      "title": "bioGraphic: March of the Flamingos",
+      "url": "https://biographic.com/march-of-the-flamingos/"
+    },
+    {
+      "title": "EAZA: Lake Natron conservation project (2026)",
+      "url": "https://www.eaza.net/news/cds-2026-02/"
+    },
+    {
+      "title": "Natural History Museum: The lesser flamingo",
+      "url": "https://nhm.ac.uk/discover/news/2024/april/rising-water-levels-threaten-survival-lesser-flamingo.html"
+    },
+    {
+      "title": "Wikipedia: Natron",
+      "url": "https://en.wikipedia.org/wiki/Natron"
+    }
+  ]
+}

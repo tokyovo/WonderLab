@@ -1,0 +1,207 @@
+{
+  "slug": "how-chickens-see-the-world",
+  "category": "nature",
+  "color": "ember",
+  "icon": "🐔",
+  "title": {
+    "en": "How do chickens see the world?",
+    "vi": "Gà nhìn thế giới ra sao?"
+  },
+  "hook": {
+    "en": "To a hen, your yard may be brighter than you know.",
+    "vi": "Với gà mái, sân nhà bạn có thể rực rỡ hơn bạn tưởng."
+  },
+  "search": {
+    "en": [
+      "bird",
+      "hen",
+      "rooster",
+      "eye",
+      "farm animal"
+    ],
+    "vi": [
+      "chim",
+      "gà trống",
+      "con mắt",
+      "gà rừng",
+      "vật nuôi"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A golden-brown hen stands on one leg on gravel and looks to the side.",
+      "vi": "Một cô gà mái màu nâu vàng đứng một chân trên nền sỏi, mắt nhìn sang bên."
+    },
+    "credit": "Drcbrothephotographer",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_native_hen_from_Guri_Insectarium.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "How many kinds of color sensors does a chicken have in its eyes?",
+      "vi": "Mắt gà có bao nhiêu loại tế bào nhận màu?"
+    },
+    "choices": [
+      {
+        "en": "None, it sees only gray",
+        "vi": "Không có loại nào, gà chỉ thấy màu xám"
+      },
+      {
+        "en": "The same number as you",
+        "vi": "Bằng số loại của bạn"
+      },
+      {
+        "en": "More than you have",
+        "vi": "Nhiều hơn của bạn"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Most people have three kinds. A chicken has four.",
+      "vi": "Hầu hết mọi người có ba loại. Gà thì có bốn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Cluck, cluck! What does a chicken see?\n\nIts eyes sit on the sides of its head. So it can look left and right at the same time. While one eye hunts for a tasty seed, the other can watch for danger.\n\nYour eyes have three kinds of color sensors. A chicken's eyes have four! Some colors that look the same to you may look different to a chicken.\n\nAnd when a chicken spots danger, it calls out. It has one call for a hunter in the sky and another for a hunter on the ground.",
+      "explorer": "A chicken's eye is packed with tiny light catchers called cones. Four kinds are for color: red, green, blue and violet. Most people have only three. Little drops of colored oil sit inside the cones. Each drop works like a filter and lets only certain light through, which helps the bird tell similar colors apart.\n\nChickens also handle flicker differently. When a lamp flashes 60 times a second, you see steady light. In tests, chickens still noticed flashing at about 80 times a second, and a few birds managed about 100. So some lamps may seem to flicker to them.\n\nTheir two eyes can even share the work. In tests, chicks whose eggs had been in the light mostly used the right eye to find food and the left eye to watch for danger. When the shape of a hunter passed over, they could go on sorting grains from pebbles better than chicks hatched in the dark.",
+      "adult": "Human color vision rests on three kinds of cone cells. Birds, chickens included, have four, spread fairly evenly across the spectrum. In the chicken the fourth is tuned to violet, right at the edge of what we can see. In some other birds it reaches properly into ultraviolet. We can count the cells, but we cannot know how the colors feel to a hen.\n\nThere is a fifth cone as well, a double one, thought to help with movement rather than color. When scientists in St. Louis mapped a chicken's retina, they found each of the five types spread out in its own neat pattern, with even gaps between cells of the same kind. In the center of a human eye, red and green cones are scattered almost at random. An even pattern samples the whole view without leaving holes.\n\nWhy should a farm bird see so well? Its ancestor is the red junglefowl, a bird of Asian forests that still lives in Vietnam. Birds have probably been active by day for their whole history. Early mammals seem to have spent a long age in the dark, and lost some of this equipment.\n\nPeople who keep hens can use this knowledge. Animal welfare experts ask for perches, a place to nest, and dry litter where hens can scratch, search for food and bathe in dust.",
+      "deep_dive": "Two cones next to each other in a human eye often answer to nearly the same light, so their signals overlap. Birds reduce this overlap with oil droplets. Each droplet sits in the path of the light, just before the part of the cell that detects it, and cuts off the shorter wavelengths. The cone then responds to a narrower band. A narrower band makes it easier to separate one shade from the next.\n\nResearch on chickens showed how carefully this is tuned. In 2016 a team followed the pigments in the blue cones. These droplets hold a mixture of two pigments made from substances in the bird's food. Across bird species, the mixture shifts along with the violet or ultraviolet cone beside it, so that the two stay in balance. Violet and ultraviolet versions have swapped places several times during bird evolution.\n\nThe division of labor between the eyes has its own story. In chicks, each eye reports mainly to the opposite half of the brain. If light falls on the egg before hatching, the two halves become specialists. Chicks from eggs kept in the dark lack this visual difference. Researchers then gave both groups two jobs at once: picking grains out from pebbles, while the outline of a predator moved overhead. The specialists did better at both.\n\nWhat would a bird gain from that? Perhaps it can use each half for a separate task instead of making both halves do everything. It could have a cost as well, since danger may come from the less watchful side.\n\nChickens are among the most common animals on Earth, with more than 26 billion alive in 2023, but few of us wonder how they see. The bird Linnaeus named in 1758 has a link with Vietnam: scientists later fixed the official home of its wild form as Côn Đảo, an island group off the southern coast. The hen scratching in the yard comes from a forest animal, and still looks out through its eyes."
+    },
+    "vi": {
+      "kids": "Cục ta cục tác! Gà nhìn thấy những gì?\n\nMắt gà nằm ở hai bên đầu. Vì thế gà nhìn được cả bên trái lẫn bên phải cùng lúc. Trong khi một mắt tìm hạt ngon, mắt kia có thể canh chừng nguy hiểm.\n\nGà nhìn màu rất giỏi. Mắt bạn có ba loại tế bào nhận màu. Mắt gà có tới bốn! Có những màu bạn thấy giống nhau, nhưng gà có thể thấy khác nhau.\n\nKhi thấy nguy hiểm, gà kêu lên báo tin. Có tiếng kêu dành cho kẻ săn mồi trên trời, và tiếng kêu khác cho kẻ săn mồi dưới đất.",
+      "explorer": "Mắt gà chứa đầy những tế bào bắt sáng tí hon gọi là tế bào nón. Bốn loại dùng để nhìn màu: đỏ, xanh lục, xanh lam và tím. Hầu hết chúng ta chỉ có ba. Trong tế bào nón có những giọt dầu nhỏ xíu mang màu. Mỗi giọt như một tấm lọc, chỉ cho một số ánh sáng đi qua, nhờ vậy gà phân biệt được những màu gần giống nhau.\n\nGà cũng thấy ánh sáng nhấp nháy khác ta. Khi một ngọn đèn chớp 60 lần mỗi giây, bạn thấy nó sáng đều. Trong thí nghiệm, gà vẫn nhận ra khi đèn chớp khoảng 80 lần mỗi giây, vài con còn nhận ra ở mức khoảng 100 lần. Vì thế, có lẽ một số bóng đèn cứ nhấp nháy trong mắt chúng.\n\nHai mắt gà còn biết chia việc. Trong thí nghiệm, những chú gà con nở từ trứng được chiếu sáng chủ yếu dùng mắt phải để tìm thức ăn và mắt trái để canh chừng. Khi có bóng chim săn mồi lướt qua, chúng vẫn nhặt hạt giữa đám sỏi giỏi hơn những con nở từ trứng ấp trong bóng tối.",
+      "adult": "Khả năng nhìn màu của con người dựa vào ba loại tế bào nón. Chim, kể cả gà, có bốn loại, trải khá đều trên dải màu của ánh sáng. Ở gà, loại thứ tư nhạy với màu tím, ngay sát ranh giới những gì mắt ta thấy được. Ở một số loài chim khác, nó còn lấn hẳn sang vùng tử ngoại. Ta có thể đếm tế bào, nhưng không thể biết gà mái cảm thấy các màu ấy ra sao.\n\nCòn có một loại nón thứ năm, loại nón đôi, được cho là giúp nhận ra chuyển động hơn là màu sắc. Khi các nhà khoa học ở St. Louis, Mỹ, vẽ bản đồ võng mạc của gà, họ thấy mỗi loại trong năm loại xếp thành một kiểu riêng rất ngay ngắn, những tế bào cùng loại cách đều nhau. Ở trung tâm mắt người, nón đỏ và nón xanh lục nằm rải rác gần như ngẫu nhiên. Cách xếp đều giúp thu được toàn bộ khung cảnh mà không để hở chỗ nào.\n\nVì sao một con vật nuôi trong vườn lại nhìn giỏi thế? Tổ tiên của nó là gà rừng lông đỏ, loài chim của rừng châu Á mà đến nay vẫn sống ở Việt Nam. Có lẽ suốt lịch sử của mình, loài chim luôn hoạt động ban ngày. Còn thú thời xưa dường như đã sống rất lâu trong bóng tối, nên mất đi một phần những bộ phận này.\n\nNgười nuôi gà có thể dùng những hiểu biết ấy. Các chuyên gia về phúc lợi động vật khuyên nên cho gà có sào đậu, chỗ đẻ trứng và lớp lót khô để chúng bới đất, tìm thức ăn và tắm bụi.",
+      "deep_dive": "Trong mắt người, hai tế bào nón nằm cạnh nhau thường phản ứng với gần như cùng một thứ ánh sáng, nên tín hiệu của chúng chồng lên nhau. Chim giảm bớt sự chồng lấn ấy nhờ các giọt dầu. Mỗi giọt nằm trên đường đi của ánh sáng, ngay trước phần cảm nhận của tế bào, và chặn bớt các bước sóng ngắn. Khi đó tế bào nón chỉ đáp lại một dải hẹp hơn. Dải càng hẹp thì càng dễ tách sắc này khỏi sắc kế bên.\n\nNghiên cứu trên gà cho thấy việc này được chỉnh khéo tới mức nào. Năm 2016, một nhóm nhà khoa học lần theo các sắc tố trong tế bào nón xanh lam. Những giọt dầu ở đây chứa hỗn hợp hai sắc tố, được làm ra từ các chất trong thức ăn của chim. Ở các loài chim khác nhau, tỉ lệ pha trộn thay đổi theo loại nón tím hay nón tử ngoại nằm kế bên trên dải màu, để hai loại luôn cân bằng. Hai phiên bản tím và tử ngoại đã đổi chỗ cho nhau nhiều lần trong quá trình tiến hóa của loài chim.\n\nChuyện hai mắt chia việc cũng có câu chuyện riêng. Ở gà con, mỗi mắt chủ yếu báo tin về nửa não phía bên kia. Nếu ánh sáng chiếu vào trứng trước khi nở, hai nửa não trở thành hai chuyên gia. Gà ấp trong bóng tối thì không có sự khác biệt này khi nhìn. Các nhà nghiên cứu cho cả hai nhóm làm hai việc cùng lúc: nhặt hạt lẫn trong sỏi, trong khi bóng một con chim săn mồi lướt qua trên đầu. Nhóm chuyên gia làm tốt hơn ở cả hai việc.\n\nCon chim được lợi gì từ điều đó? Có lẽ nó dùng được mỗi nửa não cho một nhiệm vụ riêng, thay vì bắt cả hai nửa làm mọi thứ. Nhưng cũng có thể phải trả giá, vì nguy hiểm có thể đến từ phía ít được canh chừng hơn.\n\nGà thuộc nhóm loài vật đông nhất trên Trái Đất, với hơn 26 tỉ con còn sống vào năm 2023, vậy mà ít ai tự hỏi chúng nhìn ra sao. Loài chim được Linnaeus đặt tên năm 1758 này còn có duyên với Việt Nam: về sau các nhà khoa học xác định quê gốc chính thức trong sổ sách của gà rừng lông đỏ là Côn Đảo, ngoài khơi miền Nam. Con gà mái đang bới đất ngoài sân vốn từ một loài chim rừng mà ra, và vẫn nhìn đời bằng đôi mắt của rừng."
+    }
+  },
+  "didYouKnow": {
+    "en": "In a test, chicks only a few days old kept track of which screen hid more little balls, even when some were moved!",
+    "vi": "Trong một thí nghiệm, gà con mới vài ngày tuổi vẫn nhớ được tấm chắn nào giấu nhiều quả bóng nhỏ hơn, kể cả khi vài quả bị chuyển chỗ!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cone cell",
+        "vi": "tế bào nón"
+      },
+      "meaning": {
+        "en": "A tiny cell in the eye that helps you see color.",
+        "vi": "Tế bào tí hon trong mắt giúp bạn nhìn thấy màu."
+      }
+    },
+    {
+      "term": {
+        "en": "perch",
+        "vi": "sào đậu"
+      },
+      "meaning": {
+        "en": "A bar or branch where a bird rests.",
+        "vi": "Thanh hoặc cành cây để chim đậu nghỉ."
+      }
+    },
+    {
+      "term": {
+        "en": "red junglefowl",
+        "vi": "gà rừng lông đỏ"
+      },
+      "meaning": {
+        "en": "The wild forest bird that farm chickens come from.",
+        "vi": "Loài chim rừng là tổ tiên của gà nhà."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where are a chicken's eyes?",
+        "vi": "Mắt gà nằm ở đâu?"
+      },
+      "choices": [
+        {
+          "en": "On top of its comb",
+          "vi": "Trên chóp mào"
+        },
+        {
+          "en": "On the sides of its head",
+          "vi": "Ở hai bên đầu"
+        },
+        {
+          "en": "Both at the front, like an owl's",
+          "vi": "Cả hai ở phía trước, như mắt cú"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "So it can look left and right at the same time.",
+        "vi": "Nhờ vậy gà nhìn được bên trái và bên phải cùng lúc."
+      }
+    },
+    {
+      "question": {
+        "en": "What can a chicken's warning call tell the others?",
+        "vi": "Tiếng kêu báo động của gà cho đàn biết điều gì?"
+      },
+      "choices": [
+        {
+          "en": "Whether the hunter is above or below",
+          "vi": "Kẻ săn mồi ở trên trời hay dưới đất"
+        },
+        {
+          "en": "What the farmer will cook for dinner",
+          "vi": "Tối nay bác nông dân nấu món gì"
+        },
+        {
+          "en": "How many eggs are in the nest",
+          "vi": "Trong ổ có bao nhiêu quả trứng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Chickens have different calls for danger in the air and on the ground.",
+        "vi": "Gà có tiếng kêu khác nhau cho nguy hiểm trên không và dưới đất."
+      }
+    }
+  ],
+  "related": [
+    "how-chicks-breathe-in-eggs",
+    "why-some-people-see-colors-differently",
+    "how-your-eyes-see",
+    "why-dinosaurs-disappeared"
+  ],
+  "sources": [
+    {
+      "title": "PLOS ONE: Avian cone photoreceptors tile the retina (Kram and others, 2010)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008992"
+    },
+    {
+      "title": "eLife: How bird cones are tuned (Toomey and others, 2016)",
+      "url": "https://elifesciences.org/articles/15675"
+    },
+    {
+      "title": "Animals: Brain lateralization and cognitive capacity (Rogers, 2021)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8300231/"
+    },
+    {
+      "title": "Animal Cognition: Thinking chickens, a review (Marino, 2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5306232/"
+    },
+    {
+      "title": "RSPCA: Farming laying hens",
+      "url": "https://www.rspca.org.uk/adviceandwelfare/farm/layinghens/farming"
+    },
+    {
+      "title": "Wikipedia: Bird vision",
+      "url": "https://en.wikipedia.org/wiki/Bird_vision"
+    },
+    {
+      "title": "Wikipedia: Chicken",
+      "url": "https://en.wikipedia.org/wiki/Chicken"
+    },
+    {
+      "title": "Wikipedia: Red junglefowl",
+      "url": "https://en.wikipedia.org/wiki/Red_junglefowl"
+    }
+  ]
+}

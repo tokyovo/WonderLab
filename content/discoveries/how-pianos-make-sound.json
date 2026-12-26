@@ -1,0 +1,199 @@
+{
+  "slug": "how-pianos-make-sound",
+  "category": "science",
+  "color": "earth",
+  "icon": "🎹",
+  "title": {
+    "en": "How does a piano make its sound?",
+    "vi": "Đàn piano tạo ra âm thanh thế nào?"
+  },
+  "hook": {
+    "en": "A machine with thousands of parts hides under the lid of a piano.",
+    "vi": "Dưới nắp đàn piano là cả một cỗ máy với hàng nghìn chi tiết."
+  },
+  "search": {
+    "en": [
+      "keyboard",
+      "string",
+      "music",
+      "instrument",
+      "Cristofori"
+    ],
+    "vi": [
+      "phím đàn",
+      "dây đàn",
+      "âm nhạc",
+      "nhạc cụ",
+      "Cristofori"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The worn keys of a piano made in 1720. The short keys are black and the long keys are brown.",
+      "vi": "Những phím đàn đã mòn của cây piano làm năm 1720. Phím ngắn màu đen, phím dài màu nâu."
+    },
+    "credit": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Piano_MET_DP300903.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "You press a piano key. What makes the string inside sound?",
+      "vi": "Bạn nhấn một phím đàn. Cái gì làm dây đàn bên trong kêu?"
+    },
+    "choices": [
+      {
+        "en": "A hook that plucks it",
+        "vi": "Chiếc móc gảy vào dây"
+      },
+      {
+        "en": "A small felt hammer",
+        "vi": "Chiếc búa nhỏ bọc nỉ"
+      },
+      {
+        "en": "A puff of air from a pump",
+        "vi": "Luồng hơi từ máy bơm"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Each key works its own hammer. It strikes and falls back at once.",
+      "vi": "Mỗi phím điều khiển búa riêng của nó. Búa gõ rồi rơi về ngay."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Tap, tap, tap! When you press a piano key, something inside moves too. A small wooden hammer jumps up and hits a string. The hammer wears a soft coat of felt.\n\nThe string shakes very fast. You cannot hear much from one thin string. But it passes the shaking on to a big wooden board. The board shakes a lot of air, and the music fills the room.\n\nPress gently and the note is soft. Press hard and it is loud. Let go, and a little cushion stops the string.",
+      "explorer": "Is the piano a string instrument or a drum? It has a bit of both. There are strings inside, but they are struck.\n\nAround 1700, Bartolomeo Cristofori looked after the instruments of a prince in Florence, Italy. The harpsichord was in fashion then. Its keys pluck the strings, so a player has little power over how loud a note is. Cristofori used hammers instead. Now the finger could decide. He called his invention a harpsichord “with soft and loud,” in Italian piano e forte. We shortened the name to piano, so it really means “soft”!\n\nHis cleverest idea was letting go. If the hammer stayed on the string, it would choke the sound. So the mechanism releases the hammer just before it hits. It flies the last bit alone, strikes and drops back.",
+      "adult": "A modern piano is a machine of about 12,000 parts pretending to be a piece of furniture. Most of those parts belong to the action, the chain of levers between the key and the hammer. It turns a small movement of your finger into a much larger and faster movement of the hammer.\n\nWhen you press a key, two things happen. A damper lifts off the string, so that it is free to vibrate, and the hammer is thrown toward it. When you let go, the damper returns and the note ends. The vibration of the string travels over a wooden bridge to the soundboard, a thin, broad plate that is often made of spruce. It is the board that moves enough air to fill a hall.\n\nThe strings pull with great force. In a large concert piano they add up to nearly twenty tons, held by a frame of cast iron. Early pianos had wooden frames and thinner strings, and their tone was much lighter. In the 19th century, pianists and composers wanted more power. Makers answered with heavier strings, and only iron could withstand them.\n\nThe lowest notes have a single thick string wrapped in copper. Most of the others have three strings each, tuned alike and struck together.",
+      "deep_dive": "Before the piano, players of keyboard instruments had to choose. The harpsichord was brilliant, but each string was plucked in the same way however the key was touched. The clavichord could whisper and swell under the finger. In that instrument a small metal blade strikes the string and stays there, pressing against it. That gives the player wonderful control and a sound so small that it hardly leaves the room.\n\nCristofori wanted the control of the one and the volume of the other. The difficulty lies in a contradiction. To sound loud, a string has to be hit hard. To go on sounding, it has to be left alone immediately. His answer was the escapement. A little lever pushes the hammer up and then slips aside, so that for the last part of its journey the hammer moves only by its own momentum. After the blow it falls into a waiting catch while the key is still down. Pianos today use more refined versions of the same idea.\n\nThis has a curious consequence. Once the hammer is flying, nothing the pianist does can change that blow. With a single note, the finger mostly decides how fast the hammer goes. The rest of what we call touch lies in timing, in the balance between notes, in how long keys are held and in the pedals.\n\nThree of Cristofori's pianos survive, in New York, Rome and Leipzig, all from the 1720s. He could not have foreseen their descendants. As halls grew larger, the strings were made heavier and pulled tighter, felt replaced leather on the hammers, and the keyboard grew from about five octaves to the 88 keys that were reached in the 1870s.\n\nYet if Cristofori sat down at a modern grand and looked inside, he would find his way around quickly. There are keys, levers, hammers, dampers and strings, and in the middle of it all a tiny part whose only task is to let go at the right moment."
+    },
+    "vi": {
+      "kids": "Cốc, cốc, cốc! Khi bạn nhấn phím đàn piano, bên trong cũng có thứ chuyển động. Một chiếc búa gỗ nhỏ bật lên và gõ vào dây đàn. Búa mặc áo nỉ mềm.\n\nDây đàn rung rất nhanh. Chỉ một sợi dây mảnh thì bạn chẳng nghe được mấy. Nhưng nó truyền rung động sang một tấm gỗ lớn. Tấm gỗ làm rung thật nhiều không khí, thế là tiếng nhạc đầy căn phòng.\n\nNhấn nhẹ thì tiếng nhỏ. Nhấn mạnh thì tiếng to. Thả tay ra, một miếng đệm nhỏ giữ dây im lại.",
+      "explorer": "Piano là đàn dây hay là trống? Nó có một chút của cả hai. Bên trong có dây, nhưng dây được gõ.\n\nKhoảng năm 1700, Bartolomeo Cristofori trông coi nhạc cụ cho một hoàng thân ở Florence, nước Ý. Hồi ấy người ta chuộng đàn harpsichord. Phím của nó gảy vào dây, nên người chơi khó điều khiển tiếng to hay nhỏ. Cristofori thì dùng búa. Giờ ngón tay được quyền quyết định. Ông gọi phát minh của mình là harpsichord “có nhẹ và có mạnh”, tiếng Ý là piano e forte. Ta gọi tắt là piano, vậy tên của nó thật ra có nghĩa là “nhẹ”!\n\nÝ tưởng khéo nhất của ông là biết buông. Nếu búa cứ tì vào dây, nó sẽ làm âm thanh nghẹt lại. Vì vậy bộ máy thả búa ra ngay trước khi chạm dây. Búa tự bay đoạn cuối, gõ, rồi rơi trở về.",
+      "adult": "Cây piano hiện đại là cỗ máy khoảng 12.000 chi tiết đội lốt một món đồ gỗ. Phần lớn chi tiết thuộc về bộ máy đàn, chuỗi đòn bẩy nối phím với búa. Nó biến cử động nhỏ của ngón tay thành cử động lớn và nhanh hơn nhiều của chiếc búa.\n\nKhi bạn nhấn phím, hai việc xảy ra. Miếng chặn tiếng nhấc khỏi dây để dây được tự do rung, và búa được hất về phía dây. Khi bạn thả tay, miếng chặn trở lại và nốt nhạc dứt. Rung động của dây đi qua một cầu gỗ tới bảng cộng hưởng, tấm gỗ mỏng và rộng, thường làm bằng gỗ vân sam. Chính tấm gỗ ấy lay động đủ không khí để lấp đầy một khán phòng.\n\nDây đàn kéo rất mạnh. Ở cây đàn hòa nhạc lớn, tổng lực kéo lên tới gần hai mươi tấn, được khung gang giữ lại. Những cây piano đầu tiên có khung gỗ và dây mảnh hơn, tiếng nhẹ hơn nhiều. Sang thế kỷ 19, nghệ sĩ và nhà soạn nhạc muốn đàn vang hơn. Thợ làm đàn đáp lại bằng dây nặng hơn, và chỉ có gang mới chịu nổi.\n\nNhững nốt trầm nhất chỉ có một sợi dây to quấn đồng. Phần lớn các nốt khác có ba dây mỗi nốt, lên cùng một cao độ và được gõ cùng lúc.",
+      "deep_dive": "Trước khi có piano, người chơi đàn phím phải lựa chọn. Harpsichord vang và sáng, nhưng dây nào cũng được gảy y như nhau dù bạn chạm phím kiểu gì. Clavichord thì biết thì thầm rồi dâng lên dưới ngón tay. Ở cây đàn ấy, một lưỡi kim loại nhỏ gõ vào dây rồi ở nguyên đó, tì vào dây. Nhờ vậy người chơi điều khiển tuyệt vời, đổi lại tiếng đàn nhỏ đến mức khó ra khỏi căn phòng.\n\nCristofori muốn khả năng điều khiển của cây này và âm lượng của cây kia. Cái khó nằm ở một mâu thuẫn. Muốn kêu to, dây phải được gõ mạnh. Muốn ngân tiếp, dây phải được để yên ngay lập tức. Lời giải của ông là bộ thoát. Một đòn nhỏ đẩy búa lên rồi trượt sang bên, nên đoạn đường cuối búa chỉ đi bằng đà của chính nó. Gõ xong, búa rơi vào chỗ đỡ chờ sẵn trong khi phím vẫn còn được nhấn. Piano ngày nay dùng những phiên bản tinh vi hơn của cùng ý tưởng ấy.\n\nĐiều này dẫn đến một hệ quả lạ. Khi búa đã bay, nghệ sĩ có làm gì cũng không thay đổi được cú gõ đó nữa. Với một nốt đơn lẻ, ngón tay chủ yếu quyết định búa bay nhanh đến đâu. Phần còn lại của cái mà ta gọi là ngón đàn nằm ở nhịp, ở sự cân bằng giữa các nốt, ở việc giữ phím bao lâu và ở bàn đạp.\n\nBa cây piano của Cristofori còn lại đến nay, ở New York, Rome và Leipzig, đều làm trong những năm 1720. Ông không thể đoán trước con cháu của chúng. Khán phòng rộng dần thì dây nặng hơn và căng hơn, nỉ thay da trên đầu búa, và bàn phím dài ra từ khoảng năm quãng tám đến 88 phím vào những năm 1870.\n\nDẫu vậy, nếu Cristofori ngồi vào một cây đàn hiện đại và nhìn vào trong, ông sẽ nhanh chóng thấy quen. Vẫn là phím, đòn bẩy, búa, miếng chặn và dây, và ở giữa tất cả là một chi tiết bé tí chỉ có mỗi nhiệm vụ: buông ra đúng lúc."
+    }
+  },
+  "didYouKnow": {
+    "en": "The strings of a big concert piano pull with a force of nearly twenty tons. A strong iron frame holds them.",
+    "vi": "Dây của một cây piano hòa nhạc lớn kéo với lực gần hai mươi tấn. Một khung gang rất khỏe giữ chúng lại."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "felt",
+        "vi": "nỉ"
+      },
+      "meaning": {
+        "en": "A soft, thick cloth made of pressed wool.",
+        "vi": "Loại vải dày, mềm, làm từ len ép."
+      }
+    },
+    {
+      "term": {
+        "en": "soundboard",
+        "vi": "bảng cộng hưởng"
+      },
+      "meaning": {
+        "en": "The thin wooden board that makes the strings louder.",
+        "vi": "Tấm gỗ mỏng làm tiếng dây đàn to hơn."
+      }
+    },
+    {
+      "term": {
+        "en": "damper",
+        "vi": "miếng chặn tiếng"
+      },
+      "meaning": {
+        "en": "A soft pad that stops a string from shaking.",
+        "vi": "Miếng đệm mềm giữ cho dây đàn thôi rung."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes the sound big enough to fill a room?",
+        "vi": "Cái gì làm tiếng đàn đủ to để đầy căn phòng?"
+      },
+      "choices": [
+        {
+          "en": "A big wooden board",
+          "vi": "Một tấm gỗ lớn"
+        },
+        {
+          "en": "A secret loudspeaker",
+          "vi": "Một cái loa bí mật"
+        },
+        {
+          "en": "The black keys",
+          "vi": "Các phím đen"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It takes over the shaking of the strings and moves a lot of air.",
+        "vi": "Tấm gỗ rung theo dây đàn và lay động rất nhiều không khí."
+      }
+    },
+    {
+      "question": {
+        "en": "What holds the strings, which pull so hard?",
+        "vi": "Dây đàn kéo rất mạnh. Cái gì giữ chúng?"
+      },
+      "choices": [
+        {
+          "en": "The piano bench",
+          "vi": "Chiếc ghế ngồi đàn"
+        },
+        {
+          "en": "A knot of wool",
+          "vi": "Một nút thắt bằng len"
+        },
+        {
+          "en": "An iron frame",
+          "vi": "Một khung gang"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "In a big concert piano the strings pull with nearly twenty tons.",
+        "vi": "Ở đàn hòa nhạc lớn, dây kéo với lực gần hai mươi tấn."
+      }
+    }
+  ],
+  "related": [
+    "how-guitars-sing",
+    "how-music-makes-sound",
+    "why-your-recorded-voice-sounds-odd",
+    "why-some-rocks-ring"
+  ],
+  "sources": [
+    {
+      "title": "Smithsonian Institution: Pianos in the Smithsonian Institution",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-SI-PURL-gpo23127/pdf/GOVPUB-SI-PURL-gpo23127.pdf"
+    },
+    {
+      "title": "Linda Hall Library: Bartolomeo Cristofori",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/bartolomeo-cristofori/"
+    },
+    {
+      "title": "Cambridge University Press: Cristofori and the invention of the piano, excerpt",
+      "url": "https://assets.cambridge.org/97811074/80230/excerpt/9781107480230_excerpt.pdf"
+    },
+    {
+      "title": "Wikipedia: Piano",
+      "url": "https://en.wikipedia.org/wiki/Piano"
+    },
+    {
+      "title": "Wikipedia: Action (piano)",
+      "url": "https://en.wikipedia.org/wiki/Action_(piano)"
+    },
+    {
+      "title": "Wikipedia: Soundboard (music)",
+      "url": "https://en.wikipedia.org/wiki/Soundboard_(music)"
+    }
+  ]
+}

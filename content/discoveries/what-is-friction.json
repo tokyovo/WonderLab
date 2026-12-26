@@ -4,7 +4,7 @@
   "color": "earth",
   "icon": "🧤",
   "title": {
-    "en": "What Is Friction?",
+    "en": "What is friction?",
     "vi": "Ma sát là gì?"
   },
   "hook": {
@@ -129,7 +129,7 @@
         },
         {
           "en": "There is little friction",
-          "vi": "Vì ma sát rất ít"
+          "vi": "Ma sát còn rất ít"
         }
       ],
       "correct": 2,
@@ -165,9 +165,10 @@
     }
   ],
   "related": [
+    "why-ice-is-slippery",
+    "how-electric-motors-turn",
     "how-magnets-lift-trains",
-    "how-geckos-climb-walls",
-    "how-electric-motors-turn"
+    "how-glaciers-move"
   ],
   "sources": [
     {

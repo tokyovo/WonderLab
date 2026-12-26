@@ -1,0 +1,207 @@
+{
+  "slug": "how-long-neck-dinosaurs-ate",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🦕",
+  "title": {
+    "en": "How long-necked dinosaurs ate",
+    "vi": "Khủng long cổ dài ăn uống ra sao"
+  },
+  "hook": {
+    "en": "One of them had a neck as long as a bus, and most of its neck bones was air!",
+    "vi": "Có con cổ dài bằng cả chiếc xe buýt, mà phần lớn xương cổ lại là không khí!"
+  },
+  "search": {
+    "en": [
+      "diplodocus",
+      "brachiosaurus",
+      "brontosaurus",
+      "long neck",
+      "plant eater",
+      "leaves",
+      "sauropod"
+    ],
+    "vi": [
+      "diplodocus",
+      "brachiosaurus",
+      "cổ dài",
+      "ăn lá cây",
+      "ăn thực vật",
+      "khủng long ăn cỏ",
+      "dạ dày"
+    ]
+  },
+  "guess": {
+    "question": {
+      "en": "A long-necked dinosaur has a mouth full of leaves. What does it do next?",
+      "vi": "Khủng long cổ dài vừa ngoạm một miệng đầy lá. Nó làm gì tiếp theo?"
+    },
+    "choices": [
+      {
+        "en": "It chews for an hour, like a cow",
+        "vi": "Nhai cả tiếng đồng hồ như bò"
+      },
+      {
+        "en": "It swallows them without chewing",
+        "vi": "Nuốt luôn, chẳng cần nhai"
+      },
+      {
+        "en": "It crushes them between two stones",
+        "vi": "Lấy đá đập lá cho thật nát"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Its teeth could only pick and tear. The huge belly did the rest of the work.",
+      "vi": "Răng của nó chỉ dùng để bứt lá. Việc còn lại là của cái bụng khổng lồ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Some plant-eating dinosaurs had very long necks. They could stand in one place and reach leaves here, there and over there.\n\nIn Australia, scientists found one of them with its last meal inside. They call it Judy. In its belly were bits of leaves from tall trees and from small plants. The pieces were not chewed!\n\nChewing takes time. A big body needs a lot of food, so the dinosaur gulped it down and went on eating. The meal then stayed in the belly for many days.",
+      "explorer": "Long-necked dinosaurs are called sauropods. Diplodocus and Brachiosaurus are two of them. They had small heads on huge bodies, and that looks like a mistake. How can such a small mouth feed so big an animal?\n\nThe answer is: no chewing. A cow needs strong jaws and big back teeth to grind grass. A sauropod had simple teeth that raked or bit off leaves. Without heavy jaws the head stayed light, and a light head can sit on a long neck.\n\nFor a long time this was only an idea. Then a sauropod was dug up in Australia in 2017. In 2025, scientists reported what was in its belly: pieces of conifers, seed ferns and flowering plants. It was the first real sauropod meal ever described.\n\nPulling leaves all day wears teeth down. Diplodocus had spare teeth waiting in its jaw, up to five behind each one. About every 35 days, a new tooth took over.",
+      "adult": "Cows and horses grind their food before it goes down. A sauropod could weigh as much as several elephants, and yet its head was tiny. It solved the problem by leaving out a step. The mouth only collected, and microbes in the gut broke the plants down. According to the team that studied the Australian fossil, a meal may have stayed inside for up to two weeks.\n\nThis fossil, nicknamed Judy, belongs to the species Diamantinasaurus matildae and is about 95 million years old. It was not fully grown and about 12 meters long. The plants in its belly came from different heights, so it did not feed only in the treetops. The researchers themselves warn against reading too much into it: it is the last meal, or the last few meals, of one single animal.\n\nThe neck saved walking. From one spot, the head could sweep over a wide area. The record belongs to a Chinese species, Mamenchisaurus sinocanadorum, with an estimated 15 meters. That is an estimate from a few bones, scaled up with the help of a more complete relative. Its neck bones were so full of air spaces that they were more air than bone.\n\nChildren often ask what such an animal ate. A walk in a park helps with the answer: pine, araucaria and fern belong to groups that already grew then. Grass is the wrong answer for Diplodocus. In its time there was none.",
+      "deep_dive": "How do you prove that a lump of rock is a stomach? The team around Stephen Poropat checked several things at once. The mass lay inside the skeleton, close to preserved skin. It held far more plant pieces than the rock around it. Scans at a synchrotron and with neutrons showed its inner structure, and chemical traces proved that both flowering plants and older seed plants were in it. Taken together, this is better evidence than leaves that merely lie near a skeleton.\n\nThe mouth tells its own story. A tooth grows by a thin layer of dentin every day, so age can be counted in it. In 2013, Michael D'Emic and colleagues did so for two animals that lived side by side in North America. Diplodocus, with its pencil-thin teeth, replaced each one about every 35 days. Camarasaurus, with thick, spoon-shaped teeth, took about 62. The authors think that the two ate different food, probably at different heights. That would explain how several giants could share one landscape.\n\nThe neck is harder to explain than the mouth. With ordinary bone it would have been too heavy. In sauropods, air sacs joined to the lungs grew into the vertebrae, as in birds today. In the longest-necked species, air filled roughly 70 percent or more of each bone. Mammals nearly always have seven neck vertebrae, while some sauropods had as many as 19.\n\nHow high the head was usually carried remains disputed. Pumping blood up to a raised head costs a lot of energy, which argues for a neck held low. On the other hand, living animals hold theirs higher at rest than their bones alone would suggest. Paul Barrett of the Natural History Museum in London admits that nobody really knows how a neck of 15 meters worked, and whether it was only there for eating. It may have impressed others, too."
+    },
+    "vi": {
+      "kids": "Có những loài khủng long ăn thực vật với chiếc cổ rất dài. Chúng đứng yên một chỗ mà vẫn với tới lá ở bên này, bên kia và tít đằng xa.\n\nỞ Úc, các nhà khoa học tìm thấy một con vẫn còn bữa ăn cuối cùng trong bụng. Họ gọi nó là Judy. Trong bụng nó có những mẩu lá của cây cao và cả cây thấp. Các mẩu lá ấy không hề bị nhai!\n\nNhai thì mất thời gian. Thân hình to lớn cần rất nhiều thức ăn, nên nó cứ nuốt ừng ực rồi ăn tiếp. Sau đó, bữa ăn nằm trong bụng suốt nhiều ngày.",
+      "explorer": "Khủng long cổ dài còn được gọi là sauropod, hay khủng long chân thằn lằn. Diplodocus và Brachiosaurus thuộc nhóm này. Đầu chúng nhỏ xíu trên thân hình khổng lồ, trông cứ như lắp nhầm. Làm sao cái miệng bé thế nuôi nổi con vật to như vậy?\n\nCâu trả lời là: không nhai. Bò cần hàm khỏe và răng hàm to để nghiền cỏ. Khủng long cổ dài chỉ có những chiếc răng đơn giản để cào hoặc bứt lá. Không phải mang bộ hàm nặng nên đầu nó nhẹ, và đầu nhẹ thì mới đặt được trên chiếc cổ dài.\n\nSuốt thời gian dài, đó chỉ là suy đoán. Rồi năm 2017, một con được đào lên ở Úc. Năm 2025, các nhà khoa học công bố thứ có trong bụng nó: mẩu lá cây lá kim, dương xỉ có hạt và thực vật có hoa. Đó là bữa ăn thật đầu tiên của khủng long cổ dài từng được mô tả.\n\nBứt lá cả ngày thì răng chóng mòn. Diplodocus có sẵn răng dự trữ trong hàm, tối đa năm chiếc sau mỗi chiếc đang dùng. Cứ khoảng 35 ngày lại có một chiếc răng mới lên thay.",
+      "adult": "Bò và ngựa phải nghiền thức ăn rồi mới nuốt. Một con khủng long cổ dài có thể nặng bằng mấy con voi, vậy mà cái đầu lại bé tẹo. Nó giải bài toán này bằng cách bỏ hẳn một khâu. Miệng chỉ lo thu gom, còn vi sinh vật trong ruột lo phân hủy cây lá. Theo nhóm nghiên cứu hóa thạch ở Úc, một bữa ăn có thể nằm trong bụng tới hai tuần.\n\nHóa thạch này có biệt danh Judy, thuộc loài Diamantinasaurus matildae, khoảng 95 triệu năm tuổi. Con vật chưa lớn hẳn và dài chừng 12 mét. Cây lá trong bụng nó đến từ nhiều độ cao khác nhau, nên nó không chỉ ăn trên ngọn cây. Chính các nhà nghiên cứu cũng nhắc không nên suy diễn quá xa: đó chỉ là bữa cuối, hoặc vài bữa cuối, của đúng một con vật.\n\nChiếc cổ giúp nó đỡ phải đi lại. Đứng một chỗ, cái đầu có thể quét qua cả một vùng rộng. Kỷ lục thuộc về một loài ở Trung Quốc, Mamenchisaurus sinocanadorum, với chiếc cổ ước chừng 15 mét. Con số này được suy ra từ vài khúc xương, so với một họ hàng còn đầy đủ hơn. Xương cổ của nó nhiều khoang rỗng đến mức không khí còn chiếm nhiều chỗ hơn cả xương.\n\nTrẻ em hay hỏi những con vật như thế ăn gì. Đi dạo công viên sẽ giúp bạn trả lời: thông, bách tán và dương xỉ thuộc những nhóm cây đã có từ thời ấy. Còn nếu nói Diplodocus ăn cỏ thì sai rồi. Thời nó sống chưa có cỏ.",
+      "deep_dive": "Làm sao chứng minh một cục đá từng là thức ăn trong bụng? Nhóm của Stephen Poropat xem xét nhiều dấu hiệu cùng lúc. Khối này nằm bên trong bộ xương, sát với phần da còn được bảo tồn. Nó chứa nhiều mẩu thực vật hơn hẳn lớp đá xung quanh. Ảnh chụp bằng máy synchrotron và bằng neutron cho thấy cấu trúc bên trong, còn dấu vết hóa học xác nhận có cả thực vật có hoa lẫn những nhóm cây có hạt cổ hơn. Gộp lại, bằng chứng này chắc chắn hơn nhiều so với vài chiếc lá tình cờ nằm cạnh bộ xương.\n\nCái miệng cũng có chuyện để kể. Mỗi ngày răng đắp thêm một lớp ngà rất mỏng, nên có thể đếm tuổi của nó. Năm 2013, Michael D'Emic và đồng nghiệp làm việc này với hai loài từng sống cạnh nhau ở Bắc Mỹ. Diplodocus có răng mảnh như bút chì, cứ khoảng 35 ngày lại thay một chiếc ở mỗi vị trí. Camarasaurus có răng dày hình thìa, mất khoảng 62 ngày. Các tác giả cho rằng hai loài ăn những thứ khác nhau, có lẽ ở độ cao khác nhau. Điều đó giải thích vì sao mấy loài khổng lồ có thể chung sống trên cùng một vùng đất.\n\nChiếc cổ khó giải thích hơn cái miệng. Nếu làm bằng xương thường thì nó quá nặng. Ở khủng long cổ dài, các túi khí nối với phổi ăn sâu vào đốt sống, giống như ở chim ngày nay. Ở loài có cổ dài nhất, không khí chiếm chừng 70 phần trăm thể tích mỗi đốt xương hoặc hơn. Thú có vú hầu như luôn có bảy đốt sống cổ, còn có loài khủng long cổ dài có tới 19 đốt.\n\nBình thường chúng ngẩng đầu cao đến đâu thì vẫn còn tranh cãi. Bơm máu lên cái đầu ngẩng cao rất tốn năng lượng, nên có người cho rằng cổ được giữ thấp. Mặt khác, động vật ngày nay khi nghỉ vẫn giữ cổ cao hơn mức mà bộ xương gợi ý. Paul Barrett ở Bảo tàng Lịch sử Tự nhiên London thừa nhận rằng chưa ai thật sự hiểu chiếc cổ 15 mét hoạt động thế nào, và nó có phải chỉ để ăn hay không. Biết đâu nó còn để gây ấn tượng với đồng loại."
+    }
+  },
+  "didYouKnow": {
+    "en": "Diplodocus never needed a dentist. In each place in its jaw, a new tooth pushed out the old one about once a month.",
+    "vi": "Diplodocus chẳng bao giờ cần nha sĩ. Ở mỗi vị trí trong hàm, khoảng một tháng lại có một chiếc răng mới mọc lên thay chiếc cũ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "sauropod",
+        "vi": "khủng long chân thằn lằn"
+      },
+      "meaning": {
+        "en": "One of the big dinosaurs with a long neck, a long tail and four thick legs.",
+        "vi": "Nhóm khủng long to lớn, cổ dài, đuôi dài, bốn chân như cột nhà."
+      }
+    },
+    {
+      "term": {
+        "en": "microbes",
+        "vi": "vi sinh vật"
+      },
+      "meaning": {
+        "en": "Living things so small that you need a microscope to see them.",
+        "vi": "Sinh vật nhỏ đến mức phải dùng kính hiển vi mới thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "conifer",
+        "vi": "cây lá kim"
+      },
+      "meaning": {
+        "en": "A tree with cones, such as a pine.",
+        "vi": "Nhóm cây có quả nón, ví dụ cây thông."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was in the belly of the dinosaur called Judy?",
+        "vi": "Trong bụng con khủng long tên Judy có gì?"
+      },
+      "choices": [
+        {
+          "en": "Fish bones",
+          "vi": "Xương cá"
+        },
+        {
+          "en": "Sand and shells",
+          "vi": "Cát và vỏ sò"
+        },
+        {
+          "en": "Bits of leaves",
+          "vi": "Những mẩu lá"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They came from tall trees and from small plants.",
+        "vi": "Đó là lá của cả cây cao lẫn cây thấp."
+      }
+    },
+    {
+      "question": {
+        "en": "How often did Diplodocus get a new tooth in the same place?",
+        "vi": "Ở cùng một vị trí, bao lâu Diplodocus lại có răng mới?"
+      },
+      "choices": [
+        {
+          "en": "About once a month",
+          "vi": "Khoảng một tháng một lần"
+        },
+        {
+          "en": "Once in its whole life",
+          "vi": "Cả đời chỉ đúng một lần"
+        },
+        {
+          "en": "Every ten years or so",
+          "vi": "Cứ mười năm mới có một lần"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Tearing off leaves all day wore the teeth down quickly.",
+        "vi": "Bứt lá suốt ngày làm răng mòn rất nhanh."
+      }
+    }
+  ],
+  "related": [
+    "how-big-dinosaurs-could-get",
+    "what-dinosaurs-ate-and-pooped",
+    "why-giraffes-have-long-necks",
+    "why-teeth-fall-out"
+  ],
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The skeleton of a Diplodocus in a museum. A very long neck ends in a small head with teeth only at the front",
+      "vi": "Bộ xương Diplodocus trong bảo tàng. Chiếc cổ rất dài, đầu nhỏ, chỉ phía trước miệng mới có răng"
+    },
+    "credit": "Ryan Schwark",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diplodocus_skeleton_NMNH.jpg"
+  },
+  "sources": [
+    {
+      "title": "Curtin University: What Judy ate",
+      "url": "https://www.curtin.edu.au/news/media-release/what-judy-ate-unveiling-a-sauropod-dinosaurs-last-meal-for-the-first-time/"
+    },
+    {
+      "title": "ANSTO: Last meal reveals eating habits of Australian sauropod",
+      "url": "https://www.ansto.gov.au/news/last-meal-reveals-eating-habits-of-australian-sauropod"
+    },
+    {
+      "title": "D'Emic and others 2013: Tooth replacement in sauropods",
+      "url": "https://doi.org/10.1371/journal.pone.0069235"
+    },
+    {
+      "title": "Natural History Museum, London: Longest-necked dinosaur",
+      "url": "https://www.nhm.ac.uk/discover/news/2023/march/longest-ever-necked-dinosaur-discovered-in-china.html"
+    },
+    {
+      "title": "Wikipedia: Sauropoda",
+      "url": "https://en.wikipedia.org/wiki/Sauropoda"
+    },
+    {
+      "title": "ScienceAlert: The dinosaur with the longest known neck",
+      "url": "https://www.sciencealert.com/this-incredible-dinosaur-had-the-longest-neck-known-to-science"
+    },
+    {
+      "title": "EurekAlert: What a sauropod's last meal can tell us",
+      "url": "https://www.eurekalert.org/news-releases/1085696"
+    }
+  ]
+}

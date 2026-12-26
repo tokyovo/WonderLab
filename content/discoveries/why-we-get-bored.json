@@ -1,0 +1,204 @@
+{
+  "slug": "why-we-get-bored",
+  "category": "human_body",
+  "color": "earth",
+  "icon": "🥱",
+  "title": {
+    "en": "Why do we get bored?",
+    "vi": "Vì sao ta thấy chán?"
+  },
+  "hook": {
+    "en": "Boredom is not laziness. It is an alarm in your head!",
+    "vi": "Chán không phải là lười. Đó là chuông báo trong đầu bạn!"
+  },
+  "search": {
+    "en": [
+      "boring",
+      "nothing to do",
+      "rainy day",
+      "free time",
+      "videos",
+      "phone",
+      "feelings"
+    ],
+    "vi": [
+      "buồn chán",
+      "rảnh rỗi",
+      "ngày mưa",
+      "thời gian rảnh",
+      "lướt video",
+      "điện thoại",
+      "cảm xúc"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a child leaning on a table with a flat mouth. Rain runs down the window, blocks and a ball lie unused, a clock hangs on the wall",
+      "vi": "Hình vẽ một bạn nhỏ chống cằm trên bàn, mặt buồn thiu. Ngoài cửa sổ trời mưa, hộp xếp hình và quả bóng nằm im, trên tường có đồng hồ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In experiments, bored students kept skipping from video to video. What happened?",
+      "vi": "Trong thí nghiệm, sinh viên đang chán cứ chuyển hết video này sang video khác. Rồi sao?"
+    },
+    "choices": [
+      {
+        "en": "They became cheerful",
+        "vi": "Họ vui hẳn lên"
+      },
+      {
+        "en": "They got more bored",
+        "vi": "Họ còn chán hơn"
+      },
+      {
+        "en": "They fell fast asleep",
+        "vi": "Họ ngủ thiếp đi"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "They thought that skipping would help. It did the opposite!",
+      "vi": "Họ tưởng chuyển liên tục thì sẽ đỡ chán. Kết quả lại ngược hẳn!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It is raining. You do not feel like playing with anything. Time crawls like a snail. You are bored!\n\nBoredom does not feel nice. But it is useful. It tells you: “This does not mean much to you right now. Look for something else!”\n\nSkipping from one video to the next often does not help. In tests, people even got more bored that way.\n\nWhat does help? Stay with one thing. Build something, draw, go outside, or call a friend. And if no idea comes at once, wait a little. That is allowed!",
+      "explorer": "Hunger tells you to eat. Pain tells you to be careful. And boredom? Many researchers think that it is a signal too. It says that your attention has nothing to hold on to, or that what you are doing does not seem to matter.\n\nThat is why a lesson can be boring in two ways: because it is too easy or because it is too hard. In both cases your mind slips off.\n\nAnimals seem to know something like this. Researchers in Canada compared mink in bare cages with mink that had toys and water to wade in. The ones in the bare cages ran faster to everything new, even to things they did not like.\n\nWhat do people do? Many grab a phone. But in a study from 2024, skipping from video to video made students more bored, not less. Watching one video in peace was better.\n\nSo next time, ask yourself what the signal wants to tell you.",
+      "adult": "Parents often hear “I'm bored” as an order. In fact, it is a piece of information. Psychologists describe boredom as a warning light: attention is not getting a grip, or what one is doing seems pointless. The light itself is neither good nor bad. What matters is what follows.\n\nThe quickest answer is usually the phone. Seven experiments from 2024 tested whether that works. People who were bored skipped more, and they expected it to help. But those who jumped between videos, or forward within a video, ended up more bored and less satisfied than those who watched one to the end. With online articles and with people outside universities, the result was less clear.\n\nAmong teenagers in the United States, boredom has increased since 2012, as surveys of more than 170,000 of them show. Those who spent many hours alone with a screen were bored more often, and those who met friends, slept enough, and moved were bored less often. Such figures cannot say which is the cause and which is the effect.\n\nDoes boredom make us creative? Perhaps sometimes. In a British experiment, people first had to copy phone numbers and afterward had more ideas for using plastic cups. But only 80 people took part in it, so we should not promise too much.\n\nParents do not need to drive away every boring hour. It is enough to have paper, a ball, or a book within reach, and a little patience.",
+      "deep_dive": "How can you find out whether an animal is bored? You cannot ask it. In 2012, a team in Canada thought about it like this: a creature that no longer cares about anything will ignore new things. A creature that is bored will be interested in everything, even in what is unpleasant.\n\nThey tested 29 mink. Some lived in bare cages, and others had extra space with things to explore. Then they were shown ten different things, some pleasant, some neutral, and some annoying, such as puffs of air. The mink from the bare cages went to all of them faster. They also spent more time lying awake without doing anything. This fits boredom better than sadness, the authors wrote. It also shows what helps the animals: more variety.\n\nIn people, too, the wish for some kind of stimulus can be strong. In 2014, researchers left volunteers alone in a room with nothing but their thoughts, for 6 to 15 minutes. Most did not enjoy it. Quite a few even chose something unpleasant, a small electric shock from the laboratory's device, over having nothing at all to do.\n\nOne theory explains boredom with two parts: attention and meaning. If a task is far too easy or far too hard, attention slips away. If it seems pointless, it is boring even when we could manage it. If this is right, there are two ways out: change the difficulty, or find a reason why the task matters.\n\nMuch is still open. Why are some people bored so often, even in the middle of a big city? One newer idea is that they feel they have little control over what they do. How boredom looks in the brain is also being studied. And it should not be confused with depression, in which even favorite things no longer bring joy for a long time. That is a matter for a doctor."
+    },
+    "vi": {
+      "kids": "Trời mưa. Bạn chẳng muốn chơi gì cả. Thời gian bò chậm như con ốc sên. Bạn đang chán!\n\nCảm giác chán không dễ chịu. Nhưng nó có ích đấy. Nó bảo bạn: “Lúc này việc này chẳng có mấy ý nghĩa với bạn. Tìm việc khác đi!”\n\nCứ chuyển hết video này sang video khác thì thường không ăn thua. Trong thí nghiệm, làm thế người ta còn chán hơn.\n\nVậy điều gì có ích? Hãy ở lại với một việc thôi. Bạn có thể xếp hình, vẽ tranh, ra ngoài chơi hay gọi cho bạn bè. Nếu chưa nghĩ ra ngay thì cứ chờ một chút. Không sao đâu!",
+      "explorer": "Cơn đói bảo bạn ăn. Cơn đau bảo bạn cẩn thận. Còn nỗi chán thì sao? Nhiều nhà nghiên cứu cho rằng đó cũng là một tín hiệu. Nó báo rằng sự chú ý của bạn không có gì để bám vào, hoặc việc bạn đang làm có vẻ chẳng có ý nghĩa.\n\nVì vậy một bài học có thể chán theo hai kiểu: vì quá dễ hoặc vì quá khó. Kiểu nào thì đầu óc bạn cũng trượt đi mất.\n\nLoài vật dường như cũng biết cảm giác tương tự. Các nhà nghiên cứu ở Canada so sánh những con chồn nuôi trong lồng trống với những con có đồ chơi và nước để lội. Chồn ở lồng trống chạy đến mọi thứ mới lạ nhanh hơn, kể cả những thứ chúng không thích.\n\nCòn con người thì làm gì? Nhiều người vớ lấy điện thoại. Nhưng trong một nghiên cứu năm 2024, việc chuyển hết video này sang video khác làm sinh viên chán hơn chứ không đỡ. Thong thả xem một video thì tốt hơn.\n\nLần tới, bạn hãy tự hỏi xem tín hiệu ấy muốn nói gì với mình nhé.",
+      "adult": "Nghe con kêu “Con chán quá”, cha mẹ thường hiểu đó là một mệnh lệnh. Thật ra đó là một thông tin. Các nhà tâm lý học mô tả nỗi chán như chiếc đèn báo: sự chú ý không bám được vào đâu, hoặc việc đang làm có vẻ vô nghĩa. Bản thân chiếc đèn không tốt cũng không xấu. Điều quan trọng là ta làm gì sau đó.\n\nCâu trả lời nhanh nhất thường là chiếc điện thoại. Bảy thí nghiệm công bố năm 2024 đã kiểm tra xem cách đó có hiệu quả không. Người đang chán thì chuyển video nhiều hơn và tin rằng làm vậy sẽ đỡ. Nhưng những ai nhảy từ video này sang video khác, hoặc tua nhanh trong một video, cuối cùng lại chán hơn và kém hài lòng hơn người xem một video đến hết. Với bài viết trên mạng và với người ngoài trường đại học, kết quả kém rõ ràng hơn.\n\nỞ thiếu niên Hoa Kỳ, nỗi chán đã tăng từ năm 2012, theo khảo sát với hơn 170.000 em. Những em ngồi một mình nhiều giờ trước màn hình thì hay chán hơn, còn những em gặp bạn bè, ngủ đủ và vận động thì ít chán hơn. Đâu là nguyên nhân, đâu là kết quả thì các con số này không cho biết được.\n\nChán có làm ta sáng tạo hơn không? Có lẽ đôi khi. Trong một thí nghiệm ở Anh, người tham gia phải chép số điện thoại trước, rồi sau đó nghĩ ra nhiều cách dùng cốc nhựa hơn. Nhưng chỉ có 80 người tham gia, nên đừng hứa hẹn quá nhiều.\n\nCha mẹ không cần xua đi mọi giờ phút buồn chán. Chỉ cần để sẵn giấy, quả bóng hay cuốn sách trong tầm tay, và kiên nhẫn một chút.",
+      "deep_dive": "Làm sao biết một con vật có đang chán không? Ta không thể hỏi nó. Năm 2012, một nhóm ở Canada lập luận thế này: con vật không còn thiết gì nữa sẽ bỏ qua những thứ mới. Con vật đang chán thì sẽ quan tâm đến mọi thứ, kể cả thứ khó chịu.\n\nHọ thử với 29 con chồn. Một số sống trong lồng trống, số khác có thêm chỗ với nhiều thứ để khám phá. Rồi chúng được cho xem mười thứ khác nhau, có thứ dễ chịu, có thứ bình thường, có thứ khó chịu như luồng khí thổi vào. Chồn ở lồng trống đến gần mọi thứ nhanh hơn. Chúng cũng nằm thức mà không làm gì lâu hơn. Theo các tác giả, điều này hợp với nỗi chán hơn là nỗi buồn. Nó cũng cho thấy điều gì giúp được con vật: một cuộc sống phong phú hơn.\n\nỞ con người, mong muốn có một kích thích nào đó cũng có thể rất mạnh. Năm 2014, các nhà nghiên cứu để người tình nguyện ngồi một mình trong phòng, chỉ có suy nghĩ của mình làm bạn, từ 6 đến 15 phút. Đa số không thích. Không ít người thậm chí chọn một thứ khó chịu, là một cú giật nhẹ từ thiết bị của phòng thí nghiệm, còn hơn là chẳng có gì để làm.\n\nMột lý thuyết giải thích nỗi chán bằng hai phần: sự chú ý và ý nghĩa. Nếu việc quá dễ hoặc quá khó, sự chú ý sẽ trượt đi. Nếu việc có vẻ vô nghĩa thì nó vẫn chán, dù ta làm được. Nếu đúng như vậy, có hai lối thoát: thay đổi độ khó, hoặc tìm ra lý do vì sao việc ấy đáng làm.\n\nVẫn còn nhiều điều chưa rõ. Vì sao có người hay chán đến thế, ngay cả khi ở giữa thành phố lớn? Một ý tưởng mới hơn cho rằng họ cảm thấy mình ít làm chủ được việc mình làm. Người ta cũng đang nghiên cứu xem nỗi chán trông thế nào trong não. Và đừng nhầm chán với trầm cảm. Người bị trầm cảm thì suốt một thời gian dài không còn thấy vui, ngay cả với những điều mình yêu thích. Khi đó cần gặp bác sĩ."
+    }
+  },
+  "didYouKnow": {
+    "en": "Mink living in bare cages rushed to look at every new thing, even at things they did not like!",
+    "vi": "Những con chồn sống trong lồng trống lao đến xem mọi thứ mới lạ, kể cả thứ chúng không thích!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "boredom",
+        "vi": "nỗi chán"
+      },
+      "meaning": {
+        "en": "The feeling that nothing around you is interesting.",
+        "vi": "Cảm giác chẳng có gì quanh mình thú vị."
+      }
+    },
+    {
+      "term": {
+        "en": "attention",
+        "vi": "sự chú ý"
+      },
+      "meaning": {
+        "en": "Turning your mind to one thing.",
+        "vi": "Hướng đầu óc vào một điều gì đó."
+      }
+    },
+    {
+      "term": {
+        "en": "mink",
+        "vi": "chồn"
+      },
+      "meaning": {
+        "en": "A small, slim animal with soft fur that swims well.",
+        "vi": "Con vật nhỏ, thon, lông mềm, bơi giỏi."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does boredom want to tell you?",
+        "vi": "Nỗi chán muốn nói gì với bạn?"
+      },
+      "choices": [
+        {
+          "en": "Look for something else",
+          "vi": "Tìm việc khác đi"
+        },
+        {
+          "en": "You are a bad person",
+          "vi": "Bạn là người xấu"
+        },
+        {
+          "en": "It will rain tomorrow",
+          "vi": "Mai trời sẽ mưa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It is a signal that this does not mean much to you right now.",
+        "vi": "Đó là tín hiệu rằng lúc này việc ấy chẳng có mấy ý nghĩa với bạn."
+      }
+    },
+    {
+      "question": {
+        "en": "What did mink in bare cages do with new things?",
+        "vi": "Chồn ở lồng trống làm gì với những thứ mới lạ?"
+      },
+      "choices": [
+        {
+          "en": "They hid from them",
+          "vi": "Trốn khỏi chúng"
+        },
+        {
+          "en": "They slept on them",
+          "vi": "Nằm ngủ ngay trên chúng"
+        },
+        {
+          "en": "They ran to see them",
+          "vi": "Chạy đến xem chúng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They had so little to do that everything new was interesting.",
+        "vi": "Chúng có quá ít việc để làm nên cái gì mới cũng thú vị."
+      }
+    }
+  ],
+  "related": [
+    "how-attention-works",
+    "why-songs-get-stuck",
+    "how-rats-learn",
+    "why-time-seems-to-speed-up"
+  ],
+  "sources": [
+    {
+      "title": "Journal of Experimental Psychology: Fast-forward to boredom",
+      "url": "https://doi.org/10.1037/xge0001639"
+    },
+    {
+      "title": "PLOS ONE: Signs of boredom in caged mink",
+      "url": "https://doi.org/10.1371/journal.pone.0049180"
+    },
+    {
+      "title": "PsyArXiv: Why boredom is interesting",
+      "url": "https://doi.org/10.31234/osf.io/ty7h9"
+    },
+    {
+      "title": "Journal of Adolescent Health: Increasing boredom among US adolescents",
+      "url": "https://doi.org/10.1016/j.jadohealth.2026.10.005"
+    },
+    {
+      "title": "Science: Just think, the challenges of the disengaged mind",
+      "url": "https://doi.org/10.1126/science.1250830"
+    },
+    {
+      "title": "ScienceDaily, British Psychological Society: Boredom and ideas",
+      "url": "https://www.sciencedaily.com/releases/2013/01/130108201517.htm"
+    },
+    {
+      "title": "Wikipedia: Boredom",
+      "url": "https://en.wikipedia.org/wiki/Boredom"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "slug": "how-sea-level-rises",
+  "category": "nature",
+  "color": "ocean",
+  "icon": "📏",
+  "title": {
+    "en": "How sea level rises",
+    "vi": "Mực nước biển dâng lên như thế nào?"
+  },
+  "hook": {
+    "en": "Even if no ice melted at all, the sea would still be rising.",
+    "vi": "Dù không có chút băng nào tan, biển vẫn sẽ dâng lên từ từ."
+  },
+  "search": {
+    "en": [
+      "ocean",
+      "melting ice",
+      "Greenland",
+      "coast",
+      "dike",
+      "climate",
+      "Mekong Delta",
+      "satellite"
+    ],
+    "vi": [
+      "nước biển dâng",
+      "băng tan",
+      "Greenland",
+      "bờ biển",
+      "đê biển",
+      "khí hậu",
+      "Cửu Long",
+      "vệ tinh"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A wall of blue and white ice ends in calm water in Greenland. Dark mountains rise behind it.",
+      "vi": "Một bức tường băng xanh trắng kết thúc ở mặt nước lặng tại Greenland. Phía sau là những ngọn núi sẫm màu."
+    },
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA24983"
+  },
+  "guess": {
+    "question": {
+      "en": "Huge amounts of ice are melting in Greenland. What does the sea right next to Greenland do?",
+      "vi": "Ở Greenland, rất nhiều băng đang tan. Mặt biển ngay sát Greenland thay đổi ra sao?"
+    },
+    "choices": [
+      {
+        "en": "It sinks",
+        "vi": "Nó hạ xuống"
+      },
+      {
+        "en": "It rises the most",
+        "vi": "Nó dâng nhiều nhất"
+      },
+      {
+        "en": "It turns sweet as juice",
+        "vi": "Nó ngọt như nước ép"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The heavy ice pulls the sea toward itself. When ice melts, it pulls less, and the water moves away to other coasts.",
+      "vi": "Khối băng nặng hút nước biển về phía mình. Khi băng tan, lực hút yếu đi, và nước dạt sang những bờ biển khác."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The sea is rising slowly. There are two reasons. Warm water needs more room than cold water. And ice on land is melting and flowing into the sea.\n\nNow for something strange. Near Greenland, the sea is going down! The ice there is so heavy that it pulls the water toward itself. When it melts, it pulls less. So the water moves to other coasts.\n\nSince 1993, the sea has risen by about 10 centimeters. That is as long as a crayon. People have time to act. They build dikes and plant mangroves.",
+      "explorer": "Heat makes water swell. You do not notice this in a glass, because it is so little. But the ocean is thousands of meters deep, and there, little becomes a lot. That is one reason why the sea is rising. The other is ice that lies on land, in glaciers and on Greenland and Antarctica. When it melts, new water flows into the sea.\n\nSatellites have measured the height of the ocean since 1993. In that time it has risen by about 10 centimeters, and it is now rising faster than at first.\n\nIt does not go up equally everywhere. The ice of Greenland is so massive that its gravity pulls the sea closer. When ice is lost, this pull weakens. Near Greenland, the sea level falls, and far away it rises more than average.\n\nPeople on the coast are preparing. They raise dikes, protect mangrove forests and build houses that can cope with water.",
+      "adult": "Measuring the sea takes patience. Waves, tides and wind move it up and down by meters. Only when satellites measure almost the whole ocean again and again does the slow trend show. Since 1993, it comes to about 10 centimeters, and the yearly rise has more than doubled.\n\nIn recent years, about two thirds of it came from melting ice on land and one third from warmer water. But every year is different. In 2024 it was the other way around, and the sea rose by almost 6 millimeters. In 2025 it was less than 1 millimeter, because a La Niña brought more rain onto the land.\n\nWhat people feel on the shore also depends on the ground. In river deltas such as the Mekong, the land sinks when too much groundwater is pumped up and too little new mud arrives. There, the sea seems to rise faster. In parts of Canada and around the northern Baltic Sea the opposite is true. The land there is still springing back after the last ice age.\n\nThe rise will go on for a long time, because the ocean warms slowly. How fast it goes depends a lot on how much carbon dioxide we release. And people have experience in living by the sea. In the Netherlands, dikes and dunes protect land that lies below sea level. In the Mekong Delta, mangroves catch mud and calm the waves.",
+      "deep_dive": "The idea sounded so odd that it took a long time to prove. An ice sheet attracts the sea just as the Moon does, only from nearby. The ice on Greenland weighs about 3,000 trillion tons. The water around it stands higher than it would without the ice. If the ice shrinks, the hill of water flattens. On top of that, the ground rises when a weight is taken off it.\n\nResearchers calculated what this pattern should look like. They call it a fingerprint, since every ice sheet leaves its own. Near Greenland, the sea should fall by about 10 millimeters for every millimeter that the ice adds to the world average. Beyond about 2,000 kilometers, it should rise more than average. In 2022, a team with Sophie Coulson and Jerry Mitrovica compared this with satellite measurements from 1993 to 2019. It matched.\n\nFor coasts, this is very practical. It means that a harbor in Asia is affected more by the ice of Greenland than Greenland's neighbors are. Anyone who plans a dike has to know which ice is melting, how the currents run, and whether the ground is sinking.\n\nHow high will the sea be in the year 2100? If emissions are cut deeply, studies speak of 30 centimeters to 1 meter more than in the early 2020s. If not, it could be more. The range is so wide because nobody knows exactly how fast the edges of the great ice sheets will break up. This is among the most important open questions in the field.\n\nPart of the rise can no longer be stopped, because the ocean answers decades late. But slower means more time, and time is what coasts need most. The Netherlands is already planning for the year 2200. In deltas, there is a helper that grows by itself. Where rivers are allowed to bring mud and mangroves hold it, the ground can rise along with the sea."
+    },
+    "vi": {
+      "kids": "Biển đang dâng lên từ từ. Có hai lý do. Nước ấm chiếm nhiều chỗ hơn nước lạnh. Và băng trên đất liền đang tan, chảy ra biển.\n\nGiờ đến chuyện lạ đây. Sát bên Greenland, mặt biển lại hạ xuống! Băng ở đó nặng đến mức hút nước biển về phía mình. Khi băng tan, nó hút yếu đi. Thế là nước dạt sang những bờ biển khác.\n\nTừ năm 1993 đến nay, biển đã dâng khoảng 10 xentimét, bằng một cây bút sáp màu. Con người có thời gian để chuẩn bị. Người ta đắp đê và trồng rừng ngập mặn.",
+      "explorer": "Nước nóng lên thì nở ra. Trong một chiếc cốc, bạn không nhận thấy vì nó nở quá ít. Nhưng đại dương sâu hàng nghìn mét, nên mỗi chút gộp lại thành nhiều. Đó là một lý do khiến biển dâng. Lý do kia là băng nằm trên đất liền, ở các sông băng, ở Greenland và Nam Cực. Khi băng tan, có thêm nước mới chảy ra biển.\n\nTừ năm 1993, các vệ tinh đo độ cao của mặt biển. Trong thời gian ấy, biển đã dâng khoảng 10 xentimét, và bây giờ dâng nhanh hơn lúc đầu.\n\nKhông phải nơi nào cũng dâng như nhau. Khối băng Greenland lớn đến mức lực hấp dẫn của nó kéo nước biển lại gần. Khi mất bớt băng, lực kéo ấy yếu đi. Gần Greenland, mực nước biển hạ xuống, còn ở nơi xa thì dâng cao hơn mức trung bình.\n\nNgười dân ven biển đang chuẩn bị. Họ đắp đê cao hơn, giữ rừng ngập mặn và xây những ngôi nhà chịu được nước.",
+      "adult": "Muốn biết mặt biển cao bao nhiêu thì phải kiên nhẫn. Sóng, thủy triều và gió làm nó lên xuống hàng mét. Chỉ khi vệ tinh đo đi đo lại gần như toàn bộ đại dương, xu hướng chậm rãi mới lộ ra. Từ năm 1993 đến nay, biển dâng khoảng 10 xentimét, và tốc độ dâng mỗi năm đã tăng hơn gấp đôi.\n\nNhững năm gần đây, khoảng hai phần ba là do băng trên đất liền tan, một phần ba do nước ấm lên. Nhưng mỗi năm mỗi khác. Năm 2024 thì ngược lại, và biển dâng gần 6 milimét. Năm 2025 chưa đến 1 milimét, vì La Niña mang nhiều mưa hơn vào đất liền.\n\nĐiều người ta cảm nhận ở bờ biển còn tùy vào mặt đất. Ở các châu thổ như đồng bằng sông Cửu Long, đất lún xuống khi bơm quá nhiều nước ngầm và có quá ít phù sa mới bồi đắp. Ở đó, biển dường như dâng nhanh hơn. Ở một số vùng của Canada và quanh phía bắc biển Baltic thì ngược lại. Đất nơi ấy vẫn đang nhô lên sau kỷ băng hà vừa qua.\n\nBiển còn dâng trong thời gian dài, vì đại dương ấm lên rất chậm. Nhưng nhanh đến đâu thì chưa định đoạt. Chúng ta thải ra bao nhiêu carbon dioxide sẽ tạo nên khác biệt lớn. Con người cũng có nhiều kinh nghiệm sống bên biển. Ở Hà Lan, đê và cồn cát che chở cho những vùng đất nằm dưới mực nước biển. Ở đồng bằng sông Cửu Long, rừng ngập mặn giữ phù sa và làm dịu sóng.",
+      "deep_dive": "Ý tưởng này nghe lạ đến mức phải mất rất lâu mới chứng minh được. Một tảng băng khổng lồ hút nước biển giống như Mặt Trăng, chỉ khác là từ rất gần. Băng ở Greenland nặng khoảng 3 triệu tỉ tấn. Nước xung quanh đứng cao hơn so với khi không có băng. Nếu băng co lại, ngọn đồi nước ấy thấp dần. Thêm vào đó, mặt đất nhô lên khi vật nặng bên trên được nhấc bớt đi.\n\nCác nhà nghiên cứu đã tính xem dạng thay đổi ấy phải như thế nào. Họ gọi nó là dấu vân tay, vì mỗi tảng băng để lại một dấu riêng. Gần Greenland, cứ mỗi milimét băng góp vào mức trung bình của thế giới thì mặt biển ở đó hạ khoảng 10 milimét. Cách xa hơn khoảng 2.000 kilômét, biển sẽ dâng hơn mức trung bình. Năm 2022, một nhóm có Sophie Coulson và Jerry Mitrovica đem so sánh với số đo vệ tinh từ năm 1993 đến 2019. Kết quả trùng khớp.\n\nVới các vùng ven biển, điều này rất thiết thực. Nó có nghĩa là một bến cảng ở châu Á chịu ảnh hưởng của băng Greenland nhiều hơn cả những nơi sát bên Greenland. Ai muốn xây đê thì phải biết băng ở đâu đang tan, dòng biển chảy thế nào và mặt đất có lún hay không.\n\nĐến năm 2100, biển sẽ cao bao nhiêu? Nếu lượng khí thải giảm mạnh, các nghiên cứu nói đến mức cao hơn đầu những năm 2020 từ 30 xentimét đến 1 mét. Nếu không, có thể còn hơn thế. Khoảng ấy rộng như vậy vì không ai biết chính xác rìa của các tảng băng lớn sẽ vỡ nhanh đến đâu. Đây là một trong những câu hỏi quan trọng nhất còn bỏ ngỏ của ngành này.\n\nMột phần mức dâng không thể ngăn lại được nữa, vì đại dương phản ứng chậm hàng chục năm. Nhưng dâng chậm hơn nghĩa là có thêm thời gian, thứ mà các vùng ven biển cần nhất. Hà Lan đã tính trước cho đến năm 2200. Ở các châu thổ còn có một trợ thủ tự lớn lên. Nơi nào sông được mang phù sa về và rừng ngập mặn giữ phù sa lại, mặt đất có thể cao lên cùng với biển."
+    }
+  },
+  "didYouKnow": {
+    "en": "Satellites can measure the height of the sea from space. They are only a few centimeters off!",
+    "vi": "Vệ tinh có thể đo độ cao của mặt biển từ vũ trụ. Chúng chỉ sai lệch vài xentimét!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "glacier",
+        "vi": "sông băng"
+      },
+      "meaning": {
+        "en": "A thick mass of ice on land that slides slowly downhill.",
+        "vi": "Khối băng dày trên đất liền, trượt xuống dốc rất chậm."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "lực hấp dẫn"
+      },
+      "meaning": {
+        "en": "The pull between things. The heavier they are, the stronger it is.",
+        "vi": "Lực hút giữa các vật. Vật càng nặng, lực càng mạnh."
+      }
+    },
+    {
+      "term": {
+        "en": "dike",
+        "vi": "đê"
+      },
+      "meaning": {
+        "en": "A long wall of earth that keeps water out.",
+        "vi": "Bức tường đất dài để ngăn nước."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does water do when it gets warmer?",
+        "vi": "Khi ấm lên, nước thay đổi thế nào?"
+      },
+      "choices": [
+        {
+          "en": "It takes up less room",
+          "vi": "Nó chiếm ít chỗ hơn"
+        },
+        {
+          "en": "It becomes saltier and saltier",
+          "vi": "Nó càng lúc càng mặn"
+        },
+        {
+          "en": "It takes up more room",
+          "vi": "Nó chiếm nhiều chỗ hơn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The difference is tiny. But the ocean is so deep that you can measure it.",
+        "vi": "Chênh lệch rất nhỏ. Nhưng đại dương sâu đến mức ta đo được."
+      }
+    },
+    {
+      "question": {
+        "en": "What can measure the height of the sea from space?",
+        "vi": "Thứ gì đo được độ cao của mặt biển từ vũ trụ?"
+      },
+      "choices": [
+        {
+          "en": "A very long ruler",
+          "vi": "Cây thước thật dài"
+        },
+        {
+          "en": "Satellites",
+          "vi": "Vệ tinh"
+        },
+        {
+          "en": "Whales",
+          "vi": "Cá voi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They have done so since 1993. That is how we know that the sea has risen by about 10 centimeters.",
+        "vi": "Chúng làm việc này từ năm 1993. Nhờ vậy ta biết biển đã dâng khoảng 10 xentimét."
+      }
+    }
+  ],
+  "related": [
+    "how-the-greenhouse-effect-works",
+    "how-glaciers-move",
+    "how-mangroves-live-in-salt-water",
+    "why-ice-floats"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Sea level rise in 2024",
+      "url": "https://www.nasa.gov/earth/nasa-analysis-shows-unexpected-amount-of-sea-level-rise-in-2024/"
+    },
+    {
+      "title": "NASA: La Niña limited sea level rise in 2025",
+      "url": "https://sealevel.jpl.nasa.gov/news/1736/nasa-analysis-shows-la-nina-limited-sea-level-rise-in-2025/"
+    },
+    {
+      "title": "Harvard Magazine: Greenland's fingerprint in rising seas",
+      "url": "https://www.harvardmagazine.com/2022/09/sea-level-2022"
+    },
+    {
+      "title": "UN News: Mekong Delta",
+      "url": "https://news.un.org/en/story/2026/10/1168545"
+    },
+    {
+      "title": "Wikipedia: Sea level rise",
+      "url": "https://en.wikipedia.org/wiki/Sea_level_rise"
+    }
+  ]
+}

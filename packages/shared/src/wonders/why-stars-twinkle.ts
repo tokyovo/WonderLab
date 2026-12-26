@@ -10,7 +10,7 @@ export const whyStarsTwinkle = defineWonder({
     question: t("An astronaut floats in space and looks at the stars. What do they do?", "Một phi hành gia trong vũ trụ nhìn ra các vì sao. Các vì sao trông thế nào?"),
     choices: [t("They shine without twinkling", "Sáng đều, không nhấp nháy"), t("They twinkle even more", "Nhấp nháy mạnh hơn"), t("They flash on and off like a toy", "Bật tắt liên tục như đèn trang trí")],
     correct: 0,
-    why: t("Our moving air makes stars twinkle. In space there is no air in the way.", "Chính lớp không khí chuyển động làm sao nhấp nháy. Ngoài vũ trụ không có không khí che chắn."),
+    why: t("Our moving air makes stars twinkle. In space there is no air in the way.", "Chính lớp không khí chuyển động làm sao nhấp nháy. Ngoài vũ trụ chẳng có không khí nào chắn ngang."),
   },
   lab: {
     engine: "tune",

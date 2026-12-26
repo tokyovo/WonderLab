@@ -24,7 +24,7 @@ describe("one spelling for each word", () => {
   it.each([
     "Họ tỉ mỉ đo 3 kilômét, tức 4,5 tỉ milimét.",
     "Kỳ giông axolotl là loài kỳ giông hay cười.",
-    'Tên lấy từ vở kịch "Giông tố".',
+    'Tên lấy từ vở kịch “Giông tố”.',
     "Lỗ đen ở giữa mắt cho ánh sáng đi vào.",
     "Hệ Mặt Trời rất rộng. Hệ Mặt Trời có tám hành tinh.\n\nHệ Mặt Trời ở trong Ngân Hà.",
   ])("leaves alone: %s", (text) => {
@@ -46,6 +46,7 @@ describe("the names of substances", () => {
     ["Oxy già không phải là oxy.", "Oxy già không phải là oxygen."],
     ["Sắt bị oxy hóa. Hiđrô nhẹ hơn heli.", "Sắt bị oxy hóa. Hydrogen nhẹ hơn helium."],
     ["Cây nhả khí cacbonic, tức cacbon đioxit.", "Cây nhả khí carbonic, tức carbon dioxide."],
+    ["Goliath, Flo, Fifi và khí flo", "Goliath, Flo, Fifi và khí fluorine"],
     ["Thế kỉ 19, một kĩ sư vật lí kì lạ", "Thế kỷ 19, một kỹ sư vật lý kỳ lạ"],
     ["Nói lí nhí về 4 tỉ hạt li ti", "Nói lí nhí về 4 tỉ hạt li ti"],
     ["Mặt trời mọc. Tấm pin mặt trời hướng về mặt trời.", "Mặt Trời mọc. Tấm pin mặt trời hướng về Mặt Trời."],

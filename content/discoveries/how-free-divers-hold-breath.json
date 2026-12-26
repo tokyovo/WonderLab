@@ -1,0 +1,208 @@
+{
+  "slug": "how-free-divers-hold-breath",
+  "category": "human_body",
+  "color": "ocean",
+  "icon": "🤿",
+  "title": {
+    "en": "How do free divers hold their breath?",
+    "vi": "Thợ lặn tự do nín thở ra sao?"
+  },
+  "hook": {
+    "en": "On the Korean island of Jeju, some grandmothers over 80 still dive for shellfish.",
+    "vi": "Trên đảo Jeju ở Hàn Quốc, có những bà ngoài 80 tuổi vẫn lặn biển bắt sò ốc."
+  },
+  "search": {
+    "en": [
+      "diving",
+      "haenyeo",
+      "Korea",
+      "sea women",
+      "oxygen",
+      "pearl divers",
+      "swimming safety"
+    ],
+    "vi": [
+      "lặn biển",
+      "haenyeo",
+      "Hàn Quốc",
+      "hải nữ",
+      "oxy",
+      "mò ngọc trai",
+      "an toàn bơi lội"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a diver in a dark suit with yellow fins and a mask. She reaches for a sea urchin on the seabed, with an orange float above",
+      "vi": "Hình vẽ một thợ lặn mặc đồ tối màu, đeo chân vịt vàng và kính lặn. Cô với tay lấy nhím biển dưới đáy, phía trên có phao màu cam"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "How long was the longest whale dive ever measured?",
+      "vi": "Lần lặn lâu nhất của cá voi từng đo được kéo dài bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "About 4 minutes",
+        "vi": "Khoảng 4 phút"
+      },
+      {
+        "en": "About 40 minutes",
+        "vi": "Khoảng 40 phút"
+      },
+      {
+        "en": "Over 3 hours",
+        "vi": "Hơn 3 tiếng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "A Cuvier's beaked whale stayed down for 222 minutes. No human can do that!",
+      "vi": "Một con cá voi mõm khoằm Cuvier đã ở dưới nước 222 phút. Không người nào làm được thế!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "On the island of Jeju, women dive into the sea without air tanks. They bring up shellfish and sea urchins. After about a minute, they come up to breathe.\n\nTheir bodies help them. When people dive, the heart often beats more slowly. That saves oxygen. The women also learned from older divers, for many years, and they look out for each other.\n\nImportant: never have a breath-holding contest in the water! You can faint without feeling it coming, even if you swim well. Always swim with a grown-up watching.",
+      "explorer": "The divers of Jeju are called haenyeo, which means “sea women”. They dive about ten meters deep without tanks and stay down for about a minute. Then they rest and go down again, for hours. In 2016 UNESCO added their way of life to its list of living heritage.\n\nWhat helps the body? When cold water touches the face and the breath stops, the heart often slows down. Less blood goes to the arms and legs, so more is left for the heart and the brain. The spleen, an organ in your belly, squeezes extra red blood cells into the blood.\n\nThis has clear limits. The feeling that you must breathe comes mostly from the gas carbon dioxide, not from too little oxygen. So a person can faint under water before noticing any danger.\n\nThat is why you should never hold your breath under water as a game or a contest. It has killed very good swimmers. Never swim alone, either.",
+      "adult": "Haenyeo dive in the cold sea off Jeju, many of them well past 60. According to UNESCO, they work up to seven hours a day on about 90 days a year. They belong to groups, and the experienced ones guide the others.\n\nIn a test from 2025, women put their faces into cold water and held their breath. In haenyeo, the heart slowed by about 19 beats a minute, in other women from Jeju by about 13. The researchers think that is mainly the result of training.\n\nFor families, something else matters more. Holding your breath under water is not a harmless game. Health officials in New York State looked at 16 accidents from 1988 to 2011. The people were 7 to 47 years old. Four died, all of them young, strong swimmers aged 17 to 22. Nearly all of the supervised places had a lifeguard on duty.\n\nThe reason: carbon dioxide gives the signal to breathe. Breathing fast and deeply beforehand gets rid of it, but hardly adds any oxygen. Then the alarm comes too late, and the person faints without a sound.\n\nSo make a clear rule: no contests in breath-holding, no long underwater laps, no fast breathing before going under. Anyone who lies still under water needs help at once: get them out, call the lifeguard and the emergency number. Free diving belongs in a course with trained people, never alone.",
+      "deep_dive": "How well are humans made for diving? Two studies from the same year give different answers.\n\nIn the first, haenyeo and other women lay down and put their faces into cold water. In the haenyeo, the heart slowed much more clearly. The researchers also compared genes. They found variants that may help with the cold and may keep blood pressure lower during diving. This could matter because haenyeo used to dive even while pregnant.\n\nIn the second study, haenyeo wore measuring devices at their real work in the sea. They spent a larger share of their time under water than any other group of people measured, more than some animals that live partly in water. But a clear slowing of the heart, as in seals, did not show up. The dives are short, and the women work hard at the same time. That may be why, but it has not been settled.\n\nAmong the Bajau of Southeast Asia, who have lived from the sea for many generations, another organ stands out. On average, their spleens are half again as big as those of their neighbors on land. The spleen stores red blood cells and releases them during a dive. One gene, PDE10A, seems to be involved. Bajau who do not dive have the larger spleen as well, which points to inheritance and not only to training.\n\nCompared with whales, all this is modest. Whales keep much of their oxygen in their muscles and blood, and people need air soon.\n\nThis is where the danger lies. In an experiment with 18 people, fast breathing beforehand made the breath-holding longer, 133 seconds instead of 111. But the oxygen in the blood fell lower, and lower still with each round. The body's warning came later although the danger was greater. This is exactly what makes people faint under water. Experienced free divers therefore never dive without a trained partner. And for everyone else the rule is: do not try it in the water."
+    },
+    "vi": {
+      "kids": "Trên đảo Jeju, có những người phụ nữ lặn xuống biển mà không mang bình khí. Họ bắt sò ốc và nhím biển đem lên. Sau khoảng một phút, họ ngoi lên để thở.\n\nCơ thể giúp họ làm việc đó. Khi lặn, tim người ta thường đập chậm lại. Nhờ vậy cơ thể tiết kiệm được oxygen. Họ còn học từ những thợ lặn lớn tuổi hơn suốt nhiều năm, và luôn trông chừng cho nhau.\n\nQuan trọng: đừng bao giờ chơi trò thi nín thở dưới nước! Bạn có thể ngất mà không hề thấy trước, kể cả khi bơi giỏi. Khi bơi, lúc nào cũng phải có người lớn trông.",
+      "explorer": "Những thợ lặn ở Jeju được gọi là haenyeo, nghĩa là “người phụ nữ của biển”. Họ lặn sâu khoảng mười mét mà không có bình khí, mỗi lần ở dưới nước chừng một phút. Rồi họ nghỉ và lại lặn xuống, suốt nhiều giờ. Năm 2016, UNESCO đưa nếp sống của họ vào danh sách di sản văn hóa phi vật thể.\n\nĐiều gì giúp cơ thể? Khi nước lạnh chạm vào mặt và ta ngừng thở, tim thường đập chậm lại. Máu đến tay chân ít hơn, nên còn nhiều hơn cho tim và não. Lá lách, một cơ quan trong bụng bạn, ép thêm hồng cầu vào máu.\n\nNhưng việc này có giới hạn rõ ràng. Cảm giác buộc phải thở đến chủ yếu từ khí carbonic, chứ không phải từ việc thiếu oxygen. Vì vậy người ta có thể ngất dưới nước trước khi nhận ra nguy hiểm.\n\nThế nên bạn đừng bao giờ nín thở dưới nước để chơi hay để thi. Việc đó từng cướp đi mạng sống của những người bơi rất giỏi. Cũng đừng bao giờ bơi một mình.",
+      "adult": "Các haenyeo lặn trong vùng biển lạnh quanh Jeju, nhiều người đã ngoài 60 từ lâu. Theo UNESCO, họ làm việc tới bảy giờ một ngày, khoảng 90 ngày mỗi năm. Họ sinh hoạt theo nhóm, người giàu kinh nghiệm chỉ dẫn cho người khác.\n\nTrong một thử nghiệm năm 2025, các phụ nữ úp mặt vào nước lạnh và nín thở. Ở haenyeo, tim chậm lại khoảng 19 nhịp mỗi phút, còn ở những phụ nữ khác trên đảo Jeju là khoảng 13 nhịp. Các nhà nghiên cứu cho rằng đó chủ yếu là kết quả của luyện tập.\n\nVới các gia đình, có điều khác quan trọng hơn. Nín thở dưới nước không phải là trò chơi vô hại. Cơ quan y tế bang New York đã xem lại 16 vụ tai nạn từ năm 1988 đến 2011. Người gặp nạn từ 7 đến 47 tuổi. Bốn người đã chết, tất cả đều là người trẻ bơi giỏi, từ 17 đến 22 tuổi. Gần như mọi nơi có quản lý đều đang có nhân viên cứu hộ trực.\n\nLý do là: khí carbonic phát tín hiệu đòi thở. Thở nhanh và sâu trước khi lặn sẽ đẩy khí này ra, nhưng hầu như không thêm được oxygen. Khi đó báo động đến quá muộn, và người ta ngất đi không một tiếng động.\n\nVậy hãy đặt quy tắc rõ ràng: không thi nín thở, không bơi ngầm quãng dài, không thở dồn trước khi lặn xuống. Ai nằm im dưới nước thì cần được giúp ngay: đưa họ lên, gọi nhân viên cứu hộ và số cấp cứu. Lặn tự do phải học trong khóa có người được đào tạo, không bao giờ lặn một mình.",
+      "deep_dive": "Con người hợp với việc lặn đến đâu? Hai nghiên cứu trong cùng một năm cho hai câu trả lời khác nhau.\n\nTrong nghiên cứu thứ nhất, các haenyeo và những phụ nữ khác nằm xuống và úp mặt vào nước lạnh. Ở haenyeo, tim chậm lại rõ hơn nhiều. Các nhà nghiên cứu cũng so sánh gen. Họ tìm thấy những biến thể có thể giúp chống lạnh và có thể giữ huyết áp thấp hơn khi lặn. Điều này có thể quan trọng, vì ngày trước haenyeo lặn cả khi đang mang thai.\n\nTrong nghiên cứu thứ hai, các haenyeo đeo thiết bị đo khi làm việc thật ngoài biển. Tỉ lệ thời gian họ ở dưới nước lớn hơn bất kỳ nhóm người nào từng được đo, hơn cả một số loài vật sống nửa nước nửa cạn. Nhưng nhịp tim chậm lại rõ rệt như ở hải cẩu thì không thấy. Các lần lặn ngắn, và họ vừa lặn vừa làm việc nặng. Có thể vì thế, nhưng điều này chưa được kết luận.\n\nỞ người Bajau tại Đông Nam Á, vốn sống nhờ biển qua nhiều thế hệ, một cơ quan khác nổi bật hơn. Lá lách của họ lớn hơn khoảng 50 phần trăm so với những người láng giềng sống trên đất liền. Lá lách trữ hồng cầu và thả chúng ra khi lặn. Một gen tên là PDE10A có vẻ có liên quan. Cả những người Bajau không đi lặn cũng có lá lách lớn hơn, điều này nghiêng về di truyền chứ không chỉ do luyện tập.\n\nSo với cá voi, tất cả những điều ấy vẫn khiêm tốn. Cá voi trữ nhiều oxygen trong cơ và trong máu, còn con người thì sớm cần không khí.\n\nChính ở đây có nguy hiểm. Trong một thí nghiệm với 18 người, thở dồn trước đó làm thời gian nín thở dài hơn, 133 giây thay vì 111 giây. Nhưng lượng oxygen trong máu xuống thấp hơn, và cứ mỗi lượt lại thấp thêm. Lời cảnh báo của cơ thể đến muộn hơn dù nguy hiểm lớn hơn. Chính điều này khiến người ta ngất dưới nước. Vì thế người lặn tự do có kinh nghiệm không bao giờ lặn khi thiếu bạn lặn được đào tạo. Còn với mọi người khác, quy tắc là: đừng thử dưới nước."
+    }
+  },
+  "didYouKnow": {
+    "en": "The Bajau of Southeast Asia have dived for food for many generations. Their spleens are about 50 percent larger than those of neighbors on land!",
+    "vi": "Người Bajau ở Đông Nam Á lặn tìm thức ăn qua nhiều thế hệ. Lá lách của họ lớn hơn khoảng 50 phần trăm so với láng giềng trên đất liền!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "free diving",
+        "vi": "lặn tự do"
+      },
+      "meaning": {
+        "en": "Diving on one breath, without an air tank.",
+        "vi": "Lặn bằng một hơi thở, không mang bình khí."
+      }
+    },
+    {
+      "term": {
+        "en": "to faint",
+        "vi": "ngất"
+      },
+      "meaning": {
+        "en": "To lose awareness for a while.",
+        "vi": "Mất ý thức trong một lúc."
+      }
+    },
+    {
+      "term": {
+        "en": "spleen",
+        "vi": "lá lách"
+      },
+      "meaning": {
+        "en": "An organ in the belly that stores blood cells.",
+        "vi": "Cơ quan trong bụng, nơi trữ tế bào máu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does the heart often do when people dive?",
+        "vi": "Khi người ta lặn, tim thường làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It hums a song",
+          "vi": "Ngân nga một bài hát"
+        },
+        {
+          "en": "It beats more slowly",
+          "vi": "Đập chậm lại"
+        },
+        {
+          "en": "It moves into the belly",
+          "vi": "Chuyển xuống bụng"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "That way the body uses less oxygen.",
+        "vi": "Như vậy cơ thể dùng ít oxygen hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "Which game should you never play in the water?",
+        "vi": "Trò nào bạn không bao giờ được chơi dưới nước?"
+      },
+      "choices": [
+        {
+          "en": "A breath-holding contest",
+          "vi": "Thi nín thở"
+        },
+        {
+          "en": "Throwing a ball with friends",
+          "vi": "Ném bóng với bạn bè"
+        },
+        {
+          "en": "Splashing near a grown-up",
+          "vi": "Té nước cạnh người lớn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "You can faint without any warning, even if you swim well.",
+        "vi": "Bạn có thể ngất mà không có dấu hiệu gì trước, kể cả khi bơi giỏi."
+      }
+    }
+  ],
+  "related": [
+    "how-lungs-adapt-to-mountains",
+    "how-you-breathe",
+    "how-breathing-calms-you",
+    "how-dolphins-sleep-half-awake"
+  ],
+  "sources": [
+    {
+      "title": "UNESCO: Culture of Jeju Haenyeo (women divers)",
+      "url": "https://ich.unesco.org/en/RL/culture-of-jeju-haenyeo-women-divers-01068"
+    },
+    {
+      "title": "MMWR: Dangerous underwater breath-holding, New York State",
+      "url": "https://europepmc.org/article/PMC/PMC4584570"
+    },
+    {
+      "title": "Cell Reports: Adaptations in the Haenyeo divers",
+      "url": "https://doi.org/10.1016/j.celrep.2025.115577"
+    },
+    {
+      "title": "Current Biology: Diving behaviour of the Korean Haenyeo",
+      "url": "https://doi.org/10.1016/j.cub.2025.06.066"
+    },
+    {
+      "title": "Cell: Adaptations to diving in sea nomads",
+      "url": "https://doi.org/10.1016/j.cell.2018.03.054"
+    },
+    {
+      "title": "European Journal of Applied Physiology: Hyperventilation and breath-holding",
+      "url": "https://doi.org/10.1007/s00421-023-05202-7"
+    },
+    {
+      "title": "Wikipedia: Freediving blackout",
+      "url": "https://en.wikipedia.org/wiki/Freediving_blackout"
+    },
+    {
+      "title": "Wikipedia: Cuvier's beaked whale",
+      "url": "https://en.wikipedia.org/wiki/Cuvier%27s_beaked_whale"
+    }
+  ]
+}

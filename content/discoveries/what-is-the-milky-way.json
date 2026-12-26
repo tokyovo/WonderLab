@@ -8,7 +8,7 @@
     "vi": "Dải Ngân Hà là gì?"
   },
   "hook": {
-    "en": "It is so wide that even light needs about 100,000 years to cross it.",
+    "en": "It is so wide that even light takes about 100,000 years to cross it.",
     "vi": "Nó rộng đến nỗi ánh sáng cũng mất khoảng 100.000 năm mới đi hết."
   },
   "search": {
@@ -33,7 +33,7 @@
       "en": "The Milky Way as a glowing band of stars, crossed by dark clouds of dust, in a black night sky",
       "vi": "Dải Ngân Hà sáng rực đầy sao, xen những đám mây bụi tối, vắt ngang bầu trời đêm"
     },
-    "credit": "ESO/S. Brunier",
+    "credit": "ESO/S. Brunier (cropped)",
     "license": "CC BY 4.0",
     "sourceUrl": "https://www.eso.org/public/images/eso0932a/"
   },
@@ -78,7 +78,7 @@
   },
   "didYouKnow": {
     "en": "The Milky Way has many names. In Vietnamese it is Ngân Hà, the Silver River. In Japan, people call it the River of Heaven.",
-    "vi": "Dải Ngân Hà có rất nhiều tên. \"Ngân Hà\" nghĩa là sông bạc. Trong tiếng Anh, nó là \"Milky Way\", tức con đường sữa. Còn người Nhật gọi nó là sông trên trời."
+    "vi": "Dải Ngân Hà có rất nhiều tên. “Ngân Hà” nghĩa là sông bạc. Trong tiếng Anh, nó là “Milky Way”, tức con đường sữa. Còn người Nhật gọi nó là sông trên trời."
   },
   "words": [
     {
@@ -141,7 +141,7 @@
     {
       "question": {
         "en": "What does the Vietnamese name Ngân Hà mean?",
-        "vi": "Cái tên \"Ngân Hà\" nghĩa là gì?"
+        "vi": "Cái tên “Ngân Hà” nghĩa là gì?"
       },
       "choices": [
         {
@@ -165,10 +165,10 @@
     }
   ],
   "related": [
-    "how-big-is-space",
-    "time-near-black-holes",
-    "why-stars-twinkle",
-    "what-is-the-big-bang"
+    "will-andromeda-hit-the-milky-way",
+    "what-is-the-big-bang",
+    "what-is-a-quasar",
+    "how-dung-beetles-use-the-milky-way"
   ],
   "sources": [
     {

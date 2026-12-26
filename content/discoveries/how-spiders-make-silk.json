@@ -4,11 +4,11 @@
   "color": "forest",
   "icon": "🕷️",
   "title": {
-    "en": "How Spiders Make Silk",
+    "en": "How spiders make silk",
     "vi": "Nhện làm ra tơ thế nào?"
   },
   "hook": {
-    "en": "What does a spider do with a web that is spoiled? Some simply eat it!",
+    "en": "What does a spider do with a ruined web? Some simply eat it!",
     "vi": "Mạng hỏng rồi thì nhện làm gì? Có loài ăn luôn mạng của mình!"
   },
   "search": {
@@ -62,9 +62,9 @@
   },
   "body": {
     "en": {
-      "kids": "A spider's silk starts as a liquid. It waits inside the spider's belly, thick like syrup.\n\nThe spider does not squirt it out. It sticks one end to a leaf. Then it walks away, or drops! This pulls the liquid through a tiny tube. Out comes a strong, solid thread.\n\nWind and dust can spoil a web. Then some spiders eat it! Their bodies use the old silk to make new silk.",
+      "kids": "A spider's silk starts as a liquid. It waits inside the spider's belly, thick like syrup.\n\nThe spider does not squirt it out. It sticks one end to a leaf. Then it walks away, or drops! This pulls the liquid through a tiny tube. Out comes a strong, solid thread.\n\nWind and dust can ruin a web. Then some spiders eat it! Their bodies use the old silk to make new silk.",
       "explorer": "Look at the back end of a spider and you will find its spinnerets. These little fingers can bend and point. Their tips have tiny hollow hairs, and each hair leads to a silk gland inside the body.\n\nThe glands hold liquid protein. When the spider walks away from a stuck end, or tugs with its legs, it pulls the liquid down a tube that gets thinner and thinner. The tube takes water out and makes the liquid slightly acidic, a bit like rain. In less than a second, it is a solid thread.\n\nOne spider can make several kinds of silk. A round web needs strong silk for the frame, stretchy silk for the spiral, and drops of glue on top. An insect hits the web, the spiral stretches, and the glue holds on.\n\nWhen a web gets dirty, some spiders eat it and use the protein again.",
-      "adult": "Spider silk is a protein, and it is stored wet. Glands in the abdomen hold a thick solution that scientists call silk dope. The trick is to keep it liquid inside the body and turn it solid at the exit, at everyday temperatures and in a fraction of a second.\n\nThe spider does this mostly by pulling, not by pushing. It fixes one end, then walks off, drops, or draws the line out with its legs. The liquid is stretched through a long duct that keeps narrowing. On the way, the duct wall removes water and makes the liquid slightly acidic. The long proteins line up, lock together and become a fiber only a few thousandths of a millimeter thick.\n\nA species may have up to eight kinds of silk gland. An orb web combines at least three products: strong frame silk, very stretchy spiral silk, and a glue that never dries into thread.\n\nFor its weight, the frame silk is stronger than steel. It is also tough, which means that it soaks up a lot of energy before it snaps.\n\nAn orb web can take about 20 meters of silk, and many are rebuilt every night. Some spiders save on the cost by eating the old web and reusing its building blocks.",
+      "adult": "Spider silk is a protein, and it is stored wet. Glands in the abdomen hold a thick solution that scientists call silk dope. The trick is to keep it liquid inside the body and turn it solid at the exit, at everyday temperatures and in a fraction of a second.\n\nThe spider does this mostly by pulling, not by pushing. It fixes one end, then walks off, drops, or draws the line out with its legs. The liquid is stretched through a long duct that keeps narrowing. On the way, the duct wall removes water and makes the liquid slightly acidic. The long proteins line up, lock together and become a fiber only a few thousandths of a millimeter thick.\n\nA species may have up to eight kinds of silk glands. An orb web combines at least three products: strong frame silk, very stretchy spiral silk, and a glue that never dries into thread.\n\nFor its weight, the frame silk is stronger than steel. It is also tough, which means that it soaks up a lot of energy before it snaps.\n\nAn orb web can take about 20 meters of silk, and many are rebuilt every night. Some spiders save on the cost by eating the old web and reusing its building blocks.",
       "deep_dive": "Silk proteins, called spidroins, are hard to store. They are packed at extreme concentrations and are eager to clump, yet they must stay liquid until the moment of spinning.\n\nPart of the answer is a chemical slope along the gland. In a golden orb weaver, researchers slid tiny electrodes into the main gland and measured a pH of 7.6 at the start and 5.7 halfway down the duct. An enzyme, carbonic anhydrase, makes the acid by turning carbon dioxide and water into bicarbonate and hydrogen ions.\n\nThe two ends of each spidroin react to this in opposite ways. One end becomes more stable and pairs up with its neighbor, so the proteins join into long chains. The other end unfolds and seeds stiff, sheet-like structures. Pulling can now travel along the linked chains, line them up and finish the fiber. The duct has also been drawing out water.\n\nThe finished thread mixes two textures. Small, ordered crystals give strength, and loose, tangled stretches between them give stretch. Together they make dragline silk tougher than Kevlar, although Kevlar can carry a bigger load before it breaks.\n\nHow the liquid gets organized is still being worked out. One idea is that spidroins gather in tiny balls, called micelles. Another is that they flow as a liquid crystal. A newer study, reported in 2026, added phosphate to natural silk dope. Two of its amino acids, arginine and tyrosine, began to hold on to each other weakly. This pushed out water and formed dense droplets called condensates. The same contacts were still there in the solid fiber.\n\nThese ideas may describe steps of one process rather than rivals. Even so, scientists in the field say that they do not yet know all the triggers. This is one reason why threads made in laboratories still fall short of what a garden spider does before breakfast."
     },
     "vi": {
@@ -163,9 +163,10 @@
     }
   ],
   "related": [
+    "the-spider-rain",
+    "how-ants-work-together",
     "how-silk-is-made",
-    "how-geckos-climb-walls",
-    "how-ants-work-together"
+    "what-was-the-silk-road"
   ],
   "sources": [
     {

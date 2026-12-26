@@ -1,0 +1,197 @@
+{
+  "slug": "the-lake-under-the-ice",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🧊",
+  "title": {
+    "en": "The lake under the ice",
+    "vi": "Hồ nước dưới lớp băng"
+  },
+  "hook": {
+    "en": "For years, a research station stood right above a giant lake, and nobody could prove it.",
+    "vi": "Suốt nhiều năm, người ta sống ngay trên một hồ khổng lồ mà không dám chắc là có hồ ở đó."
+  },
+  "search": {
+    "en": [
+      "Lake Vostok",
+      "Antarctica",
+      "South Pole",
+      "drilling",
+      "microbe",
+      "Russia"
+    ],
+    "vi": [
+      "hồ Vostok",
+      "Nam Cực",
+      "băng giá",
+      "khoan băng",
+      "vi khuẩn",
+      "nước Nga"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An artist's drawing: a cut through thick ice, with a drill hole from a tower at the top almost down to a blue lake in the rock",
+      "vi": "Tranh minh họa của họa sĩ: lát cắt qua lớp băng dày, một lỗ khoan từ tháp ở trên xuống gần tới hồ nước xanh trong đá"
+    },
+    "credit": "Nicolle Rager-Fuller, National Science Foundation",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Vostok_drill_2011.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "The water in this lake is colder than 0 °C. Why doesn't it freeze?",
+      "vi": "Nước hồ này lạnh dưới 0 °C. Vì sao nó không đóng băng?"
+    },
+    "choices": [
+      {
+        "en": "It is stirred by big fish",
+        "vi": "Có cá lớn khuấy nước suốt"
+      },
+      {
+        "en": "The sun warms it",
+        "vi": "Mặt Trời sưởi ấm nó"
+      },
+      {
+        "en": "Heavy ice presses on it",
+        "vi": "Băng nặng đè lên nó"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The enormous pressure keeps the water liquid, even at about minus 3 °C.",
+      "vi": "Sức ép khổng lồ giữ cho nước vẫn lỏng, dù lạnh khoảng âm 3 °C."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Antarctica looks like nothing but ice. But far, far below, there is a secret lake!\n\nIt is called Lake Vostok, and it is giant. The ice on top is about four kilometers thick. No sunlight ever gets down there. It is always dark.\n\nThe water is colder than 0 °C, but it doesn't freeze. The heavy ice presses on it so hard that it stays liquid.\n\nDoes anything live in it? Perhaps tiny microbes. Researchers have drilled down, but they don't know for sure yet.",
+      "explorer": "In 1983, a thermometer at the Russian research station Vostok in Antarctica showed minus 89 °C. Nobody had yet proved what lay deep below the station: a lake!\n\nLake Vostok lies under about four kilometers of ice. It is around 250 kilometers long and is the largest lake ever found beneath the ice. The water is about minus 3 °C, but it stays liquid because the ice above it presses down with enormous force.\n\nHow do you find a lake that nobody can see? With sound waves, with radar from airplanes, and finally with a satellite.\n\nIn February 2012, a drill reached the water. Could something be living down there, in the cold and the dark? Researchers have found traces of bacteria. But some of them came from the drilling itself, so the search goes on.",
+      "adult": "Some lakes are discovered by explorers. This one was discovered by arithmetic. Sound waves sent into the ice around 1960, radar measurements from airplanes in the 1970s, and satellite data in the 1990s only made sense together: beneath Russia's Vostok Station in Antarctica, under roughly four kilometers of ice, there had to be water. In 1996, the lake was presented in the journal Nature.\n\nIt is about 250 kilometers long and up to 50 wide. The water is estimated at minus 3 °C. It doesn't freeze, because under such pressure the freezing point drops, and heat from the Earth's interior may help as well.\n\nWhat makes researchers so curious is its isolation. The ice sheet is thought to have closed over the lake about 15 million years ago. If anything lives there, it has to manage without sunlight, in the cold, and with little food.\n\nIn February 2012, a Russian team broke through. But the drill hole had been kept open with kerosene, and the lake water shot up into it and mixed with it. Since then, there has been a dispute about what the samples show. One team reported a wealth of genetic traces in the ice above the lake, while others suspected contamination from drilling. In 2016, researchers described two unknown types of bacteria that had passed every contamination check. But they themselves say that cleaner samples are needed.",
+      "deep_dive": "Lake Vostok has tides. No wind ever reaches it, yet the Moon and the Sun pull on it, and the ice above rises and falls by about a centimeter. In 2005, researchers detected this from the surface.\n\nThe lake isn't a sealed jar, either. At one end the ice sheet melts from below, at the other lake water freezes onto it and is slowly carried away. By one estimate, the water is replaced completely about every 13,300 years. That sounds long, but it's short compared with the 15 million years or so that the lake has probably been covered.\n\nThe ice that has frozen onto the underside was therefore the first messenger from the lake. When drilling was halted in 1998, around 100 meters above the water, in order not to pollute it, researchers already had pieces of it in their hands. Whether the microbes in it come from the lake or from the drilling fluid has been argued over ever since.\n\nAnother lake gave a clearer answer. Lake Whillans, in West Antarctica, lies under only about 800 meters of ice. In January 2013, an American team opened it with hot water that had been filtered and cleaned of germs. In the samples they found living, active microbes. So life under the Antarctic ice is possible, even though that doesn't prove anything about Vostok.\n\nMeanwhile, the map keeps filling up. In 2025, researchers using data from the European satellite CryoSat reported 85 previously unknown lakes. They gave themselves away because the ice above them sinks when they drain and rises when they fill. That brings the number of known active lakes to 231.\n\nSpace researchers are watching closely, too. Two icy moons, Jupiter's Europa and Saturn's Enceladus, probably hide oceans under their ice. Anyone who wants to search there one day can practice here how to drill without bringing life from home."
+    },
+    "vi": {
+      "kids": "Nam Cực trông như chỉ toàn băng là băng. Nhưng ở tít sâu bên dưới có một cái hồ bí mật!\n\nHồ ấy tên là Vostok, rộng mênh mông. Lớp băng bên trên dày khoảng bốn kilômét. Ánh nắng không bao giờ xuống tới đó. Lúc nào cũng tối om.\n\nNước hồ lạnh dưới 0 °C mà không đóng băng. Lớp băng nặng đè xuống mạnh đến nỗi nước cứ lỏng mãi.\n\nCó ai sống trong hồ không nhỉ? Có thể là những vi sinh vật bé xíu. Các nhà nghiên cứu đã khoan xuống tận nơi, nhưng đến giờ vẫn chưa biết chắc.",
+      "explorer": "Năm 1983, nhiệt kế ở trạm nghiên cứu Vostok của Nga tại Nam Cực chỉ âm 89 °C. Khi ấy chưa ai chứng minh được thứ nằm sâu dưới chân họ: một cái hồ!\n\nHồ Vostok nằm dưới lớp băng dày khoảng bốn kilômét. Hồ dài chừng 250 kilômét và là hồ lớn nhất từng được tìm thấy dưới băng. Nước lạnh khoảng âm 3 °C nhưng vẫn lỏng, vì lớp băng bên trên đè xuống với sức ép khủng khiếp.\n\nLàm sao tìm ra một cái hồ không ai nhìn thấy? Người ta dùng sóng âm, dùng radar trên máy bay, và cuối cùng là vệ tinh.\n\nTháng 2 năm 2012, mũi khoan chạm tới nước. Ở nơi vừa lạnh vừa tối ấy liệu có gì sống được không? Các nhà nghiên cứu đã tìm thấy dấu vết vi khuẩn. Nhưng một phần trong số đó là do việc khoan mang xuống, nên cuộc tìm kiếm vẫn tiếp tục.",
+      "adult": "Có những cái hồ do nhà thám hiểm tìm ra. Còn hồ này thì do suy luận mà ra. Sóng âm phát vào lớp băng quanh năm 1960, kết quả đo radar từ máy bay những năm 1970 và dữ liệu vệ tinh những năm 1990, tất cả chỉ hợp lý khi ghép lại với nhau: bên dưới trạm Vostok của Nga ở Nam Cực, dưới chừng bốn kilômét băng, phải có nước. Năm 1996, hồ được công bố trên tạp chí Nature.\n\nHồ dài khoảng 250 kilômét, chỗ rộng nhất 50 kilômét. Nhiệt độ nước ước tính khoảng âm 3 °C. Nước không đóng băng vì dưới sức ép lớn như thế, điểm đóng băng hạ xuống, và nhiệt từ trong lòng Trái Đất có thể cũng góp phần.\n\nĐiều khiến các nhà nghiên cứu tò mò nhất là sự cách biệt của nó. Người ta cho rằng lớp băng đã khép kín mặt hồ từ khoảng 15 triệu năm trước. Nếu có gì sống ở đó, nó phải xoay xở trong cảnh không ánh nắng, giá lạnh và rất ít thức ăn.\n\nTháng 2 năm 2012, một nhóm người Nga khoan thủng lớp băng. Nhưng lỗ khoan được giữ thông bằng dầu hỏa, và nước hồ phụt lên, trộn lẫn với dầu. Từ đó đến nay, người ta tranh cãi về việc các mẫu nước cho thấy điều gì. Một nhóm báo cáo có vô số dấu vết di truyền trong lớp băng phía trên hồ, còn những người khác ngờ rằng đó là vi khuẩn lẫn vào khi khoan. Năm 2016, các nhà nghiên cứu mô tả hai loại vi khuẩn lạ đã vượt qua mọi bước kiểm tra nhiễm bẩn. Nhưng chính họ cũng nói rằng cần có những mẫu sạch hơn.",
+      "deep_dive": "Hồ Vostok có thủy triều. Chẳng có ngọn gió nào tới được mặt hồ, vậy mà Mặt Trăng và Mặt Trời vẫn kéo được nó, khiến lớp băng bên trên nhô lên hạ xuống khoảng một xentimét. Năm 2005, các nhà nghiên cứu đã nhận ra điều đó ngay từ trên mặt băng.\n\nHồ cũng không phải là một cái lọ đậy kín. Ở đầu này, tảng băng tan từ dưới lên, ở đầu kia, nước hồ đông lại, bám vào đáy băng rồi từ từ bị mang đi. Theo một ước tính, cứ khoảng 13.300 năm thì toàn bộ nước trong hồ được thay mới. Nghe thì lâu, nhưng vẫn là ngắn so với chừng 15 triệu năm mà hồ có lẽ đã bị phủ kín.\n\nVì thế, lớp băng đông lại dưới đáy chính là người đưa tin đầu tiên từ hồ. Năm 1998, việc khoan dừng lại cách mặt nước khoảng 100 mét để không làm bẩn hồ, và lúc ấy các nhà nghiên cứu đã có trong tay vài mẩu băng như vậy. Vi sinh vật trong đó đến từ hồ hay từ dung dịch khoan thì người ta tranh luận mãi cho đến nay.\n\nMột hồ khác cho câu trả lời rõ ràng hơn. Hồ Whillans ở Tây Nam Cực chỉ nằm dưới khoảng 800 mét băng. Tháng 1 năm 2013, một nhóm người Mỹ mở đường xuống hồ bằng nước nóng đã lọc và khử sạch vi khuẩn. Trong các mẫu lấy lên, họ tìm thấy những vi sinh vật còn sống và đang hoạt động. Vậy là dưới băng Nam Cực có thể có sự sống, tuy điều đó chưa chứng minh được gì về hồ Vostok.\n\nTrong khi đó, bản đồ cứ dày thêm. Năm 2025, nhờ dữ liệu từ vệ tinh châu Âu CryoSat, các nhà nghiên cứu công bố 85 hồ chưa từng được biết đến. Chúng bị lộ vì lớp băng bên trên sụt xuống khi hồ cạn và nhô lên khi hồ đầy. Như vậy, số hồ đang hoạt động được biết đến đã lên tới 231.\n\nGiới nghiên cứu vũ trụ cũng dõi theo rất sát. Trên vệ tinh Europa của Sao Mộc và Enceladus của Sao Thổ, bên dưới lớp băng có lẽ là đại dương. Ai mong có ngày đến đó tìm sự sống thì có thể tập trước ở đây: khoan thế nào để không mang theo sự sống từ nhà mình."
+    }
+  },
+  "didYouKnow": {
+    "en": "Lake Vostok has tides! The Moon and the Sun make the ice above it rise and fall by about one centimeter.",
+    "vi": "Hồ Vostok có thủy triều! Mặt Trăng và Mặt Trời làm lớp băng bên trên nhô lên hạ xuống khoảng một xentimét."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "microbe",
+        "vi": "vi sinh vật"
+      },
+      "meaning": {
+        "en": "A living thing so small that you need a microscope to see it.",
+        "vi": "Sinh vật nhỏ đến mức phải dùng kính hiển vi mới thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "pressure",
+        "vi": "sức ép"
+      },
+      "meaning": {
+        "en": "How hard something pushes on something else.",
+        "vi": "Độ mạnh khi một vật đè lên vật khác."
+      }
+    },
+    {
+      "term": {
+        "en": "drill",
+        "vi": "khoan"
+      },
+      "meaning": {
+        "en": "To make a deep hole with a turning tool.",
+        "vi": "Dùng dụng cụ xoay để tạo ra một cái lỗ sâu."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How thick is the ice above Lake Vostok?",
+        "vi": "Lớp băng phía trên hồ Vostok dày bao nhiêu?"
+      },
+      "choices": [
+        {
+          "en": "About four kilometers",
+          "vi": "Khoảng bốn kilômét"
+        },
+        {
+          "en": "About four meters",
+          "vi": "Khoảng bốn mét"
+        },
+        {
+          "en": "About four hundred kilometers",
+          "vi": "Khoảng bốn trăm kilômét"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Four kilometers of ice! That's why nobody saw the lake for so long.",
+        "vi": "Bốn kilômét băng! Vì thế mà suốt thời gian dài chẳng ai thấy hồ."
+      }
+    },
+    {
+      "question": {
+        "en": "What is it like down in the lake?",
+        "vi": "Dưới hồ ấy như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Bright and windy",
+          "vi": "Sáng và lộng gió"
+        },
+        {
+          "en": "Always dark",
+          "vi": "Lúc nào cũng tối om"
+        },
+        {
+          "en": "Warm like a bathtub",
+          "vi": "Ấm như bồn tắm"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Sunlight can't get through so much ice.",
+        "vi": "Ánh nắng không thể xuyên qua lớp băng dày đến thế."
+      }
+    }
+  ],
+  "related": [
+    "why-ice-floats",
+    "blood-falls-antarctica",
+    "enceladus-ice-geysers",
+    "the-hidden-ocean-of-europa"
+  ],
+  "sources": [
+    {
+      "title": "ESA: 85 new lakes below Antarctica (2025)",
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/FutureEO/CryoSat/85_new_subglacial_lakes_detected_below_Antarctica"
+    },
+    {
+      "title": "Royal Society: First results from Lake Vostok water (2016)",
+      "url": "https://doi.org/10.1098/rsta.2014.0292"
+    },
+    {
+      "title": "Nature: Microbes in Lake Whillans (2014)",
+      "url": "https://doi.org/10.1038/nature13667"
+    },
+    {
+      "title": "Frontiers in Microbiology: Lake Whillans (2016)",
+      "url": "https://doi.org/10.3389/fmicb.2016.01457"
+    },
+    {
+      "title": "Wikipedia: Lake Vostok",
+      "url": "https://en.wikipedia.org/wiki/Lake_Vostok"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "slug": "how-calendars-began",
+  "category": "history",
+  "color": "night",
+  "icon": "📅",
+  "title": {
+    "en": "How people sorted out the year",
+    "vi": "Con người sắp xếp một năm ra sao"
+  },
+  "hook": {
+    "en": "The Moon and the Sun do not agree. Every calendar has to make peace between them.",
+    "vi": "Mặt Trăng và Mặt Trời không khớp nhau. Bộ lịch nào cũng phải dàn hòa cho cả hai."
+  },
+  "search": {
+    "en": [
+      "month",
+      "leap year",
+      "Julius Caesar",
+      "Moon",
+      "Sun",
+      "date",
+      "Egypt",
+      "February"
+    ],
+    "vi": [
+      "tháng",
+      "năm nhuận",
+      "Julius Caesar",
+      "Mặt Trăng",
+      "Mặt Trời",
+      "ngày tháng",
+      "Ai Cập",
+      "tháng hai"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a calendar page from 1582 between the Moon and the Sun. The 15 follows right after the 4, and ten little number cards have fallen off",
+      "vi": "Hình vẽ: một tờ lịch năm 1582 giữa Mặt Trăng và Mặt Trời. Ngày 15 đứng ngay sau ngày 4, mười thẻ số nhỏ rơi ra ngoài"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In 1582 people in Rome went to bed on October 4. Which date was it the next morning?",
+      "vi": "Năm 1582, người dân Rome đi ngủ vào ngày 4 tháng 10. Sáng hôm sau là ngày mấy?"
+    },
+    "choices": [
+      {
+        "en": "October 5",
+        "vi": "Ngày 5 tháng 10"
+      },
+      {
+        "en": "October 15",
+        "vi": "Ngày 15 tháng 10"
+      },
+      {
+        "en": "October 3",
+        "vi": "Ngày 3 tháng 10"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The old calendar had slipped ten days behind the Sun. The pope jumped over them to put things right.",
+      "vi": "Lịch cũ đã lệch mười ngày so với Mặt Trời. Giáo hoàng cho nhảy qua mười ngày ấy để chỉnh lại."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How did people count days before there were calendars on the wall? They looked up!\n\nThe Moon grows round and then thin again. That takes about 29 or 30 days: one month.\n\nThe seasons follow the Sun. One trip of the Earth around the Sun takes about 365 days: one year.\n\nBut 12 Moon months make only 354 days. That does not fit! So people kept repairing their calendars. They added days, and once they even took ten days away.",
+      "explorer": "Imagine that you make a calendar with the Moon. Twelve full Moons, and the year is over. After three years your New Year comes a whole month too early. After about 16 years, winter would fall in the middle of summer!\n\nPeople found different answers. Some calendars add a 13th month every few years. The Vietnamese lunar calendar does that. The Islamic calendar follows only the Moon, so its months wander through all the seasons.\n\nThe ancient Egyptians counted 365 days. The Romans had such a mess that Julius Caesar made one year 445 days long. After that he used 365 days, with an extra day every fourth year.\n\nThat was very good, but not perfect. The real year is about 11 minutes shorter. By 1582 the calendar was ten days wrong. Pope Gregory XIII cut the ten days out and changed the leap year rule.",
+      "adult": "Why is a calendar so hard to make? Because nature does not do round numbers. The Earth goes once around the Sun in 365.2422 days. The Moon goes through its phases in about 29.5 days. Neither fits into the other.\n\nJulius Caesar took the advice of an astronomer, Sosigenes of Alexandria. A leap day every four years gives an average of 365.25 days. The difference is small, about 11 minutes a year. But small mistakes add up: one day in about 128 years.\n\nFor the Catholic Church this mattered, because the date of Easter depends on the beginning of spring. So the calendar of 1582 did two things. It jumped from Thursday, October 4 to Friday, October 15. And it dropped three leap days in every 400 years. That is why 1900 was not a leap year, but 2000 was.\n\nNot everyone followed at once. Many Protestant countries did not like taking orders from a pope. Britain waited until 1752, and by then it had to skip eleven days. In Sweden a clumsy plan went wrong, and in 1712 the country had a February 30. Greece changed only in 1923.\n\nSo for more than 300 years, a traveler in Europe could cross a border and land in a different week.",
+      "deep_dive": "The names of our months hide an old puzzle. September means the seventh, October the eighth, November the ninth and December the tenth. So why are they numbers 9 to 12?\n\nRoman writers explained it like this. The first Roman calendar had only ten months and began in March. Winter was simply not counted, because there was little work in the fields. Then a king named Numa added January and February. It is a good explanation, but modern scholars are careful. The ten-month calendar is described only by writers who lived centuries later. Perhaps they too were looking at the strange names and guessing. What we can say is that March once stood at the beginning.\n\nBefore Caesar, priests decided when the year needed an extra month. Some were also politicians, and a longer year could mean a longer time in office for a friend. The calendar slipped, sometimes because of war and sometimes because of a favor. The year of 445 days, 46 BC, put an end to it. It was later called the last year of confusion.\n\nThere is a famous story about the change in Britain in 1752. Angry crowds, it is said, shouted “Give us our eleven days!” because they believed that their lives had been shortened. Historians now call it a myth. People did have real worries, about rent and wages for a month that was too short, and the law tried to answer them. The date on which the British tax year begins is still a reminder of those days.\n\nHow old is the wish to count time? In Scotland, twelve pits in a field may have followed the phases of the Moon 10,000 years ago, long before there were farms there. That is how some archaeologists read them. We cannot ask the people who dug them.\n\nOur calendar is not perfect either. It is off by about one day in 3,000 years. Somebody will have to repair it, but there is no hurry."
+    },
+    "vi": {
+      "kids": "Khi chưa có tờ lịch treo tường, người ta đếm ngày bằng cách nào? Họ nhìn lên trời!\n\nMặt Trăng tròn dần rồi lại khuyết dần. Một lượt như thế mất khoảng 29 hay 30 ngày: đó là một tháng.\n\nCác mùa thì đi theo Mặt Trời. Trái Đất đi một vòng quanh Mặt Trời mất khoảng 365 ngày: đó là một năm.\n\nNhưng 12 tháng theo Mặt Trăng chỉ có 354 ngày. Không khớp rồi! Vì thế, người ta cứ phải sửa lịch mãi. Họ thêm ngày vào, và có lần còn bỏ hẳn mười ngày.",
+      "explorer": "Giả sử bạn làm lịch theo Mặt Trăng. Mười hai lần trăng tròn là hết năm. Sau ba năm, Tết của bạn đến sớm mất cả tháng. Sau khoảng 16 năm, lịch ghi là mùa đông mà ngoài trời lại đang giữa hè!\n\nMỗi nơi có một cách xử lý. Có loại lịch cứ vài năm lại thêm tháng thứ 13. Âm lịch Việt Nam làm như vậy, và ta gọi đó là tháng nhuận. Lịch Hồi giáo chỉ theo Mặt Trăng, nên các tháng cứ trôi qua đủ bốn mùa.\n\nNgười Ai Cập cổ tính một năm là 365 ngày. Lịch của người La Mã thì rối đến nỗi Julius Caesar phải cho một năm dài tới 445 ngày. Sau đó, ông dùng năm 365 ngày, cứ bốn năm lại thêm một ngày.\n\nCách ấy rất tốt nhưng chưa hoàn hảo. Năm thật ngắn hơn khoảng 11 phút. Đến năm 1582, lịch đã sai mười ngày. Giáo hoàng Grêgôriô XIII cắt bỏ mười ngày đó và đổi quy tắc năm nhuận.",
+      "adult": "Vì sao làm lịch lại khó đến thế? Vì thiên nhiên không dùng số tròn. Trái Đất đi một vòng quanh Mặt Trời mất 365,2422 ngày. Mặt Trăng tròn rồi khuyết trong khoảng 29,5 ngày. Hai con số ấy không chia hết cho nhau.\n\nJulius Caesar nghe theo lời nhà thiên văn Sosigenes ở Alexandria. Cứ bốn năm thêm một ngày thì trung bình mỗi năm có 365,25 ngày. Chỉ chênh một chút, khoảng 11 phút mỗi năm. Nhưng sai số nhỏ cứ cộng dồn: khoảng 128 năm thì lệch một ngày.\n\nVới Giáo hội Công giáo, chuyện này quan trọng, vì ngày lễ Phục sinh phụ thuộc vào lúc bắt đầu mùa xuân. Do đó, bộ lịch năm 1582 làm hai việc. Nó nhảy từ thứ Năm ngày 4 tháng 10 sang thứ Sáu ngày 15 tháng 10. Và cứ 400 năm thì bỏ bớt ba ngày nhuận. Vì vậy năm 1900 không phải là năm nhuận, còn năm 2000 thì có.\n\nKhông phải nước nào cũng theo ngay. Nhiều nước theo đạo Tin Lành không thích nghe lệnh của giáo hoàng. Nước Anh đợi đến năm 1752, và lúc ấy phải bỏ tới mười một ngày. Ở Thụy Điển, một kế hoạch vụng về bị hỏng, và năm 1712 nước này có cả ngày 30 tháng 2. Hy Lạp thì mãi năm 1923 mới đổi.\n\nThế là hơn 300 năm, một người đi đường ở châu Âu có thể bước qua biên giới rồi rơi vào một tuần khác.",
+      "deep_dive": "Trong tiếng Anh và nhiều thứ tiếng châu Âu, tên các tháng giấu một câu đố cũ. September nghĩa là tháng thứ bảy, October là thứ tám, November là thứ chín, December là thứ mười. Vậy sao chúng lại là tháng 9 đến tháng 12?\n\nCác nhà văn La Mã giải thích thế này. Bộ lịch La Mã đầu tiên chỉ có mười tháng và bắt đầu từ tháng ba. Mùa đông thì không tính, vì ngoài đồng chẳng có mấy việc. Rồi một vị vua tên Numa thêm vào tháng một và tháng hai. Nghe rất hợp lý, nhưng các học giả ngày nay thận trọng hơn. Bộ lịch mười tháng chỉ được kể bởi những người sống sau đó nhiều thế kỷ. Biết đâu chính họ cũng nhìn mấy cái tên lạ rồi đoán. Chỉ có thể nói rằng tháng ba từng đứng đầu năm.\n\nTrước thời Caesar, các tư tế quyết định khi nào cần thêm một tháng. Có người trong số họ cũng làm chính trị, mà năm dài hơn thì bạn bè có thể được giữ chức lâu hơn. Lịch cứ lệch dần, khi thì vì chiến tranh, khi thì vì nể nang. Năm 46 trước Công nguyên, dài 445 ngày, đã chấm dứt chuyện đó. Về sau, người ta gọi nó là năm hỗn loạn cuối cùng.\n\nCó một câu chuyện nổi tiếng về lần đổi lịch ở Anh năm 1752. Người ta kể rằng đám đông giận dữ hét lên “Trả lại cho chúng tôi mười một ngày!”, vì tưởng đời mình bị ngắn đi. Các nhà sử học ngày nay coi đó là chuyện không có thật. Dân chúng đúng là có những nỗi lo, như tiền thuê nhà và tiền công trong một tháng bị hụt, và đạo luật đã cố giải quyết. Ngày bắt đầu năm thuế ở Anh đến giờ vẫn còn dấu vết của những ngày ấy.\n\nCon người muốn đếm thời gian từ bao giờ? Ở Scotland, mười hai cái hố trên một cánh đồng có thể đã dõi theo các tuần trăng từ 10.000 năm trước, rất lâu trước khi nơi đó có trồng trọt. Một số nhà khảo cổ hiểu như vậy. Ta không thể hỏi những người đã đào chúng.\n\nBộ lịch của chúng ta cũng chưa hoàn hảo. Khoảng 3.000 năm nó lệch một ngày. Rồi sẽ có người phải sửa, nhưng chẳng việc gì phải vội."
+    }
+  },
+  "didYouKnow": {
+    "en": "The longest year in Roman history had 445 days. Julius Caesar stretched it to bring the calendar back in line with the seasons!",
+    "vi": "Năm dài nhất trong lịch sử La Mã có tới 445 ngày. Julius Caesar kéo dài nó để lịch khớp lại với các mùa!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "season",
+        "vi": "mùa"
+      },
+      "meaning": {
+        "en": "A part of the year, like spring or winter",
+        "vi": "Một phần của năm, như mùa xuân hay mùa đông"
+      }
+    },
+    {
+      "term": {
+        "en": "leap year",
+        "vi": "năm nhuận"
+      },
+      "meaning": {
+        "en": "A year with one extra day, February 29",
+        "vi": "Năm có thêm một ngày là 29 tháng 2"
+      }
+    },
+    {
+      "term": {
+        "en": "pope",
+        "vi": "giáo hoàng"
+      },
+      "meaning": {
+        "en": "The head of the Catholic Church",
+        "vi": "Người đứng đầu Giáo hội Công giáo"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where did the idea of a month come from?",
+        "vi": "Ý tưởng về một tháng đến từ đâu?"
+      },
+      "choices": [
+        {
+          "en": "The tides of the sea",
+          "vi": "Nước biển lên xuống"
+        },
+        {
+          "en": "The birds in the sky",
+          "vi": "Đàn chim bay về"
+        },
+        {
+          "en": "The Moon",
+          "vi": "Mặt Trăng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "From one full Moon to the next, 29 or 30 days go by.",
+        "vi": "Từ lần trăng tròn này đến lần sau là 29 hay 30 ngày."
+      }
+    },
+    {
+      "question": {
+        "en": "How many days did the longest Roman year have?",
+        "vi": "Năm dài nhất của người La Mã có bao nhiêu ngày?"
+      },
+      "choices": [
+        {
+          "en": "445",
+          "vi": "445"
+        },
+        {
+          "en": "366",
+          "vi": "366"
+        },
+        {
+          "en": "1,000",
+          "vi": "1.000"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "That was the year 46 BC. After it, years were normal again.",
+        "vi": "Đó là năm 46 trước Công nguyên. Sau đó, các năm lại bình thường."
+      }
+    }
+  ],
+  "related": [
+    "tet-lunar-calendar",
+    "how-maya-counted-time",
+    "why-we-have-seasons",
+    "how-clocks-began"
+  ],
+  "sources": [
+    {
+      "title": "Introduction to Calendars, U.S. Naval Observatory",
+      "url": "https://aa.usno.navy.mil/faq/calendars"
+    },
+    {
+      "title": "Gregorian calendar, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gregorian_calendar"
+    },
+    {
+      "title": "Julian calendar, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Julian_calendar"
+    },
+    {
+      "title": "Roman calendar, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Roman_calendar"
+    },
+    {
+      "title": "Adoption of the Gregorian calendar, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Adoption_of_the_Gregorian_calendar"
+    },
+    {
+      "title": "Calendar (New Style) Act 1750, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750"
+    },
+    {
+      "title": "Warren Field, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Warren_Field"
+    }
+  ]
+}

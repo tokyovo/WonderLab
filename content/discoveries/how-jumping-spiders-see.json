@@ -1,0 +1,204 @@
+{
+  "slug": "how-jumping-spiders-see",
+  "category": "nature",
+  "color": "sky",
+  "icon": "👀",
+  "title": {
+    "en": "How jumping spiders see the world",
+    "vi": "Nhện nhảy nhìn thế giới ra sao?"
+  },
+  "hook": {
+    "en": "Eight eyes look around at once. The two big ones in front work like tiny telescopes.",
+    "vi": "Tám con mắt cùng nhìn. Hai mắt to phía trước giống như ống nhòm tí hon."
+  },
+  "search": {
+    "en": [
+      "eye",
+      "eight eyes",
+      "leap",
+      "color vision",
+      "telescope",
+      "sleep",
+      "hunting"
+    ],
+    "vi": [
+      "mắt",
+      "tám mắt",
+      "rình mồi",
+      "thị lực",
+      "ống nhòm",
+      "giấc ngủ",
+      "săn mồi"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a furry brown jumping spider from the front, with two very large shiny eyes in the middle and smaller ones beside them.",
+      "vi": "Tranh vẽ một con nhện nhảy lông nâu nhìn từ phía trước, ở giữa có hai mắt rất to và bóng, bên cạnh là những mắt nhỏ hơn."
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Scientists let jumping spiders hunt under pure red light. What happened?",
+      "vi": "Các nhà khoa học cho nhện nhảy săn mồi dưới ánh sáng toàn màu đỏ. Chuyện gì xảy ra?"
+    },
+    "choices": [
+      {
+        "en": "They curled up and slept",
+        "vi": "Chúng cuộn chân lại ngủ"
+      },
+      {
+        "en": "Their jumps were too short",
+        "vi": "Chúng nhảy không tới nơi"
+      },
+      {
+        "en": "They ran away from the insects",
+        "vi": "Chúng bỏ chạy khỏi côn trùng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The spider's eye uses green light to tell how far away things are. In red light the picture was wrong, and so was the jump.",
+      "vi": "Mắt nhện dùng ánh sáng xanh lục để đoán xa gần. Dưới ánh đỏ, hình ảnh bị sai nên cú nhảy cũng sai."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A jumping spider does not wait in a web. It creeps up to a fly and jumps on it. For that, it needs very good eyes. It has eight!\n\nThe small eyes notice when something moves, even behind the spider. The two big front eyes see sharp pictures and colors.\n\nHow far should it jump? Its eyes tell it, but they need green light. When scientists used only red light, the spiders jumped too short.\n\nBefore each jump, the spider glues down a thread of silk. If it misses, it climbs back up.",
+      "explorer": "If you walk past a jumping spider, it may turn around and look at you. Few spiders do that. Most live in a world of touch and trembling threads, but this one hunts by sight.\n\nIts eight eyes share the work. Six smaller ones watch for movement and cover almost the whole circle around the animal. The two big eyes in front are built like little telescopes. They see fine details and color, but only in a small spot.\n\nThe big eyes cannot roll as ours do, because the lenses are fixed to the head. Instead, the spider moves the back of the eye. Tiny muscles swing the whole tube inside the head from side to side.\n\nThe eyes even measure distance. In a Japanese experiment, spiders hit their target under green light. Under red light, they landed about a tenth too short.",
+      "adult": "Jumping spiders make up the largest family of spiders, with more than 6,000 species, and have some of the best eyes among small animals without a backbone. They stalk their prey much as a cat does, and they judge each leap by sight.\n\nThree pairs of eyes do the guarding. They pick up movement at the sides and behind. As soon as something stirs, the spider turns its front pair toward it.\n\nThese two are long tubes with a lens at the front, a second lens deep inside and a narrow strip of light-sensing cells at the end. The picture is sharp but tiny. To see a whole object, the spider has to scan it piece by piece, moving the tubes with muscles inside its head.\n\nHow does it know the distance? In 2012, a Japanese team found an elegant answer. The cells lie in layers. Green light is in focus on one layer and blurred on the next, and the amount of blur depends on how far away the object is. Red light bends a little differently in a lens. If the spider relied on blur, red light ought to fool it, and it did: the jumps came out about ten percent too short.\n\nOne of these hunters, Adanson's house jumper, likes to live near people in warm countries. It is less than a centimeter long. If you see one on a wall, watch it look around.",
+      "deep_dive": "People judge distance mainly by comparing the pictures from two eyes, or by moving the head and watching how things shift. For a jumping spider's front eyes, neither works well. They sit very close together, they see only a few degrees at a time, and the hunter keeps still before it leaps.\n\nTakashi Nagata and his colleagues worked with Adanson's house jumper. In its front eyes the light-sensing cells form a staircase of four layers. The two deepest respond to green light. Because green comes into focus on only one of them, the other always gets a fuzzy picture. Something close to the spider looks fuzzier there than something far away. By comparing the two layers, a single eye can work out the distance without moving.\n\nThe test was clever. The team covered the neighboring front eyes, which could have helped, and watched the spiders leap in colored light. Under green light the jumps matched the distance. Under red light they reached about 90 percent of it, and making the red light six times brighter changed nothing. The size of the error fit the calculation based on the lens. Only four spiders were measured, but the result agrees with the theory.\n\nColor is another specialty. Most spiders see little beyond ultraviolet and green. Some jumping spiders also see red, orange and yellow, and they got there by different routes. American Habronattus spiders have a red filter in front of some cells. Australian peacock spiders use another type of light-sensing cell. In both groups, brightly colored males dance for the females.\n\nThe moving eye tubes also gave away a secret of the night. Freshly hatched spiders are nearly transparent, so researchers could film the tubes inside the head during rest. In 2022, a team led by Daniela Rößler reported that they start to move at regular intervals, while legs twitch and curl. It looks like the sleep phase in which people dream. Nobody can say whether spiders dream as well."
+    },
+    "vi": {
+      "kids": "Nhện nhảy không ngồi chờ trên mạng. Nó rón rén đến gần con ruồi rồi nhảy phốc lên. Muốn vậy, mắt phải thật tinh. Nó có tận tám mắt!\n\nNhững mắt nhỏ nhận ra khi có gì đó cử động, kể cả ở phía sau. Hai mắt to phía trước nhìn thấy hình rõ nét và màu sắc.\n\nPhải nhảy bao xa? Mắt sẽ cho nó biết, nhưng mắt cần có ánh sáng xanh lục. Khi các nhà khoa học chỉ bật đèn đỏ, nhện nhảy không tới nơi, thế là hụt.\n\nTrước mỗi cú nhảy, nhện dính sẵn một sợi tơ. Lỡ nhảy trượt, nó leo theo sợi tơ quay lại.",
+      "explorer": "Khi bạn đi ngang một con nhện nhảy, có thể nó sẽ xoay người lại nhìn bạn. Ít loài nhện làm thế. Phần lớn nhện sống nhờ xúc giác và những sợi tơ rung, còn loài này săn mồi bằng mắt.\n\nTám con mắt chia nhau công việc. Sáu mắt nhỏ canh chừng chuyển động và nhìn được gần như khắp xung quanh. Hai mắt to phía trước có cấu tạo như ống nhòm tí hon. Chúng thấy rõ chi tiết và màu sắc, nhưng chỉ trong một khoảng rất hẹp.\n\nMắt to không đảo qua đảo lại như mắt ta được, vì thủy tinh thể gắn chặt vào đầu. Thay vào đó, nhện di chuyển phần sau của mắt. Những cơ bé xíu đưa cả ống mắt trong đầu sang bên này, bên kia.\n\nMắt còn đo được khoảng cách. Trong một thí nghiệm ở Nhật Bản, nhện nhảy trúng đích dưới ánh sáng xanh lục. Dưới ánh sáng đỏ, chúng nhảy hụt mất khoảng một phần mười.",
+      "adult": "Nhện nhảy là họ nhện đông nhất, với hơn 6.000 loài, và có đôi mắt thuộc loại tinh nhất trong số động vật nhỏ không xương sống. Chúng rình mồi khá giống mèo và ước lượng từng cú nhảy bằng mắt.\n\nBa đôi mắt lo việc canh gác. Chúng phát hiện chuyển động ở hai bên và phía sau, nên hầu như không thứ gì lại gần mà không bị thấy. Hễ có gì động đậy, nhện liền xoay đôi mắt trước về phía ấy.\n\nHai mắt trước là hai ống dài, đầu ống có một thấu kính, sâu bên trong có thêm thấu kính nữa, cuối ống là một dải tế bào cảm nhận ánh sáng rất hẹp. Hình ảnh sắc nét nhưng nhỏ xíu. Muốn thấy trọn một vật, nhện phải quét từng phần bằng cách dùng cơ trong đầu để đưa ống mắt qua lại.\n\nLàm sao nó biết xa hay gần? Năm 2012, một nhóm nghiên cứu Nhật Bản tìm ra lời giải rất đẹp. Các tế bào xếp thành nhiều lớp. Ánh sáng xanh lục hội tụ rõ ở một lớp và bị nhòe ở lớp bên cạnh, nhòe nhiều hay ít là tùy vật ở gần hay xa. Ánh sáng đỏ đi qua thấu kính thì bị bẻ cong hơi khác. Nếu nhện dựa vào độ nhòe, ánh đỏ hẳn sẽ đánh lừa được nó. Đúng như vậy: các cú nhảy ngắn đi khoảng mười phần trăm.\n\nMột trong những thợ săn này, nhện nhảy Adanson, thích sống gần con người ở các xứ nóng. Nó dài chưa tới một xentimét. Nếu thấy một con trên tường, bạn cứ để yên và xem nó ngó nghiêng.",
+      "deep_dive": "Con người ước lượng khoảng cách chủ yếu nhờ so sánh hình ảnh từ hai mắt, hoặc cử động đầu rồi xem mọi vật xê dịch thế nào. Với đôi mắt trước của nhện nhảy, cả hai cách đều không ổn. Chúng nằm sát nhau, mỗi lần chỉ thấy một góc vài độ, mà kẻ đi săn thì phải đứng im trước khi nhảy.\n\nTakashi Nagata và đồng nghiệp nghiên cứu nhện nhảy Adanson. Trong mắt trước của nó, tế bào cảm nhận ánh sáng xếp thành bốn lớp như bậc thang. Hai lớp sâu nhất phản ứng với ánh sáng xanh lục. Vì màu xanh lục chỉ hội tụ rõ ở một lớp, lớp kia lúc nào cũng nhận được hình nhòe. Vật ở gần thì nhòe hơn vật ở xa. Nhờ so sánh hai lớp, chỉ một con mắt đứng yên cũng tính được khoảng cách.\n\nCách kiểm tra rất khéo. Nhóm che đôi mắt bên cạnh, vốn có thể giúp thêm, rồi quan sát nhện nhảy dưới ánh sáng màu. Dưới ánh xanh lục, cú nhảy khớp với khoảng cách. Dưới ánh đỏ, chúng chỉ đạt khoảng 90 phần trăm, và dù đèn đỏ sáng gấp sáu lần thì kết quả vẫn thế. Mức sai lệch khớp với tính toán dựa trên thấu kính. Tuy chỉ đo trên bốn con nhện, kết quả này phù hợp với lý thuyết.\n\nMàu sắc là một tài riêng khác. Phần lớn nhện hầu như chỉ thấy từ tử ngoại đến xanh lục. Một số nhện nhảy thấy cả đỏ, cam và vàng, và chúng đạt được điều đó bằng những con đường khác nhau. Nhện Habronattus ở châu Mỹ có tấm lọc đỏ nằm trước một số tế bào. Nhện công ở Úc lại có thêm một kiểu tế bào cảm nhận ánh sáng khác. Ở cả hai nhóm, con đực sặc sỡ múa trước mặt con cái.\n\nỐng mắt biết cử động còn để lộ một bí mật ban đêm. Nhện mới nở gần như trong suốt, nên người ta quay được phim ống mắt trong đầu khi nó nghỉ. Năm 2022, nhóm của Daniela Rößler công bố rằng cứ đều đặn từng quãng, ống mắt lại chuyển động, trong khi chân co lại và giật nhẹ. Trông rất giống giai đoạn ngủ mà con người hay nằm mơ. Nhện có mơ hay không thì chưa ai trả lời được."
+    }
+  },
+  "didYouKnow": {
+    "en": "Baby jumping spiders are almost see-through! Scientists filmed their eyes moving inside the head while they rested at night.",
+    "vi": "Nhện nhảy mới nở có thân gần như trong suốt! Các nhà khoa học đã quay được cảnh mắt chúng cử động trong đầu khi chúng nghỉ ban đêm."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "lens",
+        "vi": "thấu kính"
+      },
+      "meaning": {
+        "en": "A clear, curved piece that bends light to make a sharp picture.",
+        "vi": "Vật trong suốt, cong, bẻ hướng ánh sáng để tạo ra hình rõ nét."
+      }
+    },
+    {
+      "term": {
+        "en": "blurred",
+        "vi": "nhòe"
+      },
+      "meaning": {
+        "en": "Not sharp, like a photo of something that moved.",
+        "vi": "Không rõ nét, như tấm ảnh chụp vật đang cử động."
+      }
+    },
+    {
+      "term": {
+        "en": "prey",
+        "vi": "con mồi"
+      },
+      "meaning": {
+        "en": "An animal that is hunted and eaten by another animal.",
+        "vi": "Con vật bị con khác săn bắt và ăn thịt."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the small eyes of a jumping spider do?",
+        "vi": "Những mắt nhỏ của nhện nhảy làm việc gì?"
+      },
+      "choices": [
+        {
+          "en": "They notice movement",
+          "vi": "Nhận ra chuyển động"
+        },
+        {
+          "en": "They light up the dark",
+          "vi": "Chiếu sáng trong đêm"
+        },
+        {
+          "en": "They smell food",
+          "vi": "Ngửi mùi thức ăn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They watch the sides and the back, so hardly anything can sneak up.",
+        "vi": "Chúng canh hai bên và phía sau nên khó con gì lẻn tới được."
+      }
+    },
+    {
+      "question": {
+        "en": "What does the spider do just before it jumps?",
+        "vi": "Ngay trước khi nhảy, nhện làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It closes all its eyes at once",
+          "vi": "Nhắm hết các mắt cùng một lúc"
+        },
+        {
+          "en": "It calls the other spiders",
+          "vi": "Gọi các con nhện khác tới"
+        },
+        {
+          "en": "It glues down a silk thread",
+          "vi": "Dính sẵn một sợi tơ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The thread is its safety line. If it misses, it climbs back up.",
+        "vi": "Sợi tơ là dây an toàn. Nhảy trượt thì nó leo trở lại."
+      }
+    }
+  ],
+  "related": [
+    "how-your-eyes-see",
+    "how-spiders-make-silk",
+    "how-trapdoor-spiders-ambush",
+    "how-3d-vision-works"
+  ],
+  "sources": [
+    {
+      "title": "Science: Depth perception from image defocus in a jumping spider",
+      "url": "https://ir.soken.ac.jp/record/4203/files/469.full.pdf"
+    },
+    {
+      "title": "PNAS: An REM sleep-like state in jumping spiders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9388130/"
+    },
+    {
+      "title": "National Geographic: Jumping spiders use blurry vision to judge distance",
+      "url": "https://www.nationalgeographic.com/science/article/jumping-spiders-use-blurry-vision-to-judge-distance"
+    },
+    {
+      "title": "University of Cincinnati: What jumping spiders tell us about color",
+      "url": "https://www.uc.edu/news/articles/2024/05/n21255053.html"
+    },
+    {
+      "title": "UC Magazine: Tiny dancers",
+      "url": "https://magazine.uc.edu/editors_picks/recent_features/tinydancers.html"
+    },
+    {
+      "title": "Wikipedia: Jumping spider",
+      "url": "https://en.wikipedia.org/wiki/Jumping_spider"
+    },
+    {
+      "title": "Wikipedia: Hasarius adansoni",
+      "url": "https://en.wikipedia.org/wiki/Hasarius_adansoni"
+    }
+  ]
+}

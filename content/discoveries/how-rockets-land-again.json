@@ -4,7 +4,7 @@
   "color": "ember",
   "icon": "🚀",
   "title": {
-    "en": "How Do Rockets Land Again?",
+    "en": "How do rockets land again?",
     "vi": "Tên lửa quay về hạ cánh thế nào?"
   },
   "hook": {
@@ -68,9 +68,9 @@
   },
   "body": {
     "en": {
-      "kids": "The big lower part of a rocket is called the booster. It pushes the rocket up, then lets go.\n\nSome boosters fly home! They fall tail first. The air slows them down. Small fins help them steer. Near the ground, an engine fires and brakes.\n\nBut the engine is very strong. If the booster stops too early, it flies up again! So it must stop just when it touches the ground.\n\nJust before that, it folds out its legs. Then it stands there, a bit sooty. Later it can fly once more.",
+      "kids": "The big lower part of a rocket is called the booster. It pushes the rocket up, then lets go.\n\nSome boosters fly home! They fall tail first. The air slows them down. Small fins help them steer. Near the ground, an engine fires and brakes.\n\nBut the engine is very strong. If the booster stops too early, it flies up again! So it must stop just when it touches the ground.\n\nJust before that, it folds out its legs. Then it stands there, a bit sooty. Later it can fly again.",
       "explorer": "A rocket needs most of its power at the start. When the big booster is nearly empty, it drops off, and a smaller part flies on into orbit. For a long time, boosters simply fell into the sea.\n\nThe Falcon 9 booster comes back in steps. First it turns around. Then some engines fire to slow it, so that it does not get too hot in the thicker air. After that, the air does most of the braking. Fins that look like waffles steer it. The last step is the landing burn.\n\nThis step is tricky. A Falcon 9 cannot hover, because even one engine at its lowest power is too strong for the light, empty booster. It has to reach zero speed at exactly zero height.\n\nThe first one landed on December 21, 2015. By 2026, one single booster had flown 37 times.",
-      "adult": "SpaceX first tried parachutes. It did not work: the boosters broke up in the heat before the parachutes could open. So the engineers turned to an idea that sounds odd, which is to carry fuel all the way up just to brake on the way down.\n\nIt costs something. A Falcon 9 that saves fuel and carries legs for landing can lift about 30 percent less. But the booster is by far the most expensive part of a rocket, so it can pay to give up some cargo and get the booster back.\n\nIt took many failures to get there. Four boosters were destroyed trying to land on a ship at sea before one stood upright in April 2016. Landing on solid ground had worked a few months earlier, in December 2015. Another company, Blue Origin, had landed its New Shepard in November 2015, but that rocket only hops to the edge of space and does not reach orbit. In November 2025 it also landed the booster of New Glenn, a rocket that does.\n\nNow the idea is spreading. In August 2026, the Chinese company LandSpace landed a booster 390 kilometers from its launch site. On December 22, 2026, SpaceX completed a test in which both halves of its giant Starship came back to the launch tower. The booster had returned minutes after launch, the upper part after about 22 hours. Metal arms caught them both.",
+      "adult": "SpaceX first tried parachutes. That did not work: the boosters broke up in the heat before the parachutes could open. So the engineers turned to an idea that sounds odd, which is to carry fuel all the way up just to brake on the way down.\n\nIt costs something. A Falcon 9 that saves fuel and carries legs for landing can lift about 30 percent less. But the booster is by far the most expensive part of a rocket, so it can pay to give up some cargo and get the booster back.\n\nIt took many failures to get there. Four boosters were destroyed trying to land on a ship at sea before one stood upright in April 2016. Landing on solid ground had worked a few months earlier, in December 2015. Another company, Blue Origin, had landed its New Shepard in November 2015, but that rocket only hops to the edge of space and does not reach orbit. In November 2025 it also landed the booster of New Glenn, a rocket that does.\n\nNow the idea is spreading. In August 2026, the Chinese company LandSpace landed a booster 390 kilometers from its launch site. On December 22, 2026, SpaceX completed a test in which both halves of its giant Starship came back to the launch tower. The booster had returned minutes after launch, the upper part after about 22 hours. Metal arms caught them both.",
       "deep_dive": "Lars Blackmore, who worked on these landings at SpaceX, once described what makes them so hard. A bullet hits its target because it is fast and heavy for its size. An airplane is pushed around by wind, but has wings to correct its path. A rocket coming down upright has neither advantage.\n\nMost of its energy is taken away by the air. The braking force can reach six times normal gravity. Meanwhile, winds push the booster off course, so it keeps correcting: with an engine burn high up, with fins in the air and with the last burn near the ground. On a ship at sea, it should come down within 10 meters of the target. On land, 30 meters will do.\n\nDuring the last burn, the computer must find a path that ends at the right place, upright and at zero speed. It has a fraction of a second. If it finds no path, the booster crashes. If it finds a wasteful one, the fuel may run out, with the same result. Mathematicians helped here. They found a way to rewrite the problem so that a computer can be sure of finding the best answer in time.\n\nStopping too high is no better than stopping too late. An empty Falcon 9 booster weighs so little that a single engine at its lowest power still pushes it upward. Then the only choice is to switch off and fall. Hovering would not be clever anyway, since every second of it burns fuel for nothing.\n\nThe dream is older than SpaceX. In August 1993, a test rocket called DC-X rose, moved and came down on its own flame during a flight of 59 seconds. It never went to space.\n\nCould the same trick work on Mars? Partly. The air there is about a hundred times thinner and brakes far less. And there is no GPS to tell a rocket where it is. It would have to look down and compare the ground with a map."
     },
     "vi": {
@@ -169,10 +169,10 @@
     }
   ],
   "related": [
-    "how-do-rockets-launch",
-    "how-satellites-stay-up",
+    "how-ion-engines-work",
     "what-is-space-junk",
-    "how-ion-engines-work"
+    "how-do-rockets-launch",
+    "how-jet-engines-work"
   ],
   "sources": [
     {

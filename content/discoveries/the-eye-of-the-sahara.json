@@ -1,0 +1,197 @@
+{
+  "slug": "the-eye-of-the-sahara",
+  "category": "strange",
+  "color": "ember",
+  "icon": "👁️",
+  "title": {
+    "en": "The Eye of the Sahara",
+    "vi": "Con mắt của sa mạc Sahara"
+  },
+  "hook": {
+    "en": "A giant eye seems to stare up out of the desert. What is it?",
+    "vi": "Một con mắt khổng lồ như đang ngước lên từ sa mạc. Đó là gì?"
+  },
+  "search": {
+    "en": [
+      "Mauritania",
+      "Richat",
+      "desert",
+      "rock rings",
+      "astronauts",
+      "crater"
+    ],
+    "vi": [
+      "Mauritania",
+      "Richat",
+      "vòng tròn đá",
+      "phi hành gia",
+      "ảnh vệ tinh",
+      "địa chất"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A huge set of rock rings, one inside the other, seen from space, with orange desert sand on one side and a dark plateau on the other",
+      "vi": "Những vòng đá khổng lồ lồng vào nhau nhìn từ vũ trụ, một bên là cát sa mạc màu cam, bên kia là cao nguyên sẫm màu"
+    },
+    "credit": "NASA / Luke Delaney",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss075e0275000"
+  },
+  "guess": {
+    "question": {
+      "en": "What made the giant rings in the desert?",
+      "vi": "Điều gì tạo ra những vòng tròn khổng lồ giữa sa mạc?"
+    },
+    "choices": [
+      {
+        "en": "A meteorite that crashed here",
+        "vi": "Thiên thạch từng rơi xuống đây"
+      },
+      {
+        "en": "A hill that was worn away",
+        "vi": "Một quả đồi bị bào mòn"
+      },
+      {
+        "en": "A city that sank in the sand",
+        "vi": "Một thành phố bị cát vùi lấp"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Rock was pushed up from below into a dome. Wind and water wore it down, and the layers show as rings.",
+      "vi": "Đá bị đẩy từ dưới lên thành hình vòm. Gió và nước bào mòn dần, để lộ các lớp đá thành vòng tròn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "In the Sahara Desert there is a giant eye. It is so big that you can only see all of it from high above. Astronauts know it well!\n\nThe eye is made of rock. Long ago, hot melted rock from deep in the Earth pushed the ground up into a round hill. Wind and water wore the top away.\n\nWhat happens when you cut the top off an onion? You see rings! It's the same with the eye. The rings are layers of rock.",
+      "explorer": "In Mauritania, in the west of the Sahara, lie rings of rock, one inside the other. The whole thing is about 40 kilometers across. If you stood in the middle, you would hardly notice. From space, though, it looks like an eye.\n\nFor a long time, many people believed that a meteorite had struck here. But researchers found no trace of an impact. Instead, melted rock pushed up from below about 100 million years ago and bent the layers into a dome.\n\nWind and water have been wearing the dome down ever since. Hard layers remained as ridges, and soft ones became valleys. That's why you see rings. The oldest rocks lie right in the middle, because there the dome was lifted the highest.",
+      "adult": "Round holes in the ground quickly make us think of an impact from space. That's what happened with the Richat Structure in Mauritania, too, better known as the Eye of the Sahara. When astronauts photographed it from Gemini 4 in 1965, the caption called it a crater.\n\nThere even seemed to be proof. Samples were said to contain coesite, a mineral that forms under enormous pressure, for example when a meteorite strikes. But a new analysis in 1969 showed that someone had mixed it up with barite, a very ordinary mineral. Other traces of an impact were missing as well.\n\nToday the Eye is considered a worn-down dome. About 100 million years ago, magma rose from below and pushed up the layers of rock above it. Over time, wind and water took off the top. What is left is like an onion that has been cut across: the oldest layers in the middle, younger ones farther out. Hard quartzite stands as ridges, while softer rock has been cleared out between them.\n\nThe rings measure about 40 kilometers across. Anyone standing inside sees only ridges and stony plains. It takes distance to recognize the shape. For astronauts, it has been a welcome landmark in the wide desert since the early days of space travel.",
+      "deep_dive": "The Eye of the Sahara is a good example of how a scientific error gets corrected. In the middle of the 20th century, several circular shapes were known in the Mauritanian desert. Two of them really are impact craters, so it seemed natural to count the biggest one among them, too. When coesite was reported from its rocks, a mineral typical of extreme pressure, the case looked closed.\n\nBut something didn't fit. When a meteorite strikes, it shatters and shocks the rock in ways that can still be seen under the microscope much later. Researchers searched for such traces in the 1960s and found nothing convincing. In 1969, it turned out that the supposed coesite was barite.\n\nThe better explanation came from below. In the ground there are ring-shaped bodies of gabbro, a dark rock formed from magma, along with other unusual volcanic rocks. They're around 100 million years old, from the time of the dinosaurs. Measurements of gravity and magnetism suggest that a large body of cooled magma lies deep under the Eye. As it rose, it bulged up the layers above it.\n\nThen hot water got to work. It streamed through the cracks, dissolved rock beneath the center, and let the roof of the cavities fall in. In the middle there is still a field of rubble, cemented together with silica and in places at least 40 meters thick. Erosion took care of the rest and carved the dome into rings.\n\nPeople, too, have left traces. In the dry valleys of the outer ring lie large numbers of stone tools, among them hand axes from the Old Stone Age. Quartzite, their raw material, was right on the doorstep. Deposits with freshwater fossils show that the Sahara was wetter here thousands of years ago.\n\nOn the internet, the rings are sometimes sold as the sunken city of Atlantis. Yet they're natural and a hundred million years old, and Plato's city is, according to most experts, an invented story. In 2022, geologists chose the Eye as one of the first 100 geological heritage sites in the world."
+    },
+    "vi": {
+      "kids": "Giữa sa mạc Sahara có một con mắt khổng lồ. Nó to đến nỗi phải ở thật cao mới nhìn thấy hết. Các phi hành gia quen mặt nó lắm!\n\nCon mắt ấy làm bằng đá. Ngày xửa ngày xưa, đá nóng chảy từ sâu trong lòng Trái Đất đẩy mặt đất phồng lên thành quả đồi tròn. Rồi gió và nước bào mòn mất phần đỉnh.\n\nNếu cắt ngang củ hành thì bạn thấy gì? Những vòng tròn! Con mắt này cũng vậy. Mỗi vòng tròn là một lớp đá.",
+      "explorer": "Ở Mauritania, phía tây sa mạc Sahara, có những vòng đá lồng vào nhau. Cả vùng rộng khoảng 40 kilômét. Nếu đứng ngay chính giữa, bạn khó mà nhận ra. Nhưng nhìn từ vũ trụ, nó giống hệt một con mắt.\n\nSuốt một thời gian dài, nhiều người tin rằng thiên thạch từng rơi xuống đây. Nhưng các nhà nghiên cứu không tìm thấy dấu vết va chạm nào. Thực ra, khoảng 100 triệu năm trước, đá nóng chảy từ bên dưới đẩy lên, uốn cong các lớp đá thành hình vòm.\n\nTừ đó đến nay, gió và nước cứ bào mòn dần mái vòm ấy. Lớp đá cứng còn lại thành những gờ cao, lớp mềm thành thung lũng. Vì thế ta thấy các vòng tròn. Đá già nhất nằm ngay ở giữa, vì chỗ đó được nâng lên cao nhất.",
+      "adult": "Thấy một vùng tròn trên mặt đất, ta dễ nghĩ ngay đến một vụ va chạm từ vũ trụ. Cấu trúc Richat ở Mauritania, nổi tiếng với tên gọi Con mắt của sa mạc Sahara, cũng từng bị hiểu như thế. Khi phi hành gia trên tàu Gemini 4 chụp ảnh nó vào năm 1965, chú thích ảnh gọi đó là một miệng hố.\n\nThậm chí dường như đã có cả bằng chứng. Người ta nói mẫu đá ở đây chứa coesit, khoáng vật hình thành dưới áp suất cực lớn, chẳng hạn khi thiên thạch lao xuống. Nhưng lần phân tích lại năm 1969 cho thấy ai đó đã nhầm nó với barit, một khoáng vật khá bình thường. Những dấu vết va chạm khác cũng không thấy đâu.\n\nNgày nay, Con mắt được xem là một vòm đá bị bào mòn. Khoảng 100 triệu năm trước, magma từ dưới sâu dâng lên và đẩy các lớp đá phía trên phồng lên. Theo thời gian, gió và nước gọt mất phần đỉnh. Thứ còn lại giống như củ hành bị cắt ngang: lớp già nhất ở giữa, càng ra ngoài càng trẻ. Đá quartzit cứng nhô lên thành gờ, còn đá mềm hơn ở giữa các gờ thì bị khoét đi.\n\nCác vòng đá có đường kính khoảng 40 kilômét. Người đứng bên trong chỉ thấy những dải gờ và bãi đá. Phải lùi thật xa mới nhận ra hình dạng. Với phi hành gia, đây là cột mốc quen thuộc giữa sa mạc mênh mông từ những ngày đầu của ngành du hành vũ trụ.",
+      "deep_dive": "Con mắt của sa mạc Sahara là ví dụ hay về cách khoa học sửa một sai lầm. Vào giữa thế kỷ 20, người ta biết ở sa mạc Mauritania có vài hình tròn lớn. Hai trong số đó đúng là hố va chạm thiên thạch, nên việc xếp cả hình lớn nhất vào cùng nhóm nghe rất tự nhiên. Khi có báo cáo rằng trong đá ở đây có coesit, khoáng vật đặc trưng của áp suất cực lớn, mọi chuyện tưởng như đã rõ.\n\nNhưng có điều gì đó không khớp. Khi thiên thạch lao xuống, nó làm đá vỡ và biến dạng theo những kiểu mà rất lâu sau vẫn thấy được dưới kính hiển vi. Các nhà nghiên cứu đã tìm những dấu vết ấy trong thập niên 1960 mà không thấy gì thuyết phục. Đến năm 1969, hóa ra thứ tưởng là coesit lại là barit.\n\nLời giải thích tốt hơn nằm bên dưới. Trong lòng đất có những khối đá hình vành khuyên bằng gabbro, loại đá sẫm màu hình thành từ magma, cùng nhiều loại đá núi lửa hiếm gặp khác. Chúng khoảng 100 triệu năm tuổi, tức là từ thời khủng long. Các phép đo trọng lực và từ trường gợi ý rằng sâu dưới Con mắt có một khối magma lớn đã nguội. Khi dâng lên, nó làm các lớp đá phía trên phồng ra.\n\nRồi đến lượt nước nóng ra tay. Nước len qua các khe nứt, hòa tan đá bên dưới phần trung tâm, khiến trần của những hốc rỗng sập xuống. Ở giữa ngày nay vẫn còn một bãi đá vụn được silica gắn chặt lại, có chỗ dày ít nhất 40 mét. Phần còn lại do xói mòn đảm nhận, gọt mái vòm thành những vòng tròn.\n\nCon người cũng để lại dấu vết. Trong các thung lũng khô ở vòng ngoài có rất nhiều công cụ đá, trong đó có rìu tay từ thời đồ đá cũ. Nguyên liệu làm ra chúng là quartzit thì có sẵn ngay tại chỗ. Những lớp trầm tích chứa hóa thạch nước ngọt cho thấy hàng nghìn năm trước, vùng Sahara này ẩm ướt hơn nhiều.\n\nTrên mạng, đôi khi người ta quảng bá những vòng đá này là thành phố Atlantis bị chìm. Thế nhưng chúng là sản phẩm của tự nhiên, đã cả trăm triệu năm tuổi, còn thành phố của Plato thì theo phần lớn chuyên gia chỉ là chuyện hư cấu. Năm 2022, giới địa chất chọn Con mắt vào danh sách 100 di sản địa chất đầu tiên của thế giới."
+    }
+  },
+  "didYouKnow": {
+    "en": "Stone Age people made tools here. Many stone tools were found around the outer ring of the Eye.",
+    "vi": "Người thời đồ đá từng chế tác công cụ ở đây. Ở vòng ngoài của Con mắt, người ta đã tìm thấy rất nhiều công cụ đá."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "dome",
+        "vi": "hình vòm"
+      },
+      "meaning": {
+        "en": "A round shape that bulges up like half a ball.",
+        "vi": "Hình tròn phồng lên như nửa quả bóng."
+      }
+    },
+    {
+      "term": {
+        "en": "erosion",
+        "vi": "xói mòn"
+      },
+      "meaning": {
+        "en": "When wind and water slowly carry rock away.",
+        "vi": "Khi gió và nước dần dần cuốn đá đi."
+      }
+    },
+    {
+      "term": {
+        "en": "layer",
+        "vi": "lớp"
+      },
+      "meaning": {
+        "en": "One of several sheets that lie on top of each other.",
+        "vi": "Một trong nhiều tấm xếp chồng lên nhau."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What are the rings of the Eye?",
+        "vi": "Những vòng tròn của Con mắt là gì?"
+      },
+      "choices": [
+        {
+          "en": "Layers of rock",
+          "vi": "Các lớp đá"
+        },
+        {
+          "en": "Old stone walls",
+          "vi": "Tường đá cổ"
+        },
+        {
+          "en": "Tracks of camels",
+          "vi": "Vết chân lạc đà"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The hill was worn away, and now you see its layers from above, like a cut onion.",
+        "vi": "Quả đồi bị bào mòn, giờ nhìn từ trên cao ta thấy các lớp của nó, như củ hành cắt ngang."
+      }
+    },
+    {
+      "question": {
+        "en": "Who can see the whole Eye at once?",
+        "vi": "Ai có thể thấy trọn Con mắt cùng một lúc?"
+      },
+      "choices": [
+        {
+          "en": "Camel riders inside it",
+          "vi": "Người cưỡi lạc đà bên trong"
+        },
+        {
+          "en": "Divers in the sea",
+          "vi": "Thợ lặn dưới biển"
+        },
+        {
+          "en": "Astronauts in space",
+          "vi": "Phi hành gia trong vũ trụ"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It is so big that you need to be very high up.",
+        "vi": "Nó to đến nỗi phải ở thật cao mới thấy hết."
+      }
+    }
+  ],
+  "related": [
+    "how-the-sahara-was-green",
+    "how-sand-dunes-march",
+    "the-moeraki-boulders",
+    "biggest-meteorite-on-earth"
+  ],
+  "sources": [
+    {
+      "title": "International Union of Geological Sciences: Richat Structure",
+      "url": "https://www.iugs-geoheritage.org/geoheritage_sites/richat-structure/"
+    },
+    {
+      "title": "NASA: The Eye of the Sahara from the Space Station (2026)",
+      "url": "https://images.nasa.gov/details/iss075e0275000"
+    },
+    {
+      "title": "NASA: Photo from Gemini 4 (1965)",
+      "url": "https://images.nasa.gov/details/s65-34670"
+    },
+    {
+      "title": "Wikipedia: Richat Structure",
+      "url": "https://en.wikipedia.org/wiki/Richat_Structure"
+    },
+    {
+      "title": "Wikipedia: Temimichat Crater",
+      "url": "https://en.wikipedia.org/wiki/Temimichat_Crater"
+    }
+  ]
+}

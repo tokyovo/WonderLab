@@ -4,7 +4,7 @@
   "color": "forest",
   "icon": "⚙️",
   "title": {
-    "en": "How Do Gears Work?",
+    "en": "How do gears work?",
     "vi": "Bánh răng hoạt động thế nào?"
   },
   "hook": {
@@ -65,7 +65,7 @@
   "body": {
     "en": {
       "kids": "A gear is a wheel with teeth. Put two gears side by side, and their teeth fit together. Turn one, and the other must turn too!\n\nBut look closely. They turn in opposite directions. And if one gear is small, it has to spin faster to keep up with the big one.\n\nSome tiny insects have gears as well! A baby planthopper has little teeth on its back legs. They hook together when it jumps. That way both legs kick at the same moment, and it doesn't spin around.",
-      "explorer": "A gear is a wheel with teeth. When the teeth of two gears fit together, one gear can turn the other without slipping. The two always turn in opposite directions.\n\nCount the teeth and you know what happens. A gear with 24 teeth turns one with 12. While the big one goes around once, the small one goes around twice. So gears can make things faster. The other way around, a small gear turning a big one makes things slower, but stronger. On a bicycle, a chain links the toothed wheels, but the idea is the same.\n\nFor a long time everyone thought that only people made gears. Then, in 2013, scientists in Cambridge filmed a young insect called Issus. It lives in gardens in Europe. At the top of its back legs sit two curved strips with teeth. They lock together before a jump, so both legs kick at almost exactly the same time. When Issus grows up, it loses its gears.",
+      "explorer": "A gear is a wheel with teeth. When the teeth of two gears fit together, one gear can turn the other without slipping. The two always turn in opposite directions.\n\nCount the teeth and you know what happens. A gear with 24 teeth turns one with 12. While the big one goes around once, the small one goes around twice. So gears can make things faster. The other way around, a small gear turning a big one makes things slower, but stronger. On a bicycle, a chain links the toothed wheels, but the idea is the same.\n\nFor a long time everyone thought that only people made gears. Then, in 2013, scientists in Cambridge filmed a young insect called Issus. It lives in gardens in Europe. Two curved strips with teeth sit at the top of its back legs. They lock together before a jump, so both legs kick at almost exactly the same time. When Issus grows up, it loses its gears.",
       "adult": "Gears do three jobs. They pass on movement without slipping, they reverse its direction, and they trade speed for turning force. If a gear with 12 teeth drives one with 24, the large one turns half as fast but with twice the force, apart from losses. This is why cars start in a low gear, and why cyclists choose one for a hill.\n\nPeople have built gears for well over two thousand years. The oldest that survive come from China and date from the 4th century BC. A clock in Salisbury Cathedral in England, thought to date from about 1386, is often called the oldest geared clock that still works.\n\nYet evolution was there first. In 2013 zoologists at the University of Cambridge described working gears in the nymphs, or young, of Issus, a small planthopper found in European gardens. At the top of each hind leg is a curved strip of teeth. Before a jump the two strips lock together. The legs then move within 30 millionths of a second of each other.\n\nThe insect needs that precision. If one leg pushed off a little earlier, the animal would spin out of control. Nerves alone could not manage it, because a nerve signal lasts far longer than that. So the skeleton solves the problem.\n\nAdults have no gears. Perhaps this is because a broken tooth could no longer be replaced after the last molt. The researchers do not know for sure.",
       "deep_dive": "Two gears that mesh must have teeth of the same size, so the number of teeth sets the ratio. A chain of such pairs can turn one steady movement into many different ones, and that is the secret of a mechanical clock. It is also the secret of the most puzzling machine from the ancient world.\n\nIn 1901 divers recovered a corroded lump of bronze from a shipwreck near the Greek island of Antikythera. X-ray images later showed what was inside: 30 gears are still visible. Someone turned a crank by hand, and pointers showed the positions of the Sun and the Moon and predicted eclipses. It is often called the oldest known analog computer. Its exact age is debated, but most estimates fall in the 2nd century BC or close to it.\n\nHow well did it run? In 2025 researchers from Argentina simulated its triangular teeth, including the small errors of a handmade device. In their model the gears jammed or slipped apart after about four months of dates. Perhaps it was a fancy toy. The researchers think it more likely that 2,000 years of corrosion have bent the parts, so that today's measurements mislead us.\n\nThe shape of a tooth matters a great deal. Modern teeth usually have curved sides, so that the wheels turn each other evenly. In Issus each tooth has a rounded corner at its base, as in human-made gears, which helps to keep it from breaking off. But the insect's gears hardly carry any power. They only keep the two legs in step.\n\nOther animals have parts that look like gears, such as the jagged shell of the cogwheel turtle. Those are only ornaments. Issus was the first creature in which gears were seen to work."
     },
@@ -87,8 +87,8 @@
         "vi": "bánh răng"
       },
       "meaning": {
-        "en": "a wheel with teeth that fit into the teeth of another wheel",
-        "vi": "bánh xe có răng khớp với răng của bánh khác"
+        "en": "A wheel with teeth that fit into the teeth of another wheel",
+        "vi": "Bánh xe có răng khớp với răng của bánh khác"
       }
     },
     {
@@ -97,8 +97,8 @@
         "vi": "con non (thiếu trùng)"
       },
       "meaning": {
-        "en": "a young insect that already looks a bit like the adult",
-        "vi": "côn trùng còn non, trông đã hơi giống con trưởng thành"
+        "en": "A young insect that already looks a bit like the adult",
+        "vi": "Côn trùng còn non, trông đã hơi giống con trưởng thành"
       }
     },
     {
@@ -107,8 +107,8 @@
         "vi": "lột xác"
       },
       "meaning": {
-        "en": "to shed the old skin in order to grow",
-        "vi": "bỏ lớp vỏ cũ để lớn lên"
+        "en": "To shed the old skin in order to grow",
+        "vi": "Bỏ lớp vỏ cũ để lớn lên"
       }
     }
   ],
@@ -165,10 +165,10 @@
     }
   ],
   "related": [
-    "how-levers-lift",
+    "the-antikythera-machine",
     "how-bicycles-balance",
-    "how-pendulums-keep-time",
-    "how-screws-hold"
+    "how-screws-hold",
+    "how-levers-lift"
   ],
   "sources": [
     {

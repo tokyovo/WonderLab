@@ -4,16 +4,16 @@
   "color": "ember",
   "icon": "☕",
   "title": {
-    "en": "How Does a Flask Keep Tea Hot?",
+    "en": "How does a thermos keep tea hot?",
     "vi": "Phích nước giữ nóng bằng cách nào?"
   },
   "hook": {
-    "en": "The flask was invented to keep things terribly cold, not hot!",
+    "en": "The thermos was invented to keep things terribly cold, not hot!",
     "vi": "Chiếc phích được phát minh ra để giữ thật lạnh, chứ không phải để giữ nóng!"
   },
   "search": {
     "en": [
-      "thermos",
+      "flask",
       "hot drink",
       "tea",
       "soup",
@@ -32,13 +32,13 @@
   "picture": {
     "kind": "drawing",
     "alt": {
-      "en": "Drawing of a flask cut open. Dark empty space lies between two walls, and yellow arrows show heat bouncing back into the tea",
+      "en": "Drawing of a thermos cut open. Dark empty space lies between two walls, and yellow arrows show heat bouncing back into the tea",
       "vi": "Hình vẽ chiếc phích được cắt đôi. Giữa hai lớp vỏ là khoảng trống sẫm màu, mũi tên vàng cho thấy nhiệt dội trở lại nước trà"
     }
   },
   "guess": {
     "question": {
-      "en": "A flask has two walls. What is between them?",
+      "en": "A thermos has two walls. What is between them?",
       "vi": "Phích nước có hai lớp vỏ. Giữa hai lớp ấy có gì?"
     },
     "choices": [
@@ -63,26 +63,26 @@
   },
   "body": {
     "en": {
-      "kids": "It is cold outside, but the tea in the flask is still hot. How?\n\nA flask is really two bottles, one inside the other. Between them there is almost nothing, not even air! Heat likes to travel from thing to thing. But where there is nothing, it gets stuck.\n\nThe walls are shiny like a mirror. They throw some of the heat back to the tea.\n\nA little warmth still sneaks out, mostly at the top by the lid.\n\nThe same trick keeps cold drinks cold. Let a grown-up pour hot tea!",
-      "explorer": "Heat has three ways to travel. It can pass from one thing to the next, like from hot soup into a spoon. It can ride along with moving air or water. And it can fly as invisible rays, like the warmth of a fire on your face.\n\nA flask blocks all three. It has two walls, and the air between them has been sucked out. So there is almost nothing left that could pass the heat on or carry it along. Rays can cross empty space, but the walls are shiny and send most of them back.\n\nOne weak spot remains: the neck. There the two walls meet, and the lid sits on top. Most of the heat escapes there.\n\nThe flask does not know what is hot and what is cold. It just makes it hard for heat to move, in either direction. That is why it keeps lemonade cool in summer too.",
-      "adult": "The flask was not made for coffee. James Dewar, a Scottish chemist in London, was working with gases so cold that they turned liquid. Making them was very expensive, and they boiled away almost at once. He needed a vessel that kept the warmth of the room out. On Christmas Day 1892 he showed his solution at the Royal Institution: two glass bottles, one inside the other, with the air between them pumped out.\n\nHe never patented it. According to the Royal Institution, he had fallen out with Alfred Nobel over another patent before that. Reinhold Burger and Albert Aschenbrenner, who blew glass in Germany, saw that the thing would be useful in any household. They made it sturdier, and in 1904 the name Thermos was registered. Dewar went to court and lost. He is recognized as the inventor, but he earned nothing from the bottle.\n\nFor decades the inside was made of thin glass with a silvery coating. In 1978 a Japanese company brought out a vacuum bottle made of stainless steel, the kind many people carry today.\n\nNo flask holds heat forever. It leaves slowly, mainly through the neck and the lid.",
+      "kids": "It is cold outside, but the tea in the thermos is still hot. How?\n\nA thermos is really two bottles, one inside the other. Between them there is almost nothing, not even air! Heat likes to travel from thing to thing. But where there is nothing, it gets stuck.\n\nThe walls are shiny like a mirror. They throw some of the heat back to the tea.\n\nA little warmth still sneaks out, mostly at the top by the lid.\n\nThe same trick keeps cold drinks cold. Let a grown-up pour hot tea!",
+      "explorer": "Heat has three ways to travel. It can pass from one thing to the next, like from hot soup into a spoon. It can ride along with moving air or water. And it can fly as invisible rays, like the warmth of a fire on your face.\n\nA thermos blocks all three. It has two walls, and the air between them has been sucked out. So there is almost nothing left that could pass the heat on or carry it along. Rays can cross empty space, but the walls are shiny and send most of them back.\n\nOne weak spot remains: the neck. There the two walls meet, and the lid sits on top. Most of the heat escapes there.\n\nThe thermos does not know what is hot and what is cold. It just makes it hard for heat to move, in either direction. That is why it keeps lemonade cool in summer too.",
+      "adult": "The thermos was not made for coffee. James Dewar, a Scottish chemist in London, was working with gases so cold that they turned liquid. Making them was very expensive, and they boiled away almost at once. He needed a vessel that kept the warmth of the room out. On Christmas Day 1892 he showed his solution at the Royal Institution: two glass bottles, one inside the other, with the air between them pumped out.\n\nHe never patented it. According to the Royal Institution, he had fallen out with Alfred Nobel over another patent before that. Reinhold Burger and Albert Aschenbrenner, who blew glass in Germany, saw that the thing would be useful in any household. They made it sturdier, and in 1904 the name Thermos was registered. Dewar went to court and lost. He is recognized as the inventor, but he earned nothing from the bottle.\n\nFor decades the inside was made of thin glass with a silvery coating. In 1978 a Japanese company brought out a vacuum bottle made of stainless steel, the kind many people carry today.\n\nNo thermos holds heat forever. It leaves slowly, mainly through the neck and the lid.",
       "deep_dive": "Heat moves by conduction, convection, and radiation. In conduction, fast particles bump into slower ones. In convection, a warm liquid or gas flows and takes its heat along. Both need matter. If enough air is pumped out from between the walls, the few molecules that remain hardly carry any heat across.\n\nRadiation is different. Every warm body gives off infrared light, and that crosses empty space without trouble, as sunlight does. This is what the silvery layer is for: shiny metal gives off little infrared and reflects most of what arrives.\n\nWhat remains is conduction through the solid parts. At the neck the inner and the outer wall are joined, and heat creeps along the material. This is why the neck is made narrow and the walls thin. The stopper also lets some heat through.\n\nIn laboratories such vessels are called dewars, after their inventor. In them, liquid nitrogen or liquid helium can be kept for a long time. They must never be closed tightly. A little of the liquid always boils off, and if the gas had no way out, the pressure could burst the vessel. With such vessels Dewar's own research went further: in 1898 he was the first to collect liquid hydrogen.\n\nThe idea has even reached space. The Webb telescope has to be extremely cold to see faint infrared light. Its sunshield, about as large as a tennis court, consists of five thin, shiny layers. Between them is the vacuum of space, and the heat that builds up there can escape to the sides. One thick shield would conduct more heat than five thin ones with nothing in between. On the hot side the outermost layer can reach about 110 degrees Celsius according to the models. On the cold side the last layer is at roughly minus 237."
     },
     "vi": {
       "kids": "Ngoài trời lạnh lắm, mà nước trà trong phích vẫn nóng. Sao thế nhỉ?\n\nChiếc phích thật ra là hai cái bình, cái này nằm trong cái kia. Giữa hai bình gần như không có gì, đến không khí cũng không! Hơi nóng thích truyền từ vật này sang vật khác. Nhưng ở nơi không có gì, nó bị kẹt lại.\n\nThành bình sáng bóng như gương. Nó hắt một phần hơi nóng trở lại nước trà.\n\nVẫn có chút hơi ấm lẻn ra ngoài, nhiều nhất là ở phía trên, chỗ cái nắp.\n\nMẹo này cũng giữ cho nước lạnh được lạnh. Trà nóng thì để người lớn rót nhé!",
       "explorer": "Hơi nóng có ba cách để đi. Nó có thể truyền từ vật này sang vật kề bên, như từ bát canh nóng sang chiếc thìa. Nó có thể đi nhờ không khí hay nước đang chuyển động. Và nó có thể bay đi thành những tia vô hình, như hơi ấm của bếp lửa phả lên mặt bạn.\n\nChiếc phích chặn cả ba. Nó có hai lớp vỏ, và không khí ở giữa đã bị hút ra. Thế là hầu như chẳng còn gì để truyền hay mang hơi nóng đi. Các tia thì băng qua được chỗ trống, nhưng thành phích sáng bóng nên hắt phần lớn chúng trở lại.\n\nChỉ còn một chỗ yếu: cổ phích. Ở đó hai lớp vỏ gặp nhau, và nút đậy nằm ngay bên trên. Phần lớn hơi nóng thoát ra từ đây.\n\nChiếc phích chẳng biết thứ gì nóng, thứ gì lạnh. Nó chỉ làm cho nhiệt khó di chuyển, theo cả hai chiều. Vì thế mùa hè nó cũng giữ được nước chanh mát lạnh.",
       "adult": "Chiếc phích không phải được làm ra cho cà phê. James Dewar, nhà hóa học người Scotland ở London, nghiên cứu những chất khí lạnh đến mức hóa lỏng. Làm ra chúng rất tốn kém, mà chúng lại sôi và bay hơi gần như ngay lập tức. Ông cần một chiếc bình ngăn được hơi ấm của căn phòng. Đúng ngày Giáng sinh năm 1892, ông trưng bày lời giải của mình tại Viện Hoàng gia: hai bình thủy tinh lồng vào nhau, không khí ở giữa được bơm ra.\n\nÔng không bao giờ đăng ký sáng chế cho nó. Theo Viện Hoàng gia, trước đó ông đã bất hòa với Alfred Nobel vì một bằng sáng chế khác. Hai thợ thổi thủy tinh người Đức, Reinhold Burger và Albert Aschenbrenner, nhận ra món đồ này sẽ có ích cho mọi gia đình. Họ làm cho nó chắc chắn hơn, và năm 1904 cái tên Thermos được đăng ký. Dewar kiện ra tòa và thua. Ông được công nhận là người phát minh, nhưng không kiếm được đồng nào từ chiếc phích.\n\nSuốt nhiều thập niên, ruột phích làm bằng thủy tinh mỏng tráng bạc. Năm 1978, một công ty Nhật Bản cho ra đời bình chân không bằng thép không gỉ, loại mà nhiều người mang theo ngày nay.\n\nKhông chiếc phích nào giữ nóng được mãi. Nhiệt thoát ra từ từ, chủ yếu qua cổ và nắp.",
-      "deep_dive": "Nhiệt truyền đi bằng dẫn nhiệt, đối lưu và bức xạ. Khi dẫn nhiệt, các hạt nhanh va vào những hạt chậm hơn. Khi đối lưu, chất lỏng hay chất khí ấm chảy đi và mang theo nhiệt của nó. Cả hai cách đều cần đến vật chất. Nếu bơm đủ không khí ra khỏi khoảng giữa hai lớp vỏ, số ít phân tử còn lại hầu như không mang nổi nhiệt sang bên kia.\n\nBức xạ thì khác. Mọi vật ấm đều phát ra tia hồng ngoại, và tia này băng qua khoảng trống chẳng khó khăn gì, giống như ánh sáng Mặt Trời. Lớp tráng bạc là để đối phó với nó: kim loại sáng bóng phát ra ít tia hồng ngoại và phản xạ phần lớn những tia chiếu tới.\n\nCái còn lại là sự dẫn nhiệt qua các phần rắn. Ở cổ bình, vỏ trong và vỏ ngoài nối liền nhau, và nhiệt len lỏi dọc theo vật liệu. Vì thế cổ bình được làm hẹp và thành bình được làm mỏng. Nút đậy cũng để lọt một ít nhiệt.\n\nTrong phòng thí nghiệm, những chiếc bình như vậy được gọi là bình Dewar, theo tên người phát minh. Trong đó có thể giữ nitrogen lỏng hay helium lỏng rất lâu. Không bao giờ được đậy kín chúng. Lúc nào cũng có một ít chất lỏng sôi và bay hơi, và nếu khí không có lối ra, áp suất có thể làm vỡ bình. Nhờ những chiếc bình ấy, chính nghiên cứu của Dewar cũng tiến xa hơn: năm 1898, ông là người đầu tiên thu được hydrogen lỏng.\n\nÝ tưởng này còn bay cả vào vũ trụ. Kính viễn vọng Webb phải cực lạnh mới thấy được ánh sáng hồng ngoại yếu ớt. Tấm chắn nắng của nó, rộng cỡ một sân quần vợt, gồm năm lớp mỏng sáng bóng. Giữa các lớp là chân không của vũ trụ, và phần nhiệt tích lại ở đó có thể thoát ra hai bên. Một tấm chắn dày sẽ dẫn nhiệt nhiều hơn năm tấm mỏng mà ở giữa không có gì. Theo mô hình, ở phía nóng, lớp ngoài cùng có thể lên đến khoảng 110 độ C. Ở phía lạnh, lớp cuối cùng ở khoảng âm 237 độ."
+      "deep_dive": "Nhiệt truyền đi bằng dẫn nhiệt, đối lưu và bức xạ. Khi dẫn nhiệt, các hạt nhanh va vào những hạt chậm hơn. Khi đối lưu, chất lỏng hay chất khí ấm chảy đi và mang theo nhiệt của nó. Cả hai cách đều cần đến vật chất. Nếu bơm đủ không khí ra khỏi khoảng giữa hai lớp vỏ, số ít phân tử còn lại hầu như không mang nổi nhiệt sang bên kia.\n\nBức xạ thì khác. Mọi vật ấm đều phát ra tia hồng ngoại, và tia này băng qua khoảng trống chẳng khó khăn gì, giống như ánh sáng Mặt Trời. Lớp tráng bạc là để đối phó với nó: kim loại sáng bóng phát ra ít tia hồng ngoại và phản xạ phần lớn những tia chiếu tới.\n\nCái còn lại là sự dẫn nhiệt qua các phần rắn. Ở cổ bình, vỏ trong và vỏ ngoài nối liền nhau, và nhiệt len lỏi dọc theo vật liệu. Vì thế cổ bình được làm hẹp và thành bình được làm mỏng. Nút đậy cũng để lọt một ít nhiệt.\n\nTrong phòng thí nghiệm, những chiếc bình như vậy được gọi là bình Dewar, theo tên người phát minh. Trong đó có thể giữ nitrogen lỏng hay helium lỏng rất lâu. Không bao giờ được đậy kín chúng. Lúc nào cũng có một ít chất lỏng sôi và bay hơi, và nếu khí không có lối ra, áp suất có thể làm vỡ bình. Nhờ những chiếc bình ấy, chính nghiên cứu của Dewar cũng tiến xa hơn: năm 1898, ông là người đầu tiên thu được hydrogen lỏng.\n\nÝ tưởng này còn bay cả vào vũ trụ. Kính thiên văn Webb phải cực lạnh mới thấy được ánh sáng hồng ngoại yếu ớt. Tấm chắn nắng của nó, rộng cỡ một sân quần vợt, gồm năm lớp mỏng sáng bóng. Giữa các lớp là chân không của vũ trụ, và phần nhiệt tích lại ở đó có thể thoát ra hai bên. Một tấm chắn dày sẽ dẫn nhiệt nhiều hơn năm tấm mỏng mà ở giữa không có gì. Theo mô hình, ở phía nóng, lớp ngoài cùng có thể lên đến khoảng 110 độ C. Ở phía lạnh, lớp cuối cùng ở khoảng âm 237 độ."
     }
   },
   "didYouKnow": {
-    "en": "The Webb space telescope keeps cold with the same trick: shiny layers with nothing in between!",
-    "vi": "Kính viễn vọng Webb giữ lạnh bằng đúng mẹo này: các lớp sáng bóng, ở giữa không có gì!"
+    "en": "The Webb space telescope keeps cold in the same way: shiny layers with nothing in between!",
+    "vi": "Kính thiên văn Webb giữ lạnh bằng đúng mẹo này: các lớp sáng bóng, ở giữa không có gì!"
   },
   "words": [
     {
       "term": {
-        "en": "flask",
+        "en": "thermos",
         "vi": "phích nước"
       },
       "meaning": {
@@ -139,7 +139,7 @@
     },
     {
       "question": {
-        "en": "Can a flask keep a drink cold as well?",
+        "en": "Can a thermos keep a drink cold as well?",
         "vi": "Phích có giữ được nước lạnh không?"
       },
       "choices": [
@@ -164,9 +164,9 @@
     }
   ],
   "related": [
-    "why-metal-feels-cold",
     "how-thermometers-work",
-    "what-is-absolute-zero",
+    "how-cold-is-space",
+    "why-metal-feels-cold",
     "how-dry-ice-smokes"
   ],
   "sources": [

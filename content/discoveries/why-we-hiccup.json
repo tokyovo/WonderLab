@@ -47,7 +47,7 @@
         "vi": "Em bé mới sinh"
       },
       {
-        "en": "Teenagers who play sport",
+        "en": "Teenagers who play sports",
         "vi": "Các anh chị tuổi teen chơi thể thao"
       },
       {
@@ -64,8 +64,8 @@
   "body": {
     "en": {
       "kids": "Under your lungs is a big muscle called the diaphragm. It pulls down, and air comes in. It rests, and air goes out.\n\nSometimes it jumps without asking you. Air rushes in fast. Then a tiny gap in your throat snaps shut. Hic!\n\nNew babies hiccup the most. Babies even hiccup before they are born! Most hiccups go away by themselves in a few minutes. Why do we have them? Nobody knows for sure.",
-      "explorer": "Take a slow breath. A dome of muscle under your lungs, the diaphragm, just pulled itself flat and made room for air. It does this all day without any orders from you.\n\nIn a hiccup, the diaphragm gives a sudden, strong jerk. Air shoots in. About 35 thousandths of a second later, your vocal cords shut and block the way. The air has nowhere to go, and you hear “hic”.\n\nEating too fast, eating too much or having fizzy drinks can set hiccups off. So can feeling excited. Often there is no reason you can spot.\n\nA sneeze clears your nose and a cough clears your throat. What does a hiccup clear? That is the puzzle. Newborn babies hiccup far more than grown-ups, so some scientists suspect that the answer has to do with babies.",
-      "adult": "A hiccup is a reflex, an action the nervous system runs without asking you. Something bothers the stomach, the food pipe or the underside of the diaphragm. Nerves carry the signal to the brainstem, and an order comes back: breathe in, hard. The diaphragm jerks, and around 35 milliseconds later the vocal cords close. That abrupt stop is the “hic”.\n\nCommon triggers are a big or hurried meal, fizzy drinks, alcohol, spicy food and excitement. Most bouts end by themselves within minutes. Holding your breath or sipping cold water are popular cures, but nobody has shown that they work for everyone. Hiccups that last more than two days are a reason to see a doctor.\n\nThe harder question is what hiccups are for. One idea says they are a leftover from distant ancestors that breathed with gills. Another says they help milk-drinking babies bring up swallowed air, which leaves more room for milk. A third looks at the brain: each hiccup in a newborn sends the brain a signal about the breathing muscles, so hiccups might help it learn. None of these ideas has been proven, and more than one could be partly true.",
+      "explorer": "Take a slow breath. A dome of muscle under your lungs, the diaphragm, just pulled itself flat and made room for air. It does this all day without any orders from you.\n\nIn a hiccup, the diaphragm gives a sudden, strong jerk. Air shoots in. About 35 thousandths of a second later, your vocal cords shut and block the way. The air has nowhere to go, and you hear “hic”.\n\nEating too fast, eating too much or drinking soda can set hiccups off. So can feeling excited. Often there is no reason you can spot.\n\nA sneeze clears your nose and a cough clears your throat. What does a hiccup clear? That is the puzzle. Newborn babies hiccup far more than grown-ups, so some scientists suspect that the answer has to do with babies.",
+      "adult": "A hiccup is a reflex, an action the nervous system runs without asking you. Something bothers the stomach, the food pipe or the underside of the diaphragm. Nerves carry the signal to the brainstem, and an order comes back: breathe in, hard. The diaphragm jerks, and around 35 milliseconds later the vocal cords close. That abrupt stop is the “hic”.\n\nCommon triggers are a big or hurried meal, soda, alcohol, spicy food and excitement. Most bouts end by themselves within minutes. Holding your breath or sipping cold water are popular cures, but nobody has shown that they work for everyone. Hiccups that last more than two days are a reason to see a doctor.\n\nThe harder question is what hiccups are for. One idea says they are a leftover from distant ancestors that breathed with gills. Another says they help milk-drinking babies bring up swallowed air, which leaves more room for milk. A third looks at the brain: each hiccup in a newborn sends the brain a signal about the breathing muscles, so hiccups might help it learn. None of these ideas has been proven, and more than one could be partly true.",
       "deep_dive": "Measured closely, a hiccup is very orderly. The breathing-in muscles, above all the diaphragm, contract much harder than in a normal breath. Roughly 35 milliseconds later the glottis, the opening between the vocal cords, closes. A bout usually runs at 4 to 60 hiccups a minute, at a steady pace for each person. Often only the left half of the diaphragm takes part.\n\nThe wiring is a reflex arc. Signals from the lower food pipe, the stomach and the diaphragm travel along several nerves, including the vagus and the phrenic nerve, to the medulla in the brainstem. The control center there seems to be separate from the one that sets normal breathing. Raising the carbon dioxide level in the blood damps hiccups down.\n\nThree explanations compete. In 2003 a team pointed out that gill breathing in animals such as tadpoles also closes the glottis while breathing in, and is also held back by carbon dioxide. Hiccups could be that old program, still stored in our nerves. In 2012 the doctor Daniel Howes doubted that hiccups are only a leftover. A strong pull against a closed throat makes the pressure in the chest drop. That could draw an air bubble up out of a baby's stomach. He wrote plainly that there was no proof yet.\n\nIn 2019 researchers in London recorded brain waves from 13 newborns with hiccups, some of them born early. Each jerk of the diaphragm set off a series of three brain waves. The brain was clearly receiving news from the breathing muscles. Whether that helps babies learn to control their breath is a reasonable guess, not a result.\n\nSo we know how a hiccup happens, step by step. We still do not know why evolution kept it."
     },
     "vi": {
@@ -164,10 +164,10 @@
     }
   ],
   "related": [
-    "why-you-yawn",
-    "why-you-sneeze",
-    "why-we-blush",
-    "how-your-stomach-digests"
+    "how-you-breathe",
+    "why-you-burp",
+    "how-reflexes-work",
+    "why-soda-fizzes"
   ],
   "sources": [
     {

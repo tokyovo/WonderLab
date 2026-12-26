@@ -1,0 +1,202 @@
+{
+  "slug": "how-chu-nom-worked",
+  "category": "history",
+  "color": "berry",
+  "icon": "🖋️",
+  "title": {
+    "en": "How Chữ Nôm worked",
+    "vi": "Chữ Nôm được ghép ra sao"
+  },
+  "hook": {
+    "en": "An old way to write “moon” keeps a sound that has gone from modern Vietnamese.",
+    "vi": "Một cách viết chữ “trăng” ngày xưa còn giữ lại âm mà tiếng Việt nay đã mất."
+  },
+  "search": {
+    "en": [
+      "Vietnamese writing",
+      "characters",
+      "old script",
+      "Tale of Kiều",
+      "Vietnam",
+      "reading"
+    ],
+    "vi": [
+      "chữ viết",
+      "chữ Hán",
+      "chữ cổ",
+      "Truyện Kiều",
+      "Nguyễn Du",
+      "Hán Nôm",
+      "tiếng Việt"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Two pages of an old book, filled with columns of handwritten-looking characters in black ink.",
+      "vi": "Hai trang sách cổ chép Truyện Kiều, chữ mực đen xếp thành từng cột dọc."
+    },
+    "credit": "National Library of Vietnam",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tale_of_Kieu,_vol._24,_p.22.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "The story goes that in 1282 a minister threw a Nôm poem into the Red River. What was it meant to send away?",
+      "vi": "Chuyện kể năm 1282, một vị quan thả bài văn chữ Nôm xuống sông Hồng. Ông muốn đuổi gì?"
+    },
+    "choices": [
+      {
+        "en": "A flood",
+        "vi": "Nước lũ"
+      },
+      {
+        "en": "Enemy ships",
+        "vi": "Thuyền giặc"
+      },
+      {
+        "en": "A crocodile",
+        "vi": "Cá sấu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The minister was Nguyễn Thuyên. In the old story, the crocodile really did swim away.",
+      "vi": "Đó là quan Nguyễn Thuyên. Theo chuyện xưa, cá sấu bỏ đi thật."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Long ago, people in Vietnam spoke Vietnamese but wrote in Chinese characters. So how do you write down a Vietnamese song?\n\nThey built their own signs, called chữ Nôm. They took Chinese signs and put them together like blocks. For “sky,” they put the sign for “heaven” on top of the sign for “above.”\n\nNow poems and stories could be written in Vietnamese. The most loved one, The Tale of Kiều, was written this way.",
+      "explorer": "Imagine speaking one language and writing another. For hundreds of years, that was normal in Vietnam. The king's papers were in Chinese, while everybody at the market spoke Vietnamese.\n\nChữ Nôm brought the two together. There were several tricks. One was to borrow a whole Chinese sign because it sounded about right. Another was to join two signs into a new one. Often one half gave the meaning and the other half gave the sound. The sign for “smoke” has “fire” in it, plus a part that reminds you how to say the word.\n\nIn a few signs, both halves give the meaning. “Sky” is “heaven” (天) with “above” (上).\n\nThere was a catch: you had to know Chinese signs before you could read Nôm. So few people could. But nearly every village had somebody who read the stories aloud to the neighbors.",
+      "adult": "Nobody sat down one day and invented chữ Nôm. Its oldest traces are Vietnamese names of people and villages, tucked into Chinese texts on temple bells and stone slabs from the 1000s to the 1200s. No Chinese sign existed for such names, so the carvers borrowed signs for their sound.\n\nLater, more and more signs were built from two parts. Nguyễn Trãi wrote Nôm poems in the 1400s. The poets Hồ Xuân Hương and Nguyễn Du took the script to its height. Nguyễn Du's Tale of Kiều has 3,254 lines, and people who could not read knew long passages of it, because they had heard them.\n\nThe royal court mostly stayed with Chinese. Only twice, for a short time, did rulers use Nôm for government papers: around 1400, and again in the late 1700s.\n\nThe weak point was that no common standard existed. Different writers could build different signs for the same word. A reader looked at the sign, guessed the sound, and used the rest of the line to choose the meaning. A page of Nôm is a little like a riddle that rhymes.",
+      "deep_dive": "For language researchers, chữ Nôm works like an old recording. Take the word for “moon,” trăng. One way of writing it joins two Chinese signs that were read “ba” and “lăng.” Neither has anything to do with the moon. Both stand for sound. Why “ba”? Because the word was once pronounced “blăng,” with two consonants at the start. A dictionary printed in Rome in 1651 has such words too: “tlâu” for today's trâu, the water buffalo. These sounds have left standard Vietnamese. The old signs still hold them.\n\nIn the early 1900s, the exams in Chinese characters ended, and schools taught an alphabet with Latin letters. Readers of Nôm became rare. The Vietnamese Nôm Preservation Foundation has estimated that fewer than 100 scholars in the world can read it. By one estimate, over 90 percent of the old documents have not been put into modern writing. Among them are family trees, land records and books of medicine.\n\nBut the story is not over. Thousands of Nôm signs now have a code in Unicode, the international list of characters, so computers and phones can show them. A team at a science university in Ho Chi Minh City is teaching computers to read and translate the old pages.\n\nAnd the idea was never used by one people alone. The Tày and the Dao, who live in the mountains of the north, have Nôm scripts for their own languages. In Ngọc Phái, in the Bắc Kạn area, an elder named Triệu Tài Vinh opened a free class for Dao Nôm in 2011. After his death, other elders took over. Students bring a notebook, a brush and ink. In the past only boys learned the script. Today anyone can sit down and start."
+    },
+    "vi": {
+      "kids": "Ngày xưa, người Việt nói tiếng Việt nhưng khi viết lại dùng chữ Hán, thứ chữ đến từ Trung Quốc. Viết như vậy thì khó ghi lại một câu hát ru!\n\nThế là người xưa nghĩ ra chữ Nôm. Họ lấy chữ Hán có sẵn rồi ghép lại như chơi xếp hình. Muốn viết “trời”, họ đặt chữ “thiên”, nghĩa là trời, lên trên chữ “thượng”, nghĩa là ở trên.\n\nNhờ chữ Nôm, thơ và truyện bằng tiếng Việt được chép thành sách. Truyện Kiều cũng được viết bằng thứ chữ này đấy.",
+      "explorer": "Thử nghĩ xem: tiếng nói một đằng, chữ viết một nẻo. Suốt nhiều thế kỷ, giấy tờ của triều đình viết bằng chữ Hán, còn ngoài chợ, ngoài đồng, ai cũng nói tiếng Việt.\n\nChữ Nôm nối hai thứ ấy lại. Người xưa có mấy cách làm. Cách thứ nhất là mượn nguyên một chữ Hán có âm gần giống. Chữ 别, đọc là “biệt”, được mượn để viết tiếng “biết”. Cách thứ hai là ghép hai chữ thành một chữ mới. Thường thì một phần gợi nghĩa, một phần gợi âm. Chữ “khói” có phần “hỏa” là lửa, và phần “khối” để nhắc cách đọc.\n\nCũng có chữ mà cả hai phần đều gợi nghĩa, như chữ “trời” gồm “thiên” (天) và “thượng” (上).\n\nMuốn đọc chữ Nôm, bạn phải biết chữ Hán trước. Vì thế, ít người đọc được. Nhưng gần như làng nào cũng có người biết chữ, đọc to truyện thơ cho cả xóm cùng nghe.",
+      "adult": "Chữ Nôm không do một người nghĩ ra trong một ngày. Dấu vết cũ nhất là vài tên người, tên làng tiếng Việt lẫn trong văn bia và chuông chùa viết bằng chữ Hán từ thời Lý. Chữ Hán không có sẵn chữ nào cho những cái tên ấy, nên người khắc bia phải mượn âm.\n\nVề sau, cách mượn âm nhường chỗ dần cho cách ghép chữ. Nguyễn Trãi làm thơ Nôm ở thế kỷ 15. Hồ Xuân Hương, Nguyễn Du và nhiều tác giả khuyết danh đưa thứ chữ này lên đỉnh cao. Truyện Kiều gồm 3.254 câu lục bát, và người không biết chữ vẫn thuộc nhiều đoạn vì nghe người khác đọc.\n\nTriều đình thì phần lớn vẫn dùng chữ Hán. Có hai lần ngắn ngủi chữ Nôm được đưa vào việc nước: thời nhà Hồ và thời Tây Sơn, khi vua Quang Trung cho dùng chữ Nôm trong giấy tờ hành chính.\n\nĐiểm yếu của chữ Nôm là không có một chuẩn chung. Cùng một tiếng, mỗi vùng, mỗi người chép có thể ghép một kiểu. Chữ “giữa” chẳng hạn, có ít nhất hai cách viết. Người đọc phải nhìn chữ, đoán âm rồi dựa vào cả câu để chọn nghĩa. Đọc một trang Nôm vì thế giống như giải một câu đố có vần.",
+      "deep_dive": "Với người nghiên cứu, chữ Nôm còn là chiếc máy ghi âm của tổ tiên. Hãy xem chữ “trăng”. Có một cách viết ghép hai chữ Hán đọc là “ba” và “lăng”. Cả hai phần đều chỉ âm, không phần nào nói đến mặt trăng. Tại sao lại cần đến “ba”? Vì tiếng Việt xưa từng đọc từ này là “blăng”, với hai phụ âm đi liền ở đầu. Cuốn từ điển của Alexandre de Rhodes in năm 1651 cũng ghi những âm như vậy: con trâu được viết là “tlâu”. Các cụm bl, tl ấy đã rời khỏi tiếng Việt phổ thông, nhưng chữ Nôm vẫn giữ dấu.\n\nTừ đầu thế kỷ 20, khoa thi chữ Hán bị bãi bỏ và chữ Quốc ngữ được dạy khắp nơi. Chữ Nôm mất dần người đọc. Hội Bảo tồn di sản chữ Nôm từng ước tính trên cả thế giới chỉ còn chưa đến 100 học giả đọc được thông thạo. Theo một ước tính, hơn 90 phần trăm tài liệu Hán Nôm chưa được chuyển sang Quốc ngữ. Trong số đó có sắc phong, gia phả, sổ ruộng đất và cả sách thuốc.\n\nNhưng câu chuyện chưa khép lại. Hàng nghìn chữ Nôm đã có mã trong bảng chữ quốc tế Unicode, nên máy tính và điện thoại có thể hiển thị. Một nhóm nghiên cứu ở Trường Đại học Khoa học tự nhiên, Đại học Quốc gia TP. Hồ Chí Minh đang dạy máy tính nhận mặt chữ và dịch thử.\n\nChữ Nôm cũng không phải của riêng người Kinh. Người Tày và người Dao có chữ Nôm riêng để ghi tiếng nói của mình. Ở xã Ngọc Phái, vùng Bắc Kạn, ông Triệu Tài Vinh mở lớp chữ Nôm Dao ngay trong bản từ năm 2011. Khi ông mất, những người già khác đứng lớp thay. Lớp không thu tiền, học trò chỉ cần đem theo vở, bút lông và mực. Ngày trước chỉ con trai được học chữ. Bây giờ già trẻ, trai gái ai muốn cũng có thể ngồi vào bàn.\n\nNếu nhà bạn có tấm hoành phi, cuốn gia phả hay tờ giấy cũ mà không ai đọc được, đừng vội cất đi. Biết đâu trong đó có một câu tiếng Việt đang chờ người đọc lên."
+    }
+  },
+  "didYouKnow": {
+    "en": "The story goes that in 1282 a minister, Nguyễn Thuyên, wrote a poem in Nôm and threw it into the Red River to send away a crocodile.",
+    "vi": "Chuyện kể rằng năm 1282, quan Nguyễn Thuyên làm một bài văn bằng chữ Nôm rồi thả xuống sông Hồng để đuổi cá sấu."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "script",
+        "vi": "chữ viết"
+      },
+      "meaning": {
+        "en": "A set of signs for writing a language.",
+        "vi": "Hệ thống ký hiệu dùng để ghi lại tiếng nói."
+      }
+    },
+    {
+      "term": {
+        "en": "Chinese character",
+        "vi": "chữ Hán"
+      },
+      "meaning": {
+        "en": "A sign from Chinese writing. Each one stands for a syllable.",
+        "vi": "Thứ chữ của Trung Quốc, mỗi chữ ghi một tiếng."
+      }
+    },
+    {
+      "term": {
+        "en": "Unicode",
+        "vi": "Unicode"
+      },
+      "meaning": {
+        "en": "The world list that gives every character a number.",
+        "vi": "Bảng mã quốc tế, cho mỗi chữ một con số."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did people need to know before they could read chữ Nôm?",
+        "vi": "Muốn đọc được chữ Nôm, trước hết phải biết gì?"
+      },
+      "choices": [
+        {
+          "en": "Chinese characters",
+          "vi": "Chữ Hán"
+        },
+        {
+          "en": "The Latin alphabet",
+          "vi": "Chữ Latinh"
+        },
+        {
+          "en": "Musical notes",
+          "vi": "Nốt nhạc"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Nôm signs were built from Chinese characters.",
+        "vi": "Vì chữ Nôm được ghép từ chữ Hán."
+      }
+    },
+    {
+      "question": {
+        "en": "Which famous story was written in chữ Nôm?",
+        "vi": "Tác phẩm nào được viết bằng chữ Nôm?"
+      },
+      "choices": [
+        {
+          "en": "Snow White",
+          "vi": "Nàng Bạch Tuyết"
+        },
+        {
+          "en": "The Tale of Kiều",
+          "vi": "Truyện Kiều"
+        },
+        {
+          "en": "The Little Mermaid",
+          "vi": "Nàng tiên cá"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Nguyễn Du wrote it in Vietnamese, in the early 1800s or a little before.",
+        "vi": "Nguyễn Du viết truyện thơ này bằng tiếng Việt, ghi bằng chữ Nôm."
+      }
+    }
+  ],
+  "related": [
+    "how-quoc-ngu-began",
+    "who-was-ho-xuan-huong",
+    "who-was-nguyen-trai",
+    "how-sign-languages-work"
+  ],
+  "sources": [
+    {
+      "title": "Vietnamese Nôm Preservation Foundation: What is Nôm?",
+      "url": "https://nomfoundation.org/nom-script/What-is-Nom-?uiLang=en"
+    },
+    {
+      "title": "VNUHCM University of Science: AI unlocks Hán Nôm heritage",
+      "url": "https://en.hcmus.edu.vn/ai-unlocks-han-nom-heritage-opening-the-door-to-a-millennium-of-knowledge-for-wider-public-access/"
+    },
+    {
+      "title": "Nhân Dân: Nặng lòng với chữ Nôm",
+      "url": "https://nhandan.vn/nang-long-voi-chu-nom-post790869.html"
+    },
+    {
+      "title": "Wikipedia: Chữ Nôm",
+      "url": "https://en.wikipedia.org/wiki/Ch%E1%BB%AF_N%C3%B4m"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Chữ Nôm",
+      "url": "https://vi.wikipedia.org/wiki/Ch%E1%BB%AF_N%C3%B4m"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Truyện Kiều",
+      "url": "https://vi.wikipedia.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u"
+    }
+  ]
+}

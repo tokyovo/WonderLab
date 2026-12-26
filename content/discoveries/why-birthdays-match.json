@@ -4,7 +4,7 @@
   "color": "sky",
   "icon": "🎂",
   "title": {
-    "en": "Why Do Birthdays Match So Often?",
+    "en": "Why do birthdays match so often?",
     "vi": "Vì sao hay gặp người trùng sinh nhật?"
   },
   "hook": {
@@ -63,8 +63,8 @@
   "body": {
     "en": {
       "kids": "There are 365 days in a year. Your class may have about 25 children. So two of them will hardly ever share a birthday, right?\n\nWrong! It happens in more than half of all classes that size.\n\nHere is why. Anna can match with Ben. Anna can match with Mia. Ben can match with Mia too. Everyone can match with everyone else! That makes lots and lots of pairs.\n\nTry it in your class. Say your birthdays out loud, one by one. Do any two match?",
-      "explorer": "Imagine a party with 23 people. What are the chances that two of them share a birthday? Many people guess that they are tiny. In fact it is slightly more likely than not!\n\nThe secret is in the pairs. The first person can be compared with 22 others, the next with 21 more, and so on. Add it all up and you get 253 pairs. Every pair is a new chance for a match.\n\nThe 2014 football World Cup made a perfect test, because each of the 32 teams brought 23 players. Reporters checked the lists. Exactly 16 teams, half of them, had players who shared a birthday!\n\nWith 30 people, the chance climbs to about 71 percent. With 70 people, it is 99.9 percent. A match is then almost certain, although there are 365 days to choose from.",
-      "adult": "We tend to put ourselves in the middle of the problem. We think: how likely is it that somebody here has my birthday? In a room with 22 other people, that chance is only about 6 percent. But that is not the question. Any two people in the room will do.\n\nWith 23 people there are 253 different pairs. Each one has a small chance of matching, 1 in 365, but there are many of them. Together they push the chance of at least one match to 50.7 percent. With 30 people, it is about 71 percent, and with 57 it passes 99.\n\nFootball offers a neat test. At the 2014 World Cup, every squad had 23 players, and the BBC looked up their dates of birth. In 16 of the 32 squads, two players shared a birthday. With the 2010 tournament added, it was 31 squads out of 64.\n\nThe lesson reaches beyond parties. When something surprising happens, ask how many chances it had to happen. Meeting an old friend in a foreign city feels like a miracle. Yet you have many friends, and you visit many places. Over a whole life, it would be stranger if nothing of the kind ever happened.",
+      "explorer": "Imagine a party with 23 people. What are the chances that two of them share a birthday? Many people guess that they are tiny. In fact it is slightly more likely than not!\n\nThe secret is in the pairs. The first person can be compared with 22 others, the next with 21 more, and so on. Add it all up and you get 253 pairs. Every pair is a new chance for a match.\n\nThe 2014 soccer World Cup made a perfect test, because each of the 32 teams brought 23 players. Reporters checked the lists. Exactly 16 teams, half of them, had players who shared a birthday!\n\nWith 30 people, the chance climbs to about 71 percent. With 70 people, it is 99.9 percent. A match is then almost certain, although there are 365 days to choose from.",
+      "adult": "We tend to put ourselves in the middle of the problem. We think: how likely is it that somebody here has my birthday? In a room with 22 other people, that chance is only about 6 percent. But that is not the question. Any two people in the room will do.\n\nWith 23 people there are 253 different pairs. Each one has a small chance of matching, 1 in 365, but there are many of them. Together they push the chance of at least one match to 50.7 percent. With 30 people, it is about 71 percent, and with 57 it passes 99.\n\nSoccer offers a neat test. At the 2014 World Cup, every squad had 23 players, and the BBC looked up their dates of birth. In 16 of the 32 squads, two players shared a birthday. With the 2010 tournament added, it was 31 squads out of 64.\n\nThe lesson reaches beyond parties. When something surprising happens, ask how many chances it had to happen. Meeting an old friend in a foreign city feels like a miracle. Yet you have many friends, and you visit many places. Over a whole life, it would be stranger if nothing of the kind ever happened.",
       "deep_dive": "The easiest way to solve the puzzle is to turn it around. What is the chance that nobody matches?\n\nPicture an empty room that slowly fills with guests. The first can have any birthday. The second must avoid one day, which happens with a chance of 364 in 365. The third must avoid two days, so 363 in 365, and so on. Multiply all these numbers. Each is close to 1, but the product shrinks faster and faster. After 22 people, it is 52.4 percent. After 23, it is 49.3. That leaves 50.7 percent for at least one match.\n\nNow ask the other question. How many other people do you need before one of them probably has your own birthday? The answer is 253. That is more than half of 365, since many of those people share days with each other and so cover fewer dates.\n\nThe calculation treats all days as equally likely and ignores February 29. Real births are not spread so evenly, as some seasons and weekdays have more. Does that spoil the result? No, it does the opposite. Any unevenness makes matches more likely, because people crowd onto the popular days. In practice the effect is small, and the answer stays at 23.\n\nTo be completely certain of a match, you need 367 people, one more than the days in a leap year.\n\nThe puzzle is usually credited to the British mathematician Harold Davenport, around 1927. He never claimed it, because he could not believe that nobody had thought of it before. Today it matters for computer security. Programs often give a file a short code, a kind of fingerprint. Two different files with the same code would be trouble. Such pairs turn up much sooner than you might expect, for just the same reason as birthdays. So the codes have to be made very long."
     },
     "vi": {
@@ -75,7 +75,7 @@
     }
   },
   "didYouKnow": {
-    "en": "At the 2014 football World Cup, 16 of the 32 teams had two players with the same birthday!",
+    "en": "At the 2014 soccer World Cup, 16 of the 32 teams had two players with the same birthday!",
     "vi": "Ở World Cup 2014, có 16 trong số 32 đội bóng có hai cầu thủ trùng sinh nhật!"
   },
   "words": [
@@ -166,7 +166,7 @@
     "what-is-probability",
     "what-is-the-monty-hall-puzzle",
     "how-codes-use-primes",
-    "how-doubling-grows-huge"
+    "what-makes-twins"
   ],
   "sources": [
     {

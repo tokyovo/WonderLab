@@ -1,0 +1,192 @@
+{
+  "slug": "how-tea-gets-its-color",
+  "category": "science",
+  "color": "earth",
+  "icon": "🍵",
+  "title": {
+    "en": "How does tea get its color?",
+    "vi": "Trà có màu nhờ đâu?"
+  },
+  "hook": {
+    "en": "Green tea and black tea can come from the very same bush.",
+    "vi": "Trà xanh và trà đen có thể đến từ cùng một bụi cây."
+  },
+  "search": {
+    "en": [
+      "green tea",
+      "black tea",
+      "lemon",
+      "leaves",
+      "hot drink",
+      "oolong",
+      "teapot"
+    ],
+    "vi": [
+      "trà xanh",
+      "trà đen",
+      "chè",
+      "quả chanh",
+      "lá chè",
+      "trà ô long",
+      "ấm trà"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a cup of green tea and a cup of dark red-brown tea, with fresh tea leaves between them and tea hills behind",
+      "vi": "Hình vẽ: một tách trà xanh và một tách trà nâu đỏ, ở giữa là lá trà tươi, phía sau là đồi trà"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What happens to a cup of black tea when you squeeze lemon into it?",
+      "vi": "Vắt chanh vào tách trà đen thì chuyện gì xảy ra?"
+    },
+    "choices": [
+      {
+        "en": "It gets darker",
+        "vi": "Trà sẫm màu hơn"
+      },
+      {
+        "en": "It gets lighter",
+        "vi": "Trà nhạt màu đi"
+      },
+      {
+        "en": "It gets thick",
+        "vi": "Trà đặc sánh lại"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Some of the red-brown color in tea changes when it meets something sour.",
+      "vi": "Một phần màu nâu đỏ trong trà thay đổi khi gặp chất chua."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "All real tea grows on one kind of plant. Its leaves are green. So why is some tea green and some tea dark?\n\nIt depends on what people do with the leaves. For green tea, they heat the leaves quickly in a big pan. So the leaves stay green.\n\nFor black tea, they crush and roll the leaves and let them lie. Air gets to them. They slowly turn brown, just like a cut apple!\n\nIn hot water, the color moves into your cup. If you add lemon, black tea gets lighter.",
+      "explorer": "In a fresh tea leaf, two things live side by side but apart: colorless substances that taste a bit bitter, and an enzyme, a kind of helper. If the leaf is crushed, the two come together. With oxygen from the air, new substances form. They are orange, red and brown.\n\nTea makers can stop this whenever they like. Heat breaks the enzyme. If they heat the leaves right after picking, the tea stays green. If they wait for a while, they get oolong tea, which is in between. If they wait until the leaves are dark all over, they get black tea.\n\nIn Tân Cương in Thái Nguyên province, famous for its green tea, the leaves go into the hot pan soon after picking. People there pick just the bud and the youngest leaves.\n\nHerbal teas such as chamomile are something else. They do not come from the tea plant at all.",
+      "adult": "For a long time, all tea in China was made without letting it turn dark on purpose. Black tea is younger. It was first made toward the end of the Ming dynasty, about 400 years ago, in the Wuyi Mountains in the southeast. The leaves were kneaded and then left in the sun until they were completely dark. In China, its name is “red tea,” because of the color that the leaves take on.\n\nThe first step is withering. The leaves lose water and become soft. Then they are rolled, so that the cells burst. After that, the tea maker decides how long and how warm. This takes experience: a little too long, and the taste is flat; too short, and it stays grassy.\n\nAbout 30 percent of the dry weight of a tea leaf is polyphenols. The plant does not make them for us, but to protect itself against animals that want to nibble at it. In green tea they remain mostly as they are. In black tea, many of them have joined to form larger molecules.\n\nTea also contains caffeine, which wakes you up. So for children, strong tea is not the right drink in the evening.",
+      "deep_dive": "Chemically, tea makers are controlling a browning reaction. The polyphenols of the fresh leaf are mainly catechins. They are almost colorless. The enzyme polyphenol oxidase, which also turns apples brown, links them together with the help of oxygen. The products are called theaflavins and thearubigins.\n\nTheaflavins are the smaller group. Thearubigins are a colorful mixture of many large, red-brown molecules. They make up 10 to 20 percent of the dry weight of black tea, but since they dissolve well, they can account for up to 60 percent of what ends up in the cup.\n\nNow the trick with the lemon becomes clear. The color of the thearubigins depends on how acidic the water is. A few drops of lemon juice are enough to change them, and the tea becomes visibly paler. Theaflavins hardly react to it. So the tea does not lose all of its color.\n\nTea is often said to be “fermented.” For black and oolong tea, this is not quite right. Fermentation is the work of microbes, but here it is the leaf's own enzyme and oxygen that do the job. Experts prefer to speak of oxidation. There is real fermentation as well, in pu-erh for example: there, damp leaves are piled up, and microbes change them, a bit like in a compost heap that is carefully watched.\n\nIn total, there are six main types: green, white, yellow, oolong and black tea, and the post-fermented kind. All of them come from one species, Camellia sinensis. The plant supplies the ingredients. What becomes of them is decided by hands, heat and time."
+    },
+    "vi": {
+      "kids": "Mọi loại trà thật đều mọc trên cùng một loài cây. Lá của nó màu xanh. Vậy sao có trà xanh, lại có trà sẫm màu?\n\nTất cả là do cách người ta xử lý lá. Muốn có trà xanh, họ làm nóng lá thật nhanh trong chảo lớn. Thế là lá giữ được màu xanh.\n\nMuốn có trà đen, họ vò lá rồi để đó. Không khí chạm vào. Lá từ từ hóa nâu, y như miếng táo cắt!\n\nSau đó chỉ cần nước nóng và chờ vài phút, màu sẽ sang tách của bạn. Vắt chút chanh vào, trà đen nhạt màu đi.",
+      "explorer": "Trong lá trà tươi có hai thứ ở cạnh nhau mà vẫn tách biệt: những chất không màu hơi chát, và một enzyme, tức là một chất trợ giúp. Khi lá bị vò nát, hai thứ gặp nhau. Cùng với oxygen trong không khí, chúng tạo thành những chất mới có màu cam, đỏ và nâu.\n\nNgười làm trà có thể dừng việc này lúc nào tùy ý. Nhiệt làm hỏng enzyme. Làm nóng lá ngay sau khi hái thì được trà xanh. Chờ một lúc rồi mới làm nóng thì được trà ô long, nằm ở khoảng giữa. Chờ đến khi lá sẫm hẳn thì được trà đen.\n\nỞ vùng Tân Cương, Thái Nguyên, nơi nổi tiếng về trà xanh, búp chè hái về không lâu là phải cho vào chảo sao. Người ta chỉ hái búp và mấy lá non nhất.\n\nCòn “trà” hoa cúc hay trà atisô là chuyện khác. Chúng không hề được làm từ cây chè.",
+      "adult": "Suốt một thời gian dài, người Trung Quốc làm trà mà không cố ý để lá sẫm lại. Trà đen ra đời muộn hơn. Nó được làm lần đầu vào cuối thời nhà Minh, khoảng 400 năm trước, ở vùng núi Vũ Di phía đông nam. Người ta vò lá rồi phơi nắng cho đến khi lá sẫm hẳn. Tiếng Trung gọi nó là “hồng trà”, tức trà đỏ, vì màu mà lá trà có được.\n\nBước đầu tiên là làm héo. Lá mất bớt nước và mềm ra. Sau đó lá được vò để tế bào vỡ. Rồi người làm trà quyết định để bao lâu, ấm chừng nào. Kinh nghiệm nằm ở đó: lâu quá thì vị nhạt nhẽo, nhanh quá thì còn mùi cỏ.\n\nKhoảng 30 phần trăm khối lượng khô của lá trà là polyphenol. Cây không làm ra chúng cho ta, mà để tự vệ trước những con vật muốn gặm lá. Trong trà xanh, chúng phần lớn còn nguyên. Trong trà đen, nhiều chất đã nối lại thành những phân tử lớn hơn.\n\nTrà cũng có caffeine, chất làm ta tỉnh táo. Vì vậy, trà đặc buổi tối không hợp với trẻ em.",
+      "deep_dive": "Nói theo hóa học, người làm trà đang điều khiển một phản ứng hóa nâu. Polyphenol trong lá tươi chủ yếu là catechin, gần như không màu. Enzyme polyphenol oxidase, cũng chính là enzyme làm táo bị thâm, nối chúng lại nhờ oxygen. Sản phẩm có tên là theaflavin và thearubigin.\n\nTheaflavin là nhóm nhỏ hơn. Thearubigin là một hỗn hợp gồm nhiều phân tử lớn màu nâu đỏ. Chúng chỉ chiếm 10 đến 20 phần trăm khối lượng khô của trà đen, nhưng vì dễ tan nên có thể chiếm tới 60 phần trăm những chất đi vào tách trà.\n\nĐến đây thì mẹo vắt chanh trở nên dễ hiểu. Màu của thearubigin tùy thuộc vào độ chua của nước. Chỉ vài giọt chanh là đủ làm chúng thay đổi, và nước trà nhạt đi trông thấy. Theaflavin thì hầu như không phản ứng. Vì vậy trà không mất hết màu.\n\nNgười ta hay nói trà đen là trà “lên men”. Với trà đen và trà ô long, nói vậy chưa thật đúng. Lên men là việc của vi sinh vật, còn ở đây chính enzyme của lá và oxygen làm việc. Các chuyên gia thích gọi là oxy hóa hơn. Lên men thật cũng có, chẳng hạn ở trà phổ nhĩ: lá ẩm được chất đống, và vi sinh vật biến đổi chúng, hơi giống một đống phân ủ được trông coi cẩn thận.\n\nTổng cộng có sáu loại trà chính: trắng, vàng, xanh, ô long, đen và trà hậu lên men. Tất cả đều từ một loài cây, Camellia sinensis. Cây cho nguyên liệu. Nguyên liệu ấy thành trà gì là do bàn tay, hơi nóng và thời gian."
+    }
+  },
+  "didYouKnow": {
+    "en": "Chamomile tea is not made from the tea plant at all, but from little flowers.",
+    "vi": "Trà hoa cúc hoàn toàn không làm từ cây chè, mà từ những bông hoa nhỏ."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "enzyme",
+        "vi": "enzyme"
+      },
+      "meaning": {
+        "en": "A helper in living things that speeds up changes.",
+        "vi": "Chất giúp các biến đổi trong cơ thể sống diễn ra nhanh hơn."
+      }
+    },
+    {
+      "term": {
+        "en": "to wither",
+        "vi": "làm héo"
+      },
+      "meaning": {
+        "en": "To lose water and become soft, like an old flower.",
+        "vi": "Để lá mất bớt nước và mềm đi, như bông hoa để lâu."
+      }
+    },
+    {
+      "term": {
+        "en": "caffeine",
+        "vi": "caffeine"
+      },
+      "meaning": {
+        "en": "A substance in tea and coffee that keeps you awake.",
+        "vi": "Chất trong trà và cà phê làm ta tỉnh táo."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How do the leaves for green tea stay green?",
+        "vi": "Làm sao lá trà xanh giữ được màu xanh?"
+      },
+      "choices": [
+        {
+          "en": "They are heated quickly",
+          "vi": "Lá được làm nóng thật nhanh"
+        },
+        {
+          "en": "They are painted",
+          "vi": "Lá được nhuộm màu"
+        },
+        {
+          "en": "They are kept in the dark for a year",
+          "vi": "Lá được cất trong bóng tối cả năm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The heat stops the browning.",
+        "vi": "Hơi nóng chặn việc hóa nâu lại."
+      }
+    },
+    {
+      "question": {
+        "en": "What turns the leaves for black tea brown?",
+        "vi": "Điều gì làm lá trà đen hóa nâu?"
+      },
+      "choices": [
+        {
+          "en": "Brown garden soil",
+          "vi": "Đất vườn màu nâu"
+        },
+        {
+          "en": "Many cold nights",
+          "vi": "Nhiều đêm lạnh liền nhau"
+        },
+        {
+          "en": "Crushing and air",
+          "vi": "Bị vò rồi gặp không khí"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It is just like a cut apple.",
+        "vi": "Giống hệt miếng táo cắt."
+      }
+    }
+  ],
+  "related": [
+    "why-apples-turn-brown",
+    "how-vietnamese-coffee-drips",
+    "why-leaves-change-color",
+    "how-color-screens-mix-color"
+  ],
+  "sources": [
+    {
+      "title": "Science Learning Hub: The science of tea",
+      "url": "https://www.sciencelearn.org.nz/resources/1661-the-science-of-tea"
+    },
+    {
+      "title": "The Conversation: Why does lemon juice lighten the color of tea?",
+      "url": "https://theconversation.com/ive-always-wondered-why-does-lemon-juice-lighten-the-colour-of-tea-91324"
+    },
+    {
+      "title": "Nhân Dân: Lá xanh từ đất",
+      "url": "https://special.nhandan.vn/la-xanh-tu-dat-huong-thom-tu-troi/index.html"
+    },
+    {
+      "title": "Wikipedia: Tea processing",
+      "url": "https://en.wikipedia.org/wiki/Tea_processing"
+    }
+  ]
+}

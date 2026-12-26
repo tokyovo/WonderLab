@@ -4,11 +4,11 @@
   "color": "space",
   "icon": "💽",
   "title": {
-    "en": "How Do Hard Drives Remember?",
+    "en": "How do hard drives remember?",
     "vi": "Ổ cứng ghi nhớ bằng cách nào?"
   },
   "hook": {
-    "en": "The first hard drive was as big as two fridges! What fitted on it?",
+    "en": "The first hard drive was as big as two fridges! How much could fit on it?",
     "vi": "Ổ cứng đầu tiên to bằng hai chiếc tủ lạnh! Nó chứa được những gì nhỉ?"
   },
   "search": {
@@ -53,13 +53,13 @@
         "vi": "Mọi cuốn sách của một thư viện lớn"
       },
       {
-        "en": "A thousand films",
+        "en": "A thousand movies",
         "vi": "Một nghìn bộ phim"
       }
     ],
     "correct": 0,
     "why": {
-      "en": "It had fifty big disks. Still, only 3.75 megabytes fitted on them.",
+      "en": "It had fifty big disks. Still, only 3.75 megabytes fit on them.",
       "vi": "Nó có năm mươi chiếc đĩa lớn. Vậy mà chỉ chứa được 3,75 megabyte."
     }
   },
@@ -168,7 +168,8 @@
   "related": [
     "how-flash-memory-remembers",
     "how-magnets-work",
-    "how-computers-count-in-two"
+    "how-computers-count-in-two",
+    "how-memory-works"
   ],
   "sources": [
     {

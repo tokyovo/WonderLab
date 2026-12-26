@@ -4,7 +4,7 @@
   "color": "ember",
   "icon": "🏀",
   "title": {
-    "en": "The Secret of Falling Things",
+    "en": "The secret of falling things",
     "vi": "Bí mật của những vật rơi"
   },
   "hook": {
@@ -67,7 +67,7 @@
     "en": {
       "kids": "Drop a ball. Plop! It falls because Earth pulls it down. That pull is called gravity.\n\nNow throw a ball straight ahead. It flies far away. But the whole time, it is also falling! It falls just as quickly as the ball you dropped. On flat ground, both go plop together.\n\nWhat about a big stone and a small stone? They also land at almost the same time.\n\nA feather is slower. It is so light and fluffy that the air holds it back.",
       "explorer": "Think of a ball rolling off a table. It has two jobs at once: it moves forward, and it falls. The surprise is that one job does not disturb the other. A ball that shoots off the table and a ball that simply drops from the edge reach the floor together.\n\nTry it with two coins on the edge of a table. Flick one away and nudge the other so that it just drops. Then listen. Do you hear one click or two?\n\nWeight makes less difference than people think, too. In a book from 1586, Simon Stevin tells how two lead balls were dropped from about nine meters in the Dutch city of Delft. One was ten times heavier. They landed together.\n\nSo why does a feather float down so slowly? Air gets in its way. In a huge NASA chamber in Ohio, almost all the air was pumped out. There, a bowling ball and a feather fell side by side.",
-      "adult": "Two things about falling go against our instincts. The first is that moving sideways does not delay a fall. A ball thrown exactly level and a ball let go at the same height hit level ground together. Universities show this with a device that launches one ball and releases the other at the same instant.\n\nThe second is that weight hardly matters. Aristotle thought that heavy things fall faster in proportion to their weight. In a book of 1586, Simon Stevin described a simple test from Delft: two lead balls, one ten times heavier, were dropped about nine meters onto a wooden platform, and they struck it together.\n\nThe famous story that Galileo did the same from the Leaning Tower of Pisa comes from a biography by his pupil. Galileo himself never mentioned it, and most historians doubt it. What he did leave was a lovely piece of reasoning. Tie a light stone to a heavy one. If light stones were slower, the light one should hold the heavy one back. Yet together they are heavier, so they should fall faster. Both cannot be true.\n\nAir spoils the picture. It slows a feather almost at once, and even a skydiver stops speeding up at around 190 kilometers an hour. That is why a coin and a sheet of paper do not land together, while a coin and a stone nearly do.",
+      "adult": "Two things about falling go against our instincts. The first is that moving sideways does not delay a fall. A ball thrown exactly level and a ball let go at the same height hit level ground together. Universities show this with a device that launches one ball and releases the other at the same instant.\n\nThe second is that weight hardly matters. Aristotle thought that heavy things fall faster in proportion to their weight. In a book of 1586, Simon Stevin described a simple test from Delft: two lead balls, one ten times heavier, were dropped about nine meters onto a wooden platform, and they struck it together.\n\nThe famous story that Galileo did the same from the Leaning Tower of Pisa comes from a biography by his student. Galileo himself never mentioned it, and most historians doubt it. What he did leave was a lovely piece of reasoning. Tie a light stone to a heavy one. If light stones were slower, the light one should hold the heavy one back. Yet together they are heavier, so they should fall faster. Both cannot be true.\n\nAir spoils the picture. It slows a feather almost at once, and even a skydiver stops speeding up at around 190 kilometers an hour. That is why a coin and a sheet of paper do not land together, while a coin and a stone nearly do.",
       "deep_dive": "Galileo's great book of 1638 treats a thrown object as two motions in one: a steady one forward and a speeding-up one downward. Together they draw a curve called a parabola. In the first half second something falls about 1.2 meters, and after a full second almost 5 meters, whether or not it is also flying forward.\n\nWhy does weight cancel out? Gravity pulls twice as hard on twice the mass. But twice the mass is also twice as hard to get moving. The two effects balance exactly. Isaac Newton tested this with pendulums made of different materials and found no difference in their swing.\n\nFor Newton the match was simply a fact. For Albert Einstein it was a clue. In 1907 he suggested that inside a closed box you could not tell gravity from steady acceleration. That idea, the equivalence principle, led him to general relativity, in which falling objects just follow the shape of space and time.\n\nBecause so much depends on it, physicists keep testing it. The French satellite MICROSCOPE compared pieces of titanium and platinum as they fell around Earth. The final results, published in 2022, showed no difference down to a few parts in a million billion.\n\nAnd antimatter? In 2023 the ALPHA experiment at CERN let atoms of antihydrogen escape from a magnetic trap. Most left through the bottom, as ordinary atoms would. So antimatter falls down, not up. The measurement is still too rough to say whether it falls at exactly the same rate. The teams at CERN hope to get much closer in the coming years."
     },
     "vi": {
@@ -88,8 +88,8 @@
         "vi": "trọng lực"
       },
       "meaning": {
-        "en": "the pull that makes things fall toward the ground",
-        "vi": "lực kéo làm mọi vật rơi xuống đất"
+        "en": "The pull that makes things fall toward the ground",
+        "vi": "Lực kéo làm mọi vật rơi xuống đất"
       }
     },
     {
@@ -98,8 +98,8 @@
         "vi": "sức cản không khí"
       },
       "meaning": {
-        "en": "the push of the air against something that moves through it",
-        "vi": "lực của không khí cản lại vật đang chuyển động"
+        "en": "The push of the air against something that moves through it",
+        "vi": "Lực của không khí cản lại vật đang chuyển động"
       }
     },
     {
@@ -108,8 +108,8 @@
         "vi": "parabol"
       },
       "meaning": {
-        "en": "the curved path of a thrown ball",
-        "vi": "đường cong của quả bóng khi được ném đi"
+        "en": "The curved path of a thrown ball",
+        "vi": "Đường cong của quả bóng khi được ném đi"
       }
     }
   ],
@@ -160,16 +160,16 @@
       ],
       "correct": 2,
       "why": {
-        "en": "The story was told by his pupil. Galileo never mentioned it. In Delft, though, two lead balls really were dropped.",
+        "en": "The story was told by his student. Galileo never mentioned it. In Delft, though, two lead balls really were dropped.",
         "vi": "Câu chuyện do học trò của ông kể. Galileo không hề nhắc đến. Còn ở Delft thì đúng là hai quả cầu chì đã được thả."
       }
     }
   ],
   "related": [
-    "what-is-gravity",
+    "who-was-galileo",
     "what-is-inertia",
     "how-parachutes-slow-you",
-    "who-was-galileo"
+    "why-pisa-leans"
   ],
   "sources": [
     {

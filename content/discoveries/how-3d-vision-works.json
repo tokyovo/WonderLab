@@ -37,7 +37,7 @@
   },
   "guess": {
     "question": {
-      "en": "A praying mantis with 3D glasses watched a film of a bug. What did it do?",
+      "en": "A praying mantis with 3D glasses watched a movie of a bug. What did it do?",
       "vi": "Một con bọ ngựa đeo kính 3D xem phim về một con bọ. Nó làm gì?"
     },
     "choices": [
@@ -50,7 +50,7 @@
         "vi": "Nó trốn sau màn hình tí hon"
       },
       {
-        "en": "It fell asleep during the film",
+        "en": "It fell asleep during the movie",
         "vi": "Nó ngủ quên giữa phim"
       }
     ],
@@ -62,10 +62,10 @@
   },
   "body": {
     "en": {
-      "kids": "Hold up one finger. Close one eye, then the other. Your finger jumps from side to side!\n\nThat is because each eye sees from its own place. Your brain puts the two pictures together. Now it knows what is near and what is far. That is 3D vision.\n\nA praying mantis can do it as well. Scientists gave some of them tiny 3D glasses, stuck on with a little wax. Then they showed them a film of a bug. The mantis tried to catch it!",
-      "explorer": "Your eyes sit a few centimeters apart. So each of them sees the world from a slightly different place. For something close, the two pictures differ a lot. For something far away, they are almost the same. Your brain measures the difference and works out the distance. You do not notice any of this. The world simply looks deep.\n\nA 3D film uses the same trick. Two pictures are shown, and the glasses make sure that each eye gets only its own.\n\nCan animals do that? A team at Newcastle University in England built a cinema for praying mantises. The insects wore glasses with one blue and one green lens, held on with beeswax. On the screen, a bug seemed to hover right in front of them, and they struck at it. After the experiment, the glasses came off.\n\nOne eye is also good at judging distance. It uses size, shadows and which thing covers another. Painters use exactly these clues.",
+      "kids": "Hold up one finger. Close one eye, then the other. Your finger jumps from side to side!\n\nThat is because each eye sees from its own place. Your brain puts the two pictures together. Now it knows what is near and what is far. That is 3D vision.\n\nA praying mantis can do it as well. Scientists gave some of them tiny 3D glasses, stuck on with a little wax. Then they showed them a movie of a bug. The mantis tried to catch it!",
+      "explorer": "Your eyes sit a few centimeters apart. So each of them sees the world from a slightly different place. For something close, the two pictures differ a lot. For something far away, they are almost the same. Your brain measures the difference and works out the distance. You do not notice any of this. The world simply looks deep.\n\nA 3D movie uses the same trick. Two pictures are shown, and the glasses make sure that each eye gets only its own.\n\nCan animals do that? A team at Newcastle University in England built a movie theater for praying mantises. The insects wore glasses with one blue and one green lens, held on with beeswax. On the screen, a bug seemed to hover right in front of them, and they struck at it. After the experiment, the glasses came off.\n\nOne eye is also good at judging distance. It uses size, shadows and which thing covers another. Painters use exactly these clues.",
       "adult": "What are two eyes good for if both look in the same direction? In 1838, the British inventor Charles Wheatstone showed one answer in London. He drew the same object twice, once as the left eye sees it and once as the right eye does. With two mirrors he sent each drawing to the proper eye. Suddenly, two flat drawings turned into one solid thing. From the 1850s on, viewers of this kind, called stereoscopes, became a craze, and virtual reality headsets still work on the same idea.\n\nWe have to grow into this ability. In a study with babies, 3D vision showed up at an average age of 16 weeks, and within a few more weeks it had become remarkably exact. That is about the time when many babies begin to reach for things.\n\nNot everybody has it. According to one review, about 7 percent of adults under 60 cannot use the difference between their two eyes at all. Many of them get along well, because the brain knows plenty of other clues: parallel rails that seem to meet, haze, shadows, and nearby trees that rush past the train window while far hills hardly move.\n\nIf a child's eyes often point in different directions after the first few months, it is worth having them looked at. The brain learns to use both eyes together early in life.",
-      "deep_dive": "How does the brain know which spot in the left picture belongs to which spot in the right one? That is the hard part. Our brain compares details: edges, dots, patterns. It can do so even when there is nothing to recognize, only a muddle of random dots. As soon as the two muddles match, a shape jumps out of the page.\n\nThe praying mantis does it in another way. The researchers in Newcastle showed the insects dot patterns that were completely different for the left and the right eye. People can no longer see any depth in them. The mantis could, as long as something was moving. It does not ask whether the two pictures look alike. It only asks where something is changing, in both eyes at the same time. For an animal that catches only moving prey, that is enough. It is also very economical, since an insect has only a tiny brain. Engineers hope to give small robots a similar way of seeing.\n\nCuttlefish have been to the cinema, too. Researchers fitted them with colored glasses and showed them walking shrimp. When the pictures for the two eyes matched up properly, the animals struck sooner and moved a shorter way first. Their method, too, seems to differ from ours.\n\nPeople, mantises and cuttlefish are only very distantly related. That seeing with two eyes turned up several times shows how useful it is. It is not free, however. Eyes that both look forward leave a large part of the world behind the head unseen. Every animal has to strike a balance between judging distance and looking all around."
+      "deep_dive": "How does the brain know which spot in the left picture belongs to which spot in the right one? That is the hard part. Our brain compares details: edges, dots, patterns. It can do so even when there is nothing to recognize, only a muddle of random dots. As soon as the two muddles match, a shape jumps out of the page.\n\nThe praying mantis does it in another way. The researchers in Newcastle showed the insects dot patterns that were completely different for the left and the right eye. People can no longer see any depth in them. The mantis could, as long as something was moving. It does not ask whether the two pictures look alike. It only asks where something is changing, in both eyes at the same time. For an animal that catches only moving prey, that is enough. It is also very economical, since an insect has only a tiny brain. Engineers hope to give small robots a similar way of seeing.\n\nCuttlefish have been to the movies, too. Researchers fitted them with colored glasses and showed them walking shrimp. When the pictures for the two eyes matched up properly, the animals struck sooner and moved a shorter way first. Their method, too, seems to differ from ours.\n\nPeople, mantises and cuttlefish are only very distantly related. That seeing with two eyes turned up several times shows how useful it is. It is not free, however. Eyes that both look forward leave a large part of the world behind the head unseen. Every animal has to strike a balance between judging distance and looking all around."
     },
     "vi": {
       "kids": "Giơ một ngón tay lên. Nhắm mắt này rồi đổi sang mắt kia. Ngón tay nhảy qua nhảy lại kìa!\n\nĐó là vì mỗi mắt nhìn từ một chỗ riêng. Não bạn ghép hai hình lại với nhau. Thế là nó biết cái gì gần, cái gì xa. Đó là nhìn 3D.\n\nBọ ngựa cũng làm được như vậy. Các nhà khoa học đeo cho chúng cặp kính 3D tí hon, dán bằng một chút sáp. Rồi họ chiếu phim về một con bọ. Bọ ngựa vồ thử luôn!",
@@ -163,9 +163,10 @@
     }
   ],
   "related": [
-    "how-your-eyes-see",
+    "how-praying-mantises-hunt",
+    "what-is-your-blind-spot",
     "how-optical-illusions-trick-you",
-    "what-is-your-blind-spot"
+    "how-your-eyes-see"
   ],
   "sources": [
     {

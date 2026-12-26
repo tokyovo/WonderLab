@@ -4,7 +4,7 @@
   "color": "earth",
   "icon": "🔩",
   "title": {
-    "en": "Why Does Iron Rust?",
+    "en": "Why does iron rust?",
     "vi": "Vì sao sắt bị gỉ?"
   },
   "hook": {
@@ -143,7 +143,7 @@
     },
     {
       "question": {
-        "en": "Why does paint help against rust?",
+        "en": "Why does paint help prevent rust?",
         "vi": "Vì sao lớp sơn giúp chống gỉ?"
       },
       "choices": [
@@ -168,10 +168,10 @@
     }
   ],
   "related": [
+    "why-gold-never-rusts",
     "how-steel-is-made",
     "why-copper-turns-green",
-    "why-gold-never-rusts",
-    "how-batteries-work"
+    "how-the-red-river-got-its-color"
   ],
   "sources": [
     {

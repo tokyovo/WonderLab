@@ -4,7 +4,7 @@
   "color": "ember",
   "icon": "🗺️",
   "title": {
-    "en": "How Did a Map Explain Cholera?",
+    "en": "How did a map explain cholera?",
     "vi": "Bản đồ vạch mặt bệnh tả thế nào?"
   },
   "hook": {
@@ -43,7 +43,7 @@
   },
   "guess": {
     "question": {
-      "en": "In 1854 water from one street pump in London made many people ill. What was done to the pump?",
+      "en": "In 1854 water from one street pump in London made many people sick. What was done to the pump?",
       "vi": "Năm 1854, nước từ một máy bơm trên phố ở London làm nhiều người đổ bệnh. Người ta đã làm gì máy bơm?"
     },
     "choices": [
@@ -68,9 +68,9 @@
   },
   "body": {
     "en": {
-      "kids": "Long ago, many people in London became very ill with cholera. Most people thought that bad smells were to blame.\n\nDoctor John Snow had another idea. He went from door to door and asked questions. Most of those who died had drunk from the same water pump in Broad Street!\n\nSo it was the water. He asked for the handle of the pump to be taken off. Now nobody could drink from it.\n\nLater he made a map with a black mark for each person who had died. The marks crowded around that pump!",
-      "explorer": "In the late summer of 1854, cholera broke out in Soho, a crowded part of London. Within days, hundreds of people died. Doctors believed that the stinking air made them ill.\n\nJohn Snow did not believe it. If the air was guilty, he thought, why did the illness start in the belly and not in the lungs? He suspected the drinking water. So he asked the families of the dead where they got theirs. Most of the dead had drunk from the pump in Broad Street.\n\nThere were odd cases too. The workers of a brewery close to the pump stayed healthy. They did not drink its water. And a woman far away had died, though she lived nowhere near. She liked the water of that pump so much that she had it brought to her!\n\nOn September 8 the handle of the pump was removed. Later it turned out that a dirty old pit next to the well had been leaking into the water.",
-      "adult": "The story is often told like this: a doctor draws a map, sees the pump, has the handle removed, and the epidemic stops. Each part is nearly true, but the order is wrong.\n\nJohn Snow had written as early as 1849 that cholera is swallowed with dirty water. Hardly anybody listened. When the illness struck Soho in 1854, he used the lists of the dead and his own legs. He went from house to house and asked about water. This convinced the local officials, who had the handle taken off on September 8. The printed map came afterwards, to explain his case to others.\n\nSnow himself was careful about the result. Many people had fled, he wrote, and the attacks had already become much rarer. Nobody could say whether the pump was still dangerous when it was closed.\n\nThe most telling evidence was in the exceptions. A brewery beside the pump had healthy workers, because they were given beer and did not touch the well. A widow in another district died because she had Broad Street water delivered to her home.\n\nAnd the first case? A local priest, Henry Whitehead, who had set out to prove Snow wrong, found it. Water from washing a sick baby's nappies had been poured into a pit right beside the well.",
+      "kids": "Long ago, many people in London became very sick with cholera. Most people thought that bad smells were to blame.\n\nDoctor John Snow had another idea. He went from door to door and asked questions. Most of those who died had drunk from the same water pump in Broad Street!\n\nSo it was the water. He asked for the handle of the pump to be taken off. Now nobody could drink from it.\n\nLater he made a map with a black mark for each person who had died. The marks crowded around that pump!",
+      "explorer": "In the late summer of 1854, cholera broke out in Soho, a crowded part of London. Within days, hundreds of people died. Doctors believed that the stinking air made them sick.\n\nJohn Snow did not believe it. If air was to blame, he thought, why did the illness start in the belly and not in the lungs? He suspected the drinking water. So he asked the families of the dead where they got theirs. Most of the dead had drunk from the pump in Broad Street.\n\nThere were odd cases too. The workers of a brewery close to the pump stayed healthy. They did not drink its water. And a woman far away had died, though she lived nowhere near. She liked the water of that pump so much that she had it brought to her!\n\nOn September 8 the handle of the pump was removed. Later it turned out that a dirty old pit next to the well had been leaking into the water.",
+      "adult": "The story is often told like this: a doctor draws a map, sees the pump, has the handle removed, and the epidemic stops. Each part is nearly true, but the order is wrong.\n\nJohn Snow had written as early as 1849 that cholera is swallowed with dirty water. Hardly anybody listened. When the illness struck Soho in 1854, he used the lists of the dead and his own legs. He went from house to house and asked about water. This convinced the local officials, who had the handle taken off on September 8. The printed map came afterward, to explain his case to others.\n\nSnow himself was careful about the result. Many people had fled, he wrote, and the attacks had already become much rarer. Nobody could say whether the pump was still dangerous when it was closed.\n\nThe most telling evidence was in the exceptions. A brewery beside the pump had healthy workers, because they were given beer and did not touch the well. A widow in another district died because she had Broad Street water delivered to her home.\n\nAnd the first case? A local priest, Henry Whitehead, who had set out to prove Snow wrong, found it. Water from washing a sick baby's diapers had been poured into a pit right beside the well.",
       "deep_dive": "Snow's map is famous today, yet at the time it did not win the argument. Officials accepted his figures and rejected his explanation. Bad air, called miasma, seemed so obvious. The poorest streets smelled the worst, and the most people died there. Once the outbreak was over, the pump got its handle back.\n\nSnow had another proof, which researchers admire even more. Two companies delivered water to the same parts of London, sometimes to houses next door to each other. One took its water from the Thames where sewage flowed in, the other from cleaner water upstream. The people were alike, the air was the same, only the water differed. In the homes with dirty water the death rate was many times higher. Nobody had planned this experiment. Snow noticed that it was already going on.\n\nHe died in 1858, before he was proved right. In that hot summer the river stank so terribly that Parliament could hardly work. The city then built a huge network of sewers, planned by the engineer Joseph Bazalgette. The aim was to remove the smell. The effect was that London's drinking water became cleaner. When cholera came back in 1866, it hit almost only those eastern districts that were not yet connected. William Farr, the leading expert on statistics, who had doubted Snow, now changed his mind.\n\nIn the very year of the Soho outbreak, the Italian Filippo Pacini had seen the cholera germ under his microscope. Hardly anyone took notice. Thirty years later Robert Koch described it again, and this time the world listened.\n\nCholera has not gone away. In 2025 dozens of countries reported it to the World Health Organization, often after war or floods, or where people had to flee. The best protection is still what Snow recommended: clean water, boiled before use. Most of the sick can be saved by drinking a simple solution of water, sugar and salts, if they get help quickly."
     },
     "vi": {
@@ -169,10 +169,10 @@
     }
   ],
   "related": [
-    "how-germs-spread",
     "who-was-florence-nightingale",
-    "who-was-louis-pasteur",
-    "how-anesthesia-began"
+    "how-anesthesia-began",
+    "how-smallpox-was-ended",
+    "how-germs-spread"
   ],
   "sources": [
     {

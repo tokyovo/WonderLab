@@ -426,7 +426,7 @@ const pyramid: Grip = {
       },
       {
         id: "sun", quiet: true, sliders: [1], at: SUN, sign: "minus", demo: [SUN],
-        say: t("Hold the sun to dry the sand", "Giữ mặt trời để cát khô lại"),
+        say: t("Hold the sun to dry the sand", "Giữ Mặt Trời để cát khô lại"),
         hit: (p) => near(p, SUN, 44), grab: () => hand.keep(420, () => void hand.step(1, -1)),
       },
     ];

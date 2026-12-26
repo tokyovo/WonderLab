@@ -1,0 +1,203 @@
+{
+  "slug": "how-ladybugs-got-their-spots",
+  "category": "nature",
+  "color": "berry",
+  "icon": "🐞",
+  "title": {
+    "en": "How did ladybugs get their spots?",
+    "vi": "Vì sao bọ rùa có chấm?"
+  },
+  "hook": {
+    "en": "One kind of ladybug comes in more than 200 different patterns.",
+    "vi": "Có một loài bọ rùa mang tới hơn 200 kiểu hoa văn."
+  },
+  "search": {
+    "en": [
+      "beetle",
+      "insect",
+      "garden",
+      "aphid",
+      "warning colors"
+    ],
+    "vi": [
+      "bọ cánh cứng",
+      "côn trùng",
+      "khu vườn",
+      "rệp cây",
+      "màu cảnh báo"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A red ladybug with black spots sits in the middle of a white daisy.",
+      "vi": "Một con bọ rùa đỏ chấm đen đậu giữa bông cúc trắng."
+    },
+    "credit": "Romzig",
+    "license": "CC0 1.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marienkäfer_(März_2026)_2.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What do a ladybug's bright colors tell a hungry bird?",
+      "vi": "Màu sắc rực rỡ của bọ rùa nói gì với con chim đói?"
+    },
+    "choices": [
+      {
+        "en": "I am very old",
+        "vi": "Tôi già lắm rồi"
+      },
+      {
+        "en": "Follow me to water",
+        "vi": "Theo tôi tới chỗ có nước"
+      },
+      {
+        "en": "I taste horrible",
+        "vi": "Thịt tôi dở lắm"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Many ladybugs carry bitter stuff in their bodies.",
+      "vi": "Nhiều loài bọ rùa có chất đắng trong người."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A new ladybug crawls out of its old skin. But where are its spots? It is pale and soft! Wait a few hours. Slowly its shell gets hard, and the colors appear.\n\nThose bright colors are a message to birds. They say, “Don't eat me! I taste bad!” If something pokes a ladybug, smelly, bitter drops ooze out of its knees. Yuck!\n\nDo more spots mean an older ladybug? No. A seven-spotted ladybug has seven spots, however old it is.",
+      "explorer": "A ladybug is a beetle, and the red “shell” on its back is really a pair of hard front wings. The wings for flying are folded underneath. Its colors come from two kinds of pigment. Red and orange ones fill some areas. Black ones, called melanins, fill the rest.\n\nThe pattern is drawn while the insect is a pupa, the resting stage between larva and adult. When the adult climbs out, it is still pale. Over several hours, its body hardens and the pattern shows.\n\nWhat are the spots for? They warn. Ladybugs store bitter chemicals, and red with black is hard to miss. Not every ladybug has spots, though. There are more than 6,000 species, and some wear stripes or checks. And the number of spots never tells you a ladybug's age.",
+      "adult": "The harlequin ladybug of Asia is the star of this story. A single species wears more than 200 patterns. Some are orange with twenty small black dots, some are black with two red patches, and some have hardly any markings. For decades scientists knew that one region of its DNA held the secret. They could not say which gene was in charge.\n\nIn 2018 two teams, one of them in Japan, found the same answer. The gene is called pannier. It is an old gene that shapes the bodies of insects, first described in fruit flies. When the researchers switched it off in harlequins, the black parts of the pattern disappeared. Wherever pannier is busy in the young wing, black pigment follows. The Japanese team found that it helps make the seven spots of the common seven-spotted ladybug as well.\n\nColor is a serious matter for a small, slow beetle. Its blood contains bitter alkaloids. When something grabs it, it lets a drop of this blood out at the knees, like a free sample. A bird that has tasted one may leave the next one alone.\n\nGardeners like ladybugs because many kinds eat aphids, tiny insects that suck the juice of plants. The harlequin was carried to other continents for this very reason. There it spread quickly, and it now threatens some local ladybugs.",
+      "deep_dive": "How can one gene draw 200 pictures? The clue lies less in the gene than in its switches. Pannier carries the instructions for a protein that turns other genes on or off. Around it lie stretches of DNA that decide where and when it works. In harlequin ladybugs, those stretches differ a lot from one color form to another.\n\nThe researchers read the DNA of several forms and found that pieces of this region had been flipped around, some of them more than once. A flipped piece does not mix easily with an unflipped one when parents pass on their DNA. So each version of the switches tends to be handed down as a complete package. When a ladybug inherits two different packages, the black areas of both can add up.\n\nTiming matters too. In the pupa, both pigments begin to appear about 80 hours after the stage starts. Red areas form as red pigments build up, and black areas as melanin does. The two fit together like the pieces of a jigsaw puzzle, because the map was laid down earlier, when pannier marked out the future black zones.\n\nWhy keep so many patterns at once? Nobody is sure. The mix differs from place to place, so climate may play a part. The gene may also affect other traits that help a ladybug survive and have young. There is one odd observation. In most places where harlequins have been introduced, though not in Europe, almost all are red with many black spots. That may be luck, if only a few founders arrived, or it may be selection. The authors say that knowing the gene should help to settle the question.\n\nThe names carry a story as well. “Lady” means the Virgin Mary. Early painters often gave her a red cloak. People saw her seven joys and seven sorrows in the seven spots. In Vietnamese the beetle has a very different name: bọ rùa, the turtle bug."
+    },
+    "vi": {
+      "kids": "Một chú bọ rùa mới chui ra khỏi lớp vỏ cũ. Ơ, chấm của chú đâu rồi? Chú nhạt màu và mềm oặt! Hãy đợi vài tiếng. Lớp cánh cứng dần, và màu sắc từ từ hiện ra.\n\nMàu rực rỡ ấy là lời nhắn cho lũ chim: “Đừng ăn tôi! Tôi dở lắm!” Nếu bị chọc vào người, bọ rùa rỉ ra những giọt đắng, hôi từ đầu gối. Eo ơi!\n\nCàng nhiều chấm thì bọ rùa càng già à? Không phải đâu. Bọ rùa bảy chấm thì lúc nào cũng có bảy chấm, dù già hay trẻ.",
+      "explorer": "Bọ rùa thuộc nhóm bọ cánh cứng, và cái “mai” đỏ trên lưng thật ra là đôi cánh trước đã cứng lại. Đôi cánh để bay được gấp gọn bên dưới. Màu của nó đến từ hai loại sắc tố. Sắc tố đỏ và cam phủ một số chỗ. Những chỗ còn lại là sắc tố đen, gọi là melanin.\n\nHoa văn được vẽ khi con vật còn là nhộng, giai đoạn nằm yên giữa ấu trùng và con trưởng thành. Lúc mới chui ra, bọ rùa vẫn nhợt nhạt. Trong vài tiếng, thân nó cứng lại và hoa văn hiện lên.\n\nChấm để làm gì? Để cảnh báo. Bọ rùa trữ chất đắng trong người, mà màu đỏ với màu đen thì khó lẫn vào đâu được. Nhưng không phải bọ rùa nào cũng có chấm. Có hơn 6.000 loài, và một số loài mang sọc hay ô vuông. Còn số chấm thì không bao giờ cho bạn biết tuổi của nó.",
+      "adult": "Bọ rùa Harlequin ở châu Á là ngôi sao của câu chuyện này. Chỉ một loài mà có hơn 200 kiểu hoa văn. Con thì màu cam với hai chục chấm đen nhỏ, con thì đen với hai mảng đỏ, có con gần như chẳng có hoa văn gì. Suốt mấy chục năm, các nhà khoa học biết bí mật nằm ở một vùng trong DNA của nó. Nhưng họ không nói được gen nào làm chủ.\n\nNăm 2018, hai nhóm nghiên cứu, trong đó có một nhóm ở Nhật Bản, tìm ra cùng một đáp án. Gen ấy tên là pannier. Đó là một gen lâu đời giúp tạo hình cơ thể côn trùng, được mô tả lần đầu ở ruồi giấm. Khi các nhà nghiên cứu tắt nó đi ở bọ rùa Harlequin, những mảng đen biến mất. Trong cánh non, pannier hoạt động ở đâu thì sắc tố đen xuất hiện ở đó. Nhóm Nhật Bản còn thấy gen này góp phần tạo ra bảy chấm của loài bọ rùa bảy chấm quen thuộc.\n\nVới một con bọ nhỏ và chậm chạp, màu sắc là chuyện nghiêm túc. Máu của nó chứa chất đắng gọi là alkaloid. Khi bị tóm, nó cho một giọt máu rỉ ra ở đầu gối, như phát hàng dùng thử miễn phí. Con chim nào đã nếm một lần thì có thể sẽ tha con sau.\n\nNgười làm vườn thích bọ rùa vì nhiều loài ăn rệp cây, những côn trùng tí hon hút nhựa cây. Cũng vì thế mà bọ rùa Harlequin được đem sang các châu lục khác. Ở đó nó lan ra rất nhanh, và nay đang đe dọa một số loài bọ rùa bản địa.",
+      "deep_dive": "Làm sao một gen vẽ được 200 bức tranh? Manh mối nằm ở những công tắc của gen nhiều hơn là ở chính gen ấy. Pannier mang chỉ dẫn để làm ra một loại protein có khả năng bật tắt các gen khác. Quanh nó là những đoạn DNA quyết định nó làm việc ở đâu và lúc nào. Ở bọ rùa Harlequin, những đoạn này khác nhau rất nhiều giữa các dạng màu.\n\nCác nhà nghiên cứu đọc DNA của vài dạng và thấy nhiều mảnh trong vùng này đã bị lật ngược, có mảnh lật hơn một lần. Khi cha mẹ truyền DNA cho con, mảnh bị lật khó trộn lẫn với mảnh không bị lật. Vì thế mỗi phiên bản công tắc thường được truyền lại nguyên cả bộ. Khi một con bọ rùa nhận hai bộ khác nhau, các mảng đen của cả hai có thể cộng dồn lại.\n\nThời điểm cũng quan trọng. Trong nhộng, cả hai sắc tố bắt đầu xuất hiện vào khoảng 80 giờ sau khi hóa nhộng. Vùng đỏ hiện ra khi sắc tố đỏ tích lại, vùng đen hiện ra nhờ melanin. Hai vùng khớp với nhau như các mảnh ghép hình, vì tấm bản đồ đã được vạch từ trước, khi pannier đánh dấu những chỗ sẽ thành màu đen.\n\nVì sao lại giữ nhiều kiểu hoa văn cùng lúc như vậy? Chưa ai biết chắc. Tỉ lệ các kiểu thay đổi theo từng nơi, nên khí hậu có thể có vai trò. Cũng có thể gen này ảnh hưởng đến những đặc điểm khác giúp bọ rùa sống sót và sinh con. Có một điều kỳ lạ. Ở phần lớn những nơi bọ rùa Harlequin được đưa tới, trừ châu Âu, gần như con nào cũng đỏ với nhiều chấm đen. Đó có thể là do may rủi, nếu lúc đầu chỉ có vài con đặt chân tới, hoặc do chọn lọc tự nhiên. Nhóm tác giả cho rằng biết được gen này sẽ giúp trả lời câu hỏi ấy.\n\nTên gọi cũng mang theo câu chuyện. Trong tiếng Anh, chữ “lady” trong “ladybug” chỉ Đức Mẹ Maria, người hay được vẽ với áo choàng đỏ trong tranh thời xưa. Người ta thấy trong bảy chấm ấy bảy niềm vui và bảy nỗi buồn của bà. Còn tiếng Việt thì gọi theo một ý hoàn toàn khác: bọ rùa, tức là con bọ giống con rùa."
+    }
+  },
+  "didYouKnow": {
+    "en": "Baby ladybugs look nothing like their parents. They are long, with six legs and no wings, and many of them eat aphids too!",
+    "vi": "Bọ rùa con trông chẳng giống bố mẹ chút nào. Chúng có thân dài, sáu chân, chưa có cánh, và nhiều con cũng ăn rệp cây!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "pigment",
+        "vi": "sắc tố"
+      },
+      "meaning": {
+        "en": "A substance that gives something its color.",
+        "vi": "Chất tạo ra màu cho một vật."
+      }
+    },
+    {
+      "term": {
+        "en": "pupa",
+        "vi": "nhộng"
+      },
+      "meaning": {
+        "en": "The resting stage in which a young insect becomes an adult.",
+        "vi": "Giai đoạn nằm yên để côn trùng non biến thành con trưởng thành."
+      }
+    },
+    {
+      "term": {
+        "en": "aphid",
+        "vi": "rệp cây"
+      },
+      "meaning": {
+        "en": "A tiny insect that sucks juice from plants.",
+        "vi": "Côn trùng tí hon hút nhựa cây."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a brand-new adult ladybug look like?",
+        "vi": "Bọ rùa trưởng thành vừa chui ra trông thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Pale and soft",
+          "vi": "Nhạt màu và mềm"
+        },
+        {
+          "en": "Bright blue and furry",
+          "vi": "Xanh biếc và đầy lông"
+        },
+        {
+          "en": "Black all over, with a long tail",
+          "vi": "Đen tuyền, có đuôi dài"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Its colors show up over the next few hours.",
+        "vi": "Vài tiếng sau, màu sắc mới hiện ra."
+      }
+    },
+    {
+      "question": {
+        "en": "How many spots does a very old seven-spotted ladybug have?",
+        "vi": "Bọ rùa bảy chấm khi đã già có mấy chấm?"
+      },
+      "choices": [
+        {
+          "en": "One for each birthday",
+          "vi": "Mỗi năm thêm một chấm"
+        },
+        {
+          "en": "Seven",
+          "vi": "Bảy"
+        },
+        {
+          "en": "None, they fall off",
+          "vi": "Không còn, rụng hết rồi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The spots do not count its age.",
+        "vi": "Số chấm không cho biết tuổi."
+      }
+    }
+  ],
+  "related": [
+    "why-butterflies-have-colors",
+    "how-poison-frogs-get-poison",
+    "how-bombardier-beetles-fire",
+    "why-freckles-form"
+  ],
+  "sources": [
+    {
+      "title": "Nature Communications: The gene behind the ladybird's patterns (Ando and others, 2018)",
+      "url": "https://www.nature.com/articles/s41467-018-06116-1"
+    },
+    {
+      "title": "CSIRO Entomology: Life history of ladybird beetles",
+      "url": "https://ento.csiro.au/biology/ladybirds/aboutLadybirds2.htm"
+    },
+    {
+      "title": "The Conversation: In red and black, the genetics of ladybug spots",
+      "url": "https://theconversation.com/in-red-and-black-the-genetics-of-ladybug-spots-104811"
+    },
+    {
+      "title": "University of Wisconsin-Milwaukee Field Station: Ladybugs three",
+      "url": "https://uwm.edu/field-station/bug-of-the-week/ladybugs-three/"
+    },
+    {
+      "title": "Wikipedia: Coccinellidae",
+      "url": "https://en.wikipedia.org/wiki/Coccinellidae"
+    },
+    {
+      "title": "Wikipedia: Harmonia axyridis",
+      "url": "https://en.wikipedia.org/wiki/Harmonia_axyridis"
+    },
+    {
+      "title": "Wikipedia: Coccinella septempunctata",
+      "url": "https://en.wikipedia.org/wiki/Coccinella_septempunctata"
+    }
+  ]
+}

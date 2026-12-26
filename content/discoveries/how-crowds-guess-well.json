@@ -1,0 +1,196 @@
+{
+  "slug": "how-crowds-guess-well",
+  "category": "science",
+  "color": "berry",
+  "icon": "🐂",
+  "title": {
+    "en": "When a whole crowd guesses",
+    "vi": "Khi cả đám đông cùng đoán"
+  },
+  "hook": {
+    "en": "Hundreds of people guess the weight of one ox. What if you mix all the guesses?",
+    "vi": "Hàng trăm người đoán cân nặng một con bò. Nếu trộn mọi câu trả lời lại thì sao?"
+  },
+  "search": {
+    "en": [
+      "average",
+      "estimate",
+      "median",
+      "Galton",
+      "statistics",
+      "candy jar",
+      "mean"
+    ],
+    "vi": [
+      "trung bình",
+      "ước lượng",
+      "trung vị",
+      "Galton",
+      "thống kê",
+      "hũ kẹo",
+      "số đông"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a glass jar full of colorful candies. Four cards with question marks float around it, as if people were guessing the number",
+      "vi": "Hình vẽ một hũ thủy tinh đầy kẹo nhiều màu. Bốn tấm thẻ có dấu hỏi ở xung quanh, như thể mọi người đang đoán số kẹo"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "At a fair in 1906, 787 people guessed the weight of an ox. How far off was the average of all their guesses?",
+      "vi": "Ở một hội chợ năm 1906, 787 người đoán cân nặng một con bò. Trung bình mọi câu trả lời lệch bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "It was not off at all",
+        "vi": "Không lệch chút nào"
+      },
+      {
+        "en": "By as much as a grown man",
+        "vi": "Bằng cả một người lớn"
+      },
+      {
+        "en": "By about half an ox",
+        "vi": "Khoảng nửa con bò"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Some guessed too high, others too low. Together the mistakes canceled out, and the average was exactly right: 1,197 pounds.",
+      "vi": "Người đoán cao quá, người đoán thấp quá. Gộp lại, các sai lệch bù cho nhau, và số trung bình đúng y: khoảng 543 kilôgam."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "How many candies are in a big jar? Hard to say! One child guesses too many. Another too few.\n\nWrite down all the guesses. Put them in a row, from small to big. Look at the one in the middle. Often it is close to the real number! At an old fair, the average of 787 guesses was exactly right!\n\nWhy? Because the guesses that are too big and too small balance each other, like children on a seesaw.\n\nBut everyone must guess alone. If you copy your friend, you also copy the mistake!",
+      "explorer": "In 1906 there was a contest at a fair in Plymouth, England. Who could guess how much an ox would weigh as meat? Many people bought a card and wrote down a number. Among them were butchers and farmers, but also people who knew little about cattle.\n\nThe scholar Francis Galton borrowed the cards afterward. He had 787 guesses. He expected little from the crowd, but the middle guess was only about 1 percent too high. And the average was perfect!\n\nIt works because people make different mistakes. Some guess too high, some too low, and much of that cancels out.\n\nBut a crowd isn't magic. It fails when nobody has any idea, or when everyone makes the same mistake. And it gets worse when people peek at each other's answers.\n\nTry it with a jar of candies and your class. Everyone writes the number down secretly!",
+      "adult": "Francis Galton was 85 when he published one of the most quoted little papers in statistics. At a livestock show in Plymouth, visitors could pay sixpence to guess the weight of an ox after slaughter. Galton borrowed the cards and sorted 787 usable guesses.\n\nHe was interested in the middle one, with as many guesses above it as below. He reported 1,207 pounds, against a true weight of 1,198. That was a surprisingly good result for what he called the voice of the people.\n\nMore than a century later, the economist Kenneth Wallis went back to Galton's notes and found small slips. The middle guess was really 1,208 pounds and the ox weighed 1,197. The average of all the guesses, though, was also 1,197 pounds. The crowd had been exactly right.\n\nSuch perfection is luck. That the crowd did well is not. Each guess contains a little knowledge and a personal error. If the errors point in different directions, they shrink when many guesses are combined.\n\nThat is why two things matter. The guessers must know at least something, and they must judge independently. When 144 students in Zurich answered number questions, seeing the answers of others made their guesses more alike but not better. They even felt more certain. Later work found that sharing guesses can sometimes help as well. A shared prejudice, however, never averages out, no matter how many people are asked.",
+      "deep_dive": "What is the best way to combine guesses? Take five people who estimate the candies in a jar: 40, 55, 70, 90 and 120. The mean is 375 divided by 5, which is 75. The middle guess, called the median, is 70. If there are really 72 candies, both are close, although the five people are off by more than 23 on average.\n\nNow the last person writes 1,000 instead of 120, as a joke. The mean jumps to 251. The median stays at 70. That is why Galton preferred the median: one crank cannot pull it far. At the ox contest, the fee of sixpence kept most jokers away, so the mean did well too.\n\nOne thing is mathematically certain. The mean can never be further from the truth than the guessers are on average. In the worst case, when everyone errs in the same direction, it is exactly as bad as they are. It gets better only when some guess too high and others too low. The gain comes from the differences, not from the size of the crowd alone.\n\nThis explains when crowds go wrong. In a stock market bubble, people watch each other instead of the facts. Everyone buys because everyone is buying, and the many opinions become a single one. The writer James Surowiecki, who made the idea popular in 2004, therefore named variety and independence among his conditions for a wise crowd.\n\nAn expert can also beat the crowd when the knowledge needed is rare. A thousand passersby cannot replace one doctor reading an X-ray. And a crowd that guesses a number well has not shown that it decides wisely. For an ox there is a scale in the end. For many big questions there is none."
+    },
+    "vi": {
+      "kids": "Trong hũ lớn kia có bao nhiêu viên kẹo? Khó nói quá! Bạn này đoán nhiều quá. Bạn kia lại đoán ít quá.\n\nGiờ hãy làm một việc thật khéo. Ghi lại mọi con số. Xếp chúng thành hàng, từ bé đến lớn. Rồi nhìn vào số nằm chính giữa. Nó thường khá gần số thật đấy! Ngày xưa ở một hội chợ, 787 người đoán cân nặng một con bò. Số trung bình của họ đúng y!\n\nVì sao vậy? Vì những số quá lớn và quá bé cân bằng nhau, giống như các bạn nhỏ ngồi hai đầu bập bênh.\n\nNhưng mỗi người phải tự đoán một mình. Nếu chép của bạn, bạn chép luôn cả chỗ sai!",
+      "explorer": "Năm 1906, tại một hội chợ ở Plymouth, nước Anh, có một cuộc thi. Ai đoán được một con bò sau khi mổ sẽ cho bao nhiêu thịt? Rất nhiều người mua thẻ và viết ra một con số. Trong đó có người bán thịt, có nông dân, nhưng cũng có người chẳng biết gì mấy về bò.\n\nSau đó học giả Francis Galton mượn lại các tấm thẻ. Ông có 787 câu trả lời. Ông không trông đợi nhiều ở đám đông, vậy mà con số nằm chính giữa chỉ cao hơn thực tế khoảng 1 phần trăm. Còn số trung bình thì đúng tuyệt đối!\n\nCách này hiệu quả vì mỗi người sai một kiểu. Người đoán cao, người đoán thấp, và phần lớn bù trừ cho nhau.\n\nNhưng đám đông không có phép màu. Nó thất bại khi chẳng ai biết gì, hoặc khi tất cả cùng sai một kiểu. Và nó kém đi khi người ta nhìn trộm câu trả lời của nhau.\n\nHãy thử với một hũ kẹo và cả lớp bạn. Nhớ là ai cũng phải viết số của mình thật bí mật!",
+      "adult": "Francis Galton đã 85 tuổi khi công bố một trong những bài viết ngắn được nhắc đến nhiều nhất của ngành thống kê. Tại một hội chợ gia súc ở Plymouth, khách tham quan có thể trả sáu xu để đoán cân nặng một con bò sau khi mổ. Galton mượn lại các tấm thẻ và sắp xếp 787 câu trả lời dùng được.\n\nÔng quan tâm đến con số nằm chính giữa, tức là số có bao nhiêu câu trả lời cao hơn thì cũng có bấy nhiêu câu thấp hơn. Ông ghi con số đó là 1.207 pound, còn cân nặng thật là 1.198 pound, tức khoảng 543 kilôgam. Đó là kết quả tốt đến bất ngờ của thứ mà ông gọi là tiếng nói của nhân dân.\n\nHơn một thế kỷ sau, nhà kinh tế học Kenneth Wallis xem lại sổ sách của Galton và phát hiện vài lỗi nhỏ. Con số chính giữa thật ra là 1.208 pound, còn con bò nặng 1.197 pound. Thế nhưng trung bình của mọi câu trả lời cũng là 1.197 pound. Đám đông đã đúng tuyệt đối.\n\nHoàn hảo đến vậy là nhờ may mắn. Còn việc đám đông đoán tốt thì không phải. Mỗi câu trả lời chứa một chút hiểu biết và một sai lệch riêng. Nếu các sai lệch hướng về nhiều phía, chúng sẽ nhỏ lại khi gộp nhiều câu trả lời với nhau.\n\nVì thế có hai điều quan trọng. Người đoán phải biết ít nhiều về chuyện đó, và phải tự mình suy xét. Khi 144 sinh viên ở Zurich trả lời các câu hỏi về con số, việc nhìn thấy câu trả lời của người khác khiến họ đoán giống nhau hơn chứ không đúng hơn. Họ thậm chí còn thấy tự tin hơn. Nghiên cứu về sau cho thấy trao đổi với nhau đôi khi cũng có ích. Nhưng một định kiến chung thì không bao giờ tự triệt tiêu, dù hỏi bao nhiêu người đi nữa.",
+      "deep_dive": "Gộp các câu trả lời thế nào là tốt nhất? Hãy lấy năm người ước lượng số kẹo trong hũ: 40, 55, 70, 90 và 120. Số trung bình là 375 chia 5, bằng 75. Con số nằm chính giữa, gọi là trung vị, là 70. Nếu thật ra có 72 viên kẹo thì cả hai đều rất gần, dù tính trung bình năm người ấy đoán lệch hơn 23 viên.\n\nBây giờ người cuối cùng viết 1.000 thay cho 120 để đùa. Số trung bình nhảy lên 251. Trung vị vẫn là 70. Đó là lý do Galton thích trung vị hơn: một kẻ lập dị không thể kéo nó đi xa. Ở cuộc thi đoán con bò, khoản phí sáu xu đã khiến phần lớn người thích đùa bỏ cuộc, nên số trung bình cũng cho kết quả tốt.\n\nCó một điều chắc chắn về mặt toán học. Số trung bình không bao giờ cách sự thật xa hơn mức lệch trung bình của những người đoán. Trường hợp tệ nhất, khi mọi người cùng sai về một phía, nó cũng tệ đúng bằng họ. Nó chỉ tốt hơn khi có người đoán cao và có người đoán thấp. Cái lợi đến từ sự khác biệt, chứ không chỉ từ số người đông.\n\nĐiều này giải thích khi nào đám đông sai lầm. Trong một cơn bong bóng chứng khoán, người ta nhìn nhau thay vì nhìn vào sự thật. Ai cũng mua vì ai cũng đang mua, và rất nhiều ý kiến biến thành chỉ một ý kiến. Vì thế James Surowiecki, tác giả đã phổ biến ý tưởng này vào năm 2004, đưa sự đa dạng và tính độc lập vào danh sách điều kiện để đám đông trở nên khôn ngoan.\n\nChuyên gia cũng có thể giỏi hơn đám đông, đó là khi thứ kiến thức cần đến rất hiếm. Một nghìn người qua đường không thể thay một bác sĩ đọc phim X-quang. Và một đám đông đoán số giỏi chưa chứng tỏ rằng nó quyết định sáng suốt. Với con bò, cuối cùng đã có cái cân. Với nhiều câu hỏi lớn thì không có cái cân nào."
+    }
+  },
+  "didYouKnow": {
+    "en": "Guess how many candies are in the jar in our picture, and ask your family to guess too. Then compare: we drew exactly 120!",
+    "vi": "Bạn hãy đoán xem trong hũ ở hình của chúng tôi có bao nhiêu viên kẹo, rồi rủ cả nhà cùng đoán. Sau đó so thử nhé: chúng tôi vẽ đúng 120 viên!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "average (mean)",
+        "vi": "số trung bình"
+      },
+      "meaning": {
+        "en": "All the numbers added up and divided equally",
+        "vi": "Cộng mọi con số lại rồi chia đều"
+      }
+    },
+    {
+      "term": {
+        "en": "median",
+        "vi": "trung vị"
+      },
+      "meaning": {
+        "en": "The number in the middle when all are lined up by size",
+        "vi": "Số nằm chính giữa khi xếp tất cả theo thứ tự lớn nhỏ"
+      }
+    },
+    {
+      "term": {
+        "en": "independent",
+        "vi": "độc lập"
+      },
+      "meaning": {
+        "en": "Without looking at what others say",
+        "vi": "Ở đây: không nhìn xem người khác nói gì"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why should everyone write down their guess in secret?",
+        "vi": "Vì sao mỗi người nên viết con số của mình thật bí mật?"
+      },
+      "choices": [
+        {
+          "en": "So that nobody can win the prize",
+          "vi": "Để không ai giành được giải thưởng"
+        },
+        {
+          "en": "So that the guesses are all equal",
+          "vi": "Để mọi câu trả lời đều bằng nhau"
+        },
+        {
+          "en": "So that mistakes are not copied",
+          "vi": "Để không ai chép cái sai của nhau"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "If all follow one person, all share that person's mistake. Then nothing can cancel out.",
+        "vi": "Nếu mọi người theo một người, tất cả cùng mắc lỗi của người đó. Khi ấy chẳng còn gì bù trừ được."
+      }
+    },
+    {
+      "question": {
+        "en": "You put all the guesses in a row, from small to big. Which one is often close to the real number?",
+        "vi": "Bạn xếp mọi con số thành hàng, từ bé đến lớn. Số nào thường gần với số thật?"
+      },
+      "choices": [
+        {
+          "en": "The biggest one of all",
+          "vi": "Số lớn nhất trong hàng"
+        },
+        {
+          "en": "The one in the middle",
+          "vi": "Số nằm chính giữa"
+        },
+        {
+          "en": "The very first one",
+          "vi": "Số đứng đầu tiên"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Guesses that are too big and too small balance each other, like children on a seesaw.",
+        "vi": "Những số quá lớn và quá bé cân bằng nhau, giống như các bạn nhỏ ngồi hai đầu bập bênh."
+      }
+    }
+  ],
+  "related": [
+    "what-is-game-theory",
+    "how-traffic-jams-appear",
+    "how-ancient-people-measured-earth",
+    "how-ants-work-together"
+  ],
+  "sources": [
+    {
+      "title": "Revisiting Francis Galton's forecasting competition (Statistical Science, arXiv)",
+      "url": "https://arxiv.org/abs/1410.3989"
+    },
+    {
+      "title": "Wisdom of the crowd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
+    },
+    {
+      "title": "The Wisdom of Crowds (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/The_Wisdom_of_Crowds"
+    },
+    {
+      "title": "Wisdom of the crowds: expert Q&A (PBS NOVA)",
+      "url": "https://www.pbs.org/wgbh/nova/article/george-statistics"
+    },
+    {
+      "title": "Effects of social influence on the wisdom of crowds (arXiv)",
+      "url": "https://arxiv.org/abs/1204.3463"
+    }
+  ]
+}

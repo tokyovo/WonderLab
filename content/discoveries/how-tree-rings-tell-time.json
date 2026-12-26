@@ -1,0 +1,199 @@
+{
+  "slug": "how-tree-rings-tell-time",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🪵",
+  "title": {
+    "en": "How tree rings tell time",
+    "vi": "Vòng gỗ kể chuyện năm tháng"
+  },
+  "hook": {
+    "en": "A tree writes a diary its whole life, without paper or pen.",
+    "vi": "Cả đời mình, cái cây viết nhật ký mà chẳng cần giấy bút."
+  },
+  "search": {
+    "en": [
+      "stump",
+      "wood",
+      "age of a tree",
+      "drought",
+      "Angkor",
+      "Vikings",
+      "climate"
+    ],
+    "vi": [
+      "gốc cây",
+      "tuổi của cây",
+      "thớ gỗ",
+      "pơ mu",
+      "hạn hán",
+      "Angkor",
+      "khí hậu"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A polished slice of bald cypress wood with many light and dark rings around a small center.",
+      "vi": "Một lát gỗ bụt mọc được đánh bóng, có nhiều vòng sáng và sẫm bao quanh phần tâm nhỏ."
+    },
+    "credit": "James St. John / Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_rings_in_Taxodium_distichum_wood_(bald_cypress)_1_(24518408267).jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "A tree gets a new ring every year. Where does the newest one grow?",
+      "vi": "Mỗi năm cây có thêm một vòng mới. Vòng mới nhất nằm ở đâu?"
+    },
+    "choices": [
+      {
+        "en": "Right in the middle",
+        "vi": "Ngay chính giữa"
+      },
+      {
+        "en": "Just under the bark",
+        "vi": "Ngay dưới vỏ cây"
+      },
+      {
+        "en": "Between the old rings",
+        "vi": "Xen giữa các vòng cũ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The tree grows on the outside. The ring in the middle is the oldest, from when the tree was tiny.",
+      "vi": "Cây lớn lên từ phía ngoài. Vòng ở giữa là vòng già nhất, có từ khi cây còn bé tí."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Look at a sawed tree trunk. You see ring after ring.\n\nMany trees make one new ring every year. In spring the tree grows fast, and the wood is light. Later it grows slowly, and the wood is dark. Light and dark together make one year.\n\nThe middle ring is from when the tree was a baby. New rings grow outside, just under the bark.\n\nA wide ring says: “That was a good year with lots of rain!” A thin ring says: “I was thirsty.”\n\nCan you find the year you were born?",
+      "explorer": "Under the bark, a tree has a very thin layer that makes new wood. In places with clear seasons, it works fast in spring and slowly toward the end of summer. Fast wood is light, slow wood is dark. Together they make one ring for one year.\n\nYou can read more than age from the rings. Rain and a long summer give a wide ring. A drought gives a narrow one. The trees of a region all live through the same weather, so their patterns match, a bit like a barcode.\n\nDo you have to cut the tree down? No. Researchers drill out a thin stick of wood, called a core.\n\nIn Vietnam's Bidoup Núi Bà National Park they did this with rare pơ mu trees high in the cloud forest. Some were more than 1,000 years old. Their rings told of terrible droughts about 600 years ago.",
+      "adult": "Counting tree rings sounds like child's play. The real art begins when you compare them.\n\nTrees in the same area have good years and bad years together. That creates a sequence of wide and narrow rings that never repeats in exactly the same way. If the early years of a living tree match the last years of an old beam, the two can be joined. With beams and other old wood, researchers in central Europe have built a chain that goes back more than 12,000 years without a gap.\n\nAnyone who finds a piece of old wood can look for its place in that chain. A house near Boston was said to date from around 1640. A core from one of its beams showed that the oak had been felled in 1637 or 1638.\n\nIn the tropics it is harder, because many trees there have no clear rings. That makes the old pơ mu trees in Vietnam's Bidoup Núi Bà National Park all the more precious. A team led by Brendan Buckley took thin cores from them and reconstructed the climate from 1250 to 2008. Two long droughts stood out, one in the middle of the 14th century and one at the beginning of the 15th. Around that time, the great city of Angkor went into decline.\n\nDid drought destroy Angkor? Buckley puts it carefully. He would not say that climate caused the collapse, but 30 years of drought must have had an effect.",
+      "deep_dive": "The study of tree rings has a long name, dendrochronology, and an unusual founder. Andrew Ellicott Douglass was an astronomer. In the early 20th century he was looking for traces of the Sun's cycles and suspected that he might find them in wood. From that grew a laboratory at the University of Arizona that is still known for tree rings.\n\nSimple counting can go wrong. If a drought strikes in the middle of summer and rain follows, a tree may form two rings in one year. In a terrible year it may form none in some places. So experts never rely on one trunk. They compare many until the mistakes stand out.\n\nRings also help another clock. Radiocarbon dating measures how much of a certain kind of carbon is left in old material. But the amount in the air has changed over time. Because the year of each ring is known, wood can show how much there was in any given year. The curve used worldwide rests on tree rings for its most recent 13,900 years.\n\nSometimes the two methods together give an astonishing answer. In the year 993, the radiocarbon in the air jumped, and trees around the world stored that jump in one ring. Researchers looked for it in pieces of wood from an old Norse settlement in Newfoundland, Canada. They found it and then counted the rings out to the bark. The trees had been cut in 1021, almost five hundred years before Columbus crossed the ocean.\n\nThe trees that know the most are old and have often stood in hard places for a long time. In Vietnam, Buckley's team had to hike far up into the mountains to find pơ mu trees that loggers had never reached. When such a tree is cut down, more than wood is lost. A record of a thousand years ends as well, one that nobody has read yet."
+    },
+    "vi": {
+      "kids": "Bạn hãy nhìn một thân cây đã cưa ngang. Có những chiếc vòng, vòng này ôm lấy vòng kia.\n\nNhiều loài cây mỗi năm có thêm một vòng mới. Mùa xuân cây lớn nhanh, gỗ có màu nhạt. Cuối mùa cây lớn chậm, gỗ có màu sẫm. Một phần nhạt và một phần sẫm là một năm.\n\nVòng ở giữa có từ khi cây còn bé tí. Mỗi vòng mới mọc bao quanh các vòng cũ, ngay dưới vỏ cây.\n\nVòng rộng nói: “Năm ấy tốt lắm, mưa nhiều!” Vòng hẹp nói: “Năm ấy tôi khát nước.”\n\nBạn có tìm được năm mình ra đời không?",
+      "explorer": "Dưới lớp vỏ, cây có một lớp rất mỏng chuyên tạo ra gỗ mới. Ở những nơi bốn mùa rõ rệt, lớp này làm việc nhanh vào mùa xuân và chậm dần khi hè sắp hết. Gỗ lớn nhanh thì nhạt màu, gỗ lớn chậm thì sẫm màu. Hai phần ấy hợp lại thành một vòng của một năm.\n\nVòng gỗ không chỉ cho biết tuổi. Mưa đủ và mùa hè dài thì vòng rộng. Hạn hán thì vòng hẹp. Cây cối trong một vùng cùng trải qua thời tiết như nhau, nên các vòng của chúng khớp với nhau, hơi giống mã vạch.\n\nCó phải đốn cây xuống mới xem được không? Không. Các nhà nghiên cứu khoan lấy ra một que gỗ mảnh, gọi là lõi khoan.\n\nỞ Vườn quốc gia Bidoup Núi Bà của Việt Nam, họ đã làm như thế với những cây pơ mu quý hiếm trên rừng mây mù. Có cây hơn 1.000 năm tuổi. Vòng gỗ của chúng kể về những trận hạn hán khủng khiếp cách đây khoảng 600 năm.",
+      "adult": "Đếm vòng gỗ nghe như trò trẻ con. Nghệ thuật thật sự bắt đầu khi ta so sánh chúng với nhau.\n\nCây cối trong cùng một vùng có chung những năm tốt và năm xấu. Từ đó sinh ra một chuỗi vòng rộng, vòng hẹp không bao giờ lặp lại y hệt. Nếu những năm đầu của một cây đang sống khớp với những năm cuối của một thanh xà cũ, ta có thể nối hai chuỗi lại. Nhờ xà nhà và nhiều mẩu gỗ cổ khác, các nhà nghiên cứu ở Trung Âu đã nối được một chuỗi dài hơn 12.000 năm không đứt quãng.\n\nAi tìm được một mảnh gỗ cổ có thể dò xem nó nằm ở đâu trong chuỗi ấy. Có một ngôi nhà gần Boston được cho là xây khoảng năm 1640. Lõi khoan từ một thanh xà cho thấy cây sồi đã bị đốn vào năm 1637 hoặc 1638.\n\nỞ vùng nhiệt đới thì khó hơn, vì nhiều loài cây không có vòng rõ ràng. Bởi vậy, những cây pơ mu già ở Vườn quốc gia Bidoup Núi Bà càng quý. Nhóm của Brendan Buckley lấy lõi khoan mảnh từ chúng và dựng lại khí hậu từ năm 1250 đến năm 2008. Hai đợt hạn hán dài hiện ra rất rõ, một đợt giữa thế kỷ 14 và một đợt đầu thế kỷ 15. Khoảng thời gian đó, kinh thành Angkor rộng lớn bắt đầu suy tàn.\n\nCó phải hạn hán đã làm Angkor sụp đổ? Buckley nói rất thận trọng. Ông không cho rằng khí hậu gây ra sự sụp đổ, nhưng 30 năm hạn hán thì chắc chắn phải để lại hậu quả.",
+      "deep_dive": "Ngành nghiên cứu vòng gỗ có một cái tên dài, dendrochronology, tức niên đại học thụ mộc, và một người sáng lập khá đặc biệt. Andrew Ellicott Douglass vốn là nhà thiên văn. Đầu thế kỷ 20, ông đi tìm dấu vết các chu kỳ của Mặt Trời và nghĩ rằng có thể thấy chúng trong gỗ. Từ đó ra đời một phòng thí nghiệm ở Đại học Arizona, đến nay vẫn nổi tiếng về vòng gỗ.\n\nChỉ đếm thôi thì có thể nhầm. Nếu giữa mùa hè xảy ra hạn hán rồi mưa trở lại, cây có thể tạo hai vòng trong một năm. Vào một năm quá tệ, có chỗ trên thân cây không tạo được vòng nào. Vì vậy các chuyên gia không bao giờ dựa vào một thân cây duy nhất. Họ so sánh nhiều cây cho đến khi chỗ sai lộ ra.\n\nVòng gỗ còn giúp chỉnh một chiếc đồng hồ khác. Phương pháp carbon phóng xạ đo xem trong vật cổ còn lại bao nhiêu một loại carbon đặc biệt. Nhưng lượng carbon này trong không khí đã thay đổi theo thời gian. Vì biết chính xác năm của từng vòng, người ta có thể dùng gỗ để xem năm nào có bao nhiêu. Đường chuẩn được dùng trên khắp thế giới dựa vào vòng gỗ cho 13.900 năm gần đây nhất.\n\nĐôi khi hai phương pháp kết hợp lại cho câu trả lời đáng kinh ngạc. Năm 993, lượng carbon phóng xạ trong không khí tăng vọt, và cây cối khắp thế giới lưu lại cú nhảy ấy trong một vòng gỗ. Các nhà nghiên cứu tìm nó trong những mẩu gỗ ở một khu định cư cổ của người Bắc Âu tại Newfoundland, Canada. Họ tìm thấy, rồi đếm tiếp các vòng ra đến vỏ. Những cái cây đó đã bị đốn vào năm 1021, gần năm trăm năm trước khi Columbus vượt đại dương.\n\nNhững cây biết nhiều chuyện nhất là cây già, thường đã đứng rất lâu ở những nơi khắc nghiệt. Ở Việt Nam, nhóm của Buckley phải đi bộ lên tận vùng núi cao mới tìm được những cây pơ mu mà người khai thác gỗ chưa từng chạm tới. Khi một cái cây như thế bị đốn, thứ mất đi không chỉ là gỗ. Một cuốn sử nghìn năm cũng khép lại, khi chưa ai kịp đọc."
+    }
+  },
+  "didYouKnow": {
+    "en": "Nobody has to cut a tree down to count its rings. Researchers drill out a stick of wood as thin as a pencil.",
+    "vi": "Muốn đếm vòng gỗ, không cần phải đốn cây. Các nhà nghiên cứu khoan lấy ra một que gỗ mảnh như cây bút chì."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "bark",
+        "vi": "vỏ cây"
+      },
+      "meaning": {
+        "en": "The outer skin of a tree.",
+        "vi": "Lớp da bên ngoài của cây."
+      }
+    },
+    {
+      "term": {
+        "en": "drought",
+        "vi": "hạn hán"
+      },
+      "meaning": {
+        "en": "A long time with too little rain.",
+        "vi": "Thời gian dài có quá ít mưa."
+      }
+    },
+    {
+      "term": {
+        "en": "core",
+        "vi": "lõi khoan"
+      },
+      "meaning": {
+        "en": "A thin stick of wood drilled out of a tree.",
+        "vi": "Que gỗ mảnh được khoan lấy ra từ thân cây."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a thin ring often tell us?",
+        "vi": "Một vòng gỗ hẹp thường cho ta biết điều gì?"
+      },
+      "choices": [
+        {
+          "en": "The year was dry",
+          "vi": "Năm ấy khô hạn"
+        },
+        {
+          "en": "The tree was cut",
+          "vi": "Cây đã bị đốn"
+        },
+        {
+          "en": "A bird lived there",
+          "vi": "Có chim từng ở đó"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "With little water, a tree grows only a little.",
+        "vi": "Thiếu nước thì cây chỉ lớn thêm được một chút."
+      }
+    },
+    {
+      "question": {
+        "en": "How do researchers count rings without cutting the tree down?",
+        "vi": "Làm sao đếm được vòng gỗ mà không phải đốn cây?"
+      },
+      "choices": [
+        {
+          "en": "They knock on the trunk",
+          "vi": "Gõ nhẹ vào thân cây"
+        },
+        {
+          "en": "They drill out a thin stick",
+          "vi": "Khoan lấy một que gỗ"
+        },
+        {
+          "en": "They measure the shadow",
+          "vi": "Đo chiếc bóng của cây"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The stick shows all the rings, like a slice of the tree.",
+        "vi": "Trên que gỗ có đủ các vòng, như một lát cắt của cây."
+      }
+    }
+  ],
+  "related": [
+    "how-the-oldest-trees-live",
+    "how-trees-drink-so-high",
+    "how-angkor-managed-water",
+    "why-we-have-seasons"
+  ],
+  "sources": [
+    {
+      "title": "National Park Service: Tree rings and the tales they tell",
+      "url": "https://www.nps.gov/articles/000/tree-rings.htm"
+    },
+    {
+      "title": "Columbia Climate School: Did climate influence Angkor's collapse?",
+      "url": "https://news.climate.columbia.edu/2010/03/29/did-climate-influence-angkors-collapse/"
+    },
+    {
+      "title": "Wikipedia: Dendrochronology",
+      "url": "https://en.wikipedia.org/wiki/Dendrochronology"
+    },
+    {
+      "title": "Wikipedia: L'Anse aux Meadows",
+      "url": "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Pơ mu",
+      "url": "https://vi.wikipedia.org/wiki/P%C6%A1_mu"
+    }
+  ]
+}

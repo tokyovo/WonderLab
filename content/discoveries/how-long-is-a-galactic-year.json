@@ -1,0 +1,201 @@
+{
+  "slug": "how-long-is-a-galactic-year",
+  "category": "space",
+  "color": "space",
+  "icon": "🌀",
+  "title": {
+    "en": "How long is a galactic year?",
+    "vi": "Một năm thiên hà dài bao lâu?"
+  },
+  "hook": {
+    "en": "Sit very still for one minute. You have still traveled about 12,000 kilometers!",
+    "vi": "Hãy ngồi thật yên một phút. Vậy mà bạn vẫn đi được khoảng 12.000 kilômét!"
+  },
+  "search": {
+    "en": [
+      "Milky Way",
+      "Sun's orbit",
+      "cosmic year",
+      "speed of the Sun",
+      "dark matter",
+      "solar system"
+    ],
+    "vi": [
+      "dải Ngân Hà",
+      "năm vũ trụ",
+      "đường đi của Mặt Trời",
+      "vật chất tối",
+      "hệ Mặt Trời",
+      "tâm thiên hà"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "An artist's impression of our galaxy from above: a bright bar in the middle and long curved arms of stars around it",
+      "vi": "Hình vẽ của họa sĩ về thiên hà của chúng ta nhìn từ trên xuống: ở giữa là một thanh sáng, xung quanh là những cánh tay sao dài và cong"
+    },
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA10748"
+  },
+  "guess": {
+    "question": {
+      "en": "The Sun travels around the center of our galaxy. Who lived on Earth when the last trip began?",
+      "vi": "Mặt Trời bay vòng quanh tâm thiên hà. Khi vòng gần nhất bắt đầu, ai sống trên Trái Đất?"
+    },
+    "choices": [
+      {
+        "en": "Some of the first dinosaurs",
+        "vi": "Những con khủng long đầu tiên"
+      },
+      {
+        "en": "Mammoths and cave bears",
+        "vi": "Voi ma mút và gấu hang"
+      },
+      {
+        "en": "The first people with fire",
+        "vi": "Những người đầu tiên biết dùng lửa"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "One trip takes about 230 million years. The oldest dinosaurs that we know lived about then.",
+      "vi": "Một vòng mất khoảng 230 triệu năm. Những con khủng long cổ nhất mà ta biết sống vào khoảng thời gian đó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The Earth travels around the Sun. That takes one year. But the Sun does not stand still either!\n\nIt travels around the center of our galaxy, the Milky Way, and takes all the planets with it. It is very fast: about 200 kilometers every second.\n\nBut the path is so long that one trip takes about 230 million years. That is a galactic year. When the last trip began, some of the first dinosaurs were running around!\n\nYou feel nothing, because everything around you travels too.",
+      "explorer": "Think of a galactic year as one big year with twelve months. Then every month is about 19 million years long.\n\nAt the start of the year, the first dinosaurs appear. They live through spring and summer. In the middle of September, a large asteroid strikes the Earth, and all dinosaurs except the birds die out. After that, the mammals have their time. And we humans? We only turn up on the very last day of December. The pyramids, all books and your birthday fit into about the last ten minutes.\n\nHow can we travel so fast without feeling anything? You know this from an airplane or a train. If it moves evenly, you can drink a glass of water without spilling. You only feel speeding up, braking and sharp curves. The Sun's curve is so wide that nobody can feel it.",
+      "adult": "What holds the Sun on its path? Gravity, the same force that keeps the Earth on its path around the Sun. The difference is that no single huge ball sits in the middle. There is a black hole in the center, but it is only a tiny part of the whole. The Sun is held by everything that lies closer to the center: billions of stars, gas and dust.\n\nWe are about 27,000 light-years away from the center. That is roughly halfway to the edge of the bright disk. The other stars that you see at night are traveling along too, each on its own path. Some are a little faster, some a little slower, like cars on a wide highway. So the pictures in the sky change, but far too slowly for one human life.\n\nThat is also why the Sun will never come back to exactly the “same place”. After one trip, its neighbors will be different ones.\n\nExactly how long does the trip take? Nobody can tell you to the year. Some books say 225 million years, others 230 or 250. It depends on how precisely we can measure the distance to the center and our speed. That is hard, because we are sitting in the middle of it.\n\nOne more number for the dinner table: since its birth, the Sun has made only about 20 trips. So in galactic years, it is a young adult!",
+      "deep_dive": "How do you measure a trip that no human being could ever wait for? You do not look at the path but at the speed. Astronomers used the space telescope Gaia to observe 1.6 million quasars, the bright cores of very distant galaxies. They seem to stand still. If our solar system flies in a curve, however, these points of light shift very slightly over the years. In 2020, the team reported that it had found this tiny shift. It shows that we are being pulled toward the center of the Milky Way.\n\nSomething about the trip is strange. In the solar system, the planets far out are much slower than those near the Sun. You would expect the same in the galaxy: slow stars at the edge, fast ones farther in. But most stars in the disk move at about the same speed, a little over 200 kilometers per second, even far out. The stars and gas that we can see do not have enough gravity to hold such fast stars.\n\nSo there must be more there than we see. Most astronomers think that it is dark matter, a kind of matter that gives off no light. What it is made of, nobody knows yet. It must surround the whole galaxy and reach far beyond the last stars.\n\nBecause the speed is similar across the disk but the paths are not, a galactic year is not the same for all stars. A star halfway between us and the center gets around in about half the time. A star at the edge needs much longer. So “one galactic year” always means: one trip of our Sun.\n\nAnd the next one? When the Sun has gone around once more, the continents on Earth will have moved so far that no map of today will help. They may even form one single supercontinent."
+    },
+    "vi": {
+      "kids": "Trái Đất bay quanh Mặt Trời. Mỗi vòng mất một năm. Nhưng Mặt Trời cũng đâu có đứng yên!\n\nNó bay vòng quanh tâm thiên hà của chúng ta, dải Ngân Hà, và mang theo tất cả các hành tinh. Nó bay rất nhanh: khoảng 200 kilômét mỗi giây.\n\nNhưng đường đi dài đến nỗi một vòng mất khoảng 230 triệu năm. Đó là một năm thiên hà. Khi vòng gần nhất bắt đầu, những con khủng long đầu tiên đang chạy nhảy trên Trái Đất!\n\nBạn không cảm thấy gì, vì mọi thứ quanh bạn cũng bay cùng.",
+      "explorer": "Hãy tưởng tượng một năm thiên hà là một năm thật lớn có mười hai tháng. Khi đó mỗi tháng dài khoảng 19 triệu năm.\n\nĐầu năm, những con khủng long đầu tiên xuất hiện. Chúng sống qua mùa xuân và mùa hè. Đến giữa tháng Chín, một tiểu hành tinh lớn lao vào Trái Đất, và mọi khủng long chết hết, chỉ còn các loài chim. Sau đó đến thời của thú có vú. Còn con người chúng ta? Mãi đến ngày cuối cùng của tháng Mười Hai mới xuất hiện. Các kim tự tháp, mọi cuốn sách và ngày sinh nhật của bạn đều nằm gọn trong khoảng mười phút cuối.\n\nSao ta bay nhanh thế mà không cảm thấy gì? Bạn đã biết điều này khi đi máy bay hay tàu hỏa. Nếu nó chạy đều, bạn uống nước không bị đổ. Bạn chỉ cảm thấy lúc tăng tốc, lúc phanh và khi rẽ gấp. Còn khúc cua của Mặt Trời rộng đến mức không ai cảm nhận được.",
+      "adult": "Điều gì giữ Mặt Trời trên đường bay của nó? Đó là lực hấp dẫn, cũng là lực giữ Trái Đất bay quanh Mặt Trời. Chỉ khác là ở giữa không có quả cầu khổng lồ nào. Có một hố đen ở tâm, nhưng nó chỉ là một phần rất nhỏ của tất cả. Mặt Trời được giữ lại bởi mọi thứ nằm gần tâm hơn nó: hàng tỉ ngôi sao, khí và bụi.\n\nChúng ta cách tâm khoảng 27.000 năm ánh sáng. Đó là chừng nửa đường ra đến mép chiếc đĩa sáng. Những ngôi sao khác mà bạn thấy ban đêm cũng đang bay cùng, mỗi ngôi một đường riêng. Có ngôi nhanh hơn một chút, có ngôi chậm hơn một chút, như ô tô trên một đường cao tốc rộng. Vì thế các chòm sao cũng thay đổi hình dạng, nhưng quá chậm so với một đời người.\n\nCũng vì vậy mà Mặt Trời không bao giờ trở lại đúng “chỗ cũ”. Sau một vòng, hàng xóm của nó đã là những ngôi sao khác.\n\nChính xác thì một vòng mất bao lâu? Không ai nói được đúng đến từng năm. Có sách viết 225 triệu năm, sách khác viết 230 hoặc 250. Còn tùy ta đo khoảng cách đến tâm và tốc độ của mình chính xác đến đâu. Đo như vậy rất khó, vì chính ta đang ngồi ở bên trong.\n\nThêm một con số để kể trong bữa cơm: từ khi ra đời, Mặt Trời mới bay được khoảng 20 vòng. Vậy tính theo năm thiên hà, nó mới chỉ là một thanh niên!",
+      "deep_dive": "Làm sao đo được một chuyến đi mà không ai chờ nổi? Người ta không nhìn vào con đường mà nhìn vào tốc độ. Các nhà thiên văn dùng kính thiên văn vũ trụ Gaia để quan sát 1,6 triệu chuẩn tinh, tức những lõi sáng của các thiên hà rất xa. Chúng trông như đứng yên. Nhưng nếu hệ Mặt Trời của ta bay theo đường cong, những điểm sáng ấy sẽ xê dịch cực kỳ ít qua từng năm. Năm 2020, nhóm nghiên cứu báo rằng đã tìm thấy sự xê dịch tí hon đó. Nó cho thấy chúng ta đang bị kéo về phía tâm dải Ngân Hà.\n\nChuyến đi này có một điều kỳ lạ. Trong hệ Mặt Trời, các hành tinh ở xa chậm hơn nhiều so với các hành tinh gần Mặt Trời. Ta tưởng trong thiên hà cũng thế: sao ở rìa thì chậm, sao ở trong thì nhanh. Vậy mà phần lớn các ngôi sao bay với tốc độ gần như nhau, hơn 200 kilômét mỗi giây một chút, kể cả ở khá xa tâm. Những ngôi sao và đám khí mà ta nhìn thấy không đủ lực hấp dẫn để giữ những ngôi sao nhanh như vậy.\n\nVậy ở đó phải có nhiều thứ hơn những gì ta thấy. Phần lớn các nhà thiên văn cho rằng đó là vật chất tối, một loại vật chất không phát ra ánh sáng. Nó được làm từ gì thì chưa ai biết. Có lẽ nó bao quanh cả thiên hà và vươn ra xa hơn nhiều so với những ngôi sao ngoài cùng.\n\nVì tốc độ trong đĩa gần như nhau, còn đường đi thì dài ngắn khác nhau, nên năm thiên hà của mỗi ngôi sao một khác. Ngôi sao ở giữa quãng từ ta đến tâm bay hết một vòng chỉ trong khoảng nửa thời gian. Ngôi sao ở rìa thì cần lâu hơn nhiều. Vì vậy khi nói “một năm thiên hà”, người ta luôn hiểu là một vòng của Mặt Trời chúng ta.\n\nCòn vòng tiếp theo? Khi Mặt Trời bay xong thêm một vòng nữa, các lục địa trên Trái Đất sẽ trôi xa đến mức không tấm bản đồ nào của hôm nay còn dùng được. Có thể chúng còn nhập lại thành một siêu lục địa duy nhất."
+    }
+  },
+  "didYouKnow": {
+    "en": "Since its birth, the Sun has made only about 20 trips around the center of the galaxy.",
+    "vi": "Từ khi ra đời đến nay, Mặt Trời mới bay được khoảng 20 vòng quanh tâm thiên hà."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "galaxy",
+        "vi": "thiên hà"
+      },
+      "meaning": {
+        "en": "A huge group of stars, gas and dust held together by gravity.",
+        "vi": "Tập hợp khổng lồ gồm sao, khí và bụi, được lực hấp dẫn giữ lại với nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "lực hấp dẫn"
+      },
+      "meaning": {
+        "en": "The force that pulls things toward each other.",
+        "vi": "Lực kéo các vật lại gần nhau."
+      }
+    },
+    {
+      "term": {
+        "en": "dark matter",
+        "vi": "vật chất tối"
+      },
+      "meaning": {
+        "en": "Something that has gravity but gives off no light.",
+        "vi": "Thứ có lực hấp dẫn nhưng không phát ra ánh sáng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "How long does the Sun need for one trip around the center of the galaxy?",
+        "vi": "Mặt Trời cần bao lâu để bay một vòng quanh tâm thiên hà?"
+      },
+      "choices": [
+        {
+          "en": "About 230 years",
+          "vi": "Khoảng 230 năm"
+        },
+        {
+          "en": "Exactly twelve months",
+          "vi": "Đúng mười hai tháng"
+        },
+        {
+          "en": "About 230 million years",
+          "vi": "Khoảng 230 triệu năm"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It is fast, but the path is extremely long.",
+        "vi": "Nó bay nhanh, nhưng đường đi dài vô cùng."
+      }
+    },
+    {
+      "question": {
+        "en": "How many trips has the Sun made since its birth?",
+        "vi": "Từ khi ra đời, Mặt Trời đã bay được mấy vòng?"
+      },
+      "choices": [
+        {
+          "en": "Not even one",
+          "vi": "Chưa được vòng nào"
+        },
+        {
+          "en": "Only about twenty",
+          "vi": "Chỉ khoảng hai mươi"
+        },
+        {
+          "en": "More than a million",
+          "vi": "Hơn một triệu"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "It is about 4.6 billion years old. That makes about 20 galactic years.",
+        "vi": "Nó khoảng 4,6 tỉ năm tuổi, tức là khoảng 20 năm thiên hà."
+      }
+    }
+  ],
+  "related": [
+    "what-is-the-milky-way",
+    "will-andromeda-hit-the-milky-way",
+    "why-we-have-leap-years",
+    "why-dinosaurs-disappeared"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Facts about the Sun",
+      "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "title": "ESA: Gaia measures the acceleration of the solar system",
+      "url": "https://www.cosmos.esa.int/web/gaia/edr3-acceleration-solar-system"
+    },
+    {
+      "title": "USGS: When did dinosaurs live?",
+      "url": "https://pubs.usgs.gov/gip/dinosaurs/when.html"
+    },
+    {
+      "title": "Natural History Museum: When did dinosaurs live?",
+      "url": "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+    },
+    {
+      "title": "Wikipedia: Galactic year",
+      "url": "https://en.wikipedia.org/wiki/Galactic_year"
+    },
+    {
+      "title": "Wikipedia: Milky Way",
+      "url": "https://en.wikipedia.org/wiki/Milky_Way"
+    }
+  ]
+}

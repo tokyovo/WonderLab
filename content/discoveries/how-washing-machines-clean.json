@@ -4,7 +4,7 @@
   "color": "ocean",
   "icon": "🧺",
   "title": {
-    "en": "How Do Washing Machines Clean?",
+    "en": "How do washing machines clean?",
     "vi": "Máy giặt làm sạch bằng cách nào?"
   },
   "hook": {
@@ -34,7 +34,7 @@
   "picture": {
     "kind": "drawing",
     "alt": {
-      "en": "Drawing of a washing machine with a round window. A shirt, a sock and trousers tumble inside in soapy water",
+      "en": "Drawing of a washing machine with a round window. A shirt, a sock and pants tumble inside in soapy water",
       "vi": "Hình vẽ chiếc máy giặt có cửa tròn. Áo, tất và quần đang nhào lộn bên trong, giữa nước xà phòng"
     }
   },
@@ -59,14 +59,14 @@
     ],
     "correct": 2,
     "why": {
-      "en": "In the US, heating is said to take about 90 percent. Cool washing saves a lot.",
+      "en": "In the US, heating is said to take about 90 percent. Washing in cool water saves a lot.",
       "vi": "Ở Mỹ, người ta tính việc đun nước chiếm khoảng 90 phần trăm. Giặt nước lạnh tiết kiệm nhiều."
     }
   },
   "body": {
     "en": {
       "kids": "Your shirt is full of mud and sauce. Into the machine!\n\nWater runs in, and soap too. Then the drum turns. It lifts the shirt up, and flop, it falls down again. Up, flop, up, flop! Each time water squeezes through the cloth and carries dirt away. The soap grabs the grease that water alone cannot hold.\n\nAt the end the drum spins very fast. The clothes press against the wall, and the water flies out through little holes.\n\nNever climb into a washing machine, not even when you play hide and seek!",
-      "explorer": "Long ago, washing clothes could take a whole day. People carried water, heated it over a fire, rubbed, beat, rinsed, and wrung everything out by hand. A machine does the same jobs, only in another way.\n\nIn a machine with a door in front, paddles in the drum lift the clothes and drop them. This bends the cloth again and again and pushes soapy water through it. The soap has tiny particles with two different ends. One end likes water, the other likes grease. They surround the grease and carry it off.\n\nThen comes the spin. The drum may turn 20 times in one second. The clothes would like to fly straight on, but the wall holds them in a circle. The water finds the holes in the wall and is gone.\n\nIn space there is no washing machine. On the space station, astronauts wear their clothes until they are too dirty, and then the clothes go out with the trash.",
+      "explorer": "Long ago, washing clothes could take a whole day. People carried water, heated it over a fire, rubbed, beat, rinsed, and wrung everything out by hand. A machine does the same jobs, just in a different way.\n\nIn a machine with a door in front, paddles in the drum lift the clothes and drop them. This bends the cloth again and again and pushes soapy water through it. The soap has tiny particles with two different ends. One end likes water, the other likes grease. They surround the grease and carry it off.\n\nThen comes the spin. The drum may turn 20 times in one second. The clothes would like to fly straight on, but the wall holds them in a circle. The water finds the holes in the wall and is gone.\n\nIn space there is no washing machine. On the space station, astronauts wear their clothes until they are too dirty, and then the clothes go out with the trash.",
       "adult": "Who invented the electric washing machine? Nobody knows. An American named Alva Fisher is often mentioned, but there was at least one patent before his, and newspapers were already writing about such machines in 1904. Hand-turned ones are much older. An English patent dates from 1691, and in 1767 a German scholar, Jacob Christian Schäffer, published his design. The first automatic one for the home came out in 1937.\n\nIn 1959 Herbert Sinner, a chemist from Germany, summed up what makes laundry clean. Four things matter: chemistry, temperature, movement, and time. If you use less of one, you need more of another. This is why eco programs run so long. They wash at a lower temperature and make up for it with time.\n\nIt pays off, because the heating eats up most of the energy. For the United States, the Energy Star program puts it at about 90 percent for a washing machine. According to the program, cold water generally does a good job, except with oily stains.\n\nOne problem remains unsolved. Fleece and other synthetic fabrics lose tiny plastic threads in the wash. One study estimated that an average load can release more than 700,000 of them. Some of them pass into rivers and the sea.",
       "deep_dive": "Water alone is a poor cleaner. Its molecules hold together firmly, so that it does not wet greasy fibers well. Detergents contain surfactants, molecules with a head that likes water and a tail that avoids it. The tails stick into the grease, the heads point outward, and with the movement of the drum the grease breaks up into tiny droplets, each wrapped in surfactant. These small balls, called micelles, float away with the water instead of settling on the cloth again.\n\nOther ingredients take care of other kinds of dirt. Enzymes cut up proteins such as blood, egg, or milk. Otto Röhm introduced them for laundry in 1913, but only much later, with robust enzymes from bacteria, did they become common. Bleach removes the color from tea or fruit stains. Builders bind the calcium in hard water, which would otherwise get in the way of the surfactants. For a long time phosphates were used for this, until it turned out that they fertilize lakes and rivers and upset their balance.\n\nThe mechanical part differs by machine. In top loaders an agitator or a disk moves the clothes through a full tub. In front loaders gravity does the work: paddles lift the clothes, and they fall. For this the laundry only has to be soaked, so these machines manage with less water.\n\nIn the spin, home machines usually reach 1,000 to 1,400 turns a minute. At 1,200 turns, clothes at the wall of a drum half a meter across are pressed outward about 400 times as hard as their own weight. The more water is driven out here, the less a dryer has to evaporate.\n\nSpace agencies are working on the problem from scratch. A NASA paper from 2022 estimates that without washing, each person would need around 210 kilograms of clothes for a trip to Mars. A washing machine there would have to get by with very little water and recover nearly all of it."
     },
@@ -166,10 +166,10 @@
     }
   ],
   "related": [
+    "how-water-is-made-clean",
+    "how-soap-began",
     "how-soap-works",
-    "how-electric-motors-turn",
-    "what-is-inertia",
-    "how-water-is-made-clean"
+    "how-plastic-is-recycled"
   ],
   "sources": [
     {

@@ -1,0 +1,199 @@
+{
+  "slug": "why-the-ozone-layer-matters",
+  "category": "nature",
+  "color": "sky",
+  "icon": "🛡️",
+  "title": {
+    "en": "Why the ozone layer matters",
+    "vi": "Vì sao tầng ozone quan trọng?"
+  },
+  "hook": {
+    "en": "High above your head floats a shield that nobody can see.",
+    "vi": "Trên đầu bạn có một tấm khiên mà không ai nhìn thấy."
+  },
+  "search": {
+    "en": [
+      "sun",
+      "sunburn",
+      "UV rays",
+      "Antarctica",
+      "ozone hole",
+      "atmosphere",
+      "spray can"
+    ],
+    "vi": [
+      "ôzôn",
+      "tia cực tím",
+      "cháy nắng",
+      "Nam Cực",
+      "lỗ thủng",
+      "khí quyển",
+      "bình xịt"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Sunset seen from space: a thin orange and white band lies over the dark Earth, with a blue glow above it.",
+      "vi": "Hoàng hôn nhìn từ vũ trụ: một dải mỏng màu cam và trắng nằm trên Trái Đất tối sẫm, phía trên là quầng sáng xanh."
+    },
+    "credit": "NASA",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/iss023e057948"
+  },
+  "guess": {
+    "question": {
+      "en": "Imagine all the ozone in the sky pressed together down here on the ground. How thick would the layer be?",
+      "vi": "Thử tưởng tượng ép toàn bộ ozone trên trời lại ngay sát mặt đất. Lớp ấy sẽ dày bao nhiêu?"
+    },
+    "choices": [
+      {
+        "en": "As high as a house",
+        "vi": "Cao bằng một ngôi nhà"
+      },
+      {
+        "en": "As thick as a mattress",
+        "vi": "Dày bằng tấm nệm"
+      },
+      {
+        "en": "As thick as two coins",
+        "vi": "Dày bằng hai đồng xu"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It would be only about 3 millimeters thick. Up in the sky, the ozone is spread out over many kilometers.",
+      "vi": "Nó chỉ dày khoảng 3 milimét. Còn trên trời, ozone tản ra suốt nhiều kilômét."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Sunlight feels nice. But part of it, called UV, can burn your skin. High in the sky, a gas called ozone catches most of the harmful rays. There is very little of it. Pressed together, it would be as thick as two coins!\n\nAbout 40 years ago, scientists saw that it was getting thinner over Antarctica. Gases from old spray cans and refrigerators were to blame.\n\nSo people everywhere stopped making these gases. It worked! The ozone layer is slowly healing. You still need a hat and sunscreen, though.",
+      "explorer": "Ozone is a special kind of oxygen. Ordinary oxygen has two atoms in each little packet, ozone has three. Between about 15 and 35 kilometers up, there is more of it than anywhere else. We call that the ozone layer.\n\nIt works like sunglasses for the Earth. It swallows most of the strong ultraviolet rays that harm skin, eyes and plants.\n\nIn 1985, researchers from Britain reported something odd. Every spring, a large part of the ozone over Antarctica was missing. The cause was gases called CFCs. They were used in refrigerators, foam and spray cans, and they seemed perfectly harmless.\n\nIn 1987, countries agreed in Montreal to give them up step by step. Engineers found other gases to take their place. Since then, the harmful substances high above us have become fewer. By around 2040, the ozone layer over most of the world should be as thick as it was in 1980.",
+      "adult": "The ozone hole is not a real hole. It is a region where the shield gets very thin for a few months. If you pressed the ozone there together, about one millimeter would be left instead of three.\n\nThe discovery began with doubt. Jonathan Shanklin, a young researcher at the British Antarctic Survey, had heard that spray cans might damage the ozone layer. He thought it was nonsense and wanted to calm people down with his measurements. But the points on his graph fell lower year after year. He believed the numbers, not his first opinion.\n\nWhat followed is a success story. The treaty, called the Montreal Protocol, was signed in 1987, only two years after the discovery was published. Later, every country in the world joined. An expert from the University of York estimates that without it about 80 percent of the ozone would have been gone by 2100.\n\nThe hole still opens every year, because the old gases last for a very long time. Its size also depends on the weather high above the pole. In 2025 it was small, in 2026 large again, but not very deep. Experts see no reversal in this. Over Antarctica, recovery should take until about 2066.\n\nTwo things are often mixed up. The ozone layer protects us from ultraviolet rays. The greenhouse effect keeps the Earth warm. The hole is not the reason why the climate is getting warmer.",
+      "deep_dive": "Why does the hole form over the South Pole, of all places, when most spray cans were used in the north? The gases are so long-lived that the wind spreads them around the whole globe. They are harmless until they rise high enough. There, ultraviolet light breaks them up and sets chlorine free.\n\nAt first, most of this chlorine is locked up in substances that do nothing. The special thing about Antarctica is the cold. In the polar night, strong winds close off the air there, and delicate clouds of ice form high up. On their surface, the chlorine turns into an active form. When the sun comes back in spring, the reaction starts. About one percent of the ozone is lost per day. A single chlorine atom can destroy many ozone molecules, because it comes out unchanged at the end each time.\n\nMeasurements show that the treaty works. Since about the year 2000, the level of harmful substances above Antarctica has come down about a third of the way. Even so, there are setbacks. The weather high above the pole, as in 2026, can let the hole grow. Smoke from huge wildfires can also get in the way.\n\nCFCs were strong greenhouse gases as well. Giving them up therefore also slowed the warming of the Earth, almost as a side effect. Some of the gases that replaced them spare the ozone but warm the climate. That is why countries decided in Kigali in 2016 to cut back on those, too.\n\nCan the climate problem be solved the same way? Only in part. Here it was a matter of certain products, and there were substitutes. Carbon dioxide comes from almost everything that burns. But the ozone layer shows that measuring carefully, listening and acting together can work."
+    },
+    "vi": {
+      "kids": "Nắng ấm thật dễ chịu. Nhưng trong nắng có tia cực tím, thứ có thể làm bỏng da. Tít trên cao, một chất khí tên là ozone chặn phần lớn những tia có hại. Ozone rất ít. Nếu ép lại, nó chỉ dày bằng hai đồng xu!\n\nKhoảng 40 năm trước, các nhà khoa học thấy lớp này mỏng dần ở phía trên Nam Cực. Thủ phạm là các chất khí trong bình xịt và tủ lạnh kiểu cũ.\n\nThế là khắp nơi người ta thôi sản xuất những khí ấy. Và đã có kết quả! Tầng ozone đang lành lại dần. Nhưng khi ra nắng, bạn vẫn cần mũ và kem chống nắng nhé.",
+      "explorer": "Ozone là một dạng đặc biệt của oxygen. Phân tử oxygen thường có hai nguyên tử, còn ozone có ba. Ở độ cao khoảng 15 đến 35 kilômét, ozone nhiều hơn hẳn mọi nơi khác. Ta gọi đó là tầng ozone.\n\nNó giống như cặp kính râm của Trái Đất. Nó nuốt gần hết những tia cực tím mạnh, vốn có hại cho da, mắt và cây cối.\n\nNăm 1985, các nhà nghiên cứu người Anh báo tin về một chuyện lạ. Cứ đến mùa xuân, một phần lớn ozone phía trên Nam Cực lại biến mất. Nguyên nhân là các khí gọi là CFC. Chúng được dùng trong tủ lạnh, mút xốp và bình xịt, và trông có vẻ hoàn toàn vô hại.\n\nNăm 1987, các nước họp ở Montreal và thống nhất bỏ dần chúng. Các kỹ sư tìm ra những khí khác để thay thế. Từ đó, lượng chất có hại trên cao giảm dần. Đến khoảng năm 2040, tầng ozone ở hầu hết các nơi trên thế giới sẽ dày trở lại như năm 1980.",
+      "adult": "Lỗ thủng ozone không phải là một cái lỗ thật. Đó là vùng mà tấm khiên trở nên rất mỏng trong vài tháng. Nếu ép ozone ở đó lại, chỉ còn khoảng một milimét thay vì ba.\n\nPhát hiện này bắt đầu từ một sự nghi ngờ. Jonathan Shanklin, một nhà nghiên cứu trẻ của Cơ quan Khảo sát Nam Cực Anh, nghe nói bình xịt có thể làm hại tầng ozone. Anh cho đó là chuyện vớ vẩn và định dùng số đo của mình để mọi người yên tâm. Nhưng các điểm trên đồ thị cứ năm sau lại thấp hơn năm trước. Anh đã tin vào con số, chứ không tin vào ý nghĩ ban đầu của mình.\n\nTiếp theo là một câu chuyện thành công. Hiệp ước ấy, tên là Nghị định thư Montreal, được ký năm 1987, chỉ hai năm sau khi phát hiện được công bố. Về sau, mọi quốc gia trên thế giới đều tham gia. Một chuyên gia ở Đại học York ước tính nếu không có hiệp ước, khoảng 80 phần trăm ozone sẽ biến mất vào năm 2100.\n\nNăm nào lỗ thủng cũng vẫn mở ra, vì các khí cũ tồn tại rất lâu. Kích thước của nó còn tùy vào thời tiết ở trên cao phía trên cực. Năm 2025 nó nhỏ, năm 2026 lại lớn, nhưng không sâu lắm. Giới chuyên môn không coi đó là bước lùi. Ở Nam Cực, có lẽ phải đến khoảng năm 2066 mới hồi phục.\n\nCó hai điều hay bị nhầm với nhau. Tầng ozone che cho ta khỏi tia cực tím. Hiệu ứng nhà kính giữ cho Trái Đất ấm. Lỗ thủng ozone không phải là lý do khiến khí hậu nóng lên.",
+      "deep_dive": "Vì sao lỗ thủng lại hình thành ở tận Nam Cực, trong khi phần lớn bình xịt được dùng ở bắc bán cầu? Các khí này bền đến mức gió mang chúng đi khắp địa cầu. Chúng vô hại cho đến khi bay lên đủ cao. Ở đó, tia cực tím bẻ gãy chúng và giải phóng chlorine.\n\nLúc đầu, phần lớn chlorine bị khóa trong những chất không gây ra chuyện gì. Điều đặc biệt ở Nam Cực là cái lạnh. Trong đêm vùng cực, gió mạnh nhốt không khí lại, và những đám mây băng mỏng manh hình thành ở trên cao. Trên bề mặt mây, chlorine chuyển sang dạng hoạt động. Khi Mặt Trời trở lại vào mùa xuân, phản ứng bắt đầu. Mỗi ngày mất đi khoảng một phần trăm ozone. Chỉ một nguyên tử chlorine cũng phá được rất nhiều phân tử ozone, vì sau mỗi lần phản ứng nó lại trở về như cũ.\n\nSố đo cho thấy hiệp ước có tác dụng. Từ khoảng năm 2000, các chất có hại phía trên Nam Cực đã đi được chừng một phần ba quãng đường trở về mức cũ. Dù vậy, vẫn có những lúc chững lại. Thời tiết ở trên cao phía trên cực, như năm 2026, có thể khiến lỗ thủng rộng ra. Khói từ những đám cháy rừng khổng lồ cũng có thể gây cản trở.\n\nCFC còn là khí nhà kính rất mạnh. Vì vậy, bỏ chúng đi cũng làm Trái Đất nóng lên chậm hơn, gần như một món quà kèm theo. Một số khí thay thế thì không hại ozone nhưng lại làm khí hậu ấm lên. Vì thế, năm 2016 ở Kigali, các nước quyết định cắt giảm cả những khí này.\n\nCó thể giải quyết vấn đề khí hậu theo cách tương tự không? Chỉ một phần thôi. Chuyện ozone chỉ liên quan đến một số sản phẩm nhất định, và đã có chất thay thế. Còn carbon dioxide sinh ra từ hầu hết mọi thứ được đốt cháy. Nhưng tầng ozone cho thấy: đo đạc cẩn thận, biết lắng nghe và cùng nhau hành động thì có thể thành công."
+    }
+  },
+  "didYouKnow": {
+    "en": "Every country in the world joined the treaty that protects the ozone layer. No United Nations treaty had ever managed that before!",
+    "vi": "Mọi quốc gia trên thế giới đều tham gia hiệp ước bảo vệ tầng ozone. Trước đó chưa có hiệp ước nào của Liên Hợp Quốc làm được như vậy!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "ultraviolet",
+        "vi": "tia cực tím"
+      },
+      "meaning": {
+        "en": "Rays from the sun that you cannot see. They can burn skin.",
+        "vi": "Những tia nắng mắt không thấy được. Chúng có thể làm bỏng da."
+      }
+    },
+    {
+      "term": {
+        "en": "atmosphere",
+        "vi": "khí quyển"
+      },
+      "meaning": {
+        "en": "The layer of air around the Earth.",
+        "vi": "Lớp không khí bao quanh Trái Đất."
+      }
+    },
+    {
+      "term": {
+        "en": "treaty",
+        "vi": "hiệp ước"
+      },
+      "meaning": {
+        "en": "A promise that countries make to each other in writing.",
+        "vi": "Lời cam kết bằng văn bản giữa các nước."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What was making the ozone layer thinner?",
+        "vi": "Điều gì đã làm tầng ozone mỏng đi?"
+      },
+      "choices": [
+        {
+          "en": "Gases from old spray cans and refrigerators",
+          "vi": "Khí trong bình xịt và tủ lạnh kiểu cũ"
+        },
+        {
+          "en": "Too many airplanes flying through and making holes",
+          "vi": "Quá nhiều máy bay bay qua làm thủng"
+        },
+        {
+          "en": "The heat of summer at the South Pole",
+          "vi": "Cái nóng mùa hè ở Nam Cực"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The gases rise very high. There, sunlight splits them, and one part of them destroys ozone.",
+        "vi": "Các khí này bay lên rất cao. Ở đó nắng tách chúng ra, và một phần của chúng phá hủy ozone."
+      }
+    },
+    {
+      "question": {
+        "en": "How many countries promised to protect the ozone layer?",
+        "vi": "Có bao nhiêu nước đã cam kết bảo vệ tầng ozone?"
+      },
+      "choices": [
+        {
+          "en": "Only the ten largest",
+          "vi": "Chỉ mười nước lớn nhất"
+        },
+        {
+          "en": "Every country in the world",
+          "vi": "Mọi quốc gia trên thế giới"
+        },
+        {
+          "en": "Only those near the South Pole",
+          "vi": "Chỉ các nước gần Nam Cực"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They all agreed to stop making the harmful gases. That is why the layer can heal.",
+        "vi": "Tất cả đều đồng ý thôi sản xuất các khí có hại. Nhờ vậy tầng ozone mới lành lại được."
+      }
+    }
+  ],
+  "related": [
+    "what-is-ultraviolet",
+    "how-sunscreen-works",
+    "how-refrigerators-stay-cold",
+    "how-the-greenhouse-effect-works"
+  ],
+  "sources": [
+    {
+      "title": "NASA Ozone Watch: What is a Dobson Unit?",
+      "url": "https://ozonewatch.gsfc.nasa.gov/facts/dobson_SH.html"
+    },
+    {
+      "title": "World Meteorological Organization: The 2025 ozone hole",
+      "url": "https://wmo.int/media/news/small-and-short-lived-2025-ozone-hole-confirms-long-term-recovery-trend"
+    },
+    {
+      "title": "NASA: 2026 ozone hole update",
+      "url": "https://science.nasa.gov/earth/nasa-noaa-2026-ozone-hole-update/"
+    },
+    {
+      "title": "British Antarctic Survey: The ozone layer, 40 years after the discovery",
+      "url": "https://www.bas.ac.uk/data/our-data/publication/the-ozone-layer/"
+    },
+    {
+      "title": "Wikipedia: Montreal Protocol",
+      "url": "https://en.wikipedia.org/wiki/Montreal_Protocol"
+    }
+  ]
+}

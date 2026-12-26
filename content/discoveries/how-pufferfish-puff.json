@@ -4,7 +4,7 @@
   "color": "berry",
   "icon": "🐡",
   "title": {
-    "en": "How Pufferfish Puff",
+    "en": "How pufferfish puff",
     "vi": "Cá nóc phồng to bằng cách nào?"
   },
   "hook": {
@@ -59,7 +59,7 @@
     ],
     "correct": 0,
     "why": {
-      "en": "It gulps sea water again and again and pumps it into its stretchy stomach.",
+      "en": "It gulps seawater again and again and pumps it into its stretchy stomach.",
       "vi": "Nó nuốt nước biển hết ngụm này đến ngụm khác rồi bơm vào chiếc dạ dày co giãn."
     }
   },
@@ -166,9 +166,10 @@
     }
   ],
   "related": [
-    "how-cuttlefish-hypnotize",
+    "how-hedgehogs-roll-up",
     "how-clownfish-live-with-anemones",
-    "how-archerfish-shoot"
+    "how-archerfish-shoot",
+    "how-balloons-pop"
   ],
   "sources": [
     {

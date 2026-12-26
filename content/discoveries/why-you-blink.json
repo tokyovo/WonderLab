@@ -38,7 +38,7 @@
   },
   "guess": {
     "question": {
-      "en": "People watched the same funny film. What did their eyes do?",
+      "en": "People watched the same funny movie. What did their eyes do?",
       "vi": "Nhiều người cùng xem một đoạn phim hài. Mắt họ làm gì?"
     },
     "choices": [
@@ -51,13 +51,13 @@
         "vi": "Thường chớp cùng một lúc"
       },
       {
-        "en": "They closed when the film got funny",
+        "en": "They closed when the movie got funny",
         "vi": "Nhắm lại khi phim đến đoạn buồn cười"
       }
     ],
     "correct": 1,
     "why": {
-      "en": "People blink when nothing important is going on. In a film, those moments are the same for everybody.",
+      "en": "People blink when nothing important is going on. In a movie, those moments are the same for everybody.",
       "vi": "Người ta chớp mắt khi không có gì quan trọng diễn ra. Trong phim, những lúc ấy giống nhau với mọi người."
     }
   },
@@ -65,7 +65,7 @@
     "en": {
       "kids": "Blink! Did you notice? Your eyelids just closed and opened again.\n\nBlinking is like a tiny windshield wiper. It spreads tears over your eye and wipes away dust. So your eyes stay wet and clean. If something flies toward your face, your eyes snap shut to keep safe.\n\nYou blink thousands of times every day. Little babies hardly ever do. And there is a fish that blinks, too! It is called the mudskipper, and it hops around on the mud.",
       "explorer": "On average, a grown-up blinks around 17 times a minute. That adds up to more than ten thousand times a day! Each time, a thin film of tears is spread over the eye. It washes away dust and keeps the surface smooth.\n\nBut here is a riddle. Your eyes would stay wet with far fewer blinks. So why do we do it so often?\n\nResearchers in Japan showed people short clips of Mr. Bean and measured their blinks. Something funny came out. The viewers often blinked at the same moments! It happened when an action was over or when Mr. Bean was not in the picture. Without knowing it, they picked moments when they would not miss much.\n\nWhen you read, you blink much less. That is why your eyes can feel dry after a long time with a book or a screen. Look out of the window now and then, and blink a few times on purpose.",
-      "adult": "If you add up all the blinks, your eyes are closed for 3 to 8 percent of the time that you are awake. Yet you hardly ever notice the world going dark. The brain helps with that. In one experiment, light was sent to the back of the eye in a way that kept it constant even while the lids were shut. Parts of the brain that deal with seeing still became quieter with every blink. The brain apparently turns down vision itself, so that we do not notice the gap.\n\nMoistening the eye is the best known reason for blinking. But we do it more often than needed. Researchers therefore look for other reasons. One is attention. When people blinked during a film, brain areas for focusing calmed down for a moment, while areas that are active when we are lost in thought became livelier. When the film was simply blacked out for just as long, this did not happen. A blink may be a tiny break for the mind, like a full stop at the end of a sentence.\n\nOur habits matter as well. With the eyes on a book, the rate drops to about four or five times a minute. Screens have a similar effect, and people who use them for many hours more often complain of dry eyes. Regular breaks seem to help.\n\nBabies are a mystery. They blink only once or twice a minute, and nobody knows exactly why.",
+      "adult": "If you add up all the blinks, your eyes are closed for 3 to 8 percent of the time that you are awake. Yet you hardly ever notice the world going dark. The brain helps with that. In one experiment, light was sent to the back of the eye in a way that kept it constant even while the lids were shut. Parts of the brain that deal with seeing still became quieter with every blink. The brain apparently turns down vision itself, so that we do not notice the gap.\n\nMoistening the eye is the best known reason for blinking. But we do it more often than needed. Researchers therefore look for other reasons. One is attention. When people blinked during a movie, brain areas for focusing calmed down for a moment, while areas that are active when we are lost in thought became livelier. When the movie was simply blacked out for just as long, this did not happen. A blink may be a tiny break for the mind, like a full stop at the end of a sentence.\n\nOur habits matter as well. With the eyes on a book, the rate drops to about four or five times a minute. Screens have a similar effect, and people who use them for many hours more often complain of dry eyes. Regular breaks seem to help.\n\nBabies are a mystery. They blink only once or twice a minute, and nobody knows exactly why.",
       "deep_dive": "In 2024, researchers at the University of Rochester turned an old belief around. Blinks were thought to disturb vision, because the picture is lost for a moment. But cells in the eye and brain respond mostly to change. Something that stays the same soon fades. The lid sweeps across the picture and makes the light on the retina jump. In tests, people were better at noticing large, soft patterns around a blink, even though they had seen them for a shorter time. Fine details did not benefit. So a blink may refresh the big picture.\n\nWhere does blinking come from? Nearly all land animals with a backbone do it, but most fish do not, and neither do the closest fish relatives of land animals. Snakes have lost it again. Eyelids and tear glands are hardly ever preserved as fossils, so researchers turned to a living example. Mudskippers are fish that spend much of the day on land, for example among mangroves. Their eyes sit on top of the head like those of a frog. To blink, they pull the eye down while a cup of skin rises over it.\n\nA study in 2023 showed that they do this for the same reasons as we do: to wet the eye, to clean it, and to protect it. In dry air they blinked more often. And they needed no new muscles or glands. Old parts had simply taken on a new job. Something similar may have happened around 375 million years ago, when our own distant ancestors left the water. If so, every blink is a small souvenir of the move onto land."
     },
     "vi": {
@@ -164,9 +164,10 @@
     }
   ],
   "related": [
-    "how-your-eyes-see",
     "why-you-cry",
-    "how-reflexes-work"
+    "how-reflexes-work",
+    "how-your-eyes-see",
+    "how-movies-began"
   ],
   "sources": [
     {

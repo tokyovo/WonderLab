@@ -1,0 +1,196 @@
+{
+  "slug": "how-yogurt-thickens",
+  "category": "science",
+  "color": "sky",
+  "icon": "🥛",
+  "title": {
+    "en": "How milk turns into yogurt",
+    "vi": "Sữa hóa thành sữa chua ra sao?"
+  },
+  "hook": {
+    "en": "In the evening it is milk, by morning a spoon can stand in it. Who worked all night?",
+    "vi": "Buổi tối là sữa, sáng ra đã đặc đến đứng được thìa. Ai đã làm việc suốt đêm?"
+  },
+  "search": {
+    "en": [
+      "yoghurt",
+      "dairy",
+      "bacteria",
+      "lactic acid",
+      "fermentation",
+      "condensed milk",
+      "Bulgaria"
+    ],
+    "vi": [
+      "da ua",
+      "vi khuẩn",
+      "axit lactic",
+      "lên men",
+      "sữa đặc",
+      "Bulgaria",
+      "men sống"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: a jar of white yogurt with a wooden spoon. A magnified circle shows blue rods and red chains of balls, the bacteria, in a net of milk protein",
+      "vi": "Hình vẽ: hũ sữa chua trắng với chiếc thìa gỗ. Vòng tròn phóng to cho thấy các que xanh và chuỗi hạt đỏ, tức là vi khuẩn, nằm trong lưới protein sữa"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In an old recipe from Bulgaria, something odd is dropped into warm milk to start the yogurt. What?",
+      "vi": "Theo một công thức cổ ở Bulgaria, người ta thả một thứ kỳ lạ vào sữa ấm để làm sữa chua. Thứ gì vậy?"
+    },
+    "choices": [
+      {
+        "en": "A rusty old nail",
+        "vi": "Chiếc đinh gỉ cũ"
+      },
+      {
+        "en": "Four living ants",
+        "vi": "Bốn con kiến sống"
+      },
+      {
+        "en": "A warm snail shell",
+        "vi": "Vỏ ốc sên còn ấm"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Red wood ants carry the right bacteria, and their acid helps too. Don't try it: ants can carry parasites.",
+      "vi": "Kiến gỗ đỏ mang đúng loại vi khuẩn, và acid của chúng cũng góp sức. Đừng thử nhé: kiến có thể mang ký sinh trùng."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Yogurt is made by tiny helpers. They are called bacteria. Thousands fit on the tip of a pin.\n\nYou need warm milk and a spoonful of yogurt. The helpers are in it! They eat the sugar in the milk and make something sour out of it.\n\nThen tiny bits in the milk stick together and form a net. The net holds the water, and the milk gets thick.\n\nThen the yogurt goes into the fridge. The cold slows the helpers down. In an old recipe from Bulgaria, live ants brought the helpers!",
+      "explorer": "Milk is mostly water, and yet it can turn into something you can cut with a spoon. That takes two kinds of bacteria. One looks like a little stick, the other like a string of beads. They like it warm, between 30 and 45 degrees Celsius.\n\nThey live on the sugar in the milk and turn it into lactic acid. This is what makes the yogurt sour. The acid also changes the protein. In fresh milk, tiny balls of protein float around and push each other away. In sour milk they no longer do that. They stick together and form a net that traps the water. After 4 to 12 hours the yogurt is ready.\n\nIn Vietnam many families use sweet condensed milk, warm water and a few spoons of old yogurt. That makes it mild and sweet. Frozen in little bags, it is a favorite snack on hot days!",
+      "adult": "Fermenting milk is an old way to make it last. Fresh milk spoils quickly in the heat. Once it is sour, many harmful germs can no longer grow. Herders in Central Asia and the Near East probably discovered this thousands of years ago, simply because milk stood around in warm containers.\n\nThe thickening is a matter of electrical charge. About 80 percent of the protein in cow's milk is casein. It floats in tiny balls that all carry a negative charge and therefore keep their distance. As the bacteria produce lactic acid, the charge gets smaller and smaller. At a pH of about 4.6 it is gone. Then the balls join together in a fine net with water caught in it. If you stir hard or cut into it, the net tears and liquid collects on top. This whey isn't a sign that anything is spoiled. You can simply stir it in.\n\nIn 1905 Stamen Grigorov, a Bulgarian medical student in Geneva, found one of the two bacteria in yogurt from his homeland. The Nobel Prize winner Ilya Mechnikov then claimed that yogurt was the reason why so many farmers in Bulgaria lived so long. This has never been proved, but it made yogurt famous.\n\nOne benefit is well supported: people who don't tolerate milk sugar often do better with yogurt, because the bacteria have already used up part of it and help with the rest.",
+      "deep_dive": "Where did people get the first bacteria from, when there was no old yogurt to start with? A team from Denmark followed up a memory. In the home village of the anthropologist Sevgi Mutlu Sirakova in Bulgaria, older people still knew a recipe with red wood ants. Following her uncle's instructions, the researchers put four live ants into a jar of warm milk and buried it in the anthill overnight. The nest keeps it warm. The next day the milk was slightly thick and tasted a little sour and of herbs.\n\nIn the laboratory it became clear that the ants deliver a whole package. They carry lactic acid bacteria, one of them related to those in sourdough. They add formic acid, their weapon against enemies, which makes the milk sour from the start. And enzymes from the ants and the microbes break up milk protein. It only works well with live ants. With frozen or dried ones, harmful germs may gain the upper hand. The researchers urge caution, because ants can also carry parasites. The study appeared in 2025.\n\nPlants may have helped elsewhere. The genes of the yogurt bacterium show that its ancestors lived on plants. Only later did it move into milk and lose many abilities that it no longer needed there. Today it works hand in hand with its partner. Each supplies something that the other lacks, and together they sour the milk faster than either would alone.\n\nIndustrial yogurt usually relies on just these two. Old household cultures often held many more species, which differed from village to village. That is why researchers now collect such recipes: with every grandmother who is no longer asked, a small world of microbes may be lost."
+    },
+    "vi": {
+      "kids": "Sữa chua được làm ra nhờ những trợ thủ tí hon. Chúng tên là vi khuẩn. Chúng nhỏ đến mức hàng nghìn con đứng vừa trên một đầu kim.\n\nBạn cần sữa ấm và một thìa sữa chua. Các trợ thủ đã có sẵn trong sữa chua rồi! Chúng ăn đường trong sữa và làm ra một thứ chua chua.\n\nThứ chua ấy làm sữa thay đổi. Những hạt tí xíu trong sữa dính vào nhau, tạo thành tấm lưới. Lưới giữ nước lại, và sữa đặc dần.\n\nSau đó sữa chua được cho vào tủ lạnh. Gặp lạnh, các trợ thủ làm việc chậm hẳn lại. Trong một công thức cổ ở Bulgaria, chính những con kiến sống mang trợ thủ đến!",
+      "explorer": "Sữa gần như toàn là nước, vậy mà có thể biến thành thứ xắn được bằng thìa. Muốn thế, cần có hai loại vi khuẩn. Một loại trông như cái que nhỏ, loại kia như chuỗi hạt. Chúng thích ấm, từ 30 đến 45 độ C.\n\nChúng sống nhờ đường trong sữa và biến đường thành lactic acid. Chính acid này làm sữa chua có vị chua. Acid còn làm protein thay đổi. Trong sữa tươi, những viên protein tí hon trôi lơ lửng và đẩy nhau ra. Khi sữa ngả chua, chúng thôi không đẩy nữa. Chúng dính lại thành tấm lưới giữ nước. Sau 4 đến 12 tiếng là có sữa chua.\n\nỞ Việt Nam, nhiều gia đình dùng sữa đặc có đường, nước ấm và vài thìa sữa chua cũ. Nhờ thế sữa chua dịu và ngọt. Cho vào túi nhỏ rồi làm đông đá, nó thành món quà vặt được yêu thích trong ngày nóng!",
+      "adult": "Lên men là một mẹo rất xưa để giữ sữa được lâu. Trời nóng, sữa tươi hỏng rất nhanh. Khi đã chua, nhiều mầm bệnh có hại không còn phát triển được nữa. Những người chăn nuôi ở Trung Á và Cận Đông có lẽ đã phát hiện ra điều này từ hàng nghìn năm trước, đơn giản vì sữa để lâu trong đồ đựng còn ấm.\n\nViệc sữa đặc lại liên quan đến điện tích. Khoảng 80 phần trăm protein trong sữa bò là casein. Nó trôi nổi dưới dạng những viên tí hon, viên nào cũng mang điện âm nên giữ khoảng cách với nhau. Khi vi khuẩn tạo ra lactic acid, điện tích ấy nhỏ dần. Ở độ pH khoảng 4,6 thì nó mất hẳn. Lúc đó các viên nối lại thành tấm lưới mịn, giữ nước ở bên trong. Nếu bạn khuấy mạnh hay xắn vào, lưới rách ra và nước đọng trên mặt. Thứ nước ấy không có nghĩa là sữa chua đã hỏng. Bạn chỉ việc khuấy đều lại.\n\nNăm 1905, Stamen Grigorov, một sinh viên y khoa người Bulgaria ở Geneva, tìm ra một trong hai loại vi khuẩn trong sữa chua quê mình. Sau đó, ông Ilya Mechnikov, người từng nhận Giải Nobel, cho rằng nhờ sữa chua mà nhiều nông dân Bulgaria sống rất thọ. Điều đó chưa bao giờ được chứng minh, nhưng nó làm sữa chua nổi tiếng.\n\nCó một lợi ích thì khá chắc chắn: người không dung nạp được đường sữa thường dễ chịu hơn với sữa chua, vì vi khuẩn đã dùng bớt một phần đường và còn giúp tiêu hóa phần còn lại.",
+      "deep_dive": "Con người lấy đâu ra những vi khuẩn đầu tiên, khi chưa hề có sữa chua cũ để làm mồi? Một nhóm nghiên cứu từ Đan Mạch đã lần theo một ký ức. Ở ngôi làng quê hương của nhà nhân học Sevgi Mutlu Sirakova tại Bulgaria, người lớn tuổi vẫn nhớ một công thức với kiến gỗ đỏ. Theo lời chỉ dẫn của người chú, các nhà nghiên cứu thả bốn con kiến sống vào hũ sữa ấm rồi vùi trong tổ kiến qua đêm. Tổ kiến giữ cho hũ sữa ấm. Hôm sau, sữa hơi đặc lại, chua nhẹ và thoảng vị cỏ cây.\n\nTrong phòng thí nghiệm, họ thấy rõ rằng kiến mang đến cả một “gói” trọn bộ. Chúng mang vi khuẩn lactic, trong đó có một loại họ hàng với vi khuẩn trong bột chua làm bánh. Chúng góp acid formic, vũ khí chống kẻ thù của mình, khiến sữa có vị chua ngay từ đầu. Và enzyme của kiến cùng vi sinh vật cắt nhỏ protein sữa. Cách này chỉ hiệu quả với kiến sống. Với kiến đông lạnh hay phơi khô, vi khuẩn có hại có thể lấn át. Các nhà nghiên cứu nhắc phải cẩn trọng, vì kiến còn có thể mang ký sinh trùng. Nghiên cứu được công bố năm 2025.\n\nỞ nơi khác, có thể cây cỏ đã giúp sức. Gen của vi khuẩn sữa chua cho thấy tổ tiên nó từng sống trên cây. Về sau nó mới chuyển vào sữa và mất đi nhiều khả năng không còn cần đến. Ngày nay nó làm việc ăn ý với bạn mình. Bên này cung cấp thứ bên kia thiếu, và cùng nhau chúng làm chua sữa nhanh hơn khi làm một mình.\n\nSữa chua công nghiệp thường chỉ dựa vào hai loại này. Men gia truyền ngày xưa thường có nhiều loài hơn hẳn, và mỗi làng lại mỗi khác. Vì vậy các nhà nghiên cứu đang sưu tầm những công thức như thế: cứ mỗi người bà không còn ai hỏi chuyện, có thể một thế giới vi sinh vật nhỏ bé lại mất đi."
+    }
+  },
+  "didYouKnow": {
+    "en": "One spoonful of yogurt can turn a whole pot of warm milk into yogurt overnight. The bacteria in it simply keep on working!",
+    "vi": "Chỉ một thìa sữa chua có thể biến cả nồi sữa ấm thành sữa chua sau một đêm. Vi khuẩn trong đó cứ thế làm việc tiếp!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "bacteria",
+        "vi": "vi khuẩn"
+      },
+      "meaning": {
+        "en": "Living things made of one tiny cell; many are useful",
+        "vi": "Sinh vật chỉ có một tế bào tí hon; nhiều loài rất có ích"
+      }
+    },
+    {
+      "term": {
+        "en": "lactic acid",
+        "vi": "lactic acid"
+      },
+      "meaning": {
+        "en": "The sour stuff that bacteria make from milk sugar",
+        "vi": "Chất chua mà vi khuẩn làm ra từ đường sữa"
+      }
+    },
+    {
+      "term": {
+        "en": "protein",
+        "vi": "protein"
+      },
+      "meaning": {
+        "en": "A building material of the body, also found in milk",
+        "vi": "Chất xây dựng cơ thể, cũng có trong sữa"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the tiny helpers in yogurt eat?",
+        "vi": "Những trợ thủ tí hon trong sữa chua ăn gì?"
+      },
+      "choices": [
+        {
+          "en": "The wooden spoon",
+          "vi": "Gỗ của cái thìa"
+        },
+        {
+          "en": "The cold air",
+          "vi": "Không khí lạnh"
+        },
+        {
+          "en": "The milk's sugar",
+          "vi": "Đường trong sữa"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Bacteria eat the sugar in the milk and make something sour out of it.",
+        "vi": "Vi khuẩn ăn đường trong sữa và làm ra chất chua."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does the milk get thick?",
+        "vi": "Vì sao sữa trở nên đặc?"
+      },
+      "choices": [
+        {
+          "en": "Tiny bits form a net",
+          "vi": "Các hạt nhỏ kết thành lưới"
+        },
+        {
+          "en": "All the water dries up",
+          "vi": "Nước trong sữa bay hết"
+        },
+        {
+          "en": "The fridge freezes it",
+          "vi": "Tủ lạnh làm nó đóng băng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "In sour milk, tiny bits of protein stick together. Their net holds the water.",
+        "vi": "Khi sữa ngả chua, các hạt protein tí hon dính vào nhau. Tấm lưới ấy giữ nước lại."
+      }
+    }
+  ],
+  "related": [
+    "how-cheese-is-made",
+    "what-are-acids-and-bases",
+    "how-yeast-makes-bubbles",
+    "how-good-bacteria-help"
+  ],
+  "sources": [
+    {
+      "title": "Making yogurt with ants (EurekAlert, Cell Press)",
+      "url": "https://www.eurekalert.org/news-releases/1099671"
+    },
+    {
+      "title": "Ants can be used to make tangy yogurt (Popular Science)",
+      "url": "https://www.popsci.com/environment/ant-yogurt/"
+    },
+    {
+      "title": "Yogurt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yogurt"
+    },
+    {
+      "title": "Casein (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Casein"
+    },
+    {
+      "title": "Vietnamese yoghurt (Local Vietnam)",
+      "url": "https://localvietnam.com/culture/cuisine/vietnamese-yoghurt/"
+    }
+  ]
+}

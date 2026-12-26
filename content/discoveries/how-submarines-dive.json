@@ -4,7 +4,7 @@
   "color": "ocean",
   "icon": "🌊",
   "title": {
-    "en": "How Do Submarines Dive?",
+    "en": "How do submarines dive?",
     "vi": "Tàu ngầm lặn thế nào?"
   },
   "hook": {
@@ -67,7 +67,7 @@
   "body": {
     "en": {
       "kids": "A submarine is a boat that can swim under the sea.\n\nIt has big tanks at its sides. On top of the water, they are full of air. So the boat floats.\n\nTo dive, the crew opens the tanks. Seawater rushes in and the air goes out. Now the submarine is heavy, and down it goes!\n\nTo come up again, the crew blows air back into the tanks. The air pushes the water out. The boat gets lighter and rises.\n\nMany fish have a little bag of gas inside to help them float, too!",
-      "explorer": "Things float when they weigh less than the water they push aside. A submarine can change its mind about that. It has large ballast tanks. Let the sea in, and the boat becomes heavier and sinks. Press the water out with strong air from bottles, and it rises.\n\nIn between comes the clever part. If the boat weighs exactly as much as the water it pushes aside, it neither sinks nor rises. It hangs in the sea. Small extra tanks help to get this just right. And when the submarine is moving, it steers up and down with fins, like an airplane under water.\n\nAround 1620 the Dutch inventor Cornelis Drebbel built a submarine from wood and leather and tried it out in the River Thames in London. It was rowed with oars! In 1747 an Englishman built a boat that filled leather bags with water. To come up, the bags were twisted like a wet towel.",
+      "explorer": "Things float when they weigh less than the water they push aside. A submarine can change its mind about that. It has large ballast tanks. Let the sea in, and the boat becomes heavier and sinks. Push the water out with compressed air from bottles, and it rises.\n\nIn between comes the clever part. If the boat weighs exactly as much as the water it pushes aside, it neither sinks nor rises. It hangs in the sea. Small extra tanks help to get this just right. And when the submarine is moving, it steers up and down with fins, like an airplane under water.\n\nAround 1620 the Dutch inventor Cornelis Drebbel built a submarine from wood and leather and tried it out in the River Thames in London. It was rowed with oars! In 1747 an Englishman built a boat that filled leather bags with water. To come up, the crew twisted the bags like a wet towel.",
       "adult": "Hanging still in the sea sounds restful, but a submarine is a bit like a ball on top of a hill. If it sinks a little too far, the water pressure grows and squeezes the hull. The squeezed hull takes up less room and pushes aside less water, so it is held up less and sinks further. If it rises, the opposite happens. The crew therefore has to correct all the time, with small tanks or with the fins.\n\nThe big tanks have an easier job. They are either full of water or full of air, and because they are open to the sea, they do not have to withstand the pressure. Only the inner hull, where people live, must do that. If a crew blows all tanks at once in an emergency and drives upward at full speed, the boat can shoot partly out of the water.\n\nHow long can a submarine stay down? Older boats had to come up for air for their engines. Nuclear power needs no air, and oxygen for breathing can be made from seawater. In 1960 the American USS Triton was the first to travel around the world under water.\n\nThere are peaceful boats as well. In 1969 the research submarine Ben Franklin let itself be carried by the Gulf Stream for a month, more than 2,300 kilometers. NASA was on board too, because six people shut in a tube are a good test for space travel.",
       "deep_dive": "Every 10 meters of depth add about as much pressure as the whole atmosphere above us. The hull of a steel submarine may have to withstand 40 times normal air pressure, and one made of titanium up to 100 times. That is why submarines are round. A cylinder shares the load evenly all around, while flat walls would bend inward.\n\nFor the deepest dives, even a cylinder is not good enough. The research vessel Alvin carries its crew in a sphere, the shape that copes best with pressure from every side. It can take people to 6,500 meters, where the pressure is about 650 times that at the surface. The boat's equipment sits outside the sphere.\n\nAt such depths, tanks and compressed air reach their limits. The air has to be at least as strong as the water it pushes out, and the deeper you go, the less room it fills. Deep-diving vessels therefore also use solid weights and a special foam full of tiny hollow bubbles, which is lighter than water and hardly gets squeezed.\n\nNature found several answers to the same problem. Many bony fish have a swim bladder, a bag of gas that keeps them at their depth without effort. Sharks have none. They store light fats or have to keep swimming. The nautilus, a relative of the octopus, comes closest to a submarine. Its shell is divided into chambers that hold gas and some liquid. But it does not fill and empty them for every trip. It moves the liquid only slowly, to balance its weight as it grows or if a piece of shell breaks off. For going up and down it swims, by jet propulsion."
     },
@@ -167,10 +167,10 @@
     }
   ],
   "related": [
-    "how-ships-of-steel-float",
+    "how-hovercraft-float",
     "how-hot-air-balloons-rise",
-    "the-deepest-place-on-earth",
-    "how-hovercraft-float"
+    "how-people-reached-the-deepest-sea",
+    "the-deepest-place-on-earth"
   ],
   "sources": [
     {

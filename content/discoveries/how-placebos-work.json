@@ -1,0 +1,208 @@
+{
+  "slug": "how-placebos-work",
+  "category": "human_body",
+  "color": "night",
+  "icon": "💊",
+  "title": {
+    "en": "How do placebos work?",
+    "vi": "Giả dược hoạt động ra sao?"
+  },
+  "hook": {
+    "en": "A placebo looks like medicine but has none in it. Why do doctors need such a thing?",
+    "vi": "Giả dược trông như thuốc nhưng không có thuốc bên trong. Bác sĩ cần nó để làm gì?"
+  },
+  "search": {
+    "en": [
+      "sugar pill",
+      "medicine test",
+      "fake pill",
+      "expectation",
+      "side effects",
+      "nocebo",
+      "study"
+    ],
+    "vi": [
+      "viên đường",
+      "thuốc giả",
+      "thử thuốc",
+      "kì vọng",
+      "tác dụng phụ",
+      "nocebo",
+      "nghiên cứu"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a researcher in a white coat with a clipboard and a question mark above. Beside her stand two jars with pills that look the same",
+      "vi": "Hình vẽ một nhà nghiên cứu mặc áo trắng cầm bảng ghi chép, phía trên có dấu hỏi. Hai bên là hai lọ đựng những viên thuốc trông y hệt nhau"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Can a placebo ever help if you know there is no medicine in it?",
+      "vi": "Giả dược có khi nào giúp được bạn, dù bạn biết trong đó không có thuốc?"
+    },
+    "choices": [
+      {
+        "en": "No, that is never possible",
+        "vi": "Không, chẳng bao giờ"
+      },
+      {
+        "en": "Only on a full moon",
+        "vi": "Chỉ khi trăng tròn"
+      },
+      {
+        "en": "Yes, sometimes a little",
+        "vi": "Có, đôi khi giúp chút ít"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "In studies, some people with belly pain felt better, though they had been told. How much this helps is still debated.",
+      "vi": "Trong vài nghiên cứu, có người đau bụng thấy đỡ dù đã được báo trước. Giúp được bao nhiêu thì vẫn còn tranh luận."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A placebo is a pill with no medicine in it. It may be made of sugar.\n\nWhen researchers have a new medicine, some people get the real pill and others get a placebo. That shows if the medicine really helps!\n\nStrangely, some people feel better after a placebo, too. Maybe their pain gets weaker. The brain has a say in how strongly we feel pain.\n\nBut a placebo cannot mend a broken bone. For that you need a doctor. And never take pills on your own, only from a grown-up you trust.",
+      "explorer": "Imagine 100 people with a headache take a new pill, and 60 feel better. Does the pill work? You cannot tell yet. Many headaches go away by themselves.\n\nThat is why researchers form two groups. One gets the medicine, the other a placebo that looks the same. Often neither the patients nor the doctors know who got what. The medicine really works only if the first group does clearly better.\n\nIn such studies, people often feel better with the placebo, too. Part of that is chance and healing. But part comes from the brain, which expects help. It can turn down pain, for example with substances the body makes itself.\n\nIt also works the other way around. If you expect a pill to make you feel sick, you may feel sick. That is called the nocebo effect.\n\nA placebo has limits. It does not kill germs or heal a broken arm. So real illnesses need real treatment.",
+      "adult": "Is a placebo nothing, or is it something? Both answers miss the point.\n\nA placebo does not change a disease. It does not lower cholesterol and does not shrink a tumor. What it can change is how people feel: pain, nausea, tiredness. A study with 39 people with asthma shows the difference. With the real spray, their lungs opened by 20 percent, with a placebo by only about 7, no more than without any treatment. Even so, many felt just as much relief with the placebo. This can be dangerous, because feeling better does not mean breathing better.\n\nHow strong is the effect? A review of 202 trials found no important effect in general. With pain and nausea there were signs of one, but they varied a lot.\n\nThe opposite exists, too. A British study looked at 60 people who had given up a cholesterol medicine because of side effects. In some months they got the medicine, in others a placebo, in others nothing. About 90 percent of the complaints also appeared with the placebo. The people did not imagine them. Fear of a pill can be felt in the body.\n\nWhat follows from this? Never stop a medicine on your own, but talk to your doctor about what bothers you. Be careful with offers that have only success stories to show. And never replace a treatment that works, for example an asthma spray, with something that merely feels good.",
+      "deep_dive": "The word is Latin and means “I shall please”. For a long time, people thought a placebo needs a lie: it works only if you believe it is real.\n\nIn 2010, researchers in Boston tried it without the lie. They told people with irritable bowel that the pills contained no medicine. After three weeks, this group reported fewer complaints than a group without pills. There were only 80 participants, but in 2021 a larger study with 262 people came to a similar result. It made hardly any difference whether they knew about the placebo or not.\n\nIs that proof? Not quite. A review from 2025 put together 60 such trials. On average, there was a small benefit when people were asked how they felt. When something was measured from outside, almost nothing was left. People who agree to such a trial may be hopeful from the start. And those who go home without a pill may be disappointed and rate themselves lower. Neither can be fully ruled out, because nobody can hide from people whether they are taking an open placebo.\n\nThere are traces in the body, all the same. In the 1970s, researchers found that the body's own painkillers, the opioids, play a part. In 2021 a team combined brain scans of 603 healthy people from 20 studies. With a placebo, activity in areas linked to pain went down, but only a little and spread over many regions. So the effect is real, but smaller than many headlines suggest.\n\nOne more trap is time. People often go to the doctor when they feel worst. After that, most things get better anyway, whatever they take. Only a comparison with people who get nothing at all shows what the placebo itself has done. Many studies leave out this third group.\n\nSo the plain pill teaches us two things: how much our expectations shape what we feel, and how carefully we have to test before saying that something helps."
+    },
+    "vi": {
+      "kids": "Giả dược là viên thuốc không có thuốc bên trong. Nó có thể làm bằng đường.\n\nKhi các nhà nghiên cứu có một loại thuốc mới, một số người được uống thuốc thật, những người khác uống giả dược. Nhờ vậy ta thấy được thuốc có giúp ích thật không!\n\nLạ là có người uống giả dược cũng thấy khỏe hơn. Có thể họ bớt đau. Não cũng góp phần quyết định ta thấy đau đến mức nào.\n\nNhưng giả dược không chữa được xương gãy. Việc đó cần bác sĩ. Và bạn đừng bao giờ tự uống thuốc, chỉ uống khi người lớn chăm sóc bạn đưa cho.",
+      "explorer": "Hãy tưởng tượng 100 người đau đầu uống một loại thuốc mới, và 60 người thấy đỡ. Thuốc có tác dụng không? Chưa thể biết được. Nhiều cơn đau đầu tự hết.\n\nVì thế các nhà nghiên cứu chia thành hai nhóm. Một nhóm uống thuốc, nhóm kia uống giả dược trông y hệt. Thường thì cả người bệnh lẫn bác sĩ đều không biết ai uống thứ gì. Chỉ khi nhóm thứ nhất khá hơn rõ rệt thì thuốc mới thật sự có tác dụng.\n\nTrong những nghiên cứu như vậy, người uống giả dược cũng thường thấy đỡ. Một phần là do ngẫu nhiên và do cơ thể tự lành. Nhưng một phần đến từ não, vì não chờ đợi được giúp. Nó có thể vặn nhỏ cơn đau, chẳng hạn nhờ những chất do chính cơ thể tạo ra.\n\nChuyện ngược lại cũng xảy ra. Nếu bạn nghĩ rằng viên thuốc sẽ làm mình buồn nôn, bạn có thể buồn nôn thật. Đó gọi là hiệu ứng nocebo.\n\nGiả dược có giới hạn. Nó không diệt mầm bệnh và không chữa lành cánh tay gãy. Vì vậy bệnh thật cần được điều trị thật.",
+      "adult": "Giả dược là không có gì, hay là có gì đó? Cả hai câu trả lời đều chưa trúng.\n\nGiả dược không thay đổi căn bệnh. Nó không hạ cholesterol và không làm khối u nhỏ lại. Điều nó có thể thay đổi là cảm giác của người ta: đau, buồn nôn, mệt mỏi. Một nghiên cứu với 39 người bị hen cho thấy sự khác biệt ấy. Với thuốc xịt thật, chức năng phổi tăng 20 phần trăm, còn với giả dược chỉ khoảng 7 phần trăm, không hơn gì khi không điều trị. Vậy mà nhiều người vẫn thấy dễ chịu ngang nhau với giả dược. Điều này có thể nguy hiểm, vì thấy dễ chịu hơn không có nghĩa là thở tốt hơn.\n\nHiệu ứng ấy mạnh đến đâu? Một bài tổng quan từ 202 thử nghiệm không thấy tác dụng đáng kể nào nói chung. Với đau và buồn nôn thì có dấu hiệu, nhưng rất khác nhau giữa các nghiên cứu.\n\nĐiều ngược lại cũng có. Một nghiên cứu ở Anh mời 60 người từng bỏ thuốc hạ cholesterol vì tác dụng phụ. Có tháng họ uống thuốc, có tháng uống giả dược, có tháng không uống gì. Khoảng 90 phần trăm những khó chịu cũng xuất hiện khi uống giả dược. Họ không bịa ra. Nỗi sợ một viên thuốc có thể khiến cơ thể khó chịu thật.\n\nTừ đó rút ra điều gì? Đừng bao giờ tự ý ngừng thuốc, mà hãy nói với bác sĩ về điều khiến bạn khó chịu. Hãy cẩn thận với những lời mời chào chỉ có chuyện kể thành công. Và đừng bao giờ thay một cách điều trị có hiệu quả, ví dụ thuốc xịt hen, bằng thứ chỉ đem lại cảm giác dễ chịu.",
+      "deep_dive": "Từ “placebo” là tiếng Latinh, nghĩa là “tôi sẽ làm hài lòng”. Suốt một thời gian dài, người ta nghĩ giả dược cần một lời nói dối: nó chỉ có tác dụng khi bạn tin đó là thuốc thật.\n\nNăm 2010, các nhà nghiên cứu ở Boston thử bỏ lời nói dối đi. Họ nói với những người mắc hội chứng ruột kích thích rằng trong viên này không có thuốc. Sau ba tuần, nhóm này cho biết ít khó chịu hơn nhóm không uống gì. Chỉ có 80 người tham gia, nhưng năm 2021, một nghiên cứu lớn hơn với 262 người cho kết quả tương tự. Việc họ biết hay không biết mình uống giả dược hầu như không tạo ra khác biệt.\n\nNhư vậy đã là bằng chứng chưa? Chưa hẳn. Một bài tổng quan năm 2025 gộp 60 thử nghiệm kiểu này. Tính trung bình, có một lợi ích nhỏ khi người ta được hỏi thấy trong người thế nào. Còn khi đo từ bên ngoài thì hầu như chẳng còn gì. Người đồng ý tham gia có thể đã sẵn hi vọng ngay từ đầu. Còn người phải về tay không có thể thất vọng và tự chấm mình thấp hơn. Không thể loại trừ hẳn cả hai điều, vì chẳng ai giấu được người tham gia rằng họ đang uống giả dược công khai.\n\nDù vậy, trong cơ thể vẫn có dấu vết. Vào những năm 1970, các nhà nghiên cứu phát hiện rằng chất giảm đau của chính cơ thể, tức các opioid, có góp phần. Năm 2021, một nhóm gộp ảnh chụp não của 603 người khỏe mạnh từ 20 nghiên cứu. Khi dùng giả dược, hoạt động ở những vùng liên quan đến đau giảm xuống, nhưng chỉ chút ít và rải ra nhiều vùng. Vậy hiệu ứng là có thật, nhưng không lớn như nhiều dòng tít khiến ta tưởng.\n\nCòn một cái bẫy nữa là thời gian. Người ta thường đi khám đúng lúc khó chịu nhất. Sau đó, phần lớn mọi thứ đằng nào cũng đỡ, dù họ uống gì đi nữa. Chỉ khi so sánh với những người không nhận gì cả, ta mới thấy chính giả dược đã làm được gì. Nhiều nghiên cứu bỏ qua nhóm thứ ba này.\n\nVậy viên thuốc trơn ấy dạy ta hai điều: kỳ vọng định hình cảm giác của ta đến mức nào, và phải thử cẩn thận ra sao trước khi nói rằng một thứ có ích."
+    }
+  },
+  "didYouKnow": {
+    "en": "The word placebo is Latin. It means “I shall please”!",
+    "vi": "Từ “placebo” là tiếng Latinh. Nó có nghĩa là “tôi sẽ làm hài lòng”!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "placebo",
+        "vi": "giả dược"
+      },
+      "meaning": {
+        "en": "Something that looks like medicine but has none in it.",
+        "vi": "Thứ trông như thuốc nhưng không có thuốc bên trong."
+      }
+    },
+    {
+      "term": {
+        "en": "study",
+        "vi": "nghiên cứu"
+      },
+      "meaning": {
+        "en": "A careful test to find out if something is true.",
+        "vi": "Cuộc kiểm tra cẩn thận để biết điều gì là đúng."
+      }
+    },
+    {
+      "term": {
+        "en": "to expect",
+        "vi": "kỳ vọng"
+      },
+      "meaning": {
+        "en": "To think that something is going to happen.",
+        "vi": "Nghĩ rằng điều gì đó sẽ xảy ra."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What can a placebo not do?",
+        "vi": "Giả dược không làm được việc gì?"
+      },
+      "choices": [
+        {
+          "en": "Mend a broken bone",
+          "vi": "Chữa lành xương gãy"
+        },
+        {
+          "en": "Look like a real pill",
+          "vi": "Trông giống thuốc thật"
+        },
+        {
+          "en": "Help to test a medicine",
+          "vi": "Giúp thử một loại thuốc"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It can change how strongly you feel pain, but a broken bone needs a doctor.",
+        "vi": "Nó có thể làm bạn thấy bớt đau, nhưng xương gãy thì phải nhờ bác sĩ."
+      }
+    },
+    {
+      "question": {
+        "en": "Why do some people in a study get a placebo?",
+        "vi": "Vì sao trong nghiên cứu có người được uống giả dược?"
+      },
+      "choices": [
+        {
+          "en": "Because sugar tastes nice",
+          "vi": "Vì đường có vị ngọt"
+        },
+        {
+          "en": "To see if the medicine helps",
+          "vi": "Để biết thuốc có tác dụng không"
+        },
+        {
+          "en": "Because the medicine ran out",
+          "vi": "Vì thuốc thật đã hết sạch rồi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Researchers compare both groups at the end.",
+        "vi": "Cuối cùng, các nhà nghiên cứu so sánh hai nhóm với nhau."
+      }
+    }
+  ],
+  "related": [
+    "how-pain-warns-you",
+    "how-your-brain-talks",
+    "the-clever-horse-hans",
+    "vaccines-train-immunity"
+  ],
+  "sources": [
+    {
+      "title": "Harvard Health Publishing: The power of the placebo effect",
+      "url": "https://www.health.harvard.edu/mental-health/the-power-of-the-placebo-effect"
+    },
+    {
+      "title": "Cochrane: Placebo interventions for all clinical conditions",
+      "url": "https://doi.org/10.1002/14651858.cd003974.pub3"
+    },
+    {
+      "title": "PLoS ONE: Placebos without deception",
+      "url": "https://doi.org/10.1371/journal.pone.0015591"
+    },
+    {
+      "title": "Pain: Open-label against double-blind placebo",
+      "url": "https://doi.org/10.1097/j.pain.0000000000002234"
+    },
+    {
+      "title": "Scientific Reports: Open-label placebos, 60 trials",
+      "url": "https://doi.org/10.1038/s41598-025-14895-z"
+    },
+    {
+      "title": "New England Journal of Medicine: Placebo in asthma",
+      "url": "https://doi.org/10.1056/nejmoa1103319"
+    },
+    {
+      "title": "JACC: Statin, placebo, and no treatment",
+      "url": "https://doi.org/10.1016/j.jacc.2021.07.022"
+    },
+    {
+      "title": "Wikipedia: Placebo",
+      "url": "https://en.wikipedia.org/wiki/Placebo"
+    }
+  ]
+}

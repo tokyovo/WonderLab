@@ -1,0 +1,206 @@
+{
+  "slug": "how-enigma-was-broken",
+  "category": "history",
+  "color": "forest",
+  "icon": "🔐",
+  "title": {
+    "en": "Breaking the Enigma code",
+    "vi": "Phá mật mã Enigma"
+  },
+  "hook": {
+    "en": "Every press of a key changed the code. How do you read a message like that?",
+    "vi": "Cứ mỗi lần bấm phím, mật mã lại đổi. Làm sao đọc được một bức thư như thế?"
+  },
+  "search": {
+    "en": [
+      "cipher",
+      "secret message",
+      "Bletchley Park",
+      "Turing",
+      "Rejewski",
+      "spies",
+      "bombe",
+      "codebreakers"
+    ],
+    "vi": [
+      "mật thư",
+      "thông điệp bí mật",
+      "Bletchley Park",
+      "Turing",
+      "Rejewski",
+      "gián điệp",
+      "máy bombe",
+      "giải mã"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of an Enigma machine. A finger presses the A key, and the lamp for the letter G lights up",
+      "vi": "Hình vẽ máy Enigma. Một ngón tay bấm phím A, và bóng đèn của chữ G sáng lên"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You press the key A on an Enigma machine. Which lamp can never light up?",
+      "vi": "Bạn bấm phím A trên máy Enigma. Bóng đèn chữ nào không bao giờ sáng?"
+    },
+    "choices": [
+      {
+        "en": "The lamp for A",
+        "vi": "Đèn chữ A"
+      },
+      {
+        "en": "The lamp for B",
+        "vi": "Đèn chữ B"
+      },
+      {
+        "en": "The lamp for Z",
+        "vi": "Đèn chữ Z"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Enigma could turn A into any letter except A itself. This small weak spot helped the codebreakers a lot.",
+      "vi": "Enigma có thể biến A thành bất cứ chữ nào, trừ chính chữ A. Điểm yếu nhỏ này giúp người giải mã rất nhiều."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Enigma was a machine for secret messages. It looked like a typewriter. You pressed A, and a lamp lit up for a different letter, maybe G. Press A again, and now it might be T!\n\nThe German army used it. Three young people in Poland who were very good at math found out how it worked. Later they told Britain and France.\n\nEnigma had a weak spot. It never turned a letter into itself. A was never A. That helped the codebreakers find the secret words.",
+      "explorer": "Imagine a lock with more settings than you could try in your whole life. That was Enigma.\n\nInside sat wheels full of wires. Each time you pressed a key, a wheel turned one step, so the same letter could come out differently each time. The settings were changed every day.\n\nIn 1932 a young Polish mathematician, Marian Rejewski, worked out the wiring of the army machine without ever having seen one. His team read German messages for years. In July 1939, five weeks before the war, the Poles shared everything with Britain and France.\n\nIn Britain, people at Bletchley Park went on with the work. They guessed a word that was probably in the message, such as the German word for weather. Then big machines called bombes hunted for the setting that fit. Over 200 of them were built.",
+      "adult": "Enigma was not made for war. A German engineer, Arthur Scherbius, patented his ideas in 1918, and from 1923 the machine was sold to businesses. The German army later added a plugboard, ten cables that swapped letters in pairs. Those cables alone could be plugged in about 150 million million ways.\n\nNobody could try them all. The codebreakers looked for habits instead.\n\nThe first habit was a mistake in the rules. At the start of every message, the operator typed the three letters of his key twice. That was meant to prevent errors. For Marian Rejewski it was a gift, because it told him that the first and the fourth letter hid the same thing. With this pattern, some papers from a German who spied for France and a branch of mathematics about shuffling, he worked out the wheels at the end of 1932.\n\nThe second habit was that people repeat themselves. Weather reports used the same words again and again. Codebreakers called a guessed piece of text a “crib”. They slid it along the secret message. Wherever a letter met itself, that place was impossible, since Enigma never turned a letter into itself.\n\nWhat was left went to the bombe, a machine designed by Alan Turing and improved by Gordon Welchman. It ran through the wheel positions and threw out all those that led to a contradiction. One run took about ten minutes.",
+      "deep_dive": "The weak spot of Enigma came from a clever idea. After passing through the wheels, the current reached a part called the reflector, which sent it back through the wheels by another path. This made the machine easy to use: with the same setting, typing the secret text gave you the original again. But a current that must return by another path can never come out where it went in. So no letter could ever stand for itself.\n\nThe numbers were frightening all the same. Three wheels have 26 × 26 × 26, or 17,576, positions. The Germans chose three wheels out of five, in any order, which gives 60 choices. The plugboard added about 150 million million. But multiplying these numbers gives a false sense of safety. Turing's method followed the logic between the letters of a crib, so the plugboard did not have to be tried cable by cable. A setting that led to a contradiction fell away at once.\n\nThe Poles had already built a machine for the task, the “bomba”, in 1938. Then the Germans added two more wheels and more cables, and the work became too expensive for Poland. That is why they shared it. Gordon Welchman later wrote that his section at Bletchley would never have gotten off the ground without them.\n\nBreaking Enigma once was not enough. The German navy used stricter rules, and in February 1942 its submarines got a fourth wheel. For months their messages were closed to the Allies. Books captured from German ships and submarines helped to open them again.\n\nHow much did it all matter? Some historians think that it shortened the war by years, but no one can run the war twice to check. We do know that the work stayed secret for about 30 years. Rejewski went home to Poland and for a long time told nobody what he had done. In the end, Enigma was not beaten by one genius or one machine. It was beaten by many people who noticed what others did without thinking."
+    },
+    "vi": {
+      "kids": "Enigma là cỗ máy để viết thư bí mật. Nó trông giống máy đánh chữ. Bạn bấm chữ A thì đèn của một chữ khác sáng lên, chẳng hạn chữ G. Bấm A lần nữa, có khi lại ra chữ T!\n\nQuân đội Đức dùng cỗ máy này. Ba người trẻ rất giỏi toán ở Ba Lan đã tìm ra cách nó hoạt động. Về sau, họ kể lại cho nước Anh và nước Pháp.\n\nEnigma có một điểm yếu. Nó không bao giờ biến một chữ thành chính chữ đó. A không bao giờ ra A. Nhờ vậy, người giải mã tìm được những từ bí mật.",
+      "explorer": "Hãy tưởng tượng một ổ khóa có nhiều cách vặn đến mức thử cả đời cũng không hết. Enigma là như vậy.\n\nBên trong máy có những bánh xe đầy dây điện. Mỗi lần bạn bấm phím, một bánh xe quay đi một nấc, nên cùng một chữ mà mỗi lần có thể ra một khác. Cách cài đặt máy thì mỗi ngày một đổi.\n\nNăm 1932, nhà toán học trẻ người Ba Lan Marian Rejewski tìm ra cách nối dây trong máy của quân đội Đức, dù chưa hề nhìn thấy nó. Nhóm của ông đọc được thư của Đức suốt nhiều năm. Tháng 7 năm 1939, năm tuần trước chiến tranh, người Ba Lan chia sẻ tất cả với Anh và Pháp.\n\nỞ Anh, những người làm việc tại Bletchley Park tiếp tục công việc. Họ đoán một từ có lẽ nằm trong bức thư, ví dụ từ “thời tiết” trong tiếng Đức. Rồi những cỗ máy to gọi là bombe đi tìm cách cài đặt nào khớp với từ đó. Đã có hơn 200 cỗ máy như thế được chế tạo.",
+      "adult": "Enigma không phải sinh ra để dùng cho chiến tranh. Kỹ sư người Đức Arthur Scherbius đăng ký sáng chế từ năm 1918, và từ năm 1923 máy được bán cho các công ty. Về sau, quân đội Đức gắn thêm một bảng cắm dây, gồm mười sợi cáp để tráo các chữ cái theo từng cặp. Chỉ riêng mấy sợi cáp ấy đã có khoảng 150 triệu triệu cách cắm.\n\nKhông ai thử hết được. Người giải mã đi tìm thói quen của người dùng máy.\n\nThói quen thứ nhất là một sai sót trong quy định. Đầu mỗi bức điện, người gửi phải gõ ba chữ cái làm chìa khóa hai lần liền. Làm vậy là để tránh nhầm lẫn. Với Marian Rejewski, đó lại là món quà, vì ông biết chữ thứ nhất và chữ thứ tư che giấu cùng một thứ. Nhờ quy luật này, cộng với vài tài liệu từ một điệp viên của Pháp và một ngành toán học về phép hoán đổi, ông tìm ra cấu tạo các bánh xe vào cuối năm 1932.\n\nThói quen thứ hai là con người hay lặp lại. Bản tin thời tiết cứ dùng đi dùng lại những từ giống nhau. Đoạn chữ đoán trước được giới giải mã Anh gọi là “crib”. Họ trượt nó dọc theo bức mật điện. Chỗ nào có một chữ trùng với chính nó thì chỗ đó bị loại, vì Enigma không bao giờ biến một chữ thành chính chữ ấy.\n\nPhần còn lại được giao cho bombe, cỗ máy do Alan Turing thiết kế và Gordon Welchman cải tiến. Nó chạy qua các vị trí của bánh xe và loại hết những vị trí dẫn tới mâu thuẫn. Mỗi lượt chạy mất khoảng mười phút.",
+      "deep_dive": "Điểm yếu của Enigma bắt nguồn từ một ý tưởng thông minh. Sau khi đi qua các bánh xe, dòng điện tới một bộ phận gọi là bộ phản xạ, và bị gửi ngược trở lại qua các bánh xe theo đường khác. Nhờ vậy máy rất dễ dùng: cứ giữ nguyên cách cài đặt, gõ bức mật điện vào là ra bản gốc. Nhưng dòng điện phải quay về bằng đường khác thì không bao giờ ra đúng chỗ nó đã vào. Vì thế, không chữ nào có thể thay cho chính nó.\n\nDù vậy, những con số vẫn đáng sợ. Ba bánh xe có 26 × 26 × 26, tức là 17.576 vị trí. Người Đức chọn ba trong năm bánh xe, xếp theo thứ tự tùy ý, thành 60 cách. Bảng cắm dây góp thêm khoảng 150 triệu triệu cách. Nhưng nhân các con số ấy với nhau chỉ đem lại cảm giác an toàn giả tạo. Phương pháp của Turing lần theo mối liên hệ logic giữa các chữ trong đoạn đoán trước, nên không cần thử từng sợi cáp. Cách cài đặt nào dẫn tới mâu thuẫn thì bị loại ngay.\n\nNgười Ba Lan đã làm một cỗ máy cho việc này từ năm 1938, gọi là “bomba”. Rồi người Đức thêm hai bánh xe và nhiều dây cáp hơn, khiến công việc trở nên quá tốn kém với Ba Lan. Vì thế họ chia sẻ nó. Gordon Welchman sau này viết rằng nếu không có họ, bộ phận của ông ở Bletchley đã chẳng bao giờ khởi động nổi.\n\nPhá được Enigma một lần vẫn chưa đủ. Hải quân Đức có quy định chặt chẽ hơn, và tháng 2 năm 1942, tàu ngầm của họ được trang bị thêm bánh xe thứ tư. Suốt nhiều tháng, phe Đồng minh không đọc được thư của tàu ngầm. Những cuốn sổ mã lấy được từ tàu chiến và tàu ngầm Đức đã giúp mở lại cánh cửa.\n\nTất cả những điều ấy quan trọng đến đâu? Một số nhà sử học cho rằng nó rút ngắn cuộc chiến được vài năm, nhưng không ai có thể cho chiến tranh diễn ra lần nữa để kiểm tra. Điều ta biết chắc là công việc này được giữ bí mật khoảng 30 năm. Rejewski trở về Ba Lan và rất lâu không kể với ai việc mình đã làm. Rốt cuộc, Enigma không thua một thiên tài hay một cỗ máy. Nó thua rất nhiều người biết để ý những điều mà người khác làm theo thói quen."
+    }
+  },
+  "didYouKnow": {
+    "en": "One German outpost in the desert kept sending the same message: “Nothing to report.” That made its secret code easier to break!",
+    "vi": "Một đồn quân Đức trên sa mạc cứ gửi đi mãi một câu: “Không có gì để báo cáo.” Nhờ thế, mật mã lại càng dễ phá!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "code",
+        "vi": "mật mã"
+      },
+      "meaning": {
+        "en": "A way of changing a message so that others cannot read it",
+        "vi": "Cách biến đổi lời nhắn để người khác không đọc được"
+      }
+    },
+    {
+      "term": {
+        "en": "codebreaker",
+        "vi": "người giải mã"
+      },
+      "meaning": {
+        "en": "A person who finds out what a secret message says",
+        "vi": "Người tìm ra nội dung của một thông điệp bí mật"
+      }
+    },
+    {
+      "term": {
+        "en": "setting",
+        "vi": "cách cài đặt"
+      },
+      "meaning": {
+        "en": "How the parts of a machine are turned and plugged in",
+        "vi": "Cách vặn và cắm các bộ phận của một cỗ máy"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Which message made the code easier to break?",
+        "vi": "Câu nhắn nào làm mật mã dễ phá hơn?"
+      },
+      "choices": [
+        {
+          "en": "A joke that was new each day",
+          "vi": "Câu đùa mỗi ngày một mới"
+        },
+        {
+          "en": "The same words again and again",
+          "vi": "Những từ lặp đi lặp lại"
+        },
+        {
+          "en": "A message with no words at all",
+          "vi": "Bức thư chẳng có chữ nào"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "If you can guess the words, you can test which setting turns them into the secret letters.",
+        "vi": "Nếu đoán được các từ, ta có thể thử xem cách cài đặt nào biến chúng thành những chữ bí mật."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the three young Poles do with their secret?",
+        "vi": "Ba người trẻ Ba Lan làm gì với bí mật của mình?"
+      },
+      "choices": [
+        {
+          "en": "They sold it in a store",
+          "vi": "Đem bán ở cửa hàng"
+        },
+        {
+          "en": "They forgot all about it",
+          "vi": "Quên sạch, không kể với ai"
+        },
+        {
+          "en": "They told Britain and France",
+          "vi": "Kể cho nước Anh và nước Pháp"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They shared it in the summer of 1939, a few weeks before the war began.",
+        "vi": "Họ chia sẻ vào mùa hè năm 1939, vài tuần trước khi chiến tranh nổ ra."
+      }
+    }
+  ],
+  "related": [
+    "who-was-alan-turing",
+    "how-codes-use-primes",
+    "how-the-first-computers-worked",
+    "how-passwords-are-protected"
+  ],
+  "sources": [
+    {
+      "title": "Working principle of the Enigma, Crypto Museum",
+      "url": "https://www.cryptomuseum.com/crypto/enigma/working.htm"
+    },
+    {
+      "title": "Bombe, Crypto Museum",
+      "url": "https://www.cryptomuseum.com/crypto/bombe/"
+    },
+    {
+      "title": "Alan Turing, Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/turing/"
+    },
+    {
+      "title": "Cryptanalysis of the Enigma, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma"
+    },
+    {
+      "title": "Marian Rejewski, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Marian_Rejewski"
+    },
+    {
+      "title": "Enigma machine, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Enigma_machine"
+    },
+    {
+      "title": "Bombe, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bombe"
+    }
+  ]
+}

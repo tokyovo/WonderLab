@@ -4,7 +4,7 @@
   "color": "ember",
   "icon": "🏗️",
   "title": {
-    "en": "How Is Steel Made?",
+    "en": "How is steel made?",
     "vi": "Thép được làm ra như thế nào?"
   },
   "hook": {
@@ -34,7 +34,7 @@
   "picture": {
     "kind": "drawing",
     "alt": {
-      "en": "Drawing of a huge pot in a steelworks pouring glowing liquid metal. Sparks fly, red ore lies on the left and hot bars on the right",
+      "en": "Drawing of a huge pot in a steel mill pouring glowing liquid metal. Sparks fly, red ore lies on the left and hot bars on the right",
       "vi": "Hình vẽ chiếc nồi khổng lồ trong nhà máy thép đang rót kim loại lỏng rực sáng. Tia lửa bắn tung, bên trái là quặng đỏ, bên phải là những thanh thép nóng"
     }
   },
@@ -74,11 +74,11 @@
       "kids": "Thép rất cứng. Cầu, tàu hỏa và thìa (muỗng) đều làm từ thép. Nhưng bạn không thể đào được thép dưới đất đâu.\n\nThứ đào được là quặng sắt. Đó là loại đá nặng, thường có màu đỏ như gỉ. Người ta cho nó vào một cái tháp đầy lửa. Trong đó nóng đến mức sắt chảy ra như nồi súp rực sáng!\n\nSắt này có quá nhiều carbon nên dễ gãy. Vì thế người ta thổi một luồng oxygen thật mạnh vào. Oxygen đốt cháy phần lớn carbon. Chỉ còn lại một chút, và chút ấy làm cho thép dẻo dai.\n\nThép cũ có thể nấu chảy để dùng lại đấy!",
       "explorer": "Quặng sắt là sắt gắn chặt với oxygen, hơi giống gỉ sắt. Muốn lấy được kim loại, ta phải kéo oxygen ra. Việc này diễn ra trong một cái tháp cao, gọi là lò cao.\n\nQuặng, đá vôi và than cốc (than đá đã nung) được đổ vào từ trên. Không khí nóng được thổi vào từ dưới. Than cốc cháy tạo ra một chất khí giật lấy oxygen khỏi quặng. Sắt lỏng dồn xuống đáy lò.\n\nĐó chưa phải là thép. Sắt đã nhận quá nhiều carbon từ than cốc nên giòn, dễ gãy. Ở lò tiếp theo, một chiếc ống phun oxygen tinh khiết vào, nhanh hơn cả âm thanh. Carbon cháy, và kim loại còn nóng thêm, đến khoảng 1.700 độ C. Sau 20 phút thì thổi xong. Lúc này chỉ còn lại lượng carbon vừa đủ.\n\nCũng có cách không cần đến quặng. Trong lò điện, ô tô cũ và vỏ hộp được nấu chảy bằng một thứ như tia sét khổng lồ. Thép có thể dùng đi dùng lại nhiều lần.",
       "adult": "Con người đã làm ra sắt từ rất lâu trước khi nấu chảy được nó. Họ nung quặng trong lửa than củi rồi dùng búa rèn khối sắt xốp thành hình. Sắt chỉ nóng chảy ở khoảng 1.540 độ C, quá nóng đối với các lò thời đầu. Thế nhưng ở Trung Quốc, người ta đã đúc sắt lỏng từ khoảng thế kỷ 5 trước Công nguyên.\n\nThép vẫn đắt đỏ cho đến thế kỷ 19. Năm 1856, Henry Bessemer, một người Anh, được cấp bằng sáng chế cho một ý tưởng đơn giản đến bất ngờ: thổi không khí xuyên qua sắt lỏng. Ta cứ ngỡ như thế sẽ làm sắt nguội đi. Thật ra carbon trong sắt bốc cháy và làm kim loại nóng thêm. William Kelly, một người Mỹ, tuyên bố đã nghĩ ra điều này trước, nhưng chuyện đó còn gây tranh cãi. Về sau, oxygen tinh khiết thay cho không khí.\n\nNăm 2025, thế giới sản xuất khoảng 1,85 tỉ tấn thép. Khoảng 70 phần trăm đến từ lò thổi oxygen, và 30 phần trăm từ lò điện, loại lò chủ yếu nấu lại thép phế liệu.\n\nThép để lại gánh nặng lớn cho môi trường. Than cốc lấy oxygen khỏi quặng rồi biến thành khí carbonic. Ngành thép gây ra khoảng 7 phần trăm lượng khí nhà kính do con người thải ra. Một lối thoát là dùng hydrogen thay cho than cốc. Khi đó thứ thải ra sẽ là nước. Những nhà máy như vậy đang được xây dựng, nhưng hydrogen phải được làm ra bằng điện sạch, và việc đó vẫn còn đắt.",
-      "deep_dive": "Thép là sắt có từ 0,02 đến 2,14 phần trăm carbon. Một lượng nhỏ như thế mà có tác dụng lớn là do cấu trúc của kim loại. Trong sắt nguyên chất, các nguyên tử xếp thành mạng đều đặn, và khi chịu lực, cả lớp nguyên tử có thể trượt lên nhau. Kim loại bị uốn cong. Nguyên tử carbon nằm trong các khe giữa những nguyên tử sắt và cản trở sự trượt ấy. Nhưng nếu quá nhiều carbon, kim loại lại trở nên giòn.\n\nTrong lò cao có hai dòng ngược nhau. Quặng, than cốc và đá vôi từ trên chìm dần xuống, còn khí nóng từ dưới bốc lên. Ở phía trên, nơi nhiệt độ vài trăm độ, khí carbon monoxide bắt đầu lấy oxygen khỏi quặng. Càng xuống dưới càng nóng, và phần oxygen còn lại cũng bị lấy đi. Đá vôi kết hợp với phần đá thừa thành xỉ, thứ nổi trên mặt sắt lỏng và có thể tháo ra ngoài.\n\nTrong lò thổi thì ngược lại: giờ đây người ta lại cần oxygen. Oxygen lao vào kim loại lỏng nhanh hơn âm thanh, đốt cháy carbon và các tạp chất khác. Nhiệt tỏa ra đủ để nấu chảy cả thép phế liệu cho thêm vào. Có thể biến tới 400 tấn thành thép trong chưa đầy 40 phút. Với loại lò bằng ngày xưa, việc này mất 10 đến 12 giờ.\n\nSau đó mới đến phần tinh chỉnh. Tùy mục đích, người ta thêm crom, niken hoặc mangan. Khi có ít nhất 11 phần trăm crom, một lớp oxide mỏng bảo vệ bề mặt, và thép trở thành thép không gỉ. Ngay cả tốc độ làm nguội cũng quan trọng. Nếu thép nóng đỏ bị làm nguội thật nhanh, carbon không kịp di chuyển. Mạng tinh thể bị méo, thép trở nên cực cứng nhưng cũng dễ gãy hơn. Với lưỡi dao thì điều đó có ích, còn với cây cầu thì sẽ nguy hiểm.\n\nVậy nên không chỉ có một loại thép mà có hàng nghìn loại, và điều làm chúng khác nhau thường chỉ là vài nguyên tử trong một trăm, cùng cách chúng được làm nguội."
+      "deep_dive": "Thép là sắt có từ 0,02 đến 2,14 phần trăm carbon. Một lượng nhỏ như thế mà có tác dụng lớn là do cấu trúc của kim loại. Trong sắt nguyên chất, các nguyên tử xếp thành mạng đều đặn, và khi chịu lực, cả lớp nguyên tử có thể trượt lên nhau. Kim loại bị uốn cong. Nguyên tử carbon nằm trong các khe giữa những nguyên tử sắt và cản trở sự trượt ấy. Nhưng nếu quá nhiều carbon, kim loại lại trở nên giòn.\n\nTrong lò cao có hai dòng ngược nhau. Quặng, than cốc và đá vôi từ trên chìm dần xuống, còn khí nóng từ dưới bốc lên. Ở phía trên, nơi nhiệt độ vài trăm độ, khí carbon monoxide bắt đầu lấy oxygen khỏi quặng. Càng xuống dưới càng nóng, và phần oxygen còn lại cũng bị lấy đi. Đá vôi kết hợp với phần đá thừa thành xỉ, thứ nổi trên mặt sắt lỏng và có thể tháo ra ngoài.\n\nTrong lò thổi thì ngược lại: giờ đây người ta lại cần oxygen. Oxygen lao vào kim loại lỏng nhanh hơn âm thanh, đốt cháy carbon và các tạp chất khác. Nhiệt tỏa ra đủ để nấu chảy cả thép phế liệu cho thêm vào. Có thể biến tới 400 tấn thành thép trong chưa đầy 40 phút. Với lò Martin, loại lò của ngày trước, việc này mất 10 đến 12 giờ.\n\nSau đó mới đến phần tinh chỉnh. Tùy mục đích, người ta thêm crom, niken hoặc mangan. Khi có ít nhất 11 phần trăm crom, một lớp oxide mỏng bảo vệ bề mặt, và thép trở thành thép không gỉ. Ngay cả tốc độ làm nguội cũng quan trọng. Nếu thép nóng đỏ bị làm nguội thật nhanh, carbon không kịp di chuyển. Mạng tinh thể bị méo, thép trở nên cực cứng nhưng cũng dễ gãy hơn. Với lưỡi dao thì điều đó có ích, còn với cây cầu thì sẽ nguy hiểm.\n\nVậy nên không chỉ có một loại thép mà có hàng nghìn loại, và điều làm chúng khác nhau thường chỉ là vài nguyên tử trong một trăm, cùng cách chúng được làm nguội."
     }
   },
   "didYouKnow": {
-    "en": "In a steelworks, oxygen shoots into the liquid iron faster than sound!",
+    "en": "In a steel mill, oxygen shoots into the liquid iron faster than sound!",
     "vi": "Trong nhà máy thép, oxygen phun vào sắt lỏng nhanh hơn cả âm thanh!"
   },
   "words": [
@@ -167,9 +167,9 @@
   ],
   "related": [
     "why-iron-rusts",
+    "how-iron-was-first-made",
     "how-ships-of-steel-float",
-    "how-magnets-work",
-    "how-steam-engines-changed-work"
+    "why-gold-never-rusts"
   ],
   "sources": [
     {

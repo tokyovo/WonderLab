@@ -1,0 +1,204 @@
+{
+  "slug": "how-salt-is-harvested",
+  "category": "science",
+  "color": "sky",
+  "icon": "🧂",
+  "title": {
+    "en": "How is salt harvested?",
+    "vi": "Người ta thu hoạch muối thế nào?"
+  },
+  "hook": {
+    "en": "By the sea in Ninh Thuận stand white hills, but nobody can ski there.",
+    "vi": "Bên biển Ninh Thuận có những ngọn đồi trắng, nhưng chẳng ai trượt tuyết được ở đó."
+  },
+  "search": {
+    "en": [
+      "sea",
+      "beach",
+      "crystals",
+      "Vietnam",
+      "sun",
+      "salt fields",
+      "salary"
+    ],
+    "vi": [
+      "biển",
+      "ruộng muối",
+      "diêm dân",
+      "Ninh Thuận",
+      "Cà Ná",
+      "muối ăn",
+      "nắng"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: salt farmers rake white salt together into hills between shallow ponds by the sea",
+      "vi": "Hình vẽ: người làm muối cào muối trắng thành từng đống giữa những ruộng nước nông bên biển"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Salt farmers love heat. What can ruin their work in just a few days?",
+      "vi": "Người làm muối rất thích trời nóng. Điều gì có thể làm hỏng công sức của họ chỉ trong vài ngày?"
+    },
+    "choices": [
+      {
+        "en": "A strong wind from the sea",
+        "vi": "Gió mạnh từ biển"
+      },
+      {
+        "en": "Rain",
+        "vi": "Mưa"
+      },
+      {
+        "en": "Birds that eat the salt",
+        "vi": "Chim ăn hết muối"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Rain water thins the salty water again. Then the farmers have to start from the beginning.",
+      "vi": "Nước mưa làm nước mặn loãng ra. Thế là phải làm lại từ đầu."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The sea is full of salt. But how do you get it out?\n\nIn Ninh Thuận, in the south of Vietnam, people let sea water flow into flat fields. Then the sun and the wind go to work. The water dries up, day after day. The salt cannot fly away with it. It stays behind and grows into little white crystals.\n\nAfter about ten days, people push the salt together into white hills. It is hard work in the heat.\n\nBut if it rains for days, everything is spoiled!",
+      "explorer": "If you let a liter of sea water dry up, about 35 grams of salt are left, roughly two tablespoons. Salt farmers do the same thing, only on huge fields.\n\nIn Ninh Hải in Ninh Thuận, now part of Khánh Hòa province, the season begins in December and lasts until August or September. That is when it is hot, dry and windy there. The farmers first press sand and clay firmly together, so that the sea water does not leak away. Others lay down plastic sheets. Then the water is let in.\n\nThe sun warms the water, and it turns into vapor. The brine gets saltier and saltier. At some point the water can hold no more salt, and crystals appear. In good weather, the salt can be raked together every ten days or so.\n\nRain is a disaster. It thins the brine, and the work of days or weeks is lost. You should not taste the salt from the field: it is cleaned first.",
+      "adult": "In the salt fields of Ninh Hải, people are already at work before the sun has climbed over the mountains. Later it can be 38 degrees. Men and women rake the salt together and pile it up. A ton brought them around 900,000 đồng in spring 2024. They can plan neither the weather nor the price.\n\nFrom the air, salt fields look like a paint box. Some ponds are green, others orange, pink or red. The color comes from living things that are too small to see. Green algae feel at home in weaker brine. Where it gets very salty, tiny organisms take over that carry red pigments. Many other creatures would die there.\n\nSalt was so important in the past that it was taxed. In France the salt tax was called the gabelle, and people hated it. In India, Mahatma Gandhi led a march to the sea in 1930 to protest against the British salt tax. Perhaps you have also heard that Roman soldiers were paid in salt. Historians find no proof of that, even though the English word salary does come from the Latin word for salt.\n\nBy the way, only a small part of all salt ends up in food. Most of it goes into factories, for example to make plastic, paper or soap, or onto icy roads.",
+      "deep_dive": "Salt from a pond is purer than you would think, and that is thanks to the right order. Sea water contains many substances, not just table salt. If you let it all dry up at once, you get a bitter mixture.\n\nBut the substances do not crystallize at the same time. When about four fifths of the water is gone, gypsum, the material of plaster casts, begins to settle. Only when about a tenth of the water is left does table salt appear. The bitter magnesium salts stay dissolved the longest. A researcher named Usiglio was the first to show this order, in the 19th century.\n\nSalt makers use this in many places. They lead the water from pond to pond. In the first ones, the gypsum stays behind. In the last ones, the table salt grows. Before the rest dries up, they drain it off. This bitter liquid is called bittern, and it is useful too: in East Asia, it makes soy milk set into tofu.\n\nLook at coarse salt through a magnifying glass. You will find little cubes. In salt, sodium and chlorine particles sit side by side in a grid like a chessboard in three directions. The crystal grows in the same way, and so you see on the outside how it is built inside.\n\nAnd the red ponds? For a long time, researchers argued about whether algae or microbes give them their color. A comparison of the pigments points mostly to microbes, the so-called halophilic archaea. The dark color also lets the water take up more sunlight. This probably helps it evaporate, though how much depends on the pond."
+    },
+    "vi": {
+      "kids": "Biển có rất nhiều muối. Nhưng làm sao lấy muối ra?\n\nỞ Ninh Thuận, người ta cho nước biển chảy vào những thửa ruộng bằng phẳng. Rồi nắng và gió bắt tay vào việc. Ngày qua ngày, nước bay hơi dần. Muối không bay theo được. Muối ở lại và kết thành những hạt trắng nhỏ.\n\nKhoảng mười ngày sau, mọi người cào muối lại thành những ngọn đồi trắng. Làm việc dưới trời nóng như thế rất vất vả.\n\nNhưng nếu mưa mấy ngày liền thì hỏng hết!",
+      "explorer": "Để một lít nước biển bay hơi hết, bạn sẽ còn lại khoảng 35 gam muối, chừng hai thìa canh. Diêm dân, tức là người làm muối, cũng làm đúng như thế, chỉ khác là trên những cánh đồng rộng mênh mông.\n\nỞ Ninh Hải (Ninh Thuận, nay thuộc tỉnh Khánh Hòa), mùa muối bắt đầu từ tháng 12 và kéo dài đến tháng 8 hoặc tháng 9. Đó là lúc trời nóng, khô và nhiều gió. Đầu tiên, diêm dân nện chặt nền cát pha sét để nước biển không thấm đi mất. Có nơi thì trải bạt. Sau đó mới cho nước vào ruộng.\n\nNắng làm nước ấm lên và bay thành hơi. Nước trong ruộng mặn dần, mặn dần. Đến một lúc, nước không chứa thêm được muối nữa, và các tinh thể hiện ra. Trời đẹp thì khoảng mười ngày cào muối được một lần.\n\nMưa là tai họa. Mưa làm nước mặn loãng ra, và công sức nhiều ngày, có khi nhiều tuần, mất sạch. Bạn đừng nếm muối ngay trên ruộng nhé: muối phải được làm sạch trước đã.",
+      "adult": "Trên những cánh đồng muối Ninh Hải, người ta đã làm việc từ trước khi Mặt Trời nhô lên khỏi dãy núi. Về trưa, trời có thể nóng tới 38 độ C. Mọi người cào muối, vun thành đống. Mùa xuân năm 2024, mỗi tấn muối bán được khoảng 900.000 đồng. Họ không tính trước được thời tiết, cũng chẳng biết trước giá cả.\n\nNhìn từ trên cao, ruộng muối ở nhiều nơi trên thế giới giống như một hộp màu. Có ô xanh lục, có ô cam, hồng hay đỏ. Màu ấy là của những sinh vật nhỏ đến mức mắt thường không thấy. Tảo lục thích nước mặn vừa. Ở nơi mặn gắt, những sinh vật tí hon mang sắc tố đỏ chiếm chỗ. Nhiều loài khác sẽ chết ở đó.\n\nNgày xưa, muối quan trọng đến mức bị đánh thuế. Ở Pháp, thuế muối tên là gabelle, và dân chúng rất ghét nó. Ở Ấn Độ, năm 1930, Mahatma Gandhi dẫn đoàn người đi bộ ra biển để phản đối thuế muối của người Anh. Có thể bạn từng nghe rằng lính La Mã được trả lương bằng muối. Các nhà sử học không tìm thấy bằng chứng nào, dù từ “salary” (tiền lương) trong tiếng Anh đúng là bắt nguồn từ chữ Latinh chỉ muối.\n\nMà này, chỉ một phần nhỏ muối trên thế giới được dùng để ăn. Phần lớn đi vào nhà máy, chẳng hạn để làm nhựa, giấy hay xà phòng, hoặc được rải lên những con đường đóng băng.",
+      "deep_dive": "Muối từ ruộng tinh khiết hơn bạn tưởng, và đó là nhờ đúng thứ tự. Nước biển chứa nhiều chất chứ không chỉ muối ăn. Nếu cứ để khô cạn hết một lượt, bạn sẽ được một hỗn hợp có vị đắng.\n\nNhưng các chất không kết tinh cùng lúc. Khi nước bay hơi mất khoảng bốn phần năm, thạch cao bắt đầu lắng xuống, chính là chất dùng để bó bột. Chỉ khi còn khoảng một phần mười lượng nước, muối ăn mới xuất hiện. Các muối magnesium đắng ở lại trong nước lâu nhất. Nhà nghiên cứu Usiglio là người đầu tiên chỉ ra thứ tự này, vào thế kỷ 19.\n\nNhiều nơi làm muối tận dụng điều đó. Họ dẫn nước từ ô này sang ô khác. Thạch cao ở lại trong những ô đầu. Muối ăn lớn lên trong những ô cuối. Trước khi phần nước còn lại cạn hẳn, họ tháo nó đi. Thứ nước đắng ấy gọi là nước ót, và nó cũng có ích: ở Đông Á, người ta dùng nó để làm sữa đậu nành đông lại thành đậu phụ.\n\nHãy nhìn muối hột qua kính lúp. Bạn sẽ thấy những khối vuông nhỏ. Trong muối, các hạt sodium và chlorine nằm xen kẽ như ô bàn cờ, theo cả ba chiều. Tinh thể cũng lớn lên theo kiểu ấy, nên nhìn hình dáng bên ngoài là đoán được bên trong xếp thế nào.\n\nCòn những ô nước đỏ thì sao? Các nhà khoa học từng tranh luận rất lâu xem tảo hay vi sinh vật tạo ra màu này. Khi so sánh các sắc tố, người ta thấy chủ yếu là vi sinh vật, gọi là vi khuẩn cổ ưa mặn. Màu sẫm còn giúp nước hấp thụ nhiều ánh nắng hơn. Có lẽ nhờ thế nước bay hơi nhanh hơn, nhưng nhanh hơn bao nhiêu thì tùy từng ruộng."
+    }
+  },
+  "didYouKnow": {
+    "en": "One liter of sea water holds about 35 grams of salt. That is roughly two tablespoons!",
+    "vi": "Một lít nước biển có khoảng 35 gam muối. Tức là chừng hai thìa canh!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "brine",
+        "vi": "nước chạt"
+      },
+      "meaning": {
+        "en": "Very salty water.",
+        "vi": "Nước rất mặn, dùng để làm ra muối."
+      }
+    },
+    {
+      "term": {
+        "en": "evaporate",
+        "vi": "bay hơi"
+      },
+      "meaning": {
+        "en": "To turn from water into invisible vapor.",
+        "vi": "Từ nước biến thành hơi không nhìn thấy."
+      }
+    },
+    {
+      "term": {
+        "en": "crystal",
+        "vi": "tinh thể"
+      },
+      "meaning": {
+        "en": "A solid with a regular shape, like a grain of salt.",
+        "vi": "Chất rắn có hình dáng đều đặn, như hạt muối."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does the water in a salt field go?",
+        "vi": "Nước trong ruộng muối biến đi đâu?"
+      },
+      "choices": [
+        {
+          "en": "Back into the sea",
+          "vi": "Chảy ngược ra biển"
+        },
+        {
+          "en": "Into thirsty plants",
+          "vi": "Vào những cái cây khát nước"
+        },
+        {
+          "en": "Up into the air",
+          "vi": "Bay lên không khí"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Sun and wind dry it up. The salt stays behind.",
+        "vi": "Nắng và gió làm nước bay hơi. Muối ở lại."
+      }
+    },
+    {
+      "question": {
+        "en": "How much salt is in one liter of sea water?",
+        "vi": "Một lít nước biển có bao nhiêu muối?"
+      },
+      "choices": [
+        {
+          "en": "About two tablespoons",
+          "vi": "Chừng hai thìa"
+        },
+        {
+          "en": "Just one single grain",
+          "vi": "Đúng một hạt nhỏ"
+        },
+        {
+          "en": "Half a bucket",
+          "vi": "Nửa xô"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It is about 35 grams.",
+        "vi": "Đó là khoảng 35 gam."
+      }
+    }
+  ],
+  "related": [
+    "how-salt-lakes-form",
+    "how-lakes-turn-pink",
+    "why-the-sea-is-salty",
+    "why-the-dead-sea-floats-you"
+  ],
+  "sources": [
+    {
+      "title": "Nhân Dân: Mùa \"vàng trắng\" ở Ninh Thuận (2024)",
+      "url": "https://nhandan.vn/mua-vang-trang-o-ninh-thuan-post809506.html"
+    },
+    {
+      "title": "Tiền Phong: Hạt muối Ninh Hải bước vào chuỗi giá trị",
+      "url": "https://tienphong.vn/hat-muoi-ninh-hai-buoc-vao-chuoi-gia-tri-post1875539.tpo"
+    },
+    {
+      "title": "Utah State University: Microorganisms in salt-saturated lakes and salterns (2009)",
+      "url": "https://digitalcommons.usu.edu/nrei/vol15/iss1/49"
+    },
+    {
+      "title": "Wikipedia: Evaporite",
+      "url": "https://en.wikipedia.org/wiki/Evaporite"
+    },
+    {
+      "title": "Wikipedia: Salt evaporation pond",
+      "url": "https://en.wikipedia.org/wiki/Salt_evaporation_pond"
+    },
+    {
+      "title": "Wikipedia: History of salt",
+      "url": "https://en.wikipedia.org/wiki/History_of_salt"
+    },
+    {
+      "title": "Wikipedia tiếng Việt: Ninh Thuận",
+      "url": "https://vi.wikipedia.org/wiki/Ninh_Thuận"
+    }
+  ]
+}

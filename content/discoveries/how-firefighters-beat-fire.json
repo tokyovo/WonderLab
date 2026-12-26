@@ -1,0 +1,207 @@
+{
+  "slug": "how-firefighters-beat-fire",
+  "category": "science",
+  "color": "ember",
+  "icon": "🚒",
+  "title": {
+    "en": "How do firefighters beat a fire?",
+    "vi": "Lính cứu hỏa thắng ngọn lửa ra sao?"
+  },
+  "hook": {
+    "en": "Inside a burning house the smoke can make a room very dark.",
+    "vi": "Trong ngôi nhà đang cháy, khói có thể làm căn phòng tối đen."
+  },
+  "search": {
+    "en": [
+      "fire truck",
+      "smoke",
+      "rescue",
+      "helmet",
+      "hose"
+    ],
+    "vi": [
+      "xe cứu hỏa",
+      "khói",
+      "cứu người",
+      "mũ bảo hộ",
+      "vòi nước"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The dark shape of a firefighter in full gear sprays water at orange flames during training.",
+      "vi": "Bóng đen của một lính cứu hỏa mặc đủ đồ bảo hộ đang phun nước vào ngọn lửa cam trong buổi tập."
+    },
+    "credit": "James Foehl, U.S. Navy",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Firefighter_combats_fire_during_training_DVIDS55304.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "How can firefighters find people in thick black smoke?",
+      "vi": "Trong khói đen dày đặc, lính cứu hỏa tìm người bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "With a bunch of candles",
+        "vi": "Bằng một bó nến"
+      },
+      {
+        "en": "With very strong glasses",
+        "vi": "Bằng cặp kính thật dày"
+      },
+      {
+        "en": "With a camera that sees heat",
+        "vi": "Bằng camera dò hơi nóng"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "Warm bodies and hot flames show up on its screen, even through smoke.",
+      "vi": "Người ấm và lửa nóng đều hiện lên màn hình, dù có khói che."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A fire needs three things: something to burn, air and heat. Firefighters attack the heat. They spray water, and the water soaks it up.\n\nThe smoke is hot and poisonous. So firefighters wear a mask and carry a tank of clean air on their back. They look a bit like astronauts. Their mask may seem scary, but there is a friendly person inside. Never hide from them!\n\nAnd you? If there is a fire, stay low, get out and stay out. Then a grown-up calls for help.",
+      "explorer": "Water has two tricks. First, it takes in a huge amount of heat when it turns into vapor. That cools the smoke, the walls and everything that might burn next. Second, the vapor takes up about 1,700 times as much room as the water did. It pushes the air away from the flames. But never pour water on burning oil: it throws the fire into the air.\n\nFirefighters also have to think about doors and windows. A fire that is short of air can suddenly flare up when somebody lets fresh air in. So they often spray water from outside before they enter.\n\nTheir clothes have three layers and keep out heat for a while, but not forever. A small box on each firefighter gives a loud alarm if they are in trouble.\n\nLearn two ways out of every room. In Vietnam the number for the fire service is 114. Never go back inside, not even for a pet. Tell the firefighters instead.",
+      "adult": "Firefighting looks like a battle of courage, but more and more of it is applied physics. Researchers at the American institute NIST and their partners have burned whole test houses to learn how air and heat travel through a building.\n\nThe results changed old habits. Crews used to fight their way in and down the stairs toward a cellar fire. The measurements showed that the stairs can lie in the path of the hottest gases. Sixty seconds of water through a cellar window made the situation far less dangerous. A worry about steam was tested as well. Many firefighters had learned that early water could scald people inside. In the experiments, holding back the water was the greater risk.\n\nHomes have changed too. Rooms are larger, building materials are lighter, and foam and synthetic fabrics burn faster than older furniture. According to the U.S. Fire Administration, there may be less than two minutes to get out once the smoke alarm sounds.\n\nThat is why the most useful things happen before any fire truck arrives: working smoke alarms, two ways out of every room, a meeting place outside, and a practice run with the children. Tell them, too, what a firefighter in full gear looks like. Small children sometimes hide from the very person who has come to carry them out.",
+      "deep_dive": "A fire indoors is a different creature from a campfire. In the open, smoke and heat rise away. In a room they collect under the ceiling, and the layer grows hotter and thicker. Furniture that has not been touched by a flame begins to give off gases. If the fire uses up the oxygen, it may die down and look almost harmless. Then a window breaks or a door is opened, and the hot gases get what they were waiting for.\n\nThis explains why firefighters study airflow so carefully. Smoke moves out, fresh air moves in, and between the two lies a path along which it is hardest to survive. A rule of thumb says to keep the airflow at your back. Opening a roof or a window can clear the smoke, but at the wrong moment it feeds the flames. Water first, then air, is often the safer order.\n\nThe tools have grown up alongside the theory. The thermal camera translates infrared radiation, which warm objects give off, into a picture. A person shows up against a cooler wall. It has limits. Thick floors can hide a fire below, so a floor may look safe when it is not. The air tank usually lasts 30 to 45 minutes, and less when somebody is working hard. Researchers found that masks and radios failed in extreme heat, and new standards followed.\n\nOrganized firefighting is old. In AD 6, Emperor Augustus gave Rome a force of watchmen, the vigiles. They patrolled at night, and people nicknamed them “little bucket fellows.” In the 1670s the Dutch painter and inventor Jan van der Heyden helped develop a hose of leather, in sections joined by brass fittings. Water could now be brought close to the heart of a fire.\n\nThe quietest progress is made by the fires that never happen. A smoke alarm has no siren on the roof and gets no medals. Yet every minute it wins is one that neither courage nor equipment can buy back later."
+    },
+    "vi": {
+      "kids": "Lửa cần ba thứ: vật để cháy, không khí và hơi nóng. Lính cứu hỏa tấn công hơi nóng. Họ phun nước, và nước hút hết hơi nóng đi.\n\nKhói vừa nóng vừa độc. Vì thế lính cứu hỏa đeo mặt nạ và mang bình khí sạch trên lưng. Trông họ hơi giống phi hành gia. Mặt nạ có thể làm bạn sợ, nhưng bên trong là một người rất tốt bụng. Đừng bao giờ trốn họ!\n\nCòn bạn thì sao? Nếu có cháy, hãy cúi thấp, ra ngoài và ở yên ngoài đó. Rồi nhờ người lớn gọi cứu hỏa.",
+      "explorer": "Nước có hai ngón nghề. Một là khi hóa thành hơi, nó hút vào rất nhiều nhiệt. Nhờ vậy khói, tường và mọi thứ sắp bắt lửa đều nguội đi. Hai là hơi nước chiếm chỗ gấp khoảng 1.700 lần nước lỏng. Nó đẩy không khí ra xa ngọn lửa. Nhưng đừng bao giờ dội nước vào dầu đang cháy: lửa sẽ bắn tung lên.\n\nLính cứu hỏa còn phải để ý cửa ra vào và cửa sổ. Đám cháy đang thiếu không khí có thể bất ngờ bùng lên khi ai đó để khí mới lùa vào. Vì vậy họ thường phun nước từ bên ngoài trước khi vào.\n\nQuần áo của họ có ba lớp, chắn được nóng một lúc, nhưng không phải mãi mãi. Mỗi người còn đeo một hộp nhỏ, gặp nguy là hú thật to.\n\nBạn hãy nhớ hai lối ra của mỗi phòng. Ở Việt Nam, số gọi cứu hỏa là 114. Đừng bao giờ quay vào, kể cả vì thú cưng. Hãy báo cho lính cứu hỏa.",
+      "adult": "Chữa cháy trông như trận đấu của lòng can đảm, nhưng ngày càng nhiều phần trong đó là vật lý ứng dụng. Các nhà nghiên cứu của viện NIST ở Mỹ và đối tác đã đốt cả những ngôi nhà thử nghiệm để xem không khí và hơi nóng di chuyển trong nhà ra sao.\n\nKết quả làm thay đổi thói quen cũ. Trước đây các đội thường xông vào rồi xuống cầu thang tới chỗ cháy dưới tầng hầm. Số đo cho thấy cầu thang có thể nằm đúng đường đi của luồng khí nóng nhất. Chỉ sáu mươi giây phun nước qua cửa sổ tầng hầm đã làm tình hình bớt nguy hiểm hẳn. Nỗi lo về hơi nước cũng được kiểm tra. Nhiều lính cứu hỏa từng được dạy rằng phun nước sớm có thể làm bỏng người bên trong. Trong thí nghiệm, chần chừ không phun nước mới là rủi ro lớn hơn.\n\nNhà cửa cũng khác xưa. Phòng rộng hơn, vật liệu nhẹ hơn, còn mút xốp và vải tổng hợp cháy nhanh hơn đồ đạc cũ. Theo Cơ quan Cứu hỏa Mỹ, từ lúc chuông báo khói reo, có khi bạn còn chưa đầy hai phút để thoát ra.\n\nVì vậy những việc có ích nhất diễn ra trước khi xe cứu hỏa tới: chuông báo khói còn hoạt động, hai lối ra cho mỗi phòng, một điểm hẹn ngoài nhà, và một lần tập thoát hiểm cùng con trẻ. Hãy kể cho các bé biết lính cứu hỏa mặc đủ đồ trông thế nào. Trẻ nhỏ đôi khi trốn chính người đến để bế mình ra.",
+      "deep_dive": "Cháy nhà là một chuyện khác hẳn lửa trại. Ngoài trời, khói và hơi nóng bay lên rồi tan đi. Trong phòng, chúng dồn dưới trần, lớp khói mỗi lúc một nóng và dày. Đồ đạc chưa chạm lửa cũng bắt đầu nhả khí cháy được. Nếu lửa dùng hết oxygen, nó có thể lụi xuống, trông gần như vô hại. Rồi một ô cửa sổ vỡ hay một cánh cửa mở ra, và đám khí nóng có được thứ nó đang chờ.\n\nĐiều đó giải thích vì sao lính cứu hỏa nghiên cứu luồng khí kỹ đến thế. Khói đi ra, khí mới đi vào, và giữa hai dòng là lối đi khó sống sót nhất. Có một quy tắc: luôn để luồng khí ở sau lưng mình. Mở mái hay cửa sổ có thể đuổi khói, nhưng sai thời điểm thì lại nuôi lửa. Nước trước, khí sau thường là thứ tự an toàn hơn.\n\nDụng cụ cũng tiến bộ cùng lý thuyết. Camera nhiệt dịch bức xạ hồng ngoại, thứ mà vật ấm phát ra, thành hình ảnh. Một người sẽ nổi lên trên nền tường mát hơn. Nó cũng có giới hạn. Sàn dày có thể che đám cháy bên dưới, nên sàn trông an toàn mà thật ra không phải. Bình khí thường dùng được 30 đến 45 phút, ít hơn nếu phải làm việc nặng. Các nhà nghiên cứu phát hiện mặt nạ và bộ đàm bị hỏng khi quá nóng, và những tiêu chuẩn mới ra đời.\n\nChữa cháy có tổ chức là chuyện rất xưa. Năm 6 sau Công nguyên, hoàng đế Augustus lập cho Rome một đội canh gọi là vigiles. Họ đi tuần ban đêm, và dân chúng gọi đùa họ là “mấy anh xách xô”. Những năm 1670, họa sĩ kiêm nhà phát minh Hà Lan Jan van der Heyden góp phần làm ra vòi bằng da, gồm nhiều đoạn nối bằng khớp đồng thau. Từ đó, nước đến được gần tâm đám cháy.\n\nTiến bộ thầm lặng nhất nằm ở những đám cháy không bao giờ xảy ra. Chuông báo khói không có còi trên nóc xe, cũng chẳng được tặng huân chương. Nhưng mỗi phút nó giành được là một phút mà về sau cả lòng can đảm lẫn máy móc đều không mua lại nổi."
+    }
+  },
+  "didYouKnow": {
+    "en": "In California, firefighters once used a heat camera to find a cat that had been closed up inside a new walkway!",
+    "vi": "Ở California, lính cứu hỏa từng dùng camera nhiệt để tìm một chú mèo bị xây kín bên trong lối đi mới!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "oxygen",
+        "vi": "oxygen"
+      },
+      "meaning": {
+        "en": "The part of the air that fires and people need.",
+        "vi": "Phần của không khí mà cả lửa lẫn người đều cần."
+      }
+    },
+    {
+      "term": {
+        "en": "vapor",
+        "vi": "hơi nước"
+      },
+      "meaning": {
+        "en": "Water that has turned into a gas.",
+        "vi": "Nước đã biến thành thể khí."
+      }
+    },
+    {
+      "term": {
+        "en": "smoke alarm",
+        "vi": "chuông báo khói"
+      },
+      "meaning": {
+        "en": "A small device that beeps loudly when there is smoke.",
+        "vi": "Thiết bị nhỏ kêu thật to khi có khói."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do firefighters carry on their back?",
+        "vi": "Lính cứu hỏa mang gì trên lưng?"
+      },
+      "choices": [
+        {
+          "en": "A tent and a pillow",
+          "vi": "Cái lều và cái gối"
+        },
+        {
+          "en": "A tank of clean air",
+          "vi": "Một bình khí sạch"
+        },
+        {
+          "en": "A box of toy cars",
+          "vi": "Một hộp ô tô đồ chơi"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The smoke is poisonous, so they bring their own air.",
+        "vi": "Khói rất độc nên họ mang theo khí để thở."
+      }
+    },
+    {
+      "question": {
+        "en": "There is a fire at home. What should you do?",
+        "vi": "Nhà có cháy. Bạn nên làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Get out and stay out",
+          "vi": "Ra ngoài và ở yên ngoài đó"
+        },
+        {
+          "en": "Hide under the bed for a while",
+          "vi": "Trốn dưới gầm giường một lúc"
+        },
+        {
+          "en": "Go back to fetch your toys",
+          "vi": "Quay lại lấy đồ chơi của mình"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Stay low under the smoke. Outside, a grown-up calls the fire service.",
+        "vi": "Cúi thấp dưới lớp khói. Ra ngoài rồi, người lớn gọi cứu hỏa."
+      }
+    }
+  ],
+  "related": [
+    "how-wildfires-spread",
+    "how-fire-extinguishers-work",
+    "how-smoke-alarms-smell-smoke",
+    "how-people-tamed-fire"
+  ],
+  "sources": [
+    {
+      "title": "NIST: Firefighting equipment and tactics",
+      "url": "https://www.nist.gov/fire/history/2010s/performance-firefighting-equipment-and-tactics-2010s"
+    },
+    {
+      "title": "U.S. Fire Administration: Fire safety for children",
+      "url": "https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/children/"
+    },
+    {
+      "title": "U.S. Fire Administration: Educator guide",
+      "url": "https://www.usfa.fema.gov/downloads/pdf/publications/ss_educators_guide.pdf"
+    },
+    {
+      "title": "Firehouse: Water application during suppression",
+      "url": "https://www.firehouse.com/operations-training/article/21107487/water-application-during-suppression"
+    },
+    {
+      "title": "Wikipedia: Firefighting",
+      "url": "https://en.wikipedia.org/wiki/Firefighting"
+    },
+    {
+      "title": "Wikipedia: Thermal imaging camera",
+      "url": "https://en.wikipedia.org/wiki/Thermal_imaging_camera_(firefighting)"
+    },
+    {
+      "title": "Wikipedia: History of firefighting",
+      "url": "https://en.wikipedia.org/wiki/History_of_firefighting"
+    },
+    {
+      "title": "Trợ lý Luật: Số báo cháy 114",
+      "url": "https://trolyluat.vn/bai-viet/so-dien-thoai-bao-chay-bao-cuu-nan-cuu-ho-thong-1495"
+    }
+  ]
+}

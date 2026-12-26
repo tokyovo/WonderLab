@@ -1,0 +1,192 @@
+{
+  "slug": "how-ancient-people-measured-earth",
+  "category": "science",
+  "color": "ember",
+  "icon": "🌍",
+  "title": {
+    "en": "How ancient people measured the Earth",
+    "vi": "Người xưa đo Trái Đất như thế nào?"
+  },
+  "hook": {
+    "en": "More than 2,200 years ago, someone worked out how big the whole world is.",
+    "vi": "Hơn 2.200 năm trước, có người đã tính ra cả thế giới to chừng nào."
+  },
+  "search": {
+    "en": [
+      "Eratosthenes",
+      "globe",
+      "circumference",
+      "Egypt",
+      "Alexandria",
+      "angle",
+      "round Earth"
+    ],
+    "vi": [
+      "Eratosthenes",
+      "chu vi",
+      "địa cầu",
+      "Ai Cập",
+      "Alexandria",
+      "góc",
+      "Trái Đất tròn"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing: parallel sunbeams reach two sticks on a round Earth. One stick has no shadow, the other does. The curve is much exaggerated",
+      "vi": "Hình vẽ: những tia nắng song song chiếu tới hai cây que trên Trái Đất tròn. Một que không có bóng, que kia có. Độ cong được vẽ quá lên nhiều"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Eratosthenes measured the size of the Earth without ever traveling around it. What did he compare?",
+      "vi": "Eratosthenes đo được độ lớn của Trái Đất mà không cần đi vòng quanh. Ông đã so sánh cái gì?"
+    },
+    "choices": [
+      {
+        "en": "The noon sun in two towns",
+        "vi": "Nắng giữa trưa ở hai thành phố"
+      },
+      {
+        "en": "The speed of two fast ships",
+        "vi": "Tốc độ của hai con tàu nhanh"
+      },
+      {
+        "en": "The heights of two mountains",
+        "vi": "Độ cao của hai ngọn núi"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "In one town the sun stood straight above and a stick had no shadow. In the other it had one. That happens because the Earth is round.",
+      "vi": "Ở thành phố này Mặt Trời ở ngay trên đầu, cây que không có bóng. Ở thành phố kia thì có. Đó là vì Trái Đất tròn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A stick in the sunshine has a shadow. But when the sun is straight above, the shadow disappears!\n\nLong ago, a clever man called Eratosthenes lived in Egypt. He heard about a town in the south. There, at noon on the longest day of the year, the sun was straight above. In his own city, at noon that day, there was still a small shadow.\n\nWhy? Because the Earth is round like a ball! From that shadow and the distance between the two towns, he worked out how big the whole Earth is.",
+      "explorer": "Eratosthenes ran the great library of Alexandria in Egypt. He knew something odd about Syene, a town far to the south. At noon on the longest day of the year, the sun shone straight down into a well there. In Alexandria it did not. Things there still had a shadow.\n\nThe sun is so far away that its rays reach us side by side. So the difference had to come from the curved Earth. The angle in Alexandria was about 7 degrees, one fiftieth of a full circle.\n\nThe rest is simple. If the distance between the towns is one fiftieth of the distance around the Earth, the full circle is 50 times as long. The distance was said to be 5,000 stadia, so he got 250,000 stadia.\n\nWas he right? The Earth measures about 40,000 kilometers around. He came close, but we don't know exactly how close. Nobody is sure how long his stadium was!",
+      "adult": "Around 240 BC, Eratosthenes made the first measurement of the Earth's size that we know of. His own book about it is lost. What we have is a simplified account by a later writer, Cleomedes.\n\nAt noon on the summer solstice, the story goes, the sun stood directly over Syene, today's Aswan. In Alexandria, at noon on the same day, a vertical rod cast a short shadow. The angle was about 7.2 degrees, a fiftieth of a circle. Eratosthenes assumed that sunbeams arrive parallel. The angle must then be the share of the Earth's curve between the two towns. With a distance of 5,000 stadia, the whole circle came to 250,000. Other ancient authors give 252,000.\n\nHow good was that? It depends on the length of a stadium, and scholars have argued about it for a long time. At 157 meters, the result is about 39,300 kilometers, only 2 percent too small. At 167 meters it is about 4 percent too large. At 185 meters, another value in use, it would be 16 percent too large. The true distance around the poles is 40,008 kilometers.\n\nThere was some luck, too. Syene does not lie exactly south of Alexandria, and the sun there is not quite overhead. These small errors partly canceled each other.\n\nThe idea itself is flawless. With two sticks, a friend in a town far to the north or south, and a sunny noon, you can repeat it.",
+      "deep_dive": "The method needs two things: an angle and a distance. The angle is the easy part. A rod one meter tall casts a shadow of 12.6 centimeters when the sun is 7.2 degrees away from the point straight above. The distance is harder. Cleomedes simply gives 5,000 stadia. According to later writers, professional surveyors measured distances in Egypt for the state, but we do not know how carefully that number was found. One historian argues that Eratosthenes measured only the angle in Alexandria himself and took the rest from others.\n\nLater scholars tried again. Around the year 830, the caliph al-Ma'mun sent astronomers to compare two places in the plains of Syria. Their result was within 15 percent of the modern value and perhaps much closer. Here, too, the length of the old unit is uncertain.\n\nTwo centuries later al-Biruni found a way for a single person in a single place. He climbed a hill in what is now Pakistan and measured how far the horizon seemed to sink below the level line. From that small angle and the height of the hill, he calculated the size of the Earth. It was a brilliant idea, but such a small angle is very hard to measure. The result could not be better than earlier ones, and he himself went on using the older value.\n\nA good number does not help if nobody trusts it. Columbus had read about Eratosthenes, but he preferred a map on which the Earth was a quarter smaller. That made Asia look close enough to reach by sailing west.\n\nIn 1793 France turned the question around. Instead of using a unit to measure the Earth, it used the Earth to define a unit, the meter: the distance from the pole to the equator was to be exactly 10 million meters. That is why the distance around the poles is so close to 40,000 kilometers."
+    },
+    "vi": {
+      "kids": "Cây que cắm dưới nắng thì có bóng. Nhưng khi Mặt Trời ở ngay trên đỉnh đầu, cái bóng biến mất!\n\nNgày xưa có một người thông minh tên là Eratosthenes sống ở Ai Cập. Ông nghe kể về một thành phố ở phía nam. Ở đó, vào giữa trưa ngày dài nhất trong năm, Mặt Trời ở ngay trên đầu. Còn ở thành phố của ông, trưa hôm ấy, vẫn có một cái bóng nhỏ.\n\nVì sao thế? Vì Trái Đất tròn như quả bóng! Nhờ cái bóng ấy và quãng đường giữa hai thành phố, ông tính ra cả Trái Đất to chừng nào.",
+      "explorer": "Eratosthenes trông coi thư viện lớn ở Alexandria, Ai Cập. Ông biết một chuyện lạ về Syene, một thành phố ở tít phía nam. Vào giữa trưa ngày dài nhất trong năm, nắng ở đó chiếu thẳng xuống tận đáy giếng. Ở Alexandria thì không. Mọi vật ở đây vẫn có bóng.\n\nMặt Trời ở xa đến mức các tia nắng tới chỗ ta gần như song song. Vậy sự khác nhau ấy phải do Trái Đất cong. Góc đo được ở Alexandria khoảng 7 độ, bằng một phần năm mươi của cả vòng tròn.\n\nPhần còn lại rất đơn giản. Nếu quãng đường giữa hai thành phố bằng một phần năm mươi vòng quanh Trái Đất, thì cả vòng dài gấp 50 lần. Người ta nói quãng đường ấy là 5.000 stadia, nên ông tính được 250.000 stadia.\n\nÔng có đúng không? Một vòng Trái Đất dài khoảng 40.000 kilômét. Ông đã tính khá gần, nhưng gần đến đâu thì ta không biết chính xác. Chẳng ai chắc một stadion của ông dài bao nhiêu!",
+      "adult": "Khoảng năm 240 trước Công nguyên, Eratosthenes thực hiện phép đo kích thước Trái Đất đầu tiên mà chúng ta biết đến. Cuốn sách ông viết về việc này đã thất lạc. Thứ còn lại là bản kể đơn giản hơn của một tác giả đời sau tên là Cleomedes.\n\nChuyện kể rằng vào giữa trưa ngày hạ chí, Mặt Trời ở ngay trên đỉnh đầu tại Syene, nay là Aswan. Trưa cùng ngày ở Alexandria, một cây cọc dựng thẳng vẫn đổ bóng ngắn. Góc ấy khoảng 7,2 độ, bằng một phần năm mươi vòng tròn. Eratosthenes cho rằng các tia nắng tới mặt đất song song với nhau. Như vậy góc này chính là phần cong của Trái Đất nằm giữa hai thành phố. Với quãng đường 5.000 stadia, cả vòng tròn là 250.000. Các tác giả cổ khác thì ghi 252.000.\n\nKết quả ấy tốt đến đâu? Còn tùy một stadion dài bao nhiêu, điều mà giới học giả đã tranh luận từ lâu. Nếu là 157 mét, kết quả khoảng 39.300 kilômét, chỉ thiếu 2 phần trăm. Nếu là 167 mét thì thừa khoảng 4 phần trăm. Còn với 185 mét, một giá trị khác cũng được dùng, thì thừa 16 phần trăm. Quãng đường thật vòng qua hai cực là 40.008 kilômét.\n\nÔng cũng có chút may mắn. Syene không nằm chính xác về phía nam của Alexandria, và Mặt Trời ở đó cũng không hẳn ở ngay đỉnh đầu. Những sai lệch nhỏ này phần nào bù trừ cho nhau.\n\nBản thân ý tưởng thì không chê vào đâu được. Chỉ cần hai cây que, một người bạn ở thành phố xa về phía bắc hoặc phía nam, và một buổi trưa nắng, bạn có thể làm lại phép đo này.",
+      "deep_dive": "Phương pháp này cần hai thứ: một góc và một quãng đường. Góc là phần dễ. Một cây cọc cao một mét đổ bóng dài 12,6 xentimét khi Mặt Trời lệch 7,2 độ so với đỉnh đầu. Quãng đường khó hơn nhiều. Cleomedes chỉ nêu con số 5.000 stadia. Theo các tác giả đời sau, có những người đo đạc chuyên nghiệp đo đường ở Ai Cập cho nhà nước, nhưng ta không biết con số ấy được tìm ra cẩn thận đến mức nào. Một nhà sử học lập luận rằng Eratosthenes chỉ tự đo góc ở Alexandria, còn lại lấy từ người khác.\n\nCác học giả đời sau đã thử lại. Khoảng năm 830, vua Hồi giáo al-Ma'mun cử các nhà thiên văn đi so sánh hai địa điểm trên đồng bằng Syria. Kết quả của họ sai không quá 15 phần trăm so với giá trị ngày nay, và có thể còn sát hơn nhiều. Ở đây cũng vậy, độ dài của đơn vị xưa vẫn chưa chắc chắn.\n\nHai thế kỷ sau, al-Biruni tìm ra cách để chỉ một người, ở một nơi, cũng đo được. Ông leo lên một ngọn đồi ở vùng nay thuộc Pakistan và đo xem đường chân trời hạ thấp bao nhiêu so với phương nằm ngang. Từ góc nhỏ ấy và độ cao của ngọn đồi, ông tính ra kích thước Trái Đất. Ý tưởng thật tuyệt vời, nhưng một góc nhỏ như vậy rất khó đo. Kết quả không thể tốt hơn những lần trước, và chính ông vẫn tiếp tục dùng giá trị cũ.\n\nMột con số tốt cũng vô ích nếu chẳng ai tin. Columbus từng đọc về Eratosthenes, nhưng ông lại thích một tấm bản đồ cho rằng Trái Đất nhỏ hơn một phần tư. Theo bản đồ ấy, châu Á có vẻ đủ gần để đi thuyền về hướng tây mà tới.\n\nNăm 1793, nước Pháp lật ngược câu hỏi. Người ta không đo Trái Đất bằng mét nữa, mà dùng Trái Đất để định nghĩa mét: quãng đường từ cực đến xích đạo phải đúng bằng 10 triệu mét. Vì thế một vòng qua hai cực mới gần 40.000 kilômét đến vậy."
+    }
+  },
+  "didYouKnow": {
+    "en": "Eratosthenes was called Beta, the second letter of the Greek alphabet, because he was very good at everything but the best at nothing!",
+    "vi": "Eratosthenes có biệt danh là Beta, chữ cái thứ hai của tiếng Hy Lạp, vì môn nào ông cũng rất giỏi nhưng không đứng đầu môn nào!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "circumference",
+        "vi": "chu vi"
+      },
+      "meaning": {
+        "en": "The distance once around a circle or a ball",
+        "vi": "Độ dài một vòng quanh hình tròn hay quả cầu"
+      }
+    },
+    {
+      "term": {
+        "en": "summer solstice",
+        "vi": "hạ chí"
+      },
+      "meaning": {
+        "en": "The longest day of the year",
+        "vi": "Ngày dài nhất trong năm"
+      }
+    },
+    {
+      "term": {
+        "en": "stadium (plural: stadia)",
+        "vi": "stadion (nhiều: stadia)"
+      },
+      "meaning": {
+        "en": "An ancient Greek measure of distance",
+        "vi": "Đơn vị đo quãng đường của người Hy Lạp cổ"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "When does a stick in the sunshine have no shadow?",
+        "vi": "Khi nào một cây que dưới nắng không có bóng?"
+      },
+      "choices": [
+        {
+          "en": "When the wind blows very hard",
+          "vi": "Khi gió thổi thật mạnh"
+        },
+        {
+          "en": "When the stick is painted white",
+          "vi": "Khi que được sơn màu trắng"
+        },
+        {
+          "en": "When the sun is straight above",
+          "vi": "Khi Mặt Trời ở ngay trên đầu"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The light then comes straight down, and the stick shades only the spot it stands on.",
+        "vi": "Khi đó nắng chiếu thẳng xuống, và cây que chỉ che đúng chỗ nó đứng."
+      }
+    },
+    {
+      "question": {
+        "en": "Why was Eratosthenes called Beta, like the second letter of the Greek alphabet?",
+        "vi": "Vì sao Eratosthenes có biệt danh là Beta, chữ cái thứ hai của tiếng Hy Lạp?"
+      },
+      "choices": [
+        {
+          "en": "He could write only two letters",
+          "vi": "Ông chỉ biết viết hai chữ cái"
+        },
+        {
+          "en": "He was never quite the best",
+          "vi": "Ông không đứng đầu môn nào"
+        },
+        {
+          "en": "He kept two camels at home",
+          "vi": "Ông nuôi hai con lạc đà ở nhà"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "He was very good at everything, but in each subject somebody else was a little better.",
+        "vi": "Môn nào ông cũng rất giỏi, nhưng ở mỗi môn lại có người giỏi hơn một chút."
+      }
+    }
+  ],
+  "related": [
+    "how-pythagoras-triangles-work",
+    "how-maps-got-better",
+    "why-we-have-seasons",
+    "how-big-is-space"
+  ],
+  "sources": [
+    {
+      "title": "Eratosthenes of Cyrene (University of St Andrews)",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/"
+    },
+    {
+      "title": "Eratosthenes (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eratosthenes"
+    },
+    {
+      "title": "Earth's circumference (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_circumference"
+    },
+    {
+      "title": "Al-Biruni (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al-Biruni"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "how-slime-molds-solve-mazes",
+  "category": "nature",
+  "color": "berry",
+  "icon": "🌀",
+  "title": {
+    "en": "How slime molds solve mazes",
+    "vi": "Nấm nhầy giải mê cung bằng cách nào?"
+  },
+  "hook": {
+    "en": "A yellow blob creeps through the forest and finds the shortest way to dinner.",
+    "vi": "Một mảng nhầy vàng bò trong rừng và tìm ra đường ngắn nhất đến bữa tối."
+  },
+  "search": {
+    "en": [
+      "yellow blob",
+      "forest",
+      "single cell",
+      "shortest path",
+      "Tokyo trains",
+      "oats",
+      "experiment"
+    ],
+    "vi": [
+      "mê cung",
+      "tế bào",
+      "đường ngắn nhất",
+      "Tokyo",
+      "tàu hỏa",
+      "yến mạch",
+      "thí nghiệm"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A net of fine yellow threads spreads over a dark tree trunk. It has many branches, like the roads on a map.",
+      "vi": "Một tấm lưới sợi vàng mảnh trải trên thân cây sẫm màu. Lưới có rất nhiều nhánh, như đường sá trên bản đồ."
+    },
+    "credit": "Garrett Taylor",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Physarum_polycephalum_25573048.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "What does a slime mold think with?",
+      "vi": "Nấm nhầy suy nghĩ bằng gì?"
+    },
+    "choices": [
+      {
+        "en": "With a brain as small as a pinhead",
+        "vi": "Bằng bộ não nhỏ như đầu kim"
+      },
+      {
+        "en": "With many eyes in its yellow skin",
+        "vi": "Bằng nhiều con mắt trên lớp da vàng"
+      },
+      {
+        "en": "It has no brain at all",
+        "vi": "Nó hoàn toàn không có não"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "It is one single giant cell. Yet it reacts so cleverly that researchers are amazed.",
+      "vi": "Nó chỉ là một tế bào khổng lồ duy nhất. Vậy mà nó phản ứng khôn khéo đến mức các nhà nghiên cứu phải kinh ngạc."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "A yellow slime lives in damp forests. It is not an animal, a plant or a fungus. It creeps very slowly and looks for food.\n\nResearchers in Japan put it in a small maze. There was food at the start and at the end. First the slime spread out everywhere. Then it pulled back from all the dead ends. In the end, there was only one yellow line left. It was the shortest way!\n\nAnd all that without a head. The slime mold is just one very big cell.",
+      "explorer": "It is called a slime mold, but it is not a mold. It belongs to a group of its own, related to the amoebas. The best-known kind is bright yellow and can grow wider than a school ruler is long. Even so, it is a single cell with millions of cell nuclei.\n\nHow can something like that find its way through a maze? It tries all paths at the same time. It fills every corridor with its thin yellow arms. Where an arm finds food, a lot flows through it, and it grows thicker. Where nothing is found, the arm shrinks and disappears. After about four hours, only the shortest connection was left in the experiment.\n\nIt has another trick. Wherever it creeps, it leaves a trail of clear slime. When it meets such a trail, it turns away. It is like a note that says: I have already been here.",
+      "adult": "If you look at a slime mold under a microscope, you see that it is never still. Inside its tubes, the liquid streams forward, stops, and streams back, changing direction about every 100 seconds. This is how food and signals travel through the whole body.\n\nThat is the secret of its good decisions. Tubes with a lot of flow widen. Tubes with little flow narrow until they vanish. Nobody gives orders. The best network is simply what remains.\n\nIn 2010, Japanese and British researchers gave the slime mold a bigger task. They laid out oat flakes on a dish the way Tokyo and 36 towns around it lie on the map. The yellow net first covered everything and then thinned out. In the end, it looked much like the real rail network, and it was about as efficient.\n\nThe slime mold is also picky. In one test it could choose between eleven foods with different amounts of protein and carbohydrates. It crept to the mix that was best for it.\n\nIs that intelligence? Some researchers say yes, at least a simple kind. Others prefer to speak of clever chemistry. What is certain is that you can solve quite difficult problems without a brain, if you try many things at once and strengthen what works.",
+      "deep_dive": "The maze experiment comes from Toshiyuki Nakagaki and his team in Hokkaido, Japan. They cut one slime mold into pieces and spread them over a small plastic maze. The pieces grew, found one another and merged into a single creature again. Only then did food appear at the entrance and exit. For their work, the researchers received an Ig Nobel Prize in 2008, an award for studies that first make people laugh and then make them think. Two years later, they won another one for the Tokyo rail network.\n\nHow important is the slime trail? A team led by Chris Reid in Sydney tested that. They put food behind a barrier shaped like a U, a trap for anyone who only heads straight for the goal. Of 24 slime molds, 23 found the way around. Then the whole dish was coated with old slime beforehand, so the trail meant nothing anymore. Now only eight made it. So part of this creature's memory lies outside its body, on the ground.\n\nIt even seems to have a sense of time. In another experiment, it was made cold and dry for ten minutes every hour, and each time it slowed down. After a few rounds, the researchers left out the cold. At the usual moment, some of the slime molds slowed down all the same, as if they had expected it.\n\nWhen there is no food left, it has two ways out. In the dark, it dries to a hard crust and waits for better times. In the light, it turns into little stalks with spores, which are carried off to start again.\n\nSlime molds were creeping over the Earth at least 600 million years ago, long before any creature had a brain. They remind us that solving problems is older than thinking. Researchers have since used them as a model for planning roads and rail lines. It is a nice thought that a blob on a rotten log can be a teacher."
+    },
+    "vi": {
+      "kids": "Trong rừng ẩm có một thứ nhầy màu vàng sinh sống. Nó không phải con vật, không phải cây, cũng chẳng phải nấm. Nó bò rất chậm và đi tìm thức ăn.\n\nCác nhà nghiên cứu Nhật Bản đặt nó vào một mê cung nhỏ. Ở đầu và cuối mê cung có thức ăn. Lúc đầu, nó lan ra khắp nơi. Sau đó nó rút khỏi mọi ngõ cụt. Cuối cùng chỉ còn lại một đường màu vàng. Đó chính là đường ngắn nhất!\n\nMà nó làm được tất cả dù không có đầu. Nấm nhầy chỉ là một tế bào rất to.",
+      "explorer": "Tên nó là nấm nhầy, nhưng nó không phải là nấm. Nó thuộc một nhóm riêng, có họ với amip. Loài nổi tiếng nhất có màu vàng tươi và có thể lan rộng hơn chiều dài một cây thước kẻ học sinh. Dù vậy, nó chỉ là một tế bào duy nhất với hàng triệu nhân tế bào.\n\nMột thứ như thế làm sao tìm được đường qua mê cung? Nó thử mọi lối cùng một lúc. Nó lấp đầy các hành lang bằng những cánh tay vàng mảnh. Cánh tay nào tìm được thức ăn thì có nhiều chất chảy qua, và nó to ra. Cánh tay nào không tìm được gì thì teo lại rồi biến mất. Trong thí nghiệm, sau khoảng bốn giờ chỉ còn lại đường nối ngắn nhất.\n\nNó còn một mẹo nữa. Bò đến đâu, nó để lại một vệt nhầy trong suốt đến đó. Khi gặp vệt như thế, nó quay đi. Vệt ấy giống như mảnh giấy ghi: tôi đã đến đây rồi.",
+      "adult": "Nếu nhìn nấm nhầy dưới kính hiển vi, bạn sẽ thấy nó chẳng bao giờ yên. Trong các ống của nó, chất lỏng chảy tới, dừng lại rồi chảy lui, cứ khoảng 100 giây lại đổi chiều. Nhờ vậy, thức ăn và tín hiệu đi khắp cơ thể.\n\nBí mật của những quyết định khôn khéo nằm ở đó. Ống nào có nhiều chất chảy qua thì rộng ra. Ống nào ít chất chảy qua thì hẹp dần cho đến khi biến mất. Chẳng có ai ra lệnh. Mạng lưới tốt nhất đơn giản là phần còn lại.\n\nNăm 2010, các nhà nghiên cứu Nhật Bản và Anh giao cho nấm nhầy một bài toán lớn hơn. Họ đặt các mảnh yến mạch lên đĩa đúng như vị trí của Tokyo và 36 thị trấn xung quanh trên bản đồ. Tấm lưới vàng lúc đầu phủ kín mọi chỗ rồi thưa dần. Cuối cùng, nó trông rất giống mạng lưới đường sắt thật, và hiệu quả cũng gần như thế.\n\nNấm nhầy còn kén ăn nữa. Trong một thử nghiệm, nó được chọn giữa mười một món có lượng protein và carbohydrate khác nhau. Nó bò đến đúng món pha trộn tốt nhất cho mình.\n\nĐó có phải là trí thông minh không? Một số nhà nghiên cứu nói có, ít nhất là một dạng đơn giản. Số khác thích gọi đó là hóa học khéo léo. Điều chắc chắn là không cần não vẫn giải được những bài toán khá khó, nếu ta thử nhiều cách cùng lúc và củng cố cách nào hiệu quả.",
+      "deep_dive": "Thí nghiệm mê cung là của Toshiyuki Nakagaki và nhóm của ông ở Hokkaido, Nhật Bản. Họ cắt một con nấm nhầy thành nhiều mảnh rồi rải khắp một mê cung nhỏ bằng nhựa. Các mảnh lớn lên, tìm thấy nhau và nhập lại thành một. Đến lúc đó, thức ăn mới được đặt ở lối vào và lối ra. Nhờ công trình này, năm 2008 họ nhận một giải Ig Nobel, giải thưởng cho những nghiên cứu thoạt đầu khiến người ta cười rồi sau đó khiến người ta suy nghĩ. Hai năm sau, họ nhận thêm một giải nữa cho mạng đường sắt Tokyo.\n\nVệt nhầy quan trọng đến mức nào? Một nhóm do Chris Reid ở Sydney dẫn đầu đã kiểm tra điều đó. Họ đặt thức ăn phía sau một vật cản hình chữ U, cái bẫy cho kẻ nào chỉ biết lao thẳng tới đích. Trong 24 con nấm nhầy, 23 con tìm được đường vòng. Sau đó, họ phủ sẵn chất nhầy cũ lên khắp đĩa, thế là vệt nhầy chẳng còn ý nghĩa gì nữa. Lần này chỉ có tám con tới nơi. Vậy là một phần trí nhớ của sinh vật này nằm bên ngoài cơ thể, ngay trên mặt đất.\n\nDường như nó còn cảm nhận được thời gian. Trong một thí nghiệm khác, cứ mỗi giờ nó lại bị làm lạnh và khô trong mười phút, và lần nào nó cũng chậm lại. Sau vài lượt, các nhà nghiên cứu không làm lạnh nữa. Đến đúng thời điểm quen thuộc, một số nấm nhầy vẫn chậm lại, như thể chúng đã đoán trước.\n\nKhi hết thức ăn, nó có hai lối thoát. Trong bóng tối, nó khô lại thành lớp vỏ cứng và chờ ngày tốt hơn. Ngoài ánh sáng, nó biến thành những cuống nhỏ mang bào tử, và bào tử được mang đi để bắt đầu lại từ đầu.\n\nNấm nhầy đã bò trên Trái Đất từ ít nhất 600 triệu năm trước, rất lâu trước khi có sinh vật nào có não. Chúng nhắc ta rằng giải quyết vấn đề là việc có trước cả suy nghĩ. Từ đó, các nhà nghiên cứu còn lấy chúng làm mẫu để thử quy hoạch đường bộ và đường sắt. Nghĩ cũng thú vị: một mảng nhầy trên khúc gỗ mục lại có thể làm thầy giáo."
+    }
+  },
+  "didYouKnow": {
+    "en": "With oat flakes laid out like the towns around Tokyo, a slime mold built a net that looked much like the real rail network!",
+    "vi": "Khi yến mạch được xếp như các thị trấn quanh Tokyo, nấm nhầy tạo ra tấm lưới rất giống mạng đường sắt thật!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "The smallest living building block. Your body has a huge number of them.",
+        "vi": "Viên gạch sống nhỏ nhất. Cơ thể bạn có vô số tế bào."
+      }
+    },
+    {
+      "term": {
+        "en": "maze",
+        "vi": "mê cung"
+      },
+      "meaning": {
+        "en": "A puzzle of many paths, with only a few leading to the goal.",
+        "vi": "Trò đố gồm nhiều lối đi, chỉ vài lối dẫn đến đích."
+      }
+    },
+    {
+      "term": {
+        "en": "network",
+        "vi": "mạng lưới"
+      },
+      "meaning": {
+        "en": "Many points joined to each other by lines.",
+        "vi": "Nhiều điểm được nối với nhau bằng các đường."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What did the slime mold do first in the maze?",
+        "vi": "Trong mê cung, lúc đầu nấm nhầy làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It spread out everywhere",
+          "vi": "Nó lan ra khắp nơi"
+        },
+        {
+          "en": "It climbed over the wall",
+          "vi": "Nó trèo qua tường"
+        },
+        {
+          "en": "It fell asleep at the entrance",
+          "vi": "Nó ngủ ngay ở lối vào"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Only afterward did it pull back from the dead ends. The shortest way was left.",
+        "vi": "Sau đó nó mới rút khỏi các ngõ cụt. Chỉ còn lại đường ngắn nhất."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the net between the oat flakes look like?",
+        "vi": "Tấm lưới giữa các mảnh yến mạch trông giống gì?"
+      },
+      "choices": [
+        {
+          "en": "The rings of the planet Saturn",
+          "vi": "Các vành đai của Sao Thổ"
+        },
+        {
+          "en": "The rail lines around Tokyo",
+          "vi": "Mạng đường sắt quanh Tokyo"
+        },
+        {
+          "en": "The stripes of a tiger",
+          "vi": "Vằn trên mình con hổ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "The flakes lay where the towns are on the map, and the slime mold joined them.",
+        "vi": "Các mảnh yến mạch nằm đúng chỗ của các thị trấn trên bản đồ, và nấm nhầy nối chúng lại."
+      }
+    }
+  ],
+  "related": [
+    "how-jellyfish-live-without-brains",
+    "how-ants-work-together",
+    "how-mold-grows",
+    "how-mazes-are-solved"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: How brainless slime molds redefine intelligence",
+      "url": "https://www.scientificamerican.com/article/brainless-slime-molds/"
+    },
+    {
+      "title": "Wikipedia: Physarum polycephalum",
+      "url": "https://en.wikipedia.org/wiki/Physarum_polycephalum"
+    },
+    {
+      "title": "Wikipedia: Slime mold",
+      "url": "https://en.wikipedia.org/wiki/Slime_mold"
+    },
+    {
+      "title": "Wikipedia: Toshiyuki Nakagaki",
+      "url": "https://en.wikipedia.org/wiki/Toshiyuki_Nakagaki"
+    }
+  ]
+}

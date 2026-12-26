@@ -1,0 +1,208 @@
+{
+  "slug": "how-prosthetic-hands-move",
+  "category": "human_body",
+  "color": "ocean",
+  "icon": "🦾",
+  "title": {
+    "en": "How do prosthetic hands move?",
+    "vi": "Tay giả cử động thế nào?"
+  },
+  "hook": {
+    "en": "More than 2,700 years ago, someone in Egypt walked with an artificial toe!",
+    "vi": "Hơn 2.700 năm trước, ở Ai Cập đã có người đi lại với một ngón chân giả!"
+  },
+  "search": {
+    "en": [
+      "bionic hand",
+      "artificial arm",
+      "robot hand",
+      "amputation",
+      "limb difference",
+      "electric hand",
+      "technology"
+    ],
+    "vi": [
+      "tay robot",
+      "cánh tay điện tử",
+      "chân giả",
+      "cụt tay",
+      "khuyết tật",
+      "công nghệ",
+      "bàn tay máy"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a smiling child at a table. The child holds a cup with a gray prosthetic hand. A red zigzag line stands above the forearm",
+      "vi": "Hình vẽ một bạn nhỏ mỉm cười bên bàn. Bạn cầm chiếc cốc bằng bàn tay giả màu xám. Phía trên cẳng tay có một đường gấp khúc màu đỏ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Many electric hands wait for a signal. Where does it come from?",
+      "vi": "Nhiều bàn tay điện chờ một tín hiệu. Tín hiệu ấy từ đâu đến?"
+    },
+    "choices": [
+      {
+        "en": "From arm muscles",
+        "vi": "Từ cơ ở cánh tay"
+      },
+      {
+        "en": "From a shoe button",
+        "vi": "Từ nút bấm trong giày"
+      },
+      {
+        "en": "From a phone call",
+        "vi": "Từ một cuộc gọi"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "When a muscle tenses, there is a tiny bit of electricity. Sensors on the skin notice it.",
+      "vi": "Khi cơ căng lên, có một chút điện rất nhỏ. Cảm biến trên da nhận ra nó."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Mia has one hand that grew and one that was built. With the built one she can hold a cup. How does that work?\n\nShe tenses a muscle in her arm. This makes a tiny bit of electricity, far too weak to feel. Sensors on her skin notice it. Then a little motor closes the fingers.\n\nIt takes practice. And most of these hands cannot feel, so Mia looks closely.\n\nNot everybody wants a hand like this. Many children do things their own way without one, and that works well too.",
+      "explorer": "Some people are born with one hand, and others lose a hand later. Some of them use a prosthesis, which is an artificial part of the body. There are three kinds.\n\nSome hands do not move by themselves. They are light and good for holding things down. Others are pulled by a cable that runs to the opposite shoulder: move the shoulder, and the hand opens or closes. The third kind has a battery and motors.\n\nAn electric hand makes use of a neat fact. The muscles that move your fingers are mostly in your forearm. Hold it and wiggle your fingers, and you can feel them! If the hand is missing, many of these muscles are often still there. When they tense, sensors on the skin measure the electricity, and the motor starts.\n\nA real hand can do much more, because about 38 muscles work together in it. That is why some people have several attachments, such as special ones for sports.",
+      "adult": "What is the hardest thing about an artificial hand? Not the motor. It is the question of how the hand finds out what its owner wants.\n\nThe usual solution sits on the skin. When a muscle in the forearm tenses, it creates a small electric voltage. Electrodes pick it up, a computer interprets it, and a motor closes the fingers. People have to train this, a bit like learning an instrument.\n\nThe way back is missing in most models: the hand does not report how firmly it is gripping. In 2019, engineers at the University of Utah presented a test arm that does. Sensors in the fingers sent signals to the nerves in the arm. One of the seven participants, who had lost his hand 17 years before, picked up an egg without breaking it, and he held his wife's hand and felt it. The arm was still wired to a computer.\n\nA prosthesis is a tool, not a duty. In older studies, more than a third of the children stopped using theirs. When 489 children born without a hand were tested in the United States, those without a prosthesis did just as well as those with one, or better. For special tasks it can still be useful.\n\nIf your child loudly asks somebody about their prosthesis, that is not a disaster. Some people are happy to answer a friendly question, and others would rather not. Both are fine.",
+      "deep_dive": "Wiggle your fingers and look at your forearm. The movement there shows that the hand is steered from a distance. Engineers use this. Anyone who thinks “close the hand” sends a command through the nerves to the forearm, even if there is no hand at the end of it.\n\nSimple systems read only two muscles: one for open, one for closed. Newer ones use several sensors and learn, with the help of a computer, which pattern belongs to which grip. In the laboratory this works well. In daily life it is harder. A human hand has about 29 bones and can move in 20 to 25 ways. According to a review from 2023, research on artificial hands has mostly dealt with simple gripping and letting go, and rarely with complicated everyday tasks.\n\nWhat if the forearm is missing too? Then surgeons can reroute the nerves to another muscle, for example in the chest. If the person thinks of the thumb, a small spot there twitches, and a sensor can read it. In a report from 2024, three men used their arms every day after such an operation. The training took a long time.\n\nFeeling is the next big step. Electrodes at the nerves can create a sense of touch that seems to come from the missing hand. But it does not always sit in the right place. In one man, who used such a hand at home for 115 days, the feeling moved toward the sensors. In another study with a different system it stayed where it was. So nobody can say yet how far the brain relearns.\n\nAnd how does the brain see the new hand? Scans of users show that it is treated neither quite as a hand nor quite as a tool. The more it is used, the more it gets a category of its own."
+    },
+    "vi": {
+      "kids": "Mia có một bàn tay từ lúc sinh ra và một bàn tay được chế tạo. Với bàn tay được chế tạo, Mia cầm được cốc nước. Làm sao được nhỉ?\n\nBạn ấy căng một cơ ở cánh tay. Việc đó tạo ra một chút xíu điện, yếu đến mức không cảm thấy gì. Cảm biến trên da nhận ra nó. Thế là một động cơ nhỏ khép các ngón tay lại.\n\nMuốn làm được thì phải luyện tập. Phần lớn những bàn tay như thế không có cảm giác, nên Mia phải nhìn thật kỹ.\n\nKhông phải ai cũng muốn có bàn tay như vậy. Nhiều bạn không dùng mà làm mọi việc theo cách của riêng mình, và cũng rất ổn.",
+      "explorer": "Có người sinh ra với một bàn tay, có người về sau mới mất một bàn tay. Một số người trong đó dùng tay giả, tức là một bộ phận cơ thể nhân tạo. Có ba loại.\n\nLoại thứ nhất không tự cử động. Chúng nhẹ và rất tiện để giữ chặt đồ vật. Loại thứ hai được kéo bằng sợi cáp nối sang vai bên kia: vai cử động thì bàn tay mở ra hoặc khép lại. Loại thứ ba có pin và động cơ.\n\nTay điện tận dụng một điều rất hay. Các cơ làm ngón tay bạn cử động phần lớn nằm ở cẳng tay. Hãy nắm lấy cẳng tay rồi ngọ nguậy các ngón, bạn sẽ cảm thấy chúng! Khi không có bàn tay, nhiều cơ trong số đó thường vẫn còn. Lúc chúng căng lên, cảm biến trên da đo được dòng điện, và động cơ bắt đầu chạy.\n\nBàn tay thật làm được nhiều hơn hẳn, vì có khoảng 38 cơ cùng phối hợp. Vì vậy một số người có nhiều đầu gắn khác nhau, chẳng hạn loại riêng để chơi thể thao.",
+      "adult": "Điều gì khó nhất ở một bàn tay nhân tạo? Không phải động cơ. Khó nhất là làm sao để bàn tay biết chủ nhân của nó muốn gì.\n\nGiải pháp thông thường nằm ngay trên da. Khi một cơ ở cẳng tay căng lên, một điện áp nhỏ xuất hiện. Điện cực thu lấy nó, máy tính diễn giải, rồi động cơ khép các ngón tay lại. Người dùng phải luyện tập, hơi giống như học chơi một nhạc cụ.\n\nỞ phần lớn các mẫu, chiều ngược lại vẫn còn thiếu: bàn tay không báo cho biết nó đang nắm chặt đến mức nào. Năm 2019, các kỹ sư ở Đại học Utah giới thiệu một cánh tay thử nghiệm làm được điều đó. Cảm biến trong ngón tay gửi tín hiệu đến dây thần kinh ở cánh tay. Một trong bảy người tham gia, người đã mất bàn tay 17 năm trước, nhấc được quả trứng mà không làm vỡ, rồi nắm tay vợ và cảm nhận được bàn tay ấy. Khi đó cánh tay vẫn phải nối dây với máy tính.\n\nTay giả là công cụ, không phải nghĩa vụ. Trong các nghiên cứu trước đây, hơn một phần ba số trẻ em đã thôi không dùng tay giả của mình nữa. Khi 489 trẻ sinh ra thiếu một bàn tay được kiểm tra ở Hoa Kỳ, các em không dùng tay giả làm tốt ngang các em có dùng, thậm chí tốt hơn. Dù vậy, với những việc đặc biệt, tay giả vẫn có thể có ích.\n\nNếu con bạn lỡ hỏi to ai đó về tay giả của họ thì cũng chẳng sao. Có người vui vẻ trả lời một câu hỏi thân thiện, có người lại không muốn nói. Cả hai đều bình thường.",
+      "deep_dive": "Hãy ngọ nguậy các ngón tay và nhìn vào cẳng tay. Chuyển động ở đó cho thấy bàn tay được điều khiển từ xa. Các kỹ sư tận dụng chính điều này. Ai nghĩ “khép tay lại” thì cũng gửi một mệnh lệnh theo dây thần kinh xuống cẳng tay, kể cả khi ở đầu kia không có bàn tay.\n\nNhững hệ thống đơn giản chỉ đọc hai cơ: một để mở, một để khép. Hệ thống mới hơn dùng nhiều cảm biến và nhờ máy tính học xem kiểu tín hiệu nào ứng với cách cầm nào. Trong phòng thí nghiệm, việc này diễn ra tốt. Trong đời thường thì khó hơn. Bàn tay người có khoảng 29 xương và cử động được theo 20 đến 25 kiểu. Theo một bài tổng quan năm 2023, nghiên cứu về tay nhân tạo chủ yếu mới bàn đến việc nắm và thả đơn giản, hiếm khi bàn đến những việc phức tạp hằng ngày.\n\nNếu không có cả cẳng tay thì sao? Khi đó bác sĩ phẫu thuật có thể dẫn dây thần kinh sang một cơ khác, ví dụ ở ngực. Lúc người ấy nghĩ đến ngón cái, một điểm nhỏ ở đó sẽ co lên và cảm biến đọc được. Trong một báo cáo năm 2024, ba người đàn ông dùng cánh tay giả mỗi ngày sau ca mổ như vậy. Quá trình luyện tập kéo dài khá lâu.\n\nBước tiến lớn tiếp theo là cảm giác. Điện cực đặt ở dây thần kinh có thể tạo ra cảm giác chạm, như thể đến từ bàn tay không còn nữa. Nhưng cảm giác ấy không phải lúc nào cũng nằm đúng chỗ. Ở một người đàn ông dùng bàn tay như thế tại nhà suốt 115 ngày, cảm giác đã dịch dần về phía các cảm biến. Trong một nghiên cứu khác với hệ thống khác, nó vẫn ở nguyên chỗ cũ. Vì vậy chưa ai nói được não học lại được đến đâu.\n\nCòn não nhìn bàn tay mới ra sao? Ảnh chụp não của người dùng cho thấy nó không hẳn được coi là bàn tay, cũng không hẳn là dụng cụ. Càng được dùng nhiều, nó càng có một ngăn riêng cho mình."
+    }
+  },
+  "didYouKnow": {
+    "en": "The artificial toe from Egypt was made of wood and leather. Engineers built a copy, and it was good to walk with!",
+    "vi": "Ngón chân giả ở Ai Cập làm bằng gỗ và da. Các kỹ sư làm lại một chiếc y như thế, và nó giúp đi lại rất tốt!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "prosthesis",
+        "vi": "bộ phận giả"
+      },
+      "meaning": {
+        "en": "An artificial part for the body, such as a hand or a leg.",
+        "vi": "Bộ phận nhân tạo cho cơ thể, như tay hoặc chân."
+      }
+    },
+    {
+      "term": {
+        "en": "sensor",
+        "vi": "cảm biến"
+      },
+      "meaning": {
+        "en": "A part that notices or measures something.",
+        "vi": "Bộ phận nhận ra hoặc đo một điều gì đó."
+      }
+    },
+    {
+      "term": {
+        "en": "motor",
+        "vi": "động cơ"
+      },
+      "meaning": {
+        "en": "A machine part that makes something move.",
+        "vi": "Bộ phận máy làm cho một vật chuyển động."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does Mia look closely when she grips a cup?",
+        "vi": "Vì sao Mia nhìn thật kỹ khi cầm cốc?"
+      },
+      "choices": [
+        {
+          "en": "The cup might run away",
+          "vi": "Vì cốc có thể chạy mất"
+        },
+        {
+          "en": "She is counting the fingers",
+          "vi": "Vì Mia đang đếm ngón tay"
+        },
+        {
+          "en": "Her built hand cannot feel",
+          "vi": "Vì tay ấy không có cảm giác"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Most of these hands do not tell you how firmly they are holding something.",
+        "vi": "Phần lớn những bàn tay này không báo cho bạn biết chúng đang nắm chặt đến đâu."
+      }
+    },
+    {
+      "question": {
+        "en": "Does every child with one hand want a prosthesis?",
+        "vi": "Có phải mọi bạn chỉ có một bàn tay đều muốn dùng tay giả không?"
+      },
+      "choices": [
+        {
+          "en": "Yes, every single one",
+          "vi": "Có, tất cả các bạn ấy"
+        },
+        {
+          "en": "No, many do without",
+          "vi": "Không, nhiều bạn không cần"
+        },
+        {
+          "en": "Only on their birthday",
+          "vi": "Chỉ vào ngày sinh nhật"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Many do things their own way, and that works well too.",
+        "vi": "Nhiều bạn làm mọi việc theo cách riêng, và cũng rất ổn."
+      }
+    }
+  ],
+  "related": [
+    "what-is-phantom-limb",
+    "how-robots-sense",
+    "how-hearing-aids-help",
+    "how-nerves-carry-messages"
+  ],
+  "sources": [
+    {
+      "title": "ScienceDaily, University of Utah: A prosthetic arm that can sense touch",
+      "url": "https://www.sciencedaily.com/releases/2019/07/190724144150.htm"
+    },
+    {
+      "title": "Biomimetics: Myoelectric control for prosthetic hands",
+      "url": "https://doi.org/10.3390/biomimetics8030328"
+    },
+    {
+      "title": "Prosthetics and Orthotics International: Use and abandonment",
+      "url": "https://doi.org/10.1080/03093640600994581"
+    },
+    {
+      "title": "Frontiers in Neuroscience: Home use of a sensing hand",
+      "url": "https://doi.org/10.3389/fnins.2019.00853"
+    },
+    {
+      "title": "Journal of Bone and Joint Surgery: Prostheses and children",
+      "url": "https://doi.org/10.2106/jbjs.e.01146"
+    },
+    {
+      "title": "PLOS Biology: Is an artificial limb embodied as a hand?",
+      "url": "https://doi.org/10.1371/journal.pbio.3000729"
+    },
+    {
+      "title": "Journal of Rehabilitation Medicine: Nerve transfers in three users",
+      "url": "https://doi.org/10.2340/jrm.v56.34141"
+    },
+    {
+      "title": "Wikipedia: Prosthesis",
+      "url": "https://en.wikipedia.org/wiki/Prosthesis"
+    }
+  ]
+}

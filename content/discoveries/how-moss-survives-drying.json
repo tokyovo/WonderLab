@@ -1,0 +1,204 @@
+{
+  "slug": "how-moss-survives-drying",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🌱",
+  "title": {
+    "en": "How moss survives drying out",
+    "vi": "Rêu khô héo mà vẫn sống ra sao?"
+  },
+  "hook": {
+    "en": "Brown, brittle and as light as dust. Then it rains, and half a minute later all is green.",
+    "vi": "Nâu, giòn và nhẹ như bụi. Rồi mưa xuống, nửa phút sau tất cả đã xanh."
+  },
+  "search": {
+    "en": [
+      "small plant",
+      "water",
+      "desert",
+      "resurrection plant",
+      "rain",
+      "stone wall",
+      "roof",
+      "spores"
+    ],
+    "vi": [
+      "cây nhỏ",
+      "nước mưa",
+      "sa mạc",
+      "bức tường",
+      "mái nhà",
+      "bào tử",
+      "hồi sinh"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Many small bright green moss plants grow close together like little stars. Thin pale hairs stick out all around.",
+      "vi": "Nhiều cây rêu nhỏ xanh tươi mọc sát nhau như những ngôi sao tí hon. Xung quanh thò ra những sợi lông mảnh màu nhạt."
+    },
+    "credit": "Christian Berg (iNaturalist)",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/212957841"
+  },
+  "guess": {
+    "question": {
+      "en": "Moss has no real roots. How does it drink?",
+      "vi": "Rêu không có rễ thật. Nó uống nước bằng cách nào?"
+    },
+    "choices": [
+      {
+        "en": "Snails bring it drops of water",
+        "vi": "Ốc sên mang nước đến cho nó"
+      },
+      {
+        "en": "It never needs any water at all",
+        "vi": "Nó chẳng bao giờ cần nước"
+      },
+      {
+        "en": "Mostly with its leaves",
+        "vi": "Chủ yếu bằng lá"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The leaves are very thin. Rain and dew can go straight in, but water also gets out again quickly.",
+      "vi": "Lá rêu rất mỏng. Mưa và sương ngấm thẳng vào được, nhưng nước cũng thoát ra rất nhanh."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Moss is a small plant with no real roots. It drinks with its leaves. When it rains, it is soft and green. When the sun shines for a long time, it dries out. Then it looks brown and dead.\n\nBut many mosses are only resting. When water comes, they soak it up like a sponge. The leaves open, and soon the moss is green again.\n\nYou can try it. Find dry moss on a wall and drip some water on it. Then watch closely!",
+      "explorer": "Most plants wilt and die when they lose too much water. Many mosses do something else. They let themselves dry out completely and simply wait.\n\nA dry moss curls up its leaves. It does not grow, and it needs no food. It is as if somebody had pressed the pause button. When rain comes, the thin leaves soak up the water. A researcher who has studied such mosses for forty years says that after about thirty seconds you have a bright green plant in your hand.\n\nHow long can the pause last? In Nevada, researchers took a dried moss from a plant collection. It had been lying there for more than 20 years. They gave it water and light. About two thirds of the little shoots began to grow again.\n\nThis is why moss can live in places that are hard for other plants, such as bare rocks, walls and roofs.",
+      "adult": "A tree works against dryness. It has deep roots, pipes for water, and leaves with a layer of wax. Moss has hardly any of that. Its leaves are mostly just one cell thick, and tiny threads hold it to the ground. Whatever the weather does, the moss does too. If it is wet, moss is wet. If it is dry, moss dries out.\n\nThe trick is to survive this. Resurrection plants, as they are called, can lose more than nine tenths of the water in their cells. As they dry, they fill the cells with sugar. It turns into something like glass and holds everything in place. Special proteins protect the delicate parts. In that state nothing moves, and hardly anything can spoil.\n\nThen comes the water. The moss swells and turns green in about half a minute. But the plant is not finished yet. First it has to repair what was damaged. In one well-studied kind, new proteins are made within an hour, and after about two hours it is living on light again.\n\nThere are about 12,000 kinds of moss, and not all of them can do this equally well. Those by a stream are more delicate than those on a sunny wall. One desert moss catches dew and fog with fine hairs on its leaves. Together with other tiny living things, such mosses form a thin crust that protects dry soil from the wind.",
+      "deep_dive": "In 1995, someone collected a small moss in the south of Nevada, dried it and put it away in a plant collection. Twenty years and three months later, Lloyd Stark and his colleagues took out 58 shoots, cleaned them, and placed them on damp sand. For two days, measurements looked almost like those of dead plants. But after a while, about two thirds of the shoots were growing. The old tips stayed dead. New growth came from leaves and stems instead, because in moss a small piece is often enough to start a whole plant.\n\nIce can also press the pause button. On an island near Antarctica, moss has been piling up for thousands of years, and the lower layers are frozen. In 2014, researchers reported that they had thawed pieces from the depths and put them in the light. After a few weeks, moss was growing from a layer more than 1,500 years old.\n\nYou might think that this has little to do with other plants. But nearly every grain of rice and every bean does the same. A ripe seed is dry, and it waits. In 2024, a team compared the genes of two desert mosses and found a kind of switch that is also at work in flowering plants, where it helps seeds to rest. The researchers suspect that the first land plants needed this ability everywhere, in stems and leaves. Later plants learned to hold on to water and kept the old trick only for their seeds.\n\nThis could become useful. Fields are suffering from drought in many places. Nobody expects rice plants that crumble and come back to life. But anyone who understands how a moss protects its cells may help crops to get through a few bad weeks. The answer may be sitting on the wall next door."
+    },
+    "vi": {
+      "kids": "Rêu là loài cây nhỏ không có rễ thật. Nó uống nước bằng lá. Khi trời mưa, rêu mềm và xanh. Nắng lâu ngày thì nó khô đi. Khi ấy trông nó nâu xỉn, như đã chết.\n\nNhưng nhiều loài rêu chỉ đang nghỉ thôi. Có nước, chúng hút vào như miếng bọt biển. Lá mở ra, và chẳng mấy chốc rêu lại xanh.\n\nBạn có thể thử xem. Hãy tìm đám rêu khô trên tường và nhỏ vài giọt nước lên. Rồi nhìn thật kỹ nhé!",
+      "explorer": "Phần lớn cây cối héo rồi chết khi mất quá nhiều nước. Nhiều loài rêu thì làm khác. Chúng cứ để mình khô hẳn và chỉ việc chờ.\n\nRêu khô cuộn lá lại. Nó không lớn, cũng chẳng cần thức ăn. Cứ như có ai đã bấm nút tạm dừng. Khi mưa đến, những chiếc lá mỏng hút nước vào. Một nhà nghiên cứu theo dõi những loài rêu ấy suốt bốn mươi năm kể rằng chỉ khoảng ba mươi giây sau, trên tay bạn đã là một cây xanh tươi.\n\nTạm dừng được bao lâu? Ở bang Nevada của Mỹ, các nhà nghiên cứu lấy một mẫu rêu khô từ bộ sưu tập thực vật. Nó đã nằm đó hơn 20 năm. Họ cho nó nước và ánh sáng. Khoảng hai phần ba số cành nhỏ lại bắt đầu mọc.\n\nNhờ vậy, rêu sống được ở những nơi khó sống với cây khác, như đá trơ trụi, bức tường và mái nhà.",
+      "adult": "Một cái cây lớn chống lại sự khô hạn. Nó có rễ sâu, có ống dẫn nước và lá phủ một lớp sáp. Rêu gần như không có những thứ đó. Lá của nó phần lớn chỉ dày một tế bào, và những sợi nhỏ xíu giữ nó bám vào mặt đất. Trời thế nào thì rêu thế ấy. Trời ướt thì rêu ướt. Trời khô thì rêu cũng khô.\n\nBí quyết là phải sống sót qua chuyện đó. Những loài được gọi là cây hồi sinh có thể mất hơn chín phần mười lượng nước trong tế bào. Khi khô dần, chúng làm đầy tế bào bằng đường. Đường trở nên giống như thủy tinh và giữ mọi thứ nguyên chỗ cũ. Các protein đặc biệt che chở những bộ phận mỏng manh. Ở trạng thái ấy, không có gì chuyển động, và gần như không có gì hỏng được.\n\nRồi nước đến. Chỉ trong vài chục giây, rêu nở ra và xanh lại. Nhưng cây vẫn chưa xong việc. Trước hết nó phải sửa những chỗ hư hại. Ở một loài được nghiên cứu kỹ, protein mới được tạo ra trong vòng một giờ, và sau khoảng hai giờ cây lại sống nhờ ánh sáng.\n\nCó khoảng 12.000 loài rêu, và không phải loài nào cũng giỏi việc này như nhau. Rêu bên suối yếu ớt hơn rêu trên bức tường đầy nắng. Có một loài rêu sa mạc hứng sương và hơi nước bằng những sợi lông mảnh trên lá. Cùng với các sinh vật tí hon khác, những loài rêu như thế tạo thành một lớp vỏ mỏng che chở đất khô khỏi gió.",
+      "deep_dive": "Năm 1995, có người hái một đám rêu nhỏ ở miền nam bang Nevada, sấy khô rồi cất vào bộ sưu tập thực vật. Hai mươi năm ba tháng sau, Lloyd Stark và các đồng nghiệp lấy ra 58 cành, rửa sạch rồi đặt lên cát ẩm. Suốt hai ngày, các số đo gần giống như ở cây đã chết. Nhưng một thời gian sau, khoảng hai phần ba số cành mọc trở lại. Những ngọn cũ thì chết hẳn. Mầm xanh mới mọc ra từ lá và thân, vì với rêu, một mẩu nhỏ thường đã đủ để bắt đầu một cây hoàn chỉnh.\n\nBăng giá cũng bấm được nút tạm dừng. Trên một hòn đảo gần Nam Cực, rêu chồng chất lên nhau suốt hàng nghìn năm, và các lớp dưới bị đóng băng. Năm 2014, các nhà nghiên cứu cho biết họ đã làm tan băng những mẩu lấy từ dưới sâu và đặt chúng ra ánh sáng. Sau vài tuần, rêu mọc lên từ một lớp hơn 1.500 năm tuổi.\n\nCó thể bạn nghĩ chuyện này chẳng liên quan mấy đến các cây khác. Nhưng gần như hạt thóc nào, hạt đậu nào cũng làm y như vậy. Hạt chín thì khô, và nó chờ. Năm 2024, một nhóm nghiên cứu so sánh gen của hai loài rêu ở vùng khô và tìm thấy một loại công tắc cũng hoạt động ở thực vật có hoa, nơi nó giúp hạt nghỉ ngơi. Các nhà nghiên cứu đoán rằng những loài cây đầu tiên trên cạn cần khả năng này ở khắp cơ thể, cả thân lẫn lá. Các loài về sau học được cách giữ nước, và chỉ dành mẹo cũ cho hạt.\n\nĐiều này có thể trở nên hữu ích. Nhiều nơi, đồng ruộng đang chịu hạn. Chẳng ai mong có cây lúa vụn ra rồi sống lại. Nhưng ai hiểu được rêu bảo vệ tế bào của mình ra sao thì có thể giúp cây trồng vượt qua vài tuần khó khăn. Biết đâu câu trả lời đang nằm ngay trên bức tường nhà bên cạnh."
+    }
+  },
+  "didYouKnow": {
+    "en": "A dried moss lay in a plant collection for more than 20 years. When it got water, it began to grow again!",
+    "vi": "Một mẫu rêu khô nằm trong bộ sưu tập hơn 20 năm. Khi được cho nước, nó lại mọc lên!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "cell",
+        "vi": "tế bào"
+      },
+      "meaning": {
+        "en": "The tiny building block that living things are made of.",
+        "vi": "Viên gạch tí hon tạo nên mọi sinh vật."
+      }
+    },
+    {
+      "term": {
+        "en": "dew",
+        "vi": "sương"
+      },
+      "meaning": {
+        "en": "Small drops of water that form on cool mornings.",
+        "vi": "Những giọt nước nhỏ đọng lại vào buổi sáng mát."
+      }
+    },
+    {
+      "term": {
+        "en": "shoot",
+        "vi": "cành non"
+      },
+      "meaning": {
+        "en": "A small young stem with leaves.",
+        "vi": "Thân non nhỏ có lá."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What does a dry moss do?",
+        "vi": "Rêu khô làm gì?"
+      },
+      "choices": [
+        {
+          "en": "It rests and waits for water",
+          "vi": "Nó nghỉ và chờ nước"
+        },
+        {
+          "en": "It walks slowly to the nearest river",
+          "vi": "Nó đi từ từ ra con sông gần nhất"
+        },
+        {
+          "en": "It turns into a hard stone",
+          "vi": "Nó biến thành hòn đá cứng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "It looks dead, but many mosses are only resting until the next rain.",
+        "vi": "Trông nó như đã chết, nhưng nhiều loài rêu chỉ nghỉ cho đến cơn mưa sau."
+      }
+    },
+    {
+      "question": {
+        "en": "How long had the dried moss from the plant collection been waiting?",
+        "vi": "Mẫu rêu khô trong bộ sưu tập đã chờ bao lâu?"
+      },
+      "choices": [
+        {
+          "en": "From morning until the evening",
+          "vi": "Từ sáng đến tối"
+        },
+        {
+          "en": "More than 20 years",
+          "vi": "Hơn 20 năm"
+        },
+        {
+          "en": "One long winter with snow",
+          "vi": "Một mùa đông dài có tuyết"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "About two thirds of its little shoots started to grow again.",
+        "vi": "Khoảng hai phần ba số cành nhỏ của nó lại mọc lên."
+      }
+    }
+  ],
+  "related": [
+    "how-cacti-store-water",
+    "what-are-lichens",
+    "how-peat-swamps-store-carbon",
+    "the-seed-that-slept-2000-years"
+  ],
+  "sources": [
+    {
+      "title": "University of Nevada: Desiccated Syntrichia ruralis shoots regenerate after 20 years",
+      "url": "https://oasis.library.unlv.edu/sls_fac_articles/310"
+    },
+    {
+      "title": "Boyce Thompson Institute: How mosses dry without dying",
+      "url": "https://eurekalert.org/news-releases/1035979"
+    },
+    {
+      "title": "Wikipedia: Moss",
+      "url": "https://en.wikipedia.org/wiki/Moss"
+    },
+    {
+      "title": "Wikipedia: Resurrection plant",
+      "url": "https://en.wikipedia.org/wiki/Resurrection_plant"
+    },
+    {
+      "title": "Wikipedia: Syntrichia ruralis",
+      "url": "https://en.wikipedia.org/wiki/Syntrichia_ruralis"
+    },
+    {
+      "title": "Wikipedia: Chorisodontium aciphyllum",
+      "url": "https://en.wikipedia.org/wiki/Chorisodontium_aciphyllum"
+    }
+  ]
+}

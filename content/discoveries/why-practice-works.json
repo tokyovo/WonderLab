@@ -1,0 +1,208 @@
+{
+  "slug": "why-practice-works",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "🤹",
+  "title": {
+    "en": "Why does practice work?",
+    "vi": "Vì sao luyện tập lại hiệu quả?"
+  },
+  "hook": {
+    "en": "Do you need 10,000 hours to become a master? That rule comes from a misunderstanding!",
+    "vi": "Phải tập đủ 10.000 giờ mới giỏi ư? Quy tắc ấy là do hiểu lầm mà ra!"
+  },
+  "search": {
+    "en": [
+      "learning",
+      "exercise",
+      "piano",
+      "juggling",
+      "homework",
+      "talent",
+      "10000 hours"
+    ],
+    "vi": [
+      "học tập",
+      "chơi đàn",
+      "tung hứng",
+      "bài tập",
+      "năng khiếu",
+      "kiên trì",
+      "10000 giờ"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing in three steps: a child drops all the juggling balls, then keeps two in the air, then all three and smiles",
+      "vi": "Hình vẽ ba bước: một bạn nhỏ làm rơi hết bóng, rồi tung được hai quả, cuối cùng tung được cả ba và mỉm cười"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "You have one hour a week to learn a song on the piano. What usually works best?",
+      "vi": "Mỗi tuần bạn có một giờ để tập một bài đàn. Cách nào thường tốt nhất?"
+    },
+    "choices": [
+      {
+        "en": "A little every day",
+        "vi": "Mỗi ngày một ít"
+      },
+      {
+        "en": "All of it on Sunday",
+        "vi": "Dồn hết vào Chủ nhật"
+      },
+      {
+        "en": "Only just before the concert",
+        "vi": "Đợi sát ngày biểu diễn"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The same time, spread over several days, helps you remember for longer.",
+      "vi": "Cũng ngần ấy thời gian nhưng chia ra nhiều ngày thì nhớ được lâu hơn."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The first time, all the balls fall down. The tenth time, you catch one. A few weeks later, you can juggle! What happened?\n\nYour brain changed. When you practice, some nerve cells work together again and again. Their connections become stronger, and the signals run better.\n\nA little every day is better than a lot at once. The breaks are important too!\n\nAnd mistakes? They are part of learning. They show you what to try differently next time. So choose one small, tricky part and practice just that.",
+      "explorer": "Practicing does not just train your fingers. It rebuilds your brain a little.\n\nWhen you try something new, nerve cells pass signals to each other. If they do it often, their connections get stronger. Many nerve fibers also have a wrapping called myelin. It makes signals much faster. Mice that could not make new cells for this wrapping never properly learned to run on a difficult wheel.\n\nHow you practice matters too. Ten minutes on six days usually beat a whole hour on one day. Researchers have known this since the 1880s, and it works for school subjects too.\n\nDo you need 10,000 hours to be really good? No study has shown such a cutoff. Some people need much less time, some much more.\n\nIt also helps to work on exactly the spot where you keep getting stuck. Playing only what you can already do is fun, but it teaches you less.",
+      "adult": "“10,000 hours make you a master.” The rule became famous through a bestseller by Malcolm Gladwell. It goes back to a study of violin students from 1993, but the authors of that study themselves objected to it. Their figures were averages, and individuals differed widely.\n\nIn 2019, researchers repeated the study. This time, the very best had not practiced more than the good ones. Practice still made a difference, but a smaller one. An overview from 2014 found the same: practice explained about a quarter of the differences between people in games such as chess, a fifth in music, and a little less in sports. The rest has other reasons, which that study did not settle.\n\nThat is no argument against practicing. Nobody plays the violin without it. The better question is how to do it.\n\nOne answer is very well supported: spread it out. A review from 2025 with more than 3,000 learners in real classrooms found clearly better results when the same material was divided over several days. The day before the test is too late for that.\n\nFor parents this is good news. Ten minutes a day are easier to fit in than a long, tearful Sunday afternoon. And a sentence such as “You cannot do it yet” is closer to the truth than “You have no talent”.",
+      "deep_dive": "What changes in a brain that practices? At first, the connections between nerve cells. If two cells are active together again and again, signals pass between them more easily. This is thought to be the basis of learning.\n\nThe wiring itself can change too. Many nerve fibers are wrapped in myelin, a fatty layer that lets signals jump along much faster. In 2014, researchers let mice run on a wheel with unevenly spaced rungs. In some of the animals they had blocked the making of new myelin-forming cells. These mice could walk normally, but they did not master the wheel. How large this effect is in people is still being studied.\n\nBreaks are a puzzle of their own. In 2021, a team measured the brain signals of volunteers who were learning to type a series of numbers. In the short rests, the brain replayed the sequence, about 20 times faster than the fingers could. Many reports said that you learn during the breaks. But newer studies doubt this. In one from 2026, the gain during breaks disappeared once the time for preparing the movement was counted as well. For breaks of a day or more, the evidence is far more solid.\n\nThe great quarrel is about talent. Anders Ericsson and his colleagues believed in 1993 that differences in skill could largely be explained by practice. When the violin study was repeated in 2019 with stricter methods, this main result was not confirmed. The numbers from 1993 also show how little an average tells: for the best violinists, the average up to the age of 18 could lie anywhere between about 2,900 and 11,900 hours.\n\nSo there is no number of hours after which mastery arrives. What can be said is more modest: with practice almost everybody gets better, but not everybody at the same speed."
+    },
+    "vi": {
+      "kids": "Lần đầu, bóng rơi hết xuống đất. Lần thứ mười, bạn bắt được một quả. Vài tuần sau, bạn biết tung hứng! Chuyện gì đã xảy ra?\n\nNão của bạn đã thay đổi. Khi bạn tập, một số tế bào thần kinh cùng làm việc hết lần này đến lần khác. Chỗ nối giữa chúng khỏe hơn, và tín hiệu chạy tốt hơn.\n\nMỗi ngày một ít thì hơn là dồn nhiều vào một lúc. Những lúc nghỉ cũng quan trọng đấy!\n\nCòn khi làm sai thì sao? Đó là một phần của việc tập. Chỗ sai cho bạn biết lần sau nên thử khác đi thế nào. Hãy chọn một đoạn khó nho nhỏ rồi tập đúng đoạn ấy thôi.",
+      "explorer": "Luyện tập không chỉ rèn ngón tay. Nó còn sửa sang não của bạn một chút.\n\nKhi bạn thử việc mới, các tế bào thần kinh truyền tín hiệu cho nhau. Truyền càng thường xuyên, chỗ nối càng bền. Nhiều sợi thần kinh còn có một lớp bọc gọi là myelin. Lớp này giúp tín hiệu chạy nhanh hơn hẳn. Những con chuột không tạo được tế bào mới để làm lớp bọc ấy đã không học nổi cách chạy trên một bánh xe khó.\n\nTập thế nào cũng quan trọng. Mười phút mỗi ngày trong sáu ngày thường hơn một tiếng liền trong một ngày. Các nhà nghiên cứu đã biết điều này từ những năm 1880, và nó đúng cả với các môn học ở trường.\n\nCó cần 10.000 giờ mới thật giỏi không? Chưa nghiên cứu nào cho thấy có một cái mốc như vậy. Có người cần ít hơn nhiều, có người cần nhiều hơn nhiều.\n\nTập đúng chỗ bạn hay vấp cũng rất có ích. Chỉ chơi những gì đã thạo thì vui đấy, nhưng học được ít hơn.",
+      "adult": "“Mười nghìn giờ làm nên bậc thầy.” Quy tắc này nổi tiếng nhờ một cuốn sách bán chạy của Malcolm Gladwell. Nó bắt nguồn từ một nghiên cứu năm 1993 về sinh viên violin, nhưng chính các tác giả nghiên cứu ấy đã phản đối cách hiểu này. Con số của họ chỉ là trung bình, còn từng người thì khác nhau rất xa.\n\nNăm 2019, các nhà khoa học làm lại nghiên cứu ấy. Lần này, nhóm giỏi nhất không hề tập nhiều hơn nhóm khá. Việc luyện tập vẫn tạo ra khác biệt, nhưng nhỏ hơn. Một bài tổng hợp năm 2014 cũng thấy vậy: luyện tập giải thích được khoảng một phần tư sự chênh lệch giữa mọi người trong những trò như cờ vua, một phần năm trong âm nhạc và ít hơn một chút trong thể thao. Phần còn lại do những nguyên nhân khác mà nghiên cứu ấy chưa làm rõ.\n\nNhư thế không có nghĩa là khỏi cần tập. Chẳng ai chơi được violin mà không tập. Câu hỏi hay hơn là nên tập thế nào.\n\nCó một câu trả lời với bằng chứng rất vững: hãy chia nhỏ ra. Một bài tổng quan năm 2025 với hơn 3.000 người học trong lớp học thật cho thấy kết quả tốt hơn rõ rệt khi cùng một nội dung được chia ra nhiều ngày. Đợi đến hôm trước ngày kiểm tra thì đã muộn.\n\nVới cha mẹ, đây là tin vui. Mười phút mỗi ngày dễ sắp xếp hơn một buổi chiều Chủ nhật dài đầy nước mắt. Và câu “Con chưa làm được thôi” gần với sự thật hơn câu “Con không có năng khiếu”.",
+      "deep_dive": "Điều gì thay đổi trong một bộ não đang luyện tập? Trước hết là chỗ nối giữa các tế bào thần kinh. Nếu hai tế bào cùng hoạt động hết lần này đến lần khác, tín hiệu truyền giữa chúng sẽ dễ dàng hơn. Người ta cho rằng đây là nền tảng của việc học.\n\nChính “dây dẫn” cũng có thể thay đổi. Nhiều sợi thần kinh được bọc trong myelin, một lớp chất béo giúp tín hiệu nhảy đi nhanh hơn nhiều. Năm 2014, các nhà nghiên cứu cho chuột chạy trên một bánh xe có các nan cách nhau không đều. Ở một số con, họ đã chặn việc tạo ra tế bào mới chuyên làm myelin. Những con này vẫn đi lại bình thường, nhưng không chinh phục được bánh xe. Ở người, tác dụng này lớn đến đâu thì vẫn đang được nghiên cứu.\n\nNhững lúc nghỉ lại là một câu đố riêng. Năm 2021, một nhóm đo tín hiệu não của những người tình nguyện đang học gõ một dãy số. Trong các quãng nghỉ ngắn, não phát lại dãy số ấy nhanh hơn ngón tay khoảng 20 lần. Nhiều bài báo viết rằng ta học được ngay trong lúc nghỉ. Nhưng những nghiên cứu mới hơn lại nghi ngờ. Trong một nghiên cứu năm 2026, phần tiến bộ lúc nghỉ biến mất khi tính cả thời gian chuẩn bị động tác. Còn với những quãng nghỉ từ một ngày trở lên thì bằng chứng vững hơn nhiều.\n\nCuộc tranh cãi lớn là về năng khiếu. Năm 1993, Anders Ericsson và các đồng nghiệp tin rằng phần lớn chênh lệch về tài năng có thể giải thích bằng luyện tập. Khi nghiên cứu về violin được làm lại năm 2019 với phương pháp chặt chẽ hơn, kết quả chính này không được xác nhận. Chính các con số năm 1993 cũng cho thấy số trung bình nói lên ít thế nào: ở nhóm giỏi nhất, số giờ trung bình tính đến 18 tuổi có thể nằm ở bất cứ đâu trong khoảng từ 2.900 đến 11.900 giờ.\n\nVậy là không có số giờ nào mà cứ tập đủ là thành bậc thầy. Điều có thể nói thì khiêm tốn hơn: nhờ luyện tập, gần như ai cũng tiến bộ, nhưng không phải ai cũng nhanh như nhau."
+    }
+  },
+  "didYouKnow": {
+    "en": "While you rest for a few seconds, your brain can replay what you just practiced, about 20 times faster!",
+    "vi": "Khi bạn nghỉ vài giây, não có thể phát lại điều vừa tập, nhanh hơn khoảng 20 lần!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "practice",
+        "vi": "luyện tập"
+      },
+      "meaning": {
+        "en": "Doing something again and again to get better at it.",
+        "vi": "Làm đi làm lại để giỏi hơn."
+      }
+    },
+    {
+      "term": {
+        "en": "nerve cell",
+        "vi": "tế bào thần kinh"
+      },
+      "meaning": {
+        "en": "A tiny part of the brain that passes on signals.",
+        "vi": "Phần tí hon của não, chuyên truyền tín hiệu."
+      }
+    },
+    {
+      "term": {
+        "en": "myelin",
+        "vi": "myelin"
+      },
+      "meaning": {
+        "en": "A fatty wrapping around nerve fibers that speeds up signals.",
+        "vi": "Lớp chất béo bọc sợi thần kinh, giúp tín hiệu chạy nhanh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What gets stronger in your brain when you practice?",
+        "vi": "Khi bạn luyện tập, thứ gì trong não khỏe hơn?"
+      },
+      "choices": [
+        {
+          "en": "The bones around it",
+          "vi": "Xương bao quanh não"
+        },
+        {
+          "en": "The color of the cells",
+          "vi": "Màu của các tế bào"
+        },
+        {
+          "en": "Links between nerve cells",
+          "vi": "Chỗ nối giữa tế bào"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Nerve cells that often work together pass on signals more easily.",
+        "vi": "Các tế bào thần kinh hay làm việc cùng nhau thì truyền tín hiệu dễ hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "What are mistakes good for when you practice?",
+        "vi": "Khi luyện tập, làm sai có ích gì?"
+      },
+      "choices": [
+        {
+          "en": "They make you taller",
+          "vi": "Giúp bạn cao thêm"
+        },
+        {
+          "en": "They show what to change",
+          "vi": "Cho biết cần sửa gì"
+        },
+        {
+          "en": "They end the practice",
+          "vi": "Báo là hết giờ tập"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "A mistake tells you which tricky part to work on next.",
+        "vi": "Chỗ sai cho bạn biết nên tập tiếp đoạn khó nào."
+      }
+    }
+  ],
+  "related": [
+    "how-habits-form",
+    "how-exercise-helps-the-brain",
+    "how-your-brain-talks",
+    "how-computers-learn"
+  ],
+  "sources": [
+    {
+      "title": "Behavioral Sciences: Spread practice in classrooms, a review",
+      "url": "https://doi.org/10.3390/bs15060771"
+    },
+    {
+      "title": "Royal Society Open Science: The violin study repeated",
+      "url": "https://doi.org/10.1098/rsos.190327"
+    },
+    {
+      "title": "Psychological Science: Deliberate practice, a meta-analysis",
+      "url": "https://doi.org/10.1177/0956797614535810"
+    },
+    {
+      "title": "Science: Motor skill learning requires active myelination",
+      "url": "https://doi.org/10.1126/science.1254960"
+    },
+    {
+      "title": "bioRxiv: Waking replay and human skill",
+      "url": "https://doi.org/10.1101/2021.04.07.438819"
+    },
+    {
+      "title": "Journal of Neurophysiology: Gains and losses in short breaks",
+      "url": "https://doi.org/10.1152/jn.00181.2026"
+    },
+    {
+      "title": "Wikipedia: Spaced repetition",
+      "url": "https://en.wikipedia.org/wiki/Spaced_repetition"
+    },
+    {
+      "title": "Wikipedia: Outliers (book)",
+      "url": "https://en.wikipedia.org/wiki/Outliers_(book)"
+    }
+  ]
+}

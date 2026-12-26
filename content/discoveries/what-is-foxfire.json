@@ -1,0 +1,205 @@
+{
+  "slug": "what-is-foxfire",
+  "category": "strange",
+  "color": "forest",
+  "icon": "🍄",
+  "title": {
+    "en": "What is foxfire?",
+    "vi": "Lửa cáo là gì?"
+  },
+  "hook": {
+    "en": "In the dark forest, an old piece of wood may glow. Who or what is behind it?",
+    "vi": "Giữa rừng tối, một khúc gỗ mục có thể phát sáng. Ai hay cái gì đứng sau chuyện này?"
+  },
+  "search": {
+    "en": [
+      "glowing wood",
+      "glowing mushrooms",
+      "rotten wood",
+      "light at night",
+      "submarine Turtle",
+      "Aristotle"
+    ],
+    "vi": [
+      "gỗ phát sáng",
+      "phát quang",
+      "gỗ mục",
+      "ánh sáng ban đêm",
+      "tàu ngầm Turtle",
+      "Aristotle"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "Small brown mushrooms on a branch in Brazil. Their thin, curved stems glow bright green",
+      "vi": "Những cây nấm nhỏ màu nâu trên một cành cây ở Brazil. Thân nấm mảnh, uốn cong, phát sáng xanh lục"
+    },
+    "credit": "Cassius V. Stevani, IQ-USP, Brazil / Wikimedia Commons",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mycenaluxaeterna.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "In 1775, an inventor used bits of glowing wood as lamps. When did they go out?",
+      "vi": "Năm 1775, một nhà phát minh dùng những mẩu gỗ phát sáng làm đèn. Khi nào chúng tắt?"
+    },
+    "choices": [
+      {
+        "en": "When it rained hard",
+        "vi": "Khi trời mưa to"
+      },
+      {
+        "en": "When it got very cold",
+        "vi": "Khi trời quá lạnh"
+      },
+      {
+        "en": "When the moon came up",
+        "vi": "Khi Mặt Trăng mọc lên"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The light is made by a fungus that lives in the wood. In the cold of November, the glow failed.",
+      "vi": "Ánh sáng ấy do một loài nấm sống trong gỗ tạo ra. Đến tháng 11 trời trở lạnh thì nó tắt."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It's pitch-dark in the forest. But there's a faint green glow on the ground! An old piece of wood is shining. People call this foxfire.\n\nNo fox is involved, and it isn't a fire either. A fungus lives in the wood. It grows through it with thin threads and makes its own light. The light is cold, so it burns nothing.\n\nSome mushrooms glow, too. They're only for looking at, because some of them are poisonous.",
+      "explorer": "Even the ancient Greek thinker Aristotle wrote about rotten wood that shines. For a long time, nobody knew why. The answer: fungi live inside. Their thin threads run through the wood and digest it. A few species produce a greenish light in the process. More than 130 of them are known.\n\nIn 1775, an American inventor made use of it. David Bushnell had built the Turtle, a tiny submarine for one person. It was dark inside, and there was only a little air. So he put bits of foxfire on the needles of the compass and the depth gauge. It worked, but not in cold weather. Then the light went out.\n\nNever eat a mushroom you find, whether it glows or not.",
+      "adult": "Imagine you're sitting in a wooden barrel under water, in the year 1775, and you need to read a compass. There's no electric light yet, and the air around you is limited. David Bushnell, who built the submarine Turtle, solved the problem with rotten wood. Bits of it glowed on the needles of his instruments. When it turned cold in November, though, the glow failed, and he asked Benjamin Franklin for a better idea.\n\nBushnell was using foxfire, the light of certain fungi. What we call a mushroom is only the part that appears for a short time. The actual fungus is a network of fine threads in the wood. In some species the threads glow, in others the mushroom does, and in some both.\n\nIt's usually so faint that your eyes have to get used to the dark first. Once in a while, it's said to be bright enough to read by. The name probably has little to do with the animal: “fox” may come from the French word “faux,” meaning false. A false fire, in other words.\n\nWhat is the light good for? In Brazil, green-lit plastic mushrooms attracted more insects than dark ones. Insects could carry the spores away. In Australia, a similar test with a different species found no such effect. Perhaps the light is useful to some fungi, and in others simply a side effect.",
+      "deep_dive": "For more than two thousand years, people have wondered about glowing wood. Aristotle noticed that this light, unlike fire, isn't hot. The solution came only in 1823, when the glow on the support beams of mines was examined and traced to fungi.\n\nToday we know of 132 glowing species, twice as many as 15 years earlier. All belong to a single order of fungi, the one that includes many familiar mushrooms. The ability apparently arose just once, early in the history of this group, and was later lost again in most branches. The light is green, with a wavelength of around 525 nanometers.\n\nThe harder question is why. For a long time, the glow was thought to be a kind of waste, given off when the fungus breaks down wood. In 2015, a team from Brazil and the US cast doubt on this. In a strongly glowing species, the light follows an inner clock and is strongest at night. A by-product wouldn't need a clock. So the team set up mushrooms made of clear plastic in the forest, some with a green lamp inside. More beetles, flies, wasps, and ants stuck to the lit ones than to the dark ones.\n\nOne year later came the counterexample. The ghost fungus of Australia glows day and night, and it appears in winter, when few insects are flying. Researchers put up sticky traps with and without glowing mushrooms, for a total of 480 hours. They found no meaningful difference. In this species, the light may really be just a side effect.\n\nBoth studies can be right. They tested different species in different forests, and evolution doesn't have to give every fungus the same answer.\n\nFoxfire also shows how stories arise. In Japan, too, mysterious lights at night are called fox fire. One Japanese biologist suspected that many of them were simply people carrying lanterns. But the pines known as dragon's lanterns may really have glowed, because a fungus that attacks pines has shining threads. So behind an old legend there can be a mistake or an observation. To find out, you have to go and look."
+    },
+    "vi": {
+      "kids": "Trong rừng tối đen như mực. Vậy mà dưới đất có một quầng sáng xanh mờ mờ! Đó là một khúc gỗ cũ đang phát sáng. Người ta gọi đây là lửa cáo.\n\nChẳng có con cáo nào ở đây, cũng chẳng có lửa. Trong gỗ có một loài nấm sinh sống. Nó len những sợi mảnh khắp khúc gỗ và tự tạo ra ánh sáng. Ánh sáng này lạnh nên không đốt cháy thứ gì.\n\nMột số cây nấm cũng phát sáng. Bạn chỉ nên ngắm thôi, vì có loài mang chất độc.",
+      "explorer": "Ngay từ thời Hy Lạp cổ đại, nhà tư tưởng Aristotle đã viết về gỗ mục biết phát sáng. Suốt một thời gian dài không ai hiểu vì sao. Câu trả lời là trong gỗ có nấm. Những sợi nấm mảnh len khắp khúc gỗ và tiêu hóa nó. Một số ít loài đồng thời tạo ra ánh sáng xanh lục. Đến nay người ta đã biết hơn 130 loài như vậy.\n\nNăm 1775, một nhà phát minh người Mỹ đã tận dụng điều này. David Bushnell chế tạo Turtle, chiếc tàu ngầm tí hon chỉ chở một người. Bên trong rất tối, mà không khí thì chỉ có hạn. Thế là ông gắn những mẩu lửa cáo lên kim la bàn và kim đo độ sâu. Cách này hiệu quả, nhưng trời lạnh thì không. Khi ấy ánh sáng tắt ngấm.\n\nBạn đừng bao giờ ăn nấm nhặt được, dù nó có phát sáng hay không.",
+      "adult": "Bạn hãy tưởng tượng mình ngồi trong một chiếc thùng gỗ dưới nước vào năm 1775 và cần đọc la bàn. Đèn điện chưa có, còn không khí quanh bạn thì chỉ có hạn. David Bushnell, người chế tạo tàu ngầm Turtle, đã giải bài toán ấy bằng gỗ mục. Những mẩu gỗ phát sáng được gắn lên kim của các dụng cụ. Nhưng đến tháng 11, trời trở lạnh thì ánh sáng tắt, và ông phải hỏi Benjamin Franklin xem có cách nào hay hơn.\n\nThứ Bushnell dùng là lửa cáo, ánh sáng của một số loài nấm. Cái mà ta gọi là cây nấm chỉ là phần xuất hiện trong thời gian ngắn. Bản thân nấm là mạng lưới sợi mảnh nằm trong gỗ. Có loài phát sáng ở sợi nấm, có loài ở cây nấm, và có loài ở cả hai.\n\nÁnh sáng thường yếu đến mức mắt phải quen với bóng tối rồi mới thấy. Nghe nói thỉnh thoảng nó sáng đủ để đọc chữ. Tên tiếng Anh “foxfire” có lẽ chẳng liên quan mấy đến con cáo: “fox” có thể bắt nguồn từ chữ “faux” trong tiếng Pháp, nghĩa là giả. Tức là lửa giả.\n\nÁnh sáng ấy để làm gì? Ở Brazil, những cây nấm nhựa có đèn xanh thu hút nhiều côn trùng hơn nấm nhựa không đèn. Côn trùng có thể mang bào tử đi xa. Ở Úc, một thử nghiệm tương tự với loài khác lại không thấy tác dụng đó. Có lẽ ánh sáng có ích cho một số loài nấm, còn ở loài khác thì chỉ là hiệu ứng phụ.",
+      "deep_dive": "Hơn hai nghìn năm qua, con người đã thắc mắc về gỗ phát sáng. Aristotle nhận thấy ánh sáng này không nóng như lửa. Mãi đến năm 1823 mới có lời giải, khi người ta xem xét ánh sáng trên những cột gỗ chống hầm mỏ và phát hiện thủ phạm là nấm.\n\nNgày nay ta biết 132 loài nấm phát sáng, gấp đôi con số 15 năm trước đó. Tất cả đều thuộc cùng một bộ nấm, bộ có nhiều loài nấm quen thuộc. Khả năng này dường như chỉ xuất hiện một lần, từ rất sớm trong lịch sử của nhóm, rồi về sau mất đi ở phần lớn các nhánh. Ánh sáng có màu xanh lục, bước sóng khoảng 525 nanômét.\n\nCâu hỏi khó hơn là để làm gì. Suốt một thời gian dài, người ta cho rằng ánh sáng là một thứ phế phẩm, sinh ra khi nấm phân hủy gỗ. Năm 2015, một nhóm nghiên cứu Brazil và Mỹ đã đặt nghi vấn về điều đó. Ở một loài phát sáng rất mạnh, ánh sáng tuân theo đồng hồ sinh học và mạnh nhất vào ban đêm. Phế phẩm thì đâu cần đồng hồ. Vì vậy nhóm đặt trong rừng những cây nấm bằng nhựa trong, một số có đèn xanh bên trong. Bọ cánh cứng, ruồi, ong bắp cày và kiến dính vào nấm có đèn nhiều hơn nấm không đèn.\n\nMột năm sau thì xuất hiện phản ví dụ. Nấm ma ở Úc phát sáng cả ngày lẫn đêm và mọc vào mùa đông, khi có ít côn trùng bay. Các nhà nghiên cứu đặt bẫy dính có và không có nấm phát sáng, tổng cộng 480 giờ. Họ không thấy khác biệt đáng kể. Ở loài này, ánh sáng có thể thật sự chỉ là hiệu ứng phụ.\n\nCả hai nghiên cứu đều có thể đúng. Họ thử những loài khác nhau trong những khu rừng khác nhau, mà tiến hóa thì không buộc phải cho mọi loài nấm cùng một câu trả lời.\n\nLửa cáo còn cho thấy các câu chuyện ra đời như thế nào. Ở Nhật Bản, những đốm sáng bí ẩn trong đêm cũng được gọi là lửa cáo. Một nhà sinh vật học Nhật ngờ rằng nhiều đốm sáng ấy chỉ là người cầm đèn lồng đi đường. Nhưng những cây thông mang tên đèn lồng của rồng thì có thể đã phát sáng thật, vì có loài nấm hại thông với sợi nấm biết phát sáng. Vậy đằng sau một truyền thuyết cũ có thể là một sự nhầm lẫn, mà cũng có thể là một quan sát đúng. Muốn biết thì phải đi xem tận nơi."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1775, bits of glowing wood lit the compass in the submarine Turtle. When it got too cold, the light went out.",
+    "vi": "Năm 1775, những mẩu gỗ phát sáng đã soi la bàn trong tàu ngầm Turtle. Khi trời quá lạnh, ánh sáng tắt mất."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "fungus",
+        "vi": "nấm"
+      },
+      "meaning": {
+        "en": "A living thing that is neither plant nor animal, like a mushroom.",
+        "vi": "Sinh vật không phải thực vật cũng không phải động vật."
+      }
+    },
+    {
+      "term": {
+        "en": "spore",
+        "vi": "bào tử"
+      },
+      "meaning": {
+        "en": "A tiny grain from which a new fungus can grow.",
+        "vi": "Hạt cực nhỏ có thể mọc thành cây nấm mới."
+      }
+    },
+    {
+      "term": {
+        "en": "compass",
+        "vi": "la bàn"
+      },
+      "meaning": {
+        "en": "A tool whose needle points north.",
+        "vi": "Dụng cụ có kim luôn chỉ hướng bắc."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is the light of foxfire like?",
+        "vi": "Ánh sáng của lửa cáo như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "Cold and green",
+          "vi": "Lạnh và có màu xanh"
+        },
+        {
+          "en": "Hot and red",
+          "vi": "Nóng và có màu đỏ"
+        },
+        {
+          "en": "Loud and bright",
+          "vi": "Ồn ào và chói lóa"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The fungus makes a faint green light that doesn't burn anything.",
+        "vi": "Nấm tạo ra ánh sáng xanh mờ, không đốt cháy thứ gì."
+      }
+    },
+    {
+      "question": {
+        "en": "What did glowing wood once light up?",
+        "vi": "Gỗ phát sáng từng được dùng để soi thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "The crown of a queen",
+          "vi": "Vương miện của nữ hoàng"
+        },
+        {
+          "en": "A lighthouse by the sea",
+          "vi": "Ngọn hải đăng bên bờ biển"
+        },
+        {
+          "en": "A compass in a submarine",
+          "vi": "La bàn trong tàu ngầm"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "In the submarine Turtle, it helped to read the compass in the dark.",
+        "vi": "Trong tàu ngầm Turtle, nó giúp đọc la bàn giữa bóng tối."
+      }
+    }
+  ],
+  "related": [
+    "the-zombie-ant-fungus",
+    "why-fireflies-glow",
+    "the-bioluminescent-bay",
+    "how-submarines-dive"
+  ],
+  "sources": [
+    {
+      "title": "Journal of Fungi: Diversity, Distribution, and Evolution of Bioluminescent Fungi (2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11766655/"
+    },
+    {
+      "title": "Current Biology: Circadian control sheds light on fungal bioluminescence (2015)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4382382/"
+    },
+    {
+      "title": "IMA Fungus: Bioluminescence in the ghost fungus does not attract insects (2016)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5159592/"
+    },
+    {
+      "title": "Journal of Fungi: The Luminous Fungi of Japan (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10302135/"
+    },
+    {
+      "title": "The Conversation: Some mushrooms glow in the dark, here's why",
+      "url": "https://theconversation.com/some-mushrooms-glow-in-the-dark-heres-why-39075"
+    },
+    {
+      "title": "Wikipedia: Foxfire",
+      "url": "https://en.wikipedia.org/wiki/Foxfire"
+    },
+    {
+      "title": "Wikipedia: Turtle (submersible)",
+      "url": "https://en.wikipedia.org/wiki/Turtle_(submersible)"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "how-the-greenhouse-effect-works",
+  "category": "nature",
+  "color": "earth",
+  "icon": "🌍",
+  "title": {
+    "en": "How the greenhouse effect works",
+    "vi": "Hiệu ứng nhà kính hoạt động ra sao?"
+  },
+  "hook": {
+    "en": "The Earth wears a blanket that you can breathe.",
+    "vi": "Trái Đất đắp một tấm chăn mà bạn hít thở được."
+  },
+  "search": {
+    "en": [
+      "climate",
+      "global warming",
+      "carbon dioxide",
+      "heat",
+      "atmosphere",
+      "air",
+      "weather"
+    ],
+    "vi": [
+      "khí hậu",
+      "nóng lên toàn cầu",
+      "carbon dioxide",
+      "khí nhà kính",
+      "khí quyển",
+      "thời tiết"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "The round Earth in front of black space, with Asia and Australia, blue sea and white clouds. NASA made it from satellite pictures.",
+      "vi": "Trái Đất tròn giữa không gian đen, thấy châu Á và nước Úc, biển xanh và mây trắng. NASA ghép hình này từ ảnh vệ tinh."
+    },
+    "credit": "NASA / Reto Stöckli",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002130"
+  },
+  "guess": {
+    "question": {
+      "en": "What would the Earth be like if no gas in the air could hold any heat?",
+      "vi": "Trái Đất sẽ ra sao nếu không có chất khí nào trong không khí giữ được nhiệt?"
+    },
+    "choices": [
+      {
+        "en": "Boiling hot all day long",
+        "vi": "Nóng như thiêu suốt cả ngày"
+      },
+      {
+        "en": "Frozen and below zero",
+        "vi": "Đóng băng, dưới 0 độ C"
+      },
+      {
+        "en": "Just the same as it is today",
+        "vi": "Vẫn y như bây giờ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "On average it would be about 18 degrees Celsius below zero. The natural greenhouse effect makes life here possible.",
+      "vi": "Trung bình sẽ là khoảng âm 18 độ C. Hiệu ứng nhà kính tự nhiên giúp Trái Đất có sự sống."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "The sun warms the ground. The ground gives heat back. Some gases in the air hold on to part of it, like a blanket. This is the greenhouse effect. It is good for us! Without it, the Earth would be a ball of ice.\n\nBut the blanket is getting thicker. When people burn coal, oil and gas, more of a gas called carbon dioxide goes into the air. So the Earth is slowly getting warmer.\n\nMany people are working on this. They make power from sun and wind, and they look after forests.",
+      "explorer": "Hold your hand over a stone that has been lying in the sun. You feel warmth, even without touching it. The stone sends out heat rays that you cannot see. The whole Earth does the same.\n\nSunlight passes through the air easily and warms the ground. But the heat rays on their way back meet certain gases, above all water vapor and carbon dioxide. These catch the rays and send part of the heat down again. That is why it is about 15 degrees Celsius on Earth on average, and not 18 below zero.\n\nFor a long time, this was well balanced. Then people began to burn large amounts of coal, oil and gas. That puts extra carbon dioxide into the air, and more heat stays here.\n\nThe cause is known, and so are ways to help: clean electricity, buildings that waste less, and healthy forests. Engineers, farmers and whole cities are at work on it.",
+      "adult": "Nearly all the air around us does nothing for the greenhouse effect. Its main gases, nitrogen and oxygen, simply let heat rays through. The work is done by gases that are quite rare, such as water vapor, carbon dioxide and methane. Their molecules have three or more atoms and can bend and swing in many ways. That is how they take up heat rays and pass them on.\n\nThe name is not quite right. A real greenhouse stays warm mainly because its glass keeps warm air from drifting away. The air around the Earth holds back rays, not wind.\n\nIn 1958, a station on the mountain Mauna Loa in Hawaii began to measure carbon dioxide. Since then the curve has gone up. In November 2026 it stood at 429 parts in a million parts of air. Air bubbles in old ice show that for 800,000 years before the age of industry it never went much above 300. The Earth was about 1.4 degrees warmer in 2025 than at the end of the 19th century. That sounds like little, but this global average changes rain, heat waves and ice.\n\nThe greenhouse effect is sometimes confused with the ozone hole, but that is a different story. Ozone high up protects us from ultraviolet rays.\n\nWhat comes next is not fixed. Every ton of carbon dioxide that is not released counts. Many countries are building solar and wind power. That is a job for grown-ups.",
+      "deep_dive": "In 1856, the American Eunice Foote put two glass cylinders in the sun. One held ordinary air, the other carbon dioxide. The second grew hotter and took much longer to cool. She drew a remarkable conclusion: an atmosphere of that gas would give the Earth a high temperature. A man read her paper aloud at a meeting, and then it was forgotten for a long time. Her test could not show which rays were at work. Three years later, the Irish scientist John Tyndall measured the missing piece: such gases catch invisible heat rays.\n\nIn 1896, the Swede Svante Arrhenius was the first to put a number on it. He calculated how much warmer the Earth would get if the carbon dioxide in the air doubled.\n\nA gas molecule that has taken up a heat ray does not keep it. It passes the energy on to its neighbors, or sends out a new ray in any direction, up or down. Layer by layer, the way to space becomes longer. The heat finally escapes from a height where the air is cold, and cold air radiates weakly. If more gas is added, this height moves up, and the ground has to become warmer until as much goes out as comes in.\n\nWater vapor strengthens the effect. Warmer air can hold more of it, and that brings more warmth. Clouds are harder to grasp, because they cool by day and keep warm by night. They are one main reason why forecasts are given as a range and not as a single number.\n\nWhere does the extra heat go? More than nine tenths of it has gone into the ocean. That slows down the warming on land, but the sea will give it back only over a very long time.\n\nThere is no doubt about the basic idea. It is as well tested as the physics in an oven or a thermometer. What people do with that knowledge is still an open question."
+    },
+    "vi": {
+      "kids": "Mặt Trời sưởi ấm mặt đất. Mặt đất tỏa nhiệt trở lại không khí. Một số chất khí giữ bớt nhiệt ấy lại, như một tấm chăn. Đó là hiệu ứng nhà kính. Nó rất có ích! Không có nó, Trái Đất sẽ là một quả cầu băng.\n\nNhưng tấm chăn đang dày lên. Khi con người đốt than, dầu và khí đốt, có thêm một chất khí tên là carbon dioxide bay vào không khí. Vì thế Trái Đất ấm lên từ từ.\n\nRất nhiều người đang tìm cách giải quyết. Họ làm ra điện từ nắng và gió, và chăm sóc những cánh rừng.",
+      "explorer": "Hãy đưa bàn tay lại gần một hòn đá đã phơi nắng. Bạn cảm thấy hơi ấm, dù không chạm vào. Hòn đá phát ra những tia nhiệt mắt không nhìn thấy. Cả Trái Đất cũng làm như vậy.\n\nÁnh nắng dễ dàng xuyên qua không khí và sưởi ấm mặt đất. Nhưng trên đường quay ra, các tia nhiệt gặp một số chất khí, nhiều nhất là hơi nước và carbon dioxide. Chúng giữ các tia ấy lại rồi gửi một phần nhiệt trở xuống. Nhờ vậy, nhiệt độ trung bình trên Trái Đất là khoảng 15 độ C, chứ không phải âm 18 độ.\n\nSuốt một thời gian dài, mọi thứ cân bằng. Rồi con người bắt đầu đốt rất nhiều than, dầu và khí đốt. Việc đó đưa thêm carbon dioxide vào không khí, và nhiều nhiệt bị giữ lại hơn.\n\nNgười ta đã biết nguyên nhân, và cũng biết những cách khắc phục: điện sạch, nhà cửa ít lãng phí năng lượng hơn, những cánh rừng khỏe mạnh. Các kỹ sư, nông dân và cả những thành phố đang cùng bắt tay vào làm.",
+      "adult": "Gần như toàn bộ không khí quanh ta chẳng góp gì cho hiệu ứng nhà kính. Hai khí chính là nitrogen và oxygen cứ để các tia nhiệt đi qua. Công việc do những chất khí khá hiếm đảm nhận, như hơi nước, carbon dioxide và methane. Phân tử của chúng có từ ba nguyên tử trở lên, có thể uốn và rung theo nhiều cách. Nhờ thế chúng thu nhận tia nhiệt rồi truyền đi tiếp.\n\nNhân tiện, cái tên này không hoàn toàn chính xác. Nhà kính thật giữ được ấm chủ yếu vì lớp kính không cho khí ấm bay đi mất. Còn không khí quanh Trái Đất thì giữ tia nhiệt, chứ không chặn gió.\n\nNăm 1958, một trạm trên núi Mauna Loa ở Hawaii bắt đầu đo carbon dioxide. Từ đó đến nay đường biểu diễn cứ đi lên. Tháng 11 năm 2026, con số là 429 phần trong một triệu phần không khí. Bọt khí trong băng cổ cho thấy suốt 800.000 năm trước thời công nghiệp, con số này chưa từng vượt xa mức 300. Năm 2025, Trái Đất ấm hơn khoảng 1,4 độ so với cuối thế kỷ 19. Nghe thì ít, nhưng đó là trung bình của cả địa cầu, và nó làm thay đổi mưa, các đợt nắng nóng và băng.\n\nĐôi khi người ta nhầm chuyện này với lỗ thủng ozone, nhưng đó là hai chuyện khác nhau. Ozone ở trên cao che cho ta khỏi tia cực tím.\n\nTương lai chưa hề được định sẵn. Mỗi tấn carbon dioxide không thải ra đều có ý nghĩa. Nhiều nước đang xây dựng điện mặt trời và điện gió. Đó là nhiệm vụ của người lớn.",
+      "deep_dive": "Năm 1856, bà Eunice Foote ở Mỹ đặt hai ống thủy tinh ra nắng. Một ống chứa không khí thường, ống kia chứa carbon dioxide. Ống thứ hai nóng hơn và nguội lâu hơn nhiều. Bà rút ra một kết luận đáng chú ý: nếu khí quyển gồm chất khí này, Trái Đất sẽ có nhiệt độ cao. Một người đàn ông đọc bài viết của bà tại một hội nghị, rồi nó bị lãng quên rất lâu. Thí nghiệm của bà chưa cho biết loại tia nào đang tác động. Ba năm sau, nhà khoa học người Ireland John Tyndall đo được điều còn thiếu: những chất khí ấy giữ lại các tia nhiệt vô hình.\n\nNăm 1896, nhà khoa học Thụy Điển Svante Arrhenius là người đầu tiên đưa ra con số. Ông tính xem Trái Đất sẽ ấm lên bao nhiêu nếu lượng carbon dioxide trong không khí tăng gấp đôi.\n\nMột phân tử khí nhận tia nhiệt rồi không giữ nó cho riêng mình. Nó truyền năng lượng cho các phân tử bên cạnh, hoặc phát ra một tia mới theo hướng bất kỳ, lên hay xuống đều được. Qua từng lớp, con đường ra vũ trụ dài thêm. Cuối cùng nhiệt thoát đi từ một độ cao có không khí lạnh, mà không khí lạnh thì phát tia yếu. Nếu thêm khí, độ cao ấy dời lên trên, và mặt đất phải ấm lên cho đến khi lượng nhiệt đi ra lại bằng lượng đi vào.\n\nHơi nước làm hiệu ứng mạnh thêm. Không khí ấm hơn chứa được nhiều hơi nước hơn, và điều đó lại khiến trời ấm hơn. Mây thì khó hiểu hơn, vì ban ngày chúng làm mát, còn ban đêm chúng giữ ấm. Đó là một lý do chính khiến các dự báo được đưa ra dưới dạng một khoảng, chứ không phải một con số duy nhất.\n\nLượng nhiệt dư đi đâu? Hơn chín phần mười đã đi vào đại dương. Nhờ thế đất liền ấm lên chậm hơn, nhưng biển sẽ trả nhiệt lại rất chậm, kéo dài rất lâu.\n\nÝ tưởng cơ bản thì không còn gì phải nghi ngờ. Nó đã được kiểm chứng kỹ như những định luật vật lý trong lò nướng hay nhiệt kế. Còn con người sẽ làm gì với hiểu biết ấy thì vẫn để ngỏ."
+    }
+  },
+  "didYouKnow": {
+    "en": "A woman named Eunice Foote found out in 1856 that carbon dioxide gets very warm in the sun. All she used was glass cylinders and thermometers!",
+    "vi": "Năm 1856, một phụ nữ tên là Eunice Foote phát hiện khí carbon dioxide nóng lên rất nhiều dưới nắng. Bà chỉ dùng ống thủy tinh và nhiệt kế!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "carbon dioxide",
+        "vi": "carbon dioxide"
+      },
+      "meaning": {
+        "en": "A gas made when things burn and when we breathe out.",
+        "vi": "Chất khí sinh ra khi đốt cháy và khi ta thở ra."
+      }
+    },
+    {
+      "term": {
+        "en": "heat ray",
+        "vi": "tia nhiệt"
+      },
+      "meaning": {
+        "en": "Invisible light that you can feel as warmth.",
+        "vi": "Ánh sáng mắt không thấy, nhưng da cảm thấy ấm."
+      }
+    },
+    {
+      "term": {
+        "en": "average",
+        "vi": "trung bình"
+      },
+      "meaning": {
+        "en": "The middle value of many numbers.",
+        "vi": "Giá trị ở giữa, tính từ nhiều con số."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What makes the Earth's blanket of gases thicker?",
+        "vi": "Điều gì làm tấm chăn khí của Trái Đất dày lên?"
+      },
+      "choices": [
+        {
+          "en": "Flying kites in the wind",
+          "vi": "Thả diều khi có gió"
+        },
+        {
+          "en": "Planting trees in the park",
+          "vi": "Trồng cây trong công viên"
+        },
+        {
+          "en": "Burning coal, oil and gas",
+          "vi": "Đốt than, dầu và khí đốt"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Burning them puts more carbon dioxide into the air, and it holds more heat.",
+        "vi": "Khi đốt, có thêm carbon dioxide bay vào không khí, và nó giữ lại nhiều nhiệt hơn."
+      }
+    },
+    {
+      "question": {
+        "en": "What did Eunice Foote put in the sun in 1856?",
+        "vi": "Năm 1856, Eunice Foote đặt thứ gì ra nắng?"
+      },
+      "choices": [
+        {
+          "en": "Glass cylinders filled with gas",
+          "vi": "Ống thủy tinh chứa khí"
+        },
+        {
+          "en": "Blocks of ice from a mountain lake",
+          "vi": "Những tảng băng từ hồ trên núi"
+        },
+        {
+          "en": "Black and white cats",
+          "vi": "Những con mèo đen và trắng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The one with carbon dioxide became the warmest and stayed warm the longest.",
+        "vi": "Ống chứa carbon dioxide nóng nhất và giữ ấm lâu nhất."
+      }
+    }
+  ],
+  "related": [
+    "why-the-ozone-layer-matters",
+    "why-venus-is-the-hottest-planet",
+    "what-ice-cores-remember",
+    "how-sea-level-rises"
+  ],
+  "sources": [
+    {
+      "title": "NASA: What is the greenhouse effect?",
+      "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/"
+    },
+    {
+      "title": "Columbia Climate School: How exactly does carbon dioxide cause global warming?",
+      "url": "https://news.climate.columbia.edu/2021/02/25/carbon-dioxide-cause-global-warming/"
+    },
+    {
+      "title": "NOAA Climate.gov: Eunice Foote, hidden climate science pioneer",
+      "url": "https://www.climate.gov/news-features/features/happy-200th-birthday-eunice-foote-hidden-climate-science-pioneer"
+    },
+    {
+      "title": "NOAA Global Monitoring Laboratory: Trends in carbon dioxide",
+      "url": "https://gml.noaa.gov/ccgg/trends/"
+    },
+    {
+      "title": "World Meteorological Organization: State of the Global Climate 2025",
+      "url": "https://wmo.int/media/press-release/earths-climate-swings-increasingly-out-of-balance"
+    },
+    {
+      "title": "Wikipedia: Greenhouse effect",
+      "url": "https://en.wikipedia.org/wiki/Greenhouse_effect"
+    }
+  ]
+}

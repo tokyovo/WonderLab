@@ -1,0 +1,207 @@
+{
+  "slug": "what-is-an-eclipse-on-other-planets",
+  "category": "space",
+  "color": "space",
+  "icon": "🌘",
+  "title": {
+    "en": "Eclipses on other planets",
+    "vi": "Nhật thực trên hành tinh khác"
+  },
+  "hook": {
+    "en": "On Mars, it can look as if a potato is flying past the Sun.",
+    "vi": "Trên Sao Hỏa, đôi khi trông như có củ khoai tây bay ngang Mặt Trời."
+  },
+  "search": {
+    "en": [
+      "Phobos",
+      "Mars rover",
+      "solar eclipse",
+      "moon shadow",
+      "Jupiter moons",
+      "Charon",
+      "Pluto"
+    ],
+    "vi": [
+      "Phobos",
+      "robot Sao Hỏa",
+      "che Mặt Trời",
+      "bóng mặt trăng",
+      "Sao Mộc",
+      "Charon",
+      "Sao Diêm Vương"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A real photo taken on Mars. A dark, lumpy moon stands in front of the glowing disk of the Sun",
+      "vi": "Ảnh thật chụp trên Sao Hỏa. Một mặt trăng tối, méo mó nằm trước đĩa Mặt Trời sáng rực"
+    },
+    "credit": "NASA/JPL-Caltech/ASU/MSSS/SSI",
+    "license": "Public domain",
+    "sourceUrl": "https://images.nasa.gov/details/PIA25179"
+  },
+  "guess": {
+    "question": {
+      "en": "On Mars, a small moon passes in front of the Sun. How long does this eclipse last?",
+      "vi": "Trên Sao Hỏa, một mặt trăng nhỏ đi ngang trước Mặt Trời. Lần nhật thực này kéo dài bao lâu?"
+    },
+    "choices": [
+      {
+        "en": "About three hours",
+        "vi": "Khoảng ba tiếng"
+      },
+      {
+        "en": "About half a minute",
+        "vi": "Khoảng nửa phút"
+      },
+      {
+        "en": "From morning to evening",
+        "vi": "Từ sáng đến tối"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The moon Phobos is small and very fast. It rushes past the Sun in about 30 seconds.",
+      "vi": "Mặt trăng Phobos nhỏ và bay rất nhanh. Nó vụt qua Mặt Trời trong khoảng 30 giây."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "When a moon passes in front of the Sun, its shadow falls on the planet. That is a solar eclipse. It does not happen only on Earth!\n\nMars has a small moon called Phobos. It is lumpy like a potato. A rover on Mars filmed it passing the Sun. After about 30 seconds, it was over.\n\nOn Venus and Mercury, there is no such eclipse, because they have no moons.\n\nHere on Earth, never look at the Sun without real eclipse glasses, not even for a moment.",
+      "explorer": "Our Moon can cover the Sun completely. Phobos cannot. It is only about 27 kilometers long, about as long as a drive across a big city. It covers only part of the Sun, and a bright rim stays all around it. The picture was taken by the rover Perseverance in 2022. Its camera has a very dark filter, like eclipse glasses.\n\nPhobos is in a hurry: it races around Mars three times a day. That is why you can see such an eclipse somewhere on Mars on most days. Seen from the ground, it even rises in the west and sets in the east.\n\nOn Jupiter, eclipses are part of daily life too. Four of its many moons are so large that they can hide the small, distant Sun completely. Through a telescope, their shadows look like black dots that wander across the clouds.",
+      "adult": "Why do our own eclipses look so special? It is a lucky coincidence. The Sun is about 400 times as wide as the Moon, but it is also about 400 times as far away. So both look almost equally big in the sky. The Moon fits over the Sun like a lid on a pot, and only the fine glow of the Sun's outer layer shines around it.\n\nOn Mars, the moon is too small for that. On Jupiter, it is the other way around: from there, the Sun is only a small dot, and the large moons cover much more than just the Sun. Besides, you could not stand there, because Jupiter has no solid ground.\n\nResearchers do not film the eclipses on Mars just because they are beautiful. The exact second at which Phobos appears shows where it is on its path. If you compare that over many years, you notice that it comes a little closer to Mars every year. In some tens of millions of years, it will crash or break into pieces. How strongly Mars pulls on it also tells us something about the inside of the planet.\n\nIf there is an eclipse where you live, look only through proper eclipse glasses, or watch the shadow through a small hole in a piece of cardboard. Ordinary sunglasses do not protect your eyes.",
+      "deep_dive": "In 2004, the Hubble telescope photographed something rare. Three shadows lay on Jupiter at the same time, those of the moons Io, Ganymede and Callisto. In 2015, it happened again with Io, Europa and Callisto. Anyone floating in the right place among the clouds would have seen an eclipse, and so would someone else thousands of kilometers away, below another moon.\n\nSuch shadows have helped science before. In the 17th century, astronomers watched the moon Io disappear in the shadow of Jupiter again and again. The Danish astronomer Ole Rømer noticed that this sometimes happened a few minutes too early and sometimes too late, depending on how far away Jupiter was. He understood why: light needs time for the journey. From his data, Christiaan Huygens then worked out a first speed for light.\n\nAt the edge of the solar system, the dwarf planet Pluto has a moon called Charon that is half as wide as Pluto itself. The two always show each other the same side. Seen from Earth, they covered each other again and again between 1985 and 1990. After that, it will not happen again for more than a hundred years. It was pure luck, because Charon had only been discovered in 1978. From these eclipses, researchers could work out how big the two are, long before a spacecraft flew there.\n\nAnd on Earth? Our Moon moves almost four centimeters farther away every year. So it looks a tiny bit smaller and smaller. Many hundreds of millions of years from now, it will no longer be able to cover the Sun completely. Then the Earth will have only ring-shaped eclipses, a little like Mars. We live at just the right time to see both kinds."
+    },
+    "vi": {
+      "kids": "Khi một mặt trăng đi ngang trước Mặt Trời, bóng của nó rơi xuống hành tinh. Đó là nhật thực. Chuyện này không chỉ có ở Trái Đất!\n\nSao Hỏa có một mặt trăng nhỏ tên là Phobos. Nó méo mó như củ khoai tây. Một xe robot trên Sao Hỏa đã quay phim lúc nó đi ngang Mặt Trời. Chỉ khoảng 30 giây là xong.\n\nTrên Sao Kim và Sao Thủy thì không có nhật thực như vậy, vì chúng không có mặt trăng.\n\nỞ Trái Đất, đừng bao giờ nhìn Mặt Trời mà không có kính xem nhật thực đúng loại, dù chỉ một thoáng.",
+      "explorer": "Mặt Trăng của chúng ta che kín được Mặt Trời. Phobos thì không. Nó chỉ dài khoảng 27 kilômét, bằng quãng đường đi ngang một thành phố lớn. Nó chỉ che một phần Mặt Trời, còn xung quanh vẫn là một viền sáng. Bức ảnh do robot Perseverance chụp năm 2022. Máy ảnh của nó có kính lọc rất tối, giống như kính xem nhật thực.\n\nPhobos rất vội: mỗi ngày nó lao quanh Sao Hỏa ba vòng. Vì vậy gần như ngày nào cũng có một nơi trên Sao Hỏa thấy nhật thực kiểu này. Nhìn từ mặt đất, nó còn mọc ở phía tây và lặn ở phía đông.\n\nTrên Sao Mộc, nhật thực cũng là chuyện thường ngày. Trong rất nhiều mặt trăng của nó, có bốn cái lớn đến mức che kín được Mặt Trời nhỏ bé ở tít xa. Nhìn qua kính thiên văn, bóng của chúng giống những chấm đen đi lang thang trên mây.",
+      "adult": "Vì sao nhật thực của chúng ta trông đặc biệt đến thế? Đó là một sự trùng hợp may mắn. Mặt Trời rộng gấp khoảng 400 lần Mặt Trăng, nhưng nó cũng ở xa gấp khoảng 400 lần. Vì vậy trên trời, cả hai trông gần như to bằng nhau. Mặt Trăng đậy vừa khít Mặt Trời như cái vung đậy nồi, chỉ còn lớp ánh sáng mỏng manh ngoài cùng của Mặt Trời tỏa ra xung quanh.\n\nTrên Sao Hỏa, mặt trăng quá nhỏ. Trên Sao Mộc thì ngược lại: nhìn từ đó, Mặt Trời chỉ là một chấm nhỏ, và các mặt trăng lớn che được nhiều hơn cả Mặt Trời. Vả lại bạn cũng không đứng ở đó được, vì Sao Mộc không có mặt đất cứng.\n\nCác nhà nghiên cứu quay phim nhật thực trên Sao Hỏa không chỉ vì đẹp. Đúng giây nào Phobos xuất hiện cho biết nó đang ở đâu trên đường bay. So sánh qua nhiều năm, ta nhận ra mỗi năm nó lại gần Sao Hỏa thêm một chút. Vài chục triệu năm nữa, nó sẽ đâm xuống hoặc vỡ thành nhiều mảnh. Sao Hỏa kéo nó mạnh đến đâu cũng cho biết đôi điều về phần bên trong của hành tinh này.\n\nNếu nơi bạn ở có nhật thực, hãy chỉ nhìn qua kính xem nhật thực đúng loại, hoặc xem bóng của nó qua một lỗ nhỏ trên tấm bìa. Kính râm thường không bảo vệ được mắt bạn.",
+      "deep_dive": "Năm 2004, kính thiên văn Hubble chụp được một cảnh hiếm. Cùng một lúc có ba cái bóng trên Sao Mộc, của các mặt trăng Io, Ganymede và Callisto. Năm 2015, chuyện đó lại xảy ra với Io, Europa và Callisto. Ai lơ lửng đúng chỗ giữa những đám mây sẽ thấy một lần nhật thực, và một người khác cách đó hàng nghìn kilômét, ở dưới một mặt trăng khác, cũng vậy.\n\nNhững cái bóng như thế đã từng giúp khoa học. Vào thế kỷ 17, các nhà thiên văn nhiều lần quan sát mặt trăng Io biến mất trong bóng của Sao Mộc. Nhà thiên văn Đan Mạch Ole Rømer nhận ra chuyện đó có lúc đến sớm vài phút, có lúc lại muộn, tùy theo Sao Mộc ở xa đến đâu. Ông hiểu ra lý do: ánh sáng cần thời gian để đi. Từ số liệu của ông, Christiaan Huygens tính ra con số đầu tiên cho tốc độ ánh sáng.\n\nỞ rìa hệ Mặt Trời, hành tinh lùn Pluto, tức Sao Diêm Vương, có một mặt trăng tên là Charon, rộng bằng nửa Pluto. Hai bên lúc nào cũng quay cùng một mặt về phía nhau. Nhìn từ Trái Đất, chúng che nhau hết lần này đến lần khác trong những năm 1985 đến 1990. Sau đó phải hơn một trăm năm nữa mới có lại. Đó là một sự may mắn, vì Charon mới được tìm ra năm 1978. Nhờ những lần che nhau ấy, các nhà nghiên cứu tính được kích thước của cả hai, rất lâu trước khi có tàu vũ trụ bay đến.\n\nCòn ở Trái Đất? Mỗi năm, Mặt Trăng của chúng ta rời xa thêm gần bốn xentimét. Vì thế nó trông nhỏ dần đi từng chút xíu. Nhiều trăm triệu năm nữa, nó sẽ không còn che kín được Mặt Trời. Khi ấy Trái Đất chỉ còn nhật thực hình chiếc nhẫn, hơi giống trên Sao Hỏa. Chúng ta đang sống đúng lúc để thấy được cả hai loại."
+    }
+  },
+  "didYouKnow": {
+    "en": "Sometimes the shadows of three moons fall on Jupiter at the same time. The Hubble telescope has photographed it.",
+    "vi": "Đôi khi bóng của ba mặt trăng cùng lúc rơi xuống Sao Mộc. Kính thiên văn Hubble đã chụp được cảnh đó."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "solar eclipse",
+        "vi": "nhật thực"
+      },
+      "meaning": {
+        "en": "When a moon passes in front of the Sun and hides it or part of it.",
+        "vi": "Khi một mặt trăng đi ngang trước Mặt Trời và che nó hoặc một phần của nó."
+      }
+    },
+    {
+      "term": {
+        "en": "rover",
+        "vi": "xe robot"
+      },
+      "meaning": {
+        "en": "A robot on wheels that explores another world.",
+        "vi": "Robot có bánh xe, đi khám phá một thế giới khác."
+      }
+    },
+    {
+      "term": {
+        "en": "dwarf planet",
+        "vi": "hành tinh lùn"
+      },
+      "meaning": {
+        "en": "A round world around the Sun that shares its path with others.",
+        "vi": "Một thế giới tròn quay quanh Mặt Trời, trên đường bay còn có nhiều vật khác."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why is there no such eclipse on Venus?",
+        "vi": "Vì sao trên Sao Kim không có nhật thực như vậy?"
+      },
+      "choices": [
+        {
+          "en": "It has no moon",
+          "vi": "Nó không có mặt trăng"
+        },
+        {
+          "en": "It is too close to Mars",
+          "vi": "Nó ở quá gần Sao Hỏa"
+        },
+        {
+          "en": "The Sun never shines there",
+          "vi": "Mặt Trời không chiếu đến đó"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Without a moon, nothing large passes in front of the Sun.",
+        "vi": "Không có mặt trăng thì chẳng có gì lớn đi ngang trước Mặt Trời."
+      }
+    },
+    {
+      "question": {
+        "en": "What did the Hubble telescope photograph on Jupiter?",
+        "vi": "Kính thiên văn Hubble đã chụp được gì trên Sao Mộc?"
+      },
+      "choices": [
+        {
+          "en": "A rover with a flat tire",
+          "vi": "Một xe robot bị xẹp lốp"
+        },
+        {
+          "en": "A city with bright lights",
+          "vi": "Một thành phố sáng đèn"
+        },
+        {
+          "en": "Three moon shadows at once",
+          "vi": "Bóng của ba mặt trăng"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "They looked like black dots on the clouds.",
+        "vi": "Chúng trông như những chấm đen trên mây."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-solar-eclipse",
+    "the-moons-of-mars",
+    "who-was-galileo",
+    "what-is-a-solar-day"
+  ],
+  "sources": [
+    {
+      "title": "NASA: Perseverance sees a solar eclipse on Mars",
+      "url": "https://science.nasa.gov/resource/perseverance-rover-sees-solar-eclipse-on-mars/"
+    },
+    {
+      "title": "NASA: Phobos",
+      "url": "https://science.nasa.gov/mars/moons/phobos/"
+    },
+    {
+      "title": "HubbleSite: Rare triple eclipse on Jupiter",
+      "url": "https://hubblesite.org/contents/news-releases/2004/news-2004-30.html"
+    },
+    {
+      "title": "NASA Space Place: How many moons?",
+      "url": "https://spaceplace.nasa.gov/how-many-moons/en/"
+    },
+    {
+      "title": "Wikipedia: Transit of Phobos from Mars",
+      "url": "https://en.wikipedia.org/wiki/Transit_of_Phobos_from_Mars"
+    },
+    {
+      "title": "Wikipedia: Solar eclipses on Jupiter",
+      "url": "https://en.wikipedia.org/wiki/Solar_eclipses_on_Jupiter"
+    },
+    {
+      "title": "Wikipedia: Solar eclipse",
+      "url": "https://en.wikipedia.org/wiki/Solar_eclipse"
+    }
+  ]
+}

@@ -31,14 +31,11 @@
     ]
   },
   "picture": {
-    "kind": "photo",
+    "kind": "drawing",
     "alt": {
-      "en": "Seen from the space station at night: thin red sprites glow above a storm cloud lit white and blue by lightning",
-      "vi": "Nhìn từ trạm vũ trụ vào ban đêm: những tinh linh đỏ mảnh mai lóe lên phía trên đám mây dông được chớp rọi sáng trắng xanh"
-    },
-    "credit": "NASA/Matthew Dominick",
-    "license": "Public domain",
-    "sourceUrl": "https://images.nasa.gov/details/iss071e170351"
+      "en": "Drawing: three red sprites that look like jellyfish glow in the night sky above a storm cloud, while lightning flashes below it",
+      "vi": "Hình vẽ: ba tinh linh đỏ trông như con sứa phát sáng trên trời đêm, phía trên đám mây dông, còn bên dưới mây có tia chớp"
+    }
   },
   "guess": {
     "question": {
@@ -168,10 +165,10 @@
     }
   ],
   "related": [
-    "how-lightning-forms",
+    "the-lightning-that-returns-almost-every-night",
     "what-is-st-elmos-fire",
-    "aurora-lights",
-    "the-lightning-that-returns-almost-every-night"
+    "how-lightning-forms",
+    "what-is-ball-lightning"
   ],
   "sources": [
     {

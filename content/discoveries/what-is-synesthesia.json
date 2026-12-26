@@ -1,0 +1,208 @@
+{
+  "slug": "what-is-synesthesia",
+  "category": "human_body",
+  "color": "berry",
+  "icon": "🎨",
+  "title": {
+    "en": "What is synesthesia?",
+    "vi": "Cảm giác kèm là gì?"
+  },
+  "hook": {
+    "en": "For a few people, words have a taste. “Basketball” can taste like waffles!",
+    "vi": "Với một số ít người, từ ngữ có vị. Từ “bóng rổ” có thể có vị bánh quế!"
+  },
+  "search": {
+    "en": [
+      "senses",
+      "colored letters",
+      "tasting words",
+      "seeing sounds",
+      "mixed senses",
+      "brain",
+      "music colors"
+    ],
+    "vi": [
+      "giác quan",
+      "chữ có màu",
+      "nếm từ ngữ",
+      "nhìn thấy âm thanh",
+      "bộ não",
+      "màu của nhạc",
+      "năm giác quan"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a smiling child. Beside the child float the letters A to D and the numbers 1 to 4, each in its own color",
+      "vi": "Hình vẽ một bạn nhỏ mỉm cười. Bên cạnh là các chữ cái A đến D và các số 1 đến 4, mỗi cái một màu"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In some people, one sense sets off a second one. About how many of 100 people have this?",
+      "vi": "Ở một số người, giác quan này kéo theo cảm giác khác. Trong 100 người có khoảng mấy người như thế?"
+    },
+    "choices": [
+      {
+        "en": "Nobody, it is a fairy tale",
+        "vi": "Không ai, chuyện cổ tích thôi"
+      },
+      {
+        "en": "About 4 of them",
+        "vi": "Khoảng 4 người"
+      },
+      {
+        "en": "About 50 of them",
+        "vi": "Khoảng 50 người"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Researchers tested 500 people in Scotland and found about 4 in every 100.",
+      "vi": "Các nhà nghiên cứu kiểm tra 500 người ở Scotland và thấy cứ 100 người có khoảng 4 người."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "What color is the letter A? For most people it has none. But some say at once: “Red, of course!”\n\nThese people have synesthesia. For them, one thing sets off another. They see a letter and sense a color with it. Others hear music and see colors. A few even taste words!\n\nAbout 4 in 100 people have something like this. It is not an illness. Everyone has their own colors. For one person the N is turquoise, for another it is brown.\n\nMany of them think that everybody feels this way!",
+      "explorer": "Your senses normally work as a team, but each has its own job. The ears bring sounds, and the eyes bring colors. With synesthesia, one of them sets off something extra, all by itself. You cannot simply switch it off.\n\nThere are many kinds. For some people the days of the week have colors, so that Tuesday is perhaps yellow. Others see letters or numbers in color. Very few taste something when they hear a word. For one person in a study, the word “society” tasted like fried onion.\n\nHow do you know that somebody is not making it up? Researchers ask about many letters or words, and months later they ask again. People with synesthesia give nearly the same answers. People who have only thought something up mix up much more.\n\nIt is not an illness. The physicist Richard Feynman saw the letters in his formulas in color, and among musicians it is more common than among other people.",
+      "adult": "“Your name is green.” Anyone who hears that from a child may smile and think of a lively imagination. Perhaps there is more behind it. In synesthesia, one impression automatically sets off a second: a letter has a color, a sound has a shape, or a word has a taste.\n\nFor a long time this was thought to be extremely rare. Then researchers in Scotland tested 500 people who had not volunteered because of it. About 4 in 100 had some form of it. Colored days of the week were the most common. Women and men were affected about equally often.\n\nIt is not an illness, and many people who have it would not want to be without it. On average, they even do somewhat better in tests of long-term memory. However, if someone suddenly begins to sense such things as an adult, they should see a doctor, because it can occasionally be a sign of something in the brain.\n\nThe tendency runs partly in families, as a study of twins indicates. But life decides the details. Among more than 6,500 English speakers with colored letters, at least 6 percent had many of the colors of a well-known set of toy letters for the fridge. Those born well before the toy existed did not have them.\n\nIf your child talks about colored numbers, you can simply ask with curiosity: “And what color is the seven?”",
+      "deep_dive": "Does a child come into the world with colored letters? Hardly, since letters must first be learned. That makes synesthesia so interesting: it lies between what is inborn and what is experienced.\n\nBritish researchers tested more than 600 schoolchildren and followed them for years. In those with colored letters, only about a third of the letters and digits had a fixed color at the age of 6 to 7. At 10 to 11 it was 71 percent. The colors settled slowly, a little like vocabulary. In a few children the synesthesia disappeared again.\n\nWhere do the colors come from? Partly from language. A comparison of seven languages found traces of meaning: D may turn brown because dogs are brown and “dog” begins with D. Y tends toward yellow. How strong such influences are depends on the language. And then there are the toy letters, which left their colors behind in hundreds of people.\n\nWhat happens in the brain is less clear than many articles make it sound. One often reads that neighboring areas are “cross-wired”. But in 2015, two French researchers went through the brain scans published until then. Most of the differences reported did not hold up for them, because too few people had been examined or the calculations were weak. They suggested thinking of synesthesia as a special kind of childhood memory. A larger study in 2024, on the other hand, did find clear differences in the structure and connections of the brain. The question is still open.\n\nOne thing is certain: two people can look at the same page and experience something different. Usually we do not even notice, because nobody asks. Many people with synesthesia only discover by chance that others see just black letters."
+    },
+    "vi": {
+      "kids": "Chữ A màu gì? Với đa số chúng ta, nó chẳng có màu nào cả. Nhưng có người trả lời ngay: “Màu đỏ chứ gì nữa!”\n\nNhững người ấy có cảm giác kèm. Ở họ, điều này kéo theo điều kia. Họ nhìn một chữ cái và cảm thấy luôn cả màu. Người khác nghe nhạc thì thấy màu sắc. Một số ít còn nếm được cả từ ngữ!\n\nCứ 100 người thì có khoảng 4 người như vậy. Đây không phải là bệnh. Mỗi người có màu của riêng mình. Với người này chữ N màu ngọc lam, với người kia nó lại màu nâu.\n\nNhiều người trong số họ suốt một thời gian dài cứ tưởng ai cũng cảm thấy như mình!",
+      "explorer": "Bình thường các giác quan của bạn làm việc như một đội, nhưng mỗi giác quan có nhiệm vụ riêng. Tai đem về âm thanh, mắt đem về màu sắc. Ở người có cảm giác kèm, một giác quan tự động đem theo thêm một thứ nữa. Họ không thể cứ thế mà tắt nó đi.\n\nCó rất nhiều kiểu. Với một số người, các ngày trong tuần có màu, chẳng hạn thứ Ba màu vàng. Người khác thấy chữ cái hay con số có màu. Rất ít người cảm thấy vị gì đó khi nghe một từ. Với một người trong nghiên cứu, từ “xã hội” trong tiếng Anh có vị hành rán.\n\nLàm sao biết ai đó không bịa ra? Các nhà nghiên cứu hỏi về nhiều chữ cái hoặc từ ngữ, rồi vài tháng sau hỏi lại. Người có cảm giác kèm trả lời gần như y hệt. Còn người chỉ nghĩ ra cho có thì nhầm lẫn nhiều hơn hẳn.\n\nĐây không phải là bệnh. Nhà vật lý Richard Feynman nhìn thấy các chữ trong công thức của mình có màu, và ở giới nhạc sĩ, hiện tượng này phổ biến hơn so với những người khác.",
+      "adult": "“Tên mẹ màu xanh lá.” Nghe con nói vậy, có lẽ bạn sẽ mỉm cười và nghĩ con giàu trí tưởng tượng. Nhưng biết đâu còn có điều gì hơn thế. Ở người có cảm giác kèm, một ấn tượng tự động gợi ra ấn tượng thứ hai: chữ cái có màu, âm thanh có hình dạng, hoặc từ ngữ có vị.\n\nSuốt một thời gian dài, người ta cho rằng hiện tượng này cực kỳ hiếm. Rồi các nhà nghiên cứu ở Scotland kiểm tra 500 người, mà không ai trong số đó đăng ký vì có cảm giác kèm. Khoảng 4 trong 100 người có một dạng nào đó. Phổ biến nhất là các ngày trong tuần có màu. Tỉ lệ ở nữ và nam gần như nhau.\n\nĐây không phải là bệnh, và nhiều người có nó không hề muốn mất nó. Trung bình họ còn làm tốt hơn một chút trong các bài kiểm tra trí nhớ dài hạn. Tuy vậy, nếu một người lớn bỗng dưng bắt đầu có những cảm giác như thế thì nên đi khám, vì đôi khi đó là dấu hiệu của một vấn đề trong não.\n\nThiên hướng này phần nào có tính gia đình, như một nghiên cứu về các cặp sinh đôi cho thấy. Nhưng chi tiết thì do cuộc sống quyết định. Trong hơn 6.500 người nói tiếng Anh nhìn chữ có màu, ít nhất 6 phần trăm có nhiều màu trùng với một bộ chữ đồ chơi nổi tiếng gắn tủ lạnh. Những người sinh ra từ lâu trước khi có món đồ chơi ấy thì không như vậy.\n\nNếu con bạn kể về những con số có màu, bạn cứ tò mò hỏi: “Thế số bảy màu gì hả con?”",
+      "deep_dive": "Có đứa trẻ nào sinh ra đã thấy chữ cái có màu không? Khó mà có, vì chữ thì phải học mới biết. Chính điều đó làm cho cảm giác kèm thú vị: nó nằm giữa cái bẩm sinh và cái có được nhờ trải nghiệm.\n\nCác nhà nghiên cứu Anh kiểm tra hơn 600 học sinh nhỏ tuổi và theo dõi trong nhiều năm. Ở những em thấy chữ có màu, lúc 6 đến 7 tuổi chỉ khoảng một phần ba số chữ cái và chữ số có màu cố định. Lúc 10 đến 11 tuổi, con số ấy là 71 phần trăm. Màu sắc ổn định dần dần, hơi giống như vốn từ vựng. Ở một vài em, cảm giác kèm lại biến mất.\n\nMàu sắc từ đâu mà có? Một phần từ ngôn ngữ. Khi so sánh bảy ngôn ngữ, người ta tìm thấy dấu vết của ý nghĩa: trong tiếng Anh, chữ D có thể thành màu nâu vì con chó, “dog”, bắt đầu bằng D và chó thì màu nâu. Chữ Y hay ngả sang màu vàng, “yellow”. Ảnh hưởng ấy mạnh đến đâu thì tùy từng ngôn ngữ. Rồi còn bộ chữ đồ chơi đã để lại màu của nó trong đầu hàng trăm người.\n\nChuyện gì xảy ra trong não thì chưa rõ như nhiều bài báo vẫn viết. Ta hay đọc thấy rằng các vùng cạnh nhau bị “nối chéo dây”. Nhưng năm 2015, hai nhà nghiên cứu Pháp xem lại các ảnh chụp não đã công bố đến lúc đó. Theo họ, phần lớn những khác biệt được báo cáo không đứng vững, vì số người được kiểm tra quá ít hoặc cách tính toán còn yếu. Họ đề nghị coi cảm giác kèm như một kiểu ký ức tuổi thơ đặc biệt. Ngược lại, một nghiên cứu lớn hơn năm 2024 lại tìm thấy khác biệt rõ rệt trong cấu trúc và các mối nối của não. Câu hỏi vẫn còn bỏ ngỏ.\n\nCó một điều chắc chắn: hai người có thể nhìn cùng một trang sách mà trải nghiệm khác nhau. Thường thì ta chẳng hề nhận ra, vì không ai hỏi. Nhiều người có cảm giác kèm chỉ tình cờ mới biết rằng người khác chỉ thấy những chữ màu đen."
+    }
+  },
+  "didYouKnow": {
+    "en": "Some people born after colorful toy letters came out still see many letters in those very colors!",
+    "vi": "Có những người sinh ra sau khi bộ chữ đồ chơi nhiều màu ra đời, lớn lên vẫn thấy nhiều chữ cái mang đúng những màu ấy!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "synesthesia",
+        "vi": "cảm giác kèm"
+      },
+      "meaning": {
+        "en": "When one impression sets off a second one by itself.",
+        "vi": "Khi một cảm nhận tự động kéo theo một cảm nhận khác."
+      }
+    },
+    {
+      "term": {
+        "en": "sense",
+        "vi": "giác quan"
+      },
+      "meaning": {
+        "en": "Sight, hearing, smell, taste, and touch are senses.",
+        "vi": "Nhìn, nghe, ngửi, nếm và chạm là các giác quan."
+      }
+    },
+    {
+      "term": {
+        "en": "turquoise",
+        "vi": "màu ngọc lam"
+      },
+      "meaning": {
+        "en": "A color between blue and green.",
+        "vi": "Màu nằm giữa xanh dương và xanh lá."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What can happen when a person with synesthesia sees a letter?",
+        "vi": "Khi người có cảm giác kèm nhìn một chữ cái, điều gì có thể xảy ra?"
+      },
+      "choices": [
+        {
+          "en": "The letter starts to move away",
+          "vi": "Chữ cái bắt đầu chạy mất"
+        },
+        {
+          "en": "They forget how to read",
+          "vi": "Họ quên mất cách đọc"
+        },
+        {
+          "en": "They sense a color with it",
+          "vi": "Họ thấy kèm một màu"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The letter brings a color along, all by itself.",
+        "vi": "Chữ cái tự động kéo theo một màu."
+      }
+    },
+    {
+      "question": {
+        "en": "What is true about synesthesia?",
+        "vi": "Điều nào đúng về cảm giác kèm?"
+      },
+      "choices": [
+        {
+          "en": "It is not an illness",
+          "vi": "Nó không phải là bệnh"
+        },
+        {
+          "en": "You catch it from cats",
+          "vi": "Nó lây từ mèo sang người"
+        },
+        {
+          "en": "It comes only at night",
+          "vi": "Nó chỉ có vào ban đêm"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Some people simply sense a little more. Many think for a long time that everybody does.",
+        "vi": "Có người chỉ đơn giản là cảm nhận nhiều hơn một chút. Nhiều người cứ tưởng ai cũng vậy."
+      }
+    }
+  ],
+  "related": [
+    "how-music-makes-sound",
+    "why-some-people-see-colors-differently",
+    "how-you-taste-food",
+    "what-is-face-blindness"
+  ],
+  "sources": [
+    {
+      "title": "Perception: The prevalence of atypical cross-modal experiences",
+      "url": "https://doi.org/10.1068/p5469"
+    },
+    {
+      "title": "Cleveland Clinic: Synesthesia",
+      "url": "https://my.clevelandclinic.org/health/symptoms/24995-synesthesia"
+    },
+    {
+      "title": "Frontiers in Human Neuroscience: Synesthesia in childhood",
+      "url": "https://doi.org/10.3389/fnhum.2013.00603"
+    },
+    {
+      "title": "PLOS ONE: Learned letter colors in a large sample",
+      "url": "https://doi.org/10.1371/journal.pone.0118996"
+    },
+    {
+      "title": "Behavior Research Methods: Test of tasting words",
+      "url": "https://doi.org/10.3758/s13428-019-01250-0"
+    },
+    {
+      "title": "Consciousness and Cognition: Letter colors in seven languages",
+      "url": "https://doi.org/10.1016/j.concog.2021.103192"
+    },
+    {
+      "title": "Frontiers in Human Neuroscience: A critical review of brain scans",
+      "url": "https://doi.org/10.3389/fnhum.2015.00103"
+    },
+    {
+      "title": "Wikipedia: Synesthesia",
+      "url": "https://en.wikipedia.org/wiki/Synesthesia"
+    }
+  ]
+}

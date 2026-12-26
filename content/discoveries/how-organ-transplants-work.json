@@ -1,0 +1,208 @@
+{
+  "slug": "how-organ-transplants-work",
+  "category": "human_body",
+  "color": "forest",
+  "icon": "💚",
+  "title": {
+    "en": "How do organ transplants work?",
+    "vi": "Ghép tạng diễn ra thế nào?"
+  },
+  "hook": {
+    "en": "In 1954, one twin helped the other in a way that nobody had managed before!",
+    "vi": "Năm 1954, một người đã giúp anh em sinh đôi của mình theo cách chưa ai từng làm được!"
+  },
+  "search": {
+    "en": [
+      "organ donation",
+      "kidney",
+      "heart transplant",
+      "donor",
+      "surgery",
+      "immune system",
+      "new liver"
+    ],
+    "vi": [
+      "hiến tạng",
+      "quả thận",
+      "ghép tim",
+      "người hiến",
+      "phẫu thuật",
+      "hệ miễn dịch",
+      "ghép gan"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of two people holding hands. In a window on one belly you can see two small pale kidneys and, lower down, a third red one",
+      "vi": "Hình vẽ hai người nắm tay nhau. Ô cửa sổ trên bụng một người cho thấy hai quả thận nhỏ nhợt màu và bên dưới là quả thận thứ ba màu đỏ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Someone gets a new kidney. What usually happens to the two old ones?",
+      "vi": "Một người được ghép quả thận mới. Hai quả thận cũ thường ra sao?"
+    },
+    "choices": [
+      {
+        "en": "They stay in the body",
+        "vi": "Chúng ở lại trong cơ thể"
+      },
+      {
+        "en": "They go to a museum",
+        "vi": "Chúng vào viện bảo tàng"
+      },
+      {
+        "en": "They turn into muscle",
+        "vi": "Chúng biến thành cơ bắp"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "The new one gets a place lower down in the belly. So some people have three kidneys!",
+      "vi": "Quả mới nằm thấp hơn ở trong bụng. Vậy là có người mang ba quả thận!"
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your kidneys clean your blood. If they become too weak, a kidney from another person can help.\n\nSometimes a sister, a father, or a friend gives one, because one healthy kidney is enough. Sometimes it comes from someone who has died and wanted to help. It is a very big gift.\n\nDoctors place the new kidney in the belly while the patient is fast asleep. The old ones usually stay where they are.\n\nAfter that, the person takes medicine every day. It tells the body's defenses: “Leave this kidney alone. It is a friend!”",
+      "explorer": "When an organ no longer works, doctors can sometimes replace it. Most often this is a kidney. The liver, the heart, and the lungs can be transplanted as well.\n\nThe new kidney is not put where the old ones are. It is placed lower down in the belly, and surgeons connect it to blood vessels and the bladder. Often it starts working at once, and sometimes it takes days or weeks.\n\nThe harder part comes afterward. Your immune system checks every cell: does it belong to me? A strange kidney looks like an intruder. That is why the person takes medicine every day that calms the defenses.\n\nIn 1954, doctors in Boston avoided this problem. Ronald Herrick gave a kidney to his identical twin Richard. The brothers were so much alike that Richard's body accepted it.\n\nIn 2024, about 174,000 organs were transplanted around the world. Behind each one stands somebody who gave it.",
+      "adult": "An organ transplant begins with a decision that somebody else has made. Some give a kidney or a part of their liver during their lifetime. Others said that they wanted to help after their death, or their families agreed to it in the hardest of hours.\n\nFor the kidney, the operation takes about four to six hours. The surgeons join artery, vein, and ureter. The person's own kidneys usually stay in the body, since taking them out would only make the operation riskier.\n\nOn average, a new kidney works for about 12 to 20 years if it came from a living donor, and for about 8 to 12 if the donor had died. Some people receive a second one later. All of them need medicine every day so that the immune system does not attack the organ. It also makes them more open to infections.\n\nAnd those who give? In Switzerland, 1,863 donors were followed for a median of 12 years. On average, their remaining kidney stayed stable. Three of them later needed dialysis themselves. So the risk is small, but not zero, and donors are examined carefully beforehand.\n\nWorldwide, a record of about 174,000 organs were transplanted in 2024. Still, there are far too few. Rules about donation differ from country to country. Whatever you decide for yourself, it helps your family if you tell them.",
+      "deep_dive": "On December 23, 1954, the surgeon Joseph Murray and his colleagues placed one of Ronald Herrick's kidneys in his twin brother Richard. The technique was not the real riddle. Surgeons had been able to join blood vessels for decades. The riddle was why transplanted organs failed again and again after a while.\n\nThe answer sits on the surface of the cells. There, proteins show which body a cell belongs to. They are called HLA, and they differ between almost all people. Defense cells recognize foreign ones and attack. Identical twins have the same ones. For everyone else, medicine had to be found that holds the defenses back without switching them off. Murray received the Nobel Prize for his part in this in 1990.\n\nToday transplant teams compare tissue and blood beforehand. If a willing donor does not match, there can be an exchange: your sister gives to a stranger, and that stranger's husband gives to you. In the United States, one such chain linked 70 people and 35 kidneys.\n\nThe medicines remain a burden. That is why researchers are testing whether blood stem cells from the same donor can teach the defenses to accept the new kidney. In a trial published in 2025, 20 people got both from a closely matching brother or sister. Fifteen of them managed without the medicine for more than two years. This is not yet a standard treatment.\n\nOthers are looking for new sources. In 2025, a man in the United States received a pig kidney in which 69 changes had been made to the genes. It worked for 271 days and then had to be taken out. In January 2026 he received a human kidney. So animal organs are a hope, but for now not a solution.\n\nFor most people who are waiting, everything still depends on another human being."
+    },
+    "vi": {
+      "kids": "Thận của bạn làm sạch máu. Nếu chúng quá yếu, một quả thận từ người khác có thể giúp.\n\nCó khi chị gái, bố hoặc một người bạn cho đi một quả, vì chỉ cần một quả thận khỏe là đủ. Có khi quả thận đến từ một người đã mất và từng mong được giúp người khác. Đó là một món quà rất lớn.\n\nBác sĩ đặt quả thận mới vào bụng trong lúc người bệnh ngủ thật say. Những quả cũ thường vẫn ở nguyên chỗ.\n\nSau đó người ấy uống thuốc mỗi ngày. Thuốc nhắn với đội bảo vệ của cơ thể: “Hãy để yên quả thận này. Bạn mình đấy!”",
+      "explorer": "Khi một cơ quan không còn hoạt động, đôi khi bác sĩ có thể thay nó. Thường gặp nhất là thận. Gan, tim và phổi cũng có thể ghép được.\n\nQuả thận mới không nằm ở chỗ của những quả cũ. Nó được đặt thấp hơn ở trong bụng, và bác sĩ phẫu thuật nối nó với mạch máu và bàng quang. Nhiều khi nó làm việc ngay, cũng có khi phải mất vài ngày hoặc vài tuần.\n\nPhần khó hơn đến sau đó. Hệ miễn dịch của bạn kiểm tra từng tế bào: có phải người nhà không? Một quả thận lạ trông như kẻ đột nhập. Vì vậy người được ghép phải uống thuốc mỗi ngày để làm dịu đội bảo vệ.\n\nNăm 1954, các bác sĩ ở Boston đã tránh được khó khăn này. Ronald Herrick cho Richard, người anh em sinh đôi cùng trứng, một quả thận. Hai người giống nhau đến mức cơ thể Richard chấp nhận nó.\n\nNăm 2024, khoảng 174.000 cơ quan đã được ghép trên khắp thế giới. Đằng sau mỗi cơ quan là một người đã cho đi.",
+      "adult": "Một ca ghép tạng bắt đầu từ quyết định của một người khác. Có người cho đi một quả thận hoặc một phần gan khi còn sống. Có người từng nói rằng mình muốn giúp đỡ sau khi qua đời, hoặc gia đình họ đã đồng ý trong giờ phút khó khăn nhất.\n\nVới thận, ca mổ kéo dài khoảng bốn đến sáu giờ. Bác sĩ nối động mạch, tĩnh mạch và niệu quản. Thận của chính người bệnh thường được để lại trong cơ thể, vì lấy ra chỉ khiến ca mổ thêm rủi ro.\n\nQuả thận từ người hiến còn sống trung bình dùng được khoảng 12 đến 20 năm, từ người đã mất khoảng 8 đến 12 năm. Một số người về sau được ghép quả thứ hai. Tất cả đều cần uống thuốc mỗi ngày để hệ miễn dịch không tấn công cơ quan ấy. Thuốc cũng khiến họ dễ bị nhiễm trùng hơn.\n\nCòn những người cho đi thì sao? Ở Thụy Sĩ, 1.863 người hiến được theo dõi với thời gian trung vị là 12 năm. Tính trung bình, quả thận còn lại của họ vẫn ổn định. Ba người trong số đó về sau phải chạy thận. Vậy rủi ro là nhỏ nhưng không phải bằng không, và người hiến luôn được khám kỹ từ trước.\n\nTrên toàn thế giới, năm 2024 có khoảng 174.000 cơ quan được ghép, một con số kỷ lục. Dù vậy vẫn còn thiếu rất nhiều. Quy định về hiến tạng mỗi nước một khác. Dù bạn quyết định thế nào cho bản thân, hãy nói với gia đình, điều đó sẽ giúp họ.",
+      "deep_dive": "Ngày 23 tháng 12 năm 1954, bác sĩ phẫu thuật Joseph Murray và các đồng nghiệp đặt một quả thận của Ronald Herrick vào cơ thể người anh em sinh đôi Richard. Kỹ thuật mổ không phải là câu đố thật sự. Từ nhiều thập kỷ trước, bác sĩ đã biết nối mạch máu. Câu đố là vì sao các cơ quan được ghép cứ hỏng sau một thời gian.\n\nCâu trả lời nằm trên bề mặt tế bào. Ở đó có những protein cho biết tế bào thuộc về cơ thể nào. Chúng được gọi là HLA và khác nhau ở hầu hết mọi người. Tế bào bảo vệ nhận ra những protein lạ và tấn công. Anh em sinh đôi cùng trứng có protein giống nhau. Với tất cả những người khác, người ta phải tìm ra thuốc kìm được đội bảo vệ mà không tắt hẳn nó. Murray nhận giải Nobel năm 1990 nhờ phần đóng góp của mình.\n\nNgày nay các nhóm ghép tạng so sánh mô và máu từ trước. Nếu người muốn hiến không phù hợp với người nhận thì có thể trao đổi: chị bạn hiến cho một người lạ, còn chồng của người lạ ấy hiến cho bạn. Ở Hoa Kỳ, một chuỗi như thế đã nối 70 người với 35 quả thận.\n\nThuốc vẫn là một gánh nặng. Vì vậy các nhà nghiên cứu đang thử xem tế bào gốc tạo máu của chính người hiến có thể dạy đội bảo vệ chấp nhận quả thận mới hay không. Trong một thử nghiệm công bố năm 2025, 20 người nhận cả hai thứ từ anh chị em ruột rất tương hợp. Mười lăm người trong số đó sống không cần thuốc hơn hai năm. Đây chưa phải là cách điều trị thông thường.\n\nNhững nhóm khác tìm kiếm nguồn mới. Năm 2025, một người đàn ông ở Hoa Kỳ được ghép thận lợn đã qua 69 chỉnh sửa gen. Quả thận hoạt động 271 ngày rồi phải lấy ra. Tháng 1 năm 2026, ông được ghép một quả thận người. Vậy tạng động vật là một niềm hi vọng, nhưng lúc này chưa phải là lời giải.\n\nVới phần lớn những người đang chờ, mọi điều vẫn trông vào một con người khác."
+    }
+  },
+  "didYouKnow": {
+    "en": "In the United States, 70 people once formed a chain. Together they made 35 kidney transplants possible!",
+    "vi": "Ở Hoa Kỳ, từng có 70 người nối thành một chuỗi. Cùng nhau, họ đã giúp thực hiện 35 ca ghép thận!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "organ",
+        "vi": "cơ quan"
+      },
+      "meaning": {
+        "en": "A part of the body with its own job, such as the heart.",
+        "vi": "Bộ phận cơ thể có nhiệm vụ riêng, như trái tim."
+      }
+    },
+    {
+      "term": {
+        "en": "donor",
+        "vi": "người hiến"
+      },
+      "meaning": {
+        "en": "A person who gives something to help others.",
+        "vi": "Người cho đi điều gì đó để giúp người khác."
+      }
+    },
+    {
+      "term": {
+        "en": "immune system",
+        "vi": "hệ miễn dịch"
+      },
+      "meaning": {
+        "en": "The body's defense against germs.",
+        "vi": "Đội bảo vệ cơ thể chống lại mầm bệnh."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why does the person take medicine every day after that?",
+        "vi": "Vì sao sau khi ghép thận, người ta uống thuốc mỗi ngày?"
+      },
+      "choices": [
+        {
+          "en": "So that the kidney gets bigger",
+          "vi": "Để quả thận to thêm ra"
+        },
+        {
+          "en": "So the body accepts the kidney",
+          "vi": "Để cơ thể chấp nhận quả thận"
+        },
+        {
+          "en": "So that they never need sleep",
+          "vi": "Để không bao giờ cần ngủ"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Without the medicine, the body's defenses could attack the new kidney.",
+        "vi": "Nếu không có thuốc, đội bảo vệ của cơ thể có thể tấn công quả thận mới."
+      }
+    },
+    {
+      "question": {
+        "en": "Where does the new kidney come from?",
+        "vi": "Quả thận mới từ đâu đến?"
+      },
+      "choices": [
+        {
+          "en": "From a big factory",
+          "vi": "Từ một nhà máy lớn"
+        },
+        {
+          "en": "From a sleeping bear",
+          "vi": "Từ một chú gấu đang ngủ"
+        },
+        {
+          "en": "From another person",
+          "vi": "Từ một người khác"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Someone gives it to help. That is a very big gift.",
+        "vi": "Có người cho đi để giúp đỡ. Đó là một món quà rất lớn."
+      }
+    }
+  ],
+  "related": [
+    "how-stem-cells-work",
+    "what-blood-types-are",
+    "what-kidneys-do",
+    "how-anesthesia-began"
+  ],
+  "sources": [
+    {
+      "title": "Cleveland Clinic: Kidney transplant",
+      "url": "https://my.clevelandclinic.org/health/treatments/22537-kidney-transplant"
+    },
+    {
+      "title": "NIDDK, National Institutes of Health: Kidney transplant",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/kidney-transplant"
+    },
+    {
+      "title": "Nobel Prize: Press release, medicine 1990",
+      "url": "https://www.nobelprize.org/prizes/medicine/1990/press-release/"
+    },
+    {
+      "title": "Transplantation: Donation and transplantation worldwide, 2024",
+      "url": "https://doi.org/10.1097/tp.0000000000005657"
+    },
+    {
+      "title": "Kidney International Reports: Living donors over 30 years",
+      "url": "https://doi.org/10.1016/j.ekir.2026.106690"
+    },
+    {
+      "title": "Frontiers in Immunology: Pig-to-human kidney transplants",
+      "url": "https://doi.org/10.3389/fimmu.2025.1735113"
+    },
+    {
+      "title": "Wikipedia: Kidney transplantation",
+      "url": "https://en.wikipedia.org/wiki/Kidney_transplantation"
+    },
+    {
+      "title": "Wikipedia: Organ transplantation",
+      "url": "https://en.wikipedia.org/wiki/Organ_transplantation"
+    }
+  ]
+}

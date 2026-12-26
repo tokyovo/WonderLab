@@ -4,7 +4,7 @@
   "color": "ember",
   "icon": "🦋",
   "title": {
-    "en": "The Trip No Butterfly Finishes",
+    "en": "The trip no butterfly finishes",
     "vi": "Chuyến đi không con bướm nào đi trọn"
   },
   "hook": {
@@ -68,7 +68,7 @@
   },
   "body": {
     "en": {
-      "kids": "In fall, monarch butterflies fly south. Some go all the way from Canada to Mexico! There, millions of them sit in the same mountain forests until spring.\n\nThey have never been there before. Neither have their parents or their grandparents. Only their great-grandparents knew the place, and nobody is left to show the way.\n\nIn spring they head north, but they do not get far. They lay eggs and die. Their young fly on. Then the next young fly on. It is a relay race with wings!",
+      "kids": "In fall, monarch butterflies fly south. Some go all the way from Canada to Mexico! There, millions of them sit in the same mountain forests until spring.\n\nThey have never been there before. Neither have their parents or their grandparents. Only their great-grandparents knew the place, and nobody is left to show the way.\n\nIn spring they head north, but they do not get far. They lay eggs and die. Their young fly on. Then the next ones fly on. It is a relay race with wings!",
       "explorer": "A monarch that hatches in early summer lives for only a few weeks as a butterfly. The ones that come out at the end of summer are different. They do not lay eggs yet. They store fat, fly south and can live for eight months or more.\n\nFrom the eastern United States and southern Canada, they head for a few mountains in central Mexico. There they hang in fir trees, packed close together, and wait for spring.\n\nIn March the same butterflies start back north. Most of the trip is not for them, though. They lay eggs in the southern United States, and their lives end there. Their young fly farther, and so do the next ones. By late summer it is usually the fourth generation that turns south again.\n\nHow do they find the way? The sun is their main guide. They are born with the plan, because no one can teach it to them.",
       "adult": "Think of a relay in which no runner has ever met the one who started. That is the yearly journey of the eastern monarch.\n\nButterflies that spend the winter in Mexico fly to the southern United States in March, lay eggs and die. The next generation moves on toward the north, and others follow over the summer. Each of these adults lives for only two to six weeks. Then, as days get shorter and cooler, a different kind of adult appears. It puts off breeding, builds up fat and flies as far as 4,000 kilometers or more to a place it has never seen. It can live for up to nine months.\n\nIts main tool is the sun. But the sun moves across the sky, so a compass like that needs a clock. The clocks sit in the antennae. In one experiment, researchers painted a single antenna black, so that no light reached it. The two antennae now told different times, and the butterflies flew the wrong way. When the painted antenna was removed, the other one was enough, and they found their direction again.\n\nThe winter forests are small. In the winter of 2025 to 2026, all the colonies in Mexico together covered 2.93 hectares, about as much as four soccer fields. That was more than the year before, yet researchers think at least 6 hectares are needed for a stable population.",
       "deep_dive": "No single monarch makes the whole trip, and none makes the same trip twice. So the route cannot be learned from others or remembered. It has to be inherited, together with rules for when to start, which way to fly and when to stop.\n\nThe start is the best understood part. Shorter days, falling temperatures and aging milkweed switch late-summer butterflies into a state called reproductive diapause. They do not breed, they lay down fat, and they live many times longer than their parents.\n\nDirection comes mainly from a sun compass corrected for the time of day. Daily clocks in the antennae tell the brain how far the sun should have moved. Each antenna has its own clock, and one is enough. Only when the two disagree does the brain steer wrong. Monarchs also have a second compass that senses the angle of Earth's magnetic field.\n\nThe way back needs no second map. After a long time in the cold of the mountains, the same compass points north instead of south. That makes winter cold part of the instructions, and it raises the question of what warmer winters might do.\n\nThe stop is the real puzzle. For at least half a century, most of the butterflies have used the same broad groups of trees. A compass gives a direction, not an address. Researchers suspect that a special mix of cool air and moisture tells them that they have arrived, but nobody has worked out exactly which conditions count.\n\nPeople do not count the butterflies one by one. They measure the area of forest that is covered. One hectare holds perhaps 20 to 30 million butterflies, so the 2.93 hectares of the winter of 2025 to 2026 stand for roughly 60 million or more. In the late 1990s, a single winter could fill some 20 hectares. Fewer milkweed plants, damaged forests, harsh weather and pesticides are all part of the story, and good years and bad years still alternate."
@@ -138,7 +138,7 @@
       ],
       "correct": 0,
       "why": {
-        "en": "They only do the first part of the way. Their young, and then the next young, fly on.",
+        "en": "They only do the first part of the way. Their young, and then the next ones, fly on.",
         "vi": "Chúng chỉ đi chặng đầu tiên. Đàn con, rồi đàn cháu sẽ bay tiếp."
       }
     },
@@ -169,9 +169,9 @@
     }
   ],
   "related": [
-    "how-birds-migrate",
     "how-caterpillars-become-butterflies",
     "how-sea-turtles-find-home",
+    "why-butterflies-have-colors",
     "what-is-a-body-clock"
   ],
   "sources": [

@@ -1,0 +1,208 @@
+{
+  "slug": "how-the-body-handles-heat",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🌡️",
+  "title": {
+    "en": "How does the body handle heat?",
+    "vi": "Cơ thể đối phó với nắng nóng ra sao?"
+  },
+  "hook": {
+    "en": "Outside it is 38 degrees, but inside you it stays at about 37. How does your body do it?",
+    "vi": "Ngoài trời 38 độ, mà bên trong bạn vẫn khoảng 37 độ. Cơ thể làm thế nào vậy?"
+  },
+  "search": {
+    "en": [
+      "sweat",
+      "heat stroke",
+      "hot weather",
+      "summer",
+      "heat wave",
+      "sun",
+      "body temperature"
+    ],
+    "vi": [
+      "mồ hôi",
+      "say nắng",
+      "sốc nhiệt",
+      "trời nóng",
+      "mùa hè",
+      "thân nhiệt",
+      "giải nhiệt"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Drawing of a child with a sun hat and a water bottle under a hot sun. Drops of sweat run down, and white wavy lines rise. A shady tree stands nearby",
+      "vi": "Hình vẽ một bạn nhỏ đội mũ rộng vành, cầm chai nước dưới nắng gắt. Mồ hôi chảy xuống, những đường trắng bay lên. Bên cạnh có cây tỏa bóng mát"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "In which air does sweat cool you the least?",
+      "vi": "Trong loại không khí nào, mồ hôi làm mát bạn kém nhất?"
+    },
+    "choices": [
+      {
+        "en": "In dry desert air",
+        "vi": "Không khí khô ở sa mạc"
+      },
+      {
+        "en": "In damp, sticky air",
+        "vi": "Không khí ẩm, oi bức"
+      },
+      {
+        "en": "In a fresh breeze",
+        "vi": "Gió mát thổi nhẹ"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "Sweat cools when it dries. Damp air is already full of water, so sweat dries slowly.",
+      "vi": "Mồ hôi làm mát khi nó khô đi. Không khí ẩm đã đầy hơi nước nên mồ hôi khô rất chậm."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your body likes to stay at about 37 degrees inside. When it gets hot, it has two tricks.\n\nFirst, it sends more blood to your skin. There the heat can leave. That is why some faces turn red.\n\nSecond, it sweats. The sweat dries on your skin and takes heat with it. In damp air it dries slowly, so you feel sticky and hot.\n\nYou can help: go into the shade, rest, and drink water. If someone in the heat feels dizzy or sick or talks in a confused way, get a grown-up right away!",
+      "explorer": "A kind of thermostat sits deep in your brain. It checks how warm your body is. When it gets too warm, it gives two orders.\n\nThe blood vessels in the skin open wide. Warm blood flows close to the surface and gives off heat. But if the air is hotter than your skin, this hardly works. Then sweat has to do the job. When water turns into vapor, it takes heat with it. For that the air has to have room for more water. That is why 35 damp degrees can feel worse than 35 dry ones.\n\nYou can get used to heat a little. After about a week of moving in it, people sweat more, and the heart beats more calmly.\n\nBut there are limits. On hot days, rest at midday, drink often, and wear light clothes. Anyone who gets a headache, feels sick, or is dizzy must go somewhere cool. If someone is confused or faints, call for emergency help at once.",
+      "adult": "According to the World Health Organization, about 489,000 people a year died because of heat between 2000 and 2019. Many of these deaths can be prevented.\n\nWatch for heat exhaustion: tiredness, dizziness, headache, nausea or vomiting, heavy sweating with pale, clammy skin, cramps, a high temperature, strong thirst, irritability. Move the person somewhere cool, take off extra clothes, give plenty of water, and cool the skin with water and a fan.\n\nCall the emergency number right away if they are still unwell after 30 minutes, or at any of these signs: a very high temperature, hot skin that is not sweating, fast heartbeat, fast breathing or shortness of breath, confusion or poor coordination, a seizure, loss of consciousness. This is heatstroke. After sports, the skin can still be sweaty. Until help comes, put a cool, wet sheet around them, or sponge them with cold water and fan them. If they lose consciousness, put them in the recovery position. If there is no sign of life, start CPR.\n\nNever leave a child or an animal in a parked car, not even briefly. At 34 degrees outside, it can be over 50 inside after 20 minutes.\n\nTo prevent it, avoid effort in the hottest hours, drink a cup of water every hour, and air the rooms at night. A fan helps only below 40 degrees. Above that, it heats the body. Check on older neighbors, small children, and people with an illness.",
+      "deep_dive": "How much heat can a person stand? For a long time, one number was the answer: 35 degrees, but measured in a special way.\n\nYou wrap a wet cloth around a thermometer. The water evaporates and cools it, just as sweat cools the skin. The result is called the wet-bulb temperature. In dry air, it lies far below the normal temperature. In completely damp air, both are the same. In 2010, researchers calculated that at 35 wet-bulb degrees, a person can no longer lose any heat, not even naked in the shade.\n\nIn 2022, a team in Pennsylvania tested this with young, healthy volunteers. They moved lightly in a chamber, about as much as in everyday life, while it slowly got hotter or damper. The body temperature began to climb without stopping much earlier, on average at about 31 wet-bulb degrees when it was humid. In very hot, dry air, the limit was lower still, because sweat could not keep up. That does not mean that people die at this point. But it does mean that nobody can go on like this for long.\n\nFor older people, the limit is probably lower. For children, a study from 2025 brought a surprise. 68 children and teenagers between 10 and 16 walked and ran at up to 40 degrees. Their bodies warmed up about as much as those of adults. Very small children were not tested, and they cannot say or fix what is wrong.\n\nThe body can learn, too. A review of 211 papers shows what about eight sessions in the heat change: the heart beats more slowly, the body stays cooler, and sweating improves. After a break, this fades.\n\nBut no training moves the limit very far. Shade, trees, cool rooms, and early warnings protect more people than any adaptation."
+    },
+    "vi": {
+      "kids": "Bên trong, cơ thể bạn thích giữ ở khoảng 37 độ. Khi trời nóng, nó có hai mẹo.\n\nMẹo thứ nhất: nó đưa nhiều máu hơn ra da. Ở đó, hơi nóng thoát được ra ngoài. Vì vậy có người đỏ bừng mặt.\n\nMẹo thứ hai: đổ mồ hôi. Mồ hôi khô đi trên da và mang hơi nóng theo. Khi không khí ẩm, mồ hôi khô chậm, nên bạn thấy nhớp nháp và nóng nực.\n\nBạn có thể giúp cơ thể: vào bóng râm, nghỉ ngơi và uống nước. Nếu có ai ở ngoài nóng mà chóng mặt, buồn nôn hay nói năng lẫn lộn, hãy gọi người lớn ngay!",
+      "explorer": "Sâu trong não bạn có một thứ giống như bộ điều nhiệt. Nó kiểm tra xem cơ thể ấm đến đâu. Khi quá nóng, nó ra hai mệnh lệnh.\n\nCác mạch máu ở da mở rộng. Máu ấm chảy sát bề mặt và tỏa nhiệt ra ngoài. Nhưng nếu không khí nóng hơn da bạn thì cách này hầu như không ăn thua. Khi đó mồ hôi phải làm thay. Nước bốc thành hơi thì mang nhiệt theo. Muốn vậy, không khí phải còn chỗ cho thêm hơi nước. Vì thế 35 độ ẩm ướt có thể khó chịu hơn 35 độ khô ráo.\n\nBạn có thể quen với nóng một chút. Sau khoảng một tuần vận động trong trời nóng, người ta đổ mồ hôi nhiều hơn và tim đập êm hơn.\n\nNhưng cơ thể có giới hạn. Những ngày nóng, hãy nghỉ vào buổi trưa, uống nước thường xuyên và mặc đồ mỏng nhẹ. Ai bị đau đầu, buồn nôn hay chóng mặt thì phải vào chỗ mát. Nếu có người lú lẫn hoặc ngất đi, hãy gọi cấp cứu ngay.",
+      "adult": "Theo Tổ chức Y tế Thế giới, từ năm 2000 đến 2019, mỗi năm có khoảng 489.000 người chết vì nóng. Nhiều trường hợp trong số đó có thể tránh được.\n\nHãy để ý các dấu hiệu kiệt sức vì nóng: mệt mỏi, chóng mặt, đau đầu, buồn nôn hoặc nôn, ra nhiều mồ hôi kèm da tái và ẩm lạnh, chuột rút, thân nhiệt cao, rất khát, cáu kỉnh. Hãy đưa người đó vào chỗ mát, cởi bớt quần áo, cho uống nhiều nước, làm mát da bằng nước và quạt.\n\nHãy gọi số cấp cứu ngay nếu sau 30 phút họ vẫn không khỏe, hoặc khi có bất kỳ dấu hiệu nào sau đây: thân nhiệt rất cao, da nóng mà không đổ mồ hôi, tim đập nhanh, thở nhanh hoặc khó thở, lú lẫn hoặc phối hợp động tác kém, co giật, mất ý thức. Đó là sốc nhiệt. Sau khi chơi thể thao, da vẫn có thể đẫm mồ hôi. Trong lúc chờ, hãy quấn người bệnh trong khăn ướt mát, hoặc lau người bằng nước lạnh và quạt cho họ. Nếu họ mất ý thức, hãy đặt nằm nghiêng ở tư thế hồi sức. Nếu không có dấu hiệu sống, hãy ép tim thổi ngạt.\n\nKhông bao giờ để trẻ em hay con vật trong xe đang đỗ, dù chỉ một lát. Ngoài trời 34 độ thì sau 20 phút, trong xe có thể trên 50 độ.\n\nĐể phòng tránh, đừng làm việc nặng vào những giờ nóng nhất, mỗi giờ uống một cốc nước và mở cửa cho thoáng nhà vào ban đêm. Quạt chỉ giúp ích khi dưới 40 độ. Trên mức đó, quạt làm cơ thể nóng thêm. Hãy hỏi thăm hàng xóm lớn tuổi, trẻ nhỏ và người đang có bệnh.",
+      "deep_dive": "Con người chịu được nóng đến mức nào? Suốt một thời gian dài, câu trả lời là một con số: 35 độ, nhưng đo theo cách đặc biệt.\n\nNgười ta quấn vải ướt quanh nhiệt kế. Nước bốc hơi và làm nhiệt kế mát đi, giống như mồ hôi làm mát da. Kết quả gọi là nhiệt độ bầu ướt. Khi không khí khô, nó thấp hơn nhiều so với nhiệt độ thường. Khi không khí ẩm hoàn toàn, hai con số bằng nhau. Năm 2010, các nhà nghiên cứu tính ra rằng ở 35 độ bầu ướt, con người không thể tỏa bớt nhiệt nữa, dù cởi trần trong bóng râm.\n\nNăm 2022, một nhóm ở Pennsylvania kiểm tra điều này với những người tình nguyện trẻ và khỏe mạnh. Họ vận động nhẹ trong một căn phòng, cỡ như sinh hoạt hằng ngày, trong khi phòng từ từ nóng hoặc ẩm lên. Thân nhiệt bắt đầu tăng không ngừng sớm hơn nhiều, trung bình ở khoảng 31 độ bầu ướt khi trời ẩm. Khi không khí rất nóng và khô, giới hạn còn thấp hơn nữa, vì mồ hôi không theo kịp. Điều đó không có nghĩa là người ta chết ở mức này. Nhưng nó có nghĩa là không ai có thể tiếp tục như vậy lâu dài.\n\nVới người lớn tuổi, giới hạn có lẽ thấp hơn. Về trẻ em, một nghiên cứu năm 2025 đem lại điều bất ngờ. 68 bạn từ 10 đến 16 tuổi đi bộ và chạy ở nhiệt độ tới 40 độ. Cơ thể các bạn ấy nóng lên gần bằng người lớn. Trẻ nhỏ thì không được thử nghiệm, mà các bé lại không thể nói hay tự xử lý khi có chuyện.\n\nCơ thể cũng biết quen dần. Một bài tổng quan từ 211 công trình cho thấy khoảng tám buổi tập trong trời nóng thay đổi được gì: tim đập chậm hơn, cơ thể mát hơn và việc đổ mồ hôi tốt lên. Nghỉ một thời gian thì hiệu quả ấy mất dần.\n\nNhưng không cách luyện tập nào đẩy giới hạn đi xa được. Bóng râm, cây xanh, phòng mát và cảnh báo sớm bảo vệ được nhiều người hơn mọi sự thích nghi."
+    }
+  },
+  "didYouKnow": {
+    "en": "On hot days, koalas hug trees! The trunks are cooler than the air, so the koalas can give off heat to them.",
+    "vi": "Những ngày nóng, gấu túi koala ôm thân cây! Thân cây mát hơn không khí, nên koala truyền bớt hơi nóng sang đó."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "to evaporate",
+        "vi": "bay hơi"
+      },
+      "meaning": {
+        "en": "To turn from water into vapor.",
+        "vi": "Từ nước biến thành hơi."
+      }
+    },
+    {
+      "term": {
+        "en": "humid",
+        "vi": "ẩm"
+      },
+      "meaning": {
+        "en": "When there is a lot of water in the air.",
+        "vi": "Khi trong không khí có nhiều hơi nước."
+      }
+    },
+    {
+      "term": {
+        "en": "heatstroke",
+        "vi": "sốc nhiệt"
+      },
+      "meaning": {
+        "en": "When the body gets dangerously hot. An emergency!",
+        "vi": "Khi cơ thể nóng đến mức nguy hiểm. Phải cấp cứu!"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Where does your body send more blood when it is hot?",
+        "vi": "Khi trời nóng, cơ thể bạn đưa nhiều máu hơn đến đâu?"
+      },
+      "choices": [
+        {
+          "en": "To your skin",
+          "vi": "Ra da"
+        },
+        {
+          "en": "To your hair",
+          "vi": "Lên tóc"
+        },
+        {
+          "en": "To your teeth",
+          "vi": "Vào răng"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "There the heat can leave the body.",
+        "vi": "Ở đó, hơi nóng thoát được ra khỏi cơ thể."
+      }
+    },
+    {
+      "question": {
+        "en": "A friend in the hot sun is dizzy and confused. What do you do?",
+        "vi": "Một người bạn ở ngoài nắng bị chóng mặt, lú lẫn. Bạn làm gì?"
+      },
+      "choices": [
+        {
+          "en": "Run a race together",
+          "vi": "Rủ bạn ấy cùng nhau chạy thi"
+        },
+        {
+          "en": "Wait until evening",
+          "vi": "Đợi đến buổi tối"
+        },
+        {
+          "en": "Get a grown-up fast",
+          "vi": "Gọi người lớn thật nhanh"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "It can be heatstroke. That is an emergency.",
+        "vi": "Đó có thể là sốc nhiệt. Phải cấp cứu ngay."
+      }
+    }
+  ],
+  "related": [
+    "why-you-sweat",
+    "how-fans-cool-you",
+    "why-you-need-water",
+    "how-water-buffalo-stay-cool"
+  ],
+  "sources": [
+    {
+      "title": "NHS: Heat exhaustion and heatstroke",
+      "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+    },
+    {
+      "title": "World Health Organization: Heat and health",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health"
+    },
+    {
+      "title": "Nemours KidsHealth: Heat illness",
+      "url": "https://kidshealth.org/en/parents/heat.html"
+    },
+    {
+      "title": "Journal of Applied Physiology: The 35 °C wet-bulb limit tested",
+      "url": "https://doi.org/10.1152/japplphysiol.00738.2021"
+    },
+    {
+      "title": "British Journal of Sports Medicine: Children exercising in heat",
+      "url": "https://doi.org/10.1136/bjsports-2025-109832"
+    },
+    {
+      "title": "Comprehensive Physiology: Heat acclimation, 211 papers",
+      "url": "https://doi.org/10.1002/cph4.70017"
+    },
+    {
+      "title": "Biology Letters: Tree-hugging koalas",
+      "url": "https://doi.org/10.1098/rsbl.2014.0235"
+    },
+    {
+      "title": "Wikipedia: Wet-bulb temperature",
+      "url": "https://en.wikipedia.org/wiki/Wet-bulb_temperature"
+    }
+  ]
+}
