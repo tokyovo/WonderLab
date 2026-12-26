@@ -1,0 +1,195 @@
+{
+  "slug": "how-stick-insects-hide",
+  "category": "nature",
+  "color": "forest",
+  "icon": "🌿",
+  "title": {
+    "en": "How Stick Insects Hide",
+    "vi": "Bọ que ẩn mình như thế nào?"
+  },
+  "hook": {
+    "en": "Look at the picture. Can you find the animal? It looks just like a leaf!",
+    "vi": "Hãy nhìn thật kỹ bức ảnh. Bạn có thấy con vật không? Nó giống hệt chiếc lá!"
+  },
+  "search": {
+    "en": [
+      "camouflage",
+      "leaf",
+      "twig",
+      "insect",
+      "disguise",
+      "hiding",
+      "eggs"
+    ],
+    "vi": [
+      "ngụy trang",
+      "chiếc lá",
+      "cành cây",
+      "côn trùng",
+      "bọ lá",
+      "trốn",
+      "trứng"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A pale green leaf insect sits on dark green leaves. Its flat body and even its legs look like small leaves.",
+      "vi": "Một con bọ lá màu xanh nhạt đậu trên những chiếc lá xanh đậm. Thân dẹt và cả chân nó trông như những chiếc lá nhỏ."
+    },
+    "credit": "Haocong_Cat, iNaturalist",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://www.inaturalist.org/observations/396726597"
+  },
+  "guess": {
+    "question": {
+      "en": "A little wind blows through the bush. What do many stick insects do?",
+      "vi": "Một làn gió nhẹ thổi qua bụi cây. Nhiều con bọ que sẽ làm gì?"
+    },
+    "choices": [
+      {
+        "en": "They hold on and freeze",
+        "vi": "Bám chặt và đứng im"
+      },
+      {
+        "en": "They rock from side to side",
+        "vi": "Đung đưa qua lại"
+      },
+      {
+        "en": "They roll up into a ball",
+        "vi": "Cuộn tròn như quả bóng"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "When leaves and twigs move, something that stays still can stand out. So they move along, as if the wind were blowing them.",
+      "vi": "Khi lá và cành đều lay động, thứ gì đứng im lại dễ lộ. Vì vậy chúng cũng đung đưa, như thể bị gió thổi."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Do you see a twig? Look again. It has six legs!\n\nA stick insect looks just like a thin branch. Its cousin, the leaf insect, looks like a green leaf. By day they hardly move, so hungry birds fly past. At night they crawl around and munch on leaves.\n\nAnd when the wind blows? Then many of them rock gently from side to side, like a real twig. Even the eggs wear a costume. They look like plant seeds!",
+      "explorer": "There are more than 3,500 known species of stick insects and leaf insects. Some are thin and brown like twigs. Others are flat and green, with veins like a leaf. A few even seem to have moss growing on them.\n\nA good costume is not enough, though. You have to act the part, too. By day the insects hang quietly in the plants. When a breeze comes, many begin to rock to and fro, as if they were part of the branch.\n\nIf a bird finds one anyway, there are other tricks. Some species suddenly open colorful wings to scare the enemy. Others let themselves drop, and some spray a stinging liquid.\n\nThe eggs are hidden in a clever way as well. They look like seeds, and on many of them sits a fatty little knob. Ants love it. They carry the egg home and eat the knob, but leave the rest alone. There the egg lies safe from fire, dryness and many enemies.",
+      "adult": "Does a stick insect really pretend to be a twig in the wind? It looks that way, but it is hard to prove.\n\nResearchers in Australia tested a large spiny species, Extatosoma tiaratum. When an artificial wind reached the insects, they began to sway, and more often when the wind changed than when it blew evenly. The rhythm matched that of plants in the wind. That fits with camouflage.\n\nAnother scientist looked at the same numbers and had a different idea. Perhaps the insects were only keeping their balance, as people do when they stand. The first team disagreed. People stand upright, they said, but these animals hang. To check, they looked at four species more than 1,300 times. Only in about 4 out of 100 cases was an insect on top of a branch.\n\nThe team does not claim that the matter is settled. One of the four species swayed often, two did so now and then, and one rarely. What is still missing is a test of whether birds really overlook a swaying insect more easily.\n\nThe longest insect we know of belongs to this group. It comes from southern China and measures up to 64 centimeters with its legs stretched out. Its size does not give it away, as long as it looks like a branch.",
+      "deep_dive": "An insect that hardly moves has a problem: how do its young ever get anywhere? Many plants have the same trouble, and they let animals carry their seeds. Stick insects may do something similar, without planning it.\n\nOne route leads through ants. The eggs of many species carry a fatty cap that resembles the snack some seeds offer to ants. The ants drag the egg home and remove the cap, and the egg stays unharmed underground.\n\nThe other route sounds impossible. In 2018, a team led by Kenji Suetsugu at Kobe University in Japan reported on an experiment with a bird called the brown-eared bulbul, which often eats stick insects. The researchers fed it eggs of three species. Between 5 and 20 percent came out at the other end unbroken, and in one species a few of them even hatched.\n\nTwo things help. The eggs have a very hard shell. And in many species, females lay eggs that develop without a male, so that even eggs from inside a swallowed mother could work. In most other insects, an egg is fertilized just before it is laid, and an eaten mother means the end.\n\nHow often this happens in nature is not known. The birds in the experiment were given eggs, not whole mothers full of eggs. The team therefore wants to compare the genes of stick insects along the routes of birds. If relatives turn up far apart on islands, that would be a strong hint.\n\nThe disguise itself is ancient. In Germany, a leaf insect was found in rock 47 million years old, and it already looked much like the ones alive today. A costume that works, it seems, does not need to change much."
+    },
+    "vi": {
+      "kids": "Bạn thấy một cành cây nhỏ phải không? Nhìn lại xem. Nó có sáu cái chân!\n\nBọ que trông giống hệt một nhánh cây mảnh. Họ hàng của nó là bọ lá thì giống chiếc lá xanh. Ban ngày chúng hầu như không động đậy, nên lũ chim đói bay qua mà chẳng để ý. Ban đêm chúng mới bò đi gặm lá.\n\nCòn khi gió thổi? Nhiều con sẽ đung đưa nhè nhẹ như một cành cây thật. Ngay cả trứng cũng hóa trang. Trông chúng như hạt cây vậy!",
+      "explorer": "Người ta đã biết hơn 3.500 loài bọ que và bọ lá. Có loài mảnh và nâu như cành khô. Có loài dẹt và xanh, lại có cả gân như lá. Vài loài trông như thể có rêu mọc trên mình.\n\nNhưng chỉ có bộ đồ đẹp thì chưa đủ. Còn phải diễn cho giống nữa. Ban ngày, chúng lặng lẽ treo mình trên cây. Khi có gió nhẹ, nhiều con bắt đầu đung đưa qua lại, cứ như là một phần của cành cây.\n\nNếu chim vẫn tìm ra, chúng còn những mẹo khác. Có loài bất ngờ xòe đôi cánh sặc sỡ để dọa kẻ thù. Có loài buông mình rơi xuống, có loài lại phun ra chất lỏng cay rát.\n\nTrứng cũng được giấu rất khéo. Trông chúng như hạt cây, và trên nhiều quả trứng có một cục mỡ nhỏ. Kiến rất thích món này. Chúng tha trứng về tổ, ăn cục mỡ rồi để yên phần còn lại. Ở đó, trứng an toàn trước lửa, khô hạn và nhiều kẻ thù.",
+      "adult": "Có đúng là bọ que giả làm cành cây trong gió không? Trông thì có vẻ như vậy, nhưng chứng minh lại rất khó.\n\nCác nhà nghiên cứu ở Úc đã thử với một loài lớn, nhiều gai, tên là Extatosoma tiaratum. Khi có gió nhân tạo thổi tới, chúng bắt đầu đung đưa, và khi gió lúc mạnh lúc nhẹ thì đung đưa nhiều hơn khi gió thổi đều. Nhịp của chúng khớp với nhịp của cây cối trong gió. Điều đó phù hợp với việc ngụy trang.\n\nMột nhà khoa học khác xem cùng những con số ấy và nghĩ khác. Có lẽ lũ bọ chỉ đang giữ thăng bằng, như người ta khi đứng. Nhóm đầu tiên không đồng ý. Người thì đứng thẳng, họ nói, còn những con vật này treo mình. Để kiểm tra, họ quan sát bốn loài hơn 1.300 lần. Chỉ khoảng 4 trong 100 lần là con bọ ở phía trên cành.\n\nNhóm này không khẳng định mọi chuyện đã rõ. Trong bốn loài, một loài hay đung đưa, hai loài thỉnh thoảng, và một loài rất hiếm khi. Điều còn thiếu là một thí nghiệm xem chim có thật sự dễ bỏ sót con bọ đang đung đưa hơn không.\n\nLoài côn trùng dài nhất mà ta biết cũng thuộc nhóm này. Nó sống ở miền nam Trung Quốc và dài tới 64 xentimét khi duỗi thẳng chân. To như vậy vẫn không sao, miễn là trông giống cành cây.",
+      "deep_dive": "Một con côn trùng hầu như không di chuyển sẽ gặp khó khăn: làm sao con cháu nó đi xa được? Nhiều loài cây cũng gặp chuyện tương tự, và chúng nhờ động vật mang hạt đi. Bọ que có lẽ cũng làm gần giống thế, dù chẳng hề tính trước.\n\nCon đường thứ nhất là nhờ kiến. Trứng của nhiều loài có một chiếc nắp béo ngậy, giống món quà vặt mà một số hạt cây dành cho kiến. Kiến kéo trứng về nhà, gỡ chiếc nắp ra, còn quả trứng nằm nguyên vẹn dưới lòng đất.\n\nCon đường thứ hai nghe như không thể. Năm 2018, một nhóm do Kenji Suetsugu ở Đại học Kobe, Nhật Bản, dẫn đầu công bố thí nghiệm với chim cành cạch tai nâu, loài chim hay ăn bọ que. Các nhà nghiên cứu cho chim ăn trứng của ba loài. Từ 5 đến 20 phần trăm số trứng ra ngoài theo phân mà không vỡ, và ở một loài, vài quả thậm chí còn nở.\n\nCó hai điều giúp chúng. Trứng có vỏ rất cứng. Hơn nữa, ở nhiều loài, con cái đẻ ra trứng tự phát triển mà không cần con đực, nên cả trứng nằm trong bụng một bà mẹ bị nuốt cũng có thể nở. Ở phần lớn côn trùng khác, trứng chỉ được thụ tinh ngay trước khi đẻ, nên mẹ bị ăn là hết.\n\nTrong tự nhiên chuyện này xảy ra thường xuyên đến đâu thì chưa ai biết. Trong thí nghiệm, chim được cho ăn trứng, chứ không phải ăn cả bà mẹ đầy trứng. Vì thế nhóm nghiên cứu muốn so sánh gen của bọ que dọc theo các tuyến bay của chim. Nếu những con họ hàng xuất hiện trên các đảo cách xa nhau, đó sẽ là một dấu hiệu rõ ràng.\n\nBản thân lớp ngụy trang đã có từ rất lâu. Ở Đức, người ta tìm thấy một con bọ lá trong lớp đá 47 triệu năm tuổi, và nó đã trông rất giống bọ lá ngày nay. Có vẻ như một bộ đồ hiệu quả thì chẳng cần thay đổi nhiều."
+    }
+  },
+  "didYouKnow": {
+    "en": "The longest insect in the world is a stick insect from China. With its legs stretched out, it can be 64 centimeters long. That is about as long as a grown-up's arm!",
+    "vi": "Côn trùng dài nhất thế giới là một loài bọ que ở Trung Quốc. Khi duỗi thẳng chân, nó có thể dài tới 64 xentimét, gần bằng cánh tay người lớn!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "camouflage",
+        "vi": "ngụy trang"
+      },
+      "meaning": {
+        "en": "Looking so much like your surroundings that nobody notices you.",
+        "vi": "Trông giống xung quanh đến mức không ai nhận ra."
+      }
+    },
+    {
+      "term": {
+        "en": "species",
+        "vi": "loài"
+      },
+      "meaning": {
+        "en": "One kind of living thing, such as the house cat.",
+        "vi": "Một loại sinh vật, ví dụ như mèo nhà."
+      }
+    },
+    {
+      "term": {
+        "en": "leaf insect",
+        "vi": "bọ lá"
+      },
+      "meaning": {
+        "en": "A flat relative of the stick insect that looks like a leaf.",
+        "vi": "Họ hàng thân dẹt của bọ que, trông như chiếc lá."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What do the eggs of stick insects look like?",
+        "vi": "Trứng của bọ que trông giống thứ gì?"
+      },
+      "choices": [
+        {
+          "en": "Plant seeds",
+          "vi": "Hạt cây"
+        },
+        {
+          "en": "Drops of water",
+          "vi": "Giọt nước"
+        },
+        {
+          "en": "Round stones",
+          "vi": "Viên sỏi tròn"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "They look so much like seeds that they are hard to spot on the ground.",
+        "vi": "Chúng giống hạt cây đến mức rất khó nhận ra trên mặt đất."
+      }
+    },
+    {
+      "question": {
+        "en": "When do stick insects crawl around and eat?",
+        "vi": "Bọ que bò đi kiếm ăn vào lúc nào?"
+      },
+      "choices": [
+        {
+          "en": "Around noon",
+          "vi": "Giữa trưa nắng"
+        },
+        {
+          "en": "Only when it snows",
+          "vi": "Chỉ khi có tuyết"
+        },
+        {
+          "en": "At night",
+          "vi": "Vào ban đêm"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "In the dark, birds cannot see them so well. By day they keep quiet.",
+        "vi": "Trong bóng tối, chim khó nhìn thấy chúng. Ban ngày chúng nằm yên."
+      }
+    }
+  ],
+  "related": [
+    "how-praying-mantises-hunt",
+    "how-ants-work-together",
+    "how-chameleons-change-color",
+    "how-seeds-travel"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Phasmatodea",
+      "url": "https://en.wikipedia.org/wiki/Phasmatodea"
+    },
+    {
+      "title": "Frontiers in Ecology and Evolution: Swaying in stick insects",
+      "url": "https://www.frontiersin.org/articles/10.3389/fevo.2023.1065789/full"
+    },
+    {
+      "title": "The Conversation: Insects that look like sticks and move like seeds",
+      "url": "https://theconversation.com/insects-that-look-like-sticks-behave-like-fruit-and-move-like-seeds-98253"
+    },
+    {
+      "title": "Kobe University: Stick insect eggs pass through birds",
+      "url": "https://www.kobe-u.ac.jp/en/news/article/2018_05_28_01/"
+    }
+  ]
+}
