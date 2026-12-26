@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "The immortal jellyfish gets hurt or cannot find food. What can it do?",
-      "vi": "Con sứa bất tử bị thương hoặc không kiếm được thức ăn. Nó có thể làm gì?"
+      "en": "In Japan, a scientist watched groups of these jellyfish for two years. How often did they start over?",
+      "vi": "Ở Nhật Bản, một nhà khoa học theo dõi những đàn sứa này suốt hai năm. Chúng bắt đầu lại cuộc đời mấy lần?"
     },
     "choices": [
       {
-        "en": "Start its life over from a young stage",
-        "vi": "Bắt đầu lại cuộc đời từ lúc còn non"
+        "en": "Only once",
+        "vi": "Chỉ một lần"
       },
       {
-        "en": "Grow a hard shell and wait",
-        "vi": "Mọc vỏ cứng rồi nằm chờ"
+        "en": "Up to ten times",
+        "vi": "Tới mười lần"
       },
       {
-        "en": "Borrow food from bigger jellyfish",
-        "vi": "Xin thức ăn của những con sứa lớn"
+        "en": "Over a hundred times",
+        "vi": "Hơn một trăm lần"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "why": {
-      "en": "It shrinks into a blob and grows into a polyp, the stage it had before it was a jellyfish.",
-      "vi": "Nó co lại thành một cục nhỏ rồi mọc thành polyp, giai đoạn trước khi nó thành sứa."
+      "en": "When it is hurt or very hungry, it shrinks into a blob and becomes a polyp again. It can do that more than once.",
+      "vi": "Khi bị thương hay quá đói, nó co lại thành một cục rồi mọc thành polyp. Nó làm được như thế nhiều lần."
     }
   },
   "body": {

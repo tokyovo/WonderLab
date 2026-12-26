@@ -8,8 +8,8 @@
     "vi": "Chuyện Bigfoot chân to"
   },
   "hook": {
-    "en": "Huge footprints in the mud made a whole country wonder. Then came the wooden feet!",
-    "vi": "Những dấu chân khổng lồ làm cả nước Mỹ xôn xao. Rồi đôi bàn chân gỗ lộ ra!"
+    "en": "In 1958, huge footprints appeared in the mud, and a whole country began to wonder.",
+    "vi": "Năm 1958, những dấu chân khổng lồ hiện ra trên bùn, khiến cả nước Mỹ xôn xao."
   },
   "search": {
     "en": [
@@ -18,14 +18,14 @@
       "forest giant",
       "North America",
       "Canada",
-      "hoax"
+      "bear"
     ],
     "vi": [
       "dấu chân",
       "người rừng",
       "Bắc Mỹ",
       "Canada",
-      "trò lừa"
+      "con gấu"
     ]
   },
   "picture": {
@@ -40,27 +40,27 @@
   },
   "guess": {
     "question": {
-      "en": "Which animal do scientists think many people really saw?",
-      "vi": "Theo các nhà khoa học, nhiều người thật ra đã thấy con vật nào?"
+      "en": "What probably left the huge footprints of 1958?",
+      "vi": "Thứ gì có lẽ đã in những dấu chân khổng lồ năm 1958?"
     },
     "choices": [
       {
-        "en": "A giant rabbit",
-        "vi": "Một con thỏ khổng lồ"
+        "en": "A bear walking on two legs",
+        "vi": "Một con gấu đi bằng hai chân"
       },
       {
-        "en": "A lost gorilla",
-        "vi": "Một con khỉ đột đi lạc"
+        "en": "A pair of wooden feet",
+        "vi": "Đôi bàn chân bằng gỗ"
       },
       {
-        "en": "A black bear",
-        "vi": "Một con gấu đen"
+        "en": "A very tall man without shoes",
+        "vi": "Một người rất cao đi chân đất"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "why": {
-      "en": "Black bears can stand up on two legs. In the dark forest, they then look a little like a huge person.",
-      "vi": "Gấu đen có thể đứng bằng hai chân. Trong rừng tối, trông chúng hơi giống một người khổng lồ."
+      "en": "Many years later, a family showed the feet. Their father had made the tracks with them, they said.",
+      "vi": "Nhiều năm sau, một gia đình đưa đôi chân gỗ ấy ra. Họ nói bố mình đã dùng chúng để in dấu chân."
     }
   },
   "body": {
@@ -116,52 +116,52 @@
   "quiz": [
     {
       "question": {
-        "en": "What were the feet that the family showed made of?",
-        "vi": "Đôi bàn chân mà gia đình ấy đưa ra làm bằng gì?"
+        "en": "Which animal do scientists think many people really saw?",
+        "vi": "Theo các nhà khoa học, nhiều người thật ra đã thấy con vật nào?"
       },
       "choices": [
         {
-          "en": "Chocolate",
-          "vi": "Sô cô la"
+          "en": "A giant rabbit",
+          "vi": "Một con thỏ khổng lồ"
         },
         {
-          "en": "Wood",
-          "vi": "Gỗ"
+          "en": "A lost gorilla",
+          "vi": "Một con khỉ đột đi lạc"
         },
         {
-          "en": "Ice",
-          "vi": "Nước đá"
+          "en": "A black bear",
+          "vi": "Một con gấu đen"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "why": {
-        "en": "They were carved from wood and could be worn for walking.",
-        "vi": "Chúng được đẽo từ gỗ và có thể mang vào để đi."
+        "en": "Black bears can stand up on two legs. In the dark forest, they then look a little like a huge person.",
+        "vi": "Gấu đen có thể đứng bằng hai chân. Trong rừng tối, trông chúng hơi giống một người khổng lồ."
       }
     },
     {
       "question": {
-        "en": "What did the Bigfoot trap in Oregon catch?",
-        "vi": "Cái bẫy Bigfoot ở Oregon đã bắt được gì?"
+        "en": "What does the hairy forest being do in the stories of the Sts'ailes people?",
+        "vi": "Trong chuyện kể của người Sts'ailes, người rừng đầy lông làm gì?"
       },
       "choices": [
         {
-          "en": "Bears",
-          "vi": "Gấu"
+          "en": "He watches over the land",
+          "vi": "Trông coi đất đai"
         },
         {
-          "en": "Two giants",
-          "vi": "Hai người khổng lồ"
+          "en": "He hides gold in the lakes",
+          "vi": "Giấu vàng dưới đáy hồ"
         },
         {
-          "en": "A bulldozer",
-          "vi": "Một chiếc máy ủi"
+          "en": "He brings the first snow",
+          "vi": "Mang tuyết đầu mùa đến"
         }
       ],
       "correct": 0,
       "why": {
-        "en": "A Bigfoot never walked in.",
-        "vi": "Chưa có Bigfoot nào bước vào."
+        "en": "The Sts'ailes live in Canada. Their stories are much older than the footprints of 1958.",
+        "vi": "Người Sts'ailes sống ở Canada. Chuyện của họ xưa hơn nhiều so với những dấu chân năm 1958."
       }
     }
   ],
