@@ -10,17 +10,15 @@ import {
 } from "@wonderlab/shared";
 import { useFocusEffect } from "expo-router";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ComponentRef } from "react";
-import { FlatList, Pressable, TextInput, View } from "react-native";
+import { BackHandler, FlatList, Platform, Pressable, TextInput, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useApp } from "../../app-provider.tsx";
 import { UI, discoveryCount, fill, wonderCount } from "../../copy.ts";
 import {
   applyDiscoverFilters,
   countTopicsByCategory,
-  filterDiscoveries,
   hasActiveFilters,
   pickSurpriseTopic,
-  prepareCards,
   prepareSearch,
   surprisePool,
   type CategoryCounts,
@@ -28,6 +26,7 @@ import {
 } from "../../discover-filters.ts";
 import type { LibraryState, ListedDiscovery } from "../../discovery-library.ts";
 import { DiscoveryCard, Unreachable } from "../../discovery-parts.tsx";
+import { filterDiscoveries, prepareCards } from "../../discovery-search.ts";
 import { DiscoveryShelf, shelfKey } from "../../discovery-shelf.tsx";
 import { focusOn } from "../../focus.ts";
 import { GRID_GAP } from "../../grid.ts";
@@ -83,6 +82,11 @@ export default function BrowseScreen() {
   const look = (change: Partial<Looking>) => setLooking({ ...looking, [section]: { query, category, index: 0, ...change } });
   const list = useRef<FlatList<Row>>(null);
   const headerHeight = useRef(0);
+  // Where the shelves were left, and until when to hold that place on the way
+  // back: they are drawn a few at a time, so the page is too short at first.
+  const place = useRef({ offset: 0, holdUntil: 0 });
+  // The category whose shelf was opened with "See all".
+  const openedShelf = useRef<Category | null>(null);
   const isOpen = useIsOpen();
   const [seen] = useState(createOnScreen);
   const [awaited] = useState(createAwaited);
@@ -165,10 +169,24 @@ export default function BrowseScreen() {
     look({ index: index + 1 });
   };
   const showAll = (chosen: Category) => {
+    openedShelf.current = chosen;
     awaited.expect(found.find((card) => card.category === chosen)?.slug);
     look({ category: chosen });
     list.current?.scrollToOffset({ offset: 0, animated: false });
   };
+  const listed = section === "discoveries" && !shelved;
+  useFocusEffect(
+    useCallback(() => {
+      if (!listed || Platform.OS === "web") return;
+      const back = BackHandler.addEventListener("hardwareBackPress", () => {
+        if (openedShelf.current === category) awaited.expect(shelfKey(category));
+        place.current.holdUntil = Date.now() + HOLD_MS;
+        setLooking((now) => ({ ...now, discoveries: EVERYTHING }));
+        return true;
+      });
+      return () => back.remove();
+    }, [listed, category, awaited]),
+  );
   const surprise = () => {
     if (section === "discoveries") {
       const pick = pickSurpriseTopic(surprisePool(found, cards, canRead), [...saved]);
@@ -195,12 +213,20 @@ export default function BrowseScreen() {
         initialNumToRender={4}
         onViewableItemsChanged={onSeen}
         viewabilityConfig={SEEN}
+        scrollEventThrottle={32}
+        onScroll={({ nativeEvent }) => {
+          if (shelved && Date.now() > place.current.holdUntil) place.current.offset = nativeEvent.contentOffset.y;
+        }}
+        onScrollBeginDrag={() => (place.current.holdUntil = 0)}
+        onContentSizeChange={() => {
+          if (shelved && Date.now() < place.current.holdUntil) list.current?.scrollToOffset({ offset: place.current.offset, animated: false });
+        }}
         windowSize={7}
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={[styles.screen, { gap: GRID_GAP }]}
         renderItem={({ item }) =>
           item.kind === "shelf" ? (
-            <DiscoveryShelf shelf={item.shelf} saved={saved} seen={seen} onAll={() => showAll(item.shelf.category)} />
+            <DiscoveryShelf shelf={item.shelf} saved={saved} seen={seen} awaited={awaited} onAll={() => showAll(item.shelf.category)} />
           ) : (
             <View style={columns > 1 ? { flexDirection: "row", gap: GRID_GAP } : null}>
               {item.kind === "topics"
@@ -276,6 +302,8 @@ export default function BrowseScreen() {
     </SafeAreaView>
   );
 }
+
+const HOLD_MS = 1500;
 
 // A card that only flies past in a quick scroll does not count.
 const SEEN = { itemVisiblePercentThreshold: 10, minimumViewTime: 150 };
