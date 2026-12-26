@@ -146,7 +146,8 @@ export function PictureCard({ testID, face, art, title, note, mark, locked = fal
         style={[styles.face, row ? styles.row : null]}
       >
         <View style={row ? styles.rowArt : styles.tileArt}>
-          {art}
+          {/* Out of the layout: a row is as high as its words, and Android would make it as high as the picture file. */}
+          <View style={StyleSheet.absoluteFill}>{art}</View>
           {locked ? (
             <View style={[styles.mark, styles.lock]}>
               <Icon name="lock" size={18} tone="onBrand" />

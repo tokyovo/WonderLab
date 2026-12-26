@@ -102,6 +102,7 @@ type Section = "read" | "explore";
 // lands on its first line.
 export function useSections(stopVoice: () => void) {
   const { locale } = useApp();
+  const insets = useSafeAreaInsets();
   const [section, setSection] = useState<Section>("read");
   const [visited, setVisited] = useState(false);
   const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
@@ -137,7 +138,8 @@ export function useSections(stopVoice: () => void) {
           onLayout={({ nativeEvent }) => {
             if (!arriving.current) return;
             arriving.current = false;
-            scroll.current?.scrollTo({ y: header.current + nativeEvent.layout.y - SPACE.sm, animated: false });
+            // Below the phone's clock, which covers the top of the page.
+            scroll.current?.scrollTo({ y: header.current + nativeEvent.layout.y - insets.top - SPACE.sm, animated: false });
           }}
         />
         <SectionTabs
