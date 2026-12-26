@@ -273,7 +273,7 @@ export const whyMarsIsRed = defineTopic({
         quiz: {
           question: "Điều gì làm bụi trên Sao Hỏa có màu đỏ?",
           choices: [
-            "Sơn đỏ do rô-bốt để lại",
+            "Sơn đỏ do robot để lại",
             "Sắt trong bụi đã bị gỉ",
             "Lửa cháy dưới lòng đất",
           ],

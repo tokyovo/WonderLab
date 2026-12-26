@@ -13,7 +13,7 @@ import {
   type Dispatch,
   type ReactNode,
 } from "react";
-import { AppState as NativeAppState } from "react-native";
+import { AppState as NativeAppState, useWindowDimensions } from "react-native";
 import { createFamilyStore } from "./family-store.ts";
 import {
   activeProfile,
@@ -23,6 +23,7 @@ import {
   type FamilyAction,
   type Profile,
 } from "./family.ts";
+import { loadFonts } from "./fonts.ts";
 import { playStoreClient } from "./plus-store.ts";
 import { createPlusController, type PlusController, type PlusState } from "./plus.ts";
 import { canOpen } from "./progress.ts";
@@ -72,19 +73,23 @@ void SplashScreen.preventAutoHideAsync();
 export function AppProvider({ children }: { children: ReactNode }) {
   const [family, dispatch] = useReducer(familyReducer, deviceLocale, newFamily);
   const [saved, setSaved] = useState<"loading" | "ready" | "failed">("loading");
+  const [fonts, setFonts] = useState(false);
+  const { fontScale: phoneScale } = useWindowDimensions();
   const [dailySlug, setDailySlug] = useState(todaysSlug);
   const [day, setDay] = useState(localDay);
   const [returns, countReturn] = useReducer((count: number) => count + 1, 0);
   const plus = useSyncExternalStore(plusController.subscribe, plusController.getState);
 
   // The splash waits for the saved Plus entitlement too, so a payer never sees
-  // locks flash. It does not wait for Google Play.
+  // locks flash, and for the fonts, so no word changes shape. It does not wait
+  // for Google Play.
   useEffect(() => {
     let cancelled = false;
     // Only frees space, so a failure can wait for the next start.
     removeOldCache(AsyncStorage).catch(() => undefined);
-    void Promise.all([familyStore.load(), plusController.start()]).then(([loaded]) => {
+    void Promise.all([familyStore.load(), plusController.start(), loadFonts()]).then(([loaded, , fontsReady]) => {
       if (cancelled) return;
+      setFonts(fontsReady);
       if (loaded) dispatch({ type: "hydrate", family: loaded });
       setSaved(loaded ? "ready" : "failed");
       void SplashScreen.hideAsync();
@@ -132,7 +137,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       state,
       dispatch,
       locale: uiLocale(state.prefs),
-      theme: createTheme(state.prefs),
+      theme: createTheme({ ...state.prefs, fonts, phoneScale }),
       plus,
       plusController,
       dailySlug,
@@ -141,7 +146,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
         if (family.sound) playSound(sound);
       },
     };
-  }, [saved, retryLoad, family, plus, dailySlug, day]);
+  }, [saved, retryLoad, family, fonts, phoneScale, plus, dailySlug, day]);
 
   if (saved === "loading") return null;
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

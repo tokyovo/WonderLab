@@ -1,10 +1,17 @@
 import { Stack } from "expo-router/stack";
 import { StatusBar } from "expo-status-bar";
+import { View } from "react-native";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { AppProvider, useApp } from "../app-provider.tsx";
+import { BackButton } from "../back-button.tsx";
 import { UI } from "../copy.ts";
+import { SPACE } from "../theme.ts";
 import { BigButton, Emoji, Heading, Screen, Txt } from "../ui.tsx";
 import { Welcome } from "../welcome.tsx";
+
+// The header is one line high and shares its width with the back button. At 360
+// wide the longest title still fits at this size, the phone's own scale included.
+const LARGEST_TITLE = 26;
 
 function RootStack() {
   const { family, theme, locale, retryLoad } = useApp();
@@ -15,15 +22,21 @@ function RootStack() {
     <Stack
       screenOptions={{
         headerStyle: { backgroundColor: palette.paper },
-        headerTintColor: palette.brand,
-        headerTitleStyle: { color: palette.ink },
+        // The same way back as on the screens that lead with a picture.
+        headerBackVisible: false,
+        headerLeft: () => (
+          <View style={{ marginRight: SPACE.md }}>
+            <BackButton />
+          </View>
+        ),
+        headerTitleStyle: { ...theme.face("title"), fontSize: Math.min(theme.size(20), LARGEST_TITLE / theme.phoneScale), color: palette.ink },
         headerShadowVisible: false,
         contentStyle: { backgroundColor: palette.paper },
       }}
     >
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-      <Stack.Screen name="topic/[slug]" options={{ title: "" }} />
-      <Stack.Screen name="discovery/[slug]" options={{ title: "" }} />
+      <Stack.Screen name="topic/[slug]" options={{ headerShown: false }} />
+      <Stack.Screen name="discovery/[slug]" options={{ headerShown: false }} />
       <Stack.Screen name="play/[slug]" options={{ headerShown: false }} />
       <Stack.Screen name="path/[id]" options={{ title: "" }} />
       <Stack.Screen name="remember" options={{ title: UI[locale].rememberTitle }} />

@@ -11,6 +11,23 @@
     "en": "A square lid can drop into its own hole. A round one cannot.",
     "vi": "Nắp vuông có thể rơi xuống chính cái hố của nó. Nắp tròn thì không."
   },
+  "search": {
+    "en": [
+      "street",
+      "sewer",
+      "lid",
+      "square",
+      "city",
+      "geometry"
+    ],
+    "vi": [
+      "đường phố",
+      "cống thoát nước",
+      "hình vuông",
+      "thành phố",
+      "hình học"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {

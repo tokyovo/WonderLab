@@ -1,0 +1,197 @@
+{
+  "slug": "what-is-your-blind-spot",
+  "category": "human_body",
+  "color": "ember",
+  "icon": "🎯",
+  "title": {
+    "en": "What is your blind spot?",
+    "vi": "Điểm mù của mắt là gì?"
+  },
+  "hook": {
+    "en": "Each of your eyes has a hole in its picture. You can make a star vanish there.",
+    "vi": "Hình trong mỗi mắt bạn có một lỗ trống. Bạn có thể làm ngôi sao biến mất ở đó."
+  },
+  "search": {
+    "en": [
+      "eye",
+      "vision",
+      "magic trick",
+      "brain",
+      "retina",
+      "octopus"
+    ],
+    "vi": [
+      "đôi mắt",
+      "thị giác",
+      "ảo thuật",
+      "não",
+      "võng mạc",
+      "bạch tuộc"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "A drawing for a test: a black cross on the left and a red star far to the right",
+      "vi": "Hình vẽ để làm thử nghiệm: bên trái có dấu cộng đen, xa phía bên phải có ngôi sao đỏ"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Close your left eye and look at the cross. Move slowly closer. What happens to the star?",
+      "vi": "Nhắm mắt trái và nhìn dấu cộng. Từ từ tiến lại gần. Ngôi sao sẽ ra sao?"
+    },
+    "choices": [
+      {
+        "en": "It turns from red to green",
+        "vi": "Đổi từ đỏ sang xanh"
+      },
+      {
+        "en": "It starts to spin",
+        "vi": "Bắt đầu quay tròn"
+      },
+      {
+        "en": "It vanishes",
+        "vi": "Biến mất"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "At one distance, the star lands on the spot where your eye cannot see. Your brain covers the gap with paper and lines.",
+      "vi": "Ở một khoảng cách nhất định, ngôi sao rơi vào chỗ mắt không nhìn thấy. Não bạn lấp khoảng trống bằng giấy và dòng kẻ."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Try some magic with the picture! Close your left eye. Look at the cross with your right eye. Now move slowly closer or farther away. Keep looking at the cross!\n\nSuddenly the star is gone. Move a little more, and it is back.\n\nThere is a small spot in each eye that cannot see. It is called the blind spot. All the lines to your brain leave the eye there, so there is no room for seeing cells.\n\nAn octopus has no blind spot at all!",
+      "explorer": "At the back of your eye lies the retina, a thin layer full of cells that catch light. They pass on what they see through nerve fibers. All of these fibers have to leave the eye somewhere. They meet in one place and go out together as the optic nerve. At that place there are no cells for light, so you see nothing there.\n\nWhy have you never noticed? First, you have two eyes. What one of them misses, the other one sees. Second, your brain cheats. It looks at what is around the gap and simply carries on with it. If a line runs through the gap, you see an unbroken line.\n\nThe star in our picture vanishes only at the right distance. For the left eye, turn the whole thing around: close your right eye, look at the star, and the cross will disappear. The blind spot is not an illness. Every healthy human eye has one.",
+      "adult": "The blind spot is bigger than you might think. It lies to the side, some 12 to 15 degrees away from where you are looking, and it is around five and a half degrees wide. About ten full Moons side by side would fit into it. With a card and a pen, you can even trace its outline: mark every place where the tip of the pen vanishes.\n\nThe French scientist Edme Mariotte discovered it in the 1660s. Scholars had believed that the place where the nerve enters must see best of all. Mariotte tested it and found the opposite: there was nothing to see there. He reported it in Paris to the court of King Louis XIV and to the Royal Society in London.\n\nWhat your brain puts in the gap is a guess, made from the surroundings. Oddly enough, we trust it. In one experiment, people had to choose between two patterns. One was really there, and part of the other was filled in by the brain. If anything, they slightly preferred the one that was partly made up.\n\nThe blind spot can even be trained a little. In one study, people practiced for 20 weekdays to recognize faint movements at its edge. Afterward, the blind area was slightly smaller, though only in the eye that had practiced. The hole itself, of course, stays where it is.",
+      "deep_dive": "Why would an eye have a hole in the first place? It comes from the way ours is built. In people, and in all animals with a backbone, the nerve fibers lie in front of the cells that catch light, on the side facing the pupil. So they have to break through the retina to get out.\n\nOctopuses and squid have eyes that look amazingly like ours, with a lens, an iris and a retina. But their eyes developed separately, and in them the fibers run off behind the light cells. No hole is needed. Two branches of the animal kingdom found nearly the same solution, and only one of them has the gap.\n\nIn animals with a backbone, the gap can take various shapes. In most squirrels it is not a round spot, but a long, thin line that lies across the retina. It is placed so that the animal can see the sky without any blind patch.\n\nThe most interesting part, though, is not in the eye. It is what the brain does about it. You are never told \"no data here.\" Researchers in Germany showed volunteers striped patches, some of which reached into the blind spot. The task was to find the one with unbroken stripes. When both looked complete, people picked the one with the filled-in center more often, even though it was the less reliable of the two. So the brain does not seem to attach a warning label to its own guesses.\n\nThis matters beyond a party trick. Much of what we believe we see is completed in a similar way. The blind spot is simply the place where you can catch your brain in the act."
+    },
+    "vi": {
+      "kids": "Hãy làm ảo thuật với bức hình nhé! Nhắm mắt trái lại. Dùng mắt phải nhìn vào dấu cộng. Giờ từ từ tiến lại gần hoặc lùi ra xa. Nhớ nhìn mãi vào dấu cộng!\n\nĐột nhiên ngôi sao biến mất. Nhích thêm chút nữa, nó lại hiện ra.\n\nMỗi mắt có một chỗ nhỏ không nhìn thấy gì. Đó là điểm mù. Mọi đường dây dẫn lên não đều đi ra khỏi mắt ở đó, nên không còn chỗ cho tế bào nhìn.\n\nBạch tuộc thì chẳng có điểm mù nào cả!",
+      "explorer": "Ở đáy mắt bạn là võng mạc, một lớp mỏng đầy những tế bào bắt ánh sáng. Chúng gửi những gì mình thấy đi theo các sợi thần kinh. Tất cả các sợi này phải ra khỏi mắt ở đâu đó. Chúng gặp nhau tại một chỗ rồi cùng đi ra, tạo thành dây thần kinh thị giác. Ở chỗ ấy không có tế bào bắt ánh sáng, nên bạn không thấy gì.\n\nVì sao bạn chưa bao giờ để ý? Thứ nhất, bạn có hai mắt. Mắt này bỏ sót gì thì mắt kia thấy. Thứ hai, não bạn \"ăn gian\". Nó nhìn những gì quanh khoảng trống rồi cứ thế vẽ tiếp. Nếu có một đường kẻ chạy qua khoảng trống thì bạn thấy đường kẻ liền mạch.\n\nNgôi sao trong hình chỉ biến mất ở đúng khoảng cách. Muốn thử mắt trái thì làm ngược lại: nhắm mắt phải, nhìn ngôi sao, và dấu cộng sẽ biến mất. Điểm mù không phải là bệnh. Mắt người khỏe mạnh nào cũng có.",
+      "adult": "Điểm mù lớn hơn bạn tưởng. Nó nằm lệch sang bên, cách chỗ bạn đang nhìn khoảng 12 đến 15 độ, và rộng chừng năm độ rưỡi. Khoảng mười Mặt Trăng tròn xếp cạnh nhau sẽ lọt vừa trong đó. Chỉ với một tấm bìa và cây bút, bạn còn vẽ được đường viền của nó: cứ đánh dấu mọi chỗ mà đầu bút biến mất.\n\nNhà khoa học Pháp Edme Mariotte phát hiện ra nó vào những năm 1660. Các học giả trước đó tin rằng nơi dây thần kinh đi vào phải là chỗ nhìn rõ nhất. Mariotte thử và thấy điều ngược lại: ở đó chẳng thấy gì. Ông trình bày phát hiện này trước triều đình vua Louis XIV ở Paris và với Hội Hoàng gia ở London.\n\nThứ não lấp vào khoảng trống là một phỏng đoán dựa trên xung quanh. Lạ là ta lại tin nó. Trong một thí nghiệm, người ta phải chọn giữa hai hoa văn. Một cái có thật hoàn toàn, còn một phần của cái kia do não tự lấp vào. Nếu có khác biệt thì họ còn hơi nghiêng về cái được bịa thêm một phần.\n\nĐiểm mù thậm chí có thể luyện được chút ít. Trong một nghiên cứu, người tham gia luyện 20 ngày làm việc để nhận ra những chuyển động mờ nhạt ở rìa điểm mù. Sau đó, vùng không nhìn thấy nhỏ đi một chút, nhưng chỉ ở con mắt đã luyện. Còn bản thân cái lỗ thì dĩ nhiên vẫn nằm nguyên chỗ cũ.",
+      "deep_dive": "Vì sao mắt lại có lỗ trống ngay từ đầu? Đó là do cách mắt ta được cấu tạo. Ở người và mọi động vật có xương sống, các sợi thần kinh nằm phía trước tế bào bắt ánh sáng, về phía đồng tử. Vì thế chúng phải xuyên qua võng mạc để ra ngoài.\n\nBạch tuộc và mực có đôi mắt giống mắt ta đến kinh ngạc, cũng có thủy tinh thể, mống mắt và võng mạc. Nhưng mắt chúng hình thành theo con đường riêng, và ở chúng các sợi thần kinh chạy ra phía sau tế bào bắt ánh sáng. Không cần lỗ trống nào cả. Hai nhánh của giới động vật tìm ra lời giải gần như giống nhau, và chỉ một nhánh có khoảng trống.\n\nỞ động vật có xương sống, khoảng trống này có thể mang nhiều hình dạng. Ở hầu hết các loài sóc, nó không phải là đốm tròn mà là một vệt dài và mảnh nằm ngang võng mạc. Vị trí của nó giúp con vật nhìn bầu trời mà không vướng mảng mù nào.\n\nNhưng phần thú vị nhất không nằm ở mắt. Đó là cách não xử lý chuyện này. Bạn không bao giờ được báo rằng \"chỗ này không có dữ liệu\". Các nhà nghiên cứu ở Đức cho tình nguyện viên xem những mảng kẻ sọc, có mảng lấn vào điểm mù. Nhiệm vụ là tìm mảng có sọc liền mạch. Khi cả hai trông đều liền, người ta lại chọn mảng được não lấp phần giữa nhiều hơn, dù nó kém tin cậy hơn. Vậy có vẻ não không dán nhãn cảnh báo lên những phỏng đoán của chính mình.\n\nĐiều này quan trọng hơn một trò vui. Nhiều thứ ta tin là mình nhìn thấy cũng được bổ sung theo cách tương tự. Điểm mù đơn giản là chỗ bạn có thể bắt quả tang não đang làm việc đó."
+    }
+  },
+  "didYouKnow": {
+    "en": "An octopus has no blind spot. In its eye, the nerve lines run off behind the seeing cells.",
+    "vi": "Bạch tuộc không có điểm mù. Trong mắt nó, các đường dây thần kinh chạy ra phía sau tế bào nhìn."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "blind spot",
+        "vi": "điểm mù"
+      },
+      "meaning": {
+        "en": "A small place in the eye that cannot see.",
+        "vi": "Chỗ nhỏ trong mắt không nhìn thấy gì."
+      }
+    },
+    {
+      "term": {
+        "en": "nerve",
+        "vi": "dây thần kinh"
+      },
+      "meaning": {
+        "en": "A line that carries messages to and from the brain.",
+        "vi": "Đường dây chuyển tin đến não và từ não đi."
+      }
+    },
+    {
+      "term": {
+        "en": "to vanish",
+        "vi": "biến mất"
+      },
+      "meaning": {
+        "en": "To be gone all of a sudden.",
+        "vi": "Đột nhiên không còn thấy nữa."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "Why can the eye not see in the blind spot?",
+        "vi": "Vì sao mắt không nhìn thấy ở điểm mù?"
+      },
+      "choices": [
+        {
+          "en": "It has no seeing cells there",
+          "vi": "Ở đó không có tế bào nhìn"
+        },
+        {
+          "en": "It is covered by an eyelash",
+          "vi": "Có một sợi lông mi che mất"
+        },
+        {
+          "en": "It is asleep during the day",
+          "vi": "Ban ngày chỗ đó ngủ"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "The lines to the brain leave the eye there and take up all the room.",
+        "vi": "Các đường dây lên não đi ra ở đó và chiếm hết chỗ."
+      }
+    },
+    {
+      "question": {
+        "en": "Which animal has no blind spot?",
+        "vi": "Con vật nào không có điểm mù?"
+      },
+      "choices": [
+        {
+          "en": "The squirrel",
+          "vi": "Con sóc"
+        },
+        {
+          "en": "The octopus",
+          "vi": "Bạch tuộc"
+        },
+        {
+          "en": "The dog",
+          "vi": "Con chó nhà"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "Its eye is built the other way around, so no hole is needed.",
+        "vi": "Mắt nó cấu tạo ngược lại nên không cần lỗ trống."
+      }
+    }
+  ],
+  "related": [
+    "how-your-eyes-see",
+    "how-optical-illusions-trick-you",
+    "how-3d-vision-works"
+  ],
+  "sources": [
+    {
+      "title": "Exploratorium: Blind spot",
+      "url": "https://www.exploratorium.edu/snacks/blind-spot"
+    },
+    {
+      "title": "University of Washington: Vision experiments",
+      "url": "https://faculty.washington.edu/chudler/chvision.html"
+    },
+    {
+      "title": "Ehinger and others, eLife 2017: Trust in filled-in images",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433845/"
+    },
+    {
+      "title": "Miller and others 2015: Training the blind spot",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6707522/"
+    },
+    {
+      "title": "Wikipedia: Blind spot",
+      "url": "https://en.wikipedia.org/wiki/Blind_spot_(vision)"
+    },
+    {
+      "title": "Wikipedia: Optic disc",
+      "url": "https://en.wikipedia.org/wiki/Optic_disc"
+    }
+  ]
+}

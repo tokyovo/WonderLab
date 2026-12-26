@@ -1,0 +1,200 @@
+{
+  "slug": "what-is-a-mirage",
+  "category": "strange",
+  "color": "ocean",
+  "icon": "🛣️",
+  "title": {
+    "en": "The water that is not there",
+    "vi": "Vũng nước không có thật"
+  },
+  "hook": {
+    "en": "On a hot road you see a shiny puddle ahead. Go closer, and it has moved away.",
+    "vi": "Đường nắng nóng, phía trước có vũng nước sáng loáng. Lại gần thì nó đã chạy ra xa."
+  },
+  "search": {
+    "en": [
+      "mirage",
+      "illusion",
+      "hot road",
+      "puddle",
+      "desert",
+      "summer"
+    ],
+    "vi": [
+      "ảo ảnh",
+      "ảo giác",
+      "đường nhựa",
+      "trời nóng",
+      "mùa hè"
+    ]
+  },
+  "picture": {
+    "kind": "photo",
+    "alt": {
+      "en": "A hot, dry road looks flooded: a car, a sign and orange posts seem to be mirrored in water far ahead",
+      "vi": "Con đường khô nóng trông như ngập nước: xe hơi, biển báo và cọc màu cam như soi bóng xuống mặt nước ở phía xa"
+    },
+    "credit": "U-ichiro Murakami",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fake_water.jpg"
+  },
+  "guess": {
+    "question": {
+      "en": "It is a hot, dry day, but the road ahead looks wet. What are you really seeing?",
+      "vi": "Trời khô nóng, nhưng mặt đường phía trước trông ướt. Thật ra bạn đang thấy gì?"
+    },
+    "choices": [
+      {
+        "en": "Melted road shining in the sun",
+        "vi": "Nhựa đường chảy bóng loáng"
+      },
+      {
+        "en": "Light from the sky",
+        "vi": "Ánh sáng từ bầu trời"
+      },
+      {
+        "en": "Something your mind made up",
+        "vi": "Thứ do bạn tưởng tượng ra"
+      }
+    ],
+    "correct": 1,
+    "why": {
+      "en": "The hot air above the road bends light from the sky up into your eyes. A piece of sky seems to lie on the ground, and it looks just like water.",
+      "vi": "Lớp không khí nóng sát mặt đường bẻ cong ánh sáng từ bầu trời hắt lên mắt bạn. Một mảng trời như nằm dưới đất, trông y hệt nước."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "It is a hot day. Far ahead, the road shines like a pool of water. Splash! No, wait. When you get there, the road is dry. The water has moved farther on!\n\nThis is called a mirage. You are not dreaming. What you see is a bit of the sky!\n\nThe sun heats the road, and the road heats the air just above it. Hot air can bend light. So light from the blue sky curves up to your eyes, and it looks like water on the ground.",
+      "explorer": "Is a mirage only in your mind? No, and here is a simple proof: a camera sees it too.\n\nUsually we can trust that light travels in straight lines. Our brain counts on it. But light changes direction a little when it passes between cool, dense air and warm, thin air.\n\nOn a sunny day, a dark road becomes very hot, and so does the air that touches it. Light from the sky heads down toward the road, meets that warm layer, and bends upward again, right into your eyes. Your brain follows the light straight back and decides that it came from the ground. A blue, shimmering patch on the ground? That must be water!\n\nYou can never reach it. As you move, the light that reaches you comes from another spot, so the puddle keeps its distance, a little like a rainbow.",
+      "adult": "A mirage is a true picture in the wrong place. The light is real, and so is the sky it came from. Only the address is wrong.\n\nThe trick is done by layers of air. Light travels slightly slower in dense air than in thin air, so when it crosses from one to the other at a low angle, it bends. Above hot asphalt or desert sand, the lowest air is the thinnest. Light coming down from the sky is turned gently upward, layer after layer, before it ever touches the ground. The eye receives it from below, and the brain, which assumes straight lines, puts the sky on the road. Because warm air keeps rising and mixing, the image trembles, which makes it look even more like water.\n\nCars, trees and hills can appear in the false pool as well, usually upside down.\n\nIt also works the other way around. Over ice or a cold sea, the lowest air is the coldest. Then light bends downward, and distant things seem to float higher than they are. This is called a superior mirage. \"Superior\" does not mean better here, only higher.\n\nSo a mirage tells you something useful: near the ground, the temperature is changing quickly with height.",
+      "deep_dive": "To see how a flat image can flip, follow two rays from a distant car. One leaves the roof, the other the wheels. Both dip toward the hot ground and curve up again. The ray from the roof ends up reaching your eye from a lower angle than the ray from the wheels. The brain draws straight lines backward, and the car stands on its head.\n\nThe effect is small. A mirage usually covers no more than about half a degree in height, roughly the width of the full Moon. That is why the \"lake\" always lies far away, in a thin strip near the horizon, where light arrives almost level with the ground. Look down at your feet, and the angle is too steep for the bending to matter.\n\nDeserts are not required. On a cool day in February 2020, the sea at Hong Kong was 19 degrees Celsius while the air above it was 14 to 16, and a ferry passenger photographed a mirage below a distant island. Sunlit walls can produce one too, turned on its side.\n\nWho explained all this first? Many books, and an exhibition of the Linda Hall Library, name Gaspard Monge, a French mathematician who went to Egypt with Napoleon in 1798. Andrew Young, an astronomer who has studied mirages closely, disagrees. In 2022 he argued that Monge gets too much credit. Sailors knew the effect before 1687, and the word was in print in French by 1753. Monge claimed that the hot layer acts like a mirror, throwing light back at one sharp boundary. Others had already considered that idea and rejected it.\n\nAccording to Young, this mistake still appears in some textbooks because it is so simple. The better picture is not a mirror at all. It is a smooth curve through air that changes a little at every step."
+    },
+    "vi": {
+      "kids": "Trời nắng chang chang. Đằng xa, mặt đường sáng loáng như có vũng nước. Ủa, khoan đã! Khi bạn tới nơi, đường khô ráo. Vũng nước đã chạy ra xa hơn!\n\nĐó gọi là ảo ảnh. Không phải bạn nằm mơ đâu. Thứ bạn nhìn thấy là một mảnh của bầu trời đấy!\n\nMặt trời hun nóng con đường, con đường hun nóng lớp không khí ngay phía trên. Không khí nóng có thể bẻ cong ánh sáng. Vậy là ánh sáng từ trời xanh cong lên mắt bạn, trông như nước nằm dưới đất.",
+      "explorer": "Có phải ảo ảnh chỉ do ta tưởng tượng ra không? Không phải, và có một bằng chứng đơn giản: máy ảnh cũng chụp được nó.\n\nBình thường, ánh sáng truyền theo đường thẳng, và não ta tin chắc như vậy. Nhưng khi đi từ lớp không khí mát, đặc sang lớp không khí nóng, loãng, ánh sáng hơi đổi hướng. Hiện tượng đó gọi là khúc xạ.\n\nVào ngày nắng, mặt đường sẫm màu rất nóng, lớp không khí chạm vào nó cũng nóng theo. Ánh sáng từ bầu trời đi chếch xuống mặt đường, gặp lớp khí nóng ấy rồi cong ngược lên, lọt đúng vào mắt bạn. Não lần theo tia sáng thẳng về phía sau và kết luận rằng nó đến từ mặt đất. Một mảng xanh lung linh trên mặt đất ư? Chắc chắn là nước rồi!\n\nBạn sẽ chẳng bao giờ tới được vũng nước đó. Khi bạn di chuyển, ánh sáng đến mắt lại từ một chỗ khác, nên vũng nước cứ giữ khoảng cách, hơi giống cầu vồng.",
+      "adult": "Ảo ảnh là một bức tranh có thật nhưng treo nhầm chỗ. Ánh sáng là thật, bầu trời nơi nó xuất phát cũng là thật. Chỉ có địa chỉ là sai.\n\nNgười dàn dựng là các lớp không khí. Trong không khí đặc, ánh sáng đi chậm hơn một chút so với trong không khí loãng, nên khi đi xiên từ lớp này sang lớp kia, nó bị bẻ cong. Trên mặt đường nhựa hay cát sa mạc nóng bỏng, lớp khí thấp nhất lại là lớp loãng nhất. Ánh sáng từ trời rọi xuống bị uốn dần lên qua từng lớp, chưa kịp chạm đất đã quay lên. Mắt đón nó từ phía dưới, còn não vốn tin vào đường thẳng nên đặt luôn bầu trời xuống mặt đường. Khí nóng không ngừng bốc lên và hòa trộn làm hình ảnh rung rinh, trông lại càng giống nước.\n\nXe cộ, cây cối, đồi núi cũng có thể hiện ra trong vũng nước giả ấy, thường là lộn ngược.\n\nChuyện ngược lại cũng xảy ra. Trên băng hay mặt biển lạnh, lớp khí thấp nhất là lớp lạnh nhất. Khi đó ánh sáng cong xuống, và những vật ở xa như lơ lửng cao hơn vị trí thật. Người ta gọi đó là ảo ảnh trên, còn loại ở mặt đường nóng là ảo ảnh dưới.\n\nVậy ảo ảnh cũng cho ta một thông tin có ích: gần mặt đất, nhiệt độ đang thay đổi rất nhanh theo độ cao.",
+      "deep_dive": "Để hiểu vì sao hình bị lật ngược, hãy theo dõi hai tia sáng từ một chiếc xe ở xa. Một tia từ nóc xe, một tia từ bánh xe. Cả hai đều chúi xuống phía mặt đất nóng rồi cong lên. Rốt cuộc, tia từ nóc xe lại đến mắt ta từ góc thấp hơn tia từ bánh xe. Não kẻ những đường thẳng ngược trở lại, thế là chiếc xe lộn đầu xuống đất.\n\nHiệu ứng này rất nhỏ. Một ảo ảnh thường chỉ cao chừng nửa độ, xấp xỉ bề ngang của trăng tròn. Vì vậy \"mặt hồ\" luôn ở tít đằng xa, thành một dải mỏng sát chân trời, nơi ánh sáng đến gần như song song với mặt đất. Nếu nhìn xuống chân mình, góc nhìn quá dốc nên độ cong ấy chẳng còn tác dụng.\n\nKhông cần phải có sa mạc. Một ngày se lạnh tháng 2 năm 2020, nước biển ở Hồng Kông 19°C trong khi không khí bên trên chỉ 14 đến 16°C, và một hành khách đi phà đã chụp được ảo ảnh bên dưới một hòn đảo ở xa. Bức tường phơi nắng cũng có thể tạo ra ảo ảnh, chỉ là nằm nghiêng sang một bên.\n\nAi là người đầu tiên giải thích được chuyện này? Nhiều cuốn sách, và cả một triển lãm của Thư viện Linda Hall, nhắc đến Gaspard Monge, nhà toán học Pháp theo Napoléon sang Ai Cập năm 1798. Andrew Young, nhà thiên văn từng nghiên cứu kỹ về ảo ảnh, không đồng ý. Năm 2022, ông viết rằng Monge được ghi công quá nhiều. Người đi biển đã biết hiện tượng này từ trước năm 1687, và từ \"mirage\" đã xuất hiện trong sách báo tiếng Pháp từ năm 1753. Monge cho rằng lớp khí nóng hoạt động như tấm gương, hắt ánh sáng trở lại tại một ranh giới rõ rệt. Trước đó đã có người xem xét ý này rồi bác bỏ.\n\nTheo Young, sai lầm ấy vẫn còn trong một số sách giáo khoa vì nó quá đơn giản. Cách hình dung đúng hơn không phải là tấm gương. Đó là một đường cong mềm mại xuyên qua lớp không khí thay đổi từng chút, từng chút một."
+    }
+  },
+  "didYouKnow": {
+    "en": "Over ice or a cold sea, mirages work upside down: far-off ships and islands can seem to float in the air.",
+    "vi": "Trên băng hay mặt biển lạnh, ảo ảnh diễn ra theo chiều ngược lại: tàu thuyền và đảo ở xa có thể trông như lơ lửng giữa trời."
+  },
+  "words": [
+    {
+      "term": {
+        "en": "mirage",
+        "vi": "ảo ảnh"
+      },
+      "meaning": {
+        "en": "Something seen in the wrong place because air has bent the light.",
+        "vi": "Hình ảnh hiện ra sai chỗ vì không khí đã bẻ cong ánh sáng."
+      }
+    },
+    {
+      "term": {
+        "en": "refraction",
+        "vi": "khúc xạ"
+      },
+      "meaning": {
+        "en": "The bending of light when it passes from one material into another.",
+        "vi": "Sự đổi hướng của ánh sáng khi đi từ chất này sang chất khác."
+      }
+    },
+    {
+      "term": {
+        "en": "horizon",
+        "vi": "đường chân trời"
+      },
+      "meaning": {
+        "en": "The line where the land or sea seems to meet the sky.",
+        "vi": "Đường mà ở đó mặt đất hay mặt biển như chạm vào bầu trời."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What bends the light to make a mirage on a road?",
+        "vi": "Cái gì bẻ cong ánh sáng, tạo ra ảo ảnh trên mặt đường?"
+      },
+      "choices": [
+        {
+          "en": "Tiny drops of rain",
+          "vi": "Những giọt mưa li ti"
+        },
+        {
+          "en": "Glass in the road",
+          "vi": "Thủy tinh trên đường"
+        },
+        {
+          "en": "Hot air near the road",
+          "vi": "Khí nóng sát mặt đường"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "The road heats the air just above it, and light curves as it passes through.",
+        "vi": "Mặt đường hun nóng lớp không khí ngay phía trên, và ánh sáng bị cong khi đi qua đó."
+      }
+    },
+    {
+      "question": {
+        "en": "How can a far-off ship look over a cold sea?",
+        "vi": "Trên mặt biển lạnh, con tàu ở xa có thể trông như thế nào?"
+      },
+      "choices": [
+        {
+          "en": "As if it floats in the air",
+          "vi": "Như lơ lửng giữa trời"
+        },
+        {
+          "en": "As if it is made of fire",
+          "vi": "Như làm bằng lửa"
+        },
+        {
+          "en": "As if it sinks and vanishes",
+          "vi": "Như chìm nghỉm rồi biến mất"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Cold air lies below warmer air there, so light bends down and the ship seems higher.",
+        "vi": "Ở đó khí lạnh nằm dưới khí ấm hơn, nên ánh sáng cong xuống và con tàu trông như ở cao hơn."
+      }
+    }
+  ],
+  "related": [
+    "what-is-a-fata-morgana",
+    "how-rainbows-form",
+    "what-is-a-green-flash",
+    "how-your-eyes-see"
+  ],
+  "sources": [
+    {
+      "title": "World Meteorological Organization, International Cloud Atlas: Mirage",
+      "url": "https://cloudatlas.wmo.int/en/mirage.html"
+    },
+    {
+      "title": "Santa Clara University: Why do we see mirages?",
+      "url": "https://scu.edu/illuminate/thought-leaders/phil-kesten/why-do-we-see-mirages.html"
+    },
+    {
+      "title": "Hong Kong Observatory: Mirage",
+      "url": "https://www.weather.gov.hk/en/Observatorys-Blog/104520/Mirage"
+    },
+    {
+      "title": "Andrew T. Young, Comptes Rendus Physique: Did Monge really explain inferior mirages? (2022)",
+      "url": "https://comptes-rendus.academie-sciences.fr/physique/articles/10.5802/crphys.106"
+    },
+    {
+      "title": "Linda Hall Library: Mirages in the desert",
+      "url": "https://www.lindahall.org/experience/digital-exhibitions/napoleon-and-the-scientific-expedition-to-egypt/05-mirages-in-the-desert/"
+    },
+    {
+      "title": "Wikipedia: Mirage",
+      "url": "https://en.wikipedia.org/wiki/Mirage"
+    }
+  ]
+}

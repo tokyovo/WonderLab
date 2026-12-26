@@ -7,7 +7,6 @@ import { View } from "react-native";
 import Svg, { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useApp } from "./app-provider.tsx";
 import { LAB_ASPECT, LabPicture } from "./lab-picture.tsx";
-import { Bob } from "./motion.tsx";
 import type { World } from "./theme.ts";
 import { Emoji } from "./ui.tsx";
 
@@ -97,11 +96,7 @@ export function StoryStage({ icon, card, world, lab, shot = null }: { icon: stri
           </Svg>
         </View>
       )}
-      {lab && shot !== null ? <LabPicture lab={lab} input={shot} accent={world.deep} /> : (
-        <Bob>
-          <Emoji size={aspect > 2 ? 78 : 104}>{icon}</Emoji>
-        </Bob>
-      )}
+      {lab && shot !== null ? <LabPicture lab={lab} input={shot} accent={world.deep} /> : <Emoji size={aspect > 2 ? 78 : 104}>{icon}</Emoji>}
     </View>
   );
 }

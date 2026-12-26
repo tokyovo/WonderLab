@@ -3,7 +3,7 @@ import { memo, useEffect, useMemo, useState } from "react";
 import { Animated, Text, View } from "react-native";
 import { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useApp } from "../app-provider.tsx";
-import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, longest, NIGHT, Row, say, scatter, Scene, Strip, Tag, useScale, useSnug, W, WIDE } from "./kit.tsx";
+import { Art, blend, clamp, DragPad, Emoji, LabButton, LabFrame, Layer, lettering, longest, NIGHT, Row, say, scatter, Scene, Strip, Tag, useScale, useSnug, W, WIDE } from "./kit.tsx";
 import { GROW_PLACES, KindArt, KindIcon, type KindName } from "./scenes/places.tsx";
 import { buzz, NATIVE, sway, useLoop, useReducedMotion, useValue } from "./motion.ts";
 import { useStill } from "./room.ts";
@@ -160,10 +160,10 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
             <View key={i} style={{ flex: 1, gap: 2 }}>
               <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
                 {kind.art ? <KindIcon name={kind.art} size={22} /> : <Text allowFontScaling={false} style={{ fontSize: 17, lineHeight: 22 }}>{kind.icon}</Text>}
-                <Text testID={`lab-share-${i}`} style={{ color: theme.palette.ink, fontSize: theme.size(15), fontWeight: "800" }}>{percent(i)}%</Text>
+                <Text testID={`lab-share-${i}`} style={{ ...lettering(theme, "strong", theme.size(15)), color: theme.palette.ink }}>{percent(i)}%</Text>
               </View>
               <Share percent={percent(i)} color={kind.color} />
-              <Text style={{ color: theme.palette.ink, fontSize: theme.size(13), lineHeight: theme.size(16), fontWeight: "700" }}>{kind.name[locale]}</Text>
+              <Text style={{ ...lettering(theme, "strong", theme.size(13), theme.size(16)), color: theme.palette.ink }}>{kind.name[locale]}</Text>
             </View>
           ))}
         </View>
@@ -172,10 +172,10 @@ export function GrowLab({ lab, locale, accent, onMission }: LabProps<LabOf<"grow
           <View key={i} style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
             {kind.art ? <View style={{ width: 30, alignItems: "center" }}><KindIcon name={kind.art} size={26} /></View> : <Text allowFontScaling={false} style={{ fontSize: 20, width: 30, textAlign: "center" }}>{kind.icon}</Text>}
             <View style={{ flex: 1, gap: 2 }}>
-              <Text style={{ color: theme.palette.ink, fontSize: theme.size(14), fontWeight: "700" }}>{kind.name[locale]}</Text>
+              <Text style={{ ...lettering(theme, "strong", theme.size(14)), color: theme.palette.ink }}>{kind.name[locale]}</Text>
               <Share percent={percent(i)} color={kind.color} />
             </View>
-            <Text testID={`lab-share-${i}`} style={{ color: theme.palette.ink, fontSize: theme.size(15), fontWeight: "800", minWidth: theme.size(44), textAlign: "right" }}>{percent(i)}%</Text>
+            <Text testID={`lab-share-${i}`} style={{ ...lettering(theme, "strong", theme.size(15)), color: theme.palette.ink, minWidth: theme.size(44), textAlign: "right" }}>{percent(i)}%</Text>
           </View>
         ))}
       </View>}

@@ -12,7 +12,7 @@ tags:
       QUERY: "rockets"
       SLUG: "how-do-rockets-launch"
 - tapOn:
-    id: "topic-play-how-do-rockets-launch"
+    id: "topic-card-how-do-rockets-launch"
 
 # Guess
 - extendedWaitUntil:

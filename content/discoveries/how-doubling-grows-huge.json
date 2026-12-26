@@ -11,6 +11,24 @@
     "en": "If you could fold paper 42 times, it would reach past the Moon.",
     "vi": "Nếu gấp được tờ giấy 42 lần, chồng giấy sẽ cao vượt cả Mặt Trăng."
   },
+  "search": {
+    "en": [
+      "folding paper",
+      "chessboard",
+      "wheat",
+      "big numbers",
+      "math",
+      "billion"
+    ],
+    "vi": [
+      "gấp giấy",
+      "bàn cờ vua",
+      "hạt lúa mì",
+      "số lớn",
+      "toán học",
+      "hàng tỉ"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
@@ -54,7 +72,7 @@
       "kids": "Đặt một hạt lúa mì vào ô đầu tiên của bàn cờ vua. Đặt hai hạt vào ô tiếp theo. Rồi bốn hạt, rồi tám hạt. Cứ mỗi ô lại gấp đôi!\n\nLúc đầu tăng chậm lắm. Ô thứ tám mới có 128 hạt, chỉ là một nhúm nhỏ.\n\nNhưng cứ tiếp tục đi. Chẳng mấy chốc bạn cần một bao tải, rồi một xe tải, rồi cả một con tàu. Bàn cờ có 64 ô. Đến những ô cuối, lúa mì của cả thế giới cũng không đủ!\n\nBây giờ hãy lấy một tờ giấy, gấp đôi, rồi lại gấp đôi. Bạn gấp được mấy lần?",
       "explorer": "Lúc đầu, nhân đôi trông có vẻ vô hại. Một, hai, bốn, tám. Sau mười bước, bạn được khoảng một nghìn. Sau hai mươi bước là một triệu. Sau ba mươi bước là một tỉ!\n\nHãy thử với giấy. Một tờ giấy dày khoảng một phần mười mi-li-mét, và mỗi lần gấp lại dày gấp đôi. Gấp mười lần thì được một khối dày khoảng 10 xăng-ti-mét. Nếu gấp được 27 lần, nó sẽ cao hơn mọi ngọn núi trên Trái Đất. Còn 42 lần thì vượt qua cả Mặt Trăng!\n\nTất nhiên không ai làm được như thế. Mỗi lần gấp cần thêm giấy và thêm sức, nên sau sáu, bảy lần thì tờ giấy bình thường không chịu gập nữa. Năm 2002, một nữ sinh Mỹ lập kỉ lục với 12 lần gấp. Cô đã tính toán trước, và phải dùng một dải giấy mỏng dài đến 1.219 mét.",
       "adult": "Có một câu chuyện cổ về nhà thông thái phát minh ra cờ vua. Nhà vua cho ông chọn phần thưởng tùy thích. Ông xin một hạt lúa mì cho ô thứ nhất, hai hạt cho ô thứ hai, bốn hạt cho ô thứ ba, cứ thế đến ô cuối cùng. Nhà vua bật cười vì điều ước quá khiêm tốn, cho đến khi các quan giữ kho tính xong.\n\nBản kể cổ nhất còn biết đến được chép vào năm 1256, và hẳn đây chỉ là truyền thuyết. Nhưng những con số thì có thật. Nửa đầu bàn cờ cần khoảng 280 tấn lúa mì, một ông vua giàu có vẫn lo được. Nửa sau mới là vấn đề. Cả 64 ô cộng lại là hơn 18 tỉ tỉ hạt, một con số có 20 chữ số. Chừng ấy gấp khoảng 400 lần lượng ngũ cốc cả thế giới thu hoạch trong một năm hiện nay.\n\nVì sao chúng ta dễ bị lừa? Mỗi ô chứa nhiều hơn tổng tất cả các ô trước nó đúng một hạt. Vì thế phần lớn sự tăng trưởng dồn vào lúc cuối, khi ta đã thôi để ý.\n\nHãy nghĩ đến một cái ao có đám bèo mỗi ngày lại rộng gấp đôi, và đến ngày thứ 30 thì phủ kín mặt ao. Khi nào bèo phủ được nửa ao? Ngày thứ 29. Vào ngày thứ 25, bèo mới phủ khoảng 3 phần trăm, và hầu như chẳng ai lo lắng.",
-      "deep_dive": "Khi một đại lượng cứ sau mỗi bước lại nhân với cùng một số, ta gọi đó là tăng trưởng theo cấp số nhân, hay tăng theo hàm mũ. Nhân đôi là ví dụ quen thuộc nhất, nhưng mỗi bước có thể nhỏ hơn nhiều. Tiền tiết kiệm tăng 7 phần trăm mỗi năm sẽ gấp đôi sau khoảng mười năm. Có một mẹo tính nhanh: lấy 70 chia cho số phần trăm, bạn được gần đúng thời gian cần để tăng gấp đôi. Với 2 phần trăm mỗi năm là 35 năm. Với 10 phần trăm là 7 năm.\n\nĐầu óc chúng ta lại thích đường thẳng. Nếu một thứ hôm qua tăng từ 1 lên 2, hôm nay từ 2 lên 4, ta dễ nghĩ ngày mai sẽ là 6 chứ không phải 8. Sai số ấy ban đầu nhỏ, nhưng về sau thì khổng lồ.\n\nTuy vậy, trong thực tế không có gì nhân đôi mãi được. Luôn có thứ gì đó cạn dần, chẳng hạn thức ăn, chỗ ở hay tiền bạc. Vi khuẩn trong đĩa nuôi lúc đầu sinh sôi rất nhanh, rồi chậm lại khi chúng dùng hết thức ăn. Trên đồ thị, đường cong đang vút lên sẽ uốn lại rồi nằm ngang, giống một chữ S kéo dài. Cái khó là đoán xem khi nào nó uốn, vì ở đoạn đầu, đường cong trông y như nhau dù giới hạn ở gần hay ở xa.\n\nGiấy cũng có giới hạn riêng. Để lập kỉ lục gấp 12 lần, Britney Gallivan đã tính trước xem mỗi lần gấp tiêu tốn bao nhiêu chiều dài. Những chỗ uốn cong ở mép nuốt ngày càng nhiều giấy. Nếu chỉ gấp theo một chiều, cứ thêm một lần gấp thì cần một dải dài gấp khoảng bốn lần. Với 12 lần gấp của cô, 1.219 mét là đủ. Lần thứ mười ba sẽ đòi hỏi gần 5 ki-lô-mét giấy cùng loại.\n\nNhân đôi còn có chiều ngược lại. Cứ chia đôi mãi, một vật sẽ nhanh chóng trở nên bé tí. Lấy một dải ruy băng dài một mét, sau 33 lần cắt đôi, mẩu còn lại chỉ cỡ một nguyên tử. Chẳng cây kéo nào làm được, nhưng phép tính thì vẫn như thế."
+      "deep_dive": "Khi một đại lượng cứ sau mỗi bước lại nhân với cùng một số, ta gọi đó là tăng trưởng theo cấp số nhân, hay tăng theo hàm mũ. Nhân đôi là ví dụ quen thuộc nhất, nhưng mỗi bước có thể nhỏ hơn nhiều. Tiền tiết kiệm tăng 7 phần trăm mỗi năm sẽ gấp đôi sau khoảng mười năm. Có một mẹo tính nhanh: lấy 70 chia cho số phần trăm, bạn được gần đúng thời gian cần để tăng gấp đôi. Với 2 phần trăm mỗi năm là 35 năm. Với 10 phần trăm là 7 năm.\n\nĐầu óc chúng ta lại thích đường thẳng. Nếu một thứ hôm qua tăng từ 1 lên 2, hôm nay từ 2 lên 4, ta dễ nghĩ ngày mai sẽ là 6 chứ không phải 8. Sai số ấy ban đầu nhỏ, nhưng về sau thì khổng lồ.\n\nTuy vậy, trong thực tế không có gì nhân đôi mãi được. Luôn có thứ gì đó cạn dần, chẳng hạn thức ăn, chỗ ở hay tiền bạc. Vi khuẩn trong đĩa nuôi lúc đầu sinh sôi rất nhanh, rồi chậm lại khi chúng dùng hết thức ăn. Trên đồ thị, đường cong đang vút lên sẽ uốn lại rồi nằm ngang, giống một chữ S kéo dài. Cái khó là đoán xem khi nào nó uốn, vì ở đoạn đầu, đường cong trông y như nhau dù giới hạn ở gần hay ở xa.\n\nGiấy cũng có giới hạn riêng. Để lập kỉ lục gấp 12 lần, Britney Gallivan đã tính trước xem mỗi lần gấp tiêu tốn bao nhiêu chiều dài. Những chỗ uốn cong ở mép nuốt ngày càng nhiều giấy. Nếu chỉ gấp theo một chiều, cứ thêm một lần gấp thì cần một dải dài gấp khoảng bốn lần. Với 12 lần gấp của cô, 1.219 mét là đủ. Lần thứ mười ba sẽ đòi hỏi gần 5 kilômét giấy cùng loại.\n\nNhân đôi còn có chiều ngược lại. Cứ chia đôi mãi, một vật sẽ nhanh chóng trở nên bé tí. Lấy một dải ruy băng dài một mét, sau 33 lần cắt đôi, mẩu còn lại chỉ cỡ một nguyên tử. Chẳng cây kéo nào làm được, nhưng phép tính thì vẫn như thế."
     }
   },
   "didYouKnow": {
