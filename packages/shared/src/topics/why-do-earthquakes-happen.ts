@@ -271,7 +271,7 @@ export const whyDoEarthquakesHappen = defineTopic({
           "Ma sát có thể khóa đứt gãy suốt nhiều năm.",
           "Cú trượt bất ngờ phát ra sóng địa chấn.",
         ],
-        didYouKnow: "Trạm GPS đo được các mảng nhích đi vài centimét mỗi năm.",
+        didYouKnow: "Trạm GPS đo được các mảng nhích đi vài xentimét mỗi năm.",
         quiz: {
           question: "Hiện tượng kẹt rồi trượt (dính-trượt) là gì?",
           choices: [

@@ -11,6 +11,26 @@
     "en": "It wanted to own every book in the world, and it had a sly trick for getting them.",
     "vi": "Thư viện này muốn có mọi cuốn sách trên đời, và nó có một mẹo khá ranh mãnh."
   },
+  "search": {
+    "en": [
+      "Egypt",
+      "book",
+      "scroll",
+      "papyrus",
+      "reading",
+      "fire",
+      "scholar"
+    ],
+    "vi": [
+      "Ai Cập",
+      "cuốn sách",
+      "cuộn giấy",
+      "papyrus",
+      "đọc sách",
+      "đám cháy",
+      "học giả"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -56,7 +76,7 @@
     "vi": {
       "kids": "Hơn 2.200 năm trước, các vị vua Ai Cập có một ước mơ lớn. Họ muốn gom tất cả sách trên thế giới!\n\nHồi đó, sách là những cuộn giấy papyrus dài. Một tác giả xưa kể rằng tàu trong cảng bị lục soát để tìm sách. Thư viện giữ sách lại và trả cho chủ một bản chép.\n\nNhiều người thông thái từ khắp nơi đến đó để đọc và suy nghĩ.\n\nNgười ta hay nói một trận cháy lớn đã thiêu rụi thư viện. Nhưng phần lớn chuyên gia cho rằng nó tàn lụi dần dần.",
       "explorer": "Thư viện nằm ở Alexandria, một thành phố bên bờ biển Ai Cập. Các vị vua gốc Hy Lạp tên là Ptolemy cai trị ở đó. Họ cử người mang thật nhiều tiền đi mua sách về mọi lĩnh vực.\n\nThư viện thuộc về Mouseion, nghĩa là \"nơi của các nàng Muse\". Các nàng Muse là những nữ thần nghệ thuật, và từ \"museum\" (bảo tàng) trong tiếng Anh cũng từ đó mà ra. Nhưng nơi này giống một trường đại học hơn. Nhà vua trả lương cho các học giả để họ đọc sách, tranh luận và nghiên cứu.\n\nMột người trong số đó là Eratosthenes. Nhờ những chiếc bóng và một chút toán, ông tính được Trái Đất lớn chừng nào, và kết quả khá sát!\n\nỞ đó có bao nhiêu cuộn sách? Không ai biết. Các con số phỏng đoán đi từ 40.000 đến 700.000. Một câu chuyện dài phải chép thành nhiều cuộn, nên số tác phẩm khác nhau thì ít hơn.\n\nChưa ai khai quật được tòa nhà này. Thậm chí không ai biết chính xác nó nằm ở đâu.",
-      "adult": "Ai đã đốt thư viện? Có ba cái tên cứ được nhắc đi nhắc lại. Năm 48 trước Công nguyên, tướng La Mã Julius Caesar cho đốt tàu trong cảng và lửa lan ra. Khoảng 150 năm sau, nhà văn Plutarch viết rằng thư viện lớn đã cháy. Người khác lại nói đến 40.000 cuộn sách, hay các nhà kho gần bến tàu. Nhưng về sau vẫn có người nhắc tới một thư viện ở Alexandria, vậy không thể nào mọi thứ đã mất sạch.\n\nTiếp theo, một đám đông tín đồ Cơ Đốc giận dữ bị đổ lỗi. Đúng là vào khoảng năm 391, họ đã xông vào phá đền Serapeum, nơi từng có một thư viện nhỏ hơn, giống như thư viện em. Lúc ấy trong đền còn sách hay không thì chẳng ai nói chắc được.\n\nCuối cùng là chuyện một vị vua Hồi giáo sai đem sách đốt để đun nước cho nhà tắm. Câu chuyện này mãi khoảng 600 năm sau mới xuất hiện lần đầu. Các nhà sử học coi đó là chuyện bịa.\n\nVậy thì vì sao? Có lẽ chẳng có thủ phạm duy nhất nào. Cuộn papyrus không bền mãi, nhất là ở gần biển ẩm. Nấm mốc, chuột và côn trùng ăn dần nó. Cuốn sách nào cũng phải được chép đi chép lại. Khi sự hỗ trợ và tiền bạc cạn dần, chẳng mấy ai làm việc ấy nữa. Một chuyên gia gọi đó là \"ngọn lửa chậm\".",
+      "adult": "Ai đã đốt thư viện? Có ba cái tên cứ được nhắc đi nhắc lại. Năm 48 trước Công nguyên, tướng La Mã Julius Caesar cho đốt tàu trong cảng và lửa lan ra. Khoảng 150 năm sau, nhà văn Plutarch viết rằng thư viện lớn đã cháy. Người khác lại nói đến 40.000 cuộn sách, hay các nhà kho gần bến tàu. Nhưng về sau vẫn có người nhắc tới một thư viện ở Alexandria, vậy không thể nào mọi thứ đã mất sạch.\n\nTiếp theo, một đám đông tín đồ Cơ Đốc giận dữ bị đổ lỗi. Đúng là vào khoảng năm 391, họ đã xông vào phá đền Serapeum, nơi từng có một thư viện nhỏ hơn, gắn với thư viện lớn. Lúc ấy trong đền còn sách hay không thì chẳng ai nói chắc được.\n\nCuối cùng là chuyện một vị vua Hồi giáo sai đem sách đốt để đun nước cho nhà tắm. Câu chuyện này mãi khoảng 600 năm sau mới xuất hiện lần đầu. Các nhà sử học coi đó là chuyện bịa.\n\nVậy thì vì sao? Có lẽ chẳng có thủ phạm duy nhất nào. Cuộn papyrus không bền mãi, nhất là ở gần biển ẩm. Nấm mốc, chuột và côn trùng ăn dần nó. Cuốn sách nào cũng phải được chép đi chép lại. Khi sự hỗ trợ và tiền bạc cạn dần, chẳng mấy ai làm việc ấy nữa. Một chuyên gia gọi đó là \"ngọn lửa chậm\".",
       "deep_dive": "Làm sao ta biết được về thư viện này? Chỉ nhờ các tác giả xưa, mà phần lớn họ sống rất lâu sau thời hoàng kim của nó. Nguồn cổ nhất là lá thư của một người tự xưng là Aristeas. Thư được viết khoảng một thế kỷ sau khi thư viện ra đời, và một phần là chuyện hư cấu. Chuyện những con tàu là do thầy thuốc Galen kể lại, mà ông sống sau đó chừng 400 năm. Ông còn kể rằng vua Ptolemy từng mượn bản gốc quý giá của các vở kịch lớn ở Athens. Nhà vua phải đặt cọc cả một gia tài, khoảng 450 kilôgam kim loại quý. Rồi ông gửi trả những bản chép thật đẹp, giữ lại bản gốc và chịu mất tiền cọc.\n\nNgay cả những con số lớn cũng đáng ngờ. Một chuyên gia về papyrus đã ước tính xem 700.000 cuộn sách cần bao nhiêu chỗ. Nếu xếp trên loại kệ giống kệ rượu, có thể chỉ cần hai căn phòng khá rộng. Vậy nên chỉ xét về chỗ chứa thì con số ấy không phải là không thể. Nhưng liệu có nhiều sách Hy Lạp đến thế không? Ta không kiểm tra được, vì bản danh mục đã thất lạc. Người soạn nó là nhà thơ Callimachus. Đó là danh sách các tác giả cùng tác phẩm, nay chỉ còn vài mảnh.\n\nCó lẽ thư viện đã bắt đầu suy tàn từ lâu trước thời Caesar. Năm 145 trước Công nguyên, một vị vua mới đuổi nhiều học giả ra khỏi thành phố. Dưới thời La Mã, tiền chi cho thư viện ít đi. Sau khoảng năm 260, không còn thấy ai nhắc đến hoạt động của Mouseion cũ nữa. Chỉ có một trường học về sau dùng lại cái tên ấy. Từ năm 270 đến 275, trong thành phố nổ ra những trận đánh lớn. Những gì còn sót lại có lẽ đã mất vào lúc đó.\n\nCó phải thế giới mất hết tri thức cùng với thư viện không? Không đâu. Sách được chép ở nhiều thành phố, và còn những thư viện khác. Tác phẩm nào còn đến nay là nhờ có người tiếp tục chép lại hoặc dịch lại, chẳng hạn các học giả ở Baghdad và các tu sĩ ở châu Âu. Nhiều tác phẩm khác đã mất, đơn giản vì không ai chép lại kịp.\n\nTừ năm 2002, Alexandria có một thư viện lớn mới, được xây để tưởng nhớ thư viện xưa."
     }
   },

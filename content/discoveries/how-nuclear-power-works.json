@@ -11,6 +11,24 @@
     "en": "Big white clouds rise from these towers. But nothing in there is on fire!",
     "vi": "Những đám mây trắng bốc lên từ tháp. Nhưng bên trong chẳng có gì đang cháy!"
   },
+  "search": {
+    "en": [
+      "atom",
+      "uranium",
+      "power plant",
+      "electricity",
+      "radiation",
+      "nuclear reactor"
+    ],
+    "vi": [
+      "nguyên tử",
+      "urani",
+      "nhà máy điện",
+      "phóng xạ",
+      "năng lượng",
+      "lò phản ứng"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {

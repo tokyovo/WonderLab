@@ -22,7 +22,7 @@ export function createOnScreen(): OnScreen {
   };
 }
 
-// The card a screen reader should go to, which is not drawn yet.
+// The card or shelf a screen reader should go to, which is not drawn yet.
 export type Awaited = { expect(slug: string | undefined): void; take(slug: string): boolean };
 
 export function createAwaited(): Awaited {

@@ -11,6 +11,23 @@
     "en": "Round, heavy-looking pouches hang from the sky, as if the cloud were upside down.",
     "vi": "Những chiếc túi tròn trĩu nặng thõng xuống từ trời, như thể đám mây bị lộn ngược."
   },
+  "search": {
+    "en": [
+      "mammatus",
+      "storm",
+      "sky",
+      "weather",
+      "thunderstorm",
+      "cow udder"
+    ],
+    "vi": [
+      "mây vú",
+      "mammatus",
+      "dông bão",
+      "bầu trời",
+      "thời tiết"
+    ]
+  },
   "picture": {
     "kind": "photo",
     "alt": {
@@ -54,8 +71,8 @@
       "deep_dive": "You might think that something this striking would have been explained long ago. Yet in 2006, when a group of eleven researchers led by David Schultz reviewed everything known about mammatus, they listed ten different ideas for how they form. They also wrote that the ideas had hardly been tested. The pouches are small and change quickly, and most measurements had come about by luck.\n\nOne idea goes back to 1921: bits of ice or droplets fall out of the cloud into drier air and turn into vapor. That uses up heat. The layer just under the cloud becomes colder and denser than the air below it, a heavy layer on top of a lighter one. Such a layer cannot stay put. It breaks up into blobs that sink.\n\nKatharine Kanak and colleagues tried this out on a computer. They started with real measurements of the air on days when mammatus had been seen. When the ice was allowed to turn into vapor, pouches formed. When that step was switched off, none appeared.\n\nIn 2020 another team worked through the physics of falling and evaporating droplets, and found that the two together can produce such pouches. They call it a promising explanation, but the same process does not always lead to mammatus. So the story is not finished yet.\n\nOther riddles remain. Why are the pouches so smooth, when most clouds look ragged? What sets their size? And why do they sometimes appear far from the heart of the storm, in one case 70 kilometers away?\n\nIt is a good reminder that some open questions of science are not hidden in distant galaxies. They hang right over our heads."
     },
     "vi": {
-      "kids": "Nhìn lên kìa! Bụng đám mây có những cục u. Chúng giống những quả bóng tròn to, hàng này nối hàng kia.\n\nPhần lớn mây cứ mọc lên, lên nữa, lên mãi. Còn những cục u này lại mọc xuống! Có những phần của đám mây đang chìm. Không khí lạnh và ẩm thì nặng, nên nó tụt xuống một chút và kéo theo một ít mây.\n\nTrông nặng thế thôi chứ chúng không rơi trúng em đâu. Nhưng gần đó thường có dông. Vì vậy nếu thấy chúng, em hãy vào nhà và ngắm qua cửa sổ nhé!",
-      "explorer": "Loại mây này có tên khoa học là mammatus, từ một chữ Latinh chỉ bầu vú của con bò. Đúng là giống thật: chúng thõng xuống như bầu sữa. Có người lại thấy giống quả bóng tennis hay quả dưa.\n\nEm thường gặp chúng dưới một đám mây dông, ở phần rộng và phẳng trên đỉnh xòe ra như mái nhà. Từ mặt đất, mỗi túi mây trông nhỏ xíu, nhưng thật ra nó có thể rộng từ 250 mét đến 3 kilômét.\n\nVì sao chúng chúc xuống? Các nhà khoa học chưa chắc chắn. Có một ý tưởng hứa hẹn: những giọt nước và mẩu băng li ti rơi từ mây vào lớp không khí khô bên dưới. Ở đó chúng biến thành hơi nước vô hình và làm không khí lạnh đi. Khí lạnh thì nặng, nên càng chìm nhanh hơn và kéo theo một ít mây.\n\nBản thân những túi mây không nguy hiểm, nhưng cơn dông đi cùng có thể mang theo sét, mưa đá và mưa to. Nếu thấy chúng, em hãy vào trong nhà.",
+      "kids": "Nhìn lên kìa! Bụng đám mây có những cục u. Chúng giống những quả bóng tròn to, hàng này nối hàng kia.\n\nPhần lớn mây cứ mọc lên, lên nữa, lên mãi. Còn những cục u này lại mọc xuống! Có những phần của đám mây đang chìm. Không khí lạnh và ẩm thì nặng, nên nó tụt xuống một chút và kéo theo một ít mây.\n\nTrông nặng thế thôi chứ chúng không rơi trúng bạn đâu. Nhưng gần đó thường có dông. Vì vậy nếu thấy chúng, bạn hãy vào nhà và ngắm qua cửa sổ nhé!",
+      "explorer": "Loại mây này có tên khoa học là mammatus, từ một chữ Latinh chỉ bầu vú của con bò. Đúng là giống thật: chúng thõng xuống như bầu sữa. Có người lại thấy giống quả bóng tennis hay quả dưa.\n\nBạn thường gặp chúng dưới một đám mây dông, ở phần rộng và phẳng trên đỉnh xòe ra như mái nhà. Từ mặt đất, mỗi túi mây trông nhỏ xíu, nhưng thật ra nó có thể rộng từ 250 mét đến 3 kilômét.\n\nVì sao chúng chúc xuống? Các nhà khoa học chưa chắc chắn. Có một cách giải thích nghe khá hợp lý: những giọt nước và mẩu băng li ti rơi từ mây vào lớp không khí khô bên dưới. Ở đó chúng biến thành hơi nước vô hình và làm không khí lạnh đi. Khí lạnh thì nặng, nên càng chìm nhanh hơn và kéo theo một ít mây.\n\nBản thân những túi mây không nguy hiểm, nhưng cơn dông đi cùng có thể mang theo sét, mưa đá và mưa to. Nếu thấy chúng, bạn hãy vào trong nhà.",
       "adult": "Mây thường kể câu chuyện về không khí đi lên. Mây vú kể câu chuyện ngược lại. Ở đây, không khí đang chìm ra khỏi đáy mây, và chính đám mây cho ta thấy điều đó bằng những hàng túi nhẵn nhụi.\n\nNơi quen thuộc của chúng là mặt dưới của đe mây, phần đỉnh xòe rộng của một đám mây dông lớn. Cơ quan Thời tiết Quốc gia Mỹ giải thích thế này: không khí trong mây hạ xuống lớp khí quang bên dưới, các giọt nước bay hơi, làm không khí lạnh đi và càng hạ nhanh hơn. Một phần mây bị kéo theo.\n\nCác phép đo từ máy bay và radar cho thấy túi mây rộng từ khoảng 250 mét đến 3 kilômét. Bên trong, không khí đi xuống với tốc độ tới 6 mét mỗi giây, còn giữa các túi, nó có thể đi lên.\n\nChúng không chỉ có ở mây dông. Người ta đã thấy chúng dưới những lớp mây khá bình thường, dưới vệt khói máy bay phản lực, và cả dưới mây tro núi lửa.\n\nCác túi mây không làm hại ai dưới mặt đất. Nhưng chúng thường thuộc về một cơn dông rất mạnh, nên mưa đá, mưa to và sét có thể ở không xa. Chỗ ngắm tốt nhất là trong nhà, bên cửa sổ. Chúng đẹp nhất khi mặt trời xuống thấp và chiếu sáng từ bên cạnh.",
       "deep_dive": "Bạn có thể nghĩ rằng một thứ nổi bật như vậy hẳn đã được giải thích từ lâu. Thế nhưng năm 2006, khi nhóm mười một nhà nghiên cứu do David Schultz đứng đầu tổng kết mọi hiểu biết về mây vú, họ liệt kê tới mười ý tưởng khác nhau về cách chúng hình thành. Họ cũng viết rằng các ý tưởng ấy gần như chưa được kiểm chứng. Túi mây nhỏ, thay đổi nhanh, và phần lớn số liệu có được là nhờ may mắn.\n\nCó một ý tưởng ra đời từ năm 1921: những mẩu băng hay giọt nước rơi khỏi mây vào lớp không khí khô hơn rồi biến thành hơi. Quá trình đó lấy đi nhiệt. Lớp khí ngay dưới mây trở nên lạnh và đặc hơn lớp bên dưới nữa, thành ra lớp nặng nằm trên lớp nhẹ. Tình trạng ấy không thể giữ yên. Lớp khí nặng vỡ thành từng khối và chìm xuống.\n\nKatharine Kanak cùng đồng nghiệp đã thử điều này trên máy tính. Họ bắt đầu từ số liệu đo thật của không khí vào những ngày có mây vú. Khi cho phép băng biến thành hơi, các túi mây hình thành. Khi tắt bước đó đi, chẳng có túi nào xuất hiện.\n\nNăm 2020, một nhóm khác phân tích vật lý của những giọt nước vừa rơi vừa bay hơi, và thấy hai điều ấy kết hợp lại có thể tạo ra những túi như vậy. Họ gọi đây là lời giải thích hứa hẹn, nhưng cùng quá trình đó không phải lúc nào cũng dẫn đến mây vú. Vậy là câu chuyện vẫn chưa kết thúc.\n\nVẫn còn những câu đố khác. Vì sao túi mây nhẵn đến thế, trong khi phần lớn mây trông tả tơi? Điều gì quyết định kích thước của chúng? Và vì sao đôi khi chúng hiện ra rất xa tâm cơn dông, có lần tới 70 kilômét?\n\nĐó là lời nhắc rằng không phải câu hỏi mở nào của khoa học cũng nằm ở những thiên hà xa xôi. Có những câu hỏi treo ngay trên đầu chúng ta."
     }
@@ -125,7 +142,7 @@
     {
       "question": {
         "en": "What should you do if you see these clouds?",
-        "vi": "Nếu thấy loại mây này, em nên làm gì?"
+        "vi": "Nếu thấy loại mây này, bạn nên làm gì?"
       },
       "choices": [
         {

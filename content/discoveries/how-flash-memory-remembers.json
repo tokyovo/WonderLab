@@ -11,6 +11,24 @@
     "en": "Your photos are tiny crowds of electrons, locked in rooms without doors!",
     "vi": "Ảnh của bạn là những đám electron tí hon bị nhốt trong căn phòng không cửa!"
   },
+  "search": {
+    "en": [
+      "photo",
+      "phone",
+      "USB stick",
+      "memory card",
+      "chip",
+      "saving files"
+    ],
+    "vi": [
+      "ảnh chụp",
+      "điện thoại",
+      "USB",
+      "thẻ nhớ",
+      "con chip",
+      "lưu ảnh"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {

@@ -1,12 +1,13 @@
 import { CATEGORY_LABELS, type Category } from "@wonderlab/shared";
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type ComponentRef } from "react";
 import { ScrollView, View } from "react-native";
 import { useApp } from "./app-provider.tsx";
 import { UI, fill } from "./copy.ts";
 import type { ListedDiscovery } from "./discovery-library.ts";
 import { DiscoveryCard } from "./discovery-parts.tsx";
+import { focusOn } from "./focus.ts";
 import { GRID_GAP } from "./grid.ts";
-import type { OnScreen } from "./on-screen.ts";
+import type { Awaited, OnScreen } from "./on-screen.ts";
 import type { Shelf } from "./shelves.ts";
 import { SPACE } from "./theme.ts";
 import { Button, Heading } from "./ui.tsx";
@@ -18,10 +19,12 @@ export const shelfKey = (category: Category) => `shelf:${category}`;
 
 // A row of cards that scrolls sideways to the edge of the page, where the next
 // card is cut off so that a reader sees there is more.
-export function DiscoveryShelf({ shelf: { category, total, cards }, saved, seen, onAll }: {
+export function DiscoveryShelf({ shelf: { category, total, cards }, saved, seen, awaited, onAll }: {
   shelf: Shelf<ListedDiscovery>;
   saved: ReadonlySet<string>;
   seen: OnScreen;
+  // Holds this shelf's key when a reader comes back from its whole list.
+  awaited: Awaited;
   onAll: () => void;
 }) {
   const { locale } = useApp();
@@ -31,13 +34,17 @@ export function DiscoveryShelf({ shelf: { category, total, cards }, saved, seen,
   // The cards out of sight come a moment later, so the first ones are not held up.
   const opened = useOpened();
   const { first, onScroll } = useFirst(cell + GRID_GAP);
+  const button = useRef<ComponentRef<typeof View>>(null);
+  useEffect(() => {
+    if (awaited.take(shelfKey(category)) && button.current) focusOn(button.current);
+  }, [awaited, category]);
   const name = CATEGORY_LABELS[locale][category];
   const all = fill(t.seeAll, { n: total });
   return (
     <View testID={`shelf-${category}`}>
       <View style={{ flexDirection: "row", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", columnGap: SPACE.sm }}>
         <Heading size={22}>{name}</Heading>
-        <Button testID={`shelf-all-${category}`} variant="quiet" label={all} accessibilityLabel={`${all}, ${name}`} onPress={onAll} />
+        <Button ref={button} testID={`shelf-all-${category}`} variant="quiet" label={all} accessibilityLabel={`${all}, ${name}`} onPress={onAll} />
       </View>
       <ScrollView
         testID={`shelf-cards-${category}`}

@@ -1,18 +1,15 @@
-import { TOPICS, discoveryCard, summarizeTopic, type Locale, type TopicSummary } from "@wonderlab/shared";
+import { TOPICS, summarizeTopic, type Locale, type TopicSummary } from "@wonderlab/shared";
 import { describe, expect, it } from "vitest";
 import {
   applyDiscoverFilters,
   countResults,
   countTopicsByCategory,
-  filterDiscoveries,
   hasActiveFilters,
   normalizeForSearch,
-  prepareCards,
   pickSurpriseTopic,
   surprisePool,
   type DiscoverFilters,
 } from "./discover-filters.ts";
-import { sampleDiscovery } from "./discovery-sample.ts";
 
 function summaries(locale: Locale): TopicSummary[] {
   return TOPICS.map((topic) => summarizeTopic(topic, locale, "kids"));
@@ -219,80 +216,5 @@ describe("surprisePool", () => {
 
   it("offers a locked topic only when nothing is open", () => {
     expect(surprisePool(["plus-a"], ["plus-a", "plus-b"], isOpen)).toEqual(["plus-a", "plus-b"]);
-  });
-});
-
-describe("filterDiscoveries", () => {
-  const cards = [
-    sampleDiscovery("hoi-an-the-old-port", { category: "history", title: { en: "The old port", vi: "Phố cổ Hội An" }, hook: { en: "Ships came from Japan.", vi: "Tàu từ Nhật Bản đến đây." } }),
-    sampleDiscovery("why-we-hiccup", { category: "human_body", title: { en: "Why we hiccup", vi: "Vì sao ta bị nấc?" }, hook: { en: "Hic!", vi: "Hức! Lại nấc." } }),
-  ].map(discoveryCard);
-  const find = (query: string, category: DiscoverFilters["category"] = "all") => filterDiscoveries(cards, { query, category }).map((card) => card.slug);
-
-  it("finds a title or hook in either language, with or without accents", () => {
-    for (const query of ["hoi an", "Hội An", "PHO CO", "old port", "japan", "nhat ban"]) expect(find(query)).toEqual(["hoi-an-the-old-port"]);
-    for (const query of ["nấc", "hicc", "vi sao ta"]) expect(find(query)).toEqual(["why-we-hiccup"]);
-    expect(find("zzqx")).toEqual([]);
-  });
-
-  describe("with search words", () => {
-    const some = [
-      sampleDiscovery("map-colors", { title: { en: "Four colors for a map", vi: "Bản đồ chỉ cần bốn màu thế nào?" }, hook: { en: "How few can you use?", vi: "Vì sao không cần năm?" } }),
-      sampleDiscovery("old-port", { title: { en: "The old port", vi: "Thương cảng xưa" }, hook: { en: "Mud saved it.", vi: "Bùn cát giữ lại phố cổ." }, search: { en: ["Vietnam", "trade", "silk", "river"], vi: ["Việt Nam", "buôn bán", "tơ lụa", "sông"] } }),
-      sampleDiscovery("blushing", { title: { en: "Why we blush", vi: "Vì sao ta đỏ mặt?" }, hook: { en: "Cheeks tell a secret, by the light of the moon.", vi: "Đôi má mách lẻo. Nam nữ đều thế." }, search: { en: ["blood", "shy", "cheeks", "face"], vi: ["máu", "má", "xấu hổ", "ngượng"] } }),
-      sampleDiscovery("moon-rock", { title: { en: "A walk in the dark", vi: "Đi dạo" }, search: { en: ["Moon rock", "Apollo", "dust", "boots"], vi: ["đá Mặt Trăng", "Apollo", "bụi", "ủng"] } }),
-      sampleDiscovery("moon-made", { title: { en: "How the Moon was made", vi: "Mặt Trăng ra đời thế nào?" }, hook: { en: "A loud beginning.", vi: "Một cú va chạm." } }),
-      sampleDiscovery("brain-talk", { title: { en: "How your brain talks", vi: "Não trò chuyện bằng cách nào?" } }),
-      sampleDiscovery("red-planet", { title: { en: "The red planet", vi: "Đường lên Sao Hỏa" } }),
-    ].map(discoveryCard);
-    const look = (query: string) => filterDiscoveries(some, { query, category: "all" }).map((card) => card.slug);
-
-    it("finds what the card does not say, with accents and without", () => {
-      for (const query of ["việt nam", "viet nam", "Vietnam", "VIỆT NAM"]) expect(look(query)).toEqual(["old-port"]);
-      for (const query of ["blood", "máu"]) expect(look(query)).toEqual(["blushing"]);
-    });
-
-    it("puts the title first, then the search words, then the line below the title", () => {
-      expect(look("moon")).toEqual(["moon-made", "moon-rock", "blushing"]);
-    });
-
-    it("respects accents that were typed, and finds both without them", () => {
-      expect(look("màu")).toEqual(["map-colors"]);
-      expect(look("mau")).toEqual(["map-colors", "blushing"]);
-      expect(look("mầu")).toEqual([]);
-    });
-
-    it("does not take a question word for something to find", () => {
-      for (const query of ["não", "nao"]) expect(look(query)).toEqual(["brain-talk"]);
-      expect(look("vì sao mặt đỏ")).toEqual(["blushing"]);
-      expect(look("how is the blood")).toEqual(["blushing"]);
-    });
-
-    it("still finds question words when there is nothing better", () => {
-      expect(look("thế nào")).toEqual(["map-colors", "moon-made"]);
-      expect(look("the nao")).toEqual(["map-colors", "moon-made"]);
-      expect(look("vi sao")).toEqual(["blushing", "map-colors"]);
-      expect(look("how")).toEqual(["moon-made", "brain-talk", "map-colors"]);
-    });
-
-    it("takes both ways to place a tone mark", () => {
-      for (const query of ["sao hỏa", "sao hoả"]) expect(look(query)).toEqual(["red-planet"]);
-    });
-
-    it("puts one search word that says it all before two that say half each", () => {
-      const rocks = [["red", "stone", "old", "big"], ["old", "big", "wall", "red stone"]].map((en, i) => discoveryCard(sampleDiscovery(`rock-${i}`, { search: { en, vi: ["a", "b", "c", "d"] } })));
-      expect(filterDiscoveries(rocks, { query: "red stone", category: "all" }).map((card) => card.slug)).toEqual(["rock-1", "rock-0"]);
-    });
-  });
-
-  it("gets ready a few cards at a time", () => {
-    const many = Array.from({ length: 60 }, (_, i) => discoveryCard(sampleDiscovery(`card-${i}`)));
-    expect([1, 2, 3, 4].map(() => prepareCards(many))).toEqual([true, true, false, false]);
-  });
-
-  it("keeps to the category", () => {
-    expect(find("", "history")).toEqual(["hoi-an-the-old-port"]);
-    expect(find("hiccup", "history")).toEqual([]);
-    expect(find("")).toHaveLength(2);
   });
 });

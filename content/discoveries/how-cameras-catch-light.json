@@ -11,6 +11,24 @@
     "en": "Two thirds of the color in your photo is worked out by the camera!",
     "vi": "Hai phần ba màu sắc trong ảnh của bạn là do máy ảnh tự tính ra!"
   },
+  "search": {
+    "en": [
+      "photo",
+      "picture",
+      "phone",
+      "lens",
+      "pixel",
+      "sensor"
+    ],
+    "vi": [
+      "chụp ảnh",
+      "bức hình",
+      "điện thoại",
+      "ống kính",
+      "điểm ảnh",
+      "cảm biến"
+    ]
+  },
   "picture": {
     "kind": "drawing",
     "alt": {
