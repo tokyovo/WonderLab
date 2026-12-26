@@ -1,0 +1,196 @@
+{
+  "slug": "how-slime-stretches",
+  "category": "science",
+  "color": "forest",
+  "icon": "🫧",
+  "title": {
+    "en": "How does slime stretch?",
+    "vi": "Vì sao slime kéo dài được?"
+  },
+  "hook": {
+    "en": "Slime cannot make up its mind: is it a solid or a liquid?",
+    "vi": "Slime cứ lưỡng lự mãi: nó là chất rắn hay chất lỏng?"
+  },
+  "search": {
+    "en": [
+      "glue",
+      "goo",
+      "toy",
+      "polymer",
+      "molecules"
+    ],
+    "vi": [
+      "keo",
+      "chất nhờn",
+      "đồ chơi",
+      "polyme",
+      "phân tử"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Picture pending",
+      "vi": "Đang chờ hình"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "What happens if you pull slime apart very fast?",
+      "vi": "Nếu kéo slime thật nhanh thì sao?"
+    },
+    "choices": [
+      {
+        "en": "It breaks like something solid",
+        "vi": "Nó đứt phựt như vật rắn"
+      },
+      {
+        "en": "It gets longer and longer",
+        "vi": "Nó cứ dài ra mãi"
+      },
+      {
+        "en": "It turns into clear water",
+        "vi": "Nó biến thành nước trong"
+      }
+    ],
+    "correct": 0,
+    "why": {
+      "en": "Pull slowly and it flows. Pull fast and its long chains get stuck in each other.",
+      "vi": "Kéo chậm thì nó chảy ra. Kéo nhanh thì các chuỗi dài trong nó mắc vào nhau."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Imagine a bowl of very, very long noodles. That is what slime is like inside, only much too small to see.\n\nThe noodles hold hands here and there. If you pull slowly, they let go, slide along and hold on again. So the slime grows long and thin. If you leave it alone, it sinks into a puddle.\n\nOnly a grown-up should mix slime. Some recipes can hurt your skin. Slime is not food, so never put it in your mouth. And wash your hands before and after you play!",
+      "explorer": "Honey gets runny when it is warm and thick when it is cold. Slime also changes, but for another reason: how hard you push it.\n\nSlime usually begins as white glue and water. In the glue float long chains of molecules called polymers. They slide past each other, so glue flows. Then a second ingredient ties the chains together at many points. Scientists call this cross-linking. The ties in slime are weak. They break and form again all the time.\n\nSqueeze or stir, and the chains tangle. The slime feels hard. Let go, and they curl up and slide again. The slime flows. Liquids that act like this are called non-Newtonian.\n\nThe tying ingredient is often borax. It can irritate or burn skin and is harmful to swallow. So let an adult choose the recipe and do the mixing. A poison center suggests recipes without borax.",
+      "adult": "Put a ball of slime on a table and wait. After some minutes it has turned into a pancake. Hit the same ball, and it feels almost solid. The difference lies in time. The links between its chains need a moment to let go and find new partners. If you give them that moment, the slime flows. If you do not, it resists, and finally tears.\n\nChildren's hospitals and poison centers hear about slime for another reason. Homemade recipes often use borax. In high amounts it can irritate the eyes and burn the skin, and swallowing it can cause vomiting and diarrhea. A poison center in Washington describes an 11-year-old girl who developed blisters on her fingers after a year of playing with homemade slime. Her skin got better within weeks once she stopped.\n\nThat does not mean the fun is over. The same center advises adults to buy products labeled nontoxic or to use a recipe without borax, to supervise, and to have everybody wash hands before and after. Slime is not for eating, and it should not be given to small children who still put everything into their mouths. Stop if the skin turns red, and call a doctor or a poison center if someone has swallowed some.",
+      "deep_dive": "Water and oil are called Newtonian liquids. Heat can make them runnier, but stirring them hard does not. Slime breaks this rule, and so does ketchup, each in its own way. The reason in slime is its architecture.\n\nThe classic laboratory version uses polyvinyl alcohol, a polymer whose chains are studded with groups of oxygen and hydrogen. Borax releases borate ions into the water. One ion can hold on to two chains at once and so forms a bridge. If the bridges were permanent, the result would be a rubbery block. If there were none, it would be syrup. The bridges in slime are weak and probably consist of several hydrogen bonds that open and close all the time. That is what makes the material both springy and runny. Chemists call it viscoelastic.\n\nSo slime has a kind of inner clock. Pull more slowly than the bridges change, and the chains rearrange themselves. Pull faster, and they have no time. The force then builds up in the network until it snaps. A blow, a stretch and a long wait are, for slime, three versions of the same experiment.\n\nIts relative, the silicone putty sold in small plastic eggs, came out of the search for artificial rubber during the Second World War. Who invented it is still disputed. It found no serious use at first and became a toy. In 1968, astronauts took some along to the Moon's orbit.\n\nAnd long before any laboratory, there was the hagfish. When a predator bites this eel-shaped sea animal, it releases a little mucus mixed with fine protein threads, which swells in an instant into a great cloud of slime made almost entirely of seawater. Researchers study it because so little material does so much. Compared with that, the pot of green goo on the shelf is a modest beginner. But the principle is related: long threads, plenty of water, and just enough connection between them."
+    },
+    "vi": {
+      "kids": "Hãy tưởng tượng một bát mì sợi rất, rất dài. Bên trong slime cũng giống thế, chỉ là nhỏ quá nên không nhìn thấy.\n\nCác sợi mì nắm tay nhau ở vài chỗ. Nếu bạn kéo chậm, chúng buông tay, trượt đi rồi lại nắm tay nhau. Thế là slime dài ra, mỏng dần. Nếu bạn để yên, nó chảy thành một vũng.\n\nChỉ người lớn mới được pha slime. Có công thức làm đau da. Slime không phải đồ ăn, nên đừng bao giờ cho vào miệng. Và nhớ rửa tay trước và sau khi chơi nhé!",
+      "explorer": "Mật ong ấm thì loãng, lạnh thì đặc. Slime cũng thay đổi, nhưng vì lý do khác: bạn đẩy nó mạnh hay nhẹ.\n\nSlime thường bắt đầu từ keo sữa và nước. Trong keo có những chuỗi phân tử dài gọi là polyme. Chúng trượt qua nhau nên keo chảy được. Rồi một chất thứ hai buộc các chuỗi lại với nhau ở nhiều điểm. Nhà khoa học gọi đó là liên kết chéo. Các nút buộc trong slime rất yếu. Chúng đứt rồi lại nối liên tục.\n\nBạn bóp hay khuấy thì các chuỗi rối vào nhau. Slime thấy cứng. Bạn buông ra thì chúng cuộn lại và trượt tiếp. Slime chảy. Chất lỏng cư xử như thế gọi là chất lỏng phi Newton.\n\nChất dùng để buộc thường là hàn the (borax). Nó có thể gây rát hoặc bỏng da, nuốt vào thì có hại. Vì vậy hãy để người lớn chọn công thức và tự tay pha. Trung tâm chống độc gợi ý những công thức không có hàn the.",
+      "adult": "Đặt một viên slime lên bàn rồi chờ. Vài phút sau, nó xẹp thành cái bánh dẹt. Đập vào chính viên ấy thì lại thấy gần như cứng. Khác biệt nằm ở thời gian. Các liên kết giữa những chuỗi trong nó cần một thoáng để buông ra và tìm bạn mới. Cho chúng thoáng ấy thì slime chảy. Không cho thì nó chống lại, và cuối cùng rách ra.\n\nCác bệnh viện nhi và trung tâm chống độc thì nghe về slime vì lý do khác. Công thức tự làm hay dùng hàn the (borax). Với lượng lớn, nó có thể gây rát mắt, bỏng da, còn nuốt phải thì có thể nôn và tiêu chảy. Một trung tâm chống độc ở Washington kể về một bé gái 11 tuổi bị nổi bọng nước trên ngón tay sau một năm chơi slime tự làm. Khi ngừng chơi, da em khá lên trong vòng vài tuần.\n\nNhư thế không có nghĩa là hết vui. Trung tâm ấy khuyên người lớn mua loại ghi rõ không độc hoặc dùng công thức không có hàn the, trông chừng khi trẻ chơi, và nhắc mọi người rửa tay trước và sau đó. Slime không phải để ăn, và không nên đưa cho em nhỏ còn hay bỏ mọi thứ vào miệng. Hãy dừng lại nếu da đỏ lên, và gọi bác sĩ hoặc trung tâm chống độc nếu có ai nuốt phải.",
+      "deep_dive": "Nước và dầu được gọi là chất lỏng Newton. Hơi nóng có thể làm chúng loãng ra, còn khuấy mạnh thì không. Slime phá quy tắc ấy, và tương cà cũng vậy, mỗi thứ một kiểu. Ở slime, lý do nằm trong kiến trúc của nó.\n\nPhiên bản kinh điển trong phòng thí nghiệm dùng polyvinyl alcohol, một polyme có chuỗi gắn đầy những nhóm oxy và hydro. Hàn the thả ion borat vào nước. Một ion có thể nắm hai chuỗi cùng lúc, thành ra một chiếc cầu. Nếu cầu là vĩnh viễn, ta sẽ có một khối như cao su. Nếu không có cầu nào, ta có thứ như xi rô. Cầu trong slime thì yếu, có lẽ gồm vài liên kết hydro cứ mở ra rồi đóng lại. Nhờ vậy vật liệu vừa đàn hồi vừa chảy. Nhà hóa học gọi đó là tính nhớt đàn hồi.\n\nVậy là slime có một chiếc đồng hồ bên trong. Kéo chậm hơn nhịp thay đổi của những chiếc cầu thì các chuỗi kịp sắp xếp lại. Kéo nhanh hơn thì chúng không kịp. Lực dồn lên trong mạng lưới cho đến khi nó đứt. Một cú đập, một lần kéo và một hồi chờ đợi, với slime, là ba phiên bản của cùng một thí nghiệm.\n\nHọ hàng của nó, loại đất nặn silicon đựng trong quả trứng nhựa nhỏ, ra đời từ cuộc tìm kiếm cao su nhân tạo thời Thế chiến thứ hai. Đến nay người ta vẫn tranh cãi ai là người phát minh. Lúc đầu nó chẳng có công dụng gì nghiêm túc nên thành đồ chơi. Năm 1968, các phi hành gia mang một ít theo lên quỹ đạo Mặt Trăng.\n\nVà từ rất lâu trước mọi phòng thí nghiệm, đã có cá mút đá myxin. Khi bị thú săn mồi cắn, con vật biển mình dài như lươn này nhả ra một chút chất nhầy lẫn những sợi protein mảnh, chớp mắt phồng thành cả đám nhờn khổng lồ gần như toàn nước biển. Các nhà nghiên cứu quan tâm vì ít vật liệu đến thế mà làm được nhiều đến vậy. So với nó, hũ nhờn xanh trên kệ chỉ là kẻ mới vào nghề. Nhưng nguyên lý thì có họ với nhau: sợi dài, thật nhiều nước, và vừa đủ mối nối giữa chúng."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 1968, astronauts took a stretchy putty, a cousin of slime, all the way around the Moon!",
+    "vi": "Năm 1968, các phi hành gia đã mang một loại đất nặn co giãn, họ hàng của slime, bay vòng quanh Mặt Trăng!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "polymer",
+        "vi": "polyme"
+      },
+      "meaning": {
+        "en": "A very long chain made of many small parts.",
+        "vi": "Chuỗi rất dài ghép từ nhiều phần nhỏ."
+      }
+    },
+    {
+      "term": {
+        "en": "molecule",
+        "vi": "phân tử"
+      },
+      "meaning": {
+        "en": "A tiny group of atoms, far too small to see.",
+        "vi": "Nhóm nguyên tử cực nhỏ, mắt không thấy được."
+      }
+    },
+    {
+      "term": {
+        "en": "borax",
+        "vi": "hàn the"
+      },
+      "meaning": {
+        "en": "A chemical in some slime recipes. Children must not touch or eat it.",
+        "vi": "Hóa chất có trong vài công thức slime, trẻ em không được chạm hay ăn."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What is slime like inside?",
+        "vi": "Bên trong slime giống cái gì?"
+      },
+      "choices": [
+        {
+          "en": "A bag of marbles",
+          "vi": "Một túi bi"
+        },
+        {
+          "en": "Very long noodles",
+          "vi": "Những sợi mì rất dài"
+        },
+        {
+          "en": "A stack of paper plates",
+          "vi": "Một chồng đĩa giấy"
+        }
+      ],
+      "correct": 1,
+      "why": {
+        "en": "They are long chains, much too small to see.",
+        "vi": "Đó là những chuỗi dài, nhỏ đến mức không nhìn thấy."
+      }
+    },
+    {
+      "question": {
+        "en": "Who should mix the slime?",
+        "vi": "Ai nên là người pha slime?"
+      },
+      "choices": [
+        {
+          "en": "A little brother",
+          "vi": "Em trai nhỏ"
+        },
+        {
+          "en": "The family cat",
+          "vi": "Con mèo trong nhà"
+        },
+        {
+          "en": "A grown-up",
+          "vi": "Người lớn"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "Some recipes can hurt your skin.",
+        "vi": "Có công thức làm đau da."
+      }
+    }
+  ],
+  "related": [
+    "how-glue-sticks",
+    "how-slime-molds-solve-mazes",
+    "how-rubber-comes-from-trees",
+    "how-balloons-pop"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: Slime, is it a solid, liquid or both?",
+      "url": "https://www.scientificamerican.com/article/slime-is-it-a-solid-liquid-or-both/"
+    },
+    {
+      "title": "National Capital Poison Center: Is homemade slime safe?",
+      "url": "https://www.poison.org/articles/is-homemade-slime-safe-borax-burns-rashes-and-ingestion"
+    },
+    {
+      "title": "University of Washington, Chemistry: Slime demonstration",
+      "url": "https://chem.washington.edu/lecture-demos/slime"
+    },
+    {
+      "title": "Purdue University, Chemistry: Slime demonstration",
+      "url": "https://chemed.chem.purdue.edu/genchem/demosheets/25.4.html"
+    },
+    {
+      "title": "NSF public repository: Review of hagfish slime",
+      "url": "https://par.nsf.gov/servlets/purl/10279422"
+    },
+    {
+      "title": "Wikipedia: Silly Putty",
+      "url": "https://en.wikipedia.org/wiki/Silly_Putty"
+    }
+  ]
+}
