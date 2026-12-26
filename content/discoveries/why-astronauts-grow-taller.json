@@ -1,0 +1,206 @@
+{
+  "slug": "why-astronauts-grow-taller",
+  "category": "space",
+  "color": "forest",
+  "icon": "📏",
+  "title": {
+    "en": "Why do astronauts grow taller?",
+    "vi": "Vì sao phi hành gia cao lên?"
+  },
+  "hook": {
+    "en": "A trip to space can make a grown-up two inches taller.",
+    "vi": "Một chuyến bay vũ trụ có thể làm người lớn cao thêm 5 xentimét."
+  },
+  "search": {
+    "en": [
+      "height",
+      "back",
+      "bones",
+      "grow up",
+      "gravity",
+      "stretch",
+      "back pain",
+      "spinal discs"
+    ],
+    "vi": [
+      "chiều cao",
+      "lưng",
+      "xương",
+      "lớn lên",
+      "trọng lực",
+      "giãn ra",
+      "đau lưng",
+      "đĩa đệm"
+    ]
+  },
+  "picture": {
+    "kind": "drawing",
+    "alt": {
+      "en": "Picture pending",
+      "vi": "Đang chờ hình"
+    }
+  },
+  "guess": {
+    "question": {
+      "en": "Which part of the body gets longer in space?",
+      "vi": "Ngoài vũ trụ, phần nào của cơ thể dài ra?"
+    },
+    "choices": [
+      {
+        "en": "The legs and the toes",
+        "vi": "Chân và ngón chân"
+      },
+      {
+        "en": "The neck",
+        "vi": "Cổ"
+      },
+      {
+        "en": "The spine",
+        "vi": "Cột sống"
+      }
+    ],
+    "correct": 2,
+    "why": {
+      "en": "The bones do not grow. The stack of bones in the back spreads out a little.",
+      "vi": "Xương không mọc thêm. Chỉ là chồng xương sống giãn ra một chút."
+    }
+  },
+  "body": {
+    "en": {
+      "kids": "Your back is held up by a tower of small bones. Between them are soft cushions. All day long, Earth pulls you down and presses the tower together a bit.\n\nIn space, astronauts float. Nothing presses on the tower. So it stretches out, and the astronaut gets taller! Some grow as much as two inches, about the width of three of your fingers.\n\nCan they keep it? No. Back on Earth, everything is pressed together again. Soon they are as tall as before.",
+      "explorer": "In January 2018, the Japanese astronaut Norishige Kanai sent home big news from the space station. After three weeks, he had grown nine centimeters! Would he still fit into his seat for the flight home?\n\nThat sounded too good to his crewmates. So Kanai measured again. It was only two centimeters. He apologized for the mistake.\n\nTwo centimeters is quite normal. Most astronauts gain between two and five. NASA gives a limit of about three percent of a person's height.\n\nWhy does it matter? Seats and spacesuits are made to fit. A seat in the Russian Soyuz capsule has a height limit, so even a small gain has to be planned for.",
+      "adult": "For a long time the explanation seemed clear. Between the bones of the spine lie discs, cushions filled with a watery gel. On Earth, body weight squeezes them. In space, people assumed, they soak up water and swell, and the spine becomes longer. It would also explain why more than half of astronauts complain of back pain.\n\nThen six NASA astronauts were put into an MRI scanner before and after four to seven months on the space station. The result, published in 2016, was a surprise. The discs had not become consistently thicker. What had changed were the muscles along the spine. Their working part had shrunk by 19 percent on average, and a month or two after landing only two thirds of the loss had been made good.\n\nThat does not mean that nobody grows. The gain of about five centimeters is well documented, and the relief from weight certainly has a part in it. The scans were made after landing, when gravity had already been at work again. But the simple picture of swelling cushions no longer covers everything.\n\nBack on Earth, the height goes away. How fast is told differently: some reports speak of days or weeks, others of a few months. What stays longer is the weakness in the back, and with it a risk of slipped discs about four times higher than usual in the months after a flight.",
+      "deep_dive": "Seen from the side, a healthy spine is not a straight pole. It curves inward at the neck and lower back and outward between them, like a soft S. Such a column can be made longer in two ways. The parts can become thicker, or the curves can become flatter.\n\nIn weightlessness both ideas are on the table. The first is the older one: discs without a load take up water. The second comes from the authors of the muscle study, who call it a guess. The muscles beside the spine hold up the curve of the lower back. When they weaken, that curve may flatten, and the head ends up higher although no single part has grown.\n\nTo settle it, one has to look while the change is happening. So from 2013 crews on the space station learned to examine each other's backs with ultrasound, guided by experts on the ground. The plan was to scan after 30, 90 and 150 days in flight. NASA engineers have also measured how much taller astronauts are when sitting, because that number decides who fits into which seat.\n\nThe 2016 study has limits that its size makes plain. Six people is a small group, and they differed from one another. It shows what is true on average for them, and points to a treatment: more exercise for the deep muscles of the back, perhaps with movements from yoga.\n\nThis is not only of interest to astronauts. Back pain is common on Earth, and weak muscles beside the spine are seen in many patients. Space gives researchers a rare experiment. They know the state of healthy people beforehand, take weight away for months, and then watch what happens when it returns."
+    },
+    "vi": {
+      "kids": "Lưng bạn được một tòa tháp gồm những chiếc xương nhỏ chống đỡ. Giữa chúng có những miếng đệm mềm. Suốt cả ngày, Trái Đất kéo bạn xuống và ép tòa tháp ấy lại một chút.\n\nNgoài vũ trụ, phi hành gia trôi lơ lửng. Chẳng có gì ép lên tòa tháp. Thế là nó giãn ra, và phi hành gia cao lên! Có người cao thêm tới 5 xentimét, chừng bằng ba ngón tay của bạn chụm lại.\n\nHọ có giữ được không? Không. Về Trái Đất, mọi thứ lại bị ép như cũ. Chẳng bao lâu sau, họ lại cao như trước.",
+      "explorer": "Tháng 1 năm 2018, phi hành gia Nhật Bản Norishige Kanai báo tin lớn từ trạm vũ trụ. Sau ba tuần, anh đã cao thêm chín xentimét! Liệu lúc bay về, anh có còn ngồi vừa ghế?\n\nCác bạn cùng tàu thấy khó tin. Thế là Kanai đo lại. Hóa ra chỉ có hai xentimét. Anh đã xin lỗi vì nhầm lẫn.\n\nHai xentimét là chuyện bình thường. Phần lớn phi hành gia cao thêm từ hai đến năm xentimét. NASA đưa ra giới hạn là khoảng ba phần trăm chiều cao của mỗi người.\n\nChuyện này có gì quan trọng? Ghế ngồi và đồ vũ trụ phải vừa người. Ghế trong tàu Soyuz của Nga có giới hạn chiều cao, nên chỉ cao thêm chút ít cũng phải tính trước.",
+      "adult": "Suốt một thời gian dài, lời giải thích có vẻ đã rõ. Giữa các đốt sống là đĩa đệm, những chiếc gối chứa chất keo nhiều nước. Trên Trái Đất, sức nặng cơ thể ép chúng lại. Người ta cho rằng ngoài vũ trụ chúng hút nước rồi phồng lên, nên cột sống dài ra. Như vậy cũng hiểu được vì sao hơn một nửa phi hành gia than đau lưng.\n\nRồi sáu phi hành gia NASA được chụp cộng hưởng từ trước và sau khi sống bốn đến bảy tháng trên trạm vũ trụ. Kết quả công bố năm 2016 gây bất ngờ. Đĩa đệm không dày lên một cách nhất quán. Thứ thay đổi là các cơ dọc cột sống. Phần cơ hoạt động của chúng nhỏ đi trung bình 19 phần trăm, và một hai tháng sau khi hạ cánh mới bù lại được hai phần ba chỗ đã mất.\n\nĐiều đó không có nghĩa là chẳng ai cao lên. Mức tăng khoảng năm xentimét đã được ghi nhận rõ, và việc thoát khỏi sức nặng chắc chắn góp phần. Ảnh được chụp sau khi hạ cánh, lúc trọng lực đã tác động trở lại. Nhưng hình ảnh đơn giản về những chiếc gối phồng lên không còn giải thích được hết.\n\nVề Trái Đất, phần chiều cao ấy mất đi. Nhanh hay chậm thì mỗi nơi nói một khác: có bài viết vài ngày hay vài tuần, có bài viết vài tháng. Ở lại lâu hơn là cái lưng yếu, và kèm theo đó, nguy cơ thoát vị đĩa đệm trong những tháng sau chuyến bay cao gấp khoảng bốn lần bình thường.",
+      "deep_dive": "Nhìn từ bên cạnh, một cột sống khỏe mạnh không phải là cây sào thẳng. Nó cong vào ở cổ và thắt lưng, cong ra ở đoạn giữa, như một chữ S mềm. Một cây cột như thế có thể dài ra theo hai cách. Hoặc các phần dày lên, hoặc các đường cong duỗi ra.\n\nKhi không trọng lượng, cả hai cách đều được đặt ra. Cách thứ nhất là ý cũ: đĩa đệm không bị đè thì hút nước. Cách thứ hai là phỏng đoán của chính nhóm nghiên cứu về cơ bắp. Các cơ cạnh cột sống giữ cho thắt lưng có độ cong. Khi chúng yếu đi, đường cong ấy có thể phẳng ra, và đầu ở cao hơn dù chẳng phần nào lớn thêm.\n\nMuốn biết chắc thì phải nhìn đúng lúc sự thay đổi đang diễn ra. Vì vậy từ năm 2013, phi hành đoàn trên trạm vũ trụ học cách siêu âm lưng cho nhau, có chuyên gia ở mặt đất hướng dẫn. Kế hoạch là siêu âm sau 30, 90 và 150 ngày bay. Các kỹ sư NASA còn đo xem khi ngồi thì phi hành gia cao thêm bao nhiêu, vì con số ấy quyết định ai ngồi vừa ghế nào.\n\nNghiên cứu năm 2016 có những giới hạn mà quy mô của nó cho thấy rõ. Sáu người là ít, và họ cũng không giống nhau. Nó cho biết điều đúng về trung bình với nhóm ấy, và gợi ra một cách chữa: tập nhiều hơn cho các cơ sâu ở lưng, có thể bằng động tác yoga.\n\nChuyện này không chỉ phi hành gia mới quan tâm. Đau lưng rất phổ biến trên Trái Đất, và nhiều bệnh nhân cũng có cơ yếu cạnh cột sống. Vũ trụ cho các nhà nghiên cứu một thí nghiệm hiếm có. Họ biết trước tình trạng của những người khỏe mạnh, bỏ sức nặng đi trong nhiều tháng, rồi xem điều gì xảy ra khi nó trở lại."
+    }
+  },
+  "didYouKnow": {
+    "en": "In 2018 the astronaut Norishige Kanai said he had grown nine centimeters in space. He measured again: it was only two!",
+    "vi": "Năm 2018, phi hành gia Norishige Kanai nói mình đã cao thêm chín xentimét ngoài vũ trụ. Anh đo lại: chỉ có hai!"
+  },
+  "words": [
+    {
+      "term": {
+        "en": "spine",
+        "vi": "cột sống"
+      },
+      "meaning": {
+        "en": "The row of small bones down the middle of your back.",
+        "vi": "Dãy xương nhỏ chạy dọc giữa lưng."
+      }
+    },
+    {
+      "term": {
+        "en": "gravity",
+        "vi": "trọng lực"
+      },
+      "meaning": {
+        "en": "The pull that keeps us on the ground.",
+        "vi": "Lực kéo giữ ta ở trên mặt đất."
+      }
+    },
+    {
+      "term": {
+        "en": "disc",
+        "vi": "đĩa đệm"
+      },
+      "meaning": {
+        "en": "A soft cushion between two bones of the back.",
+        "vi": "Miếng đệm mềm giữa hai đốt xương lưng."
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "question": {
+        "en": "What happens to the extra height back on Earth?",
+        "vi": "Về Trái Đất, phần cao thêm sẽ ra sao?"
+      },
+      "choices": [
+        {
+          "en": "It goes away",
+          "vi": "Nó mất đi"
+        },
+        {
+          "en": "It turns into longer hair",
+          "vi": "Nó biến thành tóc dài hơn"
+        },
+        {
+          "en": "It doubles",
+          "vi": "Nó tăng gấp đôi"
+        }
+      ],
+      "correct": 0,
+      "why": {
+        "en": "Earth pulls and presses the back together again.",
+        "vi": "Trái Đất lại kéo và ép lưng về như cũ."
+      }
+    },
+    {
+      "question": {
+        "en": "Why does the back stretch out in space?",
+        "vi": "Vì sao ngoài vũ trụ lưng lại giãn ra?"
+      },
+      "choices": [
+        {
+          "en": "Astronauts hang from a bar all day",
+          "vi": "Phi hành gia đu xà cả ngày"
+        },
+        {
+          "en": "Space is very cold",
+          "vi": "Vũ trụ rất lạnh"
+        },
+        {
+          "en": "Nothing presses on it",
+          "vi": "Không có gì ép lên nó"
+        }
+      ],
+      "correct": 2,
+      "why": {
+        "en": "On Earth, your weight squeezes the tower of bones all day.",
+        "vi": "Trên Trái Đất, sức nặng của bạn ép tòa tháp xương suốt cả ngày."
+      }
+    }
+  ],
+  "related": [
+    "what-space-does-to-the-body",
+    "what-is-gravity",
+    "how-spacesuits-work",
+    "how-muscles-get-strong"
+  ],
+  "sources": [
+    {
+      "title": "Scientific American: Astronauts get taller in space",
+      "url": "https://scientificamerican.com/article/astronauts-get-taller-in-space"
+    },
+    {
+      "title": "Wolters Kluwer: Back muscles shrink after long missions (2016)",
+      "url": "https://www.eurekalert.org/news-releases/686251"
+    },
+    {
+      "title": "Space.com: Astronauts' back pain has a surprising cause",
+      "url": "https://www.space.com/34516-astronauts-back-pain-has-surprising-cause.html"
+    },
+    {
+      "title": "Popular Science: How much humans actually grow in space",
+      "url": "https://www.popsci.com/?p=178730"
+    },
+    {
+      "title": "ESA: Living in space",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Astronauts/Living_in_space"
+    },
+    {
+      "title": "NASA: Spinal elongation and seated height",
+      "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20090010091.pdf"
+    },
+    {
+      "title": "Wikipedia: Norishige Kanai",
+      "url": "https://en.wikipedia.org/wiki/Norishige_Kanai"
+    }
+  ]
+}
